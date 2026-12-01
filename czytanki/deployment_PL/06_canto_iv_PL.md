@@ -6,9 +6,9 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 ### Etap 4-2 · Talent i Geniusz
 
-- **Fala 1:** Filmujący Dron K Corp. ×3 (poz. 27); Dron Zatrzymań K Corp. ×1 (poz. 27); Filmujący Dron K Corp. (wariant 2) ×1 (poz. 27)
+- **Fala 1:** Dron filmujący K Corp. ×3 (poz. 27); Dron aresztujący K Corp. ×1 (poz. 27); Dron filmujący K Corp. (wariant 2) ×1 (poz. 27)
 
-#### Filmujący Dron K Corp.
+#### Dron filmujący K Corp.
 
 *Wystąpienia w tej części: ×3 w 1 spotkaniu (poz. 27).*
 
@@ -24,13 +24,13 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Opis:* Zwykły Wróg
 
-##### Umiejętność: Początek Filmowania z Bliska (×2)
+##### Umiejętność: Rozpoczęcie zdjęć z bliska (×2)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Obuch |          3 |         +5 |      1 |    1 |
 
-##### Umiejętność: Odwrot; Odwrot; (×2)
+##### Umiejętność: Odwrót; odwrót; (×2)
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -38,10 +38,10 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Pasywki:**
 
-- **Mechaniczna Mentalność** — Poczytalność jest ustalona na 0.
-- **Uwaga: Delikatne** — Otrzymuje +30% obrażeń od Rozdarcia (zaokrąglone w dół)
+- **Mechaniczny umysł** — Poczytalność jest ustalona na 0.
+- **Uwaga: kruche** — Otrzymuje +30% obrażeń od Rozdarcia (zaokrąglone w dół)
 
-#### Dron Zatrzymań K Corp.
+#### Dron aresztujący K Corp.
 
 *Wystąpienia w tej części: ×8 w 3 spotkaniach (poz. 27, 28).*
 
@@ -57,19 +57,19 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Opis:* Zwykły Wróg
 
-##### Umiejętność: Początek Filmowania z Bliska (×2)
+##### Umiejętność: Rozpoczęcie zdjęć z bliska (×2)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Obuch |          3 |         +6 |      1 |    1 |
 
-##### Umiejętność: Odwrot; Odwrot; (×2)
+##### Umiejętność: Odwrót; odwrót; (×2)
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Neutral | obrona: unik |          6 |         +4 |      1 |    1 |
 
-##### Umiejętność: Błysk; Błysk; (×2)
+##### Umiejętność: Błysk; błysk; (×2)
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -83,10 +83,10 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Pasywki:**
 
-- **Mechaniczna Mentalność** — Poczytalność jest ustalona na 0.
-- **Uwaga: Delikatne** — Otrzymuje +30% obrażeń od Rozdarcia (zaokrąglone w dół)
+- **Mechaniczny umysł** — Poczytalność jest ustalona na 0.
+- **Uwaga: kruche** — Otrzymuje +30% obrażeń od Rozdarcia (zaokrąglone w dół)
 
-#### Filmujący Dron K Corp. (wariant 2)
+#### Dron filmujący K Corp. (wariant 2)
 
 *Wystąpienia w tej części: ×4 w 3 spotkaniach (poz. 27, 28).*
 
@@ -102,31 +102,31 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Opis:* Zwykły Wróg
 
-##### Umiejętność: Początek Filmowania z Bliska (×2)
+##### Umiejętność: Rozpoczęcie zdjęć z bliska (×2)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Obuch |          4 |         +5 |      1 |    1 |
 
-##### Umiejętność: Odwrot; Odwrot; (×2)
+##### Umiejętność: Odwrót; odwrót; (×2)
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Neutral | obrona: unik |          6 |         +4 |      1 |    1 |
 
-##### Umiejętność: Błysk; Błysk; (×2)
+##### Umiejętność: Błysk; błysk; (×2)
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Kłucie |          4 |         +6 |      1 |    1 |
 
-##### Umiejętność: Poszukuję słabości. (×2)
+##### Umiejętność: Szukam słabego punktu. (×2)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Kłucie |          5 |         +7 |      1 |    1 |
 
-##### Umiejętność: Zatrzymuję ruch. (×2)
+##### Umiejętność: Blokuję ruchy. (×2)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -134,14 +134,14 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Pasywki:**
 
-- **Mechaniczna Mentalność** — Poczytalność jest ustalona na 0.
-- **Uwaga: Delikatne** — Otrzymuje +30% obrażeń od Rozdarcia (zaokrąglone w dół)
+- **Mechaniczny umysł** — Poczytalność jest ustalona na 0.
+- **Uwaga: kruche** — Otrzymuje +30% obrażeń od Rozdarcia (zaokrąglone w dół)
 
 ### Etap 4-3 · Drony i Anomalia
 
-- **Fala 1:** Filmujący Dron K Corp. (wariant 3) ×3 (poz. 29); Spiżowy Byk — Łzawiący ×1 (poz. 29)
+- **Fala 1:** Dron filmujący K Corp. (wariant 3) ×3 (poz. 29); Spiżowy Byk - Łzawiący ×1 (poz. 29)
 
-#### Filmujący Dron K Corp. (wariant 3)
+#### Dron filmujący K Corp. (wariant 3)
 
 *Wystąpienia w tej części: ×3 w 1 spotkaniu (poz. 29).*
 
@@ -168,37 +168,37 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Opis:* Część
 
-##### Umiejętność: Początek Filmowania z Bliska (×3)
+##### Umiejętność: Rozpoczęcie zdjęć z bliska (×3)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Obuch |          4 |         +5 |      1 |    1 |
 
-##### Umiejętność: Odwrot; Odwrot; (×2)
+##### Umiejętność: Odwrót; odwrót; (×2)
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Neutral | obrona: unik |          6 |         +4 |      1 |    1 |
 
-##### Umiejętność: Błysk; Błysk;
+##### Umiejętność: Błysk; błysk;
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Kłucie |          4 |         +6 |      1 |    1 |
 
-##### Umiejętność: Poszukuję słabości.
+##### Umiejętność: Szukam słabego punktu.
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Kłucie |          5 |         +7 |      1 |    1 |
 
-##### Umiejętność: Zatrzymuję ruch.
+##### Umiejętność: Blokuję ruchy.
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Kłucie |          5 |         +6 |      1 |    1 |
 
-#### Spiżowy Byk — Łzawiący
+#### Spiżowy Byk - Łzawiący
 
 *Wystąpienia w tej części: ×5 w 5 spotkaniach (poz. 29, 30, 33).*
 
@@ -231,31 +231,31 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Obuch |          4 |         +5 |      2 |    1 |
 
-##### Umiejętność: Przygniecenie
+##### Umiejętność: Przyszpilenie
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Obuch |          4 |        +10 |      1 |    1 |
 
-##### Umiejętność: Onrush
+##### Umiejętność: Szarża
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Obuch |          5 |         +4 |      3 |    1 |
 
-##### Umiejętność: Rozlewający się Smutek
+##### Umiejętność: Przelewający się smutek
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Obuch |          7 |         +4 |      1 |    1 |
 
-##### Umiejętność: Rozgrzany Płacz
+##### Umiejętność: Gorący płacz
 
 | Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Obuch |          8 |        +10 |      1 |    1 |
 
-##### Umiejętność: Rozgrzane Krzyki
+##### Umiejętność: Gorący krzyk
 
 | Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
@@ -263,31 +263,31 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Pasywki:**
 
-- **Powalony Rogami** — gdy głowa zostaje zniszczona, wszystkie Części przechodzą w stan Przełamania w następnej turze. później, przez resztę walki wszystkie Części mają 3 Spadek Mocy Ataku.
+- **Całkowite obezwładnienie** — gdy głowa zostaje zniszczona, wszystkie Części przechodzą w stan Przełamania w następnej turze. później, przez resztę walki wszystkie Części mają 3 Spadek Mocy Ataku.
 
 ### Etap 4-4 · Drony i Anomalia 2
 
-- **Fala 1:** Dron Zatrzymań K Corp. ×3 (poz. 27); Filmujący Dron K Corp. (wariant 2) ×2 (poz. 27)
+- **Fala 1:** Dron aresztujący K Corp. ×3 (poz. 27); Dron filmujący K Corp. (wariant 2) ×2 (poz. 27)
 
-*Opis przy wcześniejszym spotkaniu: Dron Zatrzymań K Corp., Filmujący Dron K Corp. (wariant 2).*
+*Opis przy wcześniejszym spotkaniu: Dron aresztujący K Corp., Dron filmujący K Corp. (wariant 2).*
 
 ### Etap 4-5 · Drony i Anomalia 3
 
-- **Fala 1:** Dron Zatrzymań K Corp. ×4 (poz. 28); Filmujący Dron K Corp. (wariant 2) ×1 (poz. 28)
+- **Fala 1:** Dron aresztujący K Corp. ×4 (poz. 28); Dron filmujący K Corp. (wariant 2) ×1 (poz. 28)
 
-*Opis przy wcześniejszym spotkaniu: Dron Zatrzymań K Corp., Filmujący Dron K Corp. (wariant 2).*
+*Opis przy wcześniejszym spotkaniu: Dron aresztujący K Corp., Dron filmujący K Corp. (wariant 2).*
 
 ### Etap 4-6 · Powrót
 
-- **Fala 1:** Spiżowy Byk — Łzawiący ×1 (poz. 30)
+- **Fala 1:** Spiżowy Byk - Łzawiący ×1 (poz. 30)
 
-*Opis przy wcześniejszym spotkaniu: Spiżowy Byk — Łzawiący.*
+*Opis przy wcześniejszym spotkaniu: Spiżowy Byk - Łzawiący.*
 
 ### Etap 4-10 · Organizacja Terrorystyczna
 
-- **Fala 1:** Prymitywny Robot z Piłą ×2 (poz. 28); Prymitywny Robot z Kulą Rozbiórkową ×3 (poz. 28)
+- **Fala 1:** Prymitywny robot z piłą tarczową ×2 (poz. 28); Prymitywny robot z kulą burzącą ×3 (poz. 28)
 
-#### Prymitywny Robot z Piłą
+#### Prymitywny robot z piłą tarczową
 
 *Wystąpienia w tej części: ×17 w 10 spotkaniach (poz. 28, 29, 30, 31, 32).*
 
@@ -309,7 +309,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Cięcie |          5 |         +2 |      2 |    1 |
 
-##### Umiejętność: Skrobię. (×2)
+##### Umiejętność: Strugam. (×2)
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -317,11 +317,11 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Pasywki:**
 
-- **Mechaniczna Mentalność** — Poczytalność jest ustalona na 0.
-- **Uwaga: Niestabilne** — Próg Przełamania tej jednostki rośnie o 50% bardziej, gdy jest objęta efektem Tremor Burst
-- **Uwaga: Delikatne** — Otrzymuje +30% obrażeń od Rozdarcia (zaokrąglone w dół)
+- **Mechaniczny umysł** — Poczytalność jest ustalona na 0.
+- **Uwaga: chwiejność** — Próg Przełamania tej jednostki rośnie o 50% bardziej, gdy jest objęta efektem Tremor Burst
+- **Uwaga: kruche** — Otrzymuje +30% obrażeń od Rozdarcia (zaokrąglone w dół)
 
-#### Prymitywny Robot z Kulą Rozbiórkową
+#### Prymitywny robot z kulą burzącą
 
 *Wystąpienia w tej części: ×21 w 9 spotkaniach (poz. 28, 29, 30, 31, 32).*
 
@@ -337,7 +337,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Opis:* Zwykły Wróg
 
-##### Umiejętność: Ładuję… i strzelam (×2)
+##### Umiejętność: Ładowanie… Ognia (×2)
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
@@ -351,23 +351,23 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Pasywki:**
 
-- **Mechaniczna Mentalność** — Poczytalność jest ustalona na 0.
-- **Uwaga: Niestabilne** — Próg Przełamania tej jednostki rośnie o 50% bardziej, gdy jest objęta efektem Tremor Burst
-- **Uwaga: Delikatne** — Otrzymuje +30% obrażeń od Rozdarcia (zaokrąglone w dół)
+- **Mechaniczny umysł** — Poczytalność jest ustalona na 0.
+- **Uwaga: chwiejność** — Próg Przełamania tej jednostki rośnie o 50% bardziej, gdy jest objęta efektem Tremor Burst
+- **Uwaga: kruche** — Otrzymuje +30% obrażeń od Rozdarcia (zaokrąglone w dół)
 
 ### Etap 4-11 · Organizacja Terrorystyczna 2
 
-- **Fala 1:** Prymitywny Robot z Piłą ×2 (poz. 29); Prymitywny Robot z Kulą Rozbiórkową ×3 (poz. 29)
+- **Fala 1:** Prymitywny robot z piłą tarczową ×2 (poz. 29); Prymitywny robot z kulą burzącą ×3 (poz. 29)
 
-*Opis przy wcześniejszym spotkaniu: Prymitywny Robot z Piłą, Prymitywny Robot z Kulą Rozbiórkową.*
+*Opis przy wcześniejszym spotkaniu: Prymitywny robot z piłą tarczową, Prymitywny robot z kulą burzącą.*
 
 ### Etap 4-12 · Ampułki Rozkładu
 
-- **Fala 1:** Prymitywny Robot z Piłą ×2 (poz. 29); Prymitywny Robot z Kulą Rozbiórkową ×1 (poz. 29); Ukończony Robot z Piłą ×2 (poz. 29)
+- **Fala 1:** Prymitywny robot z piłą tarczową ×2 (poz. 29); Prymitywny robot z kulą burzącą ×1 (poz. 29); Ukończony robot z piłą tarczową ×2 (poz. 29)
 
-*Opis przy wcześniejszym spotkaniu: Prymitywny Robot z Piłą, Prymitywny Robot z Kulą Rozbiórkową.*
+*Opis przy wcześniejszym spotkaniu: Prymitywny robot z piłą tarczową, Prymitywny robot z kulą burzącą.*
 
-#### Ukończony Robot z Piłą
+#### Ukończony robot z piłą tarczową
 
 *Wystąpienia w tej części: ×8 w 5 spotkaniach (poz. 29, 31, 32).*
 
@@ -389,19 +389,19 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Cięcie |          5 |         +3 |      2 |    1 |
 
-##### Umiejętność: Skrobię. (×2)
+##### Umiejętność: Strugam. (×2)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Cięcie |          4 |         +4 |      2 |    1 |
 
-##### Umiejętność: Piła… przygniata. (×2)
+##### Umiejętność: Piła… Opuszczam. (×2)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Cięcie |          5 |         +2 |      3 |    1 |
 
-##### Umiejętność: Wejście w Tryb Obrony (×2)
+##### Umiejętność: Tryb obronny (×2)
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -409,18 +409,18 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Pasywki:**
 
-- **Mechaniczna Mentalność** — Poczytalność jest ustalona na 0.
-- **Uwaga: Niestabilne** — Próg Przełamania tej jednostki rośnie o 50% bardziej, gdy jest objęta efektem Tremor Burst
-- **Uwaga: Delikatne** — Otrzymuje +30% obrażeń od Rozdarcia (zaokrąglone w dół)
-- **Uszkadzalny Rozłącznik** — po przejściu w stan Przełamania, nakłada o 1 mniej Rozdarcia i Liczników Rozdarcia
+- **Mechaniczny umysł** — Poczytalność jest ustalona na 0.
+- **Uwaga: chwiejność** — Próg Przełamania tej jednostki rośnie o 50% bardziej, gdy jest objęta efektem Tremor Burst
+- **Uwaga: kruche** — Otrzymuje +30% obrażeń od Rozdarcia (zaokrąglone w dół)
+- **Uszkodzona funkcja rozrywania** — po przejściu w stan Przełamania, nakłada o 1 mniej Rozdarcia i Liczników Rozdarcia
 
 ### Etap 4-13 · Ampułki Rozkładu 2
 
-- **Fala 1:** Prymitywny Robot z Piłą ×1 (poz. 30); Prymitywny Robot z Kulą Rozbiórkową ×2 (poz. 30); Ukończony Robot z Kulą Rozbiórkową ×2 (poz. 30)
+- **Fala 1:** Prymitywny robot z piłą tarczową ×1 (poz. 30); Prymitywny robot z kulą burzącą ×2 (poz. 30); Ukończony robot z kulą burzącą ×2 (poz. 30)
 
-*Opis przy wcześniejszym spotkaniu: Prymitywny Robot z Piłą, Prymitywny Robot z Kulą Rozbiórkową.*
+*Opis przy wcześniejszym spotkaniu: Prymitywny robot z piłą tarczową, Prymitywny robot z kulą burzącą.*
 
-#### Ukończony Robot z Kulą Rozbiórkową
+#### Ukończony robot z kulą burzącą
 
 *Wystąpienia w tej części: ×8 w 5 spotkaniach (poz. 30, 31, 32).*
 
@@ -436,7 +436,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Opis:* Zwykły Wróg
 
-##### Umiejętność: Ładuję… i strzelam (×2)
+##### Umiejętność: Ładowanie… Ognia (×2)
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
@@ -448,13 +448,13 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Obuch |          4 |         +8 |      1 |    1 |
 
-##### Umiejętność: UWAGA, UWAGA: Niestabilność (×2)
+##### Umiejętność: UWAGA, UWAGA: Chwiejność (×2)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Obuch |          5 |         +2 |      2 |    1 |
 
-##### Umiejętność: Wejście w Tryb Obrony (×2)
+##### Umiejętność: Tryb obronny (×2)
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -462,19 +462,19 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Pasywki:**
 
-- **Mechaniczna Mentalność** — Poczytalność jest ustalona na 0.
-- **Uwaga: Niestabilne** — Próg Przełamania tej jednostki rośnie o 50% bardziej, gdy jest objęta efektem Tremor Burst
-- **Uwaga: Delikatne** — Otrzymuje +30% obrażeń od Rozdarcia (zaokrąglone w dół)
-- **Uszkadzalny Tłuczek** — po przejściu w stan Przełamania, nakłada o 1 mniej Wstrząsu i Liczników Wstrząsu
+- **Mechaniczny umysł** — Poczytalność jest ustalona na 0.
+- **Uwaga: chwiejność** — Próg Przełamania tej jednostki rośnie o 50% bardziej, gdy jest objęta efektem Tremor Burst
+- **Uwaga: kruche** — Otrzymuje +30% obrażeń od Rozdarcia (zaokrąglone w dół)
+- **Uszkodzona funkcja wstrząsów** — po przejściu w stan Przełamania, nakłada o 1 mniej Wstrząsu i Liczników Wstrząsu
 
 ### Etap 4-14 · Ampułki Rozkładu 3
 
-- **Fala 1:** Prymitywny Robot z Piłą ×2 (poz. 32); Prymitywny Robot z Kulą Rozbiórkową ×2 (poz. 32)
-- **Fala 2:** Prymitywny Robot z Piłą ×2 (poz. 32); Prymitywny Robot z Kulą Rozbiórkową ×2 (poz. 32); Solidny Robot Zespolony ×1 (poz. 32)
+- **Fala 1:** Prymitywny robot z piłą tarczową ×2 (poz. 32); Prymitywny robot z kulą burzącą ×2 (poz. 32)
+- **Fala 2:** Prymitywny robot z piłą tarczową ×2 (poz. 32); Prymitywny robot z kulą burzącą ×2 (poz. 32); Solidny robot złożony ×1 (poz. 32)
 
-*Opis przy wcześniejszym spotkaniu: Prymitywny Robot z Piłą, Prymitywny Robot z Kulą Rozbiórkową.*
+*Opis przy wcześniejszym spotkaniu: Prymitywny robot z piłą tarczową, Prymitywny robot z kulą burzącą.*
 
-#### Solidny Robot Zespolony
+#### Solidny robot złożony
 
 *Wystąpienia w tej części: ×5 w 4 spotkaniach (poz. 32).*
 
@@ -496,43 +496,43 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Cięcie |          4 |         +8 |      1 |    1 |
 
-##### Umiejętność: Wykryto, Wykryto: Rana (×2)
+##### Umiejętność: WYKRYTO, WYKRYTO: Rana (×2)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Cięcie |          5 |        +10 |      1 |    1 |
 
-##### Umiejętność: Wzmocnienie Drgnięć (×2)
+##### Umiejętność: Wzmocnienie drgań (×2)
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Obuch |          7 |         +5 |      1 |    1 |
 
-##### Umiejętność: Zwalam. (×2)
+##### Umiejętność: Burzę. (×2)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Obuch |          7 |         +9 |      1 |    1 |
 
-##### Umiejętność: Ostrzegam, Ostrzegam: Drgnięcia (×2)
+##### Umiejętność: Chwieje się. UWAGA, UWAGA (×2)
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Obuch |          8 |         +7 |      1 |    1 |
 
-##### Umiejętność: Wykryto Słabość (×2)
+##### Umiejętność: Wykryto lukę (×2)
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Obuch |         20 |         −5 |      1 |    1 |
 
-##### Umiejętność: Wejście w Tryb Obrony (×2)
+##### Umiejętność: Tryb obronny (×2)
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Neutral | obrona: blok |         15 |         +5 |      1 |    1 |
 
-##### Umiejętność: Oddaję przysługę. (×2)
+##### Umiejętność: Pozwól, że się odwdzięczę. (×2)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
@@ -540,48 +540,48 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Pasywki:**
 
-- **Mechaniczna Mentalność** — Poczytalność jest ustalona na 0.
-- **Uwaga: Niestabilne** — Próg Przełamania tej jednostki rośnie o 50% bardziej, gdy jest objęta efektem Tremor Burst
-- **Przegrzanie Funkcji Ataku** — gdy przełamie jednostkę atakiem, zyskuje 3 Wzrost Obrażeń w następnej turze.
-- **Łamliwy Rozłącznik** — po przejściu w stan Przełamania, nakłada o 3 mniej Rozdarcia i Liczników Rozdarcia
-- **Łamliwy Tłuczek** — po przejściu w stan Przełamania, nakłada o 3 mniej Wstrząsu i Liczników Wstrząsu
+- **Mechaniczny umysł** — Poczytalność jest ustalona na 0.
+- **Uwaga: chwiejność** — Próg Przełamania tej jednostki rośnie o 50% bardziej, gdy jest objęta efektem Tremor Burst
+- **Przegrzana funkcja ataku** — gdy przełamie jednostkę atakiem, zyskuje 3 Wzrost Obrażeń w następnej turze.
+- **Zniszczona funkcja rozrywania** — po przejściu w stan Przełamania, nakłada o 3 mniej Rozdarcia i Liczników Rozdarcia
+- **Zniszczona funkcja wstrząsów** — po przejściu w stan Przełamania, nakłada o 3 mniej Wstrząsu i Liczników Wstrząsu
 
 ### Etap 4-16 · Era Ludzkości
 
-- **Fala 1:** Prymitywny Robot z Piłą ×1 (poz. 30); Prymitywny Robot z Kulą Rozbiórkową ×4 (poz. 30)
+- **Fala 1:** Prymitywny robot z piłą tarczową ×1 (poz. 30); Prymitywny robot z kulą burzącą ×4 (poz. 30)
 
-*Opis przy wcześniejszym spotkaniu: Prymitywny Robot z Piłą, Prymitywny Robot z Kulą Rozbiórkową.*
+*Opis przy wcześniejszym spotkaniu: Prymitywny robot z piłą tarczową, Prymitywny robot z kulą burzącą.*
 
 ### Etap 4-17 · Sojusz Wyzwolenia Technologii
 
-- **Fala 1:** Prymitywny Robot z Piłą ×1 (poz. 31); Prymitywny Robot z Kulą Rozbiórkową ×1 (poz. 31); Ukończony Robot z Piłą ×2 (poz. 31); Ukończony Robot z Kulą Rozbiórkową ×1 (poz. 31)
+- **Fala 1:** Prymitywny robot z piłą tarczową ×1 (poz. 31); Prymitywny robot z kulą burzącą ×1 (poz. 31); Ukończony robot z piłą tarczową ×2 (poz. 31); Ukończony robot z kulą burzącą ×1 (poz. 31)
 
-*Opis przy wcześniejszym spotkaniu: Prymitywny Robot z Piłą, Prymitywny Robot z Kulą Rozbiórkową, Ukończony Robot z Piłą, Ukończony Robot z Kulą Rozbiórkową.*
+*Opis przy wcześniejszym spotkaniu: Prymitywny robot z piłą tarczową, Prymitywny robot z kulą burzącą, Ukończony robot z piłą tarczową, Ukończony robot z kulą burzącą.*
 
 ### Etap 4-18 · Wzorowy Pracownik
 
-- **Fala 1:** Prymitywny Robot z Piłą ×1 (poz. 31); Prymitywny Robot z Kulą Rozbiórkową ×1 (poz. 31); Ukończony Robot z Piłą ×1 (poz. 31); Ukończony Robot z Kulą Rozbiórkową ×2 (poz. 31)
+- **Fala 1:** Prymitywny robot z piłą tarczową ×1 (poz. 31); Prymitywny robot z kulą burzącą ×1 (poz. 31); Ukończony robot z piłą tarczową ×1 (poz. 31); Ukończony robot z kulą burzącą ×2 (poz. 31)
 
-*Opis przy wcześniejszym spotkaniu: Prymitywny Robot z Piłą, Prymitywny Robot z Kulą Rozbiórkową, Ukończony Robot z Piłą, Ukończony Robot z Kulą Rozbiórkową.*
+*Opis przy wcześniejszym spotkaniu: Prymitywny robot z piłą tarczową, Prymitywny robot z kulą burzącą, Ukończony robot z piłą tarczową, Ukończony robot z kulą burzącą.*
 
 ### Etap 4-19 · Wzorowy Pracownik 2
 
-- **Fala 1:** Prymitywny Robot z Piłą ×1 (poz. 32); Ukończony Robot z Piłą ×1 (poz. 32); Ukończony Robot z Kulą Rozbiórkową ×2 (poz. 32); Solidny Robot Zespolony ×1 (poz. 32)
+- **Fala 1:** Prymitywny robot z piłą tarczową ×1 (poz. 32); Ukończony robot z piłą tarczową ×1 (poz. 32); Ukończony robot z kulą burzącą ×2 (poz. 32); Solidny robot złożony ×1 (poz. 32)
 
-*Opis przy wcześniejszym spotkaniu: Prymitywny Robot z Piłą, Ukończony Robot z Piłą, Ukończony Robot z Kulą Rozbiórkową, Solidny Robot Zespolony.*
+*Opis przy wcześniejszym spotkaniu: Prymitywny robot z piłą tarczową, Ukończony robot z piłą tarczową, Ukończony robot z kulą burzącą, Solidny robot złożony.*
 
 ### Etap 4-20 · Wzorowy Pracownik 3
 
-- **Fala 1:** Prymitywny Robot z Piłą ×2 (poz. 32); Prymitywny Robot z Kulą Rozbiórkową ×2 (poz. 32)
-- **Fala 2:** Ukończony Robot z Piłą ×2 (poz. 32); Ukończony Robot z Kulą Rozbiórkową ×1 (poz. 32); Solidny Robot Zespolony ×1 (poz. 32); Solidny Robot Zespolony ×1 (poz. 32)
+- **Fala 1:** Prymitywny robot z piłą tarczową ×2 (poz. 32); Prymitywny robot z kulą burzącą ×2 (poz. 32)
+- **Fala 2:** Ukończony robot z piłą tarczową ×2 (poz. 32); Ukończony robot z kulą burzącą ×1 (poz. 32); Solidny robot złożony ×1 (poz. 32); Solidny robot złożony ×1 (poz. 32)
 
-*Opis przy wcześniejszym spotkaniu: Prymitywny Robot z Piłą, Prymitywny Robot z Kulą Rozbiórkową, Ukończony Robot z Piłą, Ukończony Robot z Kulą Rozbiórkową, Solidny Robot Zespolony.*
+*Opis przy wcześniejszym spotkaniu: Prymitywny robot z piłą tarczową, Prymitywny robot z kulą burzącą, Ukończony robot z piłą tarczową, Ukończony robot z kulą burzącą, Solidny robot złożony.*
 
 ### Etap 4-21 · Zdrajca
 
-- **Fala 1:** Dumny Fikser Warsztatu Rosespanner ×1 (poz. 33); Trzęsący Się Fikser Warsztatu Rosespanner ×1 (poz. 33); Trzęsący Się Fikser Warsztatu Rosespanner ×1 (poz. 33); Rep Warsztatu Rosespanner Niko ×1 (poz. 33)
+- **Fala 1:** Dumny Fikser Warsztatu Różany Klucz ×1 (poz. 33); Drżący Fikser Warsztatu Różany Klucz ×1 (poz. 33); Drżący Fikser Warsztatu Różany Klucz ×1 (poz. 33); Szef Warsztatu Różany Klucz Niko ×1 (poz. 33)
 
-#### Dumny Fikser Warsztatu Rosespanner
+#### Dumny Fikser Warsztatu Różany Klucz
 
 *Wystąpienia w tej części: ×8 w 5 spotkaniach (poz. 31, 32, 33) · też jako wsparcie.*
 
@@ -601,13 +601,13 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Opis:* Zwykły Wróg
 
-##### Umiejętność: Zjedz To! (×2)
+##### Umiejętność: Masz, żryj! (×2)
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Obuch |          4 |         +3 |      2 |    1 |
 
-##### Umiejętność: Wzmocnienie Wibracji (×2)
+##### Umiejętność: Wzmocnienie drgań (×2)
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
@@ -619,13 +619,13 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Obuch |          3 |         +3 |      3 |    1 |
 
-##### Umiejętność: Rozkręcanie
+##### Umiejętność: Odpalenie silnika
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Neutral | obrona: blok |          4 |         +4 |      1 |    1 |
 
-#### Trzęsący Się Fikser Warsztatu Rosespanner
+#### Drżący Fikser Warsztatu Różany Klucz
 
 *Wystąpienia w tej części: ×9 w 5 spotkaniach (poz. 31, 32, 33) · też jako wsparcie.*
 
@@ -645,31 +645,31 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Opis:* Zwykły Wróg
 
-##### Umiejętność: Narastające Tarcie (×2)
+##### Umiejętność: Przyspieszenie tarcia (×2)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Cięcie |          3 |         +3 |      3 |    1 |
 
-##### Umiejętność: Zmielę Cię! (×2)
+##### Umiejętność: Zmielę cię! (×2)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Cięcie |          3 |         +8 |      1 |    1 |
 
-##### Umiejętność: Trzęs-Trzęs (×2)
+##### Umiejętność: Trzęsiu-drżu (×2)
 
 | Poz. | Grzech   | Typ    | Moc bazowa |        Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ----------------: | -----: | ---: |
 |    1 | Lenistwo | Cięcie |          3 | +1 / +1 / +1 / +2 |      4 |    1 |
 
-##### Umiejętność: Rozkręcanie
+##### Umiejętność: Odpalenie silnika
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Neutral | obrona: blok |          4 |         +4 |      1 |    1 |
 
-#### Rep Warsztatu Rosespanner Niko
+#### Szef Warsztatu Różany Klucz Niko
 
 *Wystąpienia w tej części: ×2 w 2 spotkaniach (poz. 33) · też jako wsparcie.*
 
@@ -689,43 +689,43 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Opis:* Wróg-Boss
 
-##### Umiejętność: Proszę Się Odsunąć! (×2)
+##### Umiejętność: Proszę się odsunąć! (×2)
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Obuch |          5 |         +6 |      1 |    1 |
 
-##### Umiejętność: Będzie Chwiejnie! (×2)
+##### Umiejętność: Trochę zadudni! (×2)
 
 | Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Obuch |          3 |         +3 |      3 |    1 |
 
-##### Umiejętność: Mocne Wzmocnienie (×2)
+##### Umiejętność: Silne wzmocnienie (×2)
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Obuch |          6 |         +8 |      1 |    1 |
 
-##### Umiejętność: Konwersja Wibracji
+##### Umiejętność: Przemiana drgań
 
 | Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Obuch |          3 |         +4 |      3 |    1 |
 
-##### Umiejętność: Kompresja Wibracji
+##### Umiejętność: Ściśnięcie drgań
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          6 |         +2 |      3 |    1 |
 
-##### Umiejętność: Podbijmy Stawkę
+##### Umiejętność: Zagrajmy o całą pulę
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Obuch |         20 |         −8 |      1 |    1 |
 
-##### Umiejętność: Ostatnie Rozgrzanie
+##### Umiejętność: Ostatnia rozgrzewka
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -733,24 +733,24 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Pasywki:**
 
-- **Klucz w Ruch** — zyskuje Resonant w liczbie równej liczbie monet, które trafiły jako Awers w ciągu tury. (maks. 10)
-- **Szef Warsztatu Rosespanner** — nakłada o więcej Wstrząsu w zależności od liczby sojuszników, którzy zginęli w tej fali
-- **Chyba Zostałem Ostatni** — gdy zostanie sam, co turę zyskuje 1 Resonant i 1 Synchronizację Wstrząsu.
-- **Nie Mam Wyboru** — gdy zostanie sam, oznacza jako cel jednostkę, która ostatnia zaatakowała tę jednostkę, w następnej turze.
+- **Klucz w ruch** — zyskuje Resonant w liczbie równej liczbie monet, które trafiły jako Awers w ciągu tury. (maks. 10)
+- **Szef Warsztatu Różany Klucz** — nakłada o więcej Wstrząsu w zależności od liczby sojuszników, którzy zginęli w tej fali
+- **To już koniec?** — gdy zostanie sam, co turę zyskuje 1 Resonant i 1 Synchronizację Wstrząsu.
+- **Nie ma wyjścia** — gdy zostanie sam, oznacza jako cel jednostkę, która ostatnia zaatakowała tę jednostkę, w następnej turze.
 
 ### Etap 4-22 · Zdrajca 2
 
-- **Fala 1:** Dumny Fikser Warsztatu Rosespanner ×2 (poz. 31); Trzęsący Się Fikser Warsztatu Rosespanner ×2 (poz. 31)
+- **Fala 1:** Dumny Fikser Warsztatu Różany Klucz ×2 (poz. 31); Drżący Fikser Warsztatu Różany Klucz ×2 (poz. 31)
 
-*Opis przy wcześniejszym spotkaniu: Dumny Fikser Warsztatu Rosespanner, Trzęsący Się Fikser Warsztatu Rosespanner.*
+*Opis przy wcześniejszym spotkaniu: Dumny Fikser Warsztatu Różany Klucz, Drżący Fikser Warsztatu Różany Klucz.*
 
 ### Etap 4-23 · Zdrajca 3
 
-- **Fala 1:** Pewny Siebie Fikser Warsztatu Rosespanner ×1 (poz. 31); Dumny Fikser Warsztatu Rosespanner ×1 (poz. 31); Trzęsący Się Fikser Warsztatu Rosespanner ×1 (poz. 31); Dumny Fikser Warsztatu Rosespanner ×1 (poz. 31); Trzęsący Się Fikser Warsztatu Rosespanner ×1 (poz. 31)
+- **Fala 1:** Pewny siebie Fikser Warsztatu Różany Klucz ×1 (poz. 31); Dumny Fikser Warsztatu Różany Klucz ×1 (poz. 31); Drżący Fikser Warsztatu Różany Klucz ×1 (poz. 31); Dumny Fikser Warsztatu Różany Klucz ×1 (poz. 31); Drżący Fikser Warsztatu Różany Klucz ×1 (poz. 31)
 
-*Opis przy wcześniejszym spotkaniu: Dumny Fikser Warsztatu Rosespanner, Trzęsący Się Fikser Warsztatu Rosespanner.*
+*Opis przy wcześniejszym spotkaniu: Dumny Fikser Warsztatu Różany Klucz, Drżący Fikser Warsztatu Różany Klucz.*
 
-#### Pewny Siebie Fikser Warsztatu Rosespanner
+#### Pewny siebie Fikser Warsztatu Różany Klucz
 
 *Wystąpienia w tej części: ×5 w 3 spotkaniach (poz. 31, 32, 33) · też jako wsparcie.*
 
@@ -770,25 +770,25 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Opis:* Zwykły Wróg
 
-##### Umiejętność: Zakręci Ci w Głowie (×2)
+##### Umiejętność: Zakręci ci się w głowie (×2)
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Obuch |          4 |         +5 |      1 |    1 |
 
-##### Umiejętność: Przyspieszenie Wibracji (×2)
+##### Umiejętność: Przyspieszenie drgań (×2)
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Obuch |          4 |         +5 |      1 |    1 |
 
-##### Umiejętność: To Koniec! (×2)
+##### Umiejętność: Na koniec! (×2)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Obuch |          5 |         +5 |      2 |    1 |
 
-##### Umiejętność: Rozkręcanie
+##### Umiejętność: Odpalenie silnika
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -796,21 +796,21 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 ### Etap 4-24 · Zdrajca 4
 
-- **Fala 1:** Pewny Siebie Fikser Warsztatu Rosespanner ×1 (poz. 32); Dumny Fikser Warsztatu Rosespanner ×1 (poz. 32); Trzęsący Się Fikser Warsztatu Rosespanner ×1 (poz. 32); Solidny Robot Zespolony ×1 (poz. 32)
+- **Fala 1:** Pewny siebie Fikser Warsztatu Różany Klucz ×1 (poz. 32); Dumny Fikser Warsztatu Różany Klucz ×1 (poz. 32); Drżący Fikser Warsztatu Różany Klucz ×1 (poz. 32); Solidny robot złożony ×1 (poz. 32)
 
-*Opis przy wcześniejszym spotkaniu: Pewny Siebie Fikser Warsztatu Rosespanner, Dumny Fikser Warsztatu Rosespanner, Trzęsący Się Fikser Warsztatu Rosespanner, Solidny Robot Zespolony.*
+*Opis przy wcześniejszym spotkaniu: Pewny siebie Fikser Warsztatu Różany Klucz, Dumny Fikser Warsztatu Różany Klucz, Drżący Fikser Warsztatu Różany Klucz, Solidny robot złożony.*
 
 ### Etap 4-25 · Zdrajca 5
 
-- **Fala 1:** Pewny Siebie Fikser Warsztatu Rosespanner ×2 (poz. 33); Dumny Fikser Warsztatu Rosespanner ×1 (poz. 33); Trzęsący Się Fikser Warsztatu Rosespanner ×1 (poz. 33); Pewny Siebie Fikser Warsztatu Rosespanner ×1 (poz. 33) (wsparcie); Dumny Fikser Warsztatu Rosespanner ×1 (poz. 33) (wsparcie); Trzęsący Się Fikser Warsztatu Rosespanner ×1 (poz. 33) (wsparcie); Rep Warsztatu Rosespanner Niko ×1 (poz. 33) (wsparcie)
+- **Fala 1:** Pewny siebie Fikser Warsztatu Różany Klucz ×2 (poz. 33); Dumny Fikser Warsztatu Różany Klucz ×1 (poz. 33); Drżący Fikser Warsztatu Różany Klucz ×1 (poz. 33); Pewny siebie Fikser Warsztatu Różany Klucz ×1 (poz. 33) (wsparcie); Dumny Fikser Warsztatu Różany Klucz ×1 (poz. 33) (wsparcie); Drżący Fikser Warsztatu Różany Klucz ×1 (poz. 33) (wsparcie); Szef Warsztatu Różany Klucz Niko ×1 (poz. 33) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Pewny Siebie Fikser Warsztatu Rosespanner, Dumny Fikser Warsztatu Rosespanner, Trzęsący Się Fikser Warsztatu Rosespanner, Rep Warsztatu Rosespanner Niko.*
+*Opis przy wcześniejszym spotkaniu: Pewny siebie Fikser Warsztatu Różany Klucz, Dumny Fikser Warsztatu Różany Klucz, Drżący Fikser Warsztatu Różany Klucz, Szef Warsztatu Różany Klucz Niko.*
 
 ### Etap 4-30 · Gwiazdozbiory
 
-- **Fala 1:** Przerażony Strażnik Punktu Kontrolnego K Corp. ×2 (poz. 29); Skamieniały Strażnik Punktu Kontrolnego K Corp. ×1 (poz. 29); Zhakowany Dron Regeneracyjny K Corp. ×1 (poz. 29)
+- **Fala 1:** Przerażony ochroniarz punktu kontrolnego K Corp. ×2 (poz. 29); Skamieniały ochroniarz punktu kontrolnego K Corp. ×1 (poz. 29); Zhakowany dron regeneracyjny K Corp. ×1 (poz. 29)
 
-#### Przerażony Strażnik Punktu Kontrolnego K Corp.
+#### Przerażony ochroniarz punktu kontrolnego K Corp.
 
 *Wystąpienia w tej części: ×5 w 3 spotkaniach (poz. 29, 30, 33).*
 
@@ -836,19 +836,19 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Obuch |          3 |         +2 |      3 |    1 |
 
-##### Umiejętność: Stłumienie
+##### Umiejętność: Pacyfikacja
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Obuch |          5 |         +8 |      1 |    1 |
 
-##### Umiejętność: Aktywacja Pocisków HP
+##### Umiejętność: Aktywacja pocisków HP
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Neutral | obrona: blok |         10 |        +10 |      1 |    1 |
 
-##### Umiejętność: Unieszkodliwienie Celu
+##### Umiejętność: Obezwładnienie celu
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
@@ -858,9 +858,9 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 - **Pociski HP** — na początku tury przywraca 15 HP
 przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
-- **Urządzenie Grozy** — gdy sojusznik atakuje innego sojusznika, zadaje 3 obrażeń Poczytalności
+- **Urządzenie grozy** — gdy sojusznik atakuje innego sojusznika, zadaje 3 obrażeń Poczytalności
 
-#### Skamieniały Strażnik Punktu Kontrolnego K Corp.
+#### Skamieniały ochroniarz punktu kontrolnego K Corp.
 
 *Wystąpienia w tej części: ×2 w 2 spotkaniach (poz. 29, 33).*
 
@@ -880,13 +880,13 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 *Opis:* Zwykły Wróg
 
-##### Umiejętność: Aktywacja Pocisków HP (×3)
+##### Umiejętność: Aktywacja pocisków HP (×3)
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Neutral | obrona: blok |         10 |        +10 |      1 |    1 |
 
-##### Umiejętność: Defend
+##### Umiejętność: Osłona
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
@@ -902,9 +902,9 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 - **Pociski HP** — na początku tury przywraca 15 HP
 przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
-- **Urządzenie Grozy** — gdy sojusznik atakuje innego sojusznika, zadaje 3 obrażeń Poczytalności
+- **Urządzenie grozy** — gdy sojusznik atakuje innego sojusznika, zadaje 3 obrażeń Poczytalności
 
-#### Zhakowany Dron Regeneracyjny K Corp.
+#### Zhakowany dron regeneracyjny K Corp.
 
 *Wystąpienia w tej części: ×5 w 5 spotkaniach (poz. 29, 30, 31).*
 
@@ -920,25 +920,25 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 *Opis:* Zwykły Wróg
 
-##### Umiejętność: Podaję Ampułkę HP. (×2)
+##### Umiejętność: Podaję ampułkę HP. (×2)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Kłucie |         15 |         +5 |      1 |    1 |
 
-##### Umiejętność: Podaję Ampułkę Obrony. (×2)
+##### Umiejętność: Podaję ampułkę ochronną. (×2)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Kłucie |          1 |         +1 |      1 |    1 |
 
-##### Umiejętność: Wystrzał Ampułki Rozpadu, Wystrzał (×2)
+##### Umiejętność: Wystrzał ampułki rozkładu, wystrzał (×2)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |          4 |         +6 |      1 |    1 |
 
-##### Umiejętność: Rozpoczynam manewr uniku. (×2)
+##### Umiejętność: Manewr unikowy. (×2)
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -946,17 +946,17 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Mechaniczna Mentalność** — Poczytalność jest ustalona na 0.
-- **Uwaga: Niestabilne** — Próg Przełamania tej jednostki rośnie o 50% bardziej, gdy jest objęta efektem Tremor Burst
-- **Uwaga: Delikatne** — Otrzymuje +30% obrażeń od Rozdarcia (zaokrąglone w dół)
+- **Mechaniczny umysł** — Poczytalność jest ustalona na 0.
+- **Uwaga: chwiejność** — Próg Przełamania tej jednostki rośnie o 50% bardziej, gdy jest objęta efektem Tremor Burst
+- **Uwaga: kruche** — Otrzymuje +30% obrażeń od Rozdarcia (zaokrąglone w dół)
 
 ### Etap 4-31 · Przejęcie
 
-- **Fala 1:** Przerażony Strażnik Punktu Kontrolnego K Corp. ×2 (poz. 30); Zaniepokojony Pracownik 1. Klasy K Corp. ×1 (poz. 30); Zhakowany Dron Regeneracyjny K Corp. ×1 (poz. 30)
+- **Fala 1:** Przerażony ochroniarz punktu kontrolnego K Corp. ×2 (poz. 30); Zaniepokojony pracownik 1. klasy K Corp. ×1 (poz. 30); Zhakowany dron regeneracyjny K Corp. ×1 (poz. 30)
 
-*Opis przy wcześniejszym spotkaniu: Przerażony Strażnik Punktu Kontrolnego K Corp., Zhakowany Dron Regeneracyjny K Corp..*
+*Opis przy wcześniejszym spotkaniu: Przerażony ochroniarz punktu kontrolnego K Corp., Zhakowany dron regeneracyjny K Corp..*
 
-#### Zaniepokojony Pracownik 1. Klasy K Corp.
+#### Zaniepokojony pracownik 1. klasy K Corp.
 
 *Wystąpienia w tej części: ×14 w 8 spotkaniach (poz. 30, 31, 32, 33).*
 
@@ -976,13 +976,13 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 *Opis:* Zwykły Wróg
 
-##### Umiejętność: Pauza! Stój! (×3)
+##### Umiejętność: Stać! Stój! (×3)
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Obuch |          4 |         +6 |      1 |    1 |
 
-##### Umiejętność: Proszę Zatrzymać Się!
+##### Umiejętność: Proszę się zatrzymać!
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
@@ -994,7 +994,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Obuch |          5 |         +7 |      1 |    1 |
 
-##### Umiejętność: Zajmuję Osłonę!
+##### Umiejętność: Kryję się!
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -1004,15 +1004,15 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 - **Pociski HP** — na początku tury przywraca 15 HP
 przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
-- **Urządzenie Grozy** — gdy sojusznik atakuje innego sojusznika, zadaje 3 obrażeń Poczytalności
+- **Urządzenie grozy** — gdy sojusznik atakuje innego sojusznika, zadaje 3 obrażeń Poczytalności
 
 ### Etap 4-32 · Przejęcie 2
 
-- **Fala 1:** Zastraszony Pracownik 1. Klasy K Corp. ×4 (poz. 30); Zhakowany Dron Regeneracyjny K Corp. ×1 (poz. 30)
+- **Fala 1:** Zastraszony pracownik 1. klasy K Corp. ×4 (poz. 30); Zhakowany dron regeneracyjny K Corp. ×1 (poz. 30)
 
-*Opis przy wcześniejszym spotkaniu: Zhakowany Dron Regeneracyjny K Corp..*
+*Opis przy wcześniejszym spotkaniu: Zhakowany dron regeneracyjny K Corp..*
 
-#### Zastraszony Pracownik 1. Klasy K Corp.
+#### Zastraszony pracownik 1. klasy K Corp.
 
 *Wystąpienia w tej części: ×10 w 4 spotkaniach (poz. 30, 32, 33).*
 
@@ -1032,25 +1032,25 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 *Opis:* Zwykły Wróg
 
-##### Umiejętność: Powstrzymać Intruza (×3)
+##### Umiejętność: Zatrzymać intruza (×3)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Cięcie |          4 |         +6 |      1 |    1 |
 
-##### Umiejętność: Wstęp Wzbroniony
+##### Umiejętność: Wstęp wzbroniony
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Cięcie |          6 |         +6 |      1 |    1 |
 
-##### Umiejętność: Blokada Wejścia
+##### Umiejętność: Odcięcie wejścia
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Cięcie |          5 |         +4 |      2 |    1 |
 
-##### Umiejętność: Krycie, Krycie!
+##### Umiejętność: Kryć się, kryć!
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -1060,13 +1060,13 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 - **Pociski HP** — na początku tury przywraca 15 HP
 przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
-- **Urządzenie Grozy** — gdy sojusznik atakuje innego sojusznika, zadaje 3 obrażeń Poczytalności
+- **Urządzenie grozy** — gdy sojusznik atakuje innego sojusznika, zadaje 3 obrażeń Poczytalności
 
 ### Etap 4-33 · Bystrzy Złoczyńcy
 
-- **Fala 1:** Lobotomy E.G.O::Chlupotanie ×1 (poz. 31); Lobotomy E.G.O::Czerwone Prześcieradło ×1 (poz. 31); Lobotomy E.G.O::Chlupotanie ×1 (poz. 31); Lobotomy E.G.O::Czerwone Prześcieradło ×1 (poz. 31); Lobotomy E.G.O::Czerwone Prześcieradło ×1 (poz. 31)
+- **Fala 1:** Lobotomy E.G.O::Chlupot ×1 (poz. 31); Lobotomy E.G.O::Czerwony Arkusz ×1 (poz. 31); Lobotomy E.G.O::Chlupot ×1 (poz. 31); Lobotomy E.G.O::Czerwony Arkusz ×1 (poz. 31); Lobotomy E.G.O::Czerwony Arkusz ×1 (poz. 31)
 
-#### Lobotomy E.G.O::Chlupotanie
+#### Lobotomy E.G.O::Chlupot
 
 *Wystąpienia w tej części: ×8 w 4 spotkaniach (poz. 31, 32).*
 
@@ -1087,31 +1087,31 @@ Po zakończeniu 3. tury ucieka z walki
 
 *Opis:* Zwykły Wróg
 
-##### Umiejętność: Płyn Stłumienia (×2)
+##### Umiejętność: Płyn obezwładniający (×2)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Obuch |          4 |         +7 |      1 |    1 |
 
-##### Umiejętność: Płyn Wybuchowy (×2)
+##### Umiejętność: Wybuchowy płyn (×2)
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Obuch |          3 |         +7 |      1 |    1 |
 
-##### Umiejętność: Chwiejny Płyn (×2)
+##### Umiejętność: Chlupoczący płyn (×2)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Obuch |          5 |         +3 |      2 |    1 |
 
-##### Umiejętność: Płynna Osłona (×2)
+##### Umiejętność: Płynna osłona (×2)
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Neutral | obrona: blok |          6 |         +5 |      1 |    1 |
 
-#### Lobotomy E.G.O::Czerwone Prześcieradło
+#### Lobotomy E.G.O::Czerwony Arkusz
 
 *Wystąpienia w tej części: ×8 w 4 spotkaniach (poz. 31, 32).*
 
@@ -1131,25 +1131,25 @@ Po zakończeniu 3. tury ucieka z walki
 
 *Opis:* Zwykły Wróg
 
-##### Umiejętność: Raniąca Klątwa (×2)
+##### Umiejętność: Klątwa ranienia (×2)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          4 |         +7 |      1 |    1 |
 
-##### Umiejętność: Rozrastająca Się Klątwa (×2)
+##### Umiejętność: Mnożąca się klątwa (×2)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          4 |         +3 |      2 |    1 |
 
-##### Umiejętność: Rozwarta Rana (×2)
+##### Umiejętność: Rozwarta rana (×2)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Talizman Obrony (×2)
+##### Umiejętność: Talizman obronny (×2)
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -1157,17 +1157,17 @@ Po zakończeniu 3. tury ucieka z walki
 
 ### Etap 4-34 · Bystrzy Złoczyńcy 2
 
-- **Fala 1:** Lobotomy E.G.O::Chlupotanie ×1 (poz. 31); Lobotomy E.G.O::Czerwone Prześcieradło ×1 (poz. 31); Lobotomy E.G.O::Chlupotanie ×1 (poz. 31); Lobotomy E.G.O::Czerwone Prześcieradło ×1 (poz. 31); Lobotomy E.G.O::Czerwone Prześcieradło ×1 (poz. 31)
+- **Fala 1:** Lobotomy E.G.O::Chlupot ×1 (poz. 31); Lobotomy E.G.O::Czerwony Arkusz ×1 (poz. 31); Lobotomy E.G.O::Chlupot ×1 (poz. 31); Lobotomy E.G.O::Czerwony Arkusz ×1 (poz. 31); Lobotomy E.G.O::Czerwony Arkusz ×1 (poz. 31)
 
-*Opis przy wcześniejszym spotkaniu: Lobotomy E.G.O::Chlupotanie, Lobotomy E.G.O::Czerwone Prześcieradło.*
+*Opis przy wcześniejszym spotkaniu: Lobotomy E.G.O::Chlupot, Lobotomy E.G.O::Czerwony Arkusz.*
 
 ### Etap 4-35 · Pilne Wezwanie
 
-- **Fala 1:** Lobotomy E.G.O::Chlupotanie ×1 (poz. 32); Lobotomy E.G.O::Chlupotanie ×1 (poz. 32); Lobotomy E.G.O::Czerwone Prześcieradło ×1 (poz. 32); Lobotomy E.G.O::Czerwone Prześcieradło (wariant 2) ×1 (poz. 32); Lobotomy E.G.O::Czerwone Prześcieradło (wariant 2) ×1 (poz. 32)
+- **Fala 1:** Lobotomy E.G.O::Chlupot ×1 (poz. 32); Lobotomy E.G.O::Chlupot ×1 (poz. 32); Lobotomy E.G.O::Czerwony Arkusz ×1 (poz. 32); Lobotomy E.G.O::Czerwony Arkusz (wariant 2) ×1 (poz. 32); Lobotomy E.G.O::Czerwony Arkusz (wariant 2) ×1 (poz. 32)
 
-*Opis przy wcześniejszym spotkaniu: Lobotomy E.G.O::Chlupotanie, Lobotomy E.G.O::Czerwone Prześcieradło.*
+*Opis przy wcześniejszym spotkaniu: Lobotomy E.G.O::Chlupot, Lobotomy E.G.O::Czerwony Arkusz.*
 
-#### Lobotomy E.G.O::Czerwone Prześcieradło (wariant 2)
+#### Lobotomy E.G.O::Czerwony Arkusz (wariant 2)
 
 *Wystąpienia w tej części: ×17 w 7 spotkaniach (poz. 32, 33, 34) · też jako wsparcie.*
 
@@ -1187,31 +1187,31 @@ Po zakończeniu 3. tury ucieka z walki
 
 *Opis:* Zwykły Wróg
 
-##### Umiejętność: Raniąca Klątwa (×2)
+##### Umiejętność: Klątwa ranienia (×2)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          4 |         +7 |      1 |    1 |
 
-##### Umiejętność: Rozrastająca Się Klątwa (×2)
+##### Umiejętność: Mnożąca się klątwa (×2)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          5 |         +3 |      2 |    1 |
 
-##### Umiejętność: Spętająca Klątwa (×2)
+##### Umiejętność: Klątwa pętania (×2)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          6 |         +3 |      2 |    1 |
 
-##### Umiejętność: Wyeksponowana Rana
+##### Umiejętność: Uwydatniona rana
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          3 |         +3 |      3 |    1 |
 
-##### Umiejętność: Talizman Obrony
+##### Umiejętność: Talizman obronny
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -1219,11 +1219,11 @@ Po zakończeniu 3. tury ucieka z walki
 
 ### Etap 4-36 · Pilne Wezwanie 2
 
-- **Fala 1:** Lobotomy E.G.O::Chlupotanie ×1 (poz. 32); Lobotomy E.G.O::Chlupotanie ×1 (poz. 32); Lobotomy E.G.O::Czerwone Prześcieradło ×1 (poz. 32); Lobotomy E.G.O::Chlupotanie (wariant 2) ×1 (poz. 32); Lobotomy E.G.O::Chlupotanie (wariant 2) ×1 (poz. 32)
+- **Fala 1:** Lobotomy E.G.O::Chlupot ×1 (poz. 32); Lobotomy E.G.O::Chlupot ×1 (poz. 32); Lobotomy E.G.O::Czerwony Arkusz ×1 (poz. 32); Lobotomy E.G.O::Chlupot (wariant 2) ×1 (poz. 32); Lobotomy E.G.O::Chlupot (wariant 2) ×1 (poz. 32)
 
-*Opis przy wcześniejszym spotkaniu: Lobotomy E.G.O::Chlupotanie, Lobotomy E.G.O::Czerwone Prześcieradło.*
+*Opis przy wcześniejszym spotkaniu: Lobotomy E.G.O::Chlupot, Lobotomy E.G.O::Czerwony Arkusz.*
 
-#### Lobotomy E.G.O::Chlupotanie (wariant 2)
+#### Lobotomy E.G.O::Chlupot (wariant 2)
 
 *Wystąpienia w tej części: ×18 w 7 spotkaniach (poz. 32, 33, 34) · też jako wsparcie.*
 
@@ -1243,25 +1243,25 @@ Po zakończeniu 3. tury ucieka z walki
 
 *Opis:* Zwykły Wróg
 
-##### Umiejętność: Płyn Stłumienia (×2)
+##### Umiejętność: Płyn obezwładniający (×2)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Obuch |          3 |         +7 |      1 |    1 |
 
-##### Umiejętność: Płyn Wybuchowy (×2)
+##### Umiejętność: Wybuchowy płyn (×2)
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Obuch |          4 |         +7 |      1 |    1 |
 
-##### Umiejętność: Chwiejny Płyn (×2)
+##### Umiejętność: Chlupoczący płyn (×2)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Obuch |          5 |         +3 |      2 |    1 |
 
-##### Umiejętność: Płynna Osłona
+##### Umiejętność: Płynna osłona
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -1269,22 +1269,22 @@ Po zakończeniu 3. tury ucieka z walki
 
 **Pasywki:**
 
-- **Pijaństwo** — przy 5 Uniesienia, zyskuje 5 Pijackiego Nastroju.
-- **Lekarstwo na Kaca** — przy 5 Pijackiego Nastroju, używa Umiejętności obrony.
+- **Upojenie** — przy 5 Uniesienia, zyskuje 5 Pijackiego Nastroju.
+- **Lek na kaca** — przy 5 Pijackiego Nastroju, używa Umiejętności obrony.
 
 ### Etap 4-37 · Pilne Wezwanie 3
 
-- **Fala 1:** Lobotomy E.G.O::Chlupotanie (wariant 2) ×2 (poz. 33); Lobotomy E.G.O::Czerwone Prześcieradło (wariant 2) ×3 (poz. 33)
+- **Fala 1:** Lobotomy E.G.O::Chlupot (wariant 2) ×2 (poz. 33); Lobotomy E.G.O::Czerwony Arkusz (wariant 2) ×3 (poz. 33)
 
-*Opis przy wcześniejszym spotkaniu: Lobotomy E.G.O::Chlupotanie (wariant 2), Lobotomy E.G.O::Czerwone Prześcieradło (wariant 2).*
+*Opis przy wcześniejszym spotkaniu: Lobotomy E.G.O::Chlupot (wariant 2), Lobotomy E.G.O::Czerwony Arkusz (wariant 2).*
 
 ### Etap 4-38 · Świetlana Przeszłość
 
-- **Fala 1:** Skrępowany Strażnik Punktu Kontrolnego K Corp. ×2 (poz. 31); Zaniepokojony Pracownik 1. Klasy K Corp. ×2 (poz. 31); Zhakowany Dron Regeneracyjny K Corp. ×1 (poz. 31)
+- **Fala 1:** Strachliwy ochroniarz punktu kontrolnego K Corp. ×2 (poz. 31); Zaniepokojony pracownik 1. klasy K Corp. ×2 (poz. 31); Zhakowany dron regeneracyjny K Corp. ×1 (poz. 31)
 
-*Opis przy wcześniejszym spotkaniu: Zaniepokojony Pracownik 1. Klasy K Corp., Zhakowany Dron Regeneracyjny K Corp..*
+*Opis przy wcześniejszym spotkaniu: Zaniepokojony pracownik 1. klasy K Corp., Zhakowany dron regeneracyjny K Corp..*
 
-#### Skrępowany Strażnik Punktu Kontrolnego K Corp.
+#### Strachliwy ochroniarz punktu kontrolnego K Corp.
 
 *Wystąpienia w tej części: ×6 w 3 spotkaniach (poz. 31, 32).*
 
@@ -1304,19 +1304,19 @@ Po zakończeniu 3. tury ucieka z walki
 
 *Opis:* Zwykły Wróg
 
-##### Umiejętność: Aktywacja Pocisków HP (×2)
+##### Umiejętność: Aktywacja pocisków HP (×2)
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Neutral | obrona: blok |         10 |        +10 |      1 |    1 |
 
-##### Umiejętność: Powstrzymanie (×2)
+##### Umiejętność: Zapora (×2)
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Obuch |          6 |         +2 |      2 |    1 |
 
-##### Umiejętność: Unieszkodliwienie Celu
+##### Umiejętność: Obezwładnienie celu
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
@@ -1326,21 +1326,21 @@ Po zakończeniu 3. tury ucieka z walki
 
 - **Pociski HP** — na początku tury przywraca 15 HP
 przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
-- **Urządzenie Grozy** — gdy sojusznik atakuje innego sojusznika, zadaje 3 obrażeń Poczytalności
+- **Urządzenie grozy** — gdy sojusznik atakuje innego sojusznika, zadaje 3 obrażeń Poczytalności
 
 ### Etap 4-39 · Świetlana Przeszłość 2
 
-- **Fala 1:** Skrępowany Strażnik Punktu Kontrolnego K Corp. ×2 (poz. 31); Zaniepokojony Pracownik 1. Klasy K Corp. ×2 (poz. 31); Zhakowany Dron Regeneracyjny K Corp. ×1 (poz. 31)
+- **Fala 1:** Strachliwy ochroniarz punktu kontrolnego K Corp. ×2 (poz. 31); Zaniepokojony pracownik 1. klasy K Corp. ×2 (poz. 31); Zhakowany dron regeneracyjny K Corp. ×1 (poz. 31)
 
-*Opis przy wcześniejszym spotkaniu: Skrępowany Strażnik Punktu Kontrolnego K Corp., Zaniepokojony Pracownik 1. Klasy K Corp., Zhakowany Dron Regeneracyjny K Corp..*
+*Opis przy wcześniejszym spotkaniu: Strachliwy ochroniarz punktu kontrolnego K Corp., Zaniepokojony pracownik 1. klasy K Corp., Zhakowany dron regeneracyjny K Corp..*
 
 ### Etap 4-40 · Świetlana Przeszłość 3
 
-- **Fala 1:** Skrępowany Strażnik Punktu Kontrolnego K Corp. ×2 (poz. 32); Zaniepokojony Pracownik 1. Klasy K Corp. ×2 (poz. 32); Zhakowany Dron Regeneracyjny K Corp. (wariant 2) ×1 (poz. 32)
+- **Fala 1:** Strachliwy ochroniarz punktu kontrolnego K Corp. ×2 (poz. 32); Zaniepokojony pracownik 1. klasy K Corp. ×2 (poz. 32); Zhakowany dron regeneracyjny K Corp. (wariant 2) ×1 (poz. 32)
 
-*Opis przy wcześniejszym spotkaniu: Skrępowany Strażnik Punktu Kontrolnego K Corp., Zaniepokojony Pracownik 1. Klasy K Corp..*
+*Opis przy wcześniejszym spotkaniu: Strachliwy ochroniarz punktu kontrolnego K Corp., Zaniepokojony pracownik 1. klasy K Corp..*
 
-#### Zhakowany Dron Regeneracyjny K Corp. (wariant 2)
+#### Zhakowany dron regeneracyjny K Corp. (wariant 2)
 
 *Wystąpienia w tej części: ×4 w 4 spotkaniach (poz. 32, 33).*
 
@@ -1356,43 +1356,43 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 *Opis:* Zwykły Wróg
 
-##### Umiejętność: Podaję Ampułkę HP. (×2)
+##### Umiejętność: Podaję ampułkę HP. (×2)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Kłucie |         15 |         +5 |      1 |    1 |
 
-##### Umiejętność: Podaję Ampułkę Obrony. (×2)
+##### Umiejętność: Podaję ampułkę ochronną. (×2)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Kłucie |          1 |         +1 |      1 |    1 |
 
-##### Umiejętność: Awaryjny Wystrzał Ampułki Rozpadu (×2)
+##### Umiejętność: Awaryjny wystrzał ampułki rozkładu (×2)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |          5 |         +6 |      1 |    1 |
 
-##### Umiejętność: Ujawniam słabość, słabość. (×2)
+##### Umiejętność: Słaby punkt, odsłaniam słaby punkt. (×2)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |          3 |         +2 |      4 |    1 |
 
-##### Umiejętność: Proszę dalej walczyć. (×2)
+##### Umiejętność: Proszę walczyć dalej. (×2)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |          3 |         +1 |      1 |    1 |
 
-##### Umiejętność: Proszę nie żałować sił. (×2)
+##### Umiejętność: Proszę się nie oszczędzać. (×2)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |          3 |         +1 |      1 |    1 |
 
-##### Umiejętność: Odstępuję. (×2)
+##### Umiejętność: Wycofuję się. (×2)
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -1400,29 +1400,29 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Mechaniczna Mentalność** — Poczytalność jest ustalona na 0.
-- **Uwaga: Niestabilne** — Próg Przełamania tej jednostki rośnie o 50% bardziej, gdy jest objęta efektem Tremor Burst
-- **Uwaga: Delikatne** — Otrzymuje +30% obrażeń od Rozdarcia (zaokrąglone w dół)
+- **Mechaniczny umysł** — Poczytalność jest ustalona na 0.
+- **Uwaga: chwiejność** — Próg Przełamania tej jednostki rośnie o 50% bardziej, gdy jest objęta efektem Tremor Burst
+- **Uwaga: kruche** — Otrzymuje +30% obrażeń od Rozdarcia (zaokrąglone w dół)
 
 ### Etap 4-41 · Klasa 1.
 
-- **Fala 1:** Zastraszony Pracownik 1. Klasy K Corp. ×2 (poz. 33); Zaniepokojony Pracownik 1. Klasy K Corp. ×1 (poz. 33); Zhakowany Dron Regeneracyjny K Corp. (wariant 2) ×1 (poz. 33); Lobotomy E.G.O::Chlupotanie (wariant 2) ×1 (poz. 33) (wsparcie); Lobotomy E.G.O::Czerwone Prześcieradło (wariant 2) ×1 (poz. 33) (wsparcie); Lobotomy E.G.O::Chlupotanie (wariant 2) ×1 (poz. 33) (wsparcie); Lobotomy E.G.O::Czerwone Prześcieradło (wariant 2) ×1 (poz. 33) (wsparcie)
+- **Fala 1:** Zastraszony pracownik 1. klasy K Corp. ×2 (poz. 33); Zaniepokojony pracownik 1. klasy K Corp. ×1 (poz. 33); Zhakowany dron regeneracyjny K Corp. (wariant 2) ×1 (poz. 33); Lobotomy E.G.O::Chlupot (wariant 2) ×1 (poz. 33) (wsparcie); Lobotomy E.G.O::Czerwony Arkusz (wariant 2) ×1 (poz. 33) (wsparcie); Lobotomy E.G.O::Chlupot (wariant 2) ×1 (poz. 33) (wsparcie); Lobotomy E.G.O::Czerwony Arkusz (wariant 2) ×1 (poz. 33) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Zastraszony Pracownik 1. Klasy K Corp., Zaniepokojony Pracownik 1. Klasy K Corp., Zhakowany Dron Regeneracyjny K Corp. (wariant 2), Lobotomy E.G.O::Chlupotanie (wariant 2), Lobotomy E.G.O::Czerwone Prześcieradło (wariant 2).*
+*Opis przy wcześniejszym spotkaniu: Zastraszony pracownik 1. klasy K Corp., Zaniepokojony pracownik 1. klasy K Corp., Zhakowany dron regeneracyjny K Corp. (wariant 2), Lobotomy E.G.O::Chlupot (wariant 2), Lobotomy E.G.O::Czerwony Arkusz (wariant 2).*
 
 ### Etap 4-42 · Klasa 1. 2
 
-- **Fala 1:** Zastraszony Pracownik 1. Klasy K Corp. ×2 (poz. 33); Zaniepokojony Pracownik 1. Klasy K Corp. ×2 (poz. 33); Lobotomy E.G.O::Chlupotanie (wariant 2) ×1 (poz. 33) (wsparcie); Lobotomy E.G.O::Czerwone Prześcieradło (wariant 2) ×1 (poz. 33) (wsparcie); Lobotomy E.G.O::Chlupotanie (wariant 2) ×1 (poz. 33) (wsparcie); Lobotomy E.G.O::Czerwone Prześcieradło (wariant 2) ×1 (poz. 33) (wsparcie)
+- **Fala 1:** Zastraszony pracownik 1. klasy K Corp. ×2 (poz. 33); Zaniepokojony pracownik 1. klasy K Corp. ×2 (poz. 33); Lobotomy E.G.O::Chlupot (wariant 2) ×1 (poz. 33) (wsparcie); Lobotomy E.G.O::Czerwony Arkusz (wariant 2) ×1 (poz. 33) (wsparcie); Lobotomy E.G.O::Chlupot (wariant 2) ×1 (poz. 33) (wsparcie); Lobotomy E.G.O::Czerwony Arkusz (wariant 2) ×1 (poz. 33) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Zastraszony Pracownik 1. Klasy K Corp., Zaniepokojony Pracownik 1. Klasy K Corp., Lobotomy E.G.O::Chlupotanie (wariant 2), Lobotomy E.G.O::Czerwone Prześcieradło (wariant 2).*
+*Opis przy wcześniejszym spotkaniu: Zastraszony pracownik 1. klasy K Corp., Zaniepokojony pracownik 1. klasy K Corp., Lobotomy E.G.O::Chlupot (wariant 2), Lobotomy E.G.O::Czerwony Arkusz (wariant 2).*
 
 ### Etap 4-43 · Epoka bez Technologii
 
-- **Fala 1:** Lobotomy E.G.O::Chlupotanie (wariant 2) ×3 (poz. 34); Lobotomy E.G.O::Czerwone Prześcieradło (wariant 2) ×2 (poz. 34); Lobotomy E.G.O::Chlupotanie (wariant 2) ×1 (poz. 34) (wsparcie); Lobotomy E.G.O::Czerwone Prześcieradło (wariant 2) ×1 (poz. 34) (wsparcie); Lobotomy E.G.O::Czerwone Prześcieradło (wariant 2) ×1 (poz. 34) (wsparcie); Lobotomy E.G.O::Czerwone Prześcieradło - Marile ×1 (poz. 34) (wsparcie)
+- **Fala 1:** Lobotomy E.G.O::Chlupot (wariant 2) ×3 (poz. 34); Lobotomy E.G.O::Czerwony Arkusz (wariant 2) ×2 (poz. 34); Lobotomy E.G.O::Chlupot (wariant 2) ×1 (poz. 34) (wsparcie); Lobotomy E.G.O::Czerwony Arkusz (wariant 2) ×1 (poz. 34) (wsparcie); Lobotomy E.G.O::Czerwony Arkusz (wariant 2) ×1 (poz. 34) (wsparcie); Lobotomy E.G.O::Czerwony Arkusz - Marile ×1 (poz. 34) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Lobotomy E.G.O::Chlupotanie (wariant 2), Lobotomy E.G.O::Czerwone Prześcieradło (wariant 2).*
+*Opis przy wcześniejszym spotkaniu: Lobotomy E.G.O::Chlupot (wariant 2), Lobotomy E.G.O::Czerwony Arkusz (wariant 2).*
 
-#### Lobotomy E.G.O::Czerwone Prześcieradło - Marile
+#### Lobotomy E.G.O::Czerwony Arkusz - Marile
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 34) · też jako wsparcie.*
 
@@ -1442,43 +1442,43 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 *Opis:* Wróg-Boss
 
-##### Umiejętność: Spętająca Klątwa (×2)
+##### Umiejętność: Pętająca klątwa (×2)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          4 |         +7 |      1 |    1 |
 
-##### Umiejętność: Klątwa Ciosów (×2)
+##### Umiejętność: Klątwa obuchowa (×2)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          5 |         +3 |      2 |    1 |
 
-##### Umiejętność: Mnożące Się Talizmany (×2)
+##### Umiejętność: Mnożące się talizmany (×2)
 
 | Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Obuch |          6 |         +3 |      2 |    1 |
 
-##### Umiejętność: Paraliżująca Klątwa (×2)
+##### Umiejętność: Paraliżująca klątwa (×2)
 
 | Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Obuch |          5 |         +3 |      3 |    1 |
 
-##### Umiejętność: Duszący Talizman Klątwy (×2)
+##### Umiejętność: Talizman dławiącej klątwy (×2)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |          5 |         +9 |      1 |    1 |
 
-##### Umiejętność: Wygasający Talizman Klątwy (×2)
+##### Umiejętność: Talizman gasnącej klątwy (×2)
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Kłucie |          5 |         +6 |      2 |    1 |
 
-##### Umiejętność: Przenoszący Się Talizman Klątwy (×2)
+##### Umiejętność: Talizman przenoszącej się klątwy (×2)
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -1486,34 +1486,34 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Oplatający Talizman Klątwy** — zyskuje Splątane Talizmany Przekleństwa w liczbie równej liczbie starań przeprowadzonych przez jednostkę w ciągu tury.
-- **Duszący Talizman Klątwy** — przy 10 Splątanych Talizmanach Przekleństwa, podnosi Próg Przełamania o 10, a następnie usuwa ten status.
-- **Mnożący się Talizman Klątwy** — przy 30% HP lub mniej, nakłada o 1 więcej Ponownie Przymocowany Talizman Przekleństwa
-- **Wdzierający się Talizman Klątwy** — przy 30% HP lub mniej, jeżeli po zakończeniu ataku cel ma 5+ Ponownie Przymocowanego Talizmanu Przekleństwa, nakłada 2 Paraliżu w następnej turze.
+- **Oplatający talizman klątwy** — zyskuje Splątane Talizmany Przekleństwa w liczbie równej liczbie starań przeprowadzonych przez jednostkę w ciągu tury.
+- **Dławiący talizman klątwy** — przy 10 Splątanych Talizmanach Przekleństwa, podnosi Próg Przełamania o 10, a następnie usuwa ten status.
+- **Mnożący się talizman klątwy** — przy 30% HP lub mniej, nakłada o 1 więcej Ponownie Przymocowany Talizman Przekleństwa
+- **Wżerający się talizman klątwy** — przy 30% HP lub mniej, jeżeli po zakończeniu ataku cel ma 5+ Ponownie Przymocowanego Talizmanu Przekleństwa, nakłada 2 Paraliżu w następnej turze.
 
 ### Etap 4-44 · Epoka bez Technologii 2
 
-- **Fala 1:** Zastraszony Pracownik 1. Klasy K Corp. ×2 (poz. 32); Zaniepokojony Pracownik 1. Klasy K Corp. ×2 (poz. 32); Zhakowany Dron Regeneracyjny K Corp. (wariant 2) ×1 (poz. 32)
+- **Fala 1:** Zastraszony pracownik 1. klasy K Corp. ×2 (poz. 32); Zaniepokojony pracownik 1. klasy K Corp. ×2 (poz. 32); Zhakowany dron regeneracyjny K Corp. (wariant 2) ×1 (poz. 32)
 
-*Opis przy wcześniejszym spotkaniu: Zastraszony Pracownik 1. Klasy K Corp., Zaniepokojony Pracownik 1. Klasy K Corp., Zhakowany Dron Regeneracyjny K Corp. (wariant 2).*
+*Opis przy wcześniejszym spotkaniu: Zastraszony pracownik 1. klasy K Corp., Zaniepokojony pracownik 1. klasy K Corp., Zhakowany dron regeneracyjny K Corp. (wariant 2).*
 
 ### Etap 4-45 · Propozycja Pracy
 
-- **Fala 1:** Lobotomy E.G.O::Chlupotanie (wariant 2) ×1 (poz. 32); Lobotomy E.G.O::Czerwone Prześcieradło (wariant 2) ×1 (poz. 32); Lobotomy E.G.O::Chlupotanie (wariant 2) ×1 (poz. 32); Lobotomy E.G.O::Czerwone Prześcieradło (wariant 2) ×1 (poz. 32); Lobotomy E.G.O::Chlupotanie (wariant 2) ×1 (poz. 32)
+- **Fala 1:** Lobotomy E.G.O::Chlupot (wariant 2) ×1 (poz. 32); Lobotomy E.G.O::Czerwony Arkusz (wariant 2) ×1 (poz. 32); Lobotomy E.G.O::Chlupot (wariant 2) ×1 (poz. 32); Lobotomy E.G.O::Czerwony Arkusz (wariant 2) ×1 (poz. 32); Lobotomy E.G.O::Chlupot (wariant 2) ×1 (poz. 32)
 
-*Opis przy wcześniejszym spotkaniu: Lobotomy E.G.O::Chlupotanie (wariant 2), Lobotomy E.G.O::Czerwone Prześcieradło (wariant 2).*
+*Opis przy wcześniejszym spotkaniu: Lobotomy E.G.O::Chlupot (wariant 2), Lobotomy E.G.O::Czerwony Arkusz (wariant 2).*
 
 ### Etap 4-46 · Propozycja Pracy 2
 
-- **Fala 1:** Przerażony Strażnik Punktu Kontrolnego K Corp. ×1 (poz. 33); Skamieniały Strażnik Punktu Kontrolnego K Corp. ×1 (poz. 33); Zaniepokojony Pracownik 1. Klasy K Corp. ×2 (poz. 33); Zhakowany Dron Regeneracyjny K Corp. (wariant 2) ×1 (poz. 33); Lobotomy E.G.O::Chlupotanie (wariant 2) ×1 (poz. 33) (wsparcie); Lobotomy E.G.O::Czerwone Prześcieradło (wariant 2) ×1 (poz. 33) (wsparcie); Lobotomy E.G.O::Chlupotanie (wariant 2) ×1 (poz. 33) (wsparcie); Lobotomy E.G.O::Czerwone Prześcieradło (wariant 2) ×1 (poz. 33) (wsparcie); Lobotomy E.G.O::Chlupotanie (wariant 2) ×1 (poz. 33) (wsparcie)
+- **Fala 1:** Przerażony ochroniarz punktu kontrolnego K Corp. ×1 (poz. 33); Skamieniały ochroniarz punktu kontrolnego K Corp. ×1 (poz. 33); Zaniepokojony pracownik 1. klasy K Corp. ×2 (poz. 33); Zhakowany dron regeneracyjny K Corp. (wariant 2) ×1 (poz. 33); Lobotomy E.G.O::Chlupot (wariant 2) ×1 (poz. 33) (wsparcie); Lobotomy E.G.O::Czerwony Arkusz (wariant 2) ×1 (poz. 33) (wsparcie); Lobotomy E.G.O::Chlupot (wariant 2) ×1 (poz. 33) (wsparcie); Lobotomy E.G.O::Czerwony Arkusz (wariant 2) ×1 (poz. 33) (wsparcie); Lobotomy E.G.O::Chlupot (wariant 2) ×1 (poz. 33) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Przerażony Strażnik Punktu Kontrolnego K Corp., Skamieniały Strażnik Punktu Kontrolnego K Corp., Zaniepokojony Pracownik 1. Klasy K Corp., Zhakowany Dron Regeneracyjny K Corp. (wariant 2), Lobotomy E.G.O::Chlupotanie (wariant 2), Lobotomy E.G.O::Czerwone Prześcieradło (wariant 2).*
+*Opis przy wcześniejszym spotkaniu: Przerażony ochroniarz punktu kontrolnego K Corp., Skamieniały ochroniarz punktu kontrolnego K Corp., Zaniepokojony pracownik 1. klasy K Corp., Zhakowany dron regeneracyjny K Corp. (wariant 2), Lobotomy E.G.O::Chlupot (wariant 2), Lobotomy E.G.O::Czerwony Arkusz (wariant 2).*
 
 ### Etap 4-47 · Sala Projekcyjna
 
-- **Fala 1:** Lobotomy E.G.O::Ślepy Deszcz - Dongbaek ×1 (poz. 35); Stary Parasol ×4 (poz. 34) (wsparcie)
+- **Fala 1:** Lobotomy E.G.O::Ślepy Deszcz - Kamelia ×1 (poz. 35); Stary Parasol ×4 (poz. 34) (wsparcie)
 
-#### Lobotomy E.G.O::Ślepy Deszcz - Dongbaek
+#### Lobotomy E.G.O::Ślepy Deszcz - Kamelia
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 35).*
 
@@ -1545,43 +1545,43 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 *Opis:* Część
 
-##### Umiejętność: Kolące Wspomnienia
+##### Umiejętność: Piekące wspomnienia
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Obuch |          3 |         +3 |      3 |    1 |
 
-##### Umiejętność: Kolczaste Wspomnienia
+##### Umiejętność: Ciernie wspomnień
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Kłucie |          5 |         +4 |      2 |    1 |
 
-##### Umiejętność: Obrona Własna
+##### Umiejętność: Samoobrona
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Obuch |         10 |         −5 |      1 |    1 |
 
-##### Umiejętność: Bolące Serce
+##### Umiejętność: Bolące serce
 
 | Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Kłucie |         13 |         −4 |      2 |    1 |
 
-##### Umiejętność: Zatopcie Wszystko
+##### Umiejętność: Niech wszystko zatonie
 
 | Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Kłucie |         26 |        −10 |      1 |    7 |
 
-##### Umiejętność: Zabierz to Stąd
+##### Umiejętność: Zabierz to
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Neutral | obrona: unik |          8 |         −5 |      1 |    1 |
 
-##### Umiejętność: Don’t Touch Me...!
+##### Umiejętność: Nie dotykaj…!
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -1589,12 +1589,12 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **E.G.O Lobotomy** — rozpoczyna walkę z 1200 HP Tarczy
-- **Niepewny Umysł** — na koniec każdej tury traci 10 Poczytalności
-- **Niepewne Serce** — w stanie Niskie Morale, zyskuje 2 Wzrost Mocy Ataku i 3 Spętania
-- **Roztrzęsione Serce** — w Panice przechodzi w stan Przełamania
+- **Lobotomy E.G.O** — rozpoczyna walkę z 1200 HP Tarczy
+- **Chwiejny umysł** — na koniec każdej tury traci 10 Poczytalności
+- **Chwiejne serce** — w stanie Niskie Morale, zyskuje 2 Wzrost Mocy Ataku i 3 Spętania
+- **Rozchwiane serce** — w Panice przechodzi w stan Przełamania
 - **Determinacja** — powracając z Paniki, w pełni przywraca Poczytalność i zyskuje 2 Pośpiechu oraz 2 Wzrost Mocy Ataku
-- **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
+- **Stała panika** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
 
 #### Stary Parasol
 
@@ -1629,11 +1629,11 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Mur wokół Serca** — za każdym razem, gdy ta jednostka zostaje zniszczona, Dongbaek zyskuje +5 Licznika Zatonięcia, a wszyscy Grzesznicy tracą 2 Liczniki Zatonięcia; wszyscy Grzesznicy zyskują 1 Ochronę i 2 Wzrost Mocy Ataku w następnej turze.
+- **Mur wokół serca** — za każdym razem, gdy ta jednostka zostaje zniszczona, Dongbaek zyskuje +5 Licznika Zatonięcia, a wszyscy Grzesznicy tracą 2 Liczniki Zatonięcia; wszyscy Grzesznicy zyskują 1 Ochronę i 2 Wzrost Mocy Ataku w następnej turze.
 
 ### Etap 4-48 · Pąk
 
-- **Fala 1:** Dongbaek E.G.O::Kamelia ×1 (poz. 35); Kwiat, Który Wkrótce Zakwitnie ×1 (poz. 35) (wsparcie); W Pełni Rozkwitły Kwiat ×1 (poz. 35) (wsparcie)
+- **Fala 1:** Dongbaek E.G.O::Kamelia ×1 (poz. 35); Kwiat Bliski Rozkwitu ×1 (poz. 35) (wsparcie); Rozkwitły Kwiat ×1 (poz. 35) (wsparcie)
 
 #### Dongbaek E.G.O::Kamelia
 
@@ -1666,61 +1666,61 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 *Opis:* Część
 
-##### Umiejętność: Niosąca się Won
+##### Umiejętność: Rozwiany zapach
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Cięcie |          4 |         +2 |      2 |    1 |
 
-##### Umiejętność: Koląca Won
+##### Umiejętność: Cierpki zapach
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Obuch |          7 |         +1 |      2 |    3 |
 
-##### Umiejętność: Kwitnące Pąki
+##### Umiejętność: Rozkwitające pąki
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Kłucie |          7 |         +5 |      1 |    1 |
 
-##### Umiejętność: Jak Kwiaty w Pełnym Rozkwicie...
+##### Umiejętność: Jak kwiaty w pełnym rozkwicie…
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Kłucie |          8 |         +1 |      3 |    1 |
 
-##### Umiejętność: Wspaniała Wiosenna Bryza
+##### Umiejętność: Wspaniały wiosenny wiatr
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Obuch |         16 |         +4 |      1 |    7 |
 
-##### Umiejętność: Trzeba Zasypać Ziemią
+##### Umiejętność: Trzeba przysypać ziemią
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          5 |         +6 |      1 |    1 |
 
-##### Umiejętność: Usychający Kwiat
+##### Umiejętność: Opadający kwiat
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          8 |         +1 |      3 |    1 |
 
-##### Umiejętność: Won Kulminacji
+##### Umiejętność: Zapach w apogeum
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Obuch |         20 |         +5 |      3 |   15 |
 
-##### Umiejętność: Kolący Refleks Woniu
+##### Umiejętność: Cierpka woń
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Neutral | obrona: unik |          6 |         +2 |      1 |    1 |
 
-##### Umiejętność: Czekając na Tę Chwilę
+##### Umiejętność: Czekając na tę chwilę
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -1728,16 +1728,16 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Cena Rozkwitu** — jeżeli 'Wspaniała Wiosenna Bryza' przegra w Starciu, traci 10 Poczytalności
-- **W Pełnym Rozkwicie** — na początku 5. tury przywołuje 4 jednostki „Kwiat, Który Wkrótce Zakwitnie” ze 3 Growing
-- **Rozkwitający Umysł** — gdy HP spadnie do 50%, przechodzi do następnej fazy. HP nie spada poniżej 50%, dopóki faza się nie zmieni.
+- **Cena rozkwitu** — jeżeli 'Wspaniała Wiosenna Bryza' przegra w Starciu, traci 10 Poczytalności
+- **Pełny rozkwit** — na początku 5. tury przywołuje 4 jednostki „Kwiat, Który Wkrótce Zakwitnie” ze 3 Growing
+- **Bujnie kwitnące serce** — gdy HP spadnie do 50%, przechodzi do następnej fazy. HP nie spada poniżej 50%, dopóki faza się nie zmieni.
 - **Pojedynek** — gdy HP spadnie poniżej 50%, używa specjalnej Umiejętności wskazującej 1 jednostkę, a przez następne 2 tury staje się odporna na Przełamanie i Panikę.
 jeżeli Yi Sang ma 'Dueling', Dongbaek zyskuje 1 Wzrost Mocy Ataku.
 jeżeli Yi Sang wygra pojedynek, wszyscy sojusznicy zyskują 3 Wzrost Obrażeń w następnej turze.
 jeżeli Dongbaek wygra pojedynek, w pełni przywraca Poczytalność.
-- **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
+- **Stała panika** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
 
-#### Kwiat, Który Wkrótce Zakwitnie
+#### Kwiat Bliski Rozkwitu
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 35) · też jako wsparcie.*
 
@@ -1764,31 +1764,31 @@ jeżeli Dongbaek wygra pojedynek, w pełni przywraca Poczytalność.
 
 *Opis:* Część
 
-##### Umiejętność: Wiosienko Kwiatów
+##### Umiejętność: Kwietny wiatr
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Obuch |          3 |         +5 |      1 |    1 |
 
-##### Umiejętność: Wonny Wiatr
+##### Umiejętność: Wonny kwietny wiatr
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Obuch |          3 |         +2 |      2 |    1 |
 
-##### Umiejętność: Koląca Bryza
+##### Umiejętność: Cierpki kwietny wiatr
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Obuch |          4 |         +1 |      3 |    2 |
 
-##### Umiejętność: Nasiąknięta Won
+##### Umiejętność: Zatrzymany zapach
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Neutral | obrona: blok |          4 |         +4 |      1 |    1 |
 
-##### Umiejętność: Pełen Rozkwit
+##### Umiejętność: Kwiat w pełnym rozkwicie
 
 | Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
@@ -1796,9 +1796,9 @@ jeżeli Dongbaek wygra pojedynek, w pełni przywraca Poczytalność.
 
 **Pasywki:**
 
-- **Rosnący Kwiat** — powstaje z 1 Growing
+- **Rosnący kwiat** — powstaje z 1 Growing
 
-#### W Pełni Rozkwitły Kwiat
+#### Rozkwitły Kwiat
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 35) · też jako wsparcie.*
 
@@ -1825,7 +1825,7 @@ jeżeli Dongbaek wygra pojedynek, w pełni przywraca Poczytalność.
 
 *Opis:* Część
 
-##### Umiejętność: Pełen Rozkwit
+##### Umiejętność: Pełen rozkwit
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -1833,9 +1833,9 @@ jeżeli Dongbaek wygra pojedynek, w pełni przywraca Poczytalność.
 
 ### Etap 4-49 · Nic
 
-- **Fala 1:** Ożywiony Strażnik K Corp. ×1 (poz. 32); Ożywiony Strażnik K Corp. (wariant 2) ×1 (poz. 32); Ożywiony Pracownik 1. Klasy K Corp. ×1 (poz. 32); Ożywiony Pracownik 1. Klasy K Corp. (wariant 2) ×1 (poz. 32)
+- **Fala 1:** Wskrzeszony ochroniarz K Corp. ×1 (poz. 32); Wskrzeszony ochroniarz K Corp. (wariant 2) ×1 (poz. 32); Wskrzeszony pracownik 1. klasy K Corp. ×1 (poz. 32); Wskrzeszony pracownik 1. klasy K Corp. (wariant 2) ×1 (poz. 32)
 
-#### Ożywiony Strażnik K Corp.
+#### Wskrzeszony ochroniarz K Corp.
 
 *Wystąpienia w tej części: ×10 w 7 spotkaniach (poz. 31, 32, 33).*
 
@@ -1861,13 +1861,13 @@ jeżeli Dongbaek wygra pojedynek, w pełni przywraca Poczytalność.
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Obuch |          3 |         +2 |      3 |    1 |
 
-##### Umiejętność: Unieszkodliwienie Celu (×3)
+##### Umiejętność: Obezwładnienie celu (×3)
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Obuch |          5 |         +2 |      3 |    1 |
 
-##### Umiejętność: Aktywacja Pocisków HP
+##### Umiejętność: Aktywacja pocisków HP
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -1877,10 +1877,10 @@ jeżeli Dongbaek wygra pojedynek, w pełni przywraca Poczytalność.
 
 - **Pociski HP** — na początku tury przywraca 15 HP
 przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
-- **Fale Smutku** — przy trafieniu Rewersem, nakłada 2 Zatonięcia
-- **Rozlewający się Smutek** — na koniec tury, traci 5 Poczytalności
+- **Napływ przygnębienia** — przy trafieniu Rewersem, nakłada 2 Zatonięcia
+- **Przelewający się smutek** — na koniec tury, traci 5 Poczytalności
 
-#### Ożywiony Strażnik K Corp. (wariant 2)
+#### Wskrzeszony ochroniarz K Corp. (wariant 2)
 
 *Wystąpienia w tej części: ×8 w 5 spotkaniach (poz. 30, 31, 32, 33) · też jako wsparcie.*
 
@@ -1900,13 +1900,13 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 *Opis:* Zwykły Wróg
 
-##### Umiejętność: Defend (×3)
+##### Umiejętność: Osłona (×3)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Obuch |          4 |         +4 |      1 |    1 |
 
-##### Umiejętność: Powstrzymanie (×3)
+##### Umiejętność: Zapora (×3)
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
@@ -1922,10 +1922,10 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 - **Pociski HP** — na początku tury przywraca 15 HP
 przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
-- **Fale Smutku** — przy trafieniu Rewersem, nakłada 2 Zatonięcia
-- **Rozlewający się Smutek** — na koniec tury, traci 5 Poczytalności
+- **Napływ przygnębienia** — przy trafieniu Rewersem, nakłada 2 Zatonięcia
+- **Przelewający się smutek** — na koniec tury, traci 5 Poczytalności
 
-#### Ożywiony Pracownik 1. Klasy K Corp.
+#### Wskrzeszony pracownik 1. klasy K Corp.
 
 *Wystąpienia w tej części: ×10 w 7 spotkaniach (poz. 31, 32, 33).*
 
@@ -1945,25 +1945,25 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 *Opis:* Zwykły Wróg
 
-##### Umiejętność: Powstrzymać Intruza (×3)
+##### Umiejętność: Zatrzymać intruza (×3)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Cięcie |          4 |         +6 |      1 |    1 |
 
-##### Umiejętność: Wstęp Wzbroniony
+##### Umiejętność: Wstęp wzbroniony
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Cięcie |          6 |         +6 |      1 |    1 |
 
-##### Umiejętność: Blokada Wejścia
+##### Umiejętność: Odcięcie wejścia
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Cięcie |          5 |         +4 |      2 |    1 |
 
-##### Umiejętność: Krycie, Krycie!
+##### Umiejętność: Kryć się, kryć!
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -1973,10 +1973,10 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 - **Pociski HP** — na początku tury przywraca 15 HP
 przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
-- **Fale Smutku** — przy trafieniu Rewersem, nakłada 2 Zatonięcia
-- **Rozlewający się Smutek** — na koniec tury, traci 5 Poczytalności
+- **Napływ przygnębienia** — przy trafieniu Rewersem, nakłada 2 Zatonięcia
+- **Przelewający się smutek** — na koniec tury, traci 5 Poczytalności
 
-#### Ożywiony Pracownik 1. Klasy K Corp. (wariant 2)
+#### Wskrzeszony pracownik 1. klasy K Corp. (wariant 2)
 
 *Wystąpienia w tej części: ×8 w 6 spotkaniach (poz. 30, 31, 32, 33).*
 
@@ -1996,13 +1996,13 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 *Opis:* Zwykły Wróg
 
-##### Umiejętność: Pauza! Stój! (×3)
+##### Umiejętność: Stać! Stój! (×3)
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Obuch |          4 |         +6 |      1 |    1 |
 
-##### Umiejętność: Proszę Zatrzymać Się!
+##### Umiejętność: Proszę się zatrzymać!
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
@@ -2014,7 +2014,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Obuch |          5 |         +7 |      1 |    1 |
 
-##### Umiejętność: Zajmuję Osłonę!
+##### Umiejętność: Kryję się!
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -2024,20 +2024,20 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 - **Pociski HP** — na początku tury przywraca 15 HP
 przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
-- **Fale Smutku** — przy trafieniu Rewersem, nakłada 2 Zatonięcia
-- **Rozlewający się Smutek** — na koniec tury, traci 5 Poczytalności
+- **Napływ przygnębienia** — przy trafieniu Rewersem, nakłada 2 Zatonięcia
+- **Przelewający się smutek** — na koniec tury, traci 5 Poczytalności
 
 ### Etap 4-50 · Nic 2
 
-- **Fala 1:** Ożywiony Strażnik K Corp. ×1 (poz. 33); Ożywiony Strażnik K Corp. (wariant 2) ×1 (poz. 33); Ożywiony Pracownik 1. Klasy K Corp. ×1 (poz. 33); Ożywiony Pracownik 1. Klasy K Corp. (wariant 2) ×1 (poz. 33)
+- **Fala 1:** Wskrzeszony ochroniarz K Corp. ×1 (poz. 33); Wskrzeszony ochroniarz K Corp. (wariant 2) ×1 (poz. 33); Wskrzeszony pracownik 1. klasy K Corp. ×1 (poz. 33); Wskrzeszony pracownik 1. klasy K Corp. (wariant 2) ×1 (poz. 33)
 
-*Opis przy wcześniejszym spotkaniu: Ożywiony Strażnik K Corp., Ożywiony Strażnik K Corp. (wariant 2), Ożywiony Pracownik 1. Klasy K Corp., Ożywiony Pracownik 1. Klasy K Corp. (wariant 2).*
+*Opis przy wcześniejszym spotkaniu: Wskrzeszony ochroniarz K Corp., Wskrzeszony ochroniarz K Corp. (wariant 2), Wskrzeszony pracownik 1. klasy K Corp., Wskrzeszony pracownik 1. klasy K Corp. (wariant 2).*
 
 ### Etap 4-51 · Więź
 
-- **Fala 1:** Ożywione Lobotomy E.G.O::Chlupotanie ×1 (poz. 33); Ożywione Lobotomy E.G.O::Czerwone Prześcieradło ×1 (poz. 33); Ożywione Lobotomy E.G.O::Chlupotanie ×1 (poz. 33); Ożywione Lobotomy E.G.O::Czerwone Prześcieradło ×1 (poz. 33)
+- **Fala 1:** Odrodzone Lobotomy E.G.O::Chlupot ×1 (poz. 33); Odrodzone Lobotomy E.G.O::Czerwony Arkusz ×1 (poz. 33); Odrodzone Lobotomy E.G.O::Chlupot ×1 (poz. 33); Odrodzone Lobotomy E.G.O::Czerwony Arkusz ×1 (poz. 33)
 
-#### Ożywione Lobotomy E.G.O::Chlupotanie
+#### Odrodzone Lobotomy E.G.O::Chlupot
 
 *Wystąpienia w tej części: ×15 w 7 spotkaniach (poz. 32, 33, 34).*
 
@@ -2057,25 +2057,25 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 *Opis:* Zwykły Wróg
 
-##### Umiejętność: Płyn Stłumienia (×2)
+##### Umiejętność: Płyn obezwładniający (×2)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Obuch |          3 |         +7 |      1 |    1 |
 
-##### Umiejętność: Płyn Wybuchowy (×2)
+##### Umiejętność: Wybuchowy płyn (×2)
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Obuch |          4 |         +7 |      1 |    1 |
 
-##### Umiejętność: Chwiejny Płyn (×2)
+##### Umiejętność: Chlupoczący płyn (×2)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Obuch |          5 |         +3 |      2 |    1 |
 
-##### Umiejętność: Płynna Osłona (×2)
+##### Umiejętność: Płynna osłona (×2)
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -2083,12 +2083,12 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Pijaństwo** — przy 5 Uniesienia, zyskuje 5 Pijackiego Nastroju.
-- **Lekarstwo na Kaca** — przy 5 Pijackiego Nastroju, używa Umiejętności obrony.
-- **Fale Smutku** — przy trafieniu Rewersem, nakłada 2 Zatonięcia
-- **Rozlewający się Smutek** — na koniec tury, traci 5 Poczytalności
+- **Upojenie** — przy 5 Uniesienia, zyskuje 5 Pijackiego Nastroju.
+- **Lek na kaca** — przy 5 Pijackiego Nastroju, używa Umiejętności obrony.
+- **Napływ przygnębienia** — przy trafieniu Rewersem, nakłada 2 Zatonięcia
+- **Przelewający się smutek** — na koniec tury, traci 5 Poczytalności
 
-#### Ożywione Lobotomy E.G.O::Czerwone Prześcieradło
+#### Odrodzone Lobotomy E.G.O::Czerwony Arkusz
 
 *Wystąpienia w tej części: ×15 w 7 spotkaniach (poz. 31, 32, 33, 34) · też jako wsparcie.*
 
@@ -2108,25 +2108,25 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 *Opis:* Zwykły Wróg
 
-##### Umiejętność: Raniąca Klątwa (×2)
+##### Umiejętność: Klątwa ranienia (×2)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          4 |         +7 |      1 |    1 |
 
-##### Umiejętność: Rozrastająca Się Klątwa (×2)
+##### Umiejętność: Mnożąca się klątwa (×2)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          5 |         +3 |      2 |    1 |
 
-##### Umiejętność: Spętająca Klątwa (×2)
+##### Umiejętność: Klątwa pętania (×2)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          6 |         +3 |      2 |    1 |
 
-##### Umiejętność: Wyeksponowana Rana
+##### Umiejętność: Uwydatniona rana
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
@@ -2134,20 +2134,20 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Fale Smutku** — przy trafieniu Rewersem, nakłada 2 Zatonięcia
-- **Rozlewający się Smutek** — na koniec tury, traci 5 Poczytalności
+- **Napływ przygnębienia** — przy trafieniu Rewersem, nakłada 2 Zatonięcia
+- **Przelewający się smutek** — na koniec tury, traci 5 Poczytalności
 
 ### Etap 4-52 · Więź 2
 
-- **Fala 1:** Ożywione Lobotomy E.G.O::Chlupotanie ×1 (poz. 34); Ożywione Lobotomy E.G.O::Czerwone Prześcieradło ×1 (poz. 34); Ożywione Lobotomy E.G.O::Chlupotanie ×1 (poz. 34); Ożywione Lobotomy E.G.O::Czerwone Prześcieradło ×1 (poz. 34)
+- **Fala 1:** Odrodzone Lobotomy E.G.O::Chlupot ×1 (poz. 34); Odrodzone Lobotomy E.G.O::Czerwony Arkusz ×1 (poz. 34); Odrodzone Lobotomy E.G.O::Chlupot ×1 (poz. 34); Odrodzone Lobotomy E.G.O::Czerwony Arkusz ×1 (poz. 34)
 
-*Opis przy wcześniejszym spotkaniu: Ożywione Lobotomy E.G.O::Chlupotanie, Ożywione Lobotomy E.G.O::Czerwone Prześcieradło.*
+*Opis przy wcześniejszym spotkaniu: Odrodzone Lobotomy E.G.O::Chlupot, Odrodzone Lobotomy E.G.O::Czerwony Arkusz.*
 
 ### Etap 4-53 · Więź 3
 
-- **Fala 1:** Ożywiony Pracownik 3. Klasy K Corp. ×3 (poz. 35); Ożywiony Pracownik 3. Klasy K Corp. — Wzmocniony ×1 (poz. 35) (wsparcie); Ożywiony Pracownik 3. Klasy K Corp. — Wzmocniony ×1 (poz. 35) (wsparcie); Ożywiony Pracownik 3. Klasy K Corp. — Wzmocniony ×1 (poz. 35) (wsparcie)
+- **Fala 1:** Wskrzeszony pracownik 3. klasy K Corp. ×3 (poz. 35); Wskrzeszony wzmocniony pracownik 3. klasy K Corp. ×1 (poz. 35) (wsparcie); Wskrzeszony wzmocniony pracownik 3. klasy K Corp. ×1 (poz. 35) (wsparcie); Wskrzeszony wzmocniony pracownik 3. klasy K Corp. ×1 (poz. 35) (wsparcie)
 
-#### Ożywiony Pracownik 3. Klasy K Corp.
+#### Wskrzeszony pracownik 3. klasy K Corp.
 
 *Wystąpienia w tej części: ×7 w 3 spotkaniach (poz. 32, 35).*
 
@@ -2167,19 +2167,19 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 *Opis:* Zwykły Wróg
 
-##### Umiejętność: Wstęp Wzbroniony (×5)
+##### Umiejętność: Wstęp wzbroniony (×5)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Obuch |          4 |         +7 |      1 |    1 |
 
-##### Umiejętność: Stłumienie (×3)
+##### Umiejętność: Pacyfikacja (×3)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Obuch |          3 |         +3 |      2 |    1 |
 
-##### Umiejętność: Blokada Wejścia (×2)
+##### Umiejętność: Odcięcie wejścia (×2)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
@@ -2187,11 +2187,11 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Wstrzyknięcie Ampułki Leczącej** — na początku tury przywraca 20 HP.
-- **Fale Smutku** — przy trafieniu Rewersem, nakłada 2 Zatonięcia
-- **Rozlewający się Smutek** — na koniec tury, traci 5 Poczytalności
+- **Wstrzyknięcie ampułki regenerującej** — na początku tury przywraca 20 HP.
+- **Napływ przygnębienia** — przy trafieniu Rewersem, nakłada 2 Zatonięcia
+- **Przelewający się smutek** — na koniec tury, traci 5 Poczytalności
 
-#### Ożywiony Pracownik 3. Klasy K Corp. — Wzmocniony
+#### Wskrzeszony wzmocniony pracownik 3. klasy K Corp.
 
 *Wystąpienia w tej części: ×10 w 4 spotkaniach (poz. 32, 33, 34, 35) · też jako wsparcie.*
 
@@ -2210,19 +2210,19 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 *Opis:* Zwykły Wróg
 
-##### Umiejętność: Wykryto Podejrzanych (×5)
+##### Umiejętność: Wykryto OPZ (×5)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Obuch |          6 |         +6 |      1 |    1 |
 
-##### Umiejętność: Powstrzymanie (×3)
+##### Umiejętność: Obezwładnienie (×3)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Obuch |          6 |         +4 |      2 |    1 |
 
-##### Umiejętność: Blokada Podejrzanych (×2)
+##### Umiejętność: Blokada OPZ (×2)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
@@ -2230,11 +2230,11 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Przeciążony Pocisk HP** — na początku tury, zyskuje 2 Wzrost Obrażeń i 2 Wrażliwości.
-- **Wstrzyknięcie Ampułki Leczącej** — na początku tury przywraca 20 HP.
-- **Podanie Awaryjnej Ampułki** — przy mniej niż 25% HP, przywraca do 40% Maks. HP (maks. 1 raz)
-- **Fale Smutku** — przy trafieniu Rewersem, nakłada 2 Zatonięcia
-- **Rozlewający się Smutek** — na koniec tury, traci 5 Poczytalności
+- **Przeciążony pocisk HP** — na początku tury, zyskuje 2 Wzrost Obrażeń i 2 Wrażliwości.
+- **Wstrzyknięcie ampułki regenerującej** — na początku tury przywraca 20 HP.
+- **Awaryjne podanie ampułki** — przy mniej niż 25% HP, przywraca do 40% Maks. HP (maks. 1 raz)
+- **Napływ przygnębienia** — przy trafieniu Rewersem, nakłada 2 Zatonięcia
+- **Przelewający się smutek** — na koniec tury, traci 5 Poczytalności
 
 ### Etap 4-54 · Krąg Dziewięciu we Wspomnieniach
 
@@ -2244,15 +2244,15 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Spotkanie 1 · Walka** (piętro 1, sektor 1) — *Rozkwitający Krąg Dziewięciu*
 
-- **Fala 1:** Ożywiony Pracownik 1. Klasy K Corp. (wariant 2) ×2 (poz. 30); Ożywiony Strażnik K Corp. (wariant 2) ×2 (poz. 30)
+- **Fala 1:** Wskrzeszony pracownik 1. klasy K Corp. (wariant 2) ×2 (poz. 30); Wskrzeszony ochroniarz K Corp. (wariant 2) ×2 (poz. 30)
 
-*Opis przy wcześniejszym spotkaniu: Ożywiony Pracownik 1. Klasy K Corp. (wariant 2), Ożywiony Strażnik K Corp. (wariant 2).*
+*Opis przy wcześniejszym spotkaniu: Wskrzeszony pracownik 1. klasy K Corp. (wariant 2), Wskrzeszony ochroniarz K Corp. (wariant 2).*
 
 **Spotkanie 2 · Walka z Anomalią** (piętro 1, sektor 1) — *Rozkwitający Krąg Dziewięciu*
 
-- **Fala 1:** Peccatulum Obżarstwa ×4 (poz. 31)
+- **Fala 1:** Peccatulum Gulae ×4 (poz. 31)
 
-#### Peccatulum Obżarstwa
+#### Peccatulum Gulae
 
 *Wystąpienia w tej części: ×28 w 8 spotkaniach (poz. 30, 31, 32).*
 
@@ -2279,13 +2279,13 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 *Opis:* Część
 
-##### Umiejętność: Bite (×3)
+##### Umiejętność: Rozszarpanie zębami (×3)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Cięcie |          2 |         +1 |      2 |    1 |
 
-##### Umiejętność: Chciwe Żarcie
+##### Umiejętność: Zachłanny posiłek
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -2293,15 +2293,15 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Spotkanie 3 · Walka z Anomalią** (piętro 1, sektor 1) — *Rozkwitający Krąg Dziewięciu*
 
-- **Fala 1:** Peccatulum Obżarstwa ×4 (poz. 30)
+- **Fala 1:** Peccatulum Gulae ×4 (poz. 30)
 
-*Opis przy wcześniejszym spotkaniu: Peccatulum Obżarstwa.*
+*Opis przy wcześniejszym spotkaniu: Peccatulum Gulae.*
 
 **Spotkanie 4 · Walka** (piętro 1, sektor 1) — *Rozkwitający Krąg Dziewięciu*
 
-- **Fala 1:** Ożywiony Pracownik 1. Klasy K Corp. ×2 (poz. 31); Ożywiony Strażnik K Corp. (wariant 2) ×2 (poz. 31)
+- **Fala 1:** Wskrzeszony pracownik 1. klasy K Corp. ×2 (poz. 31); Wskrzeszony ochroniarz K Corp. (wariant 2) ×2 (poz. 31)
 
-*Opis przy wcześniejszym spotkaniu: Ożywiony Pracownik 1. Klasy K Corp., Ożywiony Strażnik K Corp. (wariant 2).*
+*Opis przy wcześniejszym spotkaniu: Wskrzeszony pracownik 1. klasy K Corp., Wskrzeszony ochroniarz K Corp. (wariant 2).*
 
 **Wydarzenie · Poszukiwanie Drona** (piętro 1, sektor 1) — *Rozkwitający Krąg Dziewięciu*
 
@@ -2398,15 +2398,15 @@ Gdy pomyślałem, co mieli wspólnego... zdałem sobie sprawę, że wszyscy byli
 
 **Spotkanie 5 · Trudna walka** (piętro 1, sektor 1) — *Rozkwitający Krąg Dziewięciu*
 
-- **Fala 1:** Ożywiony Pracownik 1. Klasy K Corp. ×2 (poz. 32); Ożywiony Strażnik K Corp. ×2 (poz. 32); Ożywiony Pracownik 3. Klasy K Corp. — Wzmocniony ×1 (poz. 32) (wsparcie); Ożywiony Strażnik K Corp. (wariant 2) ×1 (poz. 32) (wsparcie); Ożywiony Pracownik 3. Klasy K Corp. — Wzmocniony ×1 (poz. 32) (wsparcie); Ożywiony Strażnik K Corp. (wariant 2) ×1 (poz. 32) (wsparcie)
+- **Fala 1:** Wskrzeszony pracownik 1. klasy K Corp. ×2 (poz. 32); Wskrzeszony ochroniarz K Corp. ×2 (poz. 32); Wskrzeszony wzmocniony pracownik 3. klasy K Corp. ×1 (poz. 32) (wsparcie); Wskrzeszony ochroniarz K Corp. (wariant 2) ×1 (poz. 32) (wsparcie); Wskrzeszony wzmocniony pracownik 3. klasy K Corp. ×1 (poz. 32) (wsparcie); Wskrzeszony ochroniarz K Corp. (wariant 2) ×1 (poz. 32) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Ożywiony Pracownik 1. Klasy K Corp., Ożywiony Strażnik K Corp., Ożywiony Pracownik 3. Klasy K Corp. — Wzmocniony, Ożywiony Strażnik K Corp. (wariant 2).*
+*Opis przy wcześniejszym spotkaniu: Wskrzeszony pracownik 1. klasy K Corp., Wskrzeszony ochroniarz K Corp., Wskrzeszony wzmocniony pracownik 3. klasy K Corp., Wskrzeszony ochroniarz K Corp. (wariant 2).*
 
 **Spotkanie 6 · Walka z Anomalią** (piętro 1, sektor 1) — *Rozkwitający Krąg Dziewięciu*
 
-- **Fala 1:** Peccatulum Obżarstwa ×4 (poz. 32)
+- **Fala 1:** Peccatulum Gulae ×4 (poz. 32)
 
-*Opis przy wcześniejszym spotkaniu: Peccatulum Obżarstwa.*
+*Opis przy wcześniejszym spotkaniu: Peccatulum Gulae.*
 
 **Wydarzenie · Szturchanie Jaja** (piętro 1, sektor 1) — *Rozkwitający Krąg Dziewięciu*
 
@@ -2451,13 +2451,13 @@ A sam Grzesznik wyglądał też na zmęczonego.
 
 **Spotkanie 7 · Walka** (piętro 1, sektor 1) — *Rozkwitający Krąg Dziewięciu*
 
-- **Fala 1:** Ożywione Lobotomy E.G.O::Chlupotanie ×3 (poz. 32)
+- **Fala 1:** Odrodzone Lobotomy E.G.O::Chlupot ×3 (poz. 32)
 
-*Opis przy wcześniejszym spotkaniu: Ożywione Lobotomy E.G.O::Chlupotanie.*
+*Opis przy wcześniejszym spotkaniu: Odrodzone Lobotomy E.G.O::Chlupot.*
 
 **Spotkanie 8 · Walka z bossem** (piętro 1, sektor 1) — *Rozkwitający Krąg Dziewięciu*
 
-- **Fala 1:** Wróżkowy Dżentelmen ×1 (poz. 33); Wino Wróżek ×1 (poz. 33) (wsparcie)
+- **Fala 1:** Wróżkowy Dżentelmen ×1 (poz. 33); Wróżkowe Wino ×1 (poz. 33) (wsparcie)
 
 #### Wróżkowy Dżentelmen
 
@@ -2528,7 +2528,7 @@ Pobity, Grzesznik wrócił.
 
 *Opis:* Część
 
-##### Lewe Ramię
+##### Lewe ramię
 
 | Parametr          | Wartość                                                                                                                                                                                 |
 | ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -2540,43 +2540,43 @@ Pobity, Grzesznik wrócił.
 
 *Opis:* Część
 
-##### Umiejętność: Chcesz się Zapić?
+##### Umiejętność: Chcesz się upić?
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Obuch |          4 |         +6 |      1 |    1 |
 
-##### Umiejętność: Podzielmy się Napitkiem!
+##### Umiejętność: Podzielmy się trunkiem!
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Obuch |          5 |         +6 |      1 |    1 |
 
-##### Umiejętność: Mam tylko To!
+##### Umiejętność: Tylko tyle mi zostało!
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Obuch |          4 |         +3 |      2 |    1 |
 
-##### Umiejętność: To Ja To Zjem!
+##### Umiejętność: To wypiję ja!
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |          6 |         +8 |      1 |    1 |
 
-##### Umiejętność: To Ja To Zjem!
+##### Umiejętność: To wypiję ja!
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |          6 |        +10 |      1 |    1 |
 
-##### Umiejętność: Nie Tym Razem!
+##### Umiejętność: Tym razem nie!
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Obuch |          5 |         +7 |      1 |    1 |
 
-##### Umiejętność: Smakuje Wam ten Winiak?
+##### Umiejętność: Smakuje ci ten wróżkowy trunek?
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -2584,11 +2584,11 @@ Pobity, Grzesznik wrócił.
 
 **Pasywki:**
 
-- **Od Gorzały Czkawka!** — jeżeli 'To Ja To Zjem!' trafi wroga z 5+ Pijackim Nastrojem, przechodzi w stan Przełamania.
-- **Pobudzający Zapach, Prawda?** — tajemniczy zapach wydobywający się z wnętrza podnosi na duchu.
+- **Czkawka po trunku!** — jeżeli 'To Ja To Zjem!' trafi wroga z 5+ Pijackim Nastrojem, przechodzi w stan Przełamania.
+- **Pobudzający zapach, prawda?** — tajemniczy zapach wydobywający się z wnętrza podnosi na duchu.
 na początku fali nakłada 5 Uniesienia losowemu Grzesznikowi.
 
-#### Wino Wróżek
+#### Wróżkowe Wino
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 33) · też jako wsparcie.*
 
@@ -2614,7 +2614,7 @@ na początku fali nakłada 5 Uniesienia losowemu Grzesznikowi.
 
 *Opis:* Część
 
-##### Umiejętność: Wino Wróżek (×2)
+##### Umiejętność: Wróżkowe Wino (×2)
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -2622,11 +2622,11 @@ na początku fali nakłada 5 Uniesienia losowemu Grzesznikowi.
 
 **Spotkanie 9 · Walka** (piętro 1, sektor 1) — *Rozkwitający Krąg Dziewięciu*
 
-- **Fala 1:** Ożywione Lobotomy E.G.O::Czerwone Prześcieradło ×3 (poz. 31)
+- **Fala 1:** Odrodzone Lobotomy E.G.O::Czerwony Arkusz ×3 (poz. 31)
 
-*Opis przy wcześniejszym spotkaniu: Ożywione Lobotomy E.G.O::Czerwone Prześcieradło.*
+*Opis przy wcześniejszym spotkaniu: Odrodzone Lobotomy E.G.O::Czerwony Arkusz.*
 
-**Wydarzenie · Picking a Row and Column** (piętro 1, sektor 1) — *Rozkwitający Krąg Dziewięciu*
+**Wydarzenie · Który rząd, która przegródka** (piętro 1, sektor 1) — *Rozkwitający Krąg Dziewięciu*
 
 Przestrzeń poskręcała się, a z niej ukazała się szafa.  
 Widzisz w jej szufladach jakieś przedmioty.
@@ -2646,49 +2646,49 @@ Grzesznik z przenikliwym okiem może zdobyć coś lepszego.
 Grzesznik odkrył ukrytą szufladę. W szufladzie znalazło się wiele użytecznych przedmiotów.  
 Chwilę później przestrzeń zlała się w mętność, a gablota zniknęła.
 
-*Dalej: Picking a Row and Column (ciąg dalszy poniżej).*
+*Dalej: Który rząd, która przegródka (ciąg dalszy poniżej).*
 
 *Porażka:* Grzesznik przyjrzał się gablocie.  
 Chyba zbyt długo się zastanawiał; przestrzeń zlała się w mętność, a gablota zniknęła.
 
-**Picking a Row and Column — ciąg dalszy** *(po sukcesie)*
+**Który rząd, która przegródka — ciąg dalszy** *(po sukcesie)*
 
-W ukrytej skrytce ukazało się wiele przedmiotów.  
-Jeśli je zabierzemy, mogą pomóc w nadchodzących potyczkach.  
-Co powinniśmy zabrać?
+W ukrytej przegródce pojawiło się mnóstwo przedmiotów.  
+Gdybyśmy je zabrali, może przydałyby się w nadchodzących walkach.  
+Co więc wziąć?
 
-**Wybór 1:** Wybieramy szufladę w drugim rzędzie, piątej kolumnie.
+**Wybór 1:** Wziąć przedmiot z 2. rzędu, 5. przegródki.
 
-Wyjęto przedmiot ze szuflady w drugim rzędzie, piątej kolumnie.  
-To tajemnicza zielona masa.  
-Gdy się jej przyjrzeć, zdaje się przypominać maskę.  
-Wkrótce przestrzeń zaczęła się rozmazywać, a szafa zniknęła.
+Wyjąłem przedmiot z 2. rzędu, 5. przegródki.  
+To jakaś zielona, niezidentyfikowana bryła.  
+Na pierwszy rzut oka przypomina chyba maskę.  
+Po chwili przestrzeń się rozmyła, a regał zniknął.
 
-**Wybór 2:** Wybieramy szufladę w piątym rzędzie, ósmej kolumnie.
+**Wybór 2:** Wziąć przedmiot z 5. rzędu, 8. przegródki.
 
-Wyjęto przedmiot ze szuflady w piątym rzędzie, ósmej kolumnie.  
-To tajemnicza niebieska masa.  
-Gdy się jej przyjrzeć, zdaje się przypominać nóż.  
-Wkrótce przestrzeń zaczęła się rozmazywać, a szafa zniknęła.
+Wyjąłem przedmiot z 5. rzędu, 8. przegródki.  
+To jakaś niebieska, niezidentyfikowana bryła.  
+Na pierwszy rzut oka przypomina chyba nóż.  
+Po chwili przestrzeń się rozmyła, a regał zniknął.
 
-**Wybór 3:** Wybieramy szufladę w szóstym rzędzie, pierwszej kolumnie.
+**Wybór 3:** Wziąć przedmiot z 6. rzędu, 1. przegródki.
 
-Wyjęto przedmiot ze szuflady w szóstym rzędzie, pierwszej kolumnie.  
-To tajemnicza żółta masa.  
-Gdy się jej przyjrzeć, zdaje się przypominać kwiat.  
-Wkrótce przestrzeń zaczęła się rozmazywać, a szafa zniknęła.
+Wyjąłem przedmiot z 6. rzędu, 1. przegródki.  
+To jakaś żółta, niezidentyfikowana bryła.  
+Na pierwszy rzut oka przypomina chyba kwiat.  
+Po chwili przestrzeń się rozmyła, a regał zniknął.
 
 **Spotkanie 10 · Walka z Anomalią** (piętro 1, sektor 1) — *Rozkwitający Krąg Dziewięciu*
 
-- **Fala 1:** Peccatulum Obżarstwa ×4 (poz. 32)
+- **Fala 1:** Peccatulum Gulae ×4 (poz. 32)
 
-*Opis przy wcześniejszym spotkaniu: Peccatulum Obżarstwa.*
+*Opis przy wcześniejszym spotkaniu: Peccatulum Gulae.*
 
 **Spotkanie 11 · Walka z bossem** (piętro 1, sektor 1) — *Rozkwitający Krąg Dziewięciu*
 
-- **Fala 1:** By Nikt Nie Płakał ×1 (poz. 33)
+- **Fala 1:** Aby Nikt Nie Płakał ×1 (poz. 33)
 
-#### By Nikt Nie Płakał
+#### Aby Nikt Nie Płakał
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 33).*
 
@@ -2705,7 +2705,7 @@ Wkrótce przestrzeń zaczęła się rozmazywać, a szafa zniknęła.
 
 *Zapowiedź pojawia się w walce, zanim wydarzenie się zacznie.*
 
-**Punkt wyboru 1**
+**Punkt wyboru 1** — By Nikt Nie Płakał
 
 *Zapowiedź:* Przeklęty drewniany ludzik przestał się ruszać.  
 Co się dzieje?
@@ -2753,7 +2753,7 @@ W tej chwili wszystkie talizmany na ciele Grzesznika wykręciły się i rozpłyn
 
 *Opis:* Część
 
-##### Prawe Ramię
+##### Prawe ramię
 
 | Parametr          | Wartość                                                                                                                                                      |
 | ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------ |
@@ -2765,13 +2765,13 @@ W tej chwili wszystkie talizmany na ciele Grzesznika wykręciły się i rozpłyn
 
 *Opis:* Część
 
-##### Umiejętność: Splatujący Talizman
+##### Umiejętność: Oplatający talizman
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          4 |         +5 |      1 |    1 |
 
-##### Umiejętność: Narastające Przekleństwo
+##### Umiejętność: Narastająca klątwa
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
@@ -2783,13 +2783,13 @@ W tej chwili wszystkie talizmany na ciele Grzesznika wykręciły się i rozpłyn
 | ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Obuch |          3 |         +3 |      5 |    1 |
 
-##### Umiejętność: Przenoszący Talizman
+##### Umiejętność: Przenoszący się talizman
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Neutral | obrona: blok |         10 |         +5 |      1 |    1 |
 
-##### Umiejętność: Namnażające się Przekleństwo
+##### Umiejętność: Mnożąca się klątwa
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
@@ -2797,11 +2797,11 @@ W tej chwili wszystkie talizmany na ciele Grzesznika wykręciły się i rozpłyn
 
 **Spotkanie 12 · Walka z Anomalią** (piętro 2, sektor 1) — *Gwarny Krąg Dziewięciu*
 
-- **Fala 1:** Peccatulum Obżarstwa ×3 (poz. 31); Peccatulum Przygnębienia ×1 (poz. 31)
+- **Fala 1:** Peccatulum Gulae ×3 (poz. 31); Peccatulum Morositatis ×1 (poz. 31)
 
-*Opis przy wcześniejszym spotkaniu: Peccatulum Obżarstwa.*
+*Opis przy wcześniejszym spotkaniu: Peccatulum Gulae.*
 
-#### Peccatulum Przygnębienia
+#### Peccatulum Morositatis
 
 *Wystąpienia w tej części: ×10 w 6 spotkaniach (poz. 31, 32, 33).*
 
@@ -2828,13 +2828,13 @@ W tej chwili wszystkie talizmany na ciele Grzesznika wykręciły się i rozpłyn
 
 *Opis:* Część
 
-##### Umiejętność: Strzelanie Serią
+##### Umiejętność: Wystrzał
 
 | Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Kłucie |          2 |         +1 |      2 |    1 |
 
-##### Umiejętność: Wybuchająca Przygnębienie
+##### Umiejętność: Wybuch przygnębienia
 
 | Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
@@ -2842,35 +2842,35 @@ W tej chwili wszystkie talizmany na ciele Grzesznika wykręciły się i rozpłyn
 
 **Spotkanie 13 · Walka** (piętro 2, sektor 1) — *Gwarny Krąg Dziewięciu*
 
-- **Fala 1:** Ożywiony Pracownik 1. Klasy K Corp. ×2 (poz. 32); Ożywiony Strażnik K Corp. ×2 (poz. 32)
+- **Fala 1:** Wskrzeszony pracownik 1. klasy K Corp. ×2 (poz. 32); Wskrzeszony ochroniarz K Corp. ×2 (poz. 32)
 
-*Opis przy wcześniejszym spotkaniu: Ożywiony Pracownik 1. Klasy K Corp., Ożywiony Strażnik K Corp..*
+*Opis przy wcześniejszym spotkaniu: Wskrzeszony pracownik 1. klasy K Corp., Wskrzeszony ochroniarz K Corp..*
 
 **Spotkanie 14 · Walka** (piętro 2, sektor 1) — *Gwarny Krąg Dziewięciu*
 
-- **Fala 1:** Ożywione Lobotomy E.G.O::Czerwone Prześcieradło ×2 (poz. 32); Ożywione Lobotomy E.G.O::Chlupotanie ×2 (poz. 32)
+- **Fala 1:** Odrodzone Lobotomy E.G.O::Czerwony Arkusz ×2 (poz. 32); Odrodzone Lobotomy E.G.O::Chlupot ×2 (poz. 32)
 
-*Opis przy wcześniejszym spotkaniu: Ożywione Lobotomy E.G.O::Czerwone Prześcieradło, Ożywione Lobotomy E.G.O::Chlupotanie.*
+*Opis przy wcześniejszym spotkaniu: Odrodzone Lobotomy E.G.O::Czerwony Arkusz, Odrodzone Lobotomy E.G.O::Chlupot.*
 
 **Spotkanie 15 · Walka** (piętro 2, sektor 1) — *Gwarny Krąg Dziewięciu*
 
-- **Fala 1:** Ożywiony Pracownik 1. Klasy K Corp. (wariant 2) ×2 (poz. 31); Ożywiony Strażnik K Corp. ×2 (poz. 31)
+- **Fala 1:** Wskrzeszony pracownik 1. klasy K Corp. (wariant 2) ×2 (poz. 31); Wskrzeszony ochroniarz K Corp. ×2 (poz. 31)
 
-*Opis przy wcześniejszym spotkaniu: Ożywiony Pracownik 1. Klasy K Corp. (wariant 2), Ożywiony Strażnik K Corp..*
+*Opis przy wcześniejszym spotkaniu: Wskrzeszony pracownik 1. klasy K Corp. (wariant 2), Wskrzeszony ochroniarz K Corp..*
 
 **Spotkanie 16 · Walka** (piętro 2, sektor 1) — *Gwarny Krąg Dziewięciu*
 
-- **Fala 1:** Ożywione Lobotomy E.G.O::Czerwone Prześcieradło ×2 (poz. 32); Ożywione Lobotomy E.G.O::Chlupotanie ×2 (poz. 32)
+- **Fala 1:** Odrodzone Lobotomy E.G.O::Czerwony Arkusz ×2 (poz. 32); Odrodzone Lobotomy E.G.O::Chlupot ×2 (poz. 32)
 
-*Opis przy wcześniejszym spotkaniu: Ożywione Lobotomy E.G.O::Czerwone Prześcieradło, Ożywione Lobotomy E.G.O::Chlupotanie.*
+*Opis przy wcześniejszym spotkaniu: Odrodzone Lobotomy E.G.O::Czerwony Arkusz, Odrodzone Lobotomy E.G.O::Chlupot.*
 
 **Spotkanie 17 · Walka z Anomalią** (piętro 2, sektor 1) — *Gwarny Krąg Dziewięciu*
 
-- **Fala 1:** Peccatulum Obżarstwa ×3 (poz. 32); Peccatulum Lenistwa ×1 (poz. 32)
+- **Fala 1:** Peccatulum Gulae ×3 (poz. 32); Peccatulum Pigritiae ×1 (poz. 32)
 
-*Opis przy wcześniejszym spotkaniu: Peccatulum Obżarstwa.*
+*Opis przy wcześniejszym spotkaniu: Peccatulum Gulae.*
 
-#### Peccatulum Lenistwa
+#### Peccatulum Pigritiae
 
 *Wystąpienia w tej części: ×9 w 6 spotkaniach (poz. 31, 32, 33).*
 
@@ -2897,13 +2897,13 @@ W tej chwili wszystkie talizmany na ciele Grzesznika wykręciły się i rozpłyn
 
 *Opis:* Część
 
-##### Umiejętność: Przetaczanie (×3)
+##### Umiejętność: Toczenie się (×3)
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Obuch |          4 |         −1 |      1 |    1 |
 
-##### Umiejętność: Leniwy Uścisk
+##### Umiejętność: Gnuśny uścisk
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
@@ -2911,9 +2911,9 @@ W tej chwili wszystkie talizmany na ciele Grzesznika wykręciły się i rozpłyn
 
 **Spotkanie 18 · Walka z bossem** (piętro 2, sektor 1) — *Gwarny Krąg Dziewięciu*
 
-- **Fala 1:** Błędny Lis ×1 (poz. 34); Stary Parasol (wariant 2) ×4 (poz. 33); Stary Parasol (wariant 2) ×1 (poz. 33) (wsparcie)
+- **Fala 1:** Włóczęga Lis ×1 (poz. 34); Stary Parasol (wariant 2) ×4 (poz. 33); Stary Parasol (wariant 2) ×1 (poz. 33) (wsparcie)
 
-#### Błędny Lis
+#### Włóczęga Lis
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 34).*
 
@@ -2930,7 +2930,7 @@ W tej chwili wszystkie talizmany na ciele Grzesznika wykręciły się i rozpłyn
 
 *Zapowiedź pojawia się w walce, zanim wydarzenie się zacznie.*
 
-**Punkt wyboru 1**
+**Punkt wyboru 1** — Błędny Lis
 
 *Zapowiedź:* Czy te poszarpane parasole naprawdę zdołają ochronić tego lisa?
 
@@ -2985,31 +2985,31 @@ ale to musiała być kumulacja przygnębienia i tlącej wilgoci, którą czuł t
 
 *Opis:* Część
 
-##### Umiejętność: Posępny Jęk
+##### Umiejętność: Ponury jęk
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Kłucie |          5 |         +5 |      1 |    1 |
 
-##### Umiejętność: Nawał Zatonięcia
+##### Umiejętność: Nawałnica przygnębienia
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Cięcie |          4 |         +3 |      2 |    1 |
 
-##### Umiejętność: Odrzut Smutku
+##### Umiejętność: Odrzut smutku
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Cięcie |          5 |         +4 |      2 |    1 |
 
-##### Umiejętność: Bystryna Smutku
+##### Umiejętność: Rwący nurt smutku
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Cięcie |          6 |         +4 |      2 |    1 |
 
-##### Umiejętność: Płacz Szukający Czegoś
+##### Umiejętność: Płacz, który czegoś szuka
 
 | Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -3023,7 +3023,7 @@ ale to musiała być kumulacja przygnębienia i tlącej wilgoci, którą czuł t
 
 **Pasywki:**
 
-- **Ostatnia Walka** — przy 15% HP Szybkość jednostki zostaje ustalona na 1 i zyskuje 1 Spadek Mocy Ataku.
+- **Ostatnie podrygi** — przy 15% HP Szybkość jednostki zostaje ustalona na 1 i zyskuje 1 Spadek Mocy Ataku.
 nowo przywołane Stare Parasole mają o 30% więcej HP. co turę używa 'Płacz Szukający Czegoś'.
 
 #### Stary Parasol (wariant 2)
@@ -3053,7 +3053,7 @@ nowo przywołane Stare Parasole mają o 30% więcej HP. co turę używa 'Płacz 
 
 *Opis:* Część
 
-##### Umiejętność: Sypiący się Smutek (×2)
+##### Umiejętność: Rozsiewany smutek (×2)
 
 | Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -3061,69 +3061,69 @@ nowo przywołane Stare Parasole mają o 30% więcej HP. co turę używa 'Płacz 
 
 **Pasywki:**
 
-- **Stary i Porzucony** — gdy ta jednostka zostaje pokonana, pokonujący ją Grzesznik zyskuje 2 Pośpiechu w następnej turze.
+- **Porzucony stary parasol** — gdy ta jednostka zostaje pokonana, pokonujący ją Grzesznik zyskuje 2 Pośpiechu w następnej turze.
 wszystkie Części Błędnego Lisa otrzymują 2 Spętania i 1 Odłamki Parasola.
 
 **Spotkanie 19 · Walka z Anomalią** (piętro 2, sektor 1) — *Gwarny Krąg Dziewięciu*
 
-- **Fala 1:** Peccatulum Obżarstwa ×3 (poz. 31); Peccatulum Lenistwa ×1 (poz. 31); Peccatulum Przygnębienia ×1 (poz. 31)
+- **Fala 1:** Peccatulum Gulae ×3 (poz. 31); Peccatulum Pigritiae ×1 (poz. 31); Peccatulum Morositatis ×1 (poz. 31)
 
-*Opis przy wcześniejszym spotkaniu: Peccatulum Obżarstwa, Peccatulum Lenistwa, Peccatulum Przygnębienia.*
+*Opis przy wcześniejszym spotkaniu: Peccatulum Gulae, Peccatulum Pigritiae, Peccatulum Morositatis.*
 
 **Spotkanie 20 · Walka z Anomalią** (piętro 2, sektor 1) — *Więdnący Krąg Dziewięciu*
 
-- **Fala 1:** Peccatulum Obżarstwa ×3 (poz. 31); Peccatulum Lenistwa ×1 (poz. 31); Peccatulum Przygnębienia ×1 (poz. 31)
+- **Fala 1:** Peccatulum Gulae ×3 (poz. 31); Peccatulum Pigritiae ×1 (poz. 31); Peccatulum Morositatis ×1 (poz. 31)
 
-*Opis przy wcześniejszym spotkaniu: Peccatulum Obżarstwa, Peccatulum Lenistwa, Peccatulum Przygnębienia.*
+*Opis przy wcześniejszym spotkaniu: Peccatulum Gulae, Peccatulum Pigritiae, Peccatulum Morositatis.*
 
-**Wydarzenie · Wypowiedz życzenie** (piętro 2, sektor 1) — *Więdnący Krąg Dziewięciu*
+**Wydarzenie · Życzenie** (piętro 2, sektor 1) — *Więdnący Krąg Dziewięciu*
 
-"Czy to tam... gwiazdy?"  
-Patrząc w górę, dostrzegliśmy przez pęknięcie scenę wyglądającą jak nocne niebo.  
-"O, spadająca gwiazda!!"  
-Słyszałem, że spełnianie życzenia, gdy spada gwiazda, może je spełnić.  
+“Czy to… gwiazdy?”  
+Gdy uniosłem głowę, przez szczelinę dało się dojrzeć coś na kształt nocnego nieba.  
+“Patrzajcie, spadająca gwiazda!!”  
+Podobno życzenie wypowiedziane, gdy spada gwiazda, się spełnia.  
 Może i my spróbujemy?
 
-**Wybór 1:** Spełniamy życzenie.
+**Wybór 1:** Pomyśleć życzenie.
 
-*Wynik 1:* "Romantycznie."  
-Wszyscy cicho spełnili życzenie z zamkniętymi oczami.  
-Czyżby to wywołało odpowiedź?  
-Gdy oczy się otworzyły, na ziemi leżał błyszczący odłamek.  
-"Hm, ciekawe, kto o to poprosił?"  
-Grzesznicy komentowali, ale to chyba nie było związane z życzeniami.  
-Zabraliśmy odłamek i opuściliśmy to miejsce.
+*Wynik 1:* “Jakież to romantyczne.”  
+Wszyscy zamknęli oczy i w ciszy pomyśleli życzenie.  
+Czyżby coś na któreś z nich odpowiedziało?  
+Gdy otworzyliśmy oczy, na ziemi leżał samotnie lśniący odłamek.  
+“Hm, ciekawe, kto życzył sobie czegoś takiego?”  
+Każdy coś tam mówił, ale z życzeniami chyba nie miało to nic wspólnego.  
+Zabraliśmy odłamek i opuściliśmy pomieszczenie.
 
-*Wynik 2:* "Romantycznie."  
-Wszyscy cicho spełnili życzenie z zamkniętymi oczami.  
-... Jednak nic się nie stało.  
-"Kto to był! Ktoś na pewno otworzył oczy w trakcie!"  
-Agując jednego wściekłego Grzesznika, opuściliśmy pokój.
+*Wynik 2:* “Jakież to romantyczne.”  
+Wszyscy zamknęli oczy i w ciszy pomyśleli życzenie.  
+…Ale nic się nie wydarzyło.  
+“Któż to był?! Ktoś zaiste otworzył oczy, jam tego pewna!”  
+Ułagodziwszy jakoś miotającą się Grzesznicę, opuściliśmy pomieszczenie.
 
-**Wybór 2:** Odpuszczamy.
+**Wybór 2:** Odejść.
 
-Gdyby ta przesądna bajka była naprawdę prawdziwa, dawno odzyskałbym swoją prawdziwą głowę.  
-Opuściliśmy pokój, wierząc, że ten wybór jest lepszy niż trwonienie czasu.
+Gdyby takie bajki działały, mój zegarowy łeb już dawno odzyskałby prawdziwą głowę.  
+Uznawszy, że to rozsądniejsze niż marnowanie czasu, opuściliśmy pomieszczenie.
 
-**Wydarzenie · Spróbuj Zagadać** (piętro 2, sektor 1) — *Więdnący Krąg Dziewięciu*
+**Wydarzenie · Zagadnąć** (piętro 2, sektor 1) — *Więdnący Krąg Dziewięciu*
 
-W oknie migają tajemnicze postacie.  
-Czy zrobimy coś?
+W oknie majaczy jakiś niewyraźny kształt.  
+Coś z tym zrobić?
 
-**Wybór 1:** Próbujemy rozmawiać.
+**Wybór 1:** Zagadnąć.
 
 *Dalej: Spróbuj Zagadać (ciąg dalszy poniżej).*
 
-**Wybór 2:** Milczymy.
+**Wybór 2:** Milczeć.
 
-Chciałbym, by ciszę skarczono.  
-Zdjęłobytochociażhałas,gdybyśrozerwałaciałoniebieskie.  
-Nagle okno pękło, a jego odłamki posypały się na Grzeszników.  
-Wszyscy Grzesznicy zostali ranni.  
-"... Fizycznie bolało."  
-Opuściliśmy pokój, część odłamków wciąż wpięta w nasze ciała.
+Chciałbym, żeby ktoś zganił tę ciszę.  
+Gdybyrozedrzećciałoniebieskie,pewniezabrzmiałbychoćjakiśdźwięk.  
+Nagle okno pękło, a odłamki rozprysły się na wszystkie strony.  
+Wszyscy Grzesznicy odnieśli rany.  
+“…Zabolało. I to cieleśnie.”  
+Z odłamkami szkła, których nie zdążyliśmy jeszcze powyciągać, opuściliśmy pomieszczenie.
 
-**Spróbuj Zagadać — ciąg dalszy** *(po wyborze „Próbujemy rozmawiać.”)*
+**Spróbuj Zagadać — ciąg dalszy** *(po wyborze „Zagadnąć.”)*
 
 Wszyscy Grzesznicy zwrócili się ku oknu.
 
@@ -3155,23 +3155,23 @@ Opuściliśmy pokój, słysząc poniewierki Grzeszników.
 
 **Spotkanie 21 · Walka** (piętro 2, sektor 1) — *Więdnący Krąg Dziewięciu*
 
-- **Fala 1:** Ożywiony Pracownik 3. Klasy K Corp. ×2 (poz. 32); Ożywiony Strażnik K Corp. ×1 (poz. 32); Ożywiony Pracownik 1. Klasy K Corp. ×1 (poz. 32); Ożywiony Pracownik 1. Klasy K Corp. (wariant 2) ×1 (poz. 32)
+- **Fala 1:** Wskrzeszony pracownik 3. klasy K Corp. ×2 (poz. 32); Wskrzeszony ochroniarz K Corp. ×1 (poz. 32); Wskrzeszony pracownik 1. klasy K Corp. ×1 (poz. 32); Wskrzeszony pracownik 1. klasy K Corp. (wariant 2) ×1 (poz. 32)
 
-*Opis przy wcześniejszym spotkaniu: Ożywiony Pracownik 3. Klasy K Corp., Ożywiony Strażnik K Corp., Ożywiony Pracownik 1. Klasy K Corp., Ożywiony Pracownik 1. Klasy K Corp. (wariant 2).*
+*Opis przy wcześniejszym spotkaniu: Wskrzeszony pracownik 3. klasy K Corp., Wskrzeszony ochroniarz K Corp., Wskrzeszony pracownik 1. klasy K Corp., Wskrzeszony pracownik 1. klasy K Corp. (wariant 2).*
 
 **Spotkanie 22 · Walka** (piętro 2, sektor 1) — *Więdnący Krąg Dziewięciu*
 
-- **Fala 1:** Ożywiony Pracownik 3. Klasy K Corp. ×2 (poz. 32); Ożywiony Strażnik K Corp. ×1 (poz. 32); Ożywiony Pracownik 1. Klasy K Corp. ×1 (poz. 32); Ożywiony Pracownik 1. Klasy K Corp. (wariant 2) ×1 (poz. 32)
+- **Fala 1:** Wskrzeszony pracownik 3. klasy K Corp. ×2 (poz. 32); Wskrzeszony ochroniarz K Corp. ×1 (poz. 32); Wskrzeszony pracownik 1. klasy K Corp. ×1 (poz. 32); Wskrzeszony pracownik 1. klasy K Corp. (wariant 2) ×1 (poz. 32)
 
-*Opis przy wcześniejszym spotkaniu: Ożywiony Pracownik 3. Klasy K Corp., Ożywiony Strażnik K Corp., Ożywiony Pracownik 1. Klasy K Corp., Ożywiony Pracownik 1. Klasy K Corp. (wariant 2).*
+*Opis przy wcześniejszym spotkaniu: Wskrzeszony pracownik 3. klasy K Corp., Wskrzeszony ochroniarz K Corp., Wskrzeszony pracownik 1. klasy K Corp., Wskrzeszony pracownik 1. klasy K Corp. (wariant 2).*
 
 **Spotkanie 23 · Trudna walka** (piętro 2, sektor 1) — *Więdnący Krąg Dziewięciu*
 
-- **Fala 1:** Ożywione Lobotomy E.G.O::Chlupotanie ×3 (poz. 33); Ożywione Lobotomy E.G.O::Czerwone Prześcieradło - Marile ×1 (poz. 33) (wsparcie); Ożywione Lobotomy E.G.O::Czerwone Prześcieradło ×1 (poz. 33) (wsparcie); Ożywione Lobotomy E.G.O::Czerwone Prześcieradło ×1 (poz. 33) (wsparcie); Ożywione Lobotomy E.G.O::Czerwone Prześcieradło ×1 (poz. 33) (wsparcie)
+- **Fala 1:** Odrodzone Lobotomy E.G.O::Chlupot ×3 (poz. 33); Odrodzone Lobotomy E.G.O::Czerwony Arkusz - Marile ×1 (poz. 33) (wsparcie); Odrodzone Lobotomy E.G.O::Czerwony Arkusz ×1 (poz. 33) (wsparcie); Odrodzone Lobotomy E.G.O::Czerwony Arkusz ×1 (poz. 33) (wsparcie); Odrodzone Lobotomy E.G.O::Czerwony Arkusz ×1 (poz. 33) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Ożywione Lobotomy E.G.O::Chlupotanie, Ożywione Lobotomy E.G.O::Czerwone Prześcieradło.*
+*Opis przy wcześniejszym spotkaniu: Odrodzone Lobotomy E.G.O::Chlupot, Odrodzone Lobotomy E.G.O::Czerwony Arkusz.*
 
-#### Ożywione Lobotomy E.G.O::Czerwone Prześcieradło - Marile
+#### Odrodzone Lobotomy E.G.O::Czerwony Arkusz - Marile
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 33) · też jako wsparcie.*
 
@@ -3191,43 +3191,43 @@ Opuściliśmy pokój, słysząc poniewierki Grzeszników.
 
 *Opis:* Zwykły Wróg
 
-##### Umiejętność: Spętająca Klątwa (×2)
+##### Umiejętność: Pętająca klątwa (×2)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          4 |         +7 |      1 |    1 |
 
-##### Umiejętność: Klątwa Ciosów (×2)
+##### Umiejętność: Klątwa obuchowa (×2)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          5 |         +3 |      2 |    1 |
 
-##### Umiejętność: Mnożące Się Talizmany (×2)
+##### Umiejętność: Mnożące się talizmany (×2)
 
 | Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Obuch |          6 |         +3 |      2 |    1 |
 
-##### Umiejętność: Paraliżująca Klątwa (×2)
+##### Umiejętność: Paraliżująca klątwa (×2)
 
 | Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Obuch |          5 |         +3 |      3 |    1 |
 
-##### Umiejętność: Duszący Talizman Klątwy (×2)
+##### Umiejętność: Talizman dławiącej klątwy (×2)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |          5 |         +9 |      1 |    1 |
 
-##### Umiejętność: Wygasający Talizman Klątwy (×2)
+##### Umiejętność: Talizman gasnącej klątwy (×2)
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Kłucie |          5 |         +6 |      2 |    1 |
 
-##### Umiejętność: Przenoszący Się Talizman Klątwy (×2)
+##### Umiejętność: Talizman przenoszącej się klątwy (×2)
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -3235,18 +3235,18 @@ Opuściliśmy pokój, słysząc poniewierki Grzeszników.
 
 **Pasywki:**
 
-- **Oplatający Talizman Klątwy** — zyskuje Splątane Talizmany Przekleństwa w liczbie równej liczbie starań przeprowadzonych przez jednostkę w ciągu tury.
-- **Duszący Talizman Klątwy** — przy 10 Splątanych Talizmanach Przekleństwa, podnosi Próg Przełamania o 10, a następnie usuwa ten status.
-- **Mnożący się Talizman Klątwy** — przy 30% HP lub mniej, nakłada o 1 więcej Ponownie Przymocowany Talizman Przekleństwa
-- **Wdzierający się Talizman Klątwy** — przy 30% HP lub mniej, jeżeli po zakończeniu ataku cel ma 5+ Ponownie Przymocowanego Talizmanu Przekleństwa, nakłada 2 Paraliżu w następnej turze.
-- **Fale Smutku** — przy trafieniu Rewersem, nakłada 2 Zatonięcia
-- **Rozlewający się Smutek** — na koniec tury, traci 5 Poczytalności
+- **Oplatający talizman klątwy** — zyskuje Splątane Talizmany Przekleństwa w liczbie równej liczbie starań przeprowadzonych przez jednostkę w ciągu tury.
+- **Dławiący talizman klątwy** — przy 10 Splątanych Talizmanach Przekleństwa, podnosi Próg Przełamania o 10, a następnie usuwa ten status.
+- **Mnożący się talizman klątwy** — przy 30% HP lub mniej, nakłada o 1 więcej Ponownie Przymocowany Talizman Przekleństwa
+- **Wżerający się talizman klątwy** — przy 30% HP lub mniej, jeżeli po zakończeniu ataku cel ma 5+ Ponownie Przymocowanego Talizmanu Przekleństwa, nakłada 2 Paraliżu w następnej turze.
+- **Napływ przygnębienia** — przy trafieniu Rewersem, nakłada 2 Zatonięcia
+- **Przelewający się smutek** — na koniec tury, traci 5 Poczytalności
 
 **Spotkanie 24 · Walka z bossem** (piętro 2, sektor 1) — *Więdnący Krąg Dziewięciu*
 
-- **Fala 1:** Wstrząsowa Stonoga ×1 (poz. 34)
+- **Fala 1:** Skolopendra Porażająca ×1 (poz. 34)
 
-#### Wstrząsowa Stonoga
+#### Skolopendra Porażająca
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 34).*
 
@@ -3263,7 +3263,7 @@ Opuściliśmy pokój, słysząc poniewierki Grzeszników.
 
 *Zapowiedź pojawia się w walce, zanim wydarzenie się zacznie.*
 
-**Punkt wyboru 1**
+**Punkt wyboru 1** — Wstrząsowa Stonoga
 
 *Zapowiedź:* Stonoga wije się, jakby zamierzała się zwinąć.
 
@@ -3315,55 +3315,55 @@ Chyba lepiej się przygotować, co?
 
 *Opis:* Część
 
-##### Umiejętność: Gryzienie
+##### Umiejętność: Rozszarpanie zębami
 
 | Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Kłucie |          4 |         +7 |      1 |    1 |
 
-##### Umiejętność: Klu Ogonem
+##### Umiejętność: Dźgnięcie ogonem
 
 | Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Kłucie |          4 |         +3 |      2 |    1 |
 
-##### Umiejętność: Owijka
+##### Umiejętność: Oplecenie i ściśnięcie
 
 | Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Obuch |          4 |         +8 |      1 |    1 |
 
-##### Umiejętność: Zalanie Prądem
+##### Umiejętność: Ładunek elektryczny
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Kłucie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Elektryczny Wyładowywnik
+##### Umiejętność: Uwolnienie prądu
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Kłucie |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Wyładowanie o Wysokim Napięciu
+##### Umiejętność: Wysokonapięciowe wyładowanie
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Obuch |          5 |         +4 |      2 |    5 |
 
-##### Umiejętność: Zwinięcie w Kłębek
+##### Umiejętność: Zwinięcie się w kłębek
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Neutral | obrona: blok |          1 |         +1 |      1 |    1 |
 
-##### Umiejętność: Wiercąca Głowa
+##### Umiejętność: Wijąca się głowa
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Kłucie |          6 |         +4 |      2 |    1 |
 
-##### Umiejętność: Wiercący Ogon
+##### Umiejętność: Wijący się ogon
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -3371,118 +3371,118 @@ Chyba lepiej się przygotować, co?
 
 **Pasywki:**
 
-- **Żywe Nerwy** — w chwili śmierci wszystkie Umiejętności w tej turze zostają anulowane.
+- **Żywe nerwy** — w chwili śmierci wszystkie Umiejętności w tej turze zostają anulowane.
 podwaja posiadaną liczbę Samoładowania.
 
 **Spotkanie 25 · Walka z Anomalią** (piętro 3, sektor 1) — *Kwadratowy Pokój N Corp.*
 
-- **Fala 1:** Peccatulum Lenistwa ×2 (poz. 32); Peccatulum Przygnębienia ×2 (poz. 32)
+- **Fala 1:** Peccatulum Pigritiae ×2 (poz. 32); Peccatulum Morositatis ×2 (poz. 32)
 
-*Opis przy wcześniejszym spotkaniu: Peccatulum Lenistwa, Peccatulum Przygnębienia.*
+*Opis przy wcześniejszym spotkaniu: Peccatulum Pigritiae, Peccatulum Morositatis.*
 
 **Spotkanie 26 · Walka** (piętro 3, sektor 1) — *Kwadratowy Pokój N Corp.*
 
-- **Fala 1:** Ożywiony Pracownik 3. Klasy K Corp. — Wzmocniony ×3 (poz. 33)
+- **Fala 1:** Wskrzeszony wzmocniony pracownik 3. klasy K Corp. ×3 (poz. 33)
 
-*Opis przy wcześniejszym spotkaniu: Ożywiony Pracownik 3. Klasy K Corp. — Wzmocniony.*
+*Opis przy wcześniejszym spotkaniu: Wskrzeszony wzmocniony pracownik 3. klasy K Corp..*
 
-**Wydarzenie · Biegniemy** (piętro 3, sektor 1) — *Kwadratowy Pokój N Corp.*
+**Wydarzenie · Biec** (piętro 3, sektor 1) — *Kwadratowy Pokój N Corp.*
 
-Przestrzeń się skręca.  
-Jednocześnie zza pleców dobiega znajomy krzyk.  
-Jakimś cudem przypomina krzyk Anomalii, którą wcześniej zamieniliśmy w jajo.  
-"Biec!!"  
-Trzynastu Grzeszników na ślepo rzuciło się w dół ścieżki.  
-"Do tamtego!"  
-"T-To wygląda na ślepą uliczkę..."  
-Grzesznicy zdają się bać... Mimo wszystko wejdziemy tam?
+Przestrzeń się wykrzywia.  
+W tej samej chwili goni nas znajomy ryk.  
+Nie wiem czemu, ale brzmi jak ryk Anomalii, którą wcześniej zamieniliśmy z powrotem w jajo.  
+“Biegiem!!”  
+Trzynastu Grzeszników pognało na oślep.  
+“Tam, do środka!”
 
-**Wybór 1:** Biegniemy.
+“T-to chyba ślepy zaułek…” Grzesznicy wyglądają na przestraszonych… Mimo to biec tam?
 
-*Dalej: Biegniemy. (ciąg dalszy poniżej).*
+**Wybór 1:** Biec
 
-**Wybór 2:** Nie biegniemy
+*Dalej: Biec (ciąg dalszy poniżej).*
 
-Wpadek w ślepą uliczkę może skończyć się tylko jednym.  
-"Kgh!"  
-Anomalia taranowała Grzeszników.  
-"Ty uparty byku..."  
-Nie mamy wyboru. Trzeba go znowu zamienić w jajo.
+**Wybór 2:** Nie biec
 
-*Walka po tym wyborze:*
-
-- **Fala 1:** Spiżowy Byk — Łzawiący ×1 (poz. 33)
-
-*Opis przy wcześniejszym spotkaniu: Spiżowy Byk — Łzawiący.*
-
-**Biegniemy. — ciąg dalszy** *(po wyborze „Biegniemy.”)*
-
-Pędzimy dalej w ślepą uliczkę.  
-"W- W ten sposób w końcu dostaniemy wypłatą!"  
-"Ten byk będzie tylko przyspieszał, im dłużej pogoni…"  
-Nie sposób ukryć niepokoju.  
-Co robimy?
-
-**Wybór 1:** Biegniemy.
-
-*Dalej: Biegniemy. (ciąg dalszy poniżej).*
-
-*Dalej: Biegniemy. (ciąg dalszy poniżej).*
-
-**Wybór 2:** Nie biegniemy
-
-Nie ma innego wyjścia.  
-Raczej przestaniemy biec i zaoszczędzimy choć trochę energii na nieuchronną walkę...  
-"Kgh!"  
-Anomalia taranowała Grzeszników.  
-"Ty uparty byku..."  
-Nie mamy wyboru. Trzeba go znowu zamienić w jajo.
+Wbiegając w ślepy zaułek, i tak wiadomo, jak to się skończy.  
+“Kgh!”  
+Pędząca Anomalia staranowała Grzeszników.  
+“Ty byczy sukinsynu…”  
+Nie ma wyjścia, trzeba ją znów zamienić w jajo.
 
 *Walka po tym wyborze:*
 
-- **Fala 1:** Spiżowy Byk — Łzawiący ×1 (poz. 33)
+- **Fala 1:** Spiżowy Byk - Łzawiący ×1 (poz. 33)
 
-*Opis przy wcześniejszym spotkaniu: Spiżowy Byk — Łzawiący.*
+*Opis przy wcześniejszym spotkaniu: Spiżowy Byk - Łzawiący.*
 
-**Biegniemy. — ciąg dalszy** *(po wyborze „Biegniemy.”)*
+**Biec — ciąg dalszy** *(po wyborze „Biec”)*
 
-I tak pędzimy dalej.  
-"Lepiej, by nie było innych okoliczności."  
-Jeden Grzesznik nagle wypowiedział trudne do zrozumienia zdanie.  
-"E?!"  
-Wtem ściana przed nami zmieniła się w szeroką przestrzeń.  
-Co teraz robimy?
+Pędzimy dalej przez ślepy zaułek.  
+“J-jak tak dalej pójdzie, w końcu nas staranuje!”  
+“Ten byk będzie tylko przyspieszał…”  
+Nikt nie ukrywa niepokoju.  
+Co robić?
 
-**Wybór 1:** Biegniemy.
+**Wybór 1:** Biec
 
-Dalej pędziliśmy przez przejście.  
-Choć zupełnie nie wiedzieliśmy, dokąd może prowadzić...  
-"Co?"  
+*Dalej: Biec (ciąg dalszy poniżej).*
+
+*Dalej: Biec (ciąg dalszy poniżej).*
+
+**Wybór 2:** Nie biec
+
+Nie ma rady.  
+Lepiej przestać biec i oszczędzić choć trochę sił na walkę…  
+“Kgh!”  
+Pędząca Anomalia staranowała Grzeszników.  
+“Ty byczy sukinsynu…”  
+Nie ma wyjścia, trzeba ją znów zamienić w jajo.
+
+*Walka po tym wyborze:*
+
+- **Fala 1:** Spiżowy Byk - Łzawiący ×1 (poz. 33)
+
+*Opis przy wcześniejszym spotkaniu: Spiżowy Byk - Łzawiący.*
+
+**Biec — ciąg dalszy** *(po wyborze „Biec”)*
+
+Mimo to pędzimy dalej.  
+“Lepiej, by innych okoliczności nie było wcale.”  
+Jeden z Grzeszników rzucił nagle coś trudnego do zrozumienia.  
+“Co?!”  
+I wtedy ślepa ściana, która zagradzała nam drogę, zmieniła się w rozległą przestrzeń.  
+Co teraz?
+
+**Wybór 1:** Biec
+
+Jak można się było spodziewać, pędzimy prosto w tę przestrzeń.  
+Nie mamy pojęcia, dokąd prowadzi…  
+“Co jest?”  
 Jak długo biegliśmy?  
-Skończyliśmy na arenie idealnej do walki z Anomalią.  
-"Ty uparty byku..."  
-Nie mamy wyboru. Trzeba go znowu zamienić w jajo.
+Przestrzeń, do której wypadliśmy, z jakiegoś powodu zmieniła się w miejsce w sam raz na walkę z Anomalią.  
+“Ty byczy sukinsynu…”  
+Nie ma wyjścia, trzeba ją znów zamienić w jajo.
 
 *Walka po tym wyborze:*
 
-- **Fala 1:** Spiżowy Byk — Łzawiący ×1 (poz. 33)
+- **Fala 1:** Spiżowy Byk - Łzawiący ×1 (poz. 33)
 
-*Opis przy wcześniejszym spotkaniu: Spiżowy Byk — Łzawiący.*
+*Opis przy wcześniejszym spotkaniu: Spiżowy Byk - Łzawiący.*
 
-**Wybór 2:** Nie biegniemy
+**Wybór 2:** Nie biec
 
-Tu się kończy ucieczka.  
-Ta straszna rzecz na nas rzuci się, i wiemy, że tak zrobi, co czyni to podwójnie strasznym.  
-Lecz mimo to, jakimś cudem miałem uczucie, że będzie dobrze.  
-"Ah..."  
-Anomalia przepłynęła przez nas i zniknęła w nieznanym.  
-Po jej śladzie znaleźliśmy niebieski płyn.
+Tu kończy się nasz bieg.  
+To straszne coś zaraz na nas wpadnie, a to, że o tym wiemy, tylko potęguje strach.  
+A jednak z jakiegoś powodu czułem, że wszystko będzie dobrze.  
+“Ach…”  
+Anomalia przemknęła przez nas jak przez mgłę i popędziła w nieznaną przestrzeń.  
+Tam, gdzie przebiegła, znaleźliśmy niebieski płyn.
 
 **Spotkanie 27 · Walka** (piętro 3, sektor 1) — *Kwadratowy Pokój N Corp.*
 
-- **Fala 1:** Wyobrażony Zbieracz 3. Klasy T Corp. ×3 (poz. 34)
+- **Fala 1:** Wyobrażony Poborca 3. klasy T Corp. ×3 (poz. 34)
 
-#### Wyobrażony Zbieracz 3. Klasy T Corp.
+#### Wyobrażony Poborca 3. klasy T Corp.
 
 *Wystąpienia w tej części: ×7 w 3 spotkaniach (poz. 34).*
 
@@ -3502,25 +3502,25 @@ Po jej śladzie znaleźliśmy niebieski płyn.
 
 *Opis:* Zwykły Wróg
 
-##### Umiejętność: Przeplatający Się Moment
+##### Umiejętność: Zazębiona chwila
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Obuch |          5 |         +9 |      1 |    1 |
 
-##### Umiejętność: Pochłanianie Czasu
+##### Umiejętność: Wchłonięcie czasu
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Kłucie |          6 |        +10 |      1 |    1 |
 
-##### Umiejętność: Przyspieszający Moment
+##### Umiejętność: Przyspieszająca chwila
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Obuch |          8 |         +4 |      2 |    1 |
 
-##### Umiejętność: Wypożyczony Czas
+##### Umiejętność: Pożyczony czas
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -3528,63 +3528,63 @@ Po jej śladzie znaleźliśmy niebieski płyn.
 
 **Pasywki:**
 
-- **Złoty Czas** — na koniec tury, jeżeli HP wynosi między 12% a 24%, natychmiast przywraca do 65% Maks. HP i dochodzi do siebie z Przełamania. (tylko 1 raz)
-- **Reakcja Cofnięcia Czasu** — po uaktywnieniu Złotego Czasu, zyskuje 3 Wrażliwości na koniec tury.
+- **Złota godzina** — na koniec tury, jeżeli HP wynosi między 12% a 24%, natychmiast przywraca do 65% Maks. HP i dochodzi do siebie z Przełamania. (tylko 1 raz)
+- **Odrzut cofania czasu** — po uaktywnieniu Złotego Czasu, zyskuje 3 Wrażliwości na koniec tury.
 
-**Wydarzenie** (piętro 3, sektor 1) — *Kwadratowy Pokój N Corp.*
+**Wydarzenie · Podejściedokwiatu** (piętro 3, sektor 1) — *Kwadratowy Pokój N Corp.*
 
-*DrzewoKwitnącestoi naśrodkuRówniny.  
-ŻadneInneDrzewoKwitnącieniejestwPobliżu(近處).  
-DrzewoKwitnącestało  
-ZKwiatamirozwitłymi wGorliwości(熱心)  
-PodobniejakmyśliODrzewachKwitnących wSwoichMyślach wGorliwości.*
+*Pośrodkurówniny stoijednokwitnącedrzewo.  
+Wpobliżużadnegokwitnącegodrzewaniema.  
+Kwitnącedrzewo,jakbyżarliwiemyślało  
+odrzewie,októrymmyśli,  
+żarliwiekwitnącstoi.*
 
-Co robimy?
+Co zrobić?
 
-**Wybór 1:** Podchodzimy do kwiatu.
+**Wybór 1:** Podejść do kwiatu.
 
-*DrzewoKwitnąceniemożedojechaćdoDrzewaKwitnącegowSwoichMyślach.*
+*Kwitnącedrzewoniemożedojśćdodrzewa,októrymmyśli.
 
-Silna fala odrzuciła wszystkich, nie pozwalając nam się zbliżyć.
+Silna fala odepchnęła wszystkich, jakby zakazywała podchodzić.*
 
-**Wybór 2:** Odpuszczamy.
+**Wybór 2:** Odejść.
 
-*DrzewoKwitnąceniemożedojechaćdoDrzewaKwitnącegowSwoichMyślach.  
-Rozszalałemsię.  
-Jakbyrobiłotodla(爲)jednegoDrzewaKwitnącego,odwzorowałemtakąDziwacznaNaśladowczość.*
+*Kwitnącedrzewoniemożedojśćdodrzewa,októrymmyśli.  
+Uciekłemnaoślep.  
+Jakbydlajednegokwitnącegodrzewa,odegrałemtakąosobliwąimitację.*
 
-W chwili, gdy mieliśmy odchodzić, drzewo rozsypało się i zniknęło.  
-Zabrano gałąź pozostawioną na jego miejscu.
+Gdy już mieliśmy odejść, drzewo rozsypało się i znikło.  
+Zabraliśmy gałąź, która została w jego miejscu.
 
 **Spotkanie 28 · Walka z Anomalią** (piętro 3, sektor 1) — *Kwadratowy Pokój N Corp.*
 
-- **Fala 1:** Peccatulum Lenistwa ×2 (poz. 33); Peccatulum Przygnębienia ×3 (poz. 33)
+- **Fala 1:** Peccatulum Pigritiae ×2 (poz. 33); Peccatulum Morositatis ×3 (poz. 33)
 
-*Opis przy wcześniejszym spotkaniu: Peccatulum Lenistwa, Peccatulum Przygnębienia.*
+*Opis przy wcześniejszym spotkaniu: Peccatulum Pigritiae, Peccatulum Morositatis.*
 
 **Spotkanie 29 · Trudna walka** (piętro 3, sektor 1) — *Kwadratowy Pokój N Corp.*
 
-- **Fala 1:** Wyobrażony Zbieracz 3. Klasy T Corp. ×2 (poz. 34); Ożywione Lobotomy E.G.O::Chlupotanie ×1 (poz. 34); Ożywione Lobotomy E.G.O::Czerwone Prześcieradło ×1 (poz. 34)
+- **Fala 1:** Wyobrażony Poborca 3. klasy T Corp. ×2 (poz. 34); Odrodzone Lobotomy E.G.O::Chlupot ×1 (poz. 34); Odrodzone Lobotomy E.G.O::Czerwony Arkusz ×1 (poz. 34)
 
-*Opis przy wcześniejszym spotkaniu: Wyobrażony Zbieracz 3. Klasy T Corp., Ożywione Lobotomy E.G.O::Chlupotanie, Ożywione Lobotomy E.G.O::Czerwone Prześcieradło.*
+*Opis przy wcześniejszym spotkaniu: Wyobrażony Poborca 3. klasy T Corp., Odrodzone Lobotomy E.G.O::Chlupot, Odrodzone Lobotomy E.G.O::Czerwony Arkusz.*
 
 **Spotkanie 30 · Walka z Anomalią** (piętro 3, sektor 1) — *Kwadratowy Pokój N Corp.*
 
-- **Fala 1:** Peccatulum Lenistwa ×2 (poz. 33); Peccatulum Przygnębienia ×2 (poz. 33)
+- **Fala 1:** Peccatulum Pigritiae ×2 (poz. 33); Peccatulum Morositatis ×2 (poz. 33)
 
-*Opis przy wcześniejszym spotkaniu: Peccatulum Lenistwa, Peccatulum Przygnębienia.*
+*Opis przy wcześniejszym spotkaniu: Peccatulum Pigritiae, Peccatulum Morositatis.*
 
 **Spotkanie 31 · Trudna walka** (piętro 3, sektor 1) — *Kwadratowy Pokój N Corp.*
 
-- **Fala 1:** Wyobrażony Zbieracz 3. Klasy T Corp. ×2 (poz. 34); Ożywiony Pracownik 3. Klasy K Corp. — Wzmocniony ×2 (poz. 34)
+- **Fala 1:** Wyobrażony Poborca 3. klasy T Corp. ×2 (poz. 34); Wskrzeszony wzmocniony pracownik 3. klasy K Corp. ×2 (poz. 34)
 
-*Opis przy wcześniejszym spotkaniu: Wyobrażony Zbieracz 3. Klasy T Corp., Ożywiony Pracownik 3. Klasy K Corp. — Wzmocniony.*
+*Opis przy wcześniejszym spotkaniu: Wyobrażony Poborca 3. klasy T Corp., Wskrzeszony wzmocniony pracownik 3. klasy K Corp..*
 
 **Spotkanie 32 · Walka z bossem** (piętro 3, sektor 1) — *Kwadratowy Pokój N Corp.*
 
-- **Fala 1:** Dongrang, Który Zaprzecza Wszystku ×1 (poz. 35); Drzewo Próżności ×4 (poz. 35) (wsparcie); Drzewo Urazy ×4 (poz. 35) (wsparcie); Drzewo Urazy ×2 (poz. 35) (wsparcie)
+- **Fala 1:** Dongrang, Który Wszystkiemu Przeczy ×1 (poz. 35); Drzewo Próżności ×4 (poz. 35) (wsparcie); Drzewo Zadawnionej Urazy ×4 (poz. 35) (wsparcie); Drzewo Zadawnionej Urazy ×2 (poz. 35) (wsparcie)
 
-#### Dongrang, Który Zaprzecza Wszystku
+#### Dongrang, Który Wszystkiemu Przeczy
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 35).*
 
@@ -3611,7 +3611,7 @@ Zabrano gałąź pozostawioną na jego miejscu.
 
 *Opis:* Część
 
-##### Umiejętność: Ty Też Jesteś Pusty
+##### Umiejętność: Ty też jesteś pusty
 
 | Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -3623,7 +3623,7 @@ Zabrano gałąź pozostawioną na jego miejscu.
 | ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Cięcie |          3 |         +5 |      2 |    1 |
 
-##### Umiejętność: Przerzedzenie
+##### Umiejętność: Przerzedzanie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -3634,6 +3634,10 @@ Zabrano gałąź pozostawioną na jego miejscu.
 | Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Cięcie |         10 |         +4 |      1 |    3 |
+
+**Pasywki:**
+
+- **Tekst niewyświetlany (bez tłumaczenia)** — Tekst niewyświetlany (bez tłumaczenia)
 
 #### Drzewo Próżności
 
@@ -3667,16 +3671,16 @@ Zabrano gałąź pozostawioną na jego miejscu.
 
 **Pasywki:**
 
-- **Jaśniejąca Próżność** — gdy ta jednostka jest obecna, Dongrang zyskuje 1 Ochronę i 1 Wzrost Mocy Ataku na początku każdej tury
-- **Szczere Osiągnięcie** — gdy ta jednostka ma Szczere Osiągnięcie, stosowane są następujące efekty:
+- **Lśniąca próżność** — gdy ta jednostka jest obecna, Dongrang zyskuje 1 Ochronę i 1 Wzrost Mocy Ataku na początku każdej tury
+- **Upragnione osiągnięcie** — gdy ta jednostka ma Szczere Osiągnięcie, stosowane są następujące efekty:
 - może zostać pokonana wyłącznie atakami Dongranga.
 - jeżeli Grzesznik sprowadzi HP tej jednostki do 1, Grzesznik przywraca HP, a ta jednostka zyskuje Pustą Chwałę.
 - jeżeli Dongrang pokona tę jednostkę, Dongrang przywraca HP, a w następnej turze zostaje wzmocniony
-- **Pusta Chwała** — gdy ta jednostka ma Pustą Chwałę, stosowane są następujące efekty:
+- **Pusty zaszczyt** — gdy ta jednostka ma Pustą Chwałę, stosowane są następujące efekty:
 - może zostać pokonana wyłącznie atakami Dongranga.
 - jeżeli Dongrang pokona tę jednostkę, Dongrang traci HP, zyskuje 1 Emptiness i w następnej turze zostaje osłabiony
 
-#### Drzewo Urazy
+#### Drzewo Zadawnionej Urazy
 
 *Wystąpienia w tej części: ×6 w 1 spotkaniu (poz. 35) · też jako wsparcie.*
 
@@ -3708,13 +3712,13 @@ Zabrano gałąź pozostawioną na jego miejscu.
 
 **Pasywki:**
 
-- **Dojrzały Owoc** — jednostka, która pokonała tę jednostkę, przywraca HP równe 5% Maks. HP i zyskuje 1 Pośpiechu oraz 1 Wzrost Mocy Ataku w następnej turze
+- **Zawiązany owoc** — jednostka, która pokonała tę jednostkę, przywraca HP równe 5% Maks. HP i zyskuje 1 Pośpiechu oraz 1 Wzrost Mocy Ataku w następnej turze
 
 **Spotkanie 33 · Walka z bossem** (piętro 3, sektor 1) — *Laboratorium K Corp.*
 
-- **Fala 1:** Rozkwitłe E.G.O::Nadzorca Farmy ×1 (poz. 35); Drzewo Pożądań ×4 (poz. 35); Drzewo Pożądań ×1 (poz. 35) (wsparcie); Chłonące Drzewo ×1 (poz. 35) (wsparcie)
+- **Fala 1:** Rozkwitłe E.G.O::Rządca ×1 (poz. 35); Drzewo Pragnień ×4 (poz. 35); Drzewo Pragnień ×1 (poz. 35) (wsparcie); Chłonące Drzewo ×1 (poz. 35) (wsparcie)
 
-#### Rozkwitłe E.G.O::Nadzorca Farmy
+#### Rozkwitłe E.G.O::Rządca
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 35).*
 
@@ -3736,25 +3740,25 @@ Zabrano gałąź pozostawioną na jego miejscu.
 
 *Zapowiedź pojawia się w walce, zanim wydarzenie się zacznie.*
 
-**Punkt wyboru 1** — Postaw mu przeszkodę.
+**Punkt wyboru 1** — Zastąpić mu drogę.
 
-Dongrang nie czuje już litości dla obiekty testów.
+Dongrang nie lituje się już nad tymi, na których prowadzi eksperymenty.
 
-Nawet gdyby jego technika nie została uznana...  
-Nawet gdyby myślał o żółtawym cielaku w rodzinnej wsi...  
-Nie jest już smutny.
+Nawet jeśli nikt nie uznaje jego technologii…  
+Nawet gdy myśli o płowym byczku, który został w rodzinnych stronach…  
+Nie jest mu już smutno.
 
-"Przeszłość jest zupełnie bezużyteczna. Spalę ją całą."
+“Przeszłość jest bezużyteczna. Spalę ją całą.”
 
-"A Yi Sangu, chciałbym, byś i ty zniknął."
+“Ty też, Yi Sang, mógłbyś wreszcie zniknąć.”
 
-Dongrang zaczyna natarcie na Yi Sanga.
+Dongrang rzuca się pędem na Yi Sanga.
 
-**Wybór 1:** Postaw mu przeszkodę.
+**Wybór 1:** Zastąpić mu drogę.
 
 *Dalej: Postaw mu przeszkodę. (ciąg dalszy poniżej).*
 
-**Postaw mu przeszkodę. — ciąg dalszy** *(po wyborze „Postaw mu przeszkodę.”)*
+**Postaw mu przeszkodę. — ciąg dalszy** *(po wyborze „Zastąpić mu drogę.”)*
 
 *Wybór:* Powstrzymać Dongranga?
 
@@ -3776,23 +3780,23 @@ Chyba atak był mocniejszy, niż się spodziewał. To Grzesznika odrzuciło.
 
 Pod kpiącym uśmiechem kryła się zimna furia.
 
-**Punkt wyboru 2** — Postaw mu przeszkodę.
+**Punkt wyboru 2** — Zastąpić mu drogę.
 
-"Postanowiłem... wymazać całą przeszłość."
+“Ja… postanowiłem wymazać całą przeszłość.”
 
-"Innymi słowy, gdy tylko Yi Sang zniknie, nie będę już mieć z wami żadnych spraw."
+“Innymi słowy, kiedy zniknie Yi Sang, nie będę miał z wami żadnych spraw.”
 
-Dongrang pociemniał twarzą, wydając się dość niezadowolony.
+Dongrang skrzywił się z wyraźnym niezadowoleniem.
 
-"Lecz... dlaczego ciągle przeszkadzacie?"
+“Więc… czemu ciągle mi przeszkadzacie?”
 
-Dongrang zdaje się szykować potężne uderzenie. Może tę lukę zdołamy dobrze wykorzystać.
+Wygląda na to, że Dongrang szykuje potężny cios. Może uda się wykorzystać lukę, którą przy tym zostawi.
 
-**Wybór 1:** Postaw mu przeszkodę.
+**Wybór 1:** Zastąpić mu drogę.
 
 *Dalej: Postaw mu przeszkodę. (ciąg dalszy poniżej).*
 
-**Postaw mu przeszkodę. — ciąg dalszy** *(po wyborze „Postaw mu przeszkodę.”)*
+**Postaw mu przeszkodę. — ciąg dalszy** *(po wyborze „Zastąpić mu drogę.”)*
 
 *Wybór:* Znowu powstrzymać Dongranga?
 
@@ -3818,26 +3822,26 @@ Grzesznika odrzucił jego atak.
 
 "Nie zostawiacie mi wyboru. Pozbędę się was wszystkich razem z Yi Sangiem i jego ideałem."
 
-**Punkt wyboru 3** — Postaw mu przeszkodę.
+**Punkt wyboru 3** — Zastąpić mu drogę.
 
-"Naprawdę nie powinienem marnować czasu w taki sposób."
+“Nie powinienem tracić tyle czasu.”
 
-Dongrang nagle jakby doszedł do wniosku, stając sztywno w miejscu.  
-A następnie spojrzał na sufit, jakby patrzył w gwiazdy na niebie.
+Dongrang staje jak wryty, jakby coś sobie nagle uświadomił.  
+I patrzy w sufit, jakby wypatrywał gwiazd na niebie.
 
-"W tej właśnie chwili... tracę na tym przez każdą sekundę, w której nie kwili."
+“Nawet teraz… tracę z każdą chwilą, w której to coś nie płacze.”
 
-"Okazje i czas, by zmienić świat... się rozsypują."
+“Szanse i czas, by zmienić świat… rozwiewają się.”
 
-Dongrang spojrzał wyszulonymi od krwi oczami.
+Dongrang mierzy nas przekrwionymi oczami.
 
-"Yi Sangu... Tylko ty, wystarczy, że tylko ty znikniesz, by to się skończyło!"
+“Yi Sang… Wystarczy, że ty, tylko ty znikniesz, i będzie po wszystkim, prawda?!”
 
-**Wybór 1:** Postaw mu przeszkodę.
+**Wybór 1:** Zastąpić mu drogę.
 
 *Dalej: Postaw mu przeszkodę. (ciąg dalszy poniżej).*
 
-**Postaw mu przeszkodę. — ciąg dalszy** *(po wyborze „Postaw mu przeszkodę.”)*
+**Postaw mu przeszkodę. — ciąg dalszy** *(po wyborze „Zastąpić mu drogę.”)*
 
 "……."
 
@@ -3884,31 +3888,31 @@ Dongrang sam wbił głębiej broń tkwiącą w nim.
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Cięcie |          3 |         +5 |      2 |    1 |
 
-##### Umiejętność: Wysiew
+##### Umiejętność: Siew
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Cięcie |          3 |         +3 |      3 |    1 |
 
-##### Umiejętność: Ułatwienie
+##### Umiejętność: Przyspieszenie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Cięcie |          8 |         +1 |      3 |    1 |
 
-##### Umiejętność: Rozrośnięcie
+##### Umiejętność: Nadmierny wzrost
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Kłucie |          5 |         +6 |      1 |    1 |
 
-##### Umiejętność: Czas Żniw
+##### Umiejętność: Czas żniw
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Kłucie |          7 |         +6 |      2 |    1 |
 
-##### Umiejętność: Bądź Moim Pokarmem
+##### Umiejętność: Proszę, zostań moją pożywką
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -3916,15 +3920,15 @@ Dongrang sam wbił głębiej broń tkwiącą w nim.
 
 **Pasywki:**
 
-- **Ku Ideałowi** — gdy HP spadnie do 85% i 50% Maks. HP, przywołuje 2 Drzewa Pożądań i zmienia wzór zachowania.
-- **Ku Ideałowi** — gdy HP spadnie do 85% Maks. HP, przywołuje 2 Drzewa Pożądań i zmienia wzór zachowania.
-- **Ku Ideałowi** — gdy HP spadnie do 50% Maks. HP, przywołuje 2 Drzewa Pożądań i zmienia wzór zachowania.
-- **Cena Zaniedbania** — jeżeli 'Czas Żniw' przegra w Starciu, traci 5 Poczytalności
-- **Gorzki Uśmiech** — w Panice zyskuje 2 Ochrony, a na początku następnej tury SP wraca do 0.
-- **Wyczerpujący Wysiłek** — po 3-krotnym użyciu Umiejętności 'Bądź Moim Pokarmem', w następnej turze przechodzi w stan Przełamania
-- **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
+- **Ku ideałowi** — gdy HP spadnie do 85% i 50% Maks. HP, przywołuje 2 Drzewa Pożądań i zmienia wzór zachowania.
+- **Ku ideałowi** — gdy HP spadnie do 85% Maks. HP, przywołuje 2 Drzewa Pożądań i zmienia wzór zachowania.
+- **Ku ideałowi** — gdy HP spadnie do 50% Maks. HP, przywołuje 2 Drzewa Pożądań i zmienia wzór zachowania.
+- **Cena odwrócenia się** — jeżeli 'Czas Żniw' przegra w Starciu, traci 5 Poczytalności
+- **Gorzki uśmiech** — w Panice zyskuje 2 Ochrony, a na początku następnej tury SP wraca do 0.
+- **Wyczerpanie sił** — po 3-krotnym użyciu Umiejętności 'Bądź Moim Pokarmem', w następnej turze przechodzi w stan Przełamania
+- **Stała panika** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
 
-#### Drzewo Pożądań
+#### Drzewo Pragnień
 
 *Wystąpienia w tej części: ×5 w 1 spotkaniu (poz. 35) · też jako wsparcie.*
 
@@ -3939,7 +3943,7 @@ Dongrang sam wbił głębiej broń tkwiącą w nim.
 
 **Części (anatomia):**
 
-##### Pożądanie
+##### Pragnienie
 
 | Parametr   | Wartość                                                                                                                    |
 | ---------- | -------------------------------------------------------------------------------------------------------------------------- |
@@ -3950,7 +3954,7 @@ Dongrang sam wbił głębiej broń tkwiącą w nim.
 
 *Opis:* Część
 
-##### Umiejętność: Rosnące Rezultaty
+##### Umiejętność: Rosnące plony
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -3964,7 +3968,7 @@ Dongrang sam wbił głębiej broń tkwiącą w nim.
 
 **Pasywki:**
 
-- **Jaśniejące Pożądanie** — gdy ta jednostka jest obecna, Dongrang zyskuje 1 Wzrost Obrażeń i 1 Ochronę na początku każdej tury
+- **Lśniące pragnienie** — gdy ta jednostka jest obecna, Dongrang zyskuje 1 Wzrost Obrażeń i 1 Ochronę na początku każdej tury
 
 #### Chłonące Drzewo
 
@@ -3998,4 +4002,4 @@ Dongrang sam wbił głębiej broń tkwiącą w nim.
 
 **Pasywki:**
 
-- **Jaśniejące Pożądanie** — gdy ta jednostka jest obecna, Dongrang zyskuje 1 Wzrost Obrażeń i 1 Ochronę na początku każdej tury
+- **Lśniące pragnienie** — gdy ta jednostka jest obecna, Dongrang zyskuje 1 Wzrost Obrażeń i 1 Ochronę na początku każdej tury

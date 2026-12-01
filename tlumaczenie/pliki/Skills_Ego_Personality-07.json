@@ -15,8 +15,7 @@
     "dataList[id=2070511].levelList[level=1].name": {
       "pl": "Holiday",
       "kr_sha256": "84dfbb22c160a7a4737719881b6124380ea73973c77955932036a7366e05f082",
-      "en_sha256": "992b3299061eb2b2e226baccfbb2ba6c122d1e0a85c66a1b9aee3bac5f9c76b3",
-      "origin": "ai"
+      "en_sha256": "992b3299061eb2b2e226baccfbb2ba6c122d1e0a85c66a1b9aee3bac5f9c76b3"
     },
     "dataList[id=2070511].levelList[level=3].abName": {
       "pl": "Sandolph",
@@ -39,8 +38,7 @@
     "dataList[id=2070511].levelList[level=3].name": {
       "pl": "Holiday",
       "kr_sha256": "84dfbb22c160a7a4737719881b6124380ea73973c77955932036a7366e05f082",
-      "en_sha256": "992b3299061eb2b2e226baccfbb2ba6c122d1e0a85c66a1b9aee3bac5f9c76b3",
-      "origin": "ai"
+      "en_sha256": "992b3299061eb2b2e226baccfbb2ba6c122d1e0a85c66a1b9aee3bac5f9c76b3"
     },
     "dataList[id=2070511].levelList[level=4].abName": {
       "pl": "Sandolph",
@@ -63,8 +61,7 @@
     "dataList[id=2070511].levelList[level=4].name": {
       "pl": "Holiday",
       "kr_sha256": "84dfbb22c160a7a4737719881b6124380ea73973c77955932036a7366e05f082",
-      "en_sha256": "992b3299061eb2b2e226baccfbb2ba6c122d1e0a85c66a1b9aee3bac5f9c76b3",
-      "origin": "ai"
+      "en_sha256": "992b3299061eb2b2e226baccfbb2ba6c122d1e0a85c66a1b9aee3bac5f9c76b3"
     },
     "dataList[id=2070521].levelList[level=1].abName": {
       "pl": "Sandolph",
@@ -87,8 +84,7 @@
     "dataList[id=2070521].levelList[level=1].name": {
       "pl": "Holiday",
       "kr_sha256": "84dfbb22c160a7a4737719881b6124380ea73973c77955932036a7366e05f082",
-      "en_sha256": "992b3299061eb2b2e226baccfbb2ba6c122d1e0a85c66a1b9aee3bac5f9c76b3",
-      "origin": "ai"
+      "en_sha256": "992b3299061eb2b2e226baccfbb2ba6c122d1e0a85c66a1b9aee3bac5f9c76b3"
     },
     "dataList[id=2070521].levelList[level=3].abName": {
       "pl": "Sandolph",
@@ -111,8 +107,7 @@
     "dataList[id=2070521].levelList[level=3].name": {
       "pl": "Holiday",
       "kr_sha256": "84dfbb22c160a7a4737719881b6124380ea73973c77955932036a7366e05f082",
-      "en_sha256": "992b3299061eb2b2e226baccfbb2ba6c122d1e0a85c66a1b9aee3bac5f9c76b3",
-      "origin": "ai"
+      "en_sha256": "992b3299061eb2b2e226baccfbb2ba6c122d1e0a85c66a1b9aee3bac5f9c76b3"
     },
     "dataList[id=2070521].levelList[level=4].abName": {
       "pl": "Sandolph",
@@ -135,8 +130,7 @@
     "dataList[id=2070521].levelList[level=4].name": {
       "pl": "Holiday",
       "kr_sha256": "84dfbb22c160a7a4737719881b6124380ea73973c77955932036a7366e05f082",
-      "en_sha256": "992b3299061eb2b2e226baccfbb2ba6c122d1e0a85c66a1b9aee3bac5f9c76b3",
-      "origin": "ai"
+      "en_sha256": "992b3299061eb2b2e226baccfbb2ba6c122d1e0a85c66a1b9aee3bac5f9c76b3"
     },
     "dataList[id=2070611].levelList[level=1].abName": {
       "pl": "Król w Okowach",
@@ -171,8 +165,7 @@
     "dataList[id=2070611].levelList[level=1].name": {
       "pl": "Więzy",
       "kr_sha256": "ead4f51bf6fba539c703b3d6870f8ac2fd986aabf1c77e4e292a75aa3524f9d3",
-      "en_sha256": "f61993f45462313356a2bc51f7c65cc036652c81698b897a6fba6b3ddf047464",
-      "origin": "ai"
+      "en_sha256": "f61993f45462313356a2bc51f7c65cc036652c81698b897a6fba6b3ddf047464"
     },
     "dataList[id=2070611].levelList[level=3].abName": {
       "pl": "Król w Okowach",
@@ -213,8 +206,7 @@
     "dataList[id=2070611].levelList[level=3].name": {
       "pl": "Więzy",
       "kr_sha256": "ead4f51bf6fba539c703b3d6870f8ac2fd986aabf1c77e4e292a75aa3524f9d3",
-      "en_sha256": "f61993f45462313356a2bc51f7c65cc036652c81698b897a6fba6b3ddf047464",
-      "origin": "ai"
+      "en_sha256": "f61993f45462313356a2bc51f7c65cc036652c81698b897a6fba6b3ddf047464"
     },
     "dataList[id=2070611].levelList[level=4].abName": {
       "pl": "Król w Okowach",
@@ -255,8 +247,7 @@
     "dataList[id=2070611].levelList[level=4].name": {
       "pl": "Więzy",
       "kr_sha256": "ead4f51bf6fba539c703b3d6870f8ac2fd986aabf1c77e4e292a75aa3524f9d3",
-      "en_sha256": "f61993f45462313356a2bc51f7c65cc036652c81698b897a6fba6b3ddf047464",
-      "origin": "ai"
+      "en_sha256": "f61993f45462313356a2bc51f7c65cc036652c81698b897a6fba6b3ddf047464"
     },
     "dataList[id=2070621].levelList[level=1].abName": {
       "pl": "Król w Okowach",
@@ -297,8 +288,7 @@
     "dataList[id=2070621].levelList[level=1].name": {
       "pl": "Więzy",
       "kr_sha256": "ead4f51bf6fba539c703b3d6870f8ac2fd986aabf1c77e4e292a75aa3524f9d3",
-      "en_sha256": "f61993f45462313356a2bc51f7c65cc036652c81698b897a6fba6b3ddf047464",
-      "origin": "ai"
+      "en_sha256": "f61993f45462313356a2bc51f7c65cc036652c81698b897a6fba6b3ddf047464"
     },
     "dataList[id=2070621].levelList[level=3].abName": {
       "pl": "Król w Okowach",
@@ -339,8 +329,7 @@
     "dataList[id=2070621].levelList[level=3].name": {
       "pl": "Więzy",
       "kr_sha256": "ead4f51bf6fba539c703b3d6870f8ac2fd986aabf1c77e4e292a75aa3524f9d3",
-      "en_sha256": "f61993f45462313356a2bc51f7c65cc036652c81698b897a6fba6b3ddf047464",
-      "origin": "ai"
+      "en_sha256": "f61993f45462313356a2bc51f7c65cc036652c81698b897a6fba6b3ddf047464"
     },
     "dataList[id=2070621].levelList[level=4].abName": {
       "pl": "Król w Okowach",
@@ -381,8 +370,7 @@
     "dataList[id=2070621].levelList[level=4].name": {
       "pl": "Więzy",
       "kr_sha256": "ead4f51bf6fba539c703b3d6870f8ac2fd986aabf1c77e4e292a75aa3524f9d3",
-      "en_sha256": "f61993f45462313356a2bc51f7c65cc036652c81698b897a6fba6b3ddf047464",
-      "origin": "ai"
+      "en_sha256": "f61993f45462313356a2bc51f7c65cc036652c81698b897a6fba6b3ddf047464"
     },
     "dataList[id=2070711].levelList[level=1].abName": {
       "pl": "Strzelec Przeklętej Kuli",
@@ -423,8 +411,7 @@
     "dataList[id=2070711].levelList[level=1].name": {
       "pl": "Złowieszcza Kula",
       "kr_sha256": "e9d43a5a1796343dd6355379bd406d0a6bdbdec45dc2d5e6b5bd506760ca5d49",
-      "en_sha256": "edf02308fdfe774b6b7ac84410f1aaba014cf7ec92cd8db49d685b13ee535bb8",
-      "origin": "ai"
+      "en_sha256": "edf02308fdfe774b6b7ac84410f1aaba014cf7ec92cd8db49d685b13ee535bb8"
     },
     "dataList[id=2070711].levelList[level=3].abName": {
       "pl": "Strzelec Przeklętej Kuli",
@@ -465,8 +452,7 @@
     "dataList[id=2070711].levelList[level=3].name": {
       "pl": "Złowieszcza Kula",
       "kr_sha256": "e9d43a5a1796343dd6355379bd406d0a6bdbdec45dc2d5e6b5bd506760ca5d49",
-      "en_sha256": "edf02308fdfe774b6b7ac84410f1aaba014cf7ec92cd8db49d685b13ee535bb8",
-      "origin": "ai"
+      "en_sha256": "edf02308fdfe774b6b7ac84410f1aaba014cf7ec92cd8db49d685b13ee535bb8"
     },
     "dataList[id=2070711].levelList[level=4].abName": {
       "pl": "Strzelec Przeklętej Kuli",
@@ -507,8 +493,7 @@
     "dataList[id=2070711].levelList[level=4].name": {
       "pl": "Złowieszcza Kula",
       "kr_sha256": "e9d43a5a1796343dd6355379bd406d0a6bdbdec45dc2d5e6b5bd506760ca5d49",
-      "en_sha256": "edf02308fdfe774b6b7ac84410f1aaba014cf7ec92cd8db49d685b13ee535bb8",
-      "origin": "ai"
+      "en_sha256": "edf02308fdfe774b6b7ac84410f1aaba014cf7ec92cd8db49d685b13ee535bb8"
     },
     "dataList[id=2070721].levelList[level=1].abName": {
       "pl": "Strzelec Przeklętej Kuli",
@@ -531,8 +516,7 @@
     "dataList[id=2070721].levelList[level=1].name": {
       "pl": "Złowieszcza Kula",
       "kr_sha256": "e9d43a5a1796343dd6355379bd406d0a6bdbdec45dc2d5e6b5bd506760ca5d49",
-      "en_sha256": "edf02308fdfe774b6b7ac84410f1aaba014cf7ec92cd8db49d685b13ee535bb8",
-      "origin": "ai"
+      "en_sha256": "edf02308fdfe774b6b7ac84410f1aaba014cf7ec92cd8db49d685b13ee535bb8"
     },
     "dataList[id=2070721].levelList[level=3].abName": {
       "pl": "Strzelec Przeklętej Kuli",
@@ -555,8 +539,7 @@
     "dataList[id=2070721].levelList[level=3].name": {
       "pl": "Złowieszcza Kula",
       "kr_sha256": "e9d43a5a1796343dd6355379bd406d0a6bdbdec45dc2d5e6b5bd506760ca5d49",
-      "en_sha256": "edf02308fdfe774b6b7ac84410f1aaba014cf7ec92cd8db49d685b13ee535bb8",
-      "origin": "ai"
+      "en_sha256": "edf02308fdfe774b6b7ac84410f1aaba014cf7ec92cd8db49d685b13ee535bb8"
     },
     "dataList[id=2070721].levelList[level=4].abName": {
       "pl": "Strzelec Przeklętej Kuli",
@@ -579,8 +562,7 @@
     "dataList[id=2070721].levelList[level=4].name": {
       "pl": "Złowieszcza Kula",
       "kr_sha256": "e9d43a5a1796343dd6355379bd406d0a6bdbdec45dc2d5e6b5bd506760ca5d49",
-      "en_sha256": "edf02308fdfe774b6b7ac84410f1aaba014cf7ec92cd8db49d685b13ee535bb8",
-      "origin": "ai"
+      "en_sha256": "edf02308fdfe774b6b7ac84410f1aaba014cf7ec92cd8db49d685b13ee535bb8"
     },
     "dataList[id=2070811].levelList[level=1].abName": {
       "pl": "Nakręcany Ważek Czasu",
@@ -621,8 +603,7 @@
     "dataList[id=2070811].levelList[level=1].name": {
       "pl": "Przechylona Bezwładność",
       "kr_sha256": "c34c34dadfc324965b3b4a909d3abd95e35dafab5c9d46581bf2cae30154bc03",
-      "en_sha256": "412af133b0b04198e6e34d783932885cb8d02da7b3819cd021bed24dc363b213",
-      "origin": "ai"
+      "en_sha256": "412af133b0b04198e6e34d783932885cb8d02da7b3819cd021bed24dc363b213"
     },
     "dataList[id=2070811].levelList[level=3].abName": {
       "pl": "Nakręcany Ważek Czasu",
@@ -663,8 +644,7 @@
     "dataList[id=2070811].levelList[level=3].name": {
       "pl": "Przechylona Bezwładność",
       "kr_sha256": "c34c34dadfc324965b3b4a909d3abd95e35dafab5c9d46581bf2cae30154bc03",
-      "en_sha256": "412af133b0b04198e6e34d783932885cb8d02da7b3819cd021bed24dc363b213",
-      "origin": "ai"
+      "en_sha256": "412af133b0b04198e6e34d783932885cb8d02da7b3819cd021bed24dc363b213"
     },
     "dataList[id=2070811].levelList[level=4].abName": {
       "pl": "Nakręcany Ważek Czasu",
@@ -705,8 +685,7 @@
     "dataList[id=2070811].levelList[level=4].name": {
       "pl": "Przechylona Bezwładność",
       "kr_sha256": "c34c34dadfc324965b3b4a909d3abd95e35dafab5c9d46581bf2cae30154bc03",
-      "en_sha256": "412af133b0b04198e6e34d783932885cb8d02da7b3819cd021bed24dc363b213",
-      "origin": "ai"
+      "en_sha256": "412af133b0b04198e6e34d783932885cb8d02da7b3819cd021bed24dc363b213"
     },
     "dataList[id=2070821].levelList[level=1].abName": {
       "pl": "Nakręcany Ważek Czasu",
@@ -753,8 +732,7 @@
     "dataList[id=2070821].levelList[level=1].name": {
       "pl": "Przechylona Bezwładność",
       "kr_sha256": "c34c34dadfc324965b3b4a909d3abd95e35dafab5c9d46581bf2cae30154bc03",
-      "en_sha256": "412af133b0b04198e6e34d783932885cb8d02da7b3819cd021bed24dc363b213",
-      "origin": "ai"
+      "en_sha256": "412af133b0b04198e6e34d783932885cb8d02da7b3819cd021bed24dc363b213"
     },
     "dataList[id=2070821].levelList[level=3].abName": {
       "pl": "Nakręcany Ważek Czasu",
@@ -801,8 +779,7 @@
     "dataList[id=2070821].levelList[level=3].name": {
       "pl": "Przechylona Bezwładność",
       "kr_sha256": "c34c34dadfc324965b3b4a909d3abd95e35dafab5c9d46581bf2cae30154bc03",
-      "en_sha256": "412af133b0b04198e6e34d783932885cb8d02da7b3819cd021bed24dc363b213",
-      "origin": "ai"
+      "en_sha256": "412af133b0b04198e6e34d783932885cb8d02da7b3819cd021bed24dc363b213"
     },
     "dataList[id=2070821].levelList[level=4].abName": {
       "pl": "Nakręcany Ważek Czasu",
@@ -849,8 +826,7 @@
     "dataList[id=2070821].levelList[level=4].name": {
       "pl": "Przechylona Bezwładność",
       "kr_sha256": "c34c34dadfc324965b3b4a909d3abd95e35dafab5c9d46581bf2cae30154bc03",
-      "en_sha256": "412af133b0b04198e6e34d783932885cb8d02da7b3819cd021bed24dc363b213",
-      "origin": "ai"
+      "en_sha256": "412af133b0b04198e6e34d783932885cb8d02da7b3819cd021bed24dc363b213"
     },
     "dataList[id=2070911].levelList[level=1].abName": {
       "pl": "Kqe-1j-23",
@@ -897,8 +873,7 @@
     "dataList[id=2070911].levelList[level=1].name": {
       "pl": "Zameldowanie",
       "kr_sha256": "c837c700daa3cd078f83078d99773a6d118b7a471e7c9f45f13134e9ba0be31c",
-      "en_sha256": "3a25057985697a76f357ab7690a25cefc44eaf68bb4fd6cf992e776ea09c9b92",
-      "origin": "ai"
+      "en_sha256": "3a25057985697a76f357ab7690a25cefc44eaf68bb4fd6cf992e776ea09c9b92"
     },
     "dataList[id=2070911].levelList[level=3].abName": {
       "pl": "Kqe-1j-23",
@@ -945,8 +920,7 @@
     "dataList[id=2070911].levelList[level=3].name": {
       "pl": "Zameldowanie",
       "kr_sha256": "c837c700daa3cd078f83078d99773a6d118b7a471e7c9f45f13134e9ba0be31c",
-      "en_sha256": "3a25057985697a76f357ab7690a25cefc44eaf68bb4fd6cf992e776ea09c9b92",
-      "origin": "ai"
+      "en_sha256": "3a25057985697a76f357ab7690a25cefc44eaf68bb4fd6cf992e776ea09c9b92"
     },
     "dataList[id=2070911].levelList[level=4].abName": {
       "pl": "Kqe-1j-23",
@@ -993,8 +967,7 @@
     "dataList[id=2070911].levelList[level=4].name": {
       "pl": "Zameldowanie",
       "kr_sha256": "c837c700daa3cd078f83078d99773a6d118b7a471e7c9f45f13134e9ba0be31c",
-      "en_sha256": "3a25057985697a76f357ab7690a25cefc44eaf68bb4fd6cf992e776ea09c9b92",
-      "origin": "ai"
+      "en_sha256": "3a25057985697a76f357ab7690a25cefc44eaf68bb4fd6cf992e776ea09c9b92"
     },
     "dataList[id=2070921].levelList[level=1].abName": {
       "pl": "Kqe-1j-23",
@@ -1053,8 +1026,7 @@
     "dataList[id=2070921].levelList[level=1].name": {
       "pl": "Zameldowanie",
       "kr_sha256": "c837c700daa3cd078f83078d99773a6d118b7a471e7c9f45f13134e9ba0be31c",
-      "en_sha256": "3a25057985697a76f357ab7690a25cefc44eaf68bb4fd6cf992e776ea09c9b92",
-      "origin": "ai"
+      "en_sha256": "3a25057985697a76f357ab7690a25cefc44eaf68bb4fd6cf992e776ea09c9b92"
     },
     "dataList[id=2070921].levelList[level=3].abName": {
       "pl": "Kqe-1j-23",
@@ -1113,8 +1085,7 @@
     "dataList[id=2070921].levelList[level=3].name": {
       "pl": "Zameldowanie",
       "kr_sha256": "c837c700daa3cd078f83078d99773a6d118b7a471e7c9f45f13134e9ba0be31c",
-      "en_sha256": "3a25057985697a76f357ab7690a25cefc44eaf68bb4fd6cf992e776ea09c9b92",
-      "origin": "ai"
+      "en_sha256": "3a25057985697a76f357ab7690a25cefc44eaf68bb4fd6cf992e776ea09c9b92"
     },
     "dataList[id=2070921].levelList[level=4].abName": {
       "pl": "Kqe-1j-23",
@@ -1173,8 +1144,7 @@
     "dataList[id=2070921].levelList[level=4].name": {
       "pl": "Zameldowanie",
       "kr_sha256": "c837c700daa3cd078f83078d99773a6d118b7a471e7c9f45f13134e9ba0be31c",
-      "en_sha256": "3a25057985697a76f357ab7690a25cefc44eaf68bb4fd6cf992e776ea09c9b92",
-      "origin": "ai"
+      "en_sha256": "3a25057985697a76f357ab7690a25cefc44eaf68bb4fd6cf992e776ea09c9b92"
     }
   }
 }

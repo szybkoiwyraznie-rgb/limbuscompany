@@ -6,9 +6,9 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 ### Etap 5-70
 
-- **Fala 1:** BongBong [Pomarańczowy] ×2 (poz. 45); BongBong [Pomarańczowy] (wariant 2) ×2 (poz. 45); BongBong [Pomarańczowy] ×1 (poz. 60) (wsparcie); BongBong [Pomarańczowy] (wariant 2) ×1 (poz. 60) (wsparcie); BongBong [Pomarańczowy] (wariant 3) ×1 (poz. 60) (wsparcie); BunBun [Wyciskarka Soku - Pomarańczowa] ×1 (poz. 60) (wsparcie); BongBong [Pomarańczowy] (wariant 3) ×1 (poz. 45) (wsparcie); BongBong [Pomarańczowy] ×1 (poz. 45) (wsparcie); BongBong [Pomarańczowy] ×1 (poz. 45) (wsparcie); BongBong [Pomarańczowy] (wariant 2) ×1 (poz. 45) (wsparcie); BongBong [Pomarańczowy] (wariant 2) ×1 (poz. 45) (wsparcie); BongBong [Pomarańczowy] (wariant 3) ×1 (poz. 45) (wsparcie); BongBong [Pomarańczowy] (wariant 3) ×1 (poz. 45) (wsparcie); BongBong [Pomarańczowy] (wariant 2) ×1 (poz. 45) (wsparcie); BongBong [Pomarańczowy] ×1 (poz. 45) (wsparcie); BongBong [Pomarańczowy] ×1 (poz. 45) (wsparcie); BongBong [Pomarańczowy] (wariant 2) ×1 (poz. 45) (wsparcie); BongBong [Pomarańczowy] (wariant 2) ×1 (poz. 45) (wsparcie); BongBong [Pomarańczowy] (wariant 3) ×1 (poz. 45) (wsparcie); BongBong [Pomarańczowy] (wariant 3) ×1 (poz. 45) (wsparcie); BongBong [Pomarańczowy] ×1 (poz. 45) (wsparcie); BongBong [Pomarańczowy] (wariant 2) ×1 (poz. 45) (wsparcie); BunBun [Wyciskarka Soku - Pomarańczowa] ×1 (poz. 60) (wsparcie)
+- **Fala 1:** Bąbąbek [pomarańczowy] ×2 (poz. 45); Bąbąbek [pomarańczowy] (wariant 2) ×2 (poz. 45); Bąbąbek [pomarańczowy] ×1 (poz. 60) (wsparcie); Bąbąbek [pomarańczowy] (wariant 2) ×1 (poz. 60) (wsparcie); Bąbąbek [pomarańczowy] (wariant 3) ×1 (poz. 60) (wsparcie); Bąbąbek [wyciskarka - pomarańcza] ×1 (poz. 60) (wsparcie); Bąbąbek [pomarańczowy] (wariant 3) ×1 (poz. 45) (wsparcie); Bąbąbek [pomarańczowy] ×1 (poz. 45) (wsparcie); Bąbąbek [pomarańczowy] ×1 (poz. 45) (wsparcie); Bąbąbek [pomarańczowy] (wariant 2) ×1 (poz. 45) (wsparcie); Bąbąbek [pomarańczowy] (wariant 2) ×1 (poz. 45) (wsparcie); Bąbąbek [pomarańczowy] (wariant 3) ×1 (poz. 45) (wsparcie); Bąbąbek [pomarańczowy] (wariant 3) ×1 (poz. 45) (wsparcie); Bąbąbek [pomarańczowy] (wariant 2) ×1 (poz. 45) (wsparcie); Bąbąbek [pomarańczowy] ×1 (poz. 45) (wsparcie); Bąbąbek [pomarańczowy] ×1 (poz. 45) (wsparcie); Bąbąbek [pomarańczowy] (wariant 2) ×1 (poz. 45) (wsparcie); Bąbąbek [pomarańczowy] (wariant 2) ×1 (poz. 45) (wsparcie); Bąbąbek [pomarańczowy] (wariant 3) ×1 (poz. 45) (wsparcie); Bąbąbek [pomarańczowy] (wariant 3) ×1 (poz. 45) (wsparcie); Bąbąbek [pomarańczowy] ×1 (poz. 45) (wsparcie); Bąbąbek [pomarańczowy] (wariant 2) ×1 (poz. 45) (wsparcie); Bąbąbek [wyciskarka - pomarańcza] ×1 (poz. 60) (wsparcie)
 
-#### BongBong [Pomarańczowy]
+#### Bąbąbek [pomarańczowy]
 
 *Wystąpienia w tej części: ×16 w 2 spotkaniach (poz. 45, 60) · też jako wsparcie.*
 
@@ -23,7 +23,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                                                      |
 | ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------ |
@@ -35,25 +35,25 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Opis:* Korpus BongBong [Pomarańczowy]
 
-##### Umiejętność: Natarcie (×2)
+##### Umiejętność: Doskok (×2)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |          4 |         +6 |      1 |    1 |
 
-##### Umiejętność: Gryzące Pożeranie (×2)
+##### Umiejętność: Pochrupywanie (×2)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |          4 |         +4 |      2 |    1 |
 
-##### Umiejętność: Uzupełnienie Pomarańczowych Bąbli
+##### Umiejętność: Uzupełnienie bąbelków o smaku pomarańczy
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Nutka Bąbelkowego Smaku
+##### Umiejętność: Szczypta bąbelkowego smaku
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -61,15 +61,15 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Pasywki:**
 
-- **Wędrująca Próba** — przy pojawieniu się zyskuje 1~3 [Przygotowanie do Wędrówki Stada]
+- **Błądząca próba** — przy pojawieniu się zyskuje 1~3 [Przygotowanie do Wędrówki Stada]
 na początku tury, przy 0 [Przygotowanie do Wędrówki Stada], używa Umiejętności „Wędrówka Stada"
 (jeżeli jednostka jest Przełamana, dochodzi do siebie z Przełamania przy aktywacji tego efektu)
 
 jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
-- **Skrojone pod Podniebienie** — przy trafieniu atakiem w Typ obrażeń, wobec którego cel jest „Słaba" lub „Zabójcza" (Odporność > 1), nakłada 1 [Spętanie] w następnej turze (1 raz na Umiejętność)
-- **Sekret Smaku** — nakłada 1 [Pomarańczowy BongBong] na cel, który pokonał tę jednostkę
+- **Strzał w gust** — przy trafieniu atakiem w Typ obrażeń, wobec którego cel jest „Słaba" lub „Zabójcza" (Odporność > 1), nakłada 1 [Spętanie] w następnej turze (1 raz na Umiejętność)
+- **Sekret smaku** — nakłada 1 [Pomarańczowy BongBong] na cel, który pokonał tę jednostkę
 
-#### BongBong [Pomarańczowy] (wariant 2)
+#### Bąbąbek [pomarańczowy] (wariant 2)
 
 *Wystąpienia w tej części: ×18 w 2 spotkaniach (poz. 45, 60) · też jako wsparcie.*
 
@@ -84,7 +84,7 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                                                      |
 | ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------ |
@@ -96,25 +96,25 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 
 *Opis:* Korpus BongBong [Pomarańczowy]
 
-##### Umiejętność: Natarcie (×2)
+##### Umiejętność: Doskok (×2)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |          4 |         +6 |      1 |    1 |
 
-##### Umiejętność: Gryzące Pożeranie (×2)
+##### Umiejętność: Pochrupywanie (×2)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |          4 |         +4 |      2 |    1 |
 
-##### Umiejętność: Uzupełnienie Pomarańczowych Bąbli
+##### Umiejętność: Uzupełnienie bąbelków o smaku pomarańczy
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Nutka Bąbelkowego Smaku
+##### Umiejętność: Szczypta bąbelkowego smaku
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -122,15 +122,15 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 
 **Pasywki:**
 
-- **Wędrująca Próba** — przy pojawieniu się zyskuje 1~3 [Przygotowanie do Wędrówki Stada]
+- **Błądząca próba** — przy pojawieniu się zyskuje 1~3 [Przygotowanie do Wędrówki Stada]
 na początku tury, przy 0 [Przygotowanie do Wędrówki Stada], używa Umiejętności „Wędrówka Stada"
 (jeżeli jednostka jest Przełamana, dochodzi do siebie z Przełamania przy aktywacji tego efektu)
 
 jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
-- **Skrojone pod Podniebienie** — przy trafieniu atakiem w Typ obrażeń, wobec którego cel jest „Słaba" lub „Zabójcza" (Odporność > 1), nakłada 1 [Spętanie] w następnej turze (1 raz na Umiejętność)
-- **Sekret Smaku** — nakłada 1 [Pomarańczowy BongBong] na cel, który pokonał tę jednostkę
+- **Strzał w gust** — przy trafieniu atakiem w Typ obrażeń, wobec którego cel jest „Słaba" lub „Zabójcza" (Odporność > 1), nakłada 1 [Spętanie] w następnej turze (1 raz na Umiejętność)
+- **Sekret smaku** — nakłada 1 [Pomarańczowy BongBong] na cel, który pokonał tę jednostkę
 
-#### BongBong [Pomarańczowy] (wariant 3)
+#### Bąbąbek [pomarańczowy] (wariant 3)
 
 *Wystąpienia w tej części: ×12 w 2 spotkaniach (poz. 45, 60) · też jako wsparcie.*
 
@@ -145,7 +145,7 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                                                      |
 | ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------ |
@@ -157,25 +157,25 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 
 *Opis:* Korpus BongBong [Pomarańczowy]
 
-##### Umiejętność: Natarcie (×2)
+##### Umiejętność: Doskok (×2)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |          4 |         +6 |      1 |    1 |
 
-##### Umiejętność: Gryzące Pożeranie (×2)
+##### Umiejętność: Pochrupywanie (×2)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |          4 |         +4 |      2 |    1 |
 
-##### Umiejętność: Uzupełnienie Pomarańczowych Bąbli
+##### Umiejętność: Uzupełnienie bąbelków o smaku pomarańczy
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Nutka Bąbelkowego Smaku
+##### Umiejętność: Szczypta bąbelkowego smaku
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -183,15 +183,15 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 
 **Pasywki:**
 
-- **Wędrująca Próba** — przy pojawieniu się zyskuje 1~3 [Przygotowanie do Wędrówki Stada]
+- **Błądząca próba** — przy pojawieniu się zyskuje 1~3 [Przygotowanie do Wędrówki Stada]
 na początku tury, przy 0 [Przygotowanie do Wędrówki Stada], używa Umiejętności „Wędrówka Stada"
 (jeżeli jednostka jest Przełamana, dochodzi do siebie z Przełamania przy aktywacji tego efektu)
 
 jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
-- **Skrojone pod Podniebienie** — przy trafieniu atakiem w Typ obrażeń, wobec którego cel jest „Słaba" lub „Zabójcza" (Odporność > 1), nakłada 1 [Spętanie] w następnej turze (1 raz na Umiejętność)
-- **Sekret Smaku** — nakłada 1 [Pomarańczowy BongBong] na cel, który pokonał tę jednostkę
+- **Strzał w gust** — przy trafieniu atakiem w Typ obrażeń, wobec którego cel jest „Słaba" lub „Zabójcza" (Odporność > 1), nakłada 1 [Spętanie] w następnej turze (1 raz na Umiejętność)
+- **Sekret smaku** — nakłada 1 [Pomarańczowy BongBong] na cel, który pokonał tę jednostkę
 
-#### BunBun [Wyciskarka Soku - Pomarańczowa]
+#### Bąbąbek [wyciskarka - pomarańcza]
 
 *Wystąpienia w tej części: ×4 w 2 spotkaniach (poz. 60) · też jako wsparcie.*
 
@@ -206,7 +206,7 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                                                                              |
 | ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
@@ -218,25 +218,25 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 
 *Opis:* Korpus BunBun [Wyciskarka Soku - Pomarańczowa]
 
-##### Umiejętność: Chrupanie z Połykaniem
+##### Umiejętność: Przeżuwanie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |          7 |         +7 |      1 |    1 |
 
-##### Umiejętność: Napełnianie Średniego Pomarańczowego Bąbla
+##### Umiejętność: Napełnianie średniego bąbla pomarańczowego
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |          7 |         +4 |      2 |    1 |
 
-##### Umiejętność: Bardziej Gęste i Więcej
+##### Umiejętność: Mocniej i więcej
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |          7 |         +3 |      3 |    1 |
 
-##### Umiejętność: Pożywienie na Rozród BongBong
+##### Umiejętność: Pożeranie karmy dla rozmnażania Bąbąbków
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -244,24 +244,24 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 
 **Pasywki:**
 
-- **Krucha Pomarańczowa Bańka** — przy otrzymaniu trafienia atakiem bez kontr, otrzymuje +100% obrażeń
+- **Kruchy pomarańczowy bąbel** — przy otrzymaniu trafienia atakiem bez kontr, otrzymuje +100% obrażeń
 podczas Starcia z **Umiejętnościami zużywającymi amunicję** Moc Starcia -3, a wszystkie monety jej Umiejętności ataku zmieniają się w zwykłe monety.
-- **Wędrująca Próba** — na początku walki zyskuje 3 [Przygotowanie do Wędrówki Stada]
+- **Błądząca próba** — na początku walki zyskuje 3 [Przygotowanie do Wędrówki Stada]
 na początku tury, przy 0 [Przygotowanie do Wędrówki Stada], używa Umiejętności „Wędrówka Stada"
 (jeżeli jednostka jest Przełamana, dochodzi do siebie z Przełamania przy aktywacji tego efektu)
 
 jeżeli na polu bitwy nie pozostał żaden „BongBong" poza „BongBongami przywołanymi przez tę jednostkę", efekty Umiejętności „Wędrówka Stada" nie aktywują się, a jednostka zyskuje 3 [Przygotowanie do Wędrówki Stada] w następnej turze
-- **Trwająca Próba** — gdy po wycofaniu tej jednostki upłyną 4 tury, „ta jednostka" i wszystkie „BongBongi przywołane przez tę jednostkę" wracają na pole bitwy w liczbie dostępnych slotów. Następnie zyskuje 3 [Przygotowanie do Wędrówki Stada]
+- **Nieustająca próba** — gdy po wycofaniu tej jednostki upłyną 4 tury, „ta jednostka" i wszystkie „BongBongi przywołane przez tę jednostkę" wracają na pole bitwy w liczbie dostępnych slotów. Następnie zyskuje 3 [Przygotowanie do Wędrówki Stada]
 
 jeżeli przy próbie powrotu wszystkie sloty bojowe są zajęte, wycofuje 1 losową jednostkę BongBong i wraca na pole bitwy.
-- **Produkcja Żywności** — przy pokonaniu wroga przywołuje 1 BongBong
+- **Produkcja żywności** — przy pokonaniu wroga przywołuje 1 BongBong
 na koniec tury, przy 0 [Przygotowanie do Wędrówki Stada], przywołuje w następnej turze maksymalną liczbę BongBongów
 
 ### Etap 5-71
 
-- **Fala 1:** BongBong [Pomarańczowy] (wariant 4) ×2 (poz. 45); BongBong [Pomarańczowy] (wariant 5) ×1 (poz. 45); BongBong [Pomarańczowy] (wariant 6) ×1 (poz. 45); BunBun [Wyciskarka Soku - Pomarańczowa] (wariant 2) ×1 (poz. 60); BongBong [Pomarańczowy] (wariant 4) ×1 (poz. 60) (wsparcie); BongBong [Pomarańczowy] (wariant 5) ×1 (poz. 60) (wsparcie); BongBong [Pomarańczowy] (wariant 6) ×1 (poz. 60) (wsparcie); BunBun [Wyciskarka Soku - Pomarańczowa] (wariant 2) ×1 (poz. 60) (wsparcie); BongBong [Pomarańczowy] (wariant 5) ×1 (poz. 48) (wsparcie); BongBong [Pomarańczowy] (wariant 4) ×1 (poz. 48) (wsparcie); BongBong [Pomarańczowy] (wariant 4) ×1 (poz. 48) (wsparcie); BongBong [Pomarańczowy] (wariant 5) ×1 (poz. 48) (wsparcie); BongBong [Pomarańczowy] (wariant 5) ×1 (poz. 51) (wsparcie); BongBong [Pomarańczowy] (wariant 6) ×1 (poz. 51) (wsparcie); BongBong [Pomarańczowy] (wariant 6) ×1 (poz. 51) (wsparcie); BongBong [Pomarańczowy] (wariant 5) ×1 (poz. 54) (wsparcie); BongBong [Pomarańczowy] (wariant 4) ×1 (poz. 54) (wsparcie); BongBong [Pomarańczowy] (wariant 4) ×1 (poz. 54) (wsparcie); BongBong [Pomarańczowy] (wariant 5) ×1 (poz. 57) (wsparcie); BongBong [Pomarańczowy] (wariant 5) ×1 (poz. 57) (wsparcie); BongBong [Pomarańczowy] (wariant 6) ×1 (poz. 57) (wsparcie); BongBong [Pomarańczowy] (wariant 6) ×1 (poz. 60) (wsparcie); BongBong [Pomarańczowy] (wariant 4) ×1 (poz. 60) (wsparcie); BongBong [Pomarańczowy] (wariant 5) ×1 (poz. 60) (wsparcie)
+- **Fala 1:** Bąbąbek [pomarańczowy] (wariant 4) ×2 (poz. 45); Bąbąbek [pomarańczowy] (wariant 5) ×1 (poz. 45); Bąbąbek [pomarańczowy] (wariant 6) ×1 (poz. 45); Bąbąbek [wyciskarka - pomarańcza] (wariant 2) ×1 (poz. 60); Bąbąbek [pomarańczowy] (wariant 4) ×1 (poz. 60) (wsparcie); Bąbąbek [pomarańczowy] (wariant 5) ×1 (poz. 60) (wsparcie); Bąbąbek [pomarańczowy] (wariant 6) ×1 (poz. 60) (wsparcie); Bąbąbek [wyciskarka - pomarańcza] (wariant 2) ×1 (poz. 60) (wsparcie); Bąbąbek [pomarańczowy] (wariant 5) ×1 (poz. 48) (wsparcie); Bąbąbek [pomarańczowy] (wariant 4) ×1 (poz. 48) (wsparcie); Bąbąbek [pomarańczowy] (wariant 4) ×1 (poz. 48) (wsparcie); Bąbąbek [pomarańczowy] (wariant 5) ×1 (poz. 48) (wsparcie); Bąbąbek [pomarańczowy] (wariant 5) ×1 (poz. 51) (wsparcie); Bąbąbek [pomarańczowy] (wariant 6) ×1 (poz. 51) (wsparcie); Bąbąbek [pomarańczowy] (wariant 6) ×1 (poz. 51) (wsparcie); Bąbąbek [pomarańczowy] (wariant 5) ×1 (poz. 54) (wsparcie); Bąbąbek [pomarańczowy] (wariant 4) ×1 (poz. 54) (wsparcie); Bąbąbek [pomarańczowy] (wariant 4) ×1 (poz. 54) (wsparcie); Bąbąbek [pomarańczowy] (wariant 5) ×1 (poz. 57) (wsparcie); Bąbąbek [pomarańczowy] (wariant 5) ×1 (poz. 57) (wsparcie); Bąbąbek [pomarańczowy] (wariant 6) ×1 (poz. 57) (wsparcie); Bąbąbek [pomarańczowy] (wariant 6) ×1 (poz. 60) (wsparcie); Bąbąbek [pomarańczowy] (wariant 4) ×1 (poz. 60) (wsparcie); Bąbąbek [pomarańczowy] (wariant 5) ×1 (poz. 60) (wsparcie)
 
-#### BongBong [Pomarańczowy] (wariant 4)
+#### Bąbąbek [pomarańczowy] (wariant 4)
 
 *Wystąpienia w tej części: ×16 w 2 spotkaniach (poz. 45, 48, 54, 60) · też jako wsparcie.*
 
@@ -276,7 +276,7 @@ na koniec tury, przy 0 [Przygotowanie do Wędrówki Stada], przywołuje w nastę
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                                                      |
 | ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------ |
@@ -288,25 +288,25 @@ na koniec tury, przy 0 [Przygotowanie do Wędrówki Stada], przywołuje w nastę
 
 *Opis:* Korpus BongBong [Pomarańczowy]
 
-##### Umiejętność: Natarcie (×2)
+##### Umiejętność: Doskok (×2)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |          4 |         +6 |      1 |    1 |
 
-##### Umiejętność: Gryzące Pożeranie (×2)
+##### Umiejętność: Pochrupywanie (×2)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |          4 |         +4 |      2 |    1 |
 
-##### Umiejętność: Uzupełnienie Pomarańczowych Bąbli
+##### Umiejętność: Uzupełnienie bąbelków o smaku pomarańczy
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Nutka Bąbelkowego Smaku
+##### Umiejętność: Szczypta bąbelkowego smaku
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -314,15 +314,15 @@ na koniec tury, przy 0 [Przygotowanie do Wędrówki Stada], przywołuje w nastę
 
 **Pasywki:**
 
-- **Wędrująca Próba** — przy pojawieniu się zyskuje 1~3 [Przygotowanie do Wędrówki Stada]
+- **Błądząca próba** — przy pojawieniu się zyskuje 1~3 [Przygotowanie do Wędrówki Stada]
 na początku tury, przy 0 [Przygotowanie do Wędrówki Stada], używa Umiejętności „Wędrówka Stada"
 (jeżeli jednostka jest Przełamana, dochodzi do siebie z Przełamania przy aktywacji tego efektu)
 
 jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
-- **Skrojone pod Podniebienie** — przy trafieniu atakiem w Typ obrażeń, wobec którego cel jest „Słaba" lub „Zabójcza" (Odporność > 1), nakłada 1 [Spętanie] w następnej turze (1 raz na Umiejętność)
-- **Sekret Smaku** — nakłada 1 [Pomarańczowy BongBong] na cel, który pokonał tę jednostkę
+- **Strzał w gust** — przy trafieniu atakiem w Typ obrażeń, wobec którego cel jest „Słaba" lub „Zabójcza" (Odporność > 1), nakłada 1 [Spętanie] w następnej turze (1 raz na Umiejętność)
+- **Sekret smaku** — nakłada 1 [Pomarańczowy BongBong] na cel, który pokonał tę jednostkę
 
-#### BongBong [Pomarańczowy] (wariant 5)
+#### Bąbąbek [pomarańczowy] (wariant 5)
 
 *Wystąpienia w tej części: ×18 w 2 spotkaniach (poz. 45, 48, 51, 54, 57, 60) · też jako wsparcie.*
 
@@ -337,7 +337,7 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                                                      |
 | ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------ |
@@ -349,25 +349,25 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 
 *Opis:* Korpus BongBong [Pomarańczowy]
 
-##### Umiejętność: Natarcie (×2)
+##### Umiejętność: Doskok (×2)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |          4 |         +6 |      1 |    1 |
 
-##### Umiejętność: Gryzące Pożeranie (×2)
+##### Umiejętność: Pochrupywanie (×2)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |          4 |         +4 |      2 |    1 |
 
-##### Umiejętność: Uzupełnienie Pomarańczowych Bąbli
+##### Umiejętność: Uzupełnienie bąbelków o smaku pomarańczy
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Nutka Bąbelkowego Smaku
+##### Umiejętność: Szczypta bąbelkowego smaku
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -375,15 +375,15 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 
 **Pasywki:**
 
-- **Wędrująca Próba** — przy pojawieniu się zyskuje 1~3 [Przygotowanie do Wędrówki Stada]
+- **Błądząca próba** — przy pojawieniu się zyskuje 1~3 [Przygotowanie do Wędrówki Stada]
 na początku tury, przy 0 [Przygotowanie do Wędrówki Stada], używa Umiejętności „Wędrówka Stada"
 (jeżeli jednostka jest Przełamana, dochodzi do siebie z Przełamania przy aktywacji tego efektu)
 
 jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
-- **Skrojone pod Podniebienie** — przy trafieniu atakiem w Typ obrażeń, wobec którego cel jest „Słaba" lub „Zabójcza" (Odporność > 1), nakłada 1 [Spętanie] w następnej turze (1 raz na Umiejętność)
-- **Sekret Smaku** — nakłada 1 [Pomarańczowy BongBong] na cel, który pokonał tę jednostkę
+- **Strzał w gust** — przy trafieniu atakiem w Typ obrażeń, wobec którego cel jest „Słaba" lub „Zabójcza" (Odporność > 1), nakłada 1 [Spętanie] w następnej turze (1 raz na Umiejętność)
+- **Sekret smaku** — nakłada 1 [Pomarańczowy BongBong] na cel, który pokonał tę jednostkę
 
-#### BongBong [Pomarańczowy] (wariant 6)
+#### Bąbąbek [pomarańczowy] (wariant 6)
 
 *Wystąpienia w tej części: ×12 w 2 spotkaniach (poz. 45, 51, 57, 60) · też jako wsparcie.*
 
@@ -398,7 +398,7 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                                                      |
 | ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------ |
@@ -410,25 +410,25 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 
 *Opis:* Korpus BongBong [Pomarańczowy]
 
-##### Umiejętność: Natarcie (×2)
+##### Umiejętność: Doskok (×2)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |          4 |         +6 |      1 |    1 |
 
-##### Umiejętność: Gryzące Pożeranie (×2)
+##### Umiejętność: Pochrupywanie (×2)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |          4 |         +4 |      2 |    1 |
 
-##### Umiejętność: Uzupełnienie Pomarańczowych Bąbli
+##### Umiejętność: Uzupełnienie bąbelków o smaku pomarańczy
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Nutka Bąbelkowego Smaku
+##### Umiejętność: Szczypta bąbelkowego smaku
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -436,15 +436,15 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 
 **Pasywki:**
 
-- **Wędrująca Próba** — przy pojawieniu się zyskuje 1~3 [Przygotowanie do Wędrówki Stada]
+- **Błądząca próba** — przy pojawieniu się zyskuje 1~3 [Przygotowanie do Wędrówki Stada]
 na początku tury, przy 0 [Przygotowanie do Wędrówki Stada], używa Umiejętności „Wędrówka Stada"
 (jeżeli jednostka jest Przełamana, dochodzi do siebie z Przełamania przy aktywacji tego efektu)
 
 jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
-- **Skrojone pod Podniebienie** — przy trafieniu atakiem w Typ obrażeń, wobec którego cel jest „Słaba" lub „Zabójcza" (Odporność > 1), nakłada 1 [Spętanie] w następnej turze (1 raz na Umiejętność)
-- **Sekret Smaku** — nakłada 1 [Pomarańczowy BongBong] na cel, który pokonał tę jednostkę
+- **Strzał w gust** — przy trafieniu atakiem w Typ obrażeń, wobec którego cel jest „Słaba" lub „Zabójcza" (Odporność > 1), nakłada 1 [Spętanie] w następnej turze (1 raz na Umiejętność)
+- **Sekret smaku** — nakłada 1 [Pomarańczowy BongBong] na cel, który pokonał tę jednostkę
 
-#### BunBun [Wyciskarka Soku - Pomarańczowa] (wariant 2)
+#### Bąbąbek [wyciskarka - pomarańcza] (wariant 2)
 
 *Wystąpienia w tej części: ×4 w 2 spotkaniach (poz. 60) · też jako wsparcie.*
 
@@ -459,7 +459,7 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                                                                             |
 | ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -471,25 +471,25 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 
 *Opis:* Korpus BunBun [Wyciskarka Soku - Pomarańczowa]
 
-##### Umiejętność: Chrupanie z Połykaniem
+##### Umiejętność: Przeżuwanie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |          7 |         +7 |      1 |    1 |
 
-##### Umiejętność: Napełnianie Średniego Pomarańczowego Bąbla
+##### Umiejętność: Napełnianie średniego bąbla pomarańczowego
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |          7 |         +4 |      2 |    1 |
 
-##### Umiejętność: Bardziej Gęste i Więcej
+##### Umiejętność: Mocniej i więcej
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |          7 |         +3 |      3 |    1 |
 
-##### Umiejętność: Pożywienie na Rozród BongBong
+##### Umiejętność: Pożeranie karmy dla rozmnażania Bąbąbków
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -497,27 +497,27 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 
 **Pasywki:**
 
-- **Wędrująca Próba** — na początku walki zyskuje 3 [Przygotowanie do Wędrówki Stada]
+- **Błądząca próba** — na początku walki zyskuje 3 [Przygotowanie do Wędrówki Stada]
 na początku tury, przy 0 [Przygotowanie do Wędrówki Stada], używa Umiejętności „Wędrówka Stada"
 (jeżeli jednostka jest Przełamana, dochodzi do siebie z Przełamania przy aktywacji tego efektu)
 
 jeżeli na polu bitwy nie pozostał żaden „BongBong" poza „BongBongami przywołanymi przez tę jednostkę", efekty Umiejętności „Wędrówka Stada" nie aktywują się, a jednostka zyskuje 3 [Przygotowanie do Wędrówki Stada] w następnej turze
-- **Trwająca Próba** — gdy po wycofaniu tej jednostki upłyną 4 tury, „ta jednostka" i wszystkie „BongBongi przywołane przez tę jednostkę" wracają na pole bitwy w liczbie dostępnych slotów. Następnie zyskuje 3 [Przygotowanie do Wędrówki Stada]
+- **Nieustająca próba** — gdy po wycofaniu tej jednostki upłyną 4 tury, „ta jednostka" i wszystkie „BongBongi przywołane przez tę jednostkę" wracają na pole bitwy w liczbie dostępnych slotów. Następnie zyskuje 3 [Przygotowanie do Wędrówki Stada]
 
 jeżeli przy próbie powrotu wszystkie sloty bojowe są zajęte, wycofuje 1 losową jednostkę BongBong i wraca na pole bitwy.
-- **Krucha Pomarańczowa Bańka** — przy otrzymaniu trafienia atakiem bez kontr, otrzymuje +100% obrażeń
+- **Kruchy pomarańczowy bąbel** — przy otrzymaniu trafienia atakiem bez kontr, otrzymuje +100% obrażeń
 podczas Starcia z **Umiejętnościami zużywającymi amunicję** Moc Starcia -3, a wszystkie monety jej Umiejętności ataku zmieniają się w zwykłe monety.
-- **Produkcja Żywności** — przy pokonaniu wroga przywołuje 1 BongBong
+- **Produkcja żywności** — przy pokonaniu wroga przywołuje 1 BongBong
 na koniec tury, przy 0 [Przygotowanie do Wędrówki Stada], przywołuje w następnej turze maksymalną liczbę BongBongów
 
 ### Etap 5-72
 
-- **Fala 1:** BongBong [Pomarańczowy] ×2 (poz. 45); BongBong [Pomarańczowy] (wariant 2) ×2 (poz. 45); BongBong [Pomarańczowy] ×1 (poz. 60) (wsparcie); BongBong [Pomarańczowy] (wariant 2) ×1 (poz. 60) (wsparcie); BongBong [Pomarańczowy] (wariant 3) ×1 (poz. 60) (wsparcie); BunBun [Wyciskarka Soku - Pomarańczowa] ×1 (poz. 60) (wsparcie); BongBong [Pomarańczowy] (wariant 3) ×1 (poz. 45) (wsparcie); BongBong [Pomarańczowy] ×1 (poz. 45) (wsparcie); BongBong [Pomarańczowy] ×1 (poz. 45) (wsparcie); BongBong [Pomarańczowy] (wariant 2) ×1 (poz. 45) (wsparcie); BongBong [Pomarańczowy] (wariant 2) ×1 (poz. 45) (wsparcie); BongBong [Pomarańczowy] (wariant 3) ×1 (poz. 45) (wsparcie); BongBong [Pomarańczowy] (wariant 3) ×1 (poz. 45) (wsparcie); BongBong [Pomarańczowy] (wariant 2) ×1 (poz. 45) (wsparcie); BongBong [Pomarańczowy] ×1 (poz. 45) (wsparcie); BongBong [Pomarańczowy] ×1 (poz. 45) (wsparcie); BongBong [Pomarańczowy] (wariant 2) ×1 (poz. 45) (wsparcie); BongBong [Pomarańczowy] (wariant 2) ×1 (poz. 45) (wsparcie); BongBong [Pomarańczowy] (wariant 3) ×1 (poz. 45) (wsparcie); BongBong [Pomarańczowy] (wariant 3) ×1 (poz. 45) (wsparcie); BongBong [Pomarańczowy] ×1 (poz. 45) (wsparcie); BongBong [Pomarańczowy] (wariant 2) ×1 (poz. 45) (wsparcie); BunBun [Wyciskarka Soku - Pomarańczowa] ×1 (poz. 60) (wsparcie)
+- **Fala 1:** Bąbąbek [pomarańczowy] ×2 (poz. 45); Bąbąbek [pomarańczowy] (wariant 2) ×2 (poz. 45); Bąbąbek [pomarańczowy] ×1 (poz. 60) (wsparcie); Bąbąbek [pomarańczowy] (wariant 2) ×1 (poz. 60) (wsparcie); Bąbąbek [pomarańczowy] (wariant 3) ×1 (poz. 60) (wsparcie); Bąbąbek [wyciskarka - pomarańcza] ×1 (poz. 60) (wsparcie); Bąbąbek [pomarańczowy] (wariant 3) ×1 (poz. 45) (wsparcie); Bąbąbek [pomarańczowy] ×1 (poz. 45) (wsparcie); Bąbąbek [pomarańczowy] ×1 (poz. 45) (wsparcie); Bąbąbek [pomarańczowy] (wariant 2) ×1 (poz. 45) (wsparcie); Bąbąbek [pomarańczowy] (wariant 2) ×1 (poz. 45) (wsparcie); Bąbąbek [pomarańczowy] (wariant 3) ×1 (poz. 45) (wsparcie); Bąbąbek [pomarańczowy] (wariant 3) ×1 (poz. 45) (wsparcie); Bąbąbek [pomarańczowy] (wariant 2) ×1 (poz. 45) (wsparcie); Bąbąbek [pomarańczowy] ×1 (poz. 45) (wsparcie); Bąbąbek [pomarańczowy] ×1 (poz. 45) (wsparcie); Bąbąbek [pomarańczowy] (wariant 2) ×1 (poz. 45) (wsparcie); Bąbąbek [pomarańczowy] (wariant 2) ×1 (poz. 45) (wsparcie); Bąbąbek [pomarańczowy] (wariant 3) ×1 (poz. 45) (wsparcie); Bąbąbek [pomarańczowy] (wariant 3) ×1 (poz. 45) (wsparcie); Bąbąbek [pomarańczowy] ×1 (poz. 45) (wsparcie); Bąbąbek [pomarańczowy] (wariant 2) ×1 (poz. 45) (wsparcie); Bąbąbek [wyciskarka - pomarańcza] ×1 (poz. 60) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: BongBong [Pomarańczowy], BongBong [Pomarańczowy] (wariant 2), BongBong [Pomarańczowy] (wariant 3), BunBun [Wyciskarka Soku - Pomarańczowa].*
+*Opis przy wcześniejszym spotkaniu: Bąbąbek [pomarańczowy], Bąbąbek [pomarańczowy] (wariant 2), Bąbąbek [pomarańczowy] (wariant 3), Bąbąbek [wyciskarka - pomarańcza].*
 
 ### Etap 5-73
 
-- **Fala 1:** BongBong [Pomarańczowy] (wariant 4) ×2 (poz. 45); BongBong [Pomarańczowy] (wariant 5) ×1 (poz. 45); BongBong [Pomarańczowy] (wariant 6) ×1 (poz. 45); BunBun [Wyciskarka Soku - Pomarańczowa] (wariant 2) ×1 (poz. 60); BongBong [Pomarańczowy] (wariant 4) ×1 (poz. 60) (wsparcie); BongBong [Pomarańczowy] (wariant 5) ×1 (poz. 60) (wsparcie); BongBong [Pomarańczowy] (wariant 6) ×1 (poz. 60) (wsparcie); BunBun [Wyciskarka Soku - Pomarańczowa] (wariant 2) ×1 (poz. 60) (wsparcie); BongBong [Pomarańczowy] (wariant 5) ×1 (poz. 48) (wsparcie); BongBong [Pomarańczowy] (wariant 4) ×1 (poz. 48) (wsparcie); BongBong [Pomarańczowy] (wariant 4) ×1 (poz. 48) (wsparcie); BongBong [Pomarańczowy] (wariant 5) ×1 (poz. 48) (wsparcie); BongBong [Pomarańczowy] (wariant 5) ×1 (poz. 51) (wsparcie); BongBong [Pomarańczowy] (wariant 6) ×1 (poz. 51) (wsparcie); BongBong [Pomarańczowy] (wariant 6) ×1 (poz. 51) (wsparcie); BongBong [Pomarańczowy] (wariant 5) ×1 (poz. 54) (wsparcie); BongBong [Pomarańczowy] (wariant 4) ×1 (poz. 54) (wsparcie); BongBong [Pomarańczowy] (wariant 4) ×1 (poz. 54) (wsparcie); BongBong [Pomarańczowy] (wariant 5) ×1 (poz. 57) (wsparcie); BongBong [Pomarańczowy] (wariant 5) ×1 (poz. 57) (wsparcie); BongBong [Pomarańczowy] (wariant 6) ×1 (poz. 57) (wsparcie); BongBong [Pomarańczowy] (wariant 6) ×1 (poz. 60) (wsparcie); BongBong [Pomarańczowy] (wariant 4) ×1 (poz. 60) (wsparcie); BongBong [Pomarańczowy] (wariant 5) ×1 (poz. 60) (wsparcie)
+- **Fala 1:** Bąbąbek [pomarańczowy] (wariant 4) ×2 (poz. 45); Bąbąbek [pomarańczowy] (wariant 5) ×1 (poz. 45); Bąbąbek [pomarańczowy] (wariant 6) ×1 (poz. 45); Bąbąbek [wyciskarka - pomarańcza] (wariant 2) ×1 (poz. 60); Bąbąbek [pomarańczowy] (wariant 4) ×1 (poz. 60) (wsparcie); Bąbąbek [pomarańczowy] (wariant 5) ×1 (poz. 60) (wsparcie); Bąbąbek [pomarańczowy] (wariant 6) ×1 (poz. 60) (wsparcie); Bąbąbek [wyciskarka - pomarańcza] (wariant 2) ×1 (poz. 60) (wsparcie); Bąbąbek [pomarańczowy] (wariant 5) ×1 (poz. 48) (wsparcie); Bąbąbek [pomarańczowy] (wariant 4) ×1 (poz. 48) (wsparcie); Bąbąbek [pomarańczowy] (wariant 4) ×1 (poz. 48) (wsparcie); Bąbąbek [pomarańczowy] (wariant 5) ×1 (poz. 48) (wsparcie); Bąbąbek [pomarańczowy] (wariant 5) ×1 (poz. 51) (wsparcie); Bąbąbek [pomarańczowy] (wariant 6) ×1 (poz. 51) (wsparcie); Bąbąbek [pomarańczowy] (wariant 6) ×1 (poz. 51) (wsparcie); Bąbąbek [pomarańczowy] (wariant 5) ×1 (poz. 54) (wsparcie); Bąbąbek [pomarańczowy] (wariant 4) ×1 (poz. 54) (wsparcie); Bąbąbek [pomarańczowy] (wariant 4) ×1 (poz. 54) (wsparcie); Bąbąbek [pomarańczowy] (wariant 5) ×1 (poz. 57) (wsparcie); Bąbąbek [pomarańczowy] (wariant 5) ×1 (poz. 57) (wsparcie); Bąbąbek [pomarańczowy] (wariant 6) ×1 (poz. 57) (wsparcie); Bąbąbek [pomarańczowy] (wariant 6) ×1 (poz. 60) (wsparcie); Bąbąbek [pomarańczowy] (wariant 4) ×1 (poz. 60) (wsparcie); Bąbąbek [pomarańczowy] (wariant 5) ×1 (poz. 60) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: BongBong [Pomarańczowy] (wariant 4), BongBong [Pomarańczowy] (wariant 5), BongBong [Pomarańczowy] (wariant 6), BunBun [Wyciskarka Soku - Pomarańczowa] (wariant 2).*
+*Opis przy wcześniejszym spotkaniu: Bąbąbek [pomarańczowy] (wariant 4), Bąbąbek [pomarańczowy] (wariant 5), Bąbąbek [pomarańczowy] (wariant 6), Bąbąbek [wyciskarka - pomarańcza] (wariant 2).*

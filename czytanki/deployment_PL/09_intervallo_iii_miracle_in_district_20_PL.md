@@ -31,19 +31,19 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Opis:* wroga jednostka
 
-##### Umiejętność: Człowiek-om! (×2)
+##### Umiejętność: Człowieki są-um! (×2)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Obuch |          3 |         +2 |      2 |    1 |
 
-##### Umiejętność: Złapać Ich-om!
+##### Umiejętność: Łapać-um
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Obuch |          5 |         +7 |      1 |    1 |
 
-##### Umiejętność: Om, Om!!
+##### Umiejętność: Um, um!!
 
 | Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
@@ -51,8 +51,8 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Pasywki:**
 
-- **Świeży Człowieeek!** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
-- **Mojeee-ee** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
+- **Świeży człowiek-um** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
+- **Moje-um** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
 
 #### Czerwony Gnom
 
@@ -74,19 +74,19 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Opis:* wroga jednostka
 
-##### Umiejętność: Świeżuteńkie Mięsko-om (×2)
+##### Umiejętność: Świeżutkie-um (×2)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Obuch |          3 |         +3 |      2 |    1 |
 
-##### Umiejętność: Żwawy Jak Trzeba-om!
+##### Umiejętność: Żwawe-um!
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Obuch |          4 |         +8 |      1 |    1 |
 
-##### Umiejętność: Niczego To Nie Daje-om!
+##### Umiejętność: Zablokowane-um!
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -94,8 +94,8 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Pasywki:**
 
-- **Świeży Człowieeek!** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
-- **Mojeee-ee** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
+- **Świeży człowiek-um** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
+- **Moje-um** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
 
 #### Czarny Gnom
 
@@ -117,19 +117,19 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Opis:* wroga jednostka
 
-##### Umiejętność: Zrobię z Was Mebel-om! (×2)
+##### Umiejętność: Zrobim z was meble-um! (×2)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Cięcie |          5 |         +1 |      2 |    1 |
 
-##### Umiejętność: Ruchy z Tym-om!
+##### Umiejętność: Szybko przeniesim-um
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Cięcie |          5 |         +6 |      1 |    1 |
 
-##### Umiejętność: Hum hum~
+##### Umiejętność: Hum, hum~
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -137,8 +137,8 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Pasywki:**
 
-- **Świeży Człowieeek!** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
-- **Mojeee-ee** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
+- **Świeży człowiek-um** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
+- **Moje-um** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
 
 #### Dodoru
 
@@ -160,25 +160,25 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Opis:* wroga jednostka
 
-##### Umiejętność: Porwę Was-om! (×2)
+##### Umiejętność: Nie wypuścim-um (×2)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Obuch |          6 |         +4 |      1 |    1 |
 
-##### Umiejętność: Złoto Znalezione-om!
+##### Umiejętność: Żyła złota-um!
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Obuch |          4 |         +4 |      2 |    1 |
 
-##### Umiejętność: Materiał Lokalny-om!
+##### Umiejętność: Prosto od producenta-um!
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Obuch |          4 |         +4 |      3 |    1 |
 
-##### Umiejętność: Niczego To Nie Daje-om!
+##### Umiejętność: Zablokowane-um!
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -186,8 +186,8 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Pasywki:**
 
-- **Świeży Człowieeek!** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
-- **Mojeee-ee** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
+- **Świeży człowiek-um** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
+- **Moje-um** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
 
 ### Etap 4 · Prezenty Potworów
 
@@ -209,11 +209,11 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 ### Etap 7 · W Poszukiwaniu Dwójki
 
-- **Fala 1:** Czerwony Gnom ×3 (poz. 40); Czarny Gnom ×2 (poz. 40); Zielony Gnom ×1 (poz. 40) (wsparcie); Zielony Gnom ×1 (poz. 40) (wsparcie); Czerwony Gnom ×1 (poz. 40) (wsparcie); Czarny Gnom ×1 (poz. 40) (wsparcie); Gnom Kierownik ×1 (poz. 40) (wsparcie)
+- **Fala 1:** Czerwony Gnom ×3 (poz. 40); Czarny Gnom ×2 (poz. 40); Zielony Gnom ×1 (poz. 40) (wsparcie); Zielony Gnom ×1 (poz. 40) (wsparcie); Czerwony Gnom ×1 (poz. 40) (wsparcie); Czarny Gnom ×1 (poz. 40) (wsparcie); Gnom-Zarządca ×1 (poz. 40) (wsparcie)
 
 *Opis przy wcześniejszym spotkaniu: Czerwony Gnom, Czarny Gnom, Zielony Gnom.*
 
-#### Gnom Kierownik
+#### Gnom-Zarządca
 
 *Wystąpienia w tej części: ×7 w 4 spotkaniach (poz. 40) · też jako wsparcie.*
 
@@ -233,25 +233,25 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Opis:* wroga jednostka
 
-##### Umiejętność: Porwę Was-om! (×2)
+##### Umiejętność: Nie wypuścim-um (×2)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Obuch |          6 |         +4 |      1 |    1 |
 
-##### Umiejętność: Złoto Znalezione-om!
+##### Umiejętność: Żyła złota-um!
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Obuch |          4 |         +4 |      2 |    1 |
 
-##### Umiejętność: Materiał Lokalny-om!
+##### Umiejętność: Prosto od producenta-um!
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Obuch |          4 |         +4 |      3 |    1 |
 
-##### Umiejętność: Niczego To Nie Daje-om!
+##### Umiejętność: Zablokowane-um!
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -259,31 +259,31 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Pasywki:**
 
-- **Świeży Człowieeek!** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
-- **Mojeee-ee** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
+- **Świeży człowiek-um** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
+- **Moje-um** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
 
 ### Etap 8 · Komu Pakują Prezenty
 
-- **Fala 1:** Zielony Gnom ×2 (poz. 40); Czerwony Gnom ×2 (poz. 40); Czarny Gnom ×1 (poz. 40); Zielony Gnom ×1 (poz. 40) (wsparcie); Czerwony Gnom ×1 (poz. 40) (wsparcie); Zielony Gnom ×1 (poz. 40) (wsparcie); Czerwony Gnom ×1 (poz. 40) (wsparcie); Gnom Kierownik ×1 (poz. 40) (wsparcie)
+- **Fala 1:** Zielony Gnom ×2 (poz. 40); Czerwony Gnom ×2 (poz. 40); Czarny Gnom ×1 (poz. 40); Zielony Gnom ×1 (poz. 40) (wsparcie); Czerwony Gnom ×1 (poz. 40) (wsparcie); Zielony Gnom ×1 (poz. 40) (wsparcie); Czerwony Gnom ×1 (poz. 40) (wsparcie); Gnom-Zarządca ×1 (poz. 40) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Zielony Gnom, Czerwony Gnom, Czarny Gnom, Gnom Kierownik.*
+*Opis przy wcześniejszym spotkaniu: Zielony Gnom, Czerwony Gnom, Czarny Gnom, Gnom-Zarządca.*
 
 ### Etap 9 · Komu Pakują Prezenty
 
-- **Fala 1:** Zielony Gnom ×2 (poz. 40); Czerwony Gnom ×1 (poz. 40); Czarny Gnom ×1 (poz. 40); Gnom Kierownik ×1 (poz. 40); Zielony Gnom ×1 (poz. 40) (wsparcie); Czerwony Gnom ×1 (poz. 40) (wsparcie); Zielony Gnom ×1 (poz. 40) (wsparcie); Czerwony Gnom ×1 (poz. 40) (wsparcie); Gnom Kierownik ×1 (poz. 40) (wsparcie)
+- **Fala 1:** Zielony Gnom ×2 (poz. 40); Czerwony Gnom ×1 (poz. 40); Czarny Gnom ×1 (poz. 40); Gnom-Zarządca ×1 (poz. 40); Zielony Gnom ×1 (poz. 40) (wsparcie); Czerwony Gnom ×1 (poz. 40) (wsparcie); Zielony Gnom ×1 (poz. 40) (wsparcie); Czerwony Gnom ×1 (poz. 40) (wsparcie); Gnom-Zarządca ×1 (poz. 40) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Zielony Gnom, Czerwony Gnom, Czarny Gnom, Gnom Kierownik.*
+*Opis przy wcześniejszym spotkaniu: Zielony Gnom, Czerwony Gnom, Czarny Gnom, Gnom-Zarządca.*
 
 ### Etap 10 · Prezent Wykuty z Nienawiści
 
-- **Fala 1:** Zielony Gnom ×2 (poz. 40); Czerwony Gnom ×1 (poz. 40); Czarny Gnom ×1 (poz. 40); Gnom Kierownik ×1 (poz. 40); Zielony Gnom ×1 (poz. 40) (wsparcie); Zielony Gnom ×1 (poz. 40) (wsparcie); Czerwony Gnom ×1 (poz. 40) (wsparcie); Gnom Kierownik ×1 (poz. 40) (wsparcie); Gnom Kierownik ×1 (poz. 40) (wsparcie)
+- **Fala 1:** Zielony Gnom ×2 (poz. 40); Czerwony Gnom ×1 (poz. 40); Czarny Gnom ×1 (poz. 40); Gnom-Zarządca ×1 (poz. 40); Zielony Gnom ×1 (poz. 40) (wsparcie); Zielony Gnom ×1 (poz. 40) (wsparcie); Czerwony Gnom ×1 (poz. 40) (wsparcie); Gnom-Zarządca ×1 (poz. 40) (wsparcie); Gnom-Zarządca ×1 (poz. 40) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Zielony Gnom, Czerwony Gnom, Czarny Gnom, Gnom Kierownik.*
+*Opis przy wcześniejszym spotkaniu: Zielony Gnom, Czerwony Gnom, Czarny Gnom, Gnom-Zarządca.*
 
 ### Etap 11 · Olbrzym Rozwożący Prezenty
 
 - **Fala 1:** Zielony Gnom (wariant 2) ×1 (poz. 40); Czerwony Gnom (wariant 2) ×1 (poz. 40); Czarny Gnom (wariant 2) ×1 (poz. 40)
-- **Fala 2:** Zielony Gnom (wariant 2) ×1 (poz. 40); Czerwony Gnom (wariant 2) ×1 (poz. 40); Gnom Kierownik (wariant 2) ×2 (poz. 40)
+- **Fala 2:** Zielony Gnom (wariant 2) ×1 (poz. 40); Czerwony Gnom (wariant 2) ×1 (poz. 40); Gnom-Zarządca (wariant 2) ×2 (poz. 40)
 - **Fala 3:** Santata ×1 (poz. 40)
 
 #### Zielony Gnom (wariant 2)
@@ -306,7 +306,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                                                    |
 | ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -318,19 +318,19 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Opis:* Część
 
-##### Umiejętność: Człowiek-om! (×3)
+##### Umiejętność: Człowieki są-um! (×3)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Obuch |          3 |         +2 |      2 |    1 |
 
-##### Umiejętność: Złapać Ich-om! (×2)
+##### Umiejętność: Łapać-um (×2)
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Obuch |          5 |         +7 |      1 |    1 |
 
-##### Umiejętność: Om, Om!!
+##### Umiejętność: Um, um!!
 
 | Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
@@ -356,7 +356,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                                                    |
 | ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -368,19 +368,19 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Opis:* Część
 
-##### Umiejętność: Świeżuteńkie Mięsko-om (×3)
+##### Umiejętność: Świeżutkie-um (×3)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Obuch |          3 |         +3 |      2 |    1 |
 
-##### Umiejętność: Żwawy Jak Trzeba-om! (×2)
+##### Umiejętność: Żwawe-um! (×2)
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Obuch |          4 |         +8 |      1 |    1 |
 
-##### Umiejętność: Niczego To Nie Daje-om!
+##### Umiejętność: Zablokowane-um!
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -406,7 +406,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                                                    |
 | ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -418,25 +418,25 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Opis:* Część
 
-##### Umiejętność: Zrobię z Was Mebel-om! (×3)
+##### Umiejętność: Zrobim z was meble-um! (×3)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Cięcie |          5 |         +1 |      2 |    1 |
 
-##### Umiejętność: Ruchy z Tym-om! (×2)
+##### Umiejętność: Szybko przeniesim-um (×2)
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Cięcie |          5 |         +6 |      1 |    1 |
 
-##### Umiejętność: Hum hum~
+##### Umiejętność: Hum, hum~
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Neutral | obrona: unik |          5 |         +8 |      1 |    1 |
 
-#### Gnom Kierownik (wariant 2)
+#### Gnom-Zarządca (wariant 2)
 
 *Wystąpienia w tej części: ×4 w 2 spotkaniach (poz. 40).*
 
@@ -456,7 +456,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                                                    |
 | ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -468,25 +468,25 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Opis:* Część
 
-##### Umiejętność: Porwę Was-om! (×3)
+##### Umiejętność: Nie wypuścim-um (×3)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Obuch |          6 |         +4 |      1 |    1 |
 
-##### Umiejętność: Złoto Znalezione-om! (×2)
+##### Umiejętność: Żyła złota-um! (×2)
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Obuch |          4 |         +4 |      2 |    1 |
 
-##### Umiejętność: Materiał Lokalny-om!
+##### Umiejętność: Prosto od producenta-um!
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Obuch |          4 |         +4 |      3 |    1 |
 
-##### Umiejętność: Niczego To Nie Daje-om!
+##### Umiejętność: Zablokowane-um!
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -512,7 +512,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                                            |
 | ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -536,31 +536,31 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Opis:* Część
 
-##### Umiejętność: Bądź Radością
+##### Umiejętność: Bądźcie radością
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Obuch |          5 |         +3 |      1 |    1 |
 
-##### Umiejętność: Bądź Ukojeniem
+##### Umiejętność: Bądźcie pociechą
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Obuch |          4 |         +4 |      2 |    1 |
 
-##### Umiejętność: Prezent od Mnie
+##### Umiejętność: To prezent
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Obuch |          6 |         +8 |      1 |    1 |
 
-##### Umiejętność: Pakuję
+##### Umiejętność: Zapakuję was
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Obuch |          9 |         +3 |      3 |    1 |
 
-##### Umiejętność: Czas Zapakować Prezent
+##### Umiejętność: Pora pakowania prezentów
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -570,14 +570,14 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 - **Rechot Santaty** — przy 10+ Licznika [Ładowanie], zyskuje [HO! HO! HO!] w następnej turze.
 przy HP Korpusu 30% lub mniej, zyskuje [HO! HO! HO!] co turę.
-- **Gaśnięcie Światełek** — traci wszystkie Liczniki [Ładowanie], gdy przechodzi w Przełamanie.
-- **Rozproszony Oddech** — traci 1 [Oddech], gdy otrzymuje trafienie od Umiejętności ataku
+- **Zgaszone lampki** — traci wszystkie Liczniki [Ładowanie], gdy przechodzi w Przełamanie.
+- **Rozproszony oddech** — traci 1 [Oddech], gdy otrzymuje trafienie od Umiejętności ataku
 - **NIE MOGĘ ZAPAKOWAĆ PREZENTÓW!!** — Moc Bazowa „Pakuję” -2, jeżeli Część „Worek z Prezentami” została zniszczona.
 
 ### Etap 13 · Santata
 
 - **Fala 1:** Zielony Gnom (wariant 2) ×1 (poz. 40); Czerwony Gnom (wariant 2) ×1 (poz. 40); Czarny Gnom (wariant 2) ×1 (poz. 40)
-- **Fala 2:** Zielony Gnom (wariant 2) ×1 (poz. 40); Czerwony Gnom (wariant 2) ×1 (poz. 40); Gnom Kierownik (wariant 2) ×2 (poz. 40)
+- **Fala 2:** Zielony Gnom (wariant 2) ×1 (poz. 40); Czerwony Gnom (wariant 2) ×1 (poz. 40); Gnom-Zarządca (wariant 2) ×2 (poz. 40)
 - **Fala 3:** Santata ×1 (poz. 40)
 
-*Opis przy wcześniejszym spotkaniu: Zielony Gnom (wariant 2), Czerwony Gnom (wariant 2), Czarny Gnom (wariant 2), Gnom Kierownik (wariant 2), Santata.*
+*Opis przy wcześniejszym spotkaniu: Zielony Gnom (wariant 2), Czerwony Gnom (wariant 2), Czarny Gnom (wariant 2), Gnom-Zarządca (wariant 2), Santata.*

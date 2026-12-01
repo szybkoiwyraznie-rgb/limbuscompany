@@ -24,7 +24,7 @@ Sprawiał wrażenie chłodnego i oschłego, ale kiedy trzeba było, nie skąpił
 **Yi Sang:** …Zacna ta kawa.
 Choć on sam, rzecz jasna, wcale się nad tym nie zastanawiał.
 
-## Salsu Rodu Ostrza: historia Yi Sanga
+## Zabójca Rodu Ostrza: historia Yi Sanga
 
 **Yi Sang** (*Blade Lineage Salsu*): Chciałbym ledwie popatrzeć przez okno, lecz tu blask księżyca rozmywa się na papierze i nie sięga serca.
 Dziecko, wciąż z niezadowoleniem mrużąc oczy na okno z papieru, zdawało się nie zwracać na rozmówczynię najmniejszej uwagi.
@@ -38,7 +38,7 @@ Na ten przytyk dziecko zwane Yi Sangiem powoli opuściło wzrok i spojrzało na 
 **Yi Sang:** Ustępować to nie w mojej naturze.
 **Outis:** To czemu sam nas nie poprowadzisz? Po co ktoś taki wysuwa mnie na przywódczynię?
 **Yi Sang:** Trud i myślenie ponad potrzebę są dalekie od ideału.
-**Outis:** Mówi to ktoś, kogo nazywają salsu, bo zabija ponad potrzebę?
+**Outis:** Mówi to ktoś, kogo nazywają zabójcą, bo zabija ponad potrzebę?
 **Yi Sang:** Przy pracy wolę skupić się bez reszty.
 Pytania i odpowiedzi padały miarowo, aż dziecko z cieniami pod oczami nagle coś sobie przypomniało i dodało:
 **Yi Sang:** Ponadto, zda się, pytałaś mnie kiedyś: czemu na co dzień stroję błahe żarty, a gdy chwycę miecz, staję się zimny i twardy jak lód. Czy tak?
@@ -931,7 +931,7 @@ Only then did I finally realize...
 | Identity | Tytuł historii | Wersja |
 |---|---|---|
 | 10102 | Południowa Sekcja 6 Stowarzyszenia Seven: historia Yi Sanga | PL |
-| 10103 | Salsu Rodu Ostrza: historia Yi Sanga | PL |
+| 10103 | Zabójca Rodu Ostrza: historia Yi Sanga | PL |
 | 10104 | Rozkwitłe E.G.O::Krzew Korzenny: historia Yi Sanga | EN (fallback) |
 | 10105 | Fikser Biura Trzonowca: historia Yi Sanga | EN (fallback) |
 | 10106 | Agent porządkowy 3. poziomu W Corp.: historia Yi Sanga | PL |

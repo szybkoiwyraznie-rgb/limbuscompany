@@ -750,7 +750,7 @@ Because the emotion fueled by his determination... must have become ample susten
 Now... let the child press on. May his resolve never waver, even as the end draws near.
 Let us watch him together through the window.
 
-## P11214 — Lobotomy E.G.O:: Lampa
+## P11214 — Lobotomy E.G.O:: Lamp
 
 'The deceased employee's corpse has been collected and transported to a designated site within the Research Facility.'
 The LCE's death certificates are honest and straightforward. These cold, emotionless documents do not mince words as they record the facts, and nothing but the facts.

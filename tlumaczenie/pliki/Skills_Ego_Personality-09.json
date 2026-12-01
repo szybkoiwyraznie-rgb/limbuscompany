@@ -21,8 +21,7 @@
     "dataList[id=2090411].levelList[level=1].name": {
       "pl": "Wrząca Korozja",
       "kr_sha256": "cc1101045fc57c8809193ab076635f1f8bf2b1c170070b0385f451820d7022a6",
-      "en_sha256": "b64572c090fcf071236a1fca7ce05640f0e805bdc3d8532d8df15a9af6d9c4ae",
-      "origin": "ai"
+      "en_sha256": "b64572c090fcf071236a1fca7ce05640f0e805bdc3d8532d8df15a9af6d9c4ae"
     },
     "dataList[id=2090411].levelList[level=3].abName": {
       "pl": "Krocząca Perła",
@@ -57,8 +56,7 @@
     "dataList[id=2090411].levelList[level=3].name": {
       "pl": "Wrząca Korozja",
       "kr_sha256": "cc1101045fc57c8809193ab076635f1f8bf2b1c170070b0385f451820d7022a6",
-      "en_sha256": "b64572c090fcf071236a1fca7ce05640f0e805bdc3d8532d8df15a9af6d9c4ae",
-      "origin": "ai"
+      "en_sha256": "b64572c090fcf071236a1fca7ce05640f0e805bdc3d8532d8df15a9af6d9c4ae"
     },
     "dataList[id=2090411].levelList[level=4].abName": {
       "pl": "Krocząca Perła",
@@ -93,8 +91,7 @@
     "dataList[id=2090411].levelList[level=4].name": {
       "pl": "Wrząca Korozja",
       "kr_sha256": "cc1101045fc57c8809193ab076635f1f8bf2b1c170070b0385f451820d7022a6",
-      "en_sha256": "b64572c090fcf071236a1fca7ce05640f0e805bdc3d8532d8df15a9af6d9c4ae",
-      "origin": "ai"
+      "en_sha256": "b64572c090fcf071236a1fca7ce05640f0e805bdc3d8532d8df15a9af6d9c4ae"
     },
     "dataList[id=2090421].levelList[level=1].abName": {
       "pl": "Krocząca Perła",
@@ -123,8 +120,7 @@
     "dataList[id=2090421].levelList[level=1].name": {
       "pl": "Wrząca Korozja",
       "kr_sha256": "cc1101045fc57c8809193ab076635f1f8bf2b1c170070b0385f451820d7022a6",
-      "en_sha256": "b64572c090fcf071236a1fca7ce05640f0e805bdc3d8532d8df15a9af6d9c4ae",
-      "origin": "ai"
+      "en_sha256": "b64572c090fcf071236a1fca7ce05640f0e805bdc3d8532d8df15a9af6d9c4ae"
     },
     "dataList[id=2090421].levelList[level=3].abName": {
       "pl": "Krocząca Perła",
@@ -159,8 +155,7 @@
     "dataList[id=2090421].levelList[level=3].name": {
       "pl": "Wrząca Korozja",
       "kr_sha256": "cc1101045fc57c8809193ab076635f1f8bf2b1c170070b0385f451820d7022a6",
-      "en_sha256": "b64572c090fcf071236a1fca7ce05640f0e805bdc3d8532d8df15a9af6d9c4ae",
-      "origin": "ai"
+      "en_sha256": "b64572c090fcf071236a1fca7ce05640f0e805bdc3d8532d8df15a9af6d9c4ae"
     },
     "dataList[id=2090421].levelList[level=4].abName": {
       "pl": "Krocząca Perła",
@@ -195,8 +190,7 @@
     "dataList[id=2090421].levelList[level=4].name": {
       "pl": "Wrząca Korozja",
       "kr_sha256": "cc1101045fc57c8809193ab076635f1f8bf2b1c170070b0385f451820d7022a6",
-      "en_sha256": "b64572c090fcf071236a1fca7ce05640f0e805bdc3d8532d8df15a9af6d9c4ae",
-      "origin": "ai"
+      "en_sha256": "b64572c090fcf071236a1fca7ce05640f0e805bdc3d8532d8df15a9af6d9c4ae"
     },
     "dataList[id=2090511].levelList[level=1].abName": {
       "pl": "Skryba Niebiańskiego Egzekutora",
@@ -219,8 +213,7 @@
     "dataList[id=2090511].levelList[level=1].name": {
       "pl": "Egzekucja",
       "kr_sha256": "674e172f7ecce4db45b90e88938fbb8df53948cd4b8aa0ddf92b752be0ead336",
-      "en_sha256": "297ce3ef966e172d4fb4d350d4907fea385c7bf991db6d460dfa8cd1d8059c22",
-      "origin": "ai"
+      "en_sha256": "297ce3ef966e172d4fb4d350d4907fea385c7bf991db6d460dfa8cd1d8059c22"
     },
     "dataList[id=2090511].levelList[level=3].abName": {
       "pl": "Skryba Niebiańskiego Egzekutora",
@@ -249,8 +242,7 @@
     "dataList[id=2090511].levelList[level=3].name": {
       "pl": "Egzekucja",
       "kr_sha256": "674e172f7ecce4db45b90e88938fbb8df53948cd4b8aa0ddf92b752be0ead336",
-      "en_sha256": "297ce3ef966e172d4fb4d350d4907fea385c7bf991db6d460dfa8cd1d8059c22",
-      "origin": "ai"
+      "en_sha256": "297ce3ef966e172d4fb4d350d4907fea385c7bf991db6d460dfa8cd1d8059c22"
     },
     "dataList[id=2090511].levelList[level=4].abName": {
       "pl": "Skryba Niebiańskiego Egzekutora",
@@ -279,8 +271,7 @@
     "dataList[id=2090511].levelList[level=4].name": {
       "pl": "Egzekucja",
       "kr_sha256": "674e172f7ecce4db45b90e88938fbb8df53948cd4b8aa0ddf92b752be0ead336",
-      "en_sha256": "297ce3ef966e172d4fb4d350d4907fea385c7bf991db6d460dfa8cd1d8059c22",
-      "origin": "ai"
+      "en_sha256": "297ce3ef966e172d4fb4d350d4907fea385c7bf991db6d460dfa8cd1d8059c22"
     },
     "dataList[id=2090521].levelList[level=1].abName": {
       "pl": "Skryba Niebiańskiego Egzekutora",
@@ -309,8 +300,7 @@
     "dataList[id=2090521].levelList[level=1].name": {
       "pl": "Egzekucja",
       "kr_sha256": "674e172f7ecce4db45b90e88938fbb8df53948cd4b8aa0ddf92b752be0ead336",
-      "en_sha256": "297ce3ef966e172d4fb4d350d4907fea385c7bf991db6d460dfa8cd1d8059c22",
-      "origin": "ai"
+      "en_sha256": "297ce3ef966e172d4fb4d350d4907fea385c7bf991db6d460dfa8cd1d8059c22"
     },
     "dataList[id=2090521].levelList[level=3].abName": {
       "pl": "Skryba Niebiańskiego Egzekutora",
@@ -345,8 +335,7 @@
     "dataList[id=2090521].levelList[level=3].name": {
       "pl": "Egzekucja",
       "kr_sha256": "674e172f7ecce4db45b90e88938fbb8df53948cd4b8aa0ddf92b752be0ead336",
-      "en_sha256": "297ce3ef966e172d4fb4d350d4907fea385c7bf991db6d460dfa8cd1d8059c22",
-      "origin": "ai"
+      "en_sha256": "297ce3ef966e172d4fb4d350d4907fea385c7bf991db6d460dfa8cd1d8059c22"
     },
     "dataList[id=2090521].levelList[level=4].abName": {
       "pl": "Skryba Niebiańskiego Egzekutora",
@@ -381,8 +370,7 @@
     "dataList[id=2090521].levelList[level=4].name": {
       "pl": "Egzekucja",
       "kr_sha256": "674e172f7ecce4db45b90e88938fbb8df53948cd4b8aa0ddf92b752be0ead336",
-      "en_sha256": "297ce3ef966e172d4fb4d350d4907fea385c7bf991db6d460dfa8cd1d8059c22",
-      "origin": "ai"
+      "en_sha256": "297ce3ef966e172d4fb4d350d4907fea385c7bf991db6d460dfa8cd1d8059c22"
     },
     "dataList[id=2090611].levelList[level=1].abName": {
       "pl": "Czerwone Buty",
@@ -423,8 +411,7 @@
     "dataList[id=2090611].levelList[level=1].name": {
       "pl": "Krwawe Pożądanie",
       "kr_sha256": "12dd639eeca12bbb25406fc221313d42e9f227244e8601c3bed270c0cef2b467",
-      "en_sha256": "7118274c9c815114d63f6e862c7c9fe67ce98a022a01471db96735dae6ec566d",
-      "origin": "ai"
+      "en_sha256": "7118274c9c815114d63f6e862c7c9fe67ce98a022a01471db96735dae6ec566d"
     },
     "dataList[id=2090611].levelList[level=3].abName": {
       "pl": "Czerwone Buty",
@@ -465,8 +452,7 @@
     "dataList[id=2090611].levelList[level=3].name": {
       "pl": "Krwawe Pożądanie",
       "kr_sha256": "12dd639eeca12bbb25406fc221313d42e9f227244e8601c3bed270c0cef2b467",
-      "en_sha256": "7118274c9c815114d63f6e862c7c9fe67ce98a022a01471db96735dae6ec566d",
-      "origin": "ai"
+      "en_sha256": "7118274c9c815114d63f6e862c7c9fe67ce98a022a01471db96735dae6ec566d"
     },
     "dataList[id=2090611].levelList[level=4].abName": {
       "pl": "Czerwone Buty",
@@ -507,8 +493,7 @@
     "dataList[id=2090611].levelList[level=4].name": {
       "pl": "Krwawe Pożądanie",
       "kr_sha256": "12dd639eeca12bbb25406fc221313d42e9f227244e8601c3bed270c0cef2b467",
-      "en_sha256": "7118274c9c815114d63f6e862c7c9fe67ce98a022a01471db96735dae6ec566d",
-      "origin": "ai"
+      "en_sha256": "7118274c9c815114d63f6e862c7c9fe67ce98a022a01471db96735dae6ec566d"
     },
     "dataList[id=2090621].levelList[level=1].abName": {
       "pl": "Czerwone Buty",
@@ -537,8 +522,7 @@
     "dataList[id=2090621].levelList[level=1].name": {
       "pl": "Krwawe Pożądanie",
       "kr_sha256": "12dd639eeca12bbb25406fc221313d42e9f227244e8601c3bed270c0cef2b467",
-      "en_sha256": "7118274c9c815114d63f6e862c7c9fe67ce98a022a01471db96735dae6ec566d",
-      "origin": "ai"
+      "en_sha256": "7118274c9c815114d63f6e862c7c9fe67ce98a022a01471db96735dae6ec566d"
     },
     "dataList[id=2090621].levelList[level=3].abName": {
       "pl": "Czerwone Buty",
@@ -573,8 +557,7 @@
     "dataList[id=2090621].levelList[level=3].name": {
       "pl": "Krwawe Pożądanie",
       "kr_sha256": "12dd639eeca12bbb25406fc221313d42e9f227244e8601c3bed270c0cef2b467",
-      "en_sha256": "7118274c9c815114d63f6e862c7c9fe67ce98a022a01471db96735dae6ec566d",
-      "origin": "ai"
+      "en_sha256": "7118274c9c815114d63f6e862c7c9fe67ce98a022a01471db96735dae6ec566d"
     },
     "dataList[id=2090621].levelList[level=4].abName": {
       "pl": "Czerwone Buty",
@@ -609,8 +592,7 @@
     "dataList[id=2090621].levelList[level=4].name": {
       "pl": "Krwawe Pożądanie",
       "kr_sha256": "12dd639eeca12bbb25406fc221313d42e9f227244e8601c3bed270c0cef2b467",
-      "en_sha256": "7118274c9c815114d63f6e862c7c9fe67ce98a022a01471db96735dae6ec566d",
-      "origin": "ai"
+      "en_sha256": "7118274c9c815114d63f6e862c7c9fe67ce98a022a01471db96735dae6ec566d"
     },
     "dataList[id=2090711].levelList[level=1].abName": {
       "pl": "Cierpiący Miś",
@@ -645,8 +627,7 @@
     "dataList[id=2090711].levelList[level=1].name": {
       "pl": "Gwóźdź Klątwy",
       "kr_sha256": "c5dd98324b958bd4addae338a43ade39ec38201ad9870178baabf9652471c0d0",
-      "en_sha256": "8ba182266467481bf5c28c044081e5b291d3463e121c918ee10aa699d83361b4",
-      "origin": "ai"
+      "en_sha256": "8ba182266467481bf5c28c044081e5b291d3463e121c918ee10aa699d83361b4"
     },
     "dataList[id=2090711].levelList[level=3].abName": {
       "pl": "Cierpiący Miś",
@@ -681,8 +662,7 @@
     "dataList[id=2090711].levelList[level=3].name": {
       "pl": "Gwóźdź Klątwy",
       "kr_sha256": "c5dd98324b958bd4addae338a43ade39ec38201ad9870178baabf9652471c0d0",
-      "en_sha256": "8ba182266467481bf5c28c044081e5b291d3463e121c918ee10aa699d83361b4",
-      "origin": "ai"
+      "en_sha256": "8ba182266467481bf5c28c044081e5b291d3463e121c918ee10aa699d83361b4"
     },
     "dataList[id=2090711].levelList[level=4].abName": {
       "pl": "Cierpiący Miś",
@@ -717,8 +697,7 @@
     "dataList[id=2090711].levelList[level=4].name": {
       "pl": "Gwóźdź Klątwy",
       "kr_sha256": "c5dd98324b958bd4addae338a43ade39ec38201ad9870178baabf9652471c0d0",
-      "en_sha256": "8ba182266467481bf5c28c044081e5b291d3463e121c918ee10aa699d83361b4",
-      "origin": "ai"
+      "en_sha256": "8ba182266467481bf5c28c044081e5b291d3463e121c918ee10aa699d83361b4"
     },
     "dataList[id=2090721].levelList[level=1].abName": {
       "pl": "Cierpiący Miś",
@@ -759,8 +738,7 @@
     "dataList[id=2090721].levelList[level=1].name": {
       "pl": "Gwóźdź Klątwy",
       "kr_sha256": "c5dd98324b958bd4addae338a43ade39ec38201ad9870178baabf9652471c0d0",
-      "en_sha256": "8ba182266467481bf5c28c044081e5b291d3463e121c918ee10aa699d83361b4",
-      "origin": "ai"
+      "en_sha256": "8ba182266467481bf5c28c044081e5b291d3463e121c918ee10aa699d83361b4"
     },
     "dataList[id=2090721].levelList[level=3].abName": {
       "pl": "Cierpiący Miś",
@@ -801,8 +779,7 @@
     "dataList[id=2090721].levelList[level=3].name": {
       "pl": "Gwóźdź Klątwy",
       "kr_sha256": "c5dd98324b958bd4addae338a43ade39ec38201ad9870178baabf9652471c0d0",
-      "en_sha256": "8ba182266467481bf5c28c044081e5b291d3463e121c918ee10aa699d83361b4",
-      "origin": "ai"
+      "en_sha256": "8ba182266467481bf5c28c044081e5b291d3463e121c918ee10aa699d83361b4"
     },
     "dataList[id=2090721].levelList[level=4].abName": {
       "pl": "Cierpiący Miś",
@@ -843,8 +820,7 @@
     "dataList[id=2090721].levelList[level=4].name": {
       "pl": "Gwóźdź Klątwy",
       "kr_sha256": "c5dd98324b958bd4addae338a43ade39ec38201ad9870178baabf9652471c0d0",
-      "en_sha256": "8ba182266467481bf5c28c044081e5b291d3463e121c918ee10aa699d83361b4",
-      "origin": "ai"
+      "en_sha256": "8ba182266467481bf5c28c044081e5b291d3463e121c918ee10aa699d83361b4"
     },
     "dataList[id=2090811].levelList[level=1].abName": {
       "pl": "Płonąca Księżna",
@@ -873,8 +849,7 @@
     "dataList[id=2090811].levelList[level=1].name": {
       "pl": "Wyznaczony Sąd",
       "kr_sha256": "e1b5f942f5189db21b6f1a7a651d8dca08285d40196b5ef5dc9c0412050d1927",
-      "en_sha256": "110d0e7264514ccfac684847c1a776999a5172464a576ce2a171f0720a7e0b81",
-      "origin": "ai"
+      "en_sha256": "110d0e7264514ccfac684847c1a776999a5172464a576ce2a171f0720a7e0b81"
     },
     "dataList[id=2090811].levelList[level=3].abName": {
       "pl": "Płonąca Księżna",
@@ -903,8 +878,7 @@
     "dataList[id=2090811].levelList[level=3].name": {
       "pl": "Wyznaczony Sąd",
       "kr_sha256": "e1b5f942f5189db21b6f1a7a651d8dca08285d40196b5ef5dc9c0412050d1927",
-      "en_sha256": "110d0e7264514ccfac684847c1a776999a5172464a576ce2a171f0720a7e0b81",
-      "origin": "ai"
+      "en_sha256": "110d0e7264514ccfac684847c1a776999a5172464a576ce2a171f0720a7e0b81"
     },
     "dataList[id=2090811].levelList[level=4].abName": {
       "pl": "Płonąca Księżna",
@@ -933,8 +907,7 @@
     "dataList[id=2090811].levelList[level=4].name": {
       "pl": "Wyznaczony Sąd",
       "kr_sha256": "e1b5f942f5189db21b6f1a7a651d8dca08285d40196b5ef5dc9c0412050d1927",
-      "en_sha256": "110d0e7264514ccfac684847c1a776999a5172464a576ce2a171f0720a7e0b81",
-      "origin": "ai"
+      "en_sha256": "110d0e7264514ccfac684847c1a776999a5172464a576ce2a171f0720a7e0b81"
     },
     "dataList[id=2090821].levelList[level=1].abName": {
       "pl": "Płonąca Księżna",
@@ -987,8 +960,7 @@
     "dataList[id=2090821].levelList[level=1].name": {
       "pl": "Wyznaczony Sąd",
       "kr_sha256": "e1b5f942f5189db21b6f1a7a651d8dca08285d40196b5ef5dc9c0412050d1927",
-      "en_sha256": "110d0e7264514ccfac684847c1a776999a5172464a576ce2a171f0720a7e0b81",
-      "origin": "ai"
+      "en_sha256": "110d0e7264514ccfac684847c1a776999a5172464a576ce2a171f0720a7e0b81"
     },
     "dataList[id=2090821].levelList[level=3].abName": {
       "pl": "Płonąca Księżna",
@@ -1041,8 +1013,7 @@
     "dataList[id=2090821].levelList[level=3].name": {
       "pl": "Wyznaczony Sąd",
       "kr_sha256": "e1b5f942f5189db21b6f1a7a651d8dca08285d40196b5ef5dc9c0412050d1927",
-      "en_sha256": "110d0e7264514ccfac684847c1a776999a5172464a576ce2a171f0720a7e0b81",
-      "origin": "ai"
+      "en_sha256": "110d0e7264514ccfac684847c1a776999a5172464a576ce2a171f0720a7e0b81"
     },
     "dataList[id=2090821].levelList[level=4].abName": {
       "pl": "Płonąca Księżna",
@@ -1101,8 +1072,7 @@
     "dataList[id=2090821].levelList[level=4].name": {
       "pl": "Wyznaczony Sąd",
       "kr_sha256": "e1b5f942f5189db21b6f1a7a651d8dca08285d40196b5ef5dc9c0412050d1927",
-      "en_sha256": "110d0e7264514ccfac684847c1a776999a5172464a576ce2a171f0720a7e0b81",
-      "origin": "ai"
+      "en_sha256": "110d0e7264514ccfac684847c1a776999a5172464a576ce2a171f0720a7e0b81"
     },
     "dataList[id=2090911].levelList[level=1].abName": {
       "pl": "Wędrowiec Zmierzchu",
@@ -1131,8 +1101,7 @@
     "dataList[id=2090911].levelList[level=1].name": {
       "pl": "W Łunę Zachodu",
       "kr_sha256": "341b5f58ed96c87fc6034e8da9582d5ec50617f152f96715a362628c1839d55f",
-      "en_sha256": "fbd2d09b2adc1084a9bef32fda435f97d5158e16d0f124e8132eacbe6745eee4",
-      "origin": "ai"
+      "en_sha256": "fbd2d09b2adc1084a9bef32fda435f97d5158e16d0f124e8132eacbe6745eee4"
     },
     "dataList[id=2090911].levelList[level=3].abName": {
       "pl": "Wędrowiec Zmierzchu",
@@ -1161,8 +1130,7 @@
     "dataList[id=2090911].levelList[level=3].name": {
       "pl": "W Łunę Zachodu",
       "kr_sha256": "341b5f58ed96c87fc6034e8da9582d5ec50617f152f96715a362628c1839d55f",
-      "en_sha256": "fbd2d09b2adc1084a9bef32fda435f97d5158e16d0f124e8132eacbe6745eee4",
-      "origin": "ai"
+      "en_sha256": "fbd2d09b2adc1084a9bef32fda435f97d5158e16d0f124e8132eacbe6745eee4"
     },
     "dataList[id=2090911].levelList[level=4].abName": {
       "pl": "Wędrowiec Zmierzchu",
@@ -1197,8 +1165,7 @@
     "dataList[id=2090911].levelList[level=4].name": {
       "pl": "W Łunę Zachodu",
       "kr_sha256": "341b5f58ed96c87fc6034e8da9582d5ec50617f152f96715a362628c1839d55f",
-      "en_sha256": "fbd2d09b2adc1084a9bef32fda435f97d5158e16d0f124e8132eacbe6745eee4",
-      "origin": "ai"
+      "en_sha256": "fbd2d09b2adc1084a9bef32fda435f97d5158e16d0f124e8132eacbe6745eee4"
     },
     "dataList[id=2090921].levelList[level=1].abName": {
       "pl": "Wędrowiec Zmierzchu",
@@ -1263,8 +1230,7 @@
     "dataList[id=2090921].levelList[level=1].name": {
       "pl": "W Łunę Zachodu",
       "kr_sha256": "341b5f58ed96c87fc6034e8da9582d5ec50617f152f96715a362628c1839d55f",
-      "en_sha256": "fbd2d09b2adc1084a9bef32fda435f97d5158e16d0f124e8132eacbe6745eee4",
-      "origin": "ai"
+      "en_sha256": "fbd2d09b2adc1084a9bef32fda435f97d5158e16d0f124e8132eacbe6745eee4"
     },
     "dataList[id=2090921].levelList[level=3].abName": {
       "pl": "Wędrowiec Zmierzchu",
@@ -1329,8 +1295,7 @@
     "dataList[id=2090921].levelList[level=3].name": {
       "pl": "W Łunę Zachodu",
       "kr_sha256": "341b5f58ed96c87fc6034e8da9582d5ec50617f152f96715a362628c1839d55f",
-      "en_sha256": "fbd2d09b2adc1084a9bef32fda435f97d5158e16d0f124e8132eacbe6745eee4",
-      "origin": "ai"
+      "en_sha256": "fbd2d09b2adc1084a9bef32fda435f97d5158e16d0f124e8132eacbe6745eee4"
     },
     "dataList[id=2090921].levelList[level=4].abName": {
       "pl": "Wędrowiec Zmierzchu",
@@ -1395,8 +1360,7 @@
     "dataList[id=2090921].levelList[level=4].name": {
       "pl": "W Łunę Zachodu",
       "kr_sha256": "341b5f58ed96c87fc6034e8da9582d5ec50617f152f96715a362628c1839d55f",
-      "en_sha256": "fbd2d09b2adc1084a9bef32fda435f97d5158e16d0f124e8132eacbe6745eee4",
-      "origin": "ai"
+      "en_sha256": "fbd2d09b2adc1084a9bef32fda435f97d5158e16d0f124e8132eacbe6745eee4"
     },
     "dataList[id=2091011].levelList[level=1].abName": {
       "pl": "Błądzące Serce",
@@ -1437,8 +1401,7 @@
     "dataList[id=2091011].levelList[level=1].name": {
       "pl": "Lustrzany Dotyk",
       "kr_sha256": "13c612fa800c70c4a4ff5bd383c9e6149698aa3b2f9a0c3f015c8bbe87f95ce7",
-      "en_sha256": "3e4513ab90df4583e6fe2e3f62ec318a2de88f9e54e7b2c91546d0a612463876",
-      "origin": "ai"
+      "en_sha256": "3e4513ab90df4583e6fe2e3f62ec318a2de88f9e54e7b2c91546d0a612463876"
     },
     "dataList[id=2091011].levelList[level=3].abName": {
       "pl": "Błądzące Serce",
@@ -1479,8 +1442,7 @@
     "dataList[id=2091011].levelList[level=3].name": {
       "pl": "Lustrzany Dotyk",
       "kr_sha256": "13c612fa800c70c4a4ff5bd383c9e6149698aa3b2f9a0c3f015c8bbe87f95ce7",
-      "en_sha256": "3e4513ab90df4583e6fe2e3f62ec318a2de88f9e54e7b2c91546d0a612463876",
-      "origin": "ai"
+      "en_sha256": "3e4513ab90df4583e6fe2e3f62ec318a2de88f9e54e7b2c91546d0a612463876"
     },
     "dataList[id=2091011].levelList[level=4].abName": {
       "pl": "Błądzące Serce",
@@ -1521,8 +1483,7 @@
     "dataList[id=2091011].levelList[level=4].name": {
       "pl": "Lustrzany Dotyk",
       "kr_sha256": "13c612fa800c70c4a4ff5bd383c9e6149698aa3b2f9a0c3f015c8bbe87f95ce7",
-      "en_sha256": "3e4513ab90df4583e6fe2e3f62ec318a2de88f9e54e7b2c91546d0a612463876",
-      "origin": "ai"
+      "en_sha256": "3e4513ab90df4583e6fe2e3f62ec318a2de88f9e54e7b2c91546d0a612463876"
     },
     "dataList[id=2091021].levelList[level=1].abName": {
       "pl": "Błądzące Serce",
@@ -1599,8 +1560,7 @@
     "dataList[id=2091021].levelList[level=1].name": {
       "pl": "Lustrzany Dotyk",
       "kr_sha256": "13c612fa800c70c4a4ff5bd383c9e6149698aa3b2f9a0c3f015c8bbe87f95ce7",
-      "en_sha256": "3e4513ab90df4583e6fe2e3f62ec318a2de88f9e54e7b2c91546d0a612463876",
-      "origin": "ai"
+      "en_sha256": "3e4513ab90df4583e6fe2e3f62ec318a2de88f9e54e7b2c91546d0a612463876"
     },
     "dataList[id=2091021].levelList[level=3].abName": {
       "pl": "Błądzące Serce",
@@ -1683,8 +1643,7 @@
     "dataList[id=2091021].levelList[level=3].name": {
       "pl": "Lustrzany Dotyk",
       "kr_sha256": "13c612fa800c70c4a4ff5bd383c9e6149698aa3b2f9a0c3f015c8bbe87f95ce7",
-      "en_sha256": "3e4513ab90df4583e6fe2e3f62ec318a2de88f9e54e7b2c91546d0a612463876",
-      "origin": "ai"
+      "en_sha256": "3e4513ab90df4583e6fe2e3f62ec318a2de88f9e54e7b2c91546d0a612463876"
     },
     "dataList[id=2091021].levelList[level=4].abName": {
       "pl": "Błądzące Serce",
@@ -1767,8 +1726,7 @@
     "dataList[id=2091021].levelList[level=4].name": {
       "pl": "Lustrzany Dotyk",
       "kr_sha256": "13c612fa800c70c4a4ff5bd383c9e6149698aa3b2f9a0c3f015c8bbe87f95ce7",
-      "en_sha256": "3e4513ab90df4583e6fe2e3f62ec318a2de88f9e54e7b2c91546d0a612463876",
-      "origin": "ai"
+      "en_sha256": "3e4513ab90df4583e6fe2e3f62ec318a2de88f9e54e7b2c91546d0a612463876"
     }
   }
 }

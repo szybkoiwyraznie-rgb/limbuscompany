@@ -47,6 +47,15 @@
    "opis": "Zwrotka Tłumacza 4."
   },
   {
+   "id": "LC_PL5",
+   "pochodzenie": "tlumacz",
+   "sciezki": [
+    "zwrotki/tlumacz/LC_PL5"
+   ],
+   "starszy_pakiet": true,
+   "opis": "Zwrotka Tłumacza 5 (E-106; zbiorcza: sceny Prologu–Intervallo I, opowiadanie Notatek Dantego, historie Tożsamości 1–12, widoki: karty Tożsamości a/b, E.G.O, przewodnik Anomalii, jednostki wsparcia, wrogowie — dymki i umiejętności, wydarzenia interaktywne, rozdziały/etapy, interfejs). Pakiet starszy niż build 26917622: 1 przetłumaczony element ze zmienionym KR pominięty (StageChapterText: 제 10 회 발푸르기스의 밤 → 바라보아지는); 14 elementów ze zmienionym EN bez przekładu Tłumacza."
+  },
+  {
    "id": "R01",
    "pochodzenie": "ai",
    "sciezki": [

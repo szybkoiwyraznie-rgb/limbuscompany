@@ -15,8 +15,7 @@
     "dataList[id=148501].name": {
       "pl": "Namiestnik Boga",
       "kr_sha256": "2eb70fee7fdea8611ce3ae1a32b79f606fab06fd8004dc3c2080c23f29c60efc",
-      "en_sha256": "da7d988f46c31982c87cb26515d7c626ee003cbc4f1bbee5e1c5bf2401e1a1a7",
-      "origin": "ai"
+      "en_sha256": "da7d988f46c31982c87cb26515d7c626ee003cbc4f1bbee5e1c5bf2401e1a1a7"
     },
     "dataList[id=148501].summary": {
       "pl": "używa potężnej Umiejętności w turze 3\nzmienia Fazę po zakończeniu tury 3",
@@ -37,10 +36,9 @@
       "origin": "ai"
     },
     "dataList[id=148502].name": {
-      "pl": "Uświęcone Świece Odwetu",
+      "pl": "Święte świece kary",
       "kr_sha256": "6514233c06fe671fb5ae0d15915ab6fd0b04f4690a5cd94e6ed7b24eec56144d",
-      "en_sha256": "87e24428f60ac3848813351c79f6264ba6010a992724db0e6240a3aec5fd4f1f",
-      "origin": "ai"
+      "en_sha256": "87e24428f60ac3848813351c79f6264ba6010a992724db0e6240a3aec5fd4f1f"
     },
     "dataList[id=148502].summary": {
       "pl": "przywołuje Świecę Kary co turę, zyskuje [Vulnerable] gdy Candle zostanie zniszczone\njeżeli główny cel ma Szybkość 1, wzmacnia Umiejętność",
@@ -57,8 +55,7 @@
     "dataList[id=148503].name": {
       "pl": "Łzy nasączą płótno",
       "kr_sha256": "3bdf1679062a3890f9148b3c034a533ac56aa12940036d2a01a0e5dc3338f4b3",
-      "en_sha256": "ab8f3aa3d753f33a5760c71a12e2ec50cf36a44ed9c0d29bf07716d2d099ff46",
-      "origin": "ai"
+      "en_sha256": "ab8f3aa3d753f33a5760c71a12e2ec50cf36a44ed9c0d29bf07716d2d099ff46"
     },
     "dataList[id=148503].summary": {
       "pl": "otrzymuje obrażenia Przygnębienia z [Sinking] zamiast tracić SP\nprzy trafieniu atakujący zyskuje Licznik [Sinking]",
@@ -79,10 +76,9 @@
       "origin": "ai"
     },
     "dataList[id=148504].name": {
-      "pl": "Doskonałe Zachowanie",
+      "pl": "Doskonałe zachowanie",
       "kr_sha256": "3158b6e1fe0733a1f5fa9c0572780d8e50b13ef47f29513e95a63515c402be35",
-      "en_sha256": "470b9bd63f5531b0e7ec57642081ae3f5066b23ee224f3d9a933be5b0059f5b0",
-      "origin": "ai"
+      "en_sha256": "470b9bd63f5531b0e7ec57642081ae3f5066b23ee224f3d9a933be5b0059f5b0"
     },
     "dataList[id=148504].summary": {
       "pl": "zyskuje Siłę [ChargeNoir] przy łącznym zużyciu Liczników [ChargeNoir]\nLiczniki [ChargeNoir] nie maleją na Koniec tury",
@@ -105,8 +101,7 @@
     "dataList[id=148511].name": {
       "pl": "…Niemożliwe!",
       "kr_sha256": "758e61edf9a05f1f1c09102a4c164cdb47bf92ba5ba8c3bec116f4c8df77c74b",
-      "en_sha256": "4da0dc23a8ab789ab3acacf6ace75a1b965f8173bd9f60838d4c1aa143d6f6d4",
-      "origin": "ai"
+      "en_sha256": "4da0dc23a8ab789ab3acacf6ace75a1b965f8173bd9f60838d4c1aa143d6f6d4"
     },
     "dataList[id=148511].summary": {
       "pl": "Meursault zyskuje [MeursaultBuffWarderFirstPhase]\nco turę losowi Grzesznicy zyskują [GoldenHideWarderFirstPhase] i [GoldenFabricWarderFirstPhase]",
@@ -121,10 +116,9 @@
       "origin": "ai"
     },
     "dataList[id=148601].name": {
-      "pl": "Jak Nakazuje Zasada Zachowania",
+      "pl": "Zgodnie z regułą zachowania",
       "kr_sha256": "ed015bcce3f518c6cd72420b1fe0ad7fc5e866b27a5db2e1f102fcfb81d7133c",
-      "en_sha256": "47117fbc040793f030cce6f8e4459d58172aa006d259e4f773c89dd121d29cec",
-      "origin": "ai"
+      "en_sha256": "47117fbc040793f030cce6f8e4459d58172aa006d259e4f773c89dd121d29cec"
     },
     "dataList[id=148601].summary": {
       "pl": "[PanicChangeLock]\nSiła i Liczniki [ChargeNoir] dziedziczone z poprzedniej Fazy",
@@ -147,8 +141,7 @@
     "dataList[id=148602].name": {
       "pl": "Dzień Sądu",
       "kr_sha256": "040fb6f7a1b5591d4125d82035a4486395d071952f2d97a5c7e10afbb59eab72",
-      "en_sha256": "b8d36270d4ad358e44adcc64a900b7f7938d8cc7fac30035105384b8806b8617",
-      "origin": "ai"
+      "en_sha256": "b8d36270d4ad358e44adcc64a900b7f7938d8cc7fac30035105384b8806b8617"
     },
     "dataList[id=148602].summary": {
       "pl": "jeżeli ta jednostka ma [SpreadingVoiceSecondPhase], używa potężnej Umiejętności\npo przegranej w Starciu w tym wzorcu używa „Egzekucja Skazańca” w następnej turze",
@@ -163,10 +156,9 @@
       "origin": "ai"
     },
     "dataList[id=148603].name": {
-      "pl": "Łzy nasączą płótno, płótno zaciśnie się na gardle…",
+      "pl": "Łzy nasączą płótno, płótno zaciśnie się na gardle",
       "kr_sha256": "eb669e422e10297fb664c8ecea8408467d0715959e7c2b130891bd69c6577863",
-      "en_sha256": "740024d29943cccb09e85128e2d1823af5b63d37a3eabc1a3801aa4cc5b54297",
-      "origin": "ai"
+      "en_sha256": "740024d29943cccb09e85128e2d1823af5b63d37a3eabc1a3801aa4cc5b54297"
     },
     "dataList[id=148603].summary": {
       "pl": "otrzymuje obrażenia Przygnębienia z [Sinking] zamiast tracić SP\nprzy trafieniu atakujący zyskuje Licznik [Sinking]",
@@ -187,10 +179,9 @@
       "origin": "ai"
     },
     "dataList[id=148604].name": {
-      "pl": "Doskonałe Zachowanie",
+      "pl": "Doskonałe zachowanie",
       "kr_sha256": "3158b6e1fe0733a1f5fa9c0572780d8e50b13ef47f29513e95a63515c402be35",
-      "en_sha256": "470b9bd63f5531b0e7ec57642081ae3f5066b23ee224f3d9a933be5b0059f5b0",
-      "origin": "ai"
+      "en_sha256": "470b9bd63f5531b0e7ec57642081ae3f5066b23ee224f3d9a933be5b0059f5b0"
     },
     "dataList[id=148604].summary": {
       "pl": "zyskuje Siłę [ChargeNoir] przy łącznym zużyciu Liczników [ChargeNoir]\nLiczniki [ChargeNoir] nie maleją na Koniec tury",
@@ -205,10 +196,9 @@
       "origin": "ai"
     },
     "dataList[id=148605].name": {
-      "pl": "Narzędzia Spowiedzi",
+      "pl": "Narzędzia spowiedzi",
       "kr_sha256": "9318ecee88b233ce5bacbfdec06229479ac42c86129f3c3a486b24d092f5ea1f",
-      "en_sha256": "31f818b5f2bba5c839c7c3308008d3886fb2b436fa19616b5c12c37cc5e9ac5f",
-      "origin": "ai"
+      "en_sha256": "31f818b5f2bba5c839c7c3308008d3886fb2b436fa19616b5c12c37cc5e9ac5f"
     },
     "dataList[id=148605].summary": {
       "pl": "zadaje więcej obrażeń zależnie od [ConfessionSecondPhase] celu\nprzy HP tej jednostki 50% lub mniej nakłada więcej [ConfessionSecondPhase]",
@@ -231,8 +221,7 @@
     "dataList[id=148611].name": {
       "pl": "…Niemożliwe!",
       "kr_sha256": "758e61edf9a05f1f1c09102a4c164cdb47bf92ba5ba8c3bec116f4c8df77c74b",
-      "en_sha256": "4da0dc23a8ab789ab3acacf6ace75a1b965f8173bd9f60838d4c1aa143d6f6d4",
-      "origin": "ai"
+      "en_sha256": "4da0dc23a8ab789ab3acacf6ace75a1b965f8173bd9f60838d4c1aa143d6f6d4"
     },
     "dataList[id=148611].summary": {
       "pl": "co turę losowi Grzesznicy zyskują [GoldenHideWarderSecondPhase] i [GoldenFabricWarderSecondPhase]",
@@ -247,10 +236,9 @@
       "origin": "ai"
     },
     "dataList[id=148701].name": {
-      "pl": "„Jak Nakazuje Zasada Zachowania”",
+      "pl": "“Zgodnie z regułą zachowania”",
       "kr_sha256": "f8e606ee8cccb1e05f88ecf69c9f84912ed74fb677f4cbada91c3a20608d1123",
-      "en_sha256": "0e3d94456d751c86d17467b79624f768311eb848a3e0c5022ddb1b295495f8bd",
-      "origin": "ai"
+      "en_sha256": "0e3d94456d751c86d17467b79624f768311eb848a3e0c5022ddb1b295495f8bd"
     },
     "dataList[id=148701].summary": {
       "pl": "przy 10+ Starciach zyskuje Moc Starcia\notrzymuje mniej obrażeń od [Combustion], [Laceration], [Vibration], [Burst] i [Sinking]",
@@ -271,10 +259,9 @@
       "origin": "ai"
     },
     "dataList[id=148702].name": {
-      "pl": "„Dzień Sądu”",
+      "pl": "“Dzień Sądu”",
       "kr_sha256": "e120f00923a19bf15837e63b1b9a3b9c8697c0d7b3097cb8637f34ea875db2bc",
-      "en_sha256": "87e84c8a0c06cbcdbf573495523071b2fc7fbbeb896e04d1d130da1308dc1214",
-      "origin": "ai"
+      "en_sha256": "87e84c8a0c06cbcdbf573495523071b2fc7fbbeb896e04d1d130da1308dc1214"
     },
     "dataList[id=148702].summary": {
       "pl": "jeżeli ta jednostka ma [SpreadingVoiceThirdPhase], używa potężnej Umiejętności\npo przegranej w Starciu w tym wzorcu używa „Ban Systemowy” w następnej turze",
@@ -295,10 +282,9 @@
       "origin": "ai"
     },
     "dataList[id=148703].name": {
-      "pl": "Łzy nasączą płótno, płótno zaciśnie się na gardle… nie pamiętam już, co dalej.",
+      "pl": "Łzy nasączą płótno, płótno zaciśnie się na gardle… zapomniałem, co dalej.",
       "kr_sha256": "82ea55879a8181ad82592e12499c28de6831d794dcee06ff6d7845c6a7d8a9ca",
-      "en_sha256": "89fb56e0d16b35e3b69716272f6b8af01730111171cf6bd8c9caf01a97aafafd",
-      "origin": "ai"
+      "en_sha256": "89fb56e0d16b35e3b69716272f6b8af01730111171cf6bd8c9caf01a97aafafd"
     },
     "dataList[id=148703].summary": {
       "pl": "przy trafieniu atakujący zyskuje Licznik [Sinking]\nprzy [VibrationExplosion] zadaje obrażenia Lenistwa, jeżeli cel nie ma Progu Przełamania",
@@ -319,10 +305,9 @@
       "origin": "ai"
     },
     "dataList[id=148704].name": {
-      "pl": "Doskonałe Zachowanie",
+      "pl": "Doskonałe zachowanie",
       "kr_sha256": "3158b6e1fe0733a1f5fa9c0572780d8e50b13ef47f29513e95a63515c402be35",
-      "en_sha256": "470b9bd63f5531b0e7ec57642081ae3f5066b23ee224f3d9a933be5b0059f5b0",
-      "origin": "ai"
+      "en_sha256": "470b9bd63f5531b0e7ec57642081ae3f5066b23ee224f3d9a933be5b0059f5b0"
     },
     "dataList[id=148704].summary": {
       "pl": "zyskuje Siłę [ChargeNoir] przy łącznym zużyciu Liczników [ChargeNoir]\nLiczniki [ChargeNoir] nie maleją na Koniec tury",
@@ -343,10 +328,9 @@
       "origin": "ai"
     },
     "dataList[id=148705].name": {
-      "pl": "Narzędzie Serwisowe Systemu Sisyphe",
+      "pl": "Narzędzie serwisowe Systemu Sisyphe",
       "kr_sha256": "6876906da95aee1fae099a48a7e1474a84e6247579383bdbe73c609f44b85921",
-      "en_sha256": "5810d38491f96520ca20f4bb22735dc6807bbc8ed790fc6539cdd01762579450",
-      "origin": "ai"
+      "en_sha256": "5810d38491f96520ca20f4bb22735dc6807bbc8ed790fc6539cdd01762579450"
     },
     "dataList[id=148705].summary": {
       "pl": "zadaje więcej obrażeń zależnie od [ConfessionThirdPhase] celu\nprzy HP tej jednostki 50% lub mniej nakłada więcej [ConfessionThirdPhase]",
@@ -367,10 +351,9 @@
       "origin": "ai"
     },
     "dataList[id=148706].name": {
-      "pl": "No dobra. Czas kończyć zmianę.",
+      "pl": "Dobra, czas na fajrant.",
       "kr_sha256": "f68e954cfac34dde5bd39bd7ec2ea7a078217ef3c087e420d05db9c417649857",
-      "en_sha256": "3ce4150b5decb5b28a884bf0d4e861d7e60aa109f6ccd9d78b3ec6a33cafa061",
-      "origin": "ai"
+      "en_sha256": "3ce4150b5decb5b28a884bf0d4e861d7e60aa109f6ccd9d78b3ec6a33cafa061"
     },
     "dataList[id=148706].summary": {
       "pl": "nadwyżka Siły [ChargeNoir] powyżej 10 zamienia się w [Dominion]\nprzy HP 33% lub mniej zmienia wzorzec i zyskuje Tarczę",
@@ -391,10 +374,9 @@
       "origin": "ai"
     },
     "dataList[id=148711].name": {
-      "pl": "Cholera. Jak udało ci się znaleźć taki błąd?",
+      "pl": "Cholera, skąd wyście wytrzasnęli takiego glitcha?",
       "kr_sha256": "9f668849675aae9ac761826d6470852e1cdf4d0c1c97095f4e8a59eb1f857395",
-      "en_sha256": "a29426d90ee0f1673f42945f0481058b94ba7fd041ed54b5e504988380aaefa4",
-      "origin": "ai"
+      "en_sha256": "a29426d90ee0f1673f42945f0481058b94ba7fd041ed54b5e504988380aaefa4"
     },
     "dataList[id=148711].summary": {
       "pl": "co turę losowi Grzesznicy zyskują [GoldenHideWarderThirdPhase] i [GoldenFabricWarderThirdPhase]\nprzy HP poniżej 50% pełne przywrócenie HP i usunięcie negatywnych efektów",
@@ -417,8 +399,7 @@
     "dataList[id=151701].name": {
       "pl": "La Jouissance Autre",
       "kr_sha256": "bb8eb91d9935d320eeea8e60563b5d7f06d137feace774b3613f8135da76e86a",
-      "en_sha256": "d68bc5cdc97ec82d7cc30c730e6b62db56a6c11ad3ab2173d84cdbd33c264c7e",
-      "origin": "ai"
+      "en_sha256": "d68bc5cdc97ec82d7cc30c730e6b62db56a6c11ad3ab2173d84cdbd33c264c7e"
     },
     "dataList[id=151701].summary": {
       "pl": "zyskuje Licznik Pulsacji",
@@ -441,8 +422,7 @@
     "dataList[id=151702].name": {
       "pl": "L'Extimité",
       "kr_sha256": "bfa2eb47735bfd4f48dbdfbf8da5b8f58f4a11fde7912c4f4dec70a556695bb5",
-      "en_sha256": "b5d3d693c4a5aaeb9c5578d509f4cfe483fcc96053143cba686a6afb75e7a7ba",
-      "origin": "ai"
+      "en_sha256": "b5d3d693c4a5aaeb9c5578d509f4cfe483fcc96053143cba686a6afb75e7a7ba"
     },
     "dataList[id=151702].summary": {
       "pl": "traci SP",
@@ -465,8 +445,7 @@
     "dataList[id=151703].name": {
       "pl": "Le Moi",
       "kr_sha256": "c16f55122357b702f62c103fc3037e35d564c93003b9716a9ccf1dff8a7edbe2",
-      "en_sha256": "925a636f7b07186593ee2607c8fe4fd4bc63d8645d74c158297bc90de143a876",
-      "origin": "ai"
+      "en_sha256": "925a636f7b07186593ee2607c8fe4fd4bc63d8645d74c158297bc90de143a876"
     },
     "dataList[id=151704].desc": {
       "pl": "gdy sojusznik przechodzi w Przełamanie z powodu obrażeń, <color=#ff6000><mark=#ff000040><b><u>przywraca sojusznika z Przełamania, po czym używa Umiejętności „Le Manque-à-être” wywołującej <noparse>Atak Wsparcia</noparse> tego sojusznika</u></b></mark></color> (1 raz na turę)\n\npo śmierci sojusznika, na początku następnej tury przywołuje Wyrwane Ciało Karmazynowego Boga posiadające 3 [BuffetRevival]",
@@ -483,8 +462,7 @@
     "dataList[id=151704].name": {
       "pl": "Pouvoirs de la vie",
       "kr_sha256": "fda28661f0ed26eea96e99a0bc3a72d43a8e62e7c42a834ac7eb835e133fedcc",
-      "en_sha256": "49e9eb60e12fe1d0d1e259a3585ef9e63fa062bc0e7becfb9b334c2e7bdbd93b",
-      "origin": "ai"
+      "en_sha256": "49e9eb60e12fe1d0d1e259a3585ef9e63fa062bc0e7becfb9b334c2e7bdbd93b"
     },
     "dataList[id=151705].desc": {
       "pl": "Początek tury: jeżeli ta jednostka nie ma [BuffetRouge] i ma 15+ Licznika [ChargeRouge], zużywa wszystkie Liczniki [ChargeRouge] i zyskuje Stosy [BuffetRouge] do maksimum; następnie przywraca 2 SP za każdą 1 zużytego Licznika [ChargeRouge]\n\nprzy użyciu Umiejętności, jeżeli ta jednostka nie ma [BuffetRouge] i ma 10+ Licznika [ChargeRouge], zużywa 10 Licznika [ChargeRouge], aby zyskać Moc Monety +1",
@@ -501,8 +479,7 @@
     "dataList[id=151705].name": {
       "pl": "La Jouissance phallique",
       "kr_sha256": "8d9495620a556a10e3b3afc49bbd9dadbf9c59897180a33c962342aea1013a5f",
-      "en_sha256": "b3901451ba8627b6a79e0c689b236fe20c62623a40889e47ce6af6f2a1fee931",
-      "origin": "ai"
+      "en_sha256": "b3901451ba8627b6a79e0c689b236fe20c62623a40889e47ce6af6f2a1fee931"
     },
     "dataList[id=151705].summary": {
       "pl": "zużywa Licznik Pulsacji, aby zyskać Moc Monety",
@@ -525,8 +502,7 @@
     "dataList[id=151706].name": {
       "pl": "La Moisson",
       "kr_sha256": "0eb85e4ec55b88faca08e62128414be4dc73b8b45e3f887d5748ac39e45027a5",
-      "en_sha256": "95c6d92f28a50997bad47fa9ca40efa32c2279c068736447c0c5e0ac3654a1d8",
-      "origin": "ai"
+      "en_sha256": "95c6d92f28a50997bad47fa9ca40efa32c2279c068736447c0c5e0ac3654a1d8"
     },
     "dataList[id=151707].desc": {
       "pl": "zyskuje 1 Siły Pulsacji za każde 10 łącznie zużytych Liczników [ChargeRouge] tej jednostki w tej walce\n\nzyskuje wszystkie poniższe efekty zależnie od Siły [ChargeRouge] tej jednostki:\n- 1+: zadaje +(Siła [ChargeRouge] x 20)% obrażeń, jeżeli Szybkość tej jednostki jest wyższa niż Szybkość celu\n- 2+: Moc Końcowa Umiejętności +1\n- 3+: Umiejętności nakładają dodatkowo +1 Siły [Laceration]\n- 4+: Moc Monety Umiejętności +1\n- 5+: nie traci Stosów [BuffetRouge]",
@@ -543,8 +519,7 @@
     "dataList[id=151707].name": {
       "pl": "Le Besoin",
       "kr_sha256": "f93668524c8d40ac37b02b0701295658d46b41bff8710da64a5d5a453874c55a",
-      "en_sha256": "9c98adc047990104d43557dbd5058b01da6658d66875998c0fd67ede72492c7b",
-      "origin": "ai"
+      "en_sha256": "9c98adc047990104d43557dbd5058b01da6658d66875998c0fd67ede72492c7b"
     },
     "dataList[id=151707].summary": {
       "pl": "wzmacnia Umiejętności zależnie od Siły Pulsacji",
@@ -565,10 +540,9 @@
       "origin": "ai"
     },
     "dataList[id=151708].name": {
-      "pl": "Czas na Odpowiedź",
+      "pl": "Czas dać odpowiedź",
       "kr_sha256": "7ebf59e0404c7be52532122e99936318f1fed5d92e97533f33a3cf91210be980",
-      "en_sha256": "b128e1d2a026c5f32440e82d7b11455f374cd368b07bf4d7e81d8798c1cb0891",
-      "origin": "ai"
+      "en_sha256": "b128e1d2a026c5f32440e82d7b11455f374cd368b07bf4d7e81d8798c1cb0891"
     },
     "dataList[id=151709].desc": {
       "pl": "Początek tury: zyskuje 2 [Protection] za każdą jednostkę Starszego Personelu Le Rouge na polu\n- traci 2 [Protection] za każdym razem, gdy Starszy Personel Le Rouge zostanie pokonany\n\njeżeli <color=#ff6000><mark=#ff000040><b><u>wszystkie jednostki Starszego Personelu Le Rouge zostały pokonane</u></b></mark></color>, stosuje następujące efekty:\n- zyskuje 2 [Vulnerable]\n- przy użyciu Umiejętności, jeżeli cel <color=#ff6000><mark=#ff000040><b><u>ma [BuffetScruple], Moc Monety -1</u></b></mark></color>",
@@ -583,10 +557,9 @@
       "origin": "ai"
     },
     "dataList[id=151709].name": {
-      "pl": "Dłoń, której nie mogli ani odepchnąć, ani utrzymać",
+      "pl": "Ręka, której nie mogli ani odepchnąć, ani pochwycić",
       "kr_sha256": "1a96132686583be648deff97db7195ad134ae41bcec081a2d066198e967f34ef",
-      "en_sha256": "dfcf8c6281d434aa5709eb2bbe142be1c8422ad8aa2df0660b96d92f83a6c55d",
-      "origin": "ai"
+      "en_sha256": "dfcf8c6281d434aa5709eb2bbe142be1c8422ad8aa2df0660b96d92f83a6c55d"
     },
     "dataList[id=151709].summary": {
       "pl": "traci Moc Monety",
@@ -601,10 +574,9 @@
       "origin": "ai"
     },
     "dataList[id=151801].name": {
-      "pl": "Ciało Zmuszone do Ponownego Życia",
+      "pl": "Ciało zmuszone, by znów żyć",
       "kr_sha256": "6fceb8c81f77128dc17fe8ef0d7904c758893fc76e1c91c7050b8db317357374",
-      "en_sha256": "34cabd315f6f04a808411a12159cfede227c5d4ea19dea2a1ef91eb83f8561e0",
-      "origin": "ai"
+      "en_sha256": "34cabd315f6f04a808411a12159cfede227c5d4ea19dea2a1ef91eb83f8561e0"
     },
     "dataList[id=151802].desc": {
       "pl": "Grzesznicy nie mogą wskazać tej jednostki jako celu",
@@ -613,10 +585,9 @@
       "origin": "ai"
     },
     "dataList[id=151802].name": {
-      "pl": "Ciało Przywarte do Ziemi",
+      "pl": "Ochłapy przywarte do ziemi",
       "kr_sha256": "b61b6a3c9ccd0a5456a8ec97372ef18c2c63c652b4f92e61c5bcefbf2a4350a0",
-      "en_sha256": "f2f58a88f96a07d54479c774dbe4debf104494ae5946b148fdde91906f576cf7",
-      "origin": "ai"
+      "en_sha256": "f2f58a88f96a07d54479c774dbe4debf104494ae5946b148fdde91906f576cf7"
     },
     "dataList[id=152001].desc": {
       "pl": "Koniec tury: nakłada w następnej turze <color=#ff6000><mark=#ff000040><b><u>2 [Binding]</u></b></mark></color> na wszystkich Grzeszników\n- ten efekt nie uruchamia się po zmianie Fazy",
@@ -631,10 +602,9 @@
       "origin": "ai"
     },
     "dataList[id=152001].name": {
-      "pl": "Karzące Więzy",
+      "pl": "Pokutne więzy",
       "kr_sha256": "1c9f21d145bef1aada5181190c6a904ac46799723191f96244e187ed6324b186",
-      "en_sha256": "46e6e857d992e0447b9161d15b54c0acd9667be953705bb9b5dd257f2e17ccdc",
-      "origin": "ai"
+      "en_sha256": "46e6e857d992e0447b9161d15b54c0acd9667be953705bb9b5dd257f2e17ccdc"
     },
     "dataList[id=152001].summary": {
       "pl": "nakłada [Binding] na wszystkich Grzeszników w następnej turze",
@@ -649,10 +619,9 @@
       "origin": "ai"
     },
     "dataList[id=152002].name": {
-      "pl": "Płonący Grzech",
+      "pl": "Wzbierający grzech",
       "kr_sha256": "689558e74d23395d205c2792cb984a9791b465f994d0e13baf84bd94a7d516f3",
-      "en_sha256": "6bd45647d366dfeaef4d480ab82f259c91bb60f83f91341911d433869cfe60a6",
-      "origin": "ai"
+      "en_sha256": "6bd45647d366dfeaef4d480ab82f259c91bb60f83f91341911d433869cfe60a6"
     },
     "dataList[id=152002].summary": {
       "pl": "otrzymuje mniej obrażeń jako cel dodatkowy\npo śmierci daje zasób E.G.O; przywraca SP atakującemu",
@@ -667,10 +636,9 @@
       "origin": "ai"
     },
     "dataList[id=152101].name": {
-      "pl": "Pustka Rodzi Sytość",
+      "pl": "Co opróżnione, zostanie napełnione",
       "kr_sha256": "2799ab455941e91cc30f8a8f9f6f1067cddeb317a1f25acd62d94ea31df1cdc6",
-      "en_sha256": "2cba5276be1a5649025fff5f1992aa282033e8f69f316b53d8fb3f1cfc74ca2e",
-      "origin": "ai"
+      "en_sha256": "2cba5276be1a5649025fff5f1992aa282033e8f69f316b53d8fb3f1cfc74ca2e"
     },
     "dataList[id=152101].summary": {
       "pl": "zyskuje Moc Monety",
@@ -691,10 +659,9 @@
       "origin": "ai"
     },
     "dataList[id=152102].name": {
-      "pl": "Sierp Szuka Powolnych",
+      "pl": "Sierp szuka powolnych szyj",
       "kr_sha256": "60ed26fce7bbe02d4eaae3a79555c617aa7863718999190ebb8ff50fab009a80",
-      "en_sha256": "c3a5c047c62f705f9cc8b57767b60ccf2fc2178c13cf3b46aaac4c9b0dcb1a12",
-      "origin": "ai"
+      "en_sha256": "c3a5c047c62f705f9cc8b57767b60ccf2fc2178c13cf3b46aaac4c9b0dcb1a12"
     },
     "dataList[id=152103].desc": {
       "pl": "gdy The Crimson God jest na polu, ta jednostka nie traci Liczników [ChargeRouge] na Koniec tury\n\ngdy przechodzi w Przełamanie od trafienia: gdy ta jednostka dochodzi do siebie po Przełamaniu dzięki Umiejętności The Crimson God, używa „Tym Sierpem Odpowiadam na Wasze Wołanie!” jako atak jednostronny na atakującego",
@@ -709,10 +676,9 @@
       "origin": "ai"
     },
     "dataList[id=152103].name": {
-      "pl": "Nieustająca Pulsacja u Boku Ukochanej",
+      "pl": "Niestygnący puls u Jego boku",
       "kr_sha256": "af977063338740e62eefdba9180d821e8923ec7bf98f2bdd9bf6b97c09993c72",
-      "en_sha256": "ed64f96b5152b75dc0063c6657f95124bb8014e03e6c34558e0e70624cca9e20",
-      "origin": "ai"
+      "en_sha256": "ed64f96b5152b75dc0063c6657f95124bb8014e03e6c34558e0e70624cca9e20"
     },
     "dataList[id=152104].desc": {
       "pl": "po śmierci daje 2 zasoby E.G.O losowej Afinności spośród Afinności z najmniejszą liczbą zasobów",
@@ -727,10 +693,9 @@
       "origin": "ai"
     },
     "dataList[id=152104].name": {
-      "pl": "Ślady Życia",
+      "pl": "Ślady życia",
       "kr_sha256": "4b7ee08fa679069044d69382581d3c8ff84a52ef98b1d51d098dc93ab1fa1ed3",
-      "en_sha256": "c605527aab408886f78a5527f20c5f01759260748730391100810cbd165b26ae",
-      "origin": "ai"
+      "en_sha256": "c605527aab408886f78a5527f20c5f01759260748730391100810cbd165b26ae"
     },
     "dataList[id=152105].desc": {
       "pl": "<color=#ff6000><mark=#ff000040><b><u>jeżeli ta jednostka ma [BuffetRouge]</u></b></mark></color>, uruchamia następujące efekty:\n- otrzymuje -50% obrażeń od Umiejętności\n- Początek tury: przywraca SP do maksimum i zyskuje 1 [ChargeRouge]; zyskuje 5 Licznika [ChargeRouge]",
@@ -745,10 +710,9 @@
       "origin": "ai"
     },
     "dataList[id=152105].name": {
-      "pl": "Błogosławieństwa dla Ciała",
+      "pl": "Łaska spływająca na ciało",
       "kr_sha256": "1e0125ca714d7c7e228bad21c89e93048e13c5a9d82aecc14506256bb5f8f0ce",
-      "en_sha256": "87eb59dadb5715f81763d6d2af7bf32876d7c35aad9489360e9f04b105fb95a1",
-      "origin": "ai"
+      "en_sha256": "87eb59dadb5715f81763d6d2af7bf32876d7c35aad9489360e9f04b105fb95a1"
     },
     "dataList[id=152201].desc": {
       "pl": "zyskuje 1 Siły [ChargeKhaki] za każde 10 łącznie zużytych Liczników [ChargeKhaki] tej jednostki w tej walce\n- efekt [ChargeKhaki] „Koniec tury: traci 1 Licznika” się nie uruchamia\n\nKoniec tury: zyskuje Siłę [Breath] równą Licznikom [ChargeKhaki] tej jednostki (maks. 10)\nKoniec tury: zyskuje Licznik [Breath] równy Sile [ChargeKhaki] tej jednostki (maks. 5)\n\notrzymuje -60% obrażeń od [Combustion], [Laceration], [Vibration], [Burst] i [Sinking]\n- podniesienie Progu Przełamania przez [Vibration] zmniejsza się o 60%\n\nprzy 10+ Starciach z tym samym celem zyskuje Moc Starcia równą (liczba Starć / 10)",
@@ -765,8 +729,7 @@
     "dataList[id=152201].name": {
       "pl": "Mauvaise Foi",
       "kr_sha256": "7ab07be949d52954738d1aa7113148fcb12251e346f7566e843c80915dfe5510",
-      "en_sha256": "c56b1b0665a675c5a5e8db7239f9189643ae6ff88969692144f8cd9bf89da1e2",
-      "origin": "ai"
+      "en_sha256": "c56b1b0665a675c5a5e8db7239f9189643ae6ff88969692144f8cd9bf89da1e2"
     },
     "dataList[id=152202].desc": {
       "pl": "przy 4+ Starciach w jednym Starciu:\n- od 3. Starcia zwycięzca 3. Starcia zadaje +15% obrażeń za każde wygrane 4. Starcie (maks. 3 razy)\n- jeżeli Umiejętność, która wygrała Starcie, wygrała też pierwsze Starcie, Moc Końcowa +1",
@@ -783,8 +746,7 @@
     "dataList[id=152202].name": {
       "pl": "Pamiętasz rytm walca?",
       "kr_sha256": "b54760b28c33129dad0a94d1e916490981e909658f2cff49cfdd29375cf2f087",
-      "en_sha256": "981830f463515f648e5e4dd39484f19a649c515bd0eebedd0f28c353e5642aa0",
-      "origin": "ai"
+      "en_sha256": "981830f463515f648e5e4dd39484f19a649c515bd0eebedd0f28c353e5642aa0"
     },
     "dataList[id=152203].desc": {
       "pl": "<color=#ff6000><mark color=#ff000040><b><u>co 3 tury przywołuje 3 „Plan Grand Magasin Sisyphe”</u></b></mark></color> i zyskuje Tarczę równą Maks. HP tej jednostki\n- w tej turze, gdy przechodzi w Przełamanie, dochodzi do siebie i nie może ponownie przejść w Przełamanie przez resztę tej tury\n\n<color=#ff6000><mark color=#ff000040><b><u>po zabiciu „Plan Grand Magasin Sisyphe” Umiejętnością „Focusing” zyskuje [JeanneDesign]</u></b></mark></color>\n\n<color=#ff6000><mark color=#ff000040><b><u>przy 3 [JeanneDesign] zamienia [JeanneDesign] w [JeanneManager]</u></b></mark></color>\n<color=#ff6000><mark color=#ff000040><b><u>jeżeli nie zabiła ani jednego „Plan Grand Magasin Sisyphe” swoją Umiejętnością „Focusing”</u></b></mark></color>, zyskuje 1 [Vulnerable] w następnej turze",
@@ -801,8 +763,7 @@
     "dataList[id=152203].name": {
       "pl": "Sartre",
       "kr_sha256": "4c2d91287a5fd30fef60efb242d5b4ca7b50a301adf1feda21132ec82ee4c2ca",
-      "en_sha256": "962182c84542e1d462b156fa165672f78e5f42efdabeb5ffd2ef2db59f2272b8",
-      "origin": "ai"
+      "en_sha256": "962182c84542e1d462b156fa165672f78e5f42efdabeb5ffd2ef2db59f2272b8"
     },
     "dataList[id=152204].desc": {
       "pl": "rozpoczyna tę walkę z 45 SP\n\ngdy Meursault zostanie pokonany, Grzesznicy przegrywają tę walkę\n\n<color=#ff6000><mark color=#ff000040><b><u>przy HP 50% lub mniej</u></b></mark></color>, przestaje otrzymywać obrażenia i zmienia Fazę\n- przy zmianie Fazy usuwa wszystkie usuwalne negatywne efekty z siebie",
@@ -817,10 +778,9 @@
       "origin": "ai"
     },
     "dataList[id=152204].name": {
-      "pl": "Wiesz, ja…",
+      "pl": "Wiesz… ja…",
       "kr_sha256": "ef5a896303d876d52d67d23e9cb70f95f9ac62a763dab81abf0967dda4c51e5b",
-      "en_sha256": "c29c94fd14d018cd6cb5ac5baa00776eb7131815b2a0e74a3925bf796e456b5d",
-      "origin": "ai"
+      "en_sha256": "c29c94fd14d018cd6cb5ac5baa00776eb7131815b2a0e74a3925bf796e456b5d"
     },
     "dataList[id=152301].desc": {
       "pl": "nie otrzymuje żadnych obrażeń w tej Fazie\n\nPoczątek tury (1 raz na walkę):\n- Jeanne zyskuje 1 [JeannePartnerTwo] i 1 [JeannePathos]\n- Meursault zyskuje 1 [JeannePartner] i 1 [JeanneLogos]\n\nprzy otrzymaniu ataku jednostronnego albo przegranej w Starciu uruchamia Umiejętność „Mieliśmy swoje małe kłótnie, tak.”\n<color=#ff6000><mark color=#ff000040><b><u>generuje unikalną Umiejętność w górnym slocie Umiejętności Meursaulta</u></b></mark></color>",
@@ -835,10 +795,9 @@
       "origin": "ai"
     },
     "dataList[id=152301].name": {
-      "pl": "Pamiętasz, jak przeżywaliśmy walca?",
+      "pl": "Doświadczenie walca. Pamiętasz?",
       "kr_sha256": "d09207c6302aed19e1e348ee40aab1eee4d8549967691984084e3d463a9da598",
-      "en_sha256": "3ed2cf0debe1884cb9790806e96caa979ee9ea45f9ad74127ab4c313168e8f91",
-      "origin": "ai"
+      "en_sha256": "3ed2cf0debe1884cb9790806e96caa979ee9ea45f9ad74127ab4c313168e8f91"
     },
     "dataList[id=152302].desc": {
       "pl": "gdy Meursault zostanie pokonany, Grzesznicy przegrywają tę walkę\n\nKoniec aktualnej Umiejętności: <color=#ff6000><mark color=#ff000040><b><u>przy 100 [JeannePathos]</u></b></mark></color>, zmienia Fazę\n- przy zmianie Fazy usuwa wszystkie usuwalne negatywne efekty z siebie",
@@ -855,8 +814,7 @@
     "dataList[id=152302].name": {
       "pl": "La Nausée",
       "kr_sha256": "a6c28149a68a894e5cb3ebff8e4f1ba97aae0765cf69dbe3a41edf97462a5ea4",
-      "en_sha256": "f34c00adbf548526e957fad988e34df51f53398cae0c51b611fa072a5ead92ff",
-      "origin": "ai"
+      "en_sha256": "f34c00adbf548526e957fad988e34df51f53398cae0c51b611fa072a5ead92ff"
     },
     "dataList[id=152401].desc": {
       "pl": "gdy HP Jeanne spadnie do 10% lub mniej...",
@@ -873,8 +831,7 @@
     "dataList[id=152401].name": {
       "pl": "L'enfer, c'est les autres",
       "kr_sha256": "6169a593f9faf45dec6955a7037c839643c292de9849d0d53789d2f12b44d6e3",
-      "en_sha256": "e087c13eda57f86635df5d9ea3ecfae590f65f72f92b4636c510f9877760dfa6",
-      "origin": "ai"
+      "en_sha256": "e087c13eda57f86635df5d9ea3ecfae590f65f72f92b4636c510f9877760dfa6"
     },
     "dataList[id=152402].desc": {
       "pl": "SP tej jednostki jest stałe i wynosi 45\n\nPoczątek tury: przywołuje „Plan Systemu Sisyphe - Le Rouge” i „Plan Systemu Sisyphe - Le Noir” tak, by na polu było po 2 z każdego\n\nod 2. tury po zmianie Fazy zamienia 1 jednostkę Planu w postać „Krojczyni Jeanne Sartre”\n- priorytet: jednostki Planu bez [Vulnerable]\n- z wyłączeniem jednostki Planu, która przeszła w stan „Krojczyni Jeanne Sartre” w poprzedniej turze\n- jeżeli jest Przełamana, dochodzi do siebie\n\npo wejściu w stan „Krojczyni Jeanne Sartre” używa Umiejętności „Na tej scenie wszystko jest ustalone.”\n- jeżeli Umiejętność Meursaulta wygra Starcie z „Na tej scenie wszystko jest ustalone.”, ta jednostka Planu od następnej tury zyskuje 5 [Vulnerable] co turę\n\nza każdym razem, gdy stan „Krojczyni Jeanne Sartre” zostanie zdeaktywowany, od następnej tury 1 jednostka Planu wyposaża Umiejętność Jeanne „Uprawnienia: Ban”\n- liczba jednostek Planu wyposażających Umiejętności Jeanne rośnie łącznie o 1\n\npokonanie jednostki Planu uruchamia następujące efekty:\n- Jeanne traci 5% HP\n- wszystkie pozostałe jednostki Planu zyskują 1 [JeanneBlueprint]\n- od następnej tury 1 jednostka Planu wyposaża Umiejętność Jeanne „Uprawnienia: Wzrok” zamiast „Uprawnienia: Ban”",
@@ -889,10 +846,9 @@
       "origin": "ai"
     },
     "dataList[id=152402].name": {
-      "pl": "Spojrzenie: Grand Magasin Sisyphe",
+      "pl": "Spojrzenie: Dom Towarowy Sisyphe",
       "kr_sha256": "7fa807e6d979901e2988deabbbf802b599c07f91cabd229040c0c394d0ed3772",
-      "en_sha256": "c1b1fb26099ba2f54d4faa605e8966419d321f08f1ac1e56e38a7fdc73d23045",
-      "origin": "ai"
+      "en_sha256": "c1b1fb26099ba2f54d4faa605e8966419d321f08f1ac1e56e38a7fdc73d23045"
     },
     "dataList[id=152501].desc": {
       "pl": "w trakcie walki <color=#ff6000><mark color=#ff000040><b><u>bezpośrednio przed pierwszym otrzymanym trafieniem</u></b></mark></color> <color=#ff6000><mark color=#ff000040><b><u>używa wyposażonego „Schemat Domu Towarowego”</u></b></mark></color> niezależnie od tego, jak Umiejętności tej jednostki są Łączone (1 raz na turę)\n\notrzymuje -50% obrażeń od podstawowych Umiejętności\n\n<color=#ff6000><mark color=#ff000040><b><u>otrzymuje +100% obrażeń od Umiejętności E.G.O</u></b></mark></color>\n\nta jednostka zostaje pokonana, gdy zostanie trafiona Umiejętnością „Focusing” „Krojczyni Jeanne Sartre”",
@@ -907,10 +863,9 @@
       "origin": "ai"
     },
     "dataList[id=152501].name": {
-      "pl": "Projekt Kompletu Stroju",
+      "pl": "Plan stroju",
       "kr_sha256": "73073ea9bf174dc9e9fa0db6372bffbc19a7baa480cf70082a42fc654c1d9c7d",
-      "en_sha256": "0a59ae72da993533f5039aae74f9f4f7b7989c9d3abc606649bd3c21ac25ad37",
-      "origin": "ai"
+      "en_sha256": "0a59ae72da993533f5039aae74f9f4f7b7989c9d3abc606649bd3c21ac25ad37"
     },
     "dataList[id=152502].desc": {
       "pl": "gdy zostaje pokonany Umiejętnością Grzesznika, daje po 1 zasobie E.G.O z 5 Afinności E.G.O z najmniejszą ilością zasobów (łącznie 5 zasobów)\n(jeżeli 2 lub więcej Afinności ma tyle samo zasobów, rozdzielane losowo)",
@@ -925,10 +880,9 @@
       "origin": "ai"
     },
     "dataList[id=152502].name": {
-      "pl": "Projekt Jaźni",
+      "pl": "Plan jaźni",
       "kr_sha256": "4412ef765f7f074391d6ad3f4ccf54abe8dba976bed8e666188552447f3058c2",
-      "en_sha256": "f6b8a1df51c59cf8cbffb93150978029bfbfa5f3520bac99cc4f0d59fb4107a3",
-      "origin": "ai"
+      "en_sha256": "f6b8a1df51c59cf8cbffb93150978029bfbfa5f3520bac99cc4f0d59fb4107a3"
     },
     "dataList[id=152601].desc": {
       "pl": "w Starciach z tym samym celem zyskuje Moc Starcia +1 za każde 10 Starć\n\nod tury po pojawieniu się na polu 1 jednostka Planu przechodzi w <color=#ff6000><mark color=#ff000040><b><u>stan „Krojczyni Jeanne Sartre”</u></b></mark></color>\n- priorytet: jednostki Planu bez [Vulnerable]\n- z wyłączeniem jednostki Planu, która przeszła w stan „Krojczyni Jeanne Sartre” w poprzedniej turze\n- jeżeli jest Przełamana, dochodzi do siebie\n\npo wejściu w stan „Krojczyni Jeanne Sartre” używa <color=#ff6000><mark color=#ff000040><b><u>Umiejętności „Na tej scenie wszystko jest ustalone.”</u></b></mark></color>\n- jeżeli <color=#ff6000><mark color=#ff000040><b><u>Umiejętność Meursaulta wygra Starcie</u></b></mark></color> z „Na tej scenie wszystko jest ustalone.”, ta jednostka Planu <color=#ff6000><mark color=#ff000040><b><u>zyskuje 5 [Vulnerable] co turę</u></b></mark></color> od następnej tury\n\npokonanie jednostki Planu uruchamia następujące efekty:\n- <color=#ff6000><mark color=#ff000040><b><u>Jeanne traci 5% HP</u></b></mark></color>\n- wszystkie pozostałe jednostki Planu zyskują 1 [JeanneBlueprint]",
@@ -937,10 +891,9 @@
       "origin": "ai"
     },
     "dataList[id=152601].name": {
-      "pl": "Wzór: Grand Magasin Sisyphe",
+      "pl": "Wykrój: Dom Towarowy Sisyphe",
       "kr_sha256": "767cd50fab3bcb7975975c7cdbae466bd0863393f637f018868f9fbd984fb2a0",
-      "en_sha256": "3ee52320101d14724a0e19428f5b51e8acbe5f412a48d405fb15a1fe06a76f80",
-      "origin": "ai"
+      "en_sha256": "3ee52320101d14724a0e19428f5b51e8acbe5f412a48d405fb15a1fe06a76f80"
     },
     "dataList[id=152602].desc": {
       "pl": "zyskuje 1 Siły [ChargeRouge] za każde 10 łącznie zużytych Liczników [ChargeRouge] tej jednostki w tej walce\n\nefekty Umiejętności tej jednostki nie mogą obniżyć jej HP poniżej 1",
@@ -955,10 +908,9 @@
       "origin": "ai"
     },
     "dataList[id=152602].name": {
-      "pl": "Przemiana Materii",
+      "pl": "Przemiana materii",
       "kr_sha256": "2726e5cd67a73e950da46c7344bc2b2966a2fb78ba15bec44fa60f2fa32e61ec",
-      "en_sha256": "d5f977c5a66eb5fcb6a9ae860659866a38379bf154bfe7f67452deebdbc0c99d",
-      "origin": "ai"
+      "en_sha256": "d5f977c5a66eb5fcb6a9ae860659866a38379bf154bfe7f67452deebdbc0c99d"
     },
     "dataList[id=152701].desc": {
       "pl": "zyskuje 1 Siły [ChargeNoir] za każde 10 łącznie zużytych Liczników [ChargeNoir] tej jednostki w tej walce",
@@ -975,8 +927,7 @@
     "dataList[id=152701].name": {
       "pl": "Zachowanie",
       "kr_sha256": "cb5195070b54c5ad248fe736df48dc198352051f04a57ce223980e1141befa68",
-      "en_sha256": "e43f60bbc4e69bac962d92f4e903eb284d459dd45574a3cdc7d767b5943fb26d",
-      "origin": "ai"
+      "en_sha256": "e43f60bbc4e69bac962d92f4e903eb284d459dd45574a3cdc7d767b5943fb26d"
     }
   }
 }

@@ -6,9 +6,9 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 ### Etap 4 · Brak Dostępu
 
-- **Fala 1:** Żądny Krwi Bloodbag Passenger ×3 (poz. 40); Brutalny Bloodbag Passenger ×2 (poz. 40)
+- **Fala 1:** Łaknący pasażer-Bukłak Krwi ×3 (poz. 40); Brutalny pasażer-Bukłak Krwi ×2 (poz. 40)
 
-#### Żądny Krwi Bloodbag Passenger
+#### Łaknący pasażer-Bukłak Krwi
 
 *Wystąpienia w tej części: ×26 w 12 spotkaniach (poz. 40, 44, 45, 55) · też jako wsparcie.*
 
@@ -28,19 +28,19 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Opis:* Główne Ciało
 
-##### Umiejętność: Zkrzepnięta Ręka
+##### Umiejętność: Stwardniałe ramię
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Kłucie |          2 |         +5 |      1 |    1 |
 
-##### Umiejętność: Wzmocnione Pchnięcie z Twardej Krwi
+##### Umiejętność: Wzmocnione pchnięcie Twardej Krwi
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Zbieranie Krwi
+##### Umiejętność: Zbieranie krwi
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -54,14 +54,14 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Pasywki:**
 
-- **Twardnienie Krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
+- **Krzepnięcie krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
 Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
+- **Pragnienie krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Wysysanie Krwi** — otrzymuje o 10% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
+- **Wysysanie krwi** — otrzymuje o 10% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych obrażeń
 
-#### Brutalny Bloodbag Passenger
+#### Brutalny pasażer-Bukłak Krwi
 
 *Wystąpienia w tej części: ×30 w 14 spotkaniach (poz. 40, 42, 44, 45, 55) · też jako wsparcie.*
 
@@ -81,19 +81,19 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych ob
 
 *Opis:* Główne Ciało
 
-##### Umiejętność: Zkrzepnięta Ręka
+##### Umiejętność: Stwardniałe ramię
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          2 |         +5 |      1 |    1 |
 
-##### Umiejętność: Wzmocnione Ciachnięcie z Twardej Krwi
+##### Umiejętność: Wzmocnione cięcie Twardej Krwi
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Cięcie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Zbieranie Krwi
+##### Umiejętność: Zbieranie krwi
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -107,20 +107,20 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych ob
 
 **Pasywki:**
 
-- **Twardnienie Krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
+- **Krzepnięcie krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
 Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
+- **Pragnienie krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Wysysanie Krwi** — otrzymuje o 10% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
+- **Wysysanie krwi** — otrzymuje o 10% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych obrażeń
 
 ### Etap 6 · Obraz Piekła
 
-- **Fala 1:** Brutalny Bloodbag Passenger ×2 (poz. 42); Agresywny Bloodbag Passenger ×3 (poz. 42)
+- **Fala 1:** Brutalny pasażer-Bukłak Krwi ×2 (poz. 42); Szarżujący pasażer-Bukłak Krwi ×3 (poz. 42)
 
-*Opis przy wcześniejszym spotkaniu: Brutalny Bloodbag Passenger.*
+*Opis przy wcześniejszym spotkaniu: Brutalny pasażer-Bukłak Krwi.*
 
-#### Agresywny Bloodbag Passenger
+#### Szarżujący pasażer-Bukłak Krwi
 
 *Wystąpienia w tej części: ×24 w 14 spotkaniach (poz. 42, 44, 45, 55) · też jako wsparcie.*
 
@@ -140,19 +140,19 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych ob
 
 *Opis:* Główne Ciało
 
-##### Umiejętność: Zkrzepnięta Ręka
+##### Umiejętność: Stwardniałe ramię
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Obuch |          2 |         +5 |      1 |    1 |
 
-##### Umiejętność: Uderzenie z Twardej Krwi
+##### Umiejętność: Wzmocnione uderzenie Twardej Krwi
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Obuch |          3 |         +8 |      1 |    1 |
 
-##### Umiejętność: Zbieranie Krwi
+##### Umiejętność: Zbieranie krwi
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
@@ -166,26 +166,26 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych ob
 
 **Pasywki:**
 
-- **Twardnienie Krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
+- **Krzepnięcie krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
 Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
+- **Pragnienie krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Wysysanie Krwi** — otrzymuje o 10% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
+- **Wysysanie krwi** — otrzymuje o 10% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych obrażeń
 
 ### Etap 7 · Obraz Piekła 2
 
-- **Fala 1:** Żądny Krwi Bloodbag Passenger ×2 (poz. 44); Brutalny Bloodbag Passenger ×3 (poz. 44); Agresywny Bloodbag Passenger ×1 (poz. 44) (wsparcie); Agresywny Bloodbag Passenger ×1 (poz. 44) (wsparcie); Brutalny Bloodbag Passenger ×1 (poz. 44) (wsparcie); Brutalny Bloodbag Passenger ×1 (poz. 44) (wsparcie); Żądny Krwi Bloodbag Passenger ×1 (poz. 44) (wsparcie); Żądny Krwi Bloodbag Passenger ×1 (poz. 44) (wsparcie)
+- **Fala 1:** Łaknący pasażer-Bukłak Krwi ×2 (poz. 44); Brutalny pasażer-Bukłak Krwi ×3 (poz. 44); Szarżujący pasażer-Bukłak Krwi ×1 (poz. 44) (wsparcie); Szarżujący pasażer-Bukłak Krwi ×1 (poz. 44) (wsparcie); Brutalny pasażer-Bukłak Krwi ×1 (poz. 44) (wsparcie); Brutalny pasażer-Bukłak Krwi ×1 (poz. 44) (wsparcie); Łaknący pasażer-Bukłak Krwi ×1 (poz. 44) (wsparcie); Łaknący pasażer-Bukłak Krwi ×1 (poz. 44) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Żądny Krwi Bloodbag Passenger, Brutalny Bloodbag Passenger, Agresywny Bloodbag Passenger.*
+*Opis przy wcześniejszym spotkaniu: Łaknący pasażer-Bukłak Krwi, Brutalny pasażer-Bukłak Krwi, Szarżujący pasażer-Bukłak Krwi.*
 
 ### Etap 8 · Krwiożercy
 
-- **Fala 1:** Żądny Krwi Bloodbag Passenger ×1 (poz. 45); Brutalny Bloodbag Passenger ×1 (poz. 45); Agresywny Bloodbag Passenger ×1 (poz. 45); Dziki Bloodbag Agent Oczyszczania ×1 (poz. 45); Bezwzględny Bloodbag Agent Oczyszczania ×1 (poz. 45) (wsparcie); Żądny Krwi Bloodbag Passenger ×1 (poz. 45) (wsparcie); Bezwzględny Bloodbag Agent Oczyszczania ×1 (poz. 45) (wsparcie); Brutalny Bloodbag Passenger ×1 (poz. 45) (wsparcie); Agresywny Bloodbag Passenger ×1 (poz. 45) (wsparcie); Dziki Bloodbag Agent Oczyszczania ×1 (poz. 45) (wsparcie)
+- **Fala 1:** Łaknący pasażer-Bukłak Krwi ×1 (poz. 45); Brutalny pasażer-Bukłak Krwi ×1 (poz. 45); Szarżujący pasażer-Bukłak Krwi ×1 (poz. 45); Zażarty agent porządkowy-Bukłak Krwi ×1 (poz. 45); Bezlitosny agent porządkowy-Bukłak Krwi ×1 (poz. 45) (wsparcie); Łaknący pasażer-Bukłak Krwi ×1 (poz. 45) (wsparcie); Bezlitosny agent porządkowy-Bukłak Krwi ×1 (poz. 45) (wsparcie); Brutalny pasażer-Bukłak Krwi ×1 (poz. 45) (wsparcie); Szarżujący pasażer-Bukłak Krwi ×1 (poz. 45) (wsparcie); Zażarty agent porządkowy-Bukłak Krwi ×1 (poz. 45) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Żądny Krwi Bloodbag Passenger, Brutalny Bloodbag Passenger, Agresywny Bloodbag Passenger.*
+*Opis przy wcześniejszym spotkaniu: Łaknący pasażer-Bukłak Krwi, Brutalny pasażer-Bukłak Krwi, Szarżujący pasażer-Bukłak Krwi.*
 
-#### Dziki Bloodbag Agent Oczyszczania
+#### Zażarty agent porządkowy-Bukłak Krwi
 
 *Wystąpienia w tej części: ×17 w 10 spotkaniach (poz. 45, 55) · też jako wsparcie.*
 
@@ -213,7 +213,7 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych ob
 | ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Cięcie |          5 |         +4 |      2 |    1 |
 
-##### Umiejętność: Broń z Twardej Krwi
+##### Umiejętność: Broń Twardej Krwi
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -227,17 +227,17 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych ob
 
 **Pasywki:**
 
-- **Twardnienie Krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
+- **Krzepnięcie krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
 Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
+- **Pragnienie krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Brutalne Wysysanie Krwi** — otrzymuje o 20% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
+- **Brutalne wysysanie krwi** — otrzymuje o 20% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Upływ Prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
+- **Upływ prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
 (1 raz na Umiejętność. nie uruchamia się, jeżeli jednostka nie ma [Ładowanie])
-- **Wytrwałość** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
+- **Nieustępliwość** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
 
-#### Bezwzględny Bloodbag Agent Oczyszczania
+#### Bezlitosny agent porządkowy-Bukłak Krwi
 
 *Wystąpienia w tej części: ×18 w 8 spotkaniach (poz. 45, 55) · też jako wsparcie.*
 
@@ -253,19 +253,19 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych ob
 
 *Opis:* Główne Ciało
 
-##### Umiejętność: Przecięcie
+##### Umiejętność: Odcięcie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          5 |         +5 |      1 |    1 |
 
-##### Umiejętność: Bicie z Góry
+##### Umiejętność: Dźgnięcie w dół
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          5 |         +4 |      2 |    1 |
 
-##### Umiejętność: Broń z Twardej Krwi
+##### Umiejętność: Broń Twardej Krwi
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -279,23 +279,23 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych ob
 
 **Pasywki:**
 
-- **Twardnienie Krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
+- **Krzepnięcie krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
 Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
+- **Pragnienie krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Brutalne Wysysanie Krwi** — otrzymuje o 20% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
+- **Brutalne wysysanie krwi** — otrzymuje o 20% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Upływ Prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
+- **Upływ prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
 (1 raz na Umiejętność. nie uruchamia się, jeżeli jednostka nie ma [Ładowanie])
-- **Wytrwałość** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
+- **Nieustępliwość** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
 
 ### Etap 9 · Agent Porządkowy
 
-- **Fala 1:** Głodujący Bloodbag Agent Oczyszczania ×1 (poz. 45); Bezwzględny Bloodbag Agent Oczyszczania ×1 (poz. 45); Żądny Krwi Bloodbag Passenger ×1 (poz. 45); Brutalny Bloodbag Passenger ×1 (poz. 45); Agresywny Bloodbag Passenger ×1 (poz. 45); Agresywny Bloodbag Passenger ×1 (poz. 45) (wsparcie); Głodujący Bloodbag Agent Oczyszczania ×1 (poz. 45) (wsparcie); Głodujący Bloodbag Agent Oczyszczania ×1 (poz. 45) (wsparcie); Bezwzględny Bloodbag Agent Oczyszczania ×1 (poz. 45) (wsparcie); Dziki Bloodbag Agent Oczyszczania ×1 (poz. 45) (wsparcie); Bezwzględny Bloodbag Agent Oczyszczania ×1 (poz. 45) (wsparcie)
+- **Fala 1:** Wygłodniały agent porządkowy-Bukłak Krwi ×1 (poz. 45); Bezlitosny agent porządkowy-Bukłak Krwi ×1 (poz. 45); Łaknący pasażer-Bukłak Krwi ×1 (poz. 45); Brutalny pasażer-Bukłak Krwi ×1 (poz. 45); Szarżujący pasażer-Bukłak Krwi ×1 (poz. 45); Szarżujący pasażer-Bukłak Krwi ×1 (poz. 45) (wsparcie); Wygłodniały agent porządkowy-Bukłak Krwi ×1 (poz. 45) (wsparcie); Wygłodniały agent porządkowy-Bukłak Krwi ×1 (poz. 45) (wsparcie); Bezlitosny agent porządkowy-Bukłak Krwi ×1 (poz. 45) (wsparcie); Zażarty agent porządkowy-Bukłak Krwi ×1 (poz. 45) (wsparcie); Bezlitosny agent porządkowy-Bukłak Krwi ×1 (poz. 45) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Bezwzględny Bloodbag Agent Oczyszczania, Żądny Krwi Bloodbag Passenger, Brutalny Bloodbag Passenger, Agresywny Bloodbag Passenger, Dziki Bloodbag Agent Oczyszczania.*
+*Opis przy wcześniejszym spotkaniu: Bezlitosny agent porządkowy-Bukłak Krwi, Łaknący pasażer-Bukłak Krwi, Brutalny pasażer-Bukłak Krwi, Szarżujący pasażer-Bukłak Krwi, Zażarty agent porządkowy-Bukłak Krwi.*
 
-#### Głodujący Bloodbag Agent Oczyszczania
+#### Wygłodniały agent porządkowy-Bukłak Krwi
 
 *Wystąpienia w tej części: ×22 w 8 spotkaniach (poz. 45, 55) · też jako wsparcie.*
 
@@ -311,19 +311,19 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych ob
 
 *Opis:* Główne Ciało
 
-##### Umiejętność: Machnięcie Włócznią
+##### Umiejętność: Zamach włócznią
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |          5 |         +5 |      1 |    1 |
 
-##### Umiejętność: Rozdzieranie Ran
+##### Umiejętność: Rozdrapanie rany
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Kłucie |          5 |         +4 |      2 |    1 |
 
-##### Umiejętność: Broń z Twardej Krwi
+##### Umiejętność: Broń Twardej Krwi
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -337,29 +337,29 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych ob
 
 **Pasywki:**
 
-- **Twardnienie Krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
+- **Krzepnięcie krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
 Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
+- **Pragnienie krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Brutalne Wysysanie Krwi** — otrzymuje o 20% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
+- **Brutalne wysysanie krwi** — otrzymuje o 20% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Upływ Prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
+- **Upływ prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
 (1 raz na Umiejętność. nie uruchamia się, jeżeli jednostka nie ma [Ładowanie])
-- **Wytrwałość** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
+- **Nieustępliwość** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
 
 ### Etap 10 · Do Następnego Wagonu
 
-- **Fala 1:** Głodujący Bloodbag Agent Oczyszczania ×2 (poz. 45); Dziki Bloodbag Agent Oczyszczania ×1 (poz. 45); Bezwzględny Bloodbag Agent Oczyszczania ×1 (poz. 45); Brutalny Bloodbag Passenger ×1 (poz. 45); Agresywny Bloodbag Passenger ×1 (poz. 45) (wsparcie); Żądny Krwi Bloodbag Passenger ×1 (poz. 45) (wsparcie); Głodujący Bloodbag Agent Oczyszczania ×1 (poz. 45) (wsparcie); Bezwzględny Bloodbag Agent Oczyszczania ×1 (poz. 45) (wsparcie); Żądny Krwi Bloodbag Passenger ×1 (poz. 45) (wsparcie); Brutalny Bloodbag Passenger ×1 (poz. 45) (wsparcie)
+- **Fala 1:** Wygłodniały agent porządkowy-Bukłak Krwi ×2 (poz. 45); Zażarty agent porządkowy-Bukłak Krwi ×1 (poz. 45); Bezlitosny agent porządkowy-Bukłak Krwi ×1 (poz. 45); Brutalny pasażer-Bukłak Krwi ×1 (poz. 45); Szarżujący pasażer-Bukłak Krwi ×1 (poz. 45) (wsparcie); Łaknący pasażer-Bukłak Krwi ×1 (poz. 45) (wsparcie); Wygłodniały agent porządkowy-Bukłak Krwi ×1 (poz. 45) (wsparcie); Bezlitosny agent porządkowy-Bukłak Krwi ×1 (poz. 45) (wsparcie); Łaknący pasażer-Bukłak Krwi ×1 (poz. 45) (wsparcie); Brutalny pasażer-Bukłak Krwi ×1 (poz. 45) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Głodujący Bloodbag Agent Oczyszczania, Dziki Bloodbag Agent Oczyszczania, Bezwzględny Bloodbag Agent Oczyszczania, Brutalny Bloodbag Passenger, Agresywny Bloodbag Passenger, Żądny Krwi Bloodbag Passenger.*
+*Opis przy wcześniejszym spotkaniu: Wygłodniały agent porządkowy-Bukłak Krwi, Zażarty agent porządkowy-Bukłak Krwi, Bezlitosny agent porządkowy-Bukłak Krwi, Brutalny pasażer-Bukłak Krwi, Szarżujący pasażer-Bukłak Krwi, Łaknący pasażer-Bukłak Krwi.*
 
 ### Etap 11 · Do Następnego Wagonu 2
 
-- **Fala 1:** Głodujący Bloodbag Agent Oczyszczania ×1 (poz. 45); Dziki Bloodbag Agent Oczyszczania ×1 (poz. 45); Bezwzględny Bloodbag Agent Oczyszczania ×2 (poz. 45); Agresywny Bloodbag Passenger ×1 (poz. 45); Fikser z Protetyką Bloodbag ×1 (poz. 45) (wsparcie); Brutalny Bloodbag Passenger ×1 (poz. 45) (wsparcie); Fikser z Protetyką Bloodbag ×1 (poz. 45) (wsparcie); Głodujący Bloodbag Agent Oczyszczania ×1 (poz. 45) (wsparcie); Żądny Krwi Bloodbag Passenger ×1 (poz. 45) (wsparcie); Dziki Bloodbag Agent Oczyszczania ×1 (poz. 45) (wsparcie)
+- **Fala 1:** Wygłodniały agent porządkowy-Bukłak Krwi ×1 (poz. 45); Zażarty agent porządkowy-Bukłak Krwi ×1 (poz. 45); Bezlitosny agent porządkowy-Bukłak Krwi ×2 (poz. 45); Szarżujący pasażer-Bukłak Krwi ×1 (poz. 45); Fikser z protezą-Bukłak Krwi ×1 (poz. 45) (wsparcie); Brutalny pasażer-Bukłak Krwi ×1 (poz. 45) (wsparcie); Fikser z protezą-Bukłak Krwi ×1 (poz. 45) (wsparcie); Wygłodniały agent porządkowy-Bukłak Krwi ×1 (poz. 45) (wsparcie); Łaknący pasażer-Bukłak Krwi ×1 (poz. 45) (wsparcie); Zażarty agent porządkowy-Bukłak Krwi ×1 (poz. 45) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Głodujący Bloodbag Agent Oczyszczania, Dziki Bloodbag Agent Oczyszczania, Bezwzględny Bloodbag Agent Oczyszczania, Agresywny Bloodbag Passenger, Brutalny Bloodbag Passenger, Żądny Krwi Bloodbag Passenger.*
+*Opis przy wcześniejszym spotkaniu: Wygłodniały agent porządkowy-Bukłak Krwi, Zażarty agent porządkowy-Bukłak Krwi, Bezlitosny agent porządkowy-Bukłak Krwi, Szarżujący pasażer-Bukłak Krwi, Brutalny pasażer-Bukłak Krwi, Łaknący pasażer-Bukłak Krwi.*
 
-#### Fikser z Protetyką Bloodbag
+#### Fikser z protezą-Bukłak Krwi
 
 *Wystąpienia w tej części: ×15 w 4 spotkaniach (poz. 45, 55) · też jako wsparcie.*
 
@@ -375,19 +375,19 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych ob
 
 *Opis:* Główne Ciało
 
-##### Umiejętność: Aktywacja Protezy
+##### Umiejętność: Aktywacja protezy
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Kłucie |          3 |         +7 |      1 |    1 |
 
-##### Umiejętność: Znak Harpuna
+##### Umiejętność: Znacznik harpuna
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |          5 |         +4 |      2 |    1 |
 
-##### Umiejętność: Wzmocniony Harpun z Twardej Krwi
+##### Umiejętność: Harpun Twardej Krwi
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -401,30 +401,30 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych ob
 
 **Pasywki:**
 
-- **Twardnienie Krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
+- **Krzepnięcie krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
 Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
+- **Pragnienie krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Upływ Prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
+- **Upływ prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
 (1 raz na Umiejętność. nie uruchamia się, jeżeli jednostka nie ma [Ładowanie])
-- **Wytrwałość** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
-- **Krew do Mózgu** — otrzymuje o 30% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
+- **Nieustępliwość** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
+- **Krew do mózgu** — otrzymuje o 30% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Model Protezy - L37** — Na początku tury: jeżeli Licznik [Ładowanie] jest niższy niż 5, nakłada 1 [Spadek Mocy Ataku]
+- **Proteza model L37** — Na początku tury: jeżeli Licznik [Ładowanie] jest niższy niż 5, nakłada 1 [Spadek Mocy Ataku]
 Na początku tury: przy 5+ Licznikach [Ładowanie], zyskuje 2 [Wzrost Mocy Starcia]
 
 ### Etap 12 · Fikserzy z Protezami
 
-- **Fala 1:** Głodujący Bloodbag Agent Oczyszczania ×2 (poz. 45); Fikser z Protetyką Bloodbag ×3 (poz. 45); Agresywny Bloodbag Passenger ×1 (poz. 45); Głodujący Bloodbag Agent Oczyszczania ×1 (poz. 45) (wsparcie); Dziki Bloodbag Agent Oczyszczania ×1 (poz. 45) (wsparcie); Dziki Bloodbag Agent Oczyszczania ×1 (poz. 45) (wsparcie); Fikser z Protetyką Bloodbag ×1 (poz. 45) (wsparcie); Fikser z Protetyką Bloodbag ×1 (poz. 45) (wsparcie); Fikser z Protetyką Bloodbag ×1 (poz. 45) (wsparcie)
+- **Fala 1:** Wygłodniały agent porządkowy-Bukłak Krwi ×2 (poz. 45); Fikser z protezą-Bukłak Krwi ×3 (poz. 45); Szarżujący pasażer-Bukłak Krwi ×1 (poz. 45); Wygłodniały agent porządkowy-Bukłak Krwi ×1 (poz. 45) (wsparcie); Zażarty agent porządkowy-Bukłak Krwi ×1 (poz. 45) (wsparcie); Zażarty agent porządkowy-Bukłak Krwi ×1 (poz. 45) (wsparcie); Fikser z protezą-Bukłak Krwi ×1 (poz. 45) (wsparcie); Fikser z protezą-Bukłak Krwi ×1 (poz. 45) (wsparcie); Fikser z protezą-Bukłak Krwi ×1 (poz. 45) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Głodujący Bloodbag Agent Oczyszczania, Fikser z Protetyką Bloodbag, Agresywny Bloodbag Passenger, Dziki Bloodbag Agent Oczyszczania.*
+*Opis przy wcześniejszym spotkaniu: Wygłodniały agent porządkowy-Bukłak Krwi, Fikser z protezą-Bukłak Krwi, Szarżujący pasażer-Bukłak Krwi, Zażarty agent porządkowy-Bukłak Krwi.*
 
 ### Etap 13 · Władca Orszaku
 
-- **Fala 1:** Żądny Krwi Bloodbag Passenger (wariant 2) ×5 (poz. 45); Głodujący Bloodbag Agent Oczyszczania (wariant 2) ×1 (poz. 45) (wsparcie); Fikser z Protetyką Bloodbag (wariant 2) ×1 (poz. 45) (wsparcie); Fikser z Protetyką Bloodbag (wariant 2) ×1 (poz. 45) (wsparcie); Żądny Krwi Bloodbag Passenger (wariant 2) ×1 (poz. 45) (wsparcie); Sasha ×1 (poz. 45) (wsparcie)
+- **Fala 1:** Łaknący pasażer-Bukłak Krwi (wariant 2) ×5 (poz. 45); Wygłodniały agent porządkowy-Bukłak Krwi (wariant 2) ×1 (poz. 45) (wsparcie); Fikser z protezą-Bukłak Krwi (wariant 2) ×1 (poz. 45) (wsparcie); Fikser z protezą-Bukłak Krwi (wariant 2) ×1 (poz. 45) (wsparcie); Łaknący pasażer-Bukłak Krwi (wariant 2) ×1 (poz. 45) (wsparcie); Sasha ×1 (poz. 45) (wsparcie)
 - **Fala 2:** Cassetti ×1 (poz. 45)
 
-#### Żądny Krwi Bloodbag Passenger (wariant 2)
+#### Łaknący pasażer-Bukłak Krwi (wariant 2)
 
 *Wystąpienia w tej części: ×12 w 2 spotkaniach (poz. 45, 55) · też jako wsparcie.*
 
@@ -439,7 +439,7 @@ Na początku tury: przy 5+ Licznikach [Ładowanie], zyskuje 2 [Wzrost Mocy Starc
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                               |
 | ----------------- | ----------------------------------------------------------------------------------------------------- |
@@ -451,19 +451,19 @@ Na początku tury: przy 5+ Licznikach [Ładowanie], zyskuje 2 [Wzrost Mocy Starc
 
 *Opis:* Część
 
-##### Umiejętność: Zkrzepnięta Ręka
+##### Umiejętność: Stwardniałe ramię
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Kłucie |          2 |         +5 |      1 |    1 |
 
-##### Umiejętność: Wzmocnione Pchnięcie z Twardej Krwi
+##### Umiejętność: Wzmocnione pchnięcie Twardej Krwi
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Zbieranie Krwi
+##### Umiejętność: Zbieranie krwi
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -477,15 +477,15 @@ Na początku tury: przy 5+ Licznikach [Ładowanie], zyskuje 2 [Wzrost Mocy Starc
 
 **Pasywki:**
 
-- **Twardnienie Krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
+- **Krzepnięcie krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
 Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
+- **Pragnienie krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Wysysanie Krwi** — otrzymuje o 10% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
+- **Wysysanie krwi** — otrzymuje o 10% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych obrażeń
-- **Pęknięty Worek Krwi** — początek walki: przystępuje do walki tylko z połową Maks. HP
+- **Pęknięty bukłak krwi** — początek walki: przystępuje do walki tylko z połową Maks. HP
 
-#### Głodujący Bloodbag Agent Oczyszczania (wariant 2)
+#### Wygłodniały agent porządkowy-Bukłak Krwi (wariant 2)
 
 *Wystąpienia w tej części: ×2 w 2 spotkaniach (poz. 45, 55) · też jako wsparcie.*
 
@@ -500,7 +500,7 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych ob
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                             |
 | ----------------- | ------------------------------------------------------------------------------------------------------------------- |
@@ -512,19 +512,19 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych ob
 
 *Opis:* Część
 
-##### Umiejętność: Machnięcie Włócznią
+##### Umiejętność: Zamach włócznią
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |          5 |         +5 |      1 |    1 |
 
-##### Umiejętność: Rozdzieranie Ran
+##### Umiejętność: Rozdrapanie rany
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Kłucie |          5 |         +4 |      2 |    1 |
 
-##### Umiejętność: Broń z Twardej Krwi
+##### Umiejętność: Broń Twardej Krwi
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -538,18 +538,18 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych ob
 
 **Pasywki:**
 
-- **Twardnienie Krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
+- **Krzepnięcie krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
 Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
+- **Pragnienie krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Brutalne Wysysanie Krwi** — otrzymuje o 20% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
+- **Brutalne wysysanie krwi** — otrzymuje o 20% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Upływ Prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
+- **Upływ prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
 (1 raz na Umiejętność. nie uruchamia się, jeżeli jednostka nie ma [Ładowanie])
-- **Wytrwałość** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
-- **Pęknięty Worek Krwi** — początek walki: przystępuje do walki tylko z połową Maks. HP
+- **Nieustępliwość** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
+- **Pęknięty bukłak krwi** — początek walki: przystępuje do walki tylko z połową Maks. HP
 
-#### Fikser z Protetyką Bloodbag (wariant 2)
+#### Fikser z protezą-Bukłak Krwi (wariant 2)
 
 *Wystąpienia w tej części: ×4 w 2 spotkaniach (poz. 45, 55) · też jako wsparcie.*
 
@@ -564,7 +564,7 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych ob
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                             |
 | ----------------- | ------------------------------------------------------------------------------------------------------------------- |
@@ -576,19 +576,19 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych ob
 
 *Opis:* Część
 
-##### Umiejętność: Aktywacja Protezy
+##### Umiejętność: Aktywacja protezy
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Kłucie |          3 |         +7 |      1 |    1 |
 
-##### Umiejętność: Znak Harpuna
+##### Umiejętność: Znacznik harpuna
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |          5 |         +4 |      2 |    1 |
 
-##### Umiejętność: Wzmocniony Harpun z Twardej Krwi
+##### Umiejętność: Harpun Twardej Krwi
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -602,18 +602,18 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych ob
 
 **Pasywki:**
 
-- **Twardnienie Krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
+- **Krzepnięcie krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
 Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
+- **Pragnienie krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Upływ Prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
+- **Upływ prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
 (1 raz na Umiejętność. nie uruchamia się, jeżeli jednostka nie ma [Ładowanie])
-- **Wytrwałość** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
-- **Krew do Mózgu** — otrzymuje o 30% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
+- **Nieustępliwość** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
+- **Krew do mózgu** — otrzymuje o 30% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Model Protezy - L37** — Na początku tury: jeżeli Licznik [Ładowanie] jest niższy niż 5, nakłada 1 [Spadek Mocy Ataku]
+- **Proteza model L37** — Na początku tury: jeżeli Licznik [Ładowanie] jest niższy niż 5, nakłada 1 [Spadek Mocy Ataku]
 Na początku tury: przy 5+ Licznikach [Ładowanie], zyskuje 2 [Wzrost Mocy Starcia]
-- **Pęknięty Worek Krwi** — początek walki: przystępuje do walki tylko z połową Maks. HP
+- **Pęknięty bukłak krwi** — początek walki: przystępuje do walki tylko z połową Maks. HP
 
 #### Sasha
 
@@ -635,7 +635,7 @@ Na początku tury: przy 5+ Licznikach [Ładowanie], zyskuje 2 [Wzrost Mocy Starc
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                                              |
 | ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -647,19 +647,19 @@ Na początku tury: przy 5+ Licznikach [Ładowanie], zyskuje 2 [Wzrost Mocy Starc
 
 *Opis:* Część
 
-##### Umiejętność: Aktywacja Protezy
+##### Umiejętność: Aktywacja protezy
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Obuch |          4 |         +6 |      1 |    1 |
 
-##### Umiejętność: Cofnięcie Krwi z Twardej Krwi
+##### Umiejętność: Cofnięcie krwi Twardej Krwi
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Ładowanie z Konwersji Bioenergii
+##### Umiejętność: Ładowanie z konwersji bioenergii
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -671,13 +671,13 @@ Na początku tury: przy 5+ Licznikach [Ładowanie], zyskuje 2 [Wzrost Mocy Starc
 | ---: | ------ | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | obrona: blok |          5 |         +5 |      1 |    1 |
 
-##### Umiejętność: Transfuzja z Twardej Krwi
+##### Umiejętność: Transfuzja Twardej Krwi
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          4 |         +4 |      2 |    1 |
 
-##### Umiejętność: Przeładowanie z Konwersji Bioenergii
+##### Umiejętność: Doładowanie z konwersji bioenergii
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -685,17 +685,17 @@ Na początku tury: przy 5+ Licznikach [Ładowanie], zyskuje 2 [Wzrost Mocy Starc
 
 **Pasywki:**
 
-- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
-- **Twardnienie Krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
+- **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Krzepnięcie krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
 Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
+- **Pragnienie krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Upływ Prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
+- **Upływ prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
 (1 raz na Umiejętność. nie uruchamia się, jeżeli jednostka nie ma [Ładowanie])
-- **Wytrwałość** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
-- **Model Protezy - L37** — Na początku tury: jeżeli Licznik [Ładowanie] jest niższy niż 5, nakłada 1 [Spadek Mocy Ataku]
+- **Nieustępliwość** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
+- **Proteza model L37** — Na początku tury: jeżeli Licznik [Ładowanie] jest niższy niż 5, nakłada 1 [Spadek Mocy Ataku]
 Na początku tury: przy 5+ Licznikach [Ładowanie], zyskuje 2 [Wzrost Mocy Starcia]
-- **Młody Pokrewny** — otrzymuje o 30% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
+- **Młody krewniak** — otrzymuje o 30% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 25% zadanych obrażeń
 
 #### Cassetti
@@ -729,49 +729,49 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 25% zadanych ob
 
 *Opis:* Główne Ciało
 
-##### Umiejętność: Kulaj przede Mną
+##### Umiejętność: Padnij na twarz
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          4 |         +6 |      1 |    1 |
 
-##### Umiejętność: Żałosny Stwór
+##### Umiejętność: Marny pyłku
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          4 |         +6 |      1 |    1 |
 
-##### Umiejętność: Idź... Idź Stąd...!
+##### Umiejętność: Odejdź… Odejdź…!
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          4 |         +4 |      2 |    1 |
 
-##### Umiejętność: Książę Parady
+##### Umiejętność: Książę parady
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          5 |         +3 |      4 |    1 |
 
-##### Umiejętność: Krew... Krew... Krew...!
+##### Umiejętność: Krew… krew… krew…!
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Kłucie |          8 |         +4 |      2 |    1 |
 
-##### Umiejętność: Zostawcie Mnie...!
+##### Umiejętność: Zostawcie mnie…!
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Neutral | obrona: unik |          4 |        +10 |      1 |    1 |
 
-##### Umiejętność: Jestem... Księciem... tej Parady...!
+##### Umiejętność: Jestem… księciem… tej parady…!
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          1 |         +1 |      4 |    6 |
 
-##### Umiejętność: Nigdy... Nie Wracam...!
+##### Umiejętność: Nigdy… nie wrócę…!
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -779,26 +779,26 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 25% zadanych ob
 
 **Pasywki:**
 
-- **Zgromadzona Krew** — Na koniec tury, w zależności od Licznika [Zmagazynowana Krew] jednostki:
+- **Zatrzymana krew** — Na koniec tury, w zależności od Licznika [Zmagazynowana Krew] jednostki:
 - przy 5 lub mniej Liczników: w następnej turze zyskuje 1 [Spętanie], 1 [Wrażliwość] i 1 [Spadek Poziomu Ataku] za każde (6 - Liczników)
 - przy więcej niż 5 Liczników: w następnej turze zyskuje 2 [Wzrost Poziomu Ataku] i 2 [Wzrost Poziomu Obrony] za każde (Liczników - 5)
-- **Nie Wolno Tracić Krwi** — zmienia wzorzec, gdy [Zmagazynowana Krew] po raz pierwszy spadnie do 0
+- **Nie wolno stracić krwi** — zmienia wzorzec, gdy [Zmagazynowana Krew] po raz pierwszy spadnie do 0
 ustawia Szybkość jednostki na 10 przy użyciu Umiejętności „Jestem... Księciem... tej Parady...!”
-- **Szał Księcia** — gdy HP jednostki spadnie do 30%, zyskuje [Krwawa Żądza]
-- **Glewia z Twardej Krwi** — cel: jednostka z najwyższą sumą Siły [Krwawienie] i Licznika
+- **Szał księcia** — gdy HP jednostki spadnie do 30%, zyskuje [Krwawa Żądza]
+- **Glewia Twardej Krwi** — cel: jednostka z najwyższą sumą Siły [Krwawienie] i Licznika
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 2% Maks. HP
-- **Krwiożerczość - Twardnienie** — jeżeli jednostka ma [Krwawienie]:
+- **Krwiopijstwo - Krzepnięcie** — jeżeli jednostka ma [Krwawienie]:
 - zyskuje 1 Wzrost Poziomu Ataku i 1 Wzrost Poziomu Obrony za każde 5 [Krwawienie] (maks. 10)
 - zyskuje 1 Wzrost Mocy Starcia za każde 10 [Krwawienie] (maks. 5)
 - otrzymuje o 50% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
-- **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
-- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Stała panika** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
+- **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 ## Część: Część `mowe`
 
 ## Pula Część `mowe` — jednostki bez przypisanego etapu
 
-#### Fikser z Protetyką Bloodbag
+#### Fikser z protezą-Bukłak Krwi
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -813,7 +813,7 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 2% Maks. HP
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                             |
 | ----------------- | ------------------------------------------------------------------------------------------------------------------- |
@@ -825,19 +825,19 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 2% Maks. HP
 
 *Opis:* Część
 
-##### Umiejętność: Aktywacja Protezy
+##### Umiejętność: Aktywacja protezy
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Kłucie |          3 |         +7 |      1 |    1 |
 
-##### Umiejętność: Znak Harpuna
+##### Umiejętność: Znacznik harpuna
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |          5 |         +4 |      2 |    1 |
 
-##### Umiejętność: Wzmocniony Harpun z Twardej Krwi
+##### Umiejętność: Harpun Twardej Krwi
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -851,16 +851,16 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 2% Maks. HP
 
 **Pasywki:**
 
-- **Twardnienie Krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
+- **Krzepnięcie krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
 Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
+- **Pragnienie krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Upływ Prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
+- **Upływ prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
 (1 raz na Umiejętność. nie uruchamia się, jeżeli jednostka nie ma [Ładowanie])
-- **Wytrwałość** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
-- **Krew do Mózgu** — otrzymuje o 30% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
+- **Nieustępliwość** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
+- **Krew do mózgu** — otrzymuje o 30% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Model Protezy - L37** — Na początku tury: jeżeli Licznik [Ładowanie] jest niższy niż 5, nakłada 1 [Spadek Mocy Ataku]
+- **Proteza model L37** — Na początku tury: jeżeli Licznik [Ładowanie] jest niższy niż 5, nakłada 1 [Spadek Mocy Ataku]
 Na początku tury: przy 5+ Licznikach [Ładowanie], zyskuje 2 [Wzrost Mocy Starcia]
 
 #### Sasha
@@ -883,7 +883,7 @@ Na początku tury: przy 5+ Licznikach [Ładowanie], zyskuje 2 [Wzrost Mocy Starc
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                                              |
 | ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -895,19 +895,19 @@ Na początku tury: przy 5+ Licznikach [Ładowanie], zyskuje 2 [Wzrost Mocy Starc
 
 *Opis:* Część
 
-##### Umiejętność: Aktywacja Protezy
+##### Umiejętność: Aktywacja protezy
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Obuch |          4 |         +6 |      1 |    1 |
 
-##### Umiejętność: Cofnięcie Krwi z Twardej Krwi
+##### Umiejętność: Cofnięcie krwi Twardej Krwi
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Ładowanie z Konwersji Bioenergii
+##### Umiejętność: Ładowanie z konwersji bioenergii
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -919,13 +919,13 @@ Na początku tury: przy 5+ Licznikach [Ładowanie], zyskuje 2 [Wzrost Mocy Starc
 | ---: | ------ | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | obrona: blok |          5 |         +5 |      1 |    1 |
 
-##### Umiejętność: Transfuzja z Twardej Krwi
+##### Umiejętność: Transfuzja Twardej Krwi
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          4 |         +4 |      2 |    1 |
 
-##### Umiejętność: Przeładowanie z Konwersji Bioenergii
+##### Umiejętność: Doładowanie z konwersji bioenergii
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -933,20 +933,20 @@ Na początku tury: przy 5+ Licznikach [Ładowanie], zyskuje 2 [Wzrost Mocy Starc
 
 **Pasywki:**
 
-- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
-- **Twardnienie Krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
+- **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Krzepnięcie krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
 Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
+- **Pragnienie krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Upływ Prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
+- **Upływ prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
 (1 raz na Umiejętność. nie uruchamia się, jeżeli jednostka nie ma [Ładowanie])
-- **Wytrwałość** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
-- **Model Protezy - L37** — Na początku tury: jeżeli Licznik [Ładowanie] jest niższy niż 5, nakłada 1 [Spadek Mocy Ataku]
+- **Nieustępliwość** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
+- **Proteza model L37** — Na początku tury: jeżeli Licznik [Ładowanie] jest niższy niż 5, nakłada 1 [Spadek Mocy Ataku]
 Na początku tury: przy 5+ Licznikach [Ładowanie], zyskuje 2 [Wzrost Mocy Starcia]
-- **Młody Pokrewny** — otrzymuje o 30% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
+- **Młody krewniak** — otrzymuje o 30% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 25% zadanych obrażeń
 
-#### Głodujący Bloodbag Agent Oczyszczania
+#### Wygłodniały agent porządkowy-Bukłak Krwi
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -961,7 +961,7 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 25% zadanych ob
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                             |
 | ----------------- | ------------------------------------------------------------------------------------------------------------------- |
@@ -973,19 +973,19 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 25% zadanych ob
 
 *Opis:* Część
 
-##### Umiejętność: Machnięcie Włócznią
+##### Umiejętność: Zamach włócznią
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |          5 |         +5 |      1 |    1 |
 
-##### Umiejętność: Rozdzieranie Ran
+##### Umiejętność: Rozdrapanie rany
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Kłucie |          5 |         +4 |      2 |    1 |
 
-##### Umiejętność: Broń z Twardej Krwi
+##### Umiejętność: Broń Twardej Krwi
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -999,17 +999,17 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 25% zadanych ob
 
 **Pasywki:**
 
-- **Twardnienie Krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
+- **Krzepnięcie krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
 Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
+- **Pragnienie krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Brutalne Wysysanie Krwi** — otrzymuje o 20% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
+- **Brutalne wysysanie krwi** — otrzymuje o 20% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Upływ Prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
+- **Upływ prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
 (1 raz na Umiejętność. nie uruchamia się, jeżeli jednostka nie ma [Ładowanie])
-- **Wytrwałość** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
+- **Nieustępliwość** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
 
-#### Żądny Krwi Bloodbag Passenger
+#### Łaknący pasażer-Bukłak Krwi
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -1024,7 +1024,7 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych ob
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                               |
 | ----------------- | ----------------------------------------------------------------------------------------------------- |
@@ -1036,19 +1036,19 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych ob
 
 *Opis:* Część
 
-##### Umiejętność: Zkrzepnięta Ręka
+##### Umiejętność: Stwardniałe ramię
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Kłucie |          2 |         +5 |      1 |    1 |
 
-##### Umiejętność: Wzmocnione Pchnięcie z Twardej Krwi
+##### Umiejętność: Wzmocnione pchnięcie Twardej Krwi
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Zbieranie Krwi
+##### Umiejętność: Zbieranie krwi
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -1062,11 +1062,11 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych ob
 
 **Pasywki:**
 
-- **Twardnienie Krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
+- **Krzepnięcie krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
 Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
+- **Pragnienie krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Wysysanie Krwi** — otrzymuje o 10% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
+- **Wysysanie krwi** — otrzymuje o 10% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych obrażeń
 
 #### Cassetti
@@ -1100,49 +1100,49 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych ob
 
 *Opis:* Główne Ciało
 
-##### Umiejętność: Kulaj przede Mną
+##### Umiejętność: Padnij na twarz
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          4 |         +6 |      1 |    1 |
 
-##### Umiejętność: Żałosny Stwór
+##### Umiejętność: Marny pyłku
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          4 |         +6 |      1 |    1 |
 
-##### Umiejętność: Idź... Idź Stąd...!
+##### Umiejętność: Odejdź… Odejdź…!
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          4 |         +4 |      2 |    1 |
 
-##### Umiejętność: Książę Parady
+##### Umiejętność: Książę parady
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          5 |         +3 |      4 |    1 |
 
-##### Umiejętność: Krew... Krew... Krew...!
+##### Umiejętność: Krew… krew… krew…!
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Kłucie |          8 |         +4 |      2 |    1 |
 
-##### Umiejętność: Zostawcie Mnie...!
+##### Umiejętność: Zostawcie mnie…!
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Neutral | obrona: unik |          4 |        +10 |      1 |    1 |
 
-##### Umiejętność: Jestem... Księciem... tej Parady...!
+##### Umiejętność: Jestem… księciem… tej parady…!
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          1 |         +1 |      4 |    6 |
 
-##### Umiejętność: Nigdy... Nie Wracam...!
+##### Umiejętność: Nigdy… nie wrócę…!
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -1150,22 +1150,22 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych ob
 
 **Pasywki:**
 
-- **Zgromadzona Krew** — Na koniec tury, w zależności od Licznika [Zmagazynowana Krew] jednostki:
+- **Zatrzymana krew** — Na koniec tury, w zależności od Licznika [Zmagazynowana Krew] jednostki:
 - przy 5 lub mniej Liczników: w następnej turze zyskuje 1 [Spętanie], 1 [Wrażliwość] i 1 [Spadek Poziomu Ataku] za każde (6 - Liczników)
 - przy więcej niż 5 Liczników: w następnej turze zyskuje 2 [Wzrost Poziomu Ataku] i 2 [Wzrost Poziomu Obrony] za każde (Liczników - 5)
-- **Nie Wolno Tracić Krwi** — zmienia wzorzec, gdy [Zmagazynowana Krew] po raz pierwszy spadnie do 0
+- **Nie wolno stracić krwi** — zmienia wzorzec, gdy [Zmagazynowana Krew] po raz pierwszy spadnie do 0
 ustawia Szybkość jednostki na 10 przy użyciu Umiejętności „Jestem... Księciem... tej Parady...!”
-- **Szał Księcia** — gdy HP jednostki spadnie do 30%, zyskuje [Krwawa Żądza]
-- **Glewia z Twardej Krwi** — cel: jednostka z najwyższą sumą Siły [Krwawienie] i Licznika
+- **Szał księcia** — gdy HP jednostki spadnie do 30%, zyskuje [Krwawa Żądza]
+- **Glewia Twardej Krwi** — cel: jednostka z najwyższą sumą Siły [Krwawienie] i Licznika
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 2% Maks. HP
-- **Krwiożerczość - Twardnienie** — jeżeli jednostka ma [Krwawienie]:
+- **Krwiopijstwo - Krzepnięcie** — jeżeli jednostka ma [Krwawienie]:
 - zyskuje 1 Wzrost Poziomu Ataku i 1 Wzrost Poziomu Obrony za każde 5 [Krwawienie] (maks. 10)
 - zyskuje 1 Wzrost Mocy Starcia za każde 10 [Krwawienie] (maks. 5)
 - otrzymuje o 50% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
-- **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
-- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Stała panika** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
+- **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
-#### Fikser z Protetyką Bloodbag
+#### Fikser z protezą-Bukłak Krwi
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -1180,7 +1180,7 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 2% Maks. HP
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                             |
 | ----------------- | ------------------------------------------------------------------------------------------------------------------- |
@@ -1192,19 +1192,19 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 2% Maks. HP
 
 *Opis:* Część
 
-##### Umiejętność: Aktywacja Protezy
+##### Umiejętność: Aktywacja protezy
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Kłucie |          3 |         +7 |      1 |    1 |
 
-##### Umiejętność: Znak Harpuna
+##### Umiejętność: Znacznik harpuna
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |          5 |         +4 |      2 |    1 |
 
-##### Umiejętność: Wzmocniony Harpun z Twardej Krwi
+##### Umiejętność: Harpun Twardej Krwi
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -1218,18 +1218,18 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 2% Maks. HP
 
 **Pasywki:**
 
-- **Twardnienie Krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
+- **Krzepnięcie krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
 Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
+- **Pragnienie krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Upływ Prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
+- **Upływ prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
 (1 raz na Umiejętność. nie uruchamia się, jeżeli jednostka nie ma [Ładowanie])
-- **Wytrwałość** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
-- **Krew do Mózgu** — otrzymuje o 30% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
+- **Nieustępliwość** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
+- **Krew do mózgu** — otrzymuje o 30% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Model Protezy - L37** — Na początku tury: jeżeli Licznik [Ładowanie] jest niższy niż 5, nakłada 1 [Spadek Mocy Ataku]
+- **Proteza model L37** — Na początku tury: jeżeli Licznik [Ładowanie] jest niższy niż 5, nakłada 1 [Spadek Mocy Ataku]
 Na początku tury: przy 5+ Licznikach [Ładowanie], zyskuje 2 [Wzrost Mocy Starcia]
-- **Pęknięty Worek Krwi** — początek walki: przystępuje do walki tylko z połową Maks. HP
+- **Pęknięty bukłak krwi** — początek walki: przystępuje do walki tylko z połową Maks. HP
 
 #### Sasha
 
@@ -1251,7 +1251,7 @@ Na początku tury: przy 5+ Licznikach [Ładowanie], zyskuje 2 [Wzrost Mocy Starc
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                                              |
 | ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -1263,19 +1263,19 @@ Na początku tury: przy 5+ Licznikach [Ładowanie], zyskuje 2 [Wzrost Mocy Starc
 
 *Opis:* Część
 
-##### Umiejętność: Aktywacja Protezy
+##### Umiejętność: Aktywacja protezy
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Obuch |          4 |         +6 |      1 |    1 |
 
-##### Umiejętność: Cofnięcie Krwi z Twardej Krwi
+##### Umiejętność: Cofnięcie krwi Twardej Krwi
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Ładowanie z Konwersji Bioenergii
+##### Umiejętność: Ładowanie z konwersji bioenergii
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -1287,13 +1287,13 @@ Na początku tury: przy 5+ Licznikach [Ładowanie], zyskuje 2 [Wzrost Mocy Starc
 | ---: | ------ | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | obrona: blok |          5 |         +5 |      1 |    1 |
 
-##### Umiejętność: Transfuzja z Twardej Krwi
+##### Umiejętność: Transfuzja Twardej Krwi
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          4 |         +4 |      2 |    1 |
 
-##### Umiejętność: Przeładowanie z Konwersji Bioenergii
+##### Umiejętność: Doładowanie z konwersji bioenergii
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -1301,20 +1301,20 @@ Na początku tury: przy 5+ Licznikach [Ładowanie], zyskuje 2 [Wzrost Mocy Starc
 
 **Pasywki:**
 
-- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
-- **Twardnienie Krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
+- **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Krzepnięcie krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
 Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
+- **Pragnienie krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Upływ Prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
+- **Upływ prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
 (1 raz na Umiejętność. nie uruchamia się, jeżeli jednostka nie ma [Ładowanie])
-- **Wytrwałość** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
-- **Model Protezy - L37** — Na początku tury: jeżeli Licznik [Ładowanie] jest niższy niż 5, nakłada 1 [Spadek Mocy Ataku]
+- **Nieustępliwość** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
+- **Proteza model L37** — Na początku tury: jeżeli Licznik [Ładowanie] jest niższy niż 5, nakłada 1 [Spadek Mocy Ataku]
 Na początku tury: przy 5+ Licznikach [Ładowanie], zyskuje 2 [Wzrost Mocy Starcia]
-- **Młody Pokrewny** — otrzymuje o 30% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
+- **Młody krewniak** — otrzymuje o 30% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 25% zadanych obrażeń
 
-#### Głodujący Bloodbag Agent Oczyszczania
+#### Wygłodniały agent porządkowy-Bukłak Krwi
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -1329,7 +1329,7 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 25% zadanych ob
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                             |
 | ----------------- | ------------------------------------------------------------------------------------------------------------------- |
@@ -1341,19 +1341,19 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 25% zadanych ob
 
 *Opis:* Część
 
-##### Umiejętność: Machnięcie Włócznią
+##### Umiejętność: Zamach włócznią
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |          5 |         +5 |      1 |    1 |
 
-##### Umiejętność: Rozdzieranie Ran
+##### Umiejętność: Rozdrapanie rany
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Kłucie |          5 |         +4 |      2 |    1 |
 
-##### Umiejętność: Broń z Twardej Krwi
+##### Umiejętność: Broń Twardej Krwi
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -1367,18 +1367,18 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 25% zadanych ob
 
 **Pasywki:**
 
-- **Twardnienie Krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
+- **Krzepnięcie krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
 Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
+- **Pragnienie krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Brutalne Wysysanie Krwi** — otrzymuje o 20% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
+- **Brutalne wysysanie krwi** — otrzymuje o 20% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Upływ Prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
+- **Upływ prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
 (1 raz na Umiejętność. nie uruchamia się, jeżeli jednostka nie ma [Ładowanie])
-- **Wytrwałość** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
-- **Pęknięty Worek Krwi** — początek walki: przystępuje do walki tylko z połową Maks. HP
+- **Nieustępliwość** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
+- **Pęknięty bukłak krwi** — początek walki: przystępuje do walki tylko z połową Maks. HP
 
-#### Żądny Krwi Bloodbag Passenger
+#### Łaknący pasażer-Bukłak Krwi
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -1393,7 +1393,7 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych ob
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                               |
 | ----------------- | ----------------------------------------------------------------------------------------------------- |
@@ -1405,19 +1405,19 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych ob
 
 *Opis:* Część
 
-##### Umiejętność: Zkrzepnięta Ręka
+##### Umiejętność: Stwardniałe ramię
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Kłucie |          2 |         +5 |      1 |    1 |
 
-##### Umiejętność: Wzmocnione Pchnięcie z Twardej Krwi
+##### Umiejętność: Wzmocnione pchnięcie Twardej Krwi
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Zbieranie Krwi
+##### Umiejętność: Zbieranie krwi
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -1431,15 +1431,15 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych ob
 
 **Pasywki:**
 
-- **Twardnienie Krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
+- **Krzepnięcie krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
 Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
+- **Pragnienie krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Wysysanie Krwi** — otrzymuje o 10% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
+- **Wysysanie krwi** — otrzymuje o 10% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych obrażeń
-- **Pęknięty Worek Krwi** — początek walki: przystępuje do walki tylko z połową Maks. HP
+- **Pęknięty bukłak krwi** — początek walki: przystępuje do walki tylko z połową Maks. HP
 
-#### Bezwzględny Bloodbag Agent Oczyszczania
+#### Bezlitosny agent porządkowy-Bukłak Krwi
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -1454,7 +1454,7 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych ob
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                  |
 | ----------------- | -------------------------------------------------------------------------------------------------------- |
@@ -1466,19 +1466,19 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych ob
 
 *Opis:* Część
 
-##### Umiejętność: Przecięcie
+##### Umiejętność: Odcięcie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          5 |         +5 |      1 |    1 |
 
-##### Umiejętność: Bicie z Góry
+##### Umiejętność: Dźgnięcie w dół
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          5 |         +4 |      2 |    1 |
 
-##### Umiejętność: Broń z Twardej Krwi
+##### Umiejętność: Broń Twardej Krwi
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -1492,17 +1492,17 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych ob
 
 **Pasywki:**
 
-- **Twardnienie Krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
+- **Krzepnięcie krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
 Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
+- **Pragnienie krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Brutalne Wysysanie Krwi** — otrzymuje o 20% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
+- **Brutalne wysysanie krwi** — otrzymuje o 20% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Upływ Prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
+- **Upływ prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
 (1 raz na Umiejętność. nie uruchamia się, jeżeli jednostka nie ma [Ładowanie])
-- **Wytrwałość** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
+- **Nieustępliwość** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
 
-#### Dziki Bloodbag Agent Oczyszczania
+#### Zażarty agent porządkowy-Bukłak Krwi
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -1517,7 +1517,7 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych ob
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                  |
 | ----------------- | -------------------------------------------------------------------------------------------------------- |
@@ -1541,7 +1541,7 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych ob
 | ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Cięcie |          5 |         +4 |      2 |    1 |
 
-##### Umiejętność: Broń z Twardej Krwi
+##### Umiejętność: Broń Twardej Krwi
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -1555,17 +1555,17 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych ob
 
 **Pasywki:**
 
-- **Twardnienie Krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
+- **Krzepnięcie krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
 Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
+- **Pragnienie krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Brutalne Wysysanie Krwi** — otrzymuje o 20% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
+- **Brutalne wysysanie krwi** — otrzymuje o 20% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Upływ Prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
+- **Upływ prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
 (1 raz na Umiejętność. nie uruchamia się, jeżeli jednostka nie ma [Ładowanie])
-- **Wytrwałość** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
+- **Nieustępliwość** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
 
-#### Głodujący Bloodbag Agent Oczyszczania
+#### Wygłodniały agent porządkowy-Bukłak Krwi
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -1580,7 +1580,7 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych ob
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                  |
 | ----------------- | -------------------------------------------------------------------------------------------------------- |
@@ -1592,19 +1592,19 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych ob
 
 *Opis:* Część
 
-##### Umiejętność: Machnięcie Włócznią
+##### Umiejętność: Zamach włócznią
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |          5 |         +5 |      1 |    1 |
 
-##### Umiejętność: Rozdzieranie Ran
+##### Umiejętność: Rozdrapanie rany
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Kłucie |          5 |         +4 |      2 |    1 |
 
-##### Umiejętność: Broń z Twardej Krwi
+##### Umiejętność: Broń Twardej Krwi
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -1618,17 +1618,17 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych ob
 
 **Pasywki:**
 
-- **Twardnienie Krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
+- **Krzepnięcie krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
 Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
+- **Pragnienie krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Brutalne Wysysanie Krwi** — otrzymuje o 20% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
+- **Brutalne wysysanie krwi** — otrzymuje o 20% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Upływ Prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
+- **Upływ prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
 (1 raz na Umiejętność. nie uruchamia się, jeżeli jednostka nie ma [Ładowanie])
-- **Wytrwałość** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
+- **Nieustępliwość** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
 
-#### Żądny Krwi Bloodbag Passenger
+#### Łaknący pasażer-Bukłak Krwi
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -1648,19 +1648,19 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych ob
 
 *Opis:* Główne Ciało
 
-##### Umiejętność: Zkrzepnięta Ręka
+##### Umiejętność: Stwardniałe ramię
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Kłucie |          2 |         +5 |      1 |    1 |
 
-##### Umiejętność: Wzmocnione Pchnięcie z Twardej Krwi
+##### Umiejętność: Wzmocnione pchnięcie Twardej Krwi
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Zbieranie Krwi
+##### Umiejętność: Zbieranie krwi
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -1674,14 +1674,14 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych ob
 
 **Pasywki:**
 
-- **Twardnienie Krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
+- **Krzepnięcie krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
 Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
+- **Pragnienie krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Wysysanie Krwi** — otrzymuje o 10% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
+- **Wysysanie krwi** — otrzymuje o 10% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych obrażeń
 
-#### Brutalny Bloodbag Passenger
+#### Brutalny pasażer-Bukłak Krwi
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -1701,19 +1701,19 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych ob
 
 *Opis:* Główne Ciało
 
-##### Umiejętność: Zkrzepnięta Ręka
+##### Umiejętność: Stwardniałe ramię
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          2 |         +5 |      1 |    1 |
 
-##### Umiejętność: Wzmocnione Ciachnięcie z Twardej Krwi
+##### Umiejętność: Wzmocnione cięcie Twardej Krwi
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Cięcie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Zbieranie Krwi
+##### Umiejętność: Zbieranie krwi
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -1727,14 +1727,14 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych ob
 
 **Pasywki:**
 
-- **Twardnienie Krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
+- **Krzepnięcie krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
 Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
+- **Pragnienie krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Wysysanie Krwi** — otrzymuje o 10% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
+- **Wysysanie krwi** — otrzymuje o 10% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych obrażeń
 
-#### Agresywny Bloodbag Passenger
+#### Szarżujący pasażer-Bukłak Krwi
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -1754,19 +1754,19 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych ob
 
 *Opis:* Główne Ciało
 
-##### Umiejętność: Zkrzepnięta Ręka
+##### Umiejętność: Stwardniałe ramię
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Obuch |          2 |         +5 |      1 |    1 |
 
-##### Umiejętność: Uderzenie z Twardej Krwi
+##### Umiejętność: Wzmocnione uderzenie Twardej Krwi
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Obuch |          3 |         +8 |      1 |    1 |
 
-##### Umiejętność: Zbieranie Krwi
+##### Umiejętność: Zbieranie krwi
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
@@ -1780,14 +1780,14 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych ob
 
 **Pasywki:**
 
-- **Twardnienie Krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
+- **Krzepnięcie krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
 Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
+- **Pragnienie krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Wysysanie Krwi** — otrzymuje o 10% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
+- **Wysysanie krwi** — otrzymuje o 10% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych obrażeń
 
-#### Bezwzględny Bloodbag Agent Oczyszczania
+#### Bezlitosny agent porządkowy-Bukłak Krwi
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -1803,19 +1803,19 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych ob
 
 *Opis:* Główne Ciało
 
-##### Umiejętność: Przecięcie
+##### Umiejętność: Odcięcie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          5 |         +5 |      1 |    1 |
 
-##### Umiejętność: Bicie z Góry
+##### Umiejętność: Dźgnięcie w dół
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          5 |         +4 |      2 |    1 |
 
-##### Umiejętność: Broń z Twardej Krwi
+##### Umiejętność: Broń Twardej Krwi
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -1829,17 +1829,17 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych ob
 
 **Pasywki:**
 
-- **Twardnienie Krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
+- **Krzepnięcie krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
 Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
+- **Pragnienie krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Brutalne Wysysanie Krwi** — otrzymuje o 20% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
+- **Brutalne wysysanie krwi** — otrzymuje o 20% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Upływ Prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
+- **Upływ prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
 (1 raz na Umiejętność. nie uruchamia się, jeżeli jednostka nie ma [Ładowanie])
-- **Wytrwałość** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
+- **Nieustępliwość** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
 
-#### Dziki Bloodbag Agent Oczyszczania
+#### Zażarty agent porządkowy-Bukłak Krwi
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -1867,7 +1867,7 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych ob
 | ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Cięcie |          5 |         +4 |      2 |    1 |
 
-##### Umiejętność: Broń z Twardej Krwi
+##### Umiejętność: Broń Twardej Krwi
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -1881,17 +1881,17 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych ob
 
 **Pasywki:**
 
-- **Twardnienie Krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
+- **Krzepnięcie krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
 Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
+- **Pragnienie krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Brutalne Wysysanie Krwi** — otrzymuje o 20% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
+- **Brutalne wysysanie krwi** — otrzymuje o 20% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Upływ Prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
+- **Upływ prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
 (1 raz na Umiejętność. nie uruchamia się, jeżeli jednostka nie ma [Ładowanie])
-- **Wytrwałość** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
+- **Nieustępliwość** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
 
-#### Głodujący Bloodbag Agent Oczyszczania
+#### Wygłodniały agent porządkowy-Bukłak Krwi
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -1907,19 +1907,19 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych ob
 
 *Opis:* Główne Ciało
 
-##### Umiejętność: Machnięcie Włócznią
+##### Umiejętność: Zamach włócznią
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |          5 |         +5 |      1 |    1 |
 
-##### Umiejętność: Rozdzieranie Ran
+##### Umiejętność: Rozdrapanie rany
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Kłucie |          5 |         +4 |      2 |    1 |
 
-##### Umiejętność: Broń z Twardej Krwi
+##### Umiejętność: Broń Twardej Krwi
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -1933,17 +1933,17 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych ob
 
 **Pasywki:**
 
-- **Twardnienie Krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
+- **Krzepnięcie krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
 Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
+- **Pragnienie krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Brutalne Wysysanie Krwi** — otrzymuje o 20% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
+- **Brutalne wysysanie krwi** — otrzymuje o 20% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Upływ Prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
+- **Upływ prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
 (1 raz na Umiejętność. nie uruchamia się, jeżeli jednostka nie ma [Ładowanie])
-- **Wytrwałość** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
+- **Nieustępliwość** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
 
-#### Fikser z Protetyką Bloodbag
+#### Fikser z protezą-Bukłak Krwi
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -1959,19 +1959,19 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych ob
 
 *Opis:* Główne Ciało
 
-##### Umiejętność: Aktywacja Protezy
+##### Umiejętność: Aktywacja protezy
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Kłucie |          3 |         +7 |      1 |    1 |
 
-##### Umiejętność: Znak Harpuna
+##### Umiejętność: Znacznik harpuna
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |          5 |         +4 |      2 |    1 |
 
-##### Umiejętność: Wzmocniony Harpun z Twardej Krwi
+##### Umiejętność: Harpun Twardej Krwi
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -1985,16 +1985,16 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych ob
 
 **Pasywki:**
 
-- **Twardnienie Krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
+- **Krzepnięcie krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
 Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
+- **Pragnienie krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Upływ Prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
+- **Upływ prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
 (1 raz na Umiejętność. nie uruchamia się, jeżeli jednostka nie ma [Ładowanie])
-- **Wytrwałość** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
-- **Krew do Mózgu** — otrzymuje o 30% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
+- **Nieustępliwość** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
+- **Krew do mózgu** — otrzymuje o 30% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Model Protezy - L37** — Na początku tury: jeżeli Licznik [Ładowanie] jest niższy niż 5, nakłada 1 [Spadek Mocy Ataku]
+- **Proteza model L37** — Na początku tury: jeżeli Licznik [Ładowanie] jest niższy niż 5, nakłada 1 [Spadek Mocy Ataku]
 Na początku tury: przy 5+ Licznikach [Ładowanie], zyskuje 2 [Wzrost Mocy Starcia]
 
 #### Sasha
@@ -2017,19 +2017,19 @@ Na początku tury: przy 5+ Licznikach [Ładowanie], zyskuje 2 [Wzrost Mocy Starc
 
 *Opis:* Główne Ciało
 
-##### Umiejętność: Aktywacja Protezy
+##### Umiejętność: Aktywacja protezy
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Obuch |          4 |         +6 |      1 |    1 |
 
-##### Umiejętność: Cofnięcie Krwi z Twardej Krwi
+##### Umiejętność: Cofnięcie krwi Twardej Krwi
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Ładowanie z Konwersji Bioenergii
+##### Umiejętność: Ładowanie z konwersji bioenergii
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -2041,13 +2041,13 @@ Na początku tury: przy 5+ Licznikach [Ładowanie], zyskuje 2 [Wzrost Mocy Starc
 | ---: | ------ | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | obrona: blok |          5 |         +5 |      1 |    1 |
 
-##### Umiejętność: Transfuzja z Twardej Krwi
+##### Umiejętność: Transfuzja Twardej Krwi
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          4 |         +4 |      2 |    1 |
 
-##### Umiejętność: Przeładowanie z Konwersji Bioenergii
+##### Umiejętność: Doładowanie z konwersji bioenergii
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -2055,17 +2055,17 @@ Na początku tury: przy 5+ Licznikach [Ładowanie], zyskuje 2 [Wzrost Mocy Starc
 
 **Pasywki:**
 
-- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
-- **Twardnienie Krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
+- **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Krzepnięcie krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
 Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
+- **Pragnienie krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Upływ Prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
+- **Upływ prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
 (1 raz na Umiejętność. nie uruchamia się, jeżeli jednostka nie ma [Ładowanie])
-- **Wytrwałość** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
-- **Model Protezy - L37** — Na początku tury: jeżeli Licznik [Ładowanie] jest niższy niż 5, nakłada 1 [Spadek Mocy Ataku]
+- **Nieustępliwość** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
+- **Proteza model L37** — Na początku tury: jeżeli Licznik [Ładowanie] jest niższy niż 5, nakłada 1 [Spadek Mocy Ataku]
 Na początku tury: przy 5+ Licznikach [Ładowanie], zyskuje 2 [Wzrost Mocy Starcia]
-- **Młody Pokrewny** — otrzymuje o 30% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
+- **Młody krewniak** — otrzymuje o 30% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 25% zadanych obrażeń
 
 #### Sasha
@@ -2088,19 +2088,19 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 25% zadanych ob
 
 *Opis:* Główne Ciało
 
-##### Umiejętność: Aktywacja Protezy
+##### Umiejętność: Aktywacja protezy
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Obuch |          4 |         +6 |      1 |    1 |
 
-##### Umiejętność: Cofnięcie Krwi z Twardej Krwi
+##### Umiejętność: Cofnięcie krwi Twardej Krwi
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Ładowanie z Konwersji Bioenergii
+##### Umiejętność: Ładowanie z konwersji bioenergii
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -2112,13 +2112,13 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 25% zadanych ob
 | ---: | ------ | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | obrona: blok |          5 |         +5 |      1 |    1 |
 
-##### Umiejętność: Transfuzja z Twardej Krwi
+##### Umiejętność: Transfuzja Twardej Krwi
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          4 |         +4 |      2 |    1 |
 
-##### Umiejętność: Przeładowanie z Konwersji Bioenergii
+##### Umiejętność: Doładowanie z konwersji bioenergii
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -2126,75 +2126,75 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 25% zadanych ob
 
 **Pasywki:**
 
-- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
-- **Twardnienie Krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
+- **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Krzepnięcie krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
 Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
+- **Pragnienie krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Upływ Prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
+- **Upływ prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
 (1 raz na Umiejętność. nie uruchamia się, jeżeli jednostka nie ma [Ładowanie])
-- **Wytrwałość** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
-- **Model Protezy - L37** — Na początku tury: jeżeli Licznik [Ładowanie] jest niższy niż 5, nakłada 1 [Spadek Mocy Ataku]
+- **Nieustępliwość** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
+- **Proteza model L37** — Na początku tury: jeżeli Licznik [Ładowanie] jest niższy niż 5, nakłada 1 [Spadek Mocy Ataku]
 Na początku tury: przy 5+ Licznikach [Ładowanie], zyskuje 2 [Wzrost Mocy Starcia]
-- **Młody Pokrewny** — otrzymuje o 30% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
+- **Młody krewniak** — otrzymuje o 30% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 25% zadanych obrażeń
 
 ## Część: Część `mowe-re`
 
 ### Etap 4
 
-- **Fala 1:** Żądny Krwi Bloodbag Passenger ×3 (poz. 55); Brutalny Bloodbag Passenger ×2 (poz. 55)
+- **Fala 1:** Łaknący pasażer-Bukłak Krwi ×3 (poz. 55); Brutalny pasażer-Bukłak Krwi ×2 (poz. 55)
 
-*Opis przy wcześniejszym spotkaniu: Żądny Krwi Bloodbag Passenger, Brutalny Bloodbag Passenger.*
+*Opis przy wcześniejszym spotkaniu: Łaknący pasażer-Bukłak Krwi, Brutalny pasażer-Bukłak Krwi.*
 
 ### Etap 6
 
-- **Fala 1:** Brutalny Bloodbag Passenger ×2 (poz. 55); Agresywny Bloodbag Passenger ×3 (poz. 55)
+- **Fala 1:** Brutalny pasażer-Bukłak Krwi ×2 (poz. 55); Szarżujący pasażer-Bukłak Krwi ×3 (poz. 55)
 
-*Opis przy wcześniejszym spotkaniu: Brutalny Bloodbag Passenger, Agresywny Bloodbag Passenger.*
+*Opis przy wcześniejszym spotkaniu: Brutalny pasażer-Bukłak Krwi, Szarżujący pasażer-Bukłak Krwi.*
 
 ### Etap 7
 
-- **Fala 1:** Żądny Krwi Bloodbag Passenger ×2 (poz. 55); Brutalny Bloodbag Passenger ×3 (poz. 55); Agresywny Bloodbag Passenger ×1 (poz. 55) (wsparcie); Agresywny Bloodbag Passenger ×1 (poz. 55) (wsparcie); Brutalny Bloodbag Passenger ×1 (poz. 55) (wsparcie); Brutalny Bloodbag Passenger ×1 (poz. 55) (wsparcie); Żądny Krwi Bloodbag Passenger ×1 (poz. 55) (wsparcie); Żądny Krwi Bloodbag Passenger ×1 (poz. 55) (wsparcie)
+- **Fala 1:** Łaknący pasażer-Bukłak Krwi ×2 (poz. 55); Brutalny pasażer-Bukłak Krwi ×3 (poz. 55); Szarżujący pasażer-Bukłak Krwi ×1 (poz. 55) (wsparcie); Szarżujący pasażer-Bukłak Krwi ×1 (poz. 55) (wsparcie); Brutalny pasażer-Bukłak Krwi ×1 (poz. 55) (wsparcie); Brutalny pasażer-Bukłak Krwi ×1 (poz. 55) (wsparcie); Łaknący pasażer-Bukłak Krwi ×1 (poz. 55) (wsparcie); Łaknący pasażer-Bukłak Krwi ×1 (poz. 55) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Żądny Krwi Bloodbag Passenger, Brutalny Bloodbag Passenger, Agresywny Bloodbag Passenger.*
+*Opis przy wcześniejszym spotkaniu: Łaknący pasażer-Bukłak Krwi, Brutalny pasażer-Bukłak Krwi, Szarżujący pasażer-Bukłak Krwi.*
 
 ### Etap 8
 
-- **Fala 1:** Żądny Krwi Bloodbag Passenger ×1 (poz. 55); Brutalny Bloodbag Passenger ×1 (poz. 55); Agresywny Bloodbag Passenger ×1 (poz. 55); Dziki Bloodbag Agent Oczyszczania ×2 (poz. 55); Bezwzględny Bloodbag Agent Oczyszczania ×1 (poz. 55) (wsparcie); Żądny Krwi Bloodbag Passenger ×1 (poz. 55) (wsparcie); Bezwzględny Bloodbag Agent Oczyszczania ×1 (poz. 55) (wsparcie); Brutalny Bloodbag Passenger ×1 (poz. 55) (wsparcie); Agresywny Bloodbag Passenger ×1 (poz. 55) (wsparcie); Dziki Bloodbag Agent Oczyszczania ×1 (poz. 55) (wsparcie)
+- **Fala 1:** Łaknący pasażer-Bukłak Krwi ×1 (poz. 55); Brutalny pasażer-Bukłak Krwi ×1 (poz. 55); Szarżujący pasażer-Bukłak Krwi ×1 (poz. 55); Zażarty agent porządkowy-Bukłak Krwi ×2 (poz. 55); Bezlitosny agent porządkowy-Bukłak Krwi ×1 (poz. 55) (wsparcie); Łaknący pasażer-Bukłak Krwi ×1 (poz. 55) (wsparcie); Bezlitosny agent porządkowy-Bukłak Krwi ×1 (poz. 55) (wsparcie); Brutalny pasażer-Bukłak Krwi ×1 (poz. 55) (wsparcie); Szarżujący pasażer-Bukłak Krwi ×1 (poz. 55) (wsparcie); Zażarty agent porządkowy-Bukłak Krwi ×1 (poz. 55) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Żądny Krwi Bloodbag Passenger, Brutalny Bloodbag Passenger, Agresywny Bloodbag Passenger, Dziki Bloodbag Agent Oczyszczania, Bezwzględny Bloodbag Agent Oczyszczania.*
+*Opis przy wcześniejszym spotkaniu: Łaknący pasażer-Bukłak Krwi, Brutalny pasażer-Bukłak Krwi, Szarżujący pasażer-Bukłak Krwi, Zażarty agent porządkowy-Bukłak Krwi, Bezlitosny agent porządkowy-Bukłak Krwi.*
 
 ### Etap 9
 
-- **Fala 1:** Głodujący Bloodbag Agent Oczyszczania ×1 (poz. 55); Bezwzględny Bloodbag Agent Oczyszczania ×1 (poz. 55); Żądny Krwi Bloodbag Passenger ×1 (poz. 55); Brutalny Bloodbag Passenger ×1 (poz. 55); Agresywny Bloodbag Passenger ×1 (poz. 55); Agresywny Bloodbag Passenger ×1 (poz. 55) (wsparcie); Głodujący Bloodbag Agent Oczyszczania ×1 (poz. 55) (wsparcie); Głodujący Bloodbag Agent Oczyszczania ×1 (poz. 55) (wsparcie); Bezwzględny Bloodbag Agent Oczyszczania ×1 (poz. 55) (wsparcie); Dziki Bloodbag Agent Oczyszczania ×1 (poz. 55) (wsparcie); Bezwzględny Bloodbag Agent Oczyszczania ×1 (poz. 55) (wsparcie)
+- **Fala 1:** Wygłodniały agent porządkowy-Bukłak Krwi ×1 (poz. 55); Bezlitosny agent porządkowy-Bukłak Krwi ×1 (poz. 55); Łaknący pasażer-Bukłak Krwi ×1 (poz. 55); Brutalny pasażer-Bukłak Krwi ×1 (poz. 55); Szarżujący pasażer-Bukłak Krwi ×1 (poz. 55); Szarżujący pasażer-Bukłak Krwi ×1 (poz. 55) (wsparcie); Wygłodniały agent porządkowy-Bukłak Krwi ×1 (poz. 55) (wsparcie); Wygłodniały agent porządkowy-Bukłak Krwi ×1 (poz. 55) (wsparcie); Bezlitosny agent porządkowy-Bukłak Krwi ×1 (poz. 55) (wsparcie); Zażarty agent porządkowy-Bukłak Krwi ×1 (poz. 55) (wsparcie); Bezlitosny agent porządkowy-Bukłak Krwi ×1 (poz. 55) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Głodujący Bloodbag Agent Oczyszczania, Bezwzględny Bloodbag Agent Oczyszczania, Żądny Krwi Bloodbag Passenger, Brutalny Bloodbag Passenger, Agresywny Bloodbag Passenger, Dziki Bloodbag Agent Oczyszczania.*
+*Opis przy wcześniejszym spotkaniu: Wygłodniały agent porządkowy-Bukłak Krwi, Bezlitosny agent porządkowy-Bukłak Krwi, Łaknący pasażer-Bukłak Krwi, Brutalny pasażer-Bukłak Krwi, Szarżujący pasażer-Bukłak Krwi, Zażarty agent porządkowy-Bukłak Krwi.*
 
 ### Etap 10
 
-- **Fala 1:** Głodujący Bloodbag Agent Oczyszczania ×2 (poz. 55); Dziki Bloodbag Agent Oczyszczania ×1 (poz. 55); Bezwzględny Bloodbag Agent Oczyszczania ×1 (poz. 55); Brutalny Bloodbag Passenger ×1 (poz. 55); Agresywny Bloodbag Passenger ×1 (poz. 55) (wsparcie); Żądny Krwi Bloodbag Passenger ×1 (poz. 55) (wsparcie); Głodujący Bloodbag Agent Oczyszczania ×1 (poz. 55) (wsparcie); Bezwzględny Bloodbag Agent Oczyszczania ×1 (poz. 55) (wsparcie); Żądny Krwi Bloodbag Passenger ×1 (poz. 55) (wsparcie); Brutalny Bloodbag Passenger ×1 (poz. 55) (wsparcie)
+- **Fala 1:** Wygłodniały agent porządkowy-Bukłak Krwi ×2 (poz. 55); Zażarty agent porządkowy-Bukłak Krwi ×1 (poz. 55); Bezlitosny agent porządkowy-Bukłak Krwi ×1 (poz. 55); Brutalny pasażer-Bukłak Krwi ×1 (poz. 55); Szarżujący pasażer-Bukłak Krwi ×1 (poz. 55) (wsparcie); Łaknący pasażer-Bukłak Krwi ×1 (poz. 55) (wsparcie); Wygłodniały agent porządkowy-Bukłak Krwi ×1 (poz. 55) (wsparcie); Bezlitosny agent porządkowy-Bukłak Krwi ×1 (poz. 55) (wsparcie); Łaknący pasażer-Bukłak Krwi ×1 (poz. 55) (wsparcie); Brutalny pasażer-Bukłak Krwi ×1 (poz. 55) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Głodujący Bloodbag Agent Oczyszczania, Dziki Bloodbag Agent Oczyszczania, Bezwzględny Bloodbag Agent Oczyszczania, Brutalny Bloodbag Passenger, Agresywny Bloodbag Passenger, Żądny Krwi Bloodbag Passenger.*
+*Opis przy wcześniejszym spotkaniu: Wygłodniały agent porządkowy-Bukłak Krwi, Zażarty agent porządkowy-Bukłak Krwi, Bezlitosny agent porządkowy-Bukłak Krwi, Brutalny pasażer-Bukłak Krwi, Szarżujący pasażer-Bukłak Krwi, Łaknący pasażer-Bukłak Krwi.*
 
 ### Etap 11
 
-- **Fala 1:** Głodujący Bloodbag Agent Oczyszczania ×1 (poz. 55); Dziki Bloodbag Agent Oczyszczania ×1 (poz. 55); Bezwzględny Bloodbag Agent Oczyszczania ×2 (poz. 55); Agresywny Bloodbag Passenger ×1 (poz. 55); Fikser z Protetyką Bloodbag ×1 (poz. 55) (wsparcie); Brutalny Bloodbag Passenger ×1 (poz. 55) (wsparcie); Fikser z Protetyką Bloodbag ×1 (poz. 55) (wsparcie); Głodujący Bloodbag Agent Oczyszczania ×1 (poz. 55) (wsparcie); Żądny Krwi Bloodbag Passenger ×1 (poz. 55) (wsparcie); Dziki Bloodbag Agent Oczyszczania ×1 (poz. 55) (wsparcie)
+- **Fala 1:** Wygłodniały agent porządkowy-Bukłak Krwi ×1 (poz. 55); Zażarty agent porządkowy-Bukłak Krwi ×1 (poz. 55); Bezlitosny agent porządkowy-Bukłak Krwi ×2 (poz. 55); Szarżujący pasażer-Bukłak Krwi ×1 (poz. 55); Fikser z protezą-Bukłak Krwi ×1 (poz. 55) (wsparcie); Brutalny pasażer-Bukłak Krwi ×1 (poz. 55) (wsparcie); Fikser z protezą-Bukłak Krwi ×1 (poz. 55) (wsparcie); Wygłodniały agent porządkowy-Bukłak Krwi ×1 (poz. 55) (wsparcie); Łaknący pasażer-Bukłak Krwi ×1 (poz. 55) (wsparcie); Zażarty agent porządkowy-Bukłak Krwi ×1 (poz. 55) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Głodujący Bloodbag Agent Oczyszczania, Dziki Bloodbag Agent Oczyszczania, Bezwzględny Bloodbag Agent Oczyszczania, Agresywny Bloodbag Passenger, Fikser z Protetyką Bloodbag, Brutalny Bloodbag Passenger, Żądny Krwi Bloodbag Passenger.*
+*Opis przy wcześniejszym spotkaniu: Wygłodniały agent porządkowy-Bukłak Krwi, Zażarty agent porządkowy-Bukłak Krwi, Bezlitosny agent porządkowy-Bukłak Krwi, Szarżujący pasażer-Bukłak Krwi, Fikser z protezą-Bukłak Krwi, Brutalny pasażer-Bukłak Krwi, Łaknący pasażer-Bukłak Krwi.*
 
 ### Etap 12
 
-- **Fala 1:** Głodujący Bloodbag Agent Oczyszczania ×2 (poz. 55); Fikser z Protetyką Bloodbag ×2 (poz. 55); Agresywny Bloodbag Passenger ×1 (poz. 55); Głodujący Bloodbag Agent Oczyszczania ×1 (poz. 55) (wsparcie); Dziki Bloodbag Agent Oczyszczania ×1 (poz. 55) (wsparcie); Dziki Bloodbag Agent Oczyszczania ×1 (poz. 55) (wsparcie); Fikser z Protetyką Bloodbag ×1 (poz. 55) (wsparcie); Fikser z Protetyką Bloodbag ×1 (poz. 55) (wsparcie); Fikser z Protetyką Bloodbag ×1 (poz. 55) (wsparcie)
+- **Fala 1:** Wygłodniały agent porządkowy-Bukłak Krwi ×2 (poz. 55); Fikser z protezą-Bukłak Krwi ×2 (poz. 55); Szarżujący pasażer-Bukłak Krwi ×1 (poz. 55); Wygłodniały agent porządkowy-Bukłak Krwi ×1 (poz. 55) (wsparcie); Zażarty agent porządkowy-Bukłak Krwi ×1 (poz. 55) (wsparcie); Zażarty agent porządkowy-Bukłak Krwi ×1 (poz. 55) (wsparcie); Fikser z protezą-Bukłak Krwi ×1 (poz. 55) (wsparcie); Fikser z protezą-Bukłak Krwi ×1 (poz. 55) (wsparcie); Fikser z protezą-Bukłak Krwi ×1 (poz. 55) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Głodujący Bloodbag Agent Oczyszczania, Fikser z Protetyką Bloodbag, Agresywny Bloodbag Passenger, Dziki Bloodbag Agent Oczyszczania.*
+*Opis przy wcześniejszym spotkaniu: Wygłodniały agent porządkowy-Bukłak Krwi, Fikser z protezą-Bukłak Krwi, Szarżujący pasażer-Bukłak Krwi, Zażarty agent porządkowy-Bukłak Krwi.*
 
 ### Etap 13
 
-- **Fala 1:** Żądny Krwi Bloodbag Passenger (wariant 2) ×5 (poz. 55); Fikser z Protetyką Bloodbag (wariant 2) ×1 (poz. 55) (wsparcie); Fikser z Protetyką Bloodbag (wariant 2) ×1 (poz. 55) (wsparcie); Głodujący Bloodbag Agent Oczyszczania (wariant 2) ×1 (poz. 55) (wsparcie); Żądny Krwi Bloodbag Passenger (wariant 2) ×1 (poz. 55) (wsparcie); Sasha (wariant 2) ×1 (poz. 55) (wsparcie)
+- **Fala 1:** Łaknący pasażer-Bukłak Krwi (wariant 2) ×5 (poz. 55); Fikser z protezą-Bukłak Krwi (wariant 2) ×1 (poz. 55) (wsparcie); Fikser z protezą-Bukłak Krwi (wariant 2) ×1 (poz. 55) (wsparcie); Wygłodniały agent porządkowy-Bukłak Krwi (wariant 2) ×1 (poz. 55) (wsparcie); Łaknący pasażer-Bukłak Krwi (wariant 2) ×1 (poz. 55) (wsparcie); Sasha (wariant 2) ×1 (poz. 55) (wsparcie)
 - **Fala 2:** Cassetti (wariant 2) ×1 (poz. 55)
 
-*Opis przy wcześniejszym spotkaniu: Żądny Krwi Bloodbag Passenger (wariant 2), Fikser z Protetyką Bloodbag (wariant 2), Głodujący Bloodbag Agent Oczyszczania (wariant 2).*
+*Opis przy wcześniejszym spotkaniu: Łaknący pasażer-Bukłak Krwi (wariant 2), Fikser z protezą-Bukłak Krwi (wariant 2), Wygłodniały agent porządkowy-Bukłak Krwi (wariant 2).*
 
 #### Sasha (wariant 2)
 
@@ -2216,7 +2216,7 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 25% zadanych ob
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                                              |
 | ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -2228,19 +2228,19 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 25% zadanych ob
 
 *Opis:* Część
 
-##### Umiejętność: Aktywacja Protezy
+##### Umiejętność: Aktywacja protezy
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Obuch |          4 |         +6 |      1 |    1 |
 
-##### Umiejętność: Cofnięcie Krwi z Twardej Krwi
+##### Umiejętność: Cofnięcie krwi Twardej Krwi
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Ładowanie z Konwersji Bioenergii
+##### Umiejętność: Ładowanie z konwersji bioenergii
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -2252,13 +2252,13 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 25% zadanych ob
 | ---: | ------ | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | obrona: blok |          8 |         +4 |      1 |    1 |
 
-##### Umiejętność: Transfuzja z Twardej Krwi
+##### Umiejętność: Transfuzja Twardej Krwi
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          4 |         +4 |      2 |    1 |
 
-##### Umiejętność: Przeładowanie z Konwersji Bioenergii
+##### Umiejętność: Doładowanie z konwersji bioenergii
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -2266,23 +2266,23 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 25% zadanych ob
 
 **Pasywki:**
 
-- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
-- **Twardnienie Krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
+- **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Krzepnięcie krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
 Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
+- **Pragnienie krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Upływ Prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
+- **Upływ prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
 (1 raz na Umiejętność. nie uruchamia się, jeżeli jednostka nie ma [Ładowanie])
-- **Wytrwałość** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
-- **Model Protezy - L37** — przy wejściu, przywraca 20 SP
+- **Nieustępliwość** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
+- **Proteza model L37** — przy wejściu, przywraca 20 SP
 Na początku tury: przywraca 1 SP za każdy Licznik [Ładowanie] (maks. 15)
 Na początku tury: jeżeli Licznik [Ładowanie] jest niższy niż 5, nakłada 1 [Spadek Mocy Ataku]
 Na początku tury: przy 5+ Licznikach [Ładowanie], zyskuje 2 [Wzrost Mocy Starcia]
 Na początku tury: przy 10+ Licznikach [Ładowanie], zyskuje 1 [Wzmocnienie Monet Plus]
 Na początku tury: przy 15+ Licznikach [Ładowanie], Podstawowe Umiejętności ataku zadają dodatkowo +([Ładowanie] jednostki x 2)% obrażeń
-- **Młody Pokrewny** — otrzymuje o 30% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
+- **Młody krewniak** — otrzymuje o 30% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 25% zadanych obrażeń
-- **Koszmar La Manchaland** — jeżeli wrogowie obejmują Bloodfiends z La Manchalandy, zyskuje następujące efekty:
+- **Koszmar La Manchalandu** — jeżeli wrogowie obejmują Bloodfiends z La Manchalandy, zyskuje następujące efekty:
 - podczas Starcia z Bloodfiends z La Manchalandy, traci 4 Moc Starcia
 - atakując Bloodfiends z La Manchalandy, traci 5 SP (1 raz na Umiejętność; maks. 2 razy na turę)
 - zadaje o 20% mniej obrażeń Umiejętnościami Bloodfiends z La Manchalandy
@@ -2306,7 +2306,7 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 25% zadanych ob
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                                              |
 | ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -2318,49 +2318,49 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 25% zadanych ob
 
 *Opis:* Część
 
-##### Umiejętność: Kulaj przede Mną
+##### Umiejętność: Padnij na twarz
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          4 |         +6 |      1 |    1 |
 
-##### Umiejętność: Żałosny Stwór
+##### Umiejętność: Marny pyłku
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          4 |         +6 |      1 |    1 |
 
-##### Umiejętność: Idź... Idź Stąd...!
+##### Umiejętność: Odejdź… Odejdź…!
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          4 |         +4 |      2 |    1 |
 
-##### Umiejętność: Książę Parady
+##### Umiejętność: Książę parady
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          5 |         +3 |      4 |    2 |
 
-##### Umiejętność: Krew... Krew... Krew...!
+##### Umiejętność: Krew… krew… krew…!
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Kłucie |          8 |         +4 |      2 |    1 |
 
-##### Umiejętność: Zostawcie Mnie...!
+##### Umiejętność: Zostawcie mnie…!
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Neutral | obrona: unik |          4 |        +10 |      1 |    1 |
 
-##### Umiejętność: Jestem... Księciem... tej Parady...!
+##### Umiejętność: Jestem… księciem… tej parady…!
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          1 |         +1 |      4 |    7 |
 
-##### Umiejętność: Nigdy... Nie Wracam...!
+##### Umiejętność: Nigdy… nie wrócę…!
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -2368,23 +2368,23 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 25% zadanych ob
 
 **Pasywki:**
 
-- **Zgromadzona Krew** — Na koniec tury, w zależności od Licznika [Zmagazynowana Krew] jednostki:
+- **Zatrzymana krew** — Na koniec tury, w zależności od Licznika [Zmagazynowana Krew] jednostki:
 - nakłada na jednostkę +2 [Krwawienie] i +1 Licznika [Krwawienie] za każdy Licznik
 - przy 5 lub mniej Liczników: w następnej turze zyskuje 1 [Spętanie], 1 [Wrażliwość], 1 [Spadek Poziomu Ataku] i traci 5 SP za każde (6 - Liczników) (ten efekt nie może obniżyć SP jednostki poniżej -20)
 - przy więcej niż 5 Liczników: w następnej turze zyskuje 1 [Wzrost Poziomu Ataku], 1 [Wzrost Poziomu Obrony] i przywraca 8 SP za każde (Liczników - 5) (ten efekt nie może podnieść SP jednostki powyżej 30)
-- **Nie Wolno Tracić Krwi** — zmienia wzorzec, gdy [Zmagazynowana Krew] po raz pierwszy spadnie do 0
+- **Nie wolno stracić krwi** — zmienia wzorzec, gdy [Zmagazynowana Krew] po raz pierwszy spadnie do 0
 ustawia Szybkość jednostki na 10 przy użyciu Umiejętności „Jestem... Księciem... tej Parady...!”
-- **Szał Księcia** — gdy HP jednostki spadnie do 30%, zyskuje [Krwawa Żądza]
-- **Glewia z Twardej Krwi** — cel: jednostka z najwyższą sumą Siły [Krwawienie] i Licznika
+- **Szał księcia** — gdy HP jednostki spadnie do 30%, zyskuje [Krwawa Żądza]
+- **Glewia Twardej Krwi** — cel: jednostka z najwyższą sumą Siły [Krwawienie] i Licznika
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 2% Maks. HP
-- **Krwiożerczość - Twardnienie** — przy wejściu, przywraca 30 SP
+- **Krwiopijstwo - Krzepnięcie** — przy wejściu, przywraca 30 SP
 Na początku tury: jeżeli jednostka ma [Krwawienie]:
 - zyskuje 1 [Wzrost Poziomu Ataku] i 1 [Wzrost Poziomu Obrony] za każde 5 [Krwawienie] (maks. 5)
 - zyskuje 1 [Wzrost Mocy Starcia] za każde 10 [Krwawienie] (maks. 2)
 otrzymuje o 50% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
-- **Koszmar La Manchaland** — jeżeli wrogowie obejmują Bloodfiends z La Manchalandy, zyskuje następujące efekty:
+- **Koszmar La Manchalandu** — jeżeli wrogowie obejmują Bloodfiends z La Manchalandy, zyskuje następujące efekty:
 - podczas Starcia z Bloodfiends z La Manchalandy, traci 4 Moc Starcia
 - atakując Bloodfiends z La Manchalandy, traci 5 SP (1 raz na Umiejętność; maks. 2 razy na turę)
 - zadaje o 20% mniej obrażeń Umiejętnościami Bloodfiends z La Manchalandy
-- **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
-- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Stała panika** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
+- **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.

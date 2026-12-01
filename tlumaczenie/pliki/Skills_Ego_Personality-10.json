@@ -21,8 +21,7 @@
     "dataList[id=2100411].levelList[level=1].name": {
       "pl": "Latarnia",
       "kr_sha256": "21c7d1822f86e863e6d8febe69cc4c08b8e488c59692c602a8ddf6dada84debb",
-      "en_sha256": "ee4b4532f4c4fc3628b33c3cfab34ee318fbbbde4d382b70c3f0649a5de39294",
-      "origin": "ai"
+      "en_sha256": "ee4b4532f4c4fc3628b33c3cfab34ee318fbbbde4d382b70c3f0649a5de39294"
     },
     "dataList[id=2100411].levelList[level=3].abName": {
       "pl": "Wróżkowa Latarnia",
@@ -51,8 +50,7 @@
     "dataList[id=2100411].levelList[level=3].name": {
       "pl": "Latarnia",
       "kr_sha256": "21c7d1822f86e863e6d8febe69cc4c08b8e488c59692c602a8ddf6dada84debb",
-      "en_sha256": "ee4b4532f4c4fc3628b33c3cfab34ee318fbbbde4d382b70c3f0649a5de39294",
-      "origin": "ai"
+      "en_sha256": "ee4b4532f4c4fc3628b33c3cfab34ee318fbbbde4d382b70c3f0649a5de39294"
     },
     "dataList[id=2100411].levelList[level=4].abName": {
       "pl": "Wróżkowa Latarnia",
@@ -81,8 +79,7 @@
     "dataList[id=2100411].levelList[level=4].name": {
       "pl": "Latarnia",
       "kr_sha256": "21c7d1822f86e863e6d8febe69cc4c08b8e488c59692c602a8ddf6dada84debb",
-      "en_sha256": "ee4b4532f4c4fc3628b33c3cfab34ee318fbbbde4d382b70c3f0649a5de39294",
-      "origin": "ai"
+      "en_sha256": "ee4b4532f4c4fc3628b33c3cfab34ee318fbbbde4d382b70c3f0649a5de39294"
     },
     "dataList[id=2100421].levelList[level=1].abName": {
       "pl": "Wróżkowa Latarnia",
@@ -111,8 +108,7 @@
     "dataList[id=2100421].levelList[level=1].name": {
       "pl": "Latarnia",
       "kr_sha256": "21c7d1822f86e863e6d8febe69cc4c08b8e488c59692c602a8ddf6dada84debb",
-      "en_sha256": "ee4b4532f4c4fc3628b33c3cfab34ee318fbbbde4d382b70c3f0649a5de39294",
-      "origin": "ai"
+      "en_sha256": "ee4b4532f4c4fc3628b33c3cfab34ee318fbbbde4d382b70c3f0649a5de39294"
     },
     "dataList[id=2100421].levelList[level=3].abName": {
       "pl": "Wróżkowa Latarnia",
@@ -147,8 +143,7 @@
     "dataList[id=2100421].levelList[level=3].name": {
       "pl": "Latarnia",
       "kr_sha256": "21c7d1822f86e863e6d8febe69cc4c08b8e488c59692c602a8ddf6dada84debb",
-      "en_sha256": "ee4b4532f4c4fc3628b33c3cfab34ee318fbbbde4d382b70c3f0649a5de39294",
-      "origin": "ai"
+      "en_sha256": "ee4b4532f4c4fc3628b33c3cfab34ee318fbbbde4d382b70c3f0649a5de39294"
     },
     "dataList[id=2100421].levelList[level=4].abName": {
       "pl": "Wróżkowa Latarnia",
@@ -183,8 +178,7 @@
     "dataList[id=2100421].levelList[level=4].name": {
       "pl": "Latarnia",
       "kr_sha256": "21c7d1822f86e863e6d8febe69cc4c08b8e488c59692c602a8ddf6dada84debb",
-      "en_sha256": "ee4b4532f4c4fc3628b33c3cfab34ee318fbbbde4d382b70c3f0649a5de39294",
-      "origin": "ai"
+      "en_sha256": "ee4b4532f4c4fc3628b33c3cfab34ee318fbbbde4d382b70c3f0649a5de39294"
     },
     "dataList[id=2100511].levelList[level=1].abName": {
       "pl": "Prorok Skóry",
@@ -207,8 +201,7 @@
     "dataList[id=2100511].levelList[level=1].name": {
       "pl": "9:2",
       "kr_sha256": "56a6d1a6ac8fe88e3baae5daa4a64b03ff609035f42b5bc9bcfdc7df0fdb0f1d",
-      "en_sha256": "61456c3ba4db5db7414a046a471fd6aee7719e68ce26e4f94664a0dbc9013ab7",
-      "origin": "ai"
+      "en_sha256": "61456c3ba4db5db7414a046a471fd6aee7719e68ce26e4f94664a0dbc9013ab7"
     },
     "dataList[id=2100511].levelList[level=3].abName": {
       "pl": "Prorok Skóry",
@@ -237,8 +230,7 @@
     "dataList[id=2100511].levelList[level=3].name": {
       "pl": "9:2",
       "kr_sha256": "56a6d1a6ac8fe88e3baae5daa4a64b03ff609035f42b5bc9bcfdc7df0fdb0f1d",
-      "en_sha256": "61456c3ba4db5db7414a046a471fd6aee7719e68ce26e4f94664a0dbc9013ab7",
-      "origin": "ai"
+      "en_sha256": "61456c3ba4db5db7414a046a471fd6aee7719e68ce26e4f94664a0dbc9013ab7"
     },
     "dataList[id=2100511].levelList[level=4].abName": {
       "pl": "Prorok Skóry",
@@ -273,8 +265,7 @@
     "dataList[id=2100511].levelList[level=4].name": {
       "pl": "9:2",
       "kr_sha256": "56a6d1a6ac8fe88e3baae5daa4a64b03ff609035f42b5bc9bcfdc7df0fdb0f1d",
-      "en_sha256": "61456c3ba4db5db7414a046a471fd6aee7719e68ce26e4f94664a0dbc9013ab7",
-      "origin": "ai"
+      "en_sha256": "61456c3ba4db5db7414a046a471fd6aee7719e68ce26e4f94664a0dbc9013ab7"
     },
     "dataList[id=2100521].levelList[level=1].abName": {
       "pl": "Prorok Skóry",
@@ -303,8 +294,7 @@
     "dataList[id=2100521].levelList[level=1].name": {
       "pl": "9:2",
       "kr_sha256": "56a6d1a6ac8fe88e3baae5daa4a64b03ff609035f42b5bc9bcfdc7df0fdb0f1d",
-      "en_sha256": "61456c3ba4db5db7414a046a471fd6aee7719e68ce26e4f94664a0dbc9013ab7",
-      "origin": "ai"
+      "en_sha256": "61456c3ba4db5db7414a046a471fd6aee7719e68ce26e4f94664a0dbc9013ab7"
     },
     "dataList[id=2100521].levelList[level=3].abName": {
       "pl": "Prorok Skóry",
@@ -339,8 +329,7 @@
     "dataList[id=2100521].levelList[level=3].name": {
       "pl": "9:2",
       "kr_sha256": "56a6d1a6ac8fe88e3baae5daa4a64b03ff609035f42b5bc9bcfdc7df0fdb0f1d",
-      "en_sha256": "61456c3ba4db5db7414a046a471fd6aee7719e68ce26e4f94664a0dbc9013ab7",
-      "origin": "ai"
+      "en_sha256": "61456c3ba4db5db7414a046a471fd6aee7719e68ce26e4f94664a0dbc9013ab7"
     },
     "dataList[id=2100521].levelList[level=4].abName": {
       "pl": "Prorok Skóry",
@@ -375,8 +364,7 @@
     "dataList[id=2100521].levelList[level=4].name": {
       "pl": "9:2",
       "kr_sha256": "56a6d1a6ac8fe88e3baae5daa4a64b03ff609035f42b5bc9bcfdc7df0fdb0f1d",
-      "en_sha256": "61456c3ba4db5db7414a046a471fd6aee7719e68ce26e4f94664a0dbc9013ab7",
-      "origin": "ai"
+      "en_sha256": "61456c3ba4db5db7414a046a471fd6aee7719e68ce26e4f94664a0dbc9013ab7"
     },
     "dataList[id=2100611].levelList[level=1].abName": {
       "pl": "Szlochająca Ropucha",
@@ -417,8 +405,7 @@
     "dataList[id=2100611].levelList[level=1].name": {
       "pl": "Głuche Zawodzenie",
       "kr_sha256": "434b5b0325c2132d79360ecc312abfbc014e7ac64da7ec53629912643f188c04",
-      "en_sha256": "f2633adbcf823e95e999d13820b36808ab6d7d0b0e2487305e6a15425c9b6f8e",
-      "origin": "ai"
+      "en_sha256": "f2633adbcf823e95e999d13820b36808ab6d7d0b0e2487305e6a15425c9b6f8e"
     },
     "dataList[id=2100611].levelList[level=3].abName": {
       "pl": "Szlochająca Ropucha",
@@ -453,8 +440,7 @@
     "dataList[id=2100611].levelList[level=3].name": {
       "pl": "Głuche Zawodzenie",
       "kr_sha256": "434b5b0325c2132d79360ecc312abfbc014e7ac64da7ec53629912643f188c04",
-      "en_sha256": "f2633adbcf823e95e999d13820b36808ab6d7d0b0e2487305e6a15425c9b6f8e",
-      "origin": "ai"
+      "en_sha256": "f2633adbcf823e95e999d13820b36808ab6d7d0b0e2487305e6a15425c9b6f8e"
     },
     "dataList[id=2100611].levelList[level=4].abName": {
       "pl": "Szlochająca Ropucha",
@@ -489,8 +475,7 @@
     "dataList[id=2100611].levelList[level=4].name": {
       "pl": "Głuche Zawodzenie",
       "kr_sha256": "434b5b0325c2132d79360ecc312abfbc014e7ac64da7ec53629912643f188c04",
-      "en_sha256": "f2633adbcf823e95e999d13820b36808ab6d7d0b0e2487305e6a15425c9b6f8e",
-      "origin": "ai"
+      "en_sha256": "f2633adbcf823e95e999d13820b36808ab6d7d0b0e2487305e6a15425c9b6f8e"
     },
     "dataList[id=2100621].levelList[level=1].abName": {
       "pl": "Szlochająca Ropucha",
@@ -531,8 +516,7 @@
     "dataList[id=2100621].levelList[level=1].name": {
       "pl": "Głuche Zawodzenie",
       "kr_sha256": "434b5b0325c2132d79360ecc312abfbc014e7ac64da7ec53629912643f188c04",
-      "en_sha256": "f2633adbcf823e95e999d13820b36808ab6d7d0b0e2487305e6a15425c9b6f8e",
-      "origin": "ai"
+      "en_sha256": "f2633adbcf823e95e999d13820b36808ab6d7d0b0e2487305e6a15425c9b6f8e"
     },
     "dataList[id=2100621].levelList[level=3].abName": {
       "pl": "Szlochająca Ropucha",
@@ -573,8 +557,7 @@
     "dataList[id=2100621].levelList[level=3].name": {
       "pl": "Głuche Zawodzenie",
       "kr_sha256": "434b5b0325c2132d79360ecc312abfbc014e7ac64da7ec53629912643f188c04",
-      "en_sha256": "f2633adbcf823e95e999d13820b36808ab6d7d0b0e2487305e6a15425c9b6f8e",
-      "origin": "ai"
+      "en_sha256": "f2633adbcf823e95e999d13820b36808ab6d7d0b0e2487305e6a15425c9b6f8e"
     },
     "dataList[id=2100621].levelList[level=4].abName": {
       "pl": "Szlochająca Ropucha",
@@ -621,8 +604,7 @@
     "dataList[id=2100621].levelList[level=4].name": {
       "pl": "Głuche Zawodzenie",
       "kr_sha256": "434b5b0325c2132d79360ecc312abfbc014e7ac64da7ec53629912643f188c04",
-      "en_sha256": "f2633adbcf823e95e999d13820b36808ab6d7d0b0e2487305e6a15425c9b6f8e",
-      "origin": "ai"
+      "en_sha256": "f2633adbcf823e95e999d13820b36808ab6d7d0b0e2487305e6a15425c9b6f8e"
     },
     "dataList[id=2100711].levelList[level=1].abName": {
       "pl": "Cierpiący Miś",
@@ -657,8 +639,7 @@
     "dataList[id=2100711].levelList[level=1].name": {
       "pl": "Gwóźdź Klątwy",
       "kr_sha256": "c5dd98324b958bd4addae338a43ade39ec38201ad9870178baabf9652471c0d0",
-      "en_sha256": "8ba182266467481bf5c28c044081e5b291d3463e121c918ee10aa699d83361b4",
-      "origin": "ai"
+      "en_sha256": "8ba182266467481bf5c28c044081e5b291d3463e121c918ee10aa699d83361b4"
     },
     "dataList[id=2100711].levelList[level=3].abName": {
       "pl": "Cierpiący Miś",
@@ -699,8 +680,7 @@
     "dataList[id=2100711].levelList[level=3].name": {
       "pl": "Gwóźdź Klątwy",
       "kr_sha256": "c5dd98324b958bd4addae338a43ade39ec38201ad9870178baabf9652471c0d0",
-      "en_sha256": "8ba182266467481bf5c28c044081e5b291d3463e121c918ee10aa699d83361b4",
-      "origin": "ai"
+      "en_sha256": "8ba182266467481bf5c28c044081e5b291d3463e121c918ee10aa699d83361b4"
     },
     "dataList[id=2100711].levelList[level=4].abName": {
       "pl": "Cierpiący Miś",
@@ -747,8 +727,7 @@
     "dataList[id=2100711].levelList[level=4].name": {
       "pl": "Gwóźdź Klątwy",
       "kr_sha256": "c5dd98324b958bd4addae338a43ade39ec38201ad9870178baabf9652471c0d0",
-      "en_sha256": "8ba182266467481bf5c28c044081e5b291d3463e121c918ee10aa699d83361b4",
-      "origin": "ai"
+      "en_sha256": "8ba182266467481bf5c28c044081e5b291d3463e121c918ee10aa699d83361b4"
     },
     "dataList[id=2100721].levelList[level=1].abName": {
       "pl": "Cierpiący Miś",
@@ -783,8 +762,7 @@
     "dataList[id=2100721].levelList[level=1].name": {
       "pl": "Gwóźdź Klątwy",
       "kr_sha256": "c5dd98324b958bd4addae338a43ade39ec38201ad9870178baabf9652471c0d0",
-      "en_sha256": "8ba182266467481bf5c28c044081e5b291d3463e121c918ee10aa699d83361b4",
-      "origin": "ai"
+      "en_sha256": "8ba182266467481bf5c28c044081e5b291d3463e121c918ee10aa699d83361b4"
     },
     "dataList[id=2100721].levelList[level=3].abName": {
       "pl": "Cierpiący Miś",
@@ -825,8 +803,7 @@
     "dataList[id=2100721].levelList[level=3].name": {
       "pl": "Gwóźdź Klątwy",
       "kr_sha256": "c5dd98324b958bd4addae338a43ade39ec38201ad9870178baabf9652471c0d0",
-      "en_sha256": "8ba182266467481bf5c28c044081e5b291d3463e121c918ee10aa699d83361b4",
-      "origin": "ai"
+      "en_sha256": "8ba182266467481bf5c28c044081e5b291d3463e121c918ee10aa699d83361b4"
     },
     "dataList[id=2100721].levelList[level=4].abName": {
       "pl": "Cierpiący Miś",
@@ -879,8 +856,7 @@
     "dataList[id=2100721].levelList[level=4].name": {
       "pl": "Gwóźdź Klątwy",
       "kr_sha256": "c5dd98324b958bd4addae338a43ade39ec38201ad9870178baabf9652471c0d0",
-      "en_sha256": "8ba182266467481bf5c28c044081e5b291d3463e121c918ee10aa699d83361b4",
-      "origin": "ai"
+      "en_sha256": "8ba182266467481bf5c28c044081e5b291d3463e121c918ee10aa699d83361b4"
     },
     "dataList[id=2100811].levelList[level=1].abName": {
       "pl": "Yinglong",
@@ -921,8 +897,7 @@
     "dataList[id=2100811].levelList[level=1].name": {
       "pl": "Łzy Skażonej Krwi",
       "kr_sha256": "2f5c800396e17c6626d584658ed857fea9886c027a5998ee49f113c2cd57e2ae",
-      "en_sha256": "6f46339009fcd4c6f20c7dd551d01dc0ea2fddaa6a9f3c4a15ddb4cc7ab3143e",
-      "origin": "ai"
+      "en_sha256": "6f46339009fcd4c6f20c7dd551d01dc0ea2fddaa6a9f3c4a15ddb4cc7ab3143e"
     },
     "dataList[id=2100811].levelList[level=3].abName": {
       "pl": "Yinglong",
@@ -963,8 +938,7 @@
     "dataList[id=2100811].levelList[level=3].name": {
       "pl": "Łzy Skażonej Krwi",
       "kr_sha256": "2f5c800396e17c6626d584658ed857fea9886c027a5998ee49f113c2cd57e2ae",
-      "en_sha256": "6f46339009fcd4c6f20c7dd551d01dc0ea2fddaa6a9f3c4a15ddb4cc7ab3143e",
-      "origin": "ai"
+      "en_sha256": "6f46339009fcd4c6f20c7dd551d01dc0ea2fddaa6a9f3c4a15ddb4cc7ab3143e"
     },
     "dataList[id=2100811].levelList[level=4].abName": {
       "pl": "Yinglong",
@@ -1011,8 +985,7 @@
     "dataList[id=2100811].levelList[level=4].name": {
       "pl": "Łzy Skażonej Krwi",
       "kr_sha256": "2f5c800396e17c6626d584658ed857fea9886c027a5998ee49f113c2cd57e2ae",
-      "en_sha256": "6f46339009fcd4c6f20c7dd551d01dc0ea2fddaa6a9f3c4a15ddb4cc7ab3143e",
-      "origin": "ai"
+      "en_sha256": "6f46339009fcd4c6f20c7dd551d01dc0ea2fddaa6a9f3c4a15ddb4cc7ab3143e"
     },
     "dataList[id=2100821].levelList[level=1].abName": {
       "pl": "Yinglong",
@@ -1053,8 +1026,7 @@
     "dataList[id=2100821].levelList[level=1].name": {
       "pl": "Łzy Skażonej Krwi",
       "kr_sha256": "2f5c800396e17c6626d584658ed857fea9886c027a5998ee49f113c2cd57e2ae",
-      "en_sha256": "6f46339009fcd4c6f20c7dd551d01dc0ea2fddaa6a9f3c4a15ddb4cc7ab3143e",
-      "origin": "ai"
+      "en_sha256": "6f46339009fcd4c6f20c7dd551d01dc0ea2fddaa6a9f3c4a15ddb4cc7ab3143e"
     },
     "dataList[id=2100821].levelList[level=3].abName": {
       "pl": "Yinglong",
@@ -1095,8 +1067,7 @@
     "dataList[id=2100821].levelList[level=3].name": {
       "pl": "Łzy Skażonej Krwi",
       "kr_sha256": "2f5c800396e17c6626d584658ed857fea9886c027a5998ee49f113c2cd57e2ae",
-      "en_sha256": "6f46339009fcd4c6f20c7dd551d01dc0ea2fddaa6a9f3c4a15ddb4cc7ab3143e",
-      "origin": "ai"
+      "en_sha256": "6f46339009fcd4c6f20c7dd551d01dc0ea2fddaa6a9f3c4a15ddb4cc7ab3143e"
     },
     "dataList[id=2100821].levelList[level=4].abName": {
       "pl": "Yinglong",
@@ -1143,8 +1114,7 @@
     "dataList[id=2100821].levelList[level=4].name": {
       "pl": "Łzy Skażonej Krwi",
       "kr_sha256": "2f5c800396e17c6626d584658ed857fea9886c027a5998ee49f113c2cd57e2ae",
-      "en_sha256": "6f46339009fcd4c6f20c7dd551d01dc0ea2fddaa6a9f3c4a15ddb4cc7ab3143e",
-      "origin": "ai"
+      "en_sha256": "6f46339009fcd4c6f20c7dd551d01dc0ea2fddaa6a9f3c4a15ddb4cc7ab3143e"
     },
     "dataList[id=2100911].levelList[level=1].abName": {
       "pl": "Śpiewająca Maszyna",
@@ -1203,8 +1173,7 @@
     "dataList[id=2100911].levelList[level=1].name": {
       "pl": "Harmony",
       "kr_sha256": "ef3ea3fb627b456ae4ff28367fa579ef35e75fee2f53b97aca988cd00bf8dd3b",
-      "en_sha256": "ccfe55dfa0fe963910dc3949af46239e26744dbe365e6504920774f5bfb9e4f4",
-      "origin": "ai"
+      "en_sha256": "ccfe55dfa0fe963910dc3949af46239e26744dbe365e6504920774f5bfb9e4f4"
     },
     "dataList[id=2100911].levelList[level=3].abName": {
       "pl": "Śpiewająca Maszyna",
@@ -1263,8 +1232,7 @@
     "dataList[id=2100911].levelList[level=3].name": {
       "pl": "Harmony",
       "kr_sha256": "ef3ea3fb627b456ae4ff28367fa579ef35e75fee2f53b97aca988cd00bf8dd3b",
-      "en_sha256": "ccfe55dfa0fe963910dc3949af46239e26744dbe365e6504920774f5bfb9e4f4",
-      "origin": "ai"
+      "en_sha256": "ccfe55dfa0fe963910dc3949af46239e26744dbe365e6504920774f5bfb9e4f4"
     },
     "dataList[id=2100911].levelList[level=4].abName": {
       "pl": "Śpiewająca Maszyna",
@@ -1323,8 +1291,7 @@
     "dataList[id=2100911].levelList[level=4].name": {
       "pl": "Harmony",
       "kr_sha256": "ef3ea3fb627b456ae4ff28367fa579ef35e75fee2f53b97aca988cd00bf8dd3b",
-      "en_sha256": "ccfe55dfa0fe963910dc3949af46239e26744dbe365e6504920774f5bfb9e4f4",
-      "origin": "ai"
+      "en_sha256": "ccfe55dfa0fe963910dc3949af46239e26744dbe365e6504920774f5bfb9e4f4"
     },
     "dataList[id=2100921].levelList[level=1].abName": {
       "pl": "Śpiewająca Maszyna",
@@ -1401,8 +1368,7 @@
     "dataList[id=2100921].levelList[level=1].name": {
       "pl": "Harmony",
       "kr_sha256": "ef3ea3fb627b456ae4ff28367fa579ef35e75fee2f53b97aca988cd00bf8dd3b",
-      "en_sha256": "ccfe55dfa0fe963910dc3949af46239e26744dbe365e6504920774f5bfb9e4f4",
-      "origin": "ai"
+      "en_sha256": "ccfe55dfa0fe963910dc3949af46239e26744dbe365e6504920774f5bfb9e4f4"
     },
     "dataList[id=2100921].levelList[level=3].abName": {
       "pl": "Śpiewająca Maszyna",
@@ -1479,8 +1445,7 @@
     "dataList[id=2100921].levelList[level=3].name": {
       "pl": "Harmony",
       "kr_sha256": "ef3ea3fb627b456ae4ff28367fa579ef35e75fee2f53b97aca988cd00bf8dd3b",
-      "en_sha256": "ccfe55dfa0fe963910dc3949af46239e26744dbe365e6504920774f5bfb9e4f4",
-      "origin": "ai"
+      "en_sha256": "ccfe55dfa0fe963910dc3949af46239e26744dbe365e6504920774f5bfb9e4f4"
     },
     "dataList[id=2100921].levelList[level=4].abName": {
       "pl": "Śpiewająca Maszyna",
@@ -1557,8 +1522,7 @@
     "dataList[id=2100921].levelList[level=4].name": {
       "pl": "Harmony",
       "kr_sha256": "ef3ea3fb627b456ae4ff28367fa579ef35e75fee2f53b97aca988cd00bf8dd3b",
-      "en_sha256": "ccfe55dfa0fe963910dc3949af46239e26744dbe365e6504920774f5bfb9e4f4",
-      "origin": "ai"
+      "en_sha256": "ccfe55dfa0fe963910dc3949af46239e26744dbe365e6504920774f5bfb9e4f4"
     }
   }
 }

@@ -4,12 +4,12 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 ## Część: Canto I (`1-1`)
 
-### Etap 1-2 · Pora tańca
+### Etap 1-2 · Dance Time
 
-- **Fala 1:** Chuligan Liczący Liczby ×2 (poz. 1); Ostry Chuligan ×1 (poz. 1); Wygłodniały Chuligan ×1 (poz. 1)
-- **Fala 2:** Chuligan Liczący Liczby ×2 (poz. 1); Ostry Chuligan ×2 (poz. 1); Wygłodniały Chuligan ×1 (poz. 1)
+- **Fala 1:** Zbir-rachmistrz ×2 (poz. 1); Bystry zbir ×1 (poz. 1); Wygłodniały zbir ×1 (poz. 1)
+- **Fala 2:** Zbir-rachmistrz ×2 (poz. 1); Bystry zbir ×2 (poz. 1); Wygłodniały zbir ×1 (poz. 1)
 
-#### Chuligan Liczący Liczby
+#### Zbir-rachmistrz
 
 *Wystąpienia w tej części: ×10 w 4 spotkaniach (poz. 1, 2, 3).*
 
@@ -29,13 +29,13 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Opis:* Zwykły Wróg
 
-##### Umiejętność: Nieudolna Rąbanka
+##### Umiejętność: Nieporadne cięcie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          3 |         +3 |      1 |    1 |
 
-#### Ostry Chuligan
+#### Bystry zbir
 
 *Wystąpienia w tej części: ×7 w 4 spotkaniach (poz. 1, 2, 3).*
 
@@ -55,13 +55,13 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Opis:* Zwykły Wróg
 
-##### Umiejętność: Skolcone Pchnięcie
+##### Umiejętność: Niezgrabne dźgnięcie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Kłucie |          2 |         +5 |      1 |    1 |
 
-#### Wygłodniały Chuligan
+#### Wygłodniały zbir
 
 *Wystąpienia w tej części: ×9 w 5 spotkaniach (poz. 1, 2, 3).*
 
@@ -81,7 +81,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Opis:* Zwykły Wróg
 
-##### Umiejętność: Słabiutkie Uderzenie
+##### Umiejętność: Słaby cios
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
@@ -89,9 +89,9 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 ### Etap 1-3 · Pokład autobusu
 
-- **Fala 1:** Chuligan Liczący Liczby (wariant 2) ×1 (poz. 1); Ostry Chuligan (wariant 2) ×1 (poz. 1); Wygłodniały Chuligan (wariant 2) ×1 (poz. 1)
+- **Fala 1:** Zbir-rachmistrz (wariant 2) ×1 (poz. 1); Bystry zbir (wariant 2) ×1 (poz. 1); Wygłodniały zbir (wariant 2) ×1 (poz. 1)
 
-#### Chuligan Liczący Liczby (wariant 2)
+#### Zbir-rachmistrz (wariant 2)
 
 *Wystąpienia w tej części: ×3 w 2 spotkaniach (poz. 1, 4).*
 
@@ -109,13 +109,13 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
 **Efekt Paniki:** Nie wykonuje działań w tej turze.
 
-##### Umiejętność: Nieudolna Rąbanka
+##### Umiejętność: Nieporadne cięcie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          4 |         +1 |      1 |    1 |
 
-#### Ostry Chuligan (wariant 2)
+#### Bystry zbir (wariant 2)
 
 *Wystąpienia w tej części: ×2 w 2 spotkaniach (poz. 1, 4).*
 
@@ -133,13 +133,13 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
 **Efekt Paniki:** Nie wykonuje działań w tej turze.
 
-##### Umiejętność: Skolcone Pchnięcie
+##### Umiejętność: Niezgrabne dźgnięcie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Kłucie |          3 |         +2 |      1 |    1 |
 
-#### Wygłodniały Chuligan (wariant 2)
+#### Wygłodniały zbir (wariant 2)
 
 *Wystąpienia w tej części: ×2 w 2 spotkaniach (poz. 1, 4).*
 
@@ -157,7 +157,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
 **Efekt Paniki:** Nie wykonuje działań w tej turze.
 
-##### Umiejętność: Słabiutkie Uderzenie
+##### Umiejętność: Słaby cios
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
@@ -165,19 +165,19 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 ### Etap 1-4 · Enkefalina
 
-- **Fala 1:** Chuligan Liczący Liczby ×2 (poz. 1); Wygłodniały Chuligan ×1 (poz. 1)
-- **Fala 2:** Wygłodniały Chuligan ×2 (poz. 1); Chuligan Liczący Liczby ×1 (poz. 1)
+- **Fala 1:** Zbir-rachmistrz ×2 (poz. 1); Wygłodniały zbir ×1 (poz. 1)
+- **Fala 2:** Wygłodniały zbir ×2 (poz. 1); Zbir-rachmistrz ×1 (poz. 1)
 
-*Opis przy wcześniejszym spotkaniu: Chuligan Liczący Liczby, Wygłodniały Chuligan.*
+*Opis przy wcześniejszym spotkaniu: Zbir-rachmistrz, Wygłodniały zbir.*
 
 ### Etap 1-5 · Yuri
 
-- **Fala 1:** Chuligan Liczący Liczby ×1 (poz. 2); Ostry Chuligan ×1 (poz. 2); Wygłodniały Chuligan ×1 (poz. 2)
-- **Fala 2:** Chuligan Liczący Liczby ×1 (poz. 2); Ostry Chuligan ×1 (poz. 2); Wygłodniały Chuligan ×1 (poz. 2); Chuligan z Wielkim Łbem ×1 (poz. 2)
+- **Fala 1:** Zbir-rachmistrz ×1 (poz. 2); Bystry zbir ×1 (poz. 2); Wygłodniały zbir ×1 (poz. 2)
+- **Fala 2:** Zbir-rachmistrz ×1 (poz. 2); Bystry zbir ×1 (poz. 2); Wygłodniały zbir ×1 (poz. 2); Herszt zbirów ×1 (poz. 2)
 
-*Opis przy wcześniejszym spotkaniu: Chuligan Liczący Liczby, Ostry Chuligan, Wygłodniały Chuligan.*
+*Opis przy wcześniejszym spotkaniu: Zbir-rachmistrz, Bystry zbir, Wygłodniały zbir.*
 
-#### Chuligan z Wielkim Łbem
+#### Herszt zbirów
 
 *Wystąpienia w tej części: ×6 w 3 spotkaniach (poz. 2, 3).*
 
@@ -197,13 +197,13 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Opis:* Zwykły Wróg
 
-##### Umiejętność: Obuch (×3)
+##### Umiejętność: Okładanie (×3)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Obuch |          3 |         +2 |      2 |    1 |
 
-##### Umiejętność: Ciężki Cios
+##### Umiejętność: Ciężkie uderzenie
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
@@ -217,12 +217,12 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 ### Etap 1-6 · Mapa
 
-- **Fala 1:** Chuligan Liczący Liczby ×1 (poz. 3); Ostry Chuligan ×1 (poz. 3); Wygłodniały Chuligan ×1 (poz. 3)
-- **Fala 2:** Chuligan z Wielkim Łbem ×2 (poz. 3); Obdarty Rozbity Żołnierz ×1 (poz. 3)
+- **Fala 1:** Zbir-rachmistrz ×1 (poz. 3); Bystry zbir ×1 (poz. 3); Wygłodniały zbir ×1 (poz. 3)
+- **Fala 2:** Herszt zbirów ×2 (poz. 3); Obdarty weteran ×1 (poz. 3)
 
-*Opis przy wcześniejszym spotkaniu: Chuligan Liczący Liczby, Ostry Chuligan, Wygłodniały Chuligan, Chuligan z Wielkim Łbem.*
+*Opis przy wcześniejszym spotkaniu: Zbir-rachmistrz, Bystry zbir, Wygłodniały zbir, Herszt zbirów.*
 
-#### Obdarty Rozbity Żołnierz
+#### Obdarty weteran
 
 *Wystąpienia w tej części: ×6 w 3 spotkaniach (poz. 3, 4) · też jako wsparcie.*
 
@@ -248,7 +248,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          3 |         +1 |      2 |    1 |
 
-##### Umiejętność: Rozcięcie
+##### Umiejętność: Rozpłatanie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -256,12 +256,12 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 ### Etap 1-7 · Trójka
 
-- **Fala 1:** Ostry Chuligan ×1 (poz. 3); Wygłodniały Chuligan ×1 (poz. 3); Chuligan z Wielkim Łbem ×1 (poz. 3)
-- **Fala 2:** Chuligan z Wielkim Łbem ×2 (poz. 3); Zakłopotany Rozbity Żołnierz ×1 (poz. 3); Obdarty Rozbity Żołnierz ×1 (poz. 3)
+- **Fala 1:** Bystry zbir ×1 (poz. 3); Wygłodniały zbir ×1 (poz. 3); Herszt zbirów ×1 (poz. 3)
+- **Fala 2:** Herszt zbirów ×2 (poz. 3); Zdziwiony weteran ×1 (poz. 3); Obdarty weteran ×1 (poz. 3)
 
-*Opis przy wcześniejszym spotkaniu: Ostry Chuligan, Wygłodniały Chuligan, Chuligan z Wielkim Łbem, Obdarty Rozbity Żołnierz.*
+*Opis przy wcześniejszym spotkaniu: Bystry zbir, Wygłodniały zbir, Herszt zbirów, Obdarty weteran.*
 
-#### Zakłopotany Rozbity Żołnierz
+#### Zdziwiony weteran
 
 *Wystąpienia w tej części: ×6 w 3 spotkaniach (poz. 3, 4, 5) · też jako wsparcie.*
 
@@ -289,11 +289,11 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 ### Etap 1-8 · Szkodniki
 
-- **Fala 1:** Chuligan Liczący Liczby (wariant 2) ×2 (poz. 4); Ostry Chuligan (wariant 2) ×1 (poz. 4); Chuligan z Wielkim Łbem (wariant 2) ×1 (poz. 4); Wygłodniały Chuligan (wariant 2) ×1 (poz. 4)
+- **Fala 1:** Zbir-rachmistrz (wariant 2) ×2 (poz. 4); Bystry zbir (wariant 2) ×1 (poz. 4); Herszt zbirów (wariant 2) ×1 (poz. 4); Wygłodniały zbir (wariant 2) ×1 (poz. 4)
 
-*Opis przy wcześniejszym spotkaniu: Chuligan Liczący Liczby (wariant 2), Ostry Chuligan (wariant 2), Wygłodniały Chuligan (wariant 2).*
+*Opis przy wcześniejszym spotkaniu: Zbir-rachmistrz (wariant 2), Bystry zbir (wariant 2), Wygłodniały zbir (wariant 2).*
 
-#### Chuligan z Wielkim Łbem (wariant 2)
+#### Herszt zbirów (wariant 2)
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 4).*
 
@@ -311,7 +311,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
 **Efekt Paniki:** Nie wykonuje działań w tej turze.
 
-##### Umiejętność: Ciężkie Uderzenie
+##### Umiejętność: Ciężkie uderzenie
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
@@ -319,11 +319,11 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 ### Etap 1-9 · Przewodnicy
 
-- **Fala 1:** Zakłopotany Rozbity Żołnierz ×2 (poz. 4); Obdarty Rozbity Żołnierz ×2 (poz. 4); Zakłopotany Rozbity Żołnierz ×1 (poz. 4) (wsparcie); Zakłopotany Rozbity Żołnierz ×1 (poz. 4) (wsparcie); Podły Rozbity Żołnierz ×1 (poz. 4) (wsparcie); Podły Rozbity Żołnierz ×1 (poz. 4) (wsparcie); Obdarty Rozbity Żołnierz ×1 (poz. 4) (wsparcie); Obdarty Rozbity Żołnierz ×1 (poz. 4) (wsparcie); Podły Rozbity Żołnierz ×1 (poz. 4) (wsparcie)
+- **Fala 1:** Zdziwiony weteran ×2 (poz. 4); Obdarty weteran ×2 (poz. 4); Zdziwiony weteran ×1 (poz. 4) (wsparcie); Zdziwiony weteran ×1 (poz. 4) (wsparcie); Podły weteran ×1 (poz. 4) (wsparcie); Podły weteran ×1 (poz. 4) (wsparcie); Obdarty weteran ×1 (poz. 4) (wsparcie); Obdarty weteran ×1 (poz. 4) (wsparcie); Podły weteran ×1 (poz. 4) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Zakłopotany Rozbity Żołnierz, Obdarty Rozbity Żołnierz.*
+*Opis przy wcześniejszym spotkaniu: Zdziwiony weteran, Obdarty weteran.*
 
-#### Podły Rozbity Żołnierz
+#### Podły weteran
 
 *Wystąpienia w tej części: ×5 w 2 spotkaniach (poz. 4, 5) · też jako wsparcie.*
 
@@ -343,7 +343,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Opis:* Zwykły Wróg
 
-##### Umiejętność: Zmiatanie (×3)
+##### Umiejętność: Zamaszysty cios (×3)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -351,15 +351,15 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Pasywki:**
 
-- **Ranne Wzmocnione Ciało** — na początku tury, jeżeli ma mniej niż 50% HP, przywraca 1 HP.
+- **Ranne wzmocnione ciało** — na początku tury, jeżeli ma mniej niż 50% HP, przywraca 1 HP.
 
 ### Etap 1-10 · Fikserzy 8. stopnia
 
-- **Fala 1:** Rozgniewany Rozbity Żołnierz ×1 (poz. 5); Zakłopotany Rozbity Żołnierz ×1 (poz. 5); Brudnojęzyczny Rozbity Żołnierz ×1 (poz. 5); Naostrzony Rozbity Żołnierz ×1 (poz. 5); Podły Rozbity Żołnierz ×1 (poz. 5) (wsparcie); Podły Rozbity Żołnierz ×1 (poz. 5) (wsparcie); Umocniony Rozbity Żołnierz ×1 (poz. 5) (wsparcie); Zmroczony Rozbity Żołnierz ×1 (poz. 5) (wsparcie); Zacięty Rozbity Żołnierz ×1 (poz. 5) (wsparcie)
+- **Fala 1:** Wściekły weteran ×1 (poz. 5); Zdziwiony weteran ×1 (poz. 5); Pyskaty weteran ×1 (poz. 5); Ostry weteran ×1 (poz. 5); Podły weteran ×1 (poz. 5) (wsparcie); Podły weteran ×1 (poz. 5) (wsparcie); Zahartowany weteran ×1 (poz. 5) (wsparcie); Posępny weteran ×1 (poz. 5) (wsparcie); Zgorzkniały weteran ×1 (poz. 5) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Zakłopotany Rozbity Żołnierz, Podły Rozbity Żołnierz.*
+*Opis przy wcześniejszym spotkaniu: Zdziwiony weteran, Podły weteran.*
 
-#### Rozgniewany Rozbity Żołnierz
+#### Wściekły weteran
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 5).*
 
@@ -379,13 +379,13 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Opis:* Zwykły Wróg
 
-##### Umiejętność: Zmiatanie (×3)
+##### Umiejętność: Zamaszysty cios (×3)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          4 |         +1 |      1 |    1 |
 
-#### Brudnojęzyczny Rozbity Żołnierz
+#### Pyskaty weteran
 
 *Wystąpienia w tej części: ×2 w 2 spotkaniach (poz. 4, 5).*
 
@@ -411,7 +411,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |          2 |         +6 |      1 |    1 |
 
-##### Umiejętność: Seria Pchnięć
+##### Umiejętność: Szybkie dźgnięcia
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -419,9 +419,9 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Pasywki:**
 
-- **Ranne Wzmocnione Ciało** — na początku tury, jeżeli ma mniej niż 50% HP, przywraca 1 HP.
+- **Ranne wzmocnione ciało** — na początku tury, jeżeli ma mniej niż 50% HP, przywraca 1 HP.
 
-#### Naostrzony Rozbity Żołnierz
+#### Ostry weteran
 
 *Wystąpienia w tej części: ×2 w 2 spotkaniach (poz. 4, 5).*
 
@@ -447,7 +447,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          3 |         +2 |      2 |    1 |
 
-##### Umiejętność: Rozcięcie
+##### Umiejętność: Rozpłatanie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -455,9 +455,9 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Pasywki:**
 
-- **Ranne Wzmocnione Ciało** — na początku tury, jeżeli ma mniej niż 50% HP, przywraca 1 HP.
+- **Ranne wzmocnione ciało** — na początku tury, jeżeli ma mniej niż 50% HP, przywraca 1 HP.
 
-#### Umocniony Rozbity Żołnierz
+#### Zahartowany weteran
 
 *Wystąpienia w tej części: ×5 w 4 spotkaniach (poz. 4, 5, 6) · też jako wsparcie.*
 
@@ -477,13 +477,13 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Opis:* Zwykły Wróg
 
-##### Umiejętność: Zmiatanie (×3)
+##### Umiejętność: Zamaszysty cios (×3)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          2 |         +3 |      2 |    1 |
 
-##### Umiejętność: Garda
+##### Umiejętność: Obrona
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -491,9 +491,9 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Pasywki:**
 
-- **Wzmocnione Ciało** — na początku tury, jeżeli ma mniej niż 50% HP, przywraca 2 HP.
+- **Wzmocnione ciało** — na początku tury, jeżeli ma mniej niż 50% HP, przywraca 2 HP.
 
-#### Zmroczony Rozbity Żołnierz
+#### Posępny weteran
 
 *Wystąpienia w tej części: ×5 w 4 spotkaniach (poz. 4, 5) · też jako wsparcie.*
 
@@ -519,7 +519,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |          2 |         +7 |      1 |    1 |
 
-##### Umiejętność: Seria Pchnięć
+##### Umiejętność: Szybkie dźgnięcia
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -527,9 +527,9 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Pasywki:**
 
-- **Wzmocnione Ciało** — na początku tury, jeżeli ma mniej niż 50% HP, przywraca 2 HP.
+- **Wzmocnione ciało** — na początku tury, jeżeli ma mniej niż 50% HP, przywraca 2 HP.
 
-#### Zacięty Rozbity Żołnierz
+#### Zgorzkniały weteran
 
 *Wystąpienia w tej części: ×7 w 5 spotkaniach (poz. 4, 5, 6) · też jako wsparcie.*
 
@@ -555,7 +555,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          3 |         +2 |      2 |    1 |
 
-##### Umiejętność: Rozcięcie
+##### Umiejętność: Rozpłatanie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -563,7 +563,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Pasywki:**
 
-- **Wzmocnione Ciało** — na początku tury, jeżeli ma mniej niż 50% HP, przywraca 2 HP.
+- **Wzmocnione ciało** — na początku tury, jeżeli ma mniej niż 50% HP, przywraca 2 HP.
 
 ### Etap 1-11 · Filia D-02
 
@@ -573,28 +573,28 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Spotkanie 1 · Walka** (piętro 1, sektor 1; ścieżka 1 z 3) — *Hol Zespołu Kontroli*
 
-- **Fala 1:** Zmroczony Rozbity Żołnierz ×1 (poz. 4); Zacięty Rozbity Żołnierz ×2 (poz. 4)
+- **Fala 1:** Posępny weteran ×1 (poz. 4); Zgorzkniały weteran ×2 (poz. 4)
 
-*Opis przy wcześniejszym spotkaniu: Zmroczony Rozbity Żołnierz, Zacięty Rozbity Żołnierz.*
+*Opis przy wcześniejszym spotkaniu: Posępny weteran, Zgorzkniały weteran.*
 
 **Spotkanie 2 · Walka** (piętro 1, sektor 1; ścieżka 2 z 3) — *Strefa izolatek Zespołu Kontroli*
 
-- **Fala 1:** Zmroczony Rozbity Żołnierz ×2 (poz. 4); Zacięty Rozbity Żołnierz ×1 (poz. 4)
+- **Fala 1:** Posępny weteran ×2 (poz. 4); Zgorzkniały weteran ×1 (poz. 4)
 
-*Opis przy wcześniejszym spotkaniu: Zmroczony Rozbity Żołnierz, Zacięty Rozbity Żołnierz.*
+*Opis przy wcześniejszym spotkaniu: Posępny weteran, Zgorzkniały weteran.*
 
 **Spotkanie 3 · Walka** (piętro 1, sektor 1; ścieżka 3 z 3) — *Strefa izolatek Zespołu Kontroli*
 
-- **Fala 1:** Umocniony Rozbity Żołnierz ×1 (poz. 4); Brudnojęzyczny Rozbity Żołnierz ×1 (poz. 4); Naostrzony Rozbity Żołnierz ×1 (poz. 4)
+- **Fala 1:** Zahartowany weteran ×1 (poz. 4); Pyskaty weteran ×1 (poz. 4); Ostry weteran ×1 (poz. 4)
 
-*Opis przy wcześniejszym spotkaniu: Umocniony Rozbity Żołnierz, Brudnojęzyczny Rozbity Żołnierz, Naostrzony Rozbity Żołnierz.*
+*Opis przy wcześniejszym spotkaniu: Zahartowany weteran, Pyskaty weteran, Ostry weteran.*
 
 **Spotkanie 4 · Walka z Anomalią** (piętro 1, sektor 2) — *Korytarz izolatek 1*
 
-- **Fala 1:** Peccatulum Obżarstwa ×4 (poz. 5)
-- **Fala 2:** Peccatulum Obżarstwa (wariant 2) ×2 (poz. 5); Peccatulum Obżarstwa (wariant 3) ×2 (poz. 5)
+- **Fala 1:** Peccatulum Gulae ×4 (poz. 5)
+- **Fala 2:** Peccatulum Gulae (wariant 2) ×2 (poz. 5); Peccatulum Gulae (wariant 3) ×2 (poz. 5)
 
-#### Peccatulum Obżarstwa
+#### Peccatulum Gulae
 
 *Wystąpienia w tej części: ×4 w 1 spotkaniu (poz. 5).*
 
@@ -621,13 +621,13 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Opis:* Część
 
-##### Umiejętność: Bite
+##### Umiejętność: Rozszarpanie zębami
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Cięcie |          2 |         +1 |      2 |    1 |
 
-#### Peccatulum Obżarstwa (wariant 2)
+#### Peccatulum Gulae (wariant 2)
 
 *Wystąpienia w tej części: ×2 w 1 spotkaniu (poz. 5).*
 
@@ -654,13 +654,13 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Opis:* Część
 
-##### Umiejętność: Gonicie i Gryzienie
+##### Umiejętność: Pościg i kąsanie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Cięcie |          2 |         +1 |      2 |    1 |
 
-#### Peccatulum Obżarstwa (wariant 3)
+#### Peccatulum Gulae (wariant 3)
 
 *Wystąpienia w tej części: ×10 w 5 spotkaniach (poz. 4, 5, 6).*
 
@@ -687,13 +687,13 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Opis:* Część
 
-##### Umiejętność: Bite (×3)
+##### Umiejętność: Rozszarpanie zębami (×3)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Cięcie |          2 |         +1 |      2 |    1 |
 
-##### Umiejętność: Chciwe Żarcie
+##### Umiejętność: Zachłanny posiłek
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -701,11 +701,11 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Spotkanie 5 · Walka z Anomalią** (piętro 1, sektor 3; ścieżka 1 z 2) — *Korytarz izolatek 2*
 
-- **Fala 1:** Peccatulum Lenistwa ×2 (poz. 4); Peccatulum Obżarstwa (wariant 3) ×2 (poz. 4)
+- **Fala 1:** Peccatulum Pigritiae ×2 (poz. 4); Peccatulum Gulae (wariant 3) ×2 (poz. 4)
 
-*Opis przy wcześniejszym spotkaniu: Peccatulum Obżarstwa (wariant 3).*
+*Opis przy wcześniejszym spotkaniu: Peccatulum Gulae (wariant 3).*
 
-#### Peccatulum Lenistwa
+#### Peccatulum Pigritiae
 
 *Wystąpienia w tej części: ×7 w 3 spotkaniach (poz. 4, 6).*
 
@@ -732,13 +732,13 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Opis:* Część
 
-##### Umiejętność: Przetaczanie (×3)
+##### Umiejętność: Toczenie się (×3)
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Obuch |          4 |         −1 |      1 |    1 |
 
-##### Umiejętność: Leniwy Uścisk
+##### Umiejętność: Gnuśny uścisk
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
@@ -746,11 +746,11 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Spotkanie 6 · Walka z Anomalią** (piętro 1, sektor 3; ścieżka 2 z 2) — *Korytarz izolatek 2*
 
-- **Fala 1:** Peccatulum Gniewu ×2 (poz. 4); Peccatulum Obżarstwa (wariant 3) ×2 (poz. 4)
+- **Fala 1:** Peccatulum Irae ×2 (poz. 4); Peccatulum Gulae (wariant 3) ×2 (poz. 4)
 
-*Opis przy wcześniejszym spotkaniu: Peccatulum Obżarstwa (wariant 3).*
+*Opis przy wcześniejszym spotkaniu: Peccatulum Gulae (wariant 3).*
 
-#### Peccatulum Gniewu
+#### Peccatulum Irae
 
 *Wystąpienia w tej części: ×10 w 5 spotkaniach (poz. 4, 5, 6).*
 
@@ -777,13 +777,13 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Opis:* Część
 
-##### Umiejętność: Wypalanie (×3)
+##### Umiejętność: Przypalanie (×3)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Kłucie |          1 |         +3 |      2 |    1 |
 
-##### Umiejętność: Wybuchowy Gniew
+##### Umiejętność: Wybuchowy gniew
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -883,7 +883,7 @@ W każdym umyśle znajdziesz poczucie niższości, co lubi umniejszać samego si
 
 *Opis:* Część
 
-##### Lewa Łodyga
+##### Lewa łodyga
 
 | Parametr   | Wartość                                                                                                                                                                 |
 | ---------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -894,7 +894,7 @@ W każdym umyśle znajdziesz poczucie niższości, co lubi umniejszać samego si
 
 *Opis:* Część
 
-##### Prawa Łodyga
+##### Prawa łodyga
 
 | Parametr          | Wartość                                                                                                                                                                 |
 | ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -924,31 +924,31 @@ W każdym umyśle znajdziesz poczucie niższości, co lubi umniejszać samego si
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Kłucie |          2 |         +1 |      2 |    1 |
 
-##### Umiejętność: Blady Pęd (×3)
+##### Umiejętność: Wyblakła łodyga (×3)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Kłucie |          2 |         +7 |      1 |    1 |
 
-##### Umiejętność: Blady Pęd (×3)
+##### Umiejętność: Wyblakła łodyga (×3)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Kłucie |          2 |         +7 |      1 |    1 |
 
-##### Umiejętność: Korzeniowy Kolec (×2)
+##### Umiejętność: Korzeniowy kolec (×2)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Kłucie |          4 |         +5 |      1 |    1 |
 
-##### Umiejętność: Wspólny Ból
+##### Umiejętność: Ból wszystkich
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Kłucie |          6 |         +2 |      1 |    5 |
 
-##### Umiejętność: Owoc Marności
+##### Umiejętność: Owoc marności
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -956,11 +956,11 @@ W każdym umyśle znajdziesz poczucie niższości, co lubi umniejszać samego si
 
 **Spotkanie 8 · Trudna walka** (piętro 2, sektor 1) — *Poczekalnia dla personelu*
 
-- **Fala 1:** Umocniony Rozbity Żołnierz ×1 (poz. 5); Zmroczony Rozbity Żołnierz ×1 (poz. 5); Zacięty Rozbity Żołnierz ×1 (poz. 5); Były Szef Wydziału G Corp. ×1 (poz. 5)
+- **Fala 1:** Zahartowany weteran ×1 (poz. 5); Posępny weteran ×1 (poz. 5); Zgorzkniały weteran ×1 (poz. 5); Dyrektor z dawnego G Corp. ×1 (poz. 5)
 
-*Opis przy wcześniejszym spotkaniu: Umocniony Rozbity Żołnierz, Zmroczony Rozbity Żołnierz, Zacięty Rozbity Żołnierz.*
+*Opis przy wcześniejszym spotkaniu: Zahartowany weteran, Posępny weteran, Zgorzkniały weteran.*
 
-#### Były Szef Wydziału G Corp.
+#### Dyrektor z dawnego G Corp.
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 5).*
 
@@ -980,25 +980,25 @@ W każdym umyśle znajdziesz poczucie niższości, co lubi umniejszać samego si
 
 *Opis:* Wróg-Boss
 
-##### Umiejętność: Rozdźwięk (×3)
+##### Umiejętność: Zawodzenie (×3)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          3 |         +1 |      2 |    1 |
 
-##### Umiejętność: Rozkaz Obrony
+##### Umiejętność: Rozkaz obrony
 
 | Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Obuch |          3 |         +6 |      1 |    1 |
 
-##### Umiejętność: Rozkaz Natarcia
+##### Umiejętność: Rozkaz natarcia
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Obuch |          4 |         +8 |      1 |    1 |
 
-##### Umiejętność: Wytrzymałość (×2)
+##### Umiejętność: Twardość (×2)
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -1006,15 +1006,15 @@ W każdym umyśle znajdziesz poczucie niższości, co lubi umniejszać samego si
 
 **Pasywki:**
 
-- **Wzmocnione Ciało** — na początku tury, jeżeli ma mniej niż 50% HP, przywraca 2 HP.
+- **Wzmocnione ciało** — na początku tury, jeżeli ma mniej niż 50% HP, przywraca 2 HP.
 
 **Spotkanie 9 · Walka z Anomalią** (piętro 2, sektor 2; ścieżka 1 z 2) — *Korytarz izolatek 5*
 
-- **Fala 1:** Lalka z Gliny Zagłady ×2 (poz. 5); Peccatulum Gniewu ×2 (poz. 5)
+- **Fala 1:** Gliniana Lalka Zagłady ×2 (poz. 5); Peccatulum Irae ×2 (poz. 5)
 
-*Opis przy wcześniejszym spotkaniu: Peccatulum Gniewu.*
+*Opis przy wcześniejszym spotkaniu: Peccatulum Irae.*
 
-#### Lalka z Gliny Zagłady
+#### Gliniana Lalka Zagłady
 
 *Wystąpienia w tej części: ×16 w 5 spotkaniach (poz. 5, 6, 7) · też jako wsparcie.*
 
@@ -1046,7 +1046,7 @@ W każdym umyśle znajdziesz poczucie niższości, co lubi umniejszać samego si
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          2 |         +6 |      1 |    1 |
 
-##### Umiejętność: Clawing
+##### Umiejętność: Drapnięcie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -1054,9 +1054,9 @@ W każdym umyśle znajdziesz poczucie niższości, co lubi umniejszać samego si
 
 **Spotkanie 10 · Walka z Anomalią** (piętro 2, sektor 2; ścieżka 2 z 2) — *Korytarz izolatek 4*
 
-- **Fala 1:** Lalka z Gliny Zagłady ×3 (poz. 5)
+- **Fala 1:** Gliniana Lalka Zagłady ×3 (poz. 5)
 
-*Opis przy wcześniejszym spotkaniu: Lalka z Gliny Zagłady.*
+*Opis przy wcześniejszym spotkaniu: Gliniana Lalka Zagłady.*
 
 **Wydarzenie · Ludzka Ofiara** (piętro 2, sektor 3) — *Aneks kuchenny*
 
@@ -1080,9 +1080,9 @@ Rozgniewane waszą bezczynnością, gliniane laleczki rzuciły się na was.
 
 *Walka po tym wyborze:*
 
-- **Fala 1:** Lalka z Gliny Zagłady ×3 (poz. 7)
+- **Fala 1:** Gliniana Lalka Zagłady ×3 (poz. 7)
 
-*Opis przy wcześniejszym spotkaniu: Lalka z Gliny Zagłady.*
+*Opis przy wcześniejszym spotkaniu: Gliniana Lalka Zagłady.*
 
 **Wybór 3:** Poświęcić Grzesznika.
 
@@ -1109,15 +1109,15 @@ Rozgniewane waszą bezczynnością, gliniane laleczki rzuciły się na was.
 
 *Walka po tym wyborze:*
 
-- **Fala 1:** Lalka z Gliny Zagłady ×3 (poz. 7)
+- **Fala 1:** Gliniana Lalka Zagłady ×3 (poz. 7)
 
-*Opis przy wcześniejszym spotkaniu: Lalka z Gliny Zagłady.*
+*Opis przy wcześniejszym spotkaniu: Gliniana Lalka Zagłady.*
 
 **Spotkanie 11 · Walka z bossem** (piętro 2, sektor 5) — *Blok Anomalii krytycznych*
 
-- **Fala 1:** Kalendarz Zagłady ×1 (poz. 6); Lalka z Gliny Zagłady ×2 (poz. 6); Lalka z Gliny Zagłady ×3 (poz. 6) (wsparcie); Płonąca Lalka z Gliny Zagłady ×4 (poz. 6) (wsparcie); Płonąca Lalka z Gliny Zagłady ×4 (poz. 6) (wsparcie)
+- **Fala 1:** Kalendarz Zagłady ×1 (poz. 6); Gliniana Lalka Zagłady ×2 (poz. 6); Gliniana Lalka Zagłady ×3 (poz. 6) (wsparcie); Płonąca Gliniana Lalka ×4 (poz. 6) (wsparcie); Płonąca Gliniana Lalka ×4 (poz. 6) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Lalka z Gliny Zagłady.*
+*Opis przy wcześniejszym spotkaniu: Gliniana Lalka Zagłady.*
 
 #### Kalendarz Zagłady
 
@@ -1227,9 +1227,9 @@ Może przed naszą opaloną oczodołami rozpostre się kosmos.
 
 **Pasywki:**
 
-- **Niech Popłynie Festiwal Krwi** — Bitwa przechodzi do następnej fazy po pokonaniu wszystkich Lalek z Gliny Zagłady.
+- **Początek Święta Krwi** — Bitwa przechodzi do następnej fazy po pokonaniu wszystkich Lalek z Gliny Zagłady.
 
-#### Płonąca Lalka z Gliny Zagłady
+#### Płonąca Gliniana Lalka
 
 *Wystąpienia w tej części: ×8 w 1 spotkaniu (poz. 6) · też jako wsparcie.*
 
@@ -1255,19 +1255,19 @@ Może przed naszą opaloną oczodołami rozpostre się kosmos.
 
 *Opis:* Część
 
-##### Umiejętność: Ziajanie Ogniem (×2)
+##### Umiejętność: Zionięcie ogniem (×2)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Obuch |          3 |         +6 |      1 |    1 |
 
-##### Umiejętność: Brutalny Sztych
+##### Umiejętność: Bolesny wypad
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          2 |         +7 |      1 |    1 |
 
-##### Umiejętność: Bolesne Drapanie
+##### Umiejętność: Bolesne drapnięcie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -1275,11 +1275,11 @@ Może przed naszą opaloną oczodołami rozpostre się kosmos.
 
 **Spotkanie 12 · Walka** (piętro 3, sektor 1; ścieżka 1 z 3) — *Linia obrony 23-7, 11:00*
 
-- **Fala 1:** Rozpaczający Żołnierz Ze Wspomnień ×2 (poz. 6); Zacięty Rozbity Żołnierz ×2 (poz. 6)
+- **Fala 1:** Wspominany zrozpaczony weteran ×2 (poz. 6); Zgorzkniały weteran ×2 (poz. 6)
 
-*Opis przy wcześniejszym spotkaniu: Zacięty Rozbity Żołnierz.*
+*Opis przy wcześniejszym spotkaniu: Zgorzkniały weteran.*
 
-#### Rozpaczający Żołnierz Ze Wspomnień
+#### Wspominany zrozpaczony weteran
 
 *Wystąpienia w tej części: ×9 w 5 spotkaniach (poz. 6).*
 
@@ -1305,7 +1305,7 @@ Może przed naszą opaloną oczodołami rozpostre się kosmos.
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Kłucie |          2 |         +9 |      1 |    1 |
 
-##### Umiejętność: Seria Pchnięć
+##### Umiejętność: Szybkie dźgnięcia
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -1313,15 +1313,15 @@ Może przed naszą opaloną oczodołami rozpostre się kosmos.
 
 **Pasywki:**
 
-- **Skorodowane Wzmocnione Ciało** — na początku tury, jeżeli ma mniej niż 50% HP, przywraca 4 HP.
+- **Skorodowane wzmocnione ciało** — na początku tury, jeżeli ma mniej niż 50% HP, przywraca 4 HP.
 
 **Spotkanie 13 · Walka** (piętro 3, sektor 1; ścieżka 2 z 3) — *Linia obrony 23-7, 11:00*
 
-- **Fala 1:** Zdeformowany Żołnierz Ze Wspomnień ×1 (poz. 6); Rozpaczający Żołnierz Ze Wspomnień ×2 (poz. 6); Skorodowany Żołnierz Ze Wspomnień ×1 (poz. 6)
+- **Fala 1:** Wspominany zbłąkany weteran ×1 (poz. 6); Wspominany zrozpaczony weteran ×2 (poz. 6); Wspominany skorodowany weteran ×1 (poz. 6)
 
-*Opis przy wcześniejszym spotkaniu: Rozpaczający Żołnierz Ze Wspomnień.*
+*Opis przy wcześniejszym spotkaniu: Wspominany zrozpaczony weteran.*
 
-#### Zdeformowany Żołnierz Ze Wspomnień
+#### Wspominany zbłąkany weteran
 
 *Wystąpienia w tej części: ×6 w 5 spotkaniach (poz. 6).*
 
@@ -1341,13 +1341,13 @@ Może przed naszą opaloną oczodołami rozpostre się kosmos.
 
 *Opis:* Zwykły Wróg
 
-##### Umiejętność: Zmiatanie (×3)
+##### Umiejętność: Zamaszysty cios (×3)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Cięcie |          2 |         +4 |      2 |    1 |
 
-##### Umiejętność: Blok Seryjny
+##### Umiejętność: Seria bloków
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -1355,9 +1355,9 @@ Może przed naszą opaloną oczodołami rozpostre się kosmos.
 
 **Pasywki:**
 
-- **Skorodowane Wzmocnione Ciało** — na początku tury, jeżeli ma mniej niż 50% HP, przywraca 4 HP.
+- **Skorodowane wzmocnione ciało** — na początku tury, jeżeli ma mniej niż 50% HP, przywraca 4 HP.
 
-#### Skorodowany Żołnierz Ze Wspomnień
+#### Wspominany skorodowany weteran
 
 *Wystąpienia w tej części: ×5 w 4 spotkaniach (poz. 6).*
 
@@ -1383,7 +1383,7 @@ Może przed naszą opaloną oczodołami rozpostre się kosmos.
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Cięcie |          3 |         +3 |      2 |    1 |
 
-##### Umiejętność: Rozcięcie
+##### Umiejętność: Rozpłatanie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -1391,13 +1391,13 @@ Może przed naszą opaloną oczodołami rozpostre się kosmos.
 
 **Pasywki:**
 
-- **Skorodowane Wzmocnione Ciało** — na początku tury, jeżeli ma mniej niż 50% HP, przywraca 4 HP.
+- **Skorodowane wzmocnione ciało** — na początku tury, jeżeli ma mniej niż 50% HP, przywraca 4 HP.
 
 **Spotkanie 14 · Walka** (piętro 3, sektor 1; ścieżka 3 z 3) — *Linia obrony 23-7, 11:00*
 
-- **Fala 1:** Zdeformowany Żołnierz Ze Wspomnień ×1 (poz. 6); Rozpaczający Żołnierz Ze Wspomnień ×2 (poz. 6); Skorodowany Żołnierz Ze Wspomnień ×1 (poz. 6)
+- **Fala 1:** Wspominany zbłąkany weteran ×1 (poz. 6); Wspominany zrozpaczony weteran ×2 (poz. 6); Wspominany skorodowany weteran ×1 (poz. 6)
 
-*Opis przy wcześniejszym spotkaniu: Zdeformowany Żołnierz Ze Wspomnień, Rozpaczający Żołnierz Ze Wspomnień, Skorodowany Żołnierz Ze Wspomnień.*
+*Opis przy wcześniejszym spotkaniu: Wspominany zbłąkany weteran, Wspominany zrozpaczony weteran, Wspominany skorodowany weteran.*
 
 **Wydarzenie · Wieczny Odpoczynek** (piętro 3, sektor 2; ścieżka 1 z 2) — *Linia obrony 23-7, 13:00*
 
@@ -1450,21 +1450,21 @@ W oczach mu zostały tylko żal i nienawiść.
 
 **Spotkanie 15 · Walka** (piętro 3, sektor 2; ścieżka 2 z 2) — *Linia obrony 23-7, 13:00*
 
-- **Fala 1:** Zdeformowany Żołnierz Ze Wspomnień ×2 (poz. 6); Umocniony Rozbity Żołnierz ×2 (poz. 6)
+- **Fala 1:** Wspominany zbłąkany weteran ×2 (poz. 6); Zahartowany weteran ×2 (poz. 6)
 
-*Opis przy wcześniejszym spotkaniu: Zdeformowany Żołnierz Ze Wspomnień, Umocniony Rozbity Żołnierz.*
+*Opis przy wcześniejszym spotkaniu: Wspominany zbłąkany weteran, Zahartowany weteran.*
 
 **Spotkanie 16 · Walka z Anomalią** (piętro 3, sektor 4; ścieżka 1 z 3) — *Linia obrony 23-7, 13:00*
 
-- **Fala 1:** Peccatulum Obżarstwa (wariant 3) ×2 (poz. 6); Peccatulum Lenistwa ×2 (poz. 6); Peccatulum Gniewu ×1 (poz. 6)
+- **Fala 1:** Peccatulum Gulae (wariant 3) ×2 (poz. 6); Peccatulum Pigritiae ×2 (poz. 6); Peccatulum Irae ×1 (poz. 6)
 
-*Opis przy wcześniejszym spotkaniu: Peccatulum Obżarstwa (wariant 3), Peccatulum Lenistwa, Peccatulum Gniewu.*
+*Opis przy wcześniejszym spotkaniu: Peccatulum Gulae (wariant 3), Peccatulum Pigritiae, Peccatulum Irae.*
 
 **Spotkanie 17 · Walka z Anomalią** (piętro 3, sektor 4; ścieżka 2 z 3) — *Linia obrony 23-7, 13:00*
 
-- **Fala 1:** Peccatulum Gniewu ×3 (poz. 6); Peccatulum Obżarstwa (wariant 3) ×2 (poz. 6)
+- **Fala 1:** Peccatulum Irae ×3 (poz. 6); Peccatulum Gulae (wariant 3) ×2 (poz. 6)
 
-*Opis przy wcześniejszym spotkaniu: Peccatulum Gniewu, Peccatulum Obżarstwa (wariant 3).*
+*Opis przy wcześniejszym spotkaniu: Peccatulum Irae, Peccatulum Gulae (wariant 3).*
 
 **Wydarzenie · Spotkanie z Nieznośnym** (piętro 3, sektor 4; ścieżka 3 z 3) — *Linia obrony 23-7, 13:00*
 
@@ -1491,17 +1491,17 @@ Wkrótce potem rój rozzłoszczonych żołnierzy-robaków rzucił się na nas.
 
 *Walka po tym wyborze:*
 
-- **Fala 1:** Zdeformowany Żołnierz Ze Wspomnień ×1 (poz. 6); Rozpaczający Żołnierz Ze Wspomnień ×2 (poz. 6); Skorodowany Żołnierz Ze Wspomnień ×1 (poz. 6)
+- **Fala 1:** Wspominany zbłąkany weteran ×1 (poz. 6); Wspominany zrozpaczony weteran ×2 (poz. 6); Wspominany skorodowany weteran ×1 (poz. 6)
 
-*Opis przy wcześniejszym spotkaniu: Zdeformowany Żołnierz Ze Wspomnień, Rozpaczający Żołnierz Ze Wspomnień, Skorodowany Żołnierz Ze Wspomnień.*
+*Opis przy wcześniejszym spotkaniu: Wspominany zbłąkany weteran, Wspominany zrozpaczony weteran, Wspominany skorodowany weteran.*
 
 **Spotkanie 18 · Trudna walka** (piętro 3, sektor 5; ścieżka 1 z 2) — *Linia obrony 23-7, 13:00*
 
-- **Fala 1:** Zdeformowany Żołnierz Ze Wspomnień ×1 (poz. 6); Rozpaczający Żołnierz Ze Wspomnień ×1 (poz. 6); Skorodowany Żołnierz Ze Wspomnień ×2 (poz. 6); Szef Wydziału G Corp. Ze Wspomnień — Zgniły ×1 (poz. 6)
+- **Fala 1:** Wspominany zbłąkany weteran ×1 (poz. 6); Wspominany zrozpaczony weteran ×1 (poz. 6); Wspominany skorodowany weteran ×2 (poz. 6); Wspominany gnijący dyrektor z dawnego G Corp. ×1 (poz. 6)
 
-*Opis przy wcześniejszym spotkaniu: Zdeformowany Żołnierz Ze Wspomnień, Rozpaczający Żołnierz Ze Wspomnień, Skorodowany Żołnierz Ze Wspomnień.*
+*Opis przy wcześniejszym spotkaniu: Wspominany zbłąkany weteran, Wspominany zrozpaczony weteran, Wspominany skorodowany weteran.*
 
-#### Szef Wydziału G Corp. Ze Wspomnień — Zgniły
+#### Wspominany gnijący dyrektor z dawnego G Corp.
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 6).*
 
@@ -1521,31 +1521,31 @@ Wkrótce potem rój rozzłoszczonych żołnierzy-robaków rzucił się na nas.
 
 *Opis:* Wróg-Boss
 
-##### Umiejętność: Rozdźwięk (×3)
+##### Umiejętność: Zawodzenie (×3)
 
 | Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Obuch |          3 |         +1 |      2 |    1 |
 
-##### Umiejętność: Rozkaz Natarcia (×2)
+##### Umiejętność: Rozkaz natarcia (×2)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Obuch |          2 |         +8 |      1 |    1 |
 
-##### Umiejętność: Fala Psychiczna
+##### Umiejętność: Fala mentalna
 
 | Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Obuch |          4 |        +10 |      1 |    2 |
 
-##### Umiejętność: Rozkaz Obrony
+##### Umiejętność: Rozkaz obrony
 
 | Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Obuch |          3 |         +6 |      1 |    1 |
 
-##### Umiejętność: Wytrzymałość (×2)
+##### Umiejętność: Twardość (×2)
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -1553,19 +1553,19 @@ Wkrótce potem rój rozzłoszczonych żołnierzy-robaków rzucił się na nas.
 
 **Pasywki:**
 
-- **Skorodowane Wzmocnione Ciało** — na początku tury, jeżeli ma mniej niż 50% HP, przywraca 4 HP.
+- **Skorodowane wzmocnione ciało** — na początku tury, jeżeli ma mniej niż 50% HP, przywraca 4 HP.
 
 **Spotkanie 19 · Walka z Anomalią** (piętro 3, sektor 5; ścieżka 2 z 2) — *Linia obrony 23-7, 15:36*
 
-- **Fala 1:** Peccatulum Lenistwa ×3 (poz. 6); Peccatulum Gniewu ×2 (poz. 6)
+- **Fala 1:** Peccatulum Pigritiae ×3 (poz. 6); Peccatulum Irae ×2 (poz. 6)
 
-*Opis przy wcześniejszym spotkaniu: Peccatulum Lenistwa, Peccatulum Gniewu.*
+*Opis przy wcześniejszym spotkaniu: Peccatulum Pigritiae, Peccatulum Irae.*
 
 **Spotkanie 20 · Walka z bossem** (piętro 3, sektor 7) — *Linia obrony 23-7, 15:36*
 
-- **Fala 1:** Złociste Jabłko ×1 (poz. 8)
+- **Fala 1:** Złote Jabłko ×1 (poz. 8)
 
-#### Złociste Jabłko
+#### Złote Jabłko
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 8).*
 
@@ -1633,13 +1633,13 @@ Nieszczęście, ale nic nie poradzimy. Ranny jest już jeden z naszych.
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Kłucie |          2 |         +1 |      2 |    1 |
 
-##### Umiejętność: Złoty Owoc
+##### Umiejętność: Złoty owoc
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Obuch |          5 |         +5 |      1 |    1 |
 
-##### Umiejętność: Lite Złoto
+##### Umiejętność: Twarde złoto
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -1647,4 +1647,4 @@ Nieszczęście, ale nic nie poradzimy. Ranny jest już jeden z naszych.
 
 **Pasywki:**
 
-- **Pęknięte Złoto** — przywraca HP co turę proporcjonalnie do wartości Złotego Blasku.
+- **Pęknięte złoto** — przywraca HP co turę proporcjonalnie do wartości Złotego Blasku.

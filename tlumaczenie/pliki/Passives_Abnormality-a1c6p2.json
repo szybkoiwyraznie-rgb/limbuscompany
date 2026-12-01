@@ -9,8 +9,7 @@
     "dataList[id=815901].name": {
       "pl": "Odporność na grzechy",
       "kr_sha256": "e0225fd2b37545f663453ee8119035b6aeb1af9f54f92436869731c9f2b2d3b4",
-      "en_sha256": "c01eb1c5614f56584aa23d3c868e3685afaf86bf18c1fae202c5477c0424ef9e",
-      "origin": "ai"
+      "en_sha256": "c01eb1c5614f56584aa23d3c868e3685afaf86bf18c1fae202c5477c0424ef9e"
     },
     "dataList[id=816001].desc": {
       "pl": "o ile ta jednostka nie jest w Przełamaniu i nie ma zniszczonej Części, otrzymuje o 50% mniej obrażeń [Burst]",
@@ -21,8 +20,7 @@
     "dataList[id=816001].name": {
       "pl": "Odporność na grzechy",
       "kr_sha256": "e0225fd2b37545f663453ee8119035b6aeb1af9f54f92436869731c9f2b2d3b4",
-      "en_sha256": "c01eb1c5614f56584aa23d3c868e3685afaf86bf18c1fae202c5477c0424ef9e",
-      "origin": "ai"
+      "en_sha256": "c01eb1c5614f56584aa23d3c868e3685afaf86bf18c1fae202c5477c0424ef9e"
     },
     "dataList[id=816401].desc": {
       "pl": "wszystkie Umiejętności wskazują Heathcliffa jako cel.\njeżeli Heathcliff ginie, ta jednostka wygrywa walkę.",
@@ -31,10 +29,9 @@
       "origin": "ai"
     },
     "dataList[id=816401].name": {
-      "pl": "Wstręt do Siebie",
+      "pl": "Nienawiść do siebie",
       "kr_sha256": "20c98127bee269dcb04972b3e52e220c57a95100775c4d67ee5b2b3d04f75c04",
-      "en_sha256": "3eb82622b8740ba0fb0ee63bd3fa2c905ec8af071170f11743c944094c36b085",
-      "origin": "ai"
+      "en_sha256": "3eb82622b8740ba0fb0ee63bd3fa2c905ec8af071170f11743c944094c36b085"
     },
     "dataList[id=816402].desc": {
       "pl": "gdy ta jednostka ma efekty Afinności typu „Explosive”: staje się podatna na odpowiadające Afinności i odporniejsza na wszystkie pozostałe Afinności; przy trafieniu zyskuje specjalny efekt.",
@@ -43,10 +40,9 @@
       "origin": "ai"
     },
     "dataList[id=816402].name": {
-      "pl": "Wybuchowe Emocje",
+      "pl": "Wybuchowe emocje",
       "kr_sha256": "5c99a1aadc3de7dc9f6d8fec2fe8c8050cb33ba2d397f70af72608c059372451",
-      "en_sha256": "0a5b132bdfa46f18ba25e00598f0626b7007fa70d14610009acb99270f586f58",
-      "origin": "ai"
+      "en_sha256": "0a5b132bdfa46f18ba25e00598f0626b7007fa70d14610009acb99270f586f58"
     },
     "dataList[id=816403].desc": {
       "pl": "jeżeli ta jednostka traci efekt Afinności typu „Explosive” przed końcem 2. tury od jego zdobycia, zyskuje [AaCfPbBd] na 2 następne tury, a jej wzorzec Umiejętności ulega zmianie.\njeżeli efekt nie wygaśnie w tym czasie, zostaje odebrany, a jednostka zyskuje 6 [AttackUp] i 3 [Agility] w następnej turze.",
@@ -55,22 +51,19 @@
       "origin": "ai"
     },
     "dataList[id=816403].name": {
-      "pl": "Głęboka Żałoba",
+      "pl": "Głęboka strata",
       "kr_sha256": "5d01c7b3a6a699b97db0c2406461d95aa7f130a5b7c3a94e29d89bd6340fc746",
-      "en_sha256": "24e5f72da90993c03641f240a1873c7e62e1fc9f51c7e4789bcb214433bce4e2",
-      "origin": "ai"
+      "en_sha256": "24e5f72da90993c03641f240a1873c7e62e1fc9f51c7e4789bcb214433bce4e2"
     },
     "dataList[id=816404].desc": {
-      "pl": "NIC TU NIE MA",
+      "pl": "Nic tu nie ma",
       "kr_sha256": "97a8faf6f9f60c96aa0c7a44df6cde370b0326cadf605b19c8f1549a4cbc9d06",
-      "en_sha256": "bf21523dbcf1007d4c733141622c5708c811ae6b092dc878d48d366310a40131",
-      "origin": "ai"
+      "en_sha256": "bf21523dbcf1007d4c733141622c5708c811ae6b092dc878d48d366310a40131"
     },
     "dataList[id=816404].name": {
-      "pl": "NIC TU NIE MA",
+      "pl": "Nic tu nie ma",
       "kr_sha256": "97a8faf6f9f60c96aa0c7a44df6cde370b0326cadf605b19c8f1549a4cbc9d06",
-      "en_sha256": "bf21523dbcf1007d4c733141622c5708c811ae6b092dc878d48d366310a40131",
-      "origin": "ai"
+      "en_sha256": "bf21523dbcf1007d4c733141622c5708c811ae6b092dc878d48d366310a40131"
     },
     "dataList[id=816405].desc": {
       "pl": "jeżeli jednostka nie trafiła Heathcliffa do końca Umiejętności, traci 1 Explosive Emotion\njeżeli na koniec tury jest w Przełamaniu, traci 3 Explosive Emotion\nnie traci więcej niż 3 Explosive Emotion na turę; jeżeli na koniec tury wartość wynosi 1, efekt zostaje odebrany",
@@ -79,10 +72,9 @@
       "origin": "ai"
     },
     "dataList[id=816405].name": {
-      "pl": "Napędzany Złością",
+      "pl": "Z czystej złości",
       "kr_sha256": "9a9910bfc060995066ea22cdbecbc129521df8754db020ea692bbde468d31fa6",
-      "en_sha256": "1e8d338b582991a3946acb5d8fe84cb01137d0e09f21fbd298e93a85ede157ab",
-      "origin": "ai"
+      "en_sha256": "1e8d338b582991a3946acb5d8fe84cb01137d0e09f21fbd298e93a85ede157ab"
     },
     "dataList[id=816406].desc": {
       "pl": "Początek tury: przy SP innym niż -45 przywraca 15 SP.\nKoniec tury: jeżeli jest w Panice, na początku następnej tury dochodzi do siebie z Paniki, a SP wraca do 0.\nKoniec tury: jeżeli dochodzi do siebie z Paniki, na początku następnej tury zyskuje 2 [Enhancement]",
@@ -91,10 +83,9 @@
       "origin": "ai"
     },
     "dataList[id=816406].name": {
-      "pl": "Serce Zemsty",
+      "pl": "Żądza zemsty",
       "kr_sha256": "f0f290237cbda61073e1fc1955e4da30e3f0cb120f5303519124d3369c5d5056",
-      "en_sha256": "71f00642b29df532cfe3660c7ef825dc30475ccb12ad4b63ac973248a1a79354",
-      "origin": "ai"
+      "en_sha256": "71f00642b29df532cfe3660c7ef825dc30475ccb12ad4b63ac973248a1a79354"
     },
     "dataList[id=816407].desc": {
       "pl": "jeżeli jednostka nie trafiła przeciwnika do końca Umiejętności, traci 1 Explosive Emotion\njeżeli na koniec tury jest w Przełamaniu, traci 3 Explosive Emotion\nnie traci więcej niż 3 Explosive Emotion na turę; jeżeli na koniec tury wartość wynosi 1, efekt zostaje odebrany",
@@ -103,10 +94,9 @@
       "origin": "ai"
     },
     "dataList[id=816407].name": {
-      "pl": "Niezgłębiony Gniew",
+      "pl": "Niepojęty gniew",
       "kr_sha256": "aa1fc27012456ab23b5fe306aa8263a8094b7bc40e8801cc761d1fb681ce5a5d",
-      "en_sha256": "323997003e72f2ead826841424074f78c19fd22d05889c119d6687d2a4dfeff9",
-      "origin": "ai"
+      "en_sha256": "323997003e72f2ead826841424074f78c19fd22d05889c119d6687d2a4dfeff9"
     },
     "dataList[id=816501].desc": {
       "pl": "przy HP 65% lub mniej: zyskuje 1 [AttackUp] i 1 [TakeHpHealIncrease] po wygranej w Starciu\nprzy HP 40% lub mniej: zyskuje 1 [AttackUp] i 1 [TakeHpHealIncrease] przy użyciu Umiejętności\npodczas gdy warunek zostanie spełniony choć raz, efekt działa nadal.",
@@ -115,10 +105,9 @@
       "origin": "ai"
     },
     "dataList[id=816501].name": {
-      "pl": "Nieustające Poczucie Niższości",
+      "pl": "Nieustanne poczucie niższości",
       "kr_sha256": "5e1a9207b002346af571521e7ab0349f4a35aa46cf28d5699977317a4049a740",
-      "en_sha256": "7840863aa2a214615f4efe63bc5ea46f22a481a4f7cc924a9a1a3d98486d7516",
-      "origin": "ai"
+      "en_sha256": "7840863aa2a214615f4efe63bc5ea46f22a481a4f7cc924a9a1a3d98486d7516"
     },
     "dataList[id=816501].summary": {
       "pl": "zyskuje warunkowe pozytywne efekty wzmacniające siebie.",
@@ -133,10 +122,9 @@
       "origin": "ai"
     },
     "dataList[id=816502].name": {
-      "pl": "Ukierunkowany Gniew",
+      "pl": "Ukierunkowany gniew",
       "kr_sha256": "ec50e87e207f163c375b28e605391a6312f5deb8896c77110cd6ea805599f53b",
-      "en_sha256": "b5a34fa2fe4f9e68591b5afd4a463ebfa3d9f96eed8b9ff20ca8440073bc201e",
-      "origin": "ai"
+      "en_sha256": "b5a34fa2fe4f9e68591b5afd4a463ebfa3d9f96eed8b9ff20ca8440073bc201e"
     },
     "dataList[id=816503].desc": {
       "pl": "przy pokonaniu wroga przywraca 200 HP Korpusowi i Części.\nzyskuje 1 [Agility], 3 [DefenseUp] i 2 [AttackUp] w następnej turze.",
@@ -145,10 +133,9 @@
       "origin": "ai"
     },
     "dataList[id=816503].name": {
-      "pl": "Drapieżność",
+      "pl": "Pożeranie",
       "kr_sha256": "92ea4bfceedd42c9edc5e86b5661716fa3b6787f01c3fed8604d5a58d79418b5",
-      "en_sha256": "fa68705a68199e91029dbb5bd3247defb55760edbe26cf3010b1a14bbd429d29",
-      "origin": "ai"
+      "en_sha256": "fa68705a68199e91029dbb5bd3247defb55760edbe26cf3010b1a14bbd429d29"
     },
     "dataList[id=816504].desc": {
       "pl": "priorytet: cele z [AaCfPbBe]",
@@ -157,10 +144,9 @@
       "origin": "ai"
     },
     "dataList[id=816504].name": {
-      "pl": "Oznaczony",
+      "pl": "Naznaczenie",
       "kr_sha256": "7e8f90bd8ee5bc408867138e5704da86cac544457a56105612663e35710f72f0",
-      "en_sha256": "9a2e1f2d2519b988e481b7e4f1188ff69bc4efbb9196d0ab2c9c22b215745eef",
-      "origin": "ai"
+      "en_sha256": "9a2e1f2d2519b988e481b7e4f1188ff69bc4efbb9196d0ab2c9c22b215745eef"
     },
     "dataList[id=816505].desc": {
       "pl": "przez 1 turę HP nie spada poniżej 40%.\nprzybiera nowy wzorzec",
@@ -169,10 +155,9 @@
       "origin": "ai"
     },
     "dataList[id=816505].name": {
-      "pl": "Moje Miejsce",
+      "pl": "Moje miejsce",
       "kr_sha256": "62174ab666141eb77fa58f166c545dbe0ada11fbfd81f2a80cfb0ac17604015a",
-      "en_sha256": "b7e385e37633e0eb011f148fff09c22358cbc805ecde3de526a16e06325eb50f",
-      "origin": "ai"
+      "en_sha256": "b7e385e37633e0eb011f148fff09c22358cbc805ecde3de526a16e06325eb50f"
     }
   }
 }

@@ -272,10 +272,10 @@ Zupełnie inaczej niż przed chwilą, właściciel lombardu kłaniał się w pas
 **Saude:** Proszę brać tylko to, co zapisano w kopercie. Każdy ma tu swoją rolę, o tak.
 **Don Quixote:** Hola, mościa pani! W mej kopercie napisano ‘sprzątaczka’ - zaszła tu chyba jakowaś pomyłka!
 **Gregor:** Dobra, wszystko pięknie… ale czym zamierzacie za to zapłacić?
-**Effie:** Co za brak klasy, martwić się budżetem. Tą ‘Czarną Kartą’ zapłacisz za wszystko.
+**Effie:** Co za brak klasy, martwić się budżetem. Tą ‘Black Card’ zapłacisz za wszystko.
 **Rodion:** Dante! Co to ma znaczyć? Mówiłeś, że na wołowinę najwyższej klasy nie starczy w budżecie!
 **Faust:** A więc plotki, że działy z ponadprzeciętnymi wynikami dostają od firmy karty bez limitu, były prawdziwe.
-Podczas gdy wszyscy kipieli oburzeniem na widok Czarnej Karty…
+Podczas gdy wszyscy kipieli oburzeniem na widok Black Card…
 z zewnątrz dobiegł donośny głos.
 **Tingtangowiec z wiejskim akcentem** (*Gang Tingtang*): Ej, dziadu! To ino ja pamiętam, że dziś mija termin opłaty za miejsce?
 Do lombardu wkroczył ktoś, kto już na pierwszy rzut oka wyglądał na członka jakiejś bezwzględnej bandy.
@@ -779,13 +779,13 @@ I tak, w żałosnym stylu, weszliśmy na drugi poziom.
 #### Kasyno - poziom 2
 
 **Faust:** Atmosfera się zmieniła. Wygląda na to, że poziom 2 kontroluje inna organizacja.
-**Mariachi Alegre** (*Los Mariachis*): Ej, wy! Co macie takie skwaszone gęby?
-**Mariachi Alegre:** Nie znacie zasad na tym poziomie? Jak już musicie łazić z ponurą miną, to chociaż zasłońcie ją kapeluszem!
+**Wesoły mariachi** (*Los Mariachis*): Ej, wy! Co macie takie skwaszone gęby?
+**Wesoły mariachi:** Nie znacie zasad na tym poziomie? Jak już musicie łazić z ponurą miną, to chociaż zasłońcie ją kapeluszem!
 **Ryōshū:** Czemu gadając, gapisz się na mnie? Chcesz U.K.?
-**Mariachi Alegre:** Co to jest U.K.?!
+**Wesoły mariachi:** Co to jest U.K.?!
 **Ryōshū:** Ukręcę kark. Tyle znaczy.
 **Dante:** Ryōshū… może zamiast od razu wszczynać bójkę…
-**Mariachi Alegre:** Ej, nie, czekaj. Z tym tu jest gorzej. Co ci robi za oczy, wskazówka godzinowa czy minutowa?
+**Wesoły mariachi:** Ej, nie, czekaj. Z tym tu jest gorzej. Co ci robi za oczy, wskazówka godzinowa czy minutowa?
 **Dante:** …Ryōshū, gotowa?
 **Ryōshū:** Oczywiście. Dante.
 
@@ -801,25 +801,25 @@ I tak, w żałosnym stylu, weszliśmy na drugi poziom.
 
 **Szlochający gość kasyna** (*Kasyno J Corp.*): Aaa!!! Nie!!!
 **Szlochający gość kasyna:** Znowu wszystko poszło, cholera! Który to już raz?
-**Mariachi Alegre** (*Los Mariachis*): Hej, hej, chwila przerwy! Trzeba się zająć klientem!
-**Mariachi Alegre:** Drogi gościu, nie zapomnieliśmy chyba o zasadach?
+**Wesoły mariachi** (*Los Mariachis*): Hej, hej, chwila przerwy! Trzeba się zająć klientem!
+**Wesoły mariachi:** Drogi gościu, nie zapomnieliśmy chyba o zasadach?
 **Szlochający gość kasyna:** A-ale… to były wszystkie moje oszczędności…
-**Mariachi Alegre:** Jeśli dalej będziemy psuć nastrój, możemy urządzić imprezę z gościem w roli piniaty.
+**Wesoły mariachi:** Jeśli dalej będziemy psuć nastrój, możemy urządzić imprezę z gościem w roli piniaty.
 **Gregor:** (Ej, a co to za impreza z piniatą?)
 **Dante:** Nie wiem i nie chcę wiedzieć…
 Szlochający gość, któremu ta uprzejma groźba napędziła widać niemało strachu, wstał od stołu.
 Wziął od pracownika marakasy i…
 …zaczął tańczyć. Wciąż szlochając…
 **Heathcliff:** A to znowu co…?
-**Mariachi Vivaz** (*Los Mariachis*): Na poziomie, który trzyma nasza paczka, obowiązuje zasada, której trzeba bezwzględnie przestrzegać.
-**Mariachi Vivaz:** Hazard jest wyłącznie dla zabawy, dlatego każdy smutek i każdy ból trzeba wysublimować w taniec.
+**Żwawy mariachi** (*Los Mariachis*): Na poziomie, który trzyma nasza paczka, obowiązuje zasada, której trzeba bezwzględnie przestrzegać.
+**Żwawy mariachi:** Hazard jest wyłącznie dla zabawy, dlatego każdy smutek i każdy ból trzeba wysublimować w taniec.
 **Don Quixote:** Jeśli o taniec idzie, jam gotowa dać wam lekcję!
 Okazali się jednak surowsi, niż na to wyglądali.
-**Mariachi Alegre:** Ta się nie nada.
-**Mariachi Vivaz:** W jej ruchach nie ma szczerości.
+**Wesoły mariachi:** Ta się nie nada.
+**Żwawy mariachi:** W jej ruchach nie ma szczerości.
 **Don Quixote:** Cóż to ma znaczyć?!
-**Mariachi Alegre:** Taniec to okno duszy.
-**Mariachi Vivaz:** Bez czystego, przejrzystego serca nic nie traci sensu tak jak taniec.
+**Wesoły mariachi:** Taniec to okno duszy.
+**Żwawy mariachi:** Bez czystego, przejrzystego serca nic nie traci sensu tak jak taniec.
 **Don Quixote:** …
 **Don Quixote:** …Wyście, zaiste, nieco nieokrzesani.
 **Effie** (*LCCB*): Coraz trudniej będzie to odkręcić… Co ty robisz, Saude?
@@ -833,7 +833,7 @@ Okazali się jednak surowsi, niż na to wyglądali.
 W takich chwilach utrata pamięci okazywała się doprawdy wyjątkowo poręczną wymówką.
 Rzecz jasna, nie zapomniałem aż tego, czym jest taniec, ale czy musiałem akurat tutaj być szczery?
 **Dante:** Hong Lu, uczyłeś się może kiedyś tańczyć?
-**Hong Lu:** Uczyłem się bian lian, sztuki zmieniania masek, choć nauczycieli miałem niewielu. Tylko trzech. Ale potrzebne są rekwizyty: maski, wachlarze, kosmetyki…
+**Hong Lu:** Uczyłem się sztuki zmieniania masek, choć nauczycieli miałem niewielu. Tylko trzech. Ale potrzebne są rekwizyty: maski, wachlarze, kosmetyki…
 **Dante:** …I skąd mamy to teraz wziąć? Następny.
 **Heathcliff:** No, na balach nadeptałem już na nogi niejednemu nadętemu sztywniakowi.
 **Yi Sang:** Serce moje powiada, że się boi.
@@ -865,18 +865,18 @@ Sinclair wciąż niepewnie spojrzał na Rodion.
 **Rodion:** Źle pytasz, Sinclair.
 **Rodion:** Tylko ty możesz to zrobić.
 Sinclair z powagą skinął głową.
-**Mariachi Alegre** (*Los Mariachis*): Ruch nadgarstka… twarz w zatraceniu… powściągliwy rytm… Doskonałość!
-**Mariachi Vivaz** (*Los Mariachis*): Spokój… a jednak właśnie ten spokój wstrząsa sercem… Ten chłopak coś z siebie wyczytuje…
-**Mariachi Vivaz:** Sublimacja…
-**Mariachi Vivaz:** Ruchem ciała próbuje przezwyciężyć stłumioną w sobie ciemność i ból…!
-**Mariachi Vivaz:** Ooo… iskra ocalała w popiele po wielkim pożarze… rytm rozżarzony tą iskrą… gest zrodzony z tego rytmu… To jak olbrzymie ognisko, które przepłonęło całą noc! I bal o brzasku, na którym wirują w tańcu płatki popiołu!
+**Wesoły mariachi** (*Los Mariachis*): Ruch nadgarstka… twarz w zatraceniu… powściągliwy rytm… Doskonałość!
+**Żwawy mariachi** (*Los Mariachis*): Spokój… a jednak właśnie ten spokój wstrząsa sercem… Ten chłopak coś z siebie wyczytuje…
+**Żwawy mariachi:** Sublimacja…
+**Żwawy mariachi:** Ruchem ciała próbuje przezwyciężyć stłumioną w sobie ciemność i ból…!
+**Żwawy mariachi:** Ooo… iskra ocalała w popiele po wielkim pożarze… rytm rozżarzony tą iskrą… gest zrodzony z tego rytmu… To jak olbrzymie ognisko, które przepłonęło całą noc! I bal o brzasku, na którym wirują w tańcu płatki popiołu!
 **Dante:** Że co.
-**Mariachi Alegre:** Ej, nie chcesz do nas dołączyć? Rośnie z ciebie ktoś wielki.
+**Wesoły mariachi:** Ej, nie chcesz do nas dołączyć? Rośnie z ciebie ktoś wielki.
 **Saude** (*LCCB*): Ten chłopiec jest pracownikiem naszej firmy. Podkupywanie talentów bez zezwolenia to poważne naruszenie prawa, tak się składa.
 Sinclair, jeszcze kilka godzin temu zaliczany do bandy matołów, nim się obejrzał, awansował na firmowy talent.
-**Mariachi Alegre:** Piękny występ. Chcecie się dostać na najwyższe piętro, tak?
-**Mariachi Vivaz:** Idźcie. W pełni na to zasłużyliście.
-**Mariachi Alegre:** Ale z tymi na górze się nie dogadacie. Oni nie mają pojęcia o zabawie.
+**Wesoły mariachi:** Piękny występ. Chcecie się dostać na najwyższe piętro, tak?
+**Żwawy mariachi:** Idźcie. W pełni na to zasłużyliście.
+**Wesoły mariachi:** Ale z tymi na górze się nie dogadacie. Oni nie mają pojęcia o zabawie.
 Sinclair podszedł do nas z miną o wiele lżejszą niż przedtem.
 **Sinclair:** To, co próbowało się ze mnie wyrwać… więc to było właśnie to.
 **Sinclair:** Czemu myślałem, że to będzie takie trudne? Teraz jest mi o wiele lżej na duszy.
@@ -1271,7 +1271,7 @@ Kontenery skończyły pracę, drzwi się otworzyły, a w środku…
 **Chcesz w łeb? Bolaśnie?:** Ale frajda!!!
 **Chcesz w łeb? Bolaśnie?:** A~
 **Chcesz w łeb? Bolaśnie?:** Ale zabawa!!!
-**Chcesz w łeb? Bolaśnie?:** Gra w śmierć!
+**Chcesz w łeb? Bolaśnie?:** The Game of Death!
 **Faust:** …
 **Chcesz w łeb? Bolaśnie?:** Mierć.
 **Chcesz w łeb? Bolaśnie?:** Mierć!!

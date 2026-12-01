@@ -7,10 +7,9 @@
       "origin": "ai"
     },
     "dataList[id=850101].name": {
-      "pl": "Wspomniane Wzmocnione Ciało",
+      "pl": "Zapamiętane wzmocnione ciało",
       "kr_sha256": "c42043f81b57e678cb7af0ae73db1426bc2973dcd2b23d4ec4a73ddd2ab94dcb",
-      "en_sha256": "9c26516d2cb5be823d843fcd9269ba4a1160ad9566591a79a543f458e346f132",
-      "origin": "ai"
+      "en_sha256": "9c26516d2cb5be823d843fcd9269ba4a1160ad9566591a79a543f458e346f132"
     },
     "dataList[id=851001].desc": {
       "pl": "po przegranej w Starciu zyskuje 1 Wrażliwości.",
@@ -19,10 +18,9 @@
       "origin": "ai"
     },
     "dataList[id=851001].name": {
-      "pl": "Przygnębiające Dźwięki",
+      "pl": "Ponure dźwięki",
       "kr_sha256": "a86e8f707b1a93bc42983bb8bcffe166b88649a595dfd767a5321945cd648df0",
-      "en_sha256": "671d912f2bcc144b8a48461c92cff1fe32f1d8783d5ebdca904c5ca7a28ab2ee",
-      "origin": "ai"
+      "en_sha256": "671d912f2bcc144b8a48461c92cff1fe32f1d8783d5ebdca904c5ca7a28ab2ee"
     },
     "dataList[id=851002].desc": {
       "pl": "gdy Część-Oko zostaje zniszczona, wróg z najniższą Poczytalnością traci 35 Poczytalności.",
@@ -31,10 +29,9 @@
       "origin": "ai"
     },
     "dataList[id=851002].name": {
-      "pl": "Niebieska Żywica",
+      "pl": "Niebieska żywica",
       "kr_sha256": "97dc5b03f4e19848af8ff6626d79fbf3b1803ee59ffe873d077fedc32cfb9cf7",
-      "en_sha256": "8b6cc5c5aec54939468d56a4466baaf73d839ee5853552750b1a6d64bb1d7dda",
-      "origin": "ai"
+      "en_sha256": "8b6cc5c5aec54939468d56a4466baaf73d839ee5853552750b1a6d64bb1d7dda"
     },
     "dataList[id=851003].desc": {
       "pl": "na początku tury, jeżeli Część jest zniszczona, zyskuje 3 Wrażliwości.",
@@ -43,10 +40,9 @@
       "origin": "ai"
     },
     "dataList[id=851003].name": {
-      "pl": "Ropiejąca Słabość",
+      "pl": "Ropiejący słaby punkt",
       "kr_sha256": "434504e964dfc840430b4a7fef37b2fd4c1fe82259c77d5a5af1d22b1d3f4c2e",
-      "en_sha256": "3756c19b425e40fff145e8bb3142c59f84f8952fbc8e426fe76dd81dccb90ee6",
-      "origin": "ai"
+      "en_sha256": "3756c19b425e40fff145e8bb3142c59f84f8952fbc8e426fe76dd81dccb90ee6"
     },
     "dataList[id=851901].desc": {
       "pl": "na początku tury, jeżeli ma 10+ Liczników Ładowania, zmienia wzór zachowania.",
@@ -55,10 +51,9 @@
       "origin": "ai"
     },
     "dataList[id=851901].name": {
-      "pl": "Rozpoczęcie Wycieczki po Mieście",
+      "pl": "Start zwiedzania miasteczka",
       "kr_sha256": "ec7a8a55b311a3ffa20ebf5541b9e26bf951b576bbebf5fba6e73dc01d3a5dba",
-      "en_sha256": "d53c75319f0dfe6f2bae8fac70f5bc7f8ca68c286042745aadf9ac94f6888e46",
-      "origin": "ai"
+      "en_sha256": "d53c75319f0dfe6f2bae8fac70f5bc7f8ca68c286042745aadf9ac94f6888e46"
     },
     "dataList[id=852001].desc": {
       "pl": "gdy ta jednostka zostaje pokonana, Kqe-1j-23 otrzymuje 100 obrażeń i w następnej turze przechodzi w stan Przełamania.\npóźniej, do końca walki, traci Umiejętności wykorzystujące ramiona.",
@@ -67,10 +62,9 @@
       "origin": "ai"
     },
     "dataList[id=852001].name": {
-      "pl": "Wykryto Uszkodzenie!",
+      "pl": "Wykryto uszkodzenie!",
       "kr_sha256": "a987750cde8466af1fa7e453c5bb1f8668a4d3f524e1a9099484ff39f9efdd46",
-      "en_sha256": "eb52bb18652d05acdf4d318cb85e93e07f7f173aeb1233d6af01e480d96d51d3",
-      "origin": "ai"
+      "en_sha256": "eb52bb18652d05acdf4d318cb85e93e07f7f173aeb1233d6af01e480d96d51d3"
     },
     "dataList[id=852101].desc": {
       "pl": "na początku tury, jeżeli HP wynosi 60 lub mniej, wchodzi w stan wzmocnienia.",
@@ -81,8 +75,7 @@
     "dataList[id=852101].name": {
       "pl": "Przeciążenie",
       "kr_sha256": "9fd698ba5d34442f097bf678d8a2b0659ab225d585c2727b77b80bc698d341f6",
-      "en_sha256": "3b782428828dd6d141cd5eb1e5ef18bf693db784f3ef6a647e072ab86edf9172",
-      "origin": "ai"
+      "en_sha256": "3b782428828dd6d141cd5eb1e5ef18bf693db784f3ef6a647e072ab86edf9172"
     },
     "dataList[id=852102].desc": {
       "pl": "na początku tury: jeżeli HP jednostki nie jest pełne, przywraca 25% HP (maks. 3 razy; dochodzi do siebie z Przełamania, jeżeli jest Przełamana)",
@@ -91,10 +84,9 @@
       "origin": "ai"
     },
     "dataList[id=852102].name": {
-      "pl": "Wstrzyknięcie Ampułki HP",
+      "pl": "Wstrzyknięcie ampułki HP",
       "kr_sha256": "0f745a282c8b6281e9b9c963a3de10b390d70b87e544648d40deae452065459c",
-      "en_sha256": "1a4e166d6e92dc559535e02e6e96a500b7630104c16081da357029e5a16b0d49",
-      "origin": "ai"
+      "en_sha256": "1a4e166d6e92dc559535e02e6e96a500b7630104c16081da357029e5a16b0d49"
     },
     "dataList[id=852301].desc": {
       "pl": "na początku tury, zyskuje 2 Wzrost Obrażeń i 2 Wrażliwości.",
@@ -103,10 +95,9 @@
       "origin": "ai"
     },
     "dataList[id=852301].name": {
-      "pl": "Przeciążony Pocisk HP",
+      "pl": "Przeciążony pocisk HP",
       "kr_sha256": "633cf47c8ee13788160f974b681dd4be80e77ba49079055b6d0318ddd96c4613",
-      "en_sha256": "b722da730392c954dbe15e1bc0ff836f8382ae8b5fc3881c7473fd560f6da18c",
-      "origin": "ai"
+      "en_sha256": "b722da730392c954dbe15e1bc0ff836f8382ae8b5fc3881c7473fd560f6da18c"
     },
     "dataList[id=852701].desc": {
       "pl": "na początku tury, jeżeli sojusznik jest obecny, zyskuje 10 Ochrony.",
@@ -115,10 +106,9 @@
       "origin": "ai"
     },
     "dataList[id=852701].name": {
-      "pl": "Medytacja",
+      "pl": "Medytacja zen",
       "kr_sha256": "2c7acf59af704efb1cb39009e065a97d62b6d6ed9741e14e51dc32022648f1d5",
-      "en_sha256": "fe8059512243fd7cd6ae039d50038a6859ca35e01bbf1de3cd2f5c6da8697be4",
-      "origin": "ai"
+      "en_sha256": "fe8059512243fd7cd6ae039d50038a6859ca35e01bbf1de3cd2f5c6da8697be4"
     },
     "dataList[id=852702].desc": {
       "pl": "NIE DO OGLĄDANIA ANI PATRZENIA",
@@ -127,10 +117,9 @@
       "origin": "ai"
     },
     "dataList[id=852702].name": {
-      "pl": "ANIKSHANA",
+      "pl": "Nic tu nie ma",
       "kr_sha256": "97a8faf6f9f60c96aa0c7a44df6cde370b0326cadf605b19c8f1549a4cbc9d06",
-      "en_sha256": "1dc9ba0b64a8256b98487d403398a522ff6707ded6e23ad5eaac42c829458144",
-      "origin": "ai"
+      "en_sha256": "1dc9ba0b64a8256b98487d403398a522ff6707ded6e23ad5eaac42c829458144"
     },
     "dataList[id=852703].desc": {
       "pl": "wszystkie jednostki przenoszą 10 Karmy na swoje cele po udanym ataku.\n(+5 za każde starcie.)\nKarma nie jest przenoszona na jednostkę „Forma, Którą Wypełnia Pustka”, dopóki żyją jego sojusznicy.",
@@ -139,10 +128,9 @@
       "origin": "ai"
     },
     "dataList[id=852703].name": {
-      "pl": "Krążąca Karma",
+      "pl": "Krążąca karma",
       "kr_sha256": "656645b28ad534884624cbcacfd29e9602c755e4d963545c9254a17a1eec8dcb",
-      "en_sha256": "c539442eb96381cf3335145048afd81d904a85a732b01387667dbd586768bc67",
-      "origin": "ai"
+      "en_sha256": "c539442eb96381cf3335145048afd81d904a85a732b01387667dbd586768bc67"
     },
     "dataList[id=852704].desc": {
       "pl": "na początku tury, jeżeli Mūrti jest zniszczone, nakłada 30 Karmy i 3 Wrażliwości losowemu innemu sojusznikowi, po czym wchodzi w tryb Anatman (Non-Self).\nw tym stanie zachowanie Anomalii się zmienia, a wszystkie jej ataki celują bez rozróżniania jednostek.",
@@ -151,10 +139,9 @@
       "origin": "ai"
     },
     "dataList[id=852704].name": {
-      "pl": "Anatman",
+      "pl": "Nie-ja",
       "kr_sha256": "6713bb6a43498f1c711b2200d07e35caa9669b8df24dfc11a8fafb85199530e5",
-      "en_sha256": "5eae79f9d6e49ac270afb74fbefc32fb4381edb5e4381d4d290aa03321bd2293",
-      "origin": "ai"
+      "en_sha256": "5eae79f9d6e49ac270afb74fbefc32fb4381edb5e4381d4d290aa03321bd2293"
     },
     "dataList[id=852705].desc": {
       "pl": "za każdym razem, gdy Mūrti odrasta, jej Maks. HP rośnie o 20%.",
@@ -165,8 +152,7 @@
     "dataList[id=852705].name": {
       "pl": "Przemiana",
       "kr_sha256": "d1a537bb70f1b6f2466ca3ff40caa32b2936e2b96cf40a25b4fd00e379fa349f",
-      "en_sha256": "7d8287c6c1beeb7a2df615b328146397b6b2268e3c4a2037dd9abd8064c68ebf",
-      "origin": "ai"
+      "en_sha256": "7d8287c6c1beeb7a2df615b328146397b6b2268e3c4a2037dd9abd8064c68ebf"
     },
     "dataList[id=852706].desc": {
       "pl": "NIE WIDZĘ TU TEKSTU\nNIE SŁYSZĘ TU TEKSTU\nNIE MÓWIĘ TU TEKSTU",
@@ -175,10 +161,9 @@
       "origin": "ai"
     },
     "dataList[id=852706].name": {
-      "pl": "TRZY MĄDRE TEKSTY",
+      "pl": "Nic tu nie ma",
       "kr_sha256": "97a8faf6f9f60c96aa0c7a44df6cde370b0326cadf605b19c8f1549a4cbc9d06",
-      "en_sha256": "c5fee3f5a70cbf5ebbb9df869dfbd75a4ea60a7567744bafcb71d42ad4763258",
-      "origin": "ai"
+      "en_sha256": "c5fee3f5a70cbf5ebbb9df869dfbd75a4ea60a7567744bafcb71d42ad4763258"
     },
     "dataList[id=852707].desc": {
       "pl": "na początku tury, w pełni przywraca HP.",
@@ -187,10 +172,9 @@
       "origin": "ai"
     },
     "dataList[id=852707].name": {
-      "pl": "Bhaishajya",
+      "pl": "Odnowa",
       "kr_sha256": "4e9d481fcca134ca2b1743b591dc8b5d907052a2c9d2759ec352ad9c939eab10",
-      "en_sha256": "a1b9b1be5016a1d567dbb054b94d94acf2d026fe972ad2f1c52fb44c2fb87d03",
-      "origin": "ai"
+      "en_sha256": "a1b9b1be5016a1d567dbb054b94d94acf2d026fe972ad2f1c52fb44c2fb87d03"
     }
   }
 }

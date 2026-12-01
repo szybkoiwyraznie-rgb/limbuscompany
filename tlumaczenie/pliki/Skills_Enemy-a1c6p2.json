@@ -19,10 +19,9 @@
       "origin": "ai"
     },
     "dataList[id=9012801].levelList[level=1].name": {
-      "pl": "Zatrzymanie Naruszycieli",
+      "pl": "Powstrzymanie naruszycieli",
       "kr_sha256": "9e55f544888862e3b2a4bec05233e7d7750d44859dd4cc2a5019c064af5ff78e",
-      "en_sha256": "01890896d22bf43c30c56c88cbddd24b27c1b8088af73cb55966fc0eddb3b57d",
-      "origin": "ai"
+      "en_sha256": "01890896d22bf43c30c56c88cbddd24b27c1b8088af73cb55966fc0eddb3b57d"
     },
     "dataList[id=9012802].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 5 [Laceration]",
@@ -55,10 +54,9 @@
       "origin": "ai"
     },
     "dataList[id=9012802].levelList[level=1].name": {
-      "pl": "Egzekucja Regulaminu",
+      "pl": "Egzekwowanie przepisów",
       "kr_sha256": "6fc04bb386da5bf52be9f2d4a7808e1c6246b8f85c2d9e0b9f102d6de2f5be7e",
-      "en_sha256": "5698c4130a204d7468f2879e6e6e55b02ad30fcaf79c93b2f6131a551b745a51",
-      "origin": "ai"
+      "en_sha256": "5698c4130a204d7468f2879e6e6e55b02ad30fcaf79c93b2f6131a551b745a51"
     },
     "dataList[id=9012803].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] jeżeli cel ma 5+ [Laceration], zadaje dodatkowe obrażenia równe 20% zadanych obrażeń",
@@ -91,10 +89,9 @@
       "origin": "ai"
     },
     "dataList[id=9012803].levelList[level=1].name": {
-      "pl": "Egzekucja Naruszycieli",
+      "pl": "Egzekucja naruszycieli",
       "kr_sha256": "63eb27ece8b17f62807218c39869f5ae57149c369374cd93d07464b40cea0881",
-      "en_sha256": "a1ee9679654838c7dc0cfe697aa51e3ebed416cfc1c57d9ae938db1b61e6e2c4",
-      "origin": "ai"
+      "en_sha256": "a1ee9679654838c7dc0cfe697aa51e3ebed416cfc1c57d9ae938db1b61e6e2c4"
     },
     "dataList[id=9012804].levelList[level=1].desc": {
       "pl": "Koniec tury: jeżeli ta jednostka ma pozostałe HP Tarczy, zyskuje 2 [AttackDmgUp] w następnej turze",
@@ -105,8 +102,7 @@
     "dataList[id=9012804].levelList[level=1].name": {
       "pl": "Garda",
       "kr_sha256": "456870007cfcb4ce80c3be5920075115e875671d71421af5dace6396d9e2cb52",
-      "en_sha256": "c8d3fc567bbcbf384407a4ca279787fdb6e73932155e962e562507acfbf53094",
-      "origin": "ai"
+      "en_sha256": "c8d3fc567bbcbf384407a4ca279787fdb6e73932155e962e562507acfbf53094"
     },
     "dataList[id=9012901].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 2 Licznika [Laceration]",
@@ -127,10 +123,9 @@
       "origin": "ai"
     },
     "dataList[id=9012901].levelList[level=1].name": {
-      "pl": "Utylizacja Naruszycieli",
+      "pl": "Załatwienie naruszycieli",
       "kr_sha256": "41fd47daed6891fa3b71762c5c12ce61355f445302b9d6b9732f43ca7f51712a",
-      "en_sha256": "d7d6447fc8b7cc6a6acbe405a2016820047f1e4bfdcfec165db412773e35a4ca",
-      "origin": "ai"
+      "en_sha256": "d7d6447fc8b7cc6a6acbe405a2016820047f1e4bfdcfec165db412773e35a4ca"
     },
     "dataList[id=9012902].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 2 Licznika [Laceration]",
@@ -163,10 +158,9 @@
       "origin": "ai"
     },
     "dataList[id=9012902].levelList[level=1].name": {
-      "pl": "Wypełnienie Regulaminu",
+      "pl": "Wypełnienie przepisów",
       "kr_sha256": "f999051f8c37fbd5b69eaa1d1e7e8982a1da0b9fa3a415dd3bfd0013356b2553",
-      "en_sha256": "c24e7c598e03265c3b7ceec8d0fde4493238d4699aab151a5fa48f9ffb1a1b8f",
-      "origin": "ai"
+      "en_sha256": "c24e7c598e03265c3b7ceec8d0fde4493238d4699aab151a5fa48f9ffb1a1b8f"
     },
     "dataList[id=9012903].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] jeżeli cel ma 4+ Licznika [Laceration], zadaje dodatkowe obrażenia równe 20% zadanych obrażeń",
@@ -199,10 +193,9 @@
       "origin": "ai"
     },
     "dataList[id=9012903].levelList[level=1].name": {
-      "pl": "Ukaranie Naruszycieli",
+      "pl": "Ukaranie naruszycieli",
       "kr_sha256": "45d6638af9ed5b93f9936cf895be08b5375151df61a239307f416f5dc812fecd",
-      "en_sha256": "dd3b8583a7709de29476c729a5f149ae3755387099b73812a797b621be3659d3",
-      "origin": "ai"
+      "en_sha256": "dd3b8583a7709de29476c729a5f149ae3755387099b73812a797b621be3659d3"
     },
     "dataList[id=9012904].levelList[level=1].desc": {
       "pl": "Koniec tury: jeżeli ta jednostka ma pozostałe HP Tarczy, zyskuje 2 [AttackDmgUp] w następnej turze",
@@ -213,8 +206,7 @@
     "dataList[id=9012904].levelList[level=1].name": {
       "pl": "Garda",
       "kr_sha256": "456870007cfcb4ce80c3be5920075115e875671d71421af5dace6396d9e2cb52",
-      "en_sha256": "c8d3fc567bbcbf384407a4ca279787fdb6e73932155e962e562507acfbf53094",
-      "origin": "ai"
+      "en_sha256": "c8d3fc567bbcbf384407a4ca279787fdb6e73932155e962e562507acfbf53094"
     },
     "dataList[id=9013001].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 5 [Laceration] i 2 Licznika [Laceration]",
@@ -229,10 +221,9 @@
       "origin": "ai"
     },
     "dataList[id=9013001].levelList[level=1].name": {
-      "pl": "Egzekucja Kary",
+      "pl": "Wykonanie kary",
       "kr_sha256": "462042fe187ea8965bd4511c829a99c38764749eb530b757034018667c81c426",
-      "en_sha256": "a4fdec4ce1b5489cf7481268b604dd22e19b370075d16b0eacbe1c137492bb52",
-      "origin": "ai"
+      "en_sha256": "a4fdec4ce1b5489cf7481268b604dd22e19b370075d16b0eacbe1c137492bb52"
     },
     "dataList[id=9013002].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] jeżeli cel ma [Laceration], nakłada 2 [AttackDown] w następnej turze",
@@ -265,10 +256,9 @@
       "origin": "ai"
     },
     "dataList[id=9013002].levelList[level=1].name": {
-      "pl": "Skarcenie Naruszycieli",
+      "pl": "Rozprawa z naruszycielami",
       "kr_sha256": "a982e3a761ca78ef13d07406b7ffd1177383dc0b1a5bbb328531d5d102c33fc0",
-      "en_sha256": "9d0c1282a0bdcd79f24e47ef8688bba9bf64ab2591f8c3f35b11c1f3636773e8",
-      "origin": "ai"
+      "en_sha256": "9d0c1282a0bdcd79f24e47ef8688bba9bf64ab2591f8c3f35b11c1f3636773e8"
     },
     "dataList[id=9013003].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 8 [Laceration]",
@@ -307,10 +297,9 @@
       "origin": "ai"
     },
     "dataList[id=9013003].levelList[level=1].name": {
-      "pl": "Naruszona Klauzula",
+      "pl": "Naruszony przepis",
       "kr_sha256": "7bd063f4256a5ae452a51f938a6bfbaa44c5fcbc69b2403da538c7eb14fca495",
-      "en_sha256": "86368abba0e1d7f4d97d4c1d6aece16b24371dd9df3999e1d3f5bc71278026a2",
-      "origin": "ai"
+      "en_sha256": "86368abba0e1d7f4d97d4c1d6aece16b24371dd9df3999e1d3f5bc71278026a2"
     },
     "dataList[id=9013004].levelList[level=1].desc": {
       "pl": "[OnSucceedEvade] zyskuje 1 [Enhancement] (maks. 1)",
@@ -321,8 +310,7 @@
     "dataList[id=9013004].levelList[level=1].name": {
       "pl": "Unik",
       "kr_sha256": "36ef7ada0ab2d08d5368ed6d46474882fa1cbad2847f0823b82be92924a17c21",
-      "en_sha256": "53e75daf07ad06bd061504213f73a96169e4ef57d29831d888bf4c38187e2824",
-      "origin": "ai"
+      "en_sha256": "53e75daf07ad06bd061504213f73a96169e4ef57d29831d888bf4c38187e2824"
     },
     "dataList[id=9013101].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 3 [Laceration]",
@@ -345,8 +333,7 @@
     "dataList[id=9013101].levelList[level=1].name": {
       "pl": "Szkic",
       "kr_sha256": "786e532c858feded25f807af98b8692a91f16d23fb6dd59166c9375051d597e6",
-      "en_sha256": "0f9b002dd25fed1b628aeb3f38b64df71f0d7a8d586a6aec527895e23ef7b425",
-      "origin": "ai"
+      "en_sha256": "0f9b002dd25fed1b628aeb3f38b64df71f0d7a8d586a6aec527895e23ef7b425"
     },
     "dataList[id=9013102].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 5 [Laceration]",
@@ -385,10 +372,9 @@
       "origin": "ai"
     },
     "dataList[id=9013102].levelList[level=1].name": {
-      "pl": "Pociągnięcie Pędzla",
+      "pl": "Muśnięcie pędzlem",
       "kr_sha256": "d6a5279c4ac5864027135cc11bd7fbb06ea699d26024c7bf544185c4c8f3d5fc",
-      "en_sha256": "7bf9f2fe3bbc27b7133233eaa24c7c41b38f8c77318366284350bb288ba9a1b1",
-      "origin": "ai"
+      "en_sha256": "7bf9f2fe3bbc27b7133233eaa24c7c41b38f8c77318366284350bb288ba9a1b1"
     },
     "dataList[id=9013103].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] jeżeli cel ma 5+ [Laceration], zadaje dodatkowe obrażenia równe 20% zadanych obrażeń",
@@ -433,10 +419,9 @@
       "origin": "ai"
     },
     "dataList[id=9013103].levelList[level=1].name": {
-      "pl": "Krwiste Kropki",
+      "pl": "Krwawy obraz",
       "kr_sha256": "c09d223e5d41cedb6c6a587e7ba12df74eb246673e771a13e1887d6fdd9af539",
-      "en_sha256": "ade3c32063293fb3b66dbb35cbeab967acfcdfb876b6804f8c6baf45d3107315",
-      "origin": "ai"
+      "en_sha256": "ade3c32063293fb3b66dbb35cbeab967acfcdfb876b6804f8c6baf45d3107315"
     },
     "dataList[id=9013104].levelList[level=1].desc": {
       "pl": "Koniec tury: jeżeli ta jednostka ma pozostałe HP Tarczy, zyskuje 3 [AttackDmgUp] w następnej turze",
@@ -447,8 +432,7 @@
     "dataList[id=9013104].levelList[level=1].name": {
       "pl": "Garda",
       "kr_sha256": "456870007cfcb4ce80c3be5920075115e875671d71421af5dace6396d9e2cb52",
-      "en_sha256": "c8d3fc567bbcbf384407a4ca279787fdb6e73932155e962e562507acfbf53094",
-      "origin": "ai"
+      "en_sha256": "c8d3fc567bbcbf384407a4ca279787fdb6e73932155e962e562507acfbf53094"
     },
     "dataList[id=9013201].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 2 Licznika [Laceration]",
@@ -469,10 +453,9 @@
       "origin": "ai"
     },
     "dataList[id=9013201].levelList[level=1].name": {
-      "pl": "Kreska",
+      "pl": "Kontur",
       "kr_sha256": "541f45b70cc042795e4242a62d9939927d013f521234f6310e4ae03e1771e796",
-      "en_sha256": "a8036ccf7cf54fb8eae395be4bf4d64857540a31b2a477b5b28f1d396eec5e59",
-      "origin": "ai"
+      "en_sha256": "a8036ccf7cf54fb8eae395be4bf4d64857540a31b2a477b5b28f1d396eec5e59"
     },
     "dataList[id=9013202].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 2 Licznika [Laceration]",
@@ -513,8 +496,7 @@
     "dataList[id=9013202].levelList[level=1].name": {
       "pl": "Kreska",
       "kr_sha256": "09960031731cf039377de4aafab7e986aee369cff40c7bc1f56e451b15297362",
-      "en_sha256": "1582a13fefaa6db2a7598443ff315e824915ed0dd803b6b92abc4f672e97921d",
-      "origin": "ai"
+      "en_sha256": "1582a13fefaa6db2a7598443ff315e824915ed0dd803b6b92abc4f672e97921d"
     },
     "dataList[id=9013203].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] jeżeli cel ma 4+ Licznika [Laceration], zadaje dodatkowe obrażenia równe 20% zadanych obrażeń",
@@ -559,10 +541,9 @@
       "origin": "ai"
     },
     "dataList[id=9013203].levelList[level=1].name": {
-      "pl": "Podpalenie Krwią",
+      "pl": "Krwawe punkty",
       "kr_sha256": "5525ec90ec38892a545cb7977febd234bb6222ae3fc806d1a90e741e9078228d",
-      "en_sha256": "7eada9af0cc9c808203989394fd8cbdda0386eb378fdf38edaf1713debc3a853",
-      "origin": "ai"
+      "en_sha256": "7eada9af0cc9c808203989394fd8cbdda0386eb378fdf38edaf1713debc3a853"
     },
     "dataList[id=9013204].levelList[level=1].desc": {
       "pl": "Koniec tury: jeżeli ta jednostka ma pozostałe HP Tarczy, zyskuje 3 [AttackDmgUp] w następnej turze",
@@ -573,8 +554,7 @@
     "dataList[id=9013204].levelList[level=1].name": {
       "pl": "Garda",
       "kr_sha256": "456870007cfcb4ce80c3be5920075115e875671d71421af5dace6396d9e2cb52",
-      "en_sha256": "c8d3fc567bbcbf384407a4ca279787fdb6e73932155e962e562507acfbf53094",
-      "origin": "ai"
+      "en_sha256": "c8d3fc567bbcbf384407a4ca279787fdb6e73932155e962e562507acfbf53094"
     },
     "dataList[id=9013301].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 3 [Laceration]",
@@ -601,10 +581,9 @@
       "origin": "ai"
     },
     "dataList[id=9013301].levelList[level=1].name": {
-      "pl": "Kolorowanie",
+      "pl": "Barwienie",
       "kr_sha256": "1a844777e110cc54e607a9785dbc4ac7c4ceb3226597762daa92316dc69a4f61",
-      "en_sha256": "931d37b7a209e7c55ed3929d6ee8ef8eada73ce90a6775a08ae1212c6a772bd6",
-      "origin": "ai"
+      "en_sha256": "931d37b7a209e7c55ed3929d6ee8ef8eada73ce90a6775a08ae1212c6a772bd6"
     },
     "dataList[id=9013302].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] jeżeli cel ma [Laceration], nakłada 2 [AttackDown] w następnej turze",
@@ -643,10 +622,9 @@
       "origin": "ai"
     },
     "dataList[id=9013302].levelList[level=1].name": {
-      "pl": "Krwawy Pointillizm",
+      "pl": "Krwawy pointylizm",
       "kr_sha256": "81ad6f93af4a54819afa59a0f23814384a9506883f82d17f2ec14d475c9b267e",
-      "en_sha256": "25157572eb5522ec273abfe9b5201c0ecf161a82c455940c1c0d055cd9b75a18",
-      "origin": "ai"
+      "en_sha256": "25157572eb5522ec273abfe9b5201c0ecf161a82c455940c1c0d055cd9b75a18"
     },
     "dataList[id=9013303].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 10 [Laceration]",
@@ -673,10 +651,9 @@
       "origin": "ai"
     },
     "dataList[id=9013303].levelList[level=1].name": {
-      "pl": "Puentylizm",
+      "pl": "Kropkowanie",
       "kr_sha256": "f585e7eddd46d1c5cb5abe2820eb6f49eeecf8ec29604e0d24f3598ec8da5852",
-      "en_sha256": "651bf150707ac5740271e8e3391fe623448e72ee0cd07337483420519a89e4e7",
-      "origin": "ai"
+      "en_sha256": "651bf150707ac5740271e8e3391fe623448e72ee0cd07337483420519a89e4e7"
     },
     "dataList[id=9013304].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 2 [DefenseDown]",
@@ -715,10 +692,9 @@
       "origin": "ai"
     },
     "dataList[id=9013304].levelList[level=1].name": {
-      "pl": "Krwistokwiat Doliny",
+      "pl": "Kwiat z kropel krwi",
       "kr_sha256": "d0a08a593a2a2e7e1991fcf80e54bfedec00c7abac4ad26876bf8195277056e6",
-      "en_sha256": "c845c33a74eba2b854caa607aad729dbdb83e2c1c0ca5a8ebcf9b73c4b328cf8",
-      "origin": "ai"
+      "en_sha256": "c845c33a74eba2b854caa607aad729dbdb83e2c1c0ca5a8ebcf9b73c4b328cf8"
     },
     "dataList[id=9013305].levelList[level=1].desc": {
       "pl": "[OnSucceedEvade] zyskuje 1 [Enhancement] (maks. 2)",
@@ -729,8 +705,7 @@
     "dataList[id=9013305].levelList[level=1].name": {
       "pl": "Unik",
       "kr_sha256": "36ef7ada0ab2d08d5368ed6d46474882fa1cbad2847f0823b82be92924a17c21",
-      "en_sha256": "53e75daf07ad06bd061504213f73a96169e4ef57d29831d888bf4c38187e2824",
-      "origin": "ai"
+      "en_sha256": "53e75daf07ad06bd061504213f73a96169e4ef57d29831d888bf4c38187e2824"
     },
     "dataList[id=9013501].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 1 [AttackDown] w następnej turze",
@@ -751,10 +726,9 @@
       "origin": "ai"
     },
     "dataList[id=9013501].levelList[level=1].name": {
-      "pl": "Zwykły Atak 1",
+      "pl": "Zwykły atak 1",
       "kr_sha256": "4a4c9e31748c1b50482be2d045023788ba8173ce471bd66b27394eed88151c5a",
-      "en_sha256": "204f1f419fe48b833a6e03a7994e955f3ea653138fb0b7b2e8d663f21e6451b9",
-      "origin": "ai"
+      "en_sha256": "204f1f419fe48b833a6e03a7994e955f3ea653138fb0b7b2e8d663f21e6451b9"
     },
     "dataList[id=9013502].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 1 [HitResistDown]",
@@ -781,10 +755,9 @@
       "origin": "ai"
     },
     "dataList[id=9013502].levelList[level=1].name": {
-      "pl": "Zwykły Atak 2",
+      "pl": "Zwykły atak 2",
       "kr_sha256": "b618cb66d342a217bf2e37c39ba4d71daac5774f79769d5b1f285c564692e758",
-      "en_sha256": "aa7eda13a43aeb3c261859c656491e21889ac143243ae4f054889c5339bde2c0",
-      "origin": "ai"
+      "en_sha256": "aa7eda13a43aeb3c261859c656491e21889ac143243ae4f054889c5339bde2c0"
     },
     "dataList[id=9013503].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 1 [Vulnerable]",
@@ -841,10 +814,9 @@
       "origin": "ai"
     },
     "dataList[id=9013503].levelList[level=1].name": {
-      "pl": "Zwykły Atak 3",
+      "pl": "Zwykły atak 3",
       "kr_sha256": "37fa4957551bff6b79b213b5934a251d6a0607186efbcb881aa6eaf4fd9af4e2",
-      "en_sha256": "c864ebbb448a7a6be5e6d41907dad1f1f89da6a052ded7cfa26882f06d4b9cf4",
-      "origin": "ai"
+      "en_sha256": "c864ebbb448a7a6be5e6d41907dad1f1f89da6a052ded7cfa26882f06d4b9cf4"
     },
     "dataList[id=9013504].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 1 [Vulnerable]",
@@ -883,10 +855,9 @@
       "origin": "ai"
     },
     "dataList[id=9013504].levelList[level=1].name": {
-      "pl": "Zwykły Atak 4",
+      "pl": "Zwykły atak 4",
       "kr_sha256": "039a4dea0a74ca06c7f6b84a86d94d1766da103f528870054043a01e33eb1486",
-      "en_sha256": "6a79c8d35713c0b3b21d56383e60e7fee07aa749031374e8595f385897b22859",
-      "origin": "ai"
+      "en_sha256": "6a79c8d35713c0b3b21d56383e60e7fee07aa749031374e8595f385897b22859"
     },
     "dataList[id=9013505].levelList[level=1].desc": {
       "pl": "jeżeli cel ma [Vulnerable], Moc Bazowa +1",
@@ -897,8 +868,7 @@
     "dataList[id=9013505].levelList[level=1].name": {
       "pl": "Kontra",
       "kr_sha256": "3690acde30b8feb284afac918def49647698c65cc98ef2849e7bad69341fec13",
-      "en_sha256": "a78cfdf4acfc294235d591aeb71a207048d6733d3019b68d69647b8c55d45d33",
-      "origin": "ai"
+      "en_sha256": "a78cfdf4acfc294235d591aeb71a207048d6733d3019b68d69647b8c55d45d33"
     },
     "dataList[id=9101501].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] zyskuje 1 [AttackUp] w następnej turze",
@@ -913,10 +883,9 @@
       "origin": "ai"
     },
     "dataList[id=9101501].levelList[level=1].name": {
-      "pl": "Zwyndy dno...!",
+      "pl": "Hołota…!",
       "kr_sha256": "2b74c20c41aeed2c25696c003ad11875dde43910d2423749fb6b21f691de9eae",
-      "en_sha256": "3ebad81afeceb280a82a0ff2e62107ea4301485e1204e0b4fea0d18ee25a4586",
-      "origin": "ai"
+      "en_sha256": "3ebad81afeceb280a82a0ff2e62107ea4301485e1204e0b4fea0d18ee25a4586"
     },
     "dataList[id=9101502].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] jeżeli cel ma [AttackDown], zadaje dodatkowe obrażenia Uderzeniem równe 20% zadanych obrażeń",
@@ -937,10 +906,9 @@
       "origin": "ai"
     },
     "dataList[id=9101502].levelList[level=1].name": {
-      "pl": "Usuwam Cię",
+      "pl": "Usunę cię",
       "kr_sha256": "652568722d33b12fd841b04c3c210727bb7a8f9585e518531f38ef178f95a347",
-      "en_sha256": "15c7ba87e9c204abf6a91e9794da01237eb6b0f222c6e59571053716ac3cc2b6",
-      "origin": "ai"
+      "en_sha256": "15c7ba87e9c204abf6a91e9794da01237eb6b0f222c6e59571053716ac3cc2b6"
     },
     "dataList[id=9101503].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] przywraca 4 SP",
@@ -967,10 +935,9 @@
       "origin": "ai"
     },
     "dataList[id=9101503].levelList[level=1].name": {
-      "pl": "Trzeba Dopasować Guziki",
+      "pl": "Trzeba dopiąć guziki",
       "kr_sha256": "8d8ce94a25e1298d89a39c15ae1f238a031fbb23319b87f643eeceb3898cbe0d",
-      "en_sha256": "33b75ab5ee21f399f51faad0bd9524f115d94aa18b3a0a809c28ea988293eebf",
-      "origin": "ai"
+      "en_sha256": "33b75ab5ee21f399f51faad0bd9524f115d94aa18b3a0a809c28ea988293eebf"
     },
     "dataList[id=9101504].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 1 [Vulnerable]",
@@ -1009,10 +976,9 @@
       "origin": "ai"
     },
     "dataList[id=9101504].levelList[level=1].name": {
-      "pl": "Zgniotę Was",
+      "pl": "Zmiażdżę cię",
       "kr_sha256": "2e3140ee3fcb86c88ca7cc0e00315c6f7c0fae282369721efb9ab10eb799ad89",
-      "en_sha256": "9fc46afe6e2c7f7b04a0b9873d7b79761844e29dc476914f808c056ffa467d9c",
-      "origin": "ai"
+      "en_sha256": "9fc46afe6e2c7f7b04a0b9873d7b79761844e29dc476914f808c056ffa467d9c"
     },
     "dataList[id=9101505].levelList[level=1].desc": {
       "pl": "[StartBattle] zyskuje dodatkowo 20 HP Tarczy za każdego innego żyjącego sojusznika.",
@@ -1023,8 +989,7 @@
     "dataList[id=9101505].levelList[level=1].name": {
       "pl": "Garda",
       "kr_sha256": "456870007cfcb4ce80c3be5920075115e875671d71421af5dace6396d9e2cb52",
-      "en_sha256": "c8d3fc567bbcbf384407a4ca279787fdb6e73932155e962e562507acfbf53094",
-      "origin": "ai"
+      "en_sha256": "c8d3fc567bbcbf384407a4ca279787fdb6e73932155e962e562507acfbf53094"
     },
     "dataList[id=9101601].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 3 Licznika [Burst]",
@@ -1039,10 +1004,9 @@
       "origin": "ai"
     },
     "dataList[id=9101601].levelList[level=1].name": {
-      "pl": "Cios Kijem",
+      "pl": "Cios kijem",
       "kr_sha256": "cc5219e563e3a17d8788a93b1210464eb1c7b98c913f5dfe27ea51730b5c7c29",
-      "en_sha256": "c8221b191fd246a3530e654d9b2e412880ec37064a758a3e8eb165982638bb28",
-      "origin": "ai"
+      "en_sha256": "c8221b191fd246a3530e654d9b2e412880ec37064a758a3e8eb165982638bb28"
     },
     "dataList[id=9101602].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 3 Licznika [Burst]",
@@ -1075,10 +1039,9 @@
       "origin": "ai"
     },
     "dataList[id=9101602].levelList[level=1].name": {
-      "pl": "Roztrzaskanie",
+      "pl": "Przyłożenie z góry",
       "kr_sha256": "8585ce52ee1a4c51fec409d539ec62ea14d1c4e2baf5dd4d23ad97da74874794",
-      "en_sha256": "d677cbad6cb2bced3cb2a3121e21deb9e5d3247690c2c2874aa7c63fa88ebccd",
-      "origin": "ai"
+      "en_sha256": "d677cbad6cb2bced3cb2a3121e21deb9e5d3247690c2c2874aa7c63fa88ebccd"
     },
     "dataList[id=9101603].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttackHead] następna Moneta ma Moc +1",
@@ -1111,10 +1074,9 @@
       "origin": "ai"
     },
     "dataList[id=9101603].levelList[level=1].name": {
-      "pl": "Zryw",
+      "pl": "Wyładowanie złości",
       "kr_sha256": "320ae4808971d1b5e6c14753360d36bb9ab97e65446741e74f12a3aaf0d4c151",
-      "en_sha256": "6eff9b83d41eaaea2306eb0a71526b9a937f2c14ba234b2da2ca318ab7937619",
-      "origin": "ai"
+      "en_sha256": "6eff9b83d41eaaea2306eb0a71526b9a937f2c14ba234b2da2ca318ab7937619"
     },
     "dataList[id=9101604].levelList[level=1].desc": {
       "pl": "[WhenUse] zyskuje 1 [Enhancement] w następnej turze",
@@ -1125,8 +1087,7 @@
     "dataList[id=9101604].levelList[level=1].name": {
       "pl": "Garda",
       "kr_sha256": "456870007cfcb4ce80c3be5920075115e875671d71421af5dace6396d9e2cb52",
-      "en_sha256": "c8d3fc567bbcbf384407a4ca279787fdb6e73932155e962e562507acfbf53094",
-      "origin": "ai"
+      "en_sha256": "c8d3fc567bbcbf384407a4ca279787fdb6e73932155e962e562507acfbf53094"
     },
     "dataList[id=9101605].levelList[level=1].desc": {
       "pl": "[WhenUse] zyskuje 1 [Enhancement] w następnej turze",
@@ -1137,8 +1098,7 @@
     "dataList[id=9101605].levelList[level=1].name": {
       "pl": "Kontra",
       "kr_sha256": "3690acde30b8feb284afac918def49647698c65cc98ef2849e7bad69341fec13",
-      "en_sha256": "a78cfdf4acfc294235d591aeb71a207048d6733d3019b68d69647b8c55d45d33",
-      "origin": "ai"
+      "en_sha256": "a78cfdf4acfc294235d591aeb71a207048d6733d3019b68d69647b8c55d45d33"
     }
   }
 }

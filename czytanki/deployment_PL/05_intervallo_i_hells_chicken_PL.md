@@ -4,11 +4,11 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 ## Część: Część `91-3`
 
-### Etap 1 · Atak kurczaków
+### Etap 1 · Chicken Attack
 
-- **Fala 1:** Skonfundowany Strażnik Punktu Kontrolnego K Corp. ×4 (poz. 28)
+- **Fala 1:** Skołowany ochroniarz punktu kontrolnego K Corp. ×4 (poz. 28)
 
-#### Skonfundowany Strażnik Punktu Kontrolnego K Corp.
+#### Skołowany ochroniarz punktu kontrolnego K Corp.
 
 *Wystąpienia w tej części: ×16 w 8 spotkaniach (poz. 25, 28).*
 
@@ -28,19 +28,19 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Opis:* Zwykły Wróg
 
-##### Umiejętność: Skrii (×4)
+##### Umiejętność: Kii (×4)
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Obuch |          2 |         +7 |      1 |    1 |
 
-##### Umiejętność: Skriik (×2)
+##### Umiejętność: Kiiik (×2)
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Obuch |          4 |         +3 |      2 |    1 |
 
-##### Umiejętność: Garda
+##### Umiejętność: Obrona
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -51,13 +51,13 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 - **Pociski HP** — na początku tury przywraca 15 HP
 przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
-### Etap 2 · Atak kurczaków 2
+### Etap 2 · Chicken Attack 2
 
-- **Fala 1:** Skonfundowany Strażnik Punktu Kontrolnego K Corp. ×2 (poz. 28); Przytłoczony Strażnik Punktu Kontrolnego K Corp. ×2 (poz. 28); Oszołomiony Strażnik Punktu Kontrolnego K Corp. ×1 (poz. 28); Przytłoczony Strażnik Punktu Kontrolnego K Corp. ×1 (poz. 28) (wsparcie); Oszołomiony Strażnik Punktu Kontrolnego K Corp. ×1 (poz. 28) (wsparcie); Oślepiony Strażnik Punktu Kontrolnego K Corp. ×1 (poz. 28) (wsparcie); Przytłoczony Strażnik Punktu Kontrolnego K Corp. ×1 (poz. 28) (wsparcie); Oszołomiony Strażnik Punktu Kontrolnego K Corp. ×1 (poz. 28) (wsparcie)
+- **Fala 1:** Skołowany ochroniarz punktu kontrolnego K Corp. ×2 (poz. 28); Zagubiony ochroniarz punktu kontrolnego K Corp. ×2 (poz. 28); Oszołomiony ochroniarz punktu kontrolnego K Corp. ×1 (poz. 28); Zagubiony ochroniarz punktu kontrolnego K Corp. ×1 (poz. 28) (wsparcie); Oszołomiony ochroniarz punktu kontrolnego K Corp. ×1 (poz. 28) (wsparcie); Osłupiały ochroniarz punktu kontrolnego K Corp. ×1 (poz. 28) (wsparcie); Zagubiony ochroniarz punktu kontrolnego K Corp. ×1 (poz. 28) (wsparcie); Oszołomiony ochroniarz punktu kontrolnego K Corp. ×1 (poz. 28) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Skonfundowany Strażnik Punktu Kontrolnego K Corp..*
+*Opis przy wcześniejszym spotkaniu: Skołowany ochroniarz punktu kontrolnego K Corp..*
 
-#### Przytłoczony Strażnik Punktu Kontrolnego K Corp.
+#### Zagubiony ochroniarz punktu kontrolnego K Corp.
 
 *Wystąpienia w tej części: ×14 w 7 spotkaniach (poz. 25, 28) · też jako wsparcie.*
 
@@ -77,19 +77,19 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 *Opis:* Zwykły Wróg
 
-##### Umiejętność: Skriik (×4)
+##### Umiejętność: Kiiik (×4)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Kłucie |          3 |         +9 |      1 |    1 |
 
-##### Umiejętność: Skriiiek (×2)
+##### Umiejętność: Kiiiik (×2)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Obuch |          4 |         +3 |      2 |    1 |
 
-##### Umiejętność: Garda
+##### Umiejętność: Obrona
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -100,7 +100,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 - **Pociski HP** — na początku tury przywraca 15 HP
 przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
-#### Oszołomiony Strażnik Punktu Kontrolnego K Corp.
+#### Oszołomiony ochroniarz punktu kontrolnego K Corp.
 
 *Wystąpienia w tej części: ×13 w 7 spotkaniach (poz. 25, 28) · też jako wsparcie.*
 
@@ -120,19 +120,19 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 *Opis:* Zwykły Wróg
 
-##### Umiejętność: Skrik! (×4)
+##### Umiejętność: Kigik! (×4)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          3 |         +6 |      1 |    1 |
 
-##### Umiejętność: Skiek! (×2)
+##### Umiejętność: Kiik! (×2)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Garda
+##### Umiejętność: Obrona
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -143,7 +143,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 - **Pociski HP** — na początku tury przywraca 15 HP
 przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
-#### Oślepiony Strażnik Punktu Kontrolnego K Corp.
+#### Osłupiały ochroniarz punktu kontrolnego K Corp.
 
 *Wystąpienia w tej części: ×3 w 3 spotkaniach (poz. 25, 28) · też jako wsparcie.*
 
@@ -163,25 +163,25 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 *Opis:* Zwykły Wróg
 
-##### Umiejętność: Skrikiik (×4)
+##### Umiejętność: Kigigiik (×4)
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Obuch |          3 |         +6 |      1 |    1 |
 
-##### Umiejętność: Skrikiik (×2)
+##### Umiejętność: Kigigiik (×2)
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Obuch |          4 |         +6 |      1 |    1 |
 
-##### Umiejętność: Skriikki (×2)
+##### Umiejętność: Kiigigik (×2)
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Obuch |          6 |         +8 |      1 |    1 |
 
-##### Umiejętność: Garda
+##### Umiejętność: Obrona
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -194,9 +194,9 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 ### Etap 3 · Hell’s Chicken
 
-- **Fala 1:** Głowokurczak a.k.a. Bongi ×4 (poz. 28); Głowokurczak a.k.a. Bongi ×1 (poz. 28) (wsparcie); Głowokurczak a.k.a. Bongi (wariant 2) ×1 (poz. 28) (wsparcie); Głowokurczak a.k.a. Bongi ×1 (poz. 28) (wsparcie); Głowokurczak a.k.a. Bongi (wariant 2) ×1 (poz. 28) (wsparcie)
+- **Fala 1:** Rosołek a.k.a. Bongi ×4 (poz. 28); Rosołek a.k.a. Bongi ×1 (poz. 28) (wsparcie); Rosołek a.k.a. Bongi (wariant 2) ×1 (poz. 28) (wsparcie); Rosołek a.k.a. Bongi ×1 (poz. 28) (wsparcie); Rosołek a.k.a. Bongi (wariant 2) ×1 (poz. 28) (wsparcie)
 
-#### Głowokurczak a.k.a. Bongi
+#### Rosołek a.k.a. Bongi
 
 *Wystąpienia w tej części: ×29 w 16 spotkaniach (poz. 25, 28) · też jako wsparcie.*
 
@@ -229,13 +229,13 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          4 |         +7 |      1 |    1 |
 
-##### Umiejętność: Kokokok (×2)
+##### Umiejętność: Kokok (×2)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          4 |         +3 |      2 |    1 |
 
-##### Umiejętność: Kghgh (×2)
+##### Umiejętność: Kghhk (×2)
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -243,9 +243,9 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Bongi Kroczy Dumnie** — na koniec tury, zadaje 3 obrażeń Poczytalności losowemu wrogowi.
+- **Spacerujący kurczak Bongi** — na koniec tury, zadaje 3 obrażeń Poczytalności losowemu wrogowi.
 
-#### Głowokurczak a.k.a. Bongi (wariant 2)
+#### Rosołek a.k.a. Bongi (wariant 2)
 
 *Wystąpienia w tej części: ×33 w 15 spotkaniach (poz. 25, 28) · też jako wsparcie.*
 
@@ -278,13 +278,13 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          4 |         +8 |      1 |    1 |
 
-##### Umiejętność: Kokokook (×2)
+##### Umiejętność: Kokokok (×2)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          4 |         +3 |      2 |    1 |
 
-##### Umiejętność: Khgh (×2)
+##### Umiejętność: Kghk (×2)
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -292,15 +292,15 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Bongi Kroczy Dumnie** — na koniec tury, zadaje 3 obrażeń Poczytalności losowemu wrogowi.
+- **Spacerujący kurczak Bongi** — na koniec tury, zadaje 3 obrażeń Poczytalności losowemu wrogowi.
 
 ### Etap 4 · Hell’s Chicken 2
 
-- **Fala 1:** Głowokurczak a.k.a. Bongi ×2 (poz. 28); Głowokurczak a.k.a. Bongi (wariant 2) ×2 (poz. 28); Głowokurczak a.k.a. Bongi ×1 (poz. 28) (wsparcie); Głowokurczak a.k.a. Bongi (wariant 2) ×1 (poz. 28) (wsparcie); Głowokurczak a.k.a. Bongi (wariant 3) ×1 (poz. 28) (wsparcie); Głowokurczak a.k.a. Bongi (wariant 2) ×1 (poz. 28) (wsparcie); Głowokurczak a.k.a. Bongi (wariant 3) ×1 (poz. 28) (wsparcie)
+- **Fala 1:** Rosołek a.k.a. Bongi ×2 (poz. 28); Rosołek a.k.a. Bongi (wariant 2) ×2 (poz. 28); Rosołek a.k.a. Bongi ×1 (poz. 28) (wsparcie); Rosołek a.k.a. Bongi (wariant 2) ×1 (poz. 28) (wsparcie); Rosołek a.k.a. Bongi (wariant 3) ×1 (poz. 28) (wsparcie); Rosołek a.k.a. Bongi (wariant 2) ×1 (poz. 28) (wsparcie); Rosołek a.k.a. Bongi (wariant 3) ×1 (poz. 28) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Głowokurczak a.k.a. Bongi, Głowokurczak a.k.a. Bongi (wariant 2).*
+*Opis przy wcześniejszym spotkaniu: Rosołek a.k.a. Bongi, Rosołek a.k.a. Bongi (wariant 2).*
 
-#### Głowokurczak a.k.a. Bongi (wariant 3)
+#### Rosołek a.k.a. Bongi (wariant 3)
 
 *Wystąpienia w tej części: ×34 w 15 spotkaniach (poz. 25, 28) · też jako wsparcie.*
 
@@ -327,19 +327,19 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 *Opis:* Część
 
-##### Umiejętność: Khghgh! (×6)
+##### Umiejętność: Kghhk! (×6)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          7 |         +6 |      1 |    1 |
 
-##### Umiejętność: Kokooo! (×2)
+##### Umiejętność: Kghok! (×2)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          4 |         +4 |      2 |    1 |
 
-##### Umiejętność: Krgh! (×2)
+##### Umiejętność: Kghk! (×2)
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -347,14 +347,14 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Bongi Kroczy Dumnie** — na koniec tury, zadaje 3 obrażeń Poczytalności losowemu wrogowi.
+- **Spacerujący kurczak Bongi** — na koniec tury, zadaje 3 obrażeń Poczytalności losowemu wrogowi.
 
 ### Etap 5 · Danie z kurczaka, poproszę
 
-- **Fala 1:** Głowokurczak a.k.a. Bongi ×1 (poz. 28); Głowokurczak a.k.a. Bongi (wariant 2) ×2 (poz. 28); Głowokurczak a.k.a. Bongi (wariant 3) ×2 (poz. 28)
-- **Fala 2:** Tata Bongi ×1 (poz. 28); Głowokurczak a.k.a. Bongi ×1 (poz. 28); Głowokurczak a.k.a. Bongi (wariant 3) ×1 (poz. 28)
+- **Fala 1:** Rosołek a.k.a. Bongi ×1 (poz. 28); Rosołek a.k.a. Bongi (wariant 2) ×2 (poz. 28); Rosołek a.k.a. Bongi (wariant 3) ×2 (poz. 28)
+- **Fala 2:** Tata Bongi ×1 (poz. 28); Rosołek a.k.a. Bongi ×1 (poz. 28); Rosołek a.k.a. Bongi (wariant 3) ×1 (poz. 28)
 
-*Opis przy wcześniejszym spotkaniu: Głowokurczak a.k.a. Bongi, Głowokurczak a.k.a. Bongi (wariant 2), Głowokurczak a.k.a. Bongi (wariant 3).*
+*Opis przy wcześniejszym spotkaniu: Rosołek a.k.a. Bongi, Rosołek a.k.a. Bongi (wariant 2), Rosołek a.k.a. Bongi (wariant 3).*
 
 #### Tata Bongi
 
@@ -383,7 +383,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 *Opis:* Część
 
-##### Kubeł Kurczaka
+##### Kubeł Kurczaków
 
 | Parametr          | Wartość                                                                                                                                            |
 | ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -407,13 +407,13 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Obuch |          5 |         +2 |      4 |    1 |
 
-##### Umiejętność: Kghgh! (×2)
+##### Umiejętność: Kghhk! (×2)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          8 |         +6 |      1 |    1 |
 
-##### Umiejętność: Kghgh… (×2)
+##### Umiejętność: Kghhk… (×2)
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -421,17 +421,17 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Wigorny Kurczak** — na koniec tury, przywraca 5 HP za każdą Raw Chicken w walce.
-- **Kruchy Kurczak** — gdy Część zostaje zniszczona, co turę zyskuje 1 Wrażliwości za każdą Raw Chicken, która padła przed zniszczeniem tej Części.
-- **Potężny Kurczak** — jeżeli Część nie jest zniszczona, co turę zyskuje 1 Wzrost Obrażeń za każdą żywą Raw Chicken.
+- **Szczęśliwy kurczak** — na koniec tury, przywraca 5 HP za każdą Raw Chicken w walce.
+- **Kruchy kurczak** — gdy Część zostaje zniszczona, co turę zyskuje 1 Wrażliwości za każdą Raw Chicken, która padła przed zniszczeniem tej Części.
+- **Silny kurczak** — jeżeli Część nie jest zniszczona, co turę zyskuje 1 Wzrost Obrażeń za każdą żywą Raw Chicken.
 
 ### Etap 6 · Danie z kurczaka, poproszę 2
 
-- **Fala 1:** Głowokurczak a.k.a. Bongi (wariant 2) ×3 (poz. 25); Głowokurczak a.k.a. Bongi (wariant 3) ×1 (poz. 25); Głowokurczak a.k.a. Bongi (wariant 4) ×1 (poz. 25); Głowokurczak a.k.a. Bongi ×1 (poz. 25) (wsparcie); Głowokurczak a.k.a. Bongi (wariant 2) ×1 (poz. 25) (wsparcie); Głowokurczak a.k.a. Bongi (wariant 3) ×1 (poz. 25) (wsparcie); Głowokurczak a.k.a. Bongi (wariant 4) ×1 (poz. 25) (wsparcie); Głowokurczak a.k.a. Bongi (wariant 3) ×1 (poz. 25) (wsparcie)
+- **Fala 1:** Rosołek a.k.a. Bongi (wariant 2) ×3 (poz. 25); Rosołek a.k.a. Bongi (wariant 3) ×1 (poz. 25); Rosołek a.k.a. Bongi (wariant 4) ×1 (poz. 25); Rosołek a.k.a. Bongi ×1 (poz. 25) (wsparcie); Rosołek a.k.a. Bongi (wariant 2) ×1 (poz. 25) (wsparcie); Rosołek a.k.a. Bongi (wariant 3) ×1 (poz. 25) (wsparcie); Rosołek a.k.a. Bongi (wariant 4) ×1 (poz. 25) (wsparcie); Rosołek a.k.a. Bongi (wariant 3) ×1 (poz. 25) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Głowokurczak a.k.a. Bongi (wariant 2), Głowokurczak a.k.a. Bongi (wariant 3), Głowokurczak a.k.a. Bongi.*
+*Opis przy wcześniejszym spotkaniu: Rosołek a.k.a. Bongi (wariant 2), Rosołek a.k.a. Bongi (wariant 3), Rosołek a.k.a. Bongi.*
 
-#### Głowokurczak a.k.a. Bongi (wariant 4)
+#### Rosołek a.k.a. Bongi (wariant 4)
 
 *Wystąpienia w tej części: ×18 w 9 spotkaniach (poz. 25) · też jako wsparcie.*
 
@@ -458,13 +458,13 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 *Opis:* Część
 
-##### Umiejętność: Khgh (×6)
+##### Umiejętność: Kghk (×6)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          7 |         +6 |      1 |    1 |
 
-##### Umiejętność: Khgaaok (×2)
+##### Umiejętność: Kghuuok (×2)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
@@ -478,34 +478,34 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Bongi Kroczy Dumnie** — na koniec tury, zadaje 3 obrażeń Poczytalności losowemu wrogowi.
-- **Bongi Nabiera Krzepy** — na koniec tury, nakłada 2 Wzrost Obrażeń i 2 Ochrony wszystkim sojusznikom w następnej turze.
+- **Spacerujący kurczak Bongi** — na koniec tury, zadaje 3 obrażeń Poczytalności losowemu wrogowi.
+- **Kurczak Bongi nabiera sił** — na koniec tury, nakłada 2 Wzrost Obrażeń i 2 Ochrony wszystkim sojusznikom w następnej turze.
 
-### Etap 7 · Kurczakowy MasterChef
+### Etap 7 · Master Chicken Chef
 
-- **Fala 1:** Głowokurczak a.k.a. Bongi (wariant 3) ×4 (poz. 25); Głowokurczak a.k.a. Bongi (wariant 4) ×1 (poz. 25); Głowokurczak a.k.a. Bongi ×1 (poz. 25) (wsparcie); Głowokurczak a.k.a. Bongi (wariant 3) ×1 (poz. 25) (wsparcie); Głowokurczak a.k.a. Bongi (wariant 4) ×1 (poz. 25) (wsparcie); Głowokurczak a.k.a. Bongi (wariant 3) ×1 (poz. 25) (wsparcie); Głowokurczak a.k.a. Bongi (wariant 4) ×1 (poz. 25) (wsparcie)
+- **Fala 1:** Rosołek a.k.a. Bongi (wariant 3) ×4 (poz. 25); Rosołek a.k.a. Bongi (wariant 4) ×1 (poz. 25); Rosołek a.k.a. Bongi ×1 (poz. 25) (wsparcie); Rosołek a.k.a. Bongi (wariant 3) ×1 (poz. 25) (wsparcie); Rosołek a.k.a. Bongi (wariant 4) ×1 (poz. 25) (wsparcie); Rosołek a.k.a. Bongi (wariant 3) ×1 (poz. 25) (wsparcie); Rosołek a.k.a. Bongi (wariant 4) ×1 (poz. 25) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Głowokurczak a.k.a. Bongi (wariant 3), Głowokurczak a.k.a. Bongi (wariant 4), Głowokurczak a.k.a. Bongi.*
+*Opis przy wcześniejszym spotkaniu: Rosołek a.k.a. Bongi (wariant 3), Rosołek a.k.a. Bongi (wariant 4), Rosołek a.k.a. Bongi.*
 
-### Etap 8 · Kurczakowy MasterChef
+### Etap 8 · Master Chicken Chef
 
-- **Fala 1:** Głowokurczak a.k.a. Bongi ×1 (poz. 25); Głowokurczak a.k.a. Bongi (wariant 2) ×2 (poz. 25); Głowokurczak a.k.a. Bongi (wariant 3) ×1 (poz. 25); Głowokurczak a.k.a. Bongi (wariant 4) ×1 (poz. 25); Głowokurczak a.k.a. Bongi ×1 (poz. 25) (wsparcie); Głowokurczak a.k.a. Bongi (wariant 2) ×1 (poz. 25) (wsparcie); Głowokurczak a.k.a. Bongi (wariant 3) ×1 (poz. 25) (wsparcie); Głowokurczak a.k.a. Bongi (wariant 4) ×1 (poz. 25) (wsparcie); Głowokurczak a.k.a. Bongi (wariant 4) ×1 (poz. 25) (wsparcie)
+- **Fala 1:** Rosołek a.k.a. Bongi ×1 (poz. 25); Rosołek a.k.a. Bongi (wariant 2) ×2 (poz. 25); Rosołek a.k.a. Bongi (wariant 3) ×1 (poz. 25); Rosołek a.k.a. Bongi (wariant 4) ×1 (poz. 25); Rosołek a.k.a. Bongi ×1 (poz. 25) (wsparcie); Rosołek a.k.a. Bongi (wariant 2) ×1 (poz. 25) (wsparcie); Rosołek a.k.a. Bongi (wariant 3) ×1 (poz. 25) (wsparcie); Rosołek a.k.a. Bongi (wariant 4) ×1 (poz. 25) (wsparcie); Rosołek a.k.a. Bongi (wariant 4) ×1 (poz. 25) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Głowokurczak a.k.a. Bongi, Głowokurczak a.k.a. Bongi (wariant 2), Głowokurczak a.k.a. Bongi (wariant 3), Głowokurczak a.k.a. Bongi (wariant 4).*
+*Opis przy wcześniejszym spotkaniu: Rosołek a.k.a. Bongi, Rosołek a.k.a. Bongi (wariant 2), Rosołek a.k.a. Bongi (wariant 3), Rosołek a.k.a. Bongi (wariant 4).*
 
 ### Etap 9 · Głębie właściciela: wersja łagodna
 
-- **Fala 1:** Tata Bongi ×1 (poz. 25); Głowokurczak a.k.a. Bongi (wariant 2) ×1 (poz. 25); Głowokurczak a.k.a. Bongi (wariant 3) ×1 (poz. 25); Głowokurczak a.k.a. Bongi (wariant 4) ×1 (poz. 25); Głowokurczak a.k.a. Bongi ×1 (poz. 25) (wsparcie); Głowokurczak a.k.a. Bongi (wariant 2) ×1 (poz. 25) (wsparcie); Głowokurczak a.k.a. Bongi (wariant 3) ×1 (poz. 25) (wsparcie); Głowokurczak a.k.a. Bongi (wariant 4) ×1 (poz. 25) (wsparcie)
+- **Fala 1:** Tata Bongi ×1 (poz. 25); Rosołek a.k.a. Bongi (wariant 2) ×1 (poz. 25); Rosołek a.k.a. Bongi (wariant 3) ×1 (poz. 25); Rosołek a.k.a. Bongi (wariant 4) ×1 (poz. 25); Rosołek a.k.a. Bongi ×1 (poz. 25) (wsparcie); Rosołek a.k.a. Bongi (wariant 2) ×1 (poz. 25) (wsparcie); Rosołek a.k.a. Bongi (wariant 3) ×1 (poz. 25) (wsparcie); Rosołek a.k.a. Bongi (wariant 4) ×1 (poz. 25) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Tata Bongi, Głowokurczak a.k.a. Bongi (wariant 2), Głowokurczak a.k.a. Bongi (wariant 3), Głowokurczak a.k.a. Bongi (wariant 4), Głowokurczak a.k.a. Bongi.*
+*Opis przy wcześniejszym spotkaniu: Tata Bongi, Rosołek a.k.a. Bongi (wariant 2), Rosołek a.k.a. Bongi (wariant 3), Rosołek a.k.a. Bongi (wariant 4), Rosołek a.k.a. Bongi.*
 
 ### Etap 10 · Głębie właściciela: wersja ostra
 
-- **Fala 1:** Przyprawiony Tata Bongi ×1 (poz. 25); Głowokurczak a.k.a. Bongi (wariant 2) ×1 (poz. 25); Głowokurczak a.k.a. Bongi (wariant 3) ×1 (poz. 25); Głowokurczak a.k.a. Bongi (wariant 4) ×1 (poz. 25); Głowokurczak a.k.a. Bongi ×1 (poz. 25) (wsparcie); Głowokurczak a.k.a. Bongi (wariant 2) ×1 (poz. 25) (wsparcie); Głowokurczak a.k.a. Bongi (wariant 3) ×1 (poz. 25) (wsparcie); Głowokurczak a.k.a. Bongi (wariant 4) ×1 (poz. 25) (wsparcie)
+- **Fala 1:** Ostry Tata Bongi ×1 (poz. 25); Rosołek a.k.a. Bongi (wariant 2) ×1 (poz. 25); Rosołek a.k.a. Bongi (wariant 3) ×1 (poz. 25); Rosołek a.k.a. Bongi (wariant 4) ×1 (poz. 25); Rosołek a.k.a. Bongi ×1 (poz. 25) (wsparcie); Rosołek a.k.a. Bongi (wariant 2) ×1 (poz. 25) (wsparcie); Rosołek a.k.a. Bongi (wariant 3) ×1 (poz. 25) (wsparcie); Rosołek a.k.a. Bongi (wariant 4) ×1 (poz. 25) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Głowokurczak a.k.a. Bongi (wariant 2), Głowokurczak a.k.a. Bongi (wariant 3), Głowokurczak a.k.a. Bongi (wariant 4), Głowokurczak a.k.a. Bongi.*
+*Opis przy wcześniejszym spotkaniu: Rosołek a.k.a. Bongi (wariant 2), Rosołek a.k.a. Bongi (wariant 3), Rosołek a.k.a. Bongi (wariant 4), Rosołek a.k.a. Bongi.*
 
-#### Przyprawiony Tata Bongi
+#### Ostry Tata Bongi
 
 *Wystąpienia w tej części: ×2 w 2 spotkaniach (poz. 25).*
 
@@ -532,7 +532,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 *Opis:* Część
 
-##### Kubeł Kurczaka
+##### Kubeł Kurczaków
 
 | Parametr          | Wartość                                                                                                                                            |
 | ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -556,13 +556,13 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Obuch |          5 |         +2 |      4 |    1 |
 
-##### Umiejętność: Kghgh! (×2)
+##### Umiejętność: Kghhk! (×2)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          8 |         +6 |      1 |    1 |
 
-##### Umiejętność: Kghgh… (×2)
+##### Umiejętność: Kghhk… (×2)
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -570,10 +570,10 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Wigorny Kurczak** — na koniec tury, przywraca 5 HP za każdą Raw Chicken w walce.
-- **Przygnębiony Kurczak** — na koniec tury, zadaje 5 obrażeń Poczytalności wszystkim wrogom za każdą Raw Chicken w walce.
-- **Kruchy Kurczak** — gdy Część zostaje zniszczona, co turę zyskuje 1 Wrażliwości za każdą Raw Chicken, która padła przed zniszczeniem tej Części.
-- **Potężny Kurczak** — jeżeli Część nie jest zniszczona, co turę zyskuje 1 Wzrost Obrażeń za każdą żywą Raw Chicken.
+- **Szczęśliwy kurczak** — na koniec tury, przywraca 5 HP za każdą Raw Chicken w walce.
+- **Przygnębiony kurczak** — na koniec tury, zadaje 5 obrażeń Poczytalności wszystkim wrogom za każdą Raw Chicken w walce.
+- **Kruchy kurczak** — gdy Część zostaje zniszczona, co turę zyskuje 1 Wrażliwości za każdą Raw Chicken, która padła przed zniszczeniem tej Części.
+- **Silny kurczak** — jeżeli Część nie jest zniszczona, co turę zyskuje 1 Wzrost Obrażeń za każdą żywą Raw Chicken.
 
 ### Rozdz. 3.5 — Loch Hell’s Chicken
 
@@ -581,59 +581,59 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 *Walki i wydarzenia lochu wg mapy gry: piętra i sektory po kolei. „Ścieżka i z n” = sektor z kilkoma węzłami do wyboru (gracz wybiera jeden). Wydarzenia — sama narracja z wyborami; walki, które mogą z nich wyniknąć, z falami. Pod każdą walką karty przeciwników, którzy pojawiają się w tej części po raz pierwszy.*
 
-**Wydarzenie · Odnowienie Lochu Hell's Chicken — wybór punktu startowego** (sektor 1) — *Za chrupiącym zapachem*
+**Wydarzenie · Odnowiony loch Hell’s Chicken - wybór punktu startowego** (sektor 1) — *Za chrupiącym zapachem*
 
-Stoimy na wejściu do Lochu Umysłu.
+Punkt startowy lochu wyobrażeń.
 
-W pustej przestrzeni znajdujemy samotny automat.
+W pustej przestrzeni z jakiegoś powodu stoi automat z napojami.
 
-Skąd on ma prąd...?
+Skąd on bierze prąd…?
 
-A poza tym, czemu to dziwne poczucie déjà vu...?
+I skąd to wrażenie, że już to kiedyś widziałem…?
 
-Stojąc przed automatem, widzimy rzędy przycisków.
+Staję przed automatem: rzędy najróżniejszych przycisków.
 
-**Wybór 1:** Przyciskamy jeden z przycisków w górnym rzędzie.
+**Wybór 1:** Nacisnąć jeden z przycisków w górnym rzędzie.
 
-Z automatem, z trzaskiem, wypada podarunek E.G.O.
+Z łoskotem automat wypluł E.G.O Gift.
 
-Na wszelki wypadek przyciskamy też inne przyciski, lecz maszyna już nie odpowiada.
+Na wszelki wypadek nacisnąłem też inne przyciski, ale nic już nie zareagowało.
 
-Wciąż zanurzeni w ostatkach déjà vu, ruszamy dalej.
+Wciąż pogrążony w echu déjà vu, ruszyłem dalej.
 
-**Wybór 2:** Przyciskamy jeden z przycisków w środkowym rzędzie.
+**Wybór 2:** Nacisnąć jeden z przycisków w środkowym rzędzie.
 
-Z automatem, z trzaskiem, wypada podarunek E.G.O.
+Z łoskotem automat wypluł E.G.O Gift.
 
-Na wszelki wypadek przyciskamy też inne przyciski, lecz maszyna już nie odpowiada.
+Na wszelki wypadek nacisnąłem też inne przyciski, ale nic już nie zareagowało.
 
-Wciąż zanurzeni w ostatkach déjà vu, ruszamy dalej.
+Wciąż pogrążony w echu déjà vu, ruszyłem dalej.
 
-**Wybór 3:** Przyciskamy jeden z przycisków w dolnym rzędzie.
+**Wybór 3:** Nacisnąć jeden z przycisków w dolnym rzędzie.
 
-Z automatem, z trzaskiem, wypada podarunek E.G.O.
+Z łoskotem automat wypluł E.G.O Gift.
 
-Na wszelki wypadek przyciskamy też inne przyciski, lecz maszyna już nie odpowiada.
+Na wszelki wypadek nacisnąłem też inne przyciski, ale nic już nie zareagowało.
 
-Wciąż zanurzeni w ostatkach déjà vu, ruszamy dalej.
+Wciąż pogrążony w echu déjà vu, ruszyłem dalej.
 
 **Spotkanie 1 · Walka** (sektor 2; ścieżka 1 z 3) — *Za chrupiącym zapachem*
 
-- **Fala 1:** Skonfundowany Strażnik Punktu Kontrolnego K Corp. ×2 (poz. 25); Przytłoczony Strażnik Punktu Kontrolnego K Corp. ×2 (poz. 25)
+- **Fala 1:** Skołowany ochroniarz punktu kontrolnego K Corp. ×2 (poz. 25); Zagubiony ochroniarz punktu kontrolnego K Corp. ×2 (poz. 25)
 
-*Opis przy wcześniejszym spotkaniu: Skonfundowany Strażnik Punktu Kontrolnego K Corp., Przytłoczony Strażnik Punktu Kontrolnego K Corp..*
+*Opis przy wcześniejszym spotkaniu: Skołowany ochroniarz punktu kontrolnego K Corp., Zagubiony ochroniarz punktu kontrolnego K Corp..*
 
 **Spotkanie 2 · Walka** (sektor 2; ścieżka 2 z 3) — *Za chrupiącym zapachem*
 
-- **Fala 1:** Skonfundowany Strażnik Punktu Kontrolnego K Corp. ×2 (poz. 25); Oszołomiony Strażnik Punktu Kontrolnego K Corp. ×2 (poz. 25)
+- **Fala 1:** Skołowany ochroniarz punktu kontrolnego K Corp. ×2 (poz. 25); Oszołomiony ochroniarz punktu kontrolnego K Corp. ×2 (poz. 25)
 
-*Opis przy wcześniejszym spotkaniu: Skonfundowany Strażnik Punktu Kontrolnego K Corp., Oszołomiony Strażnik Punktu Kontrolnego K Corp..*
+*Opis przy wcześniejszym spotkaniu: Skołowany ochroniarz punktu kontrolnego K Corp., Oszołomiony ochroniarz punktu kontrolnego K Corp..*
 
 **Spotkanie 3 · Walka** (sektor 2; ścieżka 3 z 3) — *Za chrupiącym zapachem*
 
-- **Fala 1:** Przytłoczony Strażnik Punktu Kontrolnego K Corp. ×2 (poz. 25); Oszołomiony Strażnik Punktu Kontrolnego K Corp. ×2 (poz. 25)
+- **Fala 1:** Zagubiony ochroniarz punktu kontrolnego K Corp. ×2 (poz. 25); Oszołomiony ochroniarz punktu kontrolnego K Corp. ×2 (poz. 25)
 
-*Opis przy wcześniejszym spotkaniu: Przytłoczony Strażnik Punktu Kontrolnego K Corp., Oszołomiony Strażnik Punktu Kontrolnego K Corp..*
+*Opis przy wcześniejszym spotkaniu: Zagubiony ochroniarz punktu kontrolnego K Corp., Oszołomiony ochroniarz punktu kontrolnego K Corp..*
 
 **Wydarzenie · Spór o Kurczaka** (sektor 3) — *Za chrupiącym zapachem*
 
@@ -676,9 +676,9 @@ Nie wiedząc, co masz przyrastać, opuściłeś stół z piersią kurczaka.
 
 **Spotkanie 4 · Walka** (sektor 4) — *Za chrupiącym zapachem*
 
-- **Fala 1:** Skonfundowany Strażnik Punktu Kontrolnego K Corp. ×1 (poz. 25); Przytłoczony Strażnik Punktu Kontrolnego K Corp. ×1 (poz. 25); Oszołomiony Strażnik Punktu Kontrolnego K Corp. ×1 (poz. 25); Oślepiony Strażnik Punktu Kontrolnego K Corp. ×1 (poz. 25)
+- **Fala 1:** Skołowany ochroniarz punktu kontrolnego K Corp. ×1 (poz. 25); Zagubiony ochroniarz punktu kontrolnego K Corp. ×1 (poz. 25); Oszołomiony ochroniarz punktu kontrolnego K Corp. ×1 (poz. 25); Osłupiały ochroniarz punktu kontrolnego K Corp. ×1 (poz. 25)
 
-*Opis przy wcześniejszym spotkaniu: Skonfundowany Strażnik Punktu Kontrolnego K Corp., Przytłoczony Strażnik Punktu Kontrolnego K Corp., Oszołomiony Strażnik Punktu Kontrolnego K Corp., Oślepiony Strażnik Punktu Kontrolnego K Corp..*
+*Opis przy wcześniejszym spotkaniu: Skołowany ochroniarz punktu kontrolnego K Corp., Zagubiony ochroniarz punktu kontrolnego K Corp., Oszołomiony ochroniarz punktu kontrolnego K Corp., Osłupiały ochroniarz punktu kontrolnego K Corp..*
 
 **Wydarzenie · Tango Kurzej Namiętności** (sektor 5) — *Za chrupiącym zapachem*
 
@@ -756,33 +756,33 @@ Grzesznik został w konsternacji.
 
 **Spotkanie 5 · Walka z Anomalią** (sektor 6; ścieżka 1 z 3) — *Za chrupiącym zapachem*
 
-- **Fala 1:** Głowokurczak a.k.a. Bongi (wariant 3) ×2 (poz. 25); Głowokurczak a.k.a. Bongi (wariant 2) ×2 (poz. 25)
+- **Fala 1:** Rosołek a.k.a. Bongi (wariant 3) ×2 (poz. 25); Rosołek a.k.a. Bongi (wariant 2) ×2 (poz. 25)
 
-*Opis przy wcześniejszym spotkaniu: Głowokurczak a.k.a. Bongi (wariant 3), Głowokurczak a.k.a. Bongi (wariant 2).*
+*Opis przy wcześniejszym spotkaniu: Rosołek a.k.a. Bongi (wariant 3), Rosołek a.k.a. Bongi (wariant 2).*
 
 **Spotkanie 6 · Walka z Anomalią** (sektor 6; ścieżka 2 z 3) — *Za chrupiącym zapachem*
 
-- **Fala 1:** Głowokurczak a.k.a. Bongi (wariant 3) ×2 (poz. 25); Głowokurczak a.k.a. Bongi ×2 (poz. 25)
+- **Fala 1:** Rosołek a.k.a. Bongi (wariant 3) ×2 (poz. 25); Rosołek a.k.a. Bongi ×2 (poz. 25)
 
-*Opis przy wcześniejszym spotkaniu: Głowokurczak a.k.a. Bongi (wariant 3), Głowokurczak a.k.a. Bongi.*
+*Opis przy wcześniejszym spotkaniu: Rosołek a.k.a. Bongi (wariant 3), Rosołek a.k.a. Bongi.*
 
 **Spotkanie 7 · Walka z Anomalią** (sektor 6; ścieżka 3 z 3) — *Za chrupiącym zapachem*
 
-- **Fala 1:** Głowokurczak a.k.a. Bongi (wariant 2) ×2 (poz. 25); Głowokurczak a.k.a. Bongi ×2 (poz. 25)
+- **Fala 1:** Rosołek a.k.a. Bongi (wariant 2) ×2 (poz. 25); Rosołek a.k.a. Bongi ×2 (poz. 25)
 
-*Opis przy wcześniejszym spotkaniu: Głowokurczak a.k.a. Bongi (wariant 2), Głowokurczak a.k.a. Bongi.*
+*Opis przy wcześniejszym spotkaniu: Rosołek a.k.a. Bongi (wariant 2), Rosołek a.k.a. Bongi.*
 
 **Spotkanie 8 · Trudna walka z Anomalią** (sektor 7) — *Za chrupiącym zapachem*
 
-- **Fala 1:** Głowokurczak a.k.a. Bongi ×1 (poz. 25); Głowokurczak a.k.a. Bongi (wariant 2) ×1 (poz. 25); Głowokurczak a.k.a. Bongi (wariant 3) ×1 (poz. 25); Głowokurczak a.k.a. Bongi (wariant 4) ×1 (poz. 25)
+- **Fala 1:** Rosołek a.k.a. Bongi ×1 (poz. 25); Rosołek a.k.a. Bongi (wariant 2) ×1 (poz. 25); Rosołek a.k.a. Bongi (wariant 3) ×1 (poz. 25); Rosołek a.k.a. Bongi (wariant 4) ×1 (poz. 25)
 
-*Opis przy wcześniejszym spotkaniu: Głowokurczak a.k.a. Bongi, Głowokurczak a.k.a. Bongi (wariant 2), Głowokurczak a.k.a. Bongi (wariant 3), Głowokurczak a.k.a. Bongi (wariant 4).*
+*Opis przy wcześniejszym spotkaniu: Rosołek a.k.a. Bongi, Rosołek a.k.a. Bongi (wariant 2), Rosołek a.k.a. Bongi (wariant 3), Rosołek a.k.a. Bongi (wariant 4).*
 
 **Spotkanie 9 · Walka z bossem** (sektor 8) — *Za chrupiącym zapachem*
 
-- **Fala 1:** Tata Bongi ×1 (poz. 25); Głowokurczak a.k.a. Bongi (wariant 2) ×1 (poz. 25); Głowokurczak a.k.a. Bongi (wariant 3) ×1 (poz. 25); Głowokurczak a.k.a. Bongi (wariant 4) ×1 (poz. 25); Głowokurczak a.k.a. Bongi ×1 (poz. 25) (wsparcie); Głowokurczak a.k.a. Bongi (wariant 2) ×1 (poz. 25) (wsparcie); Głowokurczak a.k.a. Bongi (wariant 3) ×1 (poz. 25) (wsparcie); Głowokurczak a.k.a. Bongi (wariant 4) ×1 (poz. 25) (wsparcie)
+- **Fala 1:** Tata Bongi ×1 (poz. 25); Rosołek a.k.a. Bongi (wariant 2) ×1 (poz. 25); Rosołek a.k.a. Bongi (wariant 3) ×1 (poz. 25); Rosołek a.k.a. Bongi (wariant 4) ×1 (poz. 25); Rosołek a.k.a. Bongi ×1 (poz. 25) (wsparcie); Rosołek a.k.a. Bongi (wariant 2) ×1 (poz. 25) (wsparcie); Rosołek a.k.a. Bongi (wariant 3) ×1 (poz. 25) (wsparcie); Rosołek a.k.a. Bongi (wariant 4) ×1 (poz. 25) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Tata Bongi, Głowokurczak a.k.a. Bongi (wariant 2), Głowokurczak a.k.a. Bongi (wariant 3), Głowokurczak a.k.a. Bongi (wariant 4), Głowokurczak a.k.a. Bongi.*
+*Opis przy wcześniejszym spotkaniu: Tata Bongi, Rosołek a.k.a. Bongi (wariant 2), Rosołek a.k.a. Bongi (wariant 3), Rosołek a.k.a. Bongi (wariant 4), Rosołek a.k.a. Bongi.*
 
 ### Rozdz. 3.5 — Loch Hell’s Chicken (Trudny)
 
@@ -790,59 +790,59 @@ Grzesznik został w konsternacji.
 
 *Walki i wydarzenia lochu wg mapy gry: piętra i sektory po kolei. „Ścieżka i z n” = sektor z kilkoma węzłami do wyboru (gracz wybiera jeden). Wydarzenia — sama narracja z wyborami; walki, które mogą z nich wyniknąć, z falami. Pod każdą walką karty przeciwników, którzy pojawiają się w tej części po raz pierwszy.*
 
-**Wydarzenie · Odnowienie Lochu Hell's Chicken — wybór punktu startowego** (sektor 1) — *Za chrupiącym zapachem*
+**Wydarzenie · Odnowiony loch Hell’s Chicken - wybór punktu startowego** (sektor 1) — *Za chrupiącym zapachem*
 
-Stoimy na wejściu do Lochu Umysłu.
+Punkt startowy lochu wyobrażeń.
 
-W pustej przestrzeni znajdujemy samotny automat.
+W pustej przestrzeni z jakiegoś powodu stoi automat z napojami.
 
-Skąd on ma prąd...?
+Skąd on bierze prąd…?
 
-A poza tym, czemu to dziwne poczucie déjà vu...?
+I skąd to wrażenie, że już to kiedyś widziałem…?
 
-Stojąc przed automatem, widzimy rzędy przycisków.
+Staję przed automatem: rzędy najróżniejszych przycisków.
 
-**Wybór 1:** Przyciskamy jeden z przycisków w górnym rzędzie.
+**Wybór 1:** Nacisnąć jeden z przycisków w górnym rzędzie.
 
-Z automatem, z trzaskiem, wypada podarunek E.G.O.
+Z łoskotem automat wypluł E.G.O Gift.
 
-Na wszelki wypadek przyciskamy też inne przyciski, lecz maszyna już nie odpowiada.
+Na wszelki wypadek nacisnąłem też inne przyciski, ale nic już nie zareagowało.
 
-Wciąż zanurzeni w ostatkach déjà vu, ruszamy dalej.
+Wciąż pogrążony w echu déjà vu, ruszyłem dalej.
 
-**Wybór 2:** Przyciskamy jeden z przycisków w środkowym rzędzie.
+**Wybór 2:** Nacisnąć jeden z przycisków w środkowym rzędzie.
 
-Z automatem, z trzaskiem, wypada podarunek E.G.O.
+Z łoskotem automat wypluł E.G.O Gift.
 
-Na wszelki wypadek przyciskamy też inne przyciski, lecz maszyna już nie odpowiada.
+Na wszelki wypadek nacisnąłem też inne przyciski, ale nic już nie zareagowało.
 
-Wciąż zanurzeni w ostatkach déjà vu, ruszamy dalej.
+Wciąż pogrążony w echu déjà vu, ruszyłem dalej.
 
-**Wybór 3:** Przyciskamy jeden z przycisków w dolnym rzędzie.
+**Wybór 3:** Nacisnąć jeden z przycisków w dolnym rzędzie.
 
-Z automatem, z trzaskiem, wypada podarunek E.G.O.
+Z łoskotem automat wypluł E.G.O Gift.
 
-Na wszelki wypadek przyciskamy też inne przyciski, lecz maszyna już nie odpowiada.
+Na wszelki wypadek nacisnąłem też inne przyciski, ale nic już nie zareagowało.
 
-Wciąż zanurzeni w ostatkach déjà vu, ruszamy dalej.
+Wciąż pogrążony w echu déjà vu, ruszyłem dalej.
 
 **Spotkanie 1 · Walka** (sektor 2; ścieżka 1 z 3) — *Za chrupiącym zapachem*
 
-- **Fala 1:** Skonfundowany Strażnik Punktu Kontrolnego K Corp. ×2 (poz. 25); Przytłoczony Strażnik Punktu Kontrolnego K Corp. ×2 (poz. 25)
+- **Fala 1:** Skołowany ochroniarz punktu kontrolnego K Corp. ×2 (poz. 25); Zagubiony ochroniarz punktu kontrolnego K Corp. ×2 (poz. 25)
 
-*Opis przy wcześniejszym spotkaniu: Skonfundowany Strażnik Punktu Kontrolnego K Corp., Przytłoczony Strażnik Punktu Kontrolnego K Corp..*
+*Opis przy wcześniejszym spotkaniu: Skołowany ochroniarz punktu kontrolnego K Corp., Zagubiony ochroniarz punktu kontrolnego K Corp..*
 
 **Spotkanie 2 · Walka** (sektor 2; ścieżka 2 z 3) — *Za chrupiącym zapachem*
 
-- **Fala 1:** Skonfundowany Strażnik Punktu Kontrolnego K Corp. ×2 (poz. 25); Oszołomiony Strażnik Punktu Kontrolnego K Corp. ×2 (poz. 25)
+- **Fala 1:** Skołowany ochroniarz punktu kontrolnego K Corp. ×2 (poz. 25); Oszołomiony ochroniarz punktu kontrolnego K Corp. ×2 (poz. 25)
 
-*Opis przy wcześniejszym spotkaniu: Skonfundowany Strażnik Punktu Kontrolnego K Corp., Oszołomiony Strażnik Punktu Kontrolnego K Corp..*
+*Opis przy wcześniejszym spotkaniu: Skołowany ochroniarz punktu kontrolnego K Corp., Oszołomiony ochroniarz punktu kontrolnego K Corp..*
 
 **Spotkanie 3 · Walka** (sektor 2; ścieżka 3 z 3) — *Za chrupiącym zapachem*
 
-- **Fala 1:** Przytłoczony Strażnik Punktu Kontrolnego K Corp. ×2 (poz. 25); Oszołomiony Strażnik Punktu Kontrolnego K Corp. ×2 (poz. 25)
+- **Fala 1:** Zagubiony ochroniarz punktu kontrolnego K Corp. ×2 (poz. 25); Oszołomiony ochroniarz punktu kontrolnego K Corp. ×2 (poz. 25)
 
-*Opis przy wcześniejszym spotkaniu: Przytłoczony Strażnik Punktu Kontrolnego K Corp., Oszołomiony Strażnik Punktu Kontrolnego K Corp..*
+*Opis przy wcześniejszym spotkaniu: Zagubiony ochroniarz punktu kontrolnego K Corp., Oszołomiony ochroniarz punktu kontrolnego K Corp..*
 
 **Wydarzenie · Spór o Kurczaka** (sektor 3) — *Za chrupiącym zapachem*
 
@@ -885,9 +885,9 @@ Nie wiedząc, co masz przyrastać, opuściłeś stół z piersią kurczaka.
 
 **Spotkanie 4 · Walka** (sektor 4) — *Za chrupiącym zapachem*
 
-- **Fala 1:** Skonfundowany Strażnik Punktu Kontrolnego K Corp. ×1 (poz. 25); Przytłoczony Strażnik Punktu Kontrolnego K Corp. ×1 (poz. 25); Oszołomiony Strażnik Punktu Kontrolnego K Corp. ×1 (poz. 25); Oślepiony Strażnik Punktu Kontrolnego K Corp. ×1 (poz. 25)
+- **Fala 1:** Skołowany ochroniarz punktu kontrolnego K Corp. ×1 (poz. 25); Zagubiony ochroniarz punktu kontrolnego K Corp. ×1 (poz. 25); Oszołomiony ochroniarz punktu kontrolnego K Corp. ×1 (poz. 25); Osłupiały ochroniarz punktu kontrolnego K Corp. ×1 (poz. 25)
 
-*Opis przy wcześniejszym spotkaniu: Skonfundowany Strażnik Punktu Kontrolnego K Corp., Przytłoczony Strażnik Punktu Kontrolnego K Corp., Oszołomiony Strażnik Punktu Kontrolnego K Corp., Oślepiony Strażnik Punktu Kontrolnego K Corp..*
+*Opis przy wcześniejszym spotkaniu: Skołowany ochroniarz punktu kontrolnego K Corp., Zagubiony ochroniarz punktu kontrolnego K Corp., Oszołomiony ochroniarz punktu kontrolnego K Corp., Osłupiały ochroniarz punktu kontrolnego K Corp..*
 
 **Wydarzenie · Tango Kurzej Namiętności** (sektor 5) — *Za chrupiącym zapachem*
 
@@ -965,30 +965,30 @@ Grzesznik został w konsternacji.
 
 **Spotkanie 5 · Walka z Anomalią** (sektor 6; ścieżka 1 z 3) — *Za chrupiącym zapachem*
 
-- **Fala 1:** Głowokurczak a.k.a. Bongi (wariant 3) ×2 (poz. 25); Głowokurczak a.k.a. Bongi (wariant 2) ×2 (poz. 25)
+- **Fala 1:** Rosołek a.k.a. Bongi (wariant 3) ×2 (poz. 25); Rosołek a.k.a. Bongi (wariant 2) ×2 (poz. 25)
 
-*Opis przy wcześniejszym spotkaniu: Głowokurczak a.k.a. Bongi (wariant 3), Głowokurczak a.k.a. Bongi (wariant 2).*
+*Opis przy wcześniejszym spotkaniu: Rosołek a.k.a. Bongi (wariant 3), Rosołek a.k.a. Bongi (wariant 2).*
 
 **Spotkanie 6 · Walka z Anomalią** (sektor 6; ścieżka 2 z 3) — *Za chrupiącym zapachem*
 
-- **Fala 1:** Głowokurczak a.k.a. Bongi (wariant 3) ×2 (poz. 25); Głowokurczak a.k.a. Bongi ×2 (poz. 25)
+- **Fala 1:** Rosołek a.k.a. Bongi (wariant 3) ×2 (poz. 25); Rosołek a.k.a. Bongi ×2 (poz. 25)
 
-*Opis przy wcześniejszym spotkaniu: Głowokurczak a.k.a. Bongi (wariant 3), Głowokurczak a.k.a. Bongi.*
+*Opis przy wcześniejszym spotkaniu: Rosołek a.k.a. Bongi (wariant 3), Rosołek a.k.a. Bongi.*
 
 **Spotkanie 7 · Walka z Anomalią** (sektor 6; ścieżka 3 z 3) — *Za chrupiącym zapachem*
 
-- **Fala 1:** Głowokurczak a.k.a. Bongi (wariant 2) ×2 (poz. 25); Głowokurczak a.k.a. Bongi ×2 (poz. 25)
+- **Fala 1:** Rosołek a.k.a. Bongi (wariant 2) ×2 (poz. 25); Rosołek a.k.a. Bongi ×2 (poz. 25)
 
-*Opis przy wcześniejszym spotkaniu: Głowokurczak a.k.a. Bongi (wariant 2), Głowokurczak a.k.a. Bongi.*
+*Opis przy wcześniejszym spotkaniu: Rosołek a.k.a. Bongi (wariant 2), Rosołek a.k.a. Bongi.*
 
 **Spotkanie 8 · Trudna walka z Anomalią** (sektor 7) — *Za chrupiącym zapachem*
 
-- **Fala 1:** Głowokurczak a.k.a. Bongi ×1 (poz. 25); Głowokurczak a.k.a. Bongi (wariant 2) ×1 (poz. 25); Głowokurczak a.k.a. Bongi (wariant 3) ×1 (poz. 25); Głowokurczak a.k.a. Bongi (wariant 4) ×1 (poz. 25)
+- **Fala 1:** Rosołek a.k.a. Bongi ×1 (poz. 25); Rosołek a.k.a. Bongi (wariant 2) ×1 (poz. 25); Rosołek a.k.a. Bongi (wariant 3) ×1 (poz. 25); Rosołek a.k.a. Bongi (wariant 4) ×1 (poz. 25)
 
-*Opis przy wcześniejszym spotkaniu: Głowokurczak a.k.a. Bongi, Głowokurczak a.k.a. Bongi (wariant 2), Głowokurczak a.k.a. Bongi (wariant 3), Głowokurczak a.k.a. Bongi (wariant 4).*
+*Opis przy wcześniejszym spotkaniu: Rosołek a.k.a. Bongi, Rosołek a.k.a. Bongi (wariant 2), Rosołek a.k.a. Bongi (wariant 3), Rosołek a.k.a. Bongi (wariant 4).*
 
 **Spotkanie 9 · Walka z bossem** (sektor 8) — *Za chrupiącym zapachem*
 
-- **Fala 1:** Przyprawiony Tata Bongi ×1 (poz. 25); Głowokurczak a.k.a. Bongi (wariant 2) ×1 (poz. 25); Głowokurczak a.k.a. Bongi (wariant 3) ×1 (poz. 25); Głowokurczak a.k.a. Bongi (wariant 4) ×1 (poz. 25); Głowokurczak a.k.a. Bongi ×1 (poz. 25) (wsparcie); Głowokurczak a.k.a. Bongi (wariant 2) ×1 (poz. 25) (wsparcie); Głowokurczak a.k.a. Bongi (wariant 3) ×1 (poz. 25) (wsparcie); Głowokurczak a.k.a. Bongi (wariant 4) ×1 (poz. 25) (wsparcie)
+- **Fala 1:** Ostry Tata Bongi ×1 (poz. 25); Rosołek a.k.a. Bongi (wariant 2) ×1 (poz. 25); Rosołek a.k.a. Bongi (wariant 3) ×1 (poz. 25); Rosołek a.k.a. Bongi (wariant 4) ×1 (poz. 25); Rosołek a.k.a. Bongi ×1 (poz. 25) (wsparcie); Rosołek a.k.a. Bongi (wariant 2) ×1 (poz. 25) (wsparcie); Rosołek a.k.a. Bongi (wariant 3) ×1 (poz. 25) (wsparcie); Rosołek a.k.a. Bongi (wariant 4) ×1 (poz. 25) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Przyprawiony Tata Bongi, Głowokurczak a.k.a. Bongi (wariant 2), Głowokurczak a.k.a. Bongi (wariant 3), Głowokurczak a.k.a. Bongi (wariant 4), Głowokurczak a.k.a. Bongi.*
+*Opis przy wcześniejszym spotkaniu: Ostry Tata Bongi, Rosołek a.k.a. Bongi (wariant 2), Rosołek a.k.a. Bongi (wariant 3), Rosołek a.k.a. Bongi (wariant 4), Rosołek a.k.a. Bongi.*

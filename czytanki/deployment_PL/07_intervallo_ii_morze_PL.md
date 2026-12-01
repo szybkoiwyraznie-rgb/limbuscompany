@@ -6,9 +6,9 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 ### Etap 2 · Złomowisko na Mieliznach
 
-- **Fala 1:** Ostry Krab ×1 (poz. 35); Kolczasty Krab ×1 (poz. 35); Twardy Krab ×1 (poz. 35); Ostry Krab ×1 (poz. 35) (wsparcie); Kolczasty Krab ×1 (poz. 35) (wsparcie); Twardy Krab ×1 (poz. 35) (wsparcie)
+- **Fala 1:** Ostry śmieciokrab ×1 (poz. 35); Kolczasty śmieciokrab ×1 (poz. 35); Twardy śmieciokrab ×1 (poz. 35); Ostry śmieciokrab ×1 (poz. 35) (wsparcie); Kolczasty śmieciokrab ×1 (poz. 35) (wsparcie); Twardy śmieciokrab ×1 (poz. 35) (wsparcie)
 
-#### Ostry Krab
+#### Ostry śmieciokrab
 
 *Wystąpienia w tej części: ×12 w 4 spotkaniach (poz. 35) · też jako wsparcie.*
 
@@ -24,31 +24,31 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Opis:* Zwykły Wróg
 
-##### Umiejętność: Gwah (×3)
+##### Umiejętność: Kłak (×3)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |          2 |         +2 |      2 |    1 |
 
-##### Umiejętność: Pancerne Tarany! (×2)
+##### Umiejętność: Wślizg skorupą! (×2)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Cięcie |          3 |         +6 |      1 |    1 |
 
-##### Umiejętność: Gwaaah!
+##### Umiejętność: Kłaaak!
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |          3 |         +2 |      3 |    1 |
 
-##### Umiejętność: Pienienie
+##### Umiejętność: Piana z pyska
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Obuch |          4 |         +7 |      1 |    2 |
 
-##### Umiejętność: Pustelnik
+##### Umiejętność: Krabi unik
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -56,11 +56,11 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Pasywki:**
 
-- **Świat, w Którym Krab Zjada Kraba** — przy mniej niż 70% HP, wskazuje innego sojusznika z najniższym aktualnym HP.
+- **Krab krabowi wilkiem** — przy mniej niż 70% HP, wskazuje innego sojusznika z najniższym aktualnym HP.
 atakując sojusznika, przywraca HP równe zadanym obrażeniom.
 zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
-#### Kolczasty Krab
+#### Kolczasty śmieciokrab
 
 *Wystąpienia w tej części: ×13 w 4 spotkaniach (poz. 35) · też jako wsparcie.*
 
@@ -76,31 +76,31 @@ zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
 *Opis:* Zwykły Wróg
 
-##### Umiejętność: Gwah (×3)
+##### Umiejętność: Kłak (×3)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |          2 |         +2 |      2 |    1 |
 
-##### Umiejętność: Pancerne Tarany! (×2)
+##### Umiejętność: Wślizg skorupą! (×2)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Kłucie |          3 |         +6 |      1 |    1 |
 
-##### Umiejętność: Gwaaah!
+##### Umiejętność: Kłaaak!
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |          3 |         +2 |      3 |    1 |
 
-##### Umiejętność: Pienienie
+##### Umiejętność: Piana z pyska
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Obuch |          4 |         +7 |      1 |    2 |
 
-##### Umiejętność: Pustelnik
+##### Umiejętność: Krabi unik
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -108,11 +108,11 @@ zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
 **Pasywki:**
 
-- **Świat, w Którym Krab Zjada Kraba** — przy mniej niż 70% HP, wskazuje innego sojusznika z najniższym aktualnym HP.
+- **Krab krabowi wilkiem** — przy mniej niż 70% HP, wskazuje innego sojusznika z najniższym aktualnym HP.
 atakując sojusznika, przywraca HP równe zadanym obrażeniom.
 zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
-#### Twardy Krab
+#### Twardy śmieciokrab
 
 *Wystąpienia w tej części: ×15 w 5 spotkaniach (poz. 35) · też jako wsparcie.*
 
@@ -128,31 +128,31 @@ zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
 *Opis:* Zwykły Wróg
 
-##### Umiejętność: Gwah (×3)
+##### Umiejętność: Kłak (×3)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |          2 |         +2 |      2 |    1 |
 
-##### Umiejętność: Pancerne Tarany! (×2)
+##### Umiejętność: Wślizg skorupą! (×2)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Obuch |          3 |         +6 |      1 |    1 |
 
-##### Umiejętność: Gwaaah!
+##### Umiejętność: Kłaaak!
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |          2 |         +2 |      3 |    1 |
 
-##### Umiejętność: Pienienie
+##### Umiejętność: Piana z pyska
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Obuch |          4 |         +7 |      1 |    2 |
 
-##### Umiejętność: Pustelnik
+##### Umiejętność: Krabi unik
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -160,23 +160,23 @@ zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
 **Pasywki:**
 
-- **Świat, w Którym Krab Zjada Kraba** — przy mniej niż 70% HP, wskazuje innego sojusznika z najniższym aktualnym HP.
+- **Krab krabowi wilkiem** — przy mniej niż 70% HP, wskazuje innego sojusznika z najniższym aktualnym HP.
 atakując sojusznika, przywraca HP równe zadanym obrażeniom.
 zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
 ### Etap 3 · Złomokraby?
 
-- **Fala 1:** Ostry Krab ×2 (poz. 35); Twardy Krab ×1 (poz. 35); Ostry Krab ×1 (poz. 35) (wsparcie); Twardy Krab ×1 (poz. 35) (wsparcie); Ostry Krab ×1 (poz. 35) (wsparcie); Twardy Krab ×1 (poz. 35) (wsparcie)
+- **Fala 1:** Ostry śmieciokrab ×2 (poz. 35); Twardy śmieciokrab ×1 (poz. 35); Ostry śmieciokrab ×1 (poz. 35) (wsparcie); Twardy śmieciokrab ×1 (poz. 35) (wsparcie); Ostry śmieciokrab ×1 (poz. 35) (wsparcie); Twardy śmieciokrab ×1 (poz. 35) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Ostry Krab, Twardy Krab.*
+*Opis przy wcześniejszym spotkaniu: Ostry śmieciokrab, Twardy śmieciokrab.*
 
 ### Etap 5 · Czas Zbierać Złom!
 
-- **Fala 1:** Ostry Krab ×2 (poz. 35); Twardy Krab ×1 (poz. 35); Twardy Krab ×1 (poz. 35) (wsparcie); Twardy Krab ×1 (poz. 35) (wsparcie); Twardy Krab ×1 (poz. 35) (wsparcie); Krab z Pociskami ×1 (poz. 35) (wsparcie)
+- **Fala 1:** Ostry śmieciokrab ×2 (poz. 35); Twardy śmieciokrab ×1 (poz. 35); Twardy śmieciokrab ×1 (poz. 35) (wsparcie); Twardy śmieciokrab ×1 (poz. 35) (wsparcie); Twardy śmieciokrab ×1 (poz. 35) (wsparcie); Śmieciokrab-kanonier ×1 (poz. 35) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Ostry Krab, Twardy Krab.*
+*Opis przy wcześniejszym spotkaniu: Ostry śmieciokrab, Twardy śmieciokrab.*
 
-#### Krab z Pociskami
+#### Śmieciokrab-kanonier
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 35) · też jako wsparcie.*
 
@@ -192,31 +192,31 @@ zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
 *Opis:* Zwykły Wróg
 
-##### Umiejętność: Bęc (×3)
+##### Umiejętność: Walnięcie (×3)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |          3 |         +6 |      1 |    1 |
 
-##### Umiejętność: Bęc Bęc Bęc (×2)
+##### Umiejętność: Walenie (×2)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |          3 |         +2 |      3 |    1 |
 
-##### Umiejętność: Pienienie
+##### Umiejętność: Piana z pyska
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Obuch |          4 |         +3 |      2 |    2 |
 
-##### Umiejętność: Ostrzał Krabiem!
+##### Umiejętność: Wystrzał krabowych flaków!
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Obuch |          5 |         +8 |      1 |    3 |
 
-##### Umiejętność: GUOH!
+##### Umiejętność: KŁOO!
 
 | Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
@@ -224,29 +224,29 @@ zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
 **Pasywki:**
 
-- **Świat, w Którym Krab Zjada Kraba** — przy mniej niż 70% HP, wskazuje innego sojusznika z najniższym aktualnym HP.
+- **Krab krabowi wilkiem** — przy mniej niż 70% HP, wskazuje innego sojusznika z najniższym aktualnym HP.
 atakując sojusznika, przywraca HP równe zadanym obrażeniom.
 zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
 ### Etap 7 · Siatkówka… Plażowa?
 
-- **Fala 1:** Ostry Krab ×2 (poz. 35); Kolczasty Krab ×1 (poz. 35); Ostry Krab ×1 (poz. 35) (wsparcie); Kolczasty Krab ×1 (poz. 35) (wsparcie); Ostry Krab ×1 (poz. 35) (wsparcie); Kolczasty Krab ×1 (poz. 35) (wsparcie)
+- **Fala 1:** Ostry śmieciokrab ×2 (poz. 35); Kolczasty śmieciokrab ×1 (poz. 35); Ostry śmieciokrab ×1 (poz. 35) (wsparcie); Kolczasty śmieciokrab ×1 (poz. 35) (wsparcie); Ostry śmieciokrab ×1 (poz. 35) (wsparcie); Kolczasty śmieciokrab ×1 (poz. 35) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Ostry Krab, Kolczasty Krab.*
+*Opis przy wcześniejszym spotkaniu: Ostry śmieciokrab, Kolczasty śmieciokrab.*
 
 ### Etap 8 · Rozłam
 
-- **Fala 1:** Kolczasty Krab ×2 (poz. 35); Twardy Krab ×2 (poz. 35); Kolczasty Krab ×1 (poz. 35) (wsparcie); Twardy Krab ×1 (poz. 35) (wsparcie); Kolczasty Krab ×1 (poz. 35) (wsparcie); Twardy Krab ×1 (poz. 35) (wsparcie)
+- **Fala 1:** Kolczasty śmieciokrab ×2 (poz. 35); Twardy śmieciokrab ×2 (poz. 35); Kolczasty śmieciokrab ×1 (poz. 35) (wsparcie); Twardy śmieciokrab ×1 (poz. 35) (wsparcie); Kolczasty śmieciokrab ×1 (poz. 35) (wsparcie); Twardy śmieciokrab ×1 (poz. 35) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Kolczasty Krab, Twardy Krab.*
+*Opis przy wcześniejszym spotkaniu: Kolczasty śmieciokrab, Twardy śmieciokrab.*
 
 ### Etap 9 · Czas Zbierać Złom…
 
-- **Fala 1:** Kolczasty Krab ×2 (poz. 35); Twardy Krab ×2 (poz. 35); Kolczasty Krab ×1 (poz. 35) (wsparcie); Kolczasty Krab ×1 (poz. 35) (wsparcie); Krab z Bagnetem ×1 (poz. 35) (wsparcie)
+- **Fala 1:** Kolczasty śmieciokrab ×2 (poz. 35); Twardy śmieciokrab ×2 (poz. 35); Kolczasty śmieciokrab ×1 (poz. 35) (wsparcie); Kolczasty śmieciokrab ×1 (poz. 35) (wsparcie); Śmieciokrab z działobagnetem ×1 (poz. 35) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Kolczasty Krab, Twardy Krab.*
+*Opis przy wcześniejszym spotkaniu: Kolczasty śmieciokrab, Twardy śmieciokrab.*
 
-#### Krab z Bagnetem
+#### Śmieciokrab z działobagnetem
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 35) · też jako wsparcie.*
 
@@ -262,37 +262,37 @@ zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
 *Opis:* Zwykły Wróg
 
-##### Umiejętność: Bęc (×3)
+##### Umiejętność: Walnięcie (×3)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |          3 |         +5 |      1 |    1 |
 
-##### Umiejętność: Bęc Bęc Bęc (×2)
+##### Umiejętność: Walenie (×2)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |          2 |         +2 |      3 |    1 |
 
-##### Umiejętność: Pienienie
+##### Umiejętność: Piana z pyska
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Obuch |          5 |         +3 |      2 |    2 |
 
-##### Umiejętność: Pancerne Tarany!!!
+##### Umiejętność: Wślizg skorupą!!!
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Kłucie |          6 |         +4 |      1 |    1 |
 
-##### Umiejętność: Strzał Wylinki
+##### Umiejętność: Wystrzał ze starej skorupy
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Obuch |          6 |        +10 |      1 |    5 |
 
-##### Umiejętność: GUOH!
+##### Umiejętność: KŁOO!
 
 | Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
@@ -300,18 +300,18 @@ zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
 **Pasywki:**
 
-- **Świat, w Którym Krab Zjada Kraba** — przy mniej niż 70% HP, wskazuje innego sojusznika z najniższym aktualnym HP.
+- **Krab krabowi wilkiem** — przy mniej niż 70% HP, wskazuje innego sojusznika z najniższym aktualnym HP.
 atakując sojusznika, przywraca HP równe zadanym obrażeniom.
 zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
-- **Strzał Zrzuconym Pancerzem** — na początku walki: zyskuje 1 Strzał Zrzuconym Pancerzem
+- **Pocisk ze starej skorupy** — na początku walki: zyskuje 1 Strzał Zrzuconym Pancerzem
 
 ### Etap 11 · Ostatnia Część
 
-- **Fala 1:** Krab z Pociskami (wariant 2) ×1 (poz. 35); Ostry Krab (wariant 2) ×1 (poz. 35); Twardy Krab (wariant 2) ×2 (poz. 35); Ostry Krab (wariant 2) ×1 (poz. 35)
-- **Fala 2:** Krab z Bagnetem (wariant 2) ×1 (poz. 35); Ostry Krab (wariant 2) ×1 (poz. 35); Kolczasty Krab (wariant 2) ×2 (poz. 35); Ostry Krab (wariant 2) ×1 (poz. 35)
-- **Fala 3:** King Krab ×1 (poz. 35); Ostry Krab (wariant 2) ×1 (poz. 35); Kolczasty Krab (wariant 2) ×1 (poz. 35); Twardy Krab (wariant 2) ×1 (poz. 35); Ostry Krab (wariant 2) ×1 (poz. 35) (wsparcie); Kolczasty Krab (wariant 2) ×1 (poz. 35) (wsparcie); Twardy Krab (wariant 2) ×1 (poz. 35) (wsparcie); Krab z Pociskami (wariant 2) ×1 (poz. 35) (wsparcie); Krab z Bagnetem (wariant 2) ×1 (poz. 35) (wsparcie)
+- **Fala 1:** Śmieciokrab-kanonier (wariant 2) ×1 (poz. 35); Ostry śmieciokrab (wariant 2) ×1 (poz. 35); Twardy śmieciokrab (wariant 2) ×2 (poz. 35); Ostry śmieciokrab (wariant 2) ×1 (poz. 35)
+- **Fala 2:** Śmieciokrab z działobagnetem (wariant 2) ×1 (poz. 35); Ostry śmieciokrab (wariant 2) ×1 (poz. 35); Kolczasty śmieciokrab (wariant 2) ×2 (poz. 35); Ostry śmieciokrab (wariant 2) ×1 (poz. 35)
+- **Fala 3:** Król śmieciokrabów ×1 (poz. 35); Ostry śmieciokrab (wariant 2) ×1 (poz. 35); Kolczasty śmieciokrab (wariant 2) ×1 (poz. 35); Twardy śmieciokrab (wariant 2) ×1 (poz. 35); Ostry śmieciokrab (wariant 2) ×1 (poz. 35) (wsparcie); Kolczasty śmieciokrab (wariant 2) ×1 (poz. 35) (wsparcie); Twardy śmieciokrab (wariant 2) ×1 (poz. 35) (wsparcie); Śmieciokrab-kanonier (wariant 2) ×1 (poz. 35) (wsparcie); Śmieciokrab z działobagnetem (wariant 2) ×1 (poz. 35) (wsparcie)
 
-#### Krab z Pociskami (wariant 2)
+#### Śmieciokrab-kanonier (wariant 2)
 
 *Wystąpienia w tej części: ×4 w 2 spotkaniach (poz. 35) · też jako wsparcie.*
 
@@ -338,31 +338,31 @@ zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
 *Opis:* Część
 
-##### Umiejętność: Bęc (×3)
+##### Umiejętność: Walnięcie (×3)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |          3 |         +6 |      1 |    1 |
 
-##### Umiejętność: Bęc Bęc Bęc (×2)
+##### Umiejętność: Walenie (×2)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |          3 |         +2 |      3 |    1 |
 
-##### Umiejętność: Pienienie
+##### Umiejętność: Piana z pyska
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Obuch |          4 |         +3 |      2 |    2 |
 
-##### Umiejętność: Ostrzał Krabiem!
+##### Umiejętność: Wystrzał krabowych flaków!
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Obuch |          5 |         +8 |      1 |    3 |
 
-##### Umiejętność: GUOH!
+##### Umiejętność: KŁOO!
 
 | Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
@@ -370,11 +370,11 @@ zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
 **Pasywki:**
 
-- **Świat, w Którym Krab Zjada Kraba** — przy mniej niż 70% HP, wskazuje innego sojusznika z najniższym aktualnym HP.
+- **Krab krabowi wilkiem** — przy mniej niż 70% HP, wskazuje innego sojusznika z najniższym aktualnym HP.
 atakując sojusznika, przywraca HP równe zadanym obrażeniom.
 zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
-#### Ostry Krab (wariant 2)
+#### Ostry śmieciokrab (wariant 2)
 
 *Wystąpienia w tej części: ×12 w 2 spotkaniach (poz. 35) · też jako wsparcie.*
 
@@ -401,31 +401,31 @@ zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
 *Opis:* Część
 
-##### Umiejętność: Gwah (×3)
+##### Umiejętność: Kłak (×3)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |          2 |         +2 |      2 |    1 |
 
-##### Umiejętność: Pancerne Tarany! (×2)
+##### Umiejętność: Wślizg skorupą! (×2)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Cięcie |          3 |         +6 |      1 |    1 |
 
-##### Umiejętność: Gwaaah!
+##### Umiejętność: Kłaaak!
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |          3 |         +2 |      3 |    1 |
 
-##### Umiejętność: Pienienie
+##### Umiejętność: Piana z pyska
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Obuch |          4 |         +7 |      1 |    2 |
 
-##### Umiejętność: Pustelnik
+##### Umiejętność: Krabi unik
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -433,11 +433,11 @@ zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
 **Pasywki:**
 
-- **Świat, w Którym Krab Zjada Kraba** — przy mniej niż 70% HP, wskazuje innego sojusznika z najniższym aktualnym HP.
+- **Krab krabowi wilkiem** — przy mniej niż 70% HP, wskazuje innego sojusznika z najniższym aktualnym HP.
 atakując sojusznika, przywraca HP równe zadanym obrażeniom.
 zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
-#### Twardy Krab (wariant 2)
+#### Twardy śmieciokrab (wariant 2)
 
 *Wystąpienia w tej części: ×8 w 2 spotkaniach (poz. 35) · też jako wsparcie.*
 
@@ -464,31 +464,31 @@ zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
 *Opis:* Część
 
-##### Umiejętność: Gwah (×3)
+##### Umiejętność: Kłak (×3)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |          2 |         +2 |      2 |    1 |
 
-##### Umiejętność: Pancerne Tarany! (×2)
+##### Umiejętność: Wślizg skorupą! (×2)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Obuch |          3 |         +6 |      1 |    1 |
 
-##### Umiejętność: Gwaaah!
+##### Umiejętność: Kłaaak!
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |          2 |         +2 |      3 |    1 |
 
-##### Umiejętność: Pienienie
+##### Umiejętność: Piana z pyska
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Obuch |          4 |         +7 |      1 |    2 |
 
-##### Umiejętność: Pustelnik
+##### Umiejętność: Krabi unik
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -496,11 +496,11 @@ zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
 **Pasywki:**
 
-- **Świat, w Którym Krab Zjada Kraba** — przy mniej niż 70% HP, wskazuje innego sojusznika z najniższym aktualnym HP.
+- **Krab krabowi wilkiem** — przy mniej niż 70% HP, wskazuje innego sojusznika z najniższym aktualnym HP.
 atakując sojusznika, przywraca HP równe zadanym obrażeniom.
 zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
-#### Krab z Bagnetem (wariant 2)
+#### Śmieciokrab z działobagnetem (wariant 2)
 
 *Wystąpienia w tej części: ×4 w 2 spotkaniach (poz. 35) · też jako wsparcie.*
 
@@ -527,37 +527,37 @@ zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
 *Opis:* Część
 
-##### Umiejętność: Bęc (×3)
+##### Umiejętność: Walnięcie (×3)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |          3 |         +5 |      1 |    1 |
 
-##### Umiejętność: Bęc Bęc Bęc (×2)
+##### Umiejętność: Walenie (×2)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |          2 |         +2 |      3 |    1 |
 
-##### Umiejętność: Pienienie
+##### Umiejętność: Piana z pyska
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Obuch |          5 |         +3 |      2 |    2 |
 
-##### Umiejętność: Pancerne Tarany!!!
+##### Umiejętność: Wślizg skorupą!!!
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Kłucie |          6 |         +4 |      1 |    1 |
 
-##### Umiejętność: Strzał Wylinki
+##### Umiejętność: Wystrzał ze starej skorupy
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Obuch |          6 |        +10 |      1 |    5 |
 
-##### Umiejętność: GUOH!
+##### Umiejętność: KŁOO!
 
 | Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
@@ -565,12 +565,12 @@ zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
 **Pasywki:**
 
-- **Świat, w Którym Krab Zjada Kraba** — przy mniej niż 70% HP, wskazuje innego sojusznika z najniższym aktualnym HP.
+- **Krab krabowi wilkiem** — przy mniej niż 70% HP, wskazuje innego sojusznika z najniższym aktualnym HP.
 atakując sojusznika, przywraca HP równe zadanym obrażeniom.
 zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
-- **Strzał Zrzuconym Pancerzem** — na początku walki: zyskuje 1 Strzał Zrzuconym Pancerzem
+- **Pocisk ze starej skorupy** — na początku walki: zyskuje 1 Strzał Zrzuconym Pancerzem
 
-#### Kolczasty Krab (wariant 2)
+#### Kolczasty śmieciokrab (wariant 2)
 
 *Wystąpienia w tej części: ×8 w 2 spotkaniach (poz. 35) · też jako wsparcie.*
 
@@ -597,31 +597,31 @@ zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
 *Opis:* Część
 
-##### Umiejętność: Gwah (×3)
+##### Umiejętność: Kłak (×3)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |          2 |         +2 |      2 |    1 |
 
-##### Umiejętność: Pancerne Tarany! (×2)
+##### Umiejętność: Wślizg skorupą! (×2)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Kłucie |          3 |         +6 |      1 |    1 |
 
-##### Umiejętność: Gwaaah!
+##### Umiejętność: Kłaaak!
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |          3 |         +2 |      3 |    1 |
 
-##### Umiejętność: Pienienie
+##### Umiejętność: Piana z pyska
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Obuch |          4 |         +7 |      1 |    2 |
 
-##### Umiejętność: Pustelnik
+##### Umiejętność: Krabi unik
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -629,11 +629,11 @@ zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
 **Pasywki:**
 
-- **Świat, w Którym Krab Zjada Kraba** — przy mniej niż 70% HP, wskazuje innego sojusznika z najniższym aktualnym HP.
+- **Krab krabowi wilkiem** — przy mniej niż 70% HP, wskazuje innego sojusznika z najniższym aktualnym HP.
 atakując sojusznika, przywraca HP równe zadanym obrażeniom.
 zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
-#### King Krab
+#### Król śmieciokrabów
 
 *Wystąpienia w tej części: ×2 w 2 spotkaniach (poz. 35).*
 
@@ -672,43 +672,43 @@ zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
 *Opis:* Część
 
-##### Umiejętność: Brutalne Walenie
+##### Umiejętność: Bezładne walenie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |          3 |         +2 |      3 |    1 |
 
-##### Umiejętność: Mocne! Bicie
+##### Umiejętność: Mocno! Walnąć
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |          5 |         +7 |      1 |    3 |
 
-##### Umiejętność: Pienienie
+##### Umiejętność: Piana z pyska
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Obuch |          3 |         +4 |      2 |    5 |
 
-##### Umiejętność: Atak Pancerzem!!!
+##### Umiejętność: Atak skorupą!!!
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Obuch |          5 |        +10 |      1 |    5 |
 
-##### Umiejętność: Krabia Balanga
+##### Umiejętność: Krabowa zadyma
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Obuch |          5 |        +11 |      1 |    5 |
 
-##### Umiejętność: Pancerz z Piany
+##### Umiejętność: Pancerz z piany
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Neutral | obrona: blok |          5 |        +10 |      1 |    1 |
 
-##### Umiejętność: Pancerz z Piany
+##### Umiejętność: Pancerz z piany
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -716,16 +716,16 @@ zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
 **Pasywki:**
 
-- **Awaryjna Dostawa Składników Odżywczych** — gdy ta jednostka zabije swojego sojusznika, przywraca HP równe 5% Maks. HP.
+- **Awaryjne uzupełnienie składników** — gdy ta jednostka zabije swojego sojusznika, przywraca HP równe 5% Maks. HP.
 na koniec tury, jeżeli przywróciła 15% Maks. HP dzięki powyższemu efektowi, odnawia muszlę.
-- **Świat, w Którym Krab Zjada Kraba** — przy mniej niż 70% HP, Umiejętności „Brutalne Walenie”, „Mocne! Bicie” i „Foaming” wskazują innego sojusznika z najniższym aktualnym HP.
+- **Krab krabowi wilkiem** — przy mniej niż 70% HP, Umiejętności „Brutalne Walenie”, „Mocne! Bicie” i „Foaming” wskazują innego sojusznika z najniższym aktualnym HP.
 atakując sojusznika, przywraca HP równe zadanym obrażeniom.
 zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
 ### Etap 12 · Polowanie na Króla Złomokrabów
 
-- **Fala 1:** Krab z Pociskami (wariant 2) ×1 (poz. 35); Ostry Krab (wariant 2) ×1 (poz. 35); Twardy Krab (wariant 2) ×2 (poz. 35); Ostry Krab (wariant 2) ×1 (poz. 35)
-- **Fala 2:** Krab z Bagnetem (wariant 2) ×1 (poz. 35); Ostry Krab (wariant 2) ×1 (poz. 35); Kolczasty Krab (wariant 2) ×2 (poz. 35); Ostry Krab (wariant 2) ×1 (poz. 35)
-- **Fala 3:** King Krab ×1 (poz. 35); Ostry Krab (wariant 2) ×1 (poz. 35); Kolczasty Krab (wariant 2) ×1 (poz. 35); Twardy Krab (wariant 2) ×1 (poz. 35); Ostry Krab (wariant 2) ×1 (poz. 35) (wsparcie); Kolczasty Krab (wariant 2) ×1 (poz. 35) (wsparcie); Twardy Krab (wariant 2) ×1 (poz. 35) (wsparcie); Krab z Pociskami (wariant 2) ×1 (poz. 35) (wsparcie); Krab z Bagnetem (wariant 2) ×1 (poz. 35) (wsparcie)
+- **Fala 1:** Śmieciokrab-kanonier (wariant 2) ×1 (poz. 35); Ostry śmieciokrab (wariant 2) ×1 (poz. 35); Twardy śmieciokrab (wariant 2) ×2 (poz. 35); Ostry śmieciokrab (wariant 2) ×1 (poz. 35)
+- **Fala 2:** Śmieciokrab z działobagnetem (wariant 2) ×1 (poz. 35); Ostry śmieciokrab (wariant 2) ×1 (poz. 35); Kolczasty śmieciokrab (wariant 2) ×2 (poz. 35); Ostry śmieciokrab (wariant 2) ×1 (poz. 35)
+- **Fala 3:** Król śmieciokrabów ×1 (poz. 35); Ostry śmieciokrab (wariant 2) ×1 (poz. 35); Kolczasty śmieciokrab (wariant 2) ×1 (poz. 35); Twardy śmieciokrab (wariant 2) ×1 (poz. 35); Ostry śmieciokrab (wariant 2) ×1 (poz. 35) (wsparcie); Kolczasty śmieciokrab (wariant 2) ×1 (poz. 35) (wsparcie); Twardy śmieciokrab (wariant 2) ×1 (poz. 35) (wsparcie); Śmieciokrab-kanonier (wariant 2) ×1 (poz. 35) (wsparcie); Śmieciokrab z działobagnetem (wariant 2) ×1 (poz. 35) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Krab z Pociskami (wariant 2), Ostry Krab (wariant 2), Twardy Krab (wariant 2), Krab z Bagnetem (wariant 2), Kolczasty Krab (wariant 2), King Krab.*
+*Opis przy wcześniejszym spotkaniu: Śmieciokrab-kanonier (wariant 2), Ostry śmieciokrab (wariant 2), Twardy śmieciokrab (wariant 2), Śmieciokrab z działobagnetem (wariant 2), Kolczasty śmieciokrab (wariant 2), Król śmieciokrabów.*

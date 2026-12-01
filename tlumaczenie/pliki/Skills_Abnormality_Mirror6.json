@@ -31,10 +31,9 @@
       "origin": "ai"
     },
     "dataList[id=117501].levelList[level=1].name": {
-      "pl": "Uparte Ranienie",
+      "pl": "Uporczywe ranienie",
       "kr_sha256": "1c5f5a29b1fa55dfb4cc30805a196e32348f0dc46a63e7ed7b23c38cb1e4bc19",
-      "en_sha256": "6b183876fbbe15facc1fccfbd5a54561244226ff91e54ae33f2c8931febcd523",
-      "origin": "ai"
+      "en_sha256": "6b183876fbbe15facc1fccfbd5a54561244226ff91e54ae33f2c8931febcd523"
     },
     "dataList[id=117502].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada +2 Licznika [Laceration]",
@@ -55,10 +54,9 @@
       "origin": "ai"
     },
     "dataList[id=117502].levelList[level=1].name": {
-      "pl": "Zadanie Rany",
+      "pl": "Zranienie",
       "kr_sha256": "5a2a2d05e673eac3da444d400a10af92b037370829650e69cd179dfebae8de34",
-      "en_sha256": "d65e2bcd794b2834437ee7b9555151145968d2768987fa4670d399f1dab5f119",
-      "origin": "ai"
+      "en_sha256": "d65e2bcd794b2834437ee7b9555151145968d2768987fa4670d399f1dab5f119"
     },
     "dataList[id=117503].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
@@ -85,10 +83,9 @@
       "origin": "ai"
     },
     "dataList[id=117503].levelList[level=1].name": {
-      "pl": "Zwijające się Cierniste Pnącza",
+      "pl": "Zaciskające się ciernie",
       "kr_sha256": "6c558b797e9797d713ea1ce79ad463c004a67ada06516e54563d29c8206bd5bf",
-      "en_sha256": "deb82a92525a79983db9129e5be3c7b1e345a7aac91633632b71acf4e9a04d0f",
-      "origin": "ai"
+      "en_sha256": "deb82a92525a79983db9129e5be3c7b1e345a7aac91633632b71acf4e9a04d0f"
     },
     "dataList[id=117511].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 2 [ScarletTakeDamageUp]",
@@ -109,10 +106,9 @@
       "origin": "ai"
     },
     "dataList[id=117511].levelList[level=1].name": {
-      "pl": "Spragnione Płatki",
+      "pl": "Spragnione płatki",
       "kr_sha256": "4cd4ee702c4b2ef7d0e5ea36bb80f5283a08141a3bee156071da9a4b962b0f2e",
-      "en_sha256": "b44cde96e569e757d6a4cfbaf4cd9a0ec6c7fa2ed8147ce48a8aa6551b7a3399",
-      "origin": "ai"
+      "en_sha256": "b44cde96e569e757d6a4cfbaf4cd9a0ec6c7fa2ed8147ce48a8aa6551b7a3399"
     },
     "dataList[id=117512].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 2 [ScarletTakeDamageUp]",
@@ -133,10 +129,9 @@
       "origin": "ai"
     },
     "dataList[id=117512].levelList[level=1].name": {
-      "pl": "Wybuchające Płatki",
+      "pl": "Wybuchające płatki",
       "kr_sha256": "57361d34e6cb4daac2e04566d96fa7879636e2f3388aab284ebc586a8415a621",
-      "en_sha256": "780ad68b7a6e956b8edfc568d9a21f94a250c283fbe403f5af797b2584807bf6",
-      "origin": "ai"
+      "en_sha256": "780ad68b7a6e956b8edfc568d9a21f94a250c283fbe403f5af797b2584807bf6"
     },
     "dataList[id=117513].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] aktywuje [Laceration] celu 1 raz (zmniejsza Licznik [Laceration] o 1)",
@@ -151,10 +146,9 @@
       "origin": "ai"
     },
     "dataList[id=117513].levelList[level=1].name": {
-      "pl": "Sztorm Kolców",
+      "pl": "Burza kolców",
       "kr_sha256": "cd5c3862374da1a2832e73e833bf3dff36ef79032e0b176022d3349045319a0b",
-      "en_sha256": "a89fb50fce1d02e82039f84843c822824c9e8ff549290a98db9823a6d48be6d7",
-      "origin": "ai"
+      "en_sha256": "a89fb50fce1d02e82039f84843c822824c9e8ff549290a98db9823a6d48be6d7"
     },
     "dataList[id=117514].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
@@ -217,10 +211,9 @@
       "origin": "ai"
     },
     "dataList[id=117514].levelList[level=1].name": {
-      "pl": "Spragniony Cierń",
+      "pl": "Spragniony cierń",
       "kr_sha256": "3043630c82d297af449535712b5842baddcaaf01adaa6e7095a874cc538a559f",
-      "en_sha256": "48101e1ce093c8871e9186d3524be946a861ad85301d2b642c750a33dc05dd74",
-      "origin": "ai"
+      "en_sha256": "48101e1ce093c8871e9186d3524be946a861ad85301d2b642c750a33dc05dd74"
     },
     "dataList[id=117515].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
@@ -265,10 +258,9 @@
       "origin": "ai"
     },
     "dataList[id=117515].levelList[level=1].name": {
-      "pl": "Nieskończone Źródło Krwi",
+      "pl": "Niekończąca się krew",
       "kr_sha256": "7ebca5da4a084abc0a3b7fb9dc94a60652241e488bbd7c4e117a1fc7f1425ffe",
-      "en_sha256": "323c73a69680c5dc7e2a8e662b875dfde92c98db02e3a0170dd31d21409461dd",
-      "origin": "ai"
+      "en_sha256": "323c73a69680c5dc7e2a8e662b875dfde92c98db02e3a0170dd31d21409461dd"
     },
     "dataList[id=117516].levelList[level=1].desc": {
       "pl": "aktywuje się przy 100+ [BloodDinner]\n[EndBattle] zużywa do 100 [BloodDinner], by wywołać następujące efekty:\n- przywraca Core i Częściom Tułowia HP równe zużytemu [BloodDinner]\n- zyskuje 1 [AttackUp] w następnej turze za każde 20 zużytego [BloodDinner]",
@@ -277,10 +269,9 @@
       "origin": "ai"
     },
     "dataList[id=117516].levelList[level=1].name": {
-      "pl": "Pragnienie Pokarmu",
+      "pl": "Łaknienie pożywki",
       "kr_sha256": "739462457dcf1065b3f48a2fbe95332c711a32e7cbff75dc2a0e4fd41f093043",
-      "en_sha256": "36d7ee0d2d322a2496615e09692b885e4540bdbc02b3c2c3fb246080e0b0e1d9",
-      "origin": "ai"
+      "en_sha256": "36d7ee0d2d322a2496615e09692b885e4540bdbc02b3c2c3fb246080e0b0e1d9"
     },
     "dataList[id=117517].levelList[level=1].desc": {
       "pl": "[WhenUse] zużywa do 100 [BloodDinner], by wywołać następujące efekty:\n- przywraca Core i Częściom Tułowia HP równe zużytemu [BloodDinner]\n- ta Umiejętność zyskuje Moc Końcową +1 za każde 20 zużytego [BloodDinner]\n[EndSkill] jeżeli ta Umiejętność zużyła mniej niż 30 [BloodDinner], zyskuje 2 [Vulnerable] w następnej turze",
@@ -289,10 +280,9 @@
       "origin": "ai"
     },
     "dataList[id=117517].levelList[level=1].name": {
-      "pl": "Pnącza Tęsknoty",
+      "pl": "Spragnione ciernie",
       "kr_sha256": "368560ae20957daac4e00f959b58b7aa7453c18a97a559ea84d9a3b77dd1e25a",
-      "en_sha256": "7a4258a3e753e5c3e78a3f6eb0c2f34def62058d7ea8eb684f166758b13c9ff4",
-      "origin": "ai"
+      "en_sha256": "7a4258a3e753e5c3e78a3f6eb0c2f34def62058d7ea8eb684f166758b13c9ff4"
     },
     "dataList[id=118308].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
@@ -349,10 +339,9 @@
       "origin": "ai"
     },
     "dataList[id=118308].levelList[level=1].name": {
-      "pl": "Odpowiedz Mi, Jia Baoyu",
+      "pl": "Odpowiedz, Jia Baoyu",
       "kr_sha256": "3b23d91a34b34af9a1ca84467c24e536c969c832a6c0822b2fb3652d044bf100",
-      "en_sha256": "ac67b0deb87368302c50de4838b04c94bcceafef5cea46b028740d348683f9e7",
-      "origin": "ai"
+      "en_sha256": "ac67b0deb87368302c50de4838b04c94bcceafef5cea46b028740d348683f9e7"
     },
     "dataList[id=118309].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
@@ -409,10 +398,9 @@
       "origin": "ai"
     },
     "dataList[id=118309].levelList[level=1].name": {
-      "pl": "Gwiazda Tiangan - Forma (格)",
+      "pl": "Gwiazda Tiangang - Forma",
       "kr_sha256": "23ec1ae734cfb7e483094cb36f9b9f8719d2dd2fac402c3d142a8ebcbebe3682",
-      "en_sha256": "1c8d0a014dee26fd4517a3535f7cd9a256c65b8da46602b8f57ff19331aceec9",
-      "origin": "ai"
+      "en_sha256": "1c8d0a014dee26fd4517a3535f7cd9a256c65b8da46602b8f57ff19331aceec9"
     },
     "dataList[id=118310].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada +2 Licznika [Burst]",
@@ -427,10 +415,9 @@
       "origin": "ai"
     },
     "dataList[id=118310].levelList[level=1].name": {
-      "pl": "Jak Rycząca Burza",
+      "pl": "Zamiataj i nacieraj",
       "kr_sha256": "8f3939865835b427584716a30e9bb27f8b1b141b035d38f2247c03d04736b523",
-      "en_sha256": "184183fc227dac5aed8948bc0db6c77094ab123bf8b5c2f63c2da12f9f8053e0",
-      "origin": "ai"
+      "en_sha256": "184183fc227dac5aed8948bc0db6c77094ab123bf8b5c2f63c2da12f9f8053e0"
     },
     "dataList[id=118701].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
@@ -445,10 +432,9 @@
       "origin": "ai"
     },
     "dataList[id=118701].levelList[level=1].name": {
-      "pl": "Kołyska z Klejnotów [寶玉搖籃]",
+      "pl": "Kołyska Drogocennego Jadeitu",
       "kr_sha256": "41a9362ef93763d407219358bd534f61cfb0345a037cd95c86b7230573c6ef63",
-      "en_sha256": "147ff2c8b4e5f2b165a6a8cbeb2deb620ba97ba5a2c77bb56bb47095e02f11a8",
-      "origin": "ai"
+      "en_sha256": "147ff2c8b4e5f2b165a6a8cbeb2deb620ba97ba5a2c77bb56bb47095e02f11a8"
     },
     "dataList[id=118703].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada +3 Licznika [Laceration] i +3 Licznika [Burst]",
@@ -475,10 +461,9 @@
       "origin": "ai"
     },
     "dataList[id=118703].levelList[level=1].name": {
-      "pl": "Wciąż nie znacie otchłani mocy tego oka, jego wyjątkowości",
+      "pl": "Wciąż nie pojmujesz potęgi i wyjątkowości tego oka",
       "kr_sha256": "fe210953b5bdc99e3749b352562f9ddf266e661f222bcb4f4b44057148260b12",
-      "en_sha256": "bad9ecff642ebb5f10437d240edb8a6e17fc7366bcfe54c3e700715f4b5bdd8f",
-      "origin": "ai"
+      "en_sha256": "bad9ecff642ebb5f10437d240edb8a6e17fc7366bcfe54c3e700715f4b5bdd8f"
     },
     "dataList[id=118704].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 2 [Binding] i 2 [Vulnerable] w następnej turze",
@@ -499,10 +484,9 @@
       "origin": "ai"
     },
     "dataList[id=118704].levelList[level=1].name": {
-      "pl": "Proszę, Bądźcie mi świadkami, O, Xianrenowie...!",
+      "pl": "Patrzcie na mnie, Niebiańscy Starsi…!",
       "kr_sha256": "1f1be99c06621308f07fe3adb3c5f2955dd60dbe52ac04356ed79a75da7a988e",
-      "en_sha256": "fd76256c26831f292f3b6b93db85336b394c9a054591f817af7a0665ed2abc10",
-      "origin": "ai"
+      "en_sha256": "fd76256c26831f292f3b6b93db85336b394c9a054591f817af7a0665ed2abc10"
     },
     "dataList[id=118707].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 4 [Laceration] i 4 [Burst]",
@@ -541,10 +525,9 @@
       "origin": "ai"
     },
     "dataList[id=118707].levelList[level=1].name": {
-      "pl": "I tak nie możesz nic zrobić",
+      "pl": "I tak nic nie zdołasz zrobić",
       "kr_sha256": "6cdce76944a1f33b4bdf266209e4cea2d426e6ec3c2beed6884df2ab4123cc10",
-      "en_sha256": "f2a9afccd9d632dc2f372491e770089f71f8533db4dcb664b671120423be72d2",
-      "origin": "ai"
+      "en_sha256": "f2a9afccd9d632dc2f372491e770089f71f8533db4dcb664b671120423be72d2"
     },
     "dataList[id=123901].levelList[level=1].desc": {
       "pl": "[CantDuel]\njeżeli cel użył Umiejętności obrony, nie otrzymuje obrażeń\n[WhenUse] tworzy 1 Gondolę w następnej turze",
@@ -553,10 +536,9 @@
       "origin": "ai"
     },
     "dataList[id=123901].levelList[level=1].name": {
-      "pl": "Nieskończony Festiwal",
+      "pl": "Niekończący się festyn",
       "kr_sha256": "4f0aec9c42605419ba74ed1c6f04fdeff572decddd23a8f133fd8dc39ae05680",
-      "en_sha256": "2d3533ecc571ea5f133c2cbc9b8d1560990771de0ddcd9757a589553bc3ce4a0",
-      "origin": "ai"
+      "en_sha256": "2d3533ecc571ea5f133c2cbc9b8d1560990771de0ddcd9757a589553bc3ce4a0"
     },
     "dataList[id=123902].levelList[level=1].desc": {
       "pl": "[CantDuel]\njeżeli cel użył Umiejętności obrony, nie otrzymuje obrażeń\n[WhenUse] tworzy 4 Gondole w następnej turze",
@@ -565,10 +547,9 @@
       "origin": "ai"
     },
     "dataList[id=123902].levelList[level=1].name": {
-      "pl": "Wieczny Festiwal",
+      "pl": "Wieczny festyn",
       "kr_sha256": "1e00b01c1454855e6bfcf9c0ec911b8f1573b9d3194cba592d1aa78cac5ac884",
-      "en_sha256": "f57eb4ad4b0bb83f80ce73880f1a2fec3b043ee76e5ee1f7d384e25bb92fdc4d",
-      "origin": "ai"
+      "en_sha256": "f57eb4ad4b0bb83f80ce73880f1a2fec3b043ee76e5ee1f7d384e25bb92fdc4d"
     },
     "dataList[id=124001].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 3 [Laceration] i zwiększa Licznik [Laceration] o 2",
@@ -589,10 +570,9 @@
       "origin": "ai"
     },
     "dataList[id=124001].levelList[level=1].name": {
-      "pl": "Palące Pragnienie",
+      "pl": "Palące pragnienie",
       "kr_sha256": "31dddca6bc822c98fcbbe98bade690cd80d9b1722bbaa1e4ec7fa194df102542",
-      "en_sha256": "d6853961c5d5be0b39da8a90d8a336023ac73d289c90cd8261328661f8a16396",
-      "origin": "ai"
+      "en_sha256": "d6853961c5d5be0b39da8a90d8a336023ac73d289c90cd8261328661f8a16396"
     },
     "dataList[id=124002].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] zadaje obrażenia Żądzy równe 20% Maks. HP celu",
@@ -613,10 +593,9 @@
       "origin": "ai"
     },
     "dataList[id=124002].levelList[level=1].name": {
-      "pl": "Bądź Nadziany",
+      "pl": "Daj się przebić",
       "kr_sha256": "e4dd153af8c7d863015659ff6300cb9144dcab60236c43da919b428fc7c54d1b",
-      "en_sha256": "9b1d5f0fb1dd1fa93ee79ca07af51813272ae74ab11b752d28a0d82cec22d9f8",
-      "origin": "ai"
+      "en_sha256": "9b1d5f0fb1dd1fa93ee79ca07af51813272ae74ab11b752d28a0d82cec22d9f8"
     },
     "dataList[id=124003].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 2 [Laceration] i zwiększa Licznik [Laceration] o 2",
@@ -655,10 +634,9 @@
       "origin": "ai"
     },
     "dataList[id=124003].levelList[level=1].name": {
-      "pl": "Sztuka Twardej Krwi Don Quixote nr 2 - Pal",
+      "pl": "Twarda Krew Don Quixote, forma 2 - Pal",
       "kr_sha256": "5cf46cd29457d191cd53e3c8854aed752a0c2af7b9e7fff1fa6ecea2bd25fdbe",
-      "en_sha256": "30c2b53821dc1d8856f78cb41fdd261c824f607508db894dc93deb127b0753c9",
-      "origin": "ai"
+      "en_sha256": "30c2b53821dc1d8856f78cb41fdd261c824f607508db894dc93deb127b0753c9"
     },
     "dataList[id=124004].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
@@ -715,10 +693,9 @@
       "origin": "ai"
     },
     "dataList[id=124004].levelList[level=1].name": {
-      "pl": "Klin z Twardej Krwi",
+      "pl": "Klin Twardej Krwi",
       "kr_sha256": "5f7d6c7451890529e0b53f2ba2ef430afcd7106baf347bcfbf9a3b3f6be930a8",
-      "en_sha256": "dd2272082aaae1da0ec2923c76c4a837f6468358548b974cb2335ee86498fd98",
-      "origin": "ai"
+      "en_sha256": "dd2272082aaae1da0ec2923c76c4a837f6468358548b974cb2335ee86498fd98"
     },
     "dataList[id=124005].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
@@ -775,10 +752,9 @@
       "origin": "ai"
     },
     "dataList[id=124005].levelList[level=1].name": {
-      "pl": "Żądza Krwi",
+      "pl": "Żądza krwi",
       "kr_sha256": "ad488b0949d712d098717ee9fe9f2dbcc970b8eb574a4387842ab43589584a72",
-      "en_sha256": "745929e5fc64de6893ca886b8b89220d1d99a2cb77d3a3ab4c475be3b3af37e8",
-      "origin": "ai"
+      "en_sha256": "745929e5fc64de6893ca886b8b89220d1d99a2cb77d3a3ab4c475be3b3af37e8"
     },
     "dataList[id=124006].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
@@ -793,10 +769,9 @@
       "origin": "ai"
     },
     "dataList[id=124006].levelList[level=1].name": {
-      "pl": "Czas Uczty Krwi",
+      "pl": "Pora krwawej uczty",
       "kr_sha256": "42bd1547735610c4e8d34c818e31d75db2399df9b851219aede0129c8437807e",
-      "en_sha256": "7cdf062153bdef15e97f00cdb64713238d9aba6a0040bf1cd1f642916e0cdb1a",
-      "origin": "ai"
+      "en_sha256": "7cdf062153bdef15e97f00cdb64713238d9aba6a0040bf1cd1f642916e0cdb1a"
     },
     "dataList[id=124007].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
@@ -823,10 +798,9 @@
       "origin": "ai"
     },
     "dataList[id=124007].levelList[level=1].name": {
-      "pl": "Sztuka Twardej Krwi Don Quixote nr 4 - Rozpłatanie",
+      "pl": "Twarda Krew Don Quixote, forma 4 - Wycięcie",
       "kr_sha256": "71bd270ded170cfdccd8d485afc75c04cf86f9bbdc9fc7061c9a94ff40aaaab6",
-      "en_sha256": "cf0d541b3506ec7f62f4a73d3e217bdd940ce2edae90bda41f96ea1f08b7ae69",
-      "origin": "ai"
+      "en_sha256": "cf0d541b3506ec7f62f4a73d3e217bdd940ce2edae90bda41f96ea1f08b7ae69"
     },
     "dataList[id=124008].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
@@ -841,10 +815,9 @@
       "origin": "ai"
     },
     "dataList[id=124008].levelList[level=1].name": {
-      "pl": "Sztuka Twardej Krwi Don Quixote nr 14: Płaszcz",
+      "pl": "Twarda Krew Don Quixote, forma 14 - Płaszcz",
       "kr_sha256": "83b4c327c97bbf13867a5388385d81aabb6f3ee238c38d56c96a445628154f90",
-      "en_sha256": "2ea943fb1558476d2b331216064d6f93a35d8567ab8444010c9b87d773bc4aa2",
-      "origin": "ai"
+      "en_sha256": "2ea943fb1558476d2b331216064d6f93a35d8567ab8444010c9b87d773bc4aa2"
     },
     "dataList[id=124009].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 2 [Laceration] i zwiększa Licznik [Laceration] o 2",
@@ -865,10 +838,9 @@
       "origin": "ai"
     },
     "dataList[id=124009].levelList[level=1].name": {
-      "pl": "Słaby, Ach Słaby",
+      "pl": "Słabi, jakże słabi",
       "kr_sha256": "3d964f007be15bfddc2d6bd003a00a15ca88a770ba95b0b3c2df3ad09a0c459a",
-      "en_sha256": "5c009fc8b376d876a924849b7d6e18bd25289b352af14fcb2b8fc3458f37a93f",
-      "origin": "ai"
+      "en_sha256": "5c009fc8b376d876a924849b7d6e18bd25289b352af14fcb2b8fc3458f37a93f"
     },
     "dataList[id=124010].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada +1 Licznika [Laceration]",
@@ -901,10 +873,9 @@
       "origin": "ai"
     },
     "dataList[id=124010].levelList[level=1].name": {
-      "pl": "Krwawa Karuzela",
+      "pl": "Bloody-Merry-Go-Round",
       "kr_sha256": "16aff788a5bf2ca94d799ad6810a411adc189131474c4224020d217958c29d62",
-      "en_sha256": "ac4a9f54cbba00f51e2e0edcb406274a799f6794ec3e0b9c656d6e990e9b3740",
-      "origin": "ai"
+      "en_sha256": "ac4a9f54cbba00f51e2e0edcb406274a799f6794ec3e0b9c656d6e990e9b3740"
     },
     "dataList[id=124011].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
@@ -931,10 +902,9 @@
       "origin": "ai"
     },
     "dataList[id=124011].levelList[level=1].name": {
-      "pl": "Bądź Nadziany",
+      "pl": "Daj się nabić",
       "kr_sha256": "c56c91fe5bd673a4c341fd0c018be57ae9eb78cc1346120c8081f86c353e088d",
-      "en_sha256": "9b1d5f0fb1dd1fa93ee79ca07af51813272ae74ab11b752d28a0d82cec22d9f8",
-      "origin": "ai"
+      "en_sha256": "9b1d5f0fb1dd1fa93ee79ca07af51813272ae74ab11b752d28a0d82cec22d9f8"
     },
     "dataList[id=124012].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
@@ -955,10 +925,9 @@
       "origin": "ai"
     },
     "dataList[id=124012].levelList[level=1].name": {
-      "pl": "Wyższa Sztuka Twardej Krwi Don Quixote - Kula",
+      "pl": "Sekretna technika Twardej Krwi Don Quixote - Kula",
       "kr_sha256": "1a809549072443a0ecbf682e52cc1055cee0bd55a7879ae5a1dd0ea6e08d459b",
-      "en_sha256": "d24a48fee86c19311f7f2de5a38ba2cff7677e7b7fb14a31e4f81a2b5f86dd90",
-      "origin": "ai"
+      "en_sha256": "d24a48fee86c19311f7f2de5a38ba2cff7677e7b7fb14a31e4f81a2b5f86dd90"
     },
     "dataList[id=124105].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
@@ -1057,10 +1026,9 @@
       "origin": "ai"
     },
     "dataList[id=124105].levelList[level=1].name": {
-      "pl": "Wybuchowe Cięcie Roztrzaskujące [爆碎斬]",
+      "pl": "Wybuchowe cięcie kruszące",
       "kr_sha256": "1251ce910eb228964fe6c71bd4054d6f453318565f6fdcfeac17a0029110639c",
-      "en_sha256": "5f00573a709e15de561dc9aaf754ead3275e00eee4f0ffc83a909087aa13f05c",
-      "origin": "ai"
+      "en_sha256": "5f00573a709e15de561dc9aaf754ead3275e00eee4f0ffc83a909087aa13f05c"
     },
     "dataList[id=124106].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
@@ -1099,10 +1067,9 @@
       "origin": "ai"
     },
     "dataList[id=124106].levelList[level=1].name": {
-      "pl": "Tnący Splątanie [快刀亂麻]",
+      "pl": "Przecięcie węzła gordyjskiego",
       "kr_sha256": "97aec544f191ea3f9a75bc6b312ce81b668d03cbbe305920aba6cdfb41418218",
-      "en_sha256": "08c8321429f59020ababe542b67c56347e6486fda3a7c98ab44048a43cc54741",
-      "origin": "ai"
+      "en_sha256": "08c8321429f59020ababe542b67c56347e6486fda3a7c98ab44048a43cc54741"
     },
     "dataList[id=124107].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
@@ -1219,10 +1186,9 @@
       "origin": "ai"
     },
     "dataList[id=124107].levelList[level=1].name": {
-      "pl": "Najdziksze Wybuchowe Szaleństwo Rzeźnika Tygrysów [超絕猛虎殺擊亂斬]",
+      "pl": "Doskonała nawała ostrzy Pogromcy Tygrysów",
       "kr_sha256": "5320e364e320a5633dd1f78d3128e41fab87b859925829c2ceea08c8f362e59a",
-      "en_sha256": "0058a092edee0577598924bad76537f1473659268f8ddb9fbc1858977e0a07e2",
-      "origin": "ai"
+      "en_sha256": "0058a092edee0577598924bad76537f1473659268f8ddb9fbc1858977e0a07e2"
     },
     "dataList[id=124108].levelList[level=1].desc": {
       "pl": "[WhenUse] przywraca 10 SP\n- przy SP poniżej 0, przywraca dodatkowo 5 SP\n[DuelCounter]\n[DefeatDuel] traci 1 [BulletPropellant]\n[EndSkill] [FullReload] (1 raz na turę)\n- jeżeli jednostka ma [BulletPropellantSpecial], zamiast tego [ReloadKeepAmmo] (1 raz na turę)",
@@ -1231,10 +1197,9 @@
       "origin": "ai"
     },
     "dataList[id=124108].levelList[level=1].name": {
-      "pl": "Przeładowanie Ostrza Gwiazdy Tianhui",
+      "pl": "Przeładowanie Ostrza Gwiazdy Odwrotu Niebios",
       "kr_sha256": "d32ca4eca2deb40919002f0705e74287c989df67e6da35f37d4d14bca551454a",
-      "en_sha256": "e1cba4de1ee9ba50deed4d5cabb954ea260b8ad628839edb2ee74f6d7238c658",
-      "origin": "ai"
+      "en_sha256": "e1cba4de1ee9ba50deed4d5cabb954ea260b8ad628839edb2ee74f6d7238c658"
     },
     "dataList[id=124201].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] zadaje 3 dodatkowych obrażeń Uderzeniem",
@@ -1255,10 +1220,9 @@
       "origin": "ai"
     },
     "dataList[id=124201].levelList[level=1].name": {
-      "pl": "Uderzenia Pięścią",
+      "pl": "Okładanie pięściami",
       "kr_sha256": "57992fc3e44c762d91dd8b2186a5de0b4deb8b8d1621e6065551dceb898e7802",
-      "en_sha256": "122224098ac978ae16bf5a4224fc0221d6e05be1ca7d4416a697af6745cee37b",
-      "origin": "ai"
+      "en_sha256": "122224098ac978ae16bf5a4224fc0221d6e05be1ca7d4416a697af6745cee37b"
     },
     "dataList[id=124202].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] zadaje 5 dodatkowych obrażeń Uderzeniem",
@@ -1279,10 +1243,9 @@
       "origin": "ai"
     },
     "dataList[id=124202].levelList[level=1].name": {
-      "pl": "Kopniak",
+      "pl": "Kopniaki",
       "kr_sha256": "4c25db1ce7c09dd5dc15c846102aeeb788af33cb84035a699202e42e34c89979",
-      "en_sha256": "1479215c83d910453c77b6ca61247a90339d553f03076298ebc988efc4dc4f6e",
-      "origin": "ai"
+      "en_sha256": "1479215c83d910453c77b6ca61247a90339d553f03076298ebc988efc4dc4f6e"
     },
     "dataList[id=124203].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] cel traci 5 SP",
@@ -1291,10 +1254,9 @@
       "origin": "ai"
     },
     "dataList[id=124203].levelList[level=1].name": {
-      "pl": "Odwet",
+      "pl": "Odpłata",
       "kr_sha256": "85daf541fa07a3bb4a30419144bdca0e511091bd1944ed28748afe3a1bd726a4",
-      "en_sha256": "debb0b1b8f38af9cc24bd716b46de16bb10ef8b07d196b28c894e0f5327ed986",
-      "origin": "ai"
+      "en_sha256": "debb0b1b8f38af9cc24bd716b46de16bb10ef8b07d196b28c894e0f5327ed986"
     },
     "dataList[id=124204].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] przywraca 10 SP jednostki",
@@ -1321,10 +1283,9 @@
       "origin": "ai"
     },
     "dataList[id=124204].levelList[level=1].name": {
-      "pl": "Uważaj na Kark!",
+      "pl": "Uważaj na plecy!",
       "kr_sha256": "c5bd9e28ee54691dd3ea9ef67b12d09be8a1f4c3689f691757ef05f0942eea19",
-      "en_sha256": "2ad4831aee9851b6b5e8708a9fbef6dbd1411f00fb352fe632605f72b0b7ce0c",
-      "origin": "ai"
+      "en_sha256": "2ad4831aee9851b6b5e8708a9fbef6dbd1411f00fb352fe632605f72b0b7ce0c"
     },
     "dataList[id=124205].levelList[level=1].desc": {
       "pl": "[StartBattle] przywołuje 2 sojuszników w następnej turze",
@@ -1333,10 +1294,9 @@
       "origin": "ai"
     },
     "dataList[id=124205].levelList[level=1].name": {
-      "pl": "Zbiórka",
+      "pl": "Wszyscy na zbiórkę",
       "kr_sha256": "7bcf832aeaf41d3cc77a404f686983b0165f72eeb18034865ad2a5c0c5fae740",
-      "en_sha256": "cfc3f8e950bb812b948d85c1d4e52c27c29f6b8faa0b7215577b675f4225aba4",
-      "origin": "ai"
+      "en_sha256": "cfc3f8e950bb812b948d85c1d4e52c27c29f6b8faa0b7215577b675f4225aba4"
     },
     "dataList[id=124206].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 1 [Binding] w następnej turze",
@@ -1351,10 +1311,9 @@
       "origin": "ai"
     },
     "dataList[id=124206].levelList[level=1].name": {
-      "pl": "Testy Zakończone",
+      "pl": "Koniec testów",
       "kr_sha256": "2c56eb8c9494f9755010b249ca97962c960480456e16ff6db12ed23bfb418815",
-      "en_sha256": "0437fe9ac5e72590a7b54f2adfff1dd883f212b0d6d2c4bbb07f18f4695898d6",
-      "origin": "ai"
+      "en_sha256": "0437fe9ac5e72590a7b54f2adfff1dd883f212b0d6d2c4bbb07f18f4695898d6"
     },
     "dataList[id=124207].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 1 [Vulnerable] w tej i następnej turze",
@@ -1387,10 +1346,9 @@
       "origin": "ai"
     },
     "dataList[id=124207].levelList[level=1].name": {
-      "pl": "Obiecane Cierpienie",
+      "pl": "Wyryte cierpienie",
       "kr_sha256": "0b51554170e237d72d47ce275e16b35c5a635af38321ea52ec385f6a3b67ad84",
-      "en_sha256": "18f761b8cb50b282a2c7aa13ea2dba36628f08813a59aab697e4b19daa5a2264",
-      "origin": "ai"
+      "en_sha256": "18f761b8cb50b282a2c7aa13ea2dba36628f08813a59aab697e4b19daa5a2264"
     },
     "dataList[id=124208].levelList[level=1].desc": {
       "pl": "[StartBattle] przywraca wszystkim sojusznikom 10 SP\n[EndBattle] jeżeli są sojusznicy w Panice, przywraca ich z Paniki na początku następnej tury i SP wraca do 0\n[EndBattle] nakłada 1 [HitResultUp] na wszystkich sojuszników, włączając tę jednostkę",
@@ -1401,8 +1359,7 @@
     "dataList[id=124208].levelList[level=1].name": {
       "pl": "Dość tych zabaw",
       "kr_sha256": "0516751cf716cf2ed8134682f8c114f09536db9eb44b1a2260905925aec7089b",
-      "en_sha256": "82fa1baecd5e96f36a044b6ec9ad37457693b34fad5d6ec91a86b0711d1e1acc",
-      "origin": "ai"
+      "en_sha256": "82fa1baecd5e96f36a044b6ec9ad37457693b34fad5d6ec91a86b0711d1e1acc"
     },
     "dataList[id=124209].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
@@ -1423,10 +1380,9 @@
       "origin": "ai"
     },
     "dataList[id=124209].levelList[level=1].name": {
-      "pl": "WSZYSCY — DO EKSTERMINACJI!!!",
+      "pl": "WSZYSCY ZOSTANIECIE STRACENI!!!",
       "kr_sha256": "4003c8619c1d657283cc99b455afbbcdc03ef44fe178aa24e4f1e504a80070a9",
-      "en_sha256": "8e1de781c004c73b55b72c8005bdb5f4962f2fd582fd99d3da477351850e1778",
-      "origin": "ai"
+      "en_sha256": "8e1de781c004c73b55b72c8005bdb5f4962f2fd582fd99d3da477351850e1778"
     },
     "dataList[id=124301].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
@@ -1459,10 +1415,9 @@
       "origin": "ai"
     },
     "dataList[id=124301].levelList[level=1].name": {
-      "pl": "Daj Cukierek.",
+      "pl": "Daj cukierka.",
       "kr_sha256": "683d32678d670bc011d95ed91b1fb099b6f68df5672375a1b5e19b8c91c86d23",
-      "en_sha256": "8b173aee375f1fef3405673139eb13cf3cd11783bc85e20d26d45a3b166374ec",
-      "origin": "ai"
+      "en_sha256": "8b173aee375f1fef3405673139eb13cf3cd11783bc85e20d26d45a3b166374ec"
     },
     "dataList[id=124302].levelList[level=1].desc": {
       "pl": "[BeforeAttack] zyskuje Wagę Ataku równą liczbie Identyfikacji z [GiveMeCandy] (maks. 3)\n[WhenUse] zadaje +10% obrażeń za każdą Identyfikację z [GiveMeCandy] (maks. 50%)\n[WhenUse] Moc Monety +1 za każdy [GiveMeCandy] głównego celu (maks. 5)",
@@ -1473,8 +1428,7 @@
     "dataList[id=124302].levelList[level=1].name": {
       "pl": "Nie ma. Cukierka.",
       "kr_sha256": "e140261a673ec84b3d2d34606057bab9486812307ef04b1c62cd0b6e8bb5f82d",
-      "en_sha256": "a4713194f7522c2178c11f62f99f6ecf6ae3b42787c8405c20147469cbaa31d6",
-      "origin": "ai"
+      "en_sha256": "a4713194f7522c2178c11f62f99f6ecf6ae3b42787c8405c20147469cbaa31d6"
     },
     "dataList[id=124303].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
@@ -1495,10 +1449,9 @@
       "origin": "ai"
     },
     "dataList[id=124303].levelList[level=1].name": {
-      "pl": "Wy wszyscy...",
+      "pl": "Wy…",
       "kr_sha256": "a5cd4b36c814e87dd5f34cb61c4339f1b354d5432c0937f36016813968aba510",
-      "en_sha256": "e81efb64541535df320dc7faff6cec73894d191615b5ba524b8c4d5d1cefe862",
-      "origin": "ai"
+      "en_sha256": "e81efb64541535df320dc7faff6cec73894d191615b5ba524b8c4d5d1cefe862"
     },
     "dataList[id=124304].levelList[level=1].desc": {
       "pl": "[CantDuel]\n[WhenUse] zadaje +20% obrażeń za każdą Identyfikację z [GiveMeCandy] (maks. 100%)",
@@ -1507,10 +1460,9 @@
       "origin": "ai"
     },
     "dataList[id=124304].levelList[level=1].name": {
-      "pl": "Wru-Wru",
+      "pl": "Brum-brum",
       "kr_sha256": "3341cbe43e528465289d37b966c52bcd9f5bef4b964acd3600e13d4972491f45",
-      "en_sha256": "4bb14541b5cb7c31e204a12d3818397c296854cb3cea5a1929c583195f4b9248",
-      "origin": "ai"
+      "en_sha256": "4bb14541b5cb7c31e204a12d3818397c296854cb3cea5a1929c583195f4b9248"
     },
     "dataList[id=124305].levelList[level=1].desc": {
       "pl": "[WhenUse] nakłada 1 [GiveMeCandy] na 2 losowych wrogów (priorytet: wrogowie bez [GiveMeCandy])",
@@ -1519,10 +1471,9 @@
       "origin": "ai"
     },
     "dataList[id=124305].levelList[level=1].name": {
-      "pl": "Jedz. Wspólnie.",
+      "pl": "Podzielić. Zjeść.",
       "kr_sha256": "e65bf5cd24edb3fd1eb4046b5a78d83245fe2f4301d2f9e8ab3532d70fa47453",
-      "en_sha256": "31fd037a354e40d2084a906ef6328c68bc2a77b337d0d490bd71dac19b7970ac",
-      "origin": "ai"
+      "en_sha256": "31fd037a354e40d2084a906ef6328c68bc2a77b337d0d490bd71dac19b7970ac"
     },
     "dataList[id=124306].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
@@ -1543,10 +1494,9 @@
       "origin": "ai"
     },
     "dataList[id=124306].levelList[level=1].name": {
-      "pl": "... Kkomi jest zła.",
+      "pl": "…Kkomi się gniewa.",
       "kr_sha256": "cda33222088453bc3372ff3d8bfd1b0273f80af74b08b6a276d22ae8042acacd",
-      "en_sha256": "522331898015a3ea2f3344cd2a975ca010af0f9af5156b86a7a1c57a8294826c",
-      "origin": "ai"
+      "en_sha256": "522331898015a3ea2f3344cd2a975ca010af0f9af5156b86a7a1c57a8294826c"
     },
     "dataList[id=124307].levelList[level=1].desc": {
       "pl": "[DuelCounter]\n[WhenUse] wszystkie Części zyskują 2 Wzrost Mocy Starcia i 2 Pośpiechu w następnej turze",
@@ -1555,10 +1505,9 @@
       "origin": "ai"
     },
     "dataList[id=124307].levelList[level=1].name": {
-      "pl": "Pobito Kkomi.",
+      "pl": "Uderzyliście. Kkomi.",
       "kr_sha256": "c68803f7daba5dcbe7644c74ce35944e1ac3b798bf4c81f917b20ae9a3bf4d82",
-      "en_sha256": "eb42d4c0a1f6d40248e6ae86f20a03fcddbd883567acd5162125db2311bd6a9d",
-      "origin": "ai"
+      "en_sha256": "eb42d4c0a1f6d40248e6ae86f20a03fcddbd883567acd5162125db2311bd6a9d"
     }
   }
 }

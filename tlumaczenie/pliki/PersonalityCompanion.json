@@ -3,8 +3,7 @@
     "dataList[id=1].name": {
       "pl": "Don Quixote\ni Sinclair",
       "kr_sha256": "a1dc1cb0f412bec509cdc73ff9e7e3c3652795ce586f3bbda35559285330b946",
-      "en_sha256": "4de46b93ce775b3720cee502a6062450226b620857aad68c3a0980ee72e011c1",
-      "origin": "ai"
+      "en_sha256": "4de46b93ce775b3720cee502a6062450226b620857aad68c3a0980ee72e011c1"
     },
     "dataList[id=1].title": {
       "pl": "Fikser\nBiura Klina",

@@ -9,8 +9,7 @@
     "dataList[id=9018301].name": {
       "pl": "Wyważone starcia",
       "kr_sha256": "7ef2b3b3f32c90755ccc579a006f74654fa6cfe314c72ecf34ec86bd73d82cfb",
-      "en_sha256": "b62fecb6de0da76ef03e6ab20c8405a213f585eb1d4138109f50764daca07242",
-      "origin": "ai"
+      "en_sha256": "b62fecb6de0da76ef03e6ab20c8405a213f585eb1d4138109f50764daca07242"
     },
     "dataList[id=9018501].desc": {
       "pl": "Na początku sceny zyskuje [RepressedMurderousIntend]",
@@ -21,8 +20,7 @@
     "dataList[id=9018501].name": {
       "pl": "Otrzymany rozkaz",
       "kr_sha256": "25c327f98fa6f8ac66c6df06e88b3d1ea62203a6150ed30ada7b61bf0ac51b0a",
-      "en_sha256": "df488b634bc03a50eb3a4ed2c0e0aba2ce3c821a6fa28b4a2a57cc90e34ab08f",
-      "origin": "ai"
+      "en_sha256": "df488b634bc03a50eb3a4ed2c0e0aba2ce3c821a6fa28b4a2a57cc90e34ab08f"
     },
     "dataList[id=9018502].desc": {
       "pl": "Przy trafieniu wroga posiadającego [BurstAgility] zwiększa Licznik [Burst] celu o 1 (maks. 3 razy na turę)",
@@ -33,8 +31,7 @@
     "dataList[id=9018502].name": {
       "pl": "Siła nóg [Mao]",
       "kr_sha256": "c225a4eefa73e9a96bd2bd69a7b59947b87591d1cd0430a4b907fe91889ea59f",
-      "en_sha256": "a71a3376f4f4bdbd7df54b7871ace2d2930301dba46ab8a86ae37f1c6c2c3a5b",
-      "origin": "ai"
+      "en_sha256": "a71a3376f4f4bdbd7df54b7871ace2d2930301dba46ab8a86ae37f1c6c2c3a5b"
     },
     "dataList[id=9018503].desc": {
       "pl": "Przy atakowaniu celów z niższą Szybkością nakłada o 1 więcej [Burst] albo zwiększa Licznik [Burst] o 1",
@@ -45,8 +42,7 @@
     "dataList[id=9018503].name": {
       "pl": "Impet [Mao]",
       "kr_sha256": "d0ffa0f4af211b598949c6b57e7ded36cd82829522ca9998d71b96cc0ef71d2d",
-      "en_sha256": "496adc19e1d092b4fff49b283c4d5504c52ac6311a6266bea150add8e27c2ccc",
-      "origin": "ai"
+      "en_sha256": "496adc19e1d092b4fff49b283c4d5504c52ac6311a6266bea150add8e27c2ccc"
     },
     "dataList[id=9018504].desc": {
       "pl": "Jeżeli Szybkość jest o 3 lub więcej wyższa niż celu, Moc Monet +1",
@@ -57,8 +53,7 @@
     "dataList[id=9018504].name": {
       "pl": "Przytłoczenie [Mao]",
       "kr_sha256": "f90a9f0356d7f846632966c86f56f872bc9d0d59e0a1d84d627c49b18646c70c",
-      "en_sha256": "0873df7a0eeb5bb0137b3450450fc8ade5f09bfd9746544bce532b4ca91d8da6",
-      "origin": "ai"
+      "en_sha256": "0873df7a0eeb5bb0137b3450450fc8ade5f09bfd9746544bce532b4ca91d8da6"
     },
     "dataList[id=9018701].desc": {
       "pl": "Otrzymuje -10% obrażeń",
@@ -69,8 +64,7 @@
     "dataList[id=9018701].name": {
       "pl": "Upłynnione ciało",
       "kr_sha256": "34c901f3edce1b1cba7f01392bd5ed51bbe3e452bfa2c4fb366686550714147d",
-      "en_sha256": "691bd1cc7b20be2248ecdbc223386692657a398eea492211c13d657cc131655c",
-      "origin": "ai"
+      "en_sha256": "691bd1cc7b20be2248ecdbc223386692657a398eea492211c13d657cc131655c"
     },
     "dataList[id=9018702].desc": {
       "pl": "Na koniec tury, jeżeli ktoś zginął w turze, odzyskuje 5% Maks. HP\nPrzy pokonaniu wroga odzyskuje 2~5% Maks. HP",
@@ -81,8 +75,7 @@
     "dataList[id=9018702].name": {
       "pl": "Sprzątanie zwłok",
       "kr_sha256": "c6d2d476290a6da17fe6ac3cea4e8025d25a83bcfd8aab3c29b5a5cc705a9007",
-      "en_sha256": "f0096505afd18f1c5700794be25441a8c4333b4b62f9b6cb7a0310635c62c8e8",
-      "origin": "ai"
+      "en_sha256": "f0096505afd18f1c5700794be25441a8c4333b4b62f9b6cb7a0310635c62c8e8"
     },
     "dataList[id=9018703].desc": {
       "pl": "Na koniec tury odzyskuje Poczytalność równą liczbie ocalałych Sprzątaczy",
@@ -93,8 +86,7 @@
     "dataList[id=9018703].name": {
       "pl": "Dla rodziny",
       "kr_sha256": "2a9ebc70d5f8244537f92e6a2f2f7863413d241c12531a637a6fb972c3253255",
-      "en_sha256": "427d60ffef1d0b24d32faf7942bc85d965c4ac388163a509cc6aea10b957cecf",
-      "origin": "ai"
+      "en_sha256": "427d60ffef1d0b24d32faf7942bc85d965c4ac388163a509cc6aea10b957cecf"
     },
     "dataList[id=9018704].desc": {
       "pl": "Jeżeli pojawia się po 2. Falze, wchodzi na pole bitwy z 30 Poczytalności.",
@@ -105,8 +97,7 @@
     "dataList[id=9018704].name": {
       "pl": "Noc w Zaułkach",
       "kr_sha256": "3d7e98bced7f9c124a84f1f236d24839e28cbfdcc951995f0412a6ac872d7de7",
-      "en_sha256": "e5f2adbd5502fca9fea59d7f8e74ae74f5fc71b3965f29cbf6bac10035135c47",
-      "origin": "ai"
+      "en_sha256": "e5f2adbd5502fca9fea59d7f8e74ae74f5fc71b3965f29cbf6bac10035135c47"
     },
     "dataList[id=9019301].desc": {
       "pl": "Po wygranej w starciu nakłada 2 [Binding] na cel w następnej turze (1 raz na turę)",
@@ -117,8 +108,7 @@
     "dataList[id=9019301].name": {
       "pl": "Stłumione ruchy",
       "kr_sha256": "d3f865985bc7ad1e66cc527c1ac074ecf0a5c1c646cbd9c6d11be67f8c317fcd",
-      "en_sha256": "d2b6d7598d57e3f161647855729d91c7630b7f980ffa68731cf692ac36e9cb92",
-      "origin": "ai"
+      "en_sha256": "d2b6d7598d57e3f161647855729d91c7630b7f980ffa68731cf692ac36e9cb92"
     },
     "dataList[id=9102001].desc": {
       "pl": "Przy otrzymaniu trafienia nakłada 1 [MiddleFingerBook] na atakującego (maks. 1 cel na turę)\nPrzy użyciu Umiejętności, jeżeli cel ma [MiddleFingerBook], zyskuje Moc Starcia równą (stosy [MiddleFingerBook]/4) (maks. 2)\n- Jeżeli cel ma 8+ stosów [MiddleFingerBook], zyskuje Moc Bazowa równą (stosy [MiddleFingerBook]/3) (maks. 3)",
@@ -129,8 +119,7 @@
     "dataList[id=9102001].name": {
       "pl": "Księga zemsty",
       "kr_sha256": "e7992abe5dcb6f1972ff5ef5c3a809bb80f5be5e9e445fd0130077ab10de9fd3",
-      "en_sha256": "3bc6ced95ec279399009a374664f756f043eaade1d64d5215463c8121d7717f8",
-      "origin": "ai"
+      "en_sha256": "3bc6ced95ec279399009a374664f756f043eaade1d64d5215463c8121d7717f8"
     },
     "dataList[id=9102002].desc": {
       "pl": "Za każdą śmierć sojusznika Środkowego w tej walce zyskuje 1 [AttackUp] (maks. 5)",
@@ -141,8 +130,7 @@
     "dataList[id=9102002].name": {
       "pl": "Tatuaż urazy",
       "kr_sha256": "a86de75e65c09cf73584bfdaa0dfe4e3c41f30723938005bd9727618c768b733",
-      "en_sha256": "bad13faac5d5aa3789b60b854659b1b6f7b4256bf2df7ceaa2b03dbe92f8863e",
-      "origin": "ai"
+      "en_sha256": "bad13faac5d5aa3789b60b854659b1b6f7b4256bf2df7ceaa2b03dbe92f8863e"
     },
     "dataList[id=9102003].desc": {
       "pl": "Gdy sojusznik Środkowego ginie, zyskuje 1 [PlusCoinValueUp] w następnej turze. (maks. 2)",
@@ -153,8 +141,7 @@
     "dataList[id=9102003].name": {
       "pl": "Łańcuch lojalności",
       "kr_sha256": "c324370f062507516b3e6c195921832ee18a90570c8d4d9031873a4984b1c785",
-      "en_sha256": "4de0dbedb4f265e7900cc70da5d64bef67559ee56aa2d82edd7bb8f1a61d3ecd",
-      "origin": "ai"
+      "en_sha256": "4de0dbedb4f265e7900cc70da5d64bef67559ee56aa2d82edd7bb8f1a61d3ecd"
     },
     "dataList[id=9102004].desc": {
       "pl": "Nie może zostać Przełamana, dopóki w slocie Umiejętności znajduje się użyteczna Umiejętność Kontr.",
@@ -165,8 +152,7 @@
     "dataList[id=9102004].name": {
       "pl": "Łap okazję",
       "kr_sha256": "2cad27303c63c7ee710a558518dbacb1a289b0dc8bee7feec7c6b92713e3f039",
-      "en_sha256": "0d51cd56b105ff509f39c7a62a4678029cab9620ba121cc3ad93fcd9014d2b66",
-      "origin": "ai"
+      "en_sha256": "0d51cd56b105ff509f39c7a62a4678029cab9620ba121cc3ad93fcd9014d2b66"
     }
   }
 }

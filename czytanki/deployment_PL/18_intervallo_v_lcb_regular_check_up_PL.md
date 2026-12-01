@@ -6,9 +6,9 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 ### Etap 1 · Zbieranie Danych
 
-- **Fala 1:** Peccatula Zazdrości ×1 (poz. 47); Peccatula Zazdrości ×1 (poz. 47); Peccatula Zazdrości ×1 (poz. 47); Peccatula Zazdrości ×1 (poz. 47); Peccatula Zazdrości ×1 (poz. 47); Peccatula Zazdrości ×1 (poz. 47)
+- **Fala 1:** Peccatulum Invidiae ×1 (poz. 47); Peccatulum Invidiae ×1 (poz. 47); Peccatulum Invidiae ×1 (poz. 47); Peccatulum Invidiae ×1 (poz. 47); Peccatulum Invidiae ×1 (poz. 47); Peccatulum Invidiae ×1 (poz. 47)
 
-#### Peccatula Zazdrości
+#### Peccatulum Invidiae
 
 *Wystąpienia w tej części: ×12 w 2 spotkaniach (poz. 47, 60).*
 
@@ -25,7 +25,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr   | Wartość               |
 | ---------- | --------------------- |
@@ -41,11 +41,11 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 ### Etap 4 · Hohenheim
 
-- **Fala 1:** Peccatulum Gniewu ×1 (poz. 45); Peccatulum Gniewu ×1 (poz. 45); Peccatula Gniewu? ×1 (poz. 45); Peccatula Gniewu? ×1 (poz. 45)
-- **Fala 2:** Peccatulum Obżarstwa ×1 (poz. 45); Peccatulum Obżarstwa ×1 (poz. 45); Peccatulum Przygnębienia ×1 (poz. 45); Peccatulum Przygnębienia ×1 (poz. 45)
-- **Fala 3:** Peccatulum Pychy ×1 (poz. 45); Peccatulum Pychy ×1 (poz. 45); Peccatulum Pychy ×1 (poz. 45); Peccatulum Żądzy ×1 (poz. 45)
+- **Fala 1:** Peccatulum Irae ×1 (poz. 45); Peccatulum Irae ×1 (poz. 45); Peccatulum Irae? ×1 (poz. 45); Peccatulum Irae? ×1 (poz. 45)
+- **Fala 2:** Peccatulum Gulae ×1 (poz. 45); Peccatulum Gulae ×1 (poz. 45); Peccatulum Morositatis ×1 (poz. 45); Peccatulum Morositatis ×1 (poz. 45)
+- **Fala 3:** Peccatulum Superbiae ×1 (poz. 45); Peccatulum Superbiae ×1 (poz. 45); Peccatulum Superbiae ×1 (poz. 45); Peccatulum Luxuriae ×1 (poz. 45)
 
-#### Peccatulum Gniewu
+#### Peccatulum Irae
 
 *Wystąpienia w tej części: ×22 w 8 spotkaniach (poz. 45, 50, 60).*
 
@@ -60,7 +60,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                                                  |
 | ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -72,19 +72,19 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Opis:* Część
 
-##### Umiejętność: Wypalanie (×3)
+##### Umiejętność: Przypalanie (×3)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Kłucie |          1 |         +3 |      2 |    1 |
 
-##### Umiejętność: Wybuchowy Gniew
+##### Umiejętność: Wybuchowy gniew
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Kłucie |          1 |        +10 |      1 |    1 |
 
-#### Peccatula Gniewu?
+#### Peccatulum Irae?
 
 *Wystąpienia w tej części: ×14 w 8 spotkaniach (poz. 45, 50, 60).*
 
@@ -99,7 +99,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                                     |
 | ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -117,13 +117,13 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Kłucie |          4 |         +5 |      1 |    1 |
 
-##### Umiejętność: Bicz Ogonem
+##### Umiejętność: Smagnięcie ogonem
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Cięcie |          4 |         +7 |      1 |    1 |
 
-##### Umiejętność: Wdmuchnięcie Tchnienia
+##### Umiejętność: Tchnięcie oddechu
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -135,7 +135,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | obrona: kontra |          4 |         +4 |      1 |    1 |
 
-#### Peccatulum Obżarstwa
+#### Peccatulum Gulae
 
 *Wystąpienia w tej części: ×16 w 8 spotkaniach (poz. 45, 50, 60).*
 
@@ -150,7 +150,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                                                 |
 | ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -162,19 +162,19 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Opis:* Część
 
-##### Umiejętność: Bite (×3)
+##### Umiejętność: Rozszarpanie zębami (×3)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Cięcie |          2 |         +1 |      2 |    1 |
 
-##### Umiejętność: Chciwe Żarcie
+##### Umiejętność: Zachłanny posiłek
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Cięcie |          2 |         +1 |      3 |    1 |
 
-#### Peccatulum Przygnębienia
+#### Peccatulum Morositatis
 
 *Wystąpienia w tej części: ×10 w 4 spotkaniach (poz. 45, 50, 60).*
 
@@ -189,7 +189,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                                                    |
 | ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -201,19 +201,19 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Opis:* Część
 
-##### Umiejętność: Strzelanie Serią
+##### Umiejętność: Wystrzał
 
 | Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Kłucie |          2 |         +1 |      2 |    1 |
 
-##### Umiejętność: Wybuchająca Przygnębienie
+##### Umiejętność: Wybuch przygnębienia
 
 | Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Obuch |          3 |         +6 |      1 |    1 |
 
-#### Peccatulum Pychy
+#### Peccatulum Superbiae
 
 *Wystąpienia w tej części: ×16 w 6 spotkaniach (poz. 45, 50, 60).*
 
@@ -240,19 +240,19 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Opis:* Część
 
-##### Umiejętność: Grinding
+##### Umiejętność: Mielenie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          4 |         +7 |      1 |    1 |
 
-##### Umiejętność: Dumne Miażdżenie
+##### Umiejętność: Pyszne zmiażdżenie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          4 |         +2 |      2 |    1 |
 
-#### Peccatulum Żądzy
+#### Peccatulum Luxuriae
 
 *Wystąpienia w tej części: ×4 w 4 spotkaniach (poz. 45, 50, 60).*
 
@@ -279,13 +279,13 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Opis:* Część
 
-##### Umiejętność: Ściągnięcie
+##### Umiejętność: Rąbnięcie z góry
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          5 |         +6 |      1 |    1 |
 
-##### Umiejętność: Przebijające Pożądanie
+##### Umiejętność: Przeszywająca żądza
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -293,19 +293,19 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 ### Etap 5 · Asystentka
 
-- **Fala 1:** Peccatulum Gniewu ×1 (poz. 50); Peccatulum Gniewu ×1 (poz. 50); Peccatula Gniewu? ×1 (poz. 50); Peccatulum Obżarstwa ×1 (poz. 50); Peccatulum Obżarstwa ×1 (poz. 50)
+- **Fala 1:** Peccatulum Irae ×1 (poz. 50); Peccatulum Irae ×1 (poz. 50); Peccatulum Irae? ×1 (poz. 50); Peccatulum Gulae ×1 (poz. 50); Peccatulum Gulae ×1 (poz. 50)
 
-*Opis przy wcześniejszym spotkaniu: Peccatulum Gniewu, Peccatula Gniewu?, Peccatulum Obżarstwa.*
+*Opis przy wcześniejszym spotkaniu: Peccatulum Irae, Peccatulum Irae?, Peccatulum Gulae.*
 
 ### Etap 6 · Bezcelowy Gniew
 
-- **Fala 1:** Peccatulum Gniewu ×1 (poz. 50); Peccatulum Gniewu ×1 (poz. 50); Peccatulum Gniewu ×1 (poz. 50); Peccatulum Gniewu ×1 (poz. 50); Peccatulum Gniewu ×1 (poz. 50)
-- **Fala 2:** Peccatula Gniewu? ×1 (poz. 50); Peccatula Gniewu? ×1 (poz. 50); Peccatula Gniewu? ×1 (poz. 50)
-- **Fala 3:** Peccatula Gniewu?? ×1 (poz. 50)
+- **Fala 1:** Peccatulum Irae ×1 (poz. 50); Peccatulum Irae ×1 (poz. 50); Peccatulum Irae ×1 (poz. 50); Peccatulum Irae ×1 (poz. 50); Peccatulum Irae ×1 (poz. 50)
+- **Fala 2:** Peccatulum Irae? ×1 (poz. 50); Peccatulum Irae? ×1 (poz. 50); Peccatulum Irae? ×1 (poz. 50)
+- **Fala 3:** Peccatulum Irae?? ×1 (poz. 50)
 
-*Opis przy wcześniejszym spotkaniu: Peccatulum Gniewu, Peccatula Gniewu?.*
+*Opis przy wcześniejszym spotkaniu: Peccatulum Irae, Peccatulum Irae?.*
 
-#### Peccatula Gniewu??
+#### Peccatulum Irae??
 
 *Wystąpienia w tej części: ×2 w 2 spotkaniach (poz. 50, 60).*
 
@@ -318,7 +318,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                                                 |
 | ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -330,7 +330,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Opis:* Część
 
-##### Umiejętność: Kolejne Sztychy
+##### Umiejętność: Dźganie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -342,7 +342,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Cięcie |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Erupcja Wściekłości
+##### Umiejętność: Wybuch gniewu
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
@@ -356,11 +356,11 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 ### Etap 7 · Bezładne Lenistwo
 
-- **Fala 1:** Peccatulum Lenistwa ×1 (poz. 50); Peccatulum Lenistwa ×1 (poz. 50); Peccatulum Lenistwa ×1 (poz. 50); Peccatulum Lenistwa ×1 (poz. 50); Peccatulum Lenistwa ×1 (poz. 50)
-- **Fala 2:** Peccatula Lenistwa? ×1 (poz. 50); Peccatula Lenistwa? ×1 (poz. 50); Peccatula Lenistwa? ×1 (poz. 50)
-- **Fala 3:** Peccatula Lenistwa?? ×1 (poz. 50)
+- **Fala 1:** Peccatulum Pigritiae ×1 (poz. 50); Peccatulum Pigritiae ×1 (poz. 50); Peccatulum Pigritiae ×1 (poz. 50); Peccatulum Pigritiae ×1 (poz. 50); Peccatulum Pigritiae ×1 (poz. 50)
+- **Fala 2:** Peccatulum Pigritiae? ×1 (poz. 50); Peccatulum Pigritiae? ×1 (poz. 50); Peccatulum Pigritiae? ×1 (poz. 50)
+- **Fala 3:** Peccatulum Pigritiae?? ×1 (poz. 50)
 
-#### Peccatulum Lenistwa
+#### Peccatulum Pigritiae
 
 *Wystąpienia w tej części: ×12 w 4 spotkaniach (poz. 50, 60).*
 
@@ -375,7 +375,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                                                      |
 | ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------ |
@@ -387,19 +387,19 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Opis:* Część
 
-##### Umiejętność: Przetaczanie (×3)
+##### Umiejętność: Toczenie się (×3)
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Obuch |          4 |         −1 |      1 |    1 |
 
-##### Umiejętność: Leniwy Uścisk
+##### Umiejętność: Gnuśny uścisk
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Obuch |          5 |         +1 |      1 |    1 |
 
-#### Peccatula Lenistwa?
+#### Peccatulum Pigritiae?
 
 *Wystąpienia w tej części: ×8 w 4 spotkaniach (poz. 50, 60).*
 
@@ -412,7 +412,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                         |
 | ----------------- | ----------------------------------------------------------------------------------------------- |
@@ -424,19 +424,19 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Opis:* Część
 
-##### Umiejętność: Chwyt
+##### Umiejętność: Uchwyt
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Obuch |          4 |         +7 |      1 |    1 |
 
-##### Umiejętność: Układanie Kamieni
+##### Umiejętność: Układanie kamieni
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Obuch |          4 |         +4 |      2 |    1 |
 
-##### Umiejętność: Leniwy Zgniot
+##### Umiejętność: Leniwe przygniecenie
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
@@ -448,7 +448,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 | ---: | -------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | obrona: blok |         10 |        +15 |      1 |    1 |
 
-#### Peccatula Lenistwa??
+#### Peccatulum Pigritiae??
 
 *Wystąpienia w tej części: ×2 w 2 spotkaniach (poz. 50, 60).*
 
@@ -463,7 +463,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                                                                                   |
 | ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -476,19 +476,19 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Opis:* Część
 
-##### Umiejętność: Kamienna Kąpiel
+##### Umiejętność: Deszcz głazów
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Obuch |          4 |         +3 |      2 |    1 |
 
-##### Umiejętność: Zbieranie Kamieni
+##### Umiejętność: Zbieranie kamieni
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Obuch |          5 |         +8 |      1 |    1 |
 
-##### Umiejętność: Wzrastające Lenistwo
+##### Umiejętność: Wzbierające lenistwo
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
@@ -502,13 +502,13 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 ### Etap 8 · Dobrowolne Zatonięcie
 
-- **Fala 1:** Peccatulum Obżarstwa ×1 (poz. 50); Peccatulum Obżarstwa ×1 (poz. 50); Peccatulum Przygnębienia ×1 (poz. 50); Peccatulum Przygnębienia ×1 (poz. 50); Peccatulum Przygnębienia ×1 (poz. 50)
-- **Fala 2:** Peccatula Obżarstwa? ×1 (poz. 50); Peccatula Obżarstwa? ×1 (poz. 50); Peccatula Przygnębienia? ×1 (poz. 50); Peccatula Przygnębienia? ×1 (poz. 50)
-- **Fala 3:** Peccatula Przygnębienia?? ×1 (poz. 50)
+- **Fala 1:** Peccatulum Gulae ×1 (poz. 50); Peccatulum Gulae ×1 (poz. 50); Peccatulum Morositatis ×1 (poz. 50); Peccatulum Morositatis ×1 (poz. 50); Peccatulum Morositatis ×1 (poz. 50)
+- **Fala 2:** Peccatulum Gulae? ×1 (poz. 50); Peccatulum Gulae? ×1 (poz. 50); Peccatulum Morositatis? ×1 (poz. 50); Peccatulum Morositatis? ×1 (poz. 50)
+- **Fala 3:** Peccatulum Morositatis?? ×1 (poz. 50)
 
-*Opis przy wcześniejszym spotkaniu: Peccatulum Obżarstwa, Peccatulum Przygnębienia.*
+*Opis przy wcześniejszym spotkaniu: Peccatulum Gulae, Peccatulum Morositatis.*
 
-#### Peccatula Obżarstwa?
+#### Peccatulum Gulae?
 
 *Wystąpienia w tej części: ×4 w 2 spotkaniach (poz. 50, 60).*
 
@@ -521,7 +521,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                       |
 | ----------------- | --------------------------------------------------------------------------------------------- |
@@ -533,19 +533,19 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Opis:* Część
 
-##### Umiejętność: Rozszarpanie
+##### Umiejętność: Pogryzienie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Kłucie |          4 |         +3 |      2 |    1 |
 
-##### Umiejętność: Czas Na Żarcie
+##### Umiejętność: Pora posiłku
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Kłucie |          2 |         +3 |      4 |    1 |
 
-##### Umiejętność: Zarłaczna Uczta
+##### Umiejętność: Chciwa pora posiłku
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -557,7 +557,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | obrona: kontra |          2 |         +2 |      2 |    1 |
 
-#### Peccatula Przygnębienia?
+#### Peccatulum Morositatis?
 
 *Wystąpienia w tej części: ×4 w 2 spotkaniach (poz. 50, 60).*
 
@@ -572,7 +572,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                                       |
 | ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -584,19 +584,19 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Opis:* Część
 
-##### Umiejętność: Wpadnięcie
+##### Umiejętność: Wskok
 
 | Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Obuch |          4 |         +2 |      2 |    1 |
 
-##### Umiejętność: Zgryzienie
+##### Umiejętność: Ostra odpowiedź
 
 | Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Cięcie |          4 |         +8 |      1 |    1 |
 
-##### Umiejętność: Wodna Bomba
+##### Umiejętność: Bomba wodna
 
 | Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
@@ -608,7 +608,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 | ---: | ------------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | obrona: unik |          4 |         +8 |      1 |    1 |
 
-#### Peccatula Przygnębienia??
+#### Peccatulum Morositatis??
 
 *Wystąpienia w tej części: ×2 w 2 spotkaniach (poz. 50, 60).*
 
@@ -623,7 +623,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                                                                                      |
 | ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -636,19 +636,19 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Opis:* Część
 
-##### Umiejętność: Zderzenie Rozkładu
+##### Umiejętność: Pochłaniające zderzenie
 
 | Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Kłucie |          5 |         +6 |      1 |    1 |
 
-##### Umiejętność: Nawał Wody
+##### Umiejętność: Ulewa
 
 | Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Kłucie |          4 |         +8 |      1 |    1 |
 
-##### Umiejętność: Kaskada Przygnębienia
+##### Umiejętność: Lawina przygnębienia
 
 | Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -662,12 +662,12 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 ### Etap 9 · Stępiony Harpun
 
-- **Fala 1:** Peccatulum Pychy ×1 (poz. 50); Peccatulum Pychy ×1 (poz. 50); Peccatulum Pychy ×1 (poz. 50); Peccatulum Pychy ×1 (poz. 50); Peccatulum Żądzy ×1 (poz. 50)
-- **Fala 2:** Peccatula Rozpusty? ×1 (poz. 50); Peccatula Rozpusty? ×1 (poz. 50); Peccatula Pychy? ×1 (poz. 50)
+- **Fala 1:** Peccatulum Superbiae ×1 (poz. 50); Peccatulum Superbiae ×1 (poz. 50); Peccatulum Superbiae ×1 (poz. 50); Peccatulum Superbiae ×1 (poz. 50); Peccatulum Luxuriae ×1 (poz. 50)
+- **Fala 2:** Peccatulum Luxuriae? ×1 (poz. 50); Peccatulum Luxuriae? ×1 (poz. 50); Peccatulum Superbiae? ×1 (poz. 50)
 
-*Opis przy wcześniejszym spotkaniu: Peccatulum Pychy, Peccatulum Żądzy.*
+*Opis przy wcześniejszym spotkaniu: Peccatulum Superbiae, Peccatulum Luxuriae.*
 
-#### Peccatula Rozpusty?
+#### Peccatulum Luxuriae?
 
 *Wystąpienia w tej części: ×4 w 2 spotkaniach (poz. 50, 60).*
 
@@ -682,7 +682,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                               |
 | ----------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
@@ -694,19 +694,19 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Opis:* Część
 
-##### Umiejętność: Przygniecenie
+##### Umiejętność: Przyszpilenie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |          4 |         +7 |      1 |    1 |
 
-##### Umiejętność: Przebite Pożądanie
+##### Umiejętność: Przebite pożądanie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |          5 |         +4 |      2 |    1 |
 
-##### Umiejętność: Stłumione Pożądanie
+##### Umiejętność: Stłumione pożądanie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -718,7 +718,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 | ---: | ------ | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | obrona: blok |         10 |        +10 |      1 |    1 |
 
-#### Peccatula Pychy?
+#### Peccatulum Superbiae?
 
 *Wystąpienia w tej części: ×4 w 4 spotkaniach (poz. 50, 60).*
 
@@ -733,7 +733,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                             |
 | ----------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
@@ -751,13 +751,13 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          4 |         +4 |      2 |    1 |
 
-##### Umiejętność: Rozgniotenie
+##### Umiejętność: Zmiażdżenie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Dumny Zgniot
+##### Umiejętność: Zmiażdżenie pychą
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -771,10 +771,10 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 ### Etap 10 · Ukłucie
 
-- **Fala 1:** Peccatula Zazdrości? ×1 (poz. 50); Peccatula Zazdrości? ×1 (poz. 50)
-- **Fala 2:** Peccatula Zazdrości? ×1 (poz. 50); Peccatula Zazdrości? ×1 (poz. 50)
+- **Fala 1:** Peccatulum Invidiae? ×1 (poz. 50); Peccatulum Invidiae? ×1 (poz. 50)
+- **Fala 2:** Peccatulum Invidiae? ×1 (poz. 50); Peccatulum Invidiae? ×1 (poz. 50)
 
-#### Peccatula Zazdrości?
+#### Peccatulum Invidiae?
 
 *Wystąpienia w tej części: ×8 w 2 spotkaniach (poz. 50, 60).*
 
@@ -791,7 +791,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr   | Wartość               |
 | ---------- | --------------------- |
@@ -833,7 +833,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                                                        |
 | ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -851,37 +851,37 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Obuch |          2 |         +3 |      2 |    1 |
 
-##### Umiejętność: Zadanie Rany
+##### Umiejętność: Zranienie
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Obuch |          2 |         +3 |      2 |    1 |
 
-##### Umiejętność: Sztuka Twardej Krwi Don Quixote nr 4 - Rozpłatanie
+##### Umiejętność: Twarda Krew Don Quixote, forma 4 - Wycięcie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Kłucie |          2 |         +3 |      2 |    1 |
 
-##### Umiejętność: Sztuka Twardej Krwi Don Quixote nr 11 - Przebicie
+##### Umiejętność: Twarda Krew Don Quixote, forma 11 - Przebicie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Kłucie |          2 |         +2 |      3 |    1 |
 
-##### Umiejętność: Wariant Don Quixote: Sancho Arts 4 - Tropienie
+##### Umiejętność: Wariant Don Quixote: Sancho, forma 4 - Tropienie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Cięcie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Wariant Don Quixote: Sancho Arts 3 - Zasadzka
+##### Umiejętność: Wariant Don Quixote: Sancho, forma 3 - Zasadzka
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Cięcie |          2 |         +4 |      3 |    1 |
 
-##### Umiejętność: Sztuka Twardej Krwi Don Quixote nr 2 - Twarda Krew
+##### Umiejętność: Twarda Krew Don Quixote, forma 2 - Twarda Krew
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -893,7 +893,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |         10 |        +15 |      1 |    1 |
 
-##### Umiejętność: La Aventura Ha Terminado...
+##### Umiejętność: La Aventura Ha Terminado…
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -949,9 +949,9 @@ Bierzemy podarunek E.G.O „Iluzoryczne Polowanie”.
 
 **Spotkanie 1 · Walka** (sektor 2; ścieżka 1 z 2) — *Głębia Hohenheima*
 
-- **Fala 1:** Ocenzurowany Agent 3. Poziomu Lobotomy Corp. ×1 (poz. 50); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. ×1 (poz. 50); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. ×1 (poz. 50); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. (wariant 2) ×1 (poz. 50); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. (wariant 2) ×1 (poz. 50); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. (wariant 2) ×1 (poz. 50)
+- **Fala 1:** Ocenzurowany agent 3. poziomu Lobotomy ×1 (poz. 50); Ocenzurowany agent 3. poziomu Lobotomy ×1 (poz. 50); Ocenzurowany agent 3. poziomu Lobotomy ×1 (poz. 50); Ocenzurowany agent 2. poziomu Lobotomy ×1 (poz. 50); Ocenzurowany agent 2. poziomu Lobotomy ×1 (poz. 50); Ocenzurowany agent 2. poziomu Lobotomy ×1 (poz. 50)
 
-#### Ocenzurowany Agent 3. Poziomu Lobotomy Corp.
+#### Ocenzurowany agent 3. poziomu Lobotomy
 
 *Wystąpienia w tej części: ×24 w 8 spotkaniach (poz. 50, 60).*
 
@@ -971,25 +971,25 @@ Bierzemy podarunek E.G.O „Iluzoryczne Polowanie”.
 
 *Opis:* Korpus
 
-##### Umiejętność: ***ew (×2)
+##### Umiejętność: Daw***cie (×2)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Obuch |          4 |         +7 |      1 |    1 |
 
-##### Umiejętność: Le***'*** ***t
+##### Umiejętność: Na***e***my
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          4 |         +4 |      2 |    1 |
 
-##### Umiejętność: I***'s Y***r ***rn N***!!
+##### Umiejętność: Teraz tw*** ***lej!!
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Obuch |          3 |         +4 |      3 |    1 |
 
-##### Umiejętność: Gar***
+##### Umiejętność: Ga***a
 
 | Poz. | Grzech | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------------ | ---------: | ---------: | -----: | ---: |
@@ -997,7 +997,7 @@ Bierzemy podarunek E.G.O „Iluzoryczne Polowanie”.
 
 **Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
 
-#### Ocenzurowany Agent 3. Poziomu Lobotomy Corp. (wariant 2)
+#### Ocenzurowany agent 2. poziomu Lobotomy
 
 *Wystąpienia w tej części: ×24 w 8 spotkaniach (poz. 50, 60).*
 
@@ -1017,25 +1017,25 @@ Bierzemy podarunek E.G.O „Iluzoryczne Polowanie”.
 
 *Opis:* Korpus
 
-##### Umiejętność: Wa***ha (×2)
+##### Umiejętność: Za***ch (×2)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Obuch |          4 |         +7 |      1 |    1 |
 
-##### Umiejętność: C***an
+##### Umiejętność: Sp***j
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          4 |         +4 |      2 |    1 |
 
-##### Umiejętność: Ti*** to E***!
+##### Umiejętność: Cz***s ***a po***ek!
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Obuch |          3 |         +4 |      3 |    1 |
 
-##### Umiejętność: ***rd
+##### Umiejętność: ***da
 
 | Poz. | Grzech | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------------ | ---------: | ---------: | -----: | ---: |
@@ -1045,9 +1045,9 @@ Bierzemy podarunek E.G.O „Iluzoryczne Polowanie”.
 
 **Spotkanie 2 · Walka** (sektor 2; ścieżka 2 z 2) — *Głębia Hohenheima*
 
-- **Fala 1:** Ocenzurowany Agent 3. Poziomu Lobotomy Corp. ×1 (poz. 50); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. ×1 (poz. 50); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. ×1 (poz. 50); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. (wariant 2) ×1 (poz. 50); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. (wariant 2) ×1 (poz. 50); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. (wariant 2) ×1 (poz. 50)
+- **Fala 1:** Ocenzurowany agent 3. poziomu Lobotomy ×1 (poz. 50); Ocenzurowany agent 3. poziomu Lobotomy ×1 (poz. 50); Ocenzurowany agent 3. poziomu Lobotomy ×1 (poz. 50); Ocenzurowany agent 2. poziomu Lobotomy ×1 (poz. 50); Ocenzurowany agent 2. poziomu Lobotomy ×1 (poz. 50); Ocenzurowany agent 2. poziomu Lobotomy ×1 (poz. 50)
 
-*Opis przy wcześniejszym spotkaniu: Ocenzurowany Agent 3. Poziomu Lobotomy Corp., Ocenzurowany Agent 3. Poziomu Lobotomy Corp. (wariant 2).*
+*Opis przy wcześniejszym spotkaniu: Ocenzurowany agent 3. poziomu Lobotomy, Ocenzurowany agent 2. poziomu Lobotomy.*
 
 **Wydarzenie · To my jesteśmy 'próbkami'.** (sektor 3; ścieżka 1 z 2) — *Głębia Hohenheima*
 
@@ -1149,15 +1149,15 @@ Wygląda na to, że Grzesznik czuje się bardzo źle — co gorsza, nie potrafi 
 
 **Spotkanie 3 · Walka** (sektor 4; ścieżka 1 z 2) — *Głębia Hohenheima*
 
-- **Fala 1:** Ocenzurowany Agent 3. Poziomu Lobotomy Corp. ×1 (poz. 50); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. ×1 (poz. 50); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. ×1 (poz. 50); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. (wariant 2) ×1 (poz. 50); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. (wariant 2) ×1 (poz. 50); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. (wariant 2) ×1 (poz. 50)
+- **Fala 1:** Ocenzurowany agent 3. poziomu Lobotomy ×1 (poz. 50); Ocenzurowany agent 3. poziomu Lobotomy ×1 (poz. 50); Ocenzurowany agent 3. poziomu Lobotomy ×1 (poz. 50); Ocenzurowany agent 2. poziomu Lobotomy ×1 (poz. 50); Ocenzurowany agent 2. poziomu Lobotomy ×1 (poz. 50); Ocenzurowany agent 2. poziomu Lobotomy ×1 (poz. 50)
 
-*Opis przy wcześniejszym spotkaniu: Ocenzurowany Agent 3. Poziomu Lobotomy Corp., Ocenzurowany Agent 3. Poziomu Lobotomy Corp. (wariant 2).*
+*Opis przy wcześniejszym spotkaniu: Ocenzurowany agent 3. poziomu Lobotomy, Ocenzurowany agent 2. poziomu Lobotomy.*
 
 **Spotkanie 4 · Walka** (sektor 4; ścieżka 2 z 2) — *Głębia Hohenheima*
 
-- **Fala 1:** Ocenzurowany Agent 3. Poziomu Lobotomy Corp. ×1 (poz. 50); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. ×1 (poz. 50); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. ×1 (poz. 50); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. (wariant 2) ×1 (poz. 50); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. (wariant 2) ×1 (poz. 50); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. (wariant 2) ×1 (poz. 50)
+- **Fala 1:** Ocenzurowany agent 3. poziomu Lobotomy ×1 (poz. 50); Ocenzurowany agent 3. poziomu Lobotomy ×1 (poz. 50); Ocenzurowany agent 3. poziomu Lobotomy ×1 (poz. 50); Ocenzurowany agent 2. poziomu Lobotomy ×1 (poz. 50); Ocenzurowany agent 2. poziomu Lobotomy ×1 (poz. 50); Ocenzurowany agent 2. poziomu Lobotomy ×1 (poz. 50)
 
-*Opis przy wcześniejszym spotkaniu: Ocenzurowany Agent 3. Poziomu Lobotomy Corp., Ocenzurowany Agent 3. Poziomu Lobotomy Corp. (wariant 2).*
+*Opis przy wcześniejszym spotkaniu: Ocenzurowany agent 3. poziomu Lobotomy, Ocenzurowany agent 2. poziomu Lobotomy.*
 
 **Wydarzenie** (sektor 5; ścieżka 1 z 2) — *Głębia Hohenheima*
 
@@ -1233,15 +1233,15 @@ Badacz przeczkał obok nas.
 
 **Spotkanie 5 · Walka z Anomalią** (sektor 6) — *Głębia Hohenheima*
 
-- **Fala 1:** Peccatulum Gniewu ×1 (poz. 50); Peccatulum Gniewu ×1 (poz. 50); Peccatula Gniewu? ×1 (poz. 50); Peccatulum Obżarstwa ×1 (poz. 50); Peccatulum Obżarstwa ×1 (poz. 50)
+- **Fala 1:** Peccatulum Irae ×1 (poz. 50); Peccatulum Irae ×1 (poz. 50); Peccatulum Irae? ×1 (poz. 50); Peccatulum Gulae ×1 (poz. 50); Peccatulum Gulae ×1 (poz. 50)
 
-*Opis przy wcześniejszym spotkaniu: Peccatulum Gniewu, Peccatula Gniewu?, Peccatulum Obżarstwa.*
+*Opis przy wcześniejszym spotkaniu: Peccatulum Irae, Peccatulum Irae?, Peccatulum Gulae.*
 
 **Spotkanie 6 · Trudna walka z Anomalią** (sektor 7; ścieżka 1 z 2) — *Głębia Hohenheima*
 
-- **Fala 1:** Peccatula Lenistwa?? (wariant 2) ×1 (poz. 50); Peccatula Przygnębienia?? (wariant 2) ×1 (poz. 50)
+- **Fala 1:** Peccatulum Pigritiae?? (wariant 2) ×1 (poz. 50); Peccatulum Morositatis?? (wariant 2) ×1 (poz. 50)
 
-#### Peccatula Lenistwa?? (wariant 2)
+#### Peccatulum Pigritiae?? (wariant 2)
 
 *Wystąpienia w tej części: ×2 w 2 spotkaniach (poz. 50, 60).*
 
@@ -1256,7 +1256,7 @@ Badacz przeczkał obok nas.
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                                                                                   |
 | ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -1269,19 +1269,19 @@ Badacz przeczkał obok nas.
 
 *Opis:* Część
 
-##### Umiejętność: Kamienna Kąpiel
+##### Umiejętność: Deszcz głazów
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Obuch |          4 |         +3 |      2 |    1 |
 
-##### Umiejętność: Zbieranie Kamieni
+##### Umiejętność: Zbieranie kamieni
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Obuch |          5 |         +8 |      1 |    1 |
 
-##### Umiejętność: Wzrastające Lenistwo
+##### Umiejętność: Wzbierające lenistwo
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
@@ -1293,7 +1293,7 @@ Badacz przeczkał obok nas.
 | ---: | -------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | obrona: blok |         10 |        +15 |      1 |    1 |
 
-#### Peccatula Przygnębienia?? (wariant 2)
+#### Peccatulum Morositatis?? (wariant 2)
 
 *Wystąpienia w tej części: ×2 w 2 spotkaniach (poz. 50, 60).*
 
@@ -1308,7 +1308,7 @@ Badacz przeczkał obok nas.
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                                                                                      |
 | ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -1321,19 +1321,19 @@ Badacz przeczkał obok nas.
 
 *Opis:* Część
 
-##### Umiejętność: Zderzenie Rozkładu
+##### Umiejętność: Pochłaniające zderzenie
 
 | Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Kłucie |          5 |         +6 |      1 |    1 |
 
-##### Umiejętność: Nawał Wody
+##### Umiejętność: Ulewa
 
 | Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Kłucie |          4 |         +8 |      1 |    1 |
 
-##### Umiejętność: Kaskada Przygnębienia
+##### Umiejętność: Lawina przygnębienia
 
 | Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -1347,9 +1347,9 @@ Badacz przeczkał obok nas.
 
 **Spotkanie 7 · Walka z Anomalią** (sektor 7; ścieżka 2 z 2) — *Głębia Hohenheima*
 
-- **Fala 1:** Peccatulum Lenistwa ×1 (poz. 50); Peccatula Lenistwa? ×1 (poz. 50); Peccatulum Pychy ×1 (poz. 50); Peccatula Pychy? ×1 (poz. 50)
+- **Fala 1:** Peccatulum Pigritiae ×1 (poz. 50); Peccatulum Pigritiae? ×1 (poz. 50); Peccatulum Superbiae ×1 (poz. 50); Peccatulum Superbiae? ×1 (poz. 50)
 
-*Opis przy wcześniejszym spotkaniu: Peccatulum Lenistwa, Peccatula Lenistwa?, Peccatulum Pychy, Peccatula Pychy?.*
+*Opis przy wcześniejszym spotkaniu: Peccatulum Pigritiae, Peccatulum Pigritiae?, Peccatulum Superbiae, Peccatulum Superbiae?.*
 
 **Wydarzenie · Przyjmij i prowadź badania.** (sektor 8; ścieżka 1 z 2) — *Głębia Hohenheima*
 
@@ -1763,7 +1763,7 @@ Choć w jego Zniekształconej formie nie zostało nic, co mianowalibyśmy ludzk�
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                                                                 |
 | ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -1775,31 +1775,31 @@ Choć w jego Zniekształconej formie nie zostało nic, co mianowalibyśmy ludzk�
 
 *Opis:* Część
 
-##### Umiejętność: Ucisk
+##### Umiejętność: Kompresja
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          6 |         +3 |      1 |    1 |
 
-##### Umiejętność: Rozbiórka
+##### Umiejętność: Rozkład
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Kłucie |          6 |         +3 |      1 |    1 |
 
-##### Umiejętność: Przeprowadzenie Analizy
+##### Umiejętność: Przeprowadzenie analizy
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Kłucie |          3 |         +8 |      1 |    3 |
 
-##### Umiejętność: Aktywacja Sekwencji Wymazania
+##### Umiejętność: Uruchomienie sekwencji anihilacji
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Kłucie |          2 |         +2 |      1 |    6 |
 
-##### Umiejętność: Kontemplacja
+##### Umiejętność: Rozważanie
 
 | Poz. | Grzech        | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -1807,68 +1807,68 @@ Choć w jego Zniekształconej formie nie zostało nic, co mianowalibyśmy ludzk�
 
 **Pasywki:**
 
-- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
-- **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
+- **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Stała panika** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
 
 ## Część: Część `91-24`
 
 ### Etap 1 · Zbieranie Danych
 
-- **Fala 1:** Peccatula Zazdrości ×1 (poz. 60); Peccatula Zazdrości ×1 (poz. 60); Peccatula Zazdrości ×1 (poz. 60); Peccatula Zazdrości ×1 (poz. 60); Peccatula Zazdrości ×1 (poz. 60); Peccatula Zazdrości ×1 (poz. 60)
+- **Fala 1:** Peccatulum Invidiae ×1 (poz. 60); Peccatulum Invidiae ×1 (poz. 60); Peccatulum Invidiae ×1 (poz. 60); Peccatulum Invidiae ×1 (poz. 60); Peccatulum Invidiae ×1 (poz. 60); Peccatulum Invidiae ×1 (poz. 60)
 
-*Opis przy wcześniejszym spotkaniu: Peccatula Zazdrości.*
+*Opis przy wcześniejszym spotkaniu: Peccatulum Invidiae.*
 
 ### Etap 4 · Hohenheim
 
-- **Fala 1:** Peccatulum Gniewu ×1 (poz. 60); Peccatulum Gniewu ×1 (poz. 60); Peccatula Gniewu? ×1 (poz. 60); Peccatula Gniewu? ×1 (poz. 60)
-- **Fala 2:** Peccatulum Obżarstwa ×1 (poz. 60); Peccatulum Obżarstwa ×1 (poz. 60); Peccatulum Przygnębienia ×1 (poz. 60); Peccatulum Przygnębienia ×1 (poz. 60)
-- **Fala 3:** Peccatulum Pychy ×1 (poz. 60); Peccatulum Pychy ×1 (poz. 60); Peccatulum Pychy ×1 (poz. 60); Peccatulum Żądzy ×1 (poz. 60)
+- **Fala 1:** Peccatulum Irae ×1 (poz. 60); Peccatulum Irae ×1 (poz. 60); Peccatulum Irae? ×1 (poz. 60); Peccatulum Irae? ×1 (poz. 60)
+- **Fala 2:** Peccatulum Gulae ×1 (poz. 60); Peccatulum Gulae ×1 (poz. 60); Peccatulum Morositatis ×1 (poz. 60); Peccatulum Morositatis ×1 (poz. 60)
+- **Fala 3:** Peccatulum Superbiae ×1 (poz. 60); Peccatulum Superbiae ×1 (poz. 60); Peccatulum Superbiae ×1 (poz. 60); Peccatulum Luxuriae ×1 (poz. 60)
 
-*Opis przy wcześniejszym spotkaniu: Peccatulum Gniewu, Peccatula Gniewu?, Peccatulum Obżarstwa, Peccatulum Przygnębienia, Peccatulum Pychy, Peccatulum Żądzy.*
+*Opis przy wcześniejszym spotkaniu: Peccatulum Irae, Peccatulum Irae?, Peccatulum Gulae, Peccatulum Morositatis, Peccatulum Superbiae, Peccatulum Luxuriae.*
 
 ### Etap 5 · Asystentka
 
-- **Fala 1:** Peccatulum Gniewu ×1 (poz. 60); Peccatulum Gniewu ×1 (poz. 60); Peccatula Gniewu? ×1 (poz. 60); Peccatulum Obżarstwa ×1 (poz. 60); Peccatulum Obżarstwa ×1 (poz. 60)
+- **Fala 1:** Peccatulum Irae ×1 (poz. 60); Peccatulum Irae ×1 (poz. 60); Peccatulum Irae? ×1 (poz. 60); Peccatulum Gulae ×1 (poz. 60); Peccatulum Gulae ×1 (poz. 60)
 
-*Opis przy wcześniejszym spotkaniu: Peccatulum Gniewu, Peccatula Gniewu?, Peccatulum Obżarstwa.*
+*Opis przy wcześniejszym spotkaniu: Peccatulum Irae, Peccatulum Irae?, Peccatulum Gulae.*
 
 ### Etap 6 · Bezcelowy Gniew
 
-- **Fala 1:** Peccatulum Gniewu ×1 (poz. 60); Peccatulum Gniewu ×1 (poz. 60); Peccatulum Gniewu ×1 (poz. 60); Peccatulum Gniewu ×1 (poz. 60); Peccatulum Gniewu ×1 (poz. 60)
-- **Fala 2:** Peccatula Gniewu? ×1 (poz. 60); Peccatula Gniewu? ×1 (poz. 60); Peccatula Gniewu? ×1 (poz. 60)
-- **Fala 3:** Peccatula Gniewu?? ×1 (poz. 60)
+- **Fala 1:** Peccatulum Irae ×1 (poz. 60); Peccatulum Irae ×1 (poz. 60); Peccatulum Irae ×1 (poz. 60); Peccatulum Irae ×1 (poz. 60); Peccatulum Irae ×1 (poz. 60)
+- **Fala 2:** Peccatulum Irae? ×1 (poz. 60); Peccatulum Irae? ×1 (poz. 60); Peccatulum Irae? ×1 (poz. 60)
+- **Fala 3:** Peccatulum Irae?? ×1 (poz. 60)
 
-*Opis przy wcześniejszym spotkaniu: Peccatulum Gniewu, Peccatula Gniewu?, Peccatula Gniewu??.*
+*Opis przy wcześniejszym spotkaniu: Peccatulum Irae, Peccatulum Irae?, Peccatulum Irae??.*
 
 ### Etap 7 · Bezładne Lenistwo
 
-- **Fala 1:** Peccatulum Lenistwa ×1 (poz. 60); Peccatulum Lenistwa ×1 (poz. 60); Peccatulum Lenistwa ×1 (poz. 60); Peccatulum Lenistwa ×1 (poz. 60); Peccatulum Lenistwa ×1 (poz. 60)
-- **Fala 2:** Peccatula Lenistwa? ×1 (poz. 60); Peccatula Lenistwa? ×1 (poz. 60); Peccatula Lenistwa? ×1 (poz. 60)
-- **Fala 3:** Peccatula Lenistwa?? ×1 (poz. 60)
+- **Fala 1:** Peccatulum Pigritiae ×1 (poz. 60); Peccatulum Pigritiae ×1 (poz. 60); Peccatulum Pigritiae ×1 (poz. 60); Peccatulum Pigritiae ×1 (poz. 60); Peccatulum Pigritiae ×1 (poz. 60)
+- **Fala 2:** Peccatulum Pigritiae? ×1 (poz. 60); Peccatulum Pigritiae? ×1 (poz. 60); Peccatulum Pigritiae? ×1 (poz. 60)
+- **Fala 3:** Peccatulum Pigritiae?? ×1 (poz. 60)
 
-*Opis przy wcześniejszym spotkaniu: Peccatulum Lenistwa, Peccatula Lenistwa?, Peccatula Lenistwa??.*
+*Opis przy wcześniejszym spotkaniu: Peccatulum Pigritiae, Peccatulum Pigritiae?, Peccatulum Pigritiae??.*
 
 ### Etap 8 · Dobrowolne Zatonięcie
 
-- **Fala 1:** Peccatulum Obżarstwa ×1 (poz. 60); Peccatulum Obżarstwa ×1 (poz. 60); Peccatulum Przygnębienia ×1 (poz. 60); Peccatulum Przygnębienia ×1 (poz. 60); Peccatulum Przygnębienia ×1 (poz. 60)
-- **Fala 2:** Peccatula Obżarstwa? ×1 (poz. 60); Peccatula Obżarstwa? ×1 (poz. 60); Peccatula Przygnębienia? ×1 (poz. 60); Peccatula Przygnębienia? ×1 (poz. 60)
-- **Fala 3:** Peccatula Przygnębienia?? ×1 (poz. 60)
+- **Fala 1:** Peccatulum Gulae ×1 (poz. 60); Peccatulum Gulae ×1 (poz. 60); Peccatulum Morositatis ×1 (poz. 60); Peccatulum Morositatis ×1 (poz. 60); Peccatulum Morositatis ×1 (poz. 60)
+- **Fala 2:** Peccatulum Gulae? ×1 (poz. 60); Peccatulum Gulae? ×1 (poz. 60); Peccatulum Morositatis? ×1 (poz. 60); Peccatulum Morositatis? ×1 (poz. 60)
+- **Fala 3:** Peccatulum Morositatis?? ×1 (poz. 60)
 
-*Opis przy wcześniejszym spotkaniu: Peccatulum Obżarstwa, Peccatulum Przygnębienia, Peccatula Obżarstwa?, Peccatula Przygnębienia?, Peccatula Przygnębienia??.*
+*Opis przy wcześniejszym spotkaniu: Peccatulum Gulae, Peccatulum Morositatis, Peccatulum Gulae?, Peccatulum Morositatis?, Peccatulum Morositatis??.*
 
 ### Etap 9 · Stępiony Harpun
 
-- **Fala 1:** Peccatulum Pychy ×1 (poz. 60); Peccatulum Pychy ×1 (poz. 60); Peccatulum Pychy ×1 (poz. 60); Peccatulum Pychy ×1 (poz. 60); Peccatulum Żądzy ×1 (poz. 60)
-- **Fala 2:** Peccatula Rozpusty? ×1 (poz. 60); Peccatula Rozpusty? ×1 (poz. 60); Peccatula Pychy? ×1 (poz. 60)
+- **Fala 1:** Peccatulum Superbiae ×1 (poz. 60); Peccatulum Superbiae ×1 (poz. 60); Peccatulum Superbiae ×1 (poz. 60); Peccatulum Superbiae ×1 (poz. 60); Peccatulum Luxuriae ×1 (poz. 60)
+- **Fala 2:** Peccatulum Luxuriae? ×1 (poz. 60); Peccatulum Luxuriae? ×1 (poz. 60); Peccatulum Superbiae? ×1 (poz. 60)
 
-*Opis przy wcześniejszym spotkaniu: Peccatulum Pychy, Peccatulum Żądzy, Peccatula Rozpusty?, Peccatula Pychy?.*
+*Opis przy wcześniejszym spotkaniu: Peccatulum Superbiae, Peccatulum Luxuriae, Peccatulum Luxuriae?, Peccatulum Superbiae?.*
 
 ### Etap 10 · Ukłucie
 
-- **Fala 1:** Peccatula Zazdrości? ×1 (poz. 60); Peccatula Zazdrości? ×1 (poz. 60)
-- **Fala 2:** Peccatula Zazdrości? ×1 (poz. 60); Peccatula Zazdrości? ×1 (poz. 60)
+- **Fala 1:** Peccatulum Invidiae? ×1 (poz. 60); Peccatulum Invidiae? ×1 (poz. 60)
+- **Fala 2:** Peccatulum Invidiae? ×1 (poz. 60); Peccatulum Invidiae? ×1 (poz. 60)
 
-*Opis przy wcześniejszym spotkaniu: Peccatula Zazdrości?.*
+*Opis przy wcześniejszym spotkaniu: Peccatulum Invidiae?.*
 
 ### Etap 11 · Cena Ciekawości
 
@@ -1894,7 +1894,7 @@ Choć w jego Zniekształconej formie nie zostało nic, co mianowalibyśmy ludzk�
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                                                        |
 | ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -1912,37 +1912,37 @@ Choć w jego Zniekształconej formie nie zostało nic, co mianowalibyśmy ludzk�
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Obuch |          2 |         +3 |      2 |    1 |
 
-##### Umiejętność: Zadanie Rany
+##### Umiejętność: Zranienie
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Obuch |          2 |         +3 |      2 |    1 |
 
-##### Umiejętność: Sztuka Twardej Krwi Don Quixote nr 4 - Rozpłatanie
+##### Umiejętność: Twarda Krew Don Quixote, forma 4 - Wycięcie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Kłucie |          2 |         +3 |      2 |    1 |
 
-##### Umiejętność: Sztuka Twardej Krwi Don Quixote nr 11 - Przebicie
+##### Umiejętność: Twarda Krew Don Quixote, forma 11 - Przebicie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Kłucie |          2 |         +2 |      3 |    1 |
 
-##### Umiejętność: Wariant Don Quixote: Sancho Arts 4 - Tropienie
+##### Umiejętność: Wariant Don Quixote: Sancho, forma 4 - Tropienie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Cięcie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Wariant Don Quixote: Sancho Arts 3 - Zasadzka
+##### Umiejętność: Wariant Don Quixote: Sancho, forma 3 - Zasadzka
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Cięcie |          2 |         +4 |      3 |    1 |
 
-##### Umiejętność: Sztuka Twardej Krwi Don Quixote nr 2 - Twarda Krew
+##### Umiejętność: Twarda Krew Don Quixote, forma 2 - Twarda Krew
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -1954,7 +1954,7 @@ Choć w jego Zniekształconej formie nie zostało nic, co mianowalibyśmy ludzk�
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |         10 |        +15 |      1 |    1 |
 
-##### Umiejętność: La Aventura Ha Terminado...
+##### Umiejętność: La Aventura Ha Terminado…
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -2010,15 +2010,15 @@ Bierzemy podarunek E.G.O „Iluzoryczne Polowanie”.
 
 **Spotkanie 1 · Walka** (sektor 2; ścieżka 1 z 2) — *Głębia Hohenheima*
 
-- **Fala 1:** Ocenzurowany Agent 3. Poziomu Lobotomy Corp. ×1 (poz. 60); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. ×1 (poz. 60); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. ×1 (poz. 60); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. (wariant 2) ×1 (poz. 60); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. (wariant 2) ×1 (poz. 60); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. (wariant 2) ×1 (poz. 60)
+- **Fala 1:** Ocenzurowany agent 3. poziomu Lobotomy ×1 (poz. 60); Ocenzurowany agent 3. poziomu Lobotomy ×1 (poz. 60); Ocenzurowany agent 3. poziomu Lobotomy ×1 (poz. 60); Ocenzurowany agent 2. poziomu Lobotomy ×1 (poz. 60); Ocenzurowany agent 2. poziomu Lobotomy ×1 (poz. 60); Ocenzurowany agent 2. poziomu Lobotomy ×1 (poz. 60)
 
-*Opis przy wcześniejszym spotkaniu: Ocenzurowany Agent 3. Poziomu Lobotomy Corp., Ocenzurowany Agent 3. Poziomu Lobotomy Corp. (wariant 2).*
+*Opis przy wcześniejszym spotkaniu: Ocenzurowany agent 3. poziomu Lobotomy, Ocenzurowany agent 2. poziomu Lobotomy.*
 
 **Spotkanie 2 · Walka** (sektor 2; ścieżka 2 z 2) — *Głębia Hohenheima*
 
-- **Fala 1:** Ocenzurowany Agent 3. Poziomu Lobotomy Corp. ×1 (poz. 60); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. ×1 (poz. 60); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. ×1 (poz. 60); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. (wariant 2) ×1 (poz. 60); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. (wariant 2) ×1 (poz. 60); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. (wariant 2) ×1 (poz. 60)
+- **Fala 1:** Ocenzurowany agent 3. poziomu Lobotomy ×1 (poz. 60); Ocenzurowany agent 3. poziomu Lobotomy ×1 (poz. 60); Ocenzurowany agent 3. poziomu Lobotomy ×1 (poz. 60); Ocenzurowany agent 2. poziomu Lobotomy ×1 (poz. 60); Ocenzurowany agent 2. poziomu Lobotomy ×1 (poz. 60); Ocenzurowany agent 2. poziomu Lobotomy ×1 (poz. 60)
 
-*Opis przy wcześniejszym spotkaniu: Ocenzurowany Agent 3. Poziomu Lobotomy Corp., Ocenzurowany Agent 3. Poziomu Lobotomy Corp. (wariant 2).*
+*Opis przy wcześniejszym spotkaniu: Ocenzurowany agent 3. poziomu Lobotomy, Ocenzurowany agent 2. poziomu Lobotomy.*
 
 **Wydarzenie · To my jesteśmy 'próbkami'.** (sektor 3; ścieżka 1 z 2) — *Głębia Hohenheima*
 
@@ -2120,15 +2120,15 @@ Wygląda na to, że Grzesznik czuje się bardzo źle — co gorsza, nie potrafi 
 
 **Spotkanie 3 · Walka** (sektor 4; ścieżka 1 z 2) — *Głębia Hohenheima*
 
-- **Fala 1:** Ocenzurowany Agent 3. Poziomu Lobotomy Corp. ×1 (poz. 60); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. ×1 (poz. 60); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. ×1 (poz. 60); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. (wariant 2) ×1 (poz. 60); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. (wariant 2) ×1 (poz. 60); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. (wariant 2) ×1 (poz. 60)
+- **Fala 1:** Ocenzurowany agent 3. poziomu Lobotomy ×1 (poz. 60); Ocenzurowany agent 3. poziomu Lobotomy ×1 (poz. 60); Ocenzurowany agent 3. poziomu Lobotomy ×1 (poz. 60); Ocenzurowany agent 2. poziomu Lobotomy ×1 (poz. 60); Ocenzurowany agent 2. poziomu Lobotomy ×1 (poz. 60); Ocenzurowany agent 2. poziomu Lobotomy ×1 (poz. 60)
 
-*Opis przy wcześniejszym spotkaniu: Ocenzurowany Agent 3. Poziomu Lobotomy Corp., Ocenzurowany Agent 3. Poziomu Lobotomy Corp. (wariant 2).*
+*Opis przy wcześniejszym spotkaniu: Ocenzurowany agent 3. poziomu Lobotomy, Ocenzurowany agent 2. poziomu Lobotomy.*
 
 **Spotkanie 4 · Walka** (sektor 4; ścieżka 2 z 2) — *Głębia Hohenheima*
 
-- **Fala 1:** Ocenzurowany Agent 3. Poziomu Lobotomy Corp. ×1 (poz. 60); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. ×1 (poz. 60); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. ×1 (poz. 60); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. (wariant 2) ×1 (poz. 60); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. (wariant 2) ×1 (poz. 60); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. (wariant 2) ×1 (poz. 60)
+- **Fala 1:** Ocenzurowany agent 3. poziomu Lobotomy ×1 (poz. 60); Ocenzurowany agent 3. poziomu Lobotomy ×1 (poz. 60); Ocenzurowany agent 3. poziomu Lobotomy ×1 (poz. 60); Ocenzurowany agent 2. poziomu Lobotomy ×1 (poz. 60); Ocenzurowany agent 2. poziomu Lobotomy ×1 (poz. 60); Ocenzurowany agent 2. poziomu Lobotomy ×1 (poz. 60)
 
-*Opis przy wcześniejszym spotkaniu: Ocenzurowany Agent 3. Poziomu Lobotomy Corp., Ocenzurowany Agent 3. Poziomu Lobotomy Corp. (wariant 2).*
+*Opis przy wcześniejszym spotkaniu: Ocenzurowany agent 3. poziomu Lobotomy, Ocenzurowany agent 2. poziomu Lobotomy.*
 
 **Wydarzenie** (sektor 5; ścieżka 1 z 2) — *Głębia Hohenheima*
 
@@ -2204,9 +2204,9 @@ Badacz przeczkał obok nas.
 
 **Spotkanie 5 · Walka z Anomalią** (sektor 6) — *Głębia Hohenheima*
 
-- **Fala 1:** Peccatulum Gniewu ×1 (poz. 60); Peccatulum Gniewu ×1 (poz. 60); Peccatula Gniewu? ×1 (poz. 60); Peccatulum Obżarstwa ×1 (poz. 60); Peccatulum Obżarstwa ×1 (poz. 60)
+- **Fala 1:** Peccatulum Irae ×1 (poz. 60); Peccatulum Irae ×1 (poz. 60); Peccatulum Irae? ×1 (poz. 60); Peccatulum Gulae ×1 (poz. 60); Peccatulum Gulae ×1 (poz. 60)
 
-*Opis przy wcześniejszym spotkaniu: Peccatulum Gniewu, Peccatula Gniewu?, Peccatulum Obżarstwa.*
+*Opis przy wcześniejszym spotkaniu: Peccatulum Irae, Peccatulum Irae?, Peccatulum Gulae.*
 
 **Wydarzenie · Ćma Szkarłatnego Płomienia — Naruszenie Izolacji** (sektor 7; ścieżka 1 z 3) — *Głębia Hohenheima*
 
@@ -2247,9 +2247,9 @@ Naukowcy przekazali nam sprzęt E.G.O, który wciąż był testowany, nazywając
 
 *Walka po porażce:*
 
-- **Fala 1:** Ćma Szkarłatnego Płomienia ×1 (poz. 60)
+- **Fala 1:** Ćma Płomiennego Kwiatu ×1 (poz. 60)
 
-#### Ćma Szkarłatnego Płomienia
+#### Ćma Płomiennego Kwiatu
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 60).*
 
@@ -2264,7 +2264,7 @@ Naukowcy przekazali nam sprzęt E.G.O, który wciąż był testowany, nazywając
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                                                  |
 | ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -2287,25 +2287,25 @@ Naukowcy przekazali nam sprzęt E.G.O, który wciąż był testowany, nazywając
 
 *Opis:* Część
 
-##### Umiejętność: Uderzenie Ogniem
+##### Umiejętność: Płomienne uderzenie
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Obuch |          5 |         +6 |      1 |    1 |
 
-##### Umiejętność: Skrzydła Rozżarzenia
+##### Umiejętność: Skrzydła Płomiennego Kwiatu
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Obuch |          6 |         +6 |      1 |    1 |
 
-##### Umiejętność: Iskra
+##### Umiejętność: Podpalenie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Kłucie |          5 |         +4 |      2 |    1 |
 
-##### Umiejętność: Wybuch Pyłu
+##### Umiejętność: Wybuch pyłu
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -2323,7 +2323,7 @@ Naukowcy przekazali nam sprzęt E.G.O, który wciąż był testowany, nazywając
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Neutral | obrona: unik |          8 |         +8 |      1 |    1 |
 
-##### Umiejętność: Rozdmuchanie Płomieni
+##### Umiejętność: Podsycanie ognia
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
@@ -2331,10 +2331,10 @@ Naukowcy przekazali nam sprzęt E.G.O, który wciąż był testowany, nazywając
 
 **Pasywki:**
 
-- **Płonący Ognik** — zamienia Umiejętności o atrybucie innym niż Gniew, w liczbie równej wartości Ognika, na Atrybut Gniewu.
-- **Zazębujący się Szkarłatny Płomień** — przy trafieniu, nakłada [Podpalenie] w liczbie równej liczbie Umiejętności Atrybutu Gniewu, których Ćma Szkarłatnego Płomienia użyje w tej turze.
+- **Płonąca iskra** — zamienia Umiejętności o atrybucie innym niż Gniew, w liczbie równej wartości Ognika, na Atrybut Gniewu.
+- **Zazębiające się płomienie kwiatu** — przy trafieniu, nakłada [Podpalenie] w liczbie równej liczbie Umiejętności Atrybutu Gniewu, których Ćma Szkarłatnego Płomienia użyje w tej turze.
 przy trafieniu, przywraca HP równe (liczba Umiejętności Atrybutu Gniewu, których Ćma Szkarłatnego Płomienia użyje w tej turze x 2).
-- **Ostatni Ognik** — przy 30% HP lub mniej, zyskuje o 1 więcej [Ognik]
+- **Ostatnia iskra** — przy 30% HP lub mniej, zyskuje o 1 więcej [Ognik]
 
 **Wydarzenie · Wstrząsowa Stonoga** (sektor 7; ścieżka 2 z 3) — *Głębia Hohenheima*
 
@@ -2456,31 +2456,31 @@ W końcu nie mogliśmy zrobić nic innego, niż patrzeć, jak Faelantern rzeźbi
 
 *Opis:* Część
 
-##### Umiejętność: Zahaczona Przynęta
+##### Umiejętność: Połknięta przynęta
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Obuch |          5 |         +6 |      1 |    1 |
 
-##### Umiejętność: Kopiące Korzenie
+##### Umiejętność: Wwiercające się korzenie
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Obuch |          5 |         +9 |      1 |    1 |
 
-##### Umiejętność: Rozrastające się Korzenie
+##### Umiejętność: Rozrastające się korzenie
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Obuch |          6 |         +8 |      1 |    2 |
 
-##### Umiejętność: Podżerające Pędy
+##### Umiejętność: Wdzierające się łodygi
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Obuch |          7 |         +8 |      1 |    5 |
 
-##### Umiejętność: Odsłonięta Otchłań
+##### Umiejętność: Odsłonięta otchłań
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
@@ -2488,23 +2488,23 @@ W końcu nie mogliśmy zrobić nic innego, niż patrzeć, jak Faelantern rzeźbi
 
 **Pasywki:**
 
-- **Odsłonięta Otchłań** — odkrywa Korpus, gdy Wróżka zostaje zniszczona
+- **Odsłonięta otchłań** — odkrywa Korpus, gdy Wróżka zostaje zniszczona
 wszystkie Buffy i Debuffy wygasają, gdy Korpus ponownie się ukryje
-- **Zniszczony Pniak** — gdy Korpus zostaje zniszczony:
+- **Zniszczony pień** — gdy Korpus zostaje zniszczony:
 - Wróżka będzie miała 60% Maks. HP po odrośnięciu
 - Core przywraca o 20 więcej HP z efektów Umiejętności
 
 **Spotkanie 6 · Trudna walka z Anomalią** (sektor 8; ścieżka 1 z 2) — *Głębia Hohenheima*
 
-- **Fala 1:** Peccatula Lenistwa?? (wariant 2) ×1 (poz. 60); Peccatula Przygnębienia?? (wariant 2) ×1 (poz. 60)
+- **Fala 1:** Peccatulum Pigritiae?? (wariant 2) ×1 (poz. 60); Peccatulum Morositatis?? (wariant 2) ×1 (poz. 60)
 
-*Opis przy wcześniejszym spotkaniu: Peccatula Lenistwa?? (wariant 2), Peccatula Przygnębienia?? (wariant 2).*
+*Opis przy wcześniejszym spotkaniu: Peccatulum Pigritiae?? (wariant 2), Peccatulum Morositatis?? (wariant 2).*
 
 **Spotkanie 7 · Walka z Anomalią** (sektor 8; ścieżka 2 z 2) — *Głębia Hohenheima*
 
-- **Fala 1:** Peccatulum Lenistwa ×1 (poz. 60); Peccatula Lenistwa? ×1 (poz. 60); Peccatulum Pychy ×1 (poz. 60); Peccatula Pychy? ×1 (poz. 60)
+- **Fala 1:** Peccatulum Pigritiae ×1 (poz. 60); Peccatulum Pigritiae? ×1 (poz. 60); Peccatulum Superbiae ×1 (poz. 60); Peccatulum Superbiae? ×1 (poz. 60)
 
-*Opis przy wcześniejszym spotkaniu: Peccatulum Lenistwa, Peccatula Lenistwa?, Peccatulum Pychy, Peccatula Pychy?.*
+*Opis przy wcześniejszym spotkaniu: Peccatulum Pigritiae, Peccatulum Pigritiae?, Peccatulum Superbiae, Peccatulum Superbiae?.*
 
 **Wydarzenie · Przyjmij i prowadź badania.** (sektor 9; ścieżka 1 z 2) — *Głębia Hohenheima*
 
@@ -2988,7 +2988,7 @@ Choć w jego Zniekształconej formie nie zostało nic, co mianowalibyśmy ludzk�
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                                                                 |
 | ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -3000,31 +3000,31 @@ Choć w jego Zniekształconej formie nie zostało nic, co mianowalibyśmy ludzk�
 
 *Opis:* Część
 
-##### Umiejętność: Ucisk
+##### Umiejętność: Kompresja
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          6 |         +3 |      1 |    1 |
 
-##### Umiejętność: Rozbiórka
+##### Umiejętność: Rozkład
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Kłucie |          6 |         +3 |      1 |    1 |
 
-##### Umiejętność: Przeprowadzenie Analizy
+##### Umiejętność: Przeprowadzenie analizy
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Kłucie |          3 |         +8 |      1 |    4 |
 
-##### Umiejętność: Aktywacja Sekwencji Wymazania
+##### Umiejętność: Uruchomienie sekwencji anihilacji
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Kłucie |          2 |         +2 |      1 |    7 |
 
-##### Umiejętność: Kontemplacja
+##### Umiejętność: Rozważanie
 
 | Poz. | Grzech        | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -3079,5 +3079,5 @@ na koniec tury, jeżeli Tarcza zyskana dzięki temu efektowi została zniszczona
 na Początku tury **zyskuje 3 [Wrażliwość]** i traci 15 SP
 na koniec tury wysysa 5 SP od celów z wyższym SP niż ta jednostka (maks. 3 cele; w kolejności od najwyższego SP; nie kumuluje się na tym samym celu)
 (nie uruchamia się, gdy Hohenheim jest w Panice)
-- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
-- **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
+- **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Stała panika** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.

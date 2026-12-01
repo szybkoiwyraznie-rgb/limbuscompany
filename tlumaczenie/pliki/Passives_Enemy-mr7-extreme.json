@@ -9,8 +9,7 @@
     "dataList[id=7104701].name": {
       "pl": "Pociski HP",
       "kr_sha256": "376fbf1e52c4ed5cec3d56382e1a532b7e53d0b5e2de563a78ba227c3e55444f",
-      "en_sha256": "d45add37d7bc9689c7012ef5d7aa1232c344b3c8955d20b9072bec05eaa748bb",
-      "origin": "ai"
+      "en_sha256": "d45add37d7bc9689c7012ef5d7aa1232c344b3c8955d20b9072bec05eaa748bb"
     },
     "dataList[id=7105001].desc": {
       "pl": "na początku tury: zyskuje 2 [AttackDmgUp] i 2 [Vulnerable].",
@@ -19,10 +18,9 @@
       "origin": "ai"
     },
     "dataList[id=7105001].name": {
-      "pl": "Przeciążony Pocisk HP",
+      "pl": "Przeciążony pocisk HP",
       "kr_sha256": "633cf47c8ee13788160f974b681dd4be80e77ba49079055b6d0318ddd96c4613",
-      "en_sha256": "b722da730392c954dbe15e1bc0ff836f8382ae8b5fc3881c7473fd560f6da18c",
-      "origin": "ai"
+      "en_sha256": "b722da730392c954dbe15e1bc0ff836f8382ae8b5fc3881c7473fd560f6da18c"
     },
     "dataList[id=7105002].desc": {
       "pl": "na początku tury: jeżeli HP jednostki nie jest pełne, przywraca 25% HP (maks. 3 razy)",
@@ -31,10 +29,9 @@
       "origin": "ai"
     },
     "dataList[id=7105002].name": {
-      "pl": "Wstrzyknięcie Ampułki HP",
+      "pl": "Wstrzyknięcie ampułki HP",
       "kr_sha256": "0f745a282c8b6281e9b9c963a3de10b390d70b87e544648d40deae452065459c",
-      "en_sha256": "1a4e166d6e92dc559535e02e6e96a500b7630104c16081da357029e5a16b0d49",
-      "origin": "ai"
+      "en_sha256": "1a4e166d6e92dc559535e02e6e96a500b7630104c16081da357029e5a16b0d49"
     },
     "dataList[id=7105101].desc": {
       "pl": "na początku tury: przywraca 3% HP\nprzy mniej niż 50% HP, dodatkowo przywraca 5% HP",
@@ -45,8 +42,7 @@
     "dataList[id=7105101].name": {
       "pl": "Pociski HP",
       "kr_sha256": "376fbf1e52c4ed5cec3d56382e1a532b7e53d0b5e2de563a78ba227c3e55444f",
-      "en_sha256": "d45add37d7bc9689c7012ef5d7aa1232c344b3c8955d20b9072bec05eaa748bb",
-      "origin": "ai"
+      "en_sha256": "d45add37d7bc9689c7012ef5d7aa1232c344b3c8955d20b9072bec05eaa748bb"
     },
     "dataList[id=7105102].desc": {
       "pl": "jeżeli HP tej jednostki jest wyższe niż celu, zyskuje Moc Starcia +(różnica HP / 50) (maks. 3)\njeżeli jednostka zyskała Moc Starcia dzięki powyższemu efektowi, po zakończeniu ataku zyskuje 1 [Vulnerable]",
@@ -55,10 +51,9 @@
       "origin": "ai"
     },
     "dataList[id=7105102].name": {
-      "pl": "Marynata Tango",
+      "pl": "Marynata tango",
       "kr_sha256": "f36a632e037106c3400adce65de210658f7feeea97a609814d5ebb05dfee5ada",
-      "en_sha256": "7e19be6b5a7626ab90881928f29d3e8f6fd16c45af15e0d76a7db96b3313e173",
-      "origin": "ai"
+      "en_sha256": "7e19be6b5a7626ab90881928f29d3e8f6fd16c45af15e0d76a7db96b3313e173"
     },
     "dataList[id=7105501].desc": {
       "pl": "na początku tury: przywraca 3% HP\nprzy mniej niż 50% HP, dodatkowo przywraca 5% HP",
@@ -69,8 +64,7 @@
     "dataList[id=7105501].name": {
       "pl": "Pociski HP",
       "kr_sha256": "376fbf1e52c4ed5cec3d56382e1a532b7e53d0b5e2de563a78ba227c3e55444f",
-      "en_sha256": "d45add37d7bc9689c7012ef5d7aa1232c344b3c8955d20b9072bec05eaa748bb",
-      "origin": "ai"
+      "en_sha256": "d45add37d7bc9689c7012ef5d7aa1232c344b3c8955d20b9072bec05eaa748bb"
     },
     "dataList[id=7105502].desc": {
       "pl": "przy trafieniu Rewersem, nakłada 3 [Sinking]",
@@ -79,10 +73,9 @@
       "origin": "ai"
     },
     "dataList[id=7105502].name": {
-      "pl": "Fale Smutku",
+      "pl": "Napływ przygnębienia",
       "kr_sha256": "57a3cad19df1ef079ce79493d703d6782e4b099d4e32f3ce94f4384c50754da5",
-      "en_sha256": "13f0029f02348217e60144d66d1353190e764bcc90283472390405777d9060e2",
-      "origin": "ai"
+      "en_sha256": "13f0029f02348217e60144d66d1353190e764bcc90283472390405777d9060e2"
     },
     "dataList[id=7105503].desc": {
       "pl": "na koniec tury: traci 5 Poczytalności",
@@ -91,10 +84,9 @@
       "origin": "ai"
     },
     "dataList[id=7105503].name": {
-      "pl": "Rozlewający się Smutek",
+      "pl": "Przelewający się smutek",
       "kr_sha256": "55bb6cbae62444e305e35d96601de0cbe98c852b6d1929f7017ac036d1d0069a",
-      "en_sha256": "f566e284a1d66969e755444af00f288952331c70b3e4429b42abe6d0e23e800a",
-      "origin": "ai"
+      "en_sha256": "f566e284a1d66969e755444af00f288952331c70b3e4429b42abe6d0e23e800a"
     },
     "dataList[id=7105701].desc": {
       "pl": "na początku tury: przywraca 5% HP.",
@@ -103,10 +95,9 @@
       "origin": "ai"
     },
     "dataList[id=7105701].name": {
-      "pl": "Wstrzyknięcie Ampułki Leczącej",
+      "pl": "Wstrzyknięcie ampułki regenerującej",
       "kr_sha256": "212d2e0f1e2ecdd2a570f15e55a9af91e4a1d5beab4880a885a7a67a1fcbf982",
-      "en_sha256": "518812f4f998512a6a2fe718f4da8bf189bff4996ad2c6f5be0c914bfa00beea",
-      "origin": "ai"
+      "en_sha256": "518812f4f998512a6a2fe718f4da8bf189bff4996ad2c6f5be0c914bfa00beea"
     },
     "dataList[id=7105801].desc": {
       "pl": "na początku tury, zyskuje 2 [AttackDmgUp] i 2 [Vulnerable]",
@@ -115,10 +106,9 @@
       "origin": "ai"
     },
     "dataList[id=7105801].name": {
-      "pl": "Przeciążony Pocisk HP",
+      "pl": "Przeciążony pocisk HP",
       "kr_sha256": "633cf47c8ee13788160f974b681dd4be80e77ba49079055b6d0318ddd96c4613",
-      "en_sha256": "b722da730392c954dbe15e1bc0ff836f8382ae8b5fc3881c7473fd560f6da18c",
-      "origin": "ai"
+      "en_sha256": "b722da730392c954dbe15e1bc0ff836f8382ae8b5fc3881c7473fd560f6da18c"
     },
     "dataList[id=7105802].desc": {
       "pl": "przy mniej niż 25% HP, przywraca do 40% Maks. HP (maks. 1 raz)",
@@ -127,10 +117,9 @@
       "origin": "ai"
     },
     "dataList[id=7105802].name": {
-      "pl": "Podanie Awaryjnej Ampułki",
+      "pl": "Awaryjne podanie ampułki",
       "kr_sha256": "3070f925c95c9ce8c41bb282cd8f35787a42f644fd89dd9643efc2f19d9e91f2",
-      "en_sha256": "4e5add148613da6da76d9ff181b1ded6cf7f1e05c11600b72c4ebf2e2ae1d4a8",
-      "origin": "ai"
+      "en_sha256": "4e5add148613da6da76d9ff181b1ded6cf7f1e05c11600b72c4ebf2e2ae1d4a8"
     }
   }
 }

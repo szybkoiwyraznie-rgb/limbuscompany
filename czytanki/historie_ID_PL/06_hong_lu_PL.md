@@ -13,7 +13,7 @@ Nic dziwnego, że to dziecko tak reaguje.
 Bo Klan Kurokumo to organizacja podległa ‘Palcowi’, i to samemu Kciukowi.
 A Kciuk ponad wszystko ceni dyscyplinę, zasady i hierarchię…
 Tak samo jest z rangami w jego Syndykatach.
-Kumicho, kashira, hosa, wakashu… Im niżej, tym bardziej słowo przełożonego jest święte, a za nieposłuszeństwo podobno obcina się palce, ręce, a nawet głowy.
+Kumicho, kashira, zastępca, wakashu… Im niżej, tym bardziej słowo przełożonego jest święte, a za nieposłuszeństwo podobno obcina się palce, ręce, a nawet głowy.
 A jednak, jeśli jest jakiś powód, dla którego dziecko zwane kashirą trzyma przy sobie dziecko zwane Hong Lu…
 **Kashira:** Trzeba ci przyznać, że do ludzi to masz rękę jak nikt…
 Cóż, chyba nigdy nie odmawiał, kiedy mu coś zlecono.
@@ -856,7 +856,7 @@ He had faith that one day, someone will arrive with due recognition.
 **Hong Lu:** Title: Corpus Theater.
 **Hong Lu:** Do enjoy.
 
-## P10615 — Ch'unokkun S Corp.
+## P10615 — Łowca zbiegów S Corp.
 
 **Levelheaded Resident** (*District 19*): *pant* *pant* It's just up ahead, young man. Soon, we shall find ourselves past the border of the T Corp. Backstreets...
 **Youthful Resident** (*District 19*): What... *pant* What happened to everyone else?

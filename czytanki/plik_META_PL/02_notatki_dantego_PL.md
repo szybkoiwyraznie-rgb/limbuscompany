@@ -83,14 +83,14 @@ Hasła odsyłaczowe encyklopedii Dantego (`StoryTheaterDanteNote*`) oraz pełne 
 - **LCA**
 - **LCD**
 - **Lustrzana Kolej Refrakcyjna, linia 3**
-- **Monolit**
+- **Monolith**
 - **S Corp.**
 - **Peccatula**
 - **Peccatula 2. stadium**
 
 ### Hasła — zestaw 7
 
-- **Kamerdynerzy**
+- **Butlerzy**
 - **Cechy regionów**
 - **Lustrzana Kolej Refrakcyjna, linia 4**
 - **Terminal PDA**
@@ -511,7 +511,7 @@ Kiedy zapytałem, powiedział tylko: “Idzie do centrali”.
 
 - Nie wiem jeszcze, co oznacza ten skrót.
 
-- Może przy ważnych zadaniach, takich jak odzyskiwanie Zniekształceń czy Monolitów, współpracuje z LCD?
+- Może przy ważnych zadaniach, takich jak odzyskiwanie Zniekształceń czy Monolithów, współpracuje z LCD?
 
 - Podobno do LCA należy zespół operacji specjalnych złożony z rosłych postaci w czarnych strojach.
 
@@ -525,7 +525,7 @@ Kiedy zapytałem, powiedział tylko: “Idzie do centrali”.
 
 - Powstał po to, by rozszerzyć działalność Limbus Company w Mieście.
 
-- Członkini LCD imieniem Ezra pomogła nam, kiedy aktywnie odzyskiwaliśmy Monolit.
+- Członkini LCD imieniem Ezra pomogła nam, kiedy aktywnie odzyskiwaliśmy Monolith.
 
 - …Była jak Don Quixote, która trochę dorosła.
 
@@ -661,7 +661,7 @@ Mówią, że tam, gdzie stała, pojawiło się coś jakby… wieża, która pote
 
 - Sądząc po strażnikach z punktu kontrolnego, którzy w tamtej bitwie (wolałbym jej nie pamiętać) bez końca odnosili rany i dochodzili do siebie… Osobliwością K Corp. jest chyba zdolność ciągłego leczenia, nie, raczej regeneracji ran.
 
-Faust nazwała tę technologię helapoezą, ale w Mieście mówi się podobno po prostu o pociskach HP albo ampułkach HP.
+Faust nazwała tę technologię Helapoiesis, ale w Mieście mówi się podobno po prostu o pociskach HP albo ampułkach HP.
 
 Przez to wszyscy Grzesznicy wyginęli, a ja omal nie zemdlałem, przyjmując naraz ból ich wszystkich…
 
@@ -1215,7 +1215,7 @@ Zleceń nie mają zbyt wielu, więc organizują podobno także takie wydarzenia 
 
 - Skoro tworzą je Fikserzy, w razie potrzeby biorą też zlecenia bojowe, jak Warsztat Różany Klucz.
 
-## Kamerdynerzy
+## Butlerzy
 
 ### Zapiski #1 - 984.12.07
 
@@ -1225,7 +1225,7 @@ Zleceń nie mają zbyt wielu, więc organizują podobno także takie wydarzenia 
 
 - …Hm, czyli kończą karierę Fiksera, żeby znów zostać Fikserami?
 
-- Kamerdynerzy związani z rodem czy posiadłością często podobno pracują, nie wiedząc nawet, jaki kontrakt zawarli. A jeśli rzucą pracę ot tak, mogą ich odwiedzić łowcy Tabu albo biura kontraktowe…
+- Butlerzy związani z rodem czy posiadłością często podobno pracują, nie wiedząc nawet, jaki kontrakt zawarli. A jeśli rzucą pracę ot tak, mogą ich odwiedzić łowcy Tabu albo biura kontraktowe…
 
 - Uważam, że to niesprawiedliwe, ale chyba nie ma na to rady. Mimo to to jedna z niewielu posad na całe życie, przy których w Mieście mniej trzeba martwić się o chleb, więc mało kto chce odejść.
 
@@ -1697,19 +1697,19 @@ Czuję przy tym chyba coś podobnego do tego, co czuję, patrząc na gwiazdę i 
 
 - Zostaje mnóstwo pytań: dlaczego tylko mnie nie wymazano pamięci i dlaczego w takim razie nie pamiętam samej procedury?
 
-## Monolit
+## Monolith
 
 ### Zapiski #1 - 984.11.10
 
-- Czarna stela, która wymusza Zniekształcenie. W Limbus Company nazywa się ją chyba Monolitem.
+- Czarna stela, która wymusza Zniekształcenie. W Limbus Company nazywa się ją chyba Monolithem.
 
 - Podobnie jak Złota Gałąź wywołuje lub wzmacnia Zniekształcenia. Ale w przeciwieństwie do Złotej Gałęzi to przedmiot, który służy chyba wyłącznie wywoływaniu i wzmacnianiu Zniekształceń.
 
-- Sądząc po tym, jak kilka razy zetknąłem się ze Złotymi Gałęziami, Monolit i Złota Gałąź mają podobne, a jednak różne właściwości.
+- Sądząc po tym, jak kilka razy zetknąłem się ze Złotymi Gałęziami, Monolith i Złota Gałąź mają podobne, a jednak różne właściwości.
 
 ### Zapiski #2 - 984.11.11
 
-- Jeśli Złota Gałąź wzmacnia i uwalnia uczucia, od gorących po ciepłe, to Monolit zmusza do zmierzenia się z tym, co wrze w otchłani, aż to coś się przeleje i w końcu wybuchnie.
+- Jeśli Złota Gałąź wzmacnia i uwalnia uczucia, od gorących po ciepłe, to Monolith zmusza do zmierzenia się z tym, co wrze w otchłani, aż to coś się przeleje i w końcu wybuchnie.
 
 - W przeciwieństwie do Złotej Gałęzi to chyba jakieś urządzenie, bo da się go włączać i wyłączać. Obsługa przypominała łamigłówkę z labiryntem, więc była bardzo trudna.
 

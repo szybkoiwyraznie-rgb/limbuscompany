@@ -6,9 +6,9 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 ### Etap 2-2 · Lombard
 
-- **Fala 1:** Chuligan Liczący Liczby ×3 (poz. 6); Ostry Chuligan ×1 (poz. 6) (wsparcie); Chuligan z Wielkim Łbem ×1 (poz. 6) (wsparcie); Ostry Chuligan ×1 (poz. 6) (wsparcie); Chuligan z Wielkim Łbem ×1 (poz. 6) (wsparcie)
+- **Fala 1:** Zbir-rachmistrz ×3 (poz. 6); Bystry zbir ×1 (poz. 6) (wsparcie); Herszt zbirów ×1 (poz. 6) (wsparcie); Bystry zbir ×1 (poz. 6) (wsparcie); Herszt zbirów ×1 (poz. 6) (wsparcie)
 
-#### Chuligan Liczący Liczby
+#### Zbir-rachmistrz
 
 *Wystąpienia w tej części: ×3 w 1 spotkaniu (poz. 6).*
 
@@ -28,13 +28,13 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Opis:* Zwykły Wróg
 
-##### Umiejętność: Nieudolna Rąbanka
+##### Umiejętność: Nieporadne cięcie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          3 |         +3 |      1 |    1 |
 
-#### Ostry Chuligan
+#### Bystry zbir
 
 *Wystąpienia w tej części: ×2 w 1 spotkaniu (poz. 6) · też jako wsparcie.*
 
@@ -54,13 +54,13 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Opis:* Zwykły Wróg
 
-##### Umiejętność: Skolcone Pchnięcie
+##### Umiejętność: Niezgrabne dźgnięcie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Kłucie |          2 |         +5 |      1 |    1 |
 
-#### Chuligan z Wielkim Łbem
+#### Herszt zbirów
 
 *Wystąpienia w tej części: ×2 w 1 spotkaniu (poz. 6) · też jako wsparcie.*
 
@@ -80,13 +80,13 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Opis:* Zwykły Wróg
 
-##### Umiejętność: Obuch (×3)
+##### Umiejętność: Okładanie (×3)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Obuch |          3 |         +2 |      2 |    1 |
 
-##### Umiejętność: Ciężki Cios
+##### Umiejętność: Ciężkie uderzenie
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
@@ -100,9 +100,9 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 ### Etap 2-4 · Wszy
 
-- **Fala 1:** Przechwalający Się Tingtangczyk ×2 (poz. 7); Nienawidzący Fasoli Tingtangczyk ×1 (poz. 7); Przechwalający Się Tingtangczyk ×1 (poz. 7) (wsparcie); Nienawidzący Fasoli Tingtangczyk ×1 (poz. 7) (wsparcie); Przechwalający Się Tingtangczyk ×1 (poz. 7) (wsparcie); Nienawidzący Fasoli Tingtangczyk ×1 (poz. 7) (wsparcie)
+- **Fala 1:** Tingtangowiec, który chciał być groźny ×2 (poz. 7); Tingtangowiec nielubiący fasoli ×1 (poz. 7); Tingtangowiec, który chciał być groźny ×1 (poz. 7) (wsparcie); Tingtangowiec nielubiący fasoli ×1 (poz. 7) (wsparcie); Tingtangowiec, który chciał być groźny ×1 (poz. 7) (wsparcie); Tingtangowiec nielubiący fasoli ×1 (poz. 7) (wsparcie)
 
-#### Przechwalający Się Tingtangczyk
+#### Tingtangowiec, który chciał być groźny
 
 *Wystąpienia w tej części: ×14 w 4 spotkaniach (poz. 7, 8, 9, 11) · też jako wsparcie.*
 
@@ -128,19 +128,19 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          3 |         +5 |      1 |    1 |
 
-##### Umiejętność: Paskudne Uderzenie (×2)
+##### Umiejętność: Podłe uderzenie (×2)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          3 |         +3 |      2 |    1 |
 
-##### Umiejętność: Malutkie Marzenie
+##### Umiejętność: Małe życzenie
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Obuch |          4 |         +2 |      1 |    1 |
 
-#### Nienawidzący Fasoli Tingtangczyk
+#### Tingtangowiec nielubiący fasoli
 
 *Wystąpienia w tej części: ×14 w 4 spotkaniach (poz. 7, 8, 9, 11) · też jako wsparcie.*
 
@@ -160,19 +160,19 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Opis:* Zwykły Wróg
 
-##### Umiejętność: Cięcie w Dół (×3)
+##### Umiejętność: Cięcie w dół (×3)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |          2 |         +6 |      1 |    1 |
 
-##### Umiejętność: Masywne Cięcie (×2)
+##### Umiejętność: Ciężkie cięcie (×2)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |          3 |         +1 |      3 |    1 |
 
-##### Umiejętność: Malutkie Marzenie
+##### Umiejętność: Małe życzenie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -180,11 +180,11 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 ### Etap 2-5 · Jesteśmy z Limbu…
 
-- **Fala 1:** Przechwalający Się Tingtangczyk ×4 (poz. 8); Nienawidzący Fasoli Tingtangczyk ×1 (poz. 8) (wsparcie); Nienawidzący Fasoli Tingtangczyk ×1 (poz. 8) (wsparcie); Nienawidzący Fasoli Tingtangczyk ×1 (poz. 8) (wsparcie); Prowincjonalny Tingtangczyk ×1 (poz. 8) (wsparcie)
+- **Fala 1:** Tingtangowiec, który chciał być groźny ×4 (poz. 8); Tingtangowiec nielubiący fasoli ×1 (poz. 8) (wsparcie); Tingtangowiec nielubiący fasoli ×1 (poz. 8) (wsparcie); Tingtangowiec nielubiący fasoli ×1 (poz. 8) (wsparcie); Tingtangowiec z wiejskim akcentem ×1 (poz. 8) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Przechwalający Się Tingtangczyk, Nienawidzący Fasoli Tingtangczyk.*
+*Opis przy wcześniejszym spotkaniu: Tingtangowiec, który chciał być groźny, Tingtangowiec nielubiący fasoli.*
 
-#### Prowincjonalny Tingtangczyk
+#### Tingtangowiec z wiejskim akcentem
 
 *Wystąpienia w tej części: ×9 w 3 spotkaniach (poz. 8, 9, 11) · też jako wsparcie.*
 
@@ -204,19 +204,19 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Opis:* Zwykły Wróg
 
-##### Umiejętność: Kłucie (×3)
+##### Umiejętność: Dłubnięcie (×3)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          2 |         +2 |      2 |    1 |
 
-##### Umiejętność: Podłe Pchnięcie (×2)
+##### Umiejętność: Niecne pchnięcie (×2)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          3 |         +7 |      1 |    1 |
 
-##### Umiejętność: Malutkie Marzenie
+##### Umiejętność: Małe życzenie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -224,17 +224,17 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 ### Etap 2-6 · Wieża z aut
 
-- **Fala 1:** Przechwalający Się Tingtangczyk ×2 (poz. 9); Nienawidzący Fasoli Tingtangczyk ×2 (poz. 9); Prowincjonalny Tingtangczyk ×1 (poz. 9); Przechwalający Się Tingtangczyk ×1 (poz. 9) (wsparcie); Nienawidzący Fasoli Tingtangczyk ×1 (poz. 9) (wsparcie); Prowincjonalny Tingtangczyk ×1 (poz. 9) (wsparcie); Nienawidzący Fasoli Tingtangczyk ×1 (poz. 9) (wsparcie); Prowincjonalny Tingtangczyk ×1 (poz. 9) (wsparcie)
+- **Fala 1:** Tingtangowiec, który chciał być groźny ×2 (poz. 9); Tingtangowiec nielubiący fasoli ×2 (poz. 9); Tingtangowiec z wiejskim akcentem ×1 (poz. 9); Tingtangowiec, który chciał być groźny ×1 (poz. 9) (wsparcie); Tingtangowiec nielubiący fasoli ×1 (poz. 9) (wsparcie); Tingtangowiec z wiejskim akcentem ×1 (poz. 9) (wsparcie); Tingtangowiec nielubiący fasoli ×1 (poz. 9) (wsparcie); Tingtangowiec z wiejskim akcentem ×1 (poz. 9) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Przechwalający Się Tingtangczyk, Nienawidzący Fasoli Tingtangczyk, Prowincjonalny Tingtangczyk.*
+*Opis przy wcześniejszym spotkaniu: Tingtangowiec, który chciał być groźny, Tingtangowiec nielubiący fasoli, Tingtangowiec z wiejskim akcentem.*
 
 ### Etap 2-7 · Kanister życzeń
 
-- **Fala 1:** Prowincjonalny Tingtangczyk ×2 (poz. 11); Przechwalający Się Tingtangczyk ×1 (poz. 11); Nienawidzący Fasoli Tingtangczyk ×1 (poz. 11); Prowincjonalny Tingtangczyk ×1 (poz. 11) (wsparcie); Przechwalający Się Tingtangczyk ×1 (poz. 11) (wsparcie); Nienawidzący Fasoli Tingtangczyk ×1 (poz. 11) (wsparcie); Nienawidzący Fasoli Tingtangczyk ×1 (poz. 11) (wsparcie); Przechwalający Się Tingtangczyk ×1 (poz. 11) (wsparcie); Nienawidzący Fasoli Tingtangczyk ×1 (poz. 11) (wsparcie); Prowincjonalny Tingtangczyk ×1 (poz. 11) (wsparcie); Prowincjonalny Tingtangczyk ×1 (poz. 11) (wsparcie); Boss Gangu Tingtang ×1 (poz. 11) (wsparcie)
+- **Fala 1:** Tingtangowiec z wiejskim akcentem ×2 (poz. 11); Tingtangowiec, który chciał być groźny ×1 (poz. 11); Tingtangowiec nielubiący fasoli ×1 (poz. 11); Tingtangowiec z wiejskim akcentem ×1 (poz. 11) (wsparcie); Tingtangowiec, który chciał być groźny ×1 (poz. 11) (wsparcie); Tingtangowiec nielubiący fasoli ×1 (poz. 11) (wsparcie); Tingtangowiec nielubiący fasoli ×1 (poz. 11) (wsparcie); Tingtangowiec, który chciał być groźny ×1 (poz. 11) (wsparcie); Tingtangowiec nielubiący fasoli ×1 (poz. 11) (wsparcie); Tingtangowiec z wiejskim akcentem ×1 (poz. 11) (wsparcie); Tingtangowiec z wiejskim akcentem ×1 (poz. 11) (wsparcie); Szef gangu Tingtang ×1 (poz. 11) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Prowincjonalny Tingtangczyk, Przechwalający Się Tingtangczyk, Nienawidzący Fasoli Tingtangczyk.*
+*Opis przy wcześniejszym spotkaniu: Tingtangowiec z wiejskim akcentem, Tingtangowiec, który chciał być groźny, Tingtangowiec nielubiący fasoli.*
 
-#### Boss Gangu Tingtang
+#### Szef gangu Tingtang
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 11) · też jako wsparcie.*
 
@@ -254,7 +254,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Opis:* Wróg-Boss
 
-##### Umiejętność: Podcięcie Gardła (×3)
+##### Umiejętność: Podcięcie gardła (×3)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -266,25 +266,25 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          2 |         +4 |      2 |    1 |
 
-##### Umiejętność: Spadaj! (×3)
+##### Umiejętność: Spierdalaj! (×3)
 
 | Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | obrona: kontra |          3 |         +8 |      1 |    1 |
 
-##### Umiejętność: Okaleczenie
+##### Umiejętność: Masakra
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Kłucie |          1 |         +3 |      3 |    1 |
 
-##### Umiejętność: Iskrzące Marzenie
+##### Umiejętność: Błyskające życzenie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Cięcie |          4 |         +3 |      1 |    1 |
 
-##### Umiejętność: Pokażę Ci, Co To Znaczy…!
+##### Umiejętność: Ja wam pokażę…!
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -293,13 +293,13 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 **Pasywki:**
 
 - **Wielki Szef** — gdy ta jednostka zostaje pokonana, wszyscy jej sojusznicy tracą 45 Poczytalności.
-- **Nie Ja, Chłopaki!** — ta jednostka traci 15 Poczytalności za każdym razem, gdy zostaje pokonany sojusznik.
+- **Chłopaki!** — ta jednostka traci 15 Poczytalności za każdym razem, gdy zostaje pokonany sojusznik.
 
 ### Etap 2-8 · Automaty do gry
 
-- **Fala 1:** Sztywny Ochroniarz Kasyna ×3 (poz. 10); Sztywny Ochroniarz Kasyna ×1 (poz. 10) (wsparcie); Pewny Siebie Ochroniarz Kasyna ×1 (poz. 10) (wsparcie); Sztywny Ochroniarz Kasyna ×1 (poz. 10) (wsparcie); Pewny Siebie Ochroniarz Kasyna ×1 (poz. 10) (wsparcie)
+- **Fala 1:** Wyprężony ochroniarz kasyna ×3 (poz. 10); Wyprężony ochroniarz kasyna ×1 (poz. 10) (wsparcie); Pewny siebie ochroniarz kasyna ×1 (poz. 10) (wsparcie); Wyprężony ochroniarz kasyna ×1 (poz. 10) (wsparcie); Pewny siebie ochroniarz kasyna ×1 (poz. 10) (wsparcie)
 
-#### Sztywny Ochroniarz Kasyna
+#### Wyprężony ochroniarz kasyna
 
 *Wystąpienia w tej części: ×14 w 6 spotkaniach (poz. 10, 11, 12) · też jako wsparcie.*
 
@@ -319,25 +319,25 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Opis:* Zwykły Wróg
 
-##### Umiejętność: Wykryto Intruza! (×3)
+##### Umiejętność: Wykryto intruza! (×3)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Obuch |          2 |         +3 |      2 |    1 |
 
-##### Umiejętność: Ni z ruszenia! (×2)
+##### Umiejętność: Ani drgnij! (×2)
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Obuch |          3 |         +7 |      1 |    1 |
 
-##### Umiejętność: Będzie Boleć!
+##### Umiejętność: Zaboli!
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Obuch |          2 |         +2 |      3 |    1 |
 
-#### Pewny Siebie Ochroniarz Kasyna
+#### Pewny siebie ochroniarz kasyna
 
 *Wystąpienia w tej części: ×12 w 6 spotkaniach (poz. 10, 11, 12) · też jako wsparcie.*
 
@@ -357,19 +357,19 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Opis:* Zwykły Wróg
 
-##### Umiejętność: Wykryto Intruza! (×3)
+##### Umiejętność: Wykryto intruza! (×3)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Obuch |          2 |         +3 |      2 |    1 |
 
-##### Umiejętność: Ani kroku! (×2)
+##### Umiejętność: Stój, gdzie stoisz! (×2)
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Obuch |          3 |         +2 |      2 |    1 |
 
-##### Umiejętność: Będzie Boleć!
+##### Umiejętność: Zaboli!
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
@@ -377,11 +377,11 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 ### Etap 2-9 · Performans
 
-- **Fala 1:** Sztywny Ochroniarz Kasyna ×2 (poz. 10); Pewny Siebie Ochroniarz Kasyna ×2 (poz. 10); Sztywny Ochroniarz Kasyna ×1 (poz. 10) (wsparcie); Pewny Siebie Ochroniarz Kasyna ×1 (poz. 10) (wsparcie); Skupiony Ochroniarz Kasyna ×1 (poz. 10) (wsparcie); Skupiony Ochroniarz Kasyna ×1 (poz. 10) (wsparcie); Szef Ochroniarzy Kasyna ×1 (poz. 10) (wsparcie)
+- **Fala 1:** Wyprężony ochroniarz kasyna ×2 (poz. 10); Pewny siebie ochroniarz kasyna ×2 (poz. 10); Wyprężony ochroniarz kasyna ×1 (poz. 10) (wsparcie); Pewny siebie ochroniarz kasyna ×1 (poz. 10) (wsparcie); Opanowany ochroniarz kasyna ×1 (poz. 10) (wsparcie); Opanowany ochroniarz kasyna ×1 (poz. 10) (wsparcie); Szef ochrony kasyna ×1 (poz. 10) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Sztywny Ochroniarz Kasyna, Pewny Siebie Ochroniarz Kasyna.*
+*Opis przy wcześniejszym spotkaniu: Wyprężony ochroniarz kasyna, Pewny siebie ochroniarz kasyna.*
 
-#### Skupiony Ochroniarz Kasyna
+#### Opanowany ochroniarz kasyna
 
 *Wystąpienia w tej części: ×3 w 2 spotkaniach (poz. 10, 12) · też jako wsparcie.*
 
@@ -401,19 +401,19 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Opis:* Zwykły Wróg
 
-##### Umiejętność: Wykryto Intruza! (×3)
+##### Umiejętność: Wykryto intruza! (×3)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Obuch |          2 |         +3 |      2 |    1 |
 
-##### Umiejętność: Będzie Boleć! (×2)
+##### Umiejętność: Zaboli! (×2)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Obuch |          2 |         +2 |      3 |    1 |
 
-#### Szef Ochroniarzy Kasyna
+#### Szef ochrony kasyna
 
 *Wystąpienia w tej części: ×5 w 3 spotkaniach (poz. 10, 12) · też jako wsparcie.*
 
@@ -433,25 +433,25 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Opis:* Zwykły Wróg
 
-##### Umiejętność: Intruz Namierzony (×2)
+##### Umiejętność: Namierzono intruza (×2)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Obuch |          2 |         +1 |      3 |    1 |
 
-##### Umiejętność: Wykluczone (×2)
+##### Umiejętność: Nie ma mowy (×2)
 
 | Poz. | Grzech   | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | -------------- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | obrona: kontra |          3 |         +7 |      1 |    1 |
 
-##### Umiejętność: Uważne Powstrzymywanie
+##### Umiejętność: Ostrożne powstrzymanie
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Obuch |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Aresztowanie na Oślep
+##### Umiejętność: Bezwzględne obezwładnienie
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
@@ -459,12 +459,12 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 ### Etap 2-10 · U.K.
 
-- **Fala 1:** Sztywny Ochroniarz Kasyna ×2 (poz. 11); Wesoły Członek Gangu Mariachi ×2 (poz. 11)
-- **Fala 2:** Sztywny Ochroniarz Kasyna ×1 (poz. 11); Pewny Siebie Ochroniarz Kasyna ×1 (poz. 11); Wesoły Członek Gangu Mariachi ×2 (poz. 11)
+- **Fala 1:** Wyprężony ochroniarz kasyna ×2 (poz. 11); Wesoły mariachi ×2 (poz. 11)
+- **Fala 2:** Wyprężony ochroniarz kasyna ×1 (poz. 11); Pewny siebie ochroniarz kasyna ×1 (poz. 11); Wesoły mariachi ×2 (poz. 11)
 
-*Opis przy wcześniejszym spotkaniu: Sztywny Ochroniarz Kasyna, Pewny Siebie Ochroniarz Kasyna.*
+*Opis przy wcześniejszym spotkaniu: Wyprężony ochroniarz kasyna, Pewny siebie ochroniarz kasyna.*
 
-#### Wesoły Członek Gangu Mariachi
+#### Wesoły mariachi
 
 *Wystąpienia w tej części: ×15 w 4 spotkaniach (poz. 11, 12, 13) · też jako wsparcie.*
 
@@ -490,7 +490,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Kłucie |          2 |         +1 |      3 |    1 |
 
-##### Umiejętność: Taniec Pokoju (×2)
+##### Umiejętność: Taniec pokoju (×2)
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -502,7 +502,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Neutral | obrona: unik |          2 |         +6 |      1 |    1 |
 
-##### Umiejętność: Pojedynek Taneczny
+##### Umiejętność: Pojedynek taneczny
 
 | Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -510,12 +510,12 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 ### Etap 2-11 · U.K. 2
 
-- **Fala 1:** Wesoły Członek Gangu Mariachi ×4 (poz. 11)
-- **Fala 2:** Ożywiony Członek Gangu Mariachi ×4 (poz. 11)
+- **Fala 1:** Wesoły mariachi ×4 (poz. 11)
+- **Fala 2:** Żwawy mariachi ×4 (poz. 11)
 
-*Opis przy wcześniejszym spotkaniu: Wesoły Członek Gangu Mariachi.*
+*Opis przy wcześniejszym spotkaniu: Wesoły mariachi.*
 
-#### Ożywiony Członek Gangu Mariachi
+#### Żwawy mariachi
 
 *Wystąpienia w tej części: ×14 w 3 spotkaniach (poz. 11, 12, 13) · też jako wsparcie.*
 
@@ -541,19 +541,19 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Kłucie |          2 |         +1 |      3 |    1 |
 
-##### Umiejętność: Taniec Namiętności (×2)
+##### Umiejętność: Taniec namiętności (×2)
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Cięcie |          3 |         +2 |      2 |    1 |
 
-##### Umiejętność: Pojedynek Taneczny (×2)
+##### Umiejętność: Pojedynek taneczny (×2)
 
 | Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Cięcie |          2 |         +2 |      3 |    1 |
 
-##### Umiejętność: Wesołe Pchnięcia
+##### Umiejętność: Wesołe dźgnięcia
 
 | Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -561,12 +561,12 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 ### Etap 2-12 · Porywający taniec
 
-- **Fala 1:** Wesoły Członek Gangu Mariachi (wariant 2) ×3 (poz. 12); Ożywiony Członek Gangu Mariachi ×2 (poz. 12)
-- **Fala 2:** Wesoły Członek Gangu Mariachi ×2 (poz. 12); Ożywiony Członek Gangu Mariachi ×3 (poz. 12)
+- **Fala 1:** Wesoły mariachi (wariant 2) ×3 (poz. 12); Żwawy mariachi ×2 (poz. 12)
+- **Fala 2:** Wesoły mariachi ×2 (poz. 12); Żwawy mariachi ×3 (poz. 12)
 
-*Opis przy wcześniejszym spotkaniu: Ożywiony Członek Gangu Mariachi, Wesoły Członek Gangu Mariachi.*
+*Opis przy wcześniejszym spotkaniu: Żwawy mariachi, Wesoły mariachi.*
 
-#### Wesoły Członek Gangu Mariachi (wariant 2)
+#### Wesoły mariachi (wariant 2)
 
 *Wystąpienia w tej części: ×3 w 1 spotkaniu (poz. 12).*
 
@@ -592,7 +592,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Kłucie |          2 |         +1 |      3 |    1 |
 
-##### Umiejętność: Taniec Pokoju (×2)
+##### Umiejętność: Taniec pokoju (×2)
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -604,7 +604,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Neutral | obrona: unik |          2 |         +6 |      1 |    1 |
 
-##### Umiejętność: Pojedynek Taneczny
+##### Umiejętność: Pojedynek taneczny
 
 | Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -612,11 +612,11 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 ### Etap 2-13 · Powitanie
 
-- **Fala 1:** Sztywny Ochroniarz Kasyna ×1 (poz. 10); Pewny Siebie Ochroniarz Kasyna ×2 (poz. 10); Rozgrzewający Się Członek Ekipy Tieqiu ×1 (poz. 10); Pewny Siebie Ochroniarz Kasyna ×1 (poz. 10) (wsparcie); Rozgrzewający Się Członek Ekipy Tieqiu ×1 (poz. 10) (wsparcie); Pewny Siebie Ochroniarz Kasyna ×1 (poz. 10) (wsparcie); Rozgrzewający Się Członek Ekipy Tieqiu ×1 (poz. 10) (wsparcie)
+- **Fala 1:** Wyprężony ochroniarz kasyna ×1 (poz. 10); Pewny siebie ochroniarz kasyna ×2 (poz. 10); Rozgrzewający się członek Tieqiu ×1 (poz. 10); Pewny siebie ochroniarz kasyna ×1 (poz. 10) (wsparcie); Rozgrzewający się członek Tieqiu ×1 (poz. 10) (wsparcie); Pewny siebie ochroniarz kasyna ×1 (poz. 10) (wsparcie); Rozgrzewający się członek Tieqiu ×1 (poz. 10) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Sztywny Ochroniarz Kasyna, Pewny Siebie Ochroniarz Kasyna.*
+*Opis przy wcześniejszym spotkaniu: Wyprężony ochroniarz kasyna, Pewny siebie ochroniarz kasyna.*
 
-#### Rozgrzewający Się Członek Ekipy Tieqiu
+#### Rozgrzewający się członek Tieqiu
 
 *Wystąpienia w tej części: ×14 w 3 spotkaniach (poz. 10, 11, 12) · też jako wsparcie.*
 
@@ -636,25 +636,25 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Opis:* Zwykły Wróg
 
-##### Umiejętność: Deszcz Obelg (×2)
+##### Umiejętność: Grad wyzwisk (×2)
 
 | Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Kłucie |          5 |         −1 |      2 |    1 |
 
-##### Umiejętność: Rozłupię Ci Ten Łeb (×3)
+##### Umiejętność: Łeb ci rozwalę, ino patrz (×3)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          3 |         +7 |      1 |    1 |
 
-##### Umiejętność: Na Co Patrzysz, Gało? (×2)
+##### Umiejętność: Czego się gapisz, ha? (×2)
 
 | Poz. | Grzech        | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | -------------- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | obrona: kontra |          4 |         +4 |      1 |    1 |
 
-##### Umiejętność: No!
+##### Umiejętność: Ej!
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
@@ -662,11 +662,11 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 ### Etap 2-14 · Powitanie 2
 
-- **Fala 1:** Zagrażający Członek Ekipy Tieqiu ×2 (poz. 11); Rozgrzewający Się Członek Ekipy Tieqiu ×2 (poz. 11); Zagrażający Członek Ekipy Tieqiu ×1 (poz. 11) (wsparcie); Rozgrzewający Się Członek Ekipy Tieqiu ×1 (poz. 11) (wsparcie); Zagrażający Członek Ekipy Tieqiu ×1 (poz. 11) (wsparcie); Rozgrzewający Się Członek Ekipy Tieqiu ×1 (poz. 11) (wsparcie); Rozgrzewający Się Członek Ekipy Tieqiu ×1 (poz. 11) (wsparcie)
+- **Fala 1:** Groźny członek Tieqiu ×2 (poz. 11); Rozgrzewający się członek Tieqiu ×2 (poz. 11); Groźny członek Tieqiu ×1 (poz. 11) (wsparcie); Rozgrzewający się członek Tieqiu ×1 (poz. 11) (wsparcie); Groźny członek Tieqiu ×1 (poz. 11) (wsparcie); Rozgrzewający się członek Tieqiu ×1 (poz. 11) (wsparcie); Rozgrzewający się członek Tieqiu ×1 (poz. 11) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Rozgrzewający Się Członek Ekipy Tieqiu.*
+*Opis przy wcześniejszym spotkaniu: Rozgrzewający się członek Tieqiu.*
 
-#### Zagrażający Członek Ekipy Tieqiu
+#### Groźny członek Tieqiu
 
 *Wystąpienia w tej części: ×8 w 2 spotkaniach (poz. 11, 12) · też jako wsparcie.*
 
@@ -686,25 +686,25 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Opis:* Zwykły Wróg
 
-##### Umiejętność: Krwawe Powitanie (×2)
+##### Umiejętność: Krwawe powitanie (×2)
 
 | Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Kłucie |          9 |         −4 |      1 |    1 |
 
-##### Umiejętność: Porozrywam Cię na Strzępy (×3)
+##### Umiejętność: Rozedrę cię, ino patrz (×3)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          2 |         +3 |      2 |    1 |
 
-##### Umiejętność: Na Co Patrzysz, Gało? (×2)
+##### Umiejętność: Czego się gapisz, ha? (×2)
 
 | Poz. | Grzech        | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | -------------- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | obrona: kontra |          4 |         +4 |      1 |    1 |
 
-##### Umiejętność: No!
+##### Umiejętność: Ej!
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
@@ -712,17 +712,17 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 ### Etap 2-15 · Ozór
 
-- **Fala 1:** Zagrażający Członek Ekipy Tieqiu ×2 (poz. 12); Rozgrzewający Się Członek Ekipy Tieqiu ×3 (poz. 12); Zagrażający Członek Ekipy Tieqiu ×1 (poz. 12) (wsparcie); Rozgrzewający Się Członek Ekipy Tieqiu ×1 (poz. 12) (wsparcie); Zagrażający Członek Ekipy Tieqiu ×1 (poz. 12) (wsparcie); Rozgrzewający Się Członek Ekipy Tieqiu ×1 (poz. 12) (wsparcie); Rozgrzewający Się Członek Ekipy Tieqiu ×1 (poz. 12) (wsparcie)
+- **Fala 1:** Groźny członek Tieqiu ×2 (poz. 12); Rozgrzewający się członek Tieqiu ×3 (poz. 12); Groźny członek Tieqiu ×1 (poz. 12) (wsparcie); Rozgrzewający się członek Tieqiu ×1 (poz. 12) (wsparcie); Groźny członek Tieqiu ×1 (poz. 12) (wsparcie); Rozgrzewający się członek Tieqiu ×1 (poz. 12) (wsparcie); Rozgrzewający się członek Tieqiu ×1 (poz. 12) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Zagrażający Członek Ekipy Tieqiu, Rozgrzewający Się Członek Ekipy Tieqiu.*
+*Opis przy wcześniejszym spotkaniu: Groźny członek Tieqiu, Rozgrzewający się członek Tieqiu.*
 
 ### Etap 2-18 · Zwycięzca
 
-- **Fala 1:** Wesoły Członek Gangu Mariachi ×2 (poz. 13); Ożywiony Członek Gangu Mariachi ×2 (poz. 13); Wesoły Członek Gangu Mariachi ×1 (poz. 13) (wsparcie); Ożywiony Członek Gangu Mariachi ×1 (poz. 13) (wsparcie); Wesoły Członek Gangu Mariachi ×1 (poz. 13) (wsparcie); Ożywiony Członek Gangu Mariachi ×1 (poz. 13) (wsparcie); Wesoły Członek Gangu Mariachi ×1 (poz. 13) (wsparcie); Ożywiony Członek Gangu Mariachi ×1 (poz. 13) (wsparcie); Ayed ×1 (poz. 13) (wsparcie)
+- **Fala 1:** Wesoły mariachi ×2 (poz. 13); Żwawy mariachi ×2 (poz. 13); Wesoły mariachi ×1 (poz. 13) (wsparcie); Żwawy mariachi ×1 (poz. 13) (wsparcie); Wesoły mariachi ×1 (poz. 13) (wsparcie); Żwawy mariachi ×1 (poz. 13) (wsparcie); Wesoły mariachi ×1 (poz. 13) (wsparcie); Żwawy mariachi ×1 (poz. 13) (wsparcie); Aida ×1 (poz. 13) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Wesoły Członek Gangu Mariachi, Ożywiony Członek Gangu Mariachi.*
+*Opis przy wcześniejszym spotkaniu: Wesoły mariachi, Żwawy mariachi.*
 
-#### Ayed
+#### Aida
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 13) · też jako wsparcie.*
 
@@ -742,13 +742,13 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Opis:* Wróg-Boss
 
-##### Umiejętność: Żarliwy Krok Taneczny (×2)
+##### Umiejętność: Porywający taniec namiętności (×2)
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Obuch |          2 |         +1 |      4 |    1 |
 
-##### Umiejętność: To Wszystko, Co Masz? (×2)
+##### Umiejętność: Tylko na tyle cię stać? (×2)
 
 | Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
@@ -772,7 +772,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Obuch |          4 |         +2 |      2 |    1 |
 
-##### Umiejętność: Impreza z Piñatą~!
+##### Umiejętność: Impreza z piniatą~!
 
 | Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
@@ -780,9 +780,9 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Pasywki:**
 
-- **Hora de Fiesta** — na początku tury wszyscy sojusznicy przywracają 10 Poczytalności
+- **Czas na imprezę** — na początku tury wszyscy sojusznicy przywracają 10 Poczytalności
 przy 20+ Poczytalności, zyskuje 1 Wzrost Mocy Ataku i 1 Wzrost Mocy Obrony na początku tury.
-- **Koniec Imprezy** — gdy ta jednostka zostaje pokonana, wszyscy jej sojusznicy tracą 45 Poczytalności.
+- **Koniec imprezy** — gdy ta jednostka zostaje pokonana, wszyscy jej sojusznicy tracą 45 Poczytalności.
 
 ### Etap 2-19 · Filia J-03
 
@@ -792,9 +792,9 @@ przy 20+ Poczytalności, zyskuje 1 Wzrost Mocy Ataku i 1 Wzrost Mocy Obrony na p
 
 **Spotkanie 1 · Walka z Anomalią** (piętro 1, sektor 1) — *Wejście do wyrobiska*
 
-- **Fala 1:** Peccatulum Gniewu ×3 (poz. 12)
+- **Fala 1:** Peccatulum Irae ×3 (poz. 12)
 
-#### Peccatulum Gniewu
+#### Peccatulum Irae
 
 *Wystąpienia w tej części: ×8 w 4 spotkaniach (poz. 12, 13).*
 
@@ -821,13 +821,13 @@ przy 20+ Poczytalności, zyskuje 1 Wzrost Mocy Ataku i 1 Wzrost Mocy Obrony na p
 
 *Opis:* Część
 
-##### Umiejętność: Wypalanie (×3)
+##### Umiejętność: Przypalanie (×3)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Kłucie |          1 |         +3 |      2 |    1 |
 
-##### Umiejętność: Wybuchowy Gniew
+##### Umiejętność: Wybuchowy gniew
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -835,9 +835,9 @@ przy 20+ Poczytalności, zyskuje 1 Wzrost Mocy Ataku i 1 Wzrost Mocy Obrony na p
 
 **Spotkanie 2 · Walka** (piętro 1, sektor 2; ścieżka 1 z 3) — *Wyrobisko 1*
 
-- **Fala 1:** Niewolnik ×2 (poz. 12); Sztywny Ochroniarz Kasyna ×1 (poz. 12)
+- **Fala 1:** Niewolnik ×2 (poz. 12); Wyprężony ochroniarz kasyna ×1 (poz. 12)
 
-*Opis przy wcześniejszym spotkaniu: Sztywny Ochroniarz Kasyna.*
+*Opis przy wcześniejszym spotkaniu: Wyprężony ochroniarz kasyna.*
 
 #### Niewolnik
 
@@ -859,13 +859,13 @@ przy 20+ Poczytalności, zyskuje 1 Wzrost Mocy Ataku i 1 Wzrost Mocy Obrony na p
 
 *Opis:* Zwykły Wróg
 
-##### Umiejętność: Ściągnięcie (×4)
+##### Umiejętność: Rąbnięcie z góry (×4)
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Obuch |          3 |         +5 |      1 |    1 |
 
-##### Umiejętność: Linia Śmierci (×2)
+##### Umiejętność: Ukośna linia śmierci (×2)
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -873,36 +873,36 @@ przy 20+ Poczytalności, zyskuje 1 Wzrost Mocy Ataku i 1 Wzrost Mocy Obrony na p
 
 **Spotkanie 3 · Walka** (piętro 1, sektor 2; ścieżka 2 z 3) — *Wyrobisko 2*
 
-- **Fala 1:** Niewolnik ×2 (poz. 12); Pewny Siebie Ochroniarz Kasyna ×1 (poz. 12)
+- **Fala 1:** Niewolnik ×2 (poz. 12); Pewny siebie ochroniarz kasyna ×1 (poz. 12)
 
-*Opis przy wcześniejszym spotkaniu: Niewolnik, Pewny Siebie Ochroniarz Kasyna.*
+*Opis przy wcześniejszym spotkaniu: Niewolnik, Pewny siebie ochroniarz kasyna.*
 
 **Spotkanie 4 · Walka** (piętro 1, sektor 2; ścieżka 3 z 3) — *Wyrobisko 3*
 
-- **Fala 1:** Niewolnik ×2 (poz. 12); Skupiony Ochroniarz Kasyna ×1 (poz. 12)
+- **Fala 1:** Niewolnik ×2 (poz. 12); Opanowany ochroniarz kasyna ×1 (poz. 12)
 
-*Opis przy wcześniejszym spotkaniu: Niewolnik, Skupiony Ochroniarz Kasyna.*
+*Opis przy wcześniejszym spotkaniu: Niewolnik, Opanowany ochroniarz kasyna.*
 
 **Spotkanie 5 · Trudna walka** (piętro 1, sektor 3; ścieżka 1 z 2) — *Wyrobisko 4*
 
-- **Fala 1:** Szef Ochroniarzy Kasyna ×3 (poz. 12)
+- **Fala 1:** Szef ochrony kasyna ×3 (poz. 12)
 
-*Opis przy wcześniejszym spotkaniu: Szef Ochroniarzy Kasyna.*
+*Opis przy wcześniejszym spotkaniu: Szef ochrony kasyna.*
 
 **Spotkanie 6 · Trudna walka** (piętro 1, sektor 3; ścieżka 2 z 2) — *Skład materiałów wybuchowych*
 
 - **Fala 1:** Niewolnik ×3 (poz. 12)
-- **Fala 2:** Sztywny Ochroniarz Kasyna ×1 (poz. 12); Pewny Siebie Ochroniarz Kasyna ×1 (poz. 12); Szef Ochroniarzy Kasyna ×1 (poz. 12)
+- **Fala 2:** Wyprężony ochroniarz kasyna ×1 (poz. 12); Pewny siebie ochroniarz kasyna ×1 (poz. 12); Szef ochrony kasyna ×1 (poz. 12)
 
-*Opis przy wcześniejszym spotkaniu: Niewolnik, Sztywny Ochroniarz Kasyna, Pewny Siebie Ochroniarz Kasyna, Szef Ochroniarzy Kasyna.*
+*Opis przy wcześniejszym spotkaniu: Niewolnik, Wyprężony ochroniarz kasyna, Pewny siebie ochroniarz kasyna, Szef ochrony kasyna.*
 
 **Spotkanie 7 · Walka z Anomalią** (piętro 1, sektor 5) — *Brama podziemnej fabryki*
 
-- **Fala 1:** Peccatulum Lenistwa ×2 (poz. 13); Peccatulum Gniewu ×2 (poz. 13)
+- **Fala 1:** Peccatulum Pigritiae ×2 (poz. 13); Peccatulum Irae ×2 (poz. 13)
 
-*Opis przy wcześniejszym spotkaniu: Peccatulum Gniewu.*
+*Opis przy wcześniejszym spotkaniu: Peccatulum Irae.*
 
-#### Peccatulum Lenistwa
+#### Peccatulum Pigritiae
 
 *Wystąpienia w tej części: ×9 w 5 spotkaniach (poz. 13, 14).*
 
@@ -929,13 +929,13 @@ przy 20+ Poczytalności, zyskuje 1 Wzrost Mocy Ataku i 1 Wzrost Mocy Obrony na p
 
 *Opis:* Część
 
-##### Umiejętność: Przetaczanie (×3)
+##### Umiejętność: Toczenie się (×3)
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Obuch |          4 |         −1 |      1 |    1 |
 
-##### Umiejętność: Leniwy Uścisk
+##### Umiejętność: Gnuśny uścisk
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
@@ -943,11 +943,11 @@ przy 20+ Poczytalności, zyskuje 1 Wzrost Mocy Ataku i 1 Wzrost Mocy Obrony na p
 
 **Spotkanie 8 · Walka z Anomalią** (piętro 2, sektor 1; ścieżka 1 z 3) — *Linia produkcyjna 1*
 
-- **Fala 1:** Peccatulum Lenistwa ×2 (poz. 13); Czy Zostałem Silniejszy? Naprawdę? ×2 (poz. 13)
+- **Fala 1:** Peccatulum Pigritiae ×2 (poz. 13); Silniejszy? Serio? ×2 (poz. 13)
 
-*Opis przy wcześniejszym spotkaniu: Peccatulum Lenistwa.*
+*Opis przy wcześniejszym spotkaniu: Peccatulum Pigritiae.*
 
-#### Czy Zostałem Silniejszy? Naprawdę?
+#### Silniejszy? Serio?
 
 *Wystąpienia w tej części: ×15 w 8 spotkaniach (poz. 13, 15).*
 
@@ -974,25 +974,25 @@ przy 20+ Poczytalności, zyskuje 1 Wzrost Mocy Ataku i 1 Wzrost Mocy Obrony na p
 
 *Opis:* Część
 
-##### Umiejętność: Mocno Pracuj! (×2)
+##### Umiejętność: Pilnie! (×2)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Kłucie |          2 |         +9 |      1 |    1 |
 
-##### Umiejętność: Do Pracy…
+##### Umiejętność: Do roboty…
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Kłucie |          3 |         −1 |      2 |    1 |
 
-##### Umiejętność: Zajęty...
+##### Umiejętność: Zajęty…
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Neutral | obrona: blok |          6 |         −2 |      1 |    1 |
 
-##### Umiejętność: A-L-A-R-M!!!
+##### Umiejętność: A-LARM!!!
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
@@ -1000,15 +1000,15 @@ przy 20+ Poczytalności, zyskuje 1 Wzrost Mocy Ataku i 1 Wzrost Mocy Obrony na p
 
 **Pasywki:**
 
-- **Musisz Stać się Silny** — na początku tury zyskuje 1 Ochrony.
+- **Musisz stać się silny** — na początku tury zyskuje 1 Ochrony.
 
 **Spotkanie 9 · Walka z Anomalią** (piętro 2, sektor 1; ścieżka 2 z 3) — *Linia produkcyjna 2*
 
-- **Fala 1:** Peccatulum Gniewu ×2 (poz. 13); Zrobiłem Się Mocny! Serio? ×2 (poz. 13)
+- **Fala 1:** Peccatulum Irae ×2 (poz. 13); Jestem mocarny! Naprawdę? ×2 (poz. 13)
 
-*Opis przy wcześniejszym spotkaniu: Peccatulum Gniewu.*
+*Opis przy wcześniejszym spotkaniu: Peccatulum Irae.*
 
-#### Zrobiłem Się Mocny! Serio?
+#### Jestem mocarny! Naprawdę?
 
 *Wystąpienia w tej części: ×11 w 7 spotkaniach (poz. 13, 15).*
 
@@ -1035,25 +1035,25 @@ przy 20+ Poczytalności, zyskuje 1 Wzrost Mocy Ataku i 1 Wzrost Mocy Obrony na p
 
 *Opis:* Część
 
-##### Umiejętność: Najlepiej Skończyć z Tym… (×2)
+##### Umiejętność: Miejmy to z głowy… (×2)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          3 |         −1 |      2 |    1 |
 
-##### Umiejętność: Sumiennie!
+##### Umiejętność: Pracowicie!
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          2 |         +2 |      3 |    1 |
 
-##### Umiejętność: Zajęty...
+##### Umiejętność: Zajęty…
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Neutral | obrona: blok |          6 |         −2 |      1 |    1 |
 
-##### Umiejętność: A-L-A-R-M!!!
+##### Umiejętność: A-LARM!!!
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
@@ -1061,19 +1061,19 @@ przy 20+ Poczytalności, zyskuje 1 Wzrost Mocy Ataku i 1 Wzrost Mocy Obrony na p
 
 **Pasywki:**
 
-- **Musisz Stać się Silny** — na początku tury zyskuje 1 Ochrony.
+- **Musisz stać się silny** — na początku tury zyskuje 1 Ochrony.
 
 **Spotkanie 10 · Walka z Anomalią** (piętro 2, sektor 1; ścieżka 3 z 3) — *Linia produkcyjna 3*
 
-- **Fala 1:** Czy Zostałem Silniejszy? Naprawdę? ×4 (poz. 13)
+- **Fala 1:** Silniejszy? Serio? ×4 (poz. 13)
 
-*Opis przy wcześniejszym spotkaniu: Czy Zostałem Silniejszy? Naprawdę?.*
+*Opis przy wcześniejszym spotkaniu: Silniejszy? Serio?.*
 
 **Spotkanie 11 · Walka z Anomalią** (piętro 2, sektor 2; ścieżka 1 z 2) — *Hala wtryskarek*
 
-- **Fala 1:** Czy Zostałem Silniejszy? Naprawdę? ×2 (poz. 13); Zrobiłem Się Mocny! Serio? ×2 (poz. 13)
+- **Fala 1:** Silniejszy? Serio? ×2 (poz. 13); Jestem mocarny! Naprawdę? ×2 (poz. 13)
 
-*Opis przy wcześniejszym spotkaniu: Czy Zostałem Silniejszy? Naprawdę?, Zrobiłem Się Mocny! Serio?.*
+*Opis przy wcześniejszym spotkaniu: Silniejszy? Serio?, Jestem mocarny! Naprawdę?.*
 
 **Wydarzenie · Podejrzanie Błyszczący Automat** (piętro 2, sektor 2; ścieżka 2 z 2) — *Sala pstrokatych automatów*
 
@@ -1129,11 +1129,11 @@ Bez podjęcia jakiejkolwiek czynności oddalasz się od automatu.
 
 **Spotkanie 12 · Walka z bossem** (piętro 2, sektor 3) — *Montownia podzespołów*
 
-- **Fala 1:** Czy Zostałem Silniejszy? Naprawdę? ×1 (poz. 13); Zrobiłem Się Mocny! Serio? ×1 (poz. 13); Chcesz oberwać? Mocno? ×1 (poz. 13)
+- **Fala 1:** Silniejszy? Serio? ×1 (poz. 13); Jestem mocarny! Naprawdę? ×1 (poz. 13); Chcesz oberwać? Boleśnie? ×1 (poz. 13)
 
-*Opis przy wcześniejszym spotkaniu: Czy Zostałem Silniejszy? Naprawdę?, Zrobiłem Się Mocny! Serio?.*
+*Opis przy wcześniejszym spotkaniu: Silniejszy? Serio?, Jestem mocarny! Naprawdę?.*
 
-#### Chcesz oberwać? Mocno?
+#### Chcesz oberwać? Boleśnie?
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 13).*
 
@@ -1373,37 +1373,37 @@ Wyjdźmy znowu z fabryki?
 
 *Opis:* Część
 
-##### Umiejętność: Czas Na Robotę!
+##### Umiejętność: Czas do pracy!
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Obuch |          9 |         −7 |      1 |    1 |
 
-##### Umiejętność: Do Roboty!
+##### Umiejętność: Do pracy!
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Obuch |         13 |        −10 |      1 |    1 |
 
-##### Umiejętność: Ale Radość!!
+##### Umiejętność: Ale frajda!!
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Obuch |          5 |         −2 |      2 |    1 |
 
-##### Umiejętność: UKA☆RANIE
+##### Umiejętność: Ka☆ra
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Obuch |          3 |         +6 |      2 |    1 |
 
-##### Umiejętność: A-L-A-R-M!!!
+##### Umiejętność: A-LARM!!!
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Obuch |          1 |         +1 |      3 |    1 |
 
-##### Umiejętność: Nie Zawracaj Mi?!
+##### Umiejętność: Nie przeszkadzaj?!
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -1411,7 +1411,7 @@ Wyjdźmy znowu z fabryki?
 
 **Pasywki:**
 
-- **Musisz Stać się Silny** — na początku tury zyskuje 2 Ochrony.
+- **Musisz stać się silny** — na początku tury zyskuje 2 Ochrony.
 
 **Wydarzenie · Ekscytująca Edukacja z Nadmiarem Przemocy!** (piętro 2, sektor 5) — *Sala wesołej ruletki*
 
@@ -1443,9 +1443,9 @@ Rodya mlaskała niezadowolona, lecz wiesz, że nie zawsze można spełnić każd
 
 *Walka po tym wyborze:*
 
-- **Fala 1:** Czy Zostałem Silniejszy? Naprawdę? ×2 (poz. 15); Zrobiłem Się Mocny! Serio? ×2 (poz. 15)
+- **Fala 1:** Silniejszy? Serio? ×2 (poz. 15); Jestem mocarny! Naprawdę? ×2 (poz. 15)
 
-*Opis przy wcześniejszym spotkaniu: Czy Zostałem Silniejszy? Naprawdę?, Zrobiłem Się Mocny! Serio?.*
+*Opis przy wcześniejszym spotkaniu: Silniejszy? Serio?, Jestem mocarny! Naprawdę?.*
 
 **Ekscytująca Edukacja z Nadmiarem Przemocy! — ciąg dalszy** *(po wyborze „Podejmujemy wyzwanie.”)*
 
@@ -1537,11 +1537,11 @@ Wzmocnieni cisnęli w nas coś, po czym gdzieś odeszli.
 
 **Spotkanie 14 · Walka z Anomalią** (piętro 2, sektor 6; ścieżka 1 z 2) — *Testy bezpieczeństwa*
 
-- **Fala 1:** Czy Zostałem Silniejszy? Naprawdę? ×1 (poz. 13); Zrobiłem Się Mocny! Serio? ×1 (poz. 13); Urzekające Różowe Buciki ×2 (poz. 13)
+- **Fala 1:** Silniejszy? Serio? ×1 (poz. 13); Jestem mocarny! Naprawdę? ×1 (poz. 13); Czarujące Czerwone Trzewiki ×2 (poz. 13)
 
-*Opis przy wcześniejszym spotkaniu: Czy Zostałem Silniejszy? Naprawdę?, Zrobiłem Się Mocny! Serio?.*
+*Opis przy wcześniejszym spotkaniu: Silniejszy? Serio?, Jestem mocarny! Naprawdę?.*
 
-#### Urzekające Różowe Buciki
+#### Czarujące Czerwone Trzewiki
 
 *Wystąpienia w tej części: ×12 w 7 spotkaniach (poz. 13, 14, 15).*
 
@@ -1568,19 +1568,19 @@ Wzmocnieni cisnęli w nas coś, po czym gdzieś odeszli.
 
 *Opis:* Część
 
-##### Umiejętność: Stłumiony Gest
+##### Umiejętność: Stłamszony gest
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          2 |         +1 |      3 |    1 |
 
-##### Umiejętność: Ściskające Pożądania
+##### Umiejętność: Zaciskające się pragnienia
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          2 |        +10 |      1 |    1 |
 
-##### Umiejętność: Różowy Taniec
+##### Umiejętność: Różany taniec
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
@@ -1588,16 +1588,16 @@ Wzmocnieni cisnęli w nas coś, po czym gdzieś odeszli.
 
 **Pasywki:**
 
-- **Chwiejne Pragnienia** — w stanie Desirous jednostka zyskuje 2 Wrażliwości i 10 Spętania, zyskuje 1 slot Umiejętności i zmienia wzór zachowania.
-- **Oplatające Pragnienia** — jednostka wchodzi w stan Desirous za każdym razem, gdy traci 30% swojego HP.
+- **Chwiejne pragnienia** — w stanie Desirous jednostka zyskuje 2 Wrażliwości i 10 Spętania, zyskuje 1 slot Umiejętności i zmienia wzór zachowania.
+- **Pętające pragnienia** — jednostka wchodzi w stan Desirous za każdym razem, gdy traci 30% swojego HP.
 
 **Spotkanie 15 · Walka z Anomalią** (piętro 2, sektor 6; ścieżka 2 z 2) — *Kontrola jakości*
 
-- **Fala 1:** Czy Zostałem Silniejszy? Naprawdę? ×1 (poz. 13); Zrobiłem Się Mocny! Serio? ×1 (poz. 13); Urzekające Różowe Buciki ×1 (poz. 13); Opętane Różowe Buciki ×1 (poz. 13)
+- **Fala 1:** Silniejszy? Serio? ×1 (poz. 13); Jestem mocarny! Naprawdę? ×1 (poz. 13); Czarujące Czerwone Trzewiki ×1 (poz. 13); Opętane Czerwone Trzewiki ×1 (poz. 13)
 
-*Opis przy wcześniejszym spotkaniu: Czy Zostałem Silniejszy? Naprawdę?, Zrobiłem Się Mocny! Serio?, Urzekające Różowe Buciki.*
+*Opis przy wcześniejszym spotkaniu: Silniejszy? Serio?, Jestem mocarny! Naprawdę?, Czarujące Czerwone Trzewiki.*
 
-#### Opętane Różowe Buciki
+#### Opętane Czerwone Trzewiki
 
 *Wystąpienia w tej części: ×11 w 7 spotkaniach (poz. 13, 14, 15).*
 
@@ -1624,19 +1624,19 @@ Wzmocnieni cisnęli w nas coś, po czym gdzieś odeszli.
 
 *Opis:* Część
 
-##### Umiejętność: Stłumiony Gest
+##### Umiejętność: Stłamszony gest
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          2 |         +1 |      2 |    1 |
 
-##### Umiejętność: Ściskające Pożądania
+##### Umiejętność: Zaciskające się pragnienia
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          2 |        +10 |      1 |    1 |
 
-##### Umiejętność: Różowy Taniec
+##### Umiejętność: Różany taniec
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
@@ -1644,16 +1644,16 @@ Wzmocnieni cisnęli w nas coś, po czym gdzieś odeszli.
 
 **Pasywki:**
 
-- **Chwiejne Pragnienia** — w stanie Desirous jednostka zyskuje 2 Wrażliwości i 10 Spętania, zyskuje 1 slot Umiejętności i zmienia wzór zachowania.
-- **Oplatające Pragnienia** — jednostka wchodzi w stan Desirous za każdym razem, gdy traci 30% swojego HP.
+- **Chwiejne pragnienia** — w stanie Desirous jednostka zyskuje 2 Wrażliwości i 10 Spętania, zyskuje 1 slot Umiejętności i zmienia wzór zachowania.
+- **Pętające pragnienia** — jednostka wchodzi w stan Desirous za każdym razem, gdy traci 30% swojego HP.
 
 **Spotkanie 16 · Walka z Anomalią** (piętro 2, sektor 7; ścieżka 1 z 2) — *Obróbka końcowa*
 
-- **Fala 1:** Peccatulum Przygnębienia ×1 (poz. 13); Peccatulum Gniewu ×1 (poz. 13); Urzekające Różowe Buciki ×1 (poz. 13); Opętane Różowe Buciki ×1 (poz. 13)
+- **Fala 1:** Peccatulum Morositatis ×1 (poz. 13); Peccatulum Irae ×1 (poz. 13); Czarujące Czerwone Trzewiki ×1 (poz. 13); Opętane Czerwone Trzewiki ×1 (poz. 13)
 
-*Opis przy wcześniejszym spotkaniu: Peccatulum Gniewu, Urzekające Różowe Buciki, Opętane Różowe Buciki.*
+*Opis przy wcześniejszym spotkaniu: Peccatulum Irae, Czarujące Czerwone Trzewiki, Opętane Czerwone Trzewiki.*
 
-#### Peccatulum Przygnębienia
+#### Peccatulum Morositatis
 
 *Wystąpienia w tej części: ×10 w 5 spotkaniach (poz. 13, 14).*
 
@@ -1680,13 +1680,13 @@ Wzmocnieni cisnęli w nas coś, po czym gdzieś odeszli.
 
 *Opis:* Część
 
-##### Umiejętność: Strzelanie Serią
+##### Umiejętność: Wystrzał
 
 | Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Kłucie |          2 |         +1 |      2 |    1 |
 
-##### Umiejętność: Wybuchająca Przygnębienie
+##### Umiejętność: Wybuch przygnębienia
 
 | Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
@@ -1694,17 +1694,17 @@ Wzmocnieni cisnęli w nas coś, po czym gdzieś odeszli.
 
 **Spotkanie 17 · Walka z Anomalią** (piętro 2, sektor 7; ścieżka 2 z 2) — *Składowisko Odpadów*
 
-- **Fala 1:** Urzekające Różowe Buciki ×2 (poz. 13); Opętane Różowe Buciki ×2 (poz. 13)
+- **Fala 1:** Czarujące Czerwone Trzewiki ×2 (poz. 13); Opętane Czerwone Trzewiki ×2 (poz. 13)
 
-*Opis przy wcześniejszym spotkaniu: Urzekające Różowe Buciki, Opętane Różowe Buciki.*
+*Opis przy wcześniejszym spotkaniu: Czarujące Czerwone Trzewiki, Opętane Czerwone Trzewiki.*
 
 **Spotkanie 18 · Walka z bossem** (piętro 2, sektor 9) — *Wysunięta baza*
 
-- **Fala 1:** Urzekające Różowe Buciki ×2 (poz. 14); Opętane Różowe Buciki ×1 (poz. 14); Stuk-stuk? Marsz! ×1 (poz. 14)
+- **Fala 1:** Czarujące Czerwone Trzewiki ×2 (poz. 14); Opętane Czerwone Trzewiki ×1 (poz. 14); Stuk-puk? Tańcz! ×1 (poz. 14)
 
-*Opis przy wcześniejszym spotkaniu: Urzekające Różowe Buciki, Opętane Różowe Buciki.*
+*Opis przy wcześniejszym spotkaniu: Czarujące Czerwone Trzewiki, Opętane Czerwone Trzewiki.*
 
-#### Stuk-stuk? Marsz!
+#### Stuk-puk? Tańcz!
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 14).*
 
@@ -1793,25 +1793,25 @@ Wygląda na to…
 
 *Opis:* Część
 
-##### Umiejętność: Czas Zarobić!
+##### Umiejętność: Czas zarabiać!
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          9 |         −7 |      1 |    1 |
 
-##### Umiejętność: Zarobić!
+##### Umiejętność: Zarabiajmy!
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |         13 |        −10 |      1 |    1 |
 
-##### Umiejętność: Cóż za Rozrywka!!
+##### Umiejętność: Ale zabawa!!
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          6 |         −2 |      2 |    1 |
 
-##### Umiejętność: Błysk☆Błysk Obrot!?
+##### Umiejętność: Błysk☆błysk, kręć się?!
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
@@ -1819,29 +1819,29 @@ Wygląda na to…
 
 **Pasywki:**
 
-- **Musisz Stać się Silny** — na początku tury zyskuje 2 Ochrony.
-- **Chwiejne Pragnienia** — w stanie Desirous jednostka zyskuje 2 Wrażliwości i 10 Spętania, zyskuje 1 slot Umiejętności i zmienia wzór zachowania.
-- **Oplatające Pragnienia** — jednostka wchodzi w stan Desirous za każdym razem, gdy traci 30% swojego HP.
+- **Musisz stać się silny** — na początku tury zyskuje 2 Ochrony.
+- **Chwiejne pragnienia** — w stanie Desirous jednostka zyskuje 2 Wrażliwości i 10 Spętania, zyskuje 1 slot Umiejętności i zmienia wzór zachowania.
+- **Pętające pragnienia** — jednostka wchodzi w stan Desirous za każdym razem, gdy traci 30% swojego HP.
 
 **Spotkanie 19 · Walka z Anomalią** (piętro 3, sektor 1; ścieżka 1 z 2) — *Pola zamieci*
 
-- **Fala 1:** Peccatulum Przygnębienia ×4 (poz. 14)
+- **Fala 1:** Peccatulum Morositatis ×4 (poz. 14)
 
-*Opis przy wcześniejszym spotkaniu: Peccatulum Przygnębienia.*
+*Opis przy wcześniejszym spotkaniu: Peccatulum Morositatis.*
 
 **Spotkanie 20 · Walka z Anomalią** (piętro 3, sektor 1; ścieżka 2 z 2) — *Pola zamieci*
 
-- **Fala 1:** Peccatulum Lenistwa ×2 (poz. 14); Peccatulum Przygnębienia ×2 (poz. 14)
+- **Fala 1:** Peccatulum Pigritiae ×2 (poz. 14); Peccatulum Morositatis ×2 (poz. 14)
 
-*Opis przy wcześniejszym spotkaniu: Peccatulum Lenistwa, Peccatulum Przygnębienia.*
+*Opis przy wcześniejszym spotkaniu: Peccatulum Pigritiae, Peccatulum Morositatis.*
 
 **Spotkanie 21 · Walka z Anomalią** (piętro 3, sektor 2; ścieżka 1 z 2) — *Zamarznięte ruiny*
 
-- **Fala 1:** Peccatulum Przygnębienia ×2 (poz. 14); Zamierający z Zimna Niewolnik Kopalni ×1 (poz. 14); Zamierający z Zimna Niewolnik Kopalni ×1 (poz. 14)
+- **Fala 1:** Peccatulum Morositatis ×2 (poz. 14); Zamarzający niewolnik z kopalni ×1 (poz. 14); Zamarzający niewolnik z kopalni ×1 (poz. 14)
 
-*Opis przy wcześniejszym spotkaniu: Peccatulum Przygnębienia.*
+*Opis przy wcześniejszym spotkaniu: Peccatulum Morositatis.*
 
-#### Zamierający z Zimna Niewolnik Kopalni
+#### Zamarzający niewolnik z kopalni
 
 *Wystąpienia w tej części: ×17 w 5 spotkaniach (poz. 14, 15).*
 
@@ -1874,13 +1874,13 @@ Wygląda na to…
 | ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Kłucie |          3 |         +5 |      1 |    1 |
 
-##### Umiejętność: Plucie Lodem
+##### Umiejętność: Plucie lodem
 
 | Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Obuch |          2 |        +10 |      1 |    1 |
 
-##### Umiejętność: Rozbicie Dzioba
+##### Umiejętność: Miażdżący dziób
 
 | Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -1888,36 +1888,36 @@ Wygląda na to…
 
 **Pasywki:**
 
-- **Przeszywająca Groza** — zyskuje 1 Ochrony za każdego sojusznika, który zginął w tej fali. (Maks. 5.)
+- **Strach przenikający do kości** — zyskuje 1 Ochrony za każdego sojusznika, który zginął w tej fali. (Maks. 5.)
 
 **Spotkanie 22 · Walka z Anomalią** (piętro 3, sektor 2; ścieżka 2 z 2) — *Zasypana kryjówka*
 
-- **Fala 1:** Peccatulum Lenistwa ×2 (poz. 14); Zamierający z Zimna Niewolnik Kopalni ×1 (poz. 14); Zamierający z Zimna Niewolnik Kopalni ×1 (poz. 14)
+- **Fala 1:** Peccatulum Pigritiae ×2 (poz. 14); Zamarzający niewolnik z kopalni ×1 (poz. 14); Zamarzający niewolnik z kopalni ×1 (poz. 14)
 
-*Opis przy wcześniejszym spotkaniu: Peccatulum Lenistwa, Zamierający z Zimna Niewolnik Kopalni.*
+*Opis przy wcześniejszym spotkaniu: Peccatulum Pigritiae, Zamarzający niewolnik z kopalni.*
 
 **Spotkanie 23 · Walka z Anomalią** (piętro 3, sektor 3; ścieżka 1 z 2) — *Pola zamieci*
 
-- **Fala 1:** Zamierający z Zimna Niewolnik Kopalni ×2 (poz. 14); Zamierający z Zimna Niewolnik Kopalni ×1 (poz. 14)
+- **Fala 1:** Zamarzający niewolnik z kopalni ×2 (poz. 14); Zamarzający niewolnik z kopalni ×1 (poz. 14)
 
-*Opis przy wcześniejszym spotkaniu: Zamierający z Zimna Niewolnik Kopalni.*
+*Opis przy wcześniejszym spotkaniu: Zamarzający niewolnik z kopalni.*
 
 **Spotkanie 24 · Walka z Anomalią** (piętro 3, sektor 3; ścieżka 2 z 2) — *Pola zamieci*
 
-- **Fala 1:** Zamierający z Zimna Niewolnik Kopalni ×1 (poz. 14); Zamierający z Zimna Niewolnik Kopalni ×2 (poz. 14)
+- **Fala 1:** Zamarzający niewolnik z kopalni ×1 (poz. 14); Zamarzający niewolnik z kopalni ×2 (poz. 14)
 
-*Opis przy wcześniejszym spotkaniu: Zamierający z Zimna Niewolnik Kopalni.*
+*Opis przy wcześniejszym spotkaniu: Zamarzający niewolnik z kopalni.*
 
 **Spotkanie 25 · Walka z bossem** (piętro 3, sektor 5) — *Lodowy zamek, w którym śpią sąsiedzi*
 
-- **Fala 1:** Sąsiad Zbudzony ze Snu ×2 (poz. 15); Sąsiad Zbudzony ze Snu ×1 (poz. 15)
-- **Fala 2:** Sąsiad Zbudzony ze Snu ×2 (poz. 15); Sąsiad Zbudzony ze Snu ×2 (poz. 15)
-- **Fala 3:** Sąsiad Zbudzony ze Snu ×2 (poz. 15); Sąsiad Zbudzony ze Snu ×1 (poz. 15); Zamierający z Zimna Niewolnik Kopalni ×2 (poz. 15)
-- **Fala 4:** Zamierający z Zimna Niewolnik Kopalni ×2 (poz. 15); Zamierający z Zimna Niewolnik Kopalni ×3 (poz. 15)
+- **Fala 1:** Wybudzony sąsiad ×2 (poz. 15); Wybudzony sąsiad ×1 (poz. 15)
+- **Fala 2:** Wybudzony sąsiad ×2 (poz. 15); Wybudzony sąsiad ×2 (poz. 15)
+- **Fala 3:** Wybudzony sąsiad ×2 (poz. 15); Wybudzony sąsiad ×1 (poz. 15); Zamarzający niewolnik z kopalni ×2 (poz. 15)
+- **Fala 4:** Zamarzający niewolnik z kopalni ×2 (poz. 15); Zamarzający niewolnik z kopalni ×3 (poz. 15)
 
-*Opis przy wcześniejszym spotkaniu: Zamierający z Zimna Niewolnik Kopalni.*
+*Opis przy wcześniejszym spotkaniu: Zamarzający niewolnik z kopalni.*
 
-#### Sąsiad Zbudzony ze Snu
+#### Wybudzony sąsiad
 
 *Wystąpienia w tej części: ×10 w 1 spotkaniu (poz. 15).*
 
@@ -1944,19 +1944,19 @@ Wygląda na to…
 
 *Opis:* Część
 
-##### Umiejętność: Klucie Dziobem
+##### Umiejętność: Dziobnięcie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          3 |         +5 |      1 |    1 |
 
-##### Umiejętność: Cięcie Klapsm
+##### Umiejętność: Tnące smagnięcie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          2 |         +2 |      2 |    1 |
 
-##### Umiejętność: Kopniak
+##### Umiejętność: Kopniaki
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
@@ -1964,7 +1964,7 @@ Wygląda na to…
 
 **Pasywki:**
 
-- **Przeszywająca Groza** — zyskuje 1 Ochrony za każdego sojusznika, który zginął w tej fali. (Maks. 5.)
+- **Strach przenikający do kości** — zyskuje 1 Ochrony za każdego sojusznika, który zginął w tej fali. (Maks. 5.)
 
 ## Spotkania z Anomalią — Canto II
 
@@ -1972,24 +1972,24 @@ Walki z Anomaliami tego rozdziału wg danych gry — numer to porządek spotkani
 
 ### Spotkanie 14
 
-- **Fala 1:** Czy Zostałem Silniejszy? Naprawdę? ×2 (poz. 13); Zrobiłem Się Mocny! Serio? ×2 (poz. 13)
+- **Fala 1:** Silniejszy? Serio? ×2 (poz. 13); Jestem mocarny! Naprawdę? ×2 (poz. 13)
 
-*Opis przy wcześniejszym spotkaniu: Czy Zostałem Silniejszy? Naprawdę?, Zrobiłem Się Mocny! Serio?.*
+*Opis przy wcześniejszym spotkaniu: Silniejszy? Serio?, Jestem mocarny! Naprawdę?.*
 
 ### Spotkanie 16
 
-- **Fala 1:** Urzekające Różowe Buciki ×2 (poz. 13); Opętane Różowe Buciki ×2 (poz. 13)
+- **Fala 1:** Czarujące Czerwone Trzewiki ×2 (poz. 13); Opętane Czerwone Trzewiki ×2 (poz. 13)
 
-*Opis przy wcześniejszym spotkaniu: Urzekające Różowe Buciki, Opętane Różowe Buciki.*
+*Opis przy wcześniejszym spotkaniu: Czarujące Czerwone Trzewiki, Opętane Czerwone Trzewiki.*
 
 ### Spotkanie 17
 
-- **Fala 1:** Peccatulum Lenistwa ×1 (poz. 13); Peccatulum Przygnębienia ×1 (poz. 13); Opętane Różowe Buciki ×2 (poz. 13)
+- **Fala 1:** Peccatulum Pigritiae ×1 (poz. 13); Peccatulum Morositatis ×1 (poz. 13); Opętane Czerwone Trzewiki ×2 (poz. 13)
 
-*Opis przy wcześniejszym spotkaniu: Peccatulum Lenistwa, Peccatulum Przygnębienia, Opętane Różowe Buciki.*
+*Opis przy wcześniejszym spotkaniu: Peccatulum Pigritiae, Peccatulum Morositatis, Opętane Czerwone Trzewiki.*
 
 ### Spotkanie 30
 
-- **Fala 1:** Urzekające Różowe Buciki ×2 (poz. 15); Opętane Różowe Buciki ×2 (poz. 15)
+- **Fala 1:** Czarujące Czerwone Trzewiki ×2 (poz. 15); Opętane Czerwone Trzewiki ×2 (poz. 15)
 
-*Opis przy wcześniejszym spotkaniu: Urzekające Różowe Buciki, Opętane Różowe Buciki.*
+*Opis przy wcześniejszym spotkaniu: Czarujące Czerwone Trzewiki, Opętane Czerwone Trzewiki.*

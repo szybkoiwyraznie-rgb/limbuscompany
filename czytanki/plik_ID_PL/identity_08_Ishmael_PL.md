@@ -32,7 +32,7 @@
 |      000 | Południowa Sekcja 4 Stowarzyszenia Liu |               0 | Żądza             | Podpalenie                     |
 |      000 | Fikser Stoczni Trzonowiec              |               2 | Lenistwo          | Zatonięcie, Wstrząs            |
 |      000 | Kapitan Pequoda                        |               3 | Pycha             | Krwawienie, Podpalenie, Oddech |
-|       00 | Kamerdyner Rodu Edgarów                |               4 | Pycha             | Oddech, Zatonięcie             |
+|       00 | Butler Rodu Edgarów                    |               4 | Pycha             | Oddech, Zatonięcie             |
 |      000 | Zachodnia Sekcja 3 Stowarzyszenia Zwei |               0 | Pycha             | Wstrząs                        |
 |      000 | Wicedowódca Klanu Kurokumo             |               5 | Zazdrość          | Krwawienie                     |
 |      000 | Kandydat na głowę rodu                 |               6 | Przygnębienie     | Rozdarcie, Oddech              |
@@ -61,7 +61,7 @@
 | Słowa kluczowe            | Wstrząs                                                        |
 | Data aktualizacji         | 20230227                                                       |
 
-#### Umiejętność 1 (×3): Hak
+#### Umiejętność 1 (×3): Mocny cios
 
 | Ulepszenie | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | ----- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -73,7 +73,7 @@
 
 *Od ulepszenia 2:* Moneta 1: [Przy Trafieniu] Nakłada +1 Licznika [Wstrząs]
 
-#### Umiejętność 2 (×2): Ślizg
+#### Umiejętność 2 (×2): Wślizg
 
 | Ulepszenie | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | ----- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -88,7 +88,7 @@
 *Od ulepszenia 4:* [Wygrane Starcie] Nakłada 3 Spadek Mocy Obrony  
 Moneta 1: [Przy Trafieniu] Nakłada 3 [Wstrząs]
 
-#### Umiejętność 3 (×1): Garda
+#### Umiejętność 3 (×1): Uderzenie tarczą
 
 | Ulepszenie | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------------- | ----- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -97,20 +97,20 @@ Moneta 1: [Przy Trafieniu] Nakłada 3 [Wstrząs]
 
 Moneta 1: [Przy Trafieniu] Wywołuje [Wybuch Wstrząsu]. Nakłada 1 Wrażliwości na Uderzenie
 
-#### Obrona: Blok
+#### Obrona: Garda
 
 | Ulepszenie | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------- | ------------ | ---------: | ---------: | -----: | -----------: | ---: |
 |          1 | Neutral | obrona: blok |          7 |         +3 |      1 |           +0 |    1 |
 |          4 | Gniew   | obrona: blok |          7 |         +3 |      1 |           +0 |    1 |
 
-#### Pasywka bojowa: Ostatnie Zrywy
+#### Pasywka bojowa: Ostatni zryw
 
 *od ulepszenia 1; posiadane 3× Gniew*
 
 Przy HP poniżej 25% zyskuje Moc Starcia +1 w starciu
 
-#### Pasywka wsparcia: Postanowienie Przetrwania
+#### Pasywka wsparcia: Wola przetrwania
 
 *od ulepszenia 3; posiadane 6× Gniew*
 
@@ -160,7 +160,7 @@ Sojusznik z najniższym HP poniżej 50% Maks. HP zyskuje Moc Starcia +1 w starci
 | Słowa kluczowe            | Ładowanie, Zatonięcie                                          |
 | Data aktualizacji         | 20230227                                                       |
 
-#### Umiejętność 1 (×3): Cios w Umysł
+#### Umiejętność 1 (×3): Uderzenie w umysł
 
 | Ulepszenie | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------------- | ----- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -182,7 +182,7 @@ Moneta 1: [Przy Trafieniu] Zyskuje +2 Licznika Ładowania
 Moneta 2: [Przy Trafieniu] Nakłada 1 Zatonięcia  
 Moneta 2: [Przy Trafieniu] Zyskuje +2 Licznika Ładowania
 
-#### Umiejętność 2 (×2): Przezdzieranie
+#### Umiejętność 2 (×2): Fala przypalania
 
 | Ulepszenie | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | -------- | ----- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -198,7 +198,7 @@ Moneta 1: [Trafienie Awersem] Nakłada +3 Licznika Zatonięcia
 *Od ulepszenia 4:* [Przy Użyciu] Zwiększa własny Licznik Ładowania o 7  
 Moneta 1: [Przy Trafieniu] Nakłada +3 Licznika Zatonięcia
 
-#### Umiejętność 3 (×1): Bicz na Umysł
+#### Umiejętność 3 (×1): Bicz umysłu
 
 | Ulepszenie | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | ----- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -236,21 +236,21 @@ Moneta 4: [Przy Trafieniu] Podnosi Próg Przełamania o 10% zadanych obrażeń
 
 *Od ulepszenia 4:* [Udany Unik] Zwiększa własny Licznik Ładowania o 1
 
-#### Pasywka bojowa: Skupienie Fal Mózgowych
+#### Pasywka bojowa: Skupienie fal mózgowych
 
 *od ulepszenia 2; rezonans 3× Przygnębienie*
 
 Na początku walki traci 15 Poczytalności.  
 Na początku następnej tury zyskuje Wzrost Mocy Ataku równy (Rezonans Przygnębienia/3)
 
-#### Pasywka bojowa: Skupienie Fal Mózgowych
+#### Pasywka bojowa: Skupienie fal mózgowych
 
 *od ulepszenia 4; rezonans 3× Przygnębienie*
 
 na początku fazy walki zyskuje Wzrost Mocy Ataku w liczbie równej (Rezonans Przygnębienia / 3)  
 jeżeli jednostka nie zada obrażeń w tej turze, traci 15 Poczytalności na koniec tury.
 
-#### Pasywka wsparcia: Upór
+#### Pasywka wsparcia: Zawziętość
 
 *od ulepszenia 3; posiadane 5× Przygnębienie*
 
@@ -301,7 +301,7 @@ jeżeli jednostka nie zada obrażeń w tej turze, traci 15 Poczytalności na kon
 | Słowa kluczowe            | Oddech                                                         |
 | Data aktualizacji         | 20230227                                                       |
 
-#### Umiejętność 1 (×3): Latający Miecz
+#### Umiejętność 1 (×3): Latający miecz
 
 | Ulepszenie | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | -------- | ------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -316,7 +316,7 @@ Moneta 2: [Przy Trafieniu] Zyskuje 2 Oddechu
 *Od ulepszenia 4:* Przy HP poniżej 50% zyskuje o 3 więcej Oddechu z tej Umiejętności  
 Moneta 2: [Przy Trafieniu] Zyskuje 2 Oddechu
 
-#### Umiejętność 2 (×2): Błyskawiczne Uderzenie
+#### Umiejętność 2 (×2): Błyskawiczny cios
 
 | Ulepszenie | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | ------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -334,7 +334,7 @@ Moneta 2: [Przy Trafieniu] Zwiększa własny Licznik Oddechu o 1
 Moneta 1: [Przy Trafieniu] Zyskuje +2 Licznika Oddechu  
 Moneta 2: [Przy Trafieniu] Zyskuje +2 Licznika Oddechu
 
-#### Umiejętność 3 (×1): Wyrównanie Oddechu
+#### Umiejętność 3 (×1): Złapanie oddechu
 
 | Ulepszenie | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | ------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -358,13 +358,13 @@ Moneta 2: [Trafienie Krytyczne] Przy HP poniżej 25% odzyskuje HP równe 100% za
 *Od ulepszenia 4:* Przy 5+ Liczniku Oddechu zadaje +50% obrażeń przy trafieniu krytycznym  
 Moneta 1: [Przy Trafieniu] Zwiększa Licznik Oddechu o 1
 
-#### Pasywka bojowa: Balansowanie na Linii Śmierci
+#### Pasywka bojowa: Na granicy śmierci
 
 *od ulepszenia 2; posiadane 2× Zazdrość*
 
 Przy HP poniżej 50% zyskuje o 1 więcej Oddechu z efektów Umiejętności
 
-#### Pasywka wsparcia: Zmagania
+#### Pasywka wsparcia: Walka
 
 *od ulepszenia 3; rezonans 2× Zazdrość*
 
@@ -415,7 +415,7 @@ Przy HP poniżej 50% zyskuje o 1 więcej Oddechu z efektów Umiejętności
 | Słowa kluczowe            | Wstrząs, Rozdarcie                                             |
 | Data aktualizacji         | 20230227                                                       |
 
-#### Umiejętność 1 (×3): Odepchnięcie
+#### Umiejętność 1 (×3): Odtrącenie
 
 | Ulepszenie | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | ----- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -430,7 +430,7 @@ Przy HP poniżej 50% zyskuje o 1 więcej Oddechu z efektów Umiejętności
 Jeżeli cel ma 8+ [Wstrząs], Moc Umiejętności +2  
 Moneta 1: [Przy Trafieniu] Nakłada 3 Paraliżu
 
-#### Umiejętność 2 (×2): Pociski Wstrząsu
+#### Umiejętność 2 (×2): Pociski wstrząsowe
 
 | Ulepszenie | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------------- | ----- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -449,7 +449,7 @@ Moneta 2: Zużywa 1 amunicji.
 Moneta 3: Zużywa 1 amunicji.  
 [Przy Trafieniu] Nakłada 8 Wstrząsu i zwiększa Licznik Wstrząsu o 2
 
-#### Umiejętność 3 (×1): Powstrzymanie
+#### Umiejętność 3 (×1): Obezwładnienie
 
 | Ulepszenie | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | ----- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -472,7 +472,7 @@ Moneta 3: Zużywa 1 amunicji.
 Moneta 4: Zużywa 1 amunicji.  
 [Przy Trafieniu] Nakłada 5 Wrażliwości
 
-#### Obrona: Blok
+#### Obrona: Garda
 
 | Ulepszenie | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------- | ------------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -482,13 +482,13 @@ Moneta 4: Zużywa 1 amunicji.
 *Od ulepszenia 4:* [Przy Użyciu] Zwiększa Prowokację tego slotu o 4 w następnej turze  
 Przy 0 amunicji zwiększa ją dodatkowo o 2
 
-#### Pasywka bojowa: Wyczuwanie Słabości
+#### Pasywka bojowa: Wypatrzenie słabości
 
 *od ulepszenia 2; rezonans 3× Obżar.*
 
 Po wygranej w starciu każde trafienie nakłada 1 Wstrząsu
 
-#### Pasywka wsparcia: Zgodnie z Instrukcją
+#### Pasywka wsparcia: Zgodnie z instrukcją
 
 *od ulepszenia 3; rezonans 2× Obżar.*
 
@@ -539,7 +539,7 @@ Po wygranej w starciu każde trafienie nakłada 1 Wstrząsu
 | Słowa kluczowe            | Wstrząs, Rozdarcie                                             |
 | Data aktualizacji         | 20230615                                                       |
 
-#### Umiejętność 1 (×3): Ciężkie...!
+#### Umiejętność 1 (×3): Ciężkie…!
 
 | Ulepszenie | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------------- | ----- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -556,7 +556,7 @@ Moneta 1: [Przy Trafieniu] Nakłada +1 Licznika [Wstrząs]
 Moneta 1: [Trafienie Awersem] Nakłada 1 [Wstrząs]  
 Moneta 1: [Przy Trafieniu] Nakłada +1 Licznika [Wstrząs]
 
-#### Umiejętność 2 (×2): Coś się burzy...!
+#### Umiejętność 2 (×2): Mdli mnie…!
 
 | Ulepszenie | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | ----- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -574,7 +574,7 @@ Moneta 2: [Przy Trafieniu] Nakłada 2 [Wstrząs]
 Moneta 1: [Przy Trafieniu] Nakłada 1 [Wstrząs]  
 Moneta 2: [Przy Trafieniu] Nakłada 2 [Wstrząs]
 
-#### Umiejętność 3 (×1): Cios Żrącego Śluzu
+#### Umiejętność 3 (×1): Uderzenie żrącym śluzem
 
 | Ulepszenie | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | ----- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -588,7 +588,7 @@ Po wywołaniu [Wybuch Wstrząsu] zmniejsza Licznik Wstrząsu o 4. Nakłada 5 Roz
 Moneta 1: [Przy Trafieniu] Wywołuje [Wybuch Wstrząsu]  
 Po wywołaniu [Wybuch Wstrząsu] zmniejsza Licznik Wstrząsu o 4. Nakłada 5 Rozdarcia
 
-#### Obrona: Blok
+#### Obrona: Garda
 
 | Ulepszenie | Grzech        | Typ          | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------------- | ------------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -597,19 +597,19 @@ Po wywołaniu [Wybuch Wstrząsu] zmniejsza Licznik Wstrząsu o 4. Nakłada 5 Roz
 
 *Od ulepszenia 4:* [Przy Użyciu] Zwiększa Prowokację tego slotu Umiejętności o 4 w następnej turze
 
-#### Pasywka bojowa: Nabierający Płyn
+#### Pasywka bojowa: Wzbierający płyn
 
 *od ulepszenia 2; posiadane 3× Przygnębienie*
 
 Jeżeli w turze nie zada obrażeń HP Umiejętnością ataku, zyskuje w następnej turze Tarczę równą 5% Maks. HP (maks. 30)
 
-#### Pasywka bojowa: Napływający Płyn
+#### Pasywka bojowa: Wzbierający płyn
 
 *od ulepszenia 4; posiadane 3× Przygnębienie*
 
 jeżeli jednostka nie zada obrażeń HP Umiejętnościami ataku w turze, zyskuje Tarczę równą 10% Maks. HP w następnej turze. (maks. 30)
 
-#### Pasywka wsparcia: Żrący Śluz
+#### Pasywka wsparcia: Żrący śluz
 
 *od ulepszenia 3; posiadane 4× Przygnębienie*
 
@@ -660,7 +660,7 @@ Gdy 1 Sojusznik z najwyższą Szybkością wywołuje [Wybuch Wstrząsu], nakład
 | Słowa kluczowe            | Podpalenie                                                     |
 | Data aktualizacji         | 20230706                                                       |
 
-#### Umiejętność 1 (×3): Czerwony Kopniak
+#### Umiejętność 1 (×3): Czerwone kopnięcie
 
 | Ulepszenie | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | ----- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -678,7 +678,7 @@ Moneta 2: [Przy Trafieniu] Nakłada 1 Podpalenia
 Moneta 1: [Przy Trafieniu] Nakłada 1 Podpalenia  
 Moneta 2: [Przy Trafieniu] Nakłada 1 Podpalenia
 
-#### Umiejętność 2 (×2): Atak Czołowy
+#### Umiejętność 2 (×2): Natarcie czołowe
 
 | Ulepszenie | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | ----- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -699,7 +699,7 @@ Moneta 1: [Przy Trafieniu] Nakłada 1 Podpalenia
 Moneta 2: [Przy Trafieniu] Nakłada 1 Podpalenia  
 Moneta 3: [Przy Trafieniu] Jeżeli cel ma 6+ [Podpalenie], nakłada 2 Licznika Podpalenia
 
-#### Umiejętność 3 (×1): Łokieć Wewnętrznej Bramy
+#### Umiejętność 3 (×1): Cios łokciem Wewnętrznej Bramy
 
 | Ulepszenie | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | -------- | ----- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -725,13 +725,13 @@ Moneta 4: [Koniec Ataku] Jeżeli cel zostaje Przełamany albo ginie, zyskuje 1 W
 
 Moneta 1: [Przy Trafieniu] Nakłada +1 Licznika Podpalenia
 
-#### Pasywka bojowa: Gwałtowny Żar
+#### Pasywka bojowa: Rozszalały ogień
 
 *od ulepszenia 2; rezonans 3× Gniew*
 
 Zadaje +10% obrażeń Uderzenia za każde 3 Licznika Podpalenia celu (maks. 30%)
 
-#### Pasywka wsparcia: Gwałtowny Żar
+#### Pasywka wsparcia: Rozszalały ogień
 
 *od ulepszenia 3; posiadane 6× Gniew*
 
@@ -782,7 +782,7 @@ Zadaje +10% obrażeń Uderzenia za każde 3 Licznika Podpalenia celu (maks. 30%)
 | Słowa kluczowe            | Zatonięcie, Wstrząs                                            |
 | Data aktualizacji         | 20230727                                                       |
 
-#### Umiejętność 1 (×3): Gotów do Miażdżenia
+#### Umiejętność 1 (×3): Gotowa do miażdżenia
 
 | Ulepszenie | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | ------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -800,7 +800,7 @@ Moneta 2: [Trafienie Awersem] Nakłada +2 Licznika Zatonięcia
 Moneta 1: [Przy Trafieniu] Zwiększa własny Licznik Wstrząsu o 3  
 Moneta 2: [Przy Trafieniu] Nakłada +2 Licznika Zatonięcia
 
-#### Umiejętność 2 (×2): Wybuchowe Uderzenie
+#### Umiejętność 2 (×2): Eksplozja
 
 | Ulepszenie | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | -------- | ------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -823,7 +823,7 @@ Moneta 1: [Przy Trafieniu] Zwiększa własny Licznik Wstrząsu o 2
 Moneta 2: [Przy Trafieniu] Nakłada 6 Zatonięcia  
 Moneta 2: [Przy Trafieniu] Nakłada w następnej turze 4 Spadki Poziomu Obrony
 
-#### Umiejętność 3 (×1): Ryzykowny Osąd
+#### Umiejętność 3 (×1): Ryzykowna decyzja
 
 | Ulepszenie | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------------- | ------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -845,7 +845,7 @@ Moneta 2: [Przy Trafieniu] Zużywa 5 Licznika Wstrząsu, aby nakładać w nastę
 Moneta 3: [Przy Trafieniu] Nakłada 3 Zatonięcia  
 Moneta 3: [Przy Trafieniu] Zużywa 5 Licznika Wstrząsu, aby nakładać w następnej turze 2 Wrażliwości
 
-#### Obrona: Zwinne Kroki
+#### Obrona: Zwinny krok
 
 | Ulepszenie | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------- | ------------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -854,13 +854,13 @@ Moneta 3: [Przy Trafieniu] Zużywa 5 Licznika Wstrząsu, aby nakładać w nastę
 
 [Przy Użyciu] Zyskuje 2 Ochrony przed Rozdarciami (maks. 6 na turę)
 
-#### Pasywka bojowa: Miażdżące Kraby
+#### Pasywka bojowa: Miażdżenie śmieciokrabów
 
 *od ulepszenia 2; posiadane 3× Pycha*
 
 Przy trafieniu celu z [Wstrząs] nakłada +1 Licznika Zatonięcia
 
-#### Pasywka wsparcia: Atak Kraba
+#### Pasywka wsparcia: Śrubokręt na kraby
 
 *od ulepszenia 3; posiadane 4× Pycha*
 
@@ -931,7 +931,7 @@ Moneta 2: [Przy Trafieniu] Nakłada 2 Krwawienia
 - Przy 4+ sumie najwyższego Pełnego Rezonansu, przy wywołaniu efektu nakłada 1 [Ochrona] w następnej turze (1 raz na turę)  
 Moneta 2: [Przy Trafieniu] Nakłada 2 Krwawienia
 
-#### Umiejętność 2 (×2): Ścigam was do końca!
+#### Umiejętność 2 (×2): Ścigać do końca!
 
 | Ulepszenie | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | ------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -954,7 +954,7 @@ Moneta 3: [Przy Trafieniu] Nakłada 1 Podpalenia
 Moneta 2: [Przy Trafieniu] Nakłada 2 Krwawienia  
 Moneta 3: [Przy Trafieniu] Nakłada 1 Podpalenia
 
-#### Umiejętność 3 (×1): Harpun Obsesji
+#### Umiejętność 3 (×1): Harpun obsesji
 
 | Ulepszenie | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | ------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -973,7 +973,7 @@ Moneta 2: [Przy Trafieniu] Nakłada +1 Licznika Krwawienia
 Moneta 3: [Przy Trafieniu] Nakłada 2 Krwawienia  
 Moneta 4: [Przy Trafieniu] Nakłada +1 Licznika Podpalenia
 
-#### Obrona: Rozpraszam Strach
+#### Obrona: Nie lękajcie się
 
 | Ulepszenie | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------- | ------------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -984,19 +984,19 @@ Moneta 4: [Przy Trafieniu] Nakłada +1 Licznika Podpalenia
 
 *Od ulepszenia 4:* [Przy Użyciu] Odzyskuje 5 Poczytalności dla sojuszników przylegających do tej jednostki na panelu (maks. 2 razy)
 
-#### Pasywka bojowa: Czas Polowania
+#### Pasywka bojowa: Godzina łowów
 
 *od ulepszenia 1*
 
 Jeżeli cel to \<Istota z Jeziora>, zadaje +10% obrażeń
 
-#### Pasywka bojowa: Czas Polowania
+#### Pasywka bojowa: Godzina łowów
 
 *od ulepszenia 2*
 
 Jeżeli cel to \<Istota z Jeziora>, zadaje +10% obrażeń
 
-#### Pasywka bojowa: Kapitan Pequod
+#### Pasywka bojowa: Kapitan Pequoda
 
 *od ulepszenia 2; rezonans 3× Pycha*
 
@@ -1005,13 +1005,13 @@ Na koniec ataku, jeżeli cel ginie:
 - 1 Sojusznik z najniższą Poczytalnością (poza tą jednostką) odzyskuje 7 Poczytalności.  
 - Jeżeli cel jest z Pequod, dodatkowo odzyskuje 5 Poczytalności.
 
-#### Pasywka bojowa: Czas Polowania
+#### Pasywka bojowa: Godzina łowów
 
 *od ulepszenia 4*
 
 Jeżeli cel to \<Istota z Jeziora>, zadaje +10% obrażeń
 
-#### Pasywka bojowa: Kapitan Pequod
+#### Pasywka bojowa: Kapitan Pequoda
 
 *od ulepszenia 4; rezonans 3× Pycha*
 
@@ -1020,13 +1020,13 @@ Na koniec ataku, jeżeli cel ginie:
 - 2 Sojuszników z najniższą Poczytalnością odzyskuje 7 Poczytalności i zyskuje 4 Oddechu. (poza tą jednostką)  
 - Jeżeli cel jest z Pequod, dodatkowo odzyskuje 5 Poczytalności, a w następnej turze 1 raz na turę nakłada 1 Wzrost Mocy Przebicia.
 
-#### Pasywka wsparcia: Rozkazy Kapitana
+#### Pasywka wsparcia: Rozkazy kapitana
 
 *od ulepszenia 3; rezonans 3× Pycha*
 
 Gdy 1 Sojusznik z najwyższą Poczytalnością zabił cel swoim atakiem, zyskuje 2 Oddechu (2 razy na turę)
 
-#### Pasywka wsparcia: Rozkazy Kapitana
+#### Pasywka wsparcia: Rozkazy kapitana
 
 *od ulepszenia 4; rezonans 3× Pycha*
 
@@ -1059,7 +1059,7 @@ Gdy 1 Sojusznik z najwyższą Poczytalnością zabił cel swoim atakiem, zyskuje
 - **Zwycięstwo EX CLEAR:** Not bad, not bad at all... But we are still yet to reach the Whale! Fire the gas turbines again, men! And—
 - **Porażka:** You useless wretches! You dare fall to your knees here? I do not recall ordering any of you to be defeated!
 
-### 00 Kamerdyner Rodu Edgarów — Ishmael
+### 00 Butler Rodu Edgarów — Ishmael
 
 > Dziewiąta Tożsamość Ishmael
 
@@ -1077,7 +1077,7 @@ Gdy 1 Sojusznik z najwyższą Poczytalnością zabił cel swoim atakiem, zyskuje
 | Słowa kluczowe            | Oddech, Zatonięcie                                             |
 | Data aktualizacji         | 20240418                                                       |
 
-#### Umiejętność 1 (×3): Odbicie Zamiataniem
+#### Umiejętność 1 (×3): Odbicie z ukosa
 
 | Ulepszenie | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | -------- | ----- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -1097,7 +1097,7 @@ Moneta 1: [Przy Trafieniu] Zyskuje 2 [Oddech]
 Moneta 2: [Przy Trafieniu] Nakłada 2 [Zatonięcie]  
 Moneta 2: [Trafienie Krytyczne] Zyskuje 1 [Pośpiech] w następnej turze
 
-#### Umiejętność 2 (×2): Porządek i Czystość
+#### Umiejętność 2 (×2): Porządki
 
 | Ulepszenie | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | ------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -1123,7 +1123,7 @@ Moneta 1: [Trafienie Krytyczne] Nakłada 1 [Spętanie] w następnej turze
 Moneta 1: [Przy Trafieniu] Nakłada 2 [Spadek Poziomu Obrony]  
 Moneta 2: [Przy Trafieniu] Nakłada 4 [Zatonięcie]
 
-#### Umiejętność 3 (×1): Technika Spętania
+#### Umiejętność 3 (×1): Technika krępowania
 
 | Ulepszenie | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------------- | ------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -1153,19 +1153,19 @@ Moneta 3: [Przy Trafieniu] Nakłada 1 [Wrażliwość na Cięcie] w następnej tu
 
 *Od ulepszenia 4:* [Udany Unik] Odzyskuje 5 Poczytalności (1 raz na turę)
 
-#### Pasywka bojowa: Głębokie Sprzątanie
+#### Pasywka bojowa: Strzepywanie starego kurzu
 
 *od ulepszenia 2; posiadane 5× Przygnębienie*
 
 Przy trafieniu krytycznym celu z niższą Szybkością, efekty negatywne nakładane jej Umiejętnościami zyskują +1 Mocy (maks. 3 razy na turę)
 
-#### Pasywka wsparcia: Wierny Pomocnik
+#### Pasywka wsparcia: Wierne wsparcie
 
 *od ulepszenia 3; posiadane 5× Przygnębienie*
 
 Gdy 1 Sojusznik z najwyższą Szybkością atakuje cel z [Zatonięcie], zadaje +0.5% obrażeń za każde 1 [Zatonięcie] celu (maks. 10%)
 
-#### Pasywka wsparcia: Wierny Pomocnik
+#### Pasywka wsparcia: Wierne wsparcie
 
 *od ulepszenia 4; posiadane 5× Przygnębienie*
 
@@ -1216,7 +1216,7 @@ Gdy 1 Sojusznik z najwyższą Szybkością atakuje cel z [Zatonięcie], zadaje +
 | Słowa kluczowe            | Wstrząs                                                        |
 | Data aktualizacji         | 20241003                                                       |
 
-#### Umiejętność 1 (×3): Szermierka Wielkim Mieczem Rycerzy Zwei
+#### Umiejętność 1 (×3): Forma wielkiego miecza rycerzy Zwei
 
 | Ulepszenie | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | ----- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -1246,7 +1246,7 @@ Moneta 1: [Przy Trafieniu] Zyskuje 2 [Wzrost Poziomu Obrony] w następnej turze
 Moneta 2: [Przy Trafieniu] Nakłada +1 Licznika [Wstrząs]  
 Moneta 2: [Przy Trafieniu] Zyskuje 2 [Wzrost Poziomu Obrony] w następnej turze
 
-#### Umiejętność 2 (×2): Nie przepuścimy.
+#### Umiejętność 2 (×2): Nie przepuszczę.
 
 | Ulepszenie | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | -------- | ----- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -1280,7 +1280,7 @@ Moneta 2: [Przy Trafieniu] Zyskuje 4 [Wzrost Poziomu Obrony] w następnej turze
 Moneta 3: [Przy Trafieniu] Nakłada [Wstrząs] równy wartości (własny Licznik [Wstrząs]/2) (maks. 4)  
 Moneta 3: [Przy Trafieniu] Przy 8+ własnym [Wzrost Poziomu Obrony] nakłada 1 [Spadek Mocy Ataku] na cel
 
-#### Umiejętność 3 (×1): Straż
+#### Umiejętność 3 (×1): Osłona
 
 | Ulepszenie | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | ----- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -1311,7 +1311,7 @@ Moneta 3: [Przy Trafieniu] Zużywa cały własny Licznik [Wstrząs], nakłada [W
 Moneta 3: [Przy Trafieniu] Wywołuje [Wybuch Wstrząsu]. Zmniejsza Licznik [Wstrząs] celu o 1  
 Moneta 3: [Przy Trafieniu] Jeżeli jest w [Postawa Obronna], wywołuje [Wybuch Wstrząsu]. Zmniejsza Licznik [Wstrząs] celu o 1
 
-#### Obrona: Twoja Tarcza
+#### Obrona: Twoja tarcza
 
 | Ulepszenie | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------- | ------------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -1329,20 +1329,20 @@ Moneta 1: [Moneta Niezniszczalna]
 [Wygrane Starcie] Wywołuje [Wybuch Wstrząsu]  
 Moneta 1: [Moneta Niezniszczalna]
 
-#### Pasywka bojowa: Wielki Miecz Niwelujący Wstrząsy
+#### Pasywka bojowa: Wielki miecz neutralizujący wstrząsy
 
 *od ulepszenia 2; posiadane 5× Pycha*
 
 Na początku walki zyskuje [Wzrost Poziomu Obrony] równy własnemu Licznikowi [Wstrząs] (maks. 5)
 
-#### Pasywka bojowa: Wielki Miecz Niwelujący Wstrząsy
+#### Pasywka bojowa: Wielki miecz neutralizujący wstrząsy
 
 *od ulepszenia 4; posiadane 5× Pycha*
 
 Na początku walki zyskuje [Wzrost Poziomu Obrony] równy własnemu Licznikowi [Wstrząs] (maks. 5)  
 - Jeżeli jest w [Postawa Obronna], [Wzrost Poziomu Obrony] zyskany powyższym efektem jest podwojony (x2).
 
-#### Pasywka wsparcia: Awaryjna Ochrona
+#### Pasywka wsparcia: Pilna ochrona
 
 *od ulepszenia 3; posiadane 3× Pycha*
 
@@ -1415,7 +1415,7 @@ Moneta 1: [Przy Trafieniu] Nakłada 1 [Krwawienie]
 Moneta 2: [Przy Trafieniu] Nakłada 2 [Krwawienie]  
 Moneta 2: [Przy Trafieniu] Nakłada 1 [Spadek Poziomu Ataku]
 
-#### Umiejętność 2 (×2): Naostrzone Ostrze
+#### Umiejętność 2 (×2): Wyostrzone ostrze
 
 | Ulepszenie | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | ------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -1445,7 +1445,7 @@ Moneta 1: - Jeżeli Klanu Kurokumo (łącznie z tą jednostką) jest 6 lub więc
 Moneta 2: [Przy Trafieniu] Zwiększa Licznik [Krwawienie] celu o 2  
 Moneta 2: [Przy Trafieniu] Zyskuje 1 [Wzrost Mocy Cięcia] w następnej turze (2 razy na turę)
 
-#### Umiejętność 3 (×1): Zamazywanie
+#### Umiejętność 3 (×1): Zamazanie tuszem
 
 | Ulepszenie | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | ------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -1464,7 +1464,7 @@ Moneta 2: [Przy Trafieniu] Nakłada 3 [Krwawienie]
 Moneta 3: Zadaje +10% obrażeń za każdy 1 rodzaj negatywnego efektu na celu (maks. 100%)  
 Moneta 3: [Przy Trafieniu] Uruchamia [Krwawienie] celu 3 razy. Zmniejsza Licznik Krwawienia celu o 3
 
-#### Obrona: Rozproszony Cios
+#### Obrona: Rozpraszające cięcie
 
 | Ulepszenie | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------- | ------------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -1476,7 +1476,7 @@ Moneta 3: [Przy Trafieniu] Uruchamia [Krwawienie] celu 3 razy. Zmniejsza Licznik
 *Od ulepszenia 4:* [Początek Walki] Zyskuje 1 [Ochrona] (1 raz na turę)  
 [Początek Walki] Nakłada 2 [Wzrost Mocy Obrony] na (2 + najwyższy Rezonans) Sojuszników Klanu Kurokumo z najwyższą Szybkością (łącznie z tą jednostką) (1 raz na turę)
 
-#### Pasywka bojowa: Gotowość Bojowa
+#### Pasywka bojowa: Gotów do boju
 
 *od ulepszenia 1*
 
@@ -1484,7 +1484,7 @@ Gdy sojusznik Klanu Kurokumo ginie, zyskuje 1 [Wzrost Mocy Cięcia] w tym spotka
   
 Gdy zginie 3 lub więcej sojuszników Klanu Kurokumo, zyskuje [Gotowość Bojowa] w tym spotkaniu
 
-#### Pasywka bojowa: Gotowość Bojowa
+#### Pasywka bojowa: Gotów do boju
 
 *od ulepszenia 2*
 
@@ -1492,7 +1492,7 @@ Gdy sojusznik Klanu Kurokumo ginie, zyskuje 1 [Wzrost Mocy Cięcia] w tym spotka
   
 Gdy zginie 3 lub więcej sojuszników Klanu Kurokumo, zyskuje [Gotowość Bojowa] w tym spotkaniu
 
-#### Pasywka bojowa: Nadciągające Czarne Chmury
+#### Pasywka bojowa: Nadciągające czarne chmury
 
 *od ulepszenia 2; rezonans 3× Żądza*
 
@@ -1500,7 +1500,7 @@ Na początku walki, jeżeli 2 lub więcej Tożsamości Klanu Kurokumo (łącznie
   
 Na początku walki nakłada 1 [Czarna Chmura] na Tożsamości Klanu Kurokumo przylegające do tej jednostki na panelu
 
-#### Pasywka bojowa: Gotowość Bojowa
+#### Pasywka bojowa: Gotów do boju
 
 *od ulepszenia 4*
 
@@ -1508,7 +1508,7 @@ Gdy sojusznik Klanu Kurokumo ginie, zyskuje 1 [Wzrost Mocy Cięcia] w tym spotka
   
 Gdy zginie 3 lub więcej sojuszników Klanu Kurokumo, zyskuje [Gotowość Bojowa] w tym spotkaniu
 
-#### Pasywka bojowa: Nadciągające Czarne Chmury
+#### Pasywka bojowa: Nadciągające czarne chmury
 
 *od ulepszenia 4; rezonans 3× Żądza*
 
@@ -1517,7 +1517,7 @@ Na początku walki, jeżeli 2 lub więcej Tożsamości Klanu Kurokumo (łącznie
 Na początku walki nakłada 1 [Czarna Chmura] na Tożsamości Klanu Kurokumo przylegające do tej jednostki na panelu  
 - Przy 4+ Rezonansie Żądzy, nakłada 1 [Czarna Chmura] na wszystkich pozostałych sojuszników Klanu Kurokumo
 
-#### Pasywka wsparcia: Ostrze Warsztatu Chmur
+#### Pasywka wsparcia: Ostrze z Warsztatu Chmur
 
 *od ulepszenia 3; rezonans 3× Żądza*
 
@@ -1568,7 +1568,7 @@ Na początku walki nakłada 1 [Czarna Chmura] na Tożsamości Klanu Kurokumo prz
 | Słowa kluczowe            | Rozdarcie, Oddech                                              |
 | Data aktualizacji         | 20250605                                                       |
 
-#### Umiejętność 1 (×3): Szkarłatny Cios
+#### Umiejętność 1 (×3): Szkarłatny cios
 
 | Ulepszenie | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------------- | ----- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -1595,7 +1595,7 @@ Moneta 1: [Przy Trafieniu] Nakłada +1 Licznika [Rozdarcie]
 Moneta 2: [Przy Trafieniu] Nakłada 2 [Rozdarcie]  
 Moneta 2: [Trafienie Krytyczne] Zyskuje 1 [Wzrost Poziomu Ataku] w następnej turze (2 razy na turę)
 
-#### Umiejętność 2 (×2): Szkarłatny Feniks
+#### Umiejętność 2 (×2): Szkarłatny feniks
 
 | Ulepszenie | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | ----- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -1630,7 +1630,7 @@ Moneta 3: [Trafienie Awersem] Zwiększa Licznik [Oddech] o wartość Licznika [R
 Moneta 4: Zadaje +(20 + własne [Oddech] + [Rozdarcie] celu)% obrażeń przy trafieniu krytycznym (maks. 50%)  
 Moneta 4: [Zabójstwo Krytyczne Wroga] Zyskuje 3 [Wzrost Poziomu Ataku] w następnej turze (1 raz na turę)
 
-#### Umiejętność 3 (×1): Szkarłatna Wiosna
+#### Umiejętność 3 (×1): Szkarłatna wiosna
 
 | Ulepszenie | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | -------- | ------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -1663,7 +1663,7 @@ Moneta 1: [Trafienie Krytyczne] Zwiększa Licznik [Rozdarcie] o 1
 Moneta 1: [Trafienie Krytyczne] Zyskuje 2 [Oddech] i zwiększa Licznik [Oddech] o 1  
 Moneta 1: [Zabójstwo Krytyczne Wroga] Zwiększa własny Licznik [Oddech] o 2 (3 razy na turę)
 
-#### Umiejętność 4 (×0): Szkarłatny Cios - Wyrzutnia [始]
+#### Umiejętność 4 (×0): Szkarłatny cios - Inicjacja
 
 | Ulepszenie | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------------- | ----- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -1686,7 +1686,7 @@ Moneta 2: [Przy Trafieniu] Nakłada 1 [Rozdarcie]
 [Przed Atakiem] Zużywa całe własne [Oczekiwanie [待]], aby zyskać Waga ataku +([Oczekiwanie [待]] x 2) (maks. 5)  
 Moneta 2: [Przy Trafieniu] Nakłada 1 [Rozdarcie]
 
-#### Obrona: Mistrzowskie Uniki
+#### Obrona: Wprawny unik
 
 | Ulepszenie | Grzech        | Typ          | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------------- | ------------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -1702,7 +1702,7 @@ Moneta 2: [Przy Trafieniu] Nakłada 1 [Rozdarcie]
 [Przy Użyciu] Zwiększa własny Licznik [Oddech] o 1 (maks. 2 razy na turę)  
 [Udany Unik] Zyskuje 2 [Oddech]. (maks. 2 razy na turę)
 
-#### Pasywka bojowa: Manewr Startowy [始動]
+#### Pasywka bojowa: Rozruch
 
 *od ulepszenia 1*
 
@@ -1713,7 +1713,7 @@ Przy Odwrócie z walki nakłada 1 Wzrost Poziomu Ataku w następnej turze sojusz
   
 W turze Wejścia z rezerwy albo Powrotu zyskuje [Oczekiwanie [待]], a na początku walki, jako pierwsza Umiejętność w kolejce, używa „Szkarłatny Cios - Wyrzutnia【始】” na losowym celu
 
-#### Pasywka bojowa: Manewr Startowy [始動]
+#### Pasywka bojowa: Rozruch
 
 *od ulepszenia 2*
 
@@ -1724,7 +1724,7 @@ Przy Odwrócie z walki nakłada 1 Wzrost Poziomu Ataku w następnej turze sojusz
   
 W turze Wejścia z rezerwy albo Powrotu zyskuje [Oczekiwanie [待]], a na początku walki, jako pierwsza Umiejętność w kolejce, używa „Szkarłatny Cios - Wyrzutnia【始】” na losowym celu
 
-#### Pasywka bojowa: Rozrywający Oddech [破吸自桓]
+#### Pasywka bojowa: Niezłomność rozrywającego oddechu
 
 *od ulepszenia 2; posiadane 5× Obżar.*
 
@@ -1735,7 +1735,7 @@ W starciu, jeżeli Poziom Ataku jest wyższy niż wroga prowadzącego starcie, M
   
 W starciu, jeżeli Poziom Ataku jest wyższy niż wroga prowadzącego starcie, podstawowe Umiejętności ataku nakładają o 1 więcej Mocy lub Licznika [Rozdarcie] (2 razy na turę)
 
-#### Pasywka wsparcia: Przedłużone Postanowienie [餘桓]
+#### Pasywka wsparcia: Trwała determinacja
 
 *od ulepszenia 3; rezonans 4× Obżar.*
 
@@ -1789,7 +1789,7 @@ Na początku walki Tożsamość z HP równym 50% Maks. HP lub niższym, która u
 | Słowa kluczowe            | Wstrząs, Zatonięcie                                            |
 | Data aktualizacji         | 20251106                                                       |
 
-#### Umiejętność 1 (×3): Tsuru-giri [鶴斬り]
+#### Umiejętność 1 (×3): Tsuru-giri
 
 | Ulepszenie | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | ------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -1815,7 +1815,7 @@ Moneta 1: [Trafienie Awersem] Zwiększa Licznik [Zatonięcie] o 1
 Moneta 2: [Przy Trafieniu] Nakłada +1 Licznika [Wstrząs]  
 Moneta 2: [Trafienie Awersem] Zwiększa Licznik [Wstrząs] o 1
 
-#### Umiejętność 2 (×2): Zmylenie Susuki
+#### Umiejętność 2 (×2): Zmyłka miskanta
 
 | Ulepszenie | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | -------- | ------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -1841,7 +1841,7 @@ Moneta 2: [Przy Trafieniu] Nakłada 2 [Wstrząs]
 Moneta 2: [Trafienie Awersem] Nakłada 1 [Wstrząs]  
 Moneta 3: [Przy Trafieniu] Odzyskuje 5 Poczytalności
 
-#### Umiejętność 3 (×1): Sakura-sen [桜閃]
+#### Umiejętność 3 (×1): Sakura-sen
 
 | Ulepszenie | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------------- | ------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -1871,7 +1871,7 @@ Moneta 2: [Trafienie Awersem] Zwiększa Licznik [Wstrząs] o 1
 Moneta 3: Jeżeli cel jest w stanie [Konwersja Amplitudy] albo [Splątanie Amplitudy], ta moneta zadaje +48% obrażeń  
 Moneta 3: [Przy Trafieniu] Jeżeli cel nie jest w stanie [Konwersja Amplitudy], wywołuje [Konwersja Amplitudy] do [Wstrząs - Rozpad]
 
-#### Umiejętność 4 (×0): Kōzan [光斬]
+#### Umiejętność 4 (×0): Kōzan
 
 | Ulepszenie | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | -------- | ------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -1909,7 +1909,7 @@ Moneta 1: [Przy Trafieniu] Nakłada +1 Licznika [Wstrząs]
 Moneta 1: [Przy Trafieniu] Zwiększa Licznik [Zatonięcie] celu o 1  
 Moneta 1: [Trafienie Awersem] Nakłada 1 [Spadek Poziomu Obrony]
 
-#### Obrona: Tasowanie Ręki - Talia Kwiatów
+#### Obrona: Tasowanie kart hanafuda
 
 | Ulepszenie | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | -------------- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -1930,7 +1930,7 @@ Moneta 2: [Przy Trafieniu] Nakłada 2 [Wstrząs]
 Moneta 1: [Przy Trafieniu] Zwiększa Licznik [Zatonięcie] celu o 1  
 Moneta 2: [Przy Trafieniu] Nakłada 2 [Wstrząs]
 
-#### Pasywka bojowa: Koi-Koi [こいこい]
+#### Pasywka bojowa: Koi-Koi
 
 *od ulepszenia 1*
 
@@ -1948,7 +1948,7 @@ Na początku walki, przy użyciu podstawowej Umiejętności ataku albo Umiejętn
   · 25% szansy na zyskanie 1 zasobu E.G.O atrybutu Umiejętności  
 - Na koniec Umiejętności, przy 5 Mocy [Jasne【光】] albo 0 Licznika [Jasne【光】], stosuje „Kōzan”
 
-#### Pasywka bojowa: Koi-Koi [こいこい]
+#### Pasywka bojowa: Koi-Koi
 
 *od ulepszenia 2*
 
@@ -1966,14 +1966,14 @@ Na początku walki, przy użyciu podstawowej Umiejętności ataku albo Umiejętn
   · 25% szansy na zyskanie 1 zasobu E.G.O atrybutu Umiejętności  
 - Na koniec Umiejętności, przy 5 Mocy [Jasne【光】] albo 0 Licznika [Jasne【光】], stosuje „Kōzan”
 
-#### Pasywka bojowa: Przekładanie Kart
+#### Pasywka bojowa: Ustawianie talii
 
 *od ulepszenia 2; posiadane 2× Lenistwo, posiadane 2× Przygnębienie*
 
 Przy trafieniu rewersem odzyskuje 5 Poczytalności (1 raz na turę)  
 Zadaje +10% obrażeń celom w stanie Niskiego Moralu albo Paniki
 
-#### Pasywka wsparcia: Przekaźnik
+#### Pasywka wsparcia: Pośrednictwo
 
 *od ulepszenia 3; posiadane 3× Lenistwo, posiadane 3× Przygnębienie*
 
@@ -2024,7 +2024,7 @@ Na początku walki, gdy 1 Sojusznik z najniższą Poczytalnością trafi awersem
 | Słowa kluczowe            | Krwawienie, Podpalenie                                         |
 | Data aktualizacji         | 20260122                                                       |
 
-#### Umiejętność 1 (×3): Totalny Sznyt
+#### Umiejętność 1 (×3): Kozackie skopanie tyłka
 
 | Ulepszenie | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | ----- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -2045,7 +2045,7 @@ Moneta 1: [Przy Trafieniu] Nakłada 2 [Krwawienie]
 Moneta 2: [Przy Trafieniu] Zadaje 5 dodatkowych obrażeń Uderzenia  
 Moneta 2: [Przy Trafieniu] Jeżeli ma [Wzmocnione Tatuaże Stylu Środkowego], zwiększa Licznik [Krwawienie] o 1
 
-#### Umiejętność 2 (×2): Krzyżowy Derwisz
+#### Umiejętność 2 (×2): Krzyżowy szał
 
 | Ulepszenie | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | ----- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -2075,7 +2075,7 @@ Moneta 2: [Przy Trafieniu] Zwiększa Licznik [Krwawienie] celu o 1
 Moneta 3: [Przy Trafieniu] Zadaje 5 dodatkowych obrażeń Uderzenia  
 Moneta 3: [Przy Trafieniu] Jeżeli ma [Wzmocnione Tatuaże Stylu Środkowego], nakłada w następnej turze 1 [Paraliż] i 1 [Spętanie] (2 razy na turę)
 
-#### Umiejętność 3 (×1): Fioletowe~ Rozbicie
+#### Umiejętność 3 (×1): Fioletowe~ łamiące walnięcie
 
 | Ulepszenie | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | -------- | ----- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -2103,7 +2103,7 @@ Moneta 2: [Przy Trafieniu] Zwiększa Licznik [Krwawienie] celu o 2
 Moneta 4: [Przy Trafieniu] Zadaje dodatkowe obrażenia Sieczne równe (Rezonans Zazdrości x 5)% końcowych obrażeń tej monety (maks. 30%)  
 Moneta 4: [Przy Trafieniu] Nakłada 1 [Krwawienie]
 
-#### Obrona: Tego wam nie odpuszczę
+#### Obrona: Jeszcze mi za to zapłacisz, stary
 
 | Ulepszenie | Grzech   | Typ            | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | -------- | -------------- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -2125,14 +2125,14 @@ Moneta 2: [Przy Trafieniu] Nakłada 1 [Krwawienie]
 | ---------: | -------- | -------------- | ---------: | ---------: | -----: | -----------: | ---: |
 |          3 | Zazdrość | obrona: kontra |          4 |         +3 |      4 |           +3 |    1 |
 
-#### Pasywka bojowa: Broń Termiczna
+#### Pasywka bojowa: Broń termiczna
 
 *od ulepszenia 2*
 
 Ta Tożsamość traktowana jest jako Tożsamość nakładająca [Podpalenie] i [Krwawienie].  
 Przy posiadaniu efektu [Ostrza Termiczne], Umiejętności nakładające [Krwawienie] traktowane są jako nakładające zarówno [Podpalenie], jak i [Krwawienie].
 
-#### Pasywka bojowa: Środkowy nigdy nie zapomina
+#### Pasywka bojowa: Środkowy Palec nie zapomina, wiesz?
 
 *od ulepszenia 2; posiadane 3× Zazdrość*
 
@@ -2146,14 +2146,14 @@ Za każde zużycie 5 [Środkowy - Uraza] zyskuje 1 [Wzmocnione Tatuaże Stylu Ś
 Na początku walki, jeżeli nie ma [Ostrza Termiczne], przy 3+ sumie Rezonansów Zazdrości zyskuje 2 [Ostrza Termiczne] w następnej turze  
 Na początku walki, jeżeli ma [Ostrza Termiczne], na koniec tury zyskuje [Ostrza Termiczne] równy wartości (suma Rezonansów Zazdrości / 3) (maks. 2)
 
-#### Pasywka bojowa: Broń Termiczna
+#### Pasywka bojowa: Broń termiczna
 
 *od ulepszenia 4*
 
 Ta Tożsamość traktowana jest jako Tożsamość nakładająca [Podpalenie] i [Krwawienie].  
 Przy posiadaniu efektu [Ostrza Termiczne], Umiejętności nakładające [Krwawienie] traktowane są jako nakładające zarówno [Podpalenie], jak i [Krwawienie].
 
-#### Pasywka bojowa: Środkowy nigdy nie zapomina
+#### Pasywka bojowa: Środkowy Palec nie zapomina, wiesz?
 
 *od ulepszenia 4; posiadane 3× Zazdrość*
 
@@ -2169,7 +2169,7 @@ Za każde zużycie 5 [Środkowy - Uraza] zyskuje 1 [Wzmocnione Tatuaże Stylu Ś
 Na początku walki, jeżeli nie ma [Ostrza Termiczne], przy 3+ sumie Rezonansów Zazdrości zyskuje 2 [Ostrza Termiczne] w następnej turze  
 Na początku walki, jeżeli ma [Ostrza Termiczne], na koniec tury zyskuje [Ostrza Termiczne] równy wartości (suma Rezonansów Zazdrości / 3) (maks. 2)
 
-#### Pasywka wsparcia: Hej, to ty lubisz Fikserów?
+#### Pasywka wsparcia: Ty… też lubisz Fikserów?
 
 *od ulepszenia 3; rezonans 3× Zazdrość*
 
@@ -2221,7 +2221,7 @@ Przy Pełnym Rezonansie Zazdrości, podstawowe Umiejętności Tożsamości przyd
 | Słowa kluczowe            | Krwawienie, Oddech                                             |
 | Data aktualizacji         | 20260611                                                       |
 
-#### Umiejętność 1 (×3): Sztuka Rozdzierania
+#### Umiejętność 1 (×3): Sztuka cięcia
 
 | Ulepszenie | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | ------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -2290,7 +2290,7 @@ Moneta 3: [Przy Trafieniu] Nakłada +1 Licznika [Krwawienie]
 Moneta 3: [Przy Trafieniu] Jeżeli ma [Ramiona Dokkaebi] i 3+ [Pośpiech], ponownie używa tej monety (1 raz na turę)  
 Moneta 3: [Trafienie Krytyczne] Zyskuje 2 [Pośpiech] w następnej turze (1 raz na turę)
 
-#### Umiejętność 3 (×1): Błękitny Falujący Płomień
+#### Umiejętność 3 (×1): Lśniący falisty płomień
 
 | Ulepszenie | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | ------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -2324,7 +2324,7 @@ Moneta 3: [Przy Trafieniu] Nakłada 1 [Krwawienie]
 Moneta 3: [Przy Trafieniu] Nakłada 1 [Wrażliwość na Cięcie] (1 raz na turę)  
 Moneta 3: [Trafienie Krytyczne] Zyskuje 1 [Warsztat Mook - Ye [銳] II Dobycie Ostrza]
 
-#### Umiejętność 4 (×0): Łamanie Kości
+#### Umiejętność 4 (×0): Zmiażdżyć kości
 
 | Ulepszenie | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | ------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -2360,7 +2360,7 @@ Moneta 1: [Przy Trafieniu] Nakłada 1 [Wrażliwość na Cięcie] (1 raz na turę
 Moneta 2: [Przy Trafieniu] Nakłada 2 [Krwawienie]  
 Moneta 2: [Przy Trafieniu] Nakłada 1 [Paraliż] w następnej turze
 
-#### Umiejętność 5 (×0): Rozliczenie - Błękitny Falujący Płomień
+#### Umiejętność 5 (×0): Wyrównanie szans - Lśniący falisty płomień
 
 | Ulepszenie | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | ------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -2394,7 +2394,7 @@ Moneta 4: Ponad 15 stosów [Warsztat Mook - Ye [銳] II Dobycie Ostrza]: zadaje 
 Moneta 4: [Przy Trafieniu] Nakłada 1 [Krwawienie]  
 Moneta 4: [Trafienie Krytyczne] Przy 5+ [Pośpiech] ponownie używa tej monety (1 raz na Umiejętność)
 
-#### Obrona: Oświetlę drogę naprzód
+#### Obrona: Oświetlę drogę przed nami
 
 | Ulepszenie | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------- | ------------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -2416,7 +2416,7 @@ Moneta 1: [Moneta Niezniszczalna]
 [Koniec Umiejętności] Jeżeli ma [Pośpiech], zyskuje 2 [Warsztat Mook - Ye [銳] II Dobycie Ostrza] (1 raz na turę)  
 Moneta 1: [Moneta Niezniszczalna]
 
-#### Obrona: Czytanie Kamieni na Płycie
+#### Obrona: Czytanie układu kamieni na planszy
 
 | Ulepszenie | Grzech        | Typ          | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------------- | ------------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -2434,13 +2434,13 @@ Umiejętność wyłącznie dla [Obrona Wsparcia]
 [Przy Użyciu] Zyskuje 3 [Oddech]  
 Moneta 1: [Moneta Niezniszczalna]
 
-#### Pasywka bojowa: Przechwyt Demonognia
+#### Pasywka bojowa: Upiorny ogień tnący kręgi
 
 *od ulepszenia 1*
 
 Przy przegranej w starciu Umiejętności obrony, przy 3+ [Pośpiech], do końca Umiejętności obrony nie może zostać Przełamana obrażeniami, a po trafieniu stosuje „Odbieranie Kości” (2 razy na turę, z wyłączeniem wymuszonego Przełamania)
 
-#### Pasywka bojowa: Tam, Dokąd Muszę Wrócić
+#### Pasywka bojowa: Tam, dokąd muszę wrócić
 
 *od ulepszenia 1*
 
@@ -2451,13 +2451,13 @@ Jeżeli w tym spotkaniu ginie 3 lub więcej Tożsamości Ród Ostrza (poza tą j
 - Gdy zyskuje Moc lub Licznik [Oddech] efektami Umiejętności albo monet, zyskuje o 1 więcej Mocy i Licznika [Oddech]  
 - Jeżeli ginie 5 lub więcej Tożsamości Ród Ostrza, zamiast tego zyskuje o 2 więcej Mocy i Licznika [Oddech]
 
-#### Pasywka bojowa: Przechwyt Demonognia
+#### Pasywka bojowa: Upiorny ogień tnący kręgi
 
 *od ulepszenia 2*
 
 Przy przegranej w starciu Umiejętności obrony, przy 3+ [Pośpiech], do końca Umiejętności obrony nie może zostać Przełamana obrażeniami, a po trafieniu stosuje „Odbieranie Kości” (2 razy na turę, z wyłączeniem wymuszonego Przełamania)
 
-#### Pasywka bojowa: Tam, Dokąd Muszę Wrócić
+#### Pasywka bojowa: Tam, dokąd muszę wrócić
 
 *od ulepszenia 2*
 
@@ -2468,7 +2468,7 @@ Jeżeli w tym spotkaniu ginie 3 lub więcej Tożsamości Ród Ostrza (poza tą j
 - Gdy zyskuje Moc lub Licznik [Oddech] efektami Umiejętności albo monet, zyskuje o 1 więcej Mocy i Licznika [Oddech]  
 - Jeżeli ginie 5 lub więcej Tożsamości Ród Ostrza, zamiast tego zyskuje o 2 więcej Mocy i Licznika [Oddech]
 
-#### Pasywka bojowa: Specjalna Prototypowa Proteza mk5 Limbus Company - Ramię Dokkaebi
+#### Pasywka bojowa: Prototyp specjalnej protezy Limbus Company mk5 - Ramiona Dokkaebi
 
 *od ulepszenia 2; rezonans 3× Pycha*
 
@@ -2478,7 +2478,7 @@ Na początku walki, jeżeli na polu jest Tożsamość sojusznika (poza tą jedno
   
 Na koniec Umiejętności zyskuje 1 [Warsztat Mook - Ye [銳] II Dobycie Ostrza] za każde 3 Mocy [Oddech] (maks. 5, 2 razy na turę)
 
-#### Pasywka bojowa: Przechwyt Demonognia
+#### Pasywka bojowa: Upiorny ogień tnący kręgi
 
 *od ulepszenia 3*
 
@@ -2486,7 +2486,7 @@ Na koniec podstawowej Umiejętności ataku, przy 15+ stosach [Warsztat Mook - Ye
   
 Przy przegranej w starciu Umiejętności obrony, przy 3+ [Pośpiech], do końca Umiejętności obrony nie może zostać Przełamana obrażeniami, a po trafieniu stosuje „Odbieranie Kości” (2 razy na turę, z wyłączeniem wymuszonego Przełamania)
 
-#### Pasywka bojowa: Tam, Dokąd Muszę Wrócić
+#### Pasywka bojowa: Tam, dokąd muszę wrócić
 
 *od ulepszenia 3*
 
@@ -2497,7 +2497,7 @@ Jeżeli w tym spotkaniu ginie 3 lub więcej Tożsamości Ród Ostrza (poza tą j
 - Gdy zyskuje Moc lub Licznik [Oddech] efektami Umiejętności albo monet, zyskuje o 1 więcej Mocy i Licznika [Oddech]  
 - Jeżeli ginie 5 lub więcej Tożsamości Ród Ostrza, zamiast tego zyskuje o 2 więcej Mocy i Licznika [Oddech]
 
-#### Pasywka bojowa: Specjalna Prototypowa Proteza mk5 Limbus Company - Ramię Dokkaebi
+#### Pasywka bojowa: Prototyp specjalnej protezy Limbus Company mk5 - Ramiona Dokkaebi
 
 *od ulepszenia 3; rezonans 3× Pycha*
 
@@ -2507,7 +2507,7 @@ Na początku walki, jeżeli na polu jest Tożsamość sojusznika (poza tą jedno
   
 Na koniec Umiejętności zyskuje 1 [Warsztat Mook - Ye [銳] II Dobycie Ostrza] za każde 3 Mocy [Oddech] (maks. 5, 2 razy na turę)
 
-#### Pasywka wsparcia: Tylko Ciąć i Zabijać
+#### Pasywka wsparcia: Tylko ciąć i zabijać
 
 *od ulepszenia 3; rezonans 3× Pycha*
 
@@ -2559,7 +2559,7 @@ Na koniec Umiejętności zyskuje 1 [Warsztat Mook - Ye [銳] II Dobycie Ostrza] 
 | Słowa kluczowe            | Krwawienie, Ładowanie                                          |
 | Data aktualizacji         | 20260917                                                       |
 
-#### Umiejętność 1 (×3): Ahh... Nie słyszysz tego, prawda?
+#### Umiejętność 1 (×3): Ach… ty tego nie słyszysz, prawda?
 
 | Ulepszenie | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | ------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -2581,7 +2581,7 @@ Moneta 2: [Przy Trafieniu] Zwiększa Licznik [Krwawienie] celu o 2
 Moneta 1: [Przy Trafieniu] Zwiększa własny Licznik [Pulsacja] o 3  
 Moneta 2: [Przy Trafieniu] Zwiększa Licznik [Krwawienie] celu o 2
 
-#### Umiejętność 2 (×2): Nieobecność Głosu Nie Znaczyła Jego Nieobecności!
+#### Umiejętność 2 (×2): Milczenie głosu nie oznaczało przecież jego nieobecności!
 
 | Ulepszenie | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | -------- | ------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -2620,7 +2620,7 @@ Moneta 2: [Przy Trafieniu] Nakłada 3 [Krwawienie]
 Moneta 2: [Przy Trafieniu] Przy 2+ [Pulsacja] nakłada 1 [Wrażliwość na Żądzę] w następnej turze (1 raz na turę)  
 Moneta 2: [Ponowne Użycie - Przy Trafieniu] Odzyskuje HP równe (3 x Moc [Pulsacja])% Maks. HP (maks. 15%)
 
-#### Umiejętność 3 (×1): Wyskrobać, Rozdarć i Przybić!
+#### Umiejętność 3 (×1): Zeskrob, zedrzyj i przybij!
 
 | Ulepszenie | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | ------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -2653,7 +2653,7 @@ Moneta 3: Jeżeli ma [Nowe Szaty], ponownie używa tę monetę 1 raz (1 raz na U
 Moneta 3: [Przy Trafieniu] Zadaje obrażenia Żądzy równe (10 x Moc własnego [Pulsacja])% końcowych obrażeń tej monety (maks. 30%)  
 Moneta 3: [Ponowne Użycie - Przy Trafieniu] Odzyskuje HP równe (4 x Moc [Pulsacja])% Maks. HP (maks. 20%)
 
-#### Obrona: Z pewnością.. świat ten miał jednak sens?
+#### Obrona: Jednak… ten świat miał sens, prawda?
 
 | Ulepszenie | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | -------------- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -2675,7 +2675,7 @@ Moneta 1: [Przy Trafieniu] Zwiększa własny Licznik [Pulsacja] o 4
 Moneta 2: [Przy Trafieniu] Nakłada 2 [Krwawienie]  
 Moneta 2: [Przy Trafieniu] Jeżeli ma [Nowe Szaty], odzyskuje 10% HP (1 raz na turę)
 
-#### Obrona: Na Głos Chętnie Wycofuję się do Siebie
+#### Obrona: Jak każe głos, chętnie zamykam się w sobie
 
 | Ulepszenie | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------- | ------------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -2698,7 +2698,7 @@ Moneta 1: [Moneta Niezniszczalna]
 [Wygrane Starcie] Zwiększa własny Licznik [Pulsacja] o 5 (4 razy na turę)  
 Moneta 1: [Moneta Niezniszczalna]
 
-#### Pasywka bojowa: Do Kabiny Przebieralni...
+#### Pasywka bojowa: Do przymierzalni…
 
 *od ulepszenia 1*
 
@@ -2718,7 +2718,7 @@ W stanie [Przebieralnia] dostępna jest wyłącznie Umiejętność „Na Głos C
   
 Na koniec tury, przy 0 stosów [Przebieralnia], stan [Przebieralnia] wygasa, jednostka wchodzi w stan [Nowe Szaty] i zyskuje 5 Licznika [Pulsacja]
 
-#### Pasywka bojowa: Do Kabiny Przebieralni...
+#### Pasywka bojowa: Do przymierzalni…
 
 *od ulepszenia 2*
 
@@ -2738,7 +2738,7 @@ W stanie [Przebieralnia] dostępna jest wyłącznie Umiejętność „Na Głos C
   
 Na koniec tury, przy 0 stosów [Przebieralnia], stan [Przebieralnia] wygasa, jednostka wchodzi w stan [Nowe Szaty] i zyskuje 5 Licznika [Pulsacja]
 
-#### Pasywka bojowa: Kolebka Zmiany
+#### Pasywka bojowa: Kolebka przemiany
 
 *od ulepszenia 2; posiadane 1× Gniew, posiadane 1× Żądza, posiadane 2× Zazdrość*
 
@@ -2746,7 +2746,7 @@ Przy użyciu podstawowej Umiejętności, przy mniej niż 10 Licznika [Pulsacja],
   
 W stanie [Nowe Szaty], przy trafieniu podstawową Umiejętnością odzyskuje 8% HP (5 razy na turę)
 
-#### Pasywka wsparcia: [Actrice Haute Couture du Rouge] - Roba
+#### Pasywka wsparcia: [Actrice Haute Couture du Rouge] - Robes
 
 *od ulepszenia 3; rezonans 3× Żądza*
 

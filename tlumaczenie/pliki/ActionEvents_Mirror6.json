@@ -103,10 +103,9 @@
       "origin": "ai"
     },
     "dataList[id=971057].options[#0].messageDesc": {
-      "pl": "Test z Przewagą Żądzy i Lenistwa. Sukces daje podarunek E.G.O bez atrybutu.",
+      "pl": "Test z ułatwieniem (Żądza · Lenistwo). Sukces: otrzymujesz E.G.O Gift (uniwersalny)",
       "kr_sha256": "f008592839bd495589e4e78e473941692ca572613ad0174dc65a5e04a6bc3e2a",
-      "en_sha256": "60b79ee3c6bdd22a2e99134670b3e7914c48b6136369ddf5bff1600023fbd788",
-      "origin": "ai"
+      "en_sha256": "60b79ee3c6bdd22a2e99134670b3e7914c48b6136369ddf5bff1600023fbd788"
     },
     "dataList[id=971057].options[#1].message": {
       "pl": "Wygląda niebezpiecznie. Ruszamy dalej.",
@@ -145,10 +144,9 @@
       "origin": "ai"
     },
     "dataList[id=971058].options[#1].message": {
-      "pl": "Zatykamy uszy.",
+      "pl": "Zatkać uszy.",
       "kr_sha256": "e513fee7caf2e646773f7f6aba4a928e1db2d4523953fab389b3670a1d34dd05",
-      "en_sha256": "db7ee77e7707b0760e44b5edb68cbf544a8b419e0919f53d70f0ef880eb83742",
-      "origin": "ai"
+      "en_sha256": "db7ee77e7707b0760e44b5edb68cbf544a8b419e0919f53d70f0ef880eb83742"
     },
     "dataList[id=971058].options[#1].result[#0]": {
       "pl": "Słuchanie tego cierpiącego oddechu rozdziera serce.\n\nTo czyste wrażenie było tak przytłaczające, że mnie nudziło. Grzesznicy też sobie nie radzili; albo chwytali się za głowy, albo powoli zalewali zimnym potem.\n\n„P-zatkajcie uszy. Chyba to... ten dźwięk doprowadza mnie do szaleństwa.”\n\nKażę reszcie Grzeszników zrobić to samo i powoli zaczynamy czuć się lepiej.\n\n... Zniekształcenie jeszcze chwilę wydawało ten dźwięk, po czym całkowicie ucichło.",
@@ -247,10 +245,9 @@
       "origin": "ai"
     },
     "dataList[id=971065].options[#0].messageDesc": {
-      "pl": "Test z Przewagą Żądzy i Lenistwa. Sukces daje podarunek E.G.O bez atrybutu.",
+      "pl": "Test z ułatwieniem (Żądza · Lenistwo). Sukces: otrzymujesz E.G.O Gift (uniwersalny)",
       "kr_sha256": "f008592839bd495589e4e78e473941692ca572613ad0174dc65a5e04a6bc3e2a",
-      "en_sha256": "60b79ee3c6bdd22a2e99134670b3e7914c48b6136369ddf5bff1600023fbd788",
-      "origin": "ai"
+      "en_sha256": "60b79ee3c6bdd22a2e99134670b3e7914c48b6136369ddf5bff1600023fbd788"
     },
     "dataList[id=971065].options[#1].message": {
       "pl": "Przyjmujemy kontrakt.",
@@ -325,10 +322,9 @@
       "origin": "ai"
     },
     "dataList[id=971066].options[#2].messageDesc": {
-      "pl": "Wybierz, by zdobyć podarunek E.G.O Drgania",
+      "pl": "Po wyborze otrzymujesz E.G.O Gift (Drżenie)",
       "kr_sha256": "4effa1eb79c81a5ca004a21af136d7c906727a508cae8a1a12af373088371f9a",
-      "en_sha256": "0645d8596b18d8f13a09837141505e399c0850184547dd0c5ba8b1efbbd4f0ac",
-      "origin": "ai"
+      "en_sha256": "0645d8596b18d8f13a09837141505e399c0850184547dd0c5ba8b1efbbd4f0ac"
     },
     "dataList[id=971066].options[#2].result[#0]": {
       "pl": "Z daleka ktoś się zbliża.\n\n\"Zaraz, ten kielich...\"\n\n\"No certo, słyszałem opowieści. Ktoś, kto pracuje ku redystrybucji bogactwa, choć nie nosi naszej barwy...\"\n\n\"Trudna droga, towarzyszu... ta maszyna się przyda, weź.\"\n\nWidocznie pomylił nas z kimś. Klepnął mnie w ramię i zostawił coś w moich dłoniach.",

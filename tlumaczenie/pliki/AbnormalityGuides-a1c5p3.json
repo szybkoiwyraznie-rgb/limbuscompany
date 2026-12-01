@@ -7,10 +7,9 @@
       "origin": "ai"
     },
     "dataList[id=8100].name": {
-      "pl": "Prorok Skóry",
+      "pl": "Prorok ze Skóry",
       "kr_sha256": "07abae8db0facb76f4dbe5f2d3d59136ab72c6e402c2f3de3ceb224536d1e9c1",
-      "en_sha256": "868833435b84a114a9d401c0932e200e0dbb20e164e88edb1ef1bc6d917d0643",
-      "origin": "ai"
+      "en_sha256": "868833435b84a114a9d401c0932e200e0dbb20e164e88edb1ef1bc6d917d0643"
     },
     "dataList[id=8100].storyList[level=0].story": {
       "pl": "Wykonuję sprawozdanie poobojowe zgodnie z rozkazem Kierownika.\n\nPierwsze spotkanie z tą istotą nastąpiło około godziny 16:00 dzisiejszego dnia… lecz zanim zdaliśmy sobie sprawę, że ją napotkaliśmy, upłynęło nieco czasu. Całe oświetlenie wokół było zgaszone, przez co trudno było rozpoznać jej kształt.\n\nA zatem pewne rozpoznanie nastąpiło około 16:10 dzisiejszego dnia.\n\nIstota siedziała obok świec i bez końca coś spisywała w wielkiej księdze. W dłoniach trzymała pióro wyglądające jak płonące pióro w kształcie płomienia.\n\nŚwiece nie paliły się należycie, więc samo rozpoznanie jej sylwetki zajęło nam, jak sądzę, sporo czasu.\n\nNie wiem, jak w tej ciemności czyta pismo i nadal je spisuje, lecz… być może radzi sobie dzięki trzem gałkom ocznym przypominającym lampki do czytania i małemu płomykowi, który wytwarza falujące pióro.\n\nOceniam, że istota może przejawiać ataki z użyciem światła. Najrozsądniej powstrzymać się od atakowania, dopóki nie zaobserwujemy istotnych zmian.\n\nWyczekuję, by wskazówka ta okazała się pożyteczna przy przyszłych rozkazach.\n\nDziękuję.\n\n→ … Ile jeszcze mieliśmy „powstrzymywać się od atakowania”, co?\n\n→ Stwierdzono, że atakowanie istoty przed zapaleniem świec wokół niej był wysiłkiem na marne. Nasze długie wyczekiwanie zdaje się być pozbawione sensu.\n\n→ Błędne osądy zdarzają się w bitwach. Poniosłem odpowiedzialność za swój błąd, przyjmując atak świec. (Niektóre litery lśnią, jakby były poplamione woskiem.)",
@@ -37,10 +36,9 @@
       "origin": "ai"
     },
     "dataList[id=8101].name": {
-      "pl": "Krocząca Perła",
+      "pl": "Wędrowna Perła",
       "kr_sha256": "1a86c81bb57c016cc6c123814ddde49be3db56b5d1da8ca1b06df7643a47154d",
-      "en_sha256": "0e65a532c2cef06d90e58f284c6154aa456d6771d475e60f2aea5eb7fc67adb7",
-      "origin": "ai"
+      "en_sha256": "0e65a532c2cef06d90e58f284c6154aa456d6771d475e60f2aea5eb7fc67adb7"
     },
     "dataList[id=8101].storyList[level=0].story": {
       "pl": "Um… Chodzi o tę zieloną małżę, tak?\n\nZdecydowanie przypominała mi tamte Trash Craby. Zielony szlam, zapach oceanu… wiecie.\n\nWyglądała i zachowywała się jak… małż. Tak myślę. Miała te skorupy zamknięte na głucho.\n\n… Choć małże, które znam, nie miały ramion ani nóg jak ta.\n\nI… nie były aż tak wielkie.\n\nPostanowiliśmy poczekać i popatrzeć, zamiast atakować, a… jej skorupy od czasu do czasu się otwierały.\n\nA w środku był jakiś… chluboczący, klęczący zielony płyn, który wychlapywał się na zewnątrz, i… o.\n\nTak… Były tam jakieś dziwne… larwopodobne rzeczy, i…\n\n(Na stronie jest plama. Coś mokrego skapnęło tutaj i wyschło.)\n\n→ Co? Co to tu jest? Dokąd poszedł delikwent, nie dokończywszy dziennika?\n\n→ Jeśli pod „delikwentem” rozumiesz Sinclaira, widziałem, jak w pośpiechu wychodził na pokład. Z bledsy jego twarzy wniosłem, że podobnie jak ja cierpiał na chorobę morską…\n\n→ Agh, cholerna ziemia! Obrzydliwe!\n\n→ Bliższe przyjrzenie się pozostałości ujawnia, że jest to pot, nie wymioty. Nie martw się; nie wpłynie to negatywnie na czystość zapisów.\n\n→ Fau… Też nie musiałem tego słyszeć…",
@@ -67,10 +65,9 @@
       "origin": "ai"
     },
     "dataList[id=8102].name": {
-      "pl": "Mułowy Prąd Pożerający Sny",
+      "pl": "Mętny Nurt Pożerający Sny",
       "kr_sha256": "35d15affa2313737956cb7bcb4281e5bd2839ccc2f2d61d7996ae7ebd858a104",
-      "en_sha256": "04356d67cf95999c37bba59122986c26ba4a60c0073e0c05b64c9334d7abb3b7",
-      "origin": "ai"
+      "en_sha256": "04356d67cf95999c37bba59122986c26ba4a60c0073e0c05b64c9334d7abb3b7"
     },
     "dataList[id=8102].storyList[level=0].story": {
       "pl": "Pozwólcie, że opiszę tę wielką i majestatyczną istotę!\n\nMiała formę morskiego stwora, a jednak unosiła się tam, gdzie wody nie było!\n\nHm, nie jestem pewien, czy wolno to mianować jej „grzbietem”. Tak czy inaczej, grzbiet stwora był gęsto usiany długimi, żarzącymi się, fluorescencyjnymi prętami świetlnymi.\n\nCóż mogły one czynić, nie do rozgadania… ale czyż nie są podobne do pięknych bibelotów? Popatrzcie, to migoczą i przygasają powoli!\n\nChciałem zbliżyć się, by go pogłaskać, lecz moi towarzysze z całych sił mnie powstrzymali… szkoda!\n\nAha! Oto sposobność! (Dalsze zapiski są nieczytelne, jakby przemoczyły je w wodzie, zanim atrament zdążył wyschnąć)\n\n→ Powierzyłem jej zadanie spisywania większych Anomalii, by zapobiec podobnym zdarzeniom jak tamto… z kurczakami. A jednak… nieoczekiwane wypadki zdają się zdarzać niezależnie od wielkości Anomalii.\n\n→ … Byłbym wdzięczny, gdybyście przed naszymi pierwszymi spotkaniami z Anomaliami podali, którego Grzesznika wyznaczono do spisywania zapisów.\n\n→ To pierwszy raz, gdy odczuwam topienie się 12 razy. Jednocześnie. … Spróbujmy… nie powtarzać tego. Proszę…",
@@ -99,8 +96,7 @@
     "dataList[id=81062].name": {
       "pl": "Rozkwitłe E.G.O::Harpun Gazowy",
       "kr_sha256": "d4a420ec1e64a8706464d9209a40f3186bc23ab4d4b57abcc9fadeeaa31663e7",
-      "en_sha256": "4778e4924bcb57d566316b510071b4b698b5904d06597d3f03a5a16691d60c5a",
-      "origin": "ai"
+      "en_sha256": "4778e4924bcb57d566316b510071b4b698b5904d06597d3f03a5a16691d60c5a"
     },
     "dataList[id=81062].storyList[level=0].story": {
       "pl": "Kiedyś wpatrywałam się w nią z podziwem.\n\nBył czas, gdy… chciałam być taka jak ona.\n\nMoże tak naprawdę nie obchodziło mnie polowanie na Wieloryba.\n\nZamiast tego… zazdrościłam jej. Za jej umiejętność skupienia się na czymś tak bardzo, że inni uważali cię za szaloną. Mieć powód do życia, mieć coś, czemu możesz poświęcić całe swoje istnienie.\n\nAhab… Tak. To była przynęta, którą zatapiała w ludzkich sercach.\n\nNie pojmiesz tego, dopóki nie wyciągnie cię na powierzchnię z hakiem w ustach. Bo przez wodę wydawała się tak promieniująca.\n\nMiałam szczęście.\n\nKiedy użyła Stubb jak sieci, by złapać całą załogę, zdołałam zostać z boku.\n\nGdybym nie… dziś byłabym jednym z jej Pallidified członków załogi.\n\n… Ale to wszystko, co zrobiłam. Całe moje zasługi to stan z boku.\n\nNie mogłam — nie. Myślałam, że nie mogę nic zrobić.\n\nJedynie, co zdołałam… przetrwać.\n\nI wszystko, co zostało w moim sercu, to zemsta. Obsesja.\n\nNawet teraz… płonę pragnieniem, by wycisnąć z niej ostatnie tchnienie życia.",
@@ -117,8 +113,7 @@
     "dataList[id=81063].name": {
       "pl": "Rozkwitłe E.G.O::Harpun Gazowy",
       "kr_sha256": "d4a420ec1e64a8706464d9209a40f3186bc23ab4d4b57abcc9fadeeaa31663e7",
-      "en_sha256": "4778e4924bcb57d566316b510071b4b698b5904d06597d3f03a5a16691d60c5a",
-      "origin": "ai"
+      "en_sha256": "4778e4924bcb57d566316b510071b4b698b5904d06597d3f03a5a16691d60c5a"
     },
     "dataList[id=81063].storyList[level=0].story": {
       "pl": "Kiedyś wpatrywałam się w nią z podziwem.\n\nBył czas, gdy… chciałam być taka jak ona.\n\nMoże tak naprawdę nie obchodziło mnie polowanie na Wieloryba.\n\nZamiast tego… zazdrościłam jej. Za jej umiejętność skupienia się na czymś tak bardzo, że inni uważali cię za szaloną. Mieć powód do życia, mieć coś, czemu możesz poświęcić całe swoje istnienie.\n\nAhab… Tak. To była przynęta, którą zatapiała w ludzkich sercach.\n\nNie pojmiesz tego, dopóki nie wyciągnie cię na powierzchnię z hakiem w ustach. Bo przez wodę wydawała się tak promieniująca.\n\nMiałam szczęście.\n\nKiedy użyła Stubb jak sieci, by złapać całą załogę, zdołałam zostać z boku.\n\nGdybym nie… dziś byłabym jednym z jej Pallidified członków załogi.\n\n… Ale to wszystko, co zrobiłam. Całe moje zasługi to stan z boku.\n\nNie mogłam — nie. Myślałam, że nie mogę nic zrobić.\n\nJedynie, co zdołałam… przetrwać.\n\nI wszystko, co zostało w moim sercu, to zemsta. Obsesja.\n\nNawet teraz… płonę pragnieniem, by wycisnąć z niej ostatnie tchnienie życia.",
@@ -135,8 +130,7 @@
     "dataList[id=8106].name": {
       "pl": "Rozkwitłe E.G.O::Harpun Gazowy",
       "kr_sha256": "d4a420ec1e64a8706464d9209a40f3186bc23ab4d4b57abcc9fadeeaa31663e7",
-      "en_sha256": "4778e4924bcb57d566316b510071b4b698b5904d06597d3f03a5a16691d60c5a",
-      "origin": "ai"
+      "en_sha256": "4778e4924bcb57d566316b510071b4b698b5904d06597d3f03a5a16691d60c5a"
     },
     "dataList[id=8106].storyList[level=0].story": {
       "pl": "Kiedyś wpatrywałam się w nią z podziwem.\n\nBył czas, gdy… chciałam być taka jak ona.\n\nMoże tak naprawdę nie obchodziło mnie polowanie na Wieloryba.\n\nZamiast tego… zazdrościłam jej. Za jej umiejętność skupienia się na czymś tak bardzo, że inni uważali cię za szaloną. Mieć powód do życia, mieć coś, czemu możesz poświęcić całe swoje istnienie.\n\nAhab… Tak. To była przynęta, którą zatapiała w ludzkich sercach.\n\nNie pojmiesz tego, dopóki nie wyciągnie cię na powierzchnię z hakiem w ustach. Bo przez wodę wydawała się tak promieniująca.\n\nMiałam szczęście.\n\nKiedy użyła Stubb jak sieci, by złapać całą załogę, zdołałam zostać z boku.\n\nGdybym nie… dziś byłabym jednym z jej Pallidified członków załogi.\n\n… Ale to wszystko, co zrobiłam. Całe moje zasługi to stan z boku.\n\nNie mogłam — nie. Myślałam, że nie mogę nic zrobić.\n\nJedynie, co zdołałam… przetrwać.\n\nI wszystko, co zostało w moim sercu, to zemsta. Obsesja.\n\nNawet teraz… płonę pragnieniem, by wycisnąć z niej ostatnie tchnienie życia.",

@@ -6,9 +6,9 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 ### Etap 8-1 · Powrót do Domu
 
-- **Fala 1:** Zwinny Nieznajomy z Zasadzki ×1 (poz. 45); Zwinny Nieznajomy z Zasadzki ×1 (poz. 45); Zwinny Nieznajomy z Zasadzki ×1 (poz. 45); Zwinny Nieznajomy z Zasadzki ×1 (poz. 45); Zwinny Nieznajomy z Zasadzki ×1 (poz. 45); Zwinny Nieznajomy z Zasadzki ×1 (poz. 45) (wsparcie); Zwinny Nieznajomy z Zasadzki ×1 (poz. 45) (wsparcie); Zwinny Ścigający Nieznajomy ×1 (poz. 45) (wsparcie); Zwinny Ścigający Nieznajomy ×1 (poz. 45) (wsparcie); Zwinny Ścigający Nieznajomy ×1 (poz. 45) (wsparcie)
+- **Fala 1:** Zwinny zamachowiec z zasadzki ×1 (poz. 45); Zwinny zamachowiec z zasadzki ×1 (poz. 45); Zwinny zamachowiec z zasadzki ×1 (poz. 45); Zwinny zamachowiec z zasadzki ×1 (poz. 45); Zwinny zamachowiec z zasadzki ×1 (poz. 45); Zwinny zamachowiec z zasadzki ×1 (poz. 45) (wsparcie); Zwinny zamachowiec z zasadzki ×1 (poz. 45) (wsparcie); Zwinny zamachowiec w pościgu ×1 (poz. 45) (wsparcie); Zwinny zamachowiec w pościgu ×1 (poz. 45) (wsparcie); Zwinny zamachowiec w pościgu ×1 (poz. 45) (wsparcie)
 
-#### Zwinny Nieznajomy z Zasadzki
+#### Zwinny zamachowiec z zasadzki
 
 *Wystąpienia w tej części: ×17 w 3 spotkaniach (poz. 45, 47) · też jako wsparcie.*
 
@@ -28,19 +28,19 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Opis:* jednostka
 
-##### Umiejętność: Przebicie Punktu Witalnego (×4)
+##### Umiejętność: Przebicie punktu witalnego (×4)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Kłucie |          3 |         +7 |      1 |    1 |
 
-##### Umiejętność: Zgniot Punktu Witalnego (×2)
+##### Umiejętność: Zmiażdżenie punktu witalnego (×2)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Obuch |          5 |         +3 |      2 |    1 |
 
-##### Umiejętność: Zgniot Lektyki
+##### Umiejętność: Rozbicie lektyki
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
@@ -54,12 +54,12 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Pasywki:**
 
-- **Łatwy Zarobek** — Koniec tury: jeżeli ta jednostka trafiła cel w tej turze, zyskuje 1 [Wzrost Mocy Ataku] w następnej turze
+- **Łatwa robota** — Koniec tury: jeżeli ta jednostka trafiła cel w tej turze, zyskuje 1 [Wzrost Mocy Ataku] w następnej turze
 jeżeli celem jest Hong Lu, dodatkowo zyskuje 1 [Wzrost Mocy Starcia] i 1 [Wzrost Obrażeń] w następnej turze
-- **oh no** — po przegranej w Starciu traci 5 SP
+- **Nie tak miało być** — po przegranej w Starciu traci 5 SP
 w Przełamaniu zyskuje 2 [Wrażliwość] w następnej turze (1 raz na turę)
 
-#### Zwinny Ścigający Nieznajomy
+#### Zwinny zamachowiec w pościgu
 
 *Wystąpienia w tej części: ×14 w 3 spotkaniach (poz. 45, 47) · też jako wsparcie.*
 
@@ -79,19 +79,19 @@ w Przełamaniu zyskuje 2 [Wrażliwość] w następnej turze (1 raz na turę)
 
 *Opis:* jednostka
 
-##### Umiejętność: Sztych Punktu Witalnego (×4)
+##### Umiejętność: Dźgnięcie w punkt witalny (×4)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Kłucie |          3 |         +7 |      1 |    1 |
 
-##### Umiejętność: Uderzenie Punktu Witalnego (×2)
+##### Umiejętność: Cios w punkt witalny (×2)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Obuch |          5 |         +3 |      2 |    1 |
 
-##### Umiejętność: Rozbit Lektyki
+##### Umiejętność: Rozsadzenie lektyki
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
@@ -105,28 +105,28 @@ w Przełamaniu zyskuje 2 [Wrażliwość] w następnej turze (1 raz na turę)
 
 **Pasywki:**
 
-- **Łatwy Zarobek** — Koniec tury: jeżeli ta jednostka trafiła cel w tej turze, zyskuje 1 [Wzrost Mocy Ataku] w następnej turze
+- **Łatwa robota** — Koniec tury: jeżeli ta jednostka trafiła cel w tej turze, zyskuje 1 [Wzrost Mocy Ataku] w następnej turze
 jeżeli celem jest Hong Lu, dodatkowo zyskuje 1 [Wzrost Mocy Starcia] i 1 [Wzrost Obrażeń] w następnej turze
-- **oh no** — po przegranej w Starciu traci 5 SP
+- **Nie tak miało być** — po przegranej w Starciu traci 5 SP
 w Przełamaniu zyskuje 2 [Wrażliwość] w następnej turze (1 raz na turę)
 
 ### Etap 8-3 · Zakłócenie
 
-- **Fala 1:** Zwinny Nieznajomy z Zasadzki ×1 (poz. 47); Zwinny Nieznajomy z Zasadzki ×1 (poz. 47); Zwinny Nieznajomy z Zasadzki ×1 (poz. 47); Zwinny Ścigający Nieznajomy ×1 (poz. 47); Zwinny Ścigający Nieznajomy ×1 (poz. 47); Zwinny Nieznajomy z Zasadzki ×1 (poz. 47) (wsparcie); Zwinny Nieznajomy z Zasadzki ×1 (poz. 47) (wsparcie); Zwinny Nieznajomy z Zasadzki ×1 (poz. 47) (wsparcie); Zwinny Ścigający Nieznajomy ×1 (poz. 47) (wsparcie); Zwinny Ścigający Nieznajomy ×1 (poz. 47) (wsparcie)
+- **Fala 1:** Zwinny zamachowiec z zasadzki ×1 (poz. 47); Zwinny zamachowiec z zasadzki ×1 (poz. 47); Zwinny zamachowiec z zasadzki ×1 (poz. 47); Zwinny zamachowiec w pościgu ×1 (poz. 47); Zwinny zamachowiec w pościgu ×1 (poz. 47); Zwinny zamachowiec z zasadzki ×1 (poz. 47) (wsparcie); Zwinny zamachowiec z zasadzki ×1 (poz. 47) (wsparcie); Zwinny zamachowiec z zasadzki ×1 (poz. 47) (wsparcie); Zwinny zamachowiec w pościgu ×1 (poz. 47) (wsparcie); Zwinny zamachowiec w pościgu ×1 (poz. 47) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Zwinny Nieznajomy z Zasadzki, Zwinny Ścigający Nieznajomy.*
+*Opis przy wcześniejszym spotkaniu: Zwinny zamachowiec z zasadzki, Zwinny zamachowiec w pościgu.*
 
 ### Etap 8-4 · Zakłócenie 2
 
-- **Fala 1:** Zwinny Nieznajomy z Zasadzki ×1 (poz. 47); Zwinny Nieznajomy z Zasadzki ×1 (poz. 47); Zwinny Ścigający Nieznajomy ×1 (poz. 47); Zwinny Ścigający Nieznajomy ×1 (poz. 47); Zwinny Ścigający Nieznajomy ×1 (poz. 47); Zwinny Nieznajomy z Zasadzki ×1 (poz. 47) (wsparcie); Zwinny Nieznajomy z Zasadzki ×1 (poz. 47) (wsparcie); Zwinny Ścigający Nieznajomy ×1 (poz. 47) (wsparcie); Zwinny Ścigający Nieznajomy ×1 (poz. 47) (wsparcie); Zwinny Ścigający Nieznajomy ×1 (poz. 47) (wsparcie); Zwinny Ścigający Nieznajomy ×1 (poz. 47) (wsparcie)
+- **Fala 1:** Zwinny zamachowiec z zasadzki ×1 (poz. 47); Zwinny zamachowiec z zasadzki ×1 (poz. 47); Zwinny zamachowiec w pościgu ×1 (poz. 47); Zwinny zamachowiec w pościgu ×1 (poz. 47); Zwinny zamachowiec w pościgu ×1 (poz. 47); Zwinny zamachowiec z zasadzki ×1 (poz. 47) (wsparcie); Zwinny zamachowiec z zasadzki ×1 (poz. 47) (wsparcie); Zwinny zamachowiec w pościgu ×1 (poz. 47) (wsparcie); Zwinny zamachowiec w pościgu ×1 (poz. 47) (wsparcie); Zwinny zamachowiec w pościgu ×1 (poz. 47) (wsparcie); Zwinny zamachowiec w pościgu ×1 (poz. 47) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Zwinny Nieznajomy z Zasadzki, Zwinny Ścigający Nieznajomy.*
+*Opis przy wcześniejszym spotkaniu: Zwinny zamachowiec z zasadzki, Zwinny zamachowiec w pościgu.*
 
 ### Etap 8-8 · Yihongyuan
 
-- **Fala 1:** Obandażowany Drewniany Manekin ×1 (poz. 48); Obandażowany Drewniany Manekin ×1 (poz. 48); Obandażowany Drewniany Manekin ×1 (poz. 48); Obandażowany Drewniany Manekin ×1 (poz. 48); Obandażowany Drewniany Manekin ×1 (poz. 48); Obandażowany Drewniany Manekin ×1 (poz. 48) (wsparcie); Obandażowany Drewniany Manekin ×1 (poz. 48) (wsparcie); Obandażowany Drewniany Manekin ×1 (poz. 48) (wsparcie); Obandażowany Drewniany Manekin ×1 (poz. 48) (wsparcie); Obandażowany Drewniany Manekin ×1 (poz. 48) (wsparcie); Obandażowany Drewniany Manekin ×1 (poz. 48) (wsparcie)
+- **Fala 1:** Obandażowany drewniany manekin ×1 (poz. 48); Obandażowany drewniany manekin ×1 (poz. 48); Obandażowany drewniany manekin ×1 (poz. 48); Obandażowany drewniany manekin ×1 (poz. 48); Obandażowany drewniany manekin ×1 (poz. 48); Obandażowany drewniany manekin ×1 (poz. 48) (wsparcie); Obandażowany drewniany manekin ×1 (poz. 48) (wsparcie); Obandażowany drewniany manekin ×1 (poz. 48) (wsparcie); Obandażowany drewniany manekin ×1 (poz. 48) (wsparcie); Obandażowany drewniany manekin ×1 (poz. 48) (wsparcie); Obandażowany drewniany manekin ×1 (poz. 48) (wsparcie)
 
-#### Obandażowany Drewniany Manekin
+#### Obandażowany drewniany manekin
 
 *Wystąpienia w tej części: ×27 w 8 spotkaniach (poz. 48, 53) · też jako wsparcie.*
 
@@ -141,19 +141,19 @@ w Przełamaniu zyskuje 2 [Wrażliwość] w następnej turze (1 raz na turę)
 
 *Opis:* jednostka
 
-##### Umiejętność: Punktowe Uderzenie
+##### Umiejętność: Precyzyjny cios
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Obuch |          4 |         +6 |      1 |    1 |
 
-##### Umiejętność: Okrężne Punktowe Kopnięcie
+##### Umiejętność: Okrężny cios punktowy
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Obuch |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Okrężne Kopnięcie
+##### Umiejętność: Okrężny cios
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
@@ -167,16 +167,16 @@ w Przełamaniu zyskuje 2 [Wrażliwość] w następnej turze (1 raz na turę)
 
 **Pasywki:**
 
-- **Ulepszalny Manekin Treningowy** — Koniec tury: jeżeli ta jednostka nie trafiła Umiejętnością, zyskuje [Wzrost Mocy Starcia] w następnej turze równy liczbie tur bez trafienia
+- **Ulepszany manekin treningowy** — Koniec tury: jeżeli ta jednostka nie trafiła Umiejętnością, zyskuje [Wzrost Mocy Starcia] w następnej turze równy liczbie tur bez trafienia
 przy trafieniu wroga Umiejętnością powyższa liczba się resetuje
-- **Pamiętaj o Podstawach** — Koniec tury: jeżeli ta jednostka otrzymała trafienia od 4 lub więcej Umiejętności ataku, nakłada 1 [Wzrost Obrażeń] w następnej turze wszystkim wrogom, którzy ją zaatakowali, za każdą turę otrzymywania trafień
+- **Podstawy przede wszystkim** — Koniec tury: jeżeli ta jednostka otrzymała trafienia od 4 lub więcej Umiejętności ataku, nakłada 1 [Wzrost Obrażeń] w następnej turze wszystkim wrogom, którzy ją zaatakowali, za każdą turę otrzymywania trafień
 jeżeli otrzymała trafienia od 3 lub mniej Umiejętności ataku, powyższa liczba się resetuje
 
 ### Etap 8-9 · Plac Ćwiczeń
 
-- **Fala 1:** Kolczasty Drewniany Manekin ×1 (poz. 48); Kolczasty Drewniany Manekin ×1 (poz. 48); Kolczasty Drewniany Manekin ×1 (poz. 48); Kolczasty Drewniany Manekin ×1 (poz. 48); Kolczasty Drewniany Manekin ×1 (poz. 48); Kolczasty Drewniany Manekin ×1 (poz. 48) (wsparcie); Kolczasty Drewniany Manekin ×1 (poz. 48) (wsparcie); Kolczasty Drewniany Manekin ×1 (poz. 48) (wsparcie); Kolczasty Drewniany Manekin ×1 (poz. 48) (wsparcie); Kolczasty Drewniany Manekin ×1 (poz. 48) (wsparcie); Kolczasty Drewniany Manekin ×1 (poz. 48) (wsparcie)
+- **Fala 1:** Kolczasty drewniany manekin ×1 (poz. 48); Kolczasty drewniany manekin ×1 (poz. 48); Kolczasty drewniany manekin ×1 (poz. 48); Kolczasty drewniany manekin ×1 (poz. 48); Kolczasty drewniany manekin ×1 (poz. 48); Kolczasty drewniany manekin ×1 (poz. 48) (wsparcie); Kolczasty drewniany manekin ×1 (poz. 48) (wsparcie); Kolczasty drewniany manekin ×1 (poz. 48) (wsparcie); Kolczasty drewniany manekin ×1 (poz. 48) (wsparcie); Kolczasty drewniany manekin ×1 (poz. 48) (wsparcie); Kolczasty drewniany manekin ×1 (poz. 48) (wsparcie)
 
-#### Kolczasty Drewniany Manekin
+#### Kolczasty drewniany manekin
 
 *Wystąpienia w tej części: ×21 w 8 spotkaniach (poz. 48, 53) · też jako wsparcie.*
 
@@ -191,19 +191,19 @@ jeżeli otrzymała trafienia od 3 lub mniej Umiejętności ataku, powyższa licz
 
 *Opis:* jednostka
 
-##### Umiejętność: Cios w Środek
+##### Umiejętność: Cios w środek
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Obuch |          4 |         +6 |      1 |    1 |
 
-##### Umiejętność: Półokrężne Punktowe Kopnięcie
+##### Umiejętność: Półokrężny cios punktowy
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Obuch |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Półokrężne Kopnięcie
+##### Umiejętność: Półokrężny cios
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
@@ -217,14 +217,14 @@ jeżeli otrzymała trafienia od 3 lub mniej Umiejętności ataku, powyższa licz
 
 **Pasywki:**
 
-- **Ulepszalny Manekin Treningowy** — Koniec tury: jeżeli ta jednostka nie trafiła Umiejętnością, zyskuje [Wzrost Mocy Starcia] w następnej turze równy liczbie tur bez trafienia
+- **Ulepszany manekin treningowy** — Koniec tury: jeżeli ta jednostka nie trafiła Umiejętnością, zyskuje [Wzrost Mocy Starcia] w następnej turze równy liczbie tur bez trafienia
 przy trafieniu wroga Umiejętnością powyższa liczba się resetuje
-- **Pamiętaj o Podstawach** — Koniec tury: jeżeli ta jednostka otrzymała trafienia od 4 lub więcej Umiejętności ataku, nakłada 1 [Wzrost Obrażeń] w następnej turze wszystkim wrogom, którzy ją zaatakowali, za każdą turę otrzymywania trafień
+- **Podstawy przede wszystkim** — Koniec tury: jeżeli ta jednostka otrzymała trafienia od 4 lub więcej Umiejętności ataku, nakłada 1 [Wzrost Obrażeń] w następnej turze wszystkim wrogom, którzy ją zaatakowali, za każdą turę otrzymywania trafień
 jeżeli otrzymała trafienia od 3 lub mniej Umiejętności ataku, powyższa liczba się resetuje
 
 ### Etap 8-11 · N Corp.
 
-- **Fala 1:** Potwór z Dzbana z Talizmanem ×1 (poz. 50); Potwór z Dzbana z Talizmanem ×1 (poz. 50); Potwór z Dzbana z Talizmanem ×1 (poz. 50); Przybity Potwór z Dzbana ×1 (poz. 50); Przybity Potwór z Dzbana ×1 (poz. 50); Potwór z Dzbana Samotności, w Którym Pożerano się Nawzajem ×1 (poz. 50); Potwór z Dzbana z Talizmanem ×1 (poz. 50) (wsparcie); Potwór z Dzbana z Talizmanem ×1 (poz. 50) (wsparcie); Przybity Potwór z Dzbana ×1 (poz. 50) (wsparcie); Potwór z Dzbana Samotności, w Którym Pożerano się Nawzajem ×1 (poz. 50) (wsparcie); Spętany Potwór z Dzbana ×1 (poz. 50) (wsparcie); Spętany Potwór z Dzbana ×1 (poz. 50) (wsparcie)
+- **Fala 1:** Potwór z Dzbana z Talizmanem ×1 (poz. 50); Potwór z Dzbana z Talizmanem ×1 (poz. 50); Potwór z Dzbana z Talizmanem ×1 (poz. 50); Potwór z Przybitego Dzbana ×1 (poz. 50); Potwór z Przybitego Dzbana ×1 (poz. 50); Potwór z Dzbana Samotności, Co Pożerał i Był Pożerany ×1 (poz. 50); Potwór z Dzbana z Talizmanem ×1 (poz. 50) (wsparcie); Potwór z Dzbana z Talizmanem ×1 (poz. 50) (wsparcie); Potwór z Przybitego Dzbana ×1 (poz. 50) (wsparcie); Potwór z Dzbana Samotności, Co Pożerał i Był Pożerany ×1 (poz. 50) (wsparcie); Potwór ze Spętanego Dzbana ×1 (poz. 50) (wsparcie); Potwór ze Spętanego Dzbana ×1 (poz. 50) (wsparcie)
 
 #### Potwór z Dzbana z Talizmanem
 
@@ -241,19 +241,19 @@ jeżeli otrzymała trafienia od 3 lub mniej Umiejętności ataku, powyższa licz
 
 *Opis:* jednostka
 
-##### Umiejętność: Drapanie
+##### Umiejętność: Drapnięcie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          4 |         +6 |      1 |    1 |
 
-##### Umiejętność: Dzikie Drapanie
+##### Umiejętność: Seria drapnięć
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Cięcie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Zdarcie
+##### Umiejętność: Oderwanie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -267,11 +267,11 @@ jeżeli otrzymała trafienia od 3 lub mniej Umiejętności ataku, powyższa licz
 
 **Pasywki:**
 
-- **Chybiona Klątwa** — gdy ta jednostka przechodzi w Przełamanie, Siła [Rozdarcie] i Licznik [Rozdarcie] ostatnio przez nią trafionego celu maleją o połowę
-- **Klątwa Nawiedzająca Dzban** — Koniec tury: jeżeli ta jednostka trafiła cel w tej turze, zyskuje 1 [Wzrost Mocy Ataku] w następnej turze
+- **Chybiona klątwa** — gdy ta jednostka przechodzi w Przełamanie, Siła [Rozdarcie] i Licznik [Rozdarcie] ostatnio przez nią trafionego celu maleją o połowę
+- **Klątwa zamieszkująca dzban** — Koniec tury: jeżeli ta jednostka trafiła cel w tej turze, zyskuje 1 [Wzrost Mocy Ataku] w następnej turze
 jeżeli zabije się sama, nakłada 1 [Wzrost Mocy Ataku] wszystkim sojusznikom
 
-#### Przybity Potwór z Dzbana
+#### Potwór z Przybitego Dzbana
 
 *Wystąpienia w tej części: ×7 w 4 spotkaniach (poz. 50, 51, 53) · też jako wsparcie.*
 
@@ -286,19 +286,19 @@ jeżeli zabije się sama, nakłada 1 [Wzrost Mocy Ataku] wszystkim sojusznikom
 
 *Opis:* jednostka
 
-##### Umiejętność: Grzebanie Paznokciami
+##### Umiejętność: Drapanie pazurami
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          4 |         +6 |      1 |    1 |
 
-##### Umiejętność: Dzikie Rypanie
+##### Umiejętność: Seria zadrapań
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Cięcie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Oblepienie
+##### Umiejętność: Przyczepienie się
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -312,12 +312,12 @@ jeżeli zabije się sama, nakłada 1 [Wzrost Mocy Ataku] wszystkim sojusznikom
 
 **Pasywki:**
 
-- **Chybiona Klątwa** — gdy ta jednostka przechodzi w Przełamanie, Siła [Rozdarcie] i Licznik [Rozdarcie] ostatnio przez nią trafionego celu maleją o połowę
-- **Klątwa Nawiedzająca Dzban** — przy trafieniu Umiejętnością: jeżeli cel ma 1 pozostałego Licznika [Rozdarcie], nakłada 1 Licznika [Rozdarcie] (2 razy na turę)
+- **Chybiona klątwa** — gdy ta jednostka przechodzi w Przełamanie, Siła [Rozdarcie] i Licznik [Rozdarcie] ostatnio przez nią trafionego celu maleją o połowę
+- **Klątwa zamieszkująca dzban** — przy trafieniu Umiejętnością: jeżeli cel ma 1 pozostałego Licznika [Rozdarcie], nakłada 1 Licznika [Rozdarcie] (2 razy na turę)
 przy trafieniu: jeżeli cel ma 1 pozostałe [Rozdarcie], nakłada 2 [Rozdarcie] (2 razy na turę)
 jeżeli jednostka zabije się sama, nakłada 2 [Rozdarcie] i 1 Licznika [Rozdarcie] wszystkim wrogom
 
-#### Potwór z Dzbana Samotności, w Którym Pożerano się Nawzajem
+#### Potwór z Dzbana Samotności, Co Pożerał i Był Pożerany
 
 *Wystąpienia w tej części: ×7 w 3 spotkaniach (poz. 50, 51, 53) · też jako wsparcie.*
 
@@ -332,19 +332,19 @@ jeżeli jednostka zabije się sama, nakłada 2 [Rozdarcie] i 1 Licznika [Rozdarc
 
 *Opis:* jednostka
 
-##### Umiejętność: Drapanie Ran
+##### Umiejętność: Drapanie ran
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          4 |         +7 |      2 |    1 |
 
-##### Umiejętność: Dzieranie Mięsa
+##### Umiejętność: Wyrywanie ciała
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Cięcie |          4 |         +4 |      1 |    1 |
 
-##### Umiejętność: Miętołenie w Samotności
+##### Umiejętność: Szamotanina w samotności
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -358,12 +358,12 @@ jeżeli jednostka zabije się sama, nakłada 2 [Rozdarcie] i 1 Licznika [Rozdarc
 
 **Pasywki:**
 
-- **Chybiona Klątwa** — gdy ta jednostka przechodzi w Przełamanie, eliminuje Siłę [Rozdarcie] i Licznik [Rozdarcie] ostatnio przez nią trafionego celu
-- **Dzban Przeklętego Ducha** — przy trafieniu, jeżeli (Siła [Rozdarcie] celu + Licznik [Rozdarcie] celu) wynosi 5 lub więcej, nakłada 1 [Spadek Poziomu Obrony] (do 5 razy na turę)
-- **Klątwa Nawiedzająca Dzban** — Koniec tury: nakłada [Trucizna] wszystkim wrogom równy liczbie tur od dołączenia tej jednostki do walki (maks. 5)
+- **Chybiona klątwa** — gdy ta jednostka przechodzi w Przełamanie, eliminuje Siłę [Rozdarcie] i Licznik [Rozdarcie] ostatnio przez nią trafionego celu
+- **Dzban przeklętego ducha** — przy trafieniu, jeżeli (Siła [Rozdarcie] celu + Licznik [Rozdarcie] celu) wynosi 5 lub więcej, nakłada 1 [Spadek Poziomu Obrony] (do 5 razy na turę)
+- **Klątwa zamieszkująca dzban** — Koniec tury: nakłada [Trucizna] wszystkim wrogom równy liczbie tur od dołączenia tej jednostki do walki (maks. 5)
 jeżeli jednostka zabije się sama, nakłada (liczba tur x 5) [Trucizna] wszystkim wrogom w następnej turze (maks. 25) oraz 2 Licznika [Rozdarcie]
 
-#### Spętany Potwór z Dzbana
+#### Potwór ze Spętanego Dzbana
 
 *Wystąpienia w tej części: ×6 w 4 spotkaniach (poz. 50, 51, 53) · też jako wsparcie.*
 
@@ -378,19 +378,19 @@ jeżeli jednostka zabije się sama, nakłada (liczba tur x 5) [Trucizna] wszystk
 
 *Opis:* jednostka
 
-##### Umiejętność: Grzebanie w Ranach
+##### Umiejętność: Rozgrzebywanie ran
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          4 |         +6 |      1 |    1 |
 
-##### Umiejętność: Dzikie Grzebanie
+##### Umiejętność: Seria rozgrzebań
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Cięcie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Grzebanie w Mięsie
+##### Umiejętność: Rozgrzebywanie ciała
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -404,21 +404,21 @@ jeżeli jednostka zabije się sama, nakłada (liczba tur x 5) [Trucizna] wszystk
 
 **Pasywki:**
 
-- **Chybiona Klątwa** — gdy ta jednostka przechodzi w Przełamanie, Siła [Rozdarcie] i Licznik [Rozdarcie] ostatnio przez nią trafionego celu maleją o połowę
-- **Klątwa Nawiedzająca Dzban** — przy trafieniu Umiejętnością: jeżeli cel ma 4+ [Rozdarcie], nakłada 1 [Spadek Poziomu Obrony] w następnej turze (3 razy na turę)
+- **Chybiona klątwa** — gdy ta jednostka przechodzi w Przełamanie, Siła [Rozdarcie] i Licznik [Rozdarcie] ostatnio przez nią trafionego celu maleją o połowę
+- **Klątwa zamieszkująca dzban** — przy trafieniu Umiejętnością: jeżeli cel ma 4+ [Rozdarcie], nakłada 1 [Spadek Poziomu Obrony] w następnej turze (3 razy na turę)
 jeżeli jednostka zabije się sama, nakłada 3 [Spadek Poziomu Obrony] wszystkim wrogom
 
 ### Etap 8-12 · Kciuk
 
-- **Fala 1:** Potwór z Dzbana z Talizmanem ×1 (poz. 51); Potwór z Dzbana Samotności, w Którym Pożerano się Nawzajem ×1 (poz. 51); Przybity Potwór z Dzbana ×1 (poz. 51); Spętany Potwór z Dzbana ×1 (poz. 51); Spętany Potwór z Dzbana ×1 (poz. 51); Potwór z Dzbana Samotności, w Którym Pożerano się Nawzajem ×1 (poz. 51) (wsparcie); Potwór z Dzbana z Talizmanem ×1 (poz. 51) (wsparcie); Potwór z Dzbana Samotności, w Którym Pożerano się Nawzajem ×1 (poz. 51) (wsparcie); Przybity Potwór z Dzbana ×1 (poz. 51) (wsparcie); Potwór z Dzbana Samotności, w Którym Pożerano się Nawzajem ×1 (poz. 51) (wsparcie)
+- **Fala 1:** Potwór z Dzbana z Talizmanem ×1 (poz. 51); Potwór z Dzbana Samotności, Co Pożerał i Był Pożerany ×1 (poz. 51); Potwór z Przybitego Dzbana ×1 (poz. 51); Potwór ze Spętanego Dzbana ×1 (poz. 51); Potwór ze Spętanego Dzbana ×1 (poz. 51); Potwór z Dzbana Samotności, Co Pożerał i Był Pożerany ×1 (poz. 51) (wsparcie); Potwór z Dzbana z Talizmanem ×1 (poz. 51) (wsparcie); Potwór z Dzbana Samotności, Co Pożerał i Był Pożerany ×1 (poz. 51) (wsparcie); Potwór z Przybitego Dzbana ×1 (poz. 51) (wsparcie); Potwór z Dzbana Samotności, Co Pożerał i Był Pożerany ×1 (poz. 51) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Potwór z Dzbana z Talizmanem, Potwór z Dzbana Samotności, w Którym Pożerano się Nawzajem, Przybity Potwór z Dzbana, Spętany Potwór z Dzbana.*
+*Opis przy wcześniejszym spotkaniu: Potwór z Dzbana z Talizmanem, Potwór z Dzbana Samotności, Co Pożerał i Był Pożerany, Potwór z Przybitego Dzbana, Potwór ze Spętanego Dzbana.*
 
 ### Etap 8-15 · Intruzi
 
-- **Fala 1:** Skryty Napastnik z Podao ×1 (poz. 52); Skryty Napastnik z Podao ×1 (poz. 52); Skryty Napastnik z Podao ×1 (poz. 52); Skryty Napastnik z Podao ×1 (poz. 52); Skryty Napastnik z Podao ×1 (poz. 52); Skryty Napastnik z Podao ×1 (poz. 52); Skryty Napastnik z Podao ×1 (poz. 52) (wsparcie); Skryty Napastnik z Podao ×1 (poz. 52) (wsparcie); Zwinny Napastnik z Podao ×1 (poz. 52) (wsparcie); Zwinny Napastnik z Podao ×1 (poz. 52) (wsparcie); Zwinny Napastnik z Podao ×1 (poz. 52) (wsparcie); Zwinny Napastnik z Podao ×1 (poz. 52) (wsparcie)
+- **Fala 1:** Skryty napastnik z tasakiem ×1 (poz. 52); Skryty napastnik z tasakiem ×1 (poz. 52); Skryty napastnik z tasakiem ×1 (poz. 52); Skryty napastnik z tasakiem ×1 (poz. 52); Skryty napastnik z tasakiem ×1 (poz. 52); Skryty napastnik z tasakiem ×1 (poz. 52); Skryty napastnik z tasakiem ×1 (poz. 52) (wsparcie); Skryty napastnik z tasakiem ×1 (poz. 52) (wsparcie); Zwinny napastnik z tasakiem ×1 (poz. 52) (wsparcie); Zwinny napastnik z tasakiem ×1 (poz. 52) (wsparcie); Zwinny napastnik z tasakiem ×1 (poz. 52) (wsparcie); Zwinny napastnik z tasakiem ×1 (poz. 52) (wsparcie)
 
-#### Skryty Napastnik z Podao
+#### Skryty napastnik z tasakiem
 
 *Wystąpienia w tej części: ×30 w 8 spotkaniach (poz. 52, 53, 54) · też jako wsparcie.*
 
@@ -444,13 +444,13 @@ jeżeli jednostka zabije się sama, nakłada 3 [Spadek Poziomu Obrony] wszystkim
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Cięcie |          5 |         +7 |      1 |    1 |
 
-##### Umiejętność: Docisk
+##### Umiejętność: Spychanie
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Cięcie |          5 |         +4 |      2 |    1 |
 
-##### Umiejętność: Egzekucja Pękniętego Obrazu
+##### Umiejętność: Egzekucja rozbitego obrazu
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -464,13 +464,13 @@ jeżeli jednostka zabije się sama, nakłada 3 [Spadek Poziomu Obrony] wszystkim
 
 **Pasywki:**
 
-- **Otrzymane Obrażenia** — przy otrzymaniu trafienia podczas fazy walki: +10% obrażeń w tej turze
+- **Dotychczasowe obrażenia** — przy otrzymaniu trafienia podczas fazy walki: +10% obrażeń w tej turze
 przy otrzymaniu trafienia podczas fazy walki: po wygranej w Starciu +20% obrażeń
 - **Cel - Jia Baoyu** — priorytet: Hong Lu
-- **Skupienie na Celu** — przy 70%+ HP: na koniec tury, jeżeli nie trafiła Hong Lu Umiejętnością, zyskuje 1 [Spadek Mocy Ataku] w następnej turze
+- **Wyostrzający się cel** — przy 70%+ HP: na koniec tury, jeżeli nie trafiła Hong Lu Umiejętnością, zyskuje 1 [Spadek Mocy Ataku] w następnej turze
 poniżej 70% HP: na koniec tury, jeżeli nie trafiła Hong Lu Umiejętnością, nakłada w następnej turze o 1 więcej Siły [Krwawienie] i Licznika [Krwawienie]
 
-#### Zwinny Napastnik z Podao
+#### Zwinny napastnik z tasakiem
 
 *Wystąpienia w tej części: ×20 w 8 spotkaniach (poz. 52, 53, 54) · też jako wsparcie.*
 
@@ -490,19 +490,19 @@ poniżej 70% HP: na koniec tury, jeżeli nie trafiła Hong Lu Umiejętnością, 
 
 *Opis:* jednostka
 
-##### Umiejętność: Zamiatanie
+##### Umiejętność: Zmiecenie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Cięcie |          5 |         +7 |      1 |    1 |
 
-##### Umiejętność: Przyściganie
+##### Umiejętność: Przyparcie do muru
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Cięcie |          5 |         +4 |      2 |    1 |
 
-##### Umiejętność: Utylizacja Pękniętego Obrazu
+##### Umiejętność: Usunięcie rozbitego obrazu
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -516,19 +516,19 @@ poniżej 70% HP: na koniec tury, jeżeli nie trafiła Hong Lu Umiejętnością, 
 
 **Pasywki:**
 
-- **Otrzymane Obrażenia** — przy otrzymaniu trafienia podczas fazy walki: +10% obrażeń w tej turze
+- **Dotychczasowe obrażenia** — przy otrzymaniu trafienia podczas fazy walki: +10% obrażeń w tej turze
 przy otrzymaniu trafienia podczas fazy walki: po wygranej w Starciu +20% obrażeń
 - **Cel - Jia Baoyu** — priorytet: Hong Lu
-- **Skupienie na Celu** — przy 70%+ HP: na koniec tury, jeżeli nie trafiła Hong Lu Umiejętnością, zyskuje 1 [Spadek Mocy Ataku] w następnej turze
+- **Wyostrzający się cel** — przy 70%+ HP: na koniec tury, jeżeli nie trafiła Hong Lu Umiejętnością, zyskuje 1 [Spadek Mocy Ataku] w następnej turze
 poniżej 70% HP: na koniec tury, jeżeli nie trafiła Hong Lu Umiejętnością, nakłada w następnej turze o 1 więcej Siły [Krwawienie] i Licznika [Krwawienie]
 
 ### Etap 8-16 · Nocny Atak
 
-- **Fala 1:** Skryty Napastnik z Podao ×1 (poz. 52); Skryty Napastnik z Podao ×1 (poz. 52); Wielki Napastnik z Podao ×1 (poz. 52); Zwinny Napastnik z Podao ×1 (poz. 52); Wielki Napastnik z Podao ×1 (poz. 52); Wielki Napastnik z Podao ×1 (poz. 52); Skryty Napastnik z Podao ×1 (poz. 52) (wsparcie); Skryty Napastnik z Podao ×1 (poz. 52) (wsparcie); Wielki Napastnik z Podao ×1 (poz. 52) (wsparcie); Zwinny Napastnik z Podao ×1 (poz. 52) (wsparcie); Wielki Napastnik z Podao ×1 (poz. 52) (wsparcie); Wielki Napastnik z Podao ×1 (poz. 52) (wsparcie)
+- **Fala 1:** Skryty napastnik z tasakiem ×1 (poz. 52); Skryty napastnik z tasakiem ×1 (poz. 52); Rosły napastnik z tasakiem ×1 (poz. 52); Zwinny napastnik z tasakiem ×1 (poz. 52); Rosły napastnik z tasakiem ×1 (poz. 52); Rosły napastnik z tasakiem ×1 (poz. 52); Skryty napastnik z tasakiem ×1 (poz. 52) (wsparcie); Skryty napastnik z tasakiem ×1 (poz. 52) (wsparcie); Rosły napastnik z tasakiem ×1 (poz. 52) (wsparcie); Zwinny napastnik z tasakiem ×1 (poz. 52) (wsparcie); Rosły napastnik z tasakiem ×1 (poz. 52) (wsparcie); Rosły napastnik z tasakiem ×1 (poz. 52) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Skryty Napastnik z Podao, Zwinny Napastnik z Podao.*
+*Opis przy wcześniejszym spotkaniu: Skryty napastnik z tasakiem, Zwinny napastnik z tasakiem.*
 
-#### Wielki Napastnik z Podao
+#### Rosły napastnik z tasakiem
 
 *Wystąpienia w tej części: ×15 w 5 spotkaniach (poz. 52, 54) · też jako wsparcie.*
 
@@ -548,25 +548,25 @@ poniżej 70% HP: na koniec tury, jeżeli nie trafiła Hong Lu Umiejętnością, 
 
 *Opis:* jednostka
 
-##### Umiejętność: Odbijające Cięcie
+##### Umiejętność: Cięcie z odparowania
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Cięcie |          4 |         +7 |      1 |    1 |
 
-##### Umiejętność: Cięcie z Dociskiem
+##### Umiejętność: Cięcie spychające
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Cięcie |          6 |         +4 |      2 |    1 |
 
-##### Umiejętność: Cięcie Fal
+##### Umiejętność: Cięcie falą
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Cięcie |          6 |         +3 |      4 |    1 |
 
-##### Umiejętność: Ukojenie Zagubionego Wierzchowca
+##### Umiejętność: Uspokojenie spłoszonego rumaka
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -580,20 +580,20 @@ poniżej 70% HP: na koniec tury, jeżeli nie trafiła Hong Lu Umiejętnością, 
 
 **Pasywki:**
 
-- **Otrzymane Obrażenia** — przy otrzymaniu trafienia podczas fazy walki: +10% obrażeń w tej turze
+- **Dotychczasowe obrażenia** — przy otrzymaniu trafienia podczas fazy walki: +10% obrażeń w tej turze
 przy otrzymaniu trafienia podczas fazy walki: po wygranej w Starciu +20% obrażeń
 - **Cel - Jia Baoyu** — priorytet: Hong Lu
-- **Postęp Misji** — zadaje +0.5% obrażeń za każde 1% brakującego HP jednostki (maks. 50%)
-- **Namierzanie Celu** — przy 70%+ HP: na koniec tury, jeżeli nie trafiła Hong Lu Umiejętnością, zyskuje 1 [Spadek Mocy Ataku] w następnej turze
+- **Wykonywanie zadania** — zadaje +0.5% obrażeń za każde 1% brakującego HP jednostki (maks. 50%)
+- **Coraz wyraźniejszy cel** — przy 70%+ HP: na koniec tury, jeżeli nie trafiła Hong Lu Umiejętnością, zyskuje 1 [Spadek Mocy Ataku] w następnej turze
 poniżej 70% HP: na koniec tury, jeżeli nie trafiła Hong Lu Umiejętnością, zyskuje 1 [Wzrost Mocy Ataku] w następnej turze
 - nakłada w następnej turze o 1 więcej Siły [Krwawienie] i Licznika [Krwawienie]
-- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 ### Etap 8-17 · Nocny Atak 2
 
-- **Fala 1:** Wielki Napastnik z Podao (wariant 2) ×1 (poz. 53); Wielki Napastnik z Podao (wariant 2) ×1 (poz. 53); Wielki Napastnik z Podao (wariant 2) ×1 (poz. 53); Pijanica Nocny Wędrowiec ×1 (poz. 53)
+- **Fala 1:** Rosły napastnik z tasakiem (wariant 2) ×1 (poz. 53); Rosły napastnik z tasakiem (wariant 2) ×1 (poz. 53); Rosły napastnik z tasakiem (wariant 2) ×1 (poz. 53); Nocny Wędrowiec Pijanej Dłoni ×1 (poz. 53)
 
-#### Wielki Napastnik z Podao (wariant 2)
+#### Rosły napastnik z tasakiem (wariant 2)
 
 *Wystąpienia w tej części: ×3 w 1 spotkaniu (poz. 53).*
 
@@ -613,7 +613,7 @@ poniżej 70% HP: na koniec tury, jeżeli nie trafiła Hong Lu Umiejętnością, 
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                               |
 | ----------------- | --------------------------------------------------------------------- |
@@ -625,25 +625,25 @@ poniżej 70% HP: na koniec tury, jeżeli nie trafiła Hong Lu Umiejętnością, 
 
 *Opis:* Część
 
-##### Umiejętność: Odbijające Cięcie
+##### Umiejętność: Cięcie z odparowania
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Cięcie |          4 |         +7 |      1 |    1 |
 
-##### Umiejętność: Cięcie z Dociskiem
+##### Umiejętność: Cięcie spychające
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Cięcie |          6 |         +4 |      2 |    1 |
 
-##### Umiejętność: Cięcie Fal
+##### Umiejętność: Cięcie falą
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Cięcie |          6 |         +3 |      4 |    1 |
 
-##### Umiejętność: Ukojenie Zagubionego Wierzchowca
+##### Umiejętność: Uspokojenie spłoszonego rumaka
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -657,9 +657,9 @@ poniżej 70% HP: na koniec tury, jeżeli nie trafiła Hong Lu Umiejętnością, 
 
 **Pasywki:**
 
-- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
-#### Pijanica Nocny Wędrowiec
+#### Nocny Wędrowiec Pijanej Dłoni
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 53).*
 
@@ -679,7 +679,7 @@ poniżej 70% HP: na koniec tury, jeżeli nie trafiła Hong Lu Umiejętnością, 
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                               |
 | ----------------- | --------------------------------------------------------------------- |
@@ -691,13 +691,13 @@ poniżej 70% HP: na koniec tury, jeżeli nie trafiła Hong Lu Umiejętnością, 
 
 *Opis:* Część
 
-##### Umiejętność: Przednie Wirowanie
+##### Umiejętność: Wirujące cięcie z frontu
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          5 |         +7 |      1 |    1 |
 
-##### Umiejętność: Wino na Otwarte Gardło
+##### Umiejętność: Picie duszkiem
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -709,25 +709,25 @@ poniżej 70% HP: na koniec tury, jeżeli nie trafiła Hong Lu Umiejętnością, 
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Cięcie |          5 |         +3 |      3 |    1 |
 
-##### Umiejętność: Pijany Chwyt
+##### Umiejętność: Upojenie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Cięcie |          5 |         +4 |      3 |    1 |
 
-##### Umiejętność: Pijacki Cios Powrotny
+##### Umiejętność: Pijacki cios powrotny
 
 | Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | obrona: kontra |          5 |         +5 |      2 |    1 |
 
-##### Umiejętność: Prawdziwa Dekapitacja
+##### Umiejętność: Ostateczne ścięcie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |         10 |        +20 |      1 |    1 |
 
-##### Umiejętność: Pochył pijaka
+##### Umiejętność: Pijackie przechylenie
 
 | Poz. | Grzech   | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -735,14 +735,14 @@ poniżej 70% HP: na koniec tury, jeżeli nie trafiła Hong Lu Umiejętnością, 
 
 **Pasywki:**
 
-- **No, no… Hik. Tak nie może być** — przy 50% HP dochodzi do siebie z Przełamania i kończy tę turę.
+- **No, no… hik. Tak nie można** — przy 50% HP dochodzi do siebie z Przełamania i kończy tę turę.
 Szybkość w następnej turze jest ustalona na 10
-- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
-- **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
+- **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Stała panika** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
 
 ## Pula Canto VIII · część 1 (`a1c8p1`) — jednostki bez przypisanego etapu
 
-#### Pijanica Nocny Wędrowiec
+#### Nocny Wędrowiec Pijanej Dłoni
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -762,13 +762,13 @@ Szybkość w następnej turze jest ustalona na 10
 
 *Opis:* jednostka
 
-##### Umiejętność: Przednie Wirowanie
+##### Umiejętność: Wirujące cięcie z frontu
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          5 |         +7 |      1 |    1 |
 
-##### Umiejętność: Wino na Otwarte Gardło
+##### Umiejętność: Picie duszkiem
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -780,25 +780,25 @@ Szybkość w następnej turze jest ustalona na 10
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Cięcie |          5 |         +3 |      3 |    1 |
 
-##### Umiejętność: Pijany Chwyt
+##### Umiejętność: Upojenie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Cięcie |          5 |         +4 |      3 |    1 |
 
-##### Umiejętność: Pijacki Cios Powrotny
+##### Umiejętność: Pijacki cios powrotny
 
 | Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | obrona: kontra |          5 |         +5 |      2 |    1 |
 
-##### Umiejętność: Prawdziwa Dekapitacja
+##### Umiejętność: Ostateczne ścięcie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |         10 |        +20 |      1 |    1 |
 
-##### Umiejętność: Pochył pijaka
+##### Umiejętność: Pijackie przechylenie
 
 | Poz. | Grzech   | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -807,15 +807,15 @@ Szybkość w następnej turze jest ustalona na 10
 **Pasywki:**
 
 - **Cel - Jia Baoyu** — priorytet: Hong Lu
-- **Otrzymane Obrażenia** — przy otrzymaniu trafienia podczas fazy walki: +20% obrażeń w tej turze
+- **Dotychczasowe obrażenia** — przy otrzymaniu trafienia podczas fazy walki: +20% obrażeń w tej turze
 podczas fazy walki: po przegranej w Starciu otrzymuje +15% obrażeń od tej Umiejętności
-- **Trening po Pijaku** — zadaje +2% obrażeń za każde 1% brakującego HP jednostki (maks. 100%)
-- **No, no… Hik. Tak nie może być** — przy 50% HP dochodzi do siebie z Przełamania i kończy tę turę.
+- **Pijacki trening** — zadaje +2% obrażeń za każde 1% brakującego HP jednostki (maks. 100%)
+- **No, no… hik. Tak nie można** — przy 50% HP dochodzi do siebie z Przełamania i kończy tę turę.
 Szybkość w następnej turze jest ustalona na 10
-- **Wyraźny Cel** — przy 70%+ HP: na koniec tury, jeżeli nie trafiła Hong Lu Umiejętnością, zyskuje 3 [Spadek Poziomu Ataku] w następnej turze
+- **Niezachwiany cel** — przy 70%+ HP: na koniec tury, jeżeli nie trafiła Hong Lu Umiejętnością, zyskuje 3 [Spadek Poziomu Ataku] w następnej turze
 poniżej 70% HP: na koniec tury, jeżeli nie trafiła Hong Lu Umiejętnością, zyskuje 6 [Wzrost Poziomu Ataku] w następnej turze
-- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
-- **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
+- **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Stała panika** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
 
 ## Część: Canto VIII · część 2 (`a1c8p2`)
 
@@ -827,9 +827,9 @@ poniżej 70% HP: na koniec tury, jeżeli nie trafiła Hong Lu Umiejętnością, 
 
 **Spotkanie 1 · Walka z Anomalią** (piętro 1, sektor 0) — *Sala Przygotowawcza*
 
-- **Fala 1:** Peccatulum Obżarstwa ×1 (poz. 46); Peccatulum Obżarstwa ×1 (poz. 46); Peccatulum Pychy ×1 (poz. 46); Peccatulum Pychy ×1 (poz. 46)
+- **Fala 1:** Peccatulum Gulae ×1 (poz. 46); Peccatulum Gulae ×1 (poz. 46); Peccatulum Superbiae ×1 (poz. 46); Peccatulum Superbiae ×1 (poz. 46)
 
-#### Peccatulum Obżarstwa
+#### Peccatulum Gulae
 
 *Wystąpienia w tej części: ×6 w 4 spotkaniach (poz. 46, 48, 50).*
 
@@ -844,7 +844,7 @@ poniżej 70% HP: na koniec tury, jeżeli nie trafiła Hong Lu Umiejętnością, 
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                                                 |
 | ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -856,19 +856,19 @@ poniżej 70% HP: na koniec tury, jeżeli nie trafiła Hong Lu Umiejętnością, 
 
 *Opis:* Część
 
-##### Umiejętność: Bite (×3)
+##### Umiejętność: Rozszarpanie zębami (×3)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Cięcie |          2 |         +1 |      2 |    1 |
 
-##### Umiejętność: Chciwe Żarcie
+##### Umiejętność: Zachłanny posiłek
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Cięcie |          2 |         +1 |      3 |    1 |
 
-#### Peccatulum Pychy
+#### Peccatulum Superbiae
 
 *Wystąpienia w tej części: ×6 w 4 spotkaniach (poz. 46, 48, 50).*
 
@@ -895,13 +895,13 @@ poniżej 70% HP: na koniec tury, jeżeli nie trafiła Hong Lu Umiejętnością, 
 
 *Opis:* Część
 
-##### Umiejętność: Grinding
+##### Umiejętność: Mielenie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          4 |         +7 |      1 |    1 |
 
-##### Umiejętność: Dumne Miażdżenie
+##### Umiejętność: Pyszne zmiażdżenie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -909,9 +909,9 @@ poniżej 70% HP: na koniec tury, jeżeli nie trafiła Hong Lu Umiejętnością, 
 
 **Spotkanie 2 · Walka z Anomalią** (piętro 1, sektor 0) — *Sala Przygotowawcza*
 
-- **Fala 1:** Peccatulum Obżarstwa ×1 (poz. 46); Peccatulum Obżarstwa ×1 (poz. 46); Peccatulum Pychy ×1 (poz. 46); Peccatulum Pychy ×1 (poz. 46)
+- **Fala 1:** Peccatulum Gulae ×1 (poz. 46); Peccatulum Gulae ×1 (poz. 46); Peccatulum Superbiae ×1 (poz. 46); Peccatulum Superbiae ×1 (poz. 46)
 
-*Opis przy wcześniejszym spotkaniu: Peccatulum Obżarstwa, Peccatulum Pychy.*
+*Opis przy wcześniejszym spotkaniu: Peccatulum Gulae, Peccatulum Superbiae.*
 
 **Wydarzenie** (piętro 1, sektor 0) — *Sala Przygotowawcza*
 
@@ -942,9 +942,9 @@ Decydujemy się zawrócić; zdaje się, że to dla nas ślepa uliczka.
 
 **Spotkanie 3 · Walka z bossem** (piętro 1, sektor 0) — *Ściany Coraz Bliżej*
 
-- **Fala 1:** Shi Hua… coś tam? ×1 (poz. 52); Zwinny Najemnik Rodu Shi ×2 (poz. 52); Zwinny Najemnik Rodu Shi ×2 (poz. 52); Ciężki Najemnik Rodu Shi ×1 (poz. 52)
+- **Fala 1:** Shi Hua… jakoś tam? ×1 (poz. 52); Zwinny najemnik Rodu Shi ×2 (poz. 52); Zwinny najemnik Rodu Shi ×2 (poz. 52); Masywny najemnik Rodu Shi ×1 (poz. 52)
 
-#### Shi Hua… coś tam?
+#### Shi Hua… jakoś tam?
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 52).*
 
@@ -962,7 +962,7 @@ Decydujemy się zawrócić; zdaje się, że to dla nas ślepa uliczka.
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                               |
 | ----------------- | --------------------------------------------------------------------- |
@@ -974,25 +974,25 @@ Decydujemy się zawrócić; zdaje się, że to dla nas ślepa uliczka.
 
 *Opis:* Część
 
-##### Umiejętność: Styl Naładowanej Klingi (充刀流) - Cięcie z Góry
+##### Umiejętność: Styl Naładowanego Ostrza - Cięcie w dół
 
 | Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Cięcie |          4 |         +6 |      1 |    1 |
 
-##### Umiejętność: Styl Naładowanej Klingi (充刀流) - Cięcie z Zamachem
+##### Umiejętność: Styl Naładowanego Ostrza - Cięcie z zamachu
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Cięcie |          6 |         +4 |      2 |    1 |
 
-##### Umiejętność: Styl Naładowanej Klingi (充刀流) - Zgniatające Cięcie (×2)
+##### Umiejętność: Styl Naładowanego Ostrza - Miażdżące cięcie (×2)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Cięcie |          6 |         +4 |      3 |    1 |
 
-##### Umiejętność: Styl Naładowanej Klingi (充刀流) - Płynne Cięcie
+##### Umiejętność: Styl Naładowanego Ostrza - Płynne cięcie
 
 | Poz. | Grzech   | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | -------------- | ---------: | ---------: | -----: | ---: |
@@ -1000,12 +1000,12 @@ Decydujemy się zawrócić; zdaje się, że to dla nas ślepa uliczka.
 
 **Pasywki:**
 
-- **Rywalizujący Kandydat** — zadaje +10% obrażeń Hong Lu
-- **Aktywacja Obwodów Ładowania** — zadaje +5% obrażeń za każde 6 [Rozdarcie] celu (maks. 10%)
-- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
-- **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
+- **Rywal do schedy rodu** — zadaje +10% obrażeń Hong Lu
+- **Aktywacja obwodów ładujących** — zadaje +5% obrażeń za każde 6 [Rozdarcie] celu (maks. 10%)
+- **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Stała panika** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
 
-#### Zwinny Najemnik Rodu Shi
+#### Zwinny najemnik Rodu Shi
 
 *Wystąpienia w tej części: ×14 w 3 spotkaniach (poz. 52, 53, 55) · też jako wsparcie.*
 
@@ -1023,7 +1023,7 @@ Decydujemy się zawrócić; zdaje się, że to dla nas ślepa uliczka.
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                             |
 | ----------------- | ------------------------------------------------------------------- |
@@ -1061,10 +1061,10 @@ Decydujemy się zawrócić; zdaje się, że to dla nas ślepa uliczka.
 
 **Pasywki:**
 
-- **Rywalizujący Kandydat** — zadaje +10% obrażeń Hong Lu
-- **Aktywacja Obwodów Ładowania** — zadaje +5% obrażeń za każde 6 [Rozdarcie] celu (maks. 10%)
+- **Rywal do schedy rodu** — zadaje +10% obrażeń Hong Lu
+- **Aktywacja obwodów ładujących** — zadaje +5% obrażeń za każde 6 [Rozdarcie] celu (maks. 10%)
 
-#### Ciężki Najemnik Rodu Shi
+#### Masywny najemnik Rodu Shi
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 52).*
 
@@ -1082,7 +1082,7 @@ Decydujemy się zawrócić; zdaje się, że to dla nas ślepa uliczka.
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                               |
 | ----------------- | --------------------------------------------------------------------- |
@@ -1120,14 +1120,14 @@ Decydujemy się zawrócić; zdaje się, że to dla nas ślepa uliczka.
 
 **Pasywki:**
 
-- **Rywalizujący Kandydat** — zadaje +10% obrażeń Hong Lu
-- **Aktywacja Obwodów Ładowania** — zadaje +5% obrażeń za każde 6 [Rozdarcie] celu (maks. 10%)
+- **Rywal do schedy rodu** — zadaje +10% obrażeń Hong Lu
+- **Aktywacja obwodów ładujących** — zadaje +5% obrażeń za każde 6 [Rozdarcie] celu (maks. 10%)
 
 **Spotkanie 4 · Walka** (piętro 1, sektor 0) — *Komnata Skazańca*
 
-- **Fala 1:** Wbita Porażka ×3 (poz. 48)
+- **Fala 1:** Przebity Nieudany Twór ×3 (poz. 48)
 
-#### Wbita Porażka
+#### Przebity Nieudany Twór
 
 *Wystąpienia w tej części: ×12 w 7 spotkaniach (poz. 48, 50) · też jako wsparcie.*
 
@@ -1153,19 +1153,19 @@ Decydujemy się zawrócić; zdaje się, że to dla nas ślepa uliczka.
 | ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Obuch |          3 |         +2 |      2 |    1 |
 
-##### Umiejętność: Robienie Zamieszania
+##### Umiejętność: Rozróba
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          2 |         +4 |      2 |    1 |
 
-##### Umiejętność: Desperackie Bicie
+##### Umiejętność: Rozpaczliwe walnięcie
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Obuch |          3 |         +4 |      3 |    1 |
 
-##### Umiejętność: Kucnięcie
+##### Umiejętność: Skulenie się
 
 | Poz. | Grzech   | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -1173,17 +1173,17 @@ Decydujemy się zawrócić; zdaje się, że to dla nas ślepa uliczka.
 
 **Pasywki:**
 
-- **Cel Eksperymentu - Dojrzewanie** — na Początku tury zyskuje [Wzrost Poziomu Obrony] równy (liczba trafień otrzymanych od Umiejętności ataku wrogów w tej walce / 2) (maks. 10)
+- **Cel eksperymentu - Wzrost** — na Początku tury zyskuje [Wzrost Poziomu Obrony] równy (liczba trafień otrzymanych od Umiejętności ataku wrogów w tej walce / 2) (maks. 10)
 
 po pierwszym przejściu w Przełamanie efekt ten znika, a na Początku tury od następnej tury zyskuje 10 [Spadek Poziomu Obrony]
 
 **Spotkanie 5 · Walka** (piętro 1, sektor 0) — *Komnata Skazańca*
 
-- **Fala 1:** Wbita Porażka ×1 (poz. 48); Wbita Porażka ×1 (poz. 48); Spleciona Porażka ×1 (poz. 48); Spleciona Porażka ×1 (poz. 48)
+- **Fala 1:** Przebity Nieudany Twór ×1 (poz. 48); Przebity Nieudany Twór ×1 (poz. 48); Splątany Nieudany Twór ×1 (poz. 48); Splątany Nieudany Twór ×1 (poz. 48)
 
-*Opis przy wcześniejszym spotkaniu: Wbita Porażka.*
+*Opis przy wcześniejszym spotkaniu: Przebity Nieudany Twór.*
 
-#### Spleciona Porażka
+#### Splątany Nieudany Twór
 
 *Wystąpienia w tej części: ×11 w 6 spotkaniach (poz. 48, 50) · też jako wsparcie.*
 
@@ -1209,19 +1209,19 @@ po pierwszym przejściu w Przełamanie efekt ten znika, a na Początku tury od n
 | ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Cięcie |          3 |         +3 |      2 |    1 |
 
-##### Umiejętność: Robienie Zamieszania
+##### Umiejętność: Rozróba
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          2 |         +5 |      2 |    1 |
 
-##### Umiejętność: Desperackie Machanie
+##### Umiejętność: Rozpaczliwe wymachiwanie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Cięcie |          3 |         +4 |      3 |    1 |
 
-##### Umiejętność: Kucnięcie
+##### Umiejętność: Skulenie się
 
 | Poz. | Grzech   | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | -------------- | ---------: | ---------: | -----: | ---: |
@@ -1229,15 +1229,15 @@ po pierwszym przejściu w Przełamanie efekt ten znika, a na Początku tury od n
 
 **Pasywki:**
 
-- **Cel Eksperymentu - Rozkwit** — gdy w tej walce ta jednostka otrzymuje obrażenia sprowadzające HP do 0, jej HP pozostaje równe 1 do następnej tury; zadaje +50% obrażeń (1 raz na walkę)
+- **Cel eksperymentu - Pełny rozkwit** — gdy w tej walce ta jednostka otrzymuje obrażenia sprowadzające HP do 0, jej HP pozostaje równe 1 do następnej tury; zadaje +50% obrażeń (1 raz na walkę)
 
 nie uruchamia się w Przełamaniu
 
 **Spotkanie 6 · Walka z Anomalią** (piętro 1, sektor 0) — *Zrujnowane Laboratorium*
 
-- **Fala 1:** Peccatulum Lenistwa ×1 (poz. 48); Peccatula Lenistwa? ×1 (poz. 48); Peccatulum Przygnębienia ×1 (poz. 48); Peccatula Przygnębienia? ×1 (poz. 48)
+- **Fala 1:** Peccatulum Pigritiae ×1 (poz. 48); Peccatulum Pigritiae? ×1 (poz. 48); Peccatulum Morositatis ×1 (poz. 48); Peccatulum Morositatis? ×1 (poz. 48)
 
-#### Peccatulum Lenistwa
+#### Peccatulum Pigritiae
 
 *Wystąpienia w tej części: ×4 w 2 spotkaniach (poz. 48, 52).*
 
@@ -1252,7 +1252,7 @@ nie uruchamia się w Przełamaniu
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                                                      |
 | ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------ |
@@ -1264,19 +1264,19 @@ nie uruchamia się w Przełamaniu
 
 *Opis:* Część
 
-##### Umiejętność: Przetaczanie (×3)
+##### Umiejętność: Toczenie się (×3)
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Obuch |          4 |         −1 |      1 |    1 |
 
-##### Umiejętność: Leniwy Uścisk
+##### Umiejętność: Gnuśny uścisk
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Obuch |          5 |         +1 |      1 |    1 |
 
-#### Peccatula Lenistwa?
+#### Peccatulum Pigritiae?
 
 *Wystąpienia w tej części: ×3 w 2 spotkaniach (poz. 48, 52).*
 
@@ -1289,7 +1289,7 @@ nie uruchamia się w Przełamaniu
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                         |
 | ----------------- | ----------------------------------------------------------------------------------------------- |
@@ -1301,19 +1301,19 @@ nie uruchamia się w Przełamaniu
 
 *Opis:* Część
 
-##### Umiejętność: Chwyt
+##### Umiejętność: Uchwyt
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Obuch |          4 |         +7 |      1 |    1 |
 
-##### Umiejętność: Układanie Kamieni
+##### Umiejętność: Układanie kamieni
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Obuch |          4 |         +4 |      2 |    1 |
 
-##### Umiejętność: Leniwy Zgniot
+##### Umiejętność: Leniwe przygniecenie
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
@@ -1325,7 +1325,7 @@ nie uruchamia się w Przełamaniu
 | ---: | -------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | obrona: blok |         10 |        +15 |      1 |    1 |
 
-#### Peccatulum Przygnębienia
+#### Peccatulum Morositatis
 
 *Wystąpienia w tej części: ×4 w 3 spotkaniach (poz. 48, 50).*
 
@@ -1340,7 +1340,7 @@ nie uruchamia się w Przełamaniu
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                                                    |
 | ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -1352,19 +1352,19 @@ nie uruchamia się w Przełamaniu
 
 *Opis:* Część
 
-##### Umiejętność: Strzelanie Serią
+##### Umiejętność: Wystrzał
 
 | Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Kłucie |          2 |         +1 |      2 |    1 |
 
-##### Umiejętność: Wybuchająca Przygnębienie
+##### Umiejętność: Wybuch przygnębienia
 
 | Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Obuch |          3 |         +6 |      1 |    1 |
 
-#### Peccatula Przygnębienia?
+#### Peccatulum Morositatis?
 
 *Wystąpienia w tej części: ×3 w 3 spotkaniach (poz. 48, 50).*
 
@@ -1379,7 +1379,7 @@ nie uruchamia się w Przełamaniu
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                                       |
 | ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -1391,19 +1391,19 @@ nie uruchamia się w Przełamaniu
 
 *Opis:* Część
 
-##### Umiejętność: Wpadnięcie
+##### Umiejętność: Wskok
 
 | Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Obuch |          4 |         +2 |      2 |    1 |
 
-##### Umiejętność: Zgryzienie
+##### Umiejętność: Ostra odpowiedź
 
 | Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Cięcie |          4 |         +8 |      1 |    1 |
 
-##### Umiejętność: Wodna Bomba
+##### Umiejętność: Bomba wodna
 
 | Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
@@ -1459,9 +1459,9 @@ I kilka drzwi się otwiera, a z nich pędem wybiegają drewniane laleki.
 
 *Walka po tym wyborze:*
 
-- **Fala 1:** Obandażowany Drewniany Manekin ×1 (poz. 48); Obandażowany Drewniany Manekin ×1 (poz. 48); Kolczasty Drewniany Manekin ×1 (poz. 48)
+- **Fala 1:** Obandażowany drewniany manekin ×1 (poz. 48); Obandażowany drewniany manekin ×1 (poz. 48); Kolczasty drewniany manekin ×1 (poz. 48)
 
-*Opis przy wcześniejszym spotkaniu: Obandażowany Drewniany Manekin, Kolczasty Drewniany Manekin.*
+*Opis przy wcześniejszym spotkaniu: Obandażowany drewniany manekin, Kolczasty drewniany manekin.*
 
 **Wybór 2:** Wschód
 
@@ -1476,9 +1476,9 @@ I kilka drzwi się otwiera, a z nich pędem wybiegają drewniane laleki.
 
 *Walka po tym wyborze:*
 
-- **Fala 1:** Obandażowany Drewniany Manekin ×1 (poz. 48); Obandażowany Drewniany Manekin ×1 (poz. 48); Kolczasty Drewniany Manekin ×1 (poz. 48)
+- **Fala 1:** Obandażowany drewniany manekin ×1 (poz. 48); Obandażowany drewniany manekin ×1 (poz. 48); Kolczasty drewniany manekin ×1 (poz. 48)
 
-*Opis przy wcześniejszym spotkaniu: Obandażowany Drewniany Manekin, Kolczasty Drewniany Manekin.*
+*Opis przy wcześniejszym spotkaniu: Obandażowany drewniany manekin, Kolczasty drewniany manekin.*
 
 **Wybór 3:** Południe
 
@@ -1493,9 +1493,9 @@ I kilka drzwi się otwiera, a z nich pędem wybiegają drewniane laleki.
 
 *Walka po tym wyborze:*
 
-- **Fala 1:** Obandażowany Drewniany Manekin ×1 (poz. 48); Obandażowany Drewniany Manekin ×1 (poz. 48); Kolczasty Drewniany Manekin ×1 (poz. 48)
+- **Fala 1:** Obandażowany drewniany manekin ×1 (poz. 48); Obandażowany drewniany manekin ×1 (poz. 48); Kolczasty drewniany manekin ×1 (poz. 48)
 
-*Opis przy wcześniejszym spotkaniu: Obandażowany Drewniany Manekin, Kolczasty Drewniany Manekin.*
+*Opis przy wcześniejszym spotkaniu: Obandażowany drewniany manekin, Kolczasty drewniany manekin.*
 
 **Wybór 4:** Północ
 
@@ -1526,9 +1526,9 @@ I kilka drzwi się otwiera, a z nich pędem wybiegają drewniane laleki.
 
 *Walka po tym wyborze:*
 
-- **Fala 1:** Obandażowany Drewniany Manekin ×1 (poz. 48); Obandażowany Drewniany Manekin ×1 (poz. 48); Kolczasty Drewniany Manekin ×1 (poz. 48)
+- **Fala 1:** Obandażowany drewniany manekin ×1 (poz. 48); Obandażowany drewniany manekin ×1 (poz. 48); Kolczasty drewniany manekin ×1 (poz. 48)
 
-*Opis przy wcześniejszym spotkaniu: Obandażowany Drewniany Manekin, Kolczasty Drewniany Manekin.*
+*Opis przy wcześniejszym spotkaniu: Obandażowany drewniany manekin, Kolczasty drewniany manekin.*
 
 **Wybór 3:** Południe
 
@@ -1543,9 +1543,9 @@ I kilka drzwi się otwiera, a z nich pędem wybiegają drewniane laleki.
 
 *Walka po tym wyborze:*
 
-- **Fala 1:** Obandażowany Drewniany Manekin ×1 (poz. 48); Obandażowany Drewniany Manekin ×1 (poz. 48); Kolczasty Drewniany Manekin ×1 (poz. 48)
+- **Fala 1:** Obandażowany drewniany manekin ×1 (poz. 48); Obandażowany drewniany manekin ×1 (poz. 48); Kolczasty drewniany manekin ×1 (poz. 48)
 
-*Opis przy wcześniejszym spotkaniu: Obandażowany Drewniany Manekin, Kolczasty Drewniany Manekin.*
+*Opis przy wcześniejszym spotkaniu: Obandażowany drewniany manekin, Kolczasty drewniany manekin.*
 
 **Ciąg dalszy wydarzenia** *(po wyborze „Środek”)*
 
@@ -1572,9 +1572,9 @@ I kilka drzwi się otwiera, a z nich pędem wybiegają drewniane laleki.
 
 *Walka po tym wyborze:*
 
-- **Fala 1:** Obandażowany Drewniany Manekin ×1 (poz. 48); Obandażowany Drewniany Manekin ×1 (poz. 48); Kolczasty Drewniany Manekin ×1 (poz. 48)
+- **Fala 1:** Obandażowany drewniany manekin ×1 (poz. 48); Obandażowany drewniany manekin ×1 (poz. 48); Kolczasty drewniany manekin ×1 (poz. 48)
 
-*Opis przy wcześniejszym spotkaniu: Obandażowany Drewniany Manekin, Kolczasty Drewniany Manekin.*
+*Opis przy wcześniejszym spotkaniu: Obandażowany drewniany manekin, Kolczasty drewniany manekin.*
 
 **Ciąg dalszy wydarzenia** *(po wyborze „Wschód”)*
 
@@ -1592,11 +1592,11 @@ Wśród gruzów dostrzegam rozsypane, migoczące monety.
 
 **Spotkanie 7 · Walka z Anomalią** (piętro 1, sektor 0) — *Zrujnowane Laboratorium*
 
-- **Fala 1:** Peccatulum Gniewu ×1 (poz. 48); Peccatula Gniewu? ×1 (poz. 48); Peccatulum Przygnębienia ×1 (poz. 48); Peccatula Przygnębienia? ×1 (poz. 48)
+- **Fala 1:** Peccatulum Irae ×1 (poz. 48); Peccatulum Irae? ×1 (poz. 48); Peccatulum Morositatis ×1 (poz. 48); Peccatulum Morositatis? ×1 (poz. 48)
 
-*Opis przy wcześniejszym spotkaniu: Peccatulum Przygnębienia, Peccatula Przygnębienia?.*
+*Opis przy wcześniejszym spotkaniu: Peccatulum Morositatis, Peccatulum Morositatis?.*
 
-#### Peccatulum Gniewu
+#### Peccatulum Irae
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 48).*
 
@@ -1611,7 +1611,7 @@ Wśród gruzów dostrzegam rozsypane, migoczące monety.
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                                                  |
 | ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -1623,19 +1623,19 @@ Wśród gruzów dostrzegam rozsypane, migoczące monety.
 
 *Opis:* Część
 
-##### Umiejętność: Wypalanie (×3)
+##### Umiejętność: Przypalanie (×3)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Kłucie |          1 |         +3 |      2 |    1 |
 
-##### Umiejętność: Wybuchowy Gniew
+##### Umiejętność: Wybuchowy gniew
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Kłucie |          1 |        +10 |      1 |    1 |
 
-#### Peccatula Gniewu?
+#### Peccatulum Irae?
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 48).*
 
@@ -1650,7 +1650,7 @@ Wśród gruzów dostrzegam rozsypane, migoczące monety.
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                                     |
 | ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -1668,13 +1668,13 @@ Wśród gruzów dostrzegam rozsypane, migoczące monety.
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Kłucie |          4 |         +5 |      1 |    1 |
 
-##### Umiejętność: Bicz Ogonem
+##### Umiejętność: Smagnięcie ogonem
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Cięcie |          4 |         +7 |      1 |    1 |
 
-##### Umiejętność: Wdmuchnięcie Tchnienia
+##### Umiejętność: Tchnięcie oddechu
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -1730,9 +1730,9 @@ Grzesznicy zaczynają go bić, nim rozmowa zdąży się jeszcze bardziej ciągn�
 
 *Walka po tym wyborze:*
 
-- **Fala 1:** Zwinny Najemnik Rodu Shi (wariant 2) ×1 (poz. 50); Zwinny Najemnik Rodu Shi (wariant 2) ×1 (poz. 50); Zwinny Najemnik Rodu Shi (wariant 2) ×1 (poz. 50); Ciężki Najemnik Rodu Shi (wariant 2) ×1 (poz. 50)
+- **Fala 1:** Zwinny najemnik Rodu Shi (wariant 2) ×1 (poz. 50); Zwinny najemnik Rodu Shi (wariant 2) ×1 (poz. 50); Zwinny najemnik Rodu Shi (wariant 2) ×1 (poz. 50); Masywny najemnik Rodu Shi (wariant 2) ×1 (poz. 50)
 
-#### Zwinny Najemnik Rodu Shi (wariant 2)
+#### Zwinny najemnik Rodu Shi (wariant 2)
 
 *Wystąpienia w tej części: ×21 w 5 spotkaniach (poz. 50, 53, 55) · też jako wsparcie.*
 
@@ -1750,25 +1750,25 @@ Grzesznicy zaczynają go bić, nim rozmowa zdąży się jeszcze bardziej ciągn�
 **Efekt Niskiego Morale:** W Starciu z celami mającymi [Rozdarcie]: zyskaj +3 Licznika [Ładowanie] i 1 [Wrażliwość] (2 razy na turę)
 **Efekt Paniki:** W Starciu z celami mającymi [Rozdarcie]: zyskaj +5 Licznika [Ładowanie], 1 [Wzrost Obrażeń] i 2 [Wrażliwość] (2 razy na turę)
 
-##### Umiejętność: Styl Naładowanej Topora (充斧流) - Bicie (×2)
+##### Umiejętność: Styl Naładowanego Topora - Rąbnięcie (×2)
 
 | Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Cięcie |          4 |         +7 |      1 |    1 |
 
-##### Umiejętność: Styl Naładowanej Topora (充斧流) - Machnięcie (×2)
+##### Umiejętność: Styl Naładowanego Topora - Zamach (×2)
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Cięcie |          4 |         +5 |      2 |    1 |
 
-##### Umiejętność: Styl Naładowanej Topora (充斧流) - Rozgniotenie (×2)
+##### Umiejętność: Styl Naładowanego Topora - Zmiażdżenie (×2)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Obuch |          4 |         +5 |      2 |    1 |
 
-##### Umiejętność: Styl Naładowanej Topora (充斧流) - Rytm
+##### Umiejętność: Styl Naładowanego Topora - W rytmie
 
 | Poz. | Grzech        | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | -------------- | ---------: | ---------: | -----: | ---: |
@@ -1776,13 +1776,13 @@ Grzesznicy zaczynają go bić, nim rozmowa zdąży się jeszcze bardziej ciągn�
 
 **Pasywki:**
 
-- **Rywalizujący Kandydat** — zadaje +10% obrażeń Hong Lu
-- **Obwody Ładowania Rodu Shi (史)** — zyskuje 1 [Ładowanie] za każde 10 Licznika [Ładowanie] łącznie zużyte przez jednostkę w tej walce
+- **Rywal do schedy rodu** — zadaje +10% obrażeń Hong Lu
+- **Obwody ładujące Rodu Shi** — zyskuje 1 [Ładowanie] za każde 10 Licznika [Ładowanie] łącznie zużyte przez jednostkę w tej walce
 na koniec tury, przy 2+ [Ładowanie], zyskuje 1 [Wzrost Mocy Starcia] w następnej turze
-- **Aktywacja Obwodów Ładowania** — zadaje +5% obrażeń za każde 6 [Rozdarcie] celu (maks. 10%)
+- **Aktywacja obwodów ładujących** — zadaje +5% obrażeń za każde 6 [Rozdarcie] celu (maks. 10%)
 - **Przeciążenie** — Koniec tury: przy 3+ [Ładowanie], zyskuje 3 [Spadek Poziomu Obrony] i 1 [Wzrost Obrażeń] w następnej turze
 
-#### Ciężki Najemnik Rodu Shi (wariant 2)
+#### Masywny najemnik Rodu Shi (wariant 2)
 
 *Wystąpienia w tej części: ×10 w 3 spotkaniach (poz. 50, 55) · też jako wsparcie.*
 
@@ -1800,25 +1800,25 @@ na koniec tury, przy 2+ [Ładowanie], zyskuje 1 [Wzrost Mocy Starcia] w następn
 **Efekt Niskiego Morale:** W Starciu z celami mającymi [Rozdarcie]: zyskaj +3 Licznika [Ładowanie] i 1 [Wrażliwość] (2 razy na turę)
 **Efekt Paniki:** W Starciu z celami mającymi [Rozdarcie]: zyskaj +5 Licznika [Ładowanie], 1 [Wzrost Obrażeń] i 2 [Wrażliwość] (2 razy na turę)
 
-##### Umiejętność: Styl Naładowanej Topora (充斧流) - Rozszczepienie i Zgniot (×2)
+##### Umiejętność: Styl Naładowanego Topora - Rozłupać i zmiażdżyć (×2)
 
 | Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Cięcie |          5 |         +7 |      1 |    1 |
 
-##### Umiejętność: Styl Naładowanej Topora (充斧流) - Zgniatający Zamach (×2)
+##### Umiejętność: Styl Naładowanego Topora - Miażdżenie z zamachu (×2)
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Cięcie |          4 |         +6 |      2 |    1 |
 
-##### Umiejętność: Styl Naładowanej Topora (充斧流) - Roztrzaskanie (×2)
+##### Umiejętność: Styl Naładowanego Topora - Strzaskanie (×2)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Obuch |          3 |         +4 |      3 |    1 |
 
-##### Umiejętność: Styl Naładowanej Topora (充斧流) - Trzymanie Rytmu
+##### Umiejętność: Styl Naładowanego Topora - Wejście w rytm
 
 | Poz. | Grzech   | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | -------------- | ---------: | ---------: | -----: | ---: |
@@ -1826,11 +1826,11 @@ na koniec tury, przy 2+ [Ładowanie], zyskuje 1 [Wzrost Mocy Starcia] w następn
 
 **Pasywki:**
 
-- **Rywalizujący Kandydat** — zadaje +10% obrażeń Hong Lu
-- **Obwody Ładowania Rodu Shi (史)** — zyskuje 1 [Ładowanie] za każde 10 Licznika [Ładowanie] łącznie zużyte przez jednostkę w tej walce
+- **Rywal do schedy rodu** — zadaje +10% obrażeń Hong Lu
+- **Obwody ładujące Rodu Shi** — zyskuje 1 [Ładowanie] za każde 10 Licznika [Ładowanie] łącznie zużyte przez jednostkę w tej walce
 na koniec tury, przy 2+ [Ładowanie], zyskuje 1 [Wzrost Mocy Starcia] w następnej turze
-- **Aktywacja Obwodów Ładowania** — zadaje +5% obrażeń za każde 6 [Rozdarcie] celu (maks. 10%)
-- **Poważne Przeciążenie** — Koniec tury: przy 5+ [Ładowanie], zyskuje 4 [Spadek Poziomu Obrony] i 3 [Wzrost Obrażeń] w następnej turze
+- **Aktywacja obwodów ładujących** — zadaje +5% obrażeń za każde 6 [Rozdarcie] celu (maks. 10%)
+- **Poważne przeciążenie** — Koniec tury: przy 5+ [Ładowanie], zyskuje 4 [Spadek Poziomu Obrony] i 3 [Wzrost Obrażeń] w następnej turze
 
 **Wydarzenie** (piętro 1, sektor 0) — *Zrujnowane Laboratorium*
 
@@ -2081,11 +2081,11 @@ Opuszczamy pokój, pozostawiając więźnia i drugiego kandydata.
 
 **Spotkanie 8 · Walka** (piętro 1, sektor 0) — *Komnata Skazańca*
 
-- **Fala 1:** Wbita Porażka ×1 (poz. 50); Rozkwitająca Porażka ×1 (poz. 50); Rozkwitająca Porażka ×1 (poz. 50); Spleciona Porażka ×1 (poz. 50); Spleciona Porażka ×1 (poz. 50)
+- **Fala 1:** Przebity Nieudany Twór ×1 (poz. 50); Rozkwitły Nieudany Twór ×1 (poz. 50); Rozkwitły Nieudany Twór ×1 (poz. 50); Splątany Nieudany Twór ×1 (poz. 50); Splątany Nieudany Twór ×1 (poz. 50)
 
-*Opis przy wcześniejszym spotkaniu: Wbita Porażka, Spleciona Porażka.*
+*Opis przy wcześniejszym spotkaniu: Przebity Nieudany Twór, Splątany Nieudany Twór.*
 
-#### Rozkwitająca Porażka
+#### Rozkwitły Nieudany Twór
 
 *Wystąpienia w tej części: ×10 w 5 spotkaniach (poz. 50) · też jako wsparcie.*
 
@@ -2111,19 +2111,19 @@ Opuszczamy pokój, pozostawiając więźnia i drugiego kandydata.
 | ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Kłucie |          2 |         +3 |      2 |    1 |
 
-##### Umiejętność: Robienie Zamieszania
+##### Umiejętność: Rozróba
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Desperacka Salwa
+##### Umiejętność: Rozpaczliwa salwa
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Kłucie |          3 |         +4 |      3 |    1 |
 
-##### Umiejętność: Kucnięcie
+##### Umiejętność: Skulenie się
 
 | Poz. | Grzech   | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -2131,7 +2131,7 @@ Opuszczamy pokój, pozostawiając więźnia i drugiego kandydata.
 
 **Pasywki:**
 
-- **Cel Eksperymentu - Kiełkowanie** — na Początku tury, jeżeli HP nie jest pełne, przywraca HP równe 80% brakującego HP
+- **Cel eksperymentu - Kiełkowanie** — na Początku tury, jeżeli HP nie jest pełne, przywraca HP równe 80% brakującego HP
 - przy każdym przywróceniu efekt tego Pasywu maleje o połowę (spada do minimum 10%; dotyczy tylko przywrócenia co najmniej 1 HP)
 - nie uruchamia się w Przełamaniu
 
@@ -2139,13 +2139,13 @@ po pierwszym przejściu w Przełamanie albo po spadnięciu efektu przywracania d
 
 **Spotkanie 9 · Walka** (piętro 1, sektor 0) — *Komnata Skazańca*
 
-- **Fala 1:** Wbita Porażka ×1 (poz. 50); Rozkwitająca Porażka ×1 (poz. 50); Rozkwitająca Porażka ×1 (poz. 50); Spleciona Porażka ×1 (poz. 50); Wbita Porażka ×1 (poz. 50) (wsparcie); Rozkwitająca Porażka ×1 (poz. 50) (wsparcie); Rozkwitająca Porażka ×1 (poz. 50) (wsparcie); Spleciona Porażka ×1 (poz. 50) (wsparcie); Spleciona Porażka ×1 (poz. 50) (wsparcie)
+- **Fala 1:** Przebity Nieudany Twór ×1 (poz. 50); Rozkwitły Nieudany Twór ×1 (poz. 50); Rozkwitły Nieudany Twór ×1 (poz. 50); Splątany Nieudany Twór ×1 (poz. 50); Przebity Nieudany Twór ×1 (poz. 50) (wsparcie); Rozkwitły Nieudany Twór ×1 (poz. 50) (wsparcie); Rozkwitły Nieudany Twór ×1 (poz. 50) (wsparcie); Splątany Nieudany Twór ×1 (poz. 50) (wsparcie); Splątany Nieudany Twór ×1 (poz. 50) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Wbita Porażka, Rozkwitająca Porażka, Spleciona Porażka.*
+*Opis przy wcześniejszym spotkaniu: Przebity Nieudany Twór, Rozkwitły Nieudany Twór, Splątany Nieudany Twór.*
 
 **Spotkanie 10 · Walka z bossem** (piętro 1, sektor 0) — *Nic Już Nie Zostało*
 
-- **Fala 1:** Wang Qingshan ×1 (poz. 53); Niegodziwy Mnich Obrzędu Śmierci ×2 (poz. 53); Opętany Mnich Obrzędu Śmierci ×2 (poz. 53); Niegodziwy Mnich Obrzędu Śmierci ×1 (poz. 53) (wsparcie); Niegodziwy Mnich Obrzędu Śmierci ×1 (poz. 53) (wsparcie); Opętany Mnich Obrzędu Śmierci ×1 (poz. 53) (wsparcie); Niegodziwy Mnich Obrzędu Śmierci ×1 (poz. 53) (wsparcie); Niegodziwy Mnich Obrzędu Śmierci ×1 (poz. 53) (wsparcie)
+- **Fala 1:** Wang Qingshan ×1 (poz. 53); Nikczemny Mnich Śmiertelnego Rytu ×2 (poz. 53); Opętany Mnich Śmiertelnego Rytu ×2 (poz. 53); Nikczemny Mnich Śmiertelnego Rytu ×1 (poz. 53) (wsparcie); Nikczemny Mnich Śmiertelnego Rytu ×1 (poz. 53) (wsparcie); Opętany Mnich Śmiertelnego Rytu ×1 (poz. 53) (wsparcie); Nikczemny Mnich Śmiertelnego Rytu ×1 (poz. 53) (wsparcie); Nikczemny Mnich Śmiertelnego Rytu ×1 (poz. 53) (wsparcie)
 
 #### Wang Qingshan
 
@@ -2167,7 +2167,7 @@ Początek Tury: zyskaj 3 [Wzrost Obrażeń] i 2 [Wrażliwość]
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                                                |
 | ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------ |
@@ -2177,25 +2177,25 @@ Początek Tury: zyskaj 3 [Wzrost Obrażeń] i 2 [Wrażliwość]
 | Progi przełamania | 60% / 0%                                                                                                                                               |
 | Odporności        | Cięcie ×1,25; Obuch ×0,5; Żądza ×0,5 (Nieskut.); Obżar. ×1,25; Przygnębienie ×0,75 (Odporna); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
-##### Umiejętność: Szkoła Talizmanów Ducha (符靈術) - Uderzenie Talizmanem
+##### Umiejętność: Sztuka Duchowych Talizmanów - Cios talizmanem
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          4 |         +4 |      1 |    1 |
 
-##### Umiejętność: Szkoła Talizmanów Ducha (符靈術) - Aktywacja Efektu
+##### Umiejętność: Sztuka Duchowych Talizmanów - Aktywacja
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Obuch |          5 |         +3 |      2 |    1 |
 
-##### Umiejętność: Szkoła Talizmanów Ducha (符靈術) - Lalka Obrzędu Śmierci
+##### Umiejętność: Sztuka Duchowych Talizmanów - Lalka Śmiertelnego Rytu
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Obuch |          6 |         +8 |      1 |    1 |
 
-##### Umiejętność: Szkoła Talizmanów Ducha (符靈術) - Szpetna Wściekłość
+##### Umiejętność: Sztuka Duchowych Talizmanów - Szał złej energii
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
@@ -2203,19 +2203,19 @@ Początek Tury: zyskaj 3 [Wzrost Obrażeń] i 2 [Wrażliwość]
 
 **Pasywki:**
 
-- **Ranny** — Początek walki: wchodzi do walki z 80% HP
-- **Mistrz Mnichów Obrzędu Śmierci** — Koniec tury: przy SP równym 20 lub mniej wysysa 10 SP od 3 losowych sojuszników z najwyższym SP, przywracając tyle SP
+- **Rany z poprzedniej walki** — Początek walki: wchodzi do walki z 80% HP
+- **Władca mnichów Śmiertelnego Rytu** — Koniec tury: przy SP równym 20 lub mniej wysysa 10 SP od 3 losowych sojuszników z najwyższym SP, przywracając tyle SP
 
 na Początku tury nakłada 2 [Wzrost Obrażeń] wszystkim pozostałym sojusznikom ze SP równym -20 lub mniej
-- **Nikczemna Energia** — gdy nakłada [Złowieszczy Talizman] wrogowi, jeżeli cel już posiada [Złowieszczy Talizman], zużywa do 3 [Złowieszczy Talizman] celu i nakłada tyle samo [Spadek Poziomu Obrony] temu celowi w tej turze i następnej
-- **Cholera… Załatwcie ich!** — w tej walce, jeżeli ta jednostka otrzymuje obrażenia sprowadzające jej HP do połowy lub mniej, niweluje te obrażenia, natychmiast kończy turę i przesuwa się na sam koniec kolejki pojawiania (jeżeli jest w Przełamaniu, natychmiast z niego dochodzi do siebie)
+- **Nikczemna energia** — gdy nakłada [Złowieszczy Talizman] wrogowi, jeżeli cel już posiada [Złowieszczy Talizman], zużywa do 3 [Złowieszczy Talizman] celu i nakłada tyle samo [Spadek Poziomu Obrony] temu celowi w tej turze i następnej
+- **Cholera… załatwcie ich!** — w tej walce, jeżeli ta jednostka otrzymuje obrażenia sprowadzające jej HP do połowy lub mniej, niweluje te obrażenia, natychmiast kończy turę i przesuwa się na sam koniec kolejki pojawiania (jeżeli jest w Przełamaniu, natychmiast z niego dochodzi do siebie)
 
 jeżeli nie ma już wrogów do zastąpienia albo jest ich za mało (tzn. jeżeli liczba wrogów zabitych w tej turze przewyższa liczbę oczekujących na pojawienie się), ten efekt nie uruchamia się
-- **Koniec Walki** — gdy Wang Qingshan traci w tej walce całe HP, walka się kończy
-- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
-- **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
+- **Koniec walki** — gdy Wang Qingshan traci w tej walce całe HP, walka się kończy
+- **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Stała panika** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
 
-#### Niegodziwy Mnich Obrzędu Śmierci
+#### Nikczemny Mnich Śmiertelnego Rytu
 
 *Wystąpienia w tej części: ×7 w 2 spotkaniach (poz. 53, 55) · też jako wsparcie.*
 
@@ -2237,7 +2237,7 @@ Początek Tury: zyskaj 3 [Wzrost Obrażeń] i 2 [Wrażliwość]
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                                                |
 | ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------ |
@@ -2275,14 +2275,14 @@ Początek Tury: zyskaj 3 [Wzrost Obrażeń] i 2 [Wrażliwość]
 
 **Pasywki:**
 
-- **Czarownik Talizmanów** — za każdym razem, gdy nakłada [Złowieszczy Talizman] wrogowi, traci 10 SP
+- **Zaklinacz talizmanów** — za każdym razem, gdy nakłada [Złowieszczy Talizman] wrogowi, traci 10 SP
 
 wobec celów z [Złowieszczy Talizman] zadaje +(0 - SP jednostki)% obrażeń (maks. 30%, min. 0%)
-- **Rozprzestrzeniające się Nieszczęście** — przy śmierci nakłada 10 [Złowieszczy Talizman] losowemu wrogowi bez [Złowieszczy Talizman]
+- **Przenoszenie nieszczęścia** — przy śmierci nakłada 10 [Złowieszczy Talizman] losowemu wrogowi bez [Złowieszczy Talizman]
 - jeżeli wszyscy wrogowie już mają [Złowieszczy Talizman], zamiast tego zmniejsza [Złowieszczy Talizman] wszystkich wrogów o 1
-- **Nikczemna Energia** — gdy nakłada [Złowieszczy Talizman] wrogowi, jeżeli cel już posiada [Złowieszczy Talizman], zużywa 1–2 [Złowieszczy Talizman] celu i nakłada tyle samo [Spadek Poziomu Obrony] temu celowi w tej turze i następnej
+- **Nikczemna energia** — gdy nakłada [Złowieszczy Talizman] wrogowi, jeżeli cel już posiada [Złowieszczy Talizman], zużywa 1–2 [Złowieszczy Talizman] celu i nakłada tyle samo [Spadek Poziomu Obrony] temu celowi w tej turze i następnej
 
-#### Opętany Mnich Obrzędu Śmierci
+#### Opętany Mnich Śmiertelnego Rytu
 
 *Wystąpienia w tej części: ×4 w 2 spotkaniach (poz. 53, 55) · też jako wsparcie.*
 
@@ -2304,7 +2304,7 @@ Początek Tury: zyskaj 4 [Wzrost Obrażeń] i 2 [Wrażliwość]
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                                                |
 | ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------ |
@@ -2348,11 +2348,11 @@ Początek Tury: zyskaj 4 [Wzrost Obrażeń] i 2 [Wrażliwość]
 
 **Pasywki:**
 
-- **Biegły Czarownik Talizmanów** — za każdym razem, gdy nakłada [Złowieszczy Talizman] wrogowi, traci 10 SP
+- **Wprawny zaklinacz talizmanów** — za każdym razem, gdy nakłada [Złowieszczy Talizman] wrogowi, traci 10 SP
 
 wobec celów z [Złowieszczy Talizman] zadaje +(10 - SP jednostki)% obrażeń (maks. 50%, min. 0%)
-- **Technika Wysysania Dusz** — na Początku tury, przy HP równym 50% lub mniej, poświęca losowego Niegodziwego Mnicha Obrzędu Śmierci, by przywrócić HP równe (10% Maks. HP tej jednostki + 50% Maks. HP poświęconej jednostki), przywraca 25 SP i dochodzi do siebie z Przełamania (1 raz na turę)
-- **Nikczemna Energia** — gdy nakłada [Złowieszczy Talizman] wrogowi, jeżeli cel już posiada [Złowieszczy Talizman], zużywa do 3 [Złowieszczy Talizman] celu i nakłada tyle samo [Spadek Poziomu Obrony] temu celowi w tej turze i następnej
+- **Technika wysysania dusz** — na Początku tury, przy HP równym 50% lub mniej, poświęca losowego Niegodziwego Mnicha Obrzędu Śmierci, by przywrócić HP równe (10% Maks. HP tej jednostki + 50% Maks. HP poświęconej jednostki), przywraca 25 SP i dochodzi do siebie z Przełamania (1 raz na turę)
+- **Nikczemna energia** — gdy nakłada [Złowieszczy Talizman] wrogowi, jeżeli cel już posiada [Złowieszczy Talizman], zużywa do 3 [Złowieszczy Talizman] celu i nakłada tyle samo [Spadek Poziomu Obrony] temu celowi w tej turze i następnej
 
 **Wydarzenie** (piętro 2, sektor 0) — *Pod Ziemię Grzechu*
 
@@ -2418,11 +2418,11 @@ Musimy znaleźć jego szczątki i przekręcić zegar...
 
 **Spotkanie 11 · Walka z Anomalią** (piętro 2, sektor 0) — *Pod Ziemię Grzechu*
 
-- **Fala 1:** Peccatulum Obżarstwa ×1 (poz. 48); Peccatula Obżarstwa? ×1 (poz. 48); Peccatulum Pychy ×1 (poz. 48); Peccatula Pychy? ×1 (poz. 48)
+- **Fala 1:** Peccatulum Gulae ×1 (poz. 48); Peccatulum Gulae? ×1 (poz. 48); Peccatulum Superbiae ×1 (poz. 48); Peccatulum Superbiae? ×1 (poz. 48)
 
-*Opis przy wcześniejszym spotkaniu: Peccatulum Obżarstwa, Peccatulum Pychy.*
+*Opis przy wcześniejszym spotkaniu: Peccatulum Gulae, Peccatulum Superbiae.*
 
-#### Peccatula Obżarstwa?
+#### Peccatulum Gulae?
 
 *Wystąpienia w tej części: ×2 w 2 spotkaniach (poz. 48, 50).*
 
@@ -2435,7 +2435,7 @@ Musimy znaleźć jego szczątki i przekręcić zegar...
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                       |
 | ----------------- | --------------------------------------------------------------------------------------------- |
@@ -2447,19 +2447,19 @@ Musimy znaleźć jego szczątki i przekręcić zegar...
 
 *Opis:* Część
 
-##### Umiejętność: Rozszarpanie
+##### Umiejętność: Pogryzienie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Kłucie |          4 |         +3 |      2 |    1 |
 
-##### Umiejętność: Czas Na Żarcie
+##### Umiejętność: Pora posiłku
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Kłucie |          2 |         +3 |      4 |    1 |
 
-##### Umiejętność: Zarłaczna Uczta
+##### Umiejętność: Chciwa pora posiłku
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -2471,7 +2471,7 @@ Musimy znaleźć jego szczątki i przekręcić zegar...
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | obrona: kontra |          2 |         +2 |      2 |    1 |
 
-#### Peccatula Pychy?
+#### Peccatulum Superbiae?
 
 *Wystąpienia w tej części: ×2 w 2 spotkaniach (poz. 48, 50).*
 
@@ -2486,7 +2486,7 @@ Musimy znaleźć jego szczątki i przekręcić zegar...
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                             |
 | ----------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
@@ -2504,13 +2504,13 @@ Musimy znaleźć jego szczątki i przekręcić zegar...
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          4 |         +4 |      2 |    1 |
 
-##### Umiejętność: Rozgniotenie
+##### Umiejętność: Zmiażdżenie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Dumny Zgniot
+##### Umiejętność: Zmiażdżenie pychą
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -2524,21 +2524,21 @@ Musimy znaleźć jego szczątki i przekręcić zegar...
 
 **Spotkanie 12 · Walka** (piętro 2, sektor 0) — *Pod Ziemię Grzechu*
 
-- **Fala 1:** Wbita Porażka ×1 (poz. 50); Wbita Porażka ×1 (poz. 50); Rozkwitająca Porażka ×1 (poz. 50); Spleciona Porażka ×1 (poz. 50)
+- **Fala 1:** Przebity Nieudany Twór ×1 (poz. 50); Przebity Nieudany Twór ×1 (poz. 50); Rozkwitły Nieudany Twór ×1 (poz. 50); Splątany Nieudany Twór ×1 (poz. 50)
 
-*Opis przy wcześniejszym spotkaniu: Wbita Porażka, Rozkwitająca Porażka, Spleciona Porażka.*
+*Opis przy wcześniejszym spotkaniu: Przebity Nieudany Twór, Rozkwitły Nieudany Twór, Splątany Nieudany Twór.*
 
 **Spotkanie 13 · Walka** (piętro 2, sektor 0) — *Zeszlifowana Góra Serca*
 
-- **Fala 1:** Wbita Porażka ×1 (poz. 50); Rozkwitająca Porażka ×1 (poz. 50); Rozkwitająca Porażka ×1 (poz. 50); Spleciona Porażka ×1 (poz. 50); Spleciona Porażka ×1 (poz. 50)
+- **Fala 1:** Przebity Nieudany Twór ×1 (poz. 50); Rozkwitły Nieudany Twór ×1 (poz. 50); Rozkwitły Nieudany Twór ×1 (poz. 50); Splątany Nieudany Twór ×1 (poz. 50); Splątany Nieudany Twór ×1 (poz. 50)
 
-*Opis przy wcześniejszym spotkaniu: Wbita Porażka, Rozkwitająca Porażka, Spleciona Porażka.*
+*Opis przy wcześniejszym spotkaniu: Przebity Nieudany Twór, Rozkwitły Nieudany Twór, Splątany Nieudany Twór.*
 
 **Spotkanie 14 · Walka z bossem** (piętro 2, sektor 0) — *Zeszlifowana Góra Serca*
 
-- **Fala 1:** Shi Sijing ×1 (poz. 55); Zwinny Najemnik Rodu Shi ×2 (poz. 53); Zwinny Najemnik Rodu Shi ×2 (poz. 53); Zwinny Najemnik Rodu Shi ×1 (poz. 53) (wsparcie); Zwinny Najemnik Rodu Shi ×1 (poz. 53) (wsparcie); Zwinny Najemnik Rodu Shi ×1 (poz. 53) (wsparcie); Zwinny Najemnik Rodu Shi ×1 (poz. 53) (wsparcie)
+- **Fala 1:** Shi Sijing ×1 (poz. 55); Zwinny najemnik Rodu Shi ×2 (poz. 53); Zwinny najemnik Rodu Shi ×2 (poz. 53); Zwinny najemnik Rodu Shi ×1 (poz. 53) (wsparcie); Zwinny najemnik Rodu Shi ×1 (poz. 53) (wsparcie); Zwinny najemnik Rodu Shi ×1 (poz. 53) (wsparcie); Zwinny najemnik Rodu Shi ×1 (poz. 53) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Zwinny Najemnik Rodu Shi.*
+*Opis przy wcześniejszym spotkaniu: Zwinny najemnik Rodu Shi.*
 
 #### Shi Sijing
 
@@ -2558,7 +2558,7 @@ Musimy znaleźć jego szczątki i przekręcić zegar...
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                    |
 | ----------------- | -------------------------------------------------------------------------------------------------------------------------- |
@@ -2570,25 +2570,25 @@ Musimy znaleźć jego szczątki i przekręcić zegar...
 
 *Opis:* Część
 
-##### Umiejętność: Styl Naładowanej Pięści (充拳流) - Konfrontacja (×2)
+##### Umiejętność: Styl Naładowanej Pięści - Zderzenie (×2)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Obuch |          7 |         +4 |      1 |    1 |
 
-##### Umiejętność: Styl Naładowanej Pięści (充拳流) - Cios Okrężny (×2)
+##### Umiejętność: Styl Naładowanej Pięści - Sierpowy (×2)
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Obuch |          4 |         +5 |      2 |    1 |
 
-##### Umiejętność: Styl Naładowanej Pięści (充拳流) - Rozbijanie
+##### Umiejętność: Styl Naładowanej Pięści - Rozbicie
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Obuch |          3 |         +4 |      3 |    1 |
 
-##### Umiejętność: Styl Naładowanej Pięści (充拳流) - Trzymanie Rytmu
+##### Umiejętność: Styl Naładowanej Pięści - Wejście w rytm
 
 | Poz. | Grzech   | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | -------------- | ---------: | ---------: | -----: | ---: |
@@ -2597,15 +2597,15 @@ Musimy znaleźć jego szczątki i przekręcić zegar...
 **Pasywki:**
 
 - **Tak się wykorzystuje zasoby ludzkie** — na Początku tury, jeżeli HP jednostki wynosi 50% lub mniej, poświęca losowego Shi Family Mercenary, by przywrócić HP równe (10% Maks. HP tej jednostki + 50% Maks. HP poświęconej jednostki), przywraca 25 SP i dochodzi do siebie z Przełamania (1 raz na turę)
-- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
-- **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
-- **Koniec Walki** — gdy Shi Sijing traci w tej walce całe HP, walka się kończy
+- **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Stała panika** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
+- **Koniec walki** — gdy Shi Sijing traci w tej walce całe HP, walka się kończy
 
 **Spotkanie 15 · Walka z Anomalią** (piętro 2, sektor 0) — *Zeszlifowana Góra Serca*
 
-- **Fala 1:** Peccatulum Obżarstwa ×1 (poz. 50); Peccatula Obżarstwa? ×1 (poz. 50); Peccatulum Pychy ×1 (poz. 50); Peccatula Pychy? ×1 (poz. 50)
+- **Fala 1:** Peccatulum Gulae ×1 (poz. 50); Peccatulum Gulae? ×1 (poz. 50); Peccatulum Superbiae ×1 (poz. 50); Peccatulum Superbiae? ×1 (poz. 50)
 
-*Opis przy wcześniejszym spotkaniu: Peccatulum Obżarstwa, Peccatula Obżarstwa?, Peccatulum Pychy, Peccatula Pychy?.*
+*Opis przy wcześniejszym spotkaniu: Peccatulum Gulae, Peccatulum Gulae?, Peccatulum Superbiae, Peccatulum Superbiae?.*
 
 **Wydarzenie** (piętro 2, sektor 0) — *Zeszlifowana Góra Serca*
 
@@ -2629,9 +2629,9 @@ Po krótkiej naradzie z Grzesznikami postanawiam położyć kres jego cierpieniu
 
 *Walka po tym wyborze:*
 
-- **Fala 1:** Wbita Porażka ×1 (poz. 50); Rozkwitająca Porażka ×1 (poz. 50); Spleciona Porażka ×1 (poz. 50)
+- **Fala 1:** Przebity Nieudany Twór ×1 (poz. 50); Rozkwitły Nieudany Twór ×1 (poz. 50); Splątany Nieudany Twór ×1 (poz. 50)
 
-*Opis przy wcześniejszym spotkaniu: Wbita Porażka, Rozkwitająca Porażka, Spleciona Porażka.*
+*Opis przy wcześniejszym spotkaniu: Przebity Nieudany Twór, Rozkwitły Nieudany Twór, Splątany Nieudany Twór.*
 
 **Ciąg dalszy wydarzenia** *(po wyborze „Karamy skazańca.”)*
 
@@ -2727,9 +2727,9 @@ Po chwili namysłu postanawiamy rozbić wszystkie słoiki w tym pokoju.
 
 *Walka po tym wyborze:*
 
-- **Fala 1:** Potwór z Dzbana z Talizmanem ×1 (poz. 53); Przybity Potwór z Dzbana ×1 (poz. 53); Spętany Potwór z Dzbana ×1 (poz. 53); Potwór z Dzbana Samotności, w Którym Pożerano się Nawzajem ×1 (poz. 53)
+- **Fala 1:** Potwór z Dzbana z Talizmanem ×1 (poz. 53); Potwór z Przybitego Dzbana ×1 (poz. 53); Potwór ze Spętanego Dzbana ×1 (poz. 53); Potwór z Dzbana Samotności, Co Pożerał i Był Pożerany ×1 (poz. 53)
 
-*Opis przy wcześniejszym spotkaniu: Potwór z Dzbana z Talizmanem, Przybity Potwór z Dzbana, Spętany Potwór z Dzbana, Potwór z Dzbana Samotności, w Którym Pożerano się Nawzajem.*
+*Opis przy wcześniejszym spotkaniu: Potwór z Dzbana z Talizmanem, Potwór z Przybitego Dzbana, Potwór ze Spętanego Dzbana, Potwór z Dzbana Samotności, Co Pożerał i Był Pożerany.*
 
 **Ciąg dalszy wydarzenia** *(po wyborze „Zaglądamy do słoika.”)*
 
@@ -2769,13 +2769,13 @@ Może przyda się w nadchodzących bitwach, więc postanawiam go zabrać.
 
 **Spotkanie 16 · Walka** (piętro 2, sektor 0) — *Z Zatopionej Nadziei*
 
-- **Fala 1:** Potwór z Dzbana z Talizmanem ×1 (poz. 51); Potwór z Dzbana z Talizmanem ×1 (poz. 51); Przybity Potwór z Dzbana ×1 (poz. 51); Spętany Potwór z Dzbana ×1 (poz. 51)
+- **Fala 1:** Potwór z Dzbana z Talizmanem ×1 (poz. 51); Potwór z Dzbana z Talizmanem ×1 (poz. 51); Potwór z Przybitego Dzbana ×1 (poz. 51); Potwór ze Spętanego Dzbana ×1 (poz. 51)
 
-*Opis przy wcześniejszym spotkaniu: Potwór z Dzbana z Talizmanem, Przybity Potwór z Dzbana, Spętany Potwór z Dzbana.*
+*Opis przy wcześniejszym spotkaniu: Potwór z Dzbana z Talizmanem, Potwór z Przybitego Dzbana, Potwór ze Spętanego Dzbana.*
 
 **Spotkanie 17 · Walka z bossem** (piętro 2, sektor 0) — *Z Zatopionej Nadziei*
 
-- **Fala 1:** Xue Pan ×1 (poz. 58); Potwór z Dzbana z Talizmanem (wariant 2) ×1 (poz. 55); Przybity Potwór z Dzbana (wariant 2) ×1 (poz. 55); Spętany Potwór z Dzbana (wariant 2) ×1 (poz. 55); Potwór z Dzbana Samotności, w Którym Pożerano się Nawzajem (wariant 2) ×1 (poz. 55); Potwór z Dzbana z Talizmanem (wariant 2) ×1 (poz. 55) (wsparcie); Przybity Potwór z Dzbana (wariant 2) ×1 (poz. 55) (wsparcie); Spętany Potwór z Dzbana (wariant 2) ×1 (poz. 55) (wsparcie)
+- **Fala 1:** Xue Pan ×1 (poz. 58); Potwór z Dzbana z Talizmanem (wariant 2) ×1 (poz. 55); Potwór z Przybitego Dzbana (wariant 2) ×1 (poz. 55); Potwór ze Spętanego Dzbana (wariant 2) ×1 (poz. 55); Potwór z Dzbana Samotności, Co Pożerał i Był Pożerany (wariant 2) ×1 (poz. 55); Potwór z Dzbana z Talizmanem (wariant 2) ×1 (poz. 55) (wsparcie); Potwór z Przybitego Dzbana (wariant 2) ×1 (poz. 55) (wsparcie); Potwór ze Spętanego Dzbana (wariant 2) ×1 (poz. 55) (wsparcie)
 
 #### Xue Pan
 
@@ -2795,7 +2795,7 @@ Może przyda się w nadchodzących bitwach, więc postanawiam go zabrać.
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                                                           |
 | ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -2807,31 +2807,31 @@ Może przyda się w nadchodzących bitwach, więc postanawiam go zabrać.
 
 *Opis:* Część
 
-##### Umiejętność: Słabeusze...
+##### Umiejętność: Słabeusze…
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Obuch |          5 |         +3 |      2 |    1 |
 
-##### Umiejętność: Gapie...
+##### Umiejętność: Tępaki…
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Obuch |          4 |         +4 |      2 |    1 |
 
-##### Umiejętność: Zabiję Cię!
+##### Umiejętność: Zabiję was!
 
 | Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Obuch |          5 |         +5 |      2 |    1 |
 
-##### Umiejętność: Wpadnij!!
+##### Umiejętność: Skaczcie!!
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Obuch |          6 |         +8 |      1 |    1 |
 
-##### Umiejętność: Ten Spektakl Warto Oglądać Wszyscy!
+##### Umiejętność: Popatrzmy jeszcze na to widowisko, co?
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
@@ -2854,7 +2854,7 @@ Może przyda się w nadchodzących bitwach, więc postanawiam go zabrać.
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                                                  |
 | ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -2866,19 +2866,19 @@ Może przyda się w nadchodzących bitwach, więc postanawiam go zabrać.
 
 *Opis:* Część
 
-##### Umiejętność: Drapanie
+##### Umiejętność: Drapnięcie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          4 |         +6 |      1 |    1 |
 
-##### Umiejętność: Dzikie Drapanie
+##### Umiejętność: Seria drapnięć
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Cięcie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Zdarcie
+##### Umiejętność: Oderwanie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -2890,7 +2890,7 @@ Może przyda się w nadchodzących bitwach, więc postanawiam go zabrać.
 | ---: | -------- | -------------- | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | obrona: kontra |          3 |         +4 |      1 |    1 |
 
-#### Przybity Potwór z Dzbana (wariant 2)
+#### Potwór z Przybitego Dzbana (wariant 2)
 
 *Wystąpienia w tej części: ×2 w 1 spotkaniu (poz. 55) · też jako wsparcie.*
 
@@ -2905,7 +2905,7 @@ Może przyda się w nadchodzących bitwach, więc postanawiam go zabrać.
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                                                  |
 | ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -2917,19 +2917,19 @@ Może przyda się w nadchodzących bitwach, więc postanawiam go zabrać.
 
 *Opis:* Część
 
-##### Umiejętność: Grzebanie Paznokciami
+##### Umiejętność: Drapanie pazurami
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          4 |         +6 |      1 |    1 |
 
-##### Umiejętność: Dzikie Rypanie
+##### Umiejętność: Seria zadrapań
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Cięcie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Oblepienie
+##### Umiejętność: Przyczepienie się
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -2941,7 +2941,7 @@ Może przyda się w nadchodzących bitwach, więc postanawiam go zabrać.
 | ---: | -------- | -------------- | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | obrona: kontra |          3 |         +4 |      1 |    1 |
 
-#### Spętany Potwór z Dzbana (wariant 2)
+#### Potwór ze Spętanego Dzbana (wariant 2)
 
 *Wystąpienia w tej części: ×2 w 1 spotkaniu (poz. 55) · też jako wsparcie.*
 
@@ -2956,7 +2956,7 @@ Może przyda się w nadchodzących bitwach, więc postanawiam go zabrać.
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                                                  |
 | ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -2968,19 +2968,19 @@ Może przyda się w nadchodzących bitwach, więc postanawiam go zabrać.
 
 *Opis:* Część
 
-##### Umiejętność: Grzebanie w Ranach
+##### Umiejętność: Rozgrzebywanie ran
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          4 |         +6 |      1 |    1 |
 
-##### Umiejętność: Dzikie Grzebanie
+##### Umiejętność: Seria rozgrzebań
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Cięcie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Grzebanie w Mięsie
+##### Umiejętność: Rozgrzebywanie ciała
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -2992,7 +2992,7 @@ Może przyda się w nadchodzących bitwach, więc postanawiam go zabrać.
 | ---: | -------- | -------------- | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | obrona: kontra |          3 |         +4 |      1 |    1 |
 
-#### Potwór z Dzbana Samotności, w Którym Pożerano się Nawzajem (wariant 2)
+#### Potwór z Dzbana Samotności, Co Pożerał i Był Pożerany (wariant 2)
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 55).*
 
@@ -3007,7 +3007,7 @@ Może przyda się w nadchodzących bitwach, więc postanawiam go zabrać.
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                                                              |
 | ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -3019,19 +3019,19 @@ Może przyda się w nadchodzących bitwach, więc postanawiam go zabrać.
 
 *Opis:* Część
 
-##### Umiejętność: Drapanie Ran
+##### Umiejętność: Drapanie ran
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          4 |         +7 |      2 |    1 |
 
-##### Umiejętność: Dzieranie Mięsa
+##### Umiejętność: Wyrywanie ciała
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Cięcie |          4 |         +4 |      1 |    1 |
 
-##### Umiejętność: Miętołenie w Samotności
+##### Umiejętność: Szamotanina w samotności
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -3045,11 +3045,11 @@ Może przyda się w nadchodzących bitwach, więc postanawiam go zabrać.
 
 **Spotkanie 18 · Walka z Anomalią** (piętro 2, sektor 0) — *Wiatr na Czubkach Palców*
 
-- **Fala 1:** Peccatula Przygnębienia?? ×1 (poz. 50); Peccatula Przygnębienia? ×1 (poz. 50); Peccatulum Przygnębienia ×1 (poz. 50); Peccatulum Przygnębienia ×1 (poz. 50)
+- **Fala 1:** Peccatulum Morositatis?? ×1 (poz. 50); Peccatulum Morositatis? ×1 (poz. 50); Peccatulum Morositatis ×1 (poz. 50); Peccatulum Morositatis ×1 (poz. 50)
 
-*Opis przy wcześniejszym spotkaniu: Peccatula Przygnębienia?, Peccatulum Przygnębienia.*
+*Opis przy wcześniejszym spotkaniu: Peccatulum Morositatis?, Peccatulum Morositatis.*
 
-#### Peccatula Przygnębienia??
+#### Peccatulum Morositatis??
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 50).*
 
@@ -3064,7 +3064,7 @@ Może przyda się w nadchodzących bitwach, więc postanawiam go zabrać.
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                                                                                      |
 | ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -3077,19 +3077,19 @@ Może przyda się w nadchodzących bitwach, więc postanawiam go zabrać.
 
 *Opis:* Część
 
-##### Umiejętność: Zderzenie Rozkładu
+##### Umiejętność: Pochłaniające zderzenie
 
 | Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Kłucie |          5 |         +6 |      1 |    1 |
 
-##### Umiejętność: Nawał Wody
+##### Umiejętność: Ulewa
 
 | Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Kłucie |          4 |         +8 |      1 |    1 |
 
-##### Umiejętność: Kaskada Przygnębienia
+##### Umiejętność: Lawina przygnębienia
 
 | Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -3103,15 +3103,15 @@ Może przyda się w nadchodzących bitwach, więc postanawiam go zabrać.
 
 **Spotkanie 19 · Walka** (piętro 2, sektor 0) — *Wiatr na Czubkach Palców*
 
-- **Fala 1:** Skryty Napastnik z Podao ×1 (poz. 52); Zwinny Napastnik z Podao ×1 (poz. 52); Wielki Napastnik z Podao ×1 (poz. 52); Wielki Napastnik z Podao ×1 (poz. 52)
+- **Fala 1:** Skryty napastnik z tasakiem ×1 (poz. 52); Zwinny napastnik z tasakiem ×1 (poz. 52); Rosły napastnik z tasakiem ×1 (poz. 52); Rosły napastnik z tasakiem ×1 (poz. 52)
 
-*Opis przy wcześniejszym spotkaniu: Skryty Napastnik z Podao, Zwinny Napastnik z Podao, Wielki Napastnik z Podao.*
+*Opis przy wcześniejszym spotkaniu: Skryty napastnik z tasakiem, Zwinny napastnik z tasakiem, Rosły napastnik z tasakiem.*
 
 **Spotkanie 20 · Walka z bossem** (piętro 2, sektor 0) — *Wiatr na Czubkach Palców*
 
-- **Fala 1:** Shi Yihua ×1 (poz. 60); Zwinny Najemnik Rodu Shi ×1 (poz. 55); Zwinny Najemnik Rodu Shi ×1 (poz. 55); Niegodziwy Mnich Obrzędu Śmierci ×1 (poz. 55); Opętany Mnich Obrzędu Śmierci ×1 (poz. 55)
+- **Fala 1:** Shi Yihua ×1 (poz. 60); Zwinny najemnik Rodu Shi ×1 (poz. 55); Zwinny najemnik Rodu Shi ×1 (poz. 55); Nikczemny Mnich Śmiertelnego Rytu ×1 (poz. 55); Opętany Mnich Śmiertelnego Rytu ×1 (poz. 55)
 
-*Opis przy wcześniejszym spotkaniu: Zwinny Najemnik Rodu Shi, Niegodziwy Mnich Obrzędu Śmierci, Opętany Mnich Obrzędu Śmierci.*
+*Opis przy wcześniejszym spotkaniu: Zwinny najemnik Rodu Shi, Nikczemny Mnich Śmiertelnego Rytu, Opętany Mnich Śmiertelnego Rytu.*
 
 #### Shi Yihua
 
@@ -3131,7 +3131,7 @@ Może przyda się w nadchodzących bitwach, więc postanawiam go zabrać.
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                                                                                          |
 | ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
@@ -3143,37 +3143,37 @@ Może przyda się w nadchodzących bitwach, więc postanawiam go zabrać.
 
 *Opis:* Część
 
-##### Umiejętność: Bierz To!
+##### Umiejętność: Masz!
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Kłucie |          4 |         +3 |      2 |    1 |
 
-##### Umiejętność: Padnij na Kolana!
+##### Umiejętność: NA KOLANA!
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |          4 |         +4 |      2 |    5 |
 
-##### Umiejętność: Popatrzcie na Siebie, Dziecinady!
+##### Umiejętność: Spójrzcie tylko na siebie!
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Kłucie |          4 |         +5 |      2 |    3 |
 
-##### Umiejętność: Znaj Swoje Miejsce!
+##### Umiejętność: Znaj swoje miejsce!
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Kłucie |          5 |         +3 |      3 |    3 |
 
-##### Umiejętność: Padnijcie Na Twarze!
+##### Umiejętność: Bij czołem!
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Kłucie |          6 |         +3 |      2 |   10 |
 
-##### Umiejętność: Dam Ci Szansę
+##### Umiejętność: Dam ci szansę
 
 | Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
@@ -3181,21 +3181,21 @@ Może przyda się w nadchodzących bitwach, więc postanawiam go zabrać.
 
 **Pasywki:**
 
-- **Pigułka… Nieśmiertelności?** — przy trafieniu Umiejętnością: przywraca HP równe 10% zadanych obrażeń (zaokrąglając w dół)
+- **Pigułka… nieśmiertelności?** — przy trafieniu Umiejętnością: przywraca HP równe 10% zadanych obrażeń (zaokrąglając w dół)
 jeżeli cel ma [Pióro z Gałką Oczową], dodatkowo przywraca HP równe (liczba [Pióro z Gałką Oczową] celu)%
-- **JESZCZE NIGDY NIE CZUŁEM SIĘ LEPIEJ!** — przy trafieniu własnym atakiem przywraca 3 SP
-- **MOJA ZEMSTA DOPIERO SIĘ ZACZYNA!** — za każdą przegraną w Starciu zyskuje 1 [Wzrost Poziomu Ataku] w następnej turze (maks. 3)
-- **Rozdarcie od Piór** — za każde 3 trafienia tym samym celem w jednej turze nakłada 1 [Wrażliwość] temu celowi w następnej turze
+- **CZUJĘ SIĘ BOSKO!** — przy trafieniu własnym atakiem przywraca 3 SP
+- **JA DOPIERO ZACZYNAM!** — za każdą przegraną w Starciu zyskuje 1 [Wzrost Poziomu Ataku] w następnej turze (maks. 3)
+- **Rany od piór** — za każde 3 trafienia tym samym celem w jednej turze nakłada 1 [Wrażliwość] temu celowi w następnej turze
 - **Szał** — Poziom Ataku +1 i Poziom Obrony -1 za każde 15% HP łącznie utracone przez jednostkę w tej walce (maks. 6)
-- **Koniec Walki** — gdy Shi Yihua traci w tej walce całe HP, walka się kończy
-- **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
-- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Koniec walki** — gdy Shi Yihua traci w tej walce całe HP, walka się kończy
+- **Stała panika** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
+- **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 **Spotkanie 21 · Walka z Anomalią** (piętro 2, sektor 0) — *Gromowy Krzyk*
 
-- **Fala 1:** Peccatula Lenistwa?? ×1 (poz. 51); Peccatula Lenistwa?? ×1 (poz. 51)
+- **Fala 1:** Peccatulum Pigritiae?? ×1 (poz. 51); Peccatulum Pigritiae?? ×1 (poz. 51)
 
-#### Peccatula Lenistwa??
+#### Peccatulum Pigritiae??
 
 *Wystąpienia w tej części: ×2 w 1 spotkaniu (poz. 51).*
 
@@ -3210,7 +3210,7 @@ jeżeli cel ma [Pióro z Gałką Oczową], dodatkowo przywraca HP równe (liczba
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                                                                                   |
 | ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -3223,19 +3223,19 @@ jeżeli cel ma [Pióro z Gałką Oczową], dodatkowo przywraca HP równe (liczba
 
 *Opis:* Część
 
-##### Umiejętność: Kamienna Kąpiel
+##### Umiejętność: Deszcz głazów
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Obuch |          4 |         +3 |      2 |    1 |
 
-##### Umiejętność: Zbieranie Kamieni
+##### Umiejętność: Zbieranie kamieni
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Obuch |          5 |         +8 |      1 |    1 |
 
-##### Umiejętność: Wzrastające Lenistwo
+##### Umiejętność: Wzbierające lenistwo
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
@@ -3271,9 +3271,9 @@ Grzesznicy i ja jesteśmy zgodni.
 
 *Walka po tym wyborze:*
 
-- **Fala 1:** Obandażowany Drewniany Manekin ×1 (poz. 53); Obandażowany Drewniany Manekin ×1 (poz. 53); Kolczasty Drewniany Manekin ×1 (poz. 53); Kolczasty Drewniany Manekin ×1 (poz. 53); Obandażowany Drewniany Manekin ×1 (poz. 53) (wsparcie); Obandażowany Drewniany Manekin ×1 (poz. 53) (wsparcie); Kolczasty Drewniany Manekin ×1 (poz. 53) (wsparcie); Kolczasty Drewniany Manekin ×1 (poz. 53) (wsparcie)
+- **Fala 1:** Obandażowany drewniany manekin ×1 (poz. 53); Obandażowany drewniany manekin ×1 (poz. 53); Kolczasty drewniany manekin ×1 (poz. 53); Kolczasty drewniany manekin ×1 (poz. 53); Obandażowany drewniany manekin ×1 (poz. 53) (wsparcie); Obandażowany drewniany manekin ×1 (poz. 53) (wsparcie); Kolczasty drewniany manekin ×1 (poz. 53) (wsparcie); Kolczasty drewniany manekin ×1 (poz. 53) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Obandażowany Drewniany Manekin, Kolczasty Drewniany Manekin.*
+*Opis przy wcześniejszym spotkaniu: Obandażowany drewniany manekin, Kolczasty drewniany manekin.*
 
 **Wybór 2:** Nie podejmujemy walki.
 
@@ -3281,9 +3281,9 @@ W tym momencie odpoczynek jest nam ważniejszy niż monety.
 
 **Spotkanie 22 · Walka** (piętro 2, sektor 0) — *Gromowy Krzyk*
 
-- **Fala 1:** Niegodziwy Mnich Obrzędu Śmierci (wariant 2) ×1 (poz. 53); Niegodziwy Mnich Obrzędu Śmierci (wariant 2) ×1 (poz. 53); Niegodziwy Mnich Obrzędu Śmierci (wariant 2) ×1 (poz. 53); Opętany Mnich Obrzędu Śmierci (wariant 2) ×1 (poz. 53); Opętany Mnich Obrzędu Śmierci (wariant 2) ×1 (poz. 53)
+- **Fala 1:** Nikczemny Mnich Śmiertelnego Rytu (wariant 2) ×1 (poz. 53); Nikczemny Mnich Śmiertelnego Rytu (wariant 2) ×1 (poz. 53); Nikczemny Mnich Śmiertelnego Rytu (wariant 2) ×1 (poz. 53); Opętany Mnich Śmiertelnego Rytu (wariant 2) ×1 (poz. 53); Opętany Mnich Śmiertelnego Rytu (wariant 2) ×1 (poz. 53)
 
-#### Niegodziwy Mnich Obrzędu Śmierci (wariant 2)
+#### Nikczemny Mnich Śmiertelnego Rytu (wariant 2)
 
 *Wystąpienia w tej części: ×5 w 2 spotkaniach (poz. 53, 54).*
 
@@ -3305,25 +3305,25 @@ Początek Tury: zyskaj 3 [Wzrost Obrażeń] i 2 [Wrażliwość]
 
 *Opis:* jednostka
 
-##### Umiejętność: Szkoła Talizmanów Ducha (符靈術) - Uderzenie Talizmanem
+##### Umiejętność: Sztuka Duchowych Talizmanów - Cios talizmanem
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          7 |         −4 |      1 |    1 |
 
-##### Umiejętność: Szkoła Talizmanów Ducha (符靈術) - Aktywacja Efektu
+##### Umiejętność: Sztuka Duchowych Talizmanów - Aktywacja
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Obuch |         10 |         −4 |      2 |    1 |
 
-##### Umiejętność: Szkoła Talizmanów Ducha (符靈術) - Lalka Obrzędu Śmierci
+##### Umiejętność: Sztuka Duchowych Talizmanów - Lalka Śmiertelnego Rytu
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Obuch |         11 |         −6 |      1 |    1 |
 
-##### Umiejętność: Szkoła Talizmanów Ducha (符靈術) - Obrona
+##### Umiejętność: Sztuka Duchowych Talizmanów - Obrona
 
 | Poz. | Grzech   | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -3331,13 +3331,13 @@ Początek Tury: zyskaj 3 [Wzrost Obrażeń] i 2 [Wrażliwość]
 
 **Pasywki:**
 
-- **Czarownik Talizmanów** — za każdym razem, gdy nakłada [Złowieszczy Talizman] wrogowi, traci 10 SP
+- **Zaklinacz talizmanów** — za każdym razem, gdy nakłada [Złowieszczy Talizman] wrogowi, traci 10 SP
 
 wobec celów z [Złowieszczy Talizman] zadaje +(0 - SP jednostki)% obrażeń (maks. 30%, min. 0%)
-- **Rozprzestrzeniające się Nieszczęście** — przy śmierci nakłada 10 [Złowieszczy Talizman] losowemu wrogowi bez [Złowieszczy Talizman]
+- **Przenoszenie nieszczęścia** — przy śmierci nakłada 10 [Złowieszczy Talizman] losowemu wrogowi bez [Złowieszczy Talizman]
 - jeżeli wszyscy wrogowie już mają [Złowieszczy Talizman], zamiast tego zmniejsza [Złowieszczy Talizman] wszystkich wrogów o 1
 
-#### Opętany Mnich Obrzędu Śmierci (wariant 2)
+#### Opętany Mnich Śmiertelnego Rytu (wariant 2)
 
 *Wystąpienia w tej części: ×5 w 2 spotkaniach (poz. 53, 54).*
 
@@ -3359,31 +3359,31 @@ Początek Tury: zyskaj 4 [Wzrost Obrażeń] i 2 [Wrażliwość]
 
 *Opis:* jednostka
 
-##### Umiejętność: Szkoła Talizmanów Ducha (符靈術) - Uderzenie Talizmanem
+##### Umiejętność: Sztuka Duchowych Talizmanów - Cios talizmanem
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          8 |         −4 |      1 |    1 |
 
-##### Umiejętność: Szkoła Talizmanów Ducha (符靈術) - Aktywacja Efektu
+##### Umiejętność: Sztuka Duchowych Talizmanów - Aktywacja
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Obuch |         11 |         −4 |      2 |    1 |
 
-##### Umiejętność: Szkoła Talizmanów Ducha (符靈術) - Egzekucja
+##### Umiejętność: Sztuka Duchowych Talizmanów - Egzekucja
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Obuch |         12 |         −4 |      3 |    1 |
 
-##### Umiejętność: Szkoła Talizmanów Ducha (符靈術) - Szpetny Wybuch
+##### Umiejętność: Sztuka Duchowych Talizmanów - Wybuch złej energii
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Obuch |         14 |         −4 |      2 |    1 |
 
-##### Umiejętność: Szkoła Talizmanów Ducha (符靈術) - Obrona
+##### Umiejętność: Sztuka Duchowych Talizmanów - Obrona
 
 | Poz. | Grzech   | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -3391,10 +3391,10 @@ Początek Tury: zyskaj 4 [Wzrost Obrażeń] i 2 [Wrażliwość]
 
 **Pasywki:**
 
-- **Biegły Czarownik Talizmanów** — za każdym razem, gdy nakłada [Złowieszczy Talizman] wrogowi, traci 10 SP
+- **Wprawny zaklinacz talizmanów** — za każdym razem, gdy nakłada [Złowieszczy Talizman] wrogowi, traci 10 SP
 
 wobec celów z [Złowieszczy Talizman] zadaje +(10 - SP jednostki)% obrażeń (maks. 50%, min. 0%)
-- **Technika Wysysania Dusz** — na Początku tury, przy HP równym 50% lub mniej, poświęca losowego Niegodziwego Mnicha Obrzędu Śmierci, by przywrócić HP równe (10% Maks. HP tej jednostki + 50% Maks. HP poświęconej jednostki), przywraca 25 SP i dochodzi do siebie z Przełamania (1 raz na turę)
+- **Technika wysysania dusz** — na Początku tury, przy HP równym 50% lub mniej, poświęca losowego Niegodziwego Mnicha Obrzędu Śmierci, by przywrócić HP równe (10% Maks. HP tej jednostki + 50% Maks. HP poświęconej jednostki), przywraca 25 SP i dochodzi do siebie z Przełamania (1 raz na turę)
 
 **Wydarzenie** (piętro 2, sektor 0) — *Płonące Pragnienie*
 
@@ -3460,11 +3460,11 @@ Pokonajmy wrogów szybko, nim Grzesznicy poniosą zbyt ciężkie straty.
 
 *Walka po tym wyborze:*
 
-- **Fala 1:** Zwinny Najemnik Rodu Shi (wariant 2) ×1 (poz. 55); Zwinny Najemnik Rodu Shi (wariant 2) ×1 (poz. 55); Doświadczony Najemnik Rodu Shi ×1 (poz. 55); Ciężki Najemnik Rodu Shi (wariant 2) ×1 (poz. 55); Ciężki Najemnik Rodu Shi (wariant 2) ×1 (poz. 55); Ciężki Najemnik Rodu Shi (wariant 2) ×1 (poz. 55) (wsparcie); Doświadczony Najemnik Rodu Shi ×1 (poz. 55) (wsparcie); Doświadczony Najemnik Rodu Shi ×1 (poz. 55) (wsparcie); Ciężki Najemnik Rodu Shi (wariant 2) ×1 (poz. 55) (wsparcie); Ciężki Najemnik Rodu Shi (wariant 2) ×1 (poz. 55) (wsparcie)
+- **Fala 1:** Zwinny najemnik Rodu Shi (wariant 2) ×1 (poz. 55); Zwinny najemnik Rodu Shi (wariant 2) ×1 (poz. 55); Wprawny najemnik Rodu Shi ×1 (poz. 55); Masywny najemnik Rodu Shi (wariant 2) ×1 (poz. 55); Masywny najemnik Rodu Shi (wariant 2) ×1 (poz. 55); Masywny najemnik Rodu Shi (wariant 2) ×1 (poz. 55) (wsparcie); Wprawny najemnik Rodu Shi ×1 (poz. 55) (wsparcie); Wprawny najemnik Rodu Shi ×1 (poz. 55) (wsparcie); Masywny najemnik Rodu Shi (wariant 2) ×1 (poz. 55) (wsparcie); Masywny najemnik Rodu Shi (wariant 2) ×1 (poz. 55) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Zwinny Najemnik Rodu Shi (wariant 2), Ciężki Najemnik Rodu Shi (wariant 2).*
+*Opis przy wcześniejszym spotkaniu: Zwinny najemnik Rodu Shi (wariant 2), Masywny najemnik Rodu Shi (wariant 2).*
 
-#### Doświadczony Najemnik Rodu Shi
+#### Wprawny najemnik Rodu Shi
 
 *Wystąpienia w tej części: ×15 w 4 spotkaniach (poz. 53, 55) · też jako wsparcie.*
 
@@ -3482,25 +3482,25 @@ Pokonajmy wrogów szybko, nim Grzesznicy poniosą zbyt ciężkie straty.
 **Efekt Niskiego Morale:** W Starciu z celami mającymi [Rozdarcie]: zyskaj +3 Licznika [Ładowanie] i 1 [Wrażliwość] (2 razy na turę)
 **Efekt Paniki:** W Starciu z celami mającymi [Rozdarcie]: zyskaj +5 Licznika [Ładowanie], 1 [Wzrost Obrażeń] i 2 [Wrażliwość] (2 razy na turę)
 
-##### Umiejętność: Styl Naładowanej Topora (充斧流) - Rozszczepienie (×2)
+##### Umiejętność: Styl Naładowanego Topora - Rozłupanie (×2)
 
 | Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Cięcie |          4 |         +7 |      1 |    1 |
 
-##### Umiejętność: Styl Naładowanej Topora (充斧流) - Owinięcie (×2)
+##### Umiejętność: Styl Naładowanego Topora - Oplecenie (×2)
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Cięcie |          4 |         +5 |      2 |    1 |
 
-##### Umiejętność: Styl Naładowanej Topora (充斧流) - Wybuch (×2)
+##### Umiejętność: Styl Naładowanego Topora - Eksplozja (×2)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Obuch |          4 |         +5 |      2 |    1 |
 
-##### Umiejętność: Styl Naładowanej Topora (充斧流) - Rytm
+##### Umiejętność: Styl Naładowanego Topora - W rytmie
 
 | Poz. | Grzech        | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | -------------- | ---------: | ---------: | -----: | ---: |
@@ -3508,10 +3508,10 @@ Pokonajmy wrogów szybko, nim Grzesznicy poniosą zbyt ciężkie straty.
 
 **Pasywki:**
 
-- **Rywalizujący Kandydat** — zadaje +10% obrażeń Hong Lu
-- **Obwody Ładowania Rodu Shi (史)** — zyskuje 1 [Ładowanie] za każde 10 Licznika [Ładowanie] łącznie zużyte przez jednostkę w tej walce
+- **Rywal do schedy rodu** — zadaje +10% obrażeń Hong Lu
+- **Obwody ładujące Rodu Shi** — zyskuje 1 [Ładowanie] za każde 10 Licznika [Ładowanie] łącznie zużyte przez jednostkę w tej walce
 na koniec tury, przy 2+ [Ładowanie], zyskuje 1 [Wzrost Mocy Starcia] w następnej turze
-- **Aktywacja Obwodów Ładowania** — zadaje +5% obrażeń za każde 6 [Rozdarcie] celu (maks. 10%)
+- **Aktywacja obwodów ładujących** — zadaje +5% obrażeń za każde 6 [Rozdarcie] celu (maks. 10%)
 - **Przeciążenie** — Koniec tury: przy 3+ [Ładowanie], zyskuje 3 [Spadek Poziomu Obrony] i 1 [Wzrost Obrażeń] w następnej turze
 
 **Wybór 2:** Użyj Karty Wstępu, by otworzyć drzwi i wyjść. Wybór odblokowany z 'Czerwoną Kartą Wstępu'
@@ -3611,9 +3611,9 @@ Bierzemy artefakt i opuszczamy pokój.
 
 **Spotkanie 23 · Walka z Anomalią** (piętro 2, sektor 0) — *Zastałe i Zgniłe*
 
-- **Fala 1:** Peccatula Lenistwa? ×1 (poz. 52); Peccatula Lenistwa? ×1 (poz. 52); Peccatulum Lenistwa ×1 (poz. 52); Peccatulum Lenistwa ×1 (poz. 52); Peccatulum Lenistwa ×1 (poz. 52)
+- **Fala 1:** Peccatulum Pigritiae? ×1 (poz. 52); Peccatulum Pigritiae? ×1 (poz. 52); Peccatulum Pigritiae ×1 (poz. 52); Peccatulum Pigritiae ×1 (poz. 52); Peccatulum Pigritiae ×1 (poz. 52)
 
-*Opis przy wcześniejszym spotkaniu: Peccatula Lenistwa?, Peccatulum Lenistwa.*
+*Opis przy wcześniejszym spotkaniu: Peccatulum Pigritiae?, Peccatulum Pigritiae.*
 
 **Wydarzenie** (piętro 2, sektor 0) — *Zastałe i Zgniłe*
 
@@ -3634,9 +3634,9 @@ Postanawiamy walczyć, jak zawsze.
 
 *Walka po tym wyborze:*
 
-- **Fala 1:** Skryty Napastnik z Podao ×1 (poz. 54); Skryty Napastnik z Podao ×1 (poz. 54); Zwinny Napastnik z Podao ×1 (poz. 54); Wielki Napastnik z Podao ×1 (poz. 54); Wielki Napastnik z Podao ×1 (poz. 54)
+- **Fala 1:** Skryty napastnik z tasakiem ×1 (poz. 54); Skryty napastnik z tasakiem ×1 (poz. 54); Zwinny napastnik z tasakiem ×1 (poz. 54); Rosły napastnik z tasakiem ×1 (poz. 54); Rosły napastnik z tasakiem ×1 (poz. 54)
 
-*Opis przy wcześniejszym spotkaniu: Skryty Napastnik z Podao, Zwinny Napastnik z Podao, Wielki Napastnik z Podao.*
+*Opis przy wcześniejszym spotkaniu: Skryty napastnik z tasakiem, Zwinny napastnik z tasakiem, Rosły napastnik z tasakiem.*
 
 **Wybór 2:** Stawiamy zakład. Wybór odblokowany przy posiadaniu 5 lub więcej monet
 
@@ -3689,9 +3689,9 @@ Grzesznicy komentują moją decyzję, po czym ruszają na przeciwnego kandydata.
 
 *Walka po tym wyborze:*
 
-- **Fala 1:** Skryty Napastnik z Podao ×1 (poz. 54); Skryty Napastnik z Podao ×1 (poz. 54); Zwinny Napastnik z Podao ×1 (poz. 54); Wielki Napastnik z Podao ×1 (poz. 54); Wielki Napastnik z Podao ×1 (poz. 54)
+- **Fala 1:** Skryty napastnik z tasakiem ×1 (poz. 54); Skryty napastnik z tasakiem ×1 (poz. 54); Zwinny napastnik z tasakiem ×1 (poz. 54); Rosły napastnik z tasakiem ×1 (poz. 54); Rosły napastnik z tasakiem ×1 (poz. 54)
 
-*Opis przy wcześniejszym spotkaniu: Skryty Napastnik z Podao, Zwinny Napastnik z Podao, Wielki Napastnik z Podao.*
+*Opis przy wcześniejszym spotkaniu: Skryty napastnik z tasakiem, Zwinny napastnik z tasakiem, Rosły napastnik z tasakiem.*
 
 **Wybór 2:** Wycofujemy się.
 
@@ -3701,28 +3701,28 @@ Zostawiamy monety i oddalamy się, choć niezbyt chętnie.
 
 **Spotkanie 24 · Walka** (piętro 2, sektor 0) — *Ten, Który Wstąpi ku Niebiosom*
 
-- **Fala 1:** Niegodziwy Mnich Obrzędu Śmierci (wariant 2) ×1 (poz. 54); Niegodziwy Mnich Obrzędu Śmierci (wariant 2) ×1 (poz. 54); Opętany Mnich Obrzędu Śmierci (wariant 2) ×1 (poz. 54); Opętany Mnich Obrzędu Śmierci (wariant 2) ×1 (poz. 54); Opętany Mnich Obrzędu Śmierci (wariant 2) ×1 (poz. 54)
+- **Fala 1:** Nikczemny Mnich Śmiertelnego Rytu (wariant 2) ×1 (poz. 54); Nikczemny Mnich Śmiertelnego Rytu (wariant 2) ×1 (poz. 54); Opętany Mnich Śmiertelnego Rytu (wariant 2) ×1 (poz. 54); Opętany Mnich Śmiertelnego Rytu (wariant 2) ×1 (poz. 54); Opętany Mnich Śmiertelnego Rytu (wariant 2) ×1 (poz. 54)
 
-*Opis przy wcześniejszym spotkaniu: Niegodziwy Mnich Obrzędu Śmierci (wariant 2), Opętany Mnich Obrzędu Śmierci (wariant 2).*
+*Opis przy wcześniejszym spotkaniu: Nikczemny Mnich Śmiertelnego Rytu (wariant 2), Opętany Mnich Śmiertelnego Rytu (wariant 2).*
 
 **Spotkanie 25 · Walka** (piętro 2, sektor 0) — *Ten, Który Wstąpi ku Niebiosom*
 
-- **Fala 1:** Skryty Napastnik z Podao ×1 (poz. 54); Zwinny Napastnik z Podao ×1 (poz. 54); Wielki Napastnik z Podao ×1 (poz. 54); Wielki Napastnik z Podao ×1 (poz. 54); Wielki Napastnik z Podao ×1 (poz. 54)
+- **Fala 1:** Skryty napastnik z tasakiem ×1 (poz. 54); Zwinny napastnik z tasakiem ×1 (poz. 54); Rosły napastnik z tasakiem ×1 (poz. 54); Rosły napastnik z tasakiem ×1 (poz. 54); Rosły napastnik z tasakiem ×1 (poz. 54)
 
-*Opis przy wcześniejszym spotkaniu: Skryty Napastnik z Podao, Zwinny Napastnik z Podao, Wielki Napastnik z Podao.*
+*Opis przy wcześniejszym spotkaniu: Skryty napastnik z tasakiem, Zwinny napastnik z tasakiem, Rosły napastnik z tasakiem.*
 
 **Spotkanie 26 · Walka** (piętro 2, sektor 0) — *Ten, Który Wstąpi ku Niebiosom*
 
-- **Fala 1:** Zwinny Najemnik Rodu Shi (wariant 2) ×1 (poz. 55); Zwinny Najemnik Rodu Shi (wariant 2) ×1 (poz. 55); Doświadczony Najemnik Rodu Shi ×1 (poz. 55); Ciężki Najemnik Rodu Shi (wariant 2) ×1 (poz. 55); Ciężki Najemnik Rodu Shi (wariant 2) ×1 (poz. 55); Zwinny Najemnik Rodu Shi (wariant 2) ×1 (poz. 55) (wsparcie); Zwinny Najemnik Rodu Shi (wariant 2) ×1 (poz. 55) (wsparcie); Doświadczony Najemnik Rodu Shi ×1 (poz. 55) (wsparcie); Ciężki Najemnik Rodu Shi (wariant 2) ×1 (poz. 55) (wsparcie); Ciężki Najemnik Rodu Shi (wariant 2) ×1 (poz. 55) (wsparcie)
+- **Fala 1:** Zwinny najemnik Rodu Shi (wariant 2) ×1 (poz. 55); Zwinny najemnik Rodu Shi (wariant 2) ×1 (poz. 55); Wprawny najemnik Rodu Shi ×1 (poz. 55); Masywny najemnik Rodu Shi (wariant 2) ×1 (poz. 55); Masywny najemnik Rodu Shi (wariant 2) ×1 (poz. 55); Zwinny najemnik Rodu Shi (wariant 2) ×1 (poz. 55) (wsparcie); Zwinny najemnik Rodu Shi (wariant 2) ×1 (poz. 55) (wsparcie); Wprawny najemnik Rodu Shi ×1 (poz. 55) (wsparcie); Masywny najemnik Rodu Shi (wariant 2) ×1 (poz. 55) (wsparcie); Masywny najemnik Rodu Shi (wariant 2) ×1 (poz. 55) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Zwinny Najemnik Rodu Shi (wariant 2), Doświadczony Najemnik Rodu Shi, Ciężki Najemnik Rodu Shi (wariant 2).*
+*Opis przy wcześniejszym spotkaniu: Zwinny najemnik Rodu Shi (wariant 2), Wprawny najemnik Rodu Shi, Masywny najemnik Rodu Shi (wariant 2).*
 
 **Spotkanie 27 · Walka z bossem** (piętro 2, sektor 0) — *Czego Najbardziej Potrzebuje Hongyuan*
 
-- **Fala 1:** Wataha Heishou - Mao: Lekki Cios ×2 (poz. 60); Wataha Heishou - Mao: Mroczny Cios ×2 (poz. 60)
-- **Fala 2:** Jia Qiu ×1 (poz. 90); Zilu ×1 (poz. 75); Jia Qiu (wariant 2) ×1 (poz. 90) (wsparcie); Wataha Heishou - Mao: Lekki Cios ×1 (poz. 60) (wsparcie); Wataha Heishou - Mao: Mroczny Cios ×1 (poz. 60) (wsparcie); Zilu (wariant 2) ×1 (poz. 75) (wsparcie)
+- **Fala 1:** Wataha Heishou - Gałąź Mao : Cios Pióra ×2 (poz. 60); Wataha Heishou - Gałąź Mao : Cios Mroku ×2 (poz. 60)
+- **Fala 2:** Jia Qiu ×1 (poz. 90); Zilu ×1 (poz. 75); Jia Qiu (wariant 2) ×1 (poz. 90) (wsparcie); Wataha Heishou - Gałąź Mao : Cios Pióra ×1 (poz. 60) (wsparcie); Wataha Heishou - Gałąź Mao : Cios Mroku ×1 (poz. 60) (wsparcie); Zilu (wariant 2) ×1 (poz. 75) (wsparcie)
 
-#### Wataha Heishou - Mao: Lekki Cios
+#### Wataha Heishou - Gałąź Mao : Cios Pióra
 
 *Wystąpienia w tej części: ×3 w 1 spotkaniu (poz. 60) · też jako wsparcie.*
 
@@ -3742,7 +3742,7 @@ Zostawiamy monety i oddalamy się, choć niezbyt chętnie.
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                            |
 | ----------------- | ------------------------------------------------------------------ |
@@ -3754,25 +3754,25 @@ Zostawiamy monety i oddalamy się, choć niezbyt chętnie.
 
 *Opis:* Część
 
-##### Umiejętność: Niespodziewane Uderzenie (×5)
+##### Umiejętność: Zaskakujący cios (×5)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          4 |         +7 |      1 |    1 |
 
-##### Umiejętność: Powstrzymanie (×4)
+##### Umiejętność: Tłumienie (×4)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Cięcie |          4 |         +5 |      2 |    1 |
 
-##### Umiejętność: Strzał Piór (×3)
+##### Umiejętność: Szybki cios (×3)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Cięcie |          4 |         +4 |      3 |    1 |
 
-##### Umiejętność: Zamachnięcie
+##### Umiejętność: Przygotowanie
 
 | Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
@@ -3783,7 +3783,7 @@ Zostawiamy monety i oddalamy się, choć niezbyt chętnie.
 - **Próba Jia Qiu** — Początek 1. tury: zyskuje [Skryta Krwiożerczość]
 kończy walkę, gdy Hong Lu ginie
 
-#### Wataha Heishou - Mao: Mroczny Cios
+#### Wataha Heishou - Gałąź Mao : Cios Mroku
 
 *Wystąpienia w tej części: ×3 w 1 spotkaniu (poz. 60) · też jako wsparcie.*
 
@@ -3803,7 +3803,7 @@ kończy walkę, gdy Hong Lu ginie
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                            |
 | ----------------- | ------------------------------------------------------------------ |
@@ -3821,19 +3821,19 @@ kończy walkę, gdy Hong Lu ginie
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          4 |         +7 |      1 |    1 |
 
-##### Umiejętność: Przytłoczenie (×4)
+##### Umiejętność: Zdominowanie (×4)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Cięcie |          4 |         +5 |      2 |    1 |
 
-##### Umiejętność: Cios z Cienia (×3)
+##### Umiejętność: Cios z cienia (×3)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Cięcie |          4 |         +4 |      3 |    1 |
 
-##### Umiejętność: Zamachnięcie
+##### Umiejętność: Przygotowanie
 
 | Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
@@ -3862,7 +3862,7 @@ kończy walkę, gdy Hong Lu ginie
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                            |
 | ----------------- | ---------------------------------------------------------------------------------------------------------------------------------- |
@@ -3874,19 +3874,19 @@ kończy walkę, gdy Hong Lu ginie
 
 *Opis:* Część
 
-##### Umiejętność: Pytanie (問)
+##### Umiejętność: Pytanie
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Obuch |          4 |         +7 |      1 |    1 |
 
-##### Umiejętność: Odpowiedź (答)
+##### Umiejętność: Odpowiedź
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Obuch |          3 |         +8 |      1 |    1 |
 
-##### Umiejętność: Nie Działaj Niewłaściwie (非禮勿動)
+##### Umiejętność: Nie działaj wbrew przyzwoitości
 
 | Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
@@ -3898,25 +3898,25 @@ kończy walkę, gdy Hong Lu ginie
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Neutral | obrona: unik |          4 |        +10 |      1 |    1 |
 
-##### Umiejętność: Gromobójcze Miażdżenie
+##### Umiejętność: Uderzenie gromu
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Obuch |          4 |         +8 |      1 |    1 |
 
-##### Umiejętność: Ścinaj, Mao
+##### Umiejętność: Tnij, Mao
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Obuch |          4 |         +6 |      2 |    1 |
 
-##### Umiejętność: Muszę Was Napierać Mocniej
+##### Umiejętność: Muszę cię jeszcze przycisnąć
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Obuch |          5 |         +5 |      4 |    1 |
 
-##### Umiejętność: Nie Mieszajcie Się
+##### Umiejętność: Nie wtrącaj się
 
 | Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
@@ -3925,12 +3925,12 @@ kończy walkę, gdy Hong Lu ginie
 **Pasywki:**
 
 - **Rozkwitłe E.G.O::Érlì** — Początek 1. tury: przywraca 30 SP i zyskuje [Iskra Oczekiwania]
-- **Usłuchaj, Zilu** — przy 85% HP przybiera nowy wzorzec
+- **Zilu, słuchaj** — przy 85% HP przybiera nowy wzorzec
 przy 60% HP przechodzi do nowej Fazy
 - **Tu kończy się twoja droga** — kończy walkę, gdy Hong Lu ginie
-- **Nieskończona Pieśń Erudycji** — Koniec ataku: przywraca 5 SP za każdy Deathrite celu
+- **Niekończąca się pieśń nauki** — Koniec ataku: przywraca 5 SP za każdy Deathrite celu
 przy trafieniu, gdy uruchamia się Deathrite celu, przywraca 3 SP za każdy uruchomiony Deathrite
-- **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
+- **Stała panika** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
 
 #### Zilu
 
@@ -3950,7 +3950,7 @@ przy trafieniu, gdy uruchamia się Deathrite celu, przywraca 3 SP za każdy uruc
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                  |
 | ----------------- | ------------------------ |
@@ -3962,49 +3962,49 @@ przy trafieniu, gdy uruchamia się Deathrite celu, przywraca 3 SP za każdy uruc
 
 *Opis:* Część
 
-##### Umiejętność: Niespodziewane Uderzenie
+##### Umiejętność: Zaskakujący cios
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          4 |         +7 |      1 |    1 |
 
-##### Umiejętność: Zabójcze Wiercenie
+##### Umiejętność: Zabójcze pchnięcie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Cięcie |          5 |         +6 |      1 |    1 |
 
-##### Umiejętność: Uderzenie Grawerem
+##### Umiejętność: Wyryty cios
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Cięcie |          5 |         +5 |      2 |    1 |
 
-##### Umiejętność: Klątwna Klinga Rzeźnika - Skok w Mig
+##### Umiejętność: Rzeźnicze ostrze klątwy - Błyskawiczny krok
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          5 |         +4 |      3 |    1 |
 
-##### Umiejętność: Klętwopis
+##### Umiejętność: Wyryta klątwa
 
 | Poz. | Grzech   | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | -------------- | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | obrona: kontra |          5 |         +4 |      3 |    1 |
 
-##### Umiejętność: Częściowe Uwolnienie Złotej Pieczęci: \<Klinga Gwiazdy Tianjiu>
+##### Umiejętność: Częściowe zdjęcie pieczęci: \<Ostrze Gwiazdy Dociekań Niebios>
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          4 |         +6 |      3 |    1 |
 
-##### Umiejętność: Ochrona Zwinnych Stóp
+##### Umiejętność: Błyskawiczna osłona
 
 | Poz. | Grzech   | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | obrona: blok |          4 |        +10 |      1 |    1 |
 
-##### Umiejętność: Wyższy Heishou - Technika Mao: Objawienie Morza Chmur
+##### Umiejętność: Sekretna technika Gałęzi Mao Heishou: Objawienie Morza Chmur
 
 | Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
@@ -4012,11 +4012,11 @@ przy trafieniu, gdy uruchamia się Deathrite celu, przywraca 3 SP za każdy uruc
 
 **Pasywki:**
 
-- **Promieniowanie Shin (心)** — Początek 1. tury: przywraca 30 SP
+- **Promieniowanie Shin** — Początek 1. tury: przywraca 30 SP
 przy 85% HP przybiera nowy wzorzec
 na Początku tury przy 60% HP lub mniej zyskuje 500 Tarczy
 - po uruchomieniu tego efektu HP jednostki nie spada poniżej 1
-- **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
+- **Stała panika** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
 
 #### Jia Qiu (wariant 2)
 
@@ -4036,7 +4036,7 @@ na Początku tury przy 60% HP lub mniej zyskuje 500 Tarczy
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                            |
 | ----------------- | ---------------------------------------------------------------------------------------------------------------------------------- |
@@ -4048,61 +4048,61 @@ na Początku tury przy 60% HP lub mniej zyskuje 500 Tarczy
 
 *Opis:* Część
 
-##### Umiejętność: Zapytam Jeszcze Raz
+##### Umiejętność: Zapytam ponownie
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Obuch |          4 |         +7 |      1 |    1 |
 
-##### Umiejętność: Nie Działaj Niewłaściwie (非禮勿動)
+##### Umiejętność: Nie działaj wbrew przyzwoitości
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Obuch |          4 |         +4 |      2 |    1 |
 
-##### Umiejętność: Nie Wypada Się Wtrącać
+##### Umiejętność: Nie wtrącaj się
 
 | Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Obuch |          4 |         +4 |      2 |    1 |
 
-##### Umiejętność: Gromobójcze Miażdżenie - Fala (波)
+##### Umiejętność: Uderzenie gromu - Fala
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Obuch |          7 |        +13 |      1 |    3 |
 
-##### Umiejętność: Heishou - Połączony Cios Mao - Burza Ostrzy
+##### Umiejętność: Heishou Mao: Połączony atak - Burza ostrzy
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Obuch |          3 |         +3 |      4 |    1 |
 
-##### Umiejętność: Usłuchaj, Zilu
+##### Umiejętność: Zilu, słuchaj
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Obuch |          4 |         +3 |      4 |    1 |
 
-##### Umiejętność: Powódź Obrzędu Śmierci
+##### Umiejętność: Nawałnica Śmiertelnego Rytu
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Obuch |          7 |        +13 |      1 |    1 |
 
-##### Umiejętność: Odpowiedz Mi, Jia Baoyu
+##### Umiejętność: Odpowiedz, Jia Baoyu
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          3 |         +2 |      4 |    1 |
 
-##### Umiejętność: Gwiazda Tiangan - Forma (格)
+##### Umiejętność: Gwiazda Tiangang - Forma
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Obuch |          5 |         +8 |      4 |    7 |
 
-##### Umiejętność: Jak Rycząca Burza
+##### Umiejętność: Zamiataj i nacieraj
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
@@ -4111,14 +4111,14 @@ na Początku tury przy 60% HP lub mniej zyskuje 500 Tarczy
 **Pasywki:**
 
 - **Tu kończy się twoja droga** — kończy walkę, gdy Hong Lu ginie
-- **Nieskończona Pieśń Erudycji** — Koniec ataku: przywraca 5 SP za każdy Deathrite celu
+- **Niekończąca się pieśń nauki** — Koniec ataku: przywraca 5 SP za każdy Deathrite celu
 przy trafieniu, gdy uruchamia się Deathrite celu, przywraca 3 SP za każdy uruchomiony Deathrite
 - **Rozkwitłe E.G.O::Érlì** — Początek 1. tury: zyskuje [Iskra Oczekiwania]
-- **Skupienie** — rozpoczyna walkę z połową Siły i Licznika efektów [Rozdarcie], [Podpalenie], [Zatonięcie], [Wstrząs] i [Krwawienie], jakie ta jednostka miała na początku tej Fazy.
-- **Wciąż czekam na twoją odpowiedź.** — na każdym Początku tury Korpus i Części zyskują 900 Tarczy.
+- **Okrzyk bojowy** — rozpoczyna walkę z połową Siły i Licznika efektów [Rozdarcie], [Podpalenie], [Zatonięcie], [Wstrząs] i [Krwawienie], jakie ta jednostka miała na początku tej Fazy.
+- **Wciąż nie usłyszałem odpowiedzi.** — na każdym Początku tury Korpus i Części zyskują 900 Tarczy.
 - o 300 mniej za każdy [Dialogi] Hong Lu
 - jeżeli Hong Lu ma 3+ [Dialogi], ta jednostka nie zyskuje Tarczy do końca walki
-- **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
+- **Stała panika** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
 
 #### Zilu (wariant 2)
 
@@ -4138,7 +4138,7 @@ przy trafieniu, gdy uruchamia się Deathrite celu, przywraca 3 SP za każdy uruc
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                  |
 | ----------------- | ------------------------ |
@@ -4150,49 +4150,49 @@ przy trafieniu, gdy uruchamia się Deathrite celu, przywraca 3 SP za każdy uruc
 
 *Opis:* Część
 
-##### Umiejętność: Niespodziewane Uderzenie
+##### Umiejętność: Zaskakujący cios
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          4 |         +7 |      1 |    1 |
 
-##### Umiejętność: Zabójcze Wiercenie
+##### Umiejętność: Zabójcze pchnięcie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Cięcie |          5 |         +6 |      1 |    1 |
 
-##### Umiejętność: Uderzenie Grawerem
+##### Umiejętność: Wyryty cios
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Cięcie |          5 |         +5 |      2 |    1 |
 
-##### Umiejętność: Klątwna Klinga Rzeźnika - Skok w Mig
+##### Umiejętność: Rzeźnicze ostrze klątwy - Błyskawiczny krok
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          5 |         +4 |      3 |    1 |
 
-##### Umiejętność: Klętwopis
+##### Umiejętność: Wyryta klątwa
 
 | Poz. | Grzech   | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | -------------- | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | obrona: kontra |          5 |         +4 |      3 |    1 |
 
-##### Umiejętność: Częściowe Uwolnienie Złotej Pieczęci: \<Klinga Gwiazdy Tianjiu>
+##### Umiejętność: Częściowe zdjęcie pieczęci: \<Ostrze Gwiazdy Dociekań Niebios>
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          4 |         +6 |      3 |    1 |
 
-##### Umiejętność: Ochrona Zwinnych Stóp
+##### Umiejętność: Błyskawiczna osłona
 
 | Poz. | Grzech   | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | obrona: blok |          4 |        +10 |      1 |    1 |
 
-##### Umiejętność: Wyższy Heishou - Technika Mao: Objawienie Morza Chmur
+##### Umiejętność: Sekretna technika Gałęzi Mao Heishou: Objawienie Morza Chmur
 
 | Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
@@ -4200,14 +4200,14 @@ przy trafieniu, gdy uruchamia się Deathrite celu, przywraca 3 SP za każdy uruc
 
 **Pasywki:**
 
-- **Mój Panie** — na Początku tury przywraca 30 SP
+- **Mój panie** — na Początku tury przywraca 30 SP
 na Początku tury zyskuje do 500 Tarczy
 - HP jednostki nie spada poniżej 1
-- **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
+- **Stała panika** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
 
 ## Pula Canto VIII · część 2 (`a1c8p2`) — jednostki bez przypisanego etapu
 
-#### Skryty Napastnik z Podao
+#### Skryty napastnik z tasakiem
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -4233,13 +4233,13 @@ na Początku tury zyskuje do 500 Tarczy
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Cięcie |          5 |         +7 |      1 |    1 |
 
-##### Umiejętność: Docisk
+##### Umiejętność: Spychanie
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Cięcie |          5 |         +4 |      2 |    1 |
 
-##### Umiejętność: Egzekucja Pękniętego Obrazu
+##### Umiejętność: Egzekucja rozbitego obrazu
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -4253,13 +4253,13 @@ na Początku tury zyskuje do 500 Tarczy
 
 **Pasywki:**
 
-- **Otrzymane Obrażenia** — przy otrzymaniu trafienia podczas fazy walki: +10% obrażeń w tej turze
+- **Dotychczasowe obrażenia** — przy otrzymaniu trafienia podczas fazy walki: +10% obrażeń w tej turze
 przy otrzymaniu trafienia podczas fazy walki: po wygranej w Starciu +20% obrażeń
 - **Cel - Jia Baoyu** — priorytet: Hong Lu
-- **Skupienie na Celu** — przy 70%+ HP: na koniec tury, jeżeli nie trafiła Hong Lu Umiejętnością, zyskuje 1 [Spadek Mocy Ataku] w następnej turze
+- **Wyostrzający się cel** — przy 70%+ HP: na koniec tury, jeżeli nie trafiła Hong Lu Umiejętnością, zyskuje 1 [Spadek Mocy Ataku] w następnej turze
 poniżej 70% HP: na koniec tury, jeżeli nie trafiła Hong Lu Umiejętnością, nakłada w następnej turze o 1 więcej Siły [Krwawienie] i Licznika [Krwawienie]
 
-#### Zwinny Napastnik z Podao
+#### Zwinny napastnik z tasakiem
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -4279,19 +4279,19 @@ poniżej 70% HP: na koniec tury, jeżeli nie trafiła Hong Lu Umiejętnością, 
 
 *Opis:* jednostka
 
-##### Umiejętność: Zamiatanie
+##### Umiejętność: Zmiecenie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Cięcie |          5 |         +7 |      1 |    1 |
 
-##### Umiejętność: Przyściganie
+##### Umiejętność: Przyparcie do muru
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Cięcie |          5 |         +4 |      2 |    1 |
 
-##### Umiejętność: Utylizacja Pękniętego Obrazu
+##### Umiejętność: Usunięcie rozbitego obrazu
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -4305,13 +4305,13 @@ poniżej 70% HP: na koniec tury, jeżeli nie trafiła Hong Lu Umiejętnością, 
 
 **Pasywki:**
 
-- **Otrzymane Obrażenia** — przy otrzymaniu trafienia podczas fazy walki: +10% obrażeń w tej turze
+- **Dotychczasowe obrażenia** — przy otrzymaniu trafienia podczas fazy walki: +10% obrażeń w tej turze
 przy otrzymaniu trafienia podczas fazy walki: po wygranej w Starciu +20% obrażeń
 - **Cel - Jia Baoyu** — priorytet: Hong Lu
-- **Skupienie na Celu** — przy 70%+ HP: na koniec tury, jeżeli nie trafiła Hong Lu Umiejętnością, zyskuje 1 [Spadek Mocy Ataku] w następnej turze
+- **Wyostrzający się cel** — przy 70%+ HP: na koniec tury, jeżeli nie trafiła Hong Lu Umiejętnością, zyskuje 1 [Spadek Mocy Ataku] w następnej turze
 poniżej 70% HP: na koniec tury, jeżeli nie trafiła Hong Lu Umiejętnością, nakłada w następnej turze o 1 więcej Siły [Krwawienie] i Licznika [Krwawienie]
 
-#### Wielki Napastnik z Podao
+#### Rosły napastnik z tasakiem
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -4331,25 +4331,25 @@ poniżej 70% HP: na koniec tury, jeżeli nie trafiła Hong Lu Umiejętnością, 
 
 *Opis:* jednostka
 
-##### Umiejętność: Odbijające Cięcie
+##### Umiejętność: Cięcie z odparowania
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Cięcie |          4 |         +7 |      1 |    1 |
 
-##### Umiejętność: Cięcie z Dociskiem
+##### Umiejętność: Cięcie spychające
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Cięcie |          6 |         +4 |      2 |    1 |
 
-##### Umiejętność: Cięcie Fal
+##### Umiejętność: Cięcie falą
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Cięcie |          6 |         +3 |      4 |    1 |
 
-##### Umiejętność: Ukojenie Zagubionego Wierzchowca
+##### Umiejętność: Uspokojenie spłoszonego rumaka
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -4363,16 +4363,16 @@ poniżej 70% HP: na koniec tury, jeżeli nie trafiła Hong Lu Umiejętnością, 
 
 **Pasywki:**
 
-- **Otrzymane Obrażenia** — przy otrzymaniu trafienia podczas fazy walki: +10% obrażeń w tej turze
+- **Dotychczasowe obrażenia** — przy otrzymaniu trafienia podczas fazy walki: +10% obrażeń w tej turze
 przy otrzymaniu trafienia podczas fazy walki: po wygranej w Starciu +20% obrażeń
 - **Cel - Jia Baoyu** — priorytet: Hong Lu
-- **Postęp Misji** — zadaje +0.5% obrażeń za każde 1% brakującego HP jednostki (maks. 50%)
-- **Namierzanie Celu** — przy 70%+ HP: na koniec tury, jeżeli nie trafiła Hong Lu Umiejętnością, zyskuje 1 [Spadek Mocy Ataku] w następnej turze
+- **Wykonywanie zadania** — zadaje +0.5% obrażeń za każde 1% brakującego HP jednostki (maks. 50%)
+- **Coraz wyraźniejszy cel** — przy 70%+ HP: na koniec tury, jeżeli nie trafiła Hong Lu Umiejętnością, zyskuje 1 [Spadek Mocy Ataku] w następnej turze
 poniżej 70% HP: na koniec tury, jeżeli nie trafiła Hong Lu Umiejętnością, zyskuje 1 [Wzrost Mocy Ataku] w następnej turze
 - nakłada w następnej turze o 1 więcej Siły [Krwawienie] i Licznika [Krwawienie]
-- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
-#### Niegodziwy Mnich Obrzędu Śmierci
+#### Nikczemny Mnich Śmiertelnego Rytu
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -4394,25 +4394,25 @@ Początek Tury: zyskaj 3 [Wzrost Obrażeń] i 2 [Wrażliwość]
 
 *Opis:* jednostka
 
-##### Umiejętność: Szkoła Talizmanów Ducha (符靈術) - Uderzenie Talizmanem
+##### Umiejętność: Sztuka Duchowych Talizmanów - Cios talizmanem
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          7 |         −4 |      1 |    1 |
 
-##### Umiejętność: Szkoła Talizmanów Ducha (符靈術) - Aktywacja Efektu
+##### Umiejętność: Sztuka Duchowych Talizmanów - Aktywacja
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Obuch |         10 |         −4 |      2 |    1 |
 
-##### Umiejętność: Szkoła Talizmanów Ducha (符靈術) - Lalka Obrzędu Śmierci
+##### Umiejętność: Sztuka Duchowych Talizmanów - Lalka Śmiertelnego Rytu
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Obuch |         11 |         −6 |      1 |    1 |
 
-##### Umiejętność: Szkoła Talizmanów Ducha (符靈術) - Obrona
+##### Umiejętność: Sztuka Duchowych Talizmanów - Obrona
 
 | Poz. | Grzech   | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -4420,13 +4420,13 @@ Początek Tury: zyskaj 3 [Wzrost Obrażeń] i 2 [Wrażliwość]
 
 **Pasywki:**
 
-- **Czarownik Talizmanów** — za każdym razem, gdy nakłada [Złowieszczy Talizman] wrogowi, traci 10 SP
+- **Zaklinacz talizmanów** — za każdym razem, gdy nakłada [Złowieszczy Talizman] wrogowi, traci 10 SP
 
 wobec celów z [Złowieszczy Talizman] zadaje +(0 - SP jednostki)% obrażeń (maks. 30%, min. 0%)
-- **Rozprzestrzeniające się Nieszczęście** — przy śmierci nakłada 10 [Złowieszczy Talizman] losowemu wrogowi bez [Złowieszczy Talizman]
+- **Przenoszenie nieszczęścia** — przy śmierci nakłada 10 [Złowieszczy Talizman] losowemu wrogowi bez [Złowieszczy Talizman]
 - jeżeli wszyscy wrogowie już mają [Złowieszczy Talizman], zamiast tego zmniejsza [Złowieszczy Talizman] wszystkich wrogów o 1
 
-#### Opętany Mnich Obrzędu Śmierci
+#### Opętany Mnich Śmiertelnego Rytu
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -4448,31 +4448,31 @@ Początek Tury: zyskaj 4 [Wzrost Obrażeń] i 2 [Wrażliwość]
 
 *Opis:* jednostka
 
-##### Umiejętność: Szkoła Talizmanów Ducha (符靈術) - Uderzenie Talizmanem
+##### Umiejętność: Sztuka Duchowych Talizmanów - Cios talizmanem
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          8 |         −4 |      1 |    1 |
 
-##### Umiejętność: Szkoła Talizmanów Ducha (符靈術) - Aktywacja Efektu
+##### Umiejętność: Sztuka Duchowych Talizmanów - Aktywacja
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Obuch |         11 |         −4 |      2 |    1 |
 
-##### Umiejętność: Szkoła Talizmanów Ducha (符靈術) - Egzekucja
+##### Umiejętność: Sztuka Duchowych Talizmanów - Egzekucja
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Obuch |         12 |         −4 |      3 |    1 |
 
-##### Umiejętność: Szkoła Talizmanów Ducha (符靈術) - Szpetny Wybuch
+##### Umiejętność: Sztuka Duchowych Talizmanów - Wybuch złej energii
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Obuch |         14 |         −4 |      2 |    1 |
 
-##### Umiejętność: Szkoła Talizmanów Ducha (符靈術) - Obrona
+##### Umiejętność: Sztuka Duchowych Talizmanów - Obrona
 
 | Poz. | Grzech   | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -4480,62 +4480,12 @@ Początek Tury: zyskaj 4 [Wzrost Obrażeń] i 2 [Wrażliwość]
 
 **Pasywki:**
 
-- **Biegły Czarownik Talizmanów** — za każdym razem, gdy nakłada [Złowieszczy Talizman] wrogowi, traci 10 SP
+- **Wprawny zaklinacz talizmanów** — za każdym razem, gdy nakłada [Złowieszczy Talizman] wrogowi, traci 10 SP
 
 wobec celów z [Złowieszczy Talizman] zadaje +(10 - SP jednostki)% obrażeń (maks. 50%, min. 0%)
-- **Technika Wysysania Dusz** — na Początku tury, przy HP równym 50% lub mniej, poświęca losowego Niegodziwego Mnicha Obrzędu Śmierci, by przywrócić HP równe (10% Maks. HP tej jednostki + 50% Maks. HP poświęconej jednostki), przywraca 25 SP i dochodzi do siebie z Przełamania (1 raz na turę)
+- **Technika wysysania dusz** — na Początku tury, przy HP równym 50% lub mniej, poświęca losowego Niegodziwego Mnicha Obrzędu Śmierci, by przywrócić HP równe (10% Maks. HP tej jednostki + 50% Maks. HP poświęconej jednostki), przywraca 25 SP i dochodzi do siebie z Przełamania (1 raz na turę)
 
-#### Zwinny Najemnik Rodu Shi
-
-*Wystąpienia: ×0 (poz. —).*
-
-| Parametr          | Wartość                                                                          |
-| ----------------- | -------------------------------------------------------------------------------- |
-| Poziom            | 2                                                                                |
-| HP                | 70 (+2,38 za poziom)                                                             |
-| Szybkość          | 1–3                                                                              |
-| Sloty akcji       | start: 1/2/2/2 · maks. 2                                                         |
-| Progi przełamania | 60% / 20% / 0%                                                                   |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                   |
-| Typ paniki        | Prąd Wsteczny Obwodu Ładunku                                                     |
-| Odporności        | Cięcie ×0,75; Kłucie ×0,5; Obuch ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** W Starciu z celami mającymi [Rozdarcie]: zyskaj +3 Licznika [Ładowanie] i 1 [Wrażliwość] (2 razy na turę)
-**Efekt Paniki:** W Starciu z celami mającymi [Rozdarcie]: zyskaj +5 Licznika [Ładowanie], 1 [Wzrost Obrażeń] i 2 [Wrażliwość] (2 razy na turę)
-
-##### Umiejętność: Styl Naładowanej Topora (充斧流) - Bicie (×2)
-
-| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Cięcie |          4 |         +7 |      1 |    1 |
-
-##### Umiejętność: Styl Naładowanej Topora (充斧流) - Machnięcie (×2)
-
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Cięcie |          4 |         +5 |      2 |    1 |
-
-##### Umiejętność: Styl Naładowanej Topora (充斧流) - Rozgniotenie (×2)
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          4 |         +5 |      2 |    1 |
-
-##### Umiejętność: Styl Naładowanej Topora (充斧流) - Rytm
-
-| Poz. | Grzech        | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | obrona: kontra |          5 |        +10 |      1 |    1 |
-
-**Pasywki:**
-
-- **Rywalizujący Kandydat** — zadaje +10% obrażeń Hong Lu
-- **Obwody Ładowania Rodu Shi (史)** — zyskuje 1 [Ładowanie] za każde 10 Licznika [Ładowanie] łącznie zużyte przez jednostkę w tej walce
-na koniec tury, przy 2+ [Ładowanie], zyskuje 1 [Wzrost Mocy Starcia] w następnej turze
-- **Aktywacja Obwodów Ładowania** — zadaje +5% obrażeń za każde 6 [Rozdarcie] celu (maks. 10%)
-- **Przeciążenie** — Koniec tury: przy 3+ [Ładowanie], zyskuje 3 [Spadek Poziomu Obrony] i 1 [Wzrost Obrażeń] w następnej turze
-
-#### Doświadczony Najemnik Rodu Shi
+#### Zwinny najemnik Rodu Shi
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -4553,25 +4503,25 @@ na koniec tury, przy 2+ [Ładowanie], zyskuje 1 [Wzrost Mocy Starcia] w następn
 **Efekt Niskiego Morale:** W Starciu z celami mającymi [Rozdarcie]: zyskaj +3 Licznika [Ładowanie] i 1 [Wrażliwość] (2 razy na turę)
 **Efekt Paniki:** W Starciu z celami mającymi [Rozdarcie]: zyskaj +5 Licznika [Ładowanie], 1 [Wzrost Obrażeń] i 2 [Wrażliwość] (2 razy na turę)
 
-##### Umiejętność: Styl Naładowanej Topora (充斧流) - Rozszczepienie (×2)
+##### Umiejętność: Styl Naładowanego Topora - Rąbnięcie (×2)
 
 | Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Cięcie |          4 |         +7 |      1 |    1 |
 
-##### Umiejętność: Styl Naładowanej Topora (充斧流) - Owinięcie (×2)
+##### Umiejętność: Styl Naładowanego Topora - Zamach (×2)
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Cięcie |          4 |         +5 |      2 |    1 |
 
-##### Umiejętność: Styl Naładowanej Topora (充斧流) - Wybuch (×2)
+##### Umiejętność: Styl Naładowanego Topora - Zmiażdżenie (×2)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Obuch |          4 |         +5 |      2 |    1 |
 
-##### Umiejętność: Styl Naładowanej Topora (充斧流) - Rytm
+##### Umiejętność: Styl Naładowanego Topora - W rytmie
 
 | Poz. | Grzech        | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | -------------- | ---------: | ---------: | -----: | ---: |
@@ -4579,13 +4529,63 @@ na koniec tury, przy 2+ [Ładowanie], zyskuje 1 [Wzrost Mocy Starcia] w następn
 
 **Pasywki:**
 
-- **Rywalizujący Kandydat** — zadaje +10% obrażeń Hong Lu
-- **Obwody Ładowania Rodu Shi (史)** — zyskuje 1 [Ładowanie] za każde 10 Licznika [Ładowanie] łącznie zużyte przez jednostkę w tej walce
+- **Rywal do schedy rodu** — zadaje +10% obrażeń Hong Lu
+- **Obwody ładujące Rodu Shi** — zyskuje 1 [Ładowanie] za każde 10 Licznika [Ładowanie] łącznie zużyte przez jednostkę w tej walce
 na koniec tury, przy 2+ [Ładowanie], zyskuje 1 [Wzrost Mocy Starcia] w następnej turze
-- **Aktywacja Obwodów Ładowania** — zadaje +5% obrażeń za każde 6 [Rozdarcie] celu (maks. 10%)
+- **Aktywacja obwodów ładujących** — zadaje +5% obrażeń za każde 6 [Rozdarcie] celu (maks. 10%)
 - **Przeciążenie** — Koniec tury: przy 3+ [Ładowanie], zyskuje 3 [Spadek Poziomu Obrony] i 1 [Wzrost Obrażeń] w następnej turze
 
-#### Ciężki Najemnik Rodu Shi
+#### Wprawny najemnik Rodu Shi
+
+*Wystąpienia: ×0 (poz. —).*
+
+| Parametr          | Wartość                                                                          |
+| ----------------- | -------------------------------------------------------------------------------- |
+| Poziom            | 2                                                                                |
+| HP                | 70 (+2,38 za poziom)                                                             |
+| Szybkość          | 1–3                                                                              |
+| Sloty akcji       | start: 1/2/2/2 · maks. 2                                                         |
+| Progi przełamania | 60% / 20% / 0%                                                                   |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                   |
+| Typ paniki        | Prąd Wsteczny Obwodu Ładunku                                                     |
+| Odporności        | Cięcie ×0,75; Kłucie ×0,5; Obuch ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+
+**Efekt Niskiego Morale:** W Starciu z celami mającymi [Rozdarcie]: zyskaj +3 Licznika [Ładowanie] i 1 [Wrażliwość] (2 razy na turę)
+**Efekt Paniki:** W Starciu z celami mającymi [Rozdarcie]: zyskaj +5 Licznika [Ładowanie], 1 [Wzrost Obrażeń] i 2 [Wrażliwość] (2 razy na turę)
+
+##### Umiejętność: Styl Naładowanego Topora - Rozłupanie (×2)
+
+| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Cięcie |          4 |         +7 |      1 |    1 |
+
+##### Umiejętność: Styl Naładowanego Topora - Oplecenie (×2)
+
+| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Cięcie |          4 |         +5 |      2 |    1 |
+
+##### Umiejętność: Styl Naładowanego Topora - Eksplozja (×2)
+
+| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Obuch |          4 |         +5 |      2 |    1 |
+
+##### Umiejętność: Styl Naładowanego Topora - W rytmie
+
+| Poz. | Grzech        | Typ            | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | -------------- | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | obrona: kontra |          5 |        +10 |      1 |    1 |
+
+**Pasywki:**
+
+- **Rywal do schedy rodu** — zadaje +10% obrażeń Hong Lu
+- **Obwody ładujące Rodu Shi** — zyskuje 1 [Ładowanie] za każde 10 Licznika [Ładowanie] łącznie zużyte przez jednostkę w tej walce
+na koniec tury, przy 2+ [Ładowanie], zyskuje 1 [Wzrost Mocy Starcia] w następnej turze
+- **Aktywacja obwodów ładujących** — zadaje +5% obrażeń za każde 6 [Rozdarcie] celu (maks. 10%)
+- **Przeciążenie** — Koniec tury: przy 3+ [Ładowanie], zyskuje 3 [Spadek Poziomu Obrony] i 1 [Wzrost Obrażeń] w następnej turze
+
+#### Masywny najemnik Rodu Shi
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -4603,25 +4603,25 @@ na koniec tury, przy 2+ [Ładowanie], zyskuje 1 [Wzrost Mocy Starcia] w następn
 **Efekt Niskiego Morale:** W Starciu z celami mającymi [Rozdarcie]: zyskaj +3 Licznika [Ładowanie] i 1 [Wrażliwość] (2 razy na turę)
 **Efekt Paniki:** W Starciu z celami mającymi [Rozdarcie]: zyskaj +5 Licznika [Ładowanie], 1 [Wzrost Obrażeń] i 2 [Wrażliwość] (2 razy na turę)
 
-##### Umiejętność: Styl Naładowanej Topora (充斧流) - Rozszczepienie i Zgniot
+##### Umiejętność: Styl Naładowanego Topora - Rozłupać i zmiażdżyć
 
 | Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Cięcie |          5 |         +7 |      1 |    1 |
 
-##### Umiejętność: Styl Naładowanej Topora (充斧流) - Zgniatający Zamach (×2)
+##### Umiejętność: Styl Naładowanego Topora - Miażdżenie z zamachu (×2)
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Cięcie |          4 |         +6 |      2 |    1 |
 
-##### Umiejętność: Styl Naładowanej Topora (充斧流) - Roztrzaskanie (×2)
+##### Umiejętność: Styl Naładowanego Topora - Strzaskanie (×2)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Obuch |          3 |         +4 |      3 |    1 |
 
-##### Umiejętność: Styl Naładowanej Topora (充斧流) - Trzymanie Rytmu
+##### Umiejętność: Styl Naładowanego Topora - Wejście w rytm
 
 | Poz. | Grzech   | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | -------------- | ---------: | ---------: | -----: | ---: |
@@ -4629,41 +4629,41 @@ na koniec tury, przy 2+ [Ładowanie], zyskuje 1 [Wzrost Mocy Starcia] w następn
 
 **Pasywki:**
 
-- **Rywalizujący Kandydat** — zadaje +10% obrażeń Hong Lu
-- **Obwody Ładowania Rodu Shi (史)** — zyskuje 1 [Ładowanie] za każde 10 Licznika [Ładowanie] łącznie zużyte przez jednostkę w tej walce
+- **Rywal do schedy rodu** — zadaje +10% obrażeń Hong Lu
+- **Obwody ładujące Rodu Shi** — zyskuje 1 [Ładowanie] za każde 10 Licznika [Ładowanie] łącznie zużyte przez jednostkę w tej walce
 na koniec tury, przy 2+ [Ładowanie], zyskuje 1 [Wzrost Mocy Starcia] w następnej turze
-- **Aktywacja Obwodów Ładowania** — zadaje +5% obrażeń za każde 6 [Rozdarcie] celu (maks. 10%)
-- **Poważne Przeciążenie** — Koniec tury: przy 5+ [Ładowanie], zyskuje 4 [Spadek Poziomu Obrony] i 3 [Wzrost Obrażeń] w następnej turze
+- **Aktywacja obwodów ładujących** — zadaje +5% obrażeń za każde 6 [Rozdarcie] celu (maks. 10%)
+- **Poważne przeciążenie** — Koniec tury: przy 5+ [Ładowanie], zyskuje 4 [Spadek Poziomu Obrony] i 3 [Wzrost Obrażeń] w następnej turze
 
 ## Część: Canto VIII · część 3 (`a1c8p3`)
 
 ### Etap 8-24 · Postępek Złodzieja
 
-- **Fala 1:** Zwinny Najemnik Rodu Shi (wariant 2) ×1 (poz. 53); Zwinny Najemnik Rodu Shi (wariant 2) ×1 (poz. 53); Zwinny Najemnik Rodu Shi (wariant 2) ×1 (poz. 53); Doświadczony Najemnik Rodu Shi ×1 (poz. 53); Doświadczony Najemnik Rodu Shi ×1 (poz. 53); Zwinny Najemnik Rodu Shi (wariant 2) ×1 (poz. 53) (wsparcie); Zwinny Najemnik Rodu Shi (wariant 2) ×1 (poz. 53) (wsparcie); Zwinny Najemnik Rodu Shi (wariant 2) ×1 (poz. 53) (wsparcie); Doświadczony Najemnik Rodu Shi ×1 (poz. 53) (wsparcie); Doświadczony Najemnik Rodu Shi ×1 (poz. 53) (wsparcie); Doświadczony Najemnik Rodu Shi ×1 (poz. 53) (wsparcie)
+- **Fala 1:** Zwinny najemnik Rodu Shi (wariant 2) ×1 (poz. 53); Zwinny najemnik Rodu Shi (wariant 2) ×1 (poz. 53); Zwinny najemnik Rodu Shi (wariant 2) ×1 (poz. 53); Wprawny najemnik Rodu Shi ×1 (poz. 53); Wprawny najemnik Rodu Shi ×1 (poz. 53); Zwinny najemnik Rodu Shi (wariant 2) ×1 (poz. 53) (wsparcie); Zwinny najemnik Rodu Shi (wariant 2) ×1 (poz. 53) (wsparcie); Zwinny najemnik Rodu Shi (wariant 2) ×1 (poz. 53) (wsparcie); Wprawny najemnik Rodu Shi ×1 (poz. 53) (wsparcie); Wprawny najemnik Rodu Shi ×1 (poz. 53) (wsparcie); Wprawny najemnik Rodu Shi ×1 (poz. 53) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Zwinny Najemnik Rodu Shi (wariant 2), Doświadczony Najemnik Rodu Shi.*
+*Opis przy wcześniejszym spotkaniu: Zwinny najemnik Rodu Shi (wariant 2), Wprawny najemnik Rodu Shi.*
 
 ### Etap 8-25 · Wola Zmiany
 
-- **Fala 1:** Zwinny Najemnik Rodu Shi (wariant 2) ×1 (poz. 53); Zwinny Najemnik Rodu Shi (wariant 2) ×1 (poz. 53); Zwinny Najemnik Rodu Shi (wariant 2) ×1 (poz. 53); Doświadczony Najemnik Rodu Shi ×1 (poz. 53); Doświadczony Najemnik Rodu Shi ×1 (poz. 53); Zwinny Najemnik Rodu Shi (wariant 2) ×1 (poz. 53) (wsparcie); Zwinny Najemnik Rodu Shi (wariant 2) ×1 (poz. 53) (wsparcie); Zwinny Najemnik Rodu Shi (wariant 2) ×1 (poz. 53) (wsparcie); Doświadczony Najemnik Rodu Shi ×1 (poz. 53) (wsparcie); Doświadczony Najemnik Rodu Shi ×1 (poz. 53) (wsparcie); Doświadczony Najemnik Rodu Shi ×1 (poz. 53) (wsparcie)
+- **Fala 1:** Zwinny najemnik Rodu Shi (wariant 2) ×1 (poz. 53); Zwinny najemnik Rodu Shi (wariant 2) ×1 (poz. 53); Zwinny najemnik Rodu Shi (wariant 2) ×1 (poz. 53); Wprawny najemnik Rodu Shi ×1 (poz. 53); Wprawny najemnik Rodu Shi ×1 (poz. 53); Zwinny najemnik Rodu Shi (wariant 2) ×1 (poz. 53) (wsparcie); Zwinny najemnik Rodu Shi (wariant 2) ×1 (poz. 53) (wsparcie); Zwinny najemnik Rodu Shi (wariant 2) ×1 (poz. 53) (wsparcie); Wprawny najemnik Rodu Shi ×1 (poz. 53) (wsparcie); Wprawny najemnik Rodu Shi ×1 (poz. 53) (wsparcie); Wprawny najemnik Rodu Shi ×1 (poz. 53) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Zwinny Najemnik Rodu Shi (wariant 2), Doświadczony Najemnik Rodu Shi.*
+*Opis przy wcześniejszym spotkaniu: Zwinny najemnik Rodu Shi (wariant 2), Wprawny najemnik Rodu Shi.*
 
 ### Etap 8-26 · Niedorzeczny Pomysł
 
-- **Fala 1:** Skryty Napastnik z Podao ×1 (poz. 53); Skryty Napastnik z Podao ×1 (poz. 53); Skryty Napastnik z Podao ×1 (poz. 53); Zwinny Napastnik z Podao ×1 (poz. 53); Zwinny Napastnik z Podao ×1 (poz. 53); Skryty Napastnik z Podao ×1 (poz. 53) (wsparcie); Skryty Napastnik z Podao ×1 (poz. 53) (wsparcie); Skryty Napastnik z Podao ×1 (poz. 53) (wsparcie); Zwinny Napastnik z Podao ×1 (poz. 53) (wsparcie); Zwinny Napastnik z Podao ×1 (poz. 53) (wsparcie); Zwinny Napastnik z Podao ×1 (poz. 53) (wsparcie)
+- **Fala 1:** Skryty napastnik z tasakiem ×1 (poz. 53); Skryty napastnik z tasakiem ×1 (poz. 53); Skryty napastnik z tasakiem ×1 (poz. 53); Zwinny napastnik z tasakiem ×1 (poz. 53); Zwinny napastnik z tasakiem ×1 (poz. 53); Skryty napastnik z tasakiem ×1 (poz. 53) (wsparcie); Skryty napastnik z tasakiem ×1 (poz. 53) (wsparcie); Skryty napastnik z tasakiem ×1 (poz. 53) (wsparcie); Zwinny napastnik z tasakiem ×1 (poz. 53) (wsparcie); Zwinny napastnik z tasakiem ×1 (poz. 53) (wsparcie); Zwinny napastnik z tasakiem ×1 (poz. 53) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Skryty Napastnik z Podao, Zwinny Napastnik z Podao.*
+*Opis przy wcześniejszym spotkaniu: Skryty napastnik z tasakiem, Zwinny napastnik z tasakiem.*
 
 ### Etap 8-27 · Drugie Pole Bitwy
 
-- **Fala 1:** Skryty Napastnik z Podao ×1 (poz. 53); Skryty Napastnik z Podao ×1 (poz. 53); Skryty Napastnik z Podao ×1 (poz. 53); Zwinny Napastnik z Podao ×1 (poz. 53); Zwinny Napastnik z Podao ×1 (poz. 53); Skryty Napastnik z Podao ×1 (poz. 53) (wsparcie); Skryty Napastnik z Podao ×1 (poz. 53) (wsparcie); Skryty Napastnik z Podao ×1 (poz. 53) (wsparcie); Zwinny Napastnik z Podao ×1 (poz. 53) (wsparcie); Zwinny Napastnik z Podao ×1 (poz. 53) (wsparcie); Zwinny Napastnik z Podao ×1 (poz. 53) (wsparcie)
+- **Fala 1:** Skryty napastnik z tasakiem ×1 (poz. 53); Skryty napastnik z tasakiem ×1 (poz. 53); Skryty napastnik z tasakiem ×1 (poz. 53); Zwinny napastnik z tasakiem ×1 (poz. 53); Zwinny napastnik z tasakiem ×1 (poz. 53); Skryty napastnik z tasakiem ×1 (poz. 53) (wsparcie); Skryty napastnik z tasakiem ×1 (poz. 53) (wsparcie); Skryty napastnik z tasakiem ×1 (poz. 53) (wsparcie); Zwinny napastnik z tasakiem ×1 (poz. 53) (wsparcie); Zwinny napastnik z tasakiem ×1 (poz. 53) (wsparcie); Zwinny napastnik z tasakiem ×1 (poz. 53) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Skryty Napastnik z Podao, Zwinny Napastnik z Podao.*
+*Opis przy wcześniejszym spotkaniu: Skryty napastnik z tasakiem, Zwinny napastnik z tasakiem.*
 
 ### Etap 8-28 · Ci, Którzy Nie Osądzają
 
-- **Fala 1:** Surowy Soldato Kciuka ×1 (poz. 54); Surowy Soldato Kciuka ×1 (poz. 54); Surowy Soldato Kciuka ×1 (poz. 54); Sztywny Soldato Kciuka ×1 (poz. 54); Sztywny Soldato Kciuka ×1 (poz. 54); Sztywny Soldato Kciuka ×1 (poz. 54); Surowy Soldato Kciuka ×1 (poz. 54) (wsparcie); Surowy Soldato Kciuka ×1 (poz. 54) (wsparcie); Surowy Soldato Kciuka ×1 (poz. 54) (wsparcie); Sztywny Soldato Kciuka ×1 (poz. 54) (wsparcie); Sztywny Soldato Kciuka ×1 (poz. 54) (wsparcie); Sztywny Soldato Kciuka ×1 (poz. 54) (wsparcie)
+- **Fala 1:** Surowy Soldato Kciuka ×1 (poz. 54); Surowy Soldato Kciuka ×1 (poz. 54); Surowy Soldato Kciuka ×1 (poz. 54); Wyprostowany Soldato Kciuka ×1 (poz. 54); Wyprostowany Soldato Kciuka ×1 (poz. 54); Wyprostowany Soldato Kciuka ×1 (poz. 54); Surowy Soldato Kciuka ×1 (poz. 54) (wsparcie); Surowy Soldato Kciuka ×1 (poz. 54) (wsparcie); Surowy Soldato Kciuka ×1 (poz. 54) (wsparcie); Wyprostowany Soldato Kciuka ×1 (poz. 54) (wsparcie); Wyprostowany Soldato Kciuka ×1 (poz. 54) (wsparcie); Wyprostowany Soldato Kciuka ×1 (poz. 54) (wsparcie)
 
 #### Surowy Soldato Kciuka
 
@@ -4687,19 +4687,19 @@ Jeśli nie nałożono żadnego z nich: zyskaj 2 [Spadek Poziomu Obrony]
 Jeśli w poprzedniej turze nałożono 2+ [Podpalenie]: zyskaj 2 [Wzrost Obrażeń Gniewu]
 Jeśli nie nałożono żadnego z nich: zyskaj 3 [Spadek Poziomu Obrony]
 
-##### Umiejętność: Głuszący Sztych (×2)
+##### Umiejętność: Wstrząsające pchnięcie (×2)
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Obuch |          4 |         +4 |      2 |    1 |
 
-##### Umiejętność: Płonący Sztych (×2)
+##### Umiejętność: Palące pchnięcie (×2)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Kłucie |          4 |         +5 |      2 |    1 |
 
-##### Umiejętność: Cięcie na Napędzie
+##### Umiejętność: Cięcie z napędem
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -4707,12 +4707,12 @@ Jeśli nie nałożono żadnego z nich: zyskaj 3 [Spadek Poziomu Obrony]
 
 **Pasywki:**
 
-- **Esecuzione della Regola - Etap Przygotowań** — jeżeli ta jednostka uruchomiła [Wybuch Wstrząsu] w poprzedniej turze, zyskuje 1 [Wzrost Mocy Ataku] i 1 [Wzrost Obrażeń] w następnej turze
-- **Esecuzione della Regola - Zmiażdżenie Żuchwy** — zadaje +10% obrażeń Przełamanym wrogom
+- **Egzekwowanie reguły - Etap przygotowań** — jeżeli ta jednostka uruchomiła [Wybuch Wstrząsu] w poprzedniej turze, zyskuje 1 [Wzrost Mocy Ataku] i 1 [Wzrost Obrażeń] w następnej turze
+- **Egzekwowanie reguły - Zmiażdżenie żuchwy** — zadaje +10% obrażeń Przełamanym wrogom
 jeżeli w poprzedniej turze któryś wróg przeszedł w Przełamanie: w następnej turze nakłada 2 [Wstrząs] przy trafieniu Umiejętnością po wygranej w Starciu (2 razy na turę)
-- **Złamana Reguła** — jeżeli został pokonany co najmniej 1 sojusznik, zyskuje 1 [Wzrost Mocy Starcia] od następnej tury
+- **Złamana reguła** — jeżeli został pokonany co najmniej 1 sojusznik, zyskuje 1 [Wzrost Mocy Starcia] od następnej tury
 
-#### Sztywny Soldato Kciuka
+#### Wyprostowany Soldato Kciuka
 
 *Wystąpienia w tej części: ×12 w 2 spotkaniach (poz. 54) · też jako wsparcie.*
 
@@ -4734,19 +4734,19 @@ Jeśli nie nałożono żadnego z nich: zyskaj 2 [Spadek Poziomu Obrony]
 Jeśli w poprzedniej turze nałożono 2+ [Podpalenie]: zyskaj 2 [Wzrost Obrażeń Gniewu]
 Jeśli nie nałożono żadnego z nich: zyskaj 3 [Spadek Poziomu Obrony]
 
-##### Umiejętność: Głuszące Przebicie (×2)
+##### Umiejętność: Wstrząsające przebicie (×2)
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Obuch |          4 |         +4 |      2 |    1 |
 
-##### Umiejętność: Płonące Przebicie (×2)
+##### Umiejętność: Palące przebicie (×2)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Kłucie |          4 |         +5 |      2 |    1 |
 
-##### Umiejętność: Rozcięcie na Napędzie
+##### Umiejętność: Rozpłatanie z napędem
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -4754,16 +4754,16 @@ Jeśli nie nałożono żadnego z nich: zyskaj 3 [Spadek Poziomu Obrony]
 
 **Pasywki:**
 
-- **Esecuzione della Regola - Etap Przygotowań** — jeżeli ta jednostka uruchomiła [Wybuch Wstrząsu] w poprzedniej turze, zyskuje 1 [Wzrost Mocy Ataku] i 1 [Wzrost Obrażeń] w następnej turze
-- **Esecuzione della Regola - Zmiażdżenie Żuchwy** — zadaje +10% obrażeń Przełamanym wrogom
+- **Egzekwowanie reguły - Etap przygotowań** — jeżeli ta jednostka uruchomiła [Wybuch Wstrząsu] w poprzedniej turze, zyskuje 1 [Wzrost Mocy Ataku] i 1 [Wzrost Obrażeń] w następnej turze
+- **Egzekwowanie reguły - Zmiażdżenie żuchwy** — zadaje +10% obrażeń Przełamanym wrogom
 jeżeli w poprzedniej turze któryś wróg przeszedł w Przełamanie: w następnej turze nakłada 2 [Wstrząs] przy trafieniu Umiejętnością po wygranej w Starciu (2 razy na turę)
-- **Złamana Reguła** — jeżeli został pokonany co najmniej 1 sojusznik, zyskuje 1 [Wzrost Mocy Starcia] od następnej tury
+- **Złamana reguła** — jeżeli został pokonany co najmniej 1 sojusznik, zyskuje 1 [Wzrost Mocy Starcia] od następnej tury
 
 ### Etap 8-29 · Ci, Którzy Nie Osądzają 2
 
-- **Fala 1:** Surowy Soldato Kciuka ×1 (poz. 54); Surowy Soldato Kciuka ×1 (poz. 54); Surowy Soldato Kciuka ×1 (poz. 54); Sztywny Soldato Kciuka ×1 (poz. 54); Sztywny Soldato Kciuka ×1 (poz. 54); Sztywny Soldato Kciuka ×1 (poz. 54); Surowy Soldato Kciuka ×1 (poz. 54) (wsparcie); Surowy Soldato Kciuka ×1 (poz. 54) (wsparcie); Surowy Soldato Kciuka ×1 (poz. 54) (wsparcie); Sztywny Soldato Kciuka ×1 (poz. 54) (wsparcie); Sztywny Soldato Kciuka ×1 (poz. 54) (wsparcie); Sztywny Soldato Kciuka ×1 (poz. 54) (wsparcie)
+- **Fala 1:** Surowy Soldato Kciuka ×1 (poz. 54); Surowy Soldato Kciuka ×1 (poz. 54); Surowy Soldato Kciuka ×1 (poz. 54); Wyprostowany Soldato Kciuka ×1 (poz. 54); Wyprostowany Soldato Kciuka ×1 (poz. 54); Wyprostowany Soldato Kciuka ×1 (poz. 54); Surowy Soldato Kciuka ×1 (poz. 54) (wsparcie); Surowy Soldato Kciuka ×1 (poz. 54) (wsparcie); Surowy Soldato Kciuka ×1 (poz. 54) (wsparcie); Wyprostowany Soldato Kciuka ×1 (poz. 54) (wsparcie); Wyprostowany Soldato Kciuka ×1 (poz. 54) (wsparcie); Wyprostowany Soldato Kciuka ×1 (poz. 54) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Surowy Soldato Kciuka, Sztywny Soldato Kciuka.*
+*Opis przy wcześniejszym spotkaniu: Surowy Soldato Kciuka, Wyprostowany Soldato Kciuka.*
 
 ### Etap 8-30 · Serce
 
@@ -4791,7 +4791,7 @@ Początek Tury: zyskaj 1 [Wzmocnienie Monet Plus], 2 [Wzrost Obrażeń] i 2 [Wra
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                                    |
 | ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------ |
@@ -4803,49 +4803,49 @@ Początek Tury: zyskaj 1 [Wzmocnienie Monet Plus], 2 [Wzrost Obrażeń] i 2 [Wra
 
 *Opis:* Część
 
-##### Umiejętność: Podwójne Cięcie
+##### Umiejętność: Podwójne cięcie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          4 |         +2 |      2 |    1 |
 
-##### Umiejętność: Potrójne Cięcie
+##### Umiejętność: Potrójny cios
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Cięcie |          3 |         +2 |      3 |    1 |
 
-##### Umiejętność: Podwójne Cięcie - Wybuch [爆]
+##### Umiejętność: Podwójne cięcie - Wybuch
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          4 |         +3 |      2 |    1 |
 
-##### Umiejętność: Potrójne Cięcie - Wybuch [爆]
+##### Umiejętność: Potrójny cios - Wybuch
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Cięcie |          3 |         +3 |      3 |    1 |
 
-##### Umiejętność: Wybuchowe Cięcie Roztrzaskujące [爆碎斬]
+##### Umiejętność: Wybuchowe cięcie kruszące
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Cięcie |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Tnący Splątanie [快刀亂麻]
+##### Umiejętność: Przecięcie węzła gordyjskiego
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Cięcie |          8 |        +12 |      1 |    1 |
 
-##### Umiejętność: Najdziksze Wybuchowe Szaleństwo Rzeźnika Tygrysów [超絕猛虎殺擊亂斬]
+##### Umiejętność: Doskonała nawała ostrzy Pogromcy Tygrysów
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Cięcie |          3 |         +3 |      6 |    3 |
 
-##### Umiejętność: Przeładowanie Ostrza Gwiazdy Tianhui
+##### Umiejętność: Przeładowanie Ostrza Gwiazdy Odwrotu Niebios
 
 | Poz. | Grzech        | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | -------------- | ---------: | ---------: | -----: | ---: |
@@ -4853,10 +4853,10 @@ Początek Tury: zyskaj 1 [Wzmocnienie Monet Plus], 2 [Wzrost Obrażeń] i 2 [Wra
 
 **Pasywki:**
 
-- **Wyjście z Paniki** — Koniec tury: jeżeli ta jednostka jest w Panice, SP wraca do 0
+- **Wyjście z paniki** — Koniec tury: jeżeli ta jednostka jest w Panice, SP wraca do 0
 
 przy dochodzeniu do siebie z Paniki: na Początku następnej tury przywraca SP równe brakującemu procentowi HP (maks. 30)
-- **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
+- **Stała panika** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
 - **Oficer Kciuka, Capo IIII** — otrzymuje o 30% mniej obrażeń od [Podpalenie], [Krwawienie], [Wstrząs], [Rozdarcie] i [Zatonięcie]
 
 gdy wyrzuca Monetę zużywającą [Pocisk Tygrysiego Znaku]: brak [Pocisk Tygrysiego Znaku] nie anuluje ataków jednostki, ale efekty tej Monety „nakłada [Podpalenie]” i „nakłada Licznik [Podpalenie]” nie uruchamiają się przy trafieniu
@@ -4871,13 +4871,13 @@ podczas Starcia zwiększa Licznik [Wstrząs] celu o (1 + liczba rozegranych Star
 po tym, jak Lei Heng zaatakuje cel z [Zdobycz], jeżeli cel:
 - przeszedł w Przełamanie, wszyscy wrogowie tracą 10 SP i zyskują 1 [Spadek Mocy Starcia] w tej i następnej turze (1 raz na turę)
 - został pokonany, uruchamia powyższy efekt dodatkowy raz
-- **Ostrze Gwiazdy Tiantui** — Ataki Jednostronne zadają przy trafieniu +30% obrażeń i nakładają 1 [Wrażliwość] w następnej turze
+- **Ostrze Gwiazdy Odwrotu Niebios** — Ataki Jednostronne zadają przy trafieniu +30% obrażeń i nakładają 1 [Wrażliwość] w następnej turze
 
 Monety Umiejętności, które zużyły [Pocisk Tygrysiego Znaku], zadają przy trafieniu +20% obrażeń i nakładają 2 [Spadek Poziomu Obrony] w następnej turze
 
 powyższe efekty nie uruchamiają się, jeżeli cel wyposażył Umiejętność obrony
-- **Ostrze Gwiazdy Tiantui - przegrzanie** — jeżeli ta jednostka użyła potężnego ataku („Tanglecleaver” albo „Savage Tigerslayer's Perfected Flurry of Blades”), zyskuje [Przegrzanie] w następnej turze równy liczbie użyć tych Umiejętności (maks. 5)
-- **Chachihu** — na Początku walki, proporcjonalnie do wartości Szybkości tej jednostki:
+- **Ostrze Gwiazdy Odwrotu Niebios - przegrzanie** — jeżeli ta jednostka użyła potężnego ataku („Tanglecleaver” albo „Savage Tigerslayer's Perfected Flurry of Blades”), zyskuje [Przegrzanie] w następnej turze równy liczbie użyć tych Umiejętności (maks. 5)
+- **Uskrzydlony Tygrys** — na Początku walki, proporcjonalnie do wartości Szybkości tej jednostki:
 - przywraca SP równe wartości Szybkości. przy SP poniżej 0 przywracana wartość jest podwójna
 - zyskuje (wartość Szybkości / 3) [Wzrost Obrażeń Cięcia] (maks. 5)
 
@@ -4888,12 +4888,12 @@ na Początku walki, jeżeli ta jednostka ma 3+ [Spętanie], powyższy efekt nie 
 - używa potężnego ataku („Tanglecleaver”), powtarza go co 3. turę. Min. i Maks. Szybkość +10 w turach, w których używa tej Umiejętności
 - na Początku tej tury zyskuje 25 [Siła Skryta [底力]]
 - jeżeli jest w Przełamaniu, dochodzi do siebie z Przełamania
-- **Gwiazda Tiantui** — jeżeli na koniec tury HP spadło do 60% lub mniej, albo jeżeli w następnej turze ma po raz drugi w tej walce użyć potężnego ataku („Tanglecleaver”), przybiera nowy wzorzec w następnej turze
+- **Gwiazda Odwrotu Niebios** — jeżeli na koniec tury HP spadło do 60% lub mniej, albo jeżeli w następnej turze ma po raz drugi w tej walce użyć potężnego ataku („Tanglecleaver”), przybiera nowy wzorzec w następnej turze
 - na Początku tej tury zyskuje 1 [Gwiazda Tianhui [天退星]]
 - na Początku tej tury zyskuje 18 [Dziki Pocisk Tygrysiego Znaku] i natychmiast je ładuje
 · jeżeli zużyje wszystkie [Dziki Pocisk Tygrysiego Znaku], ten efekt zmienia się w [Pocisk Tygrysiego Znaku], a w następnej turze przywołuje 2 jednostki „Surowy Soldato Kciuka”, które dostarczają jej [Dziki Pocisk Tygrysiego Znaku]
 - jeżeli jest w Przełamaniu, dochodzi do siebie z Przełamania
-- **Lei Heng, Gwiazda Tiantui Małego Palca** — jeżeli na koniec tury HP spadło do 40% lub mniej, albo jeżeli w następnej turze ma po raz trzeci w tej walce użyć potężnego ataku („Tanglecleaver”), przybiera nowy wzorzec w następnej turze
+- **Lei Heng, Gwiazda Odwrotu Niebios Małego Palca** — jeżeli na koniec tury HP spadło do 40% lub mniej, albo jeżeli w następnej turze ma po raz trzeci w tej walce użyć potężnego ataku („Tanglecleaver”), przybiera nowy wzorzec w następnej turze
 - potężny atak „Tanglecleaver” zmienia się w „Savage Tigerslayer's Perfected Flurry of Blades”. Min. i Maks. Szybkość +15 w turach, w których używa tej Umiejętności
 - [Siła Skryta [底力]] zmienia się w [Siła Skrajna [極力]]
 - [Gwiazda Tianhui [天退星]] zmienia się w [Shin (心) - Gwiazda Tiantui [天退星]]
@@ -4923,7 +4923,7 @@ Jeśli nie nałożono żadnego z nich: zyskaj 3 [Spadek Poziomu Obrony]
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                 |
 | ----------------- | ----------------------------------------------------------------------- |
@@ -4950,7 +4950,7 @@ jeżeli ta jednostka zostanie zabita, nie dostarczy [Dziki Pocisk Tygrysiego Zna
 
 ### Etap 8-32 · Wieczna Młodość i Nieśmiertelność
 
-- **Fala 1:** E.G.O N Corp.::Pogarda, Bojaźń Jia Huan ×1 (poz. 70); E.G.O N Corp.::Złowieszcza Kula Gubo ×1 (poz. 58); Szybki E.G.O N Corp.::Lepkość ×1 (poz. 50); Zwinny E.G.O N Corp.::Lepkość ×1 (poz. 50); Zwinny E.G.O N Corp.::Lepkość ×1 (poz. 50)
+- **Fala 1:** E.G.O N Corp.::Pogarda, Bojaźń Jia Huan ×1 (poz. 70); E.G.O N Corp.::Złowieszcza Kula Gubo ×1 (poz. 58); Szybkie E.G.O N Corp.::Lepkość ×1 (poz. 50); Zwinne E.G.O N Corp.::Lepkość ×1 (poz. 50); Zwinne E.G.O N Corp.::Lepkość ×1 (poz. 50)
 
 #### E.G.O N Corp.::Pogarda, Bojaźń Jia Huan
 
@@ -4970,7 +4970,7 @@ jeżeli ta jednostka zostanie zabita, nie dostarczy [Dziki Pocisk Tygrysiego Zna
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                                         |
 | ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -4988,43 +4988,43 @@ jeżeli ta jednostka zostanie zabita, nie dostarczy [Dziki Pocisk Tygrysiego Zna
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Uwielbienie
+##### Umiejętność: Bojaźń
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Obuch |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Pogarda, Uwielbienie 【Uwolnienie】
+##### Umiejętność: Pogarda, Bojaźń [Uwolnienie potencjału]
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |          3 |         +4 |      3 |    1 |
 
-##### Umiejętność: Rzecz Pełna Pogardy
+##### Umiejętność: Coś godnego pogardy
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Obuch |          6 |         +4 |      1 |    1 |
 
-##### Umiejętność: Oddaj Cześć
+##### Umiejętność: Niech cię ogarnie bojaźń
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |         14 |         −4 |      2 |    1 |
 
-##### Umiejętność: Musisz To Przyjąć
+##### Umiejętność: Musisz to przyjąć
 
 | Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | obrona: kontra |          6 |         +8 |      1 |    1 |
 
-##### Umiejętność: Uwielbienie, Pogarda 【Uwolnienie】
+##### Umiejętność: Bojaźń, Pogarda [Uwolnienie potencjału]
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Kłucie |          4 |         +9 |      1 |    1 |
 
-##### Umiejętność: Spiralne Pole Zawinięcia
+##### Umiejętność: Spiralne pole zniekształceń
 
 | Poz. | Grzech | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------------ | ---------: | ---------: | -----: | ---: |
@@ -5053,7 +5053,7 @@ jeżeli ta jednostka zostanie zabita, nie dostarczy [Dziki Pocisk Tygrysiego Zna
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                                               |
 | ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -5065,37 +5065,37 @@ jeżeli ta jednostka zostanie zabita, nie dostarczy [Dziki Pocisk Tygrysiego Zna
 
 *Opis:* Część
 
-##### Umiejętność: Ostrzał z Przodu
+##### Umiejętność: Ostrzał z przodu
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Kłucie |          5 |         +6 |      1 |    1 |
 
-##### Umiejętność: Ostrzał z Tyłu
+##### Umiejętność: Ostrzał z tyłu
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |          5 |         +6 |      1 |    1 |
 
-##### Umiejętność: Pocisk Rozszczepiony Sigilami
+##### Umiejętność: Kula rozszczepiona przez magiczny krąg
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Kłucie |         15 |         −4 |      2 |    2 |
 
-##### Umiejętność: Pocisk Skąpany we Krwi Towarzysza
+##### Umiejętność: Kula skąpana we krwi towarzysza broni
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Kłucie |         16 |         −4 |      2 |    5 |
 
-##### Umiejętność: Pocisk Rozbijający Wspomnienia
+##### Umiejętność: Kula roztrzaskująca wspomnienia
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Kłucie |          6 |         +3 |      4 |    5 |
 
-##### Umiejętność: Walka Wręcz
+##### Umiejętność: Walka wręcz
 
 | Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
@@ -5106,7 +5106,7 @@ jeżeli ta jednostka zostanie zabita, nie dostarczy [Dziki Pocisk Tygrysiego Zna
 - **Korozja E.G.O - N Corp.** — po dołączeniu do tej walki zyskuje 1 [Korozja E.G.O - Korporacja N] z każdym upływającym końcem tury
 - na koniec tury, jeżeli HP jest niższe niż 50% Maks. HP albo SP wynosi -20 lub mniej, zyskuje dodatkowe 1 [Korozja E.G.O - Korporacja N]
 
-#### Szybki E.G.O N Corp.::Lepkość
+#### Szybkie E.G.O N Corp.::Lepkość
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 50).*
 
@@ -5126,7 +5126,7 @@ jeżeli ta jednostka zostanie zabita, nie dostarczy [Dziki Pocisk Tygrysiego Zna
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                                                 |
 | ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -5138,25 +5138,25 @@ jeżeli ta jednostka zostanie zabita, nie dostarczy [Dziki Pocisk Tygrysiego Zna
 
 *Opis:* Część
 
-##### Umiejętność: Wybuch Ran
+##### Umiejętność: Rozsadzenie ran
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          4 |         +3 |      2 |    1 |
 
-##### Umiejętność: Zaplecenie Ran
+##### Umiejętność: Oplatanie ran
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          4 |         +5 |      2 |    1 |
 
-##### Umiejętność: Roztapianie Mięsa
+##### Umiejętność: Topienie ciała
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Kłucie |          5 |         +3 |      3 |    1 |
 
-##### Umiejętność: Rzucający Cień
+##### Umiejętność: Rzucany cień
 
 | Poz. | Grzech | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------------ | ---------: | ---------: | -----: | ---: |
@@ -5167,7 +5167,7 @@ jeżeli ta jednostka zostanie zabita, nie dostarczy [Dziki Pocisk Tygrysiego Zna
 - **Korozja E.G.O - N Corp.** — po dołączeniu do tej walki zyskuje 1 [Korozja E.G.O - Korporacja N] z każdym upływającym końcem tury
 - na koniec tury, jeżeli HP jest niższe niż 50% Maks. HP albo SP wynosi -20 lub mniej, zyskuje dodatkowe 1 [Korozja E.G.O - Korporacja N]
 
-#### Zwinny E.G.O N Corp.::Lepkość
+#### Zwinne E.G.O N Corp.::Lepkość
 
 *Wystąpienia w tej części: ×2 w 1 spotkaniu (poz. 50).*
 
@@ -5187,7 +5187,7 @@ jeżeli ta jednostka zostanie zabita, nie dostarczy [Dziki Pocisk Tygrysiego Zna
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                                                 |
 | ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -5199,25 +5199,25 @@ jeżeli ta jednostka zostanie zabita, nie dostarczy [Dziki Pocisk Tygrysiego Zna
 
 *Opis:* Część
 
-##### Umiejętność: Rozdzieranie Ran
+##### Umiejętność: Rozdrapanie rany
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          4 |         +3 |      2 |    1 |
 
-##### Umiejętność: Przeszarpnięcie Ran
+##### Umiejętność: Przejechanie po ranach
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          4 |         +5 |      2 |    1 |
 
-##### Umiejętność: Dzieranie Mięsa
+##### Umiejętność: Wyrywanie ciała
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Kłucie |          5 |         +3 |      3 |    1 |
 
-##### Umiejętność: Rzucający Cień
+##### Umiejętność: Rzucany cień
 
 | Poz. | Grzech | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------------ | ---------: | ---------: | -----: | ---: |
@@ -5230,7 +5230,7 @@ jeżeli ta jednostka zostanie zabita, nie dostarczy [Dziki Pocisk Tygrysiego Zna
 
 ### Etap 8-33 · Radość, Gniew, Smutek i Uciecha
 
-- **Fala 1:** Jia Mu ×1 (poz. 55); Zmącony Heishou Lektyki Zwłok [混覺轀輬黑獸] ×1 (poz. 55) (wsparcie); Baoyu, Drogocenny Nefryt ×1 (poz. 55) (wsparcie); Starszy Niebios ×1 (poz. 55) (wsparcie); Starszy Ziemi ×1 (poz. 55) (wsparcie); Starszy Pioruna ×1 (poz. 55) (wsparcie)
+- **Fala 1:** Jia Mu ×1 (poz. 55); Mętny Heishou z Lektyki Trupów ×1 (poz. 55) (wsparcie); Baoyu, Drogocenny Jadeit ×1 (poz. 55) (wsparcie); Niebiański Starszy ×1 (poz. 55) (wsparcie); Ziemski Starszy ×1 (poz. 55) (wsparcie); Mózgowy Starszy ×1 (poz. 55) (wsparcie)
 
 #### Jia Mu
 
@@ -5252,7 +5252,7 @@ jeżeli ta jednostka zostanie zabita, nie dostarczy [Dziki Pocisk Tygrysiego Zna
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                                                     |
 | ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -5264,37 +5264,37 @@ jeżeli ta jednostka zostanie zabita, nie dostarczy [Dziki Pocisk Tygrysiego Zna
 
 *Opis:* Część
 
-##### Umiejętność: Ukończona Pigułka Heixian - Wei [未]
+##### Umiejętność: Pigułka Czarnego Nieśmiertelnego - Wei
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Cięcie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Ukończona Pigułka Heixian - Yin [寅]
+##### Umiejętność: Pigułka Czarnego Nieśmiertelnego - Yin
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          6 |         +7 |      1 |    1 |
 
-##### Umiejętność: Ukończona Pigułka Heixian - Si [巳]
+##### Umiejętność: Pigułka Czarnego Nieśmiertelnego - Si
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Obuch |          5 |         +4 |      2 |    2 |
 
-##### Umiejętność: Ukończona Pigułka Heixian - You [酉]
+##### Umiejętność: Pigułka Czarnego Nieśmiertelnego - You
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Cięcie |          3 |         +3 |      3 |    1 |
 
-##### Umiejętność: Ukończona Pigułka Heixian - Hun [混]
+##### Umiejętność: Pigułka Czarnego Nieśmiertelnego - Hun
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Obuch |          2 |         +4 |      3 |    4 |
 
-##### Umiejętność: Ukończona Pigułka Heixian - You [酉] - Obrona
+##### Umiejętność: Pigułka Czarnego Nieśmiertelnego - You - Obrona
 
 | Poz. | Grzech | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------------ | ---------: | ---------: | -----: | ---: |
@@ -5302,14 +5302,14 @@ jeżeli ta jednostka zostanie zabita, nie dostarczy [Dziki Pocisk Tygrysiego Zna
 
 **Pasywki:**
 
-- **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
+- **Stała panika** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
 - **-** — HP nie spada poniżej 50%
-- **Asymilacja Złotej Gałęzi - Złe Dostrojenie** — Początek walki: zyskuje [Zdegradowane Dostrojenie]
-- **Hongyuan zawsze był plasteliną w rękach czcigodnych Xianren** — Koniec tury: jeżeli jest w Panice, na początku następnej tury dochodzi do siebie z Paniki, a SP wraca do 0
+- **Asymilacja Złotej Gałęzi - Złe zestrojenie** — Początek walki: zyskuje [Zdegradowane Dostrojenie]
+- **Od zawsze Hongyuan rządzi się wolą Niebiańskich Starszych** — Koniec tury: jeżeli jest w Panice, na początku następnej tury dochodzi do siebie z Paniki, a SP wraca do 0
 
 przy dochodzeniu do siebie z Paniki zyskuje 2 [Wzrost Mocy Ataku] i 2 [Wzrost Mocy Obrony] w następnej turze; jeżeli Hong Lu ma [Puste Uposłuszeństwo], przywraca 15 SP
 
-#### Zmącony Heishou Lektyki Zwłok [混覺轀輬黑獸]
+#### Mętny Heishou z Lektyki Trupów
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 55) · też jako wsparcie.*
 
@@ -5331,7 +5331,7 @@ Zadawane obrażenia +30%. Jeśli PŻ Lektyki spadną do 0, zamiast tego zadawane
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                                                     |
 | ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -5353,85 +5353,85 @@ Zadawane obrażenia +30%. Jeśli PŻ Lektyki spadną do 0, zamiast tego zadawane
 | Progi przełamania | 30% / 0%                                                                                                                                                                             |
 | Odporności        | Cięcie ×1,2; Kłucie ×1,2; Obuch ×1,2; Żądza ×1,2; Lenistwo ×0,75 (Odporna); Obżar. ×1,25; Przygnębienie ×0,75 (Odporna); Zazdrość ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
-##### Umiejętność: Kołyska z Klejnotów [寶玉搖籃]
+##### Umiejętność: Kołyska Drogocennego Jadeitu
 
 | Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Obuch |          5 |         +8 |      1 |    1 |
 
-##### Umiejętność: Nadprzyrodzona Siła, Chaos i Duchy - Yin Si You [寅巳酉]
+##### Umiejętność: Nadprzyrodzone, siła, chaos i duchy - Yin Si You
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Cięcie |          4 |         +4 |      2 |    1 |
 
-##### Umiejętność: Wciąż nie znacie otchłani mocy tego oka, jego wyjątkowości
+##### Umiejętność: Wciąż nie pojmujesz potęgi i wyjątkowości tego oka
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Cięcie |          3 |         +4 |      3 |    3 |
 
-##### Umiejętność: Proszę, Bądźcie mi świadkami, O, Xianrenowie...!
+##### Umiejętność: Patrzcie na mnie, Niebiańscy Starsi…!
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Kłucie |          6 |         +8 |      1 |    1 |
 
-##### Umiejętność: Czy wiesz, co czeka Głowę Rodu bez opieki Starszyzny?!
+##### Umiejętność: Czy wiesz, co czeka głowę rodu bez opieki Starszych?!
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Obuch |          3 |         +5 |      3 |    7 |
 
-##### Umiejętność: Nadaremny Wysiłek...!
+##### Umiejętność: Daremny wysiłek…!
 
 | Poz. | Grzech | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | obrona: blok |          3 |        +10 |      1 |    1 |
 
-##### Umiejętność: I tak nie możesz nic zrobić
+##### Umiejętność: I tak nic nie zdołasz zrobić
 
 | Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Obuch |          6 |        +12 |      1 |    1 |
 
-##### Umiejętność: Hierarchini bez błogosławieństwa Xianren to tylko imię; umrze śmiercią robaka!!!
+##### Umiejętność: Głowa rodu bez opieki Niebiańskich Starszych to głowa z samej nazwy i zginie gorzej niż robak!!!
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |          4 |         +6 |      2 |    3 |
 
-##### Umiejętność: Bądź Wyróżniony moją Audiencją
+##### Umiejętność: Okaż cześć, stając przed jego obliczem
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Obuch |          5 |        +10 |      1 |    7 |
 
-##### Umiejętność: Bądź z tą dziewczynką, O Xianren
+##### Umiejętność: Nieśmiertelny Robaku, bądź z tą oto dziewczyną
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Obuch |          4 |        +10 |      1 |    1 |
 
-##### Umiejętność: O, Xianrenie…!
+##### Umiejętność: Niebiańscy Starsi…!
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Obuch |          5 |        +10 |      1 |    7 |
 
-##### Umiejętność: Proszę, dodajcie mi sił, Shi Miyin!
+##### Umiejętność: Użyczcie siły Shi Miyin!
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Cięcie |          4 |         +5 |      2 |    1 |
 
-##### Umiejętność: Ofiara z Ekstremalnie Wyciśniętej Nieśmiertelności [極仙榨滴供養]
+##### Umiejętność: Ofiara z wyciśniętej esencji nieśmiertelności
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Kłucie |         12 |        +10 |      1 |   13 |
 
-##### Umiejętność: Nadaremny Wysiłek...!
+##### Umiejętność: Daremny wysiłek…!
 
 | Poz. | Grzech | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------------ | ---------: | ---------: | -----: | ---: |
@@ -5439,10 +5439,10 @@ Zadawane obrażenia +30%. Jeśli PŻ Lektyki spadną do 0, zamiast tego zadawane
 
 **Pasywki:**
 
-- **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
-- **Patrz na tę dziewczynkę…!** — porażka w walce, gdy Hong Lu ginie. na Początku tury, jeżeli istnieją jednostki przywołane przez tę jednostkę, przywraca 10 SP
+- **Stała panika** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
+- **Patrzcie na tę dziewczynę…!** — porażka w walce, gdy Hong Lu ginie. na Początku tury, jeżeli istnieją jednostki przywołane przez tę jednostkę, przywraca 10 SP
 - **Asymilacja Złotej Gałęzi - Zniekształcenie** — Początek 2. Fazy: zyskuje [Demoniczna Siła i Chaotyczne Duchy]
-- **Każdy Hierarcha Rodu ma obowiązek oddać ciało Robakowi Xianhuang i jego czcigodnej woli** — Koniec tury: jeżeli jest w Panice, na początku następnej tury dochodzi do siebie z Paniki, a SP wraca do 0
+- **Każda głowa rodu oddawała ciało Nieśmiertelnemu Robakowi i przejmowała jego wolę** — Koniec tury: jeżeli jest w Panice, na początku następnej tury dochodzi do siebie z Paniki, a SP wraca do 0
 
 przy dochodzeniu do siebie z Paniki:
 - zyskuje 2 [Wzrost Mocy Ataku], 2 [Wzrost Mocy Obrony] i 1 [Pośpiech] w następnej turze
@@ -5453,7 +5453,7 @@ przy dochodzeniu do siebie z Paniki:
 - **-** — HP nie spada poniżej 50%
 - **-** — HP nie spada poniżej 20%
 
-#### Baoyu, Drogocenny Nefryt
+#### Baoyu, Drogocenny Jadeit
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 55) · też jako wsparcie.*
 
@@ -5466,7 +5466,7 @@ przy dochodzeniu do siebie z Paniki:
 
 **Części (anatomia):**
 
-##### Nefryt
+##### Jadeit
 
 | Parametr   | Wartość                                                                              |
 | ---------- | ------------------------------------------------------------------------------------ |
@@ -5475,19 +5475,19 @@ przy dochodzeniu do siebie z Paniki:
 | Szybkość   | 2–4                                                                                  |
 | Odporności | Żądza ×1,5 (Słaba); Obżar. ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
-##### Umiejętność: Składam Uczciwe Pozdrowienia
+##### Umiejętność: Składam uszanowanie
 
 | Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Obuch |          4 |         +8 |      1 |    1 |
 
-##### Umiejętność: Będę grzeczna
+##### Umiejętność: Będę grzeczny
 
 | Poz. | Grzech   | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | obrona: blok |          6 |         +8 |      1 |    1 |
 
-##### Umiejętność: Dostarczę Wam Rozrywki
+##### Umiejętność: Dostarczę rozrywki
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
@@ -5495,18 +5495,18 @@ przy dochodzeniu do siebie z Paniki:
 
 **Pasywki:**
 
-- **Bądź Mi Świadkiem, O Czcigodny Xianren!** — dopóki ta jednostka żyje, Jia Mu zyskuje na Początku tury 200 Tarczy dla Korpusu i każdej Części
-- **Obowiązki Drogocennego Jadeitu** — dopóki ta jednostka żyje, uwięziona postać podlega następującym efektom:
+- **Niebiańscy Starsi, spójrzcie na mnie!** — dopóki ta jednostka żyje, Jia Mu zyskuje na Początku tury 200 Tarczy dla Korpusu i każdej Części
+- **Powinność Drogocennego Jadeitu** — dopóki ta jednostka żyje, uwięziona postać podlega następującym efektom:
 - staje się „unieruchomiona”
 - bonusy, HP i SP tej postaci nie mogą się zmieniać
-- **Odejście** — gdy ta jednostka zostaje pokonana, uwięziona postać wraca do walki w następnej turze.
-- **Odeprzeć Zło, Przywrócić Sprawiedliwość [破邪顯正]** — gdy ta jednostka zostaje pokonana przez Grzeszników, uruchamiają się następujące efekty:
+- **Opuszczenie domu** — gdy ta jednostka zostaje pokonana, uwięziona postać wraca do walki w następnej turze.
+- **Odeprzeć zło, przywrócić prawość** — gdy ta jednostka zostaje pokonana przez Grzeszników, uruchamiają się następujące efekty:
 - wszyscy sojusznicy przywracają 10 SP; wszyscy sojusznicy zyskują 2 [Wzrost Obrażeń] w następnej turze
 - nakłada 5 [Spętanie], 3 [Spadek Poziomu Ataku] i 5 [Wrażliwość] na Jia Mu przez następne 2 tury
 - postać uwięziona w tej jednostce przywraca SP do 45. przy powrocie zyskuje 2 [Wzrost Mocy Ataku]
 - zyskuje po 3 zasobów E.G.O każdej Afinności
 
-#### Starszy Niebios
+#### Niebiański Starszy
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 55) · też jako wsparcie.*
 
@@ -5519,7 +5519,7 @@ przy dochodzeniu do siebie z Paniki:
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                                         |
 | ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -5531,13 +5531,13 @@ przy dochodzeniu do siebie z Paniki:
 
 *Opis:* Część
 
-##### Umiejętność: Spraw mi Przyjemność (×2)
+##### Umiejętność: Zabaw mnie (×2)
 
 | Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Obuch |          5 |         +8 |      1 |    1 |
 
-##### Umiejętność: Potrzebuję więcej wigoru...
+##### Umiejętność: Potrzebuję witalności…
 
 | Poz. | Grzech | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------------ | ---------: | ---------: | -----: | ---: |
@@ -5545,13 +5545,13 @@ przy dochodzeniu do siebie z Paniki:
 
 **Pasywki:**
 
-- **O Najwyższy Xianrenie Nieśmiertelności** — posiada efekt [Wzniosła Nieśmiertelność]
-- **Bądźmy wiecznie wolni od starości i śmierci** — HP nie spada poniżej 1
+- **O, Najwyższy Nieśmiertelny Starszy** — posiada efekt [Wzniosła Nieśmiertelność]
+- **Wolni od starości i śmierci na wieki** — HP nie spada poniżej 1
 
 przy 1 HP, efekt [Wzniosła Nieśmiertelność] zmienia się w [Niedoskonała Nieśmiertelność]
-- **Wiedza o Nieśmiertelności** — jeżeli przy otrzymaniu trafienia HP tej jednostki spadnie do 1, przywraca 10 SP Grzesznikowi, który ją zaatakował; następnie zyskuje 3 losowe zasoby E.G.O najsłabiej posiadanych Afinności Grzechu (uruchamia się 1 raz, dopóki ta jednostka żyje)
+- **Wiedza o nieśmiertelności** — jeżeli przy otrzymaniu trafienia HP tej jednostki spadnie do 1, przywraca 10 SP Grzesznikowi, który ją zaatakował; następnie zyskuje 3 losowe zasoby E.G.O najsłabiej posiadanych Afinności Grzechu (uruchamia się 1 raz, dopóki ta jednostka żyje)
 
-#### Starszy Ziemi
+#### Ziemski Starszy
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 55) · też jako wsparcie.*
 
@@ -5564,7 +5564,7 @@ przy 1 HP, efekt [Wzniosła Nieśmiertelność] zmienia się w [Niedoskonała Ni
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                                         |
 | ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -5576,19 +5576,19 @@ przy 1 HP, efekt [Wzniosła Nieśmiertelność] zmienia się w [Niedoskonała Ni
 
 *Opis:* Część
 
-##### Umiejętność: Daj mi swój wigor (×2)
+##### Umiejętność: Daj mi swoją witalność (×2)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Obuch |          4 |         +6 |      2 |    1 |
 
-##### Umiejętność: Mądra Rada Xianren
+##### Umiejętność: Mądra rada Niebiańskiego Starszego
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Obuch |          5 |         +6 |      2 |    1 |
 
-##### Umiejętność: Potrzebuję więcej wigoru...
+##### Umiejętność: Potrzebuję witalności…
 
 | Poz. | Grzech | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------------ | ---------: | ---------: | -----: | ---: |
@@ -5596,13 +5596,13 @@ przy 1 HP, efekt [Wzniosła Nieśmiertelność] zmienia się w [Niedoskonała Ni
 
 **Pasywki:**
 
-- **O Najwyższy Xianrenie Nieśmiertelności** — posiada efekt [Wzniosła Nieśmiertelność]
-- **Bądźmy wiecznie wolni od starości i śmierci** — HP nie spada poniżej 1
+- **O, Najwyższy Nieśmiertelny Starszy** — posiada efekt [Wzniosła Nieśmiertelność]
+- **Wolni od starości i śmierci na wieki** — HP nie spada poniżej 1
 
 przy 1 HP, efekt [Wzniosła Nieśmiertelność] zmienia się w [Niedoskonała Nieśmiertelność]
-- **Wiedza o Nieśmiertelności** — jeżeli przy otrzymaniu trafienia HP tej jednostki spadnie do 1, przywraca 10 SP Grzesznikowi, który ją zaatakował; następnie zyskuje 3 losowe zasoby E.G.O najsłabiej posiadanych Afinności Grzechu (uruchamia się 1 raz, dopóki ta jednostka żyje)
+- **Wiedza o nieśmiertelności** — jeżeli przy otrzymaniu trafienia HP tej jednostki spadnie do 1, przywraca 10 SP Grzesznikowi, który ją zaatakował; następnie zyskuje 3 losowe zasoby E.G.O najsłabiej posiadanych Afinności Grzechu (uruchamia się 1 raz, dopóki ta jednostka żyje)
 
-#### Starszy Pioruna
+#### Mózgowy Starszy
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 55) · też jako wsparcie.*
 
@@ -5615,7 +5615,7 @@ przy 1 HP, efekt [Wzniosła Nieśmiertelność] zmienia się w [Niedoskonała Ni
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                                         |
 | ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -5627,19 +5627,19 @@ przy 1 HP, efekt [Wzniosła Nieśmiertelność] zmienia się w [Niedoskonała Ni
 
 *Opis:* Część
 
-##### Umiejętność: Daj mi swój wigor
+##### Umiejętność: Daj mi swoją witalność
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Obuch |          4 |         +6 |      2 |    1 |
 
-##### Umiejętność: Prawdziwa Rada Xianren
+##### Umiejętność: Prawdziwa rada Niebiańskiego Starszego
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Obuch |          7 |         +8 |      1 |    1 |
 
-##### Umiejętność: Potrzebuję więcej wigoru...
+##### Umiejętność: Potrzebuję witalności…
 
 | Poz. | Grzech | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------------ | ---------: | ---------: | -----: | ---: |
@@ -5647,15 +5647,15 @@ przy 1 HP, efekt [Wzniosła Nieśmiertelność] zmienia się w [Niedoskonała Ni
 
 **Pasywki:**
 
-- **O Najwyższy Xianrenie Nieśmiertelności** — posiada efekt [Wzniosła Nieśmiertelność]
-- **Bądźmy wiecznie wolni od starości i śmierci** — HP nie spada poniżej 1
+- **O, Najwyższy Nieśmiertelny Starszy** — posiada efekt [Wzniosła Nieśmiertelność]
+- **Wolni od starości i śmierci na wieki** — HP nie spada poniżej 1
 
 przy 1 HP, efekt [Wzniosła Nieśmiertelność] zmienia się w [Niedoskonała Nieśmiertelność]
-- **Wiedza o Nieśmiertelności** — jeżeli przy otrzymaniu trafienia HP tej jednostki spadnie do 1, przywraca 10 SP Grzesznikowi, który ją zaatakował; następnie zyskuje 3 losowe zasoby E.G.O najsłabiej posiadanych Afinności Grzechu (uruchamia się 1 raz, dopóki ta jednostka żyje)
+- **Wiedza o nieśmiertelności** — jeżeli przy otrzymaniu trafienia HP tej jednostki spadnie do 1, przywraca 10 SP Grzesznikowi, który ją zaatakował; następnie zyskuje 3 losowe zasoby E.G.O najsłabiej posiadanych Afinności Grzechu (uruchamia się 1 raz, dopóki ta jednostka żyje)
 
 ## Pula Canto VIII · część 3 (`a1c8p3`) — jednostki bez przypisanego etapu
 
-#### Szybki E.G.O N Corp.::Lepkość
+#### Szybkie E.G.O N Corp.::Lepkość
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -5675,25 +5675,25 @@ przy 1 HP, efekt [Wzniosła Nieśmiertelność] zmienia się w [Niedoskonała Ni
 
 *Opis:* Korpus
 
-##### Umiejętność: Wybuch Ran (×2)
+##### Umiejętność: Rozsadzenie ran (×2)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          4 |         +3 |      2 |    1 |
 
-##### Umiejętność: Zaplecenie Ran (×2)
+##### Umiejętność: Oplatanie ran (×2)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          4 |         +5 |      2 |    1 |
 
-##### Umiejętność: Roztapianie Mięsa
+##### Umiejętność: Topienie ciała
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Kłucie |          5 |         +3 |      3 |    1 |
 
-##### Umiejętność: Rzucający Cień (×3)
+##### Umiejętność: Rzucany cień (×3)
 
 | Poz. | Grzech | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------------ | ---------: | ---------: | -----: | ---: |
@@ -5701,11 +5701,11 @@ przy 1 HP, efekt [Wzniosła Nieśmiertelność] zmienia się w [Niedoskonała Ni
 
 **Pasywki:**
 
-- **Czterolistna Koniczyna** — na Początku tury zyskuje 5 [Oddech] i 2 Licznika [Oddech]
+- **Czterolistna koniczyna** — na Początku tury zyskuje 5 [Oddech] i 2 Licznika [Oddech]
 na etapie początku walki, jeżeli sojusznik z [Oddech] zada wrogowi trafienie krytyczne Umiejętnością, na następnym Początku tury nakłada losowemu sojusznikowi 5 Siły [Oddech] i 2 Licznika [Oddech]. (uruchamia się 1 raz na turę)
-- **Smakowite Mięso** — przy 50% HP lub mniej: przy trafieniu wrogów z [Krwawienie], przywraca 1% całkowitego HP za każdy [Krwawienie] celu (maks. 10%; 1 raz na walkę)
+- **Smakowite mięso** — przy 50% HP lub mniej: przy trafieniu wrogów z [Krwawienie], przywraca 1% całkowitego HP za każdy [Krwawienie] celu (maks. 10%; 1 raz na walkę)
 
-#### Zwinny E.G.O N Corp.::Lepkość
+#### Zwinne E.G.O N Corp.::Lepkość
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -5725,25 +5725,25 @@ na etapie początku walki, jeżeli sojusznik z [Oddech] zada wrogowi trafienie k
 
 *Opis:* Część
 
-##### Umiejętność: Rozdzieranie Ran (×2)
+##### Umiejętność: Rozdrapanie rany (×2)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          4 |         +3 |      2 |    1 |
 
-##### Umiejętność: Przeszarpnięcie Ran (×2)
+##### Umiejętność: Przejechanie po ranach (×2)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          4 |         +5 |      2 |    1 |
 
-##### Umiejętność: Dzieranie Mięsa
+##### Umiejętność: Wyrywanie ciała
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Kłucie |          5 |         +3 |      3 |    1 |
 
-##### Umiejętność: Rzucający Cień (×3)
+##### Umiejętność: Rzucany cień (×3)
 
 | Poz. | Grzech | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------------ | ---------: | ---------: | -----: | ---: |
@@ -5751,6 +5751,6 @@ na etapie początku walki, jeżeli sojusznik z [Oddech] zada wrogowi trafienie k
 
 **Pasywki:**
 
-- **Czterolistna Koniczyna** — na Początku tury zyskuje 5 [Oddech] i 2 Licznika [Oddech]
+- **Czterolistna koniczyna** — na Początku tury zyskuje 5 [Oddech] i 2 Licznika [Oddech]
 na etapie początku walki, jeżeli sojusznik z [Oddech] zada wrogowi trafienie krytyczne Umiejętnością, na następnym Początku tury nakłada losowemu sojusznikowi 5 Siły [Oddech] i 2 Licznika [Oddech]. (uruchamia się 1 raz na turę)
-- **Smakowite Mięso** — przy 50% HP lub mniej: przy trafieniu wrogów z [Krwawienie], przywraca 1% całkowitego HP za każdy [Krwawienie] celu (maks. 10%; 1 raz na walkę)
+- **Smakowite mięso** — przy 50% HP lub mniej: przy trafieniu wrogów z [Krwawienie], przywraca 1% całkowitego HP za każdy [Krwawienie] celu (maks. 10%; 1 raz na walkę)

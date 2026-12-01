@@ -18,7 +18,7 @@
 | Płomień Czwartej Zapałki   | Wyłączny Sprzęt E.G.O Ryōshū |
 | Czerwone Oczy              | Wyłączny Sprzęt E.G.O Ryōshū |
 | Czerwone Oczy (Otwarte)    | Wyłączny Sprzęt E.G.O Ryōshū |
-| Oranżada                   | Wyłączny Sprzęt E.G.O Ryōshū |
+| Soda                       | Wyłączny Sprzęt E.G.O Ryōshū |
 | Ślepa Obsesja              | Wyłączny Sprzęt E.G.O Ryōshū |
 | Pogarda, Bojaźń            | Wyłączny Sprzęt E.G.O Ryōshū |
 | Ból w Piersi               | Wyłączny Sprzęt E.G.O Ryōshū |
@@ -208,11 +208,11 @@ jeżeli Prędkość głównego celu ataku jest niższa niż użytkownika o 3 lub
 Moneta 1: [Przy Trafieniu] jeżeli cel ma 3+ [Spętanie], zadaje +50% obrażeń  
 Moneta 1: [Przy Trafieniu] jeżeli ta Umiejętność Przełamie lub pokona cel, użytkownik i 1 sojusznik z najniższym HP odzyskują 10% Maks. HP
 
-### Oranżada
+### Soda
 
 *Wyłączny Sprzęt E.G.O Ryōshū*
 
-#### Przebudzenie: Oranżada
+#### Przebudzenie: Soda
 
 | Ulepszenie | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------------- | --------- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -237,7 +237,7 @@ Moneta 1: [Przy Trafieniu] nakłada 4 [Wstrząs]
 Moneta 1: [Przy Trafieniu] nakłada 6 [Zatonięcie]  
 Moneta 1: [Przy Zabiciu] zyskuje 3 zasoby E.G.O 1 losowego Grzechu, którego zasoby aktualnie posiada; wszyscy sojusznicy odzyskują 3 SP
 
-#### Erozja: Oranżada
+#### Erozja: Soda
 
 | Ulepszenie | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------------- | --------- | ---------: | ---------: | -----: | -----------: | ---: |

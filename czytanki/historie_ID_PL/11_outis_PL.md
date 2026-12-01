@@ -2,7 +2,7 @@
 
 > **Uwaga dla czytelnika:** teksty w wersji polskiej; sceny Historii Tożsamości z `StoryData/` (Teatr Opowieści), kolejność wg numeru Identity. Historie bez przekładu pozostają w oryginale (angielskim).
 
-## Salsu Rodu Ostrza: historia Outis
+## Zabójca Rodu Ostrza: historia Outis
 
 **Outis** (*Blade Lineage Salsu*): Najważniejsze to ciąć w pas. Stopy muszą śmigać jak błyskawica…
 **Outis:** Tak brzmiały twoje słowa.
@@ -202,7 +202,7 @@ Has she deceived even herself for her singular goal? ... Or is that merely an ex
 Alas, the answers will never be known. But that is how this contract will end.
 Because the child will gladly meet the altered trajectory of her own making.
 
-## Główna Kamerdynerka Wichrowych Wzgórz: historia Outis — Główny kamerdyner Wichrowych Wzgórz
+## Główna Kamerdynerka Wichrowych Wzgórz: historia Outis — Chief Butler Wuthering Heights
 
 **Outis** (*Wuthering Heights*): I have prepared the tea as you have requested. There is a chill in the manor; please imbibe the tea before it cools.
 The child placed the cup on the table with such graceful dexterity that it barely made any noise. There wasn't even the infinitesimally small clatter of the teacup against the saucer.
@@ -982,7 +982,7 @@ There was no room left in me for "pity."
 **Outis:** Hah! Bring it on!
 **Outis:** I'll be damned if I let you take even a single scrap from me!
 
-## P11116 — Szef Biura Klina
+## P11116 — Szef Biura Klin
 
 [Report No. 5A71-1. Routine Activity Record and Supporting Documentation. Filed by Outis, Representative of Wedge Office.]
 Today, I took custody of the effects left behind by our partner Office.
@@ -1037,7 +1037,7 @@ I will conclude my report here.
 
 | Identity | Tytuł historii | Wersja |
 |---|---|---|
-| 11102 | Salsu Rodu Ostrza: historia Outis | PL |
+| 11102 | Zabójca Rodu Ostrza: historia Outis | PL |
 | 11103 | Dyrektor G Corp.: historia Outis | PL |
 | 11104 | Dyrektor Południowej Sekcji 6 Stowarzyszenia Seven: historia Outis | PL |
 | 11105 | Fikserka Biura Trzonowca: historia Outis | EN (fallback) |

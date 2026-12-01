@@ -654,7 +654,7 @@ One, the march must never end.
 Two, I must raise my kingdom.
 ... And no more.
 
-## P10514 — Lobotomy E.G.O:: Szerszeń [Modyfikacja]
+## P10514 — Lobotomy E.G.O:: Hornet [Modyfikacja]
 
 **Meursault** (*Welfare Team Captain*): Victim #4 already.
 **???** (*Welfare Team Clerk*): Hnnngh...

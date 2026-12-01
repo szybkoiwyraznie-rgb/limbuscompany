@@ -7,10 +7,9 @@
       "origin": "ai"
     },
     "dataList[id=814701].name": {
-      "pl": "Korpus",
+      "pl": "Tułów",
       "kr_sha256": "7e2e396e44f9f1c8e7d2e0557a3fa15e374b423411c8cd9978a1f391b53f3232",
-      "en_sha256": "6ccaa6415b5ee449e3c5c716f57b4608ebe3b780f5aa6b077bc5d8eee5d961f9",
-      "origin": "ai"
+      "en_sha256": "6ccaa6415b5ee449e3c5c716f57b4608ebe3b780f5aa6b077bc5d8eee5d961f9"
     },
     "dataList[id=8147].desc": {
       "pl": "Wróg zwykły",
@@ -19,10 +18,9 @@
       "origin": "ai"
     },
     "dataList[id=8147].name": {
-      "pl": "Zielony Świt - Wątpliwość - α",
+      "pl": "Zielony Świt - Zwątpienie - α",
       "kr_sha256": "4368a7a644fcc413437e924d0e60206f6ad915ec1887ffca96bc063becd449ec",
-      "en_sha256": "88eaa4ef920059433d10927345c1266b55198170444799e8d4a67d0c0fd0e85a",
-      "origin": "ai"
+      "en_sha256": "88eaa4ef920059433d10927345c1266b55198170444799e8d4a67d0c0fd0e85a"
     },
     "dataList[id=814801].desc": {
       "pl": "Część",
@@ -31,10 +29,9 @@
       "origin": "ai"
     },
     "dataList[id=814801].name": {
-      "pl": "Korpus",
+      "pl": "Tułów",
       "kr_sha256": "7e2e396e44f9f1c8e7d2e0557a3fa15e374b423411c8cd9978a1f391b53f3232",
-      "en_sha256": "6ccaa6415b5ee449e3c5c716f57b4608ebe3b780f5aa6b077bc5d8eee5d961f9",
-      "origin": "ai"
+      "en_sha256": "6ccaa6415b5ee449e3c5c716f57b4608ebe3b780f5aa6b077bc5d8eee5d961f9"
     },
     "dataList[id=8148].desc": {
       "pl": "Wróg zwykły",
@@ -43,10 +40,9 @@
       "origin": "ai"
     },
     "dataList[id=8148].name": {
-      "pl": "Zielony Świt - Wątpliwość - β",
+      "pl": "Zielony Świt - Zwątpienie - β",
       "kr_sha256": "3fe7b2fc83b1ebfb211caa714381980c7bbc4db4d35d32481fcf72daeb25b54c",
-      "en_sha256": "6bf3353375954850eacd5259fc94a1fb399146e6b6a4f7c6dbd67b7bd4c6ad5b",
-      "origin": "ai"
+      "en_sha256": "6bf3353375954850eacd5259fc94a1fb399146e6b6a4f7c6dbd67b7bd4c6ad5b"
     },
     "dataList[id=814901].desc": {
       "pl": "Część",
@@ -55,10 +51,9 @@
       "origin": "ai"
     },
     "dataList[id=814901].name": {
-      "pl": "Korpus",
+      "pl": "Tułów",
       "kr_sha256": "7e2e396e44f9f1c8e7d2e0557a3fa15e374b423411c8cd9978a1f391b53f3232",
-      "en_sha256": "6ccaa6415b5ee449e3c5c716f57b4608ebe3b780f5aa6b077bc5d8eee5d961f9",
-      "origin": "ai"
+      "en_sha256": "6ccaa6415b5ee449e3c5c716f57b4608ebe3b780f5aa6b077bc5d8eee5d961f9"
     },
     "dataList[id=8149].desc": {
       "pl": "Wróg zwykły",
@@ -67,10 +62,9 @@
       "origin": "ai"
     },
     "dataList[id=8149].name": {
-      "pl": "Zielony Świt - Wątpliwość - γ",
+      "pl": "Zielony Świt - Zwątpienie - γ",
       "kr_sha256": "1314ce550c325024dd19feaca2a4ffa96888044fd4ba015ac1c4233e683824fa",
-      "en_sha256": "7d35b65497e0c967c496fcd09b7bfae36c1910d31b4d8dc1808f4d8ad76ac247",
-      "origin": "ai"
+      "en_sha256": "7d35b65497e0c967c496fcd09b7bfae36c1910d31b4d8dc1808f4d8ad76ac247"
     },
     "dataList[id=815001].desc": {
       "pl": "Część",
@@ -79,10 +73,9 @@
       "origin": "ai"
     },
     "dataList[id=815001].name": {
-      "pl": "Korpus",
+      "pl": "Tułów",
       "kr_sha256": "7e2e396e44f9f1c8e7d2e0557a3fa15e374b423411c8cd9978a1f391b53f3232",
-      "en_sha256": "6ccaa6415b5ee449e3c5c716f57b4608ebe3b780f5aa6b077bc5d8eee5d961f9",
-      "origin": "ai"
+      "en_sha256": "6ccaa6415b5ee449e3c5c716f57b4608ebe3b780f5aa6b077bc5d8eee5d961f9"
     },
     "dataList[id=8150].desc": {
       "pl": "Wróg zwykły",
@@ -91,10 +84,9 @@
       "origin": "ai"
     },
     "dataList[id=8150].name": {
-      "pl": "Zielony Świt - Wątpliwość - δ",
+      "pl": "Zielony Świt - Zwątpienie - δ",
       "kr_sha256": "838cfc4b2d496296e9d573034ee12b9541c3cf7d4b878a1bcfcf376e0378a1c4",
-      "en_sha256": "41557853d1f2ff09abdc88142ce93b6a6144519af801f39934f587d6cab2c2da",
-      "origin": "ai"
+      "en_sha256": "41557853d1f2ff09abdc88142ce93b6a6144519af801f39934f587d6cab2c2da"
     },
     "dataList[id=90106].desc": {
       "pl": "Wróg zwykły",
@@ -103,10 +95,9 @@
       "origin": "ai"
     },
     "dataList[id=90106].name": {
-      "pl": "Zielony Świt - Wątpliwość - α",
+      "pl": "Zielony Świt - Zwątpienie - α",
       "kr_sha256": "4368a7a644fcc413437e924d0e60206f6ad915ec1887ffca96bc063becd449ec",
-      "en_sha256": "88eaa4ef920059433d10927345c1266b55198170444799e8d4a67d0c0fd0e85a",
-      "origin": "ai"
+      "en_sha256": "88eaa4ef920059433d10927345c1266b55198170444799e8d4a67d0c0fd0e85a"
     },
     "dataList[id=90107].desc": {
       "pl": "Wróg zwykły",
@@ -115,10 +106,9 @@
       "origin": "ai"
     },
     "dataList[id=90107].name": {
-      "pl": "Zielony Świt - Wątpliwość - β",
+      "pl": "Zielony Świt - Zwątpienie - β",
       "kr_sha256": "3fe7b2fc83b1ebfb211caa714381980c7bbc4db4d35d32481fcf72daeb25b54c",
-      "en_sha256": "6bf3353375954850eacd5259fc94a1fb399146e6b6a4f7c6dbd67b7bd4c6ad5b",
-      "origin": "ai"
+      "en_sha256": "6bf3353375954850eacd5259fc94a1fb399146e6b6a4f7c6dbd67b7bd4c6ad5b"
     },
     "dataList[id=90108].desc": {
       "pl": "Wróg zwykły",
@@ -127,10 +117,9 @@
       "origin": "ai"
     },
     "dataList[id=90108].name": {
-      "pl": "Zielony Świt - Wątpliwość - γ",
+      "pl": "Zielony Świt - Zwątpienie - γ",
       "kr_sha256": "1314ce550c325024dd19feaca2a4ffa96888044fd4ba015ac1c4233e683824fa",
-      "en_sha256": "7d35b65497e0c967c496fcd09b7bfae36c1910d31b4d8dc1808f4d8ad76ac247",
-      "origin": "ai"
+      "en_sha256": "7d35b65497e0c967c496fcd09b7bfae36c1910d31b4d8dc1808f4d8ad76ac247"
     },
     "dataList[id=90109].desc": {
       "pl": "Wróg zwykły",
@@ -139,10 +128,9 @@
       "origin": "ai"
     },
     "dataList[id=90109].name": {
-      "pl": "Zielony Świt - Wątpliwość - δ",
+      "pl": "Zielony Świt - Zwątpienie - δ",
       "kr_sha256": "838cfc4b2d496296e9d573034ee12b9541c3cf7d4b878a1bcfcf376e0378a1c4",
-      "en_sha256": "41557853d1f2ff09abdc88142ce93b6a6144519af801f39934f587d6cab2c2da",
-      "origin": "ai"
+      "en_sha256": "41557853d1f2ff09abdc88142ce93b6a6144519af801f39934f587d6cab2c2da"
     }
   }
 }

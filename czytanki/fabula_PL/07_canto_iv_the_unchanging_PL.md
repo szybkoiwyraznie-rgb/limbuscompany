@@ -429,9 +429,9 @@ And we would break that stillness with nonchalance.
 **Rodion:** Joking, Faust. Joking. See?
 **Dante:** ……
 **Dongrang:** Let’s move on to the request—
-**Szurenne** (*K Corp. Laboratory*): You’re bringing outsiders into the building now… What are you, a field trip guide, Dongrang?
+**Shrenne** (*K Corp. Laboratory*): You’re bringing outsiders into the building now… What are you, a field trip guide, Dongrang?
 **Dongrang:** Ah. Pardon me for a moment. This is Shrenne. She’s the manager of the department next to mine and a colleague who joined the company at the same time as I did. Visiting me to hurl hurtful words takes up much of her daily routine.
-**Shrenne** (*K Corp. Laboratory*): I figured someone’s got to point out the massive drain on our company's welfare budget that is your team.
+**Shrenne:** I figured someone’s got to point out the massive drain on our company's welfare budget that is your team.
 **Dongrang:** Ah, if you’re wondering about how we spend our welfare budget… You’ll see when the Department of the Year trophy is awarded. Right, Samjo?
 **Samjo:** It would take a full day to list the benefits the department chosen as the best receives.
 **Shrenne:** Eugh, you’re snobs, the both of you.

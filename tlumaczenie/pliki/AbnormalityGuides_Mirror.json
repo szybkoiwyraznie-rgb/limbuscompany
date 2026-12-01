@@ -9,8 +9,7 @@
     "dataList[id=8082].name": {
       "pl": "Kromer",
       "kr_sha256": "99046ff549139b9031db0470ea4761d8f2d925c9f6555733a47078f837cc07a5",
-      "en_sha256": "50654867b5e41b1d2926958744a4e1cacbe55bbb33200a7b849fc8ed7bee674f",
-      "origin": "ai"
+      "en_sha256": "50654867b5e41b1d2926958744a4e1cacbe55bbb33200a7b849fc8ed7bee674f"
     },
     "dataList[id=8082].storyList[level=0].story": {
       "pl": "Naprawdę nie czuję ochoty na pisanie dzienników...\nLecz zrobię to... jeśli muszę.\nNie walczyłam z Kromer przedtem ani nie widziałam, jak wojska N Corp walczą... Lecz z tego, co mogłam wywnioskować, ona pewnie zna się na szermierce. Zawsze nosiła przy sobie jeden.\nJeśli chodzi o jej wygląd... Nie za bardzo różniący się od tego, co pamiętam, oprócz trochę wyższego wzrostu...\nI, ten dezorientujący śmiech...\nUnnh, czy mogę skończyć tu?\n→ Nic z tego nie pomaga.",
@@ -37,10 +36,9 @@
       "origin": "ai"
     },
     "dataList[id=8083].name": {
-      "pl": "Kromer, która chciała być Pierwszym Człowiekiem",
+      "pl": "Kromer, Niedoszła Pierwsza Istota",
       "kr_sha256": "9929c42b2cb80c876009e7d8b9bf3857b0b803db6bb5467fa1e86b196b92c988",
-      "en_sha256": "9961c2158b9107654a6b25476c2356f4d0b363d0fe17a146c59bea84c5008bfe",
-      "origin": "ai"
+      "en_sha256": "9961c2158b9107654a6b25476c2356f4d0b363d0fe17a146c59bea84c5008bfe"
     },
     "dataList[id=8083].storyList[level=0].story": {
       "pl": "Gdy o tym myślę, Kromer zawsze miała obsesję na punkcie ciała.\nI ta obsesja skumulowała się w to, co teraz widzimy... Ohydne stworzenie.\nPierwotnie... Zgadzałam się z nią. Pomysł na zastąpienie ciała czymś innym był nieprzyjemny dla mnie.\nLecz teraz widzę. Co naprawdę jest nieprzyjemne... to wierzyć, że twoja myśl jest jedyną poprawną... i pozwalać, by ta myśl połknęła twój umysł w całości.",
@@ -55,10 +53,9 @@
       "origin": "ai"
     },
     "dataList[id=8084].name": {
-      "pl": "Bezgłowy Ichtis",
+      "pl": "Bezgłowa Ryba",
       "kr_sha256": "b4f6872f9cd092e6b1d3a3099cd7b873be9d5292431fea651a91b11291e45047",
-      "en_sha256": "a8fa217d2974000b703cfab2e142f009e2d799d6a9abebdbbc2d292307c9f24b",
-      "origin": "ai"
+      "en_sha256": "a8fa217d2974000b703cfab2e142f009e2d799d6a9abebdbbc2d292307c9f24b"
     },
     "dataList[id=8084].storyList[level=0].story": {
       "pl": "Ma wygląd ryby.\n-Jej głowa została odcięta.\n-Powierzchnia cięcia jest czysta; zdaje się być dokonana jednostronnym ostrzem, takim jak nóż czy kosa.\n-Przejawia ruch mimo braku głowy. Świadom jestem tego, że to, czy anomalia ma nietkniętą głowę, jest zupełnie nieistotne dla jej zdolności do przejawiania aktywności, lecz odnotuję to tak czy inaczej.\n-Nadmuchany worek widoczny w okolicy klatki piersiowej. Nie zdołałem dokonać jasnej obserwacji.\n-Nowe odkrycia odnotuję w przyszłym sprawozdaniu.",
@@ -79,10 +76,9 @@
       "origin": "ai"
     },
     "dataList[id=8085].name": {
-      "pl": "Pies Stróżujący Zaułków",
+      "pl": "Zaułkowy Pies Stróżujący",
       "kr_sha256": "c4f0cb1fa9dbfc6198496adb1e4756fc86484268658a0eeaf69b070e3b2760b3",
-      "en_sha256": "c80a0ef10c8fb477b5ac1b5cfe46e25ae2119d761a3158d3a93536388b64ce7a",
-      "origin": "ai"
+      "en_sha256": "c80a0ef10c8fb477b5ac1b5cfe46e25ae2119d761a3158d3a93536388b64ce7a"
     },
     "dataList[id=8085].storyList[level=0].story": {
       "pl": "Opiszę moje wrażenia ze starcia z tym.\nMa wygląd trzech ciemno umaszczonych wilków zszytych razem w delikatnej operacji. Nie, być może było ich więcej, gdyż posiadała więcej niż trzy pyski.\nNa wierzchu psich łbów była postać osoby, zwęglonej ponad rozpoznanie. Choć spalenie tamtego stopnia normalnie zredukowałoby taką postać do popiołów, jej forma była stała jak się da, jej mięśnie nawet przejawiały ruch.\nDodatkowo stos drewnianych słupów telefonicznych jest wbity w ciała wilków, jak kołki w więźnia. Zdają się periodycznie wydobywać elektryczność, lecz nie mogłem pojąć, jakimi środkami zdołają to uczynić.\nTyle mam do podania.",
@@ -109,10 +105,9 @@
       "origin": "ai"
     },
     "dataList[id=8086].name": {
-      "pl": "Wstrząsowa Stonoga",
+      "pl": "Skolopendra Porażająca",
       "kr_sha256": "566b3f75f6da44d7f4c72eb47cf485c2c8fbd3f82d66a7b9e7fb8e6082610db7",
-      "en_sha256": "118a965f744e7283ea63e1b048a7d62778dcebd1d6db9b6d7be7653125fa6c13",
-      "origin": "ai"
+      "en_sha256": "118a965f744e7283ea63e1b048a7d62778dcebd1d6db9b6d7be7653125fa6c13"
     },
     "dataList[id=8086].storyList[level=1].story": {
       "pl": "Tak... Ta stonogopodobna rzecz, co?\n\nTak ją mianują, ale nie jestem pewien, czy to właściwa nazwa dla czegoś ubranego w wielki łańcuch stalowego pancerza.\n\nAh, cóż… Chyba takimi są anomalie.\n\nDobrze… Zaczynając od wyglądu, wygląda jak ogromna seria błękitnych płyt stali połączonych razem. Jakoś jak robot.\n\nOczy były czerwone… i mignęły czasem.\n\nCzasem… Nie, czy to właściwie całkiem częste? Widziałem iskry odbijające się wokół jego ciała, jakby płynęła elektryczność. Jeśli widoczne gołym okiem, to znaczy, że napięcie jest całkiem wysokie... Nie skończy się jedynie na ukłuciu, gdy cię dotknie, to na pewno.\n\n→ Stonoga… Mi wyglądała bardziej jak wąż. Zwijała się w spiralę i tylko pałała wzrokiem.\n\n→ Słusznie, ale… Czy węże miały nogi tam, gdzie żyłeś? Nie wolno mianować tamtej wężem.\n\n→ No miały, co?\n\n→ Są nogate węże.\n\n→ O, ja też je widziałem.\n\n→ ... Czy jestem jedynym dziwakiem?\n\n→ Jesteś taki zabawny, kochanie~",
@@ -139,10 +134,9 @@
       "origin": "ai"
     },
     "dataList[id=8087].name": {
-      "pl": "Błędny Lis",
+      "pl": "Włóczęga Lis",
       "kr_sha256": "89816fbc3d677c96a580e8d7787174df113e4d53ae315fa8752e23e2cfb18655",
-      "en_sha256": "e2489665ce5d9394091f7c4661aed43aeedab65fa54aa178dc5870a4a83000a9",
-      "origin": "ai"
+      "en_sha256": "e2489665ce5d9394091f7c4661aed43aeedab65fa54aa178dc5870a4a83000a9"
     },
     "dataList[id=8087].storyList[level=1].story": {
       "pl": "Hmm... Jak to ubrać...\n\nMoje pierwsze wrażenie o niej było, żałosne... i nędzne.\n\nWyglądała jak wielki wilk... nie, właściwie lis. Patrzyła na nas i warczała.\n\nNa jej ciele... stare parasole były wpięte. Nie jeden, kilka.\n\nNie wygląda, jakby zostawili je ktoś próbujący ją zaatakować... Gdyby tak było, ostre części byłyby wpięte w jej ciało najpierw.\n\nZastanawiam się, czemu uchwyty parasoli były wpięte w nią.\n\nZdawała się być ekstremalnie czujna wobec nas. Nie tak, jakby było dużo anomalii, które nie przejawiały wrogości, ale... Nie sądzę, by wiele z nich pozostawało „czujnych” jak ta.\n\n... Mm, zatrzymam się tu na razie...",
@@ -169,10 +163,9 @@
       "origin": "ai"
     },
     "dataList[id=8089].name": {
-      "pl": "By Nikt Nie Płakał",
+      "pl": "Aby Nikt Nie Płakał",
       "kr_sha256": "2c54ae6796f8f632ca927767e50556d5f7ea02e127cf782f8a6fc4423a34d8c6",
-      "en_sha256": "5b0d4e31944a59cebca590808f82da35e272f3b52ec801ab3aa76c70685b457e",
-      "origin": "ai"
+      "en_sha256": "5b0d4e31944a59cebca590808f82da35e272f3b52ec801ab3aa76c70685b457e"
     },
     "dataList[id=8089].storyList[level=1].story": {
       "pl": "Cóż... To wygląda jak upiornie wyglądający klocek drewna.\n\nMa krew po całym... i papiery, także.\n\nNie były częste, ale widziałem takie rzeczy w Zakamarkach od czasu do czasu. O czym to było, przekleństwa...? Było śmieszne dla mnie, że niektórzy cwaniaczki naprawdę wierzyli w tę głupotę.\n\n...Gah, chyba nie była to totalna bzdura, skąd widzę tamtą rzecz własnymi oczami.\n\nTen klocek drewna, ta rzecz się rusza.\n\nPrzysięgnąłbym, że była sztywna jak drewno, gdy widzieliśmy ją w Lochach Lustra czy co, jak rekwizyty do filmu horroru.\n\nAtaki nie są dużo, ale gdy widzisz pełny blok drewna jak tamten... lecący na ciebie z taką prędkością, trochę to straszy.\n\nCzuje się, jakby jeden cios mógł pęknąć kość czy dwie.\n\n...Cóż, nie zamierzam usiąść i pozwolić jej na trafienie mnie.",
@@ -201,8 +194,7 @@
     "dataList[id=8090].name": {
       "pl": "Wróżkowy Dżentelmen",
       "kr_sha256": "e23e5a9a7e2c1c1d68583f7f74a8a123325ae1fc90cc99cbe0c86f75d7b1b0f0",
-      "en_sha256": "9e73cfce0aad0c0e914038930f9d254c361d6e551c16a7797e29a2293f8535b8",
-      "origin": "ai"
+      "en_sha256": "9e73cfce0aad0c0e914038930f9d254c361d6e551c16a7797e29a2293f8535b8"
     },
     "dataList[id=8090].storyList[level=1].story": {
       "pl": "Czuje się okropnie dużo jakbyście ciągle kazali mi robić wszystkie ohydne rzeczy... To tylko przeczucie, prawda…?\n\nEh, tak czy inaczej... Zapiszę, co wiem o tamtej zgniłej galaretce o smaku herbaty.\n\nJeśli pytacie, czemu znam to w takim szczególe~\n\n...Bo zostałam włożona do tamtej ohydnej mordy jego.\n\nZnaczy, gdy tylko spojrzenia się spotkały, poleciał w górę, jak swush~ znienacka, a potem zgniotł mnie ustami na jego brzuchu! Jak, splorch, wiesz?\n\nŚmierdziało tak źle… Ugh, tak to nienawidzę.\n\nOh... Teraz, gdy o tym myślę, zapach sam w sobie nie był taki dziwny.\n\nBył tylko zbyt... beznadziejnie słodki, chyba? Mój nos prawie zdrętwiał.\n\nTak czy inaczej, czuło się naprawdę dziwnie.\n\n→ Hmm... Czy był tak plugawy? Jeśli chodzi o mnie, zapach tych... galaretopodobnych kawałków odbijających się przy każdym ataku był całkiem w porządku.\n\n→ Stymulowała mnie. (Popiół papierosowy przesiąkł w ten odcinek notatki.)\n\n→ Miał właściwości wzmacniające i dawał ogólne uniesienie psychiczne.",
@@ -229,10 +221,9 @@
       "origin": "ai"
     },
     "dataList[id=8092].name": {
-      "pl": "Długonoga Wróżka",
+      "pl": "Wróżka-Długonóżka",
       "kr_sha256": "3f9fdc150789304a9c321e502144e7f271541222a769fdd130571b5f204cfd20",
-      "en_sha256": "a7430a50b0b5cb78f5cc5503028f7e61f6df160ad67db8d5b58152bf2def9804",
-      "origin": "ai"
+      "en_sha256": "a7430a50b0b5cb78f5cc5503028f7e61f6df160ad67db8d5b58152bf2def9804"
     },
     "dataList[id=8092].storyList[level=1].story": {
       "pl": "To... było jak zielona, półprzezroczysta galareta.\n\nTo nie jest mój pierwszy raz widzenia takich rzeczy... Więc gdy zajrzałem do dzienników obserwacji, te rzeczy były wszystkie mianowane wróżkami. W takim razie obstawiam, że ta rzecz jest wróżką, także. Nawet ma niezwykle małe skrzydła.\n\nCóż, cokolwiek jest mianowane, chyba jest to nic więcej niż anomalia pod koniec dnia.\n\nTak czy inaczej... Jego lewe ramię było jak długa łopatka, jeśli wolno to tak nazwać... Dobrze, było także jak te kleiste taśmy, które czasem widuje się w restauracjach Zakamarków.\n\nI na drugiej ręce... dzierżyła wielki liść. Czterolistna koniczynka, prawda? Trzymała ją jak parasol.\n\nHę... Parasol.\n\nDokładnie. Wyglądało, jakby w tamtej okolicy zawsze padało.\n\nDeszcz był nieprzyjemny... Czuł się błotnisto i duszno. To było jak być ochlapanym morską wodą z łamiącej się fali.\n\nNie czuło się zbyt silne. Cóż, rozgryzę więcej, gdy będziemy walczyć.",
@@ -259,10 +250,9 @@
       "origin": "ai"
     },
     "dataList[id=8094].name": {
-      "pl": "Złociste Jabłko",
+      "pl": "Złote Jabłko",
       "kr_sha256": "b7f91ea7d70ed1e9516e77accae682818a73d313c516ce1db6c1d770dbe6fb45",
-      "en_sha256": "d7270ab860ace8e552323e951cde67f70e16d4b9018f64b8393aa01692c2016f",
-      "origin": "ai"
+      "en_sha256": "d7270ab860ace8e552323e951cde67f70e16d4b9018f64b8393aa01692c2016f"
     },
     "dataList[id=8094].storyList[level=0].story": {
       "pl": "Ostatni raz pisałem dziennik obserwacji, gdy byłem dzieckiem, więc nie jestem pewien, czy dam radę, ale...\nChyba rozkazy są rozkazami.\nNo, ehh... Zacząć od opisu jego wyglądu?\nHm, dobrze. To było jabłko.\nOgromne, groteskowe jabłko z kończynami.\nOsobiście mówiąc, czy to nie przeraża was, gdy produkt spożywczy robi się cały masywny albo zaczyna chodzić sam? Czy tylko ja tak mam?\nZszedłem z tematu. Tak czy inaczej, tamto jabłko było złote. Zdecydowanie nie coś z przeciętnego sadu. Mmm, dobrze. To to, co się mianuje anomalią, co?\nNo więc tak, ta anomalijna jabłkarska szła sobie dumnie sama.\nWięc ja... Narastała we mnie rosnąca ochota, by posiekać to jabłko. Było to prawie magnetyczne. Trudno wyjaśnić.\n...Cóż, nie znajdziecie wielu ludzi, którzy nienawidzą jabłek tak jak ja. Chyba to kwestia mojej niezwykłej przeszłości.\nPostanowiliśmy cofnąć się na razie, bo mieliśmy zbyt mało wywiadu, by próbować walczyć.\nPewnie weźmiemy się do tego w pewnym momencie, więc zapiszę więcej, gdy ten czas nadejdzie.\n→ Jak nieuporządkowane. Czy twoje sprawozdania były równie żałosne podczas służby wojskowej?\n→ Vergilius rozkazał nam pisać te jakkolwiek chcemy. Dante też się z tym zgadzał.\n→ …Jeśli Kierownik jest z tym w porządku, nie będę protestował.\n→ [Na papierze pozostaje oparzenie papierosowe.] S.P.C.\n→ Serio, jakie to drobne zażalenie.",
@@ -291,8 +281,7 @@
     "dataList[id=8095].name": {
       "pl": "Fałszywe Jabłko",
       "kr_sha256": "e35a677c1a700fc49b6eb2d6e46c910cb5d881708ee5fd3b7a97eb8ac8368e39",
-      "en_sha256": "dfc65a6ba5ac6d3378013c7e657ba2739c7a5ccaa541c7a5106917f573eb250e",
-      "origin": "ai"
+      "en_sha256": "dfc65a6ba5ac6d3378013c7e657ba2739c7a5ccaa541c7a5106917f573eb250e"
     },
     "dataList[id=8095].storyList[level=0].story": {
       "pl": "Ostatni raz pisałem dziennik obserwacji, gdy byłem dzieckiem, więc nie jestem pewien, czy dam radę, ale...\nChyba rozkazy są rozkazami.\nNo, ehh... Zacząć od opisu jego wyglądu?\nHm, dobrze. To było jabłko.\nOgromne, groteskowe jabłko z kończynami.\nOsobiście mówiąc, czy to nie przeraża was, gdy produkt spożywczy robi się cały masywny albo zaczyna chodzić sam? Czy tylko ja tak mam?\nZszedłem z tematu. Tak czy inaczej, tamto jabłko było złote. Zdecydowanie nie coś z przeciętnego sadu. Mmm, dobrze. To to, co się mianuje anomalią, co?\nNo więc tak, ta anomalijna jabłkarska szła sobie dumnie sama.\nWięc ja... Narastała we mnie rosnąca ochota, by posiekać to jabłko. Było to prawie magnetyczne. Trudno wyjaśnić.\n...Cóż, nie znajdziecie wielu ludzi, którzy nienawidzą jabłek tak jak ja. Chyba to kwestia mojej niezwykłej przeszłości.\nPostanowiliśmy cofnąć się na razie, bo mieliśmy zbyt mało wywiadu, by próbować walczyć.\nPewnie weźmiemy się do tego w pewnym momencie, więc zapiszę więcej, gdy ten czas nadejdzie.\n→ Jak nieuporządkowane. Czy twoje sprawozdania były równie żałosne podczas służby wojskowej?\n→ Vergilius rozkazał nam pisać te jakkolwiek chcemy. Dante też się z tym zgadzał.\n→ …Jeśli Kierownik jest z tym w porządku, nie będę protestował.\n→ [Na papierze pozostaje oparzenie papierosowe.] S.P.C.\n→ Serio, jakie to drobne zażalenie.",
@@ -319,10 +308,9 @@
       "origin": "ai"
     },
     "dataList[id=8096].name": {
-      "pl": "Spiżowy Byk — Łzawiący",
+      "pl": "Spiżowy Byk - Łzawiący",
       "kr_sha256": "1c5404374e42d495151949e75d4b56fca0555a5ee1f7f915e30087ffc610925c",
-      "en_sha256": "6074430456a3f06815d5d23e7a71bc47e108fc2523d05c13c5733d2744b8cca2",
-      "origin": "ai"
+      "en_sha256": "6074430456a3f06815d5d23e7a71bc47e108fc2523d05c13c5733d2744b8cca2"
     },
     "dataList[id=8096].storyList[level=1].story": {
       "pl": "-Zbudowana z płyt stalowych z sinego rdzy i znaków pozostawionych przez ciepło.\n-Jej wygląd przypomina zwierzę powszechnie nazywane bykiem.\n-Chociaż analiza nie jest precyzyjna, właściwości materiału sugerują stop miedzi i cynku.\n-Ma inny komponent niż płyty stalowe; zdaje się być w nim humanoidalne istnienie.\n-Drony K Corp krążą wokół niej. Zdają się od czasu do czasu filmować Grzeszników.\n-Chociaż przyczyna lub zasada jest niejasna, jest rzucana w stan poruszenia. Ponieważ oczekiwano, że uczyni walkę dla nas mniej korzystną w miarę postępu, zasugerowałem kierownika, by drony zostały zniszczone najpierw.\n-Istnienie wewnątrz nieustannie miało wyraz twarzy, jaki czyni się w bólu.\n-Jego ruch zdąża być chaotyczny i nagły, możliwe z powodu bólu spowodowanego przez ciepło.\n-Jego ciało uznaje się za mające intensywne ciepło. Zawsze, gdy Grzesznik był atakowany przez nią, kauzalgią i oparzenia mogły być zaobserwowane.\n-Chmury gazu uznane za oddechy lub parę były obserwowane w pobliżu jej głowy.\n-Czasami unosiła ciało, by przydusić Grzesznika swoją wagą. I innym razem z głowy... humanoidalne istnienie wynurzało się do ataku. Jej zawracające głowę krzyk pozostawił trwałe wrażenie.\n-Gdy Grzesznik był atakowany przez humanoidalne istnienie, przejawiał poważną depresję. Ucisk psychiczny prawdopodobnie sprawiał, że był unieruchomiony lub stawał się niechętny w walce. Oczekuje się, że ten efekt jest tymczasowy.\n-Martwiąc się, że może to sprawić Grzeszników niezdolnymi do dalszego udziału w walce, kierownik rozkazał priorytetowo wyłączyć jej głowę. Uznano to za skuteczne podejście. Humanoidalne istnienie nie mogło być już dłużej obserwowane w walce po rozwiązaniu tego.\n-Brak dalszych odkryć do poczynienia; dziennik obserwacji zamknięto.\n\n→ Aah… Cierpiała przez tak długi czas… Niezdolna nic poradzić z szalejącym pragnieniem, ciało nieskończenie parzące i żarzące…\n\n→ Ej, dzieciak wciąż niespokojny.\n\n→ Faust się tym zajmie.",

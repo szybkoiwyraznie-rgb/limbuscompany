@@ -6,9 +6,9 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 ### Etap 5-62
 
-- **Fala 1:** Groźny Wyznawca Trybów ×4 (poz. 40); Groźny Wyznawca Trybów ×1 (poz. 40) (wsparcie); Zwinny Wyznawca Trybów ×1 (poz. 40) (wsparcie); Zwinny Wyznawca Trybów ×1 (poz. 40) (wsparcie); Zwinny Wyznawca Trybów ×1 (poz. 40) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 40) (wsparcie); Agresywny Fanatyk Trybów ×1 (poz. 41) (wsparcie); Zwinny Wyznawca Trybów ×1 (poz. 43) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 43) (wsparcie); Zwinny Wyznawca Trybów ×1 (poz. 43) (wsparcie); Zwinny Wyznawca Trybów ×1 (poz. 43) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 44) (wsparcie); Agresywny Fanatyk Trybów ×1 (poz. 45) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 45) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 45) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 45) (wsparcie); Zwinny Wyznawca Trybów ×1 (poz. 45) (wsparcie); Zwinny Wyznawca Trybów ×1 (poz. 45) (wsparcie); Agresywny Fanatyk Trybów ×1 (poz. 46) (wsparcie); Agresywny Fanatyk Trybów ×1 (poz. 50) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 50) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 50) (wsparcie); Zwinny Wyznawca Trybów ×1 (poz. 50) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 50) (wsparcie); Zwinny Wyznawca Trybów ×1 (poz. 50) (wsparcie); Zwinny Wyznawca Trybów ×1 (poz. 50) (wsparcie); Zwinny Wyznawca Trybów ×1 (poz. 50) (wsparcie)
+- **Fala 1:** Groźny wyznawca Zębatki ×4 (poz. 40); Groźny wyznawca Zębatki ×1 (poz. 40) (wsparcie); Czujny wyznawca Zębatki ×1 (poz. 40) (wsparcie); Czujny wyznawca Zębatki ×1 (poz. 40) (wsparcie); Czujny wyznawca Zębatki ×1 (poz. 40) (wsparcie); Groźny wyznawca Zębatki ×1 (poz. 40) (wsparcie); Szarżujący fanatyk Zębatki ×1 (poz. 41) (wsparcie); Czujny wyznawca Zębatki ×1 (poz. 43) (wsparcie); Groźny wyznawca Zębatki ×1 (poz. 43) (wsparcie); Czujny wyznawca Zębatki ×1 (poz. 43) (wsparcie); Czujny wyznawca Zębatki ×1 (poz. 43) (wsparcie); Groźny wyznawca Zębatki ×1 (poz. 44) (wsparcie); Szarżujący fanatyk Zębatki ×1 (poz. 45) (wsparcie); Groźny wyznawca Zębatki ×1 (poz. 45) (wsparcie); Groźny wyznawca Zębatki ×1 (poz. 45) (wsparcie); Groźny wyznawca Zębatki ×1 (poz. 45) (wsparcie); Czujny wyznawca Zębatki ×1 (poz. 45) (wsparcie); Czujny wyznawca Zębatki ×1 (poz. 45) (wsparcie); Szarżujący fanatyk Zębatki ×1 (poz. 46) (wsparcie); Szarżujący fanatyk Zębatki ×1 (poz. 50) (wsparcie); Groźny wyznawca Zębatki ×1 (poz. 50) (wsparcie); Groźny wyznawca Zębatki ×1 (poz. 50) (wsparcie); Czujny wyznawca Zębatki ×1 (poz. 50) (wsparcie); Groźny wyznawca Zębatki ×1 (poz. 50) (wsparcie); Czujny wyznawca Zębatki ×1 (poz. 50) (wsparcie); Czujny wyznawca Zębatki ×1 (poz. 50) (wsparcie); Czujny wyznawca Zębatki ×1 (poz. 50) (wsparcie)
 
-#### Groźny Wyznawca Trybów
+#### Groźny wyznawca Zębatki
 
 *Wystąpienia w tej części: ×102 w 4 spotkaniach (poz. 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50) · też jako wsparcie.*
 
@@ -30,13 +30,13 @@ Początek Tury: zyskaj 3 [Wrażliwość], 4 [Wzrost Obrażeń] i 2 [Wzrost Mocy 
 
 *Opis:* Wróg zwykły
 
-##### Umiejętność: Wola Zębatek
+##### Umiejętność: Dokąd prowadzi Zębatka
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Kłucie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Mięsna Zębatka: Stop
+##### Umiejętność: Mięsna zębatka: Zatrzymanie
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
@@ -48,7 +48,7 @@ Początek Tury: zyskaj 3 [Wrażliwość], 4 [Wzrost Obrażeń] i 2 [Wzrost Mocy 
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |          5 |         +6 |      2 |    1 |
 
-##### Umiejętność: Rozkaz Uniku
+##### Umiejętność: Rozkaz uniku
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -56,13 +56,13 @@ Początek Tury: zyskaj 3 [Wrażliwość], 4 [Wzrost Obrażeń] i 2 [Wzrost Mocy 
 
 **Pasywki:**
 
-- **Kłębiąca się Mgiełka** — zamiast otrzymywać większe obrażenia z powodu [Dym] na sobie, zadaje większe obrażenia.
-- **Silnik Spalinowy** — przy zdobywaniu [Dym] zyskuje dodatkowo 1 [Dym]
-- **Mięsny Tryb** — pierwsza moneta trafiająca w walce zadaje +10% obrażeń
-- **Tryb Myśli** — przy użyciu Umiejętności Uniku: Moc Bazowa +1
-- **Awaria Silnika Spalinowego** — po wpadnięciu w Przełamanie traci wszystkie [Dym] na sobie
+- **Kłęby dymu** — zamiast otrzymywać większe obrażenia z powodu [Dym] na sobie, zadaje większe obrażenia.
+- **Silnik spalinowy** — przy zdobywaniu [Dym] zyskuje dodatkowo 1 [Dym]
+- **Mięsna zębatka** — pierwsza moneta trafiająca w walce zadaje +10% obrażeń
+- **Myślowa zębatka** — przy użyciu Umiejętności Uniku: Moc Bazowa +1
+- **Awaria silnika spalinowego** — po wpadnięciu w Przełamanie traci wszystkie [Dym] na sobie
 
-#### Zwinny Wyznawca Trybów
+#### Czujny wyznawca Zębatki
 
 *Wystąpienia w tej części: ×72 w 4 spotkaniach (poz. 40, 41, 42, 43, 44, 45, 46, 47, 48, 50) · też jako wsparcie.*
 
@@ -84,25 +84,25 @@ Początek Tury: zyskaj 3 [Wrażliwość], 4 [Wzrost Obrażeń] i 2 [Wzrost Mocy 
 
 *Opis:* Wróg zwykły
 
-##### Umiejętność: Za Zębatkami
+##### Umiejętność: Za Zębatką
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Kłucie |          4 |         +4 |      2 |    1 |
 
-##### Umiejętność: Mięsna Zębatka: Chwyt
+##### Umiejętność: Mięsna zębatka: Pochwycenie
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Obuch |          4 |         +5 |      2 |    1 |
 
-##### Umiejętność: Rozkaz Szturmu
+##### Umiejętność: Rozkaz zasadzki
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |          6 |         +5 |      2 |    1 |
 
-##### Umiejętność: Rozkaz Uniku
+##### Umiejętność: Rozkaz uniku
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -110,13 +110,13 @@ Początek Tury: zyskaj 3 [Wrażliwość], 4 [Wzrost Obrażeń] i 2 [Wzrost Mocy 
 
 **Pasywki:**
 
-- **Kłębiąca się Mgiełka** — zamiast otrzymywać większe obrażenia z powodu [Dym] na sobie, zadaje większe obrażenia.
-- **Silnik Spalinowy** — przy zdobywaniu [Dym] zyskuje dodatkowo 1 [Dym]
-- **Mięsny Tryb** — pierwsza moneta trafiająca w walce zadaje +10% obrażeń
-- **Tryb Myśli** — przy użyciu Umiejętności Uniku: Moc Bazowa +1
-- **Awaria Silnika Spalinowego** — po wpadnięciu w Przełamanie traci wszystkie [Dym] na sobie
+- **Kłęby dymu** — zamiast otrzymywać większe obrażenia z powodu [Dym] na sobie, zadaje większe obrażenia.
+- **Silnik spalinowy** — przy zdobywaniu [Dym] zyskuje dodatkowo 1 [Dym]
+- **Mięsna zębatka** — pierwsza moneta trafiająca w walce zadaje +10% obrażeń
+- **Myślowa zębatka** — przy użyciu Umiejętności Uniku: Moc Bazowa +1
+- **Awaria silnika spalinowego** — po wpadnięciu w Przełamanie traci wszystkie [Dym] na sobie
 
-#### Agresywny Fanatyk Trybów
+#### Szarżujący fanatyk Zębatki
 
 *Wystąpienia w tej części: ×40 w 4 spotkaniach (poz. 40, 41, 42, 44, 45, 46, 47, 48, 49, 50) · też jako wsparcie.*
 
@@ -138,31 +138,31 @@ Początek Tury: zyskaj 3 [Wrażliwość], 4 [Wzrost Obrażeń] i 2 [Wzrost Mocy 
 
 *Opis:* Wróg zwykły
 
-##### Umiejętność: Mięsna Zębatka: Rozkaz
+##### Umiejętność: Mięsna zębatka: Rozkaz
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Kłucie |          4 |         +8 |      1 |    1 |
 
-##### Umiejętność: Zębatka Myśli: Zbiór
+##### Umiejętność: Myślowa zębatka: Pobór
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Obuch |          5 |         +8 |      1 |    1 |
 
-##### Umiejętność: Mięsna Zębatka: Ograniczenie
+##### Umiejętność: Mięsna zębatka: Ograniczenie
 
 | Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Kłucie |          6 |         +5 |      2 |    1 |
 
-##### Umiejętność: Zębatka Myśli: Usunięcie
+##### Umiejętność: Myślowa zębatka: Zwolnienie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |          4 |         +4 |      3 |    1 |
 
-##### Umiejętność: Zębatka Myśli: Para
+##### Umiejętność: Myślowa zębatka: Para
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -170,33 +170,33 @@ Początek Tury: zyskaj 3 [Wrażliwość], 4 [Wzrost Obrażeń] i 2 [Wzrost Mocy 
 
 **Pasywki:**
 
-- **Kłębiąca się Mgiełka** — zamiast otrzymywać większe obrażenia z powodu [Dym] na sobie, zadaje większe obrażenia.
-- **Silnik Spalinowy** — przy zdobywaniu [Dym] zyskuje dodatkowo 1 [Dym]
-- **Mięsny Tryb** — pierwsza moneta trafiająca w walce zadaje +10% obrażeń
-- **Tryb Myśli: Ryzyko** — przy użyciu Umiejętności obronnej: Moc Bazowa Umiejętności obronnej +1
-- **Tryb Myśli: Opóźnienie** — jeżeli ta jednostka żyje, na koniec tury nie generowani są wrogowie.
+- **Kłęby dymu** — zamiast otrzymywać większe obrażenia z powodu [Dym] na sobie, zadaje większe obrażenia.
+- **Silnik spalinowy** — przy zdobywaniu [Dym] zyskuje dodatkowo 1 [Dym]
+- **Mięsna zębatka** — pierwsza moneta trafiająca w walce zadaje +10% obrażeń
+- **Myślowa zębatka: Ryzyko** — przy użyciu Umiejętności obronnej: Moc Bazowa Umiejętności obronnej +1
+- **Myślowa zębatka: Opóźnienie** — jeżeli ta jednostka żyje, na koniec tury nie generowani są wrogowie.
 
 ### Etap 5-63
 
-- **Fala 1:** Groźny Wyznawca Trybów ×4 (poz. 40); Zwinny Wyznawca Trybów ×1 (poz. 40) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 40) (wsparcie); Zwinny Wyznawca Trybów ×1 (poz. 40) (wsparcie); Zwinny Wyznawca Trybów ×1 (poz. 40) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 40) (wsparcie); Zwinny Wyznawca Trybów ×1 (poz. 40) (wsparcie); Agresywny Fanatyk Trybów ×1 (poz. 40) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 40) (wsparcie); Zwinny Wyznawca Trybów ×1 (poz. 40) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 40) (wsparcie); Zwinny Wyznawca Trybów ×1 (poz. 40) (wsparcie); Agresywny Fanatyk Trybów ×1 (poz. 41) (wsparcie); Zwinny Wyznawca Trybów ×1 (poz. 41) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 41) (wsparcie); Zwinny Wyznawca Trybów ×1 (poz. 41) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 41) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 41) (wsparcie); Zwinny Wyznawca Trybów ×1 (poz. 41) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 41) (wsparcie); Zwinny Wyznawca Trybów ×1 (poz. 41) (wsparcie); Agresywny Fanatyk Trybów ×1 (poz. 42) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 42) (wsparcie); Zwinny Wyznawca Trybów ×1 (poz. 42) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 42) (wsparcie); Agresywny Fanatyk Trybów ×1 (poz. 42) (wsparcie); Zwinny Wyznawca Trybów ×1 (poz. 42) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 42) (wsparcie); Zwinny Wyznawca Trybów ×1 (poz. 42) (wsparcie); Agresywny Fanatyk Trybów ×1 (poz. 42) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 43) (wsparcie); Zwinny Wyznawca Trybów ×1 (poz. 43) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 43) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 43) (wsparcie); Zwinny Wyznawca Trybów ×1 (poz. 43) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 43) (wsparcie); Zwinny Wyznawca Trybów ×1 (poz. 43) (wsparcie); Agresywny Fanatyk Trybów ×1 (poz. 44) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 44) (wsparcie); Zwinny Wyznawca Trybów ×1 (poz. 44) (wsparcie); Agresywny Fanatyk Trybów ×1 (poz. 44) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 44) (wsparcie); Zwinny Wyznawca Trybów ×1 (poz. 44) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 44) (wsparcie); Zwinny Wyznawca Trybów ×1 (poz. 44) (wsparcie); Agresywny Fanatyk Trybów ×1 (poz. 45) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 46) (wsparcie); Zwinny Wyznawca Trybów ×1 (poz. 46) (wsparcie); Agresywny Fanatyk Trybów ×1 (poz. 47) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 47) (wsparcie); Zwinny Wyznawca Trybów ×1 (poz. 47) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 47) (wsparcie); Zwinny Wyznawca Trybów ×1 (poz. 47) (wsparcie); Agresywny Fanatyk Trybów ×1 (poz. 47) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 47) (wsparcie); Agresywny Fanatyk Trybów ×1 (poz. 48) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 48) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 48) (wsparcie); Zwinny Wyznawca Trybów ×1 (poz. 48) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 48) (wsparcie); Zwinny Wyznawca Trybów ×1 (poz. 48) (wsparcie); Agresywny Fanatyk Trybów ×1 (poz. 49) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 49) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 49) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 49) (wsparcie); Agresywny Fanatyk Trybów ×1 (poz. 50) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 49) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 49) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 49) (wsparcie); Agresywny Fanatyk Trybów ×1 (poz. 50) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 49) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 49) (wsparcie); Agresywny Fanatyk Trybów ×1 (poz. 50) (wsparcie); Agresywny Fanatyk Trybów ×1 (poz. 50) (wsparcie)
+- **Fala 1:** Groźny wyznawca Zębatki ×4 (poz. 40); Czujny wyznawca Zębatki ×1 (poz. 40) (wsparcie); Groźny wyznawca Zębatki ×1 (poz. 40) (wsparcie); Czujny wyznawca Zębatki ×1 (poz. 40) (wsparcie); Czujny wyznawca Zębatki ×1 (poz. 40) (wsparcie); Groźny wyznawca Zębatki ×1 (poz. 40) (wsparcie); Czujny wyznawca Zębatki ×1 (poz. 40) (wsparcie); Szarżujący fanatyk Zębatki ×1 (poz. 40) (wsparcie); Groźny wyznawca Zębatki ×1 (poz. 40) (wsparcie); Czujny wyznawca Zębatki ×1 (poz. 40) (wsparcie); Groźny wyznawca Zębatki ×1 (poz. 40) (wsparcie); Czujny wyznawca Zębatki ×1 (poz. 40) (wsparcie); Szarżujący fanatyk Zębatki ×1 (poz. 41) (wsparcie); Czujny wyznawca Zębatki ×1 (poz. 41) (wsparcie); Groźny wyznawca Zębatki ×1 (poz. 41) (wsparcie); Czujny wyznawca Zębatki ×1 (poz. 41) (wsparcie); Groźny wyznawca Zębatki ×1 (poz. 41) (wsparcie); Groźny wyznawca Zębatki ×1 (poz. 41) (wsparcie); Czujny wyznawca Zębatki ×1 (poz. 41) (wsparcie); Groźny wyznawca Zębatki ×1 (poz. 41) (wsparcie); Czujny wyznawca Zębatki ×1 (poz. 41) (wsparcie); Szarżujący fanatyk Zębatki ×1 (poz. 42) (wsparcie); Groźny wyznawca Zębatki ×1 (poz. 42) (wsparcie); Czujny wyznawca Zębatki ×1 (poz. 42) (wsparcie); Groźny wyznawca Zębatki ×1 (poz. 42) (wsparcie); Szarżujący fanatyk Zębatki ×1 (poz. 42) (wsparcie); Czujny wyznawca Zębatki ×1 (poz. 42) (wsparcie); Groźny wyznawca Zębatki ×1 (poz. 42) (wsparcie); Czujny wyznawca Zębatki ×1 (poz. 42) (wsparcie); Szarżujący fanatyk Zębatki ×1 (poz. 42) (wsparcie); Groźny wyznawca Zębatki ×1 (poz. 43) (wsparcie); Czujny wyznawca Zębatki ×1 (poz. 43) (wsparcie); Groźny wyznawca Zębatki ×1 (poz. 43) (wsparcie); Groźny wyznawca Zębatki ×1 (poz. 43) (wsparcie); Czujny wyznawca Zębatki ×1 (poz. 43) (wsparcie); Groźny wyznawca Zębatki ×1 (poz. 43) (wsparcie); Czujny wyznawca Zębatki ×1 (poz. 43) (wsparcie); Szarżujący fanatyk Zębatki ×1 (poz. 44) (wsparcie); Groźny wyznawca Zębatki ×1 (poz. 44) (wsparcie); Czujny wyznawca Zębatki ×1 (poz. 44) (wsparcie); Szarżujący fanatyk Zębatki ×1 (poz. 44) (wsparcie); Groźny wyznawca Zębatki ×1 (poz. 44) (wsparcie); Czujny wyznawca Zębatki ×1 (poz. 44) (wsparcie); Groźny wyznawca Zębatki ×1 (poz. 44) (wsparcie); Czujny wyznawca Zębatki ×1 (poz. 44) (wsparcie); Szarżujący fanatyk Zębatki ×1 (poz. 45) (wsparcie); Groźny wyznawca Zębatki ×1 (poz. 46) (wsparcie); Czujny wyznawca Zębatki ×1 (poz. 46) (wsparcie); Szarżujący fanatyk Zębatki ×1 (poz. 47) (wsparcie); Groźny wyznawca Zębatki ×1 (poz. 47) (wsparcie); Czujny wyznawca Zębatki ×1 (poz. 47) (wsparcie); Groźny wyznawca Zębatki ×1 (poz. 47) (wsparcie); Czujny wyznawca Zębatki ×1 (poz. 47) (wsparcie); Szarżujący fanatyk Zębatki ×1 (poz. 47) (wsparcie); Groźny wyznawca Zębatki ×1 (poz. 47) (wsparcie); Szarżujący fanatyk Zębatki ×1 (poz. 48) (wsparcie); Groźny wyznawca Zębatki ×1 (poz. 48) (wsparcie); Groźny wyznawca Zębatki ×1 (poz. 48) (wsparcie); Czujny wyznawca Zębatki ×1 (poz. 48) (wsparcie); Groźny wyznawca Zębatki ×1 (poz. 48) (wsparcie); Czujny wyznawca Zębatki ×1 (poz. 48) (wsparcie); Szarżujący fanatyk Zębatki ×1 (poz. 49) (wsparcie); Groźny wyznawca Zębatki ×1 (poz. 49) (wsparcie); Groźny wyznawca Zębatki ×1 (poz. 49) (wsparcie); Groźny wyznawca Zębatki ×1 (poz. 49) (wsparcie); Szarżujący fanatyk Zębatki ×1 (poz. 50) (wsparcie); Groźny wyznawca Zębatki ×1 (poz. 49) (wsparcie); Groźny wyznawca Zębatki ×1 (poz. 49) (wsparcie); Groźny wyznawca Zębatki ×1 (poz. 49) (wsparcie); Szarżujący fanatyk Zębatki ×1 (poz. 50) (wsparcie); Groźny wyznawca Zębatki ×1 (poz. 49) (wsparcie); Groźny wyznawca Zębatki ×1 (poz. 49) (wsparcie); Szarżujący fanatyk Zębatki ×1 (poz. 50) (wsparcie); Szarżujący fanatyk Zębatki ×1 (poz. 50) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Groźny Wyznawca Trybów, Zwinny Wyznawca Trybów, Agresywny Fanatyk Trybów.*
+*Opis przy wcześniejszym spotkaniu: Groźny wyznawca Zębatki, Czujny wyznawca Zębatki, Szarżujący fanatyk Zębatki.*
 
 ### Etap 5-64
 
-- **Fala 1:** Groźny Wyznawca Trybów ×4 (poz. 40); Groźny Wyznawca Trybów ×1 (poz. 40) (wsparcie); Zwinny Wyznawca Trybów ×1 (poz. 40) (wsparcie); Zwinny Wyznawca Trybów ×1 (poz. 40) (wsparcie); Zwinny Wyznawca Trybów ×1 (poz. 40) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 40) (wsparcie); Agresywny Fanatyk Trybów ×1 (poz. 41) (wsparcie); Zwinny Wyznawca Trybów ×1 (poz. 43) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 43) (wsparcie); Zwinny Wyznawca Trybów ×1 (poz. 43) (wsparcie); Zwinny Wyznawca Trybów ×1 (poz. 43) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 44) (wsparcie); Agresywny Fanatyk Trybów ×1 (poz. 45) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 45) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 45) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 45) (wsparcie); Zwinny Wyznawca Trybów ×1 (poz. 45) (wsparcie); Zwinny Wyznawca Trybów ×1 (poz. 45) (wsparcie); Agresywny Fanatyk Trybów ×1 (poz. 46) (wsparcie); Agresywny Fanatyk Trybów ×1 (poz. 50) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 50) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 50) (wsparcie); Zwinny Wyznawca Trybów ×1 (poz. 50) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 50) (wsparcie); Zwinny Wyznawca Trybów ×1 (poz. 50) (wsparcie); Zwinny Wyznawca Trybów ×1 (poz. 50) (wsparcie); Zwinny Wyznawca Trybów ×1 (poz. 50) (wsparcie)
+- **Fala 1:** Groźny wyznawca Zębatki ×4 (poz. 40); Groźny wyznawca Zębatki ×1 (poz. 40) (wsparcie); Czujny wyznawca Zębatki ×1 (poz. 40) (wsparcie); Czujny wyznawca Zębatki ×1 (poz. 40) (wsparcie); Czujny wyznawca Zębatki ×1 (poz. 40) (wsparcie); Groźny wyznawca Zębatki ×1 (poz. 40) (wsparcie); Szarżujący fanatyk Zębatki ×1 (poz. 41) (wsparcie); Czujny wyznawca Zębatki ×1 (poz. 43) (wsparcie); Groźny wyznawca Zębatki ×1 (poz. 43) (wsparcie); Czujny wyznawca Zębatki ×1 (poz. 43) (wsparcie); Czujny wyznawca Zębatki ×1 (poz. 43) (wsparcie); Groźny wyznawca Zębatki ×1 (poz. 44) (wsparcie); Szarżujący fanatyk Zębatki ×1 (poz. 45) (wsparcie); Groźny wyznawca Zębatki ×1 (poz. 45) (wsparcie); Groźny wyznawca Zębatki ×1 (poz. 45) (wsparcie); Groźny wyznawca Zębatki ×1 (poz. 45) (wsparcie); Czujny wyznawca Zębatki ×1 (poz. 45) (wsparcie); Czujny wyznawca Zębatki ×1 (poz. 45) (wsparcie); Szarżujący fanatyk Zębatki ×1 (poz. 46) (wsparcie); Szarżujący fanatyk Zębatki ×1 (poz. 50) (wsparcie); Groźny wyznawca Zębatki ×1 (poz. 50) (wsparcie); Groźny wyznawca Zębatki ×1 (poz. 50) (wsparcie); Czujny wyznawca Zębatki ×1 (poz. 50) (wsparcie); Groźny wyznawca Zębatki ×1 (poz. 50) (wsparcie); Czujny wyznawca Zębatki ×1 (poz. 50) (wsparcie); Czujny wyznawca Zębatki ×1 (poz. 50) (wsparcie); Czujny wyznawca Zębatki ×1 (poz. 50) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Groźny Wyznawca Trybów, Zwinny Wyznawca Trybów, Agresywny Fanatyk Trybów.*
+*Opis przy wcześniejszym spotkaniu: Groźny wyznawca Zębatki, Czujny wyznawca Zębatki, Szarżujący fanatyk Zębatki.*
 
 ### Etap 5-65
 
-- **Fala 1:** Groźny Wyznawca Trybów ×4 (poz. 40); Zwinny Wyznawca Trybów ×1 (poz. 40) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 40) (wsparcie); Zwinny Wyznawca Trybów ×1 (poz. 40) (wsparcie); Zwinny Wyznawca Trybów ×1 (poz. 40) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 40) (wsparcie); Zwinny Wyznawca Trybów ×1 (poz. 40) (wsparcie); Agresywny Fanatyk Trybów ×1 (poz. 40) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 40) (wsparcie); Zwinny Wyznawca Trybów ×1 (poz. 40) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 40) (wsparcie); Zwinny Wyznawca Trybów ×1 (poz. 40) (wsparcie); Agresywny Fanatyk Trybów ×1 (poz. 41) (wsparcie); Zwinny Wyznawca Trybów ×1 (poz. 41) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 41) (wsparcie); Zwinny Wyznawca Trybów ×1 (poz. 41) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 41) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 41) (wsparcie); Zwinny Wyznawca Trybów ×1 (poz. 41) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 41) (wsparcie); Zwinny Wyznawca Trybów ×1 (poz. 41) (wsparcie); Agresywny Fanatyk Trybów ×1 (poz. 42) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 42) (wsparcie); Zwinny Wyznawca Trybów ×1 (poz. 42) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 42) (wsparcie); Agresywny Fanatyk Trybów ×1 (poz. 42) (wsparcie); Zwinny Wyznawca Trybów ×1 (poz. 42) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 42) (wsparcie); Zwinny Wyznawca Trybów ×1 (poz. 42) (wsparcie); Agresywny Fanatyk Trybów ×1 (poz. 42) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 43) (wsparcie); Zwinny Wyznawca Trybów ×1 (poz. 43) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 43) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 43) (wsparcie); Zwinny Wyznawca Trybów ×1 (poz. 43) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 43) (wsparcie); Zwinny Wyznawca Trybów ×1 (poz. 43) (wsparcie); Agresywny Fanatyk Trybów ×1 (poz. 44) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 44) (wsparcie); Zwinny Wyznawca Trybów ×1 (poz. 44) (wsparcie); Agresywny Fanatyk Trybów ×1 (poz. 44) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 44) (wsparcie); Zwinny Wyznawca Trybów ×1 (poz. 44) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 44) (wsparcie); Zwinny Wyznawca Trybów ×1 (poz. 44) (wsparcie); Agresywny Fanatyk Trybów ×1 (poz. 45) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 46) (wsparcie); Zwinny Wyznawca Trybów ×1 (poz. 46) (wsparcie); Agresywny Fanatyk Trybów ×1 (poz. 47) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 47) (wsparcie); Zwinny Wyznawca Trybów ×1 (poz. 47) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 47) (wsparcie); Zwinny Wyznawca Trybów ×1 (poz. 47) (wsparcie); Agresywny Fanatyk Trybów ×1 (poz. 47) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 47) (wsparcie); Agresywny Fanatyk Trybów ×1 (poz. 48) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 48) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 48) (wsparcie); Zwinny Wyznawca Trybów ×1 (poz. 48) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 48) (wsparcie); Zwinny Wyznawca Trybów ×1 (poz. 48) (wsparcie); Agresywny Fanatyk Trybów ×1 (poz. 49) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 49) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 49) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 49) (wsparcie); Agresywny Fanatyk Trybów ×1 (poz. 50) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 49) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 49) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 49) (wsparcie); Agresywny Fanatyk Trybów ×1 (poz. 50) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 49) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 49) (wsparcie); Agresywny Fanatyk Trybów ×1 (poz. 50) (wsparcie); Agresywny Fanatyk Trybów ×1 (poz. 50) (wsparcie)
+- **Fala 1:** Groźny wyznawca Zębatki ×4 (poz. 40); Czujny wyznawca Zębatki ×1 (poz. 40) (wsparcie); Groźny wyznawca Zębatki ×1 (poz. 40) (wsparcie); Czujny wyznawca Zębatki ×1 (poz. 40) (wsparcie); Czujny wyznawca Zębatki ×1 (poz. 40) (wsparcie); Groźny wyznawca Zębatki ×1 (poz. 40) (wsparcie); Czujny wyznawca Zębatki ×1 (poz. 40) (wsparcie); Szarżujący fanatyk Zębatki ×1 (poz. 40) (wsparcie); Groźny wyznawca Zębatki ×1 (poz. 40) (wsparcie); Czujny wyznawca Zębatki ×1 (poz. 40) (wsparcie); Groźny wyznawca Zębatki ×1 (poz. 40) (wsparcie); Czujny wyznawca Zębatki ×1 (poz. 40) (wsparcie); Szarżujący fanatyk Zębatki ×1 (poz. 41) (wsparcie); Czujny wyznawca Zębatki ×1 (poz. 41) (wsparcie); Groźny wyznawca Zębatki ×1 (poz. 41) (wsparcie); Czujny wyznawca Zębatki ×1 (poz. 41) (wsparcie); Groźny wyznawca Zębatki ×1 (poz. 41) (wsparcie); Groźny wyznawca Zębatki ×1 (poz. 41) (wsparcie); Czujny wyznawca Zębatki ×1 (poz. 41) (wsparcie); Groźny wyznawca Zębatki ×1 (poz. 41) (wsparcie); Czujny wyznawca Zębatki ×1 (poz. 41) (wsparcie); Szarżujący fanatyk Zębatki ×1 (poz. 42) (wsparcie); Groźny wyznawca Zębatki ×1 (poz. 42) (wsparcie); Czujny wyznawca Zębatki ×1 (poz. 42) (wsparcie); Groźny wyznawca Zębatki ×1 (poz. 42) (wsparcie); Szarżujący fanatyk Zębatki ×1 (poz. 42) (wsparcie); Czujny wyznawca Zębatki ×1 (poz. 42) (wsparcie); Groźny wyznawca Zębatki ×1 (poz. 42) (wsparcie); Czujny wyznawca Zębatki ×1 (poz. 42) (wsparcie); Szarżujący fanatyk Zębatki ×1 (poz. 42) (wsparcie); Groźny wyznawca Zębatki ×1 (poz. 43) (wsparcie); Czujny wyznawca Zębatki ×1 (poz. 43) (wsparcie); Groźny wyznawca Zębatki ×1 (poz. 43) (wsparcie); Groźny wyznawca Zębatki ×1 (poz. 43) (wsparcie); Czujny wyznawca Zębatki ×1 (poz. 43) (wsparcie); Groźny wyznawca Zębatki ×1 (poz. 43) (wsparcie); Czujny wyznawca Zębatki ×1 (poz. 43) (wsparcie); Szarżujący fanatyk Zębatki ×1 (poz. 44) (wsparcie); Groźny wyznawca Zębatki ×1 (poz. 44) (wsparcie); Czujny wyznawca Zębatki ×1 (poz. 44) (wsparcie); Szarżujący fanatyk Zębatki ×1 (poz. 44) (wsparcie); Groźny wyznawca Zębatki ×1 (poz. 44) (wsparcie); Czujny wyznawca Zębatki ×1 (poz. 44) (wsparcie); Groźny wyznawca Zębatki ×1 (poz. 44) (wsparcie); Czujny wyznawca Zębatki ×1 (poz. 44) (wsparcie); Szarżujący fanatyk Zębatki ×1 (poz. 45) (wsparcie); Groźny wyznawca Zębatki ×1 (poz. 46) (wsparcie); Czujny wyznawca Zębatki ×1 (poz. 46) (wsparcie); Szarżujący fanatyk Zębatki ×1 (poz. 47) (wsparcie); Groźny wyznawca Zębatki ×1 (poz. 47) (wsparcie); Czujny wyznawca Zębatki ×1 (poz. 47) (wsparcie); Groźny wyznawca Zębatki ×1 (poz. 47) (wsparcie); Czujny wyznawca Zębatki ×1 (poz. 47) (wsparcie); Szarżujący fanatyk Zębatki ×1 (poz. 47) (wsparcie); Groźny wyznawca Zębatki ×1 (poz. 47) (wsparcie); Szarżujący fanatyk Zębatki ×1 (poz. 48) (wsparcie); Groźny wyznawca Zębatki ×1 (poz. 48) (wsparcie); Groźny wyznawca Zębatki ×1 (poz. 48) (wsparcie); Czujny wyznawca Zębatki ×1 (poz. 48) (wsparcie); Groźny wyznawca Zębatki ×1 (poz. 48) (wsparcie); Czujny wyznawca Zębatki ×1 (poz. 48) (wsparcie); Szarżujący fanatyk Zębatki ×1 (poz. 49) (wsparcie); Groźny wyznawca Zębatki ×1 (poz. 49) (wsparcie); Groźny wyznawca Zębatki ×1 (poz. 49) (wsparcie); Groźny wyznawca Zębatki ×1 (poz. 49) (wsparcie); Szarżujący fanatyk Zębatki ×1 (poz. 50) (wsparcie); Groźny wyznawca Zębatki ×1 (poz. 49) (wsparcie); Groźny wyznawca Zębatki ×1 (poz. 49) (wsparcie); Groźny wyznawca Zębatki ×1 (poz. 49) (wsparcie); Szarżujący fanatyk Zębatki ×1 (poz. 50) (wsparcie); Groźny wyznawca Zębatki ×1 (poz. 49) (wsparcie); Groźny wyznawca Zębatki ×1 (poz. 49) (wsparcie); Szarżujący fanatyk Zębatki ×1 (poz. 50) (wsparcie); Szarżujący fanatyk Zębatki ×1 (poz. 50) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Groźny Wyznawca Trybów, Zwinny Wyznawca Trybów, Agresywny Fanatyk Trybów.*
+*Opis przy wcześniejszym spotkaniu: Groźny wyznawca Zębatki, Czujny wyznawca Zębatki, Szarżujący fanatyk Zębatki.*
 
 ## Pula Część `wp5` — jednostki bez przypisanego etapu
 
-#### Groźny Wyznawca Trybów
+#### Groźny wyznawca Zębatki
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -218,13 +218,13 @@ Początek Tury: zyskaj 3 [Wrażliwość], 4 [Wzrost Obrażeń] i 2 [Wzrost Mocy 
 
 *Opis:* Wróg zwykły
 
-##### Umiejętność: Wola Zębatek
+##### Umiejętność: Dokąd prowadzi Zębatka
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Kłucie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Mięsna Zębatka: Stop
+##### Umiejętność: Mięsna zębatka: Zatrzymanie
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
@@ -236,7 +236,7 @@ Początek Tury: zyskaj 3 [Wrażliwość], 4 [Wzrost Obrażeń] i 2 [Wzrost Mocy 
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |          5 |         +6 |      2 |    1 |
 
-##### Umiejętność: Rozkaz Uniku
+##### Umiejętność: Rozkaz uniku
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -244,13 +244,13 @@ Początek Tury: zyskaj 3 [Wrażliwość], 4 [Wzrost Obrażeń] i 2 [Wzrost Mocy 
 
 **Pasywki:**
 
-- **Kłębiąca się Mgiełka** — zamiast otrzymywać większe obrażenia z powodu [Dym] na sobie, zadaje większe obrażenia.
-- **Silnik Spalinowy** — przy zdobywaniu [Dym] zyskuje dodatkowo 1 [Dym]
-- **Mięsny Tryb** — pierwsza moneta trafiająca w walce zadaje +10% obrażeń
-- **Tryb Myśli** — przy użyciu Umiejętności Uniku: Moc Bazowa +1
-- **Awaria Silnika Spalinowego** — po wpadnięciu w Przełamanie traci wszystkie [Dym] na sobie
+- **Kłęby dymu** — zamiast otrzymywać większe obrażenia z powodu [Dym] na sobie, zadaje większe obrażenia.
+- **Silnik spalinowy** — przy zdobywaniu [Dym] zyskuje dodatkowo 1 [Dym]
+- **Mięsna zębatka** — pierwsza moneta trafiająca w walce zadaje +10% obrażeń
+- **Myślowa zębatka** — przy użyciu Umiejętności Uniku: Moc Bazowa +1
+- **Awaria silnika spalinowego** — po wpadnięciu w Przełamanie traci wszystkie [Dym] na sobie
 
-#### Zwinny Wyznawca Trybów
+#### Czujny wyznawca Zębatki
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -272,25 +272,25 @@ Początek Tury: zyskaj 3 [Wrażliwość], 4 [Wzrost Obrażeń] i 2 [Wzrost Mocy 
 
 *Opis:* Wróg zwykły
 
-##### Umiejętność: Za Zębatkami
+##### Umiejętność: Za Zębatką
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Kłucie |          4 |         +4 |      2 |    1 |
 
-##### Umiejętność: Mięsna Zębatka: Chwyt
+##### Umiejętność: Mięsna zębatka: Pochwycenie
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Obuch |          4 |         +5 |      2 |    1 |
 
-##### Umiejętność: Rozkaz Szturmu
+##### Umiejętność: Rozkaz zasadzki
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |          6 |         +5 |      2 |    1 |
 
-##### Umiejętność: Rozkaz Uniku
+##### Umiejętność: Rozkaz uniku
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -298,13 +298,13 @@ Początek Tury: zyskaj 3 [Wrażliwość], 4 [Wzrost Obrażeń] i 2 [Wzrost Mocy 
 
 **Pasywki:**
 
-- **Kłębiąca się Mgiełka** — zamiast otrzymywać większe obrażenia z powodu [Dym] na sobie, zadaje większe obrażenia.
-- **Silnik Spalinowy** — przy zdobywaniu [Dym] zyskuje dodatkowo 1 [Dym]
-- **Mięsny Tryb** — pierwsza moneta trafiająca w walce zadaje +10% obrażeń
-- **Tryb Myśli** — przy użyciu Umiejętności Uniku: Moc Bazowa +1
-- **Awaria Silnika Spalinowego** — po wpadnięciu w Przełamanie traci wszystkie [Dym] na sobie
+- **Kłęby dymu** — zamiast otrzymywać większe obrażenia z powodu [Dym] na sobie, zadaje większe obrażenia.
+- **Silnik spalinowy** — przy zdobywaniu [Dym] zyskuje dodatkowo 1 [Dym]
+- **Mięsna zębatka** — pierwsza moneta trafiająca w walce zadaje +10% obrażeń
+- **Myślowa zębatka** — przy użyciu Umiejętności Uniku: Moc Bazowa +1
+- **Awaria silnika spalinowego** — po wpadnięciu w Przełamanie traci wszystkie [Dym] na sobie
 
-#### Agresywny Fanatyk Trybów
+#### Szarżujący fanatyk Zębatki
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -326,31 +326,31 @@ Początek Tury: zyskaj 3 [Wrażliwość], 4 [Wzrost Obrażeń] i 2 [Wzrost Mocy 
 
 *Opis:* Wróg zwykły
 
-##### Umiejętność: Mięsna Zębatka: Rozkaz
+##### Umiejętność: Mięsna zębatka: Rozkaz
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Kłucie |          4 |         +8 |      1 |    1 |
 
-##### Umiejętność: Zębatka Myśli: Zbiór
+##### Umiejętność: Myślowa zębatka: Pobór
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Obuch |          5 |         +8 |      1 |    1 |
 
-##### Umiejętność: Mięsna Zębatka: Ograniczenie
+##### Umiejętność: Mięsna zębatka: Ograniczenie
 
 | Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Kłucie |          6 |         +5 |      2 |    1 |
 
-##### Umiejętność: Zębatka Myśli: Usunięcie
+##### Umiejętność: Myślowa zębatka: Zwolnienie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |          4 |         +4 |      3 |    1 |
 
-##### Umiejętność: Zębatka Myśli: Para
+##### Umiejętność: Myślowa zębatka: Para
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -358,7 +358,7 @@ Początek Tury: zyskaj 3 [Wrażliwość], 4 [Wzrost Obrażeń] i 2 [Wzrost Mocy 
 
 **Pasywki:**
 
-- **Kłębiąca się Mgiełka** — zamiast otrzymywać większe obrażenia z powodu [Dym] na sobie, zadaje większe obrażenia.
-- **Silnik Spalinowy** — przy zdobywaniu [Dym] zyskuje dodatkowo 1 [Dym]
-- **Mięsny Tryb** — pierwsza moneta trafiająca w walce zadaje +10% obrażeń
-- **Tryb Myśli: Ryzyko** — przy użyciu Umiejętności obronnej: Moc Bazowa Umiejętności obronnej +1
+- **Kłęby dymu** — zamiast otrzymywać większe obrażenia z powodu [Dym] na sobie, zadaje większe obrażenia.
+- **Silnik spalinowy** — przy zdobywaniu [Dym] zyskuje dodatkowo 1 [Dym]
+- **Mięsna zębatka** — pierwsza moneta trafiająca w walce zadaje +10% obrażeń
+- **Myślowa zębatka: Ryzyko** — przy użyciu Umiejętności obronnej: Moc Bazowa Umiejętności obronnej +1

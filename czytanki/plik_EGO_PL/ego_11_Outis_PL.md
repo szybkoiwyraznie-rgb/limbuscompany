@@ -16,7 +16,7 @@
 | ----------------------- | ----------------------------- |
 | To Páthos Máthos        | Podstawowy Sprzęt E.G.O Outis |
 | Czarna Łodyga           | Wyłączny Sprzęt E.G.O Outis   |
-| Ya Śūnyatā Tad Rūpam    | Wyłączny Sprzęt E.G.O Outis   |
+| Pustka jest formą       | Wyłączny Sprzęt E.G.O Outis   |
 | Ślepy Deszcz            | Wyłączny Sprzęt E.G.O Outis   |
 | Holiday                 | Wyłączny Sprzęt E.G.O Outis   |
 | Więzy                   | Wyłączny Sprzęt E.G.O Outis   |
@@ -96,11 +96,11 @@ Moneta 1: [Przy Trafieniu] Nakłada 5 Rozdarcia
 Moneta 1: [Przy Trafieniu] nakłada 5 [Krwawienie]  
 Moneta 1: [Przy Trafieniu] nakłada 3 Kruchości Obżarstwa
 
-### Ya Śūnyatā Tad Rūpam
+### Pustka jest formą
 
 *Wyłączny Sprzęt E.G.O Outis*
 
-#### Przebudzenie: Ya Śūnyatā Tad Rūpam
+#### Przebudzenie: Pustka jest formą
 
 | Ulepszenie | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | ----- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -115,7 +115,7 @@ Moneta 1: [Przy Trafieniu] nakłada 1 Kruchości Żądzy
 [Koniec Ataku] nakłada 1 [Wzrost Mocy Ataku] na 2 innych losowych sojuszników  
 Moneta 1: [Przy Trafieniu] nakłada 2 Kruchości Żądzy
 
-#### Erozja: Ya Śūnyatā Tad Rūpam
+#### Erozja: Pustka jest formą
 
 | Ulepszenie | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | ----- | ---------: | ---------: | -----: | -----------: | ---: |

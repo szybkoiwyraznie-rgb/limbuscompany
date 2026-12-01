@@ -6,9 +6,9 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 ### Etap 4 · Nieporozumienie
 
-- **Fala 1:** Ch'unokkun - Obezwładnienie ×2 (poz. 50); Ch'unokkun - Pętanie ×3 (poz. 50); Ch'unokkun - Obezwładnienie ×1 (poz. 50) (wsparcie); Ch'unokkun - Pętanie ×1 (poz. 50) (wsparcie); Ch'unokkun - Obezwładnienie ×1 (poz. 50) (wsparcie); Ch'unokkun - Pętanie ×1 (poz. 50) (wsparcie); Ch'unokkun - Obezwładnienie ×1 (poz. 50) (wsparcie)
+- **Fala 1:** Łowca zbiegów - Obezwładnienie ×2 (poz. 50); Łowca zbiegów - Pojmanie ×3 (poz. 50); Łowca zbiegów - Obezwładnienie ×1 (poz. 50) (wsparcie); Łowca zbiegów - Pojmanie ×1 (poz. 50) (wsparcie); Łowca zbiegów - Obezwładnienie ×1 (poz. 50) (wsparcie); Łowca zbiegów - Pojmanie ×1 (poz. 50) (wsparcie); Łowca zbiegów - Obezwładnienie ×1 (poz. 50) (wsparcie)
 
-#### Ch'unokkun - Obezwładnienie
+#### Łowca zbiegów - Obezwładnienie
 
 *Wystąpienia w tej części: ×37 w 11 spotkaniach (poz. 50) · też jako wsparcie.*
 
@@ -28,7 +28,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                               |
 | ----------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
@@ -40,31 +40,31 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Opis:* Część
 
-##### Umiejętność: Naciąganie Wiązadeł Ohra (×2)
+##### Umiejętność: Zaciskanie powrozu (×2)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Cięcie Ścięgna (×2)
+##### Umiejętność: Cięcie ścięgien (×2)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          4 |         +4 |      2 |    1 |
 
-##### Umiejętność: Rozdzierające Cięcie
+##### Umiejętność: Cięcie rozrywające
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Wypalanie Znaku
+##### Umiejętność: Piętnowanie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Cięcie |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Odcięcie Dróg Ucieczki
+##### Umiejętność: Odcięcie ucieczki
 
 | Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
@@ -72,9 +72,9 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Pasywki:**
 
-- **Wykonanie Rozkazów** — zyskuje [Rozkaz Konwoju] na czas tej walki
+- **Wykonanie rozkazów** — zyskuje [Rozkaz Konwoju] na czas tej walki
 
-#### Ch'unokkun - Pętanie
+#### Łowca zbiegów - Pojmanie
 
 *Wystąpienia w tej części: ×37 w 11 spotkaniach (poz. 50) · też jako wsparcie.*
 
@@ -94,7 +94,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                               |
 | ----------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
@@ -106,31 +106,31 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Opis:* Część
 
-##### Umiejętność: Powstrzymanie (×2)
+##### Umiejętność: Obezwładnienie (×2)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Ucisk na Gardle (×2)
+##### Umiejętność: Duszenie (×2)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          4 |         +4 |      2 |    1 |
 
-##### Umiejętność: Zmiatanie Łowcy
+##### Umiejętność: Obława łowcy
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Cięcie |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Wypalanie Znaku
+##### Umiejętność: Piętnowanie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Cięcie |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Odcięcie Dróg Odwrótu
+##### Umiejętność: Odcięcie odwrotu
 
 | Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
@@ -138,31 +138,31 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Pasywki:**
 
-- **Wykonanie Rozkazów** — zyskuje [Rozkaz Konwoju] na czas tej walki
+- **Wykonanie rozkazów** — zyskuje [Rozkaz Konwoju] na czas tej walki
 
 ### Etap 5 · Klisza
 
-- **Fala 1:** Ch'unokkun - Obezwładnienie ×2 (poz. 50); Ch'unokkun - Pętanie ×3 (poz. 50); Ch'unokkun - Obezwładnienie ×1 (poz. 50) (wsparcie); Ch'unokkun - Pętanie ×1 (poz. 50) (wsparcie); Ch'unokkun - Obezwładnienie ×1 (poz. 50) (wsparcie); Ch'unokkun - Pętanie ×1 (poz. 50) (wsparcie); Ch'unokkun - Obezwładnienie ×1 (poz. 50) (wsparcie)
+- **Fala 1:** Łowca zbiegów - Obezwładnienie ×2 (poz. 50); Łowca zbiegów - Pojmanie ×3 (poz. 50); Łowca zbiegów - Obezwładnienie ×1 (poz. 50) (wsparcie); Łowca zbiegów - Pojmanie ×1 (poz. 50) (wsparcie); Łowca zbiegów - Obezwładnienie ×1 (poz. 50) (wsparcie); Łowca zbiegów - Pojmanie ×1 (poz. 50) (wsparcie); Łowca zbiegów - Obezwładnienie ×1 (poz. 50) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Ch'unokkun - Obezwładnienie, Ch'unokkun - Pętanie.*
+*Opis przy wcześniejszym spotkaniu: Łowca zbiegów - Obezwładnienie, Łowca zbiegów - Pojmanie.*
 
 ### Etap 6 · Zdjęcia
 
-- **Fala 1:** Ch'unokkun - Obezwładnienie ×3 (poz. 50); Ch'unokkun - Pętanie ×3 (poz. 50)
+- **Fala 1:** Łowca zbiegów - Obezwładnienie ×3 (poz. 50); Łowca zbiegów - Pojmanie ×3 (poz. 50)
 
-*Opis przy wcześniejszym spotkaniu: Ch'unokkun - Obezwładnienie, Ch'unokkun - Pętanie.*
+*Opis przy wcześniejszym spotkaniu: Łowca zbiegów - Obezwładnienie, Łowca zbiegów - Pojmanie.*
 
 ### Etap 7 · Konserwy
 
-- **Fala 1:** Ch'unokkun - Obezwładnienie ×3 (poz. 50); Ch'unokkun - Pętanie ×3 (poz. 50)
+- **Fala 1:** Łowca zbiegów - Obezwładnienie ×3 (poz. 50); Łowca zbiegów - Pojmanie ×3 (poz. 50)
 
-*Opis przy wcześniejszym spotkaniu: Ch'unokkun - Obezwładnienie, Ch'unokkun - Pętanie.*
+*Opis przy wcześniejszym spotkaniu: Łowca zbiegów - Obezwładnienie, Łowca zbiegów - Pojmanie.*
 
 ### Etap 8 · Tabu
 
-- **Fala 1:** Lodowaty Pracownik 2. Klasy N Corp. ×3 (poz. 50); Małomówny Pracownik 2. Klasy N Corp. ×2 (poz. 50); Małomówny Pracownik 2. Klasy N Corp. ×1 (poz. 50) (wsparcie); Lodowaty Pracownik 2. Klasy N Corp. ×1 (poz. 50) (wsparcie); Małomówny Pracownik 2. Klasy N Corp. ×1 (poz. 50) (wsparcie); Lodowaty Pracownik 2. Klasy N Corp. ×1 (poz. 50) (wsparcie); Małomówny Pracownik 2. Klasy N Corp. ×1 (poz. 50) (wsparcie)
+- **Fala 1:** Lodowaty pracownik 2. klasy N Corp. ×3 (poz. 50); Milczący pracownik 2. klasy N Corp. ×2 (poz. 50); Milczący pracownik 2. klasy N Corp. ×1 (poz. 50) (wsparcie); Lodowaty pracownik 2. klasy N Corp. ×1 (poz. 50) (wsparcie); Milczący pracownik 2. klasy N Corp. ×1 (poz. 50) (wsparcie); Lodowaty pracownik 2. klasy N Corp. ×1 (poz. 50) (wsparcie); Milczący pracownik 2. klasy N Corp. ×1 (poz. 50) (wsparcie)
 
-#### Lodowaty Pracownik 2. Klasy N Corp.
+#### Lodowaty pracownik 2. klasy N Corp.
 
 *Wystąpienia w tej części: ×11 w 2 spotkaniach (poz. 50) · też jako wsparcie.*
 
@@ -184,7 +184,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                               |
 | ----------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
@@ -196,25 +196,25 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Opis:* Część
 
-##### Umiejętność: Uderzenie Narożnikiem Walizki (×2)
+##### Umiejętność: Cios rogiem teczki (×2)
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Obuch |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Uderzenie z Ciężarem (×2)
+##### Umiejętność: Cios z całym ciężarem (×2)
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Obuch |          3 |         +3 |      3 |    1 |
 
-##### Umiejętność: Ujęcie Motywu
+##### Umiejętność: Ujęcie obiektu
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Obuch |          4 |         +4 |      3 |    1 |
 
-##### Umiejętność: Migawka
+##### Umiejętność: Uchwycenie chwili
 
 | Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
@@ -222,9 +222,9 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Pasywki:**
 
-- **Wykonanie Rozkazów** — zyskuje [Rozkaz Śledztwa] na czas tej walki
+- **Wykonanie rozkazów** — zyskuje [Rozkaz Śledztwa] na czas tej walki
 
-#### Małomówny Pracownik 2. Klasy N Corp.
+#### Milczący pracownik 2. klasy N Corp.
 
 *Wystąpienia w tej części: ×11 w 2 spotkaniach (poz. 50) · też jako wsparcie.*
 
@@ -246,7 +246,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                               |
 | ----------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
@@ -258,25 +258,25 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Opis:* Część
 
-##### Umiejętność: Uderzenie Blachą (×2)
+##### Umiejętność: Uderzenie stalową płytą (×2)
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Obuch |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Uderzenie w Łeb Gwoździa (×2)
+##### Umiejętność: Cios w łeb gwoździa (×2)
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Obuch |          3 |         +3 |      3 |    1 |
 
-##### Umiejętność: Korekta Ostrości
+##### Umiejętność: Korekta ostrości
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Obuch |          4 |         +4 |      3 |    1 |
 
-##### Umiejętność: Migawka
+##### Umiejętność: Uchwycenie chwili
 
 | Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
@@ -284,19 +284,19 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Pasywki:**
 
-- **Wykonanie Rozkazów** — zyskuje [Rozkaz Śledztwa] na czas tej walki
+- **Wykonanie rozkazów** — zyskuje [Rozkaz Śledztwa] na czas tej walki
 
 ### Etap 9 · Pościg
 
-- **Fala 1:** Lodowaty Pracownik 2. Klasy N Corp. ×3 (poz. 50); Małomówny Pracownik 2. Klasy N Corp. ×3 (poz. 50); Lodowaty Pracownik 2. Klasy N Corp. ×1 (poz. 50) (wsparcie); Małomówny Pracownik 2. Klasy N Corp. ×1 (poz. 50) (wsparcie); Lodowaty Pracownik 2. Klasy N Corp. ×1 (poz. 50) (wsparcie); Małomówny Pracownik 2. Klasy N Corp. ×1 (poz. 50) (wsparcie); Lodowaty Pracownik 2. Klasy N Corp. ×1 (poz. 50) (wsparcie); Małomówny Pracownik 2. Klasy N Corp. ×1 (poz. 50) (wsparcie)
+- **Fala 1:** Lodowaty pracownik 2. klasy N Corp. ×3 (poz. 50); Milczący pracownik 2. klasy N Corp. ×3 (poz. 50); Lodowaty pracownik 2. klasy N Corp. ×1 (poz. 50) (wsparcie); Milczący pracownik 2. klasy N Corp. ×1 (poz. 50) (wsparcie); Lodowaty pracownik 2. klasy N Corp. ×1 (poz. 50) (wsparcie); Milczący pracownik 2. klasy N Corp. ×1 (poz. 50) (wsparcie); Lodowaty pracownik 2. klasy N Corp. ×1 (poz. 50) (wsparcie); Milczący pracownik 2. klasy N Corp. ×1 (poz. 50) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Lodowaty Pracownik 2. Klasy N Corp., Małomówny Pracownik 2. Klasy N Corp..*
+*Opis przy wcześniejszym spotkaniu: Lodowaty pracownik 2. klasy N Corp., Milczący pracownik 2. klasy N Corp..*
 
 ### Etap 10 · Pościg 2
 
-- **Fala 1:** Zjawisko Rozbłysku — Im Gyeong-eop ×1 (poz. 66); Ch'unokkun - Obezwładnienie (wariant 2) ×2 (poz. 50); Ch'unokkun - Pętanie (wariant 2) ×2 (poz. 50); jednostka 1460 ×1 (poz. 60) (wsparcie); Lodowaty Pracownik 2. Klasy N Corp. (wariant 2) ×1 (poz. 50) (wsparcie); Małomówny Pracownik 2. Klasy N Corp. (wariant 2) ×1 (poz. 50) (wsparcie)
+- **Fala 1:** Zjawisko Błysku - Im Gyeong-eop ×1 (poz. 66); Łowca zbiegów - Obezwładnienie (wariant 2) ×2 (poz. 50); Łowca zbiegów - Pojmanie (wariant 2) ×2 (poz. 50); jednostka 1460 ×1 (poz. 60) (wsparcie); Lodowaty pracownik 2. klasy N Corp. (wariant 2) ×1 (poz. 50) (wsparcie); Milczący pracownik 2. klasy N Corp. (wariant 2) ×1 (poz. 50) (wsparcie)
 
-#### Zjawisko Rozbłysku — Im Gyeong-eop
+#### Zjawisko Błysku - Im Gyeong-eop
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 66).*
 
@@ -316,7 +316,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                 |
 | ----------------- | ----------------------------------------------------------------------------------------------------------------------- |
@@ -328,61 +328,61 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Opis:* Część
 
-##### Umiejętność: Przecięcie Wołu
+##### Umiejętność: Rozpłatanie wołu
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Cięcie |          7 |         +3 |      1 |    1 |
 
-##### Umiejętność: Przecięcie Niedźwiedzia
+##### Umiejętność: Rozpłatanie niedźwiedzia
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          7 |         +4 |      1 |    1 |
 
-##### Umiejętność: Łamanie Kręgosłupa Niedźwiedzia
+##### Umiejętność: Łamanie niedźwiedziego grzbietu
 
 | Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Cięcie |         11 |         +4 |      1 |    1 |
 
-##### Umiejętność: Forma Miecza Ojczyzny - Rozłam Sal
+##### Umiejętność: Ojczysta forma miecza - Cięcie Sala
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Cięcie |          3 |         +3 |      3 |    1 |
 
-##### Umiejętność: Polowanie na Tygrysa
+##### Umiejętność: Polowanie na tygrysa
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Przecięcie Tygrysa
+##### Umiejętność: Rozpłatanie tygrysa
 
 | Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Cięcie |          4 |         +3 |      4 |    1 |
 
-##### Umiejętność: Miecz Ojczyzny [Sal] - Powrót do Postawy
+##### Umiejętność: Ojczysty miecz [Sal] - Powrót do postawy
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Cięcie |          4 |         +2 |      1 |    1 |
 
-##### Umiejętność: Miecz Ojczyzny [Sal] - Naostrzenie
+##### Umiejętność: Ojczysty miecz [Sal] - Hartowanie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          4 |         +2 |      1 |    1 |
 
-##### Umiejętność: Łuk Ojczyzny [Sal] - Wypuszczenie Strzały
+##### Umiejętność: Ojczysty łuk [Sal] - Wypuszczenie strzały
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |         10 |         +8 |      1 |    1 |
 
-##### Umiejętność: Garda
+##### Umiejętność: Obrona
 
 | Poz. | Grzech | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------------ | ---------: | ---------: | -----: | ---: |
@@ -410,7 +410,7 @@ korzysta z efektu [Zablokowana Panika]; jeżeli na koniec tury jednostka jest w 
 przy pierwszym pojawieniu się w walce zyskuje 5 [Kolczuga Dujeong [Sal]]
 
 **po wygaśnięciu [Kolczuga Dujeong [Sal]] kończy walkę**
-- **Ojczysta szermierka [Sal] - Wielki hwando** — Początek walki: zyskuje 5 [Rodzima Szermierka [Sal]]
+- **Ojczysta szermierka [Sal] - Wielka szabla** — Początek walki: zyskuje 5 [Rodzima Szermierka [Sal]]
 
 **co 3 tury zmienia Formę Bojową Ojczyzny**
 
@@ -428,7 +428,7 @@ przy spełnieniu poniższych warunków używa wzorca zawierającego Umiejętnoś
 jeżeli Siła [Krwawienie] celu trafionego Umiejętnością jednostki jest niższa niż 5, na koniec Ataku nakłada 1 [Krwawienie] i +2 Licznika [Krwawienie] (1 raz na Umiejętność, 2 razy na turę, priorytet: główny cel)
 - **Rozsadzające głowę wspomnienie** — po przegranej w Starciu zyskuje 1 [Rozsadzające głowę wspomnienie] (1 raz na turę)
 
-#### Ch'unokkun - Obezwładnienie (wariant 2)
+#### Łowca zbiegów - Obezwładnienie (wariant 2)
 
 *Wystąpienia w tej części: ×2 w 1 spotkaniu (poz. 50).*
 
@@ -448,7 +448,7 @@ jeżeli Siła [Krwawienie] celu trafionego Umiejętnością jednostki jest niżs
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                               |
 | ----------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
@@ -460,31 +460,31 @@ jeżeli Siła [Krwawienie] celu trafionego Umiejętnością jednostki jest niżs
 
 *Opis:* Część
 
-##### Umiejętność: Naciąganie Wiązadeł Ohra (×2)
+##### Umiejętność: Zaciskanie powrozu (×2)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Cięcie Ścięgna (×2)
+##### Umiejętność: Cięcie ścięgien (×2)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          4 |         +4 |      2 |    1 |
 
-##### Umiejętność: Rozdzierające Cięcie
+##### Umiejętność: Cięcie rozrywające
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Wypalanie Znaku
+##### Umiejętność: Piętnowanie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Cięcie |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Odcięcie Dróg Ucieczki
+##### Umiejętność: Odcięcie ucieczki
 
 | Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
@@ -493,9 +493,9 @@ jeżeli Siła [Krwawienie] celu trafionego Umiejętnością jednostki jest niżs
 **Pasywki:**
 
 - **Rozwiewające się wspomnienia** — przy śmierci daje +1 zasób E.G.O Afinności, której ma najmniej
-- **Wykonanie Rozkazów** — zyskuje [Rozkaz Konwoju] na czas tej walki
+- **Wykonanie rozkazów** — zyskuje [Rozkaz Konwoju] na czas tej walki
 
-#### Ch'unokkun - Pętanie (wariant 2)
+#### Łowca zbiegów - Pojmanie (wariant 2)
 
 *Wystąpienia w tej części: ×2 w 1 spotkaniu (poz. 50).*
 
@@ -515,7 +515,7 @@ jeżeli Siła [Krwawienie] celu trafionego Umiejętnością jednostki jest niżs
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                               |
 | ----------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
@@ -527,31 +527,31 @@ jeżeli Siła [Krwawienie] celu trafionego Umiejętnością jednostki jest niżs
 
 *Opis:* Część
 
-##### Umiejętność: Powstrzymanie (×2)
+##### Umiejętność: Obezwładnienie (×2)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Ucisk na Gardle (×2)
+##### Umiejętność: Duszenie (×2)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          4 |         +4 |      2 |    1 |
 
-##### Umiejętność: Zmiatanie Łowcy
+##### Umiejętność: Obława łowcy
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Cięcie |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Wypalanie Znaku
+##### Umiejętność: Piętnowanie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Cięcie |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Odcięcie Dróg Odwrótu
+##### Umiejętność: Odcięcie odwrotu
 
 | Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
@@ -560,7 +560,7 @@ jeżeli Siła [Krwawienie] celu trafionego Umiejętnością jednostki jest niżs
 **Pasywki:**
 
 - **Rozwiewające się wspomnienia** — przy śmierci daje +1 zasób E.G.O Afinności, której ma najmniej
-- **Wykonanie Rozkazów** — zyskuje [Rozkaz Konwoju] na czas tej walki
+- **Wykonanie rozkazów** — zyskuje [Rozkaz Konwoju] na czas tej walki
 
 #### jednostka 1460
 
@@ -574,7 +574,7 @@ jeżeli Siła [Krwawienie] celu trafionego Umiejętnością jednostki jest niżs
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr   | Wartość                                                               |
 | ---------- | --------------------------------------------------------------------- |
@@ -591,9 +591,9 @@ jeżeli Siła [Krwawienie] celu trafionego Umiejętnością jednostki jest niżs
 
 **Pasywki:**
 
-- **Od Wspomnienia do Zapisu** — Początek walki: jeżeli pole bitwy wróciło w tej turze z korporacji S do korporacji N, wszystkie Grzeszniki przywracają 15 SP
+- **Od wspomnienia do zapisu** — Początek walki: jeżeli pole bitwy wróciło w tej turze z korporacji S do korporacji N, wszystkie Grzeszniki przywracają 15 SP
 
-#### Lodowaty Pracownik 2. Klasy N Corp. (wariant 2)
+#### Lodowaty pracownik 2. klasy N Corp. (wariant 2)
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 50) · też jako wsparcie.*
 
@@ -615,7 +615,7 @@ jeżeli Siła [Krwawienie] celu trafionego Umiejętnością jednostki jest niżs
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                               |
 | ----------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
@@ -627,25 +627,25 @@ jeżeli Siła [Krwawienie] celu trafionego Umiejętnością jednostki jest niżs
 
 *Opis:* Część
 
-##### Umiejętność: Uderzenie Narożnikiem Walizki (×2)
+##### Umiejętność: Cios rogiem teczki (×2)
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Obuch |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Uderzenie z Ciężarem (×2)
+##### Umiejętność: Cios z całym ciężarem (×2)
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Obuch |          3 |         +3 |      3 |    1 |
 
-##### Umiejętność: Ujęcie Motywu
+##### Umiejętność: Ujęcie obiektu
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Obuch |          4 |         +4 |      3 |    1 |
 
-##### Umiejętność: Migawka
+##### Umiejętność: Uchwycenie chwili
 
 | Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
@@ -654,9 +654,9 @@ jeżeli Siła [Krwawienie] celu trafionego Umiejętnością jednostki jest niżs
 **Pasywki:**
 
 - **Rozwiewające się wspomnienia** — przy śmierci daje +1 zasób E.G.O Afinności, której ma najmniej
-- **Wykonanie Rozkazów** — zyskuje [Rozkaz Śledztwa] na czas tej walki
+- **Wykonanie rozkazów** — zyskuje [Rozkaz Śledztwa] na czas tej walki
 
-#### Małomówny Pracownik 2. Klasy N Corp. (wariant 2)
+#### Milczący pracownik 2. klasy N Corp. (wariant 2)
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 50) · też jako wsparcie.*
 
@@ -678,7 +678,7 @@ jeżeli Siła [Krwawienie] celu trafionego Umiejętnością jednostki jest niżs
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                               |
 | ----------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
@@ -690,25 +690,25 @@ jeżeli Siła [Krwawienie] celu trafionego Umiejętnością jednostki jest niżs
 
 *Opis:* Część
 
-##### Umiejętność: Uderzenie Blachą (×2)
+##### Umiejętność: Uderzenie stalową płytą (×2)
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Obuch |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Uderzenie w Łeb Gwoździa (×2)
+##### Umiejętność: Cios w łeb gwoździa (×2)
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Obuch |          3 |         +3 |      3 |    1 |
 
-##### Umiejętność: Korekta Ostrości
+##### Umiejętność: Korekta ostrości
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Obuch |          4 |         +4 |      3 |    1 |
 
-##### Umiejętność: Migawka
+##### Umiejętność: Uchwycenie chwili
 
 | Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
@@ -717,13 +717,13 @@ jeżeli Siła [Krwawienie] celu trafionego Umiejętnością jednostki jest niżs
 **Pasywki:**
 
 - **Rozwiewające się wspomnienia** — przy śmierci daje +1 zasób E.G.O Afinności, której ma najmniej
-- **Wykonanie Rozkazów** — zyskuje [Rozkaz Śledztwa] na czas tej walki
+- **Wykonanie rozkazów** — zyskuje [Rozkaz Śledztwa] na czas tej walki
 
 ### Etap 11 · Głębia ???
 
-- **Fala 1:** Ch'unokkun - Obezwładnienie ×3 (poz. 50); Ch'unokkun - Pętanie ×3 (poz. 50)
+- **Fala 1:** Łowca zbiegów - Obezwładnienie ×3 (poz. 50); Łowca zbiegów - Pojmanie ×3 (poz. 50)
 
-*Opis przy wcześniejszym spotkaniu: Ch'unokkun - Obezwładnienie, Ch'unokkun - Pętanie.*
+*Opis przy wcześniejszym spotkaniu: Łowca zbiegów - Obezwładnienie, Łowca zbiegów - Pojmanie.*
 
 ### Rozdz. 9.5 — Loch Pamięci doświadczeń
 
@@ -786,9 +786,9 @@ Na nim leżał czerwony dodatek, taki, jaki zawiesza się na dole rękojeści.
 
 **Spotkanie 1 · Walka** (sektor 2; ścieżka 1 z 2) — *Głębia ???*
 
-- **Fala 1:** Pełen Nienawiści Salsu Rodu Ostrza ×4 (poz. 60); Pełen Nienawiści Salsu Rodu Ostrza ×3 (poz. 60); Pełen Nienawiści Salsu Rodu Ostrza ×1 (poz. 60) (wsparcie); Pełen Nienawiści Salsu Rodu Ostrza ×1 (poz. 60) (wsparcie); Pełen Nienawiści Salsu Rodu Ostrza ×1 (poz. 60) (wsparcie)
+- **Fala 1:** Mściwy zabójca Rodu Ostrza ×4 (poz. 60); Mściwy zabójca Rodu Ostrza ×3 (poz. 60); Mściwy zabójca Rodu Ostrza ×1 (poz. 60) (wsparcie); Mściwy zabójca Rodu Ostrza ×1 (poz. 60) (wsparcie); Mściwy zabójca Rodu Ostrza ×1 (poz. 60) (wsparcie)
 
-#### Pełen Nienawiści Salsu Rodu Ostrza
+#### Mściwy zabójca Rodu Ostrza
 
 *Wystąpienia w tej części: ×56 w 5 spotkaniach (poz. 60) · też jako wsparcie.*
 
@@ -808,7 +808,7 @@ Na nim leżał czerwony dodatek, taki, jaki zawiesza się na dole rękojeści.
 
 *Opis:* Główne Ciało
 
-##### Umiejętność: Postawa Uderzeniowa (×3)
+##### Umiejętność: Postawa do ciosu (×3)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -820,7 +820,7 @@ Na nim leżał czerwony dodatek, taki, jaki zawiesza się na dole rękojeści.
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Cięcie |         12 |         −3 |      2 |    1 |
 
-##### Umiejętność: Seria Cięć
+##### Umiejętność: Ciąg cięć
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -834,22 +834,22 @@ Na nim leżał czerwony dodatek, taki, jaki zawiesza się na dole rękojeści.
 
 **Pasywki:**
 
-- **Ostatni Oddech** — jeżeli jednostka zostanie pokonana, na następnym Początku tury nakłada 5 [Oddech] i +2 Licznika [Oddech] wszystkim sojusznikom z Linii Miecza
+- **Ostatni oddech** — jeżeli jednostka zostanie pokonana, na następnym Początku tury nakłada 5 [Oddech] i +2 Licznika [Oddech] wszystkim sojusznikom z Linii Miecza
 
 na Początku tury przy 20+ Siły [Oddech] wyposaża „Seria Cięć” w skrajnie lewy Slot
-- **Postawa Salsu** — przy 1 Liczniku [Oddech] zamiast tracić Licznik [Oddech] traci 10 HP (ten efekt nie Przełamie jednostki i nie obniży jej HP poniżej 1)
+- **Postawa zabójcy** — przy 1 Liczniku [Oddech] zamiast tracić Licznik [Oddech] traci 10 HP (ten efekt nie Przełamie jednostki i nie obniży jej HP poniżej 1)
 
 Umiejętnościami bazowymi zadaje +((procent brakującego HP jednostki) / 2) obrażeń przy trafieniu krytycznym (maks. 50%)
-- **Oddech Wzięty Razem** — zyskując Siłę [Oddech] efektami własnych Umiejętności i Monet, nakłada 1 [Oddech] sojusznikowi bez [Oddech] albo z najniższą Siłą [Oddech] (maks. 5 razy na turę)
+- **Wspólnie zaczerpnięty oddech** — zyskując Siłę [Oddech] efektami własnych Umiejętności i Monet, nakłada 1 [Oddech] sojusznikowi bez [Oddech] albo z najniższą Siłą [Oddech] (maks. 5 razy na turę)
 
 na Początku tury, jeżeli Kim w Bambusowym Kapeluszu jest na polu walki, zyskuje 1 [Wzrost Obrażeń Cięcia] i nakłada +2 Licznika [Krwawienie]
 - **Rozsadzające głowę wspomnienie** — po przegranej w Starciu zyskuje 1 [Rozsadzające głowę wspomnienie]
 
 **Spotkanie 2 · Walka** (sektor 2; ścieżka 2 z 2) — *Głębia ???*
 
-- **Fala 1:** Pełen Nienawiści Salsu Rodu Ostrza ×4 (poz. 60); Pełen Nienawiści Salsu Rodu Ostrza ×3 (poz. 60); Pełen Nienawiści Salsu Rodu Ostrza ×1 (poz. 60) (wsparcie); Pełen Nienawiści Salsu Rodu Ostrza ×1 (poz. 60) (wsparcie); Pełen Nienawiści Salsu Rodu Ostrza ×1 (poz. 60) (wsparcie)
+- **Fala 1:** Mściwy zabójca Rodu Ostrza ×4 (poz. 60); Mściwy zabójca Rodu Ostrza ×3 (poz. 60); Mściwy zabójca Rodu Ostrza ×1 (poz. 60) (wsparcie); Mściwy zabójca Rodu Ostrza ×1 (poz. 60) (wsparcie); Mściwy zabójca Rodu Ostrza ×1 (poz. 60) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Pełen Nienawiści Salsu Rodu Ostrza.*
+*Opis przy wcześniejszym spotkaniu: Mściwy zabójca Rodu Ostrza.*
 
 **Wydarzenie · Przeszłość Kima w bambusowym kapeluszu 1** (sektor 3; ścieżka 1 z 2) — *Głębia ???*
 
@@ -1041,15 +1041,15 @@ Młodzieniec odrzucił dłonią w gestie poganiający, po czym osunął się z p
 
 **Spotkanie 3 · Walka** (sektor 4; ścieżka 1 z 2) — *Głębia ???*
 
-- **Fala 1:** Pełen Nienawiści Salsu Rodu Ostrza ×4 (poz. 60); Pełen Nienawiści Salsu Rodu Ostrza ×3 (poz. 60); Pełen Nienawiści Salsu Rodu Ostrza ×1 (poz. 60) (wsparcie); Pełen Nienawiści Salsu Rodu Ostrza ×1 (poz. 60) (wsparcie); Pełen Nienawiści Salsu Rodu Ostrza ×1 (poz. 60) (wsparcie); Pełen Nienawiści Salsu Rodu Ostrza ×1 (poz. 60) (wsparcie); Pełen Nienawiści Salsu Rodu Ostrza ×1 (poz. 60) (wsparcie)
+- **Fala 1:** Mściwy zabójca Rodu Ostrza ×4 (poz. 60); Mściwy zabójca Rodu Ostrza ×3 (poz. 60); Mściwy zabójca Rodu Ostrza ×1 (poz. 60) (wsparcie); Mściwy zabójca Rodu Ostrza ×1 (poz. 60) (wsparcie); Mściwy zabójca Rodu Ostrza ×1 (poz. 60) (wsparcie); Mściwy zabójca Rodu Ostrza ×1 (poz. 60) (wsparcie); Mściwy zabójca Rodu Ostrza ×1 (poz. 60) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Pełen Nienawiści Salsu Rodu Ostrza.*
+*Opis przy wcześniejszym spotkaniu: Mściwy zabójca Rodu Ostrza.*
 
 **Spotkanie 4 · Walka** (sektor 4; ścieżka 2 z 2) — *Głębia ???*
 
-- **Fala 1:** Pełen Nienawiści Salsu Rodu Ostrza ×4 (poz. 60); Pełen Nienawiści Salsu Rodu Ostrza ×3 (poz. 60); Pełen Nienawiści Salsu Rodu Ostrza ×1 (poz. 60) (wsparcie); Pełen Nienawiści Salsu Rodu Ostrza ×1 (poz. 60) (wsparcie); Pełen Nienawiści Salsu Rodu Ostrza ×1 (poz. 60) (wsparcie); Pełen Nienawiści Salsu Rodu Ostrza ×1 (poz. 60) (wsparcie); Pełen Nienawiści Salsu Rodu Ostrza ×1 (poz. 60) (wsparcie)
+- **Fala 1:** Mściwy zabójca Rodu Ostrza ×4 (poz. 60); Mściwy zabójca Rodu Ostrza ×3 (poz. 60); Mściwy zabójca Rodu Ostrza ×1 (poz. 60) (wsparcie); Mściwy zabójca Rodu Ostrza ×1 (poz. 60) (wsparcie); Mściwy zabójca Rodu Ostrza ×1 (poz. 60) (wsparcie); Mściwy zabójca Rodu Ostrza ×1 (poz. 60) (wsparcie); Mściwy zabójca Rodu Ostrza ×1 (poz. 60) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Pełen Nienawiści Salsu Rodu Ostrza.*
+*Opis przy wcześniejszym spotkaniu: Mściwy zabójca Rodu Ostrza.*
 
 **Wydarzenie · Przeszłość Kima w bambusowym kapeluszu 3** (sektor 5) — *Głębia ???*
 
@@ -1143,21 +1143,21 @@ Daliśmy nogi, gdy kobieta, nie dawszy nam nawet sekundy na tłumaczenie się, r
 
 **Spotkanie 5 · Trudna walka z Anomalią** (sektor 6; ścieżka 1 z 3) — *Głębia ???*
 
-- **Fala 1:** Ch'unokkun - Obezwładnienie ×3 (poz. 50); Ch'unokkun - Pętanie ×3 (poz. 50)
+- **Fala 1:** Łowca zbiegów - Obezwładnienie ×3 (poz. 50); Łowca zbiegów - Pojmanie ×3 (poz. 50)
 
-*Opis przy wcześniejszym spotkaniu: Ch'unokkun - Obezwładnienie, Ch'unokkun - Pętanie.*
+*Opis przy wcześniejszym spotkaniu: Łowca zbiegów - Obezwładnienie, Łowca zbiegów - Pojmanie.*
 
 **Spotkanie 6 · Trudna walka z Anomalią** (sektor 6; ścieżka 2 z 3) — *Głębia ???*
 
-- **Fala 1:** Ch'unokkun - Obezwładnienie ×3 (poz. 50); Ch'unokkun - Pętanie ×3 (poz. 50)
+- **Fala 1:** Łowca zbiegów - Obezwładnienie ×3 (poz. 50); Łowca zbiegów - Pojmanie ×3 (poz. 50)
 
-*Opis przy wcześniejszym spotkaniu: Ch'unokkun - Obezwładnienie, Ch'unokkun - Pętanie.*
+*Opis przy wcześniejszym spotkaniu: Łowca zbiegów - Obezwładnienie, Łowca zbiegów - Pojmanie.*
 
 **Spotkanie 7 · Trudna walka z Anomalią** (sektor 6; ścieżka 3 z 3) — *Głębia ???*
 
-- **Fala 1:** Ch'unokkun - Obezwładnienie ×3 (poz. 50); Ch'unokkun - Pętanie ×3 (poz. 50)
+- **Fala 1:** Łowca zbiegów - Obezwładnienie ×3 (poz. 50); Łowca zbiegów - Pojmanie ×3 (poz. 50)
 
-*Opis przy wcześniejszym spotkaniu: Ch'unokkun - Obezwładnienie, Ch'unokkun - Pętanie.*
+*Opis przy wcześniejszym spotkaniu: Łowca zbiegów - Obezwładnienie, Łowca zbiegów - Pojmanie.*
 
 **Wydarzenie · Przeszłość Kima w bambusowym kapeluszu 4** (sektor 7; ścieżka 1 z 2) — *Głębia ???*
 
@@ -1236,9 +1236,9 @@ Ch'unokkuny wyciągnęły ciemnoczerwone liny przewiązane w poprzek piersi, po 
 
 *Walka po porażce:*
 
-- **Fala 1:** Ch'unokkun - Obezwładnienie ×3 (poz. 50); Ch'unokkun - Pętanie ×3 (poz. 50)
+- **Fala 1:** Łowca zbiegów - Obezwładnienie ×3 (poz. 50); Łowca zbiegów - Pojmanie ×3 (poz. 50)
 
-*Opis przy wcześniejszym spotkaniu: Ch'unokkun - Obezwładnienie, Ch'unokkun - Pętanie.*
+*Opis przy wcześniejszym spotkaniu: Łowca zbiegów - Obezwładnienie, Łowca zbiegów - Pojmanie.*
 
 **Wydarzenie · Ród Ostrza** (sektor 7; ścieżka 2 z 2) — *Głębia ???*
 
@@ -1338,21 +1338,21 @@ Kim w bambusowym kapeluszu dobył miecza jednym płynnym ruchem i wymierzył w n
 
 *Walka po porażce:*
 
-- **Fala 1:** Pełen Nienawiści Salsu Rodu Ostrza ×4 (poz. 60); Pełen Nienawiści Salsu Rodu Ostrza ×3 (poz. 60); Pełen Nienawiści Salsu Rodu Ostrza ×1 (poz. 60) (wsparcie); Pełen Nienawiści Salsu Rodu Ostrza ×1 (poz. 60) (wsparcie); Pełen Nienawiści Salsu Rodu Ostrza ×1 (poz. 60) (wsparcie); Pełen Nienawiści Salsu Rodu Ostrza ×1 (poz. 60) (wsparcie); Pełen Nienawiści Salsu Rodu Ostrza ×1 (poz. 60) (wsparcie)
+- **Fala 1:** Mściwy zabójca Rodu Ostrza ×4 (poz. 60); Mściwy zabójca Rodu Ostrza ×3 (poz. 60); Mściwy zabójca Rodu Ostrza ×1 (poz. 60) (wsparcie); Mściwy zabójca Rodu Ostrza ×1 (poz. 60) (wsparcie); Mściwy zabójca Rodu Ostrza ×1 (poz. 60) (wsparcie); Mściwy zabójca Rodu Ostrza ×1 (poz. 60) (wsparcie); Mściwy zabójca Rodu Ostrza ×1 (poz. 60) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Pełen Nienawiści Salsu Rodu Ostrza.*
+*Opis przy wcześniejszym spotkaniu: Mściwy zabójca Rodu Ostrza.*
 
 **Spotkanie 8 · Trudna walka z Anomalią** (sektor 8; ścieżka 1 z 2) — *Głębia ???*
 
-- **Fala 1:** Ch'unokkun - Obezwładnienie ×3 (poz. 50); Ch'unokkun - Pętanie ×3 (poz. 50)
+- **Fala 1:** Łowca zbiegów - Obezwładnienie ×3 (poz. 50); Łowca zbiegów - Pojmanie ×3 (poz. 50)
 
-*Opis przy wcześniejszym spotkaniu: Ch'unokkun - Obezwładnienie, Ch'unokkun - Pętanie.*
+*Opis przy wcześniejszym spotkaniu: Łowca zbiegów - Obezwładnienie, Łowca zbiegów - Pojmanie.*
 
 **Spotkanie 9 · Trudna walka z Anomalią** (sektor 8; ścieżka 2 z 2) — *Głębia ???*
 
-- **Fala 1:** Ch'unokkun - Obezwładnienie ×3 (poz. 50); Ch'unokkun - Pętanie ×3 (poz. 50)
+- **Fala 1:** Łowca zbiegów - Obezwładnienie ×3 (poz. 50); Łowca zbiegów - Pojmanie ×3 (poz. 50)
 
-*Opis przy wcześniejszym spotkaniu: Ch'unokkun - Obezwładnienie, Ch'unokkun - Pętanie.*
+*Opis przy wcześniejszym spotkaniu: Łowca zbiegów - Obezwładnienie, Łowca zbiegów - Pojmanie.*
 
 **Spotkanie 10 · Walka z bossem** (sektor 9) — *Głębia ???*
 
@@ -1378,7 +1378,7 @@ Kim w bambusowym kapeluszu dobył miecza jednym płynnym ruchem i wymierzył w n
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                 |
 | ----------------- | ----------------------------------------------------------------------------------------------------------------------- |
@@ -1390,73 +1390,73 @@ Kim w bambusowym kapeluszu dobył miecza jednym płynnym ruchem i wymierzył w n
 
 *Opis:* Część
 
-##### Umiejętność: Przecięcie Wołu
+##### Umiejętność: Rozpłatanie wołu
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Cięcie |          7 |         +3 |      1 |    1 |
 
-##### Umiejętność: Przecięcie Niedźwiedzia
+##### Umiejętność: Rozpłatanie niedźwiedzia
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          7 |         +4 |      1 |    1 |
 
-##### Umiejętność: Łamanie Kręgosłupa Niedźwiedzia
+##### Umiejętność: Łamanie niedźwiedziego grzbietu
 
 | Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Cięcie |         11 |         +4 |      1 |    1 |
 
-##### Umiejętność: Nawet Sangun Rozszczepi się pod Tym Ostrzem
+##### Umiejętność: Nawet Pan Gór padnie rozpłatany pod tym ostrzem
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Cięcie |         12 |         +4 |      1 |    1 |
 
-##### Umiejętność: Forma Miecza Ojczyzny - Rozłam Sal
+##### Umiejętność: Ojczysta forma miecza - Cięcie Sala
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Cięcie |          3 |         +3 |      3 |    1 |
 
-##### Umiejętność: Polowanie na Tygrysa
+##### Umiejętność: Polowanie na tygrysa
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Przecięcie Tygrysa
+##### Umiejętność: Rozpłatanie tygrysa
 
 | Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Cięcie |          4 |         +3 |      4 |    1 |
 
-##### Umiejętność: Żaden Tygrys nie zostanie Nierozcięty pod tym Ostrzem
+##### Umiejętność: Rozetnę ciało każdego górskiego tygrysa
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Cięcie |          4 |         +4 |      4 |    7 |
 
-##### Umiejętność: Miecz Ojczyzny [Sal] - Powrót do Postawy
+##### Umiejętność: Ojczysty miecz [Sal] - Powrót do postawy
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Cięcie |          4 |         +2 |      1 |    1 |
 
-##### Umiejętność: Miecz Ojczyzny [Sal] - Naostrzenie
+##### Umiejętność: Ojczysty miecz [Sal] - Hartowanie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          4 |         +2 |      1 |    1 |
 
-##### Umiejętność: Łuk Ojczyzny [Sal] - Wypuszczenie Strzały
+##### Umiejętność: Ojczysty łuk [Sal] - Wypuszczenie strzały
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |         10 |         +8 |      1 |    1 |
 
-##### Umiejętność: Garda
+##### Umiejętność: Obrona
 
 | Poz. | Grzech | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------------ | ---------: | ---------: | -----: | ---: |
@@ -1502,4 +1502,4 @@ przy HP równym 55% lub mniej używa potężnej Umiejętności niezależnie od L
 
 jeżeli Siła [Krwawienie] celu trafionego Umiejętnością jednostki jest niższa niż 5, na koniec Ataku nakłada 1 [Krwawienie] i +2 Licznika [Krwawienie] (1 raz na Umiejętność, 2 razy na turę, priorytet: główny cel)
 - **Rozsadzające głowę wspomnienie** — po przegranej w Starciu zyskuje 1 [Rozsadzające głowę wspomnienie] (1 raz na turę)
-- **Oddam Ciało** — zadaje i otrzymuje +20% obrażeń przy trafieniu krytycznym w starciu z Kimem w Bambusowym Kapeluszu
+- **Poświęcić ciało** — zadaje i otrzymuje +20% obrażeń przy trafieniu krytycznym w starciu z Kimem w Bambusowym Kapeluszu

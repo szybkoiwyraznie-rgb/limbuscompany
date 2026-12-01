@@ -199,10 +199,9 @@
       "origin": "ai"
     },
     "dataList[id=901073].options[#2].messageDesc": {
-      "pl": "Wygraj walkę, by zdobyć podarunek E.G.O Rupture i podarunek E.G.O Poise",
+      "pl": "Po wygranej walce otrzymujesz E.G.O Gift (Rozerwanie) i E.G.O Gift (Oddech)",
       "kr_sha256": "253db461d11d54089951a822b90548ed68c22e8f6b129cb03e021858a18521cc",
-      "en_sha256": "106c7e18f4007ccb6c491ea79201701f2b6392b06a486d7a427798388dacd24d",
-      "origin": "ai"
+      "en_sha256": "106c7e18f4007ccb6c491ea79201701f2b6392b06a486d7a427798388dacd24d"
     },
     "dataList[id=901073].options[#2].result[#0]": {
       "pl": "„Nie. Jeszcze nie dotarliśmy do celu.”\n„Wciąż mogą migotać dalej.”\n„Musi świecić i świecić aż do ostatniego drgnienia.”\n„Oddaj to.”",

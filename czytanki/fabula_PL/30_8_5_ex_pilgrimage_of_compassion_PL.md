@@ -274,9 +274,9 @@ There she was, standing atop a low podium like an actor on stage, regaling a gro
 **Don Quixote:** Mmphh! Young Ishmael! Unhand my mouth, for I was just about to regale them with the most fantastic tale of adventures at the Great La—gasp! Manager Esquire!!
 **Don Quixote:** Verily, thou hast return’d with Manager Esquire safely in tow!
 **Heathcliff:** Wha!? They found Clockhead?
-**Mieszkaniec Wioski:** A burning c-clock for a head…?!
-**Mieszkaniec Wioski:** When I was a child, I heard a story about a legendary Sarkaz with a flaming head...
-**Mieszkaniec Wioski:** Why would someone like that visit our humble village...?
+**Mieszkaniec wioski:** A burning c-clock for a head…?!
+**Mieszkaniec wioski:** When I was a child, I heard a story about a legendary Sarkaz with a flaming head...
+**Mieszkaniec wioski:** Why would someone like that visit our humble village...?
 **Meursault:** Mm. While their exterior may carry elements that inspire fear in some, there is no cause for alarm.
 **Sinclair:** Y-yeah. They might look like that, but they’re Dante, our manager. And the rest are…
 **Skadi:** …….
@@ -287,10 +287,10 @@ There she was, standing atop a low podium like an actor on stage, regaling a gro
 **Heathcliff:** Eh? With us?
 **Amiya:** We believe that the dimensional door, which we at Rhodes Island are investigating, has something to do with why you suddenly woke up here in Iberia…
 As Amiya was bringing the Sinners up to speed...
-**Mieszkaniec Wioski:** Ahh...
+**Mieszkaniec wioski:** Ahh...
 ... the villagers, who were staring at us curiously, approached us.
 Did our conversation manage to convince them that we’re not a threat? I sure hope so.
-**Mieszkaniec Wioski:** Ah… you are friends of our saviors.
+**Mieszkaniec wioski:** Ah… you are friends of our saviors.
 **Skadi:** Saviors?
 **Don Quixote:** Verily, ‘tis quite the grand title; yet that is indeed the word by which we addressed!
 **Meursault:** To be more precise, by ‘saviors’, they are referring only to Faust and Outis.
@@ -301,8 +301,8 @@ Faust gave me a light nod when we made eye contact, but… I could tell that her
 #### Faro Muerto, Yesterday
 
 **???** (*Faro Muerto*): What business do outsiders have here?
-**Mieszkaniec Wioski:** W-what if they’re from the Inquisition?
-**Mieszkaniec Wioski:** Oh, oh no, what do we do? After all we went through to get here…
+**Mieszkaniec wioski:** W-what if they’re from the Inquisition?
+**Mieszkaniec wioski:** Oh, oh no, what do we do? After all we went through to get here…
 **???:** Calm yourselves, everyone. None of them are carrying what appears to be their scriptures or lamps... let's first try to see who they are.
 **Gregor:** Man, I don’t think they’re gonna trust us anytime soon.
 **Ryōshū:** They're all old curmudgeons. Let's S.T.N.C. Then P.T.S.D.
@@ -321,7 +321,7 @@ Faust gave me a light nod when we made eye contact, but… I could tell that her
 **???:** Fixers…?
 **Outis:** …….
 **Outis:** That over there—it's a ship blueprint, isn't it? Are you looking to repair a vessel, by any chance? All these construction materials seem to suggest so.
-**Mieszkaniec Wioski:** Chief...!
+**Mieszkaniec wioski:** Chief...!
 **Village Chief** (*Faro Muerto*): … This does not concern you. It’s not something a mere outsider can understand—
 **Outis:** Curious, I've never seen an energy source like this before. Have you run the tests to rule out any stability issues?
 **Yi Sang:** It seems to power the heat exchanger via some method comparable to the utilization of fusion energy. Have you any thoughts on this, Miss Faust?
@@ -881,7 +881,7 @@ She almost looked like… a Fixer from the City.
 **Inquisitor:** Tell me I’m not supposed to find that suspicious.
 **Sinclair:** What are you talking about?
 **Sinclair:** You can't just start arresting people left and right with a tenuous suspicion like that! ... You shouldn't!
-**Mieszkaniec Wioski** (*Faro Muerto*): W-we only wish to live a quiet life, ma’am!
+**Mieszkaniec wioski** (*Faro Muerto*): W-we only wish to live a quiet life, ma’am!
 **Inquisitor:** Is that so? Then you might find yourself returning to this village one day, as long as you’re telling the truth.
 **Inquisitor:** Which is not an option for you, Fabius.
 **Sinclair:** ... Mayors, was chief really... a pirate?
@@ -1728,28 +1728,28 @@ We turned away from this scene that could not be described as anything else othe
 
 #### Mayors's Dungeon of the Fathoms
 
-**Mayors, Tęskniący Dryf:** Please, step aside.
+**Mayors, Tęskniący Rozbitek:** Please, step aside.
 Desperation, sadness, sympathy…
 Mayors’s emotions gush upward, carried by bubbles.
-**Mayors, Tęskniący Dryf:** Terra, a land in which the hatred for the different has entrenched itself…
-**Mayors, Tęskniący Dryf:** The City, a place in which people, crushed by the trials of life, have surrendered to its absurdities…
-**Mayors, Tęskniący Dryf:** They both need the Seaborns, perfected beneath the light.
+**Mayors, Tęskniący Rozbitek:** Terra, a land in which the hatred for the different has entrenched itself…
+**Mayors, Tęskniący Rozbitek:** The City, a place in which people, crushed by the trials of life, have surrendered to its absurdities…
+**Mayors, Tęskniący Rozbitek:** They both need the Seaborns, perfected beneath the light.
 **Faust:** That is but your wish, Miss Mayors. Faust does not believe them to be necessary elements for the City.
 **Sinclair:** … Even in the City, there are people who are searching for reasons to live on, dreaming of a better world.
 **Sinclair:** We all know that it can’t possibly be easy to change. But there has to be some kind of worth, value, in that process alone… in the lives we lead within the City.
-**Mayors, Tęskniący Dryf:** What worth could there be to a life of the unkind?
-**Mayors, Tęskniący Dryf:** The kind of life humanity is doomed to exist in, where all we ever do is hurt and hate one another?
+**Mayors, Tęskniący Rozbitek:** What worth could there be to a life of the unkind?
+**Mayors, Tęskniący Rozbitek:** The kind of life humanity is doomed to exist in, where all we ever do is hurt and hate one another?
 **Doktor:** Listen. Efficient order, natural altruism...
 **Doktor:** They're both virtues humanity should never lose sight of.
 **Doktor:** But...
 **Doktor:** There's no such thing as absolutes when it comes to the value of life.
 **Doktor:** Survival is the right of all civilization.
 **Doktor:** Which means that... it should never be up to others to define the worth of life, to argue for it.
-**Mayors, Tęskniący Dryf:** But… what if there’s no other way?
+**Mayors, Tęskniący Rozbitek:** But… what if there’s no other way?
 
 #### Faro Muerto, Past
 
-**Sea Terror:** …….
+**Morski Postrach:** …….
 **Mayors:** Can you… even understand what I’m saying…?
 Some time had passed since I made Faro Muerto my home.
 Unlike my prediction, the Seaborns’ evolution seemed to have lost its explosive progress, and Fabius seemed to be content just observing their slow development.
@@ -1786,8 +1786,8 @@ And the image those words drew in my mind was… clearer and more beautiful than
 
 #### Mayors's Dungeon of the Fathoms
 
-**Mayors, Tęskniący Dryf:** Terra, the City... they've both failed to find a way out of this bridle.
-**Mayors, Tęskniący Dryf:** If they’re going to be satisfied with living on as they are, then…
+**Mayors, Tęskniący Rozbitek:** Terra, the City... they've both failed to find a way out of this bridle.
+**Mayors, Tęskniący Rozbitek:** If they’re going to be satisfied with living on as they are, then…
 **Amiya:** You can't change what you see by standing still.
 **Amiya:** If you want to bring about a better world, then... even if you may be lost in the ideals...
 **Amiya:** ... you have to keep walking.
@@ -1802,21 +1802,21 @@ Even still, the emotions, the regrets, the conversations I found and collected o
 **Dante:** You're right, the City is an absurd, vicious place. Something new and horrible surprises me every other day. But...
 **Dante:** Mayors, that light you spoke of... I don't think that's what protects the ego, the sense of self.
 **Dante:** To protect it, you have to first look unflinchingly both ways—the path that lies ahead and the one that you've walked. Then, you confront them both.
-**Mayors, Tęskniący Dryf:** That can’t be right. The light, it has to…
+**Mayors, Tęskniący Rozbitek:** That can’t be right. The light, it has to…
 **Heathcliff:** You… you’re just workin’ based on what you *heard *about the City and the light, ain’t that right?
 **Heathcliff:** How can you be so confident that the light’ll be able to protect the Seaborns’ sense of selves?
 **Heathcliff:** Ain’t that just what you want to believe?
-**Mayors, Tęskniący Dryf:** I think it’s… a distinct possibility.
+**Mayors, Tęskniący Rozbitek:** I think it’s… a distinct possibility.
 **Dante:** Even if the light can do what you hope it does, Mayors, it won’t change anything.
 **Dante:** ... Turning our natures kind by transforming us into Seaborns...? A convenient method like that isn't... our path.
 **Dante:** Because the sense of self protected like that, the kind nature attained like that, wouldn't be our own... it'd be yours, Mayors.
-**Mayors, Tęskniący Dryf:** …….
-**Mayors, Tęskniący Dryf:** Protecting your own sense of self while being compassionate and kind, it’s…
-**Mayors, Tęskniący Dryf:** It’s a path of unbearable suffering.
+**Mayors, Tęskniący Rozbitek:** …….
+**Mayors, Tęskniący Rozbitek:** Protecting your own sense of self while being compassionate and kind, it’s…
+**Mayors, Tęskniący Rozbitek:** It’s a path of unbearable suffering.
 **Dante:** We might fail some days, despite our best efforts. Some days, we'll be forced to confront the sins of our past and suffer.
 **Don Quixote:** Verily, not one of us as we are now may see the culmination of that path.
 **Don Quixote:** Yet... I can hardly find it within myself to simply leave it all in thy hands without so much as trying.
-**Mayors, Tęskniący Dryf:** You’re saying that Seaborns can’t be… the answer I’ve always sought.
+**Mayors, Tęskniący Rozbitek:** You’re saying that Seaborns can’t be… the answer I’ve always sought.
 **Irene:** It doesn’t make much sense if you think about it, Mayors.
 **Irene:** Those sea monsters don’t even know what "self" means. That’s why they show no hesitation before sacrifice.
 **Irene:** If you were to introduce the sense of self to those sea monsters… that selflessness you want… will be no more.
@@ -1827,9 +1827,9 @@ If Mayors’s wish is to achieve an altruistic world, then…
 **Outis:** A recent example: Fabius. It seems clear to me that that was precisely his wish.
 **Hong Lu:** But… that doesn’t seem to align with yours.
 **Hong Lu:** Find a new answer, Miss Mayors.
-**Mayors, Tęskniący Dryf:** You're telling me I have to go back to wandering for so, so much time again... in search of that new answer?
+**Mayors, Tęskniący Rozbitek:** You're telling me I have to go back to wandering for so, so much time again... in search of that new answer?
 **Hong Lu:** You won’t be alone on that path. Walk it together, relying on one another… and it won’t feel as long.
-**Mayors, Tęskniący Dryf:** …….
+**Mayors, Tęskniący Rozbitek:** …….
 **Hong Lu:** Trying to carry such a heavy burden all by yourself, Miss Mayors, it's…
 **Hong Lu:** … such a prideful thing to do.
 
@@ -1841,7 +1841,7 @@ If Mayors’s wish is to achieve an altruistic world, then…
 **Hong Lu:** Yes. And Miss Mayors admired these two unknowns—Seaborns and the light. She thought they would be the solution to everything.
 **Dante:** Mayors.
 **Dante:** Do you... still want to go to the City?
-**Mayors, Tęskniący Dryf:** ... No.
+**Mayors, Tęskniący Rozbitek:** ... No.
 **Mayors:** I'll remain here in Terra... I'll broaden my studies... and I'll talk more...
 **Mayors:** to find a new path toward… realizing my wish.
 **Amiya:** As for what will happen now, Miss Mayors... we're going to need to have a long talk with the Inquisition, but...
@@ -2203,18 +2203,18 @@ Don’t you think we should find a better, faster path with less suffering? Befo
 Follow your wishes, follow your desires…
 ... and paint. Let's show them the painting of your world reflected in your eyes.
 **Mayors:** Before the compassion they believe in… becomes completely worthless.
-**Mayors, Tęskniący Dryf:** …….
+**Mayors, Tęskniący Rozbitek:** …….
 **Dante:** ... I understand the shape of your heart, and what makes you want to enter the City.
 **Dante:** But we still know so little about the Seaborns, about Terra, about Iberia.
 **Dante:** Whatever may have lit the fire under your feet...
 **Dante:** ... I can't bring you with us to the City as you are now.
 Even before the Sinners had the chance to translate my words, Mayors slowly turned in my direction as though she clearly understood my words.
-**Mayors, Tęskniący Dryf:** But I must, Dante.
-**Mayors, Tęskniący Dryf:** Your adventures were full of exhilarating tales, and I saw kindness in the every word and action of you and your friends, but...
-**Mayors, Tęskniący Dryf:** That's not enough.
+**Mayors, Tęskniący Rozbitek:** But I must, Dante.
+**Mayors, Tęskniący Rozbitek:** Your adventures were full of exhilarating tales, and I saw kindness in the every word and action of you and your friends, but...
+**Mayors, Tęskniący Rozbitek:** That's not enough.
 **Amiya:** You don't think they'll... change?
-**Mayors, Tęskniący Dryf:** No, they will.
-**Mayors, Tęskniący Dryf:** In the far, far future.
+**Mayors, Tęskniący Rozbitek:** No, they will.
+**Mayors, Tęskniący Rozbitek:** In the far, far future.
 An incandescent brilliance burst forth from before Mayors.
 
 #### Mayors's Dungeon of the Fathoms
@@ -2295,9 +2295,9 @@ And for the first time, I became doubtful of my efforts to interrupt their evolu
 
 **Don Quixote:** Her tales were... not entirely fabrications.
 **Irene:** Mayors is a Bishop of the Church of the Deep, so that automatically makes her a sinner in the eyes of the Inquisition—regardless of her reasons.
-**Mayors, Tęskniący Dryf:** The more I studied them, the more I found them to be such compassionate, altruistic creatures.
-**Mayors, Tęskniący Dryf:** All they cared about was their survival, without even a hint of selfishness.
-**Mayors, Tęskniący Dryf:** They're not some evil monsters from the sea.
+**Mayors, Tęskniący Rozbitek:** The more I studied them, the more I found them to be such compassionate, altruistic creatures.
+**Mayors, Tęskniący Rozbitek:** All they cared about was their survival, without even a hint of selfishness.
+**Mayors, Tęskniący Rozbitek:** They're not some evil monsters from the sea.
 **Irene:** …….
 **Irene:** Mayors, I concede that Seaborns may not be "evil."
 **Irene:** But it doesn’t matter "what" they are, whether they are kindly lifeforms, or whether they are simply a different form of civilization… it doesn't matter.
@@ -2306,15 +2306,15 @@ And for the first time, I became doubtful of my efforts to interrupt their evolu
 **Irene:** Threats to human existence.
 **Irene:** I have but one thing to say as an Inquisitor.
 **Irene:** You, all of you, are my enemy.
-**Mayors, Tęskniący Dryf:** …….
-**Mayors, Tęskniący Dryf:** But... it would be a good thing for the Inquisition if I were to leave for the City, wouldn’t it?
+**Mayors, Tęskniący Rozbitek:** …….
+**Mayors, Tęskniący Rozbitek:** But... it would be a good thing for the Inquisition if I were to leave for the City, wouldn’t it?
 **Irene:** Why would you say that it's a "good thing" for us to toss our problem into another world?
 **Irene:** That'll be like... abandoning our pride.
 **Irene:** Unless they... the people of the City give you permission, as an Inquisitor, I can't let you do that.
 **Ishmael:** Yeah, and don’t get your hopes up about that, either.
 **Ishmael:** You can wrap it in a box that says "compassion" for all you want, but... Mayors, your course isn't exactly the direction I'd like to sail in.
 As the rest of the Sinners prepare for battle in silent agreement with Ishmael's stand, Mayors mutters with genuine disappointment.
-**Mayors, Tęskniący Dryf:** ... I didn't want to have to do this.
+**Mayors, Tęskniący Rozbitek:** ... I didn't want to have to do this.
 Waves.
 I had no better word to describe the horde of Sea Terrors crashing into us.
 **Doktor:** But this is the only way it could've ended.

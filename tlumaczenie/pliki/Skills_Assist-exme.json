@@ -19,10 +19,9 @@
       "origin": "ai"
     },
     "dataList[id=40003801].levelList[level=1].name": {
-      "pl": "Sztuka Rozdzierania",
+      "pl": "Sztuka cięcia",
       "kr_sha256": "fe1320f488e03cbae4563166eb9f39c2c8b569bfc7ad6330d99e0f3f859f5282",
-      "en_sha256": "af468cd9085073abf673ef2486edef860b27889b8630982ba186c3039bec386e",
-      "origin": "ai"
+      "en_sha256": "af468cd9085073abf673ef2486edef860b27889b8630982ba186c3039bec386e"
     },
     "dataList[id=40003802].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] zyskuje 2 [Breath]",
@@ -75,8 +74,7 @@
     "dataList[id=40003802].levelList[level=1].name": {
       "pl": "Akupunktura",
       "kr_sha256": "bde60b7f1c5d4e0d79496eacafda9dec3ae850e9529506a910ca3892ed6ad231",
-      "en_sha256": "811a2280c909f5f408f5e7e5f6b40e33cd1357047cb21bc234c9a48d69b44946",
-      "origin": "ai"
+      "en_sha256": "811a2280c909f5f408f5e7e5f6b40e33cd1357047cb21bc234c9a48d69b44946"
     },
     "dataList[id=40003803].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] zyskuje 3 Licznika [Breath]",
@@ -121,10 +119,9 @@
       "origin": "ai"
     },
     "dataList[id=40003803].levelList[level=1].name": {
-      "pl": "Błękitny Falujący Płomień",
+      "pl": "Lśniący falisty płomień",
       "kr_sha256": "e9520795b82309b332168ed082177ce72218ad2c1624cfd0eb78b6feac5a7f43",
-      "en_sha256": "1f73e580b68708e77654edaa54033d817dab6e3a4185872aff849eef9f896f5c",
-      "origin": "ai"
+      "en_sha256": "1f73e580b68708e77654edaa54033d817dab6e3a4185872aff849eef9f896f5c"
     },
     "dataList[id=40003804].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] zyskuje 5 [Breath]",
@@ -163,10 +160,9 @@
       "origin": "ai"
     },
     "dataList[id=40003804].levelList[level=1].name": {
-      "pl": "Rozliczenie - Błękitny Falujący Płomień",
+      "pl": "Wyrównanie szans - Lśniący falisty płomień",
       "kr_sha256": "cf897a2bb23936f3b7717e2a98ab33a36225220c53b1db38f90daa5fa5d1377a",
-      "en_sha256": "407fc2197aaf97d2ce5f7a02ddbd2256ac7dfdd3912998c0af4d587a13d866b5",
-      "origin": "ai"
+      "en_sha256": "407fc2197aaf97d2ce5f7a02ddbd2256ac7dfdd3912998c0af4d587a13d866b5"
     },
     "dataList[id=40003805].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] zyskuje 3 [Breath]",
@@ -193,10 +189,9 @@
       "origin": "ai"
     },
     "dataList[id=40003805].levelList[level=1].name": {
-      "pl": "Łamanie Kości",
+      "pl": "Zmiażdżyć kości",
       "kr_sha256": "884d0287c30a78f00929c1ed543efd1cd156d129c406a5226da27e704d209a7f",
-      "en_sha256": "a965c4610b07eb25aea802413d68498d153679ec427fcac81e358bbd9a95b47e",
-      "origin": "ai"
+      "en_sha256": "a965c4610b07eb25aea802413d68498d153679ec427fcac81e358bbd9a95b47e"
     },
     "dataList[id=40003806].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
@@ -211,10 +206,9 @@
       "origin": "ai"
     },
     "dataList[id=40003806].levelList[level=1].name": {
-      "pl": "Oświetlę drogę naprzód",
+      "pl": "Oświetlę drogę przed nami",
       "kr_sha256": "e0709da051f7f56cd6f6ea66eeb51edcc48e135ee4d277ee75b894aa37058be1",
-      "en_sha256": "95b103e693c0695ba8edc3509b6a5d1959fbdf8890fe362cb06ff0a01c589d0c",
-      "origin": "ai"
+      "en_sha256": "95b103e693c0695ba8edc3509b6a5d1959fbdf8890fe362cb06ff0a01c589d0c"
     },
     "dataList[id=40003807].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
@@ -229,10 +223,9 @@
       "origin": "ai"
     },
     "dataList[id=40003807].levelList[level=1].name": {
-      "pl": "Czytanie Kamieni na Płycie",
+      "pl": "Czytanie układu kamieni na planszy",
       "kr_sha256": "0c02ac7bb3b754424795ad9ee8d100a73ca5ae1093120de553e2111269984fc2",
-      "en_sha256": "dd0a8630912039a39126cf3e32e0e94c17d20deea0098c907731472ef1c3a62e",
-      "origin": "ai"
+      "en_sha256": "dd0a8630912039a39126cf3e32e0e94c17d20deea0098c907731472ef1c3a62e"
     },
     "dataList[id=40003901].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
@@ -307,10 +300,9 @@
       "origin": "ai"
     },
     "dataList[id=40003901].levelList[level=1].name": {
-      "pl": "Atelier YuRia - Tryb Ataku Totalnego, Mk. 17!",
+      "pl": "Warsztat YuRia - Tryb pełnego natarcia, Mk. 17!",
       "kr_sha256": "7a75ca7f3b584ade02b7a0041888a67c7a092209db20430b9e285b029d9749bf",
-      "en_sha256": "3b02457a5cffffbf3461ae6931cc65b7e5edb0202ad8bf8de1c621eba98c6517",
-      "origin": "ai"
+      "en_sha256": "3b02457a5cffffbf3461ae6931cc65b7e5edb0202ad8bf8de1c621eba98c6517"
     },
     "dataList[id=40003902].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
@@ -325,10 +317,9 @@
       "origin": "ai"
     },
     "dataList[id=40003902].levelList[level=1].name": {
-      "pl": "Osłonię Cię! Schowaj się za Mną!",
+      "pl": "Osłonię cię! Cofnij się!",
       "kr_sha256": "7ab210d064c7e09da51020d04507958763baddbea10b590347cd5078a5fd11eb",
-      "en_sha256": "e5d60ed4a91f587cff1401624489fe91a78de6f4fbdf16a79f110f3ba9c78aca",
-      "origin": "ai"
+      "en_sha256": "e5d60ed4a91f587cff1401624489fe91a78de6f4fbdf16a79f110f3ba9c78aca"
     },
     "dataList[id=40004001].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] zyskuje 3 [Breath]",
@@ -355,10 +346,9 @@
       "origin": "ai"
     },
     "dataList[id=40004001].levelList[level=1].name": {
-      "pl": "Dobycie Ostrza",
+      "pl": "Dobycie miecza",
       "kr_sha256": "4df915a1488bb4ab09941c0fd95a8974a67b304879bf81487c4bb7304b9d13b4",
-      "en_sha256": "207d026e1ef460be4af9b61111bc8534d4e2e92e9469a7ccfcb6bf552b9bd59d",
-      "origin": "ai"
+      "en_sha256": "207d026e1ef460be4af9b61111bc8534d4e2e92e9469a7ccfcb6bf552b9bd59d"
     },
     "dataList[id=40004002].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] zyskuje 4 [Breath]",
@@ -393,8 +383,7 @@
     "dataList[id=40004002].levelList[level=1].name": {
       "pl": "Akupunktura",
       "kr_sha256": "bde60b7f1c5d4e0d79496eacafda9dec3ae850e9529506a910ca3892ed6ad231",
-      "en_sha256": "811a2280c909f5f408f5e7e5f6b40e33cd1357047cb21bc234c9a48d69b44946",
-      "origin": "ai"
+      "en_sha256": "811a2280c909f5f408f5e7e5f6b40e33cd1357047cb21bc234c9a48d69b44946"
     },
     "dataList[id=40004003].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] zyskuje 5 [Breath]",
@@ -429,8 +418,7 @@
     "dataList[id=40004003].levelList[level=1].name": {
       "pl": "Obalenie",
       "kr_sha256": "33f981dbc5d4b55125c3438cc18155e82756c9ed9a79dacb68fbbc4dab7f46de",
-      "en_sha256": "d3b5249ceee7a323d32abd57f63205618fbba48fbde71cc1b871802bbf6f0ddd",
-      "origin": "ai"
+      "en_sha256": "d3b5249ceee7a323d32abd57f63205618fbba48fbde71cc1b871802bbf6f0ddd"
     },
     "dataList[id=40004004].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "+150% obrażeń krytycznych",
@@ -457,10 +445,9 @@
       "origin": "ai"
     },
     "dataList[id=40004004].levelList[level=1].name": {
-      "pl": "Oddam Ciało",
+      "pl": "Poświęcić ciało",
       "kr_sha256": "d944fcaef320d3d7fe1dff98413f36a7bc465c43fdebcb234ed1718cbbdb2034",
-      "en_sha256": "880b673d55bd2fb9e2ee3b4ad59e152f564c0d214c001f360a94871c7cf654b0",
-      "origin": "ai"
+      "en_sha256": "880b673d55bd2fb9e2ee3b4ad59e152f564c0d214c001f360a94871c7cf654b0"
     },
     "dataList[id=40004005].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[CriticalOnSucceedAttack] Moc Monety +2 dla ostatniej Monety (1 raz na Monetę)",
@@ -499,10 +486,9 @@
       "origin": "ai"
     },
     "dataList[id=40004005].levelList[level=1].name": {
-      "pl": "Łamanie Kości",
+      "pl": "Zmiażdżyć kości",
       "kr_sha256": "884d0287c30a78f00929c1ed543efd1cd156d129c406a5226da27e704d209a7f",
-      "en_sha256": "a965c4610b07eb25aea802413d68498d153679ec427fcac81e358bbd9a95b47e",
-      "origin": "ai"
+      "en_sha256": "a965c4610b07eb25aea802413d68498d153679ec427fcac81e358bbd9a95b47e"
     }
   }
 }

@@ -6,9 +6,9 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 ### Etap 5-55
 
-- **Fala 1:** Królowa Wróżek ×1 (poz. 45); Zbitka Wróżek ×3 (poz. 45)
+- **Fala 1:** Wróżkowa Królowa ×1 (poz. 45); Wróżkowa Masa ×3 (poz. 45)
 
-#### Królowa Wróżek
+#### Wróżkowa Królowa
 
 *Wystąpienia w tej części: ×2 w 2 spotkaniach (poz. 45).*
 
@@ -34,7 +34,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Opis:* Część
 
-##### Prawe Ramię
+##### Prawe ramię
 
 | Parametr          | Wartość                                                                                                                                                              |
 | ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -46,7 +46,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Opis:* Część
 
-##### Lewe Ramię
+##### Lewe ramię
 
 | Parametr          | Wartość                                                                                                                                                              |
 | ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -58,7 +58,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Opis:* Część
 
-##### Umiejętność: Dekret Królowej
+##### Umiejętność: Rozkaz królowej
 
 | Poz. | Grzech | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------------ | ---------: | ---------: | -----: | ---: |
@@ -70,25 +70,25 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Cięcie |          3 |         +5 |      2 |    1 |
 
-##### Umiejętność: Drapieżność
+##### Umiejętność: Pożeranie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          6 |        +10 |      1 |    1 |
 
-##### Umiejętność: Głodne Trzepotanie
+##### Umiejętność: Wygłodniały trzepot skrzydeł
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Zarłaczny Głód
+##### Umiejętność: Dziki głód
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Cięcie |          5 |        +10 |      1 |    1 |
 
-##### Umiejętność: Wytchnienie
+##### Umiejętność: Odpoczynek
 
 | Poz. | Grzech        | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -96,14 +96,14 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Pasywki:**
 
-- **Chwilowa Sytość** — na koniec tury: jeżeli sojusznik z [Przygotowane Mięso] ma 1 HP, zabija tego sojusznika; następnie wszystkie Części zyskują 5 [Wrażliwość], [Spadek Mocy Ataku] i [Spadek Mocy Obrony].
-- **Zarłaczny Głód** — na początku tury: jeżeli są żyjący sojusznicy z HP 25%- lub mniej, zabija wszystkich sojuszników.
+- **Chwilowa sytość** — na koniec tury: jeżeli sojusznik z [Przygotowane Mięso] ma 1 HP, zabija tego sojusznika; następnie wszystkie Części zyskują 5 [Wrażliwość], [Spadek Mocy Ataku] i [Spadek Mocy Obrony].
+- **Dziki głód** — na początku tury: jeżeli są żyjący sojusznicy z HP 25%- lub mniej, zabija wszystkich sojuszników.
 przywraca HP równe (zabici sojusznicy x 5)% Maks. HP Core.
 na koniec tury: bez żyjących sojuszników, zyskuje 20 [Wzrost Mocy Ataku] w następnej turze.
-- **Rozdarte Ramię** — gdy Ramię zostaje zniszczone, co turę na początku tury Korpus zyskuje 5 Krwawienia.
-- **Zaproszenie na Posiłek** — na koniec tury: wszyscy Grzesznicy przywracają 10 Poczytalności i zyskują +1 zasobu E.G.O każdego Atrybutu
+- **Rozdarte ramię** — gdy Ramię zostaje zniszczone, co turę na początku tury Korpus zyskuje 5 Krwawienia.
+- **Zaproszenie na posiłek** — na koniec tury: wszyscy Grzesznicy przywracają 10 Poczytalności i zyskują +1 zasobu E.G.O każdego Atrybutu
 
-#### Zbitka Wróżek
+#### Wróżkowa Masa
 
 *Wystąpienia w tej części: ×6 w 2 spotkaniach (poz. 45).*
 
@@ -129,25 +129,25 @@ na koniec tury: bez żyjących sojuszników, zyskuje 20 [Wzrost Mocy Ataku] w na
 
 *Opis:* Część
 
-##### Umiejętność: Chrup Chrup
+##### Umiejętność: Mlask, mlask
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Cięcie |          3 |         +1 |      2 |    1 |
 
-##### Umiejętność: Żarłoczność
+##### Umiejętność: Łakomstwo
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Cięcie |          4 |        +10 |      1 |    1 |
 
-##### Umiejętność: Małe Trzepotanie
+##### Umiejętność: Drobny trzepot skrzydeł
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Cięcie |          3 |         +3 |      3 |    1 |
 
-##### Umiejętność: Wytchnienie
+##### Umiejętność: Odpoczynek
 
 | Poz. | Grzech        | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -155,14 +155,14 @@ na koniec tury: bez żyjących sojuszników, zyskuje 20 [Wzrost Mocy Ataku] w na
 
 **Pasywki:**
 
-- **Troska** — na początku tury: przywraca HP równe 15% Maks. HP
-- **Zachowanie Świeżości** — HP nie spada poniżej 1
+- **Opieka** — na początku tury: przywraca HP równe 15% Maks. HP
+- **Świeżość przede wszystkim** — HP nie spada poniżej 1
 
 ### Etap 5-56
 
-- **Fala 1:** Królowa Wróżek (wariant 2) ×1 (poz. 45); Zbitka Wróżek (wariant 2) ×3 (poz. 45); Zbitka Wróżek (wariant 2) ×1 (poz. 45) (wsparcie)
+- **Fala 1:** Wróżkowa Królowa (wariant 2) ×1 (poz. 45); Wróżkowa Masa (wariant 2) ×3 (poz. 45); Wróżkowa Masa (wariant 2) ×1 (poz. 45) (wsparcie)
 
-#### Królowa Wróżek (wariant 2)
+#### Wróżkowa Królowa (wariant 2)
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 45).*
 
@@ -188,7 +188,7 @@ na koniec tury: bez żyjących sojuszników, zyskuje 20 [Wzrost Mocy Ataku] w na
 
 *Opis:* Część
 
-##### Prawe Ramię
+##### Prawe ramię
 
 | Parametr          | Wartość                                                                                                                                                              |
 | ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -200,7 +200,7 @@ na koniec tury: bez żyjących sojuszników, zyskuje 20 [Wzrost Mocy Ataku] w na
 
 *Opis:* Część
 
-##### Lewe Ramię
+##### Lewe ramię
 
 | Parametr          | Wartość                                                                                                                                                              |
 | ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -212,7 +212,7 @@ na koniec tury: bez żyjących sojuszników, zyskuje 20 [Wzrost Mocy Ataku] w na
 
 *Opis:* Część
 
-##### Umiejętność: Dekret Królowej
+##### Umiejętność: Rozkaz królowej
 
 | Poz. | Grzech | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------------ | ---------: | ---------: | -----: | ---: |
@@ -224,31 +224,31 @@ na koniec tury: bez żyjących sojuszników, zyskuje 20 [Wzrost Mocy Ataku] w na
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Cięcie |          3 |         +5 |      2 |    1 |
 
-##### Umiejętność: Drapieżność
+##### Umiejętność: Pożeranie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          6 |        +10 |      1 |    1 |
 
-##### Umiejętność: Głodne Trzepotanie
+##### Umiejętność: Wygłodniały trzepot skrzydeł
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Zarłaczny Głód
+##### Umiejętność: Dziki głód
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Cięcie |          5 |        +10 |      1 |    1 |
 
-##### Umiejętność: Wytchnienie
+##### Umiejętność: Odpoczynek
 
 | Poz. | Grzech        | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | obrona: unik |          5 |        +10 |      1 |    1 |
 
-##### Umiejętność: Czas Zapłacić za Moją Opiekę
+##### Umiejętność: Pora zapłacić za opiekę
 
 | Poz. | Grzech   | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -256,16 +256,16 @@ na koniec tury: bez żyjących sojuszników, zyskuje 20 [Wzrost Mocy Ataku] w na
 
 **Pasywki:**
 
-- **Rozdarte Ramię** — gdy Ramię zostaje zniszczone, co turę na początku tury Korpus zyskuje 5 Krwawienia.
-- **Pusty Brzuch** — na koniec tury: jeżeli sojusznik z [Przygotowane Mięso] jest Przełamany, zabija tego sojusznika.
-- **Nienasycony Głód** — po zabiciu sojusznika przywraca 20 HP Core, a w następnej turze zyskuje 1 [Wrażliwość].
+- **Rozdarte ramię** — gdy Ramię zostaje zniszczone, co turę na początku tury Korpus zyskuje 5 Krwawienia.
+- **Pusty brzuch** — na koniec tury: jeżeli sojusznik z [Przygotowane Mięso] jest Przełamany, zabija tego sojusznika.
+- **Nienasycony głód** — po zabiciu sojusznika przywraca 20 HP Core, a w następnej turze zyskuje 1 [Wrażliwość].
 - **Głód** — na koniec tury: jeżeli jednostka nie zdołała zabić sojusznika z Prepared Meat, zyskuje 1 [Głód]. przy 75%- HP, zyskuje 2. przy 50%- HP, zyskuje 3.
 na początku tury: jeżeli jednostka zabiła sojusznika z Prepared Meat, traci 1 [Głód].
-- **Chwilowa Sytość** — na koniec tury: przy 0 [Głód], zyskuje (liczba sojuszników zabitych w tej turze x 3) [Spadek Poziomu Ataku] i [Spadek Poziomu Obrony].
-- **Zarłaczny Głód** — na koniec tury: przy 4 [Głód], zmienia wzór na silniejszy.
-- **Zaproszenie na Posiłek** — na koniec tury: wszyscy Grzesznicy przywracają 10 Poczytalności i zyskują +1 zasobu E.G.O każdego Atrybutu
+- **Chwilowa sytość** — na koniec tury: przy 0 [Głód], zyskuje (liczba sojuszników zabitych w tej turze x 3) [Spadek Poziomu Ataku] i [Spadek Poziomu Obrony].
+- **Dziki głód** — na koniec tury: przy 4 [Głód], zmienia wzór na silniejszy.
+- **Zaproszenie na posiłek** — na koniec tury: wszyscy Grzesznicy przywracają 10 Poczytalności i zyskują +1 zasobu E.G.O każdego Atrybutu
 
-#### Zbitka Wróżek (wariant 2)
+#### Wróżkowa Masa (wariant 2)
 
 *Wystąpienia w tej części: ×4 w 1 spotkaniu (poz. 45) · też jako wsparcie.*
 
@@ -291,25 +291,25 @@ na początku tury: jeżeli jednostka zabiła sojusznika z Prepared Meat, traci 1
 
 *Opis:* Część
 
-##### Umiejętność: Chrup Chrup
+##### Umiejętność: Mlask, mlask
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Cięcie |          3 |         +1 |      2 |    1 |
 
-##### Umiejętność: Żarłoczność
+##### Umiejętność: Łakomstwo
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Cięcie |          4 |        +10 |      1 |    1 |
 
-##### Umiejętność: Małe Trzepotanie
+##### Umiejętność: Drobny trzepot skrzydeł
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Cięcie |          3 |         +3 |      3 |    1 |
 
-##### Umiejętność: Wytchnienie
+##### Umiejętność: Odpoczynek
 
 | Poz. | Grzech        | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -317,10 +317,10 @@ na początku tury: jeżeli jednostka zabiła sojusznika z Prepared Meat, traci 1
 
 **Pasywki:**
 
-- **Troska** — na początku tury: przywraca HP równe 15% Maks. HP
+- **Opieka** — na początku tury: przywraca HP równe 15% Maks. HP
 
 ### Etap 5-57
 
-- **Fala 1:** Królowa Wróżek ×1 (poz. 45); Zbitka Wróżek ×3 (poz. 45)
+- **Fala 1:** Wróżkowa Królowa ×1 (poz. 45); Wróżkowa Masa ×3 (poz. 45)
 
-*Opis przy wcześniejszym spotkaniu: Królowa Wróżek, Zbitka Wróżek.*
+*Opis przy wcześniejszym spotkaniu: Wróżkowa Królowa, Wróżkowa Masa.*

@@ -7,34 +7,29 @@
       "origin": "ai"
     },
     "dataList[id=828001].name": {
-      "pl": "Wasal Króla w Spętaniu",
+      "pl": "Sługa Spętanego Króla",
       "kr_sha256": "4a4e865dfe9d38dfea48b829c1c07f25a060c8af482c7b44fbad8de199d659a7",
-      "en_sha256": "77d105d054ccc69dd56220413772e85b2aedea4ff015d605f45d34eb18107945",
-      "origin": "ai"
+      "en_sha256": "77d105d054ccc69dd56220413772e85b2aedea4ff015d605f45d34eb18107945"
     },
     "dataList[id=828002].desc": {
-      "pl": "NIC TU NIE MA",
+      "pl": "Nic tu nie ma",
       "kr_sha256": "97a8faf6f9f60c96aa0c7a44df6cde370b0326cadf605b19c8f1549a4cbc9d06",
-      "en_sha256": "bf21523dbcf1007d4c733141622c5708c811ae6b092dc878d48d366310a40131",
-      "origin": "ai"
+      "en_sha256": "bf21523dbcf1007d4c733141622c5708c811ae6b092dc878d48d366310a40131"
     },
     "dataList[id=828002].name": {
-      "pl": "NIC TU NIE MA",
+      "pl": "Nic tu nie ma",
       "kr_sha256": "97a8faf6f9f60c96aa0c7a44df6cde370b0326cadf605b19c8f1549a4cbc9d06",
-      "en_sha256": "bf21523dbcf1007d4c733141622c5708c811ae6b092dc878d48d366310a40131",
-      "origin": "ai"
+      "en_sha256": "bf21523dbcf1007d4c733141622c5708c811ae6b092dc878d48d366310a40131"
     },
     "dataList[id=828003].desc": {
-      "pl": "NIE PATRZ!",
+      "pl": "Nic tu nie ma",
       "kr_sha256": "97a8faf6f9f60c96aa0c7a44df6cde370b0326cadf605b19c8f1549a4cbc9d06",
-      "en_sha256": "2e49febfcc84001f5423c245031eb79485ccfc4d49f2376e06e78a5c13785cb1",
-      "origin": "ai"
+      "en_sha256": "2e49febfcc84001f5423c245031eb79485ccfc4d49f2376e06e78a5c13785cb1"
     },
     "dataList[id=828003].name": {
-      "pl": "NIE PATRZ!",
+      "pl": "Nic tu nie ma",
       "kr_sha256": "97a8faf6f9f60c96aa0c7a44df6cde370b0326cadf605b19c8f1549a4cbc9d06",
-      "en_sha256": "2e49febfcc84001f5423c245031eb79485ccfc4d49f2376e06e78a5c13785cb1",
-      "origin": "ai"
+      "en_sha256": "2e49febfcc84001f5423c245031eb79485ccfc4d49f2376e06e78a5c13785cb1"
     },
     "dataList[id=828004].desc": {
       "pl": "zadaje +15% obrażeń i otrzymuje o 15% mniej obrażeń",
@@ -45,8 +40,7 @@
     "dataList[id=828004].name": {
       "pl": "Peccatulum Zazdrości 2. stadium",
       "kr_sha256": "973febd7342ff5932b4a5e716d2b34d4c1eb3e003f2a9af413a8ca8982343438",
-      "en_sha256": "f02f587994e81bea3842a007a474c28d76787057a725ccdeb77cf64aec1e8ee6",
-      "origin": "ai"
+      "en_sha256": "f02f587994e81bea3842a007a474c28d76787057a725ccdeb77cf64aec1e8ee6"
     },
     "dataList[id=828005].desc": {
       "pl": "Poczytalność startowa +30",
@@ -55,10 +49,9 @@
       "origin": "ai"
     },
     "dataList[id=828005].name": {
-      "pl": "Załamany Umysł",
+      "pl": "Załamany umysł",
       "kr_sha256": "5131dbeac80eaaf863af122b0fad7c1f82556cad1b236729a527f3d274c7f85c",
-      "en_sha256": "7507ad7e8a73c23d67bf47b2669d0eac0da1bb77eb39c1f0c589b4746d6fbc7f",
-      "origin": "ai"
+      "en_sha256": "7507ad7e8a73c23d67bf47b2669d0eac0da1bb77eb39c1f0c589b4746d6fbc7f"
     },
     "dataList[id=828006].desc": {
       "pl": "Poczytalność startowa -20",
@@ -67,10 +60,9 @@
       "origin": "ai"
     },
     "dataList[id=828006].name": {
-      "pl": "Załamany Umysł",
+      "pl": "Załamany umysł",
       "kr_sha256": "5131dbeac80eaaf863af122b0fad7c1f82556cad1b236729a527f3d274c7f85c",
-      "en_sha256": "7507ad7e8a73c23d67bf47b2669d0eac0da1bb77eb39c1f0c589b4746d6fbc7f",
-      "origin": "ai"
+      "en_sha256": "7507ad7e8a73c23d67bf47b2669d0eac0da1bb77eb39c1f0c589b4746d6fbc7f"
     },
     "dataList[id=828007].desc": {
       "pl": "Poczytalność startowa +45",
@@ -79,10 +71,9 @@
       "origin": "ai"
     },
     "dataList[id=828007].name": {
-      "pl": "Załamany Umysł",
+      "pl": "Załamany umysł",
       "kr_sha256": "5131dbeac80eaaf863af122b0fad7c1f82556cad1b236729a527f3d274c7f85c",
-      "en_sha256": "7507ad7e8a73c23d67bf47b2669d0eac0da1bb77eb39c1f0c589b4746d6fbc7f",
-      "origin": "ai"
+      "en_sha256": "7507ad7e8a73c23d67bf47b2669d0eac0da1bb77eb39c1f0c589b4746d6fbc7f"
     },
     "dataList[id=828008].desc": {
       "pl": "Poczytalność startowa +20",
@@ -91,10 +82,9 @@
       "origin": "ai"
     },
     "dataList[id=828008].name": {
-      "pl": "Załamany Umysł",
+      "pl": "Załamany umysł",
       "kr_sha256": "5131dbeac80eaaf863af122b0fad7c1f82556cad1b236729a527f3d274c7f85c",
-      "en_sha256": "7507ad7e8a73c23d67bf47b2669d0eac0da1bb77eb39c1f0c589b4746d6fbc7f",
-      "origin": "ai"
+      "en_sha256": "7507ad7e8a73c23d67bf47b2669d0eac0da1bb77eb39c1f0c589b4746d6fbc7f"
     },
     "dataList[id=860501].desc": {
       "pl": "jeżeli slot Umiejętności jest podpięty do „Portret Pana”, przy ujawnieniu Portrait powstaje fala uderzeniowa w tym samym kolorze, co aura wokół „Portret Pana”",
@@ -103,10 +93,9 @@
       "origin": "ai"
     },
     "dataList[id=860501].name": {
-      "pl": "Dostrzeżenie Powidła Portretu",
+      "pl": "Ujrzenie powidoku portretu",
       "kr_sha256": "bda5fbf3b4f346cd547d43beb1d73765eb70ab2298926efb0e8dfc8a05ff54d8",
-      "en_sha256": "23e8fe169d2b79106730b17d69b3e72d506e15b95c0df64fb8f61f2c4a712966",
-      "origin": "ai"
+      "en_sha256": "23e8fe169d2b79106730b17d69b3e72d506e15b95c0df64fb8f61f2c4a712966"
     },
     "dataList[id=860502].desc": {
       "pl": "gdy Portrety są obecne:\n- na koniec tury, jeżeli od pojawienia się Portretów minęły 3 tury,\n     - nakłada [UninvitedGuest] na wroga najwcześniej w kolejności rozmieszczenia bez [UninvitedGuest]\n     - pali wszystkie Portrety. nakłada wszystkim wrogom [Sinking] równy podwójnej liczbie spalonych fałszywych Portretów, Siłę i Licznik. zyskuje [AttackUp] i [Protection] w następnej turze",
@@ -115,10 +104,9 @@
       "origin": "ai"
     },
     "dataList[id=860502].name": {
-      "pl": "Wyrzucenie Intruza",
+      "pl": "Wyrzucenie nieproszonego gościa",
       "kr_sha256": "a3b88e3e7c1ae0f5e51bd83d2add8c4bd0430e556190569d01de4b056f0f57cd",
-      "en_sha256": "774de64013f48007ad2884ca9ddcf56faa09876b835a27cd9a0e5a99542286f2",
-      "origin": "ai"
+      "en_sha256": "774de64013f48007ad2884ca9ddcf56faa09876b835a27cd9a0e5a99542286f2"
     },
     "dataList[id=860503].desc": {
       "pl": "jeżeli cel ma [UninvitedGuest], Moc Starcia +1 i zadaje +20% obrażeń",
@@ -127,10 +115,9 @@
       "origin": "ai"
     },
     "dataList[id=860503].name": {
-      "pl": "Polowanie na Intruza",
+      "pl": "Polowanie na nieproszonych gości",
       "kr_sha256": "7f7bd1d08ca119aea102bf4655237f67da7e1a29b5e2426c20ce392f3e09fe18",
-      "en_sha256": "8e5bce29287a96933e8fe37fb2c7ee0d39696b284671148c9b8c306692ed9688",
-      "origin": "ai"
+      "en_sha256": "8e5bce29287a96933e8fe37fb2c7ee0d39696b284671148c9b8c306692ed9688"
     },
     "dataList[id=860505].desc": {
       "pl": "gdy jakiś wróg ma [UninvitedGuest], za każdą utratę 10% HP tej jednostki nakłada [UninvitedGuest] na wroga bez [UninvitedGuest] (maks. 4 wrogów)",
@@ -139,10 +126,9 @@
       "origin": "ai"
     },
     "dataList[id=860505].name": {
-      "pl": "Ty Pewnie z Rodziny Intruza?",
+      "pl": "Pan też z rodziny nieproszonego gościa?",
       "kr_sha256": "34549aa767532d895b90e2ed284643996f47f89396d7159d2573a111278ad997",
-      "en_sha256": "06434f60a1a8f404e6fc563f037e81dd4743321365429ba73f034fbc96bc7151",
-      "origin": "ai"
+      "en_sha256": "06434f60a1a8f404e6fc563f037e81dd4743321365429ba73f034fbc96bc7151"
     },
     "dataList[id=860506].desc": {
       "pl": "po 10+ Starciach z tym samym wrogiem, podczas rozstrzygania Starcia Moc Starcia losowo rośnie lub maleje o (Liczba Starć / 10). (zaokrąglone w dół)",
@@ -151,10 +137,9 @@
       "origin": "ai"
     },
     "dataList[id=860506].name": {
-      "pl": "Załamane Zmagania",
+      "pl": "Załamane siłowanie",
       "kr_sha256": "8115274917785678cb15284f3329931d3089b1aadefeeaba82898a0820d7fb2c",
-      "en_sha256": "8aa60de8ab0ee38bb76396aa9583e5f0e44d2f832ba226b93e4e89da73b474cb",
-      "origin": "ai"
+      "en_sha256": "8aa60de8ab0ee38bb76396aa9583e5f0e44d2f832ba226b93e4e89da73b474cb"
     },
     "dataList[id=860507].desc": {
       "pl": "gdy Portrety są obecne, Odporność na Atrybuty i Typy Ataku maleje o 0.5, a jednostka zyskuje 8 [Protection].\njeżeli wrogowie pokonali „Portret Pana”, nakłada [UninvitedGuest] na jednostkę, która je pokonała; następnie zyskuje 0.5 Odporności na Typy Ataku i 5 Wrażliwości na następną turę.",
@@ -163,10 +148,9 @@
       "origin": "ai"
     },
     "dataList[id=860507].name": {
-      "pl": "Ach, Panie…",
+      "pl": "Ach, mój panie…",
       "kr_sha256": "1f88143d282e9edb65d62f292983916e8b6d68944d3084f0ea77b90171e2c2e5",
-      "en_sha256": "879647d6334cde62f63db0ae37c0dd4b7a0ef01dbb839e4fcd6a66c4093db17c",
-      "origin": "ai"
+      "en_sha256": "879647d6334cde62f63db0ae37c0dd4b7a0ef01dbb839e4fcd6a66c4093db17c"
     },
     "dataList[id=860601].desc": {
       "pl": "dopóki ta jednostka istnieje, co turę nakłada 1 Siły i Licznika [Sinking]",
@@ -175,10 +159,9 @@
       "origin": "ai"
     },
     "dataList[id=860601].name": {
-      "pl": "Śledzące Spojrzenie",
+      "pl": "Ścigające spojrzenie",
       "kr_sha256": "bd75f9f1dae0a4100005c3c24eec3ce5237aca384dc8d029235d9fffb5926e41",
-      "en_sha256": "162857c6967f93de6f41c9482a18e2996b14d5fed7c501cde9b137e422c7fe81",
-      "origin": "ai"
+      "en_sha256": "162857c6967f93de6f41c9482a18e2996b14d5fed7c501cde9b137e422c7fe81"
     },
     "dataList[id=860602].desc": {
       "pl": "gdy ta jednostka zostaje pokonana, nakłada [UninvitedGuest] na wroga, który zaatakował ją ostatni\n- jeżeli 4+ wrogów ma [UninvitedGuest], efekt się nie uruchamia",
@@ -187,10 +170,9 @@
       "origin": "ai"
     },
     "dataList[id=860602].name": {
-      "pl": "Nieproszony Gość",
+      "pl": "Nieproszony gość",
       "kr_sha256": "8181719a3358c492c778dcc27cec9d1c6286222257e8d7b410264cc5b40b78ee",
-      "en_sha256": "1fe9fbd895cc6e6e6bca5ca291355383b07abc71281e5e2d7e125d95f4d1a0ca",
-      "origin": "ai"
+      "en_sha256": "1fe9fbd895cc6e6e6bca5ca291355383b07abc71281e5e2d7e125d95f4d1a0ca"
     },
     "dataList[id=860701].desc": {
       "pl": "dopóki ta jednostka istnieje, co turę nakłada 1 Siły i Licznika [Sinking]",
@@ -199,10 +181,9 @@
       "origin": "ai"
     },
     "dataList[id=860701].name": {
-      "pl": "Śledzące Spojrzenie",
+      "pl": "Ścigające spojrzenie",
       "kr_sha256": "bd75f9f1dae0a4100005c3c24eec3ce5237aca384dc8d029235d9fffb5926e41",
-      "en_sha256": "162857c6967f93de6f41c9482a18e2996b14d5fed7c501cde9b137e422c7fe81",
-      "origin": "ai"
+      "en_sha256": "162857c6967f93de6f41c9482a18e2996b14d5fed7c501cde9b137e422c7fe81"
     },
     "dataList[id=860702].desc": {
       "pl": "gdy ta jednostka zostaje pokonana, nakłada [UninvitedGuest] na wroga, który zaatakował ją ostatni\n- jeżeli 4+ wrogów ma [UninvitedGuest], efekt się nie uruchamia",
@@ -211,10 +192,9 @@
       "origin": "ai"
     },
     "dataList[id=860702].name": {
-      "pl": "Nieproszony Gość",
+      "pl": "Nieproszony gość",
       "kr_sha256": "8181719a3358c492c778dcc27cec9d1c6286222257e8d7b410264cc5b40b78ee",
-      "en_sha256": "1fe9fbd895cc6e6e6bca5ca291355383b07abc71281e5e2d7e125d95f4d1a0ca",
-      "origin": "ai"
+      "en_sha256": "1fe9fbd895cc6e6e6bca5ca291355383b07abc71281e5e2d7e125d95f4d1a0ca"
     },
     "dataList[id=860801].desc": {
       "pl": "za każdy [ConnectedPlug], Minimalna Szybkość +1, zyskuje 1 [Vulnerable] i 1 [AttackDmgUp]\ngdy jednostka przechodzi w Przełamanie w następnej turze z powodu posiadania 3 [ConnectedPlug], zyskuje 4 [Vulnerable]",
@@ -223,10 +203,9 @@
       "origin": "ai"
     },
     "dataList[id=860801].name": {
-      "pl": "Znajome Złącze",
+      "pl": "Znajoma wtyczka",
       "kr_sha256": "1fa0a0cab8843cf59daf165481156f4e39a15b7e88ac7ab54be305e37be1de08",
-      "en_sha256": "c8b1848071f4a8addd337312641c594c64de4cd3379e3f8f372ad69ff5fb0282",
-      "origin": "ai"
+      "en_sha256": "c8b1848071f4a8addd337312641c594c64de4cd3379e3f8f372ad69ff5fb0282"
     },
     "dataList[id=860802].desc": {
       "pl": "na koniec tury, za każde 10 Liczników [Charge], zyskuje 1 [VioletDamageUp] w następnej turze (maks. 2)",
@@ -237,8 +216,7 @@
     "dataList[id=860802].name": {
       "pl": "Przetężenie",
       "kr_sha256": "e1fd37cfe9db1cf9da8d0170651115e78190b539728a1d89a2ecbbaa333363b8",
-      "en_sha256": "c239b80434a6b142c1e6518eae61744cf31e238158782ee931543598a3bb8234",
-      "origin": "ai"
+      "en_sha256": "c239b80434a6b142c1e6518eae61744cf31e238158782ee931543598a3bb8234"
     },
     "dataList[id=860803].desc": {
       "pl": "przy 25% HP, od następnej tury, z każdą mijającą turą:\n- zyskuje dodatkowo 1 [ParryingResultUp]\n- zyskuje dodatkowo 1 [AttackDmgUp]\n- zyskuje dodatkowo 1 [Vulnerable]",
@@ -247,10 +225,9 @@
       "origin": "ai"
     },
     "dataList[id=860803].name": {
-      "pl": "Chcę Być Wolny",
+      "pl": "Chcę się uwolnić",
       "kr_sha256": "d8acc4b81962ce9fdfc5ac75b54f66a0fe96d2943e6632c3253e9bc76143a4fb",
-      "en_sha256": "c196d90ce9a0138f924dda1277626146c25cdd530ed1bd5705b6058379a7c0e8",
-      "origin": "ai"
+      "en_sha256": "c196d90ce9a0138f924dda1277626146c25cdd530ed1bd5705b6058379a7c0e8"
     },
     "dataList[id=860804].desc": {
       "pl": "na koniec tury, jeżeli ta jednostka nie ma [ConnectedPlug] ani [ThundercloudFormation], raz przywołuje Generator w następnej turze.",
@@ -261,8 +238,7 @@
     "dataList[id=860804].name": {
       "pl": "Generator",
       "kr_sha256": "956f851984dbc72d66ed621fd95916b5cfe010a8ef3836307b23996c95f1e4bf",
-      "en_sha256": "1ade60abe93f5cfce908a10bb2d1b474f024779843faba4bb1f2ef06f277d3c7",
-      "origin": "ai"
+      "en_sha256": "1ade60abe93f5cfce908a10bb2d1b474f024779843faba4bb1f2ef06f277d3c7"
     },
     "dataList[id=862801].desc": {
       "pl": "na koniec tury, nakłada 4 [ThundercloudFormation] na Śniącą Elektryczną Owcę w następnej turze.\njeżeli jednostka już ten efekt ma, nie nakłada kolejnego.",
@@ -271,10 +247,9 @@
       "origin": "ai"
     },
     "dataList[id=862801].name": {
-      "pl": "Gromadząca się Chmura Gromu",
+      "pl": "Gromadzenie burzowych chmur",
       "kr_sha256": "76a9aaeab9a2af2040ca8a2fdd2b21a543da8776fd07491e216991c41ee0578b",
-      "en_sha256": "920c1920756a862be817743f1cfcb9f65fa76b5f1ebb7083aa848650f7f38bbd",
-      "origin": "ai"
+      "en_sha256": "920c1920756a862be817743f1cfcb9f65fa76b5f1ebb7083aa848650f7f38bbd"
     },
     "dataList[id=862802].desc": {
       "pl": "przy trafieniu, nakłada 1 [AntiSheepGround] na atakującego (1 raz na turę)",
@@ -283,10 +258,9 @@
       "origin": "ai"
     },
     "dataList[id=862802].name": {
-      "pl": "Odłączona Wtyczka Uziemiająca Stacji Wielkiej Owcy",
+      "pl": "Odłączona antyowcza wtyczka uziemiająca",
       "kr_sha256": "3d70c10b3c7f569eaa65a77d5dbc45a24cb0d9cebb219f6fec1279e9b26bcf56",
-      "en_sha256": "a09baf59c3131fa9c79ec37a6f37ee14b38cf055b4e3b8975171539ce36df0e5",
-      "origin": "ai"
+      "en_sha256": "a09baf59c3131fa9c79ec37a6f37ee14b38cf055b4e3b8975171539ce36df0e5"
     },
     "dataList[id=862803].desc": {
       "pl": "redukuje wszystkie otrzymywane obrażenia do 0",
@@ -295,10 +269,9 @@
       "origin": "ai"
     },
     "dataList[id=862803].name": {
-      "pl": "Bezpieczna Wtyczka",
+      "pl": "Wtyczka bezpieczeństwa",
       "kr_sha256": "55b961576921d10acdad5689ba5b5abb9aedeb649750a4dd5b94af03206dfa50",
-      "en_sha256": "8948a5bfee4fd7701017bf4e2c2e097f86a121bd99d168830329896308050fac",
-      "origin": "ai"
+      "en_sha256": "8948a5bfee4fd7701017bf4e2c2e097f86a121bd99d168830329896308050fac"
     },
     "dataList[id=862901].desc": {
       "pl": "na początku 2. tury przywołuje świtę Króla w Spętaniu.\nwasale Króla w Spętaniu ginąc, są zastępowani kolejnymi wasalami; łącznie przywoływanych jest 12 wasali.",
@@ -307,10 +280,9 @@
       "origin": "ai"
     },
     "dataList[id=862901].name": {
-      "pl": "Preludium Uczty",
+      "pl": "Preludium uczty",
       "kr_sha256": "bb70da5697896b8fb95d80b005459ff8d403baced8d1be84a1209bc97757f836",
-      "en_sha256": "3a7fd210c1e20a3dd6ae884d6d07817b713ae95a296dbc9a951c7ea01c90a928",
-      "origin": "ai"
+      "en_sha256": "3a7fd210c1e20a3dd6ae884d6d07817b713ae95a296dbc9a951c7ea01c90a928"
     },
     "dataList[id=862902].desc": {
       "pl": "gdy wszyscy wasale zostaną pokonani, Król dołącza do walki.",
@@ -319,22 +291,19 @@
       "origin": "ai"
     },
     "dataList[id=862902].name": {
-      "pl": "Koniec Uczty",
+      "pl": "Koniec uczty",
       "kr_sha256": "15fd065d5eb956fbdc49d1020c3ea34cf9a0234a45e37f214a155351d8f899ed",
-      "en_sha256": "b303e4d2878ce9060a4c0d927cedf22fde79c6b2d29db71b2662aeebebb4e449",
-      "origin": "ai"
+      "en_sha256": "b303e4d2878ce9060a4c0d927cedf22fde79c6b2d29db71b2662aeebebb4e449"
     },
     "dataList[id=862903].desc": {
-      "pl": "NIC TU NIE MA",
+      "pl": "Nic tu nie ma",
       "kr_sha256": "97a8faf6f9f60c96aa0c7a44df6cde370b0326cadf605b19c8f1549a4cbc9d06",
-      "en_sha256": "bf21523dbcf1007d4c733141622c5708c811ae6b092dc878d48d366310a40131",
-      "origin": "ai"
+      "en_sha256": "bf21523dbcf1007d4c733141622c5708c811ae6b092dc878d48d366310a40131"
     },
     "dataList[id=862903].name": {
-      "pl": "NIC TU NIE MA",
+      "pl": "Nic tu nie ma",
       "kr_sha256": "97a8faf6f9f60c96aa0c7a44df6cde370b0326cadf605b19c8f1549a4cbc9d06",
-      "en_sha256": "bf21523dbcf1007d4c733141622c5708c811ae6b092dc878d48d366310a40131",
-      "origin": "ai"
+      "en_sha256": "bf21523dbcf1007d4c733141622c5708c811ae6b092dc878d48d366310a40131"
     },
     "dataList[id=862904].desc": {
       "pl": "gdy Część-Korpus zostaje zniszczona, nakłada [BandageOfTheBoundKing] na wszystkich wrogów.",
@@ -343,10 +312,9 @@
       "origin": "ai"
     },
     "dataList[id=862904].name": {
-      "pl": "Pękające Bandaże",
+      "pl": "Pękające bandaże",
       "kr_sha256": "fc7f3d8f4c9bf66a4697ec00d9b6f952c7e6372c0e936274093c5c19e5fdcb73",
-      "en_sha256": "8464e6a533b25b9d57e4674707e1adb028c68db310d73944d0e05ade86b47d48",
-      "origin": "ai"
+      "en_sha256": "8464e6a533b25b9d57e4674707e1adb028c68db310d73944d0e05ade86b47d48"
     }
   }
 }

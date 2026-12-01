@@ -2,13 +2,13 @@
 
 > **Uwaga dla czytelnika:** teksty w wersji polskiej; sceny Historii Tożsamości z `StoryData/` (Teatr Opowieści), kolejność wg numeru Identity. Historie bez przekładu pozostają w oryginale (angielskim).
 
-## Salsu Rodu Ostrza: historia Sinclaira
+## Zabójca Rodu Ostrza: historia Sinclaira
 
 **Sinclair** (*Blade Lineage Salsu*): Która strona to w końcu prawdziwy ja…
 Dziecko bało się samego siebie.
 Nie umiało zapanować nad tym, jak się zmienia, a brakowało mu odwagi, by po prostu zdecydować.
 A jeśli jest tylko obłąkanym mordercą? Od takich myśli w głowie dziecka wszystko wirowało.
-Ludzie z Rodu Ostrza, których dziecko poznało, wychwalali taką naturę jako najlepiej pasującą do Rodu, najbliższą prawdziwemu salsu,
+Ludzie z Rodu Ostrza, których dziecko poznało, wychwalali taką naturę jako najlepiej pasującą do Rodu, najbliższą prawdziwemu zabójcy,
 ale za komplement może to uchodzić tylko wtedy, gdy samo dziecko tego chce.
 A dziecko takie słowa raczej przytłaczają.
 Dlatego pewnie wciąż się zastanawia, gdzie stanąć: po stronie rozkoszy czy niepokoju.
@@ -871,7 +871,7 @@ And once again, the season changes.
 No, this isn't the wheel of seasons. A greater cycle is beginning to turn, ever so slowly...
 **Sinclair:** ... The wheel of Ages.
 
-## P11017 — Fikser Biura Klina
+## P11017 — Fikser Biura Klin
 
 **Sinclair** (*Wedge Office Fixer*): Look. You've got some *weird* frame of reference, okay? We took 'em out together with a joint move, and you're taking all the credit for it?
 **Don Quixote** (*Wedge Office Fixer*): 'Tis known in all the corners of the City in all of its vastness, elevation, and depth—the warrior who hath pierced the heart last taketh the final glory and credit! Fair is fair, wouldst thou not say?
@@ -970,7 +970,7 @@ Ah yes, of course. *That* child would say...
 
 | Identity | Tytuł historii | Wersja |
 |---|---|---|
-| 11002 | Salsu Rodu Ostrza: historia Sinclaira | PL |
+| 11002 | Zabójca Rodu Ostrza: historia Sinclaira | PL |
 | 11003 | Południowa Sekcja 6 Stowarzyszenia Zwei: historia Sinclaira | PL |
 | 11004 | Szef Los Mariachis: historia Sinclaira | PL |
 | 11005 | Ten, który będzie dzierżył: historia Sinclaira | PL |

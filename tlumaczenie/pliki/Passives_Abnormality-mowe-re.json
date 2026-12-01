@@ -7,10 +7,9 @@
       "origin": "ai"
     },
     "dataList[id=123801].name": {
-      "pl": "Zgromadzona Krew",
+      "pl": "Zatrzymana krew",
       "kr_sha256": "4cddfc64fc89594089142ab57f64e0284e2372b3d62ca0c5cb8a5f96e7d010b5",
-      "en_sha256": "7ee53fcd551fe6110cbc9814c3ee5ca453bfbd3d86a01699d68bbdcdb2f4c08f",
-      "origin": "ai"
+      "en_sha256": "7ee53fcd551fe6110cbc9814c3ee5ca453bfbd3d86a01699d68bbdcdb2f4c08f"
     },
     "dataList[id=123805].desc": {
       "pl": "przy wejściu, przywraca 30 SP\nNa początku tury: jeżeli jednostka ma [Laceration]:\n- zyskuje 1 [AttackUp] i 1 [DefenseUp] za każde 5 [Laceration] (maks. 5)\n- zyskuje 1 [ParryingResultUp] za każde 10 [Laceration] (maks. 2)\notrzymuje o 50% mniej obrażeń od [Laceration] (zaokrąglone w dół)",
@@ -19,10 +18,9 @@
       "origin": "ai"
     },
     "dataList[id=123805].name": {
-      "pl": "Krwiożerczość - Twardnienie",
+      "pl": "Krwiopijstwo - Krzepnięcie",
       "kr_sha256": "b06b2173fcc697ae113c56d1735b75b28b60c8cef763b2c07713ce621b6b2611",
-      "en_sha256": "4d3697b6026afabe384d5d888c637170aafea2a3c76911e6098cd863f1cb20fd",
-      "origin": "ai"
+      "en_sha256": "4d3697b6026afabe384d5d888c637170aafea2a3c76911e6098cd863f1cb20fd"
     },
     "dataList[id=123806].desc": {
       "pl": "jeżeli wrogowie obejmują Bloodfiends z La Manchalandy, zyskuje następujące efekty:\n- podczas Starcia z Bloodfiends z La Manchalandy, traci 4 Moc Starcia\n- atakując Bloodfiends z La Manchalandy, traci 5 SP (1 raz na Umiejętność; maks. 2 razy na turę)\n- zadaje o 20% mniej obrażeń Umiejętnościami Bloodfiends z La Manchalandy",
@@ -31,10 +29,9 @@
       "origin": "ai"
     },
     "dataList[id=123806].name": {
-      "pl": "Koszmar La Manchaland",
+      "pl": "Koszmar La Manchalandu",
       "kr_sha256": "3c4b0d341379d2ad8f47301b1f347fb952d7d2da937497d6853eccd6ef1ff617",
-      "en_sha256": "413b5d7f63c0cb393bd1f01fb2e6c83bb988e0e1e32bcbb56cc20b8c5e7524c0",
-      "origin": "ai"
+      "en_sha256": "413b5d7f63c0cb393bd1f01fb2e6c83bb988e0e1e32bcbb56cc20b8c5e7524c0"
     },
     "dataList[id=130502].desc": {
       "pl": "przy wejściu, przywraca 20 SP\nNa początku tury: przywraca 1 SP za każdy Licznik [Charge] (maks. 15)\nNa początku tury: jeżeli Licznik [Charge] jest niższy niż 5, nakłada 1 [Reduction]\nNa początku tury: przy 5+ Licznikach [Charge], zyskuje 2 [ParryingResultUp]\nNa początku tury: przy 10+ Licznikach [Charge], zyskuje 1 [PlusCoinValueUp]\nNa początku tury: przy 15+ Licznikach [Charge], Podstawowe Umiejętności ataku zadają dodatkowo +([Charge] jednostki x 2)% obrażeń",
@@ -43,10 +40,9 @@
       "origin": "ai"
     },
     "dataList[id=130502].name": {
-      "pl": "Model Protezy - L37",
+      "pl": "Proteza model L37",
       "kr_sha256": "e7679977f74e06ae62be01588e3097ec34d8f90153c68160d01189a7e445df90",
-      "en_sha256": "bf7ecc627038593b0648f707f4cc767b337bbeec5e3f23b29d53e8b01da9391d",
-      "origin": "ai"
+      "en_sha256": "bf7ecc627038593b0648f707f4cc767b337bbeec5e3f23b29d53e8b01da9391d"
     }
   }
 }

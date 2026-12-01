@@ -4,7 +4,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 ## Pula: zestaw wspólny (`enemy.json`)
 
-#### Trzęsący Się Strażnik Punktu Kontrolnego K Corp.
+#### Drżący ochroniarz punktu kontrolnego K Corp.
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -24,7 +24,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Opis:* Zwykły Wróg
 
-##### Umiejętność: Stłumienie (×3)
+##### Umiejętność: Pacyfikacja (×3)
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
@@ -36,13 +36,13 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Obuch |          3 |         +2 |      3 |    1 |
 
-##### Umiejętność: Aktywacja Pocisków HP
+##### Umiejętność: Aktywacja pocisków HP
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Neutral | obrona: blok |         10 |        +10 |      1 |    1 |
 
-##### Umiejętność: Unieszkodliwienie Celu
+##### Umiejętność: Obezwładnienie celu
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
@@ -52,7 +52,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 - **Pociski HP** — na początku tury przywraca 15 HP
 przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
-- **Urządzenie Grozy** — gdy sojusznik atakuje innego sojusznika, zadaje 3 obrażeń Poczytalności
+- **Urządzenie grozy** — gdy sojusznik atakuje innego sojusznika, zadaje 3 obrażeń Poczytalności
 
 #### Pracownik ekscyzji 3. klasy K Corp.
 
@@ -74,19 +74,19 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 *Opis:* Zwykły Wróg
 
-##### Umiejętność: Wykryto Podejrzanych (×3)
+##### Umiejętność: Wykryto OPZ (×3)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Obuch |          5 |         +6 |      1 |    1 |
 
-##### Umiejętność: Powstrzymanie
+##### Umiejętność: Obezwładnienie
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Obuch |          4 |         +3 |      2 |    1 |
 
-##### Umiejętność: Blokada Podejrzanych
+##### Umiejętność: Blokada OPZ
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
@@ -94,10 +94,10 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Przeciążony Pocisk HP** — na początku tury, zyskuje 2 Wzrost Obrażeń i 2 Wrażliwości.
-- **Wstrzyknięcie Ampułki HP** — na początku tury: jeżeli HP jednostki nie jest pełne, przywraca 25% HP (maks. 3 razy; dochodzi do siebie z Przełamania, jeżeli jest Przełamana)
+- **Przeciążony pocisk HP** — na początku tury, zyskuje 2 Wzrost Obrażeń i 2 Wrażliwości.
+- **Wstrzyknięcie ampułki HP** — na początku tury: jeżeli HP jednostki nie jest pełne, przywraca 25% HP (maks. 3 razy; dochodzi do siebie z Przełamania, jeżeli jest Przełamana)
 
-#### Podły Rozbity Żołnierz
+#### Podły weteran
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -117,7 +117,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 *Opis:* Zwykły Wróg
 
-##### Umiejętność: Zmiatanie (×3)
+##### Umiejętność: Zamaszysty cios (×3)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -125,9 +125,9 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Ranne Wzmocnione Ciało** — na początku tury, jeżeli ma mniej niż 50% HP, przywraca 1 HP.
+- **Ranne wzmocnione ciało** — na początku tury, jeżeli ma mniej niż 50% HP, przywraca 1 HP.
 
-#### Brudnojęzyczny Rozbity Żołnierz
+#### Pyskaty weteran
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -153,7 +153,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |          2 |         +6 |      1 |    1 |
 
-##### Umiejętność: Seria Pchnięć
+##### Umiejętność: Szybkie dźgnięcia
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -161,9 +161,9 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Ranne Wzmocnione Ciało** — na początku tury, jeżeli ma mniej niż 50% HP, przywraca 1 HP.
+- **Ranne wzmocnione ciało** — na początku tury, jeżeli ma mniej niż 50% HP, przywraca 1 HP.
 
-#### Naostrzony Rozbity Żołnierz
+#### Ostry weteran
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -189,7 +189,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          3 |         +2 |      2 |    1 |
 
-##### Umiejętność: Rozcięcie
+##### Umiejętność: Rozpłatanie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -197,9 +197,9 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Ranne Wzmocnione Ciało** — na początku tury, jeżeli ma mniej niż 50% HP, przywraca 1 HP.
+- **Ranne wzmocnione ciało** — na początku tury, jeżeli ma mniej niż 50% HP, przywraca 1 HP.
 
-#### Umocniony Rozbity Żołnierz
+#### Zahartowany weteran
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -219,13 +219,13 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 *Opis:* Zwykły Wróg
 
-##### Umiejętność: Zmiatanie (×3)
+##### Umiejętność: Zamaszysty cios (×3)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          2 |         +3 |      2 |    1 |
 
-##### Umiejętność: Garda
+##### Umiejętność: Obrona
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -233,9 +233,9 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Wzmocnione Ciało** — na początku tury, jeżeli ma mniej niż 50% HP, przywraca 2 HP.
+- **Wzmocnione ciało** — na początku tury, jeżeli ma mniej niż 50% HP, przywraca 2 HP.
 
-#### Zmroczony Rozbity Żołnierz
+#### Posępny weteran
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -261,7 +261,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |          2 |         +7 |      1 |    1 |
 
-##### Umiejętność: Seria Pchnięć
+##### Umiejętność: Szybkie dźgnięcia
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -269,9 +269,9 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Wzmocnione Ciało** — na początku tury, jeżeli ma mniej niż 50% HP, przywraca 2 HP.
+- **Wzmocnione ciało** — na początku tury, jeżeli ma mniej niż 50% HP, przywraca 2 HP.
 
-#### Zacięty Rozbity Żołnierz
+#### Zgorzkniały weteran
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -297,7 +297,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          3 |         +2 |      2 |    1 |
 
-##### Umiejętność: Rozcięcie
+##### Umiejętność: Rozpłatanie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -305,9 +305,9 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Wzmocnione Ciało** — na początku tury, jeżeli ma mniej niż 50% HP, przywraca 2 HP.
+- **Wzmocnione ciało** — na początku tury, jeżeli ma mniej niż 50% HP, przywraca 2 HP.
 
-#### Zdeformowany Żołnierz Ze Wspomnień
+#### Wspominany zbłąkany weteran
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -327,13 +327,13 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 *Opis:* Zwykły Wróg
 
-##### Umiejętność: Zmiatanie (×3)
+##### Umiejętność: Zamaszysty cios (×3)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Cięcie |          2 |         +4 |      2 |    1 |
 
-##### Umiejętność: Blok Seryjny
+##### Umiejętność: Seria bloków
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -341,9 +341,9 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Skorodowane Wzmocnione Ciało** — na początku tury, jeżeli ma mniej niż 50% HP, przywraca 4 HP.
+- **Skorodowane wzmocnione ciało** — na początku tury, jeżeli ma mniej niż 50% HP, przywraca 4 HP.
 
-#### Rozpaczający Żołnierz Ze Wspomnień
+#### Wspominany zrozpaczony weteran
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -369,7 +369,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Kłucie |          2 |         +9 |      1 |    1 |
 
-##### Umiejętność: Seria Pchnięć
+##### Umiejętność: Szybkie dźgnięcia
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -377,9 +377,9 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Skorodowane Wzmocnione Ciało** — na początku tury, jeżeli ma mniej niż 50% HP, przywraca 4 HP.
+- **Skorodowane wzmocnione ciało** — na początku tury, jeżeli ma mniej niż 50% HP, przywraca 4 HP.
 
-#### Skorodowany Żołnierz Ze Wspomnień
+#### Wspominany skorodowany weteran
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -405,7 +405,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Cięcie |          3 |         +3 |      2 |    1 |
 
-##### Umiejętność: Rozcięcie
+##### Umiejętność: Rozpłatanie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -413,9 +413,9 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Skorodowane Wzmocnione Ciało** — na początku tury, jeżeli ma mniej niż 50% HP, przywraca 4 HP.
+- **Skorodowane wzmocnione ciało** — na początku tury, jeżeli ma mniej niż 50% HP, przywraca 4 HP.
 
-#### Były Szef Wydziału G Corp.
+#### Dyrektor z dawnego G Corp.
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -435,25 +435,25 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 *Opis:* Wróg-Boss
 
-##### Umiejętność: Rozdźwięk (×3)
+##### Umiejętność: Zawodzenie (×3)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          3 |         +1 |      2 |    1 |
 
-##### Umiejętność: Rozkaz Obrony
+##### Umiejętność: Rozkaz obrony
 
 | Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Obuch |          3 |         +6 |      1 |    1 |
 
-##### Umiejętność: Rozkaz Natarcia
+##### Umiejętność: Rozkaz natarcia
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Obuch |          4 |         +8 |      1 |    1 |
 
-##### Umiejętność: Wytrzymałość (×2)
+##### Umiejętność: Twardość (×2)
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -461,9 +461,9 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Wzmocnione Ciało** — na początku tury, jeżeli ma mniej niż 50% HP, przywraca 2 HP.
+- **Wzmocnione ciało** — na początku tury, jeżeli ma mniej niż 50% HP, przywraca 2 HP.
 
-#### Szef Wydziału G Corp. Ze Wspomnień — Zgniły
+#### Wspominany gnijący dyrektor z dawnego G Corp.
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -483,31 +483,31 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 *Opis:* Wróg-Boss
 
-##### Umiejętność: Rozdźwięk (×3)
+##### Umiejętność: Zawodzenie (×3)
 
 | Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Obuch |          3 |         +1 |      2 |    1 |
 
-##### Umiejętność: Rozkaz Natarcia (×2)
+##### Umiejętność: Rozkaz natarcia (×2)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Obuch |          2 |         +8 |      1 |    1 |
 
-##### Umiejętność: Fala Psychiczna
+##### Umiejętność: Fala mentalna
 
 | Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Obuch |          4 |        +10 |      1 |    2 |
 
-##### Umiejętność: Rozkaz Obrony
+##### Umiejętność: Rozkaz obrony
 
 | Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Obuch |          3 |         +6 |      1 |    1 |
 
-##### Umiejętność: Wytrzymałość (×2)
+##### Umiejętność: Twardość (×2)
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -515,9 +515,9 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Skorodowane Wzmocnione Ciało** — na początku tury, jeżeli ma mniej niż 50% HP, przywraca 4 HP.
+- **Skorodowane wzmocnione ciało** — na początku tury, jeżeli ma mniej niż 50% HP, przywraca 4 HP.
 
-#### Sztywny Ochroniarz Kasyna
+#### Wyprężony ochroniarz kasyna
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -537,25 +537,25 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 *Opis:* Zwykły Wróg
 
-##### Umiejętność: Wykryto Intruza! (×3)
+##### Umiejętność: Wykryto intruza! (×3)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Obuch |          2 |         +3 |      2 |    1 |
 
-##### Umiejętność: Ni z ruszenia! (×2)
+##### Umiejętność: Ani drgnij! (×2)
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Obuch |          3 |         +7 |      1 |    1 |
 
-##### Umiejętność: Będzie Boleć!
+##### Umiejętność: Zaboli!
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Obuch |          2 |         +2 |      3 |    1 |
 
-#### Pewny Siebie Ochroniarz Kasyna
+#### Pewny siebie ochroniarz kasyna
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -575,25 +575,25 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 *Opis:* Zwykły Wróg
 
-##### Umiejętność: Wykryto Intruza! (×3)
+##### Umiejętność: Wykryto intruza! (×3)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Obuch |          2 |         +3 |      2 |    1 |
 
-##### Umiejętność: Ani kroku! (×2)
+##### Umiejętność: Stój, gdzie stoisz! (×2)
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Obuch |          3 |         +2 |      2 |    1 |
 
-##### Umiejętność: Będzie Boleć!
+##### Umiejętność: Zaboli!
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Obuch |          2 |         +2 |      3 |    1 |
 
-#### Skupiony Ochroniarz Kasyna
+#### Opanowany ochroniarz kasyna
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -613,19 +613,19 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 *Opis:* Zwykły Wróg
 
-##### Umiejętność: Wykryto Intruza! (×3)
+##### Umiejętność: Wykryto intruza! (×3)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Obuch |          2 |         +3 |      2 |    1 |
 
-##### Umiejętność: Będzie Boleć! (×2)
+##### Umiejętność: Zaboli! (×2)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Obuch |          2 |         +2 |      3 |    1 |
 
-#### Wesoły Członek Gangu Mariachi
+#### Wesoły mariachi
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -651,7 +651,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Kłucie |          2 |         +1 |      3 |    1 |
 
-##### Umiejętność: Taniec Pokoju (×2)
+##### Umiejętność: Taniec pokoju (×2)
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -663,13 +663,13 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Neutral | obrona: unik |          2 |         +6 |      1 |    1 |
 
-##### Umiejętność: Pojedynek Taneczny
+##### Umiejętność: Pojedynek taneczny
 
 | Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Cięcie |          2 |         +2 |      3 |    1 |
 
-#### Ożywiony Członek Gangu Mariachi
+#### Żwawy mariachi
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -695,25 +695,25 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Kłucie |          2 |         +1 |      3 |    1 |
 
-##### Umiejętność: Taniec Namiętności (×2)
+##### Umiejętność: Taniec namiętności (×2)
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Cięcie |          3 |         +2 |      2 |    1 |
 
-##### Umiejętność: Pojedynek Taneczny (×2)
+##### Umiejętność: Pojedynek taneczny (×2)
 
 | Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Cięcie |          2 |         +2 |      3 |    1 |
 
-##### Umiejętność: Wesołe Pchnięcia
+##### Umiejętność: Wesołe dźgnięcia
 
 | Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Kłucie |          2 |         +1 |      4 |    1 |
 
-#### Zagrażający Członek Ekipy Tieqiu
+#### Groźny członek Tieqiu
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -733,31 +733,31 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 *Opis:* Zwykły Wróg
 
-##### Umiejętność: Krwawe Powitanie (×2)
+##### Umiejętność: Krwawe powitanie (×2)
 
 | Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Kłucie |          9 |         −4 |      1 |    1 |
 
-##### Umiejętność: Porozrywam Cię na Strzępy (×3)
+##### Umiejętność: Rozedrę cię, ino patrz (×3)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          2 |         +3 |      2 |    1 |
 
-##### Umiejętność: Na Co Patrzysz, Gało? (×2)
+##### Umiejętność: Czego się gapisz, ha? (×2)
 
 | Poz. | Grzech        | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | -------------- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | obrona: kontra |          4 |         +4 |      1 |    1 |
 
-##### Umiejętność: No!
+##### Umiejętność: Ej!
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Obuch |         13 |        −10 |      1 |    1 |
 
-#### Rozgrzewający Się Członek Ekipy Tieqiu
+#### Rozgrzewający się członek Tieqiu
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -777,31 +777,31 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 *Opis:* Zwykły Wróg
 
-##### Umiejętność: Deszcz Obelg (×2)
+##### Umiejętność: Grad wyzwisk (×2)
 
 | Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Kłucie |          5 |         −1 |      2 |    1 |
 
-##### Umiejętność: Rozłupię Ci Ten Łeb (×3)
+##### Umiejętność: Łeb ci rozwalę, ino patrz (×3)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          3 |         +7 |      1 |    1 |
 
-##### Umiejętność: Na Co Patrzysz, Gało? (×2)
+##### Umiejętność: Czego się gapisz, ha? (×2)
 
 | Poz. | Grzech        | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | -------------- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | obrona: kontra |          4 |         +4 |      1 |    1 |
 
-##### Umiejętność: No!
+##### Umiejętność: Ej!
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Obuch |         13 |        −10 |      1 |    1 |
 
-#### Szef Ochroniarzy Kasyna
+#### Szef ochrony kasyna
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -821,31 +821,31 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 *Opis:* Zwykły Wróg
 
-##### Umiejętność: Intruz Namierzony (×2)
+##### Umiejętność: Namierzono intruza (×2)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Obuch |          2 |         +1 |      3 |    1 |
 
-##### Umiejętność: Wykluczone (×2)
+##### Umiejętność: Nie ma mowy (×2)
 
 | Poz. | Grzech   | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | -------------- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | obrona: kontra |          3 |         +7 |      1 |    1 |
 
-##### Umiejętność: Uważne Powstrzymywanie
+##### Umiejętność: Ostrożne powstrzymanie
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Obuch |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Aresztowanie na Oślep
+##### Umiejętność: Bezwzględne obezwładnienie
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Obuch |          3 |         +2 |      3 |    1 |
 
-#### Ayed
+#### Aida
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -865,13 +865,13 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 *Opis:* Wróg-Boss
 
-##### Umiejętność: Żarliwy Krok Taneczny (×2)
+##### Umiejętność: Porywający taniec namiętności (×2)
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Obuch |          2 |         +1 |      4 |    1 |
 
-##### Umiejętność: To Wszystko, Co Masz? (×2)
+##### Umiejętność: Tylko na tyle cię stać? (×2)
 
 | Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
@@ -895,7 +895,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Obuch |          4 |         +2 |      2 |    1 |
 
-##### Umiejętność: Impreza z Piñatą~!
+##### Umiejętność: Impreza z piniatą~!
 
 | Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
@@ -903,11 +903,11 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Hora de Fiesta** — na początku tury wszyscy sojusznicy przywracają 10 Poczytalności
+- **Czas na imprezę** — na początku tury wszyscy sojusznicy przywracają 10 Poczytalności
 przy 20+ Poczytalności, zyskuje 1 Wzrost Mocy Ataku i 1 Wzrost Mocy Obrony na początku tury.
-- **Koniec Imprezy** — gdy ta jednostka zostaje pokonana, wszyscy jej sojusznicy tracą 45 Poczytalności.
+- **Koniec imprezy** — gdy ta jednostka zostaje pokonana, wszyscy jej sojusznicy tracą 45 Poczytalności.
 
-#### Hołdujący Inkwizytor N Corp.
+#### Usłużny Inkwizytor N Corp.
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -933,13 +933,13 @@ przy 20+ Poczytalności, zyskuje 1 Wzrost Mocy Ataku i 1 Wzrost Mocy Obrony na p
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Kłucie |          2 |         +3 |      3 |    1 |
 
-##### Umiejętność: Gwoździowanie (×2)
+##### Umiejętność: Przybijanie gwoździem (×2)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Kłucie |          4 |         +3 |      2 |    1 |
 
-##### Umiejętność: Inkwizycja
+##### Umiejętność: Sąd nad herezją
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
@@ -947,9 +947,9 @@ przy 20+ Poczytalności, zyskuje 1 Wzrost Mocy Ataku i 1 Wzrost Mocy Obrony na p
 
 **Pasywki:**
 
-- **Szlachetna Jest Twa Ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
+- **Szlachetna to ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
 
-#### Uległy Inkwizytor N Corp.
+#### Posłuszny Inkwizytor N Corp.
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -975,13 +975,13 @@ przy 20+ Poczytalności, zyskuje 1 Wzrost Mocy Ataku i 1 Wzrost Mocy Obrony na p
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Obuch |          4 |         +2 |      2 |    1 |
 
-##### Umiejętność: Młotowanie (×2)
+##### Umiejętność: Młotkowanie (×2)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Obuch |          4 |         +8 |      1 |    1 |
 
-##### Umiejętność: Inkwizycja
+##### Umiejętność: Sąd nad herezją
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
@@ -989,9 +989,9 @@ przy 20+ Poczytalności, zyskuje 1 Wzrost Mocy Ataku i 1 Wzrost Mocy Obrony na p
 
 **Pasywki:**
 
-- **Szlachetna Jest Twa Ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
+- **Szlachetna to ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
 
-#### Służący Inkwizytor N Corp.
+#### Oddany Inkwizytor N Corp.
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -1011,19 +1011,19 @@ przy 20+ Poczytalności, zyskuje 1 Wzrost Mocy Ataku i 1 Wzrost Mocy Obrony na p
 
 *Opis:* Zwykły Wróg
 
-##### Umiejętność: Gwoździowanie (×2)
+##### Umiejętność: Przybijanie gwoździem (×2)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Kłucie |          4 |         +3 |      2 |    1 |
 
-##### Umiejętność: Młotowanie (×2)
+##### Umiejętność: Młotkowanie (×2)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Obuch |          4 |         +8 |      1 |    1 |
 
-##### Umiejętność: Inkwizycja
+##### Umiejętność: Sąd nad herezją
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
@@ -1031,9 +1031,9 @@ przy 20+ Poczytalności, zyskuje 1 Wzrost Mocy Ataku i 1 Wzrost Mocy Obrony na p
 
 **Pasywki:**
 
-- **Szlachetna Jest Twa Ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
+- **Szlachetna to ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
 
-#### Torturujący Inkwizytor N Corp.
+#### Inkwizytor-oprawca N Corp.
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -1053,25 +1053,25 @@ przy 20+ Poczytalności, zyskuje 1 Wzrost Mocy Ataku i 1 Wzrost Mocy Obrony na p
 
 *Opis:* Zwykły Wróg
 
-##### Umiejętność: Surowe Gwoździowanie (×2)
+##### Umiejętność: Brutalne przybijanie (×2)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Kłucie |          3 |         +3 |      3 |    1 |
 
-##### Umiejętność: Ośmielasz Się! (×2)
+##### Umiejętność: Jak śmiesz! (×2)
 
 | Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | obrona: kontra |          3 |         +8 |      1 |    1 |
 
-##### Umiejętność: Agresywne Kazanie
+##### Umiejętność: Napastliwe kazanie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |          4 |         +3 |      2 |    1 |
 
-##### Umiejętność: Bezwzględna Inkwizycja
+##### Umiejętność: Brutalny sąd nad herezją
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
@@ -1079,10 +1079,10 @@ przy 20+ Poczytalności, zyskuje 1 Wzrost Mocy Ataku i 1 Wzrost Mocy Obrony na p
 
 **Pasywki:**
 
-- **Szlachetna Jest Twa Ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
-- **Radość Egzekucji** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
+- **Szlachetna to ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
+- **Radość egzekucji** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
 
-#### Przesłuchujący Inkwizytor N Corp.
+#### Inkwizytor N Corp. biegły w przesłuchaniach
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -1102,25 +1102,25 @@ przy 20+ Poczytalności, zyskuje 1 Wzrost Mocy Ataku i 1 Wzrost Mocy Obrony na p
 
 *Opis:* Zwykły Wróg
 
-##### Umiejętność: Zamaszyste Młotowanie (×2)
+##### Umiejętność: Zawzięte młotkowanie (×2)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Obuch |          2 |         +5 |      2 |    1 |
 
-##### Umiejętność: Ośmielasz Się! (×2)
+##### Umiejętność: Jak śmiesz! (×2)
 
 | Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | obrona: kontra |          3 |         +8 |      1 |    1 |
 
-##### Umiejętność: Przytłaczające Kazanie
+##### Umiejętność: Przytłaczające kazanie
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          5 |         +9 |      1 |    1 |
 
-##### Umiejętność: Bezwzględna Inkwizycja
+##### Umiejętność: Brutalny sąd nad herezją
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
@@ -1128,10 +1128,10 @@ przy 20+ Poczytalności, zyskuje 1 Wzrost Mocy Ataku i 1 Wzrost Mocy Obrony na p
 
 **Pasywki:**
 
-- **Szlachetna Jest Twa Ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
-- **Radość Egzekucji** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
+- **Szlachetna to ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
+- **Radość egzekucji** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
 
-#### Sadystyczny Inkwizytor N Corp.
+#### Inkwizytor-sadysta N Corp.
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -1151,25 +1151,25 @@ przy 20+ Poczytalności, zyskuje 1 Wzrost Mocy Ataku i 1 Wzrost Mocy Obrony na p
 
 *Opis:* Zwykły Wróg
 
-##### Umiejętność: Surowe Gwoździowanie (×2)
+##### Umiejętność: Brutalne przybijanie (×2)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Kłucie |          3 |         +3 |      3 |    1 |
 
-##### Umiejętność: Zamaszyste Młotowanie (×2)
+##### Umiejętność: Zawzięte młotkowanie (×2)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Obuch |          2 |         +5 |      2 |    1 |
 
-##### Umiejętność: Przytłaczające Kazanie
+##### Umiejętność: Przytłaczające kazanie
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          5 |         +9 |      1 |    1 |
 
-##### Umiejętność: Bezwzględna Inkwizycja
+##### Umiejętność: Brutalny sąd nad herezją
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
@@ -1177,10 +1177,10 @@ przy 20+ Poczytalności, zyskuje 1 Wzrost Mocy Ataku i 1 Wzrost Mocy Obrony na p
 
 **Pasywki:**
 
-- **Szlachetna Jest Twa Ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
-- **Radość Egzekucji** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
+- **Szlachetna to ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
+- **Radość egzekucji** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
 
-#### Obsesyjny Inkwizytor N Corp.
+#### Opętany obsesją Inkwizytor N Corp.
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -1200,13 +1200,13 @@ przy 20+ Poczytalności, zyskuje 1 Wzrost Mocy Ataku i 1 Wzrost Mocy Obrony na p
 
 *Opis:* Zwykły Wróg
 
-##### Umiejętność: Przebijający Gwóźdź (×2)
+##### Umiejętność: Przebijający gwóźdź (×2)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Kłucie |          3 |         +8 |      1 |    1 |
 
-##### Umiejętność: Twarda Wiara (×2)
+##### Umiejętność: Twarda wiara (×2)
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -1218,7 +1218,7 @@ przy 20+ Poczytalności, zyskuje 1 Wzrost Mocy Ataku i 1 Wzrost Mocy Obrony na p
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |          4 |         +5 |      2 |    1 |
 
-##### Umiejętność: Masywna Inkwizycja
+##### Umiejętność: Ciężki sąd nad herezją
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
@@ -1226,10 +1226,10 @@ przy 20+ Poczytalności, zyskuje 1 Wzrost Mocy Ataku i 1 Wzrost Mocy Obrony na p
 
 **Pasywki:**
 
-- **Szlachetna Jest Twa Ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
-- **Radość Egzekucji** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
+- **Szlachetna to ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
+- **Radość egzekucji** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
 
-#### Najwyższej Radości Inkwizytor N Corp.
+#### Rozradowany Inkwizytor N Corp.
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -1249,13 +1249,13 @@ przy 20+ Poczytalności, zyskuje 1 Wzrost Mocy Ataku i 1 Wzrost Mocy Obrony na p
 
 *Opis:* Zwykły Wróg
 
-##### Umiejętność: Panujący Młot (×2)
+##### Umiejętność: Młot władzy (×2)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Obuch |          4 |         +6 |      1 |    1 |
 
-##### Umiejętność: Twarda Wiara (×2)
+##### Umiejętność: Twarda wiara (×2)
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -1267,7 +1267,7 @@ przy 20+ Poczytalności, zyskuje 1 Wzrost Mocy Ataku i 1 Wzrost Mocy Obrony na p
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          4 |         +5 |      2 |    1 |
 
-##### Umiejętność: Masywna Inkwizycja
+##### Umiejętność: Ciężki sąd nad herezją
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
@@ -1275,8 +1275,8 @@ przy 20+ Poczytalności, zyskuje 1 Wzrost Mocy Ataku i 1 Wzrost Mocy Obrony na p
 
 **Pasywki:**
 
-- **Szlachetna Jest Twa Ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
-- **Radość Egzekucji** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
+- **Szlachetna to ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
+- **Radość egzekucji** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
 
 #### Nieustraszony Inkwizytor N Corp.
 
@@ -1298,13 +1298,13 @@ przy 20+ Poczytalności, zyskuje 1 Wzrost Mocy Ataku i 1 Wzrost Mocy Obrony na p
 
 *Opis:* Zwykły Wróg
 
-##### Umiejętność: Przebijający Gwóźdź (×2)
+##### Umiejętność: Przebijający gwóźdź (×2)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Kłucie |          3 |         +8 |      1 |    1 |
 
-##### Umiejętność: Panujący Młot (×2)
+##### Umiejętność: Młot władzy (×2)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
@@ -1316,7 +1316,7 @@ przy 20+ Poczytalności, zyskuje 1 Wzrost Mocy Ataku i 1 Wzrost Mocy Obrony na p
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |          4 |         +5 |      2 |    1 |
 
-##### Umiejętność: Masywna Inkwizycja
+##### Umiejętność: Ciężki sąd nad herezją
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
@@ -1324,8 +1324,8 @@ przy 20+ Poczytalności, zyskuje 1 Wzrost Mocy Ataku i 1 Wzrost Mocy Obrony na p
 
 **Pasywki:**
 
-- **Szlachetna Jest Twa Ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
-- **Radość Egzekucji** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
+- **Szlachetna to ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
+- **Radość egzekucji** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
 
 #### Guido Wytrwały
 
@@ -1347,49 +1347,49 @@ przy 20+ Poczytalności, zyskuje 1 Wzrost Mocy Ataku i 1 Wzrost Mocy Obrony na p
 
 *Opis:* Zwykły Wróg
 
-##### Umiejętność: Wbicie Gwoździ (×3)
+##### Umiejętność: Wbicie kołka (×3)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Kłucie |          5 |         +1 |      3 |    1 |
 
-##### Umiejętność: Pchnięcie (×2)
+##### Umiejętność: Wbicie (×2)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Kłucie |          4 |         +5 |      2 |    1 |
 
-##### Umiejętność: Niezłomna Wiara (×2)
+##### Umiejętność: Niezłomna wiara (×2)
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Neutral | obrona: blok |         12 |         +4 |      1 |    1 |
 
-##### Umiejętność: Głupota...!
+##### Umiejętność: Głupota…!
 
 | Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | obrona: kontra |          8 |         −4 |      1 |    1 |
 
-##### Umiejętność: Młoty, Słuchajcie Mnie…!
+##### Umiejętność: Młoty moje…!
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |          4 |         +6 |      1 |    1 |
 
-##### Umiejętność: Wielkie Dzieło Zostanie Spełnione…!
+##### Umiejętność: Wypełnijcie wielkie dzieło…!
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |          4 |         +6 |      1 |    1 |
 
-##### Umiejętność: Oczyść Się… z Grzechu!
+##### Umiejętność: Zostańcie… obmyci z grzechu!
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Obuch |          5 |         +5 |      2 |    1 |
 
-##### Umiejętność: Zagłada Heretyków
+##### Umiejętność: Zagłada heretyków
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -1397,14 +1397,14 @@ przy 20+ Poczytalności, zyskuje 1 Wzrost Mocy Ataku i 1 Wzrost Mocy Obrony na p
 
 **Pasywki:**
 
-- **Szlachetna Jest Twa Ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
-- **Radość Egzekucji** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
-- **Młot Dzierżącej** — gdy ta jednostka żyje, sojusznicy przywracają 10 Poczytalności na początku tury
+- **Szlachetna to ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
+- **Radość egzekucji** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
+- **Młot Dzierżącego** — gdy ta jednostka żyje, sojusznicy przywracają 10 Poczytalności na początku tury
 gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
-- **Będziesz Kuł** — jeżeli ta jednostka ma Fanatyzm, zadaje +50% obrażeń.
-- **Upór** — gdy HP spadnie poniżej 50%, w następnej turze usuwa wszystkie negatywne efekty statusowe, a następnie co turę zyskuje 4 Fanatyzmu, 1 Wzrost Mocy Ataku i 1 Wzrost Mocy Obrony.
+- **Będziesz kuć** — jeżeli ta jednostka ma Fanatyzm, zadaje +50% obrażeń.
+- **Zawziętość** — gdy HP spadnie poniżej 50%, w następnej turze usuwa wszystkie negatywne efekty statusowe, a następnie co turę zyskuje 4 Fanatyzmu, 1 Wzrost Mocy Ataku i 1 Wzrost Mocy Obrony.
 
-#### Wygłodniały Chuligan
+#### Wygłodniały zbir
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -1422,13 +1422,13 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 
 *Opis:* Zwykły Wróg
 
-##### Umiejętność: Słabiutkie Uderzenie
+##### Umiejętność: Słaby cios
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Obuch |          2 |         +1 |      2 |    1 |
 
-#### Chuligan Liczący Liczby
+#### Zbir-rachmistrz
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -1446,13 +1446,13 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 
 *Opis:* Zwykły Wróg
 
-##### Umiejętność: Nieudolna Rąbanka
+##### Umiejętność: Nieporadne cięcie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          2 |         +1 |      2 |    1 |
 
-#### Ostry Chuligan
+#### Bystry zbir
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -1470,13 +1470,13 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 
 *Opis:* Zwykły Wróg
 
-##### Umiejętność: Skolcone Pchnięcie
+##### Umiejętność: Niezgrabne dźgnięcie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Kłucie |          3 |         +1 |      1 |    1 |
 
-#### Chuligan Liczący Liczby
+#### Zbir-rachmistrz
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -1494,13 +1494,13 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 
 *Opis:* Zwykły Wróg
 
-##### Umiejętność: Nieudolna Rąbanka
+##### Umiejętność: Nieporadne cięcie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          2 |         −1 |      1 |    1 |
 
-#### Ostry Chuligan
+#### Bystry zbir
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -1518,13 +1518,13 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 
 *Opis:* Zwykły Wróg
 
-##### Umiejętność: Skolcone Pchnięcie
+##### Umiejętność: Niezgrabne dźgnięcie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Kłucie |          3 |         +1 |      1 |    1 |
 
-#### Wygłodniały Chuligan
+#### Wygłodniały zbir
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -1543,13 +1543,13 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 
 *Opis:* Zwykły Wróg
 
-##### Umiejętność: Słabiutkie Uderzenie
+##### Umiejętność: Słaby cios
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Obuch |          5 |         −3 |      1 |    1 |
 
-#### Chuligan Liczący Liczby
+#### Zbir-rachmistrz
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -1568,13 +1568,13 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 
 *Opis:* Zwykły Wróg
 
-##### Umiejętność: Nieudolna Rąbanka
+##### Umiejętność: Nieporadne cięcie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          2 |         +1 |      2 |    1 |
 
-#### Ostry Chuligan
+#### Bystry zbir
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -1593,13 +1593,13 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 
 *Opis:* Zwykły Wróg
 
-##### Umiejętność: Skolcone Pchnięcie
+##### Umiejętność: Niezgrabne dźgnięcie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Kłucie |          5 |         −2 |      1 |    1 |
 
-#### Chuligan Liczący Liczby
+#### Zbir-rachmistrz
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -1618,13 +1618,13 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 
 *Opis:* Zwykły Wróg
 
-##### Umiejętność: Nieudolna Rąbanka
+##### Umiejętność: Nieporadne cięcie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          3 |         +1 |      1 |    1 |
 
-#### Ostry Chuligan
+#### Bystry zbir
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -1643,13 +1643,13 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 
 *Opis:* Zwykły Wróg
 
-##### Umiejętność: Skolcone Pchnięcie
+##### Umiejętność: Niezgrabne dźgnięcie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Kłucie |          4 |         +1 |      1 |    1 |
 
-#### Chuligan Liczący Liczby
+#### Zbir-rachmistrz
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -1668,13 +1668,13 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 
 *Opis:* Zwykły Wróg
 
-##### Umiejętność: Nieudolna Rąbanka
+##### Umiejętność: Nieporadne cięcie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          3 |         −2 |      1 |    1 |
 
-#### Wygłodniały Chuligan
+#### Wygłodniały zbir
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -1693,13 +1693,13 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 
 *Opis:* Zwykły Wróg
 
-##### Umiejętność: Słabiutkie Uderzenie
+##### Umiejętność: Słaby cios
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Obuch |          3 |         +1 |      2 |    1 |
 
-#### Chuligan Liczący Liczby
+#### Zbir-rachmistrz
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -1718,13 +1718,13 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 
 *Opis:* Zwykły Wróg
 
-##### Umiejętność: Nieudolna Rąbanka
+##### Umiejętność: Nieporadne cięcie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          2 |         +3 |      1 |    1 |
 
-#### Wygłodniały Chuligan
+#### Wygłodniały zbir
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -1743,13 +1743,13 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 
 *Opis:* Zwykły Wróg
 
-##### Umiejętność: Słabiutkie Uderzenie
+##### Umiejętność: Słaby cios
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Obuch |          3 |         +1 |      2 |    1 |
 
-#### Chuligan z Wielkim Łbem
+#### Herszt zbirów
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -1768,19 +1768,19 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 
 *Opis:* Zwykły Wróg
 
-##### Umiejętność: Obuch (×3)
+##### Umiejętność: Okładanie (×3)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Obuch |          3 |         +1 |      2 |    1 |
 
-##### Umiejętność: Ciężki Cios
+##### Umiejętność: Ciężkie uderzenie
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Obuch |          5 |         +2 |      1 |    1 |
 
-#### Chuligan Liczący Liczby
+#### Zbir-rachmistrz
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -1799,13 +1799,13 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 
 *Opis:* Zwykły Wróg
 
-##### Umiejętność: Nieudolna Rąbanka
+##### Umiejętność: Nieporadne cięcie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          5 |         +1 |      2 |    1 |
 
-#### Wygłodniały Chuligan
+#### Wygłodniały zbir
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -1824,13 +1824,13 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 
 *Opis:* Zwykły Wróg
 
-##### Umiejętność: Słabiutkie Uderzenie
+##### Umiejętność: Słaby cios
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Obuch |          3 |         +1 |      2 |    1 |
 
-#### Ostry Chuligan
+#### Bystry zbir
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -1849,7 +1849,7 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 
 *Opis:* Zwykły Wróg
 
-##### Umiejętność: Skolcone Pchnięcie
+##### Umiejętność: Niezgrabne dźgnięcie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |

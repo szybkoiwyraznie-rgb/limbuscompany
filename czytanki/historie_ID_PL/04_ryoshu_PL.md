@@ -23,12 +23,12 @@ I zgodnie z tymi słowami to, co miała przed sobą, zmieniło się w bryłę mi
 ## Wakashu Klanu Kurokumo: historia Ryōshū
 
 Dziecko rzuciło spojrzenie mówiące “patrz uważnie” i wypuściło kłąb dymu, którym miało wypełnione usta.
-**Ryōshū** (*Kurokumo Wakashu*): I co, hosa? To już prawie sztuka, nie?
+**Ryōshū** (*Kurokumo Wakashu*): I co, zastępco? To już prawie sztuka, nie?
 Obłok papierosowego dymu przepłynął przez ostrze i równo rozszczepił się na dwie smugi.
 **Hosa** (*Kurokumo Clan*): Cóż, trzeba przyznać, że z mieczem to ty umiesz.
 **Hosa:** Zresztą, gdyby nie talent, za takie zachowanie wobec hosy nie skończyłoby się na obcięciu palca czy dwóch.
 **Ryōshū:** Jak przyjdzie co ciąć, to daj znać. Mam już obmyślone, jak to pociąć.
-Hosa uśmiechnął się gorzko.
+Zastępca uśmiechnął się gorzko.
 Może to dziecko nie tyle było wyrozumiałe, ile po prostu nie umiało sobie poradzić z dzieckiem, które z czystego usposobienia tnie dym papierosowy.
 **Hosa:** Mam dla ciebie dobrą wiadomość, Ryōshū.
 **Ryōshū:** Hmm.
@@ -58,7 +58,7 @@ Te ciągłe gadki dziecka o sztuce i dziełach mogą się wydawać niezrozumiał
 Ale Zaułki Dystryktu 23 nazywa się też Zaułkami Smaku.
 Tak. To Zaułki wokół Gniazda, w którym mieści się W Corp.
 Zaułki, w których panuje kultura gonienia za smakiem i porównywania go do piękna.
-Stąd wywodzą się choćby Ośmiu Szefów Kuchni czy przewodniki Dochelin.
+Stąd wywodzą się choćby Ośmiu Szefów Kuchni czy Dochelin Guide.
 To dziecko chce zostać jednym z tej ósemki. Przy pomocy człowieka, składnika, który nazywają kwiatem kuchni artystycznej.
 W tym celu otworzyło tu lokal o nazwie R.P.M. …Widać skróty to jego niezłomne upodobanie.
 Zgodnie z nazwą dziecko sprzedaje paszteciki mięsne, które szeptana reklama rozsławia wśród smakoszy.
@@ -197,7 +197,7 @@ I've heard some refer to the Liu Association as nothing more than a 'big group o
 Haah... if I'm being honest, I abhor even being mentioned in the same breath as those fools.
 Don't talk about me like I'm one of them. While they were wasting their weekends away on their 'gastro-adventures', I studied and honed myself.
 
-## Główna Kamerdynerka Rodu Edgarów: historia Ryōshū — Główny kamerdyner Rodu Edgarów
+## Główna Kamerdynerka Rodu Edgarów: historia Ryōshū — Chief Butler Rodu Edgarów
 
 Clack, clack.
 **Ryōshū** (*Chief Butler*): You there, third from the right. Yes, the one who just wiped the window sill.

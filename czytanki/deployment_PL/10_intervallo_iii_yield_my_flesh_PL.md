@@ -6,9 +6,9 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 ### Etap 2 · Starcie
 
-- **Fala 1:** Zdeterminowany Członek Klanu Kurokumo ×2 (poz. 40); Spięty Członek Klanu Kurokumo ×3 (poz. 40); Zdeterminowany Członek Klanu Kurokumo ×1 (poz. 40) (wsparcie); Zdeterminowany Członek Klanu Kurokumo ×1 (poz. 40) (wsparcie); Spięty Członek Klanu Kurokumo ×1 (poz. 40) (wsparcie); Spięty Członek Klanu Kurokumo ×1 (poz. 40) (wsparcie); Spięty Członek Klanu Kurokumo ×1 (poz. 40) (wsparcie); Spięty Członek Klanu Kurokumo ×1 (poz. 40) (wsparcie)
+- **Fala 1:** Zdeterminowany członek Klanu Kurokumo ×2 (poz. 40); Spięty członek Klanu Kurokumo ×3 (poz. 40); Zdeterminowany członek Klanu Kurokumo ×1 (poz. 40) (wsparcie); Zdeterminowany członek Klanu Kurokumo ×1 (poz. 40) (wsparcie); Spięty członek Klanu Kurokumo ×1 (poz. 40) (wsparcie); Spięty członek Klanu Kurokumo ×1 (poz. 40) (wsparcie); Spięty członek Klanu Kurokumo ×1 (poz. 40) (wsparcie); Spięty członek Klanu Kurokumo ×1 (poz. 40) (wsparcie)
 
-#### Zdeterminowany Członek Klanu Kurokumo
+#### Zdeterminowany członek Klanu Kurokumo
 
 *Wystąpienia w tej części: ×42 w 20 spotkaniach (poz. 40, 50) · też jako wsparcie.*
 
@@ -34,13 +34,13 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          2 |         +3 |      2 |    1 |
 
-##### Umiejętność: Skupione Uderzenie
+##### Umiejętność: Fa Jin
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          5 |         +6 |      1 |    1 |
 
-##### Umiejętność: Rozpadająca się Chmura
+##### Umiejętność: Rozpierzchłe chmury
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -54,7 +54,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
 
-#### Spięty Członek Klanu Kurokumo
+#### Spięty członek Klanu Kurokumo
 
 *Wystąpienia w tej części: ×54 w 22 spotkaniach (poz. 40, 50) · też jako wsparcie.*
 
@@ -80,13 +80,13 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          3 |         +5 |      1 |    1 |
 
-##### Umiejętność: Rozcięcie
+##### Umiejętność: Rozpłatanie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          4 |         +7 |      1 |    1 |
 
-##### Umiejętność: Ostre Cięcie
+##### Umiejętność: Ostre cięcie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -102,11 +102,11 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 ### Etap 3 · Ród Władający Ostrzem
 
-- **Fala 1:** Spięty Członek Klanu Kurokumo ×3 (poz. 40); Wprawna Członkini Klanu Kurokumo ×2 (poz. 40); Spięty Członek Klanu Kurokumo ×1 (poz. 40) (wsparcie); Wprawna Członkini Klanu Kurokumo ×1 (poz. 40) (wsparcie); Spięty Członek Klanu Kurokumo ×1 (poz. 40) (wsparcie); Wprawna Członkini Klanu Kurokumo ×1 (poz. 40) (wsparcie); Spięty Członek Klanu Kurokumo ×1 (poz. 40) (wsparcie); Wprawna Członkini Klanu Kurokumo ×1 (poz. 40) (wsparcie)
+- **Fala 1:** Spięty członek Klanu Kurokumo ×3 (poz. 40); Wprawna członkini Klanu Kurokumo ×2 (poz. 40); Spięty członek Klanu Kurokumo ×1 (poz. 40) (wsparcie); Wprawna członkini Klanu Kurokumo ×1 (poz. 40) (wsparcie); Spięty członek Klanu Kurokumo ×1 (poz. 40) (wsparcie); Wprawna członkini Klanu Kurokumo ×1 (poz. 40) (wsparcie); Spięty członek Klanu Kurokumo ×1 (poz. 40) (wsparcie); Wprawna członkini Klanu Kurokumo ×1 (poz. 40) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Spięty Członek Klanu Kurokumo.*
+*Opis przy wcześniejszym spotkaniu: Spięty członek Klanu Kurokumo.*
 
-#### Wprawna Członkini Klanu Kurokumo
+#### Wprawna członkini Klanu Kurokumo
 
 *Wystąpienia w tej części: ×30 w 18 spotkaniach (poz. 40, 50) · też jako wsparcie.*
 
@@ -126,25 +126,25 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Opis:* Główne Ciało
 
-##### Umiejętność: Cięcie w Dół
+##### Umiejętność: Cięcie w dół
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          3 |         +3 |      2 |    1 |
 
-##### Umiejętność: Odbite Cięcie
+##### Umiejętność: Cięcie z obrotu
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          4 |         +6 |      1 |    1 |
 
-##### Umiejętność: Skupione Uderzenie
+##### Umiejętność: Fa Jin
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Cięcie |          5 |         +4 |      2 |    1 |
 
-##### Umiejętność: Garda
+##### Umiejętność: Obrona
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -154,11 +154,11 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 ### Etap 4 · Nieproszony Gość
 
-- **Fala 1:** Spięty Członek Klanu Kurokumo ×3 (poz. 40); Zmęczona Członkini Klanu Kurokumo ×2 (poz. 40); Spięty Członek Klanu Kurokumo ×1 (poz. 40) (wsparcie); Zmęczona Członkini Klanu Kurokumo ×1 (poz. 40) (wsparcie); Spięty Członek Klanu Kurokumo ×1 (poz. 40) (wsparcie); Zmęczona Członkini Klanu Kurokumo ×1 (poz. 40) (wsparcie); Spięty Członek Klanu Kurokumo ×1 (poz. 40) (wsparcie); Zmęczona Członkini Klanu Kurokumo ×1 (poz. 40) (wsparcie)
+- **Fala 1:** Spięty członek Klanu Kurokumo ×3 (poz. 40); Znużona członkini Klanu Kurokumo ×2 (poz. 40); Spięty członek Klanu Kurokumo ×1 (poz. 40) (wsparcie); Znużona członkini Klanu Kurokumo ×1 (poz. 40) (wsparcie); Spięty członek Klanu Kurokumo ×1 (poz. 40) (wsparcie); Znużona członkini Klanu Kurokumo ×1 (poz. 40) (wsparcie); Spięty członek Klanu Kurokumo ×1 (poz. 40) (wsparcie); Znużona członkini Klanu Kurokumo ×1 (poz. 40) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Spięty Członek Klanu Kurokumo.*
+*Opis przy wcześniejszym spotkaniu: Spięty członek Klanu Kurokumo.*
 
-#### Zmęczona Członkini Klanu Kurokumo
+#### Znużona członkini Klanu Kurokumo
 
 *Wystąpienia w tej części: ×28 w 16 spotkaniach (poz. 40, 50) · też jako wsparcie.*
 
@@ -178,7 +178,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Opis:* Główne Ciało
 
-##### Umiejętność: Przebijające Cięcie
+##### Umiejętność: Wwiercające się cięcie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -190,13 +190,13 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          4 |         +7 |      1 |    1 |
 
-##### Umiejętność: Skupione Uderzenie
+##### Umiejętność: Fa Jin
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Cięcie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Garda
+##### Umiejętność: Obrona
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -206,34 +206,34 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 ### Etap 5 · W Stronę Budynku Yong-jin
 
-- **Fala 1:** Spięty Członek Klanu Kurokumo ×3 (poz. 40); Wprawna Członkini Klanu Kurokumo ×2 (poz. 40); Zdeterminowany Członek Klanu Kurokumo ×1 (poz. 40) (wsparcie); Zdeterminowany Członek Klanu Kurokumo ×1 (poz. 40) (wsparcie); Spięty Członek Klanu Kurokumo ×1 (poz. 40) (wsparcie); Wprawna Członkini Klanu Kurokumo ×1 (poz. 40) (wsparcie); Wprawna Członkini Klanu Kurokumo ×1 (poz. 40) (wsparcie); Zmęczona Członkini Klanu Kurokumo ×1 (poz. 40) (wsparcie)
+- **Fala 1:** Spięty członek Klanu Kurokumo ×3 (poz. 40); Wprawna członkini Klanu Kurokumo ×2 (poz. 40); Zdeterminowany członek Klanu Kurokumo ×1 (poz. 40) (wsparcie); Zdeterminowany członek Klanu Kurokumo ×1 (poz. 40) (wsparcie); Spięty członek Klanu Kurokumo ×1 (poz. 40) (wsparcie); Wprawna członkini Klanu Kurokumo ×1 (poz. 40) (wsparcie); Wprawna członkini Klanu Kurokumo ×1 (poz. 40) (wsparcie); Znużona członkini Klanu Kurokumo ×1 (poz. 40) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Spięty Członek Klanu Kurokumo, Wprawna Członkini Klanu Kurokumo, Zdeterminowany Członek Klanu Kurokumo, Zmęczona Członkini Klanu Kurokumo.*
+*Opis przy wcześniejszym spotkaniu: Spięty członek Klanu Kurokumo, Wprawna członkini Klanu Kurokumo, Zdeterminowany członek Klanu Kurokumo, Znużona członkini Klanu Kurokumo.*
 
 ### Etap 6 · W Stronę Budynku Yong-jin 2
 
-- **Fala 1:** Zdeterminowany Członek Klanu Kurokumo ×2 (poz. 40); Spięty Członek Klanu Kurokumo ×2 (poz. 40); Wprawna Członkini Klanu Kurokumo ×1 (poz. 40); Zdeterminowany Członek Klanu Kurokumo ×1 (poz. 40) (wsparcie); Spięty Członek Klanu Kurokumo ×1 (poz. 40) (wsparcie); Zdeterminowany Członek Klanu Kurokumo ×1 (poz. 40) (wsparcie); Spięty Członek Klanu Kurokumo ×1 (poz. 40) (wsparcie); Wprawna Członkini Klanu Kurokumo ×1 (poz. 40) (wsparcie); Zmęczona Członkini Klanu Kurokumo ×1 (poz. 40) (wsparcie)
+- **Fala 1:** Zdeterminowany członek Klanu Kurokumo ×2 (poz. 40); Spięty członek Klanu Kurokumo ×2 (poz. 40); Wprawna członkini Klanu Kurokumo ×1 (poz. 40); Zdeterminowany członek Klanu Kurokumo ×1 (poz. 40) (wsparcie); Spięty członek Klanu Kurokumo ×1 (poz. 40) (wsparcie); Zdeterminowany członek Klanu Kurokumo ×1 (poz. 40) (wsparcie); Spięty członek Klanu Kurokumo ×1 (poz. 40) (wsparcie); Wprawna członkini Klanu Kurokumo ×1 (poz. 40) (wsparcie); Znużona członkini Klanu Kurokumo ×1 (poz. 40) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Zdeterminowany Członek Klanu Kurokumo, Spięty Członek Klanu Kurokumo, Wprawna Członkini Klanu Kurokumo, Zmęczona Członkini Klanu Kurokumo.*
+*Opis przy wcześniejszym spotkaniu: Zdeterminowany członek Klanu Kurokumo, Spięty członek Klanu Kurokumo, Wprawna członkini Klanu Kurokumo, Znużona członkini Klanu Kurokumo.*
 
 ### Etap 7 · Kim w Słomkowym Kapeluszu i Towarzysze
 
-- **Fala 1:** Zdeterminowany Członek Klanu Kurokumo ×2 (poz. 40); Spięty Członek Klanu Kurokumo ×1 (poz. 40); Wprawna Członkini Klanu Kurokumo ×1 (poz. 40); Zmęczona Członkini Klanu Kurokumo ×1 (poz. 40); Zdeterminowany Członek Klanu Kurokumo ×1 (poz. 40) (wsparcie); Spięty Członek Klanu Kurokumo ×1 (poz. 40) (wsparcie); Zdeterminowany Członek Klanu Kurokumo ×1 (poz. 40) (wsparcie); Spięty Członek Klanu Kurokumo ×1 (poz. 40) (wsparcie); Wprawna Członkini Klanu Kurokumo ×1 (poz. 40) (wsparcie); Zmęczona Członkini Klanu Kurokumo ×1 (poz. 40) (wsparcie)
+- **Fala 1:** Zdeterminowany członek Klanu Kurokumo ×2 (poz. 40); Spięty członek Klanu Kurokumo ×1 (poz. 40); Wprawna członkini Klanu Kurokumo ×1 (poz. 40); Znużona członkini Klanu Kurokumo ×1 (poz. 40); Zdeterminowany członek Klanu Kurokumo ×1 (poz. 40) (wsparcie); Spięty członek Klanu Kurokumo ×1 (poz. 40) (wsparcie); Zdeterminowany członek Klanu Kurokumo ×1 (poz. 40) (wsparcie); Spięty członek Klanu Kurokumo ×1 (poz. 40) (wsparcie); Wprawna członkini Klanu Kurokumo ×1 (poz. 40) (wsparcie); Znużona członkini Klanu Kurokumo ×1 (poz. 40) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Zdeterminowany Członek Klanu Kurokumo, Spięty Członek Klanu Kurokumo, Wprawna Członkini Klanu Kurokumo, Zmęczona Członkini Klanu Kurokumo.*
+*Opis przy wcześniejszym spotkaniu: Zdeterminowany członek Klanu Kurokumo, Spięty członek Klanu Kurokumo, Wprawna członkini Klanu Kurokumo, Znużona członkini Klanu Kurokumo.*
 
 ### Etap 8 · Kim w Słomkowym Kapeluszu i Towarzysze 2
 
-- **Fala 1:** Zdeterminowany Członek Klanu Kurokumo ×2 (poz. 40); Spięty Członek Klanu Kurokumo ×1 (poz. 40); Wprawna Członkini Klanu Kurokumo ×1 (poz. 40); Zmęczona Członkini Klanu Kurokumo ×1 (poz. 40); Zdeterminowany Członek Klanu Kurokumo ×1 (poz. 40) (wsparcie); Spięty Członek Klanu Kurokumo ×1 (poz. 40) (wsparcie); Zmęczona Członkini Klanu Kurokumo ×1 (poz. 40) (wsparcie); Zdeterminowany Członek Klanu Kurokumo ×1 (poz. 40) (wsparcie); Spięty Członek Klanu Kurokumo ×1 (poz. 40) (wsparcie); Zmęczona Członkini Klanu Kurokumo ×1 (poz. 40) (wsparcie)
+- **Fala 1:** Zdeterminowany członek Klanu Kurokumo ×2 (poz. 40); Spięty członek Klanu Kurokumo ×1 (poz. 40); Wprawna członkini Klanu Kurokumo ×1 (poz. 40); Znużona członkini Klanu Kurokumo ×1 (poz. 40); Zdeterminowany członek Klanu Kurokumo ×1 (poz. 40) (wsparcie); Spięty członek Klanu Kurokumo ×1 (poz. 40) (wsparcie); Znużona członkini Klanu Kurokumo ×1 (poz. 40) (wsparcie); Zdeterminowany członek Klanu Kurokumo ×1 (poz. 40) (wsparcie); Spięty członek Klanu Kurokumo ×1 (poz. 40) (wsparcie); Znużona członkini Klanu Kurokumo ×1 (poz. 40) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Zdeterminowany Członek Klanu Kurokumo, Spięty Członek Klanu Kurokumo, Wprawna Członkini Klanu Kurokumo, Zmęczona Członkini Klanu Kurokumo.*
+*Opis przy wcześniejszym spotkaniu: Zdeterminowany członek Klanu Kurokumo, Spięty członek Klanu Kurokumo, Wprawna członkini Klanu Kurokumo, Znużona członkini Klanu Kurokumo.*
 
 ### Etap 9 · Źródło Grzechu
 
-- **Fala 1:** Peccatulum Gniewu ×2 (poz. 40); Peccatulum Przygnębienia ×2 (poz. 40)
-- **Fala 2:** Peccatulum Gniewu ×1 (poz. 40); Peccatulum Przygnębienia ×1 (poz. 40); Peccatula Gniewu? ×2 (poz. 40); Peccatula Przygnębienia? ×2 (poz. 40)
+- **Fala 1:** Peccatulum Irae ×2 (poz. 40); Peccatulum Morositatis ×2 (poz. 40)
+- **Fala 2:** Peccatulum Irae ×1 (poz. 40); Peccatulum Morositatis ×1 (poz. 40); Peccatulum Irae? ×2 (poz. 40); Peccatulum Morositatis? ×2 (poz. 40)
 
-#### Peccatulum Gniewu
+#### Peccatulum Irae
 
 *Wystąpienia w tej części: ×12 w 10 spotkaniach (poz. 40).*
 
@@ -260,19 +260,19 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Opis:* Część
 
-##### Umiejętność: Wypalanie (×3)
+##### Umiejętność: Przypalanie (×3)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Kłucie |          1 |         +3 |      2 |    1 |
 
-##### Umiejętność: Wybuchowy Gniew
+##### Umiejętność: Wybuchowy gniew
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Kłucie |          1 |        +10 |      1 |    1 |
 
-#### Peccatulum Przygnębienia
+#### Peccatulum Morositatis
 
 *Wystąpienia w tej części: ×12 w 10 spotkaniach (poz. 40).*
 
@@ -299,19 +299,19 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Opis:* Część
 
-##### Umiejętność: Strzelanie Serią
+##### Umiejętność: Wystrzał
 
 | Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Kłucie |          2 |         +1 |      2 |    1 |
 
-##### Umiejętność: Wybuchająca Przygnębienie
+##### Umiejętność: Wybuch przygnębienia
 
 | Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Obuch |          3 |         +6 |      1 |    1 |
 
-#### Peccatula Gniewu?
+#### Peccatulum Irae?
 
 *Wystąpienia w tej części: ×14 w 7 spotkaniach (poz. 40).*
 
@@ -326,7 +326,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                                     |
 | ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -344,13 +344,13 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Kłucie |          4 |         +5 |      1 |    1 |
 
-##### Umiejętność: Bicz Ogonem
+##### Umiejętność: Smagnięcie ogonem
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Cięcie |          4 |         +7 |      1 |    1 |
 
-##### Umiejętność: Wdmuchnięcie Tchnienia
+##### Umiejętność: Tchnięcie oddechu
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -362,7 +362,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | obrona: kontra |          4 |         +4 |      1 |    1 |
 
-#### Peccatula Przygnębienia?
+#### Peccatulum Morositatis?
 
 *Wystąpienia w tej części: ×17 w 8 spotkaniach (poz. 40).*
 
@@ -377,7 +377,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                                       |
 | ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -389,19 +389,19 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Opis:* Część
 
-##### Umiejętność: Wpadnięcie
+##### Umiejętność: Wskok
 
 | Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Obuch |          4 |         +2 |      2 |    1 |
 
-##### Umiejętność: Zgryzienie
+##### Umiejętność: Ostra odpowiedź
 
 | Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Cięcie |          4 |         +8 |      1 |    1 |
 
-##### Umiejętność: Wodna Bomba
+##### Umiejętność: Bomba wodna
 
 | Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
@@ -415,11 +415,11 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 ### Etap 10 · Czarna Chmura
 
-- **Fala 1:** Zdeterminowany Członek Klanu Kurokumo ×2 (poz. 40); Spięty Członek Klanu Kurokumo ×1 (poz. 40); Wprawna Członkini Klanu Kurokumo ×1 (poz. 40); Zmęczona Członkini Klanu Kurokumo ×1 (poz. 40); Zdeterminowany Członek Klanu Kurokumo ×1 (poz. 40) (wsparcie); Spięty Członek Klanu Kurokumo ×1 (poz. 40) (wsparcie); Wprawna Członkini Klanu Kurokumo ×1 (poz. 40) (wsparcie); Zmęczona Członkini Klanu Kurokumo ×1 (poz. 40) (wsparcie); Jun, Kapitan Klanu Kurokumo ×1 (poz. 40) (wsparcie)
+- **Fala 1:** Zdeterminowany członek Klanu Kurokumo ×2 (poz. 40); Spięty członek Klanu Kurokumo ×1 (poz. 40); Wprawna członkini Klanu Kurokumo ×1 (poz. 40); Znużona członkini Klanu Kurokumo ×1 (poz. 40); Zdeterminowany członek Klanu Kurokumo ×1 (poz. 40) (wsparcie); Spięty członek Klanu Kurokumo ×1 (poz. 40) (wsparcie); Wprawna członkini Klanu Kurokumo ×1 (poz. 40) (wsparcie); Znużona członkini Klanu Kurokumo ×1 (poz. 40) (wsparcie); Wicedowódca Klanu Kurokumo Jun ×1 (poz. 40) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Zdeterminowany Członek Klanu Kurokumo, Spięty Członek Klanu Kurokumo, Wprawna Członkini Klanu Kurokumo, Zmęczona Członkini Klanu Kurokumo.*
+*Opis przy wcześniejszym spotkaniu: Zdeterminowany członek Klanu Kurokumo, Spięty członek Klanu Kurokumo, Wprawna członkini Klanu Kurokumo, Znużona członkini Klanu Kurokumo.*
 
-#### Jun, Kapitan Klanu Kurokumo
+#### Wicedowódca Klanu Kurokumo Jun
 
 *Wystąpienia w tej części: ×5 w 5 spotkaniach (poz. 40, 50) · też jako wsparcie.*
 
@@ -439,7 +439,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Opis:* Główne Ciało
 
-##### Umiejętność: Chmura Cienia
+##### Umiejętność: Czarna chmura
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -451,25 +451,25 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Soczewkowate Cięcie
+##### Umiejętność: Cięcie chmury
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Cięcie |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Ostra Krawędź
+##### Umiejętność: Wyostrzone ostrze
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Cięcie |          4 |         +4 |      2 |    1 |
 
-##### Umiejętność: Przecinak Rozpogadzający
+##### Umiejętność: Cięcie na pogodne niebo
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |         10 |         +4 |      3 |    1 |
 
-##### Umiejętność: Zasady Zauloków
+##### Umiejętność: Zasady Zaułków
 
 | Poz. | Grzech   | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | -------------- | ---------: | ---------: | -----: | ---: |
@@ -479,9 +479,9 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 ### Etap 11 · Kim w Słomkowym Kapeluszu
 
-- **Fala 1:** Zniekształcający Kim w Bambusowym Kapeluszu ×1 (poz. 40)
+- **Fala 1:** Zniekształcający się Kim w Kapeluszu ×1 (poz. 40)
 
-#### Zniekształcający Kim w Bambusowym Kapeluszu
+#### Zniekształcający się Kim w Kapeluszu
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 40).*
 
@@ -500,7 +500,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                                                                        |
 | ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
@@ -512,19 +512,19 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Opis:* Część
 
-##### Umiejętność: Dobycie Ostrza
+##### Umiejętność: Dobycie miecza
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          8 |         −3 |      2 |    1 |
 
-##### Umiejętność: Paraliżer
+##### Umiejętność: Porażenie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |         11 |         −3 |      3 |    1 |
 
-##### Umiejętność: Egzekucja
+##### Umiejętność: Rozprawa
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -536,7 +536,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Cięcie |         14 |         −4 |      3 |    1 |
 
-##### Umiejętność: Łamanie Kości
+##### Umiejętność: Zmiażdżyć kości
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -548,7 +548,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 | ---: | -------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | obrona: unik |         12 |         −8 |      1 |    1 |
 
-##### Umiejętność: Oddam Ciało
+##### Umiejętność: Poświęcić ciało
 
 | Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
@@ -556,8 +556,8 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Pasywki:**
 
-- **Pochwa Przesiąknięta Urazą** — gdy „To Claim Your Bones" znajduje się w slocie Umiejętności, zyskuje [Narastający Żal] na początku tury. Usuwa [Narastający Żal] na koniec tury
-- **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
+- **Pochwa przesiąknięta żalem** — gdy „To Claim Your Bones" znajduje się w slocie Umiejętności, zyskuje [Narastający Żal] na początku tury. Usuwa [Narastający Żal] na koniec tury
+- **Stała panika** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
 
 ### Etap 12 · Głębia Demona Miecza
 
@@ -587,21 +587,21 @@ Podnosimy podarunek E.G.O, który z głuchym stuknięciem wypadł z automatu.
 
 **Spotkanie 1 · Walka** (sektor 2; ścieżka 1 z 2) — *Głębia Kima w Słomkowym Kapeluszu*
 
-- **Fala 1:** Zdeterminowany Członek Klanu Kurokumo ×3 (poz. 40); Spięty Członek Klanu Kurokumo ×2 (poz. 40)
+- **Fala 1:** Zdeterminowany członek Klanu Kurokumo ×3 (poz. 40); Spięty członek Klanu Kurokumo ×2 (poz. 40)
 
-*Opis przy wcześniejszym spotkaniu: Zdeterminowany Członek Klanu Kurokumo, Spięty Członek Klanu Kurokumo.*
+*Opis przy wcześniejszym spotkaniu: Zdeterminowany członek Klanu Kurokumo, Spięty członek Klanu Kurokumo.*
 
 **Spotkanie 2 · Walka** (sektor 2; ścieżka 2 z 2) — *Głębia Kima w Słomkowym Kapeluszu*
 
-- **Fala 1:** Zdeterminowany Członek Klanu Kurokumo ×2 (poz. 40); Spięty Członek Klanu Kurokumo ×3 (poz. 40)
+- **Fala 1:** Zdeterminowany członek Klanu Kurokumo ×2 (poz. 40); Spięty członek Klanu Kurokumo ×3 (poz. 40)
 
-*Opis przy wcześniejszym spotkaniu: Zdeterminowany Członek Klanu Kurokumo, Spięty Członek Klanu Kurokumo.*
+*Opis przy wcześniejszym spotkaniu: Zdeterminowany członek Klanu Kurokumo, Spięty członek Klanu Kurokumo.*
 
 **Spotkanie 3 · Walka** (sektor 3; ścieżka 1 z 2) — *Głębia Kima w Słomkowym Kapeluszu*
 
-- **Fala 1:** Zdeterminowany Członek Klanu Kurokumo ×2 (poz. 40); Spięty Członek Klanu Kurokumo ×2 (poz. 40); Wprawna Członkini Klanu Kurokumo ×1 (poz. 40)
+- **Fala 1:** Zdeterminowany członek Klanu Kurokumo ×2 (poz. 40); Spięty członek Klanu Kurokumo ×2 (poz. 40); Wprawna członkini Klanu Kurokumo ×1 (poz. 40)
 
-*Opis przy wcześniejszym spotkaniu: Zdeterminowany Członek Klanu Kurokumo, Spięty Członek Klanu Kurokumo, Wprawna Członkini Klanu Kurokumo.*
+*Opis przy wcześniejszym spotkaniu: Zdeterminowany członek Klanu Kurokumo, Spięty członek Klanu Kurokumo, Wprawna członkini Klanu Kurokumo.*
 
 **Wydarzenie · Zardzewiały Jelec — wybór** (sektor 3; ścieżka 2 z 2) — *Głębia Kima w Słomkowym Kapeluszu*
 
@@ -699,21 +699,21 @@ Dwaj dopingują Grzesznika i nalewają mu pełne kielichy.
 
 **Spotkanie 4 · Walka** (sektor 4; ścieżka 1 z 3) — *Głębia Kima w Słomkowym Kapeluszu*
 
-- **Fala 1:** Zdeterminowany Członek Klanu Kurokumo ×1 (poz. 40); Spięty Członek Klanu Kurokumo ×1 (poz. 40); Wprawna Członkini Klanu Kurokumo ×1 (poz. 40); Zmęczona Członkini Klanu Kurokumo ×2 (poz. 40)
+- **Fala 1:** Zdeterminowany członek Klanu Kurokumo ×1 (poz. 40); Spięty członek Klanu Kurokumo ×1 (poz. 40); Wprawna członkini Klanu Kurokumo ×1 (poz. 40); Znużona członkini Klanu Kurokumo ×2 (poz. 40)
 
-*Opis przy wcześniejszym spotkaniu: Zdeterminowany Członek Klanu Kurokumo, Spięty Członek Klanu Kurokumo, Wprawna Członkini Klanu Kurokumo, Zmęczona Członkini Klanu Kurokumo.*
+*Opis przy wcześniejszym spotkaniu: Zdeterminowany członek Klanu Kurokumo, Spięty członek Klanu Kurokumo, Wprawna członkini Klanu Kurokumo, Znużona członkini Klanu Kurokumo.*
 
 **Spotkanie 5 · Walka** (sektor 4; ścieżka 2 z 3) — *Głębia Kima w Słomkowym Kapeluszu*
 
-- **Fala 1:** Zdeterminowany Członek Klanu Kurokumo ×1 (poz. 40); Spięty Członek Klanu Kurokumo ×1 (poz. 40); Wprawna Członkini Klanu Kurokumo ×2 (poz. 40); Zmęczona Członkini Klanu Kurokumo ×1 (poz. 40)
+- **Fala 1:** Zdeterminowany członek Klanu Kurokumo ×1 (poz. 40); Spięty członek Klanu Kurokumo ×1 (poz. 40); Wprawna członkini Klanu Kurokumo ×2 (poz. 40); Znużona członkini Klanu Kurokumo ×1 (poz. 40)
 
-*Opis przy wcześniejszym spotkaniu: Zdeterminowany Członek Klanu Kurokumo, Spięty Członek Klanu Kurokumo, Wprawna Członkini Klanu Kurokumo, Zmęczona Członkini Klanu Kurokumo.*
+*Opis przy wcześniejszym spotkaniu: Zdeterminowany członek Klanu Kurokumo, Spięty członek Klanu Kurokumo, Wprawna członkini Klanu Kurokumo, Znużona członkini Klanu Kurokumo.*
 
 **Spotkanie 6 · Walka** (sektor 4; ścieżka 3 z 3) — *Głębia Kima w Słomkowym Kapeluszu*
 
-- **Fala 1:** Zdeterminowany Członek Klanu Kurokumo ×1 (poz. 40); Spięty Członek Klanu Kurokumo ×1 (poz. 40); Wprawna Członkini Klanu Kurokumo ×1 (poz. 40); Zmęczona Członkini Klanu Kurokumo ×2 (poz. 40)
+- **Fala 1:** Zdeterminowany członek Klanu Kurokumo ×1 (poz. 40); Spięty członek Klanu Kurokumo ×1 (poz. 40); Wprawna członkini Klanu Kurokumo ×1 (poz. 40); Znużona członkini Klanu Kurokumo ×2 (poz. 40)
 
-*Opis przy wcześniejszym spotkaniu: Zdeterminowany Członek Klanu Kurokumo, Spięty Członek Klanu Kurokumo, Wprawna Członkini Klanu Kurokumo, Zmęczona Członkini Klanu Kurokumo.*
+*Opis przy wcześniejszym spotkaniu: Zdeterminowany członek Klanu Kurokumo, Spięty członek Klanu Kurokumo, Wprawna członkini Klanu Kurokumo, Znużona członkini Klanu Kurokumo.*
 
 **Wydarzenie · Czerwony Kit — wybór** (sektor 5; ścieżka 1 z 3) — *Głębia Kima w Słomkowym Kapeluszu*
 
@@ -1001,21 +1001,21 @@ Nic z tego nie wyszło, poza gorszym nastrojem, co nie...
 
 **Spotkanie 7 · Walka z Anomalią** (sektor 6; ścieżka 1 z 3) — *Głębia Kima w Słomkowym Kapeluszu*
 
-- **Fala 1:** Peccatulum Gniewu ×1 (poz. 40); Peccatulum Przygnębienia ×1 (poz. 40); Peccatula Gniewu? ×3 (poz. 40)
+- **Fala 1:** Peccatulum Irae ×1 (poz. 40); Peccatulum Morositatis ×1 (poz. 40); Peccatulum Irae? ×3 (poz. 40)
 
-*Opis przy wcześniejszym spotkaniu: Peccatulum Gniewu, Peccatulum Przygnębienia, Peccatula Gniewu?.*
+*Opis przy wcześniejszym spotkaniu: Peccatulum Irae, Peccatulum Morositatis, Peccatulum Irae?.*
 
 **Spotkanie 8 · Walka z Anomalią** (sektor 6; ścieżka 2 z 3) — *Głębia Kima w Słomkowym Kapeluszu*
 
-- **Fala 1:** Peccatulum Gniewu ×1 (poz. 40); Peccatulum Przygnębienia ×1 (poz. 40); Peccatula Gniewu? ×2 (poz. 40); Peccatula Przygnębienia? ×1 (poz. 40)
+- **Fala 1:** Peccatulum Irae ×1 (poz. 40); Peccatulum Morositatis ×1 (poz. 40); Peccatulum Irae? ×2 (poz. 40); Peccatulum Morositatis? ×1 (poz. 40)
 
-*Opis przy wcześniejszym spotkaniu: Peccatulum Gniewu, Peccatulum Przygnębienia, Peccatula Gniewu?, Peccatula Przygnębienia?.*
+*Opis przy wcześniejszym spotkaniu: Peccatulum Irae, Peccatulum Morositatis, Peccatulum Irae?, Peccatulum Morositatis?.*
 
 **Spotkanie 9 · Walka z Anomalią** (sektor 6; ścieżka 3 z 3) — *Głębia Kima w Słomkowym Kapeluszu*
 
-- **Fala 1:** Peccatulum Gniewu ×1 (poz. 40); Peccatulum Przygnębienia ×1 (poz. 40); Peccatula Gniewu? ×1 (poz. 40); Peccatula Przygnębienia? ×2 (poz. 40)
+- **Fala 1:** Peccatulum Irae ×1 (poz. 40); Peccatulum Morositatis ×1 (poz. 40); Peccatulum Irae? ×1 (poz. 40); Peccatulum Morositatis? ×2 (poz. 40)
 
-*Opis przy wcześniejszym spotkaniu: Peccatulum Gniewu, Peccatulum Przygnębienia, Peccatula Gniewu?, Peccatula Przygnębienia?.*
+*Opis przy wcześniejszym spotkaniu: Peccatulum Irae, Peccatulum Morositatis, Peccatulum Irae?, Peccatulum Morositatis?.*
 
 **Wydarzenie · Połamana i Złamana Klinga — wybór** (sektor 7; ścieżka 1 z 2) — *Głębia Kima w Słomkowym Kapeluszu*
 
@@ -1111,21 +1111,21 @@ Rzecz zniknęła, podczas gdy zajęci byliśmy tamowaniem krwi z dłoni Grzeszni
 
 **Spotkanie 10 · Walka z Anomalią** (sektor 7; ścieżka 2 z 2) — *Głębia Kima w Słomkowym Kapeluszu*
 
-- **Fala 1:** Peccatulum Gniewu ×1 (poz. 40); Peccatulum Przygnębienia ×1 (poz. 40); Peccatula Przygnębienia? ×3 (poz. 40)
+- **Fala 1:** Peccatulum Irae ×1 (poz. 40); Peccatulum Morositatis ×1 (poz. 40); Peccatulum Morositatis? ×3 (poz. 40)
 
-*Opis przy wcześniejszym spotkaniu: Peccatulum Gniewu, Peccatulum Przygnębienia, Peccatula Przygnębienia?.*
+*Opis przy wcześniejszym spotkaniu: Peccatulum Irae, Peccatulum Morositatis, Peccatulum Morositatis?.*
 
 **Spotkanie 11 · Trudna walka** (sektor 8; ścieżka 1 z 2) — *Głębia Kima w Słomkowym Kapeluszu*
 
-- **Fala 1:** Zdeterminowany Członek Klanu Kurokumo ×1 (poz. 40); Spięty Członek Klanu Kurokumo ×1 (poz. 40); Wprawna Członkini Klanu Kurokumo ×1 (poz. 40); Zmęczona Członkini Klanu Kurokumo ×1 (poz. 40); Jun, Kapitan Klanu Kurokumo ×1 (poz. 40)
+- **Fala 1:** Zdeterminowany członek Klanu Kurokumo ×1 (poz. 40); Spięty członek Klanu Kurokumo ×1 (poz. 40); Wprawna członkini Klanu Kurokumo ×1 (poz. 40); Znużona członkini Klanu Kurokumo ×1 (poz. 40); Wicedowódca Klanu Kurokumo Jun ×1 (poz. 40)
 
-*Opis przy wcześniejszym spotkaniu: Zdeterminowany Członek Klanu Kurokumo, Spięty Członek Klanu Kurokumo, Wprawna Członkini Klanu Kurokumo, Zmęczona Członkini Klanu Kurokumo, Jun, Kapitan Klanu Kurokumo.*
+*Opis przy wcześniejszym spotkaniu: Zdeterminowany członek Klanu Kurokumo, Spięty członek Klanu Kurokumo, Wprawna członkini Klanu Kurokumo, Znużona członkini Klanu Kurokumo, Wicedowódca Klanu Kurokumo Jun.*
 
 **Spotkanie 12 · Trudna walka** (sektor 8; ścieżka 2 z 2) — *Głębia Kima w Słomkowym Kapeluszu*
 
-- **Fala 1:** Zdeterminowany Członek Klanu Kurokumo ×1 (poz. 40); Spięty Członek Klanu Kurokumo ×1 (poz. 40); Wprawna Członkini Klanu Kurokumo ×1 (poz. 40); Zmęczona Członkini Klanu Kurokumo ×1 (poz. 40); Jun, Kapitan Klanu Kurokumo ×1 (poz. 40)
+- **Fala 1:** Zdeterminowany członek Klanu Kurokumo ×1 (poz. 40); Spięty członek Klanu Kurokumo ×1 (poz. 40); Wprawna członkini Klanu Kurokumo ×1 (poz. 40); Znużona członkini Klanu Kurokumo ×1 (poz. 40); Wicedowódca Klanu Kurokumo Jun ×1 (poz. 40)
 
-*Opis przy wcześniejszym spotkaniu: Zdeterminowany Członek Klanu Kurokumo, Spięty Członek Klanu Kurokumo, Wprawna Członkini Klanu Kurokumo, Zmęczona Członkini Klanu Kurokumo, Jun, Kapitan Klanu Kurokumo.*
+*Opis przy wcześniejszym spotkaniu: Zdeterminowany członek Klanu Kurokumo, Spięty członek Klanu Kurokumo, Wprawna członkini Klanu Kurokumo, Znużona członkini Klanu Kurokumo, Wicedowódca Klanu Kurokumo Jun.*
 
 **Wydarzenie · Odnowienie Lochu „Poświęcić ciało, by zmiażdżyć kości” — Zwykła Synteza** (sektor 9) — *Głębia Kima w Słomkowym Kapeluszu*
 
@@ -1155,9 +1155,9 @@ Nie pozostaje nic innego, jak zawrócić na drogę.
 
 **Spotkanie 13 · Walka z bossem** (sektor 10) — *Głębia Kima w Słomkowym Kapeluszu*
 
-- **Fala 1:** Zniekształcony Kim w Bambusowym Kapeluszu ×1 (poz. 40)
+- **Fala 1:** Zniekształcony Kim w Kapeluszu ×1 (poz. 40)
 
-#### Zniekształcony Kim w Bambusowym Kapeluszu
+#### Zniekształcony Kim w Kapeluszu
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 40).*
 
@@ -1176,7 +1176,7 @@ Nie pozostaje nic innego, jak zawrócić na drogę.
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                                                                               |
 | ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -1188,19 +1188,19 @@ Nie pozostaje nic innego, jak zawrócić na drogę.
 
 *Opis:* Część
 
-##### Umiejętność: Dobycie Ostrza
+##### Umiejętność: Dobycie miecza
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          8 |         −3 |      2 |    1 |
 
-##### Umiejętność: Paraliżer
+##### Umiejętność: Porażenie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |         11 |         −3 |      3 |    1 |
 
-##### Umiejętność: Egzekucja
+##### Umiejętność: Rozprawa
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -1212,7 +1212,7 @@ Nie pozostaje nic innego, jak zawrócić na drogę.
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Cięcie |         14 |         −4 |      3 |    1 |
 
-##### Umiejętność: Łamanie Kości
+##### Umiejętność: Zmiażdżyć kości
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -1224,19 +1224,19 @@ Nie pozostaje nic innego, jak zawrócić na drogę.
 | ---: | -------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | obrona: unik |         12 |         −8 |      1 |    1 |
 
-##### Umiejętność: Oddam Ciało
+##### Umiejętność: Poświęcić ciało
 
 | Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | obrona: kontra |         10 |         −5 |      1 |    1 |
 
-##### Umiejętność: Taniec Klingi
+##### Umiejętność: Taniec ostrzy
 
 | Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | obrona: kontra |         11 |         −2 |      3 |    1 |
 
-##### Umiejętność: Łamanie Kości
+##### Umiejętność: Zmiażdżyć kości
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -1244,11 +1244,11 @@ Nie pozostaje nic innego, jak zawrócić na drogę.
 
 **Pasywki:**
 
-- **Pochwa Przesiąknięta Urazą** — gdy „To Claim Your Bones" znajduje się w slocie Umiejętności, zyskuje [Narastający Żal] na początku tury. Usuwa [Narastający Żal] na koniec tury
-- **Taniec Ostrzy** — przy 20% HP zmienia wzorzec.
+- **Pochwa przesiąknięta żalem** — gdy „To Claim Your Bones" znajduje się w slocie Umiejętności, zyskuje [Narastający Żal] na początku tury. Usuwa [Narastający Żal] na koniec tury
+- **Taniec ostrzy** — przy 20% HP zmienia wzorzec.
 przy 20% HP lub mniej zyskuje 20 [Narastający Żal] co turę, począwszy od następnej tury. [Narastający Żal] nie wygasa
-- **Narastający Żal** — przy otrzymaniu obrażeń z [Zatonięcie], zyskuje w następnej turze 1 Spadek Poziomu Obrony. (5 razy na turę)
-- **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
+- **Narastająca uraza** — przy otrzymaniu obrażeń z [Zatonięcie], zyskuje w następnej turze 1 Spadek Poziomu Obrony. (5 razy na turę)
+- **Stała panika** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
 
 **Rozdz. 5.5 — Loch „Poświęcić ciało, by zmiażdżyć kości” (Trudny) — walki i wydarzenia**
 
@@ -1276,9 +1276,9 @@ Podnosimy podarunek E.G.O, który z głuchym stuknięciem wypadł z automatu.
 
 **Spotkanie 1 · Walka** (sektor 2) — *Głębia Kima w Słomkowym Kapeluszu*
 
-- **Fala 1:** Zdeterminowany Członek Klanu Kurokumo ×2 (poz. 50); Spięty Członek Klanu Kurokumo ×2 (poz. 50); Wprawna Członkini Klanu Kurokumo ×1 (poz. 50)
+- **Fala 1:** Zdeterminowany członek Klanu Kurokumo ×2 (poz. 50); Spięty członek Klanu Kurokumo ×2 (poz. 50); Wprawna członkini Klanu Kurokumo ×1 (poz. 50)
 
-*Opis przy wcześniejszym spotkaniu: Zdeterminowany Członek Klanu Kurokumo, Spięty Członek Klanu Kurokumo, Wprawna Członkini Klanu Kurokumo.*
+*Opis przy wcześniejszym spotkaniu: Zdeterminowany członek Klanu Kurokumo, Spięty członek Klanu Kurokumo, Wprawna członkini Klanu Kurokumo.*
 
 **Wydarzenie · Wybór Wytartego Jelca** (sektor 3; ścieżka 1 z 2) — *Głębia Kima w Słomkowym Kapeluszu*
 
@@ -1462,21 +1462,21 @@ Dwaj dopingują Grzesznika i nalewają mu pełne kielichy.
 
 **Spotkanie 2 · Walka** (sektor 4; ścieżka 1 z 3) — *Głębia Kima w Słomkowym Kapeluszu*
 
-- **Fala 1:** Zdeterminowany Członek Klanu Kurokumo ×1 (poz. 50); Spięty Członek Klanu Kurokumo ×1 (poz. 50); Wprawna Członkini Klanu Kurokumo ×1 (poz. 50); Zmęczona Członkini Klanu Kurokumo ×2 (poz. 50)
+- **Fala 1:** Zdeterminowany członek Klanu Kurokumo ×1 (poz. 50); Spięty członek Klanu Kurokumo ×1 (poz. 50); Wprawna członkini Klanu Kurokumo ×1 (poz. 50); Znużona członkini Klanu Kurokumo ×2 (poz. 50)
 
-*Opis przy wcześniejszym spotkaniu: Zdeterminowany Członek Klanu Kurokumo, Spięty Członek Klanu Kurokumo, Wprawna Członkini Klanu Kurokumo, Zmęczona Członkini Klanu Kurokumo.*
+*Opis przy wcześniejszym spotkaniu: Zdeterminowany członek Klanu Kurokumo, Spięty członek Klanu Kurokumo, Wprawna członkini Klanu Kurokumo, Znużona członkini Klanu Kurokumo.*
 
 **Spotkanie 3 · Walka** (sektor 4; ścieżka 2 z 3) — *Głębia Kima w Słomkowym Kapeluszu*
 
-- **Fala 1:** Zdeterminowany Członek Klanu Kurokumo ×1 (poz. 50); Spięty Członek Klanu Kurokumo ×1 (poz. 50); Wprawna Członkini Klanu Kurokumo ×2 (poz. 50); Zmęczona Członkini Klanu Kurokumo ×1 (poz. 50)
+- **Fala 1:** Zdeterminowany członek Klanu Kurokumo ×1 (poz. 50); Spięty członek Klanu Kurokumo ×1 (poz. 50); Wprawna członkini Klanu Kurokumo ×2 (poz. 50); Znużona członkini Klanu Kurokumo ×1 (poz. 50)
 
-*Opis przy wcześniejszym spotkaniu: Zdeterminowany Członek Klanu Kurokumo, Spięty Członek Klanu Kurokumo, Wprawna Członkini Klanu Kurokumo, Zmęczona Członkini Klanu Kurokumo.*
+*Opis przy wcześniejszym spotkaniu: Zdeterminowany członek Klanu Kurokumo, Spięty członek Klanu Kurokumo, Wprawna członkini Klanu Kurokumo, Znużona członkini Klanu Kurokumo.*
 
 **Spotkanie 4 · Walka** (sektor 4; ścieżka 3 z 3) — *Głębia Kima w Słomkowym Kapeluszu*
 
-- **Fala 1:** Zdeterminowany Członek Klanu Kurokumo ×1 (poz. 50); Spięty Członek Klanu Kurokumo ×1 (poz. 50); Wprawna Członkini Klanu Kurokumo ×1 (poz. 50); Zmęczona Członkini Klanu Kurokumo ×2 (poz. 50)
+- **Fala 1:** Zdeterminowany członek Klanu Kurokumo ×1 (poz. 50); Spięty członek Klanu Kurokumo ×1 (poz. 50); Wprawna członkini Klanu Kurokumo ×1 (poz. 50); Znużona członkini Klanu Kurokumo ×2 (poz. 50)
 
-*Opis przy wcześniejszym spotkaniu: Zdeterminowany Członek Klanu Kurokumo, Spięty Członek Klanu Kurokumo, Wprawna Członkini Klanu Kurokumo, Zmęczona Członkini Klanu Kurokumo.*
+*Opis przy wcześniejszym spotkaniu: Zdeterminowany członek Klanu Kurokumo, Spięty członek Klanu Kurokumo, Wprawna członkini Klanu Kurokumo, Znużona członkini Klanu Kurokumo.*
 
 **Wydarzenie · Słomkowy Kapelusz i Poza — wybór** (sektor 5; ścieżka 1 z 3) — *Głębia Kima w Słomkowym Kapeluszu*
 
@@ -1758,27 +1758,27 @@ Nic z tego nie wyszło, poza gorszym nastrojem, co nie...
 
 **Spotkanie 5 · Walka z Anomalią** (sektor 6; ścieżka 1 z 3) — *Głębia Kima w Słomkowym Kapeluszu*
 
-- **Fala 1:** Peccatulum Gniewu ×1 (poz. 40); Peccatulum Przygnębienia ×1 (poz. 40); Peccatula Gniewu? ×3 (poz. 40)
+- **Fala 1:** Peccatulum Irae ×1 (poz. 40); Peccatulum Morositatis ×1 (poz. 40); Peccatulum Irae? ×3 (poz. 40)
 
-*Opis przy wcześniejszym spotkaniu: Peccatulum Gniewu, Peccatulum Przygnębienia, Peccatula Gniewu?.*
+*Opis przy wcześniejszym spotkaniu: Peccatulum Irae, Peccatulum Morositatis, Peccatulum Irae?.*
 
 **Spotkanie 6 · Walka z Anomalią** (sektor 6; ścieżka 2 z 3) — *Głębia Kima w Słomkowym Kapeluszu*
 
-- **Fala 1:** Peccatulum Gniewu ×1 (poz. 40); Peccatulum Przygnębienia ×1 (poz. 40); Peccatula Gniewu? ×2 (poz. 40); Peccatula Przygnębienia? ×1 (poz. 40)
+- **Fala 1:** Peccatulum Irae ×1 (poz. 40); Peccatulum Morositatis ×1 (poz. 40); Peccatulum Irae? ×2 (poz. 40); Peccatulum Morositatis? ×1 (poz. 40)
 
-*Opis przy wcześniejszym spotkaniu: Peccatulum Gniewu, Peccatulum Przygnębienia, Peccatula Gniewu?, Peccatula Przygnębienia?.*
+*Opis przy wcześniejszym spotkaniu: Peccatulum Irae, Peccatulum Morositatis, Peccatulum Irae?, Peccatulum Morositatis?.*
 
 **Spotkanie 7 · Walka z Anomalią** (sektor 6; ścieżka 3 z 3) — *Głębia Kima w Słomkowym Kapeluszu*
 
-- **Fala 1:** Peccatulum Gniewu ×1 (poz. 40); Peccatulum Przygnębienia ×1 (poz. 40); Peccatula Gniewu? ×1 (poz. 40); Peccatula Przygnębienia? ×2 (poz. 40)
+- **Fala 1:** Peccatulum Irae ×1 (poz. 40); Peccatulum Morositatis ×1 (poz. 40); Peccatulum Irae? ×1 (poz. 40); Peccatulum Morositatis? ×2 (poz. 40)
 
-*Opis przy wcześniejszym spotkaniu: Peccatulum Gniewu, Peccatulum Przygnębienia, Peccatula Gniewu?, Peccatula Przygnębienia?.*
+*Opis przy wcześniejszym spotkaniu: Peccatulum Irae, Peccatulum Morositatis, Peccatulum Irae?, Peccatulum Morositatis?.*
 
 **Spotkanie 8 · Walka z Anomalią** (sektor 7; ścieżka 1 z 3) — *Głębia Kima w Słomkowym Kapeluszu*
 
-- **Fala 1:** Peccatulum Gniewu ×1 (poz. 40); Peccatulum Przygnębienia ×1 (poz. 40); Peccatula Przygnębienia? ×3 (poz. 40)
+- **Fala 1:** Peccatulum Irae ×1 (poz. 40); Peccatulum Morositatis ×1 (poz. 40); Peccatulum Morositatis? ×3 (poz. 40)
 
-*Opis przy wcześniejszym spotkaniu: Peccatulum Gniewu, Peccatulum Przygnębienia, Peccatula Przygnębienia?.*
+*Opis przy wcześniejszym spotkaniu: Peccatulum Irae, Peccatulum Morositatis, Peccatulum Morositatis?.*
 
 **Wydarzenie · Czerwony Kit — wybór** (sektor 7; ścieżka 2 z 3) — *Głębia Kima w Słomkowym Kapeluszu*
 
@@ -1852,9 +1852,9 @@ Pozostawiony sam, Grzesznik opuścił lekko głowę ze zgaszoną miną.
 
 **Spotkanie 9 · Walka z Anomalią** (sektor 7; ścieżka 3 z 3) — *Głębia Kima w Słomkowym Kapeluszu*
 
-- **Fala 1:** Peccatulum Gniewu ×1 (poz. 40); Peccatulum Przygnębienia ×1 (poz. 40); Peccatula Przygnębienia? ×3 (poz. 40)
+- **Fala 1:** Peccatulum Irae ×1 (poz. 40); Peccatulum Morositatis ×1 (poz. 40); Peccatulum Morositatis? ×3 (poz. 40)
 
-*Opis przy wcześniejszym spotkaniu: Peccatulum Gniewu, Peccatulum Przygnębienia, Peccatula Przygnębienia?.*
+*Opis przy wcześniejszym spotkaniu: Peccatulum Irae, Peccatulum Morositatis, Peccatulum Morositatis?.*
 
 **Wydarzenie · Połamana i Złamana Klinga — wybór** (sektor 8; ścieżka 1 z 2) — *Głębia Kima w Słomkowym Kapeluszu*
 
@@ -1950,15 +1950,15 @@ Rzecz zniknęła, podczas gdy zajęci byliśmy tamowaniem krwi z dłoni Grzeszni
 
 **Spotkanie 10 · Trudna walka** (sektor 8; ścieżka 2 z 2) — *Głębia Kima w Słomkowym Kapeluszu*
 
-- **Fala 1:** Zdeterminowany Członek Klanu Kurokumo ×2 (poz. 50); Spięty Członek Klanu Kurokumo ×1 (poz. 50); Wprawna Członkini Klanu Kurokumo ×1 (poz. 50); Zmęczona Członkini Klanu Kurokumo ×1 (poz. 50); Jun, Kapitan Klanu Kurokumo ×1 (poz. 50)
+- **Fala 1:** Zdeterminowany członek Klanu Kurokumo ×2 (poz. 50); Spięty członek Klanu Kurokumo ×1 (poz. 50); Wprawna członkini Klanu Kurokumo ×1 (poz. 50); Znużona członkini Klanu Kurokumo ×1 (poz. 50); Wicedowódca Klanu Kurokumo Jun ×1 (poz. 50)
 
-*Opis przy wcześniejszym spotkaniu: Zdeterminowany Członek Klanu Kurokumo, Spięty Członek Klanu Kurokumo, Wprawna Członkini Klanu Kurokumo, Zmęczona Członkini Klanu Kurokumo, Jun, Kapitan Klanu Kurokumo.*
+*Opis przy wcześniejszym spotkaniu: Zdeterminowany członek Klanu Kurokumo, Spięty członek Klanu Kurokumo, Wprawna członkini Klanu Kurokumo, Znużona członkini Klanu Kurokumo, Wicedowódca Klanu Kurokumo Jun.*
 
 **Spotkanie 11 · Trudna walka** (sektor 9) — *Głębia Kima w Słomkowym Kapeluszu*
 
-- **Fala 1:** Zdeterminowany Członek Klanu Kurokumo ×2 (poz. 50); Spięty Członek Klanu Kurokumo ×1 (poz. 50); Wprawna Członkini Klanu Kurokumo ×1 (poz. 50); Zmęczona Członkini Klanu Kurokumo ×1 (poz. 50); Jun, Kapitan Klanu Kurokumo ×1 (poz. 50)
+- **Fala 1:** Zdeterminowany członek Klanu Kurokumo ×2 (poz. 50); Spięty członek Klanu Kurokumo ×1 (poz. 50); Wprawna członkini Klanu Kurokumo ×1 (poz. 50); Znużona członkini Klanu Kurokumo ×1 (poz. 50); Wicedowódca Klanu Kurokumo Jun ×1 (poz. 50)
 
-*Opis przy wcześniejszym spotkaniu: Zdeterminowany Członek Klanu Kurokumo, Spięty Członek Klanu Kurokumo, Wprawna Członkini Klanu Kurokumo, Zmęczona Członkini Klanu Kurokumo, Jun, Kapitan Klanu Kurokumo.*
+*Opis przy wcześniejszym spotkaniu: Zdeterminowany członek Klanu Kurokumo, Spięty członek Klanu Kurokumo, Wprawna członkini Klanu Kurokumo, Znużona członkini Klanu Kurokumo, Wicedowódca Klanu Kurokumo Jun.*
 
 **Wydarzenie · Odnowienie „Poświęcić ciało, by zmiażdżyć kości” — Trudna Synteza** (sektor 10) — *Głębia Kima w Słomkowym Kapeluszu*
 
@@ -1996,9 +1996,9 @@ Nie pozostaje nic innego, jak zawrócić na drogę.
 
 **Spotkanie 12 · Walka z bossem** (sektor 11) — *Głębia Kima w Słomkowym Kapeluszu*
 
-- **Fala 1:** Zniekształcony Kim w Bambusowym Kapeluszu (wariant 2) ×1 (poz. 40)
+- **Fala 1:** Zniekształcony Kim w Kapeluszu (wariant 2) ×1 (poz. 40)
 
-#### Zniekształcony Kim w Bambusowym Kapeluszu (wariant 2)
+#### Zniekształcony Kim w Kapeluszu (wariant 2)
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 40).*
 
@@ -2017,7 +2017,7 @@ Nie pozostaje nic innego, jak zawrócić na drogę.
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                                                                               |
 | ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -2029,19 +2029,19 @@ Nie pozostaje nic innego, jak zawrócić na drogę.
 
 *Opis:* Część
 
-##### Umiejętność: Dobycie Ostrza
+##### Umiejętność: Dobycie miecza
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          8 |         −3 |      2 |    1 |
 
-##### Umiejętność: Paraliżer
+##### Umiejętność: Porażenie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |         11 |         −3 |      3 |    1 |
 
-##### Umiejętność: Egzekucja
+##### Umiejętność: Rozprawa
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -2053,7 +2053,7 @@ Nie pozostaje nic innego, jak zawrócić na drogę.
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Cięcie |         14 |         −4 |      3 |    1 |
 
-##### Umiejętność: Łamanie Kości
+##### Umiejętność: Zmiażdżyć kości
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -2065,19 +2065,19 @@ Nie pozostaje nic innego, jak zawrócić na drogę.
 | ---: | -------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | obrona: unik |         12 |         −8 |      1 |    1 |
 
-##### Umiejętność: Oddam Ciało
+##### Umiejętność: Poświęcić ciało
 
 | Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | obrona: kontra |         10 |         −5 |      1 |    1 |
 
-##### Umiejętność: Taniec Klingi
+##### Umiejętność: Taniec ostrzy
 
 | Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | obrona: kontra |         11 |         −2 |      3 |    1 |
 
-##### Umiejętność: Łamanie Kości
+##### Umiejętność: Zmiażdżyć kości
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -2085,8 +2085,8 @@ Nie pozostaje nic innego, jak zawrócić na drogę.
 
 **Pasywki:**
 
-- **Pochwa Przesiąknięta Urazą** — gdy „To Claim Your Bones" znajduje się w slocie Umiejętności, zyskuje [Narastający Żal] na początku tury. Usuwa [Narastający Żal] na koniec tury
-- **Taniec Ostrzy** — przy 20% HP zmienia wzorzec.
+- **Pochwa przesiąknięta żalem** — gdy „To Claim Your Bones" znajduje się w slocie Umiejętności, zyskuje [Narastający Żal] na początku tury. Usuwa [Narastający Żal] na koniec tury
+- **Taniec ostrzy** — przy 20% HP zmienia wzorzec.
 przy 20% HP lub mniej zyskuje 20 [Narastający Żal] co turę, począwszy od następnej tury. [Narastający Żal] nie wygasa
-- **Narastający Żal** — przy otrzymaniu obrażeń z [Zatonięcie], zyskuje w następnej turze 1 Spadek Poziomu Obrony. (5 razy na turę)
-- **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
+- **Narastająca uraza** — przy otrzymaniu obrażeń z [Zatonięcie], zyskuje w następnej turze 1 Spadek Poziomu Obrony. (5 razy na turę)
+- **Stała panika** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.

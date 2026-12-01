@@ -7,10 +7,9 @@
       "origin": "ai"
     },
     "dataList[id=118301].name": {
-      "pl": "Wciąż nie usłyszałem twojej odpowiedzi.",
+      "pl": "Wciąż nie usłyszałem odpowiedzi.",
       "kr_sha256": "4b1d549af713ab53cc78f56ca92752e51985fbce8b7cab0c4cdd2136296ea230",
-      "en_sha256": "44ca1fafa70ec09a16a47d6154c98698c6f79eef8b6fc808822f627702866b6e",
-      "origin": "ai"
+      "en_sha256": "44ca1fafa70ec09a16a47d6154c98698c6f79eef8b6fc808822f627702866b6e"
     },
     "dataList[id=118701].desc": {
       "pl": "jeżeli na początku tury istnieją jednostki przywołane przez tę jednostkę, przywraca 10 SP",
@@ -19,10 +18,9 @@
       "origin": "ai"
     },
     "dataList[id=118701].name": {
-      "pl": "Patrz na tę dziewczynkę…!",
+      "pl": "Patrzcie na tę dziewczynę…!",
       "kr_sha256": "50320ed37958f658c11b955bd36021a9dc71262e758d123460a4e339d74ba56f",
-      "en_sha256": "90910eb3a23bc03547c9e67d2e0faebe2276a73293facdfbcd08d905a52f26c2",
-      "origin": "ai"
+      "en_sha256": "90910eb3a23bc03547c9e67d2e0faebe2276a73293facdfbcd08d905a52f26c2"
     },
     "dataList[id=124001].desc": {
       "pl": "gdy jednostka ginie od ataku wroga lub obrażeń efektów statusów, zwiększa [BloodDinner] o 30. nie uruchamia się, jeżeli jednostka zabiła się sama.",
@@ -33,8 +31,7 @@
     "dataList[id=124001].name": {
       "pl": "Rozpryskująca się Twarda Krew",
       "kr_sha256": "17ed17078b9735db2b0f6a8f300dee8bff776900b1902f4a17af53aea18f78bd",
-      "en_sha256": "563eadb0f06644700cc18a25a7e05717da32f5980eec0d6d61e08c6e20087421",
-      "origin": "ai"
+      "en_sha256": "563eadb0f06644700cc18a25a7e05717da32f5980eec0d6d61e08c6e20087421"
     },
     "dataList[id=124002].desc": {
       "pl": "nakłada specjalny efekt na wszystkich sojuszników",
@@ -43,10 +40,9 @@
       "origin": "ai"
     },
     "dataList[id=124002].name": {
-      "pl": "Wspomnienia Minionych Podróży",
+      "pl": "Wspomnienia minionych przygód",
       "kr_sha256": "dddf5d229ad70dc60e1b47d350fb919da8dae250ebcd787e990fe2449a741cb4",
-      "en_sha256": "1344a59915921002667caf851de44c98b89cb1b2c605545801ba47bbb09d5e71",
-      "origin": "ai"
+      "en_sha256": "1344a59915921002667caf851de44c98b89cb1b2c605545801ba47bbb09d5e71"
     },
     "dataList[id=124003].desc": {
       "pl": "na początku tury, nakłada 3 [Laceration] i zwiększa Licznik [Laceration] o 1 wszystkim wrogom",
@@ -55,10 +51,9 @@
       "origin": "ai"
     },
     "dataList[id=124003].name": {
-      "pl": "Wspomnienia Minionych Podróży",
+      "pl": "Wspomnienia minionych przygód",
       "kr_sha256": "dddf5d229ad70dc60e1b47d350fb919da8dae250ebcd787e990fe2449a741cb4",
-      "en_sha256": "1344a59915921002667caf851de44c98b89cb1b2c605545801ba47bbb09d5e71",
-      "origin": "ai"
+      "en_sha256": "1344a59915921002667caf851de44c98b89cb1b2c605545801ba47bbb09d5e71"
     },
     "dataList[id=124004].desc": {
       "pl": "na koniec tury, nakłada 1 [RegainedStrength] na Don Quixote",
@@ -67,10 +62,9 @@
       "origin": "ai"
     },
     "dataList[id=124004].name": {
-      "pl": "Wspomnienia Minionych Podróży",
+      "pl": "Wspomnienia minionych przygód",
       "kr_sha256": "dddf5d229ad70dc60e1b47d350fb919da8dae250ebcd787e990fe2449a741cb4",
-      "en_sha256": "1344a59915921002667caf851de44c98b89cb1b2c605545801ba47bbb09d5e71",
-      "origin": "ai"
+      "en_sha256": "1344a59915921002667caf851de44c98b89cb1b2c605545801ba47bbb09d5e71"
     },
     "dataList[id=124105].desc": {
       "pl": "Na koniec tury: jeżeli HP 90% lub mniej, albo na koniec 2. tury, przeładowuje [BulletPropellant] i zmienia wzorzec w następnej turze\n- jeżeli jednostka jest Przełamana, dochodzi do siebie z Przełamania",
@@ -81,8 +75,7 @@
     "dataList[id=124105].name": {
       "pl": "Ładowanie tygrysiego pocisku",
       "kr_sha256": "3605648a0ec2b6530724880ebb5d934d36a013611f8439b2f5da8f0e8283a2a8",
-      "en_sha256": "47243f08d809250a6357089c60c4b9997bf8869f49a4debd2a9f3bcf634b4ad5",
-      "origin": "ai"
+      "en_sha256": "47243f08d809250a6357089c60c4b9997bf8869f49a4debd2a9f3bcf634b4ad5"
     },
     "dataList[id=124106].desc": {
       "pl": "Na koniec tury: jeżeli HP 80% lub mniej, albo na koniec 4. tury, zmienia wzorzec w następnej turze\n- używa potężnego ataku („Tanglecleaver”), powtarzając go co 3. turę. +10 do Minimalnej i Maksymalnej Szybkości w turach, w których jednostka używa tej Umiejętności\n- na początku tej tury, zyskuje 25 [BattleSense]\n- jeżeli jednostka jest Przełamana, dochodzi do siebie z Przełamania",
@@ -93,8 +86,7 @@
     "dataList[id=124106].name": {
       "pl": "Lei Heng",
       "kr_sha256": "cc00a00a1706a0effa66080380bf6a2a19d236e4da14c9b48e1242ec8f2006a7",
-      "en_sha256": "a93a06ac397da9cb538f85b3c70deb73bc56f15df290953ad9532d626724996c",
-      "origin": "ai"
+      "en_sha256": "a93a06ac397da9cb538f85b3c70deb73bc56f15df290953ad9532d626724996c"
     },
     "dataList[id=124107].desc": {
       "pl": "jeżeli HP jednostki spadło do 60% lub mniej na koniec tury, albo jeżeli w następnej turze jednostka ma użyć potężnego ataku („Tanglecleaver”) po raz drugi w tej walce, zmienia wzorzec w następnej turze\n- na początku tej tury, zyskuje 1 [Irritation]\n- na początku tej tury, zyskuje 18 [BulletPropellantSpecial] i natychmiast przeładowuje\n· jeżeli jednostka zużyje całe [BulletPropellantSpecial], efekt zmienia się w [BulletPropellant], a jednostka przywołuje 2 jednostki „Surowy Soldato Kciuka” w następnej turze, aby zaopatrzyły ją w [BulletPropellantSpecial]\n- jeżeli jednostka jest Przełamana, dochodzi do siebie z Przełamania",
@@ -103,10 +95,9 @@
       "origin": "ai"
     },
     "dataList[id=124107].name": {
-      "pl": "Gwiazda Tiantui",
+      "pl": "Gwiazda Odwrotu Niebios",
       "kr_sha256": "514e702ffe7f93a730e6f8b6eb080e1e8e7b2dbce7368cdf4a32ab7298d0d99a",
-      "en_sha256": "d1c7efebf5a98e3d3aa34b0589eb7d5693958a551702a1ba48f1f9ca87083ee9",
-      "origin": "ai"
+      "en_sha256": "d1c7efebf5a98e3d3aa34b0589eb7d5693958a551702a1ba48f1f9ca87083ee9"
     },
     "dataList[id=124108].desc": {
       "pl": "Na koniec tury: jeżeli HP 40% lub mniej, albo jeżeli w następnej turze jednostka ma użyć potężnego ataku („Tanglecleaver”) po raz trzeci w tej walce, zmienia wzorzec w następnej turze\n- potężny atak „Tanglecleaver” zmienia się w „Savage Tigerslayer's Perfected Flurry of Blades”. +15 do Minimalnej i Maksymalnej Szybkości w turach, w których jednostka używa tej Umiejętności\n- zmienia [BattleSense] w [RestoredBattleSense]\n- zmienia [Irritation] w [DerivativeHugeIrritation]\n- jeżeli jednostka jest Przełamana, dochodzi do siebie z Przełamania",
@@ -115,10 +106,9 @@
       "origin": "ai"
     },
     "dataList[id=124108].name": {
-      "pl": "Lei Heng, Gwiazda Tiantui Małego Palca",
+      "pl": "Lei Heng, Gwiazda Odwrotu Niebios Małego Palca",
       "kr_sha256": "31ec32d274a1110d591b4bc010c83dfbea8cf7a31b95f1f9448199b16f42f12d",
-      "en_sha256": "5635a4379350276fdd23c5a7736dbaed2a56d4d5c8eb101e4ba5dfcc21818d5a",
-      "origin": "ai"
+      "en_sha256": "5635a4379350276fdd23c5a7736dbaed2a56d4d5c8eb101e4ba5dfcc21818d5a"
     },
     "dataList[id=124112].desc": {
       "pl": "jeżeli jednostka użyła potężnego ataku („Tanglecleaver” lub „Savage Tigerslayer's Perfected Flurry of Blades”), zyskuje w następnej turze [Complacency] równą liczbie użyć potężnych ataków w tej walce (maks. 5)",
@@ -127,10 +117,9 @@
       "origin": "ai"
     },
     "dataList[id=124112].name": {
-      "pl": "Ostrze Gwiazdy Tiantui - przegrzanie",
+      "pl": "Ostrze Gwiazdy Odwrotu Niebios - przegrzanie",
       "kr_sha256": "b1777961f058279d78a8d72bba6e7f134dc46a8750366b89c090f4c40878b661",
-      "en_sha256": "4f261ae5aa7be01cd43373a7723371efd04d57850fe15336eb9c1b739670919a",
-      "origin": "ai"
+      "en_sha256": "4f261ae5aa7be01cd43373a7723371efd04d57850fe15336eb9c1b739670919a"
     },
     "dataList[id=124301].desc": {
       "pl": "przy 10+ [FullCharon]\n- na początku tury, przechodzi w wymuszone Przełamanie (na 1 turę)\n- na koniec tury, całkowicie usuwa [HungryCharon] i [FullCharon]",
@@ -139,10 +128,9 @@
       "origin": "ai"
     },
     "dataList[id=124301].name": {
-      "pl": "Już Nie Mogę",
+      "pl": "Już nie mogę",
       "kr_sha256": "545a014b0b5c2d5a6e8a0a778c4047f6c8d406dccf2bbc6ecb70fe522cf8bf34",
-      "en_sha256": "80a42931deed100ccadab515f4f29d4d20e18137aeda8b27a0b76a5f2aa52bab",
-      "origin": "ai"
+      "en_sha256": "80a42931deed100ccadab515f4f29d4d20e18137aeda8b27a0b76a5f2aa52bab"
     },
     "dataList[id=124302].desc": {
       "pl": "początek walki: Vergilius zyskuje 1 [HungryCharon]\nprzy 3 [HungryCharon], używa dewastującego ataku („Wru-Wru”)\n※ nie uruchamia się przy „początku walki”, jeżeli jednostka jest Przełamana wskutek [FullCharon]",
@@ -151,10 +139,9 @@
       "origin": "ai"
     },
     "dataList[id=124302].name": {
-      "pl": "Brum-brum. Zła jestem",
+      "pl": "Brum-brum. Gniewa się",
       "kr_sha256": "e4ac08b81660ee38c5e00389bb920c1a8ef53e13e37a95b6e1ed248cf648188e",
-      "en_sha256": "0f98b44c6bf59c48e07665f2e4b158bdbf3aa919d64d1a9dffcff36b7dc74630",
-      "origin": "ai"
+      "en_sha256": "0f98b44c6bf59c48e07665f2e4b158bdbf3aa919d64d1a9dffcff36b7dc74630"
     },
     "dataList[id=124303].desc": {
       "pl": "na początku tury, według kolejności rozmieszczenia Identyfikacji nakłada 1 [GiveMeCandy] na 1 wroga bez [GiveMeCandy]",
@@ -163,10 +150,9 @@
       "origin": "ai"
     },
     "dataList[id=124303].name": {
-      "pl": "Masz Cukierka?",
+      "pl": "Masz cukierka?",
       "kr_sha256": "7d896f667bc8588e8b3f0ea1030955a83c478f236b39402ff5b56032b671e09c",
-      "en_sha256": "983ec661636498e5be06e4cdb286f5f8df3178e08b1bc65489a8326e3362b20e",
-      "origin": "ai"
+      "en_sha256": "983ec661636498e5be06e4cdb286f5f8df3178e08b1bc65489a8326e3362b20e"
     },
     "dataList[id=124304].desc": {
       "pl": "nakłada 1 [GiveMeCandy] na cel, który zaatakował Kkomi",
@@ -175,10 +161,9 @@
       "origin": "ai"
     },
     "dataList[id=124304].name": {
-      "pl": "Kkomi to nie Piñata",
+      "pl": "Bicie Kkomi nie daje cukierków",
       "kr_sha256": "72acc1cfe7e68b64fd7106592d456f56f151666c5610e8eb8c90b42c56efc656",
-      "en_sha256": "9bdb886d077827698d0f7aabd655a6a10e04e2c0c08085a23d7cc1ad36a83b61",
-      "origin": "ai"
+      "en_sha256": "9bdb886d077827698d0f7aabd655a6a10e04e2c0c08085a23d7cc1ad36a83b61"
     },
     "dataList[id=814201].desc": {
       "pl": "gdy HP spadnie poniżej 50%, używa specjalnej Umiejętności celującej w 1 jednostkę, a przez następne 2 tury nie przechodzi w Przełamanie ani w Panikę.\njeżeli Yi Sang ma „Dueling”, Dongbaek zyskuje 1 Wzrost Mocy Ataku.\njeżeli Yi Sang wygra Starcie, wszyscy sojusznicy zyskują 3 Wzrostu Obrażeń w następnej turze.\njeżeli Dongbaek wygra Starcie, przywraca SP do maksimum.",
@@ -189,8 +174,7 @@
     "dataList[id=814201].name": {
       "pl": "Pojedynek",
       "kr_sha256": "a79f1e9662aafa9a834d0e48c553ce43203b7504069a87dca2271a2f558c371d",
-      "en_sha256": "5108aa705ffcb4e01b21a98629b9999b93993db7799801e43932c411ed63e797",
-      "origin": "ai"
+      "en_sha256": "5108aa705ffcb4e01b21a98629b9999b93993db7799801e43932c411ed63e797"
     }
   }
 }

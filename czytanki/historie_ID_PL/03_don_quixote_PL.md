@@ -229,7 +229,7 @@ If a work hath been assigned... I shall meet it with gusto!
 And complete it with heart full of joy.
 Thus doth my daily journaling come to an end!
 
-## Salsu Rodu Ostrza: historia Don Quixote
+## Salsu Rodu Ostrza: historia Don Quixote — Zabójca Rodu Ostrza
 
 **Outis** (*Blade Lineage Salsu*): Stop, STOP!
 The one seated opposite the child shouted indignantly. The child stopped just as she was about to chug the liquor straight from the bottle.
@@ -1066,7 +1066,7 @@ Well, now that I've seen the Brand Manager up the escalator...
 **Dubois:** "The human forms... converge again and again... upon the structure of a... tree..."
 **Dubois:** "Past life." Past life, in a past life, I...
 
-## P10316 — Fikser Biura Klina
+## P10316 — Fikser Biura Klin
 
 **Sinclair** (*Wedge Office Fixer*): Look. You've got some *weird* frame of reference, okay? We took 'em out together with a joint move, and you're taking all the credit for it?
 **Don Quixote** (*Wedge Office Fixer*): 'Tis known in all the corners of the City in all of its vastness, elevation, and depth—the warrior who hath pierced the heart last taketh the final glory and credit! Fair is fair, wouldst thou not say?

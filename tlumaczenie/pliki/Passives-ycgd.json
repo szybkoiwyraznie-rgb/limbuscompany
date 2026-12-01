@@ -9,8 +9,7 @@
     "dataList[id=9011001].name": {
       "pl": "Precyzyjny cios",
       "kr_sha256": "0093684025d48c8b5115973a819fff9961db41b2861db276a2b5880926f0638b",
-      "en_sha256": "2c77cd0560bb21a00f83f0643d9ece3838c98c9929a6741f22b5dde78f61c27a",
-      "origin": "ai"
+      "en_sha256": "2c77cd0560bb21a00f83f0643d9ece3838c98c9929a6741f22b5dde78f61c27a"
     },
     "dataList[id=9011002].desc": {
       "pl": "Po wygranej w starciu zwiększa Licznik Krwawienia o 1",
@@ -21,8 +20,7 @@
     "dataList[id=9011002].name": {
       "pl": "Głębokie cięcie",
       "kr_sha256": "aa4b73e0548c7c0621ce01e2c24be9c1a69903e7fb665031f9db4d277f58ffe3",
-      "en_sha256": "46f4c7e30989da49ed2f1af3f1b6ce67d985293180926f750c7977173fdec4e4",
-      "origin": "ai"
+      "en_sha256": "46f4c7e30989da49ed2f1af3f1b6ce67d985293180926f750c7977173fdec4e4"
     },
     "dataList[id=9011301].desc": {
       "pl": "Gdy Umiejętność ataku nakłada Krwawienie, nakłada o 1 więcej Krwawienia",
@@ -33,8 +31,7 @@
     "dataList[id=9011301].name": {
       "pl": "Rozgrzebanie rany",
       "kr_sha256": "dd17d481eaded30653e137ba2a8bdfba20d5efff49ae1b4f7ee8d3cb1e5f496c",
-      "en_sha256": "229a54a8f827ea889de433a1e4b88c9e8a4324c7bb247f62f841d033c80a0861",
-      "origin": "ai"
+      "en_sha256": "229a54a8f827ea889de433a1e4b88c9e8a4324c7bb247f62f841d033c80a0861"
     },
     "dataList[id=9101301].desc": {
       "pl": "Moc Końcowa Umiejętności Siecznych +1",
@@ -45,8 +42,7 @@
     "dataList[id=9101301].name": {
       "pl": "Kokuuntō",
       "kr_sha256": "84160b15fea33de16a223dd7718e4e4519dc6f45f1b4d2d55893d6502d3af9ad",
-      "en_sha256": "41ebb6f694f3948f836fcdfd779b06c3fba2eb8ee44d890b9180319d7ac0f2ca",
-      "origin": "ai"
+      "en_sha256": "41ebb6f694f3948f836fcdfd779b06c3fba2eb8ee44d890b9180319d7ac0f2ca"
     },
     "dataList[id=9101302].desc": {
       "pl": "Gdy sojusznik ginie, zyskuje 1 slot Umiejętności w następnej turze. (maks. 5 slotów)",
@@ -57,8 +53,7 @@
     "dataList[id=9101302].name": {
       "pl": "Sprzątanie",
       "kr_sha256": "cf84ae452c774db6e5ed8b154738d6690a273c70848012ea8bbefe0f2366ee10",
-      "en_sha256": "650917c85ce8407187e79bc723466d72be4ea35c0b7a3226c36a3d3c949c4c8e",
-      "origin": "ai"
+      "en_sha256": "650917c85ce8407187e79bc723466d72be4ea35c0b7a3226c36a3d3c949c4c8e"
     }
   }
 }

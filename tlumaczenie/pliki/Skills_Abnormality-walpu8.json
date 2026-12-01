@@ -13,10 +13,9 @@
       "origin": "ai"
     },
     "dataList[id=136601].levelList[level=1].name": {
-      "pl": "Natarcie",
+      "pl": "Doskok",
       "kr_sha256": "8a8da6fe11212f11b7583ba6f766730931a0bcdb5ab5d67ffd5dd509f712b85e",
-      "en_sha256": "706a5cdec2608e34262b1ab36b3d8ff24e87054b4041ddf2a63e9083775430c9",
-      "origin": "ai"
+      "en_sha256": "706a5cdec2608e34262b1ab36b3d8ff24e87054b4041ddf2a63e9083775430c9"
     },
     "dataList[id=136602].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] jeżeli cel ma [Laceration], nakłada 2 [PenetrateResistDown] w następnej turze",
@@ -37,10 +36,9 @@
       "origin": "ai"
     },
     "dataList[id=136602].levelList[level=1].name": {
-      "pl": "Gryzące Pożeranie",
+      "pl": "Pochrupywanie",
       "kr_sha256": "54e203161caed830fe9495a286ea557c1a90a94156b276b842a969382812188e",
-      "en_sha256": "4146d72cfde8a9420e629562c5c337839e9d5580c1973a65ad91ee04639c485c",
-      "origin": "ai"
+      "en_sha256": "4146d72cfde8a9420e629562c5c337839e9d5580c1973a65ad91ee04639c485c"
     },
     "dataList[id=136603].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 2 [Laceration]",
@@ -67,10 +65,9 @@
       "origin": "ai"
     },
     "dataList[id=136603].levelList[level=1].name": {
-      "pl": "Uzupełnienie Pomarańczowych Bąbli",
+      "pl": "Uzupełnienie bąbelków o smaku pomarańczy",
       "kr_sha256": "614b67021606a4c14da5664daf3d4a58d444569784cb2ed3d5f89d81acd989ee",
-      "en_sha256": "31a24b7d0d82f0688e816d879a689e8e49bf82bed94adb45581fed10d658827b",
-      "origin": "ai"
+      "en_sha256": "31a24b7d0d82f0688e816d879a689e8e49bf82bed94adb45581fed10d658827b"
     },
     "dataList[id=136604].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] jeżeli cel ma [Laceration], nakłada 2 [PenetrateResistDown] w następnej turze",
@@ -109,10 +106,9 @@
       "origin": "ai"
     },
     "dataList[id=136604].levelList[level=1].name": {
-      "pl": "Nutka Bąbelkowego Smaku",
+      "pl": "Szczypta bąbelkowego smaku",
       "kr_sha256": "bd07c5fda9cf95b73b555a671c94394058e5074a606734d300bb2a32a8e828d9",
-      "en_sha256": "2610a3929360ce92ab4dd5e4f176f69c9f34ffff54b3b3a435c5b1914fecae0c",
-      "origin": "ai"
+      "en_sha256": "2610a3929360ce92ab4dd5e4f176f69c9f34ffff54b3b3a435c5b1914fecae0c"
     },
     "dataList[id=136605].levelList[level=1].desc": {
       "pl": "[OnSucceedEvade] nakłada 2 [Binding] w następnej turze\n[EndBattle] [RunHallway] wygasa, po czym aktywuje się [NextHallway]",
@@ -121,10 +117,9 @@
       "origin": "ai"
     },
     "dataList[id=136605].levelList[level=1].name": {
-      "pl": "Wędrówka Stada",
+      "pl": "Wędrówka stada",
       "kr_sha256": "a9f85db2b5fabc5367da900c3313074af615e598f456f1242a3467509adab53d",
-      "en_sha256": "0271e3580f1367eb79fcfb91c0dcdacab084dde615e6439db973f7b17b8b435b",
-      "origin": "ai"
+      "en_sha256": "0271e3580f1367eb79fcfb91c0dcdacab084dde615e6439db973f7b17b8b435b"
     },
     "dataList[id=136901].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
@@ -145,10 +140,9 @@
       "origin": "ai"
     },
     "dataList[id=136901].levelList[level=1].name": {
-      "pl": "Chrupanie z Połykaniem",
+      "pl": "Przeżuwanie",
       "kr_sha256": "82df53b2e4dd4209f887305c3d267fd94dc41ac8c5a10647a3a2efb4a8e00583",
-      "en_sha256": "1e770ac2f10ac09323723c214f9d2a0f827a0eecb719dea01552e269b11bf8b3",
-      "origin": "ai"
+      "en_sha256": "1e770ac2f10ac09323723c214f9d2a0f827a0eecb719dea01552e269b11bf8b3"
     },
     "dataList[id=136902].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
@@ -187,10 +181,9 @@
       "origin": "ai"
     },
     "dataList[id=136902].levelList[level=1].name": {
-      "pl": "Napełnianie Średniego Pomarańczowego Bąbla",
+      "pl": "Napełnianie średniego bąbla pomarańczowego",
       "kr_sha256": "6730518683fed9049a99a448be7ed2c4ff0ba7857a03fef2c7a937e3130b9b01",
-      "en_sha256": "6ddb763856701fdb042170fad4e83adf6e0469422ebb4d33d488124beaf9f06d",
-      "origin": "ai"
+      "en_sha256": "6ddb763856701fdb042170fad4e83adf6e0469422ebb4d33d488124beaf9f06d"
     },
     "dataList[id=136903].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
@@ -241,10 +234,9 @@
       "origin": "ai"
     },
     "dataList[id=136903].levelList[level=1].name": {
-      "pl": "Bardziej Gęste i Więcej",
+      "pl": "Mocniej i więcej",
       "kr_sha256": "40a01a47f54eba8b99ad966a425158cbcc9e5920dc30c26a97e4670e10fd5559",
-      "en_sha256": "ba55e1d2798a8deeddd6a9c0c240a02873bcf1631817a1c1673aa6d56d5a7ccc",
-      "origin": "ai"
+      "en_sha256": "ba55e1d2798a8deeddd6a9c0c240a02873bcf1631817a1c1673aa6d56d5a7ccc"
     },
     "dataList[id=136904].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
@@ -301,10 +293,9 @@
       "origin": "ai"
     },
     "dataList[id=136904].levelList[level=1].name": {
-      "pl": "Pożywienie na Rozród BongBong",
+      "pl": "Pożeranie karmy dla rozmnażania Bąbąbków",
       "kr_sha256": "0d9f3adcdd4b8c984dd94dd60dc53142d275343f4b002279cf02ba9921c74d12",
-      "en_sha256": "6a4bcd437d1e7a3dddbfb99e662935155a0b2cc122b413e7edab3ffb3db6b463",
-      "origin": "ai"
+      "en_sha256": "6a4bcd437d1e7a3dddbfb99e662935155a0b2cc122b413e7edab3ffb3db6b463"
     },
     "dataList[id=136905].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
@@ -319,10 +310,9 @@
       "origin": "ai"
     },
     "dataList[id=136905].levelList[level=1].name": {
-      "pl": "Wędrówka Stada",
+      "pl": "Wędrówka stada",
       "kr_sha256": "a9f85db2b5fabc5367da900c3313074af615e598f456f1242a3467509adab53d",
-      "en_sha256": "0271e3580f1367eb79fcfb91c0dcdacab084dde615e6439db973f7b17b8b435b",
-      "origin": "ai"
+      "en_sha256": "0271e3580f1367eb79fcfb91c0dcdacab084dde615e6439db973f7b17b8b435b"
     }
   }
 }

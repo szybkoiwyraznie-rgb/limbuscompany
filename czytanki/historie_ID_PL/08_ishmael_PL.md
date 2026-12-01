@@ -182,7 +182,7 @@ She whispered, aiming her weapon at the trash crab hiding in the depths of the l
 The child thundered, slamming her giant harpoon upon the ship's deck.
 The Captain stands tall in the middle of a wild and calamitous Lake, on top of her precariously swaying ship.
 **Ishmael:** The Captain wishes to hear your voices! Answers, you dogs! ALL HANDS!
-**Harpuonista:** AYE!!!
+**Harpunnik:** AYE!!!
 First of the crew to roar was the one covered head to toe in tattoos.
 **Ishmael:** What about the rest of you?! Cat got your tongues? ALL HANDS!!!
 **Sailors** (*The Pequod*): AYE!!!
@@ -213,20 +213,20 @@ They all wear a giddy, toothy grin as though a long-awaited present had arrived 
 **Ishmael:** Concern yourself with naught but following your Captain's compass! Captain Ishmael's compass!
 **Ishmael:** At the end of that path lies all of our victories! The purpose of this voyage!
 **Sailors:** AYE, CAPTAIN!!!
-**Pierwszy Oficer:** Captain, I see a storm ahead! Thunder and lightning strike at the wild sea!
+**Pierwszy oficer:** Captain, I see a storm ahead! Thunder and lightning strike at the wild sea!
 Another child barges out of the cabins.
 There is a look of urgency in his eyes, yes; but there is no fear. In fact, he wears a slight smile.
 **Ishmael:** The time is upon us!
 Blinding strikes of lightning and heavy rainstorm rage over the Pequod and its crew.
 Yet no one moves. No one hides. Not even their eyebrows twitch.
 **Ishmael:** First mate!
-**Pierwszy Oficer:** I await your orders, Captain.
+**Pierwszy oficer:** I await your orders, Captain.
 **Ishmael:** Leave the wheel to the second mate! Give the order to stay on course toward the Crimson Whale!
 **Ishmael:** As soon as the second mate has the wheel, grab your harpoon and join me by my side!
-**Pierwszy Oficer:** I shall relay it posthaste!
+**Pierwszy oficer:** I shall relay it posthaste!
 **Ishmael:** Harpooneer!
 **Ishmael:** Wait for an opening at the stern of the ship, then make your strike count! Skewer the beast with all your might!
-**Harpuonista:** AYE!!!
+**Harpunnik:** AYE!!!
 As the crew exchanges rousing speeches with one another, something crimson begins emerging from the depths of the Lake. It begins to approach the water's surface.
 **Thundering Sailor** (*The Pequod*): There's the bastard! The Whale's tail opens!
 **Ishmael:** Welcome to my ship...
@@ -247,7 +247,7 @@ The child takes a sweeping look at her crew and their conviction...
 ... before leaping head-on against the advancing Whale.
 **Ishmael:** CHARGE!
 
-## Kamerdynerka Rodu Edgarów: historia Ishmael — Kamerdyner Rodu Edgarów
+## Kamerdynerka Rodu Edgarów: historia Ishmael — Butler Rodu Edgarów
 
 The Edgar Manor, wreathed in the ambient sunlight, is full of sounds of brooms and Butler boots moving about its premises.
 Butlers of the Edgar Family are busy with their last-minute deep cleaning of the manor before the wolven hunt.

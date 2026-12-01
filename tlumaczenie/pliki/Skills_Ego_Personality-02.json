@@ -15,8 +15,7 @@
     "dataList[id=2020511].levelList[level=1].name": {
       "pl": "9:2",
       "kr_sha256": "56a6d1a6ac8fe88e3baae5daa4a64b03ff609035f42b5bc9bcfdc7df0fdb0f1d",
-      "en_sha256": "61456c3ba4db5db7414a046a471fd6aee7719e68ce26e4f94664a0dbc9013ab7",
-      "origin": "ai"
+      "en_sha256": "61456c3ba4db5db7414a046a471fd6aee7719e68ce26e4f94664a0dbc9013ab7"
     },
     "dataList[id=2020511].levelList[level=3].abName": {
       "pl": "Prorok Skóry",
@@ -45,8 +44,7 @@
     "dataList[id=2020511].levelList[level=3].name": {
       "pl": "9:2",
       "kr_sha256": "56a6d1a6ac8fe88e3baae5daa4a64b03ff609035f42b5bc9bcfdc7df0fdb0f1d",
-      "en_sha256": "61456c3ba4db5db7414a046a471fd6aee7719e68ce26e4f94664a0dbc9013ab7",
-      "origin": "ai"
+      "en_sha256": "61456c3ba4db5db7414a046a471fd6aee7719e68ce26e4f94664a0dbc9013ab7"
     },
     "dataList[id=2020511].levelList[level=4].abName": {
       "pl": "Prorok Skóry",
@@ -75,8 +73,7 @@
     "dataList[id=2020511].levelList[level=4].name": {
       "pl": "9:2",
       "kr_sha256": "56a6d1a6ac8fe88e3baae5daa4a64b03ff609035f42b5bc9bcfdc7df0fdb0f1d",
-      "en_sha256": "61456c3ba4db5db7414a046a471fd6aee7719e68ce26e4f94664a0dbc9013ab7",
-      "origin": "ai"
+      "en_sha256": "61456c3ba4db5db7414a046a471fd6aee7719e68ce26e4f94664a0dbc9013ab7"
     },
     "dataList[id=2020511].levelList[level=5].abName": {
       "pl": "Prorok Skóry",
@@ -111,8 +108,7 @@
     "dataList[id=2020511].levelList[level=5].name": {
       "pl": "9:2",
       "kr_sha256": "56a6d1a6ac8fe88e3baae5daa4a64b03ff609035f42b5bc9bcfdc7df0fdb0f1d",
-      "en_sha256": "61456c3ba4db5db7414a046a471fd6aee7719e68ce26e4f94664a0dbc9013ab7",
-      "origin": "ai"
+      "en_sha256": "61456c3ba4db5db7414a046a471fd6aee7719e68ce26e4f94664a0dbc9013ab7"
     },
     "dataList[id=2020521].levelList[level=1].abName": {
       "pl": "Prorok Skóry",
@@ -141,8 +137,7 @@
     "dataList[id=2020521].levelList[level=1].name": {
       "pl": "9:2",
       "kr_sha256": "56a6d1a6ac8fe88e3baae5daa4a64b03ff609035f42b5bc9bcfdc7df0fdb0f1d",
-      "en_sha256": "61456c3ba4db5db7414a046a471fd6aee7719e68ce26e4f94664a0dbc9013ab7",
-      "origin": "ai"
+      "en_sha256": "61456c3ba4db5db7414a046a471fd6aee7719e68ce26e4f94664a0dbc9013ab7"
     },
     "dataList[id=2020521].levelList[level=3].abName": {
       "pl": "Prorok Skóry",
@@ -177,8 +172,7 @@
     "dataList[id=2020521].levelList[level=3].name": {
       "pl": "9:2",
       "kr_sha256": "56a6d1a6ac8fe88e3baae5daa4a64b03ff609035f42b5bc9bcfdc7df0fdb0f1d",
-      "en_sha256": "61456c3ba4db5db7414a046a471fd6aee7719e68ce26e4f94664a0dbc9013ab7",
-      "origin": "ai"
+      "en_sha256": "61456c3ba4db5db7414a046a471fd6aee7719e68ce26e4f94664a0dbc9013ab7"
     },
     "dataList[id=2020521].levelList[level=4].abName": {
       "pl": "Prorok Skóry",
@@ -213,8 +207,7 @@
     "dataList[id=2020521].levelList[level=4].name": {
       "pl": "9:2",
       "kr_sha256": "56a6d1a6ac8fe88e3baae5daa4a64b03ff609035f42b5bc9bcfdc7df0fdb0f1d",
-      "en_sha256": "61456c3ba4db5db7414a046a471fd6aee7719e68ce26e4f94664a0dbc9013ab7",
-      "origin": "ai"
+      "en_sha256": "61456c3ba4db5db7414a046a471fd6aee7719e68ce26e4f94664a0dbc9013ab7"
     },
     "dataList[id=2020521].levelList[level=5].abName": {
       "pl": "Prorok Skóry",
@@ -261,8 +254,7 @@
     "dataList[id=2020521].levelList[level=5].name": {
       "pl": "9:2",
       "kr_sha256": "56a6d1a6ac8fe88e3baae5daa4a64b03ff609035f42b5bc9bcfdc7df0fdb0f1d",
-      "en_sha256": "61456c3ba4db5db7414a046a471fd6aee7719e68ce26e4f94664a0dbc9013ab7",
-      "origin": "ai"
+      "en_sha256": "61456c3ba4db5db7414a046a471fd6aee7719e68ce26e4f94664a0dbc9013ab7"
     },
     "dataList[id=2020611].levelList[level=1].abName": {
       "pl": "Kaczka Czasu",
@@ -315,8 +307,7 @@
     "dataList[id=2020611].levelList[level=1].name": {
       "pl": "Wieczność",
       "kr_sha256": "b940d2e9bfc69971ea94eb9ea203dce1271076f78a550f1b2aaaf357afc4061c",
-      "en_sha256": "05c3a7bd5d1b293995a0ccc52b2018002c4b37cff7a7c0af39dc83ef1f05b456",
-      "origin": "ai"
+      "en_sha256": "05c3a7bd5d1b293995a0ccc52b2018002c4b37cff7a7c0af39dc83ef1f05b456"
     },
     "dataList[id=2020611].levelList[level=3].abName": {
       "pl": "Kaczka Czasu",
@@ -369,8 +360,7 @@
     "dataList[id=2020611].levelList[level=3].name": {
       "pl": "Wieczność",
       "kr_sha256": "b940d2e9bfc69971ea94eb9ea203dce1271076f78a550f1b2aaaf357afc4061c",
-      "en_sha256": "05c3a7bd5d1b293995a0ccc52b2018002c4b37cff7a7c0af39dc83ef1f05b456",
-      "origin": "ai"
+      "en_sha256": "05c3a7bd5d1b293995a0ccc52b2018002c4b37cff7a7c0af39dc83ef1f05b456"
     },
     "dataList[id=2020611].levelList[level=4].abName": {
       "pl": "Kaczka Czasu",
@@ -429,8 +419,7 @@
     "dataList[id=2020611].levelList[level=4].name": {
       "pl": "Wieczność",
       "kr_sha256": "b940d2e9bfc69971ea94eb9ea203dce1271076f78a550f1b2aaaf357afc4061c",
-      "en_sha256": "05c3a7bd5d1b293995a0ccc52b2018002c4b37cff7a7c0af39dc83ef1f05b456",
-      "origin": "ai"
+      "en_sha256": "05c3a7bd5d1b293995a0ccc52b2018002c4b37cff7a7c0af39dc83ef1f05b456"
     },
     "dataList[id=2020621].levelList[level=1].abName": {
       "pl": "Kaczka Czasu",
@@ -477,8 +466,7 @@
     "dataList[id=2020621].levelList[level=1].name": {
       "pl": "Wieczność",
       "kr_sha256": "b940d2e9bfc69971ea94eb9ea203dce1271076f78a550f1b2aaaf357afc4061c",
-      "en_sha256": "05c3a7bd5d1b293995a0ccc52b2018002c4b37cff7a7c0af39dc83ef1f05b456",
-      "origin": "ai"
+      "en_sha256": "05c3a7bd5d1b293995a0ccc52b2018002c4b37cff7a7c0af39dc83ef1f05b456"
     },
     "dataList[id=2020621].levelList[level=3].abName": {
       "pl": "Kaczka Czasu",
@@ -525,8 +513,7 @@
     "dataList[id=2020621].levelList[level=3].name": {
       "pl": "Wieczność",
       "kr_sha256": "b940d2e9bfc69971ea94eb9ea203dce1271076f78a550f1b2aaaf357afc4061c",
-      "en_sha256": "05c3a7bd5d1b293995a0ccc52b2018002c4b37cff7a7c0af39dc83ef1f05b456",
-      "origin": "ai"
+      "en_sha256": "05c3a7bd5d1b293995a0ccc52b2018002c4b37cff7a7c0af39dc83ef1f05b456"
     },
     "dataList[id=2020621].levelList[level=4].abName": {
       "pl": "Kaczka Czasu",
@@ -579,8 +566,7 @@
     "dataList[id=2020621].levelList[level=4].name": {
       "pl": "Wieczność",
       "kr_sha256": "b940d2e9bfc69971ea94eb9ea203dce1271076f78a550f1b2aaaf357afc4061c",
-      "en_sha256": "05c3a7bd5d1b293995a0ccc52b2018002c4b37cff7a7c0af39dc83ef1f05b456",
-      "origin": "ai"
+      "en_sha256": "05c3a7bd5d1b293995a0ccc52b2018002c4b37cff7a7c0af39dc83ef1f05b456"
     },
     "dataList[id=2020711].levelList[level=1].abName": {
       "pl": "Łowca Róż",
@@ -615,8 +601,7 @@
     "dataList[id=2020711].levelList[level=1].name": {
       "pl": "Pętla",
       "kr_sha256": "291a495a9de9e08b026f908362790d2e10c6aaf40d9a948bca8962ad533e9936",
-      "en_sha256": "eeed3deb90f4a83e4145c38462dfae950d2ff70a28b2328e3c6034ccea077bce",
-      "origin": "ai"
+      "en_sha256": "eeed3deb90f4a83e4145c38462dfae950d2ff70a28b2328e3c6034ccea077bce"
     },
     "dataList[id=2020711].levelList[level=3].abName": {
       "pl": "Łowca Róż",
@@ -651,8 +636,7 @@
     "dataList[id=2020711].levelList[level=3].name": {
       "pl": "Pętla",
       "kr_sha256": "291a495a9de9e08b026f908362790d2e10c6aaf40d9a948bca8962ad533e9936",
-      "en_sha256": "eeed3deb90f4a83e4145c38462dfae950d2ff70a28b2328e3c6034ccea077bce",
-      "origin": "ai"
+      "en_sha256": "eeed3deb90f4a83e4145c38462dfae950d2ff70a28b2328e3c6034ccea077bce"
     },
     "dataList[id=2020711].levelList[level=4].abName": {
       "pl": "Łowca Róż",
@@ -687,8 +671,7 @@
     "dataList[id=2020711].levelList[level=4].name": {
       "pl": "Pętla",
       "kr_sha256": "291a495a9de9e08b026f908362790d2e10c6aaf40d9a948bca8962ad533e9936",
-      "en_sha256": "eeed3deb90f4a83e4145c38462dfae950d2ff70a28b2328e3c6034ccea077bce",
-      "origin": "ai"
+      "en_sha256": "eeed3deb90f4a83e4145c38462dfae950d2ff70a28b2328e3c6034ccea077bce"
     },
     "dataList[id=2020721].levelList[level=1].abName": {
       "pl": "Łowca Róż",
@@ -723,8 +706,7 @@
     "dataList[id=2020721].levelList[level=1].name": {
       "pl": "Pętla",
       "kr_sha256": "291a495a9de9e08b026f908362790d2e10c6aaf40d9a948bca8962ad533e9936",
-      "en_sha256": "eeed3deb90f4a83e4145c38462dfae950d2ff70a28b2328e3c6034ccea077bce",
-      "origin": "ai"
+      "en_sha256": "eeed3deb90f4a83e4145c38462dfae950d2ff70a28b2328e3c6034ccea077bce"
     },
     "dataList[id=2020721].levelList[level=3].abName": {
       "pl": "Łowca Róż",
@@ -765,8 +747,7 @@
     "dataList[id=2020721].levelList[level=3].name": {
       "pl": "Pętla",
       "kr_sha256": "291a495a9de9e08b026f908362790d2e10c6aaf40d9a948bca8962ad533e9936",
-      "en_sha256": "eeed3deb90f4a83e4145c38462dfae950d2ff70a28b2328e3c6034ccea077bce",
-      "origin": "ai"
+      "en_sha256": "eeed3deb90f4a83e4145c38462dfae950d2ff70a28b2328e3c6034ccea077bce"
     },
     "dataList[id=2020721].levelList[level=4].abName": {
       "pl": "Łowca Róż",
@@ -807,8 +788,7 @@
     "dataList[id=2020721].levelList[level=4].name": {
       "pl": "Pętla",
       "kr_sha256": "291a495a9de9e08b026f908362790d2e10c6aaf40d9a948bca8962ad533e9936",
-      "en_sha256": "eeed3deb90f4a83e4145c38462dfae950d2ff70a28b2328e3c6034ccea077bce",
-      "origin": "ai"
+      "en_sha256": "eeed3deb90f4a83e4145c38462dfae950d2ff70a28b2328e3c6034ccea077bce"
     },
     "dataList[id=2020811].levelList[level=1].abName": {
       "pl": "Śpiwór Minionych Dni",
@@ -825,8 +805,7 @@
     "dataList[id=2020811].levelList[level=1].name": {
       "pl": "Ból w Piersi",
       "kr_sha256": "301d0a94e36b59af3df92004a2a8359dc43555a7f0b4e044a5076d68e7d023fc",
-      "en_sha256": "2f09e188f242c13fac368235410379145fbc54255b18cf9a32e0c601a65ec594",
-      "origin": "ai"
+      "en_sha256": "2f09e188f242c13fac368235410379145fbc54255b18cf9a32e0c601a65ec594"
     },
     "dataList[id=2020811].levelList[level=3].abName": {
       "pl": "Śpiwór Minionych Dni",
@@ -855,8 +834,7 @@
     "dataList[id=2020811].levelList[level=3].name": {
       "pl": "Ból w Piersi",
       "kr_sha256": "301d0a94e36b59af3df92004a2a8359dc43555a7f0b4e044a5076d68e7d023fc",
-      "en_sha256": "2f09e188f242c13fac368235410379145fbc54255b18cf9a32e0c601a65ec594",
-      "origin": "ai"
+      "en_sha256": "2f09e188f242c13fac368235410379145fbc54255b18cf9a32e0c601a65ec594"
     },
     "dataList[id=2020811].levelList[level=4].abName": {
       "pl": "Śpiwór Minionych Dni",
@@ -885,8 +863,7 @@
     "dataList[id=2020811].levelList[level=4].name": {
       "pl": "Ból w Piersi",
       "kr_sha256": "301d0a94e36b59af3df92004a2a8359dc43555a7f0b4e044a5076d68e7d023fc",
-      "en_sha256": "2f09e188f242c13fac368235410379145fbc54255b18cf9a32e0c601a65ec594",
-      "origin": "ai"
+      "en_sha256": "2f09e188f242c13fac368235410379145fbc54255b18cf9a32e0c601a65ec594"
     },
     "dataList[id=2020821].levelList[level=1].abName": {
       "pl": "Śpiwór Minionych Dni",
@@ -903,8 +880,7 @@
     "dataList[id=2020821].levelList[level=1].name": {
       "pl": "Ból w Piersi",
       "kr_sha256": "301d0a94e36b59af3df92004a2a8359dc43555a7f0b4e044a5076d68e7d023fc",
-      "en_sha256": "2f09e188f242c13fac368235410379145fbc54255b18cf9a32e0c601a65ec594",
-      "origin": "ai"
+      "en_sha256": "2f09e188f242c13fac368235410379145fbc54255b18cf9a32e0c601a65ec594"
     },
     "dataList[id=2020821].levelList[level=3].abName": {
       "pl": "Śpiwór Minionych Dni",
@@ -933,8 +909,7 @@
     "dataList[id=2020821].levelList[level=3].name": {
       "pl": "Ból w Piersi",
       "kr_sha256": "301d0a94e36b59af3df92004a2a8359dc43555a7f0b4e044a5076d68e7d023fc",
-      "en_sha256": "2f09e188f242c13fac368235410379145fbc54255b18cf9a32e0c601a65ec594",
-      "origin": "ai"
+      "en_sha256": "2f09e188f242c13fac368235410379145fbc54255b18cf9a32e0c601a65ec594"
     },
     "dataList[id=2020821].levelList[level=4].abName": {
       "pl": "Śpiwór Minionych Dni",
@@ -963,8 +938,7 @@
     "dataList[id=2020821].levelList[level=4].name": {
       "pl": "Ból w Piersi",
       "kr_sha256": "301d0a94e36b59af3df92004a2a8359dc43555a7f0b4e044a5076d68e7d023fc",
-      "en_sha256": "2f09e188f242c13fac368235410379145fbc54255b18cf9a32e0c601a65ec594",
-      "origin": "ai"
+      "en_sha256": "2f09e188f242c13fac368235410379145fbc54255b18cf9a32e0c601a65ec594"
     },
     "dataList[id=2020911].levelList[level=1].abName": {
       "pl": "Kal'tsit",
@@ -993,8 +967,7 @@
     "dataList[id=2020911].levelList[level=1].name": {
       "pl": "Rozkaz: Stopienie",
       "kr_sha256": "902b6615166eaee104717fa61d3886e6467932240a135556a1b98dd94158aa25",
-      "en_sha256": "32a302bf4d6354abc9eb679089ef3451dad97738f02787fa82949d846c4bc9bf",
-      "origin": "ai"
+      "en_sha256": "32a302bf4d6354abc9eb679089ef3451dad97738f02787fa82949d846c4bc9bf"
     },
     "dataList[id=2020911].levelList[level=3].abName": {
       "pl": "Kal'tsit",
@@ -1023,8 +996,7 @@
     "dataList[id=2020911].levelList[level=3].name": {
       "pl": "Rozkaz: Stopienie",
       "kr_sha256": "902b6615166eaee104717fa61d3886e6467932240a135556a1b98dd94158aa25",
-      "en_sha256": "32a302bf4d6354abc9eb679089ef3451dad97738f02787fa82949d846c4bc9bf",
-      "origin": "ai"
+      "en_sha256": "32a302bf4d6354abc9eb679089ef3451dad97738f02787fa82949d846c4bc9bf"
     },
     "dataList[id=2020911].levelList[level=4].abName": {
       "pl": "Kal'tsit",
@@ -1053,8 +1025,7 @@
     "dataList[id=2020911].levelList[level=4].name": {
       "pl": "Rozkaz: Stopienie",
       "kr_sha256": "902b6615166eaee104717fa61d3886e6467932240a135556a1b98dd94158aa25",
-      "en_sha256": "32a302bf4d6354abc9eb679089ef3451dad97738f02787fa82949d846c4bc9bf",
-      "origin": "ai"
+      "en_sha256": "32a302bf4d6354abc9eb679089ef3451dad97738f02787fa82949d846c4bc9bf"
     },
     "dataList[id=2020921].levelList[level=1].abName": {
       "pl": "Kal'tsit",
@@ -1095,8 +1066,7 @@
     "dataList[id=2020921].levelList[level=1].name": {
       "pl": "Rozkaz: Stopienie",
       "kr_sha256": "902b6615166eaee104717fa61d3886e6467932240a135556a1b98dd94158aa25",
-      "en_sha256": "32a302bf4d6354abc9eb679089ef3451dad97738f02787fa82949d846c4bc9bf",
-      "origin": "ai"
+      "en_sha256": "32a302bf4d6354abc9eb679089ef3451dad97738f02787fa82949d846c4bc9bf"
     },
     "dataList[id=2020921].levelList[level=3].abName": {
       "pl": "Kal'tsit",
@@ -1143,8 +1113,7 @@
     "dataList[id=2020921].levelList[level=3].name": {
       "pl": "Rozkaz: Stopienie",
       "kr_sha256": "902b6615166eaee104717fa61d3886e6467932240a135556a1b98dd94158aa25",
-      "en_sha256": "32a302bf4d6354abc9eb679089ef3451dad97738f02787fa82949d846c4bc9bf",
-      "origin": "ai"
+      "en_sha256": "32a302bf4d6354abc9eb679089ef3451dad97738f02787fa82949d846c4bc9bf"
     },
     "dataList[id=2020921].levelList[level=4].abName": {
       "pl": "Kal'tsit",
@@ -1203,8 +1172,7 @@
     "dataList[id=2020921].levelList[level=4].name": {
       "pl": "Rozkaz: Stopienie",
       "kr_sha256": "902b6615166eaee104717fa61d3886e6467932240a135556a1b98dd94158aa25",
-      "en_sha256": "32a302bf4d6354abc9eb679089ef3451dad97738f02787fa82949d846c4bc9bf",
-      "origin": "ai"
+      "en_sha256": "32a302bf4d6354abc9eb679089ef3451dad97738f02787fa82949d846c4bc9bf"
     },
     "dataList[id=2021011].levelList[level=1].abName": {
       "pl": "Ćma Szkarłatnego Płomienia",
@@ -1233,8 +1201,7 @@
     "dataList[id=2021011].levelList[level=1].name": {
       "pl": "Gwiazda Płomiennego Kwiatu",
       "kr_sha256": "2651d604286cf6150e7ccaf544b332b6d1997bf773cac85626ea644717203fa0",
-      "en_sha256": "b93de2c76947fc39f60fe4d3ca5a683ed312a162e43d8bf38b504ef5d47dc69c",
-      "origin": "ai"
+      "en_sha256": "b93de2c76947fc39f60fe4d3ca5a683ed312a162e43d8bf38b504ef5d47dc69c"
     },
     "dataList[id=2021011].levelList[level=3].abName": {
       "pl": "Ćma Szkarłatnego Płomienia",
@@ -1269,8 +1236,7 @@
     "dataList[id=2021011].levelList[level=3].name": {
       "pl": "Gwiazda Płomiennego Kwiatu",
       "kr_sha256": "2651d604286cf6150e7ccaf544b332b6d1997bf773cac85626ea644717203fa0",
-      "en_sha256": "b93de2c76947fc39f60fe4d3ca5a683ed312a162e43d8bf38b504ef5d47dc69c",
-      "origin": "ai"
+      "en_sha256": "b93de2c76947fc39f60fe4d3ca5a683ed312a162e43d8bf38b504ef5d47dc69c"
     },
     "dataList[id=2021011].levelList[level=4].abName": {
       "pl": "Ćma Szkarłatnego Płomienia",
@@ -1311,8 +1277,7 @@
     "dataList[id=2021011].levelList[level=4].name": {
       "pl": "Gwiazda Płomiennego Kwiatu",
       "kr_sha256": "2651d604286cf6150e7ccaf544b332b6d1997bf773cac85626ea644717203fa0",
-      "en_sha256": "b93de2c76947fc39f60fe4d3ca5a683ed312a162e43d8bf38b504ef5d47dc69c",
-      "origin": "ai"
+      "en_sha256": "b93de2c76947fc39f60fe4d3ca5a683ed312a162e43d8bf38b504ef5d47dc69c"
     },
     "dataList[id=2021021].levelList[level=1].abName": {
       "pl": "Ćma Szkarłatnego Płomienia",
@@ -1347,8 +1312,7 @@
     "dataList[id=2021021].levelList[level=1].name": {
       "pl": "Gwiazda Płomiennego Kwiatu",
       "kr_sha256": "2651d604286cf6150e7ccaf544b332b6d1997bf773cac85626ea644717203fa0",
-      "en_sha256": "b93de2c76947fc39f60fe4d3ca5a683ed312a162e43d8bf38b504ef5d47dc69c",
-      "origin": "ai"
+      "en_sha256": "b93de2c76947fc39f60fe4d3ca5a683ed312a162e43d8bf38b504ef5d47dc69c"
     },
     "dataList[id=2021021].levelList[level=3].abName": {
       "pl": "Ćma Szkarłatnego Płomienia",
@@ -1389,8 +1353,7 @@
     "dataList[id=2021021].levelList[level=3].name": {
       "pl": "Gwiazda Płomiennego Kwiatu",
       "kr_sha256": "2651d604286cf6150e7ccaf544b332b6d1997bf773cac85626ea644717203fa0",
-      "en_sha256": "b93de2c76947fc39f60fe4d3ca5a683ed312a162e43d8bf38b504ef5d47dc69c",
-      "origin": "ai"
+      "en_sha256": "b93de2c76947fc39f60fe4d3ca5a683ed312a162e43d8bf38b504ef5d47dc69c"
     },
     "dataList[id=2021021].levelList[level=4].abName": {
       "pl": "Ćma Szkarłatnego Płomienia",
@@ -1437,8 +1400,7 @@
     "dataList[id=2021021].levelList[level=4].name": {
       "pl": "Gwiazda Płomiennego Kwiatu",
       "kr_sha256": "2651d604286cf6150e7ccaf544b332b6d1997bf773cac85626ea644717203fa0",
-      "en_sha256": "b93de2c76947fc39f60fe4d3ca5a683ed312a162e43d8bf38b504ef5d47dc69c",
-      "origin": "ai"
+      "en_sha256": "b93de2c76947fc39f60fe4d3ca5a683ed312a162e43d8bf38b504ef5d47dc69c"
     },
     "dataList[id=2021111].levelList[level=1].abName": {
       "pl": "Wydrążony Człowiek",
@@ -1455,8 +1417,7 @@
     "dataList[id=2021111].levelList[level=1].name": {
       "pl": "Dziura (le trou)",
       "kr_sha256": "5e97165c739f6ee36f96a1119577cb7e4885a307874b965eec6f15f1d5488451",
-      "en_sha256": "23034607a7a6489a6e78f705645b8d98a20efdc97defbb946a8d85f12016f9aa",
-      "origin": "ai"
+      "en_sha256": "23034607a7a6489a6e78f705645b8d98a20efdc97defbb946a8d85f12016f9aa"
     },
     "dataList[id=2021111].levelList[level=3].abName": {
       "pl": "Wydrążony Człowiek",
@@ -1473,8 +1434,7 @@
     "dataList[id=2021111].levelList[level=3].name": {
       "pl": "Dziura (le trou)",
       "kr_sha256": "5e97165c739f6ee36f96a1119577cb7e4885a307874b965eec6f15f1d5488451",
-      "en_sha256": "23034607a7a6489a6e78f705645b8d98a20efdc97defbb946a8d85f12016f9aa",
-      "origin": "ai"
+      "en_sha256": "23034607a7a6489a6e78f705645b8d98a20efdc97defbb946a8d85f12016f9aa"
     },
     "dataList[id=2021111].levelList[level=4].abName": {
       "pl": "Wydrążony Człowiek",
@@ -1491,8 +1451,7 @@
     "dataList[id=2021111].levelList[level=4].name": {
       "pl": "Dziura (le trou)",
       "kr_sha256": "5e97165c739f6ee36f96a1119577cb7e4885a307874b965eec6f15f1d5488451",
-      "en_sha256": "23034607a7a6489a6e78f705645b8d98a20efdc97defbb946a8d85f12016f9aa",
-      "origin": "ai"
+      "en_sha256": "23034607a7a6489a6e78f705645b8d98a20efdc97defbb946a8d85f12016f9aa"
     },
     "dataList[id=2021112].levelList[level=1].abName": {
       "pl": "Wydrążony Człowiek",
@@ -1527,8 +1486,7 @@
     "dataList[id=2021112].levelList[level=1].name": {
       "pl": "Załatać (boucher un trou)",
       "kr_sha256": "d94f18642d8b952bfadc604fca01f951183ba09afab01e58964fd10dba37ae56",
-      "en_sha256": "ec25b1138dd40d7a8c1181b159e725ddcbf4232be8551ec6766ab4fa0963f3cc",
-      "origin": "ai"
+      "en_sha256": "ec25b1138dd40d7a8c1181b159e725ddcbf4232be8551ec6766ab4fa0963f3cc"
     },
     "dataList[id=2021112].levelList[level=3].abName": {
       "pl": "Wydrążony Człowiek",
@@ -1563,8 +1521,7 @@
     "dataList[id=2021112].levelList[level=3].name": {
       "pl": "Załatać (boucher un trou)",
       "kr_sha256": "d94f18642d8b952bfadc604fca01f951183ba09afab01e58964fd10dba37ae56",
-      "en_sha256": "ec25b1138dd40d7a8c1181b159e725ddcbf4232be8551ec6766ab4fa0963f3cc",
-      "origin": "ai"
+      "en_sha256": "ec25b1138dd40d7a8c1181b159e725ddcbf4232be8551ec6766ab4fa0963f3cc"
     },
     "dataList[id=2021112].levelList[level=4].abName": {
       "pl": "Wydrążony Człowiek",
@@ -1599,8 +1556,7 @@
     "dataList[id=2021112].levelList[level=4].name": {
       "pl": "Załatać (boucher un trou)",
       "kr_sha256": "d94f18642d8b952bfadc604fca01f951183ba09afab01e58964fd10dba37ae56",
-      "en_sha256": "ec25b1138dd40d7a8c1181b159e725ddcbf4232be8551ec6766ab4fa0963f3cc",
-      "origin": "ai"
+      "en_sha256": "ec25b1138dd40d7a8c1181b159e725ddcbf4232be8551ec6766ab4fa0963f3cc"
     },
     "dataList[id=2021121].levelList[level=1].abName": {
       "pl": "Wydrążony Człowiek",
@@ -1647,8 +1603,7 @@
     "dataList[id=2021121].levelList[level=1].name": {
       "pl": "Dziura",
       "kr_sha256": "bdf45aec9d9cea46cc2fabed2c23c3aa0bd92adca0c1ca071b71cba929c51433",
-      "en_sha256": "07e7305c53404dc1f5780fd802a6c69f837bbadd142d5f67f4f1109f16ffaa73",
-      "origin": "ai"
+      "en_sha256": "07e7305c53404dc1f5780fd802a6c69f837bbadd142d5f67f4f1109f16ffaa73"
     },
     "dataList[id=2021121].levelList[level=3].abName": {
       "pl": "Wydrążony Człowiek",
@@ -1695,8 +1650,7 @@
     "dataList[id=2021121].levelList[level=3].name": {
       "pl": "Dziura",
       "kr_sha256": "bdf45aec9d9cea46cc2fabed2c23c3aa0bd92adca0c1ca071b71cba929c51433",
-      "en_sha256": "07e7305c53404dc1f5780fd802a6c69f837bbadd142d5f67f4f1109f16ffaa73",
-      "origin": "ai"
+      "en_sha256": "07e7305c53404dc1f5780fd802a6c69f837bbadd142d5f67f4f1109f16ffaa73"
     },
     "dataList[id=2021121].levelList[level=4].abName": {
       "pl": "Wydrążony Człowiek",
@@ -1743,8 +1697,7 @@
     "dataList[id=2021121].levelList[level=4].name": {
       "pl": "Dziura",
       "kr_sha256": "bdf45aec9d9cea46cc2fabed2c23c3aa0bd92adca0c1ca071b71cba929c51433",
-      "en_sha256": "07e7305c53404dc1f5780fd802a6c69f837bbadd142d5f67f4f1109f16ffaa73",
-      "origin": "ai"
+      "en_sha256": "07e7305c53404dc1f5780fd802a6c69f837bbadd142d5f67f4f1109f16ffaa73"
     }
   }
 }

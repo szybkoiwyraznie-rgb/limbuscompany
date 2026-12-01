@@ -7,10 +7,9 @@
       "origin": "ai"
     },
     "dataList[id=9014201].name": {
-      "pl": "Awaryjna Pożyczka Czasu",
+      "pl": "Pilna pożyczka czasu",
       "kr_sha256": "f528b3af5f14b6ee78faaf8003247103eb7653e03b5a2d14e0d5c4595bfb9439",
-      "en_sha256": "8ce5343d4bd0af97c1035d29cafe7ee89405792da585c39b5df81977d757db41",
-      "origin": "ai"
+      "en_sha256": "8ce5343d4bd0af97c1035d29cafe7ee89405792da585c39b5df81977d757db41"
     },
     "dataList[id=9014202].desc": {
       "pl": "na koniec tury, jeżeli HP wynosi od 16% do 20%, natychmiast przywraca 60% Maks. HP i dochodzi do siebie z Przełamania. (maks. 1 raz)",
@@ -19,10 +18,9 @@
       "origin": "ai"
     },
     "dataList[id=9014202].name": {
-      "pl": "Złoty Czas I",
+      "pl": "Złota godzina I",
       "kr_sha256": "9c87a049c65156d94f6071e2b23cd1b31c952907d7c2fff471c2a657dfeed15e",
-      "en_sha256": "9f2955a83f510d1d3bf5e990d0a2f5db5af194eaa1a0acffe94560beafcff4ac",
-      "origin": "ai"
+      "en_sha256": "9f2955a83f510d1d3bf5e990d0a2f5db5af194eaa1a0acffe94560beafcff4ac"
     },
     "dataList[id=9014203].desc": {
       "pl": "po uaktywnieniu Złotego Czasu, zyskuje 2 [Vulnerable] na początku następnej tury",
@@ -31,10 +29,9 @@
       "origin": "ai"
     },
     "dataList[id=9014203].name": {
-      "pl": "Odrzut Czasu I",
+      "pl": "Odrzut czasu I",
       "kr_sha256": "8d5463bb3e916ba13b1760a40156e92a0ebfefb2a6ed277be828b3d92db665c6",
-      "en_sha256": "61ed770468760a0e75cdc363b7699b317e83f83cb29c28656f38541dfc043072",
-      "origin": "ai"
+      "en_sha256": "61ed770468760a0e75cdc363b7699b317e83f83cb29c28656f38541dfc043072"
     },
     "dataList[id=9014204].desc": {
       "pl": "na początku tury, jeżeli ta jednostka nie ma [TimeRentalTwo], zyskuje +5 Licznika Wstrząsu",
@@ -43,10 +40,9 @@
       "origin": "ai"
     },
     "dataList[id=9014204].name": {
-      "pl": "Gotowość do Pożyczenia Czasu",
+      "pl": "Gotowość do pożyczki czasu",
       "kr_sha256": "a494217edabb38fb2d326618eab46809621034a59d37cff1f2aca8b8d062f7f8",
-      "en_sha256": "36bbdab079c5e03de57b3f856f455ec7c91dc235cab6a9329327e7a9b155375c",
-      "origin": "ai"
+      "en_sha256": "36bbdab079c5e03de57b3f856f455ec7c91dc235cab6a9329327e7a9b155375c"
     },
     "dataList[id=9014301].desc": {
       "pl": "na koniec tury, jeżeli HP wynosi od 10% do 20%, natychmiast przywraca 80% Maks. HP i dochodzi do siebie z Przełamania. (maks. 1 raz)",
@@ -55,10 +51,9 @@
       "origin": "ai"
     },
     "dataList[id=9014301].name": {
-      "pl": "Złoty Czas II",
+      "pl": "Złota godzina II",
       "kr_sha256": "9d8574b69de977c95d7944db0621f0148df124a3ab4c6abe5a8648b1c680f96b",
-      "en_sha256": "0a53af0cb52cf0158fbb3f74a7be214cbad517b4354cc272c686bdc20163b41c",
-      "origin": "ai"
+      "en_sha256": "0a53af0cb52cf0158fbb3f74a7be214cbad517b4354cc272c686bdc20163b41c"
     },
     "dataList[id=9014302].desc": {
       "pl": "po uaktywnieniu Złotego Czasu, zyskuje 3 [Vulnerable] na początku następnej tury",
@@ -67,10 +62,9 @@
       "origin": "ai"
     },
     "dataList[id=9014302].name": {
-      "pl": "Odrzut Czasu II",
+      "pl": "Odrzut czasu II",
       "kr_sha256": "e0b720cbb93a44349ce56ef973a3e531ab98b6c9662eb3d9727b7f39f317e7ec",
-      "en_sha256": "63b517be7eb04756f64a9ba73ead9948d8cd8f084025a16c50c4e4a781b817c6",
-      "origin": "ai"
+      "en_sha256": "63b517be7eb04756f64a9ba73ead9948d8cd8f084025a16c50c4e4a781b817c6"
     },
     "dataList[id=9014303].desc": {
       "pl": "na początku walki: zyskuje +4 Licznika [TimeRentalTwo]",
@@ -79,10 +73,9 @@
       "origin": "ai"
     },
     "dataList[id=9014303].name": {
-      "pl": "Wypożyczony Czas",
+      "pl": "Pożyczony czas",
       "kr_sha256": "95171872520fb873df76db5551918f8e3c53e234543704204f5afdcc25f4c280",
-      "en_sha256": "f02a901f1eb249eb6e8403a1041d1c00f2e793c0b443d5021234c5a353da3461",
-      "origin": "ai"
+      "en_sha256": "f02a901f1eb249eb6e8403a1041d1c00f2e793c0b443d5021234c5a353da3461"
     },
     "dataList[id=9101701].desc": {
       "pl": "jeżeli cel staje się Przełamany od ataku tej jednostki lub [VibrationExplosion], wszyscy sojusznicy przywracają 10 Poczytalności",
@@ -91,10 +84,9 @@
       "origin": "ai"
     },
     "dataList[id=9101701].name": {
-      "pl": "Wspólne Osiągnięcie",
+      "pl": "Wspólne osiągnięcie",
       "kr_sha256": "a61f7b0b6a3a8564d322fa3c0f9a03fe0c24d42636011aa7e36f710cda82850d",
-      "en_sha256": "9082b2b81b38baf299672d887fc7f87ff4539ba32c0db7fe3e361058d0868c24",
-      "origin": "ai"
+      "en_sha256": "9082b2b81b38baf299672d887fc7f87ff4539ba32c0db7fe3e361058d0868c24"
     }
   }
 }

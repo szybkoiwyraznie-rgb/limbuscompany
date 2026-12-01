@@ -6,10 +6,10 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 ### Etap 3-2 · Kontrola
 
-- **Fala 1:** Chuligan Liczący Liczby ×2 (poz. 16); Ostry Chuligan ×1 (poz. 16); Chuligan z Wielkim Łbem ×1 (poz. 16)
-- **Fala 2:** Chuligan Liczący Liczby ×1 (poz. 16); Ostry Chuligan ×1 (poz. 16); Wygłodniały Chuligan ×1 (poz. 16); Chuligan z Wielkim Łbem ×1 (poz. 16)
+- **Fala 1:** Zbir-rachmistrz ×2 (poz. 16); Bystry zbir ×1 (poz. 16); Herszt zbirów ×1 (poz. 16)
+- **Fala 2:** Zbir-rachmistrz ×1 (poz. 16); Bystry zbir ×1 (poz. 16); Wygłodniały zbir ×1 (poz. 16); Herszt zbirów ×1 (poz. 16)
 
-#### Chuligan Liczący Liczby
+#### Zbir-rachmistrz
 
 *Wystąpienia w tej części: ×3 w 1 spotkaniu (poz. 16).*
 
@@ -29,13 +29,13 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Opis:* Zwykły Wróg
 
-##### Umiejętność: Nieudolna Rąbanka
+##### Umiejętność: Nieporadne cięcie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          3 |         +3 |      1 |    1 |
 
-#### Ostry Chuligan
+#### Bystry zbir
 
 *Wystąpienia w tej części: ×2 w 1 spotkaniu (poz. 16).*
 
@@ -55,13 +55,13 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Opis:* Zwykły Wróg
 
-##### Umiejętność: Skolcone Pchnięcie
+##### Umiejętność: Niezgrabne dźgnięcie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Kłucie |          2 |         +5 |      1 |    1 |
 
-#### Chuligan z Wielkim Łbem
+#### Herszt zbirów
 
 *Wystąpienia w tej części: ×2 w 1 spotkaniu (poz. 16).*
 
@@ -81,13 +81,13 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Opis:* Zwykły Wróg
 
-##### Umiejętność: Obuch (×3)
+##### Umiejętność: Okładanie (×3)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Obuch |          3 |         +2 |      2 |    1 |
 
-##### Umiejętność: Ciężki Cios
+##### Umiejętność: Ciężkie uderzenie
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
@@ -99,7 +99,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Neutral | obrona: blok |          4 |         +2 |      1 |    1 |
 
-#### Wygłodniały Chuligan
+#### Wygłodniały zbir
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 16).*
 
@@ -119,7 +119,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Opis:* Zwykły Wróg
 
-##### Umiejętność: Słabiutkie Uderzenie
+##### Umiejętność: Słaby cios
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
@@ -127,9 +127,9 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 ### Etap 3-4 · Tabu
 
-- **Fala 1:** Spokojny Strażnik Punktu Kontrolnego K Corp. ×2 (poz. 20); Cichy Strażnik Punktu Kontrolnego K Corp. ×2 (poz. 20); Spokojny Strażnik Punktu Kontrolnego K Corp. ×1 (poz. 20) (wsparcie); Cichy Strażnik Punktu Kontrolnego K Corp. ×1 (poz. 20) (wsparcie); Spokojny Strażnik Punktu Kontrolnego K Corp. ×1 (poz. 20) (wsparcie); Cichy Strażnik Punktu Kontrolnego K Corp. ×1 (poz. 20) (wsparcie)
+- **Fala 1:** Spokojny ochroniarz punktu kontrolnego K Corp. ×2 (poz. 20); Milczący ochroniarz punktu kontrolnego K Corp. ×2 (poz. 20); Spokojny ochroniarz punktu kontrolnego K Corp. ×1 (poz. 20) (wsparcie); Milczący ochroniarz punktu kontrolnego K Corp. ×1 (poz. 20) (wsparcie); Spokojny ochroniarz punktu kontrolnego K Corp. ×1 (poz. 20) (wsparcie); Milczący ochroniarz punktu kontrolnego K Corp. ×1 (poz. 20) (wsparcie)
 
-#### Spokojny Strażnik Punktu Kontrolnego K Corp.
+#### Spokojny ochroniarz punktu kontrolnego K Corp.
 
 *Wystąpienia w tej części: ×10 w 3 spotkaniach (poz. 18, 19, 20) · też jako wsparcie.*
 
@@ -155,19 +155,19 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Obuch |          3 |         +2 |      3 |    1 |
 
-##### Umiejętność: Stłumienie
+##### Umiejętność: Pacyfikacja
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Obuch |          5 |         +8 |      1 |    1 |
 
-##### Umiejętność: Aktywacja Pocisków HP
+##### Umiejętność: Aktywacja pocisków HP
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Neutral | obrona: blok |         10 |        +10 |      1 |    1 |
 
-##### Umiejętność: Unieszkodliwienie Celu
+##### Umiejętność: Obezwładnienie celu
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
@@ -178,7 +178,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 - **Pociski HP** — na początku tury przywraca 15 HP
 przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
-#### Cichy Strażnik Punktu Kontrolnego K Corp.
+#### Milczący ochroniarz punktu kontrolnego K Corp.
 
 *Wystąpienia w tej części: ×10 w 3 spotkaniach (poz. 18, 19, 20) · też jako wsparcie.*
 
@@ -198,7 +198,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 *Opis:* Zwykły Wróg
 
-##### Umiejętność: Stłumienie (×3)
+##### Umiejętność: Pacyfikacja (×3)
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
@@ -210,13 +210,13 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Obuch |          3 |         +2 |      3 |    1 |
 
-##### Umiejętność: Aktywacja Pocisków HP
+##### Umiejętność: Aktywacja pocisków HP
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Neutral | obrona: blok |         10 |        +10 |      1 |    1 |
 
-##### Umiejętność: Unieszkodliwienie Celu
+##### Umiejętność: Obezwładnienie celu
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
@@ -229,11 +229,11 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 ### Etap 3-5 · Tabu 2
 
-- **Fala 1:** Spokojny Strażnik Punktu Kontrolnego K Corp. ×2 (poz. 18); Cichy Strażnik Punktu Kontrolnego K Corp. ×2 (poz. 18); Spokojny Strażnik Punktu Kontrolnego K Corp. ×1 (poz. 18) (wsparcie); Cichy Strażnik Punktu Kontrolnego K Corp. ×1 (poz. 18) (wsparcie); Prostolinijny Strażnik Punktu Kontrolnego K Corp. ×1 (poz. 18) (wsparcie); Solidny Strażnik Punktu Kontrolnego K Corp. ×1 (poz. 18) (wsparcie)
+- **Fala 1:** Spokojny ochroniarz punktu kontrolnego K Corp. ×2 (poz. 18); Milczący ochroniarz punktu kontrolnego K Corp. ×2 (poz. 18); Spokojny ochroniarz punktu kontrolnego K Corp. ×1 (poz. 18) (wsparcie); Milczący ochroniarz punktu kontrolnego K Corp. ×1 (poz. 18) (wsparcie); Niewzruszony ochroniarz punktu kontrolnego K Corp. ×1 (poz. 18) (wsparcie); Niezawodny ochroniarz punktu kontrolnego K Corp. ×1 (poz. 18) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Spokojny Strażnik Punktu Kontrolnego K Corp., Cichy Strażnik Punktu Kontrolnego K Corp..*
+*Opis przy wcześniejszym spotkaniu: Spokojny ochroniarz punktu kontrolnego K Corp., Milczący ochroniarz punktu kontrolnego K Corp..*
 
-#### Prostolinijny Strażnik Punktu Kontrolnego K Corp.
+#### Niewzruszony ochroniarz punktu kontrolnego K Corp.
 
 *Wystąpienia w tej części: ×3 w 2 spotkaniach (poz. 18, 19) · też jako wsparcie.*
 
@@ -253,13 +253,13 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 *Opis:* Zwykły Wróg
 
-##### Umiejętność: Aktywacja Pocisków HP (×3)
+##### Umiejętność: Aktywacja pocisków HP (×3)
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Neutral | obrona: blok |         10 |        +10 |      1 |    1 |
 
-##### Umiejętność: Defend
+##### Umiejętność: Osłona
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
@@ -276,7 +276,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 - **Pociski HP** — na początku tury przywraca 15 HP
 przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
-#### Solidny Strażnik Punktu Kontrolnego K Corp.
+#### Niezawodny ochroniarz punktu kontrolnego K Corp.
 
 *Wystąpienia w tej części: ×3 w 2 spotkaniach (poz. 18, 19) · też jako wsparcie.*
 
@@ -296,19 +296,19 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 *Opis:* Zwykły Wróg
 
-##### Umiejętność: Aktywacja Pocisków HP (×2)
+##### Umiejętność: Aktywacja pocisków HP (×2)
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Neutral | obrona: blok |         10 |        +10 |      1 |    1 |
 
-##### Umiejętność: Powstrzymanie (×2)
+##### Umiejętność: Zapora (×2)
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Obuch |          6 |         +2 |      2 |    1 |
 
-##### Umiejętność: Unieszkodliwienie Celu
+##### Umiejętność: Obezwładnienie celu
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
@@ -321,15 +321,15 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 ### Etap 3-6 · Pociski HP
 
-- **Fala 1:** Spokojny Strażnik Punktu Kontrolnego K Corp. ×2 (poz. 19); Cichy Strażnik Punktu Kontrolnego K Corp. ×1 (poz. 19); Prostolinijny Strażnik Punktu Kontrolnego K Corp. ×1 (poz. 19); Solidny Strażnik Punktu Kontrolnego K Corp. ×1 (poz. 19); Spokojny Strażnik Punktu Kontrolnego K Corp. ×1 (poz. 19) (wsparcie); Cichy Strażnik Punktu Kontrolnego K Corp. ×1 (poz. 19) (wsparcie); Cichy Strażnik Punktu Kontrolnego K Corp. ×1 (poz. 19) (wsparcie); Prostolinijny Strażnik Punktu Kontrolnego K Corp. ×1 (poz. 19) (wsparcie); Solidny Strażnik Punktu Kontrolnego K Corp. ×1 (poz. 19) (wsparcie)
+- **Fala 1:** Spokojny ochroniarz punktu kontrolnego K Corp. ×2 (poz. 19); Milczący ochroniarz punktu kontrolnego K Corp. ×1 (poz. 19); Niewzruszony ochroniarz punktu kontrolnego K Corp. ×1 (poz. 19); Niezawodny ochroniarz punktu kontrolnego K Corp. ×1 (poz. 19); Spokojny ochroniarz punktu kontrolnego K Corp. ×1 (poz. 19) (wsparcie); Milczący ochroniarz punktu kontrolnego K Corp. ×1 (poz. 19) (wsparcie); Milczący ochroniarz punktu kontrolnego K Corp. ×1 (poz. 19) (wsparcie); Niewzruszony ochroniarz punktu kontrolnego K Corp. ×1 (poz. 19) (wsparcie); Niezawodny ochroniarz punktu kontrolnego K Corp. ×1 (poz. 19) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Spokojny Strażnik Punktu Kontrolnego K Corp., Cichy Strażnik Punktu Kontrolnego K Corp., Prostolinijny Strażnik Punktu Kontrolnego K Corp., Solidny Strażnik Punktu Kontrolnego K Corp..*
+*Opis przy wcześniejszym spotkaniu: Spokojny ochroniarz punktu kontrolnego K Corp., Milczący ochroniarz punktu kontrolnego K Corp., Niewzruszony ochroniarz punktu kontrolnego K Corp., Niezawodny ochroniarz punktu kontrolnego K Corp..*
 
 ### Etap 3-10 · Inkwizytorzy
 
-- **Fala 1:** Hołdujący Inkwizytor N Corp. ×3 (poz. 22); Hołdujący Inkwizytor N Corp. ×1 (poz. 22) (wsparcie); Hołdujący Inkwizytor N Corp. ×1 (poz. 22) (wsparcie); Hołdujący Inkwizytor N Corp. ×1 (poz. 22) (wsparcie)
+- **Fala 1:** Usłużny Inkwizytor N Corp. ×3 (poz. 22); Usłużny Inkwizytor N Corp. ×1 (poz. 22) (wsparcie); Usłużny Inkwizytor N Corp. ×1 (poz. 22) (wsparcie); Usłużny Inkwizytor N Corp. ×1 (poz. 22) (wsparcie)
 
-#### Hołdujący Inkwizytor N Corp.
+#### Usłużny Inkwizytor N Corp.
 
 *Wystąpienia w tej części: ×36 w 16 spotkaniach (poz. 20, 21, 22, 23, 24, 25, 26, 27) · też jako wsparcie.*
 
@@ -355,13 +355,13 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Kłucie |          2 |         +3 |      3 |    1 |
 
-##### Umiejętność: Gwoździowanie (×2)
+##### Umiejętność: Przybijanie gwoździem (×2)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Kłucie |          4 |         +3 |      2 |    1 |
 
-##### Umiejętność: Inkwizycja
+##### Umiejętność: Sąd nad herezją
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
@@ -369,16 +369,16 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Szlachetna Jest Twa Ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
+- **Szlachetna to ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
 
 ### Etap 3-11 · Inkwizytorzy 2
 
-- **Fala 1:** Hołdujący Inkwizytor N Corp. ×3 (poz. 20)
-- **Fala 2:** Hołdujący Inkwizytor N Corp. ×2 (poz. 20); Uległy Inkwizytor N Corp. ×2 (poz. 20)
+- **Fala 1:** Usłużny Inkwizytor N Corp. ×3 (poz. 20)
+- **Fala 2:** Usłużny Inkwizytor N Corp. ×2 (poz. 20); Posłuszny Inkwizytor N Corp. ×2 (poz. 20)
 
-*Opis przy wcześniejszym spotkaniu: Hołdujący Inkwizytor N Corp..*
+*Opis przy wcześniejszym spotkaniu: Usłużny Inkwizytor N Corp..*
 
-#### Uległy Inkwizytor N Corp.
+#### Posłuszny Inkwizytor N Corp.
 
 *Wystąpienia w tej części: ×28 w 16 spotkaniach (poz. 20, 21, 22, 23, 24, 25, 26, 27) · też jako wsparcie.*
 
@@ -404,13 +404,13 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Obuch |          4 |         +2 |      2 |    1 |
 
-##### Umiejętność: Młotowanie (×2)
+##### Umiejętność: Młotkowanie (×2)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Obuch |          4 |         +8 |      1 |    1 |
 
-##### Umiejętność: Inkwizycja
+##### Umiejętność: Sąd nad herezją
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
@@ -418,15 +418,15 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Szlachetna Jest Twa Ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
+- **Szlachetna to ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
 
 ### Etap 3-12 · Inkwizytorzy 3
 
-- **Fala 1:** Hołdujący Inkwizytor N Corp. ×2 (poz. 21); Uległy Inkwizytor N Corp. ×2 (poz. 21); Hołdujący Inkwizytor N Corp. ×1 (poz. 21) (wsparcie); Uległy Inkwizytor N Corp. ×1 (poz. 21) (wsparcie); Służący Inkwizytor N Corp. ×1 (poz. 21) (wsparcie); Hołdujący Inkwizytor N Corp. ×1 (poz. 21) (wsparcie); Uległy Inkwizytor N Corp. ×1 (poz. 21) (wsparcie)
+- **Fala 1:** Usłużny Inkwizytor N Corp. ×2 (poz. 21); Posłuszny Inkwizytor N Corp. ×2 (poz. 21); Usłużny Inkwizytor N Corp. ×1 (poz. 21) (wsparcie); Posłuszny Inkwizytor N Corp. ×1 (poz. 21) (wsparcie); Oddany Inkwizytor N Corp. ×1 (poz. 21) (wsparcie); Usłużny Inkwizytor N Corp. ×1 (poz. 21) (wsparcie); Posłuszny Inkwizytor N Corp. ×1 (poz. 21) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Hołdujący Inkwizytor N Corp., Uległy Inkwizytor N Corp..*
+*Opis przy wcześniejszym spotkaniu: Usłużny Inkwizytor N Corp., Posłuszny Inkwizytor N Corp..*
 
-#### Służący Inkwizytor N Corp.
+#### Oddany Inkwizytor N Corp.
 
 *Wystąpienia w tej części: ×47 w 21 spotkaniach (poz. 21, 23, 24, 25, 26, 27, 28) · też jako wsparcie.*
 
@@ -446,19 +446,19 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 *Opis:* Zwykły Wróg
 
-##### Umiejętność: Gwoździowanie (×2)
+##### Umiejętność: Przybijanie gwoździem (×2)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Kłucie |          4 |         +3 |      2 |    1 |
 
-##### Umiejętność: Młotowanie (×2)
+##### Umiejętność: Młotkowanie (×2)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Obuch |          4 |         +8 |      1 |    1 |
 
-##### Umiejętność: Inkwizycja
+##### Umiejętność: Sąd nad herezją
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
@@ -466,15 +466,15 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Szlachetna Jest Twa Ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
+- **Szlachetna to ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
 
 ### Etap 3-13 · Święta noc
 
-- **Fala 1:** Hołdujący Inkwizytor N Corp. ×2 (poz. 22); Uległy Inkwizytor N Corp. ×2 (poz. 22); Hołdujący Inkwizytor N Corp. ×1 (poz. 22) (wsparcie); Uległy Inkwizytor N Corp. ×1 (poz. 22) (wsparcie); Torturujący Inkwizytor N Corp. ×1 (poz. 22) (wsparcie); Przesłuchujący Inkwizytor N Corp. ×1 (poz. 22) (wsparcie); Obsesyjny Inkwizytor N Corp. ×1 (poz. 22) (wsparcie); Najwyższej Radości Inkwizytor N Corp. ×1 (poz. 22) (wsparcie); Guido Wytrwały ×1 (poz. 22) (wsparcie)
+- **Fala 1:** Usłużny Inkwizytor N Corp. ×2 (poz. 22); Posłuszny Inkwizytor N Corp. ×2 (poz. 22); Usłużny Inkwizytor N Corp. ×1 (poz. 22) (wsparcie); Posłuszny Inkwizytor N Corp. ×1 (poz. 22) (wsparcie); Inkwizytor-oprawca N Corp. ×1 (poz. 22) (wsparcie); Inkwizytor N Corp. biegły w przesłuchaniach ×1 (poz. 22) (wsparcie); Opętany obsesją Inkwizytor N Corp. ×1 (poz. 22) (wsparcie); Rozradowany Inkwizytor N Corp. ×1 (poz. 22) (wsparcie); Guido Wytrwały ×1 (poz. 22) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Hołdujący Inkwizytor N Corp., Uległy Inkwizytor N Corp..*
+*Opis przy wcześniejszym spotkaniu: Usłużny Inkwizytor N Corp., Posłuszny Inkwizytor N Corp..*
 
-#### Torturujący Inkwizytor N Corp.
+#### Inkwizytor-oprawca N Corp.
 
 *Wystąpienia w tej części: ×15 w 13 spotkaniach (poz. 22, 24, 25, 26, 27, 28) · też jako wsparcie.*
 
@@ -494,25 +494,25 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 *Opis:* Zwykły Wróg
 
-##### Umiejętność: Surowe Gwoździowanie (×2)
+##### Umiejętność: Brutalne przybijanie (×2)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Kłucie |          3 |         +3 |      3 |    1 |
 
-##### Umiejętność: Ośmielasz Się! (×2)
+##### Umiejętność: Jak śmiesz! (×2)
 
 | Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | obrona: kontra |          3 |         +8 |      1 |    1 |
 
-##### Umiejętność: Agresywne Kazanie
+##### Umiejętność: Napastliwe kazanie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |          4 |         +3 |      2 |    1 |
 
-##### Umiejętność: Bezwzględna Inkwizycja
+##### Umiejętność: Brutalny sąd nad herezją
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
@@ -520,10 +520,10 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Szlachetna Jest Twa Ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
-- **Radość Egzekucji** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
+- **Szlachetna to ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
+- **Radość egzekucji** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
 
-#### Przesłuchujący Inkwizytor N Corp.
+#### Inkwizytor N Corp. biegły w przesłuchaniach
 
 *Wystąpienia w tej części: ×15 w 12 spotkaniach (poz. 22, 24, 25, 26, 27, 28) · też jako wsparcie.*
 
@@ -543,25 +543,25 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 *Opis:* Zwykły Wróg
 
-##### Umiejętność: Zamaszyste Młotowanie (×2)
+##### Umiejętność: Zawzięte młotkowanie (×2)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Obuch |          2 |         +5 |      2 |    1 |
 
-##### Umiejętność: Ośmielasz Się! (×2)
+##### Umiejętność: Jak śmiesz! (×2)
 
 | Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | obrona: kontra |          3 |         +8 |      1 |    1 |
 
-##### Umiejętność: Przytłaczające Kazanie
+##### Umiejętność: Przytłaczające kazanie
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          5 |         +9 |      1 |    1 |
 
-##### Umiejętność: Bezwzględna Inkwizycja
+##### Umiejętność: Brutalny sąd nad herezją
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
@@ -569,10 +569,10 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Szlachetna Jest Twa Ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
-- **Radość Egzekucji** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
+- **Szlachetna to ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
+- **Radość egzekucji** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
 
-#### Obsesyjny Inkwizytor N Corp.
+#### Opętany obsesją Inkwizytor N Corp.
 
 *Wystąpienia w tej części: ×20 w 13 spotkaniach (poz. 22, 24, 25, 26, 27, 28) · też jako wsparcie.*
 
@@ -592,13 +592,13 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 *Opis:* Zwykły Wróg
 
-##### Umiejętność: Przebijający Gwóźdź (×2)
+##### Umiejętność: Przebijający gwóźdź (×2)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Kłucie |          3 |         +8 |      1 |    1 |
 
-##### Umiejętność: Twarda Wiara (×2)
+##### Umiejętność: Twarda wiara (×2)
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -610,7 +610,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |          4 |         +5 |      2 |    1 |
 
-##### Umiejętność: Masywna Inkwizycja
+##### Umiejętność: Ciężki sąd nad herezją
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
@@ -618,10 +618,10 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Szlachetna Jest Twa Ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
-- **Radość Egzekucji** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
+- **Szlachetna to ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
+- **Radość egzekucji** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
 
-#### Najwyższej Radości Inkwizytor N Corp.
+#### Rozradowany Inkwizytor N Corp.
 
 *Wystąpienia w tej części: ×21 w 14 spotkaniach (poz. 22, 24, 25, 26, 27, 28) · też jako wsparcie.*
 
@@ -641,13 +641,13 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 *Opis:* Zwykły Wróg
 
-##### Umiejętność: Panujący Młot (×2)
+##### Umiejętność: Młot władzy (×2)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Obuch |          4 |         +6 |      1 |    1 |
 
-##### Umiejętność: Twarda Wiara (×2)
+##### Umiejętność: Twarda wiara (×2)
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -659,7 +659,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          4 |         +5 |      2 |    1 |
 
-##### Umiejętność: Masywna Inkwizycja
+##### Umiejętność: Ciężki sąd nad herezją
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
@@ -667,8 +667,8 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Szlachetna Jest Twa Ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
-- **Radość Egzekucji** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
+- **Szlachetna to ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
+- **Radość egzekucji** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
 
 #### Guido Wytrwały
 
@@ -690,31 +690,31 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 *Opis:* Zwykły Wróg
 
-##### Umiejętność: Wbicie Gwoździ (×3)
+##### Umiejętność: Wbicie kołka (×3)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Kłucie |          5 |         +1 |      3 |    1 |
 
-##### Umiejętność: Pchnięcie (×2)
+##### Umiejętność: Wbicie (×2)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Kłucie |          4 |         +3 |      2 |    1 |
 
-##### Umiejętność: Niezłomna Wiara (×2)
+##### Umiejętność: Niezłomna wiara (×2)
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Neutral | obrona: blok |         12 |         +4 |      1 |    1 |
 
-##### Umiejętność: Młoty, Słuchajcie Mnie…!
+##### Umiejętność: Młoty moje…!
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |          4 |         +6 |      1 |    1 |
 
-##### Umiejętność: Zostajesz Oczyszczony z Grzechu
+##### Umiejętność: Obmywam cię z grzechów
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
@@ -722,31 +722,31 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Szlachetna Jest Twa Ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
-- **Radość Egzekucji** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
-- **Młot Dzierżącej** — gdy ta jednostka żyje, sojusznicy przywracają 10 Poczytalności na początku tury
+- **Szlachetna to ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
+- **Radość egzekucji** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
+- **Młot Dzierżącego** — gdy ta jednostka żyje, sojusznicy przywracają 10 Poczytalności na początku tury
 gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
-- **Będziesz Kuł** — jeżeli ta jednostka ma Fanatyzm, zadaje +50% obrażeń.
+- **Będziesz kuć** — jeżeli ta jednostka ma Fanatyzm, zadaje +50% obrażeń.
 
 ### Etap 3-14 · Święta noc 2
 
-- **Fala 1:** Hołdujący Inkwizytor N Corp. ×2 (poz. 25); Uległy Inkwizytor N Corp. ×2 (poz. 25); Hołdujący Inkwizytor N Corp. ×1 (poz. 25) (wsparcie); Uległy Inkwizytor N Corp. ×1 (poz. 25) (wsparcie); Torturujący Inkwizytor N Corp. ×1 (poz. 25) (wsparcie); Przesłuchujący Inkwizytor N Corp. ×1 (poz. 25) (wsparcie)
+- **Fala 1:** Usłużny Inkwizytor N Corp. ×2 (poz. 25); Posłuszny Inkwizytor N Corp. ×2 (poz. 25); Usłużny Inkwizytor N Corp. ×1 (poz. 25) (wsparcie); Posłuszny Inkwizytor N Corp. ×1 (poz. 25) (wsparcie); Inkwizytor-oprawca N Corp. ×1 (poz. 25) (wsparcie); Inkwizytor N Corp. biegły w przesłuchaniach ×1 (poz. 25) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Hołdujący Inkwizytor N Corp., Uległy Inkwizytor N Corp., Torturujący Inkwizytor N Corp., Przesłuchujący Inkwizytor N Corp..*
+*Opis przy wcześniejszym spotkaniu: Usłużny Inkwizytor N Corp., Posłuszny Inkwizytor N Corp., Inkwizytor-oprawca N Corp., Inkwizytor N Corp. biegły w przesłuchaniach.*
 
 ### Etap 3-15 · Oczyszczenie
 
-- **Fala 1:** Hołdujący Inkwizytor N Corp. ×2 (poz. 23); Uległy Inkwizytor N Corp. ×2 (poz. 23)
+- **Fala 1:** Usłużny Inkwizytor N Corp. ×2 (poz. 23); Posłuszny Inkwizytor N Corp. ×2 (poz. 23)
 
-*Opis przy wcześniejszym spotkaniu: Hołdujący Inkwizytor N Corp., Uległy Inkwizytor N Corp..*
+*Opis przy wcześniejszym spotkaniu: Usłużny Inkwizytor N Corp., Posłuszny Inkwizytor N Corp..*
 
 ### Etap 3-16 · Odwaga
 
-- **Fala 1:** Służący Inkwizytor N Corp. ×2 (poz. 24); Torturujący Inkwizytor N Corp. ×1 (poz. 24); Przesłuchujący Inkwizytor N Corp. ×1 (poz. 24); Torturujący Inkwizytor N Corp. ×1 (poz. 24) (wsparcie); Przesłuchujący Inkwizytor N Corp. ×1 (poz. 24) (wsparcie); Sadystyczny Inkwizytor N Corp. ×1 (poz. 24) (wsparcie); Obsesyjny Inkwizytor N Corp. ×1 (poz. 24) (wsparcie); Najwyższej Radości Inkwizytor N Corp. ×1 (poz. 24) (wsparcie)
+- **Fala 1:** Oddany Inkwizytor N Corp. ×2 (poz. 24); Inkwizytor-oprawca N Corp. ×1 (poz. 24); Inkwizytor N Corp. biegły w przesłuchaniach ×1 (poz. 24); Inkwizytor-oprawca N Corp. ×1 (poz. 24) (wsparcie); Inkwizytor N Corp. biegły w przesłuchaniach ×1 (poz. 24) (wsparcie); Inkwizytor-sadysta N Corp. ×1 (poz. 24) (wsparcie); Opętany obsesją Inkwizytor N Corp. ×1 (poz. 24) (wsparcie); Rozradowany Inkwizytor N Corp. ×1 (poz. 24) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Służący Inkwizytor N Corp., Torturujący Inkwizytor N Corp., Przesłuchujący Inkwizytor N Corp., Obsesyjny Inkwizytor N Corp., Najwyższej Radości Inkwizytor N Corp..*
+*Opis przy wcześniejszym spotkaniu: Oddany Inkwizytor N Corp., Inkwizytor-oprawca N Corp., Inkwizytor N Corp. biegły w przesłuchaniach, Opętany obsesją Inkwizytor N Corp., Rozradowany Inkwizytor N Corp..*
 
-#### Sadystyczny Inkwizytor N Corp.
+#### Inkwizytor-sadysta N Corp.
 
 *Wystąpienia w tej części: ×37 w 19 spotkaniach (poz. 24, 25, 26, 27, 28) · też jako wsparcie.*
 
@@ -766,25 +766,25 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 
 *Opis:* Zwykły Wróg
 
-##### Umiejętność: Surowe Gwoździowanie (×2)
+##### Umiejętność: Brutalne przybijanie (×2)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Kłucie |          3 |         +3 |      3 |    1 |
 
-##### Umiejętność: Zamaszyste Młotowanie (×2)
+##### Umiejętność: Zawzięte młotkowanie (×2)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Obuch |          2 |         +5 |      2 |    1 |
 
-##### Umiejętność: Przytłaczające Kazanie
+##### Umiejętność: Przytłaczające kazanie
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          5 |         +9 |      1 |    1 |
 
-##### Umiejętność: Bezwzględna Inkwizycja
+##### Umiejętność: Brutalny sąd nad herezją
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
@@ -792,14 +792,14 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 
 **Pasywki:**
 
-- **Szlachetna Jest Twa Ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
-- **Radość Egzekucji** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
+- **Szlachetna to ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
+- **Radość egzekucji** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
 
 ### Etap 3-17 · Pożoga
 
-- **Fala 1:** Służący Inkwizytor N Corp. ×2 (poz. 25); Torturujący Inkwizytor N Corp. ×1 (poz. 25); Przesłuchujący Inkwizytor N Corp. ×1 (poz. 25); Służący Inkwizytor N Corp. ×1 (poz. 25) (wsparcie); Torturujący Inkwizytor N Corp. ×1 (poz. 25) (wsparcie); Przesłuchujący Inkwizytor N Corp. ×1 (poz. 25) (wsparcie); Obsesyjny Inkwizytor N Corp. ×1 (poz. 25) (wsparcie); Najwyższej Radości Inkwizytor N Corp. ×1 (poz. 25) (wsparcie); Sadystyczny Inkwizytor N Corp. ×2 (poz. 25) (wsparcie); Obsesyjny Inkwizytor N Corp. ×1 (poz. 25) (wsparcie); Najwyższej Radości Inkwizytor N Corp. ×1 (poz. 25) (wsparcie); Nieustraszony Inkwizytor N Corp. ×1 (poz. 25) (wsparcie)
+- **Fala 1:** Oddany Inkwizytor N Corp. ×2 (poz. 25); Inkwizytor-oprawca N Corp. ×1 (poz. 25); Inkwizytor N Corp. biegły w przesłuchaniach ×1 (poz. 25); Oddany Inkwizytor N Corp. ×1 (poz. 25) (wsparcie); Inkwizytor-oprawca N Corp. ×1 (poz. 25) (wsparcie); Inkwizytor N Corp. biegły w przesłuchaniach ×1 (poz. 25) (wsparcie); Opętany obsesją Inkwizytor N Corp. ×1 (poz. 25) (wsparcie); Rozradowany Inkwizytor N Corp. ×1 (poz. 25) (wsparcie); Inkwizytor-sadysta N Corp. ×2 (poz. 25) (wsparcie); Opętany obsesją Inkwizytor N Corp. ×1 (poz. 25) (wsparcie); Rozradowany Inkwizytor N Corp. ×1 (poz. 25) (wsparcie); Nieustraszony Inkwizytor N Corp. ×1 (poz. 25) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Służący Inkwizytor N Corp., Torturujący Inkwizytor N Corp., Przesłuchujący Inkwizytor N Corp., Obsesyjny Inkwizytor N Corp., Najwyższej Radości Inkwizytor N Corp., Sadystyczny Inkwizytor N Corp..*
+*Opis przy wcześniejszym spotkaniu: Oddany Inkwizytor N Corp., Inkwizytor-oprawca N Corp., Inkwizytor N Corp. biegły w przesłuchaniach, Opętany obsesją Inkwizytor N Corp., Rozradowany Inkwizytor N Corp., Inkwizytor-sadysta N Corp..*
 
 #### Nieustraszony Inkwizytor N Corp.
 
@@ -821,13 +821,13 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 
 *Opis:* Zwykły Wróg
 
-##### Umiejętność: Przebijający Gwóźdź (×2)
+##### Umiejętność: Przebijający gwóźdź (×2)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Kłucie |          3 |         +8 |      1 |    1 |
 
-##### Umiejętność: Panujący Młot (×2)
+##### Umiejętność: Młot władzy (×2)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
@@ -839,7 +839,7 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |          4 |         +5 |      2 |    1 |
 
-##### Umiejętność: Masywna Inkwizycja
+##### Umiejętność: Ciężki sąd nad herezją
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
@@ -847,14 +847,14 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 
 **Pasywki:**
 
-- **Szlachetna Jest Twa Ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
-- **Radość Egzekucji** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
+- **Szlachetna to ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
+- **Radość egzekucji** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
 
 ### Etap 3-18 · Pożoga 2
 
-- **Fala 1:** Hołdujący Inkwizytor N Corp. ×1 (poz. 27); Uległy Inkwizytor N Corp. ×1 (poz. 27); Torturujący Inkwizytor N Corp. ×1 (poz. 27); Przesłuchujący Inkwizytor N Corp. ×1 (poz. 27); Sadystyczny Inkwizytor N Corp. ×1 (poz. 27) (wsparcie); Obsesyjny Inkwizytor N Corp. ×1 (poz. 27) (wsparcie); Najwyższej Radości Inkwizytor N Corp. ×1 (poz. 27) (wsparcie); Przesłuchujący Inkwizytor N Corp. ×1 (poz. 27) (wsparcie); Obsesyjny Inkwizytor N Corp. ×1 (poz. 27) (wsparcie); Najwyższej Radości Inkwizytor N Corp. ×1 (poz. 27) (wsparcie); Guido Wytrwały (wariant 2) ×1 (poz. 27) (wsparcie)
+- **Fala 1:** Usłużny Inkwizytor N Corp. ×1 (poz. 27); Posłuszny Inkwizytor N Corp. ×1 (poz. 27); Inkwizytor-oprawca N Corp. ×1 (poz. 27); Inkwizytor N Corp. biegły w przesłuchaniach ×1 (poz. 27); Inkwizytor-sadysta N Corp. ×1 (poz. 27) (wsparcie); Opętany obsesją Inkwizytor N Corp. ×1 (poz. 27) (wsparcie); Rozradowany Inkwizytor N Corp. ×1 (poz. 27) (wsparcie); Inkwizytor N Corp. biegły w przesłuchaniach ×1 (poz. 27) (wsparcie); Opętany obsesją Inkwizytor N Corp. ×1 (poz. 27) (wsparcie); Rozradowany Inkwizytor N Corp. ×1 (poz. 27) (wsparcie); Guido Wytrwały (wariant 2) ×1 (poz. 27) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Hołdujący Inkwizytor N Corp., Uległy Inkwizytor N Corp., Torturujący Inkwizytor N Corp., Przesłuchujący Inkwizytor N Corp., Sadystyczny Inkwizytor N Corp., Obsesyjny Inkwizytor N Corp., Najwyższej Radości Inkwizytor N Corp..*
+*Opis przy wcześniejszym spotkaniu: Usłużny Inkwizytor N Corp., Posłuszny Inkwizytor N Corp., Inkwizytor-oprawca N Corp., Inkwizytor N Corp. biegły w przesłuchaniach, Inkwizytor-sadysta N Corp., Opętany obsesją Inkwizytor N Corp., Rozradowany Inkwizytor N Corp..*
 
 #### Guido Wytrwały (wariant 2)
 
@@ -876,49 +876,49 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 
 *Opis:* Zwykły Wróg
 
-##### Umiejętność: Wbicie Gwoździ (×3)
+##### Umiejętność: Wbicie kołka (×3)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Kłucie |          5 |         +1 |      3 |    1 |
 
-##### Umiejętność: Pchnięcie (×2)
+##### Umiejętność: Wbicie (×2)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Kłucie |          4 |         +5 |      2 |    1 |
 
-##### Umiejętność: Niezłomna Wiara (×2)
+##### Umiejętność: Niezłomna wiara (×2)
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Neutral | obrona: blok |         12 |         +4 |      1 |    1 |
 
-##### Umiejętność: Głupota...!
+##### Umiejętność: Głupota…!
 
 | Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | obrona: kontra |          8 |         −4 |      1 |    1 |
 
-##### Umiejętność: Młoty, Słuchajcie Mnie…!
+##### Umiejętność: Młoty moje…!
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |          4 |         +6 |      1 |    1 |
 
-##### Umiejętność: Wielkie Dzieło Zostanie Spełnione…!
+##### Umiejętność: Wypełnijcie wielkie dzieło…!
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |          4 |         +6 |      1 |    1 |
 
-##### Umiejętność: Oczyść Się… z Grzechu!
+##### Umiejętność: Zostańcie… obmyci z grzechu!
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Obuch |          5 |         +5 |      2 |    1 |
 
-##### Umiejętność: Zagłada Heretyków
+##### Umiejętność: Zagłada heretyków
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -926,32 +926,32 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 
 **Pasywki:**
 
-- **Szlachetna Jest Twa Ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
-- **Radość Egzekucji** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
-- **Młot Dzierżącej** — gdy ta jednostka żyje, sojusznicy przywracają 10 Poczytalności na początku tury
+- **Szlachetna to ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
+- **Radość egzekucji** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
+- **Młot Dzierżącego** — gdy ta jednostka żyje, sojusznicy przywracają 10 Poczytalności na początku tury
 gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
-- **Będziesz Kuł** — jeżeli ta jednostka ma Fanatyzm, zadaje +50% obrażeń.
-- **Upór** — gdy HP spadnie poniżej 50%, w następnej turze usuwa wszystkie negatywne efekty statusowe, a następnie co turę zyskuje 4 Fanatyzmu, 1 Wzrost Mocy Ataku i 1 Wzrost Mocy Obrony.
+- **Będziesz kuć** — jeżeli ta jednostka ma Fanatyzm, zadaje +50% obrażeń.
+- **Zawziętość** — gdy HP spadnie poniżej 50%, w następnej turze usuwa wszystkie negatywne efekty statusowe, a następnie co turę zyskuje 4 Fanatyzmu, 1 Wzrost Mocy Ataku i 1 Wzrost Mocy Obrony.
 
 ### Etap 3-19 · Zły sen
 
-- **Fala 1:** Służący Inkwizytor N Corp. ×3 (poz. 25); Sadystyczny Inkwizytor N Corp. ×1 (poz. 25) (wsparcie); Sadystyczny Inkwizytor N Corp. ×1 (poz. 25) (wsparcie); Sadystyczny Inkwizytor N Corp. ×1 (poz. 25) (wsparcie)
+- **Fala 1:** Oddany Inkwizytor N Corp. ×3 (poz. 25); Inkwizytor-sadysta N Corp. ×1 (poz. 25) (wsparcie); Inkwizytor-sadysta N Corp. ×1 (poz. 25) (wsparcie); Inkwizytor-sadysta N Corp. ×1 (poz. 25) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Służący Inkwizytor N Corp., Sadystyczny Inkwizytor N Corp..*
+*Opis przy wcześniejszym spotkaniu: Oddany Inkwizytor N Corp., Inkwizytor-sadysta N Corp..*
 
 ### Etap 3-20 · Podziemny korytarz
 
-- **Fala 1:** Służący Inkwizytor N Corp. ×2 (poz. 26); Przesłuchujący Inkwizytor N Corp. ×1 (poz. 26); Torturujący Inkwizytor N Corp. ×1 (poz. 26)
-- **Fala 2:** Sadystyczny Inkwizytor N Corp. ×2 (poz. 26); Obsesyjny Inkwizytor N Corp. ×1 (poz. 26); Najwyższej Radości Inkwizytor N Corp. ×1 (poz. 26)
+- **Fala 1:** Oddany Inkwizytor N Corp. ×2 (poz. 26); Inkwizytor N Corp. biegły w przesłuchaniach ×1 (poz. 26); Inkwizytor-oprawca N Corp. ×1 (poz. 26)
+- **Fala 2:** Inkwizytor-sadysta N Corp. ×2 (poz. 26); Opętany obsesją Inkwizytor N Corp. ×1 (poz. 26); Rozradowany Inkwizytor N Corp. ×1 (poz. 26)
 
-*Opis przy wcześniejszym spotkaniu: Służący Inkwizytor N Corp., Przesłuchujący Inkwizytor N Corp., Torturujący Inkwizytor N Corp., Sadystyczny Inkwizytor N Corp., Obsesyjny Inkwizytor N Corp., Najwyższej Radości Inkwizytor N Corp..*
+*Opis przy wcześniejszym spotkaniu: Oddany Inkwizytor N Corp., Inkwizytor N Corp. biegły w przesłuchaniach, Inkwizytor-oprawca N Corp., Inkwizytor-sadysta N Corp., Opętany obsesją Inkwizytor N Corp., Rozradowany Inkwizytor N Corp..*
 
 ### Etap 3-21 · Podziemny korytarz 2
 
-- **Fala 1:** Przesłuchujący Inkwizytor N Corp. ×1 (poz. 25); Torturujący Inkwizytor N Corp. ×1 (poz. 27); Sadystyczny Inkwizytor N Corp. ×3 (poz. 27)
-- **Fala 2:** Obsesyjny Inkwizytor N Corp. ×2 (poz. 27); Najwyższej Radości Inkwizytor N Corp. ×2 (poz. 27); Nieustraszony Inkwizytor N Corp. ×1 (poz. 27)
+- **Fala 1:** Inkwizytor N Corp. biegły w przesłuchaniach ×1 (poz. 25); Inkwizytor-oprawca N Corp. ×1 (poz. 27); Inkwizytor-sadysta N Corp. ×3 (poz. 27)
+- **Fala 2:** Opętany obsesją Inkwizytor N Corp. ×2 (poz. 27); Rozradowany Inkwizytor N Corp. ×2 (poz. 27); Nieustraszony Inkwizytor N Corp. ×1 (poz. 27)
 
-*Opis przy wcześniejszym spotkaniu: Przesłuchujący Inkwizytor N Corp., Torturujący Inkwizytor N Corp., Sadystyczny Inkwizytor N Corp., Obsesyjny Inkwizytor N Corp., Najwyższej Radości Inkwizytor N Corp., Nieustraszony Inkwizytor N Corp..*
+*Opis przy wcześniejszym spotkaniu: Inkwizytor N Corp. biegły w przesłuchaniach, Inkwizytor-oprawca N Corp., Inkwizytor-sadysta N Corp., Opętany obsesją Inkwizytor N Corp., Rozradowany Inkwizytor N Corp., Nieustraszony Inkwizytor N Corp..*
 
 ### Etap 3-22 · Filia K-02
 
@@ -961,9 +961,9 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 
 **Spotkanie 1 · Walka z Anomalią** (piętro 1, sektor 1) — *Wejście do piwnicy*
 
-- **Fala 1:** Peccatulum Gniewu ×2 (poz. 23); Peccatulum Pychy ×1 (poz. 23)
+- **Fala 1:** Peccatulum Irae ×2 (poz. 23); Peccatulum Superbiae ×1 (poz. 23)
 
-#### Peccatulum Gniewu
+#### Peccatulum Irae
 
 *Wystąpienia w tej części: ×13 w 8 spotkaniach (poz. 23, 24, 25, 26, 28).*
 
@@ -990,19 +990,19 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 
 *Opis:* Część
 
-##### Umiejętność: Wypalanie (×3)
+##### Umiejętność: Przypalanie (×3)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Kłucie |          1 |         +3 |      2 |    1 |
 
-##### Umiejętność: Wybuchowy Gniew
+##### Umiejętność: Wybuchowy gniew
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Kłucie |          1 |        +10 |      1 |    1 |
 
-#### Peccatulum Pychy
+#### Peccatulum Superbiae
 
 *Wystąpienia w tej części: ×13 w 9 spotkaniach (poz. 23, 24, 25, 26, 28) · też jako wsparcie.*
 
@@ -1029,13 +1029,13 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 
 *Opis:* Część
 
-##### Umiejętność: Grinding
+##### Umiejętność: Mielenie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          3 |         +4 |      1 |    1 |
 
-##### Umiejętność: Dumne Miażdżenie
+##### Umiejętność: Pyszne zmiażdżenie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -1043,11 +1043,11 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 
 **Spotkanie 2 · Walka z Anomalią** (piętro 1, sektor 1) — *Wejście do piwnicy*
 
-- **Fala 1:** Peccatulum Gniewu ×1 (poz. 23); Peccatulum Żądzy ×1 (poz. 23); Peccatulum Pychy ×1 (poz. 23)
+- **Fala 1:** Peccatulum Irae ×1 (poz. 23); Peccatulum Luxuriae ×1 (poz. 23); Peccatulum Superbiae ×1 (poz. 23)
 
-*Opis przy wcześniejszym spotkaniu: Peccatulum Gniewu, Peccatulum Pychy.*
+*Opis przy wcześniejszym spotkaniu: Peccatulum Irae, Peccatulum Superbiae.*
 
-#### Peccatulum Żądzy
+#### Peccatulum Luxuriae
 
 *Wystąpienia w tej części: ×19 w 12 spotkaniach (poz. 23, 24, 25, 26, 28, 29) · też jako wsparcie.*
 
@@ -1074,13 +1074,13 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 
 *Opis:* Część
 
-##### Umiejętność: Ściągnięcie
+##### Umiejętność: Rąbnięcie z góry
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          1 |         +8 |      1 |    1 |
 
-##### Umiejętność: Przebijające Pożądanie
+##### Umiejętność: Przeszywająca żądza
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -1088,9 +1088,9 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 
 **Spotkanie 3 · Walka** (piętro 1, sektor 1) — *Wejście do piwnicy*
 
-- **Fala 1:** Hołdujący Inkwizytor N Corp. ×1 (poz. 23); Uległy Inkwizytor N Corp. ×1 (poz. 23); Służący Inkwizytor N Corp. ×1 (poz. 23)
+- **Fala 1:** Usłużny Inkwizytor N Corp. ×1 (poz. 23); Posłuszny Inkwizytor N Corp. ×1 (poz. 23); Oddany Inkwizytor N Corp. ×1 (poz. 23)
 
-*Opis przy wcześniejszym spotkaniu: Hołdujący Inkwizytor N Corp., Uległy Inkwizytor N Corp., Służący Inkwizytor N Corp..*
+*Opis przy wcześniejszym spotkaniu: Usłużny Inkwizytor N Corp., Posłuszny Inkwizytor N Corp., Oddany Inkwizytor N Corp..*
 
 **Wydarzenie · Stary Pokój z Mechanizmem Zegarowym** (piętro 1, sektor 2; ścieżka 1 z 3) — *Maszynownia*
 
@@ -1151,21 +1151,21 @@ Grzesznicy i ja prędko ewakuowaliśmy pokój, lecz nie bez szkód.
 
 **Spotkanie 4 · Walka** (piętro 1, sektor 2; ścieżka 2 z 3) — *Maszynownia*
 
-- **Fala 1:** Hołdujący Inkwizytor N Corp. ×1 (poz. 24); Uległy Inkwizytor N Corp. ×1 (poz. 24); Służący Inkwizytor N Corp. ×2 (poz. 24)
+- **Fala 1:** Usłużny Inkwizytor N Corp. ×1 (poz. 24); Posłuszny Inkwizytor N Corp. ×1 (poz. 24); Oddany Inkwizytor N Corp. ×2 (poz. 24)
 
-*Opis przy wcześniejszym spotkaniu: Hołdujący Inkwizytor N Corp., Uległy Inkwizytor N Corp., Służący Inkwizytor N Corp..*
+*Opis przy wcześniejszym spotkaniu: Usłużny Inkwizytor N Corp., Posłuszny Inkwizytor N Corp., Oddany Inkwizytor N Corp..*
 
 **Spotkanie 5 · Walka z Anomalią** (piętro 1, sektor 2; ścieżka 3 z 3) — *Maszynownia*
 
-- **Fala 1:** Peccatulum Gniewu ×2 (poz. 23); Peccatulum Żądzy ×1 (poz. 23)
+- **Fala 1:** Peccatulum Irae ×2 (poz. 23); Peccatulum Luxuriae ×1 (poz. 23)
 
-*Opis przy wcześniejszym spotkaniu: Peccatulum Gniewu, Peccatulum Żądzy.*
+*Opis przy wcześniejszym spotkaniu: Peccatulum Irae, Peccatulum Luxuriae.*
 
 **Spotkanie 6 · Walka z Anomalią** (piętro 1, sektor 3) — *Strefa izolacji*
 
-- **Fala 1:** Peccatulum Żądzy ×2 (poz. 24); Peccatulum Pychy ×1 (poz. 24)
+- **Fala 1:** Peccatulum Luxuriae ×2 (poz. 24); Peccatulum Superbiae ×1 (poz. 24)
 
-*Opis przy wcześniejszym spotkaniu: Peccatulum Żądzy, Peccatulum Pychy.*
+*Opis przy wcześniejszym spotkaniu: Peccatulum Luxuriae, Peccatulum Superbiae.*
 
 **Wydarzenie · Pierwsza Brama** (piętro 1, sektor 3) — *Brama 1*
 
@@ -1192,11 +1192,11 @@ Rozbijamy ich na wprost.
 
 *Walka po tym wyborze:*
 
-- **Fala 1:** Hołdujący Inkwizytor N Corp. ×1 (poz. 25); Uległy Inkwizytor N Corp. ×1 (poz. 25); Służący Inkwizytor N Corp. ×1 (poz. 25)
-- **Fala 2:** Przesłuchujący Inkwizytor N Corp. ×1 (poz. 25); Torturujący Inkwizytor N Corp. ×1 (poz. 25); Hołdujący Inkwizytor N Corp. ×1 (poz. 25); Uległy Inkwizytor N Corp. ×1 (poz. 25)
-- **Fala 3:** Nieustraszony Inkwizytor N Corp. ×2 (poz. 25); Sadystyczny Inkwizytor N Corp. ×2 (poz. 25)
+- **Fala 1:** Usłużny Inkwizytor N Corp. ×1 (poz. 25); Posłuszny Inkwizytor N Corp. ×1 (poz. 25); Oddany Inkwizytor N Corp. ×1 (poz. 25)
+- **Fala 2:** Inkwizytor N Corp. biegły w przesłuchaniach ×1 (poz. 25); Inkwizytor-oprawca N Corp. ×1 (poz. 25); Usłużny Inkwizytor N Corp. ×1 (poz. 25); Posłuszny Inkwizytor N Corp. ×1 (poz. 25)
+- **Fala 3:** Nieustraszony Inkwizytor N Corp. ×2 (poz. 25); Inkwizytor-sadysta N Corp. ×2 (poz. 25)
 
-*Opis przy wcześniejszym spotkaniu: Hołdujący Inkwizytor N Corp., Uległy Inkwizytor N Corp., Służący Inkwizytor N Corp., Przesłuchujący Inkwizytor N Corp., Torturujący Inkwizytor N Corp., Nieustraszony Inkwizytor N Corp., Sadystyczny Inkwizytor N Corp..*
+*Opis przy wcześniejszym spotkaniu: Usłużny Inkwizytor N Corp., Posłuszny Inkwizytor N Corp., Oddany Inkwizytor N Corp., Inkwizytor N Corp. biegły w przesłuchaniach, Inkwizytor-oprawca N Corp., Nieustraszony Inkwizytor N Corp., Inkwizytor-sadysta N Corp..*
 
 **Pierwsza Brama — ciąg dalszy** *(po wyborze „Uderzamy od tyłu.”)*
 
@@ -1217,10 +1217,10 @@ Gdy pokonamy nadchodzących, będzie można przejść.
 
 *Walka po sukcesie:*
 
-- **Fala 1:** Hołdujący Inkwizytor N Corp. ×1 (poz. 25); Uległy Inkwizytor N Corp. ×1 (poz. 25); Torturujący Inkwizytor N Corp. ×1 (poz. 25); Przesłuchujący Inkwizytor N Corp. ×1 (poz. 25)
-- **Fala 2:** Nieustraszony Inkwizytor N Corp. ×2 (poz. 25); Sadystyczny Inkwizytor N Corp. ×2 (poz. 25)
+- **Fala 1:** Usłużny Inkwizytor N Corp. ×1 (poz. 25); Posłuszny Inkwizytor N Corp. ×1 (poz. 25); Inkwizytor-oprawca N Corp. ×1 (poz. 25); Inkwizytor N Corp. biegły w przesłuchaniach ×1 (poz. 25)
+- **Fala 2:** Nieustraszony Inkwizytor N Corp. ×2 (poz. 25); Inkwizytor-sadysta N Corp. ×2 (poz. 25)
 
-*Opis przy wcześniejszym spotkaniu: Hołdujący Inkwizytor N Corp., Uległy Inkwizytor N Corp., Torturujący Inkwizytor N Corp., Przesłuchujący Inkwizytor N Corp., Nieustraszony Inkwizytor N Corp., Sadystyczny Inkwizytor N Corp..*
+*Opis przy wcześniejszym spotkaniu: Usłużny Inkwizytor N Corp., Posłuszny Inkwizytor N Corp., Inkwizytor-oprawca N Corp., Inkwizytor N Corp. biegły w przesłuchaniach, Nieustraszony Inkwizytor N Corp., Inkwizytor-sadysta N Corp..*
 
 *Porażka:* Grzesznik powoli wszedł w las.  
 Niebawem przy bramie wybuchło zamieszanie.
@@ -1235,11 +1235,11 @@ Niebawem przy bramie wybuchło zamieszanie.
 
 *Walka po porażce:*
 
-- **Fala 1:** Hołdujący Inkwizytor N Corp. ×1 (poz. 25); Uległy Inkwizytor N Corp. ×1 (poz. 25); Służący Inkwizytor N Corp. ×1 (poz. 25)
-- **Fala 2:** Przesłuchujący Inkwizytor N Corp. ×1 (poz. 25); Torturujący Inkwizytor N Corp. ×1 (poz. 25); Hołdujący Inkwizytor N Corp. ×1 (poz. 25); Uległy Inkwizytor N Corp. ×1 (poz. 25)
-- **Fala 3:** Nieustraszony Inkwizytor N Corp. ×2 (poz. 25); Sadystyczny Inkwizytor N Corp. ×2 (poz. 25)
+- **Fala 1:** Usłużny Inkwizytor N Corp. ×1 (poz. 25); Posłuszny Inkwizytor N Corp. ×1 (poz. 25); Oddany Inkwizytor N Corp. ×1 (poz. 25)
+- **Fala 2:** Inkwizytor N Corp. biegły w przesłuchaniach ×1 (poz. 25); Inkwizytor-oprawca N Corp. ×1 (poz. 25); Usłużny Inkwizytor N Corp. ×1 (poz. 25); Posłuszny Inkwizytor N Corp. ×1 (poz. 25)
+- **Fala 3:** Nieustraszony Inkwizytor N Corp. ×2 (poz. 25); Inkwizytor-sadysta N Corp. ×2 (poz. 25)
 
-*Opis przy wcześniejszym spotkaniu: Hołdujący Inkwizytor N Corp., Uległy Inkwizytor N Corp., Służący Inkwizytor N Corp., Przesłuchujący Inkwizytor N Corp., Torturujący Inkwizytor N Corp., Nieustraszony Inkwizytor N Corp., Sadystyczny Inkwizytor N Corp..*
+*Opis przy wcześniejszym spotkaniu: Usłużny Inkwizytor N Corp., Posłuszny Inkwizytor N Corp., Oddany Inkwizytor N Corp., Inkwizytor N Corp. biegły w przesłuchaniach, Inkwizytor-oprawca N Corp., Nieustraszony Inkwizytor N Corp., Inkwizytor-sadysta N Corp..*
 
 **Pierwsza Brama — ciąg dalszy** *(po wyborze „Zwracamy ich uwagę.”)*
 
@@ -1270,9 +1270,9 @@ Gdy ogarniemy pozostałych Inkwizytorów, będzie można przejść.
 
 *Walka po sukcesie:*
 
-- **Fala 1:** Nieustraszony Inkwizytor N Corp. ×2 (poz. 25); Sadystyczny Inkwizytor N Corp. ×2 (poz. 25)
+- **Fala 1:** Nieustraszony Inkwizytor N Corp. ×2 (poz. 25); Inkwizytor-sadysta N Corp. ×2 (poz. 25)
 
-*Opis przy wcześniejszym spotkaniu: Nieustraszony Inkwizytor N Corp., Sadystyczny Inkwizytor N Corp..*
+*Opis przy wcześniejszym spotkaniu: Nieustraszony Inkwizytor N Corp., Inkwizytor-sadysta N Corp..*
 
 *Porażka:* Grzesznik przystąpił do wykonania planu.
 
@@ -1285,11 +1285,11 @@ Nie ma wyjścia. Trzeba przebić się wprost.
 
 *Walka po porażce:*
 
-- **Fala 1:** Hołdujący Inkwizytor N Corp. ×1 (poz. 25); Uległy Inkwizytor N Corp. ×1 (poz. 25); Służący Inkwizytor N Corp. ×1 (poz. 25)
-- **Fala 2:** Przesłuchujący Inkwizytor N Corp. ×1 (poz. 25); Torturujący Inkwizytor N Corp. ×1 (poz. 25); Hołdujący Inkwizytor N Corp. ×1 (poz. 25); Uległy Inkwizytor N Corp. ×1 (poz. 25)
-- **Fala 3:** Nieustraszony Inkwizytor N Corp. ×2 (poz. 25); Sadystyczny Inkwizytor N Corp. ×2 (poz. 25)
+- **Fala 1:** Usłużny Inkwizytor N Corp. ×1 (poz. 25); Posłuszny Inkwizytor N Corp. ×1 (poz. 25); Oddany Inkwizytor N Corp. ×1 (poz. 25)
+- **Fala 2:** Inkwizytor N Corp. biegły w przesłuchaniach ×1 (poz. 25); Inkwizytor-oprawca N Corp. ×1 (poz. 25); Usłużny Inkwizytor N Corp. ×1 (poz. 25); Posłuszny Inkwizytor N Corp. ×1 (poz. 25)
+- **Fala 3:** Nieustraszony Inkwizytor N Corp. ×2 (poz. 25); Inkwizytor-sadysta N Corp. ×2 (poz. 25)
 
-*Opis przy wcześniejszym spotkaniu: Hołdujący Inkwizytor N Corp., Uległy Inkwizytor N Corp., Służący Inkwizytor N Corp., Przesłuchujący Inkwizytor N Corp., Torturujący Inkwizytor N Corp., Nieustraszony Inkwizytor N Corp., Sadystyczny Inkwizytor N Corp..*
+*Opis przy wcześniejszym spotkaniu: Usłużny Inkwizytor N Corp., Posłuszny Inkwizytor N Corp., Oddany Inkwizytor N Corp., Inkwizytor N Corp. biegły w przesłuchaniach, Inkwizytor-oprawca N Corp., Nieustraszony Inkwizytor N Corp., Inkwizytor-sadysta N Corp..*
 
 **Wydarzenie · Przed Zapieczętowanymi Drzwiami** (piętro 1, sektor 3) — *Zamknięte drzwi*
 
@@ -1383,9 +1383,9 @@ Z żalem nie pozostało nic innego, jak opuścić pokój.
 
 **Spotkanie 7 · Walka z Anomalią** (piętro 1, sektor 3) — *Zapomniany korytarz*
 
-- **Fala 1:** Inkwizytor Idący Naprzód ×1 (poz. 24); Inkwizytor Mający Wszystko ×1 (poz. 24)
+- **Fala 1:** Prący naprzód Inkwizytor ×1 (poz. 24); Inkwizytor, w Którym Jest Wszystko ×1 (poz. 24)
 
-#### Inkwizytor Idący Naprzód
+#### Prący naprzód Inkwizytor
 
 *Wystąpienia w tej części: ×6 w 4 spotkaniach (poz. 24, 26).*
 
@@ -1399,7 +1399,7 @@ Z żalem nie pozostało nic innego, jak opuścić pokój.
 
 **Części (anatomia):**
 
-##### Prawe Ramię
+##### Prawe ramię
 
 | Parametr          | Wartość                                                                                                                                                          |
 | ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -1411,25 +1411,25 @@ Z żalem nie pozostało nic innego, jak opuścić pokój.
 
 *Opis:* Część
 
-##### Umiejętność: Dziwne Oczy
+##### Umiejętność: Upiorne oczy
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          4 |         −1 |      2 |    1 |
 
-##### Umiejętność: Niedoskonała Imitacja
+##### Umiejętność: Nieudolne naśladownictwo
 
 | Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | obrona: kontra |          4 |         +6 |      1 |    1 |
 
-##### Umiejętność: Poprawa Skorupy
+##### Umiejętność: Poprawienie skorupy
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |          3 |        +10 |      1 |    1 |
 
-##### Umiejętność: Wybuch Kości
+##### Umiejętność: Wybuch kości
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -1437,13 +1437,13 @@ Z żalem nie pozostało nic innego, jak opuścić pokój.
 
 **Pasywki:**
 
-- **Pulsujące Ramiona** — na początku tury zyskuje Wzrost Mocy Ataku i Ochrony w liczbie równej Licznikowi Instynktów.
-- **Uszkodzone Ramiona** — traci 1 Instynkt za każdym razem, gdy jednostka otrzyma obrażenia od ataków.
-- **Regenerująca się Skorupa** — na koniec tury, jeżeli jednostka nie otrzymała obrażeń od ataków w tej turze, przywraca 5% HP i zyskuje 1 Instynkt.
-- **Obłąkane Oczy** — zachowanie zależy od Licznika Instynktów.
+- **Pulsujące ramiona** — na początku tury zyskuje Wzrost Mocy Ataku i Ochrony w liczbie równej Licznikowi Instynktów.
+- **Okaleczone ramiona** — traci 1 Instynkt za każdym razem, gdy jednostka otrzyma obrażenia od ataków.
+- **Odrastająca skorupa** — na koniec tury, jeżeli jednostka nie otrzymała obrażeń od ataków w tej turze, przywraca 5% HP i zyskuje 1 Instynkt.
+- **Oczy pełne szału** — zachowanie zależy od Licznika Instynktów.
 przy 4+ Instynktach używa umiejętności agresywnych, a przy 3 lub mniej — defensywnych.
 
-#### Inkwizytor Mający Wszystko
+#### Inkwizytor, w Którym Jest Wszystko
 
 *Wystąpienia w tej części: ×6 w 5 spotkaniach (poz. 24, 25, 26, 29).*
 
@@ -1469,25 +1469,25 @@ przy 4+ Instynktach używa umiejętności agresywnych, a przy 3 lub mniej — de
 
 *Opis:* Część
 
-##### Umiejętność: Dziwne Oczy
+##### Umiejętność: Upiorne oczy
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          4 |         −1 |      2 |    1 |
 
-##### Umiejętność: Niedoskonała Imitacja
+##### Umiejętność: Nieudolne naśladownictwo
 
 | Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | obrona: kontra |          4 |         +6 |      1 |    1 |
 
-##### Umiejętność: Poprawa Skorupy
+##### Umiejętność: Poprawienie skorupy
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |          3 |        +10 |      1 |    1 |
 
-##### Umiejętność: Wybuch Kości
+##### Umiejętność: Wybuch kości
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -1495,23 +1495,23 @@ przy 4+ Instynktach używa umiejętności agresywnych, a przy 3 lub mniej — de
 
 **Pasywki:**
 
-- **Pulsujące Ramiona** — na początku tury zyskuje Wzrost Mocy Ataku i Ochrony w liczbie równej Licznikowi Instynktów.
-- **Uszkodzone Ramiona** — traci 1 Instynkt za każdym razem, gdy jednostka otrzyma obrażenia od ataków.
-- **Regenerująca się Skorupa** — na koniec tury, jeżeli jednostka nie otrzymała obrażeń od ataków w tej turze, przywraca 5% HP i zyskuje 1 Instynkt.
-- **Obłąkane Oczy** — zachowanie zależy od Licznika Instynktów.
+- **Pulsujące ramiona** — na początku tury zyskuje Wzrost Mocy Ataku i Ochrony w liczbie równej Licznikowi Instynktów.
+- **Okaleczone ramiona** — traci 1 Instynkt za każdym razem, gdy jednostka otrzyma obrażenia od ataków.
+- **Odrastająca skorupa** — na koniec tury, jeżeli jednostka nie otrzymała obrażeń od ataków w tej turze, przywraca 5% HP i zyskuje 1 Instynkt.
+- **Oczy pełne szału** — zachowanie zależy od Licznika Instynktów.
 przy 4+ Instynktach używa umiejętności agresywnych, a przy 3 lub mniej — defensywnych.
 
 **Spotkanie 8 · Walka z Anomalią** (piętro 1, sektor 4) — *Strefa więzienna*
 
-- **Fala 1:** Peccatulum Żądzy ×1 (poz. 24); Peccatulum Pychy ×2 (poz. 24)
+- **Fala 1:** Peccatulum Luxuriae ×1 (poz. 24); Peccatulum Superbiae ×2 (poz. 24)
 
-*Opis przy wcześniejszym spotkaniu: Peccatulum Żądzy, Peccatulum Pychy.*
+*Opis przy wcześniejszym spotkaniu: Peccatulum Luxuriae, Peccatulum Superbiae.*
 
 **Spotkanie 9 · Walka z Anomalią** (piętro 1, sektor 5) — *Izolatki dla skorodowanych*
 
-- **Fala 1:** Pełzający Inkwizytor ×1 (poz. 24); Peccatulum Gniewu ×2 (poz. 24)
+- **Fala 1:** Pełzający Inkwizytor ×1 (poz. 24); Peccatulum Irae ×2 (poz. 24)
 
-*Opis przy wcześniejszym spotkaniu: Peccatulum Gniewu.*
+*Opis przy wcześniejszym spotkaniu: Peccatulum Irae.*
 
 #### Pełzający Inkwizytor
 
@@ -1540,19 +1540,19 @@ przy 4+ Instynktach używa umiejętności agresywnych, a przy 3 lub mniej — de
 
 *Opis:* Część
 
-##### Umiejętność: Clawing
+##### Umiejętność: Drapnięcie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          6 |         −3 |      1 |    1 |
 
-##### Umiejętność: Wypatrywanie
+##### Umiejętność: Czaty
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Neutral | obrona: unik |          1 |         +8 |      1 |    1 |
 
-##### Umiejętność: Ślepy Szturm
+##### Umiejętność: Ślepa szarża
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -1560,21 +1560,21 @@ przy 4+ Instynktach używa umiejętności agresywnych, a przy 3 lub mniej — de
 
 **Pasywki:**
 
-- **Spotęgowana Agresja** — gdy jednostka zostanie trafiona atakiem, zyskuje 1 Instynkt.
+- **Wzbierająca agresja** — gdy jednostka zostanie trafiona atakiem, zyskuje 1 Instynkt.
 jeżeli na koniec tury ma 4+ Instynktów, wchodzi w stan Szału.
 - **Szał** — w stanie Szału jednostka zyskuje 3 Wzrost Mocy Ataku i 3 Wrażliwości, zmienia wzór zachowania i nie zyskuje Instynktów przy trafieniach.
 
 **Spotkanie 10 · Trudna walka** (piętro 1, sektor 5) — *Ośrodek szkolenia elity*
 
-- **Fala 1:** Torturujący Inkwizytor N Corp. ×1 (poz. 24); Uległy Inkwizytor N Corp. ×1 (poz. 24); Służący Inkwizytor N Corp. ×1 (poz. 24)
+- **Fala 1:** Inkwizytor-oprawca N Corp. ×1 (poz. 24); Posłuszny Inkwizytor N Corp. ×1 (poz. 24); Oddany Inkwizytor N Corp. ×1 (poz. 24)
 
-*Opis przy wcześniejszym spotkaniu: Torturujący Inkwizytor N Corp., Uległy Inkwizytor N Corp., Służący Inkwizytor N Corp..*
+*Opis przy wcześniejszym spotkaniu: Inkwizytor-oprawca N Corp., Posłuszny Inkwizytor N Corp., Oddany Inkwizytor N Corp..*
 
 **Spotkanie 11 · Walka** (piętro 1, sektor 5) — *Strefa więzienna*
 
-- **Fala 1:** Hołdujący Inkwizytor N Corp. ×1 (poz. 24); Uległy Inkwizytor N Corp. ×1 (poz. 24); Służący Inkwizytor N Corp. ×2 (poz. 24)
+- **Fala 1:** Usłużny Inkwizytor N Corp. ×1 (poz. 24); Posłuszny Inkwizytor N Corp. ×1 (poz. 24); Oddany Inkwizytor N Corp. ×2 (poz. 24)
 
-*Opis przy wcześniejszym spotkaniu: Hołdujący Inkwizytor N Corp., Uległy Inkwizytor N Corp., Służący Inkwizytor N Corp..*
+*Opis przy wcześniejszym spotkaniu: Usłużny Inkwizytor N Corp., Posłuszny Inkwizytor N Corp., Oddany Inkwizytor N Corp..*
 
 **Wydarzenie · Pokój Pełen Skrzyń** (piętro 1, sektor 5) — *Stary magazyn*
 
@@ -1739,9 +1739,9 @@ Jeśli teraz przejmiemy inicjatywę, walka pójdzie o wiele łatwiej.
 
 *Walka po sukcesie:*
 
-- **Fala 1:** Obsesyjny Inkwizytor N Corp. ×2 (poz. 25); Najwyższej Radości Inkwizytor N Corp. ×2 (poz. 25)
+- **Fala 1:** Opętany obsesją Inkwizytor N Corp. ×2 (poz. 25); Rozradowany Inkwizytor N Corp. ×2 (poz. 25)
 
-*Opis przy wcześniejszym spotkaniu: Obsesyjny Inkwizytor N Corp., Najwyższej Radości Inkwizytor N Corp..*
+*Opis przy wcześniejszym spotkaniu: Opętany obsesją Inkwizytor N Corp., Rozradowany Inkwizytor N Corp..*
 
 *Porażka:* Poprosiłem Grzesznika, lecz…  
 Wygląda na to, że machnięcie olbrzymiego młota przerastało jego możliwości.
@@ -1751,15 +1751,15 @@ Nastawienie jest niekorzystne, ale walkę trzeba kontynuować.
 
 *Walka po porażce:*
 
-- **Fala 1:** Obsesyjny Inkwizytor N Corp. ×2 (poz. 25); Najwyższej Radości Inkwizytor N Corp. ×2 (poz. 25)
+- **Fala 1:** Opętany obsesją Inkwizytor N Corp. ×2 (poz. 25); Rozradowany Inkwizytor N Corp. ×2 (poz. 25)
 
-*Opis przy wcześniejszym spotkaniu: Obsesyjny Inkwizytor N Corp., Najwyższej Radości Inkwizytor N Corp..*
+*Opis przy wcześniejszym spotkaniu: Opętany obsesją Inkwizytor N Corp., Rozradowany Inkwizytor N Corp..*
 
 **Spotkanie 12 · Walka z bossem** (piętro 1, sektor 6) — *Strefa zamknięta*
 
-- **Fala 1:** Czteronoga Bestia ×2 (poz. 25)
+- **Fala 1:** Czworonożna Bestia ×2 (poz. 25)
 
-#### Czteronoga Bestia
+#### Czworonożna Bestia
 
 *Wystąpienia w tej części: ×5 w 4 spotkaniach (poz. 25, 27, 28).*
 
@@ -1786,31 +1786,31 @@ Nastawienie jest niekorzystne, ale walkę trzeba kontynuować.
 
 *Opis:* Część
 
-##### Umiejętność: Gwałtowne Drapanie
+##### Umiejętność: Dzikie drapanie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          3 |         +1 |      3 |    1 |
 
-##### Umiejętność: Wściekły Taran
+##### Umiejętność: Szaleńczy taran
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |          2 |         +4 |      2 |    1 |
 
-##### Umiejętność: Poszarpanie
+##### Umiejętność: Na strzępy
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |          3 |         +1 |      4 |    1 |
 
-##### Umiejętność: Wściekły Pościg
+##### Umiejętność: Wściekły pościg
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |         13 |        −10 |      1 |    1 |
 
-##### Umiejętność: Ostra Czujność
+##### Umiejętność: Wyostrzona czujność
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -1818,22 +1818,22 @@ Nastawienie jest niekorzystne, ale walkę trzeba kontynuować.
 
 **Pasywki:**
 
-- **Spotęgowana Agresja** — gdy jednostka zostanie trafiona atakiem, zyskuje 1 Instynkt.
+- **Wzbierająca agresja** — gdy jednostka zostanie trafiona atakiem, zyskuje 1 Instynkt.
 jeżeli na koniec tury ma 4+ Instynktów, wchodzi w stan Szału.
 - **Szał** — w stanie Szału jednostka zyskuje 3 Wzrost Mocy Ataku i 3 Wrażliwości, zmienia wzór zachowania i nie zyskuje Instynktów przy trafieniach.
-- **Migoczący Gniew** — przy mniej niż 50% HP wchodzi w stan Szału co turę.
+- **Falujący gniew** — przy mniej niż 50% HP wchodzi w stan Szału co turę.
 
 **Spotkanie 13 · Walka z Anomalią** (piętro 2, sektor 0) — *Korytarz podziemnego kościoła*
 
-- **Fala 1:** Peccatulum Gniewu ×2 (poz. 25); Peccatulum Żądzy ×1 (poz. 25)
+- **Fala 1:** Peccatulum Irae ×2 (poz. 25); Peccatulum Luxuriae ×1 (poz. 25)
 
-*Opis przy wcześniejszym spotkaniu: Peccatulum Gniewu, Peccatulum Żądzy.*
+*Opis przy wcześniejszym spotkaniu: Peccatulum Irae, Peccatulum Luxuriae.*
 
 **Spotkanie 14 · Walka** (piętro 2, sektor 0) — *Korytarz podziemnego kościoła*
 
-- **Fala 1:** Służący Inkwizytor N Corp. ×3 (poz. 26)
+- **Fala 1:** Oddany Inkwizytor N Corp. ×3 (poz. 26)
 
-*Opis przy wcześniejszym spotkaniu: Służący Inkwizytor N Corp..*
+*Opis przy wcześniejszym spotkaniu: Oddany Inkwizytor N Corp..*
 
 **Wydarzenie · Pamiątka Gnijącego Trupa** (piętro 2, sektor 1) — *Zamknięta modlitewnia*
 
@@ -1896,15 +1896,15 @@ Straciliśmy, a nic nie zyskaliśmy.
 
 **Spotkanie 15 · Walka z Anomalią** (piętro 2, sektor 1) — *Korytarz podziemnego kościoła*
 
-- **Fala 1:** Peccatulum Żądzy ×1 (poz. 25); Peccatulum Pychy ×2 (poz. 25)
+- **Fala 1:** Peccatulum Luxuriae ×1 (poz. 25); Peccatulum Superbiae ×2 (poz. 25)
 
-*Opis przy wcześniejszym spotkaniu: Peccatulum Żądzy, Peccatulum Pychy.*
+*Opis przy wcześniejszym spotkaniu: Peccatulum Luxuriae, Peccatulum Superbiae.*
 
 **Spotkanie 16 · Walka** (piętro 2, sektor 2) — *Zamknięta modlitewnia*
 
-- **Fala 1:** Hołdujący Inkwizytor N Corp. ×1 (poz. 26); Uległy Inkwizytor N Corp. ×1 (poz. 26); Sadystyczny Inkwizytor N Corp. ×1 (poz. 26)
+- **Fala 1:** Usłużny Inkwizytor N Corp. ×1 (poz. 26); Posłuszny Inkwizytor N Corp. ×1 (poz. 26); Inkwizytor-sadysta N Corp. ×1 (poz. 26)
 
-*Opis przy wcześniejszym spotkaniu: Hołdujący Inkwizytor N Corp., Uległy Inkwizytor N Corp., Sadystyczny Inkwizytor N Corp..*
+*Opis przy wcześniejszym spotkaniu: Usłużny Inkwizytor N Corp., Posłuszny Inkwizytor N Corp., Inkwizytor-sadysta N Corp..*
 
 **Wydarzenie · [Po. Mó. Ż. Mi. Po. Mó. Ż.]** (piętro 2, sektor 2) — *Komnata krzyków*
 
@@ -1954,9 +1954,9 @@ Uspokoiwszy nastroje, opuściliśmy pokój.
 
 *Walka po tym wyborze:*
 
-- **Fala 1:** Inkwizytor Mający Wszystko ×1 (poz. 26); Inkwizytor Idący Naprzód ×1 (poz. 26)
+- **Fala 1:** Inkwizytor, w Którym Jest Wszystko ×1 (poz. 26); Prący naprzód Inkwizytor ×1 (poz. 26)
 
-*Opis przy wcześniejszym spotkaniu: Inkwizytor Mający Wszystko, Inkwizytor Idący Naprzód.*
+*Opis przy wcześniejszym spotkaniu: Inkwizytor, w Którym Jest Wszystko, Prący naprzód Inkwizytor.*
 
 **Wybór 2:** Zostawiamy człowieka z protezami.
 
@@ -2019,9 +2019,9 @@ Na szczęście zdołaliśmy przejść, niezauważeni.
 
 *Walka po tym wyborze:*
 
-- **Fala 1:** Służący Inkwizytor N Corp. ×3 (poz. 27); Sadystyczny Inkwizytor N Corp. ×1 (poz. 27) (wsparcie); Służący Inkwizytor N Corp. ×1 (poz. 27) (wsparcie); Służący Inkwizytor N Corp. ×1 (poz. 27) (wsparcie); Obsesyjny Inkwizytor N Corp. ×1 (poz. 27) (wsparcie); Najwyższej Radości Inkwizytor N Corp. ×1 (poz. 27) (wsparcie)
+- **Fala 1:** Oddany Inkwizytor N Corp. ×3 (poz. 27); Inkwizytor-sadysta N Corp. ×1 (poz. 27) (wsparcie); Oddany Inkwizytor N Corp. ×1 (poz. 27) (wsparcie); Oddany Inkwizytor N Corp. ×1 (poz. 27) (wsparcie); Opętany obsesją Inkwizytor N Corp. ×1 (poz. 27) (wsparcie); Rozradowany Inkwizytor N Corp. ×1 (poz. 27) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Służący Inkwizytor N Corp., Sadystyczny Inkwizytor N Corp., Obsesyjny Inkwizytor N Corp., Najwyższej Radości Inkwizytor N Corp..*
+*Opis przy wcześniejszym spotkaniu: Oddany Inkwizytor N Corp., Inkwizytor-sadysta N Corp., Opętany obsesją Inkwizytor N Corp., Rozradowany Inkwizytor N Corp..*
 
 **Rytuał Zgnilizny — ciąg dalszy** *(po wyborze „Wchodzimy na rozżarzoną drogę.”)*
 
@@ -2056,23 +2056,23 @@ Musimy wrócić drugą, gdzie czekają tłumy Inkwizytorów.
 
 *Walka po porażce:*
 
-- **Fala 1:** Służący Inkwizytor N Corp. ×3 (poz. 27); Sadystyczny Inkwizytor N Corp. ×1 (poz. 27) (wsparcie); Służący Inkwizytor N Corp. ×1 (poz. 27) (wsparcie); Służący Inkwizytor N Corp. ×1 (poz. 27) (wsparcie); Obsesyjny Inkwizytor N Corp. ×1 (poz. 27) (wsparcie); Najwyższej Radości Inkwizytor N Corp. ×1 (poz. 27) (wsparcie)
+- **Fala 1:** Oddany Inkwizytor N Corp. ×3 (poz. 27); Inkwizytor-sadysta N Corp. ×1 (poz. 27) (wsparcie); Oddany Inkwizytor N Corp. ×1 (poz. 27) (wsparcie); Oddany Inkwizytor N Corp. ×1 (poz. 27) (wsparcie); Opętany obsesją Inkwizytor N Corp. ×1 (poz. 27) (wsparcie); Rozradowany Inkwizytor N Corp. ×1 (poz. 27) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Służący Inkwizytor N Corp., Sadystyczny Inkwizytor N Corp., Obsesyjny Inkwizytor N Corp., Najwyższej Radości Inkwizytor N Corp..*
+*Opis przy wcześniejszym spotkaniu: Oddany Inkwizytor N Corp., Inkwizytor-sadysta N Corp., Opętany obsesją Inkwizytor N Corp., Rozradowany Inkwizytor N Corp..*
 
 **Spotkanie 17 · Walka** (piętro 2, sektor 5) — *Wnętrze kościoła*
 
-- **Fala 1:** Sadystyczny Inkwizytor N Corp. ×1 (poz. 27); Służący Inkwizytor N Corp. ×2 (poz. 27)
+- **Fala 1:** Inkwizytor-sadysta N Corp. ×1 (poz. 27); Oddany Inkwizytor N Corp. ×2 (poz. 27)
 
-*Opis przy wcześniejszym spotkaniu: Sadystyczny Inkwizytor N Corp., Służący Inkwizytor N Corp..*
+*Opis przy wcześniejszym spotkaniu: Inkwizytor-sadysta N Corp., Oddany Inkwizytor N Corp..*
 
 **Spotkanie 18 · Walka z Anomalią** (piętro 2, sektor 5) — *Wejście do kościoła*
 
-- **Fala 1:** Wijąca Się Bestia ×2 (poz. 24); Inkwizytor Idący Naprzód ×2 (poz. 24)
+- **Fala 1:** Wijąca się Bestia ×2 (poz. 24); Prący naprzód Inkwizytor ×2 (poz. 24)
 
-*Opis przy wcześniejszym spotkaniu: Inkwizytor Idący Naprzód.*
+*Opis przy wcześniejszym spotkaniu: Prący naprzód Inkwizytor.*
 
-#### Wijąca Się Bestia
+#### Wijąca się Bestia
 
 *Wystąpienia w tej części: ×5 w 2 spotkaniach (poz. 24, 29).*
 
@@ -2087,7 +2087,7 @@ Musimy wrócić drugą, gdzie czekają tłumy Inkwizytorów.
 
 **Części (anatomia):**
 
-##### Prawe Ramię
+##### Prawe ramię
 
 | Parametr          | Wartość                                                                                                                                                                |
 | ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -2099,7 +2099,7 @@ Musimy wrócić drugą, gdzie czekają tłumy Inkwizytorów.
 
 *Opis:* Część
 
-##### Umiejętność: Owijające Ramiona (×2)
+##### Umiejętność: Oplatające ramiona (×2)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -2117,13 +2117,13 @@ Musimy wrócić drugą, gdzie czekają tłumy Inkwizytorów.
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          3 |         +2 |      2 |    1 |
 
-##### Umiejętność: Walicie
+##### Umiejętność: Grzmotnięcie
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          3 |        +12 |      1 |    1 |
 
-##### Umiejętność: Wyplucie Jady
+##### Umiejętność: Plucie jadem
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
@@ -2205,21 +2205,21 @@ Opuściliśmy pokój, pomagając Grzesznikowi, zalanemu żalem, wstać.
 
 **Spotkanie 19 · Walka z bossem** (piętro 2, sektor 6) — *Zakrystia*
 
-- **Fala 1:** Inkwizytor Mający Wszystko ×2 (poz. 26); Inkwizytor Idący Naprzód ×2 (poz. 26)
+- **Fala 1:** Inkwizytor, w Którym Jest Wszystko ×2 (poz. 26); Prący naprzód Inkwizytor ×2 (poz. 26)
 
-*Opis przy wcześniejszym spotkaniu: Inkwizytor Mający Wszystko, Inkwizytor Idący Naprzód.*
+*Opis przy wcześniejszym spotkaniu: Inkwizytor, w Którym Jest Wszystko, Prący naprzód Inkwizytor.*
 
 **Spotkanie 20 · Trudna walka** (piętro 2, sektor 6) — *Strefa centralna*
 
-- **Fala 1:** Sadystyczny Inkwizytor N Corp. ×1 (poz. 27); Służący Inkwizytor N Corp. ×2 (poz. 27); Sadystyczny Inkwizytor N Corp. ×1 (poz. 27) (wsparcie); Służący Inkwizytor N Corp. ×1 (poz. 27) (wsparcie); Sadystyczny Inkwizytor N Corp. ×1 (poz. 27) (wsparcie); Służący Inkwizytor N Corp. ×1 (poz. 27) (wsparcie); Obsesyjny Inkwizytor N Corp. ×1 (poz. 27) (wsparcie); Najwyższej Radości Inkwizytor N Corp. ×1 (poz. 27) (wsparcie); Sadystyczny Inkwizytor N Corp. ×1 (poz. 27) (wsparcie); Sadystyczny Inkwizytor N Corp. ×1 (poz. 27) (wsparcie)
+- **Fala 1:** Inkwizytor-sadysta N Corp. ×1 (poz. 27); Oddany Inkwizytor N Corp. ×2 (poz. 27); Inkwizytor-sadysta N Corp. ×1 (poz. 27) (wsparcie); Oddany Inkwizytor N Corp. ×1 (poz. 27) (wsparcie); Inkwizytor-sadysta N Corp. ×1 (poz. 27) (wsparcie); Oddany Inkwizytor N Corp. ×1 (poz. 27) (wsparcie); Opętany obsesją Inkwizytor N Corp. ×1 (poz. 27) (wsparcie); Rozradowany Inkwizytor N Corp. ×1 (poz. 27) (wsparcie); Inkwizytor-sadysta N Corp. ×1 (poz. 27) (wsparcie); Inkwizytor-sadysta N Corp. ×1 (poz. 27) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Sadystyczny Inkwizytor N Corp., Służący Inkwizytor N Corp., Obsesyjny Inkwizytor N Corp., Najwyższej Radości Inkwizytor N Corp..*
+*Opis przy wcześniejszym spotkaniu: Inkwizytor-sadysta N Corp., Oddany Inkwizytor N Corp., Opętany obsesją Inkwizytor N Corp., Rozradowany Inkwizytor N Corp..*
 
 **Spotkanie 21 · Trudna walka** (piętro 2, sektor 6) — *Droga do ołtarza*
 
-- **Fala 1:** Obsesyjny Inkwizytor N Corp. ×2 (poz. 27); Najwyższej Radości Inkwizytor N Corp. ×2 (poz. 27); Nieustraszony Inkwizytor N Corp. ×1 (poz. 27)
+- **Fala 1:** Opętany obsesją Inkwizytor N Corp. ×2 (poz. 27); Rozradowany Inkwizytor N Corp. ×2 (poz. 27); Nieustraszony Inkwizytor N Corp. ×1 (poz. 27)
 
-*Opis przy wcześniejszym spotkaniu: Obsesyjny Inkwizytor N Corp., Najwyższej Radości Inkwizytor N Corp., Nieustraszony Inkwizytor N Corp..*
+*Opis przy wcześniejszym spotkaniu: Opętany obsesją Inkwizytor N Corp., Rozradowany Inkwizytor N Corp., Nieustraszony Inkwizytor N Corp..*
 
 **Wydarzenie · Rytuał Pokuty** (piętro 2, sektor 6) — *Ołtarz pokuty*
 
@@ -2312,9 +2312,9 @@ Opuściliśmy pojemniki.
 
 **Spotkanie 22 · Walka** (piętro 2, sektor 8) — *Wnętrze kościoła*
 
-- **Fala 1:** Sadystyczny Inkwizytor N Corp. ×3 (poz. 27)
+- **Fala 1:** Inkwizytor-sadysta N Corp. ×3 (poz. 27)
 
-*Opis przy wcześniejszym spotkaniu: Sadystyczny Inkwizytor N Corp..*
+*Opis przy wcześniejszym spotkaniu: Inkwizytor-sadysta N Corp..*
 
 **Wydarzenie · Rytuał Końcowy** (piętro 2, sektor 8) — *Brama 3*
 
@@ -2359,9 +2359,9 @@ Sinclair zaciągnął chwyt na broni, determinacja cicho płonąca w jego oczach
 
 *Walka po tym wyborze:*
 
-- **Fala 1:** Czteronoga Bestia ×1 (poz. 27); Pełzający Inkwizytor ×2 (poz. 27)
+- **Fala 1:** Czworonożna Bestia ×1 (poz. 27); Pełzający Inkwizytor ×2 (poz. 27)
 
-*Opis przy wcześniejszym spotkaniu: Czteronoga Bestia, Pełzający Inkwizytor.*
+*Opis przy wcześniejszym spotkaniu: Czworonożna Bestia, Pełzający Inkwizytor.*
 
 **Rytuał Końcowy — ciąg dalszy** *(po wyborze „Rozstrzygamy słowami.”)*
 
@@ -2389,21 +2389,21 @@ W końcu Grzesznik musiał zrezygnować z rozmowy i wrócić do nas.
 
 *Walka po porażce:*
 
-- **Fala 1:** Czteronoga Bestia ×1 (poz. 27); Pełzający Inkwizytor ×2 (poz. 27)
+- **Fala 1:** Czworonożna Bestia ×1 (poz. 27); Pełzający Inkwizytor ×2 (poz. 27)
 
-*Opis przy wcześniejszym spotkaniu: Czteronoga Bestia, Pełzający Inkwizytor.*
+*Opis przy wcześniejszym spotkaniu: Czworonożna Bestia, Pełzający Inkwizytor.*
 
 **Spotkanie 23 · Walka** (piętro 2, sektor 8) — *Wnętrze kościoła*
 
-- **Fala 1:** Najwyższej Radości Inkwizytor N Corp. ×1 (poz. 27); Hołdujący Inkwizytor N Corp. ×1 (poz. 27); Uległy Inkwizytor N Corp. ×1 (poz. 27)
+- **Fala 1:** Rozradowany Inkwizytor N Corp. ×1 (poz. 27); Usłużny Inkwizytor N Corp. ×1 (poz. 27); Posłuszny Inkwizytor N Corp. ×1 (poz. 27)
 
-*Opis przy wcześniejszym spotkaniu: Najwyższej Radości Inkwizytor N Corp., Hołdujący Inkwizytor N Corp., Uległy Inkwizytor N Corp..*
+*Opis przy wcześniejszym spotkaniu: Rozradowany Inkwizytor N Corp., Usłużny Inkwizytor N Corp., Posłuszny Inkwizytor N Corp..*
 
 **Spotkanie 24 · Walka z bossem** (piętro 2, sektor 10) — *Droga do sanktuarium*
 
-- **Fala 1:** Wijący Się Inkwizytor ×1 (poz. 26)
+- **Fala 1:** Wijący się Inkwizytor ×1 (poz. 26)
 
-#### Wijący Się Inkwizytor
+#### Wijący się Inkwizytor
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 26).*
 
@@ -2418,7 +2418,7 @@ W końcu Grzesznik musiał zrezygnować z rozmowy i wrócić do nas.
 
 **Części (anatomia):**
 
-##### Lewe Ramię
+##### Lewe ramię
 
 | Parametr          | Wartość                                                                                                                                                                 |
 | ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -2430,7 +2430,7 @@ W końcu Grzesznik musiał zrezygnować z rozmowy i wrócić do nas.
 
 *Opis:* Część
 
-##### Prawe Ramię
+##### Prawe ramię
 
 | Parametr          | Wartość                                                                                                                                                                 |
 | ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -2442,43 +2442,43 @@ W końcu Grzesznik musiał zrezygnować z rozmowy i wrócić do nas.
 
 *Opis:* Część
 
-##### Umiejętność: Owijające Ramiona
+##### Umiejętność: Oplatające ramiona
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |          2 |         +9 |      1 |    1 |
 
-##### Umiejętność: Zwinięcie w Kłębek
+##### Umiejętność: Zwinięcie się w kłębek
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          4 |         +2 |      2 |    1 |
 
-##### Umiejętność: Machanie Ramionami
+##### Umiejętność: Zamach obu ramion
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          3 |         +3 |      3 |    1 |
 
-##### Umiejętność: Walicie Ramionami
+##### Umiejętność: Smagnięcie obu ramion
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Zatrzymany Oddech
+##### Umiejętność: Wstrzymany oddech
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Neutral | obrona: blok |          6 |         +2 |      1 |    1 |
 
-##### Umiejętność: Bolesne Miętołenie
+##### Umiejętność: Wijąc się z bólu
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Obuch |          7 |         −1 |      3 |    1 |
 
-##### Umiejętność: Bolesny Opor
+##### Umiejętność: Rzucając się z bólu
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
@@ -2486,56 +2486,56 @@ W końcu Grzesznik musiał zrezygnować z rozmowy i wrócić do nas.
 
 **Pasywki:**
 
-- **Wijące się Instynkty** — zachowanie zależy od Licznika Instynktów.
+- **Wijący się instynkt** — zachowanie zależy od Licznika Instynktów.
 przy 4+ Instynktach używa umiejętności agresywnych, a przy 0 — defensywnych.
 
 **Spotkanie 25 · Walka** (piętro 3, sektor 1) — *Plac obrzędów*
 
-- **Fala 1:** Służący Inkwizytor N Corp. ×3 (poz. 28)
+- **Fala 1:** Oddany Inkwizytor N Corp. ×3 (poz. 28)
 
-*Opis przy wcześniejszym spotkaniu: Służący Inkwizytor N Corp..*
+*Opis przy wcześniejszym spotkaniu: Oddany Inkwizytor N Corp..*
 
 **Spotkanie 26 · Walka** (piętro 3, sektor 2) — *Plac obrzędów*
 
-- **Fala 1:** Sadystyczny Inkwizytor N Corp. ×1 (poz. 28); Służący Inkwizytor N Corp. ×2 (poz. 28)
+- **Fala 1:** Inkwizytor-sadysta N Corp. ×1 (poz. 28); Oddany Inkwizytor N Corp. ×2 (poz. 28)
 
-*Opis przy wcześniejszym spotkaniu: Sadystyczny Inkwizytor N Corp., Służący Inkwizytor N Corp..*
+*Opis przy wcześniejszym spotkaniu: Inkwizytor-sadysta N Corp., Oddany Inkwizytor N Corp..*
 
 **Spotkanie 27 · Walka z Anomalią** (piętro 3, sektor 3) — *Plac obrzędów*
 
-- **Fala 1:** Peccatulum Żądzy ×1 (poz. 28); Peccatulum Gniewu ×2 (poz. 28); Peccatulum Żądzy ×1 (poz. 28) (wsparcie); Peccatulum Pychy ×1 (poz. 28) (wsparcie); Peccatulum Pychy ×1 (poz. 28) (wsparcie)
+- **Fala 1:** Peccatulum Luxuriae ×1 (poz. 28); Peccatulum Irae ×2 (poz. 28); Peccatulum Luxuriae ×1 (poz. 28) (wsparcie); Peccatulum Superbiae ×1 (poz. 28) (wsparcie); Peccatulum Superbiae ×1 (poz. 28) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Peccatulum Żądzy, Peccatulum Gniewu, Peccatulum Pychy.*
+*Opis przy wcześniejszym spotkaniu: Peccatulum Luxuriae, Peccatulum Irae, Peccatulum Superbiae.*
 
 **Spotkanie 28 · Walka** (piętro 3, sektor 4) — *Plac obrzędów*
 
-- **Fala 1:** Służący Inkwizytor N Corp. ×2 (poz. 28); Sadystyczny Inkwizytor N Corp. ×2 (poz. 28)
+- **Fala 1:** Oddany Inkwizytor N Corp. ×2 (poz. 28); Inkwizytor-sadysta N Corp. ×2 (poz. 28)
 
-*Opis przy wcześniejszym spotkaniu: Służący Inkwizytor N Corp., Sadystyczny Inkwizytor N Corp..*
+*Opis przy wcześniejszym spotkaniu: Oddany Inkwizytor N Corp., Inkwizytor-sadysta N Corp..*
 
 **Spotkanie 29 · Walka z Anomalią** (piętro 3, sektor 5) — *Plac obrzędów*
 
-- **Fala 1:** Czteronoga Bestia ×1 (poz. 28); Pełzający Inkwizytor ×1 (poz. 28)
+- **Fala 1:** Czworonożna Bestia ×1 (poz. 28); Pełzający Inkwizytor ×1 (poz. 28)
 
-*Opis przy wcześniejszym spotkaniu: Czteronoga Bestia, Pełzający Inkwizytor.*
+*Opis przy wcześniejszym spotkaniu: Czworonożna Bestia, Pełzający Inkwizytor.*
 
 **Spotkanie 30 · Trudna walka** (piętro 3, sektor 6) — *Plac obrzędów*
 
-- **Fala 1:** Torturujący Inkwizytor N Corp. ×1 (poz. 28); Przesłuchujący Inkwizytor N Corp. ×1 (poz. 28); Służący Inkwizytor N Corp. ×1 (poz. 28); Obsesyjny Inkwizytor N Corp. ×1 (poz. 28) (wsparcie); Najwyższej Radości Inkwizytor N Corp. ×1 (poz. 28) (wsparcie); Obsesyjny Inkwizytor N Corp. ×1 (poz. 28) (wsparcie); Najwyższej Radości Inkwizytor N Corp. ×1 (poz. 28) (wsparcie)
+- **Fala 1:** Inkwizytor-oprawca N Corp. ×1 (poz. 28); Inkwizytor N Corp. biegły w przesłuchaniach ×1 (poz. 28); Oddany Inkwizytor N Corp. ×1 (poz. 28); Opętany obsesją Inkwizytor N Corp. ×1 (poz. 28) (wsparcie); Rozradowany Inkwizytor N Corp. ×1 (poz. 28) (wsparcie); Opętany obsesją Inkwizytor N Corp. ×1 (poz. 28) (wsparcie); Rozradowany Inkwizytor N Corp. ×1 (poz. 28) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Torturujący Inkwizytor N Corp., Przesłuchujący Inkwizytor N Corp., Służący Inkwizytor N Corp., Obsesyjny Inkwizytor N Corp., Najwyższej Radości Inkwizytor N Corp..*
+*Opis przy wcześniejszym spotkaniu: Inkwizytor-oprawca N Corp., Inkwizytor N Corp. biegły w przesłuchaniach, Oddany Inkwizytor N Corp., Opętany obsesją Inkwizytor N Corp., Rozradowany Inkwizytor N Corp..*
 
 **Spotkanie 31 · Walka z Anomalią** (piętro 3, sektor 7) — *Plac obrzędów*
 
-- **Fala 1:** Inkwizytor Mający Wszystko ×1 (poz. 29); Peccatulum Żądzy ×3 (poz. 29)
+- **Fala 1:** Inkwizytor, w Którym Jest Wszystko ×1 (poz. 29); Peccatulum Luxuriae ×3 (poz. 29)
 
-*Opis przy wcześniejszym spotkaniu: Inkwizytor Mający Wszystko, Peccatulum Żądzy.*
+*Opis przy wcześniejszym spotkaniu: Inkwizytor, w Którym Jest Wszystko, Peccatulum Luxuriae.*
 
 **Spotkanie 32 · Walka z Anomalią** (piętro 3, sektor 8) — *Plac obrzędów*
 
-- **Fala 1:** Wijąca Się Bestia ×3 (poz. 29)
+- **Fala 1:** Wijąca się Bestia ×3 (poz. 29)
 
-*Opis przy wcześniejszym spotkaniu: Wijąca Się Bestia.*
+*Opis przy wcześniejszym spotkaniu: Wijąca się Bestia.*
 
 **Spotkanie 33 · Walka z bossem** (piętro 3, sektor 10) — *Wzgórze Trupów*
 
@@ -2604,25 +2604,25 @@ Nie da się wiele poradzić. Trzeba walczyć z nią po dawnemu.
 
 *Opis:* Część
 
-##### Umiejętność: Głębokie Przebicie
+##### Umiejętność: Głębokie pchnięcie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          3 |         +3 |      2 |    1 |
 
-##### Umiejętność: Ściskanie
+##### Umiejętność: Zaciśnięcie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Kłucie |          4 |         +8 |      1 |    1 |
 
-##### Umiejętność: Chichot
+##### Umiejętność: Szaleńczy śmiech
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          3 |         +8 |      1 |    1 |
 
-##### Umiejętność: Gwóźdź Nadziający Grzechy
+##### Umiejętność: Gwóźdź przebijający grzech
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -2634,13 +2634,13 @@ Nie da się wiele poradzić. Trzeba walczyć z nią po dawnemu.
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Kłucie |          3 |         +3 |      4 |    1 |
 
-##### Umiejętność: Odbiorę Wam Życie!
+##### Umiejętność: Wymierzę ci sprawiedliwość!
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Obuch |         12 |         +5 |      1 |    1 |
 
-##### Umiejętność: Jesteście Niczym
+##### Umiejętność: Żałosne
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -2648,11 +2648,11 @@ Nie da się wiele poradzić. Trzeba walczyć z nią po dawnemu.
 
 **Pasywki:**
 
-- **Przerażające Gwizdy** — jeżeli zebrano mniej niż 3 Znaku, Sinclair zyskuje co turę 1 Spętania i 1 Paraliżu.
-- **Odwaga Pokonująca Strach** — jeżeli zebrano 3 lub więcej Znaku, Sinclair zyskuje co turę 1 Wzrost Mocy Ataku i 2 Ochrony.
-- **Musisz Przyjąć Ból!** — na początku tury, jeżeli niezniszczona Część ma Krwawienie lub Podpalenie, przywraca HP równe 15% Maks. HP i zyskuje 3 Wzrost Mocy Ataku.
+- **Groza gwizdania** — jeżeli zebrano mniej niż 3 Znaku, Sinclair zyskuje co turę 1 Spętania i 1 Paraliżu.
+- **Odwaga silniejsza od strachu** — jeżeli zebrano 3 lub więcej Znaku, Sinclair zyskuje co turę 1 Wzrost Mocy Ataku i 2 Ochrony.
+- **Trzeba przyjąć ból!** — na początku tury, jeżeli niezniszczona Część ma Krwawienie lub Podpalenie, przywraca HP równe 15% Maks. HP i zyskuje 3 Wzrost Mocy Ataku.
 wielkość przywracania i efektów maleje w zależności od liczby Znaku, aż do 0.
-- **Rozkosz Egzekucji** — po pokonaniu wroga zyskuje 2 Pośpiechu i 5 Wzrost Obrażeń w następnej turze.
+- **Rozkosz egzekucji** — po pokonaniu wroga zyskuje 2 Pośpiechu i 5 Wzrost Obrażeń w następnej turze.
 
 ## Spotkania z Anomalią — Canto III
 
@@ -2666,24 +2666,24 @@ Walki z Anomaliami tego rozdziału wg danych gry — numer to porządek spotkani
 
 ### Spotkanie 23
 
-- **Fala 1:** Peccatulum Gniewu ×1 (poz. 25); Peccatulum Żądzy ×2 (poz. 25); Peccatulum Pychy ×1 (poz. 25)
+- **Fala 1:** Peccatulum Irae ×1 (poz. 25); Peccatulum Luxuriae ×2 (poz. 25); Peccatulum Superbiae ×1 (poz. 25)
 
-*Opis przy wcześniejszym spotkaniu: Peccatulum Gniewu, Peccatulum Żądzy, Peccatulum Pychy.*
+*Opis przy wcześniejszym spotkaniu: Peccatulum Irae, Peccatulum Luxuriae, Peccatulum Superbiae.*
 
 ### Spotkanie 25
 
-- **Fala 1:** Inkwizytor Mający Wszystko ×1 (poz. 25); Peccatulum Żądzy ×3 (poz. 25)
+- **Fala 1:** Inkwizytor, w Którym Jest Wszystko ×1 (poz. 25); Peccatulum Luxuriae ×3 (poz. 25)
 
-*Opis przy wcześniejszym spotkaniu: Inkwizytor Mający Wszystko, Peccatulum Żądzy.*
+*Opis przy wcześniejszym spotkaniu: Inkwizytor, w Którym Jest Wszystko, Peccatulum Luxuriae.*
 
 ### Spotkanie 28
 
-- **Fala 1:** Pełzający Inkwizytor ×1 (poz. 26); Peccatulum Pychy ×2 (poz. 26); Peccatulum Żądzy ×1 (poz. 26)
+- **Fala 1:** Pełzający Inkwizytor ×1 (poz. 26); Peccatulum Superbiae ×2 (poz. 26); Peccatulum Luxuriae ×1 (poz. 26)
 
-*Opis przy wcześniejszym spotkaniu: Pełzający Inkwizytor, Peccatulum Pychy, Peccatulum Żądzy.*
+*Opis przy wcześniejszym spotkaniu: Pełzający Inkwizytor, Peccatulum Superbiae, Peccatulum Luxuriae.*
 
 ### Spotkanie 32
 
-- **Fala 1:** Peccatulum Gniewu ×1 (poz. 26); Peccatulum Żądzy ×1 (poz. 26); Peccatulum Pychy ×1 (poz. 26)
+- **Fala 1:** Peccatulum Irae ×1 (poz. 26); Peccatulum Luxuriae ×1 (poz. 26); Peccatulum Superbiae ×1 (poz. 26)
 
-*Opis przy wcześniejszym spotkaniu: Peccatulum Gniewu, Peccatulum Żądzy, Peccatulum Pychy.*
+*Opis przy wcześniejszym spotkaniu: Peccatulum Irae, Peccatulum Luxuriae, Peccatulum Superbiae.*

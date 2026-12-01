@@ -7,10 +7,9 @@
       "origin": "ai"
     },
     "dataList[id=955002].name": {
-      "pl": "Nałożony Powidok",
+      "pl": "Nałożone powidoki",
       "kr_sha256": "4b8f6a1c05ec6bd18c3613363f0369aab14d9418b7004fa3550401774134d9f0",
-      "en_sha256": "8600f431bb39c872b0c9f6e264da90cfb121c68a800b316ee24003c6fec0389e",
-      "origin": "ai"
+      "en_sha256": "8600f431bb39c872b0c9f6e264da90cfb121c68a800b316ee24003c6fec0389e"
     },
     "dataList[id=955101].desc": {
       "pl": "<color=#ff9000><mark=#ff000040><b><u>otrzymuje -50% obrażeń z ataków bez kontr</u></b></mark></color>\notrzymuje -50% obrażeń od [Combustion], [Laceration], [Vibration], [Burst] i [Sinking]\ngdy odzyskuje Poczytalność z [UnlockBuff_Base], jeżeli Poczytalność tej jednostki jest poniżej 15, przywraca ją do 15\n\nna początku walki zyskuje [BurningWoundRien_Mask] i przywraca Poczytalność do 45\n\nprzy 55% HP lub mniej, tura się kończy i rozpoczyna się nowy wzorzec\n- usuwa wszystkie efekty inne niż własne tej jednostki\n- zmienia Stos [StackRienSpecialSkill] na 0",
@@ -25,10 +24,9 @@
       "origin": "ai"
     },
     "dataList[id=955101].name": {
-      "pl": "Rien, Piastun ze Wskaziciela",
+      "pl": "Rien, Ojciec Wskaziciela",
       "kr_sha256": "b644d0cbb6f8f8ee404b34815d478e9c0a25e94293b79409bb2deb238696d9ca",
-      "en_sha256": "155c82aff6e074ab38ce23b4150f77ced3e6ca9ad7d3f6833e9bce8bb6361498",
-      "origin": "ai"
+      "en_sha256": "155c82aff6e074ab38ce23b4150f77ced3e6ca9ad7d3f6833e9bce8bb6361498"
     },
     "dataList[id=955102].desc": {
       "pl": "<color=#ff9000><mark=#ff000040><b><u>każdej monecie przypisywana jest losowa broń; każda broń ma unikatowy efekt.</u></b></mark></color>\n- [RienWeapon01Hatchet]\n- [RienWeapon02Stiletto]\n- [RienWeapon03Greatsword]\n- [RienWeapon04Rapier]\n- [RienWeapon05Sledgehammer]\n- [RienWeapon06Ultragreatsword]\n- [RienWeapon07Lance]\n- [RienWeapon08Chain]\n- [RienWeapon09Scythe]\n\nprzy użyciu Umiejętności ataku zyskuje 1 [StackRienSpecialSkill] (maks. 9)\n- można zdobyć 1 raz na Umiejętność; ta sama Umiejętność nie daje Stosu drugi raz\n\n<color=#ff9000><mark=#ff000040><b><u>na początku tury przy 9 [StackRienSpecialSkill], używa potężnej Umiejętności</u></b></mark></color>\n- po zakończeniu ataku po pierwszym użyciu zyskuje [Shin_Rien]\n- resetuje licznik zdobywania [StackRienSpecialSkill] per Umiejętność\n- Szybkość minimalna i maksymalna +15\n- na koniec tury zyskuje w następnej turze 1 [Vulnerable] i 2 [ResultReduction]\n\nprzy czwartym początku tury po pojawieniu się w walce, jeżeli [StackRienSpecialSkill] jest poniżej 9, podnosi Stos do 9, po czym zyskuje (liczba zdobytych Stosów x 3) [KarmaOfIndexRien]\n- następnie ten efekt aktywuje się co 4 tury",
@@ -43,10 +41,9 @@
       "origin": "ai"
     },
     "dataList[id=955102].name": {
-      "pl": "Terminal Wyroczni [Kaduceusz]",
+      "pl": "Urządzenie wyroczni [Kaduceusz]",
       "kr_sha256": "de1fcf45ed5249782658b0ad3f5d7c8dd1eedd14afdfd9229167660f5dc1cefc",
-      "en_sha256": "13bc6847a3249489b81dbd93047ce7e2df361651d075dc6907e7d57bdabf8903",
-      "origin": "ai"
+      "en_sha256": "13bc6847a3249489b81dbd93047ce7e2df361651d075dc6907e7d57bdabf8903"
     },
     "dataList[id=955103].desc": {
       "pl": "na początku tury:\n- zyskuje [IndexPrescript_Base_2nd] zgodnie ze stopniem [UnlockBuff_Base]\n- nakłada [IndexPrescriptTargetToPersonality] na losowego Grzesznika i atakuje go priorytetowo\n<color=#ff9000><mark=#ff000040><b><u>- monety Umiejętności używanej przeciwko [IndexPrescriptTargetToPersonality] w całości zmieniają się w [SuperCoin]y</u></b></mark></color>\n\njeżeli podczas ataku [IndexPrescriptTargetToPersonality] zginie lub jednostka nie może już zaatakować tego celu, <color=#ff9000><mark=#ff000040><b><u>używa pozostałych, niewykorzystanych Umiejętności na losowego Grzesznika\n- priorytet: cele z najniższym aktualnym HP (poza celami z 1 HP)\n- gdy losowo wybrany Grzesznik zginie lub jego HP spadnie do 1, powtarza ten efekt na innym Grzeszniku</u></b></mark></color>\n\nzadaje +2.5% obrażeń przeciwko [IndexPrescriptTargetToPersonality] za każdy [BlessingOfIndexPrescriptEnemy] (maks. 20%)\n- przy 9 [BlessingOfIndexPrescriptEnemy], zamiast tego zadaje +30% obrażeń wszystkim celom",
@@ -63,8 +60,7 @@
     "dataList[id=955103].name": {
       "pl": "Wola Nakazu",
       "kr_sha256": "2772e5e7cbf4ee6e6747944190daf44aa09359a070c901d502d6d5212b3b5e5a",
-      "en_sha256": "ad0cc32ff55317bd14b8197758b565a04a576c7f633e4a969bb8a8c633a3a8e7",
-      "origin": "ai"
+      "en_sha256": "ad0cc32ff55317bd14b8197758b565a04a576c7f633e4a969bb8a8c633a3a8e7"
     },
     "dataList[id=955104].desc": {
       "pl": "na koniec tury, jeżeli w tej turze wykonano [IndexPrescript_Base_2nd], przywraca 10 Poczytalności i zyskuje 3 [BlessingOfIndexPrescriptEnemy] (1 raz na turę)\n\n<color=#ff9000><mark=#ff000040><b><u>na koniec tury, jeżeli w tej turze nie wykonano [IndexPrescript_Base_2nd], zyskuje 8 [KarmaOfIndexRien]</u></b></mark></color>\n- jeżeli jednostka nie ma [UnlockBuff_Base], na koniec tury zyskuje 1 [BlessingOfIndexPrescriptEnemy]\n- przy 9 [BlessingOfIndexPrescriptEnemy] nie zyskuje [KarmaOfIndexRien]",
@@ -81,8 +77,7 @@
     "dataList[id=955104].name": {
       "pl": "Wykonanie Nakazu",
       "kr_sha256": "1ffd6ae09a78acfdc55ec11bdaad2f406c96399e90ff1cc4c8d59ea0c0eab2ca",
-      "en_sha256": "60dd326db9fa452a5450e4c34c2fea9c3ca09a1d7a1a6faae7263e4d23114eb4",
-      "origin": "ai"
+      "en_sha256": "60dd326db9fa452a5450e4c34c2fea9c3ca09a1d7a1a6faae7263e4d23114eb4"
     },
     "dataList[id=955105].desc": {
       "pl": "na koniec tury, przy 3/6/9 [BlessingOfIndexPrescriptEnemy] lub przy 95%/85%/75% HP lub mniej, zyskuje [UnlockBuff_Rien1]/[UnlockBuff_Rien2]/[UnlockBuff_Rien3]\n\nprzy pierwszym końcu tury od pojawienia się w walce, jeżeli stopień [UnlockBuff_Base] jest niższy niż 1, zyskuje [UnlockBuff_Rien1]\nprzy trzecim końcu tury od pojawienia się w walce, jeżeli stopień [UnlockBuff_Base] jest niższy niż 2, zyskuje [UnlockBuff_Rien2]\n\ngdy [UnlockBuff_Base] aktywuje się przez warunek HP lub tur:\n- jeżeli Stosy [BlessingOfIndexPrescriptEnemy] są poniżej 3/6/9, podnosi je do 3/6/9\nzyskuje 5 [KarmaOfIndexRien] na początku następnej tury za każdy zdobyty Stos",
@@ -99,8 +94,7 @@
     "dataList[id=955105].name": {
       "pl": "Odblokowanie",
       "kr_sha256": "5da49a05ace1b6f5073832cae6c4e59653a8faa7645f62487bfa318b058e4794",
-      "en_sha256": "4ac709aa58bcfe5dca223072cd22986a2ad4e15f577c344466851b65322e416c",
-      "origin": "ai"
+      "en_sha256": "4ac709aa58bcfe5dca223072cd22986a2ad4e15f577c344466851b65322e416c"
     },
     "dataList[id=955106].desc": {
       "pl": "nakłada efekt [PanicChangeLock]\nna koniec tury, jeżeli ta jednostka jest w Panice, Poczytalność rośnie do 15",
@@ -109,10 +103,9 @@
       "origin": "ai"
     },
     "dataList[id=955106].name": {
-      "pl": "Zablokowana Panika",
+      "pl": "Stała panika",
       "kr_sha256": "022645407df8f1f503b3d72fa79a606d0cf612893766211214b3e4678922de6c",
-      "en_sha256": "a5e1553c8afe13b2d619f5b5d64dc7dbc5f20873838ae1e557d124c8ceaeab2f",
-      "origin": "ai"
+      "en_sha256": "a5e1553c8afe13b2d619f5b5d64dc7dbc5f20873838ae1e557d124c8ceaeab2f"
     },
     "dataList[id=955201].desc": {
       "pl": "<color=#ff9000><mark=#ff000040><b><u>otrzymuje -75% obrażeń z ataków bez kontr</u></b></mark></color>\notrzymuje -75% obrażeń od [Combustion], [Laceration], [Vibration], [Burst] i [Sinking]\ngdy odzyskuje Poczytalność z [UnlockBuff_Base], jeżeli Poczytalność tej jednostki jest poniżej 30, przywraca ją do 30\n\ngdy ta jednostka wchodzi w nową fazę przy 55% HP, zyskuje następujące efekty:\n- usuwa wszystkie efekty inne niż własne tej jednostki\n- resetuje Stos [StackRienSpecialSkill] do 0\n- zyskuje [IndexPrescript_RienSecondPhase]\n- zamienia [BurningWoundRien_Mask] w [BurningWoundRien]\n- zamienia [KarmaOfIndexRien] w [KarmaOfIndexRien_2Phase], po czym zyskuje 10 Stosów tego efektu\n- jeżeli ta jednostka nie ma [Shin_Rien], natychmiast go zyskuje\n\nprzy 25% HP lub mniej zyskuje nowy wzorzec i znacznie wzmacnia pewną Umiejętność",
@@ -127,10 +120,9 @@
       "origin": "ai"
     },
     "dataList[id=955201].name": {
-      "pl": "Rien, Ojciec [Imitacja]",
+      "pl": "Ojciec Rien [Imitacja]",
       "kr_sha256": "58c133468a1cfc56fe2453a711433b24821ac066bbbf9eda40df6b328b526643",
-      "en_sha256": "0b9efc5d331d2a87c56bb22961296ac9011af7159fa16950cccea5076aedfcfd",
-      "origin": "ai"
+      "en_sha256": "0b9efc5d331d2a87c56bb22961296ac9011af7159fa16950cccea5076aedfcfd"
     },
     "dataList[id=955202].desc": {
       "pl": "<color=#ff9000><mark=#ff000040><b><u>każdej monecie przypisywana jest losowa broń; każda broń ma unikatowy efekt.</u></b></mark></color>\n- [RienWeapon01Hatchet2phase]\n- [RienWeapon02Stiletto2phase]\n- [RienWeapon03Greatsword2phase]\n- [RienWeapon04Rapier2phase]\n- [RienWeapon05Sledgehammer2phase]\n- [RienWeapon06Ultragreatsword2phase]\n- [RienWeapon07Lance2phase]\n- [RienWeapon08Chain2phase]\n- [RienWeapon09Scythe2phase]\n\nprzy użyciu Umiejętności ataku zyskuje 1 [StackRienSpecialSkill] (maks. 9)\n- można zdobyć 1 raz na Umiejętność; ta sama Umiejętność nie daje Stosu drugi raz\n- nie zyskuje Stosu z Umiejętności używanych tylko w specjalnym wzorcu\n\nna początku tury przy 9 [StackRienSpecialSkill], używa potężnej Umiejętności\n- resetuje licznik zdobywania [StackRienSpecialSkill] per Umiejętność\n- Szybkość minimalna i maksymalna +15\n- na koniec tury zyskuje w następnej turze 2 [Vulnerable] i 3 [ResultReduction]\n\nefekt aktywuje się od tury, w której nastąpiła zmiana fazy\n- co 3 tury, jeżeli [StackRienSpecialSkill] jest poniżej 9,\npodnosi Stos do 9, po czym zyskuje (liczba zdobytych Stosów x 5) [KarmaOfIndexRien_2Phase]",
@@ -145,10 +137,9 @@
       "origin": "ai"
     },
     "dataList[id=955202].name": {
-      "pl": "Terminal Wyroczni [Kaduceusz] - Pełne Odblokowanie",
+      "pl": "Urządzenie wyroczni [Kaduceusz] - Pełne odblokowanie",
       "kr_sha256": "c69092d840ee66e80d871e9fbb9e9c52bd56055b3949b06f404c07b39bf1f3fb",
-      "en_sha256": "058703ce078dc9d88f511dc9934c089a51f303b3720244031d163cd210d5bf5e",
-      "origin": "ai"
+      "en_sha256": "058703ce078dc9d88f511dc9934c089a51f303b3720244031d163cd210d5bf5e"
     },
     "dataList[id=955203].desc": {
       "pl": "na początku tury:\n- nakłada [IndexPrescriptTargetToPersonality] na losowego Grzesznika i atakuje go priorytetowo\n<color=#ff9000><mark=#ff000040><b><u>- monety Umiejętności używanej przeciwko [IndexPrescriptTargetToPersonality] w całości zmieniają się w [SuperCoin]y</u></b></mark></color>\n- zyskuje [Protection] równy wartości [BlessingOfIndexPrescriptEnemy] (maks. 9)\n<color=#ff9000><mark=#ff000040><b><u>- traci 1 Stos za każde 20 [KarmaOfIndexRien_2Phase]</u></b></mark></color>\n\njeżeli podczas ataku [IndexPrescriptTargetToPersonality] zginie lub jednostka nie może już zaatakować tego celu, <color=#ff9000><mark=#ff000040><b><u>używa pozostałych, niewykorzystanych Umiejętności na innego losowego Grzesznika\n- priorytet: cele z najniższym aktualnym HP (poza celami z 1 HP)\n- gdy losowo wybrany Grzesznik zginie lub jego HP spadnie do 1, powtarza ten efekt na innym Grzeszniku</u></b></mark></color>\n\nzadaje +5% obrażeń przeciwko [IndexPrescriptTargetToPersonality] za każdy [BlessingOfIndexPrescriptEnemy] (maks. 40%)\n- przy 9 [BlessingOfIndexPrescriptEnemy], zamiast tego zadaje +50% obrażeń wszystkim celom\n\nefekty aktywują się od pierwszej tury po zmianie fazy:\n- na początku tury zyskuje [BlackNightmare]\n· jeżeli w poprzedniej turze użyto potężnego ataku, w tej turze [BlackNightmare] znika",
@@ -165,8 +156,7 @@
     "dataList[id=955203].name": {
       "pl": "Wola Nakazu",
       "kr_sha256": "2772e5e7cbf4ee6e6747944190daf44aa09359a070c901d502d6d5212b3b5e5a",
-      "en_sha256": "ad0cc32ff55317bd14b8197758b565a04a576c7f633e4a969bb8a8c633a3a8e7",
-      "origin": "ai"
+      "en_sha256": "ad0cc32ff55317bd14b8197758b565a04a576c7f633e4a969bb8a8c633a3a8e7"
     },
     "dataList[id=955204].desc": {
       "pl": "na koniec tury, jeżeli w tej turze wykonano [IndexPrescript_Base_2nd], przywraca 15 Poczytalności i zyskuje 1 [BlessingOfIndexPrescriptEnemy] (1 raz na turę)\n\n<color=#ff9000><mark=#ff000040><b><u>na koniec tury, jeżeli w tej turze nie wykonano [IndexPrescript_Base_2nd], zyskuje 8 [KarmaOfIndexRien_2Phase] i traci 1 [BlessingOfIndexPrescriptEnemy]</u></b></mark></color>\n- jeżeli w tej turze użyto potężnej Umiejętności, zamiast tego zyskuje 12 [KarmaOfIndexRien_2Phase] i traci 2 [BlessingOfIndexPrescriptEnemy]",
@@ -183,8 +173,7 @@
     "dataList[id=955204].name": {
       "pl": "Wykonanie Nakazu",
       "kr_sha256": "1ffd6ae09a78acfdc55ec11bdaad2f406c96399e90ff1cc4c8d59ea0c0eab2ca",
-      "en_sha256": "60dd326db9fa452a5450e4c34c2fea9c3ca09a1d7a1a6faae7263e4d23114eb4",
-      "origin": "ai"
+      "en_sha256": "60dd326db9fa452a5450e4c34c2fea9c3ca09a1d7a1a6faae7263e4d23114eb4"
     },
     "dataList[id=955205].desc": {
       "pl": "nakłada efekt [PanicChangeLock]\nna koniec tury, jeżeli ta jednostka jest w Panice, Poczytalność rośnie do 30",
@@ -193,10 +182,9 @@
       "origin": "ai"
     },
     "dataList[id=955205].name": {
-      "pl": "Zablokowana Panika",
+      "pl": "Stała panika",
       "kr_sha256": "022645407df8f1f503b3d72fa79a606d0cf612893766211214b3e4678922de6c",
-      "en_sha256": "a5e1553c8afe13b2d619f5b5d64dc7dbc5f20873838ae1e557d124c8ceaeab2f",
-      "origin": "ai"
+      "en_sha256": "a5e1553c8afe13b2d619f5b5d64dc7dbc5f20873838ae1e557d124c8ceaeab2f"
     },
     "dataList[id=955301].desc": {
       "pl": "na początku walki nakłada 1 [ObservedPerson] na wszystkich wrogów, po czym zyskuje Moc [Breath] i Licznik [Breath] równy liczbie jednostek z [ObservedPerson]\n\nna początku tury nakłada 1 [ObservedPerson] na cele bez [ObservedPerson]\n\nza każde 10 [ObservedPerson] na celu Umiejętności tej jednostki nakładają o 1 więcej Mocy [Vibration] i Licznika [Vibration] (maks. 3)",
@@ -207,8 +195,7 @@
     "dataList[id=955301].name": {
       "pl": "Obserwacja",
       "kr_sha256": "74ce91c9756e4fb24225653ca0b96c2c0656d02372cdbc37982e9a6591e434a1",
-      "en_sha256": "d239e9cf6a51335bf996fc5db77623d8be287e8b4d8e1cd1be3a0e00c8bbfe57",
-      "origin": "ai"
+      "en_sha256": "d239e9cf6a51335bf996fc5db77623d8be287e8b4d8e1cd1be3a0e00c8bbfe57"
     },
     "dataList[id=955302].desc": {
       "pl": "zyskuje 1 Moc [Breath] za każdym razem gdy zadaje obrażenia efektami Umiejętności ataku (maks. 15 na turę)\n- jeżeli cel ma 15+ [ObservedPerson], zyskuje dodatkowo 1 Moc [Breath] przy każdym trafieniu\n\nzyskuje +1 Licznik [Breath] za każdym razem gdy otrzymuje obrażenia efektami Umiejętności ataku Grzesznika (maks. 15 na turę)\n- jeżeli cel ma 15+ [ObservedPerson], zyskuje dodatkowo +1 Licznik [Breath] przy każdym otrzymanym trafieniu\n\n<color=#ff9000><mark=#ff000040><b><u>na początku tury nakłada 3 [ResultReduction] i 5 [ObservedPerson] na Grzesznika, który w poprzedniej turze zadał tej jednostce najwięcej obrażeń\n- jeżeli cel ma 30 [ObservedPerson], zamiast tego nakłada 5 [ResultReduction]</u></b></mark></color>",
@@ -219,8 +206,7 @@
     "dataList[id=955302].name": {
       "pl": "Adaptacja",
       "kr_sha256": "a074c1b50bb86e93cceda5d38d2732d8fe53e3556a00ebb7b85ba05eb108767f",
-      "en_sha256": "760fad859f80f60af0215ca2e277e2246783defb11824a8766a0918e9ddbf348",
-      "origin": "ai"
+      "en_sha256": "760fad859f80f60af0215ca2e277e2246783defb11824a8766a0918e9ddbf348"
     },
     "dataList[id=955303].desc": {
       "pl": "na początku tury <color=#ff9000><mark=#ff000040><b><u>zyskuje Tarczę równą 30% brakującego HP (HP Tarczy nie może przekroczyć 25% Maks. HP)</u></b></mark></color>\n- jeżeli ta jednostka ma [Combustion], traci (Licznik [Combustion] x 1.5)% HP Tarczy\n- Tarcza otrzymuje +100% obrażeń z efektów [Burst]\n\nna koniec tury, jeżeli Tarcza zyskana dzięki temu efektowi została zniszczona, przez resztę tej walki na początku tury zyskuje 1 [DefenseDown] za każde zniszczenie Tarczy (maks. 5)",
@@ -231,8 +217,7 @@
     "dataList[id=955303].name": {
       "pl": "Mechanizm obronny",
       "kr_sha256": "10e672df4df49f6b171673f2f4c8adbec5e53c637f77d91dff76772d4c4bb5bf",
-      "en_sha256": "d79c1a27ae7ae561e0c20644233ba4839d7ee65e0bc8b5303dd82426119feb08",
-      "origin": "ai"
+      "en_sha256": "d79c1a27ae7ae561e0c20644233ba4839d7ee65e0bc8b5303dd82426119feb08"
     },
     "dataList[id=955304].desc": {
       "pl": "na koniec tury <color=#ff9000><mark=#ff000040><b><u>wyssie 10 Poczytalności Grzesznikom</u></b></mark></color> (maks. 3 Grzeszników w kolejności od najwyższej Poczytalności; nie kumuluje się na tym samym celu)\n(nie aktywuje się gdy Hohenheim jest w Panice)\n\n<color=#ff9000><mark=#ff000040><b><u>Poczytalność tej jednostki nie spada poniżej 15</u></b></mark></color>",
@@ -243,8 +228,7 @@
     "dataList[id=955304].name": {
       "pl": "Efekt potwierdzenia",
       "kr_sha256": "e09382acf1e03eaf873d17af08d44db0a9b33a5f4846697d5c7e7239e3a373a3",
-      "en_sha256": "0dc6e46745b9e1522c4a5e53869fac14e7b890db2986ca309d8ed8533459e114",
-      "origin": "ai"
+      "en_sha256": "0dc6e46745b9e1522c4a5e53869fac14e7b890db2986ca309d8ed8533459e114"
     },
     "dataList[id=955305].desc": {
       "pl": "w 3. turze zyskuje nowy wzorzec i przygotowuje się do użycia potężnej Umiejętności.\npóźniej, na koniec tury, ten efekt aktywuje się gdy Licznik [Breath] tej jednostki wynosi 30 lub więcej\n\njeżeli w okresie przygotowań przed użyciem potężnej Umiejętności ta jednostka nie otrzymała obrażeń HP, Umiejętność zostaje znacznie wzmocniona (obrażenia przyjęte przez HP Tarczy nie liczą się)",
@@ -255,8 +239,7 @@
     "dataList[id=955305].name": {
       "pl": "Postawienie hipotezy",
       "kr_sha256": "d6140443d295aa2a13c64b0c86832f1bfe63aa739763f0e01a62a27005cc5e79",
-      "en_sha256": "d0beebb8c52578d632fa87ed4eb764ea5add9bb8c9460bd576177e138e5990e3",
-      "origin": "ai"
+      "en_sha256": "d0beebb8c52578d632fa87ed4eb764ea5add9bb8c9460bd576177e138e5990e3"
     },
     "dataList[id=955306].desc": {
       "pl": "gdy jednostka zostanie osłabiona przez Wybór, ta pasywka zastępuje 「Adaptacja」 następującymi efektami\n\nzyskuje 1 Moc [Breath] za każdym razem gdy zadaje obrażenia efektami Umiejętności ataku (maks. 15 na turę)\n- jeżeli cel ma 15+ [ObservedPerson], zyskuje dodatkowo 1 Moc [Breath] przy każdym trafieniu, ale zmniejsza [ObservedPerson] celu o 3\n\nzyskuje +1 Licznik [Breath] za każdym razem gdy otrzymuje obrażenia efektami Umiejętności ataku Grzesznika (maks. 15 na turę)\n- jeżeli cel ma 15+ [ObservedPerson], zyskuje dodatkowo +1 Licznik [Breath] przy każdym otrzymanym trafieniu, ale zmniejsza [ObservedPerson] celu o 3\n\nobrażenia krytyczne nie zwiększają się i nie zmniejszają",
@@ -267,8 +250,7 @@
     "dataList[id=955306].name": {
       "pl": "Nieprzystosowanie",
       "kr_sha256": "0bd2b1cbd86cc9385bd3acb7c5c399aa41c9959fdf0c60c51671690696c77525",
-      "en_sha256": "a6a01cef43c00296f9e54479a01ebed10790daa9b78854f627cb7e580b6cc9da",
-      "origin": "ai"
+      "en_sha256": "a6a01cef43c00296f9e54479a01ebed10790daa9b78854f627cb7e580b6cc9da"
     },
     "dataList[id=955307].desc": {
       "pl": "gdy jednostka zostanie osłabiona przez Wybór, ta pasywka zastępuje 「Mechanizm Obrony」 następującymi efektami\n\nna początku tury zyskuje Tarczę równą 15% brakującego HP (HP Tarczy nie może przekroczyć 5% Maks. HP)\n- jeżeli ta jednostka ma [Combustion], traci (Licznik [Combustion] x 2)% HP Tarczy\n- Tarcza otrzymuje +150% obrażeń z efektów [Burst]\n\nna koniec tury, jeżeli Tarcza zyskana dzięki temu efektowi została zniszczona, przez resztę tej walki na początku tury zyskuje 2 [DefenseDown] za każde zniszczenie Tarczy (maks. 10)",
@@ -279,8 +261,7 @@
     "dataList[id=955307].name": {
       "pl": "Nieudolny mechanizm obronny",
       "kr_sha256": "d20cde2ef034511108aeb17c5a41d9439a49c3513f64e358dc8b18988c3fa2cc",
-      "en_sha256": "2b79e18b5cacd480a4d4d629b585587a03a279d023546dfafed90a25a338faa6",
-      "origin": "ai"
+      "en_sha256": "2b79e18b5cacd480a4d4d629b585587a03a279d023546dfafed90a25a338faa6"
     },
     "dataList[id=955308].desc": {
       "pl": "gdy jednostka jest osłabiona przez Wybór, ta pasywka zastępuje 「Efekt Potwierdzenia」 następującymi efektami\n\nna początku tury <color=#ff9000><mark=#ff000040><b><u>zyskuje 3 [Vulnerable]</u></b></mark></color> i traci 15 Poczytalności\nna koniec tury wyssie 5 Poczytalności celom z wyższą Poczytalnością niż ta jednostka (maks. 3 cele; w kolejności od najwyższej Poczytalności; nie kumuluje się na tym samym celu)\n(nie aktywuje się gdy Hohenheim jest w Panice)",
@@ -291,8 +272,7 @@
     "dataList[id=955308].name": {
       "pl": "Zwątpienie w siebie",
       "kr_sha256": "219e5318b2ca07443f21dd8a79d4fa5753b6da0fe4c909b7879cd84d08f14b3b",
-      "en_sha256": "4e8454d28ad9000f135350641ce93bc5fc96c2b8bfd9cdddf1c08093373049d1",
-      "origin": "ai"
+      "en_sha256": "4e8454d28ad9000f135350641ce93bc5fc96c2b8bfd9cdddf1c08093373049d1"
     },
     "dataList[id=955309].desc": {
       "pl": "zyskuje 1 Moc [Breath] za każdym razem gdy zadaje obrażenia efektami Umiejętności ataku (maks. 15 na turę)\n- jeżeli cel ma 15+ [ObservedPerson], zyskuje dodatkowo 1 Moc [Breath] przy każdym trafieniu\n\nzyskuje +1 Licznik [Breath] za każdym razem gdy otrzymuje obrażenia efektami Umiejętności ataku Grzesznika (maks. 15 na turę)\n- jeżeli cel ma 15+ [ObservedPerson], zyskuje dodatkowo +1 Licznik [Breath] przy każdym otrzymanym trafieniu\n\n<color=#ff9000><mark=#ff000040><b><u>na początku tury nakłada 3 [ResultReduction] i 5 [ObservedPerson] na Grzesznika, który w poprzedniej turze zadał tej jednostce najwięcej obrażeń\n- jeżeli cel ma 30 [ObservedPerson], zamiast tego nakłada 5 [ResultReduction]</u></b></mark></color>",
@@ -303,8 +283,7 @@
     "dataList[id=955309].name": {
       "pl": "Adaptacja",
       "kr_sha256": "a074c1b50bb86e93cceda5d38d2732d8fe53e3556a00ebb7b85ba05eb108767f",
-      "en_sha256": "760fad859f80f60af0215ca2e277e2246783defb11824a8766a0918e9ddbf348",
-      "origin": "ai"
+      "en_sha256": "760fad859f80f60af0215ca2e277e2246783defb11824a8766a0918e9ddbf348"
     },
     "dataList[id=955310].desc": {
       "pl": "na początku tury <color=#ff9000><mark=#ff000040><b><u>zyskuje Tarczę równą 30% brakującego HP (HP Tarczy nie może przekroczyć 25% Maks. HP)</u></b></mark></color>\n- jeżeli ta jednostka ma [Combustion], traci (Licznik [Combustion] x 1.5)% HP Tarczy\n- Tarcza otrzymuje +100% obrażeń z efektów [Burst]\n\nna koniec tury, jeżeli Tarcza zyskana dzięki temu efektowi została zniszczona, przez resztę tej walki na początku tury zyskuje 1 [DefenseDown] za każde zniszczenie Tarczy (maks. 5)",
@@ -315,8 +294,7 @@
     "dataList[id=955310].name": {
       "pl": "Mechanizm obronny",
       "kr_sha256": "10e672df4df49f6b171673f2f4c8adbec5e53c637f77d91dff76772d4c4bb5bf",
-      "en_sha256": "d79c1a27ae7ae561e0c20644233ba4839d7ee65e0bc8b5303dd82426119feb08",
-      "origin": "ai"
+      "en_sha256": "d79c1a27ae7ae561e0c20644233ba4839d7ee65e0bc8b5303dd82426119feb08"
     },
     "dataList[id=955311].desc": {
       "pl": "gdy jednostka zostanie osłabiona przez Wybór, ta pasywka zastępuje 「Adaptacja」 następującymi efektami\n\nzyskuje 1 Moc [Breath] za każdym razem gdy zadaje obrażenia efektami Umiejętności ataku (maks. 15 na turę)\n- jeżeli cel ma 15+ [ObservedPerson], zyskuje dodatkowo 1 Moc [Breath] przy każdym trafieniu, ale zmniejsza [ObservedPerson] celu o 3\n\nzyskuje +1 Licznik [Breath] za każdym razem gdy otrzymuje obrażenia efektami Umiejętności ataku Grzesznika (maks. 15 na turę)\n- jeżeli cel ma 15+ [ObservedPerson], zyskuje dodatkowo +1 Licznik [Breath] przy każdym otrzymanym trafieniu, ale zmniejsza [ObservedPerson] celu o 3\n\nobrażenia krytyczne nie zwiększają się i nie zmniejszają",
@@ -327,8 +305,7 @@
     "dataList[id=955311].name": {
       "pl": "Nieprzystosowanie",
       "kr_sha256": "0bd2b1cbd86cc9385bd3acb7c5c399aa41c9959fdf0c60c51671690696c77525",
-      "en_sha256": "a6a01cef43c00296f9e54479a01ebed10790daa9b78854f627cb7e580b6cc9da",
-      "origin": "ai"
+      "en_sha256": "a6a01cef43c00296f9e54479a01ebed10790daa9b78854f627cb7e580b6cc9da"
     },
     "dataList[id=955312].desc": {
       "pl": "nakłada efekt [PanicChangeLock]\nna koniec tury, jeżeli ta jednostka jest w Panice, Poczytalność rośnie do 45",
@@ -337,10 +314,9 @@
       "origin": "ai"
     },
     "dataList[id=955312].name": {
-      "pl": "Zablokowana Panika",
+      "pl": "Stała panika",
       "kr_sha256": "022645407df8f1f503b3d72fa79a606d0cf612893766211214b3e4678922de6c",
-      "en_sha256": "a5e1553c8afe13b2d619f5b5d64dc7dbc5f20873838ae1e557d124c8ceaeab2f",
-      "origin": "ai"
+      "en_sha256": "a5e1553c8afe13b2d619f5b5d64dc7dbc5f20873838ae1e557d124c8ceaeab2f"
     },
     "dataList[id=955401].desc": {
       "pl": "otrzymuje -30% obrażeń HP i Poczytalności od [Combustion], [Vibration], [Burst] i [Sinking]\notrzymuje -50% obrażeń od [Laceration]\n\nna początku tury, jeżeli jest Przełamana, dochodzi do siebie z Przełamania. następnie zyskuje 2 [CrimsonTakeDamageUp] i do następnej tury nie może użyć „Sztuka Instalacji nr 3: Improwizowana Klatka Piersiowa\" (1 raz na walkę)\n\nna koniec tury za każde 4 [Combustion] na sobie zyskuje 1 [DefenseDown] w następnej turze (maks. 15)",
@@ -349,10 +325,9 @@
       "origin": "ai"
     },
     "dataList[id=955401].name": {
-      "pl": "Całe Moje Ciało Oddałem Tibii",
+      "pl": "Całe moje ciało należy już do Tibii",
       "kr_sha256": "f906850f61410194e3c7666bd94b55131e6731ab20c101e63cf68c17159b93fa",
-      "en_sha256": "07e0b3e276e8fdcf298520d20d98f9371597be78d5caac5711a70aa6e871d54f",
-      "origin": "ai"
+      "en_sha256": "07e0b3e276e8fdcf298520d20d98f9371597be78d5caac5711a70aa6e871d54f"
     },
     "dataList[id=955601].desc": {
       "pl": "na początku tury, jeżeli nie ma żadnego [TagGameBuff], 1/2/3 sojuszników tej jednostki (poza nią samą) o najniższym poziomie staje się [TagGameBuff] na 3 tury (liczba objętych jednostek rośnie z każdą aktywacją tego efektu)\n\njeżeli <color=#ff9000><mark=#ff000040><b><u>efekt [TagGameBuff] wygaśnie, a jednostka z tym efektem żyje</u></b></mark></color>, aktywują się następujące efekty:\n- wszyscy Grzesznicy otrzymują stałe obrażenia równe 40% własnego HP\n- Poczytalność losowego Grzesznika zdolnego do Erozji E.G.O[TabExplain] lub Paniki zostaje wymuszona na -45\n\njeżeli Grzesznik zabije [TagGameBuff], ten Grzesznik zyskuje 1 [ResultEnhancement] na resztę tej walki (efekt kumuluje się)",
@@ -361,10 +336,9 @@
       "origin": "ai"
     },
     "dataList[id=955601].name": {
-      "pl": "Bawmy się w Berka! Gonię!",
+      "pl": "Gramy w berka! Gonię!",
       "kr_sha256": "87cd233f98e7b511415a5e9f6da55558251c215ac58c94696af908e6bdc6baa2",
-      "en_sha256": "5b25b5f01f8c864b00345f707a42506f73a0e26c6f4449070794a0e4cd71c8c6",
-      "origin": "ai"
+      "en_sha256": "5b25b5f01f8c864b00345f707a42506f73a0e26c6f4449070794a0e4cd71c8c6"
     },
     "dataList[id=955602].desc": {
       "pl": "na koniec tury, jeżeli ta jednostka jest jedynym żyjącym sojusznikiem albo HP Core wynosi 50% lub mniej, używa w następnej turze „Bawmy się Razem Zawsze~!\" (1 raz na walkę)",
@@ -375,8 +349,7 @@
     "dataList[id=955602].name": {
       "pl": "Pobawisz się? Pobawisz się? Pobawisz się?",
       "kr_sha256": "13b656e4bff6fe3bfe6a0de3d7c29c89610dfea5c736a818843619691a2e7d01",
-      "en_sha256": "c58c8f65c984be5918329a17a8e3153cb147ad9368c64e2416603583e295a42f",
-      "origin": "ai"
+      "en_sha256": "c58c8f65c984be5918329a17a8e3153cb147ad9368c64e2416603583e295a42f"
     },
     "dataList[id=955603].desc": {
       "pl": "na początku tury część „Pluszowa Zabawka\" <color=#ff9000><mark=#ff000040><b><u>zyskuje [Protection] równą liczbie sojuszników poza tą jednostką</u></b></mark></color>\n\ngdy część „Pluszowa Zabawka\" zostanie zniszczona, „Pobawisz się?” i pozostali sojusznicy giną",
@@ -385,10 +358,9 @@
       "origin": "ai"
     },
     "dataList[id=955603].name": {
-      "pl": "Koniec Zabawy",
+      "pl": "Koniec zabawy",
       "kr_sha256": "e306d130bcd815e3136ec140860fda67cc31126a5b0ed1345e7dc5219d034133",
-      "en_sha256": "c93d42074a5b06f09263f36f171c5c919af1b9e713cf1476c65a61ae96acd09b",
-      "origin": "ai"
+      "en_sha256": "c93d42074a5b06f09263f36f171c5c919af1b9e713cf1476c65a61ae96acd09b"
     },
     "dataList[id=955604].desc": {
       "pl": "<color=#ff9000><mark=#ff000040><b><u>obrażenia HP otrzymywane przez Core są stałe i wynoszą 0</u></b></mark></color>",
@@ -397,10 +369,9 @@
       "origin": "ai"
     },
     "dataList[id=955604].name": {
-      "pl": "Ukochany Pluszak",
+      "pl": "Ukochana przytulanka",
       "kr_sha256": "bfff809f712add0261ac3f8133ba8717c9f4d57878967e91c4efe7c665a2d084",
-      "en_sha256": "77ab7ae21fa13d42225e440fe3f8d7e8733f5ce9514ef5c639021686d35ad500",
-      "origin": "ai"
+      "en_sha256": "77ab7ae21fa13d42225e440fe3f8d7e8733f5ce9514ef5c639021686d35ad500"
     },
     "dataList[id=955701].desc": {
       "pl": "po pojawieniu się w walce zyskuje [MiddleFingerLeashBuff]",
@@ -409,10 +380,9 @@
       "origin": "ai"
     },
     "dataList[id=955701].name": {
-      "pl": "Stłumiona Siła",
+      "pl": "Stłumiona moc",
       "kr_sha256": "4f90ec3e439a09722f3c754f9a7accb2c0c50cf67c0b33b8c417b95625f32207",
-      "en_sha256": "a354c7d8b6f96c7655c5dce7f5995809113bf64803a4eca8819ef0b68511366a",
-      "origin": "ai"
+      "en_sha256": "a354c7d8b6f96c7655c5dce7f5995809113bf64803a4eca8819ef0b68511366a"
     },
     "dataList[id=956301].desc": {
       "pl": "na początku walki zyskuje Tarczę równą 1.3% HP\nHP nie spada poniżej 90%\n\njeżeli Tarcza tej jednostki pęknie przed końcem 3. tury,\ntura natychmiast się kończy, a w następnej turze aktywuje się <color=#ff6000><mark=#ff000040><b><u>unikatowy wzorzec</u></b></mark></color>\n\npo zakończeniu ataku Umiejętności „Pierwsze Ruchy Płodu\": kończy walkę",
@@ -421,10 +391,9 @@
       "origin": "ai"
     },
     "dataList[id=956301].name": {
-      "pl": "Pierwsze Ruchy Nienarodzonego",
+      "pl": "Pierwsze poruszenia nienarodzonego",
       "kr_sha256": "128b28d51dac10b5d5e47ef9387c9c15b27f61c700fa58b4d3852090e5ccc355",
-      "en_sha256": "a8fde7ab678eb89a3d84c734f171963bc8039108b9f5276a62ce63daff8a0b7f",
-      "origin": "ai"
+      "en_sha256": "a8fde7ab678eb89a3d84c734f171963bc8039108b9f5276a62ce63daff8a0b7f"
     },
     "dataList[id=956401].desc": {
       "pl": "Szybkość tej jednostki jest stała (1); HP tej jednostki nie spada poniżej 1\npierwszy początek tury po pojawieniu się w walce: zyskuje 333 Tarczy\n\npo zakończeniu ataku Umiejętności „Eclosion\" kończy walkę\n- jeżeli Tarcza została zniszczona, zamiast tego rozpoczyna się następna tura, pojawia się <color=#ff6000><mark=#ff000040><b><u>unikatowy Wybór</u></b></mark></color>, a następnie walka się kończy",
@@ -433,10 +402,9 @@
       "origin": "ai"
     },
     "dataList[id=956401].name": {
-      "pl": "Wyklucie - Życie Minione",
+      "pl": "Przepoczwarzenie - Poprzednie życie",
       "kr_sha256": "57d6d7b083952f6220d6a4370d2133f9f9c8efcc1b288aa5972c79e06e38f2a3",
-      "en_sha256": "76da34961470a9b7b10f05641733717e0d50b78c6375fd3ded275f6d82cfc951",
-      "origin": "ai"
+      "en_sha256": "76da34961470a9b7b10f05641733717e0d50b78c6375fd3ded275f6d82cfc951"
     },
     "dataList[id=956402].desc": {
       "pl": "efekty [HeatedWingScales] działają z czterokrotną siłą\n\notrzymuje +100% obrażeń z Umiejętności E.G.O",
@@ -445,10 +413,9 @@
       "origin": "ai"
     },
     "dataList[id=956402].name": {
-      "pl": "Czas Kucia",
+      "pl": "Lata kucia",
       "kr_sha256": "3363a8c6078e4796479c94c9faf6201597f672d25ad8380d1db58d98b564ca93",
-      "en_sha256": "52a2528c22d224baebda9ce515eccf521b150eb17e05deaa01bede8e7fcdb5db",
-      "origin": "ai"
+      "en_sha256": "52a2528c22d224baebda9ce515eccf521b150eb17e05deaa01bede8e7fcdb5db"
     },
     "dataList[id=956501].desc": {
       "pl": "Szybkość tej jednostki jest stała (1); HP tej jednostki nie spada poniżej 1\npierwszy początek tury po pojawieniu się w walce: zyskuje 333 Tarczy\n\npo zakończeniu ataku Umiejętności „Eclosion\" kończy walkę\n- jeżeli Tarcza została zniszczona, zamiast tego rozpoczyna się następna tura, pojawia się <color=#ff6000><mark=#ff000040><b><u>unikatowy Wybór</u></b></mark></color>, a następnie walka się kończy",
@@ -457,10 +424,9 @@
       "origin": "ai"
     },
     "dataList[id=956501].name": {
-      "pl": "Wyklucie - Życie Obecne",
+      "pl": "Przepoczwarzenie - Obecne życie",
       "kr_sha256": "ff854a5021d2a094f1d7e0da5cb22b296b896ab3ec3c9eb18c495d3450e16f0b",
-      "en_sha256": "14d1d9c55a5e52892bca5e108ec8f60d0e0a211c31abf4f816c17798fbc7b3f1",
-      "origin": "ai"
+      "en_sha256": "14d1d9c55a5e52892bca5e108ec8f60d0e0a211c31abf4f816c17798fbc7b3f1"
     },
     "dataList[id=956502].desc": {
       "pl": "efekty [TransparentWingScales] działają z czterokrotną siłą\n\notrzymuje +100% obrażeń z Umiejętności E.G.O",
@@ -469,10 +435,9 @@
       "origin": "ai"
     },
     "dataList[id=956502].name": {
-      "pl": "Kṣaṇa Obrotu",
+      "pl": "Mgnienie obrotu",
       "kr_sha256": "e6d3cd2f31248792074e610a990d6839764ea26b25e21a8fc2cc66e0b04a8430",
-      "en_sha256": "0561be397d7f3e42100719c720e8a8c6c6a7a18598257b10297bd35d465f0b12",
-      "origin": "ai"
+      "en_sha256": "0561be397d7f3e42100719c720e8a8c6c6a7a18598257b10297bd35d465f0b12"
     },
     "dataList[id=956601].desc": {
       "pl": "Szybkość tej jednostki jest stała (1); HP tej jednostki nie spada poniżej 1\npierwszy początek tury po pojawieniu się w walce: zyskuje 333 Tarczy\n\npo zakończeniu ataku Umiejętności „Eclosion\" kończy walkę\n- jeżeli Tarcza została zniszczona, zamiast tego rozpoczyna się następna tura, pojawia się <color=#ff6000><mark=#ff000040><b><u>unikatowy Wybór</u></b></mark></color>, a następnie walka się kończy",
@@ -481,10 +446,9 @@
       "origin": "ai"
     },
     "dataList[id=956601].name": {
-      "pl": "Wyklucie - Życie Przyszłe",
+      "pl": "Przepoczwarzenie - Przyszłe życie",
       "kr_sha256": "282c9fed6d0262378465cff5aabc64b09e3f3ec0ac66aaf9009eeb3516466166",
-      "en_sha256": "041414f24808767936bb2964e8d42403b902873b3cf5010223a541a49818a455",
-      "origin": "ai"
+      "en_sha256": "041414f24808767936bb2964e8d42403b902873b3cf5010223a541a49818a455"
     },
     "dataList[id=956602].desc": {
       "pl": "efekty [RustedWingScales] działają z czterokrotną siłą\n\notrzymuje +100% obrażeń z Umiejętności E.G.O",
@@ -493,10 +457,9 @@
       "origin": "ai"
     },
     "dataList[id=956602].name": {
-      "pl": "Erozja Kalp",
+      "pl": "Rdza niezliczonych kalp",
       "kr_sha256": "e86b86186d5ac4897e08ee0f9afd9ff80db8b99efd1fa0bbbce2f54269c5d1b2",
-      "en_sha256": "b53991d673241b0a7de692aaef8ae8e1c3cf6b5edb0068b244bf412fe81904e2",
-      "origin": "ai"
+      "en_sha256": "b53991d673241b0a7de692aaef8ae8e1c3cf6b5edb0068b244bf412fe81904e2"
     },
     "dataList[id=9567010].desc": {
       "pl": "gdy aktywny jest [StackPastActivate], zyskuje następujące efekty:\n- za każdym razem gdy otrzymuje trafienie od Grzesznika, nakłada na atakującego Grzesznika 1 [Combustion] i zwiększa Licznik [Combustion] o 1\n- Umiejętność „Ogień Kalpy” zyskuje Moc Końcową +2, a jej ostatnia moneta zyskuje efekt „przy trafieniu zadaje (Stos [StackPastActivate]/2) obrażeń Poczytalności (zaokrąglone w dół)\"\n- na początku tury nakłada 5 [TakeHpHealReduce] i 3 [CrimsonTakeDamageUp] na wszystkich Grzeszników z sumą (Moc [Combustion] + Licznik [Combustion]) 10 lub wyższą",
@@ -505,10 +468,9 @@
       "origin": "ai"
     },
     "dataList[id=9567010].name": {
-      "pl": "Przeszłość [過去]",
+      "pl": "Przeszłość",
       "kr_sha256": "62ac79ad3220aaaec1af3d0faa56c957779c9720eefe546d890769be8967fdaa",
-      "en_sha256": "9ade8c86d8b7cbf75091e96c3f7733bb6e2c60a9329cbb8f0f69b6ded1a58f04",
-      "origin": "ai"
+      "en_sha256": "9ade8c86d8b7cbf75091e96c3f7733bb6e2c60a9329cbb8f0f69b6ded1a58f04"
     },
     "dataList[id=9567011].desc": {
       "pl": "gdy aktywny jest [StackPastActivate], zyskuje następujące efekty:\n<mark=#000000AA>- <color=#ff9000><s></color>za każdym razem gdy otrzymuje trafienie od Grzesznika, nakłada na atakującego\nGrzesznika 1 [Combustion] i zwiększa Licznik [Combustion] o 1<color=#ff0000></s></color></mark>\n- Umiejętność „Ogień Kalpy” zyskuje Moc Końcową +2, a jej ostatnia moneta zyskuje efekt „przy trafieniu zadaje (Stos [StackPastActivate]/2) obrażeń Poczytalności (zaokrąglone w dół)\"\n- na początku tury nakłada 5 [TakeHpHealReduce] i 3 [CrimsonTakeDamageUp] na wszystkich Grzeszników z sumą (Moc [Combustion] + Licznik [Combustion]) 10 lub wyższą",
@@ -517,10 +479,9 @@
       "origin": "ai"
     },
     "dataList[id=9567011].name": {
-      "pl": "Przeszłość [過去]",
+      "pl": "Przeszłość",
       "kr_sha256": "62ac79ad3220aaaec1af3d0faa56c957779c9720eefe546d890769be8967fdaa",
-      "en_sha256": "9ade8c86d8b7cbf75091e96c3f7733bb6e2c60a9329cbb8f0f69b6ded1a58f04",
-      "origin": "ai"
+      "en_sha256": "9ade8c86d8b7cbf75091e96c3f7733bb6e2c60a9329cbb8f0f69b6ded1a58f04"
     },
     "dataList[id=9567012].desc": {
       "pl": "gdy aktywny jest [StackPastActivate], zyskuje następujące efekty:\n- za każdym razem gdy otrzymuje trafienie od Grzesznika, nakłada na atakującego Grzesznika 1 [Combustion] i zwiększa Licznik [Combustion] o 1\n<mark=#000000AA>- <color=#ff9000><s></color>Umiejętność „Ogień Kalpy” zyskuje Moc Końcową +2, a jej ostatnia moneta zyskuje efekt „przy trafieniu zadaje (Stos\n[StackPastActivate]/2) obrażeń Poczytalności (zaokrąglone w dół)\"<color=#ff0000></s></color></mark>\n- na początku tury nakłada 5 [TakeHpHealReduce] i 3 [CrimsonTakeDamageUp] na wszystkich Grzeszników z sumą (Moc [Combustion] + Licznik [Combustion]) 10 lub wyższą",
@@ -529,10 +490,9 @@
       "origin": "ai"
     },
     "dataList[id=9567012].name": {
-      "pl": "Przeszłość [過去]",
+      "pl": "Przeszłość",
       "kr_sha256": "62ac79ad3220aaaec1af3d0faa56c957779c9720eefe546d890769be8967fdaa",
-      "en_sha256": "9ade8c86d8b7cbf75091e96c3f7733bb6e2c60a9329cbb8f0f69b6ded1a58f04",
-      "origin": "ai"
+      "en_sha256": "9ade8c86d8b7cbf75091e96c3f7733bb6e2c60a9329cbb8f0f69b6ded1a58f04"
     },
     "dataList[id=9567013].desc": {
       "pl": "gdy aktywny jest [StackPastActivate], zyskuje następujące efekty:\n- za każdym razem gdy otrzymuje trafienie od Grzesznika, nakłada na atakującego Grzesznika 1 [Combustion] i zwiększa Licznik [Combustion] o 1\n- Umiejętność „Ogień Kalpy” zyskuje Moc Końcową +2, a jej ostatnia moneta zyskuje efekt „przy trafieniu zadaje (Stos [StackPastActivate]/2) obrażeń Poczytalności (zaokrąglone w dół)\"\n<mark=#000000AA>- <color=#ff9000><s></color>na początku tury nakłada 5 [TakeHpHealReduce] i 3 [CrimsonTakeDamageUp] na wszystkich Grzeszników z sumą (Moc [Combustion] + Licznik\n[Combustion]) 10 lub wyższą<color=#ff0000></s></color></mark>",
@@ -541,10 +501,9 @@
       "origin": "ai"
     },
     "dataList[id=9567013].name": {
-      "pl": "Przeszłość [過去]",
+      "pl": "Przeszłość",
       "kr_sha256": "62ac79ad3220aaaec1af3d0faa56c957779c9720eefe546d890769be8967fdaa",
-      "en_sha256": "9ade8c86d8b7cbf75091e96c3f7733bb6e2c60a9329cbb8f0f69b6ded1a58f04",
-      "origin": "ai"
+      "en_sha256": "9ade8c86d8b7cbf75091e96c3f7733bb6e2c60a9329cbb8f0f69b6ded1a58f04"
     },
     "dataList[id=9567020].desc": {
       "pl": "gdy aktywny jest [StackPresentActivate], zyskuje następujące efekty:\n- przy trafieniu krytycznym nie traci Liczników [Breath]; na początku tury zyskuje (2 + liczba Grzeszników) [Breath] i zwiększa Licznik [Breath]\n- Umiejętność „Odparcie Zła” zyskuje Moc Końcową +2, a jej ostatnia moneta zyskuje efekt „przy trafieniu podnosi Próg Przełamania o (Stos [StackPresentActivate]/2) (zaokrąglone w dół)\"\n- przy trafieniu krytycznym zadaje +((Moc [Breath] na sobie + Licznik [Breath] na sobie) x 2)% obrażeń (maks. 120%; w razie przegranej Starcia stosowana jest tylko 1/3 pełnej wartości efektu)",
@@ -553,10 +512,9 @@
       "origin": "ai"
     },
     "dataList[id=9567020].name": {
-      "pl": "Teraźniejszość [現在]",
+      "pl": "Teraźniejszość",
       "kr_sha256": "9a5e85accbc9d5735dafb1ecea8f360ffce86cbaa2f026f884fb0774817d84fd",
-      "en_sha256": "6c050f05884257fd5806b1ffbe382a16037e1ade6e635b309fee8a245d61713e",
-      "origin": "ai"
+      "en_sha256": "6c050f05884257fd5806b1ffbe382a16037e1ade6e635b309fee8a245d61713e"
     },
     "dataList[id=9567021].desc": {
       "pl": "gdy aktywny jest [StackPresentActivate], zyskuje następujące efekty:\n<mark=#000000AA>- <color=#e5e5e5><s></color>przy trafieniu krytycznym nie traci Liczników [Breath]; na początku tury zyskuje (2 + liczba Grzeszników) [Breath] i zwiększa Licznik [Breath]<color=#ff0000></s></color></mark>\n- Umiejętność „Odparcie Zła” zyskuje Moc Końcową +2, a jej ostatnia moneta zyskuje efekt „przy trafieniu podnosi Próg Przełamania o (Stos [StackPresentActivate]/2) (zaokrąglone w dół)\"\n- przy trafieniu krytycznym zadaje +((Moc [Breath] na sobie + Licznik [Breath] na sobie) x 2)% obrażeń (maks. 120%; w razie przegranej Starcia stosowana jest tylko 1/3 pełnej wartości efektu)",
@@ -565,10 +523,9 @@
       "origin": "ai"
     },
     "dataList[id=9567021].name": {
-      "pl": "Teraźniejszość [現在]",
+      "pl": "Teraźniejszość",
       "kr_sha256": "9a5e85accbc9d5735dafb1ecea8f360ffce86cbaa2f026f884fb0774817d84fd",
-      "en_sha256": "6c050f05884257fd5806b1ffbe382a16037e1ade6e635b309fee8a245d61713e",
-      "origin": "ai"
+      "en_sha256": "6c050f05884257fd5806b1ffbe382a16037e1ade6e635b309fee8a245d61713e"
     },
     "dataList[id=9567022].desc": {
       "pl": "gdy aktywny jest [StackPresentActivate], zyskuje następujące efekty:\n- przy trafieniu krytycznym nie traci Liczników [Breath]; na początku tury zyskuje (2 + liczba Grzeszników) [Breath] i zwiększa Licznik [Breath]\n<mark=#000000AA>- <color=#e5e5e5><s></color>Umiejętność „Odparcie Zła” zyskuje Moc Końcową +2, a jej ostatnia moneta zyskuje efekt „przy trafieniu podnosi Próg Przełamania o (Stos [StackPresentActivate]/2) (zaokrąglone w dół)\"<color=#ff0000></s></color></mark>\n- przy trafieniu krytycznym zadaje +((Moc [Breath] na sobie + Licznik [Breath] na sobie) x 2)% obrażeń (maks. 120%; w razie przegranej Starcia stosowana jest tylko 1/3 pełnej wartości efektu)",
@@ -577,10 +534,9 @@
       "origin": "ai"
     },
     "dataList[id=9567022].name": {
-      "pl": "Teraźniejszość [現在]",
+      "pl": "Teraźniejszość",
       "kr_sha256": "9a5e85accbc9d5735dafb1ecea8f360ffce86cbaa2f026f884fb0774817d84fd",
-      "en_sha256": "6c050f05884257fd5806b1ffbe382a16037e1ade6e635b309fee8a245d61713e",
-      "origin": "ai"
+      "en_sha256": "6c050f05884257fd5806b1ffbe382a16037e1ade6e635b309fee8a245d61713e"
     },
     "dataList[id=9567023].desc": {
       "pl": "gdy aktywny jest [StackPresentActivate], zyskuje następujące efekty:\n- przy trafieniu krytycznym nie traci Liczników [Breath]; na początku tury zyskuje (2 + liczba Grzeszników) [Breath] i zwiększa Licznik [Breath]\n- Umiejętność „Odparcie Zła” zyskuje Moc Końcową +2, a jej ostatnia moneta zyskuje efekt „przy trafieniu podnosi Próg Przełamania o (Stos [StackPresentActivate]/2) (zaokrąglone w dół)\"\n<mark=#000000AA>- <color=#e5e5e5><s></color>przy trafieniu krytycznym zadaje +((Moc [Breath] na sobie + Licznik [Breath] na sobie) x 2)% obrażeń (maks. 120%; w razie przegranej Starcia stosowana jest tylko 1/3 pełnej wartości efektu)<color=#ff0000></s></color></mark>",
@@ -589,10 +545,9 @@
       "origin": "ai"
     },
     "dataList[id=9567023].name": {
-      "pl": "Teraźniejszość [現在]",
+      "pl": "Teraźniejszość",
       "kr_sha256": "9a5e85accbc9d5735dafb1ecea8f360ffce86cbaa2f026f884fb0774817d84fd",
-      "en_sha256": "6c050f05884257fd5806b1ffbe382a16037e1ade6e635b309fee8a245d61713e",
-      "origin": "ai"
+      "en_sha256": "6c050f05884257fd5806b1ffbe382a16037e1ade6e635b309fee8a245d61713e"
     },
     "dataList[id=9567030].desc": {
       "pl": "gdy aktywny jest [StackFutureActivate], zyskuje następujące efekty:\n- na początku tury wszyscy Grzesznicy zyskują +(3 + numer bieżącej tury/2) Licznika [Laceration] (zaokrąglone w górę)\n- Umiejętność „Bloodflower\" zyskuje Moc Końcową +2, a jej ostatnia moneta zyskuje efekt „przy trafieniu przywraca sobie (Stos [StackFutureActivate] x 3) HP\"\n- za każdym razem gdy [Laceration] aktywuje się na tej jednostce lub na Grzesznikach, przywraca HP równe obrażeniom tego [Laceration] (zaokrąglone w dół)",
@@ -601,10 +556,9 @@
       "origin": "ai"
     },
     "dataList[id=9567030].name": {
-      "pl": "Przyszłość [未來]",
+      "pl": "Przyszłość",
       "kr_sha256": "11b30a91cb4590c06e199d8f9a9eb8fd690ceaf2427cb66519560b3ec98cba47",
-      "en_sha256": "fa71a7c42fc03a65a8ff0eebcca255d9c2e5796130fb6f8b6f80eec04f8dc5bb",
-      "origin": "ai"
+      "en_sha256": "fa71a7c42fc03a65a8ff0eebcca255d9c2e5796130fb6f8b6f80eec04f8dc5bb"
     },
     "dataList[id=9567031].desc": {
       "pl": "gdy aktywny jest [StackFutureActivate], zyskuje następujące efekty:\n<mark=#000000AA>- <color=#d93737><s></color>na początku tury wszyscy Grzesznicy zyskują +(3 + numer bieżącej\ntury/2) Licznika [Laceration] (zaokrąglone w górę)<color=#ff0000></s></color></mark>\n- Umiejętność „Bloodflower\" zyskuje Moc Końcową +2, a jej ostatnia moneta zyskuje efekt „przy trafieniu przywraca sobie (Stos [StackFutureActivate] x 3) HP\"\n- za każdym razem gdy [Laceration] aktywuje się na tej jednostce lub na Grzesznikach, przywraca HP równe obrażeniom tego [Laceration] (zaokrąglone w dół)",
@@ -613,10 +567,9 @@
       "origin": "ai"
     },
     "dataList[id=9567031].name": {
-      "pl": "Przyszłość [未來]",
+      "pl": "Przyszłość",
       "kr_sha256": "11b30a91cb4590c06e199d8f9a9eb8fd690ceaf2427cb66519560b3ec98cba47",
-      "en_sha256": "fa71a7c42fc03a65a8ff0eebcca255d9c2e5796130fb6f8b6f80eec04f8dc5bb",
-      "origin": "ai"
+      "en_sha256": "fa71a7c42fc03a65a8ff0eebcca255d9c2e5796130fb6f8b6f80eec04f8dc5bb"
     },
     "dataList[id=9567032].desc": {
       "pl": "gdy aktywny jest [StackFutureActivate], zyskuje następujące efekty:\n- na początku tury wszyscy Grzesznicy zyskują +(3 + numer bieżącej tury/2) Licznika [Laceration] (zaokrąglone w górę)\n<mark=#000000AA>- <color=#d93737><s></color>Umiejętność „Bloodflower\" zyskuje Moc Końcową +2, a jej ostatnia moneta zyskuje efekt „przy trafieniu\nprzywraca sobie (Stos [StackFutureActivate] x 3) HP\"<color=#ff0000></s></color></mark>\n- za każdym razem gdy [Laceration] aktywuje się na tej jednostce lub na Grzesznikach, przywraca HP równe obrażeniom tego [Laceration] (zaokrąglone w dół)",
@@ -625,10 +578,9 @@
       "origin": "ai"
     },
     "dataList[id=9567032].name": {
-      "pl": "Przyszłość [未來]",
+      "pl": "Przyszłość",
       "kr_sha256": "11b30a91cb4590c06e199d8f9a9eb8fd690ceaf2427cb66519560b3ec98cba47",
-      "en_sha256": "fa71a7c42fc03a65a8ff0eebcca255d9c2e5796130fb6f8b6f80eec04f8dc5bb",
-      "origin": "ai"
+      "en_sha256": "fa71a7c42fc03a65a8ff0eebcca255d9c2e5796130fb6f8b6f80eec04f8dc5bb"
     },
     "dataList[id=9567033].desc": {
       "pl": "gdy aktywny jest [StackFutureActivate], zyskuje następujące efekty:\n- na początku tury wszyscy Grzesznicy zyskują +(3 + numer bieżącej tury/2) Licznika [Laceration] (zaokrąglone w górę)\n- Umiejętność „Bloodflower\" zyskuje Moc Końcową +2, a jej ostatnia moneta zyskuje efekt „przy trafieniu przywraca sobie (Stos [StackFutureActivate] x 3) HP\"\n<mark=#000000AA>- <color=#d93737><s></color>za każdym razem gdy [Laceration] aktywuje się na tej jednostce lub na Grzesznikach, przywraca HP równe\nobrażeniom tego [Laceration] (zaokrąglone w dół)<color=#ff0000></s></color></mark>",
@@ -637,10 +589,9 @@
       "origin": "ai"
     },
     "dataList[id=9567033].name": {
-      "pl": "Przyszłość [未來]",
+      "pl": "Przyszłość",
       "kr_sha256": "11b30a91cb4590c06e199d8f9a9eb8fd690ceaf2427cb66519560b3ec98cba47",
-      "en_sha256": "fa71a7c42fc03a65a8ff0eebcca255d9c2e5796130fb6f8b6f80eec04f8dc5bb",
-      "origin": "ai"
+      "en_sha256": "fa71a7c42fc03a65a8ff0eebcca255d9c2e5796130fb6f8b6f80eec04f8dc5bb"
     },
     "dataList[id=956704].desc": {
       "pl": "przy 10+ Starciach z tym samym celem, w Starciu Moc Starcia losowo rośnie lub maleje o (liczba Starć/10) (zaokrąglone w dół)\n\nna początku walki:\n- rozpoczyna walkę z HP równym HP Motyla[TabExplain] Splątanych Żywotów::Kokon (bez Tarczy)\n- zyskuje po 10 Stosów [StackPastActivate] / [StackPresentActivate] / [StackFutureActivate]\n\nprzy poniżej 66%/33% HP zyskuje nowe wzorce slotów\n- gdy HP tej jednostki po raz pierwszy w tej walce spadnie <color=#ff6000><mark=#ff000040><b><u>poniżej 66%/33%</u></b></mark></color>, w następnej turze <color=#ff6000><mark=#ff000040><b><u>zyskuje po 10 Stosów [StackPastActivate], [StackPresentActivate] i [StackFutureActivate]</u></b></mark></color>",
@@ -649,10 +600,9 @@
       "origin": "ai"
     },
     "dataList[id=956704].name": {
-      "pl": "Przyczynowość Łącząca Przeszłość, Teraźniejszość i Przyszłość [三世因果]",
+      "pl": "Przyczynowość trzech czasów",
       "kr_sha256": "3768167e3ff2b8e31804320359721d1762d22ae48eb20fcc1e750fc475b1be46",
-      "en_sha256": "6170bd6426e4b3dd1befc5e68adeec22fdd8287165b4982d20864d65d7f55d8e",
-      "origin": "ai"
+      "en_sha256": "6170bd6426e4b3dd1befc5e68adeec22fdd8287165b4982d20864d65d7f55d8e"
     },
     "dataList[id=956705].desc": {
       "pl": "na początku tury <color=#ff6000><mark=#ff000040><b><u>aktywuje się stan czasu o najwyższej wartości</u></b></mark></color> spośród [StackPastActivate], [StackPresentActivate] i [StackFutureActivate], a jednostka używa specjalnej Umiejętności\n- jeżeli kilka stanów czasu ma najwyższą wartość, aktywny stan czasu pozostaje bez zmian\n- nieaktywne stany czasu zmieniają się odpowiednio w [StackPast], [StackPresent] lub [StackFuture]\n- gdy <color=#ff6000><mark=#ff000040><b><u>aktywny stan czasu ulegnie zmianie</u></b></mark></color>, zyskuje 1 [TimeGap]\n\n<color=#ff6000><mark=#ff000040><b><u>za każdym razem gdy Iluzoryczny Motyl[TabExplain] Splątanych Żywotów::Przeszłość / Teraźniejszość / Przyszłość zostaną trafione jako główne cele</u></b></mark></color>, Motyl[TabExplain] Splątanych Żywotów::Motyl traci Stos [StackPastActivate] / [StackPresentActivate] / [StackFutureActivate]\n\n<color=#ff6000><mark=#ff000040><b><u>wyższe Stosy [StackPastActivate] / [StackPresentActivate] / [StackFutureActivate]</u></b></mark></color> sprawiają, że Moc Umiejętności i obrażenia Motyla[TabExplain] Splątanych Żywotów::Motyl stają się <color=#ff6000><mark=#ff000040><b><u>znacznie większe</u></b></mark></color>, a <color=#ff6000><mark=#ff000040><b><u>nakładane i otrzymywane wartości statusów znacznie rosną</u></b></mark></color>",
@@ -661,10 +611,9 @@
       "origin": "ai"
     },
     "dataList[id=956705].name": {
-      "pl": "Chwila Splecionych Żywotów",
+      "pl": "Czas splątanych żywotów",
       "kr_sha256": "05898259217c216cf86420d8b6919c36d7b63de044ab23cc5910523630745e2c",
-      "en_sha256": "a79a4ee57147999ccfeb9023aeb7c3fa7c9aa2a1c88e88e6720def752737d8f0",
-      "origin": "ai"
+      "en_sha256": "a79a4ee57147999ccfeb9023aeb7c3fa7c9aa2a1c88e88e6720def752737d8f0"
     },
     "dataList[id=956801].desc": {
       "pl": "na początku walki zyskuje 3 [YesdragonSelfRefraction]\nna koniec tury zyskuje 1 [YesdragonSelfRefraction] w następnej turze\nza każdym razem gdy pasywka „Thundering Wrath\" się aktywuje, z tego efektu zyskuje o 1 [YesdragonSelfRefraction] więcej",
@@ -673,10 +622,9 @@
       "origin": "ai"
     },
     "dataList[id=956801].name": {
-      "pl": "Życie Zawieszone na Klinie [一櫼之命]",
+      "pl": "Życie zawieszone na klinie",
       "kr_sha256": "198d90f093df10f76f11989773cd6585ed846fe92516019b1b2036d18c1a63d1",
-      "en_sha256": "9bc3bb066a179e45e458c7086b8d3620ff9ad6b37b0a342f579baed67760a847",
-      "origin": "ai"
+      "en_sha256": "9bc3bb066a179e45e458c7086b8d3620ff9ad6b37b0a342f579baed67760a847"
     },
     "dataList[id=956802].desc": {
       "pl": "część „Odwrócona Łuska” otrzymuje obrażenia tylko z Umiejętności, dla których jest głównym celem; nie otrzymuje obrażeń z innych źródeł\ngdy część „Odwrócona Łuska” zostanie trafiona, znika ze slotów Umiejętności w następnej turze; za każdy Stos [YesdragonSelfRefraction] zużyty przez Umiejętność „Gniew Odwróconej Łuski\" zyskuje 1 [AttackUp] i 1 [DefenseDown]",
@@ -685,10 +633,9 @@
       "origin": "ai"
     },
     "dataList[id=956802].name": {
-      "pl": "Grzmiący Gniew [震怒]",
+      "pl": "Grzmiący gniew",
       "kr_sha256": "f5039c89cec21930d600e1c966e1a0b408a79bb45ed4120e04e6e644038d09db",
-      "en_sha256": "4ac28d9fd1ce5287af695b991382337a6b72316cef39f4c6476240d3cafd5aa9",
-      "origin": "ai"
+      "en_sha256": "4ac28d9fd1ce5287af695b991382337a6b72316cef39f4c6476240d3cafd5aa9"
     },
     "dataList[id=956804].desc": {
       "pl": "niezależna od [Agility] i [Binding]\notrzymuje -50% obrażeń HP od [Combustion], [Laceration], [Vibration], [Burst] i [Sinking]; [Vibration] podnosi Próg Przełamania o 50% mniej",
@@ -697,10 +644,9 @@
       "origin": "ai"
     },
     "dataList[id=956804].name": {
-      "pl": "Smocza Łuska",
+      "pl": "Smocza łuska",
       "kr_sha256": "e909e0eac9d2196a18bcc827dcbb32a887d752f65cd555995fee2a6a000548ba",
-      "en_sha256": "e87cb140325578cb268d1ecc21062eef448ea4542283c22c71c87a19b874494b",
-      "origin": "ai"
+      "en_sha256": "e87cb140325578cb268d1ecc21062eef448ea4542283c22c71c87a19b874494b"
     },
     "dataList[id=956805].desc": {
       "pl": "na początku walki część Head zyskuje Tarczę równą 100% Maks. HP tej jednostki\nna koniec tury nie traci Tarczy\ngdy Tarcza pęknie, rozpoczyna się nowa faza",
@@ -709,10 +655,9 @@
       "origin": "ai"
     },
     "dataList[id=956805].name": {
-      "pl": "Nieosiągalne Niebiosa",
+      "pl": "Nieosiągalne niebiosa",
       "kr_sha256": "ced7964b2a070b6145737b829158564e8080113c88844f0e7560596eee7d17ad",
-      "en_sha256": "ba1e86f8eb439bb42166dfc94338ed3b0e0a76b5db301a75dfc28e50b0b30a03",
-      "origin": "ai"
+      "en_sha256": "ba1e86f8eb439bb42166dfc94338ed3b0e0a76b5db301a75dfc28e50b0b30a03"
     },
     "dataList[id=956901].desc": {
       "pl": "wszystkie Części mogą być zniszczone, ale nie da się ich odciąć\nzniszczone Części po 3 turach <noparse>odrastają</noparse> z 30% HP",
@@ -721,10 +666,9 @@
       "origin": "ai"
     },
     "dataList[id=956901].name": {
-      "pl": "Splamione Ciało",
+      "pl": "Splugawione ciało",
       "kr_sha256": "b68834a0b4f169d97c8d52810fd9a49131da76112a1368c53a476cf5045f2267",
-      "en_sha256": "7a9e37efdaa5eee43189986bd8223daf79ce1f4a51749c915ff8ffacdd4090b8",
-      "origin": "ai"
+      "en_sha256": "7a9e37efdaa5eee43189986bd8223daf79ce1f4a51749c915ff8ffacdd4090b8"
     },
     "dataList[id=956902].desc": {
       "pl": "nie może zginąć dopóki część „Klin Grzebiący Kwiaty” nie zostanie zniszczona",
@@ -733,10 +677,9 @@
       "origin": "ai"
     },
     "dataList[id=956902].name": {
-      "pl": "Życie Zawieszone na Klinie [一櫼之命]",
+      "pl": "Życie zawieszone na klinie",
       "kr_sha256": "198d90f093df10f76f11989773cd6585ed846fe92516019b1b2036d18c1a63d1",
-      "en_sha256": "9bc3bb066a179e45e458c7086b8d3620ff9ad6b37b0a342f579baed67760a847",
-      "origin": "ai"
+      "en_sha256": "9bc3bb066a179e45e458c7086b8d3620ff9ad6b37b0a342f579baed67760a847"
     },
     "dataList[id=956903].desc": {
       "pl": "gdy część „Odwrócona Łuska” zostanie zniszczona, pasywka „Thundering Wrath\" nie aktywuje się\ndopóki część „Odwrócona Łuska” jest zniszczona, wszystkie Części zyskują 3 [AttackUp] i 6 [DefenseDown]",
@@ -745,10 +688,9 @@
       "origin": "ai"
     },
     "dataList[id=956903].name": {
-      "pl": "Złamana Łuska",
+      "pl": "Pęknięta łuska",
       "kr_sha256": "48aebf1a0edaac619cbcccc3ebdf5d2958b99a61d1f28bacf6f42ea60b7e0dcf",
-      "en_sha256": "9b6b003c9d0d2084c7a9860c4003be1f7ad4748d36bf5688bcc7f0584e9e04f1",
-      "origin": "ai"
+      "en_sha256": "9b6b003c9d0d2084c7a9860c4003be1f7ad4748d36bf5688bcc7f0584e9e04f1"
     },
     "dataList[id=956904].desc": {
       "pl": "dopóki część Head jest zniszczona, wszystkie Części zyskują 2 [Vulnerable] co turę",
@@ -757,10 +699,9 @@
       "origin": "ai"
     },
     "dataList[id=956904].name": {
-      "pl": "Strzaskana Czaszka",
+      "pl": "Strzaskana głowa",
       "kr_sha256": "fde16c1961f99980cd3a53e45062d39e8b433d4d446310fd0a82826af7462d32",
-      "en_sha256": "41f0ff775425386a6e4f5950432c32d559dd021c94a050e78a44ef0959aa79dd",
-      "origin": "ai"
+      "en_sha256": "41f0ff775425386a6e4f5950432c32d559dd021c94a050e78a44ef0959aa79dd"
     },
     "dataList[id=956907].desc": {
       "pl": "na początku walki zyskuje 3 [YesdragonSelfRefraction]\nna koniec tury zyskuje 1 [YesdragonSelfRefraction] w następnej turze\nza każdym razem gdy pasywka „Thundering Wrath\" się aktywuje, z tego efektu zyskuje o 1 [YesdragonSelfRefraction] więcej\n- gdy część „Odwrócona Łuska” zostanie zniszczona, przyrost wartości zostaje zresetowany",
@@ -769,10 +710,9 @@
       "origin": "ai"
     },
     "dataList[id=956907].name": {
-      "pl": "Wybuchowy Rozkwit Grzebiących Kwiatów Śliwy [梅花滿開]",
+      "pl": "Pełny rozkwit śliwy",
       "kr_sha256": "8b4c8cec6b3956e70667926b6360407044c1b74c7e753ac845bb5fefd2be529d",
-      "en_sha256": "e0cde0df06e9652c1fd49c334249be0529d29d5c2b90a9753290a634c448c326",
-      "origin": "ai"
+      "en_sha256": "e0cde0df06e9652c1fd49c334249be0529d29d5c2b90a9753290a634c448c326"
     },
     "dataList[id=956908].desc": {
       "pl": "część „Odwrócona Łuska” otrzymuje obrażenia tylko z Umiejętności, dla których jest głównym celem; nie otrzymuje obrażeń z innych źródeł\ngdy część „Odwrócona Łuska” zostanie trafiona, znika ze slotów Umiejętności w następnej turze; za każdy Stos [YesdragonSelfRefraction] zużyty przez Umiejętność „Gniew Odwróconej Łuski\" zyskuje 1 [AttackUp] i 1 [DefenseDown]",
@@ -781,10 +721,9 @@
       "origin": "ai"
     },
     "dataList[id=956908].name": {
-      "pl": "Grzmiący Gniew [震怒]",
+      "pl": "Grzmiący gniew",
       "kr_sha256": "f5039c89cec21930d600e1c966e1a0b408a79bb45ed4120e04e6e644038d09db",
-      "en_sha256": "4ac28d9fd1ce5287af695b991382337a6b72316cef39f4c6476240d3cafd5aa9",
-      "origin": "ai"
+      "en_sha256": "4ac28d9fd1ce5287af695b991382337a6b72316cef39f4c6476240d3cafd5aa9"
     },
     "dataList[id=957001].desc": {
       "pl": "na początku tury zyskuje Tarczę równą 300% Maks. HP Core\n- ten efekt nie aktywuje się gdy wyposażone są Umiejętności ataku\nna początku tury, jeżeli jest Przełamana, dochodzi do siebie z Przełamania",
@@ -793,10 +732,9 @@
       "origin": "ai"
     },
     "dataList[id=957001].name": {
-      "pl": "Smocza Żyła [龍脈]",
+      "pl": "Smocza żyła",
       "kr_sha256": "7d66a0ed7f29f9ebdc21f1bd2d26da9179482aeb1b4b56cab4a650a832193e5d",
-      "en_sha256": "b61fa89633293f96d378ae704c8408dcb903d1a20ea240747ebea06b0e19de49",
-      "origin": "ai"
+      "en_sha256": "b61fa89633293f96d378ae704c8408dcb903d1a20ea240747ebea06b0e19de49"
     },
     "dataList[id=957002].desc": {
       "pl": "przy otrzymaniu trafienia nakłada [YesdragonPower] na atakującego w następnej turze\n\nnatychmiast po śmierci nakłada [YesdragonPower] na wszystkich Grzeszników",
@@ -805,10 +743,9 @@
       "origin": "ai"
     },
     "dataList[id=957002].name": {
-      "pl": "Krwawiąca Smocza Żyła",
+      "pl": "Krwawiąca smocza żyła",
       "kr_sha256": "9bd91ab14dae2695bab7dc12d6091b822ea5e23197d183a4c6a2815f58024106",
-      "en_sha256": "8d446c7d7ef2da4c95f587f84e76754183b34b3493277875ee931ad0963ab20f",
-      "origin": "ai"
+      "en_sha256": "8d446c7d7ef2da4c95f587f84e76754183b34b3493277875ee931ad0963ab20f"
     },
     "dataList[id=957003].desc": {
       "pl": "gdy ta jednostka otrzyma obrażenia sprowadzające jej HP do 0, w tej turze jej HP nie spada poniżej 1; dochodzi do siebie z Przełamania od obrażeń\nprzez resztę tury ta jednostka nie może zostać Przełamana ani zginąć od obrażeń, a na samym końcu tury używa Umiejętności „Impale the Self, Impurity[TabExplain] to Purge\"",
@@ -817,10 +754,9 @@
       "origin": "ai"
     },
     "dataList[id=957003].name": {
-      "pl": "Ostatni Blask [回光返照]",
+      "pl": "Ostatni blask",
       "kr_sha256": "cd1b7bfb0a088d81f79ebc1674f5e8127fc731bc9f11be0b8a8e228a91b4b618",
-      "en_sha256": "d0e8f74d387731f1b417030a2d4cadf1eee8f8b4c5deb16c9354886c02cc7757",
-      "origin": "ai"
+      "en_sha256": "d0e8f74d387731f1b417030a2d4cadf1eee8f8b4c5deb16c9354886c02cc7757"
     },
     "dataList[id=957004].desc": {
       "pl": "ta jednostka nie może być leczona ani korzystać z Asysty obronnej[TabExplain]\notrzymuje obrażenia tylko z Umiejętności, dla których jest głównym celem; nie otrzymuje obrażeń z innych źródeł",
@@ -829,10 +765,9 @@
       "origin": "ai"
     },
     "dataList[id=957004].name": {
-      "pl": "Wzniosła Energia",
+      "pl": "Wyniosła energia",
       "kr_sha256": "f78afef270f1856f8d8f324c1f2686de4c5516fa8f3c6196d828f93c3a3b4a95",
-      "en_sha256": "00affa6d1bd117b88685e35b901bdd07b81035fc5a1c1f10b3861eac1d527581",
-      "origin": "ai"
+      "en_sha256": "00affa6d1bd117b88685e35b901bdd07b81035fc5a1c1f10b3861eac1d527581"
     },
     "dataList[id=957006].desc": {
       "pl": "Nie Można się Wycofać",
@@ -841,10 +776,9 @@
       "origin": "ai"
     },
     "dataList[id=957006].name": {
-      "pl": "Załamane Wyjście",
+      "pl": "Załamane wyjście",
       "kr_sha256": "173d2edcc9c05a00aadd722c8e06dfda730982c3dd0f1ed145c211d5dafb3aa7",
-      "en_sha256": "73e8fb8bba6b33188d284ce166ee33b15cd422bb4ff2be3314615727318eb0b4",
-      "origin": "ai"
+      "en_sha256": "73e8fb8bba6b33188d284ce166ee33b15cd422bb4ff2be3314615727318eb0b4"
     },
     "dataList[id=957101].desc": {
       "pl": "gdy zostanie trafiona Umiejętnością „Levinfall\" Yinglonga, natychmiast ginie i nakłada 1 [YesdragonSelfRefraction] na Yinglonga",
@@ -853,10 +787,9 @@
       "origin": "ai"
     },
     "dataList[id=957101].name": {
-      "pl": "Powrót do Źródła [物歸原主]",
+      "pl": "Powrót do prawowitego właściciela",
       "kr_sha256": "c466e989322179b84eebf6411decfba7baefeb4b83aa42b035f4eac05bec4b77",
-      "en_sha256": "1097eae5c5b4756308336f11c8cbd42c35ed10562e0dfaeab5c601761fbb7d93",
-      "origin": "ai"
+      "en_sha256": "1097eae5c5b4756308336f11c8cbd42c35ed10562e0dfaeab5c601761fbb7d93"
     },
     "dataList[id=957201].desc": {
       "pl": "wyświetla aktualny Stos [StackPastActivate] jednostki Motyla[TabExplain] Splątanych Żywotów::Motyl\n\nza każdym razem gdy ta jednostka zostanie <color=#ff6000><mark=#ff000040><b><u>trafiona jako główny cel</u></b></mark></color>:\n- Motyl[TabExplain] Splątanych Żywotów::Motyl traci 1 Stos [StackPastActivate] (1 raz na monetę)\n- Grzesznik, który zaatakował tę jednostkę, przywraca 10 Poczytalności (1 raz na turę na Grzesznika)\n\njeżeli w tej turze ta jednostka <color=#ff6000><mark=#ff000040><b><u>nie została trafiona jako główny cel</u></b></mark></color>, na koniec walki Motyl[TabExplain] Splątanych Żywotów::Motyl zyskuje 5 Stosów [StackPastActivate]\n- jeżeli Motyl[TabExplain] Splątanych Żywotów::Motyl jest przełamany, ten efekt nie aktywuje się",
@@ -865,10 +798,9 @@
       "origin": "ai"
     },
     "dataList[id=957201].name": {
-      "pl": "Przeszłość - Segmentacja [分節]",
+      "pl": "Przeszłość - Segmentacja",
       "kr_sha256": "9a279666c031bb2a612fc916b95312a4a66ebf46e337c52f1f85303d241bfdd1",
-      "en_sha256": "02311cec3cb6750eefe88acdac577f86d24f2472e9ccd9b00198cccca03c4435",
-      "origin": "ai"
+      "en_sha256": "02311cec3cb6750eefe88acdac577f86d24f2472e9ccd9b00198cccca03c4435"
     },
     "dataList[id=957202].desc": {
       "pl": "Szybkość tej jednostki jest stała (1); HP tej jednostki nie spada poniżej 1\n\ngdy ta jednostka otrzymuje obrażenia HP, połowa otrzymanych obrażeń przenosi się na Motyla[TabExplain] Splątanych Żywotów::Motyl (zaokrąglone w dół)",
@@ -877,10 +809,9 @@
       "origin": "ai"
     },
     "dataList[id=957202].name": {
-      "pl": "Przeszłość - Współzależne Powstawanie [緣起]",
+      "pl": "Przeszłość - Współzależne powstawanie",
       "kr_sha256": "59ff21bc8a48bb98b1d9fe0e237fa42b1bba26d51f3200e490703a3b7e22cb34",
-      "en_sha256": "2d3defbe13923e4be39c39b9b1f253738fa0fefe51be2afc48bd1f060f043b52",
-      "origin": "ai"
+      "en_sha256": "2d3defbe13923e4be39c39b9b1f253738fa0fefe51be2afc48bd1f060f043b52"
     },
     "dataList[id=957301].desc": {
       "pl": "wyświetla aktualny Stos [StackPresentActivate] jednostki Motyla[TabExplain] Splątanych Żywotów::Motyl\n\nza każdym razem gdy ta jednostka zostanie <color=#ff6000><mark=#ff000040><b><u>trafiona jako główny cel</u></b></mark></color>:\n- Motyl[TabExplain] Splątanych Żywotów::Motyl traci 1 Stos [StackPresentActivate] (1 raz na monetę)\n- Grzesznik, który zaatakował tę jednostkę, przywraca 10 Poczytalności (1 raz na turę na Grzesznika)\n\njeżeli w tej turze ta jednostka <color=#ff6000><mark=#ff000040><b><u>nie została trafiona jako główny cel</u></b></mark></color>, na koniec walki Motyl[TabExplain] Splątanych Żywotów::Motyl zyskuje 5 Stosów [StackPresentActivate]\n- jeżeli Motyl[TabExplain] Splątanych Żywotów::Motyl jest przełamany, ten efekt nie aktywuje się",
@@ -889,10 +820,9 @@
       "origin": "ai"
     },
     "dataList[id=957301].name": {
-      "pl": "Teraźniejszość - Segmentacja [分節]",
+      "pl": "Teraźniejszość - Segmentacja",
       "kr_sha256": "b293c39e7b7dc75bfed544a2a4e1eeb43fc648dfb343926db44ab9b2b1f6353e",
-      "en_sha256": "6bf51f1f3a7b67d0b21547a25724cc88a576c2e042e626c62bbf09c5945f8415",
-      "origin": "ai"
+      "en_sha256": "6bf51f1f3a7b67d0b21547a25724cc88a576c2e042e626c62bbf09c5945f8415"
     },
     "dataList[id=957302].desc": {
       "pl": "Szybkość tej jednostki jest stała (1); HP tej jednostki nie spada poniżej 1\n\ngdy ta jednostka otrzymuje obrażenia HP, połowa otrzymanych obrażeń przenosi się na Motyla[TabExplain] Splątanych Żywotów::Motyl (zaokrąglone w dół)",
@@ -901,10 +831,9 @@
       "origin": "ai"
     },
     "dataList[id=957302].name": {
-      "pl": "Teraźniejszość - Współzależne Powstawanie [緣起]",
+      "pl": "Teraźniejszość - Współzależne powstawanie",
       "kr_sha256": "d1d866cb31e007d2bee27ee4b78df0ca8eb844e5d0513ddcdc89dfedfbf2e8ef",
-      "en_sha256": "011d79332fc090f7a362dec17ab7c09bd5d6d6af8b293feab6cbc16d86cf765a",
-      "origin": "ai"
+      "en_sha256": "011d79332fc090f7a362dec17ab7c09bd5d6d6af8b293feab6cbc16d86cf765a"
     },
     "dataList[id=957401].desc": {
       "pl": "wyświetla aktualny Stos [StackFutureActivate] jednostki Motyla[TabExplain] Splątanych Żywotów::Motyl\n\nza każdym razem gdy ta jednostka zostanie <color=#ff6000><mark=#ff000040><b><u>trafiona jako główny cel</u></b></mark></color>:\n- Motyl[TabExplain] Splątanych Żywotów::Motyl traci 1 Stos [StackFutureActivate] (1 raz na monetę)\n- Grzesznik, który zaatakował tę jednostkę, przywraca 10 Poczytalności (1 raz na turę na Grzesznika)\n\njeżeli w tej turze ta jednostka <color=#ff6000><mark=#ff000040><b><u>nie została trafiona jako główny cel</u></b></mark></color>, na koniec walki Motyl[TabExplain] Splątanych Żywotów::Motyl zyskuje 5 Stosów [StackFutureActivate]\n- jeżeli Motyl[TabExplain] Splątanych Żywotów::Motyl jest przełamany, ten efekt nie aktywuje się",
@@ -913,10 +842,9 @@
       "origin": "ai"
     },
     "dataList[id=957401].name": {
-      "pl": "Przyszłość - Segmentacja [分節]",
+      "pl": "Przyszłość - Segmentacja",
       "kr_sha256": "7f219fda939c79ce3e1a84eb7caf48cdd471cef4554b92085d7f08bce27c4664",
-      "en_sha256": "61aed7683812a096b8a0c621ed2d5f273d98ff3d63382627e89e07ccbe9b78ca",
-      "origin": "ai"
+      "en_sha256": "61aed7683812a096b8a0c621ed2d5f273d98ff3d63382627e89e07ccbe9b78ca"
     },
     "dataList[id=957402].desc": {
       "pl": "Szybkość tej jednostki jest stała (1); HP tej jednostki nie spada poniżej 1\n\ngdy ta jednostka otrzymuje obrażenia HP, połowa otrzymanych obrażeń przenosi się na Motyla[TabExplain] Splątanych Żywotów::Motyl (zaokrąglone w dół)",
@@ -925,10 +853,9 @@
       "origin": "ai"
     },
     "dataList[id=957402].name": {
-      "pl": "Przyszłość - Współzależne Powstawanie [緣起]",
+      "pl": "Przyszłość - Współzależne powstawanie",
       "kr_sha256": "4ce82e5ad13933cf1e7c80eea5509fa7f901124ba2ec868f5c006a71c42b2d12",
-      "en_sha256": "b0dcbec1e061a09345ae6c60d4c3b38fac3bcc6b537377425fae5cf819ca407a",
-      "origin": "ai"
+      "en_sha256": "b0dcbec1e061a09345ae6c60d4c3b38fac3bcc6b537377425fae5cf819ca407a"
     }
   }
 }

@@ -19,10 +19,9 @@
       "origin": "ai"
     },
     "dataList[id=9018101].levelList[level=1].name": {
-      "pl": "■■ew",
+      "pl": "Daw■■cie",
       "kr_sha256": "eeaae8b1a09418ddd170585637626aa6e551d76a7219720b752c08d7210461c0",
-      "en_sha256": "061ce0c578d40a4d96c868cc785d3c5ad8e6e7235a36ec454ebc3685031c92c5",
-      "origin": "ai"
+      "en_sha256": "061ce0c578d40a4d96c868cc785d3c5ad8e6e7235a36ec454ebc3685031c92c5"
     },
     "dataList[id=9018102].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 2 Licznika [Burst]",
@@ -61,10 +60,9 @@
       "origin": "ai"
     },
     "dataList[id=9018102].levelList[level=1].name": {
-      "pl": "Le■'■ ■■t",
+      "pl": "Na■■e■■my",
       "kr_sha256": "9aeaeb28448e90340eb50092bc79cb2ab052bc144da2cc93006d21191677049f",
-      "en_sha256": "bc93518cab680ca6b534f085e8d64e7340eb9bc430b455dd7f21ef7bf67d5418",
-      "origin": "ai"
+      "en_sha256": "bc93518cab680ca6b534f085e8d64e7340eb9bc430b455dd7f21ef7bf67d5418"
     },
     "dataList[id=9018103].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 3 Licznika [Burst]",
@@ -115,10 +113,9 @@
       "origin": "ai"
     },
     "dataList[id=9018103].levelList[level=1].name": {
-      "pl": "I■'s Y■■r ■■rn N■■!!",
+      "pl": "Teraz tw■■ ■■lej!!",
       "kr_sha256": "e6f2af08944db72e61b36803353ea7ce1427f7382e0a5a726a7d6b443c203763",
-      "en_sha256": "c7b8f2eb2f22c345686287f48ec1916e721166cd791d08e3df67890c704a69d3",
-      "origin": "ai"
+      "en_sha256": "c7b8f2eb2f22c345686287f48ec1916e721166cd791d08e3df67890c704a69d3"
     },
     "dataList[id=9018104].levelList[level=1].desc": {
       "pl": "[WhenUse] zyskuje HP Tarczy za każde 5 [Burst] celu\n[EndBattle] przywraca HP równe pozostałej Tarczy",
@@ -127,10 +124,9 @@
       "origin": "ai"
     },
     "dataList[id=9018104].levelList[level=1].name": {
-      "pl": "Gar■■",
+      "pl": "Ga■■a",
       "kr_sha256": "d6a290a07b3d518dffaff56c30c5a55db6f0c8be8b205760e942f55e750bcd3c",
-      "en_sha256": "6903073d799a89087dbc62ba99872afb7e199bd614aa67af5066a19e7ba2d56a",
-      "origin": "ai"
+      "en_sha256": "6903073d799a89087dbc62ba99872afb7e199bd614aa67af5066a19e7ba2d56a"
     },
     "dataList[id=9018201].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 2 Licznika [Burst]",
@@ -151,10 +147,9 @@
       "origin": "ai"
     },
     "dataList[id=9018201].levelList[level=1].name": {
-      "pl": "Wa■■■■ha",
+      "pl": "Za■■■■ch",
       "kr_sha256": "e54176a1154347694b0aa8e3f2a83934bd8d800e25019af2dadcb1a1a317cfc7",
-      "en_sha256": "dc49898d2fd321cfad64f2bd3451c9c57878b7e1ff4f789891e5c0650e7cec7e",
-      "origin": "ai"
+      "en_sha256": "dc49898d2fd321cfad64f2bd3451c9c57878b7e1ff4f789891e5c0650e7cec7e"
     },
     "dataList[id=9018202].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 3 [Burst]",
@@ -193,10 +188,9 @@
       "origin": "ai"
     },
     "dataList[id=9018202].levelList[level=1].name": {
-      "pl": "C■■an",
+      "pl": "Sp■■■■j",
       "kr_sha256": "0a8079bfb08cfc5ef26292122676edd6892b14244d8be11cfe7e02d1000bbab4",
-      "en_sha256": "c729707f2965b63dfcb295683012c2217516ed5f41b6b29bb4f9e3a7dba30143",
-      "origin": "ai"
+      "en_sha256": "c729707f2965b63dfcb295683012c2217516ed5f41b6b29bb4f9e3a7dba30143"
     },
     "dataList[id=9018203].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 4 [Burst]",
@@ -247,10 +241,9 @@
       "origin": "ai"
     },
     "dataList[id=9018203].levelList[level=1].name": {
-      "pl": "Ti■■ to E■■!",
+      "pl": "Cz■s ■a po■■■ek!",
       "kr_sha256": "29969eeece105b8a14f119afd3d3c987a3fb424e611367709d3afd0f69eb5543",
-      "en_sha256": "f6026e18e755751a94833737f2a313b6db218b7b381b375cc132c74efd09c48b",
-      "origin": "ai"
+      "en_sha256": "f6026e18e755751a94833737f2a313b6db218b7b381b375cc132c74efd09c48b"
     },
     "dataList[id=9018204].levelList[level=1].desc": {
       "pl": "[WhenUse] zyskuje HP Tarczy za każde 5 [Burst] celu\n[EndBattle] przywraca HP równe pozostałej Tarczy",
@@ -259,10 +252,9 @@
       "origin": "ai"
     },
     "dataList[id=9018204].levelList[level=1].name": {
-      "pl": "■■■rd",
+      "pl": "■■■da",
       "kr_sha256": "8e28336acaa8ee67c79fdedbec5dbaa897fe5d28a1e4bb4f7a15073c24f2cd6b",
-      "en_sha256": "e312821ee05fae544324e11ac724463d006fd235fc84bc2df653c42d9d85dd86",
-      "origin": "ai"
+      "en_sha256": "e312821ee05fae544324e11ac724463d006fd235fc84bc2df653c42d9d85dd86"
     }
   }
 }

@@ -9,8 +9,7 @@
     "dataList[id=9009801].levelList[level=1].name": {
       "pl": "Pchnięcie",
       "kr_sha256": "516b20ce6bf7447a58dd576d4b38bb6f94e70e687f529545011fccdc37bd7e9b",
-      "en_sha256": "289a9c9cffb746ba9e0b6dbd10fc984da5cf6b3cb08f9c3c062baf162cc1cf25",
-      "origin": "ai"
+      "en_sha256": "289a9c9cffb746ba9e0b6dbd10fc984da5cf6b3cb08f9c3c062baf162cc1cf25"
     },
     "dataList[id=9009802].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 2 Krwawienia",
@@ -37,10 +36,9 @@
       "origin": "ai"
     },
     "dataList[id=9009802].levelList[level=1].name": {
-      "pl": "Rozdzieranie Ran",
+      "pl": "Rozdrapanie rany",
       "kr_sha256": "28a3369f33a79c23a4cd372145f5c5f8123ee80cdfbf1f672d5423dc1d902585",
-      "en_sha256": "b78f821b5e4617c74b8d09e5c60ec4d47b2fbc25fda973c7b22e5d6d2ea7d307",
-      "origin": "ai"
+      "en_sha256": "b78f821b5e4617c74b8d09e5c60ec4d47b2fbc25fda973c7b22e5d6d2ea7d307"
     },
     "dataList[id=9009803].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] zyskuje 1 Licznika Oddechu",
@@ -97,10 +95,9 @@
       "origin": "ai"
     },
     "dataList[id=9009803].levelList[level=1].name": {
-      "pl": "Chrońcie Miasteczko!",
+      "pl": "Bronić miasteczka!",
       "kr_sha256": "ba10d2a95232c30d22887e63b69ebb065530beec4b50332698d4a33574f49e18",
-      "en_sha256": "f457a9d19406d044e58526af4b350a54013b01996b2b9899a22b7b00cddbf987",
-      "origin": "ai"
+      "en_sha256": "f457a9d19406d044e58526af4b350a54013b01996b2b9899a22b7b00cddbf987"
     },
     "dataList[id=9009804].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 2 Wiązania i 2 Spadek Obrażeń w następnej turze",
@@ -115,10 +112,9 @@
       "origin": "ai"
     },
     "dataList[id=9009804].levelList[level=1].name": {
-      "pl": "Włócznia",
+      "pl": "Oszczep",
       "kr_sha256": "e7ccbf856f11b16ab72985246f825995d17c1bac1fdbbfdafda5c2aa43a3c0e2",
-      "en_sha256": "3331d5456d2d5b84ac4bc46eb8807cd4b4d2b5f0cd17aa54ad0ccc0362ea8c72",
-      "origin": "ai"
+      "en_sha256": "3331d5456d2d5b84ac4bc46eb8807cd4b4d2b5f0cd17aa54ad0ccc0362ea8c72"
     },
     "dataList[id=9009805].levelList[level=1].desc": {
       "pl": "przy trafieniu, gdy ta jednostka ma Tarczę, zyskuje 1 Wzrost Poziomu Ataku w następnej turze",
@@ -129,8 +125,7 @@
     "dataList[id=9009805].levelList[level=1].name": {
       "pl": "Garda",
       "kr_sha256": "456870007cfcb4ce80c3be5920075115e875671d71421af5dace6396d9e2cb52",
-      "en_sha256": "c8d3fc567bbcbf384407a4ca279787fdb6e73932155e962e562507acfbf53094",
-      "origin": "ai"
+      "en_sha256": "c8d3fc567bbcbf384407a4ca279787fdb6e73932155e962e562507acfbf53094"
     },
     "dataList[id=9009901].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttackHead] nakłada 2 Licznika Krwawienia",
@@ -145,10 +140,9 @@
       "origin": "ai"
     },
     "dataList[id=9009901].levelList[level=1].name": {
-      "pl": "Seria Pchnięć",
+      "pl": "Szybkie dźgnięcia",
       "kr_sha256": "a28b69aaa9d0e5fbf606519668d43eb16684c6ff9529a82e80dc265ed01370df",
-      "en_sha256": "2b7a4c74d12d116bf615ee1da61517f6af3c108fc70f565d8b38c32ee6ad7679",
-      "origin": "ai"
+      "en_sha256": "2b7a4c74d12d116bf615ee1da61517f6af3c108fc70f565d8b38c32ee6ad7679"
     },
     "dataList[id=9009902].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 1 Licznika Krwawienia",
@@ -181,10 +175,9 @@
       "origin": "ai"
     },
     "dataList[id=9009902].levelList[level=1].name": {
-      "pl": "Wyzłobienie Rany",
+      "pl": "Wwiercanie się w ranę",
       "kr_sha256": "06734f4712239d7b5dde031cc770e41df605c6fae2d75d411dd327ab15d33c98",
-      "en_sha256": "7901420e32bb903dda8fc33343741a44a9b5be1d5ad29c75af0e394b77cc5905",
-      "origin": "ai"
+      "en_sha256": "7901420e32bb903dda8fc33343741a44a9b5be1d5ad29c75af0e394b77cc5905"
     },
     "dataList[id=9009903].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] zyskuje 1 Licznika Oddechu",
@@ -241,10 +234,9 @@
       "origin": "ai"
     },
     "dataList[id=9009903].levelList[level=1].name": {
-      "pl": "Chrońcie Miasteczko!",
+      "pl": "Bronić miasteczka!",
       "kr_sha256": "ba10d2a95232c30d22887e63b69ebb065530beec4b50332698d4a33574f49e18",
-      "en_sha256": "f457a9d19406d044e58526af4b350a54013b01996b2b9899a22b7b00cddbf987",
-      "origin": "ai"
+      "en_sha256": "f457a9d19406d044e58526af4b350a54013b01996b2b9899a22b7b00cddbf987"
     },
     "dataList[id=9009904].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 2 Wiązania i 2 Kruchości w następnej turze",
@@ -259,10 +251,9 @@
       "origin": "ai"
     },
     "dataList[id=9009904].levelList[level=1].name": {
-      "pl": "Włócznia",
+      "pl": "Oszczep",
       "kr_sha256": "e7ccbf856f11b16ab72985246f825995d17c1bac1fdbbfdafda5c2aa43a3c0e2",
-      "en_sha256": "3331d5456d2d5b84ac4bc46eb8807cd4b4d2b5f0cd17aa54ad0ccc0362ea8c72",
-      "origin": "ai"
+      "en_sha256": "3331d5456d2d5b84ac4bc46eb8807cd4b4d2b5f0cd17aa54ad0ccc0362ea8c72"
     },
     "dataList[id=9009905].levelList[level=1].desc": {
       "pl": "[OnSucceedEvade] zyskuje 1 Wzrost Poziomu Ataku w następnej turze (maks. 3)",
@@ -273,8 +264,7 @@
     "dataList[id=9009905].levelList[level=1].name": {
       "pl": "Unik",
       "kr_sha256": "36ef7ada0ab2d08d5368ed6d46474882fa1cbad2847f0823b82be92924a17c21",
-      "en_sha256": "53e75daf07ad06bd061504213f73a96169e4ef57d29831d888bf4c38187e2824",
-      "origin": "ai"
+      "en_sha256": "53e75daf07ad06bd061504213f73a96169e4ef57d29831d888bf4c38187e2824"
     }
   }
 }

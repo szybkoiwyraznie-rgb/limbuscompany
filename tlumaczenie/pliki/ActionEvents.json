@@ -1471,70 +1471,59 @@
       "origin": "ai"
     },
     "dataList[id=1040402].desc": {
-      "pl": "W ukrytej skrytce ukazało się wiele przedmiotów.\nJeśli je zabierzemy, mogą pomóc w nadchodzących potyczkach.\nCo powinniśmy zabrać?",
+      "pl": "W ukrytej przegródce pojawiło się mnóstwo przedmiotów.\nGdybyśmy je zabrali, może przydałyby się w nadchodzących walkach.\nCo więc wziąć?",
       "kr_sha256": "affb791288d4b18d44ac1dc28a80639396d2b3e046a62becdf0e0ad5449e8d5c",
-      "en_sha256": "2cac22b6ea59173d45ece516a46d88340e2900fdd2a19a58b0c08260eb140863",
-      "origin": "ai"
+      "en_sha256": "2cac22b6ea59173d45ece516a46d88340e2900fdd2a19a58b0c08260eb140863"
     },
     "dataList[id=1040402].name": {
-      "pl": "Picking a Row and Column",
+      "pl": "Który rząd, która przegródka",
       "kr_sha256": "70895fa8c6f2a6bb6fb2d8ee25a790ec6ee021af4cf558121c0fef24926b57f9",
-      "en_sha256": "e160554ffded5b05ef836d457af855c9bc73534b342b01f91b0348dda6a858e7",
-      "origin": "ai"
+      "en_sha256": "e160554ffded5b05ef836d457af855c9bc73534b342b01f91b0348dda6a858e7"
     },
     "dataList[id=1040402].options[#0].message": {
-      "pl": "Wybieramy szufladę w drugim rzędzie, piątej kolumnie.",
+      "pl": "Wziąć przedmiot z 2. rzędu, 5. przegródki.",
       "kr_sha256": "4dd5b19402a5c21ab82ff129f8871b3fc1d4eacf6d15639e022fb37420753aa1",
-      "en_sha256": "90a4bb36cd60579059b9d85c35c9e52402b765c7fa6b7043f433a27f48efdaf9",
-      "origin": "ai"
+      "en_sha256": "90a4bb36cd60579059b9d85c35c9e52402b765c7fa6b7043f433a27f48efdaf9"
     },
     "dataList[id=1040402].options[#0].messageDesc": {
-      "pl": "Zdobądź podarunek E.G.O",
+      "pl": "Otrzymujesz E.G.O Gift",
       "kr_sha256": "fe41b507428a2ee15688c93a59404e938322f50cd5f2d1e6710740cf4f83d731",
-      "en_sha256": "6e1be3233a4e2916d0131f8bc6bd7f911687edd598065938f85e4436d9d60ccc",
-      "origin": "ai"
+      "en_sha256": "6e1be3233a4e2916d0131f8bc6bd7f911687edd598065938f85e4436d9d60ccc"
     },
     "dataList[id=1040402].options[#0].result[#0]": {
-      "pl": "Wyjęto przedmiot ze szuflady w drugim rzędzie, piątej kolumnie.\nTo tajemnicza zielona masa.\nGdy się jej przyjrzeć, zdaje się przypominać maskę.\nWkrótce przestrzeń zaczęła się rozmazywać, a szafa zniknęła.",
+      "pl": "Wyjąłem przedmiot z 2. rzędu, 5. przegródki.\nTo jakaś zielona, niezidentyfikowana bryła.\nNa pierwszy rzut oka przypomina chyba maskę.\nPo chwili przestrzeń się rozmyła, a regał zniknął.",
       "kr_sha256": "152b498a7f3f4e2fedfc9481576836c13a8daf04dfdddeb3a7d016d558876398",
-      "en_sha256": "be2815b86c15b1c703921856eb43532f7425ef3ca62baaf16b7650fd8ed9ec06",
-      "origin": "ai"
+      "en_sha256": "be2815b86c15b1c703921856eb43532f7425ef3ca62baaf16b7650fd8ed9ec06"
     },
     "dataList[id=1040402].options[#1].message": {
-      "pl": "Wybieramy szufladę w piątym rzędzie, ósmej kolumnie.",
+      "pl": "Wziąć przedmiot z 5. rzędu, 8. przegródki.",
       "kr_sha256": "d2c3deff296b2908c25c74c9da05d282371682e359e3f64b50f73dfaf8434124",
-      "en_sha256": "b98fcca4147128a13872966142f88e6627a9d7e37339f707af947aad7005ba95",
-      "origin": "ai"
+      "en_sha256": "b98fcca4147128a13872966142f88e6627a9d7e37339f707af947aad7005ba95"
     },
     "dataList[id=1040402].options[#1].messageDesc": {
-      "pl": "Zdobądź podarunek E.G.O",
+      "pl": "Otrzymujesz E.G.O Gift",
       "kr_sha256": "fe41b507428a2ee15688c93a59404e938322f50cd5f2d1e6710740cf4f83d731",
-      "en_sha256": "6e1be3233a4e2916d0131f8bc6bd7f911687edd598065938f85e4436d9d60ccc",
-      "origin": "ai"
+      "en_sha256": "6e1be3233a4e2916d0131f8bc6bd7f911687edd598065938f85e4436d9d60ccc"
     },
     "dataList[id=1040402].options[#1].result[#0]": {
-      "pl": "Wyjęto przedmiot ze szuflady w piątym rzędzie, ósmej kolumnie.\nTo tajemnicza niebieska masa.\nGdy się jej przyjrzeć, zdaje się przypominać nóż.\nWkrótce przestrzeń zaczęła się rozmazywać, a szafa zniknęła.",
+      "pl": "Wyjąłem przedmiot z 5. rzędu, 8. przegródki.\nTo jakaś niebieska, niezidentyfikowana bryła.\nNa pierwszy rzut oka przypomina chyba nóż.\nPo chwili przestrzeń się rozmyła, a regał zniknął.",
       "kr_sha256": "15be063b9a94f54e87574ee300b60ecf65a8420d4532cbcbabbb976c96307a72",
-      "en_sha256": "d7cf19e8771e50f088f81c97c0f1897fdf4de4e8c2d9102693cd9000be43c80d",
-      "origin": "ai"
+      "en_sha256": "d7cf19e8771e50f088f81c97c0f1897fdf4de4e8c2d9102693cd9000be43c80d"
     },
     "dataList[id=1040402].options[#2].message": {
-      "pl": "Wybieramy szufladę w szóstym rzędzie, pierwszej kolumnie.",
+      "pl": "Wziąć przedmiot z 6. rzędu, 1. przegródki.",
       "kr_sha256": "4d72863a3837ae366eb100420d415736baa895cf32f446e2e3b3a6ce0b4f3d22",
-      "en_sha256": "1cbd1f902bdfc9510c2578b037da0ca2bc939a021543a53e96e62e703e4070e8",
-      "origin": "ai"
+      "en_sha256": "1cbd1f902bdfc9510c2578b037da0ca2bc939a021543a53e96e62e703e4070e8"
     },
     "dataList[id=1040402].options[#2].messageDesc": {
-      "pl": "Zdobądź podarunek E.G.O",
+      "pl": "Otrzymujesz E.G.O Gift",
       "kr_sha256": "fe41b507428a2ee15688c93a59404e938322f50cd5f2d1e6710740cf4f83d731",
-      "en_sha256": "6e1be3233a4e2916d0131f8bc6bd7f911687edd598065938f85e4436d9d60ccc",
-      "origin": "ai"
+      "en_sha256": "6e1be3233a4e2916d0131f8bc6bd7f911687edd598065938f85e4436d9d60ccc"
     },
     "dataList[id=1040402].options[#2].result[#0]": {
-      "pl": "Wyjęto przedmiot ze szuflady w szóstym rzędzie, pierwszej kolumnie.\nTo tajemnicza żółta masa.\nGdy się jej przyjrzeć, zdaje się przypominać kwiat.\nWkrótce przestrzeń zaczęła się rozmazywać, a szafa zniknęła.",
+      "pl": "Wyjąłem przedmiot z 6. rzędu, 1. przegródki.\nTo jakaś żółta, niezidentyfikowana bryła.\nNa pierwszy rzut oka przypomina chyba kwiat.\nPo chwili przestrzeń się rozmyła, a regał zniknął.",
       "kr_sha256": "3b9395d8790bd635973ca46474d8dafee50b5695b12c94c3aeafb455499c11f3",
-      "en_sha256": "cba5519641329c03f424ecd241111601b56ef8395794b3157f98d4b470425e2f",
-      "origin": "ai"
+      "en_sha256": "cba5519641329c03f424ecd241111601b56ef8395794b3157f98d4b470425e2f"
     },
     "dataList[id=10404].desc": {
       "pl": "Przestrzeń poskręcała się, a z niej ukazała się szafa.\nWidzisz w jej szufladach jakieś przedmioty.",
@@ -1555,244 +1544,204 @@
       "origin": "ai"
     },
     "dataList[id=10405].desc": {
-      "pl": "\"Czy to tam... gwiazdy?\"\nPatrząc w górę, dostrzegliśmy przez pęknięcie scenę wyglądającą jak nocne niebo.\n\"O, spadająca gwiazda!!\"\nSłyszałem, że spełnianie życzenia, gdy spada gwiazda, może je spełnić.\nMoże i my spróbujemy?",
+      "pl": "“Czy to… gwiazdy?”\nGdy uniosłem głowę, przez szczelinę dało się dojrzeć coś na kształt nocnego nieba.\n“Patrzajcie, spadająca gwiazda!!”\nPodobno życzenie wypowiedziane, gdy spada gwiazda, się spełnia.\nMoże i my spróbujemy?",
       "kr_sha256": "687392232d2e2aa0f5e7fc342631893e5ec6ab1572cc7112c5f6570158872d64",
-      "en_sha256": "027e35cf2f3ac2b4d2f437faab6e56196c959dfdd610e6a3efd0968be5b7bf73",
-      "origin": "ai"
+      "en_sha256": "027e35cf2f3ac2b4d2f437faab6e56196c959dfdd610e6a3efd0968be5b7bf73"
     },
     "dataList[id=10405].name": {
-      "pl": "Wypowiedz życzenie",
+      "pl": "Życzenie",
       "kr_sha256": "6d15be7792d5ffe07f492dce12d036561e2792e45d9f13aff60346715b39e598",
-      "en_sha256": "8437e2999f8989c1670f0e22e57be7c58522c677a0e92f7fe28e6f88a8262916",
-      "origin": "ai"
+      "en_sha256": "8437e2999f8989c1670f0e22e57be7c58522c677a0e92f7fe28e6f88a8262916"
     },
     "dataList[id=10405].options[#0].message": {
-      "pl": "Spełniamy życzenie.",
+      "pl": "Pomyśleć życzenie.",
       "kr_sha256": "41a23e319487b724b62692daf3888295ba84d47aa811e1515dd1e84030e5074c",
-      "en_sha256": "cf9b92be0a2bb17828fa1705399ac97d9b1ed258da246dcaf3e47152ccc9f483",
-      "origin": "ai"
+      "en_sha256": "cf9b92be0a2bb17828fa1705399ac97d9b1ed258da246dcaf3e47152ccc9f483"
     },
     "dataList[id=10405].options[#0].messageDesc": {
-      "pl": "50% szans na podarunek E.G.O",
+      "pl": "50% szansy na E.G.O Gift",
       "kr_sha256": "288068bf238e54c6eff1ecbcc8f7f22e1281b3ccdcfec2c16a663d0208c50781",
-      "en_sha256": "2869d4c524b75bd0936669eaba24d658cfab70a22287aacb4636ee522c431b4c",
-      "origin": "ai"
+      "en_sha256": "2869d4c524b75bd0936669eaba24d658cfab70a22287aacb4636ee522c431b4c"
     },
     "dataList[id=10405].options[#0].result[#0]": {
-      "pl": "\"Romantycznie.\"\nWszyscy cicho spełnili życzenie z zamkniętymi oczami.\nCzyżby to wywołało odpowiedź?\nGdy oczy się otworzyły, na ziemi leżał błyszczący odłamek.\n\"Hm, ciekawe, kto o to poprosił?\"\nGrzesznicy komentowali, ale to chyba nie było związane z życzeniami.\nZabraliśmy odłamek i opuściliśmy to miejsce.",
+      "pl": "“Jakież to romantyczne.”\nWszyscy zamknęli oczy i w ciszy pomyśleli życzenie.\nCzyżby coś na któreś z nich odpowiedziało?\nGdy otworzyliśmy oczy, na ziemi leżał samotnie lśniący odłamek.\n“Hm, ciekawe, kto życzył sobie czegoś takiego?”\nKażdy coś tam mówił, ale z życzeniami chyba nie miało to nic wspólnego.\nZabraliśmy odłamek i opuściliśmy pomieszczenie.",
       "kr_sha256": "b32d0127fd4d2b4601ac4447103b34958ab948314c6042f1a04217e35fa40b49",
-      "en_sha256": "de58aac0eb7caa68c3b154837c5698fe830410db631a2fec9486d9ee120cbad5",
-      "origin": "ai"
+      "en_sha256": "de58aac0eb7caa68c3b154837c5698fe830410db631a2fec9486d9ee120cbad5"
     },
     "dataList[id=10405].options[#0].result[#1]": {
-      "pl": "\"Romantycznie.\"\nWszyscy cicho spełnili życzenie z zamkniętymi oczami.\n... Jednak nic się nie stało.\n\"Kto to był! Ktoś na pewno otworzył oczy w trakcie!\"\nAgując jednego wściekłego Grzesznika, opuściliśmy pokój.",
+      "pl": "“Jakież to romantyczne.”\nWszyscy zamknęli oczy i w ciszy pomyśleli życzenie.\n…Ale nic się nie wydarzyło.\n“Któż to był?! Ktoś zaiste otworzył oczy, jam tego pewna!”\nUłagodziwszy jakoś miotającą się Grzesznicę, opuściliśmy pomieszczenie.",
       "kr_sha256": "a117edd7c293f280d45524a244d41388157a0d6b1b010a2900e25ecb3bcf1f6e",
-      "en_sha256": "5b55dc72679c1ce9a43650905da364f94ac8820974785bcaf2ca7f47ed3c3433",
-      "origin": "ai"
+      "en_sha256": "5b55dc72679c1ce9a43650905da364f94ac8820974785bcaf2ca7f47ed3c3433"
     },
     "dataList[id=10405].options[#1].message": {
-      "pl": "Odpuszczamy.",
+      "pl": "Odejść.",
       "kr_sha256": "0e067c4551d4e3a8737a09ff7aa2e968cb2f71aa7622dd80227d9c58fb034eb6",
-      "en_sha256": "d62d5a38472fbd70949a25fbec720f106c83099c1f302f6c6179f69c57cf0795",
-      "origin": "ai"
+      "en_sha256": "d62d5a38472fbd70949a25fbec720f106c83099c1f302f6c6179f69c57cf0795"
     },
     "dataList[id=10405].options[#1].messageDesc": {
       "pl": "Nic się nie dzieje.",
       "kr_sha256": "08748e57c9fdfef47f9ae0d2361c028b1bd9e3c7e58a7b98012a77e97ae1cd55",
-      "en_sha256": "12d359c2c0f9b59f7b526fedb858e23dadf1dd120fdee2454eca6d9c1f8bb51f",
-      "origin": "ai"
+      "en_sha256": "12d359c2c0f9b59f7b526fedb858e23dadf1dd120fdee2454eca6d9c1f8bb51f"
     },
     "dataList[id=10405].options[#1].result[#0]": {
-      "pl": "Gdyby ta przesądna bajka była naprawdę prawdziwa, dawno odzyskałbym swoją prawdziwą głowę.\nOpuściliśmy pokój, wierząc, że ten wybór jest lepszy niż trwonienie czasu.",
+      "pl": "Gdyby takie bajki działały, mój zegarowy łeb już dawno odzyskałby prawdziwą głowę.\nUznawszy, że to rozsądniejsze niż marnowanie czasu, opuściliśmy pomieszczenie.",
       "kr_sha256": "a7b522dfd5f9635fbd716c7eb4d32209aca59b83e4416b64bd1c089315b5e904",
-      "en_sha256": "00c9db7f59e22d7d3056dfe2da8d2d3344232f84d8bfa45bd9dfa6a1cdf5f4ea",
-      "origin": "ai"
+      "en_sha256": "00c9db7f59e22d7d3056dfe2da8d2d3344232f84d8bfa45bd9dfa6a1cdf5f4ea"
     },
     "dataList[id=10406].desc": {
-      "pl": "<i>DrzewoKwitnącestoi naśrodkuRówniny.\nŻadneInneDrzewoKwitnącieniejestwPobliżu(近處).\nDrzewoKwitnącestało\nZKwiatamirozwitłymi wGorliwości(熱心)\nPodobniejakmyśliODrzewachKwitnących wSwoichMyślach wGorliwości.</i>\n\nCo robimy?",
+      "pl": "<i>Pośrodkurówniny stoijednokwitnącedrzewo.\nWpobliżużadnegokwitnącegodrzewaniema.\nKwitnącedrzewo,jakbyżarliwiemyślało\nodrzewie,októrymmyśli,\nżarliwiekwitnącstoi.</i>\n\nCo zrobić?",
       "kr_sha256": "0eaf9537af54b7be05ef3389f2752d86e60f0c5d26377906f06b8cdd5ca24f40",
-      "en_sha256": "54ff15857168ebc2ecc30237417a9adeafbd57774233963f03ac069f0d3b9e73",
-      "origin": "ai"
+      "en_sha256": "54ff15857168ebc2ecc30237417a9adeafbd57774233963f03ac069f0d3b9e73"
     },
     "dataList[id=10406].name": {
-      "pl": "PodchodzenieDoKwiatu",
+      "pl": "Podejściedokwiatu",
       "kr_sha256": "baf616405ee188a1f0686ec0da58ef898833e687ffa3e8e1ab7096e34ca4cba4",
-      "en_sha256": "490ea51cbec9a3b854dc8de9bed58c4f0274b9729bf1e6da93cd2497f7615221",
-      "origin": "ai"
+      "en_sha256": "490ea51cbec9a3b854dc8de9bed58c4f0274b9729bf1e6da93cd2497f7615221"
     },
     "dataList[id=10406].options[#0].message": {
-      "pl": "Podchodzimy do kwiatu.",
+      "pl": "Podejść do kwiatu.",
       "kr_sha256": "77ae318425a09690741e49a2e09d0021ed02a23155cd591f455fea128e4e70ee",
-      "en_sha256": "8e72e0a1059b2859b65c58e73792939ee2271f50c63ee587bd872e22912dfa7f",
-      "origin": "ai"
+      "en_sha256": "8e72e0a1059b2859b65c58e73792939ee2271f50c63ee587bd872e22912dfa7f"
     },
     "dataList[id=10406].options[#0].result[#0]": {
-      "pl": "<i>DrzewoKwitnąceniemożedojechaćdoDrzewaKwitnącegowSwoichMyślach.</i>\n\nSilna fala odrzuciła wszystkich, nie pozwalając nam się zbliżyć.",
+      "pl": "<i>Kwitnącedrzewoniemożedojśćdodrzewa,októrymmyśli.\n\nSilna fala odepchnęła wszystkich, jakby zakazywała podchodzić.</i>",
       "kr_sha256": "9160261c7202c9b5ad14ba02a89c52d72ca08a0573c52ac2f9b4644effb443d1",
-      "en_sha256": "29e4ba3edd41493e07a4899a56dcf129773e340d3412587732393e92e963a5ea",
-      "origin": "ai"
+      "en_sha256": "29e4ba3edd41493e07a4899a56dcf129773e340d3412587732393e92e963a5ea"
     },
     "dataList[id=10406].options[#1].message": {
-      "pl": "Odpuszczamy.",
+      "pl": "Odejść.",
       "kr_sha256": "0e067c4551d4e3a8737a09ff7aa2e968cb2f71aa7622dd80227d9c58fb034eb6",
-      "en_sha256": "d62d5a38472fbd70949a25fbec720f106c83099c1f302f6c6179f69c57cf0795",
-      "origin": "ai"
+      "en_sha256": "d62d5a38472fbd70949a25fbec720f106c83099c1f302f6c6179f69c57cf0795"
     },
     "dataList[id=10406].options[#1].result[#0]": {
-      "pl": "<i>DrzewoKwitnąceniemożedojechaćdoDrzewaKwitnącegowSwoichMyślach.\nRozszalałemsię.\nJakbyrobiłotodla(爲)jednegoDrzewaKwitnącego,odwzorowałemtakąDziwacznaNaśladowczość.</i>\n\nW chwili, gdy mieliśmy odchodzić, drzewo rozsypało się i zniknęło.\nZabrano gałąź pozostawioną na jego miejscu.",
+      "pl": "<i>Kwitnącedrzewoniemożedojśćdodrzewa,októrymmyśli.\nUciekłemnaoślep.\nJakbydlajednegokwitnącegodrzewa,odegrałemtakąosobliwąimitację.</i>\n\nGdy już mieliśmy odejść, drzewo rozsypało się i znikło.\nZabraliśmy gałąź, która została w jego miejscu.",
       "kr_sha256": "46029c1eaab07fcc46f51e02adcc81e1e37dba7b38456dc38be83c4dab7f0fc7",
-      "en_sha256": "8c0853596eabda7f350c070ba7fe020b5b3ca313e6b60fe7ad5377ead8c72993",
-      "origin": "ai"
+      "en_sha256": "8c0853596eabda7f350c070ba7fe020b5b3ca313e6b60fe7ad5377ead8c72993"
     },
     "dataList[id=1040701].desc": {
-      "pl": "Pędzimy dalej w ślepą uliczkę.\n\"W- W ten sposób w końcu dostaniemy wypłatą!\"\n\"Ten byk będzie tylko przyspieszał, im dłużej pogoni…\"\nNie sposób ukryć niepokoju.\nCo robimy?",
+      "pl": "Pędzimy dalej przez ślepy zaułek.\n“J-jak tak dalej pójdzie, w końcu nas staranuje!”\n“Ten byk będzie tylko przyspieszał…”\nNikt nie ukrywa niepokoju.\nCo robić?",
       "kr_sha256": "140b41b8ead2b98b89bd8d5bf703517b879743e90ffcabb7c154d01beb58afef",
-      "en_sha256": "02d9ad000a526981339476fa06e2bd4ef3df5fb2d1283d57c6ce76ec5ef0ba83",
-      "origin": "ai"
+      "en_sha256": "02d9ad000a526981339476fa06e2bd4ef3df5fb2d1283d57c6ce76ec5ef0ba83"
     },
     "dataList[id=1040701].name": {
-      "pl": "Biegniemy.",
+      "pl": "Biec",
       "kr_sha256": "70a203d48bb08d5722fe629918ab8b6af16c54a767e403c169a2105474f487f8",
-      "en_sha256": "9c06e90c362f7d60e3e00dc88feb420d098caa3992d6e7f0c70ea0aa5c27aef4",
-      "origin": "ai"
+      "en_sha256": "9c06e90c362f7d60e3e00dc88feb420d098caa3992d6e7f0c70ea0aa5c27aef4"
     },
     "dataList[id=1040701].options[#0].message": {
-      "pl": "Biegniemy.",
+      "pl": "Biec",
       "kr_sha256": "70a203d48bb08d5722fe629918ab8b6af16c54a767e403c169a2105474f487f8",
-      "en_sha256": "9c06e90c362f7d60e3e00dc88feb420d098caa3992d6e7f0c70ea0aa5c27aef4",
-      "origin": "ai"
+      "en_sha256": "9c06e90c362f7d60e3e00dc88feb420d098caa3992d6e7f0c70ea0aa5c27aef4"
     },
     "dataList[id=1040701].options[#1].message": {
-      "pl": "Nie biegniemy",
+      "pl": "Nie biec",
       "kr_sha256": "7836e4023a9c768f31766d789471b5b053eba1fd2fc2647b16171d40c3fb8ba7",
-      "en_sha256": "4bb030f73dee05d1fa64b0572e3187dff42e5474a751bbccde29980d1b0308e5",
-      "origin": "ai"
+      "en_sha256": "4bb030f73dee05d1fa64b0572e3187dff42e5474a751bbccde29980d1b0308e5"
     },
     "dataList[id=1040701].options[#1].messageDesc": {
-      "pl": "Rozpoczyna Spotkanie bojowe. Zwycięstwo daje podarunek E.G.O",
+      "pl": "Rozpoczyna się walka. Po zwycięstwie otrzymujesz E.G.O Gift",
       "kr_sha256": "ea45c5a9671889015e2e7515d91211d7e02d8d50e3fd636bd36c156cf13b6c81",
-      "en_sha256": "6fc1c33951d3238f5e6dc4ad16b61f53a1a4a94f7f14a0dd15244ee022fbac36",
-      "origin": "ai"
+      "en_sha256": "6fc1c33951d3238f5e6dc4ad16b61f53a1a4a94f7f14a0dd15244ee022fbac36"
     },
     "dataList[id=1040701].options[#1].result[#0]": {
-      "pl": "Nie ma innego wyjścia.\nRaczej przestaniemy biec i zaoszczędzimy choć trochę energii na nieuchronną walkę...\n\"Kgh!\"\nAnomalia taranowała Grzeszników.\n\"Ty uparty byku...\"\nNie mamy wyboru. Trzeba go znowu zamienić w jajo.",
+      "pl": "Nie ma rady.\nLepiej przestać biec i oszczędzić choć trochę sił na walkę…\n“Kgh!”\nPędząca Anomalia staranowała Grzeszników.\n“Ty byczy sukinsynu…”\nNie ma wyjścia, trzeba ją znów zamienić w jajo.",
       "kr_sha256": "7b25fb9020ac9630ddc8646116958d1d9f3ae753ca4566a825fe96a253592506",
-      "en_sha256": "12524d0f0043d8597d7133ae0d8957c298df1522262db572f70b682deb8ddd62",
-      "origin": "ai"
+      "en_sha256": "12524d0f0043d8597d7133ae0d8957c298df1522262db572f70b682deb8ddd62"
     },
     "dataList[id=1040702].desc": {
-      "pl": "I tak pędzimy dalej.\n\"Lepiej, by nie było innych okoliczności.\"\nJeden Grzesznik nagle wypowiedział trudne do zrozumienia zdanie.\n\"E?!\"\nWtem ściana przed nami zmieniła się w szeroką przestrzeń.\nCo teraz robimy?",
+      "pl": "Mimo to pędzimy dalej.\n“Lepiej, by innych okoliczności nie było wcale.”\nJeden z Grzeszników rzucił nagle coś trudnego do zrozumienia.\n“Co?!”\nI wtedy ślepa ściana, która zagradzała nam drogę, zmieniła się w rozległą przestrzeń.\nCo teraz?",
       "kr_sha256": "079cd987daea223d705b2675859ab4413fae8b39d1033eb9aa39a9b2661c61be",
-      "en_sha256": "46b5490e7d776a0f2d7542814ab0fad70a629c378d794b306950db2b2f886b8f",
-      "origin": "ai"
+      "en_sha256": "46b5490e7d776a0f2d7542814ab0fad70a629c378d794b306950db2b2f886b8f"
     },
     "dataList[id=1040702].name": {
-      "pl": "Biegniemy.",
+      "pl": "Biec",
       "kr_sha256": "70a203d48bb08d5722fe629918ab8b6af16c54a767e403c169a2105474f487f8",
-      "en_sha256": "9c06e90c362f7d60e3e00dc88feb420d098caa3992d6e7f0c70ea0aa5c27aef4",
-      "origin": "ai"
+      "en_sha256": "9c06e90c362f7d60e3e00dc88feb420d098caa3992d6e7f0c70ea0aa5c27aef4"
     },
     "dataList[id=1040702].options[#0].message": {
-      "pl": "Biegniemy.",
+      "pl": "Biec",
       "kr_sha256": "70a203d48bb08d5722fe629918ab8b6af16c54a767e403c169a2105474f487f8",
-      "en_sha256": "9c06e90c362f7d60e3e00dc88feb420d098caa3992d6e7f0c70ea0aa5c27aef4",
-      "origin": "ai"
+      "en_sha256": "9c06e90c362f7d60e3e00dc88feb420d098caa3992d6e7f0c70ea0aa5c27aef4"
     },
     "dataList[id=1040702].options[#0].messageDesc": {
-      "pl": "Rozpoczyna Spotkanie bojowe. Zwycięstwo daje podarunek E.G.O",
+      "pl": "Rozpoczyna się walka. Po zwycięstwie otrzymujesz E.G.O Gift",
       "kr_sha256": "ea45c5a9671889015e2e7515d91211d7e02d8d50e3fd636bd36c156cf13b6c81",
-      "en_sha256": "6fc1c33951d3238f5e6dc4ad16b61f53a1a4a94f7f14a0dd15244ee022fbac36",
-      "origin": "ai"
+      "en_sha256": "6fc1c33951d3238f5e6dc4ad16b61f53a1a4a94f7f14a0dd15244ee022fbac36"
     },
     "dataList[id=1040702].options[#0].result[#0]": {
-      "pl": "Dalej pędziliśmy przez przejście.\nChoć zupełnie nie wiedzieliśmy, dokąd może prowadzić...\n\"Co?\"\nJak długo biegliśmy?\nSkończyliśmy na arenie idealnej do walki z Anomalią.\n\"Ty uparty byku...\"\nNie mamy wyboru. Trzeba go znowu zamienić w jajo.",
+      "pl": "Jak można się było spodziewać, pędzimy prosto w tę przestrzeń.\nNie mamy pojęcia, dokąd prowadzi…\n“Co jest?”\nJak długo biegliśmy?\nPrzestrzeń, do której wypadliśmy, z jakiegoś powodu zmieniła się w miejsce w sam raz na walkę z Anomalią.\n“Ty byczy sukinsynu…”\nNie ma wyjścia, trzeba ją znów zamienić w jajo.",
       "kr_sha256": "263e44e5d3efff2ed745e0cf94638446f84b987c759b98621d0c7079931b4a43",
-      "en_sha256": "199ff1a47ef2fe22116aebbd7dee523110e02dc38ae2543a360c874cd8d3054d",
-      "origin": "ai"
+      "en_sha256": "199ff1a47ef2fe22116aebbd7dee523110e02dc38ae2543a360c874cd8d3054d"
     },
     "dataList[id=1040702].options[#1].message": {
-      "pl": "Nie biegniemy",
+      "pl": "Nie biec",
       "kr_sha256": "7836e4023a9c768f31766d789471b5b053eba1fd2fc2647b16171d40c3fb8ba7",
-      "en_sha256": "4bb030f73dee05d1fa64b0572e3187dff42e5474a751bbccde29980d1b0308e5",
-      "origin": "ai"
+      "en_sha256": "4bb030f73dee05d1fa64b0572e3187dff42e5474a751bbccde29980d1b0308e5"
     },
     "dataList[id=1040702].options[#1].messageDesc": {
-      "pl": "Zdobądź podarunek E.G.O",
+      "pl": "Otrzymujesz E.G.O Gift",
       "kr_sha256": "fe41b507428a2ee15688c93a59404e938322f50cd5f2d1e6710740cf4f83d731",
-      "en_sha256": "6e1be3233a4e2916d0131f8bc6bd7f911687edd598065938f85e4436d9d60ccc",
-      "origin": "ai"
+      "en_sha256": "6e1be3233a4e2916d0131f8bc6bd7f911687edd598065938f85e4436d9d60ccc"
     },
     "dataList[id=1040702].options[#1].result[#0]": {
-      "pl": "Tu się kończy ucieczka.\nTa straszna rzecz na nas rzuci się, i wiemy, że tak zrobi, co czyni to podwójnie strasznym.\nLecz mimo to, jakimś cudem miałem uczucie, że będzie dobrze.\n\"Ah...\"\nAnomalia przepłynęła przez nas i zniknęła w nieznanym.\nPo jej śladzie znaleźliśmy niebieski płyn.",
+      "pl": "Tu kończy się nasz bieg.\nTo straszne coś zaraz na nas wpadnie, a to, że o tym wiemy, tylko potęguje strach.\nA jednak z jakiegoś powodu czułem, że wszystko będzie dobrze.\n“Ach…”\nAnomalia przemknęła przez nas jak przez mgłę i popędziła w nieznaną przestrzeń.\nTam, gdzie przebiegła, znaleźliśmy niebieski płyn.",
       "kr_sha256": "3c5367148deaa08ca468f44ddcbcc5d5d43fdcc8bae462e4446a371542d615d0",
-      "en_sha256": "6eafd0c7af72df5ea3eb195babce33af7ed478a7d80a9400c76d82f5638a846f",
-      "origin": "ai"
+      "en_sha256": "6eafd0c7af72df5ea3eb195babce33af7ed478a7d80a9400c76d82f5638a846f"
     },
     "dataList[id=10407].desc": {
-      "pl": "Przestrzeń się skręca.\nJednocześnie zza pleców dobiega znajomy krzyk.\nJakimś cudem przypomina krzyk Anomalii, którą wcześniej zamieniliśmy w jajo.\n\"Biec!!\"\nTrzynastu Grzeszników na ślepo rzuciło się w dół ścieżki.\n\"Do tamtego!\"\n\"T-To wygląda na ślepą uliczkę...\"\nGrzesznicy zdają się bać... Mimo wszystko wejdziemy tam?",
+      "pl": "Przestrzeń się wykrzywia.\nW tej samej chwili goni nas znajomy ryk.\nNie wiem czemu, ale brzmi jak ryk Anomalii, którą wcześniej zamieniliśmy z powrotem w jajo.\n“Biegiem!!”\nTrzynastu Grzeszników pognało na oślep.\n“Tam, do środka!”\n\n“T-to chyba ślepy zaułek…” Grzesznicy wyglądają na przestraszonych… Mimo to biec tam?",
       "kr_sha256": "09e5faebadede8f6ad665e928c2bbbdfbd037b4a716da2331a4f23fc269dc75a",
-      "en_sha256": "73e116cf94b0113aa428a0b9e2b4975531f48a1395faedf0d4712104efb46968",
-      "origin": "ai"
+      "en_sha256": "73e116cf94b0113aa428a0b9e2b4975531f48a1395faedf0d4712104efb46968"
     },
     "dataList[id=10407].name": {
-      "pl": "Biegniemy",
+      "pl": "Biec",
       "kr_sha256": "70a203d48bb08d5722fe629918ab8b6af16c54a767e403c169a2105474f487f8",
-      "en_sha256": "00d60e31a4e6b8344d4201f25a6a7dee770713107f6d097abb01559d32b17f26",
-      "origin": "ai"
+      "en_sha256": "00d60e31a4e6b8344d4201f25a6a7dee770713107f6d097abb01559d32b17f26"
     },
     "dataList[id=10407].options[#0].message": {
-      "pl": "Biegniemy.",
+      "pl": "Biec",
       "kr_sha256": "70a203d48bb08d5722fe629918ab8b6af16c54a767e403c169a2105474f487f8",
-      "en_sha256": "9c06e90c362f7d60e3e00dc88feb420d098caa3992d6e7f0c70ea0aa5c27aef4",
-      "origin": "ai"
+      "en_sha256": "9c06e90c362f7d60e3e00dc88feb420d098caa3992d6e7f0c70ea0aa5c27aef4"
     },
     "dataList[id=10407].options[#1].message": {
-      "pl": "Nie biegniemy",
+      "pl": "Nie biec",
       "kr_sha256": "7836e4023a9c768f31766d789471b5b053eba1fd2fc2647b16171d40c3fb8ba7",
-      "en_sha256": "4bb030f73dee05d1fa64b0572e3187dff42e5474a751bbccde29980d1b0308e5",
-      "origin": "ai"
+      "en_sha256": "4bb030f73dee05d1fa64b0572e3187dff42e5474a751bbccde29980d1b0308e5"
     },
     "dataList[id=10407].options[#1].messageDesc": {
-      "pl": "Rozpoczyna Spotkanie bojowe. Zwycięstwo daje podarunek E.G.O",
+      "pl": "Rozpoczyna się walka. Po zwycięstwie otrzymujesz E.G.O Gift",
       "kr_sha256": "ea45c5a9671889015e2e7515d91211d7e02d8d50e3fd636bd36c156cf13b6c81",
-      "en_sha256": "6fc1c33951d3238f5e6dc4ad16b61f53a1a4a94f7f14a0dd15244ee022fbac36",
-      "origin": "ai"
+      "en_sha256": "6fc1c33951d3238f5e6dc4ad16b61f53a1a4a94f7f14a0dd15244ee022fbac36"
     },
     "dataList[id=10407].options[#1].result[#0]": {
-      "pl": "Wpadek w ślepą uliczkę może skończyć się tylko jednym.\n\"Kgh!\"\nAnomalia taranowała Grzeszników.\n\"Ty uparty byku...\"\nNie mamy wyboru. Trzeba go znowu zamienić w jajo.",
+      "pl": "Wbiegając w ślepy zaułek, i tak wiadomo, jak to się skończy.\n“Kgh!”\nPędząca Anomalia staranowała Grzeszników.\n“Ty byczy sukinsynu…”\nNie ma wyjścia, trzeba ją znów zamienić w jajo.",
       "kr_sha256": "b88a1b86fbbc576cc7a5a3137763a286f99942b2f15746b8d831e60edd6346eb",
-      "en_sha256": "a59942d6a0e0b04eebad1da0c2e78b8b8a0d98f416e5eb1f78a24f1c47fb20c2",
-      "origin": "ai"
+      "en_sha256": "a59942d6a0e0b04eebad1da0c2e78b8b8a0d98f416e5eb1f78a24f1c47fb20c2"
     },
     "dataList[id=10408].desc": {
-      "pl": "W oknie migają tajemnicze postacie.\nCzy zrobimy coś?",
+      "pl": "W oknie majaczy jakiś niewyraźny kształt.\nCoś z tym zrobić?",
       "kr_sha256": "ab3ae38df81ac945bb387882ee126f8663525c5dc4408b6f40ddd8d07d726481",
-      "en_sha256": "bc0b2b71ffca3d8ee04b8d90facfbea198dc8a7f431a28177f37cbbf2bf53c11",
-      "origin": "ai"
+      "en_sha256": "bc0b2b71ffca3d8ee04b8d90facfbea198dc8a7f431a28177f37cbbf2bf53c11"
     },
     "dataList[id=10408].name": {
-      "pl": "Spróbuj Zagadać",
+      "pl": "Zagadnąć",
       "kr_sha256": "f6245fd69cbd3abb875232b6738eb75daf31b4078070ad8e320ead1054e6de51",
-      "en_sha256": "618f6ba2265a5196b62d404fe8a6bc181492de433c4a4c746623105c1ad88114",
-      "origin": "ai"
+      "en_sha256": "618f6ba2265a5196b62d404fe8a6bc181492de433c4a4c746623105c1ad88114"
     },
     "dataList[id=10408].options[#0].message": {
-      "pl": "Próbujemy rozmawiać.",
+      "pl": "Zagadnąć.",
       "kr_sha256": "5b0c86e7ad452252807a27f73848ee719b2c7e76620337cf8a903025669f8379",
-      "en_sha256": "6e4d0d82aee4e950a3349cceb5a954043ec5430ffb8f386ea1af88004daa3106",
-      "origin": "ai"
+      "en_sha256": "6e4d0d82aee4e950a3349cceb5a954043ec5430ffb8f386ea1af88004daa3106"
     },
     "dataList[id=10408].options[#1].message": {
-      "pl": "Milczymy.",
+      "pl": "Milczeć.",
       "kr_sha256": "7ba07eb6ba6308ff3d9f6d09feb2030cd2a83eb3195e62898f09b53a1522d9c7",
-      "en_sha256": "42c883076450d5283bb804bb3dc19bca89acdea812a091a92b8687f6d11d4734",
-      "origin": "ai"
+      "en_sha256": "42c883076450d5283bb804bb3dc19bca89acdea812a091a92b8687f6d11d4734"
     },
     "dataList[id=10408].options[#1].result[#0]": {
-      "pl": "Chciałbym, by ciszę skarczono.\nZdjęłobytochociażhałas,gdybyśrozerwałaciałoniebieskie.\nNagle okno pękło, a jego odłamki posypały się na Grzeszników.\nWszyscy Grzesznicy zostali ranni.\n\"... Fizycznie bolało.\"\nOpuściliśmy pokój, część odłamków wciąż wpięta w nasze ciała.",
+      "pl": "Chciałbym, żeby ktoś zganił tę ciszę.\nGdybyrozedrzećciałoniebieskie,pewniezabrzmiałbychoćjakiśdźwięk.\nNagle okno pękło, a odłamki rozprysły się na wszystkie strony.\nWszyscy Grzesznicy odnieśli rany.\n“…Zabolało. I to cieleśnie.”\nZ odłamkami szkła, których nie zdążyliśmy jeszcze powyciągać, opuściliśmy pomieszczenie.",
       "kr_sha256": "78d1eb353a6f4c220fc0082852a2c26e1f5c265d6f50139640966cd9a62594b2",
-      "en_sha256": "c78da63394d6cfc218115a59e4543bb634ffc33d745c43aad583c71752113664",
-      "origin": "ai"
+      "en_sha256": "c78da63394d6cfc218115a59e4543bb634ffc33d745c43aad583c71752113664"
     },
     "dataList[id=201001].desc": {
       "pl": "W akurat naprzód jest czyste pustkowie, gdzie Grzesznicy mogliby odpocząć.\n\nTam, przy automacie, widzisz szereg rozmaitych przycisków.\nWidzisz też napoje, lecz wszystkie to tylko obrazki, których nie da się rozpoznać.\nCo robimy?",
@@ -2095,58 +2044,49 @@
       "origin": "ai"
     },
     "dataList[id=805001].desc": {
-      "pl": "Dongrang nie czuje już litości dla obiekty testów.\n\nNawet gdyby jego technika nie została uznana...\nNawet gdyby myślał o żółtawym cielaku w rodzinnej wsi...\nNie jest już smutny.\n\n\"Przeszłość jest zupełnie bezużyteczna. Spalę ją całą.\"\n\n\"A Yi Sangu, chciałbym, byś i ty zniknął.\"\n\nDongrang zaczyna natarcie na Yi Sanga.",
+      "pl": "Dongrang nie lituje się już nad tymi, na których prowadzi eksperymenty.\n\nNawet jeśli nikt nie uznaje jego technologii…\nNawet gdy myśli o płowym byczku, który został w rodzinnych stronach…\nNie jest mu już smutno.\n\n“Przeszłość jest bezużyteczna. Spalę ją całą.”\n\n“Ty też, Yi Sang, mógłbyś wreszcie zniknąć.”\n\nDongrang rzuca się pędem na Yi Sanga.",
       "kr_sha256": "dbb66f38321644ae7c36d0913c2ff915a1012d6e0454960e20172aecd8bf4eaf",
-      "en_sha256": "ca933b3960d18729fd0e7434c3284f7bf1cb07ee1771a64f5da5449e1b6874ab",
-      "origin": "ai"
+      "en_sha256": "ca933b3960d18729fd0e7434c3284f7bf1cb07ee1771a64f5da5449e1b6874ab"
     },
     "dataList[id=805001].name": {
-      "pl": "Postaw mu przeszkodę.",
+      "pl": "Zastąpić mu drogę.",
       "kr_sha256": "15239c8772ff1b9f8b44673f553471062d707eaed246b120fa8072fb2e6eb1cd",
-      "en_sha256": "506706016586a917e3675233b77175f18fe1f87628ce2f0f56339c25a9384e27",
-      "origin": "ai"
+      "en_sha256": "506706016586a917e3675233b77175f18fe1f87628ce2f0f56339c25a9384e27"
     },
     "dataList[id=805001].options[#0].message": {
-      "pl": "Postaw mu przeszkodę.",
+      "pl": "Zastąpić mu drogę.",
       "kr_sha256": "15239c8772ff1b9f8b44673f553471062d707eaed246b120fa8072fb2e6eb1cd",
-      "en_sha256": "506706016586a917e3675233b77175f18fe1f87628ce2f0f56339c25a9384e27",
-      "origin": "ai"
+      "en_sha256": "506706016586a917e3675233b77175f18fe1f87628ce2f0f56339c25a9384e27"
     },
     "dataList[id=805003].desc": {
-      "pl": "\"Postanowiłem... wymazać całą przeszłość.\"\n\n\"Innymi słowy, gdy tylko Yi Sang zniknie, nie będę już mieć z wami żadnych spraw.\"\n\nDongrang pociemniał twarzą, wydając się dość niezadowolony.\n\n\"Lecz... dlaczego ciągle przeszkadzacie?\"\n\nDongrang zdaje się szykować potężne uderzenie. Może tę lukę zdołamy dobrze wykorzystać.",
+      "pl": "“Ja… postanowiłem wymazać całą przeszłość.”\n\n“Innymi słowy, kiedy zniknie Yi Sang, nie będę miał z wami żadnych spraw.”\n\nDongrang skrzywił się z wyraźnym niezadowoleniem.\n\n“Więc… czemu ciągle mi przeszkadzacie?”\n\nWygląda na to, że Dongrang szykuje potężny cios. Może uda się wykorzystać lukę, którą przy tym zostawi.",
       "kr_sha256": "b01b53aeca81469a1a7b858b55d3bb9d3c2890a669ef0bc9da4429c2a33b8c33",
-      "en_sha256": "029ebc5ba1f3665d1f9048610f83147dca753d97b5fead301cb6cf53f65f9da1",
-      "origin": "ai"
+      "en_sha256": "029ebc5ba1f3665d1f9048610f83147dca753d97b5fead301cb6cf53f65f9da1"
     },
     "dataList[id=805003].name": {
-      "pl": "Postaw mu przeszkodę.",
+      "pl": "Zastąpić mu drogę.",
       "kr_sha256": "15239c8772ff1b9f8b44673f553471062d707eaed246b120fa8072fb2e6eb1cd",
-      "en_sha256": "506706016586a917e3675233b77175f18fe1f87628ce2f0f56339c25a9384e27",
-      "origin": "ai"
+      "en_sha256": "506706016586a917e3675233b77175f18fe1f87628ce2f0f56339c25a9384e27"
     },
     "dataList[id=805003].options[#0].message": {
-      "pl": "Postaw mu przeszkodę.",
+      "pl": "Zastąpić mu drogę.",
       "kr_sha256": "15239c8772ff1b9f8b44673f553471062d707eaed246b120fa8072fb2e6eb1cd",
-      "en_sha256": "506706016586a917e3675233b77175f18fe1f87628ce2f0f56339c25a9384e27",
-      "origin": "ai"
+      "en_sha256": "506706016586a917e3675233b77175f18fe1f87628ce2f0f56339c25a9384e27"
     },
     "dataList[id=805005].desc": {
-      "pl": "\"Naprawdę nie powinienem marnować czasu w taki sposób.\"\n\nDongrang nagle jakby doszedł do wniosku, stając sztywno w miejscu.\nA następnie spojrzał na sufit, jakby patrzył w gwiazdy na niebie.\n\n\"W tej właśnie chwili... tracę na tym przez każdą sekundę, w której nie kwili.\"\n\n\"Okazje i czas, by zmienić świat... się rozsypują.\"\n\nDongrang spojrzał wyszulonymi od krwi oczami.\n\n\"Yi Sangu... Tylko ty, wystarczy, że tylko ty znikniesz, by to się skończyło!\"",
+      "pl": "“Nie powinienem tracić tyle czasu.”\n\nDongrang staje jak wryty, jakby coś sobie nagle uświadomił.\nI patrzy w sufit, jakby wypatrywał gwiazd na niebie.\n\n“Nawet teraz… tracę z każdą chwilą, w której to coś nie płacze.”\n\n“Szanse i czas, by zmienić świat… rozwiewają się.”\n\nDongrang mierzy nas przekrwionymi oczami.\n\n“Yi Sang… Wystarczy, że ty, tylko ty znikniesz, i będzie po wszystkim, prawda?!”",
       "kr_sha256": "4e5dc01738b1f497eb5e16fca113850c1e7a248a4e270206d4fe15f69e1d3411",
-      "en_sha256": "ee4de147c1115ca14bf86dd578a014decd961271c266494f6ab54407e7964e74",
-      "origin": "ai"
+      "en_sha256": "ee4de147c1115ca14bf86dd578a014decd961271c266494f6ab54407e7964e74"
     },
     "dataList[id=805005].name": {
-      "pl": "Postaw mu przeszkodę.",
+      "pl": "Zastąpić mu drogę.",
       "kr_sha256": "15239c8772ff1b9f8b44673f553471062d707eaed246b120fa8072fb2e6eb1cd",
-      "en_sha256": "506706016586a917e3675233b77175f18fe1f87628ce2f0f56339c25a9384e27",
-      "origin": "ai"
+      "en_sha256": "506706016586a917e3675233b77175f18fe1f87628ce2f0f56339c25a9384e27"
     },
     "dataList[id=805005].options[#0].message": {
-      "pl": "Postaw mu przeszkodę.",
+      "pl": "Zastąpić mu drogę.",
       "kr_sha256": "15239c8772ff1b9f8b44673f553471062d707eaed246b120fa8072fb2e6eb1cd",
-      "en_sha256": "506706016586a917e3675233b77175f18fe1f87628ce2f0f56339c25a9384e27",
-      "origin": "ai"
+      "en_sha256": "506706016586a917e3675233b77175f18fe1f87628ce2f0f56339c25a9384e27"
     },
     "dataList[id=910301].desc": {
       "pl": "Dostrzegamy tych, którzy zagradzają drogę.\nSiedzą przy stole, wrzeszcząc na siebie.\n\"Spójrz na ten soczysty kawałek! Gęsty sok ściekający po włóknach wybornego mięsa... To jest to, czym jest kurczak!\"\n\"Nie. Ten kawałek ma czysty smak, bez ani grama tłuszczu brudzącego język. To jest ten prawdziwy.\"\nObie osoby odwracają się naraz ku tobie.\n\"Ty tam! Powiedz nam, który jest lepszy!\"",
@@ -2281,70 +2221,59 @@
       "origin": "ai"
     },
     "dataList[id=910303].desc": {
-      "pl": "Stoimy na wejściu do Lochu Umysłu.\n\nW pustej przestrzeni znajdujemy samotny automat.\n\nSkąd on ma prąd...?\n\nA poza tym, czemu to dziwne poczucie déjà vu...?\n\nStojąc przed automatem, widzimy rzędy przycisków.",
+      "pl": "Punkt startowy lochu wyobrażeń.\n\nW pustej przestrzeni z jakiegoś powodu stoi automat z napojami.\n\nSkąd on bierze prąd…?\n\nI skąd to wrażenie, że już to kiedyś widziałem…?\n\nStaję przed automatem: rzędy najróżniejszych przycisków.",
       "kr_sha256": "a1fa2dd2ae0014548fc73b4dc371a1ee047f914e436eb8dbdafb8576a8fcbb33",
-      "en_sha256": "6e159f81f85cb33bb4aff5f606eeb8497bda3395b408cc68cae6ca7f4db1da20",
-      "origin": "ai"
+      "en_sha256": "6e159f81f85cb33bb4aff5f606eeb8497bda3395b408cc68cae6ca7f4db1da20"
     },
     "dataList[id=910303].name": {
-      "pl": "Odnowienie Lochu Hell's Chicken — wybór punktu startowego",
+      "pl": "Odnowiony loch Hell’s Chicken - wybór punktu startowego",
       "kr_sha256": "bd3ad8d4b82bd6e153be1a368ed38cc8142cf01ebbb173cee9cd1371e58682c7",
-      "en_sha256": "3123d53b3cbb7755cfb79b66b2c9dd4effa031cc2a1791b26811ad09ed7a53d7",
-      "origin": "ai"
+      "en_sha256": "3123d53b3cbb7755cfb79b66b2c9dd4effa031cc2a1791b26811ad09ed7a53d7"
     },
     "dataList[id=910303].options[#0].message": {
-      "pl": "Przyciskamy jeden z przycisków w górnym rzędzie.",
+      "pl": "Nacisnąć jeden z przycisków w górnym rzędzie.",
       "kr_sha256": "7ed6fa22a733f18f1146e38b9b959a28c741f96bc571d57a9cae8004f62d13d2",
-      "en_sha256": "a5801470f3f5f97e3a3851adcb438e07717a3eda56cb8c743f9c00c9b98620e6",
-      "origin": "ai"
+      "en_sha256": "a5801470f3f5f97e3a3851adcb438e07717a3eda56cb8c743f9c00c9b98620e6"
     },
     "dataList[id=910303].options[#0].messageDesc": {
-      "pl": "Zdobądź podarunek E.G.O Poparzenia",
+      "pl": "Otrzymujesz E.G.O Gift (Oparzenie)",
       "kr_sha256": "8d4836b4cbb90e3b25e1714017ffa1b7fef68d5000a1b2384ae5387034402eaa",
-      "en_sha256": "484a6e661c947e25e00ad973185b2586dcfc931477e39eb9faba08c7c87b9512",
-      "origin": "ai"
+      "en_sha256": "484a6e661c947e25e00ad973185b2586dcfc931477e39eb9faba08c7c87b9512"
     },
     "dataList[id=910303].options[#0].result[#0]": {
-      "pl": "Z automatem, z trzaskiem, wypada podarunek E.G.O.\n\nNa wszelki wypadek przyciskamy też inne przyciski, lecz maszyna już nie odpowiada.\n\nWciąż zanurzeni w ostatkach déjà vu, ruszamy dalej.",
+      "pl": "Z łoskotem automat wypluł E.G.O Gift.\n\nNa wszelki wypadek nacisnąłem też inne przyciski, ale nic już nie zareagowało.\n\nWciąż pogrążony w echu déjà vu, ruszyłem dalej.",
       "kr_sha256": "9749130725b06c3ec3ca328795ab5f0bb3e549ed1e74448cc0c7c57c9f19f94d",
-      "en_sha256": "1befbcc9427ad0408a0d3d80e84520b90ded694a011917adecef93e382f514af",
-      "origin": "ai"
+      "en_sha256": "1befbcc9427ad0408a0d3d80e84520b90ded694a011917adecef93e382f514af"
     },
     "dataList[id=910303].options[#1].message": {
-      "pl": "Przyciskamy jeden z przycisków w środkowym rzędzie.",
+      "pl": "Nacisnąć jeden z przycisków w środkowym rzędzie.",
       "kr_sha256": "d5ad0463497a22ef9d043b3d0d399d707d8ecb286e7a84a944f7538bbafe3c46",
-      "en_sha256": "bce7f3b33073348f8640179eb8b230b5323656af0482bfdfdd56c6f1067a39e4",
-      "origin": "ai"
+      "en_sha256": "bce7f3b33073348f8640179eb8b230b5323656af0482bfdfdd56c6f1067a39e4"
     },
     "dataList[id=910303].options[#1].messageDesc": {
-      "pl": "Zdobądź podarunek E.G.O Rupture",
+      "pl": "Otrzymujesz E.G.O Gift (Rozerwanie)",
       "kr_sha256": "e6be730eb0410c1b6eb8ea23555c35b9f93128e4b64942393e8b2da263de09e0",
-      "en_sha256": "f583cbc54e62a62d6f18696ee981f77c7305f3e38101379d43c76b3d142b86f2",
-      "origin": "ai"
+      "en_sha256": "f583cbc54e62a62d6f18696ee981f77c7305f3e38101379d43c76b3d142b86f2"
     },
     "dataList[id=910303].options[#1].result[#0]": {
-      "pl": "Z automatem, z trzaskiem, wypada podarunek E.G.O.\n\nNa wszelki wypadek przyciskamy też inne przyciski, lecz maszyna już nie odpowiada.\n\nWciąż zanurzeni w ostatkach déjà vu, ruszamy dalej.",
+      "pl": "Z łoskotem automat wypluł E.G.O Gift.\n\nNa wszelki wypadek nacisnąłem też inne przyciski, ale nic już nie zareagowało.\n\nWciąż pogrążony w echu déjà vu, ruszyłem dalej.",
       "kr_sha256": "9749130725b06c3ec3ca328795ab5f0bb3e549ed1e74448cc0c7c57c9f19f94d",
-      "en_sha256": "1befbcc9427ad0408a0d3d80e84520b90ded694a011917adecef93e382f514af",
-      "origin": "ai"
+      "en_sha256": "1befbcc9427ad0408a0d3d80e84520b90ded694a011917adecef93e382f514af"
     },
     "dataList[id=910303].options[#2].message": {
-      "pl": "Przyciskamy jeden z przycisków w dolnym rzędzie.",
+      "pl": "Nacisnąć jeden z przycisków w dolnym rzędzie.",
       "kr_sha256": "9515c8809500e5701062717c60429d6cc7807a70cf5ceab187496948081aafe9",
-      "en_sha256": "2c8e6a1a367db56f7a830733d06369a94c1a83c39dbdca5acace40d0531f6ec6",
-      "origin": "ai"
+      "en_sha256": "2c8e6a1a367db56f7a830733d06369a94c1a83c39dbdca5acace40d0531f6ec6"
     },
     "dataList[id=910303].options[#2].messageDesc": {
-      "pl": "Zdobądź podarunek E.G.O bez atrybutu",
+      "pl": "Otrzymujesz E.G.O Gift (uniwersalny)",
       "kr_sha256": "627390042f01189e5490f2ac76d61614ff3fc97a52e3eb871e19c4e3a97dae8e",
-      "en_sha256": "caf802972f5c60a8b4015a8a90fc255f5f427b4346e945575c97348f2055834d",
-      "origin": "ai"
+      "en_sha256": "caf802972f5c60a8b4015a8a90fc255f5f427b4346e945575c97348f2055834d"
     },
     "dataList[id=910303].options[#2].result[#0]": {
-      "pl": "Z automatem, z trzaskiem, wypada podarunek E.G.O.\n\nNa wszelki wypadek przyciskamy też inne przyciski, lecz maszyna już nie odpowiada.\n\nWciąż zanurzeni w ostatkach déjà vu, ruszamy dalej.",
+      "pl": "Z łoskotem automat wypluł E.G.O Gift.\n\nNa wszelki wypadek nacisnąłem też inne przyciski, ale nic już nie zareagowało.\n\nWciąż pogrążony w echu déjà vu, ruszyłem dalej.",
       "kr_sha256": "9749130725b06c3ec3ca328795ab5f0bb3e549ed1e74448cc0c7c57c9f19f94d",
-      "en_sha256": "1befbcc9427ad0408a0d3d80e84520b90ded694a011917adecef93e382f514af",
-      "origin": "ai"
+      "en_sha256": "1befbcc9427ad0408a0d3d80e84520b90ded694a011917adecef93e382f514af"
     }
   }
 }

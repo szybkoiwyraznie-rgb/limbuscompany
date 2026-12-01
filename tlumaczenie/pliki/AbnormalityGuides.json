@@ -9,8 +9,7 @@
     "dataList[id=8001].name": {
       "pl": "Jabłko Hebanowej Królowej",
       "kr_sha256": "ba94253f4f280d8854d192cb51107be098bd162570012f910286c47aec113941",
-      "en_sha256": "f4125dba9909fd88b6d69ec5e5052524e8cd01b6e9482330a8a453734598b0e0",
-      "origin": "ai"
+      "en_sha256": "f4125dba9909fd88b6d69ec5e5052524e8cd01b6e9482330a8a453734598b0e0"
     },
     "dataList[id=8001].storyList[level=0].story": {
       "pl": "Odnotowuję informacje zdobyte podczas spotkania z istotą.\nZgodnie z <Regulaminem Firmy>, artykuł 11, akapit 2 stanowi, że mam ją kategoryzować jako anomalię.\nGdy po raz pierwszy stanęli z nią twarzą w twarz Grzesznicy, anomalia nie wykazywała oznak wrogości. Zamiast tego inicjowała bezpośrednią komunikację przez psychikę.\nZe wszystkich języków, które znam, anomalia zdawała się używać mojego najczęściej używanego. Nie widziałem w ruchu żadnych organów dźwiękotwórczych, jak usta czy struny głosowe.\n„Przynieście Śnieżną Biel.” To powiedziała anomalia. Sprawozdanie o dawnej L Corp., które analizowałem po zerwaniu kontaktu, sugeruje, że ma ona połączenie z F-04-42.\nDodatkowo odkryłem zwłoki zdające się należeć do personelu, który przybył tu przed nami w celu wstępnego dochodzenia. Ich ID potwierdziło, że pochodzili z departamentu Planowania Operacji, więc odzyskaliśmy szczątki i opuściliśmy scenę, zanim mogła wybuchnąć walka.\nKończę sprawozdanie.",
@@ -39,8 +38,7 @@
     "dataList[id=80022].name": {
       "pl": "Kalendarz Zagłady",
       "kr_sha256": "d10b53aad087a34c1e56593081a3d2c627e9c58019a7082c9d3fd21ac14d1584",
-      "en_sha256": "3ef09022a1eb2568ccf84ec00ce2d3a41c5b8ef45976cce882e44b48e85cbefa",
-      "origin": "ai"
+      "en_sha256": "3ef09022a1eb2568ccf84ec00ce2d3a41c5b8ef45976cce882e44b48e85cbefa"
     },
     "dataList[id=80023].desc": {
       "pl": "Główne Ciało",
@@ -51,8 +49,7 @@
     "dataList[id=80023].name": {
       "pl": "Kalendarz Zagłady",
       "kr_sha256": "d10b53aad087a34c1e56593081a3d2c627e9c58019a7082c9d3fd21ac14d1584",
-      "en_sha256": "3ef09022a1eb2568ccf84ec00ce2d3a41c5b8ef45976cce882e44b48e85cbefa",
-      "origin": "ai"
+      "en_sha256": "3ef09022a1eb2568ccf84ec00ce2d3a41c5b8ef45976cce882e44b48e85cbefa"
     },
     "dataList[id=80024].desc": {
       "pl": "Główne Ciało",
@@ -63,8 +60,7 @@
     "dataList[id=80024].name": {
       "pl": "Kalendarz Zagłady",
       "kr_sha256": "d10b53aad087a34c1e56593081a3d2c627e9c58019a7082c9d3fd21ac14d1584",
-      "en_sha256": "3ef09022a1eb2568ccf84ec00ce2d3a41c5b8ef45976cce882e44b48e85cbefa",
-      "origin": "ai"
+      "en_sha256": "3ef09022a1eb2568ccf84ec00ce2d3a41c5b8ef45976cce882e44b48e85cbefa"
     },
     "dataList[id=8002].clue": {
       "pl": "Poszlaka",
@@ -75,8 +71,7 @@
     "dataList[id=8002].name": {
       "pl": "Kalendarz Zagłady",
       "kr_sha256": "d10b53aad087a34c1e56593081a3d2c627e9c58019a7082c9d3fd21ac14d1584",
-      "en_sha256": "3ef09022a1eb2568ccf84ec00ce2d3a41c5b8ef45976cce882e44b48e85cbefa",
-      "origin": "ai"
+      "en_sha256": "3ef09022a1eb2568ccf84ec00ce2d3a41c5b8ef45976cce882e44b48e85cbefa"
     },
     "dataList[id=8002].storyList[level=0].story": {
       "pl": "Rozkazano mi opisać fakty o tym w szczegółach.\nWięc obserwowałem.\nUmieszczona na drewnianym cokole, który zdawał się być utkany z włókien mięśni, była wielka kamienna płyta.\nGdy się do niej przybliżyłem, jej przedziały cegieł zaczęły szczęknąć.\nPochwycony ciekawością usiłowałem stanąć bliżej, by przyjrzeć się dokładniej...\nNiestety, moi koledzy stanowczo mnie zniechęcili, więc odwróciłem się.\nJedno mogę rzec z pewnością: to był najpewniej służący do przepowiadania jakiejś daty przyrząd, sądząc z wielu liter wyrytych na cegłach.\nTyle mam do podania.\n→ Tamte litery są z języka starożytnego. Jeśli wizerunek Yi Sanga jest trafny, ta kamienna płyta jest niemal na pewno kalendarzem.",
@@ -105,8 +100,7 @@
     "dataList[id=8003].name": {
       "pl": "Kalendarz Zagłady-A",
       "kr_sha256": "797282bf751322bccb9283c905109d7fe60ac84fe059cd9abf140a40187a05d9",
-      "en_sha256": "1b38315a688a709cb4251e4e7af859637ef3bd49591e9a552f9bd3cbf6adc851",
-      "origin": "ai"
+      "en_sha256": "1b38315a688a709cb4251e4e7af859637ef3bd49591e9a552f9bd3cbf6adc851"
     },
     "dataList[id=8003].storyList[level=0].story": {
       "pl": "Odnotowuję informacje zdobyte podczas spotkania z istotą.\n<Regulamin Firmy> artykuł 11, akapit 2 stanowi, że mam ją kategoryzować jako anomalię.\n<Regulamin Firmy> artykuł 11, akapit 2, dodatek 3 stanowi, że mam ją kategoryzować jako podległą istotę anomalii kamiennej płyty.\nNosiła maskę przypominającą prymitywny hełm nurka. Zdawała się być wykonana z kamienia o wysokiej twardości, jej zewnętrze dobrze wypolerowane.\nKorekta: raczej niż wypolerowana, zdaje się mieć „taką urobioną”. Nie byłem w stanie wykryć żadnych znaków sztucznej obróbki.\nJej ciało przypominało włókna mięśniowe. Brak skóry lub innej powierzchni ochronnej czyni ją wysoce kruchą, ale duża liczba tych istot ma być trudniejsza do opanowania.\nKończę sprawozdanie.\nNastępnym razem sprawozdam ustalenia z bezpośredniego starcia.",
@@ -135,8 +129,7 @@
     "dataList[id=8004].name": {
       "pl": "Kalendarz Zagłady-A",
       "kr_sha256": "797282bf751322bccb9283c905109d7fe60ac84fe059cd9abf140a40187a05d9",
-      "en_sha256": "1b38315a688a709cb4251e4e7af859637ef3bd49591e9a552f9bd3cbf6adc851",
-      "origin": "ai"
+      "en_sha256": "1b38315a688a709cb4251e4e7af859637ef3bd49591e9a552f9bd3cbf6adc851"
     },
     "dataList[id=8004].storyList[level=0].story": {
       "pl": "Odnotowuję informacje zdobyte podczas spotkania z istotą.\n<Regulamin Firmy> artykuł 11, akapit 2 stanowi, że mam ją kategoryzować jako anomalię.\n<Regulamin Firmy> artykuł 11, akapit 2, dodatek 3 stanowi, że mam ją kategoryzować jako podległą istotę anomalii kamiennej płyty.\nNosiła maskę przypominającą prymitywny hełm nurka. Zdawała się być wykonana z kamienia o wysokiej twardości, jej zewnętrze dobrze wypolerowane.\nKorekta: raczej niż wypolerowana, zdaje się mieć „taką urobioną”. Nie byłem w stanie wykryć żadnych znaków sztucznej obróbki.\nJej ciało przypominało włókna mięśniowe. Brak skóry lub innej powierzchni ochronnej czyni ją wysoce kruchą, ale duża liczba tych istot ma być trudniejsza do opanowania.\nKończę sprawozdanie.\nNastępnym razem sprawozdam ustalenia z bezpośredniego starcia.",
@@ -163,10 +156,9 @@
       "origin": "ai"
     },
     "dataList[id=8005].name": {
-      "pl": "Peccatulum Obżarstwa",
+      "pl": "Peccatulum Gulae",
       "kr_sha256": "920aa6845c9bfaef1f2c2225944e843a41b288906488149b3fb74736f6141e89",
-      "en_sha256": "600b0a8b67e30d32b767dd2de299520e95eb6972ee75cda8cdc1c777a948f52f",
-      "origin": "ai"
+      "en_sha256": "600b0a8b67e30d32b767dd2de299520e95eb6972ee75cda8cdc1c777a948f52f"
     },
     "dataList[id=8005].storyList[level=0].story": {
       "pl": "Zdarzyło się, gdy przechodziłem przez dżunglę.\nTo była gęsta, zielona dzicza pełna wysokich kwiatów i drzew, a także dziwacznych pszczół i motyli.\nMożna znaleźć wszelkie rodzaje niepojęcie dziwnych stworzeń w miejscu takim jak tamto.\nNa przykład... Tamten kwiat.\nMówi się, że roślina normalnie nie może poruszać się sama. Raz ukorzeniona, zostaje tam do końca życia.\nTo jest to, co ludzie uznają za główną różnicę między roślinami a zwierzętami.\nAle te „rośliny” były jak stado wściekłych bestii.\nGrupa z nich pędziła na nas, unosząc zębate kwiaty jakby to były ich głowy.\nIch korzenie zmieniły się w kończyny, które już nie służą pierwotnemu celowi, i nie zdawało się być żadnego miejsca w ich ciałach na magazynowanie składników odżywczych.\nA jednak te chude łodygi łakomie szukały brakującej żywności.\nNieustannie wciskając rzeczy do paszczy, mimo niemożności wchłonięcia czegokolwiek...\nCóż za dziwna istota to była.",
@@ -181,10 +173,9 @@
       "origin": "ai"
     },
     "dataList[id=8006].name": {
-      "pl": "Peccatulum Lenistwa",
+      "pl": "Peccatulum Pigritiae",
       "kr_sha256": "cfe359d38166c6b3dfeabbeb90f990fed73e038f95e8fccd108d58c030767698",
-      "en_sha256": "06714003085a7f9b2356aa35c7b05da581bb820ae9da3a5b9acd9eff889d9476",
-      "origin": "ai"
+      "en_sha256": "06714003085a7f9b2356aa35c7b05da581bb820ae9da3a5b9acd9eff889d9476"
     },
     "dataList[id=8006].storyList[level=0].story": {
       "pl": "Przypominał skałę.\nNie jestem pewny, jak obiekt o takiej masie jest zdolny się poruszać. Jego wygląd nie mógł być mniej przyległy do praw nauki, ale gdy się rozglądam, być może był po wszystkim inherentnie naukowym obiektem.\nLewitował w powietrzu i pozostawał nieruchomy.\nObracał swoją gałkę oczną osadzoną w centrum. A gdy miał ochotę, taranował niektóre osoby.\nNie jestem jeszcze pewny, co motywuje go do ruchu. Mimo to zastanawiam się, czy konieczne jest w ogóle poznanie jego powodów.\nMożliwe, że ten kamyczek jest żywy.\nNikt nie mianowałby go organizmem, ale tym samym tokenem, ja też mogę nie być żywy, jeśli nikt nie odnosi się do mnie tak.\nByć może była to po prostu kwestia lenistwa.\nLeniwe było sądzić, że nie może być tym, co sądziło być.\nTen kamyczek jest prawdopodobnie leniwą istotą żywą.\nI to samo wolno rzec o mnie.",
@@ -199,10 +190,9 @@
       "origin": "ai"
     },
     "dataList[id=8007].name": {
-      "pl": "Peccatulum Gniewu",
+      "pl": "Peccatulum Irae",
       "kr_sha256": "c6c60cbc84ef87f73c59833515c8a0b9064ba08bffed299fd789971a5ae46a1a",
-      "en_sha256": "6e21379780fb170e6fd2f62347a8d31bdfc92edccd206f95856b33fb9323d887",
-      "origin": "ai"
+      "en_sha256": "6e21379780fb170e6fd2f62347a8d31bdfc92edccd206f95856b33fb9323d887"
     },
     "dataList[id=8007].storyList[level=0].story": {
       "pl": "Chcesz, żebym opowiedział o tej spiczastej rzeczy, co?\nRzecz ta jest ukształtowana jak wysuszona macka... W środku był jakiś czerwony płyn.\nPrzybiłem ją kilka razy kijem, i chuda rzecz była trochę trwalsza, zdawało się.\nWiększy problem, jednakże... Ta rzecz ma dziwny sposób atakowania.\nDziga biednych łajdaków swoim długim pyskiem, i... Zaczyna strzelać tą czerwoną wodą w ciało!\nDaje mi zgagę jakbym pił coś mocnego na pusty żołądek... To irytujące...i duszne...\nN-Nawiasem mówiąc, sprawia, że czujesz się dziwnie. Sprawia, że gniewasz się na drobiazgi.\nNiektórzy nawet wybuchnęli po trafieniu tamtym sokiem. Naprawdę nie chcę, żeby to się mnie przydarzyło.\n→ Czy ty nie zawsze byłeś skłonny gniewać się na najmniejsze rzeczy?\n→ Nie wkurwiaj mnie.",
@@ -217,10 +207,9 @@
       "origin": "ai"
     },
     "dataList[id=8008].name": {
-      "pl": "Złociste Jabłko",
+      "pl": "Złote Jabłko",
       "kr_sha256": "b7f91ea7d70ed1e9516e77accae682818a73d313c516ce1db6c1d770dbe6fb45",
-      "en_sha256": "d7270ab860ace8e552323e951cde67f70e16d4b9018f64b8393aa01692c2016f",
-      "origin": "ai"
+      "en_sha256": "d7270ab860ace8e552323e951cde67f70e16d4b9018f64b8393aa01692c2016f"
     },
     "dataList[id=8008].storyList[level=0].story": {
       "pl": "Ostatni raz pisałem dziennik obserwacji, gdy byłem dzieckiem, więc nie jestem pewien, czy dam radę, ale...\nChyba rozkazy są rozkazami.\nNo, ehh... Zacząć od opisu jego wyglądu?\nHm, dobrze. To było jabłko.\nOgromne, groteskowe jabłko z kończynami.\nOsobiście mówiąc, czy to nie przeraża was, gdy produkt spożywczy robi się cały masywny albo zaczyna chodzić sam? Czy tylko ja tak mam?\nZszedłem z tematu. Tak czy inaczej, tamto jabłko było złote. Zdecydowanie nie coś z przeciętnego sadu. Mmm, dobrze. To to, co się mianuje anomalią, co?\nNo więc tak, ta anomalijna jabłkarska szła sobie dumnie sama.\nWięc ja... Narastała we mnie rosnąca ochota, by posiekać to jabłko. Było to prawie magnetyczne. Trudno wyjaśnić.\n...Cóż, nie znajdziecie wielu ludzi, którzy nienawidzą jabłek tak jak ja. Chyba to kwestia mojej niezwykłej przeszłości.\nPostanowiliśmy cofnąć się na razie, bo mieliśmy zbyt mało wywiadu, by próbować walczyć.\nPewnie weźmiemy się do tego w pewnym momencie, więc zapiszę więcej, gdy ten czas nadejdzie.\n→ Jak nieuporządkowane. Czy twoje sprawozdania były równie żałosne podczas służby wojskowej?\n→ Vergilius rozkazał nam pisać te jakkolwiek chcemy. Dante też się z tym zgadzał.\n→ …Jeśli Kierownik jest z tym w porządku, nie będę protestował.\n→ [Na papierze pozostaje oparzenie papierosowe.] S.P.C.\n→ Serio, jakie to drobne zażalenie.",
@@ -249,8 +238,7 @@
     "dataList[id=8009].name": {
       "pl": "Fałszywe Jabłko",
       "kr_sha256": "e35a677c1a700fc49b6eb2d6e46c910cb5d881708ee5fd3b7a97eb8ac8368e39",
-      "en_sha256": "dfc65a6ba5ac6d3378013c7e657ba2739c7a5ccaa541c7a5106917f573eb250e",
-      "origin": "ai"
+      "en_sha256": "dfc65a6ba5ac6d3378013c7e657ba2739c7a5ccaa541c7a5106917f573eb250e"
     },
     "dataList[id=8009].storyList[level=0].story": {
       "pl": "Ostatni raz pisałem dziennik obserwacji, gdy byłem dzieckiem, więc nie jestem pewien, czy dam radę, ale...\nChyba rozkazy są rozkazami.\nNo, ehh... Zacząć od opisu jego wyglądu?\nHm, dobrze. To było jabłko.\nOgromne, groteskowe jabłko z kończynami.\nOsobiście mówiąc, czy to nie przeraża was, gdy produkt spożywczy robi się cały masywny albo zaczyna chodzić sam? Czy tylko ja tak mam?\nZszedłem z tematu. Tak czy inaczej, tamto jabłko było złote. Zdecydowanie nie coś z przeciętnego sadu. Mmm, dobrze. To to, co się mianuje anomalią, co?\nNo więc tak, ta anomalijna jabłkarska szła sobie dumnie sama.\nWięc ja... Narastała we mnie rosnąca ochota, by posiekać to jabłko. Było to prawie magnetyczne. Trudno wyjaśnić.\n...Cóż, nie znajdziecie wielu ludzi, którzy nienawidzą jabłek tak jak ja. Chyba to kwestia mojej niezwykłej przeszłości.\nPostanowiliśmy cofnąć się na razie, bo mieliśmy zbyt mało wywiadu, by próbować walczyć.\nPewnie weźmiemy się do tego w pewnym momencie, więc zapiszę więcej, gdy ten czas nadejdzie.\n→ Jak nieuporządkowane. Czy twoje sprawozdania były równie żałosne podczas służby wojskowej?\n→ Vergilius rozkazał nam pisać te jakkolwiek chcemy. Dante też się z tym zgadzał.\n→ …Jeśli Kierownik jest z tym w porządku, nie będę protestował.\n→ [Na papierze pozostaje oparzenie papierosowe.] S.P.C.\n→ Serio, jakie to drobne zażalenie.",
@@ -277,10 +265,9 @@
       "origin": "ai"
     },
     "dataList[id=8010].name": {
-      "pl": "Silniejszy? Naprawdę?",
+      "pl": "Silniejszy? Serio?",
       "kr_sha256": "9f581e6f08cd9dcf8791f779d56642ce7132397a8734885640a595d628a9cd6a",
-      "en_sha256": "012967a0ed969c93ead43a531c26aa592736a28d187349729da2d2fa7912a4e2",
-      "origin": "ai"
+      "en_sha256": "012967a0ed969c93ead43a531c26aa592736a28d187349729da2d2fa7912a4e2"
     },
     "dataList[id=8010].storyList[level=0].story": {
       "pl": "Garść łajdaków wyszła z tamtego kontenera.\nNoszą cynowe puszki na głowach, torsy z jakiegoś plastiku...\nTrudno wyjaśnić. To było tak, jakby ktoś arbitralnie poskładał kawałki losowych zabawek.\nOprócz niepasujących kolorów, niektóre po prostu nie miały ram, by zakryć mechanizmy.\nNie były to wszystkie maszyny, także.\nMiędzy częściami widziałem kawałki ciała i wyschłą krew...\nCo do diabła się dzieje wewnątrz tamtej skrzyni?\n→ Umm... Może to rodzaj automatycznego urządzenia do zabiegów protetycznych? Firma, którą mój ojciec rozważał kupno, była… N-Nieważne. Zapomnijcie, że coś powiedziałem.\n→ Anomalie nie są rzeczywistymi urządzeniami. Odradzam prób wiązania ich z istniejącymi rzeczami.",
@@ -307,10 +294,9 @@
       "origin": "ai"
     },
     "dataList[id=8011].name": {
-      "pl": "Silniejszy? Naprawdę?",
+      "pl": "Silniejszy? Serio?",
       "kr_sha256": "9f581e6f08cd9dcf8791f779d56642ce7132397a8734885640a595d628a9cd6a",
-      "en_sha256": "012967a0ed969c93ead43a531c26aa592736a28d187349729da2d2fa7912a4e2",
-      "origin": "ai"
+      "en_sha256": "012967a0ed969c93ead43a531c26aa592736a28d187349729da2d2fa7912a4e2"
     },
     "dataList[id=8011].storyList[level=0].story": {
       "pl": "Garść łajdaków wyszła z tamtego kontenera.\nNoszą cynowe puszki na głowach, torsy z jakiegoś plastiku...\nTrudno wyjaśnić. To było tak, jakby ktoś arbitralnie poskładał kawałki losowych zabawek.\nOprócz niepasujących kolorów, niektóre po prostu nie miały ram, by zakryć mechanizmy.\nNie były to wszystkie maszyny, także.\nMiędzy częściami widziałem kawałki ciała i wyschłą krew...\nCo do diabła się dzieje wewnątrz tamtej skrzyni?\n→ Umm... Może to rodzaj automatycznego urządzenia do zabiegów protetycznych? Firma, którą mój ojciec rozważał kupno, była… N-Nieważne. Zapomnijcie, że coś powiedziałem.\n→ Anomalie nie są rzeczywistymi urządzeniami. Odradzam prób wiązania ich z istniejącymi rzeczami.",
@@ -337,10 +323,9 @@
       "origin": "ai"
     },
     "dataList[id=8012].name": {
-      "pl": "Silniejszy? Naprawdę?",
+      "pl": "Silniejszy? Serio?",
       "kr_sha256": "9f581e6f08cd9dcf8791f779d56642ce7132397a8734885640a595d628a9cd6a",
-      "en_sha256": "012967a0ed969c93ead43a531c26aa592736a28d187349729da2d2fa7912a4e2",
-      "origin": "ai"
+      "en_sha256": "012967a0ed969c93ead43a531c26aa592736a28d187349729da2d2fa7912a4e2"
     },
     "dataList[id=8012].storyList[level=0].story": {
       "pl": "Garść łajdaków wyszła z tamtego kontenera.\nNoszą cynowe puszki na głowach, torsy z jakiegoś plastiku...\nTrudno wyjaśnić. To było tak, jakby ktoś arbitralnie poskładał kawałki losowych zabawek.\nOprócz niepasujących kolorów, niektóre po prostu nie miały ram, by zakryć mechanizmy.\nNie były to wszystkie maszyny, także.\nMiędzy częściami widziałem kawałki ciała i wyschłą krew...\nCo do diabła się dzieje wewnątrz tamtej skrzyni?\n→ Umm... Może to rodzaj automatycznego urządzenia do zabiegów protetycznych? Firma, którą mój ojciec rozważał kupno, była… N-Nieważne. Zapomnijcie, że coś powiedziałem.\n→ Anomalie nie są rzeczywistymi urządzeniami. Odradzam prób wiązania ich z istniejącymi rzeczami.",
@@ -367,10 +352,9 @@
       "origin": "ai"
     },
     "dataList[id=8013].name": {
-      "pl": "Różowe Buciki-A",
+      "pl": "Czerwone Trzewiki-A",
       "kr_sha256": "e557abb0e19bb6ff70926c8bea4708f2dcb2f3b6497886b1f5a8a594326265ef",
-      "en_sha256": "15980ddb4f55ab1a1f0e43e76e0c3f6bc9c7412bb3ee9d86ed617c7df3f4a448",
-      "origin": "ai"
+      "en_sha256": "15980ddb4f55ab1a1f0e43e76e0c3f6bc9c7412bb3ee9d86ed617c7df3f4a448"
     },
     "dataList[id=8013].storyList[level=0].story": {
       "pl": "Hmm... Pisanie jest dość mozolną pracą.\nO, ale przypuszczam, że nie jest złym pomysłem zapisywanie moich doświadczeń. Nienawidziłem, gdy mój dziadek gromił i namawiał mnie do prowadzenia pamiętnika, ale teraz nie jestem tak przeciwny tej myśli.\nWięc mam opisać wygląd tamtej anomalii, prawda?\nNajpierw... Jej oczy były rozogniskowane. Też śliniła się z ust.\nCoś z kolorem oczu i śliny było też nie tak. Były wszystkie różowe, takie same jak wstążka owinięta wokół ciała.\nO, skoro mowa o wstążkach, czy nie ma uderzającego podobieństwa do jedwabiu?\nChyba nasza rodzina trzymała podobny kolor tkaniny. Choć nie był to najluksusowszy... Hm, i tak przypuszczam, że jest wartościowa sama w sobie.\nDokładnie, to jest to! Używaliśmy czegoś takiego do dekoracji na urodziny naszego młodszego rodzeństwa!",
@@ -391,10 +375,9 @@
       "origin": "ai"
     },
     "dataList[id=8014].name": {
-      "pl": "Różowe Buciki-A",
+      "pl": "Czerwone Trzewiki-A",
       "kr_sha256": "e557abb0e19bb6ff70926c8bea4708f2dcb2f3b6497886b1f5a8a594326265ef",
-      "en_sha256": "15980ddb4f55ab1a1f0e43e76e0c3f6bc9c7412bb3ee9d86ed617c7df3f4a448",
-      "origin": "ai"
+      "en_sha256": "15980ddb4f55ab1a1f0e43e76e0c3f6bc9c7412bb3ee9d86ed617c7df3f4a448"
     },
     "dataList[id=8014].storyList[level=0].story": {
       "pl": "Hmm... Pisanie jest dość mozolną pracą.\nO, ale przypuszczam, że nie jest złym pomysłem zapisywanie moich doświadczeń. Nienawidziłem, gdy mój dziadek gromił i namawiał mnie do prowadzenia pamiętnika, ale teraz nie jestem tak przeciwny tej myśli.\nWięc mam opisać wygląd tamtej anomalii, prawda?\nNajpierw... Jej oczy były rozogniskowane. Też śliniła się z ust.\nCoś z kolorem oczu i śliny było też nie tak. Były wszystkie różowe, takie same jak wstążka owinięta wokół ciała.\nO, skoro mowa o wstążkach, czy nie ma uderzającego podobieństwa do jedwabiu?\nChyba nasza rodzina trzymała podobny kolor tkaniny. Choć nie był to najluksusowszy... Hm, i tak przypuszczam, że jest wartościowa sama w sobie.\nDokładnie, to jest to! Używaliśmy czegoś takiego do dekoracji na urodziny naszego młodszego rodzeństwa!",
@@ -415,10 +398,9 @@
       "origin": "ai"
     },
     "dataList[id=8015].name": {
-      "pl": "Chcesz oberwać? Mocno?",
+      "pl": "Chcesz oberwać? Boleśnie?",
       "kr_sha256": "3c1e371850d6a8d1196513697733e52bee6a7027f1eacbd43549213a832bd395",
-      "en_sha256": "b8f1af451626169eb310f17b346c6ef536ce91eb00d2af56c951515d60a1998f",
-      "origin": "ai"
+      "en_sha256": "b8f1af451626169eb310f17b346c6ef536ce91eb00d2af56c951515d60a1998f"
     },
     "dataList[id=8015].storyList[level=0].story": {
       "pl": "-Zbudowane z maszynerii, cyny, plastiku, stali i obwodów.\n-Czerwone lub różowe wstążki są nawinięte wokół ciała.\n-Para różowych butów jest noszona na częściach uznawanych za stopy.\n-Stopy zdają się zostać forsownie wciśnięte w różowe buty.\n-Odmienności zaobserwowano w kolorze i kierunku źrenic u wszystkich istot.\n-Nowe odkrycia odnotuję w przyszłym sprawozdaniu.\n→ Cholera, to jest strasznie suche.",
@@ -445,10 +427,9 @@
       "origin": "ai"
     },
     "dataList[id=8016].name": {
-      "pl": "Peccatulum Przygnębienia",
+      "pl": "Peccatulum Morositatis",
       "kr_sha256": "e13e84ff92aa2ed30b685c43d80d1279f34916855a77164a97b038db69a5e565",
-      "en_sha256": "e5f0fc4c9beb904b715598f6b1b6adebb47d4ddff653e5336098aca29e3b2f8b",
-      "origin": "ai"
+      "en_sha256": "e5f0fc4c9beb904b715598f6b1b6adebb47d4ddff653e5336098aca29e3b2f8b"
     },
     "dataList[id=8016].storyList[level=0].story": {
       "pl": "-Owadopodobna istota o przezroczystym ciele.\n-Niezdolna do zidentyfikowania kilku fizycznych wymogów utrzymania życia; nie można jej określić jako organizm.\n-Jej ciało jest wypełnione wodą.\n-Wewnątrz obserwowane są obiekty zdające się być organami, lecz nie zdają się funkcjonować jako organy.\n-Woda również nie zdaje się odgrywać żadnej części w czynnościach biologicznych.\n-Ciało płynu zdaje się być zastałe.\n-Ma twarz kogoś pogrążonego głęboko w myślach. Może to jedynie podobieństwo do gatunku zooplanktonu.\n-Rozciągnięta obserwacja sprawia, że mój umysł tonie.\n-Tonąc… Przypominając mi przeszłość.\n-…To nie jest przyjemne uczucie.",
@@ -463,10 +444,9 @@
       "origin": "ai"
     },
     "dataList[id=8017].name": {
-      "pl": "Peccatulum Żądzy",
+      "pl": "Peccatulum Luxuriae",
       "kr_sha256": "6cba5907283c04b27a5c0105092ef18d4605292c3e987bc0510a6ef1632fabea",
-      "en_sha256": "6973255c7c4c4af60fa82985adf1b3b64401e412287bde7f09f9f8a342a3de43",
-      "origin": "ai"
+      "en_sha256": "6973255c7c4c4af60fa82985adf1b3b64401e412287bde7f09f9f8a342a3de43"
     },
     "dataList[id=8017].storyList[level=0].story": {
       "pl": "Te wyglądają jak ohydne bryły ciała...\nMa odrażającą mordę z przodu... Na początku myślałam, że to język, ale to, co było wewnątrz tamtej mordy, była ręka.\nRęka, wykonana z dwóch skręconych ramion owiniętych wokół siebie. Widziałam, jak oko w środku wpatrywało się we mnie.\nJakby to było za mało, wyglądała na gorliwą, by pożreć mnie i odżywić swoje ciało.\nChoć nie mogłam jej usłyszeć, mogłam wiedzieć.\n...To nie był pierwszy raz, gdy widziałam taki wzrok.",
@@ -481,10 +461,9 @@
       "origin": "ai"
     },
     "dataList[id=8018].name": {
-      "pl": "Peccatulum Pychy",
+      "pl": "Peccatulum Superbiae",
       "kr_sha256": "00c261c3c1ec6a4603a51fe5dde7ba0e1cb1dc7a779894183b490814442468b2",
-      "en_sha256": "2622701e863f0733fa11ae73ceb4f8fa0298e02b029f47d4887a5cd5988d39b0",
-      "origin": "ai"
+      "en_sha256": "2622701e863f0733fa11ae73ceb4f8fa0298e02b029f47d4887a5cd5988d39b0"
     },
     "dataList[id=8018].storyList[level=0].story": {
       "pl": "Koło często było symbolem postępu technologicznego.\nReprezentuje pojęcie ludzkości o swej zdolności do wymyślania i urzeczywistniania rzeczy, których nie ma w naturze.\nJednocześnie oznacza początek przemiany ludzkości w dumne stworzenia.\nByć może dlatego duma przybiera postać koła.\nStalowe kółko nigdy nie zdaje się przestać się obracać.\nNie obchodzi go, czy rozcina ciało czy miażdży płaty trawy.\nBo ono może się toczyć…\nPodczas gdy inne nie mogą.",
@@ -499,10 +478,9 @@
       "origin": "ai"
     },
     "dataList[id=8019].name": {
-      "pl": "Baba Yaga-A",
+      "pl": "Baba Jaga-A",
       "kr_sha256": "3ad341da74fdfc5ecd632316e38bea0f1b328af431e74eacebe3c3db4653370b",
-      "en_sha256": "ebae928f3d41ac4fc25376b74b5054bb24df60304d5599767746cfba90039f0e",
-      "origin": "ai"
+      "en_sha256": "ebae928f3d41ac4fc25376b74b5054bb24df60304d5599767746cfba90039f0e"
     },
     "dataList[id=8019].storyList[level=0].story": {
       "pl": "Chyba teraz moja kolej.\nPrzeczuwałam, że nadejdzie prędzej czy później~ Widziałam, jak inni chłopaki czasem coś spisują, a Greg raz robił notatki z super ponurą miną, także...\nBah, czy aż tak by go bolało, gdyby nasz przewodnik pan Kolor i Faust powiedzieli nam cokolwiek...\nCóż, praca to praca, chyba.\nHmm... Nie wiem jak to ubrać w słowa. Wygląda jak tamten gość z kilofem na zewnątrz... ale z kolicami lodu tu i tam.\nNic zbyt dziwnego dotąd. Widziałam większe sople na kimś, kto spał na zewnątrz w moim rodzinnym mieście.\nDziwna jest... Ma nogi, które wyglądają jak należące do kurczaka.\nCo... to ma znaczyć?",
@@ -523,10 +501,9 @@
       "origin": "ai"
     },
     "dataList[id=8020].name": {
-      "pl": "Baba Yaga-A",
+      "pl": "Baba Jaga-A",
       "kr_sha256": "3ad341da74fdfc5ecd632316e38bea0f1b328af431e74eacebe3c3db4653370b",
-      "en_sha256": "ebae928f3d41ac4fc25376b74b5054bb24df60304d5599767746cfba90039f0e",
-      "origin": "ai"
+      "en_sha256": "ebae928f3d41ac4fc25376b74b5054bb24df60304d5599767746cfba90039f0e"
     },
     "dataList[id=8020].storyList[level=0].story": {
       "pl": "Chyba teraz moja kolej.\nPrzeczuwałam, że nadejdzie prędzej czy później~ Widziałam, jak inni chłopaki czasem coś spisują, a Greg raz robił notatki z super ponurą miną, także...\nBah, czy aż tak by go bolało, gdyby nasz przewodnik pan Kolor i Faust powiedzieli nam cokolwiek...\nCóż, praca to praca, chyba.\nHmm... Nie wiem jak to ubrać w słowa. Wygląda jak tamten gość z kilofem na zewnątrz... ale z kolicami lodu tu i tam.\nNic zbyt dziwnego dotąd. Widziałam większe sople na kimś, kto spał na zewnątrz w moim rodzinnym mieście.\nDziwna jest... Ma nogi, które wyglądają jak należące do kurczaka.\nCo... to ma znaczyć?",
@@ -547,10 +524,9 @@
       "origin": "ai"
     },
     "dataList[id=8021].name": {
-      "pl": "Baba Yaga-B",
+      "pl": "Baba Jaga-B",
       "kr_sha256": "eb69f71ad06360b864455095a3c1539c4c407419b8fa343eca55d5e26d9535d3",
-      "en_sha256": "c645679d61d1fbea6934d9472dbecfe2a66491c36fa723df9bc0e587ba712e43",
-      "origin": "ai"
+      "en_sha256": "c645679d61d1fbea6934d9472dbecfe2a66491c36fa723df9bc0e587ba712e43"
     },
     "dataList[id=8021].storyList[level=0].story": {
       "pl": "Chyba teraz moja kolej.\nPrzeczuwałam, że nadejdzie prędzej czy później~ Widziałam, jak inni chłopaki czasem coś spisują, a Greg raz robił notatki z super ponurą miną, także...\nBah, czy aż tak by go bolało, gdyby nasz przewodnik pan Kolor i Faust powiedzieli nam cokolwiek...\nCóż, praca to praca, chyba.\nHmm... Nie wiem jak to ubrać w słowa. Wygląda jak tamten gość z kilofem na zewnątrz... ale z kolicami lodu tu i tam.\nNic zbyt dziwnego dotąd. Widziałam większe sople na kimś, kto spał na zewnątrz w moim rodzinnym mieście.\nDziwna jest... Ma nogi, które wyglądają jak należące do kurczaka.\nCo... to ma znaczyć?",
@@ -571,10 +547,9 @@
       "origin": "ai"
     },
     "dataList[id=8022].name": {
-      "pl": "Baba Yaga-B",
+      "pl": "Baba Jaga-B",
       "kr_sha256": "eb69f71ad06360b864455095a3c1539c4c407419b8fa343eca55d5e26d9535d3",
-      "en_sha256": "c645679d61d1fbea6934d9472dbecfe2a66491c36fa723df9bc0e587ba712e43",
-      "origin": "ai"
+      "en_sha256": "c645679d61d1fbea6934d9472dbecfe2a66491c36fa723df9bc0e587ba712e43"
     },
     "dataList[id=8022].storyList[level=0].story": {
       "pl": "Chyba teraz moja kolej.\nPrzeczuwałam, że nadejdzie prędzej czy później~ Widziałam, jak inni chłopaki czasem coś spisują, a Greg raz robił notatki z super ponurą miną, także...\nBah, czy aż tak by go bolało, gdyby nasz przewodnik pan Kolor i Faust powiedzieli nam cokolwiek...\nCóż, praca to praca, chyba.\nHmm... Nie wiem jak to ubrać w słowa. Wygląda jak tamten gość z kilofem na zewnątrz... ale z kolicami lodu tu i tam.\nNic zbyt dziwnego dotąd. Widziałam większe sople na kimś, kto spał na zewnątrz w moim rodzinnym mieście.\nDziwna jest... Ma nogi, które wyglądają jak należące do kurczaka.\nCo... to ma znaczyć?",
@@ -595,10 +570,9 @@
       "origin": "ai"
     },
     "dataList[id=8024].name": {
-      "pl": "Skorodowane Mimicry",
+      "pl": "Skorodowany Mimikra",
       "kr_sha256": "9d611c45d0e0af53522446f2ee8c73faa8df159269ac80af26a19af0db81d735",
-      "en_sha256": "52ee224caf374f9999aa3ab91c5ae5aaaf344e321745dd63b9642ecba4f9a660",
-      "origin": "ai"
+      "en_sha256": "52ee224caf374f9999aa3ab91c5ae5aaaf344e321745dd63b9642ecba4f9a660"
     },
     "dataList[id=8024].storyList[level=0].story": {
       "pl": "Nie jestem fanem pisania, ale nie mogę nieposłuszyć rozkazom.\nTylko nie przychodź do mnie z narzekaniem. Nie umiem pisać niczego wymyślnego, przyjemnego do czytania.\nNajpierw... Te szkodniki wyglądają ohydnie.\nDziwne gliniaste rzeczy oklejają ich ramiona i nogi... I mają także pizdziaste oczy.\nJest też ostra ostrza-rzecz — nie umiałem stwierdzić, czy to wystająca kość, czy wyschła płyta tamtej gliny.\nChyba tego używa, by dzigać dookoła, co?\nO, właśnie. Mamy na naszej stronie gościa-robala, prawda? Wygląda trochę jak jego ramię.\nMoże on ma więcej do powiedzenia.\n→ …Nie wiem, od czego zacząć. Nie muszę kochać mojego ramienia, ale czy nie myślisz, że porównywanie go do tamtego glinianego potwora to za dużo?\n→ Masz problem, powiedz mi w twarz.\n→ Heathcliff. Proszę powstrzymać się od wywoływania burd. Także, wulgaryzmy nie mają miejsca w dziennikach obserwacji.\n→ Zmuszasz mnie do pisania całego tego chlamu, a nie mogę nawet pisać jakkolwiek chcę? Znajdź kogoś innego, w takim razie.",
@@ -625,10 +599,9 @@
       "origin": "ai"
     },
     "dataList[id=8025].name": {
-      "pl": "Skorodowana Zwierzęca Grzywa",
+      "pl": "Skorodowany Dzika Grzywa",
       "kr_sha256": "ff71f8d3150158e84e045feb2979d640c3ce17d1efc7d2b596fa4854b162a88d",
-      "en_sha256": "63888bf57ec1b109f85cd5b8fe1b87f7bb2aa793e40d8a09acf5cda12ef5fde6",
-      "origin": "ai"
+      "en_sha256": "63888bf57ec1b109f85cd5b8fe1b87f7bb2aa793e40d8a09acf5cda12ef5fde6"
     },
     "dataList[id=8025].storyList[level=0].story": {
       "pl": "Na zewnątrz jest o wiele bardziej przerażających i strasznych rzeczy, ale muszę to wyjaśnić:\nTo wygląda przerażająco.\nZ daleka może wyglądać jak dzikie zwierzę, ale im bliżej, tym ciekawość zmienia się w wstręt, jak uczucie od istot błąkających się po Peryferiach.\nWiązki włókien mięśniowych wystawały z jego skóry, pokrywając ciało jak płaszcz futra. I jego żebra zdają się być odwrócone do góry nogami i przebiły plecy.\nJego ramiona— czy raczej nogi— zdecydowanie miały wygląd ludzkich kończyn, ale ich ruch nie był.\nNo właśnie; to była bestia.\n→ Czy mówisz prawdę, gdy powiadasz, że takie istoty zamieszkują Peryferie?!\n→ Nie, nie znajdziecie takich rzeczy.\n→ No nieźle… To po co użyłeś takiego opisu?\n→ Były gorsze rzeczy.",
@@ -655,10 +628,9 @@
       "origin": "ai"
     },
     "dataList[id=8026].name": {
-      "pl": "Skorodowane Mimicry",
+      "pl": "Skorodowany Mimikra",
       "kr_sha256": "9d611c45d0e0af53522446f2ee8c73faa8df159269ac80af26a19af0db81d735",
-      "en_sha256": "52ee224caf374f9999aa3ab91c5ae5aaaf344e321745dd63b9642ecba4f9a660",
-      "origin": "ai"
+      "en_sha256": "52ee224caf374f9999aa3ab91c5ae5aaaf344e321745dd63b9642ecba4f9a660"
     },
     "dataList[id=8026].storyList[level=0].story": {
       "pl": "Nie jestem fanem pisania, ale nie mogę nieposłuszyć rozkazom.\nTylko nie przychodź do mnie z narzekaniem. Nie umiem pisać niczego wymyślnego, przyjemnego do czytania.\nNajpierw... Te szkodniki wyglądają ohydnie.\nDziwne gliniaste rzeczy oklejają ich ramiona i nogi... I mają także pizdziaste oczy.\nJest też ostra ostrza-rzecz — nie umiałem stwierdzić, czy to wystająca kość, czy wyschła płyta tamtej gliny.\nChyba tego używa, by dzigać dookoła, co?\nO, właśnie. Mamy na naszej stronie gościa-robala, prawda? Wygląda trochę jak jego ramię.\nMoże on ma więcej do powiedzenia.\n→ …Nie wiem, od czego zacząć. Nie muszę kochać mojego ramienia, ale czy nie myślisz, że porównywanie go do tamtego glinianego potwora to za dużo?\n→ Masz problem, powiedz mi w twarz.\n→ Heathcliff. Proszę powstrzymać się od wywoływania burd. Także, wulgaryzmy nie mają miejsca w dziennikach obserwacji.\n→ Zmuszasz mnie do pisania całego tego chlamu, a nie mogę nawet pisać jakkolwiek chcę? Znajdź kogoś innego, w takim razie.",
@@ -685,10 +657,9 @@
       "origin": "ai"
     },
     "dataList[id=8027].name": {
-      "pl": "Skorodowana Zwierzęca Grzywa",
+      "pl": "Skorodowany Dzika Grzywa",
       "kr_sha256": "ff71f8d3150158e84e045feb2979d640c3ce17d1efc7d2b596fa4854b162a88d",
-      "en_sha256": "63888bf57ec1b109f85cd5b8fe1b87f7bb2aa793e40d8a09acf5cda12ef5fde6",
-      "origin": "ai"
+      "en_sha256": "63888bf57ec1b109f85cd5b8fe1b87f7bb2aa793e40d8a09acf5cda12ef5fde6"
     },
     "dataList[id=8027].storyList[level=0].story": {
       "pl": "Na zewnątrz jest o wiele bardziej przerażających i strasznych rzeczy, ale muszę to wyjaśnić:\nTo wygląda przerażająco.\nZ daleka może wyglądać jak dzikie zwierzę, ale im bliżej, tym ciekawość zmienia się w wstręt, jak uczucie od istot błąkających się po Peryferiach.\nWiązki włókien mięśniowych wystawały z jego skóry, pokrywając ciało jak płaszcz futra. I jego żebra zdają się być odwrócone do góry nogami i przebiły plecy.\nJego ramiona— czy raczej nogi— zdecydowanie miały wygląd ludzkich kończyn, ale ich ruch nie był.\nNo właśnie; to była bestia.\n→ Czy mówisz prawdę, gdy powiadasz, że takie istoty zamieszkują Peryferie?!\n→ Nie, nie znajdziecie takich rzeczy.\n→ No nieźle… To po co użyłeś takiego opisu?\n→ Były gorsze rzeczy.",
@@ -717,8 +688,7 @@
     "dataList[id=8028].name": {
       "pl": "Skorodowany Zwój",
       "kr_sha256": "4168479ac935f6e6951be537eaa69c015551f1927dd9394af2fe68dcee3d349d",
-      "en_sha256": "ab291d8f94237a6c4044976af9d75f624277d54bd0359fb54fe53ea246f7de4b",
-      "origin": "ai"
+      "en_sha256": "ab291d8f94237a6c4044976af9d75f624277d54bd0359fb54fe53ea246f7de4b"
     },
     "dataList[id=8028].storyList[level=0].story": {
       "pl": "Bleh, ty się żartujesz... Czemu muszę obserwować tę rzecz i pisać dziennik?\nNienawidzę takich rzeczy~ Gady, owady i wszystkie takie stwory... Nie mogę ich znieść.\nNie ty jednak, Gregu, kochanie~\nTak czy inaczej, i tak musimy z tym walczyć, więc zrobiłam swoją część patrzenia.\nUmm... Najpierw, węży jest mnóstwo.\nMa te ogromne węże zamiast ramion, i... Bwegh, wciąż wykładały języki. Czy to te „palce”?\nI to nie wszystko. Mniejsze węże wykładały głowy z pancerza, także.\nCzy cały kostium nie jest wypełniony wężami?\nAła, chcę wyłupić oczy na ten obraz umysłu!",
@@ -747,8 +717,7 @@
     "dataList[id=8029].name": {
       "pl": "Kromer",
       "kr_sha256": "99046ff549139b9031db0470ea4761d8f2d925c9f6555733a47078f837cc07a5",
-      "en_sha256": "50654867b5e41b1d2926958744a4e1cacbe55bbb33200a7b849fc8ed7bee674f",
-      "origin": "ai"
+      "en_sha256": "50654867b5e41b1d2926958744a4e1cacbe55bbb33200a7b849fc8ed7bee674f"
     },
     "dataList[id=8029].storyList[level=0].story": {
       "pl": "Naprawdę nie mam ochoty pisać dzienników...\nAle będę... jeśli muszę.\nNie walczyłam wcześniej z Kromer ani nie widziałam, jak walczą wojska N Corp... Ale z tego, co widziałam, pewnie umie posługiwać się mieczem. Zawsze nosiła jeden przy sobie.\nJeśli chodzi o jej wygląd... Nie różni się za bardzo od tego, co pamiętam, poza tym, że trochę wyższa...\nI, ten dezorientujący śmiech...\nUnnh, czy mogę się tu zatrzymać?\n→ Nic z tego nie pomaga.",
@@ -775,10 +744,9 @@
       "origin": "ai"
     },
     "dataList[id=8030].name": {
-      "pl": "Kromer, która chciała być Pierwszym Człowiekiem",
+      "pl": "Kromer, Niedoszła Pierwsza Istota",
       "kr_sha256": "9929c42b2cb80c876009e7d8b9bf3857b0b803db6bb5467fa1e86b196b92c988",
-      "en_sha256": "9961c2158b9107654a6b25476c2356f4d0b363d0fe17a146c59bea84c5008bfe",
-      "origin": "ai"
+      "en_sha256": "9961c2158b9107654a6b25476c2356f4d0b363d0fe17a146c59bea84c5008bfe"
     },
     "dataList[id=8030].storyList[level=0].story": {
       "pl": "Kiedy o tym myślę, Kromer zawsze miała obsesję na punkcie ciała.\nI ta obsesja skumulowała się w to, co widzimy teraz... Odrażające stworzenie.\nNa początku... Zgadzałem się z nią. Idea zastępowania ciała czymś innym była dla mnie nieprzyjemna.\nAle teraz widzę. Co jest naprawdę nieprzyjemne...to wierzenie, że twoja myśl jest jedyną właściwą...i pozwalanie, by ta myśl skonsumowała twój umysł w całości.",
@@ -793,10 +761,9 @@
       "origin": "ai"
     },
     "dataList[id=8031].name": {
-      "pl": "Bezgłowy Ichtis",
+      "pl": "Bezgłowa Ryba",
       "kr_sha256": "b4f6872f9cd092e6b1d3a3099cd7b873be9d5292431fea651a91b11291e45047",
-      "en_sha256": "a8fa217d2974000b703cfab2e142f009e2d799d6a9abebdbbc2d292307c9f24b",
-      "origin": "ai"
+      "en_sha256": "a8fa217d2974000b703cfab2e142f009e2d799d6a9abebdbbc2d292307c9f24b"
     },
     "dataList[id=8031].storyList[level=0].story": {
       "pl": "Ma wygląd ryby.\n-Jej głowa została odcięta.\n-Powierzchnia cięcia jest czysta; zdaje się być dokonana jednostronnym ostrzem, takim jak nóż czy kosa.\n-Przejawia ruch mimo braku głowy. Świadom jestem tego, że to, czy anomalia ma nietkniętą głowę, jest zupełnie nieistotne dla jej zdolności do przejawiania aktywności, lecz odnotuję to tak czy inaczej.\n-Nadmuchany worek widoczny w okolicy klatki piersiowej. Nie zdołałem dokonać jasnej obserwacji.\n-Nowe odkrycia odnotuję w przyszłym sprawozdaniu.",
@@ -817,10 +784,9 @@
       "origin": "ai"
     },
     "dataList[id=8032].name": {
-      "pl": "Pies Stróżujący Zaułków",
+      "pl": "Zaułkowy Pies Stróżujący",
       "kr_sha256": "c4f0cb1fa9dbfc6198496adb1e4756fc86484268658a0eeaf69b070e3b2760b3",
-      "en_sha256": "c80a0ef10c8fb477b5ac1b5cfe46e25ae2119d761a3158d3a93536388b64ce7a",
-      "origin": "ai"
+      "en_sha256": "c80a0ef10c8fb477b5ac1b5cfe46e25ae2119d761a3158d3a93536388b64ce7a"
     },
     "dataList[id=8032].storyList[level=0].story": {
       "pl": "Opiszę moje wrażenia ze starcia z tym.\nMa wygląd trzech ciemno umaszczonych wilków zszytych razem w delikatnej operacji. Nie, być może było ich więcej, gdyż posiadała więcej niż trzy pyski.\nNa wierzchu psich łbów była postać osoby, zwęglonej ponad rozpoznanie. Choć spalenie tamtego stopnia normalnie zredukowałoby taką postać do popiołów, jej forma była stała jak się da, jej mięśnie nawet przejawiały ruch.\nDodatkowo stos drewnianych słupów telefonicznych jest wbity w ciała wilków, jak kołki w więźnia. Zdają się periodycznie wydobywać elektryczność, lecz nie mogłem pojąć, jakimi środkami zdołają to uczynić.\nTyle mam do podania.",
@@ -849,8 +815,7 @@
     "dataList[id=8033].name": {
       "pl": "Skorodowany Zwój",
       "kr_sha256": "4168479ac935f6e6951be537eaa69c015551f1927dd9394af2fe68dcee3d349d",
-      "en_sha256": "ab291d8f94237a6c4044976af9d75f624277d54bd0359fb54fe53ea246f7de4b",
-      "origin": "ai"
+      "en_sha256": "ab291d8f94237a6c4044976af9d75f624277d54bd0359fb54fe53ea246f7de4b"
     },
     "dataList[id=8033].storyList[level=0].story": {
       "pl": "Bleh, ty się żartujesz... Czemu muszę obserwować tę rzecz i pisać dziennik?\nNienawidzę takich rzeczy~ Gady, owady i wszystkie takie stwory... Nie mogę ich znieść.\nNie ty jednak, Gregu, kochanie~\nTak czy inaczej, i tak musimy z tym walczyć, więc zrobiłam swoją część patrzenia.\nUmm... Najpierw, węży jest mnóstwo.\nMa te ogromne węże zamiast ramion, i... Bwegh, wciąż wykładały języki. Czy to te „palce”?\nI to nie wszystko. Mniejsze węże wykładały głowy z pancerza, także.\nCzy cały kostium nie jest wypełniony wężami?\nAła, chcę wyłupić oczy na ten obraz umysłu!",
@@ -877,10 +842,9 @@
       "origin": "ai"
     },
     "dataList[id=8034].name": {
-      "pl": "Headchicken a.k.a. Bongi",
+      "pl": "Rosołek a.k.a. Bongi",
       "kr_sha256": "4e04d387207c3ba1a1c15cf65a2c60769e2690c3edbb748a43d90bc93055e16e",
-      "en_sha256": "0b31865139aea93d55e36a0d32fead3dae09905b975f401c529ef4fd2c15f54b",
-      "origin": "ai"
+      "en_sha256": "0b31865139aea93d55e36a0d32fead3dae09905b975f401c529ef4fd2c15f54b"
     },
     "dataList[id=8034].storyList[level=0].story": {
       "pl": "Zaczynam od opisu tamtych uroczych, a jednak zadziwiających rzeczy!\nSą zazwyczaj nagie!\nChyba że to krępujące, by opisywać te rzeczy jako istoty doniosłe... ale niepodważalnie! Myślcie o nich jak o surowych kurczakach dobrze przygotowanych do gotowania, ozdobionych parą okrągłych, pączkowatych oczu!\nPopatrzcie na ich urocze zadki!\nOh, jak śmierdzą słodyczą i solą, gdy pędzą na nas!\nNiektóre smakują pikantnymi przyprawami, a inne kryją smak sosu sojowego!\nChoć zęby na ich mordach mogą kłuć usta, to uciążliwość warta znoszenia!\n\n→ Zaczekaj minutę, czy dlatego czasem widziałeś mnie mamroczącą…? Ty… gryzłaś je…?\n→ Ty… naprawdę nie jadłaś surowego kurczaka, prawda?\n→ Drób może wywołać infekcję przy spożyciu nieugotowanym. Proszę powstrzymać się od dodawania niepotrzebnego obciążenia Kierownika poza ranami bojowymi.\n→ Ej! Don Quixote! Nie masz nic do powiedzenia w tej sprawie?\n→ Chyba myśli, że nie rozpoznamy, że ten dziennik jest jej, jeśli tego nie potwierdzi.\n → No dalej, ona nie może mieć głowy w piasku tak jak tamta. Kim ty ją myślisz być, strusiem?",
@@ -895,10 +859,9 @@
       "origin": "ai"
     },
     "dataList[id=8035].name": {
-      "pl": "Headchicken a.k.a. Bongi",
+      "pl": "Rosołek a.k.a. Bongi",
       "kr_sha256": "4e04d387207c3ba1a1c15cf65a2c60769e2690c3edbb748a43d90bc93055e16e",
-      "en_sha256": "0b31865139aea93d55e36a0d32fead3dae09905b975f401c529ef4fd2c15f54b",
-      "origin": "ai"
+      "en_sha256": "0b31865139aea93d55e36a0d32fead3dae09905b975f401c529ef4fd2c15f54b"
     },
     "dataList[id=8035].storyList[level=0].story": {
       "pl": "Zaczynam od opisu tamtych uroczych, a jednak zadziwiających rzeczy!\nSą zazwyczaj nagie!\nChyba że to krępujące, by opisywać te rzeczy jako istoty doniosłe... ale niepodważalnie! Myślcie o nich jak o surowych kurczakach dobrze przygotowanych do gotowania, ozdobionych parą okrągłych, pączkowatych oczu!\nPopatrzcie na ich urocze zadki!\nOh, jak śmierdzą słodyczą i solą, gdy pędzą na nas!\nNiektóre smakują pikantnymi przyprawami, a inne kryją smak sosu sojowego!\nSos na tym ma doskonałą słodycz!\nChoć zęby na ich mordach mogą kłuć usta, to uciążliwość warta znoszenia!\n\n→ Zaczekaj minutę, czy dlatego czasem widziałeś mnie mamroczącą…? Ty… gryzłaś je…?\n→ Ty… naprawdę nie jadłaś surowego kurczaka, prawda?\n→ Drób może wywołać infekcję przy spożyciu nieugotowanym. Proszę powstrzymać się od dodawania niepotrzebnego obciążenia Kierownika poza ranami bojowymi.\n→ Ej! Don Quixote! Nie masz nic do powiedzenia w tej sprawie?\n→ Chyba myśli, że nie rozpoznamy, że ten dziennik jest jej, jeśli tego nie potwierdzi.\n → No dalej, ona nie może mieć głowy w piasku tak jak tamta. Kim ty ją myślisz być, strusiem?",
@@ -913,10 +876,9 @@
       "origin": "ai"
     },
     "dataList[id=8036].name": {
-      "pl": "Headchicken a.k.a. Bongi",
+      "pl": "Rosołek a.k.a. Bongi",
       "kr_sha256": "4e04d387207c3ba1a1c15cf65a2c60769e2690c3edbb748a43d90bc93055e16e",
-      "en_sha256": "0b31865139aea93d55e36a0d32fead3dae09905b975f401c529ef4fd2c15f54b",
-      "origin": "ai"
+      "en_sha256": "0b31865139aea93d55e36a0d32fead3dae09905b975f401c529ef4fd2c15f54b"
     },
     "dataList[id=8036].storyList[level=0].story": {
       "pl": "Zaczynam od opisu tamtych uroczych, a jednak zadziwiających rzeczy!\nSą zazwyczaj nagie!\nChyba że to krępujące, by opisywać te rzeczy jako istoty doniosłe... ale niepodważalnie! Myślcie o nich jak o surowych kurczakach dobrze przygotowanych do gotowania, ozdobionych parą okrągłych, pączkowatych oczu!\nPopatrzcie na ich urocze zadki!\nOh, jak śmierdzą słodyczą i solą, gdy pędzą na nas!\nNiektóre smakują pikantnymi przyprawami, a inne kryją smak sosu sojowego!\nChoć zęby na ich mordach mogą kłuć usta, to uciążliwość warta znoszenia!\nGłęboki i słony smak sosu sojowego jest jak najbardziej apetyczny!\n\n→ Zaczekaj minutę, czy dlatego czasem widziałeś mnie mamroczącą…? Ty… gryzłaś je…?\n→ Ty… naprawdę nie jadłaś surowego kurczaka, prawda?\n→ Drób może wywołać infekcję przy spożyciu nieugotowanym. Proszę powstrzymać się od dodawania niepotrzebnego obciążenia Kierownika poza ranami bojowymi.\n→ Ej! Don Quixote! Nie masz nic do powiedzenia w tej sprawie?\n→ Chyba myśli, że nie rozpoznamy, że ten dziennik jest jej, jeśli tego nie potwierdzi.\n → No dalej, ona nie może mieć głowy w piasku tak jak tamta. Kim ty ją myślisz być, strusiem?",
@@ -931,10 +893,9 @@
       "origin": "ai"
     },
     "dataList[id=8037].name": {
-      "pl": "Headchicken a.k.a. Bongi",
+      "pl": "Rosołek a.k.a. Bongi",
       "kr_sha256": "4e04d387207c3ba1a1c15cf65a2c60769e2690c3edbb748a43d90bc93055e16e",
-      "en_sha256": "0b31865139aea93d55e36a0d32fead3dae09905b975f401c529ef4fd2c15f54b",
-      "origin": "ai"
+      "en_sha256": "0b31865139aea93d55e36a0d32fead3dae09905b975f401c529ef4fd2c15f54b"
     },
     "dataList[id=8037].storyList[level=0].story": {
       "pl": "Zaczynam od opisu tamtych uroczych, a jednak zadziwiających rzeczy!\nSą zazwyczaj nagie!\nChyba że to krępujące, by opisywać te rzeczy jako istoty doniosłe... ale niepodważalnie! Myślcie o nich jak o surowych kurczakach dobrze przygotowanych do gotowania, ozdobionych parą okrągłych, pączkowatych oczu!\nPopatrzcie na ich urocze zadki!\nOh, jak śmierdzą słodyczą i solą, gdy pędzą na nas!\nNiektóre smakują pikantnymi przyprawami, a inne kryją smak sosu sojowego!\nChoć zęby na ich mordach mogą kłuć usta, to uciążliwość warta znoszenia!\nTen jest o wiele bardziej oleisty i miękki niż pozostałe!\n\n→ Zaczekaj minutę, czy dlatego czasem widziałeś mnie mamroczącą…? Ty… gryzłaś je…?\n→ Ty… naprawdę nie jadłaś surowego kurczaka, prawda?\n→ Drób może wywołać infekcję przy spożyciu nieugotowanym. Proszę powstrzymać się od dodawania niepotrzebnego obciążenia Kierownika poza ranami bojowymi.\n→ Ej! Don Quixote! Nie masz nic do powiedzenia w tej sprawie?\n→ Chyba myśli, że nie rozpoznamy, że ten dziennik jest jej, jeśli tego nie potwierdzi.\n → No dalej, ona nie może mieć głowy w piasku tak jak tamta. Kim ty ją myślisz być, strusiem?",
@@ -949,10 +910,9 @@
       "origin": "ai"
     },
     "dataList[id=8038].name": {
-      "pl": "Papa Bongi",
+      "pl": "Tata Bongi",
       "kr_sha256": "b4600dba635b608f72c641ae5a26446b2a887ec2533ccadc419576edcf6772ea",
-      "en_sha256": "41f8e553000d54884e15f1995700ead358d1728250bfb52d8e7752a247c1b64c",
-      "origin": "ai"
+      "en_sha256": "41f8e553000d54884e15f1995700ead358d1728250bfb52d8e7752a247c1b64c"
     },
     "dataList[id=8038].storyList[level=0].story": {
       "pl": "Wykonuję sprawozdanie pośmiertne zgodnie z rozkazem Kierownika.\nIstota była po raz pierwszy napotkana około godziny 17:20 dzisiaj. Zgodnie ze sprawozdaniem Faust, uważana jest za „Distortion”, odrębne od anomalii, z którymi mieliśmy do czynienia.\nW ten sposób zamierzałem unikać starcia z nią i obserwować rozwój sytuacji, lecz jej ciągłe wrogie zachowanie zmusiło naszą jednostkę do walki z nią.\nW starciu zdołałem zobaczyć, że istota działała jako dowódca jakiegoś rodzaju.\nRozkazała swoim kurczakom... czyli rzeczom przypominającym te zwierzęta, by pędziły na nas kolejno.\nPrzypuszcza się, że koszyk na jej plecach to miejsce, z którego się pojawiają.\nW logistyce kluczowy plan do wiktorii polega na przecinaniu wrogich linii zaopatrzenia.\nProszę wziąć to pod rozważenie przy wydawaniu rozkazów bojowych w przyszłości.\nDziękuję za czytanie.\n→ To jeden wierny adiutant…\n→ Dokument zdaje się być wystarczająco wydajny. Faust jest zadowolona.",
@@ -973,10 +933,9 @@
       "origin": "ai"
     },
     "dataList[id=8039].name": {
-      "pl": "Papa Bongi",
+      "pl": "Tata Bongi",
       "kr_sha256": "b4600dba635b608f72c641ae5a26446b2a887ec2533ccadc419576edcf6772ea",
-      "en_sha256": "41f8e553000d54884e15f1995700ead358d1728250bfb52d8e7752a247c1b64c",
-      "origin": "ai"
+      "en_sha256": "41f8e553000d54884e15f1995700ead358d1728250bfb52d8e7752a247c1b64c"
     },
     "dataList[id=8039].storyList[level=0].story": {
       "pl": "Wykonuję sprawozdanie pośmiertne zgodnie z rozkazem Kierownika.\nIstota była po raz pierwszy napotkana około godziny 17:20 dzisiaj. Zgodnie ze sprawozdaniem Faust, uważana jest za „Distortion”, odrębne od anomalii, z którymi mieliśmy do czynienia.\nW ten sposób zamierzałem unikać starcia z nią i obserwować rozwój sytuacji, lecz jej ciągłe wrogie zachowanie zmusiło naszą jednostkę do walki z nią.\nW starciu zdołałem zobaczyć, że istota działała jako dowódca jakiegoś rodzaju.\nRozkazała swoim kurczakom... czyli rzeczom przypominającym te zwierzęta, by pędziły na nas kolejno.\nPrzypuszcza się, że koszyk na jej plecach to miejsce, z którego się pojawiają.\nW logistyce kluczowy plan do wiktorii polega na przecinaniu wrogich linii zaopatrzenia.\nProszę wziąć to pod rozważenie przy wydawaniu rozkazów bojowych w przyszłości.\nDziękuję za czytanie.\n→ To jeden wierny adiutant…\n→ Dokument zdaje się być wystarczająco wydajny. Faust jest zadowolona.",
@@ -997,10 +956,9 @@
       "origin": "ai"
     },
     "dataList[id=8040].name": {
-      "pl": "Spiced-up Papa Bongi",
+      "pl": "Ostry Tata Bongi",
       "kr_sha256": "ad015538031a152f74d6eca83560900716a5a863c8adbc982bc41534d508a7e6",
-      "en_sha256": "50e4331bad925b9e30b405ecae9240e3122949a939d6b3e040b49241619e4671",
-      "origin": "ai"
+      "en_sha256": "50e4331bad925b9e30b405ecae9240e3122949a939d6b3e040b49241619e4671"
     },
     "dataList[id=8040].storyList[level=0].story": {
       "pl": "Wykonuję sprawozdanie pośmiertne zgodnie z rozkazem Kierownika.\nIstota była po raz pierwszy napotkana około godziny 22:40 dzisiejszego dnia. Istota, z którą wcześniej mieliśmy do czynienia, zdaje się stać silniejsza z nieznanych powodów.\nJedna godna uwagi różnica to zmiana jej postaci, gdy jest rozgniewana. Oprócz wcześniej widzianego wybuchu pary przypominającego gotowania kurzej zupy, tym razem można było zaobserwować zwiększoną ilość dymu.\nW ten sposób zamierzałem ponownie unikać starcia z nią i obserwować rozwój sytuacji, lecz jej ciągłe wrogie zachowanie zmusiło naszą jednostkę do walki z nią. Mamy nadzieję na zrozumienie.\nNic innego szczególnie nie odznaczało się jako różne w starciu. Zachowywała się w ten sam sposób jak przedtem.\nW starciu zdołałem zobaczyć, że istota działała jako dowódca jakiegoś rodzaju.\nRozkazała swoim kurczakom... czyli rzeczom przypominającym te zwierzęta, by pędziły na nas kolejno.\nPrzypuszcza się, że koszyk na jej plecach to miejsce, z którego się pojawiają.\nW logistyce kluczowy plan do wiktorii polega na przecinaniu wrogich linii zaopatrzenia.\nPo raz kolejny proszę wziąć to pod rozważenie przy wydawaniu rozkazów bojowych w przyszłości.\nDziękuję za czytanie.\n→ To jeden wierny adiutant…\n→ Dokument zdaje się być wystarczająco wydajny. Faust jest zadowolona.",
@@ -1021,10 +979,9 @@
       "origin": "ai"
     },
     "dataList[id=8041].name": {
-      "pl": "Spiżowy Byk — Łzawiący",
+      "pl": "Spiżowy Byk - Łzawiący",
       "kr_sha256": "1c5404374e42d495151949e75d4b56fca0555a5ee1f7f915e30087ffc610925c",
-      "en_sha256": "6074430456a3f06815d5d23e7a71bc47e108fc2523d05c13c5733d2744b8cca2",
-      "origin": "ai"
+      "en_sha256": "6074430456a3f06815d5d23e7a71bc47e108fc2523d05c13c5733d2744b8cca2"
     },
     "dataList[id=8041].storyList[level=1].story": {
       "pl": "-Zbudowana z płyt stalowych z sinego rdzy i znaków pozostawionych przez ciepło.\n-Jej wygląd przypomina zwierzę powszechnie nazywane bykiem.\n-Chociaż analiza nie jest precyzyjna, właściwości materiału sugerują stop miedzi i cynku.\n-Ma inny komponent niż płyty stalowe; zdaje się być w nim humanoidalne istnienie.\n-Drony K Corp krążą wokół niej. Zdają się od czasu do czasu filmować Grzeszników.\n-Chociaż przyczyna lub zasada jest niejasna, jest rzucana w stan poruszenia. Ponieważ oczekiwano, że uczyni walkę dla nas mniej korzystną w miarę postępu, zasugerowałem kierownika, by drony zostały zniszczone najpierw.\n-Istnienie wewnątrz nieustannie miało wyraz twarzy, jaki czyni się w bólu.\n-Jego ruch zdąża być chaotyczny i nagły, możliwe z powodu bólu spowodowanego przez ciepło.\n-Jego ciało uznaje się za mające intensywne ciepło. Zawsze, gdy Grzesznik był atakowany przez nią, kauzalgią i oparzenia mogły być zaobserwowane.\n-Chmury gazu uznane za oddechy lub parę były obserwowane w pobliżu jej głowy.\n-Czasami unosiła ciało, by przydusić Grzesznika swoją wagą. I innym razem z głowy... humanoidalne istnienie wynurzało się do ataku. Jej zawracające głowę krzyk pozostawił trwałe wrażenie.\n-Gdy Grzesznik był atakowany przez humanoidalne istnienie, przejawiał poważną depresję. Ucisk psychiczny prawdopodobnie sprawiał, że był unieruchomiony lub stawał się niechętny w walce. Oczekuje się, że ten efekt jest tymczasowy.\n-Martwiąc się, że może to sprawić Grzeszników niezdolnymi do dalszego udziału w walce, kierownik rozkazał priorytetowo wyłączyć jej głowę. Uznano to za skuteczne podejście. Humanoidalne istnienie nie mogło być już dłużej obserwowane w walce po rozwiązaniu tego.\n-Brak dalszych odkryć do poczynienia; dziennik obserwacji zamknięto.\n\n→ Aah… Cierpiała przez tak długi czas… Niezdolna nic poradzić z szalejącym pragnieniem, ciało nieskończenie parzące i żarzące…\n\n→ Ej, dzieciak wciąż niespokojny.\n\n→ Faust się tym zajmie.",
@@ -1039,10 +996,9 @@
       "origin": "ai"
     },
     "dataList[id=8043].name": {
-      "pl": "Lobotomy E.G.O::Ślepy Deszcz - Dongbaek",
+      "pl": "Lobotomy E.G.O::Ślepy Deszcz - Kamelia",
       "kr_sha256": "8d529bf5245278f9954311fda8fabedca1c66019139a816d5c8d87fa6f869b1c",
-      "en_sha256": "2992ee4f519fc9f8e357e337b9dc7bae45be466618ed1e0bfac7ebbd5a40dc25",
-      "origin": "ai"
+      "en_sha256": "2992ee4f519fc9f8e357e337b9dc7bae45be466618ed1e0bfac7ebbd5a40dc25"
     },
     "dataList[id=8043].storyList[level=1].story": {
       "pl": "[Akapit poniżej to „szczegółowy opis” odnaleziony w dokumencie pozostawionym w obiekcie oddziału L Corp. położonym w Nest K.]\n...Parasol, który mógł niegdyś służyć do zatrzymania deszczu. Teraz jest zbyt stary i zużyty, by należycie pełnić tę rolę.\nTen parasol musiał być współczuciem dla porzuconego kogoś. Lecz dla kogoś mógł wydawać się pusty.\n\nHipokryzja, próżność, nieodpowiedzialność. To emocje, które parasol obecnie kryje.\n\nSojusz Wyzwolenia Technologii... Mówi się, że to grupa dawnych badaczy z rozmaitych firm.\n\nW Mieście mogą być jeszcze członkowie, których nie spotkaliśmy.\n\nDongbaek zdaje się być przywódcą podgrupy.\n\nSkoro opuścili świat… świat będzie ich w zamian opuścił.\n\nZawsze była dobra w przyciąganiu podobnie myślących jednostek i ich dodawaniu otuchy, więc zebranie porzuconych musiało być dla niej błahostką.\n\nJak przyjęli jej ofertę, wtedy? Może ujrzę odpowiedź na to pytanie.\n\nJej dłoń byłaby porównywalna z parasolem w ulewie bez schronienia, ciepłym gestem współczucia.\n\nZaproszenie do komfortu i ciepła.\n\n...Niestety, parasol musi być z dziurą, jak ten, którego obecnie przypatrujemy się.\n\nDongbaek mogła trzymać parasol nad nimi... Był to jedynie środek do pogłębienia jej własnych interesów.\n\nSama dobrze to wie.\n\nPatrzcie. Widzcie, jak jest bezradnie złapana w padającym deszczu. Nie może mieć zamiaru unikania go.\n\nOna po prostu zalewa siebie i wszystkich innych deszczem...\n\nJak zardzewiały parasol, zdaje się wybrać rdzewieć razem ze wszystkim innym.",
@@ -1057,10 +1013,9 @@
       "origin": "ai"
     },
     "dataList[id=8044].name": {
-      "pl": "Rozkwitłe E.G.O::\nSpicebush",
+      "pl": "Rozkwitłe E.G.O::Kamelia",
       "kr_sha256": "32f0417513bf50d84ced3b38e0f21a878f193d787760a990b12710219ba3e292",
-      "en_sha256": "96556def38c1cb2473f9283ae12a9ced2d8618b0aaf81de419026f026508b35d",
-      "origin": "ai"
+      "en_sha256": "96556def38c1cb2473f9283ae12a9ced2d8618b0aaf81de419026f026508b35d"
     },
     "dataList[id=8044].storyList[level=1].story": {
       "pl": "Dongbaek była raczej zafascynowana fajerwerkami.\n\nTo zajęcie rozrywkowe, w którym proch jest wystrzeliwany w niebo i wysadzany.\n\nNiektórzy z nas nazywali to agresywnym hobby i dręczyli to.\n\nInni żartowali, że może zaprezentuje bombę w przyszłej konferencji.\n\nOczywiście, to wszystko był niewinny żart.\n\nJednakże... Dongbaek musiała tęsknić za zobaczeniem czegoś ponad tym.\n\nJak wszyscy my,\n\nPragnęła widzieć gwiazdy tworzące strumień na niebiosach, i kwiaty rozkwitające na ziemi.\n\nTo wszystko było tym.\n\nTeraz dawna Liga Dziewięciu Literatów rozpadła się.\n\nGdy zajrzałem w bieg jej życia, widziałem świat rozpadać się w tragedii spowodowanej technologią.\n\nMusiała być wściekła.\n\nMusiała być skonsumowana tęsknotą, agonią, smutkiem i rozpaczą.\n\nJak ja.\n\nWszystkie emocje Dongbaek wypchnęły teraz przez ciało, rozkwitając w masę płatków.\n\nAhh. Czy zatrzymujesz się w końcu, Dongbaek?\n\nDopiero po stworzeniu idealnej ruiny, gdzie nie pozostaje żadna technologia...\n\nEflorescujesz w końcu bujny pejzaż naszego rodzinnego miasta własnym ciałem.\n\nWidzę, teraz widzę.\n\nPowód, dla którego rozkwitłaś, siewając nasiona nostalgii, był to, by skłonić serce ku naszemu nowemu początkowi.\n\nDongbaek... Fajerwerki, które kochałaś, są teraz odtwarzane na glebie, gdy zdołujesz rozkwitać pąki.\n\n...Zaiste, nie dziwota, że tak je pokochałaś.",
@@ -1075,10 +1030,9 @@
       "origin": "ai"
     },
     "dataList[id=8045].name": {
-      "pl": "Wstrząsowa Stonoga",
+      "pl": "Skolopendra Porażająca",
       "kr_sha256": "566b3f75f6da44d7f4c72eb47cf485c2c8fbd3f82d66a7b9e7fb8e6082610db7",
-      "en_sha256": "118a965f744e7283ea63e1b048a7d62778dcebd1d6db9b6d7be7653125fa6c13",
-      "origin": "ai"
+      "en_sha256": "118a965f744e7283ea63e1b048a7d62778dcebd1d6db9b6d7be7653125fa6c13"
     },
     "dataList[id=8045].storyList[level=1].story": {
       "pl": "Tak... Ta stonogopodobna rzecz, co?\n\nTak ją mianują, ale nie jestem pewien, czy to właściwa nazwa dla czegoś ubranego w wielki łańcuch stalowego pancerza.\n\nAh, cóż… Chyba takimi są anomalie.\n\nDobrze… Zaczynając od wyglądu, wygląda jak ogromna seria błękitnych płyt stali połączonych razem. Jakoś jak robot.\n\nOczy były czerwone… i mignęły czasem.\n\nCzasem… Nie, czy to właściwie całkiem częste? Widziałem iskry odbijające się wokół jego ciała, jakby płynęła elektryczność. Jeśli widoczne gołym okiem, to znaczy, że napięcie jest całkiem wysokie... Nie skończy się jedynie na ukłuciu, gdy cię dotknie, to na pewno.\n\n→ Stonoga… Mi wyglądała bardziej jak wąż. Zwijała się w spiralę i tylko pałała wzrokiem.\n\n→ Słusznie, ale… Czy węże miały nogi tam, gdzie żyłeś? Nie wolno mianować tamtej wężem.\n\n→ No miały, co?\n\n→ Są nogate węże.\n\n→ O, ja też je widziałem.\n\n→ ...Czy jestem jedynym dziwakiem?\n\n→ Jesteś taki zabawny, kochanie~",
@@ -1105,10 +1059,9 @@
       "origin": "ai"
     },
     "dataList[id=8046].name": {
-      "pl": "Błędny Lis",
+      "pl": "Włóczęga Lis",
       "kr_sha256": "89816fbc3d677c96a580e8d7787174df113e4d53ae315fa8752e23e2cfb18655",
-      "en_sha256": "e2489665ce5d9394091f7c4661aed43aeedab65fa54aa178dc5870a4a83000a9",
-      "origin": "ai"
+      "en_sha256": "e2489665ce5d9394091f7c4661aed43aeedab65fa54aa178dc5870a4a83000a9"
     },
     "dataList[id=8046].storyList[level=1].story": {
       "pl": "Hmm... Jak to ubrać...\n\nMoje pierwsze wrażenie o niej było, żałosne... i nędzne.\n\nWyglądała jak wielki wilk... nie, właściwie lis. Patrzyła na nas i warczała.\n\nNa jej ciele... stare parasole były wpięte. Nie jeden, kilka.\n\nNie wygląda, jakby zostawili je ktoś próbujący ją zaatakować... Gdyby tak było, ostre części byłyby wpięte w jej ciało najpierw.\n\nZastanawiam się, czemu uchwyty parasoli były wpięte w nią.\n\nZdawała się być ekstremalnie czujna wobec nas. Nie tak, jakby było dużo anomalii, które nie przejawiały wrogości, ale... Nie sądzę, by wiele z nich pozostawało „czujnych” jak ta.\n\n...Mm, zatrzymam się tu na razie...",
@@ -1135,10 +1088,9 @@
       "origin": "ai"
     },
     "dataList[id=8047].name": {
-      "pl": "By Nikt Nie Płakał",
+      "pl": "Aby Nikt Nie Płakał",
       "kr_sha256": "2c54ae6796f8f632ca927767e50556d5f7ea02e127cf782f8a6fc4423a34d8c6",
-      "en_sha256": "5b0d4e31944a59cebca590808f82da35e272f3b52ec801ab3aa76c70685b457e",
-      "origin": "ai"
+      "en_sha256": "5b0d4e31944a59cebca590808f82da35e272f3b52ec801ab3aa76c70685b457e"
     },
     "dataList[id=8047].storyList[level=1].story": {
       "pl": "Cóż... To wygląda jak upiornie wyglądający klocek drewna.\n\nMa krew po całym... i papiery, także.\n\nNie były częste, ale widziałem takie rzeczy w Zakamarkach od czasu do czasu. O czym to było, przekleństwa...? Było śmieszne dla mnie, że niektórzy cwaniaczki naprawdę wierzyli w tę głupotę.\n\n...Gah, chyba nie była to totalna bzdura, skąd widzę tamtą rzecz własnymi oczami.\n\nTen klocek drewna, ta rzecz się rusza.\n\nPrzysięgnąłbym, że była sztywna jak drewno, gdy widzieliśmy ją w Lochach Lustra czy co, jak rekwizyty do filmu horroru.\n\nAtaki nie są dużo, ale gdy widzisz pełny blok drewna jak tamten... lecący na ciebie z taką prędkością, trochę to straszy.\n\nCzuje się, jakby jeden cios mógł pęknąć kość czy dwie.\n\n...Cóż, nie zamierzam usiąść i pozwolić jej na trafienie mnie.",
@@ -1167,8 +1119,7 @@
     "dataList[id=8048].name": {
       "pl": "Wróżkowy Dżentelmen",
       "kr_sha256": "e23e5a9a7e2c1c1d68583f7f74a8a123325ae1fc90cc99cbe0c86f75d7b1b0f0",
-      "en_sha256": "9e73cfce0aad0c0e914038930f9d254c361d6e551c16a7797e29a2293f8535b8",
-      "origin": "ai"
+      "en_sha256": "9e73cfce0aad0c0e914038930f9d254c361d6e551c16a7797e29a2293f8535b8"
     },
     "dataList[id=8048].storyList[level=1].story": {
       "pl": "Czuje się okropnie dużo jakbyście ciągle kazali mi robić wszystkie ohydne rzeczy... To tylko przeczucie, prawda…?\n\nEh, tak czy inaczej... Zapiszę, co wiem o tamtej zgniłej galaretce o smaku herbaty.\n\nJeśli pytacie, czemu znam to w takim szczególe~\n\n...Bo zostałam włożona do tamtej ohydnej mordy jego.\n\nZnaczy, gdy tylko spojrzenia się spotkały, poleciał w górę, jak swush~ znienacka, a potem zgniotł mnie ustami na jego brzuchu! Jak, splorch, wiesz?\n\nŚmierdziało tak źle… Ugh, tak to nienawidzę.\n\nOh... Teraz, gdy o tym myślę, zapach sam w sobie nie był taki dziwny.\n\nBył tylko zbyt... beznadziejnie słodki, chyba? Mój nos prawie zdrętwiał.\n\nTak czy inaczej, czuło się naprawdę dziwnie.\n\n→ Hmm... Czy był tak plugawy? Jeśli chodzi o mnie, zapach tych... galaretopodobnych kawałków odbijających się przy każdym ataku był całkiem w porządku.\n\n→ Stymulowała mnie. (Popiół papierosowy przesiąkł w ten odcinek notatki.)\n\n→ Miał właściwości wzmacniające i dawał ogólne uniesienie psychiczne.",
@@ -1195,10 +1146,9 @@
       "origin": "ai"
     },
     "dataList[id=8049].name": {
-      "pl": "Dongrang, Który Zaprzecza Wszystkiemu",
+      "pl": "Dongrang, Który Wszystkiemu Przeczy",
       "kr_sha256": "4a48943d3d01df15d77129947f8c11991e295afed9c4b1adbb36153494b395eb",
-      "en_sha256": "b7a00a2164050e7758db961093ddd25b189033b8eab00c87652007aee84eeb73",
-      "origin": "ai"
+      "en_sha256": "b7a00a2164050e7758db961093ddd25b189033b8eab00c87652007aee84eeb73"
     },
     "dataList[id=8049].storyList[level=1].story": {
       "pl": "Dongrang był życzliwy zwierzętom.\n\nW domu opiekował się zranionymi i chorującymi stworzeniami. Ta cielęca... ta żółta była jednym z takich zwierząt.\n\nZawsze, gdy odwiedzałem dom Dongranga, wstawał z miejsca, gdzie pielęgnował cielę. Pamiętam drążenie go żartobliwie, że może spał w oborze zamiast w pokoju.\n\nPowiedział mi, że żółte cielę urodziło się słabe. Z tego powodu, było porzucone przez własną matkę, tak słyszałem.\n\nGdy jeden przyjaciel zapytał, po co opiekuje się cielęciem... odrzucał pytanie, mówiąc, że cielę jest urocze.\n\nNie zmienił się po tym, jak przenieśliśmy się na tereny T Corp. Chętnie podnosił głodujące zwierzęta z ulic, by je wychować.\n\nMyślałem, że być może przypominał sobie cielę, które zostawił w rodzinnym mieście, choć nie powiedziałem tego głośno.\n\nJednakże, gdy technologie w Lidze zaczęły być oceniane za wartość materialną, zmieniał się po trochu.\n\nPodczas gdy szklane okno brata Young-jiego przyciągało uwagę ludzi w wyższych echelonach i publiczności, a ja przedstawiłem moje lustro... Wartość dzieł Dongranga nie była uważana za tak wysoką. Musiało to zniechęcić wspólki.\n\nGdy T Corp. przyszło do nas po naszą technologię, wynalazek Dongranga został wyrzucony do koncepcyjnej piecyzarni jako środek oszukiwania chciwych gości...\n\nMogę jedynie myśleć, że ogień sparzył jego serce jeszcze dzikiej w tamtym momencie.\n\nPo rozproszeniu Ligi Dongrang stał się badaczem pracującym na zazdrosnym stanowisku, zajmującym się sprawami życia, jak zawsze pragnął.\n\nNiestety...\n\nNie widzę już niewinnego spojrzenia ku życiu w jego oczach.\n\nW skutku, odkopując wspomnienia cielęcia, które zostawił, pogrzebane pod myślami o swojej technologii idącej za drugą...\n\n...Obawiam się, że mógł stracić trop, gdzie iść.",
@@ -1213,10 +1163,9 @@
       "origin": "ai"
     },
     "dataList[id=8050].name": {
-      "pl": "Rozkwitłe E.G.O::Nadzorca Farmy",
+      "pl": "Rozkwitłe E.G.O::Rządca",
       "kr_sha256": "0c981ccd4bba7812c27f3dcb7132bcb1759d67d5bcdb9b8f8da5d2120a061fd9",
-      "en_sha256": "34537ef2195d076bbf869d3ff9d60da9411c4356871c9e8cc28ace0f2ef73588",
-      "origin": "ai"
+      "en_sha256": "34537ef2195d076bbf869d3ff9d60da9411c4356871c9e8cc28ace0f2ef73588"
     },
     "dataList[id=8050].storyList[level=1].story": {
       "pl": "Po wyrzuceniu na wiatr, zdaje się, że ma teraz wyraźnie ustanowioną drogę przed sobą.\n\nNie widzę już Dongranga, który ukrywał chwiejne oczy zwykłym uśmiechem.\n\nWidzę teraz mężczyznę maszerującego naprzód i prosto... ku zawłaszczeniu swej chwały i mocy.\n\nDługo by rozmyślał o tym.\n\nMiędzy życiem owocności umysłu zrodzonej z opieki nad istotami żywymi, a życiem obżarstwa, gdzie może uciec cieniami Ligi i znaleźć uznanie dla własnej roboty.\n\nDongrang zdaje się wybrać tę drugą. Czyniąc to, musiał stanąć twarzą w twarz z żółtym cielęciem, które dławiło jego serce w umyśle... i zabić je.\n\nOdkąd opuścił rodzinną wieś i cielę, zdawał się być głodny zawsze.\n\nGłód uznania, nieustanne ważenie tego, co zostawił i tego, co ma teraz, i nieważkość jego części.\n\nDongrang... znalazł sposób, by prowadzić siebie naprzód przez garb jęczmienia, kończąc ten okres głodu i wymiatając to, co parę ziaren ryżu pozostało mu do gryzienia.\n\nI teraz, zdaje się zamierzać zabić mnie jako swój pierwszy ruch.\n\nUsuwanie najbliższego cienia przeszłości przed swoimi oczami.\n\nDongrang kroczy ku mnie, krok po kroku...\n\nI za każdym razem, gdy jego stopa dotyka ziemi, pejzaże wszystkiego zapadającego na choroby i będącego poświęcanym unoszą się przed moimi oczami.",
@@ -1231,10 +1180,9 @@
       "origin": "ai"
     },
     "dataList[id=8059].name": {
-      "pl": "Długonoga Wróżka",
+      "pl": "Wróżka-Długonóżka",
       "kr_sha256": "3f9fdc150789304a9c321e502144e7f271541222a769fdd130571b5f204cfd20",
-      "en_sha256": "a7430a50b0b5cb78f5cc5503028f7e61f6df160ad67db8d5b58152bf2def9804",
-      "origin": "ai"
+      "en_sha256": "a7430a50b0b5cb78f5cc5503028f7e61f6df160ad67db8d5b58152bf2def9804"
     },
     "dataList[id=8059].storyList[level=1].story": {
       "pl": "To...było jak zielona, półprzezroczysta galareta.\n\nTo nie jest mój pierwszy raz widzenia takich rzeczy... Więc gdy zajrzałem do dzienników obserwacji, te rzeczy były wszystkie mianowane wróżkami. W takim razie obstawiam, że ta rzecz jest wróżką, także. Nawet ma niezwykle małe skrzydła.\n\nCóż, cokolwiek jest mianowane, chyba jest to nic więcej niż anomalia pod koniec dnia.\n\nTak czy inaczej... Jego lewe ramię było jak długa łopatka, jeśli wolno to tak nazwać... Dobrze, było także jak te kleiste taśmy, które czasem widuje się w restauracjach Zakamarków.\n\nI na drugiej ręce... dzierżyła wielki liść. Czterolistna koniczynka, prawda? Trzymała ją jak parasol.\n\nHę... Parasol.\n\nDokładnie. Wyglądało, jakby w tamtej okolicy zawsze padało.\n\nDeszcz był nieprzyjemny... Czuł się błotnisto i duszno. To było jak być ochlapanym morską wodą z łamiącej się fali.\n\nNie czuło się zbyt silne. Cóż, rozgryzę więcej, gdy będziemy walczyć.",
@@ -1261,10 +1209,9 @@
       "origin": "ai"
     },
     "dataList[id=8064].name": {
-      "pl": "Peccatulum Obżarstwa",
+      "pl": "Peccatulum Gulae",
       "kr_sha256": "920aa6845c9bfaef1f2c2225944e843a41b288906488149b3fb74736f6141e89",
-      "en_sha256": "600b0a8b67e30d32b767dd2de299520e95eb6972ee75cda8cdc1c777a948f52f",
-      "origin": "ai"
+      "en_sha256": "600b0a8b67e30d32b767dd2de299520e95eb6972ee75cda8cdc1c777a948f52f"
     },
     "dataList[id=8064].storyList[level=0].story": {
       "pl": "Zdarzyło się, gdy przechodziłem przez dżunglę.\nTo była gęsta, zielona dzicza pełna wysokich kwiatów i drzew, a także dziwacznych pszczół i motyli.\nMożna znaleźć wszelkie rodzaje niepojęcie dziwnych stworzeń w miejscu takim jak tamto.\nNa przykład... Tamten kwiat.\nMówi się, że roślina normalnie nie może poruszać się sama. Raz ukorzeniona, zostaje tam do końca życia.\nTo jest to, co ludzie uznają za główną różnicę między roślinami a zwierzętami.\nAle te „rośliny” były jak stado wściekłych bestii.\nGrupa z nich pędziła na nas, unosząc zębate kwiaty jakby to były ich głowy.\nIch korzenie zmieniły się w kończyny, które już nie służą pierwotnemu celowi, i nie zdawało się być żadnego miejsca w ich ciałach na magazynowanie składników odżywczych.\nA jednak te chude łodygi łakomie szukały brakującej żywności.\nNieustannie wciskając rzeczy do paszczy, mimo niemożności wchłonięcia czegokolwiek...\nCóż za dziwna istota to była.",
@@ -1279,10 +1226,9 @@
       "origin": "ai"
     },
     "dataList[id=8065].name": {
-      "pl": "Peccatulum Lenistwa",
+      "pl": "Peccatulum Pigritiae",
       "kr_sha256": "cfe359d38166c6b3dfeabbeb90f990fed73e038f95e8fccd108d58c030767698",
-      "en_sha256": "06714003085a7f9b2356aa35c7b05da581bb820ae9da3a5b9acd9eff889d9476",
-      "origin": "ai"
+      "en_sha256": "06714003085a7f9b2356aa35c7b05da581bb820ae9da3a5b9acd9eff889d9476"
     },
     "dataList[id=8065].storyList[level=0].story": {
       "pl": "Przypominał skałę.\nNie jestem pewny, jak obiekt o takiej masie jest zdolny się poruszać. Jego wygląd nie mógł być mniej przyległy do praw nauki, ale gdy się rozglądam, być może był po wszystkim inherentnie naukowym obiektem.\nLewitował w powietrzu i pozostawał nieruchomy.\nObracał swoją gałkę oczną osadzoną w centrum. A gdy miał ochotę, taranował niektóre osoby.\nNie jestem jeszcze pewny, co motywuje go do ruchu. Mimo to zastanawiam się, czy konieczne jest w ogóle poznanie jego powodów.\nMożliwe, że ten kamyczek jest żywy.\nNikt nie mianowałby go organizmem, ale tym samym tokenem, ja też mogę nie być żywy, jeśli nikt nie odnosi się do mnie tak.\nByć może była to po prostu kwestia lenistwa.\nLeniwe było sądzić, że nie może być tym, co sądziło być.\nTen kamyczek jest prawdopodobnie leniwą istotą żywą.\nI to samo wolno rzec o mnie.",
@@ -1297,10 +1243,9 @@
       "origin": "ai"
     },
     "dataList[id=8066].name": {
-      "pl": "Peccatulum Gniewu",
+      "pl": "Peccatulum Irae",
       "kr_sha256": "c6c60cbc84ef87f73c59833515c8a0b9064ba08bffed299fd789971a5ae46a1a",
-      "en_sha256": "6e21379780fb170e6fd2f62347a8d31bdfc92edccd206f95856b33fb9323d887",
-      "origin": "ai"
+      "en_sha256": "6e21379780fb170e6fd2f62347a8d31bdfc92edccd206f95856b33fb9323d887"
     },
     "dataList[id=8066].storyList[level=0].story": {
       "pl": "Chcesz, żebym opowiedział o tej spiczastej rzeczy, co?\nRzecz ta jest ukształtowana jak wysuszona macka... W środku był jakiś czerwony płyn.\nPrzybiłem ją kilka razy kijem, i chuda rzecz była trochę trwalsza, zdawało się.\nWiększy problem, jednakże... Ta rzecz ma dziwny sposób atakowania.\nDziga biednych łajdaków swoim długim pyskiem, i... Zaczyna strzelać tą czerwoną wodą w ciało!\nDaje mi zgagę jakbym pił coś mocnego na pusty żołądek... To irytujące...i duszne...\nN-Nawiasem mówiąc, sprawia, że czujesz się dziwnie. Sprawia, że gniewasz się na drobiazgi.\nNiektórzy nawet wybuchnęli po trafieniu tamtym sokiem. Naprawdę nie chcę, żeby to się mnie przydarzyło.\n→ Czy ty nie zawsze byłeś skłonny gniewać się na najmniejsze rzeczy?\n→ Nie wkurwiaj mnie.",
@@ -1315,10 +1260,9 @@
       "origin": "ai"
     },
     "dataList[id=8067].name": {
-      "pl": "Peccatulum Przygnębienia",
+      "pl": "Peccatulum Morositatis",
       "kr_sha256": "e13e84ff92aa2ed30b685c43d80d1279f34916855a77164a97b038db69a5e565",
-      "en_sha256": "e5f0fc4c9beb904b715598f6b1b6adebb47d4ddff653e5336098aca29e3b2f8b",
-      "origin": "ai"
+      "en_sha256": "e5f0fc4c9beb904b715598f6b1b6adebb47d4ddff653e5336098aca29e3b2f8b"
     },
     "dataList[id=8067].storyList[level=0].story": {
       "pl": "-Owadopodobna istota o przezroczystym ciele.\n-Niezdolna do zidentyfikowania kilku fizycznych wymogów utrzymania życia; nie można jej określić jako organizm.\n-Jej ciało jest wypełnione wodą.\n-Wewnątrz obserwowane są obiekty zdające się być organami, lecz nie zdają się funkcjonować jako organy.\n-Woda również nie zdaje się odgrywać żadnej części w czynnościach biologicznych.\n-Ciało płynu zdaje się być zastałe.\n-Ma twarz kogoś pogrążonego głęboko w myślach. Może to jedynie podobieństwo do gatunku zooplanktonu.\n-Rozciągnięta obserwacja sprawia, że mój umysł tonie.\n-Tonąc… Przypominając mi przeszłość.\n-…To nie jest przyjemne uczucie.",
@@ -1333,10 +1277,9 @@
       "origin": "ai"
     },
     "dataList[id=8068].name": {
-      "pl": "Peccatulum Żądzy",
+      "pl": "Peccatulum Luxuriae",
       "kr_sha256": "6cba5907283c04b27a5c0105092ef18d4605292c3e987bc0510a6ef1632fabea",
-      "en_sha256": "6973255c7c4c4af60fa82985adf1b3b64401e412287bde7f09f9f8a342a3de43",
-      "origin": "ai"
+      "en_sha256": "6973255c7c4c4af60fa82985adf1b3b64401e412287bde7f09f9f8a342a3de43"
     },
     "dataList[id=8068].storyList[level=0].story": {
       "pl": "Te wyglądają jak ohydne bryły ciała...\nMa odrażającą mordę z przodu... Na początku myślałam, że to język, ale to, co było wewnątrz tamtej mordy, była ręka.\nRęka, wykonana z dwóch skręconych ramion owiniętych wokół siebie. Widziałam, jak oko w środku wpatrywało się we mnie.\nJakby to było za mało, wyglądała na gorliwą, by pożreć mnie i odżywić swoje ciało.\nChoć nie mogłam jej usłyszeć, mogłam wiedzieć.\n...To nie był pierwszy raz, gdy widziałam taki wzrok.",
@@ -1351,10 +1294,9 @@
       "origin": "ai"
     },
     "dataList[id=8069].name": {
-      "pl": "Peccatulum Pychy",
+      "pl": "Peccatulum Superbiae",
       "kr_sha256": "00c261c3c1ec6a4603a51fe5dde7ba0e1cb1dc7a779894183b490814442468b2",
-      "en_sha256": "2622701e863f0733fa11ae73ceb4f8fa0298e02b029f47d4887a5cd5988d39b0",
-      "origin": "ai"
+      "en_sha256": "2622701e863f0733fa11ae73ceb4f8fa0298e02b029f47d4887a5cd5988d39b0"
     },
     "dataList[id=8069].storyList[level=0].story": {
       "pl": "Koło często było symbolem postępu technologicznego.\nReprezentuje pojęcie ludzkości o swej zdolności do wymyślania i urzeczywistniania rzeczy, których nie ma w naturze.\nJednocześnie oznacza początek przemiany ludzkości w dumne stworzenia.\nByć może dlatego duma przybiera postać koła.\nStalowe kółko nigdy nie zdaje się przestać się obracać.\nNie obchodzi go, czy rozcina ciało czy miażdży płaty trawy.\nBo ono może się toczyć…\nPodczas gdy inne nie mogą.",
@@ -1369,10 +1311,9 @@
       "origin": "ai"
     },
     "dataList[id=8075].name": {
-      "pl": "Szlochająca Ropucha",
+      "pl": "Zapłakana Ropucha",
       "kr_sha256": "123640286422e5594e004103cc561e2f9dda7b7c4f76a3cd941484b0c097a0fe",
-      "en_sha256": "f77301ee2ec147ec7b5f0c99f40d4450782c11c8c3dd51d78210d6c6c5197f3d",
-      "origin": "ai"
+      "en_sha256": "f77301ee2ec147ec7b5f0c99f40d4450782c11c8c3dd51d78210d6c6c5197f3d"
     },
     "dataList[id=8075].storyList[level=1].story": {
       "pl": "To nie było najbardziej przyjemne spotkanie.\nMożecie rzec, że to po prostu natura stawiania twarzy w twarz anomaliom, ale ta po prostu... czuła się niezwykła, jakoś.\n\nSiedziało leniwie nieruchomo i płakało dziwne dźwięki, jakby porzuciło wszystko.\n\nJego wystające niebieskie gałki zmieniały się nerwowo...\n\nTak. Trochę mi na nerwy wchodziło. Myślałem, że mogę oszaleć, gdybym musiał słyszeć jego płacz dłużej.\n\nWolałbym po prostu...\n\n→ Czy dlatego poszła wbrew rozkazom i machnęła maczugą? Uważam, że to rozumowanie jest ledwie przekonujące.\n\n→ Nie, jestem po jej stronie. Też bym pękł, gdybym musiał znosić ten piekielny chrap. Zresztą, mamy rozbijać te anomalie albo co, dopóki nie będą jajkami, co? Jaki tu problem?\n\n→ Ja, ja tak sądziłam, także… Zgodziłam się, że lepiej byłoby zredukować ją do jajka szybko…\n\n→ Co Zegarowa Łepko teraz bredzi. Tykają strasznie dużo.\n\n→ …Kierownik prosi o trochę szacunku za zbieranie was, narzędzi, po tym, jak daliście się zabić w tamtej idiotycznej szarży.",
@@ -1401,8 +1342,7 @@
     "dataList[id=8076].name": {
       "pl": "kqe-1j-23",
       "kr_sha256": "96369d123d0b490b069f3b4780e2f95328a77fee5ca39d26ca360f158f6ddf5c",
-      "en_sha256": "96369d123d0b490b069f3b4780e2f95328a77fee5ca39d26ca360f158f6ddf5c",
-      "origin": "ai"
+      "en_sha256": "96369d123d0b490b069f3b4780e2f95328a77fee5ca39d26ca360f158f6ddf5c"
     },
     "dataList[id=8076].storyList[level=1].story": {
       "pl": "Nie znam się wiele na robotach i maszynach takich jak ta...\nCzekaj, czy ja...? Może widziałem tę przedtem. Stała nieruchomo w pokoju tamtego czasu.\nDobrze~ Ten pamiątkowy robot!\nTak, miał panel na piersi, gdzie można było zapisywać rzeczy.\nTeraz ta rzecz wygląda, jakby cię przecięła na pół, gdybyś ośmielił się ją dotknąć, jednak...\nGdy się nad tym rozmyślam, pamiętam ucieczkę od robota, bo próbował odebrać rzecz, którą mi dała. Ręce robota wyskakiwały brzękając, tak jak teraz, także.\nZastanawiając się, za moich czasów…\nHah, chyba to sięga głębiej, właściwie. Ludzie dużo starsi ode mnie pracowali z bryłami metalu takimi jak tamte, tak słyszałem.\nJeśli wierzyć historiom, niektóre były zmodyfikowane do celów bojowych. To na pewno przenosi mnie wstecz…\n→ Stary dziad.\n→ …Kto to napisał?",
@@ -1429,10 +1369,9 @@
       "origin": "ai"
     },
     "dataList[id=8078].name": {
-      "pl": "Forma, Którą Wypełnia Pustka",
+      "pl": "Moja Postać Się Opróżnia",
       "kr_sha256": "431f49d42256146bef82208002335a14c228820268c318c7575b7cb001d57aa2",
-      "en_sha256": "91a22cada51b386a9180bc8d7d16216dbbd8c3046fcd307f450c40c55abb581d",
-      "origin": "ai"
+      "en_sha256": "91a22cada51b386a9180bc8d7d16216dbbd8c3046fcd307f450c40c55abb581d"
     },
     "dataList[id=8078].storyList[level=1].story": {
       "pl": "Zapisuję informację zyskaną ze starcia z istotą.\nTa istota była po raz pierwszy zidentyfikowana przez Wstępną Obserwację LCC Before Teamu, i miała być schwytana przez Departament Specjalnych Operacji After Teamu.\nJednakże, zdaje się, że napotkaliśmy ją przez lustro, nim mogli wykonać to zadanie.\nRozważając powyższe fakty, opiszę informację zebraną z obserwacji Przed Teamu i naszego starcia z nią w kompleksowy sposób.\n-Anomalia jest spekulowana jako posąg stworzony jako idol do kultu.\n-Anomalia zdaje się być zawieszona w powietrzu zawsze, i nie wykazuje szczególnego ruchu poza czynieniem gestów jedną ręką.\n-Jest ■■■■ z powiązaną anomalią ■■■■■■; może sugerować połączenie jakiegoś rodzaju, choć szczegóły są niejasne. [Wyższy poziom bezpieczeństwa autoryzacji wymagany by uzyskać dostęp do danych.]\n-Podobnie do tego, jak lewituje, atakuje przez „lewitowanie” i ciskanie obiektów.\nZamykając sprawozdanie.\n→ Ci sprzątacze znaleźli ją najpierw? Myślałem, że ich zadaniem jest łapać je i chować je?\n→ Jak wyjaśniono wcześniej, stoimy między wieloma różnymi możliwościami przez refrakcje. W tej możliwości, After Team mógł być późny, lub może nawet nie istnieć.\n→ (Pismo zdaje się być skreślone długopisem.) Dobrze, zrozumiałem to głośno i wyraźnie.\n→ Ktoś jest nieprzekonujący.",
@@ -1459,10 +1398,9 @@
       "origin": "ai"
     },
     "dataList[id=8263].name": {
-      "pl": "Królowa Wróżek",
+      "pl": "Wróżkowa Królowa",
       "kr_sha256": "9a5dc4be7571691a9440707575e01fc3559351fe0305ea58392b74a302d33f9a",
-      "en_sha256": "6d1e6d4b0b029a1bac52307da50ab8264c44b3e485a40bb19d2234405f641b4f",
-      "origin": "ai"
+      "en_sha256": "6d1e6d4b0b029a1bac52307da50ab8264c44b3e485a40bb19d2234405f641b4f"
     },
     "dataList[id=8263].storyList[level=1].story": {
       "pl": "Zapisuję informację zyskaną ze starcia z istotą.\n\nTen zapis odzwierciedli następujące unikalne elementy dla tej szczególnej grupy istot: uznanie jej odrębności, jaką niesie z bycia częścią Nocy Walpurgii, oraz uprzednio ustalone dane z dokumentacji obserwowanej z tego szczególnego okresu czasu.\n\nTe anomalie były mianowane „Wróżkami” wedle dokumentacji dawnego L Corp.\n\nPara skrzydeł wyrastających z ich szmaragdowego ciała zdaje się pełnić praktyczną funkcję, dając im dostęp do lotu.\n\nMożna rzec, że ich wygląd przypomina te „wróżek”, grupy istot pojawiających się w rozmaitych bajkach ludowych.\n\nZagłębianie się dalej w historię jej zapisów doprowadziło do odkrycia, że były niegdyś zawarte w kwaterze głównej dawnego L Corp., i zostały przeniesione do „Biblioteki”, która pojawiła się po nieznanym wydarzeniu.\n\nTa szczególna okoliczność, w której się znajdowaliśmy, zdaje się być starciem bojowym częścią wysiłku osiągnięcia „Urzeczywistnienia” pewnego sektora Biblioteki...\n\n... i owy wysiłek pociąga za sobą stłumienie mniejszych istot „Wróżek” i większej istoty „Wróżki”.\n\nZdaje się, że wedle zapisów, większa Wróżka była mianowana „Królową Wróżek”.\n\nTo wszystko informacja dostępna dla mnie w tej chwili.\n\nZamykając sprawozdanie.\n\n→ To... wróżki...? T-tego nie może być. Wróżki powinny być piękne, dobre, i, i...\n\n→ Pomyśl o tym przez sekundę. Wspomnij sobie te „Wróżki”, na które natrafialiśmy w Lochach i na Kolejach.\n\n→ Bleee...\n\n→ No tak... Trochę jak te zielone, rozmiękłe kleksy, które widzieliśmy gdzie indziej, co?\n\n→ I te skrzydła, także...",
@@ -1489,10 +1427,9 @@
       "origin": "ai"
     },
     "dataList[id=8264].name": {
-      "pl": "Zbitka Wróżek",
+      "pl": "Wróżkowa Masa",
       "kr_sha256": "2f900a12e3b2c843df815174bb0522c74b8f0981f7bd96e7bca7bcb54c9dcc2f",
-      "en_sha256": "643b0d7afcbe2c23ca4f8b37f9857a3f593787d459a445efffee69a676096477",
-      "origin": "ai"
+      "en_sha256": "643b0d7afcbe2c23ca4f8b37f9857a3f593787d459a445efffee69a676096477"
     },
     "dataList[id=8510].clue": {
       "pl": "Poszlaka",
@@ -1501,10 +1438,9 @@
       "origin": "ai"
     },
     "dataList[id=8510].name": {
-      "pl": "Szlochająca Ropucha",
+      "pl": "Zapłakana Ropucha",
       "kr_sha256": "123640286422e5594e004103cc561e2f9dda7b7c4f76a3cd941484b0c097a0fe",
-      "en_sha256": "f77301ee2ec147ec7b5f0c99f40d4450782c11c8c3dd51d78210d6c6c5197f3d",
-      "origin": "ai"
+      "en_sha256": "f77301ee2ec147ec7b5f0c99f40d4450782c11c8c3dd51d78210d6c6c5197f3d"
     },
     "dataList[id=8510].storyList[level=1].story": {
       "pl": "To nie było najbardziej przyjemne spotkanie.\nMożecie rzec, że to by się stosowało do stawiania twarzy w twarz każdej anomalii w walce, ale ta po prostu...czuła się niezwykła, jakoś.\nSiedziało leniwie nieruchomo i płakało dziwne dźwięki, wyglądając jakby porzuciło wszystko.\nWystające niebieskie gałki zmieniały się bez pewności siebie...\nYeah. Trochę mi na nerwy wchodziło. Myślałem, że mogę oszaleć, gdybym musiał słyszeć jego płacz dłużej.\nWolałbym po prostu...\n→ Czy dlatego machnęła maczugą wbrew rozkazom? Uważam to rozumowanie za ledwie przekonujące.\n→ Nie, jestem po jej stronie. Też bym pękł, gdybym dalej słuchał tamtego piekielnego chrapa. Zresztą, mamy rozbijać te anomalie albo co, dopóki nie będą jajkami, co? Jaki tu problem?\n→ Ja, ja tak sądziłam, także… Zgodziłam się, że lepiej byłoby zredukować ją do jajka szybko…\n\n→ Co Zegarowa Łepko teraz bredzi. Tykają strasznie dużo.\n\n→ …Kierownik prosi o trochę szacunku za zbieranie was, narzędzi, po tym, jak daliście się zabić w idiotycznej szarży.",
@@ -1531,10 +1467,9 @@
       "origin": "ai"
     },
     "dataList[id=8518].name": {
-      "pl": "Pies Stróżujący Zaułków",
+      "pl": "Zaułkowy Pies Stróżujący",
       "kr_sha256": "c4f0cb1fa9dbfc6198496adb1e4756fc86484268658a0eeaf69b070e3b2760b3",
-      "en_sha256": "c80a0ef10c8fb477b5ac1b5cfe46e25ae2119d761a3158d3a93536388b64ce7a",
-      "origin": "ai"
+      "en_sha256": "c80a0ef10c8fb477b5ac1b5cfe46e25ae2119d761a3158d3a93536388b64ce7a"
     },
     "dataList[id=8518].storyList[level=0].story": {
       "pl": "Opiszę moje wrażenia ze starcia z tym.\nMa wygląd trzech ciemno umaszczonych wilków zszytych razem w delikatnej operacji. Nie, być może było ich więcej, gdyż posiadała więcej niż trzy pyski.\nNa wierzchu psich łbów była postać osoby, zwęglonej ponad rozpoznanie. Choć spalenie tamtego stopnia normalnie zredukowałoby taką postać do popiołów, jej forma była stała jak się da, jej mięśnie nawet przejawiały ruch.\nDodatkowo stos drewnianych słupów telefonicznych jest wbity w ciała wilków, jak kołki w więźnia. Zdają się periodycznie wydobywać elektryczność, lecz nie mogłem pojąć, jakimi środkami zdołają to uczynić.\nTyle mam do podania.",
@@ -1563,8 +1498,7 @@
     "dataList[id=8519].name": {
       "pl": "Kqe-1j-23",
       "kr_sha256": "96369d123d0b490b069f3b4780e2f95328a77fee5ca39d26ca360f158f6ddf5c",
-      "en_sha256": "7f0c6155326de122e4998a2623b50da98a88357e2af3b34f52e47ea2f42413e9",
-      "origin": "ai"
+      "en_sha256": "7f0c6155326de122e4998a2623b50da98a88357e2af3b34f52e47ea2f42413e9"
     },
     "dataList[id=8519].storyList[level=1].story": {
       "pl": "Nie znam się wiele na robotach i maszynach takich jak ta...\nCzekaj, czy ja...? Może widziałem tę przedtem. Stała nieruchomo w pokoju tamtego czasu.\nDobrze~ Ten pamiątkowy robot!\nTak, miał panel na piersi, gdzie można było zapisywać rzeczy.\nTa rzecz wygląda, jakby cię przecięła na pół, gdybyś ośmielił się dotknąć jej piersi, jednak...\nGdy się nad tym rozmyślam, pamiętam ucieczkę od robota, bo próbował odebrać rzecz, którą mi dała. Ręce robota wyskakiwały brzękając, tak jak teraz, także.\nZastanawiając się, za moich czasów…\nHah, chyba to sięga głębiej, właściwie. Ludzie dużo starsi ode mnie pracowali z bryłami metalu takimi jak tamte, tak słyszałem.\nJeśli wierzyć historiom, niektóre były zmodyfikowane do celów bojowych. To na pewno przenosi mnie wstecz…\n→ Stary dziad.\n→ …Kto to napisał?",
@@ -1591,10 +1525,9 @@
       "origin": "ai"
     },
     "dataList[id=8522].name": {
-      "pl": "Skorodowane Mimicry",
+      "pl": "Skorodowany Mimikra",
       "kr_sha256": "9d611c45d0e0af53522446f2ee8c73faa8df159269ac80af26a19af0db81d735",
-      "en_sha256": "52ee224caf374f9999aa3ab91c5ae5aaaf344e321745dd63b9642ecba4f9a660",
-      "origin": "ai"
+      "en_sha256": "52ee224caf374f9999aa3ab91c5ae5aaaf344e321745dd63b9642ecba4f9a660"
     },
     "dataList[id=8522].storyList[level=0].story": {
       "pl": "Nie jestem fanem pisania, ale nie mogę nieposłuszyć rozkazom.\nTylko nie przychodź do mnie z narzekaniem. Nie umiem pisać niczego wymyślnego, przyjemnego do czytania.\nNajpierw... Te szkodniki wyglądają ohydnie.\nDziwne gliniaste rzeczy oklejają ich ramiona i nogi... I mają także pizdziaste oczy.\nJest też ostra ostrza-rzecz — nie umiałem stwierdzić, czy to wystająca kość, czy wyschła płyta tamtej gliny.\nChyba tego używa, by dzigać dookoła, co?\nO, właśnie. Mamy na naszej stronie gościa-robala, prawda? Wygląda trochę jak jego ramię.\nMoże on ma więcej do powiedzenia.\n→ …Nie wiem, od czego zacząć. Nie muszę kochać mojego ramienia, ale czy nie myślisz, że porównywanie go do tamtego glinianego potwora to za dużo?\n→ Masz problem, powiedz mi w twarz.\n→ Heathcliff. Proszę powstrzymać się od wywoływania burd. Także, wulgaryzmy nie mają miejsca w dziennikach obserwacji.\n→ Zmuszasz mnie do pisania całego tego chlamu, a nie mogę nawet pisać jakkolwiek chcę? Znajdź kogoś innego, w takim razie.",
@@ -1621,10 +1554,9 @@
       "origin": "ai"
     },
     "dataList[id=8524].name": {
-      "pl": "Bezgłowy Ichtis",
+      "pl": "Bezgłowa Ryba",
       "kr_sha256": "b4f6872f9cd092e6b1d3a3099cd7b873be9d5292431fea651a91b11291e45047",
-      "en_sha256": "a8fa217d2974000b703cfab2e142f009e2d799d6a9abebdbbc2d292307c9f24b",
-      "origin": "ai"
+      "en_sha256": "a8fa217d2974000b703cfab2e142f009e2d799d6a9abebdbbc2d292307c9f24b"
     },
     "dataList[id=8524].storyList[level=0].story": {
       "pl": "Ma wygląd ryby.\n-Jej głowa została odcięta.\n-Powierzchnia cięcia jest czysta; zdaje się być dokonana jednostronnym ostrzem, takim jak nóż czy kosa.\n-Przejawia ruch mimo braku głowy. Świadom jestem tego, że to, czy anomalia ma nietkniętą głowę, jest zupełnie nieistotne dla jej zdolności do przejawiania aktywności, lecz odnotuję to tak czy inaczej.\n-Nadmuchany worek widoczny w okolicy klatki piersiowej. Nie zdołałem dokonać jasnej obserwacji.\n-Nowe odkrycia odnotuję w przyszłym sprawozdaniu.",
@@ -1647,8 +1579,7 @@
     "dataList[id=8525].name": {
       "pl": "Skorodowany Zwój",
       "kr_sha256": "4168479ac935f6e6951be537eaa69c015551f1927dd9394af2fe68dcee3d349d",
-      "en_sha256": "ab291d8f94237a6c4044976af9d75f624277d54bd0359fb54fe53ea246f7de4b",
-      "origin": "ai"
+      "en_sha256": "ab291d8f94237a6c4044976af9d75f624277d54bd0359fb54fe53ea246f7de4b"
     },
     "dataList[id=8525].storyList[level=0].story": {
       "pl": "Bleh, ty się żartujesz... Czemu muszę obserwować tę rzecz i pisać dziennik?\nNienawidzę takich rzeczy~ Gady, owady i wszystkie takie stwory... Nie mogę ich znieść.\nNie ty jednak, Gregu, kochanie~\nTak czy inaczej, i tak musimy z tym walczyć, więc zrobiłam swoją część patrzenia.\nUmm... Najpierw, węży jest mnóstwo.\nMa te ogromne węże zamiast ramion, i... Bwegh, wciąż wykładały języki. Czy to te „palce”?\nI to nie wszystko. Mniejsze węże wykładały głowy z pancerza, także.\nCzy cały kostium nie jest wypełniony wężami?\nAła, chcę wyłupić oczy na ten obraz umysłu!",
@@ -1675,10 +1606,9 @@
       "origin": "ai"
     },
     "dataList[id=8526].name": {
-      "pl": "Kromer, która chciała być Pierwszym Człowiekiem",
+      "pl": "Kromer, Niedoszła Pierwsza Istota",
       "kr_sha256": "9929c42b2cb80c876009e7d8b9bf3857b0b803db6bb5467fa1e86b196b92c988",
-      "en_sha256": "9961c2158b9107654a6b25476c2356f4d0b363d0fe17a146c59bea84c5008bfe",
-      "origin": "ai"
+      "en_sha256": "9961c2158b9107654a6b25476c2356f4d0b363d0fe17a146c59bea84c5008bfe"
     },
     "dataList[id=8526].storyList[level=0].story": {
       "pl": "Kiedy o tym myślę, Kromer zawsze miała obsesję na punkcie ciała.\nI ta obsesja skumulowała się w to, co widzimy teraz... Odrażające stworzenie.\nNa początku... Zgadzałem się z nią. Idea zastępowania ciała czymś innym była dla mnie nieprzyjemna.\nAle teraz widzę. Co jest naprawdę nieprzyjemne...to wierzenie, że twoja myśl jest jedyną właściwą...i pozwalanie, by ta myśl skonsumowała twój umysł w całości.",
@@ -1693,10 +1623,9 @@
       "origin": "ai"
     },
     "dataList[id=8527].name": {
-      "pl": "Forma, Którą Wypełnia Pustka",
+      "pl": "Moja Postać Się Opróżnia",
       "kr_sha256": "431f49d42256146bef82208002335a14c228820268c318c7575b7cb001d57aa2",
-      "en_sha256": "91a22cada51b386a9180bc8d7d16216dbbd8c3046fcd307f450c40c55abb581d",
-      "origin": "ai"
+      "en_sha256": "91a22cada51b386a9180bc8d7d16216dbbd8c3046fcd307f450c40c55abb581d"
     },
     "dataList[id=8527].storyList[level=1].story": {
       "pl": "Zapisuję informację zyskaną ze starcia z istotą.\nTa istota była po raz pierwszy zidentyfikowana przez Wstępną Obserwację LCC Before Teamu, i miała być schwytana przez Departament Specjalnych Operacji After Teamu.\nJednakże, zdaje się, że napotkaliśmy ją przez lustro, nim mogli wykonać to zadanie.\nRozważając powyższe fakty, opiszę informację zebraną z obserwacji Przed Teamu i naszego starcia z nią w kompleksowy sposób.\n-Anomalia jest spekulowana jako posąg stworzony jako idol do kultu.\n-Anomalia zdaje się lewitować w powietrzu zawsze, i nie wykazuje szczególnego ruchu poza gestykulowaniem jedną ręką.\n-Jest ■■■■ z powiązaną anomalią ■■■■■■; może sugerować połączenie jakiegoś rodzaju, choć szczegóły są niejasne. [Autoryzacja od wyższego poziomu bezpieczeństwa wymagana by uzyskać dostęp do danych.]\n-Podobnie do tego, jak lewituje, atakuje przez „lewitowanie” obiektów i posyłanie ich w lot.\nZamykając sprawozdanie.\n→ Ci sprzątacze znaleźli ją najpierw? Myślałem, że ich zadaniem jest łapać je i chować je?\n→ Jak wyjaśniono przedtem, stoimy między wieloma różnymi możliwościami przez refrakcje. After Team mógł być późny w tej możliwości, lub nawet nieistniejący.\n→ (Pismo zdaje się być zamazane skreślone długopisem.) Dobrze, zrozumiałem to głośno i wyraźnie.\n→ Ktoś jest nieprzekonujący.",
@@ -1725,8 +1654,7 @@
     "dataList[id=8533].name": {
       "pl": "Kromer",
       "kr_sha256": "99046ff549139b9031db0470ea4761d8f2d925c9f6555733a47078f837cc07a5",
-      "en_sha256": "50654867b5e41b1d2926958744a4e1cacbe55bbb33200a7b849fc8ed7bee674f",
-      "origin": "ai"
+      "en_sha256": "50654867b5e41b1d2926958744a4e1cacbe55bbb33200a7b849fc8ed7bee674f"
     },
     "dataList[id=8533].storyList[level=0].story": {
       "pl": "Naprawdę nie mam ochoty pisać dzienników...\nAle będę... jeśli muszę.\nNie walczyłam wcześniej z Kromer ani nie widziałam, jak walczą wojska N Corp... Ale z tego, co widziałam, pewnie umie posługiwać się mieczem. Zawsze nosiła jeden przy sobie.\nJeśli chodzi o jej wygląd... Nie różni się za bardzo od tego, co pamiętam, poza tym, że trochę wyższa...\nI, ten dezorientujący śmiech...\nUnnh, czy mogę się tu zatrzymać?\n→ Nic z tego nie pomaga.",
@@ -1753,10 +1681,9 @@
       "origin": "ai"
     },
     "dataList[id=8535].name": {
-      "pl": "Skorodowane Mimicry",
+      "pl": "Skorodowany Mimikra",
       "kr_sha256": "9d611c45d0e0af53522446f2ee8c73faa8df159269ac80af26a19af0db81d735",
-      "en_sha256": "52ee224caf374f9999aa3ab91c5ae5aaaf344e321745dd63b9642ecba4f9a660",
-      "origin": "ai"
+      "en_sha256": "52ee224caf374f9999aa3ab91c5ae5aaaf344e321745dd63b9642ecba4f9a660"
     },
     "dataList[id=8535].storyList[level=0].story": {
       "pl": "Nie jestem fanem pisania, ale nie mogę nieposłuszyć rozkazom.\nTylko nie przychodź do mnie z narzekaniem. Nie umiem pisać niczego wymyślnego, przyjemnego do czytania.\nNajpierw... Te szkodniki wyglądają ohydnie.\nDziwne gliniaste rzeczy oklejają ich ramiona i nogi... I mają także pizdziaste oczy.\nJest też ostra ostrza-rzecz — nie umiałem stwierdzić, czy to wystająca kość, czy wyschła płyta tamtej gliny.\nChyba tego używa, by dzigać dookoła, co?\nO, właśnie. Mamy na naszej stronie gościa-robala, prawda? Wygląda trochę jak jego ramię.\nMoże on ma więcej do powiedzenia.\n→ …Nie wiem, od czego zacząć. Nie muszę kochać mojego ramienia, ale czy nie myślisz, że porównywanie go do tamtego glinianego potwora to za dużo?\n→ Masz problem, powiedz mi w twarz.\n→ Heathcliff. Proszę powstrzymać się od wywoływania burd. Także, wulgaryzmy nie mają miejsca w dziennikach obserwacji.\n→ Zmuszasz mnie do pisania całego tego chlamu, a nie mogę nawet pisać jakkolwiek chcę? Znajdź kogoś innego, w takim razie.",
@@ -1783,10 +1710,9 @@
       "origin": "ai"
     },
     "dataList[id=8536].name": {
-      "pl": "Skorodowana Zwierzęca Grzywa",
+      "pl": "Skorodowany Dzika Grzywa",
       "kr_sha256": "ff71f8d3150158e84e045feb2979d640c3ce17d1efc7d2b596fa4854b162a88d",
-      "en_sha256": "63888bf57ec1b109f85cd5b8fe1b87f7bb2aa793e40d8a09acf5cda12ef5fde6",
-      "origin": "ai"
+      "en_sha256": "63888bf57ec1b109f85cd5b8fe1b87f7bb2aa793e40d8a09acf5cda12ef5fde6"
     },
     "dataList[id=8536].storyList[level=0].story": {
       "pl": "Na zewnątrz jest o wiele bardziej przerażających i strasznych rzeczy, ale muszę to wyjaśnić:\nTo wygląda przerażająco.\nZ daleka może wyglądać jak dzikie zwierzę, ale im bliżej, tym ciekawość zmienia się w wstręt, jak uczucie od istot błąkających się po Peryferiach.\nWiązki włókien mięśniowych wystawały z jego skóry, pokrywając ciało jak płaszcz futra. I jego żebra zdają się być odwrócone do góry nogami i przebiły plecy.\nJego ramiona— czy raczej nogi— zdecydowanie miały wygląd ludzkich kończyn, ale ich ruch nie był.\nNo właśnie; to była bestia.\n→ Czy mówisz prawdę, gdy powiadasz, że takie istoty zamieszkują Peryferie?!\n→ Nie, nie znajdziecie takich rzeczy.\n→ No nieźle… To po co użyłeś takiego opisu?\n→ Były gorsze rzeczy.",
@@ -1813,10 +1739,9 @@
       "origin": "ai"
     },
     "dataList[id=8537].name": {
-      "pl": "Bezgłowy Ichtis",
+      "pl": "Bezgłowa Ryba",
       "kr_sha256": "b4f6872f9cd092e6b1d3a3099cd7b873be9d5292431fea651a91b11291e45047",
-      "en_sha256": "a8fa217d2974000b703cfab2e142f009e2d799d6a9abebdbbc2d292307c9f24b",
-      "origin": "ai"
+      "en_sha256": "a8fa217d2974000b703cfab2e142f009e2d799d6a9abebdbbc2d292307c9f24b"
     },
     "dataList[id=8537].storyList[level=0].story": {
       "pl": "Ma wygląd ryby.\n-Jej głowa została odcięta.\n-Powierzchnia cięcia jest czysta; zdaje się być dokonana jednostronnym ostrzem, takim jak nóż czy kosa.\n-Przejawia ruch mimo braku głowy. Świadom jestem tego, że to, czy anomalia ma nietkniętą głowę, jest zupełnie nieistotne dla jej zdolności do przejawiania aktywności, lecz odnotuję to tak czy inaczej.\n-Nadmuchany worek widoczny w okolicy klatki piersiowej. Nie zdołałem dokonać jasnej obserwacji.\n-Nowe odkrycia odnotuję w przyszłym sprawozdaniu.",
@@ -1837,10 +1762,9 @@
       "origin": "ai"
     },
     "dataList[id=8538].name": {
-      "pl": "Pies Stróżujący Zaułków",
+      "pl": "Zaułkowy Pies Stróżujący",
       "kr_sha256": "c4f0cb1fa9dbfc6198496adb1e4756fc86484268658a0eeaf69b070e3b2760b3",
-      "en_sha256": "c80a0ef10c8fb477b5ac1b5cfe46e25ae2119d761a3158d3a93536388b64ce7a",
-      "origin": "ai"
+      "en_sha256": "c80a0ef10c8fb477b5ac1b5cfe46e25ae2119d761a3158d3a93536388b64ce7a"
     },
     "dataList[id=8538].storyList[level=0].story": {
       "pl": "Opiszę moje wrażenia ze starcia z tą rzeczą.\nMa wygląd trzech ciemnych wilków zszytych razem w delikatnej operacji. Nie, mogło ich być więcej, gdyż posiadała więcej niż trzy pyski.\nNa czubkach psich łbów była postać osoby, zwęglonej ponad rozpoznanie. Choć spalanie tamtego stopnia normalnie zredukowałoby taką postać do popiołów, jego forma była tak twarda, jak mogła być, a mięśnie nawet wykazywały ruch.\nDodatkowo, stertę drewnianych słupów telefonicznych wbito w ciało wilków, jak kołki w więźnia. Wydaje się, że okresowo emitują elektryczność, lecz nie mogłem pojąć, przez jakie środki zdołały to czynić.\nTyle mam do podania.",
@@ -1869,8 +1793,7 @@
     "dataList[id=8701].name": {
       "pl": "Jabłko Hebanowej Królowej",
       "kr_sha256": "ba94253f4f280d8854d192cb51107be098bd162570012f910286c47aec113941",
-      "en_sha256": "f4125dba9909fd88b6d69ec5e5052524e8cd01b6e9482330a8a453734598b0e0",
-      "origin": "ai"
+      "en_sha256": "f4125dba9909fd88b6d69ec5e5052524e8cd01b6e9482330a8a453734598b0e0"
     },
     "dataList[id=8701].storyList[level=0].story": {
       "pl": "Odnotowuję informacje zdobyte podczas spotkania z istotą.\nZgodnie z <Regulaminem Firmy>, artykuł 11, akapit 2 stanowi, że mam ją kategoryzować jako anomalię.\nGdy po raz pierwszy stanęli z nią twarzą w twarz Grzesznicy, anomalia nie wykazywała oznak wrogości. Zamiast tego inicjowała bezpośrednią komunikację przez psychikę.\nZe wszystkich języków, które znam, anomalia zdawała się używać mojego najczęściej używanego. Nie widziałem w ruchu żadnych organów dźwiękotwórczych, jak usta czy struny głosowe.\n„Przynieście Śnieżną Biel.” To powiedziała anomalia. Sprawozdanie o dawnej L Corp., które analizowałem po zerwaniu kontaktu, sugeruje, że ma ona połączenie z F-04-42.\nDodatkowo odkryłem zwłoki zdające się należeć do personelu, który przybył tu przed nami w celu wstępnego dochodzenia. Ich ID potwierdziło, że pochodzili z departamentu Planowania Operacji, więc odzyskaliśmy szczątki i opuściliśmy scenę, zanim mogła wybuchnąć walka.\nKończę sprawozdanie.",
@@ -1897,10 +1820,9 @@
       "origin": "ai"
     },
     "dataList[id=8702].name": {
-      "pl": "Bezgłowy Ichtis",
+      "pl": "Bezgłowa Ryba",
       "kr_sha256": "b4f6872f9cd092e6b1d3a3099cd7b873be9d5292431fea651a91b11291e45047",
-      "en_sha256": "a8fa217d2974000b703cfab2e142f009e2d799d6a9abebdbbc2d292307c9f24b",
-      "origin": "ai"
+      "en_sha256": "a8fa217d2974000b703cfab2e142f009e2d799d6a9abebdbbc2d292307c9f24b"
     },
     "dataList[id=8702].storyList[level=0].story": {
       "pl": "Ma wygląd ryby.\n-Jej głowa została odcięta.\n-Powierzchnia cięcia jest czysta; zdaje się być dokonana jednostronnym ostrzem, takim jak nóż czy kosa.\n-Przejawia ruch mimo braku głowy. Świadom jestem tego, że to, czy anomalia ma nietkniętą głowę, jest zupełnie nieistotne dla jej zdolności do przejawiania aktywności, lecz odnotuję to tak czy inaczej.\n-Nadmuchany worek widoczny w okolicy klatki piersiowej. Nie zdołałem dokonać jasnej obserwacji.\n-Nowe odkrycia odnotuję w przyszłym sprawozdaniu.",
@@ -1921,10 +1843,9 @@
       "origin": "ai"
     },
     "dataList[id=8703].name": {
-      "pl": "Złociste Jabłko",
+      "pl": "Złote Jabłko",
       "kr_sha256": "b7f91ea7d70ed1e9516e77accae682818a73d313c516ce1db6c1d770dbe6fb45",
-      "en_sha256": "d7270ab860ace8e552323e951cde67f70e16d4b9018f64b8393aa01692c2016f",
-      "origin": "ai"
+      "en_sha256": "d7270ab860ace8e552323e951cde67f70e16d4b9018f64b8393aa01692c2016f"
     },
     "dataList[id=8703].storyList[level=0].story": {
       "pl": "Ostatni raz pisałem dziennik obserwacji, gdy byłem dzieckiem, więc nie jestem pewien, czy dam radę, ale...\nChyba rozkazy są rozkazami.\nNo, ehh... Zacząć od opisu jego wyglądu?\nHm, dobrze. To było jabłko.\nOgromne, groteskowe jabłko z kończynami.\nOsobiście mówiąc, czy to nie przeraża was, gdy produkt spożywczy robi się cały masywny albo zaczyna chodzić sam? Czy tylko ja tak mam?\nZszedłem z tematu. Tak czy inaczej, tamto jabłko było złote. Zdecydowanie nie coś z przeciętnego sadu. Mmm, dobrze. To to, co się mianuje anomalią, co?\nNo więc tak, ta anomalijna jabłkarska szła sobie dumnie sama.\nWięc ja... Narastała we mnie rosnąca ochota, by posiekać to jabłko. Było to prawie magnetyczne. Trudno wyjaśnić.\n...Cóż, nie znajdziecie wielu ludzi, którzy nienawidzą jabłek tak jak ja. Chyba to kwestia mojej niezwykłej przeszłości.\nPostanowiliśmy cofnąć się na razie, bo mieliśmy zbyt mało wywiadu, by próbować walczyć.\nPewnie weźmiemy się do tego w pewnym momencie, więc zapiszę więcej, gdy ten czas nadejdzie.\n→ Jak nieuporządkowane. Czy twoje sprawozdania były równie żałosne podczas służby wojskowej?\n→ Vergilius rozkazał nam pisać te jakkolwiek chcemy. Dante też się z tym zgadzał.\n→ …Jeśli Kierownik jest z tym w porządku, nie będę protestował.\n→ [Na papierze pozostaje oparzenie papierosowe.] S.P.C.\n→ Serio, jakie to drobne zażalenie.",
@@ -1953,8 +1874,7 @@
     "dataList[id=8704].name": {
       "pl": "Fałszywe Jabłko",
       "kr_sha256": "e35a677c1a700fc49b6eb2d6e46c910cb5d881708ee5fd3b7a97eb8ac8368e39",
-      "en_sha256": "dfc65a6ba5ac6d3378013c7e657ba2739c7a5ccaa541c7a5106917f573eb250e",
-      "origin": "ai"
+      "en_sha256": "dfc65a6ba5ac6d3378013c7e657ba2739c7a5ccaa541c7a5106917f573eb250e"
     },
     "dataList[id=8704].storyList[level=0].story": {
       "pl": "Ostatni raz pisałem dziennik obserwacji, gdy byłem dzieckiem, więc nie jestem pewien, czy dam radę, ale...\nChyba rozkazy są rozkazami.\nNo, ehh... Zacząć od opisu jego wyglądu?\nHm, dobrze. To było jabłko.\nOgromne, groteskowe jabłko z kończynami.\nOsobiście mówiąc, czy to nie przeraża was, gdy produkt spożywczy robi się cały masywny albo zaczyna chodzić sam? Czy tylko ja tak mam?\nZszedłem z tematu. Tak czy inaczej, tamto jabłko było złote. Zdecydowanie nie coś z przeciętnego sadu. Mmm, dobrze. To to, co się mianuje anomalią, co?\nNo więc tak, ta anomalijna jabłkarska szła sobie dumnie sama.\nWięc ja... Narastała we mnie rosnąca ochota, by posiekać to jabłko. Było to prawie magnetyczne. Trudno wyjaśnić.\n...Cóż, nie znajdziecie wielu ludzi, którzy nienawidzą jabłek tak jak ja. Chyba to kwestia mojej niezwykłej przeszłości.\nPostanowiliśmy cofnąć się na razie, bo mieliśmy zbyt mało wywiadu, by próbować walczyć.\nPewnie weźmiemy się do tego w pewnym momencie, więc zapiszę więcej, gdy ten czas nadejdzie.\n→ Jak nieuporządkowane. Czy twoje sprawozdania były równie żałosne podczas służby wojskowej?\n→ Vergilius rozkazał nam pisać te jakkolwiek chcemy. Dante też się z tym zgadzał.\n→ …Jeśli Kierownik jest z tym w porządku, nie będę protestował.\n→ [Na papierze pozostaje oparzenie papierosowe.] S.P.C.\n→ Serio, jakie to drobne zażalenie.",
@@ -1981,10 +1901,9 @@
       "origin": "ai"
     },
     "dataList[id=8705].name": {
-      "pl": "Pies Stróżujący Zaułków",
+      "pl": "Zaułkowy Pies Stróżujący",
       "kr_sha256": "c4f0cb1fa9dbfc6198496adb1e4756fc86484268658a0eeaf69b070e3b2760b3",
-      "en_sha256": "c80a0ef10c8fb477b5ac1b5cfe46e25ae2119d761a3158d3a93536388b64ce7a",
-      "origin": "ai"
+      "en_sha256": "c80a0ef10c8fb477b5ac1b5cfe46e25ae2119d761a3158d3a93536388b64ce7a"
     },
     "dataList[id=8705].storyList[level=0].story": {
       "pl": "Opiszę moje wrażenia ze starcia z tym.\nMa wygląd trzech ciemno umaszczonych wilków zszytych razem w delikatnej operacji. Nie, być może było ich więcej, gdyż posiadała więcej niż trzy pyski.\nNa wierzchu psich łbów była postać osoby, zwęglonej ponad rozpoznanie. Choć spalenie tamtego stopnia normalnie zredukowałoby taką postać do popiołów, jej forma była stała jak się da, jej mięśnie nawet przejawiały ruch.\nDodatkowo stos drewnianych słupów telefonicznych jest wbity w ciała wilków, jak kołki w więźnia. Zdają się periodycznie wydobywać elektryczność, lecz nie mogłem pojąć, jakimi środkami zdołają to uczynić.\nTyle mam do podania.",
@@ -2011,10 +1930,9 @@
       "origin": "ai"
     },
     "dataList[id=8706].name": {
-      "pl": "Silniejszy? Naprawdę?",
+      "pl": "Silniejszy? Serio?",
       "kr_sha256": "9f581e6f08cd9dcf8791f779d56642ce7132397a8734885640a595d628a9cd6a",
-      "en_sha256": "012967a0ed969c93ead43a531c26aa592736a28d187349729da2d2fa7912a4e2",
-      "origin": "ai"
+      "en_sha256": "012967a0ed969c93ead43a531c26aa592736a28d187349729da2d2fa7912a4e2"
     },
     "dataList[id=8706].storyList[level=0].story": {
       "pl": "Garść łajdaków wyszła z tamtego kontenera.\nNoszą cynowe puszki na głowach, torsy z jakiegoś plastiku...\nTrudno wyjaśnić. To było tak, jakby ktoś arbitralnie poskładał kawałki losowych zabawek.\nOprócz niepasujących kolorów, niektóre po prostu nie miały ram, by zakryć mechanizmy.\nNie były to wszystkie maszyny, także.\nMiędzy częściami widziałem kawałki ciała i wyschłą krew...\nCo do diabła się dzieje wewnątrz tamtej skrzyni?\n→ Umm... Może to rodzaj automatycznego urządzenia do zabiegów protetycznych? Firma, którą mój ojciec rozważał kupno, była… N-Nieważne. Zapomnijcie, że coś powiedziałem.\n→ Anomalie nie są rzeczywistymi urządzeniami. Odradzam prób wiązania ich z istniejącymi rzeczami.",
@@ -2041,10 +1959,9 @@
       "origin": "ai"
     },
     "dataList[id=8707].name": {
-      "pl": "Silniejszy? Naprawdę?",
+      "pl": "Silniejszy? Serio?",
       "kr_sha256": "9f581e6f08cd9dcf8791f779d56642ce7132397a8734885640a595d628a9cd6a",
-      "en_sha256": "012967a0ed969c93ead43a531c26aa592736a28d187349729da2d2fa7912a4e2",
-      "origin": "ai"
+      "en_sha256": "012967a0ed969c93ead43a531c26aa592736a28d187349729da2d2fa7912a4e2"
     },
     "dataList[id=8707].storyList[level=0].story": {
       "pl": "Garść łajdaków wyszła z tamtego kontenera.\nNoszą cynowe puszki na głowach, torsy z jakiegoś plastiku...\nTrudno wyjaśnić. To było tak, jakby ktoś arbitralnie poskładał kawałki losowych zabawek.\nOprócz niepasujących kolorów, niektóre po prostu nie miały ram, by zakryć mechanizmy.\nNie były to wszystkie maszyny, także.\nMiędzy częściami widziałem kawałki ciała i wyschłą krew...\nCo do diabła się dzieje wewnątrz tamtej skrzyni?\n→ Umm... Może to rodzaj automatycznego urządzenia do zabiegów protetycznych? Firma, którą mój ojciec rozważał kupno, była… N-Nieważne. Zapomnijcie, że coś powiedziałem.\n→ Anomalie nie są rzeczywistymi urządzeniami. Odradzam prób wiązania ich z istniejącymi rzeczami.",
@@ -2071,10 +1988,9 @@
       "origin": "ai"
     },
     "dataList[id=8708].name": {
-      "pl": "Silniejszy? Naprawdę?",
+      "pl": "Silniejszy? Serio?",
       "kr_sha256": "9f581e6f08cd9dcf8791f779d56642ce7132397a8734885640a595d628a9cd6a",
-      "en_sha256": "012967a0ed969c93ead43a531c26aa592736a28d187349729da2d2fa7912a4e2",
-      "origin": "ai"
+      "en_sha256": "012967a0ed969c93ead43a531c26aa592736a28d187349729da2d2fa7912a4e2"
     },
     "dataList[id=8708].storyList[level=0].story": {
       "pl": "Garść łajdaków wyszła z tamtego kontenera.\nNoszą cynowe puszki na głowach, torsy z jakiegoś plastiku...\nTrudno wyjaśnić. To było tak, jakby ktoś arbitralnie poskładał kawałki losowych zabawek.\nOprócz niepasujących kolorów, niektóre po prostu nie miały ram, by zakryć mechanizmy.\nNie były to wszystkie maszyny, także.\nMiędzy częściami widziałem kawałki ciała i wyschłą krew...\nCo do diabła się dzieje wewnątrz tamtej skrzyni?\n→ Umm... Może to rodzaj automatycznego urządzenia do zabiegów protetycznych? Firma, którą mój ojciec rozważał kupno, była… N-Nieważne. Zapomnijcie, że coś powiedziałem.\n→ Anomalie nie są rzeczywistymi urządzeniami. Odradzam prób wiązania ich z istniejącymi rzeczami.",
@@ -2101,10 +2017,9 @@
       "origin": "ai"
     },
     "dataList[id=8709].name": {
-      "pl": "Różowe Buciki-A",
+      "pl": "Czerwone Trzewiki-A",
       "kr_sha256": "e557abb0e19bb6ff70926c8bea4708f2dcb2f3b6497886b1f5a8a594326265ef",
-      "en_sha256": "15980ddb4f55ab1a1f0e43e76e0c3f6bc9c7412bb3ee9d86ed617c7df3f4a448",
-      "origin": "ai"
+      "en_sha256": "15980ddb4f55ab1a1f0e43e76e0c3f6bc9c7412bb3ee9d86ed617c7df3f4a448"
     },
     "dataList[id=8709].storyList[level=0].story": {
       "pl": "Hmm... Pisanie jest dość mozolną pracą.\nO, ale przypuszczam, że nie jest złym pomysłem zapisywanie moich doświadczeń. Nienawidziłem, gdy mój dziadek gromił i namawiał mnie do prowadzenia pamiętnika, ale teraz nie jestem tak przeciwny tej myśli.\nWięc mam opisać wygląd tamtej anomalii, prawda?\nNajpierw... Jej oczy były rozogniskowane. Też śliniła się z ust.\nCoś z kolorem oczu i śliny było też nie tak. Były wszystkie różowe, takie same jak wstążka owinięta wokół ciała.\nO, skoro mowa o wstążkach, czy nie ma uderzającego podobieństwa do jedwabiu?\nChyba nasza rodzina trzymała podobny kolor tkaniny. Choć nie był to najluksusowszy... Hm, i tak przypuszczam, że jest wartościowa sama w sobie.\nDokładnie, to jest to! Używaliśmy czegoś takiego do dekoracji na urodziny naszego młodszego rodzeństwa!",
@@ -2125,10 +2040,9 @@
       "origin": "ai"
     },
     "dataList[id=8710].name": {
-      "pl": "Różowe Buciki-A",
+      "pl": "Czerwone Trzewiki-A",
       "kr_sha256": "e557abb0e19bb6ff70926c8bea4708f2dcb2f3b6497886b1f5a8a594326265ef",
-      "en_sha256": "15980ddb4f55ab1a1f0e43e76e0c3f6bc9c7412bb3ee9d86ed617c7df3f4a448",
-      "origin": "ai"
+      "en_sha256": "15980ddb4f55ab1a1f0e43e76e0c3f6bc9c7412bb3ee9d86ed617c7df3f4a448"
     },
     "dataList[id=8710].storyList[level=0].story": {
       "pl": "Hmm... Pisanie jest dość mozolną pracą.\nO, ale przypuszczam, że nie jest złym pomysłem zapisywanie moich doświadczeń. Nienawidziłem, gdy mój dziadek gromił i namawiał mnie do prowadzenia pamiętnika, ale teraz nie jestem tak przeciwny tej myśli.\nWięc mam opisać wygląd tamtej anomalii, prawda?\nNajpierw... Jej oczy były rozogniskowane. Też śliniła się z ust.\nCoś z kolorem oczu i śliny było też nie tak. Były wszystkie różowe, takie same jak wstążka owinięta wokół ciała.\nO, skoro mowa o wstążkach, czy nie ma uderzającego podobieństwa do jedwabiu?\nChyba nasza rodzina trzymała podobny kolor tkaniny. Choć nie był to najluksusowszy... Hm, i tak przypuszczam, że jest wartościowa sama w sobie.\nDokładnie, to jest to! Używaliśmy czegoś takiego do dekoracji na urodziny naszego młodszego rodzeństwa!",
@@ -2149,10 +2063,9 @@
       "origin": "ai"
     },
     "dataList[id=8711].name": {
-      "pl": "Chcesz oberwać? Mocno?",
+      "pl": "Chcesz oberwać? Boleśnie?",
       "kr_sha256": "3c1e371850d6a8d1196513697733e52bee6a7027f1eacbd43549213a832bd395",
-      "en_sha256": "b8f1af451626169eb310f17b346c6ef536ce91eb00d2af56c951515d60a1998f",
-      "origin": "ai"
+      "en_sha256": "b8f1af451626169eb310f17b346c6ef536ce91eb00d2af56c951515d60a1998f"
     },
     "dataList[id=8711].storyList[level=0].story": {
       "pl": "-Zbudowane z maszynerii, cyny, plastiku, stali i obwodów.\n-Czerwone lub różowe wstążki są nawinięte wokół ciała.\n-Para różowych butów jest noszona na częściach uznawanych za stopy.\n-Stopy zdają się zostać forsownie wciśnięte w różowe buty.\n-Odmienności zaobserwowano w kolorze i kierunku źrenic u wszystkich istot.\n-Nowe odkrycia odnotuję w przyszłym sprawozdaniu.\n→ Cholera, to jest strasznie suche.",
@@ -2181,8 +2094,7 @@
     "dataList[id=87122].name": {
       "pl": "Kalendarz Zagłady",
       "kr_sha256": "d10b53aad087a34c1e56593081a3d2c627e9c58019a7082c9d3fd21ac14d1584",
-      "en_sha256": "3ef09022a1eb2568ccf84ec00ce2d3a41c5b8ef45976cce882e44b48e85cbefa",
-      "origin": "ai"
+      "en_sha256": "3ef09022a1eb2568ccf84ec00ce2d3a41c5b8ef45976cce882e44b48e85cbefa"
     },
     "dataList[id=87123].desc": {
       "pl": "Główne Ciało",
@@ -2193,8 +2105,7 @@
     "dataList[id=87123].name": {
       "pl": "Kalendarz Zagłady",
       "kr_sha256": "d10b53aad087a34c1e56593081a3d2c627e9c58019a7082c9d3fd21ac14d1584",
-      "en_sha256": "3ef09022a1eb2568ccf84ec00ce2d3a41c5b8ef45976cce882e44b48e85cbefa",
-      "origin": "ai"
+      "en_sha256": "3ef09022a1eb2568ccf84ec00ce2d3a41c5b8ef45976cce882e44b48e85cbefa"
     },
     "dataList[id=87124].desc": {
       "pl": "Główne Ciało",
@@ -2205,8 +2116,7 @@
     "dataList[id=87124].name": {
       "pl": "Kalendarz Zagłady",
       "kr_sha256": "d10b53aad087a34c1e56593081a3d2c627e9c58019a7082c9d3fd21ac14d1584",
-      "en_sha256": "3ef09022a1eb2568ccf84ec00ce2d3a41c5b8ef45976cce882e44b48e85cbefa",
-      "origin": "ai"
+      "en_sha256": "3ef09022a1eb2568ccf84ec00ce2d3a41c5b8ef45976cce882e44b48e85cbefa"
     },
     "dataList[id=8712].clue": {
       "pl": "Poszlaka",
@@ -2217,8 +2127,7 @@
     "dataList[id=8712].name": {
       "pl": "Kalendarz Zagłady",
       "kr_sha256": "d10b53aad087a34c1e56593081a3d2c627e9c58019a7082c9d3fd21ac14d1584",
-      "en_sha256": "3ef09022a1eb2568ccf84ec00ce2d3a41c5b8ef45976cce882e44b48e85cbefa",
-      "origin": "ai"
+      "en_sha256": "3ef09022a1eb2568ccf84ec00ce2d3a41c5b8ef45976cce882e44b48e85cbefa"
     },
     "dataList[id=8712].storyList[level=0].story": {
       "pl": "Rozkazano mi opisać fakty o tym w szczegółach.\nWięc obserwowałem.\nUmieszczona na drewnianym cokole, który zdawał się być utkany z włókien mięśni, była wielka kamienna płyta.\nGdy się do niej przybliżyłem, jej przedziały cegieł zaczęły szczęknąć.\nPochwycony ciekawością usiłowałem stanąć bliżej, by przyjrzeć się dokładniej...\nNiestety, moi koledzy stanowczo mnie zniechęcili, więc odwróciłem się.\nJedno mogę rzec z pewnością: to był najpewniej służący do przepowiadania jakiejś daty przyrząd, sądząc z wielu liter wyrytych na cegłach.\nTyle mam do podania.\n→ Tamte litery są z języka starożytnego. Jeśli wizerunek Yi Sanga jest trafny, ta kamienna płyta jest niemal na pewno kalendarzem.",
@@ -2247,8 +2156,7 @@
     "dataList[id=8713].name": {
       "pl": "Kalendarz Zagłady-A",
       "kr_sha256": "797282bf751322bccb9283c905109d7fe60ac84fe059cd9abf140a40187a05d9",
-      "en_sha256": "1b38315a688a709cb4251e4e7af859637ef3bd49591e9a552f9bd3cbf6adc851",
-      "origin": "ai"
+      "en_sha256": "1b38315a688a709cb4251e4e7af859637ef3bd49591e9a552f9bd3cbf6adc851"
     },
     "dataList[id=8713].storyList[level=0].story": {
       "pl": "Odnotowuję informacje zdobyte podczas spotkania z istotą.\n<Regulamin Firmy> artykuł 11, akapit 2 stanowi, że mam ją kategoryzować jako anomalię.\n<Regulamin Firmy> artykuł 11, akapit 2, dodatek 3 stanowi, że mam ją kategoryzować jako podległą istotę anomalii kamiennej płyty.\nNosiła maskę przypominającą prymitywny hełm nurka. Zdawała się być wykonana z kamienia o wysokiej twardości, jej zewnętrze dobrze wypolerowane.\nKorekta: raczej niż wypolerowana, zdaje się mieć „taką urobioną”. Nie byłem w stanie wykryć żadnych znaków sztucznej obróbki.\nJej ciało przypominało włókna mięśniowe. Brak skóry lub innej powierzchni ochronnej czyni ją wysoce kruchą, ale duża liczba tych istot ma być trudniejsza do opanowania.\nKończę sprawozdanie.\nNastępnym razem sprawozdam ustalenia z bezpośredniego starcia.",
@@ -2277,8 +2185,7 @@
     "dataList[id=8714].name": {
       "pl": "Kalendarz Zagłady-A",
       "kr_sha256": "797282bf751322bccb9283c905109d7fe60ac84fe059cd9abf140a40187a05d9",
-      "en_sha256": "1b38315a688a709cb4251e4e7af859637ef3bd49591e9a552f9bd3cbf6adc851",
-      "origin": "ai"
+      "en_sha256": "1b38315a688a709cb4251e4e7af859637ef3bd49591e9a552f9bd3cbf6adc851"
     },
     "dataList[id=8714].storyList[level=0].story": {
       "pl": "Odnotowuję informacje zdobyte podczas spotkania z istotą.\n<Regulamin Firmy> artykuł 11, akapit 2 stanowi, że mam ją kategoryzować jako anomalię.\n<Regulamin Firmy> artykuł 11, akapit 2, dodatek 3 stanowi, że mam ją kategoryzować jako podległą istotę anomalii kamiennej płyty.\nNosiła maskę przypominającą prymitywny hełm nurka. Zdawała się być wykonana z kamienia o wysokiej twardości, jej zewnętrze dobrze wypolerowane.\nKorekta: raczej niż wypolerowana, zdaje się mieć „taką urobioną”. Nie byłem w stanie wykryć żadnych znaków sztucznej obróbki.\nJej ciało przypominało włókna mięśniowe. Brak skóry lub innej powierzchni ochronnej czyni ją wysoce kruchą, ale duża liczba tych istot ma być trudniejsza do opanowania.\nKończę sprawozdanie.\nNastępnym razem sprawozdam ustalenia z bezpośredniego starcia.",
@@ -2307,8 +2214,7 @@
     "dataList[id=8721].name": {
       "pl": "Jabłko Hebanowej Królowej",
       "kr_sha256": "ba94253f4f280d8854d192cb51107be098bd162570012f910286c47aec113941",
-      "en_sha256": "f4125dba9909fd88b6d69ec5e5052524e8cd01b6e9482330a8a453734598b0e0",
-      "origin": "ai"
+      "en_sha256": "f4125dba9909fd88b6d69ec5e5052524e8cd01b6e9482330a8a453734598b0e0"
     },
     "dataList[id=8721].storyList[level=0].story": {
       "pl": "Odnotowuję informacje zdobyte podczas spotkania z istotą.\nZgodnie z <Regulaminem Firmy>, artykuł 11, akapit 2 stanowi, że mam ją kategoryzować jako anomalię.\nGdy po raz pierwszy stanęli z nią twarzą w twarz Grzesznicy, anomalia nie wykazywała oznak wrogości. Zamiast tego inicjowała bezpośrednią komunikację przez psychikę.\nZe wszystkich języków, które znam, anomalia zdawała się używać mojego najczęściej używanego. Nie widziałem w ruchu żadnych organów dźwiękotwórczych, jak usta czy struny głosowe.\n„Przynieście Śnieżną Biel.” To powiedziała anomalia. Sprawozdanie o dawnej L Corp., które analizowałem po zerwaniu kontaktu, sugeruje, że ma ona połączenie z F-04-42.\nDodatkowo odkryłem zwłoki zdające się należeć do personelu, który przybył tu przed nami w celu wstępnego dochodzenia. Ich ID potwierdziło, że pochodzili z departamentu Planowania Operacji, więc odzyskaliśmy szczątki i opuściliśmy scenę, zanim mogła wybuchnąć walka.\nKończę sprawozdanie.",
@@ -2335,10 +2241,9 @@
       "origin": "ai"
     },
     "dataList[id=8722].name": {
-      "pl": "Bezgłowy Ichtis",
+      "pl": "Bezgłowa Ryba",
       "kr_sha256": "b4f6872f9cd092e6b1d3a3099cd7b873be9d5292431fea651a91b11291e45047",
-      "en_sha256": "a8fa217d2974000b703cfab2e142f009e2d799d6a9abebdbbc2d292307c9f24b",
-      "origin": "ai"
+      "en_sha256": "a8fa217d2974000b703cfab2e142f009e2d799d6a9abebdbbc2d292307c9f24b"
     },
     "dataList[id=8722].storyList[level=0].story": {
       "pl": "Ma wygląd ryby.\n-Jej głowa została odcięta.\n-Powierzchnia cięcia jest czysta; zdaje się być dokonana jednostronnym ostrzem, takim jak nóż czy kosa.\n-Przejawia ruch mimo braku głowy. Świadom jestem tego, że to, czy anomalia ma nietkniętą głowę, jest zupełnie nieistotne dla jej zdolności do przejawiania aktywności, lecz odnotuję to tak czy inaczej.\n-Nadmuchany worek widoczny w okolicy klatki piersiowej. Nie zdołałem dokonać jasnej obserwacji.\n-Nowe odkrycia odnotuję w przyszłym sprawozdaniu.",
@@ -2359,10 +2264,9 @@
       "origin": "ai"
     },
     "dataList[id=8723].name": {
-      "pl": "Złociste Jabłko",
+      "pl": "Złote Jabłko",
       "kr_sha256": "b7f91ea7d70ed1e9516e77accae682818a73d313c516ce1db6c1d770dbe6fb45",
-      "en_sha256": "d7270ab860ace8e552323e951cde67f70e16d4b9018f64b8393aa01692c2016f",
-      "origin": "ai"
+      "en_sha256": "d7270ab860ace8e552323e951cde67f70e16d4b9018f64b8393aa01692c2016f"
     },
     "dataList[id=8723].storyList[level=0].story": {
       "pl": "Ostatni raz pisałem dziennik obserwacji, gdy byłem dzieckiem, więc nie jestem pewien, czy dam radę, ale...\nChyba rozkazy są rozkazami.\nNo, ehh... Zacząć od opisu jego wyglądu?\nHm, dobrze. To było jabłko.\nOgromne, groteskowe jabłko z kończynami.\nOsobiście mówiąc, czy to nie przeraża was, gdy produkt spożywczy robi się cały masywny albo zaczyna chodzić sam? Czy tylko ja tak mam?\nZszedłem z tematu. Tak czy inaczej, tamto jabłko było złote. Zdecydowanie nie coś z przeciętnego sadu. Mmm, dobrze. To to, co się mianuje anomalią, co?\nNo więc tak, ta anomalijna jabłkarska szła sobie dumnie sama.\nWięc ja... Narastała we mnie rosnąca ochota, by posiekać to jabłko. Było to prawie magnetyczne. Trudno wyjaśnić.\n...Cóż, nie znajdziecie wielu ludzi, którzy nienawidzą jabłek tak jak ja. Chyba to kwestia mojej niezwykłej przeszłości.\nPostanowiliśmy cofnąć się na razie, bo mieliśmy zbyt mało wywiadu, by próbować walczyć.\nPewnie weźmiemy się do tego w pewnym momencie, więc zapiszę więcej, gdy ten czas nadejdzie.\n→ Jak nieuporządkowane. Czy twoje sprawozdania były równie żałosne podczas służby wojskowej?\n→ Vergilius rozkazał nam pisać te jakkolwiek chcemy. Dante też się z tym zgadzał.\n→ …Jeśli Kierownik jest z tym w porządku, nie będę protestował.\n→ [Na papierze pozostaje oparzenie papierosowe.] S.P.C.\n→ Serio, jakie to drobne zażalenie.",
@@ -2391,8 +2295,7 @@
     "dataList[id=8724].name": {
       "pl": "Fałszywe Jabłko",
       "kr_sha256": "e35a677c1a700fc49b6eb2d6e46c910cb5d881708ee5fd3b7a97eb8ac8368e39",
-      "en_sha256": "dfc65a6ba5ac6d3378013c7e657ba2739c7a5ccaa541c7a5106917f573eb250e",
-      "origin": "ai"
+      "en_sha256": "dfc65a6ba5ac6d3378013c7e657ba2739c7a5ccaa541c7a5106917f573eb250e"
     },
     "dataList[id=8724].storyList[level=0].story": {
       "pl": "Ostatni raz pisałem dziennik obserwacji, gdy byłem dzieckiem, więc nie jestem pewien, czy dam radę, ale...\nChyba rozkazy są rozkazami.\nNo, ehh... Zacząć od opisu jego wyglądu?\nHm, dobrze. To było jabłko.\nOgromne, groteskowe jabłko z kończynami.\nOsobiście mówiąc, czy to nie przeraża was, gdy produkt spożywczy robi się cały masywny albo zaczyna chodzić sam? Czy tylko ja tak mam?\nZszedłem z tematu. Tak czy inaczej, tamto jabłko było złote. Zdecydowanie nie coś z przeciętnego sadu. Mmm, dobrze. To to, co się mianuje anomalią, co?\nNo więc tak, ta anomalijna jabłkarska szła sobie dumnie sama.\nWięc ja... Narastała we mnie rosnąca ochota, by posiekać to jabłko. Było to prawie magnetyczne. Trudno wyjaśnić.\n...Cóż, nie znajdziecie wielu ludzi, którzy nienawidzą jabłek tak jak ja. Chyba to kwestia mojej niezwykłej przeszłości.\nPostanowiliśmy cofnąć się na razie, bo mieliśmy zbyt mało wywiadu, by próbować walczyć.\nPewnie weźmiemy się do tego w pewnym momencie, więc zapiszę więcej, gdy ten czas nadejdzie.\n→ Jak nieuporządkowane. Czy twoje sprawozdania były równie żałosne podczas służby wojskowej?\n→ Vergilius rozkazał nam pisać te jakkolwiek chcemy. Dante też się z tym zgadzał.\n→ …Jeśli Kierownik jest z tym w porządku, nie będę protestował.\n→ [Na papierze pozostaje oparzenie papierosowe.] S.P.C.\n→ Serio, jakie to drobne zażalenie.",
@@ -2419,10 +2322,9 @@
       "origin": "ai"
     },
     "dataList[id=8725].name": {
-      "pl": "Pies Stróżujący Zaułków",
+      "pl": "Zaułkowy Pies Stróżujący",
       "kr_sha256": "c4f0cb1fa9dbfc6198496adb1e4756fc86484268658a0eeaf69b070e3b2760b3",
-      "en_sha256": "c80a0ef10c8fb477b5ac1b5cfe46e25ae2119d761a3158d3a93536388b64ce7a",
-      "origin": "ai"
+      "en_sha256": "c80a0ef10c8fb477b5ac1b5cfe46e25ae2119d761a3158d3a93536388b64ce7a"
     },
     "dataList[id=8725].storyList[level=0].story": {
       "pl": "Opiszę moje wrażenia ze starcia z tym.\nMa wygląd trzech ciemno umaszczonych wilków zszytych razem w delikatnej operacji. Nie, być może było ich więcej, gdyż posiadała więcej niż trzy pyski.\nNa wierzchu psich łbów była postać osoby, zwęglonej ponad rozpoznanie. Choć spalenie tamtego stopnia normalnie zredukowałoby taką postać do popiołów, jej forma była stała jak się da, jej mięśnie nawet przejawiały ruch.\nDodatkowo stos drewnianych słupów telefonicznych jest wbity w ciała wilków, jak kołki w więźnia. Zdają się periodycznie wydobywać elektryczność, lecz nie mogłem pojąć, jakimi środkami zdołają to uczynić.\nTyle mam do podania.",
@@ -2449,10 +2351,9 @@
       "origin": "ai"
     },
     "dataList[id=8726].name": {
-      "pl": "Silniejszy? Naprawdę?",
+      "pl": "Silniejszy? Serio?",
       "kr_sha256": "9f581e6f08cd9dcf8791f779d56642ce7132397a8734885640a595d628a9cd6a",
-      "en_sha256": "012967a0ed969c93ead43a531c26aa592736a28d187349729da2d2fa7912a4e2",
-      "origin": "ai"
+      "en_sha256": "012967a0ed969c93ead43a531c26aa592736a28d187349729da2d2fa7912a4e2"
     },
     "dataList[id=8726].storyList[level=0].story": {
       "pl": "Garść łajdaków wyszła z tamtego kontenera.\nNoszą cynowe puszki na głowach, torsy z jakiegoś plastiku...\nTrudno wyjaśnić. To było tak, jakby ktoś arbitralnie poskładał kawałki losowych zabawek.\nOprócz niepasujących kolorów, niektóre po prostu nie miały ram, by zakryć mechanizmy.\nNie były to wszystkie maszyny, także.\nMiędzy częściami widziałem kawałki ciała i wyschłą krew...\nCo do diabła się dzieje wewnątrz tamtej skrzyni?\n→ Umm... Może to rodzaj automatycznego urządzenia do zabiegów protetycznych? Firma, którą mój ojciec rozważał kupno, była… N-Nieważne. Zapomnijcie, że coś powiedziałem.\n→ Anomalie nie są rzeczywistymi urządzeniami. Odradzam prób wiązania ich z istniejącymi rzeczami.",
@@ -2479,10 +2380,9 @@
       "origin": "ai"
     },
     "dataList[id=8727].name": {
-      "pl": "Silniejszy? Naprawdę?",
+      "pl": "Silniejszy? Serio?",
       "kr_sha256": "9f581e6f08cd9dcf8791f779d56642ce7132397a8734885640a595d628a9cd6a",
-      "en_sha256": "012967a0ed969c93ead43a531c26aa592736a28d187349729da2d2fa7912a4e2",
-      "origin": "ai"
+      "en_sha256": "012967a0ed969c93ead43a531c26aa592736a28d187349729da2d2fa7912a4e2"
     },
     "dataList[id=8727].storyList[level=0].story": {
       "pl": "Garść łajdaków wyszła z tamtego kontenera.\nNoszą cynowe puszki na głowach, torsy z jakiegoś plastiku...\nTrudno wyjaśnić. To było tak, jakby ktoś arbitralnie poskładał kawałki losowych zabawek.\nOprócz niepasujących kolorów, niektóre po prostu nie miały ram, by zakryć mechanizmy.\nNie były to wszystkie maszyny, także.\nMiędzy częściami widziałem kawałki ciała i wyschłą krew...\nCo do diabła się dzieje wewnątrz tamtej skrzyni?\n→ Umm... Może to rodzaj automatycznego urządzenia do zabiegów protetycznych? Firma, którą mój ojciec rozważał kupno, była… N-Nieważne. Zapomnijcie, że coś powiedziałem.\n→ Anomalie nie są rzeczywistymi urządzeniami. Odradzam prób wiązania ich z istniejącymi rzeczami.",
@@ -2509,10 +2409,9 @@
       "origin": "ai"
     },
     "dataList[id=8728].name": {
-      "pl": "Silniejszy? Naprawdę?",
+      "pl": "Silniejszy? Serio?",
       "kr_sha256": "9f581e6f08cd9dcf8791f779d56642ce7132397a8734885640a595d628a9cd6a",
-      "en_sha256": "012967a0ed969c93ead43a531c26aa592736a28d187349729da2d2fa7912a4e2",
-      "origin": "ai"
+      "en_sha256": "012967a0ed969c93ead43a531c26aa592736a28d187349729da2d2fa7912a4e2"
     },
     "dataList[id=8728].storyList[level=0].story": {
       "pl": "Garść łajdaków wyszła z tamtego kontenera.\nNoszą cynowe puszki na głowach, torsy z jakiegoś plastiku...\nTrudno wyjaśnić. To było tak, jakby ktoś arbitralnie poskładał kawałki losowych zabawek.\nOprócz niepasujących kolorów, niektóre po prostu nie miały ram, by zakryć mechanizmy.\nNie były to wszystkie maszyny, także.\nMiędzy częściami widziałem kawałki ciała i wyschłą krew...\nCo do diabła się dzieje wewnątrz tamtej skrzyni?\n→ Umm... Może to rodzaj automatycznego urządzenia do zabiegów protetycznych? Firma, którą mój ojciec rozważał kupno, była… N-Nieważne. Zapomnijcie, że coś powiedziałem.\n→ Anomalie nie są rzeczywistymi urządzeniami. Odradzam prób wiązania ich z istniejącymi rzeczami.",
@@ -2539,10 +2438,9 @@
       "origin": "ai"
     },
     "dataList[id=8729].name": {
-      "pl": "Różowe Buciki-A",
+      "pl": "Czerwone Trzewiki-A",
       "kr_sha256": "e557abb0e19bb6ff70926c8bea4708f2dcb2f3b6497886b1f5a8a594326265ef",
-      "en_sha256": "15980ddb4f55ab1a1f0e43e76e0c3f6bc9c7412bb3ee9d86ed617c7df3f4a448",
-      "origin": "ai"
+      "en_sha256": "15980ddb4f55ab1a1f0e43e76e0c3f6bc9c7412bb3ee9d86ed617c7df3f4a448"
     },
     "dataList[id=8729].storyList[level=0].story": {
       "pl": "Hmm... Pisanie jest dość mozolną pracą.\nO, ale przypuszczam, że nie jest złym pomysłem zapisywanie moich doświadczeń. Nienawidziłem, gdy mój dziadek gromił i namawiał mnie do prowadzenia pamiętnika, ale teraz nie jestem tak przeciwny tej myśli.\nWięc mam opisać wygląd tamtej anomalii, prawda?\nNajpierw... Jej oczy były rozogniskowane. Też śliniła się z ust.\nCoś z kolorem oczu i śliny było też nie tak. Były wszystkie różowe, takie same jak wstążka owinięta wokół ciała.\nO, skoro mowa o wstążkach, czy nie ma uderzającego podobieństwa do jedwabiu?\nChyba nasza rodzina trzymała podobny kolor tkaniny. Choć nie był to najluksusowszy... Hm, i tak przypuszczam, że jest wartościowa sama w sobie.\nDokładnie, to jest to! Używaliśmy czegoś takiego do dekoracji na urodziny naszego młodszego rodzeństwa!",
@@ -2563,10 +2461,9 @@
       "origin": "ai"
     },
     "dataList[id=8730].name": {
-      "pl": "Różowe Buciki-A",
+      "pl": "Czerwone Trzewiki-A",
       "kr_sha256": "e557abb0e19bb6ff70926c8bea4708f2dcb2f3b6497886b1f5a8a594326265ef",
-      "en_sha256": "15980ddb4f55ab1a1f0e43e76e0c3f6bc9c7412bb3ee9d86ed617c7df3f4a448",
-      "origin": "ai"
+      "en_sha256": "15980ddb4f55ab1a1f0e43e76e0c3f6bc9c7412bb3ee9d86ed617c7df3f4a448"
     },
     "dataList[id=8730].storyList[level=0].story": {
       "pl": "Hmm... Pisanie jest dość mozolną pracą.\nO, ale przypuszczam, że nie jest złym pomysłem zapisywanie moich doświadczeń. Nienawidziłem, gdy mój dziadek gromił i namawiał mnie do prowadzenia pamiętnika, ale teraz nie jestem tak przeciwny tej myśli.\nWięc mam opisać wygląd tamtej anomalii, prawda?\nNajpierw... Jej oczy były rozogniskowane. Też śliniła się z ust.\nCoś z kolorem oczu i śliny było też nie tak. Były wszystkie różowe, takie same jak wstążka owinięta wokół ciała.\nO, skoro mowa o wstążkach, czy nie ma uderzającego podobieństwa do jedwabiu?\nChyba nasza rodzina trzymała podobny kolor tkaniny. Choć nie był to najluksusowszy... Hm, i tak przypuszczam, że jest wartościowa sama w sobie.\nDokładnie, to jest to! Używaliśmy czegoś takiego do dekoracji na urodziny naszego młodszego rodzeństwa!",
@@ -2587,10 +2484,9 @@
       "origin": "ai"
     },
     "dataList[id=8731].name": {
-      "pl": "Chcesz oberwać? Mocno?",
+      "pl": "Chcesz oberwać? Boleśnie?",
       "kr_sha256": "3c1e371850d6a8d1196513697733e52bee6a7027f1eacbd43549213a832bd395",
-      "en_sha256": "b8f1af451626169eb310f17b346c6ef536ce91eb00d2af56c951515d60a1998f",
-      "origin": "ai"
+      "en_sha256": "b8f1af451626169eb310f17b346c6ef536ce91eb00d2af56c951515d60a1998f"
     },
     "dataList[id=8731].storyList[level=0].story": {
       "pl": "-Zbudowane z maszynerii, cyny, plastiku, stali i obwodów.\n-Czerwone lub różowe wstążki są nawinięte wokół ciała.\n-Para różowych butów jest noszona na częściach uznawanych za stopy.\n-Stopy zdają się zostać forsownie wciśnięte w różowe buty.\n-Odmienności zaobserwowano w kolorze i kierunku źrenic u wszystkich istot.\n-Nowe odkrycia odnotuję w przyszłym sprawozdaniu.\n→ Cholera, to jest strasznie suche.",
@@ -2619,8 +2515,7 @@
     "dataList[id=87322].name": {
       "pl": "Kalendarz Zagłady",
       "kr_sha256": "d10b53aad087a34c1e56593081a3d2c627e9c58019a7082c9d3fd21ac14d1584",
-      "en_sha256": "3ef09022a1eb2568ccf84ec00ce2d3a41c5b8ef45976cce882e44b48e85cbefa",
-      "origin": "ai"
+      "en_sha256": "3ef09022a1eb2568ccf84ec00ce2d3a41c5b8ef45976cce882e44b48e85cbefa"
     },
     "dataList[id=87323].desc": {
       "pl": "Główne Ciało",
@@ -2631,8 +2526,7 @@
     "dataList[id=87323].name": {
       "pl": "Kalendarz Zagłady",
       "kr_sha256": "d10b53aad087a34c1e56593081a3d2c627e9c58019a7082c9d3fd21ac14d1584",
-      "en_sha256": "3ef09022a1eb2568ccf84ec00ce2d3a41c5b8ef45976cce882e44b48e85cbefa",
-      "origin": "ai"
+      "en_sha256": "3ef09022a1eb2568ccf84ec00ce2d3a41c5b8ef45976cce882e44b48e85cbefa"
     },
     "dataList[id=87324].desc": {
       "pl": "Główne Ciało",
@@ -2643,8 +2537,7 @@
     "dataList[id=87324].name": {
       "pl": "Kalendarz Zagłady",
       "kr_sha256": "d10b53aad087a34c1e56593081a3d2c627e9c58019a7082c9d3fd21ac14d1584",
-      "en_sha256": "3ef09022a1eb2568ccf84ec00ce2d3a41c5b8ef45976cce882e44b48e85cbefa",
-      "origin": "ai"
+      "en_sha256": "3ef09022a1eb2568ccf84ec00ce2d3a41c5b8ef45976cce882e44b48e85cbefa"
     },
     "dataList[id=8732].clue": {
       "pl": "Poszlaka",
@@ -2655,8 +2548,7 @@
     "dataList[id=8732].name": {
       "pl": "Kalendarz Zagłady",
       "kr_sha256": "d10b53aad087a34c1e56593081a3d2c627e9c58019a7082c9d3fd21ac14d1584",
-      "en_sha256": "3ef09022a1eb2568ccf84ec00ce2d3a41c5b8ef45976cce882e44b48e85cbefa",
-      "origin": "ai"
+      "en_sha256": "3ef09022a1eb2568ccf84ec00ce2d3a41c5b8ef45976cce882e44b48e85cbefa"
     },
     "dataList[id=8732].storyList[level=0].story": {
       "pl": "Rozkazano mi opisać fakty o tym w szczegółach.\nWięc obserwowałem.\nUmieszczona na drewnianym cokole, który zdawał się być utkany z włókien mięśni, była wielka kamienna płyta.\nGdy się do niej przybliżyłem, jej przedziały cegieł zaczęły szczęknąć.\nPochwycony ciekawością usiłowałem stanąć bliżej, by przyjrzeć się dokładniej...\nNiestety, moi koledzy stanowczo mnie zniechęcili, więc odwróciłem się.\nJedno mogę rzec z pewnością: to był najpewniej służący do przepowiadania jakiejś daty przyrząd, sądząc z wielu liter wyrytych na cegłach.\nTyle mam do podania.\n→ Tamte litery są z języka starożytnego. Jeśli wizerunek Yi Sanga jest trafny, ta kamienna płyta jest niemal na pewno kalendarzem.",
@@ -2685,8 +2577,7 @@
     "dataList[id=8733].name": {
       "pl": "Kalendarz Zagłady-A",
       "kr_sha256": "797282bf751322bccb9283c905109d7fe60ac84fe059cd9abf140a40187a05d9",
-      "en_sha256": "1b38315a688a709cb4251e4e7af859637ef3bd49591e9a552f9bd3cbf6adc851",
-      "origin": "ai"
+      "en_sha256": "1b38315a688a709cb4251e4e7af859637ef3bd49591e9a552f9bd3cbf6adc851"
     },
     "dataList[id=8733].storyList[level=0].story": {
       "pl": "Odnotowuję informacje zdobyte podczas spotkania z istotą.\n<Regulamin Firmy> artykuł 11, akapit 2 stanowi, że mam ją kategoryzować jako anomalię.\n<Regulamin Firmy> artykuł 11, akapit 2, dodatek 3 stanowi, że mam ją kategoryzować jako podległą istotę anomalii kamiennej płyty.\nNosiła maskę przypominającą prymitywny hełm nurka. Zdawała się być wykonana z kamienia o wysokiej twardości, jej zewnętrze dobrze wypolerowane.\nKorekta: raczej niż wypolerowana, zdaje się mieć „taką urobioną”. Nie byłem w stanie wykryć żadnych znaków sztucznej obróbki.\nJej ciało przypominało włókna mięśniowe. Brak skóry lub innej powierzchni ochronnej czyni ją wysoce kruchą, ale duża liczba tych istot ma być trudniejsza do opanowania.\nKończę sprawozdanie.\nNastępnym razem sprawozdam ustalenia z bezpośredniego starcia.",
@@ -2715,8 +2606,7 @@
     "dataList[id=8734].name": {
       "pl": "Kalendarz Zagłady-A",
       "kr_sha256": "797282bf751322bccb9283c905109d7fe60ac84fe059cd9abf140a40187a05d9",
-      "en_sha256": "1b38315a688a709cb4251e4e7af859637ef3bd49591e9a552f9bd3cbf6adc851",
-      "origin": "ai"
+      "en_sha256": "1b38315a688a709cb4251e4e7af859637ef3bd49591e9a552f9bd3cbf6adc851"
     },
     "dataList[id=8734].storyList[level=0].story": {
       "pl": "Odnotowuję informacje zdobyte podczas spotkania z istotą.\n<Regulamin Firmy> artykuł 11, akapit 2 stanowi, że mam ją kategoryzować jako anomalię.\n<Regulamin Firmy> artykuł 11, akapit 2, dodatek 3 stanowi, że mam ją kategoryzować jako podległą istotę anomalii kamiennej płyty.\nNosiła maskę przypominającą prymitywny hełm nurka. Zdawała się być wykonana z kamienia o wysokiej twardości, jej zewnętrze dobrze wypolerowane.\nKorekta: raczej niż wypolerowana, zdaje się mieć „taką urobioną”. Nie byłem w stanie wykryć żadnych znaków sztucznej obróbki.\nJej ciało przypominało włókna mięśniowe. Brak skóry lub innej powierzchni ochronnej czyni ją wysoce kruchą, ale duża liczba tych istot ma być trudniejsza do opanowania.\nKończę sprawozdanie.\nNastępnym razem sprawozdam ustalenia z bezpośredniego starcia.",

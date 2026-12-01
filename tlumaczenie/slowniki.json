@@ -169,12 +169,12 @@
         "en_sha256": "a8d5f19555ad0bd2be4274f16f1301b15dc2ee845ddcdade3130106a8e3077bb"
       },
       "보살 치킨": {
-        "pl": "Bodhisattva Chicken",
+        "pl": "Bodhisattwa Chicken",
         "kr_sha256": "186c9db036c2829c81840e9d94f53d78a6b4d21a523f5d42070ac1498fdaf8d1",
         "en_sha256": "fefeac81c68a946d4e7e1394ab703696a3165c059349ce28fc525c186b5847f7"
       },
       "보살 치킨 앞": {
-        "pl": "Przed Bodhisattva Chicken",
+        "pl": "Przed Bodhisattwa Chicken",
         "kr_sha256": "ec3f245e221fb07a1adc47cd4b362d692281d5a96a2e5a6d52945422db423953",
         "en_sha256": "fefeac81c68a946d4e7e1394ab703696a3165c059349ce28fc525c186b5847f7"
       },
@@ -346,7 +346,7 @@
         "en_sha256": "2ebe3cc79d3bb76a9af917739e6ef3ca5377d0dd8b4719f9eadfffed9284efc2"
       },
       "경쾌한 마리아치 조직원": {
-        "pl": "Mariachi Vivaz",
+        "pl": "Żwawy mariachi",
         "kr_sha256": "7dda120c0abfb389b5c15a9558ad92884990574329e2f526c5b049a4a54ad9bb",
         "en_sha256": "2b894c36c23a0485848e4ae9f69c0295a9bb18afa36204a0385a5542a2f5f7d6"
       },
@@ -476,7 +476,7 @@
         "en_sha256": "e449e72b3014d1b6ab496b37e0d75809028066486a9cf88c7b7a4636a88e568c"
       },
       "보살 치킨 사장": {
-        "pl": "Właściciel Bodhisattva Chicken",
+        "pl": "Właściciel Bodhisattwa Chicken",
         "kr_sha256": "5e8e4f5e88d2eb1d14cae297fc0666198fbe97c8727829072ae64bb77e44e642",
         "en_sha256": "0bccc4f2b0e40467affc92601c062e09e75efead9260ebebe6fb6cc839ff2304"
       },
@@ -751,7 +751,7 @@
         "en_sha256": "b6afc6738b24a4997d33ce84a54ed2644980049778979b2f58e6796c8620fb8a"
       },
       "흥겨운 마리아치 조직원": {
-        "pl": "Mariachi Alegre",
+        "pl": "Wesoły mariachi",
         "kr_sha256": "d94e77770ed5db285ae13154d2538ba4fb86c853c6d1c35ece7e0dcc7eefce32",
         "en_sha256": "2ef6d87593768625ed7443c4831870af7f5f90dee9ef8564e2b9ba9ead4ba741"
       },
@@ -913,7 +913,7 @@
         "en_sha256": "fe9a818508a1fcc0d8ff1e47a0eaaffafb8961de4532a096c6616b5c2a64e52d"
       },
       "보살 치킨": {
-        "pl": "Bodhisattva Chicken",
+        "pl": "Bodhisattwa Chicken",
         "kr_sha256": "186c9db036c2829c81840e9d94f53d78a6b4d21a523f5d42070ac1498fdaf8d1",
         "en_sha256": "fefeac81c68a946d4e7e1394ab703696a3165c059349ce28fc525c186b5847f7"
       },

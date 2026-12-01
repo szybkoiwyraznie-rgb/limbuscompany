@@ -13,10 +13,9 @@
       "origin": "ai"
     },
     "dataList[id=40000701].name": {
-      "pl": "Ostateczność",
+      "pl": "Ostatnia deska ratunku",
       "kr_sha256": "105749bcf740713db2605f44e783d2ea1319eaafaf93544c16def4422aa8cff2",
-      "en_sha256": "fbfbe56404490aab077b84ad38a2324518a4dc849ae66d505fba3c01ed66f9d1",
-      "origin": "ai"
+      "en_sha256": "fbfbe56404490aab077b84ad38a2324518a4dc849ae66d505fba3c01ed66f9d1"
     },
     "dataList[id=40000702].desc": {
       "pl": "Obrażenia od [Combustion] nie Przełamują tej jednostki i nie obniżają jej HP poniżej 1; ta jednostka nie może zostać unieruchomiona przez efekty zewnętrzne\n\nOtrzymuje -50% obrażeń od [Combustion]",
@@ -27,8 +26,7 @@
     "dataList[id=40000702].name": {
       "pl": "Ognioodporność",
       "kr_sha256": "53a1bb6ffdc6183c7b6f8054ffc211635c789c613ded388e1dbe8ec2f2d82f8b",
-      "en_sha256": "c821b08662be0c50fcd6d521cda24425c101da5922b71fc58386f7ced18dadf5",
-      "origin": "ai"
+      "en_sha256": "c821b08662be0c50fcd6d521cda24425c101da5922b71fc58386f7ced18dadf5"
     },
     "dataList[id=40000703].desc": {
       "pl": "Początek etapu: zyskuje [LvUpFireFly]\n\nPrzy HP niższym niż 70%, przy trafieniu atakiem nakłada 1 [Combustion] na cel i na siebie",
@@ -37,10 +35,9 @@
       "origin": "ai"
     },
     "dataList[id=40000703].name": {
-      "pl": "Wzrost Dostrojenia E.G.O",
+      "pl": "Wzrost dostrojenia E.G.O",
       "kr_sha256": "87ec11f3632539837fa512f9d6ba96def7f38df6037d1c6339ea0e318d471c18",
-      "en_sha256": "0a87812802173559dc36159fd9ba9b7af832501ba7e6a20233d4ac82d8095402",
-      "origin": "ai"
+      "en_sha256": "0a87812802173559dc36159fd9ba9b7af832501ba7e6a20233d4ac82d8095402"
     },
     "dataList[id=40000704].desc": {
       "pl": "Początek tury: zyskuje 1 [AttackUp] za każdego 1 sojusznika w Sprzęcie E.G.O",
@@ -49,10 +46,9 @@
       "origin": "ai"
     },
     "dataList[id=40000704].name": {
-      "pl": "Wzrost Rezonansu E.G.O",
+      "pl": "Wzrost rezonansu E.G.O",
       "kr_sha256": "3bb381c76fd741b4af0aea72081f0aa6759a333353c1c17ed07fb45d208af4c0",
-      "en_sha256": "6c80a90463466e5ec1a3e16df34b6062c2110020cbeeeecbcd4ad5d803075c42",
-      "origin": "ai"
+      "en_sha256": "6c80a90463466e5ec1a3e16df34b6062c2110020cbeeeecbcd4ad5d803075c42"
     },
     "dataList[id=40000705].desc": {
       "pl": "Ta jednostka atakuje w pierwszej kolejności wrogów z najniższym Maks. HP\n\nZabijając wroga obrażeniami od [Combustion] lub Umiejętnością ataku nakładającą [Combustion], odzyskuje 10 SP (maks. 1 raz na turę)",
@@ -61,10 +57,9 @@
       "origin": "ai"
     },
     "dataList[id=40000705].name": {
-      "pl": "Jak Ćma do Płomienia",
+      "pl": "Niczym ćma lecąca do ognia",
       "kr_sha256": "ac221fe63984e3d531836891093f3e144a7460e48bda18940051a9adbc05cb36",
-      "en_sha256": "6c0895287803a0a177afd4a44a788f9cfab56b104e995403195f81d7ef5af6d9",
-      "origin": "ai"
+      "en_sha256": "6c0895287803a0a177afd4a44a788f9cfab56b104e995403195f81d7ef5af6d9"
     },
     "dataList[id=40000706].desc": {
       "pl": "Jeżeli ta jednostka ginie, gdy Hohenheim już nie żyje, walka jest przegrana",
@@ -79,10 +74,9 @@
       "origin": "ai"
     },
     "dataList[id=40000706].name": {
-      "pl": "Utracony Los",
+      "pl": "Utracony los",
       "kr_sha256": "0c3443d129e717d19fcf6ce39ce1c37ce8a9aff67990b36e154f719d3b7d4217",
-      "en_sha256": "5771fa05333ecba358eb5a85f5558522ea4fd7103fde77a70b899ba20f01d591",
-      "origin": "ai"
+      "en_sha256": "5771fa05333ecba358eb5a85f5558522ea4fd7103fde77a70b899ba20f01d591"
     },
     "dataList[id=40000801].desc": {
       "pl": "Początek etapu: zyskuje [LvUpHohenheimBigBird]",
@@ -91,10 +85,9 @@
       "origin": "ai"
     },
     "dataList[id=40000801].name": {
-      "pl": "Nie Można Lekceważyć Dostrojenia E.G.O Centrali i jego Korozji",
+      "pl": "Nie można lekceważyć Korozji od dostrojenia do E.G.O z Centrali",
       "kr_sha256": "80531af29ec9b4ebcdfbd14a12c2f3f0ab8723b6de0d3708fdf954c18a087009",
-      "en_sha256": "787c52b0b29297b1f4c3706ca44458dd81d2cdfbb44978677661b60015eadcbc",
-      "origin": "ai"
+      "en_sha256": "787c52b0b29297b1f4c3706ca44458dd81d2cdfbb44978677661b60015eadcbc"
     },
     "dataList[id=40000802].desc": {
       "pl": "Początek tury: zyskuje 1 [DefenseUp] za każdego 1 sojusznika w Sprzęcie E.G.O",
@@ -109,10 +102,9 @@
       "origin": "ai"
     },
     "dataList[id=40000802].name": {
-      "pl": "Podręcznik Wprawy w Sprzęcie E.G.O",
+      "pl": "Podręcznik obsługi ekwipunku E.G.O",
       "kr_sha256": "6651eb963b86cf98c0f8a716406c70030ffdd51b0a62b1170139eda7c8c01048",
-      "en_sha256": "5033deb3fdaa20a5dc92d7220a863b7394f14e3d7f5b2e2c9a5aa8ba1c8318cd",
-      "origin": "ai"
+      "en_sha256": "5033deb3fdaa20a5dc92d7220a863b7394f14e3d7f5b2e2c9a5aa8ba1c8318cd"
     },
     "dataList[id=40000803].desc": {
       "pl": "Początek tury: jeżeli ta jednostka nie ma [LanternHohenheimBigBird], zyskuje 1 [LanternHohenheimBigBird]\n\n<color=#ff6000><mark=#ff000040><b><u>Koniec tury: przy 20 [LanternHohenheimBigBird] nakłada [DelusionHohenheimBigBird] na wroga, który w następnej turze użyje potężnego ataku</u></b></mark></color>",
@@ -121,10 +113,9 @@
       "origin": "ai"
     },
     "dataList[id=40000803].name": {
-      "pl": "Nie Podążaj Ślepo za Światłem, Gdy Zgubisz się w Czarnym Lesie",
+      "pl": "Zgubiwszy się w Czarnym Lesie, nie podążaj ślepo za światłem",
       "kr_sha256": "8f089ade14c1048978e72dd6b973fa4c1f9c97cba7ca85de158c9697c2725e21",
-      "en_sha256": "d22e04341a5d1a7ecba2247c25f11db2708c2d89db0256a1d65a7f978230ec99",
-      "origin": "ai"
+      "en_sha256": "d22e04341a5d1a7ecba2247c25f11db2708c2d89db0256a1d65a7f978230ec99"
     },
     "dataList[id=40000804].desc": {
       "pl": "Ta jednostka atakuje w pierwszej kolejności wroga z najwyższą Maks. Szybkością\n\nPrzy łańcuchowaniu Umiejętności może przyciągnąć atak wrogów na siebie niezależnie od Szybkości (tylko w walkach skupionych)",
@@ -133,10 +124,9 @@
       "origin": "ai"
     },
     "dataList[id=40000804].name": {
-      "pl": "Olśniewająca Lampa",
+      "pl": "Lamp oczarowania",
       "kr_sha256": "cc3d53e38e0d156502e938375928dc34016cbc8fcf1edde9b89b5c5b51b93642",
-      "en_sha256": "cec73b6454e3704ab1118c6e3fbfbc7e12785898bdf36ba170c62ac120f18dfe",
-      "origin": "ai"
+      "en_sha256": "cec73b6454e3704ab1118c6e3fbfbc7e12785898bdf36ba170c62ac120f18dfe"
     },
     "dataList[id=40000805].desc": {
       "pl": "Początek tury: nakłada w następnej turze na 1 sojusznika (poza nią) z najniższą Szybkością [Agility] w wysokości ([Binding] tej jednostki / 2) (maks. 2, zaokrąglone w dół[TabExplain])\n\nJeżeli ta jednostka ma najniższą Szybkość wśród sojuszników, podstawowe ataki zadają +10% obrażeń\n- przy Szybkości 1 tej jednostki zamiast tego +20% obrażeń",
@@ -145,10 +135,9 @@
       "origin": "ai"
     },
     "dataList[id=40000805].name": {
-      "pl": "Jego Oczy Strzegły Całego Czarnego Lasu",
+      "pl": "Tymi oczami strzegła całego Czarnego Lasu",
       "kr_sha256": "8537dba2d94101d8fe4fc885a4ee09636d3de996edcb62f0bedbbdefc479c1c0",
-      "en_sha256": "d575524ec2becf611b792f5cc291f9e60f9eae1cbcb6e2653f811f080b88aa5d",
-      "origin": "ai"
+      "en_sha256": "d575524ec2becf611b792f5cc291f9e60f9eae1cbcb6e2653f811f080b88aa5d"
     },
     "dataList[id=40000806].desc": {
       "pl": "Jeżeli ta jednostka ginie, gdy Alyssa już nie żyje, walka jest przegrana",
@@ -163,10 +152,9 @@
       "origin": "ai"
     },
     "dataList[id=40000806].name": {
-      "pl": "Utracony Los",
+      "pl": "Utracony los",
       "kr_sha256": "0c3443d129e717d19fcf6ce39ce1c37ce8a9aff67990b36e154f719d3b7d4217",
-      "en_sha256": "5771fa05333ecba358eb5a85f5558522ea4fd7103fde77a70b899ba20f01d591",
-      "origin": "ai"
+      "en_sha256": "5771fa05333ecba358eb5a85f5558522ea4fd7103fde77a70b899ba20f01d591"
     },
     "dataList[id=40000901].desc": {
       "pl": "Początek etapu: zyskuje [YellowHarpoon]\n\nPoczątek tury: jeżeli ta jednostka ma 0+ SP, a Piastun ze Środkowego Palca ma 2 [ReinforcedTattooSpider], zyskuje [YellowHarpoonSin]\n\nPrzy SP niższym niż 0 traci [YellowHarpoonSin]",
@@ -181,10 +169,9 @@
       "origin": "ai"
     },
     "dataList[id=40000901].name": {
-      "pl": "Żółty Harpun (nazwał: Ezra)",
+      "pl": "Żółty Harpun (nazwała: Ezra)",
       "kr_sha256": "6635dac814e908877b8eacd66576a3871cd9a138ab0d54a7873e55b611d6220f",
-      "en_sha256": "5a4c51b7925b957b52a0fb919c565d4958e17eca3583b220452f064306b6bd8c",
-      "origin": "ai"
+      "en_sha256": "5a4c51b7925b957b52a0fb919c565d4958e17eca3583b220452f064306b6bd8c"
     },
     "dataList[id=40000902].desc": {
       "pl": "W turze, w której Moses wyposaża „Inhale Deep the Red Breath”, ta jednostka zyskuje [YellowHarpoonSin] — i już go nie traci",
@@ -195,8 +182,7 @@
     "dataList[id=40000902].name": {
       "pl": "Osa z Biura Detektywistycznego Zniekształceń",
       "kr_sha256": "df77f7f34af41eb5036e5abcbb0d923f8d2fd9ad244f593dbc764bfd84550861",
-      "en_sha256": "3e7ededf4234a855a8c09178a8114244e572fbc269d60093c2fb326104335955",
-      "origin": "ai"
+      "en_sha256": "3e7ededf4234a855a8c09178a8114244e572fbc269d60093c2fb326104335955"
     },
     "dataList[id=40000904].desc": {
       "pl": "Jeżeli ta jednostka ginie, walka jest przegrana",
@@ -211,10 +197,9 @@
       "origin": "ai"
     },
     "dataList[id=40000904].name": {
-      "pl": "Utracony Los",
+      "pl": "Utracony los",
       "kr_sha256": "0c3443d129e717d19fcf6ce39ce1c37ce8a9aff67990b36e154f719d3b7d4217",
-      "en_sha256": "5771fa05333ecba358eb5a85f5558522ea4fd7103fde77a70b899ba20f01d591",
-      "origin": "ai"
+      "en_sha256": "5771fa05333ecba358eb5a85f5558522ea4fd7103fde77a70b899ba20f01d591"
     },
     "dataList[id=40001001].desc": {
       "pl": "Początek etapu: zyskuje [MosesWarPTSD]",
@@ -223,10 +208,9 @@
       "origin": "ai"
     },
     "dataList[id=40001001].name": {
-      "pl": "Głęboka Kontemplacja",
+      "pl": "Głęboka zaduma",
       "kr_sha256": "e1417e8b328ab65ffc018b5252d595fb5d9af06fa6c3fbe1f777ada58f056a3b",
-      "en_sha256": "848efc79cbd18276afb4b69199d46db7d1023888c7c3149341706f6bf7a849bd",
-      "origin": "ai"
+      "en_sha256": "848efc79cbd18276afb4b69199d46db7d1023888c7c3149341706f6bf7a849bd"
     },
     "dataList[id=40001002].desc": {
       "pl": "Gdy Piastun ze Środkowego Palca ma Lævateinn, ta jednostka zyskuje [MosesSin] i każdej tury używa „Inhale Deep the Red Breath”\n\nJeżeli ta jednostka ma [MosesRedBreathCharge], nie przechodzi w Panikę\n\n<color=#ff6000><mark color=#ff000040><b><u>Koniec tury: przy 3 [MosesRedBreathCharge] używa potężnej Umiejętności</u></b></mark></color>",
@@ -241,10 +225,9 @@
       "origin": "ai"
     },
     "dataList[id=40001002].name": {
-      "pl": "Szkarłatny Punkt",
+      "pl": "Szkarłatny punkt",
       "kr_sha256": "5711bfefa7eaa625e67946d34ede9e3e025b232b8fad4dde045f40728575aaed",
-      "en_sha256": "58a8d69aab4a7cba29414fc5f5bba172643f4349c6e859c1c4c0209efd2ea41c",
-      "origin": "ai"
+      "en_sha256": "58a8d69aab4a7cba29414fc5f5bba172643f4349c6e859c1c4c0209efd2ea41c"
     },
     "dataList[id=40001003].desc": {
       "pl": "Jeżeli ta jednostka ginie, walka jest przegrana",
@@ -259,10 +242,9 @@
       "origin": "ai"
     },
     "dataList[id=40001003].name": {
-      "pl": "Utracony Los",
+      "pl": "Utracony los",
       "kr_sha256": "0c3443d129e717d19fcf6ce39ce1c37ce8a9aff67990b36e154f719d3b7d4217",
-      "en_sha256": "5771fa05333ecba358eb5a85f5558522ea4fd7103fde77a70b899ba20f01d591",
-      "origin": "ai"
+      "en_sha256": "5771fa05333ecba358eb5a85f5558522ea4fd7103fde77a70b899ba20f01d591"
     },
     "dataList[id=40001101].desc": {
       "pl": "Początek etapu: zyskuje 1 [DimensionalBagEzraA]\n\nJeżeli ta jednostka użyła aktualnej broni warsztatowej co najmniej 1 raz, w następnej turze wymienia broń warsztatową\n\nLista broni warsztatowej:\n- Rękawice Warsztatu Allas\n- Młot Warsztatu Nester\n- Młot Wiertniczy z Atelier Screw\n- Rękawice Bojowe Warsztatu Namir",
@@ -271,10 +253,9 @@
       "origin": "ai"
     },
     "dataList[id=40001101].name": {
-      "pl": "Torba Wymiarowa [Ezra]",
+      "pl": "Torba wymiarowa [Ezra]",
       "kr_sha256": "2521ab011458119466e922b86670be377ab362006469fc4ccdc5c7150d3a3961",
-      "en_sha256": "bab561663ba855b8b143e57af5ca621cc530670b6e899dc0b8ce574fd9e53c16",
-      "origin": "ai"
+      "en_sha256": "bab561663ba855b8b143e57af5ca621cc530670b6e899dc0b8ce574fd9e53c16"
     },
     "dataList[id=40001102].desc": {
       "pl": "Od tury, w której Moses wyposaża „Inhale Deep the Red Breath”,\nta jednostka używa wyłącznie broni „YuRia Atelier Special Handmade Golden Retriever-Exclusive Axe”\n\nOd tury, w której Moses wyposaża „Inhale Deep the Red Breath”, ta jednostka zyskuje [MiddleFingerEzraSin]",
@@ -289,10 +270,9 @@
       "origin": "ai"
     },
     "dataList[id=40001102].name": {
-      "pl": "Detekty— znaczy, Szefowo Zespołu! Możesz na Nas Liczyć!",
+      "pl": "Detekty- znaczy, liderko! Może pani na nas liczyć!",
       "kr_sha256": "fffa778de4ef826e4be2286eb29efa120f0e08c17f16c392d92a62191041f0e2",
-      "en_sha256": "a36f23e0843e66d6e6cf6369ae7e285b5e1823c72db15bab56ac0f81fe8dcc88",
-      "origin": "ai"
+      "en_sha256": "a36f23e0843e66d6e6cf6369ae7e285b5e1823c72db15bab56ac0f81fe8dcc88"
     },
     "dataList[id=40001104].desc": {
       "pl": "Jeżeli ta jednostka ginie, walka jest przegrana",
@@ -307,10 +287,9 @@
       "origin": "ai"
     },
     "dataList[id=40001104].name": {
-      "pl": "Utracony Los",
+      "pl": "Utracony los",
       "kr_sha256": "0c3443d129e717d19fcf6ce39ce1c37ce8a9aff67990b36e154f719d3b7d4217",
-      "en_sha256": "5771fa05333ecba358eb5a85f5558522ea4fd7103fde77a70b899ba20f01d591",
-      "origin": "ai"
+      "en_sha256": "5771fa05333ecba358eb5a85f5558522ea4fd7103fde77a70b899ba20f01d591"
     },
     "dataList[id=40001201].desc": {
       "pl": "Koniec tury: nakłada 3 [Binding] na wrogów z 50%+ Maks. HP na następną turę\n<color=#ff6000><mark=#ff000040><b><u>Wrogowie, którzy mają użyć Umiejętności ataku na tej jednostce, zyskują 1 [Reduction]</u></b></mark></color>",
@@ -319,10 +298,9 @@
       "origin": "ai"
     },
     "dataList[id=40001201].name": {
-      "pl": "Czerwone Spojrzenie",
+      "pl": "Szkarłatne Spojrzenie",
       "kr_sha256": "39739d74dd388d350cb97d9784b92b0fc0b9470086a39193d9c718185630adef",
-      "en_sha256": "fa336e27323267f1a91043514b671f3038f70b1975a51c9c901b7dab3ef5e650",
-      "origin": "ai"
+      "en_sha256": "fa336e27323267f1a91043514b671f3038f70b1975a51c9c901b7dab3ef5e650"
     },
     "dataList[id=40001202].desc": {
       "pl": "Przy trafieniu Umiejętnością Gladius nakłada 1 [AaCfPcBiv2]",
@@ -333,8 +311,7 @@
     "dataList[id=40001202].name": {
       "pl": "Rozżarzony gladius",
       "kr_sha256": "f9d8afc34ff166b115a68d83ee57d7262e3496d6ef5bbd636b9819991f9e3588",
-      "en_sha256": "e8fbc1e1833104154c376e82695164860a9ca4860075c2426b6f34f0e4e3166e",
-      "origin": "ai"
+      "en_sha256": "e8fbc1e1833104154c376e82695164860a9ca4860075c2426b6f34f0e4e3166e"
     },
     "dataList[id=40001203].desc": {
       "pl": "Przy użyciu Umiejętności: otrzymuje 3% Maks. HP jako stałe obrażenia (nie zabijają tej jednostki)\nPrzy trafieniu Umiejętnością: przywraca HP równe 10% zadanych obrażeń",
@@ -345,8 +322,7 @@
     "dataList[id=40001203].name": {
       "pl": "Krwawe łzy",
       "kr_sha256": "0827d20529a1e131866738015ed38ea9c0617144efba5a40b7c6d85486751ca3",
-      "en_sha256": "7d59a56ec9f17d38f9f15ac23bf3af5b8931805d78ec0a512d3378eb61688f38",
-      "origin": "ai"
+      "en_sha256": "7d59a56ec9f17d38f9f15ac23bf3af5b8931805d78ec0a512d3378eb61688f38"
     },
     "dataList[id=40001204].desc": {
       "pl": "W każdej turze wszyscy sojusznicy, licząc tę jednostkę, zyskują Tarczę.",
@@ -357,8 +333,7 @@
     "dataList[id=40001204].name": {
       "pl": "Krwawa zasłona",
       "kr_sha256": "851c432c3c3aa0cab2f159e43ec02f02e7ccff3c9ba8aeff5fc7406d21b6ec7b",
-      "en_sha256": "b3b7161ae3e8b1744718471b0e619491f957bbdc69004abce3dde9e3ffb9fca0",
-      "origin": "ai"
+      "en_sha256": "b3b7161ae3e8b1744718471b0e619491f957bbdc69004abce3dde9e3ffb9fca0"
     },
     "dataList[id=40001205].desc": {
       "pl": "Gdy „Piastun z Kciuka - Valencina” ma [ObsessionAndGreed], ta jednostka zyskuje [VergiliusSin] w następnej turze",
@@ -369,8 +344,7 @@
     "dataList[id=40001205].name": {
       "pl": "Shin - Szkarłatne Spojrzenie",
       "kr_sha256": "c8f003a4bbfe85fcda17db16905bdb1999b78c88a08f1cc740ded363a9603fea",
-      "en_sha256": "69ccbfb60720c5a19fbc9e49801740b8ac2655df580228c0e8dd273933d08433",
-      "origin": "ai"
+      "en_sha256": "69ccbfb60720c5a19fbc9e49801740b8ac2655df580228c0e8dd273933d08433"
     },
     "dataList[id=40001206].desc": {
       "pl": "Przechodzi w stan Effloresced[TabExplain] E.G.O::Lavacrum Sanguinis i zyskuje następujące efekty:\n- zyskuje 3 Pośpiechu co turę\n- nie otrzymuje obrażeń od [Laceration]\n- odblokowuje Umiejętności Wyzwolenia E.G.O",
@@ -381,8 +355,7 @@
     "dataList[id=40001206].name": {
       "pl": "Rozkwitłe E.G.O::Lavacrum Sanguinis",
       "kr_sha256": "6914ac2611806111565117c278cd50ae093ec2f836d58153a1e778c21b110116",
-      "en_sha256": "79362afbf60bcd934860e4b9a58e3ba11519415301c21e7317db8744fabfc088",
-      "origin": "ai"
+      "en_sha256": "79362afbf60bcd934860e4b9a58e3ba11519415301c21e7317db8744fabfc088"
     },
     "dataList[id=40001208].desc": {
       "pl": "Jeżeli ta jednostka ginie, walka jest przegrana",
@@ -397,10 +370,9 @@
       "origin": "ai"
     },
     "dataList[id=40001208].name": {
-      "pl": "Utracony Los",
+      "pl": "Utracony los",
       "kr_sha256": "0c3443d129e717d19fcf6ce39ce1c37ce8a9aff67990b36e154f719d3b7d4217",
-      "en_sha256": "5771fa05333ecba358eb5a85f5558522ea4fd7103fde77a70b899ba20f01d591",
-      "origin": "ai"
+      "en_sha256": "5771fa05333ecba358eb5a85f5558522ea4fd7103fde77a70b899ba20f01d591"
     },
     "dataList[id=40001209].desc": {
       "pl": "Słucha komend Dantego i odpowiednio dostosowuje cele swoich Umiejętności",
@@ -417,8 +389,7 @@
     "dataList[id=40001209].name": {
       "pl": "Przewodnik",
       "kr_sha256": "5f369e647caba26edc2a0414b238db22aedc0bc81d63e0cbbd57bd90c7e9d6e9",
-      "en_sha256": "5115845d6e3deabc77efcb70a834e63b115b487ec289da2b74654897b7531d46",
-      "origin": "ai"
+      "en_sha256": "5115845d6e3deabc77efcb70a834e63b115b487ec289da2b74654897b7531d46"
     },
     "dataList[id=40001301].desc": {
       "pl": "Cele z mniej niż 20 [Burst] nie tracą Licznika [Burst], gdy ta jednostka trafia ich Umiejętnościami nakładającymi Moc lub Licznik [Burst]",
@@ -435,8 +406,7 @@
     "dataList[id=40001301].name": {
       "pl": "Specjalne Siły Powietrznodesantowe - Rydwan Abraxasa",
       "kr_sha256": "806b43af4a975478c2690b51b06e6558b31bcfee8f44222d39dc1eed87d2b53d",
-      "en_sha256": "9b2dffca693f3aa3bce27709e9a99ec07444376ea76c9d1d2e3c351b19da8852",
-      "origin": "ai"
+      "en_sha256": "9b2dffca693f3aa3bce27709e9a99ec07444376ea76c9d1d2e3c351b19da8852"
     },
     "dataList[id=40001302].desc": {
       "pl": "Zadaje +40% obrażeń <Mechanical Amalgam> i <Distortion>\n\nPrzy zabiciu wroga wszyscy sojusznicy poza tą jednostką odzyskują 20 SP (1 raz na turę)",
@@ -451,10 +421,9 @@
       "origin": "ai"
     },
     "dataList[id=40001302].name": {
-      "pl": "Demontaż Protezy",
+      "pl": "Demontaż protezy",
       "kr_sha256": "d1a59d30dfb38997b1e715afcd78ffb71f1dd88d331bf9814f3535537a2de2e1",
-      "en_sha256": "57dc484f525be920b4ea4fcebd2df44ffbdabd8bd8555acc838069105ec671b9",
-      "origin": "ai"
+      "en_sha256": "57dc484f525be920b4ea4fcebd2df44ffbdabd8bd8555acc838069105ec671b9"
     },
     "dataList[id=40001304].desc": {
       "pl": "Koniec ataku: usuwa 1 pozytywny efekt celu i nakłada 4 [Burst] (1 raz na turę)\n\nKoniec tury: usuwa 1 negatywny efekt z siebie, zyskuje 5 [Breath] i zwiększa Licznik [Breath] o 2",
@@ -469,10 +438,9 @@
       "origin": "ai"
     },
     "dataList[id=40001304].name": {
-      "pl": "Halabarda i Miecz Półtoraręczny",
+      "pl": "Halberd i Bastard Sword",
       "kr_sha256": "becc20e86238c31153e39a870378cb192ce7dae57fcbf0cfdcefeece56f98d73",
-      "en_sha256": "0bb67ec91b634b8cd3b2ceb4ca2b1008d8c16f6878b786344d624b4a1ca51f98",
-      "origin": "ai"
+      "en_sha256": "0bb67ec91b634b8cd3b2ceb4ca2b1008d8c16f6878b786344d624b4a1ca51f98"
     },
     "dataList[id=40001306].desc": {
       "pl": "Początek tury: zyskuje [WillAwakenSinclair] (1 raz na walkę)",
@@ -481,10 +449,9 @@
       "origin": "ai"
     },
     "dataList[id=40001306].name": {
-      "pl": "Shin (心) - Pewien Sinclair",
+      "pl": "Shin - Pewien Sinclair",
       "kr_sha256": "63403dfaccb0db0f81dfc7932dd3e44cbe118a7c202f0f7f21f8d3c12de54f86",
-      "en_sha256": "f3910a1a52a39937dbb918a84ae679b654ca723001b2e8cdbaab992a6d2f0d95",
-      "origin": "ai"
+      "en_sha256": "f3910a1a52a39937dbb918a84ae679b654ca723001b2e8cdbaab992a6d2f0d95"
     },
     "dataList[id=40001307].desc": {
       "pl": "Wszyscy sojusznicy, licząc tę jednostkę, zyskują przy użyciu Umiejętności 1 zasób E.G.O więcej\n\nKoniec tury: odzyskuje 6 SP za każdego 1 Grzesznika poza tą jednostką",
@@ -493,10 +460,9 @@
       "origin": "ai"
     },
     "dataList[id=40001307].name": {
-      "pl": "Znak - Manifestacja Przyszłości",
+      "pl": "Znak - Objawienie Przyszłości",
       "kr_sha256": "c88ab6607d3e939ae5d9e24ea884ce13d53138a5816b13754d193fb2db6c91f8",
-      "en_sha256": "4d2c888184098e01471e433a312bee98af1d21d5f11d7c9cd9a0301a9974fee4",
-      "origin": "ai"
+      "en_sha256": "4d2c888184098e01471e433a312bee98af1d21d5f11d7c9cd9a0301a9974fee4"
     },
     "dataList[id=40001308].desc": {
       "pl": "Zabijając wroga z Maks. HP 1000+, zyskuje [SignAwakenSinclair] i [LimitedAwakenSinclair] (1 raz na walkę)\n- potem, używając Umiejętności o Atrybucie Pychy, Gniewu lub Zazdrości, zamienia wszystkie Monety na [SuperCoin]",
@@ -505,10 +471,9 @@
       "origin": "ai"
     },
     "dataList[id=40001308].name": {
-      "pl": "Nadstawić Ucha Wewnętrznej Jaźni, Uchwycić Wyobrażenie jej Głosu…",
+      "pl": "Wsłuchać się w wewnętrzne ja i pochwycić obraz jego głosu…",
       "kr_sha256": "f377ec3d90cc3be0595329153ff4c8aa88f0cc02fc1eecc7cf27e70333f64c3a",
-      "en_sha256": "e3280bc42a1dfb0db2d7a891f86f5bf0316d69427af559ac7b59d099f2a8e1bc",
-      "origin": "ai"
+      "en_sha256": "e3280bc42a1dfb0db2d7a891f86f5bf0316d69427af559ac7b59d099f2a8e1bc"
     },
     "dataList[id=40001309].desc": {
       "pl": "Nie otrzymuje obrażeń SP od efektów zewnętrznych i nie może zostać unieruchomiona\n\nJeżeli przed końcem tury sojusznik zostanie unieruchomiony przez efekty zewnętrzne, używa „Rozwianie Dymu[TabExplain]”",
@@ -523,10 +488,9 @@
       "origin": "ai"
     },
     "dataList[id=40001309].name": {
-      "pl": "Przetrwać Dym",
+      "pl": "Przetrwać dym",
       "kr_sha256": "2370084cb8fa6181fbe74563d68234e08c767d932ab9167e97ccf8d5dc998506",
-      "en_sha256": "c41964f62ee640248721dfa35ed8d1b43692f51e0300786e838b4679efc29354",
-      "origin": "ai"
+      "en_sha256": "c41964f62ee640248721dfa35ed8d1b43692f51e0300786e838b4679efc29354"
     },
     "dataList[id=40001310].desc": {
       "pl": "Jeżeli ta jednostka ginie, walka jest przegrana",
@@ -541,10 +505,9 @@
       "origin": "ai"
     },
     "dataList[id=40001310].name": {
-      "pl": "Utracony Los",
+      "pl": "Utracony los",
       "kr_sha256": "0c3443d129e717d19fcf6ce39ce1c37ce8a9aff67990b36e154f719d3b7d4217",
-      "en_sha256": "5771fa05333ecba358eb5a85f5558522ea4fd7103fde77a70b899ba20f01d591",
-      "origin": "ai"
+      "en_sha256": "5771fa05333ecba358eb5a85f5558522ea4fd7103fde77a70b899ba20f01d591"
     },
     "dataList[id=40001401].desc": {
       "pl": "Początek etapu: zyskuje [VergiliusSin]",
@@ -555,8 +518,7 @@
     "dataList[id=40001401].name": {
       "pl": "Shin - Szkarłatne Spojrzenie",
       "kr_sha256": "c8f003a4bbfe85fcda17db16905bdb1999b78c88a08f1cc740ded363a9603fea",
-      "en_sha256": "69ccbfb60720c5a19fbc9e49801740b8ac2655df580228c0e8dd273933d08433",
-      "origin": "ai"
+      "en_sha256": "69ccbfb60720c5a19fbc9e49801740b8ac2655df580228c0e8dd273933d08433"
     },
     "dataList[id=40001501].desc": {
       "pl": "Początek tury: zyskuje [CutbondRyoshu] równy liczbie bieżącej tury\nZyskuje 1 [CutbondRyoshu] za każde użycie Monety tej jednostki",
@@ -571,10 +533,9 @@
       "origin": "ai"
     },
     "dataList[id=40001501].name": {
-      "pl": "Brnąc przez Sen, Nigdzie nie Znajdując Siebie [無我夢中]",
+      "pl": "Brnąc przez sen, nigdzie nie znajdując siebie",
       "kr_sha256": "b3a15870b4b74d3a1bbe8f07dbcdc06b47b45879818e8d67c989e8831e63715b",
-      "en_sha256": "3fbbf722774680008eb198c9b08c879cc377ea57c018a3696bdc126e61384149",
-      "origin": "ai"
+      "en_sha256": "3fbbf722774680008eb198c9b08c879cc377ea57c018a3696bdc126e61384149"
     },
     "dataList[id=40001502].desc": {
       "pl": "Początek etapu: zyskuje [HeavenlyKillerStar], a jej SP zostaje zamrożone na -44\n\nOtrzymując obrażenia SP (w tym efekty wynikające z Zatonięcia), zamiast tego otrzymuje 3-krotność tej wartości jako obrażenia HP",
@@ -589,10 +550,9 @@
       "origin": "ai"
     },
     "dataList[id=40001502].name": {
-      "pl": "Piekło na Ziemi [阿鼻叫喚]",
+      "pl": "Niczym piekła Awici i Raurawy",
       "kr_sha256": "7ebb5ad3022ca5975f6562f6280036c2b0fea8690faf23b6abb4b1bf358267ad",
-      "en_sha256": "e2a1027c7088ae2a2f3dbe243feae2620c972ab0bd6bf41fb60dce00e9aa7816",
-      "origin": "ai"
+      "en_sha256": "e2a1027c7088ae2a2f3dbe243feae2620c972ab0bd6bf41fb60dce00e9aa7816"
     },
     "dataList[id=40001503].desc": {
       "pl": "Przy trafieniu atakiem nakłada 1 [CutoffRyoshu]\n- początek tury: za każde 10 [CutbondRyoshu] tej jednostki nakłada o 1 więcej [CutoffRyoshu] (maks. 4)\n\nPo otrzymaniu obrażeń ich wartość spada o ([CutbondRyoshu] tej jednostki + [CutoffRyoshu] celu)% (maks. 90%)\n\nJeżeli po zakończeniu wszystkich ataków Umiejętnościami istnieje wróg z 100 [CutoffRyoshu], używa na nim potężnej Umiejętności",
@@ -607,10 +567,9 @@
       "origin": "ai"
     },
     "dataList[id=40001503].name": {
-      "pl": "Rozerwane i Rozdarte, aż Rozpadnie się Nawet Forma [支離滅裂]",
+      "pl": "Rozdarte i rozerwane, aż rozpadnie się kształt",
       "kr_sha256": "d70647bb9ca4cf7c991bcf8df5ebed9fd4ccdb97adb7006cbed9878f1bed8acb",
-      "en_sha256": "9ab45f46b2a92fdd59c9f62399dcf744c531d6f6c1fb5094127faf9ad0bca9b6",
-      "origin": "ai"
+      "en_sha256": "9ab45f46b2a92fdd59c9f62399dcf744c531d6f6c1fb5094127faf9ad0bca9b6"
     }
   }
 }

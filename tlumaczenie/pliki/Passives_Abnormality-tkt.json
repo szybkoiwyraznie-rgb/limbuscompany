@@ -7,10 +7,9 @@
       "origin": "ai"
     },
     "dataList[id=827701].name": {
-      "pl": "Ocalony Czas",
+      "pl": "Ocalony czas",
       "kr_sha256": "64082efd50b52b537aa7ab2188a7c5cf48c2afb1b4fc1bc6b39183a778eb801a",
-      "en_sha256": "f976234644b96a60fe3a49198a00498c58a3d126328ce0c5e8f11c2deca3a2a7",
-      "origin": "ai"
+      "en_sha256": "f976234644b96a60fe3a49198a00498c58a3d126328ce0c5e8f11c2deca3a2a7"
     },
     "dataList[id=827702].desc": {
       "pl": "na koniec tury, jeżeli Część jest zniszczona, zużywa 100 Czasu z tej Części, by w następnej turze wyjść ze stanu zniszczonej Części.",
@@ -19,10 +18,9 @@
       "origin": "ai"
     },
     "dataList[id=827702].name": {
-      "pl": "Przyspieszona Regeneracja",
+      "pl": "Przyspieszona regeneracja",
       "kr_sha256": "d7b6f796e4248cadc78068fa106a4804277c62a1202378ca337bcf96ed4c3909",
-      "en_sha256": "922586c2784b7b657e545525f31ed18c4ac375d7227f9704fe3c8e6948c8050e",
-      "origin": "ai"
+      "en_sha256": "922586c2784b7b657e545525f31ed18c4ac375d7227f9704fe3c8e6948c8050e"
     },
     "dataList[id=827801].desc": {
       "pl": "przy 75% HP przechodzi do drugiej fazy. przy zmianie fazy przywraca Poczytalność do 30, a [LimitedTime] zostaje podzielone między wszystkie Części jako [OwnTime].",
@@ -31,10 +29,9 @@
       "origin": "ai"
     },
     "dataList[id=827801].name": {
-      "pl": "Czas Wszystkich",
+      "pl": "Czas wszystkich",
       "kr_sha256": "2b59484d7cce3eb87c9d0742f4da9f0305e5107b293bd41f8e0aa3c88051db09",
-      "en_sha256": "b57b85dc06b8c71842ccfca30319644dfe309e262ba9e067d5777720603982ae",
-      "origin": "ai"
+      "en_sha256": "b57b85dc06b8c71842ccfca30319644dfe309e262ba9e067d5777720603982ae"
     },
     "dataList[id=827802].desc": {
       "pl": "na koniec tury: zyskuje [EquitableDistribution].",
@@ -43,10 +40,9 @@
       "origin": "ai"
     },
     "dataList[id=827802].name": {
-      "pl": "Równy Wydatek",
+      "pl": "Sprawiedliwy wydatek",
       "kr_sha256": "a32af6a24c4f2b3279946e0a4ae5c7d4a6426ee94853875327a24331ffdbf539",
-      "en_sha256": "eeb615ba41903a83d7ee8f89fdd19d890fb428ea9418c453b0194d80f247a0e5",
-      "origin": "ai"
+      "en_sha256": "eeb615ba41903a83d7ee8f89fdd19d890fb428ea9418c453b0194d80f247a0e5"
     },
     "dataList[id=827803].desc": {
       "pl": "na początku tury wszystkie Części zyskują 5 [Protection].",
@@ -55,10 +51,9 @@
       "origin": "ai"
     },
     "dataList[id=827803].name": {
-      "pl": "Dla Wspólnoty Czasu",
+      "pl": "Dla wspólnoty czasu",
       "kr_sha256": "1e59cfdd2d52162ea93888517f9f97891d508a2ba131858afc9077b6705bb077",
-      "en_sha256": "c7348f5c33a0eb6cdd199fca5516511e2e3bd493929970d18966d48a506dad20",
-      "origin": "ai"
+      "en_sha256": "c7348f5c33a0eb6cdd199fca5516511e2e3bd493929970d18966d48a506dad20"
     },
     "dataList[id=827804].desc": {
       "pl": "przy 60% HP lub mniej, [EquitableDistribution] zamienia się w [UnfairDistribution].",
@@ -67,10 +62,9 @@
       "origin": "ai"
     },
     "dataList[id=827804].name": {
-      "pl": "Najpierw Weź Ich Czas!",
+      "pl": "Najpierw jego czas!",
       "kr_sha256": "8b5856c69f5abdb82ff8819f02fc1293e9f30651e5c35428563f9854bfb7dcc4",
-      "en_sha256": "009126fa0f9a9f6502100688250bc329164b6c1b7bcb230618cc2ab682dd081b",
-      "origin": "ai"
+      "en_sha256": "009126fa0f9a9f6502100688250bc329164b6c1b7bcb230618cc2ab682dd081b"
     }
   }
 }

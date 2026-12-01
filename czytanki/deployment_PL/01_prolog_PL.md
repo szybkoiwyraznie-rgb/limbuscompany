@@ -118,9 +118,9 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 ### Etap 0-2 · Prezentacja
 
-- **Fala 1:** Chuligan Liczący Liczby ×1 (poz. 1); Ostry Chuligan ×2 (poz. 1); Wygłodniały Chuligan ×2 (poz. 1)
+- **Fala 1:** Zbir-rachmistrz ×1 (poz. 1); Bystry zbir ×2 (poz. 1); Wygłodniały zbir ×2 (poz. 1)
 
-#### Chuligan Liczący Liczby
+#### Zbir-rachmistrz
 
 *Wystąpienia w tej części: ×3 w 3 spotkaniach (poz. 1).*
 
@@ -138,13 +138,13 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
 **Efekt Paniki:** Nie wykonuje działań w tej turze.
 
-##### Umiejętność: Nieudolna Rąbanka
+##### Umiejętność: Nieporadne cięcie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          4 |         +1 |      1 |    1 |
 
-#### Ostry Chuligan
+#### Bystry zbir
 
 *Wystąpienia w tej części: ×6 w 3 spotkaniach (poz. 1).*
 
@@ -162,13 +162,13 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
 **Efekt Paniki:** Nie wykonuje działań w tej turze.
 
-##### Umiejętność: Skolcone Pchnięcie
+##### Umiejętność: Niezgrabne dźgnięcie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Kłucie |          3 |         +2 |      1 |    1 |
 
-#### Wygłodniały Chuligan
+#### Wygłodniały zbir
 
 *Wystąpienia w tej części: ×5 w 3 spotkaniach (poz. 1).*
 
@@ -186,7 +186,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
 **Efekt Paniki:** Nie wykonuje działań w tej turze.
 
-##### Umiejętność: Słabiutkie Uderzenie
+##### Umiejętność: Słaby cios
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
@@ -194,11 +194,11 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 ### Etap 0-3 · W drogę
 
-- **Fala 1:** Chuligan Liczący Liczby ×1 (poz. 1); Ostry Chuligan ×2 (poz. 1); Wygłodniały Chuligan (wariant 2) ×1 (poz. 1); Wygłodniały Chuligan ×1 (poz. 1)
+- **Fala 1:** Zbir-rachmistrz ×1 (poz. 1); Bystry zbir ×2 (poz. 1); Wygłodniały zbir (wariant 2) ×1 (poz. 1); Wygłodniały zbir ×1 (poz. 1)
 
-*Opis przy wcześniejszym spotkaniu: Chuligan Liczący Liczby, Ostry Chuligan, Wygłodniały Chuligan.*
+*Opis przy wcześniejszym spotkaniu: Zbir-rachmistrz, Bystry zbir, Wygłodniały zbir.*
 
-#### Wygłodniały Chuligan (wariant 2)
+#### Wygłodniały zbir (wariant 2)
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 1).*
 
@@ -216,7 +216,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
 **Efekt Paniki:** Nie wykonuje działań w tej turze.
 
-##### Umiejętność: Obuch
+##### Umiejętność: Okładanie
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
@@ -224,6 +224,6 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 ### Etap 0-4 · Możliwości
 
-- **Fala 1:** Chuligan Liczący Liczby ×1 (poz. 1); Ostry Chuligan ×2 (poz. 1); Wygłodniały Chuligan ×2 (poz. 1)
+- **Fala 1:** Zbir-rachmistrz ×1 (poz. 1); Bystry zbir ×2 (poz. 1); Wygłodniały zbir ×2 (poz. 1)
 
-*Opis przy wcześniejszym spotkaniu: Chuligan Liczący Liczby, Ostry Chuligan, Wygłodniały Chuligan.*
+*Opis przy wcześniejszym spotkaniu: Zbir-rachmistrz, Bystry zbir, Wygłodniały zbir.*

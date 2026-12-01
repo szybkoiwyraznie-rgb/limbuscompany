@@ -178,7 +178,7 @@ Szansa wygrania Starcia daną umiejętnością w bieżącej sytuacji obliczana j
   
 Prognoza nie jest nieomylna, lecz pomaga przy podejmowaniu szybkich decyzji.
 
-### Etap 1-2 · Pora tańca
+### Etap 1-2 · Dance Time
 
 *Miejsce: Gdzieś w Zaułkach Dystryktu 4*
 
@@ -461,7 +461,7 @@ Tak jak przy Korozji nie odróżnia ono swoich od wrogów, a brakujące zasoby E
 
 *Miejsce: Dystrykt 4 - gdzieś w filii L Corp.*
 
-#### Spotkanie 1 · Peccatulum Obżarstwa
+#### Spotkanie 1 · Peccatulum Gulae
 
 *(skrypt `TutorialRenewal_1_11_Peccatulum`)*
 

@@ -31,10 +31,9 @@
       "origin": "ai"
     },
     "dataList[id=142201].levelList[level=1].name": {
-      "pl": "Wyraz Barw Podstawowych",
+      "pl": "Wyraz barw podstawowych",
       "kr_sha256": "1fb702298544fd9b536b5440716fdf6cd33843857f7580ee3a6f55c4827bf881",
-      "en_sha256": "5e7c1a7799976f32ea92ef62fd805783dfd8346bc70a1c5210c0e23116034550",
-      "origin": "ai"
+      "en_sha256": "5e7c1a7799976f32ea92ef62fd805783dfd8346bc70a1c5210c0e23116034550"
     },
     "dataList[id=142202].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] Nakłada 1 [Sinking]",
@@ -67,10 +66,9 @@
       "origin": "ai"
     },
     "dataList[id=142202].levelList[level=1].name": {
-      "pl": "Gwałtowne Przemalowanie",
+      "pl": "Gwałtowne zamalowanie",
       "kr_sha256": "14dc0c956789914b66add7a6c950ba7a8af522a620b9a17fdecadbb5afd10e8d",
-      "en_sha256": "264b3637cfeb8600b68751912f437904fe479d136c401be19ca2178c5978c8f7",
-      "origin": "ai"
+      "en_sha256": "264b3637cfeb8600b68751912f437904fe479d136c401be19ca2178c5978c8f7"
     },
     "dataList[id=142203].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 2 [Laceration] i zwiększa Licznik [Laceration] o 2",
@@ -115,10 +113,9 @@
       "origin": "ai"
     },
     "dataList[id=142203].levelList[level=1].name": {
-      "pl": "Le Fauvisme - Déchaînement Primal",
+      "pl": "Fowizm - Pierwotne rozpętanie",
       "kr_sha256": "5ce3ef2053966266b7943259b63ec113656d96a7a170d2cb57c6fe04193eaf86",
-      "en_sha256": "dba15c70aeddaa2d4608575fb376b94a741f782b22e67441daafab27c993403d",
-      "origin": "ai"
+      "en_sha256": "dba15c70aeddaa2d4608575fb376b94a741f782b22e67441daafab27c993403d"
     },
     "dataList[id=142204].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
@@ -153,8 +150,7 @@
     "dataList[id=142204].levelList[level=1].name": {
       "pl": "Krytyka",
       "kr_sha256": "7842dbb31a2ce2a14628ae18c983fda2b0ee3c8e173367f2248077ef4ea9214a",
-      "en_sha256": "0197946cc322f58a0173714d85fb7c8afc197b5b16180280427e8b252a8eb795",
-      "origin": "ai"
+      "en_sha256": "0197946cc322f58a0173714d85fb7c8afc197b5b16180280427e8b252a8eb795"
     },
     "dataList[id=142301].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[UnBrokenCoinOnSucceedAttack] nakłada 2 [Laceration]",
@@ -187,10 +183,9 @@
       "origin": "ai"
     },
     "dataList[id=142301].levelList[level=1].name": {
-      "pl": "Ozdobienie Barwami Podstawowymi",
+      "pl": "Kolory podstawowe",
       "kr_sha256": "52e51c5e0b6dec3cb4a1beef59543df3861b530aba96fd409050d7e0d3a28e24",
-      "en_sha256": "030d8ecffc09508fee7c518923910510b126e1c601fea3b82c3be9605881e364",
-      "origin": "ai"
+      "en_sha256": "030d8ecffc09508fee7c518923910510b126e1c601fea3b82c3be9605881e364"
     },
     "dataList[id=142302].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[UnBrokenCoinOnSucceedAttack] nakłada 2 [Sinking]",
@@ -229,10 +224,9 @@
       "origin": "ai"
     },
     "dataList[id=142302].levelList[level=1].name": {
-      "pl": "Namiętny Przemal",
+      "pl": "Gwałtowne zamalowanie",
       "kr_sha256": "439010f3fe2b064762cfff62a76bc593b45fd36957e4c216186aa6b9abe7d433",
-      "en_sha256": "3337dc8e88446446c2276bc0935fdf213b55cfa14090095977c8429c285e4526",
-      "origin": "ai"
+      "en_sha256": "3337dc8e88446446c2276bc0935fdf213b55cfa14090095977c8429c285e4526"
     },
     "dataList[id=142303].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 3 Licznika [Laceration]",
@@ -277,10 +271,9 @@
       "origin": "ai"
     },
     "dataList[id=142303].levelList[level=1].name": {
-      "pl": "Fowizm - Wybuchowa Furia",
+      "pl": "Fowizm - Brutalne rozwinięcie",
       "kr_sha256": "2b0fde26a7d057439a18cd025bf462d2fcf9f09c8ebf22ff3af2de4145eda27e",
-      "en_sha256": "e94d584c4dd7478bbcdd73737ec7e03dd7e3aace2ec56de7f3f43ecf21c227c8",
-      "origin": "ai"
+      "en_sha256": "e94d584c4dd7478bbcdd73737ec7e03dd7e3aace2ec56de7f3f43ecf21c227c8"
     },
     "dataList[id=142304].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
@@ -325,10 +318,9 @@
       "origin": "ai"
     },
     "dataList[id=142304].levelList[level=1].name": {
-      "pl": "Dreszcz Inspiracji",
+      "pl": "Dreszcz natchnienia",
       "kr_sha256": "ac5e065312fe5f4c4806224c3281961d74fa99f6d4d266efd971137eeaa604bc",
-      "en_sha256": "5b28805a3d68d51ed0bda4c63b7dbe669e50f1a88320fb7508bab3dbc0d7dda5",
-      "origin": "ai"
+      "en_sha256": "5b28805a3d68d51ed0bda4c63b7dbe669e50f1a88320fb7508bab3dbc0d7dda5"
     },
     "dataList[id=142305].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
@@ -397,10 +389,9 @@
       "origin": "ai"
     },
     "dataList[id=142305].levelList[level=1].name": {
-      "pl": "Niech Pulsujący Karmazyn Wybuchnie pod Twoją Skórą.",
+      "pl": "Wyzwolę dziko czerwień pulsującą pod twoją skórą.",
       "kr_sha256": "85205b834ab0a6f35b9a45a72329bebf6b6266353fc614ca4436fe7f6a776d79",
-      "en_sha256": "03a2eebe60c6b984e8e890cf9cf60cc82b902750dd335983e83fcac88629ee21",
-      "origin": "ai"
+      "en_sha256": "03a2eebe60c6b984e8e890cf9cf60cc82b902750dd335983e83fcac88629ee21"
     },
     "dataList[id=500604].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
@@ -435,8 +426,7 @@
     "dataList[id=500604].levelList[level=1].name": {
       "pl": "Krytyka",
       "kr_sha256": "7842dbb31a2ce2a14628ae18c983fda2b0ee3c8e173367f2248077ef4ea9214a",
-      "en_sha256": "0197946cc322f58a0173714d85fb7c8afc197b5b16180280427e8b252a8eb795",
-      "origin": "ai"
+      "en_sha256": "0197946cc322f58a0173714d85fb7c8afc197b5b16180280427e8b252a8eb795"
     },
     "dataList[id=500704].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
@@ -481,10 +471,9 @@
       "origin": "ai"
     },
     "dataList[id=500704].levelList[level=1].name": {
-      "pl": "Dreszcz Inspiracji",
+      "pl": "Dreszcz natchnienia",
       "kr_sha256": "ac5e065312fe5f4c4806224c3281961d74fa99f6d4d266efd971137eeaa604bc",
-      "en_sha256": "5b28805a3d68d51ed0bda4c63b7dbe669e50f1a88320fb7508bab3dbc0d7dda5",
-      "origin": "ai"
+      "en_sha256": "5b28805a3d68d51ed0bda4c63b7dbe669e50f1a88320fb7508bab3dbc0d7dda5"
     },
     "dataList[id=500705].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
@@ -553,10 +542,9 @@
       "origin": "ai"
     },
     "dataList[id=500705].levelList[level=1].name": {
-      "pl": "Niech Pulsujący Karmazyn Wybuchnie pod Twoją Skórą.",
+      "pl": "Wyzwolę dziko czerwień pulsującą pod twoją skórą.",
       "kr_sha256": "85205b834ab0a6f35b9a45a72329bebf6b6266353fc614ca4436fe7f6a776d79",
-      "en_sha256": "03a2eebe60c6b984e8e890cf9cf60cc82b902750dd335983e83fcac88629ee21",
-      "origin": "ai"
+      "en_sha256": "03a2eebe60c6b984e8e890cf9cf60cc82b902750dd335983e83fcac88629ee21"
     }
   }
 }

@@ -305,7 +305,7 @@ Waiting and waiting for a small pebble to make the tiniest ripple in his tedious
 Days rolling, clicking by like cogs in a machine.
 The child was merely growing used to that kind of life. The life in the City.
 
-## P10710 — Dziki Gon
+## P10710 — Wild Hunt
 
 The drizzling rain tears through my heart, shearing it painfully like cold shards of glass.
 The rain holds memories of the past, each droplet a memory of that manor carved into my very being from the day I was taken from the streets.
@@ -354,7 +354,7 @@ That I have finally brought ruin to Wuthering Heights, the cradle of all miserie
 That you, me... both of us...
 ... we could've been happy had this accursed manor never existed.
 
-## P10710A — Dziki Gon
+## P10710A — Wild Hunt
 
 The drizzling rain tears through my heart, shearing it painfully like cold shards of glass.
 The rain holds memories of the past. Each droplet a memory of that manor carved into my very being from the day I was taken from the streets.

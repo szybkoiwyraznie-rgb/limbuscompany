@@ -38,7 +38,7 @@ Dziecko westchnęło i powiedziało do krótkofalówki:
 **Rodion:** Tu Rodia, rozpoczynam wstępne rozpoznanie izolatki w sektorze E-361~
 Po czym trochę się porozciągało i zwróciło do pozostałych:
 **Rodion:** Gotowi? Idziemy~?
-**Rodion:** Wejście siłowe!
+**Rodion:** Breaching!
 
 ## Średni Młot N Corp.: historia Rodion
 

@@ -7,10 +7,9 @@
       "origin": "ai"
     },
     "dataList[id=8371].name": {
-      "pl": "Camille z Zachodniej Sekcji 3 Stowarzyszenia Cinq",
+      "pl": "Camille z Sekcji 3 Cinq Zachód",
       "kr_sha256": "7e1d77946d0700e52a80562889e9ba0730cfb52742cf3c6fc45ec164857358db",
-      "en_sha256": "241995fb772bf3c27ba3ec405380a61db9320f401a8da3863a692e65059bf28e",
-      "origin": "ai"
+      "en_sha256": "241995fb772bf3c27ba3ec405380a61db9320f401a8da3863a692e65059bf28e"
     },
     "dataList[id=8372].desc": {
       "pl": "jednostka",
@@ -21,8 +20,7 @@
     "dataList[id=8372].name": {
       "pl": "???",
       "kr_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "origin": "ai"
+      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615"
     },
     "dataList[id=90152].desc": {
       "pl": "jednostka",
@@ -31,10 +29,9 @@
       "origin": "ai"
     },
     "dataList[id=90152].name": {
-      "pl": "Elegancki Worek Krwi",
+      "pl": "Wystrojony Bukłak Krwi",
       "kr_sha256": "2fce798af3e8310daf18bd5cdb2af552dca237716f4bdb582101325df01a4cc1",
-      "en_sha256": "47f82b3443d4cc36d0ee940f32be1eabd31cdefff0b51a984698f7a50ee41b3e",
-      "origin": "ai"
+      "en_sha256": "47f82b3443d4cc36d0ee940f32be1eabd31cdefff0b51a984698f7a50ee41b3e"
     },
     "dataList[id=90153].desc": {
       "pl": "jednostka",
@@ -43,10 +40,9 @@
       "origin": "ai"
     },
     "dataList[id=90153].name": {
-      "pl": "Przystrojony Worek Krwi",
+      "pl": "Przyozdobiony Bukłak Krwi",
       "kr_sha256": "4632360f41485aa911f0845d92d7280c7ea292f16326e6dd952387e9ddcc1e2e",
-      "en_sha256": "35e9fed5ef3b6b5bec97e532dd8f00d98344cd90231dc59d46856ba061fd6c9c",
-      "origin": "ai"
+      "en_sha256": "35e9fed5ef3b6b5bec97e532dd8f00d98344cd90231dc59d46856ba061fd6c9c"
     },
     "dataList[id=90154].desc": {
       "pl": "jednostka",
@@ -55,10 +51,9 @@
       "origin": "ai"
     },
     "dataList[id=90154].name": {
-      "pl": "Obłąkany Krwiożerca Modniś",
+      "pl": "Oszalały Krwiopijca Elegant",
       "kr_sha256": "1cde7985bdcec159e610791804ab0cbb5f1b6d33376795e1770f204639271412",
-      "en_sha256": "aaaa80f11e6cc4410f31ffef854d97acd0e304d922290d4fc2b48069e2a5f92f",
-      "origin": "ai"
+      "en_sha256": "aaaa80f11e6cc4410f31ffef854d97acd0e304d922290d4fc2b48069e2a5f92f"
     },
     "dataList[id=90155].desc": {
       "pl": "jednostka",
@@ -67,10 +62,9 @@
       "origin": "ai"
     },
     "dataList[id=90155].name": {
-      "pl": "Szalony Krwiożerca Modniś",
+      "pl": "Obłąkany Krwiopijca Elegant",
       "kr_sha256": "85fa0804f32037399f977db9b99c434d425fee3ffd553f6724bf4befbe9a8141",
-      "en_sha256": "d0d13c37f60258a59f5b23e43930103627f65fce0dd7606f38726522aa911e64",
-      "origin": "ai"
+      "en_sha256": "d0d13c37f60258a59f5b23e43930103627f65fce0dd7606f38726522aa911e64"
     },
     "dataList[id=90156].desc": {
       "pl": "jednostka",
@@ -79,10 +73,9 @@
       "origin": "ai"
     },
     "dataList[id=90156].name": {
-      "pl": "Wojowniczy Fikser Biura Łowców Kłów",
+      "pl": "Zadziorny Fikser z Biura Łowców Kłów",
       "kr_sha256": "ddfd63cbb57259d5d48140383c90d7c32a21e1daa01a5b878fd72a9186ffcf5d",
-      "en_sha256": "1ab602ccfba8c34209897e1e8e58a9d6993a4e5569acee8d4b804b244013187b",
-      "origin": "ai"
+      "en_sha256": "1ab602ccfba8c34209897e1e8e58a9d6993a4e5569acee8d4b804b244013187b"
     },
     "dataList[id=90157].desc": {
       "pl": "jednostka",
@@ -91,10 +84,9 @@
       "origin": "ai"
     },
     "dataList[id=90157].name": {
-      "pl": "Dumny Fikser Biura Łowców Kłów",
+      "pl": "Dumny Fikser z Biura Łowców Kłów",
       "kr_sha256": "41ae88eaec52dc4f66da1c8913367a8ad7d00470ff25d9e9cc4ffe1eef6f29f3",
-      "en_sha256": "957d79c2888ac408af1444a41af1eccf4298889679f5231f486c7d4925b4878b",
-      "origin": "ai"
+      "en_sha256": "957d79c2888ac408af1444a41af1eccf4298889679f5231f486c7d4925b4878b"
     },
     "dataList[id=90160].desc": {
       "pl": "jednostka",
@@ -103,10 +95,9 @@
       "origin": "ai"
     },
     "dataList[id=90160].name": {
-      "pl": "Nicponiowaty Bandyta",
+      "pl": "Niecny Zbój",
       "kr_sha256": "554886e155fca5b90159f6a7ad852dcc63fb2bec1497fd7343c9df5b56569650",
-      "en_sha256": "cfff0a5621d22e2990016dbab1cdb7954182b6d8f464cdebf52e7c49a14c8714",
-      "origin": "ai"
+      "en_sha256": "cfff0a5621d22e2990016dbab1cdb7954182b6d8f464cdebf52e7c49a14c8714"
     },
     "dataList[id=90161].desc": {
       "pl": "jednostka",
@@ -115,10 +106,9 @@
       "origin": "ai"
     },
     "dataList[id=90161].name": {
-      "pl": "Straszliwy Niedźwiedź",
+      "pl": "Wielki, Straszny Niedźwiedź",
       "kr_sha256": "21ad559bfd01ebd7bf89d8501caee5b04b0ca923067bd8fdfc316d68cc08efad",
-      "en_sha256": "367b95b520a08f12b97a1794ab61727de30ea4c54bdc605213bc3b24a480d3ff",
-      "origin": "ai"
+      "en_sha256": "367b95b520a08f12b97a1794ab61727de30ea4c54bdc605213bc3b24a480d3ff"
     }
   }
 }

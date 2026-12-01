@@ -19,10 +19,9 @@
       "origin": "ai"
     },
     "dataList[id=9102401].levelList[level=1].name": {
-      "pl": "Wstydu Nie Masz?",
+      "pl": "Wstydu nie masz?",
       "kr_sha256": "7981b0a391880d2123c8c91da6a3de23429a00613d1ebc5dfa008a0b78c4c229",
-      "en_sha256": "807634baea68b077c71eae5717299d72c4db3c752927a48fdeeaffc30f3b2997",
-      "origin": "ai"
+      "en_sha256": "807634baea68b077c71eae5717299d72c4db3c752927a48fdeeaffc30f3b2997"
     },
     "dataList[id=9102402].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 3 [Vibration]",
@@ -43,10 +42,9 @@
       "origin": "ai"
     },
     "dataList[id=9102402].levelList[level=1].name": {
-      "pl": "Widzę, Wstydu Nie Masz",
+      "pl": "Widzę, że nie masz wstydu",
       "kr_sha256": "60a2fef6c65e94a423a132c27697d947b78bc6216c24d28f62af589a2c1b47a0",
-      "en_sha256": "ca6a2ca06ce4212bc54efc57f07a4d71d2e6887b54713d9b0393e4cf459c05a7",
-      "origin": "ai"
+      "en_sha256": "ca6a2ca06ce4212bc54efc57f07a4d71d2e6887b54713d9b0393e4cf459c05a7"
     },
     "dataList[id=9102403].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 5 [Vibration]",
@@ -73,10 +71,9 @@
       "origin": "ai"
     },
     "dataList[id=9102403].levelList[level=1].name": {
-      "pl": "Zdołasz Ich Chronić?",
+      "pl": "Zdołasz ich obronić?",
       "kr_sha256": "80c6d69aac610f589b13e281ce7d81ac3313cfee2854b4609c3fd545337b8a01",
-      "en_sha256": "b90b880af1e77f8846ff77b06a0eaa424c297e67af45ef9d7bb3f00399366384",
-      "origin": "ai"
+      "en_sha256": "b90b880af1e77f8846ff77b06a0eaa424c297e67af45ef9d7bb3f00399366384"
     },
     "dataList[id=9102404].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 5 [Vibration]",
@@ -103,10 +100,9 @@
       "origin": "ai"
     },
     "dataList[id=9102404].levelList[level=1].name": {
-      "pl": "Tej Broni Już Nie Użyjesz",
+      "pl": "Tej broni już nie użyjesz",
       "kr_sha256": "3026d53716f357baa7938e158852fa8753c30b4166884506e19ba04c7704c2b5",
-      "en_sha256": "c6582bae0e8150f0db0042b57ec0465fdea4665b5da405cf7b294ce38089c376",
-      "origin": "ai"
+      "en_sha256": "c6582bae0e8150f0db0042b57ec0465fdea4665b5da405cf7b294ce38089c376"
     },
     "dataList[id=9102405].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
@@ -151,10 +147,9 @@
       "origin": "ai"
     },
     "dataList[id=9102405].levelList[level=1].name": {
-      "pl": "Gotowy na Bitę?",
+      "pl": "Gotowy na lanie?",
       "kr_sha256": "7aa53cc98cea4317094e75043bb5e29aaafd7ddca4de21185f489a24de4494a4",
-      "en_sha256": "3dcb87311807c891d09a688a14cc2adc8da397245c6f0b4c513a6f6a20bf3ae7",
-      "origin": "ai"
+      "en_sha256": "3dcb87311807c891d09a688a14cc2adc8da397245c6f0b4c513a6f6a20bf3ae7"
     },
     "dataList[id=9102406].levelList[level=1].desc": {
       "pl": "[StartBattle] zyskuje HP Tarczy równe 5 x (Licznik [Vibration] na sobie) (maks. 60)",
@@ -165,8 +160,7 @@
     "dataList[id=9102406].levelList[level=1].name": {
       "pl": "Garda",
       "kr_sha256": "456870007cfcb4ce80c3be5920075115e875671d71421af5dace6396d9e2cb52",
-      "en_sha256": "c8d3fc567bbcbf384407a4ca279787fdb6e73932155e962e562507acfbf53094",
-      "origin": "ai"
+      "en_sha256": "c8d3fc567bbcbf384407a4ca279787fdb6e73932155e962e562507acfbf53094"
     },
     "dataList[id=9102407].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 10 [Vibration]",
@@ -217,10 +211,9 @@
       "origin": "ai"
     },
     "dataList[id=9102407].levelList[level=1].name": {
-      "pl": "Dla Większego Dobra",
+      "pl": "Zbiórka dla większego dobra",
       "kr_sha256": "a6d392b0dca6bbf0b229a42785a470ea8510ff4fe3120fc48f0d59fed764b1e0",
-      "en_sha256": "5d47399888143817f5af1e68a6e6cf757b416f2d9262ff66365b963a3bcc40c7",
-      "origin": "ai"
+      "en_sha256": "5d47399888143817f5af1e68a6e6cf757b416f2d9262ff66365b963a3bcc40c7"
     }
   }
 }

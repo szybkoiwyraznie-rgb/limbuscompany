@@ -9,8 +9,7 @@
     "dataList[id=836301].name": {
       "pl": "Obrażenia BLACK",
       "kr_sha256": "f1760fac9217ab2feb4a5c248d9742683e375c394b53276b0ea12ae88e3146b1",
-      "en_sha256": "27e76c3883ccbab28d9bc57389bd5a9d38513d09f1d079ca959421117792b1f6",
-      "origin": "ai"
+      "en_sha256": "27e76c3883ccbab28d9bc57389bd5a9d38513d09f1d079ca959421117792b1f6"
     },
     "dataList[id=836302].desc": {
       "pl": "ta jednostka unicestwia się po upływie określonej liczby tur",
@@ -19,10 +18,9 @@
       "origin": "ai"
     },
     "dataList[id=836302].name": {
-      "pl": "Bliski Rozpad",
+      "pl": "Nieuchronny rozpad",
       "kr_sha256": "68c13d9c5ac108074da8a7fd9a25f834f00e325a93aae31919662092b8adaffe",
-      "en_sha256": "cb985d63f490f4bcae2460adfb6921257ed00966ce76db642b319a279f5f3ac1",
-      "origin": "ai"
+      "en_sha256": "cb985d63f490f4bcae2460adfb6921257ed00966ce76db642b319a279f5f3ac1"
     },
     "dataList[id=836401].desc": {
       "pl": "ta jednostka unicestwia się po upływie określonej liczby tur",
@@ -33,8 +31,7 @@
     "dataList[id=836401].name": {
       "pl": "Owoc Zrozumienia",
       "kr_sha256": "22b589f34d522d60d95b0f567706c0ae88eecd8b697f7754d2472e9b2e2fb7ec",
-      "en_sha256": "9122146b680486d33558a740658d7844f7b1e32c71cef53a63df047bb34155f3",
-      "origin": "ai"
+      "en_sha256": "9122146b680486d33558a740658d7844f7b1e32c71cef53a63df047bb34155f3"
     },
     "dataList[id=836402].desc": {
       "pl": "ta jednostka unicestwia się po upływie określonej liczby tur",
@@ -45,8 +42,7 @@
     "dataList[id=836402].name": {
       "pl": "Owoc Zrozumienia",
       "kr_sha256": "22b589f34d522d60d95b0f567706c0ae88eecd8b697f7754d2472e9b2e2fb7ec",
-      "en_sha256": "9122146b680486d33558a740658d7844f7b1e32c71cef53a63df047bb34155f3",
-      "origin": "ai"
+      "en_sha256": "9122146b680486d33558a740658d7844f7b1e32c71cef53a63df047bb34155f3"
     },
     "dataList[id=836403].desc": {
       "pl": "ta jednostka unicestwia się po upływie określonej liczby tur",
@@ -57,8 +53,7 @@
     "dataList[id=836403].name": {
       "pl": "Owoc Zrozumienia",
       "kr_sha256": "22b589f34d522d60d95b0f567706c0ae88eecd8b697f7754d2472e9b2e2fb7ec",
-      "en_sha256": "9122146b680486d33558a740658d7844f7b1e32c71cef53a63df047bb34155f3",
-      "origin": "ai"
+      "en_sha256": "9122146b680486d33558a740658d7844f7b1e32c71cef53a63df047bb34155f3"
     },
     "dataList[id=836601].desc": {
       "pl": "na koniec tury zadaje 3 obrażeń wszystkim wrogom",
@@ -69,8 +64,7 @@
     "dataList[id=836601].name": {
       "pl": "Korozja",
       "kr_sha256": "2e7b3269cfc73ba0fe936bcd4a75a8f7fdc008a3deeb51a4740bad21a284b037",
-      "en_sha256": "c3ae71acac2c6a11cb07235c804f77114e7797496e19dae608465c8fb5802f6c",
-      "origin": "ai"
+      "en_sha256": "c3ae71acac2c6a11cb07235c804f77114e7797496e19dae608465c8fb5802f6c"
     },
     "dataList[id=836602].desc": {
       "pl": "zniszcz Ramię, aby uniemożliwić użycie określonych Umiejętności",
@@ -79,10 +73,9 @@
       "origin": "ai"
     },
     "dataList[id=836602].name": {
-      "pl": "Pasywka Części Ramienia",
+      "pl": "Pasywka części Ramię",
       "kr_sha256": "e75e1eb3d2017ce72ab23372ff512514e077c6becbc8a386f693d7ee5a256155",
-      "en_sha256": "6316db2c3f722bd1f30e3f392fbcb6a2c3bc6d54adcbe61ece418f89e23cc599",
-      "origin": "ai"
+      "en_sha256": "6316db2c3f722bd1f30e3f392fbcb6a2c3bc6d54adcbe61ece418f89e23cc599"
     }
   }
 }

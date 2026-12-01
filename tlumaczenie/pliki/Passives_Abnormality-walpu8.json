@@ -13,10 +13,9 @@
       "origin": "ai"
     },
     "dataList[id=136601].name": {
-      "pl": "Wędrująca Próba",
+      "pl": "Błądząca próba",
       "kr_sha256": "3429f83b7fc0fa0649bd7b6bf40a67bfd5354efa68904c8af30a611224c84e25",
-      "en_sha256": "cb20b46b8c3176f0358ce78cd0c2adf422c5b803f4b64cd06a11553d6b738039",
-      "origin": "ai"
+      "en_sha256": "cb20b46b8c3176f0358ce78cd0c2adf422c5b803f4b64cd06a11553d6b738039"
     },
     "dataList[id=136602].desc": {
       "pl": "przy trafieniu atakiem w Typ obrażeń, wobec którego cel jest „Słaba\" lub „Zabójcza\" (Odporność > 1), nakłada 1 [Binding] w następnej turze (1 raz na Umiejętność)",
@@ -31,10 +30,9 @@
       "origin": "ai"
     },
     "dataList[id=136602].name": {
-      "pl": "Skrojone pod Podniebienie",
+      "pl": "Strzał w gust",
       "kr_sha256": "621c67d569da4a765fe3a049f452767b9d4637727f41e9d784c98047205e75f9",
-      "en_sha256": "d9d82e1c681aa20cd09ee109629bcbf3466691664358549f4193aa0ccc10d96a",
-      "origin": "ai"
+      "en_sha256": "d9d82e1c681aa20cd09ee109629bcbf3466691664358549f4193aa0ccc10d96a"
     },
     "dataList[id=136603].desc": {
       "pl": "nakłada 1 [PumpkinJelly] na cel, który pokonał tę jednostkę",
@@ -43,10 +41,9 @@
       "origin": "ai"
     },
     "dataList[id=136603].name": {
-      "pl": "Sekret Smaku",
+      "pl": "Sekret smaku",
       "kr_sha256": "00383baeed61334ebc135fb13c6dbd002e28d12c3cf35626b265d3e48f1c0c50",
-      "en_sha256": "f05787bf6c241beaf9c1774d91b81c265c820b6e6101807d5e8a5c7e22683d3a",
-      "origin": "ai"
+      "en_sha256": "f05787bf6c241beaf9c1774d91b81c265c820b6e6101807d5e8a5c7e22683d3a"
     },
     "dataList[id=136901].desc": {
       "pl": "na początku walki zyskuje 3 [RunHallway]\nna początku tury, przy 0 [RunHallway], używa Umiejętności „Wędrówka Stada\"\n(jeżeli jednostka jest Przełamana, dochodzi do siebie z Przełamania przy aktywacji tego efektu)\n\njeżeli na polu bitwy nie pozostał żaden „BongBong\" poza „BongBongami przywołanymi przez tę jednostkę\", efekty Umiejętności „Wędrówka Stada\" nie aktywują się, a jednostka zyskuje 3 [RunHallway] w następnej turze",
@@ -61,10 +58,9 @@
       "origin": "ai"
     },
     "dataList[id=136901].name": {
-      "pl": "Wędrująca Próba",
+      "pl": "Błądząca próba",
       "kr_sha256": "3429f83b7fc0fa0649bd7b6bf40a67bfd5354efa68904c8af30a611224c84e25",
-      "en_sha256": "cb20b46b8c3176f0358ce78cd0c2adf422c5b803f4b64cd06a11553d6b738039",
-      "origin": "ai"
+      "en_sha256": "cb20b46b8c3176f0358ce78cd0c2adf422c5b803f4b64cd06a11553d6b738039"
     },
     "dataList[id=136902].desc": {
       "pl": "gdy po wycofaniu tej jednostki upłyną 4 tury, „ta jednostka\" i wszystkie „BongBongi przywołane przez tę jednostkę\" wracają na pole bitwy w liczbie dostępnych slotów. Następnie zyskuje 3 [RunHallway]\n\njeżeli przy próbie powrotu wszystkie sloty bojowe są zajęte, wycofuje 1 losową jednostkę BongBong i wraca na pole bitwy.",
@@ -73,10 +69,9 @@
       "origin": "ai"
     },
     "dataList[id=136902].name": {
-      "pl": "Trwająca Próba",
+      "pl": "Nieustająca próba",
       "kr_sha256": "85b07fc0ff6db26f144201b32e4f4472b2f2c8073c1a9ea7305cdbd45de4f783",
-      "en_sha256": "eef674cdd7f7eb06730235da407918d1158bfc1614ba6bc6e4108fcc5bbd2563",
-      "origin": "ai"
+      "en_sha256": "eef674cdd7f7eb06730235da407918d1158bfc1614ba6bc6e4108fcc5bbd2563"
     },
     "dataList[id=136903].desc": {
       "pl": "przy otrzymaniu trafienia atakiem bez kontr, otrzymuje +100% obrażeń\npodczas Starcia z <color=#ff6000><mark=#ff000040><b><u>Umiejętnościami zużywającymi amunicję</u></b></mark></color> Moc Starcia -3, a wszystkie monety jej Umiejętności ataku zmieniają się w zwykłe monety.",
@@ -91,10 +86,9 @@
       "origin": "ai"
     },
     "dataList[id=136903].name": {
-      "pl": "Krucha Pomarańczowa Bańka",
+      "pl": "Kruchy pomarańczowy bąbel",
       "kr_sha256": "f55efaaab1bf3320e5bc77fc8f95d4aaf86751cdc1b20c0062af7555dd216def",
-      "en_sha256": "ba7145065eb21596b794420ca4dad3597e1d379f60abdb8fcff26455e1a1880f",
-      "origin": "ai"
+      "en_sha256": "ba7145065eb21596b794420ca4dad3597e1d379f60abdb8fcff26455e1a1880f"
     },
     "dataList[id=136904].desc": {
       "pl": "przy pokonaniu wroga przywołuje 1 BongBong\nna koniec tury, przy 0 [RunHallway], przywołuje w następnej turze maksymalną liczbę BongBongów",
@@ -109,10 +103,9 @@
       "origin": "ai"
     },
     "dataList[id=136904].name": {
-      "pl": "Produkcja Żywności",
+      "pl": "Produkcja żywności",
       "kr_sha256": "84015f12afdb656857c60a7016e156bb790c7d92378a48b2170009aa593d1a4b",
-      "en_sha256": "1023f33093b83c0bf7672c8220a81a097854a5aebe113b1b7b692b4e20d1c1fc",
-      "origin": "ai"
+      "en_sha256": "1023f33093b83c0bf7672c8220a81a097854a5aebe113b1b7b692b4e20d1c1fc"
     }
   }
 }

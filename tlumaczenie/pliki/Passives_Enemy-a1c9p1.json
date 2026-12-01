@@ -7,10 +7,9 @@
       "origin": "ai"
     },
     "dataList[id=9103601].name": {
-      "pl": "Dzieło Piastuna z Serdecznego Palca",
+      "pl": "Dzieło Ojca Serdecznego Palca",
       "kr_sha256": "739a2adaeee2489fb3d529b8c70840049a64c74ab033b6ae5513842853ee3792",
-      "en_sha256": "b7ac6fc44755da767ca256de72e2124272f4572c10b222e82a6b96bfe70dc432",
-      "origin": "ai"
+      "en_sha256": "b7ac6fc44755da767ca256de72e2124272f4572c10b222e82a6b96bfe70dc432"
     },
     "dataList[id=9103801].desc": {
       "pl": "przy Przełamaniu dochodzi do siebie z Przełamania w następnej turze i zyskuje 2 [Binding]\nnastępnie na każdym Początku tury zyskuje 2 [Vulnerable] i 1 [Enhancement]",
@@ -19,10 +18,9 @@
       "origin": "ai"
     },
     "dataList[id=9103801].name": {
-      "pl": "Węzeł Przywiązany do Kości",
+      "pl": "Węzeł zawiązany na kościach",
       "kr_sha256": "021b174001d06de777f6884b2f5a8c8156ad46cd37aaa45c838302c5a584fc25",
-      "en_sha256": "dec701b13681a45ed9f6751001b27f98354d48bbd42c0717c2a775f0c5ccfa36",
-      "origin": "ai"
+      "en_sha256": "dec701b13681a45ed9f6751001b27f98354d48bbd42c0717c2a775f0c5ccfa36"
     },
     "dataList[id=9103802].desc": {
       "pl": "po wygranej w Starciu: nakłada 1 [PinkRibbon_Ishmael]",
@@ -31,10 +29,9 @@
       "origin": "ai"
     },
     "dataList[id=9103802].name": {
-      "pl": "Różowe Wstążki",
+      "pl": "Różowe wstążki",
       "kr_sha256": "a3beef7f2504c9fb26bb01a3aec5788775a4b54f0e360a25c5ec5db1feea3c9f",
-      "en_sha256": "3a6234b34ec9259a26b43dfdc86b1f235503e909a4a9a1949986ad9e1c359bb5",
-      "origin": "ai"
+      "en_sha256": "3a6234b34ec9259a26b43dfdc86b1f235503e909a4a9a1949986ad9e1c359bb5"
     }
   }
 }

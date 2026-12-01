@@ -7,10 +7,9 @@
       "origin": "ai"
     },
     "dataList[id=9008301].name": {
-      "pl": "Więź z Wielorybem",
+      "pl": "Więź z wielorybem",
       "kr_sha256": "780178b396bdc900745126648f5ddcbb62218b659f21dfc560db6cc56dcbed07",
-      "en_sha256": "fa17dc63aa6206ab8d676d782c76cbc00cd184eae82a94fa6166d2fe374921b4",
-      "origin": "ai"
+      "en_sha256": "fa17dc63aa6206ab8d676d782c76cbc00cd184eae82a94fa6166d2fe374921b4"
     },
     "dataList[id=9008302].desc": {
       "pl": "po śmierci zadaje połączonym Syrenom 10 obrażeń i nakłada im 2 Wzrost Obrażeń w następnej turze.\npowiązane Syreny nie mogą stracić przez te obrażenia więcej HP niż do 1.",
@@ -19,10 +18,9 @@
       "origin": "ai"
     },
     "dataList[id=9008302].name": {
-      "pl": "Połączony Ból",
+      "pl": "Wspólny ból",
       "kr_sha256": "1a61732cd65de96bd2a6795c5b1f19ada0a4be5c5f3fbbda64483972890d3d30",
-      "en_sha256": "ac36b0f105ce664a6ee20fb909f1006d9677522c7ddd550c1951c797b18288ec",
-      "origin": "ai"
+      "en_sha256": "ac36b0f105ce664a6ee20fb909f1006d9677522c7ddd550c1951c797b18288ec"
     },
     "dataList[id=9008401].desc": {
       "pl": "gdy ta jednostka ma <sprite name=\"Breath\"><color=#f8c200><u><link=\"Breath\">Oddech</link></u></color>, przy wygranej Starciu zyskuje 5 <sprite name=\"Breath\"><color=#f8c200><u><link=\"Breath\">Oddechu</link></u></color>.",
@@ -31,10 +29,9 @@
       "origin": "ai"
     },
     "dataList[id=9008401].name": {
-      "pl": "Swobodny Oddech",
+      "pl": "Swobodny oddech",
       "kr_sha256": "aec025178c377b76dd27cf136f09f33125c42e27512941d0d21c6fcc3b2c6e14",
-      "en_sha256": "e2a3196b775e0dd771cdc5b4c3c933bba97f39b9cc1c3b5b5ebe73c38c516a84",
-      "origin": "ai"
+      "en_sha256": "e2a3196b775e0dd771cdc5b4c3c933bba97f39b9cc1c3b5b5ebe73c38c516a84"
     },
     "dataList[id=9008402].desc": {
       "pl": "w każdej turze, gdy pierwsza Moneta trafia Awersem, zyskuje 1 Wzrost Obrażeń w następnej turze.\ngdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej turze",
@@ -43,10 +40,9 @@
       "origin": "ai"
     },
     "dataList[id=9008402].name": {
-      "pl": "Dwie Strony Monety",
+      "pl": "Dwie strony monety",
       "kr_sha256": "27f66678eaf2ea969ecbd4e96f3d8586549de399f40f2f9f4aae517bc07d72ec",
-      "en_sha256": "270c4b9d863a9676f6c91fc5d8fcb0a874bf62571e303b2f618e485dd0915754",
-      "origin": "ai"
+      "en_sha256": "270c4b9d863a9676f6c91fc5d8fcb0a874bf62571e303b2f618e485dd0915754"
     },
     "dataList[id=9008601].desc": {
       "pl": "przy trafieniu, jeżeli cel ma <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Krwawienie</link></u></color>, przywraca SP równe <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Krwawieniu</link></u></color> celu",
@@ -55,10 +51,9 @@
       "origin": "ai"
     },
     "dataList[id=9008601].name": {
-      "pl": "Nie Kłuje?",
+      "pl": "Szczypie, co?",
       "kr_sha256": "bbd6ab2fcb6cfb8fb2a7478d482140fe6f5048e8b6547d487937b44fceda3c93",
-      "en_sha256": "fa0c59fc57b6c1a4db7c0f8255fb6639721138498446989068b1af41d1cc9da0",
-      "origin": "ai"
+      "en_sha256": "fa0c59fc57b6c1a4db7c0f8255fb6639721138498446989068b1af41d1cc9da0"
     },
     "dataList[id=9008701].desc": {
       "pl": "zyskując <sprite name=\"Protection\"><color=#f8c200><u><link=\"Protection\">Ochronę</link></u></color>, przy Szybkości 1 zyskuje dodatkowo 1 <sprite name=\"Protection\"><color=#f8c200><u><link=\"Protection\">Ochrony</link></u></color>.",
@@ -67,10 +62,9 @@
       "origin": "ai"
     },
     "dataList[id=9008701].name": {
-      "pl": "Na Linię Frontu!!",
+      "pl": "Na pierwszą linię!!",
       "kr_sha256": "664985fbd5585bb58f8ca9f413ed0bc0d9f45579b817c58d6e42f06609c18e3f",
-      "en_sha256": "8b7055a29d53011adae3afe2e338e3e2c741cbbeee1509cf853433b826b33ff3",
-      "origin": "ai"
+      "en_sha256": "8b7055a29d53011adae3afe2e338e3e2c741cbbeee1509cf853433b826b33ff3"
     },
     "dataList[id=9008702].desc": {
       "pl": "przy trafieniu, jeżeli cel ma <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Krwawienie</link></u></color>, przywraca SP równe <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Krwawieniu</link></u></color> celu",
@@ -79,10 +73,9 @@
       "origin": "ai"
     },
     "dataList[id=9008702].name": {
-      "pl": "Nie Kłuje?",
+      "pl": "Szczypie, co?",
       "kr_sha256": "bbd6ab2fcb6cfb8fb2a7478d482140fe6f5048e8b6547d487937b44fceda3c93",
-      "en_sha256": "fa0c59fc57b6c1a4db7c0f8255fb6639721138498446989068b1af41d1cc9da0",
-      "origin": "ai"
+      "en_sha256": "fa0c59fc57b6c1a4db7c0f8255fb6639721138498446989068b1af41d1cc9da0"
     },
     "dataList[id=9101101].desc": {
       "pl": "gdy ta jednostka zostaje pokonana, zadaje obrażenia Whale of the Porous Hand",
@@ -91,10 +84,9 @@
       "origin": "ai"
     },
     "dataList[id=9101101].name": {
-      "pl": "Więź z Wielorybem",
+      "pl": "Więź z wielorybem",
       "kr_sha256": "780178b396bdc900745126648f5ddcbb62218b659f21dfc560db6cc56dcbed07",
-      "en_sha256": "fa17dc63aa6206ab8d676d782c76cbc00cd184eae82a94fa6166d2fe374921b4",
-      "origin": "ai"
+      "en_sha256": "fa17dc63aa6206ab8d676d782c76cbc00cd184eae82a94fa6166d2fe374921b4"
     },
     "dataList[id=9101201].desc": {
       "pl": "w każdej turze, gdy pierwsza Moneta trafia Awersem, zyskuje 2 Wzrost Obrażeń i 1 Wzrost Mocy Ataku w następnej turze.\ngdy pierwsza Moneta trafia Rewersem, zyskuje 2 Spadek Obrażeń i 1 Spadek Mocy Ataku w następnej turze",
@@ -103,10 +95,9 @@
       "origin": "ai"
     },
     "dataList[id=9101201].name": {
-      "pl": "Dwie Strony Monety",
+      "pl": "Dwie strony monety",
       "kr_sha256": "27f66678eaf2ea969ecbd4e96f3d8586549de399f40f2f9f4aae517bc07d72ec",
-      "en_sha256": "270c4b9d863a9676f6c91fc5d8fcb0a874bf62571e303b2f618e485dd0915754",
-      "origin": "ai"
+      "en_sha256": "270c4b9d863a9676f6c91fc5d8fcb0a874bf62571e303b2f618e485dd0915754"
     },
     "dataList[id=9101202].desc": {
       "pl": "po przegranej w Starciu zyskuje 4 Oddechu i 3 Licznika Oddechu.",
@@ -115,10 +106,9 @@
       "origin": "ai"
     },
     "dataList[id=9101202].name": {
-      "pl": "Nie… Odejdź ode Mnie!",
+      "pl": "Czekaj… nie podchodź!",
       "kr_sha256": "a0da0dbf8c627cb4ed3b368d245d52cd501c6d2e9caf88c30bc3a9b6c874da3b",
-      "en_sha256": "b4478440655807051f572002feb922a1d1e95e184a2e1b6301d607e85bdeac47",
-      "origin": "ai"
+      "en_sha256": "b4478440655807051f572002feb922a1d1e95e184a2e1b6301d607e85bdeac47"
     },
     "dataList[id=9101203].desc": {
       "pl": "przy trafieniu krytycznym zyskuje 1 Wzmocnienia Monet Plus w następnej turze.\nprzywraca 15 SP sobie.\npozostali sojusznicy przywracają 10 SP\n(1 raz na turę)",
@@ -127,10 +117,9 @@
       "origin": "ai"
     },
     "dataList[id=9101203].name": {
-      "pl": "Hurra, Ludzie!",
+      "pl": "Wiwat!",
       "kr_sha256": "e64d448043343611a1ec10d120e2c765542a987805e0a4c255b5244db281bd84",
-      "en_sha256": "a907e54a12721dafc9f66bf32f10f9f588d8a1aaa2a7aa7408e7bae8436e253f",
-      "origin": "ai"
+      "en_sha256": "a907e54a12721dafc9f66bf32f10f9f588d8a1aaa2a7aa7408e7bae8436e253f"
     },
     "dataList[id=9101204].desc": {
       "pl": "pojmanie w tej walce powoduje utratę 30 SP przez wszystkich sojuszników",
@@ -139,10 +128,9 @@
       "origin": "ai"
     },
     "dataList[id=9101204].name": {
-      "pl": "Co Wy Wyprawiacie?!",
+      "pl": "Co wy wyprawiacie?",
       "kr_sha256": "3fde2fa9267366360e87bef71c14c6b86d9df5b81a2a7ed3ede615b45f9eee22",
-      "en_sha256": "29f14e56fd822b165f38e2bae47b5bf42fe16e3a81fd3414aed03bd17367c158",
-      "origin": "ai"
+      "en_sha256": "29f14e56fd822b165f38e2bae47b5bf42fe16e3a81fd3414aed03bd17367c158"
     },
     "dataList[id=9101205].desc": {
       "pl": "przy trafieniu, jeżeli cel ma <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Krwawienie</link></u></color>, przywraca SP równe <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Krwawieniu</link></u></color> celu",
@@ -151,10 +139,9 @@
       "origin": "ai"
     },
     "dataList[id=9101205].name": {
-      "pl": "Nie Kłuje?",
+      "pl": "Szczypie, co?",
       "kr_sha256": "bbd6ab2fcb6cfb8fb2a7478d482140fe6f5048e8b6547d487937b44fceda3c93",
-      "en_sha256": "fa0c59fc57b6c1a4db7c0f8255fb6639721138498446989068b1af41d1cc9da0",
-      "origin": "ai"
+      "en_sha256": "fa0c59fc57b6c1a4db7c0f8255fb6639721138498446989068b1af41d1cc9da0"
     }
   }
 }

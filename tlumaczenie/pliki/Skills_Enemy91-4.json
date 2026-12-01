@@ -13,10 +13,9 @@
       "origin": "ai"
     },
     "dataList[id=9007701].levelList[level=1].name": {
-      "pl": "Gwah",
+      "pl": "Kłak",
       "kr_sha256": "2a627de0c61edf37e3a8a317cfbb585fa1263cdc5cfddfd9edbef6008e251475",
-      "en_sha256": "4ae01b1beadfbf42deabc2f5c77361048e06a8e60ba9d02ae1dd8a0efe514b49",
-      "origin": "ai"
+      "en_sha256": "4ae01b1beadfbf42deabc2f5c77361048e06a8e60ba9d02ae1dd8a0efe514b49"
     },
     "dataList[id=9007702].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] zwiększa Licznik Rozdarcia o 2 w następnej turze",
@@ -31,10 +30,9 @@
       "origin": "ai"
     },
     "dataList[id=9007702].levelList[level=1].name": {
-      "pl": "Pancerne Tarany!",
+      "pl": "Wślizg skorupą!",
       "kr_sha256": "0695194461f2d0199846df9257c1fa9b15fe79ee132d3ffc9c539242b6369151",
-      "en_sha256": "fb77fa6488f695587dd064875a4c552d2746eb4c24534f88c9d001525847ac25",
-      "origin": "ai"
+      "en_sha256": "fb77fa6488f695587dd064875a4c552d2746eb4c24534f88c9d001525847ac25"
     },
     "dataList[id=9007703].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] Nakłada 3 Rozdarcia",
@@ -55,10 +53,9 @@
       "origin": "ai"
     },
     "dataList[id=9007703].levelList[level=1].name": {
-      "pl": "Gwaaah!",
+      "pl": "Kłaaak!",
       "kr_sha256": "c05c1343027d13ba49bcc807070d0ecb634bf2c60e853fcb29b9d6d0e9d85f57",
-      "en_sha256": "082e8b655d6ba164c9268879f3b6945cf2bf3602fc1f900cfa45c370158e14b1",
-      "origin": "ai"
+      "en_sha256": "082e8b655d6ba164c9268879f3b6945cf2bf3602fc1f900cfa45c370158e14b1"
     },
     "dataList[id=9007704].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] Zwiększa Licznik Rozdarcia o 5",
@@ -67,10 +64,9 @@
       "origin": "ai"
     },
     "dataList[id=9007704].levelList[level=1].name": {
-      "pl": "Pienienie",
+      "pl": "Piana z pyska",
       "kr_sha256": "6a120cdb8c803c18d373c9b50c728100cde3e1bbefc98d0344798cebd345124c",
-      "en_sha256": "970fbf86c7ea01b375043b16ad4881c1a128f898652ad7712c1aad4417cf3264",
-      "origin": "ai"
+      "en_sha256": "970fbf86c7ea01b375043b16ad4881c1a128f898652ad7712c1aad4417cf3264"
     },
     "dataList[id=9007705].levelList[level=1].desc": {
       "pl": "[StartBattle] w tej turze, gdy jednostka ma HP Tarczy i zostanie zaatakowana, odbija 4 obrażeń Cięcia na atakującego",
@@ -79,10 +75,9 @@
       "origin": "ai"
     },
     "dataList[id=9007705].levelList[level=1].name": {
-      "pl": "Pustelnik",
+      "pl": "Krabi unik",
       "kr_sha256": "74e90e4365e4347aab35ef9b92ec530d086a449d23e8b93506eb0819a66b8aef",
-      "en_sha256": "48e31fa01d31aed0fca812fca689a3823313ad9011ac848e952089bb55408c90",
-      "origin": "ai"
+      "en_sha256": "48e31fa01d31aed0fca812fca689a3823313ad9011ac848e952089bb55408c90"
     },
     "dataList[id=9007801].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttackHead] Nakłada 3 Rozdarcia",
@@ -97,10 +92,9 @@
       "origin": "ai"
     },
     "dataList[id=9007801].levelList[level=1].name": {
-      "pl": "Gwah",
+      "pl": "Kłak",
       "kr_sha256": "2a627de0c61edf37e3a8a317cfbb585fa1263cdc5cfddfd9edbef6008e251475",
-      "en_sha256": "4ae01b1beadfbf42deabc2f5c77361048e06a8e60ba9d02ae1dd8a0efe514b49",
-      "origin": "ai"
+      "en_sha256": "4ae01b1beadfbf42deabc2f5c77361048e06a8e60ba9d02ae1dd8a0efe514b49"
     },
     "dataList[id=9007802].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] zwiększa Licznik Rozdarcia o 2 w następnej turze",
@@ -115,10 +109,9 @@
       "origin": "ai"
     },
     "dataList[id=9007802].levelList[level=1].name": {
-      "pl": "Pancerne Tarany!",
+      "pl": "Wślizg skorupą!",
       "kr_sha256": "0695194461f2d0199846df9257c1fa9b15fe79ee132d3ffc9c539242b6369151",
-      "en_sha256": "fb77fa6488f695587dd064875a4c552d2746eb4c24534f88c9d001525847ac25",
-      "origin": "ai"
+      "en_sha256": "fb77fa6488f695587dd064875a4c552d2746eb4c24534f88c9d001525847ac25"
     },
     "dataList[id=9007803].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] Nakłada 3 Rozdarcia",
@@ -139,10 +132,9 @@
       "origin": "ai"
     },
     "dataList[id=9007803].levelList[level=1].name": {
-      "pl": "Gwaaah!",
+      "pl": "Kłaaak!",
       "kr_sha256": "c05c1343027d13ba49bcc807070d0ecb634bf2c60e853fcb29b9d6d0e9d85f57",
-      "en_sha256": "082e8b655d6ba164c9268879f3b6945cf2bf3602fc1f900cfa45c370158e14b1",
-      "origin": "ai"
+      "en_sha256": "082e8b655d6ba164c9268879f3b6945cf2bf3602fc1f900cfa45c370158e14b1"
     },
     "dataList[id=9007804].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] Zwiększa Licznik Rozdarcia o 5",
@@ -151,10 +143,9 @@
       "origin": "ai"
     },
     "dataList[id=9007804].levelList[level=1].name": {
-      "pl": "Pienienie",
+      "pl": "Piana z pyska",
       "kr_sha256": "6a120cdb8c803c18d373c9b50c728100cde3e1bbefc98d0344798cebd345124c",
-      "en_sha256": "970fbf86c7ea01b375043b16ad4881c1a128f898652ad7712c1aad4417cf3264",
-      "origin": "ai"
+      "en_sha256": "970fbf86c7ea01b375043b16ad4881c1a128f898652ad7712c1aad4417cf3264"
     },
     "dataList[id=9007805].levelList[level=1].desc": {
       "pl": "[StartBattle] w tej turze, gdy jednostka ma HP Tarczy i zostanie zaatakowana, odbija 4 obrażeń Przebicia na atakującego",
@@ -163,10 +154,9 @@
       "origin": "ai"
     },
     "dataList[id=9007805].levelList[level=1].name": {
-      "pl": "Pustelnik",
+      "pl": "Krabi unik",
       "kr_sha256": "74e90e4365e4347aab35ef9b92ec530d086a449d23e8b93506eb0819a66b8aef",
-      "en_sha256": "48e31fa01d31aed0fca812fca689a3823313ad9011ac848e952089bb55408c90",
-      "origin": "ai"
+      "en_sha256": "48e31fa01d31aed0fca812fca689a3823313ad9011ac848e952089bb55408c90"
     },
     "dataList[id=9007901].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttackHead] Nakłada 3 Rozdarcia",
@@ -181,10 +171,9 @@
       "origin": "ai"
     },
     "dataList[id=9007901].levelList[level=1].name": {
-      "pl": "Gwah",
+      "pl": "Kłak",
       "kr_sha256": "2a627de0c61edf37e3a8a317cfbb585fa1263cdc5cfddfd9edbef6008e251475",
-      "en_sha256": "4ae01b1beadfbf42deabc2f5c77361048e06a8e60ba9d02ae1dd8a0efe514b49",
-      "origin": "ai"
+      "en_sha256": "4ae01b1beadfbf42deabc2f5c77361048e06a8e60ba9d02ae1dd8a0efe514b49"
     },
     "dataList[id=9007902].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] zwiększa Licznik Rozdarcia o 2 w następnej turze",
@@ -199,10 +188,9 @@
       "origin": "ai"
     },
     "dataList[id=9007902].levelList[level=1].name": {
-      "pl": "Pancerne Tarany!",
+      "pl": "Wślizg skorupą!",
       "kr_sha256": "0695194461f2d0199846df9257c1fa9b15fe79ee132d3ffc9c539242b6369151",
-      "en_sha256": "fb77fa6488f695587dd064875a4c552d2746eb4c24534f88c9d001525847ac25",
-      "origin": "ai"
+      "en_sha256": "fb77fa6488f695587dd064875a4c552d2746eb4c24534f88c9d001525847ac25"
     },
     "dataList[id=9007903].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] Nakłada 3 Rozdarcia",
@@ -223,10 +211,9 @@
       "origin": "ai"
     },
     "dataList[id=9007903].levelList[level=1].name": {
-      "pl": "Gwaaah!",
+      "pl": "Kłaaak!",
       "kr_sha256": "c05c1343027d13ba49bcc807070d0ecb634bf2c60e853fcb29b9d6d0e9d85f57",
-      "en_sha256": "082e8b655d6ba164c9268879f3b6945cf2bf3602fc1f900cfa45c370158e14b1",
-      "origin": "ai"
+      "en_sha256": "082e8b655d6ba164c9268879f3b6945cf2bf3602fc1f900cfa45c370158e14b1"
     },
     "dataList[id=9007904].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] Zwiększa Licznik Rozdarcia o 5",
@@ -235,10 +222,9 @@
       "origin": "ai"
     },
     "dataList[id=9007904].levelList[level=1].name": {
-      "pl": "Pienienie",
+      "pl": "Piana z pyska",
       "kr_sha256": "6a120cdb8c803c18d373c9b50c728100cde3e1bbefc98d0344798cebd345124c",
-      "en_sha256": "970fbf86c7ea01b375043b16ad4881c1a128f898652ad7712c1aad4417cf3264",
-      "origin": "ai"
+      "en_sha256": "970fbf86c7ea01b375043b16ad4881c1a128f898652ad7712c1aad4417cf3264"
     },
     "dataList[id=9007905].levelList[level=1].desc": {
       "pl": "[StartBattle] w tej turze, gdy jednostka ma HP Tarczy i zostanie zaatakowana, odbija 4 obrażeń Uderzenia na atakującego",
@@ -247,10 +233,9 @@
       "origin": "ai"
     },
     "dataList[id=9007905].levelList[level=1].name": {
-      "pl": "Pustelnik",
+      "pl": "Krabi unik",
       "kr_sha256": "74e90e4365e4347aab35ef9b92ec530d086a449d23e8b93506eb0819a66b8aef",
-      "en_sha256": "48e31fa01d31aed0fca812fca689a3823313ad9011ac848e952089bb55408c90",
-      "origin": "ai"
+      "en_sha256": "48e31fa01d31aed0fca812fca689a3823313ad9011ac848e952089bb55408c90"
     },
     "dataList[id=9008001].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] Nakłada 5 Rozdarcia",
@@ -259,10 +244,9 @@
       "origin": "ai"
     },
     "dataList[id=9008001].levelList[level=1].name": {
-      "pl": "Bęc",
+      "pl": "Walnięcie",
       "kr_sha256": "9359914af1e2bfc624813a38371230f433c57c271f119dc39c5efe5eac00a56d",
-      "en_sha256": "5c3a36eb4c654a467a21febfc48620a8ae8c6ba5fd2c4a851e626e2db9f1046e",
-      "origin": "ai"
+      "en_sha256": "5c3a36eb4c654a467a21febfc48620a8ae8c6ba5fd2c4a851e626e2db9f1046e"
     },
     "dataList[id=9008002].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] Zwiększa Licznik Rozdarcia o 2",
@@ -283,10 +267,9 @@
       "origin": "ai"
     },
     "dataList[id=9008002].levelList[level=1].name": {
-      "pl": "Bęc Bęc Bęc",
+      "pl": "Walenie",
       "kr_sha256": "25505253f88b30df4ee2812c15fb1d820b84ab5fda99daf2531a03f3a683386a",
-      "en_sha256": "8d3ffe932e0a00d5f979c83b57915445d6b3ccd41d843b43b5230d61916c8abf",
-      "origin": "ai"
+      "en_sha256": "8d3ffe932e0a00d5f979c83b57915445d6b3ccd41d843b43b5230d61916c8abf"
     },
     "dataList[id=9008003].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] Zwiększa Licznik Rozdarcia o 5",
@@ -301,10 +284,9 @@
       "origin": "ai"
     },
     "dataList[id=9008003].levelList[level=1].name": {
-      "pl": "Pienienie",
+      "pl": "Piana z pyska",
       "kr_sha256": "6a120cdb8c803c18d373c9b50c728100cde3e1bbefc98d0344798cebd345124c",
-      "en_sha256": "970fbf86c7ea01b375043b16ad4881c1a128f898652ad7712c1aad4417cf3264",
-      "origin": "ai"
+      "en_sha256": "970fbf86c7ea01b375043b16ad4881c1a128f898652ad7712c1aad4417cf3264"
     },
     "dataList[id=9008004].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 10 Rozdarcia",
@@ -319,10 +301,9 @@
       "origin": "ai"
     },
     "dataList[id=9008004].levelList[level=1].name": {
-      "pl": "Ostrzał Krabiem!",
+      "pl": "Wystrzał krabowych flaków!",
       "kr_sha256": "70a57912e6df9e01f9b8cc157096c8073785c3fe2015d680d7bed45cf64afef3",
-      "en_sha256": "dd3f73a931e58145e55f9bf891304ea9a270b0044317487ff549f20ced987321",
-      "origin": "ai"
+      "en_sha256": "dd3f73a931e58145e55f9bf891304ea9a270b0044317487ff549f20ced987321"
     },
     "dataList[id=9008005].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttackHead] Nakłada 2 Rozdarcia",
@@ -343,10 +324,9 @@
       "origin": "ai"
     },
     "dataList[id=9008005].levelList[level=1].name": {
-      "pl": "GUOH!",
+      "pl": "KŁOO!",
       "kr_sha256": "79c55bb5f67e538381c4d04b8d4c4fc19789d8c6bdc2e3a7343315a7bc0167cb",
-      "en_sha256": "e62b2da023105ef9b5b2f888f786afce3c18a32206c6a354a78981d9ff3adc66",
-      "origin": "ai"
+      "en_sha256": "e62b2da023105ef9b5b2f888f786afce3c18a32206c6a354a78981d9ff3adc66"
     },
     "dataList[id=9008101].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] Nakłada 5 Rozdarcia",
@@ -355,10 +335,9 @@
       "origin": "ai"
     },
     "dataList[id=9008101].levelList[level=1].name": {
-      "pl": "Bęc",
+      "pl": "Walnięcie",
       "kr_sha256": "9359914af1e2bfc624813a38371230f433c57c271f119dc39c5efe5eac00a56d",
-      "en_sha256": "5c3a36eb4c654a467a21febfc48620a8ae8c6ba5fd2c4a851e626e2db9f1046e",
-      "origin": "ai"
+      "en_sha256": "5c3a36eb4c654a467a21febfc48620a8ae8c6ba5fd2c4a851e626e2db9f1046e"
     },
     "dataList[id=9008102].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] Zwiększa Licznik Rozdarcia o 2",
@@ -379,10 +358,9 @@
       "origin": "ai"
     },
     "dataList[id=9008102].levelList[level=1].name": {
-      "pl": "Bęc Bęc Bęc",
+      "pl": "Walenie",
       "kr_sha256": "25505253f88b30df4ee2812c15fb1d820b84ab5fda99daf2531a03f3a683386a",
-      "en_sha256": "8d3ffe932e0a00d5f979c83b57915445d6b3ccd41d843b43b5230d61916c8abf",
-      "origin": "ai"
+      "en_sha256": "8d3ffe932e0a00d5f979c83b57915445d6b3ccd41d843b43b5230d61916c8abf"
     },
     "dataList[id=9008103].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] Zwiększa Licznik Rozdarcia o 5",
@@ -397,10 +375,9 @@
       "origin": "ai"
     },
     "dataList[id=9008103].levelList[level=1].name": {
-      "pl": "Pienienie",
+      "pl": "Piana z pyska",
       "kr_sha256": "6a120cdb8c803c18d373c9b50c728100cde3e1bbefc98d0344798cebd345124c",
-      "en_sha256": "970fbf86c7ea01b375043b16ad4881c1a128f898652ad7712c1aad4417cf3264",
-      "origin": "ai"
+      "en_sha256": "970fbf86c7ea01b375043b16ad4881c1a128f898652ad7712c1aad4417cf3264"
     },
     "dataList[id=9008104].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 3 Kruchości Przebicia w następnej turze",
@@ -409,10 +386,9 @@
       "origin": "ai"
     },
     "dataList[id=9008104].levelList[level=1].name": {
-      "pl": "Pancerne Tarany!!!",
+      "pl": "Wślizg skorupą!!!",
       "kr_sha256": "e3bf209d5c50dc0f7e9b160b2da4be562059397c7b23189f6d65f23cc23300ca",
-      "en_sha256": "93071845c6e82c9e19476b0b0bfe5eb70dabf438efa4d05efe5c5270653c0a38",
-      "origin": "ai"
+      "en_sha256": "93071845c6e82c9e19476b0b0bfe5eb70dabf438efa4d05efe5c5270653c0a38"
     },
     "dataList[id=9008105].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] zużywa 1 Strzał Zrzuconym Pancerzem",
@@ -427,10 +403,9 @@
       "origin": "ai"
     },
     "dataList[id=9008105].levelList[level=1].name": {
-      "pl": "Strzał Wylinki",
+      "pl": "Wystrzał ze starej skorupy",
       "kr_sha256": "0d46bc5333850745ab9014b4dcdd7fe9156ebdcde74f471c4dd79acdf56dee1f",
-      "en_sha256": "a5832e8782b7ceb4127a376fb358ba9a3c871809c09995a6ecde90170f7d2b17",
-      "origin": "ai"
+      "en_sha256": "a5832e8782b7ceb4127a376fb358ba9a3c871809c09995a6ecde90170f7d2b17"
     },
     "dataList[id=9008106].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttackHead] Nakłada 2 Rozdarcia",
@@ -451,10 +426,9 @@
       "origin": "ai"
     },
     "dataList[id=9008106].levelList[level=1].name": {
-      "pl": "GUOH!",
+      "pl": "KŁOO!",
       "kr_sha256": "79c55bb5f67e538381c4d04b8d4c4fc19789d8c6bdc2e3a7343315a7bc0167cb",
-      "en_sha256": "e62b2da023105ef9b5b2f888f786afce3c18a32206c6a354a78981d9ff3adc66",
-      "origin": "ai"
+      "en_sha256": "e62b2da023105ef9b5b2f888f786afce3c18a32206c6a354a78981d9ff3adc66"
     }
   }
 }

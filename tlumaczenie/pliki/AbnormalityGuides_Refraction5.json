@@ -7,10 +7,9 @@
       "origin": "ai"
     },
     "dataList[id=8630].name": {
-      "pl": "Strzelec Przeklętej Kuli",
+      "pl": "Strzelec Złowieszczej Kuli",
       "kr_sha256": "1f9d73b27beedb97ca9a33e21af9249434160212473d97a11be86930378fb0fc",
-      "en_sha256": "2b8e4074aa3fe1d16dd33620a31cfd47bc5c93d661da9a8dfc54a8b964254720",
-      "origin": "ai"
+      "en_sha256": "2b8e4074aa3fe1d16dd33620a31cfd47bc5c93d661da9a8dfc54a8b964254720"
     },
     "dataList[id=8630].storyList[level=1].story": {
       "pl": "Hej! To robimy teraz logi audio, co? U mnie śmiga! Świetnie!\n\nAle ja nie wiem, jak to cudo ma nagrać choćby jedno słowo z tego huraganu!\n\nA, ten ku— Ten zwariowany skurwysyn nie przestaje strzelać z krwawej broni w naszą stronę! Nie słyszę własnych myśli, cholera!\n\nTsk… Chyba poradzą sobie z szumem w postprodukcji. No dobra, zaczynamy, chyba!\n\nTen ma jakiś dziwaczny dym albo ogień, czy jakąś gnojkę palącą się od głowy! Ubrany też w jakiś żołnierski kostium!\n\nSłuchałem go ziającego i ziającego, i podobno był w jakiejś wojnie czy coś!\n\nChyba celuje w nasze głowy, ale to nie jest nic nadzwyczajnego, co nie? Każdy, kto idzie na zabójstwo, i tak idzie na głowę!\n\nJa też, zwłaszcza gdy chcę mieć pewność, że są martwi na dobre!\n\nNie wygląda jednak na najbardziej skomplikowanego wroga! Widzę jasno, w kogo ten gnój celuje.\n\n→ No więc, Heath, o słynnych ostatnich słowach…\n\n→ Mm. Konwersja audio-na-tekst wygląda na sprawną. Dobra robota.\n\n→ Haah… no i o co chodzi. Myślałem, że powaliłem go, gdy się zderzyliśmy, to co z diabłem się stało?\n\n→ Obserwacja: raz namierzony przez istotę, pocisk zawsze trafia cel, niezależnie od wyniku zderzenia.\n\n→ Hoh? Czemuż tedy po prostu nie uniknąłeś pocisku?!\n\n… Myślisz, że dostanie w twarz to mój celowy zamysł, dziewko?!",
@@ -39,8 +38,7 @@
     "dataList[id=8632].name": {
       "pl": "Śpiwór Minionych Dni",
       "kr_sha256": "0d8e6f3ae6898b1f36760c5bb5b96f64c48fdc6d7c87d18f21769f77c1a26881",
-      "en_sha256": "d872effce50f3ecd47d7da3f3596c0195c6b362c98b21cebce5c10ab6986284b",
-      "origin": "ai"
+      "en_sha256": "d872effce50f3ecd47d7da3f3596c0195c6b362c98b21cebce5c10ab6986284b"
     },
     "dataList[id=8632].storyList[level=1].story": {
       "pl": "Wykonuję sprawozdanie poobojowe zgodnie z rozkazem Kierownika.\n\nZ istotą zetknęliśmy się około godziny 10:40 dziś.\n\nPrzybiera ona formę gigantycznej czaszki, co wyjaśnia łatwość identyfikacji tego wroga.\n\n(Ciężki oddech) Rozmiar czaszki jest dość onieśmielający, a jej cechą jest to, co wygląda na podporę jakby kręgosłupa otoczonego żebrami.\n\nChoć może robię tu dość duży skok logiczny… (Ciężki oddech) można przyjąć, że reszta jej kształtu nie jest tak niepodobna do ludzkiej budowy kostnej.\n\nPoczątkowo próbowaliśmy wykorzystać odpowiedniki zwykłych słabości zidentyfikowanych na ciałach ludzkich na podstawie tego podobieństwa. Jednak…\n\n… gdy zaobserwowaliśmy jej rozciągliwy kręgosłup (Ciężki oddech) i przekształcanie żeber w formy ramion lub skrzydeł, plan natychmiast odrzucono.\n\nPo raz kolejny okazuje się prawdziwe, że(Ciężki oddech) taktyki oparte na normalnym rozumieniu powszechnych zmysłów(Ciężki oddech) nie zawsze są użyteczne wobec tych potworów. Nie było to jednak wszystko na nic.\n\nW procesie analizy tego wroga zdołaliśmy zidentyfikować ciemną istotę o sylwetce humanoidy wewnątrz jej ciała(Ciężki oddech). Choć jej dokładne funkcje dopiero zostaną zidentyfikowane, nasze obecne założenie kazałoby sądzić, że może być to główna forma istoty, lub jej rdzeń.\n\nPrzypuszczam, że jej środki agresji będą w pierwszej mierze priorytetyzować ataki natury fizycznej z użyciem jej struktur kostnych, ale… z uwagi na brak dowodów nie mogę powiedzieć na pewno.\n\nWszelkie brakujące informacje zostaną(Ciężki oddech) uzupełnione przez kolejne obserwacje; proszę konsultować ten przewodnik przy waszych(Ciężki oddech) przyszłych rozkazach.\n\nDziękuję.\n\n→ Cholera… według podręcznika jak zawsze. Jak ty w ogóle przyniosłeś cały swój szablon do nagrania głosowego?\n\n→ Łatwo. To umiejętność oczekiwana od tych w służbie Kierownika.\n\n→ No tak, pewnie… Weź jednak trochę oddechu, co? W tym raporcie było rozpraszająco dużo „Ciężkiego oddechu”.\n\n→ Hmph. Musi to być nerwowy oddech niedoświadczonych kurcząt. Ja, Outis, nie pozwalam, by tak proste raporty odbierały mi tchnienie.\n\n→ T-to nie ja. To leci z tej czaszki od momentu, gdy ją znaleźliśmy…\n\n→ Hmm. Nie ma płuc ani tchawicy, a jednak oddycha. Przez gdzie podąża jej powietrze, tak się zastanawiam — jak doskonale dziwaczne.",
@@ -69,8 +67,7 @@
     "dataList[id=8633].name": {
       "pl": "Czterysta Róż",
       "kr_sha256": "ff441815191bd6008d69a2ad43c7f4c40d248cad057d9de3ce658b4957727ffc",
-      "en_sha256": "8be5b465e620dce26a4909f8847bcabdf938a2ee5824e092628da72d4103495c",
-      "origin": "ai"
+      "en_sha256": "8be5b465e620dce26a4909f8847bcabdf938a2ee5824e092628da72d4103495c"
     },
     "dataList[id=8633].storyList[level=1].story": {
       "pl": "Smród krwi jest duszący.\n\nNa pierwszy rzut oka wygląda jak zwyczajna róża, istotnie…\n\n… lecz między każdym płatkiem lśnią oczy. Oczy z wyrazami, które znam.\n\nBłyszczące oczy nieprzezwyciężonego pragnienia, oczy nie tak odmienne od oczu głodnej krwi Rodziny.\n\nNie pragnie zabijać, ani nie pragnie szkodzić. Tamto stworzenie… ono tylko tęskni za krwią.\n\nNie przypuszczam, by tamten kwiat zawsze był tak bestialską rzeczą.\n\n… Hah. To nie tak, jakbym był w jakiejkolwiek pozycji, by litować się nad tamtym stworzeniem.\n\nHm. Zobaczmy, z czym mamy do czynienia… Czyżby uderzała nas winoroślą? Tak proste strategie nie przedstawią nam małego lub żadnego ryzyka.\n\nIstotnie, czerwone, zakrwawione płatki najpewniej wykorystają swoje krwawe zasoby, by na nas napaść. Będziemy musieli uważać na ten aspekt.\n\nHm, jak powinienem sformułować te obserwacje, by naturalnie przekazać te ustalenia Kierownika Esq—\n\n… Chwilka. C-czy to urządzenie— Stańcie, czyż to kontraptum już nie zaczęło… nagrywać?\n\nM-młoda Faust, muszę Cię o przysługę prosić— być może, udostępniłabyś mi szansę odrzucenia tego zapisu na rzecz nowego…\n→ Z dobrym uzasadnieniem, tak. To możliwe.\n→ Ooh! Wtedy proszę cię, młoda Faust! Najmniejszy błąd został tu popełniony, z racji mojego niedoświadczenia w tej szczególnej metodzie nagrywania głosu.\n→ Odmowa z powodu niewystarczającej przyczyny. Ten zapis zostanie utrzymany w obecnym stanie.\n→ (Następują dziesiątki próśb Don Quixote o ponowne nagranie, każda pojedyncza zaś podążona wiadomością odmowy od Faust.)",

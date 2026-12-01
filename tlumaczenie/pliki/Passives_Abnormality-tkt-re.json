@@ -7,10 +7,9 @@
       "origin": "ai"
     },
     "dataList[id=122801].name": {
-      "pl": "Pełna Godzina",
+      "pl": "Pełna godzina",
       "kr_sha256": "ef2d2cdc6bd9a17816d2f18a809191a7617522215b6c6cb69feeec0efbaa1d04",
-      "en_sha256": "0aa38b33435a4dbe8567e9080d5e6db05d5c8dffcd1aae6232a20e76e50d40be",
-      "origin": "ai"
+      "en_sha256": "0aa38b33435a4dbe8567e9080d5e6db05d5c8dffcd1aae6232a20e76e50d40be"
     },
     "dataList[id=122802].desc": {
       "pl": "jeżeli ta jednostka jest w stanie [TimeAcceleration], przy trafieniu zadaje dodatkowo 10% zadanych obrażeń w Atrybucie Grzechu użytej Umiejętności (2 razy na turę)",
@@ -19,10 +18,9 @@
       "origin": "ai"
     },
     "dataList[id=122802].name": {
-      "pl": "Pozostały Czas",
+      "pl": "Pozostały czas",
       "kr_sha256": "b2380ddf1f3eaefda4199a52f8df8457fccbbb4205f4948316d9bd89e7192272",
-      "en_sha256": "cd8ad67cfa74072f17a54ae598a5b9c167ea7bd57a9177c2411db572b7495492",
-      "origin": "ai"
+      "en_sha256": "cd8ad67cfa74072f17a54ae598a5b9c167ea7bd57a9177c2411db572b7495492"
     },
     "dataList[id=122901].desc": {
       "pl": "na koniec tury, jeżeli suma [LimitedTime] lub [OwnTime] tej jednostki dzieli się bez reszty przez 60, zyskuje w następnej turze 2 [SlashDamageUp] i 2 [PenetrateDamageUp]",
@@ -31,10 +29,9 @@
       "origin": "ai"
     },
     "dataList[id=122901].name": {
-      "pl": "Pełna Godzina",
+      "pl": "Pełna godzina",
       "kr_sha256": "ef2d2cdc6bd9a17816d2f18a809191a7617522215b6c6cb69feeec0efbaa1d04",
-      "en_sha256": "0aa38b33435a4dbe8567e9080d5e6db05d5c8dffcd1aae6232a20e76e50d40be",
-      "origin": "ai"
+      "en_sha256": "0aa38b33435a4dbe8567e9080d5e6db05d5c8dffcd1aae6232a20e76e50d40be"
     },
     "dataList[id=122902].desc": {
       "pl": "jeżeli ta jednostka jest w stanie [EquitableDistribution], przy trafieniu zadaje dodatkowo 10% zadanych obrażeń w Atrybucie Grzechu użytej Umiejętności (2 razy na turę)",
@@ -43,10 +40,9 @@
       "origin": "ai"
     },
     "dataList[id=122902].name": {
-      "pl": "Hiperprzyspieszenie Czasu",
+      "pl": "Hiperprzyspieszenie czasu",
       "kr_sha256": "b4ef1eea4863de6d7df8e334e06a451d5219315330c487f6e9f5dbd49df64d18",
-      "en_sha256": "8bdef37a6d28385e0744686d58fe03c7c644f107c70a426554f2fdffb23db9b2",
-      "origin": "ai"
+      "en_sha256": "8bdef37a6d28385e0744686d58fe03c7c644f107c70a426554f2fdffb23db9b2"
     },
     "dataList[id=123001].desc": {
       "pl": "na koniec tury, jeżeli ta jednostka żyje, nakłada 1 [Protection] w następnej turze na losową Część Rozpruwacza Czasu.",
@@ -55,10 +51,9 @@
       "origin": "ai"
     },
     "dataList[id=123001].name": {
-      "pl": "Hiperprzyspieszenie Czasu",
+      "pl": "Hiperprzyspieszenie czasu",
       "kr_sha256": "b4ef1eea4863de6d7df8e334e06a451d5219315330c487f6e9f5dbd49df64d18",
-      "en_sha256": "8bdef37a6d28385e0744686d58fe03c7c644f107c70a426554f2fdffb23db9b2",
-      "origin": "ai"
+      "en_sha256": "8bdef37a6d28385e0744686d58fe03c7c644f107c70a426554f2fdffb23db9b2"
     }
   }
 }

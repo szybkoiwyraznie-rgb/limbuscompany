@@ -7,10 +7,9 @@
       "origin": "ai"
     },
     "dataList[id=9021301].name": {
-      "pl": "Czterolistna Koniczyna",
+      "pl": "Czterolistna koniczyna",
       "kr_sha256": "621e8c733d49dfd51e27b6a3f85adcf947d77c65c3ded0825aac4ae497715d0f",
-      "en_sha256": "37e84a0bf83ad7a778867bc516db9e64e74f548fbdc548e1df4a25d5012c29ff",
-      "origin": "ai"
+      "en_sha256": "37e84a0bf83ad7a778867bc516db9e64e74f548fbdc548e1df4a25d5012c29ff"
     },
     "dataList[id=9021302].desc": {
       "pl": "przy 50% HP lub mniej: przy trafieniu wrogów z [Laceration], przywraca 1% całkowitego HP za każdy [Laceration] celu (maks. 10%; 1 raz na walkę)",
@@ -19,10 +18,9 @@
       "origin": "ai"
     },
     "dataList[id=9021302].name": {
-      "pl": "Smakowite Mięso",
+      "pl": "Smakowite mięso",
       "kr_sha256": "4d5a694ab99e9987b64ce820f7fa35b1d0399dee55c8e2c9ec1e0c787ad0fc13",
-      "en_sha256": "6c4b6978417952ff5c641fb7fd2eeb3b5869c47efd93a0f84174e91cd4c5219e",
-      "origin": "ai"
+      "en_sha256": "6c4b6978417952ff5c641fb7fd2eeb3b5869c47efd93a0f84174e91cd4c5219e"
     },
     "dataList[id=9021701].desc": {
       "pl": "jeżeli ta jednostka uruchomiła [VibrationExplosion] w poprzedniej turze, zyskuje 1 [Enhancement] i 1 [AttackDmgUp] w następnej turze",
@@ -31,10 +29,9 @@
       "origin": "ai"
     },
     "dataList[id=9021701].name": {
-      "pl": "Esecuzione della Regola - Etap Przygotowań",
+      "pl": "Egzekwowanie reguły - Etap przygotowań",
       "kr_sha256": "2eac077c34af5b394e59da66cae241448c16247012523d322746d5f3629c5bb6",
-      "en_sha256": "ad03391f41f650ca7165340f10a1d6c7a193376d48ce737f216deaf5fbfaeac3",
-      "origin": "ai"
+      "en_sha256": "ad03391f41f650ca7165340f10a1d6c7a193376d48ce737f216deaf5fbfaeac3"
     },
     "dataList[id=9021702].desc": {
       "pl": "zadaje +10% obrażeń Przełamanym wrogom\njeżeli w poprzedniej turze któryś wróg przeszedł w Przełamanie: w następnej turze nakłada 2 [Vibration] przy trafieniu Umiejętnością po wygranej w Starciu (2 razy na turę)",
@@ -43,10 +40,9 @@
       "origin": "ai"
     },
     "dataList[id=9021702].name": {
-      "pl": "Esecuzione della Regola - Zmiażdżenie Żuchwy",
+      "pl": "Egzekwowanie reguły - Zmiażdżenie żuchwy",
       "kr_sha256": "2a2752005b4766830aba1887f7b429fdf15d1db1722f79bc50120c6aa61bc091",
-      "en_sha256": "ed3d0eaaab5bdf96903f400aaa875b467de3fec0125823d3eaea9796a2c11db8",
-      "origin": "ai"
+      "en_sha256": "ed3d0eaaab5bdf96903f400aaa875b467de3fec0125823d3eaea9796a2c11db8"
     },
     "dataList[id=9021703].desc": {
       "pl": "jeżeli został pokonany co najmniej 1 sojusznik, zyskuje 1 [ParryingResultUp] od następnej tury",
@@ -55,10 +51,9 @@
       "origin": "ai"
     },
     "dataList[id=9021703].name": {
-      "pl": "Złamana Reguła",
+      "pl": "Złamana reguła",
       "kr_sha256": "c7563475d2f4bdcbf7ea6dd45aad889c2d863425c1e48515dcbc9b159564a9ef",
-      "en_sha256": "ebd287795d34f8c8df3200a29ae0856f158f20e46e3597ee952f3e2d2d6c80e2",
-      "origin": "ai"
+      "en_sha256": "ebd287795d34f8c8df3200a29ae0856f158f20e46e3597ee952f3e2d2d6c80e2"
     }
   }
 }

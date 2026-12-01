@@ -6,9 +6,9 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 ### Etap 2 · Urzędnik Zarządu Czasu
 
-- **Fala 1:** Poborca 2. Klasy T Corp. ×2 (poz. 40); Poborca 3. Klasy T Corp. - Neutralizacja ×3 (poz. 40)
+- **Fala 1:** Poborca 2. klasy T Corp. ×2 (poz. 40); Poborca 3. klasy T Corp. - Likwidacja ×3 (poz. 40)
 
-#### Poborca 2. Klasy T Corp.
+#### Poborca 2. klasy T Corp.
 
 *Wystąpienia w tej części: ×37 w 11 spotkaniach (poz. 40, 45, 55).*
 
@@ -28,19 +28,19 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Opis:* Główne Ciało
 
-##### Umiejętność: Naliczenie: Kontrola
+##### Umiejętność: Kontrola poborowa
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Obuch |          4 |         +3 |      2 |    1 |
 
-##### Umiejętność: Proszę Się Zatrzymać.
+##### Umiejętność: Proszę się zatrzymać.
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          4 |         +4 |      2 |    1 |
 
-##### Umiejętność: Egzekwuję Naliczenie.
+##### Umiejętność: Przeprowadzę przymusowy pobór.
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
@@ -48,12 +48,12 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Pasywki:**
 
-- **Złoty Czas I** — na koniec tury, jeżeli HP wynosi od 16% do 20%, natychmiast przywraca 60% Maks. HP i dochodzi do siebie z Przełamania. (maks. 1 raz)
-- **Odrzut Czasu I** — po uaktywnieniu Złotego Czasu, zyskuje 2 [Wrażliwość] na początku następnej tury
-- **Gotowość do Pożyczenia Czasu** — na początku tury, jeżeli ta jednostka nie ma [Pożyczony Czas Korporacji T], zyskuje +5 Licznika Wstrząsu
-- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Złota godzina I** — na koniec tury, jeżeli HP wynosi od 16% do 20%, natychmiast przywraca 60% Maks. HP i dochodzi do siebie z Przełamania. (maks. 1 raz)
+- **Odrzut czasu I** — po uaktywnieniu Złotego Czasu, zyskuje 2 [Wrażliwość] na początku następnej tury
+- **Gotowość do pożyczki czasu** — na początku tury, jeżeli ta jednostka nie ma [Pożyczony Czas Korporacji T], zyskuje +5 Licznika Wstrząsu
+- **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
-#### Poborca 3. Klasy T Corp. - Neutralizacja
+#### Poborca 3. klasy T Corp. - Likwidacja
 
 *Wystąpienia w tej części: ×18 w 8 spotkaniach (poz. 40, 45, 55).*
 
@@ -73,25 +73,25 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Opis:* Główne Ciało
 
-##### Umiejętność: Przygotowanie do Zbierania
+##### Umiejętność: Przygotowanie do poboru
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Kłucie |          4 |         +6 |      1 |    1 |
 
-##### Umiejętność: Przyspieszony Amputator Korporacji T
+##### Umiejętność: Akcelerowany amputator T Corp.
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Twój Zegarek, jeśli wolno.
+##### Umiejętność: Proszę pokazać zegarek.
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Cięcie |          4 |         +4 |      2 |    1 |
 
-##### Umiejętność: Egzekwuję Naliczenie.
+##### Umiejętność: Przeprowadzę przymusowy pobór.
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -99,16 +99,16 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Pasywki:**
 
-- **Złoty Czas II** — na koniec tury, jeżeli HP wynosi od 10% do 20%, natychmiast przywraca 80% Maks. HP i dochodzi do siebie z Przełamania. (maks. 1 raz)
-- **Odrzut Czasu II** — po uaktywnieniu Złotego Czasu, zyskuje 3 [Wrażliwość] na początku następnej tury
-- **Wypożyczony Czas** — na początku walki: zyskuje +4 Licznika [Pożyczony Czas Korporacji T]
-- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Złota godzina II** — na koniec tury, jeżeli HP wynosi od 10% do 20%, natychmiast przywraca 80% Maks. HP i dochodzi do siebie z Przełamania. (maks. 1 raz)
+- **Odrzut czasu II** — po uaktywnieniu Złotego Czasu, zyskuje 3 [Wrażliwość] na początku następnej tury
+- **Pożyczony czas** — na początku walki: zyskuje +4 Licznika [Pożyczony Czas Korporacji T]
+- **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 ### Etap 6 · Liga Białych Szalików
 
-- **Fala 1:** Agresywny Jurodiwy ×4 (poz. 41); Bystry Jurodiwy ×1 (poz. 41)
+- **Fala 1:** Gwałtowny jurodiwy ×4 (poz. 41); Bystry jurodiwy ×1 (poz. 41)
 
-#### Agresywny Jurodiwy
+#### Gwałtowny jurodiwy
 
 *Wystąpienia w tej części: ×69 w 18 spotkaniach (poz. 41, 42, 43, 45, 55) · też jako wsparcie.*
 
@@ -128,19 +128,19 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Opis:* Główne Ciało
 
-##### Umiejętność: Nie Przeszkadzaj
+##### Umiejętność: Nie przeszkadzaj
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Obuch |          5 |         +4 |      1 |    1 |
 
-##### Umiejętność: Mój Tajny Oręż
+##### Umiejętność: Moja tajna broń
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Kłucie |          4 |         +2 |      4 |    1 |
 
-##### Umiejętność: Plugawe Łańcuchy Zegarowe!
+##### Umiejętność: Plugawe dewizki!
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
@@ -154,9 +154,9 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Pasywki:**
 
-- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
-#### Bystry Jurodiwy
+#### Bystry jurodiwy
 
 *Wystąpienia w tej części: ×53 w 18 spotkaniach (poz. 41, 42, 43, 45, 55) · też jako wsparcie.*
 
@@ -176,19 +176,19 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Opis:* Główne Ciało
 
-##### Umiejętność: Z Drogi
+##### Umiejętność: Z drogi, z drogi
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Obuch |          4 |         +5 |      1 |    1 |
 
-##### Umiejętność: Mocny Jestem, Co Nie?
+##### Umiejętność: Nie tak łatwo ze mną, co?
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Kłucie |          6 |         +1 |      4 |    1 |
 
-##### Umiejętność: Plugawe Łańcuchy Zegarowe!
+##### Umiejętność: Podłe dewizki!
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
@@ -202,32 +202,32 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Pasywki:**
 
-- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 ### Etap 7 · Cofający się Zegar
 
-- **Fala 1:** Agresywny Jurodiwy ×3 (poz. 42); Bystry Jurodiwy ×2 (poz. 42)
+- **Fala 1:** Gwałtowny jurodiwy ×3 (poz. 42); Bystry jurodiwy ×2 (poz. 42)
 
-*Opis przy wcześniejszym spotkaniu: Agresywny Jurodiwy, Bystry Jurodiwy.*
+*Opis przy wcześniejszym spotkaniu: Gwałtowny jurodiwy, Bystry jurodiwy.*
 
 ### Etap 8 · Urwany Trop
 
-- **Fala 1:** Agresywny Jurodiwy ×3 (poz. 42); Bystry Jurodiwy ×2 (poz. 42); Agresywny Jurodiwy ×1 (poz. 42) (wsparcie); Bystry Jurodiwy ×1 (poz. 42) (wsparcie); Agresywny Jurodiwy ×1 (poz. 42) (wsparcie); Bystry Jurodiwy ×1 (poz. 42) (wsparcie); Bystry Jurodiwy ×1 (poz. 42) (wsparcie)
+- **Fala 1:** Gwałtowny jurodiwy ×3 (poz. 42); Bystry jurodiwy ×2 (poz. 42); Gwałtowny jurodiwy ×1 (poz. 42) (wsparcie); Bystry jurodiwy ×1 (poz. 42) (wsparcie); Gwałtowny jurodiwy ×1 (poz. 42) (wsparcie); Bystry jurodiwy ×1 (poz. 42) (wsparcie); Bystry jurodiwy ×1 (poz. 42) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Agresywny Jurodiwy, Bystry Jurodiwy.*
+*Opis przy wcześniejszym spotkaniu: Gwałtowny jurodiwy, Bystry jurodiwy.*
 
 ### Etap 9 · Umierający Detektyw
 
-- **Fala 1:** Agresywny Jurodiwy ×3 (poz. 43); Bystry Jurodiwy ×2 (poz. 43); Agresywny Jurodiwy ×1 (poz. 43) (wsparcie); Bystry Jurodiwy ×1 (poz. 43) (wsparcie); Agresywny Jurodiwy ×1 (poz. 43) (wsparcie); Bystry Jurodiwy ×1 (poz. 43) (wsparcie); Bystry Jurodiwy ×1 (poz. 43) (wsparcie)
+- **Fala 1:** Gwałtowny jurodiwy ×3 (poz. 43); Bystry jurodiwy ×2 (poz. 43); Gwałtowny jurodiwy ×1 (poz. 43) (wsparcie); Bystry jurodiwy ×1 (poz. 43) (wsparcie); Gwałtowny jurodiwy ×1 (poz. 43) (wsparcie); Bystry jurodiwy ×1 (poz. 43) (wsparcie); Bystry jurodiwy ×1 (poz. 43) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Agresywny Jurodiwy, Bystry Jurodiwy.*
+*Opis przy wcześniejszym spotkaniu: Gwałtowny jurodiwy, Bystry jurodiwy.*
 
 ### Etap 10 · Tajemnica Jurodiwych
 
-- **Fala 1:** Agresywny Jurodiwy (wariant 2) ×3 (poz. 44); Bystry Jurodiwy (wariant 2) ×2 (poz. 44)
-- **Fala 2:** Agresywny Jurodiwy (wariant 2) ×1 (poz. 44); Bystry Jurodiwy (wariant 2) ×1 (poz. 44); Kapitan Jurodiwych z Dystryktu 20 ×1 (poz. 44); Bystry Jurodiwy (wariant 2) ×1 (poz. 44)
+- **Fala 1:** Gwałtowny jurodiwy (wariant 2) ×3 (poz. 44); Bystry jurodiwy (wariant 2) ×2 (poz. 44)
+- **Fala 2:** Gwałtowny jurodiwy (wariant 2) ×1 (poz. 44); Bystry jurodiwy (wariant 2) ×1 (poz. 44); Przywódca Jurodiwych z Dystryktu 20 ×1 (poz. 44); Bystry jurodiwy (wariant 2) ×1 (poz. 44)
 
-#### Agresywny Jurodiwy (wariant 2)
+#### Gwałtowny jurodiwy (wariant 2)
 
 *Wystąpienia w tej części: ×8 w 2 spotkaniach (poz. 44, 55).*
 
@@ -247,7 +247,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                               |
 | ----------------- | --------------------------------------------------------------------- |
@@ -259,19 +259,19 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Opis:* Część
 
-##### Umiejętność: Nie Przeszkadzaj
+##### Umiejętność: Nie przeszkadzaj
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Obuch |          5 |         +4 |      1 |    1 |
 
-##### Umiejętność: Mój Tajny Oręż
+##### Umiejętność: Moja tajna broń
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Kłucie |          4 |         +2 |      4 |    1 |
 
-##### Umiejętność: Plugawe Łańcuchy Zegarowe!
+##### Umiejętność: Plugawe dewizki!
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
@@ -285,9 +285,9 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Pasywki:**
 
-- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
-#### Bystry Jurodiwy (wariant 2)
+#### Bystry jurodiwy (wariant 2)
 
 *Wystąpienia w tej części: ×8 w 2 spotkaniach (poz. 44, 55).*
 
@@ -307,7 +307,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                             |
 | ----------------- | ------------------------------------------------------------------- |
@@ -319,19 +319,19 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Opis:* Część
 
-##### Umiejętność: Z Drogi
+##### Umiejętność: Z drogi, z drogi
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Obuch |          4 |         +5 |      1 |    1 |
 
-##### Umiejętność: Mocny Jestem, Co Nie?
+##### Umiejętność: Nie tak łatwo ze mną, co?
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Kłucie |          6 |         +1 |      4 |    1 |
 
-##### Umiejętność: Plugawe Łańcuchy Zegarowe!
+##### Umiejętność: Podłe dewizki!
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
@@ -345,9 +345,9 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Pasywki:**
 
-- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
-#### Kapitan Jurodiwych z Dystryktu 20
+#### Przywódca Jurodiwych z Dystryktu 20
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 44).*
 
@@ -367,7 +367,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                             |
 | ----------------- | ------------------------------------------------------------------- |
@@ -379,31 +379,31 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Opis:* Część
 
-##### Umiejętność: Wstydu Nie Masz?
+##### Umiejętność: Wstydu nie masz?
 
 | Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Obuch |          3 |         +3 |      2 |    1 |
 
-##### Umiejętność: Widzę, Wstydu Nie Masz
+##### Umiejętność: Widzę, że nie masz wstydu
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Obuch |          4 |         +3 |      2 |    1 |
 
-##### Umiejętność: Zdołasz Ich Chronić?
+##### Umiejętność: Zdołasz ich obronić?
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Kłucie |          4 |         +3 |      2 |    1 |
 
-##### Umiejętność: Tej Broni Już Nie Użyjesz
+##### Umiejętność: Tej broni już nie użyjesz
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Kłucie |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Gotowy na Bitę?
+##### Umiejętność: Gotowy na lanie?
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -415,7 +415,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Neutral | obrona: blok |         10 |         +5 |      1 |    1 |
 
-##### Umiejętność: Dla Większego Dobra
+##### Umiejętność: Zbiórka dla większego dobra
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -423,11 +423,11 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Pasywki:**
 
-- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 ### Etap 12 · Rozpruwacz Czasu
 
-- **Fala 1:** Rozpruwacz Czasu ×1 (poz. 45); Rozłożone Rozpruwacze Czasu ×3 (poz. 45); Rozpruwacz Czasu (wariant 2) ×1 (poz. 45) (wsparcie)
+- **Fala 1:** Rozpruwacz Czasu ×1 (poz. 45); Rozwinięci Rozpruwacze Czasu ×3 (poz. 45); Rozpruwacz Czasu (wariant 2) ×1 (poz. 45) (wsparcie)
 
 #### Rozpruwacz Czasu
 
@@ -461,31 +461,31 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Opis:* Część
 
-##### Umiejętność: Strach Cię Wziął?
+##### Umiejętność: Boisz się?
 
 | Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Cięcie |          3 |         +3 |      2 |    1 |
 
-##### Umiejętność: Kara za Zabijanie Czasu
+##### Umiejętność: Kara dla zabójców czasu
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Kłucie |          3 |         +3 |      3 |    1 |
 
-##### Umiejętność: Ekstrakcja
+##### Umiejętność: Wyłuskanie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Kłucie |          3 |         +3 |      4 |    1 |
 
-##### Umiejętność: Okaleczenie
+##### Umiejętność: Masakra
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Cięcie |          5 |         +5 |      2 |    1 |
 
-##### Umiejętność: Czas na Zbawienie
+##### Umiejętność: Czas na zbawienie
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -497,13 +497,13 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 | ---: | ------ | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | obrona: unik |          2 |         +6 |      1 |    1 |
 
-##### Umiejętność: O nie...
+##### Umiejętność: No proszę…
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Cięcie |          3 |         +3 |      2 |    1 |
 
-##### Umiejętność: Brakuje Czasu
+##### Umiejętność: Brakuje czasu
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -511,12 +511,12 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Pasywki:**
 
-- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
-- **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
-- **Ocalony Czas** — na początku walki posiada 1000 [Skradziony Czas]
-- **Przyspieszona Regeneracja** — na koniec tury, jeżeli Część jest zniszczona, zużywa 100 Czasu z tej Części, by w następnej turze wyjść ze stanu zniszczonej Części.
+- **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Stała panika** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
+- **Ocalony czas** — na początku walki posiada 1000 [Skradziony Czas]
+- **Przyspieszona regeneracja** — na koniec tury, jeżeli Część jest zniszczona, zużywa 100 Czasu z tej Części, by w następnej turze wyjść ze stanu zniszczonej Części.
 
-#### Rozłożone Rozpruwacze Czasu
+#### Rozwinięci Rozpruwacze Czasu
 
 *Wystąpienia w tej części: ×6 w 2 spotkaniach (poz. 45).*
 
@@ -549,13 +549,13 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Kłucie |          4 |         +6 |      1 |    1 |
 
-##### Umiejętność: Ta-ak
+##### Umiejętność: Tak
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Kłucie |          2 |         +3 |      3 |    1 |
 
-##### Umiejętność: Tik-tik-Tak
+##### Umiejętność: Tik-tik-tak
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -647,31 +647,31 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Opis:* Część
 
-##### Umiejętność: Strach Cię Wziął?
+##### Umiejętność: Boisz się?
 
 | Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Cięcie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Kara za Zabijanie Czasu
+##### Umiejętność: Kara dla zabójców czasu
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Kłucie |          4 |         +4 |      3 |    1 |
 
-##### Umiejętność: Ekstrakcja
+##### Umiejętność: Wyłuskanie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          3 |         +3 |      4 |    1 |
 
-##### Umiejętność: Okaleczenie
+##### Umiejętność: Masakra
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Kłucie |          5 |         +5 |      2 |    1 |
 
-##### Umiejętność: Czas na Zbawienie
+##### Umiejętność: Czas na zbawienie
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -683,13 +683,13 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 | ---: | ------ | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | obrona: unik |          3 |         +8 |      1 |    1 |
 
-##### Umiejętność: Czas Zabijania Czasu
+##### Umiejętność: Czas zabijania czasu
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Kłucie |         48 |        +48 |      1 |    1 |
 
-##### Umiejętność: Potrzebujemy Więcej Czasu!
+##### Umiejętność: Potrzeba więcej czasu!
 
 | Poz. | Grzech   | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -697,13 +697,13 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Pasywki:**
 
-- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
-- **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
-- **Przyspieszona Regeneracja** — na koniec tury, jeżeli Część jest zniszczona, zużywa 100 Czasu z tej Części, by w następnej turze wyjść ze stanu zniszczonej Części.
-- **Czas Wszystkich** — przy 75% HP przechodzi do drugiej fazy. przy zmianie fazy przywraca Poczytalność do 30, a [Skradziony Czas] zostaje podzielone między wszystkie Części jako [Współdzielony Czas].
-- **Równy Wydatek** — na koniec tury: zyskuje [Wspólny Wydatek Czasu].
-- **Dla Wspólnoty Czasu** — na początku tury wszystkie Części zyskują 5 [Ochrona].
-- **Najpierw Weź Ich Czas!** — przy 60% HP lub mniej, [Wspólny Wydatek Czasu] zamienia się w [Konflikt Wewnętrzny].
+- **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Stała panika** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
+- **Przyspieszona regeneracja** — na koniec tury, jeżeli Część jest zniszczona, zużywa 100 Czasu z tej Części, by w następnej turze wyjść ze stanu zniszczonej Części.
+- **Czas wszystkich** — przy 75% HP przechodzi do drugiej fazy. przy zmianie fazy przywraca Poczytalność do 30, a [Skradziony Czas] zostaje podzielone między wszystkie Części jako [Współdzielony Czas].
+- **Sprawiedliwy wydatek** — na koniec tury: zyskuje [Wspólny Wydatek Czasu].
+- **Dla wspólnoty czasu** — na początku tury wszystkie Części zyskują 5 [Ochrona].
+- **Najpierw jego czas!** — przy 60% HP lub mniej, [Wspólny Wydatek Czasu] zamienia się w [Konflikt Wewnętrzny].
 
 ### Etap 14 · Wieża Zegarowa Strachu
 
@@ -765,15 +765,15 @@ Dokładnie nie wiemy, jak ta sprawa się zakończy...
 
 **Spotkanie 1 · Walka** (sektor 2; ścieżka 1 z 2) — *Głębia Rozpruwacza Czasu*
 
-- **Fala 1:** Agresywny Jurodiwy ×3 (poz. 45); Bystry Jurodiwy ×2 (poz. 45)
+- **Fala 1:** Gwałtowny jurodiwy ×3 (poz. 45); Bystry jurodiwy ×2 (poz. 45)
 
-*Opis przy wcześniejszym spotkaniu: Agresywny Jurodiwy, Bystry Jurodiwy.*
+*Opis przy wcześniejszym spotkaniu: Gwałtowny jurodiwy, Bystry jurodiwy.*
 
 **Spotkanie 2 · Walka** (sektor 2; ścieżka 2 z 2) — *Głębia Rozpruwacza Czasu*
 
-- **Fala 1:** Agresywny Jurodiwy ×2 (poz. 45); Bystry Jurodiwy ×3 (poz. 45)
+- **Fala 1:** Gwałtowny jurodiwy ×2 (poz. 45); Bystry jurodiwy ×3 (poz. 45)
 
-*Opis przy wcześniejszym spotkaniu: Agresywny Jurodiwy, Bystry Jurodiwy.*
+*Opis przy wcześniejszym spotkaniu: Gwałtowny jurodiwy, Bystry jurodiwy.*
 
 **Wydarzenie · Robotnik Fabryki** (sektor 3; ścieżka 1 z 3) — *Głębia Rozpruwacza Czasu*
 
@@ -871,9 +871,9 @@ Pozostaliśmy sami z powolnym, rozdzierającym zawodzeniem pracownika.
 
 **Spotkanie 3 · Walka** (sektor 3; ścieżka 2 z 3) — *Głębia Rozpruwacza Czasu*
 
-- **Fala 1:** Poborca 2. Klasy T Corp. ×5 (poz. 45)
+- **Fala 1:** Poborca 2. klasy T Corp. ×5 (poz. 45)
 
-*Opis przy wcześniejszym spotkaniu: Poborca 2. Klasy T Corp..*
+*Opis przy wcześniejszym spotkaniu: Poborca 2. klasy T Corp..*
 
 **Wydarzenie · Pobór Podatków T Corp.** (sektor 3; ścieżka 3 z 3) — *Głębia Rozpruwacza Czasu*
 
@@ -935,21 +935,21 @@ Szeptana gromada rośnie wokół zamieszania.
 
 **Spotkanie 4 · Walka** (sektor 4; ścieżka 1 z 3) — *Głębia Rozpruwacza Czasu*
 
-- **Fala 1:** Poborca 2. Klasy T Corp. ×3 (poz. 45); Poborca 3. Klasy T Corp. - Neutralizacja ×2 (poz. 45)
+- **Fala 1:** Poborca 2. klasy T Corp. ×3 (poz. 45); Poborca 3. klasy T Corp. - Likwidacja ×2 (poz. 45)
 
-*Opis przy wcześniejszym spotkaniu: Poborca 2. Klasy T Corp., Poborca 3. Klasy T Corp. - Neutralizacja.*
+*Opis przy wcześniejszym spotkaniu: Poborca 2. klasy T Corp., Poborca 3. klasy T Corp. - Likwidacja.*
 
 **Spotkanie 5 · Walka** (sektor 4; ścieżka 2 z 3) — *Głębia Rozpruwacza Czasu*
 
-- **Fala 1:** Poborca 2. Klasy T Corp. ×3 (poz. 45); Poborca 3. Klasy T Corp. - Neutralizacja ×2 (poz. 45)
+- **Fala 1:** Poborca 2. klasy T Corp. ×3 (poz. 45); Poborca 3. klasy T Corp. - Likwidacja ×2 (poz. 45)
 
-*Opis przy wcześniejszym spotkaniu: Poborca 2. Klasy T Corp., Poborca 3. Klasy T Corp. - Neutralizacja.*
+*Opis przy wcześniejszym spotkaniu: Poborca 2. klasy T Corp., Poborca 3. klasy T Corp. - Likwidacja.*
 
 **Spotkanie 6 · Walka** (sektor 4; ścieżka 3 z 3) — *Głębia Rozpruwacza Czasu*
 
-- **Fala 1:** Poborca 2. Klasy T Corp. ×3 (poz. 45); Poborca 3. Klasy T Corp. - Neutralizacja ×2 (poz. 45)
+- **Fala 1:** Poborca 2. klasy T Corp. ×3 (poz. 45); Poborca 3. klasy T Corp. - Likwidacja ×2 (poz. 45)
 
-*Opis przy wcześniejszym spotkaniu: Poborca 2. Klasy T Corp., Poborca 3. Klasy T Corp. - Neutralizacja.*
+*Opis przy wcześniejszym spotkaniu: Poborca 2. klasy T Corp., Poborca 3. klasy T Corp. - Likwidacja.*
 
 **Wydarzenie · Scena Zabójstwa Czasu** (sektor 5) — *Głębia Rozpruwacza Czasu*
 
@@ -987,9 +987,9 @@ Nie mogą się ruszać, a nie da się ich fizycznie dotknąć.
 
 **Spotkanie 7 · Walka z Anomalią** (sektor 6; ścieżka 1 z 2) — *Głębia Rozpruwacza Czasu*
 
-- **Fala 1:** Poborca 2. Klasy T Corp. (wariant 2) ×3 (poz. 45); Poborca 3. Klasy T Corp. - Neutralizacja (wariant 2) ×2 (poz. 45)
+- **Fala 1:** Poborca 2. klasy T Corp. (wariant 2) ×3 (poz. 45); Poborca 3. klasy T Corp. - Likwidacja (wariant 2) ×2 (poz. 45)
 
-#### Poborca 2. Klasy T Corp. (wariant 2)
+#### Poborca 2. klasy T Corp. (wariant 2)
 
 *Wystąpienia w tej części: ×16 w 6 spotkaniach (poz. 45, 55).*
 
@@ -1009,7 +1009,7 @@ Nie mogą się ruszać, a nie da się ich fizycznie dotknąć.
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                            |
 | ----------------- | ------------------------------------------------------------------ |
@@ -1021,19 +1021,19 @@ Nie mogą się ruszać, a nie da się ich fizycznie dotknąć.
 
 *Opis:* Część
 
-##### Umiejętność: Naliczenie: Kontrola
+##### Umiejętność: Kontrola poborowa
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Obuch |          4 |         +3 |      2 |    1 |
 
-##### Umiejętność: Proszę Się Zatrzymać.
+##### Umiejętność: Proszę się zatrzymać.
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          4 |         +4 |      2 |    1 |
 
-##### Umiejętność: Egzekwuję Naliczenie.
+##### Umiejętność: Przeprowadzę przymusowy pobór.
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
@@ -1041,12 +1041,12 @@ Nie mogą się ruszać, a nie da się ich fizycznie dotknąć.
 
 **Pasywki:**
 
-- **Złoty Czas I** — na koniec tury, jeżeli HP wynosi od 16% do 20%, natychmiast przywraca 60% Maks. HP i dochodzi do siebie z Przełamania. (maks. 1 raz)
-- **Odrzut Czasu I** — po uaktywnieniu Złotego Czasu, zyskuje 2 [Wrażliwość] na początku następnej tury
-- **Gotowość do Pożyczenia Czasu** — na początku tury, jeżeli ta jednostka nie ma [Pożyczony Czas Korporacji T], zyskuje +5 Licznika Wstrząsu
-- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Złota godzina I** — na koniec tury, jeżeli HP wynosi od 16% do 20%, natychmiast przywraca 60% Maks. HP i dochodzi do siebie z Przełamania. (maks. 1 raz)
+- **Odrzut czasu I** — po uaktywnieniu Złotego Czasu, zyskuje 2 [Wrażliwość] na początku następnej tury
+- **Gotowość do pożyczki czasu** — na początku tury, jeżeli ta jednostka nie ma [Pożyczony Czas Korporacji T], zyskuje +5 Licznika Wstrząsu
+- **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
-#### Poborca 3. Klasy T Corp. - Neutralizacja (wariant 2)
+#### Poborca 3. klasy T Corp. - Likwidacja (wariant 2)
 
 *Wystąpienia w tej części: ×12 w 6 spotkaniach (poz. 45, 55).*
 
@@ -1066,7 +1066,7 @@ Nie mogą się ruszać, a nie da się ich fizycznie dotknąć.
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                            |
 | ----------------- | ------------------------------------------------------------------ |
@@ -1078,25 +1078,25 @@ Nie mogą się ruszać, a nie da się ich fizycznie dotknąć.
 
 *Opis:* Część
 
-##### Umiejętność: Przygotowanie do Zbierania
+##### Umiejętność: Przygotowanie do poboru
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Kłucie |          4 |         +6 |      1 |    1 |
 
-##### Umiejętność: Przyspieszony Amputator Korporacji T
+##### Umiejętność: Akcelerowany amputator T Corp.
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Twój Zegarek, jeśli wolno.
+##### Umiejętność: Proszę pokazać zegarek.
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Cięcie |          4 |         +4 |      2 |    1 |
 
-##### Umiejętność: Egzekwuję Naliczenie.
+##### Umiejętność: Przeprowadzę przymusowy pobór.
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -1104,16 +1104,16 @@ Nie mogą się ruszać, a nie da się ich fizycznie dotknąć.
 
 **Pasywki:**
 
-- **Złoty Czas II** — na koniec tury, jeżeli HP wynosi od 10% do 20%, natychmiast przywraca 80% Maks. HP i dochodzi do siebie z Przełamania. (maks. 1 raz)
-- **Odrzut Czasu II** — po uaktywnieniu Złotego Czasu, zyskuje 3 [Wrażliwość] na początku następnej tury
-- **Wypożyczony Czas** — na początku walki: zyskuje +4 Licznika [Pożyczony Czas Korporacji T]
-- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Złota godzina II** — na koniec tury, jeżeli HP wynosi od 10% do 20%, natychmiast przywraca 80% Maks. HP i dochodzi do siebie z Przełamania. (maks. 1 raz)
+- **Odrzut czasu II** — po uaktywnieniu Złotego Czasu, zyskuje 3 [Wrażliwość] na początku następnej tury
+- **Pożyczony czas** — na początku walki: zyskuje +4 Licznika [Pożyczony Czas Korporacji T]
+- **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 **Spotkanie 8 · Walka z Anomalią** (sektor 6; ścieżka 2 z 2) — *Głębia Rozpruwacza Czasu*
 
-- **Fala 1:** Poborca 2. Klasy T Corp. (wariant 2) ×3 (poz. 45); Poborca 3. Klasy T Corp. - Neutralizacja (wariant 2) ×2 (poz. 45)
+- **Fala 1:** Poborca 2. klasy T Corp. (wariant 2) ×3 (poz. 45); Poborca 3. klasy T Corp. - Likwidacja (wariant 2) ×2 (poz. 45)
 
-*Opis przy wcześniejszym spotkaniu: Poborca 2. Klasy T Corp. (wariant 2), Poborca 3. Klasy T Corp. - Neutralizacja (wariant 2).*
+*Opis przy wcześniejszym spotkaniu: Poborca 2. klasy T Corp. (wariant 2), Poborca 3. klasy T Corp. - Likwidacja (wariant 2).*
 
 **Wydarzenie · Tajna kryjówka Jurodiwych** (sektor 7; ścieżka 1 z 3) — *Głębia Rozpruwacza Czasu*
 
@@ -1163,11 +1163,11 @@ Zbędnymi wymówkami o pilnych zajęciach błyskawicznie wymykasz się z kryjów
 
 **Spotkanie 9 · Walka z Anomalią** (sektor 7; ścieżka 2 z 3) — *Głębia Rozpruwacza Czasu*
 
-- **Fala 1:** Poborca 2. Klasy T Corp. (wariant 2) ×2 (poz. 45); Poborca 3. Klasy T Corp. - Neutralizacja (wariant 2) ×2 (poz. 45); Poborca 3. Klasy T Corp. - Tłumienie ×1 (poz. 45)
+- **Fala 1:** Poborca 2. klasy T Corp. (wariant 2) ×2 (poz. 45); Poborca 3. klasy T Corp. - Likwidacja (wariant 2) ×2 (poz. 45); Poborca 3. klasy T Corp. - Obezwładnienie ×1 (poz. 45)
 
-*Opis przy wcześniejszym spotkaniu: Poborca 2. Klasy T Corp. (wariant 2), Poborca 3. Klasy T Corp. - Neutralizacja (wariant 2).*
+*Opis przy wcześniejszym spotkaniu: Poborca 2. klasy T Corp. (wariant 2), Poborca 3. klasy T Corp. - Likwidacja (wariant 2).*
 
-#### Poborca 3. Klasy T Corp. - Tłumienie
+#### Poborca 3. klasy T Corp. - Obezwładnienie
 
 *Wystąpienia w tej części: ×2 w 2 spotkaniach (poz. 45, 55).*
 
@@ -1187,7 +1187,7 @@ Zbędnymi wymówkami o pilnych zajęciach błyskawicznie wymykasz się z kryjów
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                               |
 | ----------------- | --------------------------------------------------------------------- |
@@ -1199,25 +1199,25 @@ Zbędnymi wymówkami o pilnych zajęciach błyskawicznie wymykasz się z kryjów
 
 *Opis:* Część
 
-##### Umiejętność: Przygotowanie do Zbierania
+##### Umiejętność: Przygotowanie do poboru
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Obuch |          4 |         +6 |      1 |    1 |
 
-##### Umiejętność: Pułapka Czasu T Corp.
+##### Umiejętność: Sidła czasu T Corp.
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Proszę Nie Ruszać się.
+##### Umiejętność: Proszę stać w miejscu.
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Kłucie |          4 |         +3 |      2 |    1 |
 
-##### Umiejętność: Egzekwuję Naliczenie.
+##### Umiejętność: Przeprowadzę przymusowy pobór.
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -1225,10 +1225,10 @@ Zbędnymi wymówkami o pilnych zajęciach błyskawicznie wymykasz się z kryjów
 
 **Pasywki:**
 
-- **Złoty Czas II** — na koniec tury, jeżeli HP wynosi od 10% do 20%, natychmiast przywraca 80% Maks. HP i dochodzi do siebie z Przełamania. (maks. 1 raz)
-- **Odrzut Czasu II** — po uaktywnieniu Złotego Czasu, zyskuje 3 [Wrażliwość] na początku następnej tury
-- **Wypożyczony Czas** — na początku walki: zyskuje +4 Licznika [Pożyczony Czas Korporacji T]
-- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Złota godzina II** — na koniec tury, jeżeli HP wynosi od 10% do 20%, natychmiast przywraca 80% Maks. HP i dochodzi do siebie z Przełamania. (maks. 1 raz)
+- **Odrzut czasu II** — po uaktywnieniu Złotego Czasu, zyskuje 3 [Wrażliwość] na początku następnej tury
+- **Pożyczony czas** — na początku walki: zyskuje +4 Licznika [Pożyczony Czas Korporacji T]
+- **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 **Wydarzenie · Ulice T Corp.** (sektor 7; ścieżka 3 z 3) — *Głębia Rozpruwacza Czasu*
 
@@ -1318,11 +1318,11 @@ Spieszysz swoją drogą, zostawiając starca za sobą.
 
 **Spotkanie 10 · Trudna walka** (sektor 8; ścieżka 1 z 2) — *Głębia Rozpruwacza Czasu*
 
-- **Fala 1:** Agresywny Jurodiwy ×3 (poz. 45); Bystry Jurodiwy ×2 (poz. 45); Agresywny Jurodiwy ×1 (poz. 45) (wsparcie); Agresywny Jurodiwy ×1 (poz. 45) (wsparcie); Bystry Jurodiwy ×1 (poz. 45) (wsparcie); Kapitan Jurodiwych z Dystryktu 20 (wariant 2) ×1 (poz. 45) (wsparcie)
+- **Fala 1:** Gwałtowny jurodiwy ×3 (poz. 45); Bystry jurodiwy ×2 (poz. 45); Gwałtowny jurodiwy ×1 (poz. 45) (wsparcie); Gwałtowny jurodiwy ×1 (poz. 45) (wsparcie); Bystry jurodiwy ×1 (poz. 45) (wsparcie); Przywódca Jurodiwych z Dystryktu 20 (wariant 2) ×1 (poz. 45) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Agresywny Jurodiwy, Bystry Jurodiwy.*
+*Opis przy wcześniejszym spotkaniu: Gwałtowny jurodiwy, Bystry jurodiwy.*
 
-#### Kapitan Jurodiwych z Dystryktu 20 (wariant 2)
+#### Przywódca Jurodiwych z Dystryktu 20 (wariant 2)
 
 *Wystąpienia w tej części: ×2 w 2 spotkaniach (poz. 45) · też jako wsparcie.*
 
@@ -1342,31 +1342,31 @@ Spieszysz swoją drogą, zostawiając starca za sobą.
 
 *Opis:* Główne Ciało
 
-##### Umiejętność: Wstydu Nie Masz?
+##### Umiejętność: Wstydu nie masz?
 
 | Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Obuch |          3 |         +3 |      2 |    1 |
 
-##### Umiejętność: Widzę, Wstydu Nie Masz
+##### Umiejętność: Widzę, że nie masz wstydu
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Obuch |          4 |         +3 |      2 |    1 |
 
-##### Umiejętność: Zdołasz Ich Chronić?
+##### Umiejętność: Zdołasz ich obronić?
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Kłucie |          4 |         +3 |      2 |    1 |
 
-##### Umiejętność: Tej Broni Już Nie Użyjesz
+##### Umiejętność: Tej broni już nie użyjesz
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Kłucie |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Gotowy na Bitę?
+##### Umiejętność: Gotowy na lanie?
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -1378,7 +1378,7 @@ Spieszysz swoją drogą, zostawiając starca za sobą.
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Neutral | obrona: blok |         10 |         +5 |      1 |    1 |
 
-##### Umiejętność: Dla Większego Dobra
+##### Umiejętność: Zbiórka dla większego dobra
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -1386,14 +1386,14 @@ Spieszysz swoją drogą, zostawiając starca za sobą.
 
 **Pasywki:**
 
-- **Wspólne Osiągnięcie** — jeżeli cel staje się Przełamany od ataku tej jednostki lub [Wybuch Wstrząsu], wszyscy sojusznicy przywracają 10 Poczytalności
-- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wspólne osiągnięcie** — jeżeli cel staje się Przełamany od ataku tej jednostki lub [Wybuch Wstrząsu], wszyscy sojusznicy przywracają 10 Poczytalności
+- **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 **Spotkanie 11 · Trudna walka** (sektor 8; ścieżka 2 z 2) — *Głębia Rozpruwacza Czasu*
 
-- **Fala 1:** Agresywny Jurodiwy ×3 (poz. 45); Bystry Jurodiwy ×2 (poz. 45); Agresywny Jurodiwy ×1 (poz. 45) (wsparcie); Agresywny Jurodiwy ×1 (poz. 45) (wsparcie); Bystry Jurodiwy ×1 (poz. 45) (wsparcie); Kapitan Jurodiwych z Dystryktu 20 (wariant 2) ×1 (poz. 45) (wsparcie)
+- **Fala 1:** Gwałtowny jurodiwy ×3 (poz. 45); Bystry jurodiwy ×2 (poz. 45); Gwałtowny jurodiwy ×1 (poz. 45) (wsparcie); Gwałtowny jurodiwy ×1 (poz. 45) (wsparcie); Bystry jurodiwy ×1 (poz. 45) (wsparcie); Przywódca Jurodiwych z Dystryktu 20 (wariant 2) ×1 (poz. 45) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Agresywny Jurodiwy, Bystry Jurodiwy, Kapitan Jurodiwych z Dystryktu 20 (wariant 2).*
+*Opis przy wcześniejszym spotkaniu: Gwałtowny jurodiwy, Bystry jurodiwy, Przywódca Jurodiwych z Dystryktu 20 (wariant 2).*
 
 **Wydarzenie · Odnowienie Lochu „Czas Zabijania Czasu” — Synteza** (sektor 9) — *Głębia Rozpruwacza Czasu*
 
@@ -1431,50 +1431,50 @@ Nie pozostaje nic innego, jak zawrócić na drogę.
 
 **Spotkanie 12 · Walka z bossem** (sektor 10) — *Głębia Rozpruwacza Czasu*
 
-- **Fala 1:** Rozpruwacz Czasu ×1 (poz. 45); Rozłożone Rozpruwacze Czasu ×3 (poz. 45); Rozpruwacz Czasu (wariant 2) ×1 (poz. 45) (wsparcie)
+- **Fala 1:** Rozpruwacz Czasu ×1 (poz. 45); Rozwinięci Rozpruwacze Czasu ×3 (poz. 45); Rozpruwacz Czasu (wariant 2) ×1 (poz. 45) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Rozpruwacz Czasu, Rozłożone Rozpruwacze Czasu, Rozpruwacz Czasu (wariant 2).*
+*Opis przy wcześniejszym spotkaniu: Rozpruwacz Czasu, Rozwinięci Rozpruwacze Czasu, Rozpruwacz Czasu (wariant 2).*
 
 ## Część: Część `tkt-re`
 
 ### Etap 2
 
-- **Fala 1:** Poborca 2. Klasy T Corp. ×2 (poz. 55); Poborca 3. Klasy T Corp. - Neutralizacja ×3 (poz. 55)
+- **Fala 1:** Poborca 2. klasy T Corp. ×2 (poz. 55); Poborca 3. klasy T Corp. - Likwidacja ×3 (poz. 55)
 
-*Opis przy wcześniejszym spotkaniu: Poborca 2. Klasy T Corp., Poborca 3. Klasy T Corp. - Neutralizacja.*
+*Opis przy wcześniejszym spotkaniu: Poborca 2. klasy T Corp., Poborca 3. klasy T Corp. - Likwidacja.*
 
 ### Etap 6
 
-- **Fala 1:** Agresywny Jurodiwy ×4 (poz. 55); Bystry Jurodiwy ×1 (poz. 55)
+- **Fala 1:** Gwałtowny jurodiwy ×4 (poz. 55); Bystry jurodiwy ×1 (poz. 55)
 
-*Opis przy wcześniejszym spotkaniu: Agresywny Jurodiwy, Bystry Jurodiwy.*
+*Opis przy wcześniejszym spotkaniu: Gwałtowny jurodiwy, Bystry jurodiwy.*
 
 ### Etap 7
 
-- **Fala 1:** Agresywny Jurodiwy ×3 (poz. 55); Bystry Jurodiwy ×2 (poz. 55)
+- **Fala 1:** Gwałtowny jurodiwy ×3 (poz. 55); Bystry jurodiwy ×2 (poz. 55)
 
-*Opis przy wcześniejszym spotkaniu: Agresywny Jurodiwy, Bystry Jurodiwy.*
+*Opis przy wcześniejszym spotkaniu: Gwałtowny jurodiwy, Bystry jurodiwy.*
 
 ### Etap 8
 
-- **Fala 1:** Agresywny Jurodiwy ×3 (poz. 55); Bystry Jurodiwy ×2 (poz. 55); Agresywny Jurodiwy ×1 (poz. 55) (wsparcie); Bystry Jurodiwy ×1 (poz. 55) (wsparcie); Agresywny Jurodiwy ×1 (poz. 55) (wsparcie); Bystry Jurodiwy ×1 (poz. 55) (wsparcie); Bystry Jurodiwy ×1 (poz. 55) (wsparcie)
+- **Fala 1:** Gwałtowny jurodiwy ×3 (poz. 55); Bystry jurodiwy ×2 (poz. 55); Gwałtowny jurodiwy ×1 (poz. 55) (wsparcie); Bystry jurodiwy ×1 (poz. 55) (wsparcie); Gwałtowny jurodiwy ×1 (poz. 55) (wsparcie); Bystry jurodiwy ×1 (poz. 55) (wsparcie); Bystry jurodiwy ×1 (poz. 55) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Agresywny Jurodiwy, Bystry Jurodiwy.*
+*Opis przy wcześniejszym spotkaniu: Gwałtowny jurodiwy, Bystry jurodiwy.*
 
 ### Etap 9
 
-- **Fala 1:** Agresywny Jurodiwy ×3 (poz. 55); Bystry Jurodiwy ×2 (poz. 55); Agresywny Jurodiwy ×1 (poz. 55) (wsparcie); Bystry Jurodiwy ×1 (poz. 55) (wsparcie); Agresywny Jurodiwy ×1 (poz. 55) (wsparcie); Bystry Jurodiwy ×1 (poz. 55) (wsparcie); Bystry Jurodiwy ×1 (poz. 55) (wsparcie)
+- **Fala 1:** Gwałtowny jurodiwy ×3 (poz. 55); Bystry jurodiwy ×2 (poz. 55); Gwałtowny jurodiwy ×1 (poz. 55) (wsparcie); Bystry jurodiwy ×1 (poz. 55) (wsparcie); Gwałtowny jurodiwy ×1 (poz. 55) (wsparcie); Bystry jurodiwy ×1 (poz. 55) (wsparcie); Bystry jurodiwy ×1 (poz. 55) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Agresywny Jurodiwy, Bystry Jurodiwy.*
+*Opis przy wcześniejszym spotkaniu: Gwałtowny jurodiwy, Bystry jurodiwy.*
 
 ### Etap 10
 
-- **Fala 1:** Agresywny Jurodiwy (wariant 2) ×3 (poz. 55); Bystry Jurodiwy (wariant 2) ×2 (poz. 55)
-- **Fala 2:** Agresywny Jurodiwy (wariant 2) ×1 (poz. 55); Bystry Jurodiwy (wariant 2) ×1 (poz. 55); Kapitan Jurodiwych z Dystryktu 20 (wariant 3) ×1 (poz. 55); Bystry Jurodiwy (wariant 2) ×1 (poz. 55)
+- **Fala 1:** Gwałtowny jurodiwy (wariant 2) ×3 (poz. 55); Bystry jurodiwy (wariant 2) ×2 (poz. 55)
+- **Fala 2:** Gwałtowny jurodiwy (wariant 2) ×1 (poz. 55); Bystry jurodiwy (wariant 2) ×1 (poz. 55); Przywódca Jurodiwych z Dystryktu 20 (wariant 3) ×1 (poz. 55); Bystry jurodiwy (wariant 2) ×1 (poz. 55)
 
-*Opis przy wcześniejszym spotkaniu: Agresywny Jurodiwy (wariant 2), Bystry Jurodiwy (wariant 2).*
+*Opis przy wcześniejszym spotkaniu: Gwałtowny jurodiwy (wariant 2), Bystry jurodiwy (wariant 2).*
 
-#### Kapitan Jurodiwych z Dystryktu 20 (wariant 3)
+#### Przywódca Jurodiwych z Dystryktu 20 (wariant 3)
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 55).*
 
@@ -1494,7 +1494,7 @@ Nie pozostaje nic innego, jak zawrócić na drogę.
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                             |
 | ----------------- | ------------------------------------------------------------------- |
@@ -1506,31 +1506,31 @@ Nie pozostaje nic innego, jak zawrócić na drogę.
 
 *Opis:* Część
 
-##### Umiejętność: Wstydu Nie Masz?
+##### Umiejętność: Wstydu nie masz?
 
 | Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Obuch |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Widzę, Wstydu Nie Masz
+##### Umiejętność: Widzę, że nie masz wstydu
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Obuch |          3 |         +5 |      2 |    1 |
 
-##### Umiejętność: Zdołasz Ich Chronić?
+##### Umiejętność: Zdołasz ich obronić?
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Kłucie |          4 |         +5 |      2 |    1 |
 
-##### Umiejętność: Tej Broni Już Nie Użyjesz
+##### Umiejętność: Tej broni już nie użyjesz
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Kłucie |          3 |         +5 |      3 |    1 |
 
-##### Umiejętność: Gotowy na Bitę?
+##### Umiejętność: Gotowy na lanie?
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -1542,7 +1542,7 @@ Nie pozostaje nic innego, jak zawrócić na drogę.
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Neutral | obrona: blok |         10 |         +5 |      1 |    1 |
 
-##### Umiejętność: Dla Większego Dobra
+##### Umiejętność: Zbiórka dla większego dobra
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -1550,7 +1550,7 @@ Nie pozostaje nic innego, jak zawrócić na drogę.
 
 **Pasywki:**
 
-- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 ### Etap 14
 
@@ -1588,31 +1588,31 @@ Nie pozostaje nic innego, jak zawrócić na drogę.
 
 *Opis:* Część
 
-##### Umiejętność: Strach Cię Wziął?
+##### Umiejętność: Boisz się?
 
 | Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Cięcie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Kara za Zabijanie Czasu
+##### Umiejętność: Kara dla zabójców czasu
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Kłucie |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Ekstrakcja
+##### Umiejętność: Wyłuskanie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Kłucie |          2 |         +4 |      4 |    1 |
 
-##### Umiejętność: Okaleczenie
+##### Umiejętność: Masakra
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Cięcie |          5 |         +5 |      2 |    1 |
 
-##### Umiejętność: Czas na Zbawienie
+##### Umiejętność: Czas na zbawienie
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -1624,13 +1624,13 @@ Nie pozostaje nic innego, jak zawrócić na drogę.
 | ---: | ------ | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | obrona: unik |          3 |         +8 |      1 |    1 |
 
-##### Umiejętność: O nie...
+##### Umiejętność: No proszę…
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Cięcie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Brakuje Czasu
+##### Umiejętność: Brakuje czasu
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -1638,11 +1638,11 @@ Nie pozostaje nic innego, jak zawrócić na drogę.
 
 **Pasywki:**
 
-- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
-- **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
-- **Ocalony Czas** — na początku walki posiada 1000 [Skradziony Czas]
-- **Przyspieszona Regeneracja** — na koniec tury, jeżeli Część jest zniszczona, zużywa 100 Czasu z tej Części, by w następnej turze wyjść ze stanu zniszczonej Części.
-- **Pełna Godzina** — na koniec tury, jeżeli [Skradziony Czas] tej jednostki dzieli się bez reszty przez 60, zyskuje w następnej turze 2 [Wzrost Obrażeń Cięcia] i 2 [Wzrost Obrażeń Przebicia]
+- **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Stała panika** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
+- **Ocalony czas** — na początku walki posiada 1000 [Skradziony Czas]
+- **Przyspieszona regeneracja** — na koniec tury, jeżeli Część jest zniszczona, zużywa 100 Czasu z tej Części, by w następnej turze wyjść ze stanu zniszczonej Części.
+- **Pełna godzina** — na koniec tury, jeżeli [Skradziony Czas] tej jednostki dzieli się bez reszty przez 60, zyskuje w następnej turze 2 [Wzrost Obrażeń Cięcia] i 2 [Wzrost Obrażeń Przebicia]
 
 ### Rozdz. 6.5 — Loch Czasu zabijania czasu (Trudny)
 
@@ -1698,15 +1698,15 @@ Dokładnie nie wiemy, jak ta sprawa się zakończy...
 
 **Spotkanie 1 · Walka** (sektor 2; ścieżka 1 z 2) — *Głębia Rozpruwacza Czasu*
 
-- **Fala 1:** Agresywny Jurodiwy ×3 (poz. 55); Bystry Jurodiwy ×2 (poz. 55)
+- **Fala 1:** Gwałtowny jurodiwy ×3 (poz. 55); Bystry jurodiwy ×2 (poz. 55)
 
-*Opis przy wcześniejszym spotkaniu: Agresywny Jurodiwy, Bystry Jurodiwy.*
+*Opis przy wcześniejszym spotkaniu: Gwałtowny jurodiwy, Bystry jurodiwy.*
 
 **Spotkanie 2 · Walka** (sektor 2; ścieżka 2 z 2) — *Głębia Rozpruwacza Czasu*
 
-- **Fala 1:** Agresywny Jurodiwy ×2 (poz. 55); Bystry Jurodiwy ×3 (poz. 55)
+- **Fala 1:** Gwałtowny jurodiwy ×2 (poz. 55); Bystry jurodiwy ×3 (poz. 55)
 
-*Opis przy wcześniejszym spotkaniu: Agresywny Jurodiwy, Bystry Jurodiwy.*
+*Opis przy wcześniejszym spotkaniu: Gwałtowny jurodiwy, Bystry jurodiwy.*
 
 **Wydarzenie · Robotnik Fabryki** (sektor 3; ścieżka 1 z 3) — *Głębia Rozpruwacza Czasu*
 
@@ -1804,9 +1804,9 @@ Pozostaliśmy sami z powolnym, rozdzierającym zawodzeniem pracownika.
 
 **Spotkanie 3 · Walka** (sektor 3; ścieżka 2 z 3) — *Głębia Rozpruwacza Czasu*
 
-- **Fala 1:** Poborca 2. Klasy T Corp. ×5 (poz. 55)
+- **Fala 1:** Poborca 2. klasy T Corp. ×5 (poz. 55)
 
-*Opis przy wcześniejszym spotkaniu: Poborca 2. Klasy T Corp..*
+*Opis przy wcześniejszym spotkaniu: Poborca 2. klasy T Corp..*
 
 **Wydarzenie · Pobór Podatków T Corp.** (sektor 3; ścieżka 3 z 3) — *Głębia Rozpruwacza Czasu*
 
@@ -1978,9 +1978,9 @@ Widząc, że stoimy zdezorientowani, nie wiedząc, co począć, wskazuje w bok i
 
 *Walka po tym wyborze:*
 
-- **Fala 1:** Agresywny Jurodiwy ×3 (poz. 55); Bystry Jurodiwy ×2 (poz. 55)
+- **Fala 1:** Gwałtowny jurodiwy ×3 (poz. 55); Bystry jurodiwy ×2 (poz. 55)
 
-*Opis przy wcześniejszym spotkaniu: Agresywny Jurodiwy, Bystry Jurodiwy.*
+*Opis przy wcześniejszym spotkaniu: Gwałtowny jurodiwy, Bystry jurodiwy.*
 
 **Wybór 3:** Okazujemy Ostrzeżenie.
 
@@ -1998,9 +1998,9 @@ Wtem, jak na zawołanie, przed punktem przyjęć opada żaluzja, a syrena zaczyn
 
 *Walka po tym wyborze:*
 
-- **Fala 1:** Poborca 2. Klasy T Corp. ×5 (poz. 55)
+- **Fala 1:** Poborca 2. klasy T Corp. ×5 (poz. 55)
 
-*Opis przy wcześniejszym spotkaniu: Poborca 2. Klasy T Corp..*
+*Opis przy wcześniejszym spotkaniu: Poborca 2. klasy T Corp..*
 
 **Poborca T Corp. — ciąg dalszy** *(po wyborze „Otrzymujemy przepustkę.”)*
 
@@ -2034,21 +2034,21 @@ Przed biurem recepcji witała nas tylko pospiesznie nakreślona i przybita kartk
 
 **Spotkanie 4 · Walka** (sektor 5; ścieżka 1 z 3) — *Głębia Rozpruwacza Czasu*
 
-- **Fala 1:** Poborca 2. Klasy T Corp. ×3 (poz. 55); Poborca 3. Klasy T Corp. - Neutralizacja ×2 (poz. 55)
+- **Fala 1:** Poborca 2. klasy T Corp. ×3 (poz. 55); Poborca 3. klasy T Corp. - Likwidacja ×2 (poz. 55)
 
-*Opis przy wcześniejszym spotkaniu: Poborca 2. Klasy T Corp., Poborca 3. Klasy T Corp. - Neutralizacja.*
+*Opis przy wcześniejszym spotkaniu: Poborca 2. klasy T Corp., Poborca 3. klasy T Corp. - Likwidacja.*
 
 **Spotkanie 5 · Walka** (sektor 5; ścieżka 2 z 3) — *Głębia Rozpruwacza Czasu*
 
-- **Fala 1:** Poborca 2. Klasy T Corp. ×3 (poz. 55); Poborca 3. Klasy T Corp. - Neutralizacja ×2 (poz. 55)
+- **Fala 1:** Poborca 2. klasy T Corp. ×3 (poz. 55); Poborca 3. klasy T Corp. - Likwidacja ×2 (poz. 55)
 
-*Opis przy wcześniejszym spotkaniu: Poborca 2. Klasy T Corp., Poborca 3. Klasy T Corp. - Neutralizacja.*
+*Opis przy wcześniejszym spotkaniu: Poborca 2. klasy T Corp., Poborca 3. klasy T Corp. - Likwidacja.*
 
 **Spotkanie 6 · Walka** (sektor 5; ścieżka 3 z 3) — *Głębia Rozpruwacza Czasu*
 
-- **Fala 1:** Poborca 2. Klasy T Corp. ×3 (poz. 55); Poborca 3. Klasy T Corp. - Neutralizacja ×2 (poz. 55)
+- **Fala 1:** Poborca 2. klasy T Corp. ×3 (poz. 55); Poborca 3. klasy T Corp. - Likwidacja ×2 (poz. 55)
 
-*Opis przy wcześniejszym spotkaniu: Poborca 2. Klasy T Corp., Poborca 3. Klasy T Corp. - Neutralizacja.*
+*Opis przy wcześniejszym spotkaniu: Poborca 2. klasy T Corp., Poborca 3. klasy T Corp. - Likwidacja.*
 
 **Wydarzenie · Scena Zabójstwa Czasu** (sektor 6) — *Głębia Rozpruwacza Czasu*
 
@@ -2086,15 +2086,15 @@ Nie mogą się ruszać, a nie da się ich fizycznie dotknąć.
 
 **Spotkanie 7 · Walka z Anomalią** (sektor 7; ścieżka 1 z 2) — *Głębia Rozpruwacza Czasu*
 
-- **Fala 1:** Poborca 2. Klasy T Corp. (wariant 2) ×3 (poz. 55); Poborca 3. Klasy T Corp. - Neutralizacja (wariant 2) ×2 (poz. 55)
+- **Fala 1:** Poborca 2. klasy T Corp. (wariant 2) ×3 (poz. 55); Poborca 3. klasy T Corp. - Likwidacja (wariant 2) ×2 (poz. 55)
 
-*Opis przy wcześniejszym spotkaniu: Poborca 2. Klasy T Corp. (wariant 2), Poborca 3. Klasy T Corp. - Neutralizacja (wariant 2).*
+*Opis przy wcześniejszym spotkaniu: Poborca 2. klasy T Corp. (wariant 2), Poborca 3. klasy T Corp. - Likwidacja (wariant 2).*
 
 **Spotkanie 8 · Walka z Anomalią** (sektor 7; ścieżka 2 z 2) — *Głębia Rozpruwacza Czasu*
 
-- **Fala 1:** Poborca 2. Klasy T Corp. (wariant 2) ×3 (poz. 55); Poborca 3. Klasy T Corp. - Neutralizacja (wariant 2) ×2 (poz. 55)
+- **Fala 1:** Poborca 2. klasy T Corp. (wariant 2) ×3 (poz. 55); Poborca 3. klasy T Corp. - Likwidacja (wariant 2) ×2 (poz. 55)
 
-*Opis przy wcześniejszym spotkaniu: Poborca 2. Klasy T Corp. (wariant 2), Poborca 3. Klasy T Corp. - Neutralizacja (wariant 2).*
+*Opis przy wcześniejszym spotkaniu: Poborca 2. klasy T Corp. (wariant 2), Poborca 3. klasy T Corp. - Likwidacja (wariant 2).*
 
 **Wydarzenie · Tajna kryjówka Jurodiwych** (sektor 8; ścieżka 1 z 2) — *Głębia Rozpruwacza Czasu*
 
@@ -2274,15 +2274,15 @@ Zamiast tego zza pleców dostrzegliśmy bandę ludzi w dziwnych szalikach.
 
 *Walka po porażce:*
 
-- **Fala 1:** Agresywny Jurodiwy ×2 (poz. 55); Bystry Jurodiwy ×3 (poz. 55)
+- **Fala 1:** Gwałtowny jurodiwy ×2 (poz. 55); Bystry jurodiwy ×3 (poz. 55)
 
-*Opis przy wcześniejszym spotkaniu: Agresywny Jurodiwy, Bystry Jurodiwy.*
+*Opis przy wcześniejszym spotkaniu: Gwałtowny jurodiwy, Bystry jurodiwy.*
 
 **Spotkanie 9 · Walka z Anomalią** (sektor 9; ścieżka 2 z 3) — *Głębia Rozpruwacza Czasu*
 
-- **Fala 1:** Poborca 2. Klasy T Corp. (wariant 2) ×2 (poz. 55); Poborca 3. Klasy T Corp. - Neutralizacja (wariant 2) ×2 (poz. 55); Poborca 3. Klasy T Corp. - Tłumienie ×1 (poz. 55)
+- **Fala 1:** Poborca 2. klasy T Corp. (wariant 2) ×2 (poz. 55); Poborca 3. klasy T Corp. - Likwidacja (wariant 2) ×2 (poz. 55); Poborca 3. klasy T Corp. - Obezwładnienie ×1 (poz. 55)
 
-*Opis przy wcześniejszym spotkaniu: Poborca 2. Klasy T Corp. (wariant 2), Poborca 3. Klasy T Corp. - Neutralizacja (wariant 2), Poborca 3. Klasy T Corp. - Tłumienie.*
+*Opis przy wcześniejszym spotkaniu: Poborca 2. klasy T Corp. (wariant 2), Poborca 3. klasy T Corp. - Likwidacja (wariant 2), Poborca 3. klasy T Corp. - Obezwładnienie.*
 
 **Wydarzenie · Ulice T Corp.** (sektor 9; ścieżka 3 z 3) — *Głębia Rozpruwacza Czasu*
 
@@ -2372,11 +2372,11 @@ Spieszysz swoją drogą, zostawiając starca za sobą.
 
 **Spotkanie 10 · Trudna walka** (sektor 10; ścieżka 1 z 2) — *Głębia Rozpruwacza Czasu*
 
-- **Fala 1:** Agresywny Jurodiwy ×1 (poz. 55); Agresywny Jurodiwy ×1 (poz. 55); Agresywny Jurodiwy ×1 (poz. 55); Bystry Jurodiwy ×1 (poz. 55); Bystry Jurodiwy ×1 (poz. 55); Agresywny Jurodiwy ×1 (poz. 55) (wsparcie); Agresywny Jurodiwy ×1 (poz. 55) (wsparcie); Bystry Jurodiwy ×1 (poz. 55) (wsparcie); Kapitan Jurodiwych z Dystryktu 20 (wariant 4) ×1 (poz. 55) (wsparcie)
+- **Fala 1:** Gwałtowny jurodiwy ×1 (poz. 55); Gwałtowny jurodiwy ×1 (poz. 55); Gwałtowny jurodiwy ×1 (poz. 55); Bystry jurodiwy ×1 (poz. 55); Bystry jurodiwy ×1 (poz. 55); Gwałtowny jurodiwy ×1 (poz. 55) (wsparcie); Gwałtowny jurodiwy ×1 (poz. 55) (wsparcie); Bystry jurodiwy ×1 (poz. 55) (wsparcie); Przywódca Jurodiwych z Dystryktu 20 (wariant 4) ×1 (poz. 55) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Agresywny Jurodiwy, Bystry Jurodiwy.*
+*Opis przy wcześniejszym spotkaniu: Gwałtowny jurodiwy, Bystry jurodiwy.*
 
-#### Kapitan Jurodiwych z Dystryktu 20 (wariant 4)
+#### Przywódca Jurodiwych z Dystryktu 20 (wariant 4)
 
 *Wystąpienia w tej części: ×2 w 2 spotkaniach (poz. 55) · też jako wsparcie.*
 
@@ -2396,31 +2396,31 @@ Spieszysz swoją drogą, zostawiając starca za sobą.
 
 *Opis:* Główne Ciało
 
-##### Umiejętność: Wstydu Nie Masz?
+##### Umiejętność: Wstydu nie masz?
 
 | Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Obuch |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Widzę, Wstydu Nie Masz
+##### Umiejętność: Widzę, że nie masz wstydu
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Obuch |          3 |         +5 |      2 |    1 |
 
-##### Umiejętność: Zdołasz Ich Chronić?
+##### Umiejętność: Zdołasz ich obronić?
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Kłucie |          4 |         +5 |      2 |    1 |
 
-##### Umiejętność: Tej Broni Już Nie Użyjesz
+##### Umiejętność: Tej broni już nie użyjesz
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Kłucie |          3 |         +5 |      3 |    1 |
 
-##### Umiejętność: Gotowy na Bitę?
+##### Umiejętność: Gotowy na lanie?
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -2432,7 +2432,7 @@ Spieszysz swoją drogą, zostawiając starca za sobą.
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Neutral | obrona: blok |         10 |         +5 |      1 |    1 |
 
-##### Umiejętność: Dla Większego Dobra
+##### Umiejętność: Zbiórka dla większego dobra
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -2440,16 +2440,16 @@ Spieszysz swoją drogą, zostawiając starca za sobą.
 
 **Pasywki:**
 
-- **Wspólne Osiągnięcie** — jeżeli cel staje się Przełamany od ataku tej jednostki lub [Wybuch Wstrząsu], wszyscy sojusznicy przywracają 10 Poczytalności
-- **Dla Wszystkich** — przy zdobywaniu [Wstrząs - Dystrybucja], nawet gdy nie ma żyjących sojuszników, traktuje tak, jakby był 1 inny żyjący sojusznik
+- **Wspólne osiągnięcie** — jeżeli cel staje się Przełamany od ataku tej jednostki lub [Wybuch Wstrząsu], wszyscy sojusznicy przywracają 10 Poczytalności
+- **Dla wszystkich** — przy zdobywaniu [Wstrząs - Dystrybucja], nawet gdy nie ma żyjących sojuszników, traktuje tak, jakby był 1 inny żyjący sojusznik
 jeżeli ta jednostka zyskuje [Wstrząs - Dystrybucja], gdy nie ma żyjących sojuszników, zyskuje 1 [Wrażliwość] w następnej turze
-- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 **Spotkanie 11 · Trudna walka** (sektor 10; ścieżka 2 z 2) — *Głębia Rozpruwacza Czasu*
 
-- **Fala 1:** Agresywny Jurodiwy ×1 (poz. 55); Agresywny Jurodiwy ×1 (poz. 55); Agresywny Jurodiwy ×1 (poz. 55); Bystry Jurodiwy ×1 (poz. 55); Bystry Jurodiwy ×1 (poz. 55); Agresywny Jurodiwy ×1 (poz. 55) (wsparcie); Agresywny Jurodiwy ×1 (poz. 55) (wsparcie); Bystry Jurodiwy ×1 (poz. 55) (wsparcie); Kapitan Jurodiwych z Dystryktu 20 (wariant 4) ×1 (poz. 55) (wsparcie)
+- **Fala 1:** Gwałtowny jurodiwy ×1 (poz. 55); Gwałtowny jurodiwy ×1 (poz. 55); Gwałtowny jurodiwy ×1 (poz. 55); Bystry jurodiwy ×1 (poz. 55); Bystry jurodiwy ×1 (poz. 55); Gwałtowny jurodiwy ×1 (poz. 55) (wsparcie); Gwałtowny jurodiwy ×1 (poz. 55) (wsparcie); Bystry jurodiwy ×1 (poz. 55) (wsparcie); Przywódca Jurodiwych z Dystryktu 20 (wariant 4) ×1 (poz. 55) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Agresywny Jurodiwy, Bystry Jurodiwy, Kapitan Jurodiwych z Dystryktu 20 (wariant 4).*
+*Opis przy wcześniejszym spotkaniu: Gwałtowny jurodiwy, Bystry jurodiwy, Przywódca Jurodiwych z Dystryktu 20 (wariant 4).*
 
 **Wydarzenie · Odnowienie Lochu „Czas Zabijania Czasu” — Synteza** (sektor 11) — *Głębia Rozpruwacza Czasu*
 
@@ -2487,11 +2487,11 @@ Nie pozostaje nic innego, jak zawrócić na drogę.
 
 **Spotkanie 12 · Walka z bossem** (sektor 12) — *Głębia Rozpruwacza Czasu*
 
-- **Fala 1:** Rozpruwacz Czasu (wariant 3) ×1 (poz. 55); Rozłożone Rozpruwacze Czasu (wariant 2) ×3 (poz. 55); Rozpruwacz Czasu (wariant 4) ×1 (poz. 55) (wsparcie)
+- **Fala 1:** Rozpruwacz Czasu (wariant 3) ×1 (poz. 55); Rozwinięci Rozpruwacze Czasu (wariant 2) ×3 (poz. 55); Rozpruwacz Czasu (wariant 4) ×1 (poz. 55) (wsparcie)
 
 *Opis przy wcześniejszym spotkaniu: Rozpruwacz Czasu (wariant 3).*
 
-#### Rozłożone Rozpruwacze Czasu (wariant 2)
+#### Rozwinięci Rozpruwacze Czasu (wariant 2)
 
 *Wystąpienia w tej części: ×3 w 1 spotkaniu (poz. 55).*
 
@@ -2524,13 +2524,13 @@ Nie pozostaje nic innego, jak zawrócić na drogę.
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Kłucie |          4 |         +6 |      1 |    1 |
 
-##### Umiejętność: Ta-ak
+##### Umiejętność: Tak
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Kłucie |          2 |         +3 |      3 |    1 |
 
-##### Umiejętność: Tik-tik-Tak
+##### Umiejętność: Tik-tik-tak
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -2544,7 +2544,7 @@ Nie pozostaje nic innego, jak zawrócić na drogę.
 
 **Pasywki:**
 
-- **Hiperprzyspieszenie Czasu** — na koniec tury, jeżeli ta jednostka żyje, nakłada 1 [Ochrona] w następnej turze na losową Część Rozpruwacza Czasu.
+- **Hiperprzyspieszenie czasu** — na koniec tury, jeżeli ta jednostka żyje, nakłada 1 [Ochrona] w następnej turze na losową Część Rozpruwacza Czasu.
 
 #### Rozpruwacz Czasu (wariant 4)
 
@@ -2626,31 +2626,31 @@ Nie pozostaje nic innego, jak zawrócić na drogę.
 
 *Opis:* Część
 
-##### Umiejętność: Strach Cię Wziął?
+##### Umiejętność: Boisz się?
 
 | Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Cięcie |          4 |         +4 |      2 |    1 |
 
-##### Umiejętność: Kara za Zabijanie Czasu
+##### Umiejętność: Kara dla zabójców czasu
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Kłucie |          4 |         +4 |      3 |    1 |
 
-##### Umiejętność: Ekstrakcja
+##### Umiejętność: Wyłuskanie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          3 |         +4 |      4 |    1 |
 
-##### Umiejętność: Okaleczenie
+##### Umiejętność: Masakra
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Kłucie |          4 |         +6 |      2 |    1 |
 
-##### Umiejętność: Czas na Zbawienie
+##### Umiejętność: Czas na zbawienie
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -2662,13 +2662,13 @@ Nie pozostaje nic innego, jak zawrócić na drogę.
 | ---: | ------ | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | obrona: unik |          4 |         +8 |      1 |    1 |
 
-##### Umiejętność: Czas Zabijania Czasu
+##### Umiejętność: Czas zabijania czasu
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Kłucie |         48 |        +48 |      1 |    1 |
 
-##### Umiejętność: Potrzebujemy Więcej Czasu!
+##### Umiejętność: Potrzeba więcej czasu!
 
 | Poz. | Grzech   | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -2676,11 +2676,11 @@ Nie pozostaje nic innego, jak zawrócić na drogę.
 
 **Pasywki:**
 
-- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
-- **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
-- **Przyspieszona Regeneracja** — na koniec tury, jeżeli Część jest zniszczona, zużywa 100 Czasu z tej Części, by w następnej turze wyjść ze stanu zniszczonej Części.
-- **Czas Wszystkich** — przy 75% HP przechodzi do drugiej fazy. przy zmianie fazy przywraca Poczytalność do 30, a [Skradziony Czas] zostaje podzielone między wszystkie Części jako [Współdzielony Czas].
-- **Równy Wydatek** — na koniec tury: zyskuje [Wspólny Wydatek Czasu].
-- **Dla Wspólnoty Czasu** — na początku tury wszystkie Części zyskują 5 [Ochrona].
-- **Najpierw Weź Ich Czas!** — przy 60% HP lub mniej, [Wspólny Wydatek Czasu] zamienia się w [Konflikt Wewnętrzny].
-- **Pełna Godzina** — na koniec tury, jeżeli suma [Skradziony Czas] lub [Współdzielony Czas] tej jednostki dzieli się bez reszty przez 60, zyskuje w następnej turze 2 [Wzrost Obrażeń Cięcia] i 2 [Wzrost Obrażeń Przebicia]
+- **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Stała panika** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
+- **Przyspieszona regeneracja** — na koniec tury, jeżeli Część jest zniszczona, zużywa 100 Czasu z tej Części, by w następnej turze wyjść ze stanu zniszczonej Części.
+- **Czas wszystkich** — przy 75% HP przechodzi do drugiej fazy. przy zmianie fazy przywraca Poczytalność do 30, a [Skradziony Czas] zostaje podzielone między wszystkie Części jako [Współdzielony Czas].
+- **Sprawiedliwy wydatek** — na koniec tury: zyskuje [Wspólny Wydatek Czasu].
+- **Dla wspólnoty czasu** — na początku tury wszystkie Części zyskują 5 [Ochrona].
+- **Najpierw jego czas!** — przy 60% HP lub mniej, [Wspólny Wydatek Czasu] zamienia się w [Konflikt Wewnętrzny].
+- **Pełna godzina** — na koniec tury, jeżeli suma [Skradziony Czas] lub [Współdzielony Czas] tej jednostki dzieli się bez reszty przez 60, zyskuje w następnej turze 2 [Wzrost Obrażeń Cięcia] i 2 [Wzrost Obrażeń Przebicia]

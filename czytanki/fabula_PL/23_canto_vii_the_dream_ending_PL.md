@@ -359,9 +359,9 @@ The obnoxious guy, who was clearly way in over his head, hurried away when the g
 **Rodion:** Say, what? What's so wrong with keeping your eye on the money?
 **Sinclair:** Rodya, I don't think they're here just for the contract reward...
 **Outis:** Hm, yes. This case seems to hold a special meaning to them. Fools driven by their creed are much more troublesome to deal with than simpletons motivated by money.
-**Łowca Krwiołaków:** I refuse to take part in an operation alongside these idiots who don't even know what it's like to deal with Bloodfiends.
+**Łowca Krwiopijców:** I refuse to take part in an operation alongside these idiots who don't even know what it's like to deal with Bloodfiends.
 **Ryōshū:** S.T.F.U.
-**Łowca Krwiołaków:** As much as I would like to avoid entertaining you amateurs, I'll admit that curiosity has gotten the better of me. What did she just say to me?
+**Łowca Krwiopijców:** As much as I would like to avoid entertaining you amateurs, I'll admit that curiosity has gotten the better of me. What did she just say to me?
 **Sinclair:** Shut the fuck up, you arrogant son of—!
 **Ryōshū:** ... It was "Shut that flaphole, ugly".
 **Sinclair:** Oh...!
@@ -371,10 +371,10 @@ The obnoxious guy, who was clearly way in over his head, hurried away when the g
 **Sinclair:** …….
 **Sinclair:** ... At least when it comes to fighting...
 **Rodion:** Great comeback, but I'm docking a few points for that hesitation there...
-**Łowca Krwiołaków:** So this ain't your first rodeo, eh? Then show me what you've got. Let's see if you're all talk or if you're 'real hunters' ready for the real deal.
+**Łowca Krwiopijców:** So this ain't your first rodeo, eh? Then show me what you've got. Let's see if you're all talk or if you're 'real hunters' ready for the real deal.
 **Heathcliff:** Wha— Haah... Mate, are we really doin' this? Here? Before we even set foot in there? I'm tellin' you, we've got permits and everything!
-**Łowca Krwiołaków:** Don't be a baby. I'll hurt you just enough to send you home crying. Will a broken arm and a leg convince you?
-**Łowca Krwiołaków:** You'll thank us on your train home. I'd say an arm and a leg are much more acceptable losses than getting your blood brutally drained by a Bloodfiend.
+**Łowca Krwiopijców:** Don't be a baby. I'll hurt you just enough to send you home crying. Will a broken arm and a leg convince you?
+**Łowca Krwiopijców:** You'll thank us on your train home. I'd say an arm and a leg are much more acceptable losses than getting your blood brutally drained by a Bloodfiend.
 
 ### Etap 7-4 · O TYM, CO NAS SPOTKAŁO PO OPUSZCZENIU PIECZY CZERWONEGO SPOJRZENIA
 
@@ -657,7 +657,7 @@ Most of us ignored him, but Hong Lu responds to him in a kindly voice.
 **Han-ul:** One of the most commonly heard testimonies from the reports state that there is an eight-kilometer range radius from the epicenter in which people have been hearing a disembodied music of sorts. Several curious civilians, drawn by the music, approached it. Most of them are yet to return.
 **Paula:** Is it possible that the 'music' holds hypnogenic qualities?
 **Alessio:** Hm, that is indeed a possibility we won't be ruling out. Too many visitors have ignored the obvious warning signs and perimeter tapes to call it a coincidence. Possibly erring on the side of caution, we and the relevant individuals will be equipping ourselves with earplugs.
-**Łowca Krwiołaków:** What must we do once this 'La Manchaland' materializes?
+**Łowca Krwiopijców:** What must we do once this 'La Manchaland' materializes?
 **Han-ul:** Once you enter its perimeters, you will have to ready yourselves for imminent combat.
 **Han-ul:** There aren't any kindly pierrots giving away balloons, no amusement park employees popping popcorns, no staff members greeting you with a welcoming song.
 **Romero:** …….
@@ -665,7 +665,7 @@ Most of us ignored him, but Hong Lu responds to him in a kindly voice.
 **Muttering Fixer:** Huh? Bloodfiends...? They're real?
 **Amazed Fixer:** Haven't you heard about the Blood-red Night, that infamous Star of the City? Some people say that the Blood-red Night was actually a really powerful Bloodfiend.
 **Muttering Fixer:** Yeah, and people say a lot of stuff. You know how rumors spread in the City. I bet it wasn't anything too crazy once you got down to it.
-**Łowca Krwiołaków:** ... Hah, rumors? You'll never know how resilient, how devastatingly powerful and stubborn the Blood-red Night was. You ignoramuses do not have the right to talk about that thing so lightly.
+**Łowca Krwiopijców:** ... Hah, rumors? You'll never know how resilient, how devastatingly powerful and stubborn the Blood-red Night was. You ignoramuses do not have the right to talk about that thing so lightly.
 **Han-ul:** …….
 **Han-ul:** Yes, the only things you'll find in there...
 **Han-ul:** ... are Bloodbags and the Bloodfiends that turned them, sharpening their fangs to fill their ravenous hunger with your blood.
@@ -679,13 +679,13 @@ Most of us ignored him, but Hong Lu responds to him in a kindly voice.
 It was Sinclair who was stepping on his foot, at the rather forcible behest of Ishmael, but I held my silence. The last thing I wanted was to have the two of them bickering again...
 **Han-ul:** ... Anyway. If you manage to survive for six hours within La Manchaland, the music announcing the closure of the park will start playing. We were able to cross-reference this fact from testimonies of every Fixer and civilian who managed to make it out alive.
 **Han-ul:** Once the exit song starts playing, you will have thirty minutes to exit La Manchaland. Should you fail to do so... you'll be trapped inside La Manchaland until it manifests here again. Effectively putting you in an endless battle against the Bloodfiends.
-**Łowca Krwiołaków:** If anyone even survives that long...
+**Łowca Krwiopijców:** If anyone even survives that long...
 **Alessio:** There also were eyewitness reports where some Fixers identified missing people aboard certain amusement park rides, but that's not an important detail for those who are present.
 **Han-ul:** Based on testimonies and reports from the survivors, we have been able to establish a map of La Manchaland, comprised of four separate 'Areas'.
 **Han-ul:** No one has yet to make it to the final Area, which is located here.
 **Han-ul:** However, we were able to identify that a certain device in each Area... Area 1, 2, and 3 respectively, had to be activated first in order to unlock the final Area.
 **Han-ul:** The devices within Area 1 and 2 have been activated in the past, but no one has managed to activate the one in Area 3 just yet.
-**Łowca Krwiołaków:** Understood. I suppose we should beeline it to Area 3 to save some time, then?
+**Łowca Krwiopijców:** Understood. I suppose we should beeline it to Area 3 to save some time, then?
 **Han-ul:** No. It appears that the devices reset when La Manchaland disappears.
 **Alessio:** In other words, we will have to divide and conquer. Team up with other Fixers, choose an Area to tackle.
 **Romero:** Hm, I see. Split up, activate our respective devices, and rendezvous at the final Area.
@@ -695,7 +695,7 @@ It was Sinclair who was stepping on his foot, at the rather forcible behest of I
 **Han-ul:** Is there something you'd like to share?
 **Romero:** Isn't it funny? That we have to go activate some kind of device in each section of La Manchaland to unlock the final Area...
 **Romero:** It's kind of like a game, isn't it? Like they're giving those who dare to challenge the might of La Manchaland stages to beat, conditions to fulfill.
-**Łowca Krwiołaków:** How should we know what the Bloodfiends are thinking? Those monsters are born twisted.
+**Łowca Krwiopijców:** How should we know what the Bloodfiends are thinking? Those monsters are born twisted.
 **Paula:** Hana, we have something we'd like to confirm.
 **Paula:** The Zwei Association is here to rescue our client, not for the eradication reward.
 **Camille:** Mm~ Don't you mean the Zwei and the Cinq? Don't leave me out~
@@ -708,11 +708,11 @@ It was Sinclair who was stepping on his foot, at the rather forcible behest of I
 **Alessio:** If your goal isn't the eradication of La Manchaland, then feel free to roam on your own to fulfill your respective contracts. As long as you acknowledge that you won't be receiving any payout from that fund upon the successful completion of this expedition, you are free to do as you will.
 **Alessio:** However, we would also like to request that you submit a copy of that contract so that we are aware of its details.
 **Paula:** Understood. I will hand it over as soon as this meeting adjourns.
-**Łowca Krwiołaków:** Speaking of which, I'd like to take this opportunity to declare something. If you... and I mean if any of you intend to ride our coattails to pilfer more of that reward than you deserve... I'll hunt you down, too. Got that?
+**Łowca Krwiopijców:** Speaking of which, I'd like to take this opportunity to declare something. If you... and I mean if any of you intend to ride our coattails to pilfer more of that reward than you deserve... I'll hunt you down, too. Got that?
 **Romero:** Ladies and gents, I can attest that he isn't one for empty threats. Can't promise I'll be able to stop him, hmm?
 **Sinclair:** He sure is intense...
 **Han-ul:** ... I understand that a lot of money hinges on this contract. However, remember that our primary objective remains to minimize casualties and to prevent further disappearances. Leave some of that selfishness behind and cooperate for the greater good.
-**Łowca Krwiołaków:** ... Fine, I'll cooperate. If that's even possible.
+**Łowca Krwiopijców:** ... Fine, I'll cooperate. If that's even possible.
 **Han-ul:** …….
 The Hana Fixer did not contradict him.
 She was the kind of person who wouldn't hesitate to put her foot down... she could've easily forced us into cooperating. But it seemed that she wouldn't keep us from infighting, if it did come to that.
@@ -1053,7 +1053,7 @@ And we made our way toward La Manchaland.
 **Sinclair:** La Manchaland... this place is... pretty spooky, huh.
 **Ryōshū:** I smell blood.
 **Paula:** We are contending with a phenomenon that has devoured dozens of Fixers. Do not let your guards down.
-**Łowca Krwiołaków:** Here they come, those Bloodfiend beasts...
+**Łowca Krwiopijców:** Here they come, those Bloodfiend beasts...
 **Muttering Fixer** (*???*): W-woah. Look, survivors!
 **Camille:** Darn... I really could've broken my viewer count record with a dramatic shot like this.
 **Paula:** ... Weapons in their hands. They're not civilians.
@@ -1071,12 +1071,12 @@ Excitement is in the air as the Fixers attempt to guess who they are.
 **Delighted Fixer:** Even if we were to fail the eradication contract, if they can make a fifteen-minute testimony and share what intel they found... we'll nab the contribution reward...
 **Alessio:** Like I said, please hold for at least ten minutes until they finish expelling—
 A Fixer ignores Alessio's warning and rushes out to greet the survivor and helps her to her feet.
-**Zachwycony Fikser:** Big sis, big sis...!
+**Wzruszony Fikser:** Big sis, big sis...!
 **Survivor?** (*Firefist Office*): La.... la...
 **Alessio:** …….
 **Delighted Fixer:** We made it, boss! We made it... we can finally move out of that moldy semi-basement office and find a place with some sunlight.
 **Delighted Fixer:** Remember how they all scoffed at us? C'mon, let's go. Let's do some interviews, get paid, make a name for ourselves...
-**Łowca Krwiołaków:** Hah. Survivors, my ass.
+**Łowca Krwiopijców:** Hah. Survivors, my ass.
 **Romero:** …….
 **Delighted Fixer:** So just hold on a little longer, okay?
 **Survivor?:** Laaaahhh...
@@ -1084,7 +1084,7 @@ A Fixer ignores Alessio's warning and rushes out to greet the survivor and helps
 **Survivor?:** ... away from here...!
 **Delighted Fixer:** Guh— Hurk—
 **Romero:** ... Bloodbags at the gate. They were likely turned moments before they escaped.
-**Łowca Krwiołaków:** Bitten by a small fry, going by the speed she turned. The higher up the bloodstream you go, the faster the transformation occurs. Some powerful Bloodfiends can make it happen at will or set it to occur at a time of their choosing.
+**Łowca Krwiopijców:** Bitten by a small fry, going by the speed she turned. The higher up the bloodstream you go, the faster the transformation occurs. Some powerful Bloodfiends can make it happen at will or set it to occur at a time of their choosing.
 **Rodion:** Hey... you guys seem like the experts here. Got any pro tips for newbies like us?
 **Romero:** Hm, pro tips? ... Ah, I've got one.
 **Romero:** Humbly accept your death if you don't have what it takes.
@@ -1191,7 +1191,7 @@ Don Quixote was right. Some of them did look pretty new... some of them, only ho
 **Outis:** How are you still on about that nonsense, you little—
 **Heathcliff:** Oi, let the lass be. It ain't the first time, innit? Look alive. We've got more of 'em incoming.
 **Hugo:** Holy crap... there's more of them!
-**Sakiewka Krwi:** Keeagh!
+**Bukłak Krwi:** Keeagh!
 
 *— Po walce —*
 
@@ -1236,7 +1236,7 @@ Sinclair replied, thrusting his weapon into the skull of a dying Bloodbag.
 **Don Quixote:** HAAAAARK!!!
 **Don Quixote:** They must be punished with impunity so they may never again hurt the humans!
 **Narrator:** Correct!
-**Sakiewka Krwi:** Kehh... Keeeh.... Ksssh...
+**Bukłak Krwi:** Kehh... Keeeh.... Ksssh...
 **Narrator:** Very well, then! Here's a chance for you to defeat those bad, bad Bloodfiends! How splendidly exciting is this?! HAHAHA! HEHEHAHAHA!
 In that land...
 There won't be any wearisome battles to fight. No constant fear of getting devoured...
@@ -1961,8 +1961,8 @@ Worry not. I intend to put an end to this today. I have been planning to do so f
 When we entered, we saw... a dying Bloodfiend, nearing his death.
 His mask was already cloven in half, revealing the pitiful tragedy behind.
 It no longer served as a mask to hide his face.
-**Ksiądz:** Have you... come here... to confess your sins?
-**Ksiądz:** Ah... what joy... Rarely do I receive those who... are so willing to confess...
+**Proboszcz:** Have you... come here... to confess your sins?
+**Proboszcz:** Ah... what joy... Rarely do I receive those who... are so willing to confess...
 **Ryōshū:** This one... He's only a smoldering stub.
 **Ryōshū:** I could snuff out his embers with a gentle stomp.
 
@@ -1993,23 +1993,23 @@ I wanted to know what 'specific piece of information' she was talking about, but
 **Hong Lu:** …….
 Jia Xichun asked as she gestured toward the Priest, who was splayed out helplessly on the ground. Her voice was dripping with contempt.
 Despite her viciously threatening words, the look on the Priest's face was serene. He looked at us with eyes that couldn't be more at peace.
-**Ksiądz:** Seeing you and your... friends... reminds me... of one of the visitors to my confessional.
-**Ksiądz:** I don't quite recall when it was, but a Bloodfiend by the name of Lorenzo became a repeat visitor to the confessional. At first, I wasn't sure why he would feel the need to visit me; he simply exuded positivity that much.
-**Ksiądz:** 'Oh, dear Priest. I'm doing great today! These hemobars really are some impressive inventions.'
-**Ksiądz:** 'Oh, I gobbled up one-hundred-and-ten hemobars today. In one sitting... This has to be some record, right?'
-**Ksiądz:** Tragically, Lorenzo's positivity did not last.
-**Ksiądz:** 'Today I... licked a syringe for three hours. There was a droplet of blood on that thing... and ah, I can't forget that blissful taste lingering on the needle.'
-**Ksiądz:** 'I didn't eat a single hemobar today. We've known for a while now that these stupid bricks don't do anything. They do jack shit for us, and you know that.'
-**Ksiądz:** 'How much longer are we... are we going to have to live like this?'
-**Ksiądz:** I knew the answer to his question, so I gave it to him. "You know this already, Lorenzo..."
-**Ksiądz:** "From endless forbearance comes coexistence."
-**Ksiądz:** "So sing and cheer louder! The more pain you feel, bury it, suppress it with laughter! Let laughter never end here, at La Manchaland!"
-**Ksiądz:** However... the last time I saw a true, genuine smile on Lorenzo's face...
-**Ksiądz:** ... was moments before he was buried under this place, his head burst open, his brain spilling.
-**Ksiądz:** It made me curious.
-**Ksiądz:** What is the meaning of burying someone who lives still?
-**Ksiądz:** You and I would never know the answer to that question, would we?
-**Ksiądz:** Did you bury the body of Cassetti yourself as well, hm? That fugitive?
+**Proboszcz:** Seeing you and your... friends... reminds me... of one of the visitors to my confessional.
+**Proboszcz:** I don't quite recall when it was, but a Bloodfiend by the name of Lorenzo became a repeat visitor to the confessional. At first, I wasn't sure why he would feel the need to visit me; he simply exuded positivity that much.
+**Proboszcz:** 'Oh, dear Priest. I'm doing great today! These hemobars really are some impressive inventions.'
+**Proboszcz:** 'Oh, I gobbled up one-hundred-and-ten hemobars today. In one sitting... This has to be some record, right?'
+**Proboszcz:** Tragically, Lorenzo's positivity did not last.
+**Proboszcz:** 'Today I... licked a syringe for three hours. There was a droplet of blood on that thing... and ah, I can't forget that blissful taste lingering on the needle.'
+**Proboszcz:** 'I didn't eat a single hemobar today. We've known for a while now that these stupid bricks don't do anything. They do jack shit for us, and you know that.'
+**Proboszcz:** 'How much longer are we... are we going to have to live like this?'
+**Proboszcz:** I knew the answer to his question, so I gave it to him. "You know this already, Lorenzo..."
+**Proboszcz:** "From endless forbearance comes coexistence."
+**Proboszcz:** "So sing and cheer louder! The more pain you feel, bury it, suppress it with laughter! Let laughter never end here, at La Manchaland!"
+**Proboszcz:** However... the last time I saw a true, genuine smile on Lorenzo's face...
+**Proboszcz:** ... was moments before he was buried under this place, his head burst open, his brain spilling.
+**Proboszcz:** It made me curious.
+**Proboszcz:** What is the meaning of burying someone who lives still?
+**Proboszcz:** You and I would never know the answer to that question, would we?
+**Proboszcz:** Did you bury the body of Cassetti yourself as well, hm? That fugitive?
 **Don Quixote:** ...! U-unhand me...!
 **Dante:** Don Quixote!
 **Jia Xichun:** Yeah, that's enough of this nonsense. Get out of my way.
@@ -2417,7 +2417,7 @@ The Bloodfiend leading the Parade in a beautiful, extravagant dress...
 **Dulcynea:** Fated to repeat our beginnings and ends ad infinitum, the times when we were still happy... When we were still... us.
 **Dulcynea:** Because only then shall our memories become tainted by happiness.
 **Gregor:** ... The Fixers who were assigned to this Area... They're all dead, then?
-**Łowca Krwiołaków:** Gnnnnhhhh...
+**Łowca Krwiopijców:** Gnnnnhhhh...
 **Romero:** ... Hah... ha... funny, isn't it? The other Fixer who was assigned to the same Area as us... stabbed us in the back...
 **Romero:** ... and doomed... us all.
 **Romero:** How... pathetic... All that posturing... just to die here... from some knife in my back...
@@ -2838,14 +2838,14 @@ The speaker, his body one with the pillar from which the scent emanated...
 **Don Quixote:** Thus, now is your final chance.
 **Don Quixote:** If you do not wish to participate, if you refuse, then I will not stop you.
 **Sancho:** I refuse.
-**Goliciarz** (*Family*): Has she gone mad...?
+**Balwierz** (*Family*): Has she gone mad...?
 **Don Quixote:** ... W-wait, really?
 **Sancho:** I know you won't let me go anyway.
 **Sancho:** Just as a child cannot stop being an offspring of their parent, even if they wish they were.
-**Ksiądz** (*Family*): …….
-**Ksiądz:** On that day... when the Machine Purge took place... I was already a dead man.
-**Ksiądz:** The will of the Father is the will of my own.
-**Goliciarz:** I haven't had the chance to sharpen my scissors as of late. I'll enjoy this.
+**Proboszcz** (*Family*): …….
+**Proboszcz:** On that day... when the Machine Purge took place... I was already a dead man.
+**Proboszcz:** The will of the Father is the will of my own.
+**Balwierz:** I haven't had the chance to sharpen my scissors as of late. I'll enjoy this.
 **Don Quixote:** Very well. What of you, dear Dulcinea?
 **Dulcynea** (*Family*): …….
 **Dulcynea:** Do as you will.
@@ -3122,10 +3122,10 @@ Jia Xichun stops herself midway through her sentence.
 **Don Quixote:** It has every nutrient we need to survive.
 **Dulcynea:** …….
 **Dulcynea:** Tastes like... pastel paste.
-**Goliciarz:** Flavor is a luxury, Lady Dulcinea!
-**Goliciarz:** This is the best we could've done with the flavor.
+**Balwierz:** Flavor is a luxury, Lady Dulcinea!
+**Balwierz:** This is the best we could've done with the flavor.
 **Don Quixote:** As long as we can get a steady supply of a paltry amount of blood voluntarily given by humans, we can continue to mass-produce these hemobars.
-**Ksiądz:** Oh... how splendid.
+**Proboszcz:** Oh... how splendid.
 **Don Quixote:** I plan to provide a steady supply of this item for our Family here at La Manchaland.
 **Don Quixote:** Remember. As long as La Manchaland survives, we'll be the pride and joy of all Bloodfiends.
 **Don Quixote:** Because we'll be the living proof that... we need not kill—need not consume blood to coexist alongside humans. That we need not be defined by our nature.
@@ -3136,7 +3136,7 @@ Jia Xichun stops herself midway through her sentence.
 **Don Quixote:** ... are desperately waiting for something to bring joy into their lives.
 **Don Quixote:** Which brings me to my subsequent point. What if I were to appear in person at the end of the Parade? What say you?
 **Don Quixote:** That would certainly get the crowd going with the applause and cheers, don't you think?
-**Goliciarz:** Of course! I will make you an outfit so dazzling that you may shine brighter than anyone else.
+**Balwierz:** Of course! I will make you an outfit so dazzling that you may shine brighter than anyone else.
 **Dulcynea:** I doubt you'll surpass my popularity.
 **Dulcynea:** I am second to none when it comes to beauty, after all.
 **Don Quixote:** Of course not, Dulcinea. None shall claim greater beauty before you, who are as incandescent as gold. Even still—
@@ -3216,14 +3216,14 @@ Abnormality or not, we still have a job to do.
 #### Confessional, Past
 
 **Sancho:** How did the consultations go?
-**Ksiądz:** …….
-**Ksiądz:** All are at peace. Tranquil, as they always are.
-**Ksiądz:** Speaking of which, did you take your daily dose of hemobar today?
+**Proboszcz:** …….
+**Proboszcz:** All are at peace. Tranquil, as they always are.
+**Proboszcz:** Speaking of which, did you take your daily dose of hemobar today?
 **Sancho:** I did.
-**Ksiądz:** Very good.
-**Ksiądz:** Ah, I heard through the grapevine that you were preparing to embark on an 'adventure' with Father.
-**Ksiądz:** The sheer idea of it...
-**Ksiądz:** ... I can hardly wait.
+**Proboszcz:** Very good.
+**Proboszcz:** Ah, I heard through the grapevine that you were preparing to embark on an 'adventure' with Father.
+**Proboszcz:** The sheer idea of it...
+**Proboszcz:** ... I can hardly wait.
 **Sancho:** You... No, it's nothing. You may leave me, now.
 **Sancho:** I wasn't so close to him that I could simply call over to him and ask him what he really meant by that pause.
 **Sancho:** So I let him go.
@@ -3355,22 +3355,22 @@ But she nonchalantly dusted off her clothes and walked away in complete disinter
 **Sancho:** Thou mustn't relent, no... matter the hardship.
 **Sancho:** Slow not thy running pace until thou arrivest at thy destination; though hidden it may seem, perseverence shall see thee through.
 **Sancho:** Through to t-the L-la... La Manchaland of... uh, dr-dreams... and... hopes...
-**Goliciarz:** However... O venerated ancestor, the First Kindred, our Father Don Quixote...
+**Balwierz:** However... O venerated ancestor, the First Kindred, our Father Don Quixote...
 
 #### Fathoms of Ego - Maze
 
-**Goliciarz:** I'm sorry. We couldn't possibly live up to those knights in your tales... haha... ha... ha...!
+**Balwierz:** I'm sorry. We couldn't possibly live up to those knights in your tales... haha... ha... ha...!
 **Sancho:** Nicolina, the Barber...
-**Goliciarz:** When Father's eyes lingered on us, he wasn't really looking at us. He gazed beyond where we stood, to the faraway lands...
-**Goliciarz:** So... so... we told him to go on an adventure he so wished to embark on.
+**Balwierz:** When Father's eyes lingered on us, he wasn't really looking at us. He gazed beyond where we stood, to the faraway lands...
+**Balwierz:** So... so... we told him to go on an adventure he so wished to embark on.
 **Sancho:** We're supposed to love him. More so than anyone.
-**Goliciarz:** I know! I loved him, too! I looked up to him, I praised him, I spoke of his greatness between my every breath!
-**Goliciarz:** Do you think you're his only Child? I am too! We are! We all are of his noble bloodline!
+**Balwierz:** I know! I loved him, too! I looked up to him, I praised him, I spoke of his greatness between my every breath!
+**Balwierz:** Do you think you're his only Child? I am too! We are! We all are of his noble bloodline!
 **Sancho:** What you've done... is filial impiety.
 **Sancho:** We smelled the carnage upon our return to La Manchaland once our adventure was over.
-**Goliciarz:** Yes... Burning with wrath, he descended upon La Manchaland amidst its festival to deliver swift retribution for our transgressions.
-**Goliciarz:** Haha... haha...! But it was so much fun. That sense of satisfaction, that fullness...
-**Goliciarz:** Father did not find it within himself to forgive us. But we were prepared for that! That was exactly why we told him of the Relic's whereabouts after all.
+**Balwierz:** Yes... Burning with wrath, he descended upon La Manchaland amidst its festival to deliver swift retribution for our transgressions.
+**Balwierz:** Haha... haha...! But it was so much fun. That sense of satisfaction, that fullness...
+**Balwierz:** Father did not find it within himself to forgive us. But we were prepared for that! That was exactly why we told him of the Relic's whereabouts after all.
 
 #### The Cave, Past
 
@@ -3386,11 +3386,11 @@ But she nonchalantly dusted off her clothes and walked away in complete disinter
 
 #### Fathoms of Ego - Maze
 
-**Goliciarz:** Ah, Sancho... you would have understood had you been here with us.
-**Goliciarz:** The blissful, nearly ecstatic taste of human blood after such a long drought. Its flavor was madness.
+**Balwierz:** Ah, Sancho... you would have understood had you been here with us.
+**Balwierz:** The blissful, nearly ecstatic taste of human blood after such a long drought. Its flavor was madness.
 **Sancho:** No, that was a horrible sight.
-**Goliciarz:** How odd, though.
-**Goliciarz:** That you, who was our Father's most loyal Child... was the first to flee.
+**Balwierz:** How odd, though.
+**Balwierz:** That you, who was our Father's most loyal Child... was the first to flee.
 **Sancho:** …….
 **Sancho:** I did not flee.
 **Sancho:** He forced Rocinante on my feet, and...
@@ -3409,19 +3409,19 @@ But she nonchalantly dusted off her clothes and walked away in complete disinter
 
 #### Fathoms of Ego - Maze
 
-**Goliciarz:** Ha ha... so *that's* what happened! That is why our Father was so weakened, why we could not see even a trace of you anywhere within La Manchaland when the dust settled.
-**Goliciarz:** Always stuck to him like glue, glaring at us with that haughty, condescending look whenever we approached...
+**Balwierz:** Ha ha... so *that's* what happened! That is why our Father was so weakened, why we could not see even a trace of you anywhere within La Manchaland when the dust settled.
+**Balwierz:** Always stuck to him like glue, glaring at us with that haughty, condescending look whenever we approached...
 **Sancho:** I... never thought to condescend you.
-**Goliciarz:** Lies! You never wore the clothes I'd made for you...
+**Balwierz:** Lies! You never wore the clothes I'd made for you...
 **Sancho:** ......
-**Goliciarz:** What... why are you looking at me like that?
-**Goliciarz:** It's disgusting, isn't it? We've become so hideous, haven't we?
+**Balwierz:** What... why are you looking at me like that?
+**Balwierz:** It's disgusting, isn't it? We've become so hideous, haven't we?
 **Sancho:** The masks sewn onto every Bloodfiend's face here...
 **Sancho:** Was it your doing?
-**Goliciarz:** Hahahaha! Of course it was!
-**Goliciarz:** Who else among us could manage such intricate needlework?
-**Goliciarz:** I sewed the masks onto their faces, needle by needle! So they can be happier! So they can be more flamboyant!
-**Goliciarz:** So they will never... have to take them off again...
+**Balwierz:** Hahahaha! Of course it was!
+**Balwierz:** Who else among us could manage such intricate needlework?
+**Balwierz:** I sewed the masks onto their faces, needle by needle! So they can be happier! So they can be more flamboyant!
+**Balwierz:** So they will never... have to take them off again...
 **Sancho:** What I want to know...
 **Sancho:** ... is what happened here at La Manchaland during my two hundred years of absence.
 **Sancho:** What we found at the end of our adventure was no Relic of legends... it was a cursed Relic.
@@ -3429,18 +3429,18 @@ But she nonchalantly dusted off her clothes and walked away in complete disinter
 **Sancho:** Because defying our Father is so... terrifying and so *unnatural* to us...
 **Sancho:** You needed him to be gone for a while. To suppress that natural revulsion.
 **Sancho:** Was that the only way you could scrounge up the courage to rebel against him?
-**Goliciarz:** How long...
-**Goliciarz:** ... did you seriously think La Manchaland had left?
-**Goliciarz:** Rebellion...? Defiance...? It wasn't something so simple.
-**Goliciarz:** While you were daydreaming, prancing around with that Knight of the White Moon...
-**Goliciarz:** ...we were dying a slow, painful, unbearable death.
-**Goliciarz:** 'Oh no, a Bloodfiend doesn't die so easily,' he would say.
-**Goliciarz:** No, we don't. But that existence was no different from death!
-**Goliciarz:** There is no meaning to life without human blood! Nothing!
-**Goliciarz:** No tomorrow to look forward to, nothing to spark our happiness.
-**Goliciarz:** Still, we had to laugh! Because we were bound to love our Father!
-**Goliciarz:** For two hundred years we laughed and laughed!!!
-**Goliciarz:** When all... when... when all I ever wanted was to live as a Bloodfiend should!
+**Balwierz:** How long...
+**Balwierz:** ... did you seriously think La Manchaland had left?
+**Balwierz:** Rebellion...? Defiance...? It wasn't something so simple.
+**Balwierz:** While you were daydreaming, prancing around with that Knight of the White Moon...
+**Balwierz:** ...we were dying a slow, painful, unbearable death.
+**Balwierz:** 'Oh no, a Bloodfiend doesn't die so easily,' he would say.
+**Balwierz:** No, we don't. But that existence was no different from death!
+**Balwierz:** There is no meaning to life without human blood! Nothing!
+**Balwierz:** No tomorrow to look forward to, nothing to spark our happiness.
+**Balwierz:** Still, we had to laugh! Because we were bound to love our Father!
+**Balwierz:** For two hundred years we laughed and laughed!!!
+**Balwierz:** When all... when... when all I ever wanted was to live as a Bloodfiend should!
 **Dulcynea:** ... Enough.
 **Dulcynea:** She won't ever understand us.
 **Dulcynea:** Besides, our Father has finally woken up from his delusions and came to his senses.
@@ -3455,21 +3455,21 @@ But she nonchalantly dusted off her clothes and walked away in complete disinter
 **Dulcynea:** ... we remained trapped in here with Father.
 **Dulcynea:** Of course, he was furious with us, who failed to see as he did...
 **Sancho:** ... Thus he sealed La Manchaland away.
-**Ksiądz:** And nothing but two-hundred years of darkness remained.
-**Ksiądz:** Even as we used the powers of the Relic to pervert our natural law, to suppress our taboo...
-**Ksiądz:** ... you will never understand our pain of having to stake our own Father's chest.
-**Goliciarz:** Do you remember? The Priest, that fool, tried to kill himself! Hahaha!
-**Goliciarz:** Tears streaming down his face, bawling... you have no idea how funny that was!
-**Ksiądz:** A punishment we deserved.
-**Ksiądz:** We have not only gone against our Father's wishes, but also committed the capital sin of bringing him harm.
-**Goliciarz:** Were we... really that wrong?
-**Goliciarz:** For two hundred years, sealed within La Manchaland... we had nothing...
-**Goliciarz:** Bloodfiends resorted to digging through dirt for rotting beast carcasses...
-**Goliciarz:** I was trapped in here with nothing but their anguished cries, seeking death over this torturous existence...
-**Goliciarz:** From cries, to mad laughter, to despondent wailing... hahahahahaha!
+**Proboszcz:** And nothing but two-hundred years of darkness remained.
+**Proboszcz:** Even as we used the powers of the Relic to pervert our natural law, to suppress our taboo...
+**Proboszcz:** ... you will never understand our pain of having to stake our own Father's chest.
+**Balwierz:** Do you remember? The Priest, that fool, tried to kill himself! Hahaha!
+**Balwierz:** Tears streaming down his face, bawling... you have no idea how funny that was!
+**Proboszcz:** A punishment we deserved.
+**Proboszcz:** We have not only gone against our Father's wishes, but also committed the capital sin of bringing him harm.
+**Balwierz:** Were we... really that wrong?
+**Balwierz:** For two hundred years, sealed within La Manchaland... we had nothing...
+**Balwierz:** Bloodfiends resorted to digging through dirt for rotting beast carcasses...
+**Balwierz:** I was trapped in here with nothing but their anguished cries, seeking death over this torturous existence...
+**Balwierz:** From cries, to mad laughter, to despondent wailing... hahahahahaha!
 **Sancho:** Get out of my way.
 **Sancho:** I must talk to him myself.
-**Goliciarz:** You? You, who abandoned us and fled with Rocinante? Now you wish to talk to him?
+**Balwierz:** You? You, who abandoned us and fled with Rocinante? Now you wish to talk to him?
 
 *— Po walce —*
 
@@ -3515,17 +3515,17 @@ But she nonchalantly dusted off her clothes and walked away in complete disinter
 **Sancho:** What happened here?
 **Don Quixote:** A tale as old as time.
 **Don Quixote:** They could not forgive me... and I could not forgive them in turn.
-**Goliciarz:** Open the gates...
-**Goliciarz:** Father, Don Quixote... please! Don't leave us here in the dark! Forgive us!
+**Balwierz:** Open the gates...
+**Balwierz:** Father, Don Quixote... please! Don't leave us here in the dark! Forgive us!
 **Don Quixote:** Still... you refuse to share my will...
 **Don Quixote:** Do you still... fail to understand...? La Manchaland... must remain sealed forever...
-**Goliciarz:** Th-then... we... have n-no choice...
-**Goliciarz:** I... I want to feel... I want to feel happiness again...
-**Goliciarz:** It's... your turn, Priest.
-**Ksiądz:** …….
-**Ksiądz:** Forgive not our sins, O venerated ancestor, our Father in blood.
-**Ksiądz:** And please... please...
-**Goliciarz:** Do it now... *STAB HIM!!!!*
+**Balwierz:** Th-then... we... have n-no choice...
+**Balwierz:** I... I want to feel... I want to feel happiness again...
+**Balwierz:** It's... your turn, Priest.
+**Proboszcz:** …….
+**Proboszcz:** Forgive not our sins, O venerated ancestor, our Father in blood.
+**Proboszcz:** And please... please...
+**Balwierz:** Do it now... *STAB HIM!!!!*
 **Dulcynea:** …….
 **Horrified Bloodfiend** (*La Manchaland*): Ah... ahhh...
 **Horrified Bloodfiend:** For... forgive us...
@@ -3540,32 +3540,32 @@ But she nonchalantly dusted off her clothes and walked away in complete disinter
 **Sancho:** My Father...
 **Don Quixote:** It is... not their Fault, Sancho.
 **Don Quixote:** The sin is mine to bear. The sin of dreaming an impossible dream...
-**Goliciarz:** You won't ever understand our unimaginable suffering. Comfy in that oblivion, which took even your instincts as a Bloodfiend away...
-**Goliciarz:** Our pain... of being deprived of blood... for two hundred years...
-**Goliciarz:** Our pain of having to stab our own Father with thousands of stakes...
-**Ksiądz:** But then...
-**Ksiądz:** ... an answer to our prayers arrived.
-**Ksiądz:** From the heavens cascaded a light most warm.
+**Balwierz:** You won't ever understand our unimaginable suffering. Comfy in that oblivion, which took even your instincts as a Bloodfiend away...
+**Balwierz:** Our pain... of being deprived of blood... for two hundred years...
+**Balwierz:** Our pain of having to stab our own Father with thousands of stakes...
+**Proboszcz:** But then...
+**Proboszcz:** ... an answer to our prayers arrived.
+**Proboszcz:** From the heavens cascaded a light most warm.
 **Dulcynea:** Warmer than the light that was forever taken from us...
 **Dulcynea:** Gentler than my last memory of the sun as a human...
 **Sancho:** …….
 **Sancho:** Sansón.
 **Sancho:** Which Family is he from?
-**Goliciarz:** I don't know... Why should any of that matter? Family? Elders? All those meaningless concepts, washed away by two hundred years of pain!
-**Goliciarz:** What I do know, is that he saved us from this torturous hell.
-**Goliciarz:** That's... when La Manchaland opened once again!
+**Balwierz:** I don't know... Why should any of that matter? Family? Elders? All those meaningless concepts, washed away by two hundred years of pain!
+**Balwierz:** What I do know, is that he saved us from this torturous hell.
+**Balwierz:** That's... when La Manchaland opened once again!
 
 #### La Manchaland, Past
 
 **Sansón:** It pains me terribly to see you in such dire states, my Relatives.
 **Sansón:** You all look... absolutely terrible.
-**Goliciarz:** Oh... oh...
-**Goliciarz:** Light... so warm...
-**Goliciarz:** Throat... dry... thirst...
+**Balwierz:** Oh... oh...
+**Balwierz:** Light... so warm...
+**Balwierz:** Throat... dry... thirst...
 **Sansón:** Now wake up, everyone. We must prepare to greet our guests.
-**Goliciarz:** Gu...guests...?
+**Balwierz:** Gu...guests...?
 **Sansón:** Yes. Guests. Guests who will willingly supply their fresh blood for all of you.
-**Goliciarz:** Blood... I yearn for... blood...
+**Balwierz:** Blood... I yearn for... blood...
 **Sansón:** So get a wardrobe change and freshen up. Let us start a festival louder, more flamboyant than before. Enough to captivate our new guests forever here.
 **Sansón:** Ah. The disgraced First Kindred. The Father of the Manchegan Bloodfiends, Don Quixote.
 **Sansón:** Have you any idea how saddened the other Elders would be to see the state you are in?
@@ -3594,9 +3594,9 @@ But she nonchalantly dusted off her clothes and walked away in complete disinter
 **Don Quixote:** Why not remain here with the rest of us...? Be with us who are cursed with the same sickness that ails you...?
 **Sancho:** And you're happy with this sorry state you're in?
 **Don Quixote:** Can't you see that... I am no longer the only one with claim to my body? It must be used... for the good of my Children who await salvation, protection amidst this terrifying world of misfortune...
-**Goliciarz:** Father. The guests who accompanied Sancho here... are here to lay destruction upon La Manchaland.
-**Goliciarz:** We will kill them... and feed you their blood.
-**Goliciarz:** You remember well, don't you? Blood untainted by pathetic begging and struggling... The blood of those who so bravely seek to kill us... boils much, much hotter.
+**Balwierz:** Father. The guests who accompanied Sancho here... are here to lay destruction upon La Manchaland.
+**Balwierz:** We will kill them... and feed you their blood.
+**Balwierz:** You remember well, don't you? Blood untainted by pathetic begging and struggling... The blood of those who so bravely seek to kill us... boils much, much hotter.
 **Don Quixote:** Indeed... my Children.
 **Don Quixote:** You all speak true. Then please, kill them and lead La Manchaland once again into the festival of dreams...
 

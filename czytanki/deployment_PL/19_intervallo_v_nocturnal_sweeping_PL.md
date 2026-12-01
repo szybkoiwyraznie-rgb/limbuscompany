@@ -6,9 +6,9 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 ### Etap 2
 
-- **Fala 1:** Podstępny Fikser Biura Trzech Toporów ×1 (poz. 55); Podstępny Fikser Biura Trzech Toporów ×1 (poz. 55); Niezgrabny Fikser Biura Trzech Toporów ×1 (poz. 55); Niezgrabny Fikser Biura Trzech Toporów ×1 (poz. 55); Niezgrabny Fikser Biura Trzech Toporów ×1 (poz. 55)
+- **Fala 1:** Podły Fikser z Biura Trzech Toporów ×1 (poz. 55); Podły Fikser z Biura Trzech Toporów ×1 (poz. 55); Niezdarny Fikser z Biura Trzech Toporów ×1 (poz. 55); Niezdarny Fikser z Biura Trzech Toporów ×1 (poz. 55); Niezdarny Fikser z Biura Trzech Toporów ×1 (poz. 55)
 
-#### Podstępny Fikser Biura Trzech Toporów
+#### Podły Fikser z Biura Trzech Toporów
 
 *Wystąpienia w tej części: ×2 w 1 spotkaniu (poz. 55).*
 
@@ -27,19 +27,19 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Opis:* Główne Ciało
 
-##### Umiejętność: Niegrzeczne Uderzenie
+##### Umiejętność: Nieuprzejmy atak
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Cięcie |          4 |         +7 |      1 |    1 |
 
-##### Umiejętność: Cięcie Ścięgna
+##### Umiejętność: Cięcie ścięgien
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Bałaganiarskie Uderzenie
+##### Umiejętność: Chaotyczny atak
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -53,7 +53,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
 
-#### Niezgrabny Fikser Biura Trzech Toporów
+#### Niezdarny Fikser z Biura Trzech Toporów
 
 *Wystąpienia w tej części: ×3 w 1 spotkaniu (poz. 55).*
 
@@ -72,19 +72,19 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Opis:* Główne Ciało
 
-##### Umiejętność: Nagłe Uderzenie
+##### Umiejętność: Nagły atak
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Cięcie |          5 |         +6 |      1 |    1 |
 
-##### Umiejętność: Cięcie Mięśnia
+##### Umiejętność: Cięcie mięśni
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          5 |         +3 |      2 |    1 |
 
-##### Umiejętność: Nieobliczalne Uderzenie
+##### Umiejętność: Bezmyślny atak
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -100,9 +100,9 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 ### Etap 4
 
-- **Fala 1:** Twardo Wyglądający Nieznajomy ×1 (poz. 53); Twardo Wyglądający Nieznajomy ×1 (poz. 53); Twardo Wyglądający Nieznajomy ×1 (poz. 53); Nieznajomy o Ostrym Spojrzeniu ×1 (poz. 53); Nieznajomy o Ostrym Spojrzeniu ×1 (poz. 53); Twardo Wyglądający Nieznajomy ×1 (poz. 53) (wsparcie); Twardo Wyglądający Nieznajomy ×1 (poz. 53) (wsparcie); Twardo Wyglądający Nieznajomy ×1 (poz. 53) (wsparcie); Nieznajomy o Ostrym Spojrzeniu ×1 (poz. 53) (wsparcie); Nieznajomy o Ostrym Spojrzeniu ×1 (poz. 53) (wsparcie)
+- **Fala 1:** Zamachowiec o zawziętej minie ×1 (poz. 53); Zamachowiec o zawziętej minie ×1 (poz. 53); Zamachowiec o zawziętej minie ×1 (poz. 53); Zamachowiec o ostrym spojrzeniu ×1 (poz. 53); Zamachowiec o ostrym spojrzeniu ×1 (poz. 53); Zamachowiec o zawziętej minie ×1 (poz. 53) (wsparcie); Zamachowiec o zawziętej minie ×1 (poz. 53) (wsparcie); Zamachowiec o zawziętej minie ×1 (poz. 53) (wsparcie); Zamachowiec o ostrym spojrzeniu ×1 (poz. 53) (wsparcie); Zamachowiec o ostrym spojrzeniu ×1 (poz. 53) (wsparcie)
 
-#### Twardo Wyglądający Nieznajomy
+#### Zamachowiec o zawziętej minie
 
 *Wystąpienia w tej części: ×10 w 2 spotkaniach (poz. 53) · też jako wsparcie.*
 
@@ -127,13 +127,13 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Cięcie |          4 |         +7 |      1 |    1 |
 
-##### Umiejętność: Ranienie Nogi
+##### Umiejętność: Zranienie nogi
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Atak na Oślep
+##### Umiejętność: Atak na oślep
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -145,7 +145,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | obrona: kontra |          5 |         +3 |      1 |    1 |
 
-#### Nieznajomy o Ostrym Spojrzeniu
+#### Zamachowiec o ostrym spojrzeniu
 
 *Wystąpienia w tej części: ×10 w 2 spotkaniach (poz. 53) · też jako wsparcie.*
 
@@ -164,19 +164,19 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Opis:* Główne Ciało
 
-##### Umiejętność: Rozcięcie
+##### Umiejętność: Rozpłatanie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Cięcie |          4 |         +7 |      1 |    1 |
 
-##### Umiejętność: Ranienie Mięśnia
+##### Umiejętność: Zranienie mięśni
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          5 |         +3 |      2 |    1 |
 
-##### Umiejętność: Szybkie Uderzenie
+##### Umiejętność: Błyskawiczny atak
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -190,15 +190,15 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 ### Etap 5
 
-- **Fala 1:** Nieznajomy o Ostrym Spojrzeniu ×1 (poz. 53); Nieznajomy o Ostrym Spojrzeniu ×1 (poz. 53); Nieznajomy o Ostrym Spojrzeniu ×1 (poz. 53); Twardo Wyglądający Nieznajomy ×1 (poz. 53); Twardo Wyglądający Nieznajomy ×1 (poz. 53); Nieznajomy o Ostrym Spojrzeniu ×1 (poz. 53) (wsparcie); Nieznajomy o Ostrym Spojrzeniu ×1 (poz. 53) (wsparcie); Nieznajomy o Ostrym Spojrzeniu ×1 (poz. 53) (wsparcie); Twardo Wyglądający Nieznajomy ×1 (poz. 53) (wsparcie); Twardo Wyglądający Nieznajomy ×1 (poz. 53) (wsparcie)
+- **Fala 1:** Zamachowiec o ostrym spojrzeniu ×1 (poz. 53); Zamachowiec o ostrym spojrzeniu ×1 (poz. 53); Zamachowiec o ostrym spojrzeniu ×1 (poz. 53); Zamachowiec o zawziętej minie ×1 (poz. 53); Zamachowiec o zawziętej minie ×1 (poz. 53); Zamachowiec o ostrym spojrzeniu ×1 (poz. 53) (wsparcie); Zamachowiec o ostrym spojrzeniu ×1 (poz. 53) (wsparcie); Zamachowiec o ostrym spojrzeniu ×1 (poz. 53) (wsparcie); Zamachowiec o zawziętej minie ×1 (poz. 53) (wsparcie); Zamachowiec o zawziętej minie ×1 (poz. 53) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Nieznajomy o Ostrym Spojrzeniu, Twardo Wyglądający Nieznajomy.*
+*Opis przy wcześniejszym spotkaniu: Zamachowiec o ostrym spojrzeniu, Zamachowiec o zawziętej minie.*
 
 ### Etap 8
 
-- **Fala 1:** Wataha Heishou - Mao: Lekki Cios ×3 (poz. 60); Wataha Heishou - Mao: Mroczny Cios ×2 (poz. 60)
+- **Fala 1:** Wataha Heishou - Gałąź Mao : Cios Pióra ×3 (poz. 60); Wataha Heishou - Gałąź Mao : Cios Mroku ×2 (poz. 60)
 
-#### Wataha Heishou - Mao: Lekki Cios
+#### Wataha Heishou - Gałąź Mao : Cios Pióra
 
 *Wystąpienia w tej części: ×5 w 2 spotkaniach (poz. 60).*
 
@@ -217,25 +217,25 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Opis:* Główne Ciało
 
-##### Umiejętność: Niespodziewane Uderzenie
+##### Umiejętność: Zaskakujący cios
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          4 |         +6 |      1 |    1 |
 
-##### Umiejętność: Powstrzymanie
+##### Umiejętność: Tłumienie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Cięcie |          3 |         +5 |      2 |    1 |
 
-##### Umiejętność: Strzał Piór
+##### Umiejętność: Szybki cios
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Cięcie |          3 |         +3 |      3 |    1 |
 
-##### Umiejętność: Zamachnięcie
+##### Umiejętność: Przygotowanie
 
 | Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
@@ -243,7 +243,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
 
-#### Wataha Heishou - Mao: Mroczny Cios
+#### Wataha Heishou - Gałąź Mao : Cios Mroku
 
 *Wystąpienia w tej części: ×5 w 2 spotkaniach (poz. 60).*
 
@@ -268,19 +268,19 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          4 |         +6 |      1 |    1 |
 
-##### Umiejętność: Przytłoczenie
+##### Umiejętność: Zdominowanie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Cięcie |          3 |         +5 |      2 |    1 |
 
-##### Umiejętność: Cios z Cienia
+##### Umiejętność: Cios z cienia
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Cięcie |          3 |         +3 |      3 |    1 |
 
-##### Umiejętność: Zamachnięcie
+##### Umiejętność: Przygotowanie
 
 | Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
@@ -290,9 +290,9 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 ### Etap 9
 
-- **Fala 1:** Wataha Heishou - Mao: Lekki Cios ×2 (poz. 60); Wataha Heishou - Mao: Mroczny Cios ×3 (poz. 60)
+- **Fala 1:** Wataha Heishou - Gałąź Mao : Cios Pióra ×2 (poz. 60); Wataha Heishou - Gałąź Mao : Cios Mroku ×3 (poz. 60)
 
-*Opis przy wcześniejszym spotkaniu: Wataha Heishou - Mao: Lekki Cios, Wataha Heishou - Mao: Mroczny Cios.*
+*Opis przy wcześniejszym spotkaniu: Wataha Heishou - Gałąź Mao : Cios Pióra, Wataha Heishou - Gałąź Mao : Cios Mroku.*
 
 ### Etap 10
 
@@ -320,7 +320,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                  |
 | ----------------- | ------------------------ |
@@ -332,31 +332,31 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Opis:* Część
 
-##### Umiejętność: Niespodziewane Uderzenie
+##### Umiejętność: Zaskakujący cios
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          4 |         +6 |      1 |    1 |
 
-##### Umiejętność: Zabójcze Wiercenie
+##### Umiejętność: Zabójcze pchnięcie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          4 |         +6 |      1 |    1 |
 
-##### Umiejętność: Uderzenie Grawerem
+##### Umiejętność: Wyryty cios
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Cięcie |          4 |         +5 |      2 |    1 |
 
-##### Umiejętność: Klątwna Klinga Rzeźnika - Skok w Mig
+##### Umiejętność: Rzeźnicze ostrze klątwy - Błyskawiczny krok
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          4 |         +4 |      3 |    1 |
 
-##### Umiejętność: Klętwopis
+##### Umiejętność: Wyryta klątwa
 
 | Poz. | Grzech   | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | -------------- | ---------: | ---------: | -----: | ---: |
@@ -364,8 +364,8 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Pasywki:**
 
-- **Powierzona Misja** — przy wejściu na etap, zyskuje [Rozgnieciona Krwiożerczość]
-- **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
+- **Powierzona misja** — przy wejściu na etap, zyskuje [Rozgnieciona Krwiożerczość]
+- **Stała panika** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
 
 #### Surowy Młodszy Brat Środkowego Palca
 
@@ -432,7 +432,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 **Pasywki:**
 
 - **Tatuaż urazy** — za każdego sojusznika Środkowego pokonanego w tej walce zyskuje 1 Wzrost Poziomu Ataku (maks. 5)
-- **Mała Zemsta** — po przegranej w Starciu zyskuje 1 Wzmocnienia Monet Minus w następnej turze (2 razy na turę)
+- **Drobna uraza** — po przegranej w Starciu zyskuje 1 Wzmocnienia Monet Minus w następnej turze (2 razy na turę)
 - **Łańcuch lojalności** — gdy ginie sojusznik Środkowego, zyskuje 1 Wzmocnienia Monet Plus w następnej turze.
 
 #### Krzepki Młodszy Brat Środkowego Palca
@@ -499,7 +499,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 **Pasywki:**
 
 - **Tatuaż urazy** — za każdego sojusznika Środkowego pokonanego w tej walce zyskuje 1 Wzrost Poziomu Ataku (maks. 5)
-- **Mała Zemsta** — po przegranej w Starciu zyskuje 1 Wzmocnienia Monet Minus w następnej turze (2 razy na turę)
+- **Drobna uraza** — po przegranej w Starciu zyskuje 1 Wzmocnienia Monet Minus w następnej turze (2 razy na turę)
 - **Łańcuch lojalności** — gdy ginie sojusznik Środkowego, zyskuje 1 Wzmocnienia Monet Plus w następnej turze.
 
 #### Ricardo
@@ -523,7 +523,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                |
 | ----------------- | ---------------------- |
@@ -535,43 +535,43 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Opis:* Część
 
-##### Umiejętność: Uderzenia Pięścią
+##### Umiejętność: Okładanie pięściami
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Obuch |          3 |         +2 |      3 |    1 |
 
-##### Umiejętność: Kopniak
+##### Umiejętność: Kopniaki
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Obuch |          3 |         +2 |      3 |    1 |
 
-##### Umiejętność: Odwet
+##### Umiejętność: Odpłata
 
 | Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | obrona: kontra |         12 |         −4 |      2 |    1 |
 
-##### Umiejętność: Uważaj na Kark!
+##### Umiejętność: Uważaj na plecy!
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Obuch |         10 |         +6 |      2 |    1 |
 
-##### Umiejętność: Zbiórka
+##### Umiejętność: Wszyscy na zbiórkę
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Obuch |          6 |         +8 |      1 |    1 |
 
-##### Umiejętność: Testy Zakończone
+##### Umiejętność: Koniec testów
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Obuch |          5 |         +7 |      2 |    3 |
 
-##### Umiejętność: Obiecane Cierpienie
+##### Umiejętność: Wyryte cierpienie
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
@@ -583,7 +583,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 | ---: | ------ | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | obrona: blok |          8 |         +8 |      1 |    1 |
 
-##### Umiejętność: WSZYSCY — DO EKSTERMINACJI!!!
+##### Umiejętność: WSZYSCY ZOSTANIECIE STRACENI!!!
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
@@ -596,11 +596,11 @@ otrzymuje o 20% mniej obrażeń od [Podpalenie], [Krwawienie], [Wstrząs], [Rozd
 - **Łańcuch lojalności** — gdy ginie sojusznik Środkowego, zyskuje 1 Wzmocnienia Monet Plus w następnej turze. (maks. 2)
 - **Otrząsnąć się** — gdy przechodzi w Panikę, na początku następnej tury dochodzi do siebie z Paniki, a SP wraca do 0.
 - **Tatuaż urazy** — za każdym razem, gdy w tej walce ginie sojusznik z The Middle, zyskuje 1 [Wzrost Poziomu Ataku] (maks. 5)
-- **Głębiej w Świecie Szczeciny** — po 2 przegranych Starciach zyskuje 6 [Spadek Poziomu Obrony] w następnej turze
+- **Jeszcze bardziej spierzchnięta czupryna** — po 2 przegranych Starciach zyskuje 6 [Spadek Poziomu Obrony] w następnej turze
 - **Księga zemsty** — gdy ta jednostka lub sojuszniczy członek The Middle otrzymuje trafienie, nakłada 1 [Cel Zemsty Środkowego] atakującemu, a następnie zyskuje 1 [Wzrost Poziomu Ataku] w następnej turze (do 5 razy na turę)
 - gdy sojuszniczy członek The Middle ginie od Umiejętności, nakłada dodatkowe 2 [Cel Zemsty Środkowego] atakującemu
-- **Ranny w Walce** — rozpoczyna walkę z 10% mniej HP (łącznie z Częściami)
-- **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
+- **Rany odniesione w walce** — rozpoczyna walkę z 10% mniej HP (łącznie z Częściami)
+- **Stała panika** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
 
 #### Młodszy Brat Werner
 
@@ -667,11 +667,11 @@ otrzymuje o 20% mniej obrażeń od [Podpalenie], [Krwawienie], [Wstrząs], [Rozd
 
 ### Etap 11
 
-- **Fala 1:** Sprzątacz Miasta A ×2 (poz. 60); Sprzątacz Miasta B ×2 (poz. 60); Sprzątacz Miasta B ×1 (poz. 60); Sprzątacz Miasta A ×2 (poz. 60); Sprzątacz Miasta A ×1 (poz. 60) (wsparcie); Sprzątacz Miasta B ×1 (poz. 60) (wsparcie); Sprzątacz Miasta B ×1 (poz. 60) (wsparcie); Sprzątacz Miasta A ×1 (poz. 60) (wsparcie); Sprzątacz Miasta A ×1 (poz. 60) (wsparcie); Sprzątacz Miasta B ×1 (poz. 60) (wsparcie); Sprzątacz Miasta A ×1 (poz. 60) (wsparcie)
-- **Fala 2:** Sprzątacz Miasta A ×2 (poz. 60); Sprzątacz Miasta B ×2 (poz. 60); Sprzątacz Miasta B ×2 (poz. 60); Sprzątacz Miasta A ×1 (poz. 60); Sprzątacz Miasta B ×1 (poz. 60) (wsparcie); Sprzątacz Miasta B ×1 (poz. 60) (wsparcie); Sprzątacz Miasta A ×1 (poz. 60) (wsparcie); Sprzątacz Miasta A ×1 (poz. 60) (wsparcie); Sprzątacz Miasta B ×1 (poz. 60) (wsparcie); Sprzątacz Miasta B ×1 (poz. 60) (wsparcie); Sprzątacz Miasta A ×1 (poz. 60) (wsparcie)
-- **Fala 3:** Sprzątacz Miasta A ×2 (poz. 60); Sprzątacz Miasta B ×1 (poz. 60); Sprzątacz Miasta B ×2 (poz. 60); Sprzątacz Miasta A ×1 (poz. 60); Sprzątacz Miasta A ×1 (poz. 60) (wsparcie); Sprzątacz Miasta B ×1 (poz. 60) (wsparcie); Sprzątacz Miasta B ×1 (poz. 60) (wsparcie); Sprzątacz Miasta A ×1 (poz. 60) (wsparcie); Sprzątacz Miasta B ×1 (poz. 60) (wsparcie); Sprzątacz Miasta A ×1 (poz. 60) (wsparcie)
+- **Fala 1:** Zamiatacz Miasta A ×2 (poz. 60); Zamiatacz Miasta B ×2 (poz. 60); Zamiatacz Miasta B ×1 (poz. 60); Zamiatacz Miasta A ×2 (poz. 60); Zamiatacz Miasta A ×1 (poz. 60) (wsparcie); Zamiatacz Miasta B ×1 (poz. 60) (wsparcie); Zamiatacz Miasta B ×1 (poz. 60) (wsparcie); Zamiatacz Miasta A ×1 (poz. 60) (wsparcie); Zamiatacz Miasta A ×1 (poz. 60) (wsparcie); Zamiatacz Miasta B ×1 (poz. 60) (wsparcie); Zamiatacz Miasta A ×1 (poz. 60) (wsparcie)
+- **Fala 2:** Zamiatacz Miasta A ×2 (poz. 60); Zamiatacz Miasta B ×2 (poz. 60); Zamiatacz Miasta B ×2 (poz. 60); Zamiatacz Miasta A ×1 (poz. 60); Zamiatacz Miasta B ×1 (poz. 60) (wsparcie); Zamiatacz Miasta B ×1 (poz. 60) (wsparcie); Zamiatacz Miasta A ×1 (poz. 60) (wsparcie); Zamiatacz Miasta A ×1 (poz. 60) (wsparcie); Zamiatacz Miasta B ×1 (poz. 60) (wsparcie); Zamiatacz Miasta B ×1 (poz. 60) (wsparcie); Zamiatacz Miasta A ×1 (poz. 60) (wsparcie)
+- **Fala 3:** Zamiatacz Miasta A ×2 (poz. 60); Zamiatacz Miasta B ×1 (poz. 60); Zamiatacz Miasta B ×2 (poz. 60); Zamiatacz Miasta A ×1 (poz. 60); Zamiatacz Miasta A ×1 (poz. 60) (wsparcie); Zamiatacz Miasta B ×1 (poz. 60) (wsparcie); Zamiatacz Miasta B ×1 (poz. 60) (wsparcie); Zamiatacz Miasta A ×1 (poz. 60) (wsparcie); Zamiatacz Miasta B ×1 (poz. 60) (wsparcie); Zamiatacz Miasta A ×1 (poz. 60) (wsparcie)
 
-#### Sprzątacz Miasta A
+#### Zamiatacz Miasta A
 
 *Wystąpienia w tej części: ×20 w 1 spotkaniu (poz. 60) · też jako wsparcie.*
 
@@ -691,7 +691,7 @@ otrzymuje o 20% mniej obrażeń od [Podpalenie], [Krwawienie], [Wstrząs], [Rozd
 
 *Opis:* Główne Ciało
 
-##### Umiejętność: Wydobycie Paliwa (×3)
+##### Umiejętność: Wysysanie paliwa (×3)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -703,7 +703,7 @@ otrzymuje o 20% mniej obrażeń od [Podpalenie], [Krwawienie], [Wstrząs], [Rozd
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Kłucie |          5 |         +4 |      2 |    1 |
 
-##### Umiejętność: Wywóz Śmieci
+##### Umiejętność: Wywóz śmieci
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -720,7 +720,7 @@ otrzymuje o 20% mniej obrażeń od [Podpalenie], [Krwawienie], [Wstrząs], [Rozd
 - **Noc w Zaułkach** — jeżeli wchodzi po Drugiej Fali, wchodzi z 30 SP
 wszystkie jednostki biorące udział w tej walce nie mogą się wycofać
 
-#### Sprzątacz Miasta B
+#### Zamiatacz Miasta B
 
 *Wystąpienia w tej części: ×20 w 1 spotkaniu (poz. 60) · też jako wsparcie.*
 
@@ -740,7 +740,7 @@ wszystkie jednostki biorące udział w tej walce nie mogą się wycofać
 
 *Opis:* Główne Ciało
 
-##### Umiejętność: Wydobycie Paliwa (×3)
+##### Umiejętność: Wysysanie paliwa (×3)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |

@@ -13,10 +13,9 @@
       "origin": "ai"
     },
     "dataList[id=40000601].name": {
-      "pl": "Żółty Harpun (nazwał: Ezra)",
+      "pl": "Żółty Harpun (nazwała: Ezra)",
       "kr_sha256": "6635dac814e908877b8eacd66576a3871cd9a138ab0d54a7873e55b611d6220f",
-      "en_sha256": "5a4c51b7925b957b52a0fb919c565d4958e17eca3583b220452f064306b6bd8c",
-      "origin": "ai"
+      "en_sha256": "5a4c51b7925b957b52a0fb919c565d4958e17eca3583b220452f064306b6bd8c"
     },
     "dataList[id=40000602].desc": {
       "pl": "Przy wygranej starciu z celem z [BeeSting] uruchamia [Switch_Vibration], zamieniając [Vibration] celu na [VibrationBleeding]\n\nPrzy wygranej starciu z celem z [ArtifactBeeSting] uruchamia [FusionVibration], zamieniając [Vibration] celu na [VibrationEcho]\n\nPrzy trafieniu ostatnią Monetą celu z [BeeSting] i [ArtifactBeeSting] uruchamia [VibrationExplosion]",
@@ -33,8 +32,7 @@
     "dataList[id=40000602].name": {
       "pl": "Gungnir",
       "kr_sha256": "6ff55372303573668fe71e2fdd76b62e331cb54f147cc0fa48bb898d4a2e1e2b",
-      "en_sha256": "79ae427d9cb633611cf4ccc538ae73cbcf2ddb444397dec18c066abac1d56feb",
-      "origin": "ai"
+      "en_sha256": "79ae427d9cb633611cf4ccc538ae73cbcf2ddb444397dec18c066abac1d56feb"
     }
   }
 }

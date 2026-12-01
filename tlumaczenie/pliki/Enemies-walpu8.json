@@ -7,10 +7,9 @@
       "origin": "ai"
     },
     "dataList[id=136601].name": {
-      "pl": "Korpus",
+      "pl": "Tułów",
       "kr_sha256": "7e2e396e44f9f1c8e7d2e0557a3fa15e374b423411c8cd9978a1f391b53f3232",
-      "en_sha256": "6ccaa6415b5ee449e3c5c716f57b4608ebe3b780f5aa6b077bc5d8eee5d961f9",
-      "origin": "ai"
+      "en_sha256": "6ccaa6415b5ee449e3c5c716f57b4608ebe3b780f5aa6b077bc5d8eee5d961f9"
     },
     "dataList[id=1366].desc": {
       "pl": "Próba Świtu - Przygotowanie Roju do Ruchu 1",
@@ -19,10 +18,9 @@
       "origin": "ai"
     },
     "dataList[id=1366].name": {
-      "pl": "BongBong [Pomarańczowy]",
+      "pl": "Bąbąbek [pomarańczowy]",
       "kr_sha256": "ecbfa09d1c7f772ca25452fd4118db7d3451571d2679414b4b3f9708e8bb33e7",
-      "en_sha256": "6e729b25fa990dddb139120b09f4d30115e09324d8189601e05b30ae064edbf3",
-      "origin": "ai"
+      "en_sha256": "6e729b25fa990dddb139120b09f4d30115e09324d8189601e05b30ae064edbf3"
     },
     "dataList[id=136701].desc": {
       "pl": "Korpus BongBong [Pomarańczowy]",
@@ -31,10 +29,9 @@
       "origin": "ai"
     },
     "dataList[id=136701].name": {
-      "pl": "Korpus",
+      "pl": "Tułów",
       "kr_sha256": "7e2e396e44f9f1c8e7d2e0557a3fa15e374b423411c8cd9978a1f391b53f3232",
-      "en_sha256": "6ccaa6415b5ee449e3c5c716f57b4608ebe3b780f5aa6b077bc5d8eee5d961f9",
-      "origin": "ai"
+      "en_sha256": "6ccaa6415b5ee449e3c5c716f57b4608ebe3b780f5aa6b077bc5d8eee5d961f9"
     },
     "dataList[id=1367].desc": {
       "pl": "Próba Świtu - Przygotowanie Roju do Ruchu 2",
@@ -43,10 +40,9 @@
       "origin": "ai"
     },
     "dataList[id=1367].name": {
-      "pl": "BongBong [Pomarańczowy]",
+      "pl": "Bąbąbek [pomarańczowy]",
       "kr_sha256": "ecbfa09d1c7f772ca25452fd4118db7d3451571d2679414b4b3f9708e8bb33e7",
-      "en_sha256": "6e729b25fa990dddb139120b09f4d30115e09324d8189601e05b30ae064edbf3",
-      "origin": "ai"
+      "en_sha256": "6e729b25fa990dddb139120b09f4d30115e09324d8189601e05b30ae064edbf3"
     },
     "dataList[id=136801].desc": {
       "pl": "Korpus BongBong [Pomarańczowy]",
@@ -55,10 +51,9 @@
       "origin": "ai"
     },
     "dataList[id=136801].name": {
-      "pl": "Korpus",
+      "pl": "Tułów",
       "kr_sha256": "7e2e396e44f9f1c8e7d2e0557a3fa15e374b423411c8cd9978a1f391b53f3232",
-      "en_sha256": "6ccaa6415b5ee449e3c5c716f57b4608ebe3b780f5aa6b077bc5d8eee5d961f9",
-      "origin": "ai"
+      "en_sha256": "6ccaa6415b5ee449e3c5c716f57b4608ebe3b780f5aa6b077bc5d8eee5d961f9"
     },
     "dataList[id=1368].desc": {
       "pl": "Próba Świtu - Przygotowanie Roju do Ruchu 3",
@@ -67,10 +62,9 @@
       "origin": "ai"
     },
     "dataList[id=1368].name": {
-      "pl": "BongBong [Pomarańczowy]",
+      "pl": "Bąbąbek [pomarańczowy]",
       "kr_sha256": "ecbfa09d1c7f772ca25452fd4118db7d3451571d2679414b4b3f9708e8bb33e7",
-      "en_sha256": "6e729b25fa990dddb139120b09f4d30115e09324d8189601e05b30ae064edbf3",
-      "origin": "ai"
+      "en_sha256": "6e729b25fa990dddb139120b09f4d30115e09324d8189601e05b30ae064edbf3"
     },
     "dataList[id=136901].desc": {
       "pl": "Korpus BunBun [Wyciskarka Soku - Pomarańczowa]",
@@ -79,10 +73,9 @@
       "origin": "ai"
     },
     "dataList[id=136901].name": {
-      "pl": "Korpus",
+      "pl": "Tułów",
       "kr_sha256": "7e2e396e44f9f1c8e7d2e0557a3fa15e374b423411c8cd9978a1f391b53f3232",
-      "en_sha256": "6ccaa6415b5ee449e3c5c716f57b4608ebe3b780f5aa6b077bc5d8eee5d961f9",
-      "origin": "ai"
+      "en_sha256": "6ccaa6415b5ee449e3c5c716f57b4608ebe3b780f5aa6b077bc5d8eee5d961f9"
     },
     "dataList[id=1369].desc": {
       "pl": "Próba Zmierzchu",
@@ -91,10 +84,9 @@
       "origin": "ai"
     },
     "dataList[id=1369].name": {
-      "pl": "BunBun [Wyciskarka Soku - Pomarańczowa]",
+      "pl": "Bąbąbek [wyciskarka - pomarańcza]",
       "kr_sha256": "001d22238d22d7eedb22d0c9f40dd3eebf1aac3917ebda3964becedbf423a0dd",
-      "en_sha256": "01df044c8cbe38101913030a0968ca02bc15e57f578f13cdf6733a48463b9dcf",
-      "origin": "ai"
+      "en_sha256": "01df044c8cbe38101913030a0968ca02bc15e57f578f13cdf6733a48463b9dcf"
     },
     "dataList[id=137001].desc": {
       "pl": "Korpus BongBong [Pomarańczowy]",
@@ -103,10 +95,9 @@
       "origin": "ai"
     },
     "dataList[id=137001].name": {
-      "pl": "Korpus",
+      "pl": "Tułów",
       "kr_sha256": "7e2e396e44f9f1c8e7d2e0557a3fa15e374b423411c8cd9978a1f391b53f3232",
-      "en_sha256": "6ccaa6415b5ee449e3c5c716f57b4608ebe3b780f5aa6b077bc5d8eee5d961f9",
-      "origin": "ai"
+      "en_sha256": "6ccaa6415b5ee449e3c5c716f57b4608ebe3b780f5aa6b077bc5d8eee5d961f9"
     },
     "dataList[id=1370].desc": {
       "pl": "Próba Świtu - Przygotowanie Roju do Ruchu 1",
@@ -115,10 +106,9 @@
       "origin": "ai"
     },
     "dataList[id=1370].name": {
-      "pl": "BongBong [Pomarańczowy]",
+      "pl": "Bąbąbek [pomarańczowy]",
       "kr_sha256": "ecbfa09d1c7f772ca25452fd4118db7d3451571d2679414b4b3f9708e8bb33e7",
-      "en_sha256": "6e729b25fa990dddb139120b09f4d30115e09324d8189601e05b30ae064edbf3",
-      "origin": "ai"
+      "en_sha256": "6e729b25fa990dddb139120b09f4d30115e09324d8189601e05b30ae064edbf3"
     },
     "dataList[id=137101].desc": {
       "pl": "Korpus BongBong [Pomarańczowy]",
@@ -127,10 +117,9 @@
       "origin": "ai"
     },
     "dataList[id=137101].name": {
-      "pl": "Korpus",
+      "pl": "Tułów",
       "kr_sha256": "7e2e396e44f9f1c8e7d2e0557a3fa15e374b423411c8cd9978a1f391b53f3232",
-      "en_sha256": "6ccaa6415b5ee449e3c5c716f57b4608ebe3b780f5aa6b077bc5d8eee5d961f9",
-      "origin": "ai"
+      "en_sha256": "6ccaa6415b5ee449e3c5c716f57b4608ebe3b780f5aa6b077bc5d8eee5d961f9"
     },
     "dataList[id=1371].desc": {
       "pl": "Próba Świtu - Przygotowanie Roju do Ruchu 2",
@@ -139,10 +128,9 @@
       "origin": "ai"
     },
     "dataList[id=1371].name": {
-      "pl": "BongBong [Pomarańczowy]",
+      "pl": "Bąbąbek [pomarańczowy]",
       "kr_sha256": "ecbfa09d1c7f772ca25452fd4118db7d3451571d2679414b4b3f9708e8bb33e7",
-      "en_sha256": "6e729b25fa990dddb139120b09f4d30115e09324d8189601e05b30ae064edbf3",
-      "origin": "ai"
+      "en_sha256": "6e729b25fa990dddb139120b09f4d30115e09324d8189601e05b30ae064edbf3"
     },
     "dataList[id=137201].desc": {
       "pl": "Korpus BongBong [Pomarańczowy]",
@@ -151,10 +139,9 @@
       "origin": "ai"
     },
     "dataList[id=137201].name": {
-      "pl": "Korpus",
+      "pl": "Tułów",
       "kr_sha256": "7e2e396e44f9f1c8e7d2e0557a3fa15e374b423411c8cd9978a1f391b53f3232",
-      "en_sha256": "6ccaa6415b5ee449e3c5c716f57b4608ebe3b780f5aa6b077bc5d8eee5d961f9",
-      "origin": "ai"
+      "en_sha256": "6ccaa6415b5ee449e3c5c716f57b4608ebe3b780f5aa6b077bc5d8eee5d961f9"
     },
     "dataList[id=1372].desc": {
       "pl": "Próba Świtu - Przygotowanie Roju do Ruchu 3",
@@ -163,10 +150,9 @@
       "origin": "ai"
     },
     "dataList[id=1372].name": {
-      "pl": "BongBong [Pomarańczowy]",
+      "pl": "Bąbąbek [pomarańczowy]",
       "kr_sha256": "ecbfa09d1c7f772ca25452fd4118db7d3451571d2679414b4b3f9708e8bb33e7",
-      "en_sha256": "6e729b25fa990dddb139120b09f4d30115e09324d8189601e05b30ae064edbf3",
-      "origin": "ai"
+      "en_sha256": "6e729b25fa990dddb139120b09f4d30115e09324d8189601e05b30ae064edbf3"
     },
     "dataList[id=137301].desc": {
       "pl": "Korpus BunBun [Wyciskarka Soku - Pomarańczowa]",
@@ -175,10 +161,9 @@
       "origin": "ai"
     },
     "dataList[id=137301].name": {
-      "pl": "Korpus",
+      "pl": "Tułów",
       "kr_sha256": "7e2e396e44f9f1c8e7d2e0557a3fa15e374b423411c8cd9978a1f391b53f3232",
-      "en_sha256": "6ccaa6415b5ee449e3c5c716f57b4608ebe3b780f5aa6b077bc5d8eee5d961f9",
-      "origin": "ai"
+      "en_sha256": "6ccaa6415b5ee449e3c5c716f57b4608ebe3b780f5aa6b077bc5d8eee5d961f9"
     },
     "dataList[id=1373].desc": {
       "pl": "Próba Zmierzchu",
@@ -187,10 +172,9 @@
       "origin": "ai"
     },
     "dataList[id=1373].name": {
-      "pl": "BunBun [Wyciskarka Soku - Pomarańczowa]",
+      "pl": "Bąbąbek [wyciskarka - pomarańcza]",
       "kr_sha256": "001d22238d22d7eedb22d0c9f40dd3eebf1aac3917ebda3964becedbf423a0dd",
-      "en_sha256": "01df044c8cbe38101913030a0968ca02bc15e57f578f13cdf6733a48463b9dcf",
-      "origin": "ai"
+      "en_sha256": "01df044c8cbe38101913030a0968ca02bc15e57f578f13cdf6733a48463b9dcf"
     },
     "dataList[id=137401].desc": {
       "pl": "Korpus BongBong [Pomarańczowy]",
@@ -199,10 +183,9 @@
       "origin": "ai"
     },
     "dataList[id=137401].name": {
-      "pl": "Korpus",
+      "pl": "Tułów",
       "kr_sha256": "7e2e396e44f9f1c8e7d2e0557a3fa15e374b423411c8cd9978a1f391b53f3232",
-      "en_sha256": "6ccaa6415b5ee449e3c5c716f57b4608ebe3b780f5aa6b077bc5d8eee5d961f9",
-      "origin": "ai"
+      "en_sha256": "6ccaa6415b5ee449e3c5c716f57b4608ebe3b780f5aa6b077bc5d8eee5d961f9"
     },
     "dataList[id=1374].desc": {
       "pl": "Próba Świtu - Przygotowanie Roju do Ruchu 1",
@@ -211,10 +194,9 @@
       "origin": "ai"
     },
     "dataList[id=1374].name": {
-      "pl": "BongBong [Pomarańczowy]",
+      "pl": "Bąbąbek [pomarańczowy]",
       "kr_sha256": "ecbfa09d1c7f772ca25452fd4118db7d3451571d2679414b4b3f9708e8bb33e7",
-      "en_sha256": "6e729b25fa990dddb139120b09f4d30115e09324d8189601e05b30ae064edbf3",
-      "origin": "ai"
+      "en_sha256": "6e729b25fa990dddb139120b09f4d30115e09324d8189601e05b30ae064edbf3"
     },
     "dataList[id=137501].desc": {
       "pl": "Korpus BongBong [Pomarańczowy]",
@@ -223,10 +205,9 @@
       "origin": "ai"
     },
     "dataList[id=137501].name": {
-      "pl": "Korpus",
+      "pl": "Tułów",
       "kr_sha256": "7e2e396e44f9f1c8e7d2e0557a3fa15e374b423411c8cd9978a1f391b53f3232",
-      "en_sha256": "6ccaa6415b5ee449e3c5c716f57b4608ebe3b780f5aa6b077bc5d8eee5d961f9",
-      "origin": "ai"
+      "en_sha256": "6ccaa6415b5ee449e3c5c716f57b4608ebe3b780f5aa6b077bc5d8eee5d961f9"
     },
     "dataList[id=1375].desc": {
       "pl": "Próba Świtu - Przygotowanie Roju do Ruchu 2",
@@ -235,10 +216,9 @@
       "origin": "ai"
     },
     "dataList[id=1375].name": {
-      "pl": "BongBong [Pomarańczowy]",
+      "pl": "Bąbąbek [pomarańczowy]",
       "kr_sha256": "ecbfa09d1c7f772ca25452fd4118db7d3451571d2679414b4b3f9708e8bb33e7",
-      "en_sha256": "6e729b25fa990dddb139120b09f4d30115e09324d8189601e05b30ae064edbf3",
-      "origin": "ai"
+      "en_sha256": "6e729b25fa990dddb139120b09f4d30115e09324d8189601e05b30ae064edbf3"
     },
     "dataList[id=137601].desc": {
       "pl": "Korpus BongBong [Pomarańczowy]",
@@ -247,10 +227,9 @@
       "origin": "ai"
     },
     "dataList[id=137601].name": {
-      "pl": "Korpus",
+      "pl": "Tułów",
       "kr_sha256": "7e2e396e44f9f1c8e7d2e0557a3fa15e374b423411c8cd9978a1f391b53f3232",
-      "en_sha256": "6ccaa6415b5ee449e3c5c716f57b4608ebe3b780f5aa6b077bc5d8eee5d961f9",
-      "origin": "ai"
+      "en_sha256": "6ccaa6415b5ee449e3c5c716f57b4608ebe3b780f5aa6b077bc5d8eee5d961f9"
     },
     "dataList[id=1376].desc": {
       "pl": "Próba Świtu - Przygotowanie Roju do Ruchu 3",
@@ -259,10 +238,9 @@
       "origin": "ai"
     },
     "dataList[id=1376].name": {
-      "pl": "BongBong [Pomarańczowy]",
+      "pl": "Bąbąbek [pomarańczowy]",
       "kr_sha256": "ecbfa09d1c7f772ca25452fd4118db7d3451571d2679414b4b3f9708e8bb33e7",
-      "en_sha256": "6e729b25fa990dddb139120b09f4d30115e09324d8189601e05b30ae064edbf3",
-      "origin": "ai"
+      "en_sha256": "6e729b25fa990dddb139120b09f4d30115e09324d8189601e05b30ae064edbf3"
     },
     "dataList[id=137701].desc": {
       "pl": "Korpus BunBun [Wyciskarka Soku - Pomarańczowa]",
@@ -271,10 +249,9 @@
       "origin": "ai"
     },
     "dataList[id=137701].name": {
-      "pl": "Korpus",
+      "pl": "Tułów",
       "kr_sha256": "7e2e396e44f9f1c8e7d2e0557a3fa15e374b423411c8cd9978a1f391b53f3232",
-      "en_sha256": "6ccaa6415b5ee449e3c5c716f57b4608ebe3b780f5aa6b077bc5d8eee5d961f9",
-      "origin": "ai"
+      "en_sha256": "6ccaa6415b5ee449e3c5c716f57b4608ebe3b780f5aa6b077bc5d8eee5d961f9"
     },
     "dataList[id=1377].desc": {
       "pl": "Próba Zmierzchu",
@@ -283,10 +260,9 @@
       "origin": "ai"
     },
     "dataList[id=1377].name": {
-      "pl": "BunBun [Wyciskarka Soku - Pomarańczowa]",
+      "pl": "Bąbąbek [wyciskarka - pomarańcza]",
       "kr_sha256": "001d22238d22d7eedb22d0c9f40dd3eebf1aac3917ebda3964becedbf423a0dd",
-      "en_sha256": "01df044c8cbe38101913030a0968ca02bc15e57f578f13cdf6733a48463b9dcf",
-      "origin": "ai"
+      "en_sha256": "01df044c8cbe38101913030a0968ca02bc15e57f578f13cdf6733a48463b9dcf"
     }
   }
 }

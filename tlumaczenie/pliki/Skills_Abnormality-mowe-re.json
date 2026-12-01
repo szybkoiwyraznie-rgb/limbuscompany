@@ -37,10 +37,9 @@
       "origin": "ai"
     },
     "dataList[id=123804].levelList[level=1].name": {
-      "pl": "Książę Parady",
+      "pl": "Książę parady",
       "kr_sha256": "2cb5bcca87f8f0509b3a1a66c0b4ea45b94165e5e54da3779a20b0616bfca15b",
-      "en_sha256": "327bdab91778cc2e86a12a5ced1b65c4b594ed3edb4eae8da171ff4a31c85367",
-      "origin": "ai"
+      "en_sha256": "327bdab91778cc2e86a12a5ced1b65c4b594ed3edb4eae8da171ff4a31c85367"
     },
     "dataList[id=123807].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 2 [Laceration] i zwiększa Licznik [Laceration] o 1",
@@ -73,10 +72,9 @@
       "origin": "ai"
     },
     "dataList[id=123807].levelList[level=1].name": {
-      "pl": "Jestem... Księciem... tej Parady...!",
+      "pl": "Jestem… księciem… tej parady…!",
       "kr_sha256": "9425d6bfb6287c35d71cb4e2f7f0ebda3d6209786f42a2c3d42def0e7bf97485",
-      "en_sha256": "0dbc3b7b431d4f4e271156691df53530a253bcd841757a8245743cd6ebd3ccb5",
-      "origin": "ai"
+      "en_sha256": "0dbc3b7b431d4f4e271156691df53530a253bcd841757a8245743cd6ebd3ccb5"
     },
     "dataList[id=123808].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 3 [Laceration] i zwiększa Licznik [Laceration] o 1",
@@ -115,10 +113,9 @@
       "origin": "ai"
     },
     "dataList[id=123808].levelList[level=1].name": {
-      "pl": "Nigdy... Nie Wracam...!",
+      "pl": "Nigdy… nie wrócę…!",
       "kr_sha256": "0f9a9cda50aa9621fc0d52349dd8bbd61082821a733722461f09eae467715a24",
-      "en_sha256": "7ce0cb990b718759c0627fa492a5a90c58246f7c6b81b014dd98dec6e4ddbd20",
-      "origin": "ai"
+      "en_sha256": "7ce0cb990b718759c0627fa492a5a90c58246f7c6b81b014dd98dec6e4ddbd20"
     },
     "dataList[id=130501].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 3 [Laceration]",
@@ -139,10 +136,9 @@
       "origin": "ai"
     },
     "dataList[id=130501].levelList[level=1].name": {
-      "pl": "Aktywacja Protezy",
+      "pl": "Aktywacja protezy",
       "kr_sha256": "8880dd5c0273538ab97f5d6b04b614ca649145f23634ba6be963a2839bf8a11a",
-      "en_sha256": "0de3b78959a0acb71a406962a8a58e9a3da72be0c9b349d7ce91ac11a5fa6767",
-      "origin": "ai"
+      "en_sha256": "0de3b78959a0acb71a406962a8a58e9a3da72be0c9b349d7ce91ac11a5fa6767"
     },
     "dataList[id=130502].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 4 [Laceration]",
@@ -187,10 +183,9 @@
       "origin": "ai"
     },
     "dataList[id=130502].levelList[level=1].name": {
-      "pl": "Cofnięcie Krwi z Twardej Krwi",
+      "pl": "Cofnięcie krwi Twardej Krwi",
       "kr_sha256": "12fd00b4f86ee4b4cb236d5db3a0207cad6d76d1ece86873229659d68c822e88",
-      "en_sha256": "0839a677d1c9ddefb4d093afff14f5e69f9f26286a0dccf63f9ae367db2b0a7d",
-      "origin": "ai"
+      "en_sha256": "0839a677d1c9ddefb4d093afff14f5e69f9f26286a0dccf63f9ae367db2b0a7d"
     },
     "dataList[id=130503].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
@@ -241,10 +236,9 @@
       "origin": "ai"
     },
     "dataList[id=130503].levelList[level=1].name": {
-      "pl": "Ładowanie z Konwersji Bioenergii",
+      "pl": "Ładowanie z konwersji bioenergii",
       "kr_sha256": "fd20901430893528f91817b5a17d346a44e807e3f09908fc54929a9439e3d60c",
-      "en_sha256": "ed867b8f2a12cc1150874b81c8094c3721efa80f0b157d22df6cae7d38edde26",
-      "origin": "ai"
+      "en_sha256": "ed867b8f2a12cc1150874b81c8094c3721efa80f0b157d22df6cae7d38edde26"
     },
     "dataList[id=130504].levelList[level=1].desc": {
       "pl": "[WhenUse] Moc Bazowa +1 za każde 3 Liczników [Laceration] jednostki (maks. 2)",
@@ -255,8 +249,7 @@
     "dataList[id=130504].levelList[level=1].name": {
       "pl": "Garda",
       "kr_sha256": "456870007cfcb4ce80c3be5920075115e875671d71421af5dace6396d9e2cb52",
-      "en_sha256": "c8d3fc567bbcbf384407a4ca279787fdb6e73932155e962e562507acfbf53094",
-      "origin": "ai"
+      "en_sha256": "c8d3fc567bbcbf384407a4ca279787fdb6e73932155e962e562507acfbf53094"
     },
     "dataList[id=130505].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 3 [Laceration]",
@@ -283,10 +276,9 @@
       "origin": "ai"
     },
     "dataList[id=130505].levelList[level=1].name": {
-      "pl": "Transfuzja z Twardej Krwi",
+      "pl": "Transfuzja Twardej Krwi",
       "kr_sha256": "993b91d6d95fe6ebd55bb35f76a534ea9be6cb04c1ee3c383ad117e232144755",
-      "en_sha256": "00370886ab158dab12a99a64a14de38226ef2f22640161e3767f56dbf746d1fe",
-      "origin": "ai"
+      "en_sha256": "00370886ab158dab12a99a64a14de38226ef2f22640161e3767f56dbf746d1fe"
     },
     "dataList[id=130506].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
@@ -355,10 +347,9 @@
       "origin": "ai"
     },
     "dataList[id=130506].levelList[level=1].name": {
-      "pl": "Przeładowanie z Konwersji Bioenergii",
+      "pl": "Doładowanie z konwersji bioenergii",
       "kr_sha256": "b389bd56874fb599a92d02144f6fe1e752f34a595644b3a866041776d6b40c49",
-      "en_sha256": "2ac805becf779b4c1db3a15c1fabb4cf607bcc9c79d599b30e2443411e5f9d7b",
-      "origin": "ai"
+      "en_sha256": "2ac805becf779b4c1db3a15c1fabb4cf607bcc9c79d599b30e2443411e5f9d7b"
     }
   }
 }

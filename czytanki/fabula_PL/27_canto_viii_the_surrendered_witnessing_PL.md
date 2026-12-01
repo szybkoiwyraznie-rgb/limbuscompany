@@ -32,7 +32,7 @@
 **Busy-looking Servant:** Is there anything bothering you, dear guests? If this humble servant can help with any—
 **Heathcliff:** Oh, there’s somethin’ bothering me alright. We’re in the middle of a meal, can you please stop—
 **Sinclair:** Noooope! Nope, not at all! Nothing’s bothering us at all…! Everything’s good.
-**Lady Wang:** Now… Baoyu, my boy. When will you introduce me to your new friends?
+**Pani Wang:** Now… Baoyu, my boy. When will you introduce me to your new friends?
 **Gregor:** … Oh, boy. I never know how to act in front of others' parents… Where should I look? Is… this an appropriate size for a polite smile? I hope I don’t come off too smarmy—
 **Hong Lu:** Ha ha, it's nothing to fuss over. Think of this as your own place, and enjoy your time here~
 **Rodion:** Woohoo~ Thank ya!
@@ -46,14 +46,14 @@
 **Jia Xichun:** It’s been like ten whole years since we even shared a meal together.
 **Jia Xichun:** Oh, and… don’t even think about trying to chat me up. Did you already forget what I said earlier? There is nothing between us anymore. We're enemies.
 **Rodion:** Uh… did we initiate the conversation, though?
-**Lady Wang:** Oh, I am simply so glad that my son, Baoyu...
-**Lady Wang:** … has returned as a man who can now more than carry his own weight... And unharmed, too...
-**Lady Wang:** So, dear Baoyu…
-**Lady Wang:** I don’t mean to rush, but… when are you planning to depart again?
+**Pani Wang:** Oh, I am simply so glad that my son, Baoyu...
+**Pani Wang:** … has returned as a man who can now more than carry his own weight... And unharmed, too...
+**Pani Wang:** So, dear Baoyu…
+**Pani Wang:** I don’t mean to rush, but… when are you planning to depart again?
 **Hong Lu:** Nothing has been decided yet, mother.
 **Ishmael:** …….
-**Lady Wang:** I see… I-I am simply concerned that, were your stay here to be prolonged, perhaps you might fade before your duties are completed.
-**Lady Wang:** D-do you not also agree, venerable Jia Mu?
+**Pani Wang:** I see… I-I am simply concerned that, were your stay here to be prolonged, perhaps you might fade before your duties are completed.
+**Pani Wang:** D-do you not also agree, venerable Jia Mu?
 **Jia Mu:** Indeed.
 **Jia Mu:** Dear Baoyu, our peerless treasure, tarry not overlong in this mundane world; leave when the time is right, and fulfill your worth.
 **Hong Lu:** …….
@@ -137,7 +137,7 @@ Jia Xichun appeared pretty distressed after that exchange, so I was about to say
 **Jia Xichun:** Wooow, sure. Why not decide the next Hierarch with a game of rock, paper, and scissors, too? How’s that?
 Jia Xichun gave us a wry grin before leaving. Wei followed her wordlessly.
 **Gregor:** Boy… and I thought we were finally making some friends out here.
-**Nieznajomy:** Look! Over there, there's a group waiting for a palanquin! One of ‘em must be the candidate the client told us about!
+**Zamachowiec:** Look! Over there, there's a group waiting for a palanquin! One of ‘em must be the candidate the client told us about!
 **Sinclair:** E-everyone, there's a group of hostile-looking people coming our way...
 **Outis:** Shi Yihua is unlikely to be the only one who's going after the other candidates… Executive Manager, we best take care of them before the next palanquin arrives.
 **Dante:** … Yeah. What can we do, right?
@@ -226,35 +226,35 @@ It was like then, when he was merely watching the featureless scenery pass him b
 **Saude:** And there's your ride. I think we’ve chatted enough, so let’s get you guys going.
 **Ishmael:** ... *This* is a palanquin?
 **Saude:** Yep. Looks like they sent us a palanquin large enough to comfortably seat a big crowd of people together~
-**Tragarz Palanki:** Young master Jia Baoyu and his twelve honored guests, is that correct?
+**Tragarz lektyki:** Young master Jia Baoyu and his twelve honored guests, is that correct?
 **Saude:** Mm~ it's thirteen, to be exact?
 **Dante:** ... Uh, but I thought Saude wasn't invited?
-**Tragarz Palanki:** Woah, woah, hold your horses. I was told that young master Baoyu’s faction was just twelve people?
+**Tragarz lektyki:** Woah, woah, hold your horses. I was told that young master Baoyu’s faction was just twelve people?
 Upon hearing that, Saude began aggressively striding toward him, causing the palanquin bearer to shrink in fear.
-**Tragarz Palanki:** W-woah, slow down, lady…
+**Tragarz lektyki:** W-woah, slow down, lady…
 **Saude:** We are twelve *people*, what’s wrong?
 **Saude:** I mean, don't tell me this *thing* looks like a normal, contributing member of a clan to you?
 **Dante:** Whuh?
 Saude suddenly grabbed my shoulders and presented me before the bearer like I was some product.
-**Tragarz Palanki:** Uh… I mean, that’s a pretty unique head this one's got there, don’t think I’ve seen anything like it ‘round here in Hongyuan... but isn’t that just a prosthetic? In the shape of a… clock, I guess, but still…
+**Tragarz lektyki:** Uh… I mean, that’s a pretty unique head this one's got there, don’t think I’ve seen anything like it ‘round here in Hongyuan... but isn’t that just a prosthetic? In the shape of a… clock, I guess, but still…
 **Saude:** I mean, let me ask you something. Can you imagine why anyone in their right mind would stick a clock where their head’s gotta go? Even if they were hurting for cash?
-**Tragarz Palanki:** Aw, no way, ma’am. Never. There are way more versatile bio-modifications available here in Hongyuan than… whatever that hack-job is. Nobody in their right mind would.
+**Tragarz lektyki:** Aw, no way, ma’am. Never. There are way more versatile bio-modifications available here in Hongyuan than… whatever that hack-job is. Nobody in their right mind would.
 **Saude:** Exactly, right? No idea what went down, but this fellow here sure seems to have fallen on hard times. Too bad we live in a world where such misfortune can befall an honest soul like them.
-**Tragarz Palanki:** Boy, oh boy… looks like this one’s got scammed. A nasty scam, too—whatever Backstreets they got that from, musta been a real scoundrel who did it. Tsk, tsk...
+**Tragarz lektyki:** Boy, oh boy… looks like this one’s got scammed. A nasty scam, too—whatever Backstreets they got that from, musta been a real scoundrel who did it. Tsk, tsk...
 **Saude:** And look, even the clock isn’t on time, and this poor person is barely conscious! Look, all they can do is make these weird ticking noises because they don’t even have a mouth!
 ... Those were some pretty darn hurtful things to say, but I decided not to take them at face value. It was pretty obvious what she was trying to do.
 **Dante:** Somebody... tell Saude... I'm getting dizzy...
-**Tragarz Palanki:** Good grief! You weren't kiddin'... who coulda done something so awful...?
+**Tragarz lektyki:** Good grief! You weren't kiddin'... who coulda done something so awful...?
 **Saude:** It's a real blessing that young master Baoyu's got such a kindhearted soul. He simply could not walk past the timepiece emporium selling this *human being* like they're some toy or a tool, so he picked them up to get their head replaced with something proper. Hongyuan's got more than enough resources for something like that, right?
-**Tragarz Palanki:** Oh, well, you're not wrong there... It's really easy to swap out your whole body as long as you've got the cash to burn...
+**Tragarz lektyki:** Oh, well, you're not wrong there... It's really easy to swap out your whole body as long as you've got the cash to burn...
 **Dante:** Wha…? A new head? For me?
 **Saude:** Right? See what I mean? So that’s why they told you that young master Baoyu only has twelve people in his faction. Including yours truly.
-**Tragarz Palanki:** W-well, I see your point. But we can't just—
+**Tragarz lektyki:** W-well, I see your point. But we can't just—
 **Saude:** —let all of us board, yes. Our young master fully understands the moral conundrum you find yourself in. So we'd like to offer you this tiny, tiny token of appreciation...
 Saude produced some bills from her pocket and smoothly slid them into the palanquin bearer's own.
-**Tragarz Palanki:** Aw man, aw, lady, you really shouldn’t do this… I really shouldn't...
+**Tragarz lektyki:** Aw man, aw, lady, you really shouldn’t do this… I really shouldn't...
 **Saude:** Oh, and another thing. I'm sure I don't need to tell you this, but... if a word of this gets out, things might get pretty messy for both of us. And that doesn't have to happen, does it?
-**Tragarz Palanki:** Ahem. Indubitably, ma'am. I’m doing this purely out of the goodness of my heart, after all! What’s a free ride for the downtrodden, eh?
+**Tragarz lektyki:** Ahem. Indubitably, ma'am. I’m doing this purely out of the goodness of my heart, after all! What’s a free ride for the downtrodden, eh?
 **Heathcliff:** Seems to me the bloke’s doin’ this purely out of interest in the fatness of his wallet...
 **Saude:** Alright, alright. Stop gossiping over there and get on board.
 **Dante:** Wait, wait... are we leaving Pilot alone here?
@@ -281,7 +281,7 @@ Her demeanor had shifted entirely into that of a calm and collected strategist, 
 **Outis:** Wait.
 **Outis:** Something's going on outside.
 Not long after Saude paused over Outis's remark, a grating speaker whine rang out, followed by the worried voice of the bearer on the other end.
-**Tragarz Palanki:** W-we're under attack!
+**Tragarz lektyki:** W-we're under attack!
 **Saude:** Mm~ I thought things were going a little too easy. It's no surprise that other candidates are trying to eliminate us just in case.
 **Dante:** ... Why am I not surprised?
 
@@ -291,7 +291,7 @@ Not long after Saude paused over Outis's remark, a grating speaker whine rang ou
 
 #### Palanquin Interior
 
-**Tragarz Palanki:** Entering Daguanyuan now!
+**Tragarz lektyki:** Entering Daguanyuan now!
 Despite some troubles on the way, it seemed that we managed to arrive at our destination mostly unhurt.
 **Hong Lu:** …….
 Daguanyuan, Hong Lu's old home.
@@ -412,7 +412,7 @@ Maybe he was trying to commiserate, tenuous as that connection might've been. We
 
 #### Palanquin Interior
 
-**Tragarz Palanki:** Entering Dahuating (Grand Flower Hall)(大花廳) now!
+**Tragarz lektyki:** Entering Dahuating (Grand Flower Hall)(大花廳) now!
 It wasn't long before our arrival to a new place within Daguanyuan was made known by the palanquin bearer's sonorous announcement.
 **Heathcliff:** More buildings...? What's Dahuating mean, anyway?
 **Hong Lu:** Mmm~ Grand Flower Hall, so I think you could call it a place for banquets?
@@ -443,7 +443,7 @@ I don't think I'd welcome an opportunity to get my memories back with open arms 
 But despite the fact that it couldn't be more obvious that his turn had arrived, Hong Lu was as tranquil as he always was.
 He's always been able to remain aloof no matter what happens. Maybe it won’t be different this time, either.
 But even so... can I judge that so hastily?
-**Tragarz Palanki:** Young Master Baoyu of the Jia family has returned!
+**Tragarz lektyki:** Young Master Baoyu of the Jia family has returned!
 Again, with the palanquin bearer's deep, full-throated pronouncement of our arrival, the door opened.
 **Hong Lu:** Here we are. You must all be so tired! Come in, come in~
 Leaving behind the Sinners, who were still reeling from the astronomical level of opulence at display, Hong Lu bounced lightly off the palanquin and moseyed into the building.
@@ -495,40 +495,40 @@ Jia Xichun, who arrived before us, shot us the briefest glance… before looking
 **Jia Zheng:** …….
 **Hong Lu:** Baoyu of the Jia family has returned home.
 **Jia Zheng:** ... You're early.
-**Lady Wang:** Bao… Dear Baoyu… it has been too many years…
-**Lady Wang:** To see you again after so long, I... it is so good to see your face.
-**Lady Wang:** Oh… I don’t know what I should even say…
+**Pani Wang:** Bao… Dear Baoyu… it has been too many years…
+**Pani Wang:** To see you again after so long, I... it is so good to see your face.
+**Pani Wang:** Oh… I don’t know what I should even say…
 The father, Jia Zheng's eyes dart nervously between us and Hong Lu.
 Meanwhile, his mother gingerly brings him in for a careful embrace as though she was in the presence of something so utterly, deeply moving. It was... more than the pure joy of reunion.
 So they're Hong Lu's parents...
 **Hong Lu:** Thank you so much for your hospitality. You have certainly spared no expenses.
-**Lady Wang:** So… who are these people you've come here with…?
+**Pani Wang:** So… who are these people you've come here with…?
 **Hong Lu:** While there aren’t too many of them, they are my friends I made out in the world.
 **Ishmael:** ... At least he’s not introducing us as his 'lackeys' like a certain someone I know.
 **Heathcliff:** Oi, that's—! Agh… ahem.
 Hong Lu’s mother slowly turns around to look at us.
 I mean, it’s a weird thing to say, but…
 … somehow, it almost felt like she was looking down at each of us, one by one.
-**Lady Wang:** I am so glad to meet you all. Baoyu’s always been such a stubborn child… I’m sure he was quite the handful to accompany you on your journeys. I hope you can still embrace him despite every—
+**Pani Wang:** I am so glad to meet you all. Baoyu’s always been such a stubborn child… I’m sure he was quite the handful to accompany you on your journeys. I hope you can still embrace him despite every—
 **Ishmael:** Stubborn? Hong Lu?
 **Jia Zheng:** Hmmmh...
-**Lady Wang:** …….
+**Pani Wang:** …….
 Whatever it was she said, they don't seem all too happy to hear that...
-**Lady Wang:** Dear Baoyu…
-**Lady Wang:** Why do you allow your friends to call you by that name? What of your noble, blessed name, bestowed upon you by the revered Xianren, our elders...?
+**Pani Wang:** Dear Baoyu…
+**Pani Wang:** Why do you allow your friends to call you by that name? What of your noble, blessed name, bestowed upon you by the revered Xianren, our elders...?
 **Heathcliff:** What? What’s goin’ on with her…?
 Hong Lu reached out and, gently yet indifferently, held his mother’s violently trembling hands.
 **Hong Lu:** Of course I would, mother.
 **Hong Lu:** Because the name is too noble indeed.
-**Lady Wang:** Oh...! Ah, ah. Yes. It is not a name that any rabble should so heedlessly speak…
-**Lady Wang:** Of course, of course…
+**Pani Wang:** Oh...! Ah, ah. Yes. It is not a name that any rabble should so heedlessly speak…
+**Pani Wang:** Of course, of course…
 **Gregor:** Oh, do you also have an old name and a new name?
 **Rodion:** Well, don’tcha remember~? Back in P Corp., Wei called Hong Lu ‘young master Baoyu’.
 **Ishmael:** Also, remember how he announced himself before that duel on the day we arrived at H Corp.? He introduced himself as 'Baoyu of the Jia family'. I thought it was a pseudonym back then though, given the circumstances.
 **Heathcliff:** Well... it ain't like us callin' your real name's gonna cheapen its 'nobility', or whatever... tsk.
 **Hong Lu:** Hehe, it’s just a name, so you can say it as many times as you want and it won't depreciate in whatever value it has. Oh, but some people do actually believe that it does, I suppose.
 **Jia Zheng:** It was… wise of you to refrain from using that name.
-**Lady Wang:** Right, right. To let your precious name be known among the plebeian populace is to encourage knives in the dark to strike. Even here, too...
+**Pani Wang:** Right, right. To let your precious name be known among the plebeian populace is to encourage knives in the dark to strike. Even here, too...
 **Faust:** It is as your mother says. Were your true name to be made known, any individual with a passing connection to H Corp. would have easily connected you to Hongyuan.
 **Yi Sang:** It is said that most names are repositories of their keepers' origins.
 **Yi Sang:** In the eastern region of the City, when the parents name their children, they imbue them with meaning; it carries their wish for their children's place and use in the world.
@@ -541,20 +541,20 @@ Hong Lu reached out and, gently yet indifferently, held his mother’s violently
 **Heathcliff:** Eugh, I’ll call the rich boy however I want to. If I'm ever forced to call 'im ‘young master Baoyu~’ or some servile shite like that, I’d rather take a punch or two from the guide.
 I could *feel* the horrified gaze of the servants staring at us.
 **Hong Lu:** Hehe. I don’t mind, so please continue to call me Hong Lu if you want.
-**Milczący Służący:** Please seat yourselves, honored guests. The food will be served soon.
+**Małomówny sługa:** Please seat yourselves, honored guests. The food will be served soon.
 **Heathcliff:** Oi... what's all this?
 **Ishmael:** Do they actually expect us to eat all this?
 **Dante:** ... I don’t think I’ve ever been intimidated by food before.
 There was, quite literally, a mountain of dishes on the table—I was starting to wonder if the purpose of these dishes was more to flaunt their wealth than to feed us a reasonable amount of food.
 **Rodion:** What a feast! I can ask for re... refills, right? Ehehe...
-**Milczący Służący:** Huh? Um, yes...
+**Małomówny sługa:** Huh? Um, yes...
 **Dante:** Anyway, what's up with those empty seats over there? Are we still killing time for some guests to arrive...?
 **Hong Lu:** Mm…
 **Hong Lu:** I don’t think so. They’re probably seats for my older siblings somewhere in Daguanyuan. They probably just didn’t want to attend.
 **Hong Lu:** This is a banquet to welcome me, after all. I’m sure they believe it’s a waste of time to attend.
 **Gregor:** Man, they better be on some real busy schedule to miss this…
-**Milczący Służący:** Jia Mu, venerated be her presence, graces us!
-**Ogładany Służący:** Jia Mu, venerated be her presence, graces us!
+**Małomówny sługa:** Jia Mu, venerated be her presence, graces us!
+**Schludny sługa:** Jia Mu, venerated be her presence, graces us!
 With the announcement, utter silence quickly devoured the busy hubbub of the banquet...
 Those who were sitting quickly rose to their feet and bowed, while those who were standing knelt down on all fours, their backs bent so low that their foreheads were nearly touching the floor.
 And the woman walking out from between them, the crowd itself parting down the middle from her sheer presence...
@@ -562,7 +562,7 @@ And the woman walking out from between them, the crowd itself parting down the m
 ... was Hong Lu's grandmother, the Family Hierarch of H Corp., and its Chief Executive Director.
 Jia Mu's presence was at once warm, gentle, yet immense and overwhelming, like a personification of an insurmountable mountain.
 **Crowd** (*Daguanyuan*): We are graced by your presence, venerable Jia Mu.
-**Lady Wang:** We are graced by your presence, venerable Jia Mu.
+**Pani Wang:** We are graced by your presence, venerable Jia Mu.
 **Rodion:** W-whuh? Should we bow, too?
 **Gregor:** I don’t think you could bow any lower with your face halfway in the bowl, so you should be fine... probably...?
 **Sinclair:** S-she’s surrounded by Heishou too, I think.
@@ -594,17 +594,17 @@ It seemed that a special permission was needed to even stand next to her, as Hon
 **Jia Mu:** Have you paid visit to the revered elders, then?
 **Hong Lu:** ... I will, soon.
 **Jia Mu:** Lady Wang, ascend here as well.
-**Lady Wang:** With your mercy, Jia Mu, of course...
+**Pani Wang:** With your mercy, Jia Mu, of course...
 Hong Lu’s mother hurried up to where Jia Mu stood.
 **Jia Mu:** It must cause your heart great distress to have your one and only son depart his home, to wander the world beyond the hedges.
-**Lady Wang:** O-of course not, Jia Mu…
-**Lady Wang:** Oh, I am simply so glad that my son, Baoyu...
-**Lady Wang:** … has returned as a man who can now more than carry his own weight... And unharmed, too...
-**Lady Wang:** Thus, dear Baoyu…
-**Lady Wang:** I don’t mean to rush, but… when are you planning to depart again?
+**Pani Wang:** O-of course not, Jia Mu…
+**Pani Wang:** Oh, I am simply so glad that my son, Baoyu...
+**Pani Wang:** … has returned as a man who can now more than carry his own weight... And unharmed, too...
+**Pani Wang:** Thus, dear Baoyu…
+**Pani Wang:** I don’t mean to rush, but… when are you planning to depart again?
 **Hong Lu:** Nothing has been decided yet, mother.
-**Lady Wang:** I see… I-I am simply concerned that, were your stay here to be prolonged, perhaps you might fade before your duties are completed.
-**Lady Wang:** Complete your duties and return soon, so that the… agreement Jia Mu has so graciously made for us is fulfilled, hmm?
+**Pani Wang:** I see… I-I am simply concerned that, were your stay here to be prolonged, perhaps you might fade before your duties are completed.
+**Pani Wang:** Complete your duties and return soon, so that the… agreement Jia Mu has so graciously made for us is fulfilled, hmm?
 **Jia Mu:** Indeed.
 **Jia Mu:** Lose not, forget not.
 **Jia Mu:** You are our family's one and only jade.
@@ -906,10 +906,10 @@ Oh well... it won't hurt to get our blood pumping now.
 
 #### Daguanyuan - Yihongyuan Interior, Past
 
-**Lady Wang:** Is it not… truly, most fortunate?
-**Lady Wang:** Had you not been born with the jade, my son… you would have had to toil all your life, preparing for the Family Hierarch war like your other siblings do…
-**Lady Wang:** You needn’t waste your strength on those things... to win the favor of the elders and Jia Mu, venerated be their blessings.
-**Lady Wang:** Simply... witness as much of the world as it has to offer, jade of our family… my precious son, Baoyu...
+**Pani Wang:** Is it not… truly, most fortunate?
+**Pani Wang:** Had you not been born with the jade, my son… you would have had to toil all your life, preparing for the Family Hierarch war like your other siblings do…
+**Pani Wang:** You needn’t waste your strength on those things... to win the favor of the elders and Jia Mu, venerated be their blessings.
+**Pani Wang:** Simply... witness as much of the world as it has to offer, jade of our family… my precious son, Baoyu...
 
 #### Daguanyuan - Yihongyuan Yard
 
@@ -930,7 +930,7 @@ Oh well... it won't hurt to get our blood pumping now.
 
 #### Daguanyuan - Tubitang
 
-**Ogładany Służący:** Young Master Baoyu and his twelve companions, arriving at Tubitang (Elevated Virescent-Jade Hall)(凸碧堂)!
+**Schludny sługa:** Young Master Baoyu and his twelve companions, arriving at Tubitang (Elevated Virescent-Jade Hall)(凸碧堂)!
 We entered the hall where the first round was to be held. As always, the servant by the gate announced our arrival with the resounding holler we'd grown to expect.
 **Outis:** An arena or a stadium, I see... Hm. We have many eyes on us, Executive Manager.
 I looked up to see that the audience seats, which were brimming with people, were divided into stair-like terraces; and on the platform at the opposite end of the hall, three shadows of chairs could be seen cast on the obscuring curtain fabric.
@@ -1104,7 +1104,7 @@ As if to prove his own words back at the LCE, that he's come to accept certain t
 **???:** Why did you save her... and only her, Jia Baoyu?!
 **Jia Baoyu:** Brother.
 **Jia Baoyu:** Humans die. It's what they're born to do.
-**Ogładany Służący:** The next candidate will be judged soon. Candidates must return to their seats.
+**Schludny sługa:** The next candidate will be judged soon. Candidates must return to their seats.
 **Jia Huan:** Tsk, you're a servant. You're barely even a living thing...
 **Gubo:** ... Let us return. This discourse will not bear any fruit.
 **Outis:** ... What's this, a reunion party?
@@ -1714,11 +1714,11 @@ With that, the enemies began flooding into the room.
 *— Po walce —*
 
 **Outis:** Hooah... You're next. And the last one.
-**Pijanica Nocny Wędrowiec:** How strangely confident you are, for someone who has failed to protect her master.
+**Nocny Wędrowiec Pijanej Dłoni:** How strangely confident you are, for someone who has failed to protect her master.
 **Dante:** …!
 **Dante:** He doesn't know that the Sinners can come back from death.
-**Pijanica Nocny Wędrowiec:** Well, now that I've claimed young master Baoyu's life, I should be free to clock out. There's no coming back from a crushed brain.
-**Pijanica Nocny Wędrowiec:** Real shame... Had he studied under my tutelage, he coulda almost matched me in skill.
+**Nocny Wędrowiec Pijanej Dłoni:** Well, now that I've claimed young master Baoyu's life, I should be free to clock out. There's no coming back from a crushed brain.
+**Nocny Wędrowiec Pijanej Dłoni:** Real shame... Had he studied under my tutelage, he coulda almost matched me in skill.
 And the intruder disappeared from the room without another word...
 ... and after a brief break, I revived the dead Sinners.
 **Ishmael:** Just who could've possibly sent him...?
@@ -1813,11 +1813,11 @@ No one replied.
 
 #### Round 2 Evaluations Assembly
 
-**Ogładany Służący:** We have arrived at the venue for the second round of the Evaluation!
+**Schludny sługa:** We have arrived at the venue for the second round of the Evaluation!
 We found ourselves at some kind of deep subterranean area with multiple lifts installed inside it.
 Some contestants were already rising on those lifts, but most of them had elected to remain down here to quietly and furtively discuss their strategies.
 As for us, we were slowly getting used to our presence drawing the attention of every single person in the room the moment we entered.
-**Ogładany Służący:** Contestants must now each board their lifts and ascend.
+**Schludny sługa:** Contestants must now each board their lifts and ascend.
 **Sinclair:** Well, then... should we get going, too?
 **Sinclair:** I feel like we're drawing way too much attention, so let's—
 But we were stopped by a voice calling us.
@@ -2425,11 +2425,11 @@ The air between us had become palpably awkward with impressive rapidity.
 **Jia Baoyu:** No, it's okay. Don't worry, Daiyu.
 **Jia Baoyu:** I still don't understand why they say those things to me, but...
 **Jia Baoyu:** ... I still think I could be their friend one day.
-**Zaniepokojony Nieznajomy:** Young master Baoyu... do you know the whereabouts of the venerable Jia Mu?
+**Zdenerwowany nieznajomy:** Young master Baoyu... do you know the whereabouts of the venerable Jia Mu?
 **Jia Baoyu:** She said she'll be at the lab for a little bit.
-**Zaniepokojony Nieznajomy:** Oh, oh no, that's not good. I... I have something to tell her... It's actually, umm, very urgent...
-**Zaniepokojony Nieznajomy:** I need more of those Boluses to maintain this body... but she just wouldn't return my attempts to reach her, so I thought I would pay her a visit myself and—
-**Zaniepokojony Nieznajomy:** Kuh—
+**Zdenerwowany nieznajomy:** Oh, oh no, that's not good. I... I have something to tell her... It's actually, umm, very urgent...
+**Zdenerwowany nieznajomy:** I need more of those Boluses to maintain this body... but she just wouldn't return my attempts to reach her, so I thought I would pay her a visit myself and—
+**Zdenerwowany nieznajomy:** Kuh—
 **Jia Baoyu:** ...!
 **Jia Baoyu:** A-are you okay?
 **Lin Daiyu:** Big bro... h-hide behind me...!
@@ -2474,9 +2474,9 @@ The air between us had become palpably awkward with impressive rapidity.
 **Jia Baoyu:** A-are you okay?
 **Jia Baoyu:** Stop the palanquin!
 **Jia Baoyu:** Please... please, help me pull him up! He's gonna fall!
-**Tragarz Palanki:** Wha... I'm sorry?
-**Tragarz Palanki:** Young master, it's too late for him.
-**Tragarz Palanki:** Helping him now won't do any—
+**Tragarz lektyki:** Wha... I'm sorry?
+**Tragarz lektyki:** Young master, it's too late for him.
+**Tragarz lektyki:** Helping him now won't do any—
 **Jia Baoyu:** How can I just turn a blind eye and pass him by like nothing happened?! He's right there, in pain!
 **Jia Baoyu:** Please help me pull him up, please.
 **Jia Mu:** Little Baoyu, you cannot save them, let alone everyone.
@@ -3253,9 +3253,9 @@ We have waited long for your arrival.
 **Ishmael:** Hold on. Do you hear that? It's coming from that passageway over there.
 **Xue Baochai:** Like I said... there isn't much time left!
 **Xue Baochai:** Are you willing to take the responsibility if Baoyu gets hurt because you decided to dally here?!
-**Żołnierz Rodziny Xue:** Lady Baochai, please calm yourself... It seems that young master Pan's been eliminated as well, so we must conserve our strength for now... We definitely cannot afford to run into Jia Qiu with our current force...!
+**Najemnik Rodu Xue:** Lady Baochai, please calm yourself... It seems that young master Pan's been eliminated as well, so we must conserve our strength for now... We definitely cannot afford to run into Jia Qiu with our current force...!
 **Xue Baochai:** No! I have to see with my own eyes that Baoyu is okay. Losing Daiyu earlier was bad enough...
-**Żołnierz Rodziny Xue:** Oh, if you're talking about what happened earlier, we've lost five others on our end other than Daiyu—
+**Najemnik Rodu Xue:** Oh, if you're talking about what happened earlier, we've lost five others on our end other than Daiyu—
 **Xue Baochai:** That's different!
 **Lin Daiyu:** …….
 **Lin Daiyu:** Miss Baochai.
@@ -3302,11 +3302,11 @@ Judging by the way she gulped and hesitated, it seemed to have taken a significa
 
 #### Somewhere, Sometime in Daguanyuan
 
-**Ogładany Służący:** Miss... please.
-**Ogładany Służący:** We will buy you a new bird from the market. One with the prettiest voice, with the most beautiful feathers.
+**Schludny sługa:** Miss... please.
+**Schludny sługa:** We will buy you a new bird from the market. One with the prettiest voice, with the most beautiful feathers.
 **Xue Baochai:** But I... I want the same bird I kept in my cage... That's the bird I liked...
 **Jia Baoyu:** …….
-**Ogładany Służący:** Ah, young master Baoyu?
+**Schludny sługa:** Ah, young master Baoyu?
 **Xue Baochai:** Baoyu? What's the most precious gem of Daguanyuan, the prized jewel of Jia Mu, doing here?
 **Jia Baoyu:** ... You're angry.
 **Xue Baochai:** I'm not angry. I'm just sad.
@@ -3389,7 +3389,7 @@ Don Quixote muttered, despondently watching as the coins rolled away.
 Sharp feathers began to fly in all directions, puncturing the walls and anyone caught in their range.
 **Prowadzący:** Now, things are starting to get way more interesting. Everyone's in disarray, people are fighting, and chaos abounds! How about we add a pinch of arena shrinkage?
 **Heathcliff:** I swear, that bloody git's gonna get it!
-**Żołnierz Rodziny Xue:** Miss Baochai... we must escape!
+**Najemnik Rodu Xue:** Miss Baochai... we must escape!
 **Xue Baochai:** No way! I'm not leaving Baoyu to fend for himself!
 **Xue Baochai:** ... Daiyu! Lin Daiyu!
 **Xue Baochai:** ... You have to stick close to Baoyu, okay?
@@ -3416,14 +3416,14 @@ Leaving behind Xue Baochai as she and her Xue mercenaries drew Shi Yihua away...
 
 #### Kong Family Building, Past
 
-**Oporny Mieszkaniec:** What? What do you mean 'stay away', kid?
-**Oporny Mieszkaniec:** Today's the day they're finally revealing venerable Jia Mu's new Bolus! This is what we've all been waiting for.
+**Krnąbrny mieszkaniec:** What? What do you mean 'stay away', kid?
+**Krnąbrny mieszkaniec:** Today's the day they're finally revealing venerable Jia Mu's new Bolus! This is what we've all been waiting for.
 **Jia Baoyu:** Please... please listen to me just once. Just today, please?
-**Oporny Mieszkaniec:** Is this kid serious? Everyone in the Kong family's scrambling to get the front-row seats to this presentation. You're not making any sense.
-**Oporny Mieszkaniec:** I know you're the precious jade of Daguanyuan, but your request is simply too ridiculous.
+**Krnąbrny mieszkaniec:** Is this kid serious? Everyone in the Kong family's scrambling to get the front-row seats to this presentation. You're not making any sense.
+**Krnąbrny mieszkaniec:** I know you're the precious jade of Daguanyuan, but your request is simply too ridiculous.
 **Jia Baoyu:** ... I can't... I can't tell you why.
-**Zaintrygowany Mieszkaniec:** Young master, I'm sorry, but we simply can't do that.
-**Zaintrygowany Mieszkaniec:** I'm not talking about just us—Master Kong Youjin and Lady Kong Sihui have been waiting forever for this day. You've got no idea how excited they are.
+**Zaciekawiony mieszkaniec:** Young master, I'm sorry, but we simply can't do that.
+**Zaciekawiony mieszkaniec:** I'm not talking about just us—Master Kong Youjin and Lady Kong Sihui have been waiting forever for this day. You've got no idea how excited they are.
 **Jia Huan:** Whaat?
 **Jia Huan:** But I'm super excited for today's announcement...
 **Jia Huan:** It's gonna start in a few hours, y'know.
@@ -3435,7 +3435,7 @@ Leaving behind Xue Baochai as she and her Xue mercenaries drew Shi Yihua away...
 **Lin Daiyu:** Eh, it's okay. They'll starve me a few days, big deal.
 **Lin Daiyu:** Listen, Baoyu. I won't go, okay? So...
 **Lin Daiyu:** Stop sulking and smile.
-**Obojętny Służący:** Young master Baoyu, venerable Jia Mu summons you.
+**Obojętny sługa:** Young master Baoyu, venerable Jia Mu summons you.
 
 #### Hongyuan's Laboratory, Past
 
@@ -3471,15 +3471,15 @@ Then, add Whale oil extracted from the *** Whale; as for the ***-*** of a ***, i
 Prepare a ***-*** *** *** less than *** *** after production. Preserve it in a *** prior to pulverization, then inject it at a *** equal to or below *** ***.
 **Announcement:** One individual has consumed the Bolus produced with the above procedure.
 **Announcement:** Repeating broadcast soon.
-**Zaintrygowany Mieszkaniec:** Is this...? This sounds like a recipe for a Bolus, doesn't it?
-**Zaintrygowany Mieszkaniec:** But why would they just randomly list off a recipe...?
+**Zaciekawiony mieszkaniec:** Is this...? This sounds like a recipe for a Bolus, doesn't it?
+**Zaciekawiony mieszkaniec:** But why would they just randomly list off a recipe...?
 **Jia Baoyu:** …!
 **Kong Sihui:** Agh...!
 **Kong Sihui:** My... my baby...!
 **???:** …….
 **???:** … … ….. … …
-**Oporny Mieszkaniec:** …! …!!! …… ……!
-**Zaintrygowany Mieszkaniec:** … …! ……? ………!
+**Krnąbrny mieszkaniec:** …! …!!! …… ……!
+**Zaciekawiony mieszkaniec:** … …! ……? ………!
 **Kong Youjin:** …….
 **Kong Youjin:** …?
 **Jia Mu:** Little Baoyu.
@@ -3509,17 +3509,17 @@ Prepare a ***-*** *** *** less than *** *** after production. Preserve it in a *
 **Jia Mu:** It cannot be helped. He has caught the scent of his own slumbering greed, and could not stop himself from tasting what he coveted.
 **Jia Baoyu:** …….
 **Jia Mu:** I'm impressed that you managed to survive.
-**Oporny Mieszkaniec:** Help... help me...
+**Krnąbrny mieszkaniec:** Help... help me...
 **Jia Mu:** Now that the cause is firmly established, the effect cannot be altered.
 **Jia Mu:** Listen closely. Do you not hear the applause? It started soon after the presentation was complete.
-**Oporny Mieszkaniec:** ... Oh... I see...
-**Oporny Mieszkaniec:** They're not just any monsters... they're not even humans, are they...? That Bolus creates... nonhumans...
-**Oporny Mieszkaniec:** Then... they'll be here...
+**Krnąbrny mieszkaniec:** ... Oh... I see...
+**Krnąbrny mieszkaniec:** They're not just any monsters... they're not even humans, are they...? That Bolus creates... nonhumans...
+**Krnąbrny mieszkaniec:** Then... they'll be here...
 **Jia Mu:** The desire dreamt by Youjin of the Kong family was but an illusory lamplight, the bell that tolled your collective greed to the vast City.
-**Oporny Mieszkaniec:** Ha... Ha ha...!
+**Krnąbrny mieszkaniec:** Ha... Ha ha...!
 **Jia Mu:** Your defiance is meaningless.
-**Oporny Mieszkaniec:** No, venerable Jia Mu. That's not what this is for...
-**Oporny Mieszkaniec:** This... is the end...!
+**Krnąbrny mieszkaniec:** No, venerable Jia Mu. That's not what this is for...
+**Krnąbrny mieszkaniec:** This... is the end...!
 **Jia Mu:** At least her final act was wise.
 **Jia Baoyu:** …….
 **Jia Mu:** You needn't care for the remnants.
@@ -4216,20 +4216,20 @@ Once all the guests had taken their seats, the banquet hall became packed, crowd
 **Yi Sang:** Yet... I have...
 **Rodion:** Ugh~ Oh, right. I wonder if Saude's written something to congratulate us?
 **Rodion:** Heya, hey! Did anyone send us a letter or something?
-**Milczący Służący:** ...? We haven't even received any notes, let alone a letter...
+**Małomówny sługa:** ...? We haven't even received any notes, let alone a letter...
 **Rodion:** Tsk, rude. We're *the* team that came in second, ya know~?
 Rodya grumbled. I wasn't sure whether it was this poor servant or the oddly silent Saude she was calling rude.
-**Lady Wang:** Baoyu... are you hurt? Any scratches?
+**Pani Wang:** Baoyu... are you hurt? Any scratches?
 **Hong Lu:** No, I am unhurt.
-**Lady Wang:** I was so anxious throughout the Evaluation... Just what errant fancy has taken hold of you to risk yourself in such a dangerous ordeal...?
-**Lady Wang:** So... how did you get to the banquet hall?
+**Pani Wang:** I was so anxious throughout the Evaluation... Just what errant fancy has taken hold of you to risk yourself in such a dangerous ordeal...?
+**Pani Wang:** So... how did you get to the banquet hall?
 **Don Quixote:** Aha! Thou wishest to hear our tale, then? Forsooth, were I to bestow a title upon this adventure, I would call it *IN WHICH LIMBUS COMPANY CLAIMETH A MOST GLORIOUS HONOR OF ATTAINING THE RANKING OF THE RUNNER-UP IN A CONTEST OF MIGHT AND WIT*! Now, worry thee not, for this tale shan't consume overmuch of thy time. To recount a few highlights of this adventure~
 **Don Quixote:** One might call attention to the merciless march of walls closing in! Verily, some might even recall the interminable onslaught of rival candidates! Yet these triflings have all failed to smite us down, for... we! Are!
-**Lady Wang:** ... It seems that she has misunderstood my... question. My intent was to ask by which means of travel you have come here.
+**Pani Wang:** ... It seems that she has misunderstood my... question. My intent was to ask by which means of travel you have come here.
 **Hong Lu:** Aha. We took a palanquin, mother.
-**Lady Wang:** ... I see. Then I suppose you are yet to have visited the revered Xianren?
-**Lady Wang:** Shouldn't you... pay your visits to them first... don't you... think?
-**Lady Wang:** They must be so anxiously waiting for you, to hear about you.
+**Pani Wang:** ... I see. Then I suppose you are yet to have visited the revered Xianren?
+**Pani Wang:** Shouldn't you... pay your visits to them first... don't you... think?
+**Pani Wang:** They must be so anxiously waiting for you, to hear about you.
 **Hong Lu:** Yes, I'll visit them soon.
 **Hong Lu:** Though I don't believe they're exactly waiting to hear about me.
 **Lin Daiyu:** So... you've come back safely.
@@ -4933,17 +4933,17 @@ I imagined Hong Lu, slowly walking down this hallway alone with a dark expressio
 
 Unfortunately, it was indeed a foreshadowing.
 ... It didn't take very long before another faction appeared before us.
-**Dowódca Żołnierzy Rodziny Xue:** Stop. Who is your master?
-**Dowódca Żołnierzy Rodziny Xue:** What are you doing here?
+**Dowódca najemników Rodu Xue:** Stop. Who is your master?
+**Dowódca najemników Rodu Xue:** What are you doing here?
 **Hong Lu:** Because we have a place to be.
 **Hong Lu:** What are you doing here?
-**Dowódca Żołnierzy Rodziny Xue:** ... You're working for Jia Qiu, aren't you?
-**Dowódca Żołnierzy Rodziny Xue:** Trying to visit the revered Xianren? You're trying to speed up the Hierarch ascension ritual, aren't you?
+**Dowódca najemników Rodu Xue:** ... You're working for Jia Qiu, aren't you?
+**Dowódca najemników Rodu Xue:** Trying to visit the revered Xianren? You're trying to speed up the Hierarch ascension ritual, aren't you?
 **Outis:** Nice try. Ask the right questions, and we'll just tell you all about our plans, won't we? Greenhorn...
 **Outis:** I know you're all lost. You've probably been going in circles for hours by now.
-**Dowódca Żołnierzy Rodziny Xue:** ... Yeah, this place is irritatingly large.
-**Dowódca Żołnierzy Rodziny Xue:** Just point us in the right direction and go back the way you came, and I won't give chase.
-**Dowódca Żołnierzy Rodziny Xue:** Give up on your ridiculous idea of ushering in that hopelessly inadequate girl as the Family Hierarch.
+**Dowódca najemników Rodu Xue:** ... Yeah, this place is irritatingly large.
+**Dowódca najemników Rodu Xue:** Just point us in the right direction and go back the way you came, and I won't give chase.
+**Dowódca najemników Rodu Xue:** Give up on your ridiculous idea of ushering in that hopelessly inadequate girl as the Family Hierarch.
 **Ishmael:** We already heard that one before.
 **Ishmael:** Might wanna get some new material.
 
@@ -4954,14 +4954,14 @@ Unfortunately, it was indeed a foreshadowing.
 #### Passageway to Tiekan Temple
 
 **Outis:** So tell me. Who's your master?
-**Dowódca Żołnierzy Rodziny Xue:** …….
-**Dowódca Żołnierzy Rodziny Xue:** You two... you've been in a war, haven't you?
+**Dowódca najemników Rodu Xue:** …….
+**Dowódca najemników Rodu Xue:** You two... you've been in a war, haven't you?
 **Outis:** ... No need to deny that, I suppose.
 **Gregor:** You can still tell, huh...?
 **Outis:** And I learned many, many things in my war.
 **Outis:** A few hundred ways to convince a grunt to talk, for example.
-**Dowódca Żołnierzy Rodziny Xue:** ... Too bad.
-**Dowódca Żołnierzy Rodziny Xue:** Because unlike you, I have but one way to keep my mouth shut.
+**Dowódca najemników Rodu Xue:** ... Too bad.
+**Dowódca najemników Rodu Xue:** Because unlike you, I have but one way to keep my mouth shut.
 The man who appeared to be leading the soldiers stabbed himself in the chest without hesitation.
 **Outis:** …….
 **Outis:** So he'd kill himself without even a moment's hesitation to protect his master's name...
@@ -4976,20 +4976,20 @@ Noticing that there was a previously unseen, serious look in Hong Lu's eyes, we 
 #### Passageway to Tiekan Temple
 
 **Gregor:** …!
-**Pachołek The Thumb:** Aw, shit.
-**Pachołek The Thumb:** ... That was a warning shot, sir.
-**Pachołek The Thumb:** ... I heard you curse under your breath.
+**Członek Kciuka:** Aw, shit.
+**Członek Kciuka:** ... That was a warning shot, sir.
+**Członek Kciuka:** ... I heard you curse under your breath.
 **Outis:** …….
 **Outis:** They're...
-**Pachołek The Thumb:** How disrespectful of you to tell such a bald-faced lie to your senior.
-**Pachołek The Thumb:** Apologies. ... Please, I humbly beg for your assistance in my absolution.
-**Pachołek The Thumb:** Of course. Present your tongue.
-**Pachołek The Thumb:** ... Gah!
+**Członek Kciuka:** How disrespectful of you to tell such a bald-faced lie to your senior.
+**Członek Kciuka:** Apologies. ... Please, I humbly beg for your assistance in my absolution.
+**Członek Kciuka:** Of course. Present your tongue.
+**Członek Kciuka:** ... Gah!
 ... That incomprehensible exchange between the pair was soon followed by the sight of a severed tongue rolling in the dirt.
 **Rodion:** Ew...
 **Outis:** ... The Thumb.
-**Pachołek The Thumb:** Please allow me to speak, as my partner no longer has the means to do so.
-**Pachołek The Thumb:** Your present company, including Manager Dante, their companions, and master Jia Baoyu, may not pass beyond this area.
+**Członek Kciuka:** Please allow me to speak, as my partner no longer has the means to do so.
+**Członek Kciuka:** Your present company, including Manager Dante, their companions, and master Jia Baoyu, may not pass beyond this area.
 **Sinclair:** Uh... what did he just call Hong Lu...?
 **Outis:** Given the present circumstances, they're treating Hong Lu as Baoyu of the Jia family and not a Sinner of the LCB.
 **Outis:** It's logical to assume that the young master of a prestigious house ranks higher than a Soldato, who are just grunts of the Thumb.
@@ -4997,22 +4997,22 @@ Noticing that there was a previously unseen, serious look in Hong Lu's eyes, we 
 **Heathcliff:** ... Them showin' us respect now don't mean shite. They won't let us through.
 **Ishmael:** I've heard stories, but... I didn't think they'd be this fixated with the ranks and hierarchies. It's almost...
 **Ishmael:** ... to the point where it's just plain weird.
-**Pachołek The Thumb:** Please understand that the underboss has ordered us to treat anyone passing this area as our enemy.
-**Pachołek The Thumb:** Our orders were to execute all individuals attempting to do so anyway, including our former allies. So I implore you to please turn around and leave this place.
-**Pachołek The Thumb:** We would greatly appreciate your cooperation.
+**Członek Kciuka:** Please understand that the underboss has ordered us to treat anyone passing this area as our enemy.
+**Członek Kciuka:** Our orders were to execute all individuals attempting to do so anyway, including our former allies. So I implore you to please turn around and leave this place.
+**Członek Kciuka:** We would greatly appreciate your cooperation.
 **Hong Lu:** Um... sorry, we can't do that.
-**Pachołek The Thumb:** Then... I'm sorry to say that we have no choice but to stop you by any means.
+**Członek Kciuka:** Then... I'm sorry to say that we have no choice but to stop you by any means.
 **Ryōshū:** Lei Heng... he must've set up this ambush.
 **Ryōshū:** They were prepared... They weren't going to accept any other result than what they had in mind anyway.
-**Pachołek The Thumb:** ... Taking into account Limbus Company's standing, and LCB's position within their organization... you, a mere Sinner, mentioning master Lei Heng's name is a crime punishable by the removal of your tongue—
-**Pachołek The Thumb:** ... No. Your punishment will begin with crushing your lower jaw.
+**Członek Kciuka:** ... Taking into account Limbus Company's standing, and LCB's position within their organization... you, a mere Sinner, mentioning master Lei Heng's name is a crime punishable by the removal of your tongue—
+**Członek Kciuka:** ... No. Your punishment will begin with crushing your lower jaw.
 **Ryōshū:** I.F. Shouldn't have expected a trivial little thing like a Soldato to know his place. You don't have enough tongues to lose for this disrespect.
 **Outis:** ... We're not getting anything out of them.
 **Outis:** These idiots'll jump off a cliff if their superior told them to.
 **Ishmael:** But aren't they usually your favorite kind of people, Outis?
 **Outis:** There once was a time when I used to think highly of their strategic decision to maintain such a rigidly stratified hierarchy system.
 **Outis:** But now I know that it was never a strategic 'decision' at all, but a brainless obsession of idiots who refuse to decide for themselves.
-**Pachołek The Thumb:** ... Let's see if you can keep babbling like that when we cut off your tongue.
+**Członek Kciuka:** ... Let's see if you can keep babbling like that when we cut off your tongue.
 
 ### Etap 8-30 · Serce
 
@@ -5407,8 +5407,8 @@ Then, with one hand over his other eye, he brings his jade eye close to an engra
 #### Tiekan Temple Entrance, Past
 
 **Jia Baoyu:** I don't wanna go inside... I'm scared...
-**Lady Wang:** Baoyu, our little Baoyu, the gem of our family...
-**Lady Wang:** How many times must I tell you that you mustn't fear? It was always your destiny to be the precious jade of our family and the elders. That was decided the moment you were born...
+**Pani Wang:** Baoyu, our little Baoyu, the gem of our family...
+**Pani Wang:** How many times must I tell you that you mustn't fear? It was always your destiny to be the precious jade of our family and the elders. That was decided the moment you were born...
 **Jia Zheng:** The revered Xianren await your arrival. Y-you mustn't make them wait...
 **Jia Mu:** Silence. Your craven behavior is unbecoming before the presence of a precious object.
 **Jia Zheng:** ... My humble apologies.
@@ -5423,18 +5423,18 @@ Then, with one hand over his other eye, he brings his jade eye close to an engra
 #### Tiekan Temple Interior, Past
 
 **Jia Baoyu:** ... I'm here.
-**Staruszek:** Welcome, little Baoyu.
-**Staruszek:** We have waited long for your arrival.
-**Staruszek:** Gwehh... Keh... Gunngh...
+**Starszy:** Welcome, little Baoyu.
+**Starszy:** We have waited long for your arrival.
+**Starszy:** Gwehh... Keh... Gunngh...
 **Jia Baoyu:** Oh, today must be your molting day.
-**Cierpiący Służący:** Young master... please... save me...
-**Cierpiący Służący:** If... if I'd known... I'd never have... volunteered...
-**Staruszek:** Gwuh... Gnh...
-**Staruszek:** Ha ha, I see that you're enjoying it down to the spinal marrows.
-**Staruszek:** I must remind you to hand its flesh over to me, once you have drunk it in full.
-**Staruszek:** Your greed in claiming extra chunks of its flesh almost harmed the integrity of my body.
-**Staruszek:** Baoyu, oh Baoyu... we cannot await the day you are fully grown...
-**Staruszek:** We eagerly await the day you are to depart Daguanyuan, to see far and beyond, to witness and hear things of great worth.
+**Cierpiący sługa:** Young master... please... save me...
+**Cierpiący sługa:** If... if I'd known... I'd never have... volunteered...
+**Starszy:** Gwuh... Gnh...
+**Starszy:** Ha ha, I see that you're enjoying it down to the spinal marrows.
+**Starszy:** I must remind you to hand its flesh over to me, once you have drunk it in full.
+**Starszy:** Your greed in claiming extra chunks of its flesh almost harmed the integrity of my body.
+**Starszy:** Baoyu, oh Baoyu... we cannot await the day you are fully grown...
+**Starszy:** We eagerly await the day you are to depart Daguanyuan, to see far and beyond, to witness and hear things of great worth.
 **Jia Baoyu:** ... Okay. Thank you.
 
 #### Tiekan Temple Interior
@@ -5445,40 +5445,40 @@ Then, with one hand over his other eye, he brings his jade eye close to an engra
 **Rodion:** Gah... Xi-Xichun!
 Before Jia Mu was Xichun, lying unconscious on what looked like an altar.
 And...
-**Staruszek:** Hmmmh... They are...
+**Starszy:** Hmmmh... They are...
 Despite our sudden arrival, they all turned to us at once without even a hint of mild surprise.
 **Ishmael:** …….
 **Ishmael:** They're.... the 'revered' Xianren that all of Daguanyuan venerate and worship so profusely...?
 **Jia Mu:** ... Indeed. I knew this would happen.
-**Staruszek:** Ooh, come hither! Come hither!
-**Staruszek:** Ahh, it is them. We have been looking forward to meeting you all.
+**Starszy:** Ooh, come hither! Come hither!
+**Starszy:** Ahh, it is them. We have been looking forward to meeting you all.
 **Sinclair:** You... recognize us?
-**Staruszek:** I must say, the blood-crafted rides at the amusement park made for quite the interesting show.
+**Starszy:** I must say, the blood-crafted rides at the amusement park made for quite the interesting show.
 **Don Quixote:** …!
-**Staruszek:** I was aware that the Bloodfiends are imbued with rather unique powers... yet it was most enticing to witness the manifestations of their might myself.
-**Staruszek:** Even I did not know that a higher Kindred commands such overwhelming might. His abilities were quite distinguished from that of the Bloodfiend Elder of Hongyuan.
-**Staruszek:** We'd be remiss to not mention the laboratory at the basement of that manor.
-**Staruszek:** Hoho, it truly was a most wonderful sight.
-**Staruszek:** We were most delighted to watch that man melt into nothingness... only to be remolded and reborn as something new. You should have been here to hear our thunderous applause!
-**Staruszek:** And I would like to commend you all.
-**Staruszek:** For the sheer hatred and ferocity you have demonstrated when you rowed so valiantly into the Pallid Whale's belly.
-**Staruszek:** Truly a most dramatic moment. We could almost feel the heat of your determination to take a life from here—the fire of hatred and vengeance.
+**Starszy:** I was aware that the Bloodfiends are imbued with rather unique powers... yet it was most enticing to witness the manifestations of their might myself.
+**Starszy:** Even I did not know that a higher Kindred commands such overwhelming might. His abilities were quite distinguished from that of the Bloodfiend Elder of Hongyuan.
+**Starszy:** We'd be remiss to not mention the laboratory at the basement of that manor.
+**Starszy:** Hoho, it truly was a most wonderful sight.
+**Starszy:** We were most delighted to watch that man melt into nothingness... only to be remolded and reborn as something new. You should have been here to hear our thunderous applause!
+**Starszy:** And I would like to commend you all.
+**Starszy:** For the sheer hatred and ferocity you have demonstrated when you rowed so valiantly into the Pallid Whale's belly.
+**Starszy:** Truly a most dramatic moment. We could almost feel the heat of your determination to take a life from here—the fire of hatred and vengeance.
 **Don Quixote:** ... Thou hast been watching us all along, then.
-**Staruszek:** Indeed, through Baoyu's jade...
-**Staruszek:** ... we have witnessed this journey of yours from beginning to now.
-**Staruszek:** What a priceless offering you have all been!
-**Staruszek:** It was a wise decision to make Baoyu depart from this place.
-**Staruszek:** We did not have a moment to feel even an inkling of tedium.
-**Staruszek:** I find it quite exciting to see you all, those we had only peered through the jade... so up close and in person.
-**Staruszek:** It is said that in recent years in the City, some subset of the population would see the present circumstance as an occasion to receive their 'signatures' to a mysterious end.
-**Staruszek:** Mm... it seemed that 'subset of the population' are referred to as 'fans'.
+**Starszy:** Indeed, through Baoyu's jade...
+**Starszy:** ... we have witnessed this journey of yours from beginning to now.
+**Starszy:** What a priceless offering you have all been!
+**Starszy:** It was a wise decision to make Baoyu depart from this place.
+**Starszy:** We did not have a moment to feel even an inkling of tedium.
+**Starszy:** I find it quite exciting to see you all, those we had only peered through the jade... so up close and in person.
+**Starszy:** It is said that in recent years in the City, some subset of the population would see the present circumstance as an occasion to receive their 'signatures' to a mysterious end.
+**Starszy:** Mm... it seemed that 'subset of the population' are referred to as 'fans'.
 **Yi Sang:** What manner of insanity is this?
 **Yi Sang:** You have sought immortality so diligently, only to encase yourselves in this theater of fools where one does naught but leer at plays made up of the lives of others?
 **Yi Sang:** Eons of emptiness, filled with naught but struggle against tedium...
-**Staruszek:** I have found true enlightenment in this life of eons: that the most important part of life...
-**Staruszek:** ... is pleasure, all along!
-**Staruszek:** Every other emotion is fleeting and meaningless—we can no longer feel them.
-**Staruszek:** Death is finite, yet boredom is infinite.
+**Starszy:** I have found true enlightenment in this life of eons: that the most important part of life...
+**Starszy:** ... is pleasure, all along!
+**Starszy:** Every other emotion is fleeting and meaningless—we can no longer feel them.
+**Starszy:** Death is finite, yet boredom is infinite.
 **Jia Xichun** (*Jia Family*): Big... big bro...?
 Jia Xichun seemed to have regained consciousness. She calls out to Hong Lu in a faint, fading voice.
 **Jia Mu:** I see that you have come to.
@@ -5503,13 +5503,13 @@ The face holds an expression so benevolent that it appears almost... eerie.
 **Jia Mu:** One could spend their entire lifetime venerating and exalting his greatness—and they would still fall short of all the blessings he has bestowed upon us.
 **Jia Xichun:** …….
 **Jia Mu:** He has never graced your presence until now, little Baoyu.
-**Staruszek:** He is the one who has amassed the greatest quantity of deeds among us; know that his wisdom is without equal.
-**Staruszek:** The plan to manifest the precious jade of Daguanyuan was formulated by magnificence.
-**Staruszek:** Many, many years passed until the Family Hierarchs... both those who came before and after my reign... came to realize that what we needed was amusement.
-**Staruszek:** Oh, the commiserator of our pain! Our suffering from tedium and meaninglessness, this all-consuming emptiness!
-**Staruszek:** He has bestowed this royal palace with a peerless gem for us!
-**Staruszek:** That is the day Tiekan Temple became complete. A land of endless amusement and pleasure... a land where we needn't empty our thoughts any longer.
-**Staruszek:** Paradise on earth, is it not?
+**Starszy:** He is the one who has amassed the greatest quantity of deeds among us; know that his wisdom is without equal.
+**Starszy:** The plan to manifest the precious jade of Daguanyuan was formulated by magnificence.
+**Starszy:** Many, many years passed until the Family Hierarchs... both those who came before and after my reign... came to realize that what we needed was amusement.
+**Starszy:** Oh, the commiserator of our pain! Our suffering from tedium and meaninglessness, this all-consuming emptiness!
+**Starszy:** He has bestowed this royal palace with a peerless gem for us!
+**Starszy:** That is the day Tiekan Temple became complete. A land of endless amusement and pleasure... a land where we needn't empty our thoughts any longer.
+**Starszy:** Paradise on earth, is it not?
 **Ryōshū:** Revolting.
 **Ryōshū:** Revolting insects, scouring for morsels of satisfaction from peeping.
 **Yi Sang:** To sacrifice so many innocent lives for so little... All for these deficient forms of immortality...
@@ -5527,14 +5527,14 @@ The face holds an expression so benevolent that it appears almost... eerie.
 **Jia Mu:** Every Family Hierarch must find their own secret to immortality over the course of their reign to the day they abdicate the responsibility, as all Xianren have thus far.
 **Rodion:** ... What's up with this weird obsession, huh?
 **Rodion:** You've all carried the mantle of Hierarch. Each of you was the top dog of a whole Wing. You must’ve all lived lives with all the bells and whistles it has to offer, so how come you all ended up living hidden away like this in some dank basement?
-**Staruszek:** Insignificant worms destined to crawl their entire, miserable lives under our feet to their dying days, to depart this world having accomplished precisely nothing, shall not understand.
-**Staruszek:** That we refuse to return to the void of nonexistence, leaving behind all of our labors and accomplishments that has brought Hongyuan to its present glory!
-**Staruszek:** Were we to fall, so too shall Daguanyuan...
-**Staruszek:** ... and so too shall Hongyuan.
-**Staruszek:** How are we to leave Hongyuan behind, our own creation?!
-**Staruszek:** The life of a mere Hierarch, destined to peter out before it even reaches a century, is hardly enough time to truly lead.
-**Staruszek:** We existed at Hongyuan's incipience.
-**Staruszek:** Thus exist we shall, at the end of Hongyuan.
+**Starszy:** Insignificant worms destined to crawl their entire, miserable lives under our feet to their dying days, to depart this world having accomplished precisely nothing, shall not understand.
+**Starszy:** That we refuse to return to the void of nonexistence, leaving behind all of our labors and accomplishments that has brought Hongyuan to its present glory!
+**Starszy:** Were we to fall, so too shall Daguanyuan...
+**Starszy:** ... and so too shall Hongyuan.
+**Starszy:** How are we to leave Hongyuan behind, our own creation?!
+**Starszy:** The life of a mere Hierarch, destined to peter out before it even reaches a century, is hardly enough time to truly lead.
+**Starszy:** We existed at Hongyuan's incipience.
+**Starszy:** Thus exist we shall, at the end of Hongyuan.
 **Heathcliff:** Blimey, ask one question and you get the whole bloody chorus.
 **Jia Mu:** We have tarried overlong.
 **Jia Mu:** To accept the Anamnaworm of the ancestor is very much like the experience of being reborn.
@@ -5586,32 +5586,32 @@ Jia Mu slowly approaches Xichun.
 **Gubo:** My, my. Ha Yung, your friends certainly talk as though they're living in some dreamland. No wonder they are fellows of yours! Ha ha.
 **Jia Mu:** Foolish girl. The will of an individual is trivial in Daguanyuan.
 **Jia Mu:** Only by the acceptance of that truth shall you preserve your life. How dare you allow such insolence to guide your tongue?!
-**Staruszek:** Hoho, be not agitated. That child, Ishmael, is a rebel by nature. Such recalcitrance is best allowed to slide as a puerile resistance of an immature thing.
-**Staruszek:** What do children who have experienced less than half a century know to speak of wisdom?
-**Staruszek:** We have watched your journey from its incipience to now; thus we know you better than anyone.
-**Staruszek:** Their lives have been shaped by nothing but foolhardy, young, witless, and flawed choices.
-**Staruszek:** Yet from their foolish choices, we have found amusement... And by their foolish choices, was this journey they call 'adventure' made possible.
-**Staruszek:** Adventures are indeed luxuries of imbeciles; it was quite enthralling to watch as you made choices that we never would have made.
-**Staruszek:** We have watched as you battled your way here; thus, we know what you have come here for.
-**Staruszek:** Yet the answer is simple; you need only allow the Anamnaworm to enter Jia Xichun, help her assume the responsibility of the Hierarch, and all of this chaos, this adventure, shall be resolved! And we need only await our next amusement to begin!
-**Staruszek:** Jia Mu, it would be thoughtless of us to not bring up the day of the Kong family massacre when discussing our finest amusements.
+**Starszy:** Hoho, be not agitated. That child, Ishmael, is a rebel by nature. Such recalcitrance is best allowed to slide as a puerile resistance of an immature thing.
+**Starszy:** What do children who have experienced less than half a century know to speak of wisdom?
+**Starszy:** We have watched your journey from its incipience to now; thus we know you better than anyone.
+**Starszy:** Their lives have been shaped by nothing but foolhardy, young, witless, and flawed choices.
+**Starszy:** Yet from their foolish choices, we have found amusement... And by their foolish choices, was this journey they call 'adventure' made possible.
+**Starszy:** Adventures are indeed luxuries of imbeciles; it was quite enthralling to watch as you made choices that we never would have made.
+**Starszy:** We have watched as you battled your way here; thus, we know what you have come here for.
+**Starszy:** Yet the answer is simple; you need only allow the Anamnaworm to enter Jia Xichun, help her assume the responsibility of the Hierarch, and all of this chaos, this adventure, shall be resolved! And we need only await our next amusement to begin!
+**Starszy:** Jia Mu, it would be thoughtless of us to not bring up the day of the Kong family massacre when discussing our finest amusements.
 **Jia Mu:** You honor me, revered Xianren.
-**Staruszek:** Non-human beings of intelligence, birthed within the boundaries of the City... breeding... again and again...
-**Staruszek:** The newborns, torn and ripped to shreds by the Head, before being swept away.
-**Staruszek:** And the crème de la crème—our little witness, Baoyu's tears blurring his vision... and his most fascinating transformation from the day onward... we all experienced the heights of stimulation that day.
-**Staruszek:** You have done well, Jia Mu. What an effort that must have been.
-**Staruszek:** Now you may join us here in Tiekan Temple, join us in this eternal witnessing, to the last of your endless days!
-**Staruszek:** And do look forward to the new amusement that Jia Xichun shall bring us...
+**Starszy:** Non-human beings of intelligence, birthed within the boundaries of the City... breeding... again and again...
+**Starszy:** The newborns, torn and ripped to shreds by the Head, before being swept away.
+**Starszy:** And the crème de la crème—our little witness, Baoyu's tears blurring his vision... and his most fascinating transformation from the day onward... we all experienced the heights of stimulation that day.
+**Starszy:** You have done well, Jia Mu. What an effort that must have been.
+**Starszy:** Now you may join us here in Tiekan Temple, join us in this eternal witnessing, to the last of your endless days!
+**Starszy:** And do look forward to the new amusement that Jia Xichun shall bring us...
 **Jia Xichun:** …….
-**Staruszek:** Young and foolish adventurers, dearest companions of little Baoyu!
-**Staruszek:** Fulfill your purpose for having come here. Daguanyuan's survival hinges on the completion of the next Family Hierarch’s ascension.
+**Starszy:** Young and foolish adventurers, dearest companions of little Baoyu!
+**Starszy:** Fulfill your purpose for having come here. Daguanyuan's survival hinges on the completion of the next Family Hierarch’s ascension.
 They weren't wrong. Our purpose for coming here...
 ... was to quickly certify the next Family Hierarch, have her remove the outside forces that have invaded Daguanyuan, and prevent the conflagration of war.
 But...
-**Staruszek:** Their other purpose for visiting Hongyuan was to obtain an artifact called the Golden Bough.
-**Staruszek:** Aha! That nearly slipped my mind.
-**Staruszek:** They have gathered under one banner to find the artifacts known as the Golden Boughs, and are motivated solely to acquire them.
-**Staruszek:** Thus, show it to them. Show them the gift we have prepared.
+**Starszy:** Their other purpose for visiting Hongyuan was to obtain an artifact called the Golden Bough.
+**Starszy:** Aha! That nearly slipped my mind.
+**Starszy:** They have gathered under one banner to find the artifacts known as the Golden Boughs, and are motivated solely to acquire them.
+**Starszy:** Thus, show it to them. Show them the gift we have prepared.
 **Jia Mu:** Your wish is my command, venerable Xianren.
 **Dante:** …!
 What Jia Mu showed us was... the Golden Bough, shimmering in its familiar incandescence.
@@ -5641,13 +5641,13 @@ He stands still.
 **Gregor:** If Miss Xichun refuses to the end...
 **Gregor:** You're just gonna shove that worm into her ear, damned be the risk to her life...
 **Gregor:** ... and if she dies in the process, you'll just swap her out with someone else?
-**Staruszek:** That is why she must accept our exalted ancestor into herself with deferential welcome.
+**Starszy:** That is why she must accept our exalted ancestor into herself with deferential welcome.
 **Sinclair:** This whole… Family Hierarch war… the whole thing's a sham. It's all just a meaningless charade.
 **Sinclair:** Like the contrived condition that you have to find the answer to immortality and kick all of your siblings off some stupid competition to become the Family Hierarch.
 **Sinclair:** All of it, just for their filthy greed and this disgusting amusement…
-**Staruszek:** Allow us to impart a counsel for you, O orphaned child of tragic stupidity.
-**Staruszek:** What other method would there be, if not the Family Hierarch Evaluation, to determine if a prospective candidate is someone with enough wit to provide us amusement like this Jia Mu's destruction of the Kong family?
-**Staruszek:** Thus the Evaluation is no meaningless charade!
+**Starszy:** Allow us to impart a counsel for you, O orphaned child of tragic stupidity.
+**Starszy:** What other method would there be, if not the Family Hierarch Evaluation, to determine if a prospective candidate is someone with enough wit to provide us amusement like this Jia Mu's destruction of the Kong family?
+**Starszy:** Thus the Evaluation is no meaningless charade!
 **Hong Lu:** …….
 **Hong Lu:** I'm sorry, grandmother.
 **Hong Lu:** I can't take that Golden Bough.
@@ -5703,12 +5703,12 @@ As if on cue, Gubo, Jia Huan, and their subordinates began to assume a battle st
 **Jia Huan:** You're not the most pleasant bastard to be around, but... I must admit, you are certainly capable.
 **Gubo:** Hmph. It is no surprise that a layperson such as yourself fails to see through the vast mind of a scientist.
 **Gubo:** It really happened as my research deemed it would, did it not? The defensive field generated by this E.G.O is invincible.
-**Staruszek:** The lineage of Hierarchs must continue. The bequeathment of immortality must continue. The amusements of life must continue.
-**Staruszek:** This momentary lapse in judgment mustn't be allowed to shake Daguanyuan's status quo.
-**Staruszek:** You need only remain a gem, nothing more. Your only responsibility was to keep that jade clean, free of marring, to bring further glory to Daguanyuan...
-**Staruszek:** Jia Mu! Correct the foolishly lost child's wanderings! Return him to the rightful road!
-**Staruszek:** Why does the gem, the child who must witness nothing but the greatest luxuries at the apex of the world, endeavor to become a worthless stone again?
-**Staruszek:** Now ensure that the child, the beneficiary of our love and care, may fulfill his duty and purpose for existence.
+**Starszy:** The lineage of Hierarchs must continue. The bequeathment of immortality must continue. The amusements of life must continue.
+**Starszy:** This momentary lapse in judgment mustn't be allowed to shake Daguanyuan's status quo.
+**Starszy:** You need only remain a gem, nothing more. Your only responsibility was to keep that jade clean, free of marring, to bring further glory to Daguanyuan...
+**Starszy:** Jia Mu! Correct the foolishly lost child's wanderings! Return him to the rightful road!
+**Starszy:** Why does the gem, the child who must witness nothing but the greatest luxuries at the apex of the world, endeavor to become a worthless stone again?
+**Starszy:** Now ensure that the child, the beneficiary of our love and care, may fulfill his duty and purpose for existence.
 **Jia Mu:** What a tragic turn of events.
 **Jia Mu:** I meant to bestow you the Golden Bough, forsaking one of the paths to immortality that I had acquired...
 **Jia Mu:** ... yet you would rather pursue the pointless, fleeting charade? Against your own grandmother?

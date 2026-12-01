@@ -13,10 +13,9 @@
       "origin": "ai"
     },
     "dataList[id=144801].name": {
-      "pl": "Taśma Zmiatającego Łowcy [推刷巾]",
+      "pl": "Opaska obławy",
       "kr_sha256": "7f0596770642839a1dda0715a10b19c16b8421005c28ea93aeb811122417239a",
-      "en_sha256": "ef781b4f7d17aa7f325927ebe6bc1174857fba9b35cb67d0d56712b21d5c2340",
-      "origin": "ai"
+      "en_sha256": "ef781b4f7d17aa7f325927ebe6bc1174857fba9b35cb67d0d56712b21d5c2340"
     },
     "dataList[id=144802].desc": {
       "pl": "po wygranej w Starciu zyskuje 2 [Breath] za każdy Licznik [ScratchesHurt] celu",
@@ -25,10 +24,9 @@
       "origin": "ai"
     },
     "dataList[id=144802].name": {
-      "pl": "Tropienie Śladów",
+      "pl": "Tropienie śladów",
       "kr_sha256": "f56e0f4d4ce438c8cd806351960f9ea1c78f9a9e67cbeff2169802ff7e834146",
-      "en_sha256": "cb4b48c6c003f2212f56bc83fec09a520dc402bee1fe409594c5f1954ec524d6",
-      "origin": "ai"
+      "en_sha256": "cb4b48c6c003f2212f56bc83fec09a520dc402bee1fe409594c5f1954ec524d6"
     },
     "dataList[id=144803].desc": {
       "pl": "przy trafieniu, jeżeli cel wpada w Przełamanie, nakłada 2 [Binding] w następnej turze (1 raz na turę)",
@@ -37,10 +35,9 @@
       "origin": "ai"
     },
     "dataList[id=144803].name": {
-      "pl": "Zarzucenie Więzów Ohra",
+      "pl": "Zarzucenie powrozu",
       "kr_sha256": "d629db371ee4a6197446173df1b8054153bd3dd2c4d18a91930578fd95055c44",
-      "en_sha256": "34c6410bcbdc08a1347479e4a42ca250c425890ddaaac96bedd426d2abc452fb",
-      "origin": "ai"
+      "en_sha256": "34c6410bcbdc08a1347479e4a42ca250c425890ddaaac96bedd426d2abc452fb"
     },
     "dataList[id=144804].desc": {
       "pl": "jeżeli jednostka nałożyła [TiedRope] na cel, zyskuje [TiedWithRope]",
@@ -55,10 +52,9 @@
       "origin": "ai"
     },
     "dataList[id=144804].name": {
-      "pl": "Ch'unokkun",
+      "pl": "Łowca zbiegów",
       "kr_sha256": "947bd730ee3d4fa02d323f152e7325ce9b0814e31b38d3d42e15bcd0a5aa2bc8",
-      "en_sha256": "c85bc164becb49d4de9c4bbd46e66c674dd145acc9e7d57d1748e4a7b31ca557",
-      "origin": "ai"
+      "en_sha256": "c85bc164becb49d4de9c4bbd46e66c674dd145acc9e7d57d1748e4a7b31ca557"
     },
     "dataList[id=144805].desc": {
       "pl": "zyskuje [SlaveHunersPower] na czas tej walki",
@@ -67,10 +63,9 @@
       "origin": "ai"
     },
     "dataList[id=144805].name": {
-      "pl": "Wykonanie Rozkazów",
+      "pl": "Wykonanie rozkazów",
       "kr_sha256": "a5ea7670e54e0844b03ecb81c4277a47df416162c3af7a120add75b4f7ae3f15",
-      "en_sha256": "923493ee0047ea3096b5d2bddb407a188f4159c42f96d04dda83b6fe3ebf17c0",
-      "origin": "ai"
+      "en_sha256": "923493ee0047ea3096b5d2bddb407a188f4159c42f96d04dda83b6fe3ebf17c0"
     },
     "dataList[id=145001].desc": {
       "pl": "Początek walki: zyskuje 5 [ChoiSwordsmanship]\n\n<color=#ff6000><mark color=#ff000040><b><u>co 3 tury zmienia Formę Bojową Ojczyzny</u></b></mark></color>\n\nna koniec tury, jeżeli jednostka ma Tarczę, zyskuje 5 [Breath] i +2 Licznika [Breath] w następnej turze\n\nprzy spełnieniu poniższych warunków używa wzorca zawierającego Umiejętność „Bow of the Homeland - Arrowloose”\n- po przegraniu wszystkich Starć przez 2 tury z rzędu (Ataki Jednostronne nie są sprawdzane)\n- w turze następującej po turze spędzonej w Przełamaniu\n- przy Niskim Morale albo w Panice",
@@ -85,10 +80,9 @@
       "origin": "ai"
     },
     "dataList[id=145001].name": {
-      "pl": "Ojczysta szermierka [Sal] - Wielki hwando",
+      "pl": "Ojczysta szermierka [Sal] - Wielka szabla",
       "kr_sha256": "056e512d47fd9b02d225efb93f952008afd19456800c395324cd8df3aa30ad7c",
-      "en_sha256": "e3e7b3e414ec2268b2d174d2c0f6c565df289c7e982cec40add05da92944d20f",
-      "origin": "ai"
+      "en_sha256": "e3e7b3e414ec2268b2d174d2c0f6c565df289c7e982cec40add05da92944d20f"
     },
     "dataList[id=145002].desc": {
       "pl": "otrzymuje o 30% mniej obrażeń od [Combustion], [Laceration], [Vibration], [Burst] i [Sinking] (zaokrąglane w dół)\n\nkorzysta z efektu [PanicChangeLock]; jeżeli na koniec tury jednostka jest w Panice, SP wraca do 45\n\nprzy pierwszym pojawieniu się w walce zyskuje 5 [ChoiSwordsmanshipShield]\n\n<color=#ff6000><mark color=#ff000040><b><u>po wygaśnięciu [ChoiSwordsmanshipShield] kończy walkę</u></b></mark></color>",
@@ -105,8 +99,7 @@
     "dataList[id=145002].name": {
       "pl": "Brygantyna dujeong [Sal] - Żelazny mur",
       "kr_sha256": "acbc9b8541b51bd88cae29c4f7ea1b3c9697ff19584042774958a293ee94cfc8",
-      "en_sha256": "c18ec579c64f645a97753fc10d2e4d37909629aef03c44bfe12d0ae18981e1a4",
-      "origin": "ai"
+      "en_sha256": "c18ec579c64f645a97753fc10d2e4d37909629aef03c44bfe12d0ae18981e1a4"
     },
     "dataList[id=145003].desc": {
       "pl": "po wygranej w Starciu nakłada +2 Licznika [Breath] (2 razy na turę)\n\njeżeli Siła [Laceration] celu trafionego Umiejętnością jednostki jest niższa niż 5, na koniec Ataku nakłada 1 [Laceration] i +2 Licznika [Laceration] (1 raz na Umiejętność, 2 razy na turę, priorytet: główny cel)",
@@ -123,8 +116,7 @@
     "dataList[id=145003].name": {
       "pl": "Szlifowanie sztuk walki",
       "kr_sha256": "ec5779a0d828089be2b847b3afb473f70f98178db483d3375f80c113b6064bb9",
-      "en_sha256": "1b6e790e35ac939fdfc77e38dfe58f45cdc1ac3ba041e3bd66573c06029114f1",
-      "origin": "ai"
+      "en_sha256": "1b6e790e35ac939fdfc77e38dfe58f45cdc1ac3ba041e3bd66573c06029114f1"
     },
     "dataList[id=145004].desc": {
       "pl": "po przegranej w Starciu zyskuje 1 [RegretSCorp] (1 raz na turę)",
@@ -135,8 +127,7 @@
     "dataList[id=145004].name": {
       "pl": "Rozsadzające głowę wspomnienie",
       "kr_sha256": "a67f56db35c211bd29b4e1a6526398671738f7b9b6c1d83216377e5fc0f8c2cf",
-      "en_sha256": "97903d57dc6ac6fd13a0c710ca5663cf3784556258c43d09d8f17d83f303cf03",
-      "origin": "ai"
+      "en_sha256": "97903d57dc6ac6fd13a0c710ca5663cf3784556258c43d09d8f17d83f303cf03"
     },
     "dataList[id=145005].desc": {
       "pl": "zadaje i otrzymuje +20% obrażeń przy trafieniu krytycznym w starciu z Kimem w Bambusowym Kapeluszu",
@@ -151,10 +142,9 @@
       "origin": "ai"
     },
     "dataList[id=145005].name": {
-      "pl": "Oddam Ciało",
+      "pl": "Poświęcić ciało",
       "kr_sha256": "d944fcaef320d3d7fe1dff98413f36a7bc465c43fdebcb234ed1718cbbdb2034",
-      "en_sha256": "880b673d55bd2fb9e2ee3b4ad59e152f564c0d214c001f360a94871c7cf654b0",
-      "origin": "ai"
+      "en_sha256": "880b673d55bd2fb9e2ee3b4ad59e152f564c0d214c001f360a94871c7cf654b0"
     },
     "dataList[id=145006].desc": {
       "pl": "przy pojawieniu się w walce zyskuje 3 [PhotoTransitionChoi]\n\n<color=#ff6000><mark color=#ff000040><b><u>na Początku tury, jeżeli Licznik [PhotoTransitionChoi] wynosi 0, wycofuje się, a mapa ulega zmianie</u></b></mark></color>\n\nprzy powrocie na pole walki zyskuje albo traci [ChoiSwordsmanship] zależnie od bieżącej Formy Bojowej Ojczyzny\n- w [ChoiSwordsmanshipOne]: zyskuje Liczniki\n- w [ChoiSwordsmanshipMany]: traci Liczniki",
@@ -165,8 +155,7 @@
     "dataList[id=145006].name": {
       "pl": "Wywołane wspomnienia",
       "kr_sha256": "8480cf96fd019c784520535cd67ac94e2c378eaef17568843a3e2a84ba8ffe8e",
-      "en_sha256": "1565fb2a3e70ebf752e8ce1fd806b89b0c330fe82c541f29dba84192fb274594",
-      "origin": "ai"
+      "en_sha256": "1565fb2a3e70ebf752e8ce1fd806b89b0c330fe82c541f29dba84192fb274594"
     },
     "dataList[id=145007].desc": {
       "pl": "na Początku tury stosowane są następujące efekty:\n- w [ChoiSwordsmanshipOne], jeżeli Licznik [ChoiSwordsmanship] jest niższy niż 5, zyskuje (5 - Licznik [ChoiSwordsmanship]) <color=#ff6000><mark color=#ff000040><b><u>[Vulnerable]</u></b></mark></color>\n- w [ChoiSwordsmanshipMany], jeżeli Licznik [ChoiSwordsmanship] przekracza 5, zyskuje <color=#ff6000><mark color=#ff000040><b><u>[Vulnerable]</u></b></mark></color> równe nadmiarowi Licznika [ChoiSwordsmanship] ponad 5",
@@ -177,8 +166,7 @@
     "dataList[id=145007].name": {
       "pl": "Rozbieżne wspomnienia",
       "kr_sha256": "7a457614ea9d3c29b1faf2ecbe843241af0ec4534cb9ef8fa1713d373ae3e01a",
-      "en_sha256": "03f555f668918a353cb766487704d4b3eb842fb3710b570af463e4de25a82a17",
-      "origin": "ai"
+      "en_sha256": "03f555f668918a353cb766487704d4b3eb842fb3710b570af463e4de25a82a17"
     },
     "dataList[id=145101].desc": {
       "pl": "Początek walki: zyskuje 5 [ChoiSwordsmanship]\n\nco 3 tury zmienia Formę Bojową Ojczyzny\n\nprzy trafieniu Umiejętnością Cięcia zyskuje 1 Siły [Breath] (1 raz na Umiejętność)\n\nprzy spełnieniu poniższych warunków używa wzorca zawierającego Umiejętność „Bow of the Homeland - Arrowloose”\n- po przegraniu wszystkich Starć przez 2 tury z rzędu (Ataki Jednostronne nie są sprawdzane)\n- w turze po Przełamaniu\n- przy Niskim Morale albo w Panice\n\nna Początku tury, jeżeli Licznik [ChoiSwordsmanship] jednostki osiąga minimum albo maksimum, używa potężnej Umiejętności\njeżeli w poprzedniej turze użyto Umiejętności „Bow of the Homeland - Arrowloose”, używa potężnej Umiejętności niezależnie od Licznika [ChoiSwordsmanship]\nprzy HP równym 55% lub mniej używa potężnej Umiejętności niezależnie od Licznika [ChoiSwordsmanship]",
@@ -195,8 +183,7 @@
     "dataList[id=145101].name": {
       "pl": "Ojczysta szermierka [Sal] - Oddzielić ciało od ciała",
       "kr_sha256": "a432cd4978c895450552c5d3067275f21d23b8bc34ef9e3ad1862c0baa56b99a",
-      "en_sha256": "e5d1d1a9c2e983d2f1c34fd75643b8c81adacd2a04ea98b9648d03aa84fa9e09",
-      "origin": "ai"
+      "en_sha256": "e5d1d1a9c2e983d2f1c34fd75643b8c81adacd2a04ea98b9648d03aa84fa9e09"
     },
     "dataList[id=145104].desc": {
       "pl": "<color=#ff6000><mark color=#ff000040><b><u>na Początku tury zyskuje albo traci 2 Liczniki [ChoiSwordsmanship] zależnie od Formy Bojowej Ojczyzny (nie uruchamia się w pierwszej turze walki)</u></b></mark></color>\n- w [ChoiSwordsmanshipOne]: zyskuje Liczniki\n- w [ChoiSwordsmanshipMany]: traci Liczniki\n\nw turze, w której jednostka wyposażyła Umiejętności Zazdrości, nie podlega efektom korekty Licznika [ChoiSwordsmanship] i <color=#ff6000><mark color=#ff000040><b><u>resetuje Licznik [ChoiSwordsmanship] do 5 w następnej turze</u></b></mark></color>",
@@ -207,8 +194,7 @@
     "dataList[id=145104].name": {
       "pl": "Ojczysta szermierka [Sal] - Zmiana postawy",
       "kr_sha256": "ef35d1c684900c7abbc62d22cb695f2c86268e4dbaa1e584c7ba4f4a075dabf4",
-      "en_sha256": "bd92114538c1b968ce8b227a58e164d09fff5af0ff9a59eaebb0fb5761804ff2",
-      "origin": "ai"
+      "en_sha256": "bd92114538c1b968ce8b227a58e164d09fff5af0ff9a59eaebb0fb5761804ff2"
     },
     "dataList[id=145105].desc": {
       "pl": "otrzymuje o 30% mniej obrażeń od [Combustion], [Laceration], [Vibration], [Burst] i [Sinking] (zaokrąglane w dół)\n\nkorzysta z efektu [PanicChangeLock]; jeżeli na koniec tury jednostka jest w Panice, SP wraca do 45\n\nna Początku tury stosowane są następujące efekty:\n\n- w [ChoiSwordsmanshipOne], jeżeli Licznik [ChoiSwordsmanship] jest niższy niż 5, zyskuje (5 - Licznik [ChoiSwordsmanship]) <color=#ff6000><mark color=#ff000040><b><u>[Vulnerable]</u></b></mark></color>\n\n- w [ChoiSwordsmanshipMany], jeżeli Licznik [ChoiSwordsmanship] przekracza 5, zyskuje <color=#ff6000><mark color=#ff000040><b><u>[Vulnerable]</u></b></mark></color> równe nadmiarowi Licznika [ChoiSwordsmanship] ponad 5",
@@ -225,8 +211,7 @@
     "dataList[id=145105].name": {
       "pl": "Brygantyna dujeong [Sal] - Wielka góra",
       "kr_sha256": "6bcbfdc1e1a1581d610832e2b3c76f4e953dfe9972ed3e05b70705e94551dd1d",
-      "en_sha256": "4fd127913d6a61608e908e25d889d7f32b8de067983865e76fe8e4ff806244b0",
-      "origin": "ai"
+      "en_sha256": "4fd127913d6a61608e908e25d889d7f32b8de067983865e76fe8e4ff806244b0"
     },
     "dataList[id=145201].desc": {
       "pl": "jeżeli jednostka nałożyła [TakePicture] na wroga, przywraca 10 SP",
@@ -235,10 +220,9 @@
       "origin": "ai"
     },
     "dataList[id=145201].name": {
-      "pl": "Uporządkowane Informacje",
+      "pl": "Uporządkowane informacje",
       "kr_sha256": "76034f65811e46fdb2244ae599aa8b64043c6f2e006719a9d79c2071fec3e0ab",
-      "en_sha256": "99b3c2e3ff465cc294473ab611bf9ff81767418e9f80947ce21a1e7a9f840e12",
-      "origin": "ai"
+      "en_sha256": "99b3c2e3ff465cc294473ab611bf9ff81767418e9f80947ce21a1e7a9f840e12"
     },
     "dataList[id=145202].desc": {
       "pl": "przy uruchomieniu [VibrationExplosion] na wrogu podnosi Próg Przełamania celu o Licznik [LensmanNail]",
@@ -247,10 +231,9 @@
       "origin": "ai"
     },
     "dataList[id=145202].name": {
-      "pl": "Mocne Przybicie",
+      "pl": "Solidne wbijanie gwoździ",
       "kr_sha256": "7e74170bd171b6f7d63243f5ecc9d9e2d31fac503014fbaa01bf14fea247ad65",
-      "en_sha256": "20837d50405c6ddf8dac663c5be81dbeaf8df27cb0858061636b60e97c2d0667",
-      "origin": "ai"
+      "en_sha256": "20837d50405c6ddf8dac663c5be81dbeaf8df27cb0858061636b60e97c2d0667"
     },
     "dataList[id=145204].desc": {
       "pl": "zyskuje [LensmanPower] na czas tej walki",
@@ -259,10 +242,9 @@
       "origin": "ai"
     },
     "dataList[id=145204].name": {
-      "pl": "Wykonanie Rozkazów",
+      "pl": "Wykonanie rozkazów",
       "kr_sha256": "a5ea7670e54e0844b03ecb81c4277a47df416162c3af7a120add75b4f7ae3f15",
-      "en_sha256": "923493ee0047ea3096b5d2bddb407a188f4159c42f96d04dda83b6fe3ebf17c0",
-      "origin": "ai"
+      "en_sha256": "923493ee0047ea3096b5d2bddb407a188f4159c42f96d04dda83b6fe3ebf17c0"
     },
     "dataList[id=146001].desc": {
       "pl": "ta jednostka nie może zostać pokonana i otrzymuje wyłącznie obrażenia od Umiejętności atakujących ją jako cel główny; inne obrażenia jej nie szkodzą\n\nSzybkość zostaje ustalona na 1\n\nna Początku tury po pojawieniu się w walce zyskuje 3 [PhotoTransitionChoiCamera]\n\n<color=#ff6000><mark color=#ff000040><b><u>jeżeli HP jednostki osiąga 1 albo Licznik [PhotoTransitionChoiCamera] spada do 0 na Początku tury</u></b></mark></color>, stosowane są następujące efekty:\n- usuwa siebie i N Corp. Class 2 Staff z walki\n- przywraca Im Gyeong-eop do walki\n- przenosi walkę do innej lokalizacji",
@@ -273,8 +255,7 @@
     "dataList[id=146001].name": {
       "pl": "Zniekształcenie miejsca: Ciemnia",
       "kr_sha256": "01744b367bdf2ccb1cb3675af0c4e8c6e5b769364345408b60038be022cd1c22",
-      "en_sha256": "97b7fc8a8f4684d7d41bd03f435c961d64f347e316a2d7c3c340f6ec57bfeb0f",
-      "origin": "ai"
+      "en_sha256": "97b7fc8a8f4684d7d41bd03f435c961d64f347e316a2d7c3c340f6ec57bfeb0f"
     },
     "dataList[id=146002].desc": {
       "pl": "Początek walki: jeżeli pole bitwy wróciło w tej turze z korporacji S do korporacji N, wszystkie Grzeszniki przywracają 15 SP",
@@ -283,10 +264,9 @@
       "origin": "ai"
     },
     "dataList[id=146002].name": {
-      "pl": "Od Wspomnienia do Zapisu",
+      "pl": "Od wspomnienia do zapisu",
       "kr_sha256": "a1bb3ed2b9437d6880ae5c09ad8f409bb349fc63c37244a07688c953c149c0d9",
-      "en_sha256": "a5c7423bc8976b4704ff5f8085b93dae540b8051d2a62698973dc3b4ce4a3f19",
-      "origin": "ai"
+      "en_sha256": "a5c7423bc8976b4704ff5f8085b93dae540b8051d2a62698973dc3b4ce4a3f19"
     },
     "dataList[id=146101].desc": {
       "pl": "przy śmierci daje +1 zasób E.G.O Afinności, której ma najmniej",
@@ -297,8 +277,7 @@
     "dataList[id=146101].name": {
       "pl": "Rozwiewające się wspomnienia",
       "kr_sha256": "1051edaf4f7cec42938951ade3a06dbf057ed27aa31f94ab0f4643cda4d39b17",
-      "en_sha256": "8562e3e3273ef8bcd2c3201df9059ca5c2d9a33e1ed7620d54295c2d05bed975",
-      "origin": "ai"
+      "en_sha256": "8562e3e3273ef8bcd2c3201df9059ca5c2d9a33e1ed7620d54295c2d05bed975"
     },
     "dataList[id=146101].summary": {
       "pl": "daje zasób E.G.O przy śmierci",

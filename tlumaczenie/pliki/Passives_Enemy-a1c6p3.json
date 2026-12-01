@@ -7,10 +7,9 @@
       "origin": "ai"
     },
     "dataList[id=817001].name": {
-      "pl": "…ość",
+      "pl": "…niższości",
       "kr_sha256": "2a0c641c3402c0c88c491749bdf1b1b9401022c03b8fa5ea38bd70ad077be389",
-      "en_sha256": "a79901896bba7ee8c883ac54dd22ea253d6c5b99c77887bf3fa61ada2bf9906e",
-      "origin": "ai"
+      "en_sha256": "a79901896bba7ee8c883ac54dd22ea253d6c5b99c77887bf3fa61ada2bf9906e"
     },
     "dataList[id=817002].desc": {
       "pl": "po pierwszym dojściu do siebie z Przełamania, po wygranej w Starciu zadaje przy trafieniu dodatkowe obrażenia Gniewu równe 10% zadanych obrażeń.",
@@ -19,10 +18,9 @@
       "origin": "ai"
     },
     "dataList[id=817002].name": {
-      "pl": "Kie…",
+      "pl": "Ukie…",
       "kr_sha256": "b658296256ee20745626c50f89a4745abd3c12fb6b0942cac45db394ed44b86f",
-      "en_sha256": "87139383f3bddb41072ed53e9155111bef0af092b033fbbfd60ac50350a7d23e",
-      "origin": "ai"
+      "en_sha256": "87139383f3bddb41072ed53e9155111bef0af092b033fbbfd60ac50350a7d23e"
     },
     "dataList[id=817003].desc": {
       "pl": "przy pokonaniu wroga przywraca 200 HP Korpusowi i Części.\nzyskuje 1 [Agility], 3 [DefenseUp] i 2 [AttackUp] w następnej turze.",
@@ -31,10 +29,9 @@
       "origin": "ai"
     },
     "dataList[id=817003].name": {
-      "pl": "Dra…",
+      "pl": "Poże…",
       "kr_sha256": "1811e98d726ae8815dadc49fecda857202be3fb864428b053f1a1fea310e9f5c",
-      "en_sha256": "c50101d88b331596db87719c6456bb6a003adf34e8879455a770255d443d6019",
-      "origin": "ai"
+      "en_sha256": "c50101d88b331596db87719c6456bb6a003adf34e8879455a770255d443d6019"
     },
     "dataList[id=817004].desc": {
       "pl": "priorytet: cele z [AaCfPbBe]",
@@ -43,10 +40,9 @@
       "origin": "ai"
     },
     "dataList[id=817004].name": {
-      "pl": "…ny",
+      "pl": "…czenie",
       "kr_sha256": "7024d7553ec9a9a30f5000aeb55843445a250bbd84883cbef7aad9df94986abb",
-      "en_sha256": "cdeba6afe3b501ac1e247da5f48f82e0f834e49e9530633fdb9ed7866addbd61",
-      "origin": "ai"
+      "en_sha256": "cdeba6afe3b501ac1e247da5f48f82e0f834e49e9530633fdb9ed7866addbd61"
     },
     "dataList[id=9013601].desc": {
       "pl": "Koniec tury: jeżeli przechodzi w Przełamanie, dochodzi do siebie i przywraca 20 SP. Zyskuje 1 Wzrost Poziomu Ataku w następnej turze. (maks. 1)",
@@ -55,10 +51,9 @@
       "origin": "ai"
     },
     "dataList[id=9013601].name": {
-      "pl": "…ty…",
+      "pl": "Porządnie…",
       "kr_sha256": "cebc64ca3022a68ef24b67be0b005844ac03acad573153bafb02c75129bb5724",
-      "en_sha256": "4ec42087af4ac0cb1fde0a268411971da5e15ee0c65aa2020bd9e2e3b9bd24ea",
-      "origin": "ai"
+      "en_sha256": "4ec42087af4ac0cb1fde0a268411971da5e15ee0c65aa2020bd9e2e3b9bd24ea"
     },
     "dataList[id=9013602].desc": {
       "pl": "Koniec tury: jeżeli dochodzi do siebie z Paniki, zyskuje 1 Wzrost Mocy Ataku w następnej turze",
@@ -67,10 +62,9 @@
       "origin": "ai"
     },
     "dataList[id=9013602].name": {
-      "pl": "Yo...",
+      "pl": "Prze…",
       "kr_sha256": "55ebc906dc8935b04016360fdb4f7268f2d06fe22d269738d855a67b14fbec27",
-      "en_sha256": "54ac8c7027b8ae1be8c515afb0f9830738094e405bb57ee70ea3bf36b18389a3",
-      "origin": "ai"
+      "en_sha256": "54ac8c7027b8ae1be8c515afb0f9830738094e405bb57ee70ea3bf36b18389a3"
     },
     "dataList[id=9013603].desc": {
       "pl": "jeżeli Szybkość tej jednostki jest wyższa niż Szybkość celu, Moc Starcia +2",
@@ -79,10 +73,9 @@
       "origin": "ai"
     },
     "dataList[id=9013603].name": {
-      "pl": "łup…",
+      "pl": "…czelny…",
       "kr_sha256": "14e4789b71a2bdf848977ff2888ad0b6e70f8cec32ab702db8a906c582d7ef0e",
-      "en_sha256": "19d76b207907040fadd83d616651f8729291f64e53ff2d70b14d7ef80a534f79",
-      "origin": "ai"
+      "en_sha256": "19d76b207907040fadd83d616651f8729291f64e53ff2d70b14d7ef80a534f79"
     },
     "dataList[id=9013604].desc": {
       "pl": "przywraca 10 SP, gdy wszystkie Monety Umiejętności ataku trafią Awersami",
@@ -91,10 +84,9 @@
       "origin": "ai"
     },
     "dataList[id=9013604].name": {
-      "pl": "ło…!",
+      "pl": "G…",
       "kr_sha256": "69fb09318768d81c89b67516161a5d1f4cb402a0167e53ece0f36639667a353b",
-      "en_sha256": "d9939715c2e156df61743cc39c84f77b772132f2585ede2a2dd5d38b4400de2a",
-      "origin": "ai"
+      "en_sha256": "d9939715c2e156df61743cc39c84f77b772132f2585ede2a2dd5d38b4400de2a"
     },
     "dataList[id=9013606].desc": {
       "pl": "podczas Starcia: Moc Starcia -1 i otrzymuje 10 obrażeń HP (te obrażenia nie doprowadzą HP do 0)",
@@ -103,10 +95,9 @@
       "origin": "ai"
     },
     "dataList[id=9013606].name": {
-      "pl": "Zagr…",
+      "pl": "Zagro…",
       "kr_sha256": "36bd8c7dd2e83fa1e8e564c653afb182a16c1d8f21b014eb1a08ea85425f5e9d",
-      "en_sha256": "6a7c031a41bf44630289cbd937076a2b399a62d60f3eb0cb56cbc413a70a0250",
-      "origin": "ai"
+      "en_sha256": "6a7c031a41bf44630289cbd937076a2b399a62d60f3eb0cb56cbc413a70a0250"
     },
     "dataList[id=9013607].desc": {
       "pl": "po przegranej w Starciu zyskuje 3 Wzrost Poziomu Ataku. (1 raz na turę)",
@@ -115,10 +106,9 @@
       "origin": "ai"
     },
     "dataList[id=9013607].name": {
-      "pl": "Prz… …nik",
+      "pl": "Oka…ja",
       "kr_sha256": "6555f08ec2cde26882a729c15a876e5c1cb2d0c03ea38aac2ceff8deb90c3295",
-      "en_sha256": "36526eca7e4f55481cfd5c76990fa8bbe93e38fa8c241e7aaff83e836ea77810",
-      "origin": "ai"
+      "en_sha256": "36526eca7e4f55481cfd5c76990fa8bbe93e38fa8c241e7aaff83e836ea77810"
     },
     "dataList[id=9013701].desc": {
       "pl": "Koniec tury: jeżeli SP tej jednostki wynosi -10 lub mniej, zyskuje 3 Wzrost Poziomu Ataku w następnej turze.",
@@ -127,10 +117,9 @@
       "origin": "ai"
     },
     "dataList[id=9013701].name": {
-      "pl": "Wzm… …nie",
+      "pl": "Augm… …fizyczne",
       "kr_sha256": "4230734c9414cab766b21a6041ef85b4235f65b7e340bed6a6db9b2ed120bb6d",
-      "en_sha256": "a4d70944a17470c439d424d8c685403b1df857abf49414b2f40b02e547dc3c8b",
-      "origin": "ai"
+      "en_sha256": "a4d70944a17470c439d424d8c685403b1df857abf49414b2f40b02e547dc3c8b"
     },
     "dataList[id=9013801].desc": {
       "pl": "przy użyciu Umiejętności ataku, jeżeli HP celu wynosi 70 lub mniej, Moc Bazowa +1 i zadaje +20% obrażeń",
@@ -139,10 +128,9 @@
       "origin": "ai"
     },
     "dataList[id=9013801].name": {
-      "pl": "Ogi…",
+      "pl": "Po…",
       "kr_sha256": "99e973ba8cd808dea681cafa1734edd78da524831a1f835bb7a532ed9dfac309",
-      "en_sha256": "b59f70e47d7dbbd77a7be621338588ab251f70c176deb7aa16891389529da331",
-      "origin": "ai"
+      "en_sha256": "b59f70e47d7dbbd77a7be621338588ab251f70c176deb7aa16891389529da331"
     },
     "dataList[id=9013802].desc": {
       "pl": "przy użyciu Umiejętności, jeżeli Szybkość tej jednostki jest wyższa niż Szybkość celu, Moc Starcia +2 i zadaje +20% obrażeń",
@@ -151,10 +139,9 @@
       "origin": "ai"
     },
     "dataList[id=9013802].name": {
-      "pl": "…anie",
+      "pl": "…ganianie",
       "kr_sha256": "cdae34fd08ff8c36f19390eea92ac08683450734b370d34ce1a149f6c45668a7",
-      "en_sha256": "1259d3c4c02bcbb6febf83fab06e0d3f9c787895ef1764fcbf142271d6b62782",
-      "origin": "ai"
+      "en_sha256": "1259d3c4c02bcbb6febf83fab06e0d3f9c787895ef1764fcbf142271d6b62782"
     },
     "dataList[id=9013804].desc": {
       "pl": "przywraca 10 SP, gdy wszystkie Monety Umiejętności ataku trafią Awersami",
@@ -163,10 +150,9 @@
       "origin": "ai"
     },
     "dataList[id=9013804].name": {
-      "pl": "Do…",
+      "pl": "Twa…",
       "kr_sha256": "51130322f206b20667b1f039940ef846861b3e57cd5ee2ad29504090af788d12",
-      "en_sha256": "bda2e9d76c0ca3cf57922b65672c4dcff2d64ee7fecb20dd6059f8c22a2da787",
-      "origin": "ai"
+      "en_sha256": "bda2e9d76c0ca3cf57922b65672c4dcff2d64ee7fecb20dd6059f8c22a2da787"
     }
   }
 }

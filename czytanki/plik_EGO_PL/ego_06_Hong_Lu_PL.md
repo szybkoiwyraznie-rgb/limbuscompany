@@ -17,7 +17,7 @@
 | Kraina Złudzeń        | Podstawowe E.G.O Hong Lu      |
 | Różowe Pożądanie      | Wyłączny Sprzęt E.G.O Hong Lu |
 | Rozdzieracz Wymiarów  | Wyłączny Sprzęt E.G.O Hong Lu |
-| Oranżada              | Wyłączny Sprzęt E.G.O Hong Lu |
+| Soda                  | Wyłączny Sprzęt E.G.O Hong Lu |
 | Wrząca Korozja        | Wyłączny Sprzęt E.G.O Hong Lu |
 | Głuche Zawodzenie     | Wyłączny Sprzęt E.G.O Hong Lu |
 | Pętla                 | Wyłączny Sprzęt E.G.O Hong Lu |
@@ -150,11 +150,11 @@ Atakuje cel z najwyższym aktualnym HP
 zużywa 10 Licznika [Ładowanie], nakładając +2 więcej [Wrażliwość] i Szczelin Wymiarowych przy trafieniu tą Umiejętnością  
 Moneta 1: [Przy Trafieniu] nakłada 1 [Wrażliwość] i 4 Szczelin Wymiarowych
 
-### Oranżada
+### Soda
 
 *Wyłączny Sprzęt E.G.O Hong Lu*
 
-#### Przebudzenie: Oranżada
+#### Przebudzenie: Soda
 
 | Ulepszenie | Grzech   | Typ | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | -------- | --- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -173,7 +173,7 @@ Moneta 1: [Koniec Ataku Krytycznego] leczy 1 sojusznika z najniższym aktualnym 
 Moneta 1: [Koniec Ataku Rewersem] odzyskuje 15 SP dla 2 sojuszników z najniższym SP  
 Moneta 1: [Koniec Ataku Krytycznego] leczy 1 sojusznika z najniższym aktualnym procentem HP po 8 HP; odzyskuje 8 SP dla 1 sojusznika z najniższym SP
 
-#### Erozja: Oranżada
+#### Erozja: Soda
 
 | Ulepszenie | Grzech   | Typ | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | -------- | --- | ---------: | ---------: | -----: | -----------: | ---: |

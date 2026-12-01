@@ -13,10 +13,9 @@
       "origin": "ai"
     },
     "dataList[id=1010501].levelList[level=1].name": {
-      "pl": "Zachowaj Spokój",
+      "pl": "Spokojnie",
       "kr_sha256": "6442f130b28848a9bdc23cdba2432fbf257883fae4666c046308ff97019c47e0",
-      "en_sha256": "a7ed4710b90b6ca3fb746eddb305f946ac60ee565b6c27b940fec476e5c08dff",
-      "origin": "ai"
+      "en_sha256": "a7ed4710b90b6ca3fb746eddb305f946ac60ee565b6c27b940fec476e5c08dff"
     },
     "dataList[id=1010501].levelList[level=2].coinlist[#1].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] Nakłada +2 Licznika Wstrząsu",
@@ -31,10 +30,9 @@
       "origin": "ai"
     },
     "dataList[id=1010501].levelList[level=2].name": {
-      "pl": "Zachowaj Spokój",
+      "pl": "Spokojnie",
       "kr_sha256": "6442f130b28848a9bdc23cdba2432fbf257883fae4666c046308ff97019c47e0",
-      "en_sha256": "a7ed4710b90b6ca3fb746eddb305f946ac60ee565b6c27b940fec476e5c08dff",
-      "origin": "ai"
+      "en_sha256": "a7ed4710b90b6ca3fb746eddb305f946ac60ee565b6c27b940fec476e5c08dff"
     },
     "dataList[id=1010501].levelList[level=4].coinlist[#1].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] Nakłada +2 Licznika Wstrząsu",
@@ -49,10 +47,9 @@
       "origin": "ai"
     },
     "dataList[id=1010501].levelList[level=4].name": {
-      "pl": "Zachowaj Spokój",
+      "pl": "Spokojnie",
       "kr_sha256": "6442f130b28848a9bdc23cdba2432fbf257883fae4666c046308ff97019c47e0",
-      "en_sha256": "a7ed4710b90b6ca3fb746eddb305f946ac60ee565b6c27b940fec476e5c08dff",
-      "origin": "ai"
+      "en_sha256": "a7ed4710b90b6ca3fb746eddb305f946ac60ee565b6c27b940fec476e5c08dff"
     },
     "dataList[id=1010502].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] Przy 5+ Licznika Wstrząsu wywołuje Wybuch Wstrząsu; następnie zmniejsza Licznik Wstrząsu celu o 2",
@@ -67,10 +64,9 @@
       "origin": "ai"
     },
     "dataList[id=1010502].levelList[level=1].name": {
-      "pl": "Zakład",
+      "pl": "Ryzykowne zagranie",
       "kr_sha256": "d40a02d3f58bb5243bd930bb0c1244e9bf0beb6185b69b8e3295ae89a588293c",
-      "en_sha256": "b12075ac7a57a26acbeac376487c2930835903824b71f8e0383bb7e147feacce",
-      "origin": "ai"
+      "en_sha256": "b12075ac7a57a26acbeac376487c2930835903824b71f8e0383bb7e147feacce"
     },
     "dataList[id=1010502].levelList[level=2].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] Nakłada +2 Licznika Wstrząsu",
@@ -91,10 +87,9 @@
       "origin": "ai"
     },
     "dataList[id=1010502].levelList[level=2].name": {
-      "pl": "Zakład",
+      "pl": "Ryzykowne zagranie",
       "kr_sha256": "d40a02d3f58bb5243bd930bb0c1244e9bf0beb6185b69b8e3295ae89a588293c",
-      "en_sha256": "b12075ac7a57a26acbeac376487c2930835903824b71f8e0383bb7e147feacce",
-      "origin": "ai"
+      "en_sha256": "b12075ac7a57a26acbeac376487c2930835903824b71f8e0383bb7e147feacce"
     },
     "dataList[id=1010502].levelList[level=4].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] Nakłada +3 Licznika Wstrząsu",
@@ -115,10 +110,9 @@
       "origin": "ai"
     },
     "dataList[id=1010502].levelList[level=4].name": {
-      "pl": "Zakład",
+      "pl": "Ryzykowne zagranie",
       "kr_sha256": "d40a02d3f58bb5243bd930bb0c1244e9bf0beb6185b69b8e3295ae89a588293c",
-      "en_sha256": "b12075ac7a57a26acbeac376487c2930835903824b71f8e0383bb7e147feacce",
-      "origin": "ai"
+      "en_sha256": "b12075ac7a57a26acbeac376487c2930835903824b71f8e0383bb7e147feacce"
     },
     "dataList[id=1010503].levelList[level=3].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] Nakłada 4 Wstrząsu",
@@ -151,10 +145,9 @@
       "origin": "ai"
     },
     "dataList[id=1010503].levelList[level=3].name": {
-      "pl": "Mielenie Trzonowców",
+      "pl": "Zgrzyt trzonowców",
       "kr_sha256": "4020613d985d2a76438e46fc81d0c764d6b80d8e60d4c7cb7a3d3d63599b6669",
-      "en_sha256": "8004317ed29bac1045394dab61214b4b23952ac0cc85934c2514bd675765fd1b",
-      "origin": "ai"
+      "en_sha256": "8004317ed29bac1045394dab61214b4b23952ac0cc85934c2514bd675765fd1b"
     },
     "dataList[id=1010503].levelList[level=4].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] Nakłada 4 Wstrząsu",
@@ -187,10 +180,9 @@
       "origin": "ai"
     },
     "dataList[id=1010503].levelList[level=4].name": {
-      "pl": "Mielenie Trzonowców",
+      "pl": "Zgrzyt trzonowców",
       "kr_sha256": "4020613d985d2a76438e46fc81d0c764d6b80d8e60d4c7cb7a3d3d63599b6669",
-      "en_sha256": "8004317ed29bac1045394dab61214b4b23952ac0cc85934c2514bd675765fd1b",
-      "origin": "ai"
+      "en_sha256": "8004317ed29bac1045394dab61214b4b23952ac0cc85934c2514bd675765fd1b"
     },
     "dataList[id=1010504].levelList[level=1].desc": {
       "pl": "[WhenUse] Odrzuca 1 Umiejętność najniższej Rangi ze wszystkich swoich slotów",
@@ -201,8 +193,7 @@
     "dataList[id=1010504].levelList[level=1].name": {
       "pl": "Garda",
       "kr_sha256": "456870007cfcb4ce80c3be5920075115e875671d71421af5dace6396d9e2cb52",
-      "en_sha256": "c8d3fc567bbcbf384407a4ca279787fdb6e73932155e962e562507acfbf53094",
-      "origin": "ai"
+      "en_sha256": "c8d3fc567bbcbf384407a4ca279787fdb6e73932155e962e562507acfbf53094"
     },
     "dataList[id=1010504].levelList[level=4].desc": {
       "pl": "[WhenUse] Odrzuca 1 Umiejętność najniższej Rangi ze wszystkich swoich slotów",
@@ -213,8 +204,7 @@
     "dataList[id=1010504].levelList[level=4].name": {
       "pl": "Garda",
       "kr_sha256": "456870007cfcb4ce80c3be5920075115e875671d71421af5dace6396d9e2cb52",
-      "en_sha256": "c8d3fc567bbcbf384407a4ca279787fdb6e73932155e962e562507acfbf53094",
-      "origin": "ai"
+      "en_sha256": "c8d3fc567bbcbf384407a4ca279787fdb6e73932155e962e562507acfbf53094"
     },
     "dataList[id=1010601].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] Zyskuje +2 Licznika Ładowania",
@@ -229,10 +219,9 @@
       "origin": "ai"
     },
     "dataList[id=1010601].levelList[level=1].name": {
-      "pl": "Nacięcie Wymiaru",
+      "pl": "Cięcie wymiaru",
       "kr_sha256": "96c870ef4cef3e6382c9b077bd16369ff9529f797a1c30fab8a90a7b468497cc",
-      "en_sha256": "c2dace495dc653be4e790dbefd09779fd226d807c1fa4e174745626405b34a46",
-      "origin": "ai"
+      "en_sha256": "c2dace495dc653be4e790dbefd09779fd226d807c1fa4e174745626405b34a46"
     },
     "dataList[id=1010601].levelList[level=2].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] Zyskuje +2 Licznika Ładowania",
@@ -253,10 +242,9 @@
       "origin": "ai"
     },
     "dataList[id=1010601].levelList[level=2].name": {
-      "pl": "Nacięcie Wymiaru",
+      "pl": "Cięcie wymiaru",
       "kr_sha256": "96c870ef4cef3e6382c9b077bd16369ff9529f797a1c30fab8a90a7b468497cc",
-      "en_sha256": "c2dace495dc653be4e790dbefd09779fd226d807c1fa4e174745626405b34a46",
-      "origin": "ai"
+      "en_sha256": "c2dace495dc653be4e790dbefd09779fd226d807c1fa4e174745626405b34a46"
     },
     "dataList[id=1010601].levelList[level=4].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] Zyskuje +2 Licznika Ładowania",
@@ -277,10 +265,9 @@
       "origin": "ai"
     },
     "dataList[id=1010601].levelList[level=4].name": {
-      "pl": "Nacięcie Wymiaru",
+      "pl": "Cięcie wymiaru",
       "kr_sha256": "96c870ef4cef3e6382c9b077bd16369ff9529f797a1c30fab8a90a7b468497cc",
-      "en_sha256": "c2dace495dc653be4e790dbefd09779fd226d807c1fa4e174745626405b34a46",
-      "origin": "ai"
+      "en_sha256": "c2dace495dc653be4e790dbefd09779fd226d807c1fa4e174745626405b34a46"
     },
     "dataList[id=1010602].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttackHead] Nakłada w następnej turze 1 Spętania",
@@ -301,10 +288,9 @@
       "origin": "ai"
     },
     "dataList[id=1010602].levelList[level=1].name": {
-      "pl": "Obieg Energii",
+      "pl": "Obieg energii",
       "kr_sha256": "873361f2c7a516c34e5645f5bed409d057f9e2d1e2126ad1eb3ab23b6a3be9e1",
-      "en_sha256": "4b063c9ee26c066f58e6e31991a98800e59973a95c4cf135e4c2a92317fbce27",
-      "origin": "ai"
+      "en_sha256": "4b063c9ee26c066f58e6e31991a98800e59973a95c4cf135e4c2a92317fbce27"
     },
     "dataList[id=1010602].levelList[level=2].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] Nakłada w następnej turze 1 Spętania",
@@ -331,10 +317,9 @@
       "origin": "ai"
     },
     "dataList[id=1010602].levelList[level=2].name": {
-      "pl": "Obieg Energii",
+      "pl": "Obieg energii",
       "kr_sha256": "873361f2c7a516c34e5645f5bed409d057f9e2d1e2126ad1eb3ab23b6a3be9e1",
-      "en_sha256": "4b063c9ee26c066f58e6e31991a98800e59973a95c4cf135e4c2a92317fbce27",
-      "origin": "ai"
+      "en_sha256": "4b063c9ee26c066f58e6e31991a98800e59973a95c4cf135e4c2a92317fbce27"
     },
     "dataList[id=1010602].levelList[level=4].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] Nakłada w następnej turze 1 Spętania",
@@ -361,10 +346,9 @@
       "origin": "ai"
     },
     "dataList[id=1010602].levelList[level=4].name": {
-      "pl": "Obieg Energii",
+      "pl": "Obieg energii",
       "kr_sha256": "873361f2c7a516c34e5645f5bed409d057f9e2d1e2126ad1eb3ab23b6a3be9e1",
-      "en_sha256": "4b063c9ee26c066f58e6e31991a98800e59973a95c4cf135e4c2a92317fbce27",
-      "origin": "ai"
+      "en_sha256": "4b063c9ee26c066f58e6e31991a98800e59973a95c4cf135e4c2a92317fbce27"
     },
     "dataList[id=1010603].levelList[level=3].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttackHead] Nakłada 1 Rozdarcia",
@@ -403,10 +387,9 @@
       "origin": "ai"
     },
     "dataList[id=1010603].levelList[level=3].name": {
-      "pl": "Szczelina Wymiaru",
+      "pl": "Szczelina wymiarów",
       "kr_sha256": "8bdd889ef772e67c8cb54e07fdf08015bcc4b66518762affff91a24fad6e044c",
-      "en_sha256": "5db65b0a4b1854b8c228b874bab459fbfeaa78bd83a2826ca6628908cb40d5f6",
-      "origin": "ai"
+      "en_sha256": "5db65b0a4b1854b8c228b874bab459fbfeaa78bd83a2826ca6628908cb40d5f6"
     },
     "dataList[id=1010603].levelList[level=4].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttackHead] Nakłada 1 Rozdarcia",
@@ -445,10 +428,9 @@
       "origin": "ai"
     },
     "dataList[id=1010603].levelList[level=4].name": {
-      "pl": "Szczelina Wymiaru",
+      "pl": "Szczelina wymiarów",
       "kr_sha256": "8bdd889ef772e67c8cb54e07fdf08015bcc4b66518762affff91a24fad6e044c",
-      "en_sha256": "5db65b0a4b1854b8c228b874bab459fbfeaa78bd83a2826ca6628908cb40d5f6",
-      "origin": "ai"
+      "en_sha256": "5db65b0a4b1854b8c228b874bab459fbfeaa78bd83a2826ca6628908cb40d5f6"
     },
     "dataList[id=1010604].levelList[level=1].desc": {
       "pl": "Moc Bazowa +1 za każde 5 Licznika Ładowania (maks. 2)",
@@ -457,10 +439,9 @@
       "origin": "ai"
     },
     "dataList[id=1010604].levelList[level=1].name": {
-      "pl": "Pusty Wymiar",
+      "pl": "Pusty wymiar",
       "kr_sha256": "c08f09042db0236e42954a6464c579b8880bbf2705dccd82c68d76027d5c08b7",
-      "en_sha256": "dc2dd1708364dc3abef3be68a8021bf230ca2df0d69e21cf47ff2d68764b6c8e",
-      "origin": "ai"
+      "en_sha256": "dc2dd1708364dc3abef3be68a8021bf230ca2df0d69e21cf47ff2d68764b6c8e"
     },
     "dataList[id=1010604].levelList[level=4].desc": {
       "pl": "Moc Bazowa +1 za każde 5 Licznika Ładowania (maks. 2)\n[OnSucceedEvade] W następnej turze, gdy Umiejętność po raz pierwszy nadaje Rozdarcie, nadaje o 1 więcej Rozdarcia (maks. +3 na turę)",
@@ -469,10 +450,9 @@
       "origin": "ai"
     },
     "dataList[id=1010604].levelList[level=4].name": {
-      "pl": "Pusty Wymiar",
+      "pl": "Pusty wymiar",
       "kr_sha256": "c08f09042db0236e42954a6464c579b8880bbf2705dccd82c68d76027d5c08b7",
-      "en_sha256": "dc2dd1708364dc3abef3be68a8021bf230ca2df0d69e21cf47ff2d68764b6c8e",
-      "origin": "ai"
+      "en_sha256": "dc2dd1708364dc3abef3be68a8021bf230ca2df0d69e21cf47ff2d68764b6c8e"
     },
     "dataList[id=1010701].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
       "pl": "[OnSucceedAttackHead] Nakłada 2 Krwawienia",
@@ -487,10 +467,9 @@
       "origin": "ai"
     },
     "dataList[id=1010701].levelList[level=1].name": {
-      "pl": "Przebicie na Wylot",
+      "pl": "Przebij",
       "kr_sha256": "9d5eefdbabf0d138398d06eb585eb5fc5e3076c6cea790ac8d0e43f8547b300a",
-      "en_sha256": "3c8f2c24f9228e60ebc699c7dced5657dfec6f65954236159cfe59d1601992b8",
-      "origin": "ai"
+      "en_sha256": "3c8f2c24f9228e60ebc699c7dced5657dfec6f65954236159cfe59d1601992b8"
     },
     "dataList[id=1010701].levelList[level=2].coinlist[#1].coindescs[#0].desc": {
       "pl": "[OnSucceedAttackHead] Nakłada w następnej turze 1 Spętania",
@@ -511,10 +490,9 @@
       "origin": "ai"
     },
     "dataList[id=1010701].levelList[level=2].name": {
-      "pl": "Przebicie na Wylot",
+      "pl": "Przebij",
       "kr_sha256": "9d5eefdbabf0d138398d06eb585eb5fc5e3076c6cea790ac8d0e43f8547b300a",
-      "en_sha256": "3c8f2c24f9228e60ebc699c7dced5657dfec6f65954236159cfe59d1601992b8",
-      "origin": "ai"
+      "en_sha256": "3c8f2c24f9228e60ebc699c7dced5657dfec6f65954236159cfe59d1601992b8"
     },
     "dataList[id=1010701].levelList[level=4].coinlist[#1].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] Nakłada w następnej turze 1 Spętania",
@@ -535,10 +513,9 @@
       "origin": "ai"
     },
     "dataList[id=1010701].levelList[level=4].name": {
-      "pl": "Przebicie na Wylot",
+      "pl": "Przebij",
       "kr_sha256": "9d5eefdbabf0d138398d06eb585eb5fc5e3076c6cea790ac8d0e43f8547b300a",
-      "en_sha256": "3c8f2c24f9228e60ebc699c7dced5657dfec6f65954236159cfe59d1601992b8",
-      "origin": "ai"
+      "en_sha256": "3c8f2c24f9228e60ebc699c7dced5657dfec6f65954236159cfe59d1601992b8"
     },
     "dataList[id=1010702].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttackHead] Zyskuje 2 Oddechu",
@@ -559,10 +536,9 @@
       "origin": "ai"
     },
     "dataList[id=1010702].levelList[level=1].name": {
-      "pl": "Niesłabnące Kłucie",
+      "pl": "Dźgaj i dźgaj",
       "kr_sha256": "e0d5c66b12cde22fad5e20f9676e22bceb810859b105b2c9c765bbcd09252917",
-      "en_sha256": "644c9f38a73ec1a52213830508e3e825f144cfa78a2ef1bfbcfcf596cc43cb52",
-      "origin": "ai"
+      "en_sha256": "644c9f38a73ec1a52213830508e3e825f144cfa78a2ef1bfbcfcf596cc43cb52"
     },
     "dataList[id=1010702].levelList[level=2].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttackHead] Zyskuje 2 Oddechu",
@@ -589,10 +565,9 @@
       "origin": "ai"
     },
     "dataList[id=1010702].levelList[level=2].name": {
-      "pl": "Niesłabnące Kłucie",
+      "pl": "Dźgaj i dźgaj",
       "kr_sha256": "e0d5c66b12cde22fad5e20f9676e22bceb810859b105b2c9c765bbcd09252917",
-      "en_sha256": "644c9f38a73ec1a52213830508e3e825f144cfa78a2ef1bfbcfcf596cc43cb52",
-      "origin": "ai"
+      "en_sha256": "644c9f38a73ec1a52213830508e3e825f144cfa78a2ef1bfbcfcf596cc43cb52"
     },
     "dataList[id=1010702].levelList[level=4].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] Zyskuje 2 Oddechu",
@@ -619,10 +594,9 @@
       "origin": "ai"
     },
     "dataList[id=1010702].levelList[level=4].name": {
-      "pl": "Niesłabnące Kłucie",
+      "pl": "Dźgaj i dźgaj",
       "kr_sha256": "e0d5c66b12cde22fad5e20f9676e22bceb810859b105b2c9c765bbcd09252917",
-      "en_sha256": "644c9f38a73ec1a52213830508e3e825f144cfa78a2ef1bfbcfcf596cc43cb52",
-      "origin": "ai"
+      "en_sha256": "644c9f38a73ec1a52213830508e3e825f144cfa78a2ef1bfbcfcf596cc43cb52"
     },
     "dataList[id=1010703].levelList[level=3].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttackHead] Zyskuje +2 Licznika Oddechu",
@@ -651,8 +625,7 @@
     "dataList[id=1010703].levelList[level=3].name": {
       "pl": "Zasadzka",
       "kr_sha256": "e1f0c06a3401ae169b5296bacdcf6601e1c4cfcc83a9b4210e5d213e35ba06ca",
-      "en_sha256": "a29c74269a8c224dc302f1e9140f2d3147828dfd130f6b79698cee3ba9fb17e6",
-      "origin": "ai"
+      "en_sha256": "a29c74269a8c224dc302f1e9140f2d3147828dfd130f6b79698cee3ba9fb17e6"
     },
     "dataList[id=1010703].levelList[level=4].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] Zyskuje +2 Licznika Oddechu",
@@ -681,20 +654,17 @@
     "dataList[id=1010703].levelList[level=4].name": {
       "pl": "Zasadzka",
       "kr_sha256": "e1f0c06a3401ae169b5296bacdcf6601e1c4cfcc83a9b4210e5d213e35ba06ca",
-      "en_sha256": "a29c74269a8c224dc302f1e9140f2d3147828dfd130f6b79698cee3ba9fb17e6",
-      "origin": "ai"
+      "en_sha256": "a29c74269a8c224dc302f1e9140f2d3147828dfd130f6b79698cee3ba9fb17e6"
     },
     "dataList[id=1010704].levelList[level=1].name": {
       "pl": "Unik",
       "kr_sha256": "36ef7ada0ab2d08d5368ed6d46474882fa1cbad2847f0823b82be92924a17c21",
-      "en_sha256": "53e75daf07ad06bd061504213f73a96169e4ef57d29831d888bf4c38187e2824",
-      "origin": "ai"
+      "en_sha256": "53e75daf07ad06bd061504213f73a96169e4ef57d29831d888bf4c38187e2824"
     },
     "dataList[id=1010704].levelList[level=4].name": {
       "pl": "Unik",
       "kr_sha256": "36ef7ada0ab2d08d5368ed6d46474882fa1cbad2847f0823b82be92924a17c21",
-      "en_sha256": "53e75daf07ad06bd061504213f73a96169e4ef57d29831d888bf4c38187e2824",
-      "origin": "ai"
+      "en_sha256": "53e75daf07ad06bd061504213f73a96169e4ef57d29831d888bf4c38187e2824"
     },
     "dataList[id=1010801].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttackHead] Odzyskuje [KnowledgeExplored] Przełamania",
@@ -715,10 +685,9 @@
       "origin": "ai"
     },
     "dataList[id=1010801].levelList[level=1].name": {
-      "pl": "Wydatkowanie Wiedzy",
+      "pl": "Zużycie wiedzy",
       "kr_sha256": "ffc9720a12ec457a3921e179ce12376ac120ca670184a0524adfabee2f216827",
-      "en_sha256": "e0d6f721bda234200ddbc05864f1cc67995e0a1a228ae6444238165d385b8f20",
-      "origin": "ai"
+      "en_sha256": "e0d6f721bda234200ddbc05864f1cc67995e0a1a228ae6444238165d385b8f20"
     },
     "dataList[id=1010801].levelList[level=2].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] Odzyskuje [KnowledgeExplored] Przełamania",
@@ -739,10 +708,9 @@
       "origin": "ai"
     },
     "dataList[id=1010801].levelList[level=2].name": {
-      "pl": "Wydatkowanie Wiedzy",
+      "pl": "Zużycie wiedzy",
       "kr_sha256": "ffc9720a12ec457a3921e179ce12376ac120ca670184a0524adfabee2f216827",
-      "en_sha256": "e0d6f721bda234200ddbc05864f1cc67995e0a1a228ae6444238165d385b8f20",
-      "origin": "ai"
+      "en_sha256": "e0d6f721bda234200ddbc05864f1cc67995e0a1a228ae6444238165d385b8f20"
     },
     "dataList[id=1010801].levelList[level=4].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] Odzyskuje [KnowledgeExplored] Przełamania",
@@ -763,10 +731,9 @@
       "origin": "ai"
     },
     "dataList[id=1010801].levelList[level=4].name": {
-      "pl": "Wydatkowanie Wiedzy",
+      "pl": "Zużycie wiedzy",
       "kr_sha256": "ffc9720a12ec457a3921e179ce12376ac120ca670184a0524adfabee2f216827",
-      "en_sha256": "e0d6f721bda234200ddbc05864f1cc67995e0a1a228ae6444238165d385b8f20",
-      "origin": "ai"
+      "en_sha256": "e0d6f721bda234200ddbc05864f1cc67995e0a1a228ae6444238165d385b8f20"
     },
     "dataList[id=1010802].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
       "pl": "[OnSucceedAttackHead] Nakłada [Sinking] równe [KnowledgeExplored]",
@@ -787,10 +754,9 @@
       "origin": "ai"
     },
     "dataList[id=1010802].levelList[level=1].name": {
-      "pl": "Zaryglowanie",
+      "pl": "Zamknięcie na klucz",
       "kr_sha256": "973290f59dcb3816efd9e4d52e78d6155aeb0f7e1938a975d87188b325fd7837",
-      "en_sha256": "827dbf1ceab60fe4c66b4ceb8f2fde20433e31d5793a6eb2bf1b90e4aa8fe2e9",
-      "origin": "ai"
+      "en_sha256": "827dbf1ceab60fe4c66b4ceb8f2fde20433e31d5793a6eb2bf1b90e4aa8fe2e9"
     },
     "dataList[id=1010802].levelList[level=2].coinlist[#1].coindescs[#0].desc": {
       "pl": "[OnSucceedAttackHead] Nakłada [Sinking] równe [KnowledgeExplored]",
@@ -811,10 +777,9 @@
       "origin": "ai"
     },
     "dataList[id=1010802].levelList[level=2].name": {
-      "pl": "Zaryglowanie",
+      "pl": "Zamknięcie na klucz",
       "kr_sha256": "973290f59dcb3816efd9e4d52e78d6155aeb0f7e1938a975d87188b325fd7837",
-      "en_sha256": "827dbf1ceab60fe4c66b4ceb8f2fde20433e31d5793a6eb2bf1b90e4aa8fe2e9",
-      "origin": "ai"
+      "en_sha256": "827dbf1ceab60fe4c66b4ceb8f2fde20433e31d5793a6eb2bf1b90e4aa8fe2e9"
     },
     "dataList[id=1010802].levelList[level=4].coinlist[#1].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] Nakłada [Sinking] równe [KnowledgeExplored]",
@@ -835,10 +800,9 @@
       "origin": "ai"
     },
     "dataList[id=1010802].levelList[level=4].name": {
-      "pl": "Zaryglowanie",
+      "pl": "Zamknięcie na klucz",
       "kr_sha256": "973290f59dcb3816efd9e4d52e78d6155aeb0f7e1938a975d87188b325fd7837",
-      "en_sha256": "827dbf1ceab60fe4c66b4ceb8f2fde20433e31d5793a6eb2bf1b90e4aa8fe2e9",
-      "origin": "ai"
+      "en_sha256": "827dbf1ceab60fe4c66b4ceb8f2fde20433e31d5793a6eb2bf1b90e4aa8fe2e9"
     },
     "dataList[id=1010803].levelList[level=3].coinlist[#3].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] Nakłada +2 Licznika [Sinking]",
@@ -853,10 +817,9 @@
       "origin": "ai"
     },
     "dataList[id=1010803].levelList[level=3].name": {
-      "pl": "Łaska Wiedzy",
+      "pl": "Łaska wiedzy",
       "kr_sha256": "917c9b4c994c2852829a6b773ebb913f286013c839e32858f607e2dc7b87fe60",
-      "en_sha256": "8efd1c7276097dc0fcf555eb707b6674185a7ff6961e207df2639d3f7dd07120",
-      "origin": "ai"
+      "en_sha256": "8efd1c7276097dc0fcf555eb707b6674185a7ff6961e207df2639d3f7dd07120"
     },
     "dataList[id=1010803].levelList[level=4].coinlist[#3].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] Nakłada +3 Licznika [Sinking]",
@@ -871,10 +834,9 @@
       "origin": "ai"
     },
     "dataList[id=1010803].levelList[level=4].name": {
-      "pl": "Łaska Wiedzy",
+      "pl": "Łaska wiedzy",
       "kr_sha256": "917c9b4c994c2852829a6b773ebb913f286013c839e32858f607e2dc7b87fe60",
-      "en_sha256": "8efd1c7276097dc0fcf555eb707b6674185a7ff6961e207df2639d3f7dd07120",
-      "origin": "ai"
+      "en_sha256": "8efd1c7276097dc0fcf555eb707b6674185a7ff6961e207df2639d3f7dd07120"
     },
     "dataList[id=1010804].levelList[level=1].desc": {
       "pl": "[WhenUse] Losowo odrzuca 2 swoje Umiejętności w kolejności od najniższej Rangi\n[WhenUse] W następnej turze ten slot zyskuje 3 Prowokacji",
@@ -883,10 +845,9 @@
       "origin": "ai"
     },
     "dataList[id=1010804].levelList[level=1].name": {
-      "pl": "Obsesyjne Badanie",
+      "pl": "Zatopienie w studiach",
       "kr_sha256": "5b2d0f9839fd9d173195dfd6dca1dcc31ff8a1703151adc1202a6fd94b296cfd",
-      "en_sha256": "770915ce833ae55fc41b1189ec71f7fb353b89284df88d58ccca05142604987d",
-      "origin": "ai"
+      "en_sha256": "770915ce833ae55fc41b1189ec71f7fb353b89284df88d58ccca05142604987d"
     },
     "dataList[id=1010804].levelList[level=4].desc": {
       "pl": "[WhenUse] Losowo odrzuca 2 swoje Umiejętności w kolejności od najniższej Rangi\n[WhenUse] W następnej turze ten slot zyskuje 5 Prowokacji",
@@ -895,10 +856,9 @@
       "origin": "ai"
     },
     "dataList[id=1010804].levelList[level=4].name": {
-      "pl": "Obsesyjne Badanie",
+      "pl": "Zatopienie w studiach",
       "kr_sha256": "5b2d0f9839fd9d173195dfd6dca1dcc31ff8a1703151adc1202a6fd94b296cfd",
-      "en_sha256": "770915ce833ae55fc41b1189ec71f7fb353b89284df88d58ccca05142604987d",
-      "origin": "ai"
+      "en_sha256": "770915ce833ae55fc41b1189ec71f7fb353b89284df88d58ccca05142604987d"
     },
     "dataList[id=1010901].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
       "pl": "[OnSucceedAttackHead] Wybiera 1 losowy efekt spośród [Combustion], [Laceration], [Vibration], [Burst] i [Sinking] i nakłada +2 jego Licznika",
@@ -913,10 +873,9 @@
       "origin": "ai"
     },
     "dataList[id=1010901].levelList[level=1].name": {
-      "pl": "Przemalowanie",
+      "pl": "Zamalowanie",
       "kr_sha256": "d28bf7ad6f5bd094bb667dfcfdd8958bc3ee18297335b0e4a2b69dea2211fda1",
-      "en_sha256": "078326c12235103b0bf15ca98f40b13fc207425aea13f06d5c09b8110617fbaa",
-      "origin": "ai"
+      "en_sha256": "078326c12235103b0bf15ca98f40b13fc207425aea13f06d5c09b8110617fbaa"
     },
     "dataList[id=1010901].levelList[level=2].coinlist[#1].coindescs[#0].desc": {
       "pl": "[OnSucceedAttackHead] Wybiera 1 losowy efekt spośród [Combustion], [Laceration], [Vibration], [Burst] i [Sinking] i nakłada +2 jego Licznika",
@@ -931,10 +890,9 @@
       "origin": "ai"
     },
     "dataList[id=1010901].levelList[level=2].name": {
-      "pl": "Przemalowanie",
+      "pl": "Zamalowanie",
       "kr_sha256": "d28bf7ad6f5bd094bb667dfcfdd8958bc3ee18297335b0e4a2b69dea2211fda1",
-      "en_sha256": "078326c12235103b0bf15ca98f40b13fc207425aea13f06d5c09b8110617fbaa",
-      "origin": "ai"
+      "en_sha256": "078326c12235103b0bf15ca98f40b13fc207425aea13f06d5c09b8110617fbaa"
     },
     "dataList[id=1010901].levelList[level=4].coinlist[#1].coindescs[#0].desc": {
       "pl": "[OnSucceedAttackHead] Wybiera 1 losowy efekt spośród [Combustion], [Laceration], [Vibration], [Burst] i [Sinking] i nakłada +2 jego Licznika",
@@ -955,10 +913,9 @@
       "origin": "ai"
     },
     "dataList[id=1010901].levelList[level=4].name": {
-      "pl": "Przemalowanie",
+      "pl": "Zamalowanie",
       "kr_sha256": "d28bf7ad6f5bd094bb667dfcfdd8958bc3ee18297335b0e4a2b69dea2211fda1",
-      "en_sha256": "078326c12235103b0bf15ca98f40b13fc207425aea13f06d5c09b8110617fbaa",
-      "origin": "ai"
+      "en_sha256": "078326c12235103b0bf15ca98f40b13fc207425aea13f06d5c09b8110617fbaa"
     },
     "dataList[id=1010902].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] 20% szans na 1 ponowne użycie monety. +20% szans za każdy 1 rodzaj negatywnego efektu na celu",
@@ -979,10 +936,9 @@
       "origin": "ai"
     },
     "dataList[id=1010902].levelList[level=1].name": {
-      "pl": "Krwawy Pointillizm",
+      "pl": "Krwawy pointylizm",
       "kr_sha256": "81ad6f93af4a54819afa59a0f23814384a9506883f82d17f2ec14d475c9b267e",
-      "en_sha256": "25157572eb5522ec273abfe9b5201c0ecf161a82c455940c1c0d055cd9b75a18",
-      "origin": "ai"
+      "en_sha256": "25157572eb5522ec273abfe9b5201c0ecf161a82c455940c1c0d055cd9b75a18"
     },
     "dataList[id=1010902].levelList[level=2].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] 20% szans na 1 ponowne użycie monety. +20% szans za każdy 1 rodzaj negatywnego efektu na celu",
@@ -1009,10 +965,9 @@
       "origin": "ai"
     },
     "dataList[id=1010902].levelList[level=2].name": {
-      "pl": "Krwawy Pointillizm",
+      "pl": "Krwawy pointylizm",
       "kr_sha256": "81ad6f93af4a54819afa59a0f23814384a9506883f82d17f2ec14d475c9b267e",
-      "en_sha256": "25157572eb5522ec273abfe9b5201c0ecf161a82c455940c1c0d055cd9b75a18",
-      "origin": "ai"
+      "en_sha256": "25157572eb5522ec273abfe9b5201c0ecf161a82c455940c1c0d055cd9b75a18"
     },
     "dataList[id=1010902].levelList[level=4].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] 40% szans na ponowne użycie monety. +20% szans za każdy 1 rodzaj negatywnego efektu na celu (maks. 2 ponowne użycia na Umiejętność)",
@@ -1039,10 +994,9 @@
       "origin": "ai"
     },
     "dataList[id=1010902].levelList[level=4].name": {
-      "pl": "Krwawy Pointillizm",
+      "pl": "Krwawy pointylizm",
       "kr_sha256": "81ad6f93af4a54819afa59a0f23814384a9506883f82d17f2ec14d475c9b267e",
-      "en_sha256": "25157572eb5522ec273abfe9b5201c0ecf161a82c455940c1c0d055cd9b75a18",
-      "origin": "ai"
+      "en_sha256": "25157572eb5522ec273abfe9b5201c0ecf161a82c455940c1c0d055cd9b75a18"
     },
     "dataList[id=1010903].levelList[level=3].coinlist[#1].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] Nakłada +1 Licznika [Laceration]. Jeżeli cel ma 4+ rodzaje negatywnych efektów, nakłada dodatkowe +2",
@@ -1087,10 +1041,9 @@
       "origin": "ai"
     },
     "dataList[id=1010903].levelList[level=3].name": {
-      "pl": "Krwawe Barwienie",
+      "pl": "Barwienie kroplami krwi",
       "kr_sha256": "5757fa81ed0f14bb0bb7ad49a3b42062d3b4d53e8df14d1b698b0949dad2d8c0",
-      "en_sha256": "20ae77bae03b902d8ef04e8354173b283cc04cbf8cc91fdd8523a4eaaa68ba1b",
-      "origin": "ai"
+      "en_sha256": "20ae77bae03b902d8ef04e8354173b283cc04cbf8cc91fdd8523a4eaaa68ba1b"
     },
     "dataList[id=1010903].levelList[level=4].coinlist[#1].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] Nakłada +1 Licznika [Laceration]. Jeżeli cel ma 3+ rodzaje negatywnych efektów, nakłada dodatkowe +2",
@@ -1135,10 +1088,9 @@
       "origin": "ai"
     },
     "dataList[id=1010903].levelList[level=4].name": {
-      "pl": "Krwawe Barwienie",
+      "pl": "Barwienie kroplami krwi",
       "kr_sha256": "5757fa81ed0f14bb0bb7ad49a3b42062d3b4d53e8df14d1b698b0949dad2d8c0",
-      "en_sha256": "20ae77bae03b902d8ef04e8354173b283cc04cbf8cc91fdd8523a4eaaa68ba1b",
-      "origin": "ai"
+      "en_sha256": "20ae77bae03b902d8ef04e8354173b283cc04cbf8cc91fdd8523a4eaaa68ba1b"
     },
     "dataList[id=1010904].levelList[level=1].desc": {
       "pl": "Jeżeli cel ma 6+ [Laceration], Moc Bazowa +5",
@@ -1147,10 +1099,9 @@
       "origin": "ai"
     },
     "dataList[id=1010904].levelList[level=1].name": {
-      "pl": "Otrząsanie Pędzla",
+      "pl": "Strzepnięcie pędzla",
       "kr_sha256": "967dec84c94f9a31f1e50074d875af29a04c70793e902ea16029cb4448b4ceda",
-      "en_sha256": "87e786b8af0f127f4cd0ad3e69d2e96961b26f1d2a9a0b872a307942797da61f",
-      "origin": "ai"
+      "en_sha256": "87e786b8af0f127f4cd0ad3e69d2e96961b26f1d2a9a0b872a307942797da61f"
     },
     "dataList[id=1010904].levelList[level=4].desc": {
       "pl": "Moc Bazowa +1 za każde 1 [Laceration] na celu (maks. 10)",
@@ -1159,10 +1110,9 @@
       "origin": "ai"
     },
     "dataList[id=1010904].levelList[level=4].name": {
-      "pl": "Otrząsanie Pędzla",
+      "pl": "Strzepnięcie pędzla",
       "kr_sha256": "967dec84c94f9a31f1e50074d875af29a04c70793e902ea16029cb4448b4ceda",
-      "en_sha256": "87e786b8af0f127f4cd0ad3e69d2e96961b26f1d2a9a0b872a307942797da61f",
-      "origin": "ai"
+      "en_sha256": "87e786b8af0f127f4cd0ad3e69d2e96961b26f1d2a9a0b872a307942797da61f"
     },
     "dataList[id=1011001].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "Zużywa 1 [BulletLament]",
@@ -1189,10 +1139,9 @@
       "origin": "ai"
     },
     "dataList[id=1011001].levelList[level=1].name": {
-      "pl": "Uczta dla Odchodzących",
+      "pl": "Święto dla tych, co odeszli",
       "kr_sha256": "066ea92403e264b7b6cae0c079bef3adf0f8c266819e57af51b9f50b457028af",
-      "en_sha256": "527eea130c3ff77fff91d9b20cb54ae5a4270b5220f1b1e169fc37ac33b36232",
-      "origin": "ai"
+      "en_sha256": "527eea130c3ff77fff91d9b20cb54ae5a4270b5220f1b1e169fc37ac33b36232"
     },
     "dataList[id=1011001].levelList[level=2].coinlist[#0].coindescs[#0].desc": {
       "pl": "Zużywa 1 [BulletLament]",
@@ -1225,10 +1174,9 @@
       "origin": "ai"
     },
     "dataList[id=1011001].levelList[level=2].name": {
-      "pl": "Uczta dla Odchodzących",
+      "pl": "Święto dla tych, co odeszli",
       "kr_sha256": "066ea92403e264b7b6cae0c079bef3adf0f8c266819e57af51b9f50b457028af",
-      "en_sha256": "527eea130c3ff77fff91d9b20cb54ae5a4270b5220f1b1e169fc37ac33b36232",
-      "origin": "ai"
+      "en_sha256": "527eea130c3ff77fff91d9b20cb54ae5a4270b5220f1b1e169fc37ac33b36232"
     },
     "dataList[id=1011001].levelList[level=4].coinlist[#0].coindescs[#0].desc": {
       "pl": "Zużywa 1 [BulletLament]",
@@ -1261,10 +1209,9 @@
       "origin": "ai"
     },
     "dataList[id=1011001].levelList[level=4].name": {
-      "pl": "Uczta dla Odchodzących",
+      "pl": "Święto dla tych, co odeszli",
       "kr_sha256": "066ea92403e264b7b6cae0c079bef3adf0f8c266819e57af51b9f50b457028af",
-      "en_sha256": "527eea130c3ff77fff91d9b20cb54ae5a4270b5220f1b1e169fc37ac33b36232",
-      "origin": "ai"
+      "en_sha256": "527eea130c3ff77fff91d9b20cb54ae5a4270b5220f1b1e169fc37ac33b36232"
     },
     "dataList[id=1011002].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "Zużywa 5 [BulletLament]",
@@ -1291,10 +1238,9 @@
       "origin": "ai"
     },
     "dataList[id=1011002].levelList[level=1].name": {
-      "pl": "Uroczysta Żałoba dla Żywych",
+      "pl": "Uroczysta żałoba dla tych, co zostali",
       "kr_sha256": "127ff2bb7395c4d45cb003b1e80f8ec8db705ecae6651982701cdfba2f9642cd",
-      "en_sha256": "92d8da8e84e77ce43d1a4358c05a26a97ff4a24642815552240583514b77f85c",
-      "origin": "ai"
+      "en_sha256": "92d8da8e84e77ce43d1a4358c05a26a97ff4a24642815552240583514b77f85c"
     },
     "dataList[id=1011002].levelList[level=2].coinlist[#0].coindescs[#0].desc": {
       "pl": "Zużywa 5 [BulletLament]",
@@ -1327,10 +1273,9 @@
       "origin": "ai"
     },
     "dataList[id=1011002].levelList[level=2].name": {
-      "pl": "Uroczysta Żałoba dla Żywych",
+      "pl": "Uroczysta żałoba dla tych, co zostali",
       "kr_sha256": "127ff2bb7395c4d45cb003b1e80f8ec8db705ecae6651982701cdfba2f9642cd",
-      "en_sha256": "92d8da8e84e77ce43d1a4358c05a26a97ff4a24642815552240583514b77f85c",
-      "origin": "ai"
+      "en_sha256": "92d8da8e84e77ce43d1a4358c05a26a97ff4a24642815552240583514b77f85c"
     },
     "dataList[id=1011002].levelList[level=4].coinlist[#0].coindescs[#0].desc": {
       "pl": "Zużywa 5 [BulletLament]",
@@ -1363,10 +1308,9 @@
       "origin": "ai"
     },
     "dataList[id=1011002].levelList[level=4].name": {
-      "pl": "Uroczysta Żałoba dla Żywych",
+      "pl": "Uroczysta żałoba dla tych, co zostali",
       "kr_sha256": "127ff2bb7395c4d45cb003b1e80f8ec8db705ecae6651982701cdfba2f9642cd",
-      "en_sha256": "92d8da8e84e77ce43d1a4358c05a26a97ff4a24642815552240583514b77f85c",
-      "origin": "ai"
+      "en_sha256": "92d8da8e84e77ce43d1a4358c05a26a97ff4a24642815552240583514b77f85c"
     },
     "dataList[id=1011003].levelList[level=3].coinlist[#0].coindescs[#0].desc": {
       "pl": "Zużywa 1 [BulletLament]",
@@ -1423,10 +1367,9 @@
       "origin": "ai"
     },
     "dataList[id=1011003].levelList[level=3].name": {
-      "pl": "Żegnaj więc — w Tobie zostaje smutek",
+      "pl": "Pogrzeb skończony. To cały Yi Sang.",
       "kr_sha256": "da6b9e4a8d488563ca761f0dbc7bbebef39e96b79252f6eed1ba682cddf79fd5",
-      "en_sha256": "2fbaddc7a687ff239c2113586cc8121cdda5a31083ab1fca5fb5afd09d4c48d8",
-      "origin": "ai"
+      "en_sha256": "2fbaddc7a687ff239c2113586cc8121cdda5a31083ab1fca5fb5afd09d4c48d8"
     },
     "dataList[id=1011003].levelList[level=4].coinlist[#0].coindescs[#0].desc": {
       "pl": "Zużywa 1 [BulletLament]",
@@ -1483,10 +1426,9 @@
       "origin": "ai"
     },
     "dataList[id=1011003].levelList[level=4].name": {
-      "pl": "Żegnaj więc — w Tobie zostaje smutek",
+      "pl": "Pogrzeb skończony. To cały Yi Sang.",
       "kr_sha256": "da6b9e4a8d488563ca761f0dbc7bbebef39e96b79252f6eed1ba682cddf79fd5",
-      "en_sha256": "2fbaddc7a687ff239c2113586cc8121cdda5a31083ab1fca5fb5afd09d4c48d8",
-      "origin": "ai"
+      "en_sha256": "2fbaddc7a687ff239c2113586cc8121cdda5a31083ab1fca5fb5afd09d4c48d8"
     },
     "dataList[id=1011004].levelList[level=1].desc": {
       "pl": "[StartBattle] [ReloadLament] (raz na turę)",
@@ -1495,10 +1437,9 @@
       "origin": "ai"
     },
     "dataList[id=1011004].levelList[level=1].name": {
-      "pl": "ZTrumnyWzleciMotyl",
+      "pl": "ZTrumnyWzlecieMotyl",
       "kr_sha256": "4a42eec7bd3dbe4daade7cecb153ee778f8c5d0f156c85ef049eab88a9b8bfd9",
-      "en_sha256": "df7ebecb496011ce5f5a5867a5a9bffbce9485e382f41e8eef38e10187bccb9f",
-      "origin": "ai"
+      "en_sha256": "df7ebecb496011ce5f5a5867a5a9bffbce9485e382f41e8eef38e10187bccb9f"
     },
     "dataList[id=1011004].levelList[level=4].desc": {
       "pl": "[StartBattle] [ReloadLament] (raz na turę)\n[StartBattle] Zyskuje Tarczę równą (suma wszystkich [SinkingWhite] wybranego celu)% HP (maks. 20% na turę)",
@@ -1507,10 +1448,9 @@
       "origin": "ai"
     },
     "dataList[id=1011004].levelList[level=4].name": {
-      "pl": "ZTrumnyWzleciMotyl",
+      "pl": "ZTrumnyWzlecieMotyl",
       "kr_sha256": "4a42eec7bd3dbe4daade7cecb153ee778f8c5d0f156c85ef049eab88a9b8bfd9",
-      "en_sha256": "df7ebecb496011ce5f5a5867a5a9bffbce9485e382f41e8eef38e10187bccb9f",
-      "origin": "ai"
+      "en_sha256": "df7ebecb496011ce5f5a5867a5a9bffbce9485e382f41e8eef38e10187bccb9f"
     },
     "dataList[id=1011101].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
@@ -1543,10 +1483,9 @@
       "origin": "ai"
     },
     "dataList[id=1011101].levelList[level=1].name": {
-      "pl": "Choć trzeba zaznaczyć, że ekwipunek E.G.O jest standaryzowany,",
+      "pl": "Choć trzeba zaznaczyć, że E.G.O to sprzęt standardowy,",
       "kr_sha256": "393b5c9b14b4cf0bc23c4657149a1e9e4c6208f69cb767d8b1e175e1c1077f68",
-      "en_sha256": "26a46d298b88d4b73c224be0686365660078c139df63e7537cb999a86205c15f",
-      "origin": "ai"
+      "en_sha256": "26a46d298b88d4b73c224be0686365660078c139df63e7537cb999a86205c15f"
     },
     "dataList[id=1011101].levelList[level=2].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
@@ -1579,10 +1518,9 @@
       "origin": "ai"
     },
     "dataList[id=1011101].levelList[level=2].name": {
-      "pl": "Choć trzeba zaznaczyć, że ekwipunek E.G.O jest standaryzowany,",
+      "pl": "Choć trzeba zaznaczyć, że E.G.O to sprzęt standardowy,",
       "kr_sha256": "393b5c9b14b4cf0bc23c4657149a1e9e4c6208f69cb767d8b1e175e1c1077f68",
-      "en_sha256": "26a46d298b88d4b73c224be0686365660078c139df63e7537cb999a86205c15f",
-      "origin": "ai"
+      "en_sha256": "26a46d298b88d4b73c224be0686365660078c139df63e7537cb999a86205c15f"
     },
     "dataList[id=1011101].levelList[level=4].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
@@ -1615,10 +1553,9 @@
       "origin": "ai"
     },
     "dataList[id=1011101].levelList[level=4].name": {
-      "pl": "Choć trzeba zaznaczyć, że ekwipunek E.G.O jest standaryzowany,",
+      "pl": "Choć trzeba zaznaczyć, że E.G.O to sprzęt standardowy,",
       "kr_sha256": "393b5c9b14b4cf0bc23c4657149a1e9e4c6208f69cb767d8b1e175e1c1077f68",
-      "en_sha256": "26a46d298b88d4b73c224be0686365660078c139df63e7537cb999a86205c15f",
-      "origin": "ai"
+      "en_sha256": "26a46d298b88d4b73c224be0686365660078c139df63e7537cb999a86205c15f"
     },
     "dataList[id=1011102].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
@@ -1639,10 +1576,9 @@
       "origin": "ai"
     },
     "dataList[id=1011102].levelList[level=1].name": {
-      "pl": "w porównaniu z ekwipunkiem E.G.O z czasów L Corp., zależnie od stopnia dostrojenia do Anomalii,",
+      "pl": "w porównaniu z E.G.O z czasów Lobotomy, zależnie od stopnia zestrojenia z Anomalią,",
       "kr_sha256": "484dca16695a81313b7dbb0d50af590a6000fd35e35db1b0129bf3954835e87c",
-      "en_sha256": "a630c7a956f7c71c737f93b72c65d7514058488b281234c8469d390092851176",
-      "origin": "ai"
+      "en_sha256": "a630c7a956f7c71c737f93b72c65d7514058488b281234c8469d390092851176"
     },
     "dataList[id=1011102].levelList[level=2].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
@@ -1663,10 +1599,9 @@
       "origin": "ai"
     },
     "dataList[id=1011102].levelList[level=2].name": {
-      "pl": "w porównaniu z ekwipunkiem E.G.O z czasów L Corp., zależnie od stopnia dostrojenia do Anomalii,",
+      "pl": "w porównaniu z E.G.O z czasów Lobotomy, zależnie od stopnia zestrojenia z Anomalią,",
       "kr_sha256": "484dca16695a81313b7dbb0d50af590a6000fd35e35db1b0129bf3954835e87c",
-      "en_sha256": "a630c7a956f7c71c737f93b72c65d7514058488b281234c8469d390092851176",
-      "origin": "ai"
+      "en_sha256": "a630c7a956f7c71c737f93b72c65d7514058488b281234c8469d390092851176"
     },
     "dataList[id=1011102].levelList[level=4].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
@@ -1687,10 +1622,9 @@
       "origin": "ai"
     },
     "dataList[id=1011102].levelList[level=4].name": {
-      "pl": "w porównaniu z ekwipunkiem E.G.O z czasów L Corp., zależnie od stopnia dostrojenia do Anomalii,",
+      "pl": "w porównaniu z E.G.O z czasów Lobotomy, zależnie od stopnia zestrojenia z Anomalią,",
       "kr_sha256": "484dca16695a81313b7dbb0d50af590a6000fd35e35db1b0129bf3954835e87c",
-      "en_sha256": "a630c7a956f7c71c737f93b72c65d7514058488b281234c8469d390092851176",
-      "origin": "ai"
+      "en_sha256": "a630c7a956f7c71c737f93b72c65d7514058488b281234c8469d390092851176"
     },
     "dataList[id=1011103].levelList[level=3].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] Nakłada +2 Licznika [Burst]",
@@ -1723,10 +1657,9 @@
       "origin": "ai"
     },
     "dataList[id=1011103].levelList[level=3].name": {
-      "pl": "cechy źródła można wykorzystać z większą swobodą",
+      "pl": "cechy pierwowzoru można wykorzystać z większą swobodą",
       "kr_sha256": "e714d43a0b58bca4f63eb325e0c46830a21354f988fdeaefeb9827a7799b119b",
-      "en_sha256": "ed86dcd15f4efc674dc185bc3c489d5a3a35f307f221eec8f21f72449cd2ddc9",
-      "origin": "ai"
+      "en_sha256": "ed86dcd15f4efc674dc185bc3c489d5a3a35f307f221eec8f21f72449cd2ddc9"
     },
     "dataList[id=1011103].levelList[level=4].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] Nakłada +3 Licznika [Burst]",
@@ -1759,10 +1692,9 @@
       "origin": "ai"
     },
     "dataList[id=1011103].levelList[level=4].name": {
-      "pl": "cechy źródła można wykorzystać z większą swobodą",
+      "pl": "cechy pierwowzoru można wykorzystać z większą swobodą",
       "kr_sha256": "e714d43a0b58bca4f63eb325e0c46830a21354f988fdeaefeb9827a7799b119b",
-      "en_sha256": "ed86dcd15f4efc674dc185bc3c489d5a3a35f307f221eec8f21f72449cd2ddc9",
-      "origin": "ai"
+      "en_sha256": "ed86dcd15f4efc674dc185bc3c489d5a3a35f307f221eec8f21f72449cd2ddc9"
     },
     "dataList[id=1011104].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] Nakłada +2 Licznika [Burst]",
@@ -1777,10 +1709,9 @@
       "origin": "ai"
     },
     "dataList[id=1011104].levelList[level=1].name": {
-      "pl": "Jednakże stopień osiągniętego dostrojenia i synchronizacji może sprawić, że użytkownik zostanie pożarty",
+      "pl": "Jednak zależnie od stopnia zestrojenia i synchronizacji użytkownik może zostać pożarty",
       "kr_sha256": "d730777d8a28a07c985f181f757c39f62b3febd32ec3cf8af6801468f121dcfb",
-      "en_sha256": "a6a3dfd019f75ac9c281b9e5705986a8f5e54da79abccaf450696f58b465583d",
-      "origin": "ai"
+      "en_sha256": "a6a3dfd019f75ac9c281b9e5705986a8f5e54da79abccaf450696f58b465583d"
     },
     "dataList[id=1011104].levelList[level=4].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] Nakłada +2 Licznika [Burst]",
@@ -1795,10 +1726,9 @@
       "origin": "ai"
     },
     "dataList[id=1011104].levelList[level=4].name": {
-      "pl": "Jednakże stopień osiągniętego dostrojenia i synchronizacji może sprawić, że użytkownik zostanie pożarty",
+      "pl": "Jednak zależnie od stopnia zestrojenia i synchronizacji użytkownik może zostać pożarty",
       "kr_sha256": "d730777d8a28a07c985f181f757c39f62b3febd32ec3cf8af6801468f121dcfb",
-      "en_sha256": "a6a3dfd019f75ac9c281b9e5705986a8f5e54da79abccaf450696f58b465583d",
-      "origin": "ai"
+      "en_sha256": "a6a3dfd019f75ac9c281b9e5705986a8f5e54da79abccaf450696f58b465583d"
     },
     "dataList[id=1011201].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttackHead] Nakłada 1 [Combustion]",
@@ -1819,10 +1749,9 @@
       "origin": "ai"
     },
     "dataList[id=1011201].levelList[level=1].name": {
-      "pl": "Cios Płomienia",
+      "pl": "Płomienne cięcie",
       "kr_sha256": "ceda00e9266234d010d624a8e20a1faa36fbe014158990a7ef13b3b23e3da624",
-      "en_sha256": "c253f01dd85a01ddb8c5e26cb810c98b654d7e8ff8c3b153e429328eab0a518b",
-      "origin": "ai"
+      "en_sha256": "c253f01dd85a01ddb8c5e26cb810c98b654d7e8ff8c3b153e429328eab0a518b"
     },
     "dataList[id=1011201].levelList[level=2].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] Nakłada 1 [Combustion]",
@@ -1843,10 +1772,9 @@
       "origin": "ai"
     },
     "dataList[id=1011201].levelList[level=2].name": {
-      "pl": "Cios Płomienia",
+      "pl": "Płomienne cięcie",
       "kr_sha256": "ceda00e9266234d010d624a8e20a1faa36fbe014158990a7ef13b3b23e3da624",
-      "en_sha256": "c253f01dd85a01ddb8c5e26cb810c98b654d7e8ff8c3b153e429328eab0a518b",
-      "origin": "ai"
+      "en_sha256": "c253f01dd85a01ddb8c5e26cb810c98b654d7e8ff8c3b153e429328eab0a518b"
     },
     "dataList[id=1011201].levelList[level=4].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] Nakłada 1 [Combustion]",
@@ -1879,10 +1807,9 @@
       "origin": "ai"
     },
     "dataList[id=1011201].levelList[level=4].name": {
-      "pl": "Cios Płomienia",
+      "pl": "Płomienne cięcie",
       "kr_sha256": "ceda00e9266234d010d624a8e20a1faa36fbe014158990a7ef13b3b23e3da624",
-      "en_sha256": "c253f01dd85a01ddb8c5e26cb810c98b654d7e8ff8c3b153e429328eab0a518b",
-      "origin": "ai"
+      "en_sha256": "c253f01dd85a01ddb8c5e26cb810c98b654d7e8ff8c3b153e429328eab0a518b"
     },
     "dataList[id=1011202].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] Nakłada 2 [Combustion]",
@@ -1909,10 +1836,9 @@
       "origin": "ai"
     },
     "dataList[id=1011202].levelList[level=1].name": {
-      "pl": "Szturm od Frontu",
+      "pl": "Natarcie czołowe",
       "kr_sha256": "420415148f7822232fe9b079508d154b20b3d250bdc1df8a19a872cce89b774e",
-      "en_sha256": "6ec6f1cff5a523c66c8e53c48d822481dea90b5c645d975a91f98ddef458a9d0",
-      "origin": "ai"
+      "en_sha256": "6ec6f1cff5a523c66c8e53c48d822481dea90b5c645d975a91f98ddef458a9d0"
     },
     "dataList[id=1011202].levelList[level=2].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] Nakłada 2 [Combustion]",
@@ -1945,10 +1871,9 @@
       "origin": "ai"
     },
     "dataList[id=1011202].levelList[level=2].name": {
-      "pl": "Szturm od Frontu",
+      "pl": "Natarcie czołowe",
       "kr_sha256": "420415148f7822232fe9b079508d154b20b3d250bdc1df8a19a872cce89b774e",
-      "en_sha256": "6ec6f1cff5a523c66c8e53c48d822481dea90b5c645d975a91f98ddef458a9d0",
-      "origin": "ai"
+      "en_sha256": "6ec6f1cff5a523c66c8e53c48d822481dea90b5c645d975a91f98ddef458a9d0"
     },
     "dataList[id=1011202].levelList[level=4].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] Nakłada 2 [Combustion]",
@@ -1981,10 +1906,9 @@
       "origin": "ai"
     },
     "dataList[id=1011202].levelList[level=4].name": {
-      "pl": "Szturm od Frontu",
+      "pl": "Natarcie czołowe",
       "kr_sha256": "420415148f7822232fe9b079508d154b20b3d250bdc1df8a19a872cce89b774e",
-      "en_sha256": "6ec6f1cff5a523c66c8e53c48d822481dea90b5c645d975a91f98ddef458a9d0",
-      "origin": "ai"
+      "en_sha256": "6ec6f1cff5a523c66c8e53c48d822481dea90b5c645d975a91f98ddef458a9d0"
     },
     "dataList[id=1011203].levelList[level=3].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] Nakłada 1 [Combustion]",
@@ -2023,10 +1947,9 @@
       "origin": "ai"
     },
     "dataList[id=1011203].levelList[level=3].name": {
-      "pl": "Przepływ Miecza",
+      "pl": "Nurt miecza",
       "kr_sha256": "33fd51f729431afdc680ca5b469bb9c96ff24a54b6f6048d4e9859e5c8489136",
-      "en_sha256": "5a441605a0f264d5e9ca0c4aab43ece5ea116f313c5abba1196444260b77675b",
-      "origin": "ai"
+      "en_sha256": "5a441605a0f264d5e9ca0c4aab43ece5ea116f313c5abba1196444260b77675b"
     },
     "dataList[id=1011203].levelList[level=4].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] Nakłada 1 [Combustion]",
@@ -2065,10 +1988,9 @@
       "origin": "ai"
     },
     "dataList[id=1011203].levelList[level=4].name": {
-      "pl": "Przepływ Miecza",
+      "pl": "Nurt miecza",
       "kr_sha256": "33fd51f729431afdc680ca5b469bb9c96ff24a54b6f6048d4e9859e5c8489136",
-      "en_sha256": "5a441605a0f264d5e9ca0c4aab43ece5ea116f313c5abba1196444260b77675b",
-      "origin": "ai"
+      "en_sha256": "5a441605a0f264d5e9ca0c4aab43ece5ea116f313c5abba1196444260b77675b"
     },
     "dataList[id=1011204].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttackHead] Nakłada 1 [Combustion]\n- Jeżeli ta jednostka ma Tarczę, nakłada dodatkowe 1 [Combustion]",
@@ -2089,10 +2011,9 @@
       "origin": "ai"
     },
     "dataList[id=1011204].levelList[level=1].name": {
-      "pl": "Kontra Płomienia",
+      "pl": "Płomienna kontra",
       "kr_sha256": "bbd6f251b694c3f3345ffdc6bcb012fe09992877e6c03bce428b194ef8dc352d",
-      "en_sha256": "7f2ca6f3c1266c89ab12b372632c2bb272f978874554398668a196fae871c5a6",
-      "origin": "ai"
+      "en_sha256": "7f2ca6f3c1266c89ab12b372632c2bb272f978874554398668a196fae871c5a6"
     },
     "dataList[id=1011204].levelList[level=4].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttackHead] Nakłada 1 [Combustion]\n- Jeżeli ta jednostka ma Tarczę, nakłada dodatkowe 1 [Combustion]",
@@ -2113,10 +2034,9 @@
       "origin": "ai"
     },
     "dataList[id=1011204].levelList[level=4].name": {
-      "pl": "Kontra Płomienia",
+      "pl": "Płomienna kontra",
       "kr_sha256": "bbd6f251b694c3f3345ffdc6bcb012fe09992877e6c03bce428b194ef8dc352d",
-      "en_sha256": "7f2ca6f3c1266c89ab12b372632c2bb272f978874554398668a196fae871c5a6",
-      "origin": "ai"
+      "en_sha256": "7f2ca6f3c1266c89ab12b372632c2bb272f978874554398668a196fae871c5a6"
     },
     "dataList[id=1011301].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] Zyskuje +1 Licznika [Breath]",
@@ -2131,10 +2051,9 @@
       "origin": "ai"
     },
     "dataList[id=1011301].levelList[level=1].name": {
-      "pl": "Dostrzeżenie Słabości",
+      "pl": "Wypatrzenie luki",
       "kr_sha256": "fc74f248e5b252baa4c8458c70c1e6b21492ee6f69258d1f716e397b60273db1",
-      "en_sha256": "bcdf2c1e00fe9aea13ec97653c730490962bd14e4baa431cc61092dbd9ca5f25",
-      "origin": "ai"
+      "en_sha256": "bcdf2c1e00fe9aea13ec97653c730490962bd14e4baa431cc61092dbd9ca5f25"
     },
     "dataList[id=1011301].levelList[level=2].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] Zyskuje +1 Licznika [Breath]<style=\"highlight\"></style>",
@@ -2161,10 +2080,9 @@
       "origin": "ai"
     },
     "dataList[id=1011301].levelList[level=2].name": {
-      "pl": "Dostrzeżenie Słabości",
+      "pl": "Wypatrzenie luki",
       "kr_sha256": "fc74f248e5b252baa4c8458c70c1e6b21492ee6f69258d1f716e397b60273db1",
-      "en_sha256": "bcdf2c1e00fe9aea13ec97653c730490962bd14e4baa431cc61092dbd9ca5f25",
-      "origin": "ai"
+      "en_sha256": "bcdf2c1e00fe9aea13ec97653c730490962bd14e4baa431cc61092dbd9ca5f25"
     },
     "dataList[id=1011301].levelList[level=4].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] Zyskuje +1 Licznika [Breath]<style=\"highlight\"></style>",
@@ -2191,10 +2109,9 @@
       "origin": "ai"
     },
     "dataList[id=1011301].levelList[level=4].name": {
-      "pl": "Dostrzeżenie Słabości",
+      "pl": "Wypatrzenie luki",
       "kr_sha256": "fc74f248e5b252baa4c8458c70c1e6b21492ee6f69258d1f716e397b60273db1",
-      "en_sha256": "bcdf2c1e00fe9aea13ec97653c730490962bd14e4baa431cc61092dbd9ca5f25",
-      "origin": "ai"
+      "en_sha256": "bcdf2c1e00fe9aea13ec97653c730490962bd14e4baa431cc61092dbd9ca5f25"
     },
     "dataList[id=1011302].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] Zyskuje 2 [Breath]",
@@ -2233,10 +2150,9 @@
       "origin": "ai"
     },
     "dataList[id=1011302].levelList[level=1].name": {
-      "pl": "Przeszyję na Wylot",
+      "pl": "Przebiję na wylot",
       "kr_sha256": "dbddc9a6d4e8884f43771c6cfee7e8e628c9cb838db7d92582d8d60263db6921",
-      "en_sha256": "dc598bebb077e6a3236ac0e2ccb0cde34023f4e1cd586ee1b9ebc465d5c55514",
-      "origin": "ai"
+      "en_sha256": "dc598bebb077e6a3236ac0e2ccb0cde34023f4e1cd586ee1b9ebc465d5c55514"
     },
     "dataList[id=1011302].levelList[level=2].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] Zyskuje 2 [Breath]<style=\"highlight\"></style>",
@@ -2287,10 +2203,9 @@
       "origin": "ai"
     },
     "dataList[id=1011302].levelList[level=2].name": {
-      "pl": "Przeszyję na Wylot",
+      "pl": "Przebiję na wylot",
       "kr_sha256": "dbddc9a6d4e8884f43771c6cfee7e8e628c9cb838db7d92582d8d60263db6921",
-      "en_sha256": "dc598bebb077e6a3236ac0e2ccb0cde34023f4e1cd586ee1b9ebc465d5c55514",
-      "origin": "ai"
+      "en_sha256": "dc598bebb077e6a3236ac0e2ccb0cde34023f4e1cd586ee1b9ebc465d5c55514"
     },
     "dataList[id=1011302].levelList[level=4].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] Zyskuje 2 [Breath]<style=\"highlight\"></style>",
@@ -2341,10 +2256,9 @@
       "origin": "ai"
     },
     "dataList[id=1011302].levelList[level=4].name": {
-      "pl": "Przeszyję na Wylot",
+      "pl": "Przebiję na wylot",
       "kr_sha256": "dbddc9a6d4e8884f43771c6cfee7e8e628c9cb838db7d92582d8d60263db6921",
-      "en_sha256": "dc598bebb077e6a3236ac0e2ccb0cde34023f4e1cd586ee1b9ebc465d5c55514",
-      "origin": "ai"
+      "en_sha256": "dc598bebb077e6a3236ac0e2ccb0cde34023f4e1cd586ee1b9ebc465d5c55514"
     },
     "dataList[id=1011303].levelList[level=3].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
@@ -2449,10 +2363,9 @@
       "origin": "ai"
     },
     "dataList[id=1011303].levelList[level=3].name": {
-      "pl": "Strzał z Korektą Celu",
+      "pl": "Ogień z korektą celu",
       "kr_sha256": "12d0efd848e0e8a4bdda03752e6a0ec5d2dab6608ec376a204a11956acf1a768",
-      "en_sha256": "357868ee6da456e61934265ddbde8396d460d1ca5ae42ce85b21af15d45123c4",
-      "origin": "ai"
+      "en_sha256": "357868ee6da456e61934265ddbde8396d460d1ca5ae42ce85b21af15d45123c4"
     },
     "dataList[id=1011303].levelList[level=4].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
@@ -2557,10 +2470,9 @@
       "origin": "ai"
     },
     "dataList[id=1011303].levelList[level=4].name": {
-      "pl": "Strzał z Korektą Celu",
+      "pl": "Ogień z korektą celu",
       "kr_sha256": "12d0efd848e0e8a4bdda03752e6a0ec5d2dab6608ec376a204a11956acf1a768",
-      "en_sha256": "357868ee6da456e61934265ddbde8396d460d1ca5ae42ce85b21af15d45123c4",
-      "origin": "ai"
+      "en_sha256": "357868ee6da456e61934265ddbde8396d460d1ca5ae42ce85b21af15d45123c4"
     },
     "dataList[id=1011304].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] Zyskuje 2 [Breath]",
@@ -2581,10 +2493,9 @@
       "origin": "ai"
     },
     "dataList[id=1011304].levelList[level=1].name": {
-      "pl": "Wsparcie Pierwszej Linii",
+      "pl": "Wsparcie frontu",
       "kr_sha256": "dfb98b5d7b5815f4ee3748cdbab2237a192350e4580ecc029fd68e84b92b720f",
-      "en_sha256": "18916defded6b4123f5217403e450cbdc472e19e826d74df9720254ee70613e2",
-      "origin": "ai"
+      "en_sha256": "18916defded6b4123f5217403e450cbdc472e19e826d74df9720254ee70613e2"
     },
     "dataList[id=1011304].levelList[level=4].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] Zyskuje 2 [Breath]",
@@ -2605,10 +2516,9 @@
       "origin": "ai"
     },
     "dataList[id=1011304].levelList[level=4].name": {
-      "pl": "Wsparcie Pierwszej Linii",
+      "pl": "Wsparcie frontu",
       "kr_sha256": "dfb98b5d7b5815f4ee3748cdbab2237a192350e4580ecc029fd68e84b92b720f",
-      "en_sha256": "18916defded6b4123f5217403e450cbdc472e19e826d74df9720254ee70613e2",
-      "origin": "ai"
+      "en_sha256": "18916defded6b4123f5217403e450cbdc472e19e826d74df9720254ee70613e2"
     },
     "dataList[id=1011401].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] Nakłada 1 [Burst]",
@@ -2629,10 +2539,9 @@
       "origin": "ai"
     },
     "dataList[id=1011401].levelList[level=1].name": {
-      "pl": "Ścieć i Zdepcz",
+      "pl": "Zetnę i stratuję",
       "kr_sha256": "daec3e344417f718a8651c7300cfdb83ec7409965f3641bcd7b1920b2f986d37",
-      "en_sha256": "401308086a17658197e5c38ec071bb6a6631036479423fbd03483121697b7962",
-      "origin": "ai"
+      "en_sha256": "401308086a17658197e5c38ec071bb6a6631036479423fbd03483121697b7962"
     },
     "dataList[id=1011401].levelList[level=2].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] Nakłada 1 [Burst]",
@@ -2659,10 +2568,9 @@
       "origin": "ai"
     },
     "dataList[id=1011401].levelList[level=2].name": {
-      "pl": "Ścieć i Zdepcz",
+      "pl": "Zetnę i stratuję",
       "kr_sha256": "daec3e344417f718a8651c7300cfdb83ec7409965f3641bcd7b1920b2f986d37",
-      "en_sha256": "401308086a17658197e5c38ec071bb6a6631036479423fbd03483121697b7962",
-      "origin": "ai"
+      "en_sha256": "401308086a17658197e5c38ec071bb6a6631036479423fbd03483121697b7962"
     },
     "dataList[id=1011401].levelList[level=4].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] Nakłada 2 [Burst]",
@@ -2689,10 +2597,9 @@
       "origin": "ai"
     },
     "dataList[id=1011401].levelList[level=4].name": {
-      "pl": "Ścieć i Zdepcz",
+      "pl": "Zetnę i stratuję",
       "kr_sha256": "daec3e344417f718a8651c7300cfdb83ec7409965f3641bcd7b1920b2f986d37",
-      "en_sha256": "401308086a17658197e5c38ec071bb6a6631036479423fbd03483121697b7962",
-      "origin": "ai"
+      "en_sha256": "401308086a17658197e5c38ec071bb6a6631036479423fbd03483121697b7962"
     },
     "dataList[id=1011402].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] Nakłada +2 Licznika [Burst]",
@@ -2719,10 +2626,9 @@
       "origin": "ai"
     },
     "dataList[id=1011402].levelList[level=1].name": {
-      "pl": "Cięcie Woldo [月刀擊]",
+      "pl": "Cios półksiężycowym ostrzem",
       "kr_sha256": "1b4d799c6a519002ed666cfe7477081ac62279e5f7e405f4f257f9267e75650d",
-      "en_sha256": "029823a3fe911458ad38c6c7e8ba525b22761d9cd2190a8b87af1668da99a36a",
-      "origin": "ai"
+      "en_sha256": "029823a3fe911458ad38c6c7e8ba525b22761d9cd2190a8b87af1668da99a36a"
     },
     "dataList[id=1011402].levelList[level=2].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] Nakłada +2 Licznika [Burst]",
@@ -2755,10 +2661,9 @@
       "origin": "ai"
     },
     "dataList[id=1011402].levelList[level=2].name": {
-      "pl": "Cięcie Woldo [月刀擊]",
+      "pl": "Cios półksiężycowym ostrzem",
       "kr_sha256": "1b4d799c6a519002ed666cfe7477081ac62279e5f7e405f4f257f9267e75650d",
-      "en_sha256": "029823a3fe911458ad38c6c7e8ba525b22761d9cd2190a8b87af1668da99a36a",
-      "origin": "ai"
+      "en_sha256": "029823a3fe911458ad38c6c7e8ba525b22761d9cd2190a8b87af1668da99a36a"
     },
     "dataList[id=1011402].levelList[level=4].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] Nakłada +2 Licznika [Burst]",
@@ -2797,10 +2702,9 @@
       "origin": "ai"
     },
     "dataList[id=1011402].levelList[level=4].name": {
-      "pl": "Cięcie Woldo [月刀擊]",
+      "pl": "Cios półksiężycowym ostrzem",
       "kr_sha256": "1b4d799c6a519002ed666cfe7477081ac62279e5f7e405f4f257f9267e75650d",
-      "en_sha256": "029823a3fe911458ad38c6c7e8ba525b22761d9cd2190a8b87af1668da99a36a",
-      "origin": "ai"
+      "en_sha256": "029823a3fe911458ad38c6c7e8ba525b22761d9cd2190a8b87af1668da99a36a"
     },
     "dataList[id=1011403].levelList[level=3].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] Nakłada 2 [Burst]",
@@ -2845,10 +2749,9 @@
       "origin": "ai"
     },
     "dataList[id=1011403].levelList[level=3].name": {
-      "pl": "Szturm Awangardy",
+      "pl": "Szarża awangardy",
       "kr_sha256": "b0c2d2b0dcb11d4b0c142e344df49ec1fca5556460a704b4a269e180eecd38ab",
-      "en_sha256": "532d4018a36beb7ed971b8f40fd0388ac34941b682f75bc0fd866095a393467f",
-      "origin": "ai"
+      "en_sha256": "532d4018a36beb7ed971b8f40fd0388ac34941b682f75bc0fd866095a393467f"
     },
     "dataList[id=1011403].levelList[level=4].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] Nakłada 2 [Burst]",
@@ -2899,10 +2802,9 @@
       "origin": "ai"
     },
     "dataList[id=1011403].levelList[level=4].name": {
-      "pl": "Szturm Awangardy",
+      "pl": "Szarża awangardy",
       "kr_sha256": "b0c2d2b0dcb11d4b0c142e344df49ec1fca5556460a704b4a269e180eecd38ab",
-      "en_sha256": "532d4018a36beb7ed971b8f40fd0388ac34941b682f75bc0fd866095a393467f",
-      "origin": "ai"
+      "en_sha256": "532d4018a36beb7ed971b8f40fd0388ac34941b682f75bc0fd866095a393467f"
     },
     "dataList[id=1011404].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
@@ -2917,10 +2819,9 @@
       "origin": "ai"
     },
     "dataList[id=1011404].levelList[level=1].name": {
-      "pl": "Przed szarżą — doprowadzę do ładu.",
+      "pl": "Nim ruszę do szarży, zbiorę się w sobie.",
       "kr_sha256": "9d31e21b2f7915040d1b514a6d1b57cfafb509f3e8f1b6a32e7ee9381a64b3de",
-      "en_sha256": "3bea520e356b988a03e12dae439b647dfa3e892a1ae7bec38842023d1e116e3b",
-      "origin": "ai"
+      "en_sha256": "3bea520e356b988a03e12dae439b647dfa3e892a1ae7bec38842023d1e116e3b"
     },
     "dataList[id=1011404].levelList[level=4].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
@@ -2935,10 +2836,9 @@
       "origin": "ai"
     },
     "dataList[id=1011404].levelList[level=4].name": {
-      "pl": "Przed szarżą — doprowadzę do ładu.",
+      "pl": "Nim ruszę do szarży, zbiorę się w sobie.",
       "kr_sha256": "9d31e21b2f7915040d1b514a6d1b57cfafb509f3e8f1b6a32e7ee9381a64b3de",
-      "en_sha256": "3bea520e356b988a03e12dae439b647dfa3e892a1ae7bec38842023d1e116e3b",
-      "origin": "ai"
+      "en_sha256": "3bea520e356b988a03e12dae439b647dfa3e892a1ae7bec38842023d1e116e3b"
     },
     "dataList[id=1011405].levelList[level=3].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
@@ -3013,10 +2913,9 @@
       "origin": "ai"
     },
     "dataList[id=1011405].levelList[level=3].name": {
-      "pl": "Sierpowe Ścięcie Obsydianowego Jeźdźca Burzy [黑風馬脚月斬]",
+      "pl": "Półksiężycowe ścięcie Czarnego Wichru",
       "kr_sha256": "33e14e8d1d406735df13120645f7880501ac83ac26723a011605518aaa831a53",
-      "en_sha256": "c9fba35f0da38d12b152bd5f2c406b5ee79043bfe9af6f75a6973c0369cd0d02",
-      "origin": "ai"
+      "en_sha256": "c9fba35f0da38d12b152bd5f2c406b5ee79043bfe9af6f75a6973c0369cd0d02"
     },
     "dataList[id=1011405].levelList[level=4].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
@@ -3091,10 +2990,9 @@
       "origin": "ai"
     },
     "dataList[id=1011405].levelList[level=4].name": {
-      "pl": "Sierpowe Ścięcie Obsydianowego Jeźdźca Burzy [黑風馬脚月斬]",
+      "pl": "Półksiężycowe ścięcie Czarnego Wichru",
       "kr_sha256": "33e14e8d1d406735df13120645f7880501ac83ac26723a011605518aaa831a53",
-      "en_sha256": "c9fba35f0da38d12b152bd5f2c406b5ee79043bfe9af6f75a6973c0369cd0d02",
-      "origin": "ai"
+      "en_sha256": "c9fba35f0da38d12b152bd5f2c406b5ee79043bfe9af6f75a6973c0369cd0d02"
     },
     "dataList[id=1011501].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] Zyskuje 2 [Breath]",
@@ -3115,10 +3013,9 @@
       "origin": "ai"
     },
     "dataList[id=1011501].levelList[level=1].name": {
-      "pl": "„Owiń Trzysta Trzydzieści Razy Wstęgami Zamarzniętej Krwi”",
+      "pl": "“Owiń trzysta trzydzieści razy zamarzniętą krwią”",
       "kr_sha256": "5df987dcf8d8538c346f146334a926d487a314e9c4a78c2b30029799b7ad56fd",
-      "en_sha256": "910971ad350db18a8c415ac00f60b6b4435d112161862d8bffb44ee41fae6e6b",
-      "origin": "ai"
+      "en_sha256": "910971ad350db18a8c415ac00f60b6b4435d112161862d8bffb44ee41fae6e6b"
     },
     "dataList[id=1011501].levelList[level=2].coinlist[#1].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] Zyskuje 2 [Breath]<style=\"highlight\"></style>",
@@ -3139,10 +3036,9 @@
       "origin": "ai"
     },
     "dataList[id=1011501].levelList[level=2].name": {
-      "pl": "„Owiń Trzysta Trzydzieści Razy Wstęgami Zamarzniętej Krwi”",
+      "pl": "“Owiń trzysta trzydzieści razy zamarzniętą krwią”",
       "kr_sha256": "5df987dcf8d8538c346f146334a926d487a314e9c4a78c2b30029799b7ad56fd",
-      "en_sha256": "910971ad350db18a8c415ac00f60b6b4435d112161862d8bffb44ee41fae6e6b",
-      "origin": "ai"
+      "en_sha256": "910971ad350db18a8c415ac00f60b6b4435d112161862d8bffb44ee41fae6e6b"
     },
     "dataList[id=1011501].levelList[level=4].coinlist[#1].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] Zyskuje 2 [Breath]<style=\"highlight\"></style>",
@@ -3163,10 +3059,9 @@
       "origin": "ai"
     },
     "dataList[id=1011501].levelList[level=4].name": {
-      "pl": "„Owiń Trzysta Trzydzieści Razy Wstęgami Zamarzniętej Krwi”",
+      "pl": "“Owiń trzysta trzydzieści razy zamarzniętą krwią”",
       "kr_sha256": "5df987dcf8d8538c346f146334a926d487a314e9c4a78c2b30029799b7ad56fd",
-      "en_sha256": "910971ad350db18a8c415ac00f60b6b4435d112161862d8bffb44ee41fae6e6b",
-      "origin": "ai"
+      "en_sha256": "910971ad350db18a8c415ac00f60b6b4435d112161862d8bffb44ee41fae6e6b"
     },
     "dataList[id=1011502].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] Nakłada 2 [Sinking]",
@@ -3193,10 +3088,9 @@
       "origin": "ai"
     },
     "dataList[id=1011502].levelList[level=1].name": {
-      "pl": "„Baw się bezgłośnym klaśnięciem, przeszyj bezszelestnym żalem”",
+      "pl": "“Raduj się niemym oklaskiem, przebij w bezgłośnym żalu”",
       "kr_sha256": "4be90d842f4fb91e9990a3aa0430c041e33270423818ec6085312d9fe88fb0b4",
-      "en_sha256": "bbcf8f816c3ee9b3a22414142680e0aa777a00b2ce67720b2a4e732ff0d2ac3d",
-      "origin": "ai"
+      "en_sha256": "bbcf8f816c3ee9b3a22414142680e0aa777a00b2ce67720b2a4e732ff0d2ac3d"
     },
     "dataList[id=1011502].levelList[level=2].coinlist[#1].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] Nakłada 2 [Sinking]<style=\"highlight\"></style>",
@@ -3223,10 +3117,9 @@
       "origin": "ai"
     },
     "dataList[id=1011502].levelList[level=2].name": {
-      "pl": "„Baw się bezgłośnym klaśnięciem, przeszyj bezszelestnym żalem”",
+      "pl": "“Raduj się niemym oklaskiem, przebij w bezgłośnym żalu”",
       "kr_sha256": "4be90d842f4fb91e9990a3aa0430c041e33270423818ec6085312d9fe88fb0b4",
-      "en_sha256": "bbcf8f816c3ee9b3a22414142680e0aa777a00b2ce67720b2a4e732ff0d2ac3d",
-      "origin": "ai"
+      "en_sha256": "bbcf8f816c3ee9b3a22414142680e0aa777a00b2ce67720b2a4e732ff0d2ac3d"
     },
     "dataList[id=1011502].levelList[level=4].coinlist[#1].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] Nakłada <style=\"highlight\">3</style> [Sinking]",
@@ -3253,10 +3146,9 @@
       "origin": "ai"
     },
     "dataList[id=1011502].levelList[level=4].name": {
-      "pl": "„Baw się bezgłośnym klaśnięciem, przeszyj bezszelestnym żalem”",
+      "pl": "“Raduj się niemym oklaskiem, przebij w bezgłośnym żalu”",
       "kr_sha256": "4be90d842f4fb91e9990a3aa0430c041e33270423818ec6085312d9fe88fb0b4",
-      "en_sha256": "bbcf8f816c3ee9b3a22414142680e0aa777a00b2ce67720b2a4e732ff0d2ac3d",
-      "origin": "ai"
+      "en_sha256": "bbcf8f816c3ee9b3a22414142680e0aa777a00b2ce67720b2a4e732ff0d2ac3d"
     },
     "dataList[id=1011503].levelList[level=3].coinlist[#1].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] Zyskuje 2 [Breath]",
@@ -3295,10 +3187,9 @@
       "origin": "ai"
     },
     "dataList[id=1011503].levelList[level=3].name": {
-      "pl": "„Podnieś Ostrze i Śmiej się, Płacz Wodospadem Jak Zapach Liści”",
+      "pl": "“Wznieś i wyśmiej ostrze, wypłacz wodospad jak woń opadłych liści”",
       "kr_sha256": "49fb16e49c5838d4e0aad68fac9a6dc31efe607ab4f6c283267ca938b9112e01",
-      "en_sha256": "7d55cf37a763be566933f5635c136656499075664211df84af58d3de9a8c00ef",
-      "origin": "ai"
+      "en_sha256": "7d55cf37a763be566933f5635c136656499075664211df84af58d3de9a8c00ef"
     },
     "dataList[id=1011503].levelList[level=4].coinlist[#1].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] Zyskuje <style=\"highlight\">3</style> [Breath]",
@@ -3337,10 +3228,9 @@
       "origin": "ai"
     },
     "dataList[id=1011503].levelList[level=4].name": {
-      "pl": "„Podnieś Ostrze i Śmiej się, Płacz Wodospadem Jak Zapach Liści”",
+      "pl": "“Wznieś i wyśmiej ostrze, wypłacz wodospad jak woń opadłych liści”",
       "kr_sha256": "49fb16e49c5838d4e0aad68fac9a6dc31efe607ab4f6c283267ca938b9112e01",
-      "en_sha256": "7d55cf37a763be566933f5635c136656499075664211df84af58d3de9a8c00ef",
-      "origin": "ai"
+      "en_sha256": "7d55cf37a763be566933f5635c136656499075664211df84af58d3de9a8c00ef"
     },
     "dataList[id=1011504].levelList[level=1].desc": {
       "pl": "[StartBattle] Zyskuje +2 Licznika [Breath] (raz na turę)\n[OnSucceedEvade] Zyskuje 1 [Breath] (2 razy na turę)\n[EndBattle] Przy mniej niż [UnlockBuffAlly_2] aktywuje następujące efekty (raz na spotkanie):\n- Zyskuje [UnlockBuffAlly_2]\n- Jeżeli stos [BlessingOfIndexPrescriptAlly] jest niższy niż 6, podnosi go do 6\n- Za każdy [BlessingOfIndexPrescriptAlly] zdobyty tym efektem zyskuje 5 [KarmaOfIndexAlly] na początku następnej tury",
@@ -3349,10 +3239,9 @@
       "origin": "ai"
     },
     "dataList[id=1011504].levelList[level=1].name": {
-      "pl": "Z Nieprzewidywalnego Kaprysu",
+      "pl": "Z nieprzewidywalnego kaprysu",
       "kr_sha256": "183213ecf4ec68a8f4758377be2d02a1bcc0995cda4bf50df83a63e5387ac129",
-      "en_sha256": "0e8823df3d4505c6193b0082c0d04324af61d879ff9032e115c7345dc0b70089",
-      "origin": "ai"
+      "en_sha256": "0e8823df3d4505c6193b0082c0d04324af61d879ff9032e115c7345dc0b70089"
     },
     "dataList[id=1011504].levelList[level=4].desc": {
       "pl": "<style=\"highlight\">Przy [UnlockBuffAlly_3] Moc Monet +2</style>\n[StartBattle] Zyskuje +2 Licznika [Breath] (raz na turę)\n[OnSucceedEvade] Zyskuje <style=\"highlight\">2</style> [Breath] (2 razy na turę)\n[EndBattle] Przy mniej niż [UnlockBuffAlly_2] aktywuje następujące efekty (raz na spotkanie):\n- Zyskuje [UnlockBuffAlly_2]\n- Jeżeli stos [BlessingOfIndexPrescriptAlly] jest niższy niż 6, podnosi go do 6\n- Za każdy [BlessingOfIndexPrescriptAlly] zdobyty tym efektem zyskuje 5 [KarmaOfIndexAlly] na początku następnej tury",
@@ -3361,10 +3250,9 @@
       "origin": "ai"
     },
     "dataList[id=1011504].levelList[level=4].name": {
-      "pl": "Z Nieprzewidywalnego Kaprysu",
+      "pl": "Z nieprzewidywalnego kaprysu",
       "kr_sha256": "183213ecf4ec68a8f4758377be2d02a1bcc0995cda4bf50df83a63e5387ac129",
-      "en_sha256": "0e8823df3d4505c6193b0082c0d04324af61d879ff9032e115c7345dc0b70089",
-      "origin": "ai"
+      "en_sha256": "0e8823df3d4505c6193b0082c0d04324af61d879ff9032e115c7345dc0b70089"
     },
     "dataList[id=1011505].levelList[level=3].coinlist[#8].coindescs[#0].desc": {
       "pl": "Broń przypisana do tej monety jest na stałe Kosą",
@@ -3387,8 +3275,7 @@
     "dataList[id=1011505].levelList[level=3].name": {
       "pl": "Furioso-Replica",
       "kr_sha256": "9e916c4cdfc4117ae7cae6759f0bf7dde7c0bffa81c28c12d9c715f03c5a3705",
-      "en_sha256": "9e916c4cdfc4117ae7cae6759f0bf7dde7c0bffa81c28c12d9c715f03c5a3705",
-      "origin": "ai"
+      "en_sha256": "9e916c4cdfc4117ae7cae6759f0bf7dde7c0bffa81c28c12d9c715f03c5a3705"
     },
     "dataList[id=1011505].levelList[level=4].coinlist[#8].coindescs[#0].desc": {
       "pl": "Broń przypisana do tej monety jest na stałe Kosą<style=\"highlight\"></style>",
@@ -3417,8 +3304,7 @@
     "dataList[id=1011505].levelList[level=4].name": {
       "pl": "Furioso-Replica",
       "kr_sha256": "9e916c4cdfc4117ae7cae6759f0bf7dde7c0bffa81c28c12d9c715f03c5a3705",
-      "en_sha256": "9e916c4cdfc4117ae7cae6759f0bf7dde7c0bffa81c28c12d9c715f03c5a3705",
-      "origin": "ai"
+      "en_sha256": "9e916c4cdfc4117ae7cae6759f0bf7dde7c0bffa81c28c12d9c715f03c5a3705"
     },
     "dataList[id=1011601].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] Zyskuje +6 Licznika [Charge] (raz na Umiejętność)",
@@ -3445,10 +3331,9 @@
       "origin": "ai"
     },
     "dataList[id=1011601].levelList[level=1].name": {
-      "pl": "Cięcie Wymiaru",
+      "pl": "Przecięcie wymiaru",
       "kr_sha256": "eedb58a315901c8568132850f53fdf7f15e7675553f1da7bdc5a59742ad8a356",
-      "en_sha256": "1bedc9eca3e893b48974f9b9dd8117c60363a597b6fb95a2e9a547a526c46601",
-      "origin": "ai"
+      "en_sha256": "1bedc9eca3e893b48974f9b9dd8117c60363a597b6fb95a2e9a547a526c46601"
     },
     "dataList[id=1011601].levelList[level=2].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] Zyskuje +6 Licznika [Charge] (raz na Umiejętność)<style=\"highlight\"></style>",
@@ -3475,10 +3360,9 @@
       "origin": "ai"
     },
     "dataList[id=1011601].levelList[level=2].name": {
-      "pl": "Cięcie Wymiaru",
+      "pl": "Przecięcie wymiaru",
       "kr_sha256": "eedb58a315901c8568132850f53fdf7f15e7675553f1da7bdc5a59742ad8a356",
-      "en_sha256": "1bedc9eca3e893b48974f9b9dd8117c60363a597b6fb95a2e9a547a526c46601",
-      "origin": "ai"
+      "en_sha256": "1bedc9eca3e893b48974f9b9dd8117c60363a597b6fb95a2e9a547a526c46601"
     },
     "dataList[id=1011601].levelList[level=4].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] Zyskuje +6 Licznika [Charge] (raz na Umiejętność)<style=\"highlight\"></style>",
@@ -3505,10 +3389,9 @@
       "origin": "ai"
     },
     "dataList[id=1011601].levelList[level=4].name": {
-      "pl": "Cięcie Wymiaru",
+      "pl": "Przecięcie wymiaru",
       "kr_sha256": "eedb58a315901c8568132850f53fdf7f15e7675553f1da7bdc5a59742ad8a356",
-      "en_sha256": "1bedc9eca3e893b48974f9b9dd8117c60363a597b6fb95a2e9a547a526c46601",
-      "origin": "ai"
+      "en_sha256": "1bedc9eca3e893b48974f9b9dd8117c60363a597b6fb95a2e9a547a526c46601"
     },
     "dataList[id=1011602].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] Zyskuje +6 Licznika [Charge]",
@@ -3547,10 +3430,9 @@
       "origin": "ai"
     },
     "dataList[id=1011602].levelList[level=1].name": {
-      "pl": "Ciągłe Cięcie Wymiaru",
+      "pl": "Seria przecięć wymiaru",
       "kr_sha256": "1ff37aee26cdf10f6d831d63503fdf7b4824b2640953b6d50136b1cceb767930",
-      "en_sha256": "879de0fec233dc79216438d1ddfb288bce138241e54651ebacc2465f0727192b",
-      "origin": "ai"
+      "en_sha256": "879de0fec233dc79216438d1ddfb288bce138241e54651ebacc2465f0727192b"
     },
     "dataList[id=1011602].levelList[level=2].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] Zyskuje +6 Licznika [Charge]<style=\"highlight\"></style>",
@@ -3589,10 +3471,9 @@
       "origin": "ai"
     },
     "dataList[id=1011602].levelList[level=2].name": {
-      "pl": "Ciągłe Cięcie Wymiaru",
+      "pl": "Seria przecięć wymiaru",
       "kr_sha256": "1ff37aee26cdf10f6d831d63503fdf7b4824b2640953b6d50136b1cceb767930",
-      "en_sha256": "879de0fec233dc79216438d1ddfb288bce138241e54651ebacc2465f0727192b",
-      "origin": "ai"
+      "en_sha256": "879de0fec233dc79216438d1ddfb288bce138241e54651ebacc2465f0727192b"
     },
     "dataList[id=1011602].levelList[level=4].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] Zyskuje +6 Licznika [Charge]<style=\"highlight\"></style>",
@@ -3631,10 +3512,9 @@
       "origin": "ai"
     },
     "dataList[id=1011602].levelList[level=4].name": {
-      "pl": "Ciągłe Cięcie Wymiaru",
+      "pl": "Seria przecięć wymiaru",
       "kr_sha256": "1ff37aee26cdf10f6d831d63503fdf7b4824b2640953b6d50136b1cceb767930",
-      "en_sha256": "879de0fec233dc79216438d1ddfb288bce138241e54651ebacc2465f0727192b",
-      "origin": "ai"
+      "en_sha256": "879de0fec233dc79216438d1ddfb288bce138241e54651ebacc2465f0727192b"
     },
     "dataList[id=1011603].levelList[level=3].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] Zyskuje +1 Licznika [Charge]",
@@ -3685,10 +3565,9 @@
       "origin": "ai"
     },
     "dataList[id=1011603].levelList[level=3].name": {
-      "pl": "Rozcięcie Przestrzeni",
+      "pl": "Rozdarcie przestrzeni",
       "kr_sha256": "dea82ec45f4f99eb55f1e623cba52697261f3b52aaeda95ed19d46fcc16f26f4",
-      "en_sha256": "aa87f257221d0ddeac59c8057f9173e60991acbdb6e753db657068cafcdd2c41",
-      "origin": "ai"
+      "en_sha256": "aa87f257221d0ddeac59c8057f9173e60991acbdb6e753db657068cafcdd2c41"
     },
     "dataList[id=1011603].levelList[level=4].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] Zyskuje +1 Licznika [Charge]<style=\"highlight\"></style>",
@@ -3739,10 +3618,9 @@
       "origin": "ai"
     },
     "dataList[id=1011603].levelList[level=4].name": {
-      "pl": "Rozcięcie Przestrzeni",
+      "pl": "Rozdarcie przestrzeni",
       "kr_sha256": "dea82ec45f4f99eb55f1e623cba52697261f3b52aaeda95ed19d46fcc16f26f4",
-      "en_sha256": "aa87f257221d0ddeac59c8057f9173e60991acbdb6e753db657068cafcdd2c41",
-      "origin": "ai"
+      "en_sha256": "aa87f257221d0ddeac59c8057f9173e60991acbdb6e753db657068cafcdd2c41"
     },
     "dataList[id=1011604].levelList[level=1].desc": {
       "pl": "[StartBattle] Zyskuje 1 [DriftingDimensionYisang] i 1 [FourDimensionYisang] (raz na turę)\n - Przy 3+ Mocy [Charge] zyskuje dodatkowy 1 stos powyższych efektów\n\n[StartBattle] Przy mniej niż 7 Licznika [Charge] zużywa (7 - Licznik [Charge] tej jednostki)% HP, by zdobyć do 7 Licznika [Charge] (HP tej jednostki nie może spaść do 0 przez ten efekt; zaokrąglone w dół)\n\n[StartBattle] Przy więcej niż 15 Licznika [Charge] zużywa do 10 nadwyżkowego Licznika [Charge] i stosuje:\n - Odzyskuje (zużyta wartość)% HP\n - Zyskuje (zużyta wartość / 3) [Agility] w następnej turze (zaokrąglone w dół)",
@@ -3753,8 +3631,7 @@
     "dataList[id=1011604].levelList[level=1].name": {
       "pl": "Unik",
       "kr_sha256": "36ef7ada0ab2d08d5368ed6d46474882fa1cbad2847f0823b82be92924a17c21",
-      "en_sha256": "f7178c97c8cbc29f9a1b521056a264a5ebb889ab751bf9c1470c8d3f2af9c2df",
-      "origin": "ai"
+      "en_sha256": "f7178c97c8cbc29f9a1b521056a264a5ebb889ab751bf9c1470c8d3f2af9c2df"
     },
     "dataList[id=1011604].levelList[level=4].desc": {
       "pl": "<style=\"highlight\">[StartBattle] Zyskuje [ChargeForceField] równe Mocy [Charge] tej jednostki (raz na turę; maks. 5)</style>\n[StartBattle] Zyskuje 1 [DriftingDimensionYisang] i 1 [FourDimensionYisang] (raz na turę)\n - Przy 3+ Mocy [Charge] zyskuje dodatkowy 1 stos powyższych efektów\n\n[StartBattle] Przy mniej niż 7 Licznika [Charge] zużywa (7 - Licznik [Charge] tej jednostki)% HP, by zdobyć do 7 Licznika [Charge] (HP tej jednostki nie może spaść do 0 przez ten efekt; zaokrąglone w dół)\n\n[StartBattle] Przy więcej niż 15 Licznika [Charge] zużywa do 10 nadwyżkowego Licznika [Charge] i stosuje:\n - Odzyskuje (zużyta wartość)% HP\n - Zyskuje (zużyta wartość / 3) [Agility] w następnej turze (zaokrąglone w dół)",
@@ -3765,8 +3642,7 @@
     "dataList[id=1011604].levelList[level=4].name": {
       "pl": "Unik",
       "kr_sha256": "36ef7ada0ab2d08d5368ed6d46474882fa1cbad2847f0823b82be92924a17c21",
-      "en_sha256": "f7178c97c8cbc29f9a1b521056a264a5ebb889ab751bf9c1470c8d3f2af9c2df",
-      "origin": "ai"
+      "en_sha256": "f7178c97c8cbc29f9a1b521056a264a5ebb889ab751bf9c1470c8d3f2af9c2df"
     },
     "dataList[id=1011605].levelList[level=3].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] Zyskuje 1 [FourDimensionYisang]",
@@ -3859,10 +3735,9 @@
       "origin": "ai"
     },
     "dataList[id=1011605].levelList[level=3].name": {
-      "pl": "Czterowymiarowe Złamanie Szeregów Czasu",
+      "pl": "Przecięcie szeregu czasowego w czterowymiarowym załamaniu",
       "kr_sha256": "f3727a07936b20268e768be6325e271c7cce414dab6c0b2c8842c656610d143e",
-      "en_sha256": "39650d8e810bedd565b316764dc2487de3a933994fd703e27371311e7f568649",
-      "origin": "ai"
+      "en_sha256": "39650d8e810bedd565b316764dc2487de3a933994fd703e27371311e7f568649"
     },
     "dataList[id=1011701].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] Zyskuje +6 Licznika [ChargeNoirAlly]",

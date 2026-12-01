@@ -32,7 +32,7 @@ Obrażenia Przełamania przeciw wrogom z [Wstrząs] +10%
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                   |
 | ----------------- | --------------------------------------------------------------------------------------------------------- |
@@ -44,19 +44,19 @@ Obrażenia Przełamania przeciw wrogom z [Wstrząs] +10%
 
 *Opis:* Część
 
-##### Umiejętność: Obsługa Zlecenia
+##### Umiejętność: Załatwienie zlecenia
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Cięcie |          3 |         +3 |      2 |    1 |
 
-##### Umiejętność: Miecz Zachodzącego Słońca
+##### Umiejętność: Ostrze barwy zachodu
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Cięcie |          3 |         +3 |      3 |    1 |
 
-##### Umiejętność: Napiętnowanie
+##### Umiejętność: Piętno
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -92,7 +92,7 @@ Obrażenia Przełamania przeciw wrogom z [Wstrząs] +10%
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                    |
 | ----------------- | ---------------------------------------------------------------------------------------------------------- |
@@ -104,43 +104,43 @@ Obrażenia Przełamania przeciw wrogom z [Wstrząs] +10%
 
 *Opis:* Część
 
-##### Umiejętność: Obsługa Zlecenia
+##### Umiejętność: Załatwienie zlecenia
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Cięcie |          3 |         +2 |      2 |    1 |
 
-##### Umiejętność: Błysk Świtu
+##### Umiejętność: Błysk świtu
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Cięcie |          3 |         +2 |      2 |    1 |
 
-##### Umiejętność: Miecz Zachodzącego Słońca
+##### Umiejętność: Ostrze barwy zachodu
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          3 |         +2 |      3 |    1 |
 
-##### Umiejętność: Rozszczepiacz Świtu
+##### Umiejętność: Ostrze rozcinające świt
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Cięcie |          4 |         +3 |      2 |    1 |
 
-##### Umiejętność: Świt
+##### Umiejętność: Brzask
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Cięcie |          4 |         +4 |      2 |    3 |
 
-##### Umiejętność: Strażnik
+##### Umiejętność: Obrońca
 
 | Poz. | Grzech | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | obrona: blok |          8 |         +6 |      1 |    1 |
 
-##### Umiejętność: Zadymka
+##### Umiejętność: Drżenie powietrza
 
 | Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
@@ -170,7 +170,7 @@ Obrażenia Przełamania przeciw wrogom z [Wstrząs] +10%
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                 |
 | ----------------- | ----------------------------------------------------------------------------------------------------------------------- |
@@ -182,37 +182,37 @@ Obrażenia Przełamania przeciw wrogom z [Wstrząs] +10%
 
 *Opis:* Część
 
-##### Umiejętność: Obsługa Zlecenia
+##### Umiejętność: Załatwienie zlecenia
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Cięcie |          3 |         +3 |      2 |    1 |
 
-##### Umiejętność: Cięcie Motyla
+##### Umiejętność: Cięcie motyla
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Cięcie |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Wystrzał
+##### Umiejętność: Wyrzut
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Cięcie |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Wystrzał - Wysokie Słońce
+##### Umiejętność: Wyrzut - Południe
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Cięcie |          4 |         +3 |      3 |    3 |
 
-##### Umiejętność: Napiętnowanie
+##### Umiejętność: Piętno
 
 | Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | obrona: kontra |          4 |         +4 |      2 |    1 |
 
-##### Umiejętność: Łączenie
+##### Umiejętność: Wspólne natarcie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -242,7 +242,7 @@ Obrażenia Przełamania przeciw wrogom z [Wstrząs] +10%
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                    |
 | ----------------- | ---------------------------------------------------------------------------------------------------------- |
@@ -254,37 +254,37 @@ Obrażenia Przełamania przeciw wrogom z [Wstrząs] +10%
 
 *Opis:* Część
 
-##### Umiejętność: Szybkie Dzierżenie
+##### Umiejętność: Błyskawiczne pchnięcia
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |          3 |         +3 |      3 |    1 |
 
-##### Umiejętność: Błyskawiczna Włócznia
+##### Umiejętność: Iskrząca włócznia
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Kłucie |          4 |         +4 |      2 |    1 |
 
-##### Umiejętność: Pchnięcie
+##### Umiejętność: Wbicie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Kłucie |          8 |        +10 |      1 |    1 |
 
-##### Umiejętność: Przyjęcie Szyku Klina
+##### Umiejętność: Szyk klina
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Kłucie |          5 |         +5 |      3 |    1 |
 
-##### Umiejętność: Wyrównanie Oddechu
+##### Umiejętność: Złapanie oddechu
 
 | Poz. | Grzech        | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | obrona: unik |          8 |         +8 |      1 |    1 |
 
-##### Umiejętność: Zejdź z Drogi.
+##### Umiejętność: Odsuń się.
 
 | Poz. | Grzech   | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | -------------- | ---------: | ---------: | -----: | ---: |
@@ -314,7 +314,7 @@ Obrażenia Przełamania przeciw wrogom z [Wstrząs] +10%
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                |
 | ----------------- | ---------------------------------------------------------------------------------------------------------------------- |
@@ -332,25 +332,25 @@ Obrażenia Przełamania przeciw wrogom z [Wstrząs] +10%
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Kłucie |          3 |         +3 |      2 |    1 |
 
-##### Umiejętność: Korzystając z Impetu
+##### Umiejętność: Na fali natarcia
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Kłucie |          3 |         +3 |      3 |    1 |
 
-##### Umiejętność: Zamieć Włócznią
+##### Umiejętność: Zamach włócznią
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Kłucie |          2 |         +3 |      4 |    1 |
 
-##### Umiejętność: Przebiję cię Szybko i Pewnie
+##### Umiejętność: Przebiję cię szybko i pewnie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Kłucie |          5 |         +3 |      3 |    1 |
 
-##### Umiejętność: Wyrównanie Oddechu
+##### Umiejętność: Złapanie oddechu
 
 | Poz. | Grzech        | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -380,7 +380,7 @@ Obrażenia Przełamania przeciw wrogom z [Wstrząs] +10%
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                |
 | ----------------- | ---------------------------------------------------------------------------------------------------------------------- |
@@ -398,25 +398,25 @@ Obrażenia Przełamania przeciw wrogom z [Wstrząs] +10%
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Kłucie |          6 |         +4 |      1 |    1 |
 
-##### Umiejętność: Uderzenie w Szczelinę
+##### Umiejętność: Cios w lukę
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Kłucie |          4 |         +5 |      2 |    1 |
 
-##### Umiejętność: Zamieć Włócznią
+##### Umiejętność: Zamach włócznią
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Kłucie |          4 |         +4 |      3 |    1 |
 
-##### Umiejętność: Moja włócznia przebije cię bez chyby.
+##### Umiejętność: Ma włócznia przebije cię na wylot!
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Kłucie |          5 |         +4 |      3 |    1 |
 
-##### Umiejętność: Wyrównanie Oddechu
+##### Umiejętność: Złapanie oddechu
 
 | Poz. | Grzech | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------------ | ---------: | ---------: | -----: | ---: |
@@ -446,7 +446,7 @@ Obrażenia Przełamania przeciw wrogom z [Wstrząs] +10%
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                   |
 | ----------------- | --------------------------------------------------------------------------------------------------------- |
@@ -458,19 +458,19 @@ Obrażenia Przełamania przeciw wrogom z [Wstrząs] +10%
 
 *Opis:* Część
 
-##### Umiejętność: Obsługa Zlecenia
+##### Umiejętność: Załatwienie zlecenia
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Cięcie |          3 |         +3 |      2 |    1 |
 
-##### Umiejętność: Miecz Zachodzącego Słońca
+##### Umiejętność: Ostrze barwy zachodu
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Cięcie |          3 |         +3 |      3 |    1 |
 
-##### Umiejętność: Napiętnowanie
+##### Umiejętność: Piętno
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -512,7 +512,7 @@ Zadawane obrażenia wrogom z [Podpalenie] +25%
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                             |
 | ----------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
@@ -524,31 +524,31 @@ Zadawane obrażenia wrogom z [Podpalenie] +25%
 
 *Opis:* Część
 
-##### Umiejętność: Smutny Zmierzch
+##### Umiejętność: Smętna zorza wieczorna
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Cięcie |          4 |         +5 |      2 |    1 |
 
-##### Umiejętność: Tarcza z Piór
+##### Umiejętność: Tarcza z piór
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          4 |         +5 |      2 |    1 |
 
-##### Umiejętność: Żarzący się Miecz
+##### Umiejętność: Rozżarzone ostrze
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Cięcie |          4 |         +4 |      3 |    1 |
 
-##### Umiejętność: Gwałtowny Napór
+##### Umiejętność: Zaciekła szarża
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          7 |         +7 |      1 |    1 |
 
-##### Umiejętność: Płonący Cios
+##### Umiejętność: Płonący cios
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |

@@ -17,7 +17,7 @@
 | Worek na Zwłoki         | Podstawowe E.G.O Heathcliffa      |
 | Słup Telegraficzny      | Wyłączny Sprzęt E.G.O Heathcliffa |
 | AEDD                    | Wyłączny Sprzęt E.G.O Heathcliffa |
-| Ya Śūnyatā Tad Rūpam    | Wyłączny Sprzęt E.G.O Heathcliffa |
+| Pustka jest formą       | Wyłączny Sprzęt E.G.O Heathcliffa |
 | Holiday                 | Wyłączny Sprzęt E.G.O Heathcliffa |
 | Więzy                   | Wyłączny Sprzęt E.G.O Heathcliffa |
 | Złowieszcza Kula        | Wyłączny Sprzęt E.G.O Heathcliffa |
@@ -142,11 +142,11 @@ Moneta 1: [Przy Trafieniu] zużywa wszystkie Liczniki [Ładowanie], zadając dod
 Moneta 1: [Koniec Ataku] zużywa wszystkie Liczniki [Ładowanie]  
 Moneta 1: [Koniec Ataku Rewersem] zużywa 10% Maks. HP, zyskując +10 Licznika [Ładowanie]
 
-### Ya Śūnyatā Tad Rūpam
+### Pustka jest formą
 
 *Wyłączny Sprzęt E.G.O Heathcliffa*
 
-#### Przebudzenie: Ya Śūnyatā Tad Rūpam
+#### Przebudzenie: Pustka jest formą
 
 | Ulepszenie | Grzech | Typ | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | --- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -164,7 +164,7 @@ Moneta 1: [Koniec Ataku] odzyskuje 17 SP dla 4 innych sojuszników z najniższym
 Moneta 1: [Przy Trafieniu] nakłada 2 [Spadek Mocy Ataku] następnej tury  
 Moneta 1: [Koniec Ataku] odzyskuje 25 SP dla 4 innych sojuszników z najniższym SP
 
-#### Erozja: Ya Śūnyatā Tad Rūpam
+#### Erozja: Pustka jest formą
 
 | Ulepszenie | Grzech | Typ | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | --- | ---------: | ---------: | -----: | -----------: | ---: |

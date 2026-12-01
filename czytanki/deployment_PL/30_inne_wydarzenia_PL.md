@@ -6,9 +6,9 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 ### Etap 2
 
-- **Fala 1:** Zdeterminowany Członek Klanu Kurokumo ×2 (poz. 50); Spięty Członek Klanu Kurokumo ×3 (poz. 50); Zdeterminowany Członek Klanu Kurokumo ×1 (poz. 50) (wsparcie); Zdeterminowany Członek Klanu Kurokumo ×1 (poz. 50) (wsparcie); Spięty Członek Klanu Kurokumo ×1 (poz. 50) (wsparcie); Spięty Członek Klanu Kurokumo ×1 (poz. 50) (wsparcie); Spięty Członek Klanu Kurokumo ×1 (poz. 50) (wsparcie); Spięty Członek Klanu Kurokumo ×1 (poz. 50) (wsparcie)
+- **Fala 1:** Zdeterminowany członek Klanu Kurokumo ×2 (poz. 50); Spięty członek Klanu Kurokumo ×3 (poz. 50); Zdeterminowany członek Klanu Kurokumo ×1 (poz. 50) (wsparcie); Zdeterminowany członek Klanu Kurokumo ×1 (poz. 50) (wsparcie); Spięty członek Klanu Kurokumo ×1 (poz. 50) (wsparcie); Spięty członek Klanu Kurokumo ×1 (poz. 50) (wsparcie); Spięty członek Klanu Kurokumo ×1 (poz. 50) (wsparcie); Spięty członek Klanu Kurokumo ×1 (poz. 50) (wsparcie)
 
-#### Zdeterminowany Członek Klanu Kurokumo
+#### Zdeterminowany członek Klanu Kurokumo
 
 *Wystąpienia w tej części: ×21 w 6 spotkaniach (poz. 50) · też jako wsparcie.*
 
@@ -34,13 +34,13 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          2 |         +3 |      2 |    1 |
 
-##### Umiejętność: Skupione Uderzenie
+##### Umiejętność: Fa Jin
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          5 |         +6 |      1 |    1 |
 
-##### Umiejętność: Rozpadająca się Chmura
+##### Umiejętność: Rozpierzchłe chmury
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -54,7 +54,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
 
-#### Spięty Członek Klanu Kurokumo
+#### Spięty członek Klanu Kurokumo
 
 *Wystąpienia w tej części: ×35 w 8 spotkaniach (poz. 50) · też jako wsparcie.*
 
@@ -80,13 +80,13 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          3 |         +5 |      1 |    1 |
 
-##### Umiejętność: Rozcięcie
+##### Umiejętność: Rozpłatanie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          4 |         +7 |      1 |    1 |
 
-##### Umiejętność: Ostre Cięcie
+##### Umiejętność: Ostre cięcie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -102,11 +102,11 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 ### Etap 3
 
-- **Fala 1:** Spięty Członek Klanu Kurokumo ×3 (poz. 50); Wprawna Członkini Klanu Kurokumo ×2 (poz. 50); Spięty Członek Klanu Kurokumo ×1 (poz. 50) (wsparcie); Wprawna Członkini Klanu Kurokumo ×1 (poz. 50) (wsparcie); Spięty Członek Klanu Kurokumo ×1 (poz. 50) (wsparcie); Wprawna Członkini Klanu Kurokumo ×1 (poz. 50) (wsparcie); Spięty Członek Klanu Kurokumo ×1 (poz. 50) (wsparcie); Wprawna Członkini Klanu Kurokumo ×1 (poz. 50) (wsparcie)
+- **Fala 1:** Spięty członek Klanu Kurokumo ×3 (poz. 50); Wprawna członkini Klanu Kurokumo ×2 (poz. 50); Spięty członek Klanu Kurokumo ×1 (poz. 50) (wsparcie); Wprawna członkini Klanu Kurokumo ×1 (poz. 50) (wsparcie); Spięty członek Klanu Kurokumo ×1 (poz. 50) (wsparcie); Wprawna członkini Klanu Kurokumo ×1 (poz. 50) (wsparcie); Spięty członek Klanu Kurokumo ×1 (poz. 50) (wsparcie); Wprawna członkini Klanu Kurokumo ×1 (poz. 50) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Spięty Członek Klanu Kurokumo.*
+*Opis przy wcześniejszym spotkaniu: Spięty członek Klanu Kurokumo.*
 
-#### Wprawna Członkini Klanu Kurokumo
+#### Wprawna członkini Klanu Kurokumo
 
 *Wystąpienia w tej części: ×16 w 6 spotkaniach (poz. 50) · też jako wsparcie.*
 
@@ -126,25 +126,25 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Opis:* Główne Ciało
 
-##### Umiejętność: Cięcie w Dół
+##### Umiejętność: Cięcie w dół
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          3 |         +3 |      2 |    1 |
 
-##### Umiejętność: Odbite Cięcie
+##### Umiejętność: Cięcie z obrotu
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          4 |         +6 |      1 |    1 |
 
-##### Umiejętność: Skupione Uderzenie
+##### Umiejętność: Fa Jin
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Cięcie |          5 |         +4 |      2 |    1 |
 
-##### Umiejętność: Garda
+##### Umiejętność: Obrona
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -154,11 +154,11 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 ### Etap 4
 
-- **Fala 1:** Spięty Członek Klanu Kurokumo ×3 (poz. 50); Zmęczona Członkini Klanu Kurokumo ×2 (poz. 50); Spięty Członek Klanu Kurokumo ×1 (poz. 50) (wsparcie); Zmęczona Członkini Klanu Kurokumo ×1 (poz. 50) (wsparcie); Spięty Członek Klanu Kurokumo ×1 (poz. 50) (wsparcie); Zmęczona Członkini Klanu Kurokumo ×1 (poz. 50) (wsparcie); Spięty Członek Klanu Kurokumo ×1 (poz. 50) (wsparcie); Zmęczona Członkini Klanu Kurokumo ×1 (poz. 50) (wsparcie)
+- **Fala 1:** Spięty członek Klanu Kurokumo ×3 (poz. 50); Znużona członkini Klanu Kurokumo ×2 (poz. 50); Spięty członek Klanu Kurokumo ×1 (poz. 50) (wsparcie); Znużona członkini Klanu Kurokumo ×1 (poz. 50) (wsparcie); Spięty członek Klanu Kurokumo ×1 (poz. 50) (wsparcie); Znużona członkini Klanu Kurokumo ×1 (poz. 50) (wsparcie); Spięty członek Klanu Kurokumo ×1 (poz. 50) (wsparcie); Znużona członkini Klanu Kurokumo ×1 (poz. 50) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Spięty Członek Klanu Kurokumo.*
+*Opis przy wcześniejszym spotkaniu: Spięty członek Klanu Kurokumo.*
 
-#### Zmęczona Członkini Klanu Kurokumo
+#### Znużona członkini Klanu Kurokumo
 
 *Wystąpienia w tej części: ×14 w 6 spotkaniach (poz. 50) · też jako wsparcie.*
 
@@ -178,7 +178,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Opis:* Główne Ciało
 
-##### Umiejętność: Przebijające Cięcie
+##### Umiejętność: Wwiercające się cięcie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -190,13 +190,13 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          4 |         +7 |      1 |    1 |
 
-##### Umiejętność: Skupione Uderzenie
+##### Umiejętność: Fa Jin
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Cięcie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Garda
+##### Umiejętność: Obrona
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -206,34 +206,34 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 ### Etap 5
 
-- **Fala 1:** Spięty Członek Klanu Kurokumo ×3 (poz. 50); Wprawna Członkini Klanu Kurokumo ×2 (poz. 50); Zdeterminowany Członek Klanu Kurokumo ×1 (poz. 50) (wsparcie); Zdeterminowany Członek Klanu Kurokumo ×1 (poz. 50) (wsparcie); Spięty Członek Klanu Kurokumo ×1 (poz. 50) (wsparcie); Wprawna Członkini Klanu Kurokumo ×1 (poz. 50) (wsparcie); Wprawna Członkini Klanu Kurokumo ×1 (poz. 50) (wsparcie); Zmęczona Członkini Klanu Kurokumo ×1 (poz. 50) (wsparcie)
+- **Fala 1:** Spięty członek Klanu Kurokumo ×3 (poz. 50); Wprawna członkini Klanu Kurokumo ×2 (poz. 50); Zdeterminowany członek Klanu Kurokumo ×1 (poz. 50) (wsparcie); Zdeterminowany członek Klanu Kurokumo ×1 (poz. 50) (wsparcie); Spięty członek Klanu Kurokumo ×1 (poz. 50) (wsparcie); Wprawna członkini Klanu Kurokumo ×1 (poz. 50) (wsparcie); Wprawna członkini Klanu Kurokumo ×1 (poz. 50) (wsparcie); Znużona członkini Klanu Kurokumo ×1 (poz. 50) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Spięty Członek Klanu Kurokumo, Wprawna Członkini Klanu Kurokumo, Zdeterminowany Członek Klanu Kurokumo, Zmęczona Członkini Klanu Kurokumo.*
+*Opis przy wcześniejszym spotkaniu: Spięty członek Klanu Kurokumo, Wprawna członkini Klanu Kurokumo, Zdeterminowany członek Klanu Kurokumo, Znużona członkini Klanu Kurokumo.*
 
 ### Etap 6
 
-- **Fala 1:** Zdeterminowany Członek Klanu Kurokumo ×2 (poz. 50); Spięty Członek Klanu Kurokumo ×2 (poz. 50); Wprawna Członkini Klanu Kurokumo ×1 (poz. 50); Zdeterminowany Członek Klanu Kurokumo ×1 (poz. 50) (wsparcie); Spięty Członek Klanu Kurokumo ×1 (poz. 50) (wsparcie); Zdeterminowany Członek Klanu Kurokumo ×1 (poz. 50) (wsparcie); Spięty Członek Klanu Kurokumo ×1 (poz. 50) (wsparcie); Wprawna Członkini Klanu Kurokumo ×1 (poz. 50) (wsparcie); Zmęczona Członkini Klanu Kurokumo ×1 (poz. 50) (wsparcie)
+- **Fala 1:** Zdeterminowany członek Klanu Kurokumo ×2 (poz. 50); Spięty członek Klanu Kurokumo ×2 (poz. 50); Wprawna członkini Klanu Kurokumo ×1 (poz. 50); Zdeterminowany członek Klanu Kurokumo ×1 (poz. 50) (wsparcie); Spięty członek Klanu Kurokumo ×1 (poz. 50) (wsparcie); Zdeterminowany członek Klanu Kurokumo ×1 (poz. 50) (wsparcie); Spięty członek Klanu Kurokumo ×1 (poz. 50) (wsparcie); Wprawna członkini Klanu Kurokumo ×1 (poz. 50) (wsparcie); Znużona członkini Klanu Kurokumo ×1 (poz. 50) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Zdeterminowany Członek Klanu Kurokumo, Spięty Członek Klanu Kurokumo, Wprawna Członkini Klanu Kurokumo, Zmęczona Członkini Klanu Kurokumo.*
+*Opis przy wcześniejszym spotkaniu: Zdeterminowany członek Klanu Kurokumo, Spięty członek Klanu Kurokumo, Wprawna członkini Klanu Kurokumo, Znużona członkini Klanu Kurokumo.*
 
 ### Etap 7
 
-- **Fala 1:** Zdeterminowany Członek Klanu Kurokumo ×2 (poz. 50); Spięty Członek Klanu Kurokumo ×1 (poz. 50); Wprawna Członkini Klanu Kurokumo ×1 (poz. 50); Zmęczona Członkini Klanu Kurokumo ×1 (poz. 50); Zdeterminowany Członek Klanu Kurokumo ×1 (poz. 50) (wsparcie); Spięty Członek Klanu Kurokumo ×1 (poz. 50) (wsparcie); Zdeterminowany Członek Klanu Kurokumo ×1 (poz. 50) (wsparcie); Spięty Członek Klanu Kurokumo ×1 (poz. 50) (wsparcie); Wprawna Członkini Klanu Kurokumo ×1 (poz. 50) (wsparcie); Zmęczona Członkini Klanu Kurokumo ×1 (poz. 50) (wsparcie)
+- **Fala 1:** Zdeterminowany członek Klanu Kurokumo ×2 (poz. 50); Spięty członek Klanu Kurokumo ×1 (poz. 50); Wprawna członkini Klanu Kurokumo ×1 (poz. 50); Znużona członkini Klanu Kurokumo ×1 (poz. 50); Zdeterminowany członek Klanu Kurokumo ×1 (poz. 50) (wsparcie); Spięty członek Klanu Kurokumo ×1 (poz. 50) (wsparcie); Zdeterminowany członek Klanu Kurokumo ×1 (poz. 50) (wsparcie); Spięty członek Klanu Kurokumo ×1 (poz. 50) (wsparcie); Wprawna członkini Klanu Kurokumo ×1 (poz. 50) (wsparcie); Znużona członkini Klanu Kurokumo ×1 (poz. 50) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Zdeterminowany Członek Klanu Kurokumo, Spięty Członek Klanu Kurokumo, Wprawna Członkini Klanu Kurokumo, Zmęczona Członkini Klanu Kurokumo.*
+*Opis przy wcześniejszym spotkaniu: Zdeterminowany członek Klanu Kurokumo, Spięty członek Klanu Kurokumo, Wprawna członkini Klanu Kurokumo, Znużona członkini Klanu Kurokumo.*
 
 ### Etap 8
 
-- **Fala 1:** Zdeterminowany Członek Klanu Kurokumo ×2 (poz. 50); Spięty Członek Klanu Kurokumo ×1 (poz. 50); Wprawna Członkini Klanu Kurokumo ×1 (poz. 50); Zmęczona Członkini Klanu Kurokumo ×1 (poz. 50); Zdeterminowany Członek Klanu Kurokumo ×1 (poz. 50) (wsparcie); Spięty Członek Klanu Kurokumo ×1 (poz. 50) (wsparcie); Zmęczona Członkini Klanu Kurokumo ×1 (poz. 50) (wsparcie); Zdeterminowany Członek Klanu Kurokumo ×1 (poz. 50) (wsparcie); Spięty Członek Klanu Kurokumo ×1 (poz. 50) (wsparcie); Zmęczona Członkini Klanu Kurokumo ×1 (poz. 50) (wsparcie)
+- **Fala 1:** Zdeterminowany członek Klanu Kurokumo ×2 (poz. 50); Spięty członek Klanu Kurokumo ×1 (poz. 50); Wprawna członkini Klanu Kurokumo ×1 (poz. 50); Znużona członkini Klanu Kurokumo ×1 (poz. 50); Zdeterminowany członek Klanu Kurokumo ×1 (poz. 50) (wsparcie); Spięty członek Klanu Kurokumo ×1 (poz. 50) (wsparcie); Znużona członkini Klanu Kurokumo ×1 (poz. 50) (wsparcie); Zdeterminowany członek Klanu Kurokumo ×1 (poz. 50) (wsparcie); Spięty członek Klanu Kurokumo ×1 (poz. 50) (wsparcie); Znużona członkini Klanu Kurokumo ×1 (poz. 50) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Zdeterminowany Członek Klanu Kurokumo, Spięty Członek Klanu Kurokumo, Wprawna Członkini Klanu Kurokumo, Zmęczona Członkini Klanu Kurokumo.*
+*Opis przy wcześniejszym spotkaniu: Zdeterminowany członek Klanu Kurokumo, Spięty członek Klanu Kurokumo, Wprawna członkini Klanu Kurokumo, Znużona członkini Klanu Kurokumo.*
 
 ### Etap 9
 
-- **Fala 1:** Peccatulum Gniewu ×2 (poz. 50); Peccatulum Przygnębienia ×2 (poz. 50)
-- **Fala 2:** Peccatulum Gniewu ×1 (poz. 50); Peccatulum Przygnębienia ×1 (poz. 50); Peccatula Gniewu? ×2 (poz. 50); Peccatula Przygnębienia? ×2 (poz. 50)
+- **Fala 1:** Peccatulum Irae ×2 (poz. 50); Peccatulum Morositatis ×2 (poz. 50)
+- **Fala 2:** Peccatulum Irae ×1 (poz. 50); Peccatulum Morositatis ×1 (poz. 50); Peccatulum Irae? ×2 (poz. 50); Peccatulum Morositatis? ×2 (poz. 50)
 
-#### Peccatulum Gniewu
+#### Peccatulum Irae
 
 *Wystąpienia w tej części: ×13 w 8 spotkaniach (poz. 40, 50).*
 
@@ -260,19 +260,19 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Opis:* Część
 
-##### Umiejętność: Wypalanie (×3)
+##### Umiejętność: Przypalanie (×3)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Kłucie |          1 |         +3 |      2 |    1 |
 
-##### Umiejętność: Wybuchowy Gniew
+##### Umiejętność: Wybuchowy gniew
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Kłucie |          1 |        +10 |      1 |    1 |
 
-#### Peccatulum Przygnębienia
+#### Peccatulum Morositatis
 
 *Wystąpienia w tej części: ×11 w 7 spotkaniach (poz. 40, 50).*
 
@@ -299,19 +299,19 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Opis:* Część
 
-##### Umiejętność: Strzelanie Serią
+##### Umiejętność: Wystrzał
 
 | Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Kłucie |          2 |         +1 |      2 |    1 |
 
-##### Umiejętność: Wybuchająca Przygnębienie
+##### Umiejętność: Wybuch przygnębienia
 
 | Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Obuch |          3 |         +6 |      1 |    1 |
 
-#### Peccatula Gniewu?
+#### Peccatulum Irae?
 
 *Wystąpienia w tej części: ×17 w 9 spotkaniach (poz. 40, 50).*
 
@@ -326,7 +326,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                                     |
 | ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -344,13 +344,13 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Kłucie |          4 |         +5 |      1 |    1 |
 
-##### Umiejętność: Bicz Ogonem
+##### Umiejętność: Smagnięcie ogonem
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Cięcie |          4 |         +7 |      1 |    1 |
 
-##### Umiejętność: Wdmuchnięcie Tchnienia
+##### Umiejętność: Tchnięcie oddechu
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -362,7 +362,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | obrona: kontra |          4 |         +4 |      1 |    1 |
 
-#### Peccatula Przygnębienia?
+#### Peccatulum Morositatis?
 
 *Wystąpienia w tej części: ×14 w 8 spotkaniach (poz. 40, 50).*
 
@@ -377,7 +377,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                                       |
 | ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -389,19 +389,19 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Opis:* Część
 
-##### Umiejętność: Wpadnięcie
+##### Umiejętność: Wskok
 
 | Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Obuch |          4 |         +2 |      2 |    1 |
 
-##### Umiejętność: Zgryzienie
+##### Umiejętność: Ostra odpowiedź
 
 | Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Cięcie |          4 |         +8 |      1 |    1 |
 
-##### Umiejętność: Wodna Bomba
+##### Umiejętność: Bomba wodna
 
 | Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
@@ -415,11 +415,11 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 ### Etap 10
 
-- **Fala 1:** Zdeterminowany Członek Klanu Kurokumo ×2 (poz. 50); Spięty Członek Klanu Kurokumo ×1 (poz. 50); Wprawna Członkini Klanu Kurokumo ×1 (poz. 50); Zmęczona Członkini Klanu Kurokumo ×1 (poz. 50); Zdeterminowany Członek Klanu Kurokumo ×1 (poz. 50) (wsparcie); Spięty Członek Klanu Kurokumo ×1 (poz. 50) (wsparcie); Wprawna Członkini Klanu Kurokumo ×1 (poz. 50) (wsparcie); Zmęczona Członkini Klanu Kurokumo ×1 (poz. 50) (wsparcie); Jun, Kapitan Klanu Kurokumo ×1 (poz. 50) (wsparcie)
+- **Fala 1:** Zdeterminowany członek Klanu Kurokumo ×2 (poz. 50); Spięty członek Klanu Kurokumo ×1 (poz. 50); Wprawna członkini Klanu Kurokumo ×1 (poz. 50); Znużona członkini Klanu Kurokumo ×1 (poz. 50); Zdeterminowany członek Klanu Kurokumo ×1 (poz. 50) (wsparcie); Spięty członek Klanu Kurokumo ×1 (poz. 50) (wsparcie); Wprawna członkini Klanu Kurokumo ×1 (poz. 50) (wsparcie); Znużona członkini Klanu Kurokumo ×1 (poz. 50) (wsparcie); Wicedowódca Klanu Kurokumo Jun ×1 (poz. 50) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Zdeterminowany Członek Klanu Kurokumo, Spięty Członek Klanu Kurokumo, Wprawna Członkini Klanu Kurokumo, Zmęczona Członkini Klanu Kurokumo.*
+*Opis przy wcześniejszym spotkaniu: Zdeterminowany członek Klanu Kurokumo, Spięty członek Klanu Kurokumo, Wprawna członkini Klanu Kurokumo, Znużona członkini Klanu Kurokumo.*
 
-#### Jun, Kapitan Klanu Kurokumo
+#### Wicedowódca Klanu Kurokumo Jun
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 50) · też jako wsparcie.*
 
@@ -439,7 +439,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Opis:* Główne Ciało
 
-##### Umiejętność: Chmura Cienia
+##### Umiejętność: Czarna chmura
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -451,25 +451,25 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Soczewkowate Cięcie
+##### Umiejętność: Cięcie chmury
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Cięcie |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Ostra Krawędź
+##### Umiejętność: Wyostrzone ostrze
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Cięcie |          4 |         +4 |      2 |    1 |
 
-##### Umiejętność: Przecinak Rozpogadzający
+##### Umiejętność: Cięcie na pogodne niebo
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |         10 |         +4 |      3 |    1 |
 
-##### Umiejętność: Zasady Zauloków
+##### Umiejętność: Zasady Zaułków
 
 | Poz. | Grzech   | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | -------------- | ---------: | ---------: | -----: | ---: |
@@ -479,9 +479,9 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 ### Etap 11
 
-- **Fala 1:** Zniekształcający Kim w Bambusowym Kapeluszu ×1 (poz. 50)
+- **Fala 1:** Zniekształcający się Kim w Kapeluszu ×1 (poz. 50)
 
-#### Zniekształcający Kim w Bambusowym Kapeluszu
+#### Zniekształcający się Kim w Kapeluszu
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 50).*
 
@@ -500,7 +500,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                                                                        |
 | ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
@@ -512,19 +512,19 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Opis:* Część
 
-##### Umiejętność: Dobycie Ostrza
+##### Umiejętność: Dobycie miecza
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          8 |         −3 |      2 |    1 |
 
-##### Umiejętność: Paraliżer
+##### Umiejętność: Porażenie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |         11 |         −3 |      3 |    1 |
 
-##### Umiejętność: Egzekucja
+##### Umiejętność: Rozprawa
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -536,7 +536,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Cięcie |         14 |         −4 |      3 |    1 |
 
-##### Umiejętność: Łamanie Kości
+##### Umiejętność: Zmiażdżyć kości
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -548,7 +548,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 | ---: | -------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | obrona: unik |         12 |         −8 |      1 |    1 |
 
-##### Umiejętność: Oddam Ciało
+##### Umiejętność: Poświęcić ciało
 
 | Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
@@ -556,12 +556,12 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Pasywki:**
 
-- **Pochwa Przesiąknięta Urazą** — gdy „To Claim Your Bones" znajduje się w slocie Umiejętności, zyskuje [Narastający Żal] na początku tury. Usuwa [Narastający Żal] na koniec tury
-- **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
+- **Pochwa przesiąknięta żalem** — gdy „To Claim Your Bones" znajduje się w slocie Umiejętności, zyskuje [Narastający Żal] na początku tury. Usuwa [Narastający Żal] na koniec tury
+- **Stała panika** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
 
 ## Pula Część `a1c9115` — jednostki bez przypisanego etapu
 
-#### Jun, Kapitan Klanu Kurokumo
+#### Wicedowódca Klanu Kurokumo Jun
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -581,7 +581,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Opis:* Główne Ciało
 
-##### Umiejętność: Chmura Cienia
+##### Umiejętność: Czarna chmura
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -593,25 +593,25 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Soczewkowate Cięcie
+##### Umiejętność: Cięcie chmury
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Cięcie |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Ostra Krawędź
+##### Umiejętność: Wyostrzone ostrze
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Cięcie |          4 |         +4 |      2 |    1 |
 
-##### Umiejętność: Przecinak Rozpogadzający
+##### Umiejętność: Cięcie na pogodne niebo
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |         10 |         +4 |      3 |    1 |
 
-##### Umiejętność: Zasady Zauloków
+##### Umiejętność: Zasady Zaułków
 
 | Poz. | Grzech   | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | -------------- | ---------: | ---------: | -----: | ---: |
@@ -623,7 +623,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 ## Pula Część `a1c971` — jednostki bez przypisanego etapu
 
-#### Peccatula Zazdrości
+#### Peccatulum Invidiae
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -640,7 +640,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr   | Wartość               |
 | ---------- | --------------------- |
@@ -654,7 +654,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Brak danych o umiejętnościach.*
 
-#### Peccatula Zazdrości
+#### Peccatulum Invidiae
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -671,7 +671,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr   | Wartość               |
 | ---------- | --------------------- |
@@ -685,7 +685,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Brak danych o umiejętnościach.*
 
-#### Peccatula Zazdrości
+#### Peccatulum Invidiae
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -702,7 +702,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr   | Wartość               |
 | ---------- | --------------------- |
@@ -716,7 +716,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Brak danych o umiejętnościach.*
 
-#### Peccatula Zazdrości
+#### Peccatulum Invidiae
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -733,7 +733,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr   | Wartość               |
 | ---------- | --------------------- |
@@ -747,7 +747,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Brak danych o umiejętnościach.*
 
-#### Peccatula Zazdrości
+#### Peccatulum Invidiae
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -764,7 +764,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr   | Wartość               |
 | ---------- | --------------------- |
@@ -778,7 +778,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Brak danych o umiejętnościach.*
 
-#### Peccatula Zazdrości
+#### Peccatulum Invidiae
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -795,7 +795,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr   | Wartość               |
 | ---------- | --------------------- |
@@ -809,7 +809,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Brak danych o umiejętnościach.*
 
-#### Peccatula Zazdrości
+#### Peccatulum Invidiae
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -826,7 +826,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr   | Wartość               |
 | ---------- | --------------------- |
@@ -840,7 +840,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Brak danych o umiejętnościach.*
 
-#### Peccatula Zazdrości
+#### Peccatulum Invidiae
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -857,7 +857,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr   | Wartość               |
 | ---------- | --------------------- |
@@ -871,7 +871,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Brak danych o umiejętnościach.*
 
-#### Peccatula Zazdrości
+#### Peccatulum Invidiae
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -888,7 +888,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr   | Wartość               |
 | ---------- | --------------------- |
@@ -902,7 +902,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Brak danych o umiejętnościach.*
 
-#### Peccatula Zazdrości
+#### Peccatulum Invidiae
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -919,7 +919,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr   | Wartość               |
 | ---------- | --------------------- |
@@ -933,7 +933,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Brak danych o umiejętnościach.*
 
-#### Peccatula Zazdrości
+#### Peccatulum Invidiae
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -950,7 +950,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr   | Wartość               |
 | ---------- | --------------------- |
@@ -964,7 +964,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Brak danych o umiejętnościach.*
 
-#### Peccatula Zazdrości
+#### Peccatulum Invidiae
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -981,7 +981,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr   | Wartość               |
 | ---------- | --------------------- |
@@ -995,7 +995,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Brak danych o umiejętnościach.*
 
-#### Peccatula Zazdrości
+#### Peccatulum Invidiae
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -1012,7 +1012,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr   | Wartość               |
 | ---------- | --------------------- |
@@ -1026,7 +1026,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Brak danych o umiejętnościach.*
 
-#### Peccatula Zazdrości
+#### Peccatulum Invidiae
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -1043,7 +1043,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr   | Wartość               |
 | ---------- | --------------------- |
@@ -1057,7 +1057,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Brak danych o umiejętnościach.*
 
-#### Peccatula Zazdrości
+#### Peccatulum Invidiae
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -1074,7 +1074,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr   | Wartość               |
 | ---------- | --------------------- |
@@ -1088,7 +1088,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Brak danych o umiejętnościach.*
 
-#### Peccatula Zazdrości
+#### Peccatulum Invidiae
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -1105,7 +1105,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr   | Wartość               |
 | ---------- | --------------------- |
@@ -1119,7 +1119,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Brak danych o umiejętnościach.*
 
-#### Ocenzurowany Agent 3. Poziomu Lobotomy Corp.
+#### Ocenzurowany agent 3. poziomu Lobotomy
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -1139,25 +1139,25 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Opis:* Korpus
 
-##### Umiejętność: ***ew (×2)
+##### Umiejętność: Daw***cie (×2)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Obuch |          4 |         +7 |      1 |    1 |
 
-##### Umiejętność: Le***'*** ***t
+##### Umiejętność: Na***e***my
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          4 |         +4 |      2 |    1 |
 
-##### Umiejętność: I***'s Y***r ***rn N***!!
+##### Umiejętność: Teraz tw*** ***lej!!
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Obuch |          3 |         +4 |      3 |    1 |
 
-##### Umiejętność: Gar***
+##### Umiejętność: Ga***a
 
 | Poz. | Grzech | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------------ | ---------: | ---------: | -----: | ---: |
@@ -1165,7 +1165,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
 
-#### Ocenzurowany Agent 3. Poziomu Lobotomy Corp.
+#### Ocenzurowany agent 2. poziomu Lobotomy
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -1185,25 +1185,25 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Opis:* Korpus
 
-##### Umiejętność: Wa***ha (×2)
+##### Umiejętność: Za***ch (×2)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Obuch |          4 |         +7 |      1 |    1 |
 
-##### Umiejętność: C***an
+##### Umiejętność: Sp***j
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          4 |         +4 |      2 |    1 |
 
-##### Umiejętność: Ti*** to E***!
+##### Umiejętność: Cz***s ***a po***ek!
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Obuch |          3 |         +4 |      3 |    1 |
 
-##### Umiejętność: ***rd
+##### Umiejętność: ***da
 
 | Poz. | Grzech | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------------ | ---------: | ---------: | -----: | ---: |
@@ -1215,7 +1215,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 ## Pula Część `a1c972-bokgak` — jednostki bez przypisanego etapu
 
-#### Strzelec Przeklętej Kuli
+#### Strzelec Złowieszczej Kuli
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -1229,7 +1229,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                          |
 | ----------------- | -------------------------------------------------------------------------------------------------------------------------------- |
@@ -1241,43 +1241,43 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Opis:* Część
 
-##### Umiejętność: Ostrzał z Tyłu
+##### Umiejętność: Ostrzał z tyłu
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |          5 |         +5 |      1 |    1 |
 
-##### Umiejętność: Ostrzał z Przodu
+##### Umiejętność: Ostrzał z przodu
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Kłucie |          5 |         +6 |      1 |    1 |
 
-##### Umiejętność: Przeszyję na Wylot
+##### Umiejętność: Przebiję na wylot
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Kłucie |          5 |         +3 |      2 |    3 |
 
-##### Umiejętność: Przeładowanie, Ogień
+##### Umiejętność: Przeładowanie, ognia
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |          5 |         +7 |      1 |    1 |
 
-##### Umiejętność: Dostrzeżenie Słabości
+##### Umiejętność: Wypatrzenie luki
 
 | Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Kłucie |          8 |        +10 |      1 |    1 |
 
-##### Umiejętność: Wystrzał Wskazanego Celu
+##### Umiejętność: Ostrzał wskazanego celu
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Kłucie |          5 |         +5 |      2 |    6 |
 
-##### Umiejętność: Strzał z Korektą Celu
+##### Umiejętność: Ogień z korektą celu
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -1285,16 +1285,16 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Pasywki:**
 
-- **Walka Wręcz** — jeżeli Szybkość tej jednostki jest większa niż celu, zadaje +10% obrażeń za każdy punkt różnicy Szybkości (maks. 30%)
+- **Walka wręcz** — jeżeli Szybkość tej jednostki jest większa niż celu, zadaje +10% obrażeń za każdy punkt różnicy Szybkości (maks. 30%)
 jeżeli Szybkość tej jednostki jest mniejsza niż celu, zadaje 10% mniej obrażeń za każdy punkt różnicy Szybkości (maks. 30%)
-- **Szarża** — Minimalna i Maksymalna Szybkość +1 za każde 5 [Oddech] (maks. 4)
-- **Przyzwanie Celów** — przy 75%- HP, zmienia wzorzec
+- **Natarcie** — Minimalna i Maksymalna Szybkość +1 za każde 5 [Oddech] (maks. 4)
+- **Przywołanie celów** — przy 75%- HP, zmienia wzorzec
 przy zmianie wzorca przywołuje Szefa Wydziału G Corp. i Zmroczonego Rozbitego Żołnierza; następnie nakłada Napiętnowanego na cel z najniższym aktualnym HP
 - Minimalna i Maksymalna Szybkość tej jednostki wynosi 1.
 - zyskuje 300 HP Tarczy.
-- **Wskazanie Celu** — przy użyciu Wystrzału Wskazanego Celu: wśród celów z najniższą Szybkością, nakłada [Napiętnowany] na cel z najniższym aktualnym HP
+- **Wyznaczenie celu** — przy użyciu Wystrzału Wskazanego Celu: wśród celów z najniższą Szybkością, nakłada [Napiętnowany] na cel z najniższym aktualnym HP
 
-#### Czy Zostałem Silniejszy? Naprawdę?
+#### Silniejszy? Serio?
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -1321,25 +1321,25 @@ przy zmianie wzorca przywołuje Szefa Wydziału G Corp. i Zmroczonego Rozbitego 
 
 *Opis:* Część
 
-##### Umiejętność: Mocno Pracuj! (×2)
+##### Umiejętność: Pilnie! (×2)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Kłucie |          2 |         +9 |      1 |    1 |
 
-##### Umiejętność: Do Pracy…
+##### Umiejętność: Do roboty…
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Kłucie |          3 |         −1 |      2 |    1 |
 
-##### Umiejętność: Zajęty...
+##### Umiejętność: Zajęty…
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Neutral | obrona: blok |          6 |         −2 |      1 |    1 |
 
-##### Umiejętność: A-L-A-R-M!!!
+##### Umiejętność: A-LARM!!!
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
@@ -1347,9 +1347,9 @@ przy zmianie wzorca przywołuje Szefa Wydziału G Corp. i Zmroczonego Rozbitego 
 
 **Pasywki:**
 
-- **Musisz Stać się Silny** — na początku tury zyskuje 1 Ochrony.
+- **Musisz stać się silny** — na początku tury zyskuje 1 Ochrony.
 
-#### Zrobiłem Się Mocny! Serio?
+#### Jestem mocarny! Naprawdę?
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -1376,25 +1376,25 @@ przy zmianie wzorca przywołuje Szefa Wydziału G Corp. i Zmroczonego Rozbitego 
 
 *Opis:* Część
 
-##### Umiejętność: Najlepiej Skończyć z Tym… (×2)
+##### Umiejętność: Miejmy to z głowy… (×2)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          3 |         −1 |      2 |    1 |
 
-##### Umiejętność: Sumiennie!
+##### Umiejętność: Pracowicie!
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          2 |         +2 |      3 |    1 |
 
-##### Umiejętność: Zajęty...
+##### Umiejętność: Zajęty…
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Neutral | obrona: blok |          6 |         −2 |      1 |    1 |
 
-##### Umiejętność: A-L-A-R-M!!!
+##### Umiejętność: A-LARM!!!
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
@@ -1402,9 +1402,9 @@ przy zmianie wzorca przywołuje Szefa Wydziału G Corp. i Zmroczonego Rozbitego 
 
 **Pasywki:**
 
-- **Musisz Stać się Silny** — na początku tury zyskuje 1 Ochrony.
+- **Musisz stać się silny** — na początku tury zyskuje 1 Ochrony.
 
-#### Chcesz oberwać? Mocno?
+#### Chcesz oberwać? Boleśnie?
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -1431,37 +1431,37 @@ przy zmianie wzorca przywołuje Szefa Wydziału G Corp. i Zmroczonego Rozbitego 
 
 *Opis:* Część
 
-##### Umiejętność: Czas Na Robotę!
+##### Umiejętność: Czas do pracy!
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Obuch |          9 |         −7 |      1 |    1 |
 
-##### Umiejętność: Do Roboty!
+##### Umiejętność: Do pracy!
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Obuch |         13 |        −10 |      1 |    1 |
 
-##### Umiejętność: Ale Radość!!
+##### Umiejętność: Ale frajda!!
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Obuch |          5 |         −2 |      2 |    1 |
 
-##### Umiejętność: UKA☆RANIE
+##### Umiejętność: Ka☆ra
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Obuch |          3 |         +6 |      2 |    1 |
 
-##### Umiejętność: A-L-A-R-M!!!
+##### Umiejętność: A-LARM!!!
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Obuch |          1 |         +1 |      3 |    1 |
 
-##### Umiejętność: Nie Zawracaj Mi?!
+##### Umiejętność: Nie przeszkadzaj?!
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -1469,9 +1469,9 @@ przy zmianie wzorca przywołuje Szefa Wydziału G Corp. i Zmroczonego Rozbitego 
 
 **Pasywki:**
 
-- **Musisz Stać się Silny** — na początku tury zyskuje 2 Ochrony.
+- **Musisz stać się silny** — na początku tury zyskuje 2 Ochrony.
 
-#### Były Szef Wydziału G Corp.
+#### Dyrektor z dawnego G Corp.
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -1485,7 +1485,7 @@ przy zmianie wzorca przywołuje Szefa Wydziału G Corp. i Zmroczonego Rozbitego 
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                               |
 | ----------------- | ----------------------------------------------------- |
@@ -1497,25 +1497,25 @@ przy zmianie wzorca przywołuje Szefa Wydziału G Corp. i Zmroczonego Rozbitego 
 
 *Opis:* Część
 
-##### Umiejętność: Rozdźwięk
+##### Umiejętność: Zawodzenie
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          3 |         +1 |      2 |    1 |
 
-##### Umiejętność: Rozkaz Obrony
+##### Umiejętność: Rozkaz obrony
 
 | Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Obuch |          3 |         +6 |      1 |    1 |
 
-##### Umiejętność: Rozkaz Natarcia
+##### Umiejętność: Rozkaz natarcia
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Obuch |          4 |         +8 |      1 |    1 |
 
-##### Umiejętność: Wytrzymałość
+##### Umiejętność: Twardość
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -1523,11 +1523,11 @@ przy zmianie wzorca przywołuje Szefa Wydziału G Corp. i Zmroczonego Rozbitego 
 
 **Pasywki:**
 
-- **Wyznaczona Egzekucja** — gdy jednostka ginie od Strzelca Przeklętej Kuli, nakłada na Strzelca Przeklętej Kuli 1 [Pośpiech], 1 [Wzrost Mocy Ataku] i 2 [Wzrost Obrażeń] w następnej turze
-- **Pierwszy Cios Wygrywa** — gdy jednostka ginie od Grzesznika, daje 3 zasoby E.G.O atrybutu Umiejętności, która ją zabiła
-- **To Nie Ja** — jeżeli jednostka nie ma Napiętnowanego na początku walki, zyskuje 300 Tarczy.
+- **Wyznaczona egzekucja** — gdy jednostka ginie od Strzelca Przeklętej Kuli, nakłada na Strzelca Przeklętej Kuli 1 [Pośpiech], 1 [Wzrost Mocy Ataku] i 2 [Wzrost Obrażeń] w następnej turze
+- **Kto pierwszy, ten lepszy** — gdy jednostka ginie od Grzesznika, daje 3 zasoby E.G.O atrybutu Umiejętności, która ją zabiła
+- **To nie ja** — jeżeli jednostka nie ma Napiętnowanego na początku walki, zyskuje 300 Tarczy.
 
-#### Były Szef Wydziału G Corp.
+#### Dyrektor z dawnego G Corp.
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -1541,7 +1541,7 @@ przy zmianie wzorca przywołuje Szefa Wydziału G Corp. i Zmroczonego Rozbitego 
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                |
 | ----------------- | ------------------------------------------------------ |
@@ -1559,7 +1559,7 @@ przy zmianie wzorca przywołuje Szefa Wydziału G Corp. i Zmroczonego Rozbitego 
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |          2 |         +7 |      1 |    1 |
 
-##### Umiejętność: Seria Pchnięć
+##### Umiejętność: Szybkie dźgnięcia
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -1567,9 +1567,9 @@ przy zmianie wzorca przywołuje Szefa Wydziału G Corp. i Zmroczonego Rozbitego 
 
 **Pasywki:**
 
-- **Wyznaczona Egzekucja** — gdy jednostka ginie od Strzelca Przeklętej Kuli, nakłada na Strzelca Przeklętej Kuli 1 [Pośpiech], 1 [Wzrost Mocy Ataku] i 2 [Wzrost Obrażeń] w następnej turze
-- **Pierwszy Cios Wygrywa** — gdy jednostka ginie od Grzesznika, daje 3 zasoby E.G.O atrybutu Umiejętności, która ją zabiła
-- **To Nie Ja** — jeżeli jednostka nie ma Napiętnowanego na początku walki, zyskuje 300 Tarczy.
+- **Wyznaczona egzekucja** — gdy jednostka ginie od Strzelca Przeklętej Kuli, nakłada na Strzelca Przeklętej Kuli 1 [Pośpiech], 1 [Wzrost Mocy Ataku] i 2 [Wzrost Obrażeń] w następnej turze
+- **Kto pierwszy, ten lepszy** — gdy jednostka ginie od Grzesznika, daje 3 zasoby E.G.O atrybutu Umiejętności, która ją zabiła
+- **To nie ja** — jeżeli jednostka nie ma Napiętnowanego na początku walki, zyskuje 300 Tarczy.
 
 ## Część: Część `a1c972`
 
@@ -1597,25 +1597,25 @@ przy zmianie wzorca przywołuje Szefa Wydziału G Corp. i Zmroczonego Rozbitego 
 
 *Opis:* Główne Ciało
 
-##### Umiejętność: Celuj w Solarny Splot
+##### Umiejętność: Cel: splot słoneczny
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          4 |         +6 |      1 |    1 |
 
-##### Umiejętność: Prosto w Łeb
+##### Umiejętność: Cios w łeb
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Obuch |          4 |         +7 |      1 |    1 |
 
-##### Umiejętność: Rozgniotenie Brzucha
+##### Umiejętność: Zmiażdżenie brzucha
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Obuch |          5 |         +5 |      2 |    1 |
 
-##### Umiejętność: Zemsta czeka na was wszystkich!
+##### Umiejętność: Wszyscy jesteście celem mojej zemsty!
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
@@ -1653,7 +1653,7 @@ przy zmianie wzorca przywołuje Szefa Wydziału G Corp. i Zmroczonego Rozbitego 
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                               |
 | ----------------- | --------------------------------------------------------------------- |
@@ -1671,19 +1671,19 @@ przy zmianie wzorca przywołuje Szefa Wydziału G Corp. i Zmroczonego Rozbitego 
 | ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Cięcie |          4 |         +6 |      1 |    1 |
 
-##### Umiejętność: Styl Naładowanej Klingi (充刀流) - Cięcie z Zamachem
+##### Umiejętność: Styl Naładowanego Ostrza - Cięcie z zamachu
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Cięcie |          6 |         +4 |      2 |    1 |
 
-##### Umiejętność: Styl Naładowanej Klingi (充刀流) - Zgniatające Cięcie
+##### Umiejętność: Styl Naładowanego Ostrza - Miażdżące cięcie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Cięcie |          6 |         +4 |      3 |    1 |
 
-##### Umiejętność: Styl Naładowanej Klingi (充刀流) - Płynne Cięcie
+##### Umiejętność: Styl Naładowanego Ostrza - Płynne cięcie
 
 | Poz. | Grzech   | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | -------------- | ---------: | ---------: | -----: | ---: |
@@ -1691,10 +1691,10 @@ przy zmianie wzorca przywołuje Szefa Wydziału G Corp. i Zmroczonego Rozbitego 
 
 **Pasywki:**
 
-- **Aktywacja Obwodów Ładowania** — zadaje +5% obrażeń za każde 6 [Rozdarcie] celu (maks. 10%)
-- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
-- **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
-- **Sparing Zakończony** — kończy walkę, gdy HP tej jednostki spadnie poniżej 20%
+- **Aktywacja obwodów ładujących** — zadaje +5% obrażeń za każde 6 [Rozdarcie] celu (maks. 10%)
+- **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Stała panika** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
+- **Koniec sparingu** — kończy walkę, gdy HP tej jednostki spadnie poniżej 20%
 
 ### Etap 14
 
@@ -1718,7 +1718,7 @@ przy zmianie wzorca przywołuje Szefa Wydziału G Corp. i Zmroczonego Rozbitego 
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                    |
 | ----------------- | -------------------------------------------------------------------------------------------------------------------------- |
@@ -1736,19 +1736,19 @@ przy zmianie wzorca przywołuje Szefa Wydziału G Corp. i Zmroczonego Rozbitego 
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Obuch |          4 |         +7 |      1 |    1 |
 
-##### Umiejętność: Styl Naładowanej Pięści (充拳流) - Cios Okrężny
+##### Umiejętność: Styl Naładowanej Pięści - Sierpowy
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Obuch |          4 |         +5 |      2 |    1 |
 
-##### Umiejętność: Styl Naładowanej Pięści (充拳流) - Rozbijanie
+##### Umiejętność: Styl Naładowanej Pięści - Rozbicie
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Obuch |          3 |         +4 |      3 |    1 |
 
-##### Umiejętność: Styl Naładowanej Pięści (充拳流) - Trzymanie Rytmu
+##### Umiejętność: Styl Naładowanej Pięści - Wejście w rytm
 
 | Poz. | Grzech   | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | -------------- | ---------: | ---------: | -----: | ---: |
@@ -1756,9 +1756,9 @@ przy zmianie wzorca przywołuje Szefa Wydziału G Corp. i Zmroczonego Rozbitego 
 
 **Pasywki:**
 
-- **Sparing Zakończony** — kończy walkę, gdy HP tej jednostki spadnie poniżej 20%
-- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
-- **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
+- **Koniec sparingu** — kończy walkę, gdy HP tej jednostki spadnie poniżej 20%
+- **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Stała panika** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
 
 ### Etap 15
 
@@ -1784,7 +1784,7 @@ Początek Tury: zyskaj 3 [Wzrost Obrażeń] i 2 [Wrażliwość]
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                                                |
 | ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------ |
@@ -1796,25 +1796,25 @@ Początek Tury: zyskaj 3 [Wzrost Obrażeń] i 2 [Wrażliwość]
 
 *Opis:* Część
 
-##### Umiejętność: Szkoła Talizmanów Ducha (符靈術) - Uderzenie Talizmanem
+##### Umiejętność: Sztuka Duchowych Talizmanów - Cios talizmanem
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          4 |         +4 |      1 |    1 |
 
-##### Umiejętność: Szkoła Talizmanów Ducha (符靈術) - Aktywacja Efektu
+##### Umiejętność: Sztuka Duchowych Talizmanów - Aktywacja
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Obuch |          5 |         +3 |      2 |    1 |
 
-##### Umiejętność: Szkoła Talizmanów Ducha (符靈術) - Lalka Obrzędu Śmierci
+##### Umiejętność: Sztuka Duchowych Talizmanów - Lalka Śmiertelnego Rytu
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Obuch |          6 |         +8 |      1 |    1 |
 
-##### Umiejętność: Szkoła Talizmanów Ducha (符靈術) - Szpetna Wściekłość
+##### Umiejętność: Sztuka Duchowych Talizmanów - Szał złej energii
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
@@ -1822,13 +1822,13 @@ Początek Tury: zyskaj 3 [Wzrost Obrażeń] i 2 [Wrażliwość]
 
 **Pasywki:**
 
-- **Nikczemna Energia** — gdy nakłada [Złowieszczy Talizman] wrogowi, jeżeli cel już posiada [Złowieszczy Talizman], zużywa do 3 [Złowieszczy Talizman] celu i nakłada tyle samo [Spadek Poziomu Obrony] temu celowi w tej turze i następnej
-- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
-- **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
-- **Sparing Zakończony** — kończy walkę, gdy HP tej jednostki spadnie poniżej 20%
-- **Nieco Lżejsze Brzemię** — na Początku tury przywraca 5 SP
+- **Nikczemna energia** — gdy nakłada [Złowieszczy Talizman] wrogowi, jeżeli cel już posiada [Złowieszczy Talizman], zużywa do 3 [Złowieszczy Talizman] celu i nakłada tyle samo [Spadek Poziomu Obrony] temu celowi w tej turze i następnej
+- **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Stała panika** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
+- **Koniec sparingu** — kończy walkę, gdy HP tej jednostki spadnie poniżej 20%
+- **Nieco lżejsze brzemię** — na Początku tury przywraca 5 SP
 na Początku tury przy SP równym 20 lub więcej zyskuje 1 [Wzrost Mocy Ataku]
-- **Brzemię Odpowiedzialności** — w tej walce, gdy HP tej jednostki spadnie do 50% Maks. HP lub mniej, od następnej tury zyskuje 2 [Wzrost Obrażeń] co turę
+- **Ciężar odpowiedzialności** — w tej walce, gdy HP tej jednostki spadnie do 50% Maks. HP lub mniej, od następnej tury zyskuje 2 [Wzrost Obrażeń] co turę
 
 ### Etap 16
 
@@ -1852,7 +1852,7 @@ na Początku tury przy SP równym 20 lub więcej zyskuje 1 [Wzrost Mocy Ataku]
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                                                           |
 | ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -1864,19 +1864,19 @@ na Początku tury przy SP równym 20 lub więcej zyskuje 1 [Wzrost Mocy Ataku]
 
 *Opis:* Część
 
-##### Umiejętność: No proszę...
+##### Umiejętność: Ej…
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Obuch |          5 |         +3 |      2 |    1 |
 
-##### Umiejętność: Co to za głupia zabawa w wojenkę?
+##### Umiejętność: Co to za zabawa w żołnierzyki…
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Obuch |          5 |         +4 |      2 |    1 |
 
-##### Umiejętność: ...
+##### Umiejętność: …
 
 | Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
@@ -1890,7 +1890,7 @@ na Początku tury przy SP równym 20 lub więcej zyskuje 1 [Wzrost Mocy Ataku]
 
 **Pasywki:**
 
-- **Sparing Zakończony** — kończy walkę, gdy HP tej jednostki spadnie poniżej 20%
+- **Koniec sparingu** — kończy walkę, gdy HP tej jednostki spadnie poniżej 20%
 
 ### Etap 17
 
@@ -1916,7 +1916,7 @@ na Początku tury przy SP równym 20 lub więcej zyskuje 1 [Wzrost Mocy Ataku]
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                               |
 | ----------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
@@ -1928,19 +1928,19 @@ na Początku tury przy SP równym 20 lub więcej zyskuje 1 [Wzrost Mocy Ataku]
 
 *Opis:* Część
 
-##### Umiejętność: Rozbicie
+##### Umiejętność: Grzmotnięcie
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Obuch |          4 |         +7 |      1 |    1 |
 
-##### Umiejętność: Kombo Kijem
+##### Umiejętność: Seria zamachów
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Obuch |          4 |         +2 |      3 |    1 |
 
-##### Umiejętność: Mocne Machanie
+##### Umiejętność: Potężny zamach
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
@@ -1952,7 +1952,7 @@ na Początku tury przy SP równym 20 lub więcej zyskuje 1 [Wzrost Mocy Ataku]
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | obrona: kontra |          7 |         +4 |      1 |    1 |
 
-##### Umiejętność: Rozwój
+##### Umiejętność: Wzrost
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
@@ -1960,13 +1960,13 @@ na Początku tury przy SP równym 20 lub więcej zyskuje 1 [Wzrost Mocy Ataku]
 
 **Pasywki:**
 
-- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
-- **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
+- **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Stała panika** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
 - **Determinacja** — gdy dochodzi do siebie z Przełamania, zyskuje 1 [Wzrost Mocy Ataku]
-- **Owoce Nauki** — przy wejściu na etap zyskuje [Tęsknota za Wykluciem] zależnie od sumy Zhi, Yong i Ren zdobytych na zajęciach
-- **Jeśli nadstawię ucha wewnętrznej jaźni…** — na Początku tury, jeżeli jednostka jest w Przełamaniu, dochodzi do siebie z Przełamania, a następnie zyskuje [Pewien Znak] (1 raz na walkę)
+- **Owoce nauki** — przy wejściu na etap zyskuje [Tęsknota za Wykluciem] zależnie od sumy Zhi, Yong i Ren zdobytych na zajęciach
+- **Gdy wsłucham się w siebie…** — na Początku tury, jeżeli jednostka jest w Przełamaniu, dochodzi do siebie z Przełamania, a następnie zyskuje [Pewien Znak] (1 raz na walkę)
 - każda Umiejętność użyta po uruchomieniu tego efektu ma Niezniszczalne Monety
-- **Sparing Zakończony** — kończy walkę, gdy HP tej jednostki spadnie poniżej 20%
+- **Koniec sparingu** — kończy walkę, gdy HP tej jednostki spadnie poniżej 20%
 
 ## Pula Część `cultivation` — jednostki bez przypisanego etapu
 
@@ -1990,7 +1990,7 @@ na Początku tury przy SP równym 20 lub więcej zyskuje 1 [Wzrost Mocy Ataku]
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                               |
 | ----------------- | --------------------------------------------------------------------- |
@@ -2002,49 +2002,49 @@ na Początku tury przy SP równym 20 lub więcej zyskuje 1 [Wzrost Mocy Ataku]
 
 *Opis:* Część
 
-##### Umiejętność: Zgniot Żelaznego Konia (鐵馬碎)
+##### Umiejętność: Żelazny rumak tratuje
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Cięcie |          8 |         −3 |      2 |    1 |
 
-##### Umiejętność: Zgniot Fal (破蹈碎)
+##### Umiejętność: Tratujące kopyto
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Cięcie |          9 |         −2 |      4 |    1 |
 
-##### Umiejętność: Miażdżenie Konnej Linii (馬陣粉碎)
+##### Umiejętność: Szarża miażdżąca szyki
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Cięcie |         10 |         −6 |      1 |    1 |
 
-##### Umiejętność: Zadeptanie i Ścięcie (擊碎斬)
+##### Umiejętność: Stratować i ściąć
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Cięcie |         11 |         −3 |      3 |    1 |
 
-##### Umiejętność: Brudne węże... Wszystkich Was Zgniotę...
+##### Umiejętność: Plugawe węże… Zmiażdżę was…
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Obuch |         12 |         −2 |      4 |    3 |
 
-##### Umiejętność: Gwałtowny Wierzchowiec Przebijający Szyk (奔馬穿陣)
+##### Umiejętność: Rącza szarża przez szyki
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Obuch |         10 |         −4 |      2 |    5 |
 
-##### Umiejętność: Nie Przejdziesz Dalej...!
+##### Umiejętność: Tędy nie przejdziesz…!
 
 | Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Obuch |         12 |         −2 |      4 |    1 |
 
-##### Umiejętność: Rozdarcie Pustki Szalonym Wierzchowcem (狂馬裂空衝)
+##### Umiejętność: Szalony rumak rozdziera pustkę
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -2052,22 +2052,22 @@ na Początku tury przy SP równym 20 lub więcej zyskuje 1 [Wzrost Mocy Ataku]
 
 **Pasywki:**
 
-- **Była Heishou - Adeptka Wu** — Początek walki: SP tej jednostki zostaje ustalone na -15, zyskuje 3 [Kroczący【Wu】] i 1 [Szalone Kwitnienie]
+- **Były Heishou - Przodownik Gałęzi Wu** — Początek walki: SP tej jednostki zostaje ustalone na -15, zyskuje 3 [Kroczący【Wu】] i 1 [Szalone Kwitnienie]
 otrzymuje o 50% mniej obrażeń od [Podpalenie], [Krwawienie], [Wstrząs], [Rozdarcie] i [Zatonięcie] (zaokrąglane w dół)
 
 przy trafieniu rozbitym [Moneta Niezniszczalna]em nie uruchamia efektu [Rozdarcie] celu (nie zużywa też jego Licznika)
 
 zadaje +50% obrażeń Przełamanym wrogom
-- **Zdepczę… i zmiażdżę cię na miazgę** — jeżeli jednostka ma [Kroczący【Wu】], nakłada 1 [Wstrząs Mózgu] na główny cel za każdym razem, gdy uruchamia na nim [Wybuch Wstrząsu]
-- **Dusza Zagubiona w Biały Dzień (魂飛中天)** — jeżeli jednostka ma [Kroczący【Wu】], zyskuje 1 [Odrzut] przy trafieniu Umiejętnością uruchamiającą [Wybuch Wstrząsu] na celach bez [Wstrząs] (nie zyskuje [Odrzut], jeżeli Licznik osiągnął maksimum)
+- **Stratuję… i zmiażdżę na miazgę** — jeżeli jednostka ma [Kroczący【Wu】], nakłada 1 [Wstrząs Mózgu] na główny cel za każdym razem, gdy uruchamia na nim [Wybuch Wstrząsu]
+- **Dusza ulatuje w biały dzień** — jeżeli jednostka ma [Kroczący【Wu】], zyskuje 1 [Odrzut] przy trafieniu Umiejętnością uruchamiającą [Wybuch Wstrząsu] na celach bez [Wstrząs] (nie zyskuje [Odrzut], jeżeli Licznik osiągnął maksimum)
 
 na koniec tury, jeżeli Licznik [Odrzut] jednostki osiągnął maksimum, zużywa go cały, a następnie traci 1 [Kroczący【Wu】] w następnej turze
-- **Zedrę ci z ciała każdą plugawą łuskę…** — na Początku tury zyskuje 1 [Wzrost Poziomu Ataku] za każde 2 Szybkości tej jednostki (maks. 2)
+- **Nie zostawię ani jednej plugawej łuski…** — na Początku tury zyskuje 1 [Wzrost Poziomu Ataku] za każde 2 Szybkości tej jednostki (maks. 2)
 przy Szybkości 5+ dodatkowo zyskuje 1 [Wzrost Obrażeń Cięcia] i 1 [Wzrost Obrażeń Uderzenia]
-- **Zuchwały intruzie…!** — po przegranej w Starciu: jeżeli Moneta celu była Monetą Plus, cel przywraca 5 SP; jeżeli była Monetą Minus, cel traci 5 SP (nie uruchamia się, jeżeli SP celu wynosi -40 lub mniej), a następnie daje 2 zasoby E.G.O Afinności Umiejętności użytej przez cel (3 razy na turę)
+- **Jak śmiesz tu wkraczać…!** — po przegranej w Starciu: jeżeli Moneta celu była Monetą Plus, cel przywraca 5 SP; jeżeli była Monetą Minus, cel traci 5 SP (nie uruchamia się, jeżeli SP celu wynosi -40 lub mniej), a następnie daje 2 zasoby E.G.O Afinności Umiejętności użytej przez cel (3 razy na turę)
 - jeżeli Afinnością Umiejętności był Gniew albo Obżarstwo, dodatkowo daje 2 zasoby E.G.O Afinności, których ma najmniej
 
-#### Pijanica Nocny Wędrowiec
+#### Nocny Wędrowiec Pijanej Dłoni
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -2087,13 +2087,13 @@ przy Szybkości 5+ dodatkowo zyskuje 1 [Wzrost Obrażeń Cięcia] i 1 [Wzrost Ob
 
 *Opis:* jednostka
 
-##### Umiejętność: Przednie Wirowanie
+##### Umiejętność: Wirujące cięcie z frontu
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          5 |         +7 |      1 |    1 |
 
-##### Umiejętność: Wino na Otwarte Gardło
+##### Umiejętność: Picie duszkiem
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -2105,25 +2105,25 @@ przy Szybkości 5+ dodatkowo zyskuje 1 [Wzrost Obrażeń Cięcia] i 1 [Wzrost Ob
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Cięcie |          5 |         +3 |      3 |    1 |
 
-##### Umiejętność: Pijany Chwyt
+##### Umiejętność: Upojenie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Cięcie |          5 |         +4 |      3 |    1 |
 
-##### Umiejętność: Pijacki Cios Powrotny
+##### Umiejętność: Pijacki cios powrotny
 
 | Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | obrona: kontra |          5 |         +5 |      2 |    1 |
 
-##### Umiejętność: Prawdziwa Dekapitacja
+##### Umiejętność: Ostateczne ścięcie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |         10 |        +20 |      1 |    1 |
 
-##### Umiejętność: Pochył pijaka
+##### Umiejętność: Pijackie przechylenie
 
 | Poz. | Grzech   | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -2131,12 +2131,12 @@ przy Szybkości 5+ dodatkowo zyskuje 1 [Wzrost Obrażeń Cięcia] i 1 [Wzrost Ob
 
 **Pasywki:**
 
-- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
-- **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
-- **Otrzymane Obrażenia** — przy otrzymaniu trafienia podczas fazy walki: +20% obrażeń w tej turze
+- **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Stała panika** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
+- **Dotychczasowe obrażenia** — przy otrzymaniu trafienia podczas fazy walki: +20% obrażeń w tej turze
 podczas fazy walki: po przegranej w Starciu otrzymuje +15% obrażeń od tej Umiejętności
-- **Trening po Pijaku** — zadaje +2% obrażeń za każde 1% brakującego HP jednostki (maks. 100%)
-- **No, no… Hik. Tak nie może być** — przy 50% HP dochodzi do siebie z Przełamania i kończy tę turę.
+- **Pijacki trening** — zadaje +2% obrażeń za każde 1% brakującego HP jednostki (maks. 100%)
+- **No, no… hik. Tak nie można** — przy 50% HP dochodzi do siebie z Przełamania i kończy tę turę.
 Szybkość w następnej turze jest ustalona na 10
 
 #### jednostka 91026
@@ -2157,19 +2157,19 @@ Szybkość w następnej turze jest ustalona na 10
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
 **Efekt Paniki:** Nie wykonuje działań w tej turze.
 
-##### Umiejętność: Rozbicie
+##### Umiejętność: Grzmotnięcie
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Obuch |          4 |         +7 |      1 |    1 |
 
-##### Umiejętność: Kombo Kijem
+##### Umiejętność: Seria zamachów
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Obuch |          4 |         +2 |      3 |    1 |
 
-##### Umiejętność: Mocne Machanie
+##### Umiejętność: Potężny zamach
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
@@ -2181,7 +2181,7 @@ Szybkość w następnej turze jest ustalona na 10
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | obrona: kontra |          7 |         +4 |      1 |    1 |
 
-##### Umiejętność: Rozwój
+##### Umiejętność: Wzrost
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
@@ -2189,20 +2189,20 @@ Szybkość w następnej turze jest ustalona na 10
 
 **Pasywki:**
 
-- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
-- **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
+- **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Stała panika** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
 - **Determinacja** — gdy dochodzi do siebie z Przełamania, zyskuje 1 [Wzrost Mocy Ataku]
-- **Owoce Nauki** — przy wejściu na etap zyskuje [Tęsknota za Wykluciem] zależnie od sumy Zhi, Yong i Ren zdobytych na zajęciach
-- **Jeśli nadstawię ucha wewnętrznej jaźni…** — na Początku tury, jeżeli jednostka jest w Przełamaniu, dochodzi do siebie z Przełamania, a następnie zyskuje [Pewien Znak] (1 raz na walkę)
+- **Owoce nauki** — przy wejściu na etap zyskuje [Tęsknota za Wykluciem] zależnie od sumy Zhi, Yong i Ren zdobytych na zajęciach
+- **Gdy wsłucham się w siebie…** — na Początku tury, jeżeli jednostka jest w Przełamaniu, dochodzi do siebie z Przełamania, a następnie zyskuje [Pewien Znak] (1 raz na walkę)
 - każda Umiejętność użyta po uruchomieniu tego efektu ma Niezniszczalne Monety
 
 ## Część: Część `event1`
 
 ### Etap 5-50
 
-- **Fala 1:** Zielony Świt - Wątpliwość - β ×2 (poz. 40); Zielony Świt - Wątpliwość - α ×2 (poz. 40); Zielony Świt - Wątpliwość - β ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - γ ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - γ ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - δ ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - γ ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - γ ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - δ ×1 (poz. 40) (wsparcie)
+- **Fala 1:** Zielony Świt - Zwątpienie - β ×2 (poz. 40); Zielony Świt - Zwątpienie - α ×2 (poz. 40); Zielony Świt - Zwątpienie - β ×1 (poz. 40) (wsparcie); Zielony Świt - Zwątpienie - β ×1 (poz. 40) (wsparcie); Zielony Świt - Zwątpienie - α ×1 (poz. 40) (wsparcie); Zielony Świt - Zwątpienie - α ×1 (poz. 40) (wsparcie); Zielony Świt - Zwątpienie - α ×1 (poz. 40) (wsparcie); Zielony Świt - Zwątpienie - γ ×1 (poz. 40) (wsparcie); Zielony Świt - Zwątpienie - β ×1 (poz. 40) (wsparcie); Zielony Świt - Zwątpienie - β ×1 (poz. 40) (wsparcie); Zielony Świt - Zwątpienie - α ×1 (poz. 40) (wsparcie); Zielony Świt - Zwątpienie - α ×1 (poz. 40) (wsparcie); Zielony Świt - Zwątpienie - α ×1 (poz. 40) (wsparcie); Zielony Świt - Zwątpienie - γ ×1 (poz. 40) (wsparcie); Zielony Świt - Zwątpienie - β ×1 (poz. 40) (wsparcie); Zielony Świt - Zwątpienie - β ×1 (poz. 40) (wsparcie); Zielony Świt - Zwątpienie - α ×1 (poz. 40) (wsparcie); Zielony Świt - Zwątpienie - α ×1 (poz. 40) (wsparcie); Zielony Świt - Zwątpienie - α ×1 (poz. 40) (wsparcie); Zielony Świt - Zwątpienie - δ ×1 (poz. 40) (wsparcie); Zielony Świt - Zwątpienie - γ ×1 (poz. 40) (wsparcie); Zielony Świt - Zwątpienie - γ ×1 (poz. 40) (wsparcie); Zielony Świt - Zwątpienie - β ×1 (poz. 40) (wsparcie); Zielony Świt - Zwątpienie - β ×1 (poz. 40) (wsparcie); Zielony Świt - Zwątpienie - β ×1 (poz. 40) (wsparcie); Zielony Świt - Zwątpienie - α ×1 (poz. 40) (wsparcie); Zielony Świt - Zwątpienie - α ×1 (poz. 40) (wsparcie); Zielony Świt - Zwątpienie - δ ×1 (poz. 40) (wsparcie)
 
-#### Zielony Świt - Wątpliwość - β
+#### Zielony Świt - Zwątpienie - β
 
 *Wystąpienia w tej części: ×44 w 2 spotkaniach (poz. 40) · też jako wsparcie.*
 
@@ -2217,7 +2217,7 @@ Szybkość w następnej turze jest ustalona na 10
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                                                                                  |
 | ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -2236,7 +2236,7 @@ Szybkość w następnej turze jest ustalona na 10
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |          4 |         +6 |      1 |    1 |
 
-##### Umiejętność: Przygniecenie (×2)
+##### Umiejętność: Przyszpilenie (×2)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -2256,7 +2256,7 @@ Szybkość w następnej turze jest ustalona na 10
 
 **Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
 
-#### Zielony Świt - Wątpliwość - α
+#### Zielony Świt - Zwątpienie - α
 
 *Wystąpienia w tej części: ×44 w 2 spotkaniach (poz. 40) · też jako wsparcie.*
 
@@ -2271,7 +2271,7 @@ Szybkość w następnej turze jest ustalona na 10
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                                                                                  |
 | ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -2290,7 +2290,7 @@ Szybkość w następnej turze jest ustalona na 10
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |          5 |         +5 |      1 |    1 |
 
-##### Umiejętność: Przygniecenie (×2)
+##### Umiejętność: Przyszpilenie (×2)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -2302,7 +2302,7 @@ Szybkość w następnej turze jest ustalona na 10
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Kłucie |          3 |         +4 |      3 |    1 |
 
-##### Umiejętność: Garda
+##### Umiejętność: Obrona
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -2310,7 +2310,7 @@ Szybkość w następnej turze jest ustalona na 10
 
 **Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
 
-#### Zielony Świt - Wątpliwość - γ
+#### Zielony Świt - Zwątpienie - γ
 
 *Wystąpienia w tej części: ×12 w 2 spotkaniach (poz. 40) · też jako wsparcie.*
 
@@ -2325,7 +2325,7 @@ Szybkość w następnej turze jest ustalona na 10
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                                                                                  |
 | ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -2344,7 +2344,7 @@ Szybkość w następnej turze jest ustalona na 10
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |          5 |         +6 |      1 |    1 |
 
-##### Umiejętność: Przygniecenie (×2)
+##### Umiejętność: Przyszpilenie (×2)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -2364,7 +2364,7 @@ Szybkość w następnej turze jest ustalona na 10
 
 **Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
 
-#### Zielony Świt - Wątpliwość - δ
+#### Zielony Świt - Zwątpienie - δ
 
 *Wystąpienia w tej części: ×7 w 2 spotkaniach (poz. 40) · też jako wsparcie.*
 
@@ -2379,7 +2379,7 @@ Szybkość w następnej turze jest ustalona na 10
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                                                                                  |
 | ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -2398,7 +2398,7 @@ Szybkość w następnej turze jest ustalona na 10
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |          5 |         +3 |      2 |    1 |
 
-##### Umiejętność: Przygniecenie (×2)
+##### Umiejętność: Przyszpilenie (×2)
 
 | Poz. | Grzech | Typ    | Moc bazowa |   Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | -----------: | -----: | ---: |
@@ -2420,15 +2420,15 @@ Szybkość w następnej turze jest ustalona na 10
 
 ### Etap 5-51
 
-- **Fala 1:** Zielony Świt - Wątpliwość - β ×2 (poz. 40); Zielony Świt - Wątpliwość - α ×2 (poz. 40); Zielony Świt - Wątpliwość - β ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - γ ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - γ ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - δ ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - γ ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - γ ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - δ ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - γ ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - γ ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - δ ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - γ ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - δ ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - δ ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - γ ×1 (poz. 40) (wsparcie)
+- **Fala 1:** Zielony Świt - Zwątpienie - β ×2 (poz. 40); Zielony Świt - Zwątpienie - α ×2 (poz. 40); Zielony Świt - Zwątpienie - β ×1 (poz. 40) (wsparcie); Zielony Świt - Zwątpienie - β ×1 (poz. 40) (wsparcie); Zielony Świt - Zwątpienie - β ×1 (poz. 40) (wsparcie); Zielony Świt - Zwątpienie - α ×1 (poz. 40) (wsparcie); Zielony Świt - Zwątpienie - α ×1 (poz. 40) (wsparcie); Zielony Świt - Zwątpienie - β ×1 (poz. 40) (wsparcie); Zielony Świt - Zwątpienie - β ×1 (poz. 40) (wsparcie); Zielony Świt - Zwątpienie - β ×1 (poz. 40) (wsparcie); Zielony Świt - Zwątpienie - α ×1 (poz. 40) (wsparcie); Zielony Świt - Zwątpienie - α ×1 (poz. 40) (wsparcie); Zielony Świt - Zwątpienie - γ ×1 (poz. 40) (wsparcie); Zielony Świt - Zwątpienie - β ×1 (poz. 40) (wsparcie); Zielony Świt - Zwątpienie - β ×1 (poz. 40) (wsparcie); Zielony Świt - Zwątpienie - β ×1 (poz. 40) (wsparcie); Zielony Świt - Zwątpienie - α ×1 (poz. 40) (wsparcie); Zielony Świt - Zwątpienie - α ×1 (poz. 40) (wsparcie); Zielony Świt - Zwątpienie - α ×1 (poz. 40) (wsparcie); Zielony Świt - Zwątpienie - γ ×1 (poz. 40) (wsparcie); Zielony Świt - Zwątpienie - δ ×1 (poz. 40) (wsparcie); Zielony Świt - Zwątpienie - β ×1 (poz. 40) (wsparcie); Zielony Świt - Zwątpienie - β ×1 (poz. 40) (wsparcie); Zielony Świt - Zwątpienie - β ×1 (poz. 40) (wsparcie); Zielony Świt - Zwątpienie - α ×1 (poz. 40) (wsparcie); Zielony Świt - Zwątpienie - α ×1 (poz. 40) (wsparcie); Zielony Świt - Zwątpienie - α ×1 (poz. 40) (wsparcie); Zielony Świt - Zwątpienie - γ ×1 (poz. 40) (wsparcie); Zielony Świt - Zwątpienie - β ×1 (poz. 40) (wsparcie); Zielony Świt - Zwątpienie - β ×1 (poz. 40) (wsparcie); Zielony Świt - Zwątpienie - β ×1 (poz. 40) (wsparcie); Zielony Świt - Zwątpienie - γ ×1 (poz. 40) (wsparcie); Zielony Świt - Zwątpienie - β ×1 (poz. 40) (wsparcie); Zielony Świt - Zwątpienie - α ×1 (poz. 40) (wsparcie); Zielony Świt - Zwątpienie - α ×1 (poz. 40) (wsparcie); Zielony Świt - Zwątpienie - α ×1 (poz. 40) (wsparcie); Zielony Świt - Zwątpienie - δ ×1 (poz. 40) (wsparcie); Zielony Świt - Zwątpienie - γ ×1 (poz. 40) (wsparcie); Zielony Świt - Zwątpienie - β ×1 (poz. 40) (wsparcie); Zielony Świt - Zwątpienie - β ×1 (poz. 40) (wsparcie); Zielony Świt - Zwątpienie - β ×1 (poz. 40) (wsparcie); Zielony Świt - Zwątpienie - γ ×1 (poz. 40) (wsparcie); Zielony Świt - Zwątpienie - α ×1 (poz. 40) (wsparcie); Zielony Świt - Zwątpienie - α ×1 (poz. 40) (wsparcie); Zielony Świt - Zwątpienie - α ×1 (poz. 40) (wsparcie); Zielony Świt - Zwątpienie - α ×1 (poz. 40) (wsparcie); Zielony Świt - Zwątpienie - β ×1 (poz. 40) (wsparcie); Zielony Świt - Zwątpienie - β ×1 (poz. 40) (wsparcie); Zielony Świt - Zwątpienie - β ×1 (poz. 40) (wsparcie); Zielony Świt - Zwątpienie - β ×1 (poz. 40) (wsparcie); Zielony Świt - Zwątpienie - β ×1 (poz. 40) (wsparcie); Zielony Świt - Zwątpienie - δ ×1 (poz. 40) (wsparcie); Zielony Świt - Zwątpienie - α ×1 (poz. 40) (wsparcie); Zielony Świt - Zwątpienie - α ×1 (poz. 40) (wsparcie); Zielony Świt - Zwątpienie - α ×1 (poz. 40) (wsparcie); Zielony Świt - Zwątpienie - β ×1 (poz. 40) (wsparcie); Zielony Świt - Zwątpienie - β ×1 (poz. 40) (wsparcie); Zielony Świt - Zwątpienie - β ×1 (poz. 40) (wsparcie); Zielony Świt - Zwątpienie - β ×1 (poz. 40) (wsparcie); Zielony Świt - Zwątpienie - α ×1 (poz. 40) (wsparcie); Zielony Świt - Zwątpienie - α ×1 (poz. 40) (wsparcie); Zielony Świt - Zwątpienie - γ ×1 (poz. 40) (wsparcie); Zielony Świt - Zwątpienie - α ×1 (poz. 40) (wsparcie); Zielony Świt - Zwątpienie - α ×1 (poz. 40) (wsparcie); Zielony Świt - Zwątpienie - α ×1 (poz. 40) (wsparcie); Zielony Świt - Zwątpienie - δ ×1 (poz. 40) (wsparcie); Zielony Świt - Zwątpienie - β ×1 (poz. 40) (wsparcie); Zielony Świt - Zwątpienie - β ×1 (poz. 40) (wsparcie); Zielony Świt - Zwątpienie - β ×1 (poz. 40) (wsparcie); Zielony Świt - Zwątpienie - δ ×1 (poz. 40) (wsparcie); Zielony Świt - Zwątpienie - α ×1 (poz. 40) (wsparcie); Zielony Świt - Zwątpienie - α ×1 (poz. 40) (wsparcie); Zielony Świt - Zwątpienie - α ×1 (poz. 40) (wsparcie); Zielony Świt - Zwątpienie - α ×1 (poz. 40) (wsparcie); Zielony Świt - Zwątpienie - γ ×1 (poz. 40) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Zielony Świt - Wątpliwość - β, Zielony Świt - Wątpliwość - α, Zielony Świt - Wątpliwość - γ, Zielony Świt - Wątpliwość - δ.*
+*Opis przy wcześniejszym spotkaniu: Zielony Świt - Zwątpienie - β, Zielony Świt - Zwątpienie - α, Zielony Świt - Zwątpienie - γ, Zielony Świt - Zwątpienie - δ.*
 
 ### Etap 5-52
 
-- **Fala 1:** Zielony Świt - Wątpliwość - β (wariant 2) ×2 (poz. 20); Zielony Świt - Wątpliwość - α (wariant 2) ×2 (poz. 20); Zielony Świt - Wątpliwość - β (wariant 2) ×1 (poz. 25) (wsparcie); Zielony Świt - Wątpliwość - β (wariant 2) ×1 (poz. 25) (wsparcie); Zielony Świt - Wątpliwość - α (wariant 2) ×1 (poz. 25) (wsparcie); Zielony Świt - Wątpliwość - α (wariant 2) ×1 (poz. 25) (wsparcie); Zielony Świt - Wątpliwość - α (wariant 2) ×1 (poz. 25) (wsparcie); Zielony Świt - Wątpliwość - γ (wariant 2) ×1 (poz. 30) (wsparcie); Zielony Świt - Wątpliwość - β (wariant 2) ×1 (poz. 30) (wsparcie); Zielony Świt - Wątpliwość - β (wariant 2) ×1 (poz. 30) (wsparcie); Zielony Świt - Wątpliwość - α (wariant 2) ×1 (poz. 30) (wsparcie); Zielony Świt - Wątpliwość - α (wariant 2) ×1 (poz. 30) (wsparcie); Zielony Świt - Wątpliwość - α (wariant 2) ×1 (poz. 30) (wsparcie); Zielony Świt - Wątpliwość - γ (wariant 2) ×1 (poz. 33) (wsparcie); Zielony Świt - Wątpliwość - β (wariant 2) ×1 (poz. 33) (wsparcie); Zielony Świt - Wątpliwość - β (wariant 2) ×1 (poz. 33) (wsparcie); Zielony Świt - Wątpliwość - γ (wariant 2) ×1 (poz. 33) (wsparcie); Zielony Świt - Wątpliwość - α (wariant 2) ×1 (poz. 33) (wsparcie); Zielony Świt - Wątpliwość - α (wariant 2) ×1 (poz. 33) (wsparcie); Zielony Świt - Wątpliwość - δ (wariant 2) ×1 (poz. 35) (wsparcie); Zielony Świt - Wątpliwość - γ (wariant 2) ×1 (poz. 35) (wsparcie); Zielony Świt - Wątpliwość - β (wariant 2) ×1 (poz. 35) (wsparcie); Zielony Świt - Wątpliwość - β (wariant 2) ×1 (poz. 35) (wsparcie); Zielony Świt - Wątpliwość - β (wariant 2) ×1 (poz. 35) (wsparcie); Zielony Świt - Wątpliwość - γ (wariant 2) ×1 (poz. 35) (wsparcie); Zielony Świt - Wątpliwość - α (wariant 2) ×1 (poz. 35) (wsparcie); Zielony Świt - Wątpliwość - α (wariant 2) ×1 (poz. 35) (wsparcie); Zielony Świt - Wątpliwość - δ (wariant 2) ×1 (poz. 40) (wsparcie)
+- **Fala 1:** Zielony Świt - Zwątpienie - β (wariant 2) ×2 (poz. 20); Zielony Świt - Zwątpienie - α (wariant 2) ×2 (poz. 20); Zielony Świt - Zwątpienie - β (wariant 2) ×1 (poz. 25) (wsparcie); Zielony Świt - Zwątpienie - β (wariant 2) ×1 (poz. 25) (wsparcie); Zielony Świt - Zwątpienie - α (wariant 2) ×1 (poz. 25) (wsparcie); Zielony Świt - Zwątpienie - α (wariant 2) ×1 (poz. 25) (wsparcie); Zielony Świt - Zwątpienie - α (wariant 2) ×1 (poz. 25) (wsparcie); Zielony Świt - Zwątpienie - γ (wariant 2) ×1 (poz. 30) (wsparcie); Zielony Świt - Zwątpienie - β (wariant 2) ×1 (poz. 30) (wsparcie); Zielony Świt - Zwątpienie - β (wariant 2) ×1 (poz. 30) (wsparcie); Zielony Świt - Zwątpienie - α (wariant 2) ×1 (poz. 30) (wsparcie); Zielony Świt - Zwątpienie - α (wariant 2) ×1 (poz. 30) (wsparcie); Zielony Świt - Zwątpienie - α (wariant 2) ×1 (poz. 30) (wsparcie); Zielony Świt - Zwątpienie - γ (wariant 2) ×1 (poz. 33) (wsparcie); Zielony Świt - Zwątpienie - β (wariant 2) ×1 (poz. 33) (wsparcie); Zielony Świt - Zwątpienie - β (wariant 2) ×1 (poz. 33) (wsparcie); Zielony Świt - Zwątpienie - γ (wariant 2) ×1 (poz. 33) (wsparcie); Zielony Świt - Zwątpienie - α (wariant 2) ×1 (poz. 33) (wsparcie); Zielony Świt - Zwątpienie - α (wariant 2) ×1 (poz. 33) (wsparcie); Zielony Świt - Zwątpienie - δ (wariant 2) ×1 (poz. 35) (wsparcie); Zielony Świt - Zwątpienie - γ (wariant 2) ×1 (poz. 35) (wsparcie); Zielony Świt - Zwątpienie - β (wariant 2) ×1 (poz. 35) (wsparcie); Zielony Świt - Zwątpienie - β (wariant 2) ×1 (poz. 35) (wsparcie); Zielony Świt - Zwątpienie - β (wariant 2) ×1 (poz. 35) (wsparcie); Zielony Świt - Zwątpienie - γ (wariant 2) ×1 (poz. 35) (wsparcie); Zielony Świt - Zwątpienie - α (wariant 2) ×1 (poz. 35) (wsparcie); Zielony Świt - Zwątpienie - α (wariant 2) ×1 (poz. 35) (wsparcie); Zielony Świt - Zwątpienie - δ (wariant 2) ×1 (poz. 40) (wsparcie)
 
-#### Zielony Świt - Wątpliwość - β (wariant 2)
+#### Zielony Świt - Zwątpienie - β (wariant 2)
 
 *Wystąpienia w tej części: ×54 w 3 spotkaniach (poz. 20, 25, 27, 30, 33, 35, 37, 40) · też jako wsparcie.*
 
@@ -2450,7 +2450,7 @@ Szybkość w następnej turze jest ustalona na 10
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |          4 |         +6 |      1 |    1 |
 
-##### Umiejętność: Przygniecenie (×2)
+##### Umiejętność: Przyszpilenie (×2)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -2470,7 +2470,7 @@ Szybkość w następnej turze jest ustalona na 10
 
 **Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
 
-#### Zielony Świt - Wątpliwość - α (wariant 2)
+#### Zielony Świt - Zwątpienie - α (wariant 2)
 
 *Wystąpienia w tej części: ×55 w 3 spotkaniach (poz. 20, 25, 27, 30, 33, 35, 37, 40) · też jako wsparcie.*
 
@@ -2492,7 +2492,7 @@ Szybkość w następnej turze jest ustalona na 10
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |          5 |         +5 |      1 |    1 |
 
-##### Umiejętność: Przygniecenie (×2)
+##### Umiejętność: Przyszpilenie (×2)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -2504,7 +2504,7 @@ Szybkość w następnej turze jest ustalona na 10
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Kłucie |          3 |         +4 |      3 |    1 |
 
-##### Umiejętność: Garda
+##### Umiejętność: Obrona
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -2512,7 +2512,7 @@ Szybkość w następnej turze jest ustalona na 10
 
 **Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
 
-#### Zielony Świt - Wątpliwość - γ (wariant 2)
+#### Zielony Świt - Zwątpienie - γ (wariant 2)
 
 *Wystąpienia w tej części: ×19 w 3 spotkaniach (poz. 27, 30, 33, 35, 37, 40) · też jako wsparcie.*
 
@@ -2534,7 +2534,7 @@ Szybkość w następnej turze jest ustalona na 10
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |          5 |         +6 |      1 |    1 |
 
-##### Umiejętność: Przygniecenie (×2)
+##### Umiejętność: Przyszpilenie (×2)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -2554,7 +2554,7 @@ Szybkość w następnej turze jest ustalona na 10
 
 **Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
 
-#### Zielony Świt - Wątpliwość - δ (wariant 2)
+#### Zielony Świt - Zwątpienie - δ (wariant 2)
 
 *Wystąpienia w tej części: ×9 w 3 spotkaniach (poz. 33, 35, 40) · też jako wsparcie.*
 
@@ -2576,7 +2576,7 @@ Szybkość w następnej turze jest ustalona na 10
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |          5 |         +3 |      2 |    1 |
 
-##### Umiejętność: Przygniecenie (×2)
+##### Umiejętność: Przyszpilenie (×2)
 
 | Poz. | Grzech | Typ    | Moc bazowa |   Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | -----------: | -----: | ---: |
@@ -2598,21 +2598,21 @@ Szybkość w następnej turze jest ustalona na 10
 
 ### Etap 5-53
 
-- **Fala 1:** Zielony Świt - Wątpliwość - β (wariant 2) ×2 (poz. 20); Zielony Świt - Wątpliwość - α (wariant 2) ×2 (poz. 20); Zielony Świt - Wątpliwość - β (wariant 2) ×1 (poz. 25) (wsparcie); Zielony Świt - Wątpliwość - β (wariant 2) ×1 (poz. 25) (wsparcie); Zielony Świt - Wątpliwość - β (wariant 2) ×1 (poz. 25) (wsparcie); Zielony Świt - Wątpliwość - α (wariant 2) ×1 (poz. 25) (wsparcie); Zielony Świt - Wątpliwość - α (wariant 2) ×1 (poz. 25) (wsparcie); Zielony Świt - Wątpliwość - β (wariant 2) ×1 (poz. 27) (wsparcie); Zielony Świt - Wątpliwość - β (wariant 2) ×1 (poz. 27) (wsparcie); Zielony Świt - Wątpliwość - β (wariant 2) ×1 (poz. 27) (wsparcie); Zielony Świt - Wątpliwość - α (wariant 2) ×1 (poz. 27) (wsparcie); Zielony Świt - Wątpliwość - α (wariant 2) ×1 (poz. 27) (wsparcie); Zielony Świt - Wątpliwość - γ (wariant 2) ×1 (poz. 27) (wsparcie); Zielony Świt - Wątpliwość - β (wariant 2) ×1 (poz. 30) (wsparcie); Zielony Świt - Wątpliwość - β (wariant 2) ×1 (poz. 30) (wsparcie); Zielony Świt - Wątpliwość - β (wariant 2) ×1 (poz. 30) (wsparcie); Zielony Świt - Wątpliwość - α (wariant 2) ×1 (poz. 30) (wsparcie); Zielony Świt - Wątpliwość - α (wariant 2) ×1 (poz. 30) (wsparcie); Zielony Świt - Wątpliwość - α (wariant 2) ×1 (poz. 30) (wsparcie); Zielony Świt - Wątpliwość - γ (wariant 2) ×1 (poz. 30) (wsparcie); Zielony Świt - Wątpliwość - δ (wariant 2) ×1 (poz. 33) (wsparcie); Zielony Świt - Wątpliwość - β (wariant 2) ×1 (poz. 33) (wsparcie); Zielony Świt - Wątpliwość - β (wariant 2) ×1 (poz. 33) (wsparcie); Zielony Świt - Wątpliwość - β (wariant 2) ×1 (poz. 33) (wsparcie); Zielony Świt - Wątpliwość - α (wariant 2) ×1 (poz. 33) (wsparcie); Zielony Świt - Wątpliwość - α (wariant 2) ×1 (poz. 33) (wsparcie); Zielony Świt - Wątpliwość - α (wariant 2) ×1 (poz. 33) (wsparcie); Zielony Świt - Wątpliwość - γ (wariant 2) ×1 (poz. 33) (wsparcie); Zielony Świt - Wątpliwość - β (wariant 2) ×1 (poz. 35) (wsparcie); Zielony Świt - Wątpliwość - β (wariant 2) ×1 (poz. 35) (wsparcie); Zielony Świt - Wątpliwość - β (wariant 2) ×1 (poz. 35) (wsparcie); Zielony Świt - Wątpliwość - γ (wariant 2) ×1 (poz. 35) (wsparcie); Zielony Świt - Wątpliwość - β (wariant 2) ×1 (poz. 35) (wsparcie); Zielony Świt - Wątpliwość - α (wariant 2) ×1 (poz. 35) (wsparcie); Zielony Świt - Wątpliwość - α (wariant 2) ×1 (poz. 35) (wsparcie); Zielony Świt - Wątpliwość - α (wariant 2) ×1 (poz. 35) (wsparcie); Zielony Świt - Wątpliwość - δ (wariant 2) ×1 (poz. 35) (wsparcie); Zielony Świt - Wątpliwość - γ (wariant 2) ×1 (poz. 37) (wsparcie); Zielony Świt - Wątpliwość - β (wariant 2) ×1 (poz. 37) (wsparcie); Zielony Świt - Wątpliwość - β (wariant 2) ×1 (poz. 37) (wsparcie); Zielony Świt - Wątpliwość - β (wariant 2) ×1 (poz. 37) (wsparcie); Zielony Świt - Wątpliwość - γ (wariant 2) ×1 (poz. 37) (wsparcie); Zielony Świt - Wątpliwość - α (wariant 2) ×1 (poz. 37) (wsparcie); Zielony Świt - Wątpliwość - α (wariant 2) ×1 (poz. 37) (wsparcie); Zielony Świt - Wątpliwość - α (wariant 2) ×1 (poz. 37) (wsparcie); Zielony Świt - Wątpliwość - α (wariant 2) ×1 (poz. 37) (wsparcie); Zielony Świt - Wątpliwość - γ (wariant 2) ×1 (poz. 37) (wsparcie); Zielony Świt - Wątpliwość - β (wariant 2) ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - β (wariant 2) ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - β (wariant 2) ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - β (wariant 2) ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - δ (wariant 2) ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α (wariant 2) ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α (wariant 2) ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α (wariant 2) ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - β (wariant 2) ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - β (wariant 2) ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - β (wariant 2) ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - β (wariant 2) ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α (wariant 2) ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α (wariant 2) ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - γ (wariant 2) ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α (wariant 2) ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α (wariant 2) ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α (wariant 2) ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - δ (wariant 2) ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - β (wariant 2) ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - β (wariant 2) ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - β (wariant 2) ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - γ (wariant 2) ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α (wariant 2) ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α (wariant 2) ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α (wariant 2) ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α (wariant 2) ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - δ (wariant 2) ×1 (poz. 40) (wsparcie)
+- **Fala 1:** Zielony Świt - Zwątpienie - β (wariant 2) ×2 (poz. 20); Zielony Świt - Zwątpienie - α (wariant 2) ×2 (poz. 20); Zielony Świt - Zwątpienie - β (wariant 2) ×1 (poz. 25) (wsparcie); Zielony Świt - Zwątpienie - β (wariant 2) ×1 (poz. 25) (wsparcie); Zielony Świt - Zwątpienie - β (wariant 2) ×1 (poz. 25) (wsparcie); Zielony Świt - Zwątpienie - α (wariant 2) ×1 (poz. 25) (wsparcie); Zielony Świt - Zwątpienie - α (wariant 2) ×1 (poz. 25) (wsparcie); Zielony Świt - Zwątpienie - β (wariant 2) ×1 (poz. 27) (wsparcie); Zielony Świt - Zwątpienie - β (wariant 2) ×1 (poz. 27) (wsparcie); Zielony Świt - Zwątpienie - β (wariant 2) ×1 (poz. 27) (wsparcie); Zielony Świt - Zwątpienie - α (wariant 2) ×1 (poz. 27) (wsparcie); Zielony Świt - Zwątpienie - α (wariant 2) ×1 (poz. 27) (wsparcie); Zielony Świt - Zwątpienie - γ (wariant 2) ×1 (poz. 27) (wsparcie); Zielony Świt - Zwątpienie - β (wariant 2) ×1 (poz. 30) (wsparcie); Zielony Świt - Zwątpienie - β (wariant 2) ×1 (poz. 30) (wsparcie); Zielony Świt - Zwątpienie - β (wariant 2) ×1 (poz. 30) (wsparcie); Zielony Świt - Zwątpienie - α (wariant 2) ×1 (poz. 30) (wsparcie); Zielony Świt - Zwątpienie - α (wariant 2) ×1 (poz. 30) (wsparcie); Zielony Świt - Zwątpienie - α (wariant 2) ×1 (poz. 30) (wsparcie); Zielony Świt - Zwątpienie - γ (wariant 2) ×1 (poz. 30) (wsparcie); Zielony Świt - Zwątpienie - δ (wariant 2) ×1 (poz. 33) (wsparcie); Zielony Świt - Zwątpienie - β (wariant 2) ×1 (poz. 33) (wsparcie); Zielony Świt - Zwątpienie - β (wariant 2) ×1 (poz. 33) (wsparcie); Zielony Świt - Zwątpienie - β (wariant 2) ×1 (poz. 33) (wsparcie); Zielony Świt - Zwątpienie - α (wariant 2) ×1 (poz. 33) (wsparcie); Zielony Świt - Zwątpienie - α (wariant 2) ×1 (poz. 33) (wsparcie); Zielony Świt - Zwątpienie - α (wariant 2) ×1 (poz. 33) (wsparcie); Zielony Świt - Zwątpienie - γ (wariant 2) ×1 (poz. 33) (wsparcie); Zielony Świt - Zwątpienie - β (wariant 2) ×1 (poz. 35) (wsparcie); Zielony Świt - Zwątpienie - β (wariant 2) ×1 (poz. 35) (wsparcie); Zielony Świt - Zwątpienie - β (wariant 2) ×1 (poz. 35) (wsparcie); Zielony Świt - Zwątpienie - γ (wariant 2) ×1 (poz. 35) (wsparcie); Zielony Świt - Zwątpienie - β (wariant 2) ×1 (poz. 35) (wsparcie); Zielony Świt - Zwątpienie - α (wariant 2) ×1 (poz. 35) (wsparcie); Zielony Świt - Zwątpienie - α (wariant 2) ×1 (poz. 35) (wsparcie); Zielony Świt - Zwątpienie - α (wariant 2) ×1 (poz. 35) (wsparcie); Zielony Świt - Zwątpienie - δ (wariant 2) ×1 (poz. 35) (wsparcie); Zielony Świt - Zwątpienie - γ (wariant 2) ×1 (poz. 37) (wsparcie); Zielony Świt - Zwątpienie - β (wariant 2) ×1 (poz. 37) (wsparcie); Zielony Świt - Zwątpienie - β (wariant 2) ×1 (poz. 37) (wsparcie); Zielony Świt - Zwątpienie - β (wariant 2) ×1 (poz. 37) (wsparcie); Zielony Świt - Zwątpienie - γ (wariant 2) ×1 (poz. 37) (wsparcie); Zielony Świt - Zwątpienie - α (wariant 2) ×1 (poz. 37) (wsparcie); Zielony Świt - Zwątpienie - α (wariant 2) ×1 (poz. 37) (wsparcie); Zielony Świt - Zwątpienie - α (wariant 2) ×1 (poz. 37) (wsparcie); Zielony Świt - Zwątpienie - α (wariant 2) ×1 (poz. 37) (wsparcie); Zielony Świt - Zwątpienie - γ (wariant 2) ×1 (poz. 37) (wsparcie); Zielony Świt - Zwątpienie - β (wariant 2) ×1 (poz. 40) (wsparcie); Zielony Świt - Zwątpienie - β (wariant 2) ×1 (poz. 40) (wsparcie); Zielony Świt - Zwątpienie - β (wariant 2) ×1 (poz. 40) (wsparcie); Zielony Świt - Zwątpienie - β (wariant 2) ×1 (poz. 40) (wsparcie); Zielony Świt - Zwątpienie - δ (wariant 2) ×1 (poz. 40) (wsparcie); Zielony Świt - Zwątpienie - α (wariant 2) ×1 (poz. 40) (wsparcie); Zielony Świt - Zwątpienie - α (wariant 2) ×1 (poz. 40) (wsparcie); Zielony Świt - Zwątpienie - α (wariant 2) ×1 (poz. 40) (wsparcie); Zielony Świt - Zwątpienie - β (wariant 2) ×1 (poz. 40) (wsparcie); Zielony Świt - Zwątpienie - β (wariant 2) ×1 (poz. 40) (wsparcie); Zielony Świt - Zwątpienie - β (wariant 2) ×1 (poz. 40) (wsparcie); Zielony Świt - Zwątpienie - β (wariant 2) ×1 (poz. 40) (wsparcie); Zielony Świt - Zwątpienie - α (wariant 2) ×1 (poz. 40) (wsparcie); Zielony Świt - Zwątpienie - α (wariant 2) ×1 (poz. 40) (wsparcie); Zielony Świt - Zwątpienie - γ (wariant 2) ×1 (poz. 40) (wsparcie); Zielony Świt - Zwątpienie - α (wariant 2) ×1 (poz. 40) (wsparcie); Zielony Świt - Zwątpienie - α (wariant 2) ×1 (poz. 40) (wsparcie); Zielony Świt - Zwątpienie - α (wariant 2) ×1 (poz. 40) (wsparcie); Zielony Świt - Zwątpienie - δ (wariant 2) ×1 (poz. 40) (wsparcie); Zielony Świt - Zwątpienie - β (wariant 2) ×1 (poz. 40) (wsparcie); Zielony Świt - Zwątpienie - β (wariant 2) ×1 (poz. 40) (wsparcie); Zielony Świt - Zwątpienie - β (wariant 2) ×1 (poz. 40) (wsparcie); Zielony Świt - Zwątpienie - γ (wariant 2) ×1 (poz. 40) (wsparcie); Zielony Świt - Zwątpienie - α (wariant 2) ×1 (poz. 40) (wsparcie); Zielony Świt - Zwątpienie - α (wariant 2) ×1 (poz. 40) (wsparcie); Zielony Świt - Zwątpienie - α (wariant 2) ×1 (poz. 40) (wsparcie); Zielony Świt - Zwątpienie - α (wariant 2) ×1 (poz. 40) (wsparcie); Zielony Świt - Zwątpienie - δ (wariant 2) ×1 (poz. 40) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Zielony Świt - Wątpliwość - β (wariant 2), Zielony Świt - Wątpliwość - α (wariant 2), Zielony Świt - Wątpliwość - γ (wariant 2), Zielony Świt - Wątpliwość - δ (wariant 2).*
+*Opis przy wcześniejszym spotkaniu: Zielony Świt - Zwątpienie - β (wariant 2), Zielony Świt - Zwątpienie - α (wariant 2), Zielony Świt - Zwątpienie - γ (wariant 2), Zielony Świt - Zwątpienie - δ (wariant 2).*
 
 ### Etap 5-54
 
-- **Fala 1:** Zielony Świt - Wątpliwość - β (wariant 2) ×2 (poz. 20); Zielony Świt - Wątpliwość - α (wariant 2) ×2 (poz. 20); Zielony Świt - Wątpliwość - β (wariant 2) ×1 (poz. 25) (wsparcie); Zielony Świt - Wątpliwość - β (wariant 2) ×1 (poz. 25) (wsparcie); Zielony Świt - Wątpliwość - α (wariant 2) ×1 (poz. 25) (wsparcie); Zielony Świt - Wątpliwość - α (wariant 2) ×1 (poz. 25) (wsparcie); Zielony Świt - Wątpliwość - α (wariant 2) ×1 (poz. 25) (wsparcie); Zielony Świt - Wątpliwość - γ (wariant 2) ×1 (poz. 30) (wsparcie); Zielony Świt - Wątpliwość - β (wariant 2) ×1 (poz. 30) (wsparcie); Zielony Świt - Wątpliwość - β (wariant 2) ×1 (poz. 30) (wsparcie); Zielony Świt - Wątpliwość - α (wariant 2) ×1 (poz. 30) (wsparcie); Zielony Świt - Wątpliwość - α (wariant 2) ×1 (poz. 30) (wsparcie); Zielony Świt - Wątpliwość - α (wariant 2) ×1 (poz. 30) (wsparcie); Zielony Świt - Wątpliwość - γ (wariant 2) ×1 (poz. 33) (wsparcie); Zielony Świt - Wątpliwość - β (wariant 2) ×1 (poz. 33) (wsparcie); Zielony Świt - Wątpliwość - β (wariant 2) ×1 (poz. 33) (wsparcie); Zielony Świt - Wątpliwość - γ (wariant 2) ×1 (poz. 33) (wsparcie); Zielony Świt - Wątpliwość - α (wariant 2) ×1 (poz. 33) (wsparcie); Zielony Świt - Wątpliwość - α (wariant 2) ×1 (poz. 33) (wsparcie); Zielony Świt - Wątpliwość - δ (wariant 2) ×1 (poz. 35) (wsparcie); Zielony Świt - Wątpliwość - γ (wariant 2) ×1 (poz. 35) (wsparcie); Zielony Świt - Wątpliwość - β (wariant 2) ×1 (poz. 35) (wsparcie); Zielony Świt - Wątpliwość - β (wariant 2) ×1 (poz. 35) (wsparcie); Zielony Świt - Wątpliwość - β (wariant 2) ×1 (poz. 35) (wsparcie); Zielony Świt - Wątpliwość - γ (wariant 2) ×1 (poz. 35) (wsparcie); Zielony Świt - Wątpliwość - α (wariant 2) ×1 (poz. 35) (wsparcie); Zielony Świt - Wątpliwość - α (wariant 2) ×1 (poz. 35) (wsparcie); Zielony Świt - Wątpliwość - δ (wariant 2) ×1 (poz. 40) (wsparcie)
+- **Fala 1:** Zielony Świt - Zwątpienie - β (wariant 2) ×2 (poz. 20); Zielony Świt - Zwątpienie - α (wariant 2) ×2 (poz. 20); Zielony Świt - Zwątpienie - β (wariant 2) ×1 (poz. 25) (wsparcie); Zielony Świt - Zwątpienie - β (wariant 2) ×1 (poz. 25) (wsparcie); Zielony Świt - Zwątpienie - α (wariant 2) ×1 (poz. 25) (wsparcie); Zielony Świt - Zwątpienie - α (wariant 2) ×1 (poz. 25) (wsparcie); Zielony Świt - Zwątpienie - α (wariant 2) ×1 (poz. 25) (wsparcie); Zielony Świt - Zwątpienie - γ (wariant 2) ×1 (poz. 30) (wsparcie); Zielony Świt - Zwątpienie - β (wariant 2) ×1 (poz. 30) (wsparcie); Zielony Świt - Zwątpienie - β (wariant 2) ×1 (poz. 30) (wsparcie); Zielony Świt - Zwątpienie - α (wariant 2) ×1 (poz. 30) (wsparcie); Zielony Świt - Zwątpienie - α (wariant 2) ×1 (poz. 30) (wsparcie); Zielony Świt - Zwątpienie - α (wariant 2) ×1 (poz. 30) (wsparcie); Zielony Świt - Zwątpienie - γ (wariant 2) ×1 (poz. 33) (wsparcie); Zielony Świt - Zwątpienie - β (wariant 2) ×1 (poz. 33) (wsparcie); Zielony Świt - Zwątpienie - β (wariant 2) ×1 (poz. 33) (wsparcie); Zielony Świt - Zwątpienie - γ (wariant 2) ×1 (poz. 33) (wsparcie); Zielony Świt - Zwątpienie - α (wariant 2) ×1 (poz. 33) (wsparcie); Zielony Świt - Zwątpienie - α (wariant 2) ×1 (poz. 33) (wsparcie); Zielony Świt - Zwątpienie - δ (wariant 2) ×1 (poz. 35) (wsparcie); Zielony Świt - Zwątpienie - γ (wariant 2) ×1 (poz. 35) (wsparcie); Zielony Świt - Zwątpienie - β (wariant 2) ×1 (poz. 35) (wsparcie); Zielony Świt - Zwątpienie - β (wariant 2) ×1 (poz. 35) (wsparcie); Zielony Świt - Zwątpienie - β (wariant 2) ×1 (poz. 35) (wsparcie); Zielony Świt - Zwątpienie - γ (wariant 2) ×1 (poz. 35) (wsparcie); Zielony Świt - Zwątpienie - α (wariant 2) ×1 (poz. 35) (wsparcie); Zielony Świt - Zwątpienie - α (wariant 2) ×1 (poz. 35) (wsparcie); Zielony Świt - Zwątpienie - δ (wariant 2) ×1 (poz. 40) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Zielony Świt - Wątpliwość - β (wariant 2), Zielony Świt - Wątpliwość - α (wariant 2), Zielony Świt - Wątpliwość - γ (wariant 2), Zielony Świt - Wątpliwość - δ (wariant 2).*
+*Opis przy wcześniejszym spotkaniu: Zielony Świt - Zwątpienie - β (wariant 2), Zielony Świt - Zwątpienie - α (wariant 2), Zielony Świt - Zwątpienie - γ (wariant 2), Zielony Świt - Zwątpienie - δ (wariant 2).*
 
 ## Część: Część `exme`
 
 ## Pula Część `exme` — jednostki bez przypisanego etapu
 
-#### Ch'unokkun - Obezwładnienie
+#### Łowca zbiegów - Obezwładnienie
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -2632,7 +2632,7 @@ Szybkość w następnej turze jest ustalona na 10
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                               |
 | ----------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
@@ -2644,37 +2644,37 @@ Szybkość w następnej turze jest ustalona na 10
 
 *Opis:* Część
 
-##### Umiejętność: Naciąganie Wiązadeł Ohra (×2)
+##### Umiejętność: Zaciskanie powrozu (×2)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Cięcie Ścięgna (×2)
+##### Umiejętność: Cięcie ścięgien (×2)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          4 |         +4 |      2 |    1 |
 
-##### Umiejętność: Rozdzierające Cięcie
+##### Umiejętność: Cięcie rozrywające
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Wypalanie Znaku
+##### Umiejętność: Piętnowanie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Cięcie |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Odcięcie Dróg Ucieczki
+##### Umiejętność: Odcięcie ucieczki
 
 | Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | obrona: kontra |          5 |         +7 |      1 |    1 |
 
-#### Ch'unokkun - Pętanie
+#### Łowca zbiegów - Pojmanie
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -2694,7 +2694,7 @@ Szybkość w następnej turze jest ustalona na 10
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                               |
 | ----------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
@@ -2706,31 +2706,31 @@ Szybkość w następnej turze jest ustalona na 10
 
 *Opis:* Część
 
-##### Umiejętność: Powstrzymanie (×2)
+##### Umiejętność: Obezwładnienie (×2)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Ucisk na Gardle (×2)
+##### Umiejętność: Duszenie (×2)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          4 |         +4 |      2 |    1 |
 
-##### Umiejętność: Zmiatanie Łowcy
+##### Umiejętność: Obława łowcy
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Cięcie |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Wypalanie Znaku
+##### Umiejętność: Piętnowanie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Cięcie |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Odcięcie Dróg Odwrótu
+##### Umiejętność: Odcięcie odwrotu
 
 | Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
@@ -2756,7 +2756,7 @@ Szybkość w następnej turze jest ustalona na 10
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                 |
 | ----------------- | ----------------------------------------------------------------------------------------------------------------------- |
@@ -2768,73 +2768,73 @@ Szybkość w następnej turze jest ustalona na 10
 
 *Opis:* Część
 
-##### Umiejętność: Przecięcie Wołu
+##### Umiejętność: Rozpłatanie wołu
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Cięcie |          7 |         +3 |      1 |    1 |
 
-##### Umiejętność: Przecięcie Niedźwiedzia
+##### Umiejętność: Rozpłatanie niedźwiedzia
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          7 |         +4 |      1 |    1 |
 
-##### Umiejętność: Łamanie Kręgosłupa Niedźwiedzia
+##### Umiejętność: Łamanie niedźwiedziego grzbietu
 
 | Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Cięcie |         11 |         +4 |      1 |    1 |
 
-##### Umiejętność: Nawet Sangun Rozszczepi się pod Tym Ostrzem
+##### Umiejętność: Nawet Pan Gór padnie rozpłatany pod tym ostrzem
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Cięcie |         12 |         +4 |      1 |    1 |
 
-##### Umiejętność: Forma Miecza Ojczyzny - Rozłam Sal
+##### Umiejętność: Ojczysta forma miecza - Cięcie Sala
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Cięcie |          3 |         +3 |      3 |    1 |
 
-##### Umiejętność: Polowanie na Tygrysa
+##### Umiejętność: Polowanie na tygrysa
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Przecięcie Tygrysa
+##### Umiejętność: Rozpłatanie tygrysa
 
 | Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Cięcie |          4 |         +3 |      4 |    1 |
 
-##### Umiejętność: Żaden Tygrys nie zostanie Nierozcięty pod tym Ostrzem
+##### Umiejętność: Rozetnę ciało każdego górskiego tygrysa
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Cięcie |          4 |         +4 |      4 |    7 |
 
-##### Umiejętność: Miecz Ojczyzny [Sal] - Powrót do Postawy
+##### Umiejętność: Ojczysty miecz [Sal] - Powrót do postawy
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Cięcie |          4 |         +2 |      1 |    1 |
 
-##### Umiejętność: Miecz Ojczyzny [Sal] - Naostrzenie
+##### Umiejętność: Ojczysty miecz [Sal] - Hartowanie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          4 |         +2 |      1 |    1 |
 
-##### Umiejętność: Łuk Ojczyzny [Sal] - Wypuszczenie Strzały
+##### Umiejętność: Ojczysty łuk [Sal] - Wypuszczenie strzały
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |         10 |         +8 |      1 |    1 |
 
-##### Umiejętność: Garda
+##### Umiejętność: Obrona
 
 | Poz. | Grzech | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------------ | ---------: | ---------: | -----: | ---: |
@@ -2881,7 +2881,7 @@ przy HP równym 55% lub mniej używa potężnej Umiejętności niezależnie od L
 jeżeli Siła [Krwawienie] celu trafionego Umiejętnością jednostki jest niższa niż 5, na koniec Ataku nakłada 1 [Krwawienie] i +2 Licznika [Krwawienie] (1 raz na Umiejętność, 2 razy na turę, priorytet: główny cel)
 - **Rozsadzające głowę wspomnienie** — po przegranej w Starciu zyskuje 1 [Rozsadzające głowę wspomnienie] (1 raz na turę)
 
-#### Lodowaty Pracownik 2. Klasy N Corp.
+#### Lodowaty pracownik 2. klasy N Corp.
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -2903,7 +2903,7 @@ jeżeli Siła [Krwawienie] celu trafionego Umiejętnością jednostki jest niżs
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                               |
 | ----------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
@@ -2915,31 +2915,31 @@ jeżeli Siła [Krwawienie] celu trafionego Umiejętnością jednostki jest niżs
 
 *Opis:* Część
 
-##### Umiejętność: Uderzenie Narożnikiem Walizki (×2)
+##### Umiejętność: Cios rogiem teczki (×2)
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Obuch |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Uderzenie z Ciężarem (×2)
+##### Umiejętność: Cios z całym ciężarem (×2)
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Obuch |          3 |         +3 |      3 |    1 |
 
-##### Umiejętność: Ujęcie Motywu
+##### Umiejętność: Ujęcie obiektu
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Obuch |          4 |         +4 |      3 |    1 |
 
-##### Umiejętność: Migawka
+##### Umiejętność: Uchwycenie chwili
 
 | Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | obrona: kontra |          5 |         +7 |      1 |    1 |
 
-#### Małomówny Pracownik 2. Klasy N Corp.
+#### Milczący pracownik 2. klasy N Corp.
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -2961,7 +2961,7 @@ jeżeli Siła [Krwawienie] celu trafionego Umiejętnością jednostki jest niżs
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                               |
 | ----------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
@@ -2973,31 +2973,31 @@ jeżeli Siła [Krwawienie] celu trafionego Umiejętnością jednostki jest niżs
 
 *Opis:* Część
 
-##### Umiejętność: Uderzenie Blachą (×2)
+##### Umiejętność: Uderzenie stalową płytą (×2)
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Obuch |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Uderzenie w Łeb Gwoździa (×2)
+##### Umiejętność: Cios w łeb gwoździa (×2)
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Obuch |          3 |         +3 |      3 |    1 |
 
-##### Umiejętność: Korekta Ostrości
+##### Umiejętność: Korekta ostrości
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Obuch |          4 |         +4 |      3 |    1 |
 
-##### Umiejętność: Migawka
+##### Umiejętność: Uchwycenie chwili
 
 | Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | obrona: kontra |          5 |         +7 |      1 |    1 |
 
-#### Pełen Nienawiści Salsu Rodu Ostrza
+#### Mściwy zabójca Rodu Ostrza
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -3017,7 +3017,7 @@ jeżeli Siła [Krwawienie] celu trafionego Umiejętnością jednostki jest niżs
 
 *Opis:* Główne Ciało
 
-##### Umiejętność: Postawa Uderzeniowa (×3)
+##### Umiejętność: Postawa do ciosu (×3)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -3029,7 +3029,7 @@ jeżeli Siła [Krwawienie] celu trafionego Umiejętnością jednostki jest niżs
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Cięcie |         12 |         −3 |      2 |    1 |
 
-##### Umiejętność: Seria Cięć
+##### Umiejętność: Ciąg cięć
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -3043,18 +3043,18 @@ jeżeli Siła [Krwawienie] celu trafionego Umiejętnością jednostki jest niżs
 
 **Pasywki:**
 
-- **Ostatni Oddech** — jeżeli jednostka zostanie pokonana, na następnym Początku tury nakłada 5 [Oddech] i +2 Licznika [Oddech] wszystkim sojusznikom z Linii Miecza
+- **Ostatni oddech** — jeżeli jednostka zostanie pokonana, na następnym Początku tury nakłada 5 [Oddech] i +2 Licznika [Oddech] wszystkim sojusznikom z Linii Miecza
 
 na Początku tury przy 20+ Siły [Oddech] wyposaża „Seria Cięć” w skrajnie lewy Slot
-- **Postawa Salsu** — przy 1 Liczniku [Oddech] zamiast tracić Licznik [Oddech] traci 10 HP (ten efekt nie Przełamie jednostki i nie obniży jej HP poniżej 1)
+- **Postawa zabójcy** — przy 1 Liczniku [Oddech] zamiast tracić Licznik [Oddech] traci 10 HP (ten efekt nie Przełamie jednostki i nie obniży jej HP poniżej 1)
 
 Umiejętnościami bazowymi zadaje +((procent brakującego HP jednostki) / 2) obrażeń przy trafieniu krytycznym (maks. 50%)
-- **Oddech Wzięty Razem** — zyskując Siłę [Oddech] efektami własnych Umiejętności i Monet, nakłada 1 [Oddech] sojusznikowi bez [Oddech] albo z najniższą Siłą [Oddech] (maks. 5 razy na turę)
+- **Wspólnie zaczerpnięty oddech** — zyskując Siłę [Oddech] efektami własnych Umiejętności i Monet, nakłada 1 [Oddech] sojusznikowi bez [Oddech] albo z najniższą Siłą [Oddech] (maks. 5 razy na turę)
 
 na Początku tury, jeżeli Kim w Bambusowym Kapeluszu jest na polu walki, zyskuje 1 [Wzrost Obrażeń Cięcia] i nakłada +2 Licznika [Krwawienie]
 - **Rozsadzające głowę wspomnienie** — po przegranej w Starciu zyskuje 1 [Rozsadzające głowę wspomnienie]
 
-#### Urażony Salsu Rodu Ostrza
+#### Zgorzkniały zabójca Rodu Ostrza
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -3074,7 +3074,7 @@ na Początku tury, jeżeli Kim w Bambusowym Kapeluszu jest na polu walki, zyskuj
 
 *Opis:* Główne Ciało
 
-##### Umiejętność: Postawa Uderzeniowa (×3)
+##### Umiejętność: Postawa do ciosu (×3)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -3086,7 +3086,7 @@ na Początku tury, jeżeli Kim w Bambusowym Kapeluszu jest na polu walki, zyskuj
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Cięcie |         12 |         −3 |      2 |    1 |
 
-##### Umiejętność: Seria Cięć
+##### Umiejętność: Ciąg cięć
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -3100,13 +3100,13 @@ na Początku tury, jeżeli Kim w Bambusowym Kapeluszu jest na polu walki, zyskuj
 
 **Pasywki:**
 
-- **Ostatni Oddech** — jeżeli jednostka zostanie pokonana, na następnym Początku tury nakłada 5 [Oddech] i +2 Licznika [Oddech] wszystkim sojusznikom z Linii Miecza
+- **Ostatni oddech** — jeżeli jednostka zostanie pokonana, na następnym Początku tury nakłada 5 [Oddech] i +2 Licznika [Oddech] wszystkim sojusznikom z Linii Miecza
 
 na Początku tury przy 20+ Siły [Oddech] wyposaża „Seria Cięć” w skrajnie lewy Slot
-- **Postawa Salsu** — przy 1 Liczniku [Oddech] zamiast tracić Licznik [Oddech] traci 10 HP (ten efekt nie Przełamie jednostki i nie obniży jej HP poniżej 1)
+- **Postawa zabójcy** — przy 1 Liczniku [Oddech] zamiast tracić Licznik [Oddech] traci 10 HP (ten efekt nie Przełamie jednostki i nie obniży jej HP poniżej 1)
 
 Umiejętnościami bazowymi zadaje +((procent brakującego HP jednostki) / 2) obrażeń przy trafieniu krytycznym (maks. 50%)
-- **Oddech Wzięty Razem** — zyskując Siłę [Oddech] efektami własnych Umiejętności i Monet, nakłada 1 [Oddech] sojusznikowi bez [Oddech] albo z najniższą Siłą [Oddech] (maks. 5 razy na turę)
+- **Wspólnie zaczerpnięty oddech** — zyskując Siłę [Oddech] efektami własnych Umiejętności i Monet, nakłada 1 [Oddech] sojusznikowi bez [Oddech] albo z najniższą Siłą [Oddech] (maks. 5 razy na turę)
 
 na Początku tury, jeżeli Kim w Bambusowym Kapeluszu jest na polu walki, zyskuje 1 [Wzrost Obrażeń Cięcia] i nakłada +2 Licznika [Krwawienie]
 - **Rozsadzające głowę wspomnienie** — po przegranej w Starciu zyskuje 1 [Rozsadzające głowę wspomnienie]
@@ -3144,7 +3144,7 @@ na Początku tury, jeżeli Kim w Bambusowym Kapeluszu jest na polu walki, zyskuj
 
 *Brak danych o umiejętnościach.*
 
-#### Założyciel Głębin
+#### Fundator z Głębin
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -3159,13 +3159,13 @@ na Początku tury, jeżeli Kim w Bambusowym Kapeluszu jest na polu walki, zyskuj
 
 *Opis:* Standardowy Wróg
 
-##### Umiejętność: Rozcinający Zagryz
+##### Umiejętność: Rozdzierające ugryzienie
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Obuch |          3 |         +3 |      2 |    1 |
 
-##### Umiejętność: Nieustanne Żerowanie
+##### Umiejętność: Nieustanne pożeranie
 
 | Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
@@ -3173,11 +3173,11 @@ na Początku tury, jeżeli Kim w Bambusowym Kapeluszu jest na polu walki, zyskuj
 
 **Pasywki:**
 
-- **Dogłębne Poznanie** — -0.5 do Odporności na wszystkie Atrybuty
-- **Instynkt Rozprzestrzeniania** — po śmierci, tworzy [Piętno Morza Otchłani] na terenie jednostek sojuszniczych w następnej turze.
-- **Utopia Piętna Morza Otchłani** — gdy jednostka znajduje się na [Piętno Morza Otchłani]: zyskuje Moc Końcowa +1 i Moc Monety +1, a nakładane przy trafieniu [Uszkodzenie Nerwów] są podwojone
+- **Głębokie poznanie** — -0.5 do Odporności na wszystkie Atrybuty
+- **Instynkt rozprzestrzeniania** — po śmierci, tworzy [Piętno Morza Otchłani] na terenie jednostek sojuszniczych w następnej turze.
+- **Raj Znamienia Głębin** — gdy jednostka znajduje się na [Piętno Morza Otchłani]: zyskuje Moc Końcowa +1 i Moc Monety +1, a nakładane przy trafieniu [Uszkodzenie Nerwów] są podwojone
 
-#### Wydzielacz Głębin
+#### Miotacz z Głębin
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -3192,13 +3192,13 @@ na Początku tury, jeżeli Kim w Bambusowym Kapeluszu jest na polu walki, zyskuj
 
 *Opis:* Standardowy Wróg
 
-##### Umiejętność: Przebicie Życia
+##### Umiejętność: Przebicie życia
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Kłucie |          4 |         +2 |      3 |    3 |
 
-##### Umiejętność: Wyrzut
+##### Umiejętność: Wytrysk
 
 | Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -3206,7 +3206,7 @@ na Początku tury, jeżeli Kim w Bambusowym Kapeluszu jest na polu walki, zyskuj
 
 **Pasywki:**
 
-- **Utopia Piętna Morza Otchłani** — Umiejętności ataku wyznaczają najbliższego wroga jako główny cel i wybierają cele drugorzędne od przodu
+- **Raj Znamienia Głębin** — Umiejętności ataku wyznaczają najbliższego wroga jako główny cel i wybierają cele drugorzędne od przodu
 
 
 gdy jednostka znajduje się na [Piętno Morza Otchłani]...
@@ -3233,7 +3233,7 @@ gdy jednostka znajduje się na [Piętno Morza Otchłani]...
 
 **Pasywki:**
 
-- **Usuwanie Gruzu** — Szybkość jednostki jest stała: 1. pojawia się w stanie nieaktywnym w walkach, w których może wystąpić [Piętno Morza Otchłani].
+- **Usuwanie szczątków** — Szybkość jednostki jest stała: 1. pojawia się w stanie nieaktywnym w walkach, w których może wystąpić [Piętno Morza Otchłani].
 
 gdy [Piętno Morza Otchłani] pojawi się na polu walki, jednostka staje się aktywna i podatna na obrażenia.
 - gdy HP jednostki spadnie do 1 od obrażeń, uruchamia Dłoń Świętego i usuwa całe [Piętno Morza Otchłani] z pola walki. po uruchomieniu tego efektu, Dłoń Świętego jest nieaktywna przez następną turę.
@@ -3244,7 +3244,7 @@ gdy [Piętno Morza Otchłani] pojawi się na polu walki, jednostka staje się ak
 
 ## Pula Część `tkt` — jednostki bez przypisanego etapu
 
-#### Poborca 3. Klasy T Corp. - Tłumienie
+#### Poborca 3. klasy T Corp. - Obezwładnienie
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -3264,25 +3264,25 @@ gdy [Piętno Morza Otchłani] pojawi się na polu walki, jednostka staje się ak
 
 *Opis:* Główne Ciało
 
-##### Umiejętność: Przygotowanie do Zbierania
+##### Umiejętność: Przygotowanie do poboru
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Obuch |          4 |         +6 |      1 |    1 |
 
-##### Umiejętność: Pułapka Czasu T Corp.
+##### Umiejętność: Sidła czasu T Corp.
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Proszę Nie Ruszać się.
+##### Umiejętność: Proszę stać w miejscu.
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Kłucie |          4 |         +3 |      2 |    1 |
 
-##### Umiejętność: Egzekwuję Naliczenie.
+##### Umiejętność: Przeprowadzę przymusowy pobór.
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -3290,16 +3290,16 @@ gdy [Piętno Morza Otchłani] pojawi się na polu walki, jednostka staje się ak
 
 **Pasywki:**
 
-- **Złoty Czas II** — na koniec tury, jeżeli HP wynosi od 10% do 20%, natychmiast przywraca 80% Maks. HP i dochodzi do siebie z Przełamania. (maks. 1 raz)
-- **Odrzut Czasu II** — po uaktywnieniu Złotego Czasu, zyskuje 3 [Wrażliwość] na początku następnej tury
-- **Wypożyczony Czas** — na początku walki: zyskuje +4 Licznika [Pożyczony Czas Korporacji T]
-- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Złota godzina II** — na koniec tury, jeżeli HP wynosi od 10% do 20%, natychmiast przywraca 80% Maks. HP i dochodzi do siebie z Przełamania. (maks. 1 raz)
+- **Odrzut czasu II** — po uaktywnieniu Złotego Czasu, zyskuje 3 [Wrażliwość] na początku następnej tury
+- **Pożyczony czas** — na początku walki: zyskuje +4 Licznika [Pożyczony Czas Korporacji T]
+- **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 ## Część: Część `twth`
 
 ## Pula Część `twth` — jednostki bez przypisanego etapu
 
-#### Impulsywny Student Fowizmu Serdecznego Palca
+#### Impulsywny Student fowizmu Serdecznego Palca
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -3333,25 +3333,25 @@ gdy [Piętno Morza Otchłani] pojawi się na polu walki, jednostka staje się ak
 
 *Opis:* Część
 
-##### Umiejętność: Dzikie Walicie (×3)
+##### Umiejętność: Barbarzyński cios (×3)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Szybki Dessin (×2)
+##### Umiejętność: Szybki szkic (×2)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          3 |         +3 |      3 |    1 |
 
-##### Umiejętność: Le Fauvisme - Maluj i Rozwiń
+##### Umiejętność: Fowizm - Nałożyć i rozpostrzeć
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Obuch |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Wstawka (×2)
+##### Umiejętność: Łata (×2)
 
 | Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
@@ -3359,14 +3359,14 @@ gdy [Piętno Morza Otchłani] pojawi się na polu walki, jednostka staje się ak
 
 **Pasywki:**
 
-- **Intensywny Kolor Podstawowy - Rouge** — przed trafieniem, jeżeli cel nie miał [Krwawienie], nakłada +3 Licznika [Krwawienie] (1 raz na turę na wroga)
-- **Le Fauvisme - Masque de Chien** — przy trafieniu Umiejętnością nakłada 1 [Rwana Barwa [Rouge]]
+- **Intensywny kolor podstawowy - Rouge** — przed trafieniem, jeżeli cel nie miał [Krwawienie], nakłada +3 Licznika [Krwawienie] (1 raz na turę na wroga)
+- **Fowizm - Masque de Chien** — przy trafieniu Umiejętnością nakłada 1 [Rwana Barwa [Rouge]]
 
 za każde nałożone 4 [Rwana Barwa [Rouge]] zyskuje 1 [Wzrost Mocy Ataku] w następnej turze (2 razy na turę)
-- **Rosnąca Inspiracja** — gdy ta jednostka lub sojusznik zostanie trafiony, zyskuje 1 [Wzrost Poziomu Ataku] w następnej turze (1 raz na Umiejętność, maks. 3 na turę)
-- **Ostatnie Pociągnięcie Pędzla** — gdy ta jednostka ginie, nakłada 3 [Rwana Barwa [Rouge]] na 2 losowych wrogów
+- **Wzbierające natchnienie** — gdy ta jednostka lub sojusznik zostanie trafiony, zyskuje 1 [Wzrost Poziomu Ataku] w następnej turze (1 raz na Umiejętność, maks. 3 na turę)
+- **Ostatnie pociągnięcie pędzla** — gdy ta jednostka ginie, nakłada 3 [Rwana Barwa [Rouge]] na 2 losowych wrogów
 
-#### Instynktowny Student Fowizmu Serdecznego Palca
+#### Instynktowny Student fowizmu Serdecznego Palca
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -3400,25 +3400,25 @@ za każde nałożone 4 [Rwana Barwa [Rouge]] zyskuje 1 [Wzrost Mocy Ataku] w nas
 
 *Opis:* Część
 
-##### Umiejętność: Dzikie Walicie (×3)
+##### Umiejętność: Barbarzyński cios (×3)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Szybki Dessin (×2)
+##### Umiejętność: Szybki szkic (×2)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          3 |         +3 |      3 |    1 |
 
-##### Umiejętność: Le Fauvisme - Maluj i Rozwiń
+##### Umiejętność: Fowizm - Nałożyć i rozpostrzeć
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Obuch |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Wstawka (×2)
+##### Umiejętność: Łata (×2)
 
 | Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
@@ -3426,82 +3426,14 @@ za każde nałożone 4 [Rwana Barwa [Rouge]] zyskuje 1 [Wzrost Mocy Ataku] w nas
 
 **Pasywki:**
 
-- **Intensywny Kolor Podstawowy - Rouge** — przed trafieniem, jeżeli cel nie miał [Krwawienie], nakłada +3 Licznika [Krwawienie] (1 raz na turę na wroga)
-- **Le Fauvisme - Masque de Chien** — przy trafieniu Umiejętnością nakłada 1 [Rwana Barwa [Rouge]]
+- **Intensywny kolor podstawowy - Rouge** — przed trafieniem, jeżeli cel nie miał [Krwawienie], nakłada +3 Licznika [Krwawienie] (1 raz na turę na wroga)
+- **Fowizm - Masque de Chien** — przy trafieniu Umiejętnością nakłada 1 [Rwana Barwa [Rouge]]
 
 za każde nałożone 4 [Rwana Barwa [Rouge]] zyskuje 1 [Wzrost Mocy Ataku] w następnej turze (2 razy na turę)
-- **Rosnąca Inspiracja** — gdy ta jednostka lub sojusznik zostanie trafiony, zyskuje 1 [Wzrost Poziomu Ataku] w następnej turze (1 raz na Umiejętność, maks. 3 na turę)
-- **Ostatnie Pociągnięcie Pędzla** — gdy ta jednostka ginie, nakłada 3 [Rwana Barwa [Rouge]] na 2 losowych wrogów
+- **Wzbierające natchnienie** — gdy ta jednostka lub sojusznik zostanie trafiony, zyskuje 1 [Wzrost Poziomu Ataku] w następnej turze (1 raz na Umiejętność, maks. 3 na turę)
+- **Ostatnie pociągnięcie pędzla** — gdy ta jednostka ginie, nakłada 3 [Rwana Barwa [Rouge]] na 2 losowych wrogów
 
-#### Dziki Student Fowizmu Serdecznego Palca
-
-*Wystąpienia: ×0 (poz. —).*
-
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Poziom       | 60                                             |
-| HP           | 64 (+2,21 za poziom)                           |
-| Sloty akcji  | start: 1 · maks. 3                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Gasnące Natchnienie                            |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
-
-**Efekt Niskiego Morale:** - Jeśli atakowany cel ma Rozszarpaną Barwę, zadawane obrażenia +10%
-- Zyskaj 1 [Wrażliwość]
-**Efekt Paniki:** - Jeśli atakowany cel ma Rozszarpaną Barwę, zadawane obrażenia +20%
-- Zyskaj 2 [Wrażliwość]
-
-*Opis:* Fowistyczny Student
-
-**Części (anatomia):**
-
-##### Tułów
-
-| Parametr          | Wartość                                                                                                                                     |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                           |
-| HP                | 64 (+2,21 za poziom)                                                                                                                        |
-| Szybkość          | 2–4                                                                                                                                         |
-| Progi przełamania | 70% / 0%                                                                                                                                    |
-| Odporności        | Obuch ×1,25; Żądza ×1,25; Lenistwo ×0,75 (Odporna); Przygnębienie ×1,25; Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Przygotowanie Dzieła (×3)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          3 |         +4 |      2 |    1 |
-
-##### Umiejętność: Szybka Ekspresja (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          3 |         +4 |      2 |    1 |
-
-##### Umiejętność: Wykończenie Dzieła
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          4 |         +3 |      3 |    1 |
-
-##### Umiejętność: Częściowa Korekta (×2)
-
-| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | obrona: kontra |          4 |         +4 |      2 |    1 |
-
-**Pasywki:**
-
-- **Intensywny Kolor Podstawowy - Bleu** — przed trafieniem, jeżeli cel nie miał [Zatonięcie], nakłada +3 Licznika [Zatonięcie] (1 raz na turę na wroga)
-- **Le Fauvisme - Masque de Chèvre-Hibou** — przy trafieniu Umiejętnością nakłada 1 [Rwana Barwa [Bleu]]
-- jeżeli ta jednostka ma [Pośpiech], nakłada o 1 więcej [Rwana Barwa [Bleu]]
-
-za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej turze (2 razy na turę)
-- **Żwawa Ekspresja** — jeżeli Szybkość tej jednostki jest większa od Szybkości celu, Moc Starcia +1
-- **Ostatnie Pociągnięcie Pędzla** — gdy ta jednostka ginie, nakłada 3 [Rwana Barwa [Bleu]] na 2 losowych wrogów
-
-#### Spontaniczny Student Fowizmu Serdecznego Palca
+#### Dziki Student fowizmu Serdecznego Palca
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -3535,25 +3467,25 @@ za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej t
 
 *Opis:* Część
 
-##### Umiejętność: Przygotowanie Dzieła (×3)
+##### Umiejętność: Przygotowanie dzieła (×3)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Szybka Ekspresja (×2)
+##### Umiejętność: Błyskawiczna ekspresja (×2)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Wykończenie Dzieła
+##### Umiejętność: Ostatnie poprawki
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Częściowa Korekta (×2)
+##### Umiejętność: Częściowa poprawka (×2)
 
 | Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
@@ -3561,13 +3493,81 @@ za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej t
 
 **Pasywki:**
 
-- **Intensywny Kolor Podstawowy - Bleu** — przed trafieniem, jeżeli cel nie miał [Zatonięcie], nakłada +3 Licznika [Zatonięcie] (1 raz na turę na wroga)
-- **Le Fauvisme - Masque de Chèvre-Hibou** — przy trafieniu Umiejętnością nakłada 1 [Rwana Barwa [Bleu]]
+- **Intensywny kolor podstawowy - Bleu** — przed trafieniem, jeżeli cel nie miał [Zatonięcie], nakłada +3 Licznika [Zatonięcie] (1 raz na turę na wroga)
+- **Fowizm - Masque de Chèvre-Hibou** — przy trafieniu Umiejętnością nakłada 1 [Rwana Barwa [Bleu]]
 - jeżeli ta jednostka ma [Pośpiech], nakłada o 1 więcej [Rwana Barwa [Bleu]]
 
 za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej turze (2 razy na turę)
-- **Żwawa Ekspresja** — jeżeli Szybkość tej jednostki jest większa od Szybkości celu, Moc Starcia +1
-- **Ostatnie Pociągnięcie Pędzla** — gdy ta jednostka ginie, nakłada 3 [Rwana Barwa [Bleu]] na 2 losowych wrogów
+- **Żwawa ekspresja** — jeżeli Szybkość tej jednostki jest większa od Szybkości celu, Moc Starcia +1
+- **Ostatnie pociągnięcie pędzla** — gdy ta jednostka ginie, nakłada 3 [Rwana Barwa [Bleu]] na 2 losowych wrogów
+
+#### Spontaniczny Student fowizmu Serdecznego Palca
+
+*Wystąpienia: ×0 (poz. —).*
+
+| Parametr     | Wartość                                        |
+| ------------ | ---------------------------------------------- |
+| Poziom       | 60                                             |
+| HP           | 64 (+2,21 za poziom)                           |
+| Sloty akcji  | start: 1 · maks. 3                             |
+| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki   | Gasnące Natchnienie                            |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
+
+**Efekt Niskiego Morale:** - Jeśli atakowany cel ma Rozszarpaną Barwę, zadawane obrażenia +10%
+- Zyskaj 1 [Wrażliwość]
+**Efekt Paniki:** - Jeśli atakowany cel ma Rozszarpaną Barwę, zadawane obrażenia +20%
+- Zyskaj 2 [Wrażliwość]
+
+*Opis:* Fowistyczny Student
+
+**Części (anatomia):**
+
+##### Tułów
+
+| Parametr          | Wartość                                                                                                                                     |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                           |
+| HP                | 64 (+2,21 za poziom)                                                                                                                        |
+| Szybkość          | 2–4                                                                                                                                         |
+| Progi przełamania | 70% / 0%                                                                                                                                    |
+| Odporności        | Obuch ×1,25; Żądza ×1,25; Lenistwo ×0,75 (Odporna); Przygnębienie ×1,25; Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+
+*Opis:* Część
+
+##### Umiejętność: Przygotowanie dzieła (×3)
+
+| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Cięcie |          3 |         +4 |      2 |    1 |
+
+##### Umiejętność: Błyskawiczna ekspresja (×2)
+
+| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Cięcie |          3 |         +4 |      2 |    1 |
+
+##### Umiejętność: Ostatnie poprawki
+
+| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Pycha  | Cięcie |          4 |         +3 |      3 |    1 |
+
+##### Umiejętność: Częściowa poprawka (×2)
+
+| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | obrona: kontra |          4 |         +4 |      2 |    1 |
+
+**Pasywki:**
+
+- **Intensywny kolor podstawowy - Bleu** — przed trafieniem, jeżeli cel nie miał [Zatonięcie], nakłada +3 Licznika [Zatonięcie] (1 raz na turę na wroga)
+- **Fowizm - Masque de Chèvre-Hibou** — przy trafieniu Umiejętnością nakłada 1 [Rwana Barwa [Bleu]]
+- jeżeli ta jednostka ma [Pośpiech], nakłada o 1 więcej [Rwana Barwa [Bleu]]
+
+za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej turze (2 razy na turę)
+- **Żwawa ekspresja** — jeżeli Szybkość tej jednostki jest większa od Szybkości celu, Moc Starcia +1
+- **Ostatnie pociągnięcie pędzla** — gdy ta jednostka ginie, nakłada 3 [Rwana Barwa [Bleu]] na 2 losowych wrogów
 
 #### Rufo
 
@@ -3603,37 +3603,37 @@ za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej t
 
 *Opis:* Część
 
-##### Umiejętność: Ozdobienie Barwami Podstawowymi
+##### Umiejętność: Kolory podstawowe
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Obuch |          4 |         +3 |      2 |    1 |
 
-##### Umiejętność: Namiętny Przemal
+##### Umiejętność: Gwałtowne zamalowanie
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Obuch |          5 |         +3 |      2 |    1 |
 
-##### Umiejętność: Fowizm - Wybuchowa Furia
+##### Umiejętność: Fowizm - Brutalne rozwinięcie
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Obuch |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Dreszcz Inspiracji
+##### Umiejętność: Dreszcz natchnienia
 
 | Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Obuch |          6 |         +8 |      1 |    3 |
 
-##### Umiejętność: Niech Pulsujący Karmazyn Wybuchnie pod Twoją Skórą.
+##### Umiejętność: Wyzwolę dziko czerwień pulsującą pod twoją skórą.
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          4 |         +4 |      5 |    8 |
 
-#### Impulsywny Student Fowizmu Serdecznego Palca
+#### Impulsywny Student fowizmu Serdecznego Palca
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -3655,7 +3655,7 @@ za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej t
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                                     |
 | ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -3667,25 +3667,25 @@ za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej t
 
 *Opis:* Część
 
-##### Umiejętność: Dzikie Walicie (×3)
+##### Umiejętność: Barbarzyński cios (×3)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Szybki Dessin (×2)
+##### Umiejętność: Szybki szkic (×2)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          3 |         +3 |      3 |    1 |
 
-##### Umiejętność: Le Fauvisme - Maluj i Rozwiń
+##### Umiejętność: Fowizm - Nałożyć i rozpostrzeć
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Obuch |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Wstawka (×2)
+##### Umiejętność: Łata (×2)
 
 | Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
@@ -3693,14 +3693,14 @@ za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej t
 
 **Pasywki:**
 
-- **Intensywny Kolor Podstawowy - Rouge** — przed trafieniem, jeżeli cel nie miał [Krwawienie], nakłada +3 Licznika [Krwawienie] (1 raz na turę na wroga)
-- **Le Fauvisme - Masque de Chien** — przy trafieniu Umiejętnością nakłada 1 [Rwana Barwa [Rouge]]
+- **Intensywny kolor podstawowy - Rouge** — przed trafieniem, jeżeli cel nie miał [Krwawienie], nakłada +3 Licznika [Krwawienie] (1 raz na turę na wroga)
+- **Fowizm - Masque de Chien** — przy trafieniu Umiejętnością nakłada 1 [Rwana Barwa [Rouge]]
 
 za każde nałożone 4 [Rwana Barwa [Rouge]] zyskuje 1 [Wzrost Mocy Ataku] w następnej turze (2 razy na turę)
-- **Rosnąca Inspiracja** — gdy ta jednostka lub sojusznik zostanie trafiony, zyskuje 1 [Wzrost Poziomu Ataku] w następnej turze (1 raz na Umiejętność, maks. 3 na turę)
-- **Ostatnie Pociągnięcie Pędzla** — gdy ta jednostka ginie, nakłada 3 [Rwana Barwa [Rouge]] na 2 losowych wrogów
+- **Wzbierające natchnienie** — gdy ta jednostka lub sojusznik zostanie trafiony, zyskuje 1 [Wzrost Poziomu Ataku] w następnej turze (1 raz na Umiejętność, maks. 3 na turę)
+- **Ostatnie pociągnięcie pędzla** — gdy ta jednostka ginie, nakłada 3 [Rwana Barwa [Rouge]] na 2 losowych wrogów
 
-#### Instynktowny Student Fowizmu Serdecznego Palca
+#### Instynktowny Student fowizmu Serdecznego Palca
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -3722,7 +3722,7 @@ za każde nałożone 4 [Rwana Barwa [Rouge]] zyskuje 1 [Wzrost Mocy Ataku] w nas
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                                     |
 | ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -3734,25 +3734,25 @@ za każde nałożone 4 [Rwana Barwa [Rouge]] zyskuje 1 [Wzrost Mocy Ataku] w nas
 
 *Opis:* Część
 
-##### Umiejętność: Dzikie Walicie (×3)
+##### Umiejętność: Barbarzyński cios (×3)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Szybki Dessin (×2)
+##### Umiejętność: Szybki szkic (×2)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          3 |         +3 |      3 |    1 |
 
-##### Umiejętność: Le Fauvisme - Maluj i Rozwiń
+##### Umiejętność: Fowizm - Nałożyć i rozpostrzeć
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Obuch |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Wstawka (×2)
+##### Umiejętność: Łata (×2)
 
 | Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
@@ -3760,82 +3760,14 @@ za każde nałożone 4 [Rwana Barwa [Rouge]] zyskuje 1 [Wzrost Mocy Ataku] w nas
 
 **Pasywki:**
 
-- **Intensywny Kolor Podstawowy - Rouge** — przed trafieniem, jeżeli cel nie miał [Krwawienie], nakłada +3 Licznika [Krwawienie] (1 raz na turę na wroga)
-- **Le Fauvisme - Masque de Chien** — przy trafieniu Umiejętnością nakłada 1 [Rwana Barwa [Rouge]]
+- **Intensywny kolor podstawowy - Rouge** — przed trafieniem, jeżeli cel nie miał [Krwawienie], nakłada +3 Licznika [Krwawienie] (1 raz na turę na wroga)
+- **Fowizm - Masque de Chien** — przy trafieniu Umiejętnością nakłada 1 [Rwana Barwa [Rouge]]
 
 za każde nałożone 4 [Rwana Barwa [Rouge]] zyskuje 1 [Wzrost Mocy Ataku] w następnej turze (2 razy na turę)
-- **Rosnąca Inspiracja** — gdy ta jednostka lub sojusznik zostanie trafiony, zyskuje 1 [Wzrost Poziomu Ataku] w następnej turze (1 raz na Umiejętność, maks. 3 na turę)
-- **Ostatnie Pociągnięcie Pędzla** — gdy ta jednostka ginie, nakłada 3 [Rwana Barwa [Rouge]] na 2 losowych wrogów
+- **Wzbierające natchnienie** — gdy ta jednostka lub sojusznik zostanie trafiony, zyskuje 1 [Wzrost Poziomu Ataku] w następnej turze (1 raz na Umiejętność, maks. 3 na turę)
+- **Ostatnie pociągnięcie pędzla** — gdy ta jednostka ginie, nakłada 3 [Rwana Barwa [Rouge]] na 2 losowych wrogów
 
-#### Dziki Student Fowizmu Serdecznego Palca
-
-*Wystąpienia: ×0 (poz. —).*
-
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Poziom       | 60                                             |
-| HP           | 64 (+2,21 za poziom)                           |
-| Sloty akcji  | start: 1 · maks. 3                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Gasnące Natchnienie                            |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
-
-**Efekt Niskiego Morale:** - Jeśli atakowany cel ma Rozszarpaną Barwę, zadawane obrażenia +10%
-- Zyskaj 1 [Wrażliwość]
-**Efekt Paniki:** - Jeśli atakowany cel ma Rozszarpaną Barwę, zadawane obrażenia +20%
-- Zyskaj 2 [Wrażliwość]
-
-*Opis:* Fowistyczny Student
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                                     |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                           |
-| HP                | 64 (+2,21 za poziom)                                                                                                                        |
-| Szybkość          | 2–4                                                                                                                                         |
-| Progi przełamania | 70% / 0%                                                                                                                                    |
-| Odporności        | Obuch ×1,25; Żądza ×1,25; Lenistwo ×0,75 (Odporna); Przygnębienie ×1,25; Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Przygotowanie Dzieła (×3)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          3 |         +4 |      2 |    1 |
-
-##### Umiejętność: Szybka Ekspresja (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          3 |         +4 |      2 |    1 |
-
-##### Umiejętność: Wykończenie Dzieła
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          4 |         +3 |      3 |    1 |
-
-##### Umiejętność: Częściowa Korekta (×2)
-
-| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | obrona: kontra |          4 |         +4 |      2 |    1 |
-
-**Pasywki:**
-
-- **Intensywny Kolor Podstawowy - Bleu** — przed trafieniem, jeżeli cel nie miał [Zatonięcie], nakłada +3 Licznika [Zatonięcie] (1 raz na turę na wroga)
-- **Le Fauvisme - Masque de Chèvre-Hibou** — przy trafieniu Umiejętnością nakłada 1 [Rwana Barwa [Bleu]]
-- jeżeli ta jednostka ma [Pośpiech], nakłada o 1 więcej [Rwana Barwa [Bleu]]
-
-za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej turze (2 razy na turę)
-- **Żwawa Ekspresja** — jeżeli Szybkość tej jednostki jest większa od Szybkości celu, Moc Starcia +1
-- **Ostatnie Pociągnięcie Pędzla** — gdy ta jednostka ginie, nakłada 3 [Rwana Barwa [Bleu]] na 2 losowych wrogów
-
-#### Spontaniczny Student Fowizmu Serdecznego Palca
+#### Dziki Student fowizmu Serdecznego Palca
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -3857,7 +3789,7 @@ za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej t
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                                     |
 | ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -3869,25 +3801,25 @@ za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej t
 
 *Opis:* Część
 
-##### Umiejętność: Przygotowanie Dzieła (×3)
+##### Umiejętność: Przygotowanie dzieła (×3)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Szybka Ekspresja (×2)
+##### Umiejętność: Błyskawiczna ekspresja (×2)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Wykończenie Dzieła
+##### Umiejętność: Ostatnie poprawki
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Częściowa Korekta (×2)
+##### Umiejętność: Częściowa poprawka (×2)
 
 | Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
@@ -3895,13 +3827,81 @@ za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej t
 
 **Pasywki:**
 
-- **Intensywny Kolor Podstawowy - Bleu** — przed trafieniem, jeżeli cel nie miał [Zatonięcie], nakłada +3 Licznika [Zatonięcie] (1 raz na turę na wroga)
-- **Le Fauvisme - Masque de Chèvre-Hibou** — przy trafieniu Umiejętnością nakłada 1 [Rwana Barwa [Bleu]]
+- **Intensywny kolor podstawowy - Bleu** — przed trafieniem, jeżeli cel nie miał [Zatonięcie], nakłada +3 Licznika [Zatonięcie] (1 raz na turę na wroga)
+- **Fowizm - Masque de Chèvre-Hibou** — przy trafieniu Umiejętnością nakłada 1 [Rwana Barwa [Bleu]]
 - jeżeli ta jednostka ma [Pośpiech], nakłada o 1 więcej [Rwana Barwa [Bleu]]
 
 za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej turze (2 razy na turę)
-- **Żwawa Ekspresja** — jeżeli Szybkość tej jednostki jest większa od Szybkości celu, Moc Starcia +1
-- **Ostatnie Pociągnięcie Pędzla** — gdy ta jednostka ginie, nakłada 3 [Rwana Barwa [Bleu]] na 2 losowych wrogów
+- **Żwawa ekspresja** — jeżeli Szybkość tej jednostki jest większa od Szybkości celu, Moc Starcia +1
+- **Ostatnie pociągnięcie pędzla** — gdy ta jednostka ginie, nakłada 3 [Rwana Barwa [Bleu]] na 2 losowych wrogów
+
+#### Spontaniczny Student fowizmu Serdecznego Palca
+
+*Wystąpienia: ×0 (poz. —).*
+
+| Parametr     | Wartość                                        |
+| ------------ | ---------------------------------------------- |
+| Poziom       | 60                                             |
+| HP           | 64 (+2,21 za poziom)                           |
+| Sloty akcji  | start: 1 · maks. 3                             |
+| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki   | Gasnące Natchnienie                            |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
+
+**Efekt Niskiego Morale:** - Jeśli atakowany cel ma Rozszarpaną Barwę, zadawane obrażenia +10%
+- Zyskaj 1 [Wrażliwość]
+**Efekt Paniki:** - Jeśli atakowany cel ma Rozszarpaną Barwę, zadawane obrażenia +20%
+- Zyskaj 2 [Wrażliwość]
+
+*Opis:* Fowistyczny Student
+
+**Części (anatomia):**
+
+##### Tułów
+
+| Parametr          | Wartość                                                                                                                                     |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                           |
+| HP                | 64 (+2,21 za poziom)                                                                                                                        |
+| Szybkość          | 2–4                                                                                                                                         |
+| Progi przełamania | 70% / 0%                                                                                                                                    |
+| Odporności        | Obuch ×1,25; Żądza ×1,25; Lenistwo ×0,75 (Odporna); Przygnębienie ×1,25; Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+
+*Opis:* Część
+
+##### Umiejętność: Przygotowanie dzieła (×3)
+
+| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Cięcie |          3 |         +4 |      2 |    1 |
+
+##### Umiejętność: Błyskawiczna ekspresja (×2)
+
+| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Cięcie |          3 |         +4 |      2 |    1 |
+
+##### Umiejętność: Ostatnie poprawki
+
+| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Pycha  | Cięcie |          4 |         +3 |      3 |    1 |
+
+##### Umiejętność: Częściowa poprawka (×2)
+
+| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | obrona: kontra |          4 |         +4 |      2 |    1 |
+
+**Pasywki:**
+
+- **Intensywny kolor podstawowy - Bleu** — przed trafieniem, jeżeli cel nie miał [Zatonięcie], nakłada +3 Licznika [Zatonięcie] (1 raz na turę na wroga)
+- **Fowizm - Masque de Chèvre-Hibou** — przy trafieniu Umiejętnością nakłada 1 [Rwana Barwa [Bleu]]
+- jeżeli ta jednostka ma [Pośpiech], nakłada o 1 więcej [Rwana Barwa [Bleu]]
+
+za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej turze (2 razy na turę)
+- **Żwawa ekspresja** — jeżeli Szybkość tej jednostki jest większa od Szybkości celu, Moc Starcia +1
+- **Ostatnie pociągnięcie pędzla** — gdy ta jednostka ginie, nakłada 3 [Rwana Barwa [Bleu]] na 2 losowych wrogów
 
 #### Rufo
 
@@ -3925,7 +3925,7 @@ za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej t
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                      |
 | ----------------- | ---------------------------------------------------------------------------------------------------------------------------- |
@@ -3983,7 +3983,7 @@ za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej t
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                        |
 | ----------------- | ------------------------------------------------------------------------------------------------------------------------------ |
@@ -4025,7 +4025,7 @@ za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej t
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          4 |         +4 |      5 |    8 |
 
-#### Impulsywny Student Fowizmu Serdecznego Palca
+#### Impulsywny Student fowizmu Serdecznego Palca
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -4047,7 +4047,7 @@ za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej t
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                                     |
 | ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -4059,25 +4059,25 @@ za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej t
 
 *Opis:* Część
 
-##### Umiejętność: Dzikie Walicie
+##### Umiejętność: Barbarzyński cios
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Szybki Dessin
+##### Umiejętność: Szybki szkic
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          3 |         +3 |      3 |    1 |
 
-##### Umiejętność: Le Fauvisme - Maluj i Rozwiń
+##### Umiejętność: Fowizm - Nałożyć i rozpostrzeć
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Obuch |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Wstawka
+##### Umiejętność: Łata
 
 | Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
@@ -4085,15 +4085,15 @@ za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej t
 
 **Pasywki:**
 
-- **Intensywny Kolor Podstawowy - Rouge** — przed trafieniem, jeżeli cel nie miał [Krwawienie], nakłada +3 Licznika [Krwawienie] (1 raz na turę na wroga)
-- **Le Fauvisme - Masque de Chien** — przy trafieniu Umiejętnością nakłada 1 [Rwana Barwa [Rouge]]
+- **Intensywny kolor podstawowy - Rouge** — przed trafieniem, jeżeli cel nie miał [Krwawienie], nakłada +3 Licznika [Krwawienie] (1 raz na turę na wroga)
+- **Fowizm - Masque de Chien** — przy trafieniu Umiejętnością nakłada 1 [Rwana Barwa [Rouge]]
 
 za każde nałożone 4 [Rwana Barwa [Rouge]] zyskuje 1 [Wzrost Mocy Ataku] w następnej turze (2 razy na turę)
-- **Rosnąca Inspiracja** — gdy ta jednostka lub sojusznik zostanie trafiony, zyskuje 1 [Wzrost Poziomu Ataku] w następnej turze (1 raz na Umiejętność, maks. 3 na turę)
-- **Ostatnie Pociągnięcie Pędzla** — gdy ta jednostka ginie, nakłada 3 [Rwana Barwa [Rouge]] na 2 losowych wrogów
-- **Pozostałość Sztuki** — przy śmierci daje +2 Zasobów E.G.O najrzadziej posiadanego Atrybutu
+- **Wzbierające natchnienie** — gdy ta jednostka lub sojusznik zostanie trafiony, zyskuje 1 [Wzrost Poziomu Ataku] w następnej turze (1 raz na Umiejętność, maks. 3 na turę)
+- **Ostatnie pociągnięcie pędzla** — gdy ta jednostka ginie, nakłada 3 [Rwana Barwa [Rouge]] na 2 losowych wrogów
+- **Ślad sztuki** — przy śmierci daje +2 Zasobów E.G.O najrzadziej posiadanego Atrybutu
 
-#### Instynktowny Student Fowizmu Serdecznego Palca
+#### Instynktowny Student fowizmu Serdecznego Palca
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -4115,7 +4115,7 @@ za każde nałożone 4 [Rwana Barwa [Rouge]] zyskuje 1 [Wzrost Mocy Ataku] w nas
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                                     |
 | ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -4127,25 +4127,25 @@ za każde nałożone 4 [Rwana Barwa [Rouge]] zyskuje 1 [Wzrost Mocy Ataku] w nas
 
 *Opis:* Część
 
-##### Umiejętność: Dzikie Walicie
+##### Umiejętność: Barbarzyński cios
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Szybki Dessin
+##### Umiejętność: Szybki szkic
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          3 |         +3 |      3 |    1 |
 
-##### Umiejętność: Le Fauvisme - Maluj i Rozwiń
+##### Umiejętność: Fowizm - Nałożyć i rozpostrzeć
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Obuch |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Wstawka
+##### Umiejętność: Łata
 
 | Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
@@ -4153,84 +4153,15 @@ za każde nałożone 4 [Rwana Barwa [Rouge]] zyskuje 1 [Wzrost Mocy Ataku] w nas
 
 **Pasywki:**
 
-- **Intensywny Kolor Podstawowy - Rouge** — przed trafieniem, jeżeli cel nie miał [Krwawienie], nakłada +3 Licznika [Krwawienie] (1 raz na turę na wroga)
-- **Le Fauvisme - Masque de Chien** — przy trafieniu Umiejętnością nakłada 1 [Rwana Barwa [Rouge]]
+- **Intensywny kolor podstawowy - Rouge** — przed trafieniem, jeżeli cel nie miał [Krwawienie], nakłada +3 Licznika [Krwawienie] (1 raz na turę na wroga)
+- **Fowizm - Masque de Chien** — przy trafieniu Umiejętnością nakłada 1 [Rwana Barwa [Rouge]]
 
 za każde nałożone 4 [Rwana Barwa [Rouge]] zyskuje 1 [Wzrost Mocy Ataku] w następnej turze (2 razy na turę)
-- **Rosnąca Inspiracja** — gdy ta jednostka lub sojusznik zostanie trafiony, zyskuje 1 [Wzrost Poziomu Ataku] w następnej turze (1 raz na Umiejętność, maks. 3 na turę)
-- **Ostatnie Pociągnięcie Pędzla** — gdy ta jednostka ginie, nakłada 3 [Rwana Barwa [Rouge]] na 2 losowych wrogów
-- **Pozostałość Sztuki** — przy śmierci daje +2 Zasobów E.G.O najrzadziej posiadanego Atrybutu
+- **Wzbierające natchnienie** — gdy ta jednostka lub sojusznik zostanie trafiony, zyskuje 1 [Wzrost Poziomu Ataku] w następnej turze (1 raz na Umiejętność, maks. 3 na turę)
+- **Ostatnie pociągnięcie pędzla** — gdy ta jednostka ginie, nakłada 3 [Rwana Barwa [Rouge]] na 2 losowych wrogów
+- **Ślad sztuki** — przy śmierci daje +2 Zasobów E.G.O najrzadziej posiadanego Atrybutu
 
-#### Dziki Student Fowizmu Serdecznego Palca
-
-*Wystąpienia: ×0 (poz. —).*
-
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Poziom       | 60                                             |
-| HP           | 64 (+2,21 za poziom)                           |
-| Sloty akcji  | start: 1 · maks. 1                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Gasnące Natchnienie                            |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
-
-**Efekt Niskiego Morale:** - Jeśli atakowany cel ma Rozszarpaną Barwę, zadawane obrażenia +10%
-- Zyskaj 1 [Wrażliwość]
-**Efekt Paniki:** - Jeśli atakowany cel ma Rozszarpaną Barwę, zadawane obrażenia +20%
-- Zyskaj 2 [Wrażliwość]
-
-*Opis:* Fowistyczny Student
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                                     |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                           |
-| HP                | 64 (+2,21 za poziom)                                                                                                                        |
-| Szybkość          | 2–4                                                                                                                                         |
-| Progi przełamania | 70% / 0%                                                                                                                                    |
-| Odporności        | Obuch ×1,25; Żądza ×1,25; Lenistwo ×0,75 (Odporna); Przygnębienie ×1,25; Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Przygotowanie Dzieła
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          3 |         +4 |      2 |    1 |
-
-##### Umiejętność: Szybka Ekspresja
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          3 |         +4 |      2 |    1 |
-
-##### Umiejętność: Wykończenie Dzieła
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          4 |         +3 |      3 |    1 |
-
-##### Umiejętność: Częściowa Korekta
-
-| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | obrona: kontra |          4 |         +4 |      2 |    1 |
-
-**Pasywki:**
-
-- **Intensywny Kolor Podstawowy - Bleu** — przed trafieniem, jeżeli cel nie miał [Zatonięcie], nakłada +3 Licznika [Zatonięcie] (1 raz na turę na wroga)
-- **Le Fauvisme - Masque de Chèvre-Hibou** — przy trafieniu Umiejętnością nakłada 1 [Rwana Barwa [Bleu]]
-- jeżeli ta jednostka ma [Pośpiech], nakłada o 1 więcej [Rwana Barwa [Bleu]]
-
-za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej turze (2 razy na turę)
-- **Żwawa Ekspresja** — jeżeli Szybkość tej jednostki jest większa od Szybkości celu, Moc Starcia +1
-- **Ostatnie Pociągnięcie Pędzla** — gdy ta jednostka ginie, nakłada 3 [Rwana Barwa [Bleu]] na 2 losowych wrogów
-- **Pozostałość Sztuki** — przy śmierci daje +2 Zasobów E.G.O najrzadziej posiadanego Atrybutu
-
-#### Spontaniczny Student Fowizmu Serdecznego Palca
+#### Dziki Student fowizmu Serdecznego Palca
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -4252,7 +4183,7 @@ za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej t
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                                     |
 | ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -4264,25 +4195,25 @@ za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej t
 
 *Opis:* Część
 
-##### Umiejętność: Przygotowanie Dzieła
+##### Umiejętność: Przygotowanie dzieła
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Szybka Ekspresja
+##### Umiejętność: Błyskawiczna ekspresja
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Wykończenie Dzieła
+##### Umiejętność: Ostatnie poprawki
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Częściowa Korekta
+##### Umiejętność: Częściowa poprawka
 
 | Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
@@ -4290,16 +4221,85 @@ za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej t
 
 **Pasywki:**
 
-- **Intensywny Kolor Podstawowy - Bleu** — przed trafieniem, jeżeli cel nie miał [Zatonięcie], nakłada +3 Licznika [Zatonięcie] (1 raz na turę na wroga)
-- **Le Fauvisme - Masque de Chèvre-Hibou** — przy trafieniu Umiejętnością nakłada 1 [Rwana Barwa [Bleu]]
+- **Intensywny kolor podstawowy - Bleu** — przed trafieniem, jeżeli cel nie miał [Zatonięcie], nakłada +3 Licznika [Zatonięcie] (1 raz na turę na wroga)
+- **Fowizm - Masque de Chèvre-Hibou** — przy trafieniu Umiejętnością nakłada 1 [Rwana Barwa [Bleu]]
 - jeżeli ta jednostka ma [Pośpiech], nakłada o 1 więcej [Rwana Barwa [Bleu]]
 
 za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej turze (2 razy na turę)
-- **Żwawa Ekspresja** — jeżeli Szybkość tej jednostki jest większa od Szybkości celu, Moc Starcia +1
-- **Ostatnie Pociągnięcie Pędzla** — gdy ta jednostka ginie, nakłada 3 [Rwana Barwa [Bleu]] na 2 losowych wrogów
-- **Pozostałość Sztuki** — przy śmierci daje +2 Zasobów E.G.O najrzadziej posiadanego Atrybutu
+- **Żwawa ekspresja** — jeżeli Szybkość tej jednostki jest większa od Szybkości celu, Moc Starcia +1
+- **Ostatnie pociągnięcie pędzla** — gdy ta jednostka ginie, nakłada 3 [Rwana Barwa [Bleu]] na 2 losowych wrogów
+- **Ślad sztuki** — przy śmierci daje +2 Zasobów E.G.O najrzadziej posiadanego Atrybutu
 
-#### Prozelita Wskaziciela Goniący za Nakazami
+#### Spontaniczny Student fowizmu Serdecznego Palca
+
+*Wystąpienia: ×0 (poz. —).*
+
+| Parametr     | Wartość                                        |
+| ------------ | ---------------------------------------------- |
+| Poziom       | 60                                             |
+| HP           | 64 (+2,21 za poziom)                           |
+| Sloty akcji  | start: 1 · maks. 1                             |
+| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki   | Gasnące Natchnienie                            |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
+
+**Efekt Niskiego Morale:** - Jeśli atakowany cel ma Rozszarpaną Barwę, zadawane obrażenia +10%
+- Zyskaj 1 [Wrażliwość]
+**Efekt Paniki:** - Jeśli atakowany cel ma Rozszarpaną Barwę, zadawane obrażenia +20%
+- Zyskaj 2 [Wrażliwość]
+
+*Opis:* Fowistyczny Student
+
+**Części (anatomia):**
+
+##### Tułów
+
+| Parametr          | Wartość                                                                                                                                     |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                           |
+| HP                | 64 (+2,21 za poziom)                                                                                                                        |
+| Szybkość          | 2–4                                                                                                                                         |
+| Progi przełamania | 70% / 0%                                                                                                                                    |
+| Odporności        | Obuch ×1,25; Żądza ×1,25; Lenistwo ×0,75 (Odporna); Przygnębienie ×1,25; Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+
+*Opis:* Część
+
+##### Umiejętność: Przygotowanie dzieła
+
+| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Cięcie |          3 |         +4 |      2 |    1 |
+
+##### Umiejętność: Błyskawiczna ekspresja
+
+| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Cięcie |          3 |         +4 |      2 |    1 |
+
+##### Umiejętność: Ostatnie poprawki
+
+| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Pycha  | Cięcie |          4 |         +3 |      3 |    1 |
+
+##### Umiejętność: Częściowa poprawka
+
+| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | obrona: kontra |          4 |         +4 |      2 |    1 |
+
+**Pasywki:**
+
+- **Intensywny kolor podstawowy - Bleu** — przed trafieniem, jeżeli cel nie miał [Zatonięcie], nakłada +3 Licznika [Zatonięcie] (1 raz na turę na wroga)
+- **Fowizm - Masque de Chèvre-Hibou** — przy trafieniu Umiejętnością nakłada 1 [Rwana Barwa [Bleu]]
+- jeżeli ta jednostka ma [Pośpiech], nakłada o 1 więcej [Rwana Barwa [Bleu]]
+
+za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej turze (2 razy na turę)
+- **Żwawa ekspresja** — jeżeli Szybkość tej jednostki jest większa od Szybkości celu, Moc Starcia +1
+- **Ostatnie pociągnięcie pędzla** — gdy ta jednostka ginie, nakłada 3 [Rwana Barwa [Bleu]] na 2 losowych wrogów
+- **Ślad sztuki** — przy śmierci daje +2 Zasobów E.G.O najrzadziej posiadanego Atrybutu
+
+#### Prozelita Wskaziciela podążający za Rozkazem
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -4321,7 +4321,7 @@ Otrzymywane obrażenia od celów niebędących [Cel Nakazu - Wskaziciel] +20%
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                 |
 | ----------------- | ----------------------------------------------------------------------- |
@@ -4333,19 +4333,19 @@ Otrzymywane obrażenia od celów niebędących [Cel Nakazu - Wskaziciel] +20%
 
 *Opis:* Część
 
-##### Umiejętność: Cel Zauważony
+##### Umiejętność: Namierzono cel
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Cięcie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Dokąd Wskazuje Z-zlecenie
+##### Umiejętność: Tam, gdzie wskazuje Nakaz
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Wykonaj Z-zlecenie
+##### Umiejętność: Wykonanie Nakazu
 
 | Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -4353,7 +4353,7 @@ Otrzymywane obrażenia od celów niebędących [Cel Nakazu - Wskaziciel] +20%
 
 **Pasywki:**
 
-- **Nakaz Przekazany na Karteczce** — na początku tury
+- **Nakaz przekazany na karteczkach** — na początku tury
 - zyskuje [Nakaz [Kartka] I]/[Nakaz [Kartka] II]/[Nakaz [Kartka] III]/[Nakaz [Kartka] IV] zależnie od Stosu [Łaska Nakazu] na sobie
 - nakłada [Cel Nakazu - Wskaziciel] na 1 losowego Grzesznika
 (w walce skupionej ataki priorytetowo traktują Grzesznika z [Cel Nakazu - Wskaziciel])
@@ -4369,7 +4369,7 @@ na koniec tury, jeżeli w tej turze nie wykonano [Nakaz], zyskuje 10 [Karma]
 przy trafieniu celu z [Cel Nakazu - Wskaziciel], zyskuje 1 [Oddech] i nakłada 1 [Zatonięcie] (1 raz na turę)
 - za każde 3 [Łaska Nakazu], liczba aktywacji tego efektu na turę rośnie o 1 (maks. 2)
 
-#### Prozelita Wskaziciela Posłuszny Nakazom
+#### Prozelita Wskaziciela posłuszny Rozkazowi
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -4391,7 +4391,7 @@ Otrzymywane obrażenia od celów niebędących [Cel Nakazu - Wskaziciel] +20%
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                 |
 | ----------------- | ----------------------------------------------------------------------- |
@@ -4403,19 +4403,19 @@ Otrzymywane obrażenia od celów niebędących [Cel Nakazu - Wskaziciel] +20%
 
 *Opis:* Część
 
-##### Umiejętność: Cel Zauważony
+##### Umiejętność: Namierzono cel
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Cięcie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Dokąd Wskazuje Z-zlecenie
+##### Umiejętność: Tam, gdzie wskazuje Nakaz
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Wykonaj Z-zlecenie
+##### Umiejętność: Wykonanie Nakazu
 
 | Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -4423,7 +4423,7 @@ Otrzymywane obrażenia od celów niebędących [Cel Nakazu - Wskaziciel] +20%
 
 **Pasywki:**
 
-- **Nakaz Przekazany na Karteczce** — na początku tury
+- **Nakaz przekazany na karteczkach** — na początku tury
 - zyskuje [Nakaz [Kartka] I]/[Nakaz [Kartka] II]/[Nakaz [Kartka] III]/[Nakaz [Kartka] IV] zależnie od Stosu [Łaska Nakazu] na sobie
 - nakłada [Cel Nakazu - Wskaziciel] na 1 losowego Grzesznika
 (w walce skupionej ataki priorytetowo traktują Grzesznika z [Cel Nakazu - Wskaziciel])
@@ -4439,7 +4439,7 @@ na koniec tury, jeżeli w tej turze nie wykonano [Nakaz], zyskuje 10 [Karma]
 przy trafieniu celu z [Cel Nakazu - Wskaziciel], zyskuje 1 [Oddech] i nakłada 1 [Zatonięcie] (1 raz na turę)
 - za każde 3 [Łaska Nakazu], liczba aktywacji tego efektu na turę rośnie o 1 (maks. 2)
 
-#### Prozelita Wskaziciela Goniący za Nakazami
+#### Prozelita Wskaziciela podążający za Rozkazem
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -4461,19 +4461,19 @@ Otrzymywane obrażenia od celów niebędących [Cel Nakazu - Wskaziciel] +20%
 
 *Opis:* Prozelita The Index
 
-##### Umiejętność: Cel Zauważony
+##### Umiejętność: Namierzono cel
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Cięcie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Dokąd Wskazuje Z-zlecenie
+##### Umiejętność: Tam, gdzie wskazuje Nakaz
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Wykonaj Z-zlecenie
+##### Umiejętność: Wykonanie Nakazu
 
 | Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -4481,7 +4481,7 @@ Otrzymywane obrażenia od celów niebędących [Cel Nakazu - Wskaziciel] +20%
 
 **Pasywki:**
 
-- **Nakaz Przekazany na Karteczce** — na początku tury
+- **Nakaz przekazany na karteczkach** — na początku tury
 - zyskuje [Nakaz [Kartka] I]/[Nakaz [Kartka] II]/[Nakaz [Kartka] III]/[Nakaz [Kartka] IV] zależnie od Stosu [Łaska Nakazu] na sobie
 - nakłada [Cel Nakazu - Wskaziciel] na 1 losowego Grzesznika
 (w walce skupionej ataki priorytetowo traktują Grzesznika z [Cel Nakazu - Wskaziciel])
@@ -4517,19 +4517,19 @@ Otrzymywane obrażenia od celów niebędących [Cel Nakazu - Wskaziciel] +10%
 **Efekt Paniki:** Zadawane obrażenia celowi [Cel Nakazu - Wskaziciel] +30%
 Otrzymywane obrażenia od celów niebędących [Cel Nakazu - Wskaziciel] +20%
 
-##### Umiejętność: Cel Zauważony
+##### Umiejętność: Namierzono cel
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Cięcie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Dokąd Wskazuje Z-zlecenie
+##### Umiejętność: Tam, gdzie wskazuje Nakaz
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Wykonaj Z-zlecenie
+##### Umiejętność: Wykonanie Nakazu
 
 | Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -4537,7 +4537,7 @@ Otrzymywane obrażenia od celów niebędących [Cel Nakazu - Wskaziciel] +20%
 
 **Pasywki:**
 
-- **Nakaz Przekazany na Karteczce** — na początku tury
+- **Nakaz przekazany na karteczkach** — na początku tury
 - zyskuje [Nakaz [Kartka] I]/[Nakaz [Kartka] II]/[Nakaz [Kartka] III]/[Nakaz [Kartka] IV] zależnie od Stosu [Łaska Nakazu] na sobie
 - nakłada [Cel Nakazu - Wskaziciel] na 1 losowego Grzesznika
 (w walce skupionej ataki priorytetowo traktują Grzesznika z [Cel Nakazu - Wskaziciel])
@@ -4553,7 +4553,7 @@ na koniec tury, jeżeli w tej turze nie wykonano [Nakaz], zyskuje 10 [Karma]
 przy trafieniu celu z [Cel Nakazu - Wskaziciel], zyskuje 1 [Oddech] i nakłada 1 [Zatonięcie] (1 raz na turę)
 - za każde 3 [Łaska Nakazu], liczba aktywacji tego efektu na turę rośnie o 1 (maks. 2)
 
-#### Impulsywny Student Fowizmu Serdecznego Palca
+#### Impulsywny Student fowizmu Serdecznego Palca
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -4575,25 +4575,25 @@ przy trafieniu celu z [Cel Nakazu - Wskaziciel], zyskuje 1 [Oddech] i nakłada 1
 
 *Opis:* Fowistyczny Student
 
-##### Umiejętność: Dzikie Walicie (×3)
+##### Umiejętność: Barbarzyński cios (×3)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Szybki Dessin (×2)
+##### Umiejętność: Szybki szkic (×2)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          3 |         +3 |      3 |    1 |
 
-##### Umiejętność: Le Fauvisme - Maluj i Rozwiń
+##### Umiejętność: Fowizm - Nałożyć i rozpostrzeć
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Obuch |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Wstawka (×2)
+##### Umiejętność: Łata (×2)
 
 | Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
@@ -4601,14 +4601,14 @@ przy trafieniu celu z [Cel Nakazu - Wskaziciel], zyskuje 1 [Oddech] i nakłada 1
 
 **Pasywki:**
 
-- **Intensywny Kolor Podstawowy - Rouge** — przed trafieniem, jeżeli cel nie miał [Krwawienie], nakłada +3 Licznika [Krwawienie] (1 raz na turę na wroga)
-- **Le Fauvisme - Masque de Chien** — przy trafieniu Umiejętnością nakłada 1 [Rwana Barwa [Rouge]]
+- **Intensywny kolor podstawowy - Rouge** — przed trafieniem, jeżeli cel nie miał [Krwawienie], nakłada +3 Licznika [Krwawienie] (1 raz na turę na wroga)
+- **Fowizm - Masque de Chien** — przy trafieniu Umiejętnością nakłada 1 [Rwana Barwa [Rouge]]
 
 za każde nałożone 4 [Rwana Barwa [Rouge]] zyskuje 1 [Wzrost Mocy Ataku] w następnej turze (2 razy na turę)
-- **Rosnąca Inspiracja** — gdy ta jednostka lub sojusznik zostanie trafiony, zyskuje 1 [Wzrost Poziomu Ataku] w następnej turze (1 raz na Umiejętność, maks. 3 na turę)
-- **Ostatnie Pociągnięcie Pędzla** — gdy ta jednostka ginie, nakłada 3 [Rwana Barwa [Rouge]] na 2 losowych wrogów
+- **Wzbierające natchnienie** — gdy ta jednostka lub sojusznik zostanie trafiony, zyskuje 1 [Wzrost Poziomu Ataku] w następnej turze (1 raz na Umiejętność, maks. 3 na turę)
+- **Ostatnie pociągnięcie pędzla** — gdy ta jednostka ginie, nakłada 3 [Rwana Barwa [Rouge]] na 2 losowych wrogów
 
-#### Instynktowny Student Fowizmu Serdecznego Palca
+#### Instynktowny Student fowizmu Serdecznego Palca
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -4630,25 +4630,25 @@ za każde nałożone 4 [Rwana Barwa [Rouge]] zyskuje 1 [Wzrost Mocy Ataku] w nas
 
 *Opis:* Fowistyczny Student
 
-##### Umiejętność: Dzikie Walicie (×3)
+##### Umiejętność: Barbarzyński cios (×3)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Szybki Dessin (×2)
+##### Umiejętność: Szybki szkic (×2)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          3 |         +3 |      3 |    1 |
 
-##### Umiejętność: Le Fauvisme - Maluj i Rozwiń
+##### Umiejętność: Fowizm - Nałożyć i rozpostrzeć
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Obuch |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Wstawka (×2)
+##### Umiejętność: Łata (×2)
 
 | Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
@@ -4656,14 +4656,14 @@ za każde nałożone 4 [Rwana Barwa [Rouge]] zyskuje 1 [Wzrost Mocy Ataku] w nas
 
 **Pasywki:**
 
-- **Intensywny Kolor Podstawowy - Rouge** — przed trafieniem, jeżeli cel nie miał [Krwawienie], nakłada +3 Licznika [Krwawienie] (1 raz na turę na wroga)
-- **Le Fauvisme - Masque de Chien** — przy trafieniu Umiejętnością nakłada 1 [Rwana Barwa [Rouge]]
+- **Intensywny kolor podstawowy - Rouge** — przed trafieniem, jeżeli cel nie miał [Krwawienie], nakłada +3 Licznika [Krwawienie] (1 raz na turę na wroga)
+- **Fowizm - Masque de Chien** — przy trafieniu Umiejętnością nakłada 1 [Rwana Barwa [Rouge]]
 
 za każde nałożone 4 [Rwana Barwa [Rouge]] zyskuje 1 [Wzrost Mocy Ataku] w następnej turze (2 razy na turę)
-- **Rosnąca Inspiracja** — gdy ta jednostka lub sojusznik zostanie trafiony, zyskuje 1 [Wzrost Poziomu Ataku] w następnej turze (1 raz na Umiejętność, maks. 3 na turę)
-- **Ostatnie Pociągnięcie Pędzla** — gdy ta jednostka ginie, nakłada 3 [Rwana Barwa [Rouge]] na 2 losowych wrogów
+- **Wzbierające natchnienie** — gdy ta jednostka lub sojusznik zostanie trafiony, zyskuje 1 [Wzrost Poziomu Ataku] w następnej turze (1 raz na Umiejętność, maks. 3 na turę)
+- **Ostatnie pociągnięcie pędzla** — gdy ta jednostka ginie, nakłada 3 [Rwana Barwa [Rouge]] na 2 losowych wrogów
 
-#### Dziki Student Fowizmu Serdecznego Palca
+#### Dziki Student fowizmu Serdecznego Palca
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -4685,25 +4685,25 @@ za każde nałożone 4 [Rwana Barwa [Rouge]] zyskuje 1 [Wzrost Mocy Ataku] w nas
 
 *Opis:* Fowistyczny Student
 
-##### Umiejętność: Przygotowanie Dzieła (×3)
+##### Umiejętność: Przygotowanie dzieła (×3)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Szybka Ekspresja (×2)
+##### Umiejętność: Błyskawiczna ekspresja (×2)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Wykończenie Dzieła
+##### Umiejętność: Ostatnie poprawki
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Częściowa Korekta (×2)
+##### Umiejętność: Częściowa poprawka (×2)
 
 | Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
@@ -4711,15 +4711,15 @@ za każde nałożone 4 [Rwana Barwa [Rouge]] zyskuje 1 [Wzrost Mocy Ataku] w nas
 
 **Pasywki:**
 
-- **Intensywny Kolor Podstawowy - Bleu** — przed trafieniem, jeżeli cel nie miał [Zatonięcie], nakłada +3 Licznika [Zatonięcie] (1 raz na turę na wroga)
-- **Le Fauvisme - Masque de Chèvre-Hibou** — przy trafieniu Umiejętnością nakłada 1 [Rwana Barwa [Bleu]]
+- **Intensywny kolor podstawowy - Bleu** — przed trafieniem, jeżeli cel nie miał [Zatonięcie], nakłada +3 Licznika [Zatonięcie] (1 raz na turę na wroga)
+- **Fowizm - Masque de Chèvre-Hibou** — przy trafieniu Umiejętnością nakłada 1 [Rwana Barwa [Bleu]]
 - jeżeli ta jednostka ma [Pośpiech], nakłada o 1 więcej [Rwana Barwa [Bleu]]
 
 za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej turze (2 razy na turę)
-- **Żwawa Ekspresja** — jeżeli Szybkość tej jednostki jest większa od Szybkości celu, Moc Starcia +1
-- **Ostatnie Pociągnięcie Pędzla** — gdy ta jednostka ginie, nakłada 3 [Rwana Barwa [Bleu]] na 2 losowych wrogów
+- **Żwawa ekspresja** — jeżeli Szybkość tej jednostki jest większa od Szybkości celu, Moc Starcia +1
+- **Ostatnie pociągnięcie pędzla** — gdy ta jednostka ginie, nakłada 3 [Rwana Barwa [Bleu]] na 2 losowych wrogów
 
-#### Spontaniczny Student Fowizmu Serdecznego Palca
+#### Spontaniczny Student fowizmu Serdecznego Palca
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -4741,25 +4741,25 @@ za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej t
 
 *Opis:* Fowistyczny Student
 
-##### Umiejętność: Przygotowanie Dzieła (×3)
+##### Umiejętność: Przygotowanie dzieła (×3)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Szybka Ekspresja (×2)
+##### Umiejętność: Błyskawiczna ekspresja (×2)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Wykończenie Dzieła
+##### Umiejętność: Ostatnie poprawki
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Częściowa Korekta (×2)
+##### Umiejętność: Częściowa poprawka (×2)
 
 | Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
@@ -4767,75 +4767,75 @@ za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej t
 
 **Pasywki:**
 
-- **Intensywny Kolor Podstawowy - Bleu** — przed trafieniem, jeżeli cel nie miał [Zatonięcie], nakłada +3 Licznika [Zatonięcie] (1 raz na turę na wroga)
-- **Le Fauvisme - Masque de Chèvre-Hibou** — przy trafieniu Umiejętnością nakłada 1 [Rwana Barwa [Bleu]]
+- **Intensywny kolor podstawowy - Bleu** — przed trafieniem, jeżeli cel nie miał [Zatonięcie], nakłada +3 Licznika [Zatonięcie] (1 raz na turę na wroga)
+- **Fowizm - Masque de Chèvre-Hibou** — przy trafieniu Umiejętnością nakłada 1 [Rwana Barwa [Bleu]]
 - jeżeli ta jednostka ma [Pośpiech], nakłada o 1 więcej [Rwana Barwa [Bleu]]
 
 za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej turze (2 razy na turę)
-- **Żwawa Ekspresja** — jeżeli Szybkość tej jednostki jest większa od Szybkości celu, Moc Starcia +1
-- **Ostatnie Pociągnięcie Pędzla** — gdy ta jednostka ginie, nakłada 3 [Rwana Barwa [Bleu]] na 2 losowych wrogów
+- **Żwawa ekspresja** — jeżeli Szybkość tej jednostki jest większa od Szybkości celu, Moc Starcia +1
+- **Ostatnie pociągnięcie pędzla** — gdy ta jednostka ginie, nakłada 3 [Rwana Barwa [Bleu]] na 2 losowych wrogów
 
 ## Część: Część `ycgd`
 
 ### Etap 29
 
-- **Fala 1:** Peccatulum Gniewu ×1 (poz. 40); Peccatulum Przygnębienia ×1 (poz. 40); Peccatula Gniewu? ×2 (poz. 40); Peccatula Przygnębienia? ×1 (poz. 40)
+- **Fala 1:** Peccatulum Irae ×1 (poz. 40); Peccatulum Morositatis ×1 (poz. 40); Peccatulum Irae? ×2 (poz. 40); Peccatulum Morositatis? ×1 (poz. 40)
 
-*Opis przy wcześniejszym spotkaniu: Peccatulum Gniewu, Peccatulum Przygnębienia, Peccatula Gniewu?, Peccatula Przygnębienia?.*
+*Opis przy wcześniejszym spotkaniu: Peccatulum Irae, Peccatulum Morositatis, Peccatulum Irae?, Peccatulum Morositatis?.*
 
 ### Etap 30
 
-- **Fala 1:** Peccatulum Gniewu ×1 (poz. 40); Peccatulum Przygnębienia ×1 (poz. 40); Peccatula Gniewu? ×1 (poz. 40); Peccatula Przygnębienia? ×2 (poz. 40)
+- **Fala 1:** Peccatulum Irae ×1 (poz. 40); Peccatulum Morositatis ×1 (poz. 40); Peccatulum Irae? ×1 (poz. 40); Peccatulum Morositatis? ×2 (poz. 40)
 
-*Opis przy wcześniejszym spotkaniu: Peccatulum Gniewu, Peccatulum Przygnębienia, Peccatula Gniewu?, Peccatula Przygnębienia?.*
+*Opis przy wcześniejszym spotkaniu: Peccatulum Irae, Peccatulum Morositatis, Peccatulum Irae?, Peccatulum Morositatis?.*
 
 ### Etap 31
 
-- **Fala 1:** Peccatulum Gniewu ×1 (poz. 40); Peccatula Gniewu? ×2 (poz. 40); Peccatula Przygnębienia? ×2 (poz. 40)
+- **Fala 1:** Peccatulum Irae ×1 (poz. 40); Peccatulum Irae? ×2 (poz. 40); Peccatulum Morositatis? ×2 (poz. 40)
 
-*Opis przy wcześniejszym spotkaniu: Peccatulum Gniewu, Peccatula Gniewu?, Peccatula Przygnębienia?.*
+*Opis przy wcześniejszym spotkaniu: Peccatulum Irae, Peccatulum Irae?, Peccatulum Morositatis?.*
 
 ### Etap 32
 
-- **Fala 1:** Peccatulum Przygnębienia ×1 (poz. 40); Peccatula Gniewu? ×2 (poz. 40); Peccatula Przygnębienia? ×2 (poz. 40)
+- **Fala 1:** Peccatulum Morositatis ×1 (poz. 40); Peccatulum Irae? ×2 (poz. 40); Peccatulum Morositatis? ×2 (poz. 40)
 
-*Opis przy wcześniejszym spotkaniu: Peccatulum Przygnębienia, Peccatula Gniewu?, Peccatula Przygnębienia?.*
+*Opis przy wcześniejszym spotkaniu: Peccatulum Morositatis, Peccatulum Irae?, Peccatulum Morositatis?.*
 
 ### Etap 33
 
-- **Fala 1:** Peccatulum Gniewu ×2 (poz. 40); Peccatulum Przygnębienia ×1 (poz. 40); Peccatula Gniewu? ×1 (poz. 40); Peccatula Przygnębienia? ×1 (poz. 40)
+- **Fala 1:** Peccatulum Irae ×2 (poz. 40); Peccatulum Morositatis ×1 (poz. 40); Peccatulum Irae? ×1 (poz. 40); Peccatulum Morositatis? ×1 (poz. 40)
 
-*Opis przy wcześniejszym spotkaniu: Peccatulum Gniewu, Peccatulum Przygnębienia, Peccatula Gniewu?, Peccatula Przygnębienia?.*
+*Opis przy wcześniejszym spotkaniu: Peccatulum Irae, Peccatulum Morositatis, Peccatulum Irae?, Peccatulum Morositatis?.*
 
 ### Etap 34
 
-- **Fala 1:** Peccatulum Gniewu ×1 (poz. 40); Peccatulum Przygnębienia ×2 (poz. 40); Peccatula Gniewu? ×1 (poz. 40); Peccatula Przygnębienia? ×1 (poz. 40)
+- **Fala 1:** Peccatulum Irae ×1 (poz. 40); Peccatulum Morositatis ×2 (poz. 40); Peccatulum Irae? ×1 (poz. 40); Peccatulum Morositatis? ×1 (poz. 40)
 
-*Opis przy wcześniejszym spotkaniu: Peccatulum Gniewu, Peccatulum Przygnębienia, Peccatula Gniewu?, Peccatula Przygnębienia?.*
+*Opis przy wcześniejszym spotkaniu: Peccatulum Irae, Peccatulum Morositatis, Peccatulum Irae?, Peccatulum Morositatis?.*
 
 ### Etap 35
 
-- **Fala 1:** Peccatulum Gniewu ×2 (poz. 40); Peccatula Gniewu? ×3 (poz. 40)
+- **Fala 1:** Peccatulum Irae ×2 (poz. 40); Peccatulum Irae? ×3 (poz. 40)
 
-*Opis przy wcześniejszym spotkaniu: Peccatulum Gniewu, Peccatula Gniewu?.*
+*Opis przy wcześniejszym spotkaniu: Peccatulum Irae, Peccatulum Irae?.*
 
 ### Etap 36
 
-- **Fala 1:** Peccatulum Gniewu ×2 (poz. 40); Peccatula Przygnębienia? ×3 (poz. 40)
+- **Fala 1:** Peccatulum Irae ×2 (poz. 40); Peccatulum Morositatis? ×3 (poz. 40)
 
-*Opis przy wcześniejszym spotkaniu: Peccatulum Gniewu, Peccatula Przygnębienia?.*
+*Opis przy wcześniejszym spotkaniu: Peccatulum Irae, Peccatulum Morositatis?.*
 
 ### Etap 37
 
-- **Fala 1:** Peccatulum Przygnębienia ×2 (poz. 40); Peccatula Gniewu? ×3 (poz. 40)
+- **Fala 1:** Peccatulum Morositatis ×2 (poz. 40); Peccatulum Irae? ×3 (poz. 40)
 
-*Opis przy wcześniejszym spotkaniu: Peccatulum Przygnębienia, Peccatula Gniewu?.*
+*Opis przy wcześniejszym spotkaniu: Peccatulum Morositatis, Peccatulum Irae?.*
 
 ## Część: Część `bossraid-exme`
 
 ## Pula Część `bossraid-exme` — jednostki bez przypisanego etapu
 
-#### Zjawisko Rozbłysku — Im Gyeong-eop
+#### Zjawisko Błysku - Im Gyeong-eop
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -4855,7 +4855,7 @@ za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej t
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr   | Wartość                                                                            |
 | ---------- | ---------------------------------------------------------------------------------- |
@@ -4878,7 +4878,7 @@ za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej t
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          7 |         +4 |      1 |    1 |
 
-##### Umiejętność: Łamanie Kręgosłupa Niedźwiedzia
+##### Umiejętność: Łamanie niedźwiedziego grzbietu
 
 | Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -4896,19 +4896,19 @@ za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej t
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Przecięcie Tygrysa
+##### Umiejętność: Rozpłatanie tygrysa
 
 | Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Cięcie |          4 |         +3 |      4 |    1 |
 
-##### Umiejętność: Miecz Ojczyzny [Sal] - Powrót do Postawy
+##### Umiejętność: Ojczysty miecz [Sal] - Powrót do postawy
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Cięcie |          4 |         +2 |      1 |    1 |
 
-##### Umiejętność: Miecz Ojczyzny [Sal] - Naostrzenie
+##### Umiejętność: Ojczysty miecz [Sal] - Hartowanie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -4954,7 +4954,7 @@ za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej t
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr   | Wartość                                                                    |
 | ---------- | -------------------------------------------------------------------------- |
@@ -4977,13 +4977,13 @@ za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej t
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          7 |         +4 |      1 |    1 |
 
-##### Umiejętność: Łamanie Kręgosłupa Niedźwiedzia
+##### Umiejętność: Łamanie niedźwiedziego grzbietu
 
 | Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Cięcie |         11 |         +4 |      1 |    1 |
 
-##### Umiejętność: Nawet Sangun Rozszczepi się pod Tym Ostrzem
+##### Umiejętność: Nawet Pan Gór padnie rozpłatany pod tym ostrzem
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -5001,25 +5001,25 @@ za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej t
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Przecięcie Tygrysa
+##### Umiejętność: Rozpłatanie tygrysa
 
 | Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Cięcie |          4 |         +3 |      4 |    1 |
 
-##### Umiejętność: Żaden Tygrys nie zostanie Nierozcięty pod tym Ostrzem
+##### Umiejętność: Rozetnę ciało każdego górskiego tygrysa
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Cięcie |          4 |         +4 |      4 |    7 |
 
-##### Umiejętność: Miecz Ojczyzny [Sal] - Powrót do Postawy
+##### Umiejętność: Ojczysty miecz [Sal] - Powrót do postawy
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Cięcie |          4 |         +2 |      1 |    1 |
 
-##### Umiejętność: Miecz Ojczyzny [Sal] - Naostrzenie
+##### Umiejętność: Ojczysty miecz [Sal] - Hartowanie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -5057,7 +5057,7 @@ za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej t
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr   | Wartość                                                                                |
 | ---------- | -------------------------------------------------------------------------------------- |
@@ -5074,7 +5074,7 @@ za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej t
 
 **Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
 
-#### Lodowaty Pracownik 2. Klasy N Corp.
+#### Lodowaty pracownik 2. klasy N Corp.
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -5096,7 +5096,7 @@ za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej t
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                               |
 | ----------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
@@ -5108,25 +5108,25 @@ za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej t
 
 *Opis:* Część
 
-##### Umiejętność: Uderzenie Narożnikiem Walizki (×2)
+##### Umiejętność: Cios rogiem teczki (×2)
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Obuch |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Uderzenie z Ciężarem (×2)
+##### Umiejętność: Cios z całym ciężarem (×2)
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Obuch |          3 |         +3 |      3 |    1 |
 
-##### Umiejętność: Ujęcie Motywu
+##### Umiejętność: Ujęcie obiektu
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Obuch |          4 |         +4 |      3 |    1 |
 
-##### Umiejętność: Migawka
+##### Umiejętność: Uchwycenie chwili
 
 | Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
@@ -5134,9 +5134,9 @@ za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej t
 
 **Pasywki:**
 
-- **Wykonanie Rozkazów** — zyskuje [Rozkaz Śledztwa] na czas tej walki
+- **Wykonanie rozkazów** — zyskuje [Rozkaz Śledztwa] na czas tej walki
 
-#### Małomówny Pracownik 2. Klasy N Corp.
+#### Milczący pracownik 2. klasy N Corp.
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -5158,7 +5158,7 @@ za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej t
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                               |
 | ----------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
@@ -5170,25 +5170,25 @@ za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej t
 
 *Opis:* Część
 
-##### Umiejętność: Uderzenie Blachą (×2)
+##### Umiejętność: Uderzenie stalową płytą (×2)
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Obuch |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Uderzenie w Łeb Gwoździa (×2)
+##### Umiejętność: Cios w łeb gwoździa (×2)
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Obuch |          3 |         +3 |      3 |    1 |
 
-##### Umiejętność: Korekta Ostrości
+##### Umiejętność: Korekta ostrości
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Obuch |          4 |         +4 |      3 |    1 |
 
-##### Umiejętność: Migawka
+##### Umiejętność: Uchwycenie chwili
 
 | Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
@@ -5196,9 +5196,9 @@ za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej t
 
 **Pasywki:**
 
-- **Wykonanie Rozkazów** — zyskuje [Rozkaz Śledztwa] na czas tej walki
+- **Wykonanie rozkazów** — zyskuje [Rozkaz Śledztwa] na czas tej walki
 
-#### Ch'unokkun - Obezwładnienie
+#### Łowca zbiegów - Obezwładnienie
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -5218,7 +5218,7 @@ za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej t
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                               |
 | ----------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
@@ -5230,31 +5230,31 @@ za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej t
 
 *Opis:* Część
 
-##### Umiejętność: Naciąganie Wiązadeł Ohra (×2)
+##### Umiejętność: Zaciskanie powrozu (×2)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Cięcie Ścięgna (×2)
+##### Umiejętność: Cięcie ścięgien (×2)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          4 |         +4 |      2 |    1 |
 
-##### Umiejętność: Rozdzierające Cięcie
+##### Umiejętność: Cięcie rozrywające
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Wypalanie Znaku
+##### Umiejętność: Piętnowanie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Cięcie |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Odcięcie Dróg Ucieczki
+##### Umiejętność: Odcięcie ucieczki
 
 | Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
@@ -5262,9 +5262,9 @@ za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej t
 
 **Pasywki:**
 
-- **Wykonanie Rozkazów** — zyskuje [Rozkaz Konwoju] na czas tej walki
+- **Wykonanie rozkazów** — zyskuje [Rozkaz Konwoju] na czas tej walki
 
-#### Ch'unokkun - Pętanie
+#### Łowca zbiegów - Pojmanie
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -5284,7 +5284,7 @@ za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej t
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                               |
 | ----------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
@@ -5296,31 +5296,31 @@ za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej t
 
 *Opis:* Część
 
-##### Umiejętność: Powstrzymanie (×2)
+##### Umiejętność: Obezwładnienie (×2)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Ucisk na Gardle (×2)
+##### Umiejętność: Duszenie (×2)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          4 |         +4 |      2 |    1 |
 
-##### Umiejętność: Zmiatanie Łowcy
+##### Umiejętność: Obława łowcy
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Cięcie |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Wypalanie Znaku
+##### Umiejętność: Piętnowanie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Cięcie |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Odcięcie Dróg Odwrótu
+##### Umiejętność: Odcięcie odwrotu
 
 | Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
@@ -5328,7 +5328,7 @@ za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej t
 
 **Pasywki:**
 
-- **Wykonanie Rozkazów** — zyskuje [Rozkaz Konwoju] na czas tej walki
+- **Wykonanie rozkazów** — zyskuje [Rozkaz Konwoju] na czas tej walki
 
 ## Część: Część `bossraid-leiheng`
 
@@ -5356,7 +5356,7 @@ Początek Tury: zyskaj 1 [Wzmocnienie Monet Plus], 2 [Wzrost Obrażeń] i 2 [Wra
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                                 |
 | ----------------- | --------------------------------------------------------------------------------------------------------------------------------------- |
@@ -5368,49 +5368,49 @@ Początek Tury: zyskaj 1 [Wzmocnienie Monet Plus], 2 [Wzrost Obrażeń] i 2 [Wra
 
 *Opis:* Część
 
-##### Umiejętność: Podwójne Cięcie
+##### Umiejętność: Podwójne cięcie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          4 |         +2 |      2 |    1 |
 
-##### Umiejętność: Potrójne Cięcie
+##### Umiejętność: Potrójny cios
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Cięcie |          3 |         +2 |      3 |    1 |
 
-##### Umiejętność: Podwójne Cięcie - Wybuch [爆]
+##### Umiejętność: Podwójne cięcie - Wybuch
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          4 |         +3 |      2 |    1 |
 
-##### Umiejętność: Potrójne Cięcie - Wybuch [爆]
+##### Umiejętność: Potrójny cios - Wybuch
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Cięcie |          3 |         +3 |      3 |    1 |
 
-##### Umiejętność: Wybuchowe Cięcie Roztrzaskujące [爆碎斬]
+##### Umiejętność: Wybuchowe cięcie kruszące
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Cięcie |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Tnący Splątanie [快刀亂麻]
+##### Umiejętność: Przecięcie węzła gordyjskiego
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Cięcie |          8 |        +12 |      1 |    1 |
 
-##### Umiejętność: Najdziksze Wybuchowe Szaleństwo Rzeźnika Tygrysów [超絕猛虎殺擊亂斬]
+##### Umiejętność: Doskonała nawała ostrzy Pogromcy Tygrysów
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Cięcie |          3 |         +3 |      6 |    3 |
 
-##### Umiejętność: Przeładowanie Ostrza Gwiazdy Tianhui
+##### Umiejętność: Przeładowanie Ostrza Gwiazdy Odwrotu Niebios
 
 | Poz. | Grzech        | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | -------------- | ---------: | ---------: | -----: | ---: |
@@ -5441,7 +5441,7 @@ Jeśli nie nałożono żadnego z nich: zyskaj 3 [Spadek Poziomu Obrony]
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                           |
 | ----------------- | --------------------------------------------------------------------------------- |
@@ -5486,7 +5486,7 @@ Jeśli nie nałożono żadnego z nich: zyskaj 3 [Spadek Poziomu Obrony]
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                            |
 | ----------------- | ---------------------------------------------------------------------------------- |
@@ -5498,43 +5498,43 @@ Jeśli nie nałożono żadnego z nich: zyskaj 3 [Spadek Poziomu Obrony]
 
 *Opis:* Część
 
-##### Umiejętność: Uderzenia Pięścią
+##### Umiejętność: Okładanie pięściami
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Obuch |          3 |         +2 |      3 |    1 |
 
-##### Umiejętność: Kopniak
+##### Umiejętność: Kopniaki
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Obuch |          3 |         +3 |      3 |    1 |
 
-##### Umiejętność: Odwet
+##### Umiejętność: Odpłata
 
 | Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | obrona: kontra |         12 |         −4 |      2 |    1 |
 
-##### Umiejętność: Uważaj na Kark!
+##### Umiejętność: Uważaj na plecy!
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Obuch |         10 |         +6 |      2 |    1 |
 
-##### Umiejętność: Wyryj To w Pamięci
+##### Umiejętność: Spróbuj coś na mnie wyryć
 
 | Poz. | Grzech | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | obrona: unik |         10 |         +2 |      1 |    1 |
 
-##### Umiejętność: MOJE KUPONY NA WŁOSYYYYY!!!
+##### Umiejętność: MOJE KUPONY DO FRYZJEEERA!!!
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Obuch |         16 |         +8 |      1 |    7 |
 
-##### Umiejętność: Obiecane Cierpienie
+##### Umiejętność: Wyryte cierpienie
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
@@ -5546,43 +5546,43 @@ Jeśli nie nałożono żadnego z nich: zyskaj 3 [Spadek Poziomu Obrony]
 | ---: | ------ | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | obrona: blok |          8 |         +8 |      1 |    1 |
 
-##### Umiejętność: WSZYSCY — DO EKSTERMINACJI!!!
+##### Umiejętność: WSZYSCY ZOSTANIECIE STRACENI!!!
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Obuch |         16 |         +8 |      1 |    7 |
 
-##### Umiejętność: A, Nasz Człowiek
+##### Umiejętność: A, to ktoś z rodziny
 
 | Poz. | Grzech   | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | obrona: blok |          2 |         +1 |      1 |    1 |
 
-##### Umiejętność: Oszukałeś Mnie, Co??!!
+##### Umiejętność: Oszukałeś mnie?!!!
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Obuch |          3 |         +1 |      1 |    7 |
 
-##### Umiejętność: Przeżuwanie Zemsty
+##### Umiejętność: Przeżuwanie urazy
 
 | Poz. | Grzech | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | obrona: unik |         10 |         +2 |      1 |    1 |
 
-##### Umiejętność: NATYCHMIASTOWA, PEŁNA I TOTALNA EKSTERMINACJA!
+##### Umiejętność: Doraźna egzekucja!
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Obuch |          4 |         +4 |      3 |    1 |
 
-##### Umiejętność: Testy Zakończone
+##### Umiejętność: Koniec testów
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Obuch |          5 |         +7 |      2 |    3 |
 
-##### Umiejętność: Łaska Brata
+##### Umiejętność: Łaska Starszego Brata
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
@@ -5615,7 +5615,7 @@ Moc [Podpalenie], [Krwawienie], [Wstrząs], [Rozdarcie] i [Zatonięcie] akumuluj
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                       |
 | ----------------- | ----------------------------------------------------------------------------- |
@@ -5627,43 +5627,43 @@ Moc [Podpalenie], [Krwawienie], [Wstrząs], [Rozdarcie] i [Zatonięcie] akumuluj
 
 *Opis:* Część
 
-##### Umiejętność: Uderzenia Pięścią
+##### Umiejętność: Okładanie pięściami
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Obuch |          3 |         +2 |      3 |    1 |
 
-##### Umiejętność: Kopniak
+##### Umiejętność: Kopniaki
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Obuch |          3 |         +3 |      3 |    1 |
 
-##### Umiejętność: Odwet
+##### Umiejętność: Odpłata
 
 | Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | obrona: kontra |         12 |         −4 |      2 |    1 |
 
-##### Umiejętność: Uważaj na Kark!
+##### Umiejętność: Uważaj na plecy!
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Obuch |         10 |         +6 |      2 |    1 |
 
-##### Umiejętność: Zbiórka
+##### Umiejętność: Wszyscy na zbiórkę
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Obuch |          6 |         +8 |      1 |    1 |
 
-##### Umiejętność: MOJE KUPONY NA WŁOSYYYYY!!!
+##### Umiejętność: MOJE KUPONY DO FRYZJEEERA!!!
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Obuch |         16 |         +8 |      1 |    7 |
 
-##### Umiejętność: Obiecane Cierpienie
+##### Umiejętność: Wyryte cierpienie
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
@@ -5675,25 +5675,25 @@ Moc [Podpalenie], [Krwawienie], [Wstrząs], [Rozdarcie] i [Zatonięcie] akumuluj
 | ---: | ------ | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | obrona: blok |          8 |         +8 |      1 |    1 |
 
-##### Umiejętność: WSZYSCY — DO EKSTERMINACJI!!!
+##### Umiejętność: WSZYSCY ZOSTANIECIE STRACENI!!!
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Obuch |         16 |         +8 |      1 |    7 |
 
-##### Umiejętność: Przeżuwanie Zemsty
+##### Umiejętność: Przeżuwanie urazy
 
 | Poz. | Grzech | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | obrona: unik |         10 |         +2 |      1 |    1 |
 
-##### Umiejętność: NATYCHMIASTOWA, PEŁNA I TOTALNA EKSTERMINACJA!
+##### Umiejętność: Doraźna egzekucja!
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Obuch |          4 |         +4 |      3 |    1 |
 
-##### Umiejętność: Testy Zakończone
+##### Umiejętność: Koniec testów
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
@@ -5726,7 +5726,7 @@ Moc [Podpalenie], [Krwawienie], [Wstrząs], [Rozdarcie] i [Zatonięcie] akumuluj
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                            |
 | ----------------- | -------------------------------------------------------------------------------------------------- |
@@ -5790,7 +5790,7 @@ Moc [Podpalenie], [Krwawienie], [Wstrząs], [Rozdarcie] i [Zatonięcie] akumuluj
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                            |
 | ----------------- | -------------------------------------------------------------------------------------------------- |
@@ -5814,7 +5814,7 @@ Moc [Podpalenie], [Krwawienie], [Wstrząs], [Rozdarcie] i [Zatonięcie] akumuluj
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Obuch |          5 |         +6 |      2 |    1 |
 
-##### Umiejętność: Wielokrotna Zemsta
+##### Umiejętność: Oddać z nawiązką
 
 | Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
@@ -5823,7 +5823,7 @@ Moc [Podpalenie], [Krwawienie], [Wstrząs], [Rozdarcie] i [Zatonięcie] akumuluj
 **Pasywki:**
 
 - **Tatuaż urazy** — za każdego sojusznika Środkowego pokonanego w tej walce zyskuje 1 Wzrost Poziomu Ataku (maks. 5)
-- **Mała Zemsta** — po przegranej w Starciu zyskuje 1 Wzmocnienia Monet Minus w następnej turze (2 razy na turę)
+- **Drobna uraza** — po przegranej w Starciu zyskuje 1 Wzmocnienia Monet Minus w następnej turze (2 razy na turę)
 - **Łańcuch lojalności** — gdy ginie sojusznik Środkowego, zyskuje 1 Wzmocnienia Monet Plus w następnej turze.
 
 #### Surowy Młodszy Brat Środkowego Palca
@@ -5845,7 +5845,7 @@ Moc [Podpalenie], [Krwawienie], [Wstrząs], [Rozdarcie] i [Zatonięcie] akumuluj
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                            |
 | ----------------- | -------------------------------------------------------------------------------------------------- |
@@ -5869,7 +5869,7 @@ Moc [Podpalenie], [Krwawienie], [Wstrząs], [Rozdarcie] i [Zatonięcie] akumuluj
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Obuch |          3 |         +7 |      2 |    1 |
 
-##### Umiejętność: Wielokrotna Zemsta
+##### Umiejętność: Oddać z nawiązką
 
 | Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
@@ -5878,7 +5878,7 @@ Moc [Podpalenie], [Krwawienie], [Wstrząs], [Rozdarcie] i [Zatonięcie] akumuluj
 **Pasywki:**
 
 - **Tatuaż urazy** — za każdego sojusznika Środkowego pokonanego w tej walce zyskuje 1 Wzrost Poziomu Ataku (maks. 5)
-- **Mała Zemsta** — po przegranej w Starciu zyskuje 1 Wzmocnienia Monet Minus w następnej turze (2 razy na turę)
+- **Drobna uraza** — po przegranej w Starciu zyskuje 1 Wzmocnienia Monet Minus w następnej turze (2 razy na turę)
 - **Łańcuch lojalności** — gdy ginie sojusznik Środkowego, zyskuje 1 Wzmocnienia Monet Plus w następnej turze.
 
 #### Rufo
@@ -5903,7 +5903,7 @@ Moc [Podpalenie], [Krwawienie], [Wstrząs], [Rozdarcie] i [Zatonięcie] akumuluj
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                      |
 | ----------------- | ---------------------------------------------------------------------------------------------------------------------------- |
@@ -5961,7 +5961,7 @@ Moc [Podpalenie], [Krwawienie], [Wstrząs], [Rozdarcie] i [Zatonięcie] akumuluj
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                        |
 | ----------------- | ------------------------------------------------------------------------------------------------------------------------------ |
@@ -5991,19 +5991,19 @@ Moc [Podpalenie], [Krwawienie], [Wstrząs], [Rozdarcie] i [Zatonięcie] akumuluj
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Obuch |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Dreszcz Inspiracji
+##### Umiejętność: Dreszcz natchnienia
 
 | Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Obuch |          6 |         +8 |      1 |    3 |
 
-##### Umiejętność: Niech Pulsujący Karmazyn Wybuchnie pod Twoją Skórą.
+##### Umiejętność: Wyzwolę dziko czerwień pulsującą pod twoją skórą.
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          4 |         +4 |      5 |    8 |
 
-#### Impulsywny Student Fowizmu Serdecznego Palca
+#### Impulsywny Student fowizmu Serdecznego Palca
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -6025,7 +6025,7 @@ Moc [Podpalenie], [Krwawienie], [Wstrząs], [Rozdarcie] i [Zatonięcie] akumuluj
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                                     |
 | ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -6037,25 +6037,25 @@ Moc [Podpalenie], [Krwawienie], [Wstrząs], [Rozdarcie] i [Zatonięcie] akumuluj
 
 *Opis:* Część
 
-##### Umiejętność: Dzikie Walicie
+##### Umiejętność: Barbarzyński cios
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Szybki Dessin
+##### Umiejętność: Szybki szkic
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          3 |         +3 |      3 |    1 |
 
-##### Umiejętność: Le Fauvisme - Maluj i Rozwiń
+##### Umiejętność: Fowizm - Nałożyć i rozpostrzeć
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Obuch |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Wstawka
+##### Umiejętność: Łata
 
 | Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
@@ -6063,15 +6063,15 @@ Moc [Podpalenie], [Krwawienie], [Wstrząs], [Rozdarcie] i [Zatonięcie] akumuluj
 
 **Pasywki:**
 
-- **Intensywny Kolor Podstawowy - Rouge** — przed trafieniem, jeżeli cel nie miał [Krwawienie], nakłada +3 Licznika [Krwawienie] (1 raz na turę na wroga)
-- **Le Fauvisme - Masque de Chien** — przy trafieniu Umiejętnością nakłada 1 [Rwana Barwa [Rouge]]
+- **Intensywny kolor podstawowy - Rouge** — przed trafieniem, jeżeli cel nie miał [Krwawienie], nakłada +3 Licznika [Krwawienie] (1 raz na turę na wroga)
+- **Fowizm - Masque de Chien** — przy trafieniu Umiejętnością nakłada 1 [Rwana Barwa [Rouge]]
 
 za każde nałożone 4 [Rwana Barwa [Rouge]] zyskuje 1 [Wzrost Mocy Ataku] w następnej turze (2 razy na turę)
-- **Rosnąca Inspiracja** — gdy ta jednostka lub sojusznik zostanie trafiony, zyskuje 1 [Wzrost Poziomu Ataku] w następnej turze (1 raz na Umiejętność, maks. 3 na turę)
-- **Ostatnie Pociągnięcie Pędzla** — gdy ta jednostka ginie, nakłada 3 [Rwana Barwa [Rouge]] na 2 losowych wrogów
-- **Pozostałość Sztuki** — przy śmierci daje +2 Zasobów E.G.O najrzadziej posiadanego Atrybutu
+- **Wzbierające natchnienie** — gdy ta jednostka lub sojusznik zostanie trafiony, zyskuje 1 [Wzrost Poziomu Ataku] w następnej turze (1 raz na Umiejętność, maks. 3 na turę)
+- **Ostatnie pociągnięcie pędzla** — gdy ta jednostka ginie, nakłada 3 [Rwana Barwa [Rouge]] na 2 losowych wrogów
+- **Ślad sztuki** — przy śmierci daje +2 Zasobów E.G.O najrzadziej posiadanego Atrybutu
 
-#### Instynktowny Student Fowizmu Serdecznego Palca
+#### Instynktowny Student fowizmu Serdecznego Palca
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -6093,7 +6093,7 @@ za każde nałożone 4 [Rwana Barwa [Rouge]] zyskuje 1 [Wzrost Mocy Ataku] w nas
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                                     |
 | ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -6105,25 +6105,25 @@ za każde nałożone 4 [Rwana Barwa [Rouge]] zyskuje 1 [Wzrost Mocy Ataku] w nas
 
 *Opis:* Część
 
-##### Umiejętność: Dzikie Walicie
+##### Umiejętność: Barbarzyński cios
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Szybki Dessin
+##### Umiejętność: Szybki szkic
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          3 |         +3 |      3 |    1 |
 
-##### Umiejętność: Le Fauvisme - Maluj i Rozwiń
+##### Umiejętność: Fowizm - Nałożyć i rozpostrzeć
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Obuch |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Wstawka
+##### Umiejętność: Łata
 
 | Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
@@ -6131,84 +6131,15 @@ za każde nałożone 4 [Rwana Barwa [Rouge]] zyskuje 1 [Wzrost Mocy Ataku] w nas
 
 **Pasywki:**
 
-- **Intensywny Kolor Podstawowy - Rouge** — przed trafieniem, jeżeli cel nie miał [Krwawienie], nakłada +3 Licznika [Krwawienie] (1 raz na turę na wroga)
-- **Le Fauvisme - Masque de Chien** — przy trafieniu Umiejętnością nakłada 1 [Rwana Barwa [Rouge]]
+- **Intensywny kolor podstawowy - Rouge** — przed trafieniem, jeżeli cel nie miał [Krwawienie], nakłada +3 Licznika [Krwawienie] (1 raz na turę na wroga)
+- **Fowizm - Masque de Chien** — przy trafieniu Umiejętnością nakłada 1 [Rwana Barwa [Rouge]]
 
 za każde nałożone 4 [Rwana Barwa [Rouge]] zyskuje 1 [Wzrost Mocy Ataku] w następnej turze (2 razy na turę)
-- **Rosnąca Inspiracja** — gdy ta jednostka lub sojusznik zostanie trafiony, zyskuje 1 [Wzrost Poziomu Ataku] w następnej turze (1 raz na Umiejętność, maks. 3 na turę)
-- **Ostatnie Pociągnięcie Pędzla** — gdy ta jednostka ginie, nakłada 3 [Rwana Barwa [Rouge]] na 2 losowych wrogów
-- **Pozostałość Sztuki** — przy śmierci daje +2 Zasobów E.G.O najrzadziej posiadanego Atrybutu
+- **Wzbierające natchnienie** — gdy ta jednostka lub sojusznik zostanie trafiony, zyskuje 1 [Wzrost Poziomu Ataku] w następnej turze (1 raz na Umiejętność, maks. 3 na turę)
+- **Ostatnie pociągnięcie pędzla** — gdy ta jednostka ginie, nakłada 3 [Rwana Barwa [Rouge]] na 2 losowych wrogów
+- **Ślad sztuki** — przy śmierci daje +2 Zasobów E.G.O najrzadziej posiadanego Atrybutu
 
-#### Dziki Student Fowizmu Serdecznego Palca
-
-*Wystąpienia: ×0 (poz. —).*
-
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Poziom       | 60                                             |
-| HP           | 88 (+3,04 za poziom)                           |
-| Sloty akcji  | start: 1 · maks. 1                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Gasnące Natchnienie                            |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
-
-**Efekt Niskiego Morale:** - Jeśli atakowany cel ma Rozszarpaną Barwę, zadawane obrażenia +10%
-- Zyskaj 1 [Wrażliwość]
-**Efekt Paniki:** - Jeśli atakowany cel ma Rozszarpaną Barwę, zadawane obrażenia +20%
-- Zyskaj 2 [Wrażliwość]
-
-*Opis:* Fowistyczny Student
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                                     |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                           |
-| HP                | 88 (+3,04 za poziom)                                                                                                                        |
-| Szybkość          | 2–4                                                                                                                                         |
-| Progi przełamania | 70% / 0%                                                                                                                                    |
-| Odporności        | Obuch ×1,25; Żądza ×1,25; Lenistwo ×0,75 (Odporna); Przygnębienie ×1,25; Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Przygotowanie Dzieła
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          3 |         +4 |      2 |    1 |
-
-##### Umiejętność: Szybka Ekspresja
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          3 |         +4 |      2 |    1 |
-
-##### Umiejętność: Wykończenie Dzieła
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          4 |         +3 |      3 |    1 |
-
-##### Umiejętność: Częściowa Korekta
-
-| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | obrona: kontra |          4 |         +4 |      2 |    1 |
-
-**Pasywki:**
-
-- **Intensywny Kolor Podstawowy - Bleu** — przed trafieniem, jeżeli cel nie miał [Zatonięcie], nakłada +3 Licznika [Zatonięcie] (1 raz na turę na wroga)
-- **Le Fauvisme - Masque de Chèvre-Hibou** — przy trafieniu Umiejętnością nakłada 1 [Rwana Barwa [Bleu]]
-- jeżeli ta jednostka ma [Pośpiech], nakłada o 1 więcej [Rwana Barwa [Bleu]]
-
-za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej turze (2 razy na turę)
-- **Żwawa Ekspresja** — jeżeli Szybkość tej jednostki jest większa od Szybkości celu, Moc Starcia +1
-- **Ostatnie Pociągnięcie Pędzla** — gdy ta jednostka ginie, nakłada 3 [Rwana Barwa [Bleu]] na 2 losowych wrogów
-- **Pozostałość Sztuki** — przy śmierci daje +2 Zasobów E.G.O najrzadziej posiadanego Atrybutu
-
-#### Spontaniczny Student Fowizmu Serdecznego Palca
+#### Dziki Student fowizmu Serdecznego Palca
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -6230,7 +6161,7 @@ za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej t
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                                     |
 | ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -6242,25 +6173,25 @@ za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej t
 
 *Opis:* Część
 
-##### Umiejętność: Przygotowanie Dzieła
+##### Umiejętność: Przygotowanie dzieła
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Szybka Ekspresja
+##### Umiejętność: Błyskawiczna ekspresja
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Wykończenie Dzieła
+##### Umiejętność: Ostatnie poprawki
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Częściowa Korekta
+##### Umiejętność: Częściowa poprawka
 
 | Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
@@ -6268,14 +6199,83 @@ za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej t
 
 **Pasywki:**
 
-- **Intensywny Kolor Podstawowy - Bleu** — przed trafieniem, jeżeli cel nie miał [Zatonięcie], nakłada +3 Licznika [Zatonięcie] (1 raz na turę na wroga)
-- **Le Fauvisme - Masque de Chèvre-Hibou** — przy trafieniu Umiejętnością nakłada 1 [Rwana Barwa [Bleu]]
+- **Intensywny kolor podstawowy - Bleu** — przed trafieniem, jeżeli cel nie miał [Zatonięcie], nakłada +3 Licznika [Zatonięcie] (1 raz na turę na wroga)
+- **Fowizm - Masque de Chèvre-Hibou** — przy trafieniu Umiejętnością nakłada 1 [Rwana Barwa [Bleu]]
 - jeżeli ta jednostka ma [Pośpiech], nakłada o 1 więcej [Rwana Barwa [Bleu]]
 
 za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej turze (2 razy na turę)
-- **Żwawa Ekspresja** — jeżeli Szybkość tej jednostki jest większa od Szybkości celu, Moc Starcia +1
-- **Ostatnie Pociągnięcie Pędzla** — gdy ta jednostka ginie, nakłada 3 [Rwana Barwa [Bleu]] na 2 losowych wrogów
-- **Pozostałość Sztuki** — przy śmierci daje +2 Zasobów E.G.O najrzadziej posiadanego Atrybutu
+- **Żwawa ekspresja** — jeżeli Szybkość tej jednostki jest większa od Szybkości celu, Moc Starcia +1
+- **Ostatnie pociągnięcie pędzla** — gdy ta jednostka ginie, nakłada 3 [Rwana Barwa [Bleu]] na 2 losowych wrogów
+- **Ślad sztuki** — przy śmierci daje +2 Zasobów E.G.O najrzadziej posiadanego Atrybutu
+
+#### Spontaniczny Student fowizmu Serdecznego Palca
+
+*Wystąpienia: ×0 (poz. —).*
+
+| Parametr     | Wartość                                        |
+| ------------ | ---------------------------------------------- |
+| Poziom       | 60                                             |
+| HP           | 88 (+3,04 za poziom)                           |
+| Sloty akcji  | start: 1 · maks. 1                             |
+| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki   | Gasnące Natchnienie                            |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
+
+**Efekt Niskiego Morale:** - Jeśli atakowany cel ma Rozszarpaną Barwę, zadawane obrażenia +10%
+- Zyskaj 1 [Wrażliwość]
+**Efekt Paniki:** - Jeśli atakowany cel ma Rozszarpaną Barwę, zadawane obrażenia +20%
+- Zyskaj 2 [Wrażliwość]
+
+*Opis:* Fowistyczny Student
+
+**Części (anatomia):**
+
+##### Tułów
+
+| Parametr          | Wartość                                                                                                                                     |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                           |
+| HP                | 88 (+3,04 za poziom)                                                                                                                        |
+| Szybkość          | 2–4                                                                                                                                         |
+| Progi przełamania | 70% / 0%                                                                                                                                    |
+| Odporności        | Obuch ×1,25; Żądza ×1,25; Lenistwo ×0,75 (Odporna); Przygnębienie ×1,25; Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+
+*Opis:* Część
+
+##### Umiejętność: Przygotowanie dzieła
+
+| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Cięcie |          3 |         +4 |      2 |    1 |
+
+##### Umiejętność: Błyskawiczna ekspresja
+
+| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Cięcie |          3 |         +4 |      2 |    1 |
+
+##### Umiejętność: Ostatnie poprawki
+
+| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Pycha  | Cięcie |          4 |         +3 |      3 |    1 |
+
+##### Umiejętność: Częściowa poprawka
+
+| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | obrona: kontra |          4 |         +4 |      2 |    1 |
+
+**Pasywki:**
+
+- **Intensywny kolor podstawowy - Bleu** — przed trafieniem, jeżeli cel nie miał [Zatonięcie], nakłada +3 Licznika [Zatonięcie] (1 raz na turę na wroga)
+- **Fowizm - Masque de Chèvre-Hibou** — przy trafieniu Umiejętnością nakłada 1 [Rwana Barwa [Bleu]]
+- jeżeli ta jednostka ma [Pośpiech], nakłada o 1 więcej [Rwana Barwa [Bleu]]
+
+za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej turze (2 razy na turę)
+- **Żwawa ekspresja** — jeżeli Szybkość tej jednostki jest większa od Szybkości celu, Moc Starcia +1
+- **Ostatnie pociągnięcie pędzla** — gdy ta jednostka ginie, nakłada 3 [Rwana Barwa [Bleu]] na 2 losowych wrogów
+- **Ślad sztuki** — przy śmierci daje +2 Zasobów E.G.O najrzadziej posiadanego Atrybutu
 
 ## Część: Część `walpu6`
 
@@ -6296,7 +6296,7 @@ za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej t
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                     |
 | ----------------- | ------------------------------------------- |
@@ -6308,37 +6308,37 @@ za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej t
 
 *Opis:* Część
 
-##### Umiejętność: Kaskada Rozpaczy
+##### Umiejętność: Nawałnica rozpaczy
 
 | Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Kłucie |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Ostre Łzy
+##### Umiejętność: Ostre łzy
 
 | Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Kłucie |          4 |         +4 |      3 |    1 |
 
-##### Umiejętność: Płynące Łzy Rozpaczy
+##### Umiejętność: Rzeka łez rozpaczy
 
 | Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Kłucie |          4 |         +3 |      5 |    1 |
 
-##### Umiejętność: Dzielony Smutek, Stępiały
+##### Umiejętność: Dzielony smutek tępieje
 
 | Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Kłucie |          5 |        +11 |      1 |    1 |
 
-##### Umiejętność: Gwałtowna Kaskada Pustej Rozpaczy
+##### Umiejętność: Gwałtowna nawałnica pustej rozpaczy
 
 | Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Kłucie |          6 |        +10 |      1 |   10 |
 
-##### Umiejętność: Arkan: Łza i Przebicie
+##### Umiejętność: Arcana: Tear and Pierce
 
 | Poz. | Grzech        | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | -------------- | ---------: | ---------: | -----: | ---: |
@@ -6348,14 +6348,14 @@ za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej t
 
 - **Rycerz Rozpaczy** — otrzymuje -50% obrażeń z [Podpalenie], [Krwawienie], [Wstrząs], [Rozdarcie] i [Zatonięcie] (zaokrąglone w dół)
 jeżeli trafi zniszczonym [Moneta Niezniszczalna], nie aktywuje efektu [Zatonięcie] celu (nie zużywa też Licznika)
-- **Rzeka Bezsilnych Łez** — na początku tury, jeżeli żaden z mieczy na polu nie ma [Bezsilne Łzy], nakłada [Bezsilne Łzy] na 1 losowy miecz (1 raz na turę; nie aktywuje się, jeżeli jakiś miecz ma [Bezsilne Łzy])
-- **Dzielony Smutek** — przy pierwszym Przełamaniu dochodzi do siebie z Przełamania w następnej turze, po czym co turę zyskuje 10 [Ochrona] i 500 Tarczy
+- **Rzeka bezradnych łez** — na początku tury, jeżeli żaden z mieczy na polu nie ma [Bezsilne Łzy], nakłada [Bezsilne Łzy] na 1 losowy miecz (1 raz na turę; nie aktywuje się, jeżeli jakiś miecz ma [Bezsilne Łzy])
+- **Dzielony smutek** — przy pierwszym Przełamaniu dochodzi do siebie z Przełamania w następnej turze, po czym co turę zyskuje 10 [Ochrona] i 500 Tarczy
 w następnej turze przyzywa Miecz Łamiący Serce, Miecz Rozdzierający Serce i Miecz Przeszywający Serce
-- **Wysłużony Rycerz** — za każdym razem, gdy miecz wbije się w tę jednostkę, zyskuje 1 [Pokruszona Duma], a zyskiwane co turę [Ochrona] maleje o 3, a zyskiwane co turę HP Tarczy maleje o 100
+- **Wysłużony rycerz** — za każdym razem, gdy miecz wbije się w tę jednostkę, zyskuje 1 [Pokruszona Duma], a zyskiwane co turę [Ochrona] maleje o 3, a zyskiwane co turę HP Tarczy maleje o 100
 przy 3 [Pokruszona Duma] jednostka przestaje zyskiwać [Ochrona] i Tarczę co turę, a zamiast tego zostaje Przełamana w następnej turze i zyskuje [Zwietczały Rycerz]
-- **Pusta Duma** — na koniec tury po pierwszym Przełamaniu, jeżeli jakiś Grzesznik ma 5+ [Zimne, Czarne Łzy], używa w następnej turze Umiejętności obszarowej
+- **Marna duma** — na koniec tury po pierwszym Przełamaniu, jeżeli jakiś Grzesznik ma 5+ [Zimne, Czarne Łzy], używa w następnej turze Umiejętności obszarowej
 na koniec tury po pierwszym Przełamaniu, jeżeli wszyscy Grzesznicy mają [Zimne, Czarne Łzy], zyskuje w następnej turze [Błogosławieństwo Rozpaczy]
-- **Ostatnia Sprawiedliwość** — gdy ta jednostka zostanie trafiona ARCANA SLAVE mając [Zwietczały Rycerz] i mniej niż 600 HP: nie traci HP poniżej 5%, a na koniec tury unicestwia się
+- **Ostatnia sprawiedliwość** — gdy ta jednostka zostanie trafiona ARCANA SLAVE mając [Zwietczały Rycerz] i mniej niż 600 HP: nie traci HP poniżej 5%, a na koniec tury unicestwia się
 
 #### Miecz Zapomnianego Rycerza
 
@@ -6372,7 +6372,7 @@ na koniec tury po pierwszym Przełamaniu, jeżeli wszyscy Grzesznicy mają [Zimn
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr   | Wartość                                                                                                                                                        |
 | ---------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -6383,19 +6383,19 @@ na koniec tury po pierwszym Przełamaniu, jeżeli wszyscy Grzesznicy mają [Zimn
 
 *Opis:* Część
 
-##### Umiejętność: Wyblakła Wiara
+##### Umiejętność: Wyblakła wiara
 
 | Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Cięcie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Zwietrzała Duma
+##### Umiejętność: Wytarta duma
 
 | Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Kłucie |          4 |         +4 |      2 |    1 |
 
-##### Umiejętność: Nieskończona Rozpacz
+##### Umiejętność: Niekończąca się rozpacz
 
 | Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
@@ -6407,7 +6407,7 @@ na koniec tury po pierwszym Przełamaniu, jeżeli wszyscy Grzesznicy mają [Zimn
 | ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Cięcie |          5 |        +10 |      1 |    1 |
 
-##### Umiejętność: Klinga Przesiąknięta Żałobą
+##### Umiejętność: Miecz spowity żalem
 
 | Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -6415,13 +6415,13 @@ na koniec tury po pierwszym Przełamaniu, jeżeli wszyscy Grzesznicy mają [Zimn
 
 **Pasywki:**
 
-- **Miecz Przebijający Rozpacz** — jeżeli miecz z [Bezsilne Łzy] osiągnie 0 HP, wbija się w Rycerza Rozpaczy
+- **Miecz przebijający rozpacz** — jeżeli miecz z [Bezsilne Łzy] osiągnie 0 HP, wbija się w Rycerza Rozpaczy
 - **Miecz Zapomnianego Rycerza** — jeżeli trafi zniszczonym [Moneta Niezniszczalna], nie aktywuje efektu [Zatonięcie] celu
-- **Ostrze Wskazuje Wszystkich, Których Nie Zdołano Ochronić** — jeżeli jest wróg z [Inkantacja - Arcana Slave], priorytet: ta jednostka
-- **Wytchnienie** — HP tej jednostki nie spada poniżej 1, gdy nie ma [Bezsilne Łzy]
+- **Ostrze wskazuje wszystkich, których nie zdołałam ochronić** — jeżeli jest wróg z [Inkantacja - Arcana Slave], priorytet: ta jednostka
+- **Odpoczynek** — HP tej jednostki nie spada poniżej 1, gdy nie ma [Bezsilne Łzy]
 na koniec tury, jeżeli HP tej jednostki spadnie do 1, gdy nie ma [Bezsilne Łzy], przywraca HP do maksimum
 
-#### Miecz Łamiący Serce
+#### Miecz Kruszący Serca
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -6436,7 +6436,7 @@ na koniec tury, jeżeli HP tej jednostki spadnie do 1, gdy nie ma [Bezsilne Łzy
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr   | Wartość                                                                                                                                                                                            |
 | ---------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -6447,19 +6447,19 @@ na koniec tury, jeżeli HP tej jednostki spadnie do 1, gdy nie ma [Bezsilne Łzy
 
 *Opis:* Część
 
-##### Umiejętność: Wyblakła Wiara
+##### Umiejętność: Wyblakła wiara
 
 | Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Obuch |          4 |         +4 |      2 |    1 |
 
-##### Umiejętność: Zwietrzała Duma
+##### Umiejętność: Wytarta duma
 
 | Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Obuch |          4 |         +5 |      2 |    1 |
 
-##### Umiejętność: Nieskończona Rozpacz
+##### Umiejętność: Niekończąca się rozpacz
 
 | Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
@@ -6471,7 +6471,7 @@ na koniec tury, jeżeli HP tej jednostki spadnie do 1, gdy nie ma [Bezsilne Łzy
 | ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Obuch |          5 |        +10 |      1 |    1 |
 
-##### Umiejętność: Klinga Przesiąknięta Żałobą
+##### Umiejętność: Miecz spowity żalem
 
 | Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
@@ -6479,13 +6479,13 @@ na koniec tury, jeżeli HP tej jednostki spadnie do 1, gdy nie ma [Bezsilne Łzy
 
 **Pasywki:**
 
-- **Miecz Przebijający Rozpacz** — jeżeli miecz z [Bezsilne Łzy] osiągnie 0 HP, wbija się w Rycerza Rozpaczy, po czym w następnej turze przenosi swoją odporność „Zabójcza" na 1 inny losowy Miecz
+- **Miecz przebijający rozpacz** — jeżeli miecz z [Bezsilne Łzy] osiągnie 0 HP, wbija się w Rycerza Rozpaczy, po czym w następnej turze przenosi swoją odporność „Zabójcza" na 1 inny losowy Miecz
 - **Miecz Zapomnianego Rycerza** — jeżeli trafi zniszczonym [Moneta Niezniszczalna], nie aktywuje efektu [Zatonięcie] celu
-- **Ostrze Wskazuje Wszystkich, Których Nie Zdołano Ochronić** — jeżeli jest wróg z [Inkantacja - Arcana Slave], priorytet: ta jednostka
-- **Wytchnienie** — HP tej jednostki nie spada poniżej 1, gdy nie ma [Bezsilne Łzy]
+- **Ostrze wskazuje wszystkich, których nie zdołałam ochronić** — jeżeli jest wróg z [Inkantacja - Arcana Slave], priorytet: ta jednostka
+- **Odpoczynek** — HP tej jednostki nie spada poniżej 1, gdy nie ma [Bezsilne Łzy]
 na koniec tury, jeżeli HP tej jednostki spadnie do 1, gdy nie ma [Bezsilne Łzy], przywraca HP do maksimum
 
-#### Miecz Rozdzierający Serce
+#### Miecz Rozdzierający Serca
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -6500,7 +6500,7 @@ na koniec tury, jeżeli HP tej jednostki spadnie do 1, gdy nie ma [Bezsilne Łzy
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr   | Wartość                                                                                                                                                                                            |
 | ---------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -6511,19 +6511,19 @@ na koniec tury, jeżeli HP tej jednostki spadnie do 1, gdy nie ma [Bezsilne Łzy
 
 *Opis:* Część
 
-##### Umiejętność: Wyblakła Wiara
+##### Umiejętność: Wyblakła wiara
 
 | Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Cięcie |          4 |         +4 |      2 |    1 |
 
-##### Umiejętność: Zwietrzała Duma
+##### Umiejętność: Wytarta duma
 
 | Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Cięcie |          4 |         +5 |      2 |    1 |
 
-##### Umiejętność: Nieskończona Rozpacz
+##### Umiejętność: Niekończąca się rozpacz
 
 | Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -6535,7 +6535,7 @@ na koniec tury, jeżeli HP tej jednostki spadnie do 1, gdy nie ma [Bezsilne Łzy
 | ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Cięcie |          5 |        +10 |      1 |    1 |
 
-##### Umiejętność: Klinga Przesiąknięta Żałobą
+##### Umiejętność: Miecz spowity żalem
 
 | Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -6543,13 +6543,13 @@ na koniec tury, jeżeli HP tej jednostki spadnie do 1, gdy nie ma [Bezsilne Łzy
 
 **Pasywki:**
 
-- **Miecz Przebijający Rozpacz** — jeżeli miecz z [Bezsilne Łzy] osiągnie 0 HP, wbija się w Rycerza Rozpaczy, po czym w następnej turze przenosi swoją odporność „Zabójcza" na 1 inny losowy Miecz
+- **Miecz przebijający rozpacz** — jeżeli miecz z [Bezsilne Łzy] osiągnie 0 HP, wbija się w Rycerza Rozpaczy, po czym w następnej turze przenosi swoją odporność „Zabójcza" na 1 inny losowy Miecz
 - **Miecz Zapomnianego Rycerza** — jeżeli trafi zniszczonym [Moneta Niezniszczalna], nie aktywuje efektu [Zatonięcie] celu
-- **Ostrze Wskazuje Wszystkich, Których Nie Zdołano Ochronić** — jeżeli jest wróg z [Inkantacja - Arcana Slave], priorytet: ta jednostka
-- **Wytchnienie** — HP tej jednostki nie spada poniżej 1, gdy nie ma [Bezsilne Łzy]
+- **Ostrze wskazuje wszystkich, których nie zdołałam ochronić** — jeżeli jest wróg z [Inkantacja - Arcana Slave], priorytet: ta jednostka
+- **Odpoczynek** — HP tej jednostki nie spada poniżej 1, gdy nie ma [Bezsilne Łzy]
 na koniec tury, jeżeli HP tej jednostki spadnie do 1, gdy nie ma [Bezsilne Łzy], przywraca HP do maksimum
 
-#### Miecz Przeszywający Serce
+#### Miecz Przeszywający Serca
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -6564,7 +6564,7 @@ na koniec tury, jeżeli HP tej jednostki spadnie do 1, gdy nie ma [Bezsilne Łzy
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr   | Wartość                                                                                                                                                                                            |
 | ---------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -6575,19 +6575,19 @@ na koniec tury, jeżeli HP tej jednostki spadnie do 1, gdy nie ma [Bezsilne Łzy
 
 *Opis:* Część
 
-##### Umiejętność: Wyblakła Wiara
+##### Umiejętność: Wyblakła wiara
 
 | Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Kłucie |          4 |         +4 |      2 |    1 |
 
-##### Umiejętność: Zwietrzała Duma
+##### Umiejętność: Wytarta duma
 
 | Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Kłucie |          4 |         +5 |      2 |    1 |
 
-##### Umiejętność: Nieskończona Rozpacz
+##### Umiejętność: Niekończąca się rozpacz
 
 | Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -6599,7 +6599,7 @@ na koniec tury, jeżeli HP tej jednostki spadnie do 1, gdy nie ma [Bezsilne Łzy
 | ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Kłucie |          5 |        +10 |      1 |    1 |
 
-##### Umiejętność: Klinga Przesiąknięta Żałobą
+##### Umiejętność: Miecz spowity żalem
 
 | Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -6607,17 +6607,17 @@ na koniec tury, jeżeli HP tej jednostki spadnie do 1, gdy nie ma [Bezsilne Łzy
 
 **Pasywki:**
 
-- **Miecz Przebijający Rozpacz** — jeżeli miecz z [Bezsilne Łzy] osiągnie 0 HP, wbija się w Rycerza Rozpaczy, po czym w następnej turze przenosi swoją odporność „Zabójcza" na 1 inny losowy Miecz
+- **Miecz przebijający rozpacz** — jeżeli miecz z [Bezsilne Łzy] osiągnie 0 HP, wbija się w Rycerza Rozpaczy, po czym w następnej turze przenosi swoją odporność „Zabójcza" na 1 inny losowy Miecz
 - **Miecz Zapomnianego Rycerza** — jeżeli trafi zniszczonym [Moneta Niezniszczalna], nie aktywuje efektu [Zatonięcie] celu
-- **Ostrze Wskazuje Wszystkich, Których Nie Zdołano Ochronić** — jeżeli jest wróg z [Inkantacja - Arcana Slave], priorytet: ta jednostka
-- **Wytchnienie** — HP tej jednostki nie spada poniżej 1, gdy nie ma [Bezsilne Łzy]
+- **Ostrze wskazuje wszystkich, których nie zdołałam ochronić** — jeżeli jest wróg z [Inkantacja - Arcana Slave], priorytet: ta jednostka
+- **Odpoczynek** — HP tej jednostki nie spada poniżej 1, gdy nie ma [Bezsilne Łzy]
 na koniec tury, jeżeli HP tej jednostki spadnie do 1, gdy nie ma [Bezsilne Łzy], przywraca HP do maksimum
 
 ## Część: Część `walpu8`
 
 ## Pula Część `walpu8` — jednostki bez przypisanego etapu
 
-#### BongBong [Pomarańczowy]
+#### Bąbąbek [pomarańczowy]
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -6632,7 +6632,7 @@ na koniec tury, jeżeli HP tej jednostki spadnie do 1, gdy nie ma [Bezsilne Łzy
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                                                      |
 | ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------ |
@@ -6644,25 +6644,25 @@ na koniec tury, jeżeli HP tej jednostki spadnie do 1, gdy nie ma [Bezsilne Łzy
 
 *Opis:* Korpus BongBong [Pomarańczowy]
 
-##### Umiejętność: Natarcie (×2)
+##### Umiejętność: Doskok (×2)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |          4 |         +6 |      1 |    1 |
 
-##### Umiejętność: Gryzące Pożeranie (×2)
+##### Umiejętność: Pochrupywanie (×2)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |          4 |         +4 |      2 |    1 |
 
-##### Umiejętność: Uzupełnienie Pomarańczowych Bąbli
+##### Umiejętność: Uzupełnienie bąbelków o smaku pomarańczy
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Nutka Bąbelkowego Smaku
+##### Umiejętność: Szczypta bąbelkowego smaku
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -6670,15 +6670,15 @@ na koniec tury, jeżeli HP tej jednostki spadnie do 1, gdy nie ma [Bezsilne Łzy
 
 **Pasywki:**
 
-- **Wędrująca Próba** — przy pojawieniu się zyskuje 1~3 [Przygotowanie do Wędrówki Stada]
+- **Błądząca próba** — przy pojawieniu się zyskuje 1~3 [Przygotowanie do Wędrówki Stada]
 na początku tury, przy 0 [Przygotowanie do Wędrówki Stada], używa Umiejętności „Wędrówka Stada"
 (jeżeli jednostka jest Przełamana, dochodzi do siebie z Przełamania przy aktywacji tego efektu)
 
 jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
-- **Skrojone pod Podniebienie** — przy trafieniu atakiem w Typ obrażeń, wobec którego cel jest „Słaba" lub „Zabójcza" (Odporność > 1), nakłada 1 [Spętanie] w następnej turze (1 raz na Umiejętność)
-- **Sekret Smaku** — nakłada 1 [Pomarańczowy BongBong] na cel, który pokonał tę jednostkę
+- **Strzał w gust** — przy trafieniu atakiem w Typ obrażeń, wobec którego cel jest „Słaba" lub „Zabójcza" (Odporność > 1), nakłada 1 [Spętanie] w następnej turze (1 raz na Umiejętność)
+- **Sekret smaku** — nakłada 1 [Pomarańczowy BongBong] na cel, który pokonał tę jednostkę
 
-#### BongBong [Pomarańczowy]
+#### Bąbąbek [pomarańczowy]
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -6693,7 +6693,7 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                                                      |
 | ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------ |
@@ -6705,25 +6705,25 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 
 *Opis:* Korpus BongBong [Pomarańczowy]
 
-##### Umiejętność: Natarcie (×2)
+##### Umiejętność: Doskok (×2)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |          4 |         +6 |      1 |    1 |
 
-##### Umiejętność: Gryzące Pożeranie (×2)
+##### Umiejętność: Pochrupywanie (×2)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |          4 |         +4 |      2 |    1 |
 
-##### Umiejętność: Uzupełnienie Pomarańczowych Bąbli
+##### Umiejętność: Uzupełnienie bąbelków o smaku pomarańczy
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Nutka Bąbelkowego Smaku
+##### Umiejętność: Szczypta bąbelkowego smaku
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -6731,15 +6731,15 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 
 **Pasywki:**
 
-- **Wędrująca Próba** — przy pojawieniu się zyskuje 1~3 [Przygotowanie do Wędrówki Stada]
+- **Błądząca próba** — przy pojawieniu się zyskuje 1~3 [Przygotowanie do Wędrówki Stada]
 na początku tury, przy 0 [Przygotowanie do Wędrówki Stada], używa Umiejętności „Wędrówka Stada"
 (jeżeli jednostka jest Przełamana, dochodzi do siebie z Przełamania przy aktywacji tego efektu)
 
 jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
-- **Skrojone pod Podniebienie** — przy trafieniu atakiem w Typ obrażeń, wobec którego cel jest „Słaba" lub „Zabójcza" (Odporność > 1), nakłada 1 [Spętanie] w następnej turze (1 raz na Umiejętność)
-- **Sekret Smaku** — nakłada 1 [Pomarańczowy BongBong] na cel, który pokonał tę jednostkę
+- **Strzał w gust** — przy trafieniu atakiem w Typ obrażeń, wobec którego cel jest „Słaba" lub „Zabójcza" (Odporność > 1), nakłada 1 [Spętanie] w następnej turze (1 raz na Umiejętność)
+- **Sekret smaku** — nakłada 1 [Pomarańczowy BongBong] na cel, który pokonał tę jednostkę
 
-#### BongBong [Pomarańczowy]
+#### Bąbąbek [pomarańczowy]
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -6754,7 +6754,7 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                                                      |
 | ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------ |
@@ -6766,25 +6766,25 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 
 *Opis:* Korpus BongBong [Pomarańczowy]
 
-##### Umiejętność: Natarcie (×2)
+##### Umiejętność: Doskok (×2)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |          4 |         +6 |      1 |    1 |
 
-##### Umiejętność: Gryzące Pożeranie (×2)
+##### Umiejętność: Pochrupywanie (×2)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |          4 |         +4 |      2 |    1 |
 
-##### Umiejętność: Uzupełnienie Pomarańczowych Bąbli
+##### Umiejętność: Uzupełnienie bąbelków o smaku pomarańczy
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Nutka Bąbelkowego Smaku
+##### Umiejętność: Szczypta bąbelkowego smaku
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -6792,15 +6792,15 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 
 **Pasywki:**
 
-- **Wędrująca Próba** — przy pojawieniu się zyskuje 1~3 [Przygotowanie do Wędrówki Stada]
+- **Błądząca próba** — przy pojawieniu się zyskuje 1~3 [Przygotowanie do Wędrówki Stada]
 na początku tury, przy 0 [Przygotowanie do Wędrówki Stada], używa Umiejętności „Wędrówka Stada"
 (jeżeli jednostka jest Przełamana, dochodzi do siebie z Przełamania przy aktywacji tego efektu)
 
 jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
-- **Skrojone pod Podniebienie** — przy trafieniu atakiem w Typ obrażeń, wobec którego cel jest „Słaba" lub „Zabójcza" (Odporność > 1), nakłada 1 [Spętanie] w następnej turze (1 raz na Umiejętność)
-- **Sekret Smaku** — nakłada 1 [Pomarańczowy BongBong] na cel, który pokonał tę jednostkę
+- **Strzał w gust** — przy trafieniu atakiem w Typ obrażeń, wobec którego cel jest „Słaba" lub „Zabójcza" (Odporność > 1), nakłada 1 [Spętanie] w następnej turze (1 raz na Umiejętność)
+- **Sekret smaku** — nakłada 1 [Pomarańczowy BongBong] na cel, który pokonał tę jednostkę
 
-#### BunBun [Wyciskarka Soku - Pomarańczowa]
+#### Bąbąbek [wyciskarka - pomarańcza]
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -6815,7 +6815,7 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                                                                             |
 | ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -6827,25 +6827,25 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 
 *Opis:* Korpus BunBun [Wyciskarka Soku - Pomarańczowa]
 
-##### Umiejętność: Chrupanie z Połykaniem
+##### Umiejętność: Przeżuwanie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |          7 |         +7 |      1 |    1 |
 
-##### Umiejętność: Napełnianie Średniego Pomarańczowego Bąbla
+##### Umiejętność: Napełnianie średniego bąbla pomarańczowego
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |          7 |         +4 |      2 |    1 |
 
-##### Umiejętność: Bardziej Gęste i Więcej
+##### Umiejętność: Mocniej i więcej
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |          7 |         +3 |      3 |    1 |
 
-##### Umiejętność: Pożywienie na Rozród BongBong
+##### Umiejętność: Pożeranie karmy dla rozmnażania Bąbąbków
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -6853,26 +6853,26 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 
 **Pasywki:**
 
-- **Wędrująca Próba** — na początku walki zyskuje 3 [Przygotowanie do Wędrówki Stada]
+- **Błądząca próba** — na początku walki zyskuje 3 [Przygotowanie do Wędrówki Stada]
 na początku tury, przy 0 [Przygotowanie do Wędrówki Stada], używa Umiejętności „Wędrówka Stada"
 (jeżeli jednostka jest Przełamana, dochodzi do siebie z Przełamania przy aktywacji tego efektu)
 
 jeżeli na polu bitwy nie pozostał żaden „BongBong" poza „BongBongami przywołanymi przez tę jednostkę", efekty Umiejętności „Wędrówka Stada" nie aktywują się, a jednostka zyskuje 3 [Przygotowanie do Wędrówki Stada] w następnej turze
-- **Trwająca Próba** — gdy po wycofaniu tej jednostki upłyną 4 tury, „ta jednostka" i wszystkie „BongBongi przywołane przez tę jednostkę" wracają na pole bitwy w liczbie dostępnych slotów. Następnie zyskuje 3 [Przygotowanie do Wędrówki Stada]
+- **Nieustająca próba** — gdy po wycofaniu tej jednostki upłyną 4 tury, „ta jednostka" i wszystkie „BongBongi przywołane przez tę jednostkę" wracają na pole bitwy w liczbie dostępnych slotów. Następnie zyskuje 3 [Przygotowanie do Wędrówki Stada]
 
 jeżeli przy próbie powrotu wszystkie sloty bojowe są zajęte, wycofuje 1 losową jednostkę BongBong i wraca na pole bitwy.
-- **Krucha Pomarańczowa Bańka** — przy otrzymaniu trafienia atakiem bez kontr, otrzymuje +100% obrażeń
+- **Kruchy pomarańczowy bąbel** — przy otrzymaniu trafienia atakiem bez kontr, otrzymuje +100% obrażeń
 podczas Starcia z **Umiejętnościami zużywającymi amunicję** Moc Starcia -3, a wszystkie monety jej Umiejętności ataku zmieniają się w zwykłe monety.
-- **Produkcja Żywności** — przy pokonaniu wroga przywołuje 1 BongBong
+- **Produkcja żywności** — przy pokonaniu wroga przywołuje 1 BongBong
 na koniec tury, przy 0 [Przygotowanie do Wędrówki Stada], przywołuje w następnej turze maksymalną liczbę BongBongów
 
 ## Część: Część `t-battle`
 
 ### Etap 60003
 
-- **Fala 1:** Sprzątacz Miasta A ×2 (poz. 65); Sprzątacz Miasta B ×2 (poz. 65); Sprzątacz Miasta B ×1 (poz. 65); Sprzątacz Miasta A ×1 (poz. 65); Sprzątacz Miasta A ×1 (poz. 65) (wsparcie); Sprzątacz Miasta B ×1 (poz. 65) (wsparcie); Sprzątacz Miasta B ×1 (poz. 65) (wsparcie); Sprzątacz Miasta A ×1 (poz. 65) (wsparcie)
+- **Fala 1:** Zamiatacz Miasta A ×2 (poz. 65); Zamiatacz Miasta B ×2 (poz. 65); Zamiatacz Miasta B ×1 (poz. 65); Zamiatacz Miasta A ×1 (poz. 65); Zamiatacz Miasta A ×1 (poz. 65) (wsparcie); Zamiatacz Miasta B ×1 (poz. 65) (wsparcie); Zamiatacz Miasta B ×1 (poz. 65) (wsparcie); Zamiatacz Miasta A ×1 (poz. 65) (wsparcie)
 
-#### Sprzątacz Miasta A
+#### Zamiatacz Miasta A
 
 *Wystąpienia w tej części: ×5 w 1 spotkaniu (poz. 65) · też jako wsparcie.*
 
@@ -6892,7 +6892,7 @@ na koniec tury, przy 0 [Przygotowanie do Wędrówki Stada], przywołuje w nastę
 
 *Opis:* Główne Ciało
 
-##### Umiejętność: Wydobycie Paliwa (×3)
+##### Umiejętność: Wysysanie paliwa (×3)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -6918,7 +6918,7 @@ na koniec tury, przy 0 [Przygotowanie do Wędrówki Stada], przywołuje w nastę
 
 **Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
 
-#### Sprzątacz Miasta B
+#### Zamiatacz Miasta B
 
 *Wystąpienia w tej części: ×5 w 1 spotkaniu (poz. 65) · też jako wsparcie.*
 
@@ -6938,7 +6938,7 @@ na koniec tury, przy 0 [Przygotowanie do Wędrówki Stada], przywołuje w nastę
 
 *Opis:* Główne Ciało
 
-##### Umiejętność: Wydobycie Paliwa (×3)
+##### Umiejętność: Wysysanie paliwa (×3)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -6972,9 +6972,9 @@ na koniec tury, przy 0 [Przygotowanie do Wędrówki Stada], przywołuje w nastę
 
 ### Etap 60004
 
-- **Fala 1:** Pies Stróżujący Zaułków ×1 (poz. 65); Czteronogi ×4 (poz. 65)
+- **Fala 1:** Zaułkowy Pies Stróżujący ×1 (poz. 65); Czworonóg ×4 (poz. 65)
 
-#### Pies Stróżujący Zaułków
+#### Zaułkowy Pies Stróżujący
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 65).*
 
@@ -7035,31 +7035,31 @@ na koniec tury, przy 0 [Przygotowanie do Wędrówki Stada], przywołuje w nastę
 
 *Opis:* Część
 
-##### Umiejętność: Clawing
+##### Umiejętność: Drapnięcie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          3 |        +10 |      1 |    1 |
 
-##### Umiejętność: Stałe Napięcie
+##### Umiejętność: Stałe napięcie
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Obuch |          4 |         +9 |      1 |    1 |
 
-##### Umiejętność: Wyj
+##### Umiejętność: Howling
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Kłucie |         10 |         +8 |      1 |    2 |
 
-##### Umiejętność: Zelektryfikowany Wyj
+##### Umiejętność: Elektryczny Howling
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Kłucie |         14 |         +8 |      1 |    4 |
 
-##### Umiejętność: Wyj
+##### Umiejętność: Howling
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -7095,7 +7095,7 @@ za każdym razem, gdy Słup Telegraficzny zostanie trafiony atakiem, traci 1 [Pi
 - **Rozpadające się Odłamki** — gdy Słup Telegraficzny zostaje Przełamany lub zniszczony, [Piorun] spada do 0;
 wszystkie Umiejętności ataku Psa Stróżującego Zaułków zostają w tej turze anulowane
 
-#### Czteronogi
+#### Czworonóg
 
 *Wystąpienia w tej części: ×4 w 1 spotkaniu (poz. 65).*
 
@@ -7113,7 +7113,7 @@ wszystkie Umiejętności ataku Psa Stróżującego Zaułków zostają w tej turz
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                         |
 | ----------------- | ----------------------------------------------------------------------------------------------- |
@@ -7151,15 +7151,15 @@ wszystkie Umiejętności ataku Psa Stróżującego Zaułków zostają w tej turz
 
 **Pasywki:**
 
-- **Le Noir: Tkanina** — Na początku etapu: zyskuje 3 [Le Noir: Tkanina Czesankowa]
+- **Le Noir: tkanina** — Na początku etapu: zyskuje 3 [Le Noir: Tkanina Czesankowa]
 
 Początek tury: zyskuje Tarczę równą (Stosy [Le Noir: Tkanina Czesankowa])% Maks. HP tej jednostki (chyba że jest Przełamana)
 
 ### Etap 60007
 
-- **Fala 1:** Elegancki Worek Krwi ×4 (poz. 58); Przystrojony Worek Krwi ×4 (poz. 58); Elegancki Worek Krwi ×2 (poz. 58) (wsparcie); Przystrojony Worek Krwi ×2 (poz. 58) (wsparcie)
+- **Fala 1:** Wystrojony Bukłak Krwi ×4 (poz. 58); Przyozdobiony Bukłak Krwi ×4 (poz. 58); Wystrojony Bukłak Krwi ×2 (poz. 58) (wsparcie); Przyozdobiony Bukłak Krwi ×2 (poz. 58) (wsparcie)
 
-#### Elegancki Worek Krwi
+#### Wystrojony Bukłak Krwi
 
 *Wystąpienia w tej części: ×15 w 4 spotkaniach (poz. 50, 58, 100) · też jako wsparcie.*
 
@@ -7179,19 +7179,19 @@ Początek tury: zyskuje Tarczę równą (Stosy [Le Noir: Tkanina Czesankowa])% M
 
 *Opis:* jednostka
 
-##### Umiejętność: Dźgnięcie z Twardej Krwi
+##### Umiejętność: Pchnięcie Twardej Krwi
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Kłucie |          4 |         +7 |      1 |    1 |
 
-##### Umiejętność: Cięcie z Twardej Krwi
+##### Umiejętność: Cięcie Twardej Krwi
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Cięcie |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Wzmocnione Cięcie z Twardej Krwi
+##### Umiejętność: Wzmocnione cięcie Twardej Krwi
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -7205,16 +7205,16 @@ Początek tury: zyskuje Tarczę równą (Stosy [Le Noir: Tkanina Czesankowa])% M
 
 **Pasywki:**
 
-- **Wysysanie Krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Twardnienie Krwi** — po zakończeniu Ataku: jeżeli cel ma 8+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
-- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
+- **Wysysanie krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
+- **Krzepnięcie krwi** — po zakończeniu Ataku: jeżeli cel ma 8+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
+- **Pragnienie krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Zakrwawione Ostrza Nożyc** — przy 1+ [Zakrwawione Ostrza Nożyc], ostrza nożyc są wzmocnione.
-- **Worek Krwi** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
+- **Krwawe ostrza nożyc** — przy 1+ [Zakrwawione Ostrza Nożyc], ostrza nożyc są wzmocnione.
+- **Bukłak Krwi** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
 zyskuje 1 [Skrzepnięta Krew] za każdym razem, gdy traci 20% HP.
 jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy śmierci zwiększa [Krwawa Uczta] o 30
 
-#### Przystrojony Worek Krwi
+#### Przyozdobiony Bukłak Krwi
 
 *Wystąpienia w tej części: ×15 w 4 spotkaniach (poz. 50, 58, 100) · też jako wsparcie.*
 
@@ -7234,19 +7234,19 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 *Opis:* jednostka
 
-##### Umiejętność: Klin z Twardej Krwi
+##### Umiejętność: Klin Twardej Krwi
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Kłucie |          4 |         +7 |      1 |    1 |
 
-##### Umiejętność: Rąbnięcie z Twardej Krwi
+##### Umiejętność: Rozpłatanie Twardej Krwi
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Cięcie |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Wzmocnione Rąbnięcie z Twardej Krwi
+##### Umiejętność: Wzmocnione rozpłatanie Twardej Krwi
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -7260,20 +7260,20 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 **Pasywki:**
 
-- **Wysysanie Krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Twardnienie Krwi** — po zakończeniu Ataku: jeżeli cel ma 8+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
-- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
+- **Wysysanie krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
+- **Krzepnięcie krwi** — po zakończeniu Ataku: jeżeli cel ma 8+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
+- **Pragnienie krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Zakrwawione Ostrza Nożyc** — przy 1+ [Zakrwawione Ostrza Nożyc], ostrza nożyc są wzmocnione.
-- **Worek Krwi** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
+- **Krwawe ostrza nożyc** — przy 1+ [Zakrwawione Ostrza Nożyc], ostrza nożyc są wzmocnione.
+- **Bukłak Krwi** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
 zyskuje 1 [Skrzepnięta Krew] za każdym razem, gdy traci 20% HP.
 jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy śmierci zwiększa [Krwawa Uczta] o 30
 
 ### Etap 60008
 
-- **Fala 1:** Worek Krwi z Bolesnej Parady ×4 (poz. 58); Worek Krwi z Tylnej Parady ×4 (poz. 58); Worek Krwi z Bolesnej Parady ×2 (poz. 58) (wsparcie); Worek Krwi z Tylnej Parady ×2 (poz. 58) (wsparcie)
+- **Fala 1:** Bukłak Krwi z Bolesnego Pochodu ×4 (poz. 58); Bukłak Krwi z Ogona Pochodu ×4 (poz. 58); Bukłak Krwi z Bolesnego Pochodu ×2 (poz. 58) (wsparcie); Bukłak Krwi z Ogona Pochodu ×2 (poz. 58) (wsparcie)
 
-#### Worek Krwi z Bolesnej Parady
+#### Bukłak Krwi z Bolesnego Pochodu
 
 *Wystąpienia w tej części: ×6 w 1 spotkaniu (poz. 58) · też jako wsparcie.*
 
@@ -7293,13 +7293,13 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 *Opis:* jednostka
 
-##### Umiejętność: Cięcie w Dół z Twardej Krwi
+##### Umiejętność: Cięcie w dół Twardej Krwi
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Cięcie |          4 |         +6 |      1 |    1 |
 
-##### Umiejętność: Struganie z Twardej Krwi
+##### Umiejętność: Strugnięcie Twardej Krwi
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -7313,21 +7313,21 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 **Pasywki:**
 
-- **Świąteczne Dźwięki** — zyskuje 1 [Gorączka Święta] za każdym razem, gdy efekty Umiejętności nakładają na jednostkę pozytywny Efekt (1 raz na typ Efektu)
+- **Odgłosy festynu** — zyskuje 1 [Gorączka Święta] za każdym razem, gdy efekty Umiejętności nakładają na jednostkę pozytywny Efekt (1 raz na typ Efektu)
 
 Początek tury: zyskuje [Gorączka Święta] równe liczbie innych sojuszników (maks. 3)
 Koniec tury: traci [Gorączka Święta] równe liczbie sojuszników poległych w tej turze
 
 Koniec tury: przy 8+ [Gorączka Święta] używa w następnej turze potężnej Umiejętności
-- **Wysysanie Krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Twardnienie Krwi** — po zakończeniu Ataku: jeżeli cel ma 8+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
-- **Pragnienie Krwi** — priorytet: cele z [Krwawienie]
+- **Wysysanie krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
+- **Krzepnięcie krwi** — po zakończeniu Ataku: jeżeli cel ma 8+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
+- **Pragnienie krwi** — priorytet: cele z [Krwawienie]
 Koniec tury: jeżeli nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Worek Krwi** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
+- **Bukłak Krwi** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
 zyskuje 1 [Skrzepnięta Krew] i 2 [Kwitnące Ciernie] za każdym razem, gdy traci 20% HP.
 jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy śmierci zwiększa [Krwawa Uczta] o 30
 
-#### Worek Krwi z Tylnej Parady
+#### Bukłak Krwi z Ogona Pochodu
 
 *Wystąpienia w tej części: ×6 w 1 spotkaniu (poz. 58) · też jako wsparcie.*
 
@@ -7347,13 +7347,13 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 *Opis:* jednostka
 
-##### Umiejętność: Wymach z Twardej Krwi
+##### Umiejętność: Zamach Twardej Krwi
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Cięcie |          4 |         +6 |      1 |    1 |
 
-##### Umiejętność: Dzikie Dźganie z Twardej Krwi
+##### Umiejętność: Dzikie dźgnięcia Twardej Krwi
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -7367,25 +7367,25 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 **Pasywki:**
 
-- **Świąteczne Dźwięki** — zyskuje 1 [Gorączka Święta] za każdym razem, gdy efekty Umiejętności nakładają na jednostkę pozytywny Efekt (1 raz na typ Efektu)
+- **Odgłosy festynu** — zyskuje 1 [Gorączka Święta] za każdym razem, gdy efekty Umiejętności nakładają na jednostkę pozytywny Efekt (1 raz na typ Efektu)
 
 Początek tury: zyskuje [Gorączka Święta] równe liczbie innych sojuszników (maks. 3)
 Koniec tury: traci [Gorączka Święta] równe liczbie sojuszników poległych w tej turze
 
 Koniec tury: przy 8+ [Gorączka Święta] używa w następnej turze potężnej Umiejętności
-- **Wysysanie Krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Twardnienie Krwi** — po zakończeniu Ataku: jeżeli cel ma 8+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
-- **Pragnienie Krwi** — priorytet: cele z [Krwawienie]
+- **Wysysanie krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
+- **Krzepnięcie krwi** — po zakończeniu Ataku: jeżeli cel ma 8+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
+- **Pragnienie krwi** — priorytet: cele z [Krwawienie]
 Koniec tury: jeżeli nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Worek Krwi** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
+- **Bukłak Krwi** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
 zyskuje 1 [Skrzepnięta Krew] i 2 [Kwitnące Ciernie] za każdym razem, gdy traci 20% HP.
 jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy śmierci zwiększa [Krwawa Uczta] o 30
 
 ### Etap 60009
 
-- **Fala 1:** Upiorny Worek Krwi ×4 (poz. 58); Upiorny Worek Krwi ×4 (poz. 58); Upiorny Worek Krwi ×2 (poz. 58) (wsparcie); Upiorny Worek Krwi ×2 (poz. 58) (wsparcie)
+- **Fala 1:** Upiorny Bukłak Krwi ×4 (poz. 58); Upiorny Bukłak Krwi ×4 (poz. 58); Upiorny Bukłak Krwi ×2 (poz. 58) (wsparcie); Upiorny Bukłak Krwi ×2 (poz. 58) (wsparcie)
 
-#### Upiorny Worek Krwi
+#### Upiorny Bukłak Krwi
 
 *Wystąpienia w tej części: ×12 w 1 spotkaniu (poz. 58) · też jako wsparcie.*
 
@@ -7405,13 +7405,13 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 *Opis:* jednostka
 
-##### Umiejętność: Smagnięcie z Twardej Krwi
+##### Umiejętność: Smagnięcie Twardej Krwi
 
 | Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Obuch |          4 |         +7 |      1 |    1 |
 
-##### Umiejętność: Wymach z Twardej Krwi
+##### Umiejętność: Zamach Twardej Krwi
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
@@ -7425,19 +7425,19 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 **Pasywki:**
 
-- **Wysysanie Krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Twardnienie Krwi** — po zakończeniu Ataku: jeżeli cel ma 8+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
-- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
+- **Wysysanie krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
+- **Krzepnięcie krwi** — po zakończeniu Ataku: jeżeli cel ma 8+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
+- **Pragnienie krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Worek Krwi** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
+- **Bukłak Krwi** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
 zyskuje 1 [Skrzepnięta Krew] za każdym razem, gdy traci 20% HP.
 jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy śmierci zwiększa [Krwawa Uczta] o 30
 
 ### Etap 60010
 
-- **Fala 1:** Pracownik Le Rouge [Napromieniony] ×2 (poz. 63)
+- **Fala 1:** Sprzedawca Le Rouge [Nasłoneczniony] ×2 (poz. 63)
 
-#### Pracownik Le Rouge [Napromieniony]
+#### Sprzedawca Le Rouge [Nasłoneczniony]
 
 *Wystąpienia w tej części: ×5 w 3 spotkaniach (poz. 63).*
 
@@ -7455,25 +7455,25 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 **Efekt Niskiego Morale:** Poziom Obrony -3, Poziom Ataku +1
 **Efekt Paniki:** Poziom Obrony -5, Poziom Ataku +2
 
-##### Umiejętność: Szywanie
+##### Umiejętność: Stitching
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Kłucie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Tłoczenie
+##### Umiejętność: Stamping
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Kłucie |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Potrójny Ścieg
+##### Umiejętność: Triple Stitching
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |          4 |         +4 |      3 |    1 |
 
-##### Umiejętność: Agresywny Marketing
+##### Umiejętność: Agresywny marketing
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -7481,10 +7481,10 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 **Pasywki:**
 
-- **Przemiana Materii** — Przy pierwszym pojawieniu się w walce zyskuje 10 Licznika [Pulsacja]
+- **Przemiana materii** — Przy pierwszym pojawieniu się w walce zyskuje 10 Licznika [Pulsacja]
 
 zyskuje 1 [Pulsacja] za każde 10 łącznie zużytych Liczników [Pulsacja] tej jednostki w tej walce
-- **Le Rouge: Żakiet** — Koniec tury: zyskuje lub traci do 10 Licznika [Pulsacja]
+- **Le Rouge: marynarka** — Koniec tury: zyskuje lub traci do 10 Licznika [Pulsacja]
 
 Przy trafieniu, jeżeli atakujący użył Umiejętności zyskujących [Ładowanie], przenosi na atakującego 1 Licznika [Pulsacja] jako 1 Licznika [Ładowanie] (1 raz na Umiejętność atakującego)
 za każde uruchomienie powyższego efektu zyskuje 1 [Wzrost Poziomu Ataku]
@@ -7492,18 +7492,18 @@ Początek tury: zużywa do 5 nadmiarowych Liczników [Pulsacja] tej jednostki po
 - **Desperacja** — Początek tury: przy 3+ Siły [Pulsacja] i 10+ Licznika [Pulsacja] używa potężnej Umiejętności
 
 Umiejętności zadają +1% obrażeń za każde 1% utraconego HP tej jednostki
-- **Słyszę… głos innego boga…!** — Na początku etapu: zyskuje [Promienie Słońca]
+- **Słyszę… głos innego boga…** — Na początku etapu: zyskuje [Promienie Słońca]
 - Początek tury: gdy HP tej jednostki po raz pierwszy w tej walce spadnie poniżej 50%, [Promienie Słońca] zamienia się w [Parzące Promienie Słońca]
 
 Po przegranej w Starciu zyskuje 2 Licznika [Pulsacja]
 
 ### Etap 60011
 
-- **Fala 1:** Pracownik Le Rouge [Napromieniony] ×2 (poz. 63); Pracownik Le Noir [Napromieniony] ×2 (poz. 63)
+- **Fala 1:** Sprzedawca Le Rouge [Nasłoneczniony] ×2 (poz. 63); Sprzedawca Le Noir [Nasłoneczniony] ×2 (poz. 63)
 
-*Opis przy wcześniejszym spotkaniu: Pracownik Le Rouge [Napromieniony].*
+*Opis przy wcześniejszym spotkaniu: Sprzedawca Le Rouge [Nasłoneczniony].*
 
-#### Pracownik Le Noir [Napromieniony]
+#### Sprzedawca Le Noir [Nasłoneczniony]
 
 *Wystąpienia w tej części: ×2 w 1 spotkaniu (poz. 63).*
 
@@ -7521,19 +7521,19 @@ Po przegranej w Starciu zyskuje 2 Licznika [Pulsacja]
 **Efekt Niskiego Morale:** Maks. Szybkość -1, Poziom Obrony +1
 **Efekt Paniki:** Maks. Szybkość -5, Poziom Obrony +3
 
-##### Umiejętność: Nie dotykaj...! (×2)
+##### Umiejętność: Nie dotykaj…! (×2)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Obuch |          2 |         +2 |      3 |    1 |
 
-##### Umiejętność: Zabierz łapy...!
+##### Umiejętność: Ręce przy sobie…!
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Obuch |          2 |         +3 |      3 |    1 |
 
-##### Umiejętność: Nie powinniśmy nic robić...!
+##### Umiejętność: Nie wolno nic robić…!
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
@@ -7541,40 +7541,40 @@ Po przegranej w Starciu zyskuje 2 Licznika [Pulsacja]
 
 **Pasywki:**
 
-- **Le Noir: Tkanina** — Przy pierwszym pojawieniu się w walce zyskuje 5 [Le Noir: Tkanina Czesankowa]
+- **Le Noir: tkanina** — Przy pierwszym pojawieniu się w walce zyskuje 5 [Le Noir: Tkanina Czesankowa]
 
 Początek tury: zyskuje Tarczę równą (10 + Stosy [Le Noir: Tkanina Czesankowa])% Maks. HP tej jednostki
 - **Zachowanie** — zyskuje 1 [Le Noir: Tkanina Czesankowa] za każde 5 łącznie zużytych Liczników [Zachowanie] tej jednostki w tej walce
 zyskuje 1 [Zachowanie] za każde 10 łącznie zużytych Liczników [Zachowanie] tej jednostki w tej walce
-- **Zmiana ku Bezwładowi** — Początek tury: przy 10+ Licznika [Zachowanie] używa potężnej Umiejętności
+- **Zmiana ku bezruchowi** — Początek tury: przy 10+ Licznika [Zachowanie] używa potężnej Umiejętności
 
 przy użyciu Umiejętności, przy 15+ Licznika [Zachowanie], zużywa 3 Licznika [Zachowanie], aby zadać +20% obrażeń
-- **Słyszę… głos innego boga…!** — Przy pierwszym pojawieniu się w walce zyskuje 2 [Promienie Słońca]
+- **Słyszę… głos innego boga…** — Przy pierwszym pojawieniu się w walce zyskuje 2 [Promienie Słońca]
 - Początek tury: gdy HP tej jednostki po raz pierwszy w tej walce spadnie poniżej 50%, [Promienie Słońca] zamienia się w [Parzące Promienie Słońca]
 
 Po przegranej w Starciu zyskuje 2 Licznika [Zachowanie]
 
 ### Etap 60012
 
-- **Fala 1:** Elegancki Worek Krwi ×2 (poz. 50); Przystrojony Worek Krwi ×2 (poz. 50)
+- **Fala 1:** Wystrojony Bukłak Krwi ×2 (poz. 50); Przyozdobiony Bukłak Krwi ×2 (poz. 50)
 
-*Opis przy wcześniejszym spotkaniu: Elegancki Worek Krwi, Przystrojony Worek Krwi.*
+*Opis przy wcześniejszym spotkaniu: Wystrojony Bukłak Krwi, Przyozdobiony Bukłak Krwi.*
 
 ### Etap 60013
 
-- **Fala 1:** Elegancki Worek Krwi ×3 (poz. 100); Przystrojony Worek Krwi ×3 (poz. 100)
+- **Fala 1:** Wystrojony Bukłak Krwi ×3 (poz. 100); Przyozdobiony Bukłak Krwi ×3 (poz. 100)
 
-*Opis przy wcześniejszym spotkaniu: Elegancki Worek Krwi, Przystrojony Worek Krwi.*
+*Opis przy wcześniejszym spotkaniu: Wystrojony Bukłak Krwi, Przyozdobiony Bukłak Krwi.*
 
 ### Etap 60014
 
-- **Fala 1:** Elegancki Worek Krwi ×4 (poz. 58); Przystrojony Worek Krwi ×4 (poz. 58)
+- **Fala 1:** Wystrojony Bukłak Krwi ×4 (poz. 58); Przyozdobiony Bukłak Krwi ×4 (poz. 58)
 
-*Opis przy wcześniejszym spotkaniu: Elegancki Worek Krwi, Przystrojony Worek Krwi.*
+*Opis przy wcześniejszym spotkaniu: Wystrojony Bukłak Krwi, Przyozdobiony Bukłak Krwi.*
 
 ### Etap 60015
 
-- **Fala 1:** Spragniony Kaki ×2 (poz. 58); Głodny Kaki ×2 (poz. 58); Potwór z Dzbana z Talizmanem ×2 (poz. 58); Przybity Potwór z Dzbana ×2 (poz. 58); Spragniony Kaki ×1 (poz. 58) (wsparcie); Głodny Kaki ×1 (poz. 58) (wsparcie); Potwór z Dzbana z Talizmanem ×1 (poz. 58) (wsparcie); Przybity Potwór z Dzbana ×1 (poz. 58) (wsparcie)
+- **Fala 1:** Spragniony Kaki ×2 (poz. 58); Głodny Kaki ×2 (poz. 58); Potwór z Dzbana z Talizmanem ×2 (poz. 58); Potwór z Przybitego Dzbana ×2 (poz. 58); Spragniony Kaki ×1 (poz. 58) (wsparcie); Głodny Kaki ×1 (poz. 58) (wsparcie); Potwór z Dzbana z Talizmanem ×1 (poz. 58) (wsparcie); Potwór z Przybitego Dzbana ×1 (poz. 58) (wsparcie)
 
 #### Spragniony Kaki
 
@@ -7600,19 +7600,19 @@ Po przegranej w Starciu zyskuje 2 Licznika [Zachowanie]
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Obuch |          4 |         +7 |      1 |    1 |
 
-##### Umiejętność: Bodnięcie Tułowiem
+##### Umiejętność: Uderzenie całym ciałem
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Obuch |          3 |         +5 |      2 |    1 |
 
-##### Umiejętność: Rozbicie
+##### Umiejętność: Uderzenie z góry
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Obuch |          3 |         +6 |      2 |    1 |
 
-##### Umiejętność: Garda
+##### Umiejętność: Obrona
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -7623,7 +7623,7 @@ Po przegranej w Starciu zyskuje 2 Licznika [Zachowanie]
 - **Ze szklanymi butelkami trzeba ostrożnie…!** — przy trafieniu Umiejętnością zyskuje 3 [Krwawienie] (1 raz na Umiejętność)
 
 przy uruchomieniu powyższego efektu zyskuje w następnej turze 1 [Wzrost Mocy] (maks. 2)
-- **Uff, moja butelka jest cała** — Koniec tury: jeżeli ta jednostka nie ma [Krwawienie], przywraca 5 SP
+- **Uff, moja butelka cała** — Koniec tury: jeżeli ta jednostka nie ma [Krwawienie], przywraca 5 SP
 - **Muszę napełnić butelkę** — jeżeli cel trafiony Umiejętnością tej jednostki ma [Krwawienie], a ta jednostka nie ma pełnego HP, przywraca 2% HP (2 razy na turę; zaokrąglone w dół)
 
 #### Głodny Kaki
@@ -7652,19 +7652,19 @@ przy uruchomieniu powyższego efektu zyskuje w następnej turze 1 [Wzrost Mocy] 
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Obuch |          4 |         +7 |      1 |    1 |
 
-##### Umiejętność: Popychanie Tułowiem
+##### Umiejętność: Pchnięcie ciałem
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Obuch |          3 |         +5 |      2 |    1 |
 
-##### Umiejętność: Rozbicie
+##### Umiejętność: Grzmotnięcie
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Obuch |          3 |         +6 |      2 |    1 |
 
-##### Umiejętność: Garda
+##### Umiejętność: Obrona
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -7675,7 +7675,7 @@ przy uruchomieniu powyższego efektu zyskuje w następnej turze 1 [Wzrost Mocy] 
 - **Ze szklanymi butelkami trzeba ostrożnie…!** — przy trafieniu Umiejętnością zyskuje 3 [Krwawienie] (1 raz na Umiejętność)
 
 przy uruchomieniu powyższego efektu zyskuje w następnej turze 1 [Wzrost Mocy] (maks. 2)
-- **Uff, moja butelka jest cała** — Koniec tury: jeżeli ta jednostka nie ma [Krwawienie], przywraca 5 SP
+- **Uff, moja butelka cała** — Koniec tury: jeżeli ta jednostka nie ma [Krwawienie], przywraca 5 SP
 - **Muszę napełnić butelkę** — jeżeli cel trafiony Umiejętnością tej jednostki ma [Krwawienie], a ta jednostka nie ma pełnego HP, przywraca 2% HP (2 razy na turę; zaokrąglone w dół)
 
 #### Potwór z Dzbana z Talizmanem
@@ -7693,19 +7693,19 @@ przy uruchomieniu powyższego efektu zyskuje w następnej turze 1 [Wzrost Mocy] 
 
 *Opis:* jednostka
 
-##### Umiejętność: Drapanie
+##### Umiejętność: Drapnięcie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          4 |         +6 |      1 |    1 |
 
-##### Umiejętność: Dzikie Drapanie
+##### Umiejętność: Seria drapnięć
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Cięcie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Zdarcie
+##### Umiejętność: Oderwanie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -7719,11 +7719,11 @@ przy uruchomieniu powyższego efektu zyskuje w następnej turze 1 [Wzrost Mocy] 
 
 **Pasywki:**
 
-- **Chybiona Klątwa** — gdy ta jednostka przechodzi w Przełamanie, Siła [Rozdarcie] i Licznik [Rozdarcie] ostatnio przez nią trafionego celu maleją o połowę
-- **Klątwa Nawiedzająca Dzban** — Koniec tury: jeżeli ta jednostka trafiła cel w tej turze, zyskuje 1 [Wzrost Mocy Ataku] w następnej turze
+- **Chybiona klątwa** — gdy ta jednostka przechodzi w Przełamanie, Siła [Rozdarcie] i Licznik [Rozdarcie] ostatnio przez nią trafionego celu maleją o połowę
+- **Klątwa zamieszkująca dzban** — Koniec tury: jeżeli ta jednostka trafiła cel w tej turze, zyskuje 1 [Wzrost Mocy Ataku] w następnej turze
 jeżeli zabije się sama, nakłada 1 [Wzrost Mocy Ataku] wszystkim sojusznikom
 
-#### Przybity Potwór z Dzbana
+#### Potwór z Przybitego Dzbana
 
 *Wystąpienia w tej części: ×3 w 1 spotkaniu (poz. 58) · też jako wsparcie.*
 
@@ -7738,19 +7738,19 @@ jeżeli zabije się sama, nakłada 1 [Wzrost Mocy Ataku] wszystkim sojusznikom
 
 *Opis:* jednostka
 
-##### Umiejętność: Grzebanie Paznokciami
+##### Umiejętność: Drapanie pazurami
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          4 |         +6 |      1 |    1 |
 
-##### Umiejętność: Dzikie Rypanie
+##### Umiejętność: Seria zadrapań
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Cięcie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Oblepienie
+##### Umiejętność: Przyczepienie się
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -7764,20 +7764,20 @@ jeżeli zabije się sama, nakłada 1 [Wzrost Mocy Ataku] wszystkim sojusznikom
 
 **Pasywki:**
 
-- **Chybiona Klątwa** — gdy ta jednostka przechodzi w Przełamanie, Siła [Rozdarcie] i Licznik [Rozdarcie] ostatnio przez nią trafionego celu maleją o połowę
-- **Klątwa Nawiedzająca Dzban** — przy trafieniu Umiejętnością: jeżeli cel ma 1 pozostałego Licznika [Rozdarcie], nakłada 1 Licznika [Rozdarcie] (2 razy na turę)
+- **Chybiona klątwa** — gdy ta jednostka przechodzi w Przełamanie, Siła [Rozdarcie] i Licznik [Rozdarcie] ostatnio przez nią trafionego celu maleją o połowę
+- **Klątwa zamieszkująca dzban** — przy trafieniu Umiejętnością: jeżeli cel ma 1 pozostałego Licznika [Rozdarcie], nakłada 1 Licznika [Rozdarcie] (2 razy na turę)
 przy trafieniu: jeżeli cel ma 1 pozostałe [Rozdarcie], nakłada 2 [Rozdarcie] (2 razy na turę)
 jeżeli jednostka zabije się sama, nakłada 2 [Rozdarcie] i 1 Licznika [Rozdarcie] wszystkim wrogom
 
 ### Etap 60016
 
-- **Fala 1:** Pracownik Le Rouge [Napromieniony] ×1 (poz. 63)
+- **Fala 1:** Sprzedawca Le Rouge [Nasłoneczniony] ×1 (poz. 63)
 
-*Opis przy wcześniejszym spotkaniu: Pracownik Le Rouge [Napromieniony].*
+*Opis przy wcześniejszym spotkaniu: Sprzedawca Le Rouge [Nasłoneczniony].*
 
 ### Etap 60018
 
-- **Fala 1:** L'Inamovible ×1 (poz. 63); Pracownik Le Rouge Mimosa ×3 (poz. 63); Pracownik Le Rouge Mimosa ×2 (poz. 63) (wsparcie)
+- **Fala 1:** L'Inamovible ×1 (poz. 63); Sprzedawczyni Le Rouge Mimosa ×3 (poz. 63); Sprzedawczyni Le Rouge Mimosa ×2 (poz. 63) (wsparcie)
 
 #### L'Inamovible
 
@@ -7797,7 +7797,7 @@ jeżeli jednostka zabije się sama, nakłada 2 [Rozdarcie] i 1 Licznika [Rozdarc
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                                                                            |
 | ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -7851,7 +7851,7 @@ jeżeli jednostka zabije się sama, nakłada 2 [Rozdarcie] i 1 Licznika [Rozdarc
 | ---: | -------- | -------------- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | obrona: kontra |         11 |         −4 |      1 |    1 |
 
-#### Pracownik Le Rouge Mimosa
+#### Sprzedawczyni Le Rouge Mimosa
 
 *Wystąpienia w tej części: ×5 w 1 spotkaniu (poz. 63) · też jako wsparcie.*
 
@@ -7871,7 +7871,7 @@ jeżeli jednostka zabije się sama, nakłada 2 [Rozdarcie] i 1 Licznika [Rozdarc
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                    |
 | ----------------- | -------------------------------------------------------------------------------------------------------------------------- |
@@ -7909,7 +7909,7 @@ jeżeli jednostka zabije się sama, nakłada 2 [Rozdarcie] i 1 Licznika [Rozdarc
 
 ### Etap 60019
 
-- **Fala 1:** Mine, Patriarcha Trzeciej Rodziny Klanu Kurokumo ×1 (poz. 63); Jun, Kapitan Klanu Kurokumo (wariant 2) ×1 (poz. 63); Zmęczona Członkini Klanu Kurokumo (wariant 2) ×1 (poz. 63); Wprawna Członkini Klanu Kurokumo (wariant 2) ×1 (poz. 63); Spięty Członek Klanu Kurokumo (wariant 2) ×1 (poz. 63); Zdeterminowany Członek Klanu Kurokumo (wariant 2) ×1 (poz. 63); Wprawna Członkini Klanu Kurokumo (wariant 2) ×1 (poz. 63) (wsparcie); Zmęczona Członkini Klanu Kurokumo (wariant 2) ×1 (poz. 63) (wsparcie)
+- **Fala 1:** Mine, Patriarcha Trzeciej Rodziny Klanu Kurokumo ×1 (poz. 63); Wicedowódca Klanu Kurokumo Jun (wariant 2) ×1 (poz. 63); Znużona członkini Klanu Kurokumo (wariant 2) ×1 (poz. 63); Wprawna członkini Klanu Kurokumo (wariant 2) ×1 (poz. 63); Spięty członek Klanu Kurokumo (wariant 2) ×1 (poz. 63); Zdeterminowany członek Klanu Kurokumo (wariant 2) ×1 (poz. 63); Wprawna członkini Klanu Kurokumo (wariant 2) ×1 (poz. 63) (wsparcie); Znużona członkini Klanu Kurokumo (wariant 2) ×1 (poz. 63) (wsparcie)
 
 #### Mine, Patriarcha Trzeciej Rodziny Klanu Kurokumo
 
@@ -8000,7 +8000,7 @@ po zmianie wzoru zyskuje następujące efekty:
 
 **za każdym razem, gdy sojusznicza jednostka z Klanu Kurokumo zostaje pokonana, Minimalna i Maksymalna Szybkość Mine, Patriarchy Trzeciej Rodziny Klanu Kurokumo +1 (każda maks. +5)**
 
-#### Jun, Kapitan Klanu Kurokumo (wariant 2)
+#### Wicedowódca Klanu Kurokumo Jun (wariant 2)
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 63).*
 
@@ -8020,7 +8020,7 @@ po zmianie wzoru zyskuje następujące efekty:
 
 *Opis:* Główne Ciało
 
-##### Umiejętność: Chmura Cienia
+##### Umiejętność: Czarna chmura
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -8032,25 +8032,25 @@ po zmianie wzoru zyskuje następujące efekty:
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Soczewkowate Cięcie
+##### Umiejętność: Cięcie chmury
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Cięcie |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Ostra Krawędź
+##### Umiejętność: Wyostrzone ostrze
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Cięcie |          4 |         +4 |      2 |    1 |
 
-##### Umiejętność: Przecinak Rozpogadzający
+##### Umiejętność: Cięcie na pogodne niebo
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |         10 |         +4 |      3 |    1 |
 
-##### Umiejętność: Zasady Zauloków
+##### Umiejętność: Zasady Zaułków
 
 | Poz. | Grzech   | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | -------------- | ---------: | ---------: | -----: | ---: |
@@ -8062,7 +8062,7 @@ po zmianie wzoru zyskuje następujące efekty:
 - Maks. HP +75%, usunięcie jednego Progu Przełamania (30%)
 - **otrzymuje +50% obrażeń od Umiejętności Cięcia (w przypadku Umiejętności E.G.O, zamiast tego +100% obrażeń)**
 
-#### Zmęczona Członkini Klanu Kurokumo (wariant 2)
+#### Znużona członkini Klanu Kurokumo (wariant 2)
 
 *Wystąpienia w tej części: ×2 w 1 spotkaniu (poz. 63) · też jako wsparcie.*
 
@@ -8082,7 +8082,7 @@ po zmianie wzoru zyskuje następujące efekty:
 
 *Opis:* Główne Ciało
 
-##### Umiejętność: Przebijające Cięcie
+##### Umiejętność: Wwiercające się cięcie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -8094,13 +8094,13 @@ po zmianie wzoru zyskuje następujące efekty:
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          4 |         +7 |      1 |    1 |
 
-##### Umiejętność: Skupione Uderzenie
+##### Umiejętność: Fa Jin
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Cięcie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Garda
+##### Umiejętność: Obrona
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -8108,7 +8108,7 @@ po zmianie wzoru zyskuje następujące efekty:
 
 **Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
 
-#### Wprawna Członkini Klanu Kurokumo (wariant 2)
+#### Wprawna członkini Klanu Kurokumo (wariant 2)
 
 *Wystąpienia w tej części: ×2 w 1 spotkaniu (poz. 63) · też jako wsparcie.*
 
@@ -8128,25 +8128,25 @@ po zmianie wzoru zyskuje następujące efekty:
 
 *Opis:* Główne Ciało
 
-##### Umiejętność: Cięcie w Dół
+##### Umiejętność: Cięcie w dół
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          3 |         +3 |      2 |    1 |
 
-##### Umiejętność: Odbite Cięcie
+##### Umiejętność: Cięcie z obrotu
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          4 |         +6 |      1 |    1 |
 
-##### Umiejętność: Skupione Uderzenie
+##### Umiejętność: Fa Jin
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Cięcie |          5 |         +4 |      2 |    1 |
 
-##### Umiejętność: Garda
+##### Umiejętność: Obrona
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -8154,7 +8154,7 @@ po zmianie wzoru zyskuje następujące efekty:
 
 **Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
 
-#### Spięty Członek Klanu Kurokumo (wariant 2)
+#### Spięty członek Klanu Kurokumo (wariant 2)
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 63).*
 
@@ -8180,13 +8180,13 @@ po zmianie wzoru zyskuje następujące efekty:
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          3 |         +5 |      1 |    1 |
 
-##### Umiejętność: Rozcięcie
+##### Umiejętność: Rozpłatanie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          4 |         +7 |      1 |    1 |
 
-##### Umiejętność: Ostre Cięcie
+##### Umiejętność: Ostre cięcie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -8200,7 +8200,7 @@ po zmianie wzoru zyskuje następujące efekty:
 
 **Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
 
-#### Zdeterminowany Członek Klanu Kurokumo (wariant 2)
+#### Zdeterminowany członek Klanu Kurokumo (wariant 2)
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 63).*
 
@@ -8226,13 +8226,13 @@ po zmianie wzoru zyskuje następujące efekty:
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          2 |         +3 |      2 |    1 |
 
-##### Umiejętność: Skupione Uderzenie
+##### Umiejętność: Fa Jin
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          5 |         +6 |      1 |    1 |
 
-##### Umiejętność: Rozpadająca się Chmura
+##### Umiejętność: Rozpierzchłe chmury
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -8275,19 +8275,19 @@ po zmianie wzoru zyskuje następujące efekty:
 
 *Opis:* wroga jednostka
 
-##### Umiejętność: Człowiek-om! (×2)
+##### Umiejętność: Człowieki są-um! (×2)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Obuch |          3 |         +2 |      2 |    1 |
 
-##### Umiejętność: Złapać Ich-om!
+##### Umiejętność: Łapać-um
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Obuch |          5 |         +7 |      1 |    1 |
 
-##### Umiejętność: Om, Om!!
+##### Umiejętność: Um, um!!
 
 | Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
@@ -8295,8 +8295,8 @@ po zmianie wzoru zyskuje następujące efekty:
 
 **Pasywki:**
 
-- **Świeży Człowieeek!** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
-- **Mojeee-ee** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
+- **Świeży człowiek-um** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
+- **Moje-um** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
 
 #### Czerwony Gnom
 
@@ -8318,19 +8318,19 @@ po zmianie wzoru zyskuje następujące efekty:
 
 *Opis:* wroga jednostka
 
-##### Umiejętność: Świeżuteńkie Mięsko-om (×2)
+##### Umiejętność: Świeżutkie-um (×2)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Obuch |          3 |         +3 |      2 |    1 |
 
-##### Umiejętność: Żwawy Jak Trzeba-om!
+##### Umiejętność: Żwawe-um!
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Obuch |          4 |         +8 |      1 |    1 |
 
-##### Umiejętność: Niczego To Nie Daje-om!
+##### Umiejętność: Zablokowane-um!
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -8338,8 +8338,8 @@ po zmianie wzoru zyskuje następujące efekty:
 
 **Pasywki:**
 
-- **Świeży Człowieeek!** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
-- **Mojeee-ee** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
+- **Świeży człowiek-um** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
+- **Moje-um** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
 
 #### Czarny Gnom
 
@@ -8361,19 +8361,19 @@ po zmianie wzoru zyskuje następujące efekty:
 
 *Opis:* wroga jednostka
 
-##### Umiejętność: Zrobię z Was Mebel-om! (×2)
+##### Umiejętność: Zrobim z was meble-um! (×2)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Cięcie |          5 |         +1 |      2 |    1 |
 
-##### Umiejętność: Ruchy z Tym-om!
+##### Umiejętność: Szybko przeniesim-um
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Cięcie |          5 |         +6 |      1 |    1 |
 
-##### Umiejętność: Hum hum~
+##### Umiejętność: Hum, hum~
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -8381,8 +8381,8 @@ po zmianie wzoru zyskuje następujące efekty:
 
 **Pasywki:**
 
-- **Świeży Człowieeek!** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
-- **Mojeee-ee** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
+- **Świeży człowiek-um** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
+- **Moje-um** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
 
 #### Dodoru
 
@@ -8404,25 +8404,25 @@ po zmianie wzoru zyskuje następujące efekty:
 
 *Opis:* wroga jednostka
 
-##### Umiejętność: Porwę Was-om! (×2)
+##### Umiejętność: Nie wypuścim-um (×2)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Obuch |          6 |         +4 |      1 |    1 |
 
-##### Umiejętność: Złoto Znalezione-om!
+##### Umiejętność: Żyła złota-um!
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Obuch |          4 |         +4 |      2 |    1 |
 
-##### Umiejętność: Materiał Lokalny-om!
+##### Umiejętność: Prosto od producenta-um!
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Obuch |          4 |         +4 |      3 |    1 |
 
-##### Umiejętność: Niczego To Nie Daje-om!
+##### Umiejętność: Zablokowane-um!
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -8430,8 +8430,8 @@ po zmianie wzoru zyskuje następujące efekty:
 
 **Pasywki:**
 
-- **Świeży Człowieeek!** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
-- **Mojeee-ee** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
+- **Świeży człowiek-um** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
+- **Moje-um** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
 
 ### Etap 4
 
@@ -8453,11 +8453,11 @@ po zmianie wzoru zyskuje następujące efekty:
 
 ### Etap 7
 
-- **Fala 1:** Czerwony Gnom ×3 (poz. 50); Czarny Gnom ×2 (poz. 50); Zielony Gnom ×1 (poz. 50) (wsparcie); Zielony Gnom ×1 (poz. 50) (wsparcie); Czerwony Gnom ×1 (poz. 50) (wsparcie); Czarny Gnom ×1 (poz. 50) (wsparcie); Gnom Kierownik ×1 (poz. 50) (wsparcie)
+- **Fala 1:** Czerwony Gnom ×3 (poz. 50); Czarny Gnom ×2 (poz. 50); Zielony Gnom ×1 (poz. 50) (wsparcie); Zielony Gnom ×1 (poz. 50) (wsparcie); Czerwony Gnom ×1 (poz. 50) (wsparcie); Czarny Gnom ×1 (poz. 50) (wsparcie); Gnom-Zarządca ×1 (poz. 50) (wsparcie)
 
 *Opis przy wcześniejszym spotkaniu: Czerwony Gnom, Czarny Gnom, Zielony Gnom.*
 
-#### Gnom Kierownik
+#### Gnom-Zarządca
 
 *Wystąpienia w tej części: ×7 w 4 spotkaniach (poz. 50) · też jako wsparcie.*
 
@@ -8477,25 +8477,25 @@ po zmianie wzoru zyskuje następujące efekty:
 
 *Opis:* wroga jednostka
 
-##### Umiejętność: Porwę Was-om! (×2)
+##### Umiejętność: Nie wypuścim-um (×2)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Obuch |          6 |         +4 |      1 |    1 |
 
-##### Umiejętność: Złoto Znalezione-om!
+##### Umiejętność: Żyła złota-um!
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Obuch |          4 |         +4 |      2 |    1 |
 
-##### Umiejętność: Materiał Lokalny-om!
+##### Umiejętność: Prosto od producenta-um!
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Obuch |          4 |         +4 |      3 |    1 |
 
-##### Umiejętność: Niczego To Nie Daje-om!
+##### Umiejętność: Zablokowane-um!
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -8503,31 +8503,31 @@ po zmianie wzoru zyskuje następujące efekty:
 
 **Pasywki:**
 
-- **Świeży Człowieeek!** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
-- **Mojeee-ee** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
+- **Świeży człowiek-um** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
+- **Moje-um** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
 
 ### Etap 8
 
-- **Fala 1:** Zielony Gnom ×2 (poz. 50); Czerwony Gnom ×2 (poz. 50); Czarny Gnom ×1 (poz. 50); Zielony Gnom ×1 (poz. 50) (wsparcie); Czerwony Gnom ×1 (poz. 50) (wsparcie); Zielony Gnom ×1 (poz. 50) (wsparcie); Czerwony Gnom ×1 (poz. 50) (wsparcie); Gnom Kierownik ×1 (poz. 50) (wsparcie)
+- **Fala 1:** Zielony Gnom ×2 (poz. 50); Czerwony Gnom ×2 (poz. 50); Czarny Gnom ×1 (poz. 50); Zielony Gnom ×1 (poz. 50) (wsparcie); Czerwony Gnom ×1 (poz. 50) (wsparcie); Zielony Gnom ×1 (poz. 50) (wsparcie); Czerwony Gnom ×1 (poz. 50) (wsparcie); Gnom-Zarządca ×1 (poz. 50) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Zielony Gnom, Czerwony Gnom, Czarny Gnom, Gnom Kierownik.*
+*Opis przy wcześniejszym spotkaniu: Zielony Gnom, Czerwony Gnom, Czarny Gnom, Gnom-Zarządca.*
 
 ### Etap 9
 
-- **Fala 1:** Zielony Gnom ×2 (poz. 50); Czerwony Gnom ×1 (poz. 50); Czarny Gnom ×1 (poz. 50); Gnom Kierownik ×1 (poz. 50); Zielony Gnom ×1 (poz. 50) (wsparcie); Czerwony Gnom ×1 (poz. 50) (wsparcie); Zielony Gnom ×1 (poz. 50) (wsparcie); Czerwony Gnom ×1 (poz. 50) (wsparcie); Gnom Kierownik ×1 (poz. 50) (wsparcie)
+- **Fala 1:** Zielony Gnom ×2 (poz. 50); Czerwony Gnom ×1 (poz. 50); Czarny Gnom ×1 (poz. 50); Gnom-Zarządca ×1 (poz. 50); Zielony Gnom ×1 (poz. 50) (wsparcie); Czerwony Gnom ×1 (poz. 50) (wsparcie); Zielony Gnom ×1 (poz. 50) (wsparcie); Czerwony Gnom ×1 (poz. 50) (wsparcie); Gnom-Zarządca ×1 (poz. 50) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Zielony Gnom, Czerwony Gnom, Czarny Gnom, Gnom Kierownik.*
+*Opis przy wcześniejszym spotkaniu: Zielony Gnom, Czerwony Gnom, Czarny Gnom, Gnom-Zarządca.*
 
 ### Etap 10
 
-- **Fala 1:** Zielony Gnom ×2 (poz. 50); Czerwony Gnom ×1 (poz. 50); Czarny Gnom ×1 (poz. 50); Gnom Kierownik ×1 (poz. 50); Zielony Gnom ×1 (poz. 50) (wsparcie); Zielony Gnom ×1 (poz. 50) (wsparcie); Czerwony Gnom ×1 (poz. 50) (wsparcie); Gnom Kierownik ×1 (poz. 50) (wsparcie); Gnom Kierownik ×1 (poz. 50) (wsparcie)
+- **Fala 1:** Zielony Gnom ×2 (poz. 50); Czerwony Gnom ×1 (poz. 50); Czarny Gnom ×1 (poz. 50); Gnom-Zarządca ×1 (poz. 50); Zielony Gnom ×1 (poz. 50) (wsparcie); Zielony Gnom ×1 (poz. 50) (wsparcie); Czerwony Gnom ×1 (poz. 50) (wsparcie); Gnom-Zarządca ×1 (poz. 50) (wsparcie); Gnom-Zarządca ×1 (poz. 50) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Zielony Gnom, Czerwony Gnom, Czarny Gnom, Gnom Kierownik.*
+*Opis przy wcześniejszym spotkaniu: Zielony Gnom, Czerwony Gnom, Czarny Gnom, Gnom-Zarządca.*
 
 ### Etap 11
 
 - **Fala 1:** Zielony Gnom (wariant 2) ×1 (poz. 50); Czerwony Gnom (wariant 2) ×1 (poz. 50); Czarny Gnom (wariant 2) ×1 (poz. 50)
-- **Fala 2:** Zielony Gnom (wariant 2) ×1 (poz. 50); Czerwony Gnom (wariant 2) ×1 (poz. 50); Gnom Kierownik (wariant 2) ×2 (poz. 50)
+- **Fala 2:** Zielony Gnom (wariant 2) ×1 (poz. 50); Czerwony Gnom (wariant 2) ×1 (poz. 50); Gnom-Zarządca (wariant 2) ×2 (poz. 50)
 - **Fala 3:** Santata ×1 (poz. 50)
 
 #### Zielony Gnom (wariant 2)
@@ -8550,7 +8550,7 @@ po zmianie wzoru zyskuje następujące efekty:
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                                                    |
 | ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -8562,19 +8562,19 @@ po zmianie wzoru zyskuje następujące efekty:
 
 *Opis:* Część
 
-##### Umiejętność: Człowiek-om! (×3)
+##### Umiejętność: Człowieki są-um! (×3)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Obuch |          3 |         +2 |      2 |    1 |
 
-##### Umiejętność: Złapać Ich-om! (×2)
+##### Umiejętność: Łapać-um (×2)
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Obuch |          5 |         +7 |      1 |    1 |
 
-##### Umiejętność: Om, Om!!
+##### Umiejętność: Um, um!!
 
 | Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
@@ -8600,7 +8600,7 @@ po zmianie wzoru zyskuje następujące efekty:
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                                                    |
 | ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -8612,19 +8612,19 @@ po zmianie wzoru zyskuje następujące efekty:
 
 *Opis:* Część
 
-##### Umiejętność: Świeżuteńkie Mięsko-om (×3)
+##### Umiejętność: Świeżutkie-um (×3)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Obuch |          3 |         +3 |      2 |    1 |
 
-##### Umiejętność: Żwawy Jak Trzeba-om! (×2)
+##### Umiejętność: Żwawe-um! (×2)
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Obuch |          4 |         +8 |      1 |    1 |
 
-##### Umiejętność: Niczego To Nie Daje-om!
+##### Umiejętność: Zablokowane-um!
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -8650,7 +8650,7 @@ po zmianie wzoru zyskuje następujące efekty:
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                                                    |
 | ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -8662,25 +8662,25 @@ po zmianie wzoru zyskuje następujące efekty:
 
 *Opis:* Część
 
-##### Umiejętność: Zrobię z Was Mebel-om! (×3)
+##### Umiejętność: Zrobim z was meble-um! (×3)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Cięcie |          5 |         +1 |      2 |    1 |
 
-##### Umiejętność: Ruchy z Tym-om! (×2)
+##### Umiejętność: Szybko przeniesim-um (×2)
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Cięcie |          5 |         +6 |      1 |    1 |
 
-##### Umiejętność: Hum hum~
+##### Umiejętność: Hum, hum~
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Neutral | obrona: unik |          5 |         +8 |      1 |    1 |
 
-#### Gnom Kierownik (wariant 2)
+#### Gnom-Zarządca (wariant 2)
 
 *Wystąpienia w tej części: ×4 w 2 spotkaniach (poz. 50).*
 
@@ -8700,7 +8700,7 @@ po zmianie wzoru zyskuje następujące efekty:
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                                                    |
 | ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -8712,25 +8712,25 @@ po zmianie wzoru zyskuje następujące efekty:
 
 *Opis:* Część
 
-##### Umiejętność: Porwę Was-om! (×3)
+##### Umiejętność: Nie wypuścim-um (×3)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Obuch |          6 |         +4 |      1 |    1 |
 
-##### Umiejętność: Złoto Znalezione-om! (×2)
+##### Umiejętność: Żyła złota-um! (×2)
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Obuch |          4 |         +4 |      2 |    1 |
 
-##### Umiejętność: Materiał Lokalny-om!
+##### Umiejętność: Prosto od producenta-um!
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Obuch |          4 |         +4 |      3 |    1 |
 
-##### Umiejętność: Niczego To Nie Daje-om!
+##### Umiejętność: Zablokowane-um!
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -8756,7 +8756,7 @@ po zmianie wzoru zyskuje następujące efekty:
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                                            |
 | ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -8798,7 +8798,7 @@ po zmianie wzoru zyskuje następujące efekty:
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Obuch |          6 |         +8 |      1 |    1 |
 
-##### Umiejętność: Pakuję
+##### Umiejętność: Zapakuję was
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
@@ -8814,25 +8814,25 @@ po zmianie wzoru zyskuje następujące efekty:
 
 - **Rechot Santaty** — przy 10+ Licznika [Ładowanie], zyskuje [HO! HO! HO!] w następnej turze.
 przy HP Korpusu 30% lub mniej, zyskuje [HO! HO! HO!] co turę.
-- **Gaśnięcie Światełek** — traci wszystkie Liczniki [Ładowanie], gdy przechodzi w Przełamanie.
-- **Rozproszony Oddech** — traci 1 [Oddech], gdy otrzymuje trafienie od Umiejętności ataku
+- **Zgaszone lampki** — traci wszystkie Liczniki [Ładowanie], gdy przechodzi w Przełamanie.
+- **Rozproszony oddech** — traci 1 [Oddech], gdy otrzymuje trafienie od Umiejętności ataku
 - **NIE MOGĘ ZAPAKOWAĆ PREZENTÓW!!** — Moc Bazowa „Pakuję” -2, jeżeli Część „Worek z Prezentami” została zniszczona.
 
 ### Etap 13
 
 - **Fala 1:** Zielony Gnom (wariant 2) ×1 (poz. 50); Czerwony Gnom (wariant 2) ×1 (poz. 50); Czarny Gnom (wariant 2) ×1 (poz. 50)
-- **Fala 2:** Zielony Gnom (wariant 2) ×1 (poz. 50); Czerwony Gnom (wariant 2) ×1 (poz. 50); Gnom Kierownik (wariant 2) ×2 (poz. 50)
+- **Fala 2:** Zielony Gnom (wariant 2) ×1 (poz. 50); Czerwony Gnom (wariant 2) ×1 (poz. 50); Gnom-Zarządca (wariant 2) ×2 (poz. 50)
 - **Fala 3:** Santata ×1 (poz. 50)
 
-*Opis przy wcześniejszym spotkaniu: Zielony Gnom (wariant 2), Czerwony Gnom (wariant 2), Czarny Gnom (wariant 2), Gnom Kierownik (wariant 2), Santata.*
+*Opis przy wcześniejszym spotkaniu: Zielony Gnom (wariant 2), Czerwony Gnom (wariant 2), Czarny Gnom (wariant 2), Gnom-Zarządca (wariant 2), Santata.*
 
 ## Część: Wydarzenie: Nowy Rok (`91-16`)
 
 ### Etap 2 · Pojedynek
 
-- **Fala 1:** Podstępny Fikser Biura Trzech Toporów ×1 (poz. 45); Podstępny Fikser Biura Trzech Toporów ×1 (poz. 45); Niezgrabny Fikser Biura Trzech Toporów ×1 (poz. 45); Niezgrabny Fikser Biura Trzech Toporów ×1 (poz. 45); Niezgrabny Fikser Biura Trzech Toporów ×1 (poz. 45)
+- **Fala 1:** Podły Fikser z Biura Trzech Toporów ×1 (poz. 45); Podły Fikser z Biura Trzech Toporów ×1 (poz. 45); Niezdarny Fikser z Biura Trzech Toporów ×1 (poz. 45); Niezdarny Fikser z Biura Trzech Toporów ×1 (poz. 45); Niezdarny Fikser z Biura Trzech Toporów ×1 (poz. 45)
 
-#### Podstępny Fikser Biura Trzech Toporów
+#### Podły Fikser z Biura Trzech Toporów
 
 *Wystąpienia w tej części: ×2 w 1 spotkaniu (poz. 45).*
 
@@ -8851,19 +8851,19 @@ przy HP Korpusu 30% lub mniej, zyskuje [HO! HO! HO!] co turę.
 
 *Opis:* Główne Ciało
 
-##### Umiejętność: Niegrzeczne Uderzenie
+##### Umiejętność: Nieuprzejmy atak
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Cięcie |          4 |         +7 |      1 |    1 |
 
-##### Umiejętność: Cięcie Ścięgna
+##### Umiejętność: Cięcie ścięgien
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Bałaganiarskie Uderzenie
+##### Umiejętność: Chaotyczny atak
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -8877,7 +8877,7 @@ przy HP Korpusu 30% lub mniej, zyskuje [HO! HO! HO!] co turę.
 
 **Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
 
-#### Niezgrabny Fikser Biura Trzech Toporów
+#### Niezdarny Fikser z Biura Trzech Toporów
 
 *Wystąpienia w tej części: ×3 w 1 spotkaniu (poz. 45).*
 
@@ -8896,19 +8896,19 @@ przy HP Korpusu 30% lub mniej, zyskuje [HO! HO! HO!] co turę.
 
 *Opis:* Główne Ciało
 
-##### Umiejętność: Nagłe Uderzenie
+##### Umiejętność: Nagły atak
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Cięcie |          5 |         +6 |      1 |    1 |
 
-##### Umiejętność: Cięcie Mięśnia
+##### Umiejętność: Cięcie mięśni
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          5 |         +3 |      2 |    1 |
 
-##### Umiejętność: Nieobliczalne Uderzenie
+##### Umiejętność: Bezmyślny atak
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -8924,9 +8924,9 @@ przy HP Korpusu 30% lub mniej, zyskuje [HO! HO! HO!] co turę.
 
 ### Etap 4 · Zasadzka
 
-- **Fala 1:** Twardo Wyglądający Nieznajomy ×1 (poz. 43); Twardo Wyglądający Nieznajomy ×1 (poz. 43); Twardo Wyglądający Nieznajomy ×1 (poz. 43); Nieznajomy o Ostrym Spojrzeniu ×1 (poz. 43); Nieznajomy o Ostrym Spojrzeniu ×1 (poz. 43); Twardo Wyglądający Nieznajomy ×1 (poz. 43) (wsparcie); Twardo Wyglądający Nieznajomy ×1 (poz. 43) (wsparcie); Twardo Wyglądający Nieznajomy ×1 (poz. 43) (wsparcie); Nieznajomy o Ostrym Spojrzeniu ×1 (poz. 43) (wsparcie); Nieznajomy o Ostrym Spojrzeniu ×1 (poz. 43) (wsparcie)
+- **Fala 1:** Zamachowiec o zawziętej minie ×1 (poz. 43); Zamachowiec o zawziętej minie ×1 (poz. 43); Zamachowiec o zawziętej minie ×1 (poz. 43); Zamachowiec o ostrym spojrzeniu ×1 (poz. 43); Zamachowiec o ostrym spojrzeniu ×1 (poz. 43); Zamachowiec o zawziętej minie ×1 (poz. 43) (wsparcie); Zamachowiec o zawziętej minie ×1 (poz. 43) (wsparcie); Zamachowiec o zawziętej minie ×1 (poz. 43) (wsparcie); Zamachowiec o ostrym spojrzeniu ×1 (poz. 43) (wsparcie); Zamachowiec o ostrym spojrzeniu ×1 (poz. 43) (wsparcie)
 
-#### Twardo Wyglądający Nieznajomy
+#### Zamachowiec o zawziętej minie
 
 *Wystąpienia w tej części: ×10 w 2 spotkaniach (poz. 43) · też jako wsparcie.*
 
@@ -8951,13 +8951,13 @@ przy HP Korpusu 30% lub mniej, zyskuje [HO! HO! HO!] co turę.
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Cięcie |          4 |         +7 |      1 |    1 |
 
-##### Umiejętność: Ranienie Nogi
+##### Umiejętność: Zranienie nogi
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Atak na Oślep
+##### Umiejętność: Atak na oślep
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -8969,7 +8969,7 @@ przy HP Korpusu 30% lub mniej, zyskuje [HO! HO! HO!] co turę.
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | obrona: kontra |          5 |         +3 |      1 |    1 |
 
-#### Nieznajomy o Ostrym Spojrzeniu
+#### Zamachowiec o ostrym spojrzeniu
 
 *Wystąpienia w tej części: ×10 w 2 spotkaniach (poz. 43) · też jako wsparcie.*
 
@@ -8988,19 +8988,19 @@ przy HP Korpusu 30% lub mniej, zyskuje [HO! HO! HO!] co turę.
 
 *Opis:* Główne Ciało
 
-##### Umiejętność: Rozcięcie
+##### Umiejętność: Rozpłatanie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Cięcie |          4 |         +7 |      1 |    1 |
 
-##### Umiejętność: Ranienie Mięśnia
+##### Umiejętność: Zranienie mięśni
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          5 |         +3 |      2 |    1 |
 
-##### Umiejętność: Szybkie Uderzenie
+##### Umiejętność: Błyskawiczny atak
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -9014,15 +9014,15 @@ przy HP Korpusu 30% lub mniej, zyskuje [HO! HO! HO!] co turę.
 
 ### Etap 5 · Kezhan
 
-- **Fala 1:** Nieznajomy o Ostrym Spojrzeniu ×1 (poz. 43); Nieznajomy o Ostrym Spojrzeniu ×1 (poz. 43); Nieznajomy o Ostrym Spojrzeniu ×1 (poz. 43); Twardo Wyglądający Nieznajomy ×1 (poz. 43); Twardo Wyglądający Nieznajomy ×1 (poz. 43); Nieznajomy o Ostrym Spojrzeniu ×1 (poz. 43) (wsparcie); Nieznajomy o Ostrym Spojrzeniu ×1 (poz. 43) (wsparcie); Nieznajomy o Ostrym Spojrzeniu ×1 (poz. 43) (wsparcie); Twardo Wyglądający Nieznajomy ×1 (poz. 43) (wsparcie); Twardo Wyglądający Nieznajomy ×1 (poz. 43) (wsparcie)
+- **Fala 1:** Zamachowiec o ostrym spojrzeniu ×1 (poz. 43); Zamachowiec o ostrym spojrzeniu ×1 (poz. 43); Zamachowiec o ostrym spojrzeniu ×1 (poz. 43); Zamachowiec o zawziętej minie ×1 (poz. 43); Zamachowiec o zawziętej minie ×1 (poz. 43); Zamachowiec o ostrym spojrzeniu ×1 (poz. 43) (wsparcie); Zamachowiec o ostrym spojrzeniu ×1 (poz. 43) (wsparcie); Zamachowiec o ostrym spojrzeniu ×1 (poz. 43) (wsparcie); Zamachowiec o zawziętej minie ×1 (poz. 43) (wsparcie); Zamachowiec o zawziętej minie ×1 (poz. 43) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Nieznajomy o Ostrym Spojrzeniu, Twardo Wyglądający Nieznajomy.*
+*Opis przy wcześniejszym spotkaniu: Zamachowiec o ostrym spojrzeniu, Zamachowiec o zawziętej minie.*
 
 ### Etap 8 · Wataha Heishou
 
-- **Fala 1:** Wataha Heishou - Mao: Lekki Cios ×3 (poz. 60); Wataha Heishou - Mao: Mroczny Cios ×2 (poz. 60)
+- **Fala 1:** Wataha Heishou - Gałąź Mao : Cios Pióra ×3 (poz. 60); Wataha Heishou - Gałąź Mao : Cios Mroku ×2 (poz. 60)
 
-#### Wataha Heishou - Mao: Lekki Cios
+#### Wataha Heishou - Gałąź Mao : Cios Pióra
 
 *Wystąpienia w tej części: ×5 w 2 spotkaniach (poz. 60).*
 
@@ -9041,25 +9041,25 @@ przy HP Korpusu 30% lub mniej, zyskuje [HO! HO! HO!] co turę.
 
 *Opis:* Główne Ciało
 
-##### Umiejętność: Niespodziewane Uderzenie
+##### Umiejętność: Zaskakujący cios
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          4 |         +6 |      1 |    1 |
 
-##### Umiejętność: Powstrzymanie
+##### Umiejętność: Tłumienie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Cięcie |          3 |         +5 |      2 |    1 |
 
-##### Umiejętność: Strzał Piór
+##### Umiejętność: Szybki cios
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Cięcie |          3 |         +3 |      3 |    1 |
 
-##### Umiejętność: Zamachnięcie
+##### Umiejętność: Przygotowanie
 
 | Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
@@ -9067,7 +9067,7 @@ przy HP Korpusu 30% lub mniej, zyskuje [HO! HO! HO!] co turę.
 
 **Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
 
-#### Wataha Heishou - Mao: Mroczny Cios
+#### Wataha Heishou - Gałąź Mao : Cios Mroku
 
 *Wystąpienia w tej części: ×5 w 2 spotkaniach (poz. 60).*
 
@@ -9092,19 +9092,19 @@ przy HP Korpusu 30% lub mniej, zyskuje [HO! HO! HO!] co turę.
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          4 |         +6 |      1 |    1 |
 
-##### Umiejętność: Przytłoczenie
+##### Umiejętność: Zdominowanie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Cięcie |          3 |         +5 |      2 |    1 |
 
-##### Umiejętność: Cios z Cienia
+##### Umiejętność: Cios z cienia
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Cięcie |          3 |         +3 |      3 |    1 |
 
-##### Umiejętność: Zamachnięcie
+##### Umiejętność: Przygotowanie
 
 | Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
@@ -9114,9 +9114,9 @@ przy HP Korpusu 30% lub mniej, zyskuje [HO! HO! HO!] co turę.
 
 ### Etap 9 · Shi Yihua
 
-- **Fala 1:** Wataha Heishou - Mao: Lekki Cios ×2 (poz. 60); Wataha Heishou - Mao: Mroczny Cios ×3 (poz. 60)
+- **Fala 1:** Wataha Heishou - Gałąź Mao : Cios Pióra ×2 (poz. 60); Wataha Heishou - Gałąź Mao : Cios Mroku ×3 (poz. 60)
 
-*Opis przy wcześniejszym spotkaniu: Wataha Heishou - Mao: Lekki Cios, Wataha Heishou - Mao: Mroczny Cios.*
+*Opis przy wcześniejszym spotkaniu: Wataha Heishou - Gałąź Mao : Cios Pióra, Wataha Heishou - Gałąź Mao : Cios Mroku.*
 
 ### Etap 10 · Niespodziewany Wróg
 
@@ -9156,31 +9156,31 @@ przy HP Korpusu 30% lub mniej, zyskuje [HO! HO! HO!] co turę.
 
 *Opis:* Część
 
-##### Umiejętność: Niespodziewane Uderzenie
+##### Umiejętność: Zaskakujący cios
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          4 |         +6 |      1 |    1 |
 
-##### Umiejętność: Zabójcze Wiercenie
+##### Umiejętność: Zabójcze pchnięcie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          4 |         +6 |      1 |    1 |
 
-##### Umiejętność: Uderzenie Grawerem
+##### Umiejętność: Wyryty cios
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Cięcie |          4 |         +5 |      2 |    1 |
 
-##### Umiejętność: Klątwna Klinga Rzeźnika - Skok w Mig
+##### Umiejętność: Rzeźnicze ostrze klątwy - Błyskawiczny krok
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          4 |         +4 |      3 |    1 |
 
-##### Umiejętność: Klętwopis
+##### Umiejętność: Wyryta klątwa
 
 | Poz. | Grzech   | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | -------------- | ---------: | ---------: | -----: | ---: |
@@ -9188,8 +9188,8 @@ przy HP Korpusu 30% lub mniej, zyskuje [HO! HO! HO!] co turę.
 
 **Pasywki:**
 
-- **Powierzona Misja** — Początek walki: zyskuje [Rozgnieciona Krwiożerczość]
-- **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
+- **Powierzona misja** — Początek walki: zyskuje [Rozgnieciona Krwiożerczość]
+- **Stała panika** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
 
 #### Surowy Młodszy Brat Środkowego Palca
 
@@ -9256,7 +9256,7 @@ przy HP Korpusu 30% lub mniej, zyskuje [HO! HO! HO!] co turę.
 **Pasywki:**
 
 - **Tatuaż urazy** — za każdego sojusznika Środkowego pokonanego w tej walce zyskuje 1 Wzrost Poziomu Ataku (maks. 5)
-- **Mała Zemsta** — po przegranej w Starciu zyskuje 1 Wzmocnienia Monet Minus w następnej turze (2 razy na turę)
+- **Drobna uraza** — po przegranej w Starciu zyskuje 1 Wzmocnienia Monet Minus w następnej turze (2 razy na turę)
 - **Łańcuch lojalności** — gdy ginie sojusznik Środkowego, zyskuje 1 Wzmocnienia Monet Plus w następnej turze.
 
 #### Krzepki Młodszy Brat Środkowego Palca
@@ -9323,7 +9323,7 @@ przy HP Korpusu 30% lub mniej, zyskuje [HO! HO! HO!] co turę.
 **Pasywki:**
 
 - **Tatuaż urazy** — za każdego sojusznika Środkowego pokonanego w tej walce zyskuje 1 Wzrost Poziomu Ataku (maks. 5)
-- **Mała Zemsta** — po przegranej w Starciu zyskuje 1 Wzmocnienia Monet Minus w następnej turze (2 razy na turę)
+- **Drobna uraza** — po przegranej w Starciu zyskuje 1 Wzmocnienia Monet Minus w następnej turze (2 razy na turę)
 - **Łańcuch lojalności** — gdy ginie sojusznik Środkowego, zyskuje 1 Wzmocnienia Monet Plus w następnej turze.
 
 #### Ricardo
@@ -9359,43 +9359,43 @@ przy HP Korpusu 30% lub mniej, zyskuje [HO! HO! HO!] co turę.
 
 *Opis:* Część
 
-##### Umiejętność: Uderzenia Pięścią
+##### Umiejętność: Okładanie pięściami
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Obuch |          3 |         +2 |      3 |    1 |
 
-##### Umiejętność: Kopniak
+##### Umiejętność: Kopniaki
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Obuch |          3 |         +2 |      3 |    1 |
 
-##### Umiejętność: Odwet
+##### Umiejętność: Odpłata
 
 | Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | obrona: kontra |         12 |         −4 |      2 |    1 |
 
-##### Umiejętność: Uważaj na Kark!
+##### Umiejętność: Uważaj na plecy!
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Obuch |         10 |         +6 |      2 |    1 |
 
-##### Umiejętność: Zbiórka
+##### Umiejętność: Wszyscy na zbiórkę
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Obuch |          6 |         +8 |      1 |    1 |
 
-##### Umiejętność: Testy Zakończone
+##### Umiejętność: Koniec testów
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Obuch |          5 |         +7 |      2 |    3 |
 
-##### Umiejętność: Obiecane Cierpienie
+##### Umiejętność: Wyryte cierpienie
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
@@ -9407,7 +9407,7 @@ przy HP Korpusu 30% lub mniej, zyskuje [HO! HO! HO!] co turę.
 | ---: | ------ | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | obrona: blok |          8 |         +8 |      1 |    1 |
 
-##### Umiejętność: WSZYSCY — DO EKSTERMINACJI!!!
+##### Umiejętność: WSZYSCY ZOSTANIECIE STRACENI!!!
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
@@ -9420,11 +9420,11 @@ otrzymuje o 20% mniej obrażeń od [Podpalenie], [Krwawienie], [Wstrząs], [Rozd
 - **Łańcuch lojalności** — gdy ginie sojusznik Środkowego, zyskuje 1 Wzmocnienia Monet Plus w następnej turze. (maks. 2)
 - **Otrząsnąć się** — gdy przechodzi w Panikę, na początku następnej tury dochodzi do siebie z Paniki, a SP wraca do 0.
 - **Tatuaż urazy** — za każdym razem, gdy w tej walce ginie sojusznik z The Middle, zyskuje 1 [Wzrost Poziomu Ataku] (maks. 5)
-- **Głębiej w Świecie Szczeciny** — po 2 przegranych Starciach zyskuje 6 [Spadek Poziomu Obrony] w następnej turze
+- **Jeszcze bardziej spierzchnięta czupryna** — po 2 przegranych Starciach zyskuje 6 [Spadek Poziomu Obrony] w następnej turze
 - **Księga zemsty** — gdy ta jednostka lub sojuszniczy członek The Middle otrzymuje trafienie, nakłada 1 [Cel Zemsty Środkowego] atakującemu, a następnie zyskuje 1 [Wzrost Poziomu Ataku] w następnej turze (do 5 razy na turę)
 - gdy sojuszniczy członek The Middle ginie od Umiejętności, nakłada dodatkowe 2 [Cel Zemsty Środkowego] atakującemu
-- **Ranny w Walce** — rozpoczyna walkę z HP mniejszym o 40% Maks. HP (włącznie z Częściami)
-- **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
+- **Rany odniesione w walce** — rozpoczyna walkę z HP mniejszym o 40% Maks. HP (włącznie z Częściami)
+- **Stała panika** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
 
 #### Młodszy Brat Werner
 
@@ -9491,11 +9491,11 @@ otrzymuje o 20% mniej obrażeń od [Podpalenie], [Krwawienie], [Wstrząs], [Rozd
 
 ### Etap 11 · Noc w Zaułkach
 
-- **Fala 1:** Sprzątacz Miasta A (wariant 2) ×2 (poz. 50); Sprzątacz Miasta B (wariant 2) ×2 (poz. 50); Sprzątacz Miasta B (wariant 2) ×1 (poz. 50); Sprzątacz Miasta A (wariant 2) ×2 (poz. 50); Sprzątacz Miasta A (wariant 2) ×1 (poz. 50) (wsparcie); Sprzątacz Miasta B (wariant 2) ×1 (poz. 50) (wsparcie); Sprzątacz Miasta B (wariant 2) ×1 (poz. 50) (wsparcie); Sprzątacz Miasta A (wariant 2) ×1 (poz. 50) (wsparcie); Sprzątacz Miasta A (wariant 2) ×1 (poz. 50) (wsparcie); Sprzątacz Miasta B (wariant 2) ×1 (poz. 50) (wsparcie); Sprzątacz Miasta A (wariant 2) ×1 (poz. 50) (wsparcie)
-- **Fala 2:** Sprzątacz Miasta A (wariant 2) ×2 (poz. 50); Sprzątacz Miasta B (wariant 2) ×2 (poz. 50); Sprzątacz Miasta B (wariant 2) ×2 (poz. 50); Sprzątacz Miasta A (wariant 2) ×1 (poz. 50); Sprzątacz Miasta B (wariant 2) ×1 (poz. 50) (wsparcie); Sprzątacz Miasta B (wariant 2) ×1 (poz. 50) (wsparcie); Sprzątacz Miasta A (wariant 2) ×1 (poz. 50) (wsparcie); Sprzątacz Miasta A (wariant 2) ×1 (poz. 50) (wsparcie); Sprzątacz Miasta B (wariant 2) ×1 (poz. 50) (wsparcie); Sprzątacz Miasta B (wariant 2) ×1 (poz. 50) (wsparcie); Sprzątacz Miasta A (wariant 2) ×1 (poz. 50) (wsparcie)
-- **Fala 3:** Sprzątacz Miasta A (wariant 2) ×2 (poz. 50); Sprzątacz Miasta B (wariant 2) ×1 (poz. 50); Sprzątacz Miasta B (wariant 2) ×2 (poz. 50); Sprzątacz Miasta A (wariant 2) ×1 (poz. 50); Sprzątacz Miasta A (wariant 2) ×1 (poz. 50) (wsparcie); Sprzątacz Miasta B (wariant 2) ×1 (poz. 50) (wsparcie); Sprzątacz Miasta B (wariant 2) ×1 (poz. 50) (wsparcie); Sprzątacz Miasta A (wariant 2) ×1 (poz. 50) (wsparcie); Sprzątacz Miasta B (wariant 2) ×1 (poz. 50) (wsparcie); Sprzątacz Miasta A (wariant 2) ×1 (poz. 50) (wsparcie)
+- **Fala 1:** Zamiatacz Miasta A (wariant 2) ×2 (poz. 50); Zamiatacz Miasta B (wariant 2) ×2 (poz. 50); Zamiatacz Miasta B (wariant 2) ×1 (poz. 50); Zamiatacz Miasta A (wariant 2) ×2 (poz. 50); Zamiatacz Miasta A (wariant 2) ×1 (poz. 50) (wsparcie); Zamiatacz Miasta B (wariant 2) ×1 (poz. 50) (wsparcie); Zamiatacz Miasta B (wariant 2) ×1 (poz. 50) (wsparcie); Zamiatacz Miasta A (wariant 2) ×1 (poz. 50) (wsparcie); Zamiatacz Miasta A (wariant 2) ×1 (poz. 50) (wsparcie); Zamiatacz Miasta B (wariant 2) ×1 (poz. 50) (wsparcie); Zamiatacz Miasta A (wariant 2) ×1 (poz. 50) (wsparcie)
+- **Fala 2:** Zamiatacz Miasta A (wariant 2) ×2 (poz. 50); Zamiatacz Miasta B (wariant 2) ×2 (poz. 50); Zamiatacz Miasta B (wariant 2) ×2 (poz. 50); Zamiatacz Miasta A (wariant 2) ×1 (poz. 50); Zamiatacz Miasta B (wariant 2) ×1 (poz. 50) (wsparcie); Zamiatacz Miasta B (wariant 2) ×1 (poz. 50) (wsparcie); Zamiatacz Miasta A (wariant 2) ×1 (poz. 50) (wsparcie); Zamiatacz Miasta A (wariant 2) ×1 (poz. 50) (wsparcie); Zamiatacz Miasta B (wariant 2) ×1 (poz. 50) (wsparcie); Zamiatacz Miasta B (wariant 2) ×1 (poz. 50) (wsparcie); Zamiatacz Miasta A (wariant 2) ×1 (poz. 50) (wsparcie)
+- **Fala 3:** Zamiatacz Miasta A (wariant 2) ×2 (poz. 50); Zamiatacz Miasta B (wariant 2) ×1 (poz. 50); Zamiatacz Miasta B (wariant 2) ×2 (poz. 50); Zamiatacz Miasta A (wariant 2) ×1 (poz. 50); Zamiatacz Miasta A (wariant 2) ×1 (poz. 50) (wsparcie); Zamiatacz Miasta B (wariant 2) ×1 (poz. 50) (wsparcie); Zamiatacz Miasta B (wariant 2) ×1 (poz. 50) (wsparcie); Zamiatacz Miasta A (wariant 2) ×1 (poz. 50) (wsparcie); Zamiatacz Miasta B (wariant 2) ×1 (poz. 50) (wsparcie); Zamiatacz Miasta A (wariant 2) ×1 (poz. 50) (wsparcie)
 
-#### Sprzątacz Miasta A (wariant 2)
+#### Zamiatacz Miasta A (wariant 2)
 
 *Wystąpienia w tej części: ×20 w 1 spotkaniu (poz. 50) · też jako wsparcie.*
 
@@ -9515,7 +9515,7 @@ otrzymuje o 20% mniej obrażeń od [Podpalenie], [Krwawienie], [Wstrząs], [Rozd
 
 *Opis:* Główne Ciało
 
-##### Umiejętność: Wydobycie Paliwa (×3)
+##### Umiejętność: Wysysanie paliwa (×3)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -9527,7 +9527,7 @@ otrzymuje o 20% mniej obrażeń od [Podpalenie], [Krwawienie], [Wstrząs], [Rozd
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Kłucie |          5 |         +4 |      2 |    1 |
 
-##### Umiejętność: Wywóz Śmieci
+##### Umiejętność: Wywóz śmieci
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -9541,7 +9541,7 @@ otrzymuje o 20% mniej obrażeń od [Podpalenie], [Krwawienie], [Wstrząs], [Rozd
 
 **Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
 
-#### Sprzątacz Miasta B (wariant 2)
+#### Zamiatacz Miasta B (wariant 2)
 
 *Wystąpienia w tej części: ×20 w 1 spotkaniu (poz. 50) · też jako wsparcie.*
 
@@ -9561,7 +9561,7 @@ otrzymuje o 20% mniej obrażeń od [Podpalenie], [Krwawienie], [Wstrząs], [Rozd
 
 *Opis:* Główne Ciało
 
-##### Umiejętność: Wydobycie Paliwa (×3)
+##### Umiejętność: Wysysanie paliwa (×3)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -9619,7 +9619,7 @@ otrzymuje o 20% mniej obrażeń od [Podpalenie], [Krwawienie], [Wstrząs], [Rozd
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                     |
 | ----------------- | ------------------------------------------- |

@@ -7,10 +7,9 @@
       "origin": "ai"
     },
     "dataList[id=136501].name": {
-      "pl": "Korpus",
+      "pl": "Tułów",
       "kr_sha256": "7e2e396e44f9f1c8e7d2e0557a3fa15e374b423411c8cd9978a1f391b53f3232",
-      "en_sha256": "6ccaa6415b5ee449e3c5c716f57b4608ebe3b780f5aa6b077bc5d8eee5d961f9",
-      "origin": "ai"
+      "en_sha256": "6ccaa6415b5ee449e3c5c716f57b4608ebe3b780f5aa6b077bc5d8eee5d961f9"
     },
     "dataList[id=1365].desc": {
       "pl": "Ogromny Bongi",
@@ -19,10 +18,9 @@
       "origin": "ai"
     },
     "dataList[id=1365].name": {
-      "pl": "Wielki Bongiczny Cesarz",
+      "pl": "Bąngi Impełatoł",
       "kr_sha256": "98a12e946e7c1242696c74eab9b665347c07f1a208902455c3ccf70d2905a79b",
-      "en_sha256": "9ea9be7c267bc8e3796b33ce26ad84edde511ad6510c2b826220a184d4d0d2d4",
-      "origin": "ai"
+      "en_sha256": "9ea9be7c267bc8e3796b33ce26ad84edde511ad6510c2b826220a184d4d0d2d4"
     },
     "dataList[id=138401].desc": {
       "pl": "Część",
@@ -31,10 +29,9 @@
       "origin": "ai"
     },
     "dataList[id=138401].name": {
-      "pl": "Korpus",
+      "pl": "Tułów",
       "kr_sha256": "7e2e396e44f9f1c8e7d2e0557a3fa15e374b423411c8cd9978a1f391b53f3232",
-      "en_sha256": "6ccaa6415b5ee449e3c5c716f57b4608ebe3b780f5aa6b077bc5d8eee5d961f9",
-      "origin": "ai"
+      "en_sha256": "6ccaa6415b5ee449e3c5c716f57b4608ebe3b780f5aa6b077bc5d8eee5d961f9"
     },
     "dataList[id=1384].desc": {
       "pl": "Rozdział 1: Pracownik G Corp. (wersja Bongi)",
@@ -43,10 +40,9 @@
       "origin": "ai"
     },
     "dataList[id=1384].name": {
-      "pl": "Bongirobal",
+      "pl": "Robal Bongi",
       "kr_sha256": "b1ab52c8b73b666861d6007217d3e07c17869b3959fca023663e0c734c3eb7f9",
-      "en_sha256": "f3c7aa44823171faddbf0714c50b748ee89faa489b24a35f5c80ce65b2bc5df2",
-      "origin": "ai"
+      "en_sha256": "f3c7aa44823171faddbf0714c50b748ee89faa489b24a35f5c80ce65b2bc5df2"
     },
     "dataList[id=138501].desc": {
       "pl": "Część",
@@ -55,10 +51,9 @@
       "origin": "ai"
     },
     "dataList[id=138501].name": {
-      "pl": "Korpus",
+      "pl": "Tułów",
       "kr_sha256": "7e2e396e44f9f1c8e7d2e0557a3fa15e374b423411c8cd9978a1f391b53f3232",
-      "en_sha256": "6ccaa6415b5ee449e3c5c716f57b4608ebe3b780f5aa6b077bc5d8eee5d961f9",
-      "origin": "ai"
+      "en_sha256": "6ccaa6415b5ee449e3c5c716f57b4608ebe3b780f5aa6b077bc5d8eee5d961f9"
     },
     "dataList[id=1385].desc": {
       "pl": "Rozdział 2: Ochroniarz (wersja Bongi)",
@@ -67,10 +62,9 @@
       "origin": "ai"
     },
     "dataList[id=1385].name": {
-      "pl": "Bongistraż",
+      "pl": "Gwardia Bongi",
       "kr_sha256": "914f0e4064e0445f3118043e3e6f279305c57baa471a99152efa5ab32bcf4ad2",
-      "en_sha256": "a460dda7516e5cb4b939ffadf765b9aaf51ee11c324a7a4347f7d7f875dffea7",
-      "origin": "ai"
+      "en_sha256": "a460dda7516e5cb4b939ffadf765b9aaf51ee11c324a7a4347f7d7f875dffea7"
     },
     "dataList[id=138601].desc": {
       "pl": "Część",
@@ -79,10 +73,9 @@
       "origin": "ai"
     },
     "dataList[id=138601].name": {
-      "pl": "Korpus",
+      "pl": "Tułów",
       "kr_sha256": "7e2e396e44f9f1c8e7d2e0557a3fa15e374b423411c8cd9978a1f391b53f3232",
-      "en_sha256": "6ccaa6415b5ee449e3c5c716f57b4608ebe3b780f5aa6b077bc5d8eee5d961f9",
-      "origin": "ai"
+      "en_sha256": "6ccaa6415b5ee449e3c5c716f57b4608ebe3b780f5aa6b077bc5d8eee5d961f9"
     },
     "dataList[id=1386].desc": {
       "pl": "Rozdział 3: Pracownik K Corp. (wersja Bongi)",
@@ -91,10 +84,9 @@
       "origin": "ai"
     },
     "dataList[id=1386].name": {
-      "pl": "Ochrona Bongi",
+      "pl": "Ochroniarz Bongi",
       "kr_sha256": "460ff35c69232f2a1daed8d7198cb66b450f6b7bb5da136422f7141d19300638",
-      "en_sha256": "232d6104369d0801e836b1268cc5b0257d92782ca34ab4fe28304262bfaeb5fa",
-      "origin": "ai"
+      "en_sha256": "232d6104369d0801e836b1268cc5b0257d92782ca34ab4fe28304262bfaeb5fa"
     },
     "dataList[id=138701].desc": {
       "pl": "Część",
@@ -103,10 +95,9 @@
       "origin": "ai"
     },
     "dataList[id=138701].name": {
-      "pl": "Korpus",
+      "pl": "Tułów",
       "kr_sha256": "7e2e396e44f9f1c8e7d2e0557a3fa15e374b423411c8cd9978a1f391b53f3232",
-      "en_sha256": "6ccaa6415b5ee449e3c5c716f57b4608ebe3b780f5aa6b077bc5d8eee5d961f9",
-      "origin": "ai"
+      "en_sha256": "6ccaa6415b5ee449e3c5c716f57b4608ebe3b780f5aa6b077bc5d8eee5d961f9"
     },
     "dataList[id=1387].desc": {
       "pl": "Ogromny Bongi",
@@ -117,8 +108,7 @@
     "dataList[id=1387].name": {
       "pl": "Fałszywy Bongi",
       "kr_sha256": "405518dd7dda05f46785153816f4d6437635bee8af19d593ea1a260dd805b69d",
-      "en_sha256": "cfbe76f311d0a694baea798e9f45eaa257fe95d46f36e296a25ff14863815b3f",
-      "origin": "ai"
+      "en_sha256": "cfbe76f311d0a694baea798e9f45eaa257fe95d46f36e296a25ff14863815b3f"
     },
     "dataList[id=91039].desc": {
       "pl": "Rozdział 1: Pracownik G Corp. (wersja Bongi)",
@@ -127,10 +117,9 @@
       "origin": "ai"
     },
     "dataList[id=91039].name": {
-      "pl": "Bongirobal",
+      "pl": "Robal Bongi",
       "kr_sha256": "b1ab52c8b73b666861d6007217d3e07c17869b3959fca023663e0c734c3eb7f9",
-      "en_sha256": "f3c7aa44823171faddbf0714c50b748ee89faa489b24a35f5c80ce65b2bc5df2",
-      "origin": "ai"
+      "en_sha256": "f3c7aa44823171faddbf0714c50b748ee89faa489b24a35f5c80ce65b2bc5df2"
     },
     "dataList[id=91040].desc": {
       "pl": "Rozdział 2: Ochroniarz (wersja Bongi)",
@@ -139,10 +128,9 @@
       "origin": "ai"
     },
     "dataList[id=91040].name": {
-      "pl": "Bongistraż",
+      "pl": "Gwardia Bongi",
       "kr_sha256": "914f0e4064e0445f3118043e3e6f279305c57baa471a99152efa5ab32bcf4ad2",
-      "en_sha256": "a460dda7516e5cb4b939ffadf765b9aaf51ee11c324a7a4347f7d7f875dffea7",
-      "origin": "ai"
+      "en_sha256": "a460dda7516e5cb4b939ffadf765b9aaf51ee11c324a7a4347f7d7f875dffea7"
     },
     "dataList[id=91041].desc": {
       "pl": "Rozdział 3: Pracownik K Corp. (wersja Bongi)",
@@ -151,10 +139,9 @@
       "origin": "ai"
     },
     "dataList[id=91041].name": {
-      "pl": "Ochrona Bongi",
+      "pl": "Ochroniarz Bongi",
       "kr_sha256": "460ff35c69232f2a1daed8d7198cb66b450f6b7bb5da136422f7141d19300638",
-      "en_sha256": "232d6104369d0801e836b1268cc5b0257d92782ca34ab4fe28304262bfaeb5fa",
-      "origin": "ai"
+      "en_sha256": "232d6104369d0801e836b1268cc5b0257d92782ca34ab4fe28304262bfaeb5fa"
     }
   }
 }

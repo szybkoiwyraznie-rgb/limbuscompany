@@ -270,51 +270,51 @@ And I have no choice but to admit it—this is who he is. Always has been.
 **Faust:** In the absence of a reasonably justifiable cause, such as a contract, engaging in battle with the City's corporate entities is strongly discouraged.
 **Heathcliff:** Yeah?! And we're just supposed to twiddle our thumbs while they drag him away?!
 **Rodion:** S-so where are ya taking him?
-**Pracownik 2. Klasy Pinframing:** A retrial will be scheduled for the execution of the exile's sentence.
+**Pracownik mocowania 2. klasy:** A retrial will be scheduled for the execution of the exile's sentence.
 **Dante:** Guys, just... just let's all calm down first.
 **Dante:** ... Can someone ask them to explain in more detail? We need to know what exactly is going on with Meursault's trial and exile order.
 **Gregor:** Uh... Hang on... I don't even know where I'd begin to ask...
-**Pracownik 2. Klasy Pinframing:** We will now take him into custody. Please submit a formal declaration of negotiation rights at a later date should you have any objections.
+**Pracownik mocowania 2. klasy:** We will now take him into custody. Please submit a formal declaration of negotiation rights at a later date should you have any objections.
 Ezra, who at least had some knowledge of N Corp., stepped forward while Gregor was still ransacking his brain to find the appropriate words to ask about Meursault's trial.
 **Ezra:** No, we're not objecting to anything *yet*... It's just that we're completely in the dark about what's going on here.
-**Pracownik 2. Klasy Pinframing:** Did the man himself tell you nothing?
+**Pracownik mocowania 2. klasy:** Did the man himself tell you nothing?
 For the first time, a look of puzzlement flickered across the dispassionate countenance of the N Corp. employee.
 **Ezra:** Well? Did he?
 **Ishmael:** No. Nothing at all—I don't even recall him hinting at it.
 **Yi Sang:** To our regret... Miss Ishmael speaks true.
-**Pracownik 2. Klasy Pinframing:** The suspect, Meursault, disobeyed the court's permanent exile order and remained in N Corp.'s District without authorization.
-**Pracownik 2. Klasy Pinframing:** Annex 3 of the Eviction Regulations permits a stay of up to 6 hours to account for the possibility of transit en route to other Districts...
-**Pracownik 2. Klasy Pinframing:** But 6 hours have already passed, and we have concluded that the purpose of the suspect's visit is not a transit stay. Does the defendant have any objections regarding this?
+**Pracownik mocowania 2. klasy:** The suspect, Meursault, disobeyed the court's permanent exile order and remained in N Corp.'s District without authorization.
+**Pracownik mocowania 2. klasy:** Annex 3 of the Eviction Regulations permits a stay of up to 6 hours to account for the possibility of transit en route to other Districts...
+**Pracownik mocowania 2. klasy:** But 6 hours have already passed, and we have concluded that the purpose of the suspect's visit is not a transit stay. Does the defendant have any objections regarding this?
 **Meursault:** None.
 **Outis:** ... Wait. How did his status suddenly change from "suspect" to "defendant"?
-**Pracownik 2. Klasy Pinframing:** Because the indictment has been filed as we spoke.
+**Pracownik mocowania 2. klasy:** Because the indictment has been filed as we spoke.
 **Dante:** …….
 **Outis:** …….
 Outis, who was glaring at Meursault, looked just one breath away from roaring a stream of reprimands that would probably begin with "Imbecile! Couldn't you have forewarned us?!" But, somehow, she managed to hold it in.
 **Kim w Bambusowym Kapeluszu:** Mind sharing the trial date with us, at least? As we've said, the man's told us nothing, nada, zilch about this predicament.
 **Yi Sang:** We would like to know whether there are any requirements for entering the courtroom as observers.
-**Pracownik 2. Klasy Pinframing:** The proceedings will convene today, in 3 hours.
-**Pracownik 2. Klasy Pinframing:** Although the trial won't be open to the public, you may, as close acquaintances of the defendant, be allowed to attend if you apply for seats in the observer gallery *now*.
+**Pracownik mocowania 2. klasy:** The proceedings will convene today, in 3 hours.
+**Pracownik mocowania 2. klasy:** Although the trial won't be open to the public, you may, as close acquaintances of the defendant, be allowed to attend if you apply for seats in the observer gallery *now*.
 **Outis:** The observer gallery... I don't assume there is any way for observers to intervene in the proceedings, correct?
-**Pracownik 2. Klasy Pinframing:** Correct, as it is generally the case. I'm... not sure why you would assume otherwise, though my knowledge is limited to trial proceedings at N Corp.
+**Pracownik mocowania 2. klasy:** Correct, as it is generally the case. I'm... not sure why you would assume otherwise, though my knowledge is limited to trial proceedings at N Corp.
 **Rodion:** W-wait! What about the jury? Can't we enter as part of the jury...?
-**Pracownik 2. Klasy Pinframing:** That option is not available.
+**Pracownik mocowania 2. klasy:** That option is not available.
 **Gregor:** Okay, it's a trial, and at trials, they have... Right, a lawyer. You gotta find a lawyer, don't you? Have you found a lawyer yet, Meursault?
 **Meursault:** No, I have not.
 **Ishmael:** Are you serious? Meursault was with us the whole time. When was he supposed to get a lawyer?!
 A very frustrated Ishmael yelled at a very flustered Gregor, who still seemed to be reeling from the shock of the news.
 **Gregor:** R-right, right...
 **Rodion:** Then... who's gonna mount a defense for him? Oh, I know—don'tcha people have something like court-appointed lawyers?
-**Pracownik 2. Klasy Pinframing:** That option is not available.
+**Pracownik mocowania 2. klasy:** That option is not available.
 **Meursault:** ... For this particular trial, the defendant may choose to defend himself in the absence of a lawyer.
 Meursault replied with calm and dry apathy, as though this entire affair didn't involve him at all.
-**Pracownik 2. Klasy Pinframing:** I believe that's sufficient explanation on the extraordinary circumstances.
+**Pracownik mocowania 2. klasy:** I believe that's sufficient explanation on the extraordinary circumstances.
 **Ishmael:** Wait, we still have—
-**Pracownik 2. Klasy Pinframing:** You'll need to secure a formal negotiation document if you have any remaining queries.
+**Pracownik mocowania 2. klasy:** You'll need to secure a formal negotiation document if you have any remaining queries.
 The employee cut us off in the indifferent tone of an overworked drone who couldn't be bothered anymore, then began dragging Meursault away.
 Meursault simply fell into step, surrendered to the momentum of his captors' feet.
 **Don Quixote:** Halt, good people...! Where be this courthouse in which the trial shall take place?!
-**Pracownik 2. Klasy Pinframing:** *sigh*
+**Pracownik mocowania 2. klasy:** *sigh*
 Directing a thoroughly put-upon look toward us, the employee answered Don Quixote's question with only a sigh and promptly left.
 **Don Quixote:** P-prithee, give us an answer at the very least!
 **Ishmael:** The Collectors in T Corp. were pretty rude, too, but... these people are really something else. It's like they're passive-aggressively trying to let us know that we're being a nuisance to them.
@@ -2756,16 +2756,16 @@ Outis, seemingly the first to make sense of the situation, turned in my directio
 **Dante:** We'd always be returned to the Fount whenever we failed...
 **Dante:** But there were times when we were sent back a bit differently.
 **Meursault:** ... In a manner resembling Liquidation.
-**Nadzorca?:** By way of the false god's shard, ye would elect to forsake your duty than surrender to your punishment with due contrition...?
+**Strażnik Więzienny?:** By way of the false god's shard, ye would elect to forsake your duty than surrender to your punishment with due contrition...?
 **Faust:** Then that's the one who...
 **Dante:** Yeah. The reason we've never been allowed to make a *real* choice in the Grand Magasin.
 **Meursault:** ......
 **Meursault:** What is your decision, Manager?
-**Nadzorca?:** Hearken to me, ye who have sinned...
-**Nadzorca?:** The lot of those who have sinned... is to submit to the order and law as ordained...
+**Strażnik Więzienny?:** Hearken to me, ye who have sinned...
+**Strażnik Więzienny?:** The lot of those who have sinned... is to submit to the order and law as ordained...
 **Dante:** ... I have no idea if I'm making the right decision, but...
 **Dante:** ... It's time we did something different.
-**Nadzorca?:** ... Ye shall writhe and suffer... in the pain ye have visited upon yourself...!
+**Strażnik Więzienny?:** ... Ye shall writhe and suffer... in the pain ye have visited upon yourself...!
 
 *— W trakcie walki —*
 
@@ -2773,18 +2773,18 @@ Outis, seemingly the first to make sense of the situation, turned in my directio
 **Hong Lu:** We've fought plenty of people who regenerate or heal themselves, but the way he does it seems...
 **Sinclair:** ... It's almost like he turned back time. Like you do, Manager.
 **Dante:** .......
-**Nadzorca?:** Naught but a futile struggle in a sealed world...
-**Nadzorca?:** Ye have nowhere to flee...
-**Nadzorca?:** The candles that lay bare the sins... shall never dim...
-**Nadzorca?:** Nor shall the pursuance of punishment for those who have sinned... ever cease...
+**Strażnik Więzienny?:** Naught but a futile struggle in a sealed world...
+**Strażnik Więzienny?:** Ye have nowhere to flee...
+**Strażnik Więzienny?:** The candles that lay bare the sins... shall never dim...
+**Strażnik Więzienny?:** Nor shall the pursuance of punishment for those who have sinned... ever cease...
 **Meursault:** ... I have no reason to flee. Even if a way exists.
-**Nadzorca?:** O Sinful One... what is... thy purpose...?
+**Strażnik Więzienny?:** O Sinful One... what is... thy purpose...?
 **Meursault:** ... To follow the Manager's judgment.
-**Nadzorca?:** The sinful one... is yet...
-**Nadzorca?:** ... to comprehend... the weight of his sin...
-**Nadzorca?:** Neither the order of things... nor time itself... shall stand in thy support...
-**Nadzorca?:** Never shalt thou elect... to walk the path of iniquity again...
-**Nadzorca?:** And so, thou who hast sinned... now shall commence... thine unending penance...!
+**Strażnik Więzienny?:** The sinful one... is yet...
+**Strażnik Więzienny?:** ... to comprehend... the weight of his sin...
+**Strażnik Więzienny?:** Neither the order of things... nor time itself... shall stand in thy support...
+**Strażnik Więzienny?:** Never shalt thou elect... to walk the path of iniquity again...
+**Strażnik Więzienny?:** And so, thou who hast sinned... now shall commence... thine unending penance...!
 
 *— W trakcie walki —*
 

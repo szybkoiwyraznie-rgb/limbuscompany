@@ -7,10 +7,9 @@
       "origin": "ai"
     },
     "dataList[id=128901].name": {
-      "pl": "Odwrócenie Uwagi",
+      "pl": "Odwrócenie uwagi",
       "kr_sha256": "f140ee233cca4fdcfcf69ca9fe0f2bd2c245c44fc1fdcf07202cdc2663885177",
-      "en_sha256": "cb09c599618476f24605b2844680f290599d1cf61c5a91140c28b266e8786a21",
-      "origin": "ai"
+      "en_sha256": "cb09c599618476f24605b2844680f290599d1cf61c5a91140c28b266e8786a21"
     },
     "dataList[id=128902].desc": {
       "pl": "przy trafieniu Atakiem Jednostronnym, nakłada 1 [NervousImpairment]",
@@ -19,10 +18,9 @@
       "origin": "ai"
     },
     "dataList[id=128902].name": {
-      "pl": "Zanurzone Ostrze",
+      "pl": "Zatrute ostrze",
       "kr_sha256": "29fa645af9205c7d431ee2ae243febf7cc689b3e43a0dc27ccb2677d9987027e",
-      "en_sha256": "4ac777d270744048324781cdd68e18e60b7785c93bca042c2d40a21a5305c6e0",
-      "origin": "ai"
+      "en_sha256": "4ac777d270744048324781cdd68e18e60b7785c93bca042c2d40a21a5305c6e0"
     },
     "dataList[id=128903].desc": {
       "pl": "na początku tury, przywraca 3 SP za każdego ocalałego sojusznika",
@@ -31,10 +29,9 @@
       "origin": "ai"
     },
     "dataList[id=128903].name": {
-      "pl": "Kult Otchłani",
+      "pl": "Kult Głębin",
       "kr_sha256": "48a0cb2f82c4e34712fef8e9bc06b8bbe62886b2eb93a7483c582bcd02c8d05a",
-      "en_sha256": "2254bfa9af8c451f4d635777201b83a718f3bd0997fb9063fe0fca70dd029a1c",
-      "origin": "ai"
+      "en_sha256": "2254bfa9af8c451f4d635777201b83a718f3bd0997fb9063fe0fca70dd029a1c"
     },
     "dataList[id=9102701].desc": {
       "pl": "nakłada o 1 więcej Siły [Sinking] przy trafieniu celów bez [Sinking]",
@@ -43,10 +40,9 @@
       "origin": "ai"
     },
     "dataList[id=9102701].name": {
-      "pl": "Groza Otchłani",
+      "pl": "Groza Głębin",
       "kr_sha256": "4838bdb71fed3f000f18259a92d0572215afa7072fe49f953d1bf1f4e681dc2f",
-      "en_sha256": "bfc1980ae2ade7e558dd4658c5882deccb6e21884e3d437962e2225b28110584",
-      "origin": "ai"
+      "en_sha256": "bfc1980ae2ade7e558dd4658c5882deccb6e21884e3d437962e2225b28110584"
     },
     "dataList[id=9102801].desc": {
       "pl": "nakłada o 2 więcej Siły [Sinking] przy trafieniu celów bez [Sinking]",
@@ -55,10 +51,9 @@
       "origin": "ai"
     },
     "dataList[id=9102801].name": {
-      "pl": "Groza Otchłani",
+      "pl": "Groza Głębin",
       "kr_sha256": "4838bdb71fed3f000f18259a92d0572215afa7072fe49f953d1bf1f4e681dc2f",
-      "en_sha256": "bfc1980ae2ade7e558dd4658c5882deccb6e21884e3d437962e2225b28110584",
-      "origin": "ai"
+      "en_sha256": "bfc1980ae2ade7e558dd4658c5882deccb6e21884e3d437962e2225b28110584"
     },
     "dataList[id=9102802].desc": {
       "pl": "gdy jednostka znajduje się na [NetherseaBrandUnit]: zyskuje Moc Starcia +2, a nakładane przy trafieniu [NervousImpairment] są podwojone",
@@ -67,10 +62,9 @@
       "origin": "ai"
     },
     "dataList[id=9102802].name": {
-      "pl": "Utopia Piętna Morza Otchłani",
+      "pl": "Raj Znamienia Głębin",
       "kr_sha256": "bc2dbbd773c34e99599d2f39d87913ad86d2f63856a9e65cb6c9f713f415b0eb",
-      "en_sha256": "cae58f7325ea08130daa225b00598d30cbd4611b9e0a558326160fcc5df8867f",
-      "origin": "ai"
+      "en_sha256": "cae58f7325ea08130daa225b00598d30cbd4611b9e0a558326160fcc5df8867f"
     },
     "dataList[id=9102901].desc": {
       "pl": "w stanie [WaitingforCommandMod] nie używa Umiejętności ataku, dopóki nie otrzyma obrażeń.\n\ngdy jednostka otrzyma obrażenia w stanie [WaitingforCommandMod], przechodzi w stan [ParticipationMod] i od następnej tury używa Umiejętności ataku",
@@ -79,10 +73,9 @@
       "origin": "ai"
     },
     "dataList[id=9102901].name": {
-      "pl": "W Gotowości",
+      "pl": "Oczekiwanie na rozkaz",
       "kr_sha256": "9173285132e3a18a5c7375081918586dc257ed3222c9985abe498dc16d2a68b6",
-      "en_sha256": "fcd589c1bc20cd2df52fad1f802dd6c09654fd29048b78260567223fa2b8ef69",
-      "origin": "ai"
+      "en_sha256": "fcd589c1bc20cd2df52fad1f802dd6c09654fd29048b78260567223fa2b8ef69"
     },
     "dataList[id=9102902].desc": {
       "pl": "na początku tury w stanie [ParticipationMod]:\n- nakłada 3 [NervousImpairment] wszystkim wrogom z mniej niż 15 [NervousImpairment]\n- Minimalna i Maksymalna Szybkość +3\nzyskuje 1 [AttackUp] za każde 10% brakującego HP (maks. 8)\n\nna koniec tury w stanie [ParticipationMod], otrzymuje stałe obrażenia równe 10% HP",
@@ -91,10 +84,9 @@
       "origin": "ai"
     },
     "dataList[id=9102902].name": {
-      "pl": "Gotowy do Walki",
+      "pl": "Wejście do walki",
       "kr_sha256": "48d2c6bfdd0d2f2c5c76cd8c072d08aaf5774cac45e6f6c3094a8ead2f9aa360",
-      "en_sha256": "34620ff10a55a5d7e03404e31bf7c8aefc32f0ea5650a3ebca495a659b685cd4",
-      "origin": "ai"
+      "en_sha256": "34620ff10a55a5d7e03404e31bf7c8aefc32f0ea5650a3ebca495a659b685cd4"
     },
     "dataList[id=9102903].desc": {
       "pl": "podczas Starcia z celem albo przy trafieniu Atakiem Jednostronnym, nakłada 2 [NervousImpairment] na cel\n- jeżeli jednostka znajduje się na [NetherseaBrandUnit], nakłada dodatkowo 1 [NervousImpairment]",
@@ -103,10 +95,9 @@
       "origin": "ai"
     },
     "dataList[id=9102903].name": {
-      "pl": "Odruchy Przetrwania",
+      "pl": "Odruch przetrwania",
       "kr_sha256": "3fc52ed656e43bd30cd810587dfc7aa6679b0b86a6ea9c732085ff51a5a8787a",
-      "en_sha256": "452e5d924fa7e7788ebf319f410a90bb0400bc91e8a2625ba7a1859e2bc9b75e",
-      "origin": "ai"
+      "en_sha256": "452e5d924fa7e7788ebf319f410a90bb0400bc91e8a2625ba7a1859e2bc9b75e"
     },
     "dataList[id=9102904].desc": {
       "pl": "gdy jednostka znajduje się na [NetherseaBrandUnit]: zyskuje Moc Końcowa +2 i Moc Monety +2, a nakładane przy trafieniu [NervousImpairment] są podwojone",
@@ -115,10 +106,9 @@
       "origin": "ai"
     },
     "dataList[id=9102904].name": {
-      "pl": "Utopia Piętna Morza Otchłani",
+      "pl": "Raj Znamienia Głębin",
       "kr_sha256": "bc2dbbd773c34e99599d2f39d87913ad86d2f63856a9e65cb6c9f713f415b0eb",
-      "en_sha256": "cae58f7325ea08130daa225b00598d30cbd4611b9e0a558326160fcc5df8867f",
-      "origin": "ai"
+      "en_sha256": "cae58f7325ea08130daa225b00598d30cbd4611b9e0a558326160fcc5df8867f"
     },
     "dataList[id=9103001].desc": {
       "pl": "-0.5 do Odporności na wszystkie Atrybuty",
@@ -127,10 +117,9 @@
       "origin": "ai"
     },
     "dataList[id=9103001].name": {
-      "pl": "Dogłębne Poznanie",
+      "pl": "Głębokie poznanie",
       "kr_sha256": "fb35b9892e08eef1c09727c60da5aa8396cf543369799fba2eb51d47347122be",
-      "en_sha256": "3000aa6d7b18a7847007ee8d484a53fdd1b4efc9941a4a1d99db37a61f333d5e",
-      "origin": "ai"
+      "en_sha256": "3000aa6d7b18a7847007ee8d484a53fdd1b4efc9941a4a1d99db37a61f333d5e"
     },
     "dataList[id=9103002].desc": {
       "pl": "po śmierci, tworzy [NetherseaBrandUnit] na terenie jednostek sojuszniczych w następnej turze.",
@@ -139,10 +128,9 @@
       "origin": "ai"
     },
     "dataList[id=9103002].name": {
-      "pl": "Instynkt Rozprzestrzeniania",
+      "pl": "Instynkt rozprzestrzeniania",
       "kr_sha256": "f581bade39956b6a3015aacd90b8ae525ff6937928deae4855a9d3cfc52992da",
-      "en_sha256": "3be89c048eefe61664b59f02b0f1483710c2e9336444689971a8c96ee6354ff9",
-      "origin": "ai"
+      "en_sha256": "3be89c048eefe61664b59f02b0f1483710c2e9336444689971a8c96ee6354ff9"
     },
     "dataList[id=9103003].desc": {
       "pl": "gdy jednostka znajduje się na [NetherseaBrandUnit]: zyskuje Moc Końcowa +1 i Moc Monety +1, a nakładane przy trafieniu [NervousImpairment] są podwojone",
@@ -151,10 +139,9 @@
       "origin": "ai"
     },
     "dataList[id=9103003].name": {
-      "pl": "Utopia Piętna Morza Otchłani",
+      "pl": "Raj Znamienia Głębin",
       "kr_sha256": "bc2dbbd773c34e99599d2f39d87913ad86d2f63856a9e65cb6c9f713f415b0eb",
-      "en_sha256": "cae58f7325ea08130daa225b00598d30cbd4611b9e0a558326160fcc5df8867f",
-      "origin": "ai"
+      "en_sha256": "cae58f7325ea08130daa225b00598d30cbd4611b9e0a558326160fcc5df8867f"
     },
     "dataList[id=9103101].desc": {
       "pl": "Umiejętności ataku wyznaczają najbliższego wroga jako główny cel i wybierają cele drugorzędne od przodu\n\n\ngdy jednostka znajduje się na [NetherseaBrandUnit]...\n- wyznacza najdalszego wroga jako cel, a wszystkie Monety Umiejętności zmieniają się w [SuperCoin]y\n- zyskuje Moc Końcowa +2 i Moc Monety +2; nakładane przy trafieniu [NervousImpairment] są podwojone",
@@ -163,10 +150,9 @@
       "origin": "ai"
     },
     "dataList[id=9103101].name": {
-      "pl": "Utopia Piętna Morza Otchłani",
+      "pl": "Raj Znamienia Głębin",
       "kr_sha256": "bc2dbbd773c34e99599d2f39d87913ad86d2f63856a9e65cb6c9f713f415b0eb",
-      "en_sha256": "cae58f7325ea08130daa225b00598d30cbd4611b9e0a558326160fcc5df8867f",
-      "origin": "ai"
+      "en_sha256": "cae58f7325ea08130daa225b00598d30cbd4611b9e0a558326160fcc5df8867f"
     },
     "dataList[id=9103101].summary": {
       "pl": "gdy jednostka znajduje się na [NetherseaBrandUnit], Umiejętności są wzmocnione",
@@ -181,10 +167,9 @@
       "origin": "ai"
     },
     "dataList[id=9103201].name": {
-      "pl": "Usuwanie Gruzu",
+      "pl": "Usuwanie szczątków",
       "kr_sha256": "adc90855e5df2f1a1a9c04aeb38c9e64f0192c0d2f8b54d1b7f866b15173aed2",
-      "en_sha256": "2d78bcc416b37eab1b1fc397ab34e37bc943d903e5afcf5c1acf2ac2fabf4e1d",
-      "origin": "ai"
+      "en_sha256": "2d78bcc416b37eab1b1fc397ab34e37bc943d903e5afcf5c1acf2ac2fabf4e1d"
     },
     "dataList[id=9103201].summary": {
       "pl": "usuwa całe [NetherseaBrandUnit] z pola walki",

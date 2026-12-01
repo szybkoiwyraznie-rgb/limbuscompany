@@ -21,8 +21,7 @@
     "dataList[id=136501].levelList[level=1].name": {
       "pl": "Ko!",
       "kr_sha256": "78c1be963166feae4cb72fc028d43d5d9ffee87bd0507dda7b791cd7bd58d852",
-      "en_sha256": "8513595ffa67acd941f2cfee45a2ff0769d23f38831dc6f060e55bdcb6f3cd06",
-      "origin": "ai"
+      "en_sha256": "8513595ffa67acd941f2cfee45a2ff0769d23f38831dc6f060e55bdcb6f3cd06"
     },
     "dataList[id=136502].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
@@ -85,10 +84,9 @@
       "origin": "ai"
     },
     "dataList[id=136502].levelList[level=1].name": {
-      "pl": "Kokoo!",
+      "pl": "Kuko!",
       "kr_sha256": "f7099ea48f0b7a378d3ee80d8325840327887cddb7f66c38208e707610433157",
-      "en_sha256": "cde848e90ae9dc0ac7e6318c5e9d7de8ad5af9a483ed9d6ce156ff79011d9859",
-      "origin": "ai"
+      "en_sha256": "cde848e90ae9dc0ac7e6318c5e9d7de8ad5af9a483ed9d6ce156ff79011d9859"
     },
     "dataList[id=136503].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
@@ -127,10 +125,9 @@
       "origin": "ai"
     },
     "dataList[id=136503].levelList[level=1].name": {
-      "pl": "Kokoko!",
+      "pl": "Pokok!",
       "kr_sha256": "ff137983b0556081b47f9df09e56d009931b09c0c27be6bed3eb55ecd19b81bf",
-      "en_sha256": "ad994a36a22b3e7a598843ff6aa7aaa91a98fe0624d1636abe55fd1301d1933e",
-      "origin": "ai"
+      "en_sha256": "ad994a36a22b3e7a598843ff6aa7aaa91a98fe0624d1636abe55fd1301d1933e"
     },
     "dataList[id=136504].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
@@ -151,10 +148,9 @@
       "origin": "ai"
     },
     "dataList[id=136504].levelList[level=1].name": {
-      "pl": "Kokokoo!",
+      "pl": "Pukokok!",
       "kr_sha256": "b28ea6237b5691c813592691da5ab105c88af1493038da1f2ec52247212b3d35",
-      "en_sha256": "77d3c34cba01bdce4d7431bcf7e65e7a07bf72a95d91f55048b85dd3a1650d65",
-      "origin": "ai"
+      "en_sha256": "77d3c34cba01bdce4d7431bcf7e65e7a07bf72a95d91f55048b85dd3a1650d65"
     },
     "dataList[id=136505].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
@@ -217,10 +213,9 @@
       "origin": "ai"
     },
     "dataList[id=136505].levelList[level=1].name": {
-      "pl": "Kokokokoko!",
+      "pl": "Pąkopokąk!",
       "kr_sha256": "bb575d3603a055bf096f3721a49837cfe4696ec13e99216b4d6b4cf216de01f8",
-      "en_sha256": "62a49d58b039ae2d33b16cf083cce92a36fc70f37157be350403e83e9c109314",
-      "origin": "ai"
+      "en_sha256": "62a49d58b039ae2d33b16cf083cce92a36fc70f37157be350403e83e9c109314"
     },
     "dataList[id=136506].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
@@ -235,10 +230,9 @@
       "origin": "ai"
     },
     "dataList[id=136506].levelList[level=1].name": {
-      "pl": "Kchko!",
+      "pl": "Kukuk!",
       "kr_sha256": "b7e104384cf9fa512d81e56b00e8209179b6ebccb1c7f52b8d13fd8559e73c34",
-      "en_sha256": "cca92dadbb88b01bdba711a1fbbc9ebb12de79bddd538d183d565a00f7356535",
-      "origin": "ai"
+      "en_sha256": "cca92dadbb88b01bdba711a1fbbc9ebb12de79bddd538d183d565a00f7356535"
     },
     "dataList[id=138701].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] cel przywraca 5 Poczytalności",
@@ -255,8 +249,7 @@
     "dataList[id=138701].levelList[level=1].name": {
       "pl": "Kgh!",
       "kr_sha256": "d38553abc847110ca630b971bd63fe2128a09e9227619a0387b1ac5717f0d1d3",
-      "en_sha256": "83d8352b7d69e66f994cb5d2379387b096f404a9422de148ac602e4532c1ef0e",
-      "origin": "ai"
+      "en_sha256": "83d8352b7d69e66f994cb5d2379387b096f404a9422de148ac602e4532c1ef0e"
     },
     "dataList[id=138702].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] Nakłada 2 [Vibration]",
@@ -283,10 +276,9 @@
       "origin": "ai"
     },
     "dataList[id=138702].levelList[level=1].name": {
-      "pl": "Khgh",
+      "pl": "Kghk",
       "kr_sha256": "1fbc68729da71737234fe7fb78fdafc837f0a949026dd380a8282249a53bda8c",
-      "en_sha256": "abca9733823cb29384fc15b9aa7f7da903bf880d78e678216c9023d1ba58d688",
-      "origin": "ai"
+      "en_sha256": "abca9733823cb29384fc15b9aa7f7da903bf880d78e678216c9023d1ba58d688"
     },
     "dataList[id=138703].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] Nakłada +1 Licznika [Vibration]",
@@ -301,10 +293,9 @@
       "origin": "ai"
     },
     "dataList[id=138703].levelList[level=1].name": {
-      "pl": "Kwiko!",
+      "pl": "Kghik",
       "kr_sha256": "70b722acc4248e6a54ba0360d5909d10e84938709ecf6a01d5af0c114704f56a",
-      "en_sha256": "20eec96b379b8850446f46ac8d1f9ecf1953b56e7f4e52a870ce8c8c1c21a44c",
-      "origin": "ai"
+      "en_sha256": "20eec96b379b8850446f46ac8d1f9ecf1953b56e7f4e52a870ce8c8c1c21a44c"
     },
     "dataList[id=138704].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] uruchamia [VibrationExplosion]",
@@ -315,8 +306,7 @@
     "dataList[id=138704].levelList[level=1].name": {
       "pl": "Khk",
       "kr_sha256": "d15beeb9412da7b36973bbafb69d271af52036ebca874721bc8f3fe790d85124",
-      "en_sha256": "22b198650052673e4ffcd764541b15278a55d63d30a083e72377c894010f1833",
-      "origin": "ai"
+      "en_sha256": "22b198650052673e4ffcd764541b15278a55d63d30a083e72377c894010f1833"
     },
     "dataList[id=138705].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] uruchamia [VibrationExplosion]",
@@ -343,10 +333,9 @@
       "origin": "ai"
     },
     "dataList[id=138705].levelList[level=1].name": {
-      "pl": "Apokalipsa Drobiu",
+      "pl": "Koniec kurczaków",
       "kr_sha256": "17046c14a6e522f70bed7e6dc5409c64505a37a429e4a6c2e241943e4288257d",
-      "en_sha256": "a19597050c628ccaa6ff440b1440f7bb10d084f77581fc4a680c6ef13f5cc65a",
-      "origin": "ai"
+      "en_sha256": "a19597050c628ccaa6ff440b1440f7bb10d084f77581fc4a680c6ef13f5cc65a"
     },
     "dataList[id=138706].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
@@ -361,10 +350,9 @@
       "origin": "ai"
     },
     "dataList[id=138706].levelList[level=1].name": {
-      "pl": "Kghgh",
+      "pl": "Kghhk",
       "kr_sha256": "f64b08edcf2b1290e4daf7f80c89aee825f25618a4c7b7ca9680a94791eda5c9",
-      "en_sha256": "c3735932b4c47ce196bc0df402d913c5fe6e93f71d763b4f3b4496481b35f2e3",
-      "origin": "ai"
+      "en_sha256": "c3735932b4c47ce196bc0df402d913c5fe6e93f71d763b4f3b4496481b35f2e3"
     }
   }
 }

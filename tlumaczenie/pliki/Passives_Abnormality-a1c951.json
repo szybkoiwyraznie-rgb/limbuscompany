@@ -9,8 +9,7 @@
     "dataList[id=811301].name": {
       "pl": "Rechot Santaty",
       "kr_sha256": "e42fee3a143d6007b793f827e645fee3e0cfc3bbc0703a84429c20089f4eea46",
-      "en_sha256": "025a937fa1d80b65f5d320460d73154c7b15389eeeec9ed4454f1e75394971b0",
-      "origin": "ai"
+      "en_sha256": "025a937fa1d80b65f5d320460d73154c7b15389eeeec9ed4454f1e75394971b0"
     },
     "dataList[id=811302].desc": {
       "pl": "traci wszystkie Liczniki [Charge], gdy przechodzi w Przełamanie.",
@@ -19,10 +18,9 @@
       "origin": "ai"
     },
     "dataList[id=811302].name": {
-      "pl": "Gaśnięcie Światełek",
+      "pl": "Zgaszone lampki",
       "kr_sha256": "84a458758e7cd1b2251f95db5facf82c1a8cdf1177d38893e8c25dab3dc41930",
-      "en_sha256": "743e5d91843b853c7f9ac060eb2b438e18514bfde98f1857894e1a5c3984bada",
-      "origin": "ai"
+      "en_sha256": "743e5d91843b853c7f9ac060eb2b438e18514bfde98f1857894e1a5c3984bada"
     },
     "dataList[id=811303].desc": {
       "pl": "traci 1 [Breath], gdy otrzymuje trafienie od Umiejętności ataku",
@@ -31,10 +29,9 @@
       "origin": "ai"
     },
     "dataList[id=811303].name": {
-      "pl": "Rozproszony Oddech",
+      "pl": "Rozproszony oddech",
       "kr_sha256": "a128735178071b8f23dc2813a451487a1aae34bb346400e646eae1c40b45dc4d",
-      "en_sha256": "00c48b3fd67f92dae18d36d8318c773dbec63ead0e215a47a2678d40b417a9bd",
-      "origin": "ai"
+      "en_sha256": "00c48b3fd67f92dae18d36d8318c773dbec63ead0e215a47a2678d40b417a9bd"
     },
     "dataList[id=811304].desc": {
       "pl": "Moc Bazowa „Pakuję” -2, jeżeli Część „Worek z Prezentami” została zniszczona.",
@@ -45,8 +42,7 @@
     "dataList[id=811304].name": {
       "pl": "NIE MOGĘ ZAPAKOWAĆ PREZENTÓW!!",
       "kr_sha256": "f78ff42ffcc43d067962eb59331102c1dd8021740a33d82825edc87849dd76da",
-      "en_sha256": "5ce23d0f3e833b3250e769c486d4d68216aa3092e4b43bb7e8552649666626c4",
-      "origin": "ai"
+      "en_sha256": "5ce23d0f3e833b3250e769c486d4d68216aa3092e4b43bb7e8552649666626c4"
     }
   }
 }

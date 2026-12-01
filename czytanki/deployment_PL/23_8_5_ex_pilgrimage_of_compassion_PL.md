@@ -6,9 +6,9 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 ### Etap 1 · Nieznane Morze
 
-- **Fala 1:** Ślizgacz Morskiej Niziny ×7 (poz. 50); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie)
+- **Fala 1:** Ślizgacz z Dna Morza ×7 (poz. 50); Ślizgacz z Dna Morza ×1 (poz. 50) (wsparcie); Ślizgacz z Dna Morza ×1 (poz. 50) (wsparcie); Ślizgacz z Dna Morza ×1 (poz. 50) (wsparcie); Ślizgacz z Dna Morza ×1 (poz. 50) (wsparcie); Ślizgacz z Dna Morza ×1 (poz. 50) (wsparcie)
 
-#### Ślizgacz Morskiej Niziny
+#### Ślizgacz z Dna Morza
 
 *Wystąpienia w tej części: ×86 w 12 spotkaniach (poz. 50) · też jako wsparcie.*
 
@@ -23,13 +23,13 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Opis:* Standardowy Wróg
 
-##### Umiejętność: Rozbicie
+##### Umiejętność: Grzmotnięcie
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Obuch |          3 |         +5 |      1 |    1 |
 
-##### Umiejętność: Rozrzucanie Strzępów
+##### Umiejętność: Rozszarpanie
 
 | Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
@@ -37,16 +37,16 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Pasywki:**
 
-- **Groza Otchłani** — nakłada o 2 więcej Siły [Zatonięcie] przy trafieniu celów bez [Zatonięcie]
-- **Utopia Piętna Morza Otchłani** — gdy jednostka znajduje się na [Piętno Morza Otchłani]: zyskuje Moc Starcia +2, a nakładane przy trafieniu [Uszkodzenie Nerwów] są podwojone
+- **Groza Głębin** — nakłada o 2 więcej Siły [Zatonięcie] przy trafieniu celów bez [Zatonięcie]
+- **Raj Znamienia Głębin** — gdy jednostka znajduje się na [Piętno Morza Otchłani]: zyskuje Moc Starcia +2, a nakładane przy trafieniu [Uszkodzenie Nerwów] są podwojone
 
 ### Etap 4 · Statek Masas
 
-- **Fala 1:** Biegacz Wybrzeża ×4 (poz. 48); Ślizgacz Morskiej Niziny ×3 (poz. 50); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie)
+- **Fala 1:** Szaleniec z Wybrzeża ×4 (poz. 48); Ślizgacz z Dna Morza ×3 (poz. 50); Szaleniec z Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz z Dna Morza ×1 (poz. 50) (wsparcie); Szaleniec z Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz z Dna Morza ×1 (poz. 50) (wsparcie); Szaleniec z Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz z Dna Morza ×1 (poz. 50) (wsparcie); Szaleniec z Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz z Dna Morza ×1 (poz. 50) (wsparcie); Szaleniec z Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz z Dna Morza ×1 (poz. 50) (wsparcie); Szaleniec z Wybrzeża ×1 (poz. 48) (wsparcie); Szaleniec z Wybrzeża ×1 (poz. 48) (wsparcie); Szaleniec z Wybrzeża ×1 (poz. 48) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Ślizgacz Morskiej Niziny.*
+*Opis przy wcześniejszym spotkaniu: Ślizgacz z Dna Morza.*
 
-#### Biegacz Wybrzeża
+#### Szaleniec z Wybrzeża
 
 *Wystąpienia w tej części: ×106 w 10 spotkaniach (poz. 48) · też jako wsparcie.*
 
@@ -61,7 +61,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Opis:* Standardowy Wróg
 
-##### Umiejętność: Gryzienie
+##### Umiejętność: Rozszarpanie zębami
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -75,15 +75,15 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Pasywki:**
 
-- **Groza Otchłani** — nakłada o 1 więcej Siły [Zatonięcie] przy trafieniu celów bez [Zatonięcie]
+- **Groza Głębin** — nakłada o 1 więcej Siły [Zatonięcie] przy trafieniu celów bez [Zatonięcie]
 
 ### Etap 5 · Mała Fala
 
-- **Fala 1:** Biegacz Wybrzeża ×4 (poz. 48); Ślizgacz Morskiej Niziny ×2 (poz. 50); Żniwiarz Morskiej Niecki ×1 (poz. 57); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie)
+- **Fala 1:** Szaleniec z Wybrzeża ×4 (poz. 48); Ślizgacz z Dna Morza ×2 (poz. 50); Żniwiarz z Zatoki ×1 (poz. 57); Szaleniec z Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz z Dna Morza ×1 (poz. 50) (wsparcie); Szaleniec z Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz z Dna Morza ×1 (poz. 50) (wsparcie); Szaleniec z Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz z Dna Morza ×1 (poz. 50) (wsparcie); Szaleniec z Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz z Dna Morza ×1 (poz. 50) (wsparcie); Szaleniec z Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz z Dna Morza ×1 (poz. 50) (wsparcie); Szaleniec z Wybrzeża ×1 (poz. 48) (wsparcie); Szaleniec z Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz z Dna Morza ×1 (poz. 50) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Biegacz Wybrzeża, Ślizgacz Morskiej Niziny.*
+*Opis przy wcześniejszym spotkaniu: Szaleniec z Wybrzeża, Ślizgacz z Dna Morza.*
 
-#### Żniwiarz Morskiej Niecki
+#### Żniwiarz z Zatoki
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 57).*
 
@@ -98,19 +98,19 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Opis:* Standardowy Wróg
 
-##### Umiejętność: Skrawkowanie Życia
+##### Umiejętność: Nacięcie życia
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          6 |         +3 |      2 |    1 |
 
-##### Umiejętność: Furia
+##### Umiejętność: Szał
 
 | Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Cięcie |          8 |         +2 |      3 |    1 |
 
-##### Umiejętność: Zbiór Substancji Odżywczych
+##### Umiejętność: Zbiór pożywienia
 
 | Poz. | Grzech   | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | -------------- | ---------: | ---------: | -----: | ---: |
@@ -118,24 +118,24 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Pasywki:**
 
-- **W Gotowości** — w stanie [Stan Oczekiwania] nie używa Umiejętności ataku, dopóki nie otrzyma obrażeń.
+- **Oczekiwanie na rozkaz** — w stanie [Stan Oczekiwania] nie używa Umiejętności ataku, dopóki nie otrzyma obrażeń.
 
 gdy jednostka otrzyma obrażenia w stanie [Stan Oczekiwania], przechodzi w stan [Stan Bojowy] i od następnej tury używa Umiejętności ataku
-- **Gotowy do Walki** — na początku tury w stanie [Stan Bojowy]:
+- **Wejście do walki** — na początku tury w stanie [Stan Bojowy]:
 - nakłada 3 [Uszkodzenie Nerwów] wszystkim wrogom z mniej niż 15 [Uszkodzenie Nerwów]
 - Minimalna i Maksymalna Szybkość +3
 zyskuje 1 [Wzrost Poziomu Ataku] za każde 10% brakującego HP (maks. 8)
 
 na koniec tury w stanie [Stan Bojowy], otrzymuje stałe obrażenia równe 10% HP
-- **Odruchy Przetrwania** — podczas Starcia z celem albo przy trafieniu Atakiem Jednostronnym, nakłada 2 [Uszkodzenie Nerwów] na cel
+- **Odruch przetrwania** — podczas Starcia z celem albo przy trafieniu Atakiem Jednostronnym, nakłada 2 [Uszkodzenie Nerwów] na cel
 - jeżeli jednostka znajduje się na [Piętno Morza Otchłani], nakłada dodatkowo 1 [Uszkodzenie Nerwów]
-- **Utopia Piętna Morza Otchłani** — gdy jednostka znajduje się na [Piętno Morza Otchłani]: zyskuje Moc Końcowa +2 i Moc Monety +2, a nakładane przy trafieniu [Uszkodzenie Nerwów] są podwojone
+- **Raj Znamienia Głębin** — gdy jednostka znajduje się na [Piętno Morza Otchłani]: zyskuje Moc Końcowa +2 i Moc Monety +2, a nakładane przy trafieniu [Uszkodzenie Nerwów] są podwojone
 
 ### Etap 6 · Inkwizytor
 
-- **Fala 1:** Biegacz Wybrzeża (wariant 2) ×3 (poz. 48); Ślizgacz Morskiej Niziny (wariant 2) ×2 (poz. 50); Założyciel Głębin ×1 (poz. 52); Wydzielacz Głębin ×1 (poz. 54); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Założyciel Głębin ×1 (poz. 52) (wsparcie); Wydzielacz Głębin ×1 (poz. 54) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie)
+- **Fala 1:** Szaleniec z Wybrzeża (wariant 2) ×3 (poz. 48); Ślizgacz z Dna Morza (wariant 2) ×2 (poz. 50); Fundator z Głębin ×1 (poz. 52); Miotacz z Głębin ×1 (poz. 54); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Fundator z Głębin ×1 (poz. 52) (wsparcie); Miotacz z Głębin ×1 (poz. 54) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie)
 
-#### Biegacz Wybrzeża (wariant 2)
+#### Szaleniec z Wybrzeża (wariant 2)
 
 *Wystąpienia w tej części: ×162 w 22 spotkaniach (poz. 48) · też jako wsparcie.*
 
@@ -150,7 +150,7 @@ na koniec tury w stanie [Stan Bojowy], otrzymuje stałe obrażenia równe 10% HP
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                                                  |
 | ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -162,7 +162,7 @@ na koniec tury w stanie [Stan Bojowy], otrzymuje stałe obrażenia równe 10% HP
 
 *Opis:* Część
 
-##### Umiejętność: Gryzienie
+##### Umiejętność: Rozszarpanie zębami
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -174,7 +174,7 @@ na koniec tury w stanie [Stan Bojowy], otrzymuje stałe obrażenia równe 10% HP
 | ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Cięcie |          3 |         +6 |      1 |    1 |
 
-#### Ślizgacz Morskiej Niziny (wariant 2)
+#### Ślizgacz z Dna Morza (wariant 2)
 
 *Wystąpienia w tej części: ×116 w 22 spotkaniach (poz. 50) · też jako wsparcie.*
 
@@ -189,7 +189,7 @@ na koniec tury w stanie [Stan Bojowy], otrzymuje stałe obrażenia równe 10% HP
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                                                  |
 | ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -201,19 +201,19 @@ na koniec tury w stanie [Stan Bojowy], otrzymuje stałe obrażenia równe 10% HP
 
 *Opis:* Część
 
-##### Umiejętność: Rozbicie
+##### Umiejętność: Grzmotnięcie
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Obuch |          3 |         +5 |      1 |    1 |
 
-##### Umiejętność: Rozrzucanie Strzępów
+##### Umiejętność: Rozszarpanie
 
 | Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Obuch |          3 |         +3 |      2 |    1 |
 
-#### Założyciel Głębin
+#### Fundator z Głębin
 
 *Wystąpienia w tej części: ×64 w 22 spotkaniach (poz. 52) · też jako wsparcie.*
 
@@ -228,7 +228,7 @@ na koniec tury w stanie [Stan Bojowy], otrzymuje stałe obrażenia równe 10% HP
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                                                  |
 | ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -240,19 +240,19 @@ na koniec tury w stanie [Stan Bojowy], otrzymuje stałe obrażenia równe 10% HP
 
 *Opis:* Część
 
-##### Umiejętność: Rozcinający Zagryz
+##### Umiejętność: Rozdzierające ugryzienie
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Obuch |          3 |         +3 |      2 |    1 |
 
-##### Umiejętność: Nieustanne Żerowanie
+##### Umiejętność: Nieustanne pożeranie
 
 | Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Obuch |          2 |         +3 |      3 |    1 |
 
-#### Wydzielacz Głębin
+#### Miotacz z Głębin
 
 *Wystąpienia w tej części: ×42 w 20 spotkaniach (poz. 54) · też jako wsparcie.*
 
@@ -267,7 +267,7 @@ na koniec tury w stanie [Stan Bojowy], otrzymuje stałe obrażenia równe 10% HP
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                                       |
 | ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -279,13 +279,13 @@ na koniec tury w stanie [Stan Bojowy], otrzymuje stałe obrażenia równe 10% HP
 
 *Opis:* Część
 
-##### Umiejętność: Przebicie Życia
+##### Umiejętność: Przebicie życia
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Kłucie |          4 |         +2 |      3 |    3 |
 
-##### Umiejętność: Wyrzut
+##### Umiejętność: Wytrysk
 
 | Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -293,9 +293,9 @@ na koniec tury w stanie [Stan Bojowy], otrzymuje stałe obrażenia równe 10% HP
 
 ### Etap 7 · Obracający się Zegar
 
-- **Fala 1:** Zwinny Wyznawca Głębin ×3 (poz. 50); Wytrwały Wyznawca Głębin ×3 (poz. 50); Fabius ×1 (poz. 50)
+- **Fala 1:** Zwinny wyznawca Głębin ×3 (poz. 50); Wytrwały wyznawca Głębin ×3 (poz. 50); Fabius ×1 (poz. 50)
 
-#### Zwinny Wyznawca Głębin
+#### Zwinny wyznawca Głębin
 
 *Wystąpienia w tej części: ×12 w 4 spotkaniach (poz. 50).*
 
@@ -314,7 +314,7 @@ na koniec tury w stanie [Stan Bojowy], otrzymuje stałe obrażenia równe 10% HP
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                                                  |
 | ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -326,19 +326,19 @@ na koniec tury w stanie [Stan Bojowy], otrzymuje stałe obrażenia równe 10% HP
 
 *Opis:* Część
 
-##### Umiejętność: Rozdzierające Cięcie (×2)
+##### Umiejętność: Cięcie rozrywające (×2)
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Cięcie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Cięcie z Machnięcia
+##### Umiejętność: Cięcie z zamachu
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          2 |         +3 |      3 |    1 |
 
-##### Umiejętność: Seria Pchnięć
+##### Umiejętność: Szybkie dźgnięcia
 
 | Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -346,9 +346,9 @@ na koniec tury w stanie [Stan Bojowy], otrzymuje stałe obrażenia równe 10% HP
 
 **Pasywki:**
 
-- **Kult Otchłani** — na początku tury, przywraca 3 SP za każdego ocalałego sojusznika
+- **Kult Głębin** — na początku tury, przywraca 3 SP za każdego ocalałego sojusznika
 
-#### Wytrwały Wyznawca Głębin
+#### Wytrwały wyznawca Głębin
 
 *Wystąpienia w tej części: ×12 w 4 spotkaniach (poz. 50).*
 
@@ -367,7 +367,7 @@ na koniec tury w stanie [Stan Bojowy], otrzymuje stałe obrażenia równe 10% HP
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                                                  |
 | ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -379,19 +379,19 @@ na koniec tury w stanie [Stan Bojowy], otrzymuje stałe obrażenia równe 10% HP
 
 *Opis:* Część
 
-##### Umiejętność: Wstrzyknięcie Komórek
+##### Umiejętność: Wstrzyknięcie komórek
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |          3 |         +6 |      1 |    1 |
 
-##### Umiejętność: Rozdzierające Cięcie (×2)
+##### Umiejętność: Cięcie rozrywające (×2)
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Cięcie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Cięcie z Machnięcia
+##### Umiejętność: Cięcie z zamachu
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -399,7 +399,7 @@ na koniec tury w stanie [Stan Bojowy], otrzymuje stałe obrażenia równe 10% HP
 
 **Pasywki:**
 
-- **Kult Otchłani** — na początku tury, przywraca 3 SP za każdego ocalałego sojusznika
+- **Kult Głębin** — na początku tury, przywraca 3 SP za każdego ocalałego sojusznika
 
 #### Fabius
 
@@ -420,7 +420,7 @@ na koniec tury w stanie [Stan Bojowy], otrzymuje stałe obrażenia równe 10% HP
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                            |
 | ----------------- | ------------------------------------------------------------------------------------------------------------------ |
@@ -432,25 +432,25 @@ na koniec tury w stanie [Stan Bojowy], otrzymuje stałe obrażenia równe 10% HP
 
 *Opis:* Część
 
-##### Umiejętność: Zjednoczona Wola
+##### Umiejętność: Zjednoczona wola
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Obuch |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Rozprzestrzeniająca się Rozkosz
+##### Umiejętność: Szerząca się błogość
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Obuch |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Obrzęd Uwolnienia
+##### Umiejętność: Obrzęd wyzwolenia
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Obuch |          4 |         +4 |      2 |    1 |
 
-##### Umiejętność: Adaptacja do Środowiska
+##### Umiejętność: Przystosowanie do środowiska
 
 | Poz. | Grzech        | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -460,18 +460,18 @@ na koniec tury w stanie [Stan Bojowy], otrzymuje stałe obrażenia równe 10% HP
 
 - **Seaborn** — przy wejściu na etap, zyskuje 5 [Asymilacja Sea Terror]
 zamiast efektów [Spadek Poziomu Ataku] i [Spadek Poziomu Obrony] z [Asymilacja Sea Terror], zyskuje [Wzrost Poziomu Ataku] i [Wzrost Poziomu Obrony]
-- **Kult Otchłani** — na początku tury, przywraca 3 SP za każdego ocalałego sojusznika
-- **Błona Komórkowa** — jeżeli po otrzymaniu trafienia jednostka ma pozostałą Tarczę, nakłada 2 [Zatonięcie] na cel
-- **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
-- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Kult Głębin** — na początku tury, przywraca 3 SP za każdego ocalałego sojusznika
+- **Błona komórkowa** — jeżeli po otrzymaniu trafienia jednostka ma pozostałą Tarczę, nakłada 2 [Zatonięcie] na cel
+- **Stała panika** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
+- **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 ### Etap 8 · Porozumienie Trójstronne
 
-- **Fala 1:** Biegacz Wybrzeża (wariant 2) ×2 (poz. 48); Ślizgacz Morskiej Niziny (wariant 2) ×2 (poz. 50); Żniwiarz Morskiej Niecki (wariant 2) ×1 (poz. 57); Założyciel Głębin ×1 (poz. 52); Wydzielacz Głębin ×1 (poz. 54); Założyciel Głębin ×1 (poz. 52) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Założyciel Głębin ×1 (poz. 52) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Wydzielacz Głębin ×1 (poz. 54) (wsparcie); Założyciel Głębin ×1 (poz. 52) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Założyciel Głębin ×1 (poz. 52) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Wydzielacz Głębin ×1 (poz. 54) (wsparcie); Założyciel Głębin ×1 (poz. 52) (wsparcie)
+- **Fala 1:** Szaleniec z Wybrzeża (wariant 2) ×2 (poz. 48); Ślizgacz z Dna Morza (wariant 2) ×2 (poz. 50); Żniwiarz z Zatoki (wariant 2) ×1 (poz. 57); Fundator z Głębin ×1 (poz. 52); Miotacz z Głębin ×1 (poz. 54); Fundator z Głębin ×1 (poz. 52) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Fundator z Głębin ×1 (poz. 52) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Miotacz z Głębin ×1 (poz. 54) (wsparcie); Fundator z Głębin ×1 (poz. 52) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Fundator z Głębin ×1 (poz. 52) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Miotacz z Głębin ×1 (poz. 54) (wsparcie); Fundator z Głębin ×1 (poz. 52) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Biegacz Wybrzeża (wariant 2), Ślizgacz Morskiej Niziny (wariant 2), Założyciel Głębin, Wydzielacz Głębin.*
+*Opis przy wcześniejszym spotkaniu: Szaleniec z Wybrzeża (wariant 2), Ślizgacz z Dna Morza (wariant 2), Fundator z Głębin, Miotacz z Głębin.*
 
-#### Żniwiarz Morskiej Niecki (wariant 2)
+#### Żniwiarz z Zatoki (wariant 2)
 
 *Wystąpienia w tej części: ×10 w 7 spotkaniach (poz. 57) · też jako wsparcie.*
 
@@ -486,7 +486,7 @@ zamiast efektów [Spadek Poziomu Ataku] i [Spadek Poziomu Obrony] z [Asymilacja 
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                                       |
 | ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -498,19 +498,19 @@ zamiast efektów [Spadek Poziomu Ataku] i [Spadek Poziomu Obrony] z [Asymilacja 
 
 *Opis:* Część
 
-##### Umiejętność: Skrawkowanie Życia
+##### Umiejętność: Nacięcie życia
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          6 |         +3 |      2 |    1 |
 
-##### Umiejętność: Furia
+##### Umiejętność: Szał
 
 | Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Cięcie |          8 |         +2 |      3 |    1 |
 
-##### Umiejętność: Zbiór Substancji Odżywczych
+##### Umiejętność: Zbiór pożywienia
 
 | Poz. | Grzech   | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | -------------- | ---------: | ---------: | -----: | ---: |
@@ -518,15 +518,15 @@ zamiast efektów [Spadek Poziomu Ataku] i [Spadek Poziomu Obrony] z [Asymilacja 
 
 ### Etap 9 · Operacja Odbicia Latarni
 
-- **Fala 1:** Biegacz Wybrzeża (wariant 2) ×3 (poz. 48); Ślizgacz Morskiej Niziny (wariant 2) ×2 (poz. 50); Żniwiarz Morskiej Niecki (wariant 2) ×1 (poz. 57); Założyciel Głębin ×1 (poz. 52); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Założyciel Głębin ×1 (poz. 52) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie)
+- **Fala 1:** Szaleniec z Wybrzeża (wariant 2) ×3 (poz. 48); Ślizgacz z Dna Morza (wariant 2) ×2 (poz. 50); Żniwiarz z Zatoki (wariant 2) ×1 (poz. 57); Fundator z Głębin ×1 (poz. 52); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Fundator z Głębin ×1 (poz. 52) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Biegacz Wybrzeża (wariant 2), Ślizgacz Morskiej Niziny (wariant 2), Żniwiarz Morskiej Niecki (wariant 2), Założyciel Głębin.*
+*Opis przy wcześniejszym spotkaniu: Szaleniec z Wybrzeża (wariant 2), Ślizgacz z Dna Morza (wariant 2), Żniwiarz z Zatoki (wariant 2), Fundator z Głębin.*
 
 ### Etap 10 · Wzburzone Fale
 
-- **Fala 1:** Biegacz Wybrzeża (wariant 2) ×2 (poz. 48); Ślizgacz Morskiej Niziny (wariant 2) ×2 (poz. 50); Żniwiarz Morskiej Niecki (wariant 2) ×1 (poz. 57); Założyciel Głębin ×1 (poz. 52); Wydzielacz Głębin ×1 (poz. 54); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Wydzielacz Głębin ×1 (poz. 54) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Żniwiarz Morskiej Niecki (wariant 2) ×1 (poz. 57) (wsparcie); Założyciel Głębin ×1 (poz. 52) (wsparcie); Wydzielacz Głębin ×1 (poz. 54) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie)
+- **Fala 1:** Szaleniec z Wybrzeża (wariant 2) ×2 (poz. 48); Ślizgacz z Dna Morza (wariant 2) ×2 (poz. 50); Żniwiarz z Zatoki (wariant 2) ×1 (poz. 57); Fundator z Głębin ×1 (poz. 52); Miotacz z Głębin ×1 (poz. 54); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Miotacz z Głębin ×1 (poz. 54) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Żniwiarz z Zatoki (wariant 2) ×1 (poz. 57) (wsparcie); Fundator z Głębin ×1 (poz. 52) (wsparcie); Miotacz z Głębin ×1 (poz. 54) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Biegacz Wybrzeża (wariant 2), Ślizgacz Morskiej Niziny (wariant 2), Żniwiarz Morskiej Niecki (wariant 2), Założyciel Głębin, Wydzielacz Głębin.*
+*Opis przy wcześniejszym spotkaniu: Szaleniec z Wybrzeża (wariant 2), Ślizgacz z Dna Morza (wariant 2), Żniwiarz z Zatoki (wariant 2), Fundator z Głębin, Miotacz z Głębin.*
 
 ### Etap 11 · Rycerz z Baśni
 
@@ -717,7 +717,7 @@ Nie zostanie związany, ilekroć fale na niego runą.*
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                                                                              |
 | ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
@@ -729,37 +729,37 @@ Nie zostanie związany, ilekroć fale na niego runą.*
 
 *Opis:* Część
 
-##### Umiejętność: Włócznia Przebijająca Fale
+##### Umiejętność: Lanca przebijająca fale
 
 | Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Kłucie |          3 |         +6 |      1 |    1 |
 
-##### Umiejętność: Włócznia Rozbijająca Fale
+##### Umiejętność: Lanca krusząca fale
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Kłucie |          4 |         +5 |      2 |    1 |
 
-##### Umiejętność: Polowanie Przypływu
+##### Umiejętność: Polowanie na fale
 
 | Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Kłucie |          5 |         +3 |      3 |    3 |
 
-##### Umiejętność: Zabijcie Ocean, Zabijcie Ocean!!
+##### Umiejętność: Zabić morze, zabić morze!!
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Obuch |          2 |         +1 |      3 |    7 |
 
-##### Umiejętność: Zabijcie Ocean, Zabijcie Ocean!!
+##### Umiejętność: Zabić morze, zabić morze!!
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Obuch |          7 |         +3 |      3 |    7 |
 
-##### Umiejętność: Nieugięty Rycerz
+##### Umiejętność: Nieugięty rycerz
 
 | Poz. | Grzech        | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -767,27 +767,27 @@ Nie zostanie związany, ilekroć fale na niego runą.*
 
 **Pasywki:**
 
-- **Ryk Wzburzonych Fal** — przy otrzymaniu trafienia, nakłada 1 [Chłód] na atakującego (1 raz na Umiejętność)
+- **Ryk wzburzonych fal** — przy otrzymaniu trafienia, nakłada 1 [Chłód] na atakującego (1 raz na Umiejętność)
 - **Zmaganie** — początek walki: zyskuje 8 [Ochrona]
 - początek walki: jeżeli jednostka ma Niskie Morale, zyskiwane [Ochrona] jest zmniejszone o połowę
 - początek walki: jeżeli jednostka jest Przełamana albo w Panice, nie zyskuje [Ochrona]
-- **Ulubione Dziecko Losu** — gdy jednostka otrzyma obrażenia sprowadzające HP do 0, niweluje je; następnie jednostka zostaje wyleczona do 100% HP i SP, a wzorzec zostaje zmieniony (1 raz na walkę)
-- **Spojrzenie na Wszelkie Życie** — gdy uruchamia się Pasywka „Ulubione Dziecko Losu”, uruchamia następujące efekty:
+- **Wybraniec losu** — gdy jednostka otrzyma obrażenia sprowadzające HP do 0, niweluje je; następnie jednostka zostaje wyleczona do 100% HP i SP, a wzorzec zostaje zmieniony (1 raz na walkę)
+- **Spojrzenie z góry na wszelkie życie** — gdy uruchamia się Pasywka „Ulubione Dziecko Losu”, uruchamia następujące efekty:
 - na koniec tury, zyskuje 1 [Spętanie] w następnej turze
 - przy otrzymaniu trafienia, nakłada 1 [Chłód] na cel (1 raz na Umiejętność)
-- **Przeciwnik Pływów** — atakując cele z [Zamarznięcie], zadaje +175% obrażeń
-- **Gniew na Fale** — na początku tury, zyskuje 1 [Wzrost Poziomu Ataku] za każdego wroga z [Chłód]
-- **Galopujący Rocinante** — na początku tury, jeżeli jest 6+ wrogów z [Chłód], zyskuje 2 [Wzrost Mocy Starcia]
-- **Urojenie Rycerza** — przy wejściu na etap, zyskuje [Nędza i Klęska]
-- **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
-- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wróg fal** — atakując cele z [Zamarznięcie], zadaje +175% obrażeń
+- **Gniew na fale** — na początku tury, zyskuje 1 [Wzrost Poziomu Ataku] za każdego wroga z [Chłód]
+- **Rosynant w galopie** — na początku tury, jeżeli jest 6+ wrogów z [Chłód], zyskuje 2 [Wzrost Mocy Starcia]
+- **Urojenie rycerza** — przy wejściu na etap, zyskuje [Nędza i Klęska]
+- **Stała panika** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
+- **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 ### Etap 12 · Rhodes Island
 
-- **Fala 1:** Biegacz Wybrzeża (wariant 2) ×1 (poz. 48); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50); Żniwiarz Morskiej Niecki (wariant 2) ×1 (poz. 57); Założyciel Głębin ×1 (poz. 52); Wydzielacz Głębin ×1 (poz. 54); Zwinny Wyznawca Głębin ×1 (poz. 50); Wytrwały Wyznawca Głębin ×1 (poz. 50); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie)
-- **Fala 2:** Zwinny Wyznawca Głębin ×2 (poz. 50); Wytrwały Wyznawca Głębin ×2 (poz. 50); Założyciel Głębin ×1 (poz. 52); Fabius (wariant 2) ×1 (poz. 55); Biegacz Wybrzeża (wariant 2) ×2 (poz. 48) (wsparcie)
+- **Fala 1:** Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50); Żniwiarz z Zatoki (wariant 2) ×1 (poz. 57); Fundator z Głębin ×1 (poz. 52); Miotacz z Głębin ×1 (poz. 54); Zwinny wyznawca Głębin ×1 (poz. 50); Wytrwały wyznawca Głębin ×1 (poz. 50); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie)
+- **Fala 2:** Zwinny wyznawca Głębin ×2 (poz. 50); Wytrwały wyznawca Głębin ×2 (poz. 50); Fundator z Głębin ×1 (poz. 52); Fabius (wariant 2) ×1 (poz. 55); Szaleniec z Wybrzeża (wariant 2) ×2 (poz. 48) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Biegacz Wybrzeża (wariant 2), Ślizgacz Morskiej Niziny (wariant 2), Żniwiarz Morskiej Niecki (wariant 2), Założyciel Głębin, Wydzielacz Głębin, Zwinny Wyznawca Głębin, Wytrwały Wyznawca Głębin.*
+*Opis przy wcześniejszym spotkaniu: Szaleniec z Wybrzeża (wariant 2), Ślizgacz z Dna Morza (wariant 2), Żniwiarz z Zatoki (wariant 2), Fundator z Głębin, Miotacz z Głębin, Zwinny wyznawca Głębin, Wytrwały wyznawca Głębin.*
 
 #### Fabius (wariant 2)
 
@@ -808,7 +808,7 @@ Nie zostanie związany, ilekroć fale na niego runą.*
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                            |
 | ----------------- | ------------------------------------------------------------------------------------------------------------------ |
@@ -820,31 +820,31 @@ Nie zostanie związany, ilekroć fale na niego runą.*
 
 *Opis:* Część
 
-##### Umiejętność: Zjednoczona Wola
+##### Umiejętność: Zjednoczona wola
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Obuch |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Rozprzestrzeniająca się Rozkosz
+##### Umiejętność: Szerząca się błogość
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Obuch |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Obrzęd Uwolnienia
+##### Umiejętność: Obrzęd wyzwolenia
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Obuch |          4 |         +4 |      2 |    1 |
 
-##### Umiejętność: Adaptacja do Środowiska
+##### Umiejętność: Przystosowanie do środowiska
 
 | Poz. | Grzech        | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | obrona: blok |          9 |         +5 |      1 |    1 |
 
-##### Umiejętność: Dla Lądowych Rodaków
+##### Umiejętność: Dla współbraci na lądzie
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
@@ -854,14 +854,14 @@ Nie zostanie związany, ilekroć fale na niego runą.*
 
 - **Seaborn** — przy wejściu na etap, zyskuje 5 [Asymilacja Sea Terror]
 zamiast efektów [Spadek Poziomu Ataku] i [Spadek Poziomu Obrony] z [Asymilacja Sea Terror], zyskuje [Wzrost Poziomu Ataku] i [Wzrost Poziomu Obrony]
-- **Kult Otchłani** — na początku tury, przywraca 3 SP za każdego ocalałego sojusznika
-- **Błona Komórkowa** — jeżeli po otrzymaniu trafienia jednostka ma pozostałą Tarczę, nakłada 2 [Zatonięcie] na cel
-- **Wezwanie Krewniaków** — na koniec tury, jeżeli ocalałych sojuszników jest 2 lub mniej, zużywa 10 SP jednostki, by przywołać 2 jednostki „Biegacz Wybrzeża” na pole walki
+- **Kult Głębin** — na początku tury, przywraca 3 SP za każdego ocalałego sojusznika
+- **Błona komórkowa** — jeżeli po otrzymaniu trafienia jednostka ma pozostałą Tarczę, nakłada 2 [Zatonięcie] na cel
+- **Wezwanie współbraci** — na koniec tury, jeżeli ocalałych sojuszników jest 2 lub mniej, zużywa 10 SP jednostki, by przywołać 2 jednostki „Biegacz Wybrzeża” na pole walki
 
 na koniec tury, jeżeli [Piętno Morza Otchłani] istnieje na tym etapie, nakłada 2 [Wzrost Mocy Ataku] w następnej turze wszystkim jednostkom Sea Terrorów
 - dodatkowo nakłada 1 [Wzrost Poziomu Ataku] za każdy Etap [Piętno Morza Otchłani]
-- **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
-- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Stała panika** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
+- **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 ### Loch Pielgrzymki dobrej woli
 
@@ -871,21 +871,21 @@ na koniec tury, jeżeli [Piętno Morza Otchłani] istnieje na tym etapie, nakła
 
 **Spotkanie 1 · Walka** (sektor 1; ścieżka 1 z 3) — *Głębia Mayors*
 
-- **Fala 1:** Biegacz Wybrzeża ×4 (poz. 48); Ślizgacz Morskiej Niziny ×3 (poz. 50); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie)
+- **Fala 1:** Szaleniec z Wybrzeża ×4 (poz. 48); Ślizgacz z Dna Morza ×3 (poz. 50); Szaleniec z Wybrzeża ×1 (poz. 48) (wsparcie); Szaleniec z Wybrzeża ×1 (poz. 48) (wsparcie); Szaleniec z Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz z Dna Morza ×1 (poz. 50) (wsparcie); Szaleniec z Wybrzeża ×1 (poz. 48) (wsparcie); Szaleniec z Wybrzeża ×1 (poz. 48) (wsparcie); Szaleniec z Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz z Dna Morza ×1 (poz. 50) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Biegacz Wybrzeża, Ślizgacz Morskiej Niziny.*
+*Opis przy wcześniejszym spotkaniu: Szaleniec z Wybrzeża, Ślizgacz z Dna Morza.*
 
 **Spotkanie 2 · Walka** (sektor 1; ścieżka 2 z 3) — *Głębia Mayors*
 
-- **Fala 1:** Biegacz Wybrzeża ×4 (poz. 48); Ślizgacz Morskiej Niziny ×3 (poz. 50); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie)
+- **Fala 1:** Szaleniec z Wybrzeża ×4 (poz. 48); Ślizgacz z Dna Morza ×3 (poz. 50); Szaleniec z Wybrzeża ×1 (poz. 48) (wsparcie); Szaleniec z Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz z Dna Morza ×1 (poz. 50) (wsparcie); Szaleniec z Wybrzeża ×1 (poz. 48) (wsparcie); Szaleniec z Wybrzeża ×1 (poz. 48) (wsparcie); Szaleniec z Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz z Dna Morza ×1 (poz. 50) (wsparcie); Szaleniec z Wybrzeża ×1 (poz. 48) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Biegacz Wybrzeża, Ślizgacz Morskiej Niziny.*
+*Opis przy wcześniejszym spotkaniu: Szaleniec z Wybrzeża, Ślizgacz z Dna Morza.*
 
 **Spotkanie 3 · Walka** (sektor 1; ścieżka 3 z 3) — *Głębia Mayors*
 
-- **Fala 1:** Biegacz Wybrzeża ×4 (poz. 48); Ślizgacz Morskiej Niziny ×3 (poz. 50); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie)
+- **Fala 1:** Szaleniec z Wybrzeża ×4 (poz. 48); Ślizgacz z Dna Morza ×3 (poz. 50); Szaleniec z Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz z Dna Morza ×1 (poz. 50) (wsparcie); Szaleniec z Wybrzeża ×1 (poz. 48) (wsparcie); Szaleniec z Wybrzeża ×1 (poz. 48) (wsparcie); Szaleniec z Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz z Dna Morza ×1 (poz. 50) (wsparcie); Szaleniec z Wybrzeża ×1 (poz. 48) (wsparcie); Szaleniec z Wybrzeża ×1 (poz. 48) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Biegacz Wybrzeża, Ślizgacz Morskiej Niziny.*
+*Opis przy wcześniejszym spotkaniu: Szaleniec z Wybrzeża, Ślizgacz z Dna Morza.*
 
 **Wydarzenie · Iberczycy i Ægirowie - #3** (sektor 2; ścieżka 1 z 2) — *Głębia Mayors*
 
@@ -1077,33 +1077,33 @@ Postanowiliśmy ruszać dalej.
 
 **Spotkanie 4 · Walka z Anomalią** (sektor 3; ścieżka 1 z 3) — *Głębia Mayors*
 
-- **Fala 1:** Biegacz Wybrzeża (wariant 2) ×3 (poz. 48); Ślizgacz Morskiej Niziny (wariant 2) ×2 (poz. 50); Założyciel Głębin ×1 (poz. 52); Wydzielacz Głębin ×1 (poz. 54); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Założyciel Głębin ×1 (poz. 52) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Założyciel Głębin ×1 (poz. 52) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie)
+- **Fala 1:** Szaleniec z Wybrzeża (wariant 2) ×3 (poz. 48); Ślizgacz z Dna Morza (wariant 2) ×2 (poz. 50); Fundator z Głębin ×1 (poz. 52); Miotacz z Głębin ×1 (poz. 54); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Fundator z Głębin ×1 (poz. 52) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Fundator z Głębin ×1 (poz. 52) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Biegacz Wybrzeża (wariant 2), Ślizgacz Morskiej Niziny (wariant 2), Założyciel Głębin, Wydzielacz Głębin.*
+*Opis przy wcześniejszym spotkaniu: Szaleniec z Wybrzeża (wariant 2), Ślizgacz z Dna Morza (wariant 2), Fundator z Głębin, Miotacz z Głębin.*
 
 **Spotkanie 5 · Walka z Anomalią** (sektor 3; ścieżka 2 z 3) — *Głębia Mayors*
 
-- **Fala 1:** Biegacz Wybrzeża (wariant 2) ×4 (poz. 48); Założyciel Głębin ×1 (poz. 52); Wydzielacz Głębin ×2 (poz. 54); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Założyciel Głębin ×1 (poz. 52) (wsparcie); Wydzielacz Głębin ×1 (poz. 54) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Założyciel Głębin ×1 (poz. 52) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie)
+- **Fala 1:** Szaleniec z Wybrzeża (wariant 2) ×4 (poz. 48); Fundator z Głębin ×1 (poz. 52); Miotacz z Głębin ×2 (poz. 54); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Fundator z Głębin ×1 (poz. 52) (wsparcie); Miotacz z Głębin ×1 (poz. 54) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Fundator z Głębin ×1 (poz. 52) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Biegacz Wybrzeża (wariant 2), Założyciel Głębin, Wydzielacz Głębin, Ślizgacz Morskiej Niziny (wariant 2).*
+*Opis przy wcześniejszym spotkaniu: Szaleniec z Wybrzeża (wariant 2), Fundator z Głębin, Miotacz z Głębin, Ślizgacz z Dna Morza (wariant 2).*
 
 **Spotkanie 6 · Walka z Anomalią** (sektor 3; ścieżka 3 z 3) — *Głębia Mayors*
 
-- **Fala 1:** Biegacz Wybrzeża (wariant 2) ×3 (poz. 48); Ślizgacz Morskiej Niziny (wariant 2) ×2 (poz. 50); Założyciel Głębin ×1 (poz. 52); Wydzielacz Głębin ×1 (poz. 54); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Założyciel Głębin ×1 (poz. 52) (wsparcie); Wydzielacz Głębin ×1 (poz. 54) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie)
+- **Fala 1:** Szaleniec z Wybrzeża (wariant 2) ×3 (poz. 48); Ślizgacz z Dna Morza (wariant 2) ×2 (poz. 50); Fundator z Głębin ×1 (poz. 52); Miotacz z Głębin ×1 (poz. 54); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Fundator z Głębin ×1 (poz. 52) (wsparcie); Miotacz z Głębin ×1 (poz. 54) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Biegacz Wybrzeża (wariant 2), Ślizgacz Morskiej Niziny (wariant 2), Założyciel Głębin, Wydzielacz Głębin.*
+*Opis przy wcześniejszym spotkaniu: Szaleniec z Wybrzeża (wariant 2), Ślizgacz z Dna Morza (wariant 2), Fundator z Głębin, Miotacz z Głębin.*
 
 **Spotkanie 7 · Trudna walka z Anomalią** (sektor 4; ścieżka 1 z 2) — *Głębia Mayors*
 
-- **Fala 1:** Biegacz Wybrzeża (wariant 2) ×4 (poz. 48); Żniwiarz Morskiej Niecki (wariant 2) ×2 (poz. 57); Założyciel Głębin ×1 (poz. 52); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Wydzielacz Głębin ×1 (poz. 54) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Założyciel Głębin ×1 (poz. 52) (wsparcie); Żniwiarz Morskiej Niecki (wariant 2) ×1 (poz. 57) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Wydzielacz Głębin ×1 (poz. 54) (wsparcie); Założyciel Głębin ×1 (poz. 52) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie)
+- **Fala 1:** Szaleniec z Wybrzeża (wariant 2) ×4 (poz. 48); Żniwiarz z Zatoki (wariant 2) ×2 (poz. 57); Fundator z Głębin ×1 (poz. 52); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Miotacz z Głębin ×1 (poz. 54) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Fundator z Głębin ×1 (poz. 52) (wsparcie); Żniwiarz z Zatoki (wariant 2) ×1 (poz. 57) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Miotacz z Głębin ×1 (poz. 54) (wsparcie); Fundator z Głębin ×1 (poz. 52) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Biegacz Wybrzeża (wariant 2), Żniwiarz Morskiej Niecki (wariant 2), Założyciel Głębin, Ślizgacz Morskiej Niziny (wariant 2), Wydzielacz Głębin.*
+*Opis przy wcześniejszym spotkaniu: Szaleniec z Wybrzeża (wariant 2), Żniwiarz z Zatoki (wariant 2), Fundator z Głębin, Ślizgacz z Dna Morza (wariant 2), Miotacz z Głębin.*
 
 **Spotkanie 8 · Trudna walka z Anomalią** (sektor 4; ścieżka 2 z 2) — *Głębia Mayors*
 
-- **Fala 1:** Biegacz Wybrzeża (wariant 2) ×2 (poz. 48); Ślizgacz Morskiej Niziny (wariant 2) ×2 (poz. 50); Żniwiarz Morskiej Niecki (wariant 2) ×1 (poz. 57); Założyciel Głębin ×1 (poz. 52); Wydzielacz Głębin ×1 (poz. 54); Założyciel Głębin ×1 (poz. 52) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Założyciel Głębin ×1 (poz. 52) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Wydzielacz Głębin ×1 (poz. 54) (wsparcie); Założyciel Głębin ×1 (poz. 52) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Założyciel Głębin ×1 (poz. 52) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Wydzielacz Głębin ×1 (poz. 54) (wsparcie); Założyciel Głębin ×1 (poz. 52) (wsparcie)
+- **Fala 1:** Szaleniec z Wybrzeża (wariant 2) ×2 (poz. 48); Ślizgacz z Dna Morza (wariant 2) ×2 (poz. 50); Żniwiarz z Zatoki (wariant 2) ×1 (poz. 57); Fundator z Głębin ×1 (poz. 52); Miotacz z Głębin ×1 (poz. 54); Fundator z Głębin ×1 (poz. 52) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Fundator z Głębin ×1 (poz. 52) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Miotacz z Głębin ×1 (poz. 54) (wsparcie); Fundator z Głębin ×1 (poz. 52) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Fundator z Głębin ×1 (poz. 52) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Miotacz z Głębin ×1 (poz. 54) (wsparcie); Fundator z Głębin ×1 (poz. 52) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Biegacz Wybrzeża (wariant 2), Ślizgacz Morskiej Niziny (wariant 2), Żniwiarz Morskiej Niecki (wariant 2), Założyciel Głębin, Wydzielacz Głębin.*
+*Opis przy wcześniejszym spotkaniu: Szaleniec z Wybrzeża (wariant 2), Ślizgacz z Dna Morza (wariant 2), Żniwiarz z Zatoki (wariant 2), Fundator z Głębin, Miotacz z Głębin.*
 
 **Wydarzenie · Opowieść o latarnikach i Wielkiej Ciszy — #3** (sektor 5; ścieżka 1 z 3) — *Głębia Mayors*
 
@@ -1365,11 +1365,11 @@ Po wystarczającym odpoczynku kontynuujemy marsz ku refraktowemu światłu.
 
 **Spotkanie 9 · Walka z bossem** (sektor 7) — *Głębia Mayors*
 
-- **Fala 1:** Mayors, Tęskniący Dryf ×1 (poz. 60); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Założyciel Głębin ×1 (poz. 52) (wsparcie); Wydzielacz Głębin ×1 (poz. 54) (wsparcie); Żniwiarz Morskiej Niecki (wariant 2) ×1 (poz. 57) (wsparcie)
+- **Fala 1:** Mayors, Tęskniący Rozbitek ×1 (poz. 60); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Fundator z Głębin ×1 (poz. 52) (wsparcie); Miotacz z Głębin ×1 (poz. 54) (wsparcie); Żniwiarz z Zatoki (wariant 2) ×1 (poz. 57) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Biegacz Wybrzeża (wariant 2), Ślizgacz Morskiej Niziny (wariant 2), Założyciel Głębin, Wydzielacz Głębin, Żniwiarz Morskiej Niecki (wariant 2).*
+*Opis przy wcześniejszym spotkaniu: Szaleniec z Wybrzeża (wariant 2), Ślizgacz z Dna Morza (wariant 2), Fundator z Głębin, Miotacz z Głębin, Żniwiarz z Zatoki (wariant 2).*
 
-#### Mayors, Tęskniący Dryf
+#### Mayors, Tęskniący Rozbitek
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 60).*
 
@@ -1493,7 +1493,7 @@ Nie rozumiem dokładnie zasady działania, ale brzmi to zdecydowanie pomocnie.
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                     |
 | ----------------- | ----------------------------------------------------------------------------------------------------------- |
@@ -1505,49 +1505,49 @@ Nie rozumiem dokładnie zasady działania, ale brzmi to zdecydowanie pomocnie.
 
 *Opis:* Część
 
-##### Umiejętność: Boczna Ścieżka Niecierpliwego Ego
+##### Umiejętność: Boczna ścieżka niecierpliwego ego
 
 | Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Obuch |         12 |        +12 |      1 |    7 |
 
-##### Umiejętność: Echa Odpoczynku
+##### Umiejętność: Echa wytchnienia
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Obuch |          6 |         +6 |      1 |    3 |
 
-##### Umiejętność: Echa Wznoszenia
+##### Umiejętność: Echa wznoszenia
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Obuch |          6 |         +6 |      1 |    1 |
 
-##### Umiejętność: Cykliczny Ekosystem
+##### Umiejętność: Ekosystem w obiegu
 
 | Poz. | Grzech | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | obrona: blok |          3 |         +9 |      1 |    1 |
 
-##### Umiejętność: Z Głęboką Błękitną Życzliwością.
+##### Umiejętność: Z głęboko błękitną życzliwością.
 
 | Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Obuch |          3 |         +4 |      3 |   13 |
 
-##### Umiejętność: Tor Fali
+##### Umiejętność: Łuk przypływu
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Obuch |          4 |         +4 |      2 |    1 |
 
-##### Umiejętność: Gwałtowne Prądy
+##### Umiejętność: Gwałtowne prądy
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Obuch |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Kołyszące się Fale
+##### Umiejętność: Kołyszące się fale
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
@@ -1561,30 +1561,30 @@ Nie rozumiem dokładnie zasady działania, ale brzmi to zdecydowanie pomocnie.
 
 **Pasywki:**
 
-- **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
-- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Stała panika** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
+- **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 ## Część: Część `91-21`
 
 ### Etap 1 · Nieznane Morze
 
-- **Fala 1:** Ślizgacz Morskiej Niziny ×7 (poz. 50); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie)
+- **Fala 1:** Ślizgacz z Dna Morza ×7 (poz. 50); Ślizgacz z Dna Morza ×1 (poz. 50) (wsparcie); Ślizgacz z Dna Morza ×1 (poz. 50) (wsparcie); Ślizgacz z Dna Morza ×1 (poz. 50) (wsparcie); Ślizgacz z Dna Morza ×1 (poz. 50) (wsparcie); Ślizgacz z Dna Morza ×1 (poz. 50) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Ślizgacz Morskiej Niziny.*
+*Opis przy wcześniejszym spotkaniu: Ślizgacz z Dna Morza.*
 
 ### Etap 4 · Statek Masas
 
-- **Fala 1:** Biegacz Wybrzeża ×4 (poz. 48); Ślizgacz Morskiej Niziny ×3 (poz. 50); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie)
+- **Fala 1:** Szaleniec z Wybrzeża ×4 (poz. 48); Ślizgacz z Dna Morza ×3 (poz. 50); Szaleniec z Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz z Dna Morza ×1 (poz. 50) (wsparcie); Szaleniec z Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz z Dna Morza ×1 (poz. 50) (wsparcie); Szaleniec z Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz z Dna Morza ×1 (poz. 50) (wsparcie); Szaleniec z Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz z Dna Morza ×1 (poz. 50) (wsparcie); Szaleniec z Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz z Dna Morza ×1 (poz. 50) (wsparcie); Szaleniec z Wybrzeża ×1 (poz. 48) (wsparcie); Szaleniec z Wybrzeża ×1 (poz. 48) (wsparcie); Szaleniec z Wybrzeża ×1 (poz. 48) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Biegacz Wybrzeża, Ślizgacz Morskiej Niziny.*
+*Opis przy wcześniejszym spotkaniu: Szaleniec z Wybrzeża, Ślizgacz z Dna Morza.*
 
 ### Etap 5 · Mała Fala
 
-- **Fala 1:** Biegacz Wybrzeża ×4 (poz. 48); Ślizgacz Morskiej Niziny ×2 (poz. 50); Żniwiarz Morskiej Niecki (wariant 3) ×1 (poz. 57); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie)
+- **Fala 1:** Szaleniec z Wybrzeża ×4 (poz. 48); Ślizgacz z Dna Morza ×2 (poz. 50); Żniwiarz z Zatoki (wariant 3) ×1 (poz. 57); Szaleniec z Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz z Dna Morza ×1 (poz. 50) (wsparcie); Szaleniec z Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz z Dna Morza ×1 (poz. 50) (wsparcie); Szaleniec z Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz z Dna Morza ×1 (poz. 50) (wsparcie); Szaleniec z Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz z Dna Morza ×1 (poz. 50) (wsparcie); Szaleniec z Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz z Dna Morza ×1 (poz. 50) (wsparcie); Szaleniec z Wybrzeża ×1 (poz. 48) (wsparcie); Szaleniec z Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz z Dna Morza ×1 (poz. 50) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Biegacz Wybrzeża, Ślizgacz Morskiej Niziny.*
+*Opis przy wcześniejszym spotkaniu: Szaleniec z Wybrzeża, Ślizgacz z Dna Morza.*
 
-#### Żniwiarz Morskiej Niecki (wariant 3)
+#### Żniwiarz z Zatoki (wariant 3)
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 57).*
 
@@ -1599,19 +1599,19 @@ Nie rozumiem dokładnie zasady działania, ale brzmi to zdecydowanie pomocnie.
 
 *Opis:* Standardowy Wróg
 
-##### Umiejętność: Skrawkowanie Życia
+##### Umiejętność: Nacięcie życia
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          6 |         +3 |      2 |    1 |
 
-##### Umiejętność: Furia
+##### Umiejętność: Szał
 
 | Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Cięcie |          8 |         +2 |      3 |    1 |
 
-##### Umiejętność: Zbiór Substancji Odżywczych
+##### Umiejętność: Zbiór pożywienia
 
 | Poz. | Grzech   | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | -------------- | ---------: | ---------: | -----: | ---: |
@@ -1619,30 +1619,30 @@ Nie rozumiem dokładnie zasady działania, ale brzmi to zdecydowanie pomocnie.
 
 **Pasywki:**
 
-- **W Gotowości** — w stanie [Stan Oczekiwania] nie używa Umiejętności ataku, dopóki nie otrzyma obrażeń.
+- **Oczekiwanie na rozkaz** — w stanie [Stan Oczekiwania] nie używa Umiejętności ataku, dopóki nie otrzyma obrażeń.
 
 gdy jednostka otrzyma obrażenia w stanie [Stan Oczekiwania], przechodzi w stan [Stan Bojowy] i od następnej tury używa Umiejętności ataku
-- **Gotowy do Walki** — na początku tury w stanie [Stan Bojowy]:
+- **Wejście do walki** — na początku tury w stanie [Stan Bojowy]:
 - nakłada 3 [Uszkodzenie Nerwów] wszystkim wrogom z mniej niż 15 [Uszkodzenie Nerwów]
 - Minimalna i Maksymalna Szybkość +3
 zyskuje 1 [Wzrost Poziomu Ataku] za każde 10% brakującego HP (maks. 8)
 
 na koniec tury w stanie [Stan Bojowy], otrzymuje stałe obrażenia równe 10% HP
-- **Odruchy Przetrwania** — podczas Starcia z celem albo przy trafieniu Atakiem Jednostronnym, nakłada 2 [Uszkodzenie Nerwów] na cel
+- **Odruch przetrwania** — podczas Starcia z celem albo przy trafieniu Atakiem Jednostronnym, nakłada 2 [Uszkodzenie Nerwów] na cel
 - jeżeli jednostka znajduje się na [Piętno Morza Otchłani], nakłada dodatkowo 1 [Uszkodzenie Nerwów]
-- **Utopia Piętna Morza Otchłani** — gdy jednostka znajduje się na [Piętno Morza Otchłani]: zyskuje Moc Końcowa +2 i Moc Monety +2, a nakładane przy trafieniu [Uszkodzenie Nerwów] są podwojone
+- **Raj Znamienia Głębin** — gdy jednostka znajduje się na [Piętno Morza Otchłani]: zyskuje Moc Końcowa +2 i Moc Monety +2, a nakładane przy trafieniu [Uszkodzenie Nerwów] są podwojone
 
 ### Etap 6 · Inkwizytor
 
-- **Fala 1:** Biegacz Wybrzeża (wariant 2) ×3 (poz. 48); Ślizgacz Morskiej Niziny (wariant 2) ×2 (poz. 50); Założyciel Głębin ×1 (poz. 52); Wydzielacz Głębin ×1 (poz. 54); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Założyciel Głębin ×1 (poz. 52) (wsparcie); Wydzielacz Głębin ×1 (poz. 54) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie)
+- **Fala 1:** Szaleniec z Wybrzeża (wariant 2) ×3 (poz. 48); Ślizgacz z Dna Morza (wariant 2) ×2 (poz. 50); Fundator z Głębin ×1 (poz. 52); Miotacz z Głębin ×1 (poz. 54); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Fundator z Głębin ×1 (poz. 52) (wsparcie); Miotacz z Głębin ×1 (poz. 54) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Biegacz Wybrzeża (wariant 2), Ślizgacz Morskiej Niziny (wariant 2), Założyciel Głębin, Wydzielacz Głębin.*
+*Opis przy wcześniejszym spotkaniu: Szaleniec z Wybrzeża (wariant 2), Ślizgacz z Dna Morza (wariant 2), Fundator z Głębin, Miotacz z Głębin.*
 
 ### Etap 7 · Obracający się Zegar
 
-- **Fala 1:** Zwinny Wyznawca Głębin ×3 (poz. 50); Wytrwały Wyznawca Głębin ×3 (poz. 50); Fabius (wariant 3) ×1 (poz. 50)
+- **Fala 1:** Zwinny wyznawca Głębin ×3 (poz. 50); Wytrwały wyznawca Głębin ×3 (poz. 50); Fabius (wariant 3) ×1 (poz. 50)
 
-*Opis przy wcześniejszym spotkaniu: Zwinny Wyznawca Głębin, Wytrwały Wyznawca Głębin.*
+*Opis przy wcześniejszym spotkaniu: Zwinny wyznawca Głębin, Wytrwały wyznawca Głębin.*
 
 #### Fabius (wariant 3)
 
@@ -1663,7 +1663,7 @@ na koniec tury w stanie [Stan Bojowy], otrzymuje stałe obrażenia równe 10% HP
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                            |
 | ----------------- | ------------------------------------------------------------------------------------------------------------------ |
@@ -1675,25 +1675,25 @@ na koniec tury w stanie [Stan Bojowy], otrzymuje stałe obrażenia równe 10% HP
 
 *Opis:* Część
 
-##### Umiejętność: Zjednoczona Wola
+##### Umiejętność: Zjednoczona wola
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Obuch |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Rozprzestrzeniająca się Rozkosz
+##### Umiejętność: Szerząca się błogość
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Obuch |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Obrzęd Uwolnienia
+##### Umiejętność: Obrzęd wyzwolenia
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Obuch |          4 |         +4 |      2 |    1 |
 
-##### Umiejętność: Adaptacja do Środowiska
+##### Umiejętność: Przystosowanie do środowiska
 
 | Poz. | Grzech        | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -1703,18 +1703,18 @@ na koniec tury w stanie [Stan Bojowy], otrzymuje stałe obrażenia równe 10% HP
 
 - **Seaborn** — przy wejściu na etap, zyskuje 5 [Asymilacja Sea Terror]
 zamiast efektów [Spadek Poziomu Ataku] i [Spadek Poziomu Obrony] z [Asymilacja Sea Terror], zyskuje [Wzrost Poziomu Ataku] i [Wzrost Poziomu Obrony]
-- **Kult Otchłani** — na początku tury, przywraca 3 SP za każdego ocalałego sojusznika
-- **Błona Komórkowa** — jeżeli po otrzymaniu trafienia jednostka ma pozostałą Tarczę, nakłada 2 [Zatonięcie] na cel
-- **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
-- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Kult Głębin** — na początku tury, przywraca 3 SP za każdego ocalałego sojusznika
+- **Błona komórkowa** — jeżeli po otrzymaniu trafienia jednostka ma pozostałą Tarczę, nakłada 2 [Zatonięcie] na cel
+- **Stała panika** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
+- **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 ### Etap 8 · Porozumienie Trójstronne
 
-- **Fala 1:** Biegacz Wybrzeża (wariant 2) ×2 (poz. 48); Ślizgacz Morskiej Niziny (wariant 2) ×2 (poz. 50); Żniwiarz Morskiej Niecki (wariant 4) ×1 (poz. 57); Założyciel Głębin ×1 (poz. 52); Wydzielacz Głębin ×1 (poz. 54); Założyciel Głębin ×1 (poz. 52) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Założyciel Głębin ×1 (poz. 52) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Wydzielacz Głębin ×1 (poz. 54) (wsparcie); Założyciel Głębin ×1 (poz. 52) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Założyciel Głębin ×1 (poz. 52) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Wydzielacz Głębin ×1 (poz. 54) (wsparcie); Założyciel Głębin ×1 (poz. 52) (wsparcie)
+- **Fala 1:** Szaleniec z Wybrzeża (wariant 2) ×2 (poz. 48); Ślizgacz z Dna Morza (wariant 2) ×2 (poz. 50); Żniwiarz z Zatoki (wariant 4) ×1 (poz. 57); Fundator z Głębin ×1 (poz. 52); Miotacz z Głębin ×1 (poz. 54); Fundator z Głębin ×1 (poz. 52) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Fundator z Głębin ×1 (poz. 52) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Miotacz z Głębin ×1 (poz. 54) (wsparcie); Fundator z Głębin ×1 (poz. 52) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Fundator z Głębin ×1 (poz. 52) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Miotacz z Głębin ×1 (poz. 54) (wsparcie); Fundator z Głębin ×1 (poz. 52) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Biegacz Wybrzeża (wariant 2), Ślizgacz Morskiej Niziny (wariant 2), Założyciel Głębin, Wydzielacz Głębin.*
+*Opis przy wcześniejszym spotkaniu: Szaleniec z Wybrzeża (wariant 2), Ślizgacz z Dna Morza (wariant 2), Fundator z Głębin, Miotacz z Głębin.*
 
-#### Żniwiarz Morskiej Niecki (wariant 4)
+#### Żniwiarz z Zatoki (wariant 4)
 
 *Wystąpienia w tej części: ×10 w 7 spotkaniach (poz. 57) · też jako wsparcie.*
 
@@ -1729,7 +1729,7 @@ zamiast efektów [Spadek Poziomu Ataku] i [Spadek Poziomu Obrony] z [Asymilacja 
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                                       |
 | ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -1741,19 +1741,19 @@ zamiast efektów [Spadek Poziomu Ataku] i [Spadek Poziomu Obrony] z [Asymilacja 
 
 *Opis:* Część
 
-##### Umiejętność: Skrawkowanie Życia
+##### Umiejętność: Nacięcie życia
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          6 |         +3 |      2 |    1 |
 
-##### Umiejętność: Furia
+##### Umiejętność: Szał
 
 | Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Cięcie |          8 |         +2 |      3 |    1 |
 
-##### Umiejętność: Zbiór Substancji Odżywczych
+##### Umiejętność: Zbiór pożywienia
 
 | Poz. | Grzech   | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | -------------- | ---------: | ---------: | -----: | ---: |
@@ -1761,15 +1761,15 @@ zamiast efektów [Spadek Poziomu Ataku] i [Spadek Poziomu Obrony] z [Asymilacja 
 
 ### Etap 9 · Operacja Odbicia Latarni
 
-- **Fala 1:** Biegacz Wybrzeża (wariant 2) ×3 (poz. 48); Ślizgacz Morskiej Niziny (wariant 2) ×2 (poz. 50); Żniwiarz Morskiej Niecki (wariant 4) ×1 (poz. 57); Założyciel Głębin ×1 (poz. 52); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Założyciel Głębin ×1 (poz. 52) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie)
+- **Fala 1:** Szaleniec z Wybrzeża (wariant 2) ×3 (poz. 48); Ślizgacz z Dna Morza (wariant 2) ×2 (poz. 50); Żniwiarz z Zatoki (wariant 4) ×1 (poz. 57); Fundator z Głębin ×1 (poz. 52); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Fundator z Głębin ×1 (poz. 52) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Biegacz Wybrzeża (wariant 2), Ślizgacz Morskiej Niziny (wariant 2), Żniwiarz Morskiej Niecki (wariant 4), Założyciel Głębin.*
+*Opis przy wcześniejszym spotkaniu: Szaleniec z Wybrzeża (wariant 2), Ślizgacz z Dna Morza (wariant 2), Żniwiarz z Zatoki (wariant 4), Fundator z Głębin.*
 
 ### Etap 10 · Wzburzone Fale
 
-- **Fala 1:** Biegacz Wybrzeża (wariant 2) ×2 (poz. 48); Ślizgacz Morskiej Niziny (wariant 2) ×2 (poz. 50); Żniwiarz Morskiej Niecki (wariant 4) ×1 (poz. 57); Założyciel Głębin ×1 (poz. 52); Wydzielacz Głębin ×1 (poz. 54); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Wydzielacz Głębin ×1 (poz. 54) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Żniwiarz Morskiej Niecki (wariant 4) ×1 (poz. 57) (wsparcie); Założyciel Głębin ×1 (poz. 52) (wsparcie); Wydzielacz Głębin ×1 (poz. 54) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie)
+- **Fala 1:** Szaleniec z Wybrzeża (wariant 2) ×2 (poz. 48); Ślizgacz z Dna Morza (wariant 2) ×2 (poz. 50); Żniwiarz z Zatoki (wariant 4) ×1 (poz. 57); Fundator z Głębin ×1 (poz. 52); Miotacz z Głębin ×1 (poz. 54); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Miotacz z Głębin ×1 (poz. 54) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Żniwiarz z Zatoki (wariant 4) ×1 (poz. 57) (wsparcie); Fundator z Głębin ×1 (poz. 52) (wsparcie); Miotacz z Głębin ×1 (poz. 54) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Biegacz Wybrzeża (wariant 2), Ślizgacz Morskiej Niziny (wariant 2), Żniwiarz Morskiej Niecki (wariant 4), Założyciel Głębin, Wydzielacz Głębin.*
+*Opis przy wcześniejszym spotkaniu: Szaleniec z Wybrzeża (wariant 2), Ślizgacz z Dna Morza (wariant 2), Żniwiarz z Zatoki (wariant 4), Fundator z Głębin, Miotacz z Głębin.*
 
 ### Etap 11 · Rycerz z Baśni
 
@@ -1960,7 +1960,7 @@ Nie zostanie związany, ilekroć fale na niego runą.*
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                                                                              |
 | ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
@@ -1972,37 +1972,37 @@ Nie zostanie związany, ilekroć fale na niego runą.*
 
 *Opis:* Część
 
-##### Umiejętność: Włócznia Przebijająca Fale
+##### Umiejętność: Lanca przebijająca fale
 
 | Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Kłucie |          3 |         +6 |      1 |    1 |
 
-##### Umiejętność: Włócznia Rozbijająca Fale
+##### Umiejętność: Lanca krusząca fale
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Kłucie |          4 |         +5 |      2 |    1 |
 
-##### Umiejętność: Polowanie Przypływu
+##### Umiejętność: Polowanie na fale
 
 | Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Kłucie |          5 |         +3 |      3 |    3 |
 
-##### Umiejętność: Zabijcie Ocean, Zabijcie Ocean!!
+##### Umiejętność: Zabić morze, zabić morze!!
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Obuch |          2 |         +1 |      3 |    7 |
 
-##### Umiejętność: Zabijcie Ocean, Zabijcie Ocean!!
+##### Umiejętność: Zabić morze, zabić morze!!
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Obuch |          7 |         +3 |      3 |    7 |
 
-##### Umiejętność: Nieugięty Rycerz
+##### Umiejętność: Nieugięty rycerz
 
 | Poz. | Grzech        | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -2010,27 +2010,27 @@ Nie zostanie związany, ilekroć fale na niego runą.*
 
 **Pasywki:**
 
-- **Ryk Wzburzonych Fal** — przy otrzymaniu trafienia, nakłada 1 [Chłód] na atakującego (1 raz na Umiejętność)
+- **Ryk wzburzonych fal** — przy otrzymaniu trafienia, nakłada 1 [Chłód] na atakującego (1 raz na Umiejętność)
 - **Zmaganie** — początek walki: zyskuje 8 [Ochrona]
 - początek walki: jeżeli jednostka ma Niskie Morale, zyskiwane [Ochrona] jest zmniejszone o połowę
 - początek walki: jeżeli jednostka jest Przełamana albo w Panice, nie zyskuje [Ochrona]
-- **Ulubione Dziecko Losu** — gdy jednostka otrzyma obrażenia sprowadzające HP do 0, niweluje je; następnie jednostka zostaje wyleczona do 100% HP i SP, a wzorzec zostaje zmieniony (1 raz na walkę)
-- **Spojrzenie na Wszelkie Życie** — gdy uruchamia się Pasywka „Ulubione Dziecko Losu”, uruchamia następujące efekty:
+- **Wybraniec losu** — gdy jednostka otrzyma obrażenia sprowadzające HP do 0, niweluje je; następnie jednostka zostaje wyleczona do 100% HP i SP, a wzorzec zostaje zmieniony (1 raz na walkę)
+- **Spojrzenie z góry na wszelkie życie** — gdy uruchamia się Pasywka „Ulubione Dziecko Losu”, uruchamia następujące efekty:
 - na koniec tury, zyskuje 1 [Spętanie] w następnej turze
 - przy otrzymaniu trafienia, nakłada 1 [Chłód] na cel (1 raz na Umiejętność)
-- **Przeciwnik Pływów** — atakując cele z [Zamarznięcie], zadaje +175% obrażeń
-- **Gniew na Fale** — na początku tury, zyskuje 1 [Wzrost Poziomu Ataku] za każdego wroga z [Chłód]
-- **Galopujący Rocinante** — na początku tury, jeżeli jest 6+ wrogów z [Chłód], zyskuje 2 [Wzrost Mocy Starcia]
-- **Urojenie Rycerza** — przy wejściu na etap, zyskuje [Nędza i Klęska]
-- **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
-- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wróg fal** — atakując cele z [Zamarznięcie], zadaje +175% obrażeń
+- **Gniew na fale** — na początku tury, zyskuje 1 [Wzrost Poziomu Ataku] za każdego wroga z [Chłód]
+- **Rosynant w galopie** — na początku tury, jeżeli jest 6+ wrogów z [Chłód], zyskuje 2 [Wzrost Mocy Starcia]
+- **Urojenie rycerza** — przy wejściu na etap, zyskuje [Nędza i Klęska]
+- **Stała panika** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
+- **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 ### Etap 12 · Rhodes Island
 
-- **Fala 1:** Biegacz Wybrzeża (wariant 2) ×1 (poz. 48); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50); Żniwiarz Morskiej Niecki (wariant 4) ×1 (poz. 57); Założyciel Głębin ×1 (poz. 52); Wydzielacz Głębin ×1 (poz. 54); Zwinny Wyznawca Głębin ×1 (poz. 50); Wytrwały Wyznawca Głębin ×1 (poz. 50); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie)
-- **Fala 2:** Zwinny Wyznawca Głębin ×2 (poz. 50); Wytrwały Wyznawca Głębin ×2 (poz. 50); Założyciel Głębin ×1 (poz. 52); Fabius (wariant 4) ×1 (poz. 55); Biegacz Wybrzeża (wariant 2) ×2 (poz. 48) (wsparcie)
+- **Fala 1:** Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50); Żniwiarz z Zatoki (wariant 4) ×1 (poz. 57); Fundator z Głębin ×1 (poz. 52); Miotacz z Głębin ×1 (poz. 54); Zwinny wyznawca Głębin ×1 (poz. 50); Wytrwały wyznawca Głębin ×1 (poz. 50); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie)
+- **Fala 2:** Zwinny wyznawca Głębin ×2 (poz. 50); Wytrwały wyznawca Głębin ×2 (poz. 50); Fundator z Głębin ×1 (poz. 52); Fabius (wariant 4) ×1 (poz. 55); Szaleniec z Wybrzeża (wariant 2) ×2 (poz. 48) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Biegacz Wybrzeża (wariant 2), Ślizgacz Morskiej Niziny (wariant 2), Żniwiarz Morskiej Niecki (wariant 4), Założyciel Głębin, Wydzielacz Głębin, Zwinny Wyznawca Głębin, Wytrwały Wyznawca Głębin.*
+*Opis przy wcześniejszym spotkaniu: Szaleniec z Wybrzeża (wariant 2), Ślizgacz z Dna Morza (wariant 2), Żniwiarz z Zatoki (wariant 4), Fundator z Głębin, Miotacz z Głębin, Zwinny wyznawca Głębin, Wytrwały wyznawca Głębin.*
 
 #### Fabius (wariant 4)
 
@@ -2051,7 +2051,7 @@ Nie zostanie związany, ilekroć fale na niego runą.*
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                            |
 | ----------------- | ------------------------------------------------------------------------------------------------------------------ |
@@ -2063,31 +2063,31 @@ Nie zostanie związany, ilekroć fale na niego runą.*
 
 *Opis:* Część
 
-##### Umiejętność: Zjednoczona Wola
+##### Umiejętność: Zjednoczona wola
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Obuch |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Rozprzestrzeniająca się Rozkosz
+##### Umiejętność: Szerząca się błogość
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Obuch |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Obrzęd Uwolnienia
+##### Umiejętność: Obrzęd wyzwolenia
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Obuch |          4 |         +4 |      2 |    1 |
 
-##### Umiejętność: Adaptacja do Środowiska
+##### Umiejętność: Przystosowanie do środowiska
 
 | Poz. | Grzech        | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | obrona: blok |          9 |         +5 |      1 |    1 |
 
-##### Umiejętność: Dla Lądowych Rodaków
+##### Umiejętność: Dla współbraci na lądzie
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
@@ -2097,14 +2097,14 @@ Nie zostanie związany, ilekroć fale na niego runą.*
 
 - **Seaborn** — przy wejściu na etap, zyskuje 5 [Asymilacja Sea Terror]
 zamiast efektów [Spadek Poziomu Ataku] i [Spadek Poziomu Obrony] z [Asymilacja Sea Terror], zyskuje [Wzrost Poziomu Ataku] i [Wzrost Poziomu Obrony]
-- **Kult Otchłani** — na początku tury, przywraca 3 SP za każdego ocalałego sojusznika
-- **Błona Komórkowa** — jeżeli po otrzymaniu trafienia jednostka ma pozostałą Tarczę, nakłada 2 [Zatonięcie] na cel
-- **Wezwanie Krewniaków** — na koniec tury, jeżeli ocalałych sojuszników jest 2 lub mniej, zużywa 10 SP jednostki, by przywołać 2 jednostki „Biegacz Wybrzeża” na pole walki
+- **Kult Głębin** — na początku tury, przywraca 3 SP za każdego ocalałego sojusznika
+- **Błona komórkowa** — jeżeli po otrzymaniu trafienia jednostka ma pozostałą Tarczę, nakłada 2 [Zatonięcie] na cel
+- **Wezwanie współbraci** — na koniec tury, jeżeli ocalałych sojuszników jest 2 lub mniej, zużywa 10 SP jednostki, by przywołać 2 jednostki „Biegacz Wybrzeża” na pole walki
 
 na koniec tury, jeżeli [Piętno Morza Otchłani] istnieje na tym etapie, nakłada 2 [Wzrost Mocy Ataku] w następnej turze wszystkim jednostkom Sea Terrorów
 - dodatkowo nakłada 1 [Wzrost Poziomu Ataku] za każdy Etap [Piętno Morza Otchłani]
-- **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
-- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Stała panika** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
+- **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 ### Loch Pielgrzymki dobrej woli (Trudny)
 
@@ -2114,21 +2114,21 @@ na koniec tury, jeżeli [Piętno Morza Otchłani] istnieje na tym etapie, nakła
 
 **Spotkanie 1 · Walka** (sektor 1; ścieżka 1 z 3) — *Głębia Mayors*
 
-- **Fala 1:** Biegacz Wybrzeża ×4 (poz. 48); Ślizgacz Morskiej Niziny ×3 (poz. 50); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie)
+- **Fala 1:** Szaleniec z Wybrzeża ×4 (poz. 48); Ślizgacz z Dna Morza ×3 (poz. 50); Szaleniec z Wybrzeża ×1 (poz. 48) (wsparcie); Szaleniec z Wybrzeża ×1 (poz. 48) (wsparcie); Szaleniec z Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz z Dna Morza ×1 (poz. 50) (wsparcie); Szaleniec z Wybrzeża ×1 (poz. 48) (wsparcie); Szaleniec z Wybrzeża ×1 (poz. 48) (wsparcie); Szaleniec z Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz z Dna Morza ×1 (poz. 50) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Biegacz Wybrzeża, Ślizgacz Morskiej Niziny.*
+*Opis przy wcześniejszym spotkaniu: Szaleniec z Wybrzeża, Ślizgacz z Dna Morza.*
 
 **Spotkanie 2 · Walka** (sektor 1; ścieżka 2 z 3) — *Głębia Mayors*
 
-- **Fala 1:** Biegacz Wybrzeża ×4 (poz. 48); Ślizgacz Morskiej Niziny ×3 (poz. 50); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie)
+- **Fala 1:** Szaleniec z Wybrzeża ×4 (poz. 48); Ślizgacz z Dna Morza ×3 (poz. 50); Szaleniec z Wybrzeża ×1 (poz. 48) (wsparcie); Szaleniec z Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz z Dna Morza ×1 (poz. 50) (wsparcie); Szaleniec z Wybrzeża ×1 (poz. 48) (wsparcie); Szaleniec z Wybrzeża ×1 (poz. 48) (wsparcie); Szaleniec z Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz z Dna Morza ×1 (poz. 50) (wsparcie); Szaleniec z Wybrzeża ×1 (poz. 48) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Biegacz Wybrzeża, Ślizgacz Morskiej Niziny.*
+*Opis przy wcześniejszym spotkaniu: Szaleniec z Wybrzeża, Ślizgacz z Dna Morza.*
 
 **Spotkanie 3 · Walka** (sektor 1; ścieżka 3 z 3) — *Głębia Mayors*
 
-- **Fala 1:** Biegacz Wybrzeża ×4 (poz. 48); Ślizgacz Morskiej Niziny ×3 (poz. 50); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie)
+- **Fala 1:** Szaleniec z Wybrzeża ×4 (poz. 48); Ślizgacz z Dna Morza ×3 (poz. 50); Szaleniec z Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz z Dna Morza ×1 (poz. 50) (wsparcie); Szaleniec z Wybrzeża ×1 (poz. 48) (wsparcie); Szaleniec z Wybrzeża ×1 (poz. 48) (wsparcie); Szaleniec z Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz z Dna Morza ×1 (poz. 50) (wsparcie); Szaleniec z Wybrzeża ×1 (poz. 48) (wsparcie); Szaleniec z Wybrzeża ×1 (poz. 48) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Biegacz Wybrzeża, Ślizgacz Morskiej Niziny.*
+*Opis przy wcześniejszym spotkaniu: Szaleniec z Wybrzeża, Ślizgacz z Dna Morza.*
 
 **Wydarzenie · Iberczycy i Ægirowie - #3** (sektor 2; ścieżka 1 z 2) — *Głębia Mayors*
 
@@ -2320,33 +2320,33 @@ Postanowiliśmy ruszać dalej.
 
 **Spotkanie 4 · Walka z Anomalią** (sektor 3; ścieżka 1 z 3) — *Głębia Mayors*
 
-- **Fala 1:** Biegacz Wybrzeża (wariant 2) ×3 (poz. 48); Ślizgacz Morskiej Niziny (wariant 2) ×2 (poz. 50); Założyciel Głębin ×1 (poz. 52); Wydzielacz Głębin ×1 (poz. 54); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Założyciel Głębin ×1 (poz. 52) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Założyciel Głębin ×1 (poz. 52) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie)
+- **Fala 1:** Szaleniec z Wybrzeża (wariant 2) ×3 (poz. 48); Ślizgacz z Dna Morza (wariant 2) ×2 (poz. 50); Fundator z Głębin ×1 (poz. 52); Miotacz z Głębin ×1 (poz. 54); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Fundator z Głębin ×1 (poz. 52) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Fundator z Głębin ×1 (poz. 52) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Biegacz Wybrzeża (wariant 2), Ślizgacz Morskiej Niziny (wariant 2), Założyciel Głębin, Wydzielacz Głębin.*
+*Opis przy wcześniejszym spotkaniu: Szaleniec z Wybrzeża (wariant 2), Ślizgacz z Dna Morza (wariant 2), Fundator z Głębin, Miotacz z Głębin.*
 
 **Spotkanie 5 · Walka z Anomalią** (sektor 3; ścieżka 2 z 3) — *Głębia Mayors*
 
-- **Fala 1:** Biegacz Wybrzeża (wariant 2) ×4 (poz. 48); Założyciel Głębin ×1 (poz. 52); Wydzielacz Głębin ×2 (poz. 54); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Założyciel Głębin ×1 (poz. 52) (wsparcie); Wydzielacz Głębin ×1 (poz. 54) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Założyciel Głębin ×1 (poz. 52) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie)
+- **Fala 1:** Szaleniec z Wybrzeża (wariant 2) ×4 (poz. 48); Fundator z Głębin ×1 (poz. 52); Miotacz z Głębin ×2 (poz. 54); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Fundator z Głębin ×1 (poz. 52) (wsparcie); Miotacz z Głębin ×1 (poz. 54) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Fundator z Głębin ×1 (poz. 52) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Biegacz Wybrzeża (wariant 2), Założyciel Głębin, Wydzielacz Głębin, Ślizgacz Morskiej Niziny (wariant 2).*
+*Opis przy wcześniejszym spotkaniu: Szaleniec z Wybrzeża (wariant 2), Fundator z Głębin, Miotacz z Głębin, Ślizgacz z Dna Morza (wariant 2).*
 
 **Spotkanie 6 · Walka z Anomalią** (sektor 3; ścieżka 3 z 3) — *Głębia Mayors*
 
-- **Fala 1:** Biegacz Wybrzeża (wariant 2) ×3 (poz. 48); Ślizgacz Morskiej Niziny (wariant 2) ×2 (poz. 50); Założyciel Głębin ×1 (poz. 52); Wydzielacz Głębin ×1 (poz. 54); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Założyciel Głębin ×1 (poz. 52) (wsparcie); Wydzielacz Głębin ×1 (poz. 54) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie)
+- **Fala 1:** Szaleniec z Wybrzeża (wariant 2) ×3 (poz. 48); Ślizgacz z Dna Morza (wariant 2) ×2 (poz. 50); Fundator z Głębin ×1 (poz. 52); Miotacz z Głębin ×1 (poz. 54); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Fundator z Głębin ×1 (poz. 52) (wsparcie); Miotacz z Głębin ×1 (poz. 54) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Biegacz Wybrzeża (wariant 2), Ślizgacz Morskiej Niziny (wariant 2), Założyciel Głębin, Wydzielacz Głębin.*
+*Opis przy wcześniejszym spotkaniu: Szaleniec z Wybrzeża (wariant 2), Ślizgacz z Dna Morza (wariant 2), Fundator z Głębin, Miotacz z Głębin.*
 
 **Spotkanie 7 · Trudna walka z Anomalią** (sektor 4; ścieżka 1 z 2) — *Głębia Mayors*
 
-- **Fala 1:** Biegacz Wybrzeża (wariant 2) ×4 (poz. 48); Żniwiarz Morskiej Niecki (wariant 4) ×2 (poz. 57); Założyciel Głębin ×1 (poz. 52); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Wydzielacz Głębin ×1 (poz. 54) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Założyciel Głębin ×1 (poz. 52) (wsparcie); Żniwiarz Morskiej Niecki (wariant 4) ×1 (poz. 57) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Wydzielacz Głębin ×1 (poz. 54) (wsparcie); Założyciel Głębin ×1 (poz. 52) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie)
+- **Fala 1:** Szaleniec z Wybrzeża (wariant 2) ×4 (poz. 48); Żniwiarz z Zatoki (wariant 4) ×2 (poz. 57); Fundator z Głębin ×1 (poz. 52); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Miotacz z Głębin ×1 (poz. 54) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Fundator z Głębin ×1 (poz. 52) (wsparcie); Żniwiarz z Zatoki (wariant 4) ×1 (poz. 57) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Miotacz z Głębin ×1 (poz. 54) (wsparcie); Fundator z Głębin ×1 (poz. 52) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Biegacz Wybrzeża (wariant 2), Żniwiarz Morskiej Niecki (wariant 4), Założyciel Głębin, Ślizgacz Morskiej Niziny (wariant 2), Wydzielacz Głębin.*
+*Opis przy wcześniejszym spotkaniu: Szaleniec z Wybrzeża (wariant 2), Żniwiarz z Zatoki (wariant 4), Fundator z Głębin, Ślizgacz z Dna Morza (wariant 2), Miotacz z Głębin.*
 
 **Spotkanie 8 · Trudna walka z Anomalią** (sektor 4; ścieżka 2 z 2) — *Głębia Mayors*
 
-- **Fala 1:** Biegacz Wybrzeża (wariant 2) ×2 (poz. 48); Ślizgacz Morskiej Niziny (wariant 2) ×2 (poz. 50); Żniwiarz Morskiej Niecki (wariant 4) ×1 (poz. 57); Założyciel Głębin ×1 (poz. 52); Wydzielacz Głębin ×1 (poz. 54); Założyciel Głębin ×1 (poz. 52) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Założyciel Głębin ×1 (poz. 52) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Wydzielacz Głębin ×1 (poz. 54) (wsparcie); Założyciel Głębin ×1 (poz. 52) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Założyciel Głębin ×1 (poz. 52) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Wydzielacz Głębin ×1 (poz. 54) (wsparcie); Założyciel Głębin ×1 (poz. 52) (wsparcie)
+- **Fala 1:** Szaleniec z Wybrzeża (wariant 2) ×2 (poz. 48); Ślizgacz z Dna Morza (wariant 2) ×2 (poz. 50); Żniwiarz z Zatoki (wariant 4) ×1 (poz. 57); Fundator z Głębin ×1 (poz. 52); Miotacz z Głębin ×1 (poz. 54); Fundator z Głębin ×1 (poz. 52) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Fundator z Głębin ×1 (poz. 52) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Miotacz z Głębin ×1 (poz. 54) (wsparcie); Fundator z Głębin ×1 (poz. 52) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Fundator z Głębin ×1 (poz. 52) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Miotacz z Głębin ×1 (poz. 54) (wsparcie); Fundator z Głębin ×1 (poz. 52) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Biegacz Wybrzeża (wariant 2), Ślizgacz Morskiej Niziny (wariant 2), Żniwiarz Morskiej Niecki (wariant 4), Założyciel Głębin, Wydzielacz Głębin.*
+*Opis przy wcześniejszym spotkaniu: Szaleniec z Wybrzeża (wariant 2), Ślizgacz z Dna Morza (wariant 2), Żniwiarz z Zatoki (wariant 4), Fundator z Głębin, Miotacz z Głębin.*
 
 **Wydarzenie · Opowieść o latarnikach i Wielkiej Ciszy — #3** (sektor 5; ścieżka 1 z 3) — *Głębia Mayors*
 
@@ -2608,11 +2608,11 @@ Po wystarczającym odpoczynku kontynuujemy marsz ku refraktowemu światłu.
 
 **Spotkanie 9 · Walka z bossem** (sektor 7) — *Głębia Mayors*
 
-- **Fala 1:** Mayors, Tęskniący Dryf (wariant 2) ×1 (poz. 60); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Założyciel Głębin ×1 (poz. 52) (wsparcie); Wydzielacz Głębin ×1 (poz. 54) (wsparcie); Żniwiarz Morskiej Niecki (wariant 4) ×1 (poz. 57) (wsparcie)
+- **Fala 1:** Mayors, Tęskniący Rozbitek (wariant 2) ×1 (poz. 60); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Fundator z Głębin ×1 (poz. 52) (wsparcie); Miotacz z Głębin ×1 (poz. 54) (wsparcie); Żniwiarz z Zatoki (wariant 4) ×1 (poz. 57) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Biegacz Wybrzeża (wariant 2), Ślizgacz Morskiej Niziny (wariant 2), Założyciel Głębin, Wydzielacz Głębin, Żniwiarz Morskiej Niecki (wariant 4).*
+*Opis przy wcześniejszym spotkaniu: Szaleniec z Wybrzeża (wariant 2), Ślizgacz z Dna Morza (wariant 2), Fundator z Głębin, Miotacz z Głębin, Żniwiarz z Zatoki (wariant 4).*
 
-#### Mayors, Tęskniący Dryf (wariant 2)
+#### Mayors, Tęskniący Rozbitek (wariant 2)
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 60).*
 
@@ -2736,7 +2736,7 @@ Nie rozumiem dokładnie zasady działania, ale brzmi to zdecydowanie pomocnie.
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                     |
 | ----------------- | ----------------------------------------------------------------------------------------------------------- |
@@ -2748,49 +2748,49 @@ Nie rozumiem dokładnie zasady działania, ale brzmi to zdecydowanie pomocnie.
 
 *Opis:* Część
 
-##### Umiejętność: Boczna Ścieżka Niecierpliwego Ego
+##### Umiejętność: Boczna ścieżka niecierpliwego ego
 
 | Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Obuch |         12 |        +12 |      1 |    7 |
 
-##### Umiejętność: Echa Odpoczynku
+##### Umiejętność: Echa wytchnienia
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Obuch |          6 |         +6 |      1 |    3 |
 
-##### Umiejętność: Echa Wznoszenia
+##### Umiejętność: Echa wznoszenia
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Obuch |          6 |         +6 |      1 |    1 |
 
-##### Umiejętność: Cykliczny Ekosystem
+##### Umiejętność: Ekosystem w obiegu
 
 | Poz. | Grzech | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | obrona: blok |          3 |         +9 |      1 |    1 |
 
-##### Umiejętność: Z Głęboką Błękitną Życzliwością.
+##### Umiejętność: Z głęboko błękitną życzliwością.
 
 | Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Obuch |          3 |         +4 |      3 |   13 |
 
-##### Umiejętność: Tor Fali
+##### Umiejętność: Łuk przypływu
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Obuch |          4 |         +3 |      2 |    1 |
 
-##### Umiejętność: Gwałtowne Prądy
+##### Umiejętność: Gwałtowne prądy
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Obuch |          4 |         +3 |      2 |    1 |
 
-##### Umiejętność: Kołyszące się Fale
+##### Umiejętność: Kołyszące się fale
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
@@ -2804,5 +2804,5 @@ Nie rozumiem dokładnie zasady działania, ale brzmi to zdecydowanie pomocnie.
 
 **Pasywki:**
 
-- **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
-- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Stała panika** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
+- **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.

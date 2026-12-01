@@ -115,10 +115,9 @@
       "origin": "ai"
     },
     "dataList[id=971087].options[#1].message": {
-      "pl": "Odpuszczamy.",
+      "pl": "Odejść.",
       "kr_sha256": "0e067c4551d4e3a8737a09ff7aa2e968cb2f71aa7622dd80227d9c58fb034eb6",
-      "en_sha256": "d62d5a38472fbd70949a25fbec720f106c83099c1f302f6c6179f69c57cf0795",
-      "origin": "ai"
+      "en_sha256": "d62d5a38472fbd70949a25fbec720f106c83099c1f302f6c6179f69c57cf0795"
     },
     "dataList[id=971087].options[#1].result[#0]": {
       "pl": "Czasem najlepszą opcją jest się wycofać.\n\nPostanawiamy ruszać dalej bez odtwarzania nagrania.",
@@ -163,10 +162,9 @@
       "origin": "ai"
     },
     "dataList[id=97108801].options[#1].message": {
-      "pl": "Przerywamy.",
+      "pl": "Przestać.",
       "kr_sha256": "34129af3a6ebccdcdcd87cbd929d19a56ddd12c1f38789eeb79aea8c2bb5758a",
-      "en_sha256": "8dfd80ba047e575b1a31bffa865145de0b7e909ecc2e6c61955e4c98f7b254bf",
-      "origin": "ai"
+      "en_sha256": "8dfd80ba047e575b1a31bffa865145de0b7e909ecc2e6c61955e4c98f7b254bf"
     },
     "dataList[id=97108801].options[#1].messageDesc": {
       "pl": "Wybierz, by zdobyć Cost",
@@ -235,10 +233,9 @@
       "origin": "ai"
     },
     "dataList[id=97108802].options[#1].message": {
-      "pl": "Przerywamy.",
+      "pl": "Przestać.",
       "kr_sha256": "34129af3a6ebccdcdcd87cbd929d19a56ddd12c1f38789eeb79aea8c2bb5758a",
-      "en_sha256": "8dfd80ba047e575b1a31bffa865145de0b7e909ecc2e6c61955e4c98f7b254bf",
-      "origin": "ai"
+      "en_sha256": "8dfd80ba047e575b1a31bffa865145de0b7e909ecc2e6c61955e4c98f7b254bf"
     },
     "dataList[id=97108802].options[#1].messageDesc": {
       "pl": "Wybierz, by zdobyć Cost",
@@ -289,10 +286,9 @@
       "origin": "ai"
     },
     "dataList[id=971088].options[#1].message": {
-      "pl": "Przerywamy.",
+      "pl": "Przestać.",
       "kr_sha256": "34129af3a6ebccdcdcd87cbd929d19a56ddd12c1f38789eeb79aea8c2bb5758a",
-      "en_sha256": "8dfd80ba047e575b1a31bffa865145de0b7e909ecc2e6c61955e4c98f7b254bf",
-      "origin": "ai"
+      "en_sha256": "8dfd80ba047e575b1a31bffa865145de0b7e909ecc2e6c61955e4c98f7b254bf"
     },
     "dataList[id=971088].options[#1].result[#0]": {
       "pl": "„Mądre. Wybór.”\n„A więc okazujesz się tchórzem.”\n\nUciekamy z komnaty.",
@@ -415,10 +411,9 @@
       "origin": "ai"
     },
     "dataList[id=971110].options[#1].messageDesc": {
-      "pl": "Test z Przewagą Ochłoty i Dumy — podarunek E.G.O bez atrybutu.",
+      "pl": "Test z ułatwieniem (Obżarstwo · Pycha): otrzymujesz E.G.O Gift (uniwersalny)",
       "kr_sha256": "8193bcb8258f770a925a2b18f35852476ed050e4ac0151f21c923a48efc52a58",
-      "en_sha256": "6dff7f5968bc4b21b335e6c8ff28cedfef8d2d87d32e247ad47621b8bd4b2540",
-      "origin": "ai"
+      "en_sha256": "6dff7f5968bc4b21b335e6c8ff28cedfef8d2d87d32e247ad47621b8bd4b2540"
     },
     "dataList[id=971111].desc": {
       "pl": "Zmierzając ulicami S Corp., natrafiamy na młodego człowieka tulącego klingę, z pustym wzrokiem błądzącym po niebie.\n\n„... Ach.”\n\nNajwyraźniej nas wychwycił—odwrócił głowę w naszą stronę, przymierzył nas wzrokiem, po czym opadł z powrotem tam, gdzie siedział.\n\n„Przechodźcie obok. Nie zamierzam wam krzywdzić.”\n\nJego głos brzmi znajomo... lecz nie mogę przywołać, skąd go znam.\n\n„Nie szukaj objawienia w przepływających chmurach, bo nie mają odpowiedzi.”\n\nKim wystrzelił nieoczekiwanie, gdy mieliśmy mijać mężczyznę tulącego klingę.\nA, więc tamten człowiek musi być...\n\n„... Czy mnie pan zna?”\n„Czy trzeba cię znać, by dzielić się nieproszonymi radami? Ten nadgorliwy we mnie po prostu nie umie przejść obojętnie obok przegrywającej partii baduk.”\n\nMężczyzna rozszerzył oczy w krótkim zdziwieniu, po czym zaczął kontemplacyjnym głosem.\n\n„Jest pan graczem wyższego <i>danu</i> niż ja—to widać; więc jeśli pozwolicie, prosiłbym o radę.”\n„Wstyd mi moich dawnych posunięć, bo były niehonorowe i zasługuje je wyśmianie; toteż zacząłem się zastanawiać, czy nie byłbym bardziej użyteczny jako klinga do wynajęcia...”\n„Aż pewnego dnia człowiek o nieskalanej uczciwości, sprawiedliwa dusza, odnalazł mnie i poprosił, bym służył za jego klingę. Lecz obawiam się, że my brud może splamić i jego dłonie.”\n„Co pan powie? Czy pan doradzi, bym skusił się na tę okazję i zagrał tę figurę? Albo...”",

@@ -7,10 +7,9 @@
       "origin": "ai"
     },
     "dataList[id=9105701].name": {
-      "pl": "Postawa Salsu",
+      "pl": "Postawa zabójcy",
       "kr_sha256": "fb6916eb0964a8d299af770b9f493c649b82530e9dcfbb82b9b09c8bc520bd5a",
-      "en_sha256": "26471ced9b57c5f6e096f4413f65c4be7421be9beb033c372068bc03774b7905",
-      "origin": "ai"
+      "en_sha256": "26471ced9b57c5f6e096f4413f65c4be7421be9beb033c372068bc03774b7905"
     },
     "dataList[id=9105702].desc": {
       "pl": "zyskując Siłę [Breath] efektami własnych Umiejętności i Monet, nakłada 1 [Breath] sojusznikowi bez [Breath] albo z najniższą Siłą [Breath] (maks. 5 razy na turę)\n\nna Początku tury, jeżeli Kim w Bambusowym Kapeluszu jest na polu walki, zyskuje 1 [SlashDamageUp] i nakłada +2 Licznika [Laceration]",
@@ -19,10 +18,9 @@
       "origin": "ai"
     },
     "dataList[id=9105702].name": {
-      "pl": "Oddech Wzięty Razem",
+      "pl": "Wspólnie zaczerpnięty oddech",
       "kr_sha256": "e39b12ff9879af75abe700a9a5d7c83d1c75ec5a6e7b5f4213f8f6c36c23c645",
-      "en_sha256": "7fa922389d70264d1cb663b7df4c7b7d1218b08c06301ca248b3bc03148ce565",
-      "origin": "ai"
+      "en_sha256": "7fa922389d70264d1cb663b7df4c7b7d1218b08c06301ca248b3bc03148ce565"
     },
     "dataList[id=9105703].desc": {
       "pl": "po przegranej w Starciu zyskuje 1 [RegretSCorp]",
@@ -33,8 +31,7 @@
     "dataList[id=9105703].name": {
       "pl": "Rozsadzające głowę wspomnienie",
       "kr_sha256": "a67f56db35c211bd29b4e1a6526398671738f7b9b6c1d83216377e5fc0f8c2cf",
-      "en_sha256": "97903d57dc6ac6fd13a0c710ca5663cf3784556258c43d09d8f17d83f303cf03",
-      "origin": "ai"
+      "en_sha256": "97903d57dc6ac6fd13a0c710ca5663cf3784556258c43d09d8f17d83f303cf03"
     },
     "dataList[id=9105704].desc": {
       "pl": "jeżeli jednostka zostanie pokonana, na następnym Początku tury nakłada 5 [Breath] i +2 Licznika [Breath] wszystkim sojusznikom z Linii Miecza\n\nna Początku tury przy 20+ Siły [Breath] wyposaża „Seria Cięć” w skrajnie lewy Slot",
@@ -43,10 +40,9 @@
       "origin": "ai"
     },
     "dataList[id=9105704].name": {
-      "pl": "Ostatni Oddech",
+      "pl": "Ostatni oddech",
       "kr_sha256": "8dd50b9b5601ed050000e5f1fc62949e752886124430d71b6e9337941fd7c0c2",
-      "en_sha256": "f316b394d14949033b453a3f970f7c875977d1df8f9211ed2dbbbb85edd5813d",
-      "origin": "ai"
+      "en_sha256": "f316b394d14949033b453a3f970f7c875977d1df8f9211ed2dbbbb85edd5813d"
     },
     "dataList[id=9105804].desc": {
       "pl": "jeżeli jednostka zostanie pokonana, na następnym Początku tury nakłada 5 [Breath] i +2 Licznika [Breath] wszystkim sojusznikom z Linii Miecza\n\nna Początku tury przy 20+ Siły [Breath] wyposaża „Seria Cięć” w skrajnie lewy Slot",
@@ -55,10 +51,9 @@
       "origin": "ai"
     },
     "dataList[id=9105804].name": {
-      "pl": "Ostatni Oddech",
+      "pl": "Ostatni oddech",
       "kr_sha256": "8dd50b9b5601ed050000e5f1fc62949e752886124430d71b6e9337941fd7c0c2",
-      "en_sha256": "f316b394d14949033b453a3f970f7c875977d1df8f9211ed2dbbbb85edd5813d",
-      "origin": "ai"
+      "en_sha256": "f316b394d14949033b453a3f970f7c875977d1df8f9211ed2dbbbb85edd5813d"
     }
   }
 }

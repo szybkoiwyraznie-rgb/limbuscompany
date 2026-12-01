@@ -230,7 +230,7 @@ Whether that be the business of brewing tea leaves...
 **Faust:** Well, then...
 **Faust:** Faust, ending the Voice Log.
 
-## Salsu Rodu Ostrza: historia Faust
+## Salsu Rodu Ostrza: historia Faust — Zabójca Rodu Ostrza
 
 The world is abound with things of beauty.
 The scattering moonlight. The blooming red plum blossoms.
@@ -275,7 +275,7 @@ Whoever it may be, the outcome is inevitable.
 The cloud shall scatter, and red plum blossoms shall bloom from our foes.
 As it all should be.
 
-## Kamerdynerka Wichrowych Wzgórz: historia Faust — Kamerdyner Wichrowych Wzgórz
+## Kamerdynerka Wichrowych Wzgórz: historia Faust — Butler Wuthering Heights
 
 **Faust** (*Wuthering Heights*): I shall now take my leave. Please, enjoy your meal.
 Elegant music plays over an expensively lit dining hall.

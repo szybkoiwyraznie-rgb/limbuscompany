@@ -9,8 +9,7 @@
     "dataList[id=500101].name": {
       "pl": "Dość tych zabaw",
       "kr_sha256": "0516751cf716cf2ed8134682f8c114f09536db9eb44b1a2260905925aec7089b",
-      "en_sha256": "a4692fae59dfda7124c3b53ad828de772524f23ef8a8c21e80e6c0e45acaf782",
-      "origin": "ai"
+      "en_sha256": "a4692fae59dfda7124c3b53ad828de772524f23ef8a8c21e80e6c0e45acaf782"
     },
     "dataList[id=500102].desc": {
       "pl": "Na początku tury nakłada 1 [RicardoBookRaid] na wszystkich wrogów\n\nPrzy otrzymaniu trafienia nakłada 2 [RicardoBookRaid] na atakującego\nPrzy trafieniu obniża [RicardoBookRaid] celu o 1\n\nW tej walce zyskuje [RicardoTattooRaid] równy liczbie [RicardoBookRaid] obniżonej przez tę jednostkę",
@@ -21,8 +20,7 @@
     "dataList[id=500102].name": {
       "pl": "Zapiszę to w księdze",
       "kr_sha256": "95c3cebf180d0b9c0abea00151d4f7fe0d12a7fc81166619ec3436862e3069c6",
-      "en_sha256": "63afc6ca8331c0ecd03794e43cc64294291ed84f627217334ba2d56a3185f72f",
-      "origin": "ai"
+      "en_sha256": "63afc6ca8331c0ecd03794e43cc64294291ed84f627217334ba2d56a3185f72f"
     },
     "dataList[id=500103].desc": {
       "pl": "Przy użyciu Umiejętności, jeżeli cel ma <color=#ff6000><mark=#ff000040><b><u>20+ stosów [RicardoBookRaid]</u></b></mark></color>,\nwszystkie monety tej Umiejętności stają się [SuperCoin]ami\n\nJeżeli Umiejętność Ricarda wskazuje jako cel jednostkę z <color=#ff6000><mark=#ff000040><b><u>maksymalną liczbą stosów [RicardoBookRaid]</u></b></mark></color>, umiejętność uzyskuje stan <color=#ff6000><mark=#ff000040><b><u>zablokowanej zmiany celu</u></b></mark></color>",
@@ -33,8 +31,7 @@
     "dataList[id=500103].name": {
       "pl": "Zbyt wielki to grzech",
       "kr_sha256": "c49f52076be60548388e65266108670de670f95110cf382c575fdc2fc2ddaef8",
-      "en_sha256": "49c3579401f352fe46bc500b79ac40d61695054784ee3e2cd712432d098836e6",
-      "origin": "ai"
+      "en_sha256": "49c3579401f352fe46bc500b79ac40d61695054784ee3e2cd712432d098836e6"
     },
     "dataList[id=500104].desc": {
       "pl": "Na początku walki, jeżeli cel <color=#ff6000><mark=#ff000040><b><u>wyposażył Umiejętności obrony</u></b></mark></color>,\nzadaje tym celom -30% obrażeń",
@@ -45,8 +42,7 @@
     "dataList[id=500104].name": {
       "pl": "Grzecznie poddaj się egzekucji",
       "kr_sha256": "ea894b8967150973a11e11f3936a127c160fd548886eb1ce02e46206d3cdeaa6",
-      "en_sha256": "ec466dd835af3032606db45e0a9952633fd7db694e698f96ae1f00c7accdb485",
-      "origin": "ai"
+      "en_sha256": "ec466dd835af3032606db45e0a9952633fd7db694e698f96ae1f00c7accdb485"
     },
     "dataList[id=500105].desc": {
       "pl": "<color=#ff6000><mark=#ff000040><b><u>Przy 60% HP lub mniej, zmienia fazę</u></b></mark></color>\n- Wszystkie efekty inne niż własne unikalne efekty znikają",
@@ -57,8 +53,7 @@
     "dataList[id=500105].name": {
       "pl": "Miłość rodzinna",
       "kr_sha256": "d7ffceb1a800a7013bce46fba678045f7e3683727c56d45420cd9a609062a0d6",
-      "en_sha256": "788124cbf4a6715ec67bb4eca497c7de82a3d05d87ed03cff07e1dd2f492bb73",
-      "origin": "ai"
+      "en_sha256": "788124cbf4a6715ec67bb4eca497c7de82a3d05d87ed03cff07e1dd2f492bb73"
     },
     "dataList[id=500106].desc": {
       "pl": "Pasywka wyłącznie dla Fazy 2\nNa początku Fazy 2 nakłada [BurstAgility] i [BurstZilu] na Ricarda\nRicardo otrzymuje +50% obrażeń Łaknienia",
@@ -69,8 +64,7 @@
     "dataList[id=500106].name": {
       "pl": "Rana od tego Heishou wciąż mnie rwie",
       "kr_sha256": "774d18cd8b1d0a47eff4ce150e729c962ff396531eb8a6254af6383a495e7313",
-      "en_sha256": "8bd6e228068074f36819e501f3004c84ccaefbe70755b8c770f6fa68e871653d",
-      "origin": "ai"
+      "en_sha256": "8bd6e228068074f36819e501f3004c84ccaefbe70755b8c770f6fa68e871653d"
     },
     "dataList[id=500107].desc": {
       "pl": "Na początku tury, jeżeli istnieje cel z <color=#ff6000><mark=#ff000040><b><u>30 stosami [RicardoBookRaid]</u></b></mark></color>,\ntworzy dodatkowy slot Umiejętności i stosuje nim Umiejętność „Całkowita Zagłada!”",
@@ -81,8 +75,7 @@
     "dataList[id=500107].name": {
       "pl": "Jesteś pierwszy na liście zemsty Środkowego Palca",
       "kr_sha256": "37cbaca4bfab063aee4d4161dfaf3670634cc958a11f988f54d9d9be2b1a9027",
-      "en_sha256": "242a760116f5c2cd4d27fd48fda6aafefe89dcea82e673d3d737f0ad9409983d",
-      "origin": "ai"
+      "en_sha256": "242a760116f5c2cd4d27fd48fda6aafefe89dcea82e673d3d737f0ad9409983d"
     },
     "dataList[id=500108].desc": {
       "pl": "Od 2. tury <color=#ff6000><mark=#ff000040><b><u>wszyscy sojusznicy, włącznie z tą jednostką, odzyskują 10 Poczytalności na początku tury</u></b></mark></color>\nOtrzymuje -20% obrażeń z [Combustion], [Laceration], [Vibration], [Burst] i [Sinking]",
@@ -93,8 +86,7 @@
     "dataList[id=500108].name": {
       "pl": "Starszy Brat",
       "kr_sha256": "ad9e1976f9faa93c80873d3ef710642b40235d7e2d4a6751f9969f6c5487acc8",
-      "en_sha256": "7de59d22c9a12fa3a9361b572571bccfea142dce72b20a8179b5a37c73ca28a3",
-      "origin": "ai"
+      "en_sha256": "7de59d22c9a12fa3a9361b572571bccfea142dce72b20a8179b5a37c73ca28a3"
     },
     "dataList[id=500109].desc": {
       "pl": "Otrzymuje efekt uniemożliwiający zmianę Paniki,\nna koniec tury, jeżeli jest w Panice, Poczytalność spada do 0\n\n<color=#ff6000><mark=#ff000040><b><u>Przy 50% HP lub mniej, zmienia fazę</u></b></mark></color>\n-Wszystkie efekty inne niż własne unikalne efekty znikają",
@@ -105,8 +97,7 @@
     "dataList[id=500109].name": {
       "pl": "Otrząsnąć się",
       "kr_sha256": "13eaa7de590c0218865dccc682c730d66b874a80117b92ac27e9e3203160f445",
-      "en_sha256": "a01864539f7d592f43e9b68cd658beeed8cf22aa790695a3b4398d1274476c44",
-      "origin": "ai"
+      "en_sha256": "a01864539f7d592f43e9b68cd658beeed8cf22aa790695a3b4398d1274476c44"
     },
     "dataList[id=500110].desc": {
       "pl": "Otrzymuje efekt uniemożliwiający zmianę Paniki,\nna koniec tury, jeżeli jest w Panice, Poczytalność spada do 0",
@@ -117,8 +108,7 @@
     "dataList[id=500110].name": {
       "pl": "Otrząsnąć się",
       "kr_sha256": "13eaa7de590c0218865dccc682c730d66b874a80117b92ac27e9e3203160f445",
-      "en_sha256": "a01864539f7d592f43e9b68cd658beeed8cf22aa790695a3b4398d1274476c44",
-      "origin": "ai"
+      "en_sha256": "a01864539f7d592f43e9b68cd658beeed8cf22aa790695a3b4398d1274476c44"
     },
     "dataList[id=501201].desc": {
       "pl": "Na początku sceny zyskuje 5 [ChoiSwordsmanship]\n\n<color=#ff6000><mark color=#ff000040><b><u>Co 3 tury zmienia własną Postawę Ojczyzny</u></b></mark></color>\n\nNa koniec tury, jeżeli ma Tarczę, zyskuje 5 [Breath] i 2 Licznika [Breath] w następnej turze\n\nGdy Im Gyeong-eop spełnia poniższe warunki, stosuje wzorzec zawierający Umiejętność „Łuk Ojczyzny - Wypuszczenie Strzały”\n- Jeżeli przez 2 tury z rzędu przegrywa wszystkie starcia (ataki bez kontr nie są liczone)\n- W turze po Przełamaniu\n- Przy spadku morale i Panice",
@@ -133,10 +123,9 @@
       "origin": "ai"
     },
     "dataList[id=501201].name": {
-      "pl": "Ojczysta szermierka [Sal] - Wielki hwando",
+      "pl": "Ojczysta szermierka [Sal] - Wielka szabla",
       "kr_sha256": "056e512d47fd9b02d225efb93f952008afd19456800c395324cd8df3aa30ad7c",
-      "en_sha256": "e3e7b3e414ec2268b2d174d2c0f6c565df289c7e982cec40add05da92944d20f",
-      "origin": "ai"
+      "en_sha256": "e3e7b3e414ec2268b2d174d2c0f6c565df289c7e982cec40add05da92944d20f"
     },
     "dataList[id=501202].desc": {
       "pl": "Otrzymuje -30% obrażeń z [Laceration], [Burst] i [Sinking] (zaokrąglone w dół)\n\nOtrzymuje efekty [PanicChangeLock]; jeżeli na koniec tury jest w Panice, Poczytalność ustawia się na 45\n\nPrzy pierwszym wejściu na scenę zyskuje 5 [ChoiSwordsmanshipShield]\n\n<color=#ff6000><mark color=#ff000040><b><u>Jeżeli [ChoiSwordsmanshipShield] wygaśnie, w następnej turze zostaje Przełamana\nNa koniec tury Przełamania tym efektem zmienia fazę</u></b></mark></color>\n- Podczas Fazy 1 HP nie spada poniżej <color=#ff6000><mark color=#ff000040><b><u>70%</u></b></mark></color>",
@@ -153,8 +142,7 @@
     "dataList[id=501202].name": {
       "pl": "Brygantyna dujeong [Sal] - Żelazny mur",
       "kr_sha256": "acbc9b8541b51bd88cae29c4f7ea1b3c9697ff19584042774958a293ee94cfc8",
-      "en_sha256": "c18ec579c64f645a97753fc10d2e4d37909629aef03c44bfe12d0ae18981e1a4",
-      "origin": "ai"
+      "en_sha256": "c18ec579c64f645a97753fc10d2e4d37909629aef03c44bfe12d0ae18981e1a4"
     },
     "dataList[id=501203].desc": {
       "pl": "Po wygranej w starciu zyskuje +2 Licznika [Breath] (2 razy na turę)\n\nJeżeli cel trafiony Umiejętnością ma mniej niż 5 Mocy [Laceration], na koniec ataku nakłada 1 [Laceration] i zwiększa Licznik [Laceration] o 2 (1 raz na Umiejętność, 2 razy na turę, najpierw główny cel)",
@@ -171,8 +159,7 @@
     "dataList[id=501203].name": {
       "pl": "Szlifowanie sztuk walki",
       "kr_sha256": "ec5779a0d828089be2b847b3afb473f70f98178db483d3375f80c113b6064bb9",
-      "en_sha256": "1b6e790e35ac939fdfc77e38dfe58f45cdc1ac3ba041e3bd66573c06029114f1",
-      "origin": "ai"
+      "en_sha256": "1b6e790e35ac939fdfc77e38dfe58f45cdc1ac3ba041e3bd66573c06029114f1"
     },
     "dataList[id=501204].desc": {
       "pl": "Po przegranej w starciu zyskuje 1 [RegretSCorp] (1 raz na turę)",
@@ -183,8 +170,7 @@
     "dataList[id=501204].name": {
       "pl": "Rozsadzające głowę wspomnienie",
       "kr_sha256": "a67f56db35c211bd29b4e1a6526398671738f7b9b6c1d83216377e5fc0f8c2cf",
-      "en_sha256": "97903d57dc6ac6fd13a0c710ca5663cf3784556258c43d09d8f17d83f303cf03",
-      "origin": "ai"
+      "en_sha256": "97903d57dc6ac6fd13a0c710ca5663cf3784556258c43d09d8f17d83f303cf03"
     },
     "dataList[id=501205].desc": {
       "pl": "Przy wejściu na scenę zyskuje 3 [PhotoTransitionChoi]\n\n<color=#ff6000><mark color=#ff000040><b><u>Na początku tury przy 0 stosach [PhotoTransitionChoi] wycofuje się, a mapa ulega zmianie</u></b></mark></color>\n\nPrzy powrocie na pole bitwy zyskuje lub traci [ChoiSwordsmanship] zależnie od obecnej Postawy Ojczyzny\n- W [ChoiSwordsmanshipOne]: zyskuje stosy\n- W [ChoiSwordsmanshipMany]: traci stosy\n\nJeżeli [ChoiSwordsmanshipShield] wygasło, usuwa [PhotoTransitionChoi]",
@@ -195,8 +181,7 @@
     "dataList[id=501205].name": {
       "pl": "Wywołane wspomnienia",
       "kr_sha256": "8480cf96fd019c784520535cd67ac94e2c378eaef17568843a3e2a84ba8ffe8e",
-      "en_sha256": "1565fb2a3e70ebf752e8ce1fd806b89b0c330fe82c541f29dba84192fb274594",
-      "origin": "ai"
+      "en_sha256": "1565fb2a3e70ebf752e8ce1fd806b89b0c330fe82c541f29dba84192fb274594"
     },
     "dataList[id=501206].desc": {
       "pl": "Po 10+ starciach z tym samym przeciwnikiem Moc Starcia losowo rośnie lub maleje o (Liczba Starć/10) w starciu (zaokrąglone w dół)\n\nMoc [Laceration], [Burst] i [Sinking] kumuluje się do maks. 30, a ich Licznik do maks. 10\n\nMoc [Combustion] i [Vibration] kumuluje się do <color=#ff6000><mark color=#ff000040><b><u>maks. 50, a ich Licznik do maks. 30</u></b></mark></color>",
@@ -207,8 +192,7 @@
     "dataList[id=501206].name": {
       "pl": "Bój odbić",
       "kr_sha256": "b434bcdbec69b70038646e62c70bf4394fdf0399d97e87d9fa81c9c4c4584a2d",
-      "en_sha256": "7e8e89da7dd575c88060fd38e5166c3dbc2d556e25f07c35e2fb9caba30f2447",
-      "origin": "ai"
+      "en_sha256": "7e8e89da7dd575c88060fd38e5166c3dbc2d556e25f07c35e2fb9caba30f2447"
     },
     "dataList[id=501207].desc": {
       "pl": "Na początku tury uruchamia poniższe efekty\n- W [ChoiSwordsmanshipOne], przy mniej niż 5 stosach [ChoiSwordsmanship], zyskuje (5 - stosy [ChoiSwordsmanship]) <color=#ff6000><mark color=#ff000040><b><u>[Vulnerable]</u></b></mark></color>\n- W [ChoiSwordsmanshipMany], przy więcej niż 5 stosach [ChoiSwordsmanship], zyskuje (nadwyżka ponad 5) <color=#ff6000><mark color=#ff000040><b><u>[Vulnerable]</u></b></mark></color>",
@@ -219,8 +203,7 @@
     "dataList[id=501207].name": {
       "pl": "Rozbieżne wspomnienia",
       "kr_sha256": "7a457614ea9d3c29b1faf2ecbe843241af0ec4534cb9ef8fa1713d373ae3e01a",
-      "en_sha256": "03f555f668918a353cb766487704d4b3eb842fb3710b570af463e4de25a82a17",
-      "origin": "ai"
+      "en_sha256": "03f555f668918a353cb766487704d4b3eb842fb3710b570af463e4de25a82a17"
     },
     "dataList[id=501301].desc": {
       "pl": "Na początku sceny zyskuje 5 [ChoiSwordsmanship]\n\nCo 3 tury zmienia własną Postawę Ojczyzny\n\nPrzy trafieniu Umiejętnością Sieczną zyskuje 1 Moc [Breath] (1 raz na Umiejętność)\n\nPo spełnieniu poniższych warunków stosuje wzorzec zawierający Umiejętność „Łuk Ojczyzny - Wypuszczenie Strzały”\n- Jeżeli przez 2 tury z rzędu przegrywa wszystkie starcia (ataki bez kontr nie są liczone)\n- W turze po Przełamaniu\n- Przy spadku morale i Panice\n\nNa początku tury przy minimalnej lub maksymalnej wartości [ChoiSwordsmanship] stosuje potężną Umiejętność\nJeżeli w poprzedniej turze stosowała „Łuk Ojczyzny - Wypuszczenie Strzały”, stosuje potężną Umiejętność niezależnie od wartości [ChoiSwordsmanship]\nJeżeli HP wynosi 60% lub mniej, [ChoiSwordsmanship] tej jednostki nie maleje",
@@ -237,8 +220,7 @@
     "dataList[id=501301].name": {
       "pl": "Ojczysta szermierka [Sal] - Oddzielić ciało od ciała",
       "kr_sha256": "a432cd4978c895450552c5d3067275f21d23b8bc34ef9e3ad1862c0baa56b99a",
-      "en_sha256": "e5d1d1a9c2e983d2f1c34fd75643b8c81adacd2a04ea98b9648d03aa84fa9e09",
-      "origin": "ai"
+      "en_sha256": "e5d1d1a9c2e983d2f1c34fd75643b8c81adacd2a04ea98b9648d03aa84fa9e09"
     },
     "dataList[id=501304].desc": {
       "pl": "<color=#ff6000><mark color=#ff000040><b><u>Na początku tury zyskuje lub traci 2 stosy [ChoiSwordsmanship] zależnie od własnej Postawy Ojczyzny (nie uruchamia się w 1. turze spotkania)</u></b></mark></color>\n- W [ChoiSwordsmanshipOne]: zyskuje stosy\n- W [ChoiSwordsmanshipMany]: traci stosy\n\nW turze z wyposażonymi Umiejętnościami Zazdrości nie podlega efektowi regulacji wartości [ChoiSwordsmanship] i <color=#ff6000><mark color=#ff000040><b><u>na początku następnej tury ustawia [ChoiSwordsmanship] na 5</u></b></mark></color>",
@@ -249,8 +231,7 @@
     "dataList[id=501304].name": {
       "pl": "Ojczysta szermierka [Sal] - Zmiana postawy",
       "kr_sha256": "ef35d1c684900c7abbc62d22cb695f2c86268e4dbaa1e584c7ba4f4a075dabf4",
-      "en_sha256": "bd92114538c1b968ce8b227a58e164d09fff5af0ff9a59eaebb0fb5761804ff2",
-      "origin": "ai"
+      "en_sha256": "bd92114538c1b968ce8b227a58e164d09fff5af0ff9a59eaebb0fb5761804ff2"
     },
     "dataList[id=501305].desc": {
       "pl": "Otrzymuje -30% obrażeń z [Combustion], [Laceration], [Vibration], [Burst] i [Sinking] (zaokrąglone w dół[TabExplain], z wyłączeniem Podniesienia Prógu Przełamania przez [VibrationExplosion])\n\nOtrzymuje efekty [PanicChangeLock]; jeżeli na koniec tury jest w Panice, Poczytalność ustawia się na 45\n\nNa początku tury uruchamia poniższe efekty\n- W [ChoiSwordsmanshipOne], przy mniej niż 5 stosach [ChoiSwordsmanship], zyskuje (5 - stosy [ChoiSwordsmanship]) <color=#ff6000><mark color=#ff000040><b><u>[Vulnerable]</u></b></mark></color>\n- W [ChoiSwordsmanshipMany], przy więcej niż 5 stosach [ChoiSwordsmanship], zyskuje (nadwyżka ponad 5) <color=#ff6000><mark color=#ff000040><b><u>[Vulnerable]</u></b></mark></color>",
@@ -267,8 +248,7 @@
     "dataList[id=501305].name": {
       "pl": "Brygantyna dujeong [Sal] - Wielka góra",
       "kr_sha256": "6bcbfdc1e1a1581d610832e2b3c76f4e953dfe9972ed3e05b70705e94551dd1d",
-      "en_sha256": "4fd127913d6a61608e908e25d889d7f32b8de067983865e76fe8e4ff806244b0",
-      "origin": "ai"
+      "en_sha256": "4fd127913d6a61608e908e25d889d7f32b8de067983865e76fe8e4ff806244b0"
     },
     "dataList[id=501401].desc": {
       "pl": "Ta jednostka nie może zginąć, otrzymuje wyłącznie obrażenia z Umiejętności celujących w nią jako główny cel i nie otrzymuje żadnych innych obrażeń \n\nSzybkość jest na stałe ustawiona na 1\n\nNa początku tury po wejściu na scenę zyskuje 3 [PhotoTransitionChoiCamera]\n\n<color=#ff6000><mark color=#ff000040><b><u>Jeżeli HP tej jednostki osiąga 1 albo liczba stosów [PhotoTransitionChoiCamera] na początku tury spada do 0</u></b></mark></color>, uruchamia poniższe efekty\n- Usuwa z pola bitwy Personel Korp. N Klasy 2 oraz tę jednostkę\n- Sprowadza Im Gyeong-eop z powrotem\n- Zmienia mapę</u></b></mark></color>",
@@ -279,8 +259,7 @@
     "dataList[id=501401].name": {
       "pl": "Zniekształcenie miejsca: Ciemnia",
       "kr_sha256": "01744b367bdf2ccb1cb3675af0c4e8c6e5b769364345408b60038be022cd1c22",
-      "en_sha256": "97b7fc8a8f4684d7d41bd03f435c961d64f347e316a2d7c3c340f6ec57bfeb0f",
-      "origin": "ai"
+      "en_sha256": "97b7fc8a8f4684d7d41bd03f435c961d64f347e316a2d7c3c340f6ec57bfeb0f"
     },
     "dataList[id=501501].desc": {
       "pl": "Po śmierci daje +1 zasobu E.G.O Afinności o najmniejszym stanie",
@@ -291,8 +270,7 @@
     "dataList[id=501501].name": {
       "pl": "Rozwiewające się wspomnienia",
       "kr_sha256": "1051edaf4f7cec42938951ade3a06dbf057ed27aa31f94ab0f4643cda4d39b17",
-      "en_sha256": "8562e3e3273ef8bcd2c3201df9059ca5c2d9a33e1ed7620d54295c2d05bed975",
-      "origin": "ai"
+      "en_sha256": "8562e3e3273ef8bcd2c3201df9059ca5c2d9a33e1ed7620d54295c2d05bed975"
     },
     "dataList[id=501501].summary": {
       "pl": "Po śmierci daje zasób E.G.O",
@@ -309,8 +287,7 @@
     "dataList[id=501901].name": {
       "pl": "Oficer Kciuka, Capo IIII",
       "kr_sha256": "bebf3e9f057d41d53144582ac7e3f07f8441e966659225247da2e18474c8c21e",
-      "en_sha256": "ae7186e775ed74e89917be56301511d23a1acf7f78be8e7ea4ae72cdd4509487",
-      "origin": "ai"
+      "en_sha256": "ae7186e775ed74e89917be56301511d23a1acf7f78be8e7ea4ae72cdd4509487"
     },
     "dataList[id=501902].desc": {
       "pl": "Na początku sceny i na początku tury po zmianie wzorca\n- Zyskuje 1 [Bothersome]\n- Odzyskuje 5 Poczytalności za każde 10% brakującego HP (maks. 40)\n\nOtrzymuje efekty [PanicChangeLock]\nNa koniec tury, jeżeli jest w Panice, Poczytalność ustawia się na 45",
@@ -321,8 +298,7 @@
     "dataList[id=501902].name": {
       "pl": "Dziesięć Ostrzy Wschodu",
       "kr_sha256": "9646b9f26c12bcf763445fafbccc2191bf97cfc4773530cfea133edf09a86b07",
-      "en_sha256": "b3b4638d018967a41144533b0df4d881923af10e02bc0b34002cde80e4217b51",
-      "origin": "ai"
+      "en_sha256": "b3b4638d018967a41144533b0df4d881923af10e02bc0b34002cde80e4217b51"
     },
     "dataList[id=501903].desc": {
       "pl": "Na początku tury <color=#ff6000><mark=#ff000040><b><u>nakłada 1 [Prey_leiheng] na Grzesznika, który w poprzedniej turze zadał jej najwięcej obrażeń</u></b></mark></color>\n\nPo tym, jak Lei Heng zaatakowała Grzesznika posiadającego [Prey_leiheng], na koniec ataku, jeżeli cel\n- został Przełamany, wszyscy Grzesznicy tracą 10 Poczytalności i zyskują 1 [ParryingResultDown] w tej i następnej turze (1 raz na turę)\n- zginął, powyższy efekt uruchamia się dodatkowo 1 raz",
@@ -333,8 +309,7 @@
     "dataList[id=501903].name": {
       "pl": "Wybór zwierzyny",
       "kr_sha256": "413218540755005fe4f1944e16a6cc9a7a8780f6c0fb177db58561ccfd8680c1",
-      "en_sha256": "e7fd96dd41815ee18d9bb2ce6dc8db7c760f9100d09cb6f19b6dcc5b001a5745",
-      "origin": "ai"
+      "en_sha256": "e7fd96dd41815ee18d9bb2ce6dc8db7c760f9100d09cb6f19b6dcc5b001a5745"
     },
     "dataList[id=501904].desc": {
       "pl": "<color=#ff6000><mark=#ff000040><b><u>Ataki bez kontr przy trafieniu</u></b></mark></color> zadają +30% obrażeń i nakładają 1 [Vulnerable] w następnej turze\n\nMonety Umiejętności, które zużyły [BulletPropellant], zadają przy trafieniu +20% obrażeń i nakładają 2 [DefenseDown] w następnej turze\n\n<color=#ff6000><mark=#ff000040><b><u>Powyższe efekty nie uruchamiają się, jeżeli cel wyposażył Umiejętność obrony</u></b></mark></color>",
@@ -343,10 +318,9 @@
       "origin": "ai"
     },
     "dataList[id=501904].name": {
-      "pl": "Ostrze Gwiazdy Tiantui",
+      "pl": "Ostrze Gwiazdy Odwrotu Niebios",
       "kr_sha256": "b2e3ce12cc41a5c5a99981992055c576595d6239c95669d14f115f0f3ca3f168",
-      "en_sha256": "1eeaf17b4a395e22220bf2d4c0b798f9d6c4ea67f1c9b187c4981dc49bfcdf64",
-      "origin": "ai"
+      "en_sha256": "1eeaf17b4a395e22220bf2d4c0b798f9d6c4ea67f1c9b187c4981dc49bfcdf64"
     },
     "dataList[id=501905].desc": {
       "pl": "Na koniec pierwszej tury przeładowuje [BulletPropellant] i zmienia wzorzec w następnej turze\n- Jeżeli jest Przełamana, wychodzi z Przełamania",
@@ -357,8 +331,7 @@
     "dataList[id=501905].name": {
       "pl": "Ładowanie tygrysiego pocisku",
       "kr_sha256": "3605648a0ec2b6530724880ebb5d934d36a013611f8439b2f5da8f0e8283a2a8",
-      "en_sha256": "47243f08d809250a6357089c60c4b9997bf8869f49a4debd2a9f3bcf634b4ad5",
-      "origin": "ai"
+      "en_sha256": "47243f08d809250a6357089c60c4b9997bf8869f49a4debd2a9f3bcf634b4ad5"
     },
     "dataList[id=501906].desc": {
       "pl": "Na koniec tury przy HP 85% lub mniej albo na koniec drugiej tury zmienia wzorzec w następnej turze\n- Stosuje potężny atak („Tanglecleaver”), powtarzany co 3. turę; Minimalna i Maksymalna Szybkość +10 w turach, w których stosuje tę Umiejętność\n- Na początku tej tury zyskuje 25 [BattleSense]\n- Jeżeli jest Przełamana, wychodzi z Przełamania",
@@ -369,8 +342,7 @@
     "dataList[id=501906].name": {
       "pl": "Lei Heng",
       "kr_sha256": "cc00a00a1706a0effa66080380bf6a2a19d236e4da14c9b48e1242ec8f2006a7",
-      "en_sha256": "a93a06ac397da9cb538f85b3c70deb73bc56f15df290953ad9532d626724996c",
-      "origin": "ai"
+      "en_sha256": "a93a06ac397da9cb538f85b3c70deb73bc56f15df290953ad9532d626724996c"
     },
     "dataList[id=501907].desc": {
       "pl": "Jeżeli podczas walki HP spadło do 66% lub mniej, w następnej turze zmienia fazę i wzorzec\n- Na początku tej tury zyskuje 1 [Irritation]\n- Na początku tej tury zyskuje 18 [BulletPropellantSpecial] i natychmiast przeładowuje\n· Jeżeli zużyje wszystkie [BulletPropellantSpecial], zamienia ten efekt w [BulletPropellant] i przywołuje 2 jednostki „Surowego Soldato Kciuka”, które zaopatrują ją w [BulletPropellantSpecial]\n- Jeżeli jest Przełamana, wychodzi z Przełamania",
@@ -379,10 +351,9 @@
       "origin": "ai"
     },
     "dataList[id=501907].name": {
-      "pl": "Gwiazda Tiantui",
+      "pl": "Gwiazda Odwrotu Niebios",
       "kr_sha256": "514e702ffe7f93a730e6f8b6eb080e1e8e7b2dbce7368cdf4a32ab7298d0d99a",
-      "en_sha256": "d1c7efebf5a98e3d3aa34b0589eb7d5693958a551702a1ba48f1f9ca87083ee9",
-      "origin": "ai"
+      "en_sha256": "d1c7efebf5a98e3d3aa34b0589eb7d5693958a551702a1ba48f1f9ca87083ee9"
     },
     "dataList[id=501908].desc": {
       "pl": "Na koniec tury przy HP 50% lub mniej zmienia wzorzec w następnej turze\n- Potężny atak „Tanglecleaver” zmienia się w „Savage Tigerslayer's Perfected Flurry of Blades”; Minimalna i Maksymalna Szybkość +15 w turach, w których stosuje tę Umiejętność\n- [BattleSense] zamienia się w [RestoredBattleSense]\n- [Irritation] zamienia się w [HugeIrritation]\n- Jeżeli jest Przełamana, wychodzi z Przełamania",
@@ -391,10 +362,9 @@
       "origin": "ai"
     },
     "dataList[id=501908].name": {
-      "pl": "Lei Heng, Gwiazda Tiantui Małego Palca",
+      "pl": "Lei Heng, Gwiazda Odwrotu Niebios Małego Palca",
       "kr_sha256": "31ec32d274a1110d591b4bc010c83dfbea8cf7a31b95f1f9448199b16f42f12d",
-      "en_sha256": "5635a4379350276fdd23c5a7736dbaed2a56d4d5c8eb101e4ba5dfcc21818d5a",
-      "origin": "ai"
+      "en_sha256": "5635a4379350276fdd23c5a7736dbaed2a56d4d5c8eb101e4ba5dfcc21818d5a"
     },
     "dataList[id=501910].desc": {
       "pl": "Na początku walki <color=#ff6000><mark=#ff000040><b><u>zależnie od wartości Szybkości</u></b></mark></color>\n- odzyskuje Poczytalność równą tej wartości; przy Poczytalności poniżej 0 odzysk x2\n- zyskuje (Wartość Szybkości/3) [SlashDamageUp] (maks. 5)\n\nNa początku walki, <color=#ff6000><mark=#ff000040><b><u>jeżeli ma 3+ [Binding], powyższy efekt nie uruchamia się</u></b></mark></color> i zyskuje [DefenseDown] równy liczbie posiadanych stosów [Binding] (maks. 9)",
@@ -403,10 +373,9 @@
       "origin": "ai"
     },
     "dataList[id=501910].name": {
-      "pl": "Chachihu",
+      "pl": "Uskrzydlony Tygrys",
       "kr_sha256": "d276285af848c7f62abec5873fcd1311d05fa216a295e525dada88d39183ba75",
-      "en_sha256": "1e4eb7f246c9a0b9eeb242d2ba47d93a4acd7c56954c3a00d238f004968a621b",
-      "origin": "ai"
+      "en_sha256": "1e4eb7f246c9a0b9eeb242d2ba47d93a4acd7c56954c3a00d238f004968a621b"
     },
     "dataList[id=501911].desc": {
       "pl": "Po 10+ starciach z tym samym przeciwnikiem Moc Starcia losowo rośnie lub maleje o (Liczba Starć/10) w starciu (maks. 10)\n\nMoc [Combustion], [Laceration], [Vibration], [Burst] i [Sinking] kumuluje się do maks. 30, a Licznik powyższych efektów do maks. 10\n\nPrzy wejściu w 1. Przydziale na początku sceny\n- Zmienia Poczytalność siebie i wszystkich Grzeszników na polu bitwy na 30 (dla Tożsamości z monetami minus, na -30)\n- Zyskuje +3 zasobów E.G.O dla wszystkich Afinności\n\nPo uruchomieniu efektów pasywki „Gwiazda Tiantui”\ntura się kończy, a w następnej turze wchodzi w Fazę 2\n- Wejście w nową fazę nie resetuje efektów tej jednostki\n\nPrzy wejściu w 2. i 3. Przydziale na początku sceny, według obecnego procentu HP poniższe pasywki traktowane są jako już uruchomione, w podanej kolejności\n- Ponad 85%: <noparse>Nabój Tygrysiego Znaku</noparse> Przeładowanie\n- 85% lub mniej: <noparse>Nabój Tygrysiego Znaku</noparse> Przeładowanie, Lei Heng\n- 66% lub mniej: <noparse>Nabój Tygrysiego Znaku</noparse> Przeładowanie, Lei Heng, Gwiazda Tiantui\n- 50% lub mniej: <noparse>Nabój Tygrysiego Znaku</noparse> Przeładowanie, Lei Heng, Gwiazda Tiantui, Lei Heng, Gwiazda Tiantui Małego Palca",
@@ -417,8 +386,7 @@
     "dataList[id=501911].name": {
       "pl": "Bój odbić",
       "kr_sha256": "b434bcdbec69b70038646e62c70bf4394fdf0399d97e87d9fa81c9c4c4584a2d",
-      "en_sha256": "7e8e89da7dd575c88060fd38e5166c3dbc2d556e25f07c35e2fb9caba30f2447",
-      "origin": "ai"
+      "en_sha256": "7e8e89da7dd575c88060fd38e5166c3dbc2d556e25f07c35e2fb9caba30f2447"
     },
     "dataList[id=501912].desc": {
       "pl": "Jeżeli stosowała potężny atak („Tanglecleaver” albo „Savage Tigerslayer's Perfected Flurry of Blades”), zyskuje w następnej turze [Complacency] równy liczbie użyć tych Umiejętności w tej walce (maks. 5)",
@@ -427,10 +395,9 @@
       "origin": "ai"
     },
     "dataList[id=501912].name": {
-      "pl": "Ostrze Gwiazdy Tiantui - przegrzanie",
+      "pl": "Ostrze Gwiazdy Odwrotu Niebios - przegrzanie",
       "kr_sha256": "b1777961f058279d78a8d72bba6e7f134dc46a8750366b89c090f4c40878b661",
-      "en_sha256": "4f261ae5aa7be01cd43373a7723371efd04d57850fe15336eb9c1b739670919a",
-      "origin": "ai"
+      "en_sha256": "4f261ae5aa7be01cd43373a7723371efd04d57850fe15336eb9c1b739670919a"
     },
     "dataList[id=502001].desc": {
       "pl": "Na początku tury zyskuje 3 [Vulnerable]\nNa koniec tury zaopatruje Lei Heng w [BulletPropellantSpecial]\n\nPo śmierci Lei Heng zyskuje 1 [Vulnerable] w następnej turze",
@@ -441,8 +408,7 @@
     "dataList[id=502001].name": {
       "pl": "Wsparcie dzikim tygrysim pociskiem",
       "kr_sha256": "ecee0bd70d5cf67b139d604b2c455c69991fe2c68ddb4885ea51ca793b3a9d16",
-      "en_sha256": "932c682270fe97e59df00a69ea29de658e839d67fd80b40c12670b4469e2b04a",
-      "origin": "ai"
+      "en_sha256": "932c682270fe97e59df00a69ea29de658e839d67fd80b40c12670b4469e2b04a"
     }
   }
 }

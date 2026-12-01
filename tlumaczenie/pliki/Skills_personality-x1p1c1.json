@@ -7,10 +7,9 @@
       "origin": "ai"
     },
     "dataList[id=40002501].levelList[level=1].name": {
-      "pl": "Podszlifoję",
+      "pl": "Pzytnę.",
       "kr_sha256": "8db5ff4fb42467a6918a19fc0132174b4c2eab754811249fd6ff68e7d2b128bb",
-      "en_sha256": "2ce84bc15c08188d8f8cbd52e927f126c521fad0592f0c06fe9b7c00062d8246",
-      "origin": "ai"
+      "en_sha256": "2ce84bc15c08188d8f8cbd52e927f126c521fad0592f0c06fe9b7c00062d8246"
     },
     "dataList[id=40002502].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] Nakłada 2 Zatonięcia i zwiększa Licznik Zatonięcia o 1",
@@ -19,10 +18,9 @@
       "origin": "ai"
     },
     "dataList[id=40002502].levelList[level=1].name": {
-      "pl": "Zrobię Zybie!",
+      "pl": "Ja to zlobię!",
       "kr_sha256": "6baf3a48182ce600905c40be17569c8f4455e928068b48eddf4078212e53f492",
-      "en_sha256": "dff655faaf440f53081807adf3ef12b5721e96408d9af6a1eeb22066672db918",
-      "origin": "ai"
+      "en_sha256": "dff655faaf440f53081807adf3ef12b5721e96408d9af6a1eeb22066672db918"
     },
     "dataList[id=40002503].levelList[level=3].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] Nakłada 2 Zatonięcia",
@@ -43,16 +41,14 @@
       "origin": "ai"
     },
     "dataList[id=40002503].levelList[level=3].name": {
-      "pl": "Idealneńko..",
+      "pl": "Dziwnie to wygląda…",
       "kr_sha256": "5a5766ba8b47b73dacc628ea367b20a97bf5e92a0e3af3c8f809bc8b74c63f33",
-      "en_sha256": "9800c12853821e35c2ac34831ab42508c5184266b0c44bf14525ff155bbf428b",
-      "origin": "ai"
+      "en_sha256": "9800c12853821e35c2ac34831ab42508c5184266b0c44bf14525ff155bbf428b"
     },
     "dataList[id=40002504].levelList[level=1].name": {
-      "pl": "Idealnkio Tu Nic",
+      "pl": "Nic dziwnego, ot co",
       "kr_sha256": "d3059d50d2c97990d042c73875207a9916f544385b95ff268ee7d5bd6c6048cf",
-      "en_sha256": "7141f16df44746e0200a4bcd72297c301543ea733fbe7010d8fe4113a6e98285",
-      "origin": "ai"
+      "en_sha256": "7141f16df44746e0200a4bcd72297c301543ea733fbe7010d8fe4113a6e98285"
     },
     "dataList[id=40002601].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] Nakłada 1 Paraliż",
@@ -63,8 +59,7 @@
     "dataList[id=40002601].levelList[level=1].name": {
       "pl": "Hm.",
       "kr_sha256": "814a513e69ecda9e296558f5e6935bf92f6bcb5fff81dd6698c1264a8adb7f5f",
-      "en_sha256": "6e72d95cb4b4fe164ee677f8ddce4bde2e5af04e9e282ccd4a2a17fa6ec71d81",
-      "origin": "ai"
+      "en_sha256": "6e72d95cb4b4fe164ee677f8ddce4bde2e5af04e9e282ccd4a2a17fa6ec71d81"
     },
     "dataList[id=40002602].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] Nakłada w następnej turze 3 Spadek Poziomu Ataku",
@@ -73,10 +68,9 @@
       "origin": "ai"
     },
     "dataList[id=40002602].levelList[level=1].name": {
-      "pl": "Paus zrobzi to.",
+      "pl": "Paust się tym zajmie.",
       "kr_sha256": "469af27304f93c548fd54466ab5f323e779c5d90fe640178e30789357925486c",
-      "en_sha256": "942ee58f71a66f789ff0882c1df09b58ab6363ea297e255d966b48b7a578410b",
-      "origin": "ai"
+      "en_sha256": "942ee58f71a66f789ff0882c1df09b58ab6363ea297e255d966b48b7a578410b"
     },
     "dataList[id=40002603].levelList[level=3].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttackHead] Nakłada w następnej turze 1 Spadek Mocy Ataku",
@@ -91,16 +85,14 @@
       "origin": "ai"
     },
     "dataList[id=40002603].levelList[level=3].name": {
-      "pl": "Muss Wywagę.",
+      "pl": "Musę popławić lównowagę.",
       "kr_sha256": "3b802a5c503638f96a08d109611b6947e17b81d6b6e97c035f45a312d672561a",
-      "en_sha256": "572ea7bfdd5dbee5c0870c0cf92c0546d9b4e0ec81897047608356c5306cbb6c",
-      "origin": "ai"
+      "en_sha256": "572ea7bfdd5dbee5c0870c0cf92c0546d9b4e0ec81897047608356c5306cbb6c"
     },
     "dataList[id=40002604].levelList[level=1].name": {
-      "pl": "Rośnie.. Rośnie.",
+      "pl": "Lośnie… lośnie…",
       "kr_sha256": "a56bc4b3f8215e78885025dcd80683d748c6e408259bc4f36a23932deee7a9a7",
-      "en_sha256": "4ff7544b792cf6e26ec8296e58f960b3e0711ba8b281b603b23134cb73771908",
-      "origin": "ai"
+      "en_sha256": "4ff7544b792cf6e26ec8296e58f960b3e0711ba8b281b603b23134cb73771908"
     },
     "dataList[id=40002701].levelList[level=1].desc": {
       "pl": "[WinDuel] Zyskuje 2 Pośpiechu w następnej turze",
@@ -109,10 +101,9 @@
       "origin": "ai"
     },
     "dataList[id=40002701].levelList[level=1].name": {
-      "pl": "Dzengi!",
+      "pl": "Spławiedliwość!",
       "kr_sha256": "e17f3d8b38ee9383930e7c96f33ad9cc77d91d63669458d8127be59b83b010ba",
-      "en_sha256": "9e0a20d196655a29a41f2d5bd15a946b2efb1e9bf00934e770bff75cbfd0fe40",
-      "origin": "ai"
+      "en_sha256": "9e0a20d196655a29a41f2d5bd15a946b2efb1e9bf00934e770bff75cbfd0fe40"
     },
     "dataList[id=40002702].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttackHead] Nakłada 2 Krwawienia",
@@ -127,10 +118,9 @@
       "origin": "ai"
     },
     "dataList[id=40002702].levelList[level=1].name": {
-      "pl": "Dzengi!!",
+      "pl": "Spławiedliwość!!",
       "kr_sha256": "96fe4098b39e44a6840fd107156ab724ae730869ffa83667f1fb71c7692e4234",
-      "en_sha256": "2e346c51bd73ecdf545676598342c35e00ae74e7278fac12d36ab7e764ecaf9b",
-      "origin": "ai"
+      "en_sha256": "2e346c51bd73ecdf545676598342c35e00ae74e7278fac12d36ab7e764ecaf9b"
     },
     "dataList[id=40002703].levelList[level=3].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttackHead] Nakłada 1 Krwawienie",
@@ -157,16 +147,14 @@
       "origin": "ai"
     },
     "dataList[id=40002703].levelList[level=3].name": {
-      "pl": "Dzengi!!!",
+      "pl": "Spławiedliwość!!!",
       "kr_sha256": "39f826cdf4a67070972bf76fbac526a38eb3677d31d2d42f8bed3bb88603d568",
-      "en_sha256": "437fa6ce2b390a0b6536712648c1f107fe085016fa512801336dc4e9268ff2f6",
-      "origin": "ai"
+      "en_sha256": "437fa6ce2b390a0b6536712648c1f107fe085016fa512801336dc4e9268ff2f6"
     },
     "dataList[id=40002704].levelList[level=1].name": {
-      "pl": "Dzengi?",
+      "pl": "Spławiedliwość?",
       "kr_sha256": "21fbf90c51474d2c5fe007de62c927242ad7a58c21f619caefcb6aae59054a9c",
-      "en_sha256": "8b10e722e7795fadb0e2a0de56b634e6d48b3f033d03926e49b48c298942a4ad",
-      "origin": "ai"
+      "en_sha256": "8b10e722e7795fadb0e2a0de56b634e6d48b3f033d03926e49b48c298942a4ad"
     },
     "dataList[id=40002801].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] Zyskuje 2 Oddechu w następnej turze",
@@ -175,10 +163,9 @@
       "origin": "ai"
     },
     "dataList[id=40002801].levelList[level=1].name": {
-      "pl": "Hmf.",
+      "pl": "Heh.",
       "kr_sha256": "c2cf6dccd86cae7e4e8bcd9552f2455e3055bae7fe2f5495315467f49cfc55d8",
-      "en_sha256": "708454aa097a65274c30aa638118969e13a1d8037e3307d5d085396eb0f9e150",
-      "origin": "ai"
+      "en_sha256": "708454aa097a65274c30aa638118969e13a1d8037e3307d5d085396eb0f9e150"
     },
     "dataList[id=40002802].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "Jeżeli cel otrzymał obrażenia w tej turze, zadaje +30% obrażeń",
@@ -193,10 +180,9 @@
       "origin": "ai"
     },
     "dataList[id=40002802].levelList[level=1].name": {
-      "pl": "Skrócence.",
+      "pl": "Skłót.",
       "kr_sha256": "309a465910401c4eaa488137ef33077497f2e1f0119d58e2b6f41d9ba8f2e103",
-      "en_sha256": "7153a75ff1816b1920bc798c0e1b963beb4bc623488ed819fb3b63779eaa422b",
-      "origin": "ai"
+      "en_sha256": "7153a75ff1816b1920bc798c0e1b963beb4bc623488ed819fb3b63779eaa422b"
     },
     "dataList[id=40002803].levelList[level=3].coinlist[#1].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] Zyskuje 2 Oddechu w następnej turze",
@@ -211,16 +197,14 @@
       "origin": "ai"
     },
     "dataList[id=40002803].levelList[level=3].name": {
-      "pl": "S.C.N.C.",
+      "pl": "K. U. K.",
       "kr_sha256": "beea58ffcac252ef8c441ef1d11997cc735ebb786661c5fff58f4a5495189e9a",
-      "en_sha256": "816c5c38ccef0849f4b800fe0c9c5bcc713389fa8421901bb57842d0fab5ff5d",
-      "origin": "ai"
+      "en_sha256": "816c5c38ccef0849f4b800fe0c9c5bcc713389fa8421901bb57842d0fab5ff5d"
     },
     "dataList[id=40002804].levelList[level=1].name": {
-      "pl": "Cha. Os.",
+      "pl": "K. B.",
       "kr_sha256": "6cb31586c82015d71bbc70d973538f4a0fdc1958fd69fc613b0460089ce1373a",
-      "en_sha256": "9548b348e4adcf47c34d09e76199259f35000af4a3cb4343991aad0aa35380c5",
-      "origin": "ai"
+      "en_sha256": "9548b348e4adcf47c34d09e76199259f35000af4a3cb4343991aad0aa35380c5"
     },
     "dataList[id=40002901].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] Nakłada 1 Wstrząsu",
@@ -235,10 +219,9 @@
       "origin": "ai"
     },
     "dataList[id=40002901].levelList[level=1].name": {
-      "pl": "Powierz Zybie.",
+      "pl": "Plose mi to zostawić.",
       "kr_sha256": "73251d1275fa6cd422f058e6adec0e5a52ee4c4391682b94f617d541587f72ca",
-      "en_sha256": "3e7ecc64d879da0eef88ec811919108d61afe37fa190fe07c4541f2dfe0220c8",
-      "origin": "ai"
+      "en_sha256": "3e7ecc64d879da0eef88ec811919108d61afe37fa190fe07c4541f2dfe0220c8"
     },
     "dataList[id=40002902].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] Wywołuje Wybuch Wstrząsu",
@@ -253,10 +236,9 @@
       "origin": "ai"
     },
     "dataList[id=40002902].levelList[level=1].name": {
-      "pl": "Plat-doo-joor.",
+      "pl": "Psygotowanie dania głównego.",
       "kr_sha256": "34933d1266af85aaf4e8fc01afad15756e069297a38b34ef17c544897c016647",
-      "en_sha256": "285cbd3feff7b5d83ea12ead37a37804636d651cc1946c0b6483762f6e75ae9a",
-      "origin": "ai"
+      "en_sha256": "285cbd3feff7b5d83ea12ead37a37804636d651cc1946c0b6483762f6e75ae9a"
     },
     "dataList[id=40002903].levelList[level=3].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttackHead] Nakłada 1 [Vibration]",
@@ -291,14 +273,12 @@
     "dataList[id=40002903].levelList[level=3].name": {
       "pl": "Mizanplas.",
       "kr_sha256": "6fb76dedfd457535063ac1bfb2f19f8ba61d8c3f5211c20949ac5fb9e01018af",
-      "en_sha256": "0b7d4b5fb19807c69c2f49d7c6bb76e7596f2c98215be4052191111665ce7a3d",
-      "origin": "ai"
+      "en_sha256": "0b7d4b5fb19807c69c2f49d7c6bb76e7596f2c98215be4052191111665ce7a3d"
     },
     "dataList[id=40002904].levelList[level=1].name": {
       "pl": "Mm.",
       "kr_sha256": "b7f972781643cdb47b8a724b953dc255d428c8a3b5d9fed94eb8e28e2ec0f693",
-      "en_sha256": "f8de5235a137907cc0adb5acf022c750af46981e5b286f2a0116f59d6a810b95",
-      "origin": "ai"
+      "en_sha256": "f8de5235a137907cc0adb5acf022c750af46981e5b286f2a0116f59d6a810b95"
     },
     "dataList[id=40003001].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] Nakłada 2 Zatonięcia",
@@ -307,10 +287,9 @@
       "origin": "ai"
     },
     "dataList[id=40003001].levelList[level=1].name": {
-      "pl": "Zoba się~",
+      "pl": "Dajmy cadu~",
       "kr_sha256": "016c9011e2f2f0b796f5ed249c08edd78fbab81fba25c778b83598415a052fa3",
-      "en_sha256": "f379cb33295893d84d25a953ff4952c0fdf5c2c11009679a46f6077022b1383c",
-      "origin": "ai"
+      "en_sha256": "f379cb33295893d84d25a953ff4952c0fdf5c2c11009679a46f6077022b1383c"
     },
     "dataList[id=40003002].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] Nakłada 2 Zatonięcia",
@@ -331,10 +310,9 @@
       "origin": "ai"
     },
     "dataList[id=40003002].levelList[level=1].name": {
-      "pl": "Zaskakujoce~",
+      "pl": "Ale supel~",
       "kr_sha256": "3a234c28a098ab2f92ed87ac32b874f0f6f81613d337d3ddd72d086a1db522ed",
-      "en_sha256": "3b4b5f5a3fdb638f03bdd2bd9861f861b6db2e6d9cbf822afce421bc42a2f319",
-      "origin": "ai"
+      "en_sha256": "3b4b5f5a3fdb638f03bdd2bd9861f861b6db2e6d9cbf822afce421bc42a2f319"
     },
     "dataList[id=40003003].levelList[level=3].coinlist[#1].coindescs[#0].desc": {
       "pl": "[OnSucceedAttackHead] Nakłada 2 Spadek Mocy Ataku",
@@ -361,16 +339,14 @@
       "origin": "ai"
     },
     "dataList[id=40003003].levelList[level=3].name": {
-      "pl": "To nie moj gust!",
+      "pl": "To nie w moim guście!",
       "kr_sha256": "c0156a42d453bbae69d03da589ff9d1abb94c4acc1849a8e291949fb604542d0",
-      "en_sha256": "358166805946f334ca278da9932dc1bc1ec49602113fd9501f35f3d4a2b16bbf",
-      "origin": "ai"
+      "en_sha256": "358166805946f334ca278da9932dc1bc1ec49602113fd9501f35f3d4a2b16bbf"
     },
     "dataList[id=40003004].levelList[level=1].name": {
-      "pl": "Zasmakuje Wam?",
+      "pl": "Smacne?",
       "kr_sha256": "56a9906d1a8b02c2df33b5860b4eaeed6c9e9856e61fa39774f766432fd29769",
-      "en_sha256": "cf9d1f7c66f958e3c501981499e7aeceaf074ffa3b0d6a91507ddda77f4979e3",
-      "origin": "ai"
+      "en_sha256": "cf9d1f7c66f958e3c501981499e7aeceaf074ffa3b0d6a91507ddda77f4979e3"
     },
     "dataList[id=40003101].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] Nakłada 3 Wstrząsu",
@@ -381,8 +357,7 @@
     "dataList[id=40003101].levelList[level=1].name": {
       "pl": "Hihihi!",
       "kr_sha256": "cce790f26f3773e8d0130f49878b4e64d396b644acb92f4e81d5ed72eb013eb4",
-      "en_sha256": "0853742246df8c925f66fc4132ba92ea5b65da87d76c53d955b82da0ebc2d66d",
-      "origin": "ai"
+      "en_sha256": "0853742246df8c925f66fc4132ba92ea5b65da87d76c53d955b82da0ebc2d66d"
     },
     "dataList[id=40003102].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttackHead] Nakłada 2 Wstrząsu",
@@ -397,10 +372,9 @@
       "origin": "ai"
     },
     "dataList[id=40003102].levelList[level=1].name": {
-      "pl": "Zlamzy Nożyzko!",
+      "pl": "Nogą ci nogę złamię!",
       "kr_sha256": "1af694b40016cd89b68f90dc9b5c497dc5c2bc2134d5fe0e628ef421055e90be",
-      "en_sha256": "357379771ac7c60e93cc81c21880d5d7626c084496b167a26590189a9fa9faaa",
-      "origin": "ai"
+      "en_sha256": "357379771ac7c60e93cc81c21880d5d7626c084496b167a26590189a9fa9faaa"
     },
     "dataList[id=40003103].levelList[level=3].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttackHead] Następna moneta zyskuje Moc +2",
@@ -415,16 +389,14 @@
       "origin": "ai"
     },
     "dataList[id=40003103].levelList[level=3].name": {
-      "pl": "Zdziesz!",
+      "pl": "Zdychaj!!",
       "kr_sha256": "4bc0b784d508b4c32ca30d440de832cf40479a67757391329c6f1e8db3a79b80",
-      "en_sha256": "beb056676209b4de6eee3f3a047584177a5af150e5b778b0f0113d64ab042a83",
-      "origin": "ai"
+      "en_sha256": "beb056676209b4de6eee3f3a047584177a5af150e5b778b0f0113d64ab042a83"
     },
     "dataList[id=40003104].levelList[level=1].name": {
-      "pl": "Cego Patrzysz?!",
+      "pl": "Cego się gapis?!",
       "kr_sha256": "6ccb9eddfd95bf49adcc56d5e6c23622fdcd461100cc39ea13603e9c34a26c84",
-      "en_sha256": "58fad2257a9aa693bffd3e38166830d758a7fea2bf31d68cd423cf40b41bd46f",
-      "origin": "ai"
+      "en_sha256": "58fad2257a9aa693bffd3e38166830d758a7fea2bf31d68cd423cf40b41bd46f"
     },
     "dataList[id=40003201].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] Zwiększa Licznik Wstrząsu o 1",
@@ -435,8 +407,7 @@
     "dataList[id=40003201].levelList[level=1].name": {
       "pl": "Heeej!",
       "kr_sha256": "9f9eba6719e879c711816f71dde7c89efcc7b0a1724bd388efac6eddc71dd56a",
-      "en_sha256": "832a68d142879a5e54f3b36b15d92ffc1cd2b54968ed77fb7e1ca619e9fd268b",
-      "origin": "ai"
+      "en_sha256": "832a68d142879a5e54f3b36b15d92ffc1cd2b54968ed77fb7e1ca619e9fd268b"
     },
     "dataList[id=40003202].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] Nakłada 3 Wstrząsu",
@@ -451,10 +422,9 @@
       "origin": "ai"
     },
     "dataList[id=40003202].levelList[level=1].name": {
-      "pl": "Zrobiłam dobrze?",
+      "pl": "Dobze zlobiłam?",
       "kr_sha256": "34720b07f1ec0e2a5e5f788f17d35bc6fcf46f7cb14fd9e583d8668a2ca14e1c",
-      "en_sha256": "35041ed5485b32bc2649877300732eda49a0720d654170fcf2504372e48be23f",
-      "origin": "ai"
+      "en_sha256": "35041ed5485b32bc2649877300732eda49a0720d654170fcf2504372e48be23f"
     },
     "dataList[id=40003203].levelList[level=3].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] Wywołuje Wybuch Wstrząsu. Nakłada 1 Kruchość Uderzenia",
@@ -463,16 +433,14 @@
       "origin": "ai"
     },
     "dataList[id=40003203].levelList[level=3].name": {
-      "pl": "Dawaj Mięsko!",
+      "pl": "Dawaj mięsko!",
       "kr_sha256": "465cb0f6c331dcdd50ad3a6c618c0f8bae8355f372c859af9e11fa709618899f",
-      "en_sha256": "9089a9da00407daa019e73b956633173d6c8ec4ab01eb38e09cc3b04969ff7a5",
-      "origin": "ai"
+      "en_sha256": "9089a9da00407daa019e73b956633173d6c8ec4ab01eb38e09cc3b04969ff7a5"
     },
     "dataList[id=40003204].levelList[level=1].name": {
-      "pl": "Oskargaj To!",
+      "pl": "Daj mu popalić, plose!",
       "kr_sha256": "2c78b12fd2b8e29d629f1f80081ef215915c0e40338a4010cd1d5ec55b4b648d",
-      "en_sha256": "9395897ef22824b74f03602f664a67dea2cb4b06979e0d6a7fb250396c229de2",
-      "origin": "ai"
+      "en_sha256": "9395897ef22824b74f03602f664a67dea2cb4b06979e0d6a7fb250396c229de2"
     },
     "dataList[id=40003301].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] Nakłada 2 Krwawienia",
@@ -481,10 +449,9 @@
       "origin": "ai"
     },
     "dataList[id=40003301].levelList[level=1].name": {
-      "pl": "Hm Hm Hm~",
+      "pl": "Hm hm hm~",
       "kr_sha256": "d4f77f50e4421f5f745d56bd81253f1075e108d750bb63386270ca47eec757fb",
-      "en_sha256": "c14c88e14dfbfac94ccda72aa07cd065b80d728961e2e1b094cabd0ee705975e",
-      "origin": "ai"
+      "en_sha256": "c14c88e14dfbfac94ccda72aa07cd065b80d728961e2e1b094cabd0ee705975e"
     },
     "dataList[id=40003302].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] Nakłada 2 Krwawienia",
@@ -505,10 +472,9 @@
       "origin": "ai"
     },
     "dataList[id=40003302].levelList[level=1].name": {
-      "pl": "Pyszo!",
+      "pl": "Pysne.",
       "kr_sha256": "11cdc68d12ed865d38f0707a11be8dba543a9c6d865a8559da521769ae6bda9b",
-      "en_sha256": "46f6e0d53c6c240651a0fcae628f7e4a197dd54cb38e64b3fa3131579979d09f",
-      "origin": "ai"
+      "en_sha256": "46f6e0d53c6c240651a0fcae628f7e4a197dd54cb38e64b3fa3131579979d09f"
     },
     "dataList[id=40003303].levelList[level=3].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttackHead] Nakłada 1 [Laceration]",
@@ -541,16 +507,14 @@
       "origin": "ai"
     },
     "dataList[id=40003303].levelList[level=3].name": {
-      "pl": "Mam Co Jeść!",
+      "pl": "Jest co zjeść!",
       "kr_sha256": "7e7513e4c90830259c679e25124972b4b17adcd8cf0720fb47af004d8b2e3b9a",
-      "en_sha256": "950811b74a228158edf41bc8994606a0cfa7f005c076a4ae400828f71883028a",
-      "origin": "ai"
+      "en_sha256": "950811b74a228158edf41bc8994606a0cfa7f005c076a4ae400828f71883028a"
     },
     "dataList[id=40003304].levelList[level=1].name": {
-      "pl": "Daccie Coś?",
+      "pl": "Chces cos smacnego?",
       "kr_sha256": "5f0a954d15e08a3bba3ba28af439519ad6967eb4e66e49e11043b18c4a7bb1ec",
-      "en_sha256": "47a1c629e088e3ee66b2bf31de9276d9b8e1f767b0b86c65288375bb6ecadf94",
-      "origin": "ai"
+      "en_sha256": "47a1c629e088e3ee66b2bf31de9276d9b8e1f767b0b86c65288375bb6ecadf94"
     },
     "dataList[id=40003401].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] Nakłada 2 Rozdarcia",
@@ -559,10 +523,9 @@
       "origin": "ai"
     },
     "dataList[id=40003401].levelList[level=1].name": {
-      "pl": "Chodź Tu!",
+      "pl": "Chodź tu!",
       "kr_sha256": "78cb3c8c99d8de8bdd2b476eebf511379e4bcdb281410c74ee8a2bfa2fc2c1a3",
-      "en_sha256": "4f09b088777c78a92e3f64b0e5778575178fb7049033bc4b9cd00f53585e4f5b",
-      "origin": "ai"
+      "en_sha256": "4f09b088777c78a92e3f64b0e5778575178fb7049033bc4b9cd00f53585e4f5b"
     },
     "dataList[id=40003402].levelList[level=1].desc": {
       "pl": "[WinDuel] Zadaje +30% obrażeń",
@@ -571,10 +534,9 @@
       "origin": "ai"
     },
     "dataList[id=40003402].levelList[level=1].name": {
-      "pl": "Odwago!",
+      "pl": "Ja tez będę dzielny…!",
       "kr_sha256": "06c570c75bb070668c1f63b0bb4f307294d08a1e6989dff104f2bbd737cd6fb3",
-      "en_sha256": "7a8cc7b3770834fc7580140070e868ca306188e7725cbb5e5cbd365ee365066a",
-      "origin": "ai"
+      "en_sha256": "7a8cc7b3770834fc7580140070e868ca306188e7725cbb5e5cbd365ee365066a"
     },
     "dataList[id=40003403].levelList[level=3].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttackHead] Nakłada 1 Rozdarcie",
@@ -601,16 +563,14 @@
       "origin": "ai"
     },
     "dataList[id=40003403].levelList[level=3].name": {
-      "pl": "Tę... Marynatę..!",
+      "pl": "Ta… malynata…!",
       "kr_sha256": "e6328f788a7709141dc49d240b25dc0e23c03718bc6c42bd077219dff04bd205",
-      "en_sha256": "feca3cad75de895e3e14866cd18428f4ff3e782b248b357a27883fd7d04b48b9",
-      "origin": "ai"
+      "en_sha256": "feca3cad75de895e3e14866cd18428f4ff3e782b248b357a27883fd7d04b48b9"
     },
     "dataList[id=40003404].levelList[level=1].name": {
-      "pl": "Bwacie! Bwacie!",
+      "pl": "Blacie! Blacie!",
       "kr_sha256": "086b3fad6ecd3ae71850162a5cfd646f063a177d2961709a59279aa48536cb2a",
-      "en_sha256": "9f99c281102573e089c6768170d6677728b81617190c8cebe74507cd3a05ae8a",
-      "origin": "ai"
+      "en_sha256": "9f99c281102573e089c6768170d6677728b81617190c8cebe74507cd3a05ae8a"
     },
     "dataList[id=40003501].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] Nakłada 2 Rozdarcia",
@@ -625,10 +585,9 @@
       "origin": "ai"
     },
     "dataList[id=40003501].levelList[level=1].name": {
-      "pl": "Składniqa!",
+      "pl": "Zdobyć składniki!",
       "kr_sha256": "12cedbea6c95717ec2a957ebe166d3f5d7ecc14f2cf07252d5d588a85983f37a",
-      "en_sha256": "fd94e240688e995f56cebb6252402b2b891cd1d1232df1230daf9e1a0da33a5d",
-      "origin": "ai"
+      "en_sha256": "fd94e240688e995f56cebb6252402b2b891cd1d1232df1230daf9e1a0da33a5d"
     },
     "dataList[id=40003502].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "Jeżeli Szybkość jest wyższa niż celu, zadaje +20% obrażeń",
@@ -643,10 +602,9 @@
       "origin": "ai"
     },
     "dataList[id=40003502].levelList[level=1].name": {
-      "pl": "Opeqacja!",
+      "pl": "Zacynamy opelację!",
       "kr_sha256": "9aa1c2e1fd1c153d5a12df803afe07d5260bdfd6877b089dad36811b414622e3",
-      "en_sha256": "45cd89234b2ef296ca18931de41d51605e113b2872003b32ba67b804f89308b1",
-      "origin": "ai"
+      "en_sha256": "45cd89234b2ef296ca18931de41d51605e113b2872003b32ba67b804f89308b1"
     },
     "dataList[id=40003503].levelList[level=3].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] Zwiększa Licznik Rozdarcia o 1",
@@ -661,16 +619,14 @@
       "origin": "ai"
     },
     "dataList[id=40003503].levelList[level=3].name": {
-      "pl": "Gastwonomia!",
+      "pl": "Gastlonomiczne doświadcenie!",
       "kr_sha256": "0633f14f8f807e0c776a343673016fdab4386babc311c1c2d9c110fd08e31613",
-      "en_sha256": "4a546eb31f2cab8d5908b92c1a70d6ae87cc0080a8dda063bf61ba637505b6ed",
-      "origin": "ai"
+      "en_sha256": "4a546eb31f2cab8d5908b92c1a70d6ae87cc0080a8dda063bf61ba637505b6ed"
     },
     "dataList[id=40003504].levelList[level=1].name": {
-      "pl": "Oskargaj Ich!",
+      "pl": "Daj im naucke, Kielowniku!",
       "kr_sha256": "e74682733f8d5a9b4d15af06cda4dd6813c5f9a9be8887604b7909b5fb0bad52",
-      "en_sha256": "f50b325027a3143dbeb494f7cd0e8e784d18f1c82ba46f1ebf79fba5872b190b",
-      "origin": "ai"
+      "en_sha256": "f50b325027a3143dbeb494f7cd0e8e784d18f1c82ba46f1ebf79fba5872b190b"
     },
     "dataList[id=40003601].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttackHead] Nakłada 4 Rozdarcia",
@@ -679,10 +635,9 @@
       "origin": "ai"
     },
     "dataList[id=40003601].levelList[level=1].name": {
-      "pl": "Chwytacz Klopka!",
+      "pl": "Scypce!",
       "kr_sha256": "1185b1683b75e2df86c0129a87f3087be11c27f04ce463d3fa555ab4d1b3d9a4",
-      "en_sha256": "45683e9bf456a4e639e561f86750d70daab779aa700bbca09f2fbadd039f748f",
-      "origin": "ai"
+      "en_sha256": "45683e9bf456a4e639e561f86750d70daab779aa700bbca09f2fbadd039f748f"
     },
     "dataList[id=40003602].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] Zwiększa Licznik Rozdarcia o 1",
@@ -703,10 +658,9 @@
       "origin": "ai"
     },
     "dataList[id=40003602].levelList[level=1].name": {
-      "pl": "Wawalczyć..",
+      "pl": "Tseba walcyć…",
       "kr_sha256": "b392e04c7b910acca135a3ce1c7e87c0ddbb9540caf697af72ce7e238c4c50ef",
-      "en_sha256": "28308f628c17e0f610ffe14fdeda793e6e964390fcd968b6b49eddde7031a02b",
-      "origin": "ai"
+      "en_sha256": "28308f628c17e0f610ffe14fdeda793e6e964390fcd968b6b49eddde7031a02b"
     },
     "dataList[id=40003603].levelList[level=3].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] Jeżeli cel ma [Burst], zadaje +10% obrażeń",
@@ -727,16 +681,14 @@
       "origin": "ai"
     },
     "dataList[id=40003603].levelList[level=3].name": {
-      "pl": "Hija!!",
+      "pl": "Hijaaa!!",
       "kr_sha256": "606c8bf2584f82b971d8e63790100dbca1124408701817656de6067e6b7fd801",
-      "en_sha256": "3cb5a8212203fbc23366b69cf116452f091d4cd9850b982ca4074c9a8f7191c3",
-      "origin": "ai"
+      "en_sha256": "3cb5a8212203fbc23366b69cf116452f091d4cd9850b982ca4074c9a8f7191c3"
     },
     "dataList[id=40003604].levelList[level=1].name": {
-      "pl": "Nie Robak!",
+      "pl": "Nie jestem lobakiem!",
       "kr_sha256": "5c5723b4779b010885f850a551c12058274acd172fb259ff3cd92449a70571d7",
-      "en_sha256": "1dd56af3a1bb1d2d1cb10b74ab0ed2b63f5bf48f7024230a870428da4da9c3c3",
-      "origin": "ai"
+      "en_sha256": "1dd56af3a1bb1d2d1cb10b74ab0ed2b63f5bf48f7024230a870428da4da9c3c3"
     }
   }
 }

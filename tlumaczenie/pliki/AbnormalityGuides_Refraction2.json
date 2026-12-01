@@ -7,10 +7,9 @@
       "origin": "ai"
     },
     "dataList[id=8539].name": {
-      "pl": "Błędny Lis",
+      "pl": "Włóczęga Lis",
       "kr_sha256": "89816fbc3d677c96a580e8d7787174df113e4d53ae315fa8752e23e2cfb18655",
-      "en_sha256": "e2489665ce5d9394091f7c4661aed43aeedab65fa54aa178dc5870a4a83000a9",
-      "origin": "ai"
+      "en_sha256": "e2489665ce5d9394091f7c4661aed43aeedab65fa54aa178dc5870a4a83000a9"
     },
     "dataList[id=8539].storyList[level=1].story": {
       "pl": "Hmm... Jak to ubrać...\n\nMoje pierwsze wrażenie o niej było, żałosne... i nędzne.\n\nWyglądała jak wielki wilk... nie, właściwie lis. Patrzyła na nas i warczała.\n\nNa jej ciele... stare parasole były wpięte. Nie jeden, kilka.\n\nNie wygląda, jakby zostawili je ktoś próbujący ją zaatakować... Gdyby tak było, ostre części byłyby wpięte w jej ciało najpierw.\n\nZastanawiam się, czemu uchwyty parasoli były wpięte w nią.\n\nZdawała się być ekstremalnie czujna wobec nas. Nie tak, jakby było dużo anomalii, które nie przejawiały wrogości, ale... Nie sądzę, by wiele z nich pozostawało „czujnych” jak ta.\n\n... Mm, zatrzymam się tu na razie...",
@@ -37,10 +36,9 @@
       "origin": "ai"
     },
     "dataList[id=8541].name": {
-      "pl": "Wstrząsowa Stonoga",
+      "pl": "Skolopendra Porażająca",
       "kr_sha256": "566b3f75f6da44d7f4c72eb47cf485c2c8fbd3f82d66a7b9e7fb8e6082610db7",
-      "en_sha256": "118a965f744e7283ea63e1b048a7d62778dcebd1d6db9b6d7be7653125fa6c13",
-      "origin": "ai"
+      "en_sha256": "118a965f744e7283ea63e1b048a7d62778dcebd1d6db9b6d7be7653125fa6c13"
     },
     "dataList[id=8541].storyList[level=1].story": {
       "pl": "Tak... Ta stonogopodobna rzecz, co?\n\nTak ją mianują, ale nie jestem pewien, czy to właściwa nazwa dla czegoś ubranego w wielki łańcuch stalowego pancerza.\n\nAh, cóż… Chyba takimi są anomalie.\n\nDobrze… Zaczynając od wyglądu, wygląda jak ogromna seria błękitnych płyt stali połączonych razem. Jakoś jak robot.\n\nOczy były czerwone… i mignęły czasem.\n\nCzasem… Nie, czy to właściwie całkiem częste? Widziałem iskry odbijające się wokół jego ciała, jakby płynęła elektryczność. Jeśli widoczne gołym okiem, to znaczy, że napięcie jest całkiem wysokie... Nie skończy się jedynie na ukłuciu, gdy cię dotknie, to na pewno.\n\n→ Stonoga… Mi wyglądała bardziej jak wąż. Zwijała się w spiralę i tylko pałała wzrokiem.\n\n→ Słusznie, ale… Czy węże miały nogi tam, gdzie żyłeś? Nie wolno mianować tamtej wężem.\n\n→ No miały, co?\n\n→ Są nogate węże.\n\n→ O, ja też je widziałem.\n\n→ ... Czy jestem jedynym dziwakiem?\n\n→ Jesteś taki zabawny, kochanie~",
@@ -69,8 +67,7 @@
     "dataList[id=8542].name": {
       "pl": "Wróżkowy Dżentelmen",
       "kr_sha256": "e23e5a9a7e2c1c1d68583f7f74a8a123325ae1fc90cc99cbe0c86f75d7b1b0f0",
-      "en_sha256": "9e73cfce0aad0c0e914038930f9d254c361d6e551c16a7797e29a2293f8535b8",
-      "origin": "ai"
+      "en_sha256": "9e73cfce0aad0c0e914038930f9d254c361d6e551c16a7797e29a2293f8535b8"
     },
     "dataList[id=8542].storyList[level=1].story": {
       "pl": "Czuje się okropnie dużo jakbyście ciągle kazali mi robić wszystkie ohydne rzeczy... To tylko przeczucie, prawda…?\n\nEh, tak czy inaczej... Zapiszę, co wiem o tamtej zgniłej galaretce o smaku herbaty.\n\nJeśli pytacie, czemu znam to w takim szczególe~\n\n...Bo zostałam włożona do tamtej ohydnej mordy jego.\n\nZnaczy, gdy tylko spojrzenia się spotkały, poleciał w górę, jak swush~ znienacka, a potem zgniotł mnie ustami na jego brzuchu! Jak, splorch, wiesz?\n\nŚmierdziało tak źle… Ugh, tak to nienawidzę.\n\nOh... Teraz, gdy o tym myślę, zapach sam w sobie nie był taki dziwny.\n\nBył tylko zbyt... beznadziejnie słodki, chyba? Mój nos prawie zdrętwiał.\n\nTak czy inaczej, czuło się naprawdę dziwnie.\n\n→ Hmm... Czy był tak plugawy? Jeśli chodzi o mnie, zapach tych... galaretopodobnych kawałków odbijających się przy każdym ataku był całkiem w porządku.\n\n→ Stymulowała mnie. (Popiół papierosowy przesiąkł w ten odcinek notatki.)\n\n→ Miał właściwości wzmacniające i dawał ogólne uniesienie psychiczne.",
@@ -97,10 +94,9 @@
       "origin": "ai"
     },
     "dataList[id=8544].name": {
-      "pl": "By Nikt Nie Płakał",
+      "pl": "Aby Nikt Nie Płakał",
       "kr_sha256": "2c54ae6796f8f632ca927767e50556d5f7ea02e127cf782f8a6fc4423a34d8c6",
-      "en_sha256": "5b0d4e31944a59cebca590808f82da35e272f3b52ec801ab3aa76c70685b457e",
-      "origin": "ai"
+      "en_sha256": "5b0d4e31944a59cebca590808f82da35e272f3b52ec801ab3aa76c70685b457e"
     },
     "dataList[id=8544].storyList[level=1].story": {
       "pl": "Cóż... To wygląda jak upiornie wyglądający klocek drewna.\n\nMa krew po całym... i papiery, także.\n\nNie były częste, ale widziałem takie rzeczy w Zakamarkach od czasu do czasu. O czym to było, przekleństwa...? Było śmieszne dla mnie, że niektórzy cwaniaczki naprawdę wierzyli w tę głupotę.\n\n...Gah, chyba nie była to totalna bzdura, skąd widzę tamtą rzecz własnymi oczami.\n\nTen klocek drewna, ta rzecz się rusza.\n\nPrzysięgnąłbym, że była sztywna jak drewno, gdy widzieliśmy ją w Lochach Lustra czy co, jak rekwizyty do filmu horroru.\n\nAtaki nie są dużo, ale gdy widzisz pełny blok drewna jak tamten... lecący na ciebie z taką prędkością, trochę to straszy.\n\nCzuje się, jakby jeden cios mógł pęknąć kość czy dwie.\n\n...Cóż, nie zamierzam usiąść i pozwolić jej na trafienie mnie.",
@@ -127,10 +123,9 @@
       "origin": "ai"
     },
     "dataList[id=8545].name": {
-      "pl": "Długonoga Wróżka",
+      "pl": "Wróżka-Długonóżka",
       "kr_sha256": "3f9fdc150789304a9c321e502144e7f271541222a769fdd130571b5f204cfd20",
-      "en_sha256": "a7430a50b0b5cb78f5cc5503028f7e61f6df160ad67db8d5b58152bf2def9804",
-      "origin": "ai"
+      "en_sha256": "a7430a50b0b5cb78f5cc5503028f7e61f6df160ad67db8d5b58152bf2def9804"
     },
     "dataList[id=8545].storyList[level=1].story": {
       "pl": "To... było jak zielona, półprzezroczysta galareta.\n\nTo nie jest mój pierwszy raz widzenia takich rzeczy... Więc gdy zajrzałem do dzienników obserwacji, te rzeczy były wszystkie mianowane wróżkami. W takim razie obstawiam, że ta rzecz jest wróżką, także. Nawet ma niezwykle małe skrzydła.\n\nCóż, cokolwiek jest mianowane, chyba jest to nic więcej niż anomalia pod koniec dnia.\n\nTak czy inaczej... Jego lewe ramię było jak długa łopatka, jeśli wolno to tak nazwać... Dobrze, było także jak te kleiste taśmy, które czasem widuje się w restauracjach Zakamarków.\n\nI na drugiej ręce... dzierżyła wielki liść. Czterolistna koniczynka, prawda? Trzymała ją jak parasol.\n\nHę... Parasol.\n\nDokładnie. Wyglądało, jakby w tamtej okolicy zawsze padało.\n\nDeszcz był nieprzyjemny... Czuł się błotnisto i duszno. To było jak być ochlapanym morską wodą z łamiącej się fali.\n\nNie czuło się zbyt silne. Cóż, rozgryzę więcej, gdy będziemy walczyć.",
@@ -159,8 +154,7 @@
     "dataList[id=8547].name": {
       "pl": "Wróżkowy Dżentelmen",
       "kr_sha256": "e23e5a9a7e2c1c1d68583f7f74a8a123325ae1fc90cc99cbe0c86f75d7b1b0f0",
-      "en_sha256": "9e73cfce0aad0c0e914038930f9d254c361d6e551c16a7797e29a2293f8535b8",
-      "origin": "ai"
+      "en_sha256": "9e73cfce0aad0c0e914038930f9d254c361d6e551c16a7797e29a2293f8535b8"
     },
     "dataList[id=8547].storyList[level=1].story": {
       "pl": "Czuje się okropnie dużo jakbyście ciągle kazali mi robić wszystkie ohydne rzeczy... To tylko przeczucie, prawda…?\n\nEh, tak czy inaczej... Zapiszę, co wiem o tamtej zgniłej galaretce o smaku herbaty.\n\nJeśli pytacie, czemu znam to w takim szczególe~\n\n...Bo zostałam włożona do tamtej ohydnej mordy jego.\n\nZnaczy, gdy tylko spojrzenia się spotkały, poleciał w górę, jak swush~ znienacka, a potem zgniotł mnie ustami na jego brzuchu! Jak, splorch, wiesz?\n\nŚmierdziało tak źle… Ugh, tak to nienawidzę.\n\nOh... Teraz, gdy o tym myślę, zapach sam w sobie nie był taki dziwny.\n\nBył tylko zbyt... beznadziejnie słodki, chyba? Mój nos prawie zdrętwiał.\n\nTak czy inaczej, czuło się naprawdę dziwnie.\n\n→ Hmm... Czy był tak plugawy? Jeśli chodzi o mnie, zapach tych... galaretopodobnych kawałków odbijających się przy każdym ataku był całkiem w porządku.\n\n→ Stymulowała mnie. (Popiół papierosowy przesiąkł w ten odcinek notatki.)\n\n→ Miał właściwości wzmacniające i dawał ogólne uniesienie psychiczne.",
@@ -189,8 +183,7 @@
     "dataList[id=8549].name": {
       "pl": "Wróżkowa Latarnia",
       "kr_sha256": "06be27870d47d95c115f66485cc10961834acb2e93bc75c4adc69bca0faeb1e3",
-      "en_sha256": "81a7f1cbc4c3618bfc4bc0b0955b6365bf1509103602564677f99064602fdc09",
-      "origin": "ai"
+      "en_sha256": "81a7f1cbc4c3618bfc4bc0b0955b6365bf1509103602564677f99064602fdc09"
     },
     "dataList[id=8549].storyList[level=1].story": {
       "pl": "Wykonuję sprawozdanie pośmiertne zgodnie z rozkazem Kierownika.\nIstota była napotkana około godziny 14:40 dzisiejszego dnia. By rozwinąć, to jest precyzyjny czas, gdy zidentyfikowaliśmy ją jako wroga i przygotowaliśmy się do bitwy.\nJej wygląd przypomina ohydne, antyczne drzewo. Szacuję jego wiek na łatwo ponad 100 lat. Podnoszę jego szerokie zmarszczki i szeroką kolumnę jako wspierające dowody.\nCo było dziwne, jednak, to że jego wzrost był daleko zbyt krępym mimo wyżej wymienionych cech.\nJego skręcające się gałęzie wskazują wszystkie w jedynym kierunku, i poszlaki wskazują, że jego korzenie są szerokie i głęboko sięgające…\nPo drobiazgowym spostrzeżeniu niebieskiej wróżki (nie jestem pewien, czy jest to właściwe mianowanie dla niej, lecz nie mogłem znaleźć innej pasującej nazwy), która wisi z czubka jednej z gałęzi i promieniuje jasnym światłem,\ndo skutku wyciągnąłem konkluzję, że jest to pułapka kontyngentna na oszukaniu.\nTakie oszukańcze pułapki były często używane w licznych bitwach, w których uczestniczyłem. Zamontuj coś, by przyciągnąć uwagę twoich wrogów, i z zasadzki uderz stamtąd, gdzie najmniej oczekują… To jest raczej prymitywna pułapka.\nRozkazałem Grzesznikom powstrzymać ich marsz i oczekiwać rozkazów Kierownika.\nProszę skonsultować ten przewodnik w przyszłych rozkazach.\nDziękuję.\n→ Wow… Chyba nie jesteś weteranem na darmo, co? Nie wiedziałem, że jesteś taki dobry~\n→ I napotkałem, i zamontowałem wiele podobnych pułapek. Nawet cywil mógłby zidentyfikować taką oczywistą pułapkę, gdyby miał choćby odrobinę spostrzegawczości.\n→ No tak~? Choćby MODICUM(Ta słowo zdaje się być pogrubione dla podkreślenia) spostrzegawczości, to jest~\n\n→ …Zamknij się.",
@@ -217,10 +210,9 @@
       "origin": "ai"
     },
     "dataList[id=8550].name": {
-      "pl": "Zbłąkany Pasażer",
+      "pl": "Zabłąkany Pasażer",
       "kr_sha256": "edb4b8f792c8eba62c0da0130aa3dbf634e04a3d4144ddd52b287ebdeb1644d1",
-      "en_sha256": "903e6d3cb38d6c3f7e8272fb62661b21bf3b0371965db4f80d81b76fbbcac5a8",
-      "origin": "ai"
+      "en_sha256": "903e6d3cb38d6c3f7e8272fb62661b21bf3b0371965db4f80d81b76fbbcac5a8"
     },
     "dataList[id=8550].storyList[level=1].story": {
       "pl": "- Trudno jest rzec, że ta istota, choć dwunożna, jest humanoidem.\n- Bronie wykonane z nierafinowanej energii mogą być spostrzeżone wystające z obu jej nadgarstków.\n- Wielka jama biegnie w dół środka jej tułowia. Przypomina mordy bestii.\n- Żadna tkanka skóry nie jest spostrzeżona na jej górnym ciele. Jej tkanki mięśniowe, niektóre rozedrane i w rozmaitych stanach okaleczenia, są wyraźnie widoczne.\n- Jej dolne ciało jest okryte materiałem tkanym i nie może być spostrzeżone.\n- Można ekstrapolować z koloru i stylu odzienia, że ta istota dzierży pewne połączenie z W Corp.\n- Dalsze raporty będą wykonane z dodatkowymi spostrzeżeniami.",
@@ -247,10 +239,9 @@
       "origin": "ai"
     },
     "dataList[id=8555].name": {
-      "pl": "Maszyna Transportowa na Parę",
+      "pl": "Parowa Maszyna Transportowa",
       "kr_sha256": "ce49388c698aeb00ac802c21e3422c70abc2703a602b05de3ab5773795871192",
-      "en_sha256": "c531672179e03aa8c13519aa5f0a08fc264203a70bc8bdc7c102aaa8217ee3d9",
-      "origin": "ai"
+      "en_sha256": "c531672179e03aa8c13519aa5f0a08fc264203a70bc8bdc7c102aaa8217ee3d9"
     },
     "dataList[id=8555].storyList[level=1].story": {
       "pl": "Pozwólcie, że opiszę tę maszynę wydmuchującą parę!\nTo gigantyczna metalowa bestia, niemal trzykrotnie wyższa ode mnie!\nSpostrzegłem cztery lampy jakiegoś rodzaju, każdą wyświetlającą pewne liczby w środku jej ciała. Zwane są „lampami próżniowymi”, jeśli moja pamięć dobrze mi służy!\nChoć nie wywiadowałem niczego godnego wzmianki poza tym, bliższe przyjrzenie ujawniło, że ta maszyna jest wypełniona niezwykle drobiazgowymi szczegółami!\nOgromne zębatki są osadzone na jej ramionach i nogach, a na czubku jej tułowia stoją kominy nieustannie wyładowujące parę!\nTo jakby kolosalna fabryka obdarzona życiem i mobilnością, czyż nie jest? Całkiem czarujący okaz, śmiem rzec!\n→ …? Pozwalamy dziewczynce pisać to sprawozdanie? Jesteśmy z tym w porządku?\n→ Wątpię, by próbowała spożywać tę istotę. To nie będzie jak incydent z kurczakami. Nie ma potrzeby obaw.",
@@ -279,8 +270,7 @@
     "dataList[id=8556].name": {
       "pl": "Znak Róż",
       "kr_sha256": "802c452f55c07f80d5b0859ea3ea3c4530f80de7fcecbefdfe05e29ab40b3fb9",
-      "en_sha256": "c53c5c3e2bb7705e71df5d4f54d36bd48b51a8f2ed8b02f0287cc8985ef80138",
-      "origin": "ai"
+      "en_sha256": "c53c5c3e2bb7705e71df5d4f54d36bd48b51a8f2ed8b02f0287cc8985ef80138"
     },
     "dataList[id=8556].storyList[level=1].story": {
       "pl": "No dobrze, zobaczmy~\nWięc mam pisać o dziwnych, nieładnych, różami opanowanych drewnianych deskach?\nMoje, moje. Nie widziałem bardziej niechlujnej roboty układania kwiatów w całym moim życiu. Ktokolwiek zrobił tamtą rzecz powinien czuć szczęście, że nie pracuje dla mojej rodziny.\nCóż… Chyba każdy ogrodnik ma różne standardy piękna. Ale z tego, co mogę widzieć, naprawdę nie pojmuję, o jakie piękno im chodziło?\nJak, ta… rzecz? Obiekt? Wisiał w środku drewnianych desek. Myślę, że ma oczy, czy coś.\nMoże próbowali rzec coś tą robotą. Jak „Nadzór i Pęta”, czy coś?\nTak czy inaczej, nie cieszę się dziełami sztuki, które są tak ohydne~\n→ To cało słońce i tęcze z tobą, co? Ogrodnik? Dzieło sztuki? Co jest z tobą nie tak? To potwór, który szturcha ludzi!\n→ Nie zgadzam się. T.I.A. (Ktoś skrobał „Myślę, że ona mówi «To Jest Sztuka»!” tu.) Z groteski rodzi się wartość artystyczna. Zaskakuje mnie, że to wychwyciłaś.",

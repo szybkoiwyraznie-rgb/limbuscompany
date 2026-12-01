@@ -9,8 +9,7 @@
     "dataList[id=9105901].name": {
       "pl": "Ze szklanymi butelkami trzeba ostrożnie…!",
       "kr_sha256": "ef7960ff2b890eb70caa725285c6aa5d089765fdb1c2c7564cdec3d8abe24b88",
-      "en_sha256": "aded3eaf2a6d4d89871cc5321a0ea22b20013ac0921dcc278e35f48beb6c06cd",
-      "origin": "ai"
+      "en_sha256": "aded3eaf2a6d4d89871cc5321a0ea22b20013ac0921dcc278e35f48beb6c06cd"
     },
     "dataList[id=9105902].desc": {
       "pl": "Koniec tury: jeżeli ta jednostka nie ma [Laceration], przywraca 5 SP",
@@ -19,10 +18,9 @@
       "origin": "ai"
     },
     "dataList[id=9105902].name": {
-      "pl": "Uff, moja butelka jest cała",
+      "pl": "Uff, moja butelka cała",
       "kr_sha256": "4282a6408d59ac3e2b37b6755590e2824b444bfac83d5c24f3baa7d8e0fb7673",
-      "en_sha256": "275a04f2bcffa64fbb4abdca40126ab8d9ea8712f426deb8ffb3cf3bc47521c9",
-      "origin": "ai"
+      "en_sha256": "275a04f2bcffa64fbb4abdca40126ab8d9ea8712f426deb8ffb3cf3bc47521c9"
     },
     "dataList[id=9105903].desc": {
       "pl": "jeżeli cel trafiony Umiejętnością tej jednostki ma [Laceration], a ta jednostka nie ma pełnego HP, przywraca 2% HP (2 razy na turę; zaokrąglone w dół)",
@@ -33,8 +31,7 @@
     "dataList[id=9105903].name": {
       "pl": "Muszę napełnić butelkę",
       "kr_sha256": "2e36f0c02ead2232f2495a8507e7605dcd7596ec670a121da5d15a4e93574628",
-      "en_sha256": "fc7a06ccffcfe206c176450d6a6b8ed990d6ddfa0eabe759245e1f321bc09998",
-      "origin": "ai"
+      "en_sha256": "fc7a06ccffcfe206c176450d6a6b8ed990d6ddfa0eabe759245e1f321bc09998"
     },
     "dataList[id=9106001].desc": {
       "pl": "Początek Starcia: zyskuje w następnej turze 2 Siły [Breath] za każdy rodzaj efektu celu (maks. 10)\n- jeżeli cel ma 3+ rodzajów efektów, zyskuje w następnej turze 3 Licznika [Breath]",
@@ -49,10 +46,9 @@
       "origin": "ai"
     },
     "dataList[id=9106001].name": {
-      "pl": "Kopanie",
+      "pl": "Digging",
       "kr_sha256": "171c0d6484a02fe354bb6caa7cd5695c1402e76caf5bb6ec2bf089a5ca158f4f",
-      "en_sha256": "bf2bc5c90fac6d2c7f1fbdb33de70fd84c6e3e236ba73d65d9a660117c970978",
-      "origin": "ai"
+      "en_sha256": "bf2bc5c90fac6d2c7f1fbdb33de70fd84c6e3e236ba73d65d9a660117c970978"
     },
     "dataList[id=9106002].desc": {
       "pl": "przy 6+ Siły [Breath] Moc Monety +1",
@@ -67,10 +63,9 @@
       "origin": "ai"
     },
     "dataList[id=9106002].name": {
-      "pl": "Oczekiwanie na Trend Sezonu",
+      "pl": "Wyczekiwanie trendu sezonu",
       "kr_sha256": "2dc7e510b51d0ae69c523181ee5fe2e7ef9bc99237b266971fc6c5849440841e",
-      "en_sha256": "3f4a0aab8a7d1bfb6f7436ddf468eaf79b5e54d10f401ca95a9ad28d83de17a3",
-      "origin": "ai"
+      "en_sha256": "3f4a0aab8a7d1bfb6f7436ddf468eaf79b5e54d10f401ca95a9ad28d83de17a3"
     },
     "dataList[id=9106003].desc": {
       "pl": "Początek tury: przywraca 3 SP za każde 10% utraconego HP tej jednostki (maks. 15)",
@@ -79,10 +74,9 @@
       "origin": "ai"
     },
     "dataList[id=9106003].name": {
-      "pl": "Kurczowe Trzymanie się Resztek",
+      "pl": "Rozpaczliwa obrona resztek",
       "kr_sha256": "f40fd040a9e14e6fc8093c66ce78b8ce1da82c3ed028d69109a32feb3d8b87c2",
-      "en_sha256": "e1c82853bf1edbd36f5d58af5224fac7a4578d74db9c445ef64497bd202efd36",
-      "origin": "ai"
+      "en_sha256": "e1c82853bf1edbd36f5d58af5224fac7a4578d74db9c445ef64497bd202efd36"
     },
     "dataList[id=9106004].desc": {
       "pl": "Przy pierwszym pojawieniu się w walce zyskuje 2 [RisingMadnessSisyphe]\n- Początek tury: gdy HP tej jednostki po raz pierwszy w tej walce spadnie poniżej 50%, [RisingMadnessSisyphe] zamienia się w [RisingMadnessSisyphe2nd]",
@@ -97,10 +91,9 @@
       "origin": "ai"
     },
     "dataList[id=9106004].name": {
-      "pl": "Słyszę… głos innego boga…!",
+      "pl": "Słyszę… głos innego boga…",
       "kr_sha256": "79c175e7d85bf22258156ab7ea882b31e9ad22b8584907e8a8f830b7d733cf9e",
-      "en_sha256": "44ef2d4f10c3b71b8a0497cd85f0e7284a54f83ef2fc20b7ff7c41c554d5fba6",
-      "origin": "ai"
+      "en_sha256": "44ef2d4f10c3b71b8a0497cd85f0e7284a54f83ef2fc20b7ff7c41c554d5fba6"
     },
     "dataList[id=9106301].desc": {
       "pl": "nakłada o 1 więcej Stosów [NiddlePin] na cele mające 1.5+ Odporności na Kłucie lub Zazdrość",
@@ -117,8 +110,7 @@
     "dataList[id=9106301].name": {
       "pl": "Szycie",
       "kr_sha256": "25eb5b9a22797171787deb4f3175302a5ecb9dced5c59430bd992d472f044b19",
-      "en_sha256": "c7150010550d905d409a4d576ca65692a599d64334bc2f0e73b6be50c32243c6",
-      "origin": "ai"
+      "en_sha256": "c7150010550d905d409a4d576ca65692a599d64334bc2f0e73b6be50c32243c6"
     },
     "dataList[id=9106302].desc": {
       "pl": "nakładając Umiejętnościami Siłę [Laceration] na wrogów mających [NiddlePin], nakłada dodatkowo (Stosy [NiddlePin] celu) Siły [Laceration] (maks. 3)",
@@ -133,10 +125,9 @@
       "origin": "ai"
     },
     "dataList[id=9106302].name": {
-      "pl": "Małe i Ostre Gwoździe",
+      "pl": "Drobne, ostre gwoździe",
       "kr_sha256": "0390786cd04f9cb840a31dcde9fdc397be0fba2dd581b7cc470089bde5c24afa",
-      "en_sha256": "337d0738a03655cecd62e205810b171d1767bbdd6ce5b7b3de528aa914326e7d",
-      "origin": "ai"
+      "en_sha256": "337d0738a03655cecd62e205810b171d1767bbdd6ce5b7b3de528aa914326e7d"
     },
     "dataList[id=9106601].desc": {
       "pl": "Przy pierwszym pojawieniu się w walce zyskuje 5 [NoirBindArmor]\n\nPoczątek tury: zyskuje Tarczę równą (10 + Stosy [NoirBindArmor])% Maks. HP tej jednostki",
@@ -151,10 +142,9 @@
       "origin": "ai"
     },
     "dataList[id=9106601].name": {
-      "pl": "Le Noir: Tkanina",
+      "pl": "Le Noir: tkanina",
       "kr_sha256": "d123c5395d881d4693ae1bb17715e3d533641be5b3e240abea5ceed6f3e89d9c",
-      "en_sha256": "9d372b95f01e3da69c4a7ac8bf5979253ee97315da44866c1f3b2d93241c1584",
-      "origin": "ai"
+      "en_sha256": "9d372b95f01e3da69c4a7ac8bf5979253ee97315da44866c1f3b2d93241c1584"
     },
     "dataList[id=9106602].desc": {
       "pl": "zyskuje 1 [NoirBindArmor] za każde 5 łącznie zużytych Liczników [ChargeNoir] tej jednostki w tej walce\nzyskuje 1 [ChargeNoir] za każde 10 łącznie zużytych Liczników [ChargeNoir] tej jednostki w tej walce",
@@ -171,8 +161,7 @@
     "dataList[id=9106602].name": {
       "pl": "Zachowanie",
       "kr_sha256": "cb5195070b54c5ad248fe736df48dc198352051f04a57ce223980e1141befa68",
-      "en_sha256": "9ca6fa0d8440abbca9060a1171352e63c6c6da19cd1d4cfec3291675beeab390",
-      "origin": "ai"
+      "en_sha256": "9ca6fa0d8440abbca9060a1171352e63c6c6da19cd1d4cfec3291675beeab390"
     },
     "dataList[id=9106603].desc": {
       "pl": "Początek tury: przy 10+ Licznika [ChargeNoir] używa potężnej Umiejętności\n\nprzy użyciu Umiejętności, przy 15+ Licznika [ChargeNoir], zużywa 3 Licznika [ChargeNoir], aby zadać +20% obrażeń",
@@ -187,10 +176,9 @@
       "origin": "ai"
     },
     "dataList[id=9106603].name": {
-      "pl": "Zmiana ku Bezwładowi",
+      "pl": "Zmiana ku bezruchowi",
       "kr_sha256": "89e0e0512c12a91376402a71e9e952a7372d399d9f361cc7612e7d709a3c087c",
-      "en_sha256": "24b6e448612e8cae0b09455d3584d53d6ac99a66486f3db84e77a7005a0a5e5d",
-      "origin": "ai"
+      "en_sha256": "24b6e448612e8cae0b09455d3584d53d6ac99a66486f3db84e77a7005a0a5e5d"
     },
     "dataList[id=9106604].desc": {
       "pl": "Przy pierwszym pojawieniu się w walce zyskuje 2 [RisingMadnessNoir]\n- Początek tury: gdy HP tej jednostki po raz pierwszy w tej walce spadnie poniżej 50%, [RisingMadnessNoir] zamienia się w [RisingMadnessNoir2nd]\n\nPo przegranej w Starciu zyskuje 2 Licznika [ChargeNoir]",
@@ -205,10 +193,9 @@
       "origin": "ai"
     },
     "dataList[id=9106604].name": {
-      "pl": "Słyszę… głos innego boga…!",
+      "pl": "Słyszę… głos innego boga…",
       "kr_sha256": "79c175e7d85bf22258156ab7ea882b31e9ad22b8584907e8a8f830b7d733cf9e",
-      "en_sha256": "44ef2d4f10c3b71b8a0497cd85f0e7284a54f83ef2fc20b7ff7c41c554d5fba6",
-      "origin": "ai"
+      "en_sha256": "44ef2d4f10c3b71b8a0497cd85f0e7284a54f83ef2fc20b7ff7c41c554d5fba6"
     },
     "dataList[id=9106701].desc": {
       "pl": "Początek tury: przy 3+ Siły [ChargeRouge] i 10+ Licznika [ChargeRouge] używa potężnej Umiejętności\n\nUmiejętności zadają +1% obrażeń za każde 1% utraconego HP tej jednostki",
@@ -225,8 +212,7 @@
     "dataList[id=9106701].name": {
       "pl": "Desperacja",
       "kr_sha256": "24e33782c1840b415a302a042a76bf4a6a40775637604c3c0132403bb2ca749d",
-      "en_sha256": "1dc26477ad0fa0c9e28e306b56978a9c1b3ab691369484ca601e8481d41abcc4",
-      "origin": "ai"
+      "en_sha256": "1dc26477ad0fa0c9e28e306b56978a9c1b3ab691369484ca601e8481d41abcc4"
     },
     "dataList[id=9106702].desc": {
       "pl": "Na początku etapu: zyskuje [RisingMadnessRouge]\n- Początek tury: gdy HP tej jednostki po raz pierwszy w tej walce spadnie poniżej 50%, [RisingMadnessRouge] zamienia się w [RisingMadnessRouge2nd]\n\nPo przegranej w Starciu zyskuje 2 Licznika [ChargeRouge]",
@@ -241,10 +227,9 @@
       "origin": "ai"
     },
     "dataList[id=9106702].name": {
-      "pl": "Słyszę… głos innego boga…!",
+      "pl": "Słyszę… głos innego boga…",
       "kr_sha256": "79c175e7d85bf22258156ab7ea882b31e9ad22b8584907e8a8f830b7d733cf9e",
-      "en_sha256": "44ef2d4f10c3b71b8a0497cd85f0e7284a54f83ef2fc20b7ff7c41c554d5fba6",
-      "origin": "ai"
+      "en_sha256": "44ef2d4f10c3b71b8a0497cd85f0e7284a54f83ef2fc20b7ff7c41c554d5fba6"
     }
   }
 }

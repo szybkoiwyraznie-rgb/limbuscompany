@@ -13,10 +13,9 @@
       "origin": "ai"
     },
     "dataList[id=146501].name": {
-      "pl": "Le Noir: Tkanina",
+      "pl": "Le Noir: tkanina",
       "kr_sha256": "d123c5395d881d4693ae1bb17715e3d533641be5b3e240abea5ceed6f3e89d9c",
-      "en_sha256": "9d372b95f01e3da69c4a7ac8bf5979253ee97315da44866c1f3b2d93241c1584",
-      "origin": "ai"
+      "en_sha256": "9d372b95f01e3da69c4a7ac8bf5979253ee97315da44866c1f3b2d93241c1584"
     },
     "dataList[id=146502].desc": {
       "pl": "zadaje +10% obrażeń i otrzymuje +10% obrażeń od celu za każde 1 [NoirNoComply] celu\nzadaje +200% obrażeń celom mającym 3 [NoirNoComply]",
@@ -31,10 +30,9 @@
       "origin": "ai"
     },
     "dataList[id=146502].name": {
-      "pl": "Obsługa Klientów",
+      "pl": "Prowadzenie klientów",
       "kr_sha256": "0046bf1e9c891c476a41a67507719ceee775937afd4a4b06cc0d48712582b8b7",
-      "en_sha256": "34395cb5ecbf04d7e43b9618986ca37b209713e268802d455041062282d0c6d8",
-      "origin": "ai"
+      "en_sha256": "34395cb5ecbf04d7e43b9618986ca37b209713e268802d455041062282d0c6d8"
     },
     "dataList[id=146503].desc": {
       "pl": "zyskuje 1 [NoirBindArmor] za każde 3 łącznie zużyte Liczniki [ChargeNoir] tej jednostki w tej walce\nzyskuje 1 [ChargeNoir] za każde 10 łącznie zużytych Liczników [ChargeNoir] tej jednostki w tej walce",
@@ -51,8 +49,7 @@
     "dataList[id=146503].name": {
       "pl": "Zachowanie",
       "kr_sha256": "cb5195070b54c5ad248fe736df48dc198352051f04a57ce223980e1141befa68",
-      "en_sha256": "9ca6fa0d8440abbca9060a1171352e63c6c6da19cd1d4cfec3291675beeab390",
-      "origin": "ai"
+      "en_sha256": "9ca6fa0d8440abbca9060a1171352e63c6c6da19cd1d4cfec3291675beeab390"
     },
     "dataList[id=146601].desc": {
       "pl": "wzorzec [RougeThreeNormal]\n\nusuwa [RougeThreeCocoon] i [RougeThreeCocoonShield] z tej jednostki i zyskuje [RougeThreeNormal]\n<color=#ff6000><mark=#ff000040><b><u>przy trafieniu zyskuje 1 [RougeThreeNormal]\nKoniec tury: przy 20 [RougeThreeNormal] w następnej turze wchodzi we wzorzec [RougeThreeCocoon]</u></b></mark></color>\n\nw stanie [RougeThreeNormal]:\njeżeli ta jednostka otrzyma obrażenia sprowadzające jej HP poniżej 10, niweluje te obrażenia, przywraca 30% HP i kończy turę. Następnie wchodzi w stan [RougeThreeCocoon] i na resztę tej walki zyskuje 2 [Enhancement] (1 raz na walkę)",
@@ -61,10 +58,9 @@
       "origin": "ai"
     },
     "dataList[id=146601].name": {
-      "pl": "Boutique du Rouge: Lookbook Nowości",
+      "pl": "Butik Le Rouge: katalog nowości",
       "kr_sha256": "5c7a9f82255eebdcf6ff7ece587fd252a67932d92666da17fc209b712b3bd527",
-      "en_sha256": "841186af403ee391613aefa4d7e9807c1b23c1783137db29d16bed15fcf2c26c",
-      "origin": "ai"
+      "en_sha256": "841186af403ee391613aefa4d7e9807c1b23c1783137db29d16bed15fcf2c26c"
     },
     "dataList[id=146602].desc": {
       "pl": "wzorzec [RougeThreeCocoon]\n\nusuwa [RougeThreeNormal] z tej jednostki. Zyskuje 1 [RougeThreeCocoon] i 500 [RougeThreeCocoonShield]\n\n<color=#ff6000><mark=#ff000040><b><u>przy trafieniu zyskuje [RougeThreeCocoonHit]</u></b></mark></color>\nprzy 0 [RougeThreeCocoonShield] lub 3 [RougeThreeCocoon] traci 20 SP i kończy turę. Następnie wchodzi w następnej turze we wzorzec [RougeThreeNormal] i na resztę tej walki zyskuje 1 [AttackDmgUp] (jeżeli ta jednostka jest Przełamana, dochodzi do siebie)",
@@ -73,10 +69,9 @@
       "origin": "ai"
     },
     "dataList[id=146602].name": {
-      "pl": "Do Przymierzalni",
+      "pl": "Do przymierzalni",
       "kr_sha256": "15ba61ba2edf3de00c2f97990b3c612d79b64ba755fdac2b13af1293d02de054",
-      "en_sha256": "b31f74d552cac0f7a9d7af8aa63823f9a50393fe2acbc6b1d85ca97ea3ced9ce",
-      "origin": "ai"
+      "en_sha256": "b31f74d552cac0f7a9d7af8aa63823f9a50393fe2acbc6b1d85ca97ea3ced9ce"
     },
     "dataList[id=146603].desc": {
       "pl": "Przy pierwszym pojawieniu się w walce zyskuje 10 Licznika [ChargeRouge]\n\nzyskuje 1 [ChargeRouge] za każde 10 łącznie zużytych Liczników [ChargeRouge] tej jednostki w tej walce",
@@ -85,10 +80,9 @@
       "origin": "ai"
     },
     "dataList[id=146603].name": {
-      "pl": "Przemiana Materii",
+      "pl": "Przemiana materii",
       "kr_sha256": "2726e5cd67a73e950da46c7344bc2b2966a2fb78ba15bec44fa60f2fa32e61ec",
-      "en_sha256": "d5f977c5a66eb5fcb6a9ae860659866a38379bf154bfe7f67452deebdbc0c99d",
-      "origin": "ai"
+      "en_sha256": "d5f977c5a66eb5fcb6a9ae860659866a38379bf154bfe7f67452deebdbc0c99d"
     },
     "dataList[id=147401].desc": {
       "pl": "<color=#ff6000><mark=#ff000040><b><u>przy zabiciu celu Umiejętnością ataku zyskuje 1 [SapsareeCooking]</u></b></mark></color>\n- przy użyciu Umiejętności zyskuje dodatkowo 1 [SapsareeCooking] za każde 3 efektów statusu tego celu (maks. 2)",
@@ -103,10 +97,9 @@
       "origin": "ai"
     },
     "dataList[id=147401].name": {
-      "pl": "Sous-chef",
+      "pl": "Zastępca szefa kuchni",
       "kr_sha256": "5af97ef7743351695eaea0bdeb0651783ac3cfa1af8e50283332a0105ee5b4e5",
-      "en_sha256": "a98ea5e4966c3f5558e724144bba1639fac0482cf26b5ce73594f7f0d26225b1",
-      "origin": "ai"
+      "en_sha256": "a98ea5e4966c3f5558e724144bba1639fac0482cf26b5ce73594f7f0d26225b1"
     },
     "dataList[id=147402].desc": {
       "pl": "<color=#ff6000><mark=#ff000040><b><u>jeżeli ta jednostka ma [SapsareeCooking], używa na samym końcu tury Umiejętności „Ach! To czas mojego lunchu, rozumiecie?”</u></b></mark></color>\n(nie uruchamia się, jeżeli wszystkie inne cele zostały pokonane albo ta jednostka jest Przełamana)\nKoniec tury: jeżeli ta jednostka nie użyła Umiejętności „Ach! To czas mojego lunchu, rozumiecie?”, zyskuje 1 [SapsareeHungry]",
@@ -121,10 +114,9 @@
       "origin": "ai"
     },
     "dataList[id=147402].name": {
-      "pl": "Umiem gotować takie pyszności, słyszysz?",
+      "pl": "Gotuję pysznie, słyszysz?",
       "kr_sha256": "e0a7f5b6c53603c74f31cb989a6cea663a6a42163d8f0b78e88e56e35f19c176",
-      "en_sha256": "7a661d67ba7aeccc1ff7a9bdb751c4c5bb20241db5ac6e3956082828fd130364",
-      "origin": "ai"
+      "en_sha256": "7a661d67ba7aeccc1ff7a9bdb751c4c5bb20241db5ac6e3956082828fd130364"
     },
     "dataList[id=147403].desc": {
       "pl": "co 4 tury używa potężnej Umiejętności Obżarstwa\n(jeżeli efekt nie mógł się uruchomić przez Przełamanie, uruchamia się w następnej turze)\n- Koniec tury: przy 5+ [SapsareeYammi] używa w następnej turze potężnej Umiejętności Obżarstwa\n\nKoniec tury: przy 3+ [SapsareeHungry] używa w następnej turze potężnej Umiejętności Gniewu",
@@ -139,10 +131,9 @@
       "origin": "ai"
     },
     "dataList[id=147403].name": {
-      "pl": "Kulinarne Ambicje",
+      "pl": "Kulinarne ambicje",
       "kr_sha256": "92cc28d4699b8cb8a2bb42e795c13793012c895a3e736a6eebe0565c940c2c64",
-      "en_sha256": "0cff5293c0f45878a590830116be5446a2ead2120766e87aec5f67348ffa6ae9",
-      "origin": "ai"
+      "en_sha256": "0cff5293c0f45878a590830116be5446a2ead2120766e87aec5f67348ffa6ae9"
     },
     "dataList[id=147404].desc": {
       "pl": "Początek tury: przywraca 3 SP za każde 1 [SapsareeYammi] tej jednostki",
@@ -157,10 +148,9 @@
       "origin": "ai"
     },
     "dataList[id=147404].name": {
-      "pl": "Pyszności, pyszniutkie, słyszysz?",
+      "pl": "Pyszności, słyszysz!!!",
       "kr_sha256": "04f2240c2057683ad6b912e3204966b8a6809b3c0df2fbac8967b5d389f3912b",
-      "en_sha256": "491ddbbbf03740ac4eb60e28cb378f25ac9db26b3322bb13933a547eac7ed0e7",
-      "origin": "ai"
+      "en_sha256": "491ddbbbf03740ac4eb60e28cb378f25ac9db26b3322bb13933a547eac7ed0e7"
     },
     "dataList[id=147405].desc": {
       "pl": "walka kończy się, gdy HP Sous Chefa spadnie poniżej 30%",
@@ -175,10 +165,9 @@
       "origin": "ai"
     },
     "dataList[id=147405].name": {
-      "pl": "Zmykaj i uciekaj, słyszysz?",
+      "pl": "Uciekam, słyszysz!",
       "kr_sha256": "ac3c812270f539051fa47718ab9deefc99e2975ed1114e864ca0b95635b3b130",
-      "en_sha256": "6643bef4c2257e98441ce41b6ba18e8b898a02c4480c67d93508a6c14691f6de",
-      "origin": "ai"
+      "en_sha256": "6643bef4c2257e98441ce41b6ba18e8b898a02c4480c67d93508a6c14691f6de"
     },
     "dataList[id=147501].desc": {
       "pl": "jeżeli ta jednostka ma 5+ efektów statusu, zyskuje 3 Poziomu Ataku i 3 Poziomu Obrony",
@@ -193,10 +182,9 @@
       "origin": "ai"
     },
     "dataList[id=147501].name": {
-      "pl": "Smakowity Składnik Kulinarny.",
+      "pl": "Smakowity składnik.",
       "kr_sha256": "7e2757d72e83041bef931c816dab571d01f37a691b86ea7021c01255ab86b0f6",
-      "en_sha256": "8e707a697ca74a2c5435220a28a703b7d5b976888ffda317e7e9376fd8bd4b75",
-      "origin": "ai"
+      "en_sha256": "8e707a697ca74a2c5435220a28a703b7d5b976888ffda317e7e9376fd8bd4b75"
     },
     "dataList[id=147502].desc": {
       "pl": "przy trafieniu zyskuje w następnej turze 1 Spadek Poziomu Obrony i 1 Wzrost Poziomu Ataku (maks. 3 na turę)",
@@ -211,10 +199,9 @@
       "origin": "ai"
     },
     "dataList[id=147502].name": {
-      "pl": "Enzymatyczne Zmiękczanie",
+      "pl": "Zmiękczanie enzymatyczne",
       "kr_sha256": "456303f39ec818e87eb10c723365354657475bb49c70ef0998bda24bbe765414",
-      "en_sha256": "107af91f8f95716613ab6610589bfb88017c3e9125264d8f037ebb99793a368c",
-      "origin": "ai"
+      "en_sha256": "107af91f8f95716613ab6610589bfb88017c3e9125264d8f037ebb99793a368c"
     },
     "dataList[id=147503].desc": {
       "pl": "Koniec tury: jeżeli Sous Chef nie użył Umiejętności „Ach! To czas mojego lunchu, rozumiecie?”, zyskuje 1 [SapsareeHungry]",
@@ -231,8 +218,7 @@
     "dataList[id=147503].name": {
       "pl": "Głodny…",
       "kr_sha256": "6dc01f141dca7349e38526171b1d6ef2bf9e41a2193fc86d4f5bdfd2357045bf",
-      "en_sha256": "ecb7fdd46bcdac5a809a10c4b397510e8d4f5827013f444bcc7079f40694c029",
-      "origin": "ai"
+      "en_sha256": "ecb7fdd46bcdac5a809a10c4b397510e8d4f5827013f444bcc7079f40694c029"
     },
     "dataList[id=148101].desc": {
       "pl": "Na początku etapu: zyskuje 30 [UnresolvedFeelings]\nprzy HP 50% lub mniej Umiejętność używana w pewnym wzorcu zostaje zastąpiona potężną Umiejętnością",
@@ -249,8 +235,7 @@
     "dataList[id=148101].name": {
       "pl": "Patchwork",
       "kr_sha256": "327db043c7199a9e0f8f6a4f851dc8cc3b83f9f6d33370a258e1aa4a8bf4cfe8",
-      "en_sha256": "5d87ebc1b418c0e64e6efbd28b96fd5e35effb79ea8de25567873ae0d86783c8",
-      "origin": "ai"
+      "en_sha256": "5d87ebc1b418c0e64e6efbd28b96fd5e35effb79ea8de25567873ae0d86783c8"
     },
     "dataList[id=148102].desc": {
       "pl": "Początek tury: uruchamia następujące efekty\n<color=#ff6000><mark=#ff000040><b><u>- jeżeli 1+ Grzeszników ma 10 [Wariness], zyskuje dodatkowy slot ataku i zakłada na tym slocie Umiejętność „Komunikat Ostrzegawczy”</u></b></mark></color>\n- nakłada 1 [Wariness] na wszystkich Grzeszników nieposiadających [ReliefSense]\n- zyskuje 1 [HorribleEat] za każdą Tożsamość mającą [HorribleTerror]\n\n<color=#ff6000><mark=#ff000040><b><u>przy trafieniu Umiejętnością Grzesznika,</u></b></mark></color> po zakończeniu ataku tej Umiejętności <color=#ff6000><mark=#ff000040><b><u>nakłada [Wariness]</u></b></mark></color> na tego Grzesznika w liczbie równej liczbie trafień tą Umiejętnością",
@@ -265,10 +250,9 @@
       "origin": "ai"
     },
     "dataList[id=148102].name": {
-      "pl": "Kontrola Ostrożności",
+      "pl": "Kontrola czujności",
       "kr_sha256": "1ba211e46c7f6131fa24976e98a78c811124b2574992f7ce38e8cd468d5639c1",
-      "en_sha256": "3194f11eb689ee4050c3ddfe2d5c407f39b17464ef979860acd9677b0675f16a",
-      "origin": "ai"
+      "en_sha256": "3194f11eb689ee4050c3ddfe2d5c407f39b17464ef979860acd9677b0675f16a"
     },
     "dataList[id=148103].desc": {
       "pl": "Początek tury: <color=#ff6000><mark=#ff000040><b><u>- jeżeli 1+ Grzeszników ma 3 [ReliefSense], zyskuje dodatkowy slot ataku i zakłada na tym slocie Umiejętność „Dziękuję... za wysłuchanie...”</u></b></mark></color>",
@@ -285,8 +269,7 @@
     "dataList[id=148103].name": {
       "pl": "Wdzięczność",
       "kr_sha256": "3f663e28cb8bea91b2ae1e1d82ba0ab77f1b6deeeffd5e5c9d27c3fb45e6fd7d",
-      "en_sha256": "ce512d5c8e8ca8c96d17098f5b6a0a45d67d0d24484962163f37c175673e4af1",
-      "origin": "ai"
+      "en_sha256": "ce512d5c8e8ca8c96d17098f5b6a0a45d67d0d24484962163f37c175673e4af1"
     },
     "dataList[id=148104].desc": {
       "pl": "zadaje +200% obrażeń celom w Panice",
@@ -301,10 +284,9 @@
       "origin": "ai"
     },
     "dataList[id=148104].name": {
-      "pl": "Eliminacja Spanikowanych",
+      "pl": "Odstrzał spanikowanych",
       "kr_sha256": "714a35e0cea6a814157bdeb94832444ba115ac575af868aaec57db61441b1b0c",
-      "en_sha256": "a74d281c393e7281f0200e18eba7f52875fe5c9b1a32f500472dcb3e08caca4c",
-      "origin": "ai"
+      "en_sha256": "a74d281c393e7281f0200e18eba7f52875fe5c9b1a32f500472dcb3e08caca4c"
     },
     "dataList[id=148201].desc": {
       "pl": "Na początku etapu: zyskuje 3 [NoirBindArmor]\n\nPoczątek tury: zyskuje Tarczę równą (Stosy [NoirBindArmor])% Maks. HP tej jednostki (chyba że jest Przełamana)",
@@ -319,10 +301,9 @@
       "origin": "ai"
     },
     "dataList[id=148201].name": {
-      "pl": "Le Noir: Tkanina",
+      "pl": "Le Noir: tkanina",
       "kr_sha256": "d123c5395d881d4693ae1bb17715e3d533641be5b3e240abea5ceed6f3e89d9c",
-      "en_sha256": "9d372b95f01e3da69c4a7ac8bf5979253ee97315da44866c1f3b2d93241c1584",
-      "origin": "ai"
+      "en_sha256": "9d372b95f01e3da69c4a7ac8bf5979253ee97315da44866c1f3b2d93241c1584"
     },
     "dataList[id=148202].desc": {
       "pl": "zyskuje 1 [NoirBindArmor] za każde 3 łącznie zużyte Liczniki [ChargeNoir] tej jednostki w tej walce\nzyskuje 1 [ChargeNoir] za każde 10 łącznie zużytych Liczników [ChargeNoir] tej jednostki w tej walce\n\nprzy 3+ Siły [ChargeNoir] maks. wartość Liczników [ChargeNoir] +5",
@@ -339,8 +320,7 @@
     "dataList[id=148202].name": {
       "pl": "Zachowanie",
       "kr_sha256": "cb5195070b54c5ad248fe736df48dc198352051f04a57ce223980e1141befa68",
-      "en_sha256": "9ca6fa0d8440abbca9060a1171352e63c6c6da19cd1d4cfec3291675beeab390",
-      "origin": "ai"
+      "en_sha256": "9ca6fa0d8440abbca9060a1171352e63c6c6da19cd1d4cfec3291675beeab390"
     },
     "dataList[id=148203].desc": {
       "pl": "Początek tury: przy 3+ Siły [ChargeNoir] i 10+ Licznika [ChargeNoir] używa potężnej Umiejętności",
@@ -355,10 +335,9 @@
       "origin": "ai"
     },
     "dataList[id=148203].name": {
-      "pl": "Uwolnienie Skondensowanego",
+      "pl": "Uwolnienie skondensowanego",
       "kr_sha256": "8f63880d5f50ef5bf0c2eb11bffea5f0f39ee45f151f851e514524815f9eee4f",
-      "en_sha256": "b92e078376531890da45bba4bee9193f8368bd8250be88999051443e73713bb7",
-      "origin": "ai"
+      "en_sha256": "b92e078376531890da45bba4bee9193f8368bd8250be88999051443e73713bb7"
     },
     "dataList[id=148204].desc": {
       "pl": "jeżeli ta jednostka ma Tarczę, przy trafieniu przez Grzesznika zyskuje 1 Licznika [ChargeNoir] (1 raz na Umiejętność, 3 razy na turę)\n- przy 3+/5+ Siły [ChargeNoir] zamiast tego zyskuje 2/3 Licznika [ChargeNoir]\n\nKoniec tury: jeżeli ta jednostka ma Tarczę,\nw następnej turze zyskuje 1 Licznika [ChargeNoir] i 1 [DefenseUp] za każde 1 Siły [ChargeNoir] tej jednostki (maks. 3 każde)",
@@ -373,10 +352,9 @@
       "origin": "ai"
     },
     "dataList[id=148204].name": {
-      "pl": "Paradoks Zachowania i Przemiany",
+      "pl": "Paradoks zachowania i przemiany",
       "kr_sha256": "31b273eea0d188c996476c94575f9408bd560062c6ca9cdb4a0806ce487e2b26",
-      "en_sha256": "d22b9d9ba952f2dfa34e118ac8b597bb834ba51490bad84bc7467b4bab930688",
-      "origin": "ai"
+      "en_sha256": "d22b9d9ba952f2dfa34e118ac8b597bb834ba51490bad84bc7467b4bab930688"
     },
     "dataList[id=148301].desc": {
       "pl": "Na początku etapu: zyskuje 30 [NoirSuit]\n\nPoczątek tury: zyskuje Tarczę równą (Stosy [NoirSuit] / 5)% Maks. HP tej jednostki (chyba że jest Przełamana)",
@@ -391,10 +369,9 @@
       "origin": "ai"
     },
     "dataList[id=148301].name": {
-      "pl": "Le Noir: Tkanina Gabardynowa",
+      "pl": "Le Noir: gabardyna",
       "kr_sha256": "89055c7f49804cf56f956f4f1e95db52889fd28eeb33a0ad52d45117c4a7ff31",
-      "en_sha256": "32e99135dc38466ce02b1aa60cb99629d5ae47ef0c14edfc7d0f87bacf861f62",
-      "origin": "ai"
+      "en_sha256": "32e99135dc38466ce02b1aa60cb99629d5ae47ef0c14edfc7d0f87bacf861f62"
     },
     "dataList[id=148302].desc": {
       "pl": "zyskuje 1 Siły [ChargeNoir] za każde 10 łącznie zużytych Liczników [ChargeNoir] tej jednostki w tej walce\n\nprzy 3+ Siły [ChargeNoir] maks. wartość Liczników [ChargeNoir] +5",
@@ -411,8 +388,7 @@
     "dataList[id=148302].name": {
       "pl": "Zachowanie",
       "kr_sha256": "cb5195070b54c5ad248fe736df48dc198352051f04a57ce223980e1141befa68",
-      "en_sha256": "9ca6fa0d8440abbca9060a1171352e63c6c6da19cd1d4cfec3291675beeab390",
-      "origin": "ai"
+      "en_sha256": "9ca6fa0d8440abbca9060a1171352e63c6c6da19cd1d4cfec3291675beeab390"
     },
     "dataList[id=148303].desc": {
       "pl": "Początek tury: jeżeli ta jednostka ma [Realisation], zamiast „Single Kick” stosuje „Single Kick - Couture Multiple”\n\nprzy wywołaniu [VibrationExplosion] podniesienie Progu Przełamania przez [VibrationExplosion] zwiększa się o 20%\n- przy 12+ Licznika [ChargeNoir] wywołując [VibrationExplosion] zużywa 1 Licznika [ChargeNoir] tej jednostki, a podniesienie Progu Przełamania przez [VibrationExplosion] zwiększa się zamiast tego o 40% (na każdego celu)\n\njeżeli przy wywołaniu [VibrationExplosion] cel nie ma Progu Przełamania, zadaje obrażenia stałe równe Stosom [DefenseUp] tej jednostki (maks. 20)",
@@ -427,10 +403,9 @@
       "origin": "ai"
     },
     "dataList[id=148303].name": {
-      "pl": "Sprzężenie Zwrotne",
+      "pl": "Sprzężenie zwrotne",
       "kr_sha256": "46788e842e85b230e137ab0d746ee7d795d050ea165cbfb9d6edc11ee32e9bb9",
-      "en_sha256": "aac77df347205252b074d45aff7891debdba0ff1466cc0c351416d1662bb71ab",
-      "origin": "ai"
+      "en_sha256": "aac77df347205252b074d45aff7891debdba0ff1466cc0c351416d1662bb71ab"
     },
     "dataList[id=148304].desc": {
       "pl": "jeżeli ta jednostka ma Tarczę, przy trafieniu przez Grzesznika:\n- nakłada 1 [Vibration] na Grzesznika (1 raz na Umiejętność)\n- zyskuje 1 Licznika [ChargeNoir] (1 raz na Umiejętność, 3 razy na turę)\n  · przy 3+/5+ Siły [ChargeNoir] zamiast tego zyskuje 2/3 Licznika [ChargeNoir]\n\nKoniec tury: jeżeli ta jednostka ma Tarczę,\nw następnej turze zyskuje 1 Licznika [ChargeNoir] i 2 [DefenseUp] za każde 1 Siły [ChargeNoir] tej jednostki (maks. 3, maks. 6)",
@@ -445,10 +420,9 @@
       "origin": "ai"
     },
     "dataList[id=148304].name": {
-      "pl": "Paradoks Paradoksu Zachowania i Przemiany",
+      "pl": "Paradoks paradoksu zachowania i przemiany",
       "kr_sha256": "ba863af42277d6a267afe8611f077b46c9d0e3f1184e9c101cd5645870fdf817",
-      "en_sha256": "2d5d17d9fe5848b5b21f6904fffdf23006ddaf38c98c07cbd2ed879296f371e8",
-      "origin": "ai"
+      "en_sha256": "2d5d17d9fe5848b5b21f6904fffdf23006ddaf38c98c07cbd2ed879296f371e8"
     },
     "dataList[id=148401].desc": {
       "pl": "Koniec tury: nie traci Licznika [ChargeRouge]\n<color=#ff6000><mark=#ff000040><b><u>podczas Starcia zyskuje 1 Licznika [ChargeRouge] za każdym razem, gdy zostanie aktywowane [Laceration] celu</u></b></mark></color>\nprzy zabiciu celu zyskuje Liczniki [ChargeRouge] równe (Siła [Laceration] + Licznik [Laceration]) celu\nPoczątek tury: przywraca 3 SP za każde 1 Licznika [ChargeRouge] tej jednostki",
@@ -463,10 +437,9 @@
       "origin": "ai"
     },
     "dataList[id=148401].name": {
-      "pl": "Przedwcześnie Narodzony Szkarłatny Bóg",
+      "pl": "Niedonoszony Szkarłatny Bóg",
       "kr_sha256": "2c93e9b08c7cf6961deb7f93854471fc18ffd58c3b089ccd926225c181538591",
-      "en_sha256": "93bc3eff1b6fec33133b6a23f856a14a534170193ae06aa4caa276d8f95a9aa3",
-      "origin": "ai"
+      "en_sha256": "93bc3eff1b6fec33133b6a23f856a14a534170193ae06aa4caa276d8f95a9aa3"
     },
     "dataList[id=148402].desc": {
       "pl": "Początek tury: <color=#ff6000><mark=#ff000040><b><u>przy 15+ Licznika [ChargeRouge], jeżeli ta jednostka nie ma [Gourmandise], zużywa wszystkie Liczniki [ChargeRouge] tej jednostki i zyskuje [Gourmandise]</u></b></mark></color>\n\ndopóki ta jednostka ma [Gourmandise], zyskuje następujące efekty:\n- przy użyciu Umiejętności zyskuje 3 Licznika [Laceration]\n- przy trafieniu zyskuje 1 [Laceration]\n- przy trafieniu w którąś ze swoich Części zyskuje 1 [BuffetSick]\n- Po przegranej w Starciu zyskuje 3 [BuffetSick]\n- przy zabiciu celu mającego 3+ [BloodyMucus] generuje w następnej turze „Wyrwane Ciało Karmazynowego Boga”\n- koniec walki: przywraca 3 SP za każdego wroga mającego [BloodyMucus]\n\nKoniec tury: <color=#ff6000><mark=#ff000040><b><u>jeżeli suma [BuffetSick] tej jednostki wynosi 30+</u></b></mark></color> w momencie wygaśnięcia [Gourmandise], w następnej turze osłabia swoje wzorce i Przełamuje jednostki „Wyrwane Ciało Karmazynowego Boga” na polu\n\n※ Stosy [BloodyMucus] można zmniejszyć przez: <color=#ff6000><mark=#ff000040><b><u>użycie Umiejętności E.G.O i Umiejętności obrony</u></b></mark></color>\n※ „Wyrwane Ciało Karmazynowego Boga” zyskuje [DeterioratingBody] równe [BloodyMucus] pokonanego celu\n※ „Wyrwane Ciało Karmazynowego Boga” mający [DeterioratingBody] nie zostaje pokonany\n※ na polu może powstać maks. 3 „Wyrwane Ciało Karmazynowego Boga”",
@@ -481,10 +454,9 @@
       "origin": "ai"
     },
     "dataList[id=148402].name": {
-      "pl": "Różana Pulsacja Mięśni",
+      "pl": "Różane pulsowanie mięśni",
       "kr_sha256": "dd2d9ae4b5f38cb8c0b89a8f588a20f838dce975a6cbb388dab30a50ef7f0043",
-      "en_sha256": "4d6a0e273a4f00b7bda7f8dcf8e5f214c2470e6d21b4b21914c764f76b5f3446",
-      "origin": "ai"
+      "en_sha256": "4d6a0e273a4f00b7bda7f8dcf8e5f214c2470e6d21b4b21914c764f76b5f3446"
     },
     "dataList[id=148403].desc": {
       "pl": "zadaje +50% obrażeń celom wolniejszym niż ta jednostka",
@@ -499,10 +471,9 @@
       "origin": "ai"
     },
     "dataList[id=148403].name": {
-      "pl": "Dysproporcja",
+      "pl": "Przewaga",
       "kr_sha256": "00215bdb907dd123ba7d036df0f5a6d87f73693e3c70bc0abaa9107e664841c9",
-      "en_sha256": "19306e3b565ab40b71c3c5fb4a83d04961ac61487ec67355d09afd369fd7d9d7",
-      "origin": "ai"
+      "en_sha256": "19306e3b565ab40b71c3c5fb4a83d04961ac61487ec67355d09afd369fd7d9d7"
     },
     "dataList[id=148404].desc": {
       "pl": "Początek tury: zyskuje 1 [SavePlacenta] i nakłada 5 [Protection] na Część Lifecord\njeżeli ta jednostka ma [Gourmandise] albo jest Przełamana, ta pasywka się nie uruchamia",
@@ -517,10 +488,9 @@
       "origin": "ai"
     },
     "dataList[id=148404].name": {
-      "pl": "Instynkt Przetrwania",
+      "pl": "Instynkt przetrwania",
       "kr_sha256": "4780b6f568389fde85d192177f0e1df4bf7e6be6789dede7623a87311b42374b",
-      "en_sha256": "1cce42012c0c844a10f9f9ef01612e8b796d17a89dd5f8354bf13f3f5fe19490",
-      "origin": "ai"
+      "en_sha256": "1cce42012c0c844a10f9f9ef01612e8b796d17a89dd5f8354bf13f3f5fe19490"
     },
     "dataList[id=148405].desc": {
       "pl": "Koniec tury: jeżeli Część Lifecord jest zniszczona, Część Korpus zyskuje w następnej turze 3 [Vulnerable]",
@@ -535,10 +505,9 @@
       "origin": "ai"
     },
     "dataList[id=148405].name": {
-      "pl": "Przerwana Nić Życia",
+      "pl": "Przerwana Pępowina",
       "kr_sha256": "7a60eacca52aa31344ddfad2e7e4c8f966f014b3958c842532df871559cfef13",
-      "en_sha256": "231eb598a77b79b2c2514430d9c2900de5e221ab051b8a7bac109ea2b8867d47",
-      "origin": "ai"
+      "en_sha256": "231eb598a77b79b2c2514430d9c2900de5e221ab051b8a7bac109ea2b8867d47"
     },
     "dataList[id=148406].desc": {
       "pl": "Koniec tury: jeżeli Część Lifecord nie jest zniszczona, a HP rdzenia tej jednostki jest niższe niż 50%, zyskuje [Gourmandise]\nnastępnie nie traci Stosów [Gourmandise], dopóki Część Lifecord nie zostanie zniszczona",
@@ -553,10 +522,9 @@
       "origin": "ai"
     },
     "dataList[id=148406].name": {
-      "pl": "Szał Gwałtownych, Traumatycznych Narodzin",
+      "pl": "Szał gwałtownych narodzin",
       "kr_sha256": "265b567815dfaa1ca8c7307911abe59eb8572d956a582f1d13712ecf8c02b394",
-      "en_sha256": "2dc3b1ad7f375c5ed0be850436af83c27342657a6fe8c6562e7157fd421c342d",
-      "origin": "ai"
+      "en_sha256": "2dc3b1ad7f375c5ed0be850436af83c27342657a6fe8c6562e7157fd421c342d"
     },
     "dataList[id=149201].desc": {
       "pl": "Na początku etapu: zyskuje 5 [NoirBindArmor]\n\nPoczątek tury: zyskuje Tarczę równą (Stosy [NoirBindArmor] / 2)% Maks. HP tej jednostki\n\ngdy staje się Przełamana, traci wszystkie [NoirBindArmor]\nPoczątek tury: gdy ta jednostka dochodzi do siebie po Przełamaniu, zyskuje 5 [NoirBindArmor]",
@@ -571,10 +539,9 @@
       "origin": "ai"
     },
     "dataList[id=149201].name": {
-      "pl": "Le Noir: Tkanina",
+      "pl": "Le Noir: tkanina",
       "kr_sha256": "d123c5395d881d4693ae1bb17715e3d533641be5b3e240abea5ceed6f3e89d9c",
-      "en_sha256": "9d372b95f01e3da69c4a7ac8bf5979253ee97315da44866c1f3b2d93241c1584",
-      "origin": "ai"
+      "en_sha256": "9d372b95f01e3da69c4a7ac8bf5979253ee97315da44866c1f3b2d93241c1584"
     },
     "dataList[id=149202].desc": {
       "pl": "zyskuje 1 [NoirBindArmor] za każde 5 łącznie zużytych Liczników [ChargeNoir] tej jednostki w tej walce\nzyskuje 1 [ChargeNoir] za każde 10 łącznie zużytych Liczników [ChargeNoir] tej jednostki w tej walce",
@@ -591,8 +558,7 @@
     "dataList[id=149202].name": {
       "pl": "Zachowanie",
       "kr_sha256": "cb5195070b54c5ad248fe736df48dc198352051f04a57ce223980e1141befa68",
-      "en_sha256": "9ca6fa0d8440abbca9060a1171352e63c6c6da19cd1d4cfec3291675beeab390",
-      "origin": "ai"
+      "en_sha256": "9ca6fa0d8440abbca9060a1171352e63c6c6da19cd1d4cfec3291675beeab390"
     },
     "dataList[id=149203].desc": {
       "pl": "Początek tury: przy 10+ Licznika [ChargeNoir] używa potężnej Umiejętności\n\nprzy użyciu Umiejętności, przy 15+ Licznika [ChargeNoir], zużywa 3 Licznika [ChargeNoir], aby zadać +20% obrażeń",
@@ -607,10 +573,9 @@
       "origin": "ai"
     },
     "dataList[id=149203].name": {
-      "pl": "Zmiana ku Bezwładowi",
+      "pl": "Zmiana ku bezruchowi",
       "kr_sha256": "89e0e0512c12a91376402a71e9e952a7372d399d9f361cc7612e7d709a3c087c",
-      "en_sha256": "24b6e448612e8cae0b09455d3584d53d6ac99a66486f3db84e77a7005a0a5e5d",
-      "origin": "ai"
+      "en_sha256": "24b6e448612e8cae0b09455d3584d53d6ac99a66486f3db84e77a7005a0a5e5d"
     },
     "dataList[id=149204].desc": {
       "pl": "Na początku etapu: zyskuje 2 [RisingMadnessNoir]\n- Początek tury: gdy HP tej jednostki po raz pierwszy w tej walce spadnie poniżej 50%, [RisingMadnessNoir] zamienia się w [RisingMadnessNoir2nd]\n\nPo przegranej w Starciu zyskuje 2 Licznika [ChargeNoir]",
@@ -625,10 +590,9 @@
       "origin": "ai"
     },
     "dataList[id=149204].name": {
-      "pl": "Słyszę… głos innego boga…!",
+      "pl": "Słyszę… głos innego boga…",
       "kr_sha256": "79c175e7d85bf22258156ab7ea882b31e9ad22b8584907e8a8f830b7d733cf9e",
-      "en_sha256": "44ef2d4f10c3b71b8a0497cd85f0e7284a54f83ef2fc20b7ff7c41c554d5fba6",
-      "origin": "ai"
+      "en_sha256": "44ef2d4f10c3b71b8a0497cd85f0e7284a54f83ef2fc20b7ff7c41c554d5fba6"
     },
     "dataList[id=149301].desc": {
       "pl": "Koniec tury: zyskuje lub traci do 10 Licznika [ChargeRouge]\n\nPrzy trafieniu, jeżeli atakujący użył Umiejętności zyskujących [Charge], przenosi na atakującego 1 Licznika [ChargeRouge] jako 1 Licznika [Charge] (1 raz na Umiejętność atakującego)\nza każde uruchomienie powyższego efektu zyskuje 1 [AttackUp]",
@@ -637,10 +601,9 @@
       "origin": "ai"
     },
     "dataList[id=149301].name": {
-      "pl": "Le Rouge: Żakiet",
+      "pl": "Le Rouge: marynarka",
       "kr_sha256": "3b2e8f3fcdc5e22843faf79b683e8ef2b92d9ef32198c85209b27be6b4f6cf7c",
-      "en_sha256": "4cfdb8ac3692f5d596f5d8017525a90b3c1581c469809877dcc7c28dcd6e6e98",
-      "origin": "ai"
+      "en_sha256": "4cfdb8ac3692f5d596f5d8017525a90b3c1581c469809877dcc7c28dcd6e6e98"
     },
     "dataList[id=149302].desc": {
       "pl": "Początek tury: przy 3+ Siły [ChargeRouge] i 10+ Licznika [ChargeRouge] używa Umiejętności „Agresywny Marketing”\n\nUmiejętności zadają +1% obrażeń za każde 1% utraconego HP tej jednostki",
@@ -651,8 +614,7 @@
     "dataList[id=149302].name": {
       "pl": "Desperacja",
       "kr_sha256": "24e33782c1840b415a302a042a76bf4a6a40775637604c3c0132403bb2ca749d",
-      "en_sha256": "1dc26477ad0fa0c9e28e306b56978a9c1b3ab691369484ca601e8481d41abcc4",
-      "origin": "ai"
+      "en_sha256": "1dc26477ad0fa0c9e28e306b56978a9c1b3ab691369484ca601e8481d41abcc4"
     },
     "dataList[id=149303].desc": {
       "pl": "Na początku etapu: zyskuje [RisingMadnessRouge]\n- Początek tury: gdy HP tej jednostki po raz pierwszy w tej walce spadnie poniżej 50%, [RisingMadnessRouge] zamienia się w [RisingMadnessRouge2nd]\n\nPo przegranej w Starciu zyskuje 2 Licznika [ChargeRouge]",
@@ -667,10 +629,9 @@
       "origin": "ai"
     },
     "dataList[id=149303].name": {
-      "pl": "Słyszę… głos innego boga…!",
+      "pl": "Słyszę… głos innego boga…",
       "kr_sha256": "79c175e7d85bf22258156ab7ea882b31e9ad22b8584907e8a8f830b7d733cf9e",
-      "en_sha256": "44ef2d4f10c3b71b8a0497cd85f0e7284a54f83ef2fc20b7ff7c41c554d5fba6",
-      "origin": "ai"
+      "en_sha256": "44ef2d4f10c3b71b8a0497cd85f0e7284a54f83ef2fc20b7ff7c41c554d5fba6"
     },
     "dataList[id=149401].desc": {
       "pl": "Koniec tury: zyskuje lub traci do 10 Licznika [ChargeRouge]\n\nPrzy trafieniu, jeżeli atakujący użył Umiejętności zyskujących [Charge], przenosi na atakującego 1 Licznika [ChargeRouge] jako 1 Licznika [Charge] (1 raz na Umiejętność atakującego)\nza każde uruchomienie powyższego efektu zyskuje 1 [AttackUp]\nPoczątek tury: zużywa do 5 nadmiarowych Liczników [ChargeRouge] tej jednostki powyżej 15, aby przywrócić (zużyte Liczniki [ChargeRouge])% HP",
@@ -679,10 +640,9 @@
       "origin": "ai"
     },
     "dataList[id=149401].name": {
-      "pl": "Le Rouge: Żakiet",
+      "pl": "Le Rouge: marynarka",
       "kr_sha256": "3b2e8f3fcdc5e22843faf79b683e8ef2b92d9ef32198c85209b27be6b4f6cf7c",
-      "en_sha256": "4cfdb8ac3692f5d596f5d8017525a90b3c1581c469809877dcc7c28dcd6e6e98",
-      "origin": "ai"
+      "en_sha256": "4cfdb8ac3692f5d596f5d8017525a90b3c1581c469809877dcc7c28dcd6e6e98"
     },
     "dataList[id=149402].desc": {
       "pl": "Umiejętności zadają +1% obrażeń za każde 1 Siły [ChargeRouge] tej jednostki (maks. 10%)\n\nprzy użyciu Umiejętności, jeżeli ta jednostka ma mniej niż 50% HP, ta Umiejętność zyskuje dodatkowo 2 Licznika [ChargeRouge]\nUmiejętności zadają +1% obrażeń za każde 1% utraconego HP tej jednostki",
@@ -691,10 +651,9 @@
       "origin": "ai"
     },
     "dataList[id=149402].name": {
-      "pl": "Denim z Włókien Mięśniowych",
+      "pl": "Denim z włókien mięśniowych",
       "kr_sha256": "febc6c0dc526e07cab99be7dd7c07a4bbdde4f231da9c84e3ebd2a44a4acd2d5",
-      "en_sha256": "0f42f7d7fea210352b2616fc1fa9a596dadbc1c9a3067c4e6417f0f7de297336",
-      "origin": "ai"
+      "en_sha256": "0f42f7d7fea210352b2616fc1fa9a596dadbc1c9a3067c4e6417f0f7de297336"
     },
     "dataList[id=149601].desc": {
       "pl": "Początek tury: nakłada [NiddleExpected] na 2 losowych wrogów",
@@ -703,10 +662,9 @@
       "origin": "ai"
     },
     "dataList[id=149601].name": {
-      "pl": "Szycie się Zaczyna",
+      "pl": "Początek szycia",
       "kr_sha256": "f4032e363dc6a2812d3d263e353a1d3741358c9946f2ea03e0fba1a623cc0c3f",
-      "en_sha256": "99f852810dceadaf0f1334471b292ccc7e518300aaefa2166be4dd8ff95dc0d6",
-      "origin": "ai"
+      "en_sha256": "99f852810dceadaf0f1334471b292ccc7e518300aaefa2166be4dd8ff95dc0d6"
     },
     "dataList[id=149602].desc": {
       "pl": "Moc Końcowa Umiejętności +1 za każdego 1 Needlekin[TabExplain] na polu",
@@ -721,10 +679,9 @@
       "origin": "ai"
     },
     "dataList[id=149602].name": {
-      "pl": "Rękodzieło",
+      "pl": "Handmade",
       "kr_sha256": "dbf8553443ef9349a7b09ac34e2900b3c307f9c3ae0256716695677f2ddc0847",
-      "en_sha256": "354daa8752272b474f36848515530335e4e1a3442683dd616f4bfd1537bbe822",
-      "origin": "ai"
+      "en_sha256": "354daa8752272b474f36848515530335e4e1a3442683dd616f4bfd1537bbe822"
     },
     "dataList[id=149603].desc": {
       "pl": "„Cry of the Cocoon” słychać w turach będących wielokrotnością 3\nod wejścia do Fazy 2 „Cry of the Cocoon” słychać w każdej turze\n\nw turze, w której słychać „Cry of the Cocoon”, ta jednostka jest odporna na stan unieruchomienia\n\njeżeli HP tej jednostki spadnie poniżej jej Progu Przełamania, zyskuje w następnej turze 2 [Vulnerable]",
@@ -739,10 +696,9 @@
       "origin": "ai"
     },
     "dataList[id=149603].name": {
-      "pl": "Niekończący się, Nieunikniony Strumień Reklamacji Klientów",
+      "pl": "Skargi widać nawet z zatkanymi uszami",
       "kr_sha256": "4df7bcef2395aaa6e4d1ab740bffea337e668569c2fde003d24c0e077ccb16a0",
-      "en_sha256": "046f4cc26d8109b4638a24b43e8e474c611092f1ac3313443578300dcfbdd5b1",
-      "origin": "ai"
+      "en_sha256": "046f4cc26d8109b4638a24b43e8e474c611092f1ac3313443578300dcfbdd5b1"
     },
     "dataList[id=149701].desc": {
       "pl": "- przy powstaniu zyskuje [DeterioratingBody] równe Stosom [BloodyMucus] celu pokonanego, aby tę jednostkę wygenerować\n\njednostka zostaje pokonana, gdy [DeterioratingBody] wygaśnie",
@@ -757,10 +713,9 @@
       "origin": "ai"
     },
     "dataList[id=149701].name": {
-      "pl": "Bezmyślna Pulsacja",
+      "pl": "Bezmyślne pulsowanie",
       "kr_sha256": "935e12b618cb3ad27b55fb54c2d03703faea103727e48e493d35959f1b0cb79b",
-      "en_sha256": "6496fbd003401d145725e63c594b28379cbb408a8acd8ffcdeba044f50093002",
-      "origin": "ai"
+      "en_sha256": "6496fbd003401d145725e63c594b28379cbb408a8acd8ffcdeba044f50093002"
     }
   }
 }

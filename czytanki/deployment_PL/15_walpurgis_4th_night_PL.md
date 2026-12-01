@@ -25,7 +25,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                                      |
 | ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -43,13 +43,13 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Obuch |          4 |         +5 |      1 |    1 |
 
-##### Umiejętność: Percepcja (×2)
+##### Umiejętność: Postrzeganie (×2)
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Obuch |          4 |         +4 |      2 |    1 |
 
-##### Umiejętność: Rozkład
+##### Umiejętność: Rozpad
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
@@ -57,7 +57,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Pasywki:**
 
-- **Bliski Rozpad** — ta jednostka unicestwia się po upływie określonej liczby tur
+- **Nieuchronny rozpad** — ta jednostka unicestwia się po upływie określonej liczby tur
 
 #### Owoc Zrozumienia (wariant 2)
 
@@ -74,7 +74,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                                      |
 | ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -98,13 +98,13 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Obuch |          6 |         +3 |      2 |    3 |
 
-##### Umiejętność: To, Czego Nie Zrozumieć
+##### Umiejętność: Niepojęte
 
 | Poz. | Grzech   | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | obrona: blok |          8 |         +4 |      1 |    1 |
 
-##### Umiejętność: Rozkład
+##### Umiejętność: Rozpad
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
@@ -112,7 +112,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Pasywki:**
 
-- **Bliski Rozpad** — ta jednostka unicestwia się po upływie określonej liczby tur
+- **Nieuchronny rozpad** — ta jednostka unicestwia się po upływie określonej liczby tur
 
 #### Owoc Zrozumienia (wariant 3)
 
@@ -129,7 +129,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                                      |
 | ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -147,13 +147,13 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Obuch |          4 |         +5 |      1 |    1 |
 
-##### Umiejętność: To, Czego Nie Zrozumieć
+##### Umiejętność: Niepojęte
 
 | Poz. | Grzech   | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | obrona: blok |          8 |         +4 |      1 |    1 |
 
-##### Umiejętność: Rozkład
+##### Umiejętność: Rozpad
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
@@ -161,7 +161,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Pasywki:**
 
-- **Bliski Rozpad** — ta jednostka unicestwia się po upływie określonej liczby tur
+- **Nieuchronny rozpad** — ta jednostka unicestwia się po upływie określonej liczby tur
 
 ### Etap 5-59
 
@@ -250,7 +250,7 @@ Jesteśmy teraz wszyscy gotowi stoczyć następną bitwę.
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                                                   |
 | ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -262,7 +262,7 @@ Jesteśmy teraz wszyscy gotowi stoczyć następną bitwę.
 
 *Opis:* Część
 
-##### Lewe Ramię
+##### Lewe ramię
 
 | Parametr          | Wartość                                                                                                                                       |
 | ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -274,7 +274,7 @@ Jesteśmy teraz wszyscy gotowi stoczyć następną bitwę.
 
 *Opis:* Wróg zwykły
 
-##### Prawe Ramię
+##### Prawe ramię
 
 | Parametr          | Wartość                                                                                                                                       |
 | ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -286,7 +286,7 @@ Jesteśmy teraz wszyscy gotowi stoczyć następną bitwę.
 
 *Opis:* Wróg zwykły
 
-##### Umiejętność: Łaska
+##### Umiejętność: Miłosierdzie
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
@@ -298,19 +298,19 @@ Jesteśmy teraz wszyscy gotowi stoczyć następną bitwę.
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Obuch |          6 |         +5 |      2 |    3 |
 
-##### Umiejętność: Migoczące Glify Zrozumienia
+##### Umiejętność: Migoczące znaki zrozumienia
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Obuch |          5 |         +6 |      2 |    6 |
 
-##### Umiejętność: To, Czego Nie Zrozumieć
+##### Umiejętność: Niepojęte
 
 | Poz. | Grzech   | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | obrona: blok |         10 |         +5 |      1 |    1 |
 
-##### Umiejętność: Pędzące Ramiona Odpoczynku
+##### Umiejętność: Nacierające ramiona spoczynku
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
@@ -319,7 +319,7 @@ Jesteśmy teraz wszyscy gotowi stoczyć następną bitwę.
 **Pasywki:**
 
 - **Korozja** — na koniec tury zadaje 3 obrażeń wszystkim wrogom
-- **Pasywka Części Ramienia** — zniszcz Ramię, aby uniemożliwić użycie określonych Umiejętności
+- **Pasywka części Ramię** — zniszcz Ramię, aby uniemożliwić użycie określonych Umiejętności
 
 ### Etap 5-60
 
@@ -355,7 +355,7 @@ Jesteśmy teraz wszyscy gotowi stoczyć następną bitwę.
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                                      |
 | ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -373,13 +373,13 @@ Jesteśmy teraz wszyscy gotowi stoczyć następną bitwę.
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Obuch |          4 |         +5 |      1 |    1 |
 
-##### Umiejętność: Percepcja (×2)
+##### Umiejętność: Postrzeganie (×2)
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Obuch |          4 |         +4 |      2 |    1 |
 
-##### Umiejętność: Rozkład
+##### Umiejętność: Rozpad
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
@@ -387,7 +387,7 @@ Jesteśmy teraz wszyscy gotowi stoczyć następną bitwę.
 
 **Pasywki:**
 
-- **Bliski Rozpad** — ta jednostka unicestwia się po upływie określonej liczby tur
+- **Nieuchronny rozpad** — ta jednostka unicestwia się po upływie określonej liczby tur
 
 #### Owoc Zrozumienia
 
@@ -404,7 +404,7 @@ Jesteśmy teraz wszyscy gotowi stoczyć następną bitwę.
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                                      |
 | ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -428,13 +428,13 @@ Jesteśmy teraz wszyscy gotowi stoczyć następną bitwę.
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Obuch |          6 |         +3 |      2 |    3 |
 
-##### Umiejętność: To, Czego Nie Zrozumieć
+##### Umiejętność: Niepojęte
 
 | Poz. | Grzech   | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | obrona: blok |          8 |         +4 |      1 |    1 |
 
-##### Umiejętność: Rozkład
+##### Umiejętność: Rozpad
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
@@ -442,7 +442,7 @@ Jesteśmy teraz wszyscy gotowi stoczyć następną bitwę.
 
 **Pasywki:**
 
-- **Bliski Rozpad** — ta jednostka unicestwia się po upływie określonej liczby tur
+- **Nieuchronny rozpad** — ta jednostka unicestwia się po upływie określonej liczby tur
 
 #### Owoc Zrozumienia
 
@@ -459,7 +459,7 @@ Jesteśmy teraz wszyscy gotowi stoczyć następną bitwę.
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                                      |
 | ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -477,13 +477,13 @@ Jesteśmy teraz wszyscy gotowi stoczyć następną bitwę.
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Obuch |          4 |         +5 |      1 |    1 |
 
-##### Umiejętność: To, Czego Nie Zrozumieć
+##### Umiejętność: Niepojęte
 
 | Poz. | Grzech   | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | obrona: blok |          8 |         +4 |      1 |    1 |
 
-##### Umiejętność: Rozkład
+##### Umiejętność: Rozpad
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
@@ -491,7 +491,7 @@ Jesteśmy teraz wszyscy gotowi stoczyć następną bitwę.
 
 **Pasywki:**
 
-- **Bliski Rozpad** — ta jednostka unicestwia się po upływie określonej liczby tur
+- **Nieuchronny rozpad** — ta jednostka unicestwia się po upływie określonej liczby tur
 
 #### Obdarz Nas Miłością
 
@@ -507,7 +507,7 @@ Jesteśmy teraz wszyscy gotowi stoczyć następną bitwę.
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                                                   |
 | ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -519,7 +519,7 @@ Jesteśmy teraz wszyscy gotowi stoczyć następną bitwę.
 
 *Opis:* Część
 
-##### Lewe Ramię
+##### Lewe ramię
 
 | Parametr          | Wartość                                                                                                                                       |
 | ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -531,7 +531,7 @@ Jesteśmy teraz wszyscy gotowi stoczyć następną bitwę.
 
 *Opis:* Wróg zwykły
 
-##### Prawe Ramię
+##### Prawe ramię
 
 | Parametr          | Wartość                                                                                                                                       |
 | ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -543,7 +543,7 @@ Jesteśmy teraz wszyscy gotowi stoczyć następną bitwę.
 
 *Opis:* Wróg zwykły
 
-##### Umiejętność: Łaska
+##### Umiejętność: Miłosierdzie
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
@@ -555,19 +555,19 @@ Jesteśmy teraz wszyscy gotowi stoczyć następną bitwę.
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Obuch |          6 |         +5 |      2 |    3 |
 
-##### Umiejętność: Migoczące Glify Zrozumienia
+##### Umiejętność: Migoczące znaki zrozumienia
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Obuch |          5 |         +6 |      2 |    6 |
 
-##### Umiejętność: To, Czego Nie Zrozumieć
+##### Umiejętność: Niepojęte
 
 | Poz. | Grzech   | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | obrona: blok |         10 |         +5 |      1 |    1 |
 
-##### Umiejętność: Pędzące Ramiona Odpoczynku
+##### Umiejętność: Nacierające ramiona spoczynku
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
@@ -576,4 +576,4 @@ Jesteśmy teraz wszyscy gotowi stoczyć następną bitwę.
 **Pasywki:**
 
 - **Korozja** — na koniec tury zadaje 3 obrażeń wszystkim wrogom
-- **Pasywka Części Ramienia** — zniszcz Ramię, aby uniemożliwić użycie określonych Umiejętności
+- **Pasywka części Ramię** — zniszcz Ramię, aby uniemożliwić użycie określonych Umiejętności

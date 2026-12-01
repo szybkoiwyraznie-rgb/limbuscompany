@@ -6,9 +6,9 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 ### Etap 7-3 · O TYM, JAK GRZESZNICY OBYCZAJEM MIASTA UZNANIE WŚRÓD FIKSERÓW ZDOBYWAJĄ
 
-- **Fala 1:** Wojowniczy Fikser Biura Łowców Kłów ×3 (poz. 40); Dumny Fikser Biura Łowców Kłów ×1 (poz. 40); Wojowniczy Fikser Biura Łowców Kłów ×1 (poz. 40) (wsparcie); Dumny Fikser Biura Łowców Kłów ×1 (poz. 40) (wsparcie); Wojowniczy Fikser Biura Łowców Kłów ×1 (poz. 40) (wsparcie); Wojowniczy Fikser Biura Łowców Kłów ×1 (poz. 40) (wsparcie); Dumny Fikser Biura Łowców Kłów ×1 (poz. 40) (wsparcie)
+- **Fala 1:** Zadziorny Fikser z Biura Łowców Kłów ×3 (poz. 40); Dumny Fikser z Biura Łowców Kłów ×1 (poz. 40); Zadziorny Fikser z Biura Łowców Kłów ×1 (poz. 40) (wsparcie); Dumny Fikser z Biura Łowców Kłów ×1 (poz. 40) (wsparcie); Zadziorny Fikser z Biura Łowców Kłów ×1 (poz. 40) (wsparcie); Zadziorny Fikser z Biura Łowców Kłów ×1 (poz. 40) (wsparcie); Dumny Fikser z Biura Łowców Kłów ×1 (poz. 40) (wsparcie)
 
-#### Wojowniczy Fikser Biura Łowców Kłów
+#### Zadziorny Fikser z Biura Łowców Kłów
 
 *Wystąpienia w tej części: ×12 w 2 spotkaniach (poz. 40) · też jako wsparcie.*
 
@@ -28,25 +28,25 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Opis:* jednostka
 
-##### Umiejętność: Rozbicie
+##### Umiejętność: Grzmotnięcie
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Obuch |          4 |         +6 |      1 |    1 |
 
-##### Umiejętność: Zgniot Ran
+##### Umiejętność: Miażdżenie ran
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Obuch |          4 |         +5 |      2 |    1 |
 
-##### Umiejętność: Dzikie Machanie
+##### Umiejętność: Dzikie uderzenie z góry
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Obuch |          6 |         +5 |      2 |    1 |
 
-##### Umiejętność: Zastopowanie Krwawienia
+##### Umiejętność: Tamowanie krwi
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -54,13 +54,13 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Pasywki:**
 
-- **Łowca Krwiożerców** — jeżeli cel to \<Bloodfiend> lub \<Bloodbag>, zadaje +10% obrażeń
-- **Agresywne Techniki Łowieckie** — przy trafieniu wroga Umiejętnością ataku 10% szans na nałożenie 2 Licznika [Rozdarcie]
-- **Młot na Krwiożerców** — przy użyciu Umiejętności, jeżeli cel ma 10+ [Rozdarcie], zamiast nakładać [Rozdarcie] zadaje +30% obrażeń
-- **Środki Hamujące Krwawienie** — Koniec tury: jeżeli ta jednostka ma [Krwawienie], traci 1 Licznika [Krwawienie]
-- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Łowca Krwiopijców** — jeżeli cel to \<Bloodfiend> lub \<Bloodbag>, zadaje +10% obrażeń
+- **Agresywne techniki łowieckie** — przy trafieniu wroga Umiejętnością ataku 10% szans na nałożenie 2 Licznika [Rozdarcie]
+- **Młot na Krwiopijców** — przy użyciu Umiejętności, jeżeli cel ma 10+ [Rozdarcie], zamiast nakładać [Rozdarcie] zadaje +30% obrażeń
+- **Środki hemostatyczne** — Koniec tury: jeżeli ta jednostka ma [Krwawienie], traci 1 Licznika [Krwawienie]
+- **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
-#### Dumny Fikser Biura Łowców Kłów
+#### Dumny Fikser z Biura Łowców Kłów
 
 *Wystąpienia w tej części: ×6 w 2 spotkaniach (poz. 40) · też jako wsparcie.*
 
@@ -80,25 +80,25 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Opis:* jednostka
 
-##### Umiejętność: Rozbicie
+##### Umiejętność: Grzmotnięcie
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Obuch |          4 |         +6 |      1 |    1 |
 
-##### Umiejętność: Zgniot Ran
+##### Umiejętność: Miażdżenie ran
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Obuch |          4 |         +5 |      2 |    1 |
 
-##### Umiejętność: Dzikie Machanie
+##### Umiejętność: Dzikie uderzenie z góry
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Obuch |          6 |         +5 |      2 |    1 |
 
-##### Umiejętność: Zastopowanie Krwawienia
+##### Umiejętność: Tamowanie krwi
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -106,23 +106,23 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Pasywki:**
 
-- **Łowca Krwiożerców** — jeżeli cel to \<Bloodfiend> lub \<Bloodbag>, zadaje +10% obrażeń
-- **Agresywne Techniki Łowieckie** — przy trafieniu wroga Umiejętnością ataku 10% szans na nałożenie 2 Licznika [Rozdarcie]
-- **Młot na Krwiożerców** — przy użyciu Umiejętności, jeżeli cel ma 10+ [Rozdarcie], zamiast nakładać [Rozdarcie] zadaje +30% obrażeń
-- **Środki Hamujące Krwawienie** — Koniec tury: jeżeli ta jednostka ma [Krwawienie], traci 1 Licznika [Krwawienie]
-- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Łowca Krwiopijców** — jeżeli cel to \<Bloodfiend> lub \<Bloodbag>, zadaje +10% obrażeń
+- **Agresywne techniki łowieckie** — przy trafieniu wroga Umiejętnością ataku 10% szans na nałożenie 2 Licznika [Rozdarcie]
+- **Młot na Krwiopijców** — przy użyciu Umiejętności, jeżeli cel ma 10+ [Rozdarcie], zamiast nakładać [Rozdarcie] zadaje +30% obrażeń
+- **Środki hemostatyczne** — Koniec tury: jeżeli ta jednostka ma [Krwawienie], traci 1 Licznika [Krwawienie]
+- **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 ### Etap 7-4 · O TYM, CO NAS SPOTKAŁO PO OPUSZCZENIU PIECZY CZERWONEGO SPOJRZENIA
 
-- **Fala 1:** Wojowniczy Fikser Biura Łowców Kłów ×3 (poz. 40); Dumny Fikser Biura Łowców Kłów ×1 (poz. 40); Wojowniczy Fikser Biura Łowców Kłów ×1 (poz. 40) (wsparcie); Dumny Fikser Biura Łowców Kłów ×1 (poz. 40) (wsparcie); Wojowniczy Fikser Biura Łowców Kłów ×1 (poz. 40) (wsparcie); Wojowniczy Fikser Biura Łowców Kłów ×1 (poz. 40) (wsparcie); Dumny Fikser Biura Łowców Kłów ×1 (poz. 40) (wsparcie)
+- **Fala 1:** Zadziorny Fikser z Biura Łowców Kłów ×3 (poz. 40); Dumny Fikser z Biura Łowców Kłów ×1 (poz. 40); Zadziorny Fikser z Biura Łowców Kłów ×1 (poz. 40) (wsparcie); Dumny Fikser z Biura Łowców Kłów ×1 (poz. 40) (wsparcie); Zadziorny Fikser z Biura Łowców Kłów ×1 (poz. 40) (wsparcie); Zadziorny Fikser z Biura Łowców Kłów ×1 (poz. 40) (wsparcie); Dumny Fikser z Biura Łowców Kłów ×1 (poz. 40) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Wojowniczy Fikser Biura Łowców Kłów, Dumny Fikser Biura Łowców Kłów.*
+*Opis przy wcześniejszym spotkaniu: Zadziorny Fikser z Biura Łowców Kłów, Dumny Fikser z Biura Łowców Kłów.*
 
 ### Etap 7-6 · O STRASZLIWYM POJEDYNKU, KTÓRY CINQ Z NASZĄ FIKSERKĄ STOCZYŁO
 
-- **Fala 1:** Camille z Zachodniej Sekcji 3 Stowarzyszenia Cinq ×1 (poz. 45)
+- **Fala 1:** Camille z Sekcji 3 Cinq Zachód ×1 (poz. 45)
 
-#### Camille z Zachodniej Sekcji 3 Stowarzyszenia Cinq
+#### Camille z Sekcji 3 Cinq Zachód
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 45).*
 
@@ -142,7 +142,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                               |
 | ----------------- | --------------------------------------------------------------------- |
@@ -178,7 +178,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Kłucie |          4 |         +4 |      4 |    1 |
 
-##### Umiejętność: Paryzacja
+##### Umiejętność: Odparowanie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -192,9 +192,9 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 ### Etap 7-9 · W KTÓRYM ROZSTRZYGA SIĘ SPOSÓB PRZEPROWADZENIA WYPRAWY DZIELNYCH FIKSERÓW
 
-- **Fala 1:** Elegancki Worek Krwi ×3 (poz. 41); Przystrojony Worek Krwi ×1 (poz. 41); Elegancki Worek Krwi ×1 (poz. 41) (wsparcie); Elegancki Worek Krwi ×1 (poz. 41) (wsparcie); Elegancki Worek Krwi ×1 (poz. 41) (wsparcie); Przystrojony Worek Krwi ×1 (poz. 41) (wsparcie)
+- **Fala 1:** Wystrojony Bukłak Krwi ×3 (poz. 41); Przyozdobiony Bukłak Krwi ×1 (poz. 41); Wystrojony Bukłak Krwi ×1 (poz. 41) (wsparcie); Wystrojony Bukłak Krwi ×1 (poz. 41) (wsparcie); Wystrojony Bukłak Krwi ×1 (poz. 41) (wsparcie); Przyozdobiony Bukłak Krwi ×1 (poz. 41) (wsparcie)
 
-#### Elegancki Worek Krwi
+#### Wystrojony Bukłak Krwi
 
 *Wystąpienia w tej części: ×30 w 9 spotkaniach (poz. 41, 42, 43, 44, 45, 46, 47) · też jako wsparcie.*
 
@@ -214,19 +214,19 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Opis:* jednostka
 
-##### Umiejętność: Dźgnięcie z Twardej Krwi
+##### Umiejętność: Pchnięcie Twardej Krwi
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Kłucie |          4 |         +7 |      1 |    1 |
 
-##### Umiejętność: Cięcie z Twardej Krwi
+##### Umiejętność: Cięcie Twardej Krwi
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Cięcie |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Wzmocnione Cięcie z Twardej Krwi
+##### Umiejętność: Wzmocnione cięcie Twardej Krwi
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -240,16 +240,16 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Pasywki:**
 
-- **Wysysanie Krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Twardnienie Krwi** — po zakończeniu Ataku: jeżeli cel ma 8+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
-- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
+- **Wysysanie krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
+- **Krzepnięcie krwi** — po zakończeniu Ataku: jeżeli cel ma 8+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
+- **Pragnienie krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Zakrwawione Ostrza Nożyc** — przy 1+ [Zakrwawione Ostrza Nożyc], ostrza nożyc są wzmocnione.
-- **Worek Krwi** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
+- **Krwawe ostrza nożyc** — przy 1+ [Zakrwawione Ostrza Nożyc], ostrza nożyc są wzmocnione.
+- **Bukłak Krwi** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
 zyskuje 1 [Skrzepnięta Krew] za każdym razem, gdy traci 20% HP.
 jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy śmierci zwiększa [Krwawa Uczta] o 30
 
-#### Przystrojony Worek Krwi
+#### Przyozdobiony Bukłak Krwi
 
 *Wystąpienia w tej części: ×24 w 9 spotkaniach (poz. 41, 42, 43, 44, 45, 46, 47) · też jako wsparcie.*
 
@@ -269,19 +269,19 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 *Opis:* jednostka
 
-##### Umiejętność: Klin z Twardej Krwi
+##### Umiejętność: Klin Twardej Krwi
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Kłucie |          4 |         +7 |      1 |    1 |
 
-##### Umiejętność: Rąbnięcie z Twardej Krwi
+##### Umiejętność: Rozpłatanie Twardej Krwi
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Cięcie |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Wzmocnione Rąbnięcie z Twardej Krwi
+##### Umiejętność: Wzmocnione rozpłatanie Twardej Krwi
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -295,22 +295,22 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 **Pasywki:**
 
-- **Wysysanie Krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Twardnienie Krwi** — po zakończeniu Ataku: jeżeli cel ma 8+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
-- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
+- **Wysysanie krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
+- **Krzepnięcie krwi** — po zakończeniu Ataku: jeżeli cel ma 8+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
+- **Pragnienie krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Zakrwawione Ostrza Nożyc** — przy 1+ [Zakrwawione Ostrza Nożyc], ostrza nożyc są wzmocnione.
-- **Worek Krwi** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
+- **Krwawe ostrza nożyc** — przy 1+ [Zakrwawione Ostrza Nożyc], ostrza nożyc są wzmocnione.
+- **Bukłak Krwi** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
 zyskuje 1 [Skrzepnięta Krew] za każdym razem, gdy traci 20% HP.
 jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy śmierci zwiększa [Krwawa Uczta] o 30
 
 ### Etap 7-10 · O NIEBEZPIECZEŃSTWACH W LA MANCHALANDZIE I SPOTKANIU Z KRWIOŻERCAMI
 
-- **Fala 1:** Elegancki Worek Krwi ×2 (poz. 42); Przystrojony Worek Krwi ×2 (poz. 42); Elegancki Worek Krwi ×1 (poz. 42) (wsparcie); Elegancki Worek Krwi ×1 (poz. 42) (wsparcie); Przystrojony Worek Krwi ×1 (poz. 42) (wsparcie); Obłąkany Krwiożerca Modniś ×1 (poz. 60) (wsparcie)
+- **Fala 1:** Wystrojony Bukłak Krwi ×2 (poz. 42); Przyozdobiony Bukłak Krwi ×2 (poz. 42); Wystrojony Bukłak Krwi ×1 (poz. 42) (wsparcie); Wystrojony Bukłak Krwi ×1 (poz. 42) (wsparcie); Przyozdobiony Bukłak Krwi ×1 (poz. 42) (wsparcie); Oszalały Krwiopijca Elegant ×1 (poz. 60) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Elegancki Worek Krwi, Przystrojony Worek Krwi.*
+*Opis przy wcześniejszym spotkaniu: Wystrojony Bukłak Krwi, Przyozdobiony Bukłak Krwi.*
 
-#### Obłąkany Krwiożerca Modniś
+#### Oszalały Krwiopijca Elegant
 
 *Wystąpienia w tej części: ×25 w 8 spotkaniach (poz. 60) · też jako wsparcie.*
 
@@ -330,25 +330,25 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 *Opis:* jednostka
 
-##### Umiejętność: Festiwal, Festiwal!
+##### Umiejętność: Festyn, festyn!
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Przebiorę Cię
+##### Umiejętność: Przebierzemy cię
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          7 |         +5 |      1 |    1 |
 
-##### Umiejętność: Mamy dla Was Event!
+##### Umiejętność: Jeszcze jedna atrakcja!
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Kłucie |          6 |         +5 |      2 |    1 |
 
-##### Umiejętność: Nie Pędź Mnie
+##### Umiejętność: Nie poganiaj mnie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -362,24 +362,24 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 **Pasywki:**
 
-- **Wygłodniały i Zwiędnięty** — Początek walki: zyskuje [Zwiędnięcie]
-- **Wysysanie Krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 20% zadanych obrażeń
-- **Twardnienie Krwi** — po zakończeniu Ataku: jeżeli cel ma 5+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
-- **Pragnienie Krwi** — - priorytet: cele z [Krwawienie]
+- **Głód i zgrzybiałość** — Początek walki: zyskuje [Zwiędnięcie]
+- **Wysysanie krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 20% zadanych obrażeń
+- **Krzepnięcie krwi** — po zakończeniu Ataku: jeżeli cel ma 5+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
+- **Pragnienie krwi** — - priorytet: cele z [Krwawienie]
 - Koniec tury: jeżeli nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 Wzrost Poziomu Ataku w następnej turze
 - Koniec tury: jeżeli zadała obrażenia w tej turze, przywraca 5 SP
-- **Krwawa Uczta** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa Uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki.
+- **Krwawa uczta** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa Uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki.
 gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole bitwy wynurza się na powierzchnię.
-- **Zakrwawione Ostrza Nożyc** — przy 2+ [Zakrwawione Ostrza Nożyc], ostrza nożyc są wzmocnione.
-- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Krwawe ostrza nożyc** — przy 2+ [Zakrwawione Ostrza Nożyc], ostrza nożyc są wzmocnione.
+- **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 ### Etap 7-11 · O BITWIE, KTÓRA STAŁA SIĘ UDZIAŁEM LIMBUS COMPANY I DON QUIXOTE
 
-- **Fala 1:** Elegancki Worek Krwi ×2 (poz. 43); Przystrojony Worek Krwi ×1 (poz. 43); Obłąkany Krwiożerca Modniś ×1 (poz. 60); Elegancki Worek Krwi ×1 (poz. 43) (wsparcie); Przystrojony Worek Krwi ×1 (poz. 43) (wsparcie); Obłąkany Krwiożerca Modniś ×1 (poz. 60) (wsparcie); Obłąkany Krwiożerca Modniś ×1 (poz. 60) (wsparcie); Szalony Krwiożerca Modniś ×1 (poz. 60) (wsparcie)
+- **Fala 1:** Wystrojony Bukłak Krwi ×2 (poz. 43); Przyozdobiony Bukłak Krwi ×1 (poz. 43); Oszalały Krwiopijca Elegant ×1 (poz. 60); Wystrojony Bukłak Krwi ×1 (poz. 43) (wsparcie); Przyozdobiony Bukłak Krwi ×1 (poz. 43) (wsparcie); Oszalały Krwiopijca Elegant ×1 (poz. 60) (wsparcie); Oszalały Krwiopijca Elegant ×1 (poz. 60) (wsparcie); Obłąkany Krwiopijca Elegant ×1 (poz. 60) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Elegancki Worek Krwi, Przystrojony Worek Krwi, Obłąkany Krwiożerca Modniś.*
+*Opis przy wcześniejszym spotkaniu: Wystrojony Bukłak Krwi, Przyozdobiony Bukłak Krwi, Oszalały Krwiopijca Elegant.*
 
-#### Szalony Krwiożerca Modniś
+#### Obłąkany Krwiopijca Elegant
 
 *Wystąpienia w tej części: ×16 w 7 spotkaniach (poz. 60) · też jako wsparcie.*
 
@@ -399,25 +399,25 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 *Opis:* jednostka
 
-##### Umiejętność: Więcej, Przybywajcie!
+##### Umiejętność: Więcej, przychodźcie!
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          2 |         +5 |      2 |    1 |
 
-##### Umiejętność: Zjem Jeszcze Trochę
+##### Umiejętność: Zjem jeszcze trochę
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          6 |         +8 |      1 |    1 |
 
-##### Umiejętność: Raj w Ustach!
+##### Umiejętność: Smak będzie niebiański!
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Kłucie |          6 |         +5 |      2 |    1 |
 
-##### Umiejętność: Z Ciebie Szczurzy Zwynd!
+##### Umiejętność: Wyglądasz jak szczur!
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -431,40 +431,40 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 **Pasywki:**
 
-- **Wygłodniały i Zwiędnięty** — Początek walki: zyskuje [Zwiędnięcie]
-- **Wysysanie Krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 20% zadanych obrażeń
-- **Twardnienie Krwi** — po zakończeniu Ataku: jeżeli cel ma 5+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
-- **Pragnienie Krwi** — - priorytet: cele z [Krwawienie]
+- **Głód i zgrzybiałość** — Początek walki: zyskuje [Zwiędnięcie]
+- **Wysysanie krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 20% zadanych obrażeń
+- **Krzepnięcie krwi** — po zakończeniu Ataku: jeżeli cel ma 5+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
+- **Pragnienie krwi** — - priorytet: cele z [Krwawienie]
 - Koniec tury: jeżeli nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 Wzrost Poziomu Ataku w następnej turze
 - Koniec tury: jeżeli zadała obrażenia w tej turze, przywraca 5 SP
-- **Krwawa Uczta** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa Uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki.
+- **Krwawa uczta** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa Uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki.
 gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole bitwy wynurza się na powierzchnię.
-- **Zakrwawione Ostrza Nożyc** — przy 2+ [Zakrwawione Ostrza Nożyc], ostrza nożyc są wzmocnione.
-- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Krwawe ostrza nożyc** — przy 2+ [Zakrwawione Ostrza Nożyc], ostrza nożyc są wzmocnione.
+- **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 ### Etap 7-12 · O OPOWIEŚCI, KTÓREJ POLEGLI KRWIOŻERCY MIMO STARAŃ DOKOŃCZYĆ NIE ZDOŁALI
 
-- **Fala 1:** Elegancki Worek Krwi ×1 (poz. 44); Przystrojony Worek Krwi ×2 (poz. 44); Szalony Krwiożerca Modniś ×1 (poz. 60); Przystrojony Worek Krwi ×1 (poz. 44) (wsparcie); Przystrojony Worek Krwi ×1 (poz. 44) (wsparcie); Obłąkany Krwiożerca Modniś ×1 (poz. 60) (wsparcie); Obłąkany Krwiożerca Modniś ×1 (poz. 60) (wsparcie); Szalony Krwiożerca Modniś ×1 (poz. 60) (wsparcie)
+- **Fala 1:** Wystrojony Bukłak Krwi ×1 (poz. 44); Przyozdobiony Bukłak Krwi ×2 (poz. 44); Obłąkany Krwiopijca Elegant ×1 (poz. 60); Przyozdobiony Bukłak Krwi ×1 (poz. 44) (wsparcie); Przyozdobiony Bukłak Krwi ×1 (poz. 44) (wsparcie); Oszalały Krwiopijca Elegant ×1 (poz. 60) (wsparcie); Oszalały Krwiopijca Elegant ×1 (poz. 60) (wsparcie); Obłąkany Krwiopijca Elegant ×1 (poz. 60) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Elegancki Worek Krwi, Przystrojony Worek Krwi, Szalony Krwiożerca Modniś, Obłąkany Krwiożerca Modniś.*
+*Opis przy wcześniejszym spotkaniu: Wystrojony Bukłak Krwi, Przyozdobiony Bukłak Krwi, Obłąkany Krwiopijca Elegant, Oszalały Krwiopijca Elegant.*
 
 ### Etap 7-13 · W KTÓRYM TRWAJĄ DALEJ NARRACJA ATRAKCJI ORAZ ZAGADKI
 
-- **Fala 1:** Elegancki Worek Krwi ×2 (poz. 45); Przystrojony Worek Krwi ×2 (poz. 45); Obłąkany Krwiożerca Modniś ×2 (poz. 60); Elegancki Worek Krwi ×1 (poz. 45) (wsparcie); Przystrojony Worek Krwi ×1 (poz. 45) (wsparcie); Obłąkany Krwiożerca Modniś ×1 (poz. 60) (wsparcie); Szalony Krwiożerca Modniś ×1 (poz. 60) (wsparcie); Przystrojony Worek Krwi ×1 (poz. 45) (wsparcie); Elegancki Worek Krwi ×1 (poz. 45) (wsparcie); Obłąkany Krwiożerca Modniś ×1 (poz. 60) (wsparcie); Szalony Krwiożerca Modniś ×1 (poz. 60) (wsparcie)
+- **Fala 1:** Wystrojony Bukłak Krwi ×2 (poz. 45); Przyozdobiony Bukłak Krwi ×2 (poz. 45); Oszalały Krwiopijca Elegant ×2 (poz. 60); Wystrojony Bukłak Krwi ×1 (poz. 45) (wsparcie); Przyozdobiony Bukłak Krwi ×1 (poz. 45) (wsparcie); Oszalały Krwiopijca Elegant ×1 (poz. 60) (wsparcie); Obłąkany Krwiopijca Elegant ×1 (poz. 60) (wsparcie); Przyozdobiony Bukłak Krwi ×1 (poz. 45) (wsparcie); Wystrojony Bukłak Krwi ×1 (poz. 45) (wsparcie); Oszalały Krwiopijca Elegant ×1 (poz. 60) (wsparcie); Obłąkany Krwiopijca Elegant ×1 (poz. 60) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Elegancki Worek Krwi, Przystrojony Worek Krwi, Obłąkany Krwiożerca Modniś, Szalony Krwiożerca Modniś.*
+*Opis przy wcześniejszym spotkaniu: Wystrojony Bukłak Krwi, Przyozdobiony Bukłak Krwi, Oszalały Krwiopijca Elegant, Obłąkany Krwiopijca Elegant.*
 
 ### Etap 7-14 · W KTÓRYM MOWA O NIESPODZIEWANYCH FAKTACH DOTYCZĄCYCH KRWIOŻERCÓW
 
-- **Fala 1:** Elegancki Worek Krwi ×2 (poz. 46); Przystrojony Worek Krwi ×1 (poz. 46); Obłąkany Krwiożerca Modniś ×3 (poz. 60); Elegancki Worek Krwi ×1 (poz. 46) (wsparcie); Przystrojony Worek Krwi ×1 (poz. 46) (wsparcie); Obłąkany Krwiożerca Modniś ×1 (poz. 60) (wsparcie); Przystrojony Worek Krwi ×1 (poz. 46) (wsparcie); Elegancki Worek Krwi ×1 (poz. 46) (wsparcie); Obłąkany Krwiożerca Modniś ×1 (poz. 60) (wsparcie); Szalony Krwiożerca Modniś ×1 (poz. 60) (wsparcie)
+- **Fala 1:** Wystrojony Bukłak Krwi ×2 (poz. 46); Przyozdobiony Bukłak Krwi ×1 (poz. 46); Oszalały Krwiopijca Elegant ×3 (poz. 60); Wystrojony Bukłak Krwi ×1 (poz. 46) (wsparcie); Przyozdobiony Bukłak Krwi ×1 (poz. 46) (wsparcie); Oszalały Krwiopijca Elegant ×1 (poz. 60) (wsparcie); Przyozdobiony Bukłak Krwi ×1 (poz. 46) (wsparcie); Wystrojony Bukłak Krwi ×1 (poz. 46) (wsparcie); Oszalały Krwiopijca Elegant ×1 (poz. 60) (wsparcie); Obłąkany Krwiopijca Elegant ×1 (poz. 60) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Elegancki Worek Krwi, Przystrojony Worek Krwi, Obłąkany Krwiożerca Modniś, Szalony Krwiożerca Modniś.*
+*Opis przy wcześniejszym spotkaniu: Wystrojony Bukłak Krwi, Przyozdobiony Bukłak Krwi, Oszalały Krwiopijca Elegant, Obłąkany Krwiopijca Elegant.*
 
 ### Etap 7-15 · W KTÓRYM GRZESZNICY DZIELĄ SIĘ WRAŻENIAMI Z LA MANCHALANDU
 
-- **Fala 1:** Elegancki Worek Krwi ×2 (poz. 47); Obłąkany Krwiożerca Modniś ×2 (poz. 60); Szalony Krwiożerca Modniś ×2 (poz. 60); Elegancki Worek Krwi ×1 (poz. 47) (wsparcie); Obłąkany Krwiożerca Modniś ×1 (poz. 60) (wsparcie); Szalony Krwiożerca Modniś ×1 (poz. 60) (wsparcie); Elegancki Worek Krwi ×1 (poz. 47) (wsparcie); Przystrojony Worek Krwi ×1 (poz. 47) (wsparcie); Przystrojony Worek Krwi ×1 (poz. 47) (wsparcie); Obłąkany Krwiożerca Modniś ×1 (poz. 60) (wsparcie); Szalony Krwiożerca Modniś ×1 (poz. 60) (wsparcie); Obłąkany Krwiożerca Modniś ×1 (poz. 60) (wsparcie); Szalony Krwiożerca Modniś ×1 (poz. 60) (wsparcie)
+- **Fala 1:** Wystrojony Bukłak Krwi ×2 (poz. 47); Oszalały Krwiopijca Elegant ×2 (poz. 60); Obłąkany Krwiopijca Elegant ×2 (poz. 60); Wystrojony Bukłak Krwi ×1 (poz. 47) (wsparcie); Oszalały Krwiopijca Elegant ×1 (poz. 60) (wsparcie); Obłąkany Krwiopijca Elegant ×1 (poz. 60) (wsparcie); Wystrojony Bukłak Krwi ×1 (poz. 47) (wsparcie); Przyozdobiony Bukłak Krwi ×1 (poz. 47) (wsparcie); Przyozdobiony Bukłak Krwi ×1 (poz. 47) (wsparcie); Oszalały Krwiopijca Elegant ×1 (poz. 60) (wsparcie); Obłąkany Krwiopijca Elegant ×1 (poz. 60) (wsparcie); Oszalały Krwiopijca Elegant ×1 (poz. 60) (wsparcie); Obłąkany Krwiopijca Elegant ×1 (poz. 60) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Elegancki Worek Krwi, Obłąkany Krwiożerca Modniś, Szalony Krwiożerca Modniś, Przystrojony Worek Krwi.*
+*Opis przy wcześniejszym spotkaniu: Wystrojony Bukłak Krwi, Oszalały Krwiopijca Elegant, Obłąkany Krwiopijca Elegant, Przyozdobiony Bukłak Krwi.*
 
 ### Etap 7-16 · O CZYNACH TEJ, KTÓRĄ FIKSERKA DON QUIXOTE ZA TOWARZYSZKĘ UWAŻAŁA
 
@@ -490,7 +490,7 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                                                                              |
 | ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
@@ -502,49 +502,49 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 *Opis:* Część
 
-##### Umiejętność: Poszatkuję Cię Pięknie!
+##### Umiejętność: Ładnie cię wytnę!
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Cięcie |          5 |         +6 |      1 |    1 |
 
-##### Umiejętność: Jeszcze Ostrościej
+##### Umiejętność: Jeszcze ostrzej
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Cięcie |          6 |         +4 |      2 |    1 |
 
-##### Umiejętność: CIACH!!
+##### Umiejętność: Ciach!!
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          4 |         +4 |      3 |    1 |
 
-##### Umiejętność: Ciebie Też Poszatkuję!
+##### Umiejętność: Ciebie też wytnę!
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Cięcie |          4 |         +7 |      2 |    1 |
 
-##### Umiejętność: Teraz Twoja Kolej
+##### Umiejętność: Teraz twoja kolej
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          6 |         +4 |      2 |    1 |
 
-##### Umiejętność: Poszatkuję Was Wspólnie!
+##### Umiejętność: Wytnę was razem!
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          3 |         +5 |      4 |    1 |
 
-##### Umiejętność: To Niewypada!
+##### Umiejętność: Co za brak manier!
 
 | Poz. | Grzech   | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | -------------- | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | obrona: kontra |          5 |         +8 |      1 |    1 |
 
-##### Umiejętność: Brzydkie Rzeczy Mi Niepotrzebne!!
+##### Umiejętność: Nie potrzebuję brzydkich rzeczy!!
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -552,23 +552,23 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 **Pasywki:**
 
-- **Wygłodniały i Zwiędnięty** — Początek walki: zyskuje [Zwiędnięcie]
-- **Ciebie Wytnę Pierwszego!** — priorytet: [Cel Szycia].
-- **Nie Potrzebuję Brzydkich Rzeczy!!** — jeżeli istnieją wrogowie z HP równym 30% lub mniej, używa Umiejętności „Nie Potrzebuję Brzydkich Rzeczy!!”.
-- **Krew... Krew... Krew...!** — Koniec tury: jeżeli jest w Panice, na początku następnej tury dochodzi do siebie z Paniki, a SP wraca do 0.
+- **Głód i zgrzybiałość** — Początek walki: zyskuje [Zwiędnięcie]
+- **Ciebie wytnę pierwszego!** — priorytet: [Cel Szycia].
+- **Nie potrzebuję brzydkich rzeczy!!** — jeżeli istnieją wrogowie z HP równym 30% lub mniej, używa Umiejętności „Nie Potrzebuję Brzydkich Rzeczy!!”.
+- **Krew… krew… krew…!** — Koniec tury: jeżeli jest w Panice, na początku następnej tury dochodzi do siebie z Paniki, a SP wraca do 0.
 przy dochodzeniu do siebie z Paniki:
 - zużywa 30 [Krwawa Uczta], by zyskać 2 [Wzrost Mocy Ataku] i 1 [Zakrwawione Ostrza Nożyc] w następnej turze, oraz przywraca 20 SP.
 - jeżeli nie udało się zużyć [Krwawa Uczta], zyskuje 30 [Krwawienie], natychmiast uruchamia obrażenia od [Krwawienie], po czym traci 3 Licznika [Krwawienie]. Następnie w następnej turze zyskuje 2 [Wzrost Mocy Ataku], 2 [Wzrost Obrażeń] i przywraca 20 SP.
-- **To Jeszcze Nie Koniec** — przybiera nowy wzorzec przy 40% Maks. HP tej jednostki
+- **To jeszcze nie koniec** — przybiera nowy wzorzec przy 40% Maks. HP tej jednostki
 po zmianie wzorca zyskuje co turę 10 [Krwawienie] i 2 [Zakrwawione Ostrza Nożyc].
-- **Krwawa Uczta** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa Uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki.
+- **Krwawa uczta** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa Uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki.
 gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole bitwy wypływa na powierzchnię.
 
 ### Etap 7-17 · W KTÓRYM CIĄGNĄ SIĘ LICZNE DAWNE PRZYGODY DON QUIXOTE
 
-- **Fala 1:** Nicponiowaty Bandyta ×6 (poz. 44); Nicponiowaty Bandyta ×1 (poz. 44) (wsparcie); Nicponiowaty Bandyta ×1 (poz. 44) (wsparcie); Nicponiowaty Bandyta ×1 (poz. 44) (wsparcie); Nicponiowaty Bandyta ×1 (poz. 44) (wsparcie); Nicponiowaty Bandyta ×1 (poz. 44) (wsparcie); Nicponiowaty Bandyta ×1 (poz. 44) (wsparcie)
+- **Fala 1:** Niecny Zbój ×6 (poz. 44); Niecny Zbój ×1 (poz. 44) (wsparcie); Niecny Zbój ×1 (poz. 44) (wsparcie); Niecny Zbój ×1 (poz. 44) (wsparcie); Niecny Zbój ×1 (poz. 44) (wsparcie); Niecny Zbój ×1 (poz. 44) (wsparcie); Niecny Zbój ×1 (poz. 44) (wsparcie)
 
-#### Nicponiowaty Bandyta
+#### Niecny Zbój
 
 *Wystąpienia w tej części: ×12 w 1 spotkaniu (poz. 44) · też jako wsparcie.*
 
@@ -584,13 +584,13 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 *Opis:* jednostka
 
-##### Umiejętność: Czysty Chuliganizm
+##### Umiejętność: Zwykłe łajdactwo
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Cięcie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Prześladowanie
+##### Umiejętność: Gnębienie
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -598,15 +598,15 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 **Pasywki:**
 
-- **Znak Słabeusza** — wygrana w Starciu: nakłada debuff [Słabeusz] na cel
-- **Nikczemne Łotry** — uwielbia znęcać się nad słabszymi
-- **Łobuzy** — Moc Starcia +1 przy atakowaniu wroga z debuffem [Słabeusz]
+- **Piętno słabeusza** — wygrana w Starciu: nakłada debuff [Słabeusz] na cel
+- **Banda nikczemników** — uwielbia znęcać się nad słabszymi
+- **Podłość** — Moc Starcia +1 przy atakowaniu wroga z debuffem [Słabeusz]
 
 ### Etap 7-18 · O WYPRAWIE PO HEŁM MAMBRINA ORAZ ROZDANYCH ROLACH
 
-- **Fala 1:** Straszliwy Niedźwiedź ×1 (poz. 46)
+- **Fala 1:** Wielki, Straszny Niedźwiedź ×1 (poz. 46)
 
-#### Straszliwy Niedźwiedź
+#### Wielki, Straszny Niedźwiedź
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 46).*
 
@@ -622,31 +622,31 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 *Opis:* jednostka
 
-##### Umiejętność: „Grrr…”
+##### Umiejętność: “Grrr…”
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Obuch |          4 |         +6 |      1 |    1 |
 
-##### Umiejętność: „Krrr…”
+##### Umiejętność: “Wrrr…”
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Cięcie |          4 |         +6 |      2 |    1 |
 
-##### Umiejętność: Słuchaj, ty łobuzie. To— „Wrrrr.”
+##### Umiejętność: Nie, znaczy… “Grrr”
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Cięcie |          4 |         +4 |      3 |    1 |
 
-##### Umiejętność: ...
+##### Umiejętność: …
 
 | Poz. | Grzech   | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | obrona: blok |         10 |         +4 |      1 |    1 |
 
-##### Umiejętność: Hej, mam to dalej robić?
+##### Umiejętność: Ej, muszę to dalej robić?
 
 | Poz. | Grzech   | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -654,17 +654,17 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 **Pasywki:**
 
-- **Starcie o Umiarkowanej Trudności** — zadaje +15% obrażeń
-- **Niedźwiedź Ludojad** — zadaje +25% obrażeń celom z 50% HP lub mniej
-- **Wielki i Straszny** — podczas Starcia przeciwnik czasem traci 1 SP — może
+- **Niebanalna walka** — zadaje +15% obrażeń
+- **Niedźwiedź ludojad** — zadaje +25% obrażeń celom z 50% HP lub mniej
+- **Straszliwość** — podczas Starcia przeciwnik czasem traci 1 SP — może
 
 ## Część: Canto VII · część 2 (`a1c7p2`)
 
 ### Etap 7-21 · O PRZYGODZIE GRZESZNIKÓW W PRZYBYTKU „NAWIEDZONA KRWAWA MARY”, CO DO KTÓREGO NIE WIADOMO, CZY JEST DOMEM DUCHÓW, CZY SIEDLISKIEM KRWIOŻERCÓW
 
-- **Fala 1:** Upiorny Worek Krwi ×3 (poz. 44); Upiorny Worek Krwi ×1 (poz. 44); Upiorny Worek Krwi ×1 (poz. 44) (wsparcie); Upiorny Worek Krwi ×1 (poz. 44) (wsparcie); Krwiożerca „Duch” Nieudanej Pokuty ×1 (poz. 60) (wsparcie); Upiorny Worek Krwi ×1 (poz. 44) (wsparcie); Upiorny Worek Krwi ×1 (poz. 44) (wsparcie)
+- **Fala 1:** Upiorny Bukłak Krwi ×3 (poz. 44); Upiorny Bukłak Krwi ×1 (poz. 44); Upiorny Bukłak Krwi ×1 (poz. 44) (wsparcie); Upiorny Bukłak Krwi ×1 (poz. 44) (wsparcie); Krwiopijca “Duch” Bez Skruchy ×1 (poz. 60) (wsparcie); Upiorny Bukłak Krwi ×1 (poz. 44) (wsparcie); Upiorny Bukłak Krwi ×1 (poz. 44) (wsparcie)
 
-#### Upiorny Worek Krwi
+#### Upiorny Bukłak Krwi
 
 *Wystąpienia w tej części: ×30 w 6 spotkaniach (poz. 44, 45, 46, 47) · też jako wsparcie.*
 
@@ -684,13 +684,13 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 *Opis:* jednostka
 
-##### Umiejętność: Smagnięcie z Twardej Krwi
+##### Umiejętność: Smagnięcie Twardej Krwi
 
 | Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Obuch |          4 |         +7 |      1 |    1 |
 
-##### Umiejętność: Wymach z Twardej Krwi
+##### Umiejętność: Zamach Twardej Krwi
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
@@ -704,15 +704,15 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 **Pasywki:**
 
-- **Wysysanie Krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Twardnienie Krwi** — po zakończeniu Ataku: jeżeli cel ma 8+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
-- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
+- **Wysysanie krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
+- **Krzepnięcie krwi** — po zakończeniu Ataku: jeżeli cel ma 8+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
+- **Pragnienie krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Worek Krwi** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
+- **Bukłak Krwi** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
 zyskuje 1 [Skrzepnięta Krew] za każdym razem, gdy traci 20% HP.
 jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy śmierci zwiększa [Krwawa Uczta] o 30
 
-#### Krwiożerca „Duch” Nieudanej Pokuty
+#### Krwiopijca “Duch” Bez Skruchy
 
 *Wystąpienia w tej części: ×20 w 5 spotkaniach (poz. 60) · też jako wsparcie.*
 
@@ -732,19 +732,19 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 *Opis:* jednostka
 
-##### Umiejętność: Proszę odpowiedzieć na ankietę.
+##### Umiejętność: Proszę odpowiedzieć na pytania.
 
 | Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Obuch |          4 |         +3 |      2 |    1 |
 
-##### Umiejętność: Nie! Nie Przerywaj Mi!
+##### Umiejętność: Proszę mi nie przerywać!
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Obuch |          6 |         +7 |      1 |    1 |
 
-##### Umiejętność: Zblakła Cierpliwość
+##### Umiejętność: Wyblakła cierpliwość
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
@@ -758,33 +758,33 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 **Pasywki:**
 
-- **Wygłodniały i Zwiędnięty** — Początek walki: zyskuje [Zwiędnięcie]
-- **Wysysanie Krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Twardnienie Krwi** — po zakończeniu Ataku: jeżeli cel ma 5+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
-- **Pragnienie Krwi** — - priorytet: cele z [Krwawienie]
+- **Głód i zgrzybiałość** — Początek walki: zyskuje [Zwiędnięcie]
+- **Wysysanie krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
+- **Krzepnięcie krwi** — po zakończeniu Ataku: jeżeli cel ma 5+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
+- **Pragnienie krwi** — - priorytet: cele z [Krwawienie]
 - Koniec tury: jeżeli nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 Wzrost Poziomu Ataku w następnej turze
 - Koniec tury: jeżeli zadała obrażenia w tej turze, przywraca 5 SP
-- **Krwawa Uczta** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa Uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki.
+- **Krwawa uczta** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa Uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki.
 gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole bitwy wynurza się na powierzchnię.
-- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 ### Etap 7-22 · O UKRYTYCH KRWIOŻERCACH ORAZ FIKSERACH, KTÓRZY PRZESZLI TĘDY PIERWSI
 
-- **Fala 1:** Upiorny Worek Krwi ×3 (poz. 45); Upiorny Worek Krwi ×1 (poz. 45); Upiorny Worek Krwi ×1 (poz. 45) (wsparcie); Krwiożerca „Duch” Nieudanej Pokuty ×1 (poz. 60) (wsparcie); Krwiożerca „Duch” Nieudanej Pokuty ×1 (poz. 60) (wsparcie); Krwiożerca „Duch” Nieudanej Pokuty ×1 (poz. 60) (wsparcie); Krwiożerca „Duch” Nieudanej Pokuty ×1 (poz. 60) (wsparcie)
+- **Fala 1:** Upiorny Bukłak Krwi ×3 (poz. 45); Upiorny Bukłak Krwi ×1 (poz. 45); Upiorny Bukłak Krwi ×1 (poz. 45) (wsparcie); Krwiopijca “Duch” Bez Skruchy ×1 (poz. 60) (wsparcie); Krwiopijca “Duch” Bez Skruchy ×1 (poz. 60) (wsparcie); Krwiopijca “Duch” Bez Skruchy ×1 (poz. 60) (wsparcie); Krwiopijca “Duch” Bez Skruchy ×1 (poz. 60) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Upiorny Worek Krwi, Krwiożerca „Duch” Nieudanej Pokuty.*
+*Opis przy wcześniejszym spotkaniu: Upiorny Bukłak Krwi, Krwiopijca “Duch” Bez Skruchy.*
 
 ### Etap 7-23 · W KTÓRYM OPOWIEDZIANA ZOSTAJE HISTORIA „SAMOTNY KRÓL I NIEGDYŚ SZCZĘŚLIWA RODZINA”
 
-- **Fala 1:** Upiorny Worek Krwi ×2 (poz. 46); Upiorny Worek Krwi ×1 (poz. 46); Krwiożerca „Duch” Nieudanej Pokuty ×1 (poz. 60); Upiorny Worek Krwi ×1 (poz. 46) (wsparcie); Upiorny Worek Krwi ×1 (poz. 46) (wsparcie); Krwiożerca „Duch” Nieudanej Pokuty ×1 (poz. 60) (wsparcie); Krwiożerca „Duch” Nieudanej Pokuty ×1 (poz. 60) (wsparcie); Krwiożerca „Duch” Nieudanej Pokuty ×1 (poz. 60) (wsparcie)
+- **Fala 1:** Upiorny Bukłak Krwi ×2 (poz. 46); Upiorny Bukłak Krwi ×1 (poz. 46); Krwiopijca “Duch” Bez Skruchy ×1 (poz. 60); Upiorny Bukłak Krwi ×1 (poz. 46) (wsparcie); Upiorny Bukłak Krwi ×1 (poz. 46) (wsparcie); Krwiopijca “Duch” Bez Skruchy ×1 (poz. 60) (wsparcie); Krwiopijca “Duch” Bez Skruchy ×1 (poz. 60) (wsparcie); Krwiopijca “Duch” Bez Skruchy ×1 (poz. 60) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Upiorny Worek Krwi, Krwiożerca „Duch” Nieudanej Pokuty.*
+*Opis przy wcześniejszym spotkaniu: Upiorny Bukłak Krwi, Krwiopijca “Duch” Bez Skruchy.*
 
 ### Etap 7-24 · O KAJĄCYCH SIĘ KRWIOŻERCACH I OSOBLIWEJ ANKIECIE
 
-- **Fala 1:** Upiorny Worek Krwi ×1 (poz. 47); Upiorny Worek Krwi ×1 (poz. 47); Krwiożerca „Duch” Nieudanej Pokuty ×1 (poz. 60); Krwiożerca „Duch” Nieudanej Pokuty ×2 (poz. 60); Upiorny Worek Krwi ×1 (poz. 47) (wsparcie); Upiorny Worek Krwi ×1 (poz. 47) (wsparcie); Krwiożerca „Duch” Nieudanej Pokuty ×1 (poz. 60) (wsparcie); Krwiożerca „Duch” Nieudanej Pokuty ×1 (poz. 60) (wsparcie); Krwiożerca „Duch” Nieudanej Pokuty ×1 (poz. 60) (wsparcie); Krwiożerca „Duch” Nieudanej Pokuty ×1 (poz. 60) (wsparcie)
+- **Fala 1:** Upiorny Bukłak Krwi ×1 (poz. 47); Upiorny Bukłak Krwi ×1 (poz. 47); Krwiopijca “Duch” Bez Skruchy ×1 (poz. 60); Krwiopijca “Duch” Bez Skruchy ×2 (poz. 60); Upiorny Bukłak Krwi ×1 (poz. 47) (wsparcie); Upiorny Bukłak Krwi ×1 (poz. 47) (wsparcie); Krwiopijca “Duch” Bez Skruchy ×1 (poz. 60) (wsparcie); Krwiopijca “Duch” Bez Skruchy ×1 (poz. 60) (wsparcie); Krwiopijca “Duch” Bez Skruchy ×1 (poz. 60) (wsparcie); Krwiopijca “Duch” Bez Skruchy ×1 (poz. 60) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Upiorny Worek Krwi, Krwiożerca „Duch” Nieudanej Pokuty.*
+*Opis przy wcześniejszym spotkaniu: Upiorny Bukłak Krwi, Krwiopijca “Duch” Bez Skruchy.*
 
 ### Etap 7-26 · O ZAŻARTYM BOJU MIĘDZY RYCERZEM BIAŁEGO KSIĘŻYCA A DZIELNĄ DON QUIXOTE
 
@@ -809,7 +809,7 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                     |
 | ----------------- | ------------------------------------------- |
@@ -821,49 +821,49 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 *Opis:* Część
 
-##### Umiejętność: Smok ze Źródła
+##### Umiejętność: Smok ze źródła
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |         11 |         +8 |      2 |    1 |
 
-##### Umiejętność: Lotos Jesieni
+##### Umiejętność: Lotos jesienią
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |         11 |         +8 |      2 |    1 |
 
-##### Umiejętność: Zwiewny Ślad
+##### Umiejętność: Mglisty ślad
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Cięcie |          8 |        +11 |      2 |    1 |
 
-##### Umiejętność: Blady Ślad
+##### Umiejętność: Blady ślad
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |         10 |        +10 |      2 |    1 |
 
-##### Umiejętność: Czerwona Strzała
+##### Umiejętność: Czerwona strzała
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Kłucie |          7 |        +12 |      2 |    1 |
 
-##### Umiejętność: Czarna Strzała
+##### Umiejętność: Czarna strzała
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Kłucie |          7 |        +12 |      2 |    1 |
 
-##### Umiejętność: Lustro Wody
+##### Umiejętność: Wodne lustro
 
 | Poz. | Grzech        | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | obrona: blok |         15 |        +15 |      1 |    1 |
 
-##### Umiejętność: Aktywacja Szyny Akceleratora Elektronów
+##### Umiejętność: Aktywacja szyny akceleratora elektronów
 
 | Poz. | Grzech | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------------ | ---------: | ---------: | -----: | ---: |
@@ -877,9 +877,9 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 ### Etap 7-31 · O WALKACH GRZESZNIKÓW W DRODZE NA CZOŁO PARADY
 
-- **Fala 1:** Worek Krwi z Bolesnej Parady ×2 (poz. 46); Worek Krwi z Tylnej Parady ×2 (poz. 46); Krwiożerca ze Szczęśliwej Parady ×1 (poz. 63); Krwiożerca z Radosnej Parady ×1 (poz. 63); Worek Krwi z Bolesnej Parady ×1 (poz. 46) (wsparcie); Worek Krwi z Tylnej Parady ×1 (poz. 46) (wsparcie); Worek Krwi z Bolesnej Parady ×1 (poz. 46) (wsparcie); Worek Krwi z Tylnej Parady ×1 (poz. 46) (wsparcie)
+- **Fala 1:** Bukłak Krwi z Bolesnego Pochodu ×2 (poz. 46); Bukłak Krwi z Ogona Pochodu ×2 (poz. 46); Krwiopijca ze Szczęśliwego Pochodu ×1 (poz. 63); Krwiopijca z Radosnego Pochodu ×1 (poz. 63); Bukłak Krwi z Bolesnego Pochodu ×1 (poz. 46) (wsparcie); Bukłak Krwi z Ogona Pochodu ×1 (poz. 46) (wsparcie); Bukłak Krwi z Bolesnego Pochodu ×1 (poz. 46) (wsparcie); Bukłak Krwi z Ogona Pochodu ×1 (poz. 46) (wsparcie)
 
-#### Worek Krwi z Bolesnej Parady
+#### Bukłak Krwi z Bolesnego Pochodu
 
 *Wystąpienia w tej części: ×15 w 5 spotkaniach (poz. 45, 46, 47, 48, 49) · też jako wsparcie.*
 
@@ -899,13 +899,13 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 *Opis:* jednostka
 
-##### Umiejętność: Cięcie w Dół z Twardej Krwi
+##### Umiejętność: Cięcie w dół Twardej Krwi
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Cięcie |          4 |         +6 |      1 |    1 |
 
-##### Umiejętność: Struganie z Twardej Krwi
+##### Umiejętność: Strugnięcie Twardej Krwi
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -919,21 +919,21 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 **Pasywki:**
 
-- **Świąteczne Dźwięki** — zyskuje 1 [Gorączka Święta] za każdym razem, gdy efekty Umiejętności nakładają na jednostkę pozytywny Efekt (1 raz na typ Efektu)
+- **Odgłosy festynu** — zyskuje 1 [Gorączka Święta] za każdym razem, gdy efekty Umiejętności nakładają na jednostkę pozytywny Efekt (1 raz na typ Efektu)
 
 Początek tury: zyskuje [Gorączka Święta] równe liczbie innych sojuszników (maks. 3)
 Koniec tury: traci [Gorączka Święta] równe liczbie sojuszników poległych w tej turze
 
 Koniec tury: przy 8+ [Gorączka Święta] używa w następnej turze potężnej Umiejętności
-- **Wysysanie Krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Twardnienie Krwi** — po zakończeniu Ataku: jeżeli cel ma 8+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
-- **Pragnienie Krwi** — priorytet: cele z [Krwawienie]
+- **Wysysanie krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
+- **Krzepnięcie krwi** — po zakończeniu Ataku: jeżeli cel ma 8+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
+- **Pragnienie krwi** — priorytet: cele z [Krwawienie]
 Koniec tury: jeżeli nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Worek Krwi** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
+- **Bukłak Krwi** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
 zyskuje 1 [Skrzepnięta Krew] i 2 [Kwitnące Ciernie] za każdym razem, gdy traci 20% HP.
 jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy śmierci zwiększa [Krwawa Uczta] o 30
 
-#### Worek Krwi z Tylnej Parady
+#### Bukłak Krwi z Ogona Pochodu
 
 *Wystąpienia w tej części: ×16 w 5 spotkaniach (poz. 45, 46, 47, 48, 49) · też jako wsparcie.*
 
@@ -953,13 +953,13 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 *Opis:* jednostka
 
-##### Umiejętność: Wymach z Twardej Krwi
+##### Umiejętność: Zamach Twardej Krwi
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Cięcie |          4 |         +6 |      1 |    1 |
 
-##### Umiejętność: Dzikie Dźganie z Twardej Krwi
+##### Umiejętność: Dzikie dźgnięcia Twardej Krwi
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -973,21 +973,21 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 **Pasywki:**
 
-- **Świąteczne Dźwięki** — zyskuje 1 [Gorączka Święta] za każdym razem, gdy efekty Umiejętności nakładają na jednostkę pozytywny Efekt (1 raz na typ Efektu)
+- **Odgłosy festynu** — zyskuje 1 [Gorączka Święta] za każdym razem, gdy efekty Umiejętności nakładają na jednostkę pozytywny Efekt (1 raz na typ Efektu)
 
 Początek tury: zyskuje [Gorączka Święta] równe liczbie innych sojuszników (maks. 3)
 Koniec tury: traci [Gorączka Święta] równe liczbie sojuszników poległych w tej turze
 
 Koniec tury: przy 8+ [Gorączka Święta] używa w następnej turze potężnej Umiejętności
-- **Wysysanie Krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Twardnienie Krwi** — po zakończeniu Ataku: jeżeli cel ma 8+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
-- **Pragnienie Krwi** — priorytet: cele z [Krwawienie]
+- **Wysysanie krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
+- **Krzepnięcie krwi** — po zakończeniu Ataku: jeżeli cel ma 8+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
+- **Pragnienie krwi** — priorytet: cele z [Krwawienie]
 Koniec tury: jeżeli nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Worek Krwi** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
+- **Bukłak Krwi** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
 zyskuje 1 [Skrzepnięta Krew] i 2 [Kwitnące Ciernie] za każdym razem, gdy traci 20% HP.
 jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy śmierci zwiększa [Krwawa Uczta] o 30
 
-#### Krwiożerca ze Szczęśliwej Parady
+#### Krwiopijca ze Szczęśliwego Pochodu
 
 *Wystąpienia w tej części: ×13 w 5 spotkaniach (poz. 63) · też jako wsparcie.*
 
@@ -1007,19 +1007,19 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 *Opis:* jednostka
 
-##### Umiejętność: Witajcie na Festiwalu Czarów!
+##### Umiejętność: Zapraszamy na Festyn Cudów!
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Kłucie |          4 |         +6 |      1 |    1 |
 
-##### Umiejętność: Dołącz do Radosnej Parady!
+##### Umiejętność: Dołącz do radosnego pochodu!
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Cięcie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Zakwitnij Uśmiechami Radości!
+##### Umiejętność: Niech zakwitną uśmiechy radości!
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -1033,24 +1033,24 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 **Pasywki:**
 
-- **Świąteczny Nastrój** — zyskuje 1 [Gorączka Święta] za każdym razem, gdy efekty Umiejętności nakładają na jednostkę pozytywny Efekt (1 raz na typ Efektu)
+- **Festynowy nastrój** — zyskuje 1 [Gorączka Święta] za każdym razem, gdy efekty Umiejętności nakładają na jednostkę pozytywny Efekt (1 raz na typ Efektu)
 
 Początek tury: zyskuje [Gorączka Święta] równe liczbie innych sojuszników (maks. 3)
 Koniec tury: traci [Gorączka Święta] równe liczbie sojuszników poległych w tej turze
 Koniec tury: przywraca SP równe własnego [Gorączka Święta] (nie uruchamia się przy SP równym -45)
 
 Koniec tury: przy 8+ [Gorączka Święta] używa w następnej turze potężnej Umiejętności
-- **Wysysanie Krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 20% zadanych obrażeń
-- **Twardnienie Krwi** — po zakończeniu Ataku: jeżeli cel ma 5+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
-- **Pragnienie Krwi** — - priorytet: cele z [Krwawienie]
+- **Wysysanie krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 20% zadanych obrażeń
+- **Krzepnięcie krwi** — po zakończeniu Ataku: jeżeli cel ma 5+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
+- **Pragnienie krwi** — - priorytet: cele z [Krwawienie]
 - Koniec tury: jeżeli nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 Wzrost Poziomu Ataku w następnej turze
 - Koniec tury: jeżeli zadała obrażenia w tej turze, przywraca 5 SP
-- **Krwawa Uczta** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa Uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki.
+- **Krwawa uczta** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa Uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki.
 gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole bitwy wynurza się na powierzchnię.
-- **Wygłodniały i Zwiędnięty** — Początek walki: zyskuje [Zwiędnięcie]
-- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Głód i zgrzybiałość** — Początek walki: zyskuje [Zwiędnięcie]
+- **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
-#### Krwiożerca z Radosnej Parady
+#### Krwiopijca z Radosnego Pochodu
 
 *Wystąpienia w tej części: ×14 w 5 spotkaniach (poz. 63) · też jako wsparcie.*
 
@@ -1070,19 +1070,19 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 *Opis:* jednostka
 
-##### Umiejętność: Witajcie na Festiwalu Czarów!
+##### Umiejętność: Zapraszamy na Festyn Cudów!
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Kłucie |          4 |         +6 |      1 |    1 |
 
-##### Umiejętność: Wszyscy do Tańca w Rytm!
+##### Umiejętność: Tańczmy wszyscy krok w krok!
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Cięcie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Zanurkuj w Śpiewie!
+##### Umiejętność: Śpiewajmy radośnie!
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -1096,44 +1096,44 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 **Pasywki:**
 
-- **Świąteczny Nastrój** — zyskuje 1 [Gorączka Święta] za każdym razem, gdy efekty Umiejętności nakładają na jednostkę pozytywny Efekt (1 raz na typ Efektu)
+- **Festynowy nastrój** — zyskuje 1 [Gorączka Święta] za każdym razem, gdy efekty Umiejętności nakładają na jednostkę pozytywny Efekt (1 raz na typ Efektu)
 
 Początek tury: zyskuje [Gorączka Święta] równe liczbie innych sojuszników (maks. 3)
 Koniec tury: traci [Gorączka Święta] równe liczbie sojuszników poległych w tej turze
 Koniec tury: przywraca SP równe własnego [Gorączka Święta] (nie uruchamia się przy SP równym -45)
 
 Koniec tury: przy 8+ [Gorączka Święta] używa w następnej turze potężnej Umiejętności
-- **Wysysanie Krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 20% zadanych obrażeń
-- **Twardnienie Krwi** — po zakończeniu Ataku: jeżeli cel ma 5+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
-- **Pragnienie Krwi** — - priorytet: cele z [Krwawienie]
+- **Wysysanie krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 20% zadanych obrażeń
+- **Krzepnięcie krwi** — po zakończeniu Ataku: jeżeli cel ma 5+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
+- **Pragnienie krwi** — - priorytet: cele z [Krwawienie]
 - Koniec tury: jeżeli nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 Wzrost Poziomu Ataku w następnej turze
 - Koniec tury: jeżeli zadała obrażenia w tej turze, przywraca 5 SP
-- **Krwawa Uczta** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa Uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki.
+- **Krwawa uczta** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa Uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki.
 gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole bitwy wynurza się na powierzchnię.
-- **Wygłodniały i Zwiędnięty** — Początek walki: zyskuje [Zwiędnięcie]
-- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Głód i zgrzybiałość** — Początek walki: zyskuje [Zwiędnięcie]
+- **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 ### Etap 7-32 · W KTÓRYM OPOWIEDZIANO O NIEWDZIĘCZNOŚCI CASSETTIEGO I ŻAŁOSNYCH SŁOWACH PIEŚNI
 
-- **Fala 1:** Worek Krwi z Bolesnej Parady ×2 (poz. 47); Worek Krwi z Tylnej Parady ×2 (poz. 47); Krwiożerca ze Szczęśliwej Parady ×1 (poz. 63); Krwiożerca z Radosnej Parady ×1 (poz. 63); Worek Krwi z Bolesnej Parady ×1 (poz. 47) (wsparcie); Worek Krwi z Tylnej Parady ×1 (poz. 47) (wsparcie); Krwiożerca ze Szczęśliwej Parady ×1 (poz. 63) (wsparcie); Krwiożerca z Radosnej Parady ×1 (poz. 63) (wsparcie); Worek Krwi z Tylnej Parady ×1 (poz. 47) (wsparcie); Worek Krwi z Bolesnej Parady ×1 (poz. 47) (wsparcie)
+- **Fala 1:** Bukłak Krwi z Bolesnego Pochodu ×2 (poz. 47); Bukłak Krwi z Ogona Pochodu ×2 (poz. 47); Krwiopijca ze Szczęśliwego Pochodu ×1 (poz. 63); Krwiopijca z Radosnego Pochodu ×1 (poz. 63); Bukłak Krwi z Bolesnego Pochodu ×1 (poz. 47) (wsparcie); Bukłak Krwi z Ogona Pochodu ×1 (poz. 47) (wsparcie); Krwiopijca ze Szczęśliwego Pochodu ×1 (poz. 63) (wsparcie); Krwiopijca z Radosnego Pochodu ×1 (poz. 63) (wsparcie); Bukłak Krwi z Ogona Pochodu ×1 (poz. 47) (wsparcie); Bukłak Krwi z Bolesnego Pochodu ×1 (poz. 47) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Worek Krwi z Bolesnej Parady, Worek Krwi z Tylnej Parady, Krwiożerca ze Szczęśliwej Parady, Krwiożerca z Radosnej Parady.*
+*Opis przy wcześniejszym spotkaniu: Bukłak Krwi z Bolesnego Pochodu, Bukłak Krwi z Ogona Pochodu, Krwiopijca ze Szczęśliwego Pochodu, Krwiopijca z Radosnego Pochodu.*
 
 ### Etap 7-33 · W KTÓRYM TRWA DALEJ PARADA ROZPACZY
 
-- **Fala 1:** Worek Krwi z Bolesnej Parady ×1 (poz. 48); Worek Krwi z Tylnej Parady ×2 (poz. 48); Krwiożerca ze Szczęśliwej Parady ×1 (poz. 63); Krwiożerca z Radosnej Parady ×2 (poz. 63); Worek Krwi z Bolesnej Parady ×1 (poz. 48) (wsparcie); Worek Krwi z Bolesnej Parady ×1 (poz. 48) (wsparcie); Krwiożerca ze Szczęśliwej Parady ×1 (poz. 63) (wsparcie); Krwiożerca z Radosnej Parady ×1 (poz. 63) (wsparcie); Worek Krwi z Tylnej Parady ×1 (poz. 48) (wsparcie); Worek Krwi z Tylnej Parady ×1 (poz. 48) (wsparcie); Krwiożerca z Radosnej Parady ×1 (poz. 63) (wsparcie); Krwiożerca ze Szczęśliwej Parady ×1 (poz. 63) (wsparcie)
+- **Fala 1:** Bukłak Krwi z Bolesnego Pochodu ×1 (poz. 48); Bukłak Krwi z Ogona Pochodu ×2 (poz. 48); Krwiopijca ze Szczęśliwego Pochodu ×1 (poz. 63); Krwiopijca z Radosnego Pochodu ×2 (poz. 63); Bukłak Krwi z Bolesnego Pochodu ×1 (poz. 48) (wsparcie); Bukłak Krwi z Bolesnego Pochodu ×1 (poz. 48) (wsparcie); Krwiopijca ze Szczęśliwego Pochodu ×1 (poz. 63) (wsparcie); Krwiopijca z Radosnego Pochodu ×1 (poz. 63) (wsparcie); Bukłak Krwi z Ogona Pochodu ×1 (poz. 48) (wsparcie); Bukłak Krwi z Ogona Pochodu ×1 (poz. 48) (wsparcie); Krwiopijca z Radosnego Pochodu ×1 (poz. 63) (wsparcie); Krwiopijca ze Szczęśliwego Pochodu ×1 (poz. 63) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Worek Krwi z Bolesnej Parady, Worek Krwi z Tylnej Parady, Krwiożerca ze Szczęśliwej Parady, Krwiożerca z Radosnej Parady.*
+*Opis przy wcześniejszym spotkaniu: Bukłak Krwi z Bolesnego Pochodu, Bukłak Krwi z Ogona Pochodu, Krwiopijca ze Szczęśliwego Pochodu, Krwiopijca z Radosnego Pochodu.*
 
 ### Etap 7-34 · O TYM, CO PRZYTRAFIŁO SIĘ PIĘKNEJ DULCYNEI I DON QUIXOTE
 
-- **Fala 1:** Worek Krwi z Bolesnej Parady ×1 (poz. 49); Worek Krwi z Tylnej Parady ×1 (poz. 49); Krwiożerca ze Szczęśliwej Parady ×2 (poz. 63); Krwiożerca z Radosnej Parady ×2 (poz. 63); Krwiożerca ze Szczęśliwej Parady ×1 (poz. 63) (wsparcie); Krwiożerca z Radosnej Parady ×1 (poz. 63) (wsparcie); Worek Krwi z Bolesnej Parady ×1 (poz. 49) (wsparcie); Worek Krwi z Tylnej Parady ×1 (poz. 49) (wsparcie); Krwiożerca z Radosnej Parady ×1 (poz. 63) (wsparcie); Krwiożerca ze Szczęśliwej Parady ×1 (poz. 63) (wsparcie); Worek Krwi z Tylnej Parady ×1 (poz. 49) (wsparcie); Worek Krwi z Bolesnej Parady ×1 (poz. 49) (wsparcie); Krwiożerca ze Szczęśliwej Parady ×1 (poz. 63) (wsparcie); Krwiożerca z Radosnej Parady ×1 (poz. 63) (wsparcie)
+- **Fala 1:** Bukłak Krwi z Bolesnego Pochodu ×1 (poz. 49); Bukłak Krwi z Ogona Pochodu ×1 (poz. 49); Krwiopijca ze Szczęśliwego Pochodu ×2 (poz. 63); Krwiopijca z Radosnego Pochodu ×2 (poz. 63); Krwiopijca ze Szczęśliwego Pochodu ×1 (poz. 63) (wsparcie); Krwiopijca z Radosnego Pochodu ×1 (poz. 63) (wsparcie); Bukłak Krwi z Bolesnego Pochodu ×1 (poz. 49) (wsparcie); Bukłak Krwi z Ogona Pochodu ×1 (poz. 49) (wsparcie); Krwiopijca z Radosnego Pochodu ×1 (poz. 63) (wsparcie); Krwiopijca ze Szczęśliwego Pochodu ×1 (poz. 63) (wsparcie); Bukłak Krwi z Ogona Pochodu ×1 (poz. 49) (wsparcie); Bukłak Krwi z Bolesnego Pochodu ×1 (poz. 49) (wsparcie); Krwiopijca ze Szczęśliwego Pochodu ×1 (poz. 63) (wsparcie); Krwiopijca z Radosnego Pochodu ×1 (poz. 63) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Worek Krwi z Bolesnej Parady, Worek Krwi z Tylnej Parady, Krwiożerca ze Szczęśliwej Parady, Krwiożerca z Radosnej Parady.*
+*Opis przy wcześniejszym spotkaniu: Bukłak Krwi z Bolesnego Pochodu, Bukłak Krwi z Ogona Pochodu, Krwiopijca ze Szczęśliwego Pochodu, Krwiopijca z Radosnego Pochodu.*
 
 ### Etap 7-35 · CIĄG DALSZY, W KTÓRYM MOWA O WSPOMNIENIACH NIEZBĘDNYCH DO WYJAŚNIENIA TEJ OPOWIEŚCI PRZYGODOWEJ
 
-- **Fala 1:** Dulcynea ×1 (poz. 85); Krwiożerca z Radosnej Parady (wariant 2) ×1 (poz. 63); Zhańbiony Worek Krwi ×1 (poz. 50); Worek Krwi z Bolesnej Parady (wariant 2) ×1 (poz. 50); Zhańbiony Worek Krwi ×1 (poz. 50) (wsparcie); Zrozpaczony Worek Krwi ×1 (poz. 50) (wsparcie); Worek Krwi z Bolesnej Parady (wariant 2) ×1 (poz. 50) (wsparcie); Worek Krwi z Tylnej Parady (wariant 2) ×1 (poz. 50) (wsparcie); Krwiożerca ze Szczęśliwej Parady (wariant 2) ×1 (poz. 63) (wsparcie); Krwiożerca z Radosnej Parady (wariant 2) ×1 (poz. 63) (wsparcie)
+- **Fala 1:** Dulcynea ×1 (poz. 85); Krwiopijca z Radosnego Pochodu (wariant 2) ×1 (poz. 63); Upadły Bukłak Krwi ×1 (poz. 50); Bukłak Krwi z Bolesnego Pochodu (wariant 2) ×1 (poz. 50); Upadły Bukłak Krwi ×1 (poz. 50) (wsparcie); Zrozpaczony Bukłak Krwi ×1 (poz. 50) (wsparcie); Bukłak Krwi z Bolesnego Pochodu (wariant 2) ×1 (poz. 50) (wsparcie); Bukłak Krwi z Ogona Pochodu (wariant 2) ×1 (poz. 50) (wsparcie); Krwiopijca ze Szczęśliwego Pochodu (wariant 2) ×1 (poz. 63) (wsparcie); Krwiopijca z Radosnego Pochodu (wariant 2) ×1 (poz. 63) (wsparcie)
 
 #### Dulcynea
 
@@ -1155,7 +1155,7 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                                                                    |
 | ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -1167,43 +1167,43 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 *Opis:* Część
 
-##### Umiejętność: Krok Pełen Gracji...
+##### Umiejętność: Krok pełen gracji…
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Kłucie |          6 |         +6 |      1 |    1 |
 
-##### Umiejętność: Ruch z Pięknem...
+##### Umiejętność: Ruchy pełne piękna…
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Kłucie |          6 |         +6 |      1 |    1 |
 
-##### Umiejętność: Przywołaj Widownię Bliżej...
+##### Umiejętność: Skiń na widownię…
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Kłucie |          5 |         +4 |      2 |    1 |
 
-##### Umiejętność: Parada Cudów
+##### Umiejętność: Parada cudów
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |          4 |         +4 |      2 |    6 |
 
-##### Umiejętność: Parada Powtarza się Wiecznie
+##### Umiejętność: Parada będzie trwać w nieskończoność
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Kłucie |          4 |         +3 |      3 |    6 |
 
-##### Umiejętność: I to wszystko, co robi...
+##### Umiejętność: Tylko to w kółko powtarza…
 
 | Poz. | Grzech   | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | -------------- | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | obrona: kontra |          5 |         +4 |      2 |    1 |
 
-##### Umiejętność: Finale
+##### Umiejętność: Finał
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -1211,30 +1211,30 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 **Pasywki:**
 
-- **Parada Szczęścia** — przybiera nowy wzorzec, gdy HP tej jednostki po raz pierwszy spada do 66% lub mniej
+- **Parada szczęścia** — przybiera nowy wzorzec, gdy HP tej jednostki po raz pierwszy spada do 66% lub mniej
 
 po zmianie wzorca:
 - Min. i Maks. Szybkość +1
 - zmienia własne [Kwitnące Ciernie] w [Krwawo Utkany Cierń]
 - co turę wszyscy sojusznicy zyskują 3 [Gorączka Święta] i 3 [Kwitnące Ciernie]
-- **Wieczna Parada Szczęścia** — przybiera nowy wzorzec, gdy HP tej jednostki po raz pierwszy spada do 33% lub mniej
+- **Wieczna parada szczęścia** — przybiera nowy wzorzec, gdy HP tej jednostki po raz pierwszy spada do 33% lub mniej
 
 po zmianie wzorca:
 - Min. i Maks. Szybkość +2
 - używa potężnej Umiejętności, po czym Osłabia Odporność na Cięcia, Przebicie i Uderzenie (+0.5)
 - zmienia własne [Kwitnące Ciernie] i [Krwawo Utkany Cierń] w [Ulepiony z Krwi Cierń]
 - co turę wszyscy sojusznicy zyskują 5 [Gorączka Święta] i 5 [Kwitnące Ciernie]
-- **Parada Powtarza się Wiecznie** — Koniec tury: przy 5+ [Niedoskonała Parada], używa w następnej turze potężnej Umiejętności
-- **Pani Parady** — Początek tury: zyskuje 8 [Ochrona]
+- **Parada będzie trwać w nieskończoność** — Koniec tury: przy 5+ [Niedoskonała Parada], używa w następnej turze potężnej Umiejętności
+- **Bohaterka parady** — Początek tury: zyskuje 8 [Ochrona]
 - za każdą śmierć sojusznika zyskuje o 1 mniej [Ochrona] na Początku tury
 Koniec tury: jeżeli ta jednostka nie otrzymała obrażeń HP w tej turze, zyskuje 2 [Pośpiech] w następnej turze
-- **To Nie Może się Tak Skończyć** — Koniec tury: jeżeli nie ma żyjących sojuszników ani sojuszników rezerwowych, w następnej turze zużywa całe [Gorączka Święta] i [Niedoskonała Parada] i przechodzi w Przełamanie (uruchamia się natychmiast, jeżeli na Początku tury nie ma żyjących sojuszników)
+- **Tak to się nie może skończyć** — Koniec tury: jeżeli nie ma żyjących sojuszników ani sojuszników rezerwowych, w następnej turze zużywa całe [Gorączka Święta] i [Niedoskonała Parada] i przechodzi w Przełamanie (uruchamia się natychmiast, jeżeli na Początku tury nie ma żyjących sojuszników)
 
 w turze po Przełamaniu przywołuje 2 Kindred Bloodfiends
-- **Krwawa Uczta** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa Uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki. gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole bitwy wypełnia powierzchnię.
-- **Wygłodniały i Zwiędnięty** — Początek walki: zyskuje [Zwiędnięcie]
+- **Krwawa uczta** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa Uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki. gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole bitwy wypełnia powierzchnię.
+- **Głód i zgrzybiałość** — Początek walki: zyskuje [Zwiędnięcie]
 
-#### Krwiożerca z Radosnej Parady (wariant 2)
+#### Krwiopijca z Radosnego Pochodu (wariant 2)
 
 *Wystąpienia w tej części: ×2 w 1 spotkaniu (poz. 63) · też jako wsparcie.*
 
@@ -1253,7 +1253,7 @@ w turze po Przełamaniu przywołuje 2 Kindred Bloodfiends
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                                                                              |
 | ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
@@ -1265,19 +1265,19 @@ w turze po Przełamaniu przywołuje 2 Kindred Bloodfiends
 
 *Opis:* Część
 
-##### Umiejętność: Witajcie na Festiwalu Czarów!
+##### Umiejętność: Zapraszamy na Festyn Cudów!
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Kłucie |          4 |         +6 |      1 |    1 |
 
-##### Umiejętność: Wszyscy do Tańca w Rytm!
+##### Umiejętność: Tańczmy wszyscy krok w krok!
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Cięcie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Zanurkuj w Śpiewie!
+##### Umiejętność: Śpiewajmy radośnie!
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -1291,21 +1291,21 @@ w turze po Przełamaniu przywołuje 2 Kindred Bloodfiends
 
 **Pasywki:**
 
-- **Świąteczny Nastrój** — zyskuje 1 [Gorączka Święta] za każdym razem, gdy efekty Umiejętności nakładają na jednostkę pozytywny Efekt (1 raz na typ Efektu)
+- **Festynowy nastrój** — zyskuje 1 [Gorączka Święta] za każdym razem, gdy efekty Umiejętności nakładają na jednostkę pozytywny Efekt (1 raz na typ Efektu)
 
 Początek tury: zyskuje [Gorączka Święta] równe liczbie innych sojuszników (maks. 3)
 Koniec tury: traci [Gorączka Święta] równe liczbie sojuszników poległych w tej turze
 Koniec tury: przywraca SP równe własnego [Gorączka Święta] (nie uruchamia się przy SP równym -45)
 
 Koniec tury: przy 8+ [Gorączka Święta] używa w następnej turze potężnej Umiejętności
-- **Pragnienie Krwi** — - priorytet: cele z [Krwawienie]
+- **Pragnienie krwi** — - priorytet: cele z [Krwawienie]
 - Koniec tury: jeżeli nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 Wzrost Poziomu Ataku w następnej turze
 - Koniec tury: jeżeli zadała obrażenia w tej turze, przywraca 5 SP
-- **Krwawa Uczta** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa Uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki.
+- **Krwawa uczta** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa Uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki.
 gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole bitwy wynurza się na powierzchnię.
-- **Wygłodniały i Zwiędnięty** — Początek walki: zyskuje [Zwiędnięcie]
+- **Głód i zgrzybiałość** — Początek walki: zyskuje [Zwiędnięcie]
 
-#### Zhańbiony Worek Krwi
+#### Upadły Bukłak Krwi
 
 *Wystąpienia w tej części: ×2 w 1 spotkaniu (poz. 50) · też jako wsparcie.*
 
@@ -1324,7 +1324,7 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                                       |
 | ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -1336,19 +1336,19 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 *Opis:* Część
 
-##### Umiejętność: Grzmotnięcie z Twardej Krwi
+##### Umiejętność: Grzmotnięcie Twardej Krwi
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Obuch |          4 |         +3 |      2 |    1 |
 
-##### Umiejętność: Bezcelowa Wściekłość
+##### Umiejętność: Bezcelowy gniew
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Obuch |          5 |         +3 |      3 |    1 |
 
-##### Umiejętność: Niepohamowane Zbicie
+##### Umiejętność: Niepohamowane uderzenie z góry
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
@@ -1362,10 +1362,10 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 **Pasywki:**
 
-- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
+- **Pragnienie krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
 
-#### Worek Krwi z Bolesnej Parady (wariant 2)
+#### Bukłak Krwi z Bolesnego Pochodu (wariant 2)
 
 *Wystąpienia w tej części: ×2 w 1 spotkaniu (poz. 50) · też jako wsparcie.*
 
@@ -1384,7 +1384,7 @@ Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zy
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                                                                               |
 | ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -1396,13 +1396,13 @@ Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zy
 
 *Opis:* Część
 
-##### Umiejętność: Cięcie w Dół z Twardej Krwi
+##### Umiejętność: Cięcie w dół Twardej Krwi
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Cięcie |          4 |         +6 |      1 |    1 |
 
-##### Umiejętność: Struganie z Twardej Krwi
+##### Umiejętność: Strugnięcie Twardej Krwi
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -1416,19 +1416,19 @@ Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zy
 
 **Pasywki:**
 
-- **Świąteczne Dźwięki** — zyskuje 1 [Gorączka Święta] za każdym razem, gdy efekty Umiejętności nakładają na jednostkę pozytywny Efekt (1 raz na typ Efektu)
+- **Odgłosy festynu** — zyskuje 1 [Gorączka Święta] za każdym razem, gdy efekty Umiejętności nakładają na jednostkę pozytywny Efekt (1 raz na typ Efektu)
 
 Początek tury: zyskuje [Gorączka Święta] równe liczbie innych sojuszników (maks. 3)
 Koniec tury: traci [Gorączka Święta] równe liczbie sojuszników poległych w tej turze
 
 Koniec tury: przy 8+ [Gorączka Święta] używa w następnej turze potężnej Umiejętności
-- **Pragnienie Krwi** — priorytet: cele z [Krwawienie]
+- **Pragnienie krwi** — priorytet: cele z [Krwawienie]
 Koniec tury: jeżeli nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Worek Krwi** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
+- **Bukłak Krwi** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
 zyskuje 1 [Skrzepnięta Krew] i 2 [Kwitnące Ciernie] za każdym razem, gdy traci 20% HP.
 jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy śmierci zwiększa [Krwawa Uczta] o 30
 
-#### Zrozpaczony Worek Krwi
+#### Zrozpaczony Bukłak Krwi
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 50) · też jako wsparcie.*
 
@@ -1447,7 +1447,7 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                                       |
 | ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -1459,19 +1459,19 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 *Opis:* Część
 
-##### Umiejętność: Grzmotnięcie z Twardej Krwi
+##### Umiejętność: Grzmotnięcie Twardej Krwi
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Obuch |          4 |         +3 |      2 |    1 |
 
-##### Umiejętność: Bezcelowa Wściekłość
+##### Umiejętność: Bezcelowy gniew
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Obuch |          5 |         +3 |      3 |    1 |
 
-##### Umiejętność: Niepohamowane Zbicie
+##### Umiejętność: Niepohamowane uderzenie z góry
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
@@ -1485,10 +1485,10 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 **Pasywki:**
 
-- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
+- **Pragnienie krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
 
-#### Worek Krwi z Tylnej Parady (wariant 2)
+#### Bukłak Krwi z Ogona Pochodu (wariant 2)
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 50) · też jako wsparcie.*
 
@@ -1507,7 +1507,7 @@ Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zy
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                                                                               |
 | ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -1519,13 +1519,13 @@ Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zy
 
 *Opis:* Część
 
-##### Umiejętność: Wymach z Twardej Krwi
+##### Umiejętność: Zamach Twardej Krwi
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Cięcie |          4 |         +6 |      1 |    1 |
 
-##### Umiejętność: Dzikie Dźganie z Twardej Krwi
+##### Umiejętność: Dzikie dźgnięcia Twardej Krwi
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -1539,19 +1539,19 @@ Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zy
 
 **Pasywki:**
 
-- **Świąteczne Dźwięki** — zyskuje 1 [Gorączka Święta] za każdym razem, gdy efekty Umiejętności nakładają na jednostkę pozytywny Efekt (1 raz na typ Efektu)
+- **Odgłosy festynu** — zyskuje 1 [Gorączka Święta] za każdym razem, gdy efekty Umiejętności nakładają na jednostkę pozytywny Efekt (1 raz na typ Efektu)
 
 Początek tury: zyskuje [Gorączka Święta] równe liczbie innych sojuszników (maks. 3)
 Koniec tury: traci [Gorączka Święta] równe liczbie sojuszników poległych w tej turze
 
 Koniec tury: przy 8+ [Gorączka Święta] używa w następnej turze potężnej Umiejętności
-- **Pragnienie Krwi** — priorytet: cele z [Krwawienie]
+- **Pragnienie krwi** — priorytet: cele z [Krwawienie]
 Koniec tury: jeżeli nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Worek Krwi** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
+- **Bukłak Krwi** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
 zyskuje 1 [Skrzepnięta Krew] i 2 [Kwitnące Ciernie] za każdym razem, gdy traci 20% HP.
 jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy śmierci zwiększa [Krwawa Uczta] o 30
 
-#### Krwiożerca ze Szczęśliwej Parady (wariant 2)
+#### Krwiopijca ze Szczęśliwego Pochodu (wariant 2)
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 63) · też jako wsparcie.*
 
@@ -1570,7 +1570,7 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                                                                              |
 | ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
@@ -1582,19 +1582,19 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 *Opis:* Część
 
-##### Umiejętność: Witajcie na Festiwalu Czarów!
+##### Umiejętność: Zapraszamy na Festyn Cudów!
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Kłucie |          4 |         +6 |      1 |    1 |
 
-##### Umiejętność: Dołącz do Radosnej Parady!
+##### Umiejętność: Dołącz do radosnego pochodu!
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Cięcie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Zakwitnij Uśmiechami Radości!
+##### Umiejętność: Niech zakwitną uśmiechy radości!
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -1608,23 +1608,23 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 **Pasywki:**
 
-- **Świąteczny Nastrój** — zyskuje 1 [Gorączka Święta] za każdym razem, gdy efekty Umiejętności nakładają na jednostkę pozytywny Efekt (1 raz na typ Efektu)
+- **Festynowy nastrój** — zyskuje 1 [Gorączka Święta] za każdym razem, gdy efekty Umiejętności nakładają na jednostkę pozytywny Efekt (1 raz na typ Efektu)
 
 Początek tury: zyskuje [Gorączka Święta] równe liczbie innych sojuszników (maks. 3)
 Koniec tury: traci [Gorączka Święta] równe liczbie sojuszników poległych w tej turze
 Koniec tury: przywraca SP równe własnego [Gorączka Święta] (nie uruchamia się przy SP równym -45)
 
 Koniec tury: przy 8+ [Gorączka Święta] używa w następnej turze potężnej Umiejętności
-- **Pragnienie Krwi** — - priorytet: cele z [Krwawienie]
+- **Pragnienie krwi** — - priorytet: cele z [Krwawienie]
 - Koniec tury: jeżeli nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 Wzrost Poziomu Ataku w następnej turze
 - Koniec tury: jeżeli zadała obrażenia w tej turze, przywraca 5 SP
-- **Krwawa Uczta** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa Uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki.
+- **Krwawa uczta** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa Uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki.
 gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole bitwy wynurza się na powierzchnię.
-- **Wygłodniały i Zwiędnięty** — Początek walki: zyskuje [Zwiędnięcie]
+- **Głód i zgrzybiałość** — Początek walki: zyskuje [Zwiędnięcie]
 
 ## Pula Canto VII · część 2 (`a1c7p2`) — jednostki bez przypisanego etapu
 
-#### By Nikt Nie Płakał
+#### Aby Nikt Nie Płakał
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -1639,7 +1639,7 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                                                                                  |
 | ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -1652,7 +1652,7 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 *Opis:* Część
 
-##### Prawe Ramię
+##### Prawe ramię
 
 | Parametr          | Wartość                                                                                                                                                                                  |
 | ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -1695,7 +1695,7 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          5 |         +5 |      1 |    1 |
 
-#### Błędny Lis
+#### Włóczęga Lis
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -1710,7 +1710,7 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                                                                                  |
 | ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -1774,7 +1774,7 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 **Pasywki:**
 
-- **Ostatnia Walka** — przy 15% HP Szybkość jednostki zostaje ustalona na 1 i zyskuje 1 Spadek Mocy Ataku.
+- **Ostatnie podrygi** — przy 15% HP Szybkość jednostki zostaje ustalona na 1 i zyskuje 1 Spadek Mocy Ataku.
 nowo przywołane Stare Parasole mają o 30% więcej HP. co turę używa 'Płacz Szukający Czegoś'.
 
 #### Stary Parasol
@@ -1813,7 +1813,7 @@ nowo przywołane Stare Parasole mają o 30% więcej HP. co turę używa 'Płacz 
 
 **Pasywki:**
 
-- **Stary i Porzucony** — gdy ta jednostka zostaje pokonana, pokonujący ją Grzesznik zyskuje 2 Pośpiechu w następnej turze.
+- **Porzucony stary parasol** — gdy ta jednostka zostaje pokonana, pokonujący ją Grzesznik zyskuje 2 Pośpiechu w następnej turze.
 wszystkie Części Błędnego Lisa otrzymują 2 Spętania i 1 Odłamki Parasola.
 
 #### Wróżkowy Dżentelmen
@@ -1831,7 +1831,7 @@ wszystkie Części Błędnego Lisa otrzymują 2 Spętania i 1 Odłamki Parasola.
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                                                                                  |
 | ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -1844,7 +1844,7 @@ wszystkie Części Błędnego Lisa otrzymują 2 Spętania i 1 Odłamki Parasola.
 
 *Opis:* Część
 
-##### Lewe Ramię
+##### Lewe ramię
 
 | Parametr          | Wartość                                                                                                                                                                                  |
 | ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -1901,11 +1901,11 @@ wszystkie Części Błędnego Lisa otrzymują 2 Spętania i 1 Odłamki Parasola.
 
 **Pasywki:**
 
-- **Od Gorzały Czkawka!** — jeżeli 'To Ja To Zjem!' trafi wroga z 5+ Pijackim Nastrojem, przechodzi w stan Przełamania.
-- **Pobudzający Zapach, Prawda?** — tajemniczy zapach wydobywający się z wnętrza podnosi na duchu.
+- **Czkawka po trunku!** — jeżeli 'To Ja To Zjem!' trafi wroga z 5+ Pijackim Nastrojem, przechodzi w stan Przełamania.
+- **Pobudzający zapach, prawda?** — tajemniczy zapach wydobywający się z wnętrza podnosi na duchu.
 na początku fali nakłada 5 Uniesienia losowemu Grzesznikowi.
 
-#### Wino Wróżek
+#### Wróżkowe Wino
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -1938,7 +1938,7 @@ na początku fali nakłada 5 Uniesienia losowemu Grzesznikowi.
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Neutral | obrona: blok |          1 |         +0 |      1 |    1 |
 
-#### Długonoga Wróżka
+#### Wróżka-Długonóżka
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -1953,7 +1953,7 @@ na początku fali nakłada 5 Uniesienia losowemu Grzesznikowi.
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr   | Wartość                                                                                                                                                                                              |
 | ---------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -1965,7 +1965,7 @@ na początku fali nakłada 5 Uniesienia losowemu Grzesznikowi.
 
 *Opis:* Część
 
-##### Lewe Ramię
+##### Lewe ramię
 
 | Parametr   | Wartość                                                                                                                                                                                              |
 | ---------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -2021,10 +2021,10 @@ na początku fali nakłada 5 Uniesienia losowemu Grzesznikowi.
 
 **Pasywki:**
 
-- **Utracone Środki** — gdy ramię zostaje zniszczone, co turę zyskuje 2 Spadek Mocy Ataku
-- **Uszkodzony Cień** — gdy głowa zostaje zniszczona, co turę zyskuje 4 Spadek Poziomu Obrony i 1 Wrażliwości
+- **Utracone narzędzie** — gdy ramię zostaje zniszczone, co turę zyskuje 2 Spadek Mocy Ataku
+- **Zniszczony cień** — gdy głowa zostaje zniszczona, co turę zyskuje 4 Spadek Poziomu Obrony i 1 Wrażliwości
 
-#### Wielki Liść
+#### Olbrzymi Liść
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -2039,7 +2039,7 @@ na początku fali nakłada 5 Uniesienia losowemu Grzesznikowi.
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr   | Wartość                                                                                                                                                                                              |
 | ---------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -2057,9 +2057,9 @@ na początku fali nakłada 5 Uniesienia losowemu Grzesznikowi.
 
 **Pasywki:**
 
-- **Skażające Liście** — na początku tury nakłada 1 HP Healing Boost i 1 Wzrost Mocy Ataku na Długonogą Wróżkę.
+- **Skażający liść** — na początku tury nakłada 1 HP Healing Boost i 1 Wzrost Mocy Ataku na Długonogą Wróżkę.
 
-#### Spiżowy Byk — Łzawiący
+#### Spiżowy Byk - Łzawiący
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -2074,7 +2074,7 @@ na początku fali nakłada 5 Uniesienia losowemu Grzesznikowi.
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                                                                                  |
 | ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -2125,9 +2125,9 @@ na początku fali nakłada 5 Uniesienia losowemu Grzesznikowi.
 
 **Pasywki:**
 
-- **Powalony Rogami** — gdy głowa zostaje zniszczona, wszystkie Części przechodzą w stan Przełamania w następnej turze. później, przez resztę walki wszystkie Części mają 3 Spadek Mocy Ataku.
+- **Całkowite obezwładnienie** — gdy głowa zostaje zniszczona, wszystkie Części przechodzą w stan Przełamania w następnej turze. później, przez resztę walki wszystkie Części mają 3 Spadek Mocy Ataku.
 
-#### Kqe-1j-23
+#### kqe-1j-23
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -2142,7 +2142,7 @@ na początku fali nakłada 5 Uniesienia losowemu Grzesznikowi.
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr   | Wartość                                                                                                                                                                                              |
 | ---------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -2210,9 +2210,9 @@ na początku fali nakłada 5 Uniesienia losowemu Grzesznikowi.
 
 **Pasywki:**
 
-- **Rozpoczęcie Wycieczki po Mieście** — na początku tury, jeżeli ma 10+ Liczników Ładowania, zmienia wzór zachowania.
+- **Start zwiedzania miasteczka** — na początku tury, jeżeli ma 10+ Liczników Ładowania, zmienia wzór zachowania.
 
-#### Serce Mieszkańca Miasteczka
+#### Serce Mieszkańców Miasteczka
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -2246,10 +2246,10 @@ na początku fali nakłada 5 Uniesienia losowemu Grzesznikowi.
 
 **Pasywki:**
 
-- **Wykryto Uszkodzenie!** — gdy ta jednostka zostaje pokonana, Kqe-1j-23 otrzymuje 100 obrażeń i w następnej turze przechodzi w stan Przełamania.
+- **Wykryto uszkodzenie!** — gdy ta jednostka zostaje pokonana, Kqe-1j-23 otrzymuje 100 obrażeń i w następnej turze przechodzi w stan Przełamania.
 później, do końca walki, traci Umiejętności wykorzystujące ramiona.
 
-#### Szlochająca Ropucha
+#### Zapłakana Ropucha
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -2264,7 +2264,7 @@ później, do końca walki, traci Umiejętności wykorzystujące ramiona.
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr   | Wartość                                                                                                                                                                                              |
 | ---------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -2276,7 +2276,7 @@ później, do końca walki, traci Umiejętności wykorzystujące ramiona.
 
 *Opis:* Część
 
-##### Lewe Oko
+##### Lewe oko
 
 | Parametr          | Wartość                                                                                                                                                                                  |
 | ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -2289,7 +2289,7 @@ później, do końca walki, traci Umiejętności wykorzystujące ramiona.
 
 *Opis:* Część
 
-##### Prawe Oko
+##### Prawe oko
 
 | Parametr          | Wartość                                                                                                                                                                                  |
 | ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -2338,7 +2338,7 @@ później, do końca walki, traci Umiejętności wykorzystujące ramiona.
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Neutral | obrona: blok |          7 |         +5 |      1 |    1 |
 
-#### Zhańbiony Worek Krwi
+#### Upadły Bukłak Krwi
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -2358,19 +2358,19 @@ później, do końca walki, traci Umiejętności wykorzystujące ramiona.
 
 *Opis:* jednostka
 
-##### Umiejętność: Grzmotnięcie z Twardej Krwi
+##### Umiejętność: Grzmotnięcie Twardej Krwi
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Obuch |          4 |         +3 |      2 |    1 |
 
-##### Umiejętność: Bezcelowa Wściekłość
+##### Umiejętność: Bezcelowy gniew
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Obuch |          5 |         +3 |      3 |    1 |
 
-##### Umiejętność: Niepohamowane Zbicie
+##### Umiejętność: Niepohamowane uderzenie z góry
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
@@ -2384,13 +2384,13 @@ później, do końca walki, traci Umiejętności wykorzystujące ramiona.
 
 **Pasywki:**
 
-- **Niezdarne Wysysanie Krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 5~10% zadanych obrażeń
-- **Twardnienie Krwi** — po zakończeniu Ataku: jeżeli cel ma 8+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
-- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
+- **Niezdarne wysysanie krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 5~10% zadanych obrażeń
+- **Krzepnięcie krwi** — po zakończeniu Ataku: jeżeli cel ma 8+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
+- **Pragnienie krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Młot na Krwiożerców** — przy użyciu Umiejętności, jeżeli cel ma 10+ [Rozdarcie], zamiast nakładać [Rozdarcie] zadaje +30% obrażeń
+- **Młot na Krwiopijców** — przy użyciu Umiejętności, jeżeli cel ma 10+ [Rozdarcie], zamiast nakładać [Rozdarcie] zadaje +30% obrażeń
 
-#### Zrozpaczony Worek Krwi
+#### Zrozpaczony Bukłak Krwi
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -2410,19 +2410,19 @@ Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zy
 
 *Opis:* jednostka
 
-##### Umiejętność: Grzmotnięcie z Twardej Krwi
+##### Umiejętność: Grzmotnięcie Twardej Krwi
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Obuch |          4 |         +3 |      2 |    1 |
 
-##### Umiejętność: Bezcelowa Wściekłość
+##### Umiejętność: Bezcelowy gniew
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Obuch |          5 |         +3 |      3 |    1 |
 
-##### Umiejętność: Niepohamowane Zbicie
+##### Umiejętność: Niepohamowane uderzenie z góry
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
@@ -2436,13 +2436,13 @@ Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zy
 
 **Pasywki:**
 
-- **Niezdarne Wysysanie Krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 5~10% zadanych obrażeń
-- **Twardnienie Krwi** — po zakończeniu Ataku: jeżeli cel ma 8+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
-- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
+- **Niezdarne wysysanie krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 5~10% zadanych obrażeń
+- **Krzepnięcie krwi** — po zakończeniu Ataku: jeżeli cel ma 8+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
+- **Pragnienie krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Młot na Krwiożerców** — przy użyciu Umiejętności, jeżeli cel ma 10+ [Rozdarcie], zamiast nakładać [Rozdarcie] zadaje +30% obrażeń
+- **Młot na Krwiopijców** — przy użyciu Umiejętności, jeżeli cel ma 10+ [Rozdarcie], zamiast nakładać [Rozdarcie] zadaje +30% obrażeń
 
-#### Obłąkany Krwiożerca Modniś
+#### Oszalały Krwiopijca Elegant
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -2462,25 +2462,25 @@ Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zy
 
 *Opis:* jednostka
 
-##### Umiejętność: Festiwal, Festiwal!
+##### Umiejętność: Festyn, festyn!
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Przebiorę Cię
+##### Umiejętność: Przebierzemy cię
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          7 |         +5 |      1 |    1 |
 
-##### Umiejętność: Mamy dla Was Event!
+##### Umiejętność: Jeszcze jedna atrakcja!
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Kłucie |          6 |         +5 |      2 |    1 |
 
-##### Umiejętność: Nie Pędź Mnie
+##### Umiejętność: Nie poganiaj mnie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -2494,18 +2494,18 @@ Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zy
 
 **Pasywki:**
 
-- **Wygłodniały i Zwiędnięty** — Początek walki: zyskuje [Zwiędnięcie]
-- **Wysysanie Krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 20% zadanych obrażeń
-- **Twardnienie Krwi** — po zakończeniu Ataku: jeżeli cel ma 5+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
-- **Pragnienie Krwi** — - priorytet: cele z [Krwawienie]
+- **Głód i zgrzybiałość** — Początek walki: zyskuje [Zwiędnięcie]
+- **Wysysanie krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 20% zadanych obrażeń
+- **Krzepnięcie krwi** — po zakończeniu Ataku: jeżeli cel ma 5+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
+- **Pragnienie krwi** — - priorytet: cele z [Krwawienie]
 - Koniec tury: jeżeli nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 Wzrost Poziomu Ataku w następnej turze
 - Koniec tury: jeżeli zadała obrażenia w tej turze, przywraca 5 SP
-- **Krwawa Uczta** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa Uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki.
+- **Krwawa uczta** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa Uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki.
 gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole bitwy wynurza się na powierzchnię.
-- **Zakrwawione Ostrza Nożyc** — przy 2+ [Zakrwawione Ostrza Nożyc], ostrza nożyc są wzmocnione.
-- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Krwawe ostrza nożyc** — przy 2+ [Zakrwawione Ostrza Nożyc], ostrza nożyc są wzmocnione.
+- **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
-#### Szalony Krwiożerca Modniś
+#### Obłąkany Krwiopijca Elegant
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -2525,25 +2525,25 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 *Opis:* jednostka
 
-##### Umiejętność: Więcej, Przybywajcie!
+##### Umiejętność: Więcej, przychodźcie!
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          2 |         +5 |      2 |    1 |
 
-##### Umiejętność: Zjem Jeszcze Trochę
+##### Umiejętność: Zjem jeszcze trochę
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          6 |         +8 |      1 |    1 |
 
-##### Umiejętność: Raj w Ustach!
+##### Umiejętność: Smak będzie niebiański!
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Kłucie |          6 |         +5 |      2 |    1 |
 
-##### Umiejętność: Z Ciebie Szczurzy Zwynd!
+##### Umiejętność: Wyglądasz jak szczur!
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -2557,18 +2557,18 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 **Pasywki:**
 
-- **Wygłodniały i Zwiędnięty** — Początek walki: zyskuje [Zwiędnięcie]
-- **Wysysanie Krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 20% zadanych obrażeń
-- **Twardnienie Krwi** — po zakończeniu Ataku: jeżeli cel ma 5+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
-- **Pragnienie Krwi** — - priorytet: cele z [Krwawienie]
+- **Głód i zgrzybiałość** — Początek walki: zyskuje [Zwiędnięcie]
+- **Wysysanie krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 20% zadanych obrażeń
+- **Krzepnięcie krwi** — po zakończeniu Ataku: jeżeli cel ma 5+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
+- **Pragnienie krwi** — - priorytet: cele z [Krwawienie]
 - Koniec tury: jeżeli nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 Wzrost Poziomu Ataku w następnej turze
 - Koniec tury: jeżeli zadała obrażenia w tej turze, przywraca 5 SP
-- **Krwawa Uczta** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa Uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki.
+- **Krwawa uczta** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa Uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki.
 gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole bitwy wynurza się na powierzchnię.
-- **Zakrwawione Ostrza Nożyc** — przy 2+ [Zakrwawione Ostrza Nożyc], ostrza nożyc są wzmocnione.
-- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Krwawe ostrza nożyc** — przy 2+ [Zakrwawione Ostrza Nożyc], ostrza nożyc są wzmocnione.
+- **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
-#### Krwiożerca ze Szczęśliwej Parady
+#### Krwiopijca ze Szczęśliwego Pochodu
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -2588,19 +2588,19 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 *Opis:* jednostka
 
-##### Umiejętność: Witajcie na Festiwalu Czarów!
+##### Umiejętność: Zapraszamy na Festyn Cudów!
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Kłucie |          4 |         +6 |      1 |    1 |
 
-##### Umiejętność: Dołącz do Radosnej Parady!
+##### Umiejętność: Dołącz do radosnego pochodu!
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Cięcie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Zakwitnij Uśmiechami Radości!
+##### Umiejętność: Niech zakwitną uśmiechy radości!
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -2614,24 +2614,24 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 **Pasywki:**
 
-- **Świąteczny Nastrój** — zyskuje 1 [Gorączka Święta] za każdym razem, gdy efekty Umiejętności nakładają na jednostkę pozytywny Efekt (1 raz na typ Efektu)
+- **Festynowy nastrój** — zyskuje 1 [Gorączka Święta] za każdym razem, gdy efekty Umiejętności nakładają na jednostkę pozytywny Efekt (1 raz na typ Efektu)
 
 Początek tury: zyskuje [Gorączka Święta] równe liczbie innych sojuszników (maks. 3)
 Koniec tury: traci [Gorączka Święta] równe liczbie sojuszników poległych w tej turze
 Koniec tury: przywraca SP równe własnego [Gorączka Święta] (nie uruchamia się przy SP równym -45)
 
 Koniec tury: przy 8+ [Gorączka Święta] używa w następnej turze potężnej Umiejętności
-- **Wysysanie Krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 20% zadanych obrażeń
-- **Twardnienie Krwi** — po zakończeniu Ataku: jeżeli cel ma 5+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
-- **Pragnienie Krwi** — - priorytet: cele z [Krwawienie]
+- **Wysysanie krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 20% zadanych obrażeń
+- **Krzepnięcie krwi** — po zakończeniu Ataku: jeżeli cel ma 5+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
+- **Pragnienie krwi** — - priorytet: cele z [Krwawienie]
 - Koniec tury: jeżeli nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 Wzrost Poziomu Ataku w następnej turze
 - Koniec tury: jeżeli zadała obrażenia w tej turze, przywraca 5 SP
-- **Krwawa Uczta** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa Uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki.
+- **Krwawa uczta** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa Uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki.
 gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole bitwy wynurza się na powierzchnię.
-- **Wygłodniały i Zwiędnięty** — Początek walki: zyskuje [Zwiędnięcie]
-- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Głód i zgrzybiałość** — Początek walki: zyskuje [Zwiędnięcie]
+- **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
-#### Krwiożerca z Radosnej Parady
+#### Krwiopijca z Radosnego Pochodu
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -2651,19 +2651,19 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 *Opis:* jednostka
 
-##### Umiejętność: Witajcie na Festiwalu Czarów!
+##### Umiejętność: Zapraszamy na Festyn Cudów!
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Kłucie |          4 |         +6 |      1 |    1 |
 
-##### Umiejętność: Wszyscy do Tańca w Rytm!
+##### Umiejętność: Tańczmy wszyscy krok w krok!
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Cięcie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Zanurkuj w Śpiewie!
+##### Umiejętność: Śpiewajmy radośnie!
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -2677,24 +2677,24 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 **Pasywki:**
 
-- **Świąteczny Nastrój** — zyskuje 1 [Gorączka Święta] za każdym razem, gdy efekty Umiejętności nakładają na jednostkę pozytywny Efekt (1 raz na typ Efektu)
+- **Festynowy nastrój** — zyskuje 1 [Gorączka Święta] za każdym razem, gdy efekty Umiejętności nakładają na jednostkę pozytywny Efekt (1 raz na typ Efektu)
 
 Początek tury: zyskuje [Gorączka Święta] równe liczbie innych sojuszników (maks. 3)
 Koniec tury: traci [Gorączka Święta] równe liczbie sojuszników poległych w tej turze
 Koniec tury: przywraca SP równe własnego [Gorączka Święta] (nie uruchamia się przy SP równym -45)
 
 Koniec tury: przy 8+ [Gorączka Święta] używa w następnej turze potężnej Umiejętności
-- **Wysysanie Krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 20% zadanych obrażeń
-- **Twardnienie Krwi** — po zakończeniu Ataku: jeżeli cel ma 5+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
-- **Pragnienie Krwi** — - priorytet: cele z [Krwawienie]
+- **Wysysanie krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 20% zadanych obrażeń
+- **Krzepnięcie krwi** — po zakończeniu Ataku: jeżeli cel ma 5+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
+- **Pragnienie krwi** — - priorytet: cele z [Krwawienie]
 - Koniec tury: jeżeli nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 Wzrost Poziomu Ataku w następnej turze
 - Koniec tury: jeżeli zadała obrażenia w tej turze, przywraca 5 SP
-- **Krwawa Uczta** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa Uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki.
+- **Krwawa uczta** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa Uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki.
 gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole bitwy wynurza się na powierzchnię.
-- **Wygłodniały i Zwiędnięty** — Początek walki: zyskuje [Zwiędnięcie]
-- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Głód i zgrzybiałość** — Początek walki: zyskuje [Zwiędnięcie]
+- **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
-#### Krwiożerca „Duch” Nieudanej Pokuty
+#### Krwiopijca “Duch” Bez Skruchy
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -2714,19 +2714,19 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 *Opis:* jednostka
 
-##### Umiejętność: Proszę odpowiedzieć na ankietę.
+##### Umiejętność: Proszę odpowiedzieć na pytania.
 
 | Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Obuch |          4 |         +3 |      2 |    1 |
 
-##### Umiejętność: Nie! Nie Przerywaj Mi!
+##### Umiejętność: Proszę mi nie przerywać!
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Obuch |          6 |         +7 |      1 |    1 |
 
-##### Umiejętność: Zblakła Cierpliwość
+##### Umiejętność: Wyblakła cierpliwość
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
@@ -2740,17 +2740,17 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 **Pasywki:**
 
-- **Wygłodniały i Zwiędnięty** — Początek walki: zyskuje [Zwiędnięcie]
-- **Wysysanie Krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Twardnienie Krwi** — po zakończeniu Ataku: jeżeli cel ma 5+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
-- **Pragnienie Krwi** — - priorytet: cele z [Krwawienie]
+- **Głód i zgrzybiałość** — Początek walki: zyskuje [Zwiędnięcie]
+- **Wysysanie krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
+- **Krzepnięcie krwi** — po zakończeniu Ataku: jeżeli cel ma 5+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
+- **Pragnienie krwi** — - priorytet: cele z [Krwawienie]
 - Koniec tury: jeżeli nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 Wzrost Poziomu Ataku w następnej turze
 - Koniec tury: jeżeli zadała obrażenia w tej turze, przywraca 5 SP
-- **Krwawa Uczta** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa Uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki.
+- **Krwawa uczta** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa Uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki.
 gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole bitwy wynurza się na powierzchnię.
-- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
-#### Krwiożerca „Duch” Modlitw
+#### Krwiopijca “Duch” Modlitwy
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -2770,19 +2770,19 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 *Opis:* jednostka
 
-##### Umiejętność: Proszę odpowiedzieć na ankietę.
+##### Umiejętność: Proszę odpowiedzieć na pytania.
 
 | Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Obuch |          4 |         +3 |      2 |    1 |
 
-##### Umiejętność: Nie! Nie Przerywaj Mi!
+##### Umiejętność: Proszę mi nie przerywać!
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Obuch |          6 |         +7 |      1 |    1 |
 
-##### Umiejętność: Zblakła Cierpliwość
+##### Umiejętność: Wyblakła cierpliwość
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
@@ -2796,15 +2796,15 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 **Pasywki:**
 
-- **Wygłodniały i Zwiędnięty** — Początek walki: zyskuje [Zwiędnięcie]
-- **Wysysanie Krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Twardnienie Krwi** — po zakończeniu Ataku: jeżeli cel ma 5+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
-- **Pragnienie Krwi** — - priorytet: cele z [Krwawienie]
+- **Głód i zgrzybiałość** — Początek walki: zyskuje [Zwiędnięcie]
+- **Wysysanie krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
+- **Krzepnięcie krwi** — po zakończeniu Ataku: jeżeli cel ma 5+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
+- **Pragnienie krwi** — - priorytet: cele z [Krwawienie]
 - Koniec tury: jeżeli nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 Wzrost Poziomu Ataku w następnej turze
 - Koniec tury: jeżeli zadała obrażenia w tej turze, przywraca 5 SP
-- **Krwawa Uczta** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa Uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki.
+- **Krwawa uczta** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa Uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki.
 gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole bitwy wynurza się na powierzchnię.
-- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 ## Część: Canto VII · część 3 (`a1c7p3`)
 
@@ -2816,10 +2816,10 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 **Spotkanie 1 · Walka z Anomalią** (sektor 1) — *Żałosna Klęska*
 
-- **Fala 1:** Peccatulum Pychy ×2 (poz. 46); Peccatulum Żądzy ×2 (poz. 46)
-- **Fala 2:** Peccatula Rozpusty? ×2 (poz. 46); Peccatula Pychy? ×2 (poz. 46)
+- **Fala 1:** Peccatulum Superbiae ×2 (poz. 46); Peccatulum Luxuriae ×2 (poz. 46)
+- **Fala 2:** Peccatulum Luxuriae? ×2 (poz. 46); Peccatulum Superbiae? ×2 (poz. 46)
 
-#### Peccatulum Pychy
+#### Peccatulum Superbiae
 
 *Wystąpienia w tej części: ×2 w 1 spotkaniu (poz. 46).*
 
@@ -2846,19 +2846,19 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 *Opis:* Część
 
-##### Umiejętność: Grinding
+##### Umiejętność: Mielenie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          4 |         +7 |      1 |    1 |
 
-##### Umiejętność: Dumne Miażdżenie
+##### Umiejętność: Pyszne zmiażdżenie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          4 |         +2 |      2 |    1 |
 
-#### Peccatulum Żądzy
+#### Peccatulum Luxuriae
 
 *Wystąpienia w tej części: ×2 w 1 spotkaniu (poz. 46).*
 
@@ -2885,19 +2885,19 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 *Opis:* Część
 
-##### Umiejętność: Ściągnięcie
+##### Umiejętność: Rąbnięcie z góry
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          5 |         +6 |      1 |    1 |
 
-##### Umiejętność: Przebijające Pożądanie
+##### Umiejętność: Przeszywająca żądza
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |          3 |         +4 |      2 |    1 |
 
-#### Peccatula Rozpusty?
+#### Peccatulum Luxuriae?
 
 *Wystąpienia w tej części: ×2 w 1 spotkaniu (poz. 46).*
 
@@ -2912,7 +2912,7 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                               |
 | ----------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
@@ -2924,19 +2924,19 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 *Opis:* Część
 
-##### Umiejętność: Przygniecenie
+##### Umiejętność: Przyszpilenie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |          4 |         +7 |      1 |    1 |
 
-##### Umiejętność: Przebite Pożądanie
+##### Umiejętność: Przebite pożądanie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |          5 |         +4 |      2 |    1 |
 
-##### Umiejętność: Stłumione Pożądanie
+##### Umiejętność: Stłumione pożądanie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -2948,7 +2948,7 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 | ---: | ------ | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | obrona: blok |         10 |        +10 |      1 |    1 |
 
-#### Peccatula Pychy?
+#### Peccatulum Superbiae?
 
 *Wystąpienia w tej części: ×2 w 1 spotkaniu (poz. 46).*
 
@@ -2963,7 +2963,7 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                             |
 | ----------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
@@ -2981,13 +2981,13 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          4 |         +4 |      2 |    1 |
 
-##### Umiejętność: Rozgniotenie
+##### Umiejętność: Zmiażdżenie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Dumny Zgniot
+##### Umiejętność: Zmiażdżenie pychą
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -3053,9 +3053,9 @@ Skończyliśmy to już raz; pewnie damy radę i tym razem.
 
 *Walka po tym wyborze:*
 
-- **Fala 1:** Elegancki Worek Krwi ×1 (poz. 45); Przystrojony Worek Krwi ×1 (poz. 45); Upiorny Worek Krwi ×1 (poz. 45); Upiorny Worek Krwi ×1 (poz. 45); Obłąkany Krwiożerca Modniś ×1 (poz. 60); Szalony Krwiożerca Modniś ×1 (poz. 60); Elegancki Worek Krwi ×1 (poz. 45) (wsparcie); Przystrojony Worek Krwi ×1 (poz. 45) (wsparcie); Upiorny Worek Krwi ×1 (poz. 45) (wsparcie); Upiorny Worek Krwi ×1 (poz. 45) (wsparcie); Obłąkany Krwiożerca Modniś ×1 (poz. 60) (wsparcie); Szalony Krwiożerca Modniś ×1 (poz. 60) (wsparcie); Elegancki Worek Krwi ×1 (poz. 45) (wsparcie); Przystrojony Worek Krwi ×1 (poz. 45) (wsparcie); Upiorny Worek Krwi ×1 (poz. 45) (wsparcie); Upiorny Worek Krwi ×1 (poz. 45) (wsparcie); Obłąkany Krwiożerca Modniś ×1 (poz. 60) (wsparcie); Szalony Krwiożerca Modniś ×1 (poz. 60) (wsparcie)
+- **Fala 1:** Wystrojony Bukłak Krwi ×1 (poz. 45); Przyozdobiony Bukłak Krwi ×1 (poz. 45); Upiorny Bukłak Krwi ×1 (poz. 45); Upiorny Bukłak Krwi ×1 (poz. 45); Oszalały Krwiopijca Elegant ×1 (poz. 60); Obłąkany Krwiopijca Elegant ×1 (poz. 60); Wystrojony Bukłak Krwi ×1 (poz. 45) (wsparcie); Przyozdobiony Bukłak Krwi ×1 (poz. 45) (wsparcie); Upiorny Bukłak Krwi ×1 (poz. 45) (wsparcie); Upiorny Bukłak Krwi ×1 (poz. 45) (wsparcie); Oszalały Krwiopijca Elegant ×1 (poz. 60) (wsparcie); Obłąkany Krwiopijca Elegant ×1 (poz. 60) (wsparcie); Wystrojony Bukłak Krwi ×1 (poz. 45) (wsparcie); Przyozdobiony Bukłak Krwi ×1 (poz. 45) (wsparcie); Upiorny Bukłak Krwi ×1 (poz. 45) (wsparcie); Upiorny Bukłak Krwi ×1 (poz. 45) (wsparcie); Oszalały Krwiopijca Elegant ×1 (poz. 60) (wsparcie); Obłąkany Krwiopijca Elegant ×1 (poz. 60) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Elegancki Worek Krwi, Przystrojony Worek Krwi, Upiorny Worek Krwi, Obłąkany Krwiożerca Modniś, Szalony Krwiożerca Modniś.*
+*Opis przy wcześniejszym spotkaniu: Wystrojony Bukłak Krwi, Przyozdobiony Bukłak Krwi, Upiorny Bukłak Krwi, Oszalały Krwiopijca Elegant, Obłąkany Krwiopijca Elegant.*
 
 **Wybór 2:** Kierujemy się do Konfesjonału.
 
@@ -3178,9 +3178,9 @@ Maszyna zaczyna się dziwacznie deformować — po czym przed nami zjawia się p
 
 *Walka po tym wyborze:*
 
-- **Fala 1:** Peccatula Gniewu?? ×1 (poz. 48)
+- **Fala 1:** Peccatulum Irae?? ×1 (poz. 48)
 
-#### Peccatula Gniewu??
+#### Peccatulum Irae??
 
 *Wystąpienia w tej części: ×2 w 2 spotkaniach (poz. 48).*
 
@@ -3193,7 +3193,7 @@ Maszyna zaczyna się dziwacznie deformować — po czym przed nami zjawia się p
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                                                 |
 | ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -3205,7 +3205,7 @@ Maszyna zaczyna się dziwacznie deformować — po czym przed nami zjawia się p
 
 *Opis:* Część
 
-##### Umiejętność: Kolejne Sztychy (×3)
+##### Umiejętność: Dźganie (×3)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -3217,7 +3217,7 @@ Maszyna zaczyna się dziwacznie deformować — po czym przed nami zjawia się p
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Cięcie |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Erupcja Wściekłości
+##### Umiejętność: Wybuch gniewu
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
@@ -3279,9 +3279,9 @@ Maszyna zaczyna się dziwacznie deformować — po czym przed nami zjawia się p
 
 *Walka po tym wyborze:*
 
-- **Fala 1:** Peccatula Gniewu?? ×1 (poz. 48)
+- **Fala 1:** Peccatulum Irae?? ×1 (poz. 48)
 
-*Opis przy wcześniejszym spotkaniu: Peccatula Gniewu??.*
+*Opis przy wcześniejszym spotkaniu: Peccatulum Irae??.*
 
 **Wybór 3:** Odpuszczamy.
 
@@ -3291,9 +3291,9 @@ Postanowiliśmy zignorować loszkę i iść dalej.
 
 **Spotkanie 2 · Walka z bossem** (sektor 1) — *Żałosna Klęska*
 
-- **Fala 1:** Cierpiący Miś ×1 (poz. 48)
+- **Fala 1:** Obolały Miś ×1 (poz. 48)
 
-#### Cierpiący Miś
+#### Obolały Miś
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 48).*
 
@@ -3348,7 +3348,7 @@ Szczególnie tępy gwóźdź wbija się w skórę Grzesznika...
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                                                        |
 | ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -3360,43 +3360,43 @@ Szczególnie tępy gwóźdź wbija się w skórę Grzesznika...
 
 *Opis:* Część
 
-##### Umiejętność: Wyrażenie Miłości
+##### Umiejętność: Okazywanie czułości
 
 | Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Obuch |          4 |         +4 |      1 |    1 |
 
-##### Umiejętność: Drapanie
+##### Umiejętność: Drapnięcie
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Cięcie |          6 |         +6 |      1 |    1 |
 
-##### Umiejętność: Dzikie Drapanie
+##### Umiejętność: Dzikie drapanie
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Cięcie |          4 |         +4 |      2 |    1 |
 
-##### Umiejętność: Nieśmiałe Wyrażenie Miłości
+##### Umiejętność: Nieśmiała czułość
 
 | Poz. | Grzech   | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | -------------- | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | obrona: kontra |          6 |         +6 |      1 |    1 |
 
-##### Umiejętność: Brutalne Wyrażenie Miłości
+##### Umiejętność: Szorstka czułość
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Obuch |          8 |         +8 |      1 |    1 |
 
-##### Umiejętność: Smutny Uścisk
+##### Umiejętność: Smutny uścisk
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Kłucie |          1 |         +1 |      1 |    1 |
 
-##### Umiejętność: Tęskniony Uścisk Dawnych Czasów
+##### Umiejętność: Tęskny uścisk z dawnych lat
 
 | Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -3638,9 +3638,9 @@ Gdy przebiliśmy się przez ciernie, każdy Grzesznik miał ciało nabite kolcam
 
 **Spotkanie 3 · Walka z bossem** (sektor 1) — *Wielka Przygoda*
 
-- **Fala 1:** Łowca Róż ×1 (poz. 49); Kolczasta Pętla ×1 (poz. 49) (wsparcie)
+- **Fala 1:** Łowczyni Róż ×1 (poz. 49); Kolczasta Pętla ×1 (poz. 49) (wsparcie)
 
-#### Łowca Róż
+#### Łowczyni Róż
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 49).*
 
@@ -3657,7 +3657,7 @@ Gdy przebiliśmy się przez ciernie, każdy Grzesznik miał ciało nabite kolcam
 
 *Zapowiedź pojawia się w walce, zanim wydarzenie się zacznie.*
 
-**Punkt wyboru 1**
+**Punkt wyboru 1** — Łowca Róż
 
 *Zapowiedź:* Łowca Róż mistrzowsko kręci Kolczastą Pętlą nad własną głową.
 
@@ -3679,7 +3679,7 @@ Widok wijącego się w bólu Grzesznika zdaje się rozpędzać Łowcę Róż.
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                                                                      |
 | ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -3691,25 +3691,25 @@ Widok wijącego się w bólu Grzesznika zdaje się rozpędzać Łowcę Róż.
 
 *Opis:* Część
 
-##### Umiejętność: Kolczasty Bicz
+##### Umiejętność: Kolczasty bicz
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          4 |         +7 |      1 |    1 |
 
-##### Umiejętność: Machnięcie Biczem
+##### Umiejętność: Trzask bicza
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          5 |         +4 |      2 |    1 |
 
-##### Umiejętność: Dusząca Korona Cierni
+##### Umiejętność: Dusząca korona cierniowa
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Kłucie |          5 |        +10 |      1 |    1 |
 
-##### Umiejętność: Cofnięcie Bicza
+##### Umiejętność: Zwinięcie bicza
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -3721,13 +3721,13 @@ Widok wijącego się w bólu Grzesznika zdaje się rozpędzać Łowcę Róż.
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Kłucie |          4 |         +4 |      4 |    5 |
 
-##### Umiejętność: Owinięcie Biczem
+##### Umiejętność: Owinięcie biczem
 
 | Poz. | Grzech   | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | obrona: blok |         10 |        +10 |      1 |    1 |
 
-##### Umiejętność: Pętla Chwytająca
+##### Umiejętność: Chwytająca pętla
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -3735,8 +3735,8 @@ Widok wijącego się w bólu Grzesznika zdaje się rozpędzać Łowcę Róż.
 
 **Pasywki:**
 
-- **Rumak z Cierni** — zyskuje Szybkość równą liczbie utworzonych na polu jednostek „Kolczasta Pętla”
-- **Splecione Ciernie** — przy 40% HP lub mniej przybiera nowy wzorzec
+- **Rumak spleciony z pnączy** — zyskuje Szybkość równą liczbie utworzonych na polu jednostek „Kolczasta Pętla”
+- **Splątane cierniste pnącza** — przy 40% HP lub mniej przybiera nowy wzorzec
 co turę nakłada [Rozdarcie] każdemu wrogowi w wysokości jego Szybkości
 nakłada 2 [Kolczasta Pętla]
 z każdą upływającą turą zyskuje po 2 [Wzrost Poziomu Ataku] i [Spadek Poziomu Obrony] (maks. 12)
@@ -3756,7 +3756,7 @@ z każdą upływającą turą zyskuje po 2 [Wzrost Poziomu Ataku] i [Spadek Pozi
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                     |
 | ----------------- | --------------------------------------------------------------------------- |
@@ -3768,7 +3768,7 @@ z każdą upływającą turą zyskuje po 2 [Wzrost Poziomu Ataku] i [Spadek Pozi
 
 *Opis:* Część
 
-##### Umiejętność: Cierń
+##### Umiejętność: Ciernie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -3780,9 +3780,9 @@ z każdą upływającą turą zyskuje po 2 [Wzrost Poziomu Ataku] i [Spadek Pozi
 
 **Spotkanie 4 · Walka** (sektor 1) — *Izolatorium Tych, Którzy Nie Porzucili Pragnienia*
 
-- **Fala 1:** Pączkujący Worek Krwi ×3 (poz. 47); Pączkujący Krwiożerca ×1 (poz. 63); Rozwinięty Krwiożerca ×1 (poz. 63); Rozkwitły Krwiożerca ×1 (poz. 63)
+- **Fala 1:** Pączkujący Bukłak Krwi ×3 (poz. 47); Rozkwitający Krwiopijca ×1 (poz. 63); Rozkwitły Krwiopijca ×1 (poz. 63); W pełni rozkwitły Krwiopijca ×1 (poz. 63)
 
-#### Pączkujący Worek Krwi
+#### Pączkujący Bukłak Krwi
 
 *Wystąpienia w tej części: ×6 w 2 spotkaniach (poz. 47).*
 
@@ -3802,19 +3802,19 @@ z każdą upływającą turą zyskuje po 2 [Wzrost Poziomu Ataku] i [Spadek Pozi
 
 *Opis:* jednostka
 
-##### Umiejętność: Dźgnięcie z Twardej Krwi
+##### Umiejętność: Pchnięcie Twardej Krwi
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Kłucie |          4 |         +7 |      1 |    1 |
 
-##### Umiejętność: Cięcie z Twardej Krwi
+##### Umiejętność: Cięcie Twardej Krwi
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Cięcie |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Wzmocnione Cięcie z Twardej Krwi
+##### Umiejętność: Wzmocnione cięcie Twardej Krwi
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -3829,25 +3829,25 @@ z każdą upływającą turą zyskuje po 2 [Wzrost Poziomu Ataku] i [Spadek Pozi
 **Pasywki:**
 
 - **Carmilla** — Początek tury: zadaje losowemu wrogowi stałe obrażenia równe 5% jego HP.
-- **Kropla Pożywienia** — po zakończeniu Ataku: przywraca Korpusowi i Części HP równe połowę obrażeń zadanych własnymi Umiejętnościami ataku
+- **Kropla pożywienia** — po zakończeniu Ataku: przywraca Korpusowi i Części HP równe połowę obrażeń zadanych własnymi Umiejętnościami ataku
 - przy 100% HP zyskuje 2 [Wzrost Poziomu Ataku] w następnej turze. (do 2 razy)
 w zależności od procentu przywróconego HP kumuluje następujące efekty:
 - przy wartości 1+: zyskuje 3 Wzrost Poziomu Obrony na każdym Początku tury
 - przy wartości 2+: zyskuje 3 [Wzrost Poziomu Ataku] na każdym Początku tury
 - przy wartości 3+: Min. i Maks. Szybkość +2
 - przy wartości 5+: zyskuje 3 [Wzrost Mocy Ataku] na każdym Początku tury
-- **Jeden Duszący Kwiat** — po zakończeniu Ataku nakłada 1 [Mała Carmilla]
+- **Jeden dławiący kwiat** — po zakończeniu Ataku nakłada 1 [Mała Carmilla]
 jeżeli cel ma [Krwawienie], po zakończeniu Ataku nakłada dodatkowo 1 [Mała Carmilla]
-- **Wysysanie Krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Twardnienie Krwi** — po zakończeniu Ataku: jeżeli cel ma 8+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
-- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
+- **Wysysanie krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
+- **Krzepnięcie krwi** — po zakończeniu Ataku: jeżeli cel ma 8+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
+- **Pragnienie krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Zakrwawione Ostrza Nożyc** — przy 1+ [Zakrwawione Ostrza Nożyc], ostrza nożyc są wzmocnione.
-- **Worek Krwi** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
+- **Krwawe ostrza nożyc** — przy 1+ [Zakrwawione Ostrza Nożyc], ostrza nożyc są wzmocnione.
+- **Bukłak Krwi** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
 zyskuje 1 [Skrzepnięta Krew] za każdym razem, gdy traci 20% HP.
 jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy śmierci zwiększa [Krwawa Uczta] o 30
 
-#### Pączkujący Krwiożerca
+#### Rozkwitający Krwiopijca
 
 *Wystąpienia w tej części: ×3 w 2 spotkaniach (poz. 63) · też jako wsparcie.*
 
@@ -3867,25 +3867,25 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 *Opis:* jednostka
 
-##### Umiejętność: Festiwal, Festiwal!
+##### Umiejętność: Festyn, festyn!
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Przebiorę Cię
+##### Umiejętność: Przebierzemy cię
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          7 |         +5 |      1 |    1 |
 
-##### Umiejętność: Mamy dla Was Event!
+##### Umiejętność: Jeszcze jedna atrakcja!
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Kłucie |          6 |         +5 |      2 |    1 |
 
-##### Umiejętność: Nie Pędź Mnie
+##### Umiejętność: Nie poganiaj mnie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -3900,28 +3900,28 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 **Pasywki:**
 
 - **Carmilla** — Początek tury: zadaje losowemu wrogowi stałe obrażenia równe 5% jego HP.
-- **Kropla Pożywienia** — po zakończeniu Ataku: przywraca Korpusowi i Części HP równe połowę obrażeń zadanych własnymi Umiejętnościami ataku
+- **Kropla pożywienia** — po zakończeniu Ataku: przywraca Korpusowi i Części HP równe połowę obrażeń zadanych własnymi Umiejętnościami ataku
 - przy 100% HP zyskuje 2 [Wzrost Poziomu Ataku] w następnej turze. (do 2 razy)
 w zależności od procentu przywróconego HP kumuluje następujące efekty:
 - przy wartości 1+: zyskuje 3 Wzrost Poziomu Obrony na każdym Początku tury
 - przy wartości 2+: zyskuje 3 [Wzrost Poziomu Ataku] na każdym Początku tury
 - przy wartości 3+: Min. i Maks. Szybkość +2
 - przy wartości 5+: zyskuje 3 [Wzrost Mocy Ataku] na każdym Początku tury
-- **Jeden Duszący Kwiat** — po zakończeniu Ataku nakłada 1 [Mała Carmilla]
+- **Jeden dławiący kwiat** — po zakończeniu Ataku nakłada 1 [Mała Carmilla]
 jeżeli cel ma [Krwawienie], po zakończeniu Ataku nakłada dodatkowo 1 [Mała Carmilla]
-- **Wygłodniały i Zwiędnięty** — Początek walki: zyskuje [Zwiędnięcie]
-- **Wysysanie Krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 20% zadanych obrażeń
-- **Twardnienie Krwi** — po zakończeniu Ataku: jeżeli cel ma 5+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
-- **Pragnienie Krwi** — - priorytet: cele z [Krwawienie]
+- **Głód i zgrzybiałość** — Początek walki: zyskuje [Zwiędnięcie]
+- **Wysysanie krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 20% zadanych obrażeń
+- **Krzepnięcie krwi** — po zakończeniu Ataku: jeżeli cel ma 5+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
+- **Pragnienie krwi** — - priorytet: cele z [Krwawienie]
 - Koniec tury: jeżeli nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 Wzrost Poziomu Ataku w następnej turze
 - Koniec tury: jeżeli zadała obrażenia w tej turze, przywraca 5 SP
-- **Krwawa Uczta** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa Uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki.
+- **Krwawa uczta** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa Uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki.
 gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole bitwy wynurza się na powierzchnię.
-- **Zakrwawione Ostrza Nożyc** — przy 2+ [Zakrwawione Ostrza Nożyc], ostrza nożyc są wzmocnione.
-- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
-- **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
+- **Krwawe ostrza nożyc** — przy 2+ [Zakrwawione Ostrza Nożyc], ostrza nożyc są wzmocnione.
+- **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Stała panika** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
 
-#### Rozwinięty Krwiożerca
+#### Rozkwitły Krwiopijca
 
 *Wystąpienia w tej części: ×3 w 2 spotkaniach (poz. 63) · też jako wsparcie.*
 
@@ -3941,19 +3941,19 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 *Opis:* jednostka
 
-##### Umiejętność: Proszę odpowiedzieć na ankietę.
+##### Umiejętność: Proszę odpowiedzieć na pytania.
 
 | Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Obuch |          4 |         +3 |      2 |    1 |
 
-##### Umiejętność: Nie! Nie Przerywaj Mi!
+##### Umiejętność: Proszę mi nie przerywać!
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Obuch |          6 |         +7 |      1 |    1 |
 
-##### Umiejętność: Zblakła Cierpliwość
+##### Umiejętność: Wyblakła cierpliwość
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
@@ -3968,27 +3968,27 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 **Pasywki:**
 
 - **Carmilla** — Początek tury: zadaje losowemu wrogowi stałe obrażenia równe 5% jego HP.
-- **Kropla Pożywienia** — po zakończeniu Ataku: przywraca Korpusowi i Części HP równe połowę obrażeń zadanych własnymi Umiejętnościami ataku
+- **Kropla pożywienia** — po zakończeniu Ataku: przywraca Korpusowi i Części HP równe połowę obrażeń zadanych własnymi Umiejętnościami ataku
 - przy 100% HP zyskuje 2 [Wzrost Poziomu Ataku] w następnej turze. (do 2 razy)
 w zależności od procentu przywróconego HP kumuluje następujące efekty:
 - przy wartości 1+: zyskuje 3 Wzrost Poziomu Obrony na każdym Początku tury
 - przy wartości 2+: zyskuje 3 [Wzrost Poziomu Ataku] na każdym Początku tury
 - przy wartości 3+: Min. i Maks. Szybkość +2
 - przy wartości 5+: zyskuje 3 [Wzrost Mocy Ataku] na każdym Początku tury
-- **Jeden Duszący Kwiat** — po zakończeniu Ataku nakłada 1 [Mała Carmilla]
+- **Jeden dławiący kwiat** — po zakończeniu Ataku nakłada 1 [Mała Carmilla]
 jeżeli cel ma [Krwawienie], po zakończeniu Ataku nakłada dodatkowo 1 [Mała Carmilla]
-- **Wygłodniały i Zwiędnięty** — Początek walki: zyskuje [Zwiędnięcie]
-- **Wysysanie Krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Twardnienie Krwi** — po zakończeniu Ataku: jeżeli cel ma 5+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
-- **Pragnienie Krwi** — - priorytet: cele z [Krwawienie]
+- **Głód i zgrzybiałość** — Początek walki: zyskuje [Zwiędnięcie]
+- **Wysysanie krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
+- **Krzepnięcie krwi** — po zakończeniu Ataku: jeżeli cel ma 5+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
+- **Pragnienie krwi** — - priorytet: cele z [Krwawienie]
 - Koniec tury: jeżeli nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 Wzrost Poziomu Ataku w następnej turze
 - Koniec tury: jeżeli zadała obrażenia w tej turze, przywraca 5 SP
-- **Krwawa Uczta** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa Uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki.
+- **Krwawa uczta** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa Uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki.
 gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole bitwy wynurza się na powierzchnię.
-- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
-- **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
+- **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Stała panika** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
 
-#### Rozkwitły Krwiożerca
+#### W pełni rozkwitły Krwiopijca
 
 *Wystąpienia w tej części: ×3 w 2 spotkaniach (poz. 63) · też jako wsparcie.*
 
@@ -4009,19 +4009,19 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 *Opis:* jednostka
 
-##### Umiejętność: Witajcie na Festiwalu Czarów!
+##### Umiejętność: Zapraszamy na Festyn Cudów!
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Kłucie |          4 |         +6 |      1 |    1 |
 
-##### Umiejętność: Dołącz do Radosnej Parady!
+##### Umiejętność: Dołącz do radosnego pochodu!
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Cięcie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Zakwitnij Uśmiechami Radości!
+##### Umiejętność: Niech zakwitną uśmiechy radości!
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -4036,44 +4036,44 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 **Pasywki:**
 
 - **Carmilla** — Początek tury: zadaje losowemu wrogowi stałe obrażenia równe 5% jego HP.
-- **Kropla Pożywienia** — po zakończeniu Ataku: przywraca Korpusowi i Części HP równe połowę obrażeń zadanych własnymi Umiejętnościami ataku
+- **Kropla pożywienia** — po zakończeniu Ataku: przywraca Korpusowi i Części HP równe połowę obrażeń zadanych własnymi Umiejętnościami ataku
 - przy 100% HP zyskuje 2 [Wzrost Poziomu Ataku] w następnej turze. (do 2 razy)
 w zależności od procentu przywróconego HP kumuluje następujące efekty:
 - przy wartości 1+: zyskuje 3 Wzrost Poziomu Obrony na każdym Początku tury
 - przy wartości 2+: zyskuje 3 [Wzrost Poziomu Ataku] na każdym Początku tury
 - przy wartości 3+: Min. i Maks. Szybkość +2
 - przy wartości 5+: zyskuje 3 [Wzrost Mocy Ataku] na każdym Początku tury
-- **Jeden Duszący Kwiat** — po zakończeniu Ataku nakłada 1 [Mała Carmilla]
+- **Jeden dławiący kwiat** — po zakończeniu Ataku nakłada 1 [Mała Carmilla]
 jeżeli cel ma [Krwawienie], po zakończeniu Ataku nakłada dodatkowo 1 [Mała Carmilla]
-- **Świąteczny Nastrój** — zyskuje 1 [Gorączka Święta] za każdym razem, gdy efekty Umiejętności nakładają na jednostkę pozytywny Efekt (1 raz na typ Efektu)
+- **Festynowy nastrój** — zyskuje 1 [Gorączka Święta] za każdym razem, gdy efekty Umiejętności nakładają na jednostkę pozytywny Efekt (1 raz na typ Efektu)
 
 Początek tury: zyskuje [Gorączka Święta] równe liczbie innych sojuszników (maks. 3)
 Koniec tury: traci [Gorączka Święta] równe liczbie sojuszników poległych w tej turze
 Koniec tury: przywraca SP równe własnego [Gorączka Święta] (nie uruchamia się przy SP równym -45)
 
 Koniec tury: przy 8+ [Gorączka Święta] używa w następnej turze potężnej Umiejętności
-- **Wysysanie Krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 20% zadanych obrażeń
-- **Twardnienie Krwi** — po zakończeniu Ataku: jeżeli cel ma 5+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
-- **Pragnienie Krwi** — - priorytet: cele z [Krwawienie]
+- **Wysysanie krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 20% zadanych obrażeń
+- **Krzepnięcie krwi** — po zakończeniu Ataku: jeżeli cel ma 5+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
+- **Pragnienie krwi** — - priorytet: cele z [Krwawienie]
 - Koniec tury: jeżeli nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 Wzrost Poziomu Ataku w następnej turze
 - Koniec tury: jeżeli zadała obrażenia w tej turze, przywraca 5 SP
-- **Krwawa Uczta** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa Uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki.
+- **Krwawa uczta** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa Uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki.
 gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole bitwy wynurza się na powierzchnię.
-- **Wygłodniały i Zwiędnięty** — Początek walki: zyskuje [Zwiędnięcie]
-- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
-- **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
+- **Głód i zgrzybiałość** — Początek walki: zyskuje [Zwiędnięcie]
+- **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Stała panika** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
 
 **Spotkanie 5 · Walka** (sektor 1) — *Izolatorium Tych, Którzy Nie Porzucili Pragnienia*
 
-- **Fala 1:** Pączkujący Worek Krwi ×3 (poz. 47); Rozwinięty Krwiożerca ×1 (poz. 63); Rozkwitły Krwiożerca ×1 (poz. 63); Pączkujący Krwiożerca ×1 (poz. 63) (wsparcie); Pączkujący Krwiożerca ×1 (poz. 63) (wsparcie); Rozwinięty Krwiożerca ×1 (poz. 63) (wsparcie); Rozkwitły Krwiożerca ×1 (poz. 63) (wsparcie)
+- **Fala 1:** Pączkujący Bukłak Krwi ×3 (poz. 47); Rozkwitły Krwiopijca ×1 (poz. 63); W pełni rozkwitły Krwiopijca ×1 (poz. 63); Rozkwitający Krwiopijca ×1 (poz. 63) (wsparcie); Rozkwitający Krwiopijca ×1 (poz. 63) (wsparcie); Rozkwitły Krwiopijca ×1 (poz. 63) (wsparcie); W pełni rozkwitły Krwiopijca ×1 (poz. 63) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Pączkujący Worek Krwi, Rozwinięty Krwiożerca, Rozkwitły Krwiożerca, Pączkujący Krwiożerca.*
+*Opis przy wcześniejszym spotkaniu: Pączkujący Bukłak Krwi, Rozkwitły Krwiopijca, W pełni rozkwitły Krwiopijca, Rozkwitający Krwiopijca.*
 
 **Spotkanie 6 · Walka z bossem** (sektor 1) — *Izolatorium Tych, Którzy Nie Porzucili Pragnienia*
 
-- **Fala 1:** Pączkujący Fikser Zachodniego Cinq ×1 (poz. 50); Pączkujący Fikser Zwei ×1 (poz. 50)
+- **Fala 1:** Pączkujący Fikser Cinq Zachód ×1 (poz. 50); Pączkujący Fikser Zwei ×1 (poz. 50)
 
-#### Pączkujący Fikser Zachodniego Cinq
+#### Pączkujący Fikser Cinq Zachód
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 50).*
 
@@ -4093,7 +4093,7 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                                                             |
 | ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -4105,13 +4105,13 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 *Opis:* Część
 
-##### Umiejętność: Ksssh
+##### Umiejętność: Ksss
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Kłucie |          4 |         +8 |      1 |    1 |
 
-##### Umiejętność: Hnnnhhhhhh
+##### Umiejętność: Hnnnhhh
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -4123,19 +4123,19 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Kłucie |          5 |        +12 |      1 |    1 |
 
-##### Umiejętność: Ksssh
+##### Umiejętność: Ksss
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Kłucie |          4 |         +4 |      4 |    1 |
 
-##### Umiejętność: Knnh
+##### Umiejętność: Kik
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Kłucie |          4 |         +8 |      1 |    1 |
 
-##### Umiejętność: Kchhh
+##### Umiejętność: Kiiiik
 
 | Poz. | Grzech | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------------ | ---------: | ---------: | -----: | ---: |
@@ -4161,7 +4161,7 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                                                            |
 | ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
@@ -4173,25 +4173,25 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 *Opis:* Część
 
-##### Umiejętność: Kiiihhhhnnhhh
+##### Umiejętność: Kiiiiiiik
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Knnhgh nhhnnh
+##### Umiejętność: Kii iik
 
 | Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Cięcie |          3 |         +4 |      3 |    1 |
 
-##### Umiejętność: Knngghh
+##### Umiejętność: Kiiik
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Obuch |          5 |         +4 |      3 |    1 |
 
-##### Umiejętność: Knnh
+##### Umiejętność: Kik
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -4199,15 +4199,15 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 **Spotkanie 7 · Walka** (sektor 1) — *200 Lat po Zniknięciu*
 
-- **Fala 1:** Upiorny Worek Krwi ×1 (poz. 45); Upiorny Worek Krwi ×1 (poz. 45); Elegancki Worek Krwi ×1 (poz. 45); Przystrojony Worek Krwi ×1 (poz. 45); Krwiożerca „Duch” Nieudanej Pokuty ×1 (poz. 60); Krwiożerca „Duch” Nieudanej Pokuty ×1 (poz. 60); Obłąkany Krwiożerca Modniś ×1 (poz. 60) (wsparcie); Szalony Krwiożerca Modniś ×1 (poz. 60) (wsparcie); Worek Krwi z Bolesnej Parady ×1 (poz. 45) (wsparcie); Worek Krwi z Tylnej Parady ×1 (poz. 45) (wsparcie); Krwiożerca ze Szczęśliwej Parady ×1 (poz. 63) (wsparcie); Krwiożerca z Radosnej Parady ×1 (poz. 63) (wsparcie); Krwiożerca „Duch” Nieudanej Pokuty ×1 (poz. 60) (wsparcie); Obłąkany Krwiożerca Modniś ×1 (poz. 60) (wsparcie); Krwiożerca ze Szczęśliwej Parady ×1 (poz. 63) (wsparcie); Krwiożerca z Radosnej Parady ×1 (poz. 63) (wsparcie); Krwiożerca „Duch” Nieudanej Pokuty ×1 (poz. 60) (wsparcie); Szalony Krwiożerca Modniś ×1 (poz. 60) (wsparcie)
+- **Fala 1:** Upiorny Bukłak Krwi ×1 (poz. 45); Upiorny Bukłak Krwi ×1 (poz. 45); Wystrojony Bukłak Krwi ×1 (poz. 45); Przyozdobiony Bukłak Krwi ×1 (poz. 45); Krwiopijca “Duch” Bez Skruchy ×1 (poz. 60); Krwiopijca “Duch” Bez Skruchy ×1 (poz. 60); Oszalały Krwiopijca Elegant ×1 (poz. 60) (wsparcie); Obłąkany Krwiopijca Elegant ×1 (poz. 60) (wsparcie); Bukłak Krwi z Bolesnego Pochodu ×1 (poz. 45) (wsparcie); Bukłak Krwi z Ogona Pochodu ×1 (poz. 45) (wsparcie); Krwiopijca ze Szczęśliwego Pochodu ×1 (poz. 63) (wsparcie); Krwiopijca z Radosnego Pochodu ×1 (poz. 63) (wsparcie); Krwiopijca “Duch” Bez Skruchy ×1 (poz. 60) (wsparcie); Oszalały Krwiopijca Elegant ×1 (poz. 60) (wsparcie); Krwiopijca ze Szczęśliwego Pochodu ×1 (poz. 63) (wsparcie); Krwiopijca z Radosnego Pochodu ×1 (poz. 63) (wsparcie); Krwiopijca “Duch” Bez Skruchy ×1 (poz. 60) (wsparcie); Obłąkany Krwiopijca Elegant ×1 (poz. 60) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Upiorny Worek Krwi, Elegancki Worek Krwi, Przystrojony Worek Krwi, Krwiożerca „Duch” Nieudanej Pokuty, Obłąkany Krwiożerca Modniś, Szalony Krwiożerca Modniś, Worek Krwi z Bolesnej Parady, Worek Krwi z Tylnej Parady, Krwiożerca ze Szczęśliwej Parady, Krwiożerca z Radosnej Parady.*
+*Opis przy wcześniejszym spotkaniu: Upiorny Bukłak Krwi, Wystrojony Bukłak Krwi, Przyozdobiony Bukłak Krwi, Krwiopijca “Duch” Bez Skruchy, Oszalały Krwiopijca Elegant, Obłąkany Krwiopijca Elegant, Bukłak Krwi z Bolesnego Pochodu, Bukłak Krwi z Ogona Pochodu, Krwiopijca ze Szczęśliwego Pochodu, Krwiopijca z Radosnego Pochodu.*
 
 **Spotkanie 8 · Walka z bossem** (sektor 1) — *Los Dotkniętych Chorobą*
 
-- **Fala 1:** Ksiądz ×1 (poz. 70); Golibroda ×1 (poz. 70); Dulcynea (wariant 2) ×1 (poz. 85)
+- **Fala 1:** Proboszcz ×1 (poz. 70); Balwierz ×1 (poz. 70); Dulcynea (wariant 2) ×1 (poz. 85)
 
-#### Ksiądz
+#### Proboszcz
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 70).*
 
@@ -4227,7 +4227,7 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                                                                   |
 | ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -4239,19 +4239,19 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 *Opis:* Część
 
-##### Umiejętność: Grzech, którego Nie Wybaczą...
+##### Umiejętność: Niezmywalny grzech…
 
 | Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Kłucie |          5 |         +7 |      1 |    1 |
 
-##### Umiejętność: Zasłużona Pokuta...
+##### Umiejętność: Zasłużona kara…
 
 | Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Kłucie |          5 |         +4 |      2 |    1 |
 
-##### Umiejętność: Myślałeś Dziś o Krwi?
+##### Umiejętność: Myślałeś dziś o krwi?
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -4263,25 +4263,25 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Kłucie |          6 |         +4 |      2 |    1 |
 
-##### Umiejętność: Więcej, więcej krwi...!
+##### Umiejętność: Więcej krwi…!
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Kłucie |          5 |         +7 |      1 |    1 |
 
-##### Umiejętność: Jakże Obfita...
+##### Umiejętność: Jakaż obfitość…
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |          5 |         +4 |      3 |    1 |
 
-##### Umiejętność: Pojednanie dla Rodziny
+##### Umiejętność: Poświęcenie dla rodziny
 
 | Poz. | Grzech        | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | obrona: blok |         10 |         +4 |      1 |    1 |
 
-##### Umiejętność: Krwi...
+##### Umiejętność: Krwi…
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -4289,11 +4289,11 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 **Pasywki:**
 
-- **Wygłodniały i Zwiędnięty** — Początek walki: zyskuje [Zwiędnięcie]
-- **Krwawa Uczta** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa Uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki.
+- **Głód i zgrzybiałość** — Początek walki: zyskuje [Zwiędnięcie]
+- **Krwawa uczta** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa Uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki.
 gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole bitwy wypływa na powierzchnię.
 
-#### Golibroda
+#### Balwierz
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 70).*
 
@@ -4313,7 +4313,7 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                                                                              |
 | ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
@@ -4325,37 +4325,37 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 *Opis:* Część
 
-##### Umiejętność: Poszatkuję Cię Pięknie!
+##### Umiejętność: Ładnie cię wytnę!
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Cięcie |          5 |         +6 |      1 |    1 |
 
-##### Umiejętność: Jeszcze Ostrościej
+##### Umiejętność: Jeszcze ostrzej
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Cięcie |          6 |         +4 |      2 |    1 |
 
-##### Umiejętność: CIACH!!
+##### Umiejętność: Ciach!!
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          4 |         +4 |      3 |    1 |
 
-##### Umiejętność: Teraz Twoja Kolej
+##### Umiejętność: Teraz twoja kolej
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          6 |         +4 |      2 |    1 |
 
-##### Umiejętność: Poszatkuję Was Wspólnie!
+##### Umiejętność: Wytnę was razem!
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          3 |         +5 |      4 |    1 |
 
-##### Umiejętność: Brzydkie Rzeczy Mi Niepotrzebne!!
+##### Umiejętność: Nie potrzebuję brzydkich rzeczy!!
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -4363,16 +4363,16 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 **Pasywki:**
 
-- **Wygłodniały i Zwiędnięty** — Początek walki: zyskuje [Zwiędnięcie]
-- **Ciebie Wytnę Pierwszego!** — priorytet: [Cel Szycia].
-- **Nie Potrzebuję Brzydkich Rzeczy!!** — jeżeli istnieją wrogowie z HP równym 30% lub mniej, używa Umiejętności „Nie Potrzebuję Brzydkich Rzeczy!!”.
-- **Krew... Krew... Krew...!** — Koniec tury: jeżeli jest w Panice, na początku następnej tury dochodzi do siebie z Paniki, a SP wraca do 0.
+- **Głód i zgrzybiałość** — Początek walki: zyskuje [Zwiędnięcie]
+- **Ciebie wytnę pierwszego!** — priorytet: [Cel Szycia].
+- **Nie potrzebuję brzydkich rzeczy!!** — jeżeli istnieją wrogowie z HP równym 30% lub mniej, używa Umiejętności „Nie Potrzebuję Brzydkich Rzeczy!!”.
+- **Krew… krew… krew…!** — Koniec tury: jeżeli jest w Panice, na początku następnej tury dochodzi do siebie z Paniki, a SP wraca do 0.
 przy dochodzeniu do siebie z Paniki:
 - zużywa 30 [Krwawa Uczta], by zyskać 2 [Wzrost Mocy Ataku] i 1 [Zakrwawione Ostrza Nożyc] w następnej turze, oraz przywraca 20 SP.
 - jeżeli nie udało się zużyć [Krwawa Uczta], zyskuje 30 [Krwawienie], natychmiast uruchamia obrażenia od [Krwawienie], po czym traci 3 Licznika [Krwawienie]. Następnie w następnej turze zyskuje 2 [Wzrost Mocy Ataku], 2 [Wzrost Obrażeń] i przywraca 20 SP.
-- **To Jeszcze Nie Koniec** — przybiera nowy wzorzec przy 40% Maks. HP tej jednostki
+- **To jeszcze nie koniec** — przybiera nowy wzorzec przy 40% Maks. HP tej jednostki
 po zmianie wzorca zyskuje co turę 10 [Krwawienie] i 2 [Zakrwawione Ostrza Nożyc].
-- **Krwawa Uczta** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa Uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki.
+- **Krwawa uczta** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa Uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki.
 gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole bitwy wypływa na powierzchnię.
 
 #### Dulcynea (wariant 2)
@@ -4395,7 +4395,7 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                                                                    |
 | ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -4407,43 +4407,43 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 *Opis:* Część
 
-##### Umiejętność: Z gracją...
+##### Umiejętność: Szlachetnie…
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          4 |         +6 |      2 |    1 |
 
-##### Umiejętność: Krok Pełen Gracji...
+##### Umiejętność: Krok pełen gracji…
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Kłucie |          6 |         +6 |      1 |    1 |
 
-##### Umiejętność: Ruch z Pięknem...
+##### Umiejętność: Ruchy pełne piękna…
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Kłucie |          6 |         +6 |      1 |    1 |
 
-##### Umiejętność: Przywołaj Widownię Bliżej...
+##### Umiejętność: Skiń na widownię…
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Kłucie |          5 |         +4 |      2 |    1 |
 
-##### Umiejętność: Parada Cudów
+##### Umiejętność: Parada cudów
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |          4 |         +4 |      2 |    6 |
 
-##### Umiejętność: I to wszystko, co robi...
+##### Umiejętność: Tylko to w kółko powtarza…
 
 | Poz. | Grzech   | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | -------------- | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | obrona: kontra |          5 |         +4 |      2 |    1 |
 
-##### Umiejętność: Finale
+##### Umiejętność: Finał
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -4451,21 +4451,21 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 **Pasywki:**
 
-- **Parada Szczęścia** — przybiera nowy wzorzec, gdy HP tej jednostki po raz pierwszy spada do 66% lub mniej
+- **Parada szczęścia** — przybiera nowy wzorzec, gdy HP tej jednostki po raz pierwszy spada do 66% lub mniej
 
 po zmianie wzorca:
 - Min. i Maks. Szybkość +1
 - zmienia własne [Kwitnące Ciernie] w [Krwawo Utkany Cierń]
 - co turę wszyscy sojusznicy zyskują 3 [Gorączka Święta] i 3 [Kwitnące Ciernie]
-- **Wieczna Parada Szczęścia** — przybiera nowy wzorzec, gdy HP tej jednostki po raz pierwszy spada do 33% lub mniej
+- **Wieczna parada szczęścia** — przybiera nowy wzorzec, gdy HP tej jednostki po raz pierwszy spada do 33% lub mniej
 
 po zmianie wzorca:
 - Min. i Maks. Szybkość +2
 - używa potężnej Umiejętności, po czym Osłabia Odporność na Cięcia, Przebicie i Uderzenie (+0.5)
 - zmienia własne [Kwitnące Ciernie] i [Krwawo Utkany Cierń] w [Ulepiony z Krwi Cierń]
 - co turę wszyscy sojusznicy zyskują 5 [Gorączka Święta] i 5 [Kwitnące Ciernie]
-- **Krwawa Uczta** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa Uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki. gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole bitwy wypełnia powierzchnię.
-- **Wygłodniały i Zwiędnięty** — Początek walki: zyskuje [Zwiędnięcie]
+- **Krwawa uczta** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa Uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki. gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole bitwy wypełnia powierzchnię.
+- **Głód i zgrzybiałość** — Początek walki: zyskuje [Zwiędnięcie]
 
 **Spotkanie 9 · Walka z bossem** (sektor 1) — *Karuzela*
 
@@ -4491,7 +4491,7 @@ po zmianie wzorca:
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                                                        |
 | ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -4509,55 +4509,55 @@ po zmianie wzorca:
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Obuch |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Zadanie Rany
+##### Umiejętność: Zranienie
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Obuch |          2 |         +4 |      2 |    1 |
 
-##### Umiejętność: Krwawa Radość
+##### Umiejętność: Krwawa radość
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Obuch |          5 |         +9 |      1 |    1 |
 
-##### Umiejętność: Ekstaza Krwi
+##### Umiejętność: Ekstaza krwi
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |          3 |         +3 |      3 |    1 |
 
-##### Umiejętność: Sztuka Twardej Krwi Don Quixote nr 4 - Rozpłatanie
+##### Umiejętność: Twarda Krew Don Quixote, forma 4 - Wycięcie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Kłucie |          3 |         +5 |      2 |    1 |
 
-##### Umiejętność: Sztuka Twardej Krwi Don Quixote nr 11 - Przebicie
+##### Umiejętność: Twarda Krew Don Quixote, forma 11 - Przebicie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Kłucie |          3 |         +3 |      3 |    1 |
 
-##### Umiejętność: Sztuka Twardej Krwi Don Quixote nr 2 - Twarda Krew
+##### Umiejętność: Twarda Krew Don Quixote, forma 2 - Twarda Krew
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          4 |         +3 |      4 |    6 |
 
-##### Umiejętność: Wariant Don Quixote: Sancho Arts 4 - Tropienie
+##### Umiejętność: Wariant Don Quixote: Sancho, forma 4 - Tropienie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Cięcie |          3 |         +5 |      2 |    1 |
 
-##### Umiejętność: Wariant Don Quixote: Sancho Arts 3 - Zasadzka
+##### Umiejętność: Wariant Don Quixote: Sancho, forma 3 - Zasadzka
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Cięcie |          2 |         +4 |      3 |    1 |
 
-##### Umiejętność: Wariant Don Quixote: Sancho Arts 2 - La Sangre
+##### Umiejętność: Wariant Don Quixote: Sancho, forma 2 - La Sangre
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -4571,14 +4571,14 @@ po zmianie wzorca:
 
 **Pasywki:**
 
-- **Porywające Opowieści, Bijące Serce** — przy 80%, 60% i 40% HP przestaje tracić HP i przybiera nowy wzorzec
+- **Opowieści, w które się zasłuchałam, i bicie serca** — przy 80%, 60% i 40% HP przestaje tracić HP i przybiera nowy wzorzec
 po zmianie wzorca dochodzi do siebie z Przełamania, a Szybkość w następnej turze wynosi 10
-- **We Śnie** — Początek walki: zyskuje [Senne Wahanie].
+- **Jak we śnie** — Początek walki: zyskuje [Senne Wahanie].
 Początek walki: uśpiona krew przesiąkająca pole bitwy wynurza się, zwiększając [Krwawa Uczta] o 400.
 
 **Spotkanie 10 · Walka z bossem** (sektor 1) — *Śniący La Manchaland*
 
-- **Fala 1:** Don Quixote ×1 (poz. 90); Gondola ×1 (poz. 45) (wsparcie); Gondola ×1 (poz. 45) (wsparcie); Gondola ×1 (poz. 45) (wsparcie); Gondola ×1 (poz. 45) (wsparcie); Gondola ×1 (poz. 45) (wsparcie); Gondola ×1 (poz. 45) (wsparcie); Gondola ×1 (poz. 45) (wsparcie); Elegancki Worek Krwi (wariant 2) ×1 (poz. 45) (wsparcie); Obłąkany Krwiożerca Modniś (wariant 2) ×1 (poz. 60) (wsparcie); Złowrogi Worek Krwi ×1 (poz. 45) (wsparcie); Krwiożerca „Duch” Modlitw ×1 (poz. 60) (wsparcie); Worek Krwi z Tylnej Parady (wariant 3) ×1 (poz. 45) (wsparcie); Krwiożerca ze Szczęśliwej Parady (wariant 3) ×1 (poz. 63) (wsparcie); Don Quixote (wariant 2) ×1 (poz. 90) (wsparcie); Skrzepnięty Sen ×1 (poz. 45) (wsparcie); Przebijająca Włócznia ×1 (poz. 45) (wsparcie); Wspomnienia Śnionej Przygody ×1 (poz. 45) (wsparcie)
+- **Fala 1:** Don Quixote ×1 (poz. 90); Gondola ×1 (poz. 45) (wsparcie); Gondola ×1 (poz. 45) (wsparcie); Gondola ×1 (poz. 45) (wsparcie); Gondola ×1 (poz. 45) (wsparcie); Gondola ×1 (poz. 45) (wsparcie); Gondola ×1 (poz. 45) (wsparcie); Gondola ×1 (poz. 45) (wsparcie); Wystrojony Bukłak Krwi (wariant 2) ×1 (poz. 45) (wsparcie); Oszalały Krwiopijca Elegant (wariant 2) ×1 (poz. 60) (wsparcie); Złowrogi Bukłak Krwi ×1 (poz. 45) (wsparcie); Krwiopijca “Duch” Modlitwy ×1 (poz. 60) (wsparcie); Bukłak Krwi z Ogona Pochodu (wariant 3) ×1 (poz. 45) (wsparcie); Krwiopijca ze Szczęśliwego Pochodu (wariant 3) ×1 (poz. 63) (wsparcie); Don Quixote (wariant 2) ×1 (poz. 90) (wsparcie); Skrzepły Sen ×1 (poz. 45) (wsparcie); Przebijająca Włócznia ×1 (poz. 45) (wsparcie); Wspomnienia Wyśnionej Przygody ×1 (poz. 45) (wsparcie)
 
 #### Don Quixote
 
@@ -4606,13 +4606,13 @@ Początek walki: uśpiona krew przesiąkająca pole bitwy wynurza się, zwiększ
 
 *Opis:* Boss
 
-##### Umiejętność: Nieskończony Festiwal
+##### Umiejętność: Niekończący się festyn
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |         10 |         +5 |      1 |    7 |
 
-##### Umiejętność: Wieczny Festiwal
+##### Umiejętność: Wieczny festyn
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
@@ -4620,11 +4620,11 @@ Początek walki: uśpiona krew przesiąkająca pole bitwy wynurza się, zwiększ
 
 **Pasywki:**
 
-- **Wygłodniały i Zwiędnięty** — Początek walki: zyskuje [Wygłodniały i Zwiędnięty]
-- **Przymusowy Arbitraż Złotej Gałęzi** — Początek walki: zyskuje [Przymusowy Arbitraż Złotej Gałęzi].
-- **HP Rdzenia Ustalone na 1** — HP Korpusu nie spada poniżej 1.
-- **La Manchaland, Porzucony i Gnijący** — generuje Gondole wypełnione Bloodfiendami i Bloodbagami w stałych odstępach. gdy Gondola się generuje, określona liczba Bloodfiendów i Bloodbagów może pojawić się na polu bitwy.
-- **No to… kolejne okrążenie.** — jeżeli [Wieczny Diabelski Młyn] wynosi 0 i nie ma wrogów do pojawienia się w następnej turze — na koniec tury lub podczas fazy walki — przechodzi do następnej Fazy.
+- **Głód i zgrzybiałość** — Początek walki: zyskuje [Wygłodniały i Zwiędnięty]
+- **Wymuszony arbitraż Złotej Gałęzi** — Początek walki: zyskuje [Przymusowy Arbitraż Złotej Gałęzi].
+- **HP rdzenia nie spada poniżej 1** — HP Korpusu nie spada poniżej 1.
+- **Porzucona, gnijąca La Manchaland** — generuje Gondole wypełnione Bloodfiendami i Bloodbagami w stałych odstępach. gdy Gondola się generuje, określona liczba Bloodfiendów i Bloodbagów może pojawić się na polu bitwy.
+- **Znów… znów się kręcimy.** — jeżeli [Wieczny Diabelski Młyn] wynosi 0 i nie ma wrogów do pojawienia się w następnej turze — na koniec tury lub podczas fazy walki — przechodzi do następnej Fazy.
 
 #### Gondola
 
@@ -4652,13 +4652,13 @@ Początek walki: uśpiona krew przesiąkająca pole bitwy wynurza się, zwiększ
 
 *Opis:* jednostka
 
-##### Umiejętność: WYPUŚĆCIE!!!WYPUŚĆCIE!!!
+##### Umiejętność: Wypuśćcie mnie!!! Wypuśćcie mnie!!!
 
 | Poz. | Grzech   | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | obrona: blok |          3 |         +3 |      1 |    1 |
 
-##### Umiejętność: WYBUCHA!! WYBUCHA!!!!
+##### Umiejętność: Wybuchnie!! Wybuchnie!!!!
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
@@ -4668,7 +4668,7 @@ Początek walki: uśpiona krew przesiąkająca pole bitwy wynurza się, zwiększ
 
 - **Rozpryskująca się Twarda Krew** — gdy jednostka ginie od ataku wroga lub obrażeń Efektu, zwiększa [Krwawa Uczta] o 30 i zwiększa o 2 zasób E.G.O losowej Afinności. nie uruchamia się, jeżeli jednostka zabiła się sama.
 
-#### Elegancki Worek Krwi (wariant 2)
+#### Wystrojony Bukłak Krwi (wariant 2)
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 45) · też jako wsparcie.*
 
@@ -4687,7 +4687,7 @@ Początek walki: uśpiona krew przesiąkająca pole bitwy wynurza się, zwiększ
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                           |
 | ----------------- | ------------------------------------------------------------------------------------------------- |
@@ -4699,19 +4699,19 @@ Początek walki: uśpiona krew przesiąkająca pole bitwy wynurza się, zwiększ
 
 *Opis:* Część
 
-##### Umiejętność: Dźgnięcie z Twardej Krwi (×2)
+##### Umiejętność: Pchnięcie Twardej Krwi (×2)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Kłucie |          4 |         +7 |      1 |    1 |
 
-##### Umiejętność: Cięcie z Twardej Krwi
+##### Umiejętność: Cięcie Twardej Krwi
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Cięcie |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Wzmocnione Cięcie z Twardej Krwi
+##### Umiejętność: Wzmocnione cięcie Twardej Krwi
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -4725,17 +4725,17 @@ Początek walki: uśpiona krew przesiąkająca pole bitwy wynurza się, zwiększ
 
 **Pasywki:**
 
-- **Wysysanie Krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Twardnienie Krwi** — po zakończeniu Ataku: jeżeli cel ma 8+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
-- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
+- **Wysysanie krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
+- **Krzepnięcie krwi** — po zakończeniu Ataku: jeżeli cel ma 8+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
+- **Pragnienie krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Zakrwawione Ostrza Nożyc** — przy 1+ [Zakrwawione Ostrza Nożyc], ostrza nożyc są wzmocnione.
-- **Worek Krwi** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
+- **Krwawe ostrza nożyc** — przy 1+ [Zakrwawione Ostrza Nożyc], ostrza nożyc są wzmocnione.
+- **Bukłak Krwi** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
 zyskuje 1 [Skrzepnięta Krew] za każdym razem, gdy traci 20% HP.
 jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy śmierci zwiększa [Krwawa Uczta] o 30
-- **Ten Wybuchowy Obłęd!** — jeżeli na koniec tury jeszcze żyje, w następnej turze używa samodetonującej Umiejętności. jeżeli na koniec tury, w której użyła samodetonującej Umiejętności, nadal żyje — ginie.
+- **Chcę oszaleć i wybuchnąć!** — jeżeli na koniec tury jeszcze żyje, w następnej turze używa samodetonującej Umiejętności. jeżeli na koniec tury, w której użyła samodetonującej Umiejętności, nadal żyje — ginie.
 
-#### Obłąkany Krwiożerca Modniś (wariant 2)
+#### Oszalały Krwiopijca Elegant (wariant 2)
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 60) · też jako wsparcie.*
 
@@ -4754,7 +4754,7 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                           |
 | ----------------- | ------------------------------------------------------------------------------------------------- |
@@ -4766,25 +4766,25 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 *Opis:* Część
 
-##### Umiejętność: Festiwal, Festiwal! (×2)
+##### Umiejętność: Festyn, festyn! (×2)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Przebiorę Cię
+##### Umiejętność: Przebierzemy cię
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          7 |         +5 |      1 |    1 |
 
-##### Umiejętność: Mamy dla Was Event!
+##### Umiejętność: Jeszcze jedna atrakcja!
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Kłucie |          6 |         +5 |      2 |    1 |
 
-##### Umiejętność: Nie Pędź Mnie
+##### Umiejętność: Nie poganiaj mnie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -4798,17 +4798,17 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 **Pasywki:**
 
-- **Wygłodniały i Zwiędnięty** — Początek walki: zyskuje [Zwiędnięcie]
-- **Wysysanie Krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 20% zadanych obrażeń
-- **Twardnienie Krwi** — po zakończeniu Ataku: jeżeli cel ma 5+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
-- **Pragnienie Krwi** — - priorytet: cele z [Krwawienie]
+- **Głód i zgrzybiałość** — Początek walki: zyskuje [Zwiędnięcie]
+- **Wysysanie krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 20% zadanych obrażeń
+- **Krzepnięcie krwi** — po zakończeniu Ataku: jeżeli cel ma 5+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
+- **Pragnienie krwi** — - priorytet: cele z [Krwawienie]
 - Koniec tury: jeżeli nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 Wzrost Poziomu Ataku w następnej turze
 - Koniec tury: jeżeli zadała obrażenia w tej turze, przywraca 5 SP
-- **Krwawa Uczta** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa Uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki.
+- **Krwawa uczta** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa Uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki.
 gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole bitwy wynurza się na powierzchnię.
-- **Ten Wybuchowy Obłęd!** — jeżeli na koniec tury jeszcze żyje, w następnej turze używa samodetonującej Umiejętności. jeżeli na koniec tury, w której użyła samodetonującej Umiejętności, nadal żyje — ginie.
+- **Chcę oszaleć i wybuchnąć!** — jeżeli na koniec tury jeszcze żyje, w następnej turze używa samodetonującej Umiejętności. jeżeli na koniec tury, w której użyła samodetonującej Umiejętności, nadal żyje — ginie.
 
-#### Złowrogi Worek Krwi
+#### Złowrogi Bukłak Krwi
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 45) · też jako wsparcie.*
 
@@ -4827,7 +4827,7 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                           |
 | ----------------- | ------------------------------------------------------------------------------------------------- |
@@ -4839,19 +4839,19 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 *Opis:* Część
 
-##### Umiejętność: Smagnięcie z Twardej Krwi (×2)
+##### Umiejętność: Smagnięcie Twardej Krwi (×2)
 
 | Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Obuch |          4 |         +7 |      1 |    1 |
 
-##### Umiejętność: Wymach z Twardej Krwi
+##### Umiejętność: Zamach Twardej Krwi
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Obuch |          3 |         +3 |      3 |    1 |
 
-##### Umiejętność: Uderzenie z Twardej Krwi
+##### Umiejętność: Wzmocnione uderzenie Twardej Krwi
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
@@ -4865,16 +4865,16 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 **Pasywki:**
 
-- **Wysysanie Krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Twardnienie Krwi** — po zakończeniu Ataku: jeżeli cel ma 8+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
-- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
+- **Wysysanie krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
+- **Krzepnięcie krwi** — po zakończeniu Ataku: jeżeli cel ma 8+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
+- **Pragnienie krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Worek Krwi** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
+- **Bukłak Krwi** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
 zyskuje 1 [Skrzepnięta Krew] za każdym razem, gdy traci 20% HP.
 jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy śmierci zwiększa [Krwawa Uczta] o 30
-- **Ten Wybuchowy Obłęd!** — jeżeli na koniec tury jeszcze żyje, w następnej turze używa samodetonującej Umiejętności. jeżeli na koniec tury, w której użyła samodetonującej Umiejętności, nadal żyje — ginie.
+- **Chcę oszaleć i wybuchnąć!** — jeżeli na koniec tury jeszcze żyje, w następnej turze używa samodetonującej Umiejętności. jeżeli na koniec tury, w której użyła samodetonującej Umiejętności, nadal żyje — ginie.
 
-#### Krwiożerca „Duch” Modlitw
+#### Krwiopijca “Duch” Modlitwy
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 60) · też jako wsparcie.*
 
@@ -4893,7 +4893,7 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                           |
 | ----------------- | ------------------------------------------------------------------------------------------------- |
@@ -4905,19 +4905,19 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 *Opis:* Część
 
-##### Umiejętność: Proszę odpowiedzieć na ankietę. (×2)
+##### Umiejętność: Proszę odpowiedzieć na pytania. (×2)
 
 | Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Obuch |          4 |         +3 |      2 |    1 |
 
-##### Umiejętność: Nie! Nie Przerywaj Mi!
+##### Umiejętność: Proszę mi nie przerywać!
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Obuch |          6 |         +7 |      1 |    1 |
 
-##### Umiejętność: Zblakła Cierpliwość
+##### Umiejętność: Wyblakła cierpliwość
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
@@ -4937,15 +4937,15 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 **Pasywki:**
 
-- **Wygłodniały i Zwiędnięty** — Początek walki: zyskuje [Zwiędnięcie]
-- **Wysysanie Krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Twardnienie Krwi** — po zakończeniu Ataku: jeżeli cel ma 5+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
-- **Pragnienie Krwi** — - priorytet: cele z [Krwawienie]
+- **Głód i zgrzybiałość** — Początek walki: zyskuje [Zwiędnięcie]
+- **Wysysanie krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
+- **Krzepnięcie krwi** — po zakończeniu Ataku: jeżeli cel ma 5+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
+- **Pragnienie krwi** — - priorytet: cele z [Krwawienie]
 - Koniec tury: jeżeli nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 Wzrost Poziomu Ataku w następnej turze
 - Koniec tury: jeżeli zadała obrażenia w tej turze, przywraca 5 SP
-- **Ten Wybuchowy Obłęd!** — jeżeli na koniec tury jeszcze żyje, w następnej turze używa samodetonującej Umiejętności. jeżeli na koniec tury, w której użyła samodetonującej Umiejętności, nadal żyje — ginie.
+- **Chcę oszaleć i wybuchnąć!** — jeżeli na koniec tury jeszcze żyje, w następnej turze używa samodetonującej Umiejętności. jeżeli na koniec tury, w której użyła samodetonującej Umiejętności, nadal żyje — ginie.
 
-#### Worek Krwi z Tylnej Parady (wariant 3)
+#### Bukłak Krwi z Ogona Pochodu (wariant 3)
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 45) · też jako wsparcie.*
 
@@ -4964,7 +4964,7 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                           |
 | ----------------- | ------------------------------------------------------------------------------------------------- |
@@ -4976,13 +4976,13 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 *Opis:* Część
 
-##### Umiejętność: Wymach z Twardej Krwi
+##### Umiejętność: Zamach Twardej Krwi
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Cięcie |          4 |         +6 |      1 |    1 |
 
-##### Umiejętność: Dzikie Dźganie z Twardej Krwi
+##### Umiejętność: Dzikie dźgnięcia Twardej Krwi
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -5002,22 +5002,22 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 **Pasywki:**
 
-- **Świąteczne Dźwięki** — zyskuje 1 [Gorączka Święta] za każdym razem, gdy efekty Umiejętności nakładają na jednostkę pozytywny Efekt (1 raz na typ Efektu)
+- **Odgłosy festynu** — zyskuje 1 [Gorączka Święta] za każdym razem, gdy efekty Umiejętności nakładają na jednostkę pozytywny Efekt (1 raz na typ Efektu)
 
 Początek tury: zyskuje [Gorączka Święta] równe liczbie innych sojuszników (maks. 3)
 Koniec tury: traci [Gorączka Święta] równe liczbie sojuszników poległych w tej turze
 
 Koniec tury: przy 8+ [Gorączka Święta] używa w następnej turze potężnej Umiejętności
-- **Wysysanie Krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Twardnienie Krwi** — po zakończeniu Ataku: jeżeli cel ma 8+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
-- **Pragnienie Krwi** — priorytet: cele z [Krwawienie]
+- **Wysysanie krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
+- **Krzepnięcie krwi** — po zakończeniu Ataku: jeżeli cel ma 8+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
+- **Pragnienie krwi** — priorytet: cele z [Krwawienie]
 Koniec tury: jeżeli nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Worek Krwi** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
+- **Bukłak Krwi** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
 zyskuje 1 [Skrzepnięta Krew] i 2 [Kwitnące Ciernie] za każdym razem, gdy traci 20% HP.
 jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy śmierci zwiększa [Krwawa Uczta] o 30
-- **Ten Wybuchowy Obłęd!** — jeżeli na koniec tury jeszcze żyje, w następnej turze używa samodetonującej Umiejętności. jeżeli na koniec tury, w której użyła samodetonującej Umiejętności, nadal żyje — ginie.
+- **Chcę oszaleć i wybuchnąć!** — jeżeli na koniec tury jeszcze żyje, w następnej turze używa samodetonującej Umiejętności. jeżeli na koniec tury, w której użyła samodetonującej Umiejętności, nadal żyje — ginie.
 
-#### Krwiożerca ze Szczęśliwej Parady (wariant 3)
+#### Krwiopijca ze Szczęśliwego Pochodu (wariant 3)
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 63) · też jako wsparcie.*
 
@@ -5036,7 +5036,7 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                           |
 | ----------------- | ------------------------------------------------------------------------------------------------- |
@@ -5048,19 +5048,19 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 *Opis:* Część
 
-##### Umiejętność: Witajcie na Festiwalu Czarów!
+##### Umiejętność: Zapraszamy na Festyn Cudów!
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Kłucie |          4 |         +6 |      1 |    1 |
 
-##### Umiejętność: Dołącz do Radosnej Parady!
+##### Umiejętność: Dołącz do radosnego pochodu!
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Cięcie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Zakwitnij Uśmiechami Radości!
+##### Umiejętność: Niech zakwitną uśmiechy radości!
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -5080,22 +5080,22 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 **Pasywki:**
 
-- **Wygłodniały i Zwiędnięty** — Początek walki: zyskuje [Zwiędnięcie]
-- **Świąteczny Nastrój** — zyskuje 1 [Gorączka Święta] za każdym razem, gdy efekty Umiejętności nakładają na jednostkę pozytywny Efekt (1 raz na typ Efektu)
+- **Głód i zgrzybiałość** — Początek walki: zyskuje [Zwiędnięcie]
+- **Festynowy nastrój** — zyskuje 1 [Gorączka Święta] za każdym razem, gdy efekty Umiejętności nakładają na jednostkę pozytywny Efekt (1 raz na typ Efektu)
 
 Początek tury: zyskuje [Gorączka Święta] równe liczbie innych sojuszników (maks. 3)
 Koniec tury: traci [Gorączka Święta] równe liczbie sojuszników poległych w tej turze
 Koniec tury: przywraca SP równe własnego [Gorączka Święta] (nie uruchamia się przy SP równym -45)
 
 Koniec tury: przy 8+ [Gorączka Święta] używa w następnej turze potężnej Umiejętności
-- **Wysysanie Krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 20% zadanych obrażeń
-- **Twardnienie Krwi** — po zakończeniu Ataku: jeżeli cel ma 5+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
-- **Pragnienie Krwi** — - priorytet: cele z [Krwawienie]
+- **Wysysanie krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 20% zadanych obrażeń
+- **Krzepnięcie krwi** — po zakończeniu Ataku: jeżeli cel ma 5+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
+- **Pragnienie krwi** — - priorytet: cele z [Krwawienie]
 - Koniec tury: jeżeli nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 Wzrost Poziomu Ataku w następnej turze
 - Koniec tury: jeżeli zadała obrażenia w tej turze, przywraca 5 SP
-- **Krwawa Uczta** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa Uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki.
+- **Krwawa uczta** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa Uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki.
 gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole bitwy wynurza się na powierzchnię.
-- **Ten Wybuchowy Obłęd!** — jeżeli na koniec tury jeszcze żyje, w następnej turze używa samodetonującej Umiejętności. jeżeli na koniec tury, w której użyła samodetonującej Umiejętności, nadal żyje — ginie.
+- **Chcę oszaleć i wybuchnąć!** — jeżeli na koniec tury jeszcze żyje, w następnej turze używa samodetonującej Umiejętności. jeżeli na koniec tury, w której użyła samodetonującej Umiejętności, nadal żyje — ginie.
 
 #### Don Quixote (wariant 2)
 
@@ -5121,7 +5121,7 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                                                        |
 | ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -5133,79 +5133,79 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 *Opis:* Część
 
-##### Umiejętność: Palące Pragnienie
+##### Umiejętność: Palące pragnienie
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Obuch |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Bądź Nadziany
+##### Umiejętność: Daj się przebić
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Obuch |          5 |         +4 |      2 |    1 |
 
-##### Umiejętność: Sztuka Twardej Krwi Don Quixote nr 2 - Pal
+##### Umiejętność: Twarda Krew Don Quixote, forma 2 - Pal
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Kłucie |          5 |         +3 |      3 |    1 |
 
-##### Umiejętność: Klin z Twardej Krwi
+##### Umiejętność: Klin Twardej Krwi
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Kłucie |          3 |         +4 |      3 |    2 |
 
-##### Umiejętność: Żądza Krwi
+##### Umiejętność: Żądza krwi
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Kłucie |          2 |         +5 |      4 |    7 |
 
-##### Umiejętność: Czas Uczty Krwi
+##### Umiejętność: Pora krwawej uczty
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Obuch |          3 |         +7 |      1 |   12 |
 
-##### Umiejętność: Sztuka Twardej Krwi Don Quixote nr 4 - Rozpłatanie
+##### Umiejętność: Twarda Krew Don Quixote, forma 4 - Wycięcie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Cięcie |         10 |         +3 |      1 |    7 |
 
-##### Umiejętność: Sztuka Twardej Krwi Don Quixote nr 14: Płaszcz
+##### Umiejętność: Twarda Krew Don Quixote, forma 14 - Płaszcz
 
 | Poz. | Grzech        | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | obrona: blok |          3 |        +10 |      1 |    1 |
 
-##### Umiejętność: Słaby, Ach Słaby
+##### Umiejętność: Słabi, jakże słabi
 
 | Poz. | Grzech        | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | -------------- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | obrona: kontra |         16 |         −6 |      2 |    1 |
 
-##### Umiejętność: Krwawa Karuzela
+##### Umiejętność: Bloody-Merry-Go-Round
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Kłucie |          2 |         +2 |      4 |    7 |
 
-##### Umiejętność: Bądź Nadziany
+##### Umiejętność: Daj się nabić
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Kłucie |          5 |         +5 |      2 |    1 |
 
-##### Umiejętność: Wyższa Sztuka Twardej Krwi Don Quixote - Kula
+##### Umiejętność: Sekretna technika Twardej Krwi Don Quixote - Kula
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |         26 |         +2 |      2 |   12 |
 
-##### Umiejętność: Wyższa Sztuka Twardej Krwi Don Quixote - La Sangre
+##### Umiejętność: Sekretna technika Twardej Krwi Don Quixote - La Sangre
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -5213,19 +5213,19 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 **Pasywki:**
 
-- **Wygłodniały i Zwiędnięty** — Początek walki: zyskuje [Wygłodniały i Zwiędnięty]
-- **Przymusowy Arbitraż Złotej Gałęzi** — Początek walki: zyskuje [Przymusowy Arbitraż Złotej Gałęzi].
-- **Dla Rodziny…** — Koniec tury: jeżeli jest w Panice, na początku następnej tury dochodzi do siebie z Paniki, a SP wraca do 0.
+- **Głód i zgrzybiałość** — Początek walki: zyskuje [Wygłodniały i Zwiędnięty]
+- **Wymuszony arbitraż Złotej Gałęzi** — Początek walki: zyskuje [Przymusowy Arbitraż Złotej Gałęzi].
+- **Dla rodziny…** — Koniec tury: jeżeli jest w Panice, na początku następnej tury dochodzi do siebie z Paniki, a SP wraca do 0.
 przy dochodzeniu do siebie z Paniki:
 - zużywa 30 [Krwawa Uczta], by zyskać 2 [Wzrost Mocy Ataku] i 1 [Pośpiech] w następnej turze, oraz przywraca 30 SP.
 - jeżeli nie udało się zużyć [Krwawa Uczta], zyskuje 40 [Krwawienie], natychmiast uruchamia [Krwawienie], po czym traci 5 Licznika [Krwawienie].
 - następnie w następnej turze zyskuje 2 [Wzrost Mocy Ataku] i przywraca 30 SP
 - **Spróbuj jeszcze raz** — przy zmianie wzorca zmniejsza o połowę Siłę [Podpalenie], [Krwawienie], [Wstrząs], [Rozdarcie] i [Zatonięcie] należące do Części tej jednostki.
-- **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
-- **Krwawa Uczta** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa Uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki.
+- **Stała panika** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
+- **Krwawa uczta** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa Uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki.
 gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole bitwy wypełnia powierzchnię po brzegi.
 
-#### Skrzepnięty Sen
+#### Skrzepły Sen
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 45) · też jako wsparcie.*
 
@@ -5240,7 +5240,7 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 **Części (anatomia):**
 
-##### Okruch Snu
+##### Odłamek Snu
 
 | Parametr          | Wartość                                                                                         |
 | ----------------- | ----------------------------------------------------------------------------------------------- |
@@ -5258,12 +5258,12 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 **Pasywki:**
 
-- **Odłamek Daremnego, Naiwnego Snu** — gdy ta jednostka zostaje usunięta, zwiększa [Krwawa Uczta] o 30
+- **Odłamek próżnego, naiwnego snu** — gdy ta jednostka zostaje usunięta, zwiększa [Krwawa Uczta] o 30
 przy pokonaniu przez Grzesznika tworzy Wspomnienia Śnionej Przygody
-- **Samolubne Życzenie Kosztem Rodziny** — gdy zostaje pokonana przez Don Quixote:
+- **Samolubne pragnienie kosztem rodziny** — gdy zostaje pokonana przez Don Quixote:
 - Don Quixote zyskuje 5 [Powracający Popęd Krwi].
 - wszyscy Grzesznicy otrzymują 30 obrażeń Żądzy i zyskują po 8 Siły i Licznika [Krwawienie].
-- **Nigdy nie powinnam była śnić tego nieodpowiedzialnego snu** — jeżeli ta jednostka ma [Nieodpowiedzialny Sen], Wspomnienia Śnionej Przygody nie zostaną utworzone przy śmierci
+- **To był nieodpowiedzialny sen, którego nie wolno mi było śnić** — jeżeli ta jednostka ma [Nieodpowiedzialny Sen], Wspomnienia Śnionej Przygody nie zostaną utworzone przy śmierci
 - **Przygoda kończy się tutaj.** — Don Quixote zyskuje Tarczę na każdym Początku tury.
 
 #### Przebijająca Włócznia
@@ -5299,13 +5299,13 @@ przy pokonaniu przez Grzesznika tworzy Wspomnienia Śnionej Przygody
 
 **Pasywki:**
 
-- **Klinowe Więzienie z Twardej Krwi** — gdy ta jednostka zostaje usunięta, w następnej turze sojusznik przebit przez tę jednostkę traci stan [Zastygająca Krew].
+- **Więzy klina Twardej Krwi** — gdy ta jednostka zostaje usunięta, w następnej turze sojusznik przebit przez tę jednostkę traci stan [Zastygająca Krew].
 - **Rozpryskująca się Twarda Krew** — gdy ta jednostka zostaje usunięta, zyskuje 3 sztuk najsłabiej posiadanego zasobu E.G.O oraz 3 losowe zasoby E.G.O.
-- **Krystalizacja Krwi od Środka** — jeżeli jednostka nie zostanie usunięta do następnej tury po utworzeniu, na koniec tej tury zostaje usunięta, uruchamiając swój efekt usunięcia.
+- **Krew krystalizująca się od środka** — jeżeli jednostka nie zostanie usunięta do następnej tury po utworzeniu, na koniec tej tury zostaje usunięta, uruchamiając swój efekt usunięcia.
 następnie sojusznik przebit przez tę jednostkę otrzymuje stałe obrażenia równe 30% Maks. HP i zyskuje 10 Siły [Krwawienie] oraz 5 Licznika [Krwawienie].
-- **Całkowite Zakrzepnięcie Krwi** — gdy zostaje pokonana przez prawdziwego Don Quixote, uruchamia efekt przy śmierci, a sojusznik przebit przez tę jednostkę ginie.
+- **Krew zakrzepła do cna** — gdy zostaje pokonana przez prawdziwego Don Quixote, uruchamia efekt przy śmierci, a sojusznik przebit przez tę jednostkę ginie.
 
-#### Wspomnienia Śnionej Przygody
+#### Wspomnienia Wyśnionej Przygody
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 45) · też jako wsparcie.*
 
@@ -5331,7 +5331,7 @@ następnie sojusznik przebit przez tę jednostkę otrzymuje stałe obrażenia r�
 
 *Opis:* jednostka
 
-##### Umiejętność: Błyszczące Wspomnienia Przygody
+##### Umiejętność: Lśniące wspomnienia przygody
 
 | Poz. | Grzech | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------------ | ---------: | ---------: | -----: | ---: |
@@ -5339,9 +5339,9 @@ następnie sojusznik przebit przez tę jednostkę otrzymuje stałe obrażenia r�
 
 **Pasywki:**
 
-- **Wspomnienia Minionych Podróży** — na każdym Początku tury wszyscy Grzesznicy przywracają 5 SP.
+- **Wspomnienia minionych przygód** — na każdym Początku tury wszyscy Grzesznicy przywracają 5 SP.
 nakłada specjalny efekt na Grzesznika Don Quixote
-- **Przypomnienie o Determinacji** — gdy zostaje pokonana przez Don Quixote: Don Quixote zyskuje 3 [Spadek Mocy Ataku] w tej turze i następnej.
+- **Przypomniana determinacja** — gdy zostaje pokonana przez Don Quixote: Don Quixote zyskuje 3 [Spadek Mocy Ataku] w tej turze i następnej.
 
 ## Spotkania z Anomalią — Canto VII
 
@@ -5349,9 +5349,9 @@ Walki z Anomaliami tego rozdziału wg danych gry — numer to porządek spotkani
 
 ### Spotkanie 11
 
-- **Fala 1:** Peccatula Gniewu?? (wariant 2) ×1 (poz. 50)
+- **Fala 1:** Peccatulum Irae?? (wariant 2) ×1 (poz. 50)
 
-#### Peccatula Gniewu?? (wariant 2)
+#### Peccatulum Irae?? (wariant 2)
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 50).*
 
@@ -5364,7 +5364,7 @@ Walki z Anomaliami tego rozdziału wg danych gry — numer to porządek spotkani
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                                                 |
 | ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -5376,7 +5376,7 @@ Walki z Anomaliami tego rozdziału wg danych gry — numer to porządek spotkani
 
 *Opis:* Część
 
-##### Umiejętność: Kolejne Sztychy
+##### Umiejętność: Dźganie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -5388,7 +5388,7 @@ Walki z Anomaliami tego rozdziału wg danych gry — numer to porządek spotkani
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Cięcie |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Erupcja Wściekłości
+##### Umiejętność: Wybuch gniewu
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |

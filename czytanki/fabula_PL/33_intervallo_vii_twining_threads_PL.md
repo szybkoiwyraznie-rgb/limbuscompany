@@ -1018,8 +1018,8 @@ Startled, Kira pointed ahead, where figures wearing animal masks were hauling wh
 **Don Quixote:** Didst thou not say thou hast sealed that door earlier? How then do these villains come to stand before us once more?!
 **Alan:** They probably infiltrated via an entirely separate route. Another Backdoor.
 **Alan:** As you can see... their objective appears to be the retrieval of the Ring Nursefather's artworks.
-**Fowistyczny Student:** Get on with it!
-**Fowistyczny Student:** We need to move as many pieces as we can before we pull out!
+**Student fowizmu:** Get on with it!
+**Student fowizmu:** We need to move as many pieces as we can before we pull out!
 **Kira:** Wait, but I thought robo-unc was washed? He's got so many fanboys and fangirls here!
 **Ryōshū:** ... Hah. Does his artwork possess value in and of itself,
 **Ryōshū:** or is it just a case of posthumous premium of "death effect?" Think about it.
@@ -1322,7 +1322,7 @@ But Catherine's existence, unlike Araya's, was erased by the Golden Bough itself
 **Heathcliff:** ... Hang on.
 **Kira:** Whassup? Gonna get that *luscious* treatment before heading back?
 **Heathcliff:** Shut it, you! That ain't it! Look there, those blokes walkin' out of the salon—
-**Fowistyczny Student:** .......
+**Student fowizmu:** .......
 **Heathcliff:** Fauvists, ain't they? They've found us.
 **Faust:** It would not be odd to find a field branch of the Ring's art movement in different Districts of the City, especially that of the Fauvists' scale. However...
 **Faust:** ... various evidence, such as their masks and the fact that our group has immediately drawn their attention, suggests that they are in the same pack as the one making regular incursions into the House of Spiders.
@@ -1687,7 +1687,7 @@ Wait, I don't think she even followed us through the door...
 **Dante:** Huh? Were you here the entire time?
 **Outis:** ... Yes. I was told by that Alan figure that someone has to stay behind and watch the door during these operations.
 **Outis:** So I stayed, and...
-**Fowistyczny Student:** .......
+**Student fowizmu:** .......
 **Kira:** Aw man...! It's those asshats again!
 **Ryōshū:** ... Weird. The Corridor's not a place for those newbies to be roaming around on their own.
 **Outis:** ... as you can see, a few uninvited guests have decided to visit us through a different door.
@@ -1788,10 +1788,10 @@ We were greeted by a whiff of stale, musty air the moment we walked through the 
 **Kira:** Whenever the masked unc's beeper rang, he'd walk through this door.
 **Kira:** So... who are they?
 **Ryōshū:** The Index...
-**Prozelita The Index:** …….
+**Prozelita Wskaziciela:** …….
 **Ryōshū:** Signs of life... There were people living down here, up until just a few hours ago.
 **Ryōshū:** Why are you here, Paper Slips?
-**Prozelita The Index:** We were only executing the Prescript.
+**Prozelita Wskaziciela:** We were only executing the Prescript.
 **Ryōshū:** I've had it with these Prescripts. Though at least yours don't make annoying beeps.
 The basement was stocked up with shelf-stable and non-perishable food...
 ... and the cells were all completely empty save for what looked like a makeshift bathroom in each of them.
@@ -1801,13 +1801,13 @@ The basement was stocked up with shelf-stable and non-perishable food...
 **Ishmael:** Ugh... Sounds like that guy was just as crazy as the rest of 'em.
 **Kira:** Wait, wait. That staircase right there leads up.
 **Kira:** Let's check out what's—
-**Prozelita The Index:** .......
+**Prozelita Wskaziciela:** .......
 **Kira:** ... Friggin' annoying, man. The heck are you doing?
-**Prozelita The Index:** You cannot enter through this door.
+**Prozelita Wskaziciela:** You cannot enter through this door.
 **Kira:** Oh, I see. Another griefer bodyblocking in the doorway.
 **Ryōshū:** ... Move. I need to see something.
-**Prozelita The Index:** The Will of the Prescript forbids you.
-**Prozelita The Index:** You cannot enter through this door.
+**Prozelita Wskaziciela:** The Will of the Prescript forbids you.
+**Prozelita Wskaziciela:** You cannot enter through this door.
 **Dante:** What do we do?
 **Gregor:** Um... Is it worth forcing our way in there? They seem pretty adamant about not letting us in.
 **Outis:** ... I'd prefer if we stayed as far as possible from anything that has to do with the gods—I mean, Prescripts, but... nothing in this basement gives me any indication as to where the door connects to.
@@ -1818,7 +1818,7 @@ Honestly, learning that this door connects to some basement is more than enough 
 Still, if this has anything to do with Ryōshū's memories...
 **Dante:** Alright, then. Let's push through.
 **Outis:** Executing your command, Executive Manager!
-**Prozelita The Index:** The Will of the Prescript is absolute.
+**Prozelita Wskaziciela:** The Will of the Prescript is absolute.
 **Dante:** ... Is it, though?
 
 *— Po walce —*
@@ -2095,9 +2095,9 @@ Ishmael walked out through the door we'd entered through... and appeared from be
 **Kira:** Oh shit, where'd the exit go?!
 **Kira:** Don't tell me the exit changes every time someone walks through it...!
 **Ryōshū:** ... No. Can't be that easy.
-**Dihui Star:** *I am... barred from enjoying the fresh air of the world outside,*
-**Dihui Star:** *no longer free to travel the mountains and cliffs as my feet would carry me... as the other members of the Pinky are.*
-**Dihui Star:** *I wish to no avail that I should be allowed to weave the delineations of Wings and Backstreets.*
+**Gwiazda Mądrości Ziemi:** *I am... barred from enjoying the fresh air of the world outside,*
+**Gwiazda Mądrości Ziemi:** *no longer free to travel the mountains and cliffs as my feet would carry me... as the other members of the Pinky are.*
+**Gwiazda Mądrości Ziemi:** *I wish to no avail that I should be allowed to weave the delineations of Wings and Backstreets.*
 **Ryōshū:** Hah.
 **Ryōshū:** So this is what she meant.
 **Yi Sang:** The Backdoor through which we traversed is a passage to the Corridor of the one called the Index Nursefather.

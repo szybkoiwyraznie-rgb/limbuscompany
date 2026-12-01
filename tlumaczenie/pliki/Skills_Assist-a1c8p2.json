@@ -19,10 +19,9 @@
       "origin": "ai"
     },
     "dataList[id=40000201].levelList[level=1].name": {
-      "pl": "Pchnięcie w Słaby Punkt",
+      "pl": "Pchnięcie w lukę",
       "kr_sha256": "a936d41e0dcba86a75330f7e8f0422be67c08800388f07874141af3f3202d3d1",
-      "en_sha256": "664e8b2f364c77ed3caa658a25037b8f2c25a9a46ed8e4fbc7708549f11effd3",
-      "origin": "ai"
+      "en_sha256": "664e8b2f364c77ed3caa658a25037b8f2c25a9a46ed8e4fbc7708549f11effd3"
     },
     "dataList[id=40000202].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] zwiększa Licznik [Burst] o 2",
@@ -55,10 +54,9 @@
       "origin": "ai"
     },
     "dataList[id=40000202].levelList[level=1].name": {
-      "pl": "Pchnięcie Zastępcze Podwójnym Ostrzem",
+      "pl": "Zastępcze pchnięcie dwoma ostrzami",
       "kr_sha256": "f217e992b2ea64586b60f93fb985e81e8ace05355ee46bcbbbfda3ee86400bef",
-      "en_sha256": "fef3b2de38c5c5a89ca988d5f7fe68f55fb67771efe9ddae96dcc6c388fa24db",
-      "origin": "ai"
+      "en_sha256": "fef3b2de38c5c5a89ca988d5f7fe68f55fb67771efe9ddae96dcc6c388fa24db"
     },
     "dataList[id=40000203].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] zwiększa Licznik [Burst] o 2",
@@ -97,10 +95,9 @@
       "origin": "ai"
     },
     "dataList[id=40000203].levelList[level=1].name": {
-      "pl": "Wspierający Cios",
+      "pl": "Cios wsparcia",
       "kr_sha256": "b9a33b6adc4e60ce1db3ed172b745c34c373dca6d0f2732adfbcabe403f18ae7",
-      "en_sha256": "c0a213075f7637e903f02f6ffe4be170bbe2bdfcc1d13e64bbc2b9d63e32b780",
-      "origin": "ai"
+      "en_sha256": "c0a213075f7637e903f02f6ffe4be170bbe2bdfcc1d13e64bbc2b9d63e32b780"
     },
     "dataList[id=40000204].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
@@ -115,10 +112,9 @@
       "origin": "ai"
     },
     "dataList[id=40000204].levelList[level=1].name": {
-      "pl": "Obrona",
+      "pl": "Osłona",
       "kr_sha256": "81562a17b7bef395856cf8dba471544c8235ca99eb330d0bc929e2164664d94f",
-      "en_sha256": "8e2b77617882e02292923215f823f9bcecf697a16e793ad38e172f98c6c64023",
-      "origin": "ai"
+      "en_sha256": "8e2b77617882e02292923215f823f9bcecf697a16e793ad38e172f98c6c64023"
     }
   }
 }

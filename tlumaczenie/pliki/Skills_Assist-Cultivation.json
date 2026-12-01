@@ -43,10 +43,9 @@
       "origin": "ai"
     },
     "dataList[id=40000501].levelList[level=1].name": {
-      "pl": "Szkarłatne Rozpłatanie",
+      "pl": "Szkarłatne cięcie",
       "kr_sha256": "c6b5efd2f0eed21b78df4db2687a93e516aed2928e8ac3793fc7b308c983a78c",
-      "en_sha256": "97669e00b673f9e3e17db1a57c8e2d376f0812d36f9ced60e70b15f2a29574a9",
-      "origin": "ai"
+      "en_sha256": "97669e00b673f9e3e17db1a57c8e2d376f0812d36f9ced60e70b15f2a29574a9"
     },
     "dataList[id=40000502].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 7 [Laceration] i zwiększa Licznik [Laceration] o 2",
@@ -73,10 +72,9 @@
       "origin": "ai"
     },
     "dataList[id=40000502].levelList[level=1].name": {
-      "pl": "Pijany Sen, Nieokiełznane Fale",
+      "pl": "Pijacki sen, rozkołysane fale",
       "kr_sha256": "b7e6e03d7c4cdf6c4d5d624499dcfa7908eaac50bd02d9608aa2f75259c7ada9",
-      "en_sha256": "f4225a5c94a14b1b6293964cc764d3120cf4f2b95dc7336404cf768cba11d578",
-      "origin": "ai"
+      "en_sha256": "f4225a5c94a14b1b6293964cc764d3120cf4f2b95dc7336404cf768cba11d578"
     }
   }
 }

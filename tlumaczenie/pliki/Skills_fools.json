@@ -19,16 +19,14 @@
       "origin": "ai"
     },
     "dataList[id=899901].levelList[level=1].name": {
-      "pl": "Daj Cukierek.",
+      "pl": "Daj cukierka.",
       "kr_sha256": "683d32678d670bc011d95ed91b1fb099b6f68df5672375a1b5e19b8c91c86d23",
-      "en_sha256": "8b173aee375f1fef3405673139eb13cf3cd11783bc85e20d26d45a3b166374ec",
-      "origin": "ai"
+      "en_sha256": "8b173aee375f1fef3405673139eb13cf3cd11783bc85e20d26d45a3b166374ec"
     },
     "dataList[id=899902].levelList[level=1].name": {
       "pl": "Nie ma. Cukierka.",
       "kr_sha256": "e140261a673ec84b3d2d34606057bab9486812307ef04b1c62cd0b6e8bb5f82d",
-      "en_sha256": "a4713194f7522c2178c11f62f99f6ecf6ae3b42787c8405c20147469cbaa31d6",
-      "origin": "ai"
+      "en_sha256": "a4713194f7522c2178c11f62f99f6ecf6ae3b42787c8405c20147469cbaa31d6"
     },
     "dataList[id=899903].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
@@ -45,8 +43,7 @@
     "dataList[id=899903].levelList[level=1].name": {
       "pl": "Wy…",
       "kr_sha256": "a5cd4b36c814e87dd5f34cb61c4339f1b354d5432c0937f36016813968aba510",
-      "en_sha256": "14f72cf6bd7baf104d35dbf802270fcc2760db9cc85767900bdc11fbf261a037",
-      "origin": "ai"
+      "en_sha256": "14f72cf6bd7baf104d35dbf802270fcc2760db9cc85767900bdc11fbf261a037"
     },
     "dataList[id=899904].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
@@ -67,10 +64,9 @@
       "origin": "ai"
     },
     "dataList[id=899904].levelList[level=1].name": {
-      "pl": "... Kkomi jest zła.",
+      "pl": "…Kkomi się gniewa.",
       "kr_sha256": "cda33222088453bc3372ff3d8bfd1b0273f80af74b08b6a276d22ae8042acacd",
-      "en_sha256": "522331898015a3ea2f3344cd2a975ca010af0f9af5156b86a7a1c57a8294826c",
-      "origin": "ai"
+      "en_sha256": "522331898015a3ea2f3344cd2a975ca010af0f9af5156b86a7a1c57a8294826c"
     },
     "dataList[id=899905].levelList[level=1].desc": {
       "pl": "[WhenUse] zyskuje Moc Starcia równą liczbie Tożsamości z [CandyForCharon]\nzadaje +10% obrażeń za każdą Tożsamość z [CandyForCharon] (maks. 100%)",
@@ -81,8 +77,7 @@
     "dataList[id=899905].levelList[level=1].name": {
       "pl": "Brum-brum",
       "kr_sha256": "3341cbe43e528465289d37b966c52bcd9f5bef4b964acd3600e13d4972491f45",
-      "en_sha256": "4bb14541b5cb7c31e204a12d3818397c296854cb3cea5a1929c583195f4b9248",
-      "origin": "ai"
+      "en_sha256": "4bb14541b5cb7c31e204a12d3818397c296854cb3cea5a1929c583195f4b9248"
     },
     "dataList[id=899906].levelList[level=1].desc": {
       "pl": "[WhenUse] zyskuje 2 [ParryingResultUp] i 2 [Agility] w następnej turze",
@@ -91,10 +86,9 @@
       "origin": "ai"
     },
     "dataList[id=899906].levelList[level=1].name": {
-      "pl": "Pobito Kkomi.",
+      "pl": "Uderzyliście. Kkomi.",
       "kr_sha256": "c68803f7daba5dcbe7644c74ce35944e1ac3b798bf4c81f917b20ae9a3bf4d82",
-      "en_sha256": "eb42d4c0a1f6d40248e6ae86f20a03fcddbd883567acd5162125db2311bd6a9d",
-      "origin": "ai"
+      "en_sha256": "eb42d4c0a1f6d40248e6ae86f20a03fcddbd883567acd5162125db2311bd6a9d"
     }
   }
 }

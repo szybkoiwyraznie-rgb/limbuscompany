@@ -9,8 +9,7 @@
     "dataList[id=128801].name": {
       "pl": "Zmaganie",
       "kr_sha256": "7b6cd02c81aaedf2a6ea576ad4dd41ce21520630c6045a19ca4e3f3af00ae0ee",
-      "en_sha256": "f4f461371da92ca5d9dce225e8061e364998563fe54dc2f37dfe5c625bbeb4b1",
-      "origin": "ai"
+      "en_sha256": "f4f461371da92ca5d9dce225e8061e364998563fe54dc2f37dfe5c625bbeb4b1"
     },
     "dataList[id=128802].desc": {
       "pl": "przy otrzymaniu trafienia, nakłada 1 [ColdAirDOQ] na atakującego (1 raz na Umiejętność)",
@@ -19,10 +18,9 @@
       "origin": "ai"
     },
     "dataList[id=128802].name": {
-      "pl": "Ryk Wzburzonych Fal",
+      "pl": "Ryk wzburzonych fal",
       "kr_sha256": "b00c9131d405ec06033b923a1c682a9c60c49c0633cc959080401e1658e1e34a",
-      "en_sha256": "ab7bd8d9d7608127721b43362a4935a944d02023e6075ce2195830de540cd63a",
-      "origin": "ai"
+      "en_sha256": "ab7bd8d9d7608127721b43362a4935a944d02023e6075ce2195830de540cd63a"
     },
     "dataList[id=128803].desc": {
       "pl": "gdy uruchamia się Pasywka „Ulubione Dziecko Losu”, uruchamia następujące efekty:\n- na koniec tury, zyskuje 1 [Binding] w następnej turze\n- przy otrzymaniu trafienia, nakłada 1 [ColdAirDOQ] na cel (1 raz na Umiejętność)",
@@ -31,10 +29,9 @@
       "origin": "ai"
     },
     "dataList[id=128803].name": {
-      "pl": "Spojrzenie na Wszelkie Życie",
+      "pl": "Spojrzenie z góry na wszelkie życie",
       "kr_sha256": "83920a0e9677ecf27cef60a8390a5a4cd00f49ef9403d2a3f7a118ce8ff3bf08",
-      "en_sha256": "e20974d57a1e608fc863745af641bb51c0dcd7d5c6c60532a8a4da41a8d277d1",
-      "origin": "ai"
+      "en_sha256": "e20974d57a1e608fc863745af641bb51c0dcd7d5c6c60532a8a4da41a8d277d1"
     },
     "dataList[id=128804].desc": {
       "pl": "atakując cele z [FreezingDOQ], zadaje +175% obrażeń",
@@ -43,10 +40,9 @@
       "origin": "ai"
     },
     "dataList[id=128804].name": {
-      "pl": "Przeciwnik Pływów",
+      "pl": "Wróg fal",
       "kr_sha256": "6890843d42e3f8f58a82ecde62ef8de9bf267bf11bc3e27776e323fd0cad7cfc",
-      "en_sha256": "87220764f028f1b8605039b827166b42b6a546b2bf6f42d5ab0e0e141150eed9",
-      "origin": "ai"
+      "en_sha256": "87220764f028f1b8605039b827166b42b6a546b2bf6f42d5ab0e0e141150eed9"
     },
     "dataList[id=128805].desc": {
       "pl": "gdy jednostka otrzyma obrażenia sprowadzające HP do 0, niweluje je; następnie jednostka zostaje wyleczona do 100% HP i SP, a wzorzec zostaje zmieniony (1 raz na walkę)",
@@ -55,10 +51,9 @@
       "origin": "ai"
     },
     "dataList[id=128805].name": {
-      "pl": "Ulubione Dziecko Losu",
+      "pl": "Wybraniec losu",
       "kr_sha256": "c869bdd2c804b8b688b343296f4dc581c43c170e55b66b90af0e3af7a6eacef4",
-      "en_sha256": "d65c7d01d25b0085419de32b7a7c2333755db17a41a57320c4fb4f36ae42ac8d",
-      "origin": "ai"
+      "en_sha256": "d65c7d01d25b0085419de32b7a7c2333755db17a41a57320c4fb4f36ae42ac8d"
     },
     "dataList[id=128806].desc": {
       "pl": "na początku tury, zyskuje 1 [AttackUp] za każdego wroga z [ColdAirDOQ]",
@@ -67,10 +62,9 @@
       "origin": "ai"
     },
     "dataList[id=128806].name": {
-      "pl": "Gniew na Fale",
+      "pl": "Gniew na fale",
       "kr_sha256": "d769fd4e062d9f5d4d99363acb69eaf1b155c65d5bc0ba116c9bda33f4eb53ae",
-      "en_sha256": "fcc8f4c8bed2a2ccd9eabebbfef4cea170f2f7bfcb007252c68ca0b4a862f612",
-      "origin": "ai"
+      "en_sha256": "fcc8f4c8bed2a2ccd9eabebbfef4cea170f2f7bfcb007252c68ca0b4a862f612"
     },
     "dataList[id=128807].desc": {
       "pl": "na początku tury, jeżeli jest 6+ wrogów z [ColdAirDOQ], zyskuje 2 [ParryingResultUp]",
@@ -79,10 +73,9 @@
       "origin": "ai"
     },
     "dataList[id=128807].name": {
-      "pl": "Galopujący Rocinante",
+      "pl": "Rosynant w galopie",
       "kr_sha256": "5b133d4655d6219321c5328039b19ba40ae330dd73b9276d174917d686bc2f6c",
-      "en_sha256": "2275cf3faa7dbaec88bfbe4ac9e1bfc464c2ce24dbf3713efa4fffb1aa29b46f",
-      "origin": "ai"
+      "en_sha256": "2275cf3faa7dbaec88bfbe4ac9e1bfc464c2ce24dbf3713efa4fffb1aa29b46f"
     },
     "dataList[id=128808].desc": {
       "pl": "przy wejściu na etap, zyskuje [WeakenDOQ]",
@@ -91,10 +84,9 @@
       "origin": "ai"
     },
     "dataList[id=128808].name": {
-      "pl": "Urojenie Rycerza",
+      "pl": "Urojenie rycerza",
       "kr_sha256": "17addeb32464e2b3504e71985f0896c0898a585a9cd455e73287b7a55a1841fd",
-      "en_sha256": "a55f8655cbf493d5f2d66f081a4eee7477e3ace2ee104bc638720d2fa7880bdd",
-      "origin": "ai"
+      "en_sha256": "a55f8655cbf493d5f2d66f081a4eee7477e3ace2ee104bc638720d2fa7880bdd"
     },
     "dataList[id=129101].desc": {
       "pl": "Umiejętności jednostki zadają +1% obrażeń za każdy 1 [NervousImpairment] celu",
@@ -103,10 +95,9 @@
       "origin": "ai"
     },
     "dataList[id=129101].name": {
-      "pl": "Uszkodzenie Nerwów",
+      "pl": "Uszkodzenie nerwów",
       "kr_sha256": "4449c9b67b532710a8222a801334b9b90f4f65fb82e5a92b80795774ab5cc14e",
-      "en_sha256": "5f5a80fe255c2f45f87501ec29cd641a35522f730e154f43b5a2a9f8fe86df77",
-      "origin": "ai"
+      "en_sha256": "5f5a80fe255c2f45f87501ec29cd641a35522f730e154f43b5a2a9f8fe86df77"
     },
     "dataList[id=129102].desc": {
       "pl": "przy wejściu na etap, zyskuje 5 [SeaTerrorCell]\nzamiast efektów [AttackDown] i [DefenseDown] z [SeaTerrorCell], zyskuje [AttackUp] i [DefenseUp]",
@@ -117,8 +108,7 @@
     "dataList[id=129102].name": {
       "pl": "Seaborn",
       "kr_sha256": "b3ab137f2754dd80000c7f85c797d818fc361ed357d120c46a60480b92d6ce01",
-      "en_sha256": "67c0a6fa39aec076f8f2c98dd70451a062fe96db8ce8ba57aa62d9cf6cf504f5",
-      "origin": "ai"
+      "en_sha256": "67c0a6fa39aec076f8f2c98dd70451a062fe96db8ce8ba57aa62d9cf6cf504f5"
     },
     "dataList[id=129103].desc": {
       "pl": "jeżeli po otrzymaniu trafienia jednostka ma pozostałą Tarczę, nakłada 2 [Sinking] na cel",
@@ -127,10 +117,9 @@
       "origin": "ai"
     },
     "dataList[id=129103].name": {
-      "pl": "Błona Komórkowa",
+      "pl": "Błona komórkowa",
       "kr_sha256": "d9385e521b5f4dd1f4d7504d508e699144d92c9d930780ff80056f6df701ae24",
-      "en_sha256": "a9bd13ba6e2b6f4a3a01cd4d85dde8500c85eee85b2ac5cbcd7d59044b610095",
-      "origin": "ai"
+      "en_sha256": "a9bd13ba6e2b6f4a3a01cd4d85dde8500c85eee85b2ac5cbcd7d59044b610095"
     },
     "dataList[id=129104].desc": {
       "pl": "na koniec tury, jeżeli ocalałych sojuszników jest 2 lub mniej, zużywa 10 SP jednostki, by przywołać 2 jednostki „Biegacz Wybrzeża” na pole walki\n\nna koniec tury, jeżeli [NetherseaBrandUnit] istnieje na tym etapie, nakłada 2 [Enhancement] w następnej turze wszystkim jednostkom Sea Terrorów\n- dodatkowo nakłada 1 [AttackUp] za każdy Etap [NetherseaBrandUnit]",
@@ -139,10 +128,9 @@
       "origin": "ai"
     },
     "dataList[id=129104].name": {
-      "pl": "Wezwanie Krewniaków",
+      "pl": "Wezwanie współbraci",
       "kr_sha256": "de277368b9a6d3c2a8893360c9f598a5c81ccc5b7118fb43ffcd105a1ddc88bc",
-      "en_sha256": "782a675f62602d5a65c0765689985aec6ed62fbd983236205f316081f8efe850",
-      "origin": "ai"
+      "en_sha256": "782a675f62602d5a65c0765689985aec6ed62fbd983236205f316081f8efe850"
     },
     "dataList[id=129104].summary": {
       "pl": "jeżeli istnieje [NetherseaBrandUnit] na polu walki, nakłada buff ofensywny w następnej turze wszystkim jednostkom Sea Terrorów",
@@ -157,10 +145,9 @@
       "origin": "ai"
     },
     "dataList[id=129701].name": {
-      "pl": "Fototaktyczny Pochód",
+      "pl": "Fototaktyczny pochód",
       "kr_sha256": "49c7714ef29a2f5631d6f653a81a3891ca50f804e69f8112d046f0a19aa76ef1",
-      "en_sha256": "a1d9ae06116d1c3232d3b28b54a2758c0d363959e90394cf1e9ebecd91c195ac",
-      "origin": "ai"
+      "en_sha256": "a1d9ae06116d1c3232d3b28b54a2758c0d363959e90394cf1e9ebecd91c195ac"
     },
     "dataList[id=129701].summary": {
       "pl": "otrzymuje mniej obrażeń od [Combustion], [Laceration], [Vibration], [Burst] i [Sinking]",
@@ -175,10 +162,9 @@
       "origin": "ai"
     },
     "dataList[id=129702].name": {
-      "pl": "Ego Odpowiedzialności",
+      "pl": "Ego odpowiedzialności",
       "kr_sha256": "4806ec542f7b86c21576117b5edff95e6ce87489bb5f933e8d490cc8e6599f88",
-      "en_sha256": "96e741ce113f62f3221a19fc2b0d88d26c090443e71a27eb59925015fae41925",
-      "origin": "ai"
+      "en_sha256": "96e741ce113f62f3221a19fc2b0d88d26c090443e71a27eb59925015fae41925"
     },
     "dataList[id=129703].desc": {
       "pl": "przy HP 50% lub mniej, natychmiast kończy fazę walki i zmienia wzorzec\n- dezaktywuje Pasywkę „Fototaktyczny Pochód”\n- zyskuje 100 [AbyssalVitality]\n- przy zyskiwaniu tej Pasywki albo dochodzeniu do siebie z Przełamania, zyskuje Tarczę równą utraconemu HP (maks. 1 raz na turę)\n- przy zyskiwaniu Tarczy, uruchamia efekty [IndelibleGoodwill]\n\nna początku tury:\n- nakłada 5 [NervousImpairment] wszystkim wrogom z mniej niż 15 [NervousImpairment]\n- zyskuje [Vulnerable] równe dwukrotności liczby użyć „Zanim dobroć, w którą wierzą, straci wartość.” w tej walce (maks. 6)\n\npo zmianie wzorca: co turę zmniejsza liczbę slotów Umiejętności jednostki o liczbę Przełamanych wrogów (maks. 6; nie dotyczy tur, w których jednostka używa potężnej Umiejętności)",
@@ -187,10 +173,9 @@
       "origin": "ai"
     },
     "dataList[id=129703].name": {
-      "pl": "Dryfujące Współczucie",
+      "pl": "Dryfująca życzliwość",
       "kr_sha256": "d38d9d86938f8a88e08213eba1a95d6d69d6f77f09f6eee68ce235e1a6fd0126",
-      "en_sha256": "90a03fc2d43ce97fc2345fca04cc09158146b86be71ab41ece61957b3a1cbb5a",
-      "origin": "ai"
+      "en_sha256": "90a03fc2d43ce97fc2345fca04cc09158146b86be71ab41ece61957b3a1cbb5a"
     },
     "dataList[id=129703].summary": {
       "pl": "przy zużywaniu [AbyssalVitality], przywraca SP",
@@ -205,10 +190,9 @@
       "origin": "ai"
     },
     "dataList[id=129704].name": {
-      "pl": "Utopia Piętna Morza Otchłani",
+      "pl": "Raj Znamienia Głębin",
       "kr_sha256": "bc2dbbd773c34e99599d2f39d87913ad86d2f63856a9e65cb6c9f713f415b0eb",
-      "en_sha256": "cae58f7325ea08130daa225b00598d30cbd4611b9e0a558326160fcc5df8867f",
-      "origin": "ai"
+      "en_sha256": "cae58f7325ea08130daa225b00598d30cbd4611b9e0a558326160fcc5df8867f"
     },
     "dataList[id=129705].desc": {
       "pl": "gdy Umiejętność jednostki trafi Żniwiarza Morskiej Niecki, zmienia go ze stanu [WaitingforCommandMod] w stan [ParticipationMod]",
@@ -217,10 +201,9 @@
       "origin": "ai"
     },
     "dataList[id=129705].name": {
-      "pl": "Kuszenie Pobratymców",
+      "pl": "Kuszenie pobratymców",
       "kr_sha256": "8679edaa238269cc3a50ac720fd4da3383041b033ec6ce60ae5a9b8771b34d4a",
-      "en_sha256": "741bc09af3b4bc5387034996a2c279b96cca5c74ab4264e2c1c810ffca142092",
-      "origin": "ai"
+      "en_sha256": "741bc09af3b4bc5387034996a2c279b96cca5c74ab4264e2c1c810ffca142092"
     }
   }
 }

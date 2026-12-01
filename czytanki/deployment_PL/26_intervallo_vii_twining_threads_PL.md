@@ -6,9 +6,9 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 ### Etap 3 · Wayfarer
 
-- **Fala 1:** Impulsywny Student Fowizmu Serdecznego Palca ×3 (poz. 60); Dziki Student Fowizmu Serdecznego Palca ×2 (poz. 60); Impulsywny Student Fowizmu Serdecznego Palca ×1 (poz. 60) (wsparcie); Impulsywny Student Fowizmu Serdecznego Palca ×1 (poz. 60) (wsparcie); Impulsywny Student Fowizmu Serdecznego Palca ×1 (poz. 60) (wsparcie); Dziki Student Fowizmu Serdecznego Palca ×1 (poz. 60) (wsparcie); Dziki Student Fowizmu Serdecznego Palca ×1 (poz. 60) (wsparcie)
+- **Fala 1:** Impulsywny Student fowizmu Serdecznego Palca ×3 (poz. 60); Dziki Student fowizmu Serdecznego Palca ×2 (poz. 60); Impulsywny Student fowizmu Serdecznego Palca ×1 (poz. 60) (wsparcie); Impulsywny Student fowizmu Serdecznego Palca ×1 (poz. 60) (wsparcie); Impulsywny Student fowizmu Serdecznego Palca ×1 (poz. 60) (wsparcie); Dziki Student fowizmu Serdecznego Palca ×1 (poz. 60) (wsparcie); Dziki Student fowizmu Serdecznego Palca ×1 (poz. 60) (wsparcie)
 
-#### Impulsywny Student Fowizmu Serdecznego Palca
+#### Impulsywny Student fowizmu Serdecznego Palca
 
 *Wystąpienia w tej części: ×24 w 4 spotkaniach (poz. 60) · też jako wsparcie.*
 
@@ -30,25 +30,25 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Opis:* Fowistyczny Student
 
-##### Umiejętność: Dzikie Walicie (×3)
+##### Umiejętność: Barbarzyński cios (×3)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Szybki Dessin (×2)
+##### Umiejętność: Szybki szkic (×2)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          3 |         +3 |      3 |    1 |
 
-##### Umiejętność: Le Fauvisme - Maluj i Rozwiń
+##### Umiejętność: Fowizm - Nałożyć i rozpostrzeć
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Obuch |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Wstawka (×2)
+##### Umiejętność: Łata (×2)
 
 | Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
@@ -56,14 +56,14 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Pasywki:**
 
-- **Intensywny Kolor Podstawowy - Rouge** — przed trafieniem, jeżeli cel nie miał [Krwawienie], nakłada +3 Licznika [Krwawienie] (1 raz na turę na wroga)
-- **Le Fauvisme - Masque de Chien** — przy trafieniu Umiejętnością nakłada 1 [Rwana Barwa [Rouge]]
+- **Intensywny kolor podstawowy - Rouge** — przed trafieniem, jeżeli cel nie miał [Krwawienie], nakłada +3 Licznika [Krwawienie] (1 raz na turę na wroga)
+- **Fowizm - Masque de Chien** — przy trafieniu Umiejętnością nakłada 1 [Rwana Barwa [Rouge]]
 
 za każde nałożone 4 [Rwana Barwa [Rouge]] zyskuje 1 [Wzrost Mocy Ataku] w następnej turze (2 razy na turę)
-- **Rosnąca Inspiracja** — gdy ta jednostka lub sojusznik zostanie trafiony, zyskuje 1 [Wzrost Poziomu Ataku] w następnej turze (1 raz na Umiejętność, maks. 3 na turę)
-- **Ostatnie Pociągnięcie Pędzla** — gdy ta jednostka ginie, nakłada 3 [Rwana Barwa [Rouge]] na 2 losowych wrogów
+- **Wzbierające natchnienie** — gdy ta jednostka lub sojusznik zostanie trafiony, zyskuje 1 [Wzrost Poziomu Ataku] w następnej turze (1 raz na Umiejętność, maks. 3 na turę)
+- **Ostatnie pociągnięcie pędzla** — gdy ta jednostka ginie, nakłada 3 [Rwana Barwa [Rouge]] na 2 losowych wrogów
 
-#### Dziki Student Fowizmu Serdecznego Palca
+#### Dziki Student fowizmu Serdecznego Palca
 
 *Wystąpienia w tej części: ×22 w 4 spotkaniach (poz. 60) · też jako wsparcie.*
 
@@ -85,25 +85,25 @@ za każde nałożone 4 [Rwana Barwa [Rouge]] zyskuje 1 [Wzrost Mocy Ataku] w nas
 
 *Opis:* Fowistyczny Student
 
-##### Umiejętność: Przygotowanie Dzieła (×3)
+##### Umiejętność: Przygotowanie dzieła (×3)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Szybka Ekspresja (×2)
+##### Umiejętność: Błyskawiczna ekspresja (×2)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Wykończenie Dzieła
+##### Umiejętność: Ostatnie poprawki
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Częściowa Korekta (×2)
+##### Umiejętność: Częściowa poprawka (×2)
 
 | Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
@@ -111,37 +111,37 @@ za każde nałożone 4 [Rwana Barwa [Rouge]] zyskuje 1 [Wzrost Mocy Ataku] w nas
 
 **Pasywki:**
 
-- **Intensywny Kolor Podstawowy - Bleu** — przed trafieniem, jeżeli cel nie miał [Zatonięcie], nakłada +3 Licznika [Zatonięcie] (1 raz na turę na wroga)
-- **Le Fauvisme - Masque de Chèvre-Hibou** — przy trafieniu Umiejętnością nakłada 1 [Rwana Barwa [Bleu]]
+- **Intensywny kolor podstawowy - Bleu** — przed trafieniem, jeżeli cel nie miał [Zatonięcie], nakłada +3 Licznika [Zatonięcie] (1 raz na turę na wroga)
+- **Fowizm - Masque de Chèvre-Hibou** — przy trafieniu Umiejętnością nakłada 1 [Rwana Barwa [Bleu]]
 - jeżeli ta jednostka ma [Pośpiech], nakłada o 1 więcej [Rwana Barwa [Bleu]]
 
 za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej turze (2 razy na turę)
-- **Żwawa Ekspresja** — jeżeli Szybkość tej jednostki jest większa od Szybkości celu, Moc Starcia +1
-- **Ostatnie Pociągnięcie Pędzla** — gdy ta jednostka ginie, nakłada 3 [Rwana Barwa [Bleu]] na 2 losowych wrogów
+- **Żwawa ekspresja** — jeżeli Szybkość tej jednostki jest większa od Szybkości celu, Moc Starcia +1
+- **Ostatnie pociągnięcie pędzla** — gdy ta jednostka ginie, nakłada 3 [Rwana Barwa [Bleu]] na 2 losowych wrogów
 
 ### Etap 6 · Saru
 
-- **Fala 1:** Impulsywny Student Fowizmu Serdecznego Palca ×3 (poz. 60); Dziki Student Fowizmu Serdecznego Palca ×3 (poz. 60); Impulsywny Student Fowizmu Serdecznego Palca ×1 (poz. 60) (wsparcie); Impulsywny Student Fowizmu Serdecznego Palca ×1 (poz. 60) (wsparcie); Impulsywny Student Fowizmu Serdecznego Palca ×1 (poz. 60) (wsparcie); Dziki Student Fowizmu Serdecznego Palca ×1 (poz. 60) (wsparcie); Dziki Student Fowizmu Serdecznego Palca ×1 (poz. 60) (wsparcie); Dziki Student Fowizmu Serdecznego Palca ×1 (poz. 60) (wsparcie)
+- **Fala 1:** Impulsywny Student fowizmu Serdecznego Palca ×3 (poz. 60); Dziki Student fowizmu Serdecznego Palca ×3 (poz. 60); Impulsywny Student fowizmu Serdecznego Palca ×1 (poz. 60) (wsparcie); Impulsywny Student fowizmu Serdecznego Palca ×1 (poz. 60) (wsparcie); Impulsywny Student fowizmu Serdecznego Palca ×1 (poz. 60) (wsparcie); Dziki Student fowizmu Serdecznego Palca ×1 (poz. 60) (wsparcie); Dziki Student fowizmu Serdecznego Palca ×1 (poz. 60) (wsparcie); Dziki Student fowizmu Serdecznego Palca ×1 (poz. 60) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Impulsywny Student Fowizmu Serdecznego Palca, Dziki Student Fowizmu Serdecznego Palca.*
+*Opis przy wcześniejszym spotkaniu: Impulsywny Student fowizmu Serdecznego Palca, Dziki Student fowizmu Serdecznego Palca.*
 
 ### Etap 7 · Szkoła
 
-- **Fala 1:** Impulsywny Student Fowizmu Serdecznego Palca ×1 (poz. 60); Impulsywny Student Fowizmu Serdecznego Palca ×1 (poz. 60); Impulsywny Student Fowizmu Serdecznego Palca ×1 (poz. 60); Dziki Student Fowizmu Serdecznego Palca ×1 (poz. 60); Dziki Student Fowizmu Serdecznego Palca ×1 (poz. 60); Dziki Student Fowizmu Serdecznego Palca ×1 (poz. 60); Impulsywny Student Fowizmu Serdecznego Palca ×1 (poz. 60) (wsparcie); Impulsywny Student Fowizmu Serdecznego Palca ×1 (poz. 60) (wsparcie); Impulsywny Student Fowizmu Serdecznego Palca ×1 (poz. 60) (wsparcie); Dziki Student Fowizmu Serdecznego Palca ×1 (poz. 60) (wsparcie); Dziki Student Fowizmu Serdecznego Palca ×1 (poz. 60) (wsparcie); Dziki Student Fowizmu Serdecznego Palca ×1 (poz. 60) (wsparcie)
+- **Fala 1:** Impulsywny Student fowizmu Serdecznego Palca ×1 (poz. 60); Impulsywny Student fowizmu Serdecznego Palca ×1 (poz. 60); Impulsywny Student fowizmu Serdecznego Palca ×1 (poz. 60); Dziki Student fowizmu Serdecznego Palca ×1 (poz. 60); Dziki Student fowizmu Serdecznego Palca ×1 (poz. 60); Dziki Student fowizmu Serdecznego Palca ×1 (poz. 60); Impulsywny Student fowizmu Serdecznego Palca ×1 (poz. 60) (wsparcie); Impulsywny Student fowizmu Serdecznego Palca ×1 (poz. 60) (wsparcie); Impulsywny Student fowizmu Serdecznego Palca ×1 (poz. 60) (wsparcie); Dziki Student fowizmu Serdecznego Palca ×1 (poz. 60) (wsparcie); Dziki Student fowizmu Serdecznego Palca ×1 (poz. 60) (wsparcie); Dziki Student fowizmu Serdecznego Palca ×1 (poz. 60) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Impulsywny Student Fowizmu Serdecznego Palca, Dziki Student Fowizmu Serdecznego Palca.*
+*Opis przy wcześniejszym spotkaniu: Impulsywny Student fowizmu Serdecznego Palca, Dziki Student fowizmu Serdecznego Palca.*
 
 ### Etap 9 · Wspomnienia
 
-- **Fala 1:** Impulsywny Student Fowizmu Serdecznego Palca ×1 (poz. 60); Impulsywny Student Fowizmu Serdecznego Palca ×1 (poz. 60); Impulsywny Student Fowizmu Serdecznego Palca ×1 (poz. 60); Dziki Student Fowizmu Serdecznego Palca ×1 (poz. 60); Dziki Student Fowizmu Serdecznego Palca ×1 (poz. 60); Dziki Student Fowizmu Serdecznego Palca ×1 (poz. 60); Impulsywny Student Fowizmu Serdecznego Palca ×1 (poz. 60) (wsparcie); Impulsywny Student Fowizmu Serdecznego Palca ×1 (poz. 60) (wsparcie); Impulsywny Student Fowizmu Serdecznego Palca ×1 (poz. 60) (wsparcie); Dziki Student Fowizmu Serdecznego Palca ×1 (poz. 60) (wsparcie); Dziki Student Fowizmu Serdecznego Palca ×1 (poz. 60) (wsparcie); Dziki Student Fowizmu Serdecznego Palca ×1 (poz. 60) (wsparcie)
+- **Fala 1:** Impulsywny Student fowizmu Serdecznego Palca ×1 (poz. 60); Impulsywny Student fowizmu Serdecznego Palca ×1 (poz. 60); Impulsywny Student fowizmu Serdecznego Palca ×1 (poz. 60); Dziki Student fowizmu Serdecznego Palca ×1 (poz. 60); Dziki Student fowizmu Serdecznego Palca ×1 (poz. 60); Dziki Student fowizmu Serdecznego Palca ×1 (poz. 60); Impulsywny Student fowizmu Serdecznego Palca ×1 (poz. 60) (wsparcie); Impulsywny Student fowizmu Serdecznego Palca ×1 (poz. 60) (wsparcie); Impulsywny Student fowizmu Serdecznego Palca ×1 (poz. 60) (wsparcie); Dziki Student fowizmu Serdecznego Palca ×1 (poz. 60) (wsparcie); Dziki Student fowizmu Serdecznego Palca ×1 (poz. 60) (wsparcie); Dziki Student fowizmu Serdecznego Palca ×1 (poz. 60) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Impulsywny Student Fowizmu Serdecznego Palca, Dziki Student Fowizmu Serdecznego Palca.*
+*Opis przy wcześniejszym spotkaniu: Impulsywny Student fowizmu Serdecznego Palca, Dziki Student fowizmu Serdecznego Palca.*
 
 ### Etap 10 · Piwnica
 
-- **Fala 1:** Prozelita Wskaziciela Goniący za Nakazami ×1 (poz. 58); Prozelita Wskaziciela Goniący za Nakazami ×1 (poz. 58); Prozelita Wskaziciela Goniący za Nakazami ×1 (poz. 58); Prozelita Wskaziciela Goniący za Nakazami ×1 (poz. 58); Prozelita Wskaziciela Goniący za Nakazami ×1 (poz. 58) (wsparcie); Prozelita Wskaziciela Goniący za Nakazami ×1 (poz. 58) (wsparcie); Prozelita Wskaziciela Goniący za Nakazami ×1 (poz. 58) (wsparcie); Prozelita Wskaziciela Goniący za Nakazami ×1 (poz. 58) (wsparcie)
+- **Fala 1:** Prozelita Wskaziciela podążający za Rozkazem ×1 (poz. 58); Prozelita Wskaziciela podążający za Rozkazem ×1 (poz. 58); Prozelita Wskaziciela podążający za Rozkazem ×1 (poz. 58); Prozelita Wskaziciela podążający za Rozkazem ×1 (poz. 58); Prozelita Wskaziciela podążający za Rozkazem ×1 (poz. 58) (wsparcie); Prozelita Wskaziciela podążający za Rozkazem ×1 (poz. 58) (wsparcie); Prozelita Wskaziciela podążający za Rozkazem ×1 (poz. 58) (wsparcie); Prozelita Wskaziciela podążający za Rozkazem ×1 (poz. 58) (wsparcie)
 
-#### Prozelita Wskaziciela Goniący za Nakazami
+#### Prozelita Wskaziciela podążający za Rozkazem
 
 *Wystąpienia w tej części: ×18 w 2 spotkaniach (poz. 58) · też jako wsparcie.*
 
@@ -175,19 +175,19 @@ Otrzymywane obrażenia od celów niebędących [Cel Nakazu - Wskaziciel] +20%
 
 *Opis:* Część
 
-##### Umiejętność: Cel Zauważony
+##### Umiejętność: Namierzono cel
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Cięcie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Dokąd Wskazuje Z-zlecenie
+##### Umiejętność: Tam, gdzie wskazuje Nakaz
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Wykonaj Z-zlecenie
+##### Umiejętność: Wykonanie Nakazu
 
 | Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -195,7 +195,7 @@ Otrzymywane obrażenia od celów niebędących [Cel Nakazu - Wskaziciel] +20%
 
 **Pasywki:**
 
-- **Nakaz Przekazany na Karteczce** — na początku tury
+- **Nakaz przekazany na karteczkach** — na początku tury
 - zyskuje [Nakaz [Kartka] I]/[Nakaz [Kartka] II]/[Nakaz [Kartka] III]/[Nakaz [Kartka] IV] zależnie od Stosu [Łaska Nakazu] na sobie
 - nakłada [Cel Nakazu - Wskaziciel] na 1 losowego Grzesznika
 (w walce skupionej ataki priorytetowo traktują Grzesznika z [Cel Nakazu - Wskaziciel])
@@ -213,15 +213,15 @@ przy trafieniu celu z [Cel Nakazu - Wskaziciel], zyskuje 1 [Oddech] i nakłada 1
 
 ### Etap 11 · W Ciche Zapomnienie
 
-- **Fala 1:** Prozelita Wskaziciela Goniący za Nakazami ×1 (poz. 58); Prozelita Wskaziciela Goniący za Nakazami ×1 (poz. 58); Prozelita Wskaziciela Goniący za Nakazami ×1 (poz. 58); Prozelita Wskaziciela Goniący za Nakazami ×1 (poz. 58); Prozelita Wskaziciela Goniący za Nakazami ×1 (poz. 58); Prozelita Wskaziciela Goniący za Nakazami ×1 (poz. 58) (wsparcie); Prozelita Wskaziciela Goniący za Nakazami ×1 (poz. 58) (wsparcie); Prozelita Wskaziciela Goniący za Nakazami ×1 (poz. 58) (wsparcie); Prozelita Wskaziciela Goniący za Nakazami ×1 (poz. 58) (wsparcie); Prozelita Wskaziciela Goniący za Nakazami ×1 (poz. 58) (wsparcie)
+- **Fala 1:** Prozelita Wskaziciela podążający za Rozkazem ×1 (poz. 58); Prozelita Wskaziciela podążający za Rozkazem ×1 (poz. 58); Prozelita Wskaziciela podążający za Rozkazem ×1 (poz. 58); Prozelita Wskaziciela podążający za Rozkazem ×1 (poz. 58); Prozelita Wskaziciela podążający za Rozkazem ×1 (poz. 58); Prozelita Wskaziciela podążający za Rozkazem ×1 (poz. 58) (wsparcie); Prozelita Wskaziciela podążający za Rozkazem ×1 (poz. 58) (wsparcie); Prozelita Wskaziciela podążający za Rozkazem ×1 (poz. 58) (wsparcie); Prozelita Wskaziciela podążający za Rozkazem ×1 (poz. 58) (wsparcie); Prozelita Wskaziciela podążający za Rozkazem ×1 (poz. 58) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Prozelita Wskaziciela Goniący za Nakazami.*
+*Opis przy wcześniejszym spotkaniu: Prozelita Wskaziciela podążający za Rozkazem.*
 
 ### Etap 12 · S.A.N.G.R.I.A.
 
-- **Fala 1:** Impulsywny Student Fowizmu Serdecznego Palca (wariant 2) ×1 (poz. 60); Impulsywny Student Fowizmu Serdecznego Palca (wariant 2) ×1 (poz. 60); Dziki Student Fowizmu Serdecznego Palca (wariant 2) ×1 (poz. 60); Dziki Student Fowizmu Serdecznego Palca (wariant 2) ×1 (poz. 60); Rufo ×1 (poz. 66); Impulsywny Student Fowizmu Serdecznego Palca (wariant 2) ×1 (poz. 60) (wsparcie); Impulsywny Student Fowizmu Serdecznego Palca (wariant 2) ×1 (poz. 60) (wsparcie); Dziki Student Fowizmu Serdecznego Palca (wariant 2) ×1 (poz. 60) (wsparcie); Dziki Student Fowizmu Serdecznego Palca (wariant 2) ×1 (poz. 60) (wsparcie)
+- **Fala 1:** Impulsywny Student fowizmu Serdecznego Palca (wariant 2) ×1 (poz. 60); Impulsywny Student fowizmu Serdecznego Palca (wariant 2) ×1 (poz. 60); Dziki Student fowizmu Serdecznego Palca (wariant 2) ×1 (poz. 60); Dziki Student fowizmu Serdecznego Palca (wariant 2) ×1 (poz. 60); Rufo ×1 (poz. 66); Impulsywny Student fowizmu Serdecznego Palca (wariant 2) ×1 (poz. 60) (wsparcie); Impulsywny Student fowizmu Serdecznego Palca (wariant 2) ×1 (poz. 60) (wsparcie); Dziki Student fowizmu Serdecznego Palca (wariant 2) ×1 (poz. 60) (wsparcie); Dziki Student fowizmu Serdecznego Palca (wariant 2) ×1 (poz. 60) (wsparcie)
 
-#### Impulsywny Student Fowizmu Serdecznego Palca (wariant 2)
+#### Impulsywny Student fowizmu Serdecznego Palca (wariant 2)
 
 *Wystąpienia w tej części: ×4 w 1 spotkaniu (poz. 60) · też jako wsparcie.*
 
@@ -243,7 +243,7 @@ przy trafieniu celu z [Cel Nakazu - Wskaziciel], zyskuje 1 [Oddech] i nakłada 1
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                                     |
 | ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -255,25 +255,25 @@ przy trafieniu celu z [Cel Nakazu - Wskaziciel], zyskuje 1 [Oddech] i nakłada 1
 
 *Opis:* Część
 
-##### Umiejętność: Dzikie Walicie
+##### Umiejętność: Barbarzyński cios
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Szybki Dessin
+##### Umiejętność: Szybki szkic
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          3 |         +3 |      3 |    1 |
 
-##### Umiejętność: Le Fauvisme - Maluj i Rozwiń
+##### Umiejętność: Fowizm - Nałożyć i rozpostrzeć
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Obuch |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Wstawka
+##### Umiejętność: Łata
 
 | Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
@@ -281,15 +281,15 @@ przy trafieniu celu z [Cel Nakazu - Wskaziciel], zyskuje 1 [Oddech] i nakłada 1
 
 **Pasywki:**
 
-- **Intensywny Kolor Podstawowy - Rouge** — przed trafieniem, jeżeli cel nie miał [Krwawienie], nakłada +3 Licznika [Krwawienie] (1 raz na turę na wroga)
-- **Le Fauvisme - Masque de Chien** — przy trafieniu Umiejętnością nakłada 1 [Rwana Barwa [Rouge]]
+- **Intensywny kolor podstawowy - Rouge** — przed trafieniem, jeżeli cel nie miał [Krwawienie], nakłada +3 Licznika [Krwawienie] (1 raz na turę na wroga)
+- **Fowizm - Masque de Chien** — przy trafieniu Umiejętnością nakłada 1 [Rwana Barwa [Rouge]]
 
 za każde nałożone 4 [Rwana Barwa [Rouge]] zyskuje 1 [Wzrost Mocy Ataku] w następnej turze (2 razy na turę)
-- **Rosnąca Inspiracja** — gdy ta jednostka lub sojusznik zostanie trafiony, zyskuje 1 [Wzrost Poziomu Ataku] w następnej turze (1 raz na Umiejętność, maks. 3 na turę)
-- **Ostatnie Pociągnięcie Pędzla** — gdy ta jednostka ginie, nakłada 3 [Rwana Barwa [Rouge]] na 2 losowych wrogów
-- **Pozostałość Sztuki** — przy śmierci daje +2 Zasobów E.G.O najrzadziej posiadanego Atrybutu
+- **Wzbierające natchnienie** — gdy ta jednostka lub sojusznik zostanie trafiony, zyskuje 1 [Wzrost Poziomu Ataku] w następnej turze (1 raz na Umiejętność, maks. 3 na turę)
+- **Ostatnie pociągnięcie pędzla** — gdy ta jednostka ginie, nakłada 3 [Rwana Barwa [Rouge]] na 2 losowych wrogów
+- **Ślad sztuki** — przy śmierci daje +2 Zasobów E.G.O najrzadziej posiadanego Atrybutu
 
-#### Dziki Student Fowizmu Serdecznego Palca (wariant 2)
+#### Dziki Student fowizmu Serdecznego Palca (wariant 2)
 
 *Wystąpienia w tej części: ×4 w 1 spotkaniu (poz. 60) · też jako wsparcie.*
 
@@ -311,7 +311,7 @@ za każde nałożone 4 [Rwana Barwa [Rouge]] zyskuje 1 [Wzrost Mocy Ataku] w nas
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
 | Parametr          | Wartość                                                                                                                                     |
 | ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -323,25 +323,25 @@ za każde nałożone 4 [Rwana Barwa [Rouge]] zyskuje 1 [Wzrost Mocy Ataku] w nas
 
 *Opis:* Część
 
-##### Umiejętność: Przygotowanie Dzieła
+##### Umiejętność: Przygotowanie dzieła
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Szybka Ekspresja
+##### Umiejętność: Błyskawiczna ekspresja
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Wykończenie Dzieła
+##### Umiejętność: Ostatnie poprawki
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Częściowa Korekta
+##### Umiejętność: Częściowa poprawka
 
 | Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
@@ -349,14 +349,14 @@ za każde nałożone 4 [Rwana Barwa [Rouge]] zyskuje 1 [Wzrost Mocy Ataku] w nas
 
 **Pasywki:**
 
-- **Intensywny Kolor Podstawowy - Bleu** — przed trafieniem, jeżeli cel nie miał [Zatonięcie], nakłada +3 Licznika [Zatonięcie] (1 raz na turę na wroga)
-- **Le Fauvisme - Masque de Chèvre-Hibou** — przy trafieniu Umiejętnością nakłada 1 [Rwana Barwa [Bleu]]
+- **Intensywny kolor podstawowy - Bleu** — przed trafieniem, jeżeli cel nie miał [Zatonięcie], nakłada +3 Licznika [Zatonięcie] (1 raz na turę na wroga)
+- **Fowizm - Masque de Chèvre-Hibou** — przy trafieniu Umiejętnością nakłada 1 [Rwana Barwa [Bleu]]
 - jeżeli ta jednostka ma [Pośpiech], nakłada o 1 więcej [Rwana Barwa [Bleu]]
 
 za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej turze (2 razy na turę)
-- **Żwawa Ekspresja** — jeżeli Szybkość tej jednostki jest większa od Szybkości celu, Moc Starcia +1
-- **Ostatnie Pociągnięcie Pędzla** — gdy ta jednostka ginie, nakłada 3 [Rwana Barwa [Bleu]] na 2 losowych wrogów
-- **Pozostałość Sztuki** — przy śmierci daje +2 Zasobów E.G.O najrzadziej posiadanego Atrybutu
+- **Żwawa ekspresja** — jeżeli Szybkość tej jednostki jest większa od Szybkości celu, Moc Starcia +1
+- **Ostatnie pociągnięcie pędzla** — gdy ta jednostka ginie, nakłada 3 [Rwana Barwa [Bleu]] na 2 losowych wrogów
+- **Ślad sztuki** — przy śmierci daje +2 Zasobów E.G.O najrzadziej posiadanego Atrybutu
 
 #### Rufo
 
@@ -392,19 +392,19 @@ za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej t
 
 *Opis:* Część
 
-##### Umiejętność: Wyraz Barw Podstawowych
+##### Umiejętność: Wyraz barw podstawowych
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Obuch |          3 |         +3 |      2 |    1 |
 
-##### Umiejętność: Gwałtowne Przemalowanie
+##### Umiejętność: Gwałtowne zamalowanie
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Obuch |          4 |         +3 |      2 |    1 |
 
-##### Umiejętność: Le Fauvisme - Déchaînement Primal
+##### Umiejętność: Fowizm - Pierwotne rozpętanie
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |

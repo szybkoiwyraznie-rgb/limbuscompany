@@ -2398,3 +2398,43 @@ ignorowanym `google_drive/stan_pracy/` (D-12), nie w Gicie.
   `test_cards_only_at_first_encounter`; testy 111/111.
 - **Wydanie:** Czytanki v32 (112 MD, `3 151 771` B, SHA-256 `3f4ec651…2e14`);
   patch v39 bez zmian.
+
+## E-106 · 2026-12-01 · Zwrotka Tłumacza LC_PL5 — patch v40, Czytanki v33
+
+- **Wejście:** `LC_PL5.zip` z Dysku (5 406 696 B, MD5 `4f41cd03…8e9d`), 78
+  plików MD (21 scen, 57 widoków) — zbiorcza: zawiera też treść `LC_PL1`–`4`,
+  nowe widoki: karty Tożsamości `_b`, `02_tozsamosc_13_wspolne_i_dodatkowe`,
+  `03_ego_postaci_a–d`, `04_anomalie_przewodnik`, `04_jednostki_wsparcia`,
+  `04_wrogowie_dymki_i_umiejetnosci_a–w`, `04_wydarzenia_interaktywne_b`,
+  `mowcy-rpg-i-anomalii`.
+- **Import:** `zwrotki/tlumacz/LC_PL5/` + pozycja w `REJESTR.json` po `LC_PL4`
+  (`starszy_pakiet: true`). Bez tego trybu import odrzucał 15 elementów
+  (pakiet starszy niż build 26917622): 14 ze zmienioną linią EN — wszystkie
+  bez przekładu Tłumacza; 1 przetłumaczony ze zmienionym KR (StageChapterText:
+  제 10 회 발푸르기스의 밤 → 바라보아지는) — pominięty z ostrzeżeniem. Drugie
+  ostrzeżenie: tytuł Tożsamości Gregora (Personalities 11203) „Zastępca
+  kierownika\npierwszej klasy G Corp.” ma 43 znaki przy limicie 40.
+- **Raport:** przeczytano 71 361 elementów; przetłumaczonych 16 306 +
+  6 756 odziedziczonych powtórzeń, bez przekładu 35 680; zaktualizowano
+  24 534 adresy (reszta to treść LC_PL1–4 bez zmian), 197 pozycji słownika
+  scen.
+- **Magazyn:** wpisy Tłumacza `11 934` → `24 708`, AI `95 788` → `83 018`.
+  Zmiany: 12 770 tekstów AI zastąpionych przekładem Tłumacza (umiejętności
+  wrogów i Anomalii 3 205, Tożsamości 1 612, inne 725, E.G.O 672; pasywki
+  wrogów i Anomalii 1 607, Tożsamości i inne 881, E.G.O 126; nazwy i opisy
+  wrogów 1 425; mówcy `ScenarioModelCodes` 1 117; karty Tożsamości 624, E.G.O
+  122; wydarzenia interaktywne 411; przewodnik Anomalii 193; jednostki
+  wsparcia 25; inne 25), 42 poprawki wcześniejszego przekładu Tłumacza (fabuła
+  i Teatr 36, etapy 6), 4 nowe adresy. Korekty AI `K03` (0 adresów) i część
+  `K14` (378 z 462) i innych straciły znaczenie — ich wpisy przejął Tłumacz.
+- **Pokrycie gry:** przekład Tłumacza `19 409` → `32 146` z `193 308` liści
+  (`10,04%` → `16,63%`); razem z AI `114 986 / 193 309` (`59,48%`).
+- **Zauważone (do decyzji):** Tłumacz nazywa część jednostek i Umiejętności
+  inaczej niż AI — 3 819 nazw o innym brzmieniu (np. Złoty Czas → Złota
+  godzina, Różowe Buciki → Czerwone Trzewiki, Krojczyni → Krawcowa Jeanne
+  Sartre, Oddam Ciało → Poświęcić ciało, Łamanie Kości → Zmiażdżyć kości),
+  1 195 różniących się tylko wielkością liter (nazwy Umiejętności zdaniowo).
+  Pozostałe teksty AI cytują dawne formy (co najmniej 222 teksty z nazwą w
+  „…”) — do korekty AI zgodnej z kanonem Tłumacza.
+- **Wydanie:** patch v40 (`7 686 655` B, SHA-256 `377cde98…8082`); Czytanki
+  v33 (112 MD, `3 149 753` B, SHA-256 `22b34d75…1a70`).
