@@ -7,13 +7,13 @@
       "origin": "ai"
     },
     "dataList[id=mission_ui_condition_tags_201001025].content": {
-      "pl": "Ukończ Lochy Lustra na piętrze {1} lub wyższym, mając co najmniej {0} Darów E.G.O Syntezy na wyłączność Pakietu Tematycznego",
+      "pl": "Ukończ Lochy Lustra na piętrze {1} lub wyższym, mając co najmniej {0} E.G.O Gift Syntezy na wyłączność Pakietu Tematycznego",
       "kr_sha256": "68182d6a24d9916b7c7f5bb97e55030c38479d1216ffa1a655fac4e27e58f0b3",
       "en_sha256": "536e1d05444e4a7e7369d4f7beb891aa06681dc6b02791dc115ae9e96ff7247b",
       "origin": "ai"
     },
     "dataList[id=mission_ui_condition_tags_201001026].content": {
-      "pl": "Ukończ Lochy Lustra na piętrze {1} lub wyższym, mając {0} lub więcej Darów E.G.O 5. stopnia albo EX",
+      "pl": "Ukończ Lochy Lustra na piętrze {1} lub wyższym, mając {0} lub więcej E.G.O Gift 5. stopnia albo EX",
       "kr_sha256": "a869117bc9913600433b65547cfcab30f0ea1bd8263933f4a2ab6e3f58895779",
       "en_sha256": "d88b0182419d08f9663925ff6aab95a496bf56ba71c562d1667d16f4aa5aa3dd",
       "origin": "ai"
@@ -73,7 +73,7 @@
       "origin": "ai"
     },
     "dataList[id=mission_ui_condition_tags_201003025].content": {
-      "pl": "Pokonaj bossa Pakietu Tematycznego „Unikający”, mając w składzie (wliczając rezerwę) co najmniej {0} Tożsamości Fanatyków Korp. N, w tym „Ten, który będzie dzierżył Sinclair”",
+      "pl": "Pokonaj bossa Pakietu Tematycznego „Unikający”, mając w składzie (wliczając rezerwę) co najmniej {0} Tożsamości Fanatyków N Corp., w tym „Ten, który będzie dzierżył Sinclair”",
       "kr_sha256": "332ae87f0472cc7e06aeeeb93f37ef0f336cfb9710cc87efacd9bf25afd969cc",
       "en_sha256": "5695b13c4f843703f22e219a7261b60f99156ef6f28207392b197a1e65b56fec",
       "origin": "ai"
@@ -211,7 +211,7 @@
       "origin": "ai"
     },
     "dataList[id=mission_ui_condition_tags_201006009].content": {
-      "pl": "Ukończ Lochy Lustra, wybierając co najmniej 1 Utrudnienie „Bariera Wstrząsu”",
+      "pl": "Ukończ Lochy Lustra, wybierając co najmniej 1 Utrudnienie „Bariera Drżenia”",
       "kr_sha256": "6e2833ef010de047f145abb4edd407f1a088be9c1c671c6e0c2f4d9acc356a33",
       "en_sha256": "ac8ed313e286c0e2dd07d4baeed82e0f6de85b5d501271f3f5ff2ed9cb8da9c3",
       "origin": "ai"
@@ -235,13 +235,13 @@
       "origin": "ai"
     },
     "dataList[id=mission_ui_condition_tags_201100005].content": {
-      "pl": "Odblokuj Dar E.G.O EX „Bogactwo” w Kompendium Darów E.G.O",
+      "pl": "Odblokuj E.G.O Gift EX „Bogactwo” w Kompendium E.G.O Gift",
       "kr_sha256": "af2fb7d1485fc25f8f0794faf55101e9ea90f8ae15ba6254fb2f53008507e9af",
       "en_sha256": "344406de27914f32a287dae407d60e270619792f77f4132020a747ec698330f8",
       "origin": "ai"
     },
     "dataList[id=mission_ui_condition_tags_201100006].content": {
-      "pl": "Odblokuj Dar E.G.O EX „Pewna Filozofia” w Kompendium Darów E.G.O",
+      "pl": "Odblokuj E.G.O Gift EX „Pewna Filozofia” w Kompendium E.G.O Gift",
       "kr_sha256": "6069d7d3df116e8238acea1ed7dd3de82b01aa308f06f78f48505471a3a07abf",
       "en_sha256": "aaff81c45d082558283e883bf766008bd60149ffd8e9e6755cec4ff6bec69ce8",
       "origin": "ai"

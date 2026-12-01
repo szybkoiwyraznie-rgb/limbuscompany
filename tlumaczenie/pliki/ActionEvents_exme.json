@@ -145,7 +145,7 @@
       "origin": "ai"
     },
     "dataList[id=10903].options[#0].messageDesc": {
-      "pl": "Wybierz, by zdobyć podarunek E.G.O Cięcia",
+      "pl": "Po wyborze otrzymujesz E.G.O Gift (Cięcie)",
       "kr_sha256": "96b8814530b3a52bb8b63a3ea43bd7c2f247e84f0dd32b35bc819cf40008f4bb",
       "en_sha256": "b7fbdb0e4fe7c6d08575cd6a080a4f15c4d9c0a524cf8e22d80dfdd12169f920",
       "origin": "ai"
@@ -163,7 +163,7 @@
       "origin": "ai"
     },
     "dataList[id=10903].options[#1].messageDesc": {
-      "pl": "Test z Przewagą Lenistwa i Dumy — uzdrawia wybraną Tożsamość.",
+      "pl": "Test z Przewagą Lenistwa i Pychy — uzdrawia wybraną Tożsamość.",
       "kr_sha256": "4abb08d42b28b0d8e50a8dbba83881650b0c9ea8bcb7c4d1756f9b3c85a5bed3",
       "en_sha256": "216cf9650a820429f2210f8a7fdca004f416567f14b75aa59ac18cff42c342b6",
       "origin": "ai"
@@ -205,7 +205,7 @@
       "origin": "ai"
     },
     "dataList[id=1090401].options[#1].messageDesc": {
-      "pl": "Test z Przewagą Żądzy i Dumy — podarunek E.G.O Cięcia.",
+      "pl": "Test z ułatwieniem (Żądza · Pycha): otrzymujesz E.G.O Gift (Cięcie)",
       "kr_sha256": "766c9f2e4a4e210818e3bb915eb454fdd8b02784ffcbeb9c680c399dd5713f00",
       "en_sha256": "32866a0ea430c65282871c60a2c8690b7fdc18b0112bf061ceb4f78754ed2d4c",
       "origin": "ai"
@@ -247,7 +247,7 @@
       "origin": "ai"
     },
     "dataList[id=10904].options[#1].messageDesc": {
-      "pl": "Zdobądź podarunek E.G.O Cięcia zależnie od następnego wyboru",
+      "pl": "Zależnie od kolejnego wyboru otrzymujesz E.G.O Gift (Cięcie)",
       "kr_sha256": "cb09160b6373f49b326fd250a442d9d1fd787bcd663c3ab0ca64da6f4cb2be3b",
       "en_sha256": "f77397e31a859ad61d9c84a55aa17f027a6f50c67ef1eb1dd4e51162424b8477",
       "origin": "ai"
@@ -295,7 +295,7 @@
       "origin": "ai"
     },
     "dataList[id=10905].options[#1].messageDesc": {
-      "pl": "Test z Przewagą Dumy i Zazdrości — uzdrawia PŻ i Poczytalność wszystkich Tożsamości.",
+      "pl": "Test z Przewagą Pychy i Zazdrości — uzdrawia PŻ i Poczytalność wszystkich Tożsamości.",
       "kr_sha256": "a812cce5eda593cbb765826c5a4e6ca3acee960beafc0a8f09822aedf5073792",
       "en_sha256": "d8fb0367f20aff3b24d9a6b9adbab35cf931c8abab687f7a7db35a0b0d381328",
       "origin": "ai"
@@ -319,7 +319,7 @@
       "origin": "ai"
     },
     "dataList[id=10906].options[#0].messageDesc": {
-      "pl": "Test z Przewagą Gniewu i Dumy — uzdrawia PŻ wszystkich Tożsamości.",
+      "pl": "Test z Przewagą Gniewu i Pychy — uzdrawia PŻ wszystkich Tożsamości.",
       "kr_sha256": "e1a4c59bc464b25ebb36ac0b44ec0f1fbfcf6a91a7689dc1b01bd7286c7b68e4",
       "en_sha256": "2a2ae75f03354fa1135950f9e6a21ed3b5a70d37cc6be4664a995de75c4c1e60",
       "origin": "ai"

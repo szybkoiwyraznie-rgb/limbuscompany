@@ -1,25 +1,25 @@
 {
   "entries": {
     "dataList[id=combine_tooltip_desc1].content": {
-      "pl": "Gdy zdobyto już wszystkie dostępne Dary E.G.O wybranego słowa kluczowego w prognozowanej randze",
+      "pl": "Gdy zdobyto już wszystkie dostępne E.G.O Gift wybranego słowa kluczowego w prognozowanej randze",
       "kr_sha256": "2a28ec81617c8eccb932ed382f26fe09b931113aa2d7c805bf871d60d724baf5",
       "en_sha256": "d319ed62b239dfbc23e4183adabeab3dda8c38a3e738288c38221bc19b50c33b",
       "origin": "ai"
     },
     "dataList[id=combine_tooltip_desc2].content": {
-      "pl": "Gdy wszystkie Dary E.G.O wybranego słowa kluczowego w prognozowanej randze zostały już przypisane do wydarzeń lub nagród za bossa na bieżącym piętrze (dostępne od kolejnego piętra)",
+      "pl": "Gdy wszystkie E.G.O Gift wybranego słowa kluczowego w prognozowanej randze zostały już przypisane do wydarzeń lub nagród za bossa na bieżącym piętrze (dostępne od kolejnego piętra)",
       "kr_sha256": "3b8c3e48a79bf79ff44b19ec79f4f6c4f6bb647602ac181d769261b3ce5a8bcd",
       "en_sha256": "d6052cf9098fa561fe3146a5218c6a6cad630127e4376834839c3c24791e7785",
       "origin": "ai"
     },
     "dataList[id=combine_tooltip_notice].content": {
-      "pl": "Gdy zdobyto już wszystkie Dary E.G.O prognozowanej rangi, przeprowadzenie Syntezy jest niemożliwe.",
+      "pl": "Gdy zdobyto już wszystkie E.G.O Gift prognozowanej rangi, przeprowadzenie Syntezy jest niemożliwe.",
       "kr_sha256": "95f62c0426b7486ec863d244c9eacb4dd9cdc15b14bfd637c7486e2a856a82f4",
       "en_sha256": "50cca41f3c0380ae65a985fbc15e067ce578e6629cd1f3d595be38116860a725",
       "origin": "ai"
     },
     "dataList[id=combine_tooltip_title].content": {
-      "pl": "W poniższych sytuacjach wynik Syntezy Darów E.G.O może odbiegać od standardowej formuły — prognozowane słowo kluczowe jest wówczas oznaczone jako „? (Losowe)”:",
+      "pl": "W poniższych sytuacjach wynik Syntezy E.G.O Gift może odbiegać od standardowej formuły — prognozowane słowo kluczowe jest wówczas oznaczone jako „? (Losowe)”:",
       "kr_sha256": "a97cc2087c155a26dafb1795f55f2e1df4e552bc9e41691384b9945c7bd32a21",
       "en_sha256": "b9c5dc411abf508969ad47d4f04e0a16fb777ec360394e5c4032090c6a57f413",
       "origin": "ai"
@@ -103,67 +103,67 @@
       "origin": "ai"
     },
     "dataList[id=md4_buffs_summaryDesc_1011].content": {
-      "pl": "[Początkowy Dar E.G.O]\nOdblokowuje kategorię Darów E.G.O: Podpalenie",
+      "pl": "[Początkowy E.G.O Gift]\nOdblokowuje kategorię E.G.O Gift: Oparzenie",
       "kr_sha256": "516a688e9cdcec19acb8f9ef28b1b25f04a963ca1772b6136b6cb08b43ccfbf8",
       "en_sha256": "a23fcc5e332a8a41dc81c8325fa9b430d18c058b5d5590b4169cecf14014d2f0",
       "origin": "ai"
     },
     "dataList[id=md4_buffs_summaryDesc_1012].content": {
-      "pl": "[Początkowy Dar E.G.O]\nOdblokowuje kategorię Darów E.G.O: Krwawienie",
+      "pl": "[Początkowy E.G.O Gift]\nOdblokowuje kategorię E.G.O Gift: Krwawienie",
       "kr_sha256": "74c90ab4f34d874f8fe7b517b9c05cad7cfd0401e319f6399529d755f71f12a0",
       "en_sha256": "f91d5b5081c4eff593acba478acb51214e3141ab673ace7e584d496f9bd49355",
       "origin": "ai"
     },
     "dataList[id=md4_buffs_summaryDesc_1013].content": {
-      "pl": "[Początkowy Dar E.G.O]\nOdblokowuje kategorię Darów E.G.O: Wstrząs",
+      "pl": "[Początkowy E.G.O Gift]\nOdblokowuje kategorię E.G.O Gift: Drżenie",
       "kr_sha256": "2fc9c046fe989eb75590060893a0e3f43e06594d99fa76c651fbfe0bc817f38a",
       "en_sha256": "bd829de3956694eb5b64c5cc887475710a83ba3963705e7ac7af9f2dc3da5c98",
       "origin": "ai"
     },
     "dataList[id=md4_buffs_summaryDesc_1014].content": {
-      "pl": "[Początkowy Dar E.G.O]\nOdblokowuje kategorię Darów E.G.O: Rozdarcie",
+      "pl": "[Początkowy E.G.O Gift]\nOdblokowuje kategorię E.G.O Gift: Rozerwanie",
       "kr_sha256": "6c68a927cbcd3764e383e5130b40da3761ffe2d100a2344eb5edc78607834df8",
       "en_sha256": "de8d6469125cf80a52669c88b74adab3641e3a2b43490d8942bc1f4783fcd500",
       "origin": "ai"
     },
     "dataList[id=md4_buffs_summaryDesc_1015].content": {
-      "pl": "[Początkowy Dar E.G.O]\nOdblokowuje kategorię Darów E.G.O: Zatonięcie",
+      "pl": "[Początkowy E.G.O Gift]\nOdblokowuje kategorię E.G.O Gift: Zatonięcie",
       "kr_sha256": "87eac59cd524bea0376bd0b8065046da656b954f25a32f8860ebab0a8b20576f",
       "en_sha256": "baa3f5c8e771bbe28cdb99b2db700954d61bb567f8de375ea89b7ed0bf9e2cbb",
       "origin": "ai"
     },
     "dataList[id=md4_buffs_summaryDesc_1016].content": {
-      "pl": "[Początkowy Dar E.G.O]\nOdblokowuje kategorię Darów E.G.O: Oddech",
+      "pl": "[Początkowy E.G.O Gift]\nOdblokowuje kategorię E.G.O Gift: Oddech",
       "kr_sha256": "99a178be31399bb14ec655ce4308c9e2ac85aa9a3f6ec2acb14d07fb55c83bd4",
       "en_sha256": "2b5af2491cc3e96a466e2991fb16c82dfdf625b5bdb7f2dfbaa06ad57a966cd3",
       "origin": "ai"
     },
     "dataList[id=md4_buffs_summaryDesc_1017].content": {
-      "pl": "[Początkowy Dar E.G.O]\nOdblokowuje kategorię Darów E.G.O: Ładunek",
+      "pl": "[Początkowy E.G.O Gift]\nOdblokowuje kategorię E.G.O Gift: Ładunek",
       "kr_sha256": "29c66cc3a77b3e725354c6a892b517227b45ef09999b99371bef52e6e97c1743",
       "en_sha256": "8eb45d8a584763bc73fcbc48bc080cc80f9d0790f5b8d89f133236d871317036",
       "origin": "ai"
     },
     "dataList[id=md4_buffs_summaryDesc_101].content": {
-      "pl": "[Początkowy Dar E.G.O]\nDodaje 7 nowych Darów E.G.O do puli początkowych Darów E.G.O",
+      "pl": "[Początkowy E.G.O Gift]\nDodaje 7 nowych E.G.O Gift do puli początkowych E.G.O Gift",
       "kr_sha256": "87d66475be95693d526996c44f1dd707f5f76af8a27866b032428a8522491861",
       "en_sha256": "103f3a3871ca8aa683e3a8fe271345325bd805760328e7b4556bfac092e74202",
       "origin": "ai"
     },
     "dataList[id=md4_buffs_summaryDesc_1021].content": {
-      "pl": "[Początkowy Dar E.G.O]\nOdblokowuje kategorię Darów E.G.O: Cięcie",
+      "pl": "[Początkowy E.G.O Gift]\nOdblokowuje kategorię E.G.O Gift: Cięcie",
       "kr_sha256": "93efb9f1286c630fee06d0f18e9a3ce6921d9cde9f27c498a0aacdda1a3d420f",
       "en_sha256": "3cd68502c523492c355bbe86ba4ff4355901733be708b0d65e347bc0a87f9c78",
       "origin": "ai"
     },
     "dataList[id=md4_buffs_summaryDesc_1022].content": {
-      "pl": "[Początkowy Dar E.G.O]\nOdblokowuje kategorię Darów E.G.O: Kłucie",
+      "pl": "[Początkowy E.G.O Gift]\nOdblokowuje kategorię E.G.O Gift: Przebicie",
       "kr_sha256": "c401000bda748b2f9f349efaa9be51d2df76b662f8b522086e2eb874b256289b",
       "en_sha256": "6d78f8d74fee50cfa776cc9db7fa3889a481b2e2ac6b5fe2112ac5a3be16bdc4",
       "origin": "ai"
     },
     "dataList[id=md4_buffs_summaryDesc_1023].content": {
-      "pl": "[Początkowy Dar E.G.O]\nOdblokowuje kategorię Darów E.G.O: Obuch",
+      "pl": "[Początkowy E.G.O Gift]\nOdblokowuje kategorię E.G.O Gift: Uderzenie",
       "kr_sha256": "51fc217676aaa55d0f0c2a2e46c8c266d06e527588c0371fd68e9c63dd56c13c",
       "en_sha256": "ee8cd87f52804775eb99e7b999b0fc2bef5eded432fa8310ce64ba36611c922f",
       "origin": "ai"
@@ -175,7 +175,7 @@
       "origin": "ai"
     },
     "dataList[id=md4_buffs_summaryDesc_102].content": {
-      "pl": "[Początkowy Dar E.G.O]\nDodaje 6 nowych Darów E.G.O do puli początkowych Darów E.G.O",
+      "pl": "[Początkowy E.G.O Gift]\nDodaje 6 nowych E.G.O Gift do puli początkowych E.G.O Gift",
       "kr_sha256": "b1be75fdd88a86f0b7499e512f33246c028320b87f28ce62b7ac2c97bfc805ff",
       "en_sha256": "9e1567ed297c635f89b84a284459cd78491b35165ed314f4aab42c0ae31041d1",
       "origin": "ai"
@@ -205,109 +205,109 @@
       "origin": "ai"
     },
     "dataList[id=md4_buffs_summaryDesc_1041].content": {
-      "pl": "[Początkowy Dar E.G.O]\nLiczba pojawiających się Darów E.G.O Podpalenia +1",
+      "pl": "[Początkowy E.G.O Gift]\nLiczba pojawiających się E.G.O Gift (Oparzenie) +1",
       "kr_sha256": "7c438e2c5347e6f44e5c16b41d32cb7be019d7b490c5e2c6ff9300ec3aba3fee",
       "en_sha256": "37a8b6258600ff81f24ad29159ee3d0f9b74a069d222bfb82e737b53ad747b2a",
       "origin": "ai"
     },
     "dataList[id=md4_buffs_summaryDesc_1042].content": {
-      "pl": "[Początkowy Dar E.G.O]\nLiczba pojawiających się Darów E.G.O Krwawienia +1",
+      "pl": "[Początkowy E.G.O Gift]\nLiczba pojawiających się E.G.O Gift (Krwawienie) +1",
       "kr_sha256": "e0f5255eab1d1788936a146f2b8834d15ef2304e5f8ecf67cfcacae8130a57c2",
       "en_sha256": "c0c2c4e336c5378c975f98ca33f0a663b522a89a82fd7dcc893bec752ad6b954",
       "origin": "ai"
     },
     "dataList[id=md4_buffs_summaryDesc_1043].content": {
-      "pl": "[Początkowy Dar E.G.O]\nLiczba pojawiających się Darów E.G.O Wstrząsu +1",
+      "pl": "[Początkowy E.G.O Gift]\nLiczba pojawiających się E.G.O Gift (Drżenie) +1",
       "kr_sha256": "991bd749b88fdeb38f1be17f7f54d58d90624d560f548dedea12dddbfc93e805",
       "en_sha256": "af0d0fdb98e0ce1130762bc1b2fe9000938122a256e7c3835d8d3d6022d2679d",
       "origin": "ai"
     },
     "dataList[id=md4_buffs_summaryDesc_1044].content": {
-      "pl": "[Początkowy Dar E.G.O]\nLiczba pojawiających się Darów E.G.O Rozdarcia +1",
+      "pl": "[Początkowy E.G.O Gift]\nLiczba pojawiających się E.G.O Gift (Rozerwanie) +1",
       "kr_sha256": "c51a73e5134ccb8e3d90c3975ba3165692444e15491eb4483cec1c6bfdd0122f",
       "en_sha256": "8dc8daa4cdbea701660961f95b5ecd480399a9490957666ae0bf9bb35d156f7d",
       "origin": "ai"
     },
     "dataList[id=md4_buffs_summaryDesc_1045].content": {
-      "pl": "[Początkowy Dar E.G.O]\nLiczba pojawiających się Darów E.G.O Zatonięcia +1",
+      "pl": "[Początkowy E.G.O Gift]\nLiczba pojawiających się E.G.O Gift (Zatonięcie) +1",
       "kr_sha256": "958657303bdf5b91fc2dabda86cd060e166afd1d649d144c6257ef46b7d538e3",
       "en_sha256": "dd016d157a71055980cb89498faff664120209c9ebb0c4a9a5577e10bc534c93",
       "origin": "ai"
     },
     "dataList[id=md4_buffs_summaryDesc_1046].content": {
-      "pl": "[Początkowy Dar E.G.O]\nLiczba pojawiających się Darów E.G.O Oddechu +1",
+      "pl": "[Początkowy E.G.O Gift]\nLiczba pojawiających się E.G.O Gift (Oddech) +1",
       "kr_sha256": "6285f861ac17d0a29c8e5cec36e95b6942c5adf4c6595da1368fa63c40beaee5",
       "en_sha256": "9c62e596107505705d54237b24a88f2834ac0e3f560ed532083bc614d1237c5d",
       "origin": "ai"
     },
     "dataList[id=md4_buffs_summaryDesc_1047].content": {
-      "pl": "[Początkowy Dar E.G.O]\nLiczba pojawiających się Darów E.G.O Ładunku +1",
+      "pl": "[Początkowy E.G.O Gift]\nLiczba pojawiających się E.G.O Gift (Ładunek) +1",
       "kr_sha256": "6e4b2797d61a7c3a34be80a7874f1de795e282e8e4c829f1747331b6875d6f5e",
       "en_sha256": "098e83524e830afb4df5f461fe450311919231968da2e69756536722563ec29c",
       "origin": "ai"
     },
     "dataList[id=md4_buffs_summaryDesc_104].content": {
-      "pl": "[Ogólne]\nDodaje 16 nowych Darów E.G.O rangi 2 do Sklepu, wyników Syntezy i nagród za walkę",
+      "pl": "[Ogólne]\nDodaje 16 nowych E.G.O Gift rangi 2 do Sklepu, wyników Syntezy i nagród za walkę",
       "kr_sha256": "563e7db4834bb158c17b80b93ff1bd1738025c6acff92fbb5990dea91e63f3bb",
       "en_sha256": "4ca02cf5adbfb75e36abdea88a45aa849438bc6a365e7d379cdf8c6eb6c24cb8",
       "origin": "ai"
     },
     "dataList[id=md4_buffs_summaryDesc_1051].content": {
-      "pl": "[Początkowy Dar E.G.O]\nLiczba pojawiających się Darów E.G.O Cięcia +1",
+      "pl": "[Początkowy E.G.O Gift]\nLiczba pojawiających się E.G.O Gift (Cięcie) +1",
       "kr_sha256": "7790f33a0f9d2595996c7c427e3168333ee00d63f9e53ec3d2bd18d62db1d85a",
       "en_sha256": "1a43c5ebc995fcbe690b46af0fd1425f06a1012fbf1a7c05e164fb7a31f82884",
       "origin": "ai"
     },
     "dataList[id=md4_buffs_summaryDesc_1052].content": {
-      "pl": "[Początkowy Dar E.G.O]\nLiczba pojawiających się Darów E.G.O Kłucia +1",
+      "pl": "[Początkowy E.G.O Gift]\nLiczba pojawiających się E.G.O Gift (Przebicie) +1",
       "kr_sha256": "9e4614c8118cfd5731c7bfd5150f23db23cc46424ac40b5b3038b955805a5f0b",
       "en_sha256": "892b02f3493a8dde6611abae804e97154c0bb479e7e37f54813979b86275d2f2",
       "origin": "ai"
     },
     "dataList[id=md4_buffs_summaryDesc_1053].content": {
-      "pl": "[Początkowy Dar E.G.O]\nLiczba pojawiających się Darów E.G.O Obuchu +1",
+      "pl": "[Początkowy E.G.O Gift]\nLiczba pojawiających się E.G.O Gift (Uderzenie) +1",
       "kr_sha256": "f7064ea67b91a63528c83559237cf6720dbfb391a03040f2579f124cc0294124",
       "en_sha256": "6eae69d3da665c32c95b198ef8c8ccc23dec63a903d06b44fbb5904fc95b0be5",
       "origin": "ai"
     },
     "dataList[id=md4_buffs_summaryDesc_1054].content": {
-      "pl": "[Początkowy Dar E.G.O]\nLiczba pojawiających się losowych Darów E.G.O +1",
+      "pl": "[Początkowy E.G.O Gift]\nLiczba pojawiających się losowych E.G.O Gift +1",
       "kr_sha256": "4d16e27d6bcc6b823e3ac4d34a40ac62c5b9c950da093c391f694902d3b41e46",
       "en_sha256": "06f07f708c5c1ba9d36b7080fc00e0e9623fe4ff4eea8f436a96c06ce03406ed",
       "origin": "ai"
     },
     "dataList[id=md4_buffs_summaryDesc_105].content": {
-      "pl": "[Ogólne]\nDodaje 28 nowych Darów E.G.O rangi 3~4 do Sklepu, wyników Syntezy i nagród za walkę",
+      "pl": "[Ogólne]\nDodaje 28 nowych E.G.O Gift rangi 3~4 do Sklepu, wyników Syntezy i nagród za walkę",
       "kr_sha256": "acb663dfffec3706be470da8d579896d4340215cc69216a7f873d953a541723e",
       "en_sha256": "49a3d782febb9616bef87189189e69130e3f6fc812496dba48ce9f348f6a96b0",
       "origin": "ai"
     },
     "dataList[id=md4_buffs_summaryDesc_106].content": {
-      "pl": "[Sklep]\nLiczba Darów E.G.O do wyboru w Sklepie +1",
+      "pl": "[Sklep]\nLiczba E.G.O Gift do wyboru w Sklepie +1",
       "kr_sha256": "0d3564190df6f5e1c8e011d3e3a19167bab435601335c3ca17749e61d7d72f09",
       "en_sha256": "62594c0b8b23edf27e23d9e0f608bde9da110e4d21d81dcf0ed9a41d8504533d",
       "origin": "ai"
     },
     "dataList[id=md4_buffs_summaryDesc_1111].content": {
-      "pl": "[Sklep]\nWyższa ranga pojawiających się Darów E.G.O",
+      "pl": "[Sklep]\nWyższa ranga pojawiających się E.G.O Gift",
       "kr_sha256": "db3385bd9afc63928b66f5d8c915aec71b7dda52f8f2aa7184b7638be85a1a42",
       "en_sha256": "bd004947934826a3dcdbc9c17300929e581c3a3ba24a9c09d9f954bb14c4c729",
       "origin": "ai"
     },
     "dataList[id=md4_buffs_summaryDesc_1112].content": {
-      "pl": "[Sklep]\nWyższa ranga pojawiających się Darów E.G.O",
+      "pl": "[Sklep]\nWyższa ranga pojawiających się E.G.O Gift",
       "kr_sha256": "db3385bd9afc63928b66f5d8c915aec71b7dda52f8f2aa7184b7638be85a1a42",
       "en_sha256": "bd004947934826a3dcdbc9c17300929e581c3a3ba24a9c09d9f954bb14c4c729",
       "origin": "ai"
     },
     "dataList[id=md4_buffs_summaryDesc_1113].content": {
-      "pl": "[Sklep]\nWyższa ranga pojawiających się Darów E.G.O",
+      "pl": "[Sklep]\nWyższa ranga pojawiających się E.G.O Gift",
       "kr_sha256": "db3385bd9afc63928b66f5d8c915aec71b7dda52f8f2aa7184b7638be85a1a42",
       "en_sha256": "bd004947934826a3dcdbc9c17300929e581c3a3ba24a9c09d9f954bb14c4c729",
       "origin": "ai"
     },
     "dataList[id=md4_buffs_summaryDesc_111].content": {
-      "pl": "[Sklep]\nWyższa ranga pojawiających się Darów E.G.O",
+      "pl": "[Sklep]\nWyższa ranga pojawiających się E.G.O Gift",
       "kr_sha256": "db3385bd9afc63928b66f5d8c915aec71b7dda52f8f2aa7184b7638be85a1a42",
       "en_sha256": "bd004947934826a3dcdbc9c17300929e581c3a3ba24a9c09d9f954bb14c4c729",
       "origin": "ai"
@@ -325,139 +325,139 @@
       "origin": "ai"
     },
     "dataList[id=md4_buffs_summaryDesc_112].content": {
-      "pl": "[Sklep]\nLiczba pojawiających się Darów E.G.O +1",
+      "pl": "[Sklep]\nLiczba pojawiających się E.G.O Gift +1",
       "kr_sha256": "73cb9240b9359abef20e5bb86c33d73fc0730b87e156820ad751176b970b7b22",
       "en_sha256": "62594c0b8b23edf27e23d9e0f608bde9da110e4d21d81dcf0ed9a41d8504533d",
       "origin": "ai"
     },
     "dataList[id=md4_buffs_summaryDesc_1131].content": {
-      "pl": "[Sklep]\nKoszt zakupu Darów E.G.O rangi 1 -7,5%",
+      "pl": "[Sklep]\nKoszt zakupu E.G.O Gift rangi 1 -7,5%",
       "kr_sha256": "addc6a955d49bca4a43f923941e3ec9155d61e789eec6cbef66830cbaa9b50d8",
       "en_sha256": "e23f7d22770dcf10a21ec41817075b829012b715267ee93b40bc0b6895e03db8",
       "origin": "ai"
     },
     "dataList[id=md4_buffs_summaryDesc_1132].content": {
-      "pl": "[Sklep]\nKoszt zakupu Darów E.G.O rangi 2 -7,5%",
+      "pl": "[Sklep]\nKoszt zakupu E.G.O Gift rangi 2 -7,5%",
       "kr_sha256": "04632fe4f3016d41873e034dfa331741890a5e71e4844626120ee0f88a98f840",
       "en_sha256": "3b333ae268ae92599e713cafb0f1429c5e45acb42b012ba519cdba5dc703eea2",
       "origin": "ai"
     },
     "dataList[id=md4_buffs_summaryDesc_1133].content": {
-      "pl": "[Sklep]\nKoszt zakupu Darów E.G.O rangi 3 -7,5%",
+      "pl": "[Sklep]\nKoszt zakupu E.G.O Gift rangi 3 -7,5%",
       "kr_sha256": "5d829cf7831a8d3e3dd21ae838904062b44f1bde9534d5fea74ef5e956022ebb",
       "en_sha256": "7c33a02e03348d457b59aab7cc3f22fdb93644edf6cbb12ccbc5d9d473944d42",
       "origin": "ai"
     },
     "dataList[id=md4_buffs_summaryDesc_1134].content": {
-      "pl": "[Sklep]\nKoszt zakupu Darów E.G.O rangi 4+ -7,5%",
+      "pl": "[Sklep]\nKoszt zakupu E.G.O Gift rangi 4+ -7,5%",
       "kr_sha256": "cca3e888d0267cd627902bd1309c15eba224d27d13328facae5c9901ad50a808",
       "en_sha256": "570f241387da36df437c20f3aa42a59e448919dab5cf8093a1019bfb95e1f40b",
       "origin": "ai"
     },
     "dataList[id=md4_buffs_summaryDesc_113].content": {
-      "pl": "[Sklep]\nKoszt zakupu Darów E.G.O -5%",
+      "pl": "[Sklep]\nKoszt zakupu E.G.O Gift -5%",
       "kr_sha256": "42c5fc6e1e4d2e87cd5e7048f688de51f0810308496ef96149973ebc4ad4b2ce",
       "en_sha256": "401bdd9bf9c4c5eb62706698b86c315a59a79344646ab76426d48f31e5f8733a",
       "origin": "ai"
     },
     "dataList[id=md4_buffs_summaryDesc_1141].content": {
-      "pl": "[Sklep]\nKoszt zakupu Darów E.G.O Podpalenia -7,5%",
+      "pl": "[Sklep]\nKoszt zakupu E.G.O Gift (Oparzenie) -7,5%",
       "kr_sha256": "c82bbf3809e68af18e82b22b57e38d73eb6899023a8b4bba7a468b57bf2829e0",
       "en_sha256": "87264b6d33011107844c1640cd796a533cc893d5098120c091602b8bef7e219f",
       "origin": "ai"
     },
     "dataList[id=md4_buffs_summaryDesc_1142].content": {
-      "pl": "[Sklep]\nKoszt zakupu Darów E.G.O Krwawienia -7,5%",
+      "pl": "[Sklep]\nKoszt zakupu E.G.O Gift (Krwawienie) -7,5%",
       "kr_sha256": "9702776be2860f6d60cb7f6f2d4b06c11ffb2ae2ec0e950705e4ac776843030b",
       "en_sha256": "aef9dbbacd61e9acc32b344217f4964423ad1e19dc6a4b0c2d736d916fc43e98",
       "origin": "ai"
     },
     "dataList[id=md4_buffs_summaryDesc_1143].content": {
-      "pl": "[Sklep]\nKoszt zakupu Darów E.G.O Wstrząsu -7,5%",
+      "pl": "[Sklep]\nKoszt zakupu E.G.O Gift (Drżenie) -7,5%",
       "kr_sha256": "903dc455c0d61781f4451593303ea118a323234d316948b1e662f34927b35d2b",
       "en_sha256": "da548d7c64bb20c2d19c2083847277f018041a8bc65c3fcbd844196a9bb857e9",
       "origin": "ai"
     },
     "dataList[id=md4_buffs_summaryDesc_1144].content": {
-      "pl": "[Sklep]\nKoszt zakupu Darów E.G.O Rozdarcia -7,5%",
+      "pl": "[Sklep]\nKoszt zakupu E.G.O Gift (Rozerwanie) -7,5%",
       "kr_sha256": "2bebd32c09414f9db972d9c4a83738ffc15089f7b26c7ec5f7d75c9907fdf609",
       "en_sha256": "b5e77707f6dd4931b2e40293e9735bec3b3e4207a94ece1798c9a72aac8a1d0d",
       "origin": "ai"
     },
     "dataList[id=md4_buffs_summaryDesc_1145].content": {
-      "pl": "[Sklep]\nKoszt zakupu Darów E.G.O Zatonięcia -7,5%",
+      "pl": "[Sklep]\nKoszt zakupu E.G.O Gift (Zatonięcie) -7,5%",
       "kr_sha256": "7821f3f2dcdc9325671af5e8d7b2198bbb42ed85705321bff66186fc0e829927",
       "en_sha256": "1cb63e9e9e9628ddd19187ac2e17354dfc93475e27ce899006e42e98ede3134d",
       "origin": "ai"
     },
     "dataList[id=md4_buffs_summaryDesc_1146].content": {
-      "pl": "[Sklep]\nKoszt zakupu Darów E.G.O Oddechu -7,5%",
+      "pl": "[Sklep]\nKoszt zakupu E.G.O Gift (Oddech) -7,5%",
       "kr_sha256": "6a25979fff1b4b1eabf571b89ef14f6a9f962b589160df3faab9f5ccc9c9ab2a",
       "en_sha256": "dae378fbdd8c5869502259f34219886e020a9d442ad4935cee0be9f3669522a1",
       "origin": "ai"
     },
     "dataList[id=md4_buffs_summaryDesc_1147].content": {
-      "pl": "[Sklep]\nKoszt zakupu Darów E.G.O Ładunku -7,5%",
+      "pl": "[Sklep]\nKoszt zakupu E.G.O Gift (Ładunek) -7,5%",
       "kr_sha256": "c5d4f9fd6b11c74db41334963f8f00f6f933f40ead624f619952f7ff3631cbc2",
       "en_sha256": "fb5bf4650051cf04eaee782aca00f64d5f7a066418159996b746f8bf2b458d5a",
       "origin": "ai"
     },
     "dataList[id=md4_buffs_summaryDesc_114].content": {
-      "pl": "[Sklep]\nKoszt zakupu Darów E.G.O -5%",
+      "pl": "[Sklep]\nKoszt zakupu E.G.O Gift -5%",
       "kr_sha256": "42c5fc6e1e4d2e87cd5e7048f688de51f0810308496ef96149973ebc4ad4b2ce",
       "en_sha256": "401bdd9bf9c4c5eb62706698b86c315a59a79344646ab76426d48f31e5f8733a",
       "origin": "ai"
     },
     "dataList[id=md4_buffs_summaryDesc_1151].content": {
-      "pl": "[Sklep]\nKoszt zakupu Darów E.G.O Cięcia -7,5%",
+      "pl": "[Sklep]\nKoszt zakupu E.G.O Gift (Cięcie) -7,5%",
       "kr_sha256": "1dcbfefb0af0ba515b939e6a59f0cbd35531c9e80a554ac960afddca5ef2346e",
       "en_sha256": "cd0e5ae426acc2221e48f83ca0f0c299706e01b76b4d3b401fe67f3b36fcd05d",
       "origin": "ai"
     },
     "dataList[id=md4_buffs_summaryDesc_1152].content": {
-      "pl": "[Sklep]\nKoszt zakupu Darów E.G.O Kłucia -7,5%",
+      "pl": "[Sklep]\nKoszt zakupu E.G.O Gift (Przebicie) -7,5%",
       "kr_sha256": "e7ecb4f63aefcbb698ff55bad1778658ca088320a198b352372d4a194bbad338",
       "en_sha256": "aee332ffe44a8da59fa7191dba86fd5ebceb1b4b06e06ec1fb11cd027b56d269",
       "origin": "ai"
     },
     "dataList[id=md4_buffs_summaryDesc_1153].content": {
-      "pl": "[Sklep]\nKoszt zakupu Darów E.G.O Obuchu -7,5%",
+      "pl": "[Sklep]\nKoszt zakupu E.G.O Gift (Uderzenie) -7,5%",
       "kr_sha256": "32d504ab1cf5340933d4c0fa00e0ea036d648505df07ed824b4e34e13d847ea3",
       "en_sha256": "39f073c202b1861ad00cf0f527de4df1993f6ca342179935ac7dcf01dfb604e1",
       "origin": "ai"
     },
     "dataList[id=md4_buffs_summaryDesc_1154].content": {
-      "pl": "[Sklep]\nKoszt zakupu Darów E.G.O bez słowa kluczowego -7,5%",
+      "pl": "[Sklep]\nKoszt zakupu E.G.O Gift bez słowa kluczowego -7,5%",
       "kr_sha256": "588df8208a7ef6d444419ce181a77b4b15cdc68d9b8cf52cfcb96444459eba74",
       "en_sha256": "98a690441bcb01b9d0981f5ed38805d8b50bd2870655c80480494ceb1a234e09",
       "origin": "ai"
     },
     "dataList[id=md4_buffs_summaryDesc_115].content": {
-      "pl": "[Sklep]\nKoszt zakupu Darów E.G.O -5%",
+      "pl": "[Sklep]\nKoszt zakupu E.G.O Gift -5%",
       "kr_sha256": "42c5fc6e1e4d2e87cd5e7048f688de51f0810308496ef96149973ebc4ad4b2ce",
       "en_sha256": "401bdd9bf9c4c5eb62706698b86c315a59a79344646ab76426d48f31e5f8733a",
       "origin": "ai"
     },
     "dataList[id=md4_buffs_summaryDesc_1161].content": {
-      "pl": "[Sklep]\nCena sprzedaży Darów E.G.O rangi 1 +20%",
+      "pl": "[Sklep]\nCena sprzedaży E.G.O Gift rangi 1 +20%",
       "kr_sha256": "2c7896edff9f2c99d734ac1363e3e3fee9b722bb6a421a9bf95b6b44a2cf917e",
       "en_sha256": "0e7bf256c28bb17be988ec254499b67232a3c3e1a63ba9de6c317a3bbec542e6",
       "origin": "ai"
     },
     "dataList[id=md4_buffs_summaryDesc_1162].content": {
-      "pl": "[Sklep]\nCena sprzedaży Darów E.G.O rangi 2 +20%",
+      "pl": "[Sklep]\nCena sprzedaży E.G.O Gift rangi 2 +20%",
       "kr_sha256": "abf69d03a6ca8f1ca48cb57f2e8b2e685272c521f564ee03cbe1d02e4c25a14a",
       "en_sha256": "0f6a01f36becc5e5940f45261a9270223f4712d63b33a2b3200fab97b2a14a0b",
       "origin": "ai"
     },
     "dataList[id=md4_buffs_summaryDesc_1163].content": {
-      "pl": "[Sklep]\nCena sprzedaży Darów E.G.O rangi 3 +20%",
+      "pl": "[Sklep]\nCena sprzedaży E.G.O Gift rangi 3 +20%",
       "kr_sha256": "67c39b378b7886c850cc4669209cc0896dc329f4ee1a6c233170725b5446207f",
       "en_sha256": "7a2eaa032136450075d90674b9e6971a7fd29fdd461c538be232d7dfe30ffe38",
       "origin": "ai"
     },
     "dataList[id=md4_buffs_summaryDesc_1164].content": {
-      "pl": "[Sklep]\nCena sprzedaży Darów E.G.O rangi 4+ +20%",
+      "pl": "[Sklep]\nCena sprzedaży E.G.O Gift rangi 4+ +20%",
       "kr_sha256": "a7ae57dcacaaa203703735bda3ee4786debc134a0651a05acca05514bd51e880",
       "en_sha256": "9e85ca7a009857df1606ca580f66a10129683f98a04980ef20d24428647fe64f",
       "origin": "ai"
@@ -475,37 +475,37 @@
       "origin": "ai"
     },
     "dataList[id=md4_buffs_summaryDesc_116].content": {
-      "pl": "[Sklep]\nLiczba pojawiających się Darów E.G.O +1",
+      "pl": "[Sklep]\nLiczba pojawiających się E.G.O Gift +1",
       "kr_sha256": "d2ee1d13207c96bd0f5f87e47bc95b7c98252e4a93e3c014bf96518f4e518347",
       "en_sha256": "62594c0b8b23edf27e23d9e0f608bde9da110e4d21d81dcf0ed9a41d8504533d",
       "origin": "ai"
     },
     "dataList[id=md4_buffs_summaryDesc_1211].content": {
-      "pl": "[Przystanek]\nKoszt ulepszenia Darów E.G.O rangi 1 -7,5%",
+      "pl": "[Przystanek]\nKoszt ulepszenia E.G.O Gift rangi 1 -7,5%",
       "kr_sha256": "555a8c6c83744de200f29e37ce9ce8ea1e2e60b296e654f3f1c04ff534613b05",
       "en_sha256": "7fb5c02aacb62fbbd410345ec82ee669db2cfcc0acf94d8cfbee77638e155be0",
       "origin": "ai"
     },
     "dataList[id=md4_buffs_summaryDesc_1212].content": {
-      "pl": "[Przystanek]\nKoszt ulepszenia Darów E.G.O rangi 2 -7,5%",
+      "pl": "[Przystanek]\nKoszt ulepszenia E.G.O Gift rangi 2 -7,5%",
       "kr_sha256": "0b08ada3ce3dab7bb9cb2976d641c34ee061a930b6b81c83fc52f54d6c76f5b8",
       "en_sha256": "87129ed2f22b48849b234568405570c29b37c4867873b0e9f9d932aa2695a717",
       "origin": "ai"
     },
     "dataList[id=md4_buffs_summaryDesc_1213].content": {
-      "pl": "[Przystanek]\nKoszt ulepszenia Darów E.G.O rangi 3 -7,5%",
+      "pl": "[Przystanek]\nKoszt ulepszenia E.G.O Gift rangi 3 -7,5%",
       "kr_sha256": "15c29aa99f14aa7c4b23d2de85fed58f822c438674b43d4eb0ac37c682400b36",
       "en_sha256": "897e2d4d4d9d0b22ea9bfa08a98d0c907d08391c018e6371f031b0fd30c3022d",
       "origin": "ai"
     },
     "dataList[id=md4_buffs_summaryDesc_1214].content": {
-      "pl": "[Przystanek]\nKoszt ulepszenia Darów E.G.O rangi 4+ -7,5%",
+      "pl": "[Przystanek]\nKoszt ulepszenia E.G.O Gift rangi 4+ -7,5%",
       "kr_sha256": "ed77a46a07d091dce3a7c88e2a0ef686d5a8173b3b21bb9d284a6c1dec0dc57e",
       "en_sha256": "ee84275497ebe4f3a0521a51fec8d054960b3d8025fb9f0a4a75a060a16d034e",
       "origin": "ai"
     },
     "dataList[id=md4_buffs_summaryDesc_121].content": {
-      "pl": "[Przystanek]\nKoszt ulepszenia Darów E.G.O -7,5%",
+      "pl": "[Przystanek]\nKoszt ulepszenia E.G.O Gift -7,5%",
       "kr_sha256": "81b1536b3f23a62bf60619dfea2277b043bf3da64cbd826c71d91a5bdaf02bb3",
       "en_sha256": "81b41832213e381596d26f11e7b51dbdc309e3090a5c5042a060ee871a9bf0b4",
       "origin": "ai"
@@ -517,49 +517,49 @@
       "origin": "ai"
     },
     "dataList[id=md4_buffs_summaryDesc_1231].content": {
-      "pl": "[Przystanek]\nKoszt ulepszenia Darów E.G.O Podpalenia -7,5%",
+      "pl": "[Przystanek]\nKoszt ulepszenia E.G.O Gift (Oparzenie) -7,5%",
       "kr_sha256": "31a8a6cd6fb59a790bf2173867971996e1b9710ebbf0a9581794084b37f62c8f",
       "en_sha256": "9c801e17a15b69a930d1dd36c2c40f66348f3718c1afd8f6f52d28c131375e89",
       "origin": "ai"
     },
     "dataList[id=md4_buffs_summaryDesc_1232].content": {
-      "pl": "[Przystanek]\nKoszt ulepszenia Darów E.G.O Krwawienia -7,5%",
+      "pl": "[Przystanek]\nKoszt ulepszenia E.G.O Gift (Krwawienie) -7,5%",
       "kr_sha256": "2829162ff22d498d9ab3889ad7ad72cb4f84123fc2e746886fcf34d67596589e",
       "en_sha256": "71d40daebeded2a96bb2242d8d7802eb2f17a3cda72f6a8f036c10fb6c74a14c",
       "origin": "ai"
     },
     "dataList[id=md4_buffs_summaryDesc_1233].content": {
-      "pl": "[Przystanek]\nKoszt ulepszenia Darów E.G.O Wstrząsu -7,5%",
+      "pl": "[Przystanek]\nKoszt ulepszenia E.G.O Gift (Drżenie) -7,5%",
       "kr_sha256": "40bf67c039f0afa7b4aedd04ab4fb085f347f0ea607f4f4fa1d85874277b6c9a",
       "en_sha256": "3af7db2db2f39fe72830c136d4ef10cfc74f39caae45e3f908d0d49bf1215cf1",
       "origin": "ai"
     },
     "dataList[id=md4_buffs_summaryDesc_1234].content": {
-      "pl": "[Przystanek]\nKoszt ulepszenia Darów E.G.O Rozdarcia -7,5%",
+      "pl": "[Przystanek]\nKoszt ulepszenia E.G.O Gift (Rozerwanie) -7,5%",
       "kr_sha256": "8937a9b72769e7d0719552c39d84de8bfb9987666e64bc6fb29e080bad601002",
       "en_sha256": "e7f6b60d608d97746eb602241df8f26985e30203498e11fabde7bac1d5a4211d",
       "origin": "ai"
     },
     "dataList[id=md4_buffs_summaryDesc_1235].content": {
-      "pl": "[Przystanek]\nKoszt ulepszenia Darów E.G.O Zatonięcia -7,5%",
+      "pl": "[Przystanek]\nKoszt ulepszenia E.G.O Gift (Zatonięcie) -7,5%",
       "kr_sha256": "53854d54e9862d7fe2cf120a0097a02c2d5fb11813d3cc83121cea9d63875e02",
       "en_sha256": "6026293cdfb45965288af4a5d778c69905e20161811f2b77f2f506e8fcc48588",
       "origin": "ai"
     },
     "dataList[id=md4_buffs_summaryDesc_1236].content": {
-      "pl": "[Przystanek]\nKoszt ulepszenia Darów E.G.O Oddechu -7,5%",
+      "pl": "[Przystanek]\nKoszt ulepszenia E.G.O Gift (Oddech) -7,5%",
       "kr_sha256": "4280515004d8c984b875988b1cc6f398c8f5f6df726527b8bd7ca6c4c5b21491",
       "en_sha256": "932c8040042348e93c65c9f275670bdf613f17e9ebd4390475c1229eb9971e1a",
       "origin": "ai"
     },
     "dataList[id=md4_buffs_summaryDesc_1237].content": {
-      "pl": "[Przystanek]\nKoszt ulepszenia Darów E.G.O Ładunku -7,5%",
+      "pl": "[Przystanek]\nKoszt ulepszenia E.G.O Gift (Ładunek) -7,5%",
       "kr_sha256": "da0344b6817260a33cf02fc85a45e08c4989f99e46feb05d37b18c6725622d98",
       "en_sha256": "1e08481b22f29253d4a7bb742f5e0357ec2c4c9e824b11e93457f8eff86b3227",
       "origin": "ai"
     },
     "dataList[id=md4_buffs_summaryDesc_123].content": {
-      "pl": "[Przystanek]\nKoszt ulepszenia Darów E.G.O -7,5%",
+      "pl": "[Przystanek]\nKoszt ulepszenia E.G.O Gift -7,5%",
       "kr_sha256": "81b1536b3f23a62bf60619dfea2277b043bf3da64cbd826c71d91a5bdaf02bb3",
       "en_sha256": "81b41832213e381596d26f11e7b51dbdc309e3090a5c5042a060ee871a9bf0b4",
       "origin": "ai"
@@ -571,31 +571,31 @@
       "origin": "ai"
     },
     "dataList[id=md4_buffs_summaryDesc_1251].content": {
-      "pl": "[Przystanek]\nKoszt ulepszenia Darów E.G.O Cięcia -7,5%",
+      "pl": "[Przystanek]\nKoszt ulepszenia E.G.O Gift (Cięcie) -7,5%",
       "kr_sha256": "1167bf5c31099e3ffde59d5501f7a8c73da2fe81440c4b3e1560bc1496a8109b",
       "en_sha256": "f313f246d88be14096f1fc1647f2b9c7760dd64f00098096bd5d34a87095a677",
       "origin": "ai"
     },
     "dataList[id=md4_buffs_summaryDesc_1252].content": {
-      "pl": "[Przystanek]\nKoszt ulepszenia Darów E.G.O Kłucia -7,5%",
+      "pl": "[Przystanek]\nKoszt ulepszenia E.G.O Gift (Przebicie) -7,5%",
       "kr_sha256": "ff1cb69d8b977cbb1fb0236f7c22679106d4dece7dcb8b236d477c1dc465b866",
       "en_sha256": "d3607706039c50a5538aeb0b3ff9ca347973ebf5f8664d59270490bb573d85d6",
       "origin": "ai"
     },
     "dataList[id=md4_buffs_summaryDesc_1253].content": {
-      "pl": "[Przystanek]\nKoszt ulepszenia Darów E.G.O Obuchu -7,5%",
+      "pl": "[Przystanek]\nKoszt ulepszenia E.G.O Gift (Uderzenie) -7,5%",
       "kr_sha256": "70ca8aef8ebc6028138af4fc58c253b4ebcfb8c18e70007ce2d82bb1c7dde4d1",
       "en_sha256": "2c68cb6d557a7cc72c626c8f79767ed454f0ac5eddacaa3dbd774663e0cd477b",
       "origin": "ai"
     },
     "dataList[id=md4_buffs_summaryDesc_1254].content": {
-      "pl": "[Przystanek]\nKoszt ulepszenia Darów E.G.O bez słowa kluczowego -7,5%",
+      "pl": "[Przystanek]\nKoszt ulepszenia E.G.O Gift bez słowa kluczowego -7,5%",
       "kr_sha256": "00e018a81121ecb925846a3794ccf623e525c32ce9e257af59b5ef9cb4892843",
       "en_sha256": "efae9914938bacfed891081cc9bdcc421977c3a88bfa0a17f81f8802e80b1c4b",
       "origin": "ai"
     },
     "dataList[id=md4_buffs_summaryDesc_125].content": {
-      "pl": "[Przystanek]\nKoszt ulepszenia Darów E.G.O -10%",
+      "pl": "[Przystanek]\nKoszt ulepszenia E.G.O Gift -10%",
       "kr_sha256": "b388a18551163c3472ff4b102e32c6771e554558bf92d485fac84f40490ce096",
       "en_sha256": "2e94b867eeaf4d2e8d5fb904e740a0fd8d52899456ae03befed9fab008a7de51",
       "origin": "ai"
@@ -751,7 +751,7 @@
       "origin": "ai"
     },
     "dataList[id=md4_buffs_summaryDesc_141].content": {
-      "pl": "Liczba wybieranych Darów E.G.O +1",
+      "pl": "Liczba wybieranych E.G.O Gift +1",
       "kr_sha256": "be03144d041ab9ad228b7b026ad37a4b4d2447fb3e00ac273231e2775997001b",
       "en_sha256": "fe3db1920e253d63eddde8df32a07868ebaebe705bc495e5f6d99dc31510287d",
       "origin": "ai"
@@ -763,7 +763,7 @@
       "origin": "ai"
     },
     "dataList[id=md4_buffs_summaryDesc_14].content": {
-      "pl": "Po wyborze początkowego Daru E.G.O otrzymujesz dodatkowo losowy Dar E.G.O rangi 4 wybranej kategorii",
+      "pl": "Po wyborze początkowego E.G.O Gift otrzymujesz dodatkowo losowy E.G.O Gift rangi 4 wybranej kategorii",
       "kr_sha256": "2902dc1f6efed06fcca0a3ab8cc2f317674651f6c8c18eec457d8392dddf2b8d",
       "en_sha256": "2a7f68634319aa3a4c16bf48d00e1bd29f34e88e1d6af40e5da837b13dda83cd",
       "origin": "ai"
@@ -1069,13 +1069,13 @@
       "origin": "ai"
     },
     "dataList[id=mirror_dungeon_appeared_ego_gift].content": {
-      "pl": "Dostępne Dary E.G.O",
+      "pl": "Dostępne E.G.O Gift",
       "kr_sha256": "7d172ea85dcf2eacd87ca09c3dff9b8ca707dafd03943f5b4968c548bf38908e",
       "en_sha256": "cfdc82157764223e5a6520072b79397e37fa4e1577429427229e5232ce3a9dde",
       "origin": "ai"
     },
     "dataList[id=mirror_dungeon_cannot_acquired_ego_gift].content": {
-      "pl": "Nie zdobyto Daru E.G.O",
+      "pl": "Nie zdobyto E.G.O Gift",
       "kr_sha256": "f8b8d7fc9ab3379fe28c830966652352cc6a8bedabd4a13711f2c5654a9e00d9",
       "en_sha256": "67254d59a408ec04115a71135b87fc29ab3e6c210bff1116cce9b8a59e648e52",
       "origin": "ai"
@@ -1129,7 +1129,7 @@
       "origin": "ai"
     },
     "dataList[id=mirror_dungeon_shop_keyword_refresh_popup_desc].content": {
-      "pl": "Znacząco zwiększa szansę pojawienia się Darów E.G.O wybranego słowa kluczowego.\nWydać {0} Kosztu na odświeżenie wg słowa kluczowego?",
+      "pl": "Znacząco zwiększa szansę pojawienia się E.G.O Gift wybranego słowa kluczowego.\nWydać {0} Kosztu na odświeżenie wg słowa kluczowego?",
       "kr_sha256": "fccadfc86dd0663e949d956a81ff690a8ddb7e000eb39130e4c73ca8020cb5ff",
       "en_sha256": "5ec07356c2c7f3789f95c0d5af94d1b158d923ddd45360849407aed9eda8f3bc",
       "origin": "ai"
@@ -1153,37 +1153,37 @@
       "origin": "ai"
     },
     "dataList[id=mirror_ego_gift_combine_guide_desc_1].content": {
-      "pl": "W Syntezowaniu <color=#f8c200>połączenie Darów E.G.O o tym samym słowie kluczowym</color> zwiększa szansę na uzyskanie Daru E.G.O z tym słowem kluczowym.",
+      "pl": "W Syntezowaniu <color=#f8c200>połączenie E.G.O Gift o tym samym słowie kluczowym</color> zwiększa szansę na uzyskanie E.G.O Gift z tym słowem kluczowym.",
       "kr_sha256": "d6c043d386dcbb517f2fe2096ba8adc16c1946e807b6c24f0bcb40ac47cfff53",
       "en_sha256": "c9d9f9fbc6e2cafef4e8a14a9f042ce86808d57a3e947be3fd0a7ddb30d39512",
       "origin": "ai"
     },
     "dataList[id=mirror_ego_gift_combine_guide_desc_2].content": {
-      "pl": "Przy łączeniu 2 Darów E.G.O prognozowana ranga wyniku przedstawia się następująco:",
+      "pl": "Przy łączeniu 2 E.G.O Gift prognozowana ranga wyniku przedstawia się następująco:",
       "kr_sha256": "a8501f214753acf7af1e31bc44766becdb7ca81fac61f845848f7ad58138f4d8",
       "en_sha256": "fb9a7e17045337d1404cdb2d61dff8daf754c6c1cb61200feb17f13e7c961182",
       "origin": "ai"
     },
     "dataList[id=mirror_ego_gift_combine_guide_desc_3].content": {
-      "pl": "Przy łączeniu 2 Darów E.G.O prognozowane słowo kluczowe wyniku przedstawia się następująco:",
+      "pl": "Przy łączeniu 2 E.G.O Gift prognozowane słowo kluczowe wyniku przedstawia się następująco:",
       "kr_sha256": "825b16cd471bcebe72568374cbd24b9762f253b4238722885795d2834ff4c1e6",
       "en_sha256": "3bb49399e9b4c8910b33d79e2003e72547b31ca3ba2385e21386c44516e8aea2",
       "origin": "ai"
     },
     "dataList[id=mirror_ego_gift_combine_guide_desc_4].content": {
-      "pl": "Przy łączeniu 3 Darów E.G.O prognozowana ranga wyniku przedstawia się następująco:",
+      "pl": "Przy łączeniu 3 E.G.O Gift prognozowana ranga wyniku przedstawia się następująco:",
       "kr_sha256": "3bb0cf63784b9e6dd7d3c356d9de82bb56d52ed361e40388ee623b8004588015",
       "en_sha256": "6f18959cefdf410055e99877e948a88c00095c2ea534e50112d31de5f00a8f28",
       "origin": "ai"
     },
     "dataList[id=mirror_ego_gift_combine_guide_desc_5].content": {
-      "pl": "Przy łączeniu 3 Darów E.G.O prognozowane słowo kluczowe wyniku przedstawia się następująco:",
+      "pl": "Przy łączeniu 3 E.G.O Gift prognozowane słowo kluczowe wyniku przedstawia się następująco:",
       "kr_sha256": "620e5745547b867c8d16b2f7b7f553b6436c4c076a9ea429033f0a0d6c13323b",
       "en_sha256": "9d3660c6e68f9739362952cc38b666b345600269ea1d1c72e67eff2705751344",
       "origin": "ai"
     },
     "dataList[id=mirror_ego_gift_combine_guide_desc_6].content": {
-      "pl": "※ Jeśli w chwili Syntezy nie ma już dostępnych Darów E.G.O spełniających powyższe warunki, wynikiem może być Dar E.G.O innej rangi lub słowa kluczowego.",
+      "pl": "※ Jeśli w chwili Syntezy nie ma już dostępnych E.G.O Gift spełniających powyższe warunki, wynikiem może być E.G.O Gift innej rangi lub słowa kluczowego.",
       "kr_sha256": "ad4750f26cd43503bd86af92f766968c679d4f7a065d0d85d4a2ce20065e08b5",
       "en_sha256": "478ce70e082b9b2031a4935fa76f0e9643ec9361d6137b659abe0e6eca29275a",
       "origin": "ai"
@@ -1489,7 +1489,7 @@
       "origin": "ai"
     },
     "dataList[id=mirrordungeon_theme_pack_ego_gift].content": {
-      "pl": "Pojawiające się Dary E.G.O",
+      "pl": "Pojawiające się E.G.O Gift",
       "kr_sha256": "5a8a5bd99e23181020d1500278c81cb97e1bd6b1c3176a1d4241532c12808975",
       "en_sha256": "cfdc82157764223e5a6520072b79397e37fa4e1577429427229e5232ce3a9dde",
       "origin": "ai"
@@ -1501,37 +1501,37 @@
       "origin": "ai"
     },
     "dataList[id=new_ego_gift_combine_guide_desc_2].content": {
-      "pl": "Przy łączeniu 2 Darów E.G.O można uzyskać maksymalnie rangę 3, a prognozowana ranga wyniku przedstawia się następująco:",
+      "pl": "Przy łączeniu 2 E.G.O Gift można uzyskać maksymalnie rangę 3, a prognozowana ranga wyniku przedstawia się następująco:",
       "kr_sha256": "9575393cb46f80e03c4153ec10a741cf78a2986c3dc1a18f5175286e90f728b0",
       "en_sha256": "7c134a56090660e964eef6b64120edba0e31562aee9b06c02e56e7f97f801ade",
       "origin": "ai"
     },
     "dataList[id=new_ego_gift_combine_guide_desc_3].content": {
-      "pl": "Przy łączeniu 3 Darów E.G.O można uzyskać maksymalnie rangę 4, a prognozowana ranga wyniku przedstawia się następująco:",
+      "pl": "Przy łączeniu 3 E.G.O Gift można uzyskać maksymalnie rangę 4, a prognozowana ranga wyniku przedstawia się następująco:",
       "kr_sha256": "31b8562170f49a9d2ea05aa02ba51a1fe6b103845b1d0cc06bd11ec91c6eb62e",
       "en_sha256": "6d51420c211a317b664dff52c1605d2803ce64847f1711d25faa938b831a6313",
       "origin": "ai"
     },
     "dataList[id=new_ego_gift_combine_guide_desc_4].content": {
-      "pl": "Jeśli jednak zdobyto już wszystkie Dary E.G.O danej rangi i wybranego słowa kluczowego albo zostały one już przypisane do wydarzeń lub nagród za bossa na bieżącym piętrze, <u><b>możesz otrzymać Dar E.G.O tej samej rangi z innym słowem kluczowym</b></u>.",
+      "pl": "Jeśli jednak zdobyto już wszystkie E.G.O Gift danej rangi i wybranego słowa kluczowego albo zostały one już przypisane do wydarzeń lub nagród za bossa na bieżącym piętrze, <u><b>możesz otrzymać E.G.O Gift tej samej rangi z innym słowem kluczowym</b></u>.",
       "kr_sha256": "bbf90feafa0cd0c39f1ce98f9b141d660bdffed9f8f0b8902b757e1dd5525af0",
       "en_sha256": "22071a9c019473fe4fcae69f844a6883c997dd528beac79bf30dd87c53592795",
       "origin": "ai"
     },
     "dataList[id=new_ego_gift_combine_guide_desc_5].content": {
-      "pl": "Jeśli zdobyto już wszystkie Dary E.G.O danej rangi bez względu na słowo kluczowe lub nie można ich uzyskać z powyższych przyczyn, <u><b>przeprowadzenie Syntezy jest niemożliwe</b></u>.",
+      "pl": "Jeśli zdobyto już wszystkie E.G.O Gift danej rangi bez względu na słowo kluczowe lub nie można ich uzyskać z powyższych przyczyn, <u><b>przeprowadzenie Syntezy jest niemożliwe</b></u>.",
       "kr_sha256": "17e7f46cb4a55cd9e01182399d590b0b061181be93e12969f34d288fbaf50124",
       "en_sha256": "e88fe06ca5b872431fe58e985230bbd33dbcd53b7d97b6aac5fff0fb0fea46c3",
       "origin": "ai"
     },
     "dataList[id=new_ego_gift_combine_guide_diffrent_keyword_notice].content": {
-      "pl": "※ Słowa kluczowe Darów E.G.O użytych jako składniki nie wpływają na słowo kluczowe wyniku.",
+      "pl": "※ Słowa kluczowe E.G.O Gift użytych jako składniki nie wpływają na słowo kluczowe wyniku.",
       "kr_sha256": "05cc3cfbf1bf260471150d62cbb477ac16937cc2a5f6d2f0b6bcd1ad808641cf",
       "en_sha256": "259465896643e1aea9e834378a2b706a56605fe585f84f794ba06e3400806ffe",
       "origin": "ai"
     },
     "dataList[id=new_ego_gift_combine_guide_table_1_col_1_title].content": {
-      "pl": "Liczba Darów E.G.O użytych jako składniki",
+      "pl": "Liczba E.G.O Gift użytych jako składniki",
       "kr_sha256": "68df89d834797ca774d530707480ee5d6bddf4af96755997c7d59e15fc1e67c3",
       "en_sha256": "9ab980163e47b7dfe7c424c9c533467d590dc794e820aa53bebf4cad070b1162",
       "origin": "ai"
@@ -1567,13 +1567,13 @@
       "origin": "ai"
     },
     "dataList[id=new_ego_gift_combine_guide_table_2_col_1_title].content": {
-      "pl": "Rangi składników Darów E.G.O",
+      "pl": "Rangi składników E.G.O Gift",
       "kr_sha256": "2b9344cecb639d64a42d59696e605993a3eaa9c12e1bf0a4d1b58ce65e37beb4",
       "en_sha256": "a3ece157c5e739de7f44a55140074b4fc22b6eeafdfcfac2ab014b57d692282a",
       "origin": "ai"
     },
     "dataList[id=new_ego_gift_combine_guide_table_2_col_2_title].content": {
-      "pl": "Prognozowana ranga Daru E.G.O",
+      "pl": "Prognozowana ranga E.G.O Gift",
       "kr_sha256": "28a7d6742224295a243f8ffc416ac49f5b8c3e567648fa1aa5fac0fce3d41766",
       "en_sha256": "290c3bcc43beaa2d99d78db2c4077ad45a58c756490d8f8dfb9476dd89fac9bd",
       "origin": "ai"
@@ -1621,7 +1621,7 @@
       "origin": "ai"
     },
     "dataList[id=new_ego_gift_combine_guide_table_3_col_2_title].content": {
-      "pl": "Prognozowana ranga Daru E.G.O",
+      "pl": "Prognozowana ranga E.G.O Gift",
       "kr_sha256": "28a7d6742224295a243f8ffc416ac49f5b8c3e567648fa1aa5fac0fce3d41766",
       "en_sha256": "290c3bcc43beaa2d99d78db2c4077ad45a58c756490d8f8dfb9476dd89fac9bd",
       "origin": "ai"
@@ -1711,7 +1711,7 @@
       "origin": "ai"
     },
     "dataList[id=purchase_ego_gift].content": {
-      "pl": "Zakup Darów E.G.O",
+      "pl": "Zakup E.G.O Gift",
       "kr_sha256": "0949fd42b2536b35f7badf59af4cb6bf5246ce4b615940818d11160f78e749b0",
       "en_sha256": "a4e835dfaf8b2b757895a63fc5923720a11400f88150afd4bb6d2a5e8886b122",
       "origin": "ai"
@@ -1741,7 +1741,7 @@
       "origin": "ai"
     },
     "dataList[id=side_content_cannot_acquire_specific_ego_gift].content": {
-      "pl": "W bieżącym motywie piętra nie ma dostępnych Darów E.G.O rangi {0}.",
+      "pl": "W bieżącym motywie piętra nie ma dostępnych E.G.O Gift rangi {0}.",
       "kr_sha256": "b728aaf757b972fe73f4590e1256de4f38b11864d06c4e23437085d0a400eabc",
       "en_sha256": "a22d08fe65a3778026d63c43fa9e3a49e56f5fb772eabf28ba9974efba314051",
       "origin": "ai"

@@ -1219,19 +1219,19 @@
       "origin": "ai"
     },
     "dataList[id=VibrationFocusing].desc": {
-      "pl": "- Przy Wyładowaniu Wstrząsu otrzymuje obrażenia Lenistwa równe (60 + suma Siły Ładunku lub Specjalnego Ładunku atakującego x 8)% Siły Wstrząsu\ni traci 1 Licznika (maks. 120%)\n· Gdy Wyładowanie Wstrząsu wywołują Umiejętności lub umiejętności pasywne jednostek z Le Noir, ten efekt nie zmniejsza Licznika\n- Przy trafieniu Umiejętnościami wywołującymi Wyładowanie Wstrząsu podnosi Próg Przełamania o Siłę tego efektu\n- Na koniec tury traci 1 Licznika\n(Podlega w ten sam sposób efektom zwiększającym lub zmniejszającym Siłę i Licznik Wstrząsu)",
+      "pl": "- Przy Wyładowaniu Drżenia otrzymuje obrażenia Lenistwa równe (60 + suma Siły Ładunku lub Specjalnego Ładunku atakującego x 8)% Siły Drżenia\ni traci 1 Licznika (maks. 120%)\n· Gdy Wyładowanie Drżenia wywołują Umiejętności lub umiejętności pasywne jednostek z Le Noir, ten efekt nie zmniejsza Licznika\n- Przy trafieniu Umiejętnościami wywołującymi Wyładowanie Drżenia podnosi Próg Przełamania o Siłę tego efektu\n- Na koniec tury traci 1 Licznika\n(Podlega w ten sam sposób efektom zwiększającym lub zmniejszającym Siłę i Licznik Drżenia)",
       "kr_sha256": "405b8030d0b4055842953f1fa9e2aaab3822426b65b122e84586835acee13626",
       "en_sha256": "79a0a0d8d9b013271a353f5f977de99be535a8505453201739780fbc50c64313",
       "origin": "ai"
     },
     "dataList[id=VibrationFocusing].name": {
-      "pl": "Wstrząs - Zachowanie",
+      "pl": "Drżenie - Zachowanie",
       "kr_sha256": "de71d5b5021fa81816e62a680be8ec607b251205ca1d92c9d7e25f5bf7eed68e",
       "en_sha256": "efe31d2668631cdeb8e774c155e5da71d59253e65b3b2439caa067c60525df9c",
       "origin": "ai"
     },
     "dataList[id=VibrationFocusing].summary": {
-      "pl": "Przy Wyładowaniu Wstrząsu otrzymuje obrażenia Lenistwa\nPrzy trafieniu Umiejętnościami z Wyładowaniem Wstrząsu podnosi Próg Przełamania",
+      "pl": "Przy Wyładowaniu Drżenia otrzymuje obrażenia Lenistwa\nPrzy trafieniu Umiejętnościami z Wyładowaniem Drżenia podnosi Próg Przełamania",
       "kr_sha256": "5df5760279fbafc4689085a49b7716bec0aa074a87c91220c3eaa7e9b500486f",
       "en_sha256": "3605c18c8f3d3a5f1be520a208ea2633c0e0a50c556487247262483573f0fc3b",
       "origin": "ai"

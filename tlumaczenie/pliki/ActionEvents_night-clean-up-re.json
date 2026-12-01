@@ -37,7 +37,7 @@
       "origin": "ai"
     },
     "dataList[id=971108].options[#1].messageDesc": {
-      "pl": "Test z Przewagą Ochłoty i Dumy — podarunek E.G.O Rupture.",
+      "pl": "Test z ułatwieniem (Obżarstwo · Pycha). Sukces: otrzymujesz E.G.O Gift (Rozerwanie)",
       "kr_sha256": "90e3d1940c8a2aab3d4711205cc14260a34d6fe6b43c46ef79f27308c47bba26",
       "en_sha256": "00bdf249dbca5df4d844850cb966163886bdb4c81914ec4b7c8d9aa7e9206221",
       "origin": "ai"
@@ -79,7 +79,7 @@
       "origin": "ai"
     },
     "dataList[id=971109].options[#0].messageDesc": {
-      "pl": "Test z Przewagą Ochłoty. Sukces daje podarunek E.G.O Obuchowych.",
+      "pl": "Test z ułatwieniem (Obżarstwo). Sukces: otrzymujesz E.G.O Gift (Uderzenie)",
       "kr_sha256": "e86c8765760434969de1d0b2445dc91684408fa8d54177754827449ab4214f04",
       "en_sha256": "72cea9a613d035f935fe7ad0fb31f8a747a16cbfceb1364fc0ad0a2049d11c27",
       "origin": "ai"

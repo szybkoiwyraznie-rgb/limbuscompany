@@ -1,19 +1,19 @@
 {
   "entries": {
     "dataList[id=1060601].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Zwiększa własny Licznik Ładowania o 1",
+      "pl": "[OnSucceedAttack] Zwiększa własny Licznik Ładunku o 1",
       "kr_sha256": "bb6643e9150c7376c0fd3419126e642727ca713c420c854e30ef636074c0f277",
       "en_sha256": "e318aec51089b24d55c96640f1e8e2e38acc0de0b3448e2dc3ca915a0a1a618f",
       "origin": "ai"
     },
     "dataList[id=1060601].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Zwiększa własny Licznik Ładowania o 1",
+      "pl": "[OnSucceedAttack] Zwiększa własny Licznik Ładunku o 1",
       "kr_sha256": "bb6643e9150c7376c0fd3419126e642727ca713c420c854e30ef636074c0f277",
       "en_sha256": "e318aec51089b24d55c96640f1e8e2e38acc0de0b3448e2dc3ca915a0a1a618f",
       "origin": "ai"
     },
     "dataList[id=1060601].levelList[level=1].desc": {
-      "pl": "[WhenUse] Zyskuje +2 Licznika Ładowania",
+      "pl": "[WhenUse] Zyskuje +2 Licznika Ładunku",
       "kr_sha256": "be0f5f9c488fc6544714e53e695d6b954c92e1e56cbc89eeee2c1afddd8f76c0",
       "en_sha256": "aac4960b2754c5cc5f67a7ab7cd9f41f733c5f1f004a43f85757d1b9242d9ea5",
       "origin": "ai"
@@ -24,19 +24,19 @@
       "en_sha256": "4b063c9ee26c066f58e6e31991a98800e59973a95c4cf135e4c2a92317fbce27"
     },
     "dataList[id=1060601].levelList[level=2].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Zwiększa własny Licznik Ładowania o 1",
+      "pl": "[OnSucceedAttack] Zwiększa własny Licznik Ładunku o 1",
       "kr_sha256": "bb6643e9150c7376c0fd3419126e642727ca713c420c854e30ef636074c0f277",
       "en_sha256": "e318aec51089b24d55c96640f1e8e2e38acc0de0b3448e2dc3ca915a0a1a618f",
       "origin": "ai"
     },
     "dataList[id=1060601].levelList[level=2].coinlist[#1].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Zwiększa własny Licznik Ładowania o 1",
+      "pl": "[OnSucceedAttack] Zwiększa własny Licznik Ładunku o 1",
       "kr_sha256": "bb6643e9150c7376c0fd3419126e642727ca713c420c854e30ef636074c0f277",
       "en_sha256": "e318aec51089b24d55c96640f1e8e2e38acc0de0b3448e2dc3ca915a0a1a618f",
       "origin": "ai"
     },
     "dataList[id=1060601].levelList[level=2].desc": {
-      "pl": "[WhenUse] Zwiększa własny Licznik Ładowania o 3",
+      "pl": "[WhenUse] Zwiększa własny Licznik Ładunku o 3",
       "kr_sha256": "d807a79f2bd13abfc3138f6c34941b96512081ab892dd2c4acabfb92d79ece08",
       "en_sha256": "35f03fb65c5651bb9db31ca74b9dcc82a741f692a5149e8d8c2696d47f77db48",
       "origin": "ai"
@@ -47,19 +47,19 @@
       "en_sha256": "4b063c9ee26c066f58e6e31991a98800e59973a95c4cf135e4c2a92317fbce27"
     },
     "dataList[id=1060601].levelList[level=4].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Zwiększa własny Licznik Ładowania o 1",
+      "pl": "[OnSucceedAttack] Zwiększa własny Licznik Ładunku o 1",
       "kr_sha256": "bb6643e9150c7376c0fd3419126e642727ca713c420c854e30ef636074c0f277",
       "en_sha256": "e318aec51089b24d55c96640f1e8e2e38acc0de0b3448e2dc3ca915a0a1a618f",
       "origin": "ai"
     },
     "dataList[id=1060601].levelList[level=4].coinlist[#1].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Zwiększa własny Licznik Ładowania o 1",
+      "pl": "[OnSucceedAttack] Zwiększa własny Licznik Ładunku o 1",
       "kr_sha256": "bb6643e9150c7376c0fd3419126e642727ca713c420c854e30ef636074c0f277",
       "en_sha256": "e318aec51089b24d55c96640f1e8e2e38acc0de0b3448e2dc3ca915a0a1a618f",
       "origin": "ai"
     },
     "dataList[id=1060601].levelList[level=4].desc": {
-      "pl": "[WhenUse] Zwiększa własny Licznik Ładowania o 4",
+      "pl": "[WhenUse] Zwiększa własny Licznik Ładunku o 4",
       "kr_sha256": "dccb7a42114fe45fe9a28e365a5085b699626f2c70a1a342e13cef03a1126ebb",
       "en_sha256": "6cf01b19f49b3747f66e32b70c87d4c17d1ad967fe3b3aff00d5fbec4f4064a8",
       "origin": "ai"
@@ -70,13 +70,13 @@
       "en_sha256": "4b063c9ee26c066f58e6e31991a98800e59973a95c4cf135e4c2a92317fbce27"
     },
     "dataList[id=1060602].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttackHead] Przy 10+ Liczniku Ładowania zyskuje w następnej turze 2 <sprite name=\"ChargeForceField\"><color=#f8c200><u><link=\"ChargeForceField\">Barier Ładunku</link></u></color>",
+      "pl": "[OnSucceedAttackHead] Przy 10+ Liczniku Ładunku zyskuje w następnej turze 2 <sprite name=\"ChargeForceField\"><color=#f8c200><u><link=\"ChargeForceField\">Barier Ładunku</link></u></color>",
       "kr_sha256": "73e45829f095b0985a9bef5f09d47b852978ae0fc4db761247822a7ade3f25f1",
       "en_sha256": "52dc17abead9d702f403aec94caca079ecdac8d10b71c1bebe3991d40bd2578a",
       "origin": "ai"
     },
     "dataList[id=1060602].levelList[level=1].desc": {
-      "pl": "[WhenUse] Zwiększa własny Licznik Ładowania o 2\nMoc Starcia +1 w posiadaniu Tarczy",
+      "pl": "[WhenUse] Zwiększa własny Licznik Ładunku o 2\nMoc Starcia +1 w posiadaniu Tarczy",
       "kr_sha256": "0810524adb65b7390d7b5d4cdf2ad3f66cdac35464a909e01575b72ce8beba43",
       "en_sha256": "2839abfe2d812d7a26d08e6487837e2a525c37b2a41f0311a828797401e5e0da",
       "origin": "ai"
@@ -87,19 +87,19 @@
       "en_sha256": "5b8c1658316de89523d4509d0c53fae4bee3619db6048cba9fc3d63ccfb113a5"
     },
     "dataList[id=1060602].levelList[level=2].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Zwiększa własny Licznik Ładowania o 3",
+      "pl": "[OnSucceedAttack] Zwiększa własny Licznik Ładunku o 3",
       "kr_sha256": "fb77558d3338221a3a5fb0fd72ee697d26bf0cc0291b37de34d748cd743b61e5",
       "en_sha256": "c86182b39e37af3169d11f839e3db8f0efb8f290bc2ae8c8f473d5a94f1ed4ec",
       "origin": "ai"
     },
     "dataList[id=1060602].levelList[level=2].coinlist[#1].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Przy 10+ Liczniku Ładowania zyskuje w następnej turze 2 <sprite name=\"ChargeForceField\"><color=#f8c200><u><link=\"ChargeForceField\">Barier Ładunku</link></u></color>",
+      "pl": "[OnSucceedAttack] Przy 10+ Liczniku Ładunku zyskuje w następnej turze 2 <sprite name=\"ChargeForceField\"><color=#f8c200><u><link=\"ChargeForceField\">Barier Ładunku</link></u></color>",
       "kr_sha256": "326b3f1d7b9c191a057b74fc0b01aa6302f392e4a453e98ba7beac558a42c8bd",
       "en_sha256": "7d5d9ca4817f3443666b1ac5f2bde0d6477b547db6346fc6c15b4cdd3756d24f",
       "origin": "ai"
     },
     "dataList[id=1060602].levelList[level=2].desc": {
-      "pl": "[WhenUse] Zwiększa własny Licznik Ładowania o 3\nMoc Starcia +2 w posiadaniu Tarczy",
+      "pl": "[WhenUse] Zwiększa własny Licznik Ładunku o 3\nMoc Starcia +2 w posiadaniu Tarczy",
       "kr_sha256": "626f5d8abe0573f71fa75b7f8723eeb7afb59d1ee10607acf7c041a8e669239f",
       "en_sha256": "dff0d4c3d4e7c865512fdf2ad80c16aaf38a20aa22386f78751f34b5f285eb2a",
       "origin": "ai"
@@ -110,19 +110,19 @@
       "en_sha256": "5b8c1658316de89523d4509d0c53fae4bee3619db6048cba9fc3d63ccfb113a5"
     },
     "dataList[id=1060602].levelList[level=4].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Zwiększa własny Licznik Ładowania o 3",
+      "pl": "[OnSucceedAttack] Zwiększa własny Licznik Ładunku o 3",
       "kr_sha256": "fb77558d3338221a3a5fb0fd72ee697d26bf0cc0291b37de34d748cd743b61e5",
       "en_sha256": "c86182b39e37af3169d11f839e3db8f0efb8f290bc2ae8c8f473d5a94f1ed4ec",
       "origin": "ai"
     },
     "dataList[id=1060602].levelList[level=4].coinlist[#1].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Przy 5+ Liczniku Ładowania zyskuje w następnej turze 1 <sprite name=\"ChargeForceField\"><color=#f8c200><u><link=\"ChargeForceField\">Barier Ładunku</link></u></color> za każde 5 Licznika Ładowania (maks. 4)",
+      "pl": "[OnSucceedAttack] Przy 5+ Liczniku Ładunku zyskuje w następnej turze 1 <sprite name=\"ChargeForceField\"><color=#f8c200><u><link=\"ChargeForceField\">Barier Ładunku</link></u></color> za każde 5 Licznika Ładunku (maks. 4)",
       "kr_sha256": "5c38f2a2c758a46d5ec9e6fbfa42d89b4c160bc12c45422dcd785ab18026b3de",
       "en_sha256": "fd4af796f1c0ad400ee356b9c71fd947971b91dd86db91db05be82cde2ad4103",
       "origin": "ai"
     },
     "dataList[id=1060602].levelList[level=4].desc": {
-      "pl": "[WhenUse] Zwiększa własny Licznik Ładowania o 3\nMoc Starcia +2 w posiadaniu Tarczy",
+      "pl": "[WhenUse] Zwiększa własny Licznik Ładunku o 3\nMoc Starcia +2 w posiadaniu Tarczy",
       "kr_sha256": "626f5d8abe0573f71fa75b7f8723eeb7afb59d1ee10607acf7c041a8e669239f",
       "en_sha256": "dff0d4c3d4e7c865512fdf2ad80c16aaf38a20aa22386f78751f34b5f285eb2a",
       "origin": "ai"
@@ -133,7 +133,7 @@
       "en_sha256": "5b8c1658316de89523d4509d0c53fae4bee3619db6048cba9fc3d63ccfb113a5"
     },
     "dataList[id=1060603].levelList[level=3].coinlist[#2].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Nakłada 3 Rozdarcia",
+      "pl": "[OnSucceedAttack] Nakłada 3 Rozerwania",
       "kr_sha256": "e59dade59d8d046842dda56dc1bb4fa658fa8e0412fc7db9677a49aab3a59d32",
       "en_sha256": "095ab205973922196db6144e1922a74f1baae315501ef57017a34f631429c3e0",
       "origin": "ai"
@@ -145,7 +145,7 @@
       "origin": "ai"
     },
     "dataList[id=1060603].levelList[level=3].desc": {
-      "pl": "[WhenUse] Przy 10+ Liczniku Ładowania zużywa całe Ładowanie, aby nakładać (zużyte Ładowanie / 2) <sprite name=\"ChargeForceField\"><color=#f8c200><u><link=\"ChargeForceField\">Barier Ładunku</link></u></color> na 2 sojuszników, łącznie z tą jednostką, z najniższym procentem HP (zaokrąglone w dół)",
+      "pl": "[WhenUse] Przy 10+ Liczniku Ładunku zużywa cały Ładunek, aby nakładać (zużyty Ładunek / 2) <sprite name=\"ChargeForceField\"><color=#f8c200><u><link=\"ChargeForceField\">Barier Ładunku</link></u></color> na 2 sojuszników, łącznie z tą jednostką, z najniższym procentem HP (zaokrąglone w dół)",
       "kr_sha256": "4a0bd30236f8ef14b0acedcb80559bb6770f87184a4ee8009854b581abf34ea3",
       "en_sha256": "875d0bd6ad7facbcf1d7988f2fdae599c7028c0781648fe46a34f8774d1d2887",
       "origin": "ai"
@@ -156,7 +156,7 @@
       "en_sha256": "1349baeffc48cb4cd3ea29b3c0cd103a668572b170584c42c2e9240da83f0f60"
     },
     "dataList[id=1060603].levelList[level=4].coinlist[#2].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Nakłada 5 Rozdarcia",
+      "pl": "[OnSucceedAttack] Nakłada 5 Rozerwania",
       "kr_sha256": "0046413a5ff94d30beb99377d089ce31abc0c67ed22f2ac349e5c92a60ba4ffe",
       "en_sha256": "ca3f75d9d2e530bd68b93b695ed43f0ca077b58b163ff2775763a723048605c3",
       "origin": "ai"
@@ -168,7 +168,7 @@
       "origin": "ai"
     },
     "dataList[id=1060603].levelList[level=4].desc": {
-      "pl": "[WhenUse] Przy 10+ Liczniku Ładowania zużywa całe Ładowanie, aby nakładać (zużyte Ładowanie / 2) <sprite name=\"ChargeForceField\"><color=#f8c200><u><link=\"ChargeForceField\">Barier Ładunku</link></u></color> na 2 sojuszników, łącznie z tą jednostką, z najniższym procentem HP (zaokrąglone w dół)",
+      "pl": "[WhenUse] Przy 10+ Liczniku Ładunku zużywa cały Ładunek, aby nakładać (zużyty Ładunek / 2) <sprite name=\"ChargeForceField\"><color=#f8c200><u><link=\"ChargeForceField\">Barier Ładunku</link></u></color> na 2 sojuszników, łącznie z tą jednostką, z najniższym procentem HP (zaokrąglone w dół)",
       "kr_sha256": "4a0bd30236f8ef14b0acedcb80559bb6770f87184a4ee8009854b581abf34ea3",
       "en_sha256": "875d0bd6ad7facbcf1d7988f2fdae599c7028c0781648fe46a34f8774d1d2887",
       "origin": "ai"

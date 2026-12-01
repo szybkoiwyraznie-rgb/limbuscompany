@@ -13,7 +13,7 @@
       "origin": "ai"
     },
     "dataList[id=971038].options[#0].messageDesc": {
-      "pl": "Test z Przewagą Dumy i Zazdrości — podarunek E.G.O bez atrybutu.",
+      "pl": "Test z ułatwieniem (Pycha · Zazdrość): otrzymujesz E.G.O Gift (uniwersalny)",
       "kr_sha256": "a9fddf3bb4e0aa7a332623814756bdfa9400b0ac5861aa406b4dc3c750c2d84d",
       "en_sha256": "c92a9b6cc46505293f8255b7f0595b4751138dae79a1e5d354230831fe64fbab",
       "origin": "ai"
@@ -25,7 +25,7 @@
       "origin": "ai"
     },
     "dataList[id=971038].options[#1].messageDesc": {
-      "pl": "Test z Przewagą Gniewu i Dumy — podarunek E.G.O Kłucia.",
+      "pl": "Test z ułatwieniem (Gniew · Pycha): otrzymujesz E.G.O Gift (Przebicie)",
       "kr_sha256": "3814a78e303ad09fd4dd1a9bfe52cf3a498ab3526e0ac44ee8cb589e87c3f344",
       "en_sha256": "299082e25130fb1247055cfa7a6cf3df3505941920802b8c4de7f2ea01a8fd75",
       "origin": "ai"
@@ -43,7 +43,7 @@
       "origin": "ai"
     },
     "dataList[id=971039].options[#0].messageDesc": {
-      "pl": "Test z Przewagą Dumy i Zazdrości — podarunek E.G.O Poise.",
+      "pl": "Test z ułatwieniem (Pycha · Zazdrość): otrzymujesz E.G.O Gift (Oddech)",
       "kr_sha256": "d70a56ecf188d50d55ae9ddcd76aac41cdec9dcf0a79fe19d3bf02c64d07d030",
       "en_sha256": "7121ecb0b73c614fd7e9dad873418548ed99292c08ee76cc064c2652232181ae",
       "origin": "ai"
@@ -67,7 +67,7 @@
       "origin": "ai"
     },
     "dataList[id=971040].options[#0].messageDesc": {
-      "pl": "Test z Przewagą Dumy i Zazdrości — podarunek E.G.O Kłucia.",
+      "pl": "Test z ułatwieniem (Pycha · Zazdrość): otrzymujesz E.G.O Gift (Przebicie)",
       "kr_sha256": "4e41c623ed233f35124cda1211f75b3ab1c96558c671c007c9cd0790bc05e10b",
       "en_sha256": "c1c6a7cc82195bbc291ec590be17b07113052e6314dc8023bfadda6d47f9e406",
       "origin": "ai"
@@ -91,7 +91,7 @@
       "origin": "ai"
     },
     "dataList[id=971041].options[#0].messageDesc": {
-      "pl": "Test z Przewagą Gniewu i Żądzy — podarunek E.G.O Poise.",
+      "pl": "Test z ułatwieniem (Gniew · Żądza): otrzymujesz E.G.O Gift (Oddech)",
       "kr_sha256": "b336d82f97edc2baaa3d4874129d697a9c50eecdf168ee71835e827106c16736",
       "en_sha256": "f6bc686a88dfcf73d8b7126ff5e9e85b69aa5ddfc0d252d770f1009aa590ff46",
       "origin": "ai"
@@ -103,7 +103,7 @@
       "origin": "ai"
     },
     "dataList[id=971041].options[#1].messageDesc": {
-      "pl": "Test z Przewagą Gniewu i Zazdrości — podarunek E.G.O bez atrybutu.",
+      "pl": "Test z ułatwieniem (Gniew · Zazdrość): otrzymujesz E.G.O Gift (uniwersalny)",
       "kr_sha256": "c4c63308eb3e18032c53c319d0f4e808712afd6b730a7117bded338fdf256a37",
       "en_sha256": "84a387563d9e6b68a5753d3d9e5a450f94f73e99ef8492d66cec7262306342dc",
       "origin": "ai"

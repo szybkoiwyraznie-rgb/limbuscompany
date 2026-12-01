@@ -139,7 +139,7 @@
       "origin": "ai"
     },
     "dataList[id=956401].options[#0].messageDesc": {
-      "pl": "W Spotkaniu z Motylem Splątanych Żywotów::Motyl w Sekcji 5 wyłączony zostaje pierwszy efekt Pasywu „Przeszłość”:\n„Gdy Motyl Splątanych Żywotów zostaje trafiony przez Grzesznika, nakłada na niego Podpalenie i Licznik Podpalenia”",
+      "pl": "W Spotkaniu z Motylem Splątanych Żywotów::Motyl w Sekcji 5 wyłączony zostaje pierwszy efekt Pasywu „Przeszłość”:\n„Gdy Motyl Splątanych Żywotów zostaje trafiony przez Grzesznika, nakłada na niego Oparzenie i Licznik Oparzenia”",
       "kr_sha256": "de5a6976814a30289cfb0fb6e775ad2862a6c10c9464fb99d68d975bc91d4f85",
       "en_sha256": "469c3c8881dd35e7246d10cc3fc7e116956c29cbc1a46a733ec7289af4f96705",
       "origin": "ai"
@@ -175,7 +175,7 @@
       "origin": "ai"
     },
     "dataList[id=956401].options[#2].messageDesc": {
-      "pl": "W Spotkaniu z Motylem Splątanych Żywotów::Motyl w Sekcji 5 wyłączony zostaje trzeci efekt Pasywu „Przeszłość”:\n„Motyl Splątanych Żywotów nakłada Spadek Wydajności Leczenia PŻ i Kruchość Gniewu na Grzeszników z dostatecznym Podpaleniem”",
+      "pl": "W Spotkaniu z Motylem Splątanych Żywotów::Motyl w Sekcji 5 wyłączony zostaje trzeci efekt Pasywu „Przeszłość”:\n„Motyl Splątanych Żywotów nakłada Spadek Wydajności Leczenia PŻ i Kruchość Gniewu na Grzeszników z dostatecznym Oparzeniem”",
       "kr_sha256": "f931f6c3b51b78840af8d182ceb26ab7422c6c168c8aeac9826d625fd401d567",
       "en_sha256": "16f2721084e8a18133010dad9237e586a6e6d8e88a56c8a3c0f7cbb35fc9a5a0",
       "origin": "ai"

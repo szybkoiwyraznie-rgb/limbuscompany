@@ -235,7 +235,7 @@
       "origin": "ai"
     },
     "dataList[id=97107401].options[#0].messageDesc": {
-      "pl": "Test z Przewagą Smutku i Zazdrości. Sukces daje podarunek E.G.O bez atrybutu.",
+      "pl": "Test z ułatwieniem (Przygnębienie · Zazdrość). Sukces: otrzymujesz E.G.O Gift (uniwersalny)",
       "kr_sha256": "a72fd9edc35ed81264edeed342d41e227831781df8923bf9a3a7f2b8b17e3165",
       "en_sha256": "45dfafea2bc913373795d24be2f9f2be2d2af6ff57f09cb60aa77eae28006001",
       "origin": "ai"
@@ -295,7 +295,7 @@
       "origin": "ai"
     },
     "dataList[id=971074].options[#1].messageDesc": {
-      "pl": "Podarunek E.G.O bez atrybutu zależnie od wyniku następnego wyboru",
+      "pl": "Zależnie od kolejnego wyboru otrzymujesz E.G.O Gift (uniwersalny)",
       "kr_sha256": "1536513bacc40a7be8bacf3ef995078dfd96f1c0e5c834ca5f287b2417e4f87f",
       "en_sha256": "7c5f641db8a12c3edbdd5455d687f22770aa96ef6b3727e7b63b3f9907911f96",
       "origin": "ai"
@@ -343,7 +343,7 @@
       "origin": "ai"
     },
     "dataList[id=971075].options[#1].messageDesc": {
-      "pl": "Test z Przewagą Ochłoty i Smutku. Sukces daje podarunek E.G.O bez atrybutu.",
+      "pl": "Test z ułatwieniem (Obżarstwo · Przygnębienie). Sukces: otrzymujesz E.G.O Gift (uniwersalny)",
       "kr_sha256": "b720e1c85c8a0cbc6fe01601fa74147d5c0397de6b0eff8e858adee4981f9eda",
       "en_sha256": "feb7c3a0b2fcd5d58e8d954bad51ba571fae72a5efd5c8533155ff26c72f72e0",
       "origin": "ai"
@@ -385,7 +385,7 @@
       "origin": "ai"
     },
     "dataList[id=97107601].options[#1].messageDesc": {
-      "pl": "Test z Przewagą Lenistwa i Smutku. Sukces daje podarunek E.G.O bez atrybutu.",
+      "pl": "Test z ułatwieniem (Lenistwo · Przygnębienie). Sukces: otrzymujesz E.G.O Gift (uniwersalny)",
       "kr_sha256": "f74796920af0219c4fe50c1131d0c235a79c909bdec65463f2271b04da43517e",
       "en_sha256": "84d96fccc6e01d4572fbc16284de2351910db5e12785c1f8c632b3cb04b94746",
       "origin": "ai"
@@ -409,7 +409,7 @@
       "origin": "ai"
     },
     "dataList[id=971076].options[#0].messageDesc": {
-      "pl": "Podarunek E.G.O bez atrybutu zależnie od wyniku następnego wyboru",
+      "pl": "Zależnie od kolejnego wyboru otrzymujesz E.G.O Gift (uniwersalny)",
       "kr_sha256": "1536513bacc40a7be8bacf3ef995078dfd96f1c0e5c834ca5f287b2417e4f87f",
       "en_sha256": "7c5f641db8a12c3edbdd5455d687f22770aa96ef6b3727e7b63b3f9907911f96",
       "origin": "ai"
@@ -475,7 +475,7 @@
       "origin": "ai"
     },
     "dataList[id=971077].options[#1].messageDesc": {
-      "pl": "Test z Przewagą Smutku i Dumy — podarunek E.G.O bez atrybutu.",
+      "pl": "Test z Przewagą Przygnębienia i Pychy — E.G.O Gift bez atrybutu.",
       "kr_sha256": "e8b0a41530bb9c361428120a375d1aa70f8245387b6b5874e7fe000e6a443d69",
       "en_sha256": "08f3086e9634e032f00030de3b4961b760145b3fc885a84ef2534e228219baff",
       "origin": "ai"

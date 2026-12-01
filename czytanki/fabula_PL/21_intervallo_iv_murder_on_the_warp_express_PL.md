@@ -756,7 +756,7 @@ It seemed that Don Quixote was now invigorated, while the other Sinners also app
 We're making the best of what's available to us at the moment.
 Let's move forward... for now.
 
-### Etap 9 · Agent Porządkowy
+### Etap 9 · Agent porządkowy
 
 *— Po walce —*
 

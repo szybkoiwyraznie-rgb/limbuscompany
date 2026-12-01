@@ -295,19 +295,19 @@
       "origin": "ai"
     },
     "dataList[id=9214].simpleDesc[abilityID=92141].simpleDesc": {
-      "pl": "Wybuch Wstrząsu dodatkowo podnosi Próg Przełamania",
+      "pl": "Wybuch Drżenia dodatkowo podnosi Próg Przełamania",
       "kr_sha256": "8b69dd7c7aefa49a0607ccc4ff4db15212ec6ab755fbdeec8822ecc8b18ecb44",
       "en_sha256": "0149a6aa34c82f62ed3a4c3e2053c2c6e3961b457fb3d09302ed818fa68e6aa2",
       "origin": "ai"
     },
     "dataList[id=9214].simpleDesc[abilityID=9214].simpleDesc": {
-      "pl": "Nakłada Podpalenie",
+      "pl": "Nakłada Oparzenie",
       "kr_sha256": "91af2e6d7907b56df965aa2f3365f1da6900d16faaf688a76615a065fd93435a",
       "en_sha256": "96da42d883e6b12d67a8c0f4d1fca7d9ed76d711204d66d1b4e7e11efdca64fd",
       "origin": "ai"
     },
     "dataList[id=9215].desc": {
-      "pl": "Umiejętności 3 nakładające Moc [Combustion], Liczniki [Combustion] lub Szczególne Podpalenie zyskują Moc Starcia +2 i +30% obrażeń",
+      "pl": "Umiejętności 3 nakładające Moc [Combustion], Liczniki [Combustion] lub Szczególne Oparzenie zyskują Moc Starcia +2 i +30% obrażeń",
       "kr_sha256": "2b0313b1ad75dead3bc10a58baf465b9c7a4aaeaba82b1e50acf38091743bc0b",
       "en_sha256": "63d7fd8c95136b44596e7f1a311f28f6a1e21101f5eafc677fab436718affdc9",
       "origin": "ai"
@@ -325,7 +325,7 @@
       "origin": "ai"
     },
     "dataList[id=9216].desc": {
-      "pl": "Na początku tury, jeżeli co najmniej 5 Tożsamości ma Umiejętności ataku nakładające Moc [Combustion], Liczniki [Combustion] lub Szczególne Podpalenie, Dar ten uruchamia się na całą walkę (poza Umiejętnościami E.G.O; bez jednostek zapasowych)\n\nPodstawowe Umiejętności ataku Tożsamości Stowarzyszenia Liu zyskują Moc Monety Plus +2 (Umiejętności monety Minus zyskują Moc Bazową +(8/liczba monet) (min. 1, zaokrąglając w dół))\n\nUmiejętności inne niż Umiejętność 3 nakładające Moc [Combustion], Liczniki [Combustion] lub Szczególne Podpalenie zadają +20% obrażeń (wliczając Umiejętności E.G.O).\n\nUmiejętności 3 nakładające Moc [Combustion], Liczniki [Combustion] lub Szczególne Podpalenie zyskują Moc Monety Plus +1 (Umiejętności monety Minus zyskują Moc Bazową +(4/liczba monet) (min. 1, zaokrąglając w dół)) i zadają +30% obrażeń.\n- Za każdą Tożsamość tego samego Stowarzyszenia w zespole Umiejętności te zadają +5% obrażeń (maks. 20%, z jednostkami zapasowymi)\n\nNa koniec tury 2 sojuszników o najniższej Poczytalności odzyskuje 8 Poczytalności\n- Jeżeli Poczytalność celu wynosi 0 lub mniej, odzyskuje dodatkowo 5",
+      "pl": "Na początku tury, jeżeli co najmniej 5 Tożsamości ma Umiejętności ataku nakładające Moc [Combustion], Liczniki [Combustion] lub Szczególne Oparzenie, Dar ten uruchamia się na całą walkę (poza Umiejętnościami E.G.O; bez jednostek zapasowych)\n\nPodstawowe Umiejętności ataku Tożsamości Stowarzyszenia Liu zyskują Moc Monety Plus +2 (Umiejętności monety Minus zyskują Moc Bazową +(8/liczba monet) (min. 1, zaokrąglając w dół))\n\nUmiejętności inne niż Umiejętność 3 nakładające Moc [Combustion], Liczniki [Combustion] lub Szczególne Oparzenie zadają +20% obrażeń (wliczając Umiejętności E.G.O).\n\nUmiejętności 3 nakładające Moc [Combustion], Liczniki [Combustion] lub Szczególne Oparzenie zyskują Moc Monety Plus +1 (Umiejętności monety Minus zyskują Moc Bazową +(4/liczba monet) (min. 1, zaokrąglając w dół)) i zadają +30% obrażeń.\n- Za każdą Tożsamość tego samego Stowarzyszenia w zespole Umiejętności te zadają +5% obrażeń (maks. 20%, z jednostkami zapasowymi)\n\nNa koniec tury 2 sojuszników o najniższej Poczytalności odzyskuje 8 Poczytalności\n- Jeżeli Poczytalność celu wynosi 0 lub mniej, odzyskuje dodatkowo 5",
       "kr_sha256": "17c5174a0156faba60178e2f08b3522e4edb89803afa1d343c5e94126107f8b9",
       "en_sha256": "57b569e03ead74b1693d422c9c1486404d254bee2b1cda3e799f5b84f5414ed9",
       "origin": "ai"
@@ -433,13 +433,13 @@
       "origin": "ai"
     },
     "dataList[id=9221].simpleDesc[abilityID=92211].simpleDesc": {
-      "pl": "Zmniejsza Liczniki Podpalenia",
+      "pl": "Zmniejsza Liczniki Oparzenia",
       "kr_sha256": "0bece3f924ec459f0ce979ca3c8431f4295883cdb4fb6f0f30e3844bce02cc1a",
       "en_sha256": "1e1af086375191f90c54274c5288f9f3b521684738063585a5af7d00280f3618",
       "origin": "ai"
     },
     "dataList[id=9221].simpleDesc[abilityID=9221].simpleDesc": {
-      "pl": "Zwiększa Liczniki Krwawienia i Podpalenia",
+      "pl": "Zwiększa Liczniki Krwawienia i Oparzenia",
       "kr_sha256": "b565b7dd2f539b1145e9e4c194f23199df5ee43c396a61042948f31db9b44432",
       "en_sha256": "ec70568856f609acb4527172fb0f71b57e0faaa9917b249499401f45f4959809",
       "origin": "ai"
@@ -535,7 +535,7 @@
       "origin": "ai"
     },
     "dataList[id=9226].desc": {
-      "pl": "Na początku walki sojusznicy z Tarczą zyskują 1 [CriticalDamageUp]\nPrzy trafieniu Umiejętnością sojusznika z Trafieniem Krytycznym, ta Tożsamość zyskuje Tarczę równą (wartość [Breath]/5) na następną turę (maks. 15)\n\n[Efekt wyłącznie dla Domu Pająków: Ucznia z Małego Palca Sinclaira]\nNa koniec walki, jeżeli Liczniki [Breath] przekraczają 30, zużywa 10 Liczników [Breath], by odrzucić 1 Umiejętność o najniższej Randze ze wszystkich swoich slotów Umiejętności (1 raz na turę)\nNie stosuje efektu Daru E.G.O „Trunek z Beczki”: na koniec walki, jeżeli Moc [Breath] przekracza 40, zużycia 15 Mocy [Breath], by odrzucić 1 Umiejętność o najniższej Randze ze wszystkich swoich slotów Umiejętności",
+      "pl": "Na początku walki sojusznicy z Tarczą zyskują 1 [CriticalDamageUp]\nPrzy trafieniu Umiejętnością sojusznika z Trafieniem Krytycznym, ta Tożsamość zyskuje Tarczę równą (wartość [Breath]/5) na następną turę (maks. 15)\n\n[Efekt wyłącznie dla Domu Pająków: Ucznia z Małego Palca Sinclaira]\nNa koniec walki, jeżeli Liczniki [Breath] przekraczają 30, zużywa 10 Liczników [Breath], by odrzucić 1 Umiejętność o najniższej Randze ze wszystkich swoich slotów Umiejętności (1 raz na turę)\nNie stosuje efektu E.G.O Gift „Trunek z Beczki”: na koniec walki, jeżeli Moc [Breath] przekracza 40, zużycia 15 Mocy [Breath], by odrzucić 1 Umiejętność o najniższej Randze ze wszystkich swoich slotów Umiejętności",
       "kr_sha256": "1d6117f496625504f76db479b53998b2bf2809c325bc2f626fb8182b3e03a212",
       "en_sha256": "8e37069ffd61a118293557593e7172bf3f6405df97ceb0005dc6b14e569acbab",
       "origin": "ai"
@@ -565,7 +565,7 @@
       "origin": "ai"
     },
     "dataList[id=9227].desc": {
-      "pl": "Po 6 wygranych walkach ten Dar E.G.O się zmienia\n{0}\n\nWszyscy sojusznicy otrzymują +20% obrażeń, Moc Starcia maleje o 1",
+      "pl": "Po 6 wygranych walkach ten E.G.O Gift się zmienia\n{0}\n\nWszyscy sojusznicy otrzymują +20% obrażeń, Moc Starcia maleje o 1",
       "kr_sha256": "b5db8b7a660df5c85c69354aec3103f4cfea91db627c5712ec0c0c04904d220d",
       "en_sha256": "2e676e60042273fc6cd751387476140f9ba5454a040d6614af78344f904a50c3",
       "origin": "ai"
@@ -601,7 +601,7 @@
       "origin": "ai"
     },
     "dataList[id=9229].desc": {
-      "pl": "Po 6 wygranych walkach ten Dar E.G.O się zmienia\n{0}\n\nMin. i Maks. Szybkość wszystkich sojuszników maleje o 5 (nie maleje poniżej 1)",
+      "pl": "Po 6 wygranych walkach ten E.G.O Gift się zmienia\n{0}\n\nMin. i Maks. Szybkość wszystkich sojuszników maleje o 5 (nie maleje poniżej 1)",
       "kr_sha256": "ce5b2e04d0f19f9074d2e41f45e5130af4c77742b2be81889427c4cb80edc793",
       "en_sha256": "b3c50b97e59095a34bd0bf136ffb5833d62751fb1e0c6ac0807c8175e73dcfa7",
       "origin": "ai"
@@ -637,7 +637,7 @@
       "origin": "ai"
     },
     "dataList[id=9231].desc": {
-      "pl": "Po 6 wygranych walkach ten Dar E.G.O się zmienia\n{0}\n\nNa początku tury 1 losowy sojusznik nieprzełamany doznaje wymuszonego Przełamania",
+      "pl": "Po 6 wygranych walkach ten E.G.O Gift się zmienia\n{0}\n\nNa początku tury 1 losowy sojusznik nieprzełamany doznaje wymuszonego Przełamania",
       "kr_sha256": "e2413415258b224f993dda45d021c5d01b3404fd2ffbb595e0914bbd36a949be",
       "en_sha256": "4fe2ba3c21bb1653d105c7c76775d44fc9b8fa2986adaa18e8a7de8f4f80c342",
       "origin": "ai"
@@ -673,7 +673,7 @@
       "origin": "ai"
     },
     "dataList[id=9242].desc": {
-      "pl": "Po ukończeniu piętra posiadany Koszt rośnie 1,5 razy\n\n- Za każdy posiadany Dar E.G.O obrażenia +0,5% (obecnie {0}%. maks. 100%)\n- Za każde 20 posiadanych Darów E.G.O na początku tury zyskuje 1 [Enhancement] (obecnie zyskuje {1}. maks. 10)",
+      "pl": "Po ukończeniu piętra posiadany Koszt rośnie 1,5 razy\n\n- Za każdy posiadany E.G.O Gift obrażenia +0,5% (obecnie {0}%. maks. 100%)\n- Za każde 20 posiadanych E.G.O Gift na początku tury zyskuje 1 [Enhancement] (obecnie zyskuje {1}. maks. 10)",
       "kr_sha256": "fb29d28e63d8d8c50c23fcc45939f6da41217d4ff63897ea728ecbec1b324f03",
       "en_sha256": "760337795347c792818a4ffa5880d4a3337c904221c9e1f237817311cfda7ece",
       "origin": "ai"
@@ -703,7 +703,7 @@
       "origin": "ai"
     },
     "dataList[id=9250].name": {
-      "pl": "Ampułka Seryjna Korporacji K",
+      "pl": "Ampułka Seryjna K Corp.",
       "kr_sha256": "4407d514040cf5234da55d7c64c076a685b2a9f09a76fa2fb066800eeb446003",
       "en_sha256": "f5475049da9effd239390af391bae6d37a13cfc3dd5b066f1f5003a3d4c2f699",
       "origin": "ai"
@@ -721,7 +721,7 @@
       "origin": "ai"
     },
     "dataList[id=9252].desc": {
-      "pl": "Jeżeli Tożsamość jest Fanatykiem Korporacji N, podstawowe Umiejętności zyskują Moc Bazową +3\n\nGdy Tożsamość Fanatyka Korporacji N zyskuje [AssemblePersonality], wszystkie Tożsamości Fanatyków Korporacji N zyskują tę samą liczbę [AssemblePersonality] (1 raz na turę, wliczając jednostkę)\n- Przy Pełnym Rezonansie Żądzy wartość nakładana jest 3 razy większa\n\nNa początku spotkania nakłada 2 [NailPersonality] na wszystkich wrogów\n\nGdy Tożsamość Fanatyka Korporacji N prowadzi Starcie podstawową Umiejętnością z celem mającym [NailPersonality], nakłada 3 [Laceration] (1 raz na Umiejętność)\n\nTożsamości Fanatyków Korporacji N zadają +100% obrażeń podstawową Umiejętnością celom posiadającym [NailPersonality]",
+      "pl": "Jeżeli Tożsamość jest Fanatykiem N Corp., podstawowe Umiejętności zyskują Moc Bazową +3\n\nGdy Tożsamość Fanatyka N Corp. zyskuje [AssemblePersonality], wszystkie Tożsamości Fanatyków N Corp. zyskują tę samą liczbę [AssemblePersonality] (1 raz na turę, wliczając jednostkę)\n- Przy Pełnym Rezonansie Żądzy wartość nakładana jest 3 razy większa\n\nNa początku spotkania nakłada 2 [NailPersonality] na wszystkich wrogów\n\nGdy Tożsamość Fanatyka N Corp. prowadzi Starcie podstawową Umiejętnością z celem mającym [NailPersonality], nakłada 3 [Laceration] (1 raz na Umiejętność)\n\nTożsamości Fanatyków N Corp. zadają +100% obrażeń podstawową Umiejętnością celom posiadającym [NailPersonality]",
       "kr_sha256": "e6f941c0e90a7dc3606e9a55386247f1e577b92386d4b461631bd5bd90e66893",
       "en_sha256": "06de7a2e542fd2d92fbafba3fd0b2e862b762e4355bea1951a7b4776cdfc9817",
       "origin": "ai"
@@ -745,7 +745,7 @@
       "origin": "ai"
     },
     "dataList[id=9254].desc": {
-      "pl": "Podstawowe Umiejętności zużywające Liczniki [Vibration] lub Liczniki [Charge] zadają +20% obrażeń (wliczając Szczególne Ładowanie; z pominięciem Szczególnego Ładowania o zablokowanej Mocy)\n\nJeżeli podstawowa Umiejętność zużyła Liczniki [Vibration] lub Liczniki [Charge], na koniec Umiejętności odzyskuje połowę zużytych Liczników (min. 1, zaokrąglając w dół; wliczając Szczególne Ładowanie; z pominięciem Szczególnego Ładowania o zablokowanej Mocy)",
+      "pl": "Podstawowe Umiejętności zużywające Liczniki [Vibration] lub Liczniki [Charge] zadają +20% obrażeń (wliczając Szczególny Ładunek; z pominięciem Szczególnego Ładunku o zablokowanej Mocy)\n\nJeżeli podstawowa Umiejętność zużyła Liczniki [Vibration] lub Liczniki [Charge], na koniec Umiejętności odzyskuje połowę zużytych Liczników (min. 1, zaokrąglając w dół; wliczając Szczególny Ładunek; z pominięciem Szczególnego Ładunku o zablokowanej Mocy)",
       "kr_sha256": "6d948bba6de799c4064eecd442e7e67144a9541788dbc3ebc9a790a5b1a9ec7b",
       "en_sha256": "82bdcd24b4b87b7bbdaba444de75182114a7234db49221c61a6e922935ef1389",
       "origin": "ai"
@@ -757,7 +757,7 @@
       "origin": "ai"
     },
     "dataList[id=9255].desc": {
-      "pl": "Przy wygranej Starciu podstawową Umiejętnością nakładającą Moc [Vibration], Liczniki [Vibration] lub Szczególny <noparse>Wstrząs</noparse> na wroga, wywołuje [FusionVibration] w losowy Szczególny <noparse>Wstrząs</noparse> spośród poniższych (maks. 1 raz na turę)\n- [VibrationIgnition]\n- [VibrationBleeding]\n- [VibrationEcho]\n- [VibrationCollapse]\n- [VibrationChainPersonality]",
+      "pl": "Przy wygranej Starciu podstawową Umiejętnością nakładającą Moc [Vibration], Liczniki [Vibration] lub Szczególny <noparse>Drżenie</noparse> na wroga, wywołuje [FusionVibration] w losowy Szczególny <noparse>Drżenie</noparse> spośród poniższych (maks. 1 raz na turę)\n- [VibrationIgnition]\n- [VibrationBleeding]\n- [VibrationEcho]\n- [VibrationCollapse]\n- [VibrationChainPersonality]",
       "kr_sha256": "16c3276ad0f9a27cd58df5aef33250931d2da2512562aad1e34ade0a2b6a6cb1",
       "en_sha256": "0b1080ea682a1b51fafd93c56b0a759de044ac0e9820386963c20bcd2bc8d57d",
       "origin": "ai"
@@ -895,7 +895,7 @@
       "origin": "ai"
     },
     "dataList[id=9275].name": {
-      "pl": "Walizka Pinframing Korporacji N",
+      "pl": "Walizka Pinframing N Corp.",
       "kr_sha256": "c6837e95a7e1c574632e5a0d2e60286d8c2a73b1d8de0e68e9817636df7595d0",
       "en_sha256": "2ff1c60336601243b4610a3740753b8288901bb591630e8d3778610eabc51e3e",
       "origin": "ai"
@@ -949,7 +949,7 @@
       "origin": "ai"
     },
     "dataList[id=9280].desc": {
-      "pl": "Jeżeli Odporność wroga na Cięcie wynosi co najwyżej 1,5, Odporność na Cięcie +0,3\nUmiejętności Cięcia zyskują Poziom Ataku +2\nPrzy atakowaniu wrogów słabych na Cięcie (Odporność powyżej 1,0; stany Przełamania się nie liczą), zadaje +(5+Odporność celu na Cięcie x 10)% obrażeń Cięcia (maks. 25%).\n\nUmiejętności Cięcia zadają +1,5% obrażeń za każdy [Breath] (maks. 30%)\n\nTraktuje 1 Tożsamość Korp. S przydzieloną najwcześniej w kolejności (poza Tożsamościami Rodu Ostrza) jako Tożsamość Rodu Ostrza i nakłada co turę [BongukGiftEnhance]\n\nNa początku tury uruchamia się, gdy na polu są co najmniej 3 Tożsamości Rodu Ostrza (liczone na polu)\n- Na początku walki nakłada 1 [BongukGiftEnhance] na sojusznicze Tożsamości Rodu Ostrza wyposażone w Umiejętności Gniewu lub Pychy",
+      "pl": "Jeżeli Odporność wroga na Cięcie wynosi co najwyżej 1,5, Odporność na Cięcie +0,3\nUmiejętności Cięcia zyskują Poziom Ataku +2\nPrzy atakowaniu wrogów słabych na Cięcie (Odporność powyżej 1,0; stany Przełamania się nie liczą), zadaje +(5+Odporność celu na Cięcie x 10)% obrażeń Cięcia (maks. 25%).\n\nUmiejętności Cięcia zadają +1,5% obrażeń za każdy [Breath] (maks. 30%)\n\nTraktuje 1 Tożsamość S Corp. przydzieloną najwcześniej w kolejności (poza Tożsamościami Rodu Ostrza) jako Tożsamość Rodu Ostrza i nakłada co turę [BongukGiftEnhance]\n\nNa początku tury uruchamia się, gdy na polu są co najmniej 3 Tożsamości Rodu Ostrza (liczone na polu)\n- Na początku walki nakłada 1 [BongukGiftEnhance] na sojusznicze Tożsamości Rodu Ostrza wyposażone w Umiejętności Gniewu lub Pychy",
       "kr_sha256": "9a2e2a57f17d092cbdc47a5a4f5b4e530c261028f10e9f617db6213134fdfc1c",
       "en_sha256": "39b1f7da50d113e5e6101fccf2fe0ac6d0a841f3bab09926d8aa668067b0acc7",
       "origin": "ai"

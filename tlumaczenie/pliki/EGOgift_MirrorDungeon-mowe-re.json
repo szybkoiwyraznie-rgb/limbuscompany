@@ -19,7 +19,7 @@
       "origin": "ai"
     },
     "dataList[id=19818].desc": {
-      "pl": "Gdy zadaje wrogowi obrażenia Umiejętnością zużywającą Licznik [Charge] lub 'Szczególne Ładowanie', najniższa Odporność na Typy Ataku wroga rośnie o 0.1 w tej turze (1 raz na turę)\n<style=\"upgradeHighlight\">- Dodatkowo nakłada 1 [VioletResistDown]</style>",
+      "pl": "Gdy zadaje wrogowi obrażenia Umiejętnością zużywającą Licznik [Charge] lub 'Szczególny Ładunek', najniższa Odporność na Typy Ataku wroga rośnie o 0.1 w tej turze (1 raz na turę)\n<style=\"upgradeHighlight\">- Dodatkowo nakłada 1 [VioletResistDown]</style>",
       "kr_sha256": "735bd98673c162a0c402782511f906c951b404c7ee1f7cde5e808e30386993e5",
       "en_sha256": "5dabe087aa257f21f4ee79b9cf3961ae398133bea1b10f2dfe0e00ef24d64e59",
       "origin": "ai"
@@ -55,7 +55,7 @@
       "origin": "ai"
     },
     "dataList[id=29818].desc": {
-      "pl": "Gdy zadaje wrogowi obrażenia Umiejętnością zużywającą Licznik [Charge] lub 'Szczególne Ładowanie', najniższa Odporność na Typy Ataku wroga rośnie o 0.1 w tej turze (<style=\"upgradeHighlight\">2</style> razy na turę)\n- Dodatkowo nakłada 1 [VioletResistDown], <style=\"upgradeHighlight\">1 [AzureResistDown]</style>",
+      "pl": "Gdy zadaje wrogowi obrażenia Umiejętnością zużywającą Licznik [Charge] lub 'Szczególny Ładunek', najniższa Odporność na Typy Ataku wroga rośnie o 0.1 w tej turze (<style=\"upgradeHighlight\">2</style> razy na turę)\n- Dodatkowo nakłada 1 [VioletResistDown], <style=\"upgradeHighlight\">1 [AzureResistDown]</style>",
       "kr_sha256": "0961090c3efc72f320d1b4067eb813887ed46378f445cefbeb1cba1dd687c299",
       "en_sha256": "90b84c0dae95d5f90a22e894ad89df95ac21088ce16d81c01eed341b2352b92f",
       "origin": "ai"
@@ -139,7 +139,7 @@
       "origin": "ai"
     },
     "dataList[id=9818].desc": {
-      "pl": "Gdy zadaje wrogowi obrażenia Umiejętnością zużywającą Licznik [Charge] lub 'Szczególne Ładowanie', najniższa Odporność na Typy Ataku wroga rośnie o 0.1 w tej turze (1 raz na turę)",
+      "pl": "Gdy zadaje wrogowi obrażenia Umiejętnością zużywającą Licznik [Charge] lub 'Szczególny Ładunek', najniższa Odporność na Typy Ataku wroga rośnie o 0.1 w tej turze (1 raz na turę)",
       "kr_sha256": "d9c186831b79933ae7a114666d0e8309ffa6891e8e1cc4c3fac4f77c64d8ba5c",
       "en_sha256": "f44f2f37dcf575dd88e50be6d94632fa9548a62e4463aeaeab48d2c7fbb2cf58",
       "origin": "ai"
@@ -157,13 +157,13 @@
       "origin": "ai"
     },
     "dataList[id=9840].desc": {
-      "pl": "Po użyciu Umiejętności zyskującej Licznik [Charge] lub 'Szczególne Ładowanie', zyskuje [EmergencyChargeForceField] równy zdobytej wartości (maks. 7 na Tożsamość)",
+      "pl": "Po użyciu Umiejętności zyskującej Licznik [Charge] lub 'Szczególny Ładunek', zyskuje [EmergencyChargeForceField] równy zdobytej wartości (maks. 7 na Tożsamość)",
       "kr_sha256": "d3cdc14c90a413e4d9b5b9fcf2ff59544336a97c41e64f82e1756ce25ab23a51",
       "en_sha256": "a3c7ebac317dcb218fcefe1505d4a7cdcc0926be50cbadfbd02d79c1cd2e28fa",
       "origin": "ai"
     },
     "dataList[id=9840].name": {
-      "pl": "Czapka Wyposażenia Korp. W",
+      "pl": "Czapka Wyposażenia W Corp.",
       "kr_sha256": "990b8a6f89e2db5537b4227fe7068da0aee50d352515c41c871f12a56c698164",
       "en_sha256": "943ce9cbcda9296c6b0a8ee8d33c5b19edad470bf74e381752bec36badfcf9bd",
       "origin": "ai"
@@ -175,7 +175,7 @@
       "origin": "ai"
     },
     "dataList[id=9841].desc": {
-      "pl": "Po użyciu Umiejętności zyskującej Licznik [Charge] lub 'Szczególne Ładowanie', zyskuje [EmergencyChargeForceField] równy zdobytej wartości (maks. 7 na Tożsamość)\n\nUmiejętności zużywające Licznik [Charge] lub 'Szczególne Ładowanie' zadają +(liczba Tożsamości w składzie z Umiejętnościami zyskującymi lub zużywającymi Licznik [Charge] lub 'Szczególne Ładowanie')% obrażeń (łącznie z rezerwą)\n\nUmiejętność 1 zużywająca Licznik [Charge] lub 'Szczególne Ładowanie' zyskuje Moc Starcia +3 i zadaje +15% obrażeń\n- Przy użyciu tej Umiejętności zyskuje 4 Licznika [Charge] i 1 [ChargeForceField] (1 raz na turę na Tożsamość)\n\nTożsamości Korp. W zyskują poniższe efekty:\n- Gdy zadają wrogowi obrażenia Umiejętnością (łącznie z Umiejętnościami E.G.O), nakładają 2 [TakeHpHealReduce] (bez kumulowania)\n- Gdy podczas fazy walki otrzyma obrażenia HP od źródeł innych niż bezpośrednie obrażenia Umiejętności, zyskuje 5 [ChargeForceField] (1 raz na turę na Tożsamość)\n- Umiejętność 2 zyskuje Moc Starcia +3 i zadaje +15% obrażeń\n- Na początku tury Umiejętność 3 zadaje +(liczba Tożsamości Korp. W na polu x 6.25)% obrażeń w tej turze\n- Na początku tury nakłada 1 [PlusCoinValueUp] na Agenta 2. Klasy Korp. W\n- Na początku tury zyskuje (liczba Tożsamości Korp. W na polu/3) [ChargeLoad] (maks. 2; zaokrąglone w dół)\n\nSpośród Tożsamości nakładających [DimensionRift] Podstawowymi Umiejętnościami 1 Tożsamość spoza Korp. W o najwcześniejszej kolejności Przydziału liczy się jako Tożsamość Korp. W",
+      "pl": "Po użyciu Umiejętności zyskującej Licznik [Charge] lub 'Szczególny Ładunek', zyskuje [EmergencyChargeForceField] równy zdobytej wartości (maks. 7 na Tożsamość)\n\nUmiejętności zużywające Licznik [Charge] lub 'Szczególny Ładunek' zadają +(liczba Tożsamości w składzie z Umiejętnościami zyskującymi lub zużywającymi Licznik [Charge] lub 'Szczególny Ładunek')% obrażeń (łącznie z rezerwą)\n\nUmiejętność 1 zużywająca Licznik [Charge] lub 'Szczególny Ładunek' zyskuje Moc Starcia +3 i zadaje +15% obrażeń\n- Przy użyciu tej Umiejętności zyskuje 4 Licznika [Charge] i 1 [ChargeForceField] (1 raz na turę na Tożsamość)\n\nTożsamości W Corp. zyskują poniższe efekty:\n- Gdy zadają wrogowi obrażenia Umiejętnością (łącznie z Umiejętnościami E.G.O), nakładają 2 [TakeHpHealReduce] (bez kumulowania)\n- Gdy podczas fazy walki otrzyma obrażenia HP od źródeł innych niż bezpośrednie obrażenia Umiejętności, zyskuje 5 [ChargeForceField] (1 raz na turę na Tożsamość)\n- Umiejętność 2 zyskuje Moc Starcia +3 i zadaje +15% obrażeń\n- Na początku tury Umiejętność 3 zadaje +(liczba Tożsamości W Corp. na polu x 6.25)% obrażeń w tej turze\n- Na początku tury nakłada 1 [PlusCoinValueUp] na Agenta 2. Klasy W Corp.\n- Na początku tury zyskuje (liczba Tożsamości W Corp. na polu/3) [ChargeLoad] (maks. 2; zaokrąglone w dół)\n\nSpośród Tożsamości nakładających [DimensionRift] Podstawowymi Umiejętnościami 1 Tożsamość spoza W Corp. o najwcześniejszej kolejności Przydziału liczy się jako Tożsamość W Corp.",
       "kr_sha256": "16021a812f494bd2ed8bbe8c89300bea56f3a2a36ac169f42bf07bfcb8cf0510",
       "en_sha256": "c5f1d40aab2be999b3748e116bab239994413639e4e819eaee5ae49c7cc9a93a",
       "origin": "ai"
@@ -187,13 +187,13 @@
       "origin": "ai"
     },
     "dataList[id=9841].simpleDesc[abilityID=98411].simpleDesc": {
-      "pl": "Umiejętności zużywające Ładowanie zadają więcej obrażeń",
+      "pl": "Umiejętności zużywające Ładunek zadają więcej obrażeń",
       "kr_sha256": "fc4b6007297c14f62d01518c35206b52cdd8ba2b9b6a7587c6a184ade3e821e0",
       "en_sha256": "10ffbc28964b1c5db31e1678ca234807db37749c83ae8271444504abab480f43",
       "origin": "ai"
     },
     "dataList[id=9841].simpleDesc[abilityID=98412].simpleDesc": {
-      "pl": "Umiejętność 1 zyskuje Moc Starcia i zadaje więcej obrażeń; zyskuje Licznik Ładowania i Bariery Ładunku",
+      "pl": "Umiejętność 1 zyskuje Moc Starcia i zadaje więcej obrażeń; zyskuje Licznik Ładunku i Bariery Ładunku",
       "kr_sha256": "b54d2d24f2086de5e27004bbea0655c79c937fae5905fedb703eb8bd5bfc465d",
       "en_sha256": "d172d5aec814139586a71158ed253133465fdac53b23e46eb3ccbb9a5674fed4",
       "origin": "ai"

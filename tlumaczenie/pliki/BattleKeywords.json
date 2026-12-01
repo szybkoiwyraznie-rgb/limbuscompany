@@ -37,19 +37,19 @@
       "origin": "ai"
     },
     "dataList[id=ATL_EndureCombustion].desc": {
-      "pl": "Otrzymując obrażenia od Podpalenia, zmniejsza je o 10% za każdą wartość (maks. 10)",
+      "pl": "Otrzymując obrażenia od Oparzenia, zmniejsza je o 10% za każdą wartość (maks. 10)",
       "kr_sha256": "3f45cf0ce70cd4e8aaaa8d412d60594029e07647c4ac23eebcfa5c2783b38714",
       "en_sha256": "aa4262a0221bfbcf26300ef3498f878518334bc07db2bbda023889d478078c65",
       "origin": "ai"
     },
     "dataList[id=ATL_EndureCombustion].name": {
-      "pl": "Odporność na Podpalenie",
+      "pl": "Odporność na Oparzenie",
       "kr_sha256": "84586f8124d02e515dc18136c4b416ec1565503fa8b182e41ed9540490fcf505",
       "en_sha256": "97fe7149af966464aa11b43e1b366ae9b6ee567d57e6d16ddc5ff9546388403e",
       "origin": "ai"
     },
     "dataList[id=ATL_EndureCombustion].summary": {
-      "pl": "Otrzymując obrażenia od Podpalenia, otrzymuje o 10% mniej obrażeń za każdą wartość",
+      "pl": "Otrzymując obrażenia od Oparzenia, otrzymuje o 10% mniej obrażeń za każdą wartość",
       "kr_sha256": "cece233f356dba4a3d28aa9af9a21459986b4a22f6bdf095dfd9e84a06b45689",
       "en_sha256": "a879db20593aaf6845f61ad9b84f36cea55e6b891469f7080f13eb8bc82ce315",
       "origin": "ai"
@@ -169,7 +169,7 @@
       "origin": "ai"
     },
     "dataList[id=AlriuneEGOThey].desc": {
-      "pl": "- Maks.: 30\n- Przy otrzymaniu obrażeń Zatonięciem wartość rośnie o 1\n- Przy Wybuchu Wstrząsu nadaje 1-2 Pogłosów 3 losowym sojusznikom poza sobą (w przypadku Anomalii: częściom)\n- Przy maksymalnej wartości zyskuje 2 Wstrząsu i wywołuje Wybuch Wstrząsu, otrzymuje obrażenia Przygnębieniem równe własnemu Zatonięciu, po czym Pogłos znika. Do końca tury nie może zyskać Pogłosu\n- Po śmierci losowo rozdziela połowę swojego Pogłosu między sojuszników (zaokrąglona w dół)",
+      "pl": "- Maks.: 30\n- Przy otrzymaniu obrażeń Zatonięciem wartość rośnie o 1\n- Przy Wybuchu Drżenia nadaje 1-2 Pogłosów 3 losowym sojusznikom poza sobą (w przypadku Anomalii: częściom)\n- Przy maksymalnej wartości zyskuje 2 Drżenia i wywołuje Wybuch Drżenia, otrzymuje obrażenia Przygnębieniem równe własnemu Zatonięciu, po czym Pogłos znika. Do końca tury nie może zyskać Pogłosu\n- Po śmierci losowo rozdziela połowę swojego Pogłosu między sojuszników (zaokrąglona w dół)",
       "kr_sha256": "7be228353e1ebb0306fb3a4e5339ad57a6c0e45a3137046cc05c7f9f0973d3fb",
       "en_sha256": "c510123efda55a5a1ec6337ca06df573c0dfc8e7793e7ce237fb28b18f367150",
       "origin": "ai"
@@ -601,7 +601,7 @@
       "origin": "ai"
     },
     "dataList[id=BirdCage].desc": {
-      "pl": "Maks.: 5\nJeśli jednostka ma Podpalenie, +0,1 Odporności na Gniew za każdą wartość (tym efektem Odporność nie przekroczy 2,0)\nNa koniec tury zyskuje w następnej turze Spętania równe wartości\nNa koniec tury wartość maleje o połowę (zaokrąglona w dół)\n※ Efekt nie ulega odnowieniu, dopóki jest aktywny",
+      "pl": "Maks.: 5\nJeśli jednostka ma Oparzenie, +0,1 Odporności na Gniew za każdą wartość (tym efektem Odporność nie przekroczy 2,0)\nNa koniec tury zyskuje w następnej turze Spętania równe wartości\nNa koniec tury wartość maleje o połowę (zaokrąglona w dół)\n※ Efekt nie ulega odnowieniu, dopóki jest aktywny",
       "kr_sha256": "0ccc25a15e9fae35a8bb1cc8048f460a6d8d40b852ce2c618cca36cd16fb7f56",
       "en_sha256": "9a30365de6c35c06003fe5cf6492ae62f130fa5233a0c035bed5f9e780eddc6a",
       "origin": "ai"
@@ -679,7 +679,7 @@
       "origin": "ai"
     },
     "dataList[id=BlackWingHole].desc": {
-      "pl": "- Maks.: 12\n- Na początku tury zyskuje (wartość / 4) Liczników Ładowania (zaokrąglona w dół)\n- Na początku tury zyskuje 1 Wzrost Poziomu Ataku za każde 4 wartości\n- Umiejętności zyskujące lub zużywające Ładowanie lub Oddech zadają +(wartość)% obrażeń",
+      "pl": "- Maks.: 12\n- Na początku tury zyskuje (wartość / 4) Liczników Ładunku (zaokrąglona w dół)\n- Na początku tury zyskuje 1 Wzrost Poziomu Ataku za każde 4 wartości\n- Umiejętności zyskujące lub zużywające Ładunek lub Oddech zadają +(wartość)% obrażeń",
       "kr_sha256": "bc00e3d380bf04becd902b35aeb4443cab5c3ac1b819a2c67586b9ad3df1fdd2",
       "en_sha256": "f19952da48e00909fe9750c36d1e85be1db3cb2609aa667cdd17eb5f077b7d57",
       "origin": "ai"
@@ -871,7 +871,7 @@
       "origin": "ai"
     },
     "dataList[id=BloodyHandGregFirst].desc": {
-      "pl": "- Maks.: 10\n- Ręka zbroczona krwią, etap 1\n- Przy 10 lub więcej zamienia się w Rękę zbroczoną krwią II\n- Przy 20 lub więcej zamienia się w Rękę zbroczoną krwią III\n- Po zużyciu stosów, gdy ich brakuje, wraca do poprzedniego etapu\n- Na etapie II zyskuje proporcjonalnie do stosów 1 Wzrost Poziomu Ataku\n- Na etapie III zyskuje proporcjonalnie do stosów 1 Wzrost Poziomu Ataku, a każde trafienie Umiejętnością bazową dodatkowo nadaje 1 Rozdarcia i 1 Krwawienia",
+      "pl": "- Maks.: 10\n- Ręka zbroczona krwią, etap 1\n- Przy 10 lub więcej zamienia się w Rękę zbroczoną krwią II\n- Przy 20 lub więcej zamienia się w Rękę zbroczoną krwią III\n- Po zużyciu stosów, gdy ich brakuje, wraca do poprzedniego etapu\n- Na etapie II zyskuje proporcjonalnie do stosów 1 Wzrost Poziomu Ataku\n- Na etapie III zyskuje proporcjonalnie do stosów 1 Wzrost Poziomu Ataku, a każde trafienie Umiejętnością bazową dodatkowo nadaje 1 Rozerwania i 1 Krwawienia",
       "kr_sha256": "750ed60d81422a09b97d16aaf524a1f3f9f3ee193feac802921e9d6003a83428",
       "en_sha256": "6c2684ce5cc36031d45dc8f61ac1b4facbd1ab9b78beb518ee1627c01d8d2ed9",
       "origin": "ai"
@@ -883,7 +883,7 @@
       "origin": "ai"
     },
     "dataList[id=BloodyHandGregSecond].desc": {
-      "pl": "- Maks.: 20\n- Ręka zbroczona krwią, etap 2\n- Na początku tury za każde 10 stosów: 1 Wzrost Poziomu Ataku\n- Przy 10 lub więcej zamienia się w Rękę zbroczoną krwią II\n- Przy 20 lub więcej zamienia się w Rękę zbroczoną krwią III\n- Po zużyciu stosów, gdy ich brakuje, wraca do poprzedniego etapu\n- Na etapie II zyskuje proporcjonalnie do stosów 1 Wzrost Poziomu Ataku\n- Na etapie III zyskuje proporcjonalnie do stosów 1 Wzrost Poziomu Ataku, a każde trafienie Umiejętnością bazową dodatkowo nadaje 1 Rozdarcia i 1 Krwawienia",
+      "pl": "- Maks.: 20\n- Ręka zbroczona krwią, etap 2\n- Na początku tury za każde 10 stosów: 1 Wzrost Poziomu Ataku\n- Przy 10 lub więcej zamienia się w Rękę zbroczoną krwią II\n- Przy 20 lub więcej zamienia się w Rękę zbroczoną krwią III\n- Po zużyciu stosów, gdy ich brakuje, wraca do poprzedniego etapu\n- Na etapie II zyskuje proporcjonalnie do stosów 1 Wzrost Poziomu Ataku\n- Na etapie III zyskuje proporcjonalnie do stosów 1 Wzrost Poziomu Ataku, a każde trafienie Umiejętnością bazową dodatkowo nadaje 1 Rozerwania i 1 Krwawienia",
       "kr_sha256": "45dd8c9e35e150c8143e535675d333e04dacc07e5cfd0d93d50f1ada4f406366",
       "en_sha256": "b22648d8e09e8597b3c6d394488358b61369bb554323c5637fb14908b69aa668",
       "origin": "ai"
@@ -895,7 +895,7 @@
       "origin": "ai"
     },
     "dataList[id=BloodyHandGregThird].desc": {
-      "pl": "- Maks.: 30\n- Ręka zbroczona krwią, etap 3\n- Na początku tury za każde 10 stosów: 1 Wzrost Poziomu Ataku\n- Każde trafienie Umiejętnością bazową dodatkowo nadaje 1 Rozdarcia i 1 Krwawienia\n- Przy 10 lub więcej zamienia się w Rękę zbroczoną krwią II\n- Przy 20 lub więcej zamienia się w Rękę zbroczoną krwią III\n- Po zużyciu stosów, gdy ich brakuje, wraca do poprzedniego etapu\n- Na etapie II zyskuje proporcjonalnie do stosów 1 Wzrost Poziomu Ataku\n- Na etapie III zyskuje proporcjonalnie do stosów 1 Wzrost Poziomu Ataku, a każde trafienie Umiejętnością bazową dodatkowo nadaje 1 Rozdarcia i 1 Krwawienia",
+      "pl": "- Maks.: 30\n- Ręka zbroczona krwią, etap 3\n- Na początku tury za każde 10 stosów: 1 Wzrost Poziomu Ataku\n- Każde trafienie Umiejętnością bazową dodatkowo nadaje 1 Rozerwania i 1 Krwawienia\n- Przy 10 lub więcej zamienia się w Rękę zbroczoną krwią II\n- Przy 20 lub więcej zamienia się w Rękę zbroczoną krwią III\n- Po zużyciu stosów, gdy ich brakuje, wraca do poprzedniego etapu\n- Na etapie II zyskuje proporcjonalnie do stosów 1 Wzrost Poziomu Ataku\n- Na etapie III zyskuje proporcjonalnie do stosów 1 Wzrost Poziomu Ataku, a każde trafienie Umiejętnością bazową dodatkowo nadaje 1 Rozerwania i 1 Krwawienia",
       "kr_sha256": "e3f30baf97c696f69bed9ab19457b74dc52ee826ded2d43c1dae7ce8824f8fc0",
       "en_sha256": "050575773118f33dafa3972a299f334901d7ad1ea89db09c2ac51494c930deb2",
       "origin": "ai"
@@ -907,7 +907,7 @@
       "origin": "ai"
     },
     "dataList[id=BloomingThornsRodionFirst].desc": {
-      "pl": "- Maks.: 10\n- Kwitnące Ciernie, etap 1\n- Za każde 2 wartości: Poziom Obrony +1 (maks. 5)\n- Przy trafieniu nadaje atakującemu 1 Krwawienia, po czym wartość maleje o 1\n- [Tylko dla osobowości Księżniczki La Manchalandy Rodion]\n· Przy maksymalnej wartości zamienia się w następny etap\n· Efekty monet Umiejętności bazowych nadają o (obecny etap - 1) więcej Mocy Krwawienia i Rozdarcia\n· Po zużyciu stosów, gdy ich brakuje, wraca do poprzedniego etapu",
+      "pl": "- Maks.: 10\n- Kwitnące Ciernie, etap 1\n- Za każde 2 wartości: Poziom Obrony +1 (maks. 5)\n- Przy trafieniu nadaje atakującemu 1 Krwawienia, po czym wartość maleje o 1\n- [Tylko dla osobowości Księżniczki La Manchalandy Rodion]\n· Przy maksymalnej wartości zamienia się w następny etap\n· Efekty monet Umiejętności bazowych nadają o (obecny etap - 1) więcej Mocy Krwawienia i Rozerwania\n· Po zużyciu stosów, gdy ich brakuje, wraca do poprzedniego etapu",
       "kr_sha256": "ae2845a0054112f4e60200125fea616bf3e5fc54adc382bd37ea3423be3f187f",
       "en_sha256": "aa2b1f26d10867e2f6ea0f62d001b0b853c7008d79038a938f422a4b767aa101",
       "origin": "ai"
@@ -919,7 +919,7 @@
       "origin": "ai"
     },
     "dataList[id=BloomingThornsRodionSecond].desc": {
-      "pl": "- Maks.: 20\n- Kwitnące Ciernie, etap 2\n- Za każde 2 wartości: Poziom Obrony +1 (maks. 5)\n- Przy trafieniu nadaje atakującemu 1 Krwawienia, po czym wartość maleje o 1\n- [Tylko dla osobowości Księżniczki La Manchalandy Rodion]\n· Przy maksymalnej wartości zamienia się w następny etap\n· Efekty monet Umiejętności bazowych nadają o (obecny etap - 1) więcej Krwawienia i Rozdarcia\n· Po zużyciu stosów, gdy ich brakuje, wraca do poprzedniego etapu",
+      "pl": "- Maks.: 20\n- Kwitnące Ciernie, etap 2\n- Za każde 2 wartości: Poziom Obrony +1 (maks. 5)\n- Przy trafieniu nadaje atakującemu 1 Krwawienia, po czym wartość maleje o 1\n- [Tylko dla osobowości Księżniczki La Manchalandy Rodion]\n· Przy maksymalnej wartości zamienia się w następny etap\n· Efekty monet Umiejętności bazowych nadają o (obecny etap - 1) więcej Krwawienia i Rozerwania\n· Po zużyciu stosów, gdy ich brakuje, wraca do poprzedniego etapu",
       "kr_sha256": "3160889eaa927dffb872c1b131a682c6281da0fec70624df20f2237a217e8d62",
       "en_sha256": "2248c2702d07352ee52fb51a3e562d3f8cd4b9b99e7e158ba9552c9725f8dd40",
       "origin": "ai"
@@ -931,7 +931,7 @@
       "origin": "ai"
     },
     "dataList[id=BloomingThornsRodionThird].desc": {
-      "pl": "- Maks.: 30\n- Kwitnące Ciernie, etap 3\n- Za każde 2 wartości: Poziom Obrony +1 (maks. 5)\n- Przy trafieniu nadaje atakującemu 1 Krwawienia, po czym wartość maleje o 1\n- [Tylko dla osobowości Księżniczki La Manchalandy Rodion]\n· Przy maksymalnej wartości zamienia się w następny etap\n· Efekty monet Umiejętności bazowych nadają o (obecny etap - 1) więcej Krwawienia i Rozdarcia\n· Po zużyciu stosów, gdy ich brakuje, wraca do poprzedniego etapu",
+      "pl": "- Maks.: 30\n- Kwitnące Ciernie, etap 3\n- Za każde 2 wartości: Poziom Obrony +1 (maks. 5)\n- Przy trafieniu nadaje atakującemu 1 Krwawienia, po czym wartość maleje o 1\n- [Tylko dla osobowości Księżniczki La Manchalandy Rodion]\n· Przy maksymalnej wartości zamienia się w następny etap\n· Efekty monet Umiejętności bazowych nadają o (obecny etap - 1) więcej Krwawienia i Rozerwania\n· Po zużyciu stosów, gdy ich brakuje, wraca do poprzedniego etapu",
       "kr_sha256": "3d5b4b7301936e5aca333180b6489705b7cc2f4005314917c7b13580e89c0321",
       "en_sha256": "e38ff1e44bb758cb5a15c0ad86c8f78f143cfbb7985f0ca4bb573206bcfed0ae",
       "origin": "ai"
@@ -1099,7 +1099,7 @@
       "origin": "ai"
     },
     "dataList[id=BuffetThirst].desc": {
-      "pl": "- Poziom Ataku +2\n\n- Na początku monety bazowej Umiejętności ataku użytej przeciw wrogowi zużywa 1 Licznik Ładowania, zadając +5% obrażeń\n· Jeśli Umiejętność nadaje Moc lub Licznik Krwawienia, zamiast tego zadaje +10% obrażeń (łącznie ze Szczególnym Krwawieniem)\n· Jeśli na polu jest 1 lub więcej Bufetu, a Licznik Ładowania nie jest maksymalny, zużywa 1 Bufetu, zyskując 1 Licznik Ładowania\n· Jeśli ani Liczników Ładowania, ani Bufetu nie ma, zamiast tego zużywa 1% własnego maks. HP, by aktywować efekt (zaokrąglona w dół; te obrażenia nie Przełamią ani nie obniżą HP poniżej 1; aktywuje się nawet przy 1 HP)\n\n- Znika na koniec tury",
+      "pl": "- Poziom Ataku +2\n\n- Na początku monety bazowej Umiejętności ataku użytej przeciw wrogowi zużywa 1 Licznik Ładunku, zadając +5% obrażeń\n· Jeśli Umiejętność nadaje Moc lub Licznik Krwawienia, zamiast tego zadaje +10% obrażeń (łącznie ze Szczególnym Krwawieniem)\n· Jeśli na polu jest 1 lub więcej Bufetu, a Licznik Ładunku nie jest maksymalny, zużywa 1 Bufetu, zyskując 1 Licznik Ładunku\n· Jeśli ani Liczników Ładunku, ani Bufetu nie ma, zamiast tego zużywa 1% własnego maks. HP, by aktywować efekt (zaokrąglona w dół; te obrażenia nie Przełamią ani nie obniżą HP poniżej 1; aktywuje się nawet przy 1 HP)\n\n- Znika na koniec tury",
       "kr_sha256": "d393d2d57d41d7b736fc1730d55481c00356954ffdb483b389d2dcf720b61bee",
       "en_sha256": "63e56ece8fa24d809868df47033d3216084fc1363b6b913ca0d092a65d3f7fc9",
       "origin": "ai"
@@ -1117,7 +1117,7 @@
       "origin": "ai"
     },
     "dataList[id=BuffetThirst].summary": {
-      "pl": "Zużywa Liczniki Ładowania, by zadawać więcej obrażeń",
+      "pl": "Zużywa Liczniki Ładunku, by zadawać więcej obrażeń",
       "kr_sha256": "dfa18ed2200a6a8d34e5268dbc51d36cb3b72bd640a5fb2ede209a86ce5e15bf",
       "en_sha256": "e2d73c1bcc07734db8f0e0b9ddbeb41790f9a20a220a982563172b05554bc71d",
       "origin": "ai"
@@ -1303,13 +1303,13 @@
       "origin": "ai"
     },
     "dataList[id=Burn].name": {
-      "pl": "Podpalenie",
+      "pl": "Oparzenie",
       "kr_sha256": "447e879f7338c52cbc36bc8d47299a77648c96ab56e3168542b9a9044db1a2fd",
       "en_sha256": "926c5b4314047434601585221956407b3818b5f1cda70febda6e25d04f204e4c",
       "origin": "ai"
     },
     "dataList[id=BurningMatch].desc": {
-      "pl": "- Maks. Mocy/Licznika: 100/4\n- Po otrzymaniu trafienia Umiejętnością nadającą Moc, Licznik lub Szczególne Podpalenie, na zakończeniu ataku tej Umiejętności zyskuje 5 Mocy (raz na Umiejętność)\n- Na koniec tury zyskuje 1 Licznika\n- Przy 4 Liczników otrzymuje (Moc x Licznik + 44) obrażeń Gniewu, po czym ten efekt znika",
+      "pl": "- Maks. Mocy/Licznika: 100/4\n- Po otrzymaniu trafienia Umiejętnością nadającą Moc, Licznik lub Szczególne Oparzenie, na zakończeniu ataku tej Umiejętności zyskuje 5 Mocy (raz na Umiejętność)\n- Na koniec tury zyskuje 1 Licznika\n- Przy 4 Liczników otrzymuje (Moc x Licznik + 44) obrażeń Gniewu, po czym ten efekt znika",
       "kr_sha256": "e9d08e197cfa6a45dbb96fe3c2d1a734a77faa5d1cea14a59c661425071f70ca",
       "en_sha256": "d8c4a2824aa5f14be60f96eda8c11fd287a1148f94adb52e6d4ccea84befc1d2",
       "origin": "ai"
@@ -1339,7 +1339,7 @@
       "origin": "ai"
     },
     "dataList[id=BurningWoundYisang].desc": {
-      "pl": "- Poziom Ataku +3, Poziom Obrony -3\n- Otrzymuje -25% obrażeń od ataków niekwestionowanych\n- Na początku tury zyskuje 1 Podpalenia i 1 Krwawienia\n- Niezniszczalne Monety bazowych Umiejętności ataku zadają +15% obrażeń",
+      "pl": "- Poziom Ataku +3, Poziom Obrony -3\n- Otrzymuje -25% obrażeń od ataków niekwestionowanych\n- Na początku tury zyskuje 1 Oparzenia i 1 Krwawienia\n- Niezniszczalne Monety bazowych Umiejętności ataku zadają +15% obrażeń",
       "kr_sha256": "4d1766a06699372dfaf98367fe5cb2405a2ccd8c57e1c9eb690a37d8fb68c7d9",
       "en_sha256": "93bc00490c569fdb19bf77916a266925814f5d2368fc35d47cdd44bba33e3f83",
       "origin": "ai"
@@ -1351,7 +1351,7 @@
       "origin": "ai"
     },
     "dataList[id=BurstPoison].desc": {
-      "pl": "Wartość bazowa: 5\n- Obrzęd Śmierci\n- Gdy cel wyzwoli Rozdarcie trafieniem krytycznym, wartość maleje o 1\n- Przy utracie stosów od tego efektu zyskuje 1 Spadek Poziomu Ataku lub 1 Spadek Poziomu Obrony (do 3 razy na turę)\nPrzy utracie stosów od tego efektu, gdy wartość spadnie do 0, otrzymuje obrażenia Obżarstwem równe własnej Mocy Rozdarcia\n- ※ Efekt nie ulega odnowieniu, dopóki jest aktywny.",
+      "pl": "Wartość bazowa: 5\n- Obrzęd Śmierci\n- Gdy cel wyzwoli Rozerwanie trafieniem krytycznym, wartość maleje o 1\n- Przy utracie stosów od tego efektu zyskuje 1 Spadek Poziomu Ataku lub 1 Spadek Poziomu Obrony (do 3 razy na turę)\nPrzy utracie stosów od tego efektu, gdy wartość spadnie do 0, otrzymuje obrażenia Obżarstwem równe własnej Mocy Rozerwania\n- ※ Efekt nie ulega odnowieniu, dopóki jest aktywny.",
       "kr_sha256": "0898698ff37513390467289b4801caa10361861969adb175fcf98d1137955886",
       "en_sha256": "e6b5b8b2b5fb174d03cfcffce902c76a433395f61c452bfca75755b25add0f24",
       "origin": "ai"
@@ -1363,13 +1363,13 @@
       "origin": "ai"
     },
     "dataList[id=BurstProtection].desc": {
-      "pl": "W tej turze otrzymuje -1 obrażeń stałych za każdą wartość od efektów Rozdarcia",
+      "pl": "W tej turze otrzymuje -1 obrażeń stałych za każdą wartość od efektów Rozerwania",
       "kr_sha256": "24328b0270abda15ceaeb605a79e942f84154fe918fe025c090646bda36f7700",
       "en_sha256": "80022d075f4d3fdd4dca933a6fccac5dddc0b8dd6a9003de3957844b9c222a5b",
       "origin": "ai"
     },
     "dataList[id=BurstProtection].name": {
-      "pl": "Ochrona przed Rozdarciem",
+      "pl": "Ochrona przed Rozerwaniem",
       "kr_sha256": "43ec9589ade6278b961fb9d94f0f1b315219a27bd655a3a4917f7a09b157ca8a",
       "en_sha256": "ec371e7bf57498e019cfc6f8968f9d6e393cedc1e2eb186e6401da43bbb1a58a",
       "origin": "ai"
@@ -1387,19 +1387,19 @@
       "origin": "ai"
     },
     "dataList[id=BurstVulnerable].desc": {
-      "pl": "W tej turze otrzymuje +1 obrażeń stałych za każdą wartość od efektów Rozdarcia",
+      "pl": "W tej turze otrzymuje +1 obrażeń stałych za każdą wartość od efektów Rozerwania",
       "kr_sha256": "34ac3680708a1bf031a9c4b6b314ad32d0fe432b3d0060e1ca32b1d8423207cc",
       "en_sha256": "50d421e6c97515906867cdf9dd1f7b98582b3247fc70b9696d561660aa075aaf",
       "origin": "ai"
     },
     "dataList[id=BurstVulnerable].name": {
-      "pl": "Wrażliwość na Rozdarcie",
+      "pl": "Wrażliwość na Rozerwanie",
       "kr_sha256": "8b939cdf9d120df316f6236fc2dc88cf1a6d1b1dbf9042e4b0badb4b75337c0b",
       "en_sha256": "d65f0af94d85b8aa6229ab7c21adc6bb54beb6d618c6bb285be4036e11005e6a",
       "origin": "ai"
     },
     "dataList[id=BurstZilu].desc": {
-      "pl": "- Wartość bazowa: 3\n- Gdy Rozdarcie zostanie wyzwolone, podczas gdy jednostka ma Obrzęd Śmierci, wartość maleje o 1, a w następnej turze zyskuje 1 Spętania\n· Jeśli przy aktywacji tego efektu jednostka ma otrzymać 3 lub więcej Spętań w następnej turze, zamiast Spętań wartość maleje o 2\n- Gdy wartość spadnie do 0, otrzymuje obrażenia Obżarstwem równe własnej Mocy Rozdarcia\n※ Efekt nie ulega odnowieniu, dopóki jest aktywny.",
+      "pl": "- Wartość bazowa: 3\n- Gdy Rozerwanie zostanie wyzwolone, podczas gdy jednostka ma Obrzęd Śmierci, wartość maleje o 1, a w następnej turze zyskuje 1 Spętania\n· Jeśli przy aktywacji tego efektu jednostka ma otrzymać 3 lub więcej Spętań w następnej turze, zamiast Spętań wartość maleje o 2\n- Gdy wartość spadnie do 0, otrzymuje obrażenia Obżarstwem równe własnej Mocy Rozerwania\n※ Efekt nie ulega odnowieniu, dopóki jest aktywny.",
       "kr_sha256": "55b137b85f4b6d0851cdfbd8bcc453c22effca44b80a507607c1f0f41f220be8",
       "en_sha256": "56369c6ee85c1e82045194f875d1aa18c1116266b58ca3a63560ba31024794bf",
       "origin": "ai"
@@ -1417,7 +1417,7 @@
       "origin": "ai"
     },
     "dataList[id=Burst].name": {
-      "pl": "Rozdarcie",
+      "pl": "Rozerwanie",
       "kr_sha256": "ac357921c019ff11e7b60482d18a11b05ab4d836cff3ffb869e35519d3dbc388",
       "en_sha256": "45ab2e3f28dc2a998a91a20f134145ba90d81ff41568475d64ead25238e24d00",
       "origin": "ai"
@@ -1435,7 +1435,7 @@
       "origin": "ai"
     },
     "dataList[id=CaseOverheating].desc": {
-      "pl": "- Maks.: 1\n- Na koniec tury zyskuje w następnej turze 3 Podpalenia, po czym znika",
+      "pl": "- Maks.: 1\n- Na koniec tury zyskuje w następnej turze 3 Oparzenia, po czym znika",
       "kr_sha256": "9a9f01b2d8d14f6d3b16aaee9ec5d90c452f8a05cf38072a67aaa5ea25566f31",
       "en_sha256": "4176fd6c8a8febc63235d694e7b54f431a4d507eb532753fb19a9400a16d32a8",
       "origin": "ai"
@@ -1465,7 +1465,7 @@
       "origin": "ai"
     },
     "dataList[id=ChargeBodyArt].desc": {
-      "pl": "- Maks. Licznika: 20\n- Szczególne Ładowanie\n- Reaguje tak samo jak zwykłe Ładowanie na efekty zmieniające Moc i Licznik Ładowania\n- Na koniec tury Licznik maleje o 1",
+      "pl": "- Maks. Licznika: 20\n- Szczególny Ładunek\n- Reaguje tak samo jak zwykły Ładunek na efekty zmieniające Moc i Licznik Ładunku\n- Na koniec tury Licznik maleje o 1",
       "kr_sha256": "9b6bc3c82ce484f1fade9fd818a7be93ed5486397a1e9db61098d2ad338a899f",
       "en_sha256": "89f84334d8708b1df8760cb59e99f46ab95607e61048f0413b8ce4c283bdef46",
       "origin": "ai"
@@ -1483,7 +1483,7 @@
       "origin": "ai"
     },
     "dataList[id=ChargeForceField].desc": {
-      "pl": "- Zyskuje Tarczę równą (wartość Bariery Ładunku x 3)\n- Traci 1 Bariery Ładunku po utracie Tarczy równej (wartość Bariery Ładunku x 3)\n- (Jeśli celem jest pracownik Korporacji W, wszystkie efekty Bariery Ładunku działają z mnożnikiem 5 zamiast 3)\n- Na koniec tury zyskuje Licznik Ładowania równy wartości Bariery Ładunku, a Bariera Ładunku i Tarcza z niej znikają w następnej turze",
+      "pl": "- Zyskuje Tarczę równą (wartość Bariery Ładunku x 3)\n- Traci 1 Bariery Ładunku po utracie Tarczy równej (wartość Bariery Ładunku x 3)\n- (Jeśli celem jest pracownik W Corp., wszystkie efekty Bariery Ładunku działają z mnożnikiem 5 zamiast 3)\n- Na koniec tury zyskuje Licznik Ładunku równy wartości Bariery Ładunku, a Bariera Ładunku i Tarcza z niej znikają w następnej turze",
       "kr_sha256": "6cfaf3796d0a26cb53b73288c3ec15ef4280e9202df1f8f0b534609864bbb11d",
       "en_sha256": "22563a18cd405ec2758695f656a210b5e27239fd621d63c05acc2d7e4febf8df",
       "origin": "ai"
@@ -1495,7 +1495,7 @@
       "origin": "ai"
     },
     "dataList[id=ChargeKhakiAlly].desc": {
-      "pl": "- Maks. Licznika: 20\n- Szczególne Ładowanie\n- Reaguje tak samo jak zwykłe Ładowanie na efekty zmieniające Moc i Licznik Ładowania\n- Na koniec tury Licznik maleje o 1",
+      "pl": "- Maks. Licznika: 20\n- Szczególny Ładunek\n- Reaguje tak samo jak zwykły Ładunek na efekty zmieniające Moc i Licznik Ładunku\n- Na koniec tury Licznik maleje o 1",
       "kr_sha256": "e2b123fe0375429c9b899e4b485019c8fbce93a6942bcbb67a97967ffece8aae",
       "en_sha256": "89f84334d8708b1df8760cb59e99f46ab95607e61048f0413b8ce4c283bdef46",
       "origin": "ai"
@@ -1513,7 +1513,7 @@
       "origin": "ai"
     },
     "dataList[id=ChargeLoad].desc": {
-      "pl": "- Maks.: 6\n- Umiejętności ataku, które zużyły Licznik Ładowania, zadają +2,5% obrażeń za każdą wartość (maks. 15%)\n- Jeśli celem jest pracownik Korporacji W, zadają +5% za każdą wartość (maks. 30%)\n- Na koniec tury efekt znika",
+      "pl": "- Maks.: 6\n- Umiejętności ataku, które zużyły Licznik Ładunku, zadają +2,5% obrażeń za każdą wartość (maks. 15%)\n- Jeśli celem jest pracownik W Corp., zadają +5% za każdą wartość (maks. 30%)\n- Na koniec tury efekt znika",
       "kr_sha256": "73238a8e8df767da94dfac2ce0df63bc76c8cd2a76406c939270d93af2809f24",
       "en_sha256": "369fe1071ca263879bc66e7c1d668f17040ca7868cb613f035499a885ce5ec89",
       "origin": "ai"
@@ -1525,7 +1525,7 @@
       "origin": "ai"
     },
     "dataList[id=ChargeNoirAlly].desc": {
-      "pl": "- Szczególne Ładowanie\n- Maks. Licznika: 20\n- Reaguje tak samo jak zwykłe Ładowanie na efekty zmieniające Moc i Licznik Ładowania\n- Na koniec tury Licznik maleje o 1",
+      "pl": "- Szczególny Ładunek\n- Maks. Licznika: 20\n- Reaguje tak samo jak zwykły Ładunek na efekty zmieniające Moc i Licznik Ładunku\n- Na koniec tury Licznik maleje o 1",
       "kr_sha256": "fe36438179d88f3f54375bac8ad1c631a542880acadbe4b1d2a235d4bb04f0a6",
       "en_sha256": "6e7587465d2f4ae1980386c1f7f2af63ba3b7270567a1c643b3b039b12ecda32",
       "origin": "ai"
@@ -1543,13 +1543,13 @@
       "origin": "ai"
     },
     "dataList[id=ChargeNoirAlly].summary": {
-      "pl": "Szczególne Ładowanie",
+      "pl": "Szczególny Ładunek",
       "kr_sha256": "8c7bacb5ab4e7848e32a02a67f9592b4e256375921a98d51f3119edeac423dcb",
       "en_sha256": "c2c9c3f3e8925ed30be8e68376f829cd2a98cad44d1ea10df95cfc1d63271701",
       "origin": "ai"
     },
     "dataList[id=ChargeRougeAlly].desc": {
-      "pl": "- Szczególne Ładowanie\n- Maks. Licznika: 20\n- Reaguje tak samo jak zwykłe Ładowanie na efekty zmieniające Moc i Licznik Ładowania\n- Na koniec tury Licznik maleje o 1",
+      "pl": "- Szczególny Ładunek\n- Maks. Licznika: 20\n- Reaguje tak samo jak zwykły Ładunek na efekty zmieniające Moc i Licznik Ładunku\n- Na koniec tury Licznik maleje o 1",
       "kr_sha256": "f0eee3b51202644e9b6e0e470f017be1e9fdfba9bed404fff2e340bf42f0b8ad",
       "en_sha256": "6e7587465d2f4ae1980386c1f7f2af63ba3b7270567a1c643b3b039b12ecda32",
       "origin": "ai"
@@ -1567,13 +1567,13 @@
       "origin": "ai"
     },
     "dataList[id=Charge].name": {
-      "pl": "Ładowanie",
+      "pl": "Ładunek",
       "kr_sha256": "01de6fca3ec9d54ab901f983b4c115125301648cb571f70cfe5074dde2b26b86",
       "en_sha256": "ff9f88ce353a222860a9f826971a2b2ee3da6b06c696d67537285890506d4bda",
       "origin": "ai"
     },
     "dataList[id=ChargedSting].desc": {
-      "pl": "- Otrzymuje +4% obrażeń za każdą wartość od Umiejętności zyskujących lub zużywających Licznik Ładowania (łącznie ze Szczególnym Ładowaniem) (maks. 20%)\n· Jeśli Umiejętność jest atrybutu Zazdrości, efekt się wzmacnia: +8% za wartość (maks. 40%)\n- Maks.: 5\n- Po trafieniu Umiejętnością spełniającą warunek traci 1 wartości na zakończeniu ataku tej Umiejętności lub na koniec tury\n(ale nie przy trafieniu bazową Umiejętnością ataku nadającą Naładowane Żądło)",
+      "pl": "- Otrzymuje +4% obrażeń za każdą wartość od Umiejętności zyskujących lub zużywających Licznik Ładunku (łącznie ze Szczególnym Ładunkiem) (maks. 20%)\n· Jeśli Umiejętność jest atrybutu Zazdrości, efekt się wzmacnia: +8% za wartość (maks. 40%)\n- Maks.: 5\n- Po trafieniu Umiejętnością spełniającą warunek traci 1 wartości na zakończeniu ataku tej Umiejętności lub na koniec tury\n(ale nie przy trafieniu bazową Umiejętnością ataku nadającą Naładowane Żądło)",
       "kr_sha256": "ac7f7bf2b5652d441eaa9b2980ab6e6c21b1cdf0b03d36159ecd81b7144864e5",
       "en_sha256": "4a1c0fadecc9ffcafb5130e8c4ecdd1597ccb2704319751a660058705be8daa0",
       "origin": "ai"
@@ -1609,7 +1609,7 @@
       "origin": "ai"
     },
     "dataList[id=ChickenStance].desc": {
-      "pl": "- Maks.: 3\n- Bazowe Umiejętności nadają wrogom o 1 więcej Mocy Podpalenia i Rozdarcia\n- Przełamanie lub pokonanie wroga regeneruje 3 Poczytalności (do 3 razy na turę)\n· Przy pełnej Poczytalności zyskuje w następnej turze 1 Wzrost Poziomu Ataku i 1 Pośpiechu\n- Na koniec tury wartość maleje o 1",
+      "pl": "- Maks.: 3\n- Bazowe Umiejętności nadają wrogom o 1 więcej Mocy Oparzenia i Rozerwania\n- Przełamanie lub pokonanie wroga regeneruje 3 Poczytalności (do 3 razy na turę)\n· Przy pełnej Poczytalności zyskuje w następnej turze 1 Wzrost Poziomu Ataku i 1 Pośpiechu\n- Na koniec tury wartość maleje o 1",
       "kr_sha256": "39793b6a12aac1db182274914a75b695ccef48acfa654c32ee822dd09da52784",
       "en_sha256": "f5350e8b9b5486efc495d64ccca8a62675c3c9aa5acc7cdfadf7a1baa4a31d04",
       "origin": "ai"
@@ -1621,13 +1621,13 @@
       "origin": "ai"
     },
     "dataList[id=ChickenStance].summary": {
-      "pl": "Nadaje o 1 więcej Podpalenia lub Rozdarcia",
+      "pl": "Nadaje o 1 więcej Oparzenia lub Rozerwania",
       "kr_sha256": "4b761f9cc380b9fcaf3d1482f85afe48324cf231145f21c9dc3c055efe10a01e",
       "en_sha256": "bb796fd27c71ae7bcfc48509eec2c29ee07140fcb4df5bf062d549d99ba7db0b",
       "origin": "ai"
     },
     "dataList[id=ChoSuperCharge].desc": {
-      "pl": "- Maks.: 100\n- Zużywając Licznik Ładowania, dodaje zużytą ilość do stosów wzmocnienia\n- Limit Liczników Ładowania +10\n- Zyskuje 1 Licznika Ładowania, gdy sojusznicy zyskują Moc lub Licznik Ładowania\n- Zużywając Licznik Ładowania Umiejętnościami, zużywa tę samą ilość jeszcze raz (przy niedoborze zużywa maksymalnie tyle, ile jest dostępne)\n- Zadaje +10% obrażeń za każde 10 stosów\n- Wrogowie zyskują +0,1 Odporności na ataki tej jednostki za każde 20 stosów (maks. +0,5; nie działa na przełamanych)\n- Po śmierci osobowości z tym wzmocnieniem przechodzi na sojusznika następnego w kolejce składu, zachowując stosy\n- Działa także na Szczególne Ładowanie",
+      "pl": "- Maks.: 100\n- Zużywając Licznik Ładunku, dodaje zużytą ilość do stosów wzmocnienia\n- Limit Liczników Ładunku +10\n- Zyskuje 1 Licznika Ładunku, gdy sojusznicy zyskują Moc lub Licznik Ładunku\n- Zużywając Licznik Ładunku Umiejętnościami, zużywa tę samą ilość jeszcze raz (przy niedoborze zużywa maksymalnie tyle, ile jest dostępne)\n- Zadaje +10% obrażeń za każde 10 stosów\n- Wrogowie zyskują +0,1 Odporności na ataki tej jednostki za każde 20 stosów (maks. +0,5; nie działa na przełamanych)\n- Po śmierci osobowości z tym wzmocnieniem przechodzi na sojusznika następnego w kolejce składu, zachowując stosy\n- Działa także na Szczególny Ładunek",
       "kr_sha256": "cc20f2529c78f999082634caf8df2435266bb1990ed4f4a97d516016ec5977b7",
       "en_sha256": "5c860bc2181cdee9d76c356370db437410da1dc0b10f4c59c342990d52575e2a",
       "origin": "ai"
@@ -1915,7 +1915,7 @@
       "origin": "ai"
     },
     "dataList[id=Combustion].name": {
-      "pl": "Podpalenie",
+      "pl": "Oparzenie",
       "kr_sha256": "447e879f7338c52cbc36bc8d47299a77648c96ab56e3168542b9a9044db1a2fd",
       "en_sha256": "926c5b4314047434601585221956407b3818b5f1cda70febda6e25d04f204e4c",
       "origin": "ai"
@@ -1933,7 +1933,7 @@
       "origin": "ai"
     },
     "dataList[id=ConcussionYisang].desc": {
-      "pl": "- Maks.: 2\n- Podczas działania tego efektu otrzymywane obrażenia Rozdarciem i podnoszenie Progu Przełamania przez Wybuch Wstrząsu mnożą się x 1,2 (zaokrąglone w dół)\n- Na koniec tury maleje o 1",
+      "pl": "- Maks.: 2\n- Podczas działania tego efektu otrzymywane obrażenia Rozerwaniem i podnoszenie Progu Przełamania przez Wybuch Drżenia mnożą się x 1,2 (zaokrąglone w dół)\n- Na koniec tury maleje o 1",
       "kr_sha256": "9742c136abd72d768867d1e64170609cec0ce66fd46b4c5b179e3c90ba4ee348",
       "en_sha256": "c68b76cad0153ae1baa12ec1a64528f8b531c9136735d0acd90d57aafabb5e01",
       "origin": "ai"
@@ -2041,7 +2041,7 @@
       "origin": "ai"
     },
     "dataList[id=CriHurtNightStiletto].desc": {
-      "pl": "- Wartość bazowa: 3\n- Przy Wybuchu Wstrząsu zyskuje 1 Licznik Krwawienia (do 2 razy na turę)\n- Nie może zyskać Otwartej Rany (w walkach skupionych: dotyczy części)\n- Na koniec tury zyskuje w następnej turze (wartość - 1) Spętań\n- Na koniec tury wartość maleje o 1",
+      "pl": "- Wartość bazowa: 3\n- Przy Wybuchu Drżenia zyskuje 1 Licznik Krwawienia (do 2 razy na turę)\n- Nie może zyskać Otwartej Rany (w walkach skupionych: dotyczy części)\n- Na koniec tury zyskuje w następnej turze (wartość - 1) Spętań\n- Na koniec tury wartość maleje o 1",
       "kr_sha256": "99ca6c4a6b0a5126407fc7d5fa9ee87805a8f8c75b2221e752c4a61490ea9285",
       "en_sha256": "88e46faae11ebb3e954ae75b1b117020d9481dfa924d4bfb0af8e9042207242b",
       "origin": "ai"
@@ -2281,7 +2281,7 @@
       "origin": "ai"
     },
     "dataList[id=DarkFlame].desc": {
-      "pl": "- Szczególne Podpalenie\n- Maks.: 7\n- Obniża Poziom Obrony celu o wartość efektu\n- Na koniec tury zadaje (wartość x Podpalenie celu) obrażeń Pychą, po czym efekt znika",
+      "pl": "- Szczególne Oparzenie\n- Maks.: 7\n- Obniża Poziom Obrony celu o wartość efektu\n- Na koniec tury zadaje (wartość x Oparzenie celu) obrażeń Pychą, po czym efekt znika",
       "kr_sha256": "85f527660613b8b8afd1ffe2277b642d67fb399f08804782071fc6651243a3b7",
       "en_sha256": "d7a80dd0a718a3165e5b8f08d8bb0731808eb09f5970cb2d780810bee0edb995",
       "origin": "ai"
@@ -2401,7 +2401,7 @@
       "origin": "ai"
     },
     "dataList[id=DawnFaustDying].desc": {
-      "pl": "- Minimalna Szybkość +2\n- Przy użyciu bazowej Umiejętności ataku zyskuje Moc Bazową +3 i zadaje +(90 / liczba monet)% obrażeń\n\n- Dodaje następujące efekty do „Ostrza Zachodu Słońca”:\n· Przy trafieniu ostatnią monetą, jeśli cel ma 15 lub więcej Podpalenia, aktywuje Podpalenie celu. Traci 1 Licznik Podpalenia celu\n\n- Dodaje następujące efekty do „Płonącego ciosu”:\n· Zadaje +150% obrażeń\n· Przy użyciu wszystkie monety stają się Niezniszczalnymi Monetami\n· Przy trafieniu wroga aktywuje Podpalenie celu. Traci 1 Licznik Podpalenia celu\n· Przy użyciu zużywa do 100 Strefy Żaru i zadaje +1,5% obrażeń za każdą zużytą wartość (maks. 150%)\n\n- Gdy w tej turze otrzyma obrażenia, które obniżają HP do 0, dochodzi do siebie z Przełamania spowodowanego tymi obrażeniami, a HP nie spada poniżej 1 w tej turze (raz na walkę)\n\n※ Efekty Strefy Żaru\n- Gromadzi wszystkie obrażenia Podpaleniem zadane w tej strefie\n- Resetuje się przy zmianie strefy walki\n- Wartość współdzielona przez wszystkie jednostki",
+      "pl": "- Minimalna Szybkość +2\n- Przy użyciu bazowej Umiejętności ataku zyskuje Moc Bazową +3 i zadaje +(90 / liczba monet)% obrażeń\n\n- Dodaje następujące efekty do „Ostrza Zachodu Słońca”:\n· Przy trafieniu ostatnią monetą, jeśli cel ma 15 lub więcej Oparzenia, aktywuje Oparzenie celu. Traci 1 Licznik Oparzenia celu\n\n- Dodaje następujące efekty do „Płonącego ciosu”:\n· Zadaje +150% obrażeń\n· Przy użyciu wszystkie monety stają się Niezniszczalnymi Monetami\n· Przy trafieniu wroga aktywuje Oparzenie celu. Traci 1 Licznik Oparzenia celu\n· Przy użyciu zużywa do 100 Strefy Żaru i zadaje +1,5% obrażeń za każdą zużytą wartość (maks. 150%)\n\n- Gdy w tej turze otrzyma obrażenia, które obniżają HP do 0, dochodzi do siebie z Przełamania spowodowanego tymi obrażeniami, a HP nie spada poniżej 1 w tej turze (raz na walkę)\n\n※ Efekty Strefy Żaru\n- Gromadzi wszystkie obrażenia Oparzeniem zadane w tej strefie\n- Resetuje się przy zmianie strefy walki\n- Wartość współdzielona przez wszystkie jednostki",
       "kr_sha256": "7f334dd9a8ae732bd013656599f16e5ea1bccdcff852bf283455ae62f13c815b",
       "en_sha256": "1007c9072255b48aafa20254657696f90e791b898ff7bbcc1a37a03a801c59fa",
       "origin": "ai"
@@ -2425,7 +2425,7 @@
       "origin": "ai"
     },
     "dataList[id=DawnFaust].desc": {
-      "pl": "- Minimalna Szybkość +2\n- Przy użyciu bazowej Umiejętności ataku zyskuje Moc Bazową +2 i zadaje +(45 / liczba monet)% obrażeń\n\n- Dodaje następujące efekty do „Ostrza Zachodu Słońca”:\n· Przy trafieniu ostatnią monetą, jeśli cel ma 15 lub więcej Podpalenia, aktywuje Podpalenie celu. Traci 1 Licznik Podpalenia celu\n\n- Dodaje następujące efekty do „Płonącego ciosu”:\n· Zadaje +100% obrażeń\n· Przy użyciu wszystkie monety stają się Niezniszczalnymi Monetami\n· Przy trafieniu wroga aktywuje Podpalenie celu. Traci 1 Licznik Podpalenia celu\n· Przy 3 lub więcej Niestabilnej Żarliwości zużywa przy użyciu do 100 Strefy Żaru\n· Zadaje +1% obrażeń za każdą zużytą wartość (maks. 100%)\n\n※ Efekty Strefy Żaru\n- Gromadzi wszystkie obrażenia Podpaleniem zadane w tej strefie\n- Resetuje się przy zmianie strefy walki\n- Wartość współdzielona przez wszystkie jednostki",
+      "pl": "- Minimalna Szybkość +2\n- Przy użyciu bazowej Umiejętności ataku zyskuje Moc Bazową +2 i zadaje +(45 / liczba monet)% obrażeń\n\n- Dodaje następujące efekty do „Ostrza Zachodu Słońca”:\n· Przy trafieniu ostatnią monetą, jeśli cel ma 15 lub więcej Oparzenia, aktywuje Oparzenie celu. Traci 1 Licznik Oparzenia celu\n\n- Dodaje następujące efekty do „Płonącego ciosu”:\n· Zadaje +100% obrażeń\n· Przy użyciu wszystkie monety stają się Niezniszczalnymi Monetami\n· Przy trafieniu wroga aktywuje Oparzenie celu. Traci 1 Licznik Oparzenia celu\n· Przy 3 lub więcej Niestabilnej Żarliwości zużywa przy użyciu do 100 Strefy Żaru\n· Zadaje +1% obrażeń za każdą zużytą wartość (maks. 100%)\n\n※ Efekty Strefy Żaru\n- Gromadzi wszystkie obrażenia Oparzeniem zadane w tej strefie\n- Resetuje się przy zmianie strefy walki\n- Wartość współdzielona przez wszystkie jednostki",
       "kr_sha256": "cd0263644e3268f3d668b37c6be5f16e129e984d1ea5a71ac0cacdc1d874c839",
       "en_sha256": "8baa528e474ea2e6560d9ad931df92e2005c15945e560ecc4972124e1bbc0e17",
       "origin": "ai"
@@ -2449,7 +2449,7 @@
       "origin": "ai"
     },
     "dataList[id=DawnGregorDying].desc": {
-      "pl": "- Przy 3 lub więcej Progach Przełamania usuwa pierwszy z nich\n- Na koniec tury, jeśli jednostka jest Przełamana, dochodzi do siebie z Przełamania; a jeśli ma Uptie 3 lub wyższe, zamienia 1 bazową Umiejętność w Umiejętność 3\n(pomijając Wymuszone Przełamanie; raz na walkę; priorytet dla Umiejętności najniższej rangi)\n\n- Na początku tury regeneruje 8 Poczytalności\n- Z powodu efektów pasywu „Niestabilnej Skorupy Jaźni”, efektów bazowych Umiejętności ataku i efektu Niestabilnej Żarliwości Poczytalność tej jednostki nie spada poniżej 45\n\n- Na początku tury wchodzi w stan Niestabilne E.G.O::Woskowe Skrzydło, regeneruje HP równe 50% maks. HP i przywraca Poczytalność do maksimum (raz na walkę)\n- Stan Niestabilne E.G.O::Woskowe Skrzydło utrzymuje się nawet, gdy na początku tury Poczytalność wynosi 0 lub mniej\n\n- W stanie Niestabilne E.G.O::Woskowe Skrzydło zyskuje następujące efekty:\n· Na początku tury zyskuje Tarczę równą 20% maks. HP\n· Przy trafieniu posiadając Tarczę, nadaje atakującemu 2 Podpalenia (2 razy na turę)\n· Aktywuje Strefę Żaru na tym polu\n\n※ Efekty Strefy Żaru\n- Gromadzi wszystkie obrażenia Podpaleniem zadane w tej strefie\n- Resetuje się przy zmianie strefy walki\n- Wartość współdzielona przez wszystkie jednostki",
+      "pl": "- Przy 3 lub więcej Progach Przełamania usuwa pierwszy z nich\n- Na koniec tury, jeśli jednostka jest Przełamana, dochodzi do siebie z Przełamania; a jeśli ma Uptie 3 lub wyższe, zamienia 1 bazową Umiejętność w Umiejętność 3\n(pomijając Wymuszone Przełamanie; raz na walkę; priorytet dla Umiejętności najniższej rangi)\n\n- Na początku tury regeneruje 8 Poczytalności\n- Z powodu efektów pasywu „Niestabilnej Skorupy Jaźni”, efektów bazowych Umiejętności ataku i efektu Niestabilnej Żarliwości Poczytalność tej jednostki nie spada poniżej 45\n\n- Na początku tury wchodzi w stan Niestabilne E.G.O::Woskowe Skrzydło, regeneruje HP równe 50% maks. HP i przywraca Poczytalność do maksimum (raz na walkę)\n- Stan Niestabilne E.G.O::Woskowe Skrzydło utrzymuje się nawet, gdy na początku tury Poczytalność wynosi 0 lub mniej\n\n- W stanie Niestabilne E.G.O::Woskowe Skrzydło zyskuje następujące efekty:\n· Na początku tury zyskuje Tarczę równą 20% maks. HP\n· Przy trafieniu posiadając Tarczę, nadaje atakującemu 2 Oparzenia (2 razy na turę)\n· Aktywuje Strefę Żaru na tym polu\n\n※ Efekty Strefy Żaru\n- Gromadzi wszystkie obrażenia Oparzeniem zadane w tej strefie\n- Resetuje się przy zmianie strefy walki\n- Wartość współdzielona przez wszystkie jednostki",
       "kr_sha256": "fe9f8156214f8be53672b8b4cee857898373a39504f4288a3eb3391270886d96",
       "en_sha256": "0cb9633f8039b032e98558ff04ba9c27b5d0489d7eddd1be554cc596703a2a37",
       "origin": "ai"
@@ -2467,7 +2467,7 @@
       "origin": "ai"
     },
     "dataList[id=DawnGregor].desc": {
-      "pl": "- Przy 3 lub więcej Progach Przełamania usuwa pierwszy z nich\n- Na koniec tury, jeśli jednostka jest Przełamana, dochodzi do siebie z Przełamania; a jeśli ma Uptie 3 lub wyższe, zamienia 1 bazową Umiejętność w Umiejętność 3\n(pomijając Wymuszone Przełamanie; raz na walkę; priorytet dla Umiejętności najniższej rangi)\n\n- Na początku tury regeneruje 5 Poczytalności\n- Z powodu efektów pasywu „Niestabilnej Skorupy Jaźni”, efektów bazowych Umiejętności ataku i efektu Niestabilnej Żarliwości Poczytalność tej jednostki nie spada poniżej 25\n\n- W stanie Niestabilne E.G.O::Woskowe Skrzydło zyskuje następujące efekty:\n· Na początku tury zyskuje Tarczę równą 15% maks. HP\n· Przy trafieniu posiadając Tarczę, nadaje atakującemu 1 Podpalenia (2 razy na turę)\n· Aktywuje Strefę Żaru na tym polu\n\n※ Efekty Strefy Żaru\n- Gromadzi wszystkie obrażenia Podpaleniem zadane w tej strefie\n- Resetuje się przy zmianie strefy walki\n- Wartość współdzielona przez wszystkie jednostki",
+      "pl": "- Przy 3 lub więcej Progach Przełamania usuwa pierwszy z nich\n- Na koniec tury, jeśli jednostka jest Przełamana, dochodzi do siebie z Przełamania; a jeśli ma Uptie 3 lub wyższe, zamienia 1 bazową Umiejętność w Umiejętność 3\n(pomijając Wymuszone Przełamanie; raz na walkę; priorytet dla Umiejętności najniższej rangi)\n\n- Na początku tury regeneruje 5 Poczytalności\n- Z powodu efektów pasywu „Niestabilnej Skorupy Jaźni”, efektów bazowych Umiejętności ataku i efektu Niestabilnej Żarliwości Poczytalność tej jednostki nie spada poniżej 25\n\n- W stanie Niestabilne E.G.O::Woskowe Skrzydło zyskuje następujące efekty:\n· Na początku tury zyskuje Tarczę równą 15% maks. HP\n· Przy trafieniu posiadając Tarczę, nadaje atakującemu 1 Oparzenia (2 razy na turę)\n· Aktywuje Strefę Żaru na tym polu\n\n※ Efekty Strefy Żaru\n- Gromadzi wszystkie obrażenia Oparzeniem zadane w tej strefie\n- Resetuje się przy zmianie strefy walki\n- Wartość współdzielona przez wszystkie jednostki",
       "kr_sha256": "308af63cbd79685d58149ab65dd904035251c66ce172d561559b351e72b87d05",
       "en_sha256": "885b43074c5bc10de27fc1c72a97d8a885ee5c99715cd6db6317929f76889a2f",
       "origin": "ai"
@@ -2485,7 +2485,7 @@
       "origin": "ai"
     },
     "dataList[id=DawnLight].desc": {
-      "pl": "- Maks.: 3\n- Zadaje +10% obrażeń bazowymi Umiejętnościami nadającymi Moc, Licznik lub Szczególne Podpalenie\n· Jeśli ta Umiejętność jest atrybutu Gniewu, zamiast tego zadaje +15% obrażeń\n- Bazowe Umiejętności nadające Moc, Licznik lub Szczególne Podpalenie zyskują Moc Starcia +1\n· Jeśli ta jednostka to osobowość Biura Jutrzenka, zamiast tego zyskuje Moc Bazową +1\n- Na koniec tury maleje o 1",
+      "pl": "- Maks.: 3\n- Zadaje +10% obrażeń bazowymi Umiejętnościami nadającymi Moc, Licznik lub Szczególne Oparzenie\n· Jeśli ta Umiejętność jest atrybutu Gniewu, zamiast tego zadaje +15% obrażeń\n- Bazowe Umiejętności nadające Moc, Licznik lub Szczególne Oparzenie zyskują Moc Starcia +1\n· Jeśli ta jednostka to osobowość Biura Jutrzenka, zamiast tego zyskuje Moc Bazową +1\n- Na koniec tury maleje o 1",
       "kr_sha256": "190982b8a33b67bda973d164e7c192445865e87cf926d0ae8a2c82150904bc5f",
       "en_sha256": "a4a864a33acda80fe777dc5ed8eb538e977727fe05782acfad71f148037db542",
       "origin": "ai"
@@ -2557,7 +2557,7 @@
       "origin": "ai"
     },
     "dataList[id=DefensiveStance].desc": {
-      "pl": "- Maks.: 2\n- Nie kumuluje się — nadanie przedłuża czas działania\n- Na koniec tury maleje o 1\n- Po nadaniu, w następnej turze:\n· Szybkość zostaje zablokowana na wartości minimalnej\n· 5 Wzrostów Poziomu Obrony\n· Każdy slot zyskuje +(10/liczba slotów) Wartości Prowokacji\n· Może przyciągać ataki wrogów niezależnie od Szybkości przy wskazywaniu Umiejętności (tylko walki skupione)\n· Po wygranej w Starciu wywołuje Wybuch Wstrząsu\n· Nie zostaje przełamany przez obrażenia",
+      "pl": "- Maks.: 2\n- Nie kumuluje się — nadanie przedłuża czas działania\n- Na koniec tury maleje o 1\n- Po nadaniu, w następnej turze:\n· Szybkość zostaje zablokowana na wartości minimalnej\n· 5 Wzrostów Poziomu Obrony\n· Każdy slot zyskuje +(10/liczba slotów) Wartości Prowokacji\n· Może przyciągać ataki wrogów niezależnie od Szybkości przy wskazywaniu Umiejętności (tylko walki skupione)\n· Po wygranej w Starciu wywołuje Wybuch Drżenia\n· Nie zostaje przełamany przez obrażenia",
       "kr_sha256": "c3f82ef6a39b7f2c3f75f0727ec16ed9d97150f7593c0dafd6a3cae80679318a",
       "en_sha256": "ba39f2105db06a112cbc576c888201e49428b71f345189b61ad4e456777fd576",
       "origin": "ai"
@@ -2569,7 +2569,7 @@
       "origin": "ai"
     },
     "dataList[id=DelusionGregBigBird].desc": {
-      "pl": "- Otrzymuje +0,5% obrażeń od bazowych Umiejętności ataku za każde 1 (suma Zatonięcia i Podpalenia) (maks. 10%)\n- Jednostki z Poczytalnością: zmienia rodzaj Paniki na „Omam”\n- Jednostki bez Poczytalności: Poziom Obrony -2\n- Na koniec tury maleje o 1\n- Nie kumuluje się — nadanie zastępuje bieżącą wartość\n- Jednostki z Poczytalnością, które nie mogą zmieniać rodzaju Paniki, podlegają regułom jednostek bez Poczytalności\n\n※ Efekty Paniki „Omamu”\n- Spadek Moralu: na koniec tury zyskuje w następnej turze 1 Spętania i 2 Spadki Poziomu Ataku\n- Panika: na koniec tury zyskuje w następnej turze 1 Spętania i 4 Spadki Poziomu Ataku",
+      "pl": "- Otrzymuje +0,5% obrażeń od bazowych Umiejętności ataku za każde 1 (suma Zatonięcia i Oparzenia) (maks. 10%)\n- Jednostki z Poczytalnością: zmienia rodzaj Paniki na „Omam”\n- Jednostki bez Poczytalności: Poziom Obrony -2\n- Na koniec tury maleje o 1\n- Nie kumuluje się — nadanie zastępuje bieżącą wartość\n- Jednostki z Poczytalnością, które nie mogą zmieniać rodzaju Paniki, podlegają regułom jednostek bez Poczytalności\n\n※ Efekty Paniki „Omamu”\n- Spadek Moralu: na koniec tury zyskuje w następnej turze 1 Spętania i 2 Spadki Poziomu Ataku\n- Panika: na koniec tury zyskuje w następnej turze 1 Spętania i 4 Spadki Poziomu Ataku",
       "kr_sha256": "ca64c6b5e5c8eaab11d190373178bb166323a7c1918117ff0443339febe3016f",
       "en_sha256": "4336700f4cfda26f636f59065b6d02d9d7b66d436c6ea3ac2bd9673041bce62c",
       "origin": "ai"
@@ -2581,7 +2581,7 @@
       "origin": "ai"
     },
     "dataList[id=DelusionGregBigBird].summary": {
-      "pl": "Otrzymuje +0,5% obrażeń od bazowych Umiejętności ataku za każde 1 (suma Zatonięcia i Podpalenia) (maks. 10%)\nZ Poczytalnością: zmienia Panikę na „Omam”\nBez Poczytalności: Poziom Obrony -2",
+      "pl": "Otrzymuje +0,5% obrażeń od bazowych Umiejętności ataku za każde 1 (suma Zatonięcia i Oparzenia) (maks. 10%)\nZ Poczytalnością: zmienia Panikę na „Omam”\nBez Poczytalności: Poziom Obrony -2",
       "kr_sha256": "fa9b9901894cd6a0fa72c671514cbe9c68e39e4fabf5d99572128b8b0ff16554",
       "en_sha256": "af1df13d30ce52f0413bed11163207daf2197988d7ce81ff3723016c8a8e869c",
       "origin": "ai"
@@ -2605,7 +2605,7 @@
       "origin": "ai"
     },
     "dataList[id=DelusionGregBigBird_Main].desc": {
-      "pl": "- Otrzymuje +0,5% obrażeń od bazowych Umiejętności ataku za każde 1 (suma Zatonięcia i Podpalenia) (maks. 10%)\n- Jednostki z Poczytalnością: zmienia rodzaj Paniki na „Omam”\n- Na koniec tury maleje o 1",
+      "pl": "- Otrzymuje +0,5% obrażeń od bazowych Umiejętności ataku za każde 1 (suma Zatonięcia i Oparzenia) (maks. 10%)\n- Jednostki z Poczytalnością: zmienia rodzaj Paniki na „Omam”\n- Na koniec tury maleje o 1",
       "kr_sha256": "63216650121aabc331d35aaa4ba1899a1fad264bda94648fc3bdf2fdf3b5e4dc",
       "en_sha256": "aecb2b4f66d2325c1a87b429dba7bb116abf08254ee1de999df40dd79a5e5b01",
       "origin": "ai"
@@ -2617,7 +2617,7 @@
       "origin": "ai"
     },
     "dataList[id=DelusionGregBigBird_Main].summary": {
-      "pl": "Otrzymuje +0,5% obrażeń od bazowych Umiejętności ataku za każde 1 (suma Zatonięcia i Podpalenia) (maks. 10%)\nZmienia rodzaj Paniki na „Omam”",
+      "pl": "Otrzymuje +0,5% obrażeń od bazowych Umiejętności ataku za każde 1 (suma Zatonięcia i Oparzenia) (maks. 10%)\nZmienia rodzaj Paniki na „Omam”",
       "kr_sha256": "b62e52045790105844cc61d6a8e8f865e6a4a769e224676a00550132a1a4398c",
       "en_sha256": "92f06ce0ffd1d7d70e1bfdc7a7a9e52fb95b6781217ff4dac823e1bf0d5f5be3",
       "origin": "ai"
@@ -2641,7 +2641,7 @@
       "origin": "ai"
     },
     "dataList[id=DelusionGregBigBird_Sub].desc": {
-      "pl": "- Otrzymuje +0,5% obrażeń od bazowych Umiejętności ataku za każde 1 (suma Zatonięcia i Podpalenia) (maks. 10%)\n- Jednostki bez Poczytalności: Poziom Obrony -2\n- Na koniec tury maleje o 1",
+      "pl": "- Otrzymuje +0,5% obrażeń od bazowych Umiejętności ataku za każde 1 (suma Zatonięcia i Oparzenia) (maks. 10%)\n- Jednostki bez Poczytalności: Poziom Obrony -2\n- Na koniec tury maleje o 1",
       "kr_sha256": "487dc62429a4fc6998a444a912a6c1c501877a6fcfcdba6802bfcd5b14109339",
       "en_sha256": "3c261eb57920ddba2baa8e1bf320ce9f5c5e15f041aa2b0f476e945f4ee24f0e",
       "origin": "ai"
@@ -2653,7 +2653,7 @@
       "origin": "ai"
     },
     "dataList[id=DelusionGregBigBird_Sub].summary": {
-      "pl": "Otrzymuje +0,5% obrażeń od bazowych Umiejętności ataku za każde 1 (suma Zatonięcia i Podpalenia) (maks. 10%)\nPoziom Obrony -2",
+      "pl": "Otrzymuje +0,5% obrażeń od bazowych Umiejętności ataku za każde 1 (suma Zatonięcia i Oparzenia) (maks. 10%)\nPoziom Obrony -2",
       "kr_sha256": "4e5246489245d36057d421a07777abe899898dfd73baea3420447d6d7e3dfbb7",
       "en_sha256": "a31a3c98abf5dafdc25cbb757ae749f28961ac92ad99696d1b85bbd035670793",
       "origin": "ai"
@@ -2707,7 +2707,7 @@
       "origin": "ai"
     },
     "dataList[id=DespairKnightEGOSword].desc": {
-      "pl": "- Maks.: 3\n- Umiejętności zyskujące lub zużywające Ładowanie zadają +(Moc Ładowania x 2)% obrażeń (maks. 10%)\n- Umiejętności typu Przebicie lub atrybutu Pychy zadają +(wartość x 5)% obrażeń\n- Przy trafieniu własną Umiejętnością typu Przebicie lub atrybutu Pychy zadaje obrażenia Pychy równe ((wartość x 2) + (5% końcowych obrażeń monety))\n- Na koniec ataku, jeśli główny cel jest wrogiem, nadaje Mocy Zatonięcia równą wartości",
+      "pl": "- Maks.: 3\n- Umiejętności zyskujące lub zużywające Ładunek zadają +(Moc Ładunku x 2)% obrażeń (maks. 10%)\n- Umiejętności typu Przebicie lub atrybutu Pychy zadają +(wartość x 5)% obrażeń\n- Przy trafieniu własną Umiejętnością typu Przebicie lub atrybutu Pychy zadaje obrażenia Pychy równe ((wartość x 2) + (5% końcowych obrażeń monety))\n- Na koniec ataku, jeśli główny cel jest wrogiem, nadaje Mocy Zatonięcia równą wartości",
       "kr_sha256": "f25ebafa7822c50c74314e1084e5c3076e608a3089fb964cb9f67b03d0f58030",
       "en_sha256": "7dd8cb3398f6421d67086f09ab8c893629ee1359ffbc09fc434f8ea896ddc9a6",
       "origin": "ai"
@@ -2767,7 +2767,7 @@
       "origin": "ai"
     },
     "dataList[id=DimensionRift].desc": {
-      "pl": "Na koniec tury Licznik Rozdarcia rośnie o wartość tego efektu, po czym efekt znika",
+      "pl": "Na koniec tury Licznik Rozerwania rośnie o wartość tego efektu, po czym efekt znika",
       "kr_sha256": "591ab3c1bd6ecca49481e21f6ce056e0260cada175e52f028dbe674dba163dbc",
       "en_sha256": "79473212dd59715e67daa58e9493ea37c1b3ba93be03ef12edd89b800d249e64",
       "origin": "ai"
@@ -2779,7 +2779,7 @@
       "origin": "ai"
     },
     "dataList[id=DinnerField].desc": {
-      "pl": "- Maks.: 999\n- Za każde regenerowanie HP na polu rośnie o (faktycznie zregenerowane HP / 10)\n(maks. 100 za każde pojedyncze leczenie, zaokrąglona w górę; nie liczy regeneracji z Darów E.G.O)\n\n- Wartość współdzielona przez wszystkie jednostki\n- Resetuje się przy zmianie strefy walki",
+      "pl": "- Maks.: 999\n- Za każde regenerowanie HP na polu rośnie o (faktycznie zregenerowane HP / 10)\n(maks. 100 za każde pojedyncze leczenie, zaokrąglona w górę; nie liczy regeneracji z E.G.O Gift)\n\n- Wartość współdzielona przez wszystkie jednostki\n- Resetuje się przy zmianie strefy walki",
       "kr_sha256": "61dca507f5fc13b08364b399d2c2b38ef188220a1eec424bf00328309b4a44a0",
       "en_sha256": "24efcb40878b769be27cf9f082f36746f262685d65756ea78af20cdc9c0a1fa5",
       "origin": "ai"
@@ -3265,7 +3265,7 @@
       "origin": "ai"
     },
     "dataList[id=EmittedCurrent].desc": {
-      "pl": "Przy trafieniu atakujący zyskuje +1 Licznika Ładowania; przy trafieniu atakiem Przygnębienia zyskuje +1 Licznika Rozdarcia, po czym wartość maleje o 1",
+      "pl": "Przy trafieniu atakujący zyskuje +1 Licznika Ładunku; przy trafieniu atakiem Przygnębienia zyskuje +1 Licznika Rozerwania, po czym wartość maleje o 1",
       "kr_sha256": "02c0ffbffbd28c629a746571e0c95ba7bba842fe34f6cb9061b42733a5e18a23",
       "en_sha256": "5918b656bc471e9678ea2a9dcb96fb4cabef8379d9fce3cf307ef797e7dc3720",
       "origin": "ai"
@@ -3277,7 +3277,7 @@
       "origin": "ai"
     },
     "dataList[id=EmpathicDistressAlly].desc": {
-      "pl": "- Maks.: 5\n- Gdy trafiony zostanie sojusznik poza tą jednostką, zyskuje 1 Licznik Wstrząsu i traci 1 wartości (raz na Umiejętność)\n- Gdy nie ma innych sojuszników, przy trafieniu zyskuje 2 Mocy Wstrząsu i traci 1 wartości (raz na Umiejętność)\n- Przy trafieniu atakiem krytycznym otrzymuje +(własna Moc Wstrząsu)% obrażeń (maks. 15%)",
+      "pl": "- Maks.: 5\n- Gdy trafiony zostanie sojusznik poza tą jednostką, zyskuje 1 Licznik Drżenia i traci 1 wartości (raz na Umiejętność)\n- Gdy nie ma innych sojuszników, przy trafieniu zyskuje 2 Mocy Drżenia i traci 1 wartości (raz na Umiejętność)\n- Przy trafieniu atakiem krytycznym otrzymuje +(własna Moc Drżenia)% obrażeń (maks. 15%)",
       "kr_sha256": "38593901cef4b38b3beadb97bec71f4ed6aff00ab9bfb9a2432225dab3d52ec9",
       "en_sha256": "bb2f68959e23e32caa167754d70e78133bfff80dc5852f1b35b6dbed44d883db",
       "origin": "ai"
@@ -3361,7 +3361,7 @@
       "origin": "ai"
     },
     "dataList[id=EntangledCurseTalisman].desc": {
-      "pl": "- Maks.: 10\n- Usuwany na koniec tury\n- Przy 10 lub więcej stosach, przy otrzymaniu 30 lub więcej obrażeń od Umiejętności: 1 Licznik Rozdarcia i obrażenia Obżarstwem równe własnej Mocy Rozdarcia (raz na turę)\n- Przy usunięciu zyskuje w następnej turze (wartość/4) Spadków Mocy Ataku (maks. 2)\n※ Efekt nie ulega odnowieniu, dopóki jest aktywny",
+      "pl": "- Maks.: 10\n- Usuwany na koniec tury\n- Przy 10 lub więcej stosach, przy otrzymaniu 30 lub więcej obrażeń od Umiejętności: 1 Licznik Rozerwania i obrażenia Obżarstwem równe własnej Mocy Rozerwania (raz na turę)\n- Przy usunięciu zyskuje w następnej turze (wartość/4) Spadków Mocy Ataku (maks. 2)\n※ Efekt nie ulega odnowieniu, dopóki jest aktywny",
       "kr_sha256": "cb06c004fcc17e86d8140e7fcfa7a861eca02ae4e687f53362063eaa6c40d889",
       "en_sha256": "6610f9607aded56430fe7ca6ad7de317693b2a6bbcd475c7cac4907e8a56ac23",
       "origin": "ai"
@@ -3481,7 +3481,7 @@
       "origin": "ai"
     },
     "dataList[id=FaustFlameMothEmber].desc": {
-      "pl": "- Maks. Mocy: 3\n- Maks. Licznika: 6\n- Jeśli jednostka ma Podpalenie, traci 1 Licznika Żaru przy trafieniu Umiejętnością nadającą Moc, Licznik lub Szczególne Podpalenie (łącznie z Umiejętnościami E.G.O)\n\n- Przy trafieniu bez Podpalenia Licznik Żaru wraca do 6\n\n- Przy 0 Liczników Żaru:\n· Aktywuje własne Podpalenie raz i traci 1 Licznik Podpalenia\n· Traci 1 Mocy Żaru\n· Przy 1 lub więcej pozostałej Mocy Żaru Licznik wraca do 6",
+      "pl": "- Maks. Mocy: 3\n- Maks. Licznika: 6\n- Jeśli jednostka ma Oparzenie, traci 1 Licznika Żaru przy trafieniu Umiejętnością nadającą Moc, Licznik lub Szczególne Oparzenie (łącznie z Umiejętnościami E.G.O)\n\n- Przy trafieniu bez Oparzenia Licznik Żaru wraca do 6\n\n- Przy 0 Liczników Żaru:\n· Aktywuje własne Oparzenie raz i traci 1 Licznik Oparzenia\n· Traci 1 Mocy Żaru\n· Przy 1 lub więcej pozostałej Mocy Żaru Licznik wraca do 6",
       "kr_sha256": "4b5b80e308aa907e6b6d4c971fe76f356b952a66343b7ba6ae0f07aee4d56e59",
       "en_sha256": "b8554e0000da2cc54adf894540b6ff93321b539979323977459e82a68d784524",
       "origin": "ai"
@@ -3535,7 +3535,7 @@
       "origin": "ai"
     },
     "dataList[id=FireField].desc": {
-      "pl": "- Maks.: 999\n- Gromadzi wszystkie obrażenia Podpaleniem zadane w tej strefie\n- Resetuje się przy zmianie strefy walki\n- Wartość współdzielona przez wszystkie jednostki",
+      "pl": "- Maks.: 999\n- Gromadzi wszystkie obrażenia Oparzeniem zadane w tej strefie\n- Resetuje się przy zmianie strefy walki\n- Wartość współdzielona przez wszystkie jednostki",
       "kr_sha256": "dbc64a663a9ba0d07e82418c058063305f99494ad4f6e6b6c254f96fefe0c87b",
       "en_sha256": "cc88736f1560baefd7eb3058f6cb6da57bef4e221d63b92f9236b4dcc57e907e",
       "origin": "ai"
@@ -3577,7 +3577,7 @@
       "origin": "ai"
     },
     "dataList[id=Firstlight].desc": {
-      "pl": "- Maks.: 3\n- Minimalna i maksymalna Szybkość +2\n- Bazowe Umiejętności nadają wrogom o 1 więcej Mocy i Liczników Podpalenia\n- Umiejętność „Wystrzelenie” zadaje +(wartość x 5)% obrażeń\n- Umiejętności „Wystrzelenie - Południe” i „Rozłożenie o Południu” zadają +(wartość x 10)% obrażeń",
+      "pl": "- Maks.: 3\n- Minimalna i maksymalna Szybkość +2\n- Bazowe Umiejętności nadają wrogom o 1 więcej Mocy i Liczników Oparzenia\n- Umiejętność „Wystrzelenie” zadaje +(wartość x 5)% obrażeń\n- Umiejętności „Wystrzelenie - Południe” i „Rozłożenie o Południu” zadają +(wartość x 10)% obrażeń",
       "kr_sha256": "979f9b9bfcd78c30c40fcf4d97fa642d68a4cb87462cd3bf1a7e7265d9ba5f46",
       "en_sha256": "f064d2394a9e83b07637b9087f800b6f70fd34ea92e8de2327446ade2978acaf",
       "origin": "ai"
@@ -3643,7 +3643,7 @@
       "origin": "ai"
     },
     "dataList[id=FourDimensionYisang].desc": {
-      "pl": "- Maks.: 4\n- Zyskuje następujące efekty zależnie od wartości:\n· 1 lub więcej: Poziom Ataku +1\n· 2 lub więcej: Poziom Obrony +2\n· 3 lub więcej: zyskuje o 1 więcej Liczników Ładowania z własnych Umiejętności\n· 4 lub więcej: Umiejętności zadają +(Moc Ładowania x 4)% obrażeń (maks. 20%)\n\n- Przy zyskaniu ponad maksimum zyskuje nadwyżkę w następnej turze\n- Na koniec tury maleje o 1",
+      "pl": "- Maks.: 4\n- Zyskuje następujące efekty zależnie od wartości:\n· 1 lub więcej: Poziom Ataku +1\n· 2 lub więcej: Poziom Obrony +2\n· 3 lub więcej: zyskuje o 1 więcej Liczników Ładunku z własnych Umiejętności\n· 4 lub więcej: Umiejętności zadają +(Moc Ładunku x 4)% obrażeń (maks. 20%)\n\n- Przy zyskaniu ponad maksimum zyskuje nadwyżkę w następnej turze\n- Na koniec tury maleje o 1",
       "kr_sha256": "f16695f41765ea4d51930f6a9d57dc023d8415b761457f4aa8a498d83b38db83",
       "en_sha256": "4d4dbc9546359292a9b386b453beeaacd6a32646aa7d6b20c0d2cce6dd579c23",
       "origin": "ai"
@@ -3739,7 +3739,7 @@
       "origin": "ai"
     },
     "dataList[id=FreishutzOutisEgoBullet_3rd].desc": {
-      "pl": "- Zadawane obrażenia +20%\n- Przed atakiem: wagi +2\n- Przy trafieniu nadaje 2 Spadki Mocy Ataku i 10 Podpalenia",
+      "pl": "- Zadawane obrażenia +20%\n- Przed atakiem: wagi +2\n- Przy trafieniu nadaje 2 Spadki Mocy Ataku i 10 Oparzenia",
       "kr_sha256": "c456cbea7154d748cf5d67aa74130ecde5e06f0d55015a81c4f5654beadb7cf6",
       "en_sha256": "8fddb6fdfe0b477e61be719b709b44e917611d2658e59257d8943a0ca784ad32",
       "origin": "ai"
@@ -3763,7 +3763,7 @@
       "origin": "ai"
     },
     "dataList[id=FreishutzOutisEgoBullet_5th].desc": {
-      "pl": "- Zadawane obrażenia +30%\n- Przed atakiem: wagi +4\n- Przy trafieniu nadaje 10 Podpalenia, a w następnej turze 4 Spadki Poziomu Ataku i 4 Spadki Poziomu Obrony",
+      "pl": "- Zadawane obrażenia +30%\n- Przed atakiem: wagi +4\n- Przy trafieniu nadaje 10 Oparzenia, a w następnej turze 4 Spadki Poziomu Ataku i 4 Spadki Poziomu Obrony",
       "kr_sha256": "c32a0f40ce38f05ff45e8fc93f958fa728f1a2826ad6352ef56a9c195c0886e3",
       "en_sha256": "fb74dee4dc2c98e437b22feb074168b9277a76d72a6c7416b9ebd7e0bad6fb65",
       "origin": "ai"
@@ -3775,7 +3775,7 @@
       "origin": "ai"
     },
     "dataList[id=FreishutzOutisEgoBullet_6th].desc": {
-      "pl": "- Przed atakiem: wagi +6\n- Przy trafieniu podnosi Próg Przełamania celu o zadane obrażenia (maks. 30)\n- Używa monety ponownie za każde 7 Podpalenia na głównym celu (maks. 2 razy)\n- Moc Bazowa Umiejętności z monetą plus -16\n- Moc Bazowa Umiejętności z monetą minus -22\n- Moc monety plus -8\n- Moc monety minus -12",
+      "pl": "- Przed atakiem: wagi +6\n- Przy trafieniu podnosi Próg Przełamania celu o zadane obrażenia (maks. 30)\n- Używa monety ponownie za każde 7 Oparzenia na głównym celu (maks. 2 razy)\n- Moc Bazowa Umiejętności z monetą plus -16\n- Moc Bazowa Umiejętności z monetą minus -22\n- Moc monety plus -8\n- Moc monety minus -12",
       "kr_sha256": "5dacbae5f40e1a303aff67574415d2745183f10dabf661cc67c42751a952a522",
       "en_sha256": "efe78fb165e6cb4f4aebdb9bdb878e987de9dccec1c0a99a0c2fe7df8a4da1e3",
       "origin": "ai"
@@ -3883,7 +3883,7 @@
       "origin": "ai"
     },
     "dataList[id=GlowingLantern].desc": {
-      "pl": "- Maks.: 5\n- Na początku tury skrajnie lewy slot na panelu zyskuje +10 Wartości Prowokacji\n- Otrzymywane obrażenia +50%\n- Przy trafieniu nadaje atakującemu 1 Rozdarcia (do 3 razy na Umiejętność atakującego)\n· Przy HP poniżej 50% dodatkowo nadaje 1 Rozdarcia\n· Przy 15 lub więcej Mocy Rozdarcia atakującego ten efekt nie nadaje Rozdarcia\n- Na koniec tury maleje o 1",
+      "pl": "- Maks.: 5\n- Na początku tury skrajnie lewy slot na panelu zyskuje +10 Wartości Prowokacji\n- Otrzymywane obrażenia +50%\n- Przy trafieniu nadaje atakującemu 1 Rozerwania (do 3 razy na Umiejętność atakującego)\n· Przy HP poniżej 50% dodatkowo nadaje 1 Rozerwania\n· Przy 15 lub więcej Mocy Rozerwania atakującego ten efekt nie nadaje Rozerwania\n- Na koniec tury maleje o 1",
       "kr_sha256": "0f922f38d868e70a098362714ab2d3babcabbb517709559f025d2267e1f64780",
       "en_sha256": "367662dddfa375ba4cb5e08ff3e8933309ea95dd2fa80b3e9b99592cf8dc4696",
       "origin": "ai"
@@ -4009,7 +4009,7 @@
       "origin": "ai"
     },
     "dataList[id=GrownHorns].desc": {
-      "pl": "- Maks.: 3\n- Bazowe Umiejętności nadają wrogom o 1 więcej Mocy Rozdarcia i Zatonięcia\n- Na koniec tury wartość maleje o 1",
+      "pl": "- Maks.: 3\n- Bazowe Umiejętności nadają wrogom o 1 więcej Mocy Rozerwania i Zatonięcia\n- Na koniec tury wartość maleje o 1",
       "kr_sha256": "42dc4b25df835796a76f3e06b8a9067cc5b5a07d16095600938bf37bbe888bd1",
       "en_sha256": "71073ac48b72a3d5ca13d88fe2d16e3a5fa02602f1513683be6094303ff7990b",
       "origin": "ai"
@@ -4021,7 +4021,7 @@
       "origin": "ai"
     },
     "dataList[id=GrownHorns].summary": {
-      "pl": "Nadaje o 1 więcej Mocy Rozdarcia i Zatonięcia",
+      "pl": "Nadaje o 1 więcej Mocy Rozerwania i Zatonięcia",
       "kr_sha256": "e1c2995257f039822a7aaff2468e59c34ffe307714a13330914e8839c17616a4",
       "en_sha256": "e0143a179fb10d411e5f3200ce8a533b603e76b2fb8e83c3213a6947b1368f34",
       "origin": "ai"
@@ -4105,7 +4105,7 @@
       "origin": "ai"
     },
     "dataList[id=HeatedGasHarpoon].desc": {
-      "pl": "Przez 1 turę nadaje 1 Podpalenia przy trafieniu awersem",
+      "pl": "Przez 1 turę nadaje 1 Oparzenia przy trafieniu awersem",
       "kr_sha256": "75948516b2666e6144e6d62437b3271802313492a0a1b7b7bef7016cc4cd87a7",
       "en_sha256": "2f71888e127e2ce2b6a354dbbf7bca104d7145d5d8d3b036bb2af5ad77d481c9",
       "origin": "ai"
@@ -4117,7 +4117,7 @@
       "origin": "ai"
     },
     "dataList[id=HeatingWireIshmael].desc": {
-      "pl": "- Maks.: 2\n- Jeśli cel trafiony Umiejętnością bazową ma Podpalenie, regeneruje 3 Poczytalności (do 2 razy na turę)\n- Nadając Krwawienie monetami określonych Umiejętności, nadaje Podpalenie\n- Na koniec tury maleje o 1",
+      "pl": "- Maks.: 2\n- Jeśli cel trafiony Umiejętnością bazową ma Oparzenie, regeneruje 3 Poczytalności (do 2 razy na turę)\n- Nadając Krwawienie monetami określonych Umiejętności, nadaje Oparzenie\n- Na koniec tury maleje o 1",
       "kr_sha256": "a25f70921352b83e0cab67d00c992b313a3a159ce77b4637d6526d592d0d4b4d",
       "en_sha256": "e3080e041f007e30044f47414810accd140da7f247c7601a93e34b7466c5528b",
       "origin": "ai"
@@ -4141,7 +4141,7 @@
       "origin": "ai"
     },
     "dataList[id=HeishouComboCountHonglu].desc": {
-      "pl": "- Maks.: 11\n- Władca Hongyuan Hong Lu zyskuje wzmocnienia zależnie od Heishou, z którym wykonał połączenie\n- Efekty się kumulują\n\n· Heishou - Mao Adept Faust: otrzymywane obrażenia od Umiejętności -5%\n· Heishou - Mao Ryośu: jeśli Szybkość przewyższa cel, zadawane obrażenia +5%\n· Heishou - Mao Outis: trafienie atakiem niekwestionowanym zwiększa Licznik Rozdarcia o 1 (raz na turę)\n· Heishou - Si Rodion: trafienie krytyczne nadaje 1 Rozdarcia (do 3 razy na turę)\n· Heishou - Si Gregor: zadanie obrażeń Rozdarciem zyskuje 1 Licznik Oddechu (raz na turę)",
+      "pl": "- Maks.: 11\n- Władca Hongyuan Hong Lu zyskuje wzmocnienia zależnie od Heishou, z którym wykonał połączenie\n- Efekty się kumulują\n\n· Heishou - Mao Adept Faust: otrzymywane obrażenia od Umiejętności -5%\n· Heishou - Mao Ryośu: jeśli Szybkość przewyższa cel, zadawane obrażenia +5%\n· Heishou - Mao Outis: trafienie atakiem niekwestionowanym zwiększa Licznik Rozerwania o 1 (raz na turę)\n· Heishou - Si Rodion: trafienie krytyczne nadaje 1 Rozerwania (do 3 razy na turę)\n· Heishou - Si Gregor: zadanie obrażeń Rozerwaniem zyskuje 1 Licznik Oddechu (raz na turę)",
       "kr_sha256": "e2e8b23ffb07d3341341e8626aa84339925ad2231a550667ae61540b2a128abc",
       "en_sha256": "f2f0c07d32db6f0dbbb3b0861f8735580b5d3fc142b7721b0a7e534d51c1c497",
       "origin": "ai"
@@ -4213,7 +4213,7 @@
       "origin": "ai"
     },
     "dataList[id=HighVoltageExoshell].desc": {
-      "pl": "- Zyskuje (wartość x 5) Tarczy\n- Po utracie (wartość x 5) Tarczy traci 1 Pancerza Wysokiego Napięcia\n- Na koniec tury zyskuje Licznik Ładowania równy wartości, po czym Pancerz Wysokiego Napięcia i Tarcza z niego znikają\n- Maks.: 20",
+      "pl": "- Zyskuje (wartość x 5) Tarczy\n- Po utracie (wartość x 5) Tarczy traci 1 Pancerza Wysokiego Napięcia\n- Na koniec tury zyskuje Licznik Ładunku równy wartości, po czym Pancerz Wysokiego Napięcia i Tarcza z niego znikają\n- Maks.: 20",
       "kr_sha256": "e7c3273c935e08d1eb08b87de47cc462177016d5d912d4edd00029095dd6a89f",
       "en_sha256": "4de1edc821e6d14158e21c5b8d67762f812570801e522f925130953b1b703c41",
       "origin": "ai"
@@ -4351,7 +4351,7 @@
       "origin": "ai"
     },
     "dataList[id=HorrHurtNightStiletto].desc": {
-      "pl": "- Wartość bazowa: 3\n- Przy Wybuchu Wstrząsu zyskuje 3 Liczniki Krwawienia (do 2 razy na turę)\n- Nie może zyskać Otwartej Rany (w walkach skupionych: dotyczy części)\n- Na koniec tury zyskuje w następnej turze Spętania równe wartości\n- Na koniec tury wartość maleje o 1",
+      "pl": "- Wartość bazowa: 3\n- Przy Wybuchu Drżenia zyskuje 3 Liczniki Krwawienia (do 2 razy na turę)\n- Nie może zyskać Otwartej Rany (w walkach skupionych: dotyczy części)\n- Na koniec tury zyskuje w następnej turze Spętania równe wartości\n- Na koniec tury wartość maleje o 1",
       "kr_sha256": "62f6282bd31162405e716b2db013eefd56e4a505326ab720fe9427008b0cc5c8",
       "en_sha256": "b89868c140cd8fce90a6eb5e8f67adbb96cd7e1df395544bb8fef0e299c5e44f",
       "origin": "ai"
@@ -4393,7 +4393,7 @@
       "origin": "ai"
     },
     "dataList[id=HugeIrritationAlly].desc": {
-      "pl": "- Minimalna i maksymalna Szybkość +3\n- Jeśli Szybkość przewyższa cel o 3 lub więcej, zadaje +(różnica Szybkości x 5)% obrażeń (maks. 40%)\n- Umiejętności nadają wrogom o 2 więcej Mocy i Licznika Wstrząsu\n- Maks.: 1",
+      "pl": "- Minimalna i maksymalna Szybkość +3\n- Jeśli Szybkość przewyższa cel o 3 lub więcej, zadaje +(różnica Szybkości x 5)% obrażeń (maks. 40%)\n- Umiejętności nadają wrogom o 2 więcej Mocy i Licznika Drżenia\n- Maks.: 1",
       "kr_sha256": "8e7a20890c0ea3d00386d8629934a9fd5c3c64f700debcb72b728bdb5dc4c8a2",
       "en_sha256": "df0d582f87eedff41fffa081b41fbe30775b51b925fcad25db4972071344a5d3",
       "origin": "ai"
@@ -4447,7 +4447,7 @@
       "origin": "ai"
     },
     "dataList[id=IDMicroChip].desc": {
-      "pl": "- Maks.: 2\n- Otrzymuje +10% obrażeń od Umiejętności Gniewu i Zazdrości\n- Po przegranej w Starciu zyskuje 1 Podpalenia (do 3 razy na turę)\n- Na koniec tury maleje o 1",
+      "pl": "- Maks.: 2\n- Otrzymuje +10% obrażeń od Umiejętności Gniewu i Zazdrości\n- Po przegranej w Starciu zyskuje 1 Oparzenia (do 3 razy na turę)\n- Na koniec tury maleje o 1",
       "kr_sha256": "dcbc2fa3dddd7371558de93fd54d17985f870b0c81a0ca38e6a386a65264c6b3",
       "en_sha256": "d38089b175533d7382fca2ebba9f5d8729a708c734cedeeba3fa169a451589ef",
       "origin": "ai"
@@ -4675,7 +4675,7 @@
       "origin": "ai"
     },
     "dataList[id=IrritationAlly].desc": {
-      "pl": "- Minimalna i maksymalna Szybkość +1\n- Jeśli Szybkość przewyższa cel o 3 lub więcej, zadaje +(różnica Szybkości x 2,5)% obrażeń (maks. 20%)\n- Umiejętności nadają wrogom o 1 więcej Mocy i Licznika Wstrząsu\n- Przy łącznym zużyciu 8 lub więcej Pocisków Tygrysiego Znaku i Dzikich Pocisków Tygrysiego Znaku: na koniec tury wzmocnienie zamienia się w Serce (心) - Gwiazdę Tianhui [天退星]\n- Maks.: 1",
+      "pl": "- Minimalna i maksymalna Szybkość +1\n- Jeśli Szybkość przewyższa cel o 3 lub więcej, zadaje +(różnica Szybkości x 2,5)% obrażeń (maks. 20%)\n- Umiejętności nadają wrogom o 1 więcej Mocy i Licznika Drżenia\n- Przy łącznym zużyciu 8 lub więcej Pocisków Tygrysiego Znaku i Dzikich Pocisków Tygrysiego Znaku: na koniec tury wzmocnienie zamienia się w Serce (心) - Gwiazdę Tianhui [天退星]\n- Maks.: 1",
       "kr_sha256": "dbcb8b69b1acf9c5335f29bd08a781389908879bdf6ae49d88e19918014f0ecc",
       "en_sha256": "31a63269de9b3dcb66b98c17782e50bcddf48002c7c2bbb408b325d103b23c6e",
       "origin": "ai"
@@ -4693,7 +4693,7 @@
       "origin": "ai"
     },
     "dataList[id=KCorpSerum].name": {
-      "pl": "Ampułka Korporacji K",
+      "pl": "Ampułka K Corp.",
       "kr_sha256": "3eb7a15aa5c1c6fa1687f3b2801464541126f6c7c1035634c2d52f3d93e4963c",
       "en_sha256": "90ed2f3bc230a0302993d333612ebcfa69a9251c29920d7681ee7b08165afae8",
       "origin": "ai"
@@ -4765,7 +4765,7 @@
       "origin": "ai"
     },
     "dataList[id=LegStrengthHorseYisang].desc": {
-      "pl": "- Maks.: 3\n- Na koniec tury zyskuje w następnej turze 2 Pośpiechu i (wartość x 2) Wartości Prowokacji\n- Przed atakiem nadaje głównemu celowi Moc Wstrząsu równą wartości (do 6 na turę)\n- Na koniec tury maleje o 1",
+      "pl": "- Maks.: 3\n- Na koniec tury zyskuje w następnej turze 2 Pośpiechu i (wartość x 2) Wartości Prowokacji\n- Przed atakiem nadaje głównemu celowi Moc Drżenia równą wartości (do 6 na turę)\n- Na koniec tury maleje o 1",
       "kr_sha256": "aa12d2ec688857b86689443101d6dd5525af8b2227fe26278bec9e91452e0eb2",
       "en_sha256": "afae1351c0e9fbd1ed79b53961708b3087336dc581d455f32b3d411b2132ebee",
       "origin": "ai"
@@ -4801,7 +4801,7 @@
       "origin": "ai"
     },
     "dataList[id=Liu_Meursault_Guard_Buff].desc": {
-      "pl": "Przy otrzymaniu ataku nadaje atakującemu +1 Licznika Podpalenia",
+      "pl": "Przy otrzymaniu ataku nadaje atakującemu +1 Licznika Oparzenia",
       "kr_sha256": "98bdd10a6c651f750046148018de978df11fd22d9cb51657ac4f9e1ba9125dfd",
       "en_sha256": "b509766a81e57504ab84742e7daa768ef79471383ac8c17cc8898ee2a90589e0",
       "origin": "ai"
@@ -4867,7 +4867,7 @@
       "origin": "ai"
     },
     "dataList[id=MarkOfHeresy].desc": {
-      "pl": "W tej turze otrzymuje +20% obrażeń od Umiejętności Przebicia i Uderzenia. Sojusznik, który zabije oznaczonego wroga, leczy 10 Poczytalności; jeśli to fanatyk Korporacji N, w następnej turze zyskuje 1 Fanatyzmu",
+      "pl": "W tej turze otrzymuje +20% obrażeń od Umiejętności Przebicia i Uderzenia. Sojusznik, który zabije oznaczonego wroga, leczy 10 Poczytalności; jeśli to fanatyk N Corp., w następnej turze zyskuje 1 Fanatyzmu",
       "kr_sha256": "b58fcf457262e90ffe16a7c118755016a6697a92f64bca9799b580d11466bffe",
       "en_sha256": "cd86ad76f2148fbec0307d97c9fa57a380347c5f72229b61f7d47361e87fb2bf",
       "origin": "ai"
@@ -5005,7 +5005,7 @@
       "origin": "ai"
     },
     "dataList[id=MeursaultBeeSpore].desc": {
-      "pl": "- Maks.: 15\n- Na koniec tury za każde 5 wartości zyskuje 1 Licznik Podpalenia\n- Zyskuje 1 Spętania w następnej turze",
+      "pl": "- Maks.: 15\n- Na koniec tury za każde 5 wartości zyskuje 1 Licznik Oparzenia\n- Zyskuje 1 Spętania w następnej turze",
       "kr_sha256": "3e850100d8676f9e6030e007c51891f14c0ee89fe551b353daf13df69eadb9b0",
       "en_sha256": "6b34de1190ebf9a51895de9d0b959ba8af07b3c1d7d1e7b1101a521f48df45e6",
       "origin": "ai"
@@ -5101,7 +5101,7 @@
       "origin": "ai"
     },
     "dataList[id=MiddleFatherSwordFourOutis].desc": {
-      "pl": "- Na początku tury nadaje 3 Podpalenia wszystkim jednostkom na polu\n- Własne bazowe Umiejętności zostają zastąpione wyłącznymi Umiejętnościami Lævateinn odpowiadającymi ich randze\n- Zadaje +2% obrażeń Umiejętnościami ataku typu Uderzenie za każde 4 (Podpalenie + Krwawienie) (maks. 10%)\n- Przy trafieniu ostatnią monetą bazowej Umiejętności, gdy cel ma 20+ (Podpalenie + Krwawienie), zadaje obrażenia Przebiciem równe 10% końcowych obrażeń monety (zaokrąglona w dół)",
+      "pl": "- Na początku tury nadaje 3 Oparzenia wszystkim jednostkom na polu\n- Własne bazowe Umiejętności zostają zastąpione wyłącznymi Umiejętnościami Lævateinn odpowiadającymi ich randze\n- Zadaje +2% obrażeń Umiejętnościami ataku typu Uderzenie za każde 4 (Oparzenie + Krwawienie) (maks. 10%)\n- Przy trafieniu ostatnią monetą bazowej Umiejętności, gdy cel ma 20+ (Oparzenie + Krwawienie), zadaje obrażenia Przebiciem równe 10% końcowych obrażeń monety (zaokrąglona w dół)",
       "kr_sha256": "6418fe0a1a573cf627991ac279bffd8bee9bcf46249d491b36963cfb1a73c763",
       "en_sha256": "e2e9c449afb8c6473dc7b0186cd7a190cc6de24c6f81b371c5645dab2ec7e23b",
       "origin": "ai"
@@ -5125,7 +5125,7 @@
       "origin": "ai"
     },
     "dataList[id=MiddleFatherSwordThreeOutis].desc": {
-      "pl": "- Na koniec tury zyskuje w następnej turze 1 Pośpiechu\n- Zadaje +2% obrażeń Umiejętnościami ataku typu Uderzenie za każde 4 (Podpalenie + Krwawienie) (maks. 10%)\n- Przy trafieniu ostatnią monetą, gdy cel ma 20+ (Podpalenie + Krwawienie), zadaje obrażenia Cięciem równe 10% końcowych obrażeń monety (zaokrąglona w dół)",
+      "pl": "- Na koniec tury zyskuje w następnej turze 1 Pośpiechu\n- Zadaje +2% obrażeń Umiejętnościami ataku typu Uderzenie za każde 4 (Oparzenie + Krwawienie) (maks. 10%)\n- Przy trafieniu ostatnią monetą, gdy cel ma 20+ (Oparzenie + Krwawienie), zadaje obrażenia Cięciem równe 10% końcowych obrażeń monety (zaokrąglona w dół)",
       "kr_sha256": "cfb7dc171cdb81c6f7c856e9d9bd352717416f7de473a4473b27db9771e31fb9",
       "en_sha256": "74f1e620deb86a3425ed39d2e06e0f21a7746e700debad3a984369fc03b1230d",
       "origin": "ai"
@@ -5137,7 +5137,7 @@
       "origin": "ai"
     },
     "dataList[id=MiddleFatherSwordTwoOutis].desc": {
-      "pl": "- Na koniec tury zyskuje w następnej turze 1 Pośpiechu\n- Zadaje +2% obrażeń Umiejętnościami ataku typu Uderzenie za każde 4 (Podpalenie + Krwawienie) (maks. 10%)\n- Przy trafieniu ostatnią monetą, gdy cel ma 20+ (Podpalenie + Krwawienie), zadaje obrażenia Uderzeniem równe 10% końcowych obrażeń monety (zaokrąglona w dół)",
+      "pl": "- Na koniec tury zyskuje w następnej turze 1 Pośpiechu\n- Zadaje +2% obrażeń Umiejętnościami ataku typu Uderzenie za każde 4 (Oparzenie + Krwawienie) (maks. 10%)\n- Przy trafieniu ostatnią monetą, gdy cel ma 20+ (Oparzenie + Krwawienie), zadaje obrażenia Uderzeniem równe 10% końcowych obrażeń monety (zaokrąglona w dół)",
       "kr_sha256": "0b31d0ac376d47572dc92b2f0b9cd17a060051c7c76dffcc3dc8e71eb03a0824",
       "en_sha256": "a133ef582ccfbf70a4e35adb301ae6a3c9c3ea3eda659ed55e4a3f7e9ae2abda",
       "origin": "ai"
@@ -5263,7 +5263,7 @@
       "origin": "ai"
     },
     "dataList[id=Nail].name": {
-      "pl": "Gwóźdź Korporacji N",
+      "pl": "Gwóźdź N Corp.",
       "kr_sha256": "5e8b5fd4762701d7a73d9fab7cc1eb74ef686dc1b0302713fb00e24895973083",
       "en_sha256": "d4faa7c15efac22e7ec42589f649abbd56e44955857563a078bb16d713f68233",
       "origin": "ai"
@@ -5353,7 +5353,7 @@
       "origin": "ai"
     },
     "dataList[id=NiddlePinAlly].desc": {
-      "pl": "- Szczególne Krwawienie\n- Maks.: 10\n- Na koniec tury maleje o 1\n\n- Przy utracie wartości tego efektu zyskuje 1 Mocy Krwawienia za każdą utraconą wartość i otrzymuje 3 obrażeń Pożądania\n\n- Jeśli na polu jest wroga osobowość Haute Couture::Czerwony Bóg Le Rouge Sinclair, na koniec tury posiadacz tego efektu zyskuje 1 L'Abject",
+      "pl": "- Szczególne Krwawienie\n- Maks.: 10\n- Na koniec tury maleje o 1\n\n- Przy utracie wartości tego efektu zyskuje 1 Mocy Krwawienia za każdą utraconą wartość i otrzymuje 3 obrażeń Żądzy\n\n- Jeśli na polu jest wroga osobowość Haute Couture::Czerwony Bóg Le Rouge Sinclair, na koniec tury posiadacz tego efektu zyskuje 1 L'Abject",
       "kr_sha256": "c9030ad433c624bbca0b4012cccefb512d5b22e0b826943e3a83bba17e9fceb6",
       "en_sha256": "44615e49fac80fceba6ea3d2c06a68b7c49a1d89d1d955f6bbcdbd51f9359de8",
       "origin": "ai"
@@ -5413,7 +5413,7 @@
       "origin": "ai"
     },
     "dataList[id=NoirNailDonQuixote].desc": {
-      "pl": "- Maks.: 30\n- Przy Wybuchu Wstrząsu z powodu efektu Umiejętności otrzymuje 1 obrażeń Lenistwa za każdą wartość (maks. 10, raz na Umiejętność)\n- Na koniec tury, przy 4 lub więcej wartości, zyskuje w następnej turze 1 Spętania\n- Na początku tury znika, jeśli na polu nie ma Haute Couture::Menedżerka Marki Le Noir Don Quixote",
+      "pl": "- Maks.: 30\n- Przy Wybuchu Drżenia z powodu efektu Umiejętności otrzymuje 1 obrażeń Lenistwa za każdą wartość (maks. 10, raz na Umiejętność)\n- Na koniec tury, przy 4 lub więcej wartości, zyskuje w następnej turze 1 Spętania\n- Na początku tury znika, jeśli na polu nie ma Haute Couture::Menedżerka Marki Le Noir Don Quixote",
       "kr_sha256": "f8949e13782566935094a54851a4d47d1c0f3b9099e96013b8a17ad5386aa9d9",
       "en_sha256": "e955d08e55a2d689f51b2d4bad38327a853eecad4de5002b7f375555873ed10b",
       "origin": "ai"
@@ -5467,7 +5467,7 @@
       "origin": "ai"
     },
     "dataList[id=NoirScissorShield].desc": {
-      "pl": "- Maks.: 1\n- Poziom Ataku +3, Poziom Obrony +3\n- Jeśli to Tożsamość Ładowania, przy użyciu Umiejętności regeneruje 5 Poczytalności (raz na turę)\n- Przy trafieniu bazową Umiejętnością zadaje obrażenia Cięciem równe 5% końcowych obrażeń każdej monety\n- Znika na koniec tury",
+      "pl": "- Maks.: 1\n- Poziom Ataku +3, Poziom Obrony +3\n- Jeśli to Tożsamość Ładunku, przy użyciu Umiejętności regeneruje 5 Poczytalności (raz na turę)\n- Przy trafieniu bazową Umiejętnością zadaje obrażenia Cięciem równe 5% końcowych obrażeń każdej monety\n- Znika na koniec tury",
       "kr_sha256": "75f02172f2987fc1816c85c03eea961ca0db082e72a3c8b89ad43642aa2b838a",
       "en_sha256": "c76c0e50ec74921a961ba14a7b572dd31d4cf0f71442681865f8c0f212592a6a",
       "origin": "ai"
@@ -5527,7 +5527,7 @@
       "origin": "ai"
     },
     "dataList[id=OathFieldDonQuixote].desc": {
-      "pl": "- Maks.: 5\n- Nadaje następujący efekt wszystkim sojuszniczym osobowościom:\n· Przy użyciu Umiejętności każdy sojusznik zyskuje Tarczę równą (Moc Zachowania Don Quixote x 2)% swojego maks. HP (raz na turę, maks. 10%)\n\n- Nadaje następujące efekty wszystkim sojuszniczym osobowościom Le Noir:\n· Poziom Ataku +(Moc Zachowania Don Quixote / 3) (zaokrąglona w dół, maks. 2)\n· Poziom Obrony +(Moc Zachowania Don Quixote / 2) (zaokrąglona w dół, maks. 3)\n\n- Nadaje następujące efekty wszystkim wrogom:\n· Minimalna i maksymalna Szybkość -1 (ten efekt nie obniża Minimalnej i maksymalnej Szybkości poniżej 1)\n· Przy Wybuchu Wstrząsu otrzymuje +10% obrażeń Przełamaniem\n· Otrzymuje +10% obrażeń od Umiejętności zużywających Liczniki Ładowania lub Szczególne Ładowanie (z Umiejętności sojuszniczych osobowości Le Noir zamiast tego otrzymuje +20%)\n\n- Na koniec tury maleje o 1",
+      "pl": "- Maks.: 5\n- Nadaje następujący efekt wszystkim sojuszniczym osobowościom:\n· Przy użyciu Umiejętności każdy sojusznik zyskuje Tarczę równą (Moc Zachowania Don Quixote x 2)% swojego maks. HP (raz na turę, maks. 10%)\n\n- Nadaje następujące efekty wszystkim sojuszniczym osobowościom Le Noir:\n· Poziom Ataku +(Moc Zachowania Don Quixote / 3) (zaokrąglona w dół, maks. 2)\n· Poziom Obrony +(Moc Zachowania Don Quixote / 2) (zaokrąglona w dół, maks. 3)\n\n- Nadaje następujące efekty wszystkim wrogom:\n· Minimalna i maksymalna Szybkość -1 (ten efekt nie obniża Minimalnej i maksymalnej Szybkości poniżej 1)\n· Przy Wybuchu Drżenia otrzymuje +10% obrażeń Przełamaniem\n· Otrzymuje +10% obrażeń od Umiejętności zużywających Liczniki Ładunku lub Szczególny Ładunek (z Umiejętności sojuszniczych osobowości Le Noir zamiast tego otrzymuje +20%)\n\n- Na koniec tury maleje o 1",
       "kr_sha256": "450dfeb86ff23886ec4c3199c56dfb454fa74a3387fdb4f5c011e293e9595d71",
       "en_sha256": "6fe1b2d9b39a44f2398da91852bcb60ead7f347484473f08d7f487de77b9b6bf",
       "origin": "ai"
@@ -5557,7 +5557,7 @@
       "origin": "ai"
     },
     "dataList[id=ObsessionAndGreedRodion].desc": {
-      "pl": "- Minimalna i maksymalna Szybkość +1\n- Bazowe Umiejętności nadają o 1 więcej Mocy i Licznika Wstrząsu oraz Podpalenia\n- Zadaje +3% obrażeń za każde 3 Mocy Oddechu (maks. 15%)",
+      "pl": "- Minimalna i maksymalna Szybkość +1\n- Bazowe Umiejętności nadają o 1 więcej Mocy i Licznika Drżenia oraz Oparzenia\n- Zadaje +3% obrażeń za każde 3 Mocy Oddechu (maks. 15%)",
       "kr_sha256": "86d196b38d009cd40896ac1a6508d19b09e4070cc8549be7e80d772c1724797e",
       "en_sha256": "ae848009c7980f082ede1d68fc6dd977b549fb95f1df7be14e97202fa14e850c",
       "origin": "ai"
@@ -5593,7 +5593,7 @@
       "origin": "ai"
     },
     "dataList[id=OverHeatedGasHarpoon].desc": {
-      "pl": "Przez 1 turę nadaje 1 Podpalenia przy trafieniu",
+      "pl": "Przez 1 turę nadaje 1 Oparzenia przy trafieniu",
       "kr_sha256": "587a29cd8a22fda2569e0add95c7eddafdb40d710ce048e3b64d1eca3e3364f8",
       "en_sha256": "ef3b07a68b5681e151fe0ba7a0f7558b28c2ebeaf3aba1c9f0b7bdda6fd39b8c",
       "origin": "ai"
@@ -5731,37 +5731,37 @@
       "origin": "ai"
     },
     "dataList[id=PersonalityBurst].desc": {
-      "pl": "Tożsamości posiadające bazowe Umiejętności ataku nadające Moc Rozdarcia, Licznik Rozdarcia lub Szczególne Rozdarcie",
+      "pl": "Tożsamości posiadające bazowe Umiejętności ataku nadające Moc Rozerwania, Licznik Rozerwania lub Szczególne Rozerwanie",
       "kr_sha256": "a6911cab7ce1f7fbebc831cbc0d73bee2df56e5d185c59070ac00a9c3097dafe",
       "en_sha256": "67d90ef6748353847674cd8be8ec49119a8f9939805167a8463810947d552cc7",
       "origin": "ai"
     },
     "dataList[id=PersonalityBurst].name": {
-      "pl": "Tożsamość Rozdarcia",
+      "pl": "Tożsamość Rozerwania",
       "kr_sha256": "30a238088a132fa090396761ab34f825f516e61f591c9cc6039aa8b98a8c1ed8",
       "en_sha256": "31f9fc96f528fa1a71fa1defec0699de6ad39bdf0881ceaaa541088a25ef9b5f",
       "origin": "ai"
     },
     "dataList[id=PersonalityCharge].desc": {
-      "pl": "Tożsamości posiadające bazowe Umiejętności ataku nadające, zyskujące lub zużywające Ładowanie lub Szczególne Ładowanie",
+      "pl": "Tożsamości posiadające bazowe Umiejętności ataku nadające, zyskujące lub zużywające Ładunek lub Szczególny Ładunek",
       "kr_sha256": "0a99d14c0f2e2ef85fe2a24aa0ed6fbb1daa976303df118067adc0bae00e16a9",
       "en_sha256": "4088d2e77a3b4bf50638b99e4987ce114b5ba9398568c771f5a8f4f1803a7371",
       "origin": "ai"
     },
     "dataList[id=PersonalityCharge].name": {
-      "pl": "Tożsamość Ładowania",
+      "pl": "Tożsamość Ładunku",
       "kr_sha256": "d29a3e66ee9c3265e60db7c7645e53524c2afcad8805b9a60a5f490d188b6df1",
       "en_sha256": "2f476d4f1827aed0de08f4232bdefe480ee820dba78c72707579c54d75d33da6",
       "origin": "ai"
     },
     "dataList[id=PersonalityCombustion].desc": {
-      "pl": "Tożsamości posiadające bazowe Umiejętności ataku nadające Moc Podpalenia, Licznik Podpalenia lub Szczególne Podpalenie",
+      "pl": "Tożsamości posiadające bazowe Umiejętności ataku nadające Moc Oparzenia, Licznik Oparzenia lub Szczególne Oparzenie",
       "kr_sha256": "1551d418379ec9e54586dea7ea19d7661f249f93741120448f79f18f25a9eb9b",
       "en_sha256": "2b6ef8d302a6192dcbd0841b95789cf99d78a3ffcebd96e69eb9fb511a939e69",
       "origin": "ai"
     },
     "dataList[id=PersonalityCombustion].name": {
-      "pl": "Tożsamość Podpalenia",
+      "pl": "Tożsamość Oparzenia",
       "kr_sha256": "e1bb1ba12be0f56bd66abf545b1d6512cc06367005c860c33378a828146a086d",
       "en_sha256": "b6208414d75385b8490e22bbf8b8ba2f0063ffdfcc90a858a4836706d7f1bd5e",
       "origin": "ai"
@@ -5791,13 +5791,13 @@
       "origin": "ai"
     },
     "dataList[id=PersonalityVibration].desc": {
-      "pl": "Tożsamości posiadające bazowe Umiejętności ataku nadające Moc Wstrząsu, Licznik Wstrząsu lub Szczególny Wstrząs",
+      "pl": "Tożsamości posiadające bazowe Umiejętności ataku nadające Moc Drżenia, Licznik Drżenia lub Szczególne Drżenie",
       "kr_sha256": "3ba93303ee4a597abc14ce17ac8ed68b7b502de4a1c29eb09d4b449a88b3b7da",
       "en_sha256": "e1e5e6e0741dbaf5113eef39f2c36191d0ec0a8d306228830c3016e5766ea674",
       "origin": "ai"
     },
     "dataList[id=PersonalityVibration].name": {
-      "pl": "Wstrząsowa Tożsamość",
+      "pl": "Tożsamość Drżenia",
       "kr_sha256": "09c275d166ffd90fdb106006cb0c8f18ccaedd39fa8bc7fe49ff946c1456f634",
       "en_sha256": "38b3f94f306930dd1f608b986d1f0d38e400f083c1973bdafa761e23f9284601",
       "origin": "ai"
@@ -5833,7 +5833,7 @@
       "origin": "ai"
     },
     "dataList[id=PhotoElectricity].desc": {
-      "pl": "Maks.: 3\nPrzy trafieniu atakujący zyskuje Licznik Ładowania równy wartości (raz na Umiejętność)\n- Przy 5 lub mniej Liczników Ładowania atakujący dodatkowo zyskuje 3\n- Na koniec tury efekt znika",
+      "pl": "Maks.: 3\nPrzy trafieniu atakujący zyskuje Licznik Ładunku równy wartości (raz na Umiejętność)\n- Przy 5 lub mniej Liczników Ładunku atakujący dodatkowo zyskuje 3\n- Na koniec tury efekt znika",
       "kr_sha256": "52bd7127fc1812a62206496a7d21fbfa7de8b2360f8253a062ee9535c1948e0d",
       "en_sha256": "6d38a1c81b31f613318f4c63c61e8ccd29d42fa8e1014bb092f9059d3eef2fb6",
       "origin": "ai"
@@ -6181,7 +6181,7 @@
       "origin": "ai"
     },
     "dataList[id=Resonate].desc": {
-      "pl": "Wywołując Wybuch Wstrząsu lub podnosząc Próg Przełamania, zadaje dodatkowo 3 obrażeń stałych za każdą wartość i podnosi Próg Przełamania o 3% za każdą wartość",
+      "pl": "Wywołując Wybuch Drżenia lub podnosząc Próg Przełamania, zadaje dodatkowo 3 obrażeń stałych za każdą wartość i podnosi Próg Przełamania o 3% za każdą wartość",
       "kr_sha256": "39bef386ea58cc38b459eb46d02f1a312845e5ca551cf518863c50b149a06328",
       "en_sha256": "b34406dd899daf10a8dbc76072d6d554bac306c280cb4c7ec7d6b6643ac117a2",
       "origin": "ai"
@@ -6193,7 +6193,7 @@
       "origin": "ai"
     },
     "dataList[id=Resonate].summary": {
-      "pl": "Wywołując Wybuch Wstrząsu lub podnosząc Próg Przełamania, zadaje dodatkowe obrażenia i podnosi Próg Przełamania",
+      "pl": "Wywołując Wybuch Drżenia lub podnosząc Próg Przełamania, zadaje dodatkowe obrażenia i podnosi Próg Przełamania",
       "kr_sha256": "ae21dabdc9e41d0cef19d7de9bda49ce9b9f87403337dba212c091101ea09ed6",
       "en_sha256": "7097a13c8cbb20b199013fe96029db2d4384af7b1a755c0b9635c41ca770e431",
       "origin": "ai"
@@ -6391,7 +6391,7 @@
       "origin": "ai"
     },
     "dataList[id=RougeGregRed].desc": {
-      "pl": "- Jeśli jednostka zyskała Liczniki Pulsacji ponad maksimum, nadaje Liczniki Ładowania równe nadwyżce sojusznikom z Połączoną Nicią (do 10 na turę)",
+      "pl": "- Jeśli jednostka zyskała Liczniki Pulsacji ponad maksimum, nadaje Liczniki Ładunku równe nadwyżce sojusznikom z Połączoną Nicią (do 10 na turę)",
       "kr_sha256": "aed5fb7a009c28e46883c9acf3629afd188b3f822aae5dc167e5e0262d360071",
       "en_sha256": "9961c41428c35743ae5117a12e705f8de03a9599c24f722ce71acc2c50cde0e3",
       "origin": "ai"
@@ -6415,7 +6415,7 @@
       "origin": "ai"
     },
     "dataList[id=RougeGregYellow].desc": {
-      "pl": "- Sojusznicy z Połączoną Nicią zadają +(liczba Rezonansów Pożądania x 5)% obrażeń Umiejętnościami (maks. 20%)",
+      "pl": "- Sojusznicy z Połączoną Nicią zadają +(liczba Rezonansów Żądzy x 5)% obrażeń Umiejętnościami (maks. 20%)",
       "kr_sha256": "d4cf305a6124adb665f077f3a8203ce8de1f7fd4cc9e0593357a4ad7da928caf",
       "en_sha256": "b02817da38351712163050068d11305837c3aa3dc0726c361efecd7b7cfa887b",
       "origin": "ai"
@@ -6703,7 +6703,7 @@
       "origin": "ai"
     },
     "dataList[id=SelfChargeAlly].desc": {
-      "pl": "- Moc Końcowa +2\n- Przy każdej utracie wartości zyskuje Licznik Ładowania równy utraconej ilości\n- Traci wartość przy:\n· zakończeniu ataku Umiejętności, która trafiła tę jednostkę (traci 1)\n· zakończeniu ataku (traci 3)\n· końcu tury (traci 5)\n- Maks.: 20\n- Dopóki efekt nie zniknie, HP nie spada poniżej 1",
+      "pl": "- Moc Końcowa +2\n- Przy każdej utracie wartości zyskuje Licznik Ładunku równy utraconej ilości\n- Traci wartość przy:\n· zakończeniu ataku Umiejętności, która trafiła tę jednostkę (traci 1)\n· zakończeniu ataku (traci 3)\n· końcu tury (traci 5)\n- Maks.: 20\n- Dopóki efekt nie zniknie, HP nie spada poniżej 1",
       "kr_sha256": "73174e26d4a3d59cca399e768141c309d230f2a9bdb710d88f3a93a7ab96aee9",
       "en_sha256": "e9ae9fcd9820a733017b849e047b2d7bb3dee2076a66f8fdecdac1fec8b80969",
       "origin": "ai"
@@ -6883,7 +6883,7 @@
       "origin": "ai"
     },
     "dataList[id=ShardOfUmbrella].desc": {
-      "pl": "Na koniec tury zyskuje 5 Rozdarcia za każdą wartość",
+      "pl": "Na koniec tury zyskuje 5 Rozerwania za każdą wartość",
       "kr_sha256": "f928f613ae0ab1e30e44559e649abee25b4c9d0c196269496adccb627c60dea9",
       "en_sha256": "d86bef0071a9e082833e8e95fa033c3ef075fb0b80dc39d4043ee90b1595d447",
       "origin": "ai"
@@ -6895,13 +6895,13 @@
       "origin": "ai"
     },
     "dataList[id=ShardOfUmbrella].summary": {
-      "pl": "Na koniec tury zyskuje 5 Rozdarcia za każdą wartość",
+      "pl": "Na koniec tury zyskuje 5 Rozerwania za każdą wartość",
       "kr_sha256": "f928f613ae0ab1e30e44559e649abee25b4c9d0c196269496adccb627c60dea9",
       "en_sha256": "d86bef0071a9e082833e8e95fa033c3ef075fb0b80dc39d4043ee90b1595d447",
       "origin": "ai"
     },
     "dataList[id=ShareCharge].desc": {
-      "pl": "Łączna suma Liczników Ładowania posiadanych obecnie przez wszystkich sojuszników\n\nPrzy trafieniu Umiejętnością: zadaje +(suma Liczników Ładowania sojuszników / 3)% obrażeń\nWszyscy sojusznicy zyskują 1 Wzrost Poziomu Ataku za każde 100 łącznie zużytych Liczników Ładowania",
+      "pl": "Łączna suma Liczników Ładunku posiadanych obecnie przez wszystkich sojuszników\n\nPrzy trafieniu Umiejętnością: zadaje +(suma Liczników Ładunku sojuszników / 3)% obrażeń\nWszyscy sojusznicy zyskują 1 Wzrost Poziomu Ataku za każde 100 łącznie zużytych Liczników Ładunku",
       "kr_sha256": "acba217b7deccf0debed827f31f523c75216202e718800c9939baa1a8cbedeb9",
       "en_sha256": "1b3ee2d00bb2b9ed015669d7730db4d7e9059023dd68b1830a00328b11feca5c",
       "origin": "ai"
@@ -7099,7 +7099,7 @@
       "origin": "ai"
     },
     "dataList[id=SnakeStance].desc": {
-      "pl": "Maks.: 3\nNa koniec tury zyskuje w następnej turze 3 Oddechu i 2 Liczniki Oddechu\nPrzy użyciu bazowej Umiejętności ataku, jeśli cel ma Rozdarcie, zyskuje 5 Oddechu\nNa koniec tury maleje o 1",
+      "pl": "Maks.: 3\nNa koniec tury zyskuje w następnej turze 3 Oddechu i 2 Liczniki Oddechu\nPrzy użyciu bazowej Umiejętności ataku, jeśli cel ma Rozerwanie, zyskuje 5 Oddechu\nNa koniec tury maleje o 1",
       "kr_sha256": "5e98ac73defcbfebe5586e10a55d949b68d57b2dc1dcc3347427eb4237f6760a",
       "en_sha256": "1ac694c348ee3dd33d5d043770b8fb0738cf21a6e30016e190135fca99e1dae9",
       "origin": "ai"
@@ -7111,7 +7111,7 @@
       "origin": "ai"
     },
     "dataList[id=Snare].desc": {
-      "pl": "- Maks.: 3\n- Na koniec tury zyskuje Moc Rozdarcia równą aktualnej Szybkości (maks. 5), a w następnej turze 1 Spętania\n- Na koniec tury maleje o 1",
+      "pl": "- Maks.: 3\n- Na koniec tury zyskuje Moc Rozerwania równą aktualnej Szybkości (maks. 5), a w następnej turze 1 Spętania\n- Na koniec tury maleje o 1",
       "kr_sha256": "f63d6396d96657476e23fed97b14951c62a32215dd6aeebee204026ae7ebdbeb",
       "en_sha256": "ff1b238736f1156739e234b7778a5f71d5db10c6b9c1849c3265e76e6760147b",
       "origin": "ai"
@@ -7225,7 +7225,7 @@
       "origin": "ai"
     },
     "dataList[id=StigmaWorkshopCelloCaseOne].desc": {
-      "pl": "- Maks.: 30\n- Można zyskać do 20 wartości na turę\n- Przy trafieniu bazową Umiejętnością zyskuje 2 wartości\n- Na koniec tury, przy ponad 20 wartości, zyskuje w następnej turze Podpalenie równe połowie nadwyżki ponad 20 (zaokrąglona w dół)\n· Przy 30 wartości zamiast tego zyskuje 5 Podpalenia i 2 Liczniki Podpalenia",
+      "pl": "- Maks.: 30\n- Można zyskać do 20 wartości na turę\n- Przy trafieniu bazową Umiejętnością zyskuje 2 wartości\n- Na koniec tury, przy ponad 20 wartości, zyskuje w następnej turze Oparzenie równe połowie nadwyżki ponad 20 (zaokrąglona w dół)\n· Przy 30 wartości zamiast tego zyskuje 5 Oparzenia i 2 Liczniki Oparzenia",
       "kr_sha256": "24104c2ea7aa8b3cd3b362e6a5e1ab32b35400f15dfb76c99f6db35acda27d14",
       "en_sha256": "161d76c15c9eef465a3fc4b49bc3a9d5456a9e66648568883f3849d085cc27dc",
       "origin": "ai"
@@ -7243,13 +7243,13 @@
       "origin": "ai"
     },
     "dataList[id=StigmaWorkshopCelloCaseOne].summary": {
-      "pl": "Zyskuje wartości przy trafieniu\nW zależności od wartości zyskuje Podpalenie w następnej turze",
+      "pl": "Zyskuje wartości przy trafieniu\nW zależności od wartości zyskuje Oparzenie w następnej turze",
       "kr_sha256": "43bb09a71d04fc537fdc03e02a18885aefd3132f5e6bb3837e7955dd319a0da7",
       "en_sha256": "7f7860be84aa871ba480cbbf72e300850f55c2fa9305548af2b7eb195b056979",
       "origin": "ai"
     },
     "dataList[id=StigmaWorkshopCelloCaseThree].desc": {
-      "pl": "- Maks.: 30\n- Można zyskać do 20 wartości na turę\n- Przy trafieniu bazową Umiejętnością zyskuje 2 wartości\n- Na koniec tury, przy ponad 20 wartości, zyskuje w następnej turze Podpalenie równe połowie nadwyżki ponad 20 (zaokrąglona w dół)\n· Przy 30 wartości zamiast tego zyskuje 5 Podpalenia i 2 Liczniki Podpalenia",
+      "pl": "- Maks.: 30\n- Można zyskać do 20 wartości na turę\n- Przy trafieniu bazową Umiejętnością zyskuje 2 wartości\n- Na koniec tury, przy ponad 20 wartości, zyskuje w następnej turze Oparzenie równe połowie nadwyżki ponad 20 (zaokrąglona w dół)\n· Przy 30 wartości zamiast tego zyskuje 5 Oparzenia i 2 Liczniki Oparzenia",
       "kr_sha256": "24104c2ea7aa8b3cd3b362e6a5e1ab32b35400f15dfb76c99f6db35acda27d14",
       "en_sha256": "161d76c15c9eef465a3fc4b49bc3a9d5456a9e66648568883f3849d085cc27dc",
       "origin": "ai"
@@ -7267,13 +7267,13 @@
       "origin": "ai"
     },
     "dataList[id=StigmaWorkshopCelloCaseThree].summary": {
-      "pl": "Zyskuje wartości przy trafieniu\nW zależności od wartości zyskuje Podpalenie w następnej turze",
+      "pl": "Zyskuje wartości przy trafieniu\nW zależności od wartości zyskuje Oparzenie w następnej turze",
       "kr_sha256": "43bb09a71d04fc537fdc03e02a18885aefd3132f5e6bb3837e7955dd319a0da7",
       "en_sha256": "7f7860be84aa871ba480cbbf72e300850f55c2fa9305548af2b7eb195b056979",
       "origin": "ai"
     },
     "dataList[id=StigmaWorkshopCelloCaseTwo].desc": {
-      "pl": "- Maks.: 30\n- Można zyskać do 20 wartości na turę\n- Przy trafieniu bazową Umiejętnością zyskuje 2 wartości\n- Na koniec tury, przy ponad 20 wartości, zyskuje w następnej turze Podpalenie równe połowie nadwyżki ponad 20 (zaokrąglona w dół)\n· Przy 30 wartości zamiast tego zyskuje 5 Podpalenia i 2 Liczniki Podpalenia",
+      "pl": "- Maks.: 30\n- Można zyskać do 20 wartości na turę\n- Przy trafieniu bazową Umiejętnością zyskuje 2 wartości\n- Na koniec tury, przy ponad 20 wartości, zyskuje w następnej turze Oparzenie równe połowie nadwyżki ponad 20 (zaokrąglona w dół)\n· Przy 30 wartości zamiast tego zyskuje 5 Oparzenia i 2 Liczniki Oparzenia",
       "kr_sha256": "24104c2ea7aa8b3cd3b362e6a5e1ab32b35400f15dfb76c99f6db35acda27d14",
       "en_sha256": "161d76c15c9eef465a3fc4b49bc3a9d5456a9e66648568883f3849d085cc27dc",
       "origin": "ai"
@@ -7291,13 +7291,13 @@
       "origin": "ai"
     },
     "dataList[id=StigmaWorkshopCelloCaseTwo].summary": {
-      "pl": "Zyskuje wartości przy trafieniu\nW zależności od wartości zyskuje Podpalenie w następnej turze",
+      "pl": "Zyskuje wartości przy trafieniu\nW zależności od wartości zyskuje Oparzenie w następnej turze",
       "kr_sha256": "43bb09a71d04fc537fdc03e02a18885aefd3132f5e6bb3837e7955dd319a0da7",
       "en_sha256": "7f7860be84aa871ba480cbbf72e300850f55c2fa9305548af2b7eb195b056979",
       "origin": "ai"
     },
     "dataList[id=StigmaWorkshopHandStep1].desc": {
-      "pl": "- Maks.: 30\n- Można zyskać do 20 wartości na turę\n- Na początku tury zyskuje 1 Podpalenia za każde 5 wartości, następnie 1 Licznik Podpalenia za każde 10 wartości\n- Przy trafieniu bazową Umiejętnością ataku zyskuje (1 + Moc Podpalenia celu / 3) wartości (maks. 3)\n- Przy 10 lub więcej wartości bazowe Umiejętności nadają wrogom o 1 więcej Mocy Podpalenia\n- Przy 20 lub więcej wartości bazowe Umiejętności nadają wrogom o 1 więcej Liczników Podpalenia",
+      "pl": "- Maks.: 30\n- Można zyskać do 20 wartości na turę\n- Na początku tury zyskuje 1 Oparzenia za każde 5 wartości, następnie 1 Licznik Oparzenia za każde 10 wartości\n- Przy trafieniu bazową Umiejętnością ataku zyskuje (1 + Moc Oparzenia celu / 3) wartości (maks. 3)\n- Przy 10 lub więcej wartości bazowe Umiejętności nadają wrogom o 1 więcej Mocy Oparzenia\n- Przy 20 lub więcej wartości bazowe Umiejętności nadają wrogom o 1 więcej Liczników Oparzenia",
       "kr_sha256": "869bf895d2cee9a29a1b02b84df7891a164f6c409b29631da66f38c3cc527edc",
       "en_sha256": "8ba4be00db9556d22edc918f92ea9ca39dc6d0645b47636e9fb8b10cb42efeba",
       "origin": "ai"
@@ -7315,13 +7315,13 @@
       "origin": "ai"
     },
     "dataList[id=StigmaWorkshopHandStep1].summary": {
-      "pl": "Zyskuje wartości przy trafieniu\nPo spełnieniu warunków nadaje więcej Mocy i Liczników Podpalenia",
+      "pl": "Zyskuje wartości przy trafieniu\nPo spełnieniu warunków nadaje więcej Mocy i Liczników Oparzenia",
       "kr_sha256": "0e6c6817f250555283672e901c0b54387daf7f212cb7280ba7788f0bc127b1c7",
       "en_sha256": "8722961e0cafdad9cbb9425e87bdf244ac202c74227bff985e5e315682fd5834",
       "origin": "ai"
     },
     "dataList[id=StigmaWorkshopHandStep2].desc": {
-      "pl": "- Maks.: 30\n- Można zyskać do 20 wartości na turę\n- Na początku tury zyskuje 1 Podpalenia za każde 5 wartości, następnie 1 Licznik Podpalenia za każde 10 wartości\n- Przy trafieniu bazową Umiejętnością ataku zyskuje (1 + Moc Podpalenia celu / 3) wartości (maks. 3)\n- Przy 10 lub więcej wartości bazowe Umiejętności nadają wrogom o 1 więcej Mocy Podpalenia\n- Przy 20 lub więcej wartości bazowe Umiejętności nadają wrogom o 1 więcej Liczników Podpalenia",
+      "pl": "- Maks.: 30\n- Można zyskać do 20 wartości na turę\n- Na początku tury zyskuje 1 Oparzenia za każde 5 wartości, następnie 1 Licznik Oparzenia za każde 10 wartości\n- Przy trafieniu bazową Umiejętnością ataku zyskuje (1 + Moc Oparzenia celu / 3) wartości (maks. 3)\n- Przy 10 lub więcej wartości bazowe Umiejętności nadają wrogom o 1 więcej Mocy Oparzenia\n- Przy 20 lub więcej wartości bazowe Umiejętności nadają wrogom o 1 więcej Liczników Oparzenia",
       "kr_sha256": "869bf895d2cee9a29a1b02b84df7891a164f6c409b29631da66f38c3cc527edc",
       "en_sha256": "8ba4be00db9556d22edc918f92ea9ca39dc6d0645b47636e9fb8b10cb42efeba",
       "origin": "ai"
@@ -7339,13 +7339,13 @@
       "origin": "ai"
     },
     "dataList[id=StigmaWorkshopHandStep2].summary": {
-      "pl": "Zyskuje wartości przy trafieniu\nPo spełnieniu warunków nadaje więcej Mocy i Liczników Podpalenia",
+      "pl": "Zyskuje wartości przy trafieniu\nPo spełnieniu warunków nadaje więcej Mocy i Liczników Oparzenia",
       "kr_sha256": "0e6c6817f250555283672e901c0b54387daf7f212cb7280ba7788f0bc127b1c7",
       "en_sha256": "8722961e0cafdad9cbb9425e87bdf244ac202c74227bff985e5e315682fd5834",
       "origin": "ai"
     },
     "dataList[id=StigmaWorkshopHandStep3].desc": {
-      "pl": "- Maks.: 30\n- Można zyskać do 20 wartości na turę\n- Na początku tury zyskuje 1 Podpalenia za każde 5 wartości, następnie 1 Licznik Podpalenia za każde 10 wartości\n- Przy trafieniu bazową Umiejętnością ataku zyskuje (1 + Moc Podpalenia celu / 3) wartości (maks. 3)\n- Przy 10 lub więcej wartości bazowe Umiejętności nadają wrogom o 1 więcej Mocy Podpalenia\n- Przy 20 lub więcej wartości bazowe Umiejętności nadają wrogom o 1 więcej Liczników Podpalenia",
+      "pl": "- Maks.: 30\n- Można zyskać do 20 wartości na turę\n- Na początku tury zyskuje 1 Oparzenia za każde 5 wartości, następnie 1 Licznik Oparzenia za każde 10 wartości\n- Przy trafieniu bazową Umiejętnością ataku zyskuje (1 + Moc Oparzenia celu / 3) wartości (maks. 3)\n- Przy 10 lub więcej wartości bazowe Umiejętności nadają wrogom o 1 więcej Mocy Oparzenia\n- Przy 20 lub więcej wartości bazowe Umiejętności nadają wrogom o 1 więcej Liczników Oparzenia",
       "kr_sha256": "869bf895d2cee9a29a1b02b84df7891a164f6c409b29631da66f38c3cc527edc",
       "en_sha256": "8ba4be00db9556d22edc918f92ea9ca39dc6d0645b47636e9fb8b10cb42efeba",
       "origin": "ai"
@@ -7363,7 +7363,7 @@
       "origin": "ai"
     },
     "dataList[id=StigmaWorkshopHandStep3].summary": {
-      "pl": "Zyskuje wartości przy trafieniu\nPo spełnieniu warunków nadaje więcej Mocy i Liczników Podpalenia",
+      "pl": "Zyskuje wartości przy trafieniu\nPo spełnieniu warunków nadaje więcej Mocy i Liczników Oparzenia",
       "kr_sha256": "0e6c6817f250555283672e901c0b54387daf7f212cb7280ba7788f0bc127b1c7",
       "en_sha256": "8722961e0cafdad9cbb9425e87bdf244ac202c74227bff985e5e315682fd5834",
       "origin": "ai"
@@ -7483,7 +7483,7 @@
       "origin": "ai"
     },
     "dataList[id=Switch_Vibration].desc": {
-      "pl": "Zamienia Wstrząs lub już przekształcony Wstrząs celu w inny rodzaj Wstrząsu.\nMoc i Licznik pozostają bez zmian.",
+      "pl": "Zamienia Drżenie lub już przekształcone Drżenie celu w inny rodzaj Drżenia.\nMoc i Licznik pozostają bez zmian.",
       "kr_sha256": "2207a872985ebbc0982c9a396d6f34f869c2043ce3f0a1fb99c4e1b9334b31f8",
       "en_sha256": "80f3b740b4be9bc13a334098c44c3d7ce79a716835e45274e6447b3cd6d5c79b",
       "origin": "ai"
@@ -7543,7 +7543,7 @@
       "origin": "ai"
     },
     "dataList[id=Talisman].desc": {
-      "pl": "Maks.: 6\n- Przy trafieniu atakiem zużywa 1 Licznika Rozdarcia celu, by nadać (wartość/2) Rozdarcia (przy zużytym Liczniku nadaje co najmniej 1; zaokrąglone w dół)\n- Przy trafieniu zyskuje (wartość/2) Rozdarcia, a wartość maleje o 1 (co najmniej 1; zaokrąglone w dół)\n- Na koniec tury, przy wartości 6 lub wyższej, zużywa wszystkie Talizmany i otrzymuje obrażenia stałe równe wartości",
+      "pl": "Maks.: 6\n- Przy trafieniu atakiem zużywa 1 Licznika Rozerwania celu, by nadać (wartość/2) Rozerwania (przy zużytym Liczniku nadaje co najmniej 1; zaokrąglone w dół)\n- Przy trafieniu zyskuje (wartość/2) Rozerwania, a wartość maleje o 1 (co najmniej 1; zaokrąglone w dół)\n- Na koniec tury, przy wartości 6 lub wyższej, zużywa wszystkie Talizmany i otrzymuje obrażenia stałe równe wartości",
       "kr_sha256": "c837253d9f0aa2540023bc332604bc6aa49dace5b1630baa123c4a4b0f70bd35",
       "en_sha256": "2f9126290beef58ae860c82f2efb93ba9d95d764fc7a15ceaced7dd879fd5dfb",
       "origin": "ai"
@@ -7555,7 +7555,7 @@
       "origin": "ai"
     },
     "dataList[id=Talisman].summary": {
-      "pl": "Przy trafieniu zużywa Licznik Rozdarcia celu, by nadać Rozdarcie; przy trafieniu zyskuje Rozdarcie, a wartość maleje o 1",
+      "pl": "Przy trafieniu zużywa Licznik Rozerwania celu, by nadać Rozerwanie; przy trafieniu zyskuje Rozerwanie, a wartość maleje o 1",
       "kr_sha256": "3853a1daea052f4a99fcc429ce7ae20f46b515f3d96e5034b2b590ee77c0048e",
       "en_sha256": "35f0b70b57c4c818b9f2f7890190e9a09a1d7b2bce84550a6177bb2b80ebc0e1",
       "origin": "ai"
@@ -7753,7 +7753,7 @@
       "origin": "ai"
     },
     "dataList[id=TimeSuspend].desc": {
-      "pl": "- Dopóki efekt jest aktywny, nie otrzymuje obrażeń, lecz je magazynuje\n- Po zakończeniu walki, przy Liczniku równym 1, zadaje (100 + wartość x 15)% zmagazynowanych obrażeń Lenistwem i wywołuje Wybuch Wstrząsu tyle razy, ile wynosi wartość\n- Na koniec tury wartość rośnie o 1, a Licznik maleje o 1\n- Nadanie kolejnego Zawieszenia Czasu jednostce, która je posiada, natychmiast uruchamia efekt obrażeń Lenistwem i Wybuch Wstrząsu, po czym wzmocnienie znika",
+      "pl": "- Dopóki efekt jest aktywny, nie otrzymuje obrażeń, lecz je magazynuje\n- Po zakończeniu walki, przy Liczniku równym 1, zadaje (100 + wartość x 15)% zmagazynowanych obrażeń Lenistwem i wywołuje Wybuch Drżenia tyle razy, ile wynosi wartość\n- Na koniec tury wartość rośnie o 1, a Licznik maleje o 1\n- Nadanie kolejnego Zawieszenia Czasu jednostce, która je posiada, natychmiast uruchamia efekt obrażeń Lenistwem i Wybuch Drżenia, po czym wzmocnienie znika",
       "kr_sha256": "d6ff73104f8263eabe79660ca1f5cba7257e4754e05eddc8ade91b83d97e97e1",
       "en_sha256": "49bc8d27343e652faa3fa84b2365a42d0b1424017159df9269b6009b1b4bc6b1",
       "origin": "ai"
@@ -7843,7 +7843,7 @@
       "origin": "ai"
     },
     "dataList[id=TransformSinclair].desc": {
-      "pl": "Zyskuje następujące efekty zależnie od własnej Mocy Pulsacji:\n- 2 lub więcej: otrzymuje -25% obrażeń od Krwawienia\n- 3 lub więcej: bazowe Umiejętności nadają o 1 więcej Mocy i Liczników Krwawienia\n- 4 lub więcej: Moc Bazowa bazowych Umiejętności +1\n\n- Minimalna i maksymalna Szybkość +1\n- Po otrzymaniu obrażeń, które obniżają HP do 0, HP nie spada poniżej 1 w tej turze (raz na walkę)\n\n- Stosuje następujące efekty u sojuszniczych osobowości Le Rouge (łącznie z tą jednostką):\n· Minimalna i maksymalna Szybkość +1\n· Jeśli Liczników Ładowania jest za mało, by aktywować efekty Umiejętności je zużywających, zużywa 1 Bufetu za każdy brakujący Licznik Ładowania, zyskując 1 Licznik Ładowania",
+      "pl": "Zyskuje następujące efekty zależnie od własnej Mocy Pulsacji:\n- 2 lub więcej: otrzymuje -25% obrażeń od Krwawienia\n- 3 lub więcej: bazowe Umiejętności nadają o 1 więcej Mocy i Liczników Krwawienia\n- 4 lub więcej: Moc Bazowa bazowych Umiejętności +1\n\n- Minimalna i maksymalna Szybkość +1\n- Po otrzymaniu obrażeń, które obniżają HP do 0, HP nie spada poniżej 1 w tej turze (raz na walkę)\n\n- Stosuje następujące efekty u sojuszniczych osobowości Le Rouge (łącznie z tą jednostką):\n· Minimalna i maksymalna Szybkość +1\n· Jeśli Liczników Ładunku jest za mało, by aktywować efekty Umiejętności je zużywających, zużywa 1 Bufetu za każdy brakujący Licznik Ładunku, zyskując 1 Licznik Ładunku",
       "kr_sha256": "790b87a80fb23bca77c112aa0647f375699c48e17740d334bb947f5aed473314",
       "en_sha256": "4d332f6582ff85cc9c870d69581a1134170fb4cc4e8044f3608230a8294ca08e",
       "origin": "ai"
@@ -7885,7 +7885,7 @@
       "origin": "ai"
     },
     "dataList[id=UnstableFeeling].desc": {
-      "pl": "- Przy trafieniu atakiem nadaje 1 Podpalenia\n- Jeśli główny cel ma Podpalenie, Moc Końcowa +1\n- Jeśli na początku walki miała łańcuch Umiejętności obronnej, przy trafieniu nadaje atakującemu Podpalenie na czas tej tury\n- Na koniec tury traci (liczba turów utrzymania przemiany x 5) Poczytalności. (maks. 40)",
+      "pl": "- Przy trafieniu atakiem nadaje 1 Oparzenia\n- Jeśli główny cel ma Oparzenie, Moc Końcowa +1\n- Jeśli na początku walki miała łańcuch Umiejętności obronnej, przy trafieniu nadaje atakującemu Oparzenie na czas tej tury\n- Na koniec tury traci (liczba turów utrzymania przemiany x 5) Poczytalności. (maks. 40)",
       "kr_sha256": "66026f1e1784cc70d2b6f41de302b8a7cde3f57db890907762bd42efce866d43",
       "en_sha256": "ebdbadeb4006b6a8f43f91a086c41fbd0ed8dc2589bd2d7d12bc9682af48b990",
       "origin": "ai"
@@ -7933,127 +7933,127 @@
       "origin": "ai"
     },
     "dataList[id=VibrationAssimilation].desc": {
-      "pl": "Podczas Starcia przeciwnik ma -1 Mocy Starcia za każde 5 Wstrząsu, które posiada",
+      "pl": "Podczas Starcia przeciwnik ma -1 Mocy Starcia za każde 5 Drżenia, które posiada",
       "kr_sha256": "0878118eb716b0287f2883e20da0385cdaf7a70e178fe28156bb44470090c149",
       "en_sha256": "eb587b4eb44dd70aec85decfcaa4cb51462f893dcb2898c61358c92b5c6e1cf6",
       "origin": "ai"
     },
     "dataList[id=VibrationAssimilation].name": {
-      "pl": "Synchronizacja Wstrząsu",
+      "pl": "Synchronizacja Drżenia",
       "kr_sha256": "d9d1595c7180815b3805e2ab257a0fd3255b68215af1e210e19bbea14bce55ca",
       "en_sha256": "db6b26aa76ba0a52baec045b0c39410de692313fce3c9162f7ee485f3c9f080a",
       "origin": "ai"
     },
     "dataList[id=VibrationAssimilation].summary": {
-      "pl": "Podczas Starcia przeciwnik ma -1 Mocy Starcia za każde 5 Wstrząsu, które posiada",
+      "pl": "Podczas Starcia przeciwnik ma -1 Mocy Starcia za każde 5 Drżenia, które posiada",
       "kr_sha256": "0878118eb716b0287f2883e20da0385cdaf7a70e178fe28156bb44470090c149",
       "en_sha256": "eb587b4eb44dd70aec85decfcaa4cb51462f893dcb2898c61358c92b5c6e1cf6",
       "origin": "ai"
     },
     "dataList[id=VibrationBleeding].desc": {
-      "pl": "- Przy Wybuchu Wstrząsu otrzymuje obrażenia Żądzą równe (suma Mocy Wstrząsu i Mocy Krwawienia / 2) i traci 1 Licznik Krwawienia\n- Przy trafieniu Umiejętnością wyzwalającą Wybuch Wstrząsu podnosi Próg Przełamania o moc efektu\n- Na koniec tury Licznik maleje o 1\n(Reaguje tak samo jak zwykły Wstrząs na efekty zmieniające Moc/Licznik Wstrząsu)",
+      "pl": "- Przy Wybuchu Drżenia otrzymuje obrażenia Żądzą równe (suma Mocy Drżenia i Mocy Krwawienia / 2) i traci 1 Licznik Krwawienia\n- Przy trafieniu Umiejętnością wyzwalającą Wybuch Drżenia podnosi Próg Przełamania o moc efektu\n- Na koniec tury Licznik maleje o 1\n(Reaguje tak samo jak zwykłe Drżenie na efekty zmieniające Moc/Licznik Drżenia)",
       "kr_sha256": "4c57e96c26b9d9141cac6272530ca93083a8388a01468b62d6effafedf34cb92",
       "en_sha256": "ed1ab6263a348bd620149c726faa5a39c5dfe379311c2d98411cd31bd6b35ef8",
       "origin": "ai"
     },
     "dataList[id=VibrationBleeding].name": {
-      "pl": "Wstrząs - Krwotok",
+      "pl": "Drżenie - Krwotok",
       "kr_sha256": "00a064d73e5ab940d2b93a5818b4f25ccb064625871d414a719a7c2ed1098f5b",
       "en_sha256": "565b7527a1991fcf33c2a819dd5f826d5e3f2ca06532379375af21b7aaa308cf",
       "origin": "ai"
     },
     "dataList[id=VibrationChainPersonality].desc": {
-      "pl": "- Moc Starcia maleje o 1 za każde 10 Mocy Wstrząsu (maks. 3)\n- Przy trafieniu Umiejętnością wyzwalającą Wybuch Wstrząsu podnosi Próg Przełamania o moc efektu\n- Na koniec tury Licznik maleje o 1\n- (Reaguje tak samo jak zwykły Wstrząs na efekty zmieniające Moc/Licznik Wstrząsu)",
+      "pl": "- Moc Starcia maleje o 1 za każde 10 Mocy Drżenia (maks. 3)\n- Przy trafieniu Umiejętnością wyzwalającą Wybuch Drżenia podnosi Próg Przełamania o moc efektu\n- Na koniec tury Licznik maleje o 1\n- (Reaguje tak samo jak zwykłe Drżenie na efekty zmieniające Moc/Licznik Drżenia)",
       "kr_sha256": "e0f593aef8b06ad88983bf639bb78e578ee2f3b61157921e3221713b498a74c6",
       "en_sha256": "a221df257d9b21a6cfcc5fe31c7e6f85b5f62dee529a247268d2457f5abaa26b",
       "origin": "ai"
     },
     "dataList[id=VibrationChainPersonality].name": {
-      "pl": "Wstrząs - Łańcuch",
+      "pl": "Drżenie - Łańcuch",
       "kr_sha256": "9a87c3e0184be2b5a467f4bca5582f2e952e715c9689a83c29ba74b30995ad26",
       "en_sha256": "a9f02cd5bbb5d130cbc8d28e49dad668a8389605eb470667a72e4d040cef8aaa",
       "origin": "ai"
     },
     "dataList[id=VibrationCollapse].desc": {
-      "pl": "Poziom Obrony maleje o 1 za każde 4 Mocy Wstrząsu\nPrzy trafieniu Umiejętnością wyzwalającą Wybuch Wstrząsu podnosi Próg Przełamania o moc efektu\nNa koniec tury Licznik maleje o 1\n(Reaguje tak samo jak zwykły Wstrząs na efekty zmieniające Moc/Licznik Wstrząsu)",
+      "pl": "Poziom Obrony maleje o 1 za każde 4 Mocy Drżenia\nPrzy trafieniu Umiejętnością wyzwalającą Wybuch Drżenia podnosi Próg Przełamania o moc efektu\nNa koniec tury Licznik maleje o 1\n(Reaguje tak samo jak zwykłe Drżenie na efekty zmieniające Moc/Licznik Drżenia)",
       "kr_sha256": "529282598133397ae81d19bf48a164665bcb2d4ad4f473b649046377d8d84205",
       "en_sha256": "d87d1923ae465c690aea7e2083448a086c587d285a06dd86322750abaa3702c9",
       "origin": "ai"
     },
     "dataList[id=VibrationCollapse].name": {
-      "pl": "Wstrząs - Rozpad",
+      "pl": "Drżenie - Rozpad",
       "kr_sha256": "39bd34712cd6b18327da47b685419215c7235169ef5ede2b47b47b6708eb3e66",
       "en_sha256": "df5c6dedf7437225876919cc74dfc03f2786ab2e5a0207e63790474d28d7869d",
       "origin": "ai"
     },
     "dataList[id=VibrationContinue].desc": {
-      "pl": "- Przy trafieniu Umiejętnościami lub monetami wyzwalającymi Wybuch Wstrząsu: szansa równa (Moc Wstrząsu)% na dodatkowy Wybuch Wstrząsu. (maks. 50%)\n- Przy trafieniu Umiejętnościami lub monetami wyzwalającymi Wybuch Wstrząsu: szansa równa (Licznik Wstrząsu)% na dodatkowy Wybuch Wstrząsu. (maks. 50%)\n- Przy trafieniu Umiejętnością wyzwalającą Wybuch Wstrząsu podnosi Próg Przełamania o moc efektu\n- Na koniec tury Licznik maleje o 1\n(Reaguje tak samo jak zwykły Wstrząs na efekty zmieniające Moc/Licznik Wstrząsu)",
+      "pl": "- Przy trafieniu Umiejętnościami lub monetami wyzwalającymi Wybuch Drżenia: szansa równa (Moc Drżenia)% na dodatkowy Wybuch Drżenia. (maks. 50%)\n- Przy trafieniu Umiejętnościami lub monetami wyzwalającymi Wybuch Drżenia: szansa równa (Licznik Drżenia)% na dodatkowy Wybuch Drżenia. (maks. 50%)\n- Przy trafieniu Umiejętnością wyzwalającą Wybuch Drżenia podnosi Próg Przełamania o moc efektu\n- Na koniec tury Licznik maleje o 1\n(Reaguje tak samo jak zwykłe Drżenie na efekty zmieniające Moc/Licznik Drżenia)",
       "kr_sha256": "1a1cbecdcc569b5718dd01629db7e80263c1822044e6875f3a190f274bfec8dd",
       "en_sha256": "68e2dfa0b0a93a931338edf11e3664ba81879f39c4d6bff5a823670b4016e6ca",
       "origin": "ai"
     },
     "dataList[id=VibrationContinue].name": {
-      "pl": "Wstrząs - Wieczność",
+      "pl": "Drżenie - Wieczność",
       "kr_sha256": "7d4573c27f35f32ca5ec408796ce4190e42803fb9389d6bc54fc1fd3d6a17146",
       "en_sha256": "52fbb5181796fa565a32aa17a0bdd17268fca26e7bf337ba0dba9c1f3374e65e",
       "origin": "ai"
     },
     "dataList[id=VibrationCrack].desc": {
-      "pl": "- W stanie przełamania, przy sumie Mocy i Licznika Wstrząsu wynoszącej 20 lub więcej, Podnosi Poziom Przełamania o 1\n- Nie może przekroczyć maksymalnego Poziomu Przełamania tym efektem\n\nPrzy trafieniu Umiejętnością wyzwalającą Wybuch Wstrząsu podnosi Próg Przełamania o moc efektu\nNa koniec tury Licznik maleje o 1\n(Reaguje tak samo jak zwykły Wstrząs na efekty zmieniające Moc/Licznik Wstrząsu)",
+      "pl": "- W stanie przełamania, przy sumie Mocy i Licznika Drżenia wynoszącej 20 lub więcej, Podnosi Poziom Przełamania o 1\n- Nie może przekroczyć maksymalnego Poziomu Przełamania tym efektem\n\nPrzy trafieniu Umiejętnością wyzwalającą Wybuch Drżenia podnosi Próg Przełamania o moc efektu\nNa koniec tury Licznik maleje o 1\n(Reaguje tak samo jak zwykłe Drżenie na efekty zmieniające Moc/Licznik Drżenia)",
       "kr_sha256": "6fcc21711eff328e1db454ecfd9b035bf99bc7210f0e1be4d5d3b9b647f0a219",
       "en_sha256": "90f33600d5096f748f83f95e125087c7567283c30a5316e5a454b168429cd8c1",
       "origin": "ai"
     },
     "dataList[id=VibrationCrack].name": {
-      "pl": "Wstrząs - Pęknięcie",
+      "pl": "Drżenie - Pęknięcie",
       "kr_sha256": "0f5803e3dd1a13a965229a158d8f9c714336d0d3a855a25c6799227f45fc0229",
       "en_sha256": "d43de3d678184af605539df5234b940ac2df94253216c5f207d8a06cc2e9e8e2",
       "origin": "ai"
     },
     "dataList[id=VibrationEcho].desc": {
-      "pl": "- Przy Wybuchu Wstrząsu otrzymuje obrażenia Lenistwem równe Mocy Wstrząsu.\n- Przy trafieniu Umiejętnością wyzwalającą Wybuch Wstrząsu podnosi Próg Przełamania o moc efektu.\n- Na koniec tury Licznik maleje o 1.\n(Reaguje tak samo jak zwykły Wstrząs na efekty zmieniające Moc/Licznik Wstrząsu)",
+      "pl": "- Przy Wybuchu Drżenia otrzymuje obrażenia Lenistwem równe Mocy Drżenia.\n- Przy trafieniu Umiejętnością wyzwalającą Wybuch Drżenia podnosi Próg Przełamania o moc efektu.\n- Na koniec tury Licznik maleje o 1.\n(Reaguje tak samo jak zwykłe Drżenie na efekty zmieniające Moc/Licznik Drżenia)",
       "kr_sha256": "2b9a31f4e03194c886698305b8347f0df38bd8ad360ee702b77dddacc96af714",
       "en_sha256": "0aea3b58bc29837e7a289668fd1083fae512d0422388e2e203ae77217d449608",
       "origin": "ai"
     },
     "dataList[id=VibrationEcho].name": {
-      "pl": "Wstrząs - Rezonans",
+      "pl": "Drżenie - Rezonans",
       "kr_sha256": "6025c26b1cafdfcedec4489b214dc993e2ca52c5d7979bbf616035afcb4192ac",
       "en_sha256": "5a4db5cb14ba12026ad6d9081f35120f173c9b0161831cb3738aa0415262a621",
       "origin": "ai"
     },
     "dataList[id=VibrationExplosion].desc": {
-      "pl": "Podnosi Próg Przełamania celu o Moc Wstrząsu celu",
+      "pl": "Podnosi Próg Przełamania celu o Moc Drżenia celu",
       "kr_sha256": "3385ecdeb7115bfacdec01ce2898f0fcb1f58fd8d005da0ecdf645f6a502df20",
       "en_sha256": "ed7b2ce7c172db72da9be8a2e06cc05a2dcd659af3fa6bbb857246d0c0aafba3",
       "origin": "ai"
     },
     "dataList[id=VibrationExplosion].name": {
-      "pl": "Wybuch Wstrząsu",
+      "pl": "Wybuch Drżenia",
       "kr_sha256": "4996b40ea1c0ef64f4e8663bf08b27ebdf8dc98c46ff19dcd40038b52c7e2186",
       "en_sha256": "5474eb2e5bf47cf17278efd8af879735f3ad834e935588c23148539400023900",
       "origin": "ai"
     },
     "dataList[id=VibrationSpring].desc": {
-      "pl": "- Maksymalna Szybkość +2\n- Nadając Moc lub Licznik Wstrząsu efektami własnych Umiejętności lub monet, zużywa 1 Licznika Wstrząsu, by nadać o 1 więcej\n- Przy trafieniu Umiejętnością wyzwalającą Wybuch Wstrząsu podnosi Próg Przełamania o moc efektu\n- Na koniec tury Licznik maleje o 1\n- (Reaguje tak samo jak zwykły Wstrząs na efekty zmieniające Moc/Licznik Wstrząsu)",
+      "pl": "- Maksymalna Szybkość +2\n- Nadając Moc lub Licznik Drżenia efektami własnych Umiejętności lub monet, zużywa 1 Licznika Drżenia, by nadać o 1 więcej\n- Przy trafieniu Umiejętnością wyzwalającą Wybuch Drżenia podnosi Próg Przełamania o moc efektu\n- Na koniec tury Licznik maleje o 1\n- (Reaguje tak samo jak zwykłe Drżenie na efekty zmieniające Moc/Licznik Drżenia)",
       "kr_sha256": "68615e368f894f9acb8c8576b61c939c61b210ba2377dbe1cde333d002bd46c4",
       "en_sha256": "8578480ec81d14660e531051630d4224b5b22df6fb5faf3349720b9210dac958",
       "origin": "ai"
     },
     "dataList[id=VibrationSpring].name": {
-      "pl": "Wstrząs - Nakręcanie",
+      "pl": "Drżenie - Nakręcanie",
       "kr_sha256": "72c15899ef01a598f87aae23746fe56cf155b9ab4675037965fd91b109ead928",
       "en_sha256": "57bace7732e910300fd9127537777cb18d56c3ae8a2ddb77432ce440d2dc24ea",
       "origin": "ai"
     },
     "dataList[id=Vibration].desc": {
-      "pl": "Przy trafieniu Umiejętnością wywołującą Wybuch Wstrząsu podnosi Próg Przełamania o Moc efektu\nNa koniec tury Licznik maleje o 1",
+      "pl": "Przy trafieniu Umiejętnością wywołującą Wybuch Drżenia podnosi Próg Przełamania o Moc efektu\nNa koniec tury Licznik maleje o 1",
       "kr_sha256": "77b203ab7e9dca36b58925f4053a3f6fcec11690e13d353fb6bd93f532736dee",
       "en_sha256": "1a82af5bd311b8719d95b07dde33766b727cc3ec97617196c5fa6ec906f5639c",
       "origin": "ai"
     },
     "dataList[id=Vibration].name": {
-      "pl": "Wstrząs",
+      "pl": "Drżenie",
       "kr_sha256": "8b4519476f7d39b6e3aaa6029c2e06dd7d35b17040ccca042f3c224a3f34464e",
       "en_sha256": "12b9e407bcba8980b6146c295ae39a3718b8b618ed7445ba1ccab22071c1cd04",
       "origin": "ai"
@@ -8161,7 +8161,7 @@
       "origin": "ai"
     },
     "dataList[id=WOverCharge].desc": {
-      "pl": "- Maks.: 1\n- Nie może podejmować działań\n- Otrzymywane obrażenia maleją o 10 + (Moc Ładowania x 5)% (maks. 25%)\n- Na początku tury zyskuje Bariery Ładunku równe Mocy Ładowania (maks. 5)\n- Na koniec tury zyskuje w następnej turze 10 Liczników Ładowania i 2 Wzrosty Mocy Ataku, po czym efekt znika\n- Skrajnie lewy slot zyskuje Wartości Prowokacji równe Mocy Ładowania (maks. 5)\n- Przy trafieniu zyskuje w następnej turze 1 Licznik Ładowania i 1 Obciążenia (do 5 razy na turę)\n- W stanie Paniki lub Korozji E.G.O na początku tury albo po przełamaniu efekt znika",
+      "pl": "- Maks.: 1\n- Nie może podejmować działań\n- Otrzymywane obrażenia maleją o 10 + (Moc Ładunku x 5)% (maks. 25%)\n- Na początku tury zyskuje Bariery Ładunku równe Mocy Ładunku (maks. 5)\n- Na koniec tury zyskuje w następnej turze 10 Liczników Ładunku i 2 Wzrosty Mocy Ataku, po czym efekt znika\n- Skrajnie lewy slot zyskuje Wartości Prowokacji równe Mocy Ładunku (maks. 5)\n- Przy trafieniu zyskuje w następnej turze 1 Licznik Ładunku i 1 Obciążenia (do 5 razy na turę)\n- W stanie Paniki lub Korozji E.G.O na początku tury albo po przełamaniu efekt znika",
       "kr_sha256": "5ce55810d24c6fdb067cda4af6bb44495e1d18f4e6d84b481d9e0a93d816dd97",
       "en_sha256": "19bbbc27e400fd81e61bc9a8458dd2ea2ec58342856bfdc2fad7380189d2b666",
       "origin": "ai"
@@ -8173,7 +8173,7 @@
       "origin": "ai"
     },
     "dataList[id=WOverCharge].summary": {
-      "pl": "Nie może działać. Mniej otrzymywanych obrażeń. Prowokacja i Bariera Ładunku. Liczniki Ładowania w następnej turze. Przy trafieniu: Obciążenie i Liczniki Ładowania",
+      "pl": "Nie może działać. Mniej otrzymywanych obrażeń. Prowokacja i Bariera Ładunku. Liczniki Ładunku w następnej turze. Przy trafieniu: Obciążenie i Liczniki Ładunku",
       "kr_sha256": "d1f523c92c6cc7fd51f08afcc7755c0e3ae4ffad517d32916a89e621a58996bb",
       "en_sha256": "37fa4bdabfd55b7eeba991b348247484107ad39fd007f1a90afa73ee65c6769b",
       "origin": "ai"
@@ -8311,7 +8311,7 @@
       "origin": "ai"
     },
     "dataList[id=WedgeMarkGreen].desc": {
-      "pl": "- Maks.: 8\n- Przy wystarczającej wartości wzmacnia określoną Umiejętność Rozwiązującego Biura Klin Don Quixote\n- Na koniec tury zyskuje 1 Licznik Wstrząsu\n- Na początku tury znika, jeśli na polu nie ma wrogich jednostek Biura Klin",
+      "pl": "- Maks.: 8\n- Przy wystarczającej wartości wzmacnia określoną Umiejętność Rozwiązującego Biura Klin Don Quixote\n- Na koniec tury zyskuje 1 Licznik Drżenia\n- Na początku tury znika, jeśli na polu nie ma wrogich jednostek Biura Klin",
       "kr_sha256": "3ac66d8927353a4b96d095b7743717d1d7d49df68c54737c0ab7a5de2930dae6",
       "en_sha256": "0d01b75b39dab8f46058f4be7d5b8126343940d37f4e5c16e4dc6bb13e38c95a",
       "origin": "ai"
@@ -8323,7 +8323,7 @@
       "origin": "ai"
     },
     "dataList[id=WedgeMarkYellow].desc": {
-      "pl": "- Maks.: 8\n- Przy wystarczającej wartości wzmacnia określoną Umiejętność Rozwiązującego Biura Klin Sinclaira\n- Na koniec tury zyskuje 1 Licznik Wstrząsu\n- Na początku tury znika, jeśli na polu nie ma wrogich jednostek Biura Klin",
+      "pl": "- Maks.: 8\n- Przy wystarczającej wartości wzmacnia określoną Umiejętność Rozwiązującego Biura Klin Sinclaira\n- Na koniec tury zyskuje 1 Licznik Drżenia\n- Na początku tury znika, jeśli na polu nie ma wrogich jednostek Biura Klin",
       "kr_sha256": "f5522e335e308f9b41968857b9ad5d0fde730dadbc12863dc217b571de63a6bf",
       "en_sha256": "a67df9ace9e5dcc6942de9750801885712eb85fc60bdf17a4ceec5136631d06b",
       "origin": "ai"
@@ -8437,7 +8437,7 @@
       "origin": "ai"
     },
     "dataList[id=YesdragonSelf].desc": {
-      "pl": "Maks.: 20\n- Na koniec tury lub przy trafieniu wartość rośnie o 1\n- Za każde 5 wartości: Poziom Ataku +1\n- Po śmierci nosiciela tego wzmocnienia zadaje wszystkim wrogom obrażenia Obżarstwem równe wartości i nadaje 5 Rozdarcia\n- Znika po śmierci, Odwrócie lub na koniec tury",
+      "pl": "Maks.: 20\n- Na koniec tury lub przy trafieniu wartość rośnie o 1\n- Za każde 5 wartości: Poziom Ataku +1\n- Po śmierci nosiciela tego wzmocnienia zadaje wszystkim wrogom obrażenia Obżarstwem równe wartości i nadaje 5 Rozerwania\n- Znika po śmierci, Odwrócie lub na koniec tury",
       "kr_sha256": "d2f888a78bd29494e7d67348cc3ab982935bcfc6b6f557d132c832527cb88f6e",
       "en_sha256": "78457fd52ad4c60031f4b9e020d249f226e4b0b75eb5d711bd12142e33bd5512",
       "origin": "ai"

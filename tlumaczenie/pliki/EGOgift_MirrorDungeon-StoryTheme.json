@@ -139,7 +139,7 @@
       "origin": "ai"
     },
     "dataList[id=9413].desc": {
-      "pl": "Gdy sojusznik wygra starcie Umiejętnością nakładającą Moc [Laceration], Licznik [Laceration] lub 'Szczególne Krwawienie', nakłada 1~2 [NailPersonality].\n\nTożsamości Fanatyka Korporacji N: na początku tury zyskują 1 Fanatyzmu.",
+      "pl": "Gdy sojusznik wygra starcie Umiejętnością nakładającą Moc [Laceration], Licznik [Laceration] lub 'Szczególne Krwawienie', nakłada 1~2 [NailPersonality].\n\nTożsamości Fanatyka N Corp.: na początku tury zyskują 1 Fanatyzmu.",
       "kr_sha256": "aef383167e2c4ccf3ac785e2252a661c40c167bd1307b32139fe81fa4f38f823",
       "en_sha256": "6e10fe134d199c1758eed4f21f977c8035cf37c7be401138f6a4de390a1080c0",
       "origin": "ai"
@@ -151,7 +151,7 @@
       "origin": "ai"
     },
     "dataList[id=9413].simpleDesc[abilityID=94131].simpleDesc": {
-      "pl": "Fanatyk Korporacji N: na początku tury zyskuje 1 Fanatyzmu.",
+      "pl": "Fanatyk N Corp.: na początku tury zyskuje 1 Fanatyzmu.",
       "kr_sha256": "92f71d38def60955f5bb86234db8a4284b355d4b6b4265a7da7654c7188efc2d",
       "en_sha256": "ffe715c42c4cbb0ca9a6f5dd712e1f181e2a4cb2b126f90327439089cbce640c",
       "origin": "ai"
@@ -211,7 +211,7 @@
       "origin": "ai"
     },
     "dataList[id=9416].desc": {
-      "pl": "Gdy sojusznik wygra starcie Umiejętnością nakładającą Moc [Laceration], Licznik [Laceration] lub 'Szczególne Krwawienie', nakłada 2~3 [NailPersonality].\n\nTożsamości Fanatyka Korporacji N: zadają +25% obrażeń wrogom i zyskują na początku tury 1 Fanatyzmu. Jeżeli Poczytalność tej Tożsamości jest maksymalna lub w poprzedniej turze osiągnięto Rezonans Żądzy 3+, ta Tożsamość dodatkowo zyskuje 3 [AttackDmgUp].\n\nTożsamości Fanatyka Korporacji N: zyskują Moc Końcową +2, Moc Monet Plus +1, Moc Monet Minus -1, a Umiejętności ataku nakładają +1 [NailPersonality].\n\nTożsamości Fanatyka Korporacji N: zadają +50% obrażeń Podstawowymi Umiejętnościami wrogom <Mechaniczny Amalgamat>",
+      "pl": "Gdy sojusznik wygra starcie Umiejętnością nakładającą Moc [Laceration], Licznik [Laceration] lub 'Szczególne Krwawienie', nakłada 2~3 [NailPersonality].\n\nTożsamości Fanatyka N Corp.: zadają +25% obrażeń wrogom i zyskują na początku tury 1 Fanatyzmu. Jeżeli Poczytalność tej Tożsamości jest maksymalna lub w poprzedniej turze osiągnięto Rezonans Żądzy 3+, ta Tożsamość dodatkowo zyskuje 3 [AttackDmgUp].\n\nTożsamości Fanatyka N Corp.: zyskują Moc Końcową +2, Moc Monet Plus +1, Moc Monet Minus -1, a Umiejętności ataku nakładają +1 [NailPersonality].\n\nTożsamości Fanatyka N Corp.: zadają +50% obrażeń Podstawowymi Umiejętnościami wrogom <Mechaniczny Amalgamat>",
       "kr_sha256": "1526f446f031827299e06d074f0346f7c8a91b54f9abc6ae37b6c800267c18af",
       "en_sha256": "bb1286345ee81c409d537a038ed85a1b62adcf4e2dd1ee37529e757f22f16a01",
       "origin": "ai"
@@ -439,7 +439,7 @@
       "origin": "ai"
     },
     "dataList[id=9434].simpleDesc[abilityID=94332].simpleDesc": {
-      "pl": "Moc Wstrząsu przełamanego celu rośnie 2 razy",
+      "pl": "Moc Drżenia przełamanego celu rośnie 2 razy",
       "kr_sha256": "789c4d1e17b450a03d03653c9cb7ba770fe850479bf9bb2d3d3bb7e75718b615",
       "en_sha256": "d1729743bb648b1c03fe4232bfa7b753477f696d9e8a6d6f277ab74e60c33b48",
       "origin": "ai"

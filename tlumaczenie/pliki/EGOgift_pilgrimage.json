@@ -103,7 +103,7 @@
       "origin": "ai"
     },
     "dataList[id=9835].simpleDesc[abilityID=98352].simpleDesc": {
-      "pl": "Jeżeli jednostka ma Uszkodzenie nerwów, zużywa je i zyskuje proporcjonalne Podpalenie",
+      "pl": "Jeżeli jednostka ma Uszkodzenie nerwów, zużywa je i zyskuje proporcjonalne Oparzenie",
       "kr_sha256": "9b2098ff64138e02451fbd59598095f9eaf8c53037545c183c38350dd4daa3fa",
       "en_sha256": "94fbf5e1fa8105486c3f07e5a986099ab5eb89d0b6edd663e346259cc988ecda",
       "origin": "ai"
@@ -205,7 +205,7 @@
       "origin": "ai"
     },
     "dataList[id=9839].desc": {
-      "pl": "Umiejętności o Wadze Ataku 2+ zadają +15% obrażeń.\nUmiejętności nakładające Siłę, Licznik [Vibration] lub Szczególny Wstrząs zadają zamiast tego +(15 + Waga Ataku x 5)% obrażeń (maks. 50%).\n\n[Efekt wyłącznie dla E.G.O Gregor — Nieolśniewająca Chwała]\n- Przebudzenie: za każde ponowne użycie Monety Umiejętności E.G.O zadaje +20% obrażeń (maks. 60%)\n- Korozja: przed atakiem zyskuje 1 [AttackDmgUp] za każde zużyte 10 [MlynarWaiting] (maks. 4)",
+      "pl": "Umiejętności o Wadze Ataku 2+ zadają +15% obrażeń.\nUmiejętności nakładające Siłę, Licznik [Vibration] lub Szczególne Drżenie zadają zamiast tego +(15 + Waga Ataku x 5)% obrażeń (maks. 50%).\n\n[Efekt wyłącznie dla E.G.O Gregor — Nieolśniewająca Chwała]\n- Przebudzenie: za każde ponowne użycie Monety Umiejętności E.G.O zadaje +20% obrażeń (maks. 60%)\n- Korozja: przed atakiem zyskuje 1 [AttackDmgUp] za każde zużyte 10 [MlynarWaiting] (maks. 4)",
       "kr_sha256": "b2f2b6c597e0c4eae3866504c020f703aef11361d02cf1e137328846bcb129d9",
       "en_sha256": "f746c1150d7bcc8196ef9b57182fb5f68c8b669cdb7a9d14ae89a6a45c193c37",
       "origin": "ai"
@@ -217,7 +217,7 @@
       "origin": "ai"
     },
     "dataList[id=9839].simpleDesc[abilityID=98391].simpleDesc": {
-      "pl": "Umiejętności nakładające Wstrząs o Wadze Ataku 2+ zadają więcej obrażeń",
+      "pl": "Umiejętności nakładające Drżenie o Wadze Ataku 2+ zadają więcej obrażeń",
       "kr_sha256": "94c632bd2f8838e91ed3b63f10c53062faf7e9c121cb6c11d27e45454f36389f",
       "en_sha256": "9561c1caff536349a0d51dd4c4edc39d1f691999ebc9cfe1d6314fc0e4e24be2",
       "origin": "ai"

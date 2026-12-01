@@ -12,16 +12,16 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Wystąpienia w tej części: ×13 w 3 spotkaniach (poz. 60) · też jako wsparcie.*
 
-| Parametr          | Wartość                                                                |
-| ----------------- | ---------------------------------------------------------------------- |
-| Poziom            | —                                                                      |
-| HP                | 52 (+1,79 za poziom)                                                   |
-| Szybkość          | 2–5                                                                    |
-| Sloty akcji       | start: 1/2/2/2 · maks. 2                                               |
-| Progi przełamania | 50% / 0%                                                               |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                         |
-| Typ paniki        | Ramię Cienia                                                           |
-| Odporności        | Cięcie ×1,25; Obuch ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                    |
+| ----------------- | -------------------------------------------------------------------------- |
+| Poziom            | —                                                                          |
+| HP                | 52 (+1,79 za poziom)                                                       |
+| Szybkość          | 2–5                                                                        |
+| Sloty akcji       | start: 1/2/2/2 · maks. 2                                                   |
+| Progi przełamania | 50% / 0%                                                                   |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                             |
+| Typ paniki        | Ramię Cienia                                                               |
+| Odporności        | Cięcie ×1,25; Uderzenie ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Moc Starcia -1; otrzymywane obrażenia -10%
 **Efekt Paniki:** Moc Starcia -2; otrzymywane obrażenia -20%
@@ -30,21 +30,21 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 ##### Umiejętność: Wydłużająca się dłoń (×3)
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          4 |         +7 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Gniew  | Przebicie |          4 |         +7 |      1 |    1 |
 
 ##### Umiejętność: Ramię przebijającego węża (×2)
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Kłucie |          4 |         +4 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Przebicie |          4 |         +4 |      2 |    1 |
 
 ##### Umiejętność: Ukryte pchnięcie węża
 
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Kłucie |          4 |        +13 |      1 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Przebicie |          4 |        +13 |      1 |    1 |
 
 ##### Umiejętność: Wyczekiwanie okazji
 
@@ -62,16 +62,16 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Wystąpienia w tej części: ×13 w 3 spotkaniach (poz. 60) · też jako wsparcie.*
 
-| Parametr          | Wartość                                                                |
-| ----------------- | ---------------------------------------------------------------------- |
-| Poziom            | —                                                                      |
-| HP                | 52 (+1,79 za poziom)                                                   |
-| Szybkość          | 2–5                                                                    |
-| Sloty akcji       | start: 1/2/2/2 · maks. 2                                               |
-| Progi przełamania | 50% / 0%                                                               |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                         |
-| Typ paniki        | Ramię Cienia                                                           |
-| Odporności        | Cięcie ×1,25; Obuch ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                    |
+| ----------------- | -------------------------------------------------------------------------- |
+| Poziom            | —                                                                          |
+| HP                | 52 (+1,79 za poziom)                                                       |
+| Szybkość          | 2–5                                                                        |
+| Sloty akcji       | start: 1/2/2/2 · maks. 2                                                   |
+| Progi przełamania | 50% / 0%                                                                   |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                             |
+| Typ paniki        | Ramię Cienia                                                               |
+| Odporności        | Cięcie ×1,25; Uderzenie ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Moc Starcia -1; otrzymywane obrażenia -10%
 **Efekt Paniki:** Moc Starcia -2; otrzymywane obrażenia -20%
@@ -80,21 +80,21 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 ##### Umiejętność: Wydłużające się ramię (×3)
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          4 |         +7 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Gniew  | Przebicie |          4 |         +7 |      1 |    1 |
 
 ##### Umiejętność: Ramię kąsającego węża (×2)
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Kłucie |          4 |         +4 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Przebicie |          4 |         +4 |      2 |    1 |
 
 ##### Umiejętność: Cieniste pchnięcie węża
 
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Kłucie |          4 |         +5 |      2 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Przebicie |          4 |         +5 |      2 |    1 |
 
 ##### Umiejętność: Szukanie okazji
 
@@ -112,16 +112,16 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Wystąpienia w tej części: ×9 w 3 spotkaniach (poz. 60) · też jako wsparcie.*
 
-| Parametr          | Wartość                                                               |
-| ----------------- | --------------------------------------------------------------------- |
-| Poziom            | —                                                                     |
-| HP                | 76 (+2,63 za poziom)                                                  |
-| Szybkość          | 3–5                                                                   |
-| Sloty akcji       | start: 1/2/3/3 · maks. 3                                              |
-| Progi przełamania | 50% / 0%                                                              |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                        |
-| Typ paniki        | Ramię Cienia                                                          |
-| Odporności        | Cięcie ×1,25; Obuch ×0,5; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                   |
+| ----------------- | ------------------------------------------------------------------------- |
+| Poziom            | —                                                                         |
+| HP                | 76 (+2,63 za poziom)                                                      |
+| Szybkość          | 3–5                                                                       |
+| Sloty akcji       | start: 1/2/3/3 · maks. 3                                                  |
+| Progi przełamania | 50% / 0%                                                                  |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                            |
+| Typ paniki        | Ramię Cienia                                                              |
+| Odporności        | Cięcie ×1,25; Uderzenie ×0,5; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Moc Starcia -1; otrzymywane obrażenia -10%
 **Efekt Paniki:** Moc Starcia -2; otrzymywane obrażenia -20%
@@ -130,21 +130,21 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 ##### Umiejętność: Zmutowane wydłużające się ramię (×3)
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          4 |         +8 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Gniew  | Przebicie |          4 |         +8 |      1 |    1 |
 
 ##### Umiejętność: Wydłużające się wężowe ramię (×2)
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Kłucie |          4 |         +3 |      3 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Przebicie |          4 |         +3 |      3 |    1 |
 
 ##### Umiejętność: Wężowa włócznia
 
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Kłucie |          4 |        +16 |      1 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Przebicie |          4 |        +16 |      1 |    1 |
 
 ##### Umiejętność: Czyhanie na okazję
 
@@ -154,7 +154,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Pasywki:**
 
-- **Widzę słaby punkt** — przy ataku [Ostrzał Bez Celowania], atakując tego samego celu, zadaje +20% obrażeń i nakłada o 1 więcej Siły albo Licznika [Rozdarcie]
+- **Widzę słaby punkt** — przy ataku [Ostrzał Bez Celowania], atakując tego samego celu, zadaje +20% obrażeń i nakłada o 1 więcej Siły albo Licznika [Rozerwanie]
 - **Widzę okazję** — w ciągu tury, jeżeli jednostka zredukowała Licznik [Obrzęd Śmierci【Jad】] celu do 0, zyskuje 1 [Wzrost Obrażeń Przebicia] w następnej turze (maks. 2)
 - **Śmiertelny wężowy jad** — jeżeli cel ma [Obrzęd Śmierci【Jad】], zadaje +5% obrażeń za każde [Wężowe Ramię] jednostki (maks. 15%)
 - **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
@@ -191,13 +191,13 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 ##### Tułów
 
-| Parametr          | Wartość                                                               |
-| ----------------- | --------------------------------------------------------------------- |
-| Poziom            | —                                                                     |
-| HP                | 816 (+28,14 za poziom)                                                |
-| Szybkość          | 2–3                                                                   |
-| Progi przełamania | 40%                                                                   |
-| Odporności        | Cięcie ×1,25; Obuch ×0,5; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                   |
+| ----------------- | ------------------------------------------------------------------------- |
+| Poziom            | —                                                                         |
+| HP                | 816 (+28,14 za poziom)                                                    |
+| Szybkość          | 2–3                                                                       |
+| Progi przełamania | 40%                                                                       |
+| Odporności        | Cięcie ×1,25; Uderzenie ×0,5; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -227,21 +227,21 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 ##### Umiejętność: Plugawe węże… Zmiażdżę was…
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |         12 |         −2 |      4 |    3 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Uderzenie |         12 |         −2 |      4 |    3 |
 
 ##### Umiejętność: Rącza szarża przez szyki
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |         10 |         −4 |      2 |    5 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Uderzenie |         10 |         −4 |      2 |    5 |
 
 ##### Umiejętność: Tędy nie przejdziesz…!
 
-| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Obuch |         12 |         −2 |      4 |    1 |
+| Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Uderzenie |         12 |         −2 |      4 |    1 |
 
 ##### Umiejętność: Szalony rumak rozdziera pustkę
 
@@ -252,13 +252,13 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 **Pasywki:**
 
 - **Były Heishou - Przodownik Gałęzi Wu** — Początek walki: SP tej jednostki zostaje ustalone na -15, zyskuje 3 [Kroczący【Wu】] i 1 [Szalone Kwitnienie]
-otrzymuje o 50% mniej obrażeń od [Podpalenie], [Krwawienie], [Wstrząs], [Rozdarcie] i [Zatonięcie] (zaokrąglane w dół)
+otrzymuje o 50% mniej obrażeń od [Oparzenie], [Krwawienie], [Drżenie], [Rozerwanie] i [Zatonięcie] (zaokrąglane w dół)
 
-przy trafieniu rozbitym [Moneta Niezniszczalna]em nie uruchamia efektu [Rozdarcie] celu (nie zużywa też jego Licznika)
+przy trafieniu rozbitym [Moneta Niezniszczalna]em nie uruchamia efektu [Rozerwanie] celu (nie zużywa też jego Licznika)
 
 zadaje +50% obrażeń Przełamanym wrogom
-- **Stratuję… i zmiażdżę na miazgę** — jeżeli jednostka ma [Kroczący【Wu】], nakłada 1 [Wstrząs Mózgu] na główny cel za każdym razem, gdy uruchamia na nim [Wybuch Wstrząsu]
-- **Dusza ulatuje w biały dzień** — jeżeli jednostka ma [Kroczący【Wu】], zyskuje 1 [Odrzut] przy trafieniu Umiejętnością uruchamiającą [Wybuch Wstrząsu] na celach bez [Wstrząs] (nie zyskuje [Odrzut], jeżeli Licznik osiągnął maksimum)
+- **Stratuję… i zmiażdżę na miazgę** — jeżeli jednostka ma [Kroczący【Wu】], nakłada 1 [Wstrząs Mózgu] na główny cel za każdym razem, gdy uruchamia na nim [Wybuch Drżenia]
+- **Dusza ulatuje w biały dzień** — jeżeli jednostka ma [Kroczący【Wu】], zyskuje 1 [Odrzut] przy trafieniu Umiejętnością uruchamiającą [Wybuch Drżenia] na celach bez [Drżenie] (nie zyskuje [Odrzut], jeżeli Licznik osiągnął maksimum)
 
 na koniec tury, jeżeli Licznik [Odrzut] jednostki osiągnął maksimum, zużywa go cały, a następnie traci 1 [Kroczący【Wu】] w następnej turze
 - **Nie zostawię ani jednej plugawej łuski…** — na Początku tury zyskuje 1 [Wzrost Poziomu Ataku] za każde 2 Szybkości tej jednostki (maks. 2)
@@ -292,13 +292,13 @@ przy Szybkości 5+ dodatkowo zyskuje 1 [Wzrost Obrażeń Cięcia] i 1 [Wzrost Ob
 
 ##### Tułów
 
-| Parametr          | Wartość                                                               |
-| ----------------- | --------------------------------------------------------------------- |
-| Poziom            | —                                                                     |
-| HP                | 200 (+14,5 za poziom)                                                 |
-| Szybkość          | 3–5                                                                   |
-| Progi przełamania | 60% / 0%                                                              |
-| Odporności        | Cięcie ×1,25; Obuch ×0,5; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                   |
+| ----------------- | ------------------------------------------------------------------------- |
+| Poziom            | —                                                                         |
+| HP                | 200 (+14,5 za poziom)                                                     |
+| Szybkość          | 3–5                                                                       |
+| Progi przełamania | 60% / 0%                                                                  |
+| Odporności        | Cięcie ×1,25; Uderzenie ×0,5; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -383,13 +383,13 @@ Szybkość w następnej turze jest ustalona na 10
 
 ##### Tułów
 
-| Parametr          | Wartość                                                               |
-| ----------------- | --------------------------------------------------------------------- |
-| Poziom            | —                                                                     |
-| HP                | 810 (+31,44 za poziom)                                                |
-| Szybkość          | 1–4                                                                   |
-| Progi przełamania | 60% / 20% / 0%                                                        |
-| Odporności        | Cięcie ×1,25; Obuch ×0,5; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                   |
+| ----------------- | ------------------------------------------------------------------------- |
+| Poziom            | —                                                                         |
+| HP                | 810 (+31,44 za poziom)                                                    |
+| Szybkość          | 1–4                                                                       |
+| Progi przełamania | 60% / 20% / 0%                                                            |
+| Odporności        | Cięcie ×1,25; Uderzenie ×0,5; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -480,33 +480,33 @@ Szybkość w następnej turze jest ustalona na 10
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                |
-| ----------------- | ---------------------------------------------------------------------- |
-| Poziom            | —                                                                      |
-| HP                | 52 (+1,79 za poziom)                                                   |
-| Szybkość          | 2–5                                                                    |
-| Progi przełamania | 50% / 0%                                                               |
-| Odporności        | Cięcie ×1,25; Obuch ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                    |
+| ----------------- | -------------------------------------------------------------------------- |
+| Poziom            | —                                                                          |
+| HP                | 52 (+1,79 za poziom)                                                       |
+| Szybkość          | 2–5                                                                        |
+| Progi przełamania | 50% / 0%                                                                   |
+| Odporności        | Cięcie ×1,25; Uderzenie ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
 ##### Umiejętność: Wydłużająca się dłoń
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          4 |         +7 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Gniew  | Przebicie |          4 |         +7 |      1 |    1 |
 
 ##### Umiejętność: Ramię przebijającego węża
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Kłucie |          4 |         +4 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Przebicie |          4 |         +4 |      2 |    1 |
 
 ##### Umiejętność: Ukryte pchnięcie węża
 
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Kłucie |          4 |        +13 |      1 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Przebicie |          4 |        +13 |      1 |    1 |
 
 ##### Umiejętność: Wyczekiwanie okazji
 
@@ -540,33 +540,33 @@ Szybkość w następnej turze jest ustalona na 10
 
 ##### Tułów
 
-| Parametr          | Wartość                                                               |
-| ----------------- | --------------------------------------------------------------------- |
-| Poziom            | —                                                                     |
-| HP                | 52 (+1,79 za poziom)                                                  |
-| Szybkość          | 2–5                                                                   |
-| Progi przełamania | 50% / 0%                                                              |
-| Odporności        | Cięcie ×1,25; Obuch ×0,5; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                   |
+| ----------------- | ------------------------------------------------------------------------- |
+| Poziom            | —                                                                         |
+| HP                | 52 (+1,79 za poziom)                                                      |
+| Szybkość          | 2–5                                                                       |
+| Progi przełamania | 50% / 0%                                                                  |
+| Odporności        | Cięcie ×1,25; Uderzenie ×0,5; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
 ##### Umiejętność: Wydłużające się ramię
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          4 |         +7 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Gniew  | Przebicie |          4 |         +7 |      1 |    1 |
 
 ##### Umiejętność: Ramię kąsającego węża
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Kłucie |          4 |         +4 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Przebicie |          4 |         +4 |      2 |    1 |
 
 ##### Umiejętność: Cieniste pchnięcie węża
 
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Kłucie |          4 |         +5 |      2 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Przebicie |          4 |         +5 |      2 |    1 |
 
 ##### Umiejętność: Szukanie okazji
 
@@ -600,33 +600,33 @@ Szybkość w następnej turze jest ustalona na 10
 
 ##### Tułów
 
-| Parametr          | Wartość                                                               |
-| ----------------- | --------------------------------------------------------------------- |
-| Poziom            | —                                                                     |
-| HP                | 76 (+2,63 za poziom)                                                  |
-| Szybkość          | 3–5                                                                   |
-| Progi przełamania | 50% / 0%                                                              |
-| Odporności        | Cięcie ×1,25; Obuch ×0,5; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                   |
+| ----------------- | ------------------------------------------------------------------------- |
+| Poziom            | —                                                                         |
+| HP                | 76 (+2,63 za poziom)                                                      |
+| Szybkość          | 3–5                                                                       |
+| Progi przełamania | 50% / 0%                                                                  |
+| Odporności        | Cięcie ×1,25; Uderzenie ×0,5; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
 ##### Umiejętność: Zmutowane wydłużające się ramię
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          4 |         +8 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Gniew  | Przebicie |          4 |         +8 |      1 |    1 |
 
 ##### Umiejętność: Wydłużające się wężowe ramię
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Kłucie |          4 |         +3 |      3 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Przebicie |          4 |         +3 |      3 |    1 |
 
 ##### Umiejętność: Wężowa włócznia
 
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Kłucie |          4 |        +16 |      1 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Przebicie |          4 |        +16 |      1 |    1 |
 
 ##### Umiejętność: Czyhanie na okazję
 

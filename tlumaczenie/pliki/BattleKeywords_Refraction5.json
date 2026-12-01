@@ -25,7 +25,7 @@
       "origin": "ai"
     },
     "dataList[id=MRR501].desc": {
-      "pl": "+1 do Mocy Podpalenia, Krwawienia, Wstrząsu, Rozdarcia i Zatonięcia nadawanej wrogom przez Umiejętności i efekty monet",
+      "pl": "+1 do Mocy Oparzenia, Krwawienia, Drżenia, Rozerwania i Zatonięcia nadawanej wrogom przez Umiejętności i efekty monet",
       "kr_sha256": "93ada601523f33e2a047e362f32c8747c6fe0839d4759855e5c4c077539fe0e9",
       "en_sha256": "0a1e32372c2b6443289046c5727ad6008e4b000b82cd83b4138a0b2918041b38",
       "origin": "ai"
@@ -37,7 +37,7 @@
       "origin": "ai"
     },
     "dataList[id=MRR502].desc": {
-      "pl": "+1 do Licznika Oddechu i Ładowania zyskiwanych przez sojuszników dzięki Umiejętnościom i efektom monet",
+      "pl": "+1 do Licznika Oddechu i Ładunku zyskiwanych przez sojuszników dzięki Umiejętnościom i efektom monet",
       "kr_sha256": "9df66972816caec8c0fb8e3f92401bad24e20b861d10df85c03fb594fedd0857",
       "en_sha256": "53b6eb62e9769e1ff8a7c8b2c66f376d73452ddfa6a660923d851c4c44393280",
       "origin": "ai"
@@ -67,7 +67,7 @@
       "origin": "ai"
     },
     "dataList[id=MRR505].desc": {
-      "pl": "Przy trafieniu Umiejętnością zużywającą 8+ Licznika Ładowania: +0.1 do Odporności celu na Zazdrość na czas tej walki (raz na Umiejętność na jednego wroga; maks. wzrost: 0.3)\nUmiejętności zyskujące lub zużywające Licznik Ładowania zadają +(10 + zyskana/zużyta wartość x 2)% obrażeń (maks. 50%)",
+      "pl": "Przy trafieniu Umiejętnością zużywającą 8+ Licznika Ładunku: +0.1 do Odporności celu na Zazdrość na czas tej walki (raz na Umiejętność na jednego wroga; maks. wzrost: 0.3)\nUmiejętności zyskujące lub zużywające Licznik Ładunku zadają +(10 + zyskana/zużyta wartość x 2)% obrażeń (maks. 50%)",
       "kr_sha256": "a72eb84d96bd6d6e6e90739b727947a5811d426d51b21a1131b52e840dc2f3c6",
       "en_sha256": "2e57d58872908241788431a59a44a34edb1eea0bb8d20ad9e86373c675d1a464",
       "origin": "ai"
@@ -79,7 +79,7 @@
       "origin": "ai"
     },
     "dataList[id=MRR506].desc": {
-      "pl": "Na koniec tury zadaje wszystkim częściom wrogów obrażenia Gniewu równe Mocy Podpalenia, maleje Licznik Podpalenia o 1, wywołuje Wybuch Wstrząsu i maleje Licznik Wstrząsu o 1 (wywoływane tylko przy Liczniku 2+)",
+      "pl": "Na koniec tury zadaje wszystkim częściom wrogów obrażenia Gniewu równe Mocy Oparzenia, maleje Licznik Oparzenia o 1, wywołuje Wybuch Drżenia i maleje Licznik Drżenia o 1 (wywoływane tylko przy Liczniku 2+)",
       "kr_sha256": "b798a899b2d3a262226ea02095dae390be081f67dca71cc5a373cf759b7d7819",
       "en_sha256": "55ed6f2f323f6e2ef1b1dbd34049d9377d0247dd6d7d756e27c3f3da33d41e12",
       "origin": "ai"
@@ -91,13 +91,13 @@
       "origin": "ai"
     },
     "dataList[id=MRR507].desc": {
-      "pl": "Umiejętności, które nadają Moc Rozdarcia lub Licznik Rozdarcia, zyskują Moc Końcową +2",
+      "pl": "Umiejętności, które nadają Moc Rozerwania lub Licznik Rozerwania, zyskują Moc Końcową +2",
       "kr_sha256": "47f4e156b1ff0aa3d3ce47ed5c5aef859602db651c62b0113a90ac771f57f172",
       "en_sha256": "1bd94d26023012f29db4a0242f9b630716f1e53ea227948a8e8db07238b53540",
       "origin": "ai"
     },
     "dataList[id=MRR507].name": {
-      "pl": "Załamane Rozdarcie",
+      "pl": "Załamane Rozerwanie",
       "kr_sha256": "3c19435f7f4a235ce6e209fee35388444aaa82eebb1ee1e945eed99b02f6e286",
       "en_sha256": "1018b79dc3578c3939c252c15f636e3bce593d5043e72d2666ddc3779c4d34ef",
       "origin": "ai"

@@ -36,7 +36,7 @@
       "origin": "ai"
     },
     "dataList[id=2080511].levelList[level=3].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttackHead] Zyskuje +4 Licznika Ładowania",
+      "pl": "[OnSucceedAttackHead] Zyskuje +4 Licznika Ładunku",
       "kr_sha256": "d63ecff1758ca1c028fea1bf57f54b5b2684f687507d87dcfd01e6ceafbcb9c2",
       "en_sha256": "e87cce68fcb676cc3fc69ec3926c198597ed4efcf9af4395124f143ee96a8c99",
       "origin": "ai"

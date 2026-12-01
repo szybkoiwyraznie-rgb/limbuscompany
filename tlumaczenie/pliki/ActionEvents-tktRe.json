@@ -19,7 +19,7 @@
       "origin": "ai"
     },
     "dataList[id=10814].options[#0].messageDesc": {
-      "pl": "Test z Przewagą Żądzy i Lenistwa — podarunek E.G.O Drgania.",
+      "pl": "Test z ułatwieniem (Żądza · Lenistwo): otrzymujesz E.G.O Gift (Drżenie)",
       "kr_sha256": "c7b3ebe4c4dac048750fb7ac274ba645f1b0f941f15a2257802081aa38b292f5",
       "en_sha256": "5380968348e42d4eca2e851642a6e93ffafb6a043948442f7dc922145a9f9fd9",
       "origin": "ai"
@@ -67,7 +67,7 @@
       "origin": "ai"
     },
     "dataList[id=10815].options[#1].messageDesc": {
-      "pl": "Rozpoczyna Spotkanie bojowe. Zwycięstwo daje podarunek E.G.O bez atrybutu.",
+      "pl": "Rozpoczyna się walka. Po zwycięstwie otrzymujesz E.G.O Gift (uniwersalny)",
       "kr_sha256": "d99fb24f5ed92e5e00f7f47b79c9dd40b42010fa1625ced1eb0f9f775205eaf9",
       "en_sha256": "7614a728034bf047864380bc65347f42f4d9ca95acaeb3cc36da2aadd3c9dd43",
       "origin": "ai"
@@ -85,7 +85,7 @@
       "origin": "ai"
     },
     "dataList[id=10815].options[#2].messageDesc": {
-      "pl": "Rozpoczyna Spotkanie bojowe. Zwycięstwo daje podarunek E.G.O bez atrybutu.",
+      "pl": "Rozpoczyna się walka. Po zwycięstwie otrzymujesz E.G.O Gift (uniwersalny)",
       "kr_sha256": "d99fb24f5ed92e5e00f7f47b79c9dd40b42010fa1625ced1eb0f9f775205eaf9",
       "en_sha256": "7614a728034bf047864380bc65347f42f4d9ca95acaeb3cc36da2aadd3c9dd43",
       "origin": "ai"
@@ -109,7 +109,7 @@
       "origin": "ai"
     },
     "dataList[id=10816].options[#0].messageDesc": {
-      "pl": "Test z Przewagą Żądzy, Lenistwa i Ochłoty — podarunek E.G.O Drgania.",
+      "pl": "Test z ułatwieniem (Żądza · Lenistwo · Obżarstwo): otrzymujesz E.G.O Gift (Drżenie)",
       "kr_sha256": "0602f28b9f09c47f4f60c457c22a031f2d4151e6bf008a86d1f03685395f4ef1",
       "en_sha256": "3ec23a3cc894a9e4e14c6d3670db37722f954521b7b8b4672b35481ece21480d",
       "origin": "ai"

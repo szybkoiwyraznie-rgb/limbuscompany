@@ -1,133 +1,133 @@
 {
   "entries": {
     "dataList[id=mission_ui_condition_tags_201001001].content": {
-      "pl": "Ukończ Lochy Lustra na piętrze {1} lub wyższym, mając co najmniej {0} Darów E.G.O",
+      "pl": "Ukończ Lochy Lustra na piętrze {1} lub wyższym, mając co najmniej {0} E.G.O Gift",
       "kr_sha256": "87c7d268c99cf0451aa89308e82c5d875814438beb8374a029603d469e88871c",
       "en_sha256": "2a35b9282c6cd7a99fc508a15435c0aa19a976edd3be54c0b4195b4e27c5d7a1",
       "origin": "ai"
     },
     "dataList[id=mission_ui_condition_tags_201001002].content": {
-      "pl": "Ukończ Lochy Lustra na piętrze {1} lub wyższym, mając co najmniej {0} Darów E.G.O Podpalenia",
+      "pl": "Ukończ Lochy Lustra na piętrze {1} lub wyższym, mając co najmniej {0} E.G.O Gift (Oparzenie)",
       "kr_sha256": "32d34bda53b9b7398f4f42c3ed26f94b082b4e78f0afce289061101e3ac01d98",
       "en_sha256": "0459da66700769a1358299738fd73ceb9849be23da13df1e9e3dd94c9ae59e45",
       "origin": "ai"
     },
     "dataList[id=mission_ui_condition_tags_201001003].content": {
-      "pl": "Ukończ Lochy Lustra na piętrze {1} lub wyższym, mając co najmniej {0} Darów E.G.O Krwawienia",
+      "pl": "Ukończ Lochy Lustra na piętrze {1} lub wyższym, mając co najmniej {0} E.G.O Gift (Krwawienie)",
       "kr_sha256": "3786ec3405290cb7fdee0f2631820e08d2fff0c06051a65313e07bb6715eb4f2",
       "en_sha256": "b7460e6c0a6aefc1911bc264d63abda574893478d93ca776f0eb042d2ce0c9eb",
       "origin": "ai"
     },
     "dataList[id=mission_ui_condition_tags_201001004].content": {
-      "pl": "Ukończ Lochy Lustra na piętrze {1} lub wyższym, mając co najmniej {0} Darów E.G.O Wstrząsu",
+      "pl": "Ukończ Lochy Lustra na piętrze {1} lub wyższym, mając co najmniej {0} E.G.O Gift (Drżenie)",
       "kr_sha256": "a4f9677ba5b56e8ac1c35707dfb8addc2a496cc790697b237f9e41e9c1de19f8",
       "en_sha256": "63efde6359ac24f66cf14c83c40896e87e45aa3a1011b27db20a4ff98e080a90",
       "origin": "ai"
     },
     "dataList[id=mission_ui_condition_tags_201001005].content": {
-      "pl": "Ukończ Lochy Lustra na piętrze {1} lub wyższym, mając co najmniej {0} Darów E.G.O Rozdarcia",
+      "pl": "Ukończ Lochy Lustra na piętrze {1} lub wyższym, mając co najmniej {0} E.G.O Gift (Rozerwanie)",
       "kr_sha256": "806eda34ab615acd644cdfad0c0b4bd6dc25d3ec7e530b23c94146ddfc25e576",
       "en_sha256": "b1f57c2c1762a8a892f0533cc6702ab7a8dfde2177d357e8969abcc7561666ab",
       "origin": "ai"
     },
     "dataList[id=mission_ui_condition_tags_201001006].content": {
-      "pl": "Ukończ Lochy Lustra na piętrze {1} lub wyższym, mając co najmniej {0} Darów E.G.O Zatonięcia",
+      "pl": "Ukończ Lochy Lustra na piętrze {1} lub wyższym, mając co najmniej {0} E.G.O Gift (Zatonięcie)",
       "kr_sha256": "fcab548fd6e31a735511e4ac7690d41d783261dd5c435fef87fbe072e6b47afd",
       "en_sha256": "7c9bf172cac2520d68742621ea33598061769a1c07470a148e27b9ca5e242bcc",
       "origin": "ai"
     },
     "dataList[id=mission_ui_condition_tags_201001007].content": {
-      "pl": "Ukończ Lochy Lustra na piętrze {1} lub wyższym, mając co najmniej {0} Darów E.G.O Oddechu",
+      "pl": "Ukończ Lochy Lustra na piętrze {1} lub wyższym, mając co najmniej {0} E.G.O Gift (Oddech)",
       "kr_sha256": "82fd5ba20d8b53125993ee30c45d99d81d5662ddfb32ac4725ba92afc8ed01b6",
       "en_sha256": "80aa309281197eeeee802442077a77b6911309a92ca5bfda1116e2311a6abdf8",
       "origin": "ai"
     },
     "dataList[id=mission_ui_condition_tags_201001008].content": {
-      "pl": "Ukończ Lochy Lustra na piętrze {1} lub wyższym, mając co najmniej {0} Darów E.G.O Ładowania",
+      "pl": "Ukończ Lochy Lustra na piętrze {1} lub wyższym, mając co najmniej {0} E.G.O Gift (Ładunek)",
       "kr_sha256": "75e003f1726895f31c34c85d1b43ab7192a66c34da3a490fa7f0dfdb545b50cd",
       "en_sha256": "94dc92b0dac44323e779f494a13371b44beb13e79d031d3a08f2cf4cdb536f2b",
       "origin": "ai"
     },
     "dataList[id=mission_ui_condition_tags_201001009].content": {
-      "pl": "Ukończ Lochy Lustra na piętrze {1} lub wyższym, mając co najmniej {0} Darów E.G.O Cięcia",
+      "pl": "Ukończ Lochy Lustra na piętrze {1} lub wyższym, mając co najmniej {0} E.G.O Gift (Cięcie)",
       "kr_sha256": "215970b6d7ced4820b5737780b60a6a685bbc70431c66b0f8912e28293f9aacc",
       "en_sha256": "81ca387d18a0e317eb95ed37a6a0554510ffd58e79e8efa97ff6cc81553142a6",
       "origin": "ai"
     },
     "dataList[id=mission_ui_condition_tags_201001010].content": {
-      "pl": "Ukończ Lochy Lustra na piętrze {1} lub wyższym, mając co najmniej {0} Darów E.G.O Przebicia",
+      "pl": "Ukończ Lochy Lustra na piętrze {1} lub wyższym, mając co najmniej {0} E.G.O Gift (Przebicie)",
       "kr_sha256": "66c36fa2dc173c8d6a2ae03cc01b682c04ba41d6a269eb97b310d41f45029151",
       "en_sha256": "04ffbeb3d4b4f511baa8be4fa70a6e37c85add51c59cb05cf015857499137d7d",
       "origin": "ai"
     },
     "dataList[id=mission_ui_condition_tags_201001011].content": {
-      "pl": "Ukończ Lochy Lustra na piętrze {1} lub wyższym, mając co najmniej {0} Darów E.G.O Uderzenia",
+      "pl": "Ukończ Lochy Lustra na piętrze {1} lub wyższym, mając co najmniej {0} E.G.O Gift (Uderzenie)",
       "kr_sha256": "4997438e0ce938cde01b01a5d73166b2d40a7d2cc15fb27ffb37bef27742414a",
       "en_sha256": "a216c565c8e905cd9716b9b7ed8f7b91fa6ce53aafcb86a611ca77e792e9b91c",
       "origin": "ai"
     },
     "dataList[id=mission_ui_condition_tags_201001012].content": {
-      "pl": "Ukończ Lochy Lustra na piętrze {2} lub wyższym, mając co najmniej {1} Darów E.G.O {0}. stopnia",
+      "pl": "Ukończ Lochy Lustra na piętrze {2} lub wyższym, mając co najmniej {1} E.G.O Gift {0}. stopnia",
       "kr_sha256": "6e438d7f866a5233545f71573f4439e76dde4c1f0d6de7567d443ff6fb123fd6",
       "en_sha256": "bb2b091d293984cbcd9be980c9bddfaeb25333af31191b623b909f23ac69cc5b",
       "origin": "ai"
     },
     "dataList[id=mission_ui_condition_tags_201001013].content": {
-      "pl": "Ukończ Lochy Lustra na piętrze {1} lub wyższym, mając Dar E.G.O {0}. stopnia",
+      "pl": "Ukończ Lochy Lustra na piętrze {1} lub wyższym, mając E.G.O Gift {0}. stopnia",
       "kr_sha256": "737d625cb7feed6bef1c0e9e5c7a6721372e6c84b78ada8db3640f22100ddfce",
       "en_sha256": "424bb65eed8b92ae4e2743259d44ea3f1c2e1952afcb4d435763471c853de348",
       "origin": "ai"
     },
     "dataList[id=mission_ui_condition_tags_201001014].content": {
-      "pl": "Ukończ Lochy Lustra na piętrze {2} lub wyższym, mając co najmniej {1} Darów E.G.O {0}. stopnia z receptur Syntezy",
+      "pl": "Ukończ Lochy Lustra na piętrze {2} lub wyższym, mając co najmniej {1} E.G.O Gift {0}. stopnia z receptur Syntezy",
       "kr_sha256": "1c6e571c526d98094add0590a8eadecd9d9a27f347a2d497a7c9b00018ca85ca",
       "en_sha256": "ec3f4bec2fd1588fff770f3471c1f20fe639ce0ffffbf7959a41423a6fb9f5ac",
       "origin": "ai"
     },
     "dataList[id=mission_ui_condition_tags_201001015].content": {
-      "pl": "Odblokuj {0} Darów E.G.O Podpalenia w Kompendium Darów E.G.O",
+      "pl": "Odblokuj {0} E.G.O Gift (Oparzenie) w Kompendium E.G.O Gift",
       "kr_sha256": "f37a81323a2b82ba4f6bf61a5702d8e05b75b783d5fc579ef577df27bfdffc2c",
       "en_sha256": "1a0915fc2da2695c53e79525f1bd853dcc6e61460564e3f616a1e3ba09197e7e",
       "origin": "ai"
     },
     "dataList[id=mission_ui_condition_tags_201001016].content": {
-      "pl": "Odblokuj {0} Darów E.G.O Krwawienia w Kompendium Darów E.G.O",
+      "pl": "Odblokuj {0} E.G.O Gift (Krwawienie) w Kompendium E.G.O Gift",
       "kr_sha256": "a605de6bc4dd0fb159d4a5513665af3b1439b27f0be46b6698025939bc8cfa8c",
       "en_sha256": "ce452ba3eab0956e20e06c3ee3da141a61379e0588dd1133b6cecb843feb81b4",
       "origin": "ai"
     },
     "dataList[id=mission_ui_condition_tags_201001017].content": {
-      "pl": "Odblokuj {0} Darów E.G.O Wstrząsu w Kompendium Darów E.G.O",
+      "pl": "Odblokuj {0} E.G.O Gift (Drżenie) w Kompendium E.G.O Gift",
       "kr_sha256": "a6882c6cd41008a44c97da601ccb45b2439699449730e719580645097b662a7a",
       "en_sha256": "6df4afe2a82d84aa5fa4e233a76481800d1def926830dbf41f8bf7f5a2d9bdb4",
       "origin": "ai"
     },
     "dataList[id=mission_ui_condition_tags_201001018].content": {
-      "pl": "Odblokuj {0} Darów E.G.O Rozdarcia w Kompendium Darów E.G.O",
+      "pl": "Odblokuj {0} E.G.O Gift (Rozerwanie) w Kompendium E.G.O Gift",
       "kr_sha256": "53e6bba001abee39e8d68f7240eb56a3b6c30e1a745d892ad33971a59a35db9d",
       "en_sha256": "6c2b6d828e9ba62a1501c989a020d8d9296591d832af8b381ee93149e8c19435",
       "origin": "ai"
     },
     "dataList[id=mission_ui_condition_tags_201001019].content": {
-      "pl": "Odblokuj {0} Darów E.G.O Zatonięcia w Kompendium Darów E.G.O",
+      "pl": "Odblokuj {0} E.G.O Gift (Zatonięcie) w Kompendium E.G.O Gift",
       "kr_sha256": "a7ac3a0db2b1afc87671aec5fc30565e99cd66f361668b3e85a2d69039b7a030",
       "en_sha256": "75c4bbc920bd568058300cf2106d0cd9be6f1f8b73810b84b5c8fd4325a269c3",
       "origin": "ai"
     },
     "dataList[id=mission_ui_condition_tags_201001020].content": {
-      "pl": "Odblokuj {0} Darów E.G.O Oddechu w Kompendium Darów E.G.O",
+      "pl": "Odblokuj {0} E.G.O Gift (Oddech) w Kompendium E.G.O Gift",
       "kr_sha256": "52d95c517db70501165ba1dfbdc3edc6ee59dae902f107e9bad67068ecf7662c",
       "en_sha256": "91988732c0cdf180f40830dc05ce1624c9d48c56fbd1dc520382995daf1e7e0c",
       "origin": "ai"
     },
     "dataList[id=mission_ui_condition_tags_201001021].content": {
-      "pl": "Odblokuj {0} Darów E.G.O Ładowania w Kompendium Darów E.G.O",
+      "pl": "Odblokuj {0} E.G.O Gift (Ładunek) w Kompendium E.G.O Gift",
       "kr_sha256": "74b60e5aa0244dde35cfccf2e354afd6133b6fdd030d0f91054b1aea346458d9",
       "en_sha256": "04e3668f08fd61f263f84921e0216603ddc3950dc9d3ee702b76524573787004",
       "origin": "ai"
     },
     "dataList[id=mission_ui_condition_tags_201001022].content": {
-      "pl": "Odblokuj {0} Darów E.G.O w Kompendium Darów E.G.O",
+      "pl": "Odblokuj {0} E.G.O Gift w Kompendium E.G.O Gift",
       "kr_sha256": "ad03cb25e25ab09900850118605cb09a097f077f6baf049d52c17a05a9010177",
       "en_sha256": "a262ab58b176c37f1b10b00025024e5381cda464ac66eecb8f6cb4aad4e6ea0e",
       "origin": "ai"
@@ -163,7 +163,7 @@
       "origin": "ai"
     },
     "dataList[id=mission_ui_condition_tags_201003001].content": {
-      "pl": "Ukończ Lochy Lustra na piętrze {1} lub wyższym, mając w składzie co najmniej {0} Tożsamości słowa kluczowego Podpalenia w momencie ukończenia (nieosiągalne przy składzie wypożyczonym)",
+      "pl": "Ukończ Lochy Lustra na piętrze {1} lub wyższym, mając w składzie co najmniej {0} Tożsamości słowa kluczowego Oparzenia w momencie ukończenia (nieosiągalne przy składzie wypożyczonym)",
       "kr_sha256": "091eb9cac96456ac05db801278d2621bd77fda2019c5036a627b1122ac8d235a",
       "en_sha256": "92af8c74de801aa2be9786360a9e58f15ac38be076afb6363d190df09847a551",
       "origin": "ai"
@@ -175,13 +175,13 @@
       "origin": "ai"
     },
     "dataList[id=mission_ui_condition_tags_201003003].content": {
-      "pl": "Ukończ Lochy Lustra na piętrze {1} lub wyższym, mając w składzie co najmniej {0} Tożsamości słowa kluczowego Wstrząsu w momencie ukończenia (nieosiągalne przy składzie wypożyczonym)",
+      "pl": "Ukończ Lochy Lustra na piętrze {1} lub wyższym, mając w składzie co najmniej {0} Tożsamości słowa kluczowego Drżenia w momencie ukończenia (nieosiągalne przy składzie wypożyczonym)",
       "kr_sha256": "525e629b17803fbff892762da841ef4d2a8e408ce3c9aacf0d8233a5b9ac8285",
       "en_sha256": "f3b0c5a610bbf85c88a2f63aff8e27dc961cf67831342c7ad1433ca923b5ccb0",
       "origin": "ai"
     },
     "dataList[id=mission_ui_condition_tags_201003004].content": {
-      "pl": "Ukończ Lochy Lustra na piętrze {1} lub wyższym, mając w składzie co najmniej {0} Tożsamości słowa kluczowego Rozdarcia w momencie ukończenia (nieosiągalne przy składzie wypożyczonym)",
+      "pl": "Ukończ Lochy Lustra na piętrze {1} lub wyższym, mając w składzie co najmniej {0} Tożsamości słowa kluczowego Rozerwania w momencie ukończenia (nieosiągalne przy składzie wypożyczonym)",
       "kr_sha256": "581dd9143a215b8baea483b4b38e512de136dc4711c064bfa2f0bcaac56a3465",
       "en_sha256": "2869401ad114d43ac54c96000967da1294871eacd7aa3e0c6f7fd275472181a6",
       "origin": "ai"
@@ -199,7 +199,7 @@
       "origin": "ai"
     },
     "dataList[id=mission_ui_condition_tags_201003007].content": {
-      "pl": "Ukończ Lochy Lustra na piętrze {1} lub wyższym, mając w składzie co najmniej {0} Tożsamości słowa kluczowego Ładowania w momencie ukończenia (nieosiągalne przy składzie wypożyczonym)",
+      "pl": "Ukończ Lochy Lustra na piętrze {1} lub wyższym, mając w składzie co najmniej {0} Tożsamości słowa kluczowego Ładunku w momencie ukończenia (nieosiągalne przy składzie wypożyczonym)",
       "kr_sha256": "8bee49cf401aa0c46be44a517290084649bab1a2133aaa6f4dc353328398dbdd",
       "en_sha256": "5511feec36c683e1cc4c5ee7260b7e2ffe5e3ac482ef68a427a51b8104dd5586",
       "origin": "ai"
@@ -277,13 +277,13 @@
       "origin": "ai"
     },
     "dataList[id=mission_ui_condition_tags_201004002].content": {
-      "pl": "W jednym przebiegu kup w Sklepie co najmniej {0} Darów E.G.O i ukończ Lochy Lustra na piętrze {1} lub wyższym",
+      "pl": "W jednym przebiegu kup w Sklepie co najmniej {0} E.G.O Gift i ukończ Lochy Lustra na piętrze {1} lub wyższym",
       "kr_sha256": "bd1b3b10efac412fc12e5619fa421dac10619b3157b7096e93114a5cd5538a54",
       "en_sha256": "e8dfa3cdaa2aa49933b495aca5098a0a2e19aa3b8206a7cca3be987859f20eae",
       "origin": "ai"
     },
     "dataList[id=mission_ui_condition_tags_201004003].content": {
-      "pl": "W jednym przebiegu ukończ Lochy Lustra na piętrze {1} lub wyższym, mając przy sobie co najmniej {0} ulepszonych Darów E.G.O (dowolny stopień ulepszenia)",
+      "pl": "W jednym przebiegu ukończ Lochy Lustra na piętrze {1} lub wyższym, mając przy sobie co najmniej {0} ulepszonych E.G.O Gift (dowolny stopień ulepszenia)",
       "kr_sha256": "fde75b1240a8391176a6655b8c00b700d597bad64eb46aa920585bd87a86f9e5",
       "en_sha256": "f106fe81dc9a7cbb311d205e7ac4126209241331504e414edffe79105206a6c0",
       "origin": "ai"
@@ -295,7 +295,7 @@
       "origin": "ai"
     },
     "dataList[id=mission_ui_condition_tags_201004005].content": {
-      "pl": "Ulepsz 1 Dar E.G.O {0}. stopnia lub wyższy do stopnia ulepszenia ++ i ukończ Lochy Lustra na piętrze {1} lub wyższym",
+      "pl": "Ulepsz 1 E.G.O Gift {0}. stopnia lub wyższy do stopnia ulepszenia ++ i ukończ Lochy Lustra na piętrze {1} lub wyższym",
       "kr_sha256": "55f6d0d38e9b53747324ba24295b2f0b89f2bde56b0428ecddc8e2da470a5ada",
       "en_sha256": "e49b93627025512bb260f62188b34aaba0ff59b32152a3ea851a308c6d0e6ec7",
       "origin": "ai"
@@ -337,7 +337,7 @@
       "origin": "ai"
     },
     "dataList[id=mission_ui_condition_tags_201005006].content": {
-      "pl": "Podnieś Moc Podpalenia wroga do 99\n(z wyłączeniem „Szczególnego Podpalenia”; w walkach skupionych liczy się część)",
+      "pl": "Podnieś Moc Oparzenia wroga do 99\n(z wyłączeniem „Szczególnego Oparzenia”; w walkach skupionych liczy się część)",
       "kr_sha256": "2a3949140b640afc7b1d4a4a3027af04227c244db764d1225416868009534c25",
       "en_sha256": "2a1c0d1086517f29c0a70674a61db8f1e84173928d8bff81598fb7779e6cf872",
       "origin": "ai"
@@ -349,13 +349,13 @@
       "origin": "ai"
     },
     "dataList[id=mission_ui_condition_tags_201005008].content": {
-      "pl": "Doprowadź Moc Wstrząsu jednego wroga do 99\n(z wyłączeniem „Szczególnego Wstrząsu”; w walkach skupionych liczy się część)",
+      "pl": "Doprowadź Moc Drżenia jednego wroga do 99\n(z wyłączeniem „Szczególnego Drżenia”; w walkach skupionych liczy się część)",
       "kr_sha256": "bd278deb064a957d1a7e102296ca86e6d4ff8958efc00f052b7097a916efae2b",
       "en_sha256": "03277baae328adce5a94c70c16fbe6bda2cfe627c7b1c871e645d3b3ac356a6e",
       "origin": "ai"
     },
     "dataList[id=mission_ui_condition_tags_201005009].content": {
-      "pl": "Doprowadź Moc Rozdarcia jednego wroga do 99\n(z wyłączeniem „Szczególnego Rozdarcia”; w walkach skupionych liczy się część)",
+      "pl": "Doprowadź Moc Rozerwania jednego wroga do 99\n(z wyłączeniem „Szczególnego Rozerwania”; w walkach skupionych liczy się część)",
       "kr_sha256": "769716b57dd19ed0050e397af5912c5b9dbadc8616ac28a099b76a80775f0e3f",
       "en_sha256": "eba8620808aa101de87693cd9626618836952a7e0fd99ea369eae7137156d901",
       "origin": "ai"
@@ -373,7 +373,7 @@
       "origin": "ai"
     },
     "dataList[id=mission_ui_condition_tags_201005012].content": {
-      "pl": "Doprowadź Moc Ładowania jednego sojusznika do 10 (w tym „Szczególne Ładowanie”, z wyłączeniem „Szczególnego Ładowania” o ustalonej Mocy)",
+      "pl": "Doprowadź Moc Ładunku jednego sojusznika do 10 (w tym „Szczególny Ładunek”, z wyłączeniem „Szczególnego Ładunku” o ustalonej Mocy)",
       "kr_sha256": "13ef5e418c24c336056f66ce3c963b466d699ea13fb274c447a278e18a4dd5bc",
       "en_sha256": "892714da91f508a96885345a61b15a3cd30e95f2d831d41d66e4454a094e6e1d",
       "origin": "ai"
@@ -403,13 +403,13 @@
       "origin": "ai"
     },
     "dataList[id=mission_ui_condition_tags_201005017_5].content": {
-      "pl": "W jednym przebiegu ukończ 5 etapów po aktywacji efektu Daru E.G.O „Splot Przeznaczenia”",
+      "pl": "W jednym przebiegu ukończ 5 etapów po aktywacji efektu E.G.O Gift „Splot Przeznaczenia”",
       "kr_sha256": "53ad4a22134ae20d1d38d129f1e8f9264920c02ae29abc780edfab95bb2d5dc6",
       "en_sha256": "d5033a9745f4ff94a73419966895d74b0ba767b590596934040a7416f30ed56e",
       "origin": "ai"
     },
     "dataList[id=mission_ui_condition_tags_201005018_5].content": {
-      "pl": "Pokonaj bossa Pakietu Tematycznego „Strefa Anomalii Sejsmicznej”, niosąc 5 lub więcej Darów E.G.O powiązanych z alkoholem: „Drewniany Kielich”, „Zielony Owoc”, „Krew, Pot i Łzy”, „Chwiejna Beczka”, „Pogłos”, „Kielich Kapnących Kropli”, „Ulewa”, „Czarcia Część”, „Anielska Dawka”, „Wino z Mózgu Śmietnikowego Śmieciokraba”, „Wino Shaoxing”",
+      "pl": "Pokonaj bossa Pakietu Tematycznego „Strefa Anomalii Sejsmicznej”, niosąc 5 lub więcej E.G.O Gift powiązanych z alkoholem: „Drewniany Kielich”, „Zielony Owoc”, „Krew, Pot i Łzy”, „Chwiejna Beczka”, „Pogłos”, „Kielich Kapnących Kropli”, „Ulewa”, „Czarcia Część”, „Anielska Dawka”, „Wino z Mózgu Śmietnikowego Śmieciokraba”, „Wino Shaoxing”",
       "kr_sha256": "fbbace4e03de7a6b5166f190c4ef2d432dbec416e8c75eb8ca7788e59a7bbe05",
       "en_sha256": "ba85c12185c9702389765a1b63378414fb4e96aa41977c7eaf1d4ded1be28bbb",
       "origin": "ai"

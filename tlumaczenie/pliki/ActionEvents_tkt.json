@@ -19,7 +19,7 @@
       "origin": "ai"
     },
     "dataList[id=10511].options[#0].messageDesc": {
-      "pl": "Test z Przewagą Ochłoty i Dumy. Sukces daje podarunek E.G.O Drgania.",
+      "pl": "Test z ułatwieniem (Obżarstwo · Pycha). Sukces: otrzymujesz E.G.O Gift (Drżenie)",
       "kr_sha256": "b4da15fc02fbdd39cc4fa445ba526d5003af66d344b7a4ace3981f073d028b43",
       "en_sha256": "3db1c27762855d618c62fe6e32fe0ca402235eac97f7d85be9656a4d0999152c",
       "origin": "ai"
@@ -31,7 +31,7 @@
       "origin": "ai"
     },
     "dataList[id=10511].options[#1].messageDesc": {
-      "pl": "Test z Przewagą Smutku i Lenistwa. Sukces daje podarunek E.G.O Drgania.",
+      "pl": "Test z ułatwieniem (Przygnębienie · Lenistwo). Sukces: otrzymujesz E.G.O Gift (Drżenie)",
       "kr_sha256": "df710bf8055a42da3d060926c18fac27f38a6eea90c790d40c0de6216e5597c8",
       "en_sha256": "7b4332a8ef264091ace49398c866fcfaa7c5266781b584deb46488960b2664cc",
       "origin": "ai"
@@ -91,7 +91,7 @@
       "origin": "ai"
     },
     "dataList[id=10513].options[#0].messageDesc": {
-      "pl": "Test z Przewagą Dumy i Ochłoty. Sukces daje podarunek E.G.O Drgania.",
+      "pl": "Test z ułatwieniem (Pycha · Obżarstwo). Sukces: otrzymujesz E.G.O Gift (Drżenie)",
       "kr_sha256": "944c17c350332253db767bda0bd26afd2ce02440907e6171ba3aa2d7d9d4137f",
       "en_sha256": "684c758764d56262753c09b150772513a2de3d20561dd007d8b22df23d23e0ee",
       "origin": "ai"
@@ -103,7 +103,7 @@
       "origin": "ai"
     },
     "dataList[id=10513].options[#1].messageDesc": {
-      "pl": "Test z Przewagą Lenistwa i Żądzy. Sukces daje podarunek E.G.O Drgania.",
+      "pl": "Test z ułatwieniem (Lenistwo · Żądza). Sukces: otrzymujesz E.G.O Gift (Drżenie)",
       "kr_sha256": "27afa40c566eb0f9953bb0ed23dc82d0d3937cc52d6eefad2f12945b1f4bd208",
       "en_sha256": "2594b2cf5d84ead6e4d35b09b329f8947f3fc32948e4fdb68c53472fb1fef01d",
       "origin": "ai"
@@ -139,7 +139,7 @@
       "origin": "ai"
     },
     "dataList[id=10514].options[#0].messageDesc": {
-      "pl": "Test z Przewagą Gniewu, Zazdrości i Ochłoty. Sukces daje podarunek E.G.O Drgania.",
+      "pl": "Test z ułatwieniem (Gniew · Zazdrość · Obżarstwo). Sukces: otrzymujesz E.G.O Gift (Drżenie)",
       "kr_sha256": "af8709f76ef13420432f7b587d961591292326f2829232090ae8ecd9ffd71309",
       "en_sha256": "302b4527a987a74872b38ae23e2b621a184b0d742ce6d0556b91f3e286caafdf",
       "origin": "ai"
@@ -175,7 +175,7 @@
       "origin": "ai"
     },
     "dataList[id=10515].options[#0].messageDesc": {
-      "pl": "Test z Przewagą Lenistwa, Ochłoty i Dumy. Sukces daje podarunek E.G.O bez atrybutu.",
+      "pl": "Test z ułatwieniem (Lenistwo · Obżarstwo · Pycha). Sukces: otrzymujesz E.G.O Gift (uniwersalny)",
       "kr_sha256": "8f3bc708529efe2941c5e4a60292a2dd0be8586fe1fe8fbd99d706f875a9db60",
       "en_sha256": "2b56b7b2c0e50202612035eb430587447234cadb3622d6238c5446ac7aa8a8d1",
       "origin": "ai"
@@ -211,13 +211,13 @@
       "origin": "ai"
     },
     "dataList[id=910901].options[#0].messageDesc": {
-      "pl": "Zdobądź podarunek E.G.O Drgania",
+      "pl": "Otrzymujesz E.G.O Gift (Drżenie)",
       "kr_sha256": "6dcad4951d81c13ca1fdf1d5acab46b614f9f4daefafb538229afcf824624a89",
       "en_sha256": "6a4f7eec51c77152a04b9d98af63fea4ed7b98f2b7ddd3ab09126925913c5659",
       "origin": "ai"
     },
     "dataList[id=910901].options[#0].result[#0]": {
-      "pl": "Podnosimy podarunek E.G.O, który z głuchym stuknięciem wypadł z automatu.\n\nJesteśmy <i>tak</i> blisko odsłonięcia prawdy Czasu zabijania czasu.\n\nDokładnie nie wiemy, jak ta sprawa się zakończy...\n\n... ale postanawiamy ruszać naprzód, mając ten blask za przewodnika.",
+      "pl": "Podnosimy E.G.O Gift, który z głuchym stuknięciem wypadł z automatu.\n\nJesteśmy <i>tak</i> blisko odsłonięcia prawdy Czasu zabijania czasu.\n\nDokładnie nie wiemy, jak ta sprawa się zakończy...\n\n... ale postanawiamy ruszać naprzód, mając ten blask za przewodnika.",
       "kr_sha256": "d900de00f8b0ecd85429195f8ee2e10656aa5b1826ae10c8015a9b3426c899ca",
       "en_sha256": "fca7eae11277d7ccf1a137c1719129b9e81d9b6a1206f9ff818fa0805e0a9f8b",
       "origin": "ai"
@@ -229,13 +229,13 @@
       "origin": "ai"
     },
     "dataList[id=910901].options[#1].messageDesc": {
-      "pl": "Zdobądź podarunek E.G.O Drgania",
+      "pl": "Otrzymujesz E.G.O Gift (Drżenie)",
       "kr_sha256": "6dcad4951d81c13ca1fdf1d5acab46b614f9f4daefafb538229afcf824624a89",
       "en_sha256": "6a4f7eec51c77152a04b9d98af63fea4ed7b98f2b7ddd3ab09126925913c5659",
       "origin": "ai"
     },
     "dataList[id=910901].options[#1].result[#0]": {
-      "pl": "Podnosimy podarunek E.G.O, który z głuchym stuknięciem wypadł z automatu.\n\nJesteśmy <i>tak</i> blisko odsłonięcia prawdy Czasu zabijania czasu.\n\nDokładnie nie wiemy, jak ta sprawa się zakończy...\n\n... ale postanawiamy ruszać naprzód, mając ten blask za przewodnika.",
+      "pl": "Podnosimy E.G.O Gift, który z głuchym stuknięciem wypadł z automatu.\n\nJesteśmy <i>tak</i> blisko odsłonięcia prawdy Czasu zabijania czasu.\n\nDokładnie nie wiemy, jak ta sprawa się zakończy...\n\n... ale postanawiamy ruszać naprzód, mając ten blask za przewodnika.",
       "kr_sha256": "d900de00f8b0ecd85429195f8ee2e10656aa5b1826ae10c8015a9b3426c899ca",
       "en_sha256": "fca7eae11277d7ccf1a137c1719129b9e81d9b6a1206f9ff818fa0805e0a9f8b",
       "origin": "ai"
@@ -253,7 +253,7 @@
       "origin": "ai"
     },
     "dataList[id=910901].options[#2].result[#0]": {
-      "pl": "Podnosimy podarunek E.G.O, który z głuchym stuknięciem wypadł z automatu.\n\nJesteśmy <i>tak</i> blisko odsłonięcia prawdy Czasu zabijania czasu.\n\nDokładnie nie wiemy, jak ta sprawa się zakończy...\n\n... ale postanawiamy ruszać naprzód, mając ten blask za przewodnika.",
+      "pl": "Podnosimy E.G.O Gift, który z głuchym stuknięciem wypadł z automatu.\n\nJesteśmy <i>tak</i> blisko odsłonięcia prawdy Czasu zabijania czasu.\n\nDokładnie nie wiemy, jak ta sprawa się zakończy...\n\n... ale postanawiamy ruszać naprzód, mając ten blask za przewodnika.",
       "kr_sha256": "d900de00f8b0ecd85429195f8ee2e10656aa5b1826ae10c8015a9b3426c899ca",
       "en_sha256": "fca7eae11277d7ccf1a137c1719129b9e81d9b6a1206f9ff818fa0805e0a9f8b",
       "origin": "ai"
@@ -277,7 +277,7 @@
       "origin": "ai"
     },
     "dataList[id=910902].options[#0].result[#0]": {
-      "pl": "Po długiej serii chrzęstów, po chwili z urządzenia wypada podarunek E.G.O.",
+      "pl": "Po długiej serii chrzęstów, po chwili z urządzenia wypada E.G.O Gift.",
       "kr_sha256": "0765c7c9088d0c86068d6601755575e1cc2cec1d2c2122fdbec3ba5f13e5ffe3",
       "en_sha256": "7bceccd495a8f42d8064bac340383ca57b9b89cf72a03054e926b4a50e0ac415",
       "origin": "ai"
@@ -289,7 +289,7 @@
       "origin": "ai"
     },
     "dataList[id=910902].options[#1].result[#0]": {
-      "pl": "Po długiej serii chrzęstów, po chwili z urządzenia wypada podarunek E.G.O.",
+      "pl": "Po długiej serii chrzęstów, po chwili z urządzenia wypada E.G.O Gift.",
       "kr_sha256": "0765c7c9088d0c86068d6601755575e1cc2cec1d2c2122fdbec3ba5f13e5ffe3",
       "en_sha256": "7bceccd495a8f42d8064bac340383ca57b9b89cf72a03054e926b4a50e0ac415",
       "origin": "ai"
@@ -301,7 +301,7 @@
       "origin": "ai"
     },
     "dataList[id=910902].options[#2].result[#0]": {
-      "pl": "Po długiej serii chrzęstów, po chwili z urządzenia wypada podarunek E.G.O.",
+      "pl": "Po długiej serii chrzęstów, po chwili z urządzenia wypada E.G.O Gift.",
       "kr_sha256": "0765c7c9088d0c86068d6601755575e1cc2cec1d2c2122fdbec3ba5f13e5ffe3",
       "en_sha256": "7bceccd495a8f42d8064bac340383ca57b9b89cf72a03054e926b4a50e0ac415",
       "origin": "ai"
@@ -313,7 +313,7 @@
       "origin": "ai"
     },
     "dataList[id=910902].options[#3].result[#0]": {
-      "pl": "Po długiej serii chrzęstów, po chwili z urządzenia wypada podarunek E.G.O.",
+      "pl": "Po długiej serii chrzęstów, po chwili z urządzenia wypada E.G.O Gift.",
       "kr_sha256": "0765c7c9088d0c86068d6601755575e1cc2cec1d2c2122fdbec3ba5f13e5ffe3",
       "en_sha256": "7bceccd495a8f42d8064bac340383ca57b9b89cf72a03054e926b4a50e0ac415",
       "origin": "ai"

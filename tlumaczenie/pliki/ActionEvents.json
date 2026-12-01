@@ -19,7 +19,7 @@
       "origin": "ai"
     },
     "dataList[id=10100101].options[#0].messageDesc": {
-      "pl": "Wszyscy sojusznicy tracą Poczytalność. Zdobądź podarunek E.G.O.",
+      "pl": "Wszyscy sojusznicy tracą Poczytalność. Zdobądź E.G.O Gift.",
       "kr_sha256": "4549b28486261c4d670d2874506d4661ed7e0c067fe9e7498f1195db42171223",
       "en_sha256": "618e89ee656405bbb937d72da2616bb605ed1c64ca8aa17edfb550ea22f061f7",
       "origin": "ai"
@@ -37,7 +37,7 @@
       "origin": "ai"
     },
     "dataList[id=10100101].options[#1].messageDesc": {
-      "pl": "Rozpoczyna Spotkanie bojowe. Zwycięstwo daje mocniejszy podarunek E.G.O.",
+      "pl": "Rozpoczyna Spotkanie bojowe. Zwycięstwo daje mocniejszy E.G.O Gift.",
       "kr_sha256": "d8bdcf2c550186550de98e0489d9591aa7c9bdbc957b0ced5cd2feb7b5553301",
       "en_sha256": "ab19f6a1f376ee2cee8f4e372da72e27adfa888cd95833f32ecbceeb52a52f15",
       "origin": "ai"
@@ -73,7 +73,7 @@
       "origin": "ai"
     },
     "dataList[id=101001].options[#0].messageDesc": {
-      "pl": "Wszyscy sojusznicy tracą Poczytalność. Zdobądź podarunek E.G.O.",
+      "pl": "Wszyscy sojusznicy tracą Poczytalność. Zdobądź E.G.O Gift.",
       "kr_sha256": "4549b28486261c4d670d2874506d4661ed7e0c067fe9e7498f1195db42171223",
       "en_sha256": "618e89ee656405bbb937d72da2616bb605ed1c64ca8aa17edfb550ea22f061f7",
       "origin": "ai"
@@ -91,7 +91,7 @@
       "origin": "ai"
     },
     "dataList[id=101001].options[#1].messageDesc": {
-      "pl": "Rozpoczyna Spotkanie bojowe. Zwycięstwo daje mocniejszy podarunek E.G.O.",
+      "pl": "Rozpoczyna Spotkanie bojowe. Zwycięstwo daje mocniejszy E.G.O Gift.",
       "kr_sha256": "d8bdcf2c550186550de98e0489d9591aa7c9bdbc957b0ced5cd2feb7b5553301",
       "en_sha256": "ab19f6a1f376ee2cee8f4e372da72e27adfa888cd95833f32ecbceeb52a52f15",
       "origin": "ai"
@@ -145,7 +145,7 @@
       "origin": "ai"
     },
     "dataList[id=101002].options[#0].messageDesc": {
-      "pl": "Test Dumy. Po nim zdobądź podarunek E.G.O.",
+      "pl": "Test Pychy. Po nim zdobądź E.G.O Gift.",
       "kr_sha256": "365605fab8e9f1832d9d5a1240957fb049cad6839dd03d0664ea20614ecd4f6d",
       "en_sha256": "fb2a006376e7aaa5dd2ddaa14926087e3ebfb77c730b1a71e59786cc9b4da6d8",
       "origin": "ai"
@@ -205,7 +205,7 @@
       "origin": "ai"
     },
     "dataList[id=101003].options[#1].messageDesc": {
-      "pl": "Gregor traci dużą ilość Poczytalności. Rozpoczyna Spotkanie bojowe. Zwycięstwo daje podarunek E.G.O.",
+      "pl": "Gregor traci dużą ilość Poczytalności. Rozpoczyna Spotkanie bojowe. Zwycięstwo daje E.G.O Gift.",
       "kr_sha256": "ea4b6a2efbbb221295390095a25b060c7df06e443ad2de3eeb977c2ac26834bf",
       "en_sha256": "43c0c6028a7bb9f7f3dbb65ec91c7b4d9f08e14b74d1189233db40c417026dfd",
       "origin": "ai"
@@ -295,7 +295,7 @@
       "origin": "ai"
     },
     "dataList[id=102001].options[#3].messageDesc": {
-      "pl": "Zdobądź 3 podarki E.G.O. A jednak…",
+      "pl": "Zdobądź 3 E.G.O Gift. A jednak…",
       "kr_sha256": "084f1fecf3519c3cd00e3f921184daacb74844da981d6dab75143b297efc0ceb",
       "en_sha256": "de8b6d7631f6c90cfbecb294d183236a9dd3ca2b3e7f4c8afc2c47167ff87db9",
       "origin": "ai"
@@ -337,7 +337,7 @@
       "origin": "ai"
     },
     "dataList[id=102002].options[#0].messageDesc": {
-      "pl": "Rodion odzyskuje Poczytalność. Test z Przewagą Gniewu, Lenistwa i Smutku. Sukces leczy Poczytalność wszystkich i daje podarunek E.G.O.",
+      "pl": "Rodion odzyskuje Poczytalność. Test z Przewagą Gniewu, Lenistwa i Przygnębienia. Sukces leczy Poczytalność wszystkich i daje E.G.O Gift.",
       "kr_sha256": "c5b204bf096ba1d7a2c90c5004e5fc599653edab54891dc95f5ec3243cd94148",
       "en_sha256": "e6348baae681e48faa14b889614c28c4dbf28580eebab2062eb9e5299b51b0dd",
       "origin": "ai"
@@ -355,7 +355,7 @@
       "origin": "ai"
     },
     "dataList[id=102002].options[#1].messageDesc": {
-      "pl": "Rodion traci Poczytalność. Rozpoczyna Spotkanie bojowe. Zwycięstwo daje podarunek E.G.O.",
+      "pl": "Rodion traci Poczytalność. Rozpoczyna Spotkanie bojowe. Zwycięstwo daje E.G.O Gift.",
       "kr_sha256": "8a8fc578f1927c7b75548d160a8a60cbcb769d3b836aaeea7d2aa1d9701f9668",
       "en_sha256": "f448be09a642423bea7969585d655114b633942579004a4f1d205deaa97d649a",
       "origin": "ai"
@@ -589,7 +589,7 @@
       "origin": "ai"
     },
     "dataList[id=1030101].options[#0].messageDesc": {
-      "pl": "50% szans na podarunek E.G.O. Porażka oznacza obrażenia PŻ i Poczytalności.",
+      "pl": "50% szans na E.G.O Gift. Porażka oznacza obrażenia PŻ i Poczytalności.",
       "kr_sha256": "7ba3328f2fb68a7bb061c6a20997e8eec5a7cbfa91d210480d2a84e5b9b113d3",
       "en_sha256": "4a153cd7be2541ebe8dad281ec7eeec28ed91f1392a2b3a482212b1e26e16b38",
       "origin": "ai"
@@ -709,7 +709,7 @@
       "origin": "ai"
     },
     "dataList[id=10303].options[#0].messageDesc": {
-      "pl": "Test Dumy, po nim Spotkanie bojowe. Sukces wzmacnia wszystkich sojuszników i zmniejsza liczbę fal o 1.",
+      "pl": "Test Pychy, po nim Spotkanie bojowe. Sukces wzmacnia wszystkich sojuszników i zmniejsza liczbę fal o 1.",
       "kr_sha256": "d5669068973c696c51a830b5f06088bb30986817d2381a681d6261ecf92f3639",
       "en_sha256": "35319655e7046d3f2d7d62ad7b53d90f5f807d7f0f8e3b0ddfa984f8f31c8628",
       "origin": "ai"
@@ -763,7 +763,7 @@
       "origin": "ai"
     },
     "dataList[id=10304].options[#0].messageDesc": {
-      "pl": "Zdobądź podarunek E.G.O wzmacniający obronę.",
+      "pl": "Zdobądź E.G.O Gift wzmacniający obronę.",
       "kr_sha256": "86fb4faba1d861437201d80f0614b4cd581ba281ca8311e2befa2ced37f8cbe7",
       "en_sha256": "82a814738d1d65a5d168fc33fd75c2620972e1de4c919f51114eeca80a35c627",
       "origin": "ai"
@@ -781,7 +781,7 @@
       "origin": "ai"
     },
     "dataList[id=10304].options[#1].messageDesc": {
-      "pl": "50% szans na podarunek E.G.O wzmacniający ataki Drgania.",
+      "pl": "50% szans na E.G.O Gift wzmacniający ataki Drgania.",
       "kr_sha256": "9defa4543023c2c44026a38157136542ed9abc8a05d681aed7ee93a7026c16c7",
       "en_sha256": "a215f6864f0c802514de79f5ad920821b3f803a4e0b6fa9160f92606bcfe3b3b",
       "origin": "ai"
@@ -805,7 +805,7 @@
       "origin": "ai"
     },
     "dataList[id=10304].options[#2].messageDesc": {
-      "pl": "50% szans na podarunek E.G.O wzmacniający ataki Krwawienie.",
+      "pl": "50% szans na E.G.O Gift wzmacniający ataki Krwawienie.",
       "kr_sha256": "85b86cf794cef9576060ec0121f4431f32b5cf6efd99cc2334e626792e6106a0",
       "en_sha256": "9514176a274e87046e1b21daa3b42406191d3f6dbf462c35ca8701bb9f9f9826",
       "origin": "ai"
@@ -889,7 +889,7 @@
       "origin": "ai"
     },
     "dataList[id=10306].options[#0].messageDesc": {
-      "pl": "Test Ochłoty. Sukces daje podarunek E.G.O. Porażka odbiera PŻ i Poczytalność.",
+      "pl": "Test Obżarstwa. Sukces daje E.G.O Gift. Porażka odbiera PŻ i Poczytalność.",
       "kr_sha256": "05c2d7cc10835463a88fb09d772b0729ef5a5cfbe4dea2b1119e29c321fd8513",
       "en_sha256": "423282c9a463a07cf8ac673d38ce3f04fae34539ec062807d16f1cc45cc15a30",
       "origin": "ai"
@@ -925,7 +925,7 @@
       "origin": "ai"
     },
     "dataList[id=10307].options[#0].messageDesc": {
-      "pl": "Sinclair odzyskuje Poczytalność. Rozpoczyna Spotkanie bojowe. Zwycięstwo daje podarunek E.G.O.",
+      "pl": "Sinclair odzyskuje Poczytalność. Rozpoczyna Spotkanie bojowe. Zwycięstwo daje E.G.O Gift.",
       "kr_sha256": "1f32334444905203341f0f892b68aecbaffc09320cc0f3d25a69cdd3f183a24f",
       "en_sha256": "258198aac6d6ee075904c455921602ecfa9791112ed2da0a095b5c1e56c263eb",
       "origin": "ai"
@@ -979,7 +979,7 @@
       "origin": "ai"
     },
     "dataList[id=10308].options[#0].messageDesc": {
-      "pl": "Wybór dostępny tylko przy posiadaniu podarku E.G.O [Pieczęć N Corp.]",
+      "pl": "Wybór dostępny tylko przy posiadaniu E.G.O Gift [Pieczęć N Corp.]",
       "kr_sha256": "73a73779413ef199e3d10c0d2561313d8191a7f0308cb2fc0bd21569fdf9165e",
       "en_sha256": "210a38730a5daed98e541d413b3d3260df17070c4faca2fe70a75d076bd46371",
       "origin": "ai"
@@ -997,7 +997,7 @@
       "origin": "ai"
     },
     "dataList[id=10308].options[#1].messageDesc": {
-      "pl": "Test Gniewu. Sukces daje podarunek E.G.O. Porażka rozpoczyna Spotkanie bojowe z 3 falami.",
+      "pl": "Test Gniewu. Sukces daje E.G.O Gift. Porażka rozpoczyna Spotkanie bojowe z 3 falami.",
       "kr_sha256": "ccb41947d6206d59aea37754039b4a672c65f5c75ec807d4a84f3aebb6e590a7",
       "en_sha256": "06ea31d4e24c9b4df69421b044d10424963ebf67179453f973ae8a9d4febe849",
       "origin": "ai"
@@ -1087,7 +1087,7 @@
       "origin": "ai"
     },
     "dataList[id=10310].options[#0].messageDesc": {
-      "pl": "Test Smutku. Wybrana Persona traci Poczytalność. Sukces daje podarunek E.G.O",
+      "pl": "Test Przygnębienia. Wybrana Persona traci Poczytalność. Sukces daje E.G.O Gift",
       "kr_sha256": "c91e4c8df2e631e68651fedab1f2332d82ade4718d726dcb6c005919e450a6b7",
       "en_sha256": "6c960a0a92e05ec13b4661b8454cc3915a08f261f5986e55b84054ee583985de",
       "origin": "ai"
@@ -1123,7 +1123,7 @@
       "origin": "ai"
     },
     "dataList[id=10311].options[#0].messageDesc": {
-      "pl": "Zdobądź podarunek E.G.O dający odzysk przy niskim zdrowiu.",
+      "pl": "Zdobądź E.G.O Gift dający odzysk przy niskim zdrowiu.",
       "kr_sha256": "56e578042f6b93465bb64959e64dd077a10e2e8275219f7bdb5bca13683db527",
       "en_sha256": "91432c45e851832f5883fae475717ca2a22e3fa04449d071e06b2faf80bd444b",
       "origin": "ai"
@@ -1141,7 +1141,7 @@
       "origin": "ai"
     },
     "dataList[id=10311].options[#1].messageDesc": {
-      "pl": "Zdobądź podarunek E.G.O dający wzmocnienia przy niskim zdrowiu.",
+      "pl": "Zdobądź E.G.O Gift dający wzmocnienia przy niskim zdrowiu.",
       "kr_sha256": "fbd9b59810ef6b29b940d03a661838372c0197415b77376eea1d67148f70d6a3",
       "en_sha256": "c650c4082c8b8b606558103449b87773a10c8c41cfbb39549557ba1d3913396f",
       "origin": "ai"
@@ -1159,7 +1159,7 @@
       "origin": "ai"
     },
     "dataList[id=10311].options[#2].messageDesc": {
-      "pl": "Zdobądź podarunek E.G.O dający korzyści po wygraniu Pojedynku.",
+      "pl": "Zdobądź E.G.O Gift dający korzyści po wygraniu Pojedynku.",
       "kr_sha256": "3b26032441b06f8a87c6cf73e5ad928aff16711033274068d53314f1a38cc4d7",
       "en_sha256": "486436071daaef037dd53b50b2be1ccdc53b7c916a778f868d205fe17e248416",
       "origin": "ai"
@@ -1201,7 +1201,7 @@
       "origin": "ai"
     },
     "dataList[id=10312].options[#0].messageDesc": {
-      "pl": "Test Gniewu. Wybrana Persona traci PŻ. Sukces daje podarunek E.G.O",
+      "pl": "Test Gniewu. Wybrana Persona traci PŻ. Sukces daje E.G.O Gift",
       "kr_sha256": "60f1c3380e174ca5472afed1a4ec0577ce27d6c1a68223bf84e41484ea8c973e",
       "en_sha256": "f276827620c43554c81b4f4c9dd9043e12a53a0c3353eacd70e2473849fa36f2",
       "origin": "ai"
@@ -1237,7 +1237,7 @@
       "origin": "ai"
     },
     "dataList[id=10314].options[#0].messageDesc": {
-      "pl": "Wybór dostępny tylko przy posiadaniu podarku E.G.O [Pieczęć N Corp.] albo wszystkich trzech Znaków Innocence, Tears i Atonement.",
+      "pl": "Wybór dostępny tylko przy posiadaniu E.G.O Gift [Pieczęć N Corp.] albo wszystkich trzech Znaków Innocence, Tears i Atonement.",
       "kr_sha256": "b072cac966b968d68c99c8b4010dae3aac38a6c4c09f7cb41658d910e50902b2",
       "en_sha256": "149374f5441635138b2c2fcae75415077d22690fd9fa2fe7c6722e7aa63bbfc1",
       "origin": "ai"
@@ -2173,7 +2173,7 @@
       "origin": "ai"
     },
     "dataList[id=910302].options[#0].messageDesc": {
-      "pl": "Test Żądzy. Sukces daje podarunek E.G.O",
+      "pl": "Test Żądzy. Sukces daje E.G.O Gift",
       "kr_sha256": "b08e7d18d4572d5c27820ce4ffc2142594ceaea60a637649e1ecf86d03bff7ae",
       "en_sha256": "11fdf43a777eb3f819831588832c689f2ddc8f43318e66f87b530bd70d122e24",
       "origin": "ai"
@@ -2191,7 +2191,7 @@
       "origin": "ai"
     },
     "dataList[id=910302].options[#1].messageDesc": {
-      "pl": "Wybierz, by zdobyć podarunek E.G.O",
+      "pl": "Po wyborze otrzymujesz E.G.O Gift",
       "kr_sha256": "44d4bca2b15d6f57114a7b305a0acadbd5798c13e45b3fe70bbf71f6de66376e",
       "en_sha256": "5b121a4223be7733cc6fd776c6027de36eb0a1c2ed6169314da5a8995cb17d17",
       "origin": "ai"
@@ -2209,7 +2209,7 @@
       "origin": "ai"
     },
     "dataList[id=910302].options[#2].messageDesc": {
-      "pl": "50% szans na podarunek E.G.O",
+      "pl": "50% szans na E.G.O Gift",
       "kr_sha256": "e1486a289789deffb887db9b6ca996a63c0b6cdd276db12c0cd02f43825f3925",
       "en_sha256": "d1e48c74ba10b963c218ba08cc575d95f4e5a6d1dc5da70d8d79988a6f2f0255",
       "origin": "ai"

@@ -31,7 +31,7 @@
       "origin": "ai"
     },
     "dataList[id=ego_gift_list_default].content": {
-      "pl": "Dary E.G.O",
+      "pl": "E.G.O Gift",
       "kr_sha256": "92eb16c2f8c5a7d468fbe2e0ae40b6e970f3afa405d2463f785c84ae07ac9315",
       "en_sha256": "62203a689073286965bc24516ebfc1a0ef510b59b4567b413acabe402d95b898",
       "origin": "ai"
@@ -67,7 +67,7 @@
       "origin": "ai"
     },
     "dataList[id=mirror_dungeon_combine_panel_owned_egoGift_tag].content": {
-      "pl": "Posiadane Dary E.G.O",
+      "pl": "Posiadane E.G.O Gift",
       "kr_sha256": "3b6da70991d9a6abb061f8efa0bcb760a73cdfdd49685156a526fd0c1c38b351",
       "en_sha256": "d41715f0374e06b8783b08b0162e3371acd7ff3dd1bac5b89fd409a2b4783b03",
       "origin": "ai"
@@ -97,7 +97,7 @@
       "origin": "ai"
     },
     "dataList[id=mirror_dungeon_ego_gift_inventory_no_owned_ego_gift].content": {
-      "pl": "Brak posiadanych Darów E.G.O",
+      "pl": "Brak posiadanych E.G.O Gift",
       "kr_sha256": "193bc99edd58908cf8b1723c2a5fd5d3e3f2fc5b53ecb8af729edb69c85e8528",
       "en_sha256": "02f3dfdf2aaf4052f73c131d69b84042fe43125a527b93d9e125f7540c918430",
       "origin": "ai"
@@ -133,7 +133,7 @@
       "origin": "ai"
     },
     "dataList[id=mirror_dungeon_ego_gift_list_popup_no_owned_ego_gift].content": {
-      "pl": "Brak posiadanych Darów E.G.O",
+      "pl": "Brak posiadanych E.G.O Gift",
       "kr_sha256": "193bc99edd58908cf8b1723c2a5fd5d3e3f2fc5b53ecb8af729edb69c85e8528",
       "en_sha256": "02f3dfdf2aaf4052f73c131d69b84042fe43125a527b93d9e125f7540c918430",
       "origin": "ai"
@@ -229,7 +229,7 @@
       "origin": "ai"
     },
     "dataList[id=mirror_dungeon_side_notice_desc_cannot_refresh_by_lack_of_egogift_pool].content": {
-      "pl": "Brak dostępnych Darów E.G.O do odświeżenia.",
+      "pl": "Brak dostępnych E.G.O Gift do odświeżenia.",
       "kr_sha256": "4dc4db3e89d361812e00f5ceefb6424d100ebab45988ea60a7c1a68df596498a",
       "en_sha256": "f9fd3037140baec122c466e13db5f265fc018899d8dd7459d2ec54753364ae6b",
       "origin": "ai"
@@ -241,7 +241,7 @@
       "origin": "ai"
     },
     "dataList[id=mirror_dungeon_side_notice_desc_cannot_upgrade_ego_gift_by_low_cost].content": {
-      "pl": "Za mało Kosztu do ulepszenia Daru E.G.O.",
+      "pl": "Za mało Kosztu do ulepszenia E.G.O Gift.",
       "kr_sha256": "a9b2befe6fa0fb752ee462175211c701af6b121daf6b24b0e18b46c31c062d4c",
       "en_sha256": "1d53b7b77ee6b49b9bbd4964cacf7cdde2d9f4663cef8ca0bc8dad317daeb60b",
       "origin": "ai"
@@ -313,7 +313,7 @@
       "origin": "ai"
     },
     "dataList[id=mirror_starlight_result_tooltip_item_refresh_egogift].content": {
-      "pl": "Odświeżenie Darów E.G.O",
+      "pl": "Odświeżenie E.G.O Gift",
       "kr_sha256": "9156442abba1117db1ba025d290f75bce99a9be19201115ea7fcbe21b1ccd6ff",
       "en_sha256": "b8b7acc07a49399e22286746c674a67438e62c56087cf2af12d60ae17021ae32",
       "origin": "ai"

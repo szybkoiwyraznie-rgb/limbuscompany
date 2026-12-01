@@ -25,39 +25,39 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                                      |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom            | —                                                                                                                                                            |
-| HP                | 42 (+1,15 za poziom)                                                                                                                                         |
-| Szybkość          | 2–4                                                                                                                                                          |
-| Progi przełamania | 60% / 20%                                                                                                                                                    |
-| Odporności        | Kłucie ×1,5; Obuch ×0,75; Gniew ×2 (Zabójcza); Żądza ×1,2; Obżar. ×0,8; Przygnębienie ×2 (Zabójcza); Pycha ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                             |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                   |
+| HP                | 42 (+1,15 za poziom)                                                                                                                                                |
+| Szybkość          | 2–4                                                                                                                                                                 |
+| Progi przełamania | 60% / 20%                                                                                                                                                           |
+| Odporności        | Przebicie ×1,5; Uderzenie ×0,75; Gniew ×2 (Zabójcza); Żądza ×1,2; Obżar. ×0,8; Przygnębienie ×2 (Zabójcza); Pycha ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
-*Opis:* Korpus BongBong [Pomarańczowy]
+*Opis:* Korpus Bąbąbek [pomarańczowy]
 
 ##### Umiejętność: Doskok (×2)
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          4 |         +6 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Przebicie |          4 |         +6 |      1 |    1 |
 
 ##### Umiejętność: Pochrupywanie (×2)
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          4 |         +4 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Przebicie |          4 |         +4 |      2 |    1 |
 
 ##### Umiejętność: Uzupełnienie bąbelków o smaku pomarańczy
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          4 |         +3 |      3 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Przebicie |          4 |         +3 |      3 |    1 |
 
 ##### Umiejętność: Szczypta bąbelkowego smaku
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          5 |         +3 |      3 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Przebicie |          5 |         +3 |      3 |    1 |
 
 **Pasywki:**
 
@@ -86,39 +86,39 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                                      |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom            | —                                                                                                                                                            |
-| HP                | 42 (+1,15 za poziom)                                                                                                                                         |
-| Szybkość          | 2–4                                                                                                                                                          |
-| Progi przełamania | 60% / 20%                                                                                                                                                    |
-| Odporności        | Kłucie ×1,5; Obuch ×0,75; Gniew ×2 (Zabójcza); Żądza ×1,2; Obżar. ×0,8; Przygnębienie ×2 (Zabójcza); Pycha ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                             |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                   |
+| HP                | 42 (+1,15 za poziom)                                                                                                                                                |
+| Szybkość          | 2–4                                                                                                                                                                 |
+| Progi przełamania | 60% / 20%                                                                                                                                                           |
+| Odporności        | Przebicie ×1,5; Uderzenie ×0,75; Gniew ×2 (Zabójcza); Żądza ×1,2; Obżar. ×0,8; Przygnębienie ×2 (Zabójcza); Pycha ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
-*Opis:* Korpus BongBong [Pomarańczowy]
+*Opis:* Korpus Bąbąbek [pomarańczowy]
 
 ##### Umiejętność: Doskok (×2)
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          4 |         +6 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Przebicie |          4 |         +6 |      1 |    1 |
 
 ##### Umiejętność: Pochrupywanie (×2)
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          4 |         +4 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Przebicie |          4 |         +4 |      2 |    1 |
 
 ##### Umiejętność: Uzupełnienie bąbelków o smaku pomarańczy
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          4 |         +3 |      3 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Przebicie |          4 |         +3 |      3 |    1 |
 
 ##### Umiejętność: Szczypta bąbelkowego smaku
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          5 |         +3 |      3 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Przebicie |          5 |         +3 |      3 |    1 |
 
 **Pasywki:**
 
@@ -147,39 +147,39 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                                      |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom            | —                                                                                                                                                            |
-| HP                | 42 (+1,15 za poziom)                                                                                                                                         |
-| Szybkość          | 2–4                                                                                                                                                          |
-| Progi przełamania | 60% / 20%                                                                                                                                                    |
-| Odporności        | Kłucie ×1,5; Obuch ×0,75; Gniew ×2 (Zabójcza); Żądza ×1,2; Obżar. ×0,8; Przygnębienie ×2 (Zabójcza); Pycha ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                             |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                   |
+| HP                | 42 (+1,15 za poziom)                                                                                                                                                |
+| Szybkość          | 2–4                                                                                                                                                                 |
+| Progi przełamania | 60% / 20%                                                                                                                                                           |
+| Odporności        | Przebicie ×1,5; Uderzenie ×0,75; Gniew ×2 (Zabójcza); Żądza ×1,2; Obżar. ×0,8; Przygnębienie ×2 (Zabójcza); Pycha ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
-*Opis:* Korpus BongBong [Pomarańczowy]
+*Opis:* Korpus Bąbąbek [pomarańczowy]
 
 ##### Umiejętność: Doskok (×2)
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          4 |         +6 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Przebicie |          4 |         +6 |      1 |    1 |
 
 ##### Umiejętność: Pochrupywanie (×2)
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          4 |         +4 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Przebicie |          4 |         +4 |      2 |    1 |
 
 ##### Umiejętność: Uzupełnienie bąbelków o smaku pomarańczy
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          4 |         +3 |      3 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Przebicie |          4 |         +3 |      3 |    1 |
 
 ##### Umiejętność: Szczypta bąbelkowego smaku
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          5 |         +3 |      3 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Przebicie |          5 |         +3 |      3 |    1 |
 
 **Pasywki:**
 
@@ -208,39 +208,39 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                                                              |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom            | —                                                                                                                                                                                    |
-| HP                | 438 (+30,2 za poziom)                                                                                                                                                                |
-| Szybkość          | 1–3                                                                                                                                                                                  |
-| Progi przełamania | 70% / 40% / 0%                                                                                                                                                                       |
-| Odporności        | Cięcie ×0,75; Kłucie ×1,25; Obuch ×0,5; Gniew ×2 (Zabójcza); Obżar. ×0,5 (Nieskut.); Przygnębienie ×2 (Zabójcza); Pycha ×0,5 (Nieskut.); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                                     |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                                           |
+| HP                | 438 (+30,2 za poziom)                                                                                                                                                                       |
+| Szybkość          | 1–3                                                                                                                                                                                         |
+| Progi przełamania | 70% / 40% / 0%                                                                                                                                                                              |
+| Odporności        | Cięcie ×0,75; Przebicie ×1,25; Uderzenie ×0,5; Gniew ×2 (Zabójcza); Obżar. ×0,5 (Nieskut.); Przygnębienie ×2 (Zabójcza); Pycha ×0,5 (Nieskut.); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
-*Opis:* Korpus BunBun [Wyciskarka Soku - Pomarańczowa]
+*Opis:* Korpus Bąbąbek [wyciskarka - pomarańcza]
 
 ##### Umiejętność: Przeżuwanie
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          7 |         +7 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Przebicie |          7 |         +7 |      1 |    1 |
 
 ##### Umiejętność: Napełnianie średniego bąbla pomarańczowego
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          7 |         +4 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Przebicie |          7 |         +4 |      2 |    1 |
 
 ##### Umiejętność: Mocniej i więcej
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          7 |         +3 |      3 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Przebicie |          7 |         +3 |      3 |    1 |
 
 ##### Umiejętność: Pożeranie karmy dla rozmnażania Bąbąbków
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          7 |         +3 |      4 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Przebicie |          7 |         +3 |      4 |    1 |
 
 **Pasywki:**
 
@@ -278,39 +278,39 @@ na koniec tury, przy 0 [Przygotowanie do Wędrówki Stada], przywołuje w nastę
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                                      |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom            | —                                                                                                                                                            |
-| HP                | 42 (+1,86 za poziom)                                                                                                                                         |
-| Szybkość          | 2–4                                                                                                                                                          |
-| Progi przełamania | 60% / 20%                                                                                                                                                    |
-| Odporności        | Kłucie ×1,5; Obuch ×0,75; Gniew ×2 (Zabójcza); Żądza ×1,2; Obżar. ×0,8; Przygnębienie ×2 (Zabójcza); Pycha ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                             |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                   |
+| HP                | 42 (+1,86 za poziom)                                                                                                                                                |
+| Szybkość          | 2–4                                                                                                                                                                 |
+| Progi przełamania | 60% / 20%                                                                                                                                                           |
+| Odporności        | Przebicie ×1,5; Uderzenie ×0,75; Gniew ×2 (Zabójcza); Żądza ×1,2; Obżar. ×0,8; Przygnębienie ×2 (Zabójcza); Pycha ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
-*Opis:* Korpus BongBong [Pomarańczowy]
+*Opis:* Korpus Bąbąbek [pomarańczowy]
 
 ##### Umiejętność: Doskok (×2)
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          4 |         +6 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Przebicie |          4 |         +6 |      1 |    1 |
 
 ##### Umiejętność: Pochrupywanie (×2)
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          4 |         +4 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Przebicie |          4 |         +4 |      2 |    1 |
 
 ##### Umiejętność: Uzupełnienie bąbelków o smaku pomarańczy
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          4 |         +3 |      3 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Przebicie |          4 |         +3 |      3 |    1 |
 
 ##### Umiejętność: Szczypta bąbelkowego smaku
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          5 |         +3 |      3 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Przebicie |          5 |         +3 |      3 |    1 |
 
 **Pasywki:**
 
@@ -339,39 +339,39 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                                      |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom            | —                                                                                                                                                            |
-| HP                | 42 (+1,86 za poziom)                                                                                                                                         |
-| Szybkość          | 2–4                                                                                                                                                          |
-| Progi przełamania | 60% / 20%                                                                                                                                                    |
-| Odporności        | Kłucie ×1,5; Obuch ×0,75; Gniew ×2 (Zabójcza); Żądza ×1,2; Obżar. ×0,8; Przygnębienie ×2 (Zabójcza); Pycha ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                             |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                   |
+| HP                | 42 (+1,86 za poziom)                                                                                                                                                |
+| Szybkość          | 2–4                                                                                                                                                                 |
+| Progi przełamania | 60% / 20%                                                                                                                                                           |
+| Odporności        | Przebicie ×1,5; Uderzenie ×0,75; Gniew ×2 (Zabójcza); Żądza ×1,2; Obżar. ×0,8; Przygnębienie ×2 (Zabójcza); Pycha ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
-*Opis:* Korpus BongBong [Pomarańczowy]
+*Opis:* Korpus Bąbąbek [pomarańczowy]
 
 ##### Umiejętność: Doskok (×2)
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          4 |         +6 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Przebicie |          4 |         +6 |      1 |    1 |
 
 ##### Umiejętność: Pochrupywanie (×2)
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          4 |         +4 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Przebicie |          4 |         +4 |      2 |    1 |
 
 ##### Umiejętność: Uzupełnienie bąbelków o smaku pomarańczy
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          4 |         +3 |      3 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Przebicie |          4 |         +3 |      3 |    1 |
 
 ##### Umiejętność: Szczypta bąbelkowego smaku
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          5 |         +3 |      3 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Przebicie |          5 |         +3 |      3 |    1 |
 
 **Pasywki:**
 
@@ -400,39 +400,39 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                                      |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom            | —                                                                                                                                                            |
-| HP                | 42 (+1,86 za poziom)                                                                                                                                         |
-| Szybkość          | 2–4                                                                                                                                                          |
-| Progi przełamania | 60% / 20%                                                                                                                                                    |
-| Odporności        | Kłucie ×1,5; Obuch ×0,75; Gniew ×2 (Zabójcza); Żądza ×1,2; Obżar. ×0,8; Przygnębienie ×2 (Zabójcza); Pycha ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                             |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                   |
+| HP                | 42 (+1,86 za poziom)                                                                                                                                                |
+| Szybkość          | 2–4                                                                                                                                                                 |
+| Progi przełamania | 60% / 20%                                                                                                                                                           |
+| Odporności        | Przebicie ×1,5; Uderzenie ×0,75; Gniew ×2 (Zabójcza); Żądza ×1,2; Obżar. ×0,8; Przygnębienie ×2 (Zabójcza); Pycha ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
-*Opis:* Korpus BongBong [Pomarańczowy]
+*Opis:* Korpus Bąbąbek [pomarańczowy]
 
 ##### Umiejętność: Doskok (×2)
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          4 |         +6 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Przebicie |          4 |         +6 |      1 |    1 |
 
 ##### Umiejętność: Pochrupywanie (×2)
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          4 |         +4 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Przebicie |          4 |         +4 |      2 |    1 |
 
 ##### Umiejętność: Uzupełnienie bąbelków o smaku pomarańczy
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          4 |         +3 |      3 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Przebicie |          4 |         +3 |      3 |    1 |
 
 ##### Umiejętność: Szczypta bąbelkowego smaku
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          5 |         +3 |      3 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Przebicie |          5 |         +3 |      3 |    1 |
 
 **Pasywki:**
 
@@ -461,39 +461,39 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                                                             |
-| ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                                                   |
-| HP                | 438 (+30,2 za poziom)                                                                                                                                                               |
-| Szybkość          | 1–3                                                                                                                                                                                 |
-| Progi przełamania | 70% / 40% / 0%                                                                                                                                                                      |
-| Odporności        | Cięcie ×0,75; Kłucie ×1,5; Obuch ×0,5; Gniew ×2 (Zabójcza); Obżar. ×0,75 (Odporna); Przygnębienie ×2 (Zabójcza); Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                                    |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Poziom            | —                                                                                                                                                                                          |
+| HP                | 438 (+30,2 za poziom)                                                                                                                                                                      |
+| Szybkość          | 1–3                                                                                                                                                                                        |
+| Progi przełamania | 70% / 40% / 0%                                                                                                                                                                             |
+| Odporności        | Cięcie ×0,75; Przebicie ×1,5; Uderzenie ×0,5; Gniew ×2 (Zabójcza); Obżar. ×0,75 (Odporna); Przygnębienie ×2 (Zabójcza); Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
-*Opis:* Korpus BunBun [Wyciskarka Soku - Pomarańczowa]
+*Opis:* Korpus Bąbąbek [wyciskarka - pomarańcza]
 
 ##### Umiejętność: Przeżuwanie
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          7 |         +7 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Przebicie |          7 |         +7 |      1 |    1 |
 
 ##### Umiejętność: Napełnianie średniego bąbla pomarańczowego
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          7 |         +4 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Przebicie |          7 |         +4 |      2 |    1 |
 
 ##### Umiejętność: Mocniej i więcej
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          7 |         +3 |      3 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Przebicie |          7 |         +3 |      3 |    1 |
 
 ##### Umiejętność: Pożeranie karmy dla rozmnażania Bąbąbków
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          7 |         +3 |      4 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Przebicie |          7 |         +3 |      4 |    1 |
 
 **Pasywki:**
 

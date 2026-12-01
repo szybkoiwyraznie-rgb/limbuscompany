@@ -102,7 +102,7 @@ Saude stumbled into the truck, short of breath. She was bleeding and covered in 
 A broken pistol hung from her waist. It was impossible not to notice the still-fresh gashes and wounds on her.
 The first thing that caught my attention, however, was the stump right where her left arm used to be.
 
-### Etap 9-2 · Pajęcza Nić
+### Etap 9-2 · Pajęczyny
 
 *— Przed walką —*
 
@@ -1954,7 +1954,7 @@ Back to the present...
 **Moses:** Yes. The Abnormality whose vines never release their hold until its pure-white body of cotton is stained blood-red.
 **Moses:** We'll make them face the Drenched Gossypium.
 
-### Etap 9-25 · Wstrząsowa Stonoga
+### Etap 9-25 · Skolopendra Porażająca
 
 *— Przed walką —*
 
@@ -4313,7 +4313,7 @@ And I see a face that much resembles Ryōshū's, only wrinkled and older.
 **Rodion:** They oughta be doing fine, right? I mean, things were pretty peachy for us too... right up until what happened to Greg.
 **Vergilius:** Hmm...
 
-### Etap 9-46 · Oczekiwanie
+### Etap 9-46 · Czekanie
 
 *— Przed walką —*
 
@@ -5145,7 +5145,7 @@ Araya has entered the fathoms of Ryōshū, and at the same time, she exists outs
 **Araya:** *I'll teach you one last time, okay?*
 **Ryōshū:** And so, little by little, I forget the smile I can never afford to lose...
 
-### Etap 9-50 · Pajęcza Nić
+### Etap 9-50 · Pajęczyny
 
 *— Przed walką —*
 

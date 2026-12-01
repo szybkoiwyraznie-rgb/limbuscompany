@@ -512,13 +512,13 @@ The call dropped before any of us even had the chance to say anything.
 **Dante:** We don't have a choice... Come on, let's go!
 I put the radio back in my pocket and began running up the stairs.
 
-### Etap 7 · Kim w Słomkowym Kapeluszu i Towarzysze
+### Etap 7 · Kim w Bambusowym Kapeluszu i Towarzysze
 
 *Miejsce: Budynek Yong-jin*
 
 > Aeng-du bez wytchnienia wycina kolejnych wrogów w budynku, rozpaczliwie szukając swojego mentora — Kima w Słomkowym Kapeluszu.
 > Jej rany z pewnością jeszcze się nie zagoiły… To musi być czysta determinacja.
-> Jakim człowiekiem był właściwie Kim w Słomkowym Kapeluszu?
+> Jakim człowiekiem był właściwie Kim w Bambusowym Kapeluszu?
 
 *— Przed walką —*
 
@@ -741,7 +741,7 @@ Aeng-du's hands tremble as they wrap around the doorknob.
 She slammed the door open...
 ... only to come face-to-face with a Distortion.
 
-### Etap 11 · Kim w Słomkowym Kapeluszu
+### Etap 11 · Kim w Bambusowym Kapeluszu
 
 *Miejsce: Budynek Yong-jin*
 

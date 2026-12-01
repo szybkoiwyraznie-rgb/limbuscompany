@@ -144,7 +144,7 @@
       "en_sha256": "e0a0c6f52ef7bd8e24d2f8853e7bf339dc0c4a7238437b3ead56ad75e30b7462"
     },
     "dataList[id=9004602].desc": {
-      "pl": "Otrzymuje połowę obrażeń od <sprite name=\"Laceration\"><color=#f8c200><u><link=\"Laceration\">Krwawienia</link></u></color> i <sprite name=\"Combustion\"><color=#f8c200><u><link=\"Combustion\">Podpalenia</link></u></color>.",
+      "pl": "Otrzymuje połowę obrażeń od <sprite name=\"Laceration\"><color=#f8c200><u><link=\"Laceration\">Krwawienia</link></u></color> i <sprite name=\"Combustion\"><color=#f8c200><u><link=\"Combustion\">Oparzenia</link></u></color>.",
       "kr_sha256": "2a76fe97fc8535104461bbba96bcc0cac9428b76261ab5f79edabaf13ca94af4",
       "en_sha256": "a9634d6d38d3a03955ba92c049fd2183da409f81a5202228f119baab5baaf50f",
       "origin": "ai"
@@ -166,7 +166,7 @@
       "en_sha256": "d17cc6d4f266a5b7ba92e83ff97aee881db5eda40185ab539941cfdc63df3dfa"
     },
     "dataList[id=9004604].desc": {
-      "pl": "Otrzymuje +30% obrażeń od <sprite name=\"Burst\"><color=#f8c200><u><link=\"Burst\">Rozdarcia</link></u></color> (zaokrąglone w dół)",
+      "pl": "Otrzymuje +30% obrażeń od <sprite name=\"Burst\"><color=#f8c200><u><link=\"Burst\">Rozerwania</link></u></color> (zaokrąglone w dół)",
       "kr_sha256": "573c823e83c795ae046f83cfa4a4641744d6e37c58858bceebbdd9575a7864a1",
       "en_sha256": "1e4225951992855d30b91ce01e4fce704b1b7fd632c9c4b3d52783be4f538984",
       "origin": "ai"
@@ -177,7 +177,7 @@
       "en_sha256": "a583701ce335422f7ca41a485f448f53c6624c9f7eb93d1f020b5c6149e9308b"
     },
     "dataList[id=9004901].desc": {
-      "pl": "po przejściu w stan Przełamania, nakłada o 1 mniej Rozdarcia i Liczników Rozdarcia",
+      "pl": "po przejściu w stan Przełamania, nakłada o 1 mniej Rozerwania i Liczników Rozerwania",
       "kr_sha256": "e05413e9811f3587f088a9e736f12cc498fccc388e09d65cf7f70f26e8caa775",
       "en_sha256": "7f7ddca201015e42a6cf6610ca786518736402491c1d538be637a1cdb13daa15",
       "origin": "ai"
@@ -188,7 +188,7 @@
       "en_sha256": "62ac3f6c76fb0212cb8a2528e2039ac3090522f8df1292d1f858ad88f48004d9"
     },
     "dataList[id=9005001].desc": {
-      "pl": "po przejściu w stan Przełamania, nakłada o 1 mniej Wstrząsu i Liczników Wstrząsu",
+      "pl": "po przejściu w stan Przełamania, nakłada o 1 mniej Drżenia i Liczników Drżenia",
       "kr_sha256": "5bfe8cced2dd4ea2978f8ac80f9d41ebacd9c1b06341eb3947f92f592cb9a90d",
       "en_sha256": "f90f6081442a485b1d4b88a834cd52bd7e36f1c70b10809f16e666709b5db0b8",
       "origin": "ai"
@@ -419,7 +419,7 @@
       "en_sha256": "928f3b08acfd4e693addf1b2911f9361644a466a5cd0ab182c92aec19bea94ef"
     },
     "dataList[id=9100702].desc": {
-      "pl": "po przejściu w stan Przełamania, nakłada o 3 mniej Rozdarcia i Liczników Rozdarcia",
+      "pl": "po przejściu w stan Przełamania, nakłada o 3 mniej Rozerwania i Liczników Rozerwania",
       "kr_sha256": "9fe309434827c16c50ca75a0dbcf00edebf7342a2ecf376a0ab622e7ae1fc038",
       "en_sha256": "5bc1255286ea007a073aa1edf3b3945731d41e790d1c03f52d13effa6baaf022",
       "origin": "ai"
@@ -430,7 +430,7 @@
       "en_sha256": "41c71cc2d982b9879e8920fb6b0a3e63dd204142c93d7913b16005c6ad54f5e3"
     },
     "dataList[id=9100703].desc": {
-      "pl": "po przejściu w stan Przełamania, nakłada o 3 mniej Wstrząsu i Liczników Wstrząsu",
+      "pl": "po przejściu w stan Przełamania, nakłada o 3 mniej Drżenia i Liczników Drżenia",
       "kr_sha256": "a1651a2a990fc63e5cfc564925574bdcab55868096d0ba6998f99c3210f546e1",
       "en_sha256": "0b81270e4ccdfb831705011ea849020ff617511a1e6a2ae1cec2b83d20cff73f",
       "origin": "ai"
@@ -452,7 +452,7 @@
       "en_sha256": "c389b07a8c06ccc654686f9df0940bfd9c9ffc1ec9f1128514f1dd1928d58bb3"
     },
     "dataList[id=9100802].desc": {
-      "pl": "nakłada o więcej Wstrząsu w zależności od liczby sojuszników, którzy zginęli w tej fali",
+      "pl": "nakłada o więcej Drżenia w zależności od liczby sojuszników, którzy zginęli w tej fali",
       "kr_sha256": "b5d958adbed65bc27c53a198f24d6000e42afb90b0973a34cc6544bac50834a1",
       "en_sha256": "6123d25b68cf39bd2c4dd1af22b9d3aee103b5dcabb92f7abd28fa0b25583bb9",
       "origin": "ai"
@@ -463,7 +463,7 @@
       "en_sha256": "61d929cccb0f98b67d9efa57937a86356691ef2f2a50862ddd3c7342bfbed6bc"
     },
     "dataList[id=9100803].desc": {
-      "pl": "gdy zostanie sam, co turę zyskuje 1 Resonant i 1 Synchronizację Wstrząsu.",
+      "pl": "gdy zostanie sam, co turę zyskuje 1 Resonant i 1 Synchronizację Drżenia.",
       "kr_sha256": "8915052b9de9522f9a2cbcea9b8e8221e247194a9e3a1d91d751a3761018dd96",
       "en_sha256": "96f16048b9cc5655e1ef35ee784c8ed7e7b328591ba3d0c391b23175b3c42b02",
       "origin": "ai"

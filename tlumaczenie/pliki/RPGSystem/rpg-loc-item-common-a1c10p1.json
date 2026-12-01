@@ -637,7 +637,7 @@
       "origin": "ai"
     },
     "dataList[key=I990309].statText": {
-      "pl": "Po wejściu do walki w Zacienionym nakłada wszystkim wrogom 2 <color=#F8C200>Moc Wstrząsu</color> i +2 <color=#F8C200>Licznik Wstrząsu</color>\n\nW walce w Zacienionym, gdy sojusznik zostanie trafiony, otrzymuje +2 <color=#F8C200>Liczba Ładowań</color> (5 razy na turę)",
+      "pl": "Po wejściu do walki w Zacienionym nakłada wszystkim wrogom 2 <color=#F8C200>Moc Drżenia</color> i +2 <color=#F8C200>Licznik Drżenia</color>\n\nW walce w Zacienionym, gdy sojusznik zostanie trafiony, otrzymuje +2 <color=#F8C200>Liczba Ładunków</color> (5 razy na turę)",
       "kr_sha256": "0ef1ad0ebfe88f7b72c7b91945c77e02c718f2e37ab8d3535d3e42c20ead743f",
       "en_sha256": "96af1fffbbcc71df117192d2d1b2b6edd2c730f8c25d6b70a3211c52db83a432",
       "origin": "ai"
@@ -655,7 +655,7 @@
       "origin": "ai"
     },
     "dataList[key=I990310].statText": {
-      "pl": "W Symbolicznym przy trafieniu 20% szans na otrzymywane <color=#fe4b48>Obrażenia</color> -20% (zaokrąglone w dół)\n\nPo wejściu do walki w Zacienionym wszyscy Grzesznicy otrzymują +4 <color=#F8C200>Liczba Ładowań</color>",
+      "pl": "W Symbolicznym przy trafieniu 20% szans na otrzymywane <color=#fe4b48>Obrażenia</color> -20% (zaokrąglone w dół)\n\nPo wejściu do walki w Zacienionym wszyscy Grzesznicy otrzymują +4 <color=#F8C200>Liczba Ładunków</color>",
       "kr_sha256": "cbcfb67af54ab6e5e8814e60506f991ee8eb9d87e00ec13e3e90b7e522917857",
       "en_sha256": "846212a26733cd49ab829a06ccaa2eaad9a5cdb8a212e397a98453183e0ddcef",
       "origin": "ai"

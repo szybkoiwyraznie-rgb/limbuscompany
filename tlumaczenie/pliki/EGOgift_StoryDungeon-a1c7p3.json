@@ -1,7 +1,7 @@
 {
   "entries": {
     "dataList[id=2047].desc": {
-      "pl": "Przy zdobyciu tego Daru E.G.O stosuje w lochu następujące efekty\n• Poziom Don Quixote rośnie do 50\n• Etap Synchronizacji Tożsamości Don Quixote i etap Interpretacji Anomalii E.G.O rosną do 4. etapu\n(jeżeli Poziom, Synchronizacja lub Interpretacja Anomalii mają wyższe wartości, są zachowywane.)",
+      "pl": "Przy zdobyciu tego E.G.O Gift stosuje w lochu następujące efekty\n• Poziom Don Quixote rośnie do 50\n• Etap Synchronizacji Tożsamości Don Quixote i etap Interpretacji Anomalii E.G.O rosną do 4. etapu\n(jeżeli Poziom, Synchronizacja lub Interpretacja Anomalii mają wyższe wartości, są zachowywane.)",
       "kr_sha256": "3e72b8ccd5db64974e3ea310b9820bf1585b36e1e7ae2abee95c6075221f6c30",
       "en_sha256": "e79b2154dd9c83bee5e3d1af6790a34f0c2b531be3d6ae57786dde76cb4c0da2",
       "origin": "ai"

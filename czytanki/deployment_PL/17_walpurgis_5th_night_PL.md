@@ -12,16 +12,16 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Wystąpienia w tej części: ×102 w 4 spotkaniach (poz. 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50) · też jako wsparcie.*
 
-| Parametr          | Wartość                                                |
-| ----------------- | ------------------------------------------------------ |
-| Poziom            | 3                                                      |
-| HP                | 20 (+0,64 za poziom)                                   |
-| Szybkość          | 1–4                                                    |
-| Sloty akcji       | start: 1/1/1/1 · maks. 1                               |
-| Progi przełamania | 70% / 0%                                               |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45         |
-| Typ paniki        | Kościół                                                |
-| Odporności        | Kłucie ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                   |
+| ----------------- | --------------------------------------------------------- |
+| Poziom            | 3                                                         |
+| HP                | 20 (+0,64 za poziom)                                      |
+| Szybkość          | 1–4                                                       |
+| Sloty akcji       | start: 1/1/1/1 · maks. 1                                  |
+| Progi przełamania | 70% / 0%                                                  |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45            |
+| Typ paniki        | Kościół                                                   |
+| Odporności        | Przebicie ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Zyskując [Dym] lub Licznik [Dym] w walce, zyskaj dodatkowo +1.
 Początek Tury: zyskaj 3 [Wrażliwość], 2 [Wzrost Obrażeń] i 1 [Wzrost Mocy Obrony]
@@ -32,21 +32,21 @@ Początek Tury: zyskaj 3 [Wrażliwość], 4 [Wzrost Obrażeń] i 2 [Wzrost Mocy 
 
 ##### Umiejętność: Dokąd prowadzi Zębatka
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          3 |         +4 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Gniew  | Przebicie |          3 |         +4 |      2 |    1 |
 
 ##### Umiejętność: Mięsna zębatka: Zatrzymanie
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          4 |         +5 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Uderzenie |          4 |         +5 |      2 |    1 |
 
 ##### Umiejętność: Para
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          5 |         +6 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Przebicie |          5 |         +6 |      2 |    1 |
 
 ##### Umiejętność: Rozkaz uniku
 
@@ -66,16 +66,16 @@ Początek Tury: zyskaj 3 [Wrażliwość], 4 [Wzrost Obrażeń] i 2 [Wzrost Mocy 
 
 *Wystąpienia w tej części: ×72 w 4 spotkaniach (poz. 40, 41, 42, 43, 44, 45, 46, 47, 48, 50) · też jako wsparcie.*
 
-| Parametr          | Wartość                                                |
-| ----------------- | ------------------------------------------------------ |
-| Poziom            | 3                                                      |
-| HP                | 20 (+0,64 za poziom)                                   |
-| Szybkość          | 2–4                                                    |
-| Sloty akcji       | start: 1/1/1/1 · maks. 1                               |
-| Progi przełamania | 70% / 0%                                               |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45         |
-| Typ paniki        | Kościół                                                |
-| Odporności        | Kłucie ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                   |
+| ----------------- | --------------------------------------------------------- |
+| Poziom            | 3                                                         |
+| HP                | 20 (+0,64 za poziom)                                      |
+| Szybkość          | 2–4                                                       |
+| Sloty akcji       | start: 1/1/1/1 · maks. 1                                  |
+| Progi przełamania | 70% / 0%                                                  |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45            |
+| Typ paniki        | Kościół                                                   |
+| Odporności        | Przebicie ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Zyskując [Dym] lub Licznik [Dym] w walce, zyskaj dodatkowo +1.
 Początek Tury: zyskaj 3 [Wrażliwość], 2 [Wzrost Obrażeń] i 1 [Wzrost Mocy Obrony]
@@ -86,21 +86,21 @@ Początek Tury: zyskaj 3 [Wrażliwość], 4 [Wzrost Obrażeń] i 2 [Wzrost Mocy 
 
 ##### Umiejętność: Za Zębatką
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          4 |         +4 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Gniew  | Przebicie |          4 |         +4 |      2 |    1 |
 
 ##### Umiejętność: Mięsna zębatka: Pochwycenie
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          4 |         +5 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Uderzenie |          4 |         +5 |      2 |    1 |
 
 ##### Umiejętność: Rozkaz zasadzki
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          6 |         +5 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Przebicie |          6 |         +5 |      2 |    1 |
 
 ##### Umiejętność: Rozkaz uniku
 
@@ -120,16 +120,16 @@ Początek Tury: zyskaj 3 [Wrażliwość], 4 [Wzrost Obrażeń] i 2 [Wzrost Mocy 
 
 *Wystąpienia w tej części: ×40 w 4 spotkaniach (poz. 40, 41, 42, 44, 45, 46, 47, 48, 49, 50) · też jako wsparcie.*
 
-| Parametr          | Wartość                                                |
-| ----------------- | ------------------------------------------------------ |
-| Poziom            | 3                                                      |
-| HP                | 54 (+1,86 za poziom)                                   |
-| Szybkość          | 1–3                                                    |
-| Sloty akcji       | start: 1/1/1/1 · maks. 1                               |
-| Progi przełamania | 40% / -20%                                             |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45         |
-| Typ paniki        | Kościół                                                |
-| Odporności        | Kłucie ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                   |
+| ----------------- | --------------------------------------------------------- |
+| Poziom            | 3                                                         |
+| HP                | 54 (+1,86 za poziom)                                      |
+| Szybkość          | 1–3                                                       |
+| Sloty akcji       | start: 1/1/1/1 · maks. 1                                  |
+| Progi przełamania | 40% / -20%                                                |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45            |
+| Typ paniki        | Kościół                                                   |
+| Odporności        | Przebicie ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Zyskując [Dym] lub Licznik [Dym] w walce, zyskaj dodatkowo +1.
 Początek Tury: zyskaj 3 [Wrażliwość], 2 [Wzrost Obrażeń] i 1 [Wzrost Mocy Obrony]
@@ -140,27 +140,27 @@ Początek Tury: zyskaj 3 [Wrażliwość], 4 [Wzrost Obrażeń] i 2 [Wzrost Mocy 
 
 ##### Umiejętność: Mięsna zębatka: Rozkaz
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          4 |         +8 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Gniew  | Przebicie |          4 |         +8 |      1 |    1 |
 
 ##### Umiejętność: Myślowa zębatka: Pobór
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          5 |         +8 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Uderzenie |          5 |         +8 |      1 |    1 |
 
 ##### Umiejętność: Mięsna zębatka: Ograniczenie
 
-| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Kłucie |          6 |         +5 |      2 |    1 |
+| Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Przebicie |          6 |         +5 |      2 |    1 |
 
 ##### Umiejętność: Myślowa zębatka: Zwolnienie
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          4 |         +4 |      3 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Przebicie |          4 |         +4 |      3 |    1 |
 
 ##### Umiejętność: Myślowa zębatka: Para
 
@@ -200,16 +200,16 @@ Początek Tury: zyskaj 3 [Wrażliwość], 4 [Wzrost Obrażeń] i 2 [Wzrost Mocy 
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr          | Wartość                                                |
-| ----------------- | ------------------------------------------------------ |
-| Poziom            | 3                                                      |
-| HP                | 40 (+1,33 za poziom)                                   |
-| Szybkość          | 1–4                                                    |
-| Sloty akcji       | start: 1/1/1/1 · maks. 1                               |
-| Progi przełamania | 70% / 0%                                               |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45         |
-| Typ paniki        | Kościół                                                |
-| Odporności        | Kłucie ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                   |
+| ----------------- | --------------------------------------------------------- |
+| Poziom            | 3                                                         |
+| HP                | 40 (+1,33 za poziom)                                      |
+| Szybkość          | 1–4                                                       |
+| Sloty akcji       | start: 1/1/1/1 · maks. 1                                  |
+| Progi przełamania | 70% / 0%                                                  |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45            |
+| Typ paniki        | Kościół                                                   |
+| Odporności        | Przebicie ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Zyskując [Dym] lub Licznik [Dym] w walce, zyskaj dodatkowo +1.
 Początek Tury: zyskaj 3 [Wrażliwość], 2 [Wzrost Obrażeń] i 1 [Wzrost Mocy Obrony]
@@ -220,21 +220,21 @@ Początek Tury: zyskaj 3 [Wrażliwość], 4 [Wzrost Obrażeń] i 2 [Wzrost Mocy 
 
 ##### Umiejętność: Dokąd prowadzi Zębatka
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          3 |         +4 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Gniew  | Przebicie |          3 |         +4 |      2 |    1 |
 
 ##### Umiejętność: Mięsna zębatka: Zatrzymanie
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          4 |         +5 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Uderzenie |          4 |         +5 |      2 |    1 |
 
 ##### Umiejętność: Para
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          5 |         +6 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Przebicie |          5 |         +6 |      2 |    1 |
 
 ##### Umiejętność: Rozkaz uniku
 
@@ -254,16 +254,16 @@ Początek Tury: zyskaj 3 [Wrażliwość], 4 [Wzrost Obrażeń] i 2 [Wzrost Mocy 
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr          | Wartość                                                |
-| ----------------- | ------------------------------------------------------ |
-| Poziom            | 3                                                      |
-| HP                | 40 (+1,33 za poziom)                                   |
-| Szybkość          | 2–4                                                    |
-| Sloty akcji       | start: 1/1/1/1 · maks. 1                               |
-| Progi przełamania | 70% / 0%                                               |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45         |
-| Typ paniki        | Kościół                                                |
-| Odporności        | Kłucie ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                   |
+| ----------------- | --------------------------------------------------------- |
+| Poziom            | 3                                                         |
+| HP                | 40 (+1,33 za poziom)                                      |
+| Szybkość          | 2–4                                                       |
+| Sloty akcji       | start: 1/1/1/1 · maks. 1                                  |
+| Progi przełamania | 70% / 0%                                                  |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45            |
+| Typ paniki        | Kościół                                                   |
+| Odporności        | Przebicie ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Zyskując [Dym] lub Licznik [Dym] w walce, zyskaj dodatkowo +1.
 Początek Tury: zyskaj 3 [Wrażliwość], 2 [Wzrost Obrażeń] i 1 [Wzrost Mocy Obrony]
@@ -274,21 +274,21 @@ Początek Tury: zyskaj 3 [Wrażliwość], 4 [Wzrost Obrażeń] i 2 [Wzrost Mocy 
 
 ##### Umiejętność: Za Zębatką
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          4 |         +4 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Gniew  | Przebicie |          4 |         +4 |      2 |    1 |
 
 ##### Umiejętność: Mięsna zębatka: Pochwycenie
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          4 |         +5 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Uderzenie |          4 |         +5 |      2 |    1 |
 
 ##### Umiejętność: Rozkaz zasadzki
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          6 |         +5 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Przebicie |          6 |         +5 |      2 |    1 |
 
 ##### Umiejętność: Rozkaz uniku
 
@@ -308,16 +308,16 @@ Początek Tury: zyskaj 3 [Wrażliwość], 4 [Wzrost Obrażeń] i 2 [Wzrost Mocy 
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr          | Wartość                                                |
-| ----------------- | ------------------------------------------------------ |
-| Poziom            | 3                                                      |
-| HP                | 90 (+3,1 za poziom)                                    |
-| Szybkość          | 1–3                                                    |
-| Sloty akcji       | start: 1/1/1/1 · maks. 1                               |
-| Progi przełamania | 40% / -20%                                             |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45         |
-| Typ paniki        | Kościół                                                |
-| Odporności        | Kłucie ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                   |
+| ----------------- | --------------------------------------------------------- |
+| Poziom            | 3                                                         |
+| HP                | 90 (+3,1 za poziom)                                       |
+| Szybkość          | 1–3                                                       |
+| Sloty akcji       | start: 1/1/1/1 · maks. 1                                  |
+| Progi przełamania | 40% / -20%                                                |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45            |
+| Typ paniki        | Kościół                                                   |
+| Odporności        | Przebicie ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Zyskując [Dym] lub Licznik [Dym] w walce, zyskaj dodatkowo +1.
 Początek Tury: zyskaj 3 [Wrażliwość], 2 [Wzrost Obrażeń] i 1 [Wzrost Mocy Obrony]
@@ -328,27 +328,27 @@ Początek Tury: zyskaj 3 [Wrażliwość], 4 [Wzrost Obrażeń] i 2 [Wzrost Mocy 
 
 ##### Umiejętność: Mięsna zębatka: Rozkaz
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          4 |         +8 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Gniew  | Przebicie |          4 |         +8 |      1 |    1 |
 
 ##### Umiejętność: Myślowa zębatka: Pobór
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          5 |         +8 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Uderzenie |          5 |         +8 |      1 |    1 |
 
 ##### Umiejętność: Mięsna zębatka: Ograniczenie
 
-| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Kłucie |          6 |         +5 |      2 |    1 |
+| Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Przebicie |          6 |         +5 |      2 |    1 |
 
 ##### Umiejętność: Myślowa zębatka: Zwolnienie
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          4 |         +4 |      3 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Przebicie |          4 |         +4 |      3 |    1 |
 
 ##### Umiejętność: Myślowa zębatka: Para
 

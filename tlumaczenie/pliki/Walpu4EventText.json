@@ -121,7 +121,7 @@
       "origin": "ai"
     },
     "dataList[id=missionConditionTitle_10030].content": {
-      "pl": "Ukończ Tłumienie, zadając jednemu wrogowi w jednej turze Podpalenie (specjalne), Krwawienie, Rozdarcie albo Zatonięcie (specjalne) 8 razy lub więcej",
+      "pl": "Ukończ Tłumienie, zadając jednemu wrogowi w jednej turze Oparzenie (specjalne), Krwawienie, Rozerwanie albo Zatonięcie (specjalne) 8 razy lub więcej",
       "kr_sha256": "336e6110bad5d31ba4546b9c9869bb36db317a5041a5c96a8df56fd342431acf",
       "en_sha256": "329ef79411f9fc37a2b4c8229b8553b77d78ee4acd4f950513592d2dcf9008ce",
       "origin": "ai"
@@ -187,7 +187,7 @@
       "origin": "ai"
     },
     "dataList[id=missionConditionTitle_20030].content": {
-      "pl": "Ukończ Tłumienie, zadając jednemu wrogowi w jednej turze Podpalenie (specjalne), Krwawienie, Rozdarcie albo Zatonięcie (specjalne) 18 razy lub więcej",
+      "pl": "Ukończ Tłumienie, zadając jednemu wrogowi w jednej turze Oparzenie (specjalne), Krwawienie, Rozerwanie albo Zatonięcie (specjalne) 18 razy lub więcej",
       "kr_sha256": "a93f226c82e5ecfb71425819a463d7d4aba7b751334aef90cdd36d8789465f62",
       "en_sha256": "f5a69d137bcacc54b90e24a1150995ebf8c7a5f08fe13ecc945ce46c8da6779f",
       "origin": "ai"

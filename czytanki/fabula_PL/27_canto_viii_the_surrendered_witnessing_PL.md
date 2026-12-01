@@ -4189,7 +4189,7 @@ Jia Xichun stood dumbfounded, still processing the situation.
 And I still had no idea what Hong Lu was looking at.
 That's how the Family Hierarch war... came to a close.
 
-### Etap 8-21 · Głowa Rodu Hongyuanu
+### Etap 8-21 · Władca Hongyuan
 
 *— Przed walką —*
 

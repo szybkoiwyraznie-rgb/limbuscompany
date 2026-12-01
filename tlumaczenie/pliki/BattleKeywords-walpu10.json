@@ -25,7 +25,7 @@
       "origin": "ai"
     },
     "dataList[id=DawnOfficeStigmaSOne].desc": {
-      "pl": "- Maks. stosów: 30\n- Na początku tury zyskuje 1 Podpalenie za każde 5 stosów\n- Na początku tury zyskuje +1 Licznika Podpalenia za każde 10 stosów\n- Od 10 stosów podstawowe Umiejętności nadają wrogom +1 więcej Mocy Podpalenia\n- Od 20 stosów podstawowe Umiejętności nadają wrogom +1 więcej Licznika Podpalenia",
+      "pl": "- Maks. stosów: 30\n- Na początku tury zyskuje 1 Oparzenie za każde 5 stosów\n- Na początku tury zyskuje +1 Licznika Oparzenia za każde 10 stosów\n- Od 10 stosów podstawowe Umiejętności nadają wrogom +1 więcej Mocy Oparzenia\n- Od 20 stosów podstawowe Umiejętności nadają wrogom +1 więcej Licznika Oparzenia",
       "kr_sha256": "eb9278700d3838d1c09710a54442ce22e4ecd997493aa00e93537e966fc148fb",
       "en_sha256": "2606c8a4fe5e0e5574695ab0b8d5f2da36ea49af8596fb88cd7c847149383ae7",
       "origin": "ai"
@@ -43,7 +43,7 @@
       "origin": "ai"
     },
     "dataList[id=DawnOfficeStigmaSThree].desc": {
-      "pl": "- Maks. stosów: 30\n- Na początku tury zyskuje 1 Podpalenie za każde 5 stosów\n- Na początku tury zyskuje +1 Licznika Podpalenia za każde 10 stosów\n- Od 10 stosów podstawowe Umiejętności nadają wrogom +1 więcej Mocy Podpalenia\n- Od 20 stosów podstawowe Umiejętności nadają wrogom +1 więcej Licznika Podpalenia",
+      "pl": "- Maks. stosów: 30\n- Na początku tury zyskuje 1 Oparzenie za każde 5 stosów\n- Na początku tury zyskuje +1 Licznika Oparzenia za każde 10 stosów\n- Od 10 stosów podstawowe Umiejętności nadają wrogom +1 więcej Mocy Oparzenia\n- Od 20 stosów podstawowe Umiejętności nadają wrogom +1 więcej Licznika Oparzenia",
       "kr_sha256": "eb9278700d3838d1c09710a54442ce22e4ecd997493aa00e93537e966fc148fb",
       "en_sha256": "2606c8a4fe5e0e5574695ab0b8d5f2da36ea49af8596fb88cd7c847149383ae7",
       "origin": "ai"
@@ -61,7 +61,7 @@
       "origin": "ai"
     },
     "dataList[id=DawnOfficeStigmaSTwo].desc": {
-      "pl": "- Maks. stosów: 30\n- Na początku tury zyskuje 1 Podpalenie za każde 5 stosów\n- Na początku tury zyskuje +1 Licznika Podpalenia za każde 10 stosów\n- Od 10 stosów podstawowe Umiejętności nadają wrogom +1 więcej Mocy Podpalenia\n- Od 20 stosów podstawowe Umiejętności nadają wrogom +1 więcej Licznika Podpalenia",
+      "pl": "- Maks. stosów: 30\n- Na początku tury zyskuje 1 Oparzenie za każde 5 stosów\n- Na początku tury zyskuje +1 Licznika Oparzenia za każde 10 stosów\n- Od 10 stosów podstawowe Umiejętności nadają wrogom +1 więcej Mocy Oparzenia\n- Od 20 stosów podstawowe Umiejętności nadają wrogom +1 więcej Licznika Oparzenia",
       "kr_sha256": "eb9278700d3838d1c09710a54442ce22e4ecd997493aa00e93537e966fc148fb",
       "en_sha256": "2606c8a4fe5e0e5574695ab0b8d5f2da36ea49af8596fb88cd7c847149383ae7",
       "origin": "ai"
@@ -79,7 +79,7 @@
       "origin": "ai"
     },
     "dataList[id=DawnOfficeStigmaYOne].desc": {
-      "pl": "- Maks. stosów: 30\n- Przy trafieniu podstawową Umiejętnością zyskuje 3 stosy\n · Jeśli to Umiejętność 1 użyta przez pasyw „Biuro Jutrzenka - Starszy kolega”, dodatkowo +1 stos\n · Jeśli cel ma Podpalenie, dodatkowo +1 stos\n- Na koniec tury, powyżej 20 stosów, w następnej turze otrzymuje Podpalenie równe połowie nadwyżki (zaokrąglone w dół)\n · Przy 30 stosach zamiast tego otrzymuje 5 Podpalenia i +2 Licznika Podpalenia",
+      "pl": "- Maks. stosów: 30\n- Przy trafieniu podstawową Umiejętnością zyskuje 3 stosy\n · Jeśli to Umiejętność 1 użyta przez pasyw „Biuro Jutrzenka - Starszy kolega”, dodatkowo +1 stos\n · Jeśli cel ma Oparzenie, dodatkowo +1 stos\n- Na koniec tury, powyżej 20 stosów, w następnej turze otrzymuje Oparzenie równe połowie nadwyżki (zaokrąglone w dół)\n · Przy 30 stosach zamiast tego otrzymuje 5 Oparzenia i +2 Licznika Oparzenia",
       "kr_sha256": "1fc5cadb2c0b1acbb216496fec20b260d017a4abd9b15b114ad13791fa24d8fa",
       "en_sha256": "809202eec970797c2b7eb60d7d40298875ae079bca0c0fcb095187216aa7b293",
       "origin": "ai"
@@ -97,7 +97,7 @@
       "origin": "ai"
     },
     "dataList[id=DawnOfficeStigmaYThree].desc": {
-      "pl": "- Maks. stosów: 30\n- Przy trafieniu podstawową Umiejętnością zyskuje 3 stosy\n · Jeśli to Umiejętność 1 użyta przez pasyw „Biuro Jutrzenka - Starszy kolega”, dodatkowo +1 stos\n · Jeśli cel ma Podpalenie, dodatkowo +1 stos\n- Na koniec tury, powyżej 20 stosów, w następnej turze otrzymuje Podpalenie równe połowie nadwyżki (zaokrąglone w dół)\n · Przy 30 stosach zamiast tego otrzymuje 5 Podpalenia i +2 Licznika Podpalenia",
+      "pl": "- Maks. stosów: 30\n- Przy trafieniu podstawową Umiejętnością zyskuje 3 stosy\n · Jeśli to Umiejętność 1 użyta przez pasyw „Biuro Jutrzenka - Starszy kolega”, dodatkowo +1 stos\n · Jeśli cel ma Oparzenie, dodatkowo +1 stos\n- Na koniec tury, powyżej 20 stosów, w następnej turze otrzymuje Oparzenie równe połowie nadwyżki (zaokrąglone w dół)\n · Przy 30 stosach zamiast tego otrzymuje 5 Oparzenia i +2 Licznika Oparzenia",
       "kr_sha256": "1fc5cadb2c0b1acbb216496fec20b260d017a4abd9b15b114ad13791fa24d8fa",
       "en_sha256": "809202eec970797c2b7eb60d7d40298875ae079bca0c0fcb095187216aa7b293",
       "origin": "ai"
@@ -115,7 +115,7 @@
       "origin": "ai"
     },
     "dataList[id=DawnOfficeStigmaYTwo].desc": {
-      "pl": "- Maks. stosów: 30\n- Przy trafieniu podstawową Umiejętnością zyskuje 3 stosy\n · Jeśli to Umiejętność 1 użyta przez pasyw „Biuro Jutrzenka - Starszy kolega”, dodatkowo +1 stos\n · Jeśli cel ma Podpalenie, dodatkowo +1 stos\n- Na koniec tury, powyżej 20 stosów, w następnej turze otrzymuje Podpalenie równe połowie nadwyżki (zaokrąglone w dół)\n · Przy 30 stosach zamiast tego otrzymuje 5 Podpalenia i +2 Licznika Podpalenia",
+      "pl": "- Maks. stosów: 30\n- Przy trafieniu podstawową Umiejętnością zyskuje 3 stosy\n · Jeśli to Umiejętność 1 użyta przez pasyw „Biuro Jutrzenka - Starszy kolega”, dodatkowo +1 stos\n · Jeśli cel ma Oparzenie, dodatkowo +1 stos\n- Na koniec tury, powyżej 20 stosów, w następnej turze otrzymuje Oparzenie równe połowie nadwyżki (zaokrąglone w dół)\n · Przy 30 stosach zamiast tego otrzymuje 5 Oparzenia i +2 Licznika Oparzenia",
       "kr_sha256": "1fc5cadb2c0b1acbb216496fec20b260d017a4abd9b15b114ad13791fa24d8fa",
       "en_sha256": "809202eec970797c2b7eb60d7d40298875ae079bca0c0fcb095187216aa7b293",
       "origin": "ai"
@@ -133,7 +133,7 @@
       "origin": "ai"
     },
     "dataList[id=DawnOffice_LowMorale].desc": {
-      "pl": "- Spadek Moralu\n- Zadaje -5% obrażeń wrogom z Podpaleniem\n- +5% do Progu Przełamania podnoszonego wrogom z Wstrząsem",
+      "pl": "- Spadek Moralu\n- Zadaje -5% obrażeń wrogom z Oparzeniem\n- +5% do Progu Przełamania podnoszonego wrogom z Drżeniem",
       "kr_sha256": "9029ec2136f61464d30d45ee5b985432990c5dbb26d92c20320e1f5db9186ac4",
       "en_sha256": "b29808e48c46d3153b8d132a157a76e8700869b741b348022660c21c6f49e23d",
       "origin": "ai"
@@ -145,7 +145,7 @@
       "origin": "ai"
     },
     "dataList[id=DawnOffice_Panic].desc": {
-      "pl": "- Panika\n- Zadaje -10% obrażeń wrogom z Podpaleniem\n- +10% do Progu Przełamania podnoszonego wrogom z Wstrząsem",
+      "pl": "- Panika\n- Zadaje -10% obrażeń wrogom z Oparzeniem\n- +10% do Progu Przełamania podnoszonego wrogom z Drżeniem",
       "kr_sha256": "3c6310d06b2a048dbe578a5ec233a9a12f6dea325ecc92c32fa80b5caee4e002",
       "en_sha256": "e88af7f179f2e6a35116c34e2aeeaf4273fbbe612cc0677768885d93be505df1",
       "origin": "ai"
@@ -169,7 +169,7 @@
       "origin": "ai"
     },
     "dataList[id=EmotionLevelOne].desc": {
-      "pl": "- Maks. stosów: 30\n- Moc Końcowa +1\n- Nie rośnie powyżej 19 stosów, dopóki wszyscy sojusznicy nie osiągną 19 stosów Poziomu Emocji\n- +3 stosy po wygranym Starciu, trafieniu awersem monety i zabiciu wroga\n- +1 stos po przegranej w Starciu, trafieniu rewersem monety i śmierci sojusznika\n- Na koniec tury, jeśli wszyscy sojusznicy mają 19 stosów Poziomu Emocji, zyskuje +1 stos i przechodzi do kolejnego etapu emocji\n\n[Efekt wyznaczonego Bibliotekarza]\n- Popiół: przy trafieniu nadaje atakującemu 1–3 Podpalenia, a z 40% szansą zyskuje na następną turę zdolność „Przy trafieniu Umiejętnością nadaje 1 Podpalenie” (bez kumulowania)",
+      "pl": "- Maks. stosów: 30\n- Moc Końcowa +1\n- Nie rośnie powyżej 19 stosów, dopóki wszyscy sojusznicy nie osiągną 19 stosów Poziomu Emocji\n- +3 stosy po wygranym Starciu, trafieniu awersem monety i zabiciu wroga\n- +1 stos po przegranej w Starciu, trafieniu rewersem monety i śmierci sojusznika\n- Na koniec tury, jeśli wszyscy sojusznicy mają 19 stosów Poziomu Emocji, zyskuje +1 stos i przechodzi do kolejnego etapu emocji\n\n[Efekt wyznaczonego Bibliotekarza]\n- Popiół: przy trafieniu nadaje atakującemu 1–3 Oparzenia, a z 40% szansą zyskuje na następną turę zdolność „Przy trafieniu Umiejętnością nadaje 1 Oparzenie” (bez kumulowania)",
       "kr_sha256": "055beb25fe8b924d57aea47b438b97cf1ba61cce12b212022bdca83f61f3468f",
       "en_sha256": "40844df6dc67875aaa8b85f533195b7e66fe7b540e483064b68968faf3ac6614",
       "origin": "ai"
@@ -181,7 +181,7 @@
       "origin": "ai"
     },
     "dataList[id=EmotionLevelThree].desc": {
-      "pl": "- Maks. stosów: 30\n- Moc Końcowa +3\n\n[Efekt wyznaczonego Bibliotekarza]\n- Popiół: przy trafieniu nadaje atakującemu 1–3 Podpalenia, a z 40% szansą zyskuje na następną turę zdolność „Przy trafieniu Umiejętnością nadaje 1 Podpalenie” (bez kumulowania)\n- Tęskny Uścisk Dawnych Dni: po wygranym Starciu 20% szans na wywołanie Wybuchu Wstrząsu u celu; szansa rośnie z każdym Starciem z tym samym celem (2% na Starcie, maks. 50%)\n- Łakomstwo: jeśli cel ataku otrzymał w tej turze obrażenia, przy trafieniu zadaje 1–3 obrażeń dodatkowych i leczy 2–5 HP",
+      "pl": "- Maks. stosów: 30\n- Moc Końcowa +3\n\n[Efekt wyznaczonego Bibliotekarza]\n- Popiół: przy trafieniu nadaje atakującemu 1–3 Oparzenia, a z 40% szansą zyskuje na następną turę zdolność „Przy trafieniu Umiejętnością nadaje 1 Oparzenie” (bez kumulowania)\n- Tęskny Uścisk Dawnych Dni: po wygranym Starciu 20% szans na wywołanie Wybuchu Drżenia u celu; szansa rośnie z każdym Starciem z tym samym celem (2% na Starcie, maks. 50%)\n- Łakomstwo: jeśli cel ataku otrzymał w tej turze obrażenia, przy trafieniu zadaje 1–3 obrażeń dodatkowych i leczy 2–5 HP",
       "kr_sha256": "f77a06b41a85e5a4d5008a6ab8706144d0820d6cd618c4ef0c8c754e89e5fdef",
       "en_sha256": "dc085ed866c6959336cec485fa49d9f53fbec051135aac3d96a687dc1993bc69",
       "origin": "ai"
@@ -193,7 +193,7 @@
       "origin": "ai"
     },
     "dataList[id=EmotionLevelTwo].desc": {
-      "pl": "- Maks. stosów: 30\n- Moc Końcowa +2\n- Nie rośnie powyżej 29 stosów, dopóki wszyscy sojusznicy nie osiągną 29 stosów Poziomu Emocji\n- +3 stosy po wygranym Starciu, trafieniu awersem monety i zabiciu wroga\n- +1 stos po przegranej w Starciu, trafieniu rewersem monety i śmierci sojusznika\n- Na koniec tury, jeśli wszyscy sojusznicy mają 29 stosów Poziomu Emocji, zyskuje +1 stos i przechodzi do kolejnego etapu emocji\n\n[Efekt wyznaczonego Bibliotekarza]\n- Popiół: przy trafieniu nadaje atakującemu 1–3 Podpalenia, a z 40% szansą zyskuje na następną turę zdolność „Przy trafieniu Umiejętnością nadaje 1 Podpalenie” (bez kumulowania)\n- Tęskny Uścisk Dawnych Dni: po wygranym Starciu 20% szans na wywołanie Wybuchu Wstrząsu u celu; szansa rośnie z każdym Starciem z tym samym celem (2% na Starcie, maks. 50%)",
+      "pl": "- Maks. stosów: 30\n- Moc Końcowa +2\n- Nie rośnie powyżej 29 stosów, dopóki wszyscy sojusznicy nie osiągną 29 stosów Poziomu Emocji\n- +3 stosy po wygranym Starciu, trafieniu awersem monety i zabiciu wroga\n- +1 stos po przegranej w Starciu, trafieniu rewersem monety i śmierci sojusznika\n- Na koniec tury, jeśli wszyscy sojusznicy mają 29 stosów Poziomu Emocji, zyskuje +1 stos i przechodzi do kolejnego etapu emocji\n\n[Efekt wyznaczonego Bibliotekarza]\n- Popiół: przy trafieniu nadaje atakującemu 1–3 Oparzenia, a z 40% szansą zyskuje na następną turę zdolność „Przy trafieniu Umiejętnością nadaje 1 Oparzenie” (bez kumulowania)\n- Tęskny Uścisk Dawnych Dni: po wygranym Starciu 20% szans na wywołanie Wybuchu Drżenia u celu; szansa rośnie z każdym Starciem z tym samym celem (2% na Starcie, maks. 50%)",
       "kr_sha256": "2a33fe5027b4dd8cb047fa4acd4cddf0dbad064d87007786051c7ad71cd82db3",
       "en_sha256": "395a2a80748654fa20c118eef16f2adf695653ae7ca0d134da4cd539c3b90f36",
       "origin": "ai"
@@ -235,7 +235,7 @@
       "origin": "ai"
     },
     "dataList[id=HistoryAshes].desc": {
-      "pl": "Przy trafieniu nadaje atakującemu 1–3 Podpalenia, a z 40% szansą zyskuje na następną turę zdolność „Przy trafieniu Umiejętnością nadaje 1 Podpalenie” (bez kumulowania)",
+      "pl": "Przy trafieniu nadaje atakującemu 1–3 Oparzenia, a z 40% szansą zyskuje na następną turę zdolność „Przy trafieniu Umiejętnością nadaje 1 Oparzenie” (bez kumulowania)",
       "kr_sha256": "5424dd6ce401662e3c52e3ff94f3ed5eda6b5a85825e988ec85177d99dec4bd9",
       "en_sha256": "6b7b833d8301a8a77967dca678f4df87148bcf1e38bcce5653b3343015835c33",
       "origin": "ai"
@@ -271,7 +271,7 @@
       "origin": "ai"
     },
     "dataList[id=HistoryNostalgicEmbraceOfTheOldDays].desc": {
-      "pl": "Po wygranym Starciu 20% szans na wywołanie Wybuchu Wstrząsu u celu; szansa rośnie z każdym Starciem z tym samym celem (2% na Starcie, maks. 50%)",
+      "pl": "Po wygranym Starciu 20% szans na wywołanie Wybuchu Drżenia u celu; szansa rośnie z każdym Starciem z tym samym celem (2% na Starcie, maks. 50%)",
       "kr_sha256": "ac0bd6dcfdc7c6dd22dc77c53da76f550c8cc2405b58426cc7d69073f6393e32",
       "en_sha256": "838a27a149236132ecab1da260f53704f66866d7b6494e623cf7722c6be5d081",
       "origin": "ai"
@@ -301,7 +301,7 @@
       "origin": "ai"
     },
     "dataList[id=PatronLibrarianofHistorysPage].desc": {
-      "pl": "- Sloty tej postaci: +1; liczba Umiejętności 1: -1; liczba Umiejętności 3: +1\n- Gdy Umiejętnościami nadaje Podpalenie, Krwawienie, Rozdarcie, Zatonięcie lub Wstrząs, wartość nadania +1 (również szczególne stany)\n- Gdy Umiejętnościami zyskuje Oddech lub Ładowanie (również szczególne ładowanie), wartość +1\n- Umiejętności Przebicia zadają +30% obrażeń przy użyciu\n- Przy trafieniu Umiejętnością zyskuje +1 losowego zasobu E.G.O, którego ma najmniej (2 na Umiejętność)",
+      "pl": "- Sloty tej postaci: +1; liczba Umiejętności 1: -1; liczba Umiejętności 3: +1\n- Gdy Umiejętnościami nadaje Oparzenie, Krwawienie, Rozerwanie, Zatonięcie lub Drżenie, wartość nadania +1 (również szczególne stany)\n- Gdy Umiejętnościami zyskuje Oddech lub Ładunek (również szczególne ładowanie), wartość +1\n- Umiejętności Przebicia zadają +30% obrażeń przy użyciu\n- Przy trafieniu Umiejętnością zyskuje +1 losowego zasobu E.G.O, którego ma najmniej (2 na Umiejętność)",
       "kr_sha256": "1e94fe5d590497a3591072b43ff8d550d3f79dfa6ac7f16e45ec127be2cac22b",
       "en_sha256": "584bc54485fc9a1c24e472907f3c5fe83d73b74db3b92bab397b71594cc26723",
       "origin": "ai"
@@ -313,7 +313,7 @@
       "origin": "ai"
     },
     "dataList[id=PhilipPower].desc": {
-      "pl": "- Po zakończeniu Umiejętności odzyskuje 5 Poczytalności\n- Zadaje +20% obrażeń wrogom z Wstrząsem\n- Na początku tury, jeśli jest przełamany, wychodzi z Przełamania, a wszystkie jego Odporności są przez tę turę ustalone na 1,5",
+      "pl": "- Po zakończeniu Umiejętności odzyskuje 5 Poczytalności\n- Zadaje +20% obrażeń wrogom z Drżeniem\n- Na początku tury, jeśli jest przełamany, wychodzi z Przełamania, a wszystkie jego Odporności są przez tę turę ustalone na 1,5",
       "kr_sha256": "f7ad0fad9f381b18a3a77689093c382de0b0ff0744dfd79d1ac743befd9086ac",
       "en_sha256": "11477e5e3cfa734bf71c0c046c748627f3974eb30a32027cd5366f934eb8e6de",
       "origin": "ai"
@@ -343,7 +343,7 @@
       "origin": "ai"
     },
     "dataList[id=PhilipShield].desc": {
-      "pl": "- Przy trafieniu nadaje atakującemu 2 Podpalenia\n- Otrzymuje -5% obrażeń od ataków",
+      "pl": "- Przy trafieniu nadaje atakującemu 2 Oparzenia\n- Otrzymuje -5% obrażeń od ataków",
       "kr_sha256": "7e1f61a923b51ccbefb2164de7d15d30d93414244f83bdf34a60a7d5c7b97921",
       "en_sha256": "dea3547eb889107c4dea28d1c53fd156d06ca91afbbfe80c29f9b83166ab36cd",
       "origin": "ai"
@@ -355,7 +355,7 @@
       "origin": "ai"
     },
     "dataList[id=PhilipSword].desc": {
-      "pl": "Przy trafieniu nadaje celowi 2 Podpalenia",
+      "pl": "Przy trafieniu nadaje celowi 2 Oparzenia",
       "kr_sha256": "631ecc1910660bb2a36d181d7a06894033fd0793da4bc97ee539198feebf20c1",
       "en_sha256": "0d00e00c011eb9844821aba872cd96e5b81df46b891d062ca9748b3fc60f5e15",
       "origin": "ai"
@@ -367,7 +367,7 @@
       "origin": "ai"
     },
     "dataList[id=PhilipWax].desc": {
-      "pl": "- Maks. stosów: 5\n- Za każdy stos Maks. Moc Podpalenia +10\n · Gdy efekt maleje lub znika, nadwyżka Mocy Podpalenia znika\n- Za każdy stos otrzymuje +10% obrażeń przy aktywacji Podpalenia\n- Przy aktywacji Podpalenia traci 1 stos",
+      "pl": "- Maks. stosów: 5\n- Za każdy stos Maks. Moc Oparzenia +10\n · Gdy efekt maleje lub znika, nadwyżka Mocy Oparzenia znika\n- Za każdy stos otrzymuje +10% obrażeń przy aktywacji Oparzenia\n- Przy aktywacji Oparzenia traci 1 stos",
       "kr_sha256": "18ae3ef8e28e5848348a6a9aae03df9a03fa3380ce818534296ef6af138453d8",
       "en_sha256": "0aa96a94fdd1867834f4b7c3ce7688d784a9a26e629ee58530c86f1595d0c8ae",
       "origin": "ai"
@@ -403,7 +403,7 @@
       "origin": "ai"
     },
     "dataList[id=WalpuTenHard].desc": {
-      "pl": "- Maks. HP +50%\n- Usuwa pierwszy Próg Przełamania\n- Poziom Ataku +3\n- Maks. Mocy Podpalenia, Krwawienia, Wstrząsu, Rozdarcia i Zatonięcia: 30\n- Maks. Liczników Podpalenia, Krwawienia, Wstrząsu, Rozdarcia i Zatonięcia: 10\n- Otrzymuje -30% obrażeń od Krwawienia, Wstrząsu, Rozdarcia i Zatonięcia",
+      "pl": "- Maks. HP +50%\n- Usuwa pierwszy Próg Przełamania\n- Poziom Ataku +3\n- Maks. Mocy Oparzenia, Krwawienia, Drżenia, Rozerwania i Zatonięcia: 30\n- Maks. Liczników Oparzenia, Krwawienia, Drżenia, Rozerwania i Zatonięcia: 10\n- Otrzymuje -30% obrażeń od Krwawienia, Drżenia, Rozerwania i Zatonięcia",
       "kr_sha256": "7c52215913375eec825d6fa3712f03c928f7171e93fa74307293e7bd068b065e",
       "en_sha256": "6fb880d105047e7bb1319fd66c37d9bfcb1c453b9cdff897f5247ce0e2cf6eeb",
       "origin": "ai"
@@ -415,7 +415,7 @@
       "origin": "ai"
     },
     "dataList[id=WalpuTenWedgeMarkGold].desc": {
-      "pl": "- Maks. stosów: 5\n- Na koniec tury zyskuje +1 Licznika Wstrząsu\n- Na początku tury, jeśli na polu nie ma wrogów z „Biura Klin”, efekt znika",
+      "pl": "- Maks. stosów: 5\n- Na koniec tury zyskuje +1 Licznika Drżenia\n- Na początku tury, jeśli na polu nie ma wrogów z „Biura Klin”, efekt znika",
       "kr_sha256": "90cdd1249dd2448413a503c5244d5c1d5a55c1cbf6dd3f15d674730a5c6327e5",
       "en_sha256": "5e2cc7ed82b0b48d06f99936b435657989fd3e2506d78e3c9635c8cf3b65aaf9",
       "origin": "ai"
@@ -427,7 +427,7 @@
       "origin": "ai"
     },
     "dataList[id=WalpuTenWedgeMarkSilver].desc": {
-      "pl": "- Maks. stosów: 5\n- Na koniec tury zyskuje +1 Licznika Wstrząsu\n- Na początku tury, jeśli na polu nie ma wrogów z „Biura Klin”, efekt znika",
+      "pl": "- Maks. stosów: 5\n- Na koniec tury zyskuje +1 Licznika Drżenia\n- Na początku tury, jeśli na polu nie ma wrogów z „Biura Klin”, efekt znika",
       "kr_sha256": "90cdd1249dd2448413a503c5244d5c1d5a55c1cbf6dd3f15d674730a5c6327e5",
       "en_sha256": "5e2cc7ed82b0b48d06f99936b435657989fd3e2506d78e3c9635c8cf3b65aaf9",
       "origin": "ai"
@@ -451,7 +451,7 @@
       "origin": "ai"
     },
     "dataList[id=WaxWing_LowMorale].desc": {
-      "pl": "- Spadek Moralu\n- Zyskuje 1 Wrażliwość\n- Zadaje +10% obrażeń wrogom z Podpaleniem",
+      "pl": "- Spadek Moralu\n- Zyskuje 1 Wrażliwość\n- Zadaje +10% obrażeń wrogom z Oparzeniem",
       "kr_sha256": "133a346602afb945912a58cf5a32da39f458e1197df336fc554957362e1f7c77",
       "en_sha256": "c05d55997bfa79ef207700a513fdea8ed382941c9992bdb025a807c33eb30522",
       "origin": "ai"
@@ -463,7 +463,7 @@
       "origin": "ai"
     },
     "dataList[id=WaxWing_Panic].desc": {
-      "pl": "- Panika\n- Zyskuje 1 Wrażliwość\n- Zadaje +25% obrażeń wrogom z Podpaleniem",
+      "pl": "- Panika\n- Zyskuje 1 Wrażliwość\n- Zadaje +25% obrażeń wrogom z Oparzeniem",
       "kr_sha256": "904aa4d48af3b7e98e9215ecb0ec38312baf6efbb7e022e71594ce3ffe945ca0",
       "en_sha256": "ab5620351df702d1dae9980412a281194a17a050d3382b510a1c16f3bfac8730",
       "origin": "ai"
@@ -475,7 +475,7 @@
       "origin": "ai"
     },
     "dataList[id=WedgeOffice_LowMorale].desc": {
-      "pl": "- Spadek Moralu\n- Zadaje -5% obrażeń krytycznych\n- +5% do Progu Przełamania podnoszonego wrogom z Wstrząsem",
+      "pl": "- Spadek Moralu\n- Zadaje -5% obrażeń krytycznych\n- +5% do Progu Przełamania podnoszonego wrogom z Drżeniem",
       "kr_sha256": "19e8899b3788bbf1eb764609ba9386456810a04511eac996ec7053211925f02f",
       "en_sha256": "8ffe034edb92bfcbc43e9944a734bb6a7a21faae90f3584b413244f72a962f9c",
       "origin": "ai"
@@ -487,7 +487,7 @@
       "origin": "ai"
     },
     "dataList[id=WedgeOffice_Panic].desc": {
-      "pl": "- Panika\n- Zadaje -10% obrażeń krytycznych\n- +10% do Progu Przełamania podnoszonego wrogom z Wstrząsem",
+      "pl": "- Panika\n- Zadaje -10% obrażeń krytycznych\n- +10% do Progu Przełamania podnoszonego wrogom z Drżeniem",
       "kr_sha256": "9f109307f803eb81bcbee7b8d00b30cdede705d9d1b696344ccee7ee79e23c6a",
       "en_sha256": "92ae21d5fcc3ca2bbc866dd2661eabcebe12c247b9415d4259a2c141488b427e",
       "origin": "ai"

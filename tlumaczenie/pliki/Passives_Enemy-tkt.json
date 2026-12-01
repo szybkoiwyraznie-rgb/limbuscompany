@@ -34,7 +34,7 @@
       "en_sha256": "61ed770468760a0e75cdc363b7699b317e83f83cb29c28656f38541dfc043072"
     },
     "dataList[id=9014204].desc": {
-      "pl": "na początku tury, jeżeli ta jednostka nie ma [TimeRentalTwo], zyskuje +5 Licznika Wstrząsu",
+      "pl": "na początku tury, jeżeli ta jednostka nie ma [TimeRentalTwo], zyskuje +5 Licznika Drżenia",
       "kr_sha256": "9765516ae1e0693eac264bd251f8988d7866fca4b7b50c3eb74450e67cff1ff0",
       "en_sha256": "1ec50aec59617c173d16dc727e81f8f61946c5673def59669680c9402852c777",
       "origin": "ai"

@@ -23,7 +23,7 @@
       "en_sha256": "4685f1fc51469cdbf7dcdf754c0526340c3aeeecd1b8cf7fa80253acbf2ef308"
     },
     "dataList[id=1020411].desc": {
-      "pl": "na początku walki: przywraca 15 Poczytalności 2 sojusznikom z najniższą Poczytalnością.\njeżeli sojusznik jest Fanatykiem Korp. N, nakłada dodatkowo 2 [AssemblePersonality]",
+      "pl": "na początku walki: przywraca 15 Poczytalności 2 sojusznikom z najniższą Poczytalnością.\njeżeli sojusznik jest Fanatykiem N Corp., nakłada dodatkowo 2 [AssemblePersonality]",
       "kr_sha256": "f44ae75ebf38fe9680e94c0386b06773be23df694c6da771dd01abd8d8d0e4bb",
       "en_sha256": "56bb32cd65f3655192a9bc18bfb0fd2450c1472d5a9116c46d35c723800ee7e2",
       "origin": "ai"
@@ -34,7 +34,7 @@
       "en_sha256": "62adbe1a2950f1f13be7d6bdf22daac8ce0b1a01db2d4015b30e858a1bd86ecb"
     },
     "dataList[id=1020431].desc": {
-      "pl": "na początku walki: przywraca 15 Poczytalności 1 sojusznikowi z najniższą Poczytalnością.\njeżeli sojusznik jest Fanatykiem Korp. N, nakłada 2 [AssemblePersonality]",
+      "pl": "na początku walki: przywraca 15 Poczytalności 1 sojusznikowi z najniższą Poczytalnością.\njeżeli sojusznik jest Fanatykiem N Corp., nakłada 2 [AssemblePersonality]",
       "kr_sha256": "43263e237196bb79065bda8c7b9e38e738c6ea31d2e50684b0de16e2bbb9ed73",
       "en_sha256": "5bfe5612708e16ca2d42355a63ab607dbc78101a9ea800c42f7b23c1c6e2a898",
       "origin": "ai"
@@ -45,7 +45,7 @@
       "en_sha256": "55b8a2f4c4d3dab1743f440bce5dd323ce0b9728b6599eccfb7a7af04b10e757"
     },
     "dataList[id=1040511].desc": {
-      "pl": "po pokonaniu wroga zyskuje +3 Liczniki Ładowania (uruchamia się maks. 3 razy na turę)",
+      "pl": "po pokonaniu wroga zyskuje +3 Liczniki Ładunku (uruchamia się maks. 3 razy na turę)",
       "kr_sha256": "f61b5853ae8e1b78ad7257c65a571a3144974abeaefd8ded781916bb214bb333",
       "en_sha256": "6528af53ed702609baa1dd7272cdd4e6d33cac92a1ed74a5fb07a66c17b93ae4",
       "origin": "ai"
@@ -56,7 +56,7 @@
       "en_sha256": "afecd9a08c5a537a92dee499c10c96cf12c96c7021b15e395dca4249aac8b4d1"
     },
     "dataList[id=1040531].desc": {
-      "pl": "gdy sojusznik z najniższym Maks. HP pokona wroga, zyskuje on +3 Liczniki Ładowania (uruchamia się 1 raz na turę)",
+      "pl": "gdy sojusznik z najniższym Maks. HP pokona wroga, zyskuje on +3 Liczniki Ładunku (uruchamia się 1 raz na turę)",
       "kr_sha256": "d4d4ad2ee9c6902fc0e8304dfb7464a405435cb7a56bd805a3be445d463b2b5d",
       "en_sha256": "ef31976fee4ca6297fd6457212bff6d2093f730684d40af9437a2bf2be20879b",
       "origin": "ai"
@@ -67,7 +67,7 @@
       "en_sha256": "3066620d37c6ba240d83e4507499a4ee81ed32dee48a26b3c27c788309b10a37"
     },
     "dataList[id=1050311].desc": {
-      "pl": "przy trafieniu, zyskuje +1 Licznik Ładowania. (do 6 razy)\npo przegranej w Starciu, zyskuje +1 Licznik Ładowania. (do 6 razy, liczone niezależnie od otrzymanych trafień)",
+      "pl": "przy trafieniu, zyskuje +1 Licznik Ładunku. (do 6 razy)\npo przegranej w Starciu, zyskuje +1 Licznik Ładunku. (do 6 razy, liczone niezależnie od otrzymanych trafień)",
       "kr_sha256": "2634f43343949e2dbf8f8fef1b6651c766221eddf906a05dfb218810adc5c189",
       "en_sha256": "544e95e7084fd0c541f256b2e5df3de88cc5971cf336ce9fa3f172546b5f5672",
       "origin": "ai"
@@ -78,7 +78,7 @@
       "en_sha256": "6f78a3ddf3f01db900c51d7bd35e696c224619fd91a89115357e37e84020b64e"
     },
     "dataList[id=1050611].desc": {
-      "pl": "na koniec tury, za każde 5 Liczników Ładowania, Maks. Szybkość +2 w następnej turze. (maks. 6)\nna początku tury, przy 5+ Licznikach Ładowania, zyskuje 3 Aggro na najbardziej wysuniętym na prawo slocie tej jednostki.",
+      "pl": "na koniec tury, za każde 5 Liczników Ładunku, Maks. Szybkość +2 w następnej turze. (maks. 6)\nna początku tury, przy 5+ Licznikach Ładunku, zyskuje 3 Aggro na najbardziej wysuniętym na prawo slocie tej jednostki.",
       "kr_sha256": "921f163d481f47c957adb31b97e4cd26c8541ebda70f2de243e1e0bccdc22a3a",
       "en_sha256": "7dfda1eaf7fad1795ee9f8305255c9882e1368ab790bdfa5cb6653d8700b7fca",
       "origin": "ai"
@@ -89,7 +89,7 @@
       "en_sha256": "23dc191a1a58ce1f5adcfd907d8834d475777e42a6a25d8d161fd4ebfa54e19e"
     },
     "dataList[id=1060611].desc": {
-      "pl": "jeżeli na początku fazy walki ma 5+ Liczników Ładowania, zyskuje 2 Pośpiechu. <style=\"highlight\">przy 10+ Licznikach Ładowania, dodatkowo zyskuje 1 Pośpiechu.</style>",
+      "pl": "jeżeli na początku fazy walki ma 5+ Liczników Ładunku, zyskuje 2 Pośpiechu. <style=\"highlight\">przy 10+ Licznikach Ładunku, dodatkowo zyskuje 1 Pośpiechu.</style>",
       "kr_sha256": "5eef36be60f914ecc80fe72f180a807799163c48b64c7c576ac07284bfaac1c4",
       "en_sha256": "8f205c1f799345bfcbec5bedfc5d42fa151b8bd33c561e040efd1cd6b2eae419",
       "origin": "ai"
@@ -100,7 +100,7 @@
       "en_sha256": "09ebdbb11a5413fac20589f4139095dad89722696ba27c7612c778298da0fc43"
     },
     "dataList[id=1070311].desc": {
-      "pl": "w następnej turze zyskuje Liczniki Ładowania równe (Rezonansowi Gniewu).\nprzy 5+ Licznikach Ładowania, zyskuje 1 Pośpiechu i Wzrost Mocy Ataku.\nZawsze aktywne: na początku etapu, zyskuje +3 Amunicji.",
+      "pl": "w następnej turze zyskuje Liczniki Ładunku równe (Rezonansowi Gniewu).\nprzy 5+ Licznikach Ładunku, zyskuje 1 Pośpiechu i Wzrost Mocy Ataku.\nZawsze aktywne: na początku etapu, zyskuje +3 Amunicji.",
       "kr_sha256": "2478b054f44e7f61deee98d75ab11c3418fca53fe9c14176dfdfa88103748f74",
       "en_sha256": "f9221d4bb2e40364eb5bb3ecb2d1ae81e12bcf03ef82655de57606e6738ba902",
       "origin": "ai"
@@ -111,7 +111,7 @@
       "en_sha256": "c175c6c76eca72da9e19bbdbf6e968bc78910985986ca537f5ac6fd87785ed6c"
     },
     "dataList[id=1070411].desc": {
-      "pl": "gdy ginie sojusznik, na początku następnej tury traci 10 Poczytalności i zyskuje 1 Wzrost Mocy Uderzenia\njeżeli w drużynie, włącznie z tą jednostką, przetrwa 4 lub więcej Fanatyków Korp. N, Moc Monet +1.",
+      "pl": "gdy ginie sojusznik, na początku następnej tury traci 10 Poczytalności i zyskuje 1 Wzrost Mocy Uderzenia\njeżeli w drużynie, włącznie z tą jednostką, przetrwa 4 lub więcej Fanatyków N Corp., Moc Monet +1.",
       "kr_sha256": "1f6a08d0f8860616d7939edcf751c2609a2c6082b23b1b91812d4ba16a534579",
       "en_sha256": "b6134913f05e19d1c03adcfd02e25b7e6d5a38b9dda8c43b8d4a3c9e17806bd3",
       "origin": "ai"
@@ -161,7 +161,7 @@
       "origin": "ai"
     },
     "dataList[id=1100511].desc": {
-      "pl": "przywraca o 50% mniej Poczytalności za wygraną w Starciu lub pokonanie wroga.\njeżeli 5 lub więcej żywych jednostek, włącznie z tą jednostką, to Fanatyków Korp. N, zadają one +10% obrażeń.",
+      "pl": "przywraca o 50% mniej Poczytalności za wygraną w Starciu lub pokonanie wroga.\njeżeli 5 lub więcej żywych jednostek, włącznie z tą jednostką, to Fanatyków N Corp., zadają one +10% obrażeń.",
       "kr_sha256": "9cf7cf35792f650336032aae00b6bebb0052ee37680a071729bc3ca0fe335017",
       "en_sha256": "b37be5ce81dfe482eb2e87e2dd81f7eed59860b31248346074c260737b46e107",
       "origin": "ai"

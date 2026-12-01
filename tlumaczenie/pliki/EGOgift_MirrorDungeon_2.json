@@ -13,7 +13,7 @@
       "origin": "ai"
     },
     "dataList[id=9158].desc": {
-      "pl": "Na początku tury, jeżeli co najmniej 5 Tożsamości ma Umiejętności ataku nakładające [Combustion] lub Szczególne Podpalenie, Dar ten uruchamia się na całą walkę (poza Umiejętnościami E.G.O; z pominięciem jednostek zapasowych)\n\nPrzy trafieniu Umiejętnością (z wliczeniem Umiejętności E.G.O), jeżeli cel ma co najmniej 3 Liczniki [Combustion], wywołuje [Combustion] na celu 1 raz (Liczniki [Combustion] maleją o 1; wywoływane 1 raz na Umiejętność)\n\nNa koniec tury wrogowie z co najmniej 3 Licznikami [Combustion] wywołują [Combustion] 1 dodatkowy raz (Liczniki [Combustion] maleją o 1)\n\nGdy ginie wróg w stanie [Combustion] (w przypadku Anomalii — śmierć korpusu), na początku następnej tury nakłada Moc [Combustion] równą pozostałej Mocy [Combustion] na 1 wroga z najniższą Mocą [Combustion]\n\nNa początku tury nakłada 4 [AttackDown] na wrogów w stanie [Combustion] na czas tej tury\n\nGdy ginie wróg z [Combustion], na początku następnej tury (liczba pozostałej Mocy [Combustion] pokonanego wroga/15) sojuszników z Umiejętnościami nakładającymi [Combustion] zyskuje 2 [AttackDmgUp] (1 wywołanie na turę)",
+      "pl": "Na początku tury, jeżeli co najmniej 5 Tożsamości ma Umiejętności ataku nakładające [Combustion] lub Szczególne Oparzenie, Dar ten uruchamia się na całą walkę (poza Umiejętnościami E.G.O; z pominięciem jednostek zapasowych)\n\nPrzy trafieniu Umiejętnością (z wliczeniem Umiejętności E.G.O), jeżeli cel ma co najmniej 3 Liczniki [Combustion], wywołuje [Combustion] na celu 1 raz (Liczniki [Combustion] maleją o 1; wywoływane 1 raz na Umiejętność)\n\nNa koniec tury wrogowie z co najmniej 3 Licznikami [Combustion] wywołują [Combustion] 1 dodatkowy raz (Liczniki [Combustion] maleją o 1)\n\nGdy ginie wróg w stanie [Combustion] (w przypadku Anomalii — śmierć korpusu), na początku następnej tury nakłada Moc [Combustion] równą pozostałej Mocy [Combustion] na 1 wroga z najniższą Mocą [Combustion]\n\nNa początku tury nakłada 4 [AttackDown] na wrogów w stanie [Combustion] na czas tej tury\n\nGdy ginie wróg z [Combustion], na początku następnej tury (liczba pozostałej Mocy [Combustion] pokonanego wroga/15) sojuszników z Umiejętnościami nakładającymi [Combustion] zyskuje 2 [AttackDmgUp] (1 wywołanie na turę)",
       "kr_sha256": "f1dc9d51ff70fa7fd5cb5691a4148e783d99e30b52d3dd282dbfdc420fdec613",
       "en_sha256": "a8350856f1754d53a0ae472136e383aa1a00141f718a50a58fc8de384cd43353",
       "origin": "ai"
@@ -31,7 +31,7 @@
       "origin": "ai"
     },
     "dataList[id=9158].simpleDesc[abilityID=91582].simpleDesc": {
-      "pl": "Nakłada Moc [Combustion] równą pozostałej Mocy Podpalenia pokonanego wroga",
+      "pl": "Nakłada Moc [Combustion] równą pozostałej Mocy Oparzenia pokonanego wroga",
       "kr_sha256": "8df51c8864b18c1543affd9a0936beb83ca32f5d72c2b4d5bce69fe786851979",
       "en_sha256": "b25a11adb812bf32e660e07498130341af249e34c132b22d3525834aba9efcef",
       "origin": "ai"
@@ -121,13 +121,13 @@
       "origin": "ai"
     },
     "dataList[id=9163].simpleDesc[abilityID=91631].simpleDesc": {
-      "pl": "Przy wygranej Starciu Umiejętnością zużywającą Liczniki Wstrząsu i Rezonansie Lenistwa 3 lub wyższym, zwiększa Liczniki [Vibration] celu o 3",
+      "pl": "Przy wygranej Starciu Umiejętnością zużywającą Liczniki Drżenia i Rezonansie Lenistwa 3 lub wyższym, zwiększa Liczniki [Vibration] celu o 3",
       "kr_sha256": "3c77c078916f00a9ec4b00281b0dfce4fb144041a11c6212411bd320aaf06b00",
       "en_sha256": "8d88d6524ea9ad3d71fe1aefcf81c61569da18aa2831b9b14247d82c5419ba7a",
       "origin": "ai"
     },
     "dataList[id=9163].simpleDesc[abilityID=9163].simpleDesc": {
-      "pl": "Przy wygranej Starciu Umiejętnością zużywającą Liczniki Wstrząsu, zwiększa Liczniki [Vibration] celu o 2",
+      "pl": "Przy wygranej Starciu Umiejętnością zużywającą Liczniki Drżenia, zwiększa Liczniki [Vibration] celu o 2",
       "kr_sha256": "ef6f66651e7ed741e6226ee8aa3e3f91ef94faa180884d09fed2b855d3c7f770",
       "en_sha256": "326aabfc781b08ef18fc75d29408e92084f138f9869973af19f4a67301a82e69",
       "origin": "ai"
@@ -145,13 +145,13 @@
       "origin": "ai"
     },
     "dataList[id=9164].simpleDesc[abilityID=91641].simpleDesc": {
-      "pl": "Gdy pokona wroga lub przełamie go Umiejętnością zużywającą Liczniki Wstrząsu, zwiększa Liczniki Wstrząsu",
+      "pl": "Gdy pokona wroga lub przełamie go Umiejętnością zużywającą Liczniki Drżenia, zwiększa Liczniki Drżenia",
       "kr_sha256": "ad04b725369dac6364b4307e9245947bdf253376026f2f54eb2a7119bc9e0efb",
       "en_sha256": "23a5442404a1d465b0ef6ea7b78a1240f8566ea448ab5e2ffb6ac538445ad38c",
       "origin": "ai"
     },
     "dataList[id=9164].simpleDesc[abilityID=9164].simpleDesc": {
-      "pl": "Przy co najmniej 8 własnych Licznikach Wstrząsu Moc Starcia +1",
+      "pl": "Przy co najmniej 8 własnych Licznikach Drżenia Moc Starcia +1",
       "kr_sha256": "8b0c2343433fda16cfa2e082dbaaf81a2fa49b28d953656162d40ba1d0f98370",
       "en_sha256": "28ec8a3ddfde719133d0301c18d4683db9714ac554abeca24553bdd8bbed1cba",
       "origin": "ai"
@@ -175,7 +175,7 @@
       "origin": "ai"
     },
     "dataList[id=9166].simpleDesc[abilityID=91662].simpleDesc": {
-      "pl": "Gdy pokona wroga lub przełamie go Umiejętnością zużywającą Liczniki Wstrząsu, zwiększa Liczniki Wstrząsu",
+      "pl": "Gdy pokona wroga lub przełamie go Umiejętnością zużywającą Liczniki Drżenia, zwiększa Liczniki Drżenia",
       "kr_sha256": "ad04b725369dac6364b4307e9245947bdf253376026f2f54eb2a7119bc9e0efb",
       "en_sha256": "23a5442404a1d465b0ef6ea7b78a1240f8566ea448ab5e2ffb6ac538445ad38c",
       "origin": "ai"
@@ -187,7 +187,7 @@
       "origin": "ai"
     },
     "dataList[id=9167].desc": {
-      "pl": "Na początku tury, jeżeli co najmniej 5 Tożsamości ma Umiejętności ataku nakładające Moc [Vibration], Liczniki [Vibration] lub Szczególny Wstrząs, Dar ten uruchamia się na całą walkę (poza Umiejętnościami E.G.O; z pominięciem jednostek zapasowych; nie uruchamia się dla Tożsamości zyskujących same Liczniki [Vibration])\n\nPrzy wygranej Starciu Umiejętnością nakładającą Moc [Vibration] lub Liczniki [Vibration] albo zużywającą własne Liczniki [Vibration] nakłada na cel Moc [Vibration] równą pozostałym monetom; zwiększa własne Liczniki Wstrząsu (maks. +3 Liczników Wstrząsu na Umiejętność). Jeżeli cel nie ma [Vibration], zwiększa Liczniki [Vibration] celu o 3.\n\nNa początku tury zyskuje 1 [ParryingResultUp] + (własne Liczniki [Vibration]/5) (maks. 3)\n\nPrzy użyciu Umiejętności zużywającej własne Liczniki [Vibration], gdy pokona wroga lub przełamie go, zwiększa własne Liczniki [Vibration] o (zużyte Liczniki [Vibration]/2) (1 raz na Umiejętność)\n\nUmiejętność zadaje +(zużyte własne Liczniki [Vibration] + Moc [Vibration] wroga + 5)% obrażeń (poza Umiejętnościami E.G.O; maks. 50%)\nGdy cel ma [VibrationNesting] i użyto [Switch_Vibration] lub [FusionVibration] typu [Vibration] nienakładającego się z typem celu, na koniec tury przedłuża [VibrationNesting] celu na następną turę",
+      "pl": "Na początku tury, jeżeli co najmniej 5 Tożsamości ma Umiejętności ataku nakładające Moc [Vibration], Liczniki [Vibration] lub Szczególne Drżenie, Dar ten uruchamia się na całą walkę (poza Umiejętnościami E.G.O; z pominięciem jednostek zapasowych; nie uruchamia się dla Tożsamości zyskujących same Liczniki [Vibration])\n\nPrzy wygranej Starciu Umiejętnością nakładającą Moc [Vibration] lub Liczniki [Vibration] albo zużywającą własne Liczniki [Vibration] nakłada na cel Moc [Vibration] równą pozostałym monetom; zwiększa własne Liczniki Drżenia (maks. +3 Liczników Drżenia na Umiejętność). Jeżeli cel nie ma [Vibration], zwiększa Liczniki [Vibration] celu o 3.\n\nNa początku tury zyskuje 1 [ParryingResultUp] + (własne Liczniki [Vibration]/5) (maks. 3)\n\nPrzy użyciu Umiejętności zużywającej własne Liczniki [Vibration], gdy pokona wroga lub przełamie go, zwiększa własne Liczniki [Vibration] o (zużyte Liczniki [Vibration]/2) (1 raz na Umiejętność)\n\nUmiejętność zadaje +(zużyte własne Liczniki [Vibration] + Moc [Vibration] wroga + 5)% obrażeń (poza Umiejętnościami E.G.O; maks. 50%)\nGdy cel ma [VibrationNesting] i użyto [Switch_Vibration] lub [FusionVibration] typu [Vibration] nienakładającego się z typem celu, na koniec tury przedłuża [VibrationNesting] celu na następną turę",
       "kr_sha256": "f09fc642f2ab6ba127630dce3c1e94225f8fd75dc7ad3f4ecc309673926b4b3c",
       "en_sha256": "0489f2f1ad2d89aaada25484ac0c50ca24a26b614a2ad79ad91ab569b53afe59",
       "origin": "ai"
@@ -199,31 +199,31 @@
       "origin": "ai"
     },
     "dataList[id=9167].simpleDesc[abilityID=91671].simpleDesc": {
-      "pl": "Na początku tury zyskuje Wzrost Mocy Starcia proporcjonalny do Liczników Wstrząsu",
+      "pl": "Na początku tury zyskuje Wzrost Mocy Starcia proporcjonalny do Liczników Drżenia",
       "kr_sha256": "be34ab4c89f597cb05c0a77dfe4f8be499df636dff9dfd524a3191c2b7d6a093",
       "en_sha256": "c42ffc0bfc44fc5bf974d76c1159bfeeee16f9774b95673d71d3eef4cc5493fb",
       "origin": "ai"
     },
     "dataList[id=9167].simpleDesc[abilityID=91672].simpleDesc": {
-      "pl": "Gdy pokona wroga lub przełamie go Umiejętnością zużywającą Liczniki Wstrząsu, zwiększa Liczniki Wstrząsu",
+      "pl": "Gdy pokona wroga lub przełamie go Umiejętnością zużywającą Liczniki Drżenia, zwiększa Liczniki Drżenia",
       "kr_sha256": "ad04b725369dac6364b4307e9245947bdf253376026f2f54eb2a7119bc9e0efb",
       "en_sha256": "23a5442404a1d465b0ef6ea7b78a1240f8566ea448ab5e2ffb6ac538445ad38c",
       "origin": "ai"
     },
     "dataList[id=9167].simpleDesc[abilityID=91673].simpleDesc": {
-      "pl": "Umiejętności zużywające własne Liczniki Wstrząsu zadają więcej obrażeń",
+      "pl": "Umiejętności zużywające własne Liczniki Drżenia zadają więcej obrażeń",
       "kr_sha256": "716afaf6f15f59286fe8d8dbf7d71a98a1290dd056e9800fe6e3c47fb97d6735",
       "en_sha256": "d4cce95dad3ce421fed532dbdd4eb318736922ed66ab17f085d4e1a70fd34950",
       "origin": "ai"
     },
     "dataList[id=9167].simpleDesc[abilityID=91674].simpleDesc": {
-      "pl": "Na koniec tury przedłuża Wstrząs - Superpozycja celu na następną turę",
+      "pl": "Na koniec tury przedłuża Drżenie - Superpozycja celu na następną turę",
       "kr_sha256": "0f22ebc8e2d62fded81864bf3f025bced0b0c464608a080a38e9ac1d75bad13d",
       "en_sha256": "c7d829a5e33961c43afd8a52fdbc2abc8fd049dc1115bc4de160a84e9258f0e6",
       "origin": "ai"
     },
     "dataList[id=9167].simpleDesc[abilityID=9167].simpleDesc": {
-      "pl": "Przy wygranej Starciu nakłada Wstrząs równy pozostałym monetom. Jeżeli cel nie ma [Vibration], zwiększa Liczniki Wstrząsu",
+      "pl": "Przy wygranej Starciu nakłada Drżenie równe pozostałym monetom. Jeżeli cel nie ma [Vibration], zwiększa Liczniki Drżenia",
       "kr_sha256": "9442e9ffb70caf3e50eb898655306b2481f360be08f18e0048e6a1409850c778",
       "en_sha256": "95d6b28fc7e4e2a3c315cf88199e54b16af7a2672017896998eb26f4d5f28bf5",
       "origin": "ai"
@@ -271,13 +271,13 @@
       "origin": "ai"
     },
     "dataList[id=9170].simpleDesc[abilityID=9170].simpleDesc": {
-      "pl": "Efekty Rozdarcia zadają +100% obrażeń Tarczom",
+      "pl": "Efekty Rozerwania zadają +100% obrażeń Tarczom",
       "kr_sha256": "93fd85f2e2a2a07e30ff9feb7ade2a6ed70429c01f4c78ad9855aa929d9dc2da",
       "en_sha256": "33644a00686fae1b8005044866dc419fa1cdad326ae8de7d074cb2edda879d8a",
       "origin": "ai"
     },
     "dataList[id=9171].desc": {
-      "pl": "Na początku tury, jeżeli co najmniej 5 Tożsamości ma Umiejętności ataku nakładające Moc [Burst] lub Liczniki [Burst], Dar ten uruchamia się na całą walkę (poza Umiejętnościami E.G.O; z pominięciem jednostek zapasowych)\n\nEfekty [Burst] zadają +150% obrażeń Tarczom wroga\n\nNa początku tury Poziom Ataku i Poziom Obrony wrogów lub Partii w stanie [Burst] maleje o (3 + Moc [Burst]/2) (maks. 6)\n\nZa każde nałożenie Mocy [Burst] lub Liczników [Burst] efektem Umiejętności nakłada na cel 2 Moc [Burst] i 1 Licznik [Burst]. Jeżeli cel ma Moc [Burst] niższą niż 15, przy nakładaniu Mocy [Burst] nakłada dodatkowo 2 Moc [Burst].\n\nUmiejętności monety Plus nakładające Moc [Burst], Liczniki [Burst] lub Szczególne Rozdarcie zyskują Moc Monet +1\nUmiejętności monety Minus nakładające Moc [Burst], Liczniki [Burst] lub Szczególne Rozdarcie zyskują Moc Bazową +(4/liczba monet) (min. 1, zaokrąglając w dół)",
+      "pl": "Na początku tury, jeżeli co najmniej 5 Tożsamości ma Umiejętności ataku nakładające Moc [Burst] lub Liczniki [Burst], Dar ten uruchamia się na całą walkę (poza Umiejętnościami E.G.O; z pominięciem jednostek zapasowych)\n\nEfekty [Burst] zadają +150% obrażeń Tarczom wroga\n\nNa początku tury Poziom Ataku i Poziom Obrony wrogów lub Partii w stanie [Burst] maleje o (3 + Moc [Burst]/2) (maks. 6)\n\nZa każde nałożenie Mocy [Burst] lub Liczników [Burst] efektem Umiejętności nakłada na cel 2 Moc [Burst] i 1 Licznik [Burst]. Jeżeli cel ma Moc [Burst] niższą niż 15, przy nakładaniu Mocy [Burst] nakłada dodatkowo 2 Moc [Burst].\n\nUmiejętności monety Plus nakładające Moc [Burst], Liczniki [Burst] lub Szczególne Rozerwanie zyskują Moc Monet +1\nUmiejętności monety Minus nakładające Moc [Burst], Liczniki [Burst] lub Szczególne Rozerwanie zyskują Moc Bazową +(4/liczba monet) (min. 1, zaokrąglając w dół)",
       "kr_sha256": "f86028e57f5a502ee21f11feea2e8d048736b77cad70f8b50078963852cac7b9",
       "en_sha256": "d4eeb24a1a954d0afe8a621289fd1e5fa9ab9adc645d982a31e8318bf9d10c48",
       "origin": "ai"
@@ -493,7 +493,7 @@
       "origin": "ai"
     },
     "dataList[id=9181].desc": {
-      "pl": "Na koniec ataku Umiejętnością zużywającą co najmniej 7 własnych Liczników [Charge], jeżeli cel ginie, zwiększa własne Liczniki [Charge] o (zużyte przez tę Umiejętność Liczniki [Charge]/4) (wliczając Szczególne Ładowanie)",
+      "pl": "Na koniec ataku Umiejętnością zużywającą co najmniej 7 własnych Liczników [Charge], jeżeli cel ginie, zwiększa własne Liczniki [Charge] o (zużyte przez tę Umiejętność Liczniki [Charge]/4) (wliczając Szczególny Ładunek)",
       "kr_sha256": "93b8a9c47974f185f7e5421f4ddbd6605f678d1be3c48f24a76e62d2d640b189",
       "en_sha256": "049ee2ca2911c6c9da628fe5ea2a3cf05f73e1382bf90cd4d30ed6e1769d87e4",
       "origin": "ai"
@@ -511,7 +511,7 @@
       "origin": "ai"
     },
     "dataList[id=9183].desc": {
-      "pl": "Na początku tury, jeżeli co najmniej 5 Tożsamości ma Umiejętności ataku zyskujące Licznik [Charge] lub Szczególne Ładowanie, Dar ten uruchamia się na całą walkę (poza Umiejętnościami E.G.O; z pominięciem jednostek zapasowych)\n\nNa koniec ataku Umiejętnością zużywającą własne Liczniki [Charge], jeżeli cel ginie, zwiększa własne Liczniki [Charge] o (zużyte przez tę Umiejętność Liczniki [Charge]/3)\n\nNa początku tury przy Licznikach [Charge] niższych niż 3, zyskuje +3 Liczniki [Charge]. Na początku tury przy Licznikach Ładowania co najmniej 3, zyskuje 1 [AttackDmgUp].",
+      "pl": "Na początku tury, jeżeli co najmniej 5 Tożsamości ma Umiejętności ataku zyskujące Licznik [Charge] lub Szczególny Ładunek, Dar ten uruchamia się na całą walkę (poza Umiejętnościami E.G.O; z pominięciem jednostek zapasowych)\n\nNa koniec ataku Umiejętnością zużywającą własne Liczniki [Charge], jeżeli cel ginie, zwiększa własne Liczniki [Charge] o (zużyte przez tę Umiejętność Liczniki [Charge]/3)\n\nNa początku tury przy Licznikach [Charge] niższych niż 3, zyskuje +3 Liczniki [Charge]. Na początku tury przy Licznikach Ładunku co najmniej 3, zyskuje 1 [AttackDmgUp].",
       "kr_sha256": "0a39853548698ccb20089e8128ec3243c8a372e0646fdbf93ea58c5e132fa4c7",
       "en_sha256": "bddc4cdc25a0dce108aae6ad2bfe0c96a84a1dcb22c5fdc2da9f1cf36b9f389a",
       "origin": "ai"
@@ -535,7 +535,7 @@
       "origin": "ai"
     },
     "dataList[id=9184].desc": {
-      "pl": "Na początku tury, jeżeli co najmniej 5 Tożsamości ma Umiejętności ataku zyskujące Licznik [Charge] lub Szczególne Ładowanie, Dar ten uruchamia się na całą walkę (poza Umiejętnościami E.G.O; z pominięciem jednostek zapasowych)\n\nNa początku tury przy Licznikach [Charge] niższych niż 3, zyskuje +5 Liczniki [Charge]. Na początku tury przy Licznikach Ładowania co najmniej 5, zyskuje minimalną i maksymalną Szybkość +2, 1 [Enhancement] i 2 [AttackDmgUp] (wliczając Szczególne Ładowanie).\n\nWszyscy sojusznicy na polu zyskują [ShareCharge] na początku tury.\n\nNa koniec ataku Umiejętnością 3 zużywającą lub zyskującą Liczniki [Charge], jeżeli cel ginie lub Liczniki [Charge] wynoszą co najmniej 3, dodaje 1 Umiejętność 3 do listy Umiejętności na następną turę (1 wywołanie na turę na sojusznika; wliczając Szczególne Ładowanie)",
+      "pl": "Na początku tury, jeżeli co najmniej 5 Tożsamości ma Umiejętności ataku zyskujące Licznik [Charge] lub Szczególny Ładunek, Dar ten uruchamia się na całą walkę (poza Umiejętnościami E.G.O; z pominięciem jednostek zapasowych)\n\nNa początku tury przy Licznikach [Charge] niższych niż 3, zyskuje +5 Liczniki [Charge]. Na początku tury przy Licznikach Ładunku co najmniej 5, zyskuje minimalną i maksymalną Szybkość +2, 1 [Enhancement] i 2 [AttackDmgUp] (wliczając Szczególny Ładunek).\n\nWszyscy sojusznicy na polu zyskują [ShareCharge] na początku tury.\n\nNa koniec ataku Umiejętnością 3 zużywającą lub zyskującą Liczniki [Charge], jeżeli cel ginie lub Liczniki [Charge] wynoszą co najmniej 3, dodaje 1 Umiejętność 3 do listy Umiejętności na następną turę (1 wywołanie na turę na sojusznika; wliczając Szczególny Ładunek)",
       "kr_sha256": "bedbd8ecf4fc0684bfd95b53d730d5178fbd9eb28067aa69756087290e06e197",
       "en_sha256": "e4673a25e125c7e13dee69da99d2668e5de72ba0e3c2dbe7bfde4dcd1b1e3d69",
       "origin": "ai"

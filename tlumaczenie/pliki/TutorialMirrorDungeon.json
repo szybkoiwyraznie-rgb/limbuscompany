@@ -1,7 +1,7 @@
 {
   "entries": {
     "dataList[id=TutoMD05_P10_D1].content": {
-      "pl": "Tutaj widnieją zdobyte Dary E.G.O — przedmioty zapewniające potężne efekty działające wewnątrz lochu.",
+      "pl": "Tutaj widnieją zdobyte E.G.O Gift — przedmioty zapewniające potężne efekty działające wewnątrz lochu.",
       "kr_sha256": "6488fb5c5416bbb0947f608c0d3d7693828534cc5037fb2627af29fbe622f9a5",
       "en_sha256": "465fa9e038432313e201da10785e28f32b88424e7a17dd037d9983d7e66f2847",
       "origin": "ai"
@@ -25,7 +25,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoMD05_P10_T1].content": {
-      "pl": "Dary E.G.O",
+      "pl": "E.G.O Gift",
       "kr_sha256": "92eb16c2f8c5a7d468fbe2e0ae40b6e970f3afa405d2463f785c84ae07ac9315",
       "en_sha256": "62203a689073286965bc24516ebfc1a0ef510b59b4567b413acabe402d95b898",
       "origin": "ai"
@@ -55,13 +55,13 @@
       "origin": "ai"
     },
     "dataList[id=TutoMD05_P11_D2].content": {
-      "pl": "W Sklepie wydasz Koszt na zakup Darów E.G.O, leczenie i wskrzeszanie, zmianę składu lub wymianę umiejętności Tożsamości.",
+      "pl": "W Sklepie wydasz Koszt na zakup E.G.O Gift, leczenie i wskrzeszanie, zmianę składu lub wymianę umiejętności Tożsamości.",
       "kr_sha256": "0e561b8b62d615d332fcf36414041cede18decf2a940c840ffa106184371d353",
       "en_sha256": "15e0643465e123bb7ca5808ac13ddd2c75be0a387e3db8ad9e0b451e8d3cf7bf",
       "origin": "ai"
     },
     "dataList[id=TutoMD05_P11_D3].content": {
-      "pl": "Możesz też sprzedawać Dary E.G.O za Koszt albo syntezować je, aby zdobyć jeszcze bardziej przydatne Dary E.G.O.",
+      "pl": "Możesz też sprzedawać E.G.O Gift za Koszt albo syntezować je, aby zdobyć jeszcze bardziej przydatne E.G.O Gift.",
       "kr_sha256": "fe2c7f070e79f68188c16484fbab3ed04de7ce3e6cf778c2438518025afd2b8b",
       "en_sha256": "39aa5ce0cae580a3588aae068723d111c1df99da338dc6db3decfc679c2908f3",
       "origin": "ai"
@@ -85,7 +85,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoMD05_P12_D2].content": {
-      "pl": "Z Kart Nagród za Walkę zdobędziesz Koszt, Dary E.G.O lub zasoby E.G.O.",
+      "pl": "Z Kart Nagród za Walkę zdobędziesz Koszt, E.G.O Gift lub zasoby E.G.O.",
       "kr_sha256": "1ad1421c1c84fa708d74e8738ee4e9824f8af2ac3bd0d45bd06cbf1271eacc6f",
       "en_sha256": "492162a88395774dda1244d753eaf2ed9126bf1ec25a609cc1993199f40b66aa",
       "origin": "ai"
@@ -97,7 +97,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoMD05_P13_D1].content": {
-      "pl": "Po ukończeniu piętra wybierasz Dar E.G.O wraz z powiązanym z nim efektem Próby.",
+      "pl": "Po ukończeniu piętra wybierasz E.G.O Gift wraz z powiązanym z nim efektem Próby.",
       "kr_sha256": "088adcbf0bf2ca6f1c9a12638d7f35220c47c51761fcf6be7f719c1438af4d12",
       "en_sha256": "3029ad1b3664d29cf350dc98123fb2648f9186f0adf283ec31216ff8c3eebd6d",
       "origin": "ai"
@@ -109,13 +109,13 @@
       "origin": "ai"
     },
     "dataList[id=TutoMD05_P13_D3].content": {
-      "pl": "Na poziomie Hard możesz wybrać 2 Dary E.G.O, lecz wiąże się to również z wyborem 2 efektów Prób.",
+      "pl": "Na poziomie Hard możesz wybrać 2 E.G.O Gift, lecz wiąże się to również z wyborem 2 efektów Prób.",
       "kr_sha256": "73f96b78696ab6476abeed5d9f12e4a69246442a1e1356157962927f0b67f821",
       "en_sha256": "ab9ee28a956bfd2b9ad5b1e5082096ea60201bd69c88985d3be087a02d124d1c",
       "origin": "ai"
     },
     "dataList[id=TutoMD05_P13_T1].content": {
-      "pl": "Dary E.G.O i dodawane Próby",
+      "pl": "E.G.O Gift i dodawane Próby",
       "kr_sha256": "ddecf5eb1a8f8709b1a602cbc2aaeeeb7c4ac30bd6d8fdf9d0ab4a7ed22c9b28",
       "en_sha256": "5c8e8d34a30f9ea2234b3911ffed668a1b74e279d1508e127d4498e29403ae88",
       "origin": "ai"
@@ -307,7 +307,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoMD05_P3_D3].content": {
-      "pl": "Tutaj przejrzysz Dary E.G.O występujące w Lochach Lustra. Zdobycie Daru E.G.O podczas wyprawy dodaje jego wpis do Kompendium.",
+      "pl": "Tutaj przejrzysz E.G.O Gift występujące w Lochach Lustra. Zdobycie E.G.O Gift podczas wyprawy dodaje jego wpis do Kompendium.",
       "kr_sha256": "1ddeecce9f9de7797c1eb5dd3e9fdde75089a39607b4803f0097182da94ef8d8",
       "en_sha256": "1167e375eb22d14f9567166cabeac871717453891573e2fcdb92555568dee19c",
       "origin": "ai"
@@ -325,7 +325,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoMD05_P3_T3].content": {
-      "pl": "Kompendium Darów E.G.O",
+      "pl": "Kompendium E.G.O Gift",
       "kr_sha256": "ca7d3ca26b161f2370a4be7e54f476ad8baea6e16a23aff361d8528d040d26c2",
       "en_sha256": "d7adb32dd19ed77dcfa25e6cc6626797eccf7a4685d01b89466e1fcb472e7bc2",
       "origin": "ai"
@@ -421,25 +421,25 @@
       "origin": "ai"
     },
     "dataList[id=TutoMD05_P7_D1].content": {
-      "pl": "Przy wejściu do Lochów Lustra prezentowane są kategorie Darów E.G.O według słów kluczowych.",
+      "pl": "Przy wejściu do Lochów Lustra prezentowane są kategorie E.G.O Gift według słów kluczowych.",
       "kr_sha256": "adadaf637f751a08d614eb4e88fad0abf46748c76e2456a8543d77f77f6d8050",
       "en_sha256": "333e4d15b519a5120e160ba2852cfe075f3ed0e2de30ae643a056bfc1787e087",
       "origin": "ai"
     },
     "dataList[id=TutoMD05_P7_D2].content": {
-      "pl": "Pula Darów E.G.O w każdej kategorii słowa kluczowego jest stała; z wybranej kategorii możesz dobrać tyle Darów E.G.O, na ile pozwala twój limit.",
+      "pl": "Pula E.G.O Gift w każdej kategorii słowa kluczowego jest stała; z wybranej kategorii możesz dobrać tyle E.G.O Gift, na ile pozwala twój limit.",
       "kr_sha256": "93b775dfc8482067f5596852142145cca33cb9f10e2446d948ce5798adde72d6",
       "en_sha256": "d5b5c2a3aa0c88d99293f78e885eef9f9ade73994d46dce0435c7a6787316e4b",
       "origin": "ai"
     },
     "dataList[id=TutoMD05_P7_D3].content": {
-      "pl": "Dary E.G.O odpowiadające wybranemu na tym etapie słowu kluczowemu będą pojawiać się częściej podczas wyprawy.",
+      "pl": "E.G.O Gift odpowiadające wybranemu na tym etapie słowu kluczowemu będą pojawiać się częściej podczas wyprawy.",
       "kr_sha256": "450fc8c5c089f64b27f9379c1ccd1acb7a3d640fc9c1005685e61d4438eff83a",
       "en_sha256": "802e1edb903f29ea2c0038ff3e655604a88e94898b4fe309221a415789260d5c",
       "origin": "ai"
     },
     "dataList[id=TutoMD05_P7_T1].content": {
-      "pl": "Wybór początkowego Daru E.G.O",
+      "pl": "Wybór początkowego E.G.O Gift",
       "kr_sha256": "6d54c6204c0d3cc895b3793e0adbfb4ef47f04a93c42441881b42c14775801e2",
       "en_sha256": "5a319e2e64bbe0c1e258fc79a5e0378eca29eb26d25d415d3f335224e913b7b6",
       "origin": "ai"
@@ -451,13 +451,13 @@
       "origin": "ai"
     },
     "dataList[id=TutoMD05_P8_D2].content": {
-      "pl": "Przycisk w prawym górnym rogu każdego Pakietu Tematycznego pozwala sprawdzić możliwych bossów oraz Dary E.G.O dostępne jako nagrody za walki.",
+      "pl": "Przycisk w prawym górnym rogu każdego Pakietu Tematycznego pozwala sprawdzić możliwych bossów oraz E.G.O Gift dostępne jako nagrody za walki.",
       "kr_sha256": "f9d0e349bc9bcffcb0147c40c6564611fe3e3812aae6459e3622bb05c3f2f8e7",
       "en_sha256": "3eb2c78f779818f12fc01257c0279a69400ad3474a3b3bc0570cdac6eba328b7",
       "origin": "ai"
     },
     "dataList[id=TutoMD05_P8_D3].content": {
-      "pl": "U dołu Pakietu Tematycznego widnieje lista Darów E.G.O proponowanych po pokonaniu bossa tego pakietu.",
+      "pl": "U dołu Pakietu Tematycznego widnieje lista E.G.O Gift proponowanych po pokonaniu bossa tego pakietu.",
       "kr_sha256": "5413a6209ae3388b05cf4917b24a30dbacb72c375f591bee98033ef00fdc5099",
       "en_sha256": "ea81e7a1ff34d28a9c7810d64c47c065f062b02c5ad8e47193ff6a170c09d8f2",
       "origin": "ai"
@@ -475,13 +475,13 @@
       "origin": "ai"
     },
     "dataList[id=TutoMD05_P8_D6].content": {
-      "pl": "W Pakietach Tematycznych Hard po pokonaniu bossa piętra pula proponowanych Darów E.G.O rośnie z 3 do 4, a niektóre Dary E.G.O dostępne są wyłącznie na poziomie Hard.",
+      "pl": "W Pakietach Tematycznych Hard po pokonaniu bossa piętra pula proponowanych E.G.O Gift rośnie z 3 do 4, a niektóre E.G.O Gift dostępne są wyłącznie na poziomie Hard.",
       "kr_sha256": "9aa593411fe572e4df071189ca18c86c188fe4b89f5ae8f654cbc14b976f47e5",
       "en_sha256": "7a4ab63fbfee8c373a59482abc7390e6c04beb2f0064cb8bfcf2099779a27f3f",
       "origin": "ai"
     },
     "dataList[id=TutoMD05_P8_D7].content": {
-      "pl": "Ponadto na poziomie Hard musisz wybrać po 2 Dary E.G.O i 2 Próby, a po drodze może pojawić się Wzmocniony Sklep.",
+      "pl": "Ponadto na poziomie Hard musisz wybrać po 2 E.G.O Gift i 2 Próby, a po drodze może pojawić się Wzmocniony Sklep.",
       "kr_sha256": "a2f2cdd78ca0e1f312934b95f0e3d0ec52f272472c1b9a13bf04f89a2be160f2",
       "en_sha256": "f624fe8ec43a5d285cad7acb2a36078e7a148b206188634224db57367e305aa5",
       "origin": "ai"
@@ -565,7 +565,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoMD06_P11_D1].content": {
-      "pl": "Tutaj widnieją zdobyte Dary E.G.O — przedmioty zapewniające potężne efekty działające wewnątrz lochu.",
+      "pl": "Tutaj widnieją zdobyte E.G.O Gift — przedmioty zapewniające potężne efekty działające wewnątrz lochu.",
       "kr_sha256": "6488fb5c5416bbb0947f608c0d3d7693828534cc5037fb2627af29fbe622f9a5",
       "en_sha256": "465fa9e038432313e201da10785e28f32b88424e7a17dd037d9983d7e66f2847",
       "origin": "ai"
@@ -589,7 +589,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoMD06_P11_T1].content": {
-      "pl": "Dary E.G.O",
+      "pl": "E.G.O Gift",
       "kr_sha256": "92eb16c2f8c5a7d468fbe2e0ae40b6e970f3afa405d2463f785c84ae07ac9315",
       "en_sha256": "62203a689073286965bc24516ebfc1a0ef510b59b4567b413acabe402d95b898",
       "origin": "ai"
@@ -619,13 +619,13 @@
       "origin": "ai"
     },
     "dataList[id=TutoMD06_P12_D2].content": {
-      "pl": "W Sklepie wydasz Koszt na zakup Darów E.G.O, leczenie i wskrzeszanie Grzeszników, zmianę składu lub wymianę umiejętności Tożsamości.",
+      "pl": "W Sklepie wydasz Koszt na zakup E.G.O Gift, leczenie i wskrzeszanie Grzeszników, zmianę składu lub wymianę umiejętności Tożsamości.",
       "kr_sha256": "87fe222748d1eb8998672b0223d6f62c2f3c84122a3a00cb3ed2e82ecfb3b394",
       "en_sha256": "e0ac33333c78821b88231b157920a98735732f576388e14fe1f6548c18c83284",
       "origin": "ai"
     },
     "dataList[id=TutoMD06_P12_D3].content": {
-      "pl": "Możesz też sprzedawać Dary E.G.O za Koszt albo syntezować je, aby zdobyć jeszcze bardziej przydatne Dary E.G.O.",
+      "pl": "Możesz też sprzedawać E.G.O Gift za Koszt albo syntezować je, aby zdobyć jeszcze bardziej przydatne E.G.O Gift.",
       "kr_sha256": "fe2c7f070e79f68188c16484fbab3ed04de7ce3e6cf778c2438518025afd2b8b",
       "en_sha256": "39aa5ce0cae580a3588aae068723d111c1df99da338dc6db3decfc679c2908f3",
       "origin": "ai"
@@ -643,7 +643,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoMD06_P13_D1].content": {
-      "pl": "Życzenie Gwiazd to nowa funkcja pozwalająca wydać dodatkowy Gwiezdny Blask, aby zwiększyć szansę powodzenia Syntezy Darów E.G.O.",
+      "pl": "Życzenie Gwiazd to nowa funkcja pozwalająca wydać dodatkowy Gwiezdny Blask, aby zwiększyć szansę powodzenia Syntezy E.G.O Gift.",
       "kr_sha256": "8c303f31e619c4d0b8f1935fc80b56e6f0cdfd695a901ddc64afda4b5f818ed5",
       "en_sha256": "e6612d95a708a58dcb441a387aae6fba8eeb8fb353b576da7b1f6aedb3e81a01",
       "origin": "ai"
@@ -667,7 +667,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoMD06_P14_D2].content": {
-      "pl": "Z Kart Nagród za Walkę zdobędziesz Koszt, Gwiezdny Blask, Dary E.G.O lub zasoby E.G.O.",
+      "pl": "Z Kart Nagród za Walkę zdobędziesz Koszt, Gwiezdny Blask, E.G.O Gift lub zasoby E.G.O.",
       "kr_sha256": "9c0e59e968e41651e091c7d8a3d792269b1d8319443b82b62e9f2e4f08d3f9c8",
       "en_sha256": "d62dd1e985aeb1bbf7670068386380c79c163387542d11bc67c6dddb8d3a1ec2",
       "origin": "ai"
@@ -679,7 +679,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoMD06_P15_D1].content": {
-      "pl": "Po ukończeniu piętra wybierasz Dar E.G.O wraz z powiązanym z nim efektem Próby.",
+      "pl": "Po ukończeniu piętra wybierasz E.G.O Gift wraz z powiązanym z nim efektem Próby.",
       "kr_sha256": "088adcbf0bf2ca6f1c9a12638d7f35220c47c51761fcf6be7f719c1438af4d12",
       "en_sha256": "3029ad1b3664d29cf350dc98123fb2648f9186f0adf283ec31216ff8c3eebd6d",
       "origin": "ai"
@@ -691,13 +691,13 @@
       "origin": "ai"
     },
     "dataList[id=TutoMD06_P15_D3].content": {
-      "pl": "Na poziomie Hard możesz wybrać 2 Dary E.G.O, lecz wiąże się to również z wyborem 2 efektów Prób.",
+      "pl": "Na poziomie Hard możesz wybrać 2 E.G.O Gift, lecz wiąże się to również z wyborem 2 efektów Prób.",
       "kr_sha256": "73f96b78696ab6476abeed5d9f12e4a69246442a1e1356157962927f0b67f821",
       "en_sha256": "ab9ee28a956bfd2b9ad5b1e5082096ea60201bd69c88985d3be087a02d124d1c",
       "origin": "ai"
     },
     "dataList[id=TutoMD06_P15_T1].content": {
-      "pl": "Dary E.G.O i dodawane Próby",
+      "pl": "E.G.O Gift i dodawane Próby",
       "kr_sha256": "ddecf5eb1a8f8709b1a602cbc2aaeeeb7c4ac30bd6d8fdf9d0ab4a7ed22c9b28",
       "en_sha256": "5c8e8d34a30f9ea2234b3911ffed668a1b74e279d1508e127d4498e29403ae88",
       "origin": "ai"
@@ -793,25 +793,25 @@
       "origin": "ai"
     },
     "dataList[id=TutoMD06_P21_D1].content": {
-      "pl": "Obserwacja Darów E.G.O to nowa funkcja pozwalająca za Gwiezdny Blask dobrać dodatkowy Dar E.G.O z listy.",
+      "pl": "Obserwacja E.G.O Gift to nowa funkcja pozwalająca za Gwiezdny Blask dobrać dodatkowy E.G.O Gift z listy.",
       "kr_sha256": "2da429b3cee45a1f1d27ed20b0d7f8f34295a0357ab7a8891f65796e4548754e",
       "en_sha256": "ab3a481a8df5459846c2c8571cf2e6e11d65604de36e9d3b08053795b0c5851d",
       "origin": "ai"
     },
     "dataList[id=TutoMD06_P21_D2].content": {
-      "pl": "Funkcję Obserwacji Darów E.G.O możesz przełączać (WŁ./WYŁ.).",
+      "pl": "Funkcję Obserwacji E.G.O Gift możesz przełączać (WŁ./WYŁ.).",
       "kr_sha256": "86ee3f59bb92521b3c0c8ece195bf73a0510913ebb2a9bb0e27f2a1e37fa3736",
       "en_sha256": "28badc8fe5379232f279c65aaca36c519d8b1f3da97bc7547e56a39968acfd01",
       "origin": "ai"
     },
     "dataList[id=TutoMD06_P21_D3].content": {
-      "pl": "Nie możesz wybrać posiadanego już Daru E.G.O, a wraz z liczbą wybranych Darów E.G.O rośnie koszt do zapłaty.",
+      "pl": "Nie możesz wybrać posiadanego już E.G.O Gift, a wraz z liczbą wybranych E.G.O Gift rośnie koszt do zapłaty.",
       "kr_sha256": "5e9fda6114ab8b73c1e96946bb611125d3c7f23c5e59ebbadb76011d4b4099e6",
       "en_sha256": "cd52d2c360e7f12d07036dface316fa1944ca30176d6278c49664aff2cd7c9ac",
       "origin": "ai"
     },
     "dataList[id=TutoMD06_P21_T1].content": {
-      "pl": "Obserwacja Darów E.G.O",
+      "pl": "Obserwacja E.G.O Gift",
       "kr_sha256": "d81216c35cfaf8249bfec24a978f39523a68fdca0a44223175c2ae4dfbc31ab8",
       "en_sha256": "a075b7a76f21b60ace1d73dff4e06b44118e0fd0f978784d00951c9f953554df",
       "origin": "ai"
@@ -1093,7 +1093,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoMD06_P3_D3].content": {
-      "pl": "Tutaj przejrzysz Dary E.G.O występujące w Lochach Lustra.\nZdobycie Daru E.G.O podczas wyprawy dodaje jego wpis do Kompendium.",
+      "pl": "Tutaj przejrzysz E.G.O Gift występujące w Lochach Lustra.\nZdobycie E.G.O Gift podczas wyprawy dodaje jego wpis do Kompendium.",
       "kr_sha256": "eacf802bb9d3199f2b78e5ee15374b2691369f6130da7cf148ccbe2a7b954b80",
       "en_sha256": "6dbf5c4239ec826dbcb41bcb142b13bbfabb557acfb7adab660530c0bcd36faa",
       "origin": "ai"
@@ -1111,7 +1111,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoMD06_P3_T3].content": {
-      "pl": "Kompendium Darów E.G.O",
+      "pl": "Kompendium E.G.O Gift",
       "kr_sha256": "ca7d3ca26b161f2370a4be7e54f476ad8baea6e16a23aff361d8528d040d26c2",
       "en_sha256": "d7adb32dd19ed77dcfa25e6cc6626797eccf7a4685d01b89466e1fcb472e7bc2",
       "origin": "ai"
@@ -1207,25 +1207,25 @@
       "origin": "ai"
     },
     "dataList[id=TutoMD06_P7_D1].content": {
-      "pl": "Przy wejściu do Lochów Lustra prezentowane są kategorie Darów E.G.O według słów kluczowych.",
+      "pl": "Przy wejściu do Lochów Lustra prezentowane są kategorie E.G.O Gift według słów kluczowych.",
       "kr_sha256": "adadaf637f751a08d614eb4e88fad0abf46748c76e2456a8543d77f77f6d8050",
       "en_sha256": "333e4d15b519a5120e160ba2852cfe075f3ed0e2de30ae643a056bfc1787e087",
       "origin": "ai"
     },
     "dataList[id=TutoMD06_P7_D2].content": {
-      "pl": "Pula Darów E.G.O w każdej kategorii słowa kluczowego jest stała; z wybranej kategorii możesz dobrać tyle Darów E.G.O, na ile pozwala twój limit.",
+      "pl": "Pula E.G.O Gift w każdej kategorii słowa kluczowego jest stała; z wybranej kategorii możesz dobrać tyle E.G.O Gift, na ile pozwala twój limit.",
       "kr_sha256": "93b775dfc8482067f5596852142145cca33cb9f10e2446d948ce5798adde72d6",
       "en_sha256": "d5b5c2a3aa0c88d99293f78e885eef9f9ade73994d46dce0435c7a6787316e4b",
       "origin": "ai"
     },
     "dataList[id=TutoMD06_P7_D3].content": {
-      "pl": "Dary E.G.O odpowiadające wybranemu na tym etapie słowu kluczowemu będą pojawiać się częściej podczas wyprawy.",
+      "pl": "E.G.O Gift odpowiadające wybranemu na tym etapie słowu kluczowemu będą pojawiać się częściej podczas wyprawy.",
       "kr_sha256": "450fc8c5c089f64b27f9379c1ccd1acb7a3d640fc9c1005685e61d4438eff83a",
       "en_sha256": "802e1edb903f29ea2c0038ff3e655604a88e94898b4fe309221a415789260d5c",
       "origin": "ai"
     },
     "dataList[id=TutoMD06_P7_T1].content": {
-      "pl": "Wybór początkowego Daru E.G.O",
+      "pl": "Wybór początkowego E.G.O Gift",
       "kr_sha256": "6d54c6204c0d3cc895b3793e0adbfb4ef47f04a93c42441881b42c14775801e2",
       "en_sha256": "5a319e2e64bbe0c1e258fc79a5e0378eca29eb26d25d415d3f335224e913b7b6",
       "origin": "ai"
@@ -1237,13 +1237,13 @@
       "origin": "ai"
     },
     "dataList[id=TutoMD06_P8_D2].content": {
-      "pl": "Przycisk w prawym górnym rogu każdego Pakietu Tematycznego pozwala sprawdzić możliwych bossów oraz Dary E.G.O dostępne jako nagrody za walki.",
+      "pl": "Przycisk w prawym górnym rogu każdego Pakietu Tematycznego pozwala sprawdzić możliwych bossów oraz E.G.O Gift dostępne jako nagrody za walki.",
       "kr_sha256": "f9d0e349bc9bcffcb0147c40c6564611fe3e3812aae6459e3622bb05c3f2f8e7",
       "en_sha256": "3eb2c78f779818f12fc01257c0279a69400ad3474a3b3bc0570cdac6eba328b7",
       "origin": "ai"
     },
     "dataList[id=TutoMD06_P8_D3].content": {
-      "pl": "U dołu Pakietu Tematycznego widnieje lista Darów E.G.O możliwych do wyboru po pokonaniu bossa tego pakietu.",
+      "pl": "U dołu Pakietu Tematycznego widnieje lista E.G.O Gift możliwych do wyboru po pokonaniu bossa tego pakietu.",
       "kr_sha256": "8ed0288d865b0070991bb9f1082b9b6cc48cf939920ceabd527d4745708d1b98",
       "en_sha256": "ea81e7a1ff34d28a9c7810d64c47c065f062b02c5ad8e47193ff6a170c09d8f2",
       "origin": "ai"
@@ -1261,13 +1261,13 @@
       "origin": "ai"
     },
     "dataList[id=TutoMD06_P8_D6].content": {
-      "pl": "W Pakietach Tematycznych Hard po pokonaniu bossa piętra lista proponowanych Darów E.G.O rośnie z 3 do 4. Możesz wybrać z niej 2 Dary E.G.O, lecz nałożone zostaną także 2 Próby.",
+      "pl": "W Pakietach Tematycznych Hard po pokonaniu bossa piętra lista proponowanych E.G.O Gift rośnie z 3 do 4. Możesz wybrać z niej 2 E.G.O Gift, lecz nałożone zostaną także 2 Próby.",
       "kr_sha256": "01c8cfb000cb61ec9966b9c4538aefb92133365f9e13060d6ecaf4a83c9a3f79",
       "en_sha256": "90521cedc2adc143014c20d0aba4a04c9c23552b9bf27b92e015dd27ae407958",
       "origin": "ai"
     },
     "dataList[id=TutoMD06_P8_D7].content": {
-      "pl": "Na poziomie Hard może pojawić się Wzmocniony Sklep,\na niektóre Dary E.G.O dostępne są wyłącznie na poziomie Hard.",
+      "pl": "Na poziomie Hard może pojawić się Wzmocniony Sklep,\na niektóre E.G.O Gift dostępne są wyłącznie na poziomie Hard.",
       "kr_sha256": "d2645bc1b8be96419ceb01781c74204b30682843689ddd7ccb422279559049d4",
       "en_sha256": "3e1c0572f65e0e07ad0da5f33a645285cf6333d98d67c9621feebafd1a64799a",
       "origin": "ai"
@@ -1393,7 +1393,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoMD07_P12_D3].content": {
-      "pl": "Tutaj widnieją zdobyte Dary E.G.O — przedmioty zapewniające potężne efekty działające wewnątrz lochu.",
+      "pl": "Tutaj widnieją zdobyte E.G.O Gift — przedmioty zapewniające potężne efekty działające wewnątrz lochu.",
       "kr_sha256": "6488fb5c5416bbb0947f608c0d3d7693828534cc5037fb2627af29fbe622f9a5",
       "en_sha256": "465fa9e038432313e201da10785e28f32b88424e7a17dd037d9983d7e66f2847",
       "origin": "ai"
@@ -1423,7 +1423,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoMD07_P12_T3].content": {
-      "pl": "Dary E.G.O",
+      "pl": "E.G.O Gift",
       "kr_sha256": "92eb16c2f8c5a7d468fbe2e0ae40b6e970f3afa405d2463f785c84ae07ac9315",
       "en_sha256": "62203a689073286965bc24516ebfc1a0ef510b59b4567b413acabe402d95b898",
       "origin": "ai"
@@ -1447,13 +1447,13 @@
       "origin": "ai"
     },
     "dataList[id=TutoMD07_P13_D2].content": {
-      "pl": "W Sklepie wydasz Koszt na zakup Darów E.G.O, leczenie i wskrzeszanie Grzeszników, zmianę składu lub wymianę umiejętności Tożsamości.",
+      "pl": "W Sklepie wydasz Koszt na zakup E.G.O Gift, leczenie i wskrzeszanie Grzeszników, zmianę składu lub wymianę umiejętności Tożsamości.",
       "kr_sha256": "87fe222748d1eb8998672b0223d6f62c2f3c84122a3a00cb3ed2e82ecfb3b394",
       "en_sha256": "e0ac33333c78821b88231b157920a98735732f576388e14fe1f6548c18c83284",
       "origin": "ai"
     },
     "dataList[id=TutoMD07_P13_D3].content": {
-      "pl": "Możesz też sprzedawać Dary E.G.O za Koszt albo syntezować je, aby zdobyć jeszcze bardziej przydatne Dary E.G.O.",
+      "pl": "Możesz też sprzedawać E.G.O Gift za Koszt albo syntezować je, aby zdobyć jeszcze bardziej przydatne E.G.O Gift.",
       "kr_sha256": "fe2c7f070e79f68188c16484fbab3ed04de7ce3e6cf778c2438518025afd2b8b",
       "en_sha256": "39aa5ce0cae580a3588aae068723d111c1df99da338dc6db3decfc679c2908f3",
       "origin": "ai"
@@ -1471,7 +1471,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoMD07_P14_D1].content": {
-      "pl": "Sprawdzisz tu receptury Darów E.G.O wymagających określonych składników.",
+      "pl": "Sprawdzisz tu receptury E.G.O Gift wymagających określonych składników.",
       "kr_sha256": "2fd7d23ce1e27fff50a5c2a1211d1ca15014db228746bab15021bc06025e9d52",
       "en_sha256": "2adcb82369589e4ed67fde95277366e012fe11ec50a4729eb1b5926148e93242",
       "origin": "ai"
@@ -1489,7 +1489,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoMD07_P15_D1].content": {
-      "pl": "Życzenie Gwiazd pozwala wydać dodatkowy Gwiezdny Blask, aby zwiększyć szansę powodzenia Syntezy Darów E.G.O.",
+      "pl": "Życzenie Gwiazd pozwala wydać dodatkowy Gwiezdny Blask, aby zwiększyć szansę powodzenia Syntezy E.G.O Gift.",
       "kr_sha256": "0442f0550748df25a610a30714a99b0c817279f1c62b9aa588335a877a38d683",
       "en_sha256": "e6ebd121b7517abc45c14d43c9907ff870bdf7adebca69db8479994a2a47c207",
       "origin": "ai"
@@ -1513,7 +1513,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoMD07_P16_D2].content": {
-      "pl": "Z Kart Nagród za Walkę zdobędziesz Koszt, Gwiezdny Blask, Dary E.G.O lub zasoby E.G.O.",
+      "pl": "Z Kart Nagród za Walkę zdobędziesz Koszt, Gwiezdny Blask, E.G.O Gift lub zasoby E.G.O.",
       "kr_sha256": "9c0e59e968e41651e091c7d8a3d792269b1d8319443b82b62e9f2e4f08d3f9c8",
       "en_sha256": "d62dd1e985aeb1bbf7670068386380c79c163387542d11bc67c6dddb8d3a1ec2",
       "origin": "ai"
@@ -1525,7 +1525,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoMD07_P17_D1].content": {
-      "pl": "Po ukończeniu piętra wybierasz Dar E.G.O wraz z powiązanym z nim efektem Próby.",
+      "pl": "Po ukończeniu piętra wybierasz E.G.O Gift wraz z powiązanym z nim efektem Próby.",
       "kr_sha256": "088adcbf0bf2ca6f1c9a12638d7f35220c47c51761fcf6be7f719c1438af4d12",
       "en_sha256": "3029ad1b3664d29cf350dc98123fb2648f9186f0adf283ec31216ff8c3eebd6d",
       "origin": "ai"
@@ -1537,13 +1537,13 @@
       "origin": "ai"
     },
     "dataList[id=TutoMD07_P17_D3].content": {
-      "pl": "Na poziomie Hard możesz wybrać 2 Dary E.G.O, lecz wiąże się to również z wyborem 2 efektów Prób.",
+      "pl": "Na poziomie Hard możesz wybrać 2 E.G.O Gift, lecz wiąże się to również z wyborem 2 efektów Prób.",
       "kr_sha256": "73f96b78696ab6476abeed5d9f12e4a69246442a1e1356157962927f0b67f821",
       "en_sha256": "ab9ee28a956bfd2b9ad5b1e5082096ea60201bd69c88985d3be087a02d124d1c",
       "origin": "ai"
     },
     "dataList[id=TutoMD07_P17_T1].content": {
-      "pl": "Dary E.G.O i dodawane Próby",
+      "pl": "E.G.O Gift i dodawane Próby",
       "kr_sha256": "ddecf5eb1a8f8709b1a602cbc2aaeeeb7c4ac30bd6d8fdf9d0ab4a7ed22c9b28",
       "en_sha256": "5c8e8d34a30f9ea2234b3911ffed668a1b74e279d1508e127d4498e29403ae88",
       "origin": "ai"
@@ -1951,7 +1951,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoMD07_P3_D3].content": {
-      "pl": "Tutaj przejrzysz Dary E.G.O występujące w Lochach Lustra.\nZdobycie Daru E.G.O podczas wyprawy dodaje jego wpis do Kompendium.",
+      "pl": "Tutaj przejrzysz E.G.O Gift występujące w Lochach Lustra.\nZdobycie E.G.O Gift podczas wyprawy dodaje jego wpis do Kompendium.",
       "kr_sha256": "eacf802bb9d3199f2b78e5ee15374b2691369f6130da7cf148ccbe2a7b954b80",
       "en_sha256": "6dbf5c4239ec826dbcb41bcb142b13bbfabb557acfb7adab660530c0bcd36faa",
       "origin": "ai"
@@ -1969,7 +1969,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoMD07_P3_T3].content": {
-      "pl": "Kompendium Darów E.G.O",
+      "pl": "Kompendium E.G.O Gift",
       "kr_sha256": "ca7d3ca26b161f2370a4be7e54f476ad8baea6e16a23aff361d8528d040d26c2",
       "en_sha256": "d7adb32dd19ed77dcfa25e6cc6626797eccf7a4685d01b89466e1fcb472e7bc2",
       "origin": "ai"
@@ -2071,49 +2071,49 @@
       "origin": "ai"
     },
     "dataList[id=TutoMD07_P7_D1].content": {
-      "pl": "Przy wejściu do Lochów Lustra prezentowane są kategorie Darów E.G.O według słów kluczowych.",
+      "pl": "Przy wejściu do Lochów Lustra prezentowane są kategorie E.G.O Gift według słów kluczowych.",
       "kr_sha256": "adadaf637f751a08d614eb4e88fad0abf46748c76e2456a8543d77f77f6d8050",
       "en_sha256": "333e4d15b519a5120e160ba2852cfe075f3ed0e2de30ae643a056bfc1787e087",
       "origin": "ai"
     },
     "dataList[id=TutoMD07_P7_D2].content": {
-      "pl": "Pula Darów E.G.O w każdej kategorii słowa kluczowego jest stała; z wybranej kategorii możesz dobrać tyle Darów E.G.O, na ile pozwala twój limit.",
+      "pl": "Pula E.G.O Gift w każdej kategorii słowa kluczowego jest stała; z wybranej kategorii możesz dobrać tyle E.G.O Gift, na ile pozwala twój limit.",
       "kr_sha256": "93b775dfc8482067f5596852142145cca33cb9f10e2446d948ce5798adde72d6",
       "en_sha256": "d5b5c2a3aa0c88d99293f78e885eef9f9ade73994d46dce0435c7a6787316e4b",
       "origin": "ai"
     },
     "dataList[id=TutoMD07_P7_D3].content": {
-      "pl": "Dary E.G.O odpowiadające wybranemu na tym etapie słowu kluczowemu będą pojawiać się częściej podczas wyprawy.",
+      "pl": "E.G.O Gift odpowiadające wybranemu na tym etapie słowu kluczowemu będą pojawiać się częściej podczas wyprawy.",
       "kr_sha256": "450fc8c5c089f64b27f9379c1ccd1acb7a3d640fc9c1005685e61d4438eff83a",
       "en_sha256": "802e1edb903f29ea2c0038ff3e655604a88e94898b4fe309221a415789260d5c",
       "origin": "ai"
     },
     "dataList[id=TutoMD07_P7_T1].content": {
-      "pl": "Wybór początkowego Daru E.G.O",
+      "pl": "Wybór początkowego E.G.O Gift",
       "kr_sha256": "6d54c6204c0d3cc895b3793e0adbfb4ef47f04a93c42441881b42c14775801e2",
       "en_sha256": "5a319e2e64bbe0c1e258fc79a5e0378eca29eb26d25d415d3f335224e913b7b6",
       "origin": "ai"
     },
     "dataList[id=TutoMD07_P8_D1].content": {
-      "pl": "Obserwacja Darów E.G.O pozwala wydać Gwiezdny Blask, aby dobrać dodatkowy Dar E.G.O z listy.",
+      "pl": "Obserwacja E.G.O Gift pozwala wydać Gwiezdny Blask, aby dobrać dodatkowy E.G.O Gift z listy.",
       "kr_sha256": "63312fa058be2e95d6b6de18a68795efccdd6b67e30ca5c47e53c842a4201c2a",
       "en_sha256": "ab3a481a8df5459846c2c8571cf2e6e11d65604de36e9d3b08053795b0c5851d",
       "origin": "ai"
     },
     "dataList[id=TutoMD07_P8_D2].content": {
-      "pl": "Funkcję Obserwacji Darów E.G.O możesz przełączać (WŁ./WYŁ.).",
+      "pl": "Funkcję Obserwacji E.G.O Gift możesz przełączać (WŁ./WYŁ.).",
       "kr_sha256": "86ee3f59bb92521b3c0c8ece195bf73a0510913ebb2a9bb0e27f2a1e37fa3736",
       "en_sha256": "28badc8fe5379232f279c65aaca36c519d8b1f3da97bc7547e56a39968acfd01",
       "origin": "ai"
     },
     "dataList[id=TutoMD07_P8_D3].content": {
-      "pl": "Nie możesz wybrać posiadanego już Daru E.G.O, a wraz z liczbą wybranych Darów E.G.O rośnie koszt do zapłaty.",
+      "pl": "Nie możesz wybrać posiadanego już E.G.O Gift, a wraz z liczbą wybranych E.G.O Gift rośnie koszt do zapłaty.",
       "kr_sha256": "5e9fda6114ab8b73c1e96946bb611125d3c7f23c5e59ebbadb76011d4b4099e6",
       "en_sha256": "cd52d2c360e7f12d07036dface316fa1944ca30176d6278c49664aff2cd7c9ac",
       "origin": "ai"
     },
     "dataList[id=TutoMD07_P8_T1].content": {
-      "pl": "Obserwacja Darów E.G.O",
+      "pl": "Obserwacja E.G.O Gift",
       "kr_sha256": "d81216c35cfaf8249bfec24a978f39523a68fdca0a44223175c2ae4dfbc31ab8",
       "en_sha256": "a075b7a76f21b60ace1d73dff4e06b44118e0fd0f978784d00951c9f953554df",
       "origin": "ai"
@@ -2125,13 +2125,13 @@
       "origin": "ai"
     },
     "dataList[id=TutoMD07_P9_D2].content": {
-      "pl": "Przycisk w prawym górnym rogu każdego Pakietu Tematycznego pozwala sprawdzić możliwych bossów oraz Dary E.G.O dostępne jako nagrody za walki.",
+      "pl": "Przycisk w prawym górnym rogu każdego Pakietu Tematycznego pozwala sprawdzić możliwych bossów oraz E.G.O Gift dostępne jako nagrody za walki.",
       "kr_sha256": "f9d0e349bc9bcffcb0147c40c6564611fe3e3812aae6459e3622bb05c3f2f8e7",
       "en_sha256": "3eb2c78f779818f12fc01257c0279a69400ad3474a3b3bc0570cdac6eba328b7",
       "origin": "ai"
     },
     "dataList[id=TutoMD07_P9_D3].content": {
-      "pl": "U dołu Pakietu Tematycznego widnieje lista Darów E.G.O możliwych do wyboru po pokonaniu bossa tego pakietu.",
+      "pl": "U dołu Pakietu Tematycznego widnieje lista E.G.O Gift możliwych do wyboru po pokonaniu bossa tego pakietu.",
       "kr_sha256": "8ed0288d865b0070991bb9f1082b9b6cc48cf939920ceabd527d4745708d1b98",
       "en_sha256": "ea81e7a1ff34d28a9c7810d64c47c065f062b02c5ad8e47193ff6a170c09d8f2",
       "origin": "ai"
@@ -2149,13 +2149,13 @@
       "origin": "ai"
     },
     "dataList[id=TutoMD07_P9_D6].content": {
-      "pl": "W Pakietach Tematycznych Hard po pokonaniu bossa piętra lista proponowanych Darów E.G.O rośnie z 3 do 4. Możesz wybrać z niej 2 Dary E.G.O, lecz nałożone zostaną także 2 Próby.",
+      "pl": "W Pakietach Tematycznych Hard po pokonaniu bossa piętra lista proponowanych E.G.O Gift rośnie z 3 do 4. Możesz wybrać z niej 2 E.G.O Gift, lecz nałożone zostaną także 2 Próby.",
       "kr_sha256": "01c8cfb000cb61ec9966b9c4538aefb92133365f9e13060d6ecaf4a83c9a3f79",
       "en_sha256": "90521cedc2adc143014c20d0aba4a04c9c23552b9bf27b92e015dd27ae407958",
       "origin": "ai"
     },
     "dataList[id=TutoMD07_P9_D7].content": {
-      "pl": "Na poziomie Hard może pojawić się Wzmocniony Sklep,\na niektóre Dary E.G.O dostępne są wyłącznie na poziomie Hard.",
+      "pl": "Na poziomie Hard może pojawić się Wzmocniony Sklep,\na niektóre E.G.O Gift dostępne są wyłącznie na poziomie Hard.",
       "kr_sha256": "d2645bc1b8be96419ceb01781c74204b30682843689ddd7ccb422279559049d4",
       "en_sha256": "3e1c0572f65e0e07ad0da5f33a645285cf6333d98d67c9621feebafd1a64799a",
       "origin": "ai"
@@ -2251,7 +2251,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoMD08_P12_D3].content": {
-      "pl": "Tutaj widnieją zdobyte Dary E.G.O — przedmioty zapewniające potężne efekty działające wewnątrz lochu.",
+      "pl": "Tutaj widnieją zdobyte E.G.O Gift — przedmioty zapewniające potężne efekty działające wewnątrz lochu.",
       "kr_sha256": "6488fb5c5416bbb0947f608c0d3d7693828534cc5037fb2627af29fbe622f9a5",
       "en_sha256": "465fa9e038432313e201da10785e28f32b88424e7a17dd037d9983d7e66f2847",
       "origin": "ai"
@@ -2281,7 +2281,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoMD08_P12_T3].content": {
-      "pl": "Dary E.G.O",
+      "pl": "E.G.O Gift",
       "kr_sha256": "92eb16c2f8c5a7d468fbe2e0ae40b6e970f3afa405d2463f785c84ae07ac9315",
       "en_sha256": "62203a689073286965bc24516ebfc1a0ef510b59b4567b413acabe402d95b898",
       "origin": "ai"
@@ -2305,13 +2305,13 @@
       "origin": "ai"
     },
     "dataList[id=TutoMD08_P13_D2].content": {
-      "pl": "W Sklepie wydasz Koszt na zakup Darów E.G.O, leczenie i wskrzeszanie Grzeszników, zmianę składu lub wymianę umiejętności Tożsamości.",
+      "pl": "W Sklepie wydasz Koszt na zakup E.G.O Gift, leczenie i wskrzeszanie Grzeszników, zmianę składu lub wymianę umiejętności Tożsamości.",
       "kr_sha256": "87fe222748d1eb8998672b0223d6f62c2f3c84122a3a00cb3ed2e82ecfb3b394",
       "en_sha256": "e0ac33333c78821b88231b157920a98735732f576388e14fe1f6548c18c83284",
       "origin": "ai"
     },
     "dataList[id=TutoMD08_P13_D3].content": {
-      "pl": "Możesz też sprzedawać Dary E.G.O za Koszt albo syntezować je, aby zdobyć jeszcze bardziej przydatne Dary E.G.O.",
+      "pl": "Możesz też sprzedawać E.G.O Gift za Koszt albo syntezować je, aby zdobyć jeszcze bardziej przydatne E.G.O Gift.",
       "kr_sha256": "fe2c7f070e79f68188c16484fbab3ed04de7ce3e6cf778c2438518025afd2b8b",
       "en_sha256": "39aa5ce0cae580a3588aae068723d111c1df99da338dc6db3decfc679c2908f3",
       "origin": "ai"
@@ -2329,7 +2329,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoMD08_P14_D1].content": {
-      "pl": "Sprawdzisz tu receptury Darów E.G.O wymagających określonych składników.",
+      "pl": "Sprawdzisz tu receptury E.G.O Gift wymagających określonych składników.",
       "kr_sha256": "2fd7d23ce1e27fff50a5c2a1211d1ca15014db228746bab15021bc06025e9d52",
       "en_sha256": "2adcb82369589e4ed67fde95277366e012fe11ec50a4729eb1b5926148e93242",
       "origin": "ai"
@@ -2347,7 +2347,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoMD08_P15_D1].content": {
-      "pl": "Życzenie Gwiazd pozwala wydać dodatkowy Gwiezdny Blask, aby zwiększyć szansę powodzenia Syntezy Darów E.G.O.",
+      "pl": "Życzenie Gwiazd pozwala wydać dodatkowy Gwiezdny Blask, aby zwiększyć szansę powodzenia Syntezy E.G.O Gift.",
       "kr_sha256": "0442f0550748df25a610a30714a99b0c817279f1c62b9aa588335a877a38d683",
       "en_sha256": "e6ebd121b7517abc45c14d43c9907ff870bdf7adebca69db8479994a2a47c207",
       "origin": "ai"
@@ -2371,7 +2371,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoMD08_P16_D2].content": {
-      "pl": "Z Kart Nagród za Walkę zdobędziesz Koszt, Gwiezdny Blask, Dary E.G.O lub zasoby E.G.O.",
+      "pl": "Z Kart Nagród za Walkę zdobędziesz Koszt, Gwiezdny Blask, E.G.O Gift lub zasoby E.G.O.",
       "kr_sha256": "9c0e59e968e41651e091c7d8a3d792269b1d8319443b82b62e9f2e4f08d3f9c8",
       "en_sha256": "d62dd1e985aeb1bbf7670068386380c79c163387542d11bc67c6dddb8d3a1ec2",
       "origin": "ai"
@@ -2383,7 +2383,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoMD08_P17_D1].content": {
-      "pl": "Po ukończeniu piętra wybierasz Dar E.G.O wraz z powiązanym z nim efektem Próby.",
+      "pl": "Po ukończeniu piętra wybierasz E.G.O Gift wraz z powiązanym z nim efektem Próby.",
       "kr_sha256": "088adcbf0bf2ca6f1c9a12638d7f35220c47c51761fcf6be7f719c1438af4d12",
       "en_sha256": "3029ad1b3664d29cf350dc98123fb2648f9186f0adf283ec31216ff8c3eebd6d",
       "origin": "ai"
@@ -2395,13 +2395,13 @@
       "origin": "ai"
     },
     "dataList[id=TutoMD08_P17_D3].content": {
-      "pl": "Na poziomie Hard możesz wybrać 2 Dary E.G.O, lecz wiąże się to również z wyborem 2 efektów Prób.",
+      "pl": "Na poziomie Hard możesz wybrać 2 E.G.O Gift, lecz wiąże się to również z wyborem 2 efektów Prób.",
       "kr_sha256": "73f96b78696ab6476abeed5d9f12e4a69246442a1e1356157962927f0b67f821",
       "en_sha256": "ab9ee28a956bfd2b9ad5b1e5082096ea60201bd69c88985d3be087a02d124d1c",
       "origin": "ai"
     },
     "dataList[id=TutoMD08_P17_T1].content": {
-      "pl": "Dary E.G.O i dodawane Próby",
+      "pl": "E.G.O Gift i dodawane Próby",
       "kr_sha256": "ddecf5eb1a8f8709b1a602cbc2aaeeeb7c4ac30bd6d8fdf9d0ab4a7ed22c9b28",
       "en_sha256": "5c8e8d34a30f9ea2234b3911ffed668a1b74e279d1508e127d4498e29403ae88",
       "origin": "ai"
@@ -2809,7 +2809,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoMD08_P3_D3].content": {
-      "pl": "Tutaj przejrzysz Dary E.G.O występujące w Lochach Lustra.\nZdobycie Daru E.G.O podczas wyprawy dodaje jego wpis do Kompendium.",
+      "pl": "Tutaj przejrzysz E.G.O Gift występujące w Lochach Lustra.\nZdobycie E.G.O Gift podczas wyprawy dodaje jego wpis do Kompendium.",
       "kr_sha256": "eacf802bb9d3199f2b78e5ee15374b2691369f6130da7cf148ccbe2a7b954b80",
       "en_sha256": "6dbf5c4239ec826dbcb41bcb142b13bbfabb557acfb7adab660530c0bcd36faa",
       "origin": "ai"
@@ -2827,7 +2827,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoMD08_P3_T3].content": {
-      "pl": "Kompendium Darów E.G.O",
+      "pl": "Kompendium E.G.O Gift",
       "kr_sha256": "ca7d3ca26b161f2370a4be7e54f476ad8baea6e16a23aff361d8528d040d26c2",
       "en_sha256": "d7adb32dd19ed77dcfa25e6cc6626797eccf7a4685d01b89466e1fcb472e7bc2",
       "origin": "ai"
@@ -2929,49 +2929,49 @@
       "origin": "ai"
     },
     "dataList[id=TutoMD08_P7_D1].content": {
-      "pl": "Przy wejściu do Lochów Lustra prezentowane są kategorie Darów E.G.O według słów kluczowych.",
+      "pl": "Przy wejściu do Lochów Lustra prezentowane są kategorie E.G.O Gift według słów kluczowych.",
       "kr_sha256": "adadaf637f751a08d614eb4e88fad0abf46748c76e2456a8543d77f77f6d8050",
       "en_sha256": "333e4d15b519a5120e160ba2852cfe075f3ed0e2de30ae643a056bfc1787e087",
       "origin": "ai"
     },
     "dataList[id=TutoMD08_P7_D2].content": {
-      "pl": "Pula Darów E.G.O w każdej kategorii słowa kluczowego jest stała; z wybranej kategorii możesz dobrać tyle Darów E.G.O, na ile pozwala twój limit.",
+      "pl": "Pula E.G.O Gift w każdej kategorii słowa kluczowego jest stała; z wybranej kategorii możesz dobrać tyle E.G.O Gift, na ile pozwala twój limit.",
       "kr_sha256": "93b775dfc8482067f5596852142145cca33cb9f10e2446d948ce5798adde72d6",
       "en_sha256": "d5b5c2a3aa0c88d99293f78e885eef9f9ade73994d46dce0435c7a6787316e4b",
       "origin": "ai"
     },
     "dataList[id=TutoMD08_P7_D3].content": {
-      "pl": "Dary E.G.O odpowiadające wybranemu na tym etapie słowu kluczowemu będą pojawiać się częściej podczas wyprawy.",
+      "pl": "E.G.O Gift odpowiadające wybranemu na tym etapie słowu kluczowemu będą pojawiać się częściej podczas wyprawy.",
       "kr_sha256": "450fc8c5c089f64b27f9379c1ccd1acb7a3d640fc9c1005685e61d4438eff83a",
       "en_sha256": "802e1edb903f29ea2c0038ff3e655604a88e94898b4fe309221a415789260d5c",
       "origin": "ai"
     },
     "dataList[id=TutoMD08_P7_T1].content": {
-      "pl": "Wybór początkowego Daru E.G.O",
+      "pl": "Wybór początkowego E.G.O Gift",
       "kr_sha256": "6d54c6204c0d3cc895b3793e0adbfb4ef47f04a93c42441881b42c14775801e2",
       "en_sha256": "5a319e2e64bbe0c1e258fc79a5e0378eca29eb26d25d415d3f335224e913b7b6",
       "origin": "ai"
     },
     "dataList[id=TutoMD08_P8_D1].content": {
-      "pl": "Obserwacja Darów E.G.O pozwala wydać Gwiezdny Blask, aby dobrać dodatkowy Dar E.G.O z listy.",
+      "pl": "Obserwacja E.G.O Gift pozwala wydać Gwiezdny Blask, aby dobrać dodatkowy E.G.O Gift z listy.",
       "kr_sha256": "63312fa058be2e95d6b6de18a68795efccdd6b67e30ca5c47e53c842a4201c2a",
       "en_sha256": "ab3a481a8df5459846c2c8571cf2e6e11d65604de36e9d3b08053795b0c5851d",
       "origin": "ai"
     },
     "dataList[id=TutoMD08_P8_D2].content": {
-      "pl": "Funkcję Obserwacji Darów E.G.O możesz przełączać (WŁ./WYŁ.).",
+      "pl": "Funkcję Obserwacji E.G.O Gift możesz przełączać (WŁ./WYŁ.).",
       "kr_sha256": "86ee3f59bb92521b3c0c8ece195bf73a0510913ebb2a9bb0e27f2a1e37fa3736",
       "en_sha256": "92298d72c3218d0cbedc962bec20acf2d34544d00d23436d333f43836fa120ac",
       "origin": "ai"
     },
     "dataList[id=TutoMD08_P8_D3].content": {
-      "pl": "Nie możesz wybrać posiadanego już Daru E.G.O, a wraz z liczbą wybranych Darów E.G.O rośnie koszt do zapłaty.",
+      "pl": "Nie możesz wybrać posiadanego już E.G.O Gift, a wraz z liczbą wybranych E.G.O Gift rośnie koszt do zapłaty.",
       "kr_sha256": "5e9fda6114ab8b73c1e96946bb611125d3c7f23c5e59ebbadb76011d4b4099e6",
       "en_sha256": "cd52d2c360e7f12d07036dface316fa1944ca30176d6278c49664aff2cd7c9ac",
       "origin": "ai"
     },
     "dataList[id=TutoMD08_P8_T1].content": {
-      "pl": "Obserwacja Darów E.G.O",
+      "pl": "Obserwacja E.G.O Gift",
       "kr_sha256": "d81216c35cfaf8249bfec24a978f39523a68fdca0a44223175c2ae4dfbc31ab8",
       "en_sha256": "a075b7a76f21b60ace1d73dff4e06b44118e0fd0f978784d00951c9f953554df",
       "origin": "ai"
@@ -2983,13 +2983,13 @@
       "origin": "ai"
     },
     "dataList[id=TutoMD08_P9_D2].content": {
-      "pl": "Przycisk w prawym górnym rogu każdego Pakietu Tematycznego pozwala sprawdzić możliwych bossów oraz Dary E.G.O dostępne jako nagrody za walki.",
+      "pl": "Przycisk w prawym górnym rogu każdego Pakietu Tematycznego pozwala sprawdzić możliwych bossów oraz E.G.O Gift dostępne jako nagrody za walki.",
       "kr_sha256": "f9d0e349bc9bcffcb0147c40c6564611fe3e3812aae6459e3622bb05c3f2f8e7",
       "en_sha256": "3eb2c78f779818f12fc01257c0279a69400ad3474a3b3bc0570cdac6eba328b7",
       "origin": "ai"
     },
     "dataList[id=TutoMD08_P9_D3].content": {
-      "pl": "U dołu Pakietu Tematycznego widnieje lista Darów E.G.O możliwych do wyboru po pokonaniu bossa tego pakietu.",
+      "pl": "U dołu Pakietu Tematycznego widnieje lista E.G.O Gift możliwych do wyboru po pokonaniu bossa tego pakietu.",
       "kr_sha256": "8ed0288d865b0070991bb9f1082b9b6cc48cf939920ceabd527d4745708d1b98",
       "en_sha256": "ea81e7a1ff34d28a9c7810d64c47c065f062b02c5ad8e47193ff6a170c09d8f2",
       "origin": "ai"
@@ -3007,13 +3007,13 @@
       "origin": "ai"
     },
     "dataList[id=TutoMD08_P9_D6].content": {
-      "pl": "W Pakietach Tematycznych Hard po pokonaniu bossa piętra lista proponowanych Darów E.G.O rośnie z 3 do 4. Możesz wybrać z niej 2 Dary E.G.O, lecz nałożone zostaną także 2 Próby.",
+      "pl": "W Pakietach Tematycznych Hard po pokonaniu bossa piętra lista proponowanych E.G.O Gift rośnie z 3 do 4. Możesz wybrać z niej 2 E.G.O Gift, lecz nałożone zostaną także 2 Próby.",
       "kr_sha256": "01c8cfb000cb61ec9966b9c4538aefb92133365f9e13060d6ecaf4a83c9a3f79",
       "en_sha256": "90521cedc2adc143014c20d0aba4a04c9c23552b9bf27b92e015dd27ae407958",
       "origin": "ai"
     },
     "dataList[id=TutoMD08_P9_D7].content": {
-      "pl": "Na poziomie Hard może pojawić się Wzmocniony Sklep,\na niektóre Dary E.G.O dostępne są wyłącznie na poziomie Hard.",
+      "pl": "Na poziomie Hard może pojawić się Wzmocniony Sklep,\na niektóre E.G.O Gift dostępne są wyłącznie na poziomie Hard.",
       "kr_sha256": "d2645bc1b8be96419ceb01781c74204b30682843689ddd7ccb422279559049d4",
       "en_sha256": "3e1c0572f65e0e07ad0da5f33a645285cf6333d98d67c9621feebafd1a64799a",
       "origin": "ai"
@@ -3103,7 +3103,7 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mirrordungeon04_page_03_desc_04].content": {
-      "pl": "Tutaj przejrzysz Dary E.G.O występujące w Lochach Lustra. Zdobycie Daru E.G.O podczas wyprawy dodaje jego wpis do Kompendium.",
+      "pl": "Tutaj przejrzysz E.G.O Gift występujące w Lochach Lustra. Zdobycie E.G.O Gift podczas wyprawy dodaje jego wpis do Kompendium.",
       "kr_sha256": "41b3eb508462286779eb7a8d00636fefa1217d53fa7fc733ee66f10eecb47fb4",
       "en_sha256": "1167e375eb22d14f9567166cabeac871717453891573e2fcdb92555568dee19c",
       "origin": "ai"
@@ -3127,13 +3127,13 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mirrordungeon04_page_03_title_04].content": {
-      "pl": "Kompendium Darów E.G.O",
+      "pl": "Kompendium E.G.O Gift",
       "kr_sha256": "ca7d3ca26b161f2370a4be7e54f476ad8baea6e16a23aff361d8528d040d26c2",
       "en_sha256": "d7adb32dd19ed77dcfa25e6cc6626797eccf7a4685d01b89466e1fcb472e7bc2",
       "origin": "ai"
     },
     "dataList[id=tutorial_mirrordungeon04_page_04_desc_01].content": {
-      "pl": "Im więcej wzmocnień startowych aktywujesz, tym większa szansa na zdobycie pomocnych Darów E.G.O w trakcie wyprawy.",
+      "pl": "Im więcej wzmocnień startowych aktywujesz, tym większa szansa na zdobycie pomocnych E.G.O Gift w trakcie wyprawy.",
       "kr_sha256": "c92cb8ab8c4bfede0944b0744fe2551f7503f4adcd8ec270e915a889862dd3fb",
       "en_sha256": "c922ad03ea1bab6fa623e4ed188ef099e6b2022a1d54aceb938d09fc52dcad8b",
       "origin": "ai"
@@ -3169,25 +3169,25 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mirrordungeon04_page_05_desc_01].content": {
-      "pl": "Przy wejściu do Lochów Lustra prezentowane są kategorie Darów E.G.O według słów kluczowych. Początkowo dostępna jest tylko kategoria losowa, lecz kolejne odblokujesz poprzez wzmocnienia startowe.",
+      "pl": "Przy wejściu do Lochów Lustra prezentowane są kategorie E.G.O Gift według słów kluczowych. Początkowo dostępna jest tylko kategoria losowa, lecz kolejne odblokujesz poprzez wzmocnienia startowe.",
       "kr_sha256": "c69e26f487d0c63d5ce6dafd825cb43f9b5affbd689af23494d6dcf12de9341b",
       "en_sha256": "2fa7b3fabab62ba9fc59b7d379f66020731e73cfca00826189b942f42783c9cf",
       "origin": "ai"
     },
     "dataList[id=tutorial_mirrordungeon04_page_05_desc_02].content": {
-      "pl": "Pula Darów E.G.O w każdej kategorii słowa kluczowego jest stała; z wybranej kategorii możesz dobrać tyle Darów E.G.O, na ile pozwala twój limit.",
+      "pl": "Pula E.G.O Gift w każdej kategorii słowa kluczowego jest stała; z wybranej kategorii możesz dobrać tyle E.G.O Gift, na ile pozwala twój limit.",
       "kr_sha256": "93b775dfc8482067f5596852142145cca33cb9f10e2446d948ce5798adde72d6",
       "en_sha256": "d5b5c2a3aa0c88d99293f78e885eef9f9ade73994d46dce0435c7a6787316e4b",
       "origin": "ai"
     },
     "dataList[id=tutorial_mirrordungeon04_page_05_desc_03].content": {
-      "pl": "Ukończenie Lochów Lustra z kategorią Darów E.G.O niewybraną w bezpośrednio poprzedzającej wyprawie zapewnia dodatkowy Gwiezdny Blask.",
+      "pl": "Ukończenie Lochów Lustra z kategorią E.G.O Gift niewybraną w bezpośrednio poprzedzającej wyprawie zapewnia dodatkowy Gwiezdny Blask.",
       "kr_sha256": "a5f835b29dc7f0d6514f3cc979d785c3dfdfe0efb7a4872c4ed23dee5f61d7be",
       "en_sha256": "f6da66bbe2accc005e485a43a1b74f74c13636bc568a2f3604af9b0df6aec6ad",
       "origin": "ai"
     },
     "dataList[id=tutorial_mirrordungeon04_page_05_title_01].content": {
-      "pl": "Wybór początkowego Daru E.G.O",
+      "pl": "Wybór początkowego E.G.O Gift",
       "kr_sha256": "6d54c6204c0d3cc895b3793e0adbfb4ef47f04a93c42441881b42c14775801e2",
       "en_sha256": "5a319e2e64bbe0c1e258fc79a5e0378eca29eb26d25d415d3f335224e913b7b6",
       "origin": "ai"
@@ -3271,19 +3271,19 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mirrordungeon04_page_09_desc_02].content": {
-      "pl": "Przycisk w prawym górnym rogu każdego Pakietu Tematycznego pozwala sprawdzić możliwych bossów oraz Dary E.G.O z tego pakietu.",
+      "pl": "Przycisk w prawym górnym rogu każdego Pakietu Tematycznego pozwala sprawdzić możliwych bossów oraz E.G.O Gift z tego pakietu.",
       "kr_sha256": "0d2d0cc68ca89bea78191bef4d167c1de528f976cc26ab60b2b31d71d8d00a61",
       "en_sha256": "0283fa39da239eafe24c8a5524746c1eeb797b1ab6d5f17e1cef9cf2cf3d1ba8",
       "origin": "ai"
     },
     "dataList[id=tutorial_mirrordungeon04_page_09_desc_03].content": {
-      "pl": "U dołu Pakietu Tematycznego widnieje lista Darów E.G.O do wyboru po pokonaniu bossa danego piętra.",
+      "pl": "U dołu Pakietu Tematycznego widnieje lista E.G.O Gift do wyboru po pokonaniu bossa danego piętra.",
       "kr_sha256": "1d2611ebb06d80e5c34fd7cd288f6f2a47e632c693aac7e07942cb45e197158e",
       "en_sha256": "f921709adc97122387ff4edd4d7531b19c2e65d1bf04b80f817b9b51ea047972",
       "origin": "ai"
     },
     "dataList[id=tutorial_mirrordungeon04_page_09_desc_04].content": {
-      "pl": "Każdy motyw piętra ma określoną pulę wrogów, Darów E.G.O oraz wydarzeń — najkorzystniej wybierać Pakiety Tematyczne z przeciwnikami podatnymi na twój obecny skład lub zawierające potrzebne drużynie Dary E.G.O.",
+      "pl": "Każdy motyw piętra ma określoną pulę wrogów, E.G.O Gift oraz wydarzeń — najkorzystniej wybierać Pakiety Tematyczne z przeciwnikami podatnymi na twój obecny skład lub zawierające potrzebne drużynie E.G.O Gift.",
       "kr_sha256": "8a254addc00c2679f62b34cf6e32096a7287dcf95984c16f4b15330b8fb281f5",
       "en_sha256": "16e89dfa1a28a6dcd1fff8f9aadbab1c1313249a1996c3c7254a93b8fda0bea4",
       "origin": "ai"
@@ -3325,7 +3325,7 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mirrordungeon04_page_11_desc_01].content": {
-      "pl": "Tutaj widnieją zdobyte Dary E.G.O — przedmioty zapewniające potężne efekty działające wewnątrz lochu.",
+      "pl": "Tutaj widnieją zdobyte E.G.O Gift — przedmioty zapewniające potężne efekty działające wewnątrz lochu.",
       "kr_sha256": "6488fb5c5416bbb0947f608c0d3d7693828534cc5037fb2627af29fbe622f9a5",
       "en_sha256": "465fa9e038432313e201da10785e28f32b88424e7a17dd037d9983d7e66f2847",
       "origin": "ai"
@@ -3343,7 +3343,7 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mirrordungeon04_page_11_title_01].content": {
-      "pl": "Dary E.G.O",
+      "pl": "E.G.O Gift",
       "kr_sha256": "92eb16c2f8c5a7d468fbe2e0ae40b6e970f3afa405d2463f785c84ae07ac9315",
       "en_sha256": "62203a689073286965bc24516ebfc1a0ef510b59b4567b413acabe402d95b898",
       "origin": "ai"
@@ -3361,13 +3361,13 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mirrordungeon04_page_12_desc_01].content": {
-      "pl": "W Sklepie możesz wydawać Koszt, aby kupować Dary E.G.O, leczyć sojuszników, dobierać skład lub wzmacniać wskazane Tożsamości.",
+      "pl": "W Sklepie możesz wydawać Koszt, aby kupować E.G.O Gift, leczyć sojuszników, dobierać skład lub wzmacniać wskazane Tożsamości.",
       "kr_sha256": "fcbf58965eee0e0dbb6b70e8e9e02d34f6721c921dfa61098c0410473529bf9c",
       "en_sha256": "c70a44ac7a39670ff91dda3b640e5d5f69ff34344dd787fc2d7a7006c6993c1f",
       "origin": "ai"
     },
     "dataList[id=tutorial_mirrordungeon04_page_12_desc_02].content": {
-      "pl": "W Sklepie możesz sprzedawać nieużywane Dary E.G.O, aby zyskać Koszt.",
+      "pl": "W Sklepie możesz sprzedawać nieużywane E.G.O Gift, aby zyskać Koszt.",
       "kr_sha256": "ea2e706b1a29d4a33be7e2d442bf3d7b6ebaa80701a3633a14a06016e6dc1200",
       "en_sha256": "6baa4f6f636e36d17787a9b5f59198f41c1308f9d58ad3b6281805ecef1f77f1",
       "origin": "ai"
@@ -3379,13 +3379,13 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mirrordungeon04_page_13_desc_01].content": {
-      "pl": "Na Przystanku Odpoczynku możesz wydać Koszt na leczenie sojuszników, dobór składu oraz ulepszanie Darów E.G.O.",
+      "pl": "Na Przystanku Odpoczynku możesz wydać Koszt na leczenie sojuszników, dobór składu oraz ulepszanie E.G.O Gift.",
       "kr_sha256": "ab4e666c0aae100ff65dda1537897a2b795a0320aaa62861e3e8b87a3b91302d",
       "en_sha256": "fac0d0fbb7c757c2d0f6fb6799dc4141d6618556f6606de2e0ddd488f09e7290",
       "origin": "ai"
     },
     "dataList[id=tutorial_mirrordungeon04_page_13_desc_02].content": {
-      "pl": "Możesz też syntezować Dary E.G.O, aby spróbować zdobyć inny Dar E.G.O.",
+      "pl": "Możesz też syntezować E.G.O Gift, aby spróbować zdobyć inny E.G.O Gift.",
       "kr_sha256": "e9cdab196500c702ce50c70d8fee8e25d02a88b1d5eeb05ea1bc1d170a2ce618",
       "en_sha256": "0c74f533a5cb2b364a354b44765c830cd6d0611e0b0ee4337c5cd6bda4b1f590",
       "origin": "ai"
@@ -3403,7 +3403,7 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mirrordungeon04_page_14_desc_02].content": {
-      "pl": "Z Kart Nagród za Walkę zdobędziesz Koszt, Gwiezdny Blask, Dary E.G.O lub zasoby E.G.O.",
+      "pl": "Z Kart Nagród za Walkę zdobędziesz Koszt, Gwiezdny Blask, E.G.O Gift lub zasoby E.G.O.",
       "kr_sha256": "fb9817db0549c8a25da28c3c2c653b75ce529b9aa3e52c3c2c147355644251dc",
       "en_sha256": "d62dd1e985aeb1bbf7670068386380c79c163387542d11bc67c6dddb8d3a1ec2",
       "origin": "ai"
@@ -3415,7 +3415,7 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mirrordungeon04_page_15_desc_01].content": {
-      "pl": "Po ukończeniu piętra wraz z Darem E.G.O nakładane jest powiązane z nim losowe wzmocnienie wrogów.",
+      "pl": "Po ukończeniu piętra wraz z E.G.O Gift nakładane jest powiązane z nim losowe wzmocnienie wrogów.",
       "kr_sha256": "d8912a3366d47a6146804485be8b197ead68201b76fdf50d56a0d4b72f6b0cd6",
       "en_sha256": "ce164aea948367f612fcb9d2503d6f6672a5b5539d782c09ba1d821bc0a011db",
       "origin": "ai"

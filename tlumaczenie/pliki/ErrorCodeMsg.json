@@ -19,7 +19,7 @@
       "origin": "ai"
     },
     "dataList[id=servererror_egogift_not_exist].content": {
-      "pl": "Synchronizacja posiadanych Darów E.G.O nie powiodła się,\nnie można ukończyć zadania.",
+      "pl": "Synchronizacja posiadanych E.G.O Gift nie powiodła się,\nnie można ukończyć zadania.",
       "kr_sha256": "f9def27ea65516d5107a9bc79c328fee8ad150ed5d2b371f5be6c8c9638689dd",
       "en_sha256": "f53bb34d51d1fee2d197bd7548fc98ab231c8ca357ba62e79d00a08b2e94044e",
       "origin": "ai"

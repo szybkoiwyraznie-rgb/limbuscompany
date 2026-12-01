@@ -70,18 +70,18 @@ Moneta 1: [Przy Trafieniu] Nakłada w następnej turze 2 [Spętanie]
 |          4 | Gniew  | Slash |         12 |         +8 |      1 |           +2 |    5 |
 |          5 | Gniew  | Slash |         14 |        +12 |      1 |           +3 |    5 |
 
-*Od ulepszenia 1:* Moneta 1: [Trafienie Awersem] nakłada 2 Podpalenia
+*Od ulepszenia 1:* Moneta 1: [Trafienie Awersem] nakłada 2 Oparzenia
 
-*Od ulepszenia 3:* Moneta 1: [Trafienie Awersem] nakłada 4 Podpalenia
+*Od ulepszenia 3:* Moneta 1: [Trafienie Awersem] nakłada 4 Oparzenia
 
-*Od ulepszenia 4:* Moneta 1: [Przy Trafieniu] nakłada 4 Podpalenia  
-Moneta 1: [Trafienie Awersem] nakłada 6 Podpaleń
+*Od ulepszenia 4:* Moneta 1: [Przy Trafieniu] nakłada 4 Oparzenia  
+Moneta 1: [Trafienie Awersem] nakłada 6 Oparzeń
 
-*Od ulepszenia 5:* [Przed Atakiem] suma [Podpalenie] wszystkich celów ataku:  
+*Od ulepszenia 5:* [Przed Atakiem] suma [Oparzenie] wszystkich celów ataku:  
 - za każde 6: +1 do Mocy Końcowej (maks. 4)  
 - za każde 1: +1% obrażeń (maks. 30%)  
-Moneta 1: [Przy Trafieniu] nakłada 4 [Podpalenie]  
-Moneta 1: [Trafienie Awersem] nakłada 6 [Podpalenie]
+Moneta 1: [Przy Trafieniu] nakłada 4 [Oparzenie]  
+Moneta 1: [Trafienie Awersem] nakłada 6 [Oparzenie]
 
 #### Erozja: Płomień Czwartej Zapałki
 
@@ -93,27 +93,27 @@ Moneta 1: [Trafienie Awersem] nakłada 6 [Podpalenie]
 
 *Od ulepszenia 1:* [Bez Rozróżnienia]  
 Atakuje losowy cel  
-Moneta 1: [Przy Trafieniu] Nakłada 2 Podpalenia
+Moneta 1: [Przy Trafieniu] Nakłada 2 Oparzenia
 
 *Od ulepszenia 3:* [Bez Rozróżnienia]  
 Atakuje losowy cel  
-Moneta 1: [Przy Trafieniu] nakłada 4 Podpalenia
+Moneta 1: [Przy Trafieniu] nakłada 4 Oparzenia
 
 *Od ulepszenia 4:* [Bez Rozróżnienia]  
 Atakuje losowy cel  
-Moneta 1: [Przy Trafieniu] nakłada 4 Podpalenia  
-Moneta 1: [Trafienie Awersem] nakłada 6 Podpaleń
+Moneta 1: [Przy Trafieniu] nakłada 4 Oparzenia  
+Moneta 1: [Trafienie Awersem] nakłada 6 Oparzeń
 
 *Od ulepszenia 5:* [Bez Rozróżnienia]  
 Atakuje losowy cel  
-[Przed Atakiem] suma [Podpalenie] wszystkich celów ataku:  
+[Przed Atakiem] suma [Oparzenie] wszystkich celów ataku:  
 - za każde 6: +1 do Mocy Końcowej (maks. 6)  
 - za każde 1: +1,5% obrażeń (maks. 45%)  
 [Przegrane Starcie] Moc Bazowa -12  
 [Koniec Ataku] następna tura zyskuje [Zapłon] (1 raz na turę)  
 Moneta 1: [Moneta Niezniszczalna]  
-Moneta 1: [Przy Trafieniu] nakłada 4 [Podpalenie]  
-Moneta 1: [Trafienie bez Pęknięcia] nakłada 6 [Podpalenie]
+Moneta 1: [Przy Trafieniu] nakłada 4 [Oparzenie]  
+Moneta 1: [Trafienie bez Pęknięcia] nakłada 6 [Oparzenie]
 
 ### Kamień Życzeń
 
@@ -167,20 +167,20 @@ Moneta 1: [Trafienie Awersem] nakłada 3 Spętania następnej tury
 
 *Od ulepszenia 1:* Atakuje jednostkę najdalej z tyłu (tylko w zwykłych walkach)  
   
-[Przed Atakiem] zużywa Liczniki [Ładowanie], zadając więcej obrażeń (maks. 50%)  
-Moneta 1: [Przy Trafieniu] zadaje dodatkowe obrażenia Pychy równe (Rozdarcie celu x 7,5)% zadanych obrażeń i zużywa 5 Licznika Rozdarcia (maks. 75%)
+[Przed Atakiem] zużywa Liczniki [Ładunek], zadając więcej obrażeń (maks. 50%)  
+Moneta 1: [Przy Trafieniu] zadaje dodatkowe obrażenia Pychy równe (Rozerwanie celu x 7,5)% zadanych obrażeń i zużywa 5 Licznika Rozerwania (maks. 75%)
 
 *Od ulepszenia 3:* Atakuje jednostkę najdalej z tyłu (tylko w zwykłych walkach)  
   
-[Przed Atakiem] zużywa Liczniki [Ładowanie], zadając więcej obrażeń (maks. 75%)  
-Moneta 1: [Przy Trafieniu] jeżeli zużyto Liczniki [Ładowanie], nakłada 3 Szczeliny Wymiarowej  
-Moneta 1: [Przy Trafieniu] zadaje dodatkowe obrażenia Pychy równe (Rozdarcie celu x 10)% zadanych obrażeń i zużywa 5 Licznika Rozdarcia (maks. 100%)
+[Przed Atakiem] zużywa Liczniki [Ładunek], zadając więcej obrażeń (maks. 75%)  
+Moneta 1: [Przy Trafieniu] jeżeli zużyto Liczniki [Ładunek], nakłada 3 Szczeliny Wymiarowej  
+Moneta 1: [Przy Trafieniu] zadaje dodatkowe obrażenia Pychy równe (Rozerwanie celu x 10)% zadanych obrażeń i zużywa 5 Licznika Rozerwania (maks. 100%)
 
 *Od ulepszenia 4:* Atakuje jednostkę najdalej z tyłu (tylko w zwykłych walkach)  
   
-[Przed Atakiem] zużywa Liczniki [Ładowanie], zadając więcej obrażeń (maks. 75%)  
-Moneta 1: [Przy Trafieniu] jeżeli zużyto Liczniki [Ładowanie], nakłada 5 Szczeliny Wymiarowej  
-Moneta 1: [Przy Trafieniu] zadaje dodatkowe obrażenia Pychy równe (Rozdarcie celu x 10)% zadanych obrażeń i zużywa 5 Licznika Rozdarcia (maks. 100%)
+[Przed Atakiem] zużywa Liczniki [Ładunek], zadając więcej obrażeń (maks. 75%)  
+Moneta 1: [Przy Trafieniu] jeżeli zużyto Liczniki [Ładunek], nakłada 5 Szczeliny Wymiarowej  
+Moneta 1: [Przy Trafieniu] zadaje dodatkowe obrażenia Pychy równe (Rozerwanie celu x 10)% zadanych obrażeń i zużywa 5 Licznika Rozerwania (maks. 100%)
 
 #### Erozja: Rozdzieracz Wymiarów
 
@@ -192,25 +192,25 @@ Moneta 1: [Przy Trafieniu] zadaje dodatkowe obrażenia Pychy równe (Rozdarcie c
 *Od ulepszenia 1:* [Bez Rozróżnienia]  
 Atakuje losowy cel  
   
-[Przed Atakiem] zużywa Liczniki [Ładowanie], zadając więcej obrażeń (maks. 50%)  
-Moneta 1: [Przy Trafieniu] Nakłada 3 Rozdarcia  
-Moneta 1: [Przy Trafieniu] zadaje dodatkowe obrażenia Pychy równe (Rozdarcie celu x 7,5)% zadanych obrażeń i zużywa 5 Licznika Rozdarcia (maks. 75%)
+[Przed Atakiem] zużywa Liczniki [Ładunek], zadając więcej obrażeń (maks. 50%)  
+Moneta 1: [Przy Trafieniu] Nakłada 3 Rozerwania  
+Moneta 1: [Przy Trafieniu] zadaje dodatkowe obrażenia Pychy równe (Rozerwanie celu x 7,5)% zadanych obrażeń i zużywa 5 Licznika Rozerwania (maks. 75%)
 
 *Od ulepszenia 3:* [Bez Rozróżnienia]  
 Atakuje losowy cel  
   
-[Przed Atakiem] zużywa Liczniki [Ładowanie], zadając więcej obrażeń (maks. 75%)  
-Moneta 1: [Przy Trafieniu] jeżeli zużyto Liczniki [Ładowanie], nakłada 3 Szczeliny Wymiarowej  
-Moneta 1: [Przy Trafieniu] nakłada 6 Rozdarcia  
-Moneta 1: [Przy Trafieniu] zadaje dodatkowe obrażenia Pychy równe (Rozdarcie celu x 10)% zadanych obrażeń i zużywa 5 Licznika Rozdarcia (maks. 100%)
+[Przed Atakiem] zużywa Liczniki [Ładunek], zadając więcej obrażeń (maks. 75%)  
+Moneta 1: [Przy Trafieniu] jeżeli zużyto Liczniki [Ładunek], nakłada 3 Szczeliny Wymiarowej  
+Moneta 1: [Przy Trafieniu] nakłada 6 Rozerwania  
+Moneta 1: [Przy Trafieniu] zadaje dodatkowe obrażenia Pychy równe (Rozerwanie celu x 10)% zadanych obrażeń i zużywa 5 Licznika Rozerwania (maks. 100%)
 
 *Od ulepszenia 4:* [Bez Rozróżnienia]  
 Atakuje losowy cel  
   
-[Przed Atakiem] zużywa Liczniki [Ładowanie], zadając więcej obrażeń (maks. 75%)  
-Moneta 1: [Przy Trafieniu] jeżeli zużyto Liczniki [Ładowanie], nakłada 5 Szczeliny Wymiarowej  
-Moneta 1: [Przy Trafieniu] nakłada 6 Rozdarcia  
-Moneta 1: [Przy Trafieniu] zadaje dodatkowe obrażenia Pychy równe (Rozdarcie celu x 10)% zadanych obrażeń i zużywa 5 Licznika Rozdarcia (maks. 100%)
+[Przed Atakiem] zużywa Liczniki [Ładunek], zadając więcej obrażeń (maks. 75%)  
+Moneta 1: [Przy Trafieniu] jeżeli zużyto Liczniki [Ładunek], nakłada 5 Szczeliny Wymiarowej  
+Moneta 1: [Przy Trafieniu] nakłada 6 Rozerwania  
+Moneta 1: [Przy Trafieniu] zadaje dodatkowe obrażenia Pychy równe (Rozerwanie celu x 10)% zadanych obrażeń i zużywa 5 Licznika Rozerwania (maks. 100%)
 
 ### Ślepy Deszcz
 
@@ -240,12 +240,12 @@ Moneta 1: [Trafienie Awersem] odzyskuje 15 SP
 *Od ulepszenia 1:* [Bez Rozróżnienia]  
 Atakuje losowy cel  
 [Przed Atakiem] w tej i przez następne 2 tury zyskuje 1 Wzrostu Mocy Lenistwa i 1 Wzrostu Obrażeń Lenistwa  
-Moneta 1: [Przy Trafieniu] nakłada w tej i następnej turze 1 Wrażliwości na Lenistwo i 1 Wrażliwości na Kłucie
+Moneta 1: [Przy Trafieniu] nakłada w tej i następnej turze 1 Wrażliwości na Lenistwo i 1 Wrażliwości na Przebicie
 
 *Od ulepszenia 3:* [Bez Rozróżnienia]  
 Atakuje losowy cel  
 [Przed Atakiem] w tej i przez następne 2 tury zyskuje 2 Wzrosty Mocy Lenistwa i 2 Wzrosty Obrażeń Lenistwa  
-Moneta 1: [Przy Trafieniu] nakłada w tej i następnej turze 2 Wrażliwości na Lenistwo i 2 Wrażliwości na Kłucie
+Moneta 1: [Przy Trafieniu] nakłada w tej i następnej turze 2 Wrażliwości na Lenistwo i 2 Wrażliwości na Przebicie
 
 ### Minione Dni
 
@@ -417,43 +417,43 @@ Moneta 2: [Trafienie Krytyczne] nakłada 5 [Krwawienie]
 *Od ulepszenia 1:* [Przed Atakiem] zyskuje (najwyższego Rezonansu) [Oddech] (maks. 7)  
 - jeżeli to Rezonans Absolutny, dodatkowo zyskuje +(najwyższy Rezonans / 3) Licznika [Oddech] (maks. 2, zaokrąglone w dół)  
 Moneta 1: [Moneta Niezniszczalna]  
-Moneta 1: [Przy Trafieniu] Nakłada 1 [Podpalenie]  
+Moneta 1: [Przy Trafieniu] Nakłada 1 [Oparzenie]  
 Moneta 1: [Przy Trafieniu] Zwiększa Licznik [Zatonięcie] celu o 1  
 Moneta 2: [Moneta Niezniszczalna]  
 Moneta 2: [Trafienie bez Pęknięcia] nakłada 1 [Rozbity Świat] w tej i następnej turze  
 Moneta 3: [Moneta Niezniszczalna]  
-Moneta 3: [Przy Trafieniu] nakłada [Podpalenie] równe ([Zatonięcie] na celu / 3) (maks. 5, zaokrąglone w dół)  
-Moneta 3: [Trafienie Krytyczne] Zwiększa Licznik [Podpalenie] celu o 1  
+Moneta 3: [Przy Trafieniu] nakłada [Oparzenie] równe ([Zatonięcie] na celu / 3) (maks. 5, zaokrąglone w dół)  
+Moneta 3: [Trafienie Krytyczne] Zwiększa Licznik [Oparzenie] celu o 1  
 Moneta 4: [Moneta Niezniszczalna]  
-Moneta 4: [Trafienie bez Pęknięcia] aktykuje [Podpalenie] na celu 1 raz; następnie zmniejsza Licznik [Podpalenie] celu o 1
+Moneta 4: [Trafienie bez Pęknięcia] aktykuje [Oparzenie] na celu 1 raz; następnie zmniejsza Licznik [Oparzenie] celu o 1
 
-*Od ulepszenia 3:* [Przed Atakiem] jeżeli suma [Podpalenie] i [Zatonięcie] celu głównego wynosi 15+, +1 do Mocy Monety  
+*Od ulepszenia 3:* [Przed Atakiem] jeżeli suma [Oparzenie] i [Zatonięcie] celu głównego wynosi 15+, +1 do Mocy Monety  
 [Przed Atakiem] zyskuje (najwyższego Rezonansu) [Oddech] (maks. 7)  
 - jeżeli to Rezonans Absolutny, dodatkowo zyskuje +(najwyższy Rezonans / 3) Licznika [Oddech] (maks. 2, zaokrąglone w dół)  
 Moneta 1: [Moneta Niezniszczalna]  
-Moneta 1: [Przy Trafieniu] Nakłada 2 [Podpalenie]  
+Moneta 1: [Przy Trafieniu] Nakłada 2 [Oparzenie]  
 Moneta 1: [Przy Trafieniu] Zwiększa Licznik [Zatonięcie] celu o 2  
 Moneta 2: [Moneta Niezniszczalna]  
 Moneta 2: [Trafienie bez Pęknięcia] nakłada 1 [Rozbity Świat] w tej i następnej turze  
 Moneta 3: [Moneta Niezniszczalna]  
-Moneta 3: [Przy Trafieniu] nakłada [Podpalenie] równe ([Zatonięcie] na celu / 3) (maks. 5, zaokrąglone w dół)  
-Moneta 3: [Trafienie Krytyczne] Zwiększa Licznik [Podpalenie] celu o 1  
+Moneta 3: [Przy Trafieniu] nakłada [Oparzenie] równe ([Zatonięcie] na celu / 3) (maks. 5, zaokrąglone w dół)  
+Moneta 3: [Trafienie Krytyczne] Zwiększa Licznik [Oparzenie] celu o 1  
 Moneta 4: [Moneta Niezniszczalna]  
-Moneta 4: [Trafienie bez Pęknięcia] aktykuje [Podpalenie] na celu 1 raz; następnie zmniejsza Licznik [Podpalenie] celu o 1
+Moneta 4: [Trafienie bez Pęknięcia] aktykuje [Oparzenie] na celu 1 raz; następnie zmniejsza Licznik [Oparzenie] celu o 1
 
-*Od ulepszenia 4:* [Przed Atakiem] jeżeli cel główny ma 10+ ([Podpalenie] + [Zatonięcie]), +1 do Mocy Monety  
+*Od ulepszenia 4:* [Przed Atakiem] jeżeli cel główny ma 10+ ([Oparzenie] + [Zatonięcie]), +1 do Mocy Monety  
 [Przed Atakiem] zyskuje (najwyższego Rezonansu) [Oddech] (maks. 7)  
 - jeżeli to Rezonans Absolutny, dodatkowo zyskuje +(najwyższy Rezonans / 3) Licznika [Oddech] (maks. 2, zaokrąglone w dół)  
 Moneta 1: [Moneta Niezniszczalna]  
-Moneta 1: [Przy Trafieniu] Nakłada 2 [Podpalenie]  
+Moneta 1: [Przy Trafieniu] Nakłada 2 [Oparzenie]  
 Moneta 1: [Przy Trafieniu] Zwiększa Licznik [Zatonięcie] o 3  
 Moneta 2: [Moneta Niezniszczalna]  
 Moneta 2: [Trafienie bez Pęknięcia] nakłada 1 [Rozbity Świat] w tej i następnej turze  
 Moneta 3: [Moneta Niezniszczalna]  
-Moneta 3: [Przy Trafieniu] nakłada [Podpalenie] równe ([Zatonięcie] na celu / 3) (maks. 5, zaokrąglone w dół)  
-Moneta 3: [Trafienie Krytyczne] Zwiększa Licznik [Podpalenie] celu o 1  
+Moneta 3: [Przy Trafieniu] nakłada [Oparzenie] równe ([Zatonięcie] na celu / 3) (maks. 5, zaokrąglone w dół)  
+Moneta 3: [Trafienie Krytyczne] Zwiększa Licznik [Oparzenie] celu o 1  
 Moneta 4: [Moneta Niezniszczalna]  
-Moneta 4: [Trafienie bez Pęknięcia] aktykuje [Podpalenie] na celu 1 raz; następnie zmniejsza Licznik [Podpalenie] celu o 1
+Moneta 4: [Trafienie bez Pęknięcia] aktykuje [Oparzenie] na celu 1 raz; następnie zmniejsza Licznik [Oparzenie] celu o 1
 
 #### Erozja: Wielki Trzytysięczny Świat
 
@@ -463,57 +463,57 @@ Moneta 4: [Trafienie bez Pęknięcia] aktykuje [Podpalenie] na celu 1 raz; nast�
 
 *Od ulepszenia 1:* [Bez Rozróżnienia]  
 Atakuje losowy cel  
-Przy każdym trafieniu Monety zyskuje 5 [Podpalenie]; przy użyciu ostatniej Monety +1 do Mocy Końcowej (maks. 3, 1 raz na Monetę)  
+Przy każdym trafieniu Monety zyskuje 5 [Oparzenie]; przy użyciu ostatniej Monety +1 do Mocy Końcowej (maks. 3, 1 raz na Monetę)  
 [Przed Atakiem] zyskuje (najwyższego Rezonansu) [Oddech] (maks. 7)  
 - jeżeli to Rezonans Absolutny, dodatkowo zyskuje +(najwyższy Rezonans / 3) Licznika [Oddech] (maks. 2, zaokrąglone w dół)  
 [Przed Atakiem] -1 do Mocy Bazowej za każdą zniszczoną Monetę (maks. -4)  
 Moneta 1: [Moneta Niezniszczalna]  
-Moneta 1: [Przy Trafieniu] Nakłada 1 [Podpalenie]  
+Moneta 1: [Przy Trafieniu] Nakłada 1 [Oparzenie]  
 Moneta 1: [Przy Trafieniu] Zwiększa Licznik [Zatonięcie] celu o 1  
 Moneta 2: [Moneta Niezniszczalna]  
 Moneta 2: [Przy Trafieniu] nakłada 1 [Rozbity Świat] w tej i następnej turze  
 Moneta 3: [Moneta Niezniszczalna]  
-Moneta 3: [Przy Trafieniu] Nakłada 2 [Podpalenie]  
-Moneta 3: [Trafienie Krytyczne] Zwiększa Licznik [Podpalenie] celu o 1  
+Moneta 3: [Przy Trafieniu] Nakłada 2 [Oparzenie]  
+Moneta 3: [Trafienie Krytyczne] Zwiększa Licznik [Oparzenie] celu o 1  
 Moneta 4: [Moneta Niezniszczalna]  
-Moneta 4: [Początek Monety] zadaje +10% obrażeń za każde 10 ([Podpalenie] + [Zatonięcie]) na wszystkich celach (maks. 40%)  
-Moneta 4: [Trafienie bez Pęknięcia] aktykuje [Podpalenie] na celu 1 raz; następnie zmniejsza Licznik [Podpalenie] celu o 1
+Moneta 4: [Początek Monety] zadaje +10% obrażeń za każde 10 ([Oparzenie] + [Zatonięcie]) na wszystkich celach (maks. 40%)  
+Moneta 4: [Trafienie bez Pęknięcia] aktykuje [Oparzenie] na celu 1 raz; następnie zmniejsza Licznik [Oparzenie] celu o 1
 
 *Od ulepszenia 3:* [Bez Rozróżnienia]  
 Atakuje losowy cel  
-Przy każdym trafieniu Monety zyskuje 4 [Podpalenie]; przy użyciu ostatniej Monety +1 do Mocy Końcowej (maks. 3, 1 raz na Monetę)  
+Przy każdym trafieniu Monety zyskuje 4 [Oparzenie]; przy użyciu ostatniej Monety +1 do Mocy Końcowej (maks. 3, 1 raz na Monetę)  
 [Przed Atakiem] zyskuje (najwyższego Rezonansu) [Oddech] (maks. 7)  
 - jeżeli to Rezonans Absolutny, dodatkowo zyskuje +(najwyższy Rezonans / 3) Licznika [Oddech] (maks. 2, zaokrąglone w dół)  
 [Przed Atakiem] -1 do Mocy Bazowej za każdą zniszczoną Monetę (maks. -4)  
 Moneta 1: [Moneta Niezniszczalna]  
-Moneta 1: [Przy Trafieniu] Nakłada 2 [Podpalenie]  
+Moneta 1: [Przy Trafieniu] Nakłada 2 [Oparzenie]  
 Moneta 1: [Przy Trafieniu] Zwiększa Licznik [Zatonięcie] celu o 2  
 Moneta 2: [Moneta Niezniszczalna]  
 Moneta 2: [Przy Trafieniu] nakłada 1 [Rozbity Świat] w tej i następnej turze  
 Moneta 3: [Moneta Niezniszczalna]  
-Moneta 3: [Przy Trafieniu] Nakłada 3 [Podpalenie]  
-Moneta 3: [Trafienie Krytyczne] Zwiększa Licznik [Podpalenie] celu o 1  
+Moneta 3: [Przy Trafieniu] Nakłada 3 [Oparzenie]  
+Moneta 3: [Trafienie Krytyczne] Zwiększa Licznik [Oparzenie] celu o 1  
 Moneta 4: [Moneta Niezniszczalna]  
-Moneta 4: [Początek Monety] zadaje +10% obrażeń za każde 10 ([Podpalenie] + [Zatonięcie]) na wszystkich celach (maks. 50%)  
-Moneta 4: [Trafienie bez Pęknięcia] aktykuje [Podpalenie] na celu 1 raz; następnie zmniejsza Licznik [Podpalenie] celu o 1
+Moneta 4: [Początek Monety] zadaje +10% obrażeń za każde 10 ([Oparzenie] + [Zatonięcie]) na wszystkich celach (maks. 50%)  
+Moneta 4: [Trafienie bez Pęknięcia] aktykuje [Oparzenie] na celu 1 raz; następnie zmniejsza Licznik [Oparzenie] celu o 1
 
 *Od ulepszenia 4:* [Bez Rozróżnienia]  
 Atakuje losowy cel  
-Przy każdym trafieniu Monety zyskuje 3 [Podpalenie]; przy użyciu ostatniej Monety +1 do Mocy Końcowej (maks. 3, 1 raz na Monetę)  
+Przy każdym trafieniu Monety zyskuje 3 [Oparzenie]; przy użyciu ostatniej Monety +1 do Mocy Końcowej (maks. 3, 1 raz na Monetę)  
 [Przed Atakiem] zyskuje (najwyższego Rezonansu) [Oddech] (maks. 7)  
 - jeżeli to Rezonans Absolutny, dodatkowo zyskuje +(najwyższy Rezonans / 3) Licznika [Oddech] (maks. 2, zaokrąglone w dół)  
 [Przed Atakiem] -1 do Mocy Bazowej za każdą zniszczoną Monetę (maks. -4)  
 Moneta 1: [Moneta Niezniszczalna]  
-Moneta 1: [Przy Trafieniu] Nakłada 2 [Podpalenie]  
+Moneta 1: [Przy Trafieniu] Nakłada 2 [Oparzenie]  
 Moneta 1: [Przy Trafieniu] Zwiększa Licznik [Zatonięcie] o 3  
 Moneta 2: [Moneta Niezniszczalna]  
 Moneta 2: [Przy Trafieniu] nakłada 1 [Rozbity Świat] w tej i następnej turze  
 Moneta 3: [Moneta Niezniszczalna]  
-Moneta 3: [Przy Trafieniu] nakłada 4 [Podpalenie]  
-Moneta 3: [Trafienie Krytyczne] Zwiększa Licznik [Podpalenie] celu o 1  
+Moneta 3: [Przy Trafieniu] nakłada 4 [Oparzenie]  
+Moneta 3: [Trafienie Krytyczne] Zwiększa Licznik [Oparzenie] celu o 1  
 Moneta 4: [Moneta Niezniszczalna]  
-Moneta 4: [Początek Monety] zadaje +10% obrażeń za każde 10 ([Podpalenie] + [Zatonięcie]) na wszystkich celach (maks. 60%)  
-Moneta 4: [Trafienie bez Pęknięcia] aktykuje [Podpalenie] na celu 1 raz; następnie zmniejsza Licznik [Podpalenie] celu o 1
+Moneta 4: [Początek Monety] zadaje +10% obrażeń za każde 10 ([Oparzenie] + [Zatonięcie]) na wszystkich celach (maks. 60%)  
+Moneta 4: [Trafienie bez Pęknięcia] aktykuje [Oparzenie] na celu 1 raz; następnie zmniejsza Licznik [Oparzenie] celu o 1
 
 ### Uroczysta Żałoba
 
@@ -543,10 +543,10 @@ Moneta 4: [Przy Trafieniu] nakłada 3 losowych [Motyl]
 Moneta 5: [Moneta Niezniszczalna]  
 Moneta 5: Zużywa wszystkie posiadane [Żywe i Martwe Motyle]  
 Moneta 5: [Przy Trafieniu] Nakłada 3 [Zatonięcie]  
-Moneta 5: [Przy Trafieniu] Nakłada 3 [Wstrząs]  
+Moneta 5: [Przy Trafieniu] Nakłada 3 [Drżenie]  
 Moneta 5: [Przy Trafieniu] nakłada 2 [Motyl] (Żyjącego)  
 Moneta 5: [Przy Trafieniu] nakłada 2 [Motyl] (Zmarłego)  
-Moneta 5: [Przy Trafieniu] Wywołuje [Wybuch Wstrząsu]. Zmniejsza Licznik [Wstrząs] celu o 1
+Moneta 5: [Przy Trafieniu] Wywołuje [Wybuch Drżenia]. Zmniejsza Licznik [Drżenie] celu o 1
 
 *Od ulepszenia 3:* [Ostrzał Bez Celowania]  
 Przy nakładaniu [Motyl] efektami tej Umiejętności: (szansa na wypadnięcie awersu)% szansy na nałożenie Zmarłego. Jeżeli ta jednostka nie nałożyła Zmarłego, nakłada Żyjącego. (każdy stos [Motyl] liczony osobno)  
@@ -565,10 +565,10 @@ Moneta 4: [Przy Trafieniu] nakłada 3 losowych [Motyl]
 Moneta 5: [Moneta Niezniszczalna]  
 Moneta 5: zużywa wszystkie posiadane [Żywe i Martwe Motyle]  
 Moneta 5: [Przy Trafieniu] Nakłada 3 [Zatonięcie]  
-Moneta 5: [Przy Trafieniu] Nakłada 3 [Wstrząs]  
+Moneta 5: [Przy Trafieniu] Nakłada 3 [Drżenie]  
 Moneta 5: [Przy Trafieniu] nakłada 2 [Motyl] (Żyjącego)  
 Moneta 5: [Przy Trafieniu] nakłada 2 [Motyl] (Zmarłego)  
-Moneta 5: [Przy Trafieniu] Wywołuje [Wybuch Wstrząsu]. Zmniejsza Licznik [Wstrząs] o 1  
+Moneta 5: [Przy Trafieniu] Wywołuje [Wybuch Drżenia]. Zmniejsza Licznik [Drżenie] o 1  
 Moneta 5: [Przy Trafieniu] zadaje obrażenia Przygnębienia równe sumie wszystkich [Motyl] celu  
 Moneta 5: [Przy Trafieniu] zadaje obrażenia Przygnębienia równe ([Żywe i Martwe Motyle] zużyte przez tę Monetę x 2)% końcowych obrażeń tej Monety
 
@@ -595,10 +595,10 @@ Moneta 4: [Przy Trafieniu] nakłada w tej i następnej turze 1 [Wrażliwość na
 Moneta 5: [Moneta Niezniszczalna]  
 Moneta 5: zużywa wszystkie posiadane [Żywe i Martwe Motyle]  
 Moneta 5: [Przy Trafieniu] Nakłada 3 [Zatonięcie]  
-Moneta 5: [Przy Trafieniu] Nakłada 3 [Wstrząs]  
+Moneta 5: [Przy Trafieniu] Nakłada 3 [Drżenie]  
 Moneta 5: [Przy Trafieniu] nakłada 2 [Motyl] (Żyjącego)  
 Moneta 5: [Przy Trafieniu] nakłada 2 [Motyl] (Zmarłego)  
-Moneta 5: [Przy Trafieniu] Wywołuje [Wybuch Wstrząsu]. Zmniejsza Licznik [Wstrząs] o 1  
+Moneta 5: [Przy Trafieniu] Wywołuje [Wybuch Drżenia]. Zmniejsza Licznik [Drżenie] o 1  
 Moneta 5: [Przy Trafieniu] zadaje obrażenia Przygnębienia równe sumie wszystkich [Motyl] celu  
 Moneta 5: [Przy Trafieniu] zadaje obrażenia Przygnębienia równe ([Żywe i Martwe Motyle] zużyte przez tę Monetę x 2)% końcowych obrażeń tej Monety
 
@@ -618,8 +618,8 @@ Moneta 2: [Moneta Niezniszczalna]
 Moneta 2: [Przy Trafieniu] nakłada 3 [Motyl] (Zmarłego)  
 Moneta 3: [Moneta Niezniszczalna]  
 Moneta 3: [Przy Trafieniu] nakłada 5 [Zatonięcie]  
-Moneta 3: [Przy Trafieniu] Nakłada 5 [Wstrząs]  
-Moneta 3: [Przy Trafieniu] Wywołuje [Wybuch Wstrząsu]. Zmniejsza Licznik [Wstrząs] celu o 1
+Moneta 3: [Przy Trafieniu] Nakłada 5 [Drżenie]  
+Moneta 3: [Przy Trafieniu] Wywołuje [Wybuch Drżenia]. Zmniejsza Licznik [Drżenie] celu o 1
 
 *Od ulepszenia 3:* [Bez Rozróżnienia]  
 Atakuje losowy cel  
@@ -631,8 +631,8 @@ Moneta 2: [Moneta Niezniszczalna]
 Moneta 2: [Przy Trafieniu] nakłada 3 [Motyl] (Zmarłego)  
 Moneta 3: [Moneta Niezniszczalna]  
 Moneta 3: [Przy Trafieniu] nakłada 5 [Zatonięcie]  
-Moneta 3: [Przy Trafieniu] nakłada 5 [Wstrząs]  
-Moneta 3: [Przy Trafieniu] Wywołuje [Wybuch Wstrząsu]. Zmniejsza Licznik [Wstrząs] o 1  
+Moneta 3: [Przy Trafieniu] nakłada 5 [Drżenie]  
+Moneta 3: [Przy Trafieniu] Wywołuje [Wybuch Drżenia]. Zmniejsza Licznik [Drżenie] o 1  
 Moneta 3: [Przy Trafieniu] zadaje obrażenia Przygnębienia równe sumie wszystkich [Motyl] celu
 
 *Od ulepszenia 4:* [Bez Rozróżnienia]  
@@ -647,8 +647,8 @@ Moneta 2: [Przy Trafieniu] nakłada 3 [Motyl] (Zmarłego)
 Moneta 2: [Przy Trafieniu] nakłada w tej i następnej turze 1 [Wrażliwość na Przygnębienie] i 1 [Osłabienie Odporności na Przygnębienie]  
 Moneta 3: [Moneta Niezniszczalna]  
 Moneta 3: [Przy Trafieniu] nakłada 5 [Zatonięcie]  
-Moneta 3: [Przy Trafieniu] nakłada 5 [Wstrząs]  
-Moneta 3: [Przy Trafieniu] Wywołuje [Wybuch Wstrząsu]. Zmniejsza Licznik [Wstrząs] o 1  
+Moneta 3: [Przy Trafieniu] nakłada 5 [Drżenie]  
+Moneta 3: [Przy Trafieniu] Wywołuje [Wybuch Drżenia]. Zmniejsza Licznik [Drżenie] o 1  
 Moneta 3: [Przy Trafieniu] zadaje obrażenia Przygnębienia równe sumie wszystkich [Motyl] celu  
 Moneta 3: [Przy Trafieniu] zadaje obrażenia Przygnębienia równe Siły [Zatonięcie] celu
 

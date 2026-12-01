@@ -1,7 +1,7 @@
 {
   "entries": {
     "dataList[id=19001].desc": {
-      "pl": "Gdy Umiejętność nakłada Moc [Combustion] lub Szczególne Podpalenie wroga w stanie [Combustion] lub 'Szczególnego Podpalenia', losowo dzieli <style=\"upgradeHighlight\">4 Moc [Combustion]</style> między wszystkich wrogów.\n\nPrzy wywołaniu Pełnego Rezonansu Gniewu, na początku walki losowo dzieli <style=\"upgradeHighlight\">6 Moc [Combustion]</style> między wszystkich wrogów.",
+      "pl": "Gdy Umiejętność nakłada Moc [Combustion] lub Szczególne Oparzenie wroga w stanie [Combustion] lub 'Szczególnego Oparzenia', losowo dzieli <style=\"upgradeHighlight\">4 Moc [Combustion]</style> między wszystkich wrogów.\n\nPrzy wywołaniu Pełnego Rezonansu Gniewu, na początku walki losowo dzieli <style=\"upgradeHighlight\">6 Moc [Combustion]</style> między wszystkich wrogów.",
       "kr_sha256": "7b748feefe568741a8f6a42b26851aad5ac342b6c2f704baf57c275d5a80df8e",
       "en_sha256": "7317f10a5fa5c847b1da5429289dc2916b9f02fec3e02119fc5c97f6f89eb5a2",
       "origin": "ai"
@@ -25,7 +25,7 @@
       "origin": "ai"
     },
     "dataList[id=19003].desc": {
-      "pl": "Na początku walki <style=\"upgradeHighlight\">nakłada 2 Moc [Combustion] na wszystkich wrogów (Anomalie — wszystkie Partie) w stanie [Combustion] lub 'Szczególnego Podpalenia'</style>.",
+      "pl": "Na początku walki <style=\"upgradeHighlight\">nakłada 2 Moc [Combustion] na wszystkich wrogów (Anomalie — wszystkie Partie) w stanie [Combustion] lub 'Szczególnego Oparzenia'</style>.",
       "kr_sha256": "6d27c9641dbf7a6930900d3febf4d0d102328f9d856ceee456291842ff1668e6",
       "en_sha256": "58aff5e663cdc221c98c3291cd8ec2cac7f0afb7014c1ced8dac274f79146bb8",
       "origin": "ai"
@@ -61,7 +61,7 @@
       "origin": "ai"
     },
     "dataList[id=19009].desc": {
-      "pl": "Przy trafieniu wroga Umiejętnością nakładającą Moc [Combustion] lub Szczególne Podpalenie albo Umiejętnością atrybutu Żądzy, nakłada <style=\"upgradeHighlight\">4 Moc [Combustion]</style> na cel.\n\nNa początku tury, jeżeli wróg ma 20+ Moc [Combustion], Moc [Combustion] rośnie 2 razy.",
+      "pl": "Przy trafieniu wroga Umiejętnością nakładającą Moc [Combustion] lub Szczególne Oparzenie albo Umiejętnością atrybutu Żądzy, nakłada <style=\"upgradeHighlight\">4 Moc [Combustion]</style> na cel.\n\nNa początku tury, jeżeli wróg ma 20+ Moc [Combustion], Moc [Combustion] rośnie 2 razy.",
       "kr_sha256": "80c2e8edc02c555b553c8e0fb3ebaad2094685906e428a84569918effcc1b39c",
       "en_sha256": "07a9c7b31c43db7ea3d69d570115db96aa706832043a0abb7aa2fee669a791a0",
       "origin": "ai"
@@ -133,7 +133,7 @@
       "origin": "ai"
     },
     "dataList[id=19015].desc": {
-      "pl": "Umiejętności zadają wrogom w stanie Przełamania <style=\"upgradeHighlight\">+12.5% obrażeń</style>.\n\nJeżeli Umiejętność nakłada Moc Wstrząsu lub Licznik Wstrząsu, wywołuje Konwersję Amplitudy, Wybuch Wstrząsu lub Splątanie Amplitudy albo atrybut Lenistwa, zamiast tego zadaje <style=\"upgradeHighlight\">+25% obrażeń</style>.",
+      "pl": "Umiejętności zadają wrogom w stanie Przełamania <style=\"upgradeHighlight\">+12.5% obrażeń</style>.\n\nJeżeli Umiejętność nakłada Moc Drżenia lub Licznik Drżenia, wywołuje Konwersję Amplitudy, Wybuch Drżenia lub Splątanie Amplitudy albo atrybut Lenistwa, zamiast tego zadaje <style=\"upgradeHighlight\">+25% obrażeń</style>.",
       "kr_sha256": "4a49c01493485204b47b0a9cc66fb9675f4676eab07751d2d516a99b499218ff",
       "en_sha256": "55c48034967f6556fdc6add623954685424a238f7cc1bd44e8f6932532b577ea",
       "origin": "ai"
@@ -235,7 +235,7 @@
       "origin": "ai"
     },
     "dataList[id=19027].desc": {
-      "pl": "Przy trafieniu wroga Umiejętnością Obuchową lub atrybutu Pychy, zadaje celowi <style=\"upgradeHighlight\">3 obrażeń stałych Poczytalności</style>.\n\nSojusznicy z Poczytalnością poniżej 0 zadają <style=\"upgradeHighlight\">+15% obrażeń</style>.",
+      "pl": "Przy trafieniu wroga Umiejętnością Uderzenia lub atrybutu Pychy, zadaje celowi <style=\"upgradeHighlight\">3 obrażeń stałych Poczytalności</style>.\n\nSojusznicy z Poczytalnością poniżej 0 zadają <style=\"upgradeHighlight\">+15% obrażeń</style>.",
       "kr_sha256": "54cdb07907ef2425d7a1b652a5933a200531db420d56449130a9b6c414667d7d",
       "en_sha256": "d353e35b9c6abca260730e4b23badae6d0f21006e06adf5f6d0743863444935a",
       "origin": "ai"
@@ -373,7 +373,7 @@
       "origin": "ai"
     },
     "dataList[id=19043].desc": {
-      "pl": "Przy <style=\"upgradeHighlight\">Rezonansie Gniewu</style> albo użyciu Umiejętności zyskującej lub nakładającej Licznik [Charge] lub Szczególne Ładowanie, wszyscy sojusznicy zyskują +3 Liczniki [Charge] na początku następnej tury (1 raz na turę).",
+      "pl": "Przy <style=\"upgradeHighlight\">Rezonansie Gniewu</style> albo użyciu Umiejętności zyskującej lub nakładającej Licznik [Charge] lub Szczególny Ładunek, wszyscy sojusznicy zyskują +3 Liczniki [Charge] na początku następnej tury (1 raz na turę).",
       "kr_sha256": "cbf0ccca6c20fbb7cc7e0948b657994bf2abaf8d6c963aa5e935e37383db61d8",
       "en_sha256": "9efbdf41288ce20e8052a8711c1855b4d7cc909b4c9cb565ab20793902f339ed",
       "origin": "ai"
@@ -559,7 +559,7 @@
       "origin": "ai"
     },
     "dataList[id=19052].desc": {
-      "pl": "Na początku tury dwóch losowych sojuszników zyskuje <style=\"upgradeHighlight\">+3 Liczniki [Charge]</style> (pierwszeństwo mają Tożsamości z Umiejętnościami zyskującymi Licznik [Charge] lub Szczególne Ładowanie).\n\nPrzy wywołaniu <style=\"upgradeHighlight\">Rezonansu Lenistwa</style>, na początku walki 1 losowy sojusznik zyskuje +3 Liczniki [Charge].",
+      "pl": "Na początku tury dwóch losowych sojuszników zyskuje <style=\"upgradeHighlight\">+3 Liczniki [Charge]</style> (pierwszeństwo mają Tożsamości z Umiejętnościami zyskującymi Licznik [Charge] lub Szczególny Ładunek).\n\nPrzy wywołaniu <style=\"upgradeHighlight\">Rezonansu Lenistwa</style>, na początku walki 1 losowy sojusznik zyskuje +3 Liczniki [Charge].",
       "kr_sha256": "cf6fe8460aee9855ca188a7a3fbb3814d29b2b946b77df3c2d46d119f4998af1",
       "en_sha256": "d2acc6935cb56ad33f66fce968926b2a65feb26f707d8202c19235eff8d9b994",
       "origin": "ai"
@@ -631,7 +631,7 @@
       "origin": "ai"
     },
     "dataList[id=19060].desc": {
-      "pl": "Na początku tury nakłada <style=\"upgradeHighlight\">4 Moc [Burst]</style> i 3 Liczniki [Burst] wszystkim wrogom (w przypadku Anomalii — wszystkie Partie).\n\nNa koniec tury wszyscy wrogowie (w przypadku Anomalii — wszystkie Partie) otrzymują obrażenia Obżarstwa równe (Moc Rozdarcia x Liczniki Rozdarcia) <style=\"upgradeHighlight\">(liczy do 7 Liczników Rozdarcia)</style>.",
+      "pl": "Na początku tury nakłada <style=\"upgradeHighlight\">4 Moc [Burst]</style> i 3 Liczniki [Burst] wszystkim wrogom (w przypadku Anomalii — wszystkie Partie).\n\nNa koniec tury wszyscy wrogowie (w przypadku Anomalii — wszystkie Partie) otrzymują obrażenia Obżarstwa równe (Moc Rozerwania x Liczniki Rozerwania) <style=\"upgradeHighlight\">(liczy do 7 Liczników Rozerwania)</style>.",
       "kr_sha256": "32034dfe8fa29f82a481cd7305494be509e69fda096a6042b19e495e81513c5a",
       "en_sha256": "3ae578d8ae21228995990f2fe3d6374a8abd5bc423374749ce126555700c8fd7",
       "origin": "ai"
@@ -643,7 +643,7 @@
       "origin": "ai"
     },
     "dataList[id=19060].simpleDesc[abilityID=190601].simpleDesc": {
-      "pl": "Zadaje (Moc Rozdarcia x Liczniki Rozdarcia) obrażeń Obżarstwa HP, zmniejsza Liczniki [Burst] celu o 1",
+      "pl": "Zadaje (Moc Rozerwania x Liczniki Rozerwania) obrażeń Obżarstwa HP, zmniejsza Liczniki [Burst] celu o 1",
       "kr_sha256": "92bfa1e0ed73fac1486eff58c69c6a776c5818e629c5b80455ef9b0f6117cc93",
       "en_sha256": "033bcacda2ae78fe0ccfbb1236b956b22c63111d86fcb1555501c45b525c722a",
       "origin": "ai"
@@ -655,7 +655,7 @@
       "origin": "ai"
     },
     "dataList[id=19062].desc": {
-      "pl": "Koniec tury: sojusznicy z łącznie 7+ Liczników [Charge] i Szczególnego Ładowania zyskują <style=\"upgradeHighlight\">2 [Agility] na następną turę.</style>\n\nSojusznicy z Umiejętnościami ataku Przygnębienia: zamiast tego zyskują <style=\"upgradeHighlight\">3 [Agility]</style> i 1 [ResultEnhancement] na następną turę.",
+      "pl": "Koniec tury: sojusznicy z łącznie 7+ Liczników [Charge] i Szczególnego Ładunku zyskują <style=\"upgradeHighlight\">2 [Agility] na następną turę.</style>\n\nSojusznicy z Umiejętnościami ataku Przygnębienia: zamiast tego zyskują <style=\"upgradeHighlight\">3 [Agility]</style> i 1 [ResultEnhancement] na następną turę.",
       "kr_sha256": "432fe35fcc97f001fbba03dd56459071d4c247d7eb9dd934193bb9d9d606ad13",
       "en_sha256": "7efd3e9325be057073e9d0d92ae5d8d642739240054e32fc839b3d6051350341",
       "origin": "ai"
@@ -751,7 +751,7 @@
       "origin": "ai"
     },
     "dataList[id=19069].desc": {
-      "pl": "Na początku tury sojusznicy z łącznie <style=\"upgradeHighlight\">3+ Liczników [Charge] i Szczególnego Ładowania</style> zyskują 1 [AttackDmgUp].\n\nSojusznicy z Umiejętnościami Pychy: zamiast tego zyskują 2 [AttackDmgUp].",
+      "pl": "Na początku tury sojusznicy z łącznie <style=\"upgradeHighlight\">3+ Liczników [Charge] i Szczególnego Ładunku</style> zyskują 1 [AttackDmgUp].\n\nSojusznicy z Umiejętnościami Pychy: zamiast tego zyskują 2 [AttackDmgUp].",
       "kr_sha256": "7aafbec8dece0b1992fcf6ddd85c79dfbad40c96c94bf51efbe025d41a368298",
       "en_sha256": "ce7e249933f867ac7e7e636bd698aa5bca58b04abd10d912aaadee6344edf4f2",
       "origin": "ai"
@@ -979,7 +979,7 @@
       "origin": "ai"
     },
     "dataList[id=19091].desc": {
-      "pl": "Nakłała 1 [Vulnerable] <style=\"upgradeHighlight\">w tej i następnej turze</style> wrogom pod wpływem [VibrationExplosion] (uruchamia się do 1 razu na Umiejętność ataku wywołującą Wybuch Wstrząsu).",
+      "pl": "Nakłała 1 [Vulnerable] <style=\"upgradeHighlight\">w tej i następnej turze</style> wrogom pod wpływem [VibrationExplosion] (uruchamia się do 1 razu na Umiejętność ataku wywołującą Wybuch Drżenia).",
       "kr_sha256": "a82b46a70da393a6a2ed79317125fc460c4dfaf582ea79444e4f863464d678e4",
       "en_sha256": "7114d93e10142d1eea465436755a2ced6e0c39b29f33997d1077482dddf9c328",
       "origin": "ai"
@@ -1075,7 +1075,7 @@
       "origin": "ai"
     },
     "dataList[id=19101].desc": {
-      "pl": "Przy wygranej Starciu Umiejętnością nakładającą Moc [Combustion], Licznik [Combustion] lub Szczególne Podpalenie, nakłada <style=\"upgradeHighlight\">(pozostałe monety/2+1)</style> Moc [Combustion] na wroga.",
+      "pl": "Przy wygranej Starciu Umiejętnością nakładającą Moc [Combustion], Licznik [Combustion] lub Szczególne Oparzenie, nakłada <style=\"upgradeHighlight\">(pozostałe monety/2+1)</style> Moc [Combustion] na wroga.",
       "kr_sha256": "9ce385797e6eeb085add5f5d853b506a53ec94a1f06f8a310bd1b8dfbfa044f0",
       "en_sha256": "1b98296625e7a18e176f52ceed3986963075a04f91cb356e2ae0f2ac3528d9c8",
       "origin": "ai"
@@ -1093,7 +1093,7 @@
       "origin": "ai"
     },
     "dataList[id=19102].desc": {
-      "pl": "Jeżeli sojusznik ma Poczytalność o <style=\"upgradeHighlight\">25</style> lub więcej wyższą niż cel, zadaje <style=\"upgradeHighlight\">+12.5%</style> obrażeń Umiejętnościami nakładającymi Moc [Combustion], Licznik [Combustion] lub Szczególne Podpalenie (Poczytalność wrogów bez niej liczona jako 0)",
+      "pl": "Jeżeli sojusznik ma Poczytalność o <style=\"upgradeHighlight\">25</style> lub więcej wyższą niż cel, zadaje <style=\"upgradeHighlight\">+12.5%</style> obrażeń Umiejętnościami nakładającymi Moc [Combustion], Licznik [Combustion] lub Szczególne Oparzenie (Poczytalność wrogów bez niej liczona jako 0)",
       "kr_sha256": "ba3364aa88086774bb09539a9e96ab6e7bca5dd016abc65fc239532837eb173c",
       "en_sha256": "562c0b5a26e01baf2f08634613576964e380b812b458ee1eb0e29fd983367288",
       "origin": "ai"
@@ -1111,7 +1111,7 @@
       "origin": "ai"
     },
     "dataList[id=19103].desc": {
-      "pl": "Przy nakładaniu Moc/Licznika [Combustion] lub Szczególnego Podpalenia Umiejętnością wrogowi w stanie [Combustion] lub Szczególnego Podpalenia, zyskuje 1 [Agility] na następną turę (1 raz na Umiejętność, maks. 3 na turę).\n\nJeżeli ma już [Agility], zamiast tego zyskuje <style=\"upgradeHighlight\">2 [Agility]</style> i 2 [AttackUp].",
+      "pl": "Przy nakładaniu Moc/Licznika [Combustion] lub Szczególnego Oparzenia Umiejętnością wrogowi w stanie [Combustion] lub Szczególnego Oparzenia, zyskuje 1 [Agility] na następną turę (1 raz na Umiejętność, maks. 3 na turę).\n\nJeżeli ma już [Agility], zamiast tego zyskuje <style=\"upgradeHighlight\">2 [Agility]</style> i 2 [AttackUp].",
       "kr_sha256": "bf5e8466be5d2d5bc58d4e151acbc4a801d25537fe12f550652ec19b780280ad",
       "en_sha256": "1bd4795a7ef5ba8e5b9f1360a2e254c0af0ead3c653928805b5b4bf7c134e53d",
       "origin": "ai"
@@ -1123,7 +1123,7 @@
       "origin": "ai"
     },
     "dataList[id=19103].simpleDesc[abilityID=19103].simpleDesc": {
-      "pl": "Przy nakładaniu Moc/Licznika [Combustion] lub Szczególnego Podpalenia Umiejętnością zyskuje 1 [Agility] na następną turę.",
+      "pl": "Przy nakładaniu Moc/Licznika [Combustion] lub Szczególnego Oparzenia Umiejętnością zyskuje 1 [Agility] na następną turę.",
       "kr_sha256": "6b59c75c3babb7fabea11ca1208147c8065f4a9456197aff01cbb6c51f5ea834",
       "en_sha256": "0266b7507b58b48deab3554d7d8206a705ef74509f9a6097fbd8d52584f4e6b8",
       "origin": "ai"
@@ -1417,7 +1417,7 @@
       "origin": "ai"
     },
     "dataList[id=19132].desc": {
-      "pl": "Na koniec tury, jeżeli Liczniki [Charge] są niższe niż <style=\"upgradeHighlight\">4</style>, zyskuje +3 Liczniki [Charge] na początku następnej tury (wliczając Szczególne Ładowanie).\n\nPrzy <style=\"upgradeHighlight\">4</style> lub więcej: zyskuje 1 [AttackDmgUp] na początku następnej tury (wliczając Szczególne Ładowanie).",
+      "pl": "Na koniec tury, jeżeli Liczniki [Charge] są niższe niż <style=\"upgradeHighlight\">4</style>, zyskuje +3 Liczniki [Charge] na początku następnej tury (wliczając Szczególny Ładunek).\n\nPrzy <style=\"upgradeHighlight\">4</style> lub więcej: zyskuje 1 [AttackDmgUp] na początku następnej tury (wliczając Szczególny Ładunek).",
       "kr_sha256": "5941d50ea38239a9db6e80d52410b95a718649379273c282464dcc997a96ca3b",
       "en_sha256": "648144cac2764872af6385f2f4d7a0387e228b4373d1029e87e8a9488dd75263",
       "origin": "ai"
@@ -1441,7 +1441,7 @@
       "origin": "ai"
     },
     "dataList[id=19133].desc": {
-      "pl": "Na koniec tury odzyskuje HP i Poczytalność równe (suma Liczników [Charge] i Szczególnego Ładowania zużytych przez Umiejętności ataku w tej turze<style=\"upgradeHighlight\">+1</style>).\n\nPrzy HP ≤ połowy odzyskiwana wartość działa <style=\"upgradeHighlight\">2</style> razy mocniej.",
+      "pl": "Na koniec tury odzyskuje HP i Poczytalność równe (suma Liczników [Charge] i Szczególnego Ładunku zużytych przez Umiejętności ataku w tej turze<style=\"upgradeHighlight\">+1</style>).\n\nPrzy HP ≤ połowy odzyskiwana wartość działa <style=\"upgradeHighlight\">2</style> razy mocniej.",
       "kr_sha256": "b26eebf7f165d2cfa8adabed6ee7fbd7861402727c03bca54c647afda1ba9610",
       "en_sha256": "8cc8b7c95fb39aa746e2393124f6a7365365f2a510a3b486e0f2ada6abbb291b",
       "origin": "ai"
@@ -1459,7 +1459,7 @@
       "origin": "ai"
     },
     "dataList[id=19134].desc": {
-      "pl": "[Efekt wyłącznie dla Tożsamości na Przydziałach #1, #2, <style=\"upgradeHighlight\">#3</style>]\n\nNa początku tury objęta efektem Tożsamość zyskuje <style=\"upgradeHighlight\">3</style> [ChargeForceField]\n\nJeżeli objęta efektem Tożsamość ma Umiejętności zyskujące lub zużywające Licznik [Charge] lub Szczególne Ładowanie, w stanie [ChargeForceField] jej Umiejętność 1 zyskuje Moc Starcia +1 i zadaje +<style=\"upgradeHighlight\">15</style>% obrażeń.",
+      "pl": "[Efekt wyłącznie dla Tożsamości na Przydziałach #1, #2, <style=\"upgradeHighlight\">#3</style>]\n\nNa początku tury objęta efektem Tożsamość zyskuje <style=\"upgradeHighlight\">3</style> [ChargeForceField]\n\nJeżeli objęta efektem Tożsamość ma Umiejętności zyskujące lub zużywające Licznik [Charge] lub Szczególny Ładunek, w stanie [ChargeForceField] jej Umiejętność 1 zyskuje Moc Starcia +1 i zadaje +<style=\"upgradeHighlight\">15</style>% obrażeń.",
       "kr_sha256": "8d8904042a928457af098866666b23852a771910648ea83895aa48c957bf58cb",
       "en_sha256": "2e7ae4fb4c67612055316360e57bb3d3d39feb00c0cd8c2ba761364fabe46a3c",
       "origin": "ai"
@@ -1543,7 +1543,7 @@
       "origin": "ai"
     },
     "dataList[id=19140].desc": {
-      "pl": "Wszyscy sojusznicy z co najmniej 2 Umiejętnościami Cięcia: w pierwszej turze tej walki zyskują Moc Starcia +2, a od drugiej tury zyskują <style=\"upgradeHighlight\">2</style> [Agility] i Moc Starcia +2.\n\nTożsamości Stowarzyszenia Shi mają Maks. HP ograniczone do <style=\"upgradeHighlight\">50</style>% (utrzymywane lub odzyskiwane); w zamian otrzymują <style=\"upgradeHighlight\">75</style>% mniej obrażeń i <style=\"upgradeHighlight\">75</style>% mniej leczenia (uruchamia się przy wejściu do walki; z pominięciem leczenia z Darów E.G.O).\n\nTożsamości Stowarzyszenia Shi zyskują na każdym początku tury Wzrost Mocy Cięcia 1 i Wzrost Obrażeń Cięcia <style=\"upgradeHighlight\">2</style>.",
+      "pl": "Wszyscy sojusznicy z co najmniej 2 Umiejętnościami Cięcia: w pierwszej turze tej walki zyskują Moc Starcia +2, a od drugiej tury zyskują <style=\"upgradeHighlight\">2</style> [Agility] i Moc Starcia +2.\n\nTożsamości Stowarzyszenia Shi mają Maks. HP ograniczone do <style=\"upgradeHighlight\">50</style>% (utrzymywane lub odzyskiwane); w zamian otrzymują <style=\"upgradeHighlight\">75</style>% mniej obrażeń i <style=\"upgradeHighlight\">75</style>% mniej leczenia (uruchamia się przy wejściu do walki; z pominięciem leczenia z E.G.O Gift).\n\nTożsamości Stowarzyszenia Shi zyskują na każdym początku tury Wzrost Mocy Cięcia 1 i Wzrost Obrażeń Cięcia <style=\"upgradeHighlight\">2</style>.",
       "kr_sha256": "72b6e71fca9be0f8d44d5260ec4f38ba96e6307e524f7816e7fd85cf57ba64e3",
       "en_sha256": "ebd0fbe28feb6f08a7c76d20805c41b0f05151741c4ae39508e35eaaa275448d",
       "origin": "ai"
@@ -1609,7 +1609,7 @@
       "origin": "ai"
     },
     "dataList[id=19144].desc": {
-      "pl": "[Efekt wyłącznie dla Tożsamości na Przydziale <style=\"upgradeHighlight\">#5</style>, #6]\n\nPrzy trafieniu wroga Umiejętnością Kłucia zyskuje 1 [Agility] i 1 [PenetrateDamageUp] na następną turę (1 raz na turę na Tożsamość).\n\nPrzy pokonaniu wroga tą Umiejętnością dodatkowo zyskuje 1 [Agility] i <style=\"upgradeHighlight\">1 [PenetrateDamageUp]</style> na następną turę (1 raz na turę na Tożsamość).",
+      "pl": "[Efekt wyłącznie dla Tożsamości na Przydziale <style=\"upgradeHighlight\">#5</style>, #6]\n\nPrzy trafieniu wroga Umiejętnością Przebicia zyskuje 1 [Agility] i 1 [PenetrateDamageUp] na następną turę (1 raz na turę na Tożsamość).\n\nPrzy pokonaniu wroga tą Umiejętnością dodatkowo zyskuje 1 [Agility] i <style=\"upgradeHighlight\">1 [PenetrateDamageUp]</style> na następną turę (1 raz na turę na Tożsamość).",
       "kr_sha256": "0d16912336cc7bb019ec0a41621f56f1ec1a29d13992ecdaa86432a114cac8c4",
       "en_sha256": "49002a6a01b20b6bd1cec9332e92e04fa6fff1b2ba3af9592440f4b42e7046c3",
       "origin": "ai"
@@ -1627,7 +1627,7 @@
       "origin": "ai"
     },
     "dataList[id=19145].desc": {
-      "pl": "Umiejętności ataku Kłucia zyskują Moc Starcia +1 i <style=\"upgradeHighlight\">zadają +5% obrażeń</style>\n\nUmiejętności zużywające [Bullet] zadają +(<style=\"upgradeHighlight\">50</style>/liczba monet)% obrażeń\n\nJeżeli zużyto całą amunicję [Bullet], na początku następnej tury zyskuje 2 [Bullet] (1 raz na walkę na Tożsamość)",
+      "pl": "Umiejętności ataku Przebicia zyskują Moc Starcia +1 i <style=\"upgradeHighlight\">zadają +5% obrażeń</style>\n\nUmiejętności zużywające [Bullet] zadają +(<style=\"upgradeHighlight\">50</style>/liczba monet)% obrażeń\n\nJeżeli zużyto całą amunicję [Bullet], na początku następnej tury zyskuje 2 [Bullet] (1 raz na walkę na Tożsamość)",
       "kr_sha256": "2ec71df82d7171f01d5add7534179389c7883733e753795e5173c64957fb9a71",
       "en_sha256": "6125f084d4fc1b3b1dda85ea65fafe021bfbd26acd509b20250dcaa1f4a36b2a",
       "origin": "ai"
@@ -1651,13 +1651,13 @@
       "origin": "ai"
     },
     "dataList[id=19145].simpleDesc[abilityID=19145].simpleDesc": {
-      "pl": "Umiejętności Kłucia zyskują Moc Starcia +1 i zadają +5% obrażeń",
+      "pl": "Umiejętności Przebicia zyskują Moc Starcia +1 i zadają +5% obrażeń",
       "kr_sha256": "711beb66e8ff4c27dbecc6246eecd87e969ae710448357f494d1b2fd136b13e1",
       "en_sha256": "96757522c18b7f745259363e37c062a3f88cbc3f8976f4b6c973cc8499d1899a",
       "origin": "ai"
     },
     "dataList[id=19146].desc": {
-      "pl": "[Efekt wyłącznie dla Tożsamości na Przydziałach #3, #4, <style=\"upgradeHighlight\">#5</style>]\n\nPodczas Starcia Moc Starcia +1; Umiejętności Kłucia zadają +20% obrażeń.\n\nPrzy ataku bez sprzeciwu Umiejętności Kłucia zadają +10% obrażeń.",
+      "pl": "[Efekt wyłącznie dla Tożsamości na Przydziałach #3, #4, <style=\"upgradeHighlight\">#5</style>]\n\nPodczas Starcia Moc Starcia +1; Umiejętności Przebicia zadają +20% obrażeń.\n\nPrzy ataku bez sprzeciwu Umiejętności Przebicia zadają +10% obrażeń.",
       "kr_sha256": "1f130b47cdc6eda50ff25332cac42a49821e6bf807afb61c5306862d55369a10",
       "en_sha256": "e09e2d494c954a1084b64cdaf1f95917c655ff554aef59ece3736d8a5f8028c7",
       "origin": "ai"
@@ -1669,13 +1669,13 @@
       "origin": "ai"
     },
     "dataList[id=19146].simpleDesc[abilityID=191461].simpleDesc": {
-      "pl": "Przy ataku bez sprzeciwu Umiejętności Kłucia zadają +10% obrażeń.",
+      "pl": "Przy ataku bez sprzeciwu Umiejętności Przebicia zadają +10% obrażeń.",
       "kr_sha256": "f819df47ffee175a0c3e123fa60ad7abd5e5bea749cda97bed8dfbfd492af7aa",
       "en_sha256": "465838fe0be10c0ab86c9939304d3fe440c8f729d09b1ff2233ddc6800e722da",
       "origin": "ai"
     },
     "dataList[id=19146].simpleDesc[abilityID=19146].simpleDesc": {
-      "pl": "Podczas Starcia Moc Starcia +1; Umiejętności Kłucia zadają +20% obrażeń",
+      "pl": "Podczas Starcia Moc Starcia +1; Umiejętności Przebicia zadają +20% obrażeń",
       "kr_sha256": "c467b43d068509485ea0c808c15e43be1c2ba80f859895662c1339a09e50d446",
       "en_sha256": "dba0876b4bb04bb06fbed3e38281c30a57f769f562f6c055553fe29fb4f6bd6a",
       "origin": "ai"
@@ -1795,7 +1795,7 @@
       "origin": "ai"
     },
     "dataList[id=19194].desc": {
-      "pl": "Przy wygranej Starciu Umiejętnością podstawową ataku Cięcia nakłada 2 Spadek Poziomu Obrony na wroga na następną turę (1 raz na turę na Tożsamość; nie nakłada się na tego samego wroga).\n- Tożsamości Stowarzyszenia Seven: efekt stosuje się również przy Umiejętnościach podstawowych ataku Kłucia i Uderzenia<style=\"upgradeHighlight\">, a także dodatkowo nakłada Analizę Słabości</style>\n\n<style=\"upgradeHighlight\">Na początku nieparzystej tury</style> Tożsamości Stowarzyszenia Seven zyskują Wzrost Mocy Starcia w wysokości (liczba innych Tożsamości Stowarzyszenia Seven/2) (w dół; maks. 2).",
+      "pl": "Przy wygranej Starciu Umiejętnością podstawową ataku Cięcia nakłada 2 Spadek Poziomu Obrony na wroga na następną turę (1 raz na turę na Tożsamość; nie nakłada się na tego samego wroga).\n- Tożsamości Stowarzyszenia Seven: efekt stosuje się również przy Umiejętnościach podstawowych ataku Przebicia i Uderzenia<style=\"upgradeHighlight\">, a także dodatkowo nakłada Analizę Słabości</style>\n\n<style=\"upgradeHighlight\">Na początku nieparzystej tury</style> Tożsamości Stowarzyszenia Seven zyskują Wzrost Mocy Starcia w wysokości (liczba innych Tożsamości Stowarzyszenia Seven/2) (w dół; maks. 2).",
       "kr_sha256": "ebc14190b8623c2a12360affad5d1098fec671b880f2b37433be8b1b74cd77b7",
       "en_sha256": "401740b09fcf10fbae5748c92127cb3d8a3446bd12f5e8b9ca9922926a878fa3",
       "origin": "ai"
@@ -1843,7 +1843,7 @@
       "origin": "ai"
     },
     "dataList[id=19198].desc": {
-      "pl": "Przy trafieniu po wygranej Starciu Umiejętnością podstawową ataku Kłucia nakłada 1 Więź na wroga na następną turę (1 raz na turę na Tożsamość; maks. <style=\"upgradeHighlight\">2</style> na tego samego wroga).\n- Tożsamości Stowarzyszenia Cinq: dodatkowo zyskują 1 Pośpiech na następną turę (1 raz na turę na Tożsamość)\n\nTożsamości Stowarzyszenia Cinq zyskują <style=\"upgradeHighlight\">4</style> Moc Oddechu przy wygranej Starciu i trafieniu Umiejętnością podstawową ataku wroga (w przypadku Anomalii — Partii) posiadającego ich Wyzwanie na Pojedynek, Punkt Witalny lub Skupiony atak (1 raz na turę na Tożsamość).",
+      "pl": "Przy trafieniu po wygranej Starciu Umiejętnością podstawową ataku Przebicia nakłada 1 Więź na wroga na następną turę (1 raz na turę na Tożsamość; maks. <style=\"upgradeHighlight\">2</style> na tego samego wroga).\n- Tożsamości Stowarzyszenia Cinq: dodatkowo zyskują 1 Pośpiech na następną turę (1 raz na turę na Tożsamość)\n\nTożsamości Stowarzyszenia Cinq zyskują <style=\"upgradeHighlight\">4</style> Moc Oddechu przy wygranej Starciu i trafieniu Umiejętnością podstawową ataku wroga (w przypadku Anomalii — Partii) posiadającego ich Wyzwanie na Pojedynek, Punkt Witalny lub Skupiony atak (1 raz na turę na Tożsamość).",
       "kr_sha256": "4c63721df2495d5b431444e5827f293fcc146976e36c4272ac0572faea14fe13",
       "en_sha256": "2e4c2d7cb9e2344fd5288b7f6cd64d623b5aec4e864b132a2596dcc14f858e49",
       "origin": "ai"
@@ -1867,7 +1867,7 @@
       "origin": "ai"
     },
     "dataList[id=19199].desc": {
-      "pl": "Umiejętność 2 typu Kłucia zyskuje Poziom Ataku +2; przy 2 monetach lub mniej efekt jest wzmocniony: Poziom Ataku +2 i Moc Starcia +(2/liczba monet).\n- Tożsamości Sojuszu Wyzwolenia Technologii: efekt zmienia się i stosuje do wszystkich podstawowych Umiejętności ataku typu Kłucia <style=\"upgradeHighlight\">lub Grzechu Obżarstwa</style>\n\nNa początku tury Tożsamości Sojuszu Wyzwolenia Technologii zyskują <style=\"upgradeHighlight\">(liczba posiadanych ujemnych efektów + 1)</style> [AttackUp] (maks. <style=\"upgradeHighlight\">4</style>).",
+      "pl": "Umiejętność 2 typu Przebicia zyskuje Poziom Ataku +2; przy 2 monetach lub mniej efekt jest wzmocniony: Poziom Ataku +2 i Moc Starcia +(2/liczba monet).\n- Tożsamości Sojuszu Wyzwolenia Technologii: efekt zmienia się i stosuje do wszystkich podstawowych Umiejętności ataku typu Przebicia <style=\"upgradeHighlight\">lub Grzechu Obżarstwa</style>\n\nNa początku tury Tożsamości Sojuszu Wyzwolenia Technologii zyskują <style=\"upgradeHighlight\">(liczba posiadanych ujemnych efektów + 1)</style> [AttackUp] (maks. <style=\"upgradeHighlight\">4</style>).",
       "kr_sha256": "6cdc217ce5deeaca34c03310c5226bd8a1417695c8afe39adfd61321fec94cb6",
       "en_sha256": "da8dbbd1c080ee3ae3e724a4d5d72c977f8742336dc45c2afda0797f8916fa64",
       "origin": "ai"
@@ -1891,7 +1891,7 @@
       "origin": "ai"
     },
     "dataList[id=19202].desc": {
-      "pl": "Przy wygranej Starciu podstawową Umiejętnością ataku Uderzenia nakłada na cel 2 Spadku Poziomu Obrony na następną turę (1 raz na turę na Tożsamość; nie kumuluje się na tym samym wrogu).\n- Tożsamości Stowarzyszenia Dieci: efekt stosuje się również do podstawowych Umiejętności ataku Cięcia i Kłucia oraz nakłada dodatkowo 1 Spadek Poziomu Obrony\n\nJeżeli Tożsamość Stowarzyszenia Dieci odrzuciła własną Umiejętność Umiejętnością Odrzucenia, na początku następnej tury zyskuje Wzrost Poziomu Ataku równy (Ranga odrzuconej Umiejętności<style=\"upgradeHighlight\"> + 1</style>) (liczone wg najwyższej rangi; maks. <style=\"upgradeHighlight\">4</style>).",
+      "pl": "Przy wygranej Starciu podstawową Umiejętnością ataku Uderzenia nakłada na cel 2 Spadku Poziomu Obrony na następną turę (1 raz na turę na Tożsamość; nie kumuluje się na tym samym wrogu).\n- Tożsamości Stowarzyszenia Dieci: efekt stosuje się również do podstawowych Umiejętności ataku Cięcia i Przebicia oraz nakłada dodatkowo 1 Spadek Poziomu Obrony\n\nJeżeli Tożsamość Stowarzyszenia Dieci odrzuciła własną Umiejętność Umiejętnością Odrzucenia, na początku następnej tury zyskuje Wzrost Poziomu Ataku równy (Ranga odrzuconej Umiejętności<style=\"upgradeHighlight\"> + 1</style>) (liczone wg najwyższej rangi; maks. <style=\"upgradeHighlight\">4</style>).",
       "kr_sha256": "013a391570ddd72fd909a22ed4c223ada01908206d9c940bf976b49b53b5b18c",
       "en_sha256": "38c8c50c8309c4c698b161f7b31f26ebf7f2065b1ee76d85cfae6c3a0601833d",
       "origin": "ai"
@@ -1915,7 +1915,7 @@
       "origin": "ai"
     },
     "dataList[id=29001].desc": {
-      "pl": "Gdy Umiejętność nakłada Moc [Combustion] lub Szczególne Podpalenie wroga w stanie [Combustion] lub 'Szczególnego Podpalenia', losowo dzieli <style=\"upgradeHighlight\">5 [Combustion]</style> między wszystkich wrogów.\n\nPrzy wywołaniu <style=\"upgradeHighlight\">Rezonansu Gniewu</style>, na początku walki losowo dzieli <style=\"upgradeHighlight\">8 Moc [Combustion]</style> między wszystkich wrogów.",
+      "pl": "Gdy Umiejętność nakłada Moc [Combustion] lub Szczególne Oparzenie wroga w stanie [Combustion] lub 'Szczególnego Oparzenia', losowo dzieli <style=\"upgradeHighlight\">5 [Combustion]</style> między wszystkich wrogów.\n\nPrzy wywołaniu <style=\"upgradeHighlight\">Rezonansu Gniewu</style>, na początku walki losowo dzieli <style=\"upgradeHighlight\">8 Moc [Combustion]</style> między wszystkich wrogów.",
       "kr_sha256": "05b56a4e6bb8a0514bc6174f72f858779a178782cd1d099756517d8fd88f0da4",
       "en_sha256": "9a7f34fd398b6db7fc2bd8229ea4e8634c46ae841dd6501b793b487f6205af85",
       "origin": "ai"
@@ -1975,7 +1975,7 @@
       "origin": "ai"
     },
     "dataList[id=29009].desc": {
-      "pl": "Przy trafieniu wroga Umiejętnością nakładającą Moc [Combustion] lub Szczególne Podpalenie albo Umiejętnością atrybutu Żądzy, nakłada 4 Moc [Combustion] na cel.\n\nNa początku tury, jeżeli wróg ma 20+ Moc [Combustion], <style=\"upgradeHighlight\">Moc [Combustion] rośnie 2.5 razy</style>.",
+      "pl": "Przy trafieniu wroga Umiejętnością nakładającą Moc [Combustion] lub Szczególne Oparzenie albo Umiejętnością atrybutu Żądzy, nakłada 4 Moc [Combustion] na cel.\n\nNa początku tury, jeżeli wróg ma 20+ Moc [Combustion], <style=\"upgradeHighlight\">Moc [Combustion] rośnie 2.5 razy</style>.",
       "kr_sha256": "0b10537a9abd773b27681ea4592a114fd88e11bc9b8436d795678dd8870fb67a",
       "en_sha256": "ec21166ae8bbf7522c3b48822025f0e5a56f3a5ad4d0b05a7272f6f785909839",
       "origin": "ai"
@@ -2047,7 +2047,7 @@
       "origin": "ai"
     },
     "dataList[id=29015].desc": {
-      "pl": "Umiejętności zadają wrogom w stanie Przełamania <style=\"upgradeHighlight\">+15% obrażeń</style>.\n\nJeżeli Umiejętność nakłada Moc Wstrząsu lub Licznik Wstrząsu, wywołuje Konwersję Amplitudy, Wybuch Wstrząsu lub Splątanie Amplitudy albo atrybut Lenistwa, zamiast tego zadaje <style=\"upgradeHighlight\">+30% obrażeń</style>.",
+      "pl": "Umiejętności zadają wrogom w stanie Przełamania <style=\"upgradeHighlight\">+15% obrażeń</style>.\n\nJeżeli Umiejętność nakłada Moc Drżenia lub Licznik Drżenia, wywołuje Konwersję Amplitudy, Wybuch Drżenia lub Splątanie Amplitudy albo atrybut Lenistwa, zamiast tego zadaje <style=\"upgradeHighlight\">+30% obrażeń</style>.",
       "kr_sha256": "d2da18542f11f5bcc678d8d2e5153fc9e1731146fe7b5fafa158fa3bb5816d60",
       "en_sha256": "6ea9582eb70b368087df8ead2d990fa56257d3cfa99e0332606f18e52799d5a6",
       "origin": "ai"
@@ -2155,7 +2155,7 @@
       "origin": "ai"
     },
     "dataList[id=29027].desc": {
-      "pl": "Przy trafieniu wroga Umiejętnością Obuchową lub atrybutu Pychy, zadaje celowi <style=\"upgradeHighlight\">5 obrażeń stałych Poczytalności</style>.\n\nSojusznicy z Poczytalnością poniżej 0 zadają <style=\"upgradeHighlight\">+25% obrażeń</style>.",
+      "pl": "Przy trafieniu wroga Umiejętnością Uderzenia lub atrybutu Pychy, zadaje celowi <style=\"upgradeHighlight\">5 obrażeń stałych Poczytalności</style>.\n\nSojusznicy z Poczytalnością poniżej 0 zadają <style=\"upgradeHighlight\">+25% obrażeń</style>.",
       "kr_sha256": "c704374dc828159fda4ee73032794a68868701543f6126c2dbc2819e2c431558",
       "en_sha256": "9e4a2a8ea0fd5d6b8863c0d28692dd72dcaeb3f8aa4ec4910ab04de0a25bad36",
       "origin": "ai"
@@ -2293,7 +2293,7 @@
       "origin": "ai"
     },
     "dataList[id=29043].desc": {
-      "pl": "Przy Rezonansie Gniewu albo użyciu Umiejętności zyskującej lub nakładającej Licznik [Charge] lub Szczególne Ładowanie, wszyscy sojusznicy zyskują <style=\"upgradeHighlight\">+4 Liczniki [Charge]</style> na początku następnej tury (1 raz na turę).",
+      "pl": "Przy Rezonansie Gniewu albo użyciu Umiejętności zyskującej lub nakładającej Licznik [Charge] lub Szczególny Ładunek, wszyscy sojusznicy zyskują <style=\"upgradeHighlight\">+4 Liczniki [Charge]</style> na początku następnej tury (1 raz na turę).",
       "kr_sha256": "f3db7c7b3892a97f4170499c3ff86d407d361c82ad3d089ac0019935b8553cb7",
       "en_sha256": "3c3c1599e7eca1038226fd673b104a3eef8c2595d0c450820295c20a4e726b69",
       "origin": "ai"
@@ -2479,7 +2479,7 @@
       "origin": "ai"
     },
     "dataList[id=29052].desc": {
-      "pl": "Na początku tury <style=\"upgradeHighlight\">trzech losowych sojuszników</style> zyskuje +3 Liczniki [Charge] (pierwszeństwo mają Tożsamości z Umiejętnościami zyskującymi Licznik [Charge] lub Szczególne Ładowanie).\n\nPrzy wywołaniu Rezonansu Lenistwa, na początku walki 1 losowy sojusznik zyskuje <style=\"upgradeHighlight\">+5 Liczniki [Charge]</style>.",
+      "pl": "Na początku tury <style=\"upgradeHighlight\">trzech losowych sojuszników</style> zyskuje +3 Liczniki [Charge] (pierwszeństwo mają Tożsamości z Umiejętnościami zyskującymi Licznik [Charge] lub Szczególny Ładunek).\n\nPrzy wywołaniu Rezonansu Lenistwa, na początku walki 1 losowy sojusznik zyskuje <style=\"upgradeHighlight\">+5 Liczniki [Charge]</style>.",
       "kr_sha256": "34478b31cd6b0a2f6965a0d5966288ca36d4fb9a9d87132783c711f73b84926e",
       "en_sha256": "ec380a9ef7de5ca55df8b1ca1e87f3fbc99931d567e19d6984db182311854024",
       "origin": "ai"
@@ -2551,7 +2551,7 @@
       "origin": "ai"
     },
     "dataList[id=29060].desc": {
-      "pl": "Na początku tury nakłada <style=\"upgradeHighlight\">6 Moc [Burst]</style> i 3 Liczniki [Burst] wszystkim wrogom (w przypadku Anomalii — wszystkie Partie).\n\nNa koniec tury wszyscy wrogowie (w przypadku Anomalii — wszystkie Partie) otrzymują obrażenia Obżarstwa równe (Moc Rozdarcia x Liczniki Rozdarcia) <style=\"upgradeHighlight\">(liczy do 10 Liczników Rozdarcia)</style>.",
+      "pl": "Na początku tury nakłada <style=\"upgradeHighlight\">6 Moc [Burst]</style> i 3 Liczniki [Burst] wszystkim wrogom (w przypadku Anomalii — wszystkie Partie).\n\nNa koniec tury wszyscy wrogowie (w przypadku Anomalii — wszystkie Partie) otrzymują obrażenia Obżarstwa równe (Moc Rozerwania x Liczniki Rozerwania) <style=\"upgradeHighlight\">(liczy do 10 Liczników Rozerwania)</style>.",
       "kr_sha256": "97cb0dd2942fae4b8c3a0d0ef0e7569ddac91482741e18f88ca75bc06c014572",
       "en_sha256": "7567108398bf7439fab75ddd3f5bce9f4340428c95cfd01403fbe162457586fe",
       "origin": "ai"
@@ -2575,7 +2575,7 @@
       "origin": "ai"
     },
     "dataList[id=29062].desc": {
-      "pl": "Koniec tury: sojusznicy z łącznie 7+ Liczników [Charge] i Szczególnego Ładowania zyskują <style=\"upgradeHighlight\">3 [Agility] na następną turę.</style>\n\nSojusznicy z Umiejętnościami ataku Przygnębienia: zamiast tego zyskują <style=\"upgradeHighlight\">4 [Agility]</style> i 1 [ResultEnhancement] na następną turę.",
+      "pl": "Koniec tury: sojusznicy z łącznie 7+ Liczników [Charge] i Szczególnego Ładunku zyskują <style=\"upgradeHighlight\">3 [Agility] na następną turę.</style>\n\nSojusznicy z Umiejętnościami ataku Przygnębienia: zamiast tego zyskują <style=\"upgradeHighlight\">4 [Agility]</style> i 1 [ResultEnhancement] na następną turę.",
       "kr_sha256": "aea25662ba1ace84a64fb69fd9fa71f11ab743b762c7cb6e5e18e7631809be5e",
       "en_sha256": "90e5c084026d35e74367c1166cec416d204a73b22f4e5655957fe77bda8daadf",
       "origin": "ai"
@@ -2671,7 +2671,7 @@
       "origin": "ai"
     },
     "dataList[id=29069].desc": {
-      "pl": "Na początku tury <style=\"upgradeHighlight\">sojusznicy z jakimkolwiek Licznikiem [Charge] lub Szczególnym Ładowaniem zyskują 2 [AttackDmgUp].</style>\n\nSojusznicy z Umiejętnościami Pychy: zamiast tego <style=\"upgradeHighlight\">zyskują 3 [AttackDmgUp].</style>",
+      "pl": "Na początku tury <style=\"upgradeHighlight\">sojusznicy z jakimkolwiek Licznikiem [Charge] lub Szczególnym Ładunkiem zyskują 2 [AttackDmgUp].</style>\n\nSojusznicy z Umiejętnościami Pychy: zamiast tego <style=\"upgradeHighlight\">zyskują 3 [AttackDmgUp].</style>",
       "kr_sha256": "ad6ad2f31b08582941a5fa56be795e98cbd24b5a7298a871092e4ba3862f8f3b",
       "en_sha256": "77ceeb7079991a84d9213bdbce9c98cb84b7eafb1378fb6c6767764f07f1211d",
       "origin": "ai"
@@ -2899,7 +2899,7 @@
       "origin": "ai"
     },
     "dataList[id=29091].desc": {
-      "pl": "Nakłała <style=\"upgradeHighlight\">2 [Vulnerable]</style> w tej i następnej turze wrogom pod wpływem [VibrationExplosion] (uruchamia się do 1 razu na Umiejętność ataku wywołującą Wybuch Wstrząsu).",
+      "pl": "Nakłała <style=\"upgradeHighlight\">2 [Vulnerable]</style> w tej i następnej turze wrogom pod wpływem [VibrationExplosion] (uruchamia się do 1 razu na Umiejętność ataku wywołującą Wybuch Drżenia).",
       "kr_sha256": "496e617c5fc449d73171f3d62b1bbb5d4b3f7120e0b44b82e78e370a188a8647",
       "en_sha256": "7736cb2ed62f1d66995ea98762e104ff8b9edade59f53a8720fd872532907835",
       "origin": "ai"
@@ -2995,7 +2995,7 @@
       "origin": "ai"
     },
     "dataList[id=29101].desc": {
-      "pl": "Przy wygranej Starciu Umiejętnością nakładającą Moc [Combustion], Licznik [Combustion] lub Szczególne Podpalenie, nakłada <style=\"upgradeHighlight\">(pozostałe monety+1)</style> Moc [Combustion] na wroga.",
+      "pl": "Przy wygranej Starciu Umiejętnością nakładającą Moc [Combustion], Licznik [Combustion] lub Szczególne Oparzenie, nakłada <style=\"upgradeHighlight\">(pozostałe monety+1)</style> Moc [Combustion] na wroga.",
       "kr_sha256": "d606172ee08d76a012318985bf45dd3e754a011949160de04e18844d8adb53f3",
       "en_sha256": "fc606785ab2d4fd89200cecd0d13048a00f8e2fc084bf100640743c8b949a0da",
       "origin": "ai"
@@ -3013,7 +3013,7 @@
       "origin": "ai"
     },
     "dataList[id=29102].desc": {
-      "pl": "Jeżeli sojusznik ma Poczytalność o <style=\"upgradeHighlight\">15</style> lub więcej wyższą niż cel, zadaje <style=\"upgradeHighlight\">+20%</style> obrażeń Umiejętnościami nakładającymi Moc [Combustion], Licznik [Combustion] lub Szczególne Podpalenie (Poczytalność wrogów bez niej liczona jako 0)",
+      "pl": "Jeżeli sojusznik ma Poczytalność o <style=\"upgradeHighlight\">15</style> lub więcej wyższą niż cel, zadaje <style=\"upgradeHighlight\">+20%</style> obrażeń Umiejętnościami nakładającymi Moc [Combustion], Licznik [Combustion] lub Szczególne Oparzenie (Poczytalność wrogów bez niej liczona jako 0)",
       "kr_sha256": "f190a6f3ab86590ce60c51414be5bf271dea9e1127b8e6d5d9d34c9599112d79",
       "en_sha256": "a907591e5028eb3bd3d42637312b8729d97024c0b3d658f279ca2a563693231b",
       "origin": "ai"
@@ -3031,7 +3031,7 @@
       "origin": "ai"
     },
     "dataList[id=29103].desc": {
-      "pl": "Przy nakładaniu Moc [Combustion], Licznika [Combustion] lub Szczególnego Podpalenia efektem Umiejętności wrogowi w stanie [Combustion] lub 'Szczególnego Podpalenia', zyskuje 1 [Agility] na następną turę (1 raz na Umiejętność, do 3 razy na turę).\n\nJeżeli jednostka ma już [Agility], efekt jest wzmocniony i zamiast tego zyskuje 2 [Agility], 2 [AttackUp] i <style=\"upgradeHighlight\">2 [AttackDmgUp]</style>.",
+      "pl": "Przy nakładaniu Moc [Combustion], Licznika [Combustion] lub Szczególnego Oparzenia efektem Umiejętności wrogowi w stanie [Combustion] lub 'Szczególnego Oparzenia', zyskuje 1 [Agility] na następną turę (1 raz na Umiejętność, do 3 razy na turę).\n\nJeżeli jednostka ma już [Agility], efekt jest wzmocniony i zamiast tego zyskuje 2 [Agility], 2 [AttackUp] i <style=\"upgradeHighlight\">2 [AttackDmgUp]</style>.",
       "kr_sha256": "8cb3ab2f5496f7e3f2f4bc3ef51699e290030aeef3ec1d2be9554bfc452d43b7",
       "en_sha256": "2dbd2c993332fe7868ded9f944bf01380192e0ce17ac3c083117832aab45e375",
       "origin": "ai"
@@ -3043,7 +3043,7 @@
       "origin": "ai"
     },
     "dataList[id=29103].simpleDesc[abilityID=29103].simpleDesc": {
-      "pl": "Przy nakładaniu Moc/Licznika [Combustion] lub Szczególnego Podpalenia Umiejętnością wrogowi w stanie [Combustion] lub Szczególnego Podpalenia zyskuje 1 [Agility] na następną turę.",
+      "pl": "Przy nakładaniu Moc/Licznika [Combustion] lub Szczególnego Oparzenia Umiejętnością wrogowi w stanie [Combustion] lub Szczególnego Oparzenia zyskuje 1 [Agility] na następną turę.",
       "kr_sha256": "1d6a639b283a0b42307d5bab0a7ee1911d4420382f150737705a591689861b2b",
       "en_sha256": "14ca6f5f6acb1007805df5850771eab05ee6a127a8edc2127900bbbf7bc6c96c",
       "origin": "ai"
@@ -3337,7 +3337,7 @@
       "origin": "ai"
     },
     "dataList[id=29132].desc": {
-      "pl": "Na koniec tury, jeżeli Liczniki [Charge] są niższe niż <style=\"upgradeHighlight\">5</style>, zyskuje <style=\"upgradeHighlight\">+4</style> Liczniki [Charge] na początku następnej tury (wliczając Szczególne Ładowanie).\n\nPrzy <style=\"upgradeHighlight\">5</style> lub więcej: zyskuje <style=\"upgradeHighlight\">2</style> [AttackDmgUp] na początku następnej tury (wliczając Szczególne Ładowanie).",
+      "pl": "Na koniec tury, jeżeli Liczniki [Charge] są niższe niż <style=\"upgradeHighlight\">5</style>, zyskuje <style=\"upgradeHighlight\">+4</style> Liczniki [Charge] na początku następnej tury (wliczając Szczególny Ładunek).\n\nPrzy <style=\"upgradeHighlight\">5</style> lub więcej: zyskuje <style=\"upgradeHighlight\">2</style> [AttackDmgUp] na początku następnej tury (wliczając Szczególny Ładunek).",
       "kr_sha256": "ad623bd3df5f0e58410b517756b58a8031c30689fa2f99f8191c4d17ec304f9a",
       "en_sha256": "e6d2ecf1cc4484801b7c8edcfaa8c8754c7a70bec0ac74af5d470ed503b61db4",
       "origin": "ai"
@@ -3361,7 +3361,7 @@
       "origin": "ai"
     },
     "dataList[id=29133].desc": {
-      "pl": "Na koniec tury odzyskuje HP i Poczytalność równe (suma Liczników [Charge] i Szczególnego Ładowania zużytych przez Umiejętności ataku w tej turze<style=\"upgradeHighlight\">+2</style>).\n\nPrzy HP ≤ <style=\"upgradeHighlight\">75</style>% odzyskiwana wartość działa 2 razy mocniej.",
+      "pl": "Na koniec tury odzyskuje HP i Poczytalność równe (suma Liczników [Charge] i Szczególnego Ładunku zużytych przez Umiejętności ataku w tej turze<style=\"upgradeHighlight\">+2</style>).\n\nPrzy HP ≤ <style=\"upgradeHighlight\">75</style>% odzyskiwana wartość działa 2 razy mocniej.",
       "kr_sha256": "637b7ce57f22f680cfa1dc0f97608245f1465fcc8b9736ea18fa9af575333cdf",
       "en_sha256": "d1670588ba7928cbcb12e5bac53191a3468bd2eb07cefffc368e846f934b004d",
       "origin": "ai"
@@ -3379,7 +3379,7 @@
       "origin": "ai"
     },
     "dataList[id=29134].desc": {
-      "pl": "[Efekt wyłącznie dla Tożsamości na Przydziałach #1, #2, #3]\n\nNa początku tury objęta efektem Tożsamość zyskuje <style=\"upgradeHighlight\">4</style> [ChargeForceField]\n\nJeżeli objęta efektem Tożsamość ma Umiejętności zyskujące lub zużywające Licznik [Charge] lub Szczególne Ładowanie, w stanie [ChargeForceField] jej Umiejętność 1 zyskuje Moc Starcia +1 i zadaje +<style=\"upgradeHighlight\">25</style>% obrażeń.",
+      "pl": "[Efekt wyłącznie dla Tożsamości na Przydziałach #1, #2, #3]\n\nNa początku tury objęta efektem Tożsamość zyskuje <style=\"upgradeHighlight\">4</style> [ChargeForceField]\n\nJeżeli objęta efektem Tożsamość ma Umiejętności zyskujące lub zużywające Licznik [Charge] lub Szczególny Ładunek, w stanie [ChargeForceField] jej Umiejętność 1 zyskuje Moc Starcia +1 i zadaje +<style=\"upgradeHighlight\">25</style>% obrażeń.",
       "kr_sha256": "6235a75fce254e237f61fce8201c2881c465469edb1d3f47807864cee1371a60",
       "en_sha256": "ab04c0c76b24934d32da706c149c8367193eef534d0278f58558ce0a705d1466",
       "origin": "ai"
@@ -3463,7 +3463,7 @@
       "origin": "ai"
     },
     "dataList[id=29140].desc": {
-      "pl": "Wszyscy sojusznicy z co najmniej 2 Umiejętnościami Cięcia: w pierwszej turze tej walki zyskują Moc Starcia +2, a od drugiej tury zyskują 2 [Agility] i <style=\"upgradeHighlight\">Moc Końcową +1\n- Jeżeli Szybkość tej Tożsamości wynosi 7 lub więcej, Umiejętności Cięcia tej Tożsamości zadają +10% obrażeń</style>.\n\nTożsamości Stowarzyszenia Shi mają Maks. HP ograniczone do <style=\"upgradeHighlight\">49</style>% (utrzymywane lub odzyskiwane); w zamian otrzymują 75% mniej obrażeń i 75% mniej leczenia (uruchamia się przy wejściu do walki; z pominięciem leczenia z Darów E.G.O).\n\nTożsamości Stowarzyszenia Shi zyskują na każdym początku tury Wzrost Mocy Cięcia 1 i Wzrost Obrażeń Cięcia <style=\"upgradeHighlight\">3</style>.",
+      "pl": "Wszyscy sojusznicy z co najmniej 2 Umiejętnościami Cięcia: w pierwszej turze tej walki zyskują Moc Starcia +2, a od drugiej tury zyskują 2 [Agility] i <style=\"upgradeHighlight\">Moc Końcową +1\n- Jeżeli Szybkość tej Tożsamości wynosi 7 lub więcej, Umiejętności Cięcia tej Tożsamości zadają +10% obrażeń</style>.\n\nTożsamości Stowarzyszenia Shi mają Maks. HP ograniczone do <style=\"upgradeHighlight\">49</style>% (utrzymywane lub odzyskiwane); w zamian otrzymują 75% mniej obrażeń i 75% mniej leczenia (uruchamia się przy wejściu do walki; z pominięciem leczenia z E.G.O Gift).\n\nTożsamości Stowarzyszenia Shi zyskują na każdym początku tury Wzrost Mocy Cięcia 1 i Wzrost Obrażeń Cięcia <style=\"upgradeHighlight\">3</style>.",
       "kr_sha256": "04c24d479b5cc85efb1986816b406dc146d24a6338095f77265f82b4201887d5",
       "en_sha256": "70bcb5822a4a3d47c1c38dcc83b74e7d659b24e76dfed5edfa99887cc12d8bc2",
       "origin": "ai"
@@ -3529,7 +3529,7 @@
       "origin": "ai"
     },
     "dataList[id=29144].desc": {
-      "pl": "[Efekt wyłącznie dla Tożsamości na Przydziale #5, #6]\n\nPrzy trafieniu wroga Umiejętnością Kłucia zyskuje 1 [Agility] i 1 [PenetrateDamageUp] na następną turę (<style=\"upgradeHighlight\">2</style> razy na turę na Tożsamość).\n\nPrzy pokonaniu wroga tą Umiejętnością dodatkowo zyskuje 1 [Agility] i <style=\"upgradeHighlight\">2</style> [PenetrateDamageUp] na następną turę (1 raz na turę na Tożsamość).",
+      "pl": "[Efekt wyłącznie dla Tożsamości na Przydziale #5, #6]\n\nPrzy trafieniu wroga Umiejętnością Przebicia zyskuje 1 [Agility] i 1 [PenetrateDamageUp] na następną turę (<style=\"upgradeHighlight\">2</style> razy na turę na Tożsamość).\n\nPrzy pokonaniu wroga tą Umiejętnością dodatkowo zyskuje 1 [Agility] i <style=\"upgradeHighlight\">2</style> [PenetrateDamageUp] na następną turę (1 raz na turę na Tożsamość).",
       "kr_sha256": "6759a730468bc3c4619a7499c790cc190f18c0e577c8b692403907d1ce7dc86e",
       "en_sha256": "a8fdb96b6b6434fe0ac0b07a0ca29f33494f055ad5a7ccc15e73b5020e1a28e2",
       "origin": "ai"
@@ -3547,7 +3547,7 @@
       "origin": "ai"
     },
     "dataList[id=29145].desc": {
-      "pl": "Umiejętności ataku Kłucia zyskują Moc Starcia +1 i zadają +<style=\"upgradeHighlight\">10</style>% obrażeń\n\nUmiejętności zużywające [Bullet] zadają +(<style=\"upgradeHighlight\">60</style>/liczba monet)% obrażeń\n\nJeżeli zużyto całą amunicję [Bullet], na początku następnej tury zyskuje 2 [Bullet] (1 raz na walkę na Tożsamość)",
+      "pl": "Umiejętności ataku Przebicia zyskują Moc Starcia +1 i zadają +<style=\"upgradeHighlight\">10</style>% obrażeń\n\nUmiejętności zużywające [Bullet] zadają +(<style=\"upgradeHighlight\">60</style>/liczba monet)% obrażeń\n\nJeżeli zużyto całą amunicję [Bullet], na początku następnej tury zyskuje 2 [Bullet] (1 raz na walkę na Tożsamość)",
       "kr_sha256": "60f356355e8580ae9c2c4084a47ca4d0371fbb29c2e0b038927d61e98879c4b3",
       "en_sha256": "f46249b77e09cae2d475cd6c2c7ec2e24b43607b5fc1c139f7168be4d76aab09",
       "origin": "ai"
@@ -3571,13 +3571,13 @@
       "origin": "ai"
     },
     "dataList[id=29145].simpleDesc[abilityID=29145].simpleDesc": {
-      "pl": "Umiejętności Kłucia zyskują Moc Starcia +1 i zadają +10% obrażeń",
+      "pl": "Umiejętności Przebicia zyskują Moc Starcia +1 i zadają +10% obrażeń",
       "kr_sha256": "bec4a4b9fed237741cedb115b0d619672226e14ec5cc971e3cef2e3cbc9a3489",
       "en_sha256": "dbc42a5aa38f98415d343b97a6d62caa8b1a8cf2d4dd277d64a2aa2431596842",
       "origin": "ai"
     },
     "dataList[id=29146].desc": {
-      "pl": "[Efekt wyłącznie dla Tożsamości na Przydziałach #3, #4, #5, <style=\"upgradeHighlight\">#6</style>]\n\nPodczas Starcia Moc Starcia +1; Umiejętności Kłucia zadają +<style=\"upgradeHighlight\">25</style>% obrażeń.\n\nPrzy ataku bez sprzeciwu Umiejętności Kłucia zadają +<style=\"upgradeHighlight\">12.5</style>% obrażeń.",
+      "pl": "[Efekt wyłącznie dla Tożsamości na Przydziałach #3, #4, #5, <style=\"upgradeHighlight\">#6</style>]\n\nPodczas Starcia Moc Starcia +1; Umiejętności Przebicia zadają +<style=\"upgradeHighlight\">25</style>% obrażeń.\n\nPrzy ataku bez sprzeciwu Umiejętności Przebicia zadają +<style=\"upgradeHighlight\">12.5</style>% obrażeń.",
       "kr_sha256": "c7cd235b63656926b34abfa7cf97bb2b1712ebc65228f73f1119a03070fa0e6e",
       "en_sha256": "559cfd1b5843456314b5cef4de8f285b717f155db6f552eb0b5a9f8351d7b0b6",
       "origin": "ai"
@@ -3589,13 +3589,13 @@
       "origin": "ai"
     },
     "dataList[id=29146].simpleDesc[abilityID=291461].simpleDesc": {
-      "pl": "Przy ataku bez sprzeciwu Umiejętności Kłucia zadają +12.5% obrażeń.",
+      "pl": "Przy ataku bez sprzeciwu Umiejętności Przebicia zadają +12.5% obrażeń.",
       "kr_sha256": "b4c2dec9ef925031899d5907b1339d4dd83e30a3bacdffa7c07faec5b290d948",
       "en_sha256": "f1858fa301fad2aa0b9ffe5715ed6e22d5c5a4214667673c58f97427fa334f9d",
       "origin": "ai"
     },
     "dataList[id=29146].simpleDesc[abilityID=29146].simpleDesc": {
-      "pl": "Podczas Starcia Moc Starcia +1; Umiejętności Kłucia zadają +25% obrażeń",
+      "pl": "Podczas Starcia Moc Starcia +1; Umiejętności Przebicia zadają +25% obrażeń",
       "kr_sha256": "6cd084809dc1d777c56ccb55f3bc336591d8d0188f12cb4e88b0991f1ca2ebe7",
       "en_sha256": "b26d866aa182e73ad3f803f639a6aae2dc2e4a0ad2eebc37526b8bf75e20b740",
       "origin": "ai"
@@ -3697,7 +3697,7 @@
       "origin": "ai"
     },
     "dataList[id=29194].desc": {
-      "pl": "Przy wygranej Starciu Umiejętnością podstawową ataku Cięcia nakłada 2 Spadek Poziomu Obrony na wroga na następną turę (1 raz na turę na Tożsamość; nie nakłada się na tego samego wroga).\n- Tożsamości Stowarzyszenia Seven: efekt stosuje się również przy Umiejętnościach podstawowych ataku Kłucia i Uderzenia, a także dodatkowo nakłada Analizę Słabości i <style=\"upgradeHighlight\">1 Spadek Mocy Starcia</style>\n\n<style=\"upgradeHighlight\">Na początku tury</style> Tożsamości Stowarzyszenia Seven zyskują Wzrost Mocy Starcia w wysokości (liczba innych Tożsamości Stowarzyszenia Seven/2) (w dół; maks. 2). <style=\"upgradeHighlight\">Przy wygranej Starciu Umiejętności zadają +20% obrażeń.</style>",
+      "pl": "Przy wygranej Starciu Umiejętnością podstawową ataku Cięcia nakłada 2 Spadek Poziomu Obrony na wroga na następną turę (1 raz na turę na Tożsamość; nie nakłada się na tego samego wroga).\n- Tożsamości Stowarzyszenia Seven: efekt stosuje się również przy Umiejętnościach podstawowych ataku Przebicia i Uderzenia, a także dodatkowo nakłada Analizę Słabości i <style=\"upgradeHighlight\">1 Spadek Mocy Starcia</style>\n\n<style=\"upgradeHighlight\">Na początku tury</style> Tożsamości Stowarzyszenia Seven zyskują Wzrost Mocy Starcia w wysokości (liczba innych Tożsamości Stowarzyszenia Seven/2) (w dół; maks. 2). <style=\"upgradeHighlight\">Przy wygranej Starciu Umiejętności zadają +20% obrażeń.</style>",
       "kr_sha256": "b59f10cd7cd8310a3822e5122cc5cbbe46977f35e82cb8f27df71d030722c2b7",
       "en_sha256": "064ab712746dcded94ea5d74f4e45d208e48148c1206637e99ecc427a3ac78a8",
       "origin": "ai"
@@ -3745,7 +3745,7 @@
       "origin": "ai"
     },
     "dataList[id=29198].desc": {
-      "pl": "Przy trafieniu po wygranej Starciu Umiejętnością podstawową ataku Kłucia nakłada 1 Więź na wroga na następną turę (1 raz na turę na Tożsamość; maks. 2 na tego samego wroga).\n- Tożsamości Stowarzyszenia Cinq: dodatkowo zyskują 1 Pośpiech na następną turę (<style=\"upgradeHighlight\">2</style> razy na turę na Tożsamość)\n\nTożsamości Stowarzyszenia Cinq zyskują 4 Moc Oddechu przy wygranej Starciu i trafieniu Umiejętnością podstawową ataku wroga (w przypadku Anomalii — Partii) posiadającego ich Wyzwanie na Pojedynek, Punkt Witalny lub Skupiony atak (<style=\"upgradeHighlight\">2</style> razy na turę na Tożsamość).",
+      "pl": "Przy trafieniu po wygranej Starciu Umiejętnością podstawową ataku Przebicia nakłada 1 Więź na wroga na następną turę (1 raz na turę na Tożsamość; maks. 2 na tego samego wroga).\n- Tożsamości Stowarzyszenia Cinq: dodatkowo zyskują 1 Pośpiech na następną turę (<style=\"upgradeHighlight\">2</style> razy na turę na Tożsamość)\n\nTożsamości Stowarzyszenia Cinq zyskują 4 Moc Oddechu przy wygranej Starciu i trafieniu Umiejętnością podstawową ataku wroga (w przypadku Anomalii — Partii) posiadającego ich Wyzwanie na Pojedynek, Punkt Witalny lub Skupiony atak (<style=\"upgradeHighlight\">2</style> razy na turę na Tożsamość).",
       "kr_sha256": "80512ccee3725a1c1d2c32c914478079748d2b854c90c482a69d75cc4773ad69",
       "en_sha256": "c5e9083993349d5d714120e9958d8e821f6bd10c603af56ce992aaddfc44a3bf",
       "origin": "ai"
@@ -3769,7 +3769,7 @@
       "origin": "ai"
     },
     "dataList[id=29199].desc": {
-      "pl": "Umiejętność 2 typu Kłucia zyskuje Poziom Ataku +2; przy 2 monetach lub mniej efekt jest wzmocniony: Poziom Ataku +2 i Moc Starcia +(2/liczba monet).\n- Tożsamości Sojuszu Wyzwolenia Technologii: efekt zmienia się i stosuje do <style=\"upgradeHighlight\">wszystkich</style> podstawowych Umiejętności ataku\n\nNa początku tury Tożsamości Sojuszu Wyzwolenia Technologii zyskują <style=\"upgradeHighlight\">1 Wzrost Mocy Starcia</style> oraz [AttackUp] w liczbie równej (najwyższa wartość posiadanych ujemnych efektów +1) (maks. <style=\"upgradeHighlight\">5</style>).",
+      "pl": "Umiejętność 2 typu Przebicia zyskuje Poziom Ataku +2; przy 2 monetach lub mniej efekt jest wzmocniony: Poziom Ataku +2 i Moc Starcia +(2/liczba monet).\n- Tożsamości Sojuszu Wyzwolenia Technologii: efekt zmienia się i stosuje do <style=\"upgradeHighlight\">wszystkich</style> podstawowych Umiejętności ataku\n\nNa początku tury Tożsamości Sojuszu Wyzwolenia Technologii zyskują <style=\"upgradeHighlight\">1 Wzrost Mocy Starcia</style> oraz [AttackUp] w liczbie równej (najwyższa wartość posiadanych ujemnych efektów +1) (maks. <style=\"upgradeHighlight\">5</style>).",
       "kr_sha256": "588402c410817877bd6aef852e7ea9596e7dfc7f5f123c22d874f437ef81b678",
       "en_sha256": "919e38cbc866dadddc410e478fba23f2f8167562e5018e3ff87019cddba74d21",
       "origin": "ai"
@@ -3793,7 +3793,7 @@
       "origin": "ai"
     },
     "dataList[id=29202].desc": {
-      "pl": "Przy wygranej Starciu podstawową Umiejętnością ataku Uderzenia nakłada na cel 2 Spadku Poziomu Obrony na następną turę (1 raz na turę na Tożsamość; nie kumuluje się na tym samym wrogu).\n- Tożsamości Stowarzyszenia Dieci: efekt stosuje się również do podstawowych Umiejętności ataku Cięcia i Kłucia oraz nakłada dodatkowo 1 Spadek Poziomu Obrony\n\nJeżeli Tożsamość Stowarzyszenia Dieci odrzuciła własną Umiejętność Umiejętnością Odrzucenia, na początku następnej tury zyskuje Wzrost Poziomu Ataku równy (Ranga odrzuconej Umiejętności<style=\"upgradeHighlight\">+2</style>) (liczone wg najwyższej rangi; maks. <style=\"upgradeHighlight\">5</style>).",
+      "pl": "Przy wygranej Starciu podstawową Umiejętnością ataku Uderzenia nakłada na cel 2 Spadku Poziomu Obrony na następną turę (1 raz na turę na Tożsamość; nie kumuluje się na tym samym wrogu).\n- Tożsamości Stowarzyszenia Dieci: efekt stosuje się również do podstawowych Umiejętności ataku Cięcia i Przebicia oraz nakłada dodatkowo 1 Spadek Poziomu Obrony\n\nJeżeli Tożsamość Stowarzyszenia Dieci odrzuciła własną Umiejętność Umiejętnością Odrzucenia, na początku następnej tury zyskuje Wzrost Poziomu Ataku równy (Ranga odrzuconej Umiejętności<style=\"upgradeHighlight\">+2</style>) (liczone wg najwyższej rangi; maks. <style=\"upgradeHighlight\">5</style>).",
       "kr_sha256": "2aeae65fcf641e559e96a7adc5304aefd64ffae20f10a16ce461d9008cd35e16",
       "en_sha256": "5012fb7b2cc1d377f5acef70f707260cdcbb62bb959291e0bb05754e4b65659e",
       "origin": "ai"
@@ -3817,7 +3817,7 @@
       "origin": "ai"
     },
     "dataList[id=9001].desc": {
-      "pl": "Gdy Umiejętność nakłada Moc [Combustion] lub Szczególne Podpalenie wroga w stanie [Combustion] lub 'Szczególnego Podpalenia', losowo dzieli 3 Moc [Combustion] między wszystkich wrogów.\n\nPrzy wywołaniu Pełnego Rezonansu Gniewu, na początku walki losowo dzieli 5 Moc [Combustion] między wszystkich wrogów.",
+      "pl": "Gdy Umiejętność nakłada Moc [Combustion] lub Szczególne Oparzenie wroga w stanie [Combustion] lub 'Szczególnego Oparzenia', losowo dzieli 3 Moc [Combustion] między wszystkich wrogów.\n\nPrzy wywołaniu Pełnego Rezonansu Gniewu, na początku walki losowo dzieli 5 Moc [Combustion] między wszystkich wrogów.",
       "kr_sha256": "02a7ade2bdd75b6ed757e78ba4ab9828a0004d6925fd7ed4fdf7baf882fa64cf",
       "en_sha256": "c30adbbab62e3b43ed0f259f95c92d1bfae8a47fcb47b9acd823457b760e4098",
       "origin": "ai"
@@ -3865,7 +3865,7 @@
       "origin": "ai"
     },
     "dataList[id=9003].desc": {
-      "pl": "Na początku walki, jeżeli wszyscy wrogowie (Anomalie — wszystkie Partie) są w stanie [Combustion] lub 'Szczególnego Podpalenia', nakłada 2 Moc [Combustion] na wszystkich wrogów (Anomalie — wszystkie Partie).",
+      "pl": "Na początku walki, jeżeli wszyscy wrogowie (Anomalie — wszystkie Partie) są w stanie [Combustion] lub 'Szczególnego Oparzenia', nakłada 2 Moc [Combustion] na wszystkich wrogów (Anomalie — wszystkie Partie).",
       "kr_sha256": "b8b406fa8ae68bf453a9f78040252aba4e1d956844a78be86b4007c22dee600f",
       "en_sha256": "88034f0f3f88c5b5589082e0054322291cb9c1596504ae68d5665951c53b0727",
       "origin": "ai"
@@ -3997,7 +3997,7 @@
       "origin": "ai"
     },
     "dataList[id=9009].desc": {
-      "pl": "Przy trafieniu wroga Umiejętnością nakładającą Moc [Combustion] lub Szczególne Podpalenie albo Umiejętnością atrybutu Żądzy, nakłada 3 Moc [Combustion] na cel.\n\nNa początku tury, jeżeli wróg ma 20+ Moc [Combustion], Moc [Combustion] rośnie 2 razy.",
+      "pl": "Przy trafieniu wroga Umiejętnością nakładającą Moc [Combustion] lub Szczególne Oparzenie albo Umiejętnością atrybutu Żądzy, nakłada 3 Moc [Combustion] na cel.\n\nNa początku tury, jeżeli wróg ma 20+ Moc [Combustion], Moc [Combustion] rośnie 2 razy.",
       "kr_sha256": "c0d30d70c93b74593c37c8bb781bc6fd146a52affc3e7e64a72b151d2f0f93eb",
       "en_sha256": "d8ee65852d57378712794dc5547002aef6bc2846ae2e67f39d3c5658e20e85fb",
       "origin": "ai"
@@ -4063,7 +4063,7 @@
       "origin": "ai"
     },
     "dataList[id=9012].desc": {
-      "pl": "Jeżeli na koniec ataku Umiejętność Obuchowa lub atrybutu Lenistwa zabije wroga, Tożsamość, która jej użyła, zyskuje od następnej tury (z pominięciem bieżącej) przez 2 tury Moc Umiejętności Obuchowych +2.",
+      "pl": "Jeżeli na koniec ataku Umiejętność Uderzenia lub atrybutu Lenistwa zabije wroga, Tożsamość, która jej użyła, zyskuje od następnej tury (z pominięciem bieżącej) przez 2 tury Moc Umiejętności Uderzenia +2.",
       "kr_sha256": "008810aed99216a6332dc3fae49f58515e73bd62ce37d3700c23cef09760596c",
       "en_sha256": "62c0acf243dd945778b4c3dec16ea80c7a670c09edf1f1ae860ecf4d06884bfc",
       "origin": "ai"
@@ -4075,7 +4075,7 @@
       "origin": "ai"
     },
     "dataList[id=9012].simpleDesc[abilityID=9012].simpleDesc": {
-      "pl": "Moc Umiejętności Obuchowych +2",
+      "pl": "Moc Umiejętności Uderzenia +2",
       "kr_sha256": "8378e4d18231da312628b606c26de077554f8dd3cf05aa7f0fdb8aaca83dc1d2",
       "en_sha256": "14d482b81a766554eb26e0a3a526b32ce899e3a3af8ca7445578b09c996817dc",
       "origin": "ai"
@@ -4129,7 +4129,7 @@
       "origin": "ai"
     },
     "dataList[id=9015].desc": {
-      "pl": "Umiejętności zadają +10% obrażeń wrogom w stanie Przełamania.\n\nJeżeli Umiejętność nakłada Moc Wstrząsu lub Licznik Wstrząsu, wywołuje Konwersję Amplitudy, Wybuch Wstrząsu lub Splątanie Amplitudy albo atrybut Lenistwa, zamiast tego zadaje +20% obrażeń.",
+      "pl": "Umiejętności zadają +10% obrażeń wrogom w stanie Przełamania.\n\nJeżeli Umiejętność nakłada Moc Drżenia lub Licznik Drżenia, wywołuje Konwersję Amplitudy, Wybuch Drżenia lub Splątanie Amplitudy albo atrybut Lenistwa, zamiast tego zadaje +20% obrażeń.",
       "kr_sha256": "82a9750ea5335c7259d1a83acb923b634290118fcdc4d2ca3a05bf160bc68de4",
       "en_sha256": "c4288cba1817fb1ab703f33e604946dcc99b193e392c8d49a8365dbc2511db3c",
       "origin": "ai"
@@ -4219,7 +4219,7 @@
       "origin": "ai"
     },
     "dataList[id=9019].desc": {
-      "pl": "Przy trafieniu wroga Umiejętnością Kłucia lub atrybutu Obżarstwa, nakłada 2 [DefenseDown] na cel.",
+      "pl": "Przy trafieniu wroga Umiejętnością Przebicia lub atrybutu Obżarstwa, nakłada 2 [DefenseDown] na cel.",
       "kr_sha256": "120313ead985f6bc02bdb512ed0fd5f2148cef90aa8d07ab0ec22a9d5d7cbb72",
       "en_sha256": "e935ec0e6c4952835176dff310663cc57103c4681636172e9b34244c9ce661b4",
       "origin": "ai"
@@ -4375,7 +4375,7 @@
       "origin": "ai"
     },
     "dataList[id=9027].desc": {
-      "pl": "Przy trafieniu wroga Umiejętnością Obuchową lub atrybutu Pychy, zadaje celowi 2 obrażeń stałych Poczytalności.\n\nSojusznicy z Poczytalnością poniżej 0 zadają +10% obrażeń.",
+      "pl": "Przy trafieniu wroga Umiejętnością Uderzenia lub atrybutu Pychy, zadaje celowi 2 obrażeń stałych Poczytalności.\n\nSojusznicy z Poczytalnością poniżej 0 zadają +10% obrażeń.",
       "kr_sha256": "7f53d8e38490516fe596b570a869eb4c0f96270c3150dc84c5cc3c1ca4d2eb6f",
       "en_sha256": "10d68ae81e8a590a8958e021a7cb2daddd376226d6a901e16c2fa2ccfb3f3957",
       "origin": "ai"
@@ -4459,7 +4459,7 @@
       "origin": "ai"
     },
     "dataList[id=9030].desc": {
-      "pl": "Jeżeli na koniec ataku Umiejętność Kłucia lub atrybutu Pychy zabije wroga, Tożsamość, która jej użyła, zyskuje od następnej tury (z pominięciem bieżącej) przez 2 tury Moc Umiejętności Kłucia +2.",
+      "pl": "Jeżeli na koniec ataku Umiejętność Przebicia lub atrybutu Pychy zabije wroga, Tożsamość, która jej użyła, zyskuje od następnej tury (z pominięciem bieżącej) przez 2 tury Moc Umiejętności Przebicia +2.",
       "kr_sha256": "18cd18cc32da57e55581e738c042fadcf08498b0e93076309cb72c6fc723e117",
       "en_sha256": "6b1dc66ecd7237f6a64e1e930fe056e12d49dd77b15a208803e9a3372d484026",
       "origin": "ai"
@@ -4471,7 +4471,7 @@
       "origin": "ai"
     },
     "dataList[id=9030].simpleDesc[abilityID=9030].simpleDesc": {
-      "pl": "Moc Umiejętności Kłucia +2",
+      "pl": "Moc Umiejętności Przebicia +2",
       "kr_sha256": "0d49292da1110ccd7d089d6d94f682e874d09cbfe207a53c6e2e3a0f709dc3b5",
       "en_sha256": "ac516ff1235657d115b3f5fe70e4e0e5c142cd8abda9dc16e7a459286c675a6d",
       "origin": "ai"
@@ -4549,7 +4549,7 @@
       "origin": "ai"
     },
     "dataList[id=9034].desc": {
-      "pl": "Przy trafieniu wroga Umiejętnością atrybutu Zazdrości albo nakładającą Moc [Combustion] lub Szczególne Podpalenie, nakłada dodatkowo Moc [Combustion] równą połowie liczby monet tej Umiejętności (zaokrąglając w górę).\n- [Efekty się nie nakładają] Nie uruchamia się przy wywołaniu Pasywnego E.G.O 「Podłączenie Obwodu」 Tożsamości Kartą Zameldowania Heathcliff\n\nPrzy trafieniu, jeżeli cel ma 99 Moc [Combustion], nakłada 1 [IDMicroChip] (1 raz na wroga, do 3 razy na turę)",
+      "pl": "Przy trafieniu wroga Umiejętnością atrybutu Zazdrości albo nakładającą Moc [Combustion] lub Szczególne Oparzenie, nakłada dodatkowo Moc [Combustion] równą połowie liczby monet tej Umiejętności (zaokrąglając w górę).\n- [Efekty się nie nakładają] Nie uruchamia się przy wywołaniu Pasywnego E.G.O 「Podłączenie Obwodu」 Tożsamości Kartą Zameldowania Heathcliff\n\nPrzy trafieniu, jeżeli cel ma 99 Moc [Combustion], nakłada 1 [IDMicroChip] (1 raz na wroga, do 3 razy na turę)",
       "kr_sha256": "1898fb9325c5d7c3f75db67cf4599f17f736ffc2f9ce3bc8875f3b06637f85d3",
       "en_sha256": "bb1b4c33e419d30c174cc3d10ca7ccd205d1be978294b3016cb6a2314b68ac60",
       "origin": "ai"
@@ -4729,7 +4729,7 @@
       "origin": "ai"
     },
     "dataList[id=9043].desc": {
-      "pl": "Przy Pełnym Rezonansie Gniewu albo użyciu Umiejętności zyskującej lub nakładającej Licznik [Charge] lub Szczególne Ładowanie, wszyscy sojusznicy zyskują +3 Liczniki [Charge] na początku następnej tury (1 raz na turę).",
+      "pl": "Przy Pełnym Rezonansie Gniewu albo użyciu Umiejętności zyskującej lub nakładającej Licznik [Charge] lub Szczególny Ładunek, wszyscy sojusznicy zyskują +3 Liczniki [Charge] na początku następnej tury (1 raz na turę).",
       "kr_sha256": "b98dd008693178a6fa90d931c3ff1b41116346c1c9097d4ca8ee0a4c4c917899",
       "en_sha256": "f5475d10e8079d0fea03ff651ba503fb9c0881b0da3857f6137fe60770e80778",
       "origin": "ai"
@@ -4939,7 +4939,7 @@
       "origin": "ai"
     },
     "dataList[id=9052].desc": {
-      "pl": "Na początku tury dwóch losowych sojuszników zyskuje +2 Liczniki [Charge] (pierwszeństwo mają Tożsamości z Umiejętnościami zyskującymi Licznik [Charge] lub Szczególne Ładowanie).\n\nPrzy wywołaniu Pełnego Rezonansu Lenistwa, na początku walki 1 losowy sojusznik zyskuje +3 Liczniki [Charge].",
+      "pl": "Na początku tury dwóch losowych sojuszników zyskuje +2 Liczniki [Charge] (pierwszeństwo mają Tożsamości z Umiejętnościami zyskującymi Licznik [Charge] lub Szczególny Ładunek).\n\nPrzy wywołaniu Pełnego Rezonansu Lenistwa, na początku walki 1 losowy sojusznik zyskuje +3 Liczniki [Charge].",
       "kr_sha256": "4177d2021111b6f5ddc880105913d692d35736f88d5c21cb5944a2a3b5481ca2",
       "en_sha256": "95a349d04334b540f7214985cbfbdef0d0de7475515accd4ac73d290a7061902",
       "origin": "ai"
@@ -5053,7 +5053,7 @@
       "origin": "ai"
     },
     "dataList[id=9057].desc": {
-      "pl": "Uruchamia się, gdy na początku tury jakaś Tożsamość ma co najmniej 15 Liczników [Charge] (wliczając Szczególne Ładowanie).\n\nNa początku walki ta Tożsamość zużywa 3 Liczniki [Charge] i zyskuje Poziom Ataku +5 w tej turze.",
+      "pl": "Uruchamia się, gdy na początku tury jakaś Tożsamość ma co najmniej 15 Liczników [Charge] (wliczając Szczególny Ładunek).\n\nNa początku walki ta Tożsamość zużywa 3 Liczniki [Charge] i zyskuje Poziom Ataku +5 w tej turze.",
       "kr_sha256": "4521ddbbc31fc1faa2bbb10e1d930e12b78d2051583dfaa1e8159b9ff753337a",
       "en_sha256": "95813f2c6f17c80e6d4ba849dab4ac443bc9a3a87619859202105e9414549164",
       "origin": "ai"
@@ -5119,7 +5119,7 @@
       "origin": "ai"
     },
     "dataList[id=9060].desc": {
-      "pl": "Na początku tury nakłada 3 Moc [Burst] i 3 Liczniki [Burst] wszystkim wrogom (w przypadku Anomalii — wszystkie Partie).\n\nNa koniec tury wszyscy wrogowie (w przypadku Anomalii — wszystkie Partie) otrzymują obrażenia Obżarstwa równe (Moc Rozdarcia x Liczniki Rozdarcia) (liczy do 5 Liczników Rozdarcia).",
+      "pl": "Na początku tury nakłada 3 Moc [Burst] i 3 Liczniki [Burst] wszystkim wrogom (w przypadku Anomalii — wszystkie Partie).\n\nNa koniec tury wszyscy wrogowie (w przypadku Anomalii — wszystkie Partie) otrzymują obrażenia Obżarstwa równe (Moc Rozerwania x Liczniki Rozerwania) (liczy do 5 Liczników Rozerwania).",
       "kr_sha256": "d7e2d0c876cb4f58e40535b482f43f1cfde30feed87c86bce8d7d18aef2d1f6d",
       "en_sha256": "b23573d3ea49f2fed9ad2e5d60891a658793c32f148a8465e986c1eb3481c9d1",
       "origin": "ai"
@@ -5131,7 +5131,7 @@
       "origin": "ai"
     },
     "dataList[id=9060].simpleDesc[abilityID=90601].simpleDesc": {
-      "pl": "Zadaje (Moc Rozdarcia x Liczniki Rozdarcia) obrażeń Obżarstwa HP, zmniejsza Liczniki [Burst] celu o 2",
+      "pl": "Zadaje (Moc Rozerwania x Liczniki Rozerwania) obrażeń Obżarstwa HP, zmniejsza Liczniki [Burst] celu o 2",
       "kr_sha256": "5908e37398178901b56ce617582d89833bb7f250f7ecb792174512f625c95cb1",
       "en_sha256": "c4fe504daa48828d0b55b2a7dffcf871d8b26dfb1b3004e5b779c9498351f787",
       "origin": "ai"
@@ -5179,7 +5179,7 @@
       "origin": "ai"
     },
     "dataList[id=9062].desc": {
-      "pl": "Koniec tury: sojusznicy z łącznie 7+ Liczników [Charge] i Szczególnego Ładowania zyskują 1 [Agility] na następną turę.\n\nSojusznicy z Umiejętnościami ataku Przygnębienia: zamiast tego zyskują 2 [Agility] i 1 [ResultEnhancement] na następną turę.",
+      "pl": "Koniec tury: sojusznicy z łącznie 7+ Liczników [Charge] i Szczególnego Ładunku zyskują 1 [Agility] na następną turę.\n\nSojusznicy z Umiejętnościami ataku Przygnębienia: zamiast tego zyskują 2 [Agility] i 1 [ResultEnhancement] na następną turę.",
       "kr_sha256": "defbec4ab14160467e0713d6f18d33456ddb4c4793a990b7bd47dd03b5be193b",
       "en_sha256": "5337ab26e6d6b844062c6ce9ecdb1aa7ac2a504a8523e617420bec95e40be4e5",
       "origin": "ai"
@@ -5335,7 +5335,7 @@
       "origin": "ai"
     },
     "dataList[id=9069].desc": {
-      "pl": "Na początku tury sojusznicy z łącznie 5+ Liczników [Charge] i Szczególnego Ładowania zyskują 1 [AttackDmgUp].\n\nSojusznicy z Umiejętnościami Pychy: zamiast tego zyskują 2 [AttackDmgUp].",
+      "pl": "Na początku tury sojusznicy z łącznie 5+ Liczników [Charge] i Szczególnego Ładunku zyskują 1 [AttackDmgUp].\n\nSojusznicy z Umiejętnościami Pychy: zamiast tego zyskują 2 [AttackDmgUp].",
       "kr_sha256": "aac95bce2028ce4635efdab89e03afa50d966363ce3aed0a17f0ab302603b0be",
       "en_sha256": "ef313d2b79993d233adfc94eef12ec27b606f65a9228e78d46710ec11ef0d68c",
       "origin": "ai"
@@ -5557,7 +5557,7 @@
       "origin": "ai"
     },
     "dataList[id=9079].desc": {
-      "pl": "Punkty zdobywane po wygranej potyczce zwiększone o 20% (nie podlega wpływowi buffów startowych ani innych Darów E.G.O).",
+      "pl": "Punkty zdobywane po wygranej potyczce zwiększone o 20% (nie podlega wpływowi buffów startowych ani innych E.G.O Gift).",
       "kr_sha256": "06e6a606164fc494b882c41ba62ef13a78a36034110aec25e753a848a628dd13",
       "en_sha256": "0c0b0e3d08c811808a7e7a7259ffe37ea29cff12f316c362fc14d3c0f04a1ea8",
       "origin": "ai"
@@ -5731,7 +5731,7 @@
       "origin": "ai"
     },
     "dataList[id=9088].desc": {
-      "pl": "Na początku tury, jeżeli co najmniej 5 Tożsamości ma Umiejętności ataku nakładające Moc [Combustion], Licznik [Combustion] lub Szczególne Podpalenie, uruchamia się na czas tej potyczki (z pominięciem Umiejętności E.G.O i jednostek w rezerwie).\n\nNa początku tury zwiększa Liczniki [Combustion] wszystkich wrogów o 6 i losowo dzieli 15 Moc [Combustion] między wszystkich wrogów (w przypadku Anomalii — wszystkie Partie) (do 1 raz na falę).\n\nUmiejętności z monetą Plus nakładające Moc [Combustion], Licznik [Combustion] lub Szczególne Podpalenie: Moc Końcowa +1, Moc Monet +1, nakładana Moc [Combustion] +1, nakładany Licznik [Combustion] +1.\n- Umiejętności podstawowe z monetą Minus: zamiast Moc Monet zyskują Moc Bazową +(4/liczba monet) (min. 1, zaokrąglając w dół)\n\nPrzy wygranej Starciu Umiejętnością nakładającą Moc [Combustion], Licznik [Combustion] lub Szczególne Podpalenie, nakłada (liczba pozostałych monet + 1) Moc [Combustion] na wroga.",
+      "pl": "Na początku tury, jeżeli co najmniej 5 Tożsamości ma Umiejętności ataku nakładające Moc [Combustion], Licznik [Combustion] lub Szczególne Oparzenie, uruchamia się na czas tej potyczki (z pominięciem Umiejętności E.G.O i jednostek w rezerwie).\n\nNa początku tury zwiększa Liczniki [Combustion] wszystkich wrogów o 6 i losowo dzieli 15 Moc [Combustion] między wszystkich wrogów (w przypadku Anomalii — wszystkie Partie) (do 1 raz na falę).\n\nUmiejętności z monetą Plus nakładające Moc [Combustion], Licznik [Combustion] lub Szczególne Oparzenie: Moc Końcowa +1, Moc Monet +1, nakładana Moc [Combustion] +1, nakładany Licznik [Combustion] +1.\n- Umiejętności podstawowe z monetą Minus: zamiast Moc Monet zyskują Moc Bazową +(4/liczba monet) (min. 1, zaokrąglając w dół)\n\nPrzy wygranej Starciu Umiejętnością nakładającą Moc [Combustion], Licznik [Combustion] lub Szczególne Oparzenie, nakłada (liczba pozostałych monet + 1) Moc [Combustion] na wroga.",
       "kr_sha256": "7924b34e632279548b9618bc6590d0339d70d2c3f2c06f5c54a39f4536178622",
       "en_sha256": "d280271e1d71b282b348fca1faa02e64843831dcb6ad132b444b4f4aa2579589",
       "origin": "ai"
@@ -5821,7 +5821,7 @@
       "origin": "ai"
     },
     "dataList[id=9091].desc": {
-      "pl": "Nakłała 1 [Vulnerable] w tej turze wrogom pod wpływem [VibrationExplosion] (uruchamia się do 1 razu na Umiejętność ataku wywołującą Wybuch Wstrząsu).",
+      "pl": "Nakłała 1 [Vulnerable] w tej turze wrogom pod wpływem [VibrationExplosion] (uruchamia się do 1 razu na Umiejętność ataku wywołującą Wybuch Drżenia).",
       "kr_sha256": "a7a88e33b9298d8639b93beb53a0e32a0cb509cef7c0c6f98597d12db3fdcc26",
       "en_sha256": "6112575478a4082d42c1d13cef4d8473c46a8a796e2d88aabc681d471a4c3c14",
       "origin": "ai"
@@ -5839,7 +5839,7 @@
       "origin": "ai"
     },
     "dataList[id=9092].desc": {
-      "pl": "Na początku tury, jeżeli co najmniej 5 Tożsamości ma Umiejętności ataku nakładające Moc [Vibration], Licznik [Vibration] lub Szczególny Wstrząs, uruchamia się na czas tej potyczki (z pominięciem Umiejętności E.G.O i jednostek w rezerwie).\n\nNa początku tury nakłada 5 Moc [Vibration] i 5 Liczniki [Vibration] wszystkim wrogom (w przypadku Anomalii — wszystkie Partie) (do 1 raz na falę).\n\nNakłada 5 Moc [Vibration] i 2 [Vulnerable] w tej i następnej turze wrogom pod wpływem [VibrationExplosion] (uruchamia się do 1 razu na Umiejętność ataku wywołującą [VibrationExplosion]).\n\nPo wywołaniu 3 [VibrationExplosion] na celu w tej turze, przełamana go na początku następnej tury i dodaje nowy Próg Przełamania przy 66% i 33% bieżącego HP celu (uruchamia się 1 raz na potyczkę).\n\nPrzy [Switch_Vibration] lub [FusionVibration] nakłada 1 [Vulnerable] (do 3 razy na turę)",
+      "pl": "Na początku tury, jeżeli co najmniej 5 Tożsamości ma Umiejętności ataku nakładające Moc [Vibration], Licznik [Vibration] lub Szczególne Drżenie, uruchamia się na czas tej potyczki (z pominięciem Umiejętności E.G.O i jednostek w rezerwie).\n\nNa początku tury nakłada 5 Moc [Vibration] i 5 Liczniki [Vibration] wszystkim wrogom (w przypadku Anomalii — wszystkie Partie) (do 1 raz na falę).\n\nNakłada 5 Moc [Vibration] i 2 [Vulnerable] w tej i następnej turze wrogom pod wpływem [VibrationExplosion] (uruchamia się do 1 razu na Umiejętność ataku wywołującą [VibrationExplosion]).\n\nPo wywołaniu 3 [VibrationExplosion] na celu w tej turze, przełamana go na początku następnej tury i dodaje nowy Próg Przełamania przy 66% i 33% bieżącego HP celu (uruchamia się 1 raz na potyczkę).\n\nPrzy [Switch_Vibration] lub [FusionVibration] nakłada 1 [Vulnerable] (do 3 razy na turę)",
       "kr_sha256": "c77a129fa6a5f629075e1fdc82233428630eb95aefa4e819a4b65c103c57e4cf",
       "en_sha256": "07daad774c38de879413fc8fb76d30328f8bbcf0f21dd24c0ff134b44077f18a",
       "origin": "ai"
@@ -6043,7 +6043,7 @@
       "origin": "ai"
     },
     "dataList[id=9100].desc": {
-      "pl": "Na początku tury, jeżeli co najmniej 5 Tożsamości ma Umiejętności ataku zyskujące Licznik [Charge] lub Szczególne Ładowanie, uruchamia się na czas tej potyczki (z pominięciem Umiejętności E.G.O i jednostek w rezerwie).\n\nNa początku tury wszyscy sojusznicy zyskują 7 [ChargeForceField] (do 1 raz na falę).\n\nNa początku tury sojusznicy zyskują ((Liczniki [Charge])/5+1) [AttackDmgUp] (maks. 9, zaokrąglając w górę; wliczając Szczególne Ładowanie).\n\nKażda Tożsamość na początku tury zyskuje Wzrost Poziomu Ataku równy (łącznie zużyte Liczniki [Charge] przez Umiejętności ataku podczas tej potyczki/4) (efekt osiąga maksimum po zużyciu 40 Liczników [Charge]).\n\nKażda Tożsamość zyskuje 1 [Charge] za każde zużyte 10 Liczników [Charge] (5 razy na potyczkę na Tożsamość; bez Szczególnego Ładowania z ustaloną Mocą).\n\nNa początku tury wszyscy sojusznicy zyskują 1 [Enhancement] za każde 2 Moc [Charge] (maks. 3)",
+      "pl": "Na początku tury, jeżeli co najmniej 5 Tożsamości ma Umiejętności ataku zyskujące Licznik [Charge] lub Szczególny Ładunek, uruchamia się na czas tej potyczki (z pominięciem Umiejętności E.G.O i jednostek w rezerwie).\n\nNa początku tury wszyscy sojusznicy zyskują 7 [ChargeForceField] (do 1 raz na falę).\n\nNa początku tury sojusznicy zyskują ((Liczniki [Charge])/5+1) [AttackDmgUp] (maks. 9, zaokrąglając w górę; wliczając Szczególny Ładunek).\n\nKażda Tożsamość na początku tury zyskuje Wzrost Poziomu Ataku równy (łącznie zużyte Liczniki [Charge] przez Umiejętności ataku podczas tej potyczki/4) (efekt osiąga maksimum po zużyciu 40 Liczników [Charge]).\n\nKażda Tożsamość zyskuje 1 [Charge] za każde zużyte 10 Liczników [Charge] (5 razy na potyczkę na Tożsamość; bez Szczególnego Ładunku z ustaloną Mocą).\n\nNa początku tury wszyscy sojusznicy zyskują 1 [Enhancement] za każde 2 Moc [Charge] (maks. 3)",
       "kr_sha256": "159da491bdc2e78a882143c9d2b7bc94043ac2380b1847fdda3b10669516e321",
       "en_sha256": "e7b9856c195d4b81e4802409abe984141ff70c4667b11ce972ae738cfe08a7a2",
       "origin": "ai"
@@ -6085,7 +6085,7 @@
       "origin": "ai"
     },
     "dataList[id=9101].desc": {
-      "pl": "Przy wygranej Starciu Umiejętnością nakładającą Moc [Combustion], Licznik [Combustion] lub Szczególne Podpalenie, nakłada (pozostałe monety/2) Moc [Combustion] na wroga.",
+      "pl": "Przy wygranej Starciu Umiejętnością nakładającą Moc [Combustion], Licznik [Combustion] lub Szczególne Oparzenie, nakłada (pozostałe monety/2) Moc [Combustion] na wroga.",
       "kr_sha256": "0c39368afbc14ca7c9e995a4c335e2bcd6833c690c6a7767e0337fe2996c8ba6",
       "en_sha256": "6fe56dacf995ec54a1e833ab0357de6ef4842dc7785d35fc9a622677c3712600",
       "origin": "ai"
@@ -6103,7 +6103,7 @@
       "origin": "ai"
     },
     "dataList[id=9102].desc": {
-      "pl": "Jeżeli sojusznik ma Poczytalność o 30 lub więcej wyższą niż cel, zadaje +7.5% obrażeń Umiejętnościami nakładającymi Moc [Combustion], Licznik [Combustion] lub Szczególne Podpalenie (Poczytalność wrogów bez niej liczona jako 0)",
+      "pl": "Jeżeli sojusznik ma Poczytalność o 30 lub więcej wyższą niż cel, zadaje +7.5% obrażeń Umiejętnościami nakładającymi Moc [Combustion], Licznik [Combustion] lub Szczególne Oparzenie (Poczytalność wrogów bez niej liczona jako 0)",
       "kr_sha256": "420ec6ae1daab91b05f5facd7dc2f87437bdd089f33052ceb6cc06ac774e6fe9",
       "en_sha256": "6cbde5f23bdb656e64143c559e6df12ef6cbdd5a5ed9f3ca484dbc52713c2926",
       "origin": "ai"
@@ -6121,7 +6121,7 @@
       "origin": "ai"
     },
     "dataList[id=9103].desc": {
-      "pl": "Przy nakładaniu Moc [Combustion], Licznika [Combustion] lub Szczególnego Podpalenia Umiejętnością wrogowi w stanie [Combustion] lub 'Szczególnego Podpalenia', zyskuje 1 [Agility] na następną turę (1 raz na Umiejętność, do 2 razy na turę).\n\nJeżeli jednostka ma już [Agility], efekt jest wzmocniony i zamiast tego zyskuje 1 [Agility] i 2 [AttackUp].",
+      "pl": "Przy nakładaniu Moc [Combustion], Licznika [Combustion] lub Szczególnego Oparzenia Umiejętnością wrogowi w stanie [Combustion] lub 'Szczególnego Oparzenia', zyskuje 1 [Agility] na następną turę (1 raz na Umiejętność, do 2 razy na turę).\n\nJeżeli jednostka ma już [Agility], efekt jest wzmocniony i zamiast tego zyskuje 1 [Agility] i 2 [AttackUp].",
       "kr_sha256": "b100984736041abcebf8f0d6287ae3687ef49e50371509b4e538ebd2848a3ed8",
       "en_sha256": "c26237f6679e07885eb518ef01b0a60d5a450327143c6fb987320eaed56fb5e0",
       "origin": "ai"
@@ -6133,13 +6133,13 @@
       "origin": "ai"
     },
     "dataList[id=9103].simpleDesc[abilityID=9103].simpleDesc": {
-      "pl": "Przy nakładaniu Moc/Licznika [Combustion] lub Szczególnego Podpalenia Umiejętnością zyskuje 1 [Agility] na następną turę.",
+      "pl": "Przy nakładaniu Moc/Licznika [Combustion] lub Szczególnego Oparzenia Umiejętnością zyskuje 1 [Agility] na następną turę.",
       "kr_sha256": "6b59c75c3babb7fabea11ca1208147c8065f4a9456197aff01cbb6c51f5ea834",
       "en_sha256": "0266b7507b58b48deab3554d7d8206a705ef74509f9a6097fbd8d52584f4e6b8",
       "origin": "ai"
     },
     "dataList[id=9104].desc": {
-      "pl": "Przy Rezonansie Gniewu 3 lub wyższym Umiejętności nakładające Moc [Combustion], Licznik [Combustion] lub Szczególne Podpalenie zyskują Moc Starcia +1\n- Przy Pełnym Rezonansie Gniewu 3 lub wyższym albo Rezonansie Gniewu 6 lub wyższym, zamiast tego Moc Starcia +2\n\n[Efekt wyłącznie dla Tożsamości na Przydziałach #1, #2]\n\nGdy sojusznik atakuje wroga, jeżeli pozostałe HP celu wynosi (posiadana Moc [Combustion])% Maks. HP lub mniej (w przypadku Anomalii — HP korpusu), zadaje +50% obrażeń Umiejętnościami ataku nakładającymi [Combustion]",
+      "pl": "Przy Rezonansie Gniewu 3 lub wyższym Umiejętności nakładające Moc [Combustion], Licznik [Combustion] lub Szczególne Oparzenie zyskują Moc Starcia +1\n- Przy Pełnym Rezonansie Gniewu 3 lub wyższym albo Rezonansie Gniewu 6 lub wyższym, zamiast tego Moc Starcia +2\n\n[Efekt wyłącznie dla Tożsamości na Przydziałach #1, #2]\n\nGdy sojusznik atakuje wroga, jeżeli pozostałe HP celu wynosi (posiadana Moc [Combustion])% Maks. HP lub mniej (w przypadku Anomalii — HP korpusu), zadaje +50% obrażeń Umiejętnościami ataku nakładającymi [Combustion]",
       "kr_sha256": "f63c87286ee4f99ed56b40af56d647f6d81de891944f18978a1de4674792303e",
       "en_sha256": "48e91fdabff76641f5d4fc5d362e8ea693bf42803dffad6ed08798680f07a03c",
       "origin": "ai"
@@ -6157,7 +6157,7 @@
       "origin": "ai"
     },
     "dataList[id=9105].desc": {
-      "pl": "Uruchamia się przy użyciu Umiejętności E.G.O nakładających Moc [Combustion], Licznik [Combustion] lub Szczególne Podpalenie.\n\nZyskuje Moc Końcową równą zużytym (zasoby E.G.O Gniewu + suma pozostałych zasobów E.G.O/3) i zadaje +50% obrażeń.\n\nUmiejętności E.G.O atrybutu Gniewu: efekt jest wzmocniony i przed atakiem nakłada dodatkowe Liczniki [Combustion] (zależnie od rangi E.G.O: ZAYIN 2, każda wyższa ranga +1) i zadaje +(Waga ataku/liczba celów x 20)% obrażeń",
+      "pl": "Uruchamia się przy użyciu Umiejętności E.G.O nakładających Moc [Combustion], Licznik [Combustion] lub Szczególne Oparzenie.\n\nZyskuje Moc Końcową równą zużytym (zasoby E.G.O Gniewu + suma pozostałych zasobów E.G.O/3) i zadaje +50% obrażeń.\n\nUmiejętności E.G.O atrybutu Gniewu: efekt jest wzmocniony i przed atakiem nakłada dodatkowe Liczniki [Combustion] (zależnie od rangi E.G.O: ZAYIN 2, każda wyższa ranga +1) i zadaje +(Waga ataku/liczba celów x 20)% obrażeń",
       "kr_sha256": "ac59b1bb5945eedb4a5260d28406eb7af93d0f12fa320c326033da6a5bc3dcdc",
       "en_sha256": "84c48628ec286f998ce330f8a2f30dfce5ef2f7e7ac96b97c4b9c60bc6e90e1e",
       "origin": "ai"
@@ -6403,7 +6403,7 @@
       "origin": "ai"
     },
     "dataList[id=9116].desc": {
-      "pl": "Uruchamia się przy użyciu Umiejętności E.G.O nakładających Moc [Vibration], Licznik [Vibration] lub Szczególny Wstrząs.\n\nZyskuje Moc Końcową równą zużytym (zasoby E.G.O Lenistwa + suma pozostałych zasobów E.G.O/3) i zadaje +50% obrażeń.\n\nUmiejętności E.G.O atrybutu Lenistwa: efekt jest wzmocniony i przed atakiem nakłada dodatkowe Liczniki [Vibration] (ZAYIN 2, każda wyższa ranga +1) i zadaje +(Moc [Vibration] celu x 1.5)% obrażeń",
+      "pl": "Uruchamia się przy użyciu Umiejętności E.G.O nakładających Moc [Vibration], Licznik [Vibration] lub Szczególne Drżenie.\n\nZyskuje Moc Końcową równą zużytym (zasoby E.G.O Lenistwa + suma pozostałych zasobów E.G.O/3) i zadaje +50% obrażeń.\n\nUmiejętności E.G.O atrybutu Lenistwa: efekt jest wzmocniony i przed atakiem nakłada dodatkowe Liczniki [Vibration] (ZAYIN 2, każda wyższa ranga +1) i zadaje +(Moc [Vibration] celu x 1.5)% obrażeń",
       "kr_sha256": "7b83e020c0c24c6335d937d75df71ea83a0fb935a8581606788dec62dd6f96f7",
       "en_sha256": "5a70d7e22d1d16ab059aa6c9bfeb1a9ff02b2b9607688edb8ba48d8d26736d60",
       "origin": "ai"
@@ -6757,7 +6757,7 @@
       "origin": "ai"
     },
     "dataList[id=9132].desc": {
-      "pl": "Na koniec tury, jeżeli Liczniki [Charge] są niższe niż 3, zyskuje +3 Liczniki [Charge] na początku następnej tury (wliczając Szczególne Ładowanie).\n\nPrzy 3 lub więcej: zyskuje 1 [AttackDmgUp] na początku następnej tury (wliczając Szczególne Ładowanie).",
+      "pl": "Na koniec tury, jeżeli Liczniki [Charge] są niższe niż 3, zyskuje +3 Liczniki [Charge] na początku następnej tury (wliczając Szczególny Ładunek).\n\nPrzy 3 lub więcej: zyskuje 1 [AttackDmgUp] na początku następnej tury (wliczając Szczególny Ładunek).",
       "kr_sha256": "bfe841f1765e0457f0217f5ee4785b12e7c732f341ade81dff8f2afbd32b1a08",
       "en_sha256": "5f545068be24de485954b9f667300c1225fedfabb4aa7b23a04e36c361115680",
       "origin": "ai"
@@ -6781,7 +6781,7 @@
       "origin": "ai"
     },
     "dataList[id=9133].desc": {
-      "pl": "Na koniec tury odzyskuje HP i Poczytalność równe sumie Liczników [Charge] i Szczególnego Ładowania zużytych przez Umiejętności ataku w tej turze.\n\nPrzy HP ≤ połowy odzyskiwana wartość działa 1.5 razy mocniej.",
+      "pl": "Na koniec tury odzyskuje HP i Poczytalność równe sumie Liczników [Charge] i Szczególnego Ładunku zużytych przez Umiejętności ataku w tej turze.\n\nPrzy HP ≤ połowy odzyskiwana wartość działa 1.5 razy mocniej.",
       "kr_sha256": "a35623db6c36697078847465ee4ae9d073ec6d5d9b3c48154487091dd47fb753",
       "en_sha256": "7dfc8b3fd2993649f01869c03b7275044466244749483f058177387388d10c88",
       "origin": "ai"
@@ -6799,7 +6799,7 @@
       "origin": "ai"
     },
     "dataList[id=9134].desc": {
-      "pl": "[Efekt wyłącznie dla Tożsamości na Przydziałach #1, #2]\n\nNa początku tury objęta efektem Tożsamość zyskuje 2 [ChargeForceField]\n\nJeżeli objęta efektem Tożsamość ma Umiejętności zyskujące lub zużywające Licznik [Charge] lub Szczególne Ładowanie, w stanie [ChargeForceField] jej Umiejętność 1 zyskuje Moc Starcia +1 i zadaje +10% obrażeń.",
+      "pl": "[Efekt wyłącznie dla Tożsamości na Przydziałach #1, #2]\n\nNa początku tury objęta efektem Tożsamość zyskuje 2 [ChargeForceField]\n\nJeżeli objęta efektem Tożsamość ma Umiejętności zyskujące lub zużywające Licznik [Charge] lub Szczególny Ładunek, w stanie [ChargeForceField] jej Umiejętność 1 zyskuje Moc Starcia +1 i zadaje +10% obrażeń.",
       "kr_sha256": "0a05b3195e6810e4c0855bb4b850c1b094176a620e615041a7a177e88d572679",
       "en_sha256": "c1d4efe6555238db0091b722a0e1ec6fe535f79b0fba29cf13cbf89de827581f",
       "origin": "ai"
@@ -6823,7 +6823,7 @@
       "origin": "ai"
     },
     "dataList[id=9135].desc": {
-      "pl": "[Efekt wyłącznie dla Tożsamości na Przydziałach #1, #2]\n\nUruchamia się na początku tury, jeżeli suma Liczników [Charge] i Szczególnego Ładowania (z ustaloną Mocą) wynosi co najmniej 10.\n\nUmiejętność 3 zyskująca lub zużywająca Licznik [Charge] lub Szczególne Ładowanie (z ustaloną Mocą) zyskuje Moc Monety Plus +1.\n- Umiejętności z monetą Minus: zamiast Mocy Monety Plus zyskują Moc Bazową +(4/liczba monet) (min. 1, zaokrąglając w dół)\n\nJeżeli Moc Bazowa tej Umiejętności jest niższa niż 5, zadaje +25% obrażeń; jeżeli wynosi co najmniej 5, dodatkowo zyskuje Moc Monety Plus +1.\n- Umiejętności z monetą Minus: zamiast Mocy Monety Plus zyskują Moc Bazową +(4/liczba monet) (min. 1, zaokrąglając w dół)\n\n※ Szczególne Ładowanie posiadające jednocześnie Moc i Licznik liczone jako Liczniki Ładowania",
+      "pl": "[Efekt wyłącznie dla Tożsamości na Przydziałach #1, #2]\n\nUruchamia się na początku tury, jeżeli suma Liczników [Charge] i Szczególnego Ładunku (z ustaloną Mocą) wynosi co najmniej 10.\n\nUmiejętność 3 zyskująca lub zużywająca Licznik [Charge] lub Szczególny Ładunek (z ustaloną Mocą) zyskuje Moc Monety Plus +1.\n- Umiejętności z monetą Minus: zamiast Mocy Monety Plus zyskują Moc Bazową +(4/liczba monet) (min. 1, zaokrąglając w dół)\n\nJeżeli Moc Bazowa tej Umiejętności jest niższa niż 5, zadaje +25% obrażeń; jeżeli wynosi co najmniej 5, dodatkowo zyskuje Moc Monety Plus +1.\n- Umiejętności z monetą Minus: zamiast Mocy Monety Plus zyskują Moc Bazową +(4/liczba monet) (min. 1, zaokrąglając w dół)\n\n※ Szczególny Ładunek posiadające jednocześnie Moc i Licznik liczone jako Liczniki Ładunku",
       "kr_sha256": "caf524fecb4af79028bd1f1d78ae32ecc1f95b183e162be2afefe06a3b1c6499",
       "en_sha256": "3fc7b1154b05353646ae29db35e44a0894606decc7ecedf7081bd071a9146def",
       "origin": "ai"
@@ -6841,13 +6841,13 @@
       "origin": "ai"
     },
     "dataList[id=9135].simpleDesc[abilityID=9135].simpleDesc": {
-      "pl": "Umiejętność 3 zużywająca Licznik [Charge] lub Szczególne Ładowanie zyskuje Moc Monet/Bazowej",
+      "pl": "Umiejętność 3 zużywająca Licznik [Charge] lub Szczególny Ładunek zyskuje Moc Monet/Bazowej",
       "kr_sha256": "af5e7e78c8ed286fd86ca1d58527f18314d47c94cfe4bd08117b0f374f2f7b01",
       "en_sha256": "e1ada742ff2fc73fefd0ad456021d828aaa7bfb4ae6ba01b32d5b57ac3b79876",
       "origin": "ai"
     },
     "dataList[id=9136].desc": {
-      "pl": "Uruchamia się przy użyciu Umiejętności Przebudzenia E.G.O zyskujących lub zużywających Licznik [Charge] lub Szczególne Ładowanie (z ustaloną Mocą).\n\nZyskuje Moc Końcową równą zużytym (zasoby E.G.O Zazdrości + suma pozostałych zasobów E.G.O/3) i zadaje +50% obrażeń.\n\nUmiejętności E.G.O atrybutu Zazdrości: efekt jest wzmocniony i przed atakiem zyskuje dodatkowe Liczniki [Charge] (ZAYIN 2, każda wyższa ranga +1) i zadaje +(suma posiadanych Liczników [Charge] i Szczególnego Ładowania (z ustaloną Mocą) x 5)% obrażeń (maks. 200%).※ Szczególne Ładowanie posiadające jednocześnie Moc i Licznik liczone jako Liczniki Ładowania",
+      "pl": "Uruchamia się przy użyciu Umiejętności Przebudzenia E.G.O zyskujących lub zużywających Licznik [Charge] lub Szczególny Ładunek (z ustaloną Mocą).\n\nZyskuje Moc Końcową równą zużytym (zasoby E.G.O Zazdrości + suma pozostałych zasobów E.G.O/3) i zadaje +50% obrażeń.\n\nUmiejętności E.G.O atrybutu Zazdrości: efekt jest wzmocniony i przed atakiem zyskuje dodatkowe Liczniki [Charge] (ZAYIN 2, każda wyższa ranga +1) i zadaje +(suma posiadanych Liczników [Charge] i Szczególnego Ładunku (z ustaloną Mocą) x 5)% obrażeń (maks. 200%).※ Szczególny Ładunek posiadające jednocześnie Moc i Licznik liczone jako Liczniki Ładunku",
       "kr_sha256": "bc45596832d284d2be616ec4bb58be01ec718484852ea587d0462c9163595d31",
       "en_sha256": "01a663a2dce4ebc2622c582fc0ef56eb4f0dc046fc128982ea624f65fed480e9",
       "origin": "ai"
@@ -6931,7 +6931,7 @@
       "origin": "ai"
     },
     "dataList[id=9140].desc": {
-      "pl": "Wszyscy sojusznicy z co najmniej 2 Umiejętnościami Cięcia: w pierwszej turze tej walki zyskują Moc Starcia +2, a od drugiej tury zyskują 1 [Agility] i Moc Starcia +2.\n\nTożsamości Stowarzyszenia Shi mają Maks. HP ograniczone do 75% (utrzymywane lub odzyskiwane); w zamian otrzymują 50% mniej obrażeń i 50% mniej leczenia (uruchamia się przy wejściu do walki; z pominięciem leczenia z Darów E.G.O).\n\nTożsamości Stowarzyszenia Shi zyskują na każdym początku tury Wzrost Mocy Cięcia 1 i Wzrost Obrażeń Cięcia 1.",
+      "pl": "Wszyscy sojusznicy z co najmniej 2 Umiejętnościami Cięcia: w pierwszej turze tej walki zyskują Moc Starcia +2, a od drugiej tury zyskują 1 [Agility] i Moc Starcia +2.\n\nTożsamości Stowarzyszenia Shi mają Maks. HP ograniczone do 75% (utrzymywane lub odzyskiwane); w zamian otrzymują 50% mniej obrażeń i 50% mniej leczenia (uruchamia się przy wejściu do walki; z pominięciem leczenia z E.G.O Gift).\n\nTożsamości Stowarzyszenia Shi zyskują na każdym początku tury Wzrost Mocy Cięcia 1 i Wzrost Obrażeń Cięcia 1.",
       "kr_sha256": "210177a05588833394dcf48f3b0fe01f2ade70529b239f1e11c1af6027794b21",
       "en_sha256": "f19ff535dac32449e8ff246a84255dfa4a8669897c8eab7ef5e5abf5f73b0161",
       "origin": "ai"
@@ -7021,7 +7021,7 @@
       "origin": "ai"
     },
     "dataList[id=9144].desc": {
-      "pl": "[Efekt wyłącznie dla Tożsamości na Przydziale #6]\n\nPrzy trafieniu wroga Umiejętnością Kłucia zyskuje 1 [Agility] i 1 [PenetrateDamageUp] na następną turę (1 raz na turę).\n\nPrzy pokonaniu wroga tą Umiejętnością dodatkowo zyskuje 1 [Agility] na następną turę (1 raz na turę).",
+      "pl": "[Efekt wyłącznie dla Tożsamości na Przydziale #6]\n\nPrzy trafieniu wroga Umiejętnością Przebicia zyskuje 1 [Agility] i 1 [PenetrateDamageUp] na następną turę (1 raz na turę).\n\nPrzy pokonaniu wroga tą Umiejętnością dodatkowo zyskuje 1 [Agility] na następną turę (1 raz na turę).",
       "kr_sha256": "ab17af3b416bf6f3ed37a272b4739d2f0145511f52d666595f17645d3c056f0e",
       "en_sha256": "560fe96c457c69455bfd21cc015b99f3daba19e35845bc73c9cfe0ba90a681ca",
       "origin": "ai"
@@ -7039,7 +7039,7 @@
       "origin": "ai"
     },
     "dataList[id=9145].desc": {
-      "pl": "Umiejętności ataku Kłucia zyskują Moc Starcia +1\n\nUmiejętności zużywające [Bullet] zadają +(40/liczba monet)% obrażeń\n\nJeżeli zużyto całą amunicję [Bullet], na początku następnej tury zyskuje 2 [Bullet] (1 raz na walkę na Tożsamość)",
+      "pl": "Umiejętności ataku Przebicia zyskują Moc Starcia +1\n\nUmiejętności zużywające [Bullet] zadają +(40/liczba monet)% obrażeń\n\nJeżeli zużyto całą amunicję [Bullet], na początku następnej tury zyskuje 2 [Bullet] (1 raz na walkę na Tożsamość)",
       "kr_sha256": "ae4a410f27fddf729c08e9f9557484530e67cd3fe13e96d96b8d747dec57e78c",
       "en_sha256": "6d1b3183fc008442dac40d333fb2dae408df8878f91f9feca56cb43223925445",
       "origin": "ai"
@@ -7063,13 +7063,13 @@
       "origin": "ai"
     },
     "dataList[id=9145].simpleDesc[abilityID=9145].simpleDesc": {
-      "pl": "Umiejętności ataku Kłucia zyskują Moc Starcia +1",
+      "pl": "Umiejętności ataku Przebicia zyskują Moc Starcia +1",
       "kr_sha256": "3fec55f7f9c189710c888afdf4b6581af2119fe8a65c3634ab307e604e43e8f0",
       "en_sha256": "21e233175df5d1fff237a23f908f90c5d0c3a185cb6d812255aeac60f1d6a308",
       "origin": "ai"
     },
     "dataList[id=9146].desc": {
-      "pl": "[Efekt wyłącznie dla Tożsamości na Przydziałach #3, #4]\n\nPodczas Starcia Moc Starcia +1; Umiejętności Kłucia zadają +20% obrażeń.\n\nPrzy ataku bez sprzeciwu Umiejętności Kłucia zadają +10% obrażeń.",
+      "pl": "[Efekt wyłącznie dla Tożsamości na Przydziałach #3, #4]\n\nPodczas Starcia Moc Starcia +1; Umiejętności Przebicia zadają +20% obrażeń.\n\nPrzy ataku bez sprzeciwu Umiejętności Przebicia zadają +10% obrażeń.",
       "kr_sha256": "dfa6fc74bb4bb50a44a665c441f80ed2cbdf4d17fbb824c2e8858a863ba90c88",
       "en_sha256": "f252a61ba64224ecc8f2ed2c85c4613653aad6c9e5ab6308d96767fe751b7af7",
       "origin": "ai"
@@ -7081,19 +7081,19 @@
       "origin": "ai"
     },
     "dataList[id=9146].simpleDesc[abilityID=91461].simpleDesc": {
-      "pl": "Przy ataku bez sprzeciwu Umiejętności Kłucia zadają +10% obrażeń.",
+      "pl": "Przy ataku bez sprzeciwu Umiejętności Przebicia zadają +10% obrażeń.",
       "kr_sha256": "f819df47ffee175a0c3e123fa60ad7abd5e5bea749cda97bed8dfbfd492af7aa",
       "en_sha256": "465838fe0be10c0ab86c9939304d3fe440c8f729d09b1ff2233ddc6800e722da",
       "origin": "ai"
     },
     "dataList[id=9146].simpleDesc[abilityID=9146].simpleDesc": {
-      "pl": "Podczas Starcia Moc Starcia +1; Umiejętności Kłucia zadają +20% obrażeń",
+      "pl": "Podczas Starcia Moc Starcia +1; Umiejętności Przebicia zadają +20% obrażeń",
       "kr_sha256": "c467b43d068509485ea0c808c15e43be1c2ba80f859895662c1339a09e50d446",
       "en_sha256": "dba0876b4bb04bb06fbed3e38281c30a57f769f562f6c055553fe29fb4f6bd6a",
       "origin": "ai"
     },
     "dataList[id=9147].desc": {
-      "pl": "[Efekt wyłącznie dla Tożsamości na Przydziałach #1, #2]\n\nUmiejętności ataku Kłucia (z wliczeniem Umiejętności E.G.O) zyskują Moc Bazową +2, Moc Monety Plus +1 i Moc Monety Minus -1.\n\nPrzy wygranej Starciu Umiejętnością ataku Kłucia zadaje +15% obrażeń; przy trafieniu tą Umiejętnością, jeżeli jest szybsza niż główny cel, zadaje +(różnica Szybkości z głównym celem x 2.5, maks. 35)% obrażeń (poza Umiejętnościami E.G.O).",
+      "pl": "[Efekt wyłącznie dla Tożsamości na Przydziałach #1, #2]\n\nUmiejętności ataku Przebicia (z wliczeniem Umiejętności E.G.O) zyskują Moc Bazową +2, Moc Monety Plus +1 i Moc Monety Minus -1.\n\nPrzy wygranej Starciu Umiejętnością ataku Przebicia zadaje +15% obrażeń; przy trafieniu tą Umiejętnością, jeżeli jest szybsza niż główny cel, zadaje +(różnica Szybkości z głównym celem x 2.5, maks. 35)% obrażeń (poza Umiejętnościami E.G.O).",
       "kr_sha256": "43f632d74cd438e88773b617e654ff0039dbceeab11a38ee85e687b41672c672",
       "en_sha256": "1d36dc5daf728d2c116a71141d26e7594fcb0afb262ad97c49453550eda48bc9",
       "origin": "ai"
@@ -7105,13 +7105,13 @@
       "origin": "ai"
     },
     "dataList[id=9147].simpleDesc[abilityID=91471].simpleDesc": {
-      "pl": "Umiejętności ataku Kłucia zadają więcej obrażeń; dodatkowo więcej obrażeń zależnie od różnicy Szybkości",
+      "pl": "Umiejętności ataku Przebicia zadają więcej obrażeń; dodatkowo więcej obrażeń zależnie od różnicy Szybkości",
       "kr_sha256": "301736493a3a038818139c454d3bc37a7770050bc043cc8816a3cf0447828ee2",
       "en_sha256": "2c4858ae64588a7b4431801581aca775f6011989fef77e60de01c74abb934c1f",
       "origin": "ai"
     },
     "dataList[id=9147].simpleDesc[abilityID=9147].simpleDesc": {
-      "pl": "Wzrost Mocy Umiejętności ataku Kłucia",
+      "pl": "Wzrost Mocy Umiejętności ataku Przebicia",
       "kr_sha256": "b8cc1c0673298b27d8d8dea41554e5321e7327873edcdcf10220a78d48412f74",
       "en_sha256": "7329b4437ece4dcf5eda62c1f0f3338121330e9d2602e769cce37e25946fcd31",
       "origin": "ai"
@@ -7273,7 +7273,7 @@
       "origin": "ai"
     },
     "dataList[id=9155].desc": {
-      "pl": "Umiejętności nakładające Moc/Licznik [Combustion] lub Szczególne Podpalenie zyskują Moc Starcia +1.",
+      "pl": "Umiejętności nakładające Moc/Licznik [Combustion] lub Szczególne Oparzenie zyskują Moc Starcia +1.",
       "kr_sha256": "6d2955071a878fa1a3b2e523bbd62837f8515dec1bc3309010d41c522cf22602",
       "en_sha256": "69ed2f102a922e6ff25c575851c26c96c17abd7865a299dd646ce9a4fdef04fc",
       "origin": "ai"
@@ -7291,7 +7291,7 @@
       "origin": "ai"
     },
     "dataList[id=9157].desc": {
-      "pl": "Na początku tury, jeżeli co najmniej 5 Tożsamości ma Umiejętności ataku nakładające Moc [Combustion], Licznik [Combustion] lub Szczególne Podpalenie, Dar ten uruchamia się na całą walkę (poza Umiejętnościami E.G.O; z pominięciem jednostek zapasowych)\n\nUmiejętności nakładające Moc [Combustion], Licznik [Combustion] lub Szczególne Podpalenie: Moc Końcowa +1\n\nPrzy wygranej Starciu Umiejętnościami nakładającymi Moc [Combustion], Licznik [Combustion] lub Szczególne Podpalenie nakłada (pozostałe monety/2+1) Moc [Combustion] na wroga",
+      "pl": "Na początku tury, jeżeli co najmniej 5 Tożsamości ma Umiejętności ataku nakładające Moc [Combustion], Licznik [Combustion] lub Szczególne Oparzenie, Dar ten uruchamia się na całą walkę (poza Umiejętnościami E.G.O; z pominięciem jednostek zapasowych)\n\nUmiejętności nakładające Moc [Combustion], Licznik [Combustion] lub Szczególne Oparzenie: Moc Końcowa +1\n\nPrzy wygranej Starciu Umiejętnościami nakładającymi Moc [Combustion], Licznik [Combustion] lub Szczególne Oparzenie nakłada (pozostałe monety/2+1) Moc [Combustion] na wroga",
       "kr_sha256": "c25873dc86068af1bf95109bb79792332d684a24ad9dfb6035a29caa676c3767",
       "en_sha256": "608ceedb574180e078020b56596525068cf8af0e646d37122d8c343cb3e27a1a",
       "origin": "ai"
@@ -7357,7 +7357,7 @@
       "origin": "ai"
     },
     "dataList[id=9165].desc": {
-      "pl": "Na początku tury, jeżeli co najmniej 5 Tożsamości ma Umiejętności ataku nakładające Moc [Vibration], Licznik [Vibration] lub Szczególny Wstrząs, Dar ten uruchamia się na całą walkę (poza Umiejętnościami E.G.O; z pominięciem jednostek zapasowych)\n\nPo 6. nałożeniu [VibrationExplosion] na cel w tej turze dodaje nowy próg Przełamania przy 0% aktualnego HP celu (1 raz na walkę)\n\nPrzy [Switch_Vibration] lub [FusionVibration] nakłada 1 [Vulnerable] (maks. 1 raz na turę)",
+      "pl": "Na początku tury, jeżeli co najmniej 5 Tożsamości ma Umiejętności ataku nakładające Moc [Vibration], Licznik [Vibration] lub Szczególne Drżenie, Dar ten uruchamia się na całą walkę (poza Umiejętnościami E.G.O; z pominięciem jednostek zapasowych)\n\nPo 6. nałożeniu [VibrationExplosion] na cel w tej turze dodaje nowy próg Przełamania przy 0% aktualnego HP celu (1 raz na walkę)\n\nPrzy [Switch_Vibration] lub [FusionVibration] nakłada 1 [Vulnerable] (maks. 1 raz na turę)",
       "kr_sha256": "3a7117fcde5807d8a40d4b93e1b384f5994efff24a9adbbf3709b29a74a5e1b8",
       "en_sha256": "aff3cc5f46acaceada8fefc14dd9be4ea0c54aad967c2fc20783f18de8e0b750",
       "origin": "ai"
@@ -7393,13 +7393,13 @@
       "origin": "ai"
     },
     "dataList[id=9169].simpleDesc[abilityID=91691].simpleDesc": {
-      "pl": "Nakłada +1 więcej Liczników Rozdarcia",
+      "pl": "Nakłada +1 więcej Liczników Rozerwania",
       "kr_sha256": "f6dc92c2a320e4b7d6829bf97b029a713aa66b9edfda601c52ec03855a41e198",
       "en_sha256": "d8bcb4dc6333e47907ea41c5edaddfbed66457d1af78dedeeb319d65ae4c4978",
       "origin": "ai"
     },
     "dataList[id=9169].simpleDesc[abilityID=9169].simpleDesc": {
-      "pl": "Zużywa Moc Rozdarcia zamiast Liczników Rozdarcia",
+      "pl": "Zużywa Moc Rozerwania zamiast Liczników Rozerwania",
       "kr_sha256": "4ec80e8a1a1aa3ac2bcd1a311bc3b737f6fbc534c7c2127649b3294beb4c5168",
       "en_sha256": "301609ba5445c0868973587d494018a9160c56169ca56beaca9b9442dfc04ea4",
       "origin": "ai"
@@ -7471,7 +7471,7 @@
       "origin": "ai"
     },
     "dataList[id=9182].desc": {
-      "pl": "Na początku tury, jeżeli co najmniej 5 Tożsamości ma Umiejętności ataku zyskujące Licznik [Charge] lub Szczególne Ładowanie, Dar ten uruchamia się na całą walkę (poza Umiejętnościami E.G.O; z pominięciem jednostek zapasowych)\n\nNa początku tury sojusznicy zyskują (Liczniki [Charge]/10) [AttackDmgUp] (maks. 2, w górę; wliczając Szczególne Ładowanie)\n\nNa koniec tury, jeżeli jednostka nie ma [ChargeForceField], zyskuje 1 [ChargeForceField].\n\nZa każde zużycie 20 Liczników [Charge] Tożsamość zyskuje 1 Moc [Charge] (2 razy na walkę na Tożsamość; Szczególne Ładowanie się nie liczy)",
+      "pl": "Na początku tury, jeżeli co najmniej 5 Tożsamości ma Umiejętności ataku zyskujące Licznik [Charge] lub Szczególny Ładunek, Dar ten uruchamia się na całą walkę (poza Umiejętnościami E.G.O; z pominięciem jednostek zapasowych)\n\nNa początku tury sojusznicy zyskują (Liczniki [Charge]/10) [AttackDmgUp] (maks. 2, w górę; wliczając Szczególny Ładunek)\n\nNa koniec tury, jeżeli jednostka nie ma [ChargeForceField], zyskuje 1 [ChargeForceField].\n\nZa każde zużycie 20 Liczników [Charge] Tożsamość zyskuje 1 Moc [Charge] (2 razy na walkę na Tożsamość; Szczególny Ładunek się nie liczy)",
       "kr_sha256": "db67662735d74041ac612113cee72e169c53f3a200c70d59f0fbc4390dc8f4c8",
       "en_sha256": "754d2d9de11f989b509c29ce9d6f2ae40263b0d3e76c519ee7095cfbe78025bd",
       "origin": "ai"
@@ -7549,7 +7549,7 @@
       "origin": "ai"
     },
     "dataList[id=9189].desc": {
-      "pl": "Koszt ulepszania Darów E.G.O w Sklepie -30%",
+      "pl": "Koszt ulepszania E.G.O Gift w Sklepie -30%",
       "kr_sha256": "b3b90c3e247d73d5a63eb8ee86c20b4b60b093c964228af2694425638602239d",
       "en_sha256": "111fa0a76ec999ef72342b56893341905cdacae8bb47b30c4ea7dea303bec55a",
       "origin": "ai"
@@ -7573,7 +7573,7 @@
       "origin": "ai"
     },
     "dataList[id=9191].desc": {
-      "pl": "Koszt kupowania Darów E.G.O w Sklepie -30%",
+      "pl": "Koszt kupowania E.G.O Gift w Sklepie -30%",
       "kr_sha256": "20ef7552658d4d685efb239a0aa596c838b86fb7657b503e7d658bf8190749e3",
       "en_sha256": "b75c4963aaaa4c6673f75787952e85ef4d31012b6f9f2548c89f2ca3b788eff1",
       "origin": "ai"
@@ -7627,7 +7627,7 @@
       "origin": "ai"
     },
     "dataList[id=9194].desc": {
-      "pl": "Przy wygranej Starciu Umiejętnością podstawową ataku Cięcia nakłada 2 Spadek Poziomu Obrony na wroga na następną turę (1 raz na turę na Tożsamość; nie nakłada się na tego samego wroga).\n- Tożsamości Stowarzyszenia Seven: efekt stosuje się również przy Umiejętnościach podstawowych ataku Kłucia i Uderzenia\n\nNa początku walki Tożsamości Stowarzyszenia Seven zyskują Wzrost Mocy Starcia w wysokości (liczba innych Tożsamości Stowarzyszenia Seven/2) (w dół; maks. 2).",
+      "pl": "Przy wygranej Starciu Umiejętnością podstawową ataku Cięcia nakłada 2 Spadek Poziomu Obrony na wroga na następną turę (1 raz na turę na Tożsamość; nie nakłada się na tego samego wroga).\n- Tożsamości Stowarzyszenia Seven: efekt stosuje się również przy Umiejętnościach podstawowych ataku Przebicia i Uderzenia\n\nNa początku walki Tożsamości Stowarzyszenia Seven zyskują Wzrost Mocy Starcia w wysokości (liczba innych Tożsamości Stowarzyszenia Seven/2) (w dół; maks. 2).",
       "kr_sha256": "e2969863bc3791c940d7abf541596bb187f2f09d55c0041095238755a7ec464d",
       "en_sha256": "865148857fb4453acdc5fbe8fd2d6f4979e67bd7e758395455120a8a94c384db",
       "origin": "ai"
@@ -7705,7 +7705,7 @@
       "origin": "ai"
     },
     "dataList[id=9197].desc": {
-      "pl": "[Efekt wyłącznie dla Tożsamości na Przydziale #3]\n\nUmiejętności Kłucia zyskują Poziom Ataku +(liczba Umiejętności podstawowych ataku Kłucia) (identyczne Umiejętności liczone jako jedna; maks. 3).\n\nPrzy [Agility] co najmniej 3 przy atakowaniu wroga zadaje +(10+wartość [Agility] x 3)% więcej obrażeń Kłucia (maks. 25%).",
+      "pl": "[Efekt wyłącznie dla Tożsamości na Przydziale #3]\n\nUmiejętności Przebicia zyskują Poziom Ataku +(liczba Umiejętności podstawowych ataku Przebicia) (identyczne Umiejętności liczone jako jedna; maks. 3).\n\nPrzy [Agility] co najmniej 3 przy atakowaniu wroga zadaje +(10+wartość [Agility] x 3)% więcej obrażeń Przebicia (maks. 25%).",
       "kr_sha256": "dd56143aee88558ec13755f240c237734c4aff194c9632cf6bfb628fa93d2379",
       "en_sha256": "447be6156ccd0110845f17c8904ad845aa7f8f33a603013b58af5676609f504b",
       "origin": "ai"
@@ -7717,19 +7717,19 @@
       "origin": "ai"
     },
     "dataList[id=9197].simpleDesc[abilityID=91971].simpleDesc": {
-      "pl": "Przy Pośpiechu co najmniej 3 zadaje +(10+wartość Pośpiechu x 3)% więcej obrażeń Kłucia (maks. 25%)",
+      "pl": "Przy Pośpiechu co najmniej 3 zadaje +(10+wartość Pośpiechu x 3)% więcej obrażeń Przebicia (maks. 25%)",
       "kr_sha256": "98ee00e9029949a56e8e23e744bfcdb9da359afccdb1036785cb766a8f32884c",
       "en_sha256": "fccdd69ebc2712c011f3a3c62d29743f1181b45370b22f0fde3d555a8e6de324",
       "origin": "ai"
     },
     "dataList[id=9197].simpleDesc[abilityID=9197].simpleDesc": {
-      "pl": "Umiejętności Kłucia: Poziom Ataku +(liczba Umiejętności podstawowych ataku Kłucia) (identyczne jako jedna; maks. 3).",
+      "pl": "Umiejętności Przebicia: Poziom Ataku +(liczba Umiejętności podstawowych ataku Przebicia) (identyczne jako jedna; maks. 3).",
       "kr_sha256": "c58e11a61bb3eb49d40c217f8bcb48c19195ef5fe7bcb00d6d559dd2ee8aa033",
       "en_sha256": "a0605501e0c3e8947e6eef7626beafd293d64904ff3a1bd3c0919e13a5ca8bef",
       "origin": "ai"
     },
     "dataList[id=9198].desc": {
-      "pl": "Przy trafieniu po wygranej Starciu Umiejętnością podstawową ataku Kłucia nakłada 1 Spętanie na wroga na następną turę (1 raz na turę na Tożsamość; nie nakłada się na tego samego wroga).\n- Tożsamości Stowarzyszenia Cinq: dodatkowo zyskują 1 Pośpiech na następną turę (1 raz na turę na Tożsamość)\n\nTożsamości Stowarzyszenia Cinq zyskują 2 Moc Oddechu przy wygranej Starciu i trafieniu Umiejętnością podstawową ataku wroga (w przypadku Anomalii — Partii) posiadającego ich Wyzwanie na Pojedynek, Punkt Witalny lub Skupiony atak (1 raz na turę na Tożsamość).",
+      "pl": "Przy trafieniu po wygranej Starciu Umiejętnością podstawową ataku Przebicia nakłada 1 Spętanie na wroga na następną turę (1 raz na turę na Tożsamość; nie nakłada się na tego samego wroga).\n- Tożsamości Stowarzyszenia Cinq: dodatkowo zyskują 1 Pośpiech na następną turę (1 raz na turę na Tożsamość)\n\nTożsamości Stowarzyszenia Cinq zyskują 2 Moc Oddechu przy wygranej Starciu i trafieniu Umiejętnością podstawową ataku wroga (w przypadku Anomalii — Partii) posiadającego ich Wyzwanie na Pojedynek, Punkt Witalny lub Skupiony atak (1 raz na turę na Tożsamość).",
       "kr_sha256": "58d31df9d761cc51921fb8debc70807e6f2b696c9939a0bc592149b10ba847c0",
       "en_sha256": "4b6f20028b70b762ce783ab0175ed54f7bf9495c134f05a2fe4d0a7c86fbc4af",
       "origin": "ai"
@@ -7753,7 +7753,7 @@
       "origin": "ai"
     },
     "dataList[id=9199].desc": {
-      "pl": "Umiejętność 2 typu Kłucia zyskuje Poziom Ataku +2; przy 2 monetach lub mniej efekt jest wzmocniony: Poziom Ataku +2 i Moc Starcia +(2/liczba monet).\n- Tożsamości Sojuszu Wyzwolenia Technologii: efekt zmienia się i stosuje do wszystkich podstawowych Umiejętności ataku typu Kłucia\n\nNa początku tury Tożsamości Sojuszu Wyzwolenia Technologii zyskują [AttackUp] w liczbie równej liczbie posiadanych ujemnych efektów (maks. 3).",
+      "pl": "Umiejętność 2 typu Przebicia zyskuje Poziom Ataku +2; przy 2 monetach lub mniej efekt jest wzmocniony: Poziom Ataku +2 i Moc Starcia +(2/liczba monet).\n- Tożsamości Sojuszu Wyzwolenia Technologii: efekt zmienia się i stosuje do wszystkich podstawowych Umiejętności ataku typu Przebicia\n\nNa początku tury Tożsamości Sojuszu Wyzwolenia Technologii zyskują [AttackUp] w liczbie równej liczbie posiadanych ujemnych efektów (maks. 3).",
       "kr_sha256": "aea1cdf22184a1b2912f1003f7b2b6187a1f57afa637dfcc6720d77da6a1d855",
       "en_sha256": "43d2c1a39b1363cd57196a494deed3d48f2bba23c62f803f4dee8759a5d76800",
       "origin": "ai"
@@ -7777,7 +7777,7 @@
       "origin": "ai"
     },
     "dataList[id=9200].desc": {
-      "pl": "Moc Starcia podstawowych Umiejętności ataku Kłucia +2. Na początku walki zyskuje [AttackUp] w liczbie równej liczbie Tożsamości używających podstawowych Umiejętności ataku Kłucia w tej turze (maks. 3).\n\nSojusznicy, których wszystkie podstawowe Umiejętności ataku są typu Kłucia, zyskują na początku tury 2 [PenetrateDamageUp] (z pominięciem Umiejętności wzmocnionych lub wymagających specjalnych warunków).\n\nMoc Umiejętności Uniku +2. Za każde 2 udane Uniki sojuszniczej Tożsamości w tej turze zyskuje ona 1 [AttackDmgUp] na następną turę (maks. 3).\n\nTożsamości Stowarzyszenia Cinq zyskują na początku tury 1 [PenetrateResultUp] i 2 [PenetrateDamageUp]. Przy trafieniu podstawową Umiejętnością wroga posiadającego Wyzwanie na Pojedynek, Punkt Witalny lub Skupiony atak nałożone przez tę Tożsamość, jeżeli zadano obrażenia, zyskuje ona 2 [PenetrateDamageUp] i 1 [Agility] na następną turę (1 raz na turę na Tożsamość).",
+      "pl": "Moc Starcia podstawowych Umiejętności ataku Przebicia +2. Na początku walki zyskuje [AttackUp] w liczbie równej liczbie Tożsamości używających podstawowych Umiejętności ataku Przebicia w tej turze (maks. 3).\n\nSojusznicy, których wszystkie podstawowe Umiejętności ataku są typu Przebicia, zyskują na początku tury 2 [PenetrateDamageUp] (z pominięciem Umiejętności wzmocnionych lub wymagających specjalnych warunków).\n\nMoc Umiejętności Uniku +2. Za każde 2 udane Uniki sojuszniczej Tożsamości w tej turze zyskuje ona 1 [AttackDmgUp] na następną turę (maks. 3).\n\nTożsamości Stowarzyszenia Cinq zyskują na początku tury 1 [PenetrateResultUp] i 2 [PenetrateDamageUp]. Przy trafieniu podstawową Umiejętnością wroga posiadającego Wyzwanie na Pojedynek, Punkt Witalny lub Skupiony atak nałożone przez tę Tożsamość, jeżeli zadano obrażenia, zyskuje ona 2 [PenetrateDamageUp] i 1 [Agility] na następną turę (1 raz na turę na Tożsamość).",
       "kr_sha256": "06a1f60043047f52ab01b763253a8a4892bfd3c0758dc3f899ad3238d51a1c90",
       "en_sha256": "b52559ea956088e8106af1850508b2b079c1828a1858b7882b7688ab35ffe9ac",
       "origin": "ai"
@@ -7795,13 +7795,13 @@
       "origin": "ai"
     },
     "dataList[id=9200].simpleDesc[abilityID=92002].simpleDesc": {
-      "pl": "Wzrost Mocy Umiejętności Uniku. Za każde 3 udane Uniki Wzrost Obrażeń Kłucia",
+      "pl": "Wzrost Mocy Umiejętności Uniku. Za każde 3 udane Uniki Wzrost Obrażeń Przebicia",
       "kr_sha256": "6c5319851897e8c0001272b4e1cab085ae0b7feab9b1b26e6e004a5dc1898709",
       "en_sha256": "8a6ff201f73586757726559159a7b0e7324641893a52053db980311e8bada8e9",
       "origin": "ai"
     },
     "dataList[id=9200].simpleDesc[abilityID=92003].simpleDesc": {
-      "pl": "Wzrost Mocy Kłucia i Wzrost Obrażeń Kłucia",
+      "pl": "Wzrost Mocy Przebicia i Wzrost Obrażeń Przebicia",
       "kr_sha256": "5d0e600efceba8b94990fd97c4db1a1fb30cb4dedf020ad0af00b0e455d45d0e",
       "en_sha256": "a4c4587ae709465e9d79dd187b01183b47f4a938d224574accde5d49ad47c655",
       "origin": "ai"
@@ -7837,7 +7837,7 @@
       "origin": "ai"
     },
     "dataList[id=9202].desc": {
-      "pl": "Przy wygranej Starciu podstawową Umiejętnością ataku Uderzenia nakłada na cel 2 Spadku Poziomu Obrony na następną turę (1 raz na turę na Tożsamość; nie kumuluje się na tym samym wrogu).\n- Tożsamości Stowarzyszenia Dieci: efekt stosuje się również do podstawowych Umiejętności ataku Cięcia i Kłucia oraz nakłada dodatkowo 1 Spadek Poziomu Obrony\n\nJeżeli Tożsamość Stowarzyszenia Dieci odrzuciła własną Umiejętność Umiejętnością Odrzucenia, na początku następnej tury zyskuje Wzrost Poziomu Ataku równy Rangi odrzuconej Umiejętności (liczone wg najwyższej rangi; maks. 3).",
+      "pl": "Przy wygranej Starciu podstawową Umiejętnością ataku Uderzenia nakłada na cel 2 Spadku Poziomu Obrony na następną turę (1 raz na turę na Tożsamość; nie kumuluje się na tym samym wrogu).\n- Tożsamości Stowarzyszenia Dieci: efekt stosuje się również do podstawowych Umiejętności ataku Cięcia i Przebicia oraz nakłada dodatkowo 1 Spadek Poziomu Obrony\n\nJeżeli Tożsamość Stowarzyszenia Dieci odrzuciła własną Umiejętność Umiejętnością Odrzucenia, na początku następnej tury zyskuje Wzrost Poziomu Ataku równy Rangi odrzuconej Umiejętności (liczone wg najwyższej rangi; maks. 3).",
       "kr_sha256": "261895539a61ee45bed288675b9c8bc7232361f08340ba5728f8d647d4b2922e",
       "en_sha256": "863b33880f2210395a65dfcec0cc5fe36abc9aada7a1b166c80f8afdfd70ccdc",
       "origin": "ai"
@@ -7921,7 +7921,7 @@
       "origin": "ai"
     },
     "dataList[id=9991].desc": {
-      "pl": "Liczy się jako Dar E.G.O 1. stopnia; można ją sprzedać w Sklepie lub użyć jako składnika Fuzji.",
+      "pl": "Liczy się jako E.G.O Gift 1. stopnia; można ją sprzedać w Sklepie lub użyć jako składnika Fuzji.",
       "kr_sha256": "e982aa9b14ad97b79866371848f95a7b9e8169c5e27e69743965a2b6f3f39e6f",
       "en_sha256": "0dd540ff788d88f2f563f5d1e57c909de75aedddd6b6e5b81ae4be24543d37b0",
       "origin": "ai"
@@ -7933,7 +7933,7 @@
       "origin": "ai"
     },
     "dataList[id=9992].desc": {
-      "pl": "Liczy się jako Dar E.G.O 2. stopnia; można ją sprzedać w Sklepie lub użyć jako składników Fuzji.",
+      "pl": "Liczy się jako E.G.O Gift 2. stopnia; można ją sprzedać w Sklepie lub użyć jako składników Fuzji.",
       "kr_sha256": "09b76b4a959bf28b36244d87e3e4b4d68e122484dda468537965c8f838954bf2",
       "en_sha256": "044eed8d0fe2731ad4d067b4ed8e73e546a5940bc5b0b823ca0f705833d9a4f5",
       "origin": "ai"
@@ -7945,7 +7945,7 @@
       "origin": "ai"
     },
     "dataList[id=9993].desc": {
-      "pl": "Liczy się jako Dar E.G.O 3. stopnia; można ją sprzedać w Sklepie lub użyć jako składników Fuzji.",
+      "pl": "Liczy się jako E.G.O Gift 3. stopnia; można ją sprzedać w Sklepie lub użyć jako składników Fuzji.",
       "kr_sha256": "49c26e34299f5e383a20f48eb23b63d47dd74a43426950c905fae7f0ccd6390f",
       "en_sha256": "aa23b4f70e1b2f8384e6395eb866487ff8c8036f75601bf4789df7de0b4d572b",
       "origin": "ai"
@@ -7957,7 +7957,7 @@
       "origin": "ai"
     },
     "dataList[id=9994].desc": {
-      "pl": "Liczy się jako Dar E.G.O 4. stopnia; można ją sprzedać w Sklepie lub użyć jako składników Fuzji.",
+      "pl": "Liczy się jako E.G.O Gift 4. stopnia; można ją sprzedać w Sklepie lub użyć jako składników Fuzji.",
       "kr_sha256": "f912572f02f334087245e0ac6378491ca7f745f85162f7af27e6818e39456b91",
       "en_sha256": "0e04412f3d05adb5e8a0491602b0401060b5c67d039e08ca277bd7f5725ecc76",
       "origin": "ai"
@@ -7969,7 +7969,7 @@
       "origin": "ai"
     },
     "dataList[id=9995].desc": {
-      "pl": "Liczy się jako Dar E.G.O 5. stopnia; można ją sprzedać w Sklepie lub użyć jako składników Fuzji.",
+      "pl": "Liczy się jako E.G.O Gift 5. stopnia; można ją sprzedać w Sklepie lub użyć jako składników Fuzji.",
       "kr_sha256": "5c7f266e85633e601caf85c17fe8ebcb5aa311f85fac22a801544847fc8d907a",
       "en_sha256": "4aa9fd55115e4da0c639236688383d0a2c27a6792bb746a67b0f9988bf30abdc",
       "origin": "ai"

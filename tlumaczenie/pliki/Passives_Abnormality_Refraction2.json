@@ -45,7 +45,7 @@
       "en_sha256": "fa66c1c527512667fc1257ed448c1c1f2587464232da7a0d49bddb1155b86ec4"
     },
     "dataList[id=853905].desc": {
-      "pl": "<sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\">Rozdarcie</link></u></color> i <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Zatonięcie</link></u></color> kumuluje Siłę do maks. 30.\n<sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\">Rozdarcie</link></u></color> i <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Zatonięcie</link></u></color> kumuluje Licznik do maks. 5.",
+      "pl": "<sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\">Rozerwanie</link></u></color> i <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Zatonięcie</link></u></color> kumuluje Siłę do maks. 30.\n<sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\">Rozerwanie</link></u></color> i <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Zatonięcie</link></u></color> kumuluje Licznik do maks. 5.",
       "kr_sha256": "df455a4c0ec33faf50b9be9dd0a11bd6a59524f9be18b3a3353a02bb7b41c80e",
       "en_sha256": "0b1c427f268aeb7fcd282710a0cd674b7fda2a7b24c45269c5fbe38c8caf2d13",
       "origin": "ai"
@@ -100,7 +100,7 @@
       "en_sha256": "c65ace31b45dd5f726a480da17ad2bdb012d5aa2cd4abb13c3a71bf96c8a738c"
     },
     "dataList[id=854103].desc": {
-      "pl": "<sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Krwawienie</link></u></color> i <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\">Wstrząs</link></u></color> kumuluje Siłę do maks. 30.\n<sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Krwawienie</link></u></color> i <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\">Wstrząs</link></u></color> kumuluje Licznik do maks. 5.",
+      "pl": "<sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Krwawienie</link></u></color> i <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\">Drżenie</link></u></color> kumuluje Siłę do maks. 30.\n<sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Krwawienie</link></u></color> i <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\">Drżenie</link></u></color> kumuluje Licznik do maks. 5.",
       "kr_sha256": "14d096d88b47eb684354c02aadb909238f36853532b11e6879dcd4847797b7de",
       "en_sha256": "45068235f635f1f7a7c4ce93921672d668436859293d03e41320092b1862c384",
       "origin": "ai"
@@ -111,7 +111,7 @@
       "en_sha256": "f7ceb9224629e0c0577bb5428a0902c84fba08f08ed637e6b4850a86d3876dbd"
     },
     "dataList[id=854104].desc": {
-      "pl": "przy trafieniu: jeżeli cel ma Ładowanie, zmniejsza Licznik Ładowania celu o 1 i zyskuje 1 Samoładowania (3 razy na turę)",
+      "pl": "przy trafieniu: jeżeli cel ma Ładunek, zmniejsza Licznik Ładunku celu o 1 i zyskuje 1 Samoładowania (3 razy na turę)",
       "kr_sha256": "c5371ced87c49eee5f43978d31e835abff9eddb5163c1746f59536778064ed3c",
       "en_sha256": "0319d3008057893aeb143225e347e141f5d6d0b26b183ebbeb803c000bddbd05",
       "origin": "ai"
@@ -155,7 +155,7 @@
       "en_sha256": "720509af750cc4a2b36b7687af0a4c50b745e9a69898f7cfbdbe9304089d6343"
     },
     "dataList[id=854203].desc": {
-      "pl": "<sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Krwawienie</link></u></color> i <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\">Wstrząs</link></u></color> kumuluje Siłę do maks. 30.\n<sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Krwawienie</link></u></color> i <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\">Wstrząs</link></u></color> kumuluje Licznik do maks. 5.",
+      "pl": "<sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Krwawienie</link></u></color> i <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\">Drżenie</link></u></color> kumuluje Siłę do maks. 30.\n<sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Krwawienie</link></u></color> i <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\">Drżenie</link></u></color> kumuluje Licznik do maks. 5.",
       "kr_sha256": "14d096d88b47eb684354c02aadb909238f36853532b11e6879dcd4847797b7de",
       "en_sha256": "45068235f635f1f7a7c4ce93921672d668436859293d03e41320092b1862c384",
       "origin": "ai"
@@ -166,7 +166,7 @@
       "en_sha256": "f7ceb9224629e0c0577bb5428a0902c84fba08f08ed637e6b4850a86d3876dbd"
     },
     "dataList[id=854204].desc": {
-      "pl": "przy zyskiwaniu <sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\">Rozdarcia</link></u></color>, zyskuje 1 dodatkowo Siły i Licznika (nie dotyczy buffów powiązanych z Cycle[TabExplain])",
+      "pl": "przy zyskiwaniu <sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\">Rozerwania</link></u></color>, zyskuje 1 dodatkowo Siły i Licznika (nie dotyczy buffów powiązanych z Cycle[TabExplain])",
       "kr_sha256": "e924ffcc395e0b234c47a9534ec2a71caf2cdae3c2ef5786a77a78534068e84c",
       "en_sha256": "db8c6254293fa2d5bce9836105202108064d34f298e70fdc8e3e585d4fbfb03e",
       "origin": "ai"
@@ -210,7 +210,7 @@
       "en_sha256": "04e58a16f82023b390ed1169e528b207db99de4557a42e44a05a8b83d23af847"
     },
     "dataList[id=854403].desc": {
-      "pl": "na koniec tury, jeżeli ta jednostka ma <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\">Podpalenie</link></u></color>, nakłada tyle samo <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\">Podpalenia</link></u></color> wszystkim jednostkom z <sprite name=\"WrappedCurseTagRe\"><color=#a16a3b><u><link=\"WrappedCurseTagRe\">Splątanym Talizmanem Przekleństwa</link></u></color> w następnej turze",
+      "pl": "na koniec tury, jeżeli ta jednostka ma <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\">Oparzenie</link></u></color>, nakłada tyle samo <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\">Oparzenia</link></u></color> wszystkim jednostkom z <sprite name=\"WrappedCurseTagRe\"><color=#a16a3b><u><link=\"WrappedCurseTagRe\">Splątanym Talizmanem Przekleństwa</link></u></color> w następnej turze",
       "kr_sha256": "57400e0bcd544bb97a49f0178ce673fb5bd048e54f17c519ef54277f841ce680",
       "en_sha256": "dead90650734a98d2bb21adaa5ec5db76266413b98f2a1fc11ee785ab1c71cc8",
       "origin": "ai"
@@ -243,7 +243,7 @@
       "en_sha256": "37a0b8771236f4e3b1172c37c7831e58305bb2f4caee25feca45a9b96ad15caf"
     },
     "dataList[id=854503].desc": {
-      "pl": "<sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Krwawienie</link></u></color> i <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\">Wstrząs</link></u></color> kumuluje Siłę do maks. 30.\n<sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Krwawienie</link></u></color> i <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\">Wstrząs</link></u></color> kumuluje Licznik do maks. 5.",
+      "pl": "<sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Krwawienie</link></u></color> i <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\">Drżenie</link></u></color> kumuluje Siłę do maks. 30.\n<sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Krwawienie</link></u></color> i <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\">Drżenie</link></u></color> kumuluje Licznik do maks. 5.",
       "kr_sha256": "14d096d88b47eb684354c02aadb909238f36853532b11e6879dcd4847797b7de",
       "en_sha256": "45068235f635f1f7a7c4ce93921672d668436859293d03e41320092b1862c384",
       "origin": "ai"
@@ -254,7 +254,7 @@
       "en_sha256": "f7ceb9224629e0c0577bb5428a0902c84fba08f08ed637e6b4850a86d3876dbd"
     },
     "dataList[id=854504].desc": {
-      "pl": "przy zyskiwaniu <sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\">Rozdarcia</link></u></color>, zyskuje 1 dodatkowo Siły i Licznika (nie dotyczy buffów powiązanych z Cycle[TabExplain])",
+      "pl": "przy zyskiwaniu <sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\">Rozerwania</link></u></color>, zyskuje 1 dodatkowo Siły i Licznika (nie dotyczy buffów powiązanych z Cycle[TabExplain])",
       "kr_sha256": "e924ffcc395e0b234c47a9534ec2a71caf2cdae3c2ef5786a77a78534068e84c",
       "en_sha256": "db8c6254293fa2d5bce9836105202108064d34f298e70fdc8e3e585d4fbfb03e",
       "origin": "ai"
@@ -298,7 +298,7 @@
       "en_sha256": "720509af750cc4a2b36b7687af0a4c50b745e9a69898f7cfbdbe9304089d6343"
     },
     "dataList[id=854703].desc": {
-      "pl": "<sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Krwawienie</link></u></color> i <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\">Wstrząs</link></u></color> kumuluje Siłę do maks. 30.\n<sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Krwawienie</link></u></color> i <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\">Wstrząs</link></u></color> kumuluje Licznik do maks. 5.",
+      "pl": "<sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Krwawienie</link></u></color> i <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\">Drżenie</link></u></color> kumuluje Siłę do maks. 30.\n<sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Krwawienie</link></u></color> i <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\">Drżenie</link></u></color> kumuluje Licznik do maks. 5.",
       "kr_sha256": "14d096d88b47eb684354c02aadb909238f36853532b11e6879dcd4847797b7de",
       "en_sha256": "45068235f635f1f7a7c4ce93921672d668436859293d03e41320092b1862c384",
       "origin": "ai"
@@ -309,7 +309,7 @@
       "en_sha256": "f7ceb9224629e0c0577bb5428a0902c84fba08f08ed637e6b4850a86d3876dbd"
     },
     "dataList[id=854704].desc": {
-      "pl": "przy zyskiwaniu <sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\">Rozdarcia</link></u></color>, zyskuje 1 dodatkowo Siły i Licznika (nie dotyczy buffów powiązanych z Cycle[TabExplain])",
+      "pl": "przy zyskiwaniu <sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\">Rozerwania</link></u></color>, zyskuje 1 dodatkowo Siły i Licznika (nie dotyczy buffów powiązanych z Cycle[TabExplain])",
       "kr_sha256": "e924ffcc395e0b234c47a9534ec2a71caf2cdae3c2ef5786a77a78534068e84c",
       "en_sha256": "db8c6254293fa2d5bce9836105202108064d34f298e70fdc8e3e585d4fbfb03e",
       "origin": "ai"
@@ -386,7 +386,7 @@
       "en_sha256": "55e3a7e57862951c0df008d71c6d4014dc344f253547aad0e3260a3510d98cc3"
     },
     "dataList[id=854906].desc": {
-      "pl": "<sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\">Rozdarcie</link></u></color> i <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Zatonięcie</link></u></color> kumuluje Siłę do maks. 30.\n<sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\">Rozdarcie</link></u></color> i <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Zatonięcie</link></u></color> kumuluje Licznik do maks. 5.",
+      "pl": "<sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\">Rozerwanie</link></u></color> i <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Zatonięcie</link></u></color> kumuluje Siłę do maks. 30.\n<sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\">Rozerwanie</link></u></color> i <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Zatonięcie</link></u></color> kumuluje Licznik do maks. 5.",
       "kr_sha256": "df455a4c0ec33faf50b9be9dd0a11bd6a59524f9be18b3a3353a02bb7b41c80e",
       "en_sha256": "0b1c427f268aeb7fcd282710a0cd674b7fda2a7b24c45269c5fbe38c8caf2d13",
       "origin": "ai"
@@ -419,7 +419,7 @@
       "en_sha256": "f38d7e02d1486d2602c739fd6280e00ee48e456aef2a56058341dbfd3182b8bf"
     },
     "dataList[id=855002].desc": {
-      "pl": "gdy wszystkie 'Dimensional Rifts' zostaną zniszczone w tej samej turze, w której powstały, dobrowolnie wychodzi z 'Dimensional Rift' w następnej turze.\npóźniej traci 5 Liczników Ładowania i podnosi Próg Przełamania o 30 na wszystkich Częściach.",
+      "pl": "gdy wszystkie 'Dimensional Rifts' zostaną zniszczone w tej samej turze, w której powstały, dobrowolnie wychodzi z 'Dimensional Rift' w następnej turze.\npóźniej traci 5 Liczników Ładunku i podnosi Próg Przełamania o 30 na wszystkich Częściach.",
       "kr_sha256": "bfaaccc6471e7956238537a20144a948c605250aa344343be74fec7a2d8433e3",
       "en_sha256": "e63d0ea52416af891b6a6b0c7b987feb6a33bbd0a3a073b1c163005219286811",
       "origin": "ai"
@@ -430,7 +430,7 @@
       "en_sha256": "c2d6322eade19675e1fc01d29cf554df9a74843881b7bf67dded8753df82a292"
     },
     "dataList[id=855003].desc": {
-      "pl": "gdy Część-Ostrze zostaje zniszczona, traci 5 Liczników Ładowania,\na na koniec następnej tury odnawia Część-Ostrze, zużywając 2 Liczniki Ładowania.\ngdy Część-Ostrze jest zniszczona, co turę na początku tury zyskuje 2 Spadek Poziomu Ataku.",
+      "pl": "gdy Część-Ostrze zostaje zniszczona, traci 5 Liczników Ładunku,\na na koniec następnej tury odnawia Część-Ostrze, zużywając 2 Liczniki Ładunku.\ngdy Część-Ostrze jest zniszczona, co turę na początku tury zyskuje 2 Spadek Poziomu Ataku.",
       "kr_sha256": "12dd5ec43dc9be50dcf950f2724ba546f3067ef6a55bd3da328ed83a15299829",
       "en_sha256": "748c00b2de20c865e14ff9f5351e87a3b88f229fe109418dbcc0e034b10327f0",
       "origin": "ai"
@@ -441,7 +441,7 @@
       "en_sha256": "11c86b14fec53c1a92d625f8496d8e24310696782be3d8c435c27b9fdb0cb22e"
     },
     "dataList[id=855004].desc": {
-      "pl": "<sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\">Podpalenie</link></u></color> i <sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\">Rozdarcie</link></u></color> kumuluje Siłę do maks. 30.\n<sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\">Podpalenie</link></u></color> i <sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\">Rozdarcie</link></u></color> kumuluje Licznik do maks. 5.",
+      "pl": "<sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\">Oparzenie</link></u></color> i <sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\">Rozerwanie</link></u></color> kumuluje Siłę do maks. 30.\n<sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\">Oparzenie</link></u></color> i <sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\">Rozerwanie</link></u></color> kumuluje Licznik do maks. 5.",
       "kr_sha256": "a1f71873bca501a7c1a17dfa24edef677e88a92c962de0eec05811ddd10fb42d",
       "en_sha256": "b6cb2292bbedc61338308d4396d85afdeea82c392c3db18f954d1708847080dd",
       "origin": "ai"
@@ -452,7 +452,7 @@
       "en_sha256": "e0e755fecb430db742a5ab2245b176982604558dd53bb72bb7fd27d11d96bf1a"
     },
     "dataList[id=855005].desc": {
-      "pl": "przy zyskiwaniu <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\">Wstrząsu</link></u></color>, zyskuje 1 dodatkowo Siły i Licznika (nie dotyczy buffów powiązanych z Cycle[TabExplain])",
+      "pl": "przy zyskiwaniu <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\">Drżenia</link></u></color>, zyskuje 1 dodatkowo Siły i Licznika (nie dotyczy buffów powiązanych z Cycle[TabExplain])",
       "kr_sha256": "69268c5576e7c67b2c4a183bbb519cee222fd0096e4e16b5900c5ac196cd6b1b",
       "en_sha256": "aac16ac45eb390823ed49e9906f2376b0491a271f2a8b5cf0ee0360454c1f4cf",
       "origin": "ai"
@@ -485,7 +485,7 @@
       "en_sha256": "cac6e83835dcec8854be5252cd7a02b99ded71ef8c63abfa393092663b2ea09b"
     },
     "dataList[id=855103].desc": {
-      "pl": "jeżeli na koniec tury ma 5+ Liczników Ładowania, zyskuje 3 Wzrost Obrażeń w następnej turze",
+      "pl": "jeżeli na koniec tury ma 5+ Liczników Ładunku, zyskuje 3 Wzrost Obrażeń w następnej turze",
       "kr_sha256": "9381ffd70d6bc4de0f12e8a154477617e0d3c5e555332ff67d6a11c64abf19de",
       "en_sha256": "426aed3662e132e57d7308ab5bc192920666ad6c3f5a0ace98414f58d530f7f1",
       "origin": "ai"
@@ -496,7 +496,7 @@
       "en_sha256": "4482985c50f6c74d3357d8e0ffbcf1b5a90a90b65fe386b7594ec73f8c32fcde"
     },
     "dataList[id=855104].desc": {
-      "pl": "<sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\">Rozdarcie</link></u></color> i <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Zatonięcie</link></u></color> kumuluje Siłę do maks. 30.\n<sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\">Rozdarcie</link></u></color> i <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Zatonięcie</link></u></color> kumuluje Licznik do maks. 5.",
+      "pl": "<sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\">Rozerwanie</link></u></color> i <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Zatonięcie</link></u></color> kumuluje Siłę do maks. 30.\n<sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\">Rozerwanie</link></u></color> i <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Zatonięcie</link></u></color> kumuluje Licznik do maks. 5.",
       "kr_sha256": "df455a4c0ec33faf50b9be9dd0a11bd6a59524f9be18b3a3353a02bb7b41c80e",
       "en_sha256": "0b1c427f268aeb7fcd282710a0cd674b7fda2a7b24c45269c5fbe38c8caf2d13",
       "origin": "ai"
@@ -507,7 +507,7 @@
       "en_sha256": "49c8c2ee1bc37279d0ca75bb25029e002a9e03636b10f718d3e31aeb6ae9a949"
     },
     "dataList[id=855105].desc": {
-      "pl": "przy zyskiwaniu <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\">Podpalenia</link></u></color>, zyskuje 1 dodatkowo Siły i Licznika (nie dotyczy buffów powiązanych z Cycle[TabExplain])",
+      "pl": "przy zyskiwaniu <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\">Oparzenia</link></u></color>, zyskuje 1 dodatkowo Siły i Licznika (nie dotyczy buffów powiązanych z Cycle[TabExplain])",
       "kr_sha256": "ca2f64aca7bbba81e98f69f12d6f78d1cb8f040f7bd8cbbde419ceb92ee10885",
       "en_sha256": "905bd4ffd1454db4449d59846f63e6b74a32d307a7b0f8add9880a52d70f1ae3",
       "origin": "ai"
@@ -551,7 +551,7 @@
       "en_sha256": "0f29f5b3543476a222621e38044f417995941effa94fdf98d9e91ffde7940342"
     },
     "dataList[id=855504].desc": {
-      "pl": "<sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\">Podpalenie</link></u></color> i <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Krwawienie</link></u></color> kumuluje Siłę do maks. 30.\n<sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\">Podpalenie</link></u></color> i <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Krwawienie</link></u></color> kumuluje Licznik do maks. 5.",
+      "pl": "<sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\">Oparzenie</link></u></color> i <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Krwawienie</link></u></color> kumuluje Siłę do maks. 30.\n<sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\">Oparzenie</link></u></color> i <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Krwawienie</link></u></color> kumuluje Licznik do maks. 5.",
       "kr_sha256": "a06bd3285433475069a4e9dfcc4851bf62343a163029cc020589b83a54e3b618",
       "en_sha256": "aa2d3f87c906b96ec3ec57092bc30f224020cc7e4482b55e2f6108a201b9e88d",
       "origin": "ai"
@@ -738,7 +738,7 @@
       "en_sha256": "4b650147947cf39ec4e9f102af862cabcce8c0b8a85e1dd21064950c6b5c924d"
     },
     "dataList[id=856402].desc": {
-      "pl": "gdy pokonana bezpośrednim trafieniem, odbija otrzymane obrażenia na atakującego i nakłada 5 Podpalenia",
+      "pl": "gdy pokonana bezpośrednim trafieniem, odbija otrzymane obrażenia na atakującego i nakłada 5 Oparzenia",
       "kr_sha256": "4437186ceda9caec8a3e68ff52dbce5231d220235b0493178f22cda51bdcd110",
       "en_sha256": "3cf0630468a06ec6d58ad52fce7fa5b62da8338c5f04537a1ee536fa2c012da2",
       "origin": "ai"
@@ -760,7 +760,7 @@
       "en_sha256": "02ad1c9204b6ffa00e5954fc2b45bb33b05962388b824d65d573ba909f46abf3"
     },
     "dataList[id=856404].desc": {
-      "pl": "w stanie wzmocnienia nakłada o 1 więcej Podpalenia efektami Umiejętności\njeżeli ginie w stanie wzmocnienia, nakłada 4 Licznik Podpalenia wszystkim sojusznikom",
+      "pl": "w stanie wzmocnienia nakłada o 1 więcej Oparzenia efektami Umiejętności\njeżeli ginie w stanie wzmocnienia, nakłada 4 Licznik Oparzenia wszystkim sojusznikom",
       "kr_sha256": "9b259f9949c0b52191311113172e7fc86564f134c44eba940519782b8d5f0619",
       "en_sha256": "9849a7452831bd17481130ac487b480591fd991c89ca3757fdeef6a65a316641",
       "origin": "ai"
@@ -848,7 +848,7 @@
       "en_sha256": "5db5e41bae8593195d29a4cd06a116fe506302d2619cb0989b170833f73de258"
     },
     "dataList[id=856603].desc": {
-      "pl": "w stanie wzmocnienia nakłada o 1 więcej Wstrząsu efektami Umiejętności\njeżeli ginie w stanie wzmocnienia, nakłada 4 Licznik Wstrząsu wszystkim sojusznikom",
+      "pl": "w stanie wzmocnienia nakłada o 1 więcej Drżenia efektami Umiejętności\njeżeli ginie w stanie wzmocnienia, nakłada 4 Licznik Drżenia wszystkim sojusznikom",
       "kr_sha256": "e6e016d31c0499db0c16fca524c64f558a847058ecec7ac16de57721a639be61",
       "en_sha256": "b3bad91af6746ebb45441269418bfe71ffd63a523b2f126199980e9ade6eeab6",
       "origin": "ai"
@@ -870,7 +870,7 @@
       "en_sha256": "816056707f6eed8b4fa5dc12bdba959b9d26dc15dbfdf509733336758d7d22f2"
     },
     "dataList[id=856701].desc": {
-      "pl": "jeżeli jednostka nie zada obrażeń w turze, zyskuje 2 Kruchości Rozdarcia",
+      "pl": "jeżeli jednostka nie zada obrażeń w turze, zyskuje 2 Kruchości Rozerwania",
       "kr_sha256": "0e8880fb67d85132287c20ffa8a750ac974a5985702d36a71e5e47c337d8f82f",
       "en_sha256": "2de8e1d1380c6ffde8dd6691853ada51e01c71e404483164bcaa579123458e12",
       "origin": "ai"
@@ -892,7 +892,7 @@
       "en_sha256": "a2eb8790eea55e915d396dafff295441f9b68a4fbdded88a8496cdeddf7d1180"
     },
     "dataList[id=856703].desc": {
-      "pl": "w stanie wzmocnienia nakłada o 1 więcej Rozdarcia efektami Umiejętności\njeżeli ginie w stanie wzmocnienia, nakłada 4 Licznik Rozdarcia wszystkim sojusznikom",
+      "pl": "w stanie wzmocnienia nakłada o 1 więcej Rozerwania efektami Umiejętności\njeżeli ginie w stanie wzmocnienia, nakłada 4 Licznik Rozerwania wszystkim sojusznikom",
       "kr_sha256": "acd157e167706a160c50393b56e9f8301d4fe2f7ba1bdfb578e11f2d0902f8bd",
       "en_sha256": "b8f6332a527f55389bc8f8b13a3c56d26f059886e94e081501639e089b426465",
       "origin": "ai"
@@ -1024,7 +1024,7 @@
       "en_sha256": "49a10d73bef6aa9eb3638060154cc202ba08a9ccf180239cd17fd9fb3d343075"
     },
     "dataList[id=857001].desc": {
-      "pl": "na początku tury nakłada 1 Licznik Ładowania 2 losowym sojusznikom",
+      "pl": "na początku tury nakłada 1 Licznik Ładunku 2 losowym sojusznikom",
       "kr_sha256": "8cfa71069ab7d8d6d270b2654f0bde694481771e9fe61fc37a03b03c73c6fd06",
       "en_sha256": "d2676f31877f6bf9d4025a25182c7df6071e6aa6164c15e0271a714b769d98de",
       "origin": "ai"
@@ -1035,7 +1035,7 @@
       "en_sha256": "b8a8ad5a0ec9f7baef91b97cb94fbe47539830de2fc52325f3d99b83f11403d3"
     },
     "dataList[id=857002].desc": {
-      "pl": "gdy ta jednostka żyje, każdy sojusznik zyskuje +5% obrażeń krytycznych za każdy własny Licznik Ładowania",
+      "pl": "gdy ta jednostka żyje, każdy sojusznik zyskuje +5% obrażeń krytycznych za każdy własny Licznik Ładunku",
       "kr_sha256": "82f8ab88d1ef3cfff22132322f905c41e9a6ebac2106c19109ff7ded3794719a",
       "en_sha256": "f72feca0ad04fc463f1744205fae72f01cb400a31058e0732646094e39696965",
       "origin": "ai"
@@ -1057,7 +1057,7 @@
       "en_sha256": "ce3625228121f4e8c799669e76ae583277e36b413dce58a0d255af115198edd4"
     },
     "dataList[id=857004].desc": {
-      "pl": "jeżeli rozpoczyna turę w stanie wzmocnienia, nakłada o 1 więcej Liczników Ładowania efektami Umiejętności\njeżeli ginie w stanie wzmocnienia, nakłada 4 Liczniki Ładowania wszystkim wrogom",
+      "pl": "jeżeli rozpoczyna turę w stanie wzmocnienia, nakłada o 1 więcej Liczników Ładunku efektami Umiejętności\njeżeli ginie w stanie wzmocnienia, nakłada 4 Liczniki Ładunku wszystkim wrogom",
       "kr_sha256": "ac5c80cc82a4f6bbc7542fadb64baea1824fbe752decab1af6bcccbe647200b8",
       "en_sha256": "1518a4343cedfcbf2db32a489d1afb77a3dd040006aef36fbc4cb8fa91604305",
       "origin": "ai"

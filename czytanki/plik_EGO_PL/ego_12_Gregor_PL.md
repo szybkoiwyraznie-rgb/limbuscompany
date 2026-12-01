@@ -38,11 +38,11 @@
 |          1 | Lenistwo | Hit |         12 |        +12 |      1 |           −1 |    1 |
 |          3 | Lenistwo | Hit |         14 |        +14 |      1 |           −1 |    1 |
 
-*Od ulepszenia 1:* Moneta 1: [Przy Trafieniu] nakłada 3 wartości 1 losowego z efektów: [Podpalenie], [Krwawienie], [Wstrząs], [Rozdarcie] lub [Zatonięcie]
+*Od ulepszenia 1:* Moneta 1: [Przy Trafieniu] nakłada 3 wartości 1 losowego z efektów: [Oparzenie], [Krwawienie], [Drżenie], [Rozerwanie] lub [Zatonięcie]
 
-*Od ulepszenia 3:* Moneta 1: [Przy Trafieniu] nakłada 6 wartości 1 losowego z efektów: [Podpalenie], [Krwawienie], [Wstrząs], [Rozdarcie] lub [Zatonięcie]
+*Od ulepszenia 3:* Moneta 1: [Przy Trafieniu] nakłada 6 wartości 1 losowego z efektów: [Oparzenie], [Krwawienie], [Drżenie], [Rozerwanie] lub [Zatonięcie]
 
-*Od ulepszenia 4:* Moneta 1: [Przy Trafieniu] nakłada 10 wartości 1 losowego z efektów: [Podpalenie], [Krwawienie], [Wstrząs], [Rozdarcie] lub [Zatonięcie]
+*Od ulepszenia 4:* Moneta 1: [Przy Trafieniu] nakłada 10 wartości 1 losowego z efektów: [Oparzenie], [Krwawienie], [Drżenie], [Rozerwanie] lub [Zatonięcie]
 
 ### Mydlenie Oczu
 
@@ -55,15 +55,15 @@
 |          1 | Obżar. | Hit |         15 |         +5 |      1 |           −2 |    3 |
 |          3 | Obżar. | Hit |         18 |         +5 |      1 |           −2 |    3 |
 
-*Od ulepszenia 1:* Moneta 1: [Przy Trafieniu] Nakłada 2 [Wstrząs]  
+*Od ulepszenia 1:* Moneta 1: [Przy Trafieniu] Nakłada 2 [Drżenie]  
 Moneta 1: [Trafienie Awersem] nakłada 2 [Paraliż]
 
-*Od ulepszenia 3:* Moneta 1: [Przy Trafieniu] Wybuch Wstrząsu  
-Moneta 1: [Przy Trafieniu] Nakłada 4 Wstrząsu  
+*Od ulepszenia 3:* Moneta 1: [Przy Trafieniu] Wybuch Drżenia  
+Moneta 1: [Przy Trafieniu] Nakłada 4 Drżenia  
 Moneta 1: [Trafienie Awersem] nakłada 4 [Paraliż]
 
-*Od ulepszenia 4:* Moneta 1: [Przy Trafieniu] Wybuch Wstrząsu  
-Moneta 1: [Przy Trafieniu] Nakłada 6 [Wstrząs]  
+*Od ulepszenia 4:* Moneta 1: [Przy Trafieniu] Wybuch Drżenia  
+Moneta 1: [Przy Trafieniu] Nakłada 6 [Drżenie]  
 Moneta 1: [Przy Trafieniu] nakłada 4 [Paraliż]
 
 #### Erozja: Mydlenie Oczu
@@ -117,12 +117,12 @@ Moneta 1: [Przy Trafieniu] nakłada 6 [Czerwie]
 *Od ulepszenia 1:* [Bez Rozróżnienia]  
 Atakuje cel z najwyższym HP  
 Moneta 1: [Przy Trafieniu] leczy własne HP o 20% zadanych obrażeń  
-Moneta 1: [Trafienie Awersem] Nakłada 3 Rozdarcia
+Moneta 1: [Trafienie Awersem] Nakłada 3 Rozerwania
 
 *Od ulepszenia 3:* [Bez Rozróżnienia]  
 Atakuje cel z najwyższym HP  
 Moneta 1: [Przy Trafieniu] leczy własne HP o 30% zadanych obrażeń  
-Moneta 1: [Trafienie Awersem] Nakłada 5 Rozdarcia
+Moneta 1: [Trafienie Awersem] Nakłada 5 Rozerwania
 
 ### AEDD
 
@@ -135,13 +135,13 @@ Moneta 1: [Trafienie Awersem] Nakłada 5 Rozdarcia
 |          1 | Przygnębienie | Hit |         20 |         +5 |      1 |           +0 |    1 |
 |          3 | Przygnębienie | Hit |         22 |         +5 |      1 |           +0 |    1 |
 
-*Od ulepszenia 1:* [Przed Atakiem] zyskuje +5 Licznika [Ładowanie]  
+*Od ulepszenia 1:* [Przed Atakiem] zyskuje +5 Licznika [Ładunek]  
 Moneta 1: [Przy Trafieniu] nakłada 5 [Wyładowanie Prądu]
 
-*Od ulepszenia 3:* [Przed Atakiem] zyskuje +7 Licznika [Ładowanie]  
+*Od ulepszenia 3:* [Przed Atakiem] zyskuje +7 Licznika [Ładunek]  
 Moneta 1: [Przy Trafieniu] nakłada 10 [Wyładowanie Prądu]
 
-*Od ulepszenia 4:* [Przed Atakiem] zyskuje +10 Licznika [Ładowanie]  
+*Od ulepszenia 4:* [Przed Atakiem] zyskuje +10 Licznika [Ładunek]  
 Moneta 1: [Przy Trafieniu] nakłada 15 [Wyładowanie Prądu]
 
 #### Erozja: AEDD
@@ -153,19 +153,19 @@ Moneta 1: [Przy Trafieniu] nakłada 15 [Wyładowanie Prądu]
 |          4 | Przygnębienie | Hit |         24 |         +7 |      1 |           +0 |    3 |
 
 *Od ulepszenia 1:* [Bez Rozróżnienia]  
-priorytetowo atakuje jednostki posiadające [Ładowanie]  
-[Przed Atakiem] zyskuje +5 Licznika [Ładowanie]  
-Moneta 1: [Przy Trafieniu] nakłada 5 [Wyładowanie Prądu] i +5 Licznika [Ładowanie] celu
+priorytetowo atakuje jednostki posiadające [Ładunek]  
+[Przed Atakiem] zyskuje +5 Licznika [Ładunek]  
+Moneta 1: [Przy Trafieniu] nakłada 5 [Wyładowanie Prądu] i +5 Licznika [Ładunek] celu
 
 *Od ulepszenia 3:* [Bez Rozróżnienia]  
-priorytetowo atakuje jednostki posiadające [Ładowanie]  
-[Przed Atakiem] zyskuje +7 Licznika [Ładowanie]  
-Moneta 1: [Przy Trafieniu] nakłada 10 [Wyładowanie Prądu] i +5 Licznika [Ładowanie] celu
+priorytetowo atakuje jednostki posiadające [Ładunek]  
+[Przed Atakiem] zyskuje +7 Licznika [Ładunek]  
+Moneta 1: [Przy Trafieniu] nakłada 10 [Wyładowanie Prądu] i +5 Licznika [Ładunek] celu
 
 *Od ulepszenia 4:* [Bez Rozróżnienia]  
-priorytetowo atakuje jednostki posiadające [Ładowanie]  
-[Przed Atakiem] zyskuje +10 Licznika [Ładowanie]  
-Moneta 1: [Przy Trafieniu] nakłada 15 [Wyładowanie Prądu] i +7 Licznika [Ładowanie] celu
+priorytetowo atakuje jednostki posiadające [Ładunek]  
+[Przed Atakiem] zyskuje +10 Licznika [Ładunek]  
+Moneta 1: [Przy Trafieniu] nakłada 15 [Wyładowanie Prądu] i +7 Licznika [Ładunek] celu
 
 ### Ogród Cierni
 
@@ -362,23 +362,23 @@ Moneta 1: [Przy Trafieniu] jeżeli HP celu wynosi 50% lub mniej, zadaje obrażen
 |          1 | Lenistwo | Slash |         12 |         +4 |      2 |           +1 |    5 |
 
 *Od ulepszenia 1:* [Koniec Ataku] przy pełnym HP, na koniec tury odzyskuje 10 SP i następnej tury zyskuje 1 [Wzrost Mocy Ataku]  
-Moneta 1: [Przy Trafieniu] Nakłada 5 [Wstrząs]  
-Moneta 1: [Przy Trafieniu] Wywołuje [Wybuch Wstrząsu]. Zmniejsza Licznik [Wstrząs] celu o 1  
+Moneta 1: [Przy Trafieniu] Nakłada 5 [Drżenie]  
+Moneta 1: [Przy Trafieniu] Wywołuje [Wybuch Drżenia]. Zmniejsza Licznik [Drżenie] celu o 1  
 Moneta 2: [Przy Trafieniu] Nakłada 4 [Zatonięcie]  
 Moneta 2: [Przy Trafieniu] jeżeli cel jest Przełamany, w Niskim Moralu lub w Panice, następnej tury nakłada 1 [Spadek Mocy Ataku]
 
 *Od ulepszenia 3:* jeżeli SP celu jest niższe niż 0, zadaje +1% obrażeń za każdy 1 SP poniżej 0 (maks. 45%)  
 [Koniec Ataku] przy pełnym HP, na koniec tury odzyskuje 10 SP i następnej tury zyskuje 1 [Wzrost Mocy Ataku]  
-Moneta 1: [Przy Trafieniu] Nakłada 5 [Wstrząs]  
-Moneta 1: [Przy Trafieniu] Wywołuje [Wybuch Wstrząsu]. Zmniejsza Licznik [Wstrząs] celu o 1  
+Moneta 1: [Przy Trafieniu] Nakłada 5 [Drżenie]  
+Moneta 1: [Przy Trafieniu] Wywołuje [Wybuch Drżenia]. Zmniejsza Licznik [Drżenie] celu o 1  
 Moneta 2: [Przy Trafieniu] leczy własne brakujące HP o (2 + najwyższy Rezonans)% (maks. 30% na Umiejętność)  
 Moneta 2: [Przy Trafieniu] nakłada 4 [Zatonięcie]  
 Moneta 2: [Przy Trafieniu] jeżeli cel jest Przełamany, w Niskim Moralu lub w Panice, następnej tury nakłada 1 [Spadek Mocy Ataku]
 
 *Od ulepszenia 4:* jeżeli SP celu jest niższe niż 0, zadaje +1% obrażeń za każdy 1 SP poniżej 0 (maks. 45%)  
 [Koniec Ataku] przy pełnym HP, na koniec tury odzyskuje 15 SP i następnej tury zyskuje 1 [Wzrost Mocy Ataku]  
-Moneta 1: [Przy Trafieniu] Nakłada 5 [Wstrząs]  
-Moneta 1: [Przy Trafieniu] Wywołuje [Wybuch Wstrząsu]. Zmniejsza Licznik [Wstrząs] celu o 1  
+Moneta 1: [Przy Trafieniu] Nakłada 5 [Drżenie]  
+Moneta 1: [Przy Trafieniu] Wywołuje [Wybuch Drżenia]. Zmniejsza Licznik [Drżenie] celu o 1  
 Moneta 2: [Przy Trafieniu] leczy własne brakujące HP o (3 + najwyższy Rezonans)% (maks. 30% na Umiejętność)  
 Moneta 2: [Przy Trafieniu] nakłada 4 [Zatonięcie]  
 Moneta 2: [Przy Trafieniu] jeżeli cel jest Przełamany, w Niskim Moralu lub w Panice, następnej tury nakłada 1 [Spadek Mocy Ataku] i 1 Kruchości odpowiadającej Atrybutowi z najwyższym Rezonansem
@@ -393,8 +393,8 @@ Moneta 2: [Przy Trafieniu] jeżeli cel jest Przełamany, w Niskim Moralu lub w P
 Atakuje losowy cel  
 [Przed Atakiem] odzyskuje 10 HP  
 [Koniec Ataku] przy pełnym HP, na koniec tury odzyskuje 10 SP i następnej tury zyskuje 1 [Wzrost Mocy Ataku]  
-Moneta 1: [Przy Trafieniu] Nakłada 5 [Wstrząs]  
-Moneta 1: [Przy Trafieniu] Wywołuje [Wybuch Wstrząsu]. Zmniejsza Licznik [Wstrząs] celu o 1  
+Moneta 1: [Przy Trafieniu] Nakłada 5 [Drżenie]  
+Moneta 1: [Przy Trafieniu] Wywołuje [Wybuch Drżenia]. Zmniejsza Licznik [Drżenie] celu o 1  
 Moneta 2: [Przy Trafieniu] Nakłada 4 [Zatonięcie]  
 Moneta 2: [Przy Trafieniu] jeżeli cel jest Przełamany, w Niskim Moralu lub w Panice, następnej tury nakłada 1 [Spadek Mocy Ataku]
 
@@ -403,8 +403,8 @@ Atakuje losowy cel
 jeżeli SP celu jest niższe niż 0, zadaje +1% obrażeń za każdy 1 SP poniżej 0 (maks. 45%)  
 [Przed Atakiem] odzyskuje 10 HP  
 [Koniec Ataku] przy pełnym HP, na koniec tury odzyskuje 15 SP i następnej tury zyskuje 1 [Wzrost Mocy Ataku]  
-Moneta 1: [Przy Trafieniu] Nakłada 5 [Wstrząs]  
-Moneta 1: [Przy Trafieniu] Wywołuje [Wybuch Wstrząsu]. Zmniejsza Licznik [Wstrząs] celu o 1  
+Moneta 1: [Przy Trafieniu] Nakłada 5 [Drżenie]  
+Moneta 1: [Przy Trafieniu] Wywołuje [Wybuch Drżenia]. Zmniejsza Licznik [Drżenie] celu o 1  
 Moneta 2: [Przy Trafieniu] leczy własne brakujące HP o (2 + najwyższy Rezonans)% (maks. 30% na Umiejętność)  
 Moneta 2: [Przy Trafieniu] nakłada 4 [Zatonięcie]  
 Moneta 2: [Przy Trafieniu] jeżeli cel jest Przełamany, w Niskim Moralu lub w Panice, następnej tury nakłada 1 [Spadek Mocy Ataku]
@@ -414,8 +414,8 @@ Atakuje losowy cel
 jeżeli SP celu jest niższe niż 0, zadaje +1% obrażeń za każdy 1 SP poniżej 0 (maks. 45%)  
 [Przed Atakiem] odzyskuje 10 HP  
 [Koniec Ataku] przy pełnym HP, na koniec tury odzyskuje 20 SP i następnej tury zyskuje 1 [Wzrost Mocy Ataku]  
-Moneta 1: [Przy Trafieniu] Nakłada 5 [Wstrząs]  
-Moneta 1: [Przy Trafieniu] Wywołuje [Wybuch Wstrząsu]. Zmniejsza Licznik [Wstrząs] celu o 1  
+Moneta 1: [Przy Trafieniu] Nakłada 5 [Drżenie]  
+Moneta 1: [Przy Trafieniu] Wywołuje [Wybuch Drżenia]. Zmniejsza Licznik [Drżenie] celu o 1  
 Moneta 2: [Przy Trafieniu] leczy własne brakujące HP o (3 + najwyższy Rezonans)% (maks. 30% na Umiejętność)  
 Moneta 2: [Przy Trafieniu] nakłada 4 [Zatonięcie]  
 Moneta 2: [Przy Trafieniu] jeżeli cel jest Przełamany, w Niskim Moralu lub w Panice, następnej tury nakłada 1 [Spadek Mocy Ataku] i 2 Kruchości odpowiadającej Atrybutowi z najwyższym Rezonansem
@@ -471,16 +471,16 @@ przy 40 [Człowiek w Pochwie] staje się zdolna do Starcia
 - za każde (zużyta wartość / 10) zyskuje [Wzrost Poziomu Obrony] (1 raz na turę)  
 - jeżeli zużyto 40, 4. użyta Moneta zadaje +50% obrażeń, a ta jednostka zyskuje 2 [Ochrona] (1 raz na turę)  
   
-[Przed Atakiem] zadaje +5% obrażeń za każde 8 (suma [Podpalenie] i [Wstrząs]) na celu głównym (maks. 25%)  
+[Przed Atakiem] zadaje +5% obrażeń za każde 8 (suma [Oparzenie] i [Drżenie]) na celu głównym (maks. 25%)  
 [Koniec Ataku] odzyskuje 5 SP za każdego celu Przełamanego lub pokonanego obrażeniami tej Umiejętności (maks. 25)  
 [Koniec Ataku] zyskuje 1 [Człowiek w Pochwie]  
 [Koniec Tury] jeżeli ta Umiejętność nie zużyła 40 [Człowiek w Pochwie], następnej tury skrajna lewa Umiejętność na Pulpicie zyskuje 4 [Wartość Prowokacji] (1 raz na turę)  
 Moneta 1: [Moneta Niezniszczalna]  
 Moneta 1: ponownie używa tej Monety ((zużyta wartość [Człowiek w Pochwie] / 10) - 1) razy (maks. 3 razy)  
-Moneta 1: [Przy Trafieniu] Nakłada 1 [Podpalenie]  
-Moneta 1: [Przy Trafieniu] Nakłada 1 [Wstrząs]  
-Moneta 1: [Trafienie bez Pęknięcia] jeżeli to ostatnia Moneta i Siła [Wstrząs] celu wynosi 15+, wywołuje [Wybuch Wstrząsu], po czym zmniejsza Licznik [Wstrząs] celu o 1  
-Moneta 1: [Trafienie bez Pęknięcia] jeżeli ta Moneta została użyta 4 razy, zadaje obrażenia Lenistwa równe wartości [Wstrząs] celu (maks. 5)
+Moneta 1: [Przy Trafieniu] Nakłada 1 [Oparzenie]  
+Moneta 1: [Przy Trafieniu] Nakłada 1 [Drżenie]  
+Moneta 1: [Trafienie bez Pęknięcia] jeżeli to ostatnia Moneta i Siła [Drżenie] celu wynosi 15+, wywołuje [Wybuch Drżenia], po czym zmniejsza Licznik [Drżenie] celu o 1  
+Moneta 1: [Trafienie bez Pęknięcia] jeżeli ta Moneta została użyta 4 razy, zadaje obrażenia Lenistwa równe wartości [Drżenie] celu (maks. 5)
 
 *Od ulepszenia 3:* [Niestarciowy]  
 zewnętrzne efekty nie mogą ponownie użyć tej Umiejętności  
@@ -493,17 +493,17 @@ przy 40 [Człowiek w Pochwie] staje się zdolna do Starcia
 - za każde (zużyta wartość / 10) zyskuje [Wzrost Poziomu Obrony] (1 raz na turę)  
 - jeżeli zużyto 40, 4. użyta Moneta zadaje +80% obrażeń, a ta jednostka zyskuje 2 [Ochrona] (1 raz na turę)  
   
-[Przed Atakiem] zadaje +5% obrażeń za każde 8 (suma [Podpalenie] i [Wstrząs]) na celu głównym (maks. 25%)  
+[Przed Atakiem] zadaje +5% obrażeń za każde 8 (suma [Oparzenie] i [Drżenie]) na celu głównym (maks. 25%)  
 [Koniec Ataku] odzyskuje 5 SP za każdego celu Przełamanego lub pokonanego obrażeniami tej Umiejętności (maks. 25)  
 [Koniec Ataku] zyskuje 1 [Człowiek w Pochwie]  
 [Koniec Tury] jeżeli ta Umiejętność nie zużyła 40 [Człowiek w Pochwie], następnej tury skrajna lewa Umiejętność na Pulpicie zyskuje 4 [Wartość Prowokacji] (1 raz na turę)  
 Moneta 1: [Moneta Niezniszczalna]  
 Moneta 1: ponownie używa tej Monety ((zużyta wartość [Człowiek w Pochwie] / 10) - 1) razy (maks. 3 razy)  
 Moneta 1: [Początek Monety] jeżeli ta Moneta nie została zniszczona i atakuje 3+ wrogów, ostatnia używana Moneta zadaje +10% obrażeń (w walkach skupionych każda Część liczy się jako 1 cel)  
-Moneta 1: [Przy Trafieniu] Nakłada 1 [Podpalenie]  
-Moneta 1: [Przy Trafieniu] Nakłada 1 [Wstrząs]  
-Moneta 1: [Trafienie bez Pęknięcia] jeżeli to ostatnia Moneta i Siła [Wstrząs] celu wynosi 15+, wywołuje [Wybuch Wstrząsu], po czym zmniejsza Licznik [Wstrząs] celu o 1  
-Moneta 1: [Trafienie bez Pęknięcia] jeżeli ta Moneta została użyta 4 razy, zadaje obrażenia Lenistwa równe wartości [Wstrząs] celu (maks. 5)
+Moneta 1: [Przy Trafieniu] Nakłada 1 [Oparzenie]  
+Moneta 1: [Przy Trafieniu] Nakłada 1 [Drżenie]  
+Moneta 1: [Trafienie bez Pęknięcia] jeżeli to ostatnia Moneta i Siła [Drżenie] celu wynosi 15+, wywołuje [Wybuch Drżenia], po czym zmniejsza Licznik [Drżenie] celu o 1  
+Moneta 1: [Trafienie bez Pęknięcia] jeżeli ta Moneta została użyta 4 razy, zadaje obrażenia Lenistwa równe wartości [Drżenie] celu (maks. 5)
 
 *Od ulepszenia 4:* [Niestarciowy]  
 zewnętrzne efekty nie mogą ponownie użyć tej Umiejętności  
@@ -516,17 +516,17 @@ przy 40 [Człowiek w Pochwie] staje się zdolna do Starcia
 - za każde (zużyta wartość / 10) zyskuje [Wzrost Poziomu Obrony] (1 raz na turę)  
 - jeżeli zużyto 40, 4. użyta Moneta zadaje +100% obrażeń, a ta jednostka zyskuje 2 [Ochrona] (1 raz na turę)  
   
-[Przed Atakiem] zadaje +5% obrażeń za każde 8 (suma [Podpalenie] i [Wstrząs]) na celu głównym (maks. 25%)  
+[Przed Atakiem] zadaje +5% obrażeń za każde 8 (suma [Oparzenie] i [Drżenie]) na celu głównym (maks. 25%)  
 [Koniec Ataku] odzyskuje 5 SP za każdego celu Przełamanego lub pokonanego obrażeniami tej Umiejętności (maks. 25)  
 [Koniec Ataku] zyskuje 1 [Człowiek w Pochwie]  
 [Koniec Tury] jeżeli ta Umiejętność nie zużyła 40 [Człowiek w Pochwie], następnej tury skrajna lewa Umiejętność na Pulpicie zyskuje 4 [Wartość Prowokacji] (1 raz na turę)  
 Moneta 1: [Moneta Niezniszczalna]  
 Moneta 1: ponownie używa tej Monety ((zużyta wartość [Człowiek w Pochwie] / 10) - 1) razy (maks. 3 razy)  
 Moneta 1: [Początek Monety] jeżeli ta Moneta nie została zniszczona i atakuje 3+ wrogów, ostatnia używana Moneta zadaje +20% obrażeń (w walkach skupionych każda Część liczy się jako 1 cel)  
-Moneta 1: [Przy Trafieniu] Nakłada 1 [Podpalenie]  
-Moneta 1: [Przy Trafieniu] Nakłada 1 [Wstrząs]  
-Moneta 1: [Trafienie bez Pęknięcia] jeżeli to ostatnia Moneta i Siła [Wstrząs] celu wynosi 15+, wywołuje [Wybuch Wstrząsu], po czym zmniejsza Licznik [Wstrząs] celu o 1  
-Moneta 1: [Trafienie bez Pęknięcia] jeżeli ta Moneta została użyta 4 razy, zadaje obrażenia Lenistwa równe wartości [Wstrząs] celu (maks. 10)
+Moneta 1: [Przy Trafieniu] Nakłada 1 [Oparzenie]  
+Moneta 1: [Przy Trafieniu] Nakłada 1 [Drżenie]  
+Moneta 1: [Trafienie bez Pęknięcia] jeżeli to ostatnia Moneta i Siła [Drżenie] celu wynosi 15+, wywołuje [Wybuch Drżenia], po czym zmniejsza Licznik [Drżenie] celu o 1  
+Moneta 1: [Trafienie bez Pęknięcia] jeżeli ta Moneta została użyta 4 razy, zadaje obrażenia Lenistwa równe wartości [Drżenie] celu (maks. 10)
 
 #### Erozja: Nieolśniewająca Chwała - Nurt
 
@@ -542,7 +542,7 @@ Atakuje losowy cel
 - zyskuje (zużyta wartość / 10) [Wzrost Poziomu Obrony] (1 raz na turę)  
 - jeżeli zużyto 40, ostatnia Moneta zadaje +110% obrażeń, a ta jednostka zyskuje 2 [Ochrona] (1 raz na turę)  
   
-[Przed Atakiem] zadaje +3% obrażeń za każde 6 (suma [Podpalenie] i [Wstrząs]) na celu głównym (maks. 15%)  
+[Przed Atakiem] zadaje +3% obrażeń za każde 6 (suma [Oparzenie] i [Drżenie]) na celu głównym (maks. 15%)  
 [Przed Atakiem] -4 do Mocy Bazowej za każdą zniszczoną Monetę (maks. -16)  
 [Koniec Ataku] zyskuje 1 [Człowiek w Pochwie]  
 [Koniec Tury] jeżeli ta Umiejętność zużyła 40 [Człowiek w Pochwie], następnej tury skrajna lewa Umiejętność na Pulpicie zyskuje 8 [Wartość Prowokacji] (1 raz na turę)  
@@ -550,9 +550,9 @@ Moneta 1: [Moneta Niezniszczalna]
 Moneta 2: [Moneta Niezniszczalna]  
 Moneta 3: [Moneta Niezniszczalna]  
 Moneta 4: [Moneta Niezniszczalna]  
-Moneta 4: [Przy Trafieniu] Nakłada 5 [Podpalenie]  
-Moneta 4: [Przy Trafieniu] Nakłada 5 [Wstrząs]  
-Moneta 4: [Trafienie bez Pęknięcia] jeżeli Siła [Wstrząs] celu wynosi 15+, wywołuje [Wybuch Wstrząsu], po czym zmniejsza Licznik [Wstrząs] celu o 1
+Moneta 4: [Przy Trafieniu] Nakłada 5 [Oparzenie]  
+Moneta 4: [Przy Trafieniu] Nakłada 5 [Drżenie]  
+Moneta 4: [Trafienie bez Pęknięcia] jeżeli Siła [Drżenie] celu wynosi 15+, wywołuje [Wybuch Drżenia], po czym zmniejsza Licznik [Drżenie] celu o 1
 
 *Od ulepszenia 3:* [Bez Rozróżnienia]  
 Atakuje losowy cel  
@@ -563,7 +563,7 @@ przy ataku 3+ celów: jeżeli Monety 1~3 trafiły bez zniszczenia, ostatnia Mone
 - zyskuje (zużyta wartość / 10) [Wzrost Poziomu Obrony] (1 raz na turę)  
 - jeżeli zużyto 40, ostatnia Moneta zadaje +130% obrażeń, a ta jednostka zyskuje 2 [Ochrona] (1 raz na turę)  
   
-[Przed Atakiem] zadaje +3% obrażeń za każde 6 (suma [Podpalenie] i [Wstrząs]) na celu głównym (maks. 15%)  
+[Przed Atakiem] zadaje +3% obrażeń za każde 6 (suma [Oparzenie] i [Drżenie]) na celu głównym (maks. 15%)  
 [Przed Atakiem] -4 do Mocy Bazowej za każdą zniszczoną Monetę (maks. -16)  
 [Koniec Ataku] zyskuje 1 [Człowiek w Pochwie]  
 [Koniec Tury] jeżeli ta Umiejętność zużyła 40 [Człowiek w Pochwie], następnej tury skrajna lewa Umiejętność na Pulpicie zyskuje 8 [Wartość Prowokacji] (1 raz na turę)  
@@ -571,9 +571,9 @@ Moneta 1: [Moneta Niezniszczalna]
 Moneta 2: [Moneta Niezniszczalna]  
 Moneta 3: [Moneta Niezniszczalna]  
 Moneta 4: [Moneta Niezniszczalna]  
-Moneta 4: [Przy Trafieniu] Nakłada 5 [Podpalenie]  
-Moneta 4: [Przy Trafieniu] nakłada 5 [Wstrząs]  
-Moneta 4: [Trafienie bez Pęknięcia] jeżeli Siła [Wstrząs] celu wynosi 15+, wywołuje [Wybuch Wstrząsu], po czym zmniejsza Licznik [Wstrząs] celu o 1
+Moneta 4: [Przy Trafieniu] Nakłada 5 [Oparzenie]  
+Moneta 4: [Przy Trafieniu] nakłada 5 [Drżenie]  
+Moneta 4: [Trafienie bez Pęknięcia] jeżeli Siła [Drżenie] celu wynosi 15+, wywołuje [Wybuch Drżenia], po czym zmniejsza Licznik [Drżenie] celu o 1
 
 *Od ulepszenia 4:* [Bez Rozróżnienia]  
 Atakuje losowy cel  
@@ -584,7 +584,7 @@ przy ataku 3+ celów: jeżeli Monety 1~3 trafiły bez zniszczenia, ostatnia Mone
 - zyskuje (zużyta wartość / 10) [Wzrost Poziomu Obrony] (1 raz na turę)  
 - jeżeli zużyto 40, ostatnia Moneta zadaje +160% obrażeń, a ta jednostka zyskuje 2 [Ochrona] (1 raz na turę)  
   
-[Przed Atakiem] zadaje +3% obrażeń za każde 6 (suma [Podpalenie] i [Wstrząs]) na celu głównym (maks. 15%)  
+[Przed Atakiem] zadaje +3% obrażeń za każde 6 (suma [Oparzenie] i [Drżenie]) na celu głównym (maks. 15%)  
 [Przed Atakiem] -4 do Mocy Bazowej za każdą zniszczoną Monetę (maks. -16)  
 [Koniec Ataku] zyskuje 1 [Człowiek w Pochwie]  
 [Koniec Tury] jeżeli ta Umiejętność zużyła 40 [Człowiek w Pochwie], następnej tury skrajna lewa Umiejętność na Pulpicie zyskuje 8 [Wartość Prowokacji] (1 raz na turę)  
@@ -592,9 +592,9 @@ Moneta 1: [Moneta Niezniszczalna]
 Moneta 2: [Moneta Niezniszczalna]  
 Moneta 3: [Moneta Niezniszczalna]  
 Moneta 4: [Moneta Niezniszczalna]  
-Moneta 4: [Przy Trafieniu] Nakłada 5 [Podpalenie]  
-Moneta 4: [Przy Trafieniu] nakłada 5 [Wstrząs]  
-Moneta 4: [Trafienie bez Pęknięcia] jeżeli Siła [Wstrząs] celu wynosi 15+, wywołuje [Wybuch Wstrząsu], po czym zmniejsza Licznik [Wstrząs] celu o 1
+Moneta 4: [Przy Trafieniu] Nakłada 5 [Oparzenie]  
+Moneta 4: [Przy Trafieniu] nakłada 5 [Drżenie]  
+Moneta 4: [Trafienie bez Pęknięcia] jeżeli Siła [Drżenie] celu wynosi 15+, wywołuje [Wybuch Drżenia], po czym zmniejsza Licznik [Drżenie] celu o 1
 
 ### Zameldowanie
 
@@ -607,42 +607,42 @@ Moneta 4: [Trafienie bez Pęknięcia] jeżeli Siła [Wstrząs] celu wynosi 15+, 
 |          1 | Zazdrość | Hit |          9 |         +6 |      2 |           +3 |    3 |
 
 *Od ulepszenia 1:* Moc Monety +1 przy spełnieniu poniższych warunków (maks. 3)  
-- za każde 6 Siły [Podpalenie] na celu głównym  
-- tyle, ile wynosi (Siła [Ładowanie] tej jednostki - 1)  
-[Przed Atakiem] ta Umiejętność nakłada dodatkowo tyle Siły [Podpalenie], ile wynosi (Siła [Ładowanie] tej jednostki - 1) (maks. 2)  
-[Przed Atakiem] zyskuje +(najwyższy Rezonans + 1) Licznika [Ładowanie] (maks. 7)  
-[Przed Atakiem] zużywa maks. 15 Licznika [Ładowanie] i zadaje +1% obrażeń za każdy zużyty Licznik [Ładowanie] (maks. 15%)  
-[Koniec Ataku] jeżeli efekty przed atakiem zużyły 15 Licznika [Ładowanie], zyskuje +5 Licznika [Ładowanie]  
-Moneta 1: [Przy Trafieniu] Nakłada 1 [Podpalenie]  
-Moneta 1: [Przy Trafieniu] jeżeli cel ma [Mikrochip Rejestracji Mieszkańców] lub [Spętanie], nakłada +2 Licznika [Podpalenie]  
+- za każde 6 Siły [Oparzenie] na celu głównym  
+- tyle, ile wynosi (Siła [Ładunek] tej jednostki - 1)  
+[Przed Atakiem] ta Umiejętność nakłada dodatkowo tyle Siły [Oparzenie], ile wynosi (Siła [Ładunek] tej jednostki - 1) (maks. 2)  
+[Przed Atakiem] zyskuje +(najwyższy Rezonans + 1) Licznika [Ładunek] (maks. 7)  
+[Przed Atakiem] zużywa maks. 15 Licznika [Ładunek] i zadaje +1% obrażeń za każdy zużyty Licznik [Ładunek] (maks. 15%)  
+[Koniec Ataku] jeżeli efekty przed atakiem zużyły 15 Licznika [Ładunek], zyskuje +5 Licznika [Ładunek]  
+Moneta 1: [Przy Trafieniu] Nakłada 1 [Oparzenie]  
+Moneta 1: [Przy Trafieniu] jeżeli cel ma [Mikrochip Rejestracji Mieszkańców] lub [Spętanie], nakłada +2 Licznika [Oparzenie]  
 Moneta 2: [Przy Trafieniu] nakłada 1 [Mikrochip Rejestracji Mieszkańców]  
 Moneta 2: [Przy Trafieniu] Nakłada w następnej turze 1 [Spętanie]
 
 *Od ulepszenia 3:* Moc Monety +1 przy spełnieniu poniższych warunków (maks. 3)  
-- za każde 6 Siły [Podpalenie] na celu głównym  
-- tyle, ile wynosi (Siła [Ładowanie] tej jednostki - 1)  
-[Przed Atakiem] ta Umiejętność nakłada dodatkowo tyle Siły [Podpalenie], ile wynosi (Siła [Ładowanie] tej jednostki - 1) (maks. 2)  
-[Przed Atakiem] zyskuje +(najwyższy Rezonans + 1) Licznika [Ładowanie] (maks. 7)  
-- jeżeli Licznik [Ładowanie] tej jednostki wynosi 3 lub mniej, dodatkowo zyskuje 3  
-[Przed Atakiem] zużywa maks. 15 Licznika [Ładowanie] i zadaje +2% obrażeń za każdy zużyty Licznik [Ładowanie] (maks. 30%)  
-[Koniec Ataku] jeżeli efekty przed atakiem zużyły 15 Licznika [Ładowanie], zyskuje +5 Licznika [Ładowanie]  
-Moneta 1: [Przy Trafieniu] Nakłada 2 [Podpalenie]  
-Moneta 1: [Przy Trafieniu] jeżeli cel ma [Mikrochip Rejestracji Mieszkańców] lub [Spętanie], nakłada +2 Licznika [Podpalenie]  
-Moneta 2: [Przy Trafieniu] Zwiększa własny Licznik [Ładowanie] o 2  
+- za każde 6 Siły [Oparzenie] na celu głównym  
+- tyle, ile wynosi (Siła [Ładunek] tej jednostki - 1)  
+[Przed Atakiem] ta Umiejętność nakłada dodatkowo tyle Siły [Oparzenie], ile wynosi (Siła [Ładunek] tej jednostki - 1) (maks. 2)  
+[Przed Atakiem] zyskuje +(najwyższy Rezonans + 1) Licznika [Ładunek] (maks. 7)  
+- jeżeli Licznik [Ładunek] tej jednostki wynosi 3 lub mniej, dodatkowo zyskuje 3  
+[Przed Atakiem] zużywa maks. 15 Licznika [Ładunek] i zadaje +2% obrażeń za każdy zużyty Licznik [Ładunek] (maks. 30%)  
+[Koniec Ataku] jeżeli efekty przed atakiem zużyły 15 Licznika [Ładunek], zyskuje +5 Licznika [Ładunek]  
+Moneta 1: [Przy Trafieniu] Nakłada 2 [Oparzenie]  
+Moneta 1: [Przy Trafieniu] jeżeli cel ma [Mikrochip Rejestracji Mieszkańców] lub [Spętanie], nakłada +2 Licznika [Oparzenie]  
+Moneta 2: [Przy Trafieniu] Zwiększa własny Licznik [Ładunek] o 2  
 Moneta 2: [Przy Trafieniu] nakłada 1 [Mikrochip Rejestracji Mieszkańców]  
 Moneta 2: [Przy Trafieniu] Nakłada w następnej turze 1 [Spętanie]
 
 *Od ulepszenia 4:* Moc Monety +1 przy spełnieniu poniższych warunków (maks. 3)  
-- za każde 6 Siły [Podpalenie] na celu głównym  
-- tyle, ile wynosi (Siła [Ładowanie] tej jednostki - 1)  
-[Przed Atakiem] ta Umiejętność nakłada dodatkowo tyle Siły [Podpalenie], ile wynosi (Siła [Ładowanie] tej jednostki - 1) (maks. 2)  
-[Przed Atakiem] zyskuje +(najwyższy Rezonans + 1) Licznika [Ładowanie] (maks. 7)  
-- jeżeli Licznik [Ładowanie] tej jednostki wynosi 3 lub mniej, dodatkowo zyskuje 3  
-[Przed Atakiem] zużywa maks. 15 Licznika [Ładowanie] i zadaje +3% obrażeń za każdy zużyty Licznik [Ładowanie] (maks. 45%)  
-[Koniec Ataku] jeżeli efekty przed atakiem zużyły 15 Licznika [Ładowanie], zyskuje +5 Licznika [Ładowanie]  
-Moneta 1: [Przy Trafieniu] Nakłada 3 [Podpalenie]  
-Moneta 1: [Przy Trafieniu] jeżeli cel ma [Mikrochip Rejestracji Mieszkańców] lub [Spętanie], nakłada +2 Licznika [Podpalenie]  
-Moneta 2: [Przy Trafieniu] Zwiększa własny Licznik [Ładowanie] o 2  
+- za każde 6 Siły [Oparzenie] na celu głównym  
+- tyle, ile wynosi (Siła [Ładunek] tej jednostki - 1)  
+[Przed Atakiem] ta Umiejętność nakłada dodatkowo tyle Siły [Oparzenie], ile wynosi (Siła [Ładunek] tej jednostki - 1) (maks. 2)  
+[Przed Atakiem] zyskuje +(najwyższy Rezonans + 1) Licznika [Ładunek] (maks. 7)  
+- jeżeli Licznik [Ładunek] tej jednostki wynosi 3 lub mniej, dodatkowo zyskuje 3  
+[Przed Atakiem] zużywa maks. 15 Licznika [Ładunek] i zadaje +3% obrażeń za każdy zużyty Licznik [Ładunek] (maks. 45%)  
+[Koniec Ataku] jeżeli efekty przed atakiem zużyły 15 Licznika [Ładunek], zyskuje +5 Licznika [Ładunek]  
+Moneta 1: [Przy Trafieniu] Nakłada 3 [Oparzenie]  
+Moneta 1: [Przy Trafieniu] jeżeli cel ma [Mikrochip Rejestracji Mieszkańców] lub [Spętanie], nakłada +2 Licznika [Oparzenie]  
+Moneta 2: [Przy Trafieniu] Zwiększa własny Licznik [Ładunek] o 2  
 Moneta 2: [Przy Trafieniu] nakłada 2 [Mikrochip Rejestracji Mieszkańców]  
 Moneta 2: [Przy Trafieniu] Nakłada w następnej turze 1 [Spętanie]
 
@@ -655,46 +655,46 @@ Moneta 2: [Przy Trafieniu] Nakłada w następnej turze 1 [Spętanie]
 *Od ulepszenia 1:* [Bez Rozróżnienia]  
 Atakuje losowy cel  
 Moc Monety +1 przy spełnieniu poniższych warunków (maks. 3)  
-- za każde 6 Siły [Podpalenie] na celu głównym  
-- tyle, ile wynosi (Siła [Ładowanie] tej jednostki - 1)  
-[Przed Atakiem] zyskuje +(najwyższy Rezonans + 3) Licznika [Ładowanie] (maks. 10)  
-[Przed Atakiem] zadaje +(Siła [Ładowanie] tej jednostki + Licznik - 1)% obrażeń (maks. 20%)  
-[Przy Zabiciu] zyskuje +4 Licznika [Ładowanie]  
-Moneta 1: [Przy Trafieniu] Zwiększa Licznik [Podpalenie] celu o 1  
+- za każde 6 Siły [Oparzenie] na celu głównym  
+- tyle, ile wynosi (Siła [Ładunek] tej jednostki - 1)  
+[Przed Atakiem] zyskuje +(najwyższy Rezonans + 3) Licznika [Ładunek] (maks. 10)  
+[Przed Atakiem] zadaje +(Siła [Ładunek] tej jednostki + Licznik - 1)% obrażeń (maks. 20%)  
+[Przy Zabiciu] zyskuje +4 Licznika [Ładunek]  
+Moneta 1: [Przy Trafieniu] Zwiększa Licznik [Oparzenie] celu o 1  
 Moneta 1: [Przy Trafieniu] nakłada 1 [Mikrochip Rejestracji Mieszkańców]  
 Moneta 1: [Przy Trafieniu] Nakłada w następnej turze 1 [Spętanie]
 
 *Od ulepszenia 3:* [Bez Rozróżnienia]  
 Atakuje losowy cel  
 Moc Monety +1 przy spełnieniu poniższych warunków (maks. 3)  
-- za każde 6 Siły [Podpalenie] na celu głównym  
-- tyle, ile wynosi (Siła [Ładowanie] tej jednostki - 1)  
-[Przed Atakiem] zyskuje +(najwyższy Rezonans + 3) Licznika [Ładowanie] (maks. 10)  
-[Przed Atakiem] zadaje +((Siła [Ładowanie] tej jednostki + Licznik - 1) x 2)% obrażeń (maks. 40%)  
+- za każde 6 Siły [Oparzenie] na celu głównym  
+- tyle, ile wynosi (Siła [Ładunek] tej jednostki - 1)  
+[Przed Atakiem] zyskuje +(najwyższy Rezonans + 3) Licznika [Ładunek] (maks. 10)  
+[Przed Atakiem] zadaje +((Siła [Ładunek] tej jednostki + Licznik - 1) x 2)% obrażeń (maks. 40%)  
 [Przy Zabiciu]  
-- zyskuje +4 Licznika [Ładowanie]  
+- zyskuje +4 Licznika [Ładunek]  
 - następnej tury zyskuje 1 [Wzrost Obrażeń] (1 raz na turę)  
-Moneta 1: [Przy Trafieniu] Zwiększa Licznik [Podpalenie] celu o 2  
+Moneta 1: [Przy Trafieniu] Zwiększa Licznik [Oparzenie] celu o 2  
 Moneta 1: [Przy Trafieniu] nakłada 1 [Mikrochip Rejestracji Mieszkańców]  
 Moneta 1: [Przy Trafieniu] Nakłada w następnej turze 1 [Spętanie]  
-Moneta 2: [Początek Monety] zużywa maks. 8 Licznika [Ładowanie]  
-Moneta 2: [Przy Trafieniu] jeżeli ta Moneta zużyła Licznik [Ładowanie], zadaje obrażenia Zazdrości równe (zużyty Licznik [Ładowanie] x 5)% końcowych obrażeń tej Monety (min. 5%, maks. 40%)
+Moneta 2: [Początek Monety] zużywa maks. 8 Licznika [Ładunek]  
+Moneta 2: [Przy Trafieniu] jeżeli ta Moneta zużyła Licznik [Ładunek], zadaje obrażenia Zazdrości równe (zużyty Licznik [Ładunek] x 5)% końcowych obrażeń tej Monety (min. 5%, maks. 40%)
 
 *Od ulepszenia 4:* [Bez Rozróżnienia]  
 Atakuje losowy cel  
 Moc Monety +1 przy spełnieniu poniższych warunków (maks. 3)  
-- za każde 6 Siły [Podpalenie] na celu głównym  
-- tyle, ile wynosi (Siła [Ładowanie] tej jednostki - 1)  
-[Przed Atakiem] zyskuje +(najwyższy Rezonans + 3) Licznika [Ładowanie] (maks. 10)  
-[Przed Atakiem] zadaje +((Siła [Ładowanie] tej jednostki + Licznik - 1) x 3)% obrażeń (maks. 60%)  
+- za każde 6 Siły [Oparzenie] na celu głównym  
+- tyle, ile wynosi (Siła [Ładunek] tej jednostki - 1)  
+[Przed Atakiem] zyskuje +(najwyższy Rezonans + 3) Licznika [Ładunek] (maks. 10)  
+[Przed Atakiem] zadaje +((Siła [Ładunek] tej jednostki + Licznik - 1) x 3)% obrażeń (maks. 60%)  
 [Przy Zabiciu]  
-- zyskuje +4 Licznika [Ładowanie]  
+- zyskuje +4 Licznika [Ładunek]  
 - następnej tury zyskuje 1 [Wzrost Obrażeń] (1 raz na turę)  
-Moneta 1: [Przy Trafieniu] Zwiększa Licznik [Podpalenie] celu o 3  
+Moneta 1: [Przy Trafieniu] Zwiększa Licznik [Oparzenie] celu o 3  
 Moneta 1: [Przy Trafieniu] nakłada 2 [Mikrochip Rejestracji Mieszkańców]  
 Moneta 1: [Przy Trafieniu] Nakłada w następnej turze 1 [Spętanie]  
-Moneta 2: [Początek Monety] zużywa maks. 8 Licznika [Ładowanie]  
-Moneta 2: [Przy Trafieniu] jeżeli ta Moneta zużyła Licznik [Ładowanie], zadaje obrażenia Zazdrości równe (zużyty Licznik [Ładowanie] x 5)% końcowych obrażeń tej Monety (min. 5%, maks. 40%)
+Moneta 2: [Początek Monety] zużywa maks. 8 Licznika [Ładunek]  
+Moneta 2: [Przy Trafieniu] jeżeli ta Moneta zużyła Licznik [Ładunek], zadaje obrażenia Zazdrości równe (zużyty Licznik [Ładunek] x 5)% końcowych obrażeń tej Monety (min. 5%, maks. 40%)
 
 ## Kwestie E.G.O
 

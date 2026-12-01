@@ -12,7 +12,7 @@
 
 ### Etap 4-1 · Wszyscy Wysiadają
 
-*Miejsce: Wnętrze Mephistophelesa*
+*Miejsce: Na pokładzie Mephistophelesa*
 
 > Gdy oprzytomniałem, pośrodku rzekomo spokojnego Gniazda ujrzałem konających Grzeszników. A tuż przede mną… Zacząłem po kolei odtwarzać w pamięci, jak do tego doszło.
 

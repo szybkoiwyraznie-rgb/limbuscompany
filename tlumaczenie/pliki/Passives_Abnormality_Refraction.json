@@ -45,7 +45,7 @@
       "en_sha256": "3756c19b425e40fff145e8bb3142c59f84f8952fbc8e426fe76dd81dccb90ee6"
     },
     "dataList[id=851901].desc": {
-      "pl": "na początku tury, jeżeli ma 10+ Liczników Ładowania, zmienia wzór zachowania.",
+      "pl": "na początku tury, jeżeli ma 10+ Liczników Ładunku, zmienia wzór zachowania.",
       "kr_sha256": "289e61cba8c519266fa46f6e7572565c95f7b394b952ae19d3291349964b4a60",
       "en_sha256": "f6ffdd9c364f1898ea3f201c81273a94b8a8ec06f29f39fe5a35d09a2a542b1d",
       "origin": "ai"

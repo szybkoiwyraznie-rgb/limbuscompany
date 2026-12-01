@@ -1,7 +1,7 @@
 {
   "entries": {
     "dataList[id=AaCeSeBa].desc": {
-      "pl": "Na koniec tury Licznik Oddechu w następnej turze rośnie o {1}.\nZnika przy 0 Licznika Ładowania.",
+      "pl": "Na koniec tury Licznik Oddechu w następnej turze rośnie o {1}.\nZnika przy 0 Licznika Ładunku.",
       "kr_sha256": "8e41c40cd0deb6b2b3adcfbca923bd6960efe758e7a68e1929fc3cb6711404c3",
       "en_sha256": "d9dfa2179c7b69bc4e097b4b020201683f6322a705e70fdd7655de1e4e159a85",
       "origin": "ai"

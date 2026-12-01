@@ -8,16 +8,16 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr          | Wartość                                                             |
-| ----------------- | ------------------------------------------------------------------- |
-| Poziom            | 3                                                                   |
-| HP                | 34 (+1,17 za poziom)                                                |
-| Szybkość          | 2–5                                                                 |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                              |
-| Progi przełamania | 40% / 20%                                                           |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                      |
-| Typ paniki        | Skurczenie                                                          |
-| Odporności        | Kłucie ×0,75; Obuch ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                    |
+| ----------------- | -------------------------------------------------------------------------- |
+| Poziom            | 3                                                                          |
+| HP                | 34 (+1,17 za poziom)                                                       |
+| Szybkość          | 2–5                                                                        |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                                     |
+| Progi przełamania | 40% / 20%                                                                  |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                             |
+| Typ paniki        | Skurczenie                                                                 |
+| Odporności        | Przebicie ×0,75; Uderzenie ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
 **Efekt Paniki:** Początek Tury: zyskaj 4 Spadek Mocy Ataku
@@ -26,15 +26,15 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 ##### Umiejętność: Pacyfikacja (×3)
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          5 |         +8 |      1 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Uderzenie |          5 |         +8 |      1 |    1 |
 
 ##### Umiejętność: Szturm
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          3 |         +2 |      3 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Uderzenie |          3 |         +2 |      3 |    1 |
 
 ##### Umiejętność: Aktywacja pocisków HP
 
@@ -44,9 +44,9 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 ##### Umiejętność: Obezwładnienie celu
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          5 |         +2 |      3 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Uderzenie |          5 |         +2 |      3 |    1 |
 
 **Pasywki:**
 
@@ -58,16 +58,16 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr          | Wartość                                                                                                                               |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | 3                                                                                                                                     |
-| HP                | 150 (+5,17 za poziom)                                                                                                                 |
-| Szybkość          | 2–5                                                                                                                                   |
-| Sloty akcji       | start: 3/3/3 · maks. 3                                                                                                                |
-| Progi przełamania | 40% / 20%                                                                                                                             |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                        |
-| Typ paniki        | Skurczenie                                                                                                                            |
-| Odporności        | Cięcie ×2; Kłucie ×0,75; Gniew ×2 (Zabójcza); Lenistwo ×1,5 (Słaba); Pycha ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                  |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | 3                                                                                                                                        |
+| HP                | 150 (+5,17 za poziom)                                                                                                                    |
+| Szybkość          | 2–5                                                                                                                                      |
+| Sloty akcji       | start: 3/3/3 · maks. 3                                                                                                                   |
+| Progi przełamania | 40% / 20%                                                                                                                                |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                           |
+| Typ paniki        | Skurczenie                                                                                                                               |
+| Odporności        | Cięcie ×2; Przebicie ×0,75; Gniew ×2 (Zabójcza); Lenistwo ×1,5 (Słaba); Pycha ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
 **Efekt Paniki:** Początek Tury: zyskaj 4 Spadek Mocy Ataku
@@ -76,21 +76,21 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 ##### Umiejętność: Wykryto OPZ (×3)
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          5 |         +6 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Uderzenie |          5 |         +6 |      1 |    1 |
 
 ##### Umiejętność: Obezwładnienie
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          4 |         +3 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Uderzenie |          4 |         +3 |      2 |    1 |
 
 ##### Umiejętność: Blokada OPZ
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          3 |         +3 |      4 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Uderzenie |          3 |         +3 |      4 |    1 |
 
 **Pasywki:**
 
@@ -110,7 +110,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 | Progi przełamania | 40%                                            |
 | Poczytalność      | Niskie Morale przy SP -15 · Panika przy SP -45 |
 | Typ paniki        | Skurczenie                                     |
-| Odporności        | Cięcie ×2; Kłucie ×0,75; Obuch ×0,75           |
+| Odporności        | Cięcie ×2; Przebicie ×0,75; Uderzenie ×0,75    |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
 **Efekt Paniki:** Początek Tury: zyskaj 4 Spadek Mocy Ataku
@@ -140,7 +140,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 | Progi przełamania | 60%                                            |
 | Poczytalność      | Niskie Morale przy SP -15 · Panika przy SP -45 |
 | Typ paniki        | Skurczenie                                     |
-| Odporności        | Cięcie ×2; Kłucie ×0,75; Obuch ×0,75           |
+| Odporności        | Cięcie ×2; Przebicie ×0,75; Uderzenie ×0,75    |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
 **Efekt Paniki:** Początek Tury: zyskaj 4 Spadek Mocy Ataku
@@ -149,15 +149,15 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 ##### Umiejętność: Pchnięcie (×3)
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          2 |         +6 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Przebicie |          2 |         +6 |      1 |    1 |
 
 ##### Umiejętność: Szybkie dźgnięcia
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          2 |         +1 |      3 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Przebicie |          2 |         +1 |      3 |    1 |
 
 **Pasywki:**
 
@@ -176,7 +176,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 | Progi przełamania | 50%                                            |
 | Poczytalność      | Niskie Morale przy SP -15 · Panika przy SP -45 |
 | Typ paniki        | Skurczenie                                     |
-| Odporności        | Cięcie ×2; Kłucie ×0,75; Obuch ×0,75           |
+| Odporności        | Cięcie ×2; Przebicie ×0,75; Uderzenie ×0,75    |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
 **Efekt Paniki:** Początek Tury: zyskaj 4 Spadek Mocy Ataku
@@ -212,7 +212,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 | Progi przełamania | 40%                                            |
 | Poczytalność      | Niskie Morale przy SP -15 · Panika przy SP -45 |
 | Typ paniki        | Skurczenie                                     |
-| Odporności        | Cięcie ×2; Kłucie ×0,75; Obuch ×0,75           |
+| Odporności        | Cięcie ×2; Przebicie ×0,75; Uderzenie ×0,75    |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
 **Efekt Paniki:** Początek Tury: zyskaj 4 Spadek Mocy Ataku
@@ -248,7 +248,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 | Progi przełamania | 60%                                            |
 | Poczytalność      | Niskie Morale przy SP -15 · Panika przy SP -45 |
 | Typ paniki        | Skurczenie                                     |
-| Odporności        | Cięcie ×2; Kłucie ×0,75; Obuch ×0,75           |
+| Odporności        | Cięcie ×2; Przebicie ×0,75; Uderzenie ×0,75    |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
 **Efekt Paniki:** Początek Tury: zyskaj 4 Spadek Mocy Ataku
@@ -257,15 +257,15 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 ##### Umiejętność: Pchnięcie (×3)
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          2 |         +7 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Przebicie |          2 |         +7 |      1 |    1 |
 
 ##### Umiejętność: Szybkie dźgnięcia
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          2 |         +2 |      3 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Przebicie |          2 |         +2 |      3 |    1 |
 
 **Pasywki:**
 
@@ -284,7 +284,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 | Progi przełamania | 50%                                            |
 | Poczytalność      | Niskie Morale przy SP -15 · Panika przy SP -45 |
 | Typ paniki        | Skurczenie                                     |
-| Odporności        | Cięcie ×2; Kłucie ×0,75; Obuch ×0,75           |
+| Odporności        | Cięcie ×2; Przebicie ×0,75; Uderzenie ×0,75    |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
 **Efekt Paniki:** Początek Tury: zyskaj 4 Spadek Mocy Ataku
@@ -320,7 +320,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 | Progi przełamania | 40%                                            |
 | Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki        | Skurczenie                                     |
-| Odporności        | Cięcie ×2; Kłucie ×0,75; Obuch ×0,75           |
+| Odporności        | Cięcie ×2; Przebicie ×0,75; Uderzenie ×0,75    |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
 **Efekt Paniki:** Początek Tury: zyskaj 4 Spadek Mocy Ataku
@@ -356,7 +356,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 | Progi przełamania | 60%                                            |
 | Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki        | Skurczenie                                     |
-| Odporności        | Cięcie ×2; Kłucie ×0,75; Obuch ×0,75           |
+| Odporności        | Cięcie ×2; Przebicie ×0,75; Uderzenie ×0,75    |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
 **Efekt Paniki:** Początek Tury: zyskaj 4 Spadek Mocy Ataku
@@ -365,15 +365,15 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 ##### Umiejętność: Pchnięcie (×3)
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Kłucie |          2 |         +9 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Przebicie |          2 |         +9 |      1 |    1 |
 
 ##### Umiejętność: Szybkie dźgnięcia
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Kłucie |          2 |         +1 |      4 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Przebicie |          2 |         +1 |      4 |    1 |
 
 **Pasywki:**
 
@@ -392,7 +392,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 | Progi przełamania | 50%                                            |
 | Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki        | Skurczenie                                     |
-| Odporności        | Cięcie ×2; Kłucie ×0,75; Obuch ×0,75           |
+| Odporności        | Cięcie ×2; Przebicie ×0,75; Uderzenie ×0,75    |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
 **Efekt Paniki:** Początek Tury: zyskaj 4 Spadek Mocy Ataku
@@ -428,7 +428,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 | Progi przełamania | 60% / 30%                                      |
 | Poczytalność      | Niskie Morale przy SP -30 · Panika przy SP -45 |
 | Typ paniki        | Wzburzenie                                     |
-| Odporności        | Cięcie ×2; Kłucie ×0,75; Obuch ×0,75           |
+| Odporności        | Cięcie ×2; Przebicie ×0,75; Uderzenie ×0,75    |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
 **Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
@@ -437,21 +437,21 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 ##### Umiejętność: Zawodzenie (×3)
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          3 |         +1 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Uderzenie |          3 |         +1 |      2 |    1 |
 
 ##### Umiejętność: Rozkaz obrony
 
-| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Obuch |          3 |         +6 |      1 |    1 |
+| Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Uderzenie |          3 |         +6 |      1 |    1 |
 
 ##### Umiejętność: Rozkaz natarcia
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Obuch |          4 |         +8 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Gniew  | Uderzenie |          4 |         +8 |      1 |    1 |
 
 ##### Umiejętność: Twardość (×2)
 
@@ -476,7 +476,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 | Progi przełamania | 60% / 30%                                      |
 | Poczytalność      | Niskie Morale przy SP -30 · Panika przy SP -45 |
 | Typ paniki        | Wzburzenie                                     |
-| Odporności        | Cięcie ×2; Kłucie ×0,75; Obuch ×0,75           |
+| Odporności        | Cięcie ×2; Przebicie ×0,75; Uderzenie ×0,75    |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
 **Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
@@ -485,27 +485,27 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 ##### Umiejętność: Zawodzenie (×3)
 
-| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Obuch |          3 |         +1 |      2 |    1 |
+| Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Uderzenie |          3 |         +1 |      2 |    1 |
 
 ##### Umiejętność: Rozkaz natarcia (×2)
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Obuch |          2 |         +8 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Gniew  | Uderzenie |          2 |         +8 |      1 |    1 |
 
 ##### Umiejętność: Fala mentalna
 
-| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Obuch |          4 |        +10 |      1 |    2 |
+| Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Uderzenie |          4 |        +10 |      1 |    2 |
 
 ##### Umiejętność: Rozkaz obrony
 
-| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Obuch |          3 |         +6 |      1 |    1 |
+| Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Uderzenie |          3 |         +6 |      1 |    1 |
 
 ##### Umiejętność: Twardość (×2)
 
@@ -530,7 +530,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 | Progi przełamania | 60% / 30%                                      |
 | Poczytalność      | Niskie Morale przy SP -30 · Panika przy SP -45 |
 | Typ paniki        | Przytłoczenie                                  |
-| Odporności        | Cięcie ×0,75; Kłucie ×2; Obuch ×0,75           |
+| Odporności        | Cięcie ×0,75; Przebicie ×2; Uderzenie ×0,75    |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
 **Efekt Paniki:** Nie wykonuje działań w tej turze.
@@ -539,21 +539,21 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 ##### Umiejętność: Wykryto intruza! (×3)
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          2 |         +3 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Pycha  | Uderzenie |          2 |         +3 |      2 |    1 |
 
 ##### Umiejętność: Ani drgnij! (×2)
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          3 |         +7 |      1 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Uderzenie |          3 |         +7 |      1 |    1 |
 
 ##### Umiejętność: Zaboli!
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Obuch |          2 |         +2 |      3 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Gniew  | Uderzenie |          2 |         +2 |      3 |    1 |
 
 #### Pewny siebie ochroniarz kasyna
 
@@ -568,7 +568,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 | Progi przełamania | 60% / 30%                                      |
 | Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki        | Przytłoczenie                                  |
-| Odporności        | Cięcie ×0,75; Kłucie ×2; Obuch ×0,75           |
+| Odporności        | Cięcie ×0,75; Przebicie ×2; Uderzenie ×0,75    |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
 **Efekt Paniki:** Nie wykonuje działań w tej turze.
@@ -577,21 +577,21 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 ##### Umiejętność: Wykryto intruza! (×3)
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          2 |         +3 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Pycha  | Uderzenie |          2 |         +3 |      2 |    1 |
 
 ##### Umiejętność: Stój, gdzie stoisz! (×2)
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          3 |         +2 |      2 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Uderzenie |          3 |         +2 |      2 |    1 |
 
 ##### Umiejętność: Zaboli!
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Obuch |          2 |         +2 |      3 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Gniew  | Uderzenie |          2 |         +2 |      3 |    1 |
 
 #### Opanowany ochroniarz kasyna
 
@@ -606,7 +606,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 | Progi przełamania | 60% / 30%                                      |
 | Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki        | Przytłoczenie                                  |
-| Odporności        | Cięcie ×0,75; Kłucie ×2; Obuch ×0,75           |
+| Odporności        | Cięcie ×0,75; Przebicie ×2; Uderzenie ×0,75    |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
 **Efekt Paniki:** Nie wykonuje działań w tej turze.
@@ -615,15 +615,15 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 ##### Umiejętność: Wykryto intruza! (×3)
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          2 |         +3 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Pycha  | Uderzenie |          2 |         +3 |      2 |    1 |
 
 ##### Umiejętność: Zaboli! (×2)
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Obuch |          2 |         +2 |      3 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Gniew  | Uderzenie |          2 |         +2 |      3 |    1 |
 
 #### Wesoły mariachi
 
@@ -638,7 +638,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 | Progi przełamania | 70% / 40%                                      |
 | Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki        | Skurczenie                                     |
-| Odporności        | Cięcie ×0,75; Kłucie ×2; Obuch ×0,75           |
+| Odporności        | Cięcie ×0,75; Przebicie ×2; Uderzenie ×0,75    |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
 **Efekt Paniki:** Początek Tury: zyskaj 4 Spadek Mocy Ataku
@@ -647,9 +647,9 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 ##### Umiejętność: Zatańczmy~ (×2)
 
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Kłucie |          2 |         +1 |      3 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Przebicie |          2 |         +1 |      3 |    1 |
 
 ##### Umiejętność: Taniec pokoju (×2)
 
@@ -682,7 +682,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 | Progi przełamania | 70% / 40%                                      |
 | Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki        | Skurczenie                                     |
-| Odporności        | Cięcie ×0,75; Kłucie ×2; Obuch ×0,75           |
+| Odporności        | Cięcie ×0,75; Przebicie ×2; Uderzenie ×0,75    |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
 **Efekt Paniki:** Początek Tury: zyskaj 4 Spadek Mocy Ataku
@@ -691,9 +691,9 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 ##### Umiejętność: Zatańczmy~ (×2)
 
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Kłucie |          2 |         +1 |      3 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Przebicie |          2 |         +1 |      3 |    1 |
 
 ##### Umiejętność: Taniec namiętności (×2)
 
@@ -709,9 +709,9 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 ##### Umiejętność: Wesołe dźgnięcia
 
-| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Kłucie |          2 |         +1 |      4 |    1 |
+| Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Przebicie |          2 |         +1 |      4 |    1 |
 
 #### Groźny członek Tieqiu
 
@@ -726,7 +726,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 | Progi przełamania | 60% / 30%                                      |
 | Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki        | Wzburzenie                                     |
-| Odporności        | Cięcie ×0,75; Kłucie ×2; Obuch ×0,75           |
+| Odporności        | Cięcie ×0,75; Przebicie ×2; Uderzenie ×0,75    |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
 **Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
@@ -735,9 +735,9 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 ##### Umiejętność: Krwawe powitanie (×2)
 
-| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Kłucie |          9 |         −4 |      1 |    1 |
+| Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Przebicie |          9 |         −4 |      1 |    1 |
 
 ##### Umiejętność: Rozedrę cię, ino patrz (×3)
 
@@ -753,9 +753,9 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 ##### Umiejętność: Ej!
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |         13 |        −10 |      1 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Uderzenie |         13 |        −10 |      1 |    1 |
 
 #### Rozgrzewający się członek Tieqiu
 
@@ -770,7 +770,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 | Progi przełamania | 60% / 30%                                      |
 | Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki        | Wzburzenie                                     |
-| Odporności        | Cięcie ×0,75; Kłucie ×2; Obuch ×0,75           |
+| Odporności        | Cięcie ×0,75; Przebicie ×2; Uderzenie ×0,75    |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
 **Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
@@ -779,9 +779,9 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 ##### Umiejętność: Grad wyzwisk (×2)
 
-| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Kłucie |          5 |         −1 |      2 |    1 |
+| Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Przebicie |          5 |         −1 |      2 |    1 |
 
 ##### Umiejętność: Łeb ci rozwalę, ino patrz (×3)
 
@@ -797,9 +797,9 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 ##### Umiejętność: Ej!
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |         13 |        −10 |      1 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Uderzenie |         13 |        −10 |      1 |    1 |
 
 #### Szef ochrony kasyna
 
@@ -814,7 +814,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 | Progi przełamania | 60% / 30%                                      |
 | Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki        | Wzburzenie                                     |
-| Odporności        | Cięcie ×0,75; Kłucie ×2; Obuch ×0,75           |
+| Odporności        | Cięcie ×0,75; Przebicie ×2; Uderzenie ×0,75    |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
 **Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
@@ -823,9 +823,9 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 ##### Umiejętność: Namierzono intruza (×2)
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          2 |         +1 |      3 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Pycha  | Uderzenie |          2 |         +1 |      3 |    1 |
 
 ##### Umiejętność: Nie ma mowy (×2)
 
@@ -835,15 +835,15 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 ##### Umiejętność: Ostrożne powstrzymanie
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          3 |         +4 |      2 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Uderzenie |          3 |         +4 |      2 |    1 |
 
 ##### Umiejętność: Bezwzględne obezwładnienie
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Obuch |          3 |         +2 |      3 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Gniew  | Uderzenie |          3 |         +2 |      3 |    1 |
 
 #### Aida
 
@@ -858,7 +858,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 | Progi przełamania | 70% / 40%                                      |
 | Poczytalność      | Niskie Morale przy SP -30 · Panika przy SP -45 |
 | Typ paniki        | Skurczenie                                     |
-| Odporności        | Cięcie ×0,75; Kłucie ×2; Obuch ×0,75           |
+| Odporności        | Cięcie ×0,75; Przebicie ×2; Uderzenie ×0,75    |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
 **Efekt Paniki:** Początek Tury: zyskaj 4 Spadek Mocy Ataku
@@ -867,15 +867,15 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 ##### Umiejętność: Porywający taniec namiętności (×2)
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          2 |         +1 |      4 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Uderzenie |          2 |         +1 |      4 |    1 |
 
 ##### Umiejętność: Tylko na tyle cię stać? (×2)
 
-| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Obuch |          4 |         +8 |      1 |    1 |
+| Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Uderzenie |          4 |         +8 |      1 |    1 |
 
 ##### Umiejętność: ¡Excelente! (×2)
 
@@ -885,21 +885,21 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 ##### Umiejętność: Ostro!
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Obuch |          3 |         +3 |      2 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Uderzenie |          3 |         +3 |      2 |    1 |
 
 ##### Umiejętność: Zwinnie~
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Obuch |          4 |         +2 |      2 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Uderzenie |          4 |         +2 |      2 |    1 |
 
 ##### Umiejętność: Impreza z piniatą~!
 
-| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Obuch |          3 |         +2 |      4 |    1 |
+| Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Uderzenie |          3 |         +2 |      4 |    1 |
 
 **Pasywki:**
 
@@ -920,7 +920,7 @@ przy 20+ Poczytalności, zyskuje 1 Wzrost Mocy Ataku i 1 Wzrost Mocy Obrony na p
 | Progi przełamania | 60% / 30%                                      |
 | Poczytalność      | Niskie Morale przy SP -25 · Panika przy SP -45 |
 | Typ paniki        | Przytłoczenie                                  |
-| Odporności        | Cięcie ×0,75; Kłucie ×0,75; Obuch ×2           |
+| Odporności        | Cięcie ×0,75; Przebicie ×0,75; Uderzenie ×2    |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
 **Efekt Paniki:** Nie wykonuje działań w tej turze.
@@ -929,21 +929,21 @@ przy 20+ Poczytalności, zyskuje 1 Wzrost Mocy Ataku i 1 Wzrost Mocy Obrony na p
 
 ##### Umiejętność: Wbicie (×3)
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Kłucie |          2 |         +3 |      3 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Pycha  | Przebicie |          2 |         +3 |      3 |    1 |
 
 ##### Umiejętność: Przybijanie gwoździem (×2)
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Kłucie |          4 |         +3 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Pycha  | Przebicie |          4 |         +3 |      2 |    1 |
 
 ##### Umiejętność: Sąd nad herezją
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          8 |         −3 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Uderzenie |          8 |         −3 |      2 |    1 |
 
 **Pasywki:**
 
@@ -962,7 +962,7 @@ przy 20+ Poczytalności, zyskuje 1 Wzrost Mocy Ataku i 1 Wzrost Mocy Obrony na p
 | Progi przełamania | 60% / 30%                                      |
 | Poczytalność      | Niskie Morale przy SP -25 · Panika przy SP -45 |
 | Typ paniki        | Przytłoczenie                                  |
-| Odporności        | Cięcie ×0,75; Kłucie ×0,75; Obuch ×2           |
+| Odporności        | Cięcie ×0,75; Przebicie ×0,75; Uderzenie ×2    |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
 **Efekt Paniki:** Nie wykonuje działań w tej turze.
@@ -971,21 +971,21 @@ przy 20+ Poczytalności, zyskuje 1 Wzrost Mocy Ataku i 1 Wzrost Mocy Obrony na p
 
 ##### Umiejętność: Stukanie (×3)
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          4 |         +2 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Pycha  | Uderzenie |          4 |         +2 |      2 |    1 |
 
 ##### Umiejętność: Młotkowanie (×2)
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          4 |         +8 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Pycha  | Uderzenie |          4 |         +8 |      1 |    1 |
 
 ##### Umiejętność: Sąd nad herezją
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          8 |         −3 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Uderzenie |          8 |         −3 |      2 |    1 |
 
 **Pasywki:**
 
@@ -1004,7 +1004,7 @@ przy 20+ Poczytalności, zyskuje 1 Wzrost Mocy Ataku i 1 Wzrost Mocy Obrony na p
 | Progi przełamania | 60% / 30%                                      |
 | Poczytalność      | Niskie Morale przy SP -25 · Panika przy SP -45 |
 | Typ paniki        | Przytłoczenie                                  |
-| Odporności        | Cięcie ×0,75; Kłucie ×0,75; Obuch ×2           |
+| Odporności        | Cięcie ×0,75; Przebicie ×0,75; Uderzenie ×2    |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
 **Efekt Paniki:** Nie wykonuje działań w tej turze.
@@ -1013,21 +1013,21 @@ przy 20+ Poczytalności, zyskuje 1 Wzrost Mocy Ataku i 1 Wzrost Mocy Obrony na p
 
 ##### Umiejętność: Przybijanie gwoździem (×2)
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Kłucie |          4 |         +3 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Pycha  | Przebicie |          4 |         +3 |      2 |    1 |
 
 ##### Umiejętność: Młotkowanie (×2)
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          4 |         +8 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Pycha  | Uderzenie |          4 |         +8 |      1 |    1 |
 
 ##### Umiejętność: Sąd nad herezją
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          8 |         −3 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Uderzenie |          8 |         −3 |      2 |    1 |
 
 **Pasywki:**
 
@@ -1046,7 +1046,7 @@ przy 20+ Poczytalności, zyskuje 1 Wzrost Mocy Ataku i 1 Wzrost Mocy Obrony na p
 | Progi przełamania | 60% / 30%                                      |
 | Poczytalność      | Niskie Morale przy SP -25 · Panika przy SP -45 |
 | Typ paniki        | Skurczenie                                     |
-| Odporności        | Cięcie ×0,75; Kłucie ×0,75; Obuch ×2           |
+| Odporności        | Cięcie ×0,75; Przebicie ×0,75; Uderzenie ×2    |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
 **Efekt Paniki:** Początek Tury: zyskaj 4 Spadek Mocy Ataku
@@ -1055,9 +1055,9 @@ przy 20+ Poczytalności, zyskuje 1 Wzrost Mocy Ataku i 1 Wzrost Mocy Obrony na p
 
 ##### Umiejętność: Brutalne przybijanie (×2)
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Kłucie |          3 |         +3 |      3 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Pycha  | Przebicie |          3 |         +3 |      3 |    1 |
 
 ##### Umiejętność: Jak śmiesz! (×2)
 
@@ -1067,15 +1067,15 @@ przy 20+ Poczytalności, zyskuje 1 Wzrost Mocy Ataku i 1 Wzrost Mocy Obrony na p
 
 ##### Umiejętność: Napastliwe kazanie
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          4 |         +3 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Przebicie |          4 |         +3 |      2 |    1 |
 
 ##### Umiejętność: Brutalny sąd nad herezją
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Obuch |          6 |         −1 |      3 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Gniew  | Uderzenie |          6 |         −1 |      3 |    1 |
 
 **Pasywki:**
 
@@ -1095,7 +1095,7 @@ przy 20+ Poczytalności, zyskuje 1 Wzrost Mocy Ataku i 1 Wzrost Mocy Obrony na p
 | Progi przełamania | 60% / 30%                                      |
 | Poczytalność      | Niskie Morale przy SP -25 · Panika przy SP -45 |
 | Typ paniki        | Skurczenie                                     |
-| Odporności        | Cięcie ×0,75; Kłucie ×0,75; Obuch ×2           |
+| Odporności        | Cięcie ×0,75; Przebicie ×0,75; Uderzenie ×2    |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
 **Efekt Paniki:** Początek Tury: zyskaj 4 Spadek Mocy Ataku
@@ -1104,9 +1104,9 @@ przy 20+ Poczytalności, zyskuje 1 Wzrost Mocy Ataku i 1 Wzrost Mocy Obrony na p
 
 ##### Umiejętność: Zawzięte młotkowanie (×2)
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          2 |         +5 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Pycha  | Uderzenie |          2 |         +5 |      2 |    1 |
 
 ##### Umiejętność: Jak śmiesz! (×2)
 
@@ -1116,15 +1116,15 @@ przy 20+ Poczytalności, zyskuje 1 Wzrost Mocy Ataku i 1 Wzrost Mocy Obrony na p
 
 ##### Umiejętność: Przytłaczające kazanie
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          5 |         +9 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Uderzenie |          5 |         +9 |      1 |    1 |
 
 ##### Umiejętność: Brutalny sąd nad herezją
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Obuch |          6 |         −1 |      3 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Gniew  | Uderzenie |          6 |         −1 |      3 |    1 |
 
 **Pasywki:**
 
@@ -1144,7 +1144,7 @@ przy 20+ Poczytalności, zyskuje 1 Wzrost Mocy Ataku i 1 Wzrost Mocy Obrony na p
 | Progi przełamania | 60% / 30%                                      |
 | Poczytalność      | Niskie Morale przy SP -25 · Panika przy SP -45 |
 | Typ paniki        | Skurczenie                                     |
-| Odporności        | Cięcie ×0,75; Kłucie ×0,75; Obuch ×2           |
+| Odporności        | Cięcie ×0,75; Przebicie ×0,75; Uderzenie ×2    |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
 **Efekt Paniki:** Początek Tury: zyskaj 4 Spadek Mocy Ataku
@@ -1153,27 +1153,27 @@ przy 20+ Poczytalności, zyskuje 1 Wzrost Mocy Ataku i 1 Wzrost Mocy Obrony na p
 
 ##### Umiejętność: Brutalne przybijanie (×2)
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Kłucie |          3 |         +3 |      3 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Pycha  | Przebicie |          3 |         +3 |      3 |    1 |
 
 ##### Umiejętność: Zawzięte młotkowanie (×2)
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          2 |         +5 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Pycha  | Uderzenie |          2 |         +5 |      2 |    1 |
 
 ##### Umiejętność: Przytłaczające kazanie
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          5 |         +9 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Uderzenie |          5 |         +9 |      1 |    1 |
 
 ##### Umiejętność: Brutalny sąd nad herezją
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Obuch |          6 |         −1 |      3 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Gniew  | Uderzenie |          6 |         −1 |      3 |    1 |
 
 **Pasywki:**
 
@@ -1193,7 +1193,7 @@ przy 20+ Poczytalności, zyskuje 1 Wzrost Mocy Ataku i 1 Wzrost Mocy Obrony na p
 | Progi przełamania | 60% / 30%                                      |
 | Poczytalność      | Niskie Morale przy SP -25 · Panika przy SP -45 |
 | Typ paniki        | Skurczenie                                     |
-| Odporności        | Cięcie ×0,75; Kłucie ×0,75; Obuch ×2           |
+| Odporności        | Cięcie ×0,75; Przebicie ×0,75; Uderzenie ×2    |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
 **Efekt Paniki:** Początek Tury: zyskaj 4 Spadek Mocy Ataku
@@ -1202,9 +1202,9 @@ przy 20+ Poczytalności, zyskuje 1 Wzrost Mocy Ataku i 1 Wzrost Mocy Obrony na p
 
 ##### Umiejętność: Przebijający gwóźdź (×2)
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Kłucie |          3 |         +8 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Pycha  | Przebicie |          3 |         +8 |      1 |    1 |
 
 ##### Umiejętność: Twarda wiara (×2)
 
@@ -1214,15 +1214,15 @@ przy 20+ Poczytalności, zyskuje 1 Wzrost Mocy Ataku i 1 Wzrost Mocy Obrony na p
 
 ##### Umiejętność: Zbiórka
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          4 |         +5 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Przebicie |          4 |         +5 |      2 |    1 |
 
 ##### Umiejętność: Ciężki sąd nad herezją
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Obuch |          7 |         −2 |      3 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Gniew  | Uderzenie |          7 |         −2 |      3 |    1 |
 
 **Pasywki:**
 
@@ -1242,7 +1242,7 @@ przy 20+ Poczytalności, zyskuje 1 Wzrost Mocy Ataku i 1 Wzrost Mocy Obrony na p
 | Progi przełamania | 60% / 30%                                      |
 | Poczytalność      | Niskie Morale przy SP -25 · Panika przy SP -45 |
 | Typ paniki        | Skurczenie                                     |
-| Odporności        | Cięcie ×0,75; Kłucie ×0,75; Obuch ×2           |
+| Odporności        | Cięcie ×0,75; Przebicie ×0,75; Uderzenie ×2    |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
 **Efekt Paniki:** Początek Tury: zyskaj 4 Spadek Mocy Ataku
@@ -1251,9 +1251,9 @@ przy 20+ Poczytalności, zyskuje 1 Wzrost Mocy Ataku i 1 Wzrost Mocy Obrony na p
 
 ##### Umiejętność: Młot władzy (×2)
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          4 |         +6 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Pycha  | Uderzenie |          4 |         +6 |      1 |    1 |
 
 ##### Umiejętność: Twarda wiara (×2)
 
@@ -1263,15 +1263,15 @@ przy 20+ Poczytalności, zyskuje 1 Wzrost Mocy Ataku i 1 Wzrost Mocy Obrony na p
 
 ##### Umiejętność: Jedność
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          4 |         +5 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Uderzenie |          4 |         +5 |      2 |    1 |
 
 ##### Umiejętność: Ciężki sąd nad herezją
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Obuch |          7 |         −2 |      3 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Gniew  | Uderzenie |          7 |         −2 |      3 |    1 |
 
 **Pasywki:**
 
@@ -1291,7 +1291,7 @@ przy 20+ Poczytalności, zyskuje 1 Wzrost Mocy Ataku i 1 Wzrost Mocy Obrony na p
 | Progi przełamania | 60% / 30%                                      |
 | Poczytalność      | Niskie Morale przy SP -25 · Panika przy SP -45 |
 | Typ paniki        | Skurczenie                                     |
-| Odporności        | Cięcie ×0,75; Kłucie ×0,75; Obuch ×2           |
+| Odporności        | Cięcie ×0,75; Przebicie ×0,75; Uderzenie ×2    |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
 **Efekt Paniki:** Początek Tury: zyskaj 4 Spadek Mocy Ataku
@@ -1300,27 +1300,27 @@ przy 20+ Poczytalności, zyskuje 1 Wzrost Mocy Ataku i 1 Wzrost Mocy Obrony na p
 
 ##### Umiejętność: Przebijający gwóźdź (×2)
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Kłucie |          3 |         +8 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Pycha  | Przebicie |          3 |         +8 |      1 |    1 |
 
 ##### Umiejętność: Młot władzy (×2)
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          4 |         +6 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Pycha  | Uderzenie |          4 |         +6 |      1 |    1 |
 
 ##### Umiejętność: Zbiórka
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          4 |         +5 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Przebicie |          4 |         +5 |      2 |    1 |
 
 ##### Umiejętność: Ciężki sąd nad herezją
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Obuch |          7 |         −2 |      3 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Gniew  | Uderzenie |          7 |         −2 |      3 |    1 |
 
 **Pasywki:**
 
@@ -1340,7 +1340,7 @@ przy 20+ Poczytalności, zyskuje 1 Wzrost Mocy Ataku i 1 Wzrost Mocy Obrony na p
 | Progi przełamania | 60% / 30%                                      |
 | Poczytalność      | Niskie Morale przy SP -30 · Panika przy SP -45 |
 | Typ paniki        | Wzburzenie                                     |
-| Odporności        | Kłucie ×0,5; Obuch ×2                          |
+| Odporności        | Przebicie ×0,5; Uderzenie ×2                   |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
 **Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
@@ -1349,15 +1349,15 @@ przy 20+ Poczytalności, zyskuje 1 Wzrost Mocy Ataku i 1 Wzrost Mocy Obrony na p
 
 ##### Umiejętność: Wbicie kołka (×3)
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Kłucie |          5 |         +1 |      3 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Pycha  | Przebicie |          5 |         +1 |      3 |    1 |
 
 ##### Umiejętność: Wbicie (×2)
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Kłucie |          4 |         +5 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Pycha  | Przebicie |          4 |         +5 |      2 |    1 |
 
 ##### Umiejętność: Niezłomna wiara (×2)
 
@@ -1373,27 +1373,27 @@ przy 20+ Poczytalności, zyskuje 1 Wzrost Mocy Ataku i 1 Wzrost Mocy Obrony na p
 
 ##### Umiejętność: Młoty moje…!
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          4 |         +6 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Przebicie |          4 |         +6 |      1 |    1 |
 
 ##### Umiejętność: Wypełnijcie wielkie dzieło…!
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          4 |         +6 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Przebicie |          4 |         +6 |      1 |    1 |
 
 ##### Umiejętność: Zostańcie… obmyci z grzechu!
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Obuch |          5 |         +5 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Gniew  | Uderzenie |          5 |         +5 |      2 |    1 |
 
 ##### Umiejętność: Zagłada heretyków
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |         11 |         −4 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Gniew  | Przebicie |         11 |         −4 |      2 |    1 |
 
 **Pasywki:**
 
@@ -1424,9 +1424,9 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 
 ##### Umiejętność: Słaby cios
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          2 |         +1 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Pycha  | Uderzenie |          2 |         +1 |      2 |    1 |
 
 #### Zbir-rachmistrz
 
@@ -1472,9 +1472,9 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 
 ##### Umiejętność: Niezgrabne dźgnięcie
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Kłucie |          3 |         +1 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Pycha  | Przebicie |          3 |         +1 |      1 |    1 |
 
 #### Zbir-rachmistrz
 
@@ -1520,9 +1520,9 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 
 ##### Umiejętność: Niezgrabne dźgnięcie
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Kłucie |          3 |         +1 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Pycha  | Przebicie |          3 |         +1 |      1 |    1 |
 
 #### Wygłodniały zbir
 
@@ -1545,9 +1545,9 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 
 ##### Umiejętność: Słaby cios
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          5 |         −3 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Pycha  | Uderzenie |          5 |         −3 |      1 |    1 |
 
 #### Zbir-rachmistrz
 
@@ -1595,9 +1595,9 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 
 ##### Umiejętność: Niezgrabne dźgnięcie
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Kłucie |          5 |         −2 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Pycha  | Przebicie |          5 |         −2 |      1 |    1 |
 
 #### Zbir-rachmistrz
 
@@ -1645,9 +1645,9 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 
 ##### Umiejętność: Niezgrabne dźgnięcie
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Kłucie |          4 |         +1 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Pycha  | Przebicie |          4 |         +1 |      1 |    1 |
 
 #### Zbir-rachmistrz
 
@@ -1695,9 +1695,9 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 
 ##### Umiejętność: Słaby cios
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          3 |         +1 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Pycha  | Uderzenie |          3 |         +1 |      2 |    1 |
 
 #### Zbir-rachmistrz
 
@@ -1745,9 +1745,9 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 
 ##### Umiejętność: Słaby cios
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          3 |         +1 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Pycha  | Uderzenie |          3 |         +1 |      2 |    1 |
 
 #### Herszt zbirów
 
@@ -1770,15 +1770,15 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 
 ##### Umiejętność: Okładanie (×3)
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          3 |         +1 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Pycha  | Uderzenie |          3 |         +1 |      2 |    1 |
 
 ##### Umiejętność: Ciężkie uderzenie
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          5 |         +2 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Pycha  | Uderzenie |          5 |         +2 |      1 |    1 |
 
 #### Zbir-rachmistrz
 
@@ -1826,9 +1826,9 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 
 ##### Umiejętność: Słaby cios
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          3 |         +1 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Pycha  | Uderzenie |          3 |         +1 |      2 |    1 |
 
 #### Bystry zbir
 
@@ -1851,6 +1851,6 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 
 ##### Umiejętność: Niezgrabne dźgnięcie
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Kłucie |          3 |         +1 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Pycha  | Przebicie |          3 |         +1 |      2 |    1 |

@@ -82,7 +82,7 @@
       "origin": "ai"
     },
     "dataList[id=2010211].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttackHead] nakłada 2 Podpalenia",
+      "pl": "[OnSucceedAttackHead] nakłada 2 Oparzenia",
       "kr_sha256": "e04b19b2e33e466dcf816f90bd1144c9e6331156119c2bb9c92be0451849849e",
       "en_sha256": "101b853969853fbbb4d0539500b3c679a9da68105b1e91b429a141f38e4cc42b",
       "origin": "ai"
@@ -99,7 +99,7 @@
       "origin": "ai"
     },
     "dataList[id=2010211].levelList[level=3].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttackHead] nakłada 4 Podpalenia",
+      "pl": "[OnSucceedAttackHead] nakłada 4 Oparzenia",
       "kr_sha256": "c64e948c92324142f35afc3bb7f35ed3c0efa46a94a254621c61329d59c423eb",
       "en_sha256": "213271f44fbdb4bee7f1eb52e1162a864c6a79cab72c98cbdff012d3bfb9676a",
       "origin": "ai"
@@ -116,13 +116,13 @@
       "origin": "ai"
     },
     "dataList[id=2010211].levelList[level=4].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada 4 Podpalenia",
+      "pl": "[OnSucceedAttack] nakłada 4 Oparzenia",
       "kr_sha256": "9a97962897d3e54ea5a94834d0c784982c72c333d787d87842127df843d4c01c",
       "en_sha256": "ecbcef35e8ed21121c4be89b5c5e4aa616b97e6ff6ec6eff91903046909de858",
       "origin": "ai"
     },
     "dataList[id=2010211].levelList[level=4].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttackHead] nakłada 6 Podpaleń",
+      "pl": "[OnSucceedAttackHead] nakłada 6 Oparzeń",
       "kr_sha256": "da0b9041ff40b665484ad5880be7b7c94381032652fc8c70de5b7f325265532e",
       "en_sha256": "ab82bce03ab1504d3b404df08c5971e0445e834f457cb8267065c051b3017189",
       "origin": "ai"
@@ -168,7 +168,7 @@
       "origin": "ai"
     },
     "dataList[id=2010221].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Nakłada 2 Podpalenia",
+      "pl": "[OnSucceedAttack] Nakłada 2 Oparzenia",
       "kr_sha256": "bba04b1aaf9b2e90f0ca8f1a986b34f8d5bb9cca000e85c86d93ffa2943a6f4c",
       "en_sha256": "6372616ad39f0d18794dce9b9956c66376ce1773d6aed2f2145e43ec43585c45",
       "origin": "ai"
@@ -191,7 +191,7 @@
       "origin": "ai"
     },
     "dataList[id=2010221].levelList[level=3].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada 4 Podpalenia",
+      "pl": "[OnSucceedAttack] nakłada 4 Oparzenia",
       "kr_sha256": "9a97962897d3e54ea5a94834d0c784982c72c333d787d87842127df843d4c01c",
       "en_sha256": "ecbcef35e8ed21121c4be89b5c5e4aa616b97e6ff6ec6eff91903046909de858",
       "origin": "ai"
@@ -214,13 +214,13 @@
       "origin": "ai"
     },
     "dataList[id=2010221].levelList[level=4].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada 4 Podpalenia",
+      "pl": "[OnSucceedAttack] nakłada 4 Oparzenia",
       "kr_sha256": "9a97962897d3e54ea5a94834d0c784982c72c333d787d87842127df843d4c01c",
       "en_sha256": "ecbcef35e8ed21121c4be89b5c5e4aa616b97e6ff6ec6eff91903046909de858",
       "origin": "ai"
     },
     "dataList[id=2010221].levelList[level=4].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttackHead] nakłada 6 Podpaleń",
+      "pl": "[OnSucceedAttackHead] nakłada 6 Oparzeń",
       "kr_sha256": "da0b9041ff40b665484ad5880be7b7c94381032652fc8c70de5b7f325265532e",
       "en_sha256": "ab82bce03ab1504d3b404df08c5971e0445e834f457cb8267065c051b3017189",
       "origin": "ai"
@@ -400,7 +400,7 @@
       "origin": "ai"
     },
     "dataList[id=2010411].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] zadaje dodatkowe obrażenia Pychy równe (Rozdarcie celu x 7,5)% zadanych obrażeń i zużywa 5 Licznika Rozdarcia (maks. 75%)",
+      "pl": "[OnSucceedAttack] zadaje dodatkowe obrażenia Pychy równe (Rozerwanie celu x 7,5)% zadanych obrażeń i zużywa 5 Licznika Rozerwania (maks. 75%)",
       "kr_sha256": "d8edc411929c1f2ce4c908f0e1edfd5163973cf92fda33a1f7941e6391d37b4d",
       "en_sha256": "46bf95d3e4d2774ebf01e9406515c843db39e4ea85e5aaca2434d4f6ac8fa92c",
       "origin": "ai"
@@ -429,7 +429,7 @@
       "origin": "ai"
     },
     "dataList[id=2010411].levelList[level=3].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] zadaje dodatkowe obrażenia Pychy równe (Rozdarcie celu x <style=\"highlight\">10</style>)% zadanych obrażeń i zużywa 5 Licznika Rozdarcia (maks. <style=\"highlight\">100</style>%)",
+      "pl": "[OnSucceedAttack] zadaje dodatkowe obrażenia Pychy równe (Rozerwanie celu x <style=\"highlight\">10</style>)% zadanych obrażeń i zużywa 5 Licznika Rozerwania (maks. <style=\"highlight\">100</style>%)",
       "kr_sha256": "093ad24857963e8fa37611d67b3277c707be47107b40636844474ff7b7c2fe86",
       "en_sha256": "459e0308da3e2b99931b9df953dd7af884d705b928f95e9f59360a6b82e6ec65",
       "origin": "ai"
@@ -458,7 +458,7 @@
       "origin": "ai"
     },
     "dataList[id=2010411].levelList[level=4].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] zadaje dodatkowe obrażenia Pychy równe (Rozdarcie celu x 10)% zadanych obrażeń i zużywa 5 Licznika Rozdarcia (maks. 100%)<style=\"highlight\"></style>",
+      "pl": "[OnSucceedAttack] zadaje dodatkowe obrażenia Pychy równe (Rozerwanie celu x 10)% zadanych obrażeń i zużywa 5 Licznika Rozerwania (maks. 100%)<style=\"highlight\"></style>",
       "kr_sha256": "89c6cfcaa741935002d1f9f26d502963961b73ed6bd9ef9021596904de006f4a",
       "en_sha256": "2df7d55fed18bf5c512e104d7fae72bae5bf2769c62cfed3f0ea6742fcb67637",
       "origin": "ai"
@@ -481,13 +481,13 @@
       "origin": "ai"
     },
     "dataList[id=2010421].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Nakłada 3 Rozdarcia",
+      "pl": "[OnSucceedAttack] Nakłada 3 Rozerwania",
       "kr_sha256": "e59dade59d8d046842dda56dc1bb4fa658fa8e0412fc7db9677a49aab3a59d32",
       "en_sha256": "da587981f0ca2a8daae97080635c6a404594603b800202e1785ff7f212f997cb",
       "origin": "ai"
     },
     "dataList[id=2010421].levelList[level=1].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] zadaje dodatkowe obrażenia Pychy równe (Rozdarcie celu x 7,5)% zadanych obrażeń i zużywa 5 Licznika Rozdarcia (maks. 75%)",
+      "pl": "[OnSucceedAttack] zadaje dodatkowe obrażenia Pychy równe (Rozerwanie celu x 7,5)% zadanych obrażeń i zużywa 5 Licznika Rozerwania (maks. 75%)",
       "kr_sha256": "d8edc411929c1f2ce4c908f0e1edfd5163973cf92fda33a1f7941e6391d37b4d",
       "en_sha256": "46bf95d3e4d2774ebf01e9406515c843db39e4ea85e5aaca2434d4f6ac8fa92c",
       "origin": "ai"
@@ -516,13 +516,13 @@
       "origin": "ai"
     },
     "dataList[id=2010421].levelList[level=3].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] nakłada <style=\"highlight\">6</style> Rozdarcia",
+      "pl": "[OnSucceedAttack] nakłada <style=\"highlight\">6</style> Rozerwania",
       "kr_sha256": "70c31305065fc105f0c011e7b63716e6cb176eb779ccb848437b67d9e855a1ef",
       "en_sha256": "8db8b64ba6c540b2f85822fec69e01430a6fbde267b9b3016c50754336e7b131",
       "origin": "ai"
     },
     "dataList[id=2010421].levelList[level=3].coinlist[#0].coindescs[#2].desc": {
-      "pl": "[OnSucceedAttack] zadaje dodatkowe obrażenia Pychy równe (Rozdarcie celu x <style=\"highlight\">10</style>)% zadanych obrażeń i zużywa 5 Licznika Rozdarcia (maks. <style=\"highlight\">100</style>%)",
+      "pl": "[OnSucceedAttack] zadaje dodatkowe obrażenia Pychy równe (Rozerwanie celu x <style=\"highlight\">10</style>)% zadanych obrażeń i zużywa 5 Licznika Rozerwania (maks. <style=\"highlight\">100</style>%)",
       "kr_sha256": "093ad24857963e8fa37611d67b3277c707be47107b40636844474ff7b7c2fe86",
       "en_sha256": "459e0308da3e2b99931b9df953dd7af884d705b928f95e9f59360a6b82e6ec65",
       "origin": "ai"
@@ -551,13 +551,13 @@
       "origin": "ai"
     },
     "dataList[id=2010421].levelList[level=4].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] nakłada 6 Rozdarcia<style=\"highlight\"></style>",
+      "pl": "[OnSucceedAttack] nakłada 6 Rozerwania<style=\"highlight\"></style>",
       "kr_sha256": "8d138ee0e83085c3d5fd23342139b0a39e22fb7509c5028ded4359c252d58229",
       "en_sha256": "bb699a9310ec390e58fc3602044518263cceffa3154828888e088565c6cb0e5e",
       "origin": "ai"
     },
     "dataList[id=2010421].levelList[level=4].coinlist[#0].coindescs[#2].desc": {
-      "pl": "[OnSucceedAttack] zadaje dodatkowe obrażenia Pychy równe (Rozdarcie celu x 10)% zadanych obrażeń i zużywa 5 Licznika Rozdarcia (maks. 100%)<style=\"highlight\"></style>",
+      "pl": "[OnSucceedAttack] zadaje dodatkowe obrażenia Pychy równe (Rozerwanie celu x 10)% zadanych obrażeń i zużywa 5 Licznika Rozerwania (maks. 100%)<style=\"highlight\"></style>",
       "kr_sha256": "89c6cfcaa741935002d1f9f26d502963961b73ed6bd9ef9021596904de006f4a",
       "en_sha256": "2df7d55fed18bf5c512e104d7fae72bae5bf2769c62cfed3f0ea6742fcb67637",
       "origin": "ai"
@@ -620,7 +620,7 @@
       "origin": "ai"
     },
     "dataList[id=2010521].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada w tej i następnej turze 1 Wrażliwości na Lenistwo i 1 Wrażliwości na Kłucie",
+      "pl": "[OnSucceedAttack] nakłada w tej i następnej turze 1 Wrażliwości na Lenistwo i 1 Wrażliwości na Przebicie",
       "kr_sha256": "f6d12fd89e078f42c8b7a2edb1db9e3849c7d1fab989ac3e0283971ed0a6f472",
       "en_sha256": "16c436271e8c592caa452171d2971a194f4b56bc90fa2860d9e412008107cb77",
       "origin": "ai"
@@ -643,7 +643,7 @@
       "origin": "ai"
     },
     "dataList[id=2010521].levelList[level=3].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada w tej i następnej turze 2 Wrażliwości na Lenistwo i 2 Wrażliwości na Kłucie",
+      "pl": "[OnSucceedAttack] nakłada w tej i następnej turze 2 Wrażliwości na Lenistwo i 2 Wrażliwości na Przebicie",
       "kr_sha256": "0165012c302ff03523046101e36dad7f25d86662bdaeee1415077dd228b7bbb6",
       "en_sha256": "27e8fdadd06fda7d4fc712928df5116789583b7dfad63cd905651d3af1e026dc",
       "origin": "ai"
@@ -885,7 +885,7 @@
       "origin": "ai"
     },
     "dataList[id=2020311].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada 1 Wrażliwości na Kłucie",
+      "pl": "[OnSucceedAttack] nakłada 1 Wrażliwości na Przebicie",
       "kr_sha256": "b47e81e000d9af941bb6475c2ba7679671c585ba3886eb7e588f7d1316552c3d",
       "en_sha256": "22480c44d7fb5a32075b39e4a569928e0c5867739137f396e6c73398f2a1ddeb",
       "origin": "ai"
@@ -908,7 +908,7 @@
       "origin": "ai"
     },
     "dataList[id=2020311].levelList[level=3].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada 3 Wrażliwości na Kłucie",
+      "pl": "[OnSucceedAttack] nakłada 3 Wrażliwości na Przebicie",
       "kr_sha256": "f85174ea1406a1a1a32c3fad848876c5439fb61156ceba8077206ccab2168af5",
       "en_sha256": "800964d90c7a40aefbbb7849a11f577d00b089c8f5e0784b7dc4b61038cc5aba",
       "origin": "ai"
@@ -937,7 +937,7 @@
       "origin": "ai"
     },
     "dataList[id=2020311].levelList[level=4].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada 3 Wrażliwości na Kłucie",
+      "pl": "[OnSucceedAttack] nakłada 3 Wrażliwości na Przebicie",
       "kr_sha256": "f85174ea1406a1a1a32c3fad848876c5439fb61156ceba8077206ccab2168af5",
       "en_sha256": "800964d90c7a40aefbbb7849a11f577d00b089c8f5e0784b7dc4b61038cc5aba",
       "origin": "ai"
@@ -978,7 +978,7 @@
       "origin": "ai"
     },
     "dataList[id=2020321].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada 1 Wrażliwości na Kłucie",
+      "pl": "[OnSucceedAttack] nakłada 1 Wrażliwości na Przebicie",
       "kr_sha256": "b47e81e000d9af941bb6475c2ba7679671c585ba3886eb7e588f7d1316552c3d",
       "en_sha256": "22480c44d7fb5a32075b39e4a569928e0c5867739137f396e6c73398f2a1ddeb",
       "origin": "ai"
@@ -1007,7 +1007,7 @@
       "origin": "ai"
     },
     "dataList[id=2020321].levelList[level=3].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada 1 Wrażliwości na Kłucie",
+      "pl": "[OnSucceedAttack] nakłada 1 Wrażliwości na Przebicie",
       "kr_sha256": "b47e81e000d9af941bb6475c2ba7679671c585ba3886eb7e588f7d1316552c3d",
       "en_sha256": "22480c44d7fb5a32075b39e4a569928e0c5867739137f396e6c73398f2a1ddeb",
       "origin": "ai"
@@ -1042,7 +1042,7 @@
       "origin": "ai"
     },
     "dataList[id=2020321].levelList[level=4].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada 1 Wrażliwości na Kłucie",
+      "pl": "[OnSucceedAttack] nakłada 1 Wrażliwości na Przebicie",
       "kr_sha256": "b47e81e000d9af941bb6475c2ba7679671c585ba3886eb7e588f7d1316552c3d",
       "en_sha256": "22480c44d7fb5a32075b39e4a569928e0c5867739137f396e6c73398f2a1ddeb",
       "origin": "ai"
@@ -1286,7 +1286,7 @@
       "origin": "ai"
     },
     "dataList[id=2030111].levelList[level=3].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada 6 Rozdarcia",
+      "pl": "[OnSucceedAttack] nakłada 6 Krwawienia",
       "kr_sha256": "53493ac492c59a71ce30630a7eea8d6c5438b81a8c88be8c403d738f4765c110",
       "en_sha256": "f0e337fdb9679e27beda0b93a2117349ec24b4342056e6c1e575bdd349bf3f45",
       "origin": "ai"
@@ -1309,7 +1309,7 @@
       "origin": "ai"
     },
     "dataList[id=2030111].levelList[level=4].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada 8 Rozdarcia",
+      "pl": "[OnSucceedAttack] nakłada 8 Krwawienia",
       "kr_sha256": "cfd2f3bb71b168d4126a0de8d48d97cec3b3a8ff7d827f3448fbdc2a66bf37af",
       "en_sha256": "e9483684f4479b2c06109d756f8801f2a51a63f7fad739898065a3377e6a203f",
       "origin": "ai"
@@ -1332,7 +1332,7 @@
       "origin": "ai"
     },
     "dataList[id=2030211].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttackHead] Wybuch Wstrząsu",
+      "pl": "[OnSucceedAttackHead] Wybuch Drżenia",
       "kr_sha256": "0a7f1001aff6323553da135f4736d751c542c9a8f771d548a8be1eaad19a9785",
       "en_sha256": "5915a321a196be1e5e25f3e4787c44ec3324ea315c75efa3c56f975587efa352",
       "origin": "ai"
@@ -1355,7 +1355,7 @@
       "origin": "ai"
     },
     "dataList[id=2030211].levelList[level=3].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Wybuch Wstrząsu",
+      "pl": "[OnSucceedAttack] Wybuch Drżenia",
       "kr_sha256": "64cc48995e3107d11c01affb3271d248bdd3430bfb0ab32211c14e0c24f24d6a",
       "en_sha256": "d08ca17026a6950293a04b2517b9b3e062dd9e57bb9372fa4cbd07f43844d05a",
       "origin": "ai"
@@ -1384,7 +1384,7 @@
       "origin": "ai"
     },
     "dataList[id=2030211].levelList[level=4].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Wybuch Wstrząsu",
+      "pl": "[OnSucceedAttack] Wybuch Drżenia",
       "kr_sha256": "64cc48995e3107d11c01affb3271d248bdd3430bfb0ab32211c14e0c24f24d6a",
       "en_sha256": "d08ca17026a6950293a04b2517b9b3e062dd9e57bb9372fa4cbd07f43844d05a",
       "origin": "ai"
@@ -1419,7 +1419,7 @@
       "origin": "ai"
     },
     "dataList[id=2030221].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Nakłada 5 Wstrząsu",
+      "pl": "[OnSucceedAttack] Nakłada 5 Drżenia",
       "kr_sha256": "466b54aee88557076afc58f9cc203c990b5894f77d32f874b523ee12ecfed1fe",
       "en_sha256": "2643f13a6e910ce0e935b2a3f93641de670ad79e42a344193bb6b1137e8afd9e",
       "origin": "ai"
@@ -1644,7 +1644,7 @@
       "origin": "ai"
     },
     "dataList[id=2030411].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Nakłada +1 Licznika Podpalenia",
+      "pl": "[OnSucceedAttack] Nakłada +1 Licznika Oparzenia",
       "kr_sha256": "0f80efad22468b62f6115bf3e3a572209d20b58496c6a26f606d739fe75154c9",
       "en_sha256": "68373c9596cc2897674710317e85d3e251c2e0ae26159169bab7a9aafd3cb483",
       "origin": "ai"
@@ -1667,7 +1667,7 @@
       "origin": "ai"
     },
     "dataList[id=2030411].levelList[level=3].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Zwiększa Licznik Podpalenia o 3",
+      "pl": "[OnSucceedAttack] Zwiększa Licznik Oparzenia o 3",
       "kr_sha256": "83784435c09ee0eef548b8569ba39ff71967637bef7f562f9a04e6fa3df362df",
       "en_sha256": "152e47d8af6c038095430ed1788bbf8b59ceefa6673e1070424d81fadd3e3cb9",
       "origin": "ai"
@@ -1690,7 +1690,7 @@
       "origin": "ai"
     },
     "dataList[id=2030411].levelList[level=4].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Zwiększa Licznik Podpalenia o 3",
+      "pl": "[OnSucceedAttack] Zwiększa Licznik Oparzenia o 3",
       "kr_sha256": "83784435c09ee0eef548b8569ba39ff71967637bef7f562f9a04e6fa3df362df",
       "en_sha256": "152e47d8af6c038095430ed1788bbf8b59ceefa6673e1070424d81fadd3e3cb9",
       "origin": "ai"
@@ -1742,7 +1742,7 @@
       "origin": "ai"
     },
     "dataList[id=2030421].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Nakłada +2 Licznika Podpalenia",
+      "pl": "[OnSucceedAttack] Nakłada +2 Licznika Oparzenia",
       "kr_sha256": "50d443fbcfa5eb9ce3c2b2a6bd4ec9158d8b6d4e9abc4cb9d3eb3b6b00a10e77",
       "en_sha256": "bc0dd1a7153d978e179e02ce249e0303111f04a3efee0ec0b9dc59a2d47f8a5b",
       "origin": "ai"
@@ -1846,7 +1846,7 @@
       "origin": "ai"
     },
     "dataList[id=2040111].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttackHead] nakłada 4 Podpalenia",
+      "pl": "[OnSucceedAttackHead] nakłada 4 Oparzenia",
       "kr_sha256": "c64e948c92324142f35afc3bb7f35ed3c0efa46a94a254621c61329d59c423eb",
       "en_sha256": "213271f44fbdb4bee7f1eb52e1162a864c6a79cab72c98cbdff012d3bfb9676a",
       "origin": "ai"
@@ -1863,7 +1863,7 @@
       "origin": "ai"
     },
     "dataList[id=2040111].levelList[level=3].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada 6 Podpalenia",
+      "pl": "[OnSucceedAttack] nakłada 6 Oparzenia",
       "kr_sha256": "4da59028211e948d502d92b3f7d25d6a802d01fab8ec91383b651b7c919c22d8",
       "en_sha256": "9b4bab8d4395401ea98a501583451ac263ad263971f31c9f1f27a3343f5576c0",
       "origin": "ai"
@@ -1886,7 +1886,7 @@
       "origin": "ai"
     },
     "dataList[id=2040111].levelList[level=4].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada 6 Podpalenia",
+      "pl": "[OnSucceedAttack] nakłada 6 Oparzenia",
       "kr_sha256": "4da59028211e948d502d92b3f7d25d6a802d01fab8ec91383b651b7c919c22d8",
       "en_sha256": "9b4bab8d4395401ea98a501583451ac263ad263971f31c9f1f27a3343f5576c0",
       "origin": "ai"
@@ -1915,7 +1915,7 @@
       "origin": "ai"
     },
     "dataList[id=2040211].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada 4 Podpalenia",
+      "pl": "[OnSucceedAttack] nakłada 4 Oparzenia",
       "kr_sha256": "9a97962897d3e54ea5a94834d0c784982c72c333d787d87842127df843d4c01c",
       "en_sha256": "ecbcef35e8ed21121c4be89b5c5e4aa616b97e6ff6ec6eff91903046909de858",
       "origin": "ai"
@@ -1938,7 +1938,7 @@
       "origin": "ai"
     },
     "dataList[id=2040211].levelList[level=3].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada 4 Podpalenia",
+      "pl": "[OnSucceedAttack] nakłada 4 Oparzenia",
       "kr_sha256": "9a97962897d3e54ea5a94834d0c784982c72c333d787d87842127df843d4c01c",
       "en_sha256": "ecbcef35e8ed21121c4be89b5c5e4aa616b97e6ff6ec6eff91903046909de858",
       "origin": "ai"
@@ -1961,7 +1961,7 @@
       "origin": "ai"
     },
     "dataList[id=2040211].levelList[level=4].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada 4 Podpalenia",
+      "pl": "[OnSucceedAttack] nakłada 4 Oparzenia",
       "kr_sha256": "9a97962897d3e54ea5a94834d0c784982c72c333d787d87842127df843d4c01c",
       "en_sha256": "ecbcef35e8ed21121c4be89b5c5e4aa616b97e6ff6ec6eff91903046909de858",
       "origin": "ai"
@@ -2013,7 +2013,7 @@
       "origin": "ai"
     },
     "dataList[id=2040221].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada 4 Podpalenia",
+      "pl": "[OnSucceedAttack] nakłada 4 Oparzenia",
       "kr_sha256": "9a97962897d3e54ea5a94834d0c784982c72c333d787d87842127df843d4c01c",
       "en_sha256": "ecbcef35e8ed21121c4be89b5c5e4aa616b97e6ff6ec6eff91903046909de858",
       "origin": "ai"
@@ -2036,7 +2036,7 @@
       "origin": "ai"
     },
     "dataList[id=2040221].levelList[level=3].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada 4 Podpalenia",
+      "pl": "[OnSucceedAttack] nakłada 4 Oparzenia",
       "kr_sha256": "9a97962897d3e54ea5a94834d0c784982c72c333d787d87842127df843d4c01c",
       "en_sha256": "ecbcef35e8ed21121c4be89b5c5e4aa616b97e6ff6ec6eff91903046909de858",
       "origin": "ai"
@@ -2059,7 +2059,7 @@
       "origin": "ai"
     },
     "dataList[id=2040221].levelList[level=4].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada 4 Podpalenia",
+      "pl": "[OnSucceedAttack] nakłada 4 Oparzenia",
       "kr_sha256": "9a97962897d3e54ea5a94834d0c784982c72c333d787d87842127df843d4c01c",
       "en_sha256": "ecbcef35e8ed21121c4be89b5c5e4aa616b97e6ff6ec6eff91903046909de858",
       "origin": "ai"
@@ -2639,7 +2639,7 @@
       "origin": "ai"
     },
     "dataList[id=2050311].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttackHead] Wybuch Wstrząsu",
+      "pl": "[OnSucceedAttackHead] Wybuch Drżenia",
       "kr_sha256": "0a7f1001aff6323553da135f4736d751c542c9a8f771d548a8be1eaad19a9785",
       "en_sha256": "5915a321a196be1e5e25f3e4787c44ec3324ea315c75efa3c56f975587efa352",
       "origin": "ai"
@@ -2662,7 +2662,7 @@
       "origin": "ai"
     },
     "dataList[id=2050311].levelList[level=3].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Wybuch Wstrząsu",
+      "pl": "[OnSucceedAttack] Wybuch Drżenia",
       "kr_sha256": "64cc48995e3107d11c01affb3271d248bdd3430bfb0ab32211c14e0c24f24d6a",
       "en_sha256": "d08ca17026a6950293a04b2517b9b3e062dd9e57bb9372fa4cbd07f43844d05a",
       "origin": "ai"
@@ -2685,7 +2685,7 @@
       "origin": "ai"
     },
     "dataList[id=2050321].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttackHead] Wybuch Wstrząsu",
+      "pl": "[OnSucceedAttackHead] Wybuch Drżenia",
       "kr_sha256": "0a7f1001aff6323553da135f4736d751c542c9a8f771d548a8be1eaad19a9785",
       "en_sha256": "5915a321a196be1e5e25f3e4787c44ec3324ea315c75efa3c56f975587efa352",
       "origin": "ai"
@@ -2708,7 +2708,7 @@
       "origin": "ai"
     },
     "dataList[id=2050321].levelList[level=3].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Wybuch Wstrząsu",
+      "pl": "[OnSucceedAttack] Wybuch Drżenia",
       "kr_sha256": "64cc48995e3107d11c01affb3271d248bdd3430bfb0ab32211c14e0c24f24d6a",
       "en_sha256": "d08ca17026a6950293a04b2517b9b3e062dd9e57bb9372fa4cbd07f43844d05a",
       "origin": "ai"
@@ -2731,7 +2731,7 @@
       "origin": "ai"
     },
     "dataList[id=2050411].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada 4 Podpalenia",
+      "pl": "[OnSucceedAttack] nakłada 4 Oparzenia",
       "kr_sha256": "9a97962897d3e54ea5a94834d0c784982c72c333d787d87842127df843d4c01c",
       "en_sha256": "ecbcef35e8ed21121c4be89b5c5e4aa616b97e6ff6ec6eff91903046909de858",
       "origin": "ai"
@@ -2766,7 +2766,7 @@
       "origin": "ai"
     },
     "dataList[id=2050411].levelList[level=3].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada 7 Podpalenia",
+      "pl": "[OnSucceedAttack] nakłada 7 Oparzenia",
       "kr_sha256": "dfa8d5546bc60f16fa46c9c81c16131ac177e5278107ab5d279bfa140c3a88f4",
       "en_sha256": "23df1974313def6cf0f401be33cd986a9971faecd570e21196b289705e54bc12",
       "origin": "ai"
@@ -2778,7 +2778,7 @@
       "origin": "ai"
     },
     "dataList[id=2050411].levelList[level=3].coinlist[#0].coindescs[#2].desc": {
-      "pl": "[OnSucceedAttack] nakłada 2 Podpalenia na 5 losowych wrogów",
+      "pl": "[OnSucceedAttack] nakłada 2 Oparzenia na 5 losowych wrogów",
       "kr_sha256": "b7eb0a1d776de044447f05102166a0bc291e29627b8f97dd6a55eee863648863",
       "en_sha256": "be971ea3ff3ff747b826bfcce17bbd2adb48bbdf024db9cf481ee3bb71216fec",
       "origin": "ai"
@@ -2807,7 +2807,7 @@
       "origin": "ai"
     },
     "dataList[id=2050411].levelList[level=4].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada 10 Podpalenia",
+      "pl": "[OnSucceedAttack] nakłada 10 Oparzenia",
       "kr_sha256": "d768f745d9e7e42850eaecc6412a1189d3cab53567879d810e5c59fbc784ce82",
       "en_sha256": "9d45c8e2586a644a3923043e0a8c8026d08233c2a8fc5877a1ddc2b3074b8a25",
       "origin": "ai"
@@ -2819,7 +2819,7 @@
       "origin": "ai"
     },
     "dataList[id=2050411].levelList[level=4].coinlist[#0].coindescs[#2].desc": {
-      "pl": "[OnSucceedAttack] nakłada 3 Podpalenia na 5 losowych wrogów",
+      "pl": "[OnSucceedAttack] nakłada 3 Oparzenia na 5 losowych wrogów",
       "kr_sha256": "8db284a2902a73c5143a87b7899e7ebb050359e8447062d895a0c0214fc4db60",
       "en_sha256": "4433e26ab47b78effe058facffaa2b28bf0f30c6848b5a51ca03bf83bee84551",
       "origin": "ai"
@@ -2848,7 +2848,7 @@
       "origin": "ai"
     },
     "dataList[id=2050421].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada 6 Podpalenia",
+      "pl": "[OnSucceedAttack] nakłada 6 Oparzenia",
       "kr_sha256": "4da59028211e948d502d92b3f7d25d6a802d01fab8ec91383b651b7c919c22d8",
       "en_sha256": "9b4bab8d4395401ea98a501583451ac263ad263971f31c9f1f27a3343f5576c0",
       "origin": "ai"
@@ -2883,7 +2883,7 @@
       "origin": "ai"
     },
     "dataList[id=2050421].levelList[level=3].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada 10 Podpalenia",
+      "pl": "[OnSucceedAttack] nakłada 10 Oparzenia",
       "kr_sha256": "d768f745d9e7e42850eaecc6412a1189d3cab53567879d810e5c59fbc784ce82",
       "en_sha256": "9d45c8e2586a644a3923043e0a8c8026d08233c2a8fc5877a1ddc2b3074b8a25",
       "origin": "ai"
@@ -2895,7 +2895,7 @@
       "origin": "ai"
     },
     "dataList[id=2050421].levelList[level=3].coinlist[#0].coindescs[#2].desc": {
-      "pl": "[OnSucceedAttack] nakłada 2 Podpalenia na 5 losowych jednostek",
+      "pl": "[OnSucceedAttack] nakłada 2 Oparzenia na 5 losowych jednostek",
       "kr_sha256": "e132d9750c238185c854d3a1be6379ad5df2627bba80729cb5c602e9b5e12ece",
       "en_sha256": "97e2f9a610e5defa7132935d379948ecce0b545d5e8aaa6e12bdc91198947bac",
       "origin": "ai"
@@ -2924,7 +2924,7 @@
       "origin": "ai"
     },
     "dataList[id=2050421].levelList[level=4].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada 12 Podpalenia",
+      "pl": "[OnSucceedAttack] nakłada 12 Oparzenia",
       "kr_sha256": "357b98842609c17bb38a5b5cf0da9ca4999564883ea18b98d34e6aa93cf8f6a4",
       "en_sha256": "5491d651dc934fa95de5c0bcd4244d0b3101fc200abd3c06640626aaeca88c09",
       "origin": "ai"
@@ -2936,7 +2936,7 @@
       "origin": "ai"
     },
     "dataList[id=2050421].levelList[level=4].coinlist[#0].coindescs[#2].desc": {
-      "pl": "[OnSucceedAttack] nakłada 3 Podpalenia na 5 losowych jednostek",
+      "pl": "[OnSucceedAttack] nakłada 3 Oparzenia na 5 losowych jednostek",
       "kr_sha256": "227bbdae5bb683e8aa1cf9fca967617e2a075e444739711d6fb450e1c3ece71f",
       "en_sha256": "c5aef7cb4575da419142d161da8f0a48a96e632119aeaacd57f0b109ea858e54",
       "origin": "ai"
@@ -3926,7 +3926,7 @@
       "origin": "ai"
     },
     "dataList[id=2080111].levelList[level=4].coinlist[#0].coindescs[#2].desc": {
-      "pl": "[OnSucceedAttack] Wybuch Wstrząsu",
+      "pl": "[OnSucceedAttack] Wybuch Drżenia",
       "kr_sha256": "64cc48995e3107d11c01affb3271d248bdd3430bfb0ab32211c14e0c24f24d6a",
       "en_sha256": "d08ca17026a6950293a04b2517b9b3e062dd9e57bb9372fa4cbd07f43844d05a",
       "origin": "ai"
@@ -4147,13 +4147,13 @@
       "origin": "ai"
     },
     "dataList[id=2080311].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "nakłada Podpalenie równe (Rezonansu Gniewu / 2)",
+      "pl": "nakłada Oparzenie równe (Rezonansu Gniewu / 2)",
       "kr_sha256": "a80ccb1c567f52b0c832fb3f7b1a9339b08cee5a16085f53f17895dfcb63597c",
       "en_sha256": "34ddd3de91f36ae8f87be41e1c9396022bb2e5f485bb70351a7e87a48b3da32d",
       "origin": "ai"
     },
     "dataList[id=2080311].levelList[level=1].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttackHead] nakłada 3 Podpalenia na 3 losowych wrogów",
+      "pl": "[OnSucceedAttackHead] nakłada 3 Oparzenia na 3 losowych wrogów",
       "kr_sha256": "0497d3e8c22b7918d53eb085f46a11699dd2d4bd5ec84d8366e8c1a1fb917d3c",
       "en_sha256": "f95fabd696e8206b47918ee3d7fee9bf028857606b785671acd657322c3ae3af",
       "origin": "ai"
@@ -4182,13 +4182,13 @@
       "origin": "ai"
     },
     "dataList[id=2080311].levelList[level=3].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] nakłada Podpalenie równe Rezonansowi Gniewu",
+      "pl": "[OnSucceedAttack] nakłada Oparzenie równe Rezonansowi Gniewu",
       "kr_sha256": "339647f3a30e60fbec19455c645062e338e719b28842cf55e34aa52f39e1ab58",
       "en_sha256": "e3c8b3ea56770dd39de4f1ab76931465f6f6e417be914547d9a6a353d3fabe16",
       "origin": "ai"
     },
     "dataList[id=2080311].levelList[level=3].coinlist[#0].coindescs[#2].desc": {
-      "pl": "[OnSucceedAttackHead] nakłada 3 Podpalenia na 3 losowych wrogów",
+      "pl": "[OnSucceedAttackHead] nakłada 3 Oparzenia na 3 losowych wrogów",
       "kr_sha256": "0497d3e8c22b7918d53eb085f46a11699dd2d4bd5ec84d8366e8c1a1fb917d3c",
       "en_sha256": "f95fabd696e8206b47918ee3d7fee9bf028857606b785671acd657322c3ae3af",
       "origin": "ai"
@@ -4217,13 +4217,13 @@
       "origin": "ai"
     },
     "dataList[id=2080311].levelList[level=4].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] nakłada Podpalenie równe Rezonansowi Gniewu",
+      "pl": "[OnSucceedAttack] nakłada Oparzenie równe Rezonansowi Gniewu",
       "kr_sha256": "339647f3a30e60fbec19455c645062e338e719b28842cf55e34aa52f39e1ab58",
       "en_sha256": "e3c8b3ea56770dd39de4f1ab76931465f6f6e417be914547d9a6a353d3fabe16",
       "origin": "ai"
     },
     "dataList[id=2080311].levelList[level=4].coinlist[#0].coindescs[#2].desc": {
-      "pl": "[EndSkillHead] nakłada 5 Podpalenia na 3 losowych wrogów",
+      "pl": "[EndSkillHead] nakłada 5 Oparzenia na 3 losowych wrogów",
       "kr_sha256": "6847a74e6ad1a7ba613a5de57200ba7102f3d5ef5ada6deb8dedc660d4015e10",
       "en_sha256": "3193e94d48abd916f13db7dcff48a330b4353248aff4a8c0068c0fcb840a9694",
       "origin": "ai"
@@ -4246,7 +4246,7 @@
       "origin": "ai"
     },
     "dataList[id=2080321].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada Podpalenie równe Rezonansowi Gniewu na wszystkich jednostek",
+      "pl": "[OnSucceedAttack] nakłada Oparzenie równe Rezonansowi Gniewu na wszystkich jednostek",
       "kr_sha256": "2fbab9b785d76892d3550adba779d02a10a68e268edac2a15fd3ec157017d7eb",
       "en_sha256": "56df0a2fc5c018bc4f9dccabfc52109204345e7757beaee1b214756447d65282",
       "origin": "ai"
@@ -4269,7 +4269,7 @@
       "origin": "ai"
     },
     "dataList[id=2080321].levelList[level=3].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada Podpalenie równe (Rezonansu Gniewu x 2) na wszystkich jednostek",
+      "pl": "[OnSucceedAttack] nakłada Oparzenie równe (Rezonansu Gniewu x 2) na wszystkich jednostek",
       "kr_sha256": "ec5da9f57e1c820879a11ce4f97ec158cf8313bfdf6595f14fb63902c4fc432c",
       "en_sha256": "ac177047049f3bca8934c9663cf3a6f8cc8df34e388703a7658107bfc085a0aa",
       "origin": "ai"
@@ -4298,7 +4298,7 @@
       "origin": "ai"
     },
     "dataList[id=2080321].levelList[level=4].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[EndSkill] nakłada Podpalenie równe (Rezonansu Gniewu x 2) na wszystkich jednostek",
+      "pl": "[EndSkill] nakłada Oparzenie równe (Rezonansu Gniewu x 2) na wszystkich jednostek",
       "kr_sha256": "7e6ca619c4c07f187d3653a593a9506393f1ead847a6c4731c1ed7e18eec3c66",
       "en_sha256": "da2cf540452bebc210af84c86238219f263b6aac1576a7151a9bbd88bdeb8435",
       "origin": "ai"
@@ -4327,7 +4327,7 @@
       "origin": "ai"
     },
     "dataList[id=2080411].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Nakłada 3 Podpalenia",
+      "pl": "[OnSucceedAttack] Nakłada 3 Oparzenia",
       "kr_sha256": "d396ae1e9fab2f0f88e29d78e6ff08d82de29151f5bcedbb03575f2ae21b57f4",
       "en_sha256": "ad75333e1148013d6a391622284f8cc1408aaebcb375a884e4a8d748fdcb628e",
       "origin": "ai"
@@ -4356,7 +4356,7 @@
       "origin": "ai"
     },
     "dataList[id=2080411].levelList[level=3].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada 4 Podpalenia",
+      "pl": "[OnSucceedAttack] nakłada 4 Oparzenia",
       "kr_sha256": "9a97962897d3e54ea5a94834d0c784982c72c333d787d87842127df843d4c01c",
       "en_sha256": "ecbcef35e8ed21121c4be89b5c5e4aa616b97e6ff6ec6eff91903046909de858",
       "origin": "ai"
@@ -4385,7 +4385,7 @@
       "origin": "ai"
     },
     "dataList[id=2080421].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Nakłada 3 Podpalenia",
+      "pl": "[OnSucceedAttack] Nakłada 3 Oparzenia",
       "kr_sha256": "d396ae1e9fab2f0f88e29d78e6ff08d82de29151f5bcedbb03575f2ae21b57f4",
       "en_sha256": "ad75333e1148013d6a391622284f8cc1408aaebcb375a884e4a8d748fdcb628e",
       "origin": "ai"
@@ -4420,7 +4420,7 @@
       "origin": "ai"
     },
     "dataList[id=2080421].levelList[level=3].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada 5 Podpalenia",
+      "pl": "[OnSucceedAttack] nakłada 5 Oparzenia",
       "kr_sha256": "8c7bcf3fc8cf822951c83d0e0c7009db5a7ede5a1cdebaa507d317e291a1f029",
       "en_sha256": "921c5763b1e5455cd4601e4655c36468f0568f29e3ad52bdfcc73b4dc64e0ab1",
       "origin": "ai"
@@ -4536,7 +4536,7 @@
       "origin": "ai"
     },
     "dataList[id=2090211].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada 4 Podpalenia",
+      "pl": "[OnSucceedAttack] nakłada 4 Oparzenia",
       "kr_sha256": "9a97962897d3e54ea5a94834d0c784982c72c333d787d87842127df843d4c01c",
       "en_sha256": "ecbcef35e8ed21121c4be89b5c5e4aa616b97e6ff6ec6eff91903046909de858",
       "origin": "ai"
@@ -4553,7 +4553,7 @@
       "origin": "ai"
     },
     "dataList[id=2090211].levelList[level=3].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada 6 Podpalenia",
+      "pl": "[OnSucceedAttack] nakłada 6 Oparzenia",
       "kr_sha256": "4da59028211e948d502d92b3f7d25d6a802d01fab8ec91383b651b7c919c22d8",
       "en_sha256": "9b4bab8d4395401ea98a501583451ac263ad263971f31c9f1f27a3343f5576c0",
       "origin": "ai"
@@ -4582,7 +4582,7 @@
       "origin": "ai"
     },
     "dataList[id=2090211].levelList[level=5].coinlist[#0].coindescs[#1].desc": {
-      "pl": "<style=\"highlight\">[UnBrokenCoinOnSucceedAttack]</style> [Combustion] 6 Podpalenia",
+      "pl": "<style=\"highlight\">[UnBrokenCoinOnSucceedAttack]</style> [Combustion] 6 Oparzenia",
       "kr_sha256": "804455a9badaa2919ec4d1d402fb46b6b9662f6b3f456276ae4713962dd69cfb",
       "en_sha256": "d9c2432c2f3150921d26a0b1ce7e3ce2bbc44e072bc65e4f0bf0ecefa3ff506a",
       "origin": "ai"
@@ -4611,7 +4611,7 @@
       "origin": "ai"
     },
     "dataList[id=2090221].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada 4 Podpalenia",
+      "pl": "[OnSucceedAttack] nakłada 4 Oparzenia",
       "kr_sha256": "9a97962897d3e54ea5a94834d0c784982c72c333d787d87842127df843d4c01c",
       "en_sha256": "ecbcef35e8ed21121c4be89b5c5e4aa616b97e6ff6ec6eff91903046909de858",
       "origin": "ai"
@@ -4634,7 +4634,7 @@
       "origin": "ai"
     },
     "dataList[id=2090221].levelList[level=3].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada 6 Podpalenia",
+      "pl": "[OnSucceedAttack] nakłada 6 Oparzenia",
       "kr_sha256": "4da59028211e948d502d92b3f7d25d6a802d01fab8ec91383b651b7c919c22d8",
       "en_sha256": "9b4bab8d4395401ea98a501583451ac263ad263971f31c9f1f27a3343f5576c0",
       "origin": "ai"
@@ -4669,7 +4669,7 @@
       "origin": "ai"
     },
     "dataList[id=2090221].levelList[level=5].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] [Combustion] <style=\"highlight\">10</style> Podpalenia",
+      "pl": "[OnSucceedAttack] [Combustion] <style=\"highlight\">10</style> Oparzenia",
       "kr_sha256": "8f06960be7f20a44621860c204d7da9a5e5e44327f688b06e3189a621e9054ca",
       "en_sha256": "da9f16b76d7b72bac77db40b851c96d9d3b2f9b1bfb0a6c43cec3ea64ee55532",
       "origin": "ai"
@@ -4698,7 +4698,7 @@
       "origin": "ai"
     },
     "dataList[id=2090311].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttackHead] Wybuch Wstrząsu",
+      "pl": "[OnSucceedAttackHead] Wybuch Drżenia",
       "kr_sha256": "0a7f1001aff6323553da135f4736d751c542c9a8f771d548a8be1eaad19a9785",
       "en_sha256": "5915a321a196be1e5e25f3e4787c44ec3324ea315c75efa3c56f975587efa352",
       "origin": "ai"
@@ -4727,7 +4727,7 @@
       "origin": "ai"
     },
     "dataList[id=2090311].levelList[level=3].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Wybuch Wstrząsu",
+      "pl": "[OnSucceedAttack] Wybuch Drżenia",
       "kr_sha256": "64cc48995e3107d11c01affb3271d248bdd3430bfb0ab32211c14e0c24f24d6a",
       "en_sha256": "d08ca17026a6950293a04b2517b9b3e062dd9e57bb9372fa4cbd07f43844d05a",
       "origin": "ai"
@@ -4756,7 +4756,7 @@
       "origin": "ai"
     },
     "dataList[id=2090311].levelList[level=4].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Wybuch Wstrząsu",
+      "pl": "[OnSucceedAttack] Wybuch Drżenia",
       "kr_sha256": "64cc48995e3107d11c01affb3271d248bdd3430bfb0ab32211c14e0c24f24d6a",
       "en_sha256": "d08ca17026a6950293a04b2517b9b3e062dd9e57bb9372fa4cbd07f43844d05a",
       "origin": "ai"
@@ -4785,7 +4785,7 @@
       "origin": "ai"
     },
     "dataList[id=2090321].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttackHead] Wybuch Wstrząsu",
+      "pl": "[OnSucceedAttackHead] Wybuch Drżenia",
       "kr_sha256": "0a7f1001aff6323553da135f4736d751c542c9a8f771d548a8be1eaad19a9785",
       "en_sha256": "5915a321a196be1e5e25f3e4787c44ec3324ea315c75efa3c56f975587efa352",
       "origin": "ai"
@@ -4814,7 +4814,7 @@
       "origin": "ai"
     },
     "dataList[id=2090321].levelList[level=3].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Wybuch Wstrząsu",
+      "pl": "[OnSucceedAttack] Wybuch Drżenia",
       "kr_sha256": "64cc48995e3107d11c01affb3271d248bdd3430bfb0ab32211c14e0c24f24d6a",
       "en_sha256": "d08ca17026a6950293a04b2517b9b3e062dd9e57bb9372fa4cbd07f43844d05a",
       "origin": "ai"
@@ -4843,7 +4843,7 @@
       "origin": "ai"
     },
     "dataList[id=2090321].levelList[level=4].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Wybuch Wstrząsu",
+      "pl": "[OnSucceedAttack] Wybuch Drżenia",
       "kr_sha256": "64cc48995e3107d11c01affb3271d248bdd3430bfb0ab32211c14e0c24f24d6a",
       "en_sha256": "d08ca17026a6950293a04b2517b9b3e062dd9e57bb9372fa4cbd07f43844d05a",
       "origin": "ai"
@@ -5121,7 +5121,7 @@
       "origin": "ai"
     },
     "dataList[id=2100311].levelList[level=1].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttackTail] nakłada 7 Podpalenia; jeżeli celem jest sojusznik, następnej tury nakłada 2 [Agility]",
+      "pl": "[OnSucceedAttackTail] nakłada 7 Oparzenia; jeżeli celem jest sojusznik, następnej tury nakłada 2 [Agility]",
       "kr_sha256": "17dc2a9ea1d48951f06317704cdaffacbe2734e4a65b1a2661aabb1055482b6d",
       "en_sha256": "f8f434a36b159849865f98e863d7de3fa08afceb5d5546b0c5e3ea1354aaeb5f",
       "origin": "ai"
@@ -5150,7 +5150,7 @@
       "origin": "ai"
     },
     "dataList[id=2100311].levelList[level=3].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttackTail] nakłada 7 Podpalenia; jeżeli celem jest sojusznik, następnej tury nakłada 2 [Agility] i 1 <sprite name=\"GainSinStockAdder\"><color=#f8c200><u><link=\"GainSinStockAdder\">Wzmocnienia Zasobów E.G.O</link></u></color>",
+      "pl": "[OnSucceedAttackTail] nakłada 7 Oparzenia; jeżeli celem jest sojusznik, następnej tury nakłada 2 [Agility] i 1 <sprite name=\"GainSinStockAdder\"><color=#f8c200><u><link=\"GainSinStockAdder\">Wzmocnienia Zasobów E.G.O</link></u></color>",
       "kr_sha256": "301133b528f0703418d53580645dced65f966c1e800caf8854f062104ba9b2bf",
       "en_sha256": "58df5091260180fb2eb1171912b983c1f5f27e7c95708d9037ae464505c2bf04",
       "origin": "ai"
@@ -5179,7 +5179,7 @@
       "origin": "ai"
     },
     "dataList[id=2100311].levelList[level=4].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttackTail] nakłada 7 Podpalenia; jeżeli celem jest sojusznik, następnej tury nakłada 2 [Agility] i 1 <sprite name=\"GainSinStockAdder\"><color=#f8c200><u><link=\"GainSinStockAdder\">Wzmocnienia Zasobów E.G.O</link></u></color>",
+      "pl": "[OnSucceedAttackTail] nakłada 7 Oparzenia; jeżeli celem jest sojusznik, następnej tury nakłada 2 [Agility] i 1 <sprite name=\"GainSinStockAdder\"><color=#f8c200><u><link=\"GainSinStockAdder\">Wzmocnienia Zasobów E.G.O</link></u></color>",
       "kr_sha256": "301133b528f0703418d53580645dced65f966c1e800caf8854f062104ba9b2bf",
       "en_sha256": "58df5091260180fb2eb1171912b983c1f5f27e7c95708d9037ae464505c2bf04",
       "origin": "ai"
@@ -5249,7 +5249,7 @@
       "origin": "ai"
     },
     "dataList[id=2100321].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Nakłada +2 Licznika Podpalenia",
+      "pl": "[OnSucceedAttack] Nakłada +2 Licznika Oparzenia",
       "kr_sha256": "50d443fbcfa5eb9ce3c2b2a6bd4ec9158d8b6d4e9abc4cb9d3eb3b6b00a10e77",
       "en_sha256": "bc0dd1a7153d978e179e02ce249e0303111f04a3efee0ec0b9dc59a2d47f8a5b",
       "origin": "ai"
@@ -5272,7 +5272,7 @@
       "origin": "ai"
     },
     "dataList[id=2100321].levelList[level=3].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Nakłada +2 Licznika Podpalenia",
+      "pl": "[OnSucceedAttack] Nakłada +2 Licznika Oparzenia",
       "kr_sha256": "50d443fbcfa5eb9ce3c2b2a6bd4ec9158d8b6d4e9abc4cb9d3eb3b6b00a10e77",
       "en_sha256": "bc0dd1a7153d978e179e02ce249e0303111f04a3efee0ec0b9dc59a2d47f8a5b",
       "origin": "ai"
@@ -5295,7 +5295,7 @@
       "origin": "ai"
     },
     "dataList[id=2100321].levelList[level=4].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Nakłada +2 Licznika Podpalenia",
+      "pl": "[OnSucceedAttack] Nakłada +2 Licznika Oparzenia",
       "kr_sha256": "50d443fbcfa5eb9ce3c2b2a6bd4ec9158d8b6d4e9abc4cb9d3eb3b6b00a10e77",
       "en_sha256": "bc0dd1a7153d978e179e02ce249e0303111f04a3efee0ec0b9dc59a2d47f8a5b",
       "origin": "ai"
@@ -5324,7 +5324,7 @@
       "origin": "ai"
     },
     "dataList[id=2100321].levelList[level=5].coinlist[#0].coindescs[#1].desc": {
-      "pl": "<style=\"highlight\">[OnSucceedAttack] [Combustion] 2 Podpalenia</style>",
+      "pl": "<style=\"highlight\">[OnSucceedAttack] [Combustion] 2 Oparzenia</style>",
       "kr_sha256": "e3402bff2bd7f061005b86b45008a51149658f020abb0e4ca89d2495cf802baa",
       "en_sha256": "00b532e8aa4f6c49798aa5c9e59a7f279634e5533170125076ecc07ab98e4710",
       "origin": "ai"
@@ -5359,7 +5359,7 @@
       "origin": "ai"
     },
     "dataList[id=2110111].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Nakłada 2 Rozdarcia",
+      "pl": "[OnSucceedAttack] Nakłada 2 Rozerwania",
       "kr_sha256": "5e2c6054d380d65486e4c857079f99ec154e4616f59cfff361c8d4025a63f426",
       "en_sha256": "6a691c8c776c7a2cbec13e2bf5e7db9a0cad8e5a9cd92680f33fd55fc157eb35",
       "origin": "ai"
@@ -5382,7 +5382,7 @@
       "origin": "ai"
     },
     "dataList[id=2110111].levelList[level=3].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Nakłada 4 Rozdarcia",
+      "pl": "[OnSucceedAttack] Nakłada 4 Rozerwania",
       "kr_sha256": "ee730d99e0f716cf9881bf102b22c88957a6a1952a04891bd42367218e36cd4a",
       "en_sha256": "8b1367ff62f67bd7be5e8cd4f61c8bc80eb6eaa0f84657c2a3285e3d246b0041",
       "origin": "ai"
@@ -5405,7 +5405,7 @@
       "origin": "ai"
     },
     "dataList[id=2110111].levelList[level=4].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Nakłada 4 Rozdarcia",
+      "pl": "[OnSucceedAttack] Nakłada 4 Rozerwania",
       "kr_sha256": "ee730d99e0f716cf9881bf102b22c88957a6a1952a04891bd42367218e36cd4a",
       "en_sha256": "8b1367ff62f67bd7be5e8cd4f61c8bc80eb6eaa0f84657c2a3285e3d246b0041",
       "origin": "ai"
@@ -5434,7 +5434,7 @@
       "origin": "ai"
     },
     "dataList[id=2110211].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Nakłada 2 Rozdarcia",
+      "pl": "[OnSucceedAttack] Nakłada 2 Rozerwania",
       "kr_sha256": "5e2c6054d380d65486e4c857079f99ec154e4616f59cfff361c8d4025a63f426",
       "en_sha256": "6a691c8c776c7a2cbec13e2bf5e7db9a0cad8e5a9cd92680f33fd55fc157eb35",
       "origin": "ai"
@@ -5457,7 +5457,7 @@
       "origin": "ai"
     },
     "dataList[id=2110211].levelList[level=3].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Nakłada 2 Rozdarcia",
+      "pl": "[OnSucceedAttack] Nakłada 2 Rozerwania",
       "kr_sha256": "5e2c6054d380d65486e4c857079f99ec154e4616f59cfff361c8d4025a63f426",
       "en_sha256": "6a691c8c776c7a2cbec13e2bf5e7db9a0cad8e5a9cd92680f33fd55fc157eb35",
       "origin": "ai"
@@ -5486,7 +5486,7 @@
       "origin": "ai"
     },
     "dataList[id=2110221].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Nakłada 3 Rozdarcia",
+      "pl": "[OnSucceedAttack] Nakłada 3 Rozerwania",
       "kr_sha256": "e59dade59d8d046842dda56dc1bb4fa658fa8e0412fc7db9677a49aab3a59d32",
       "en_sha256": "da587981f0ca2a8daae97080635c6a404594603b800202e1785ff7f212f997cb",
       "origin": "ai"
@@ -5515,7 +5515,7 @@
       "origin": "ai"
     },
     "dataList[id=2110221].levelList[level=3].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Nakłada 5 Rozdarcia",
+      "pl": "[OnSucceedAttack] Nakłada 5 Rozerwania",
       "kr_sha256": "0046413a5ff94d30beb99377d089ce31abc0c67ed22f2ac349e5c92a60ba4ffe",
       "en_sha256": "6138e2c49abb5422fbcedd4ce0acfcc501f2642092114cb31eac4c3bf40fad82",
       "origin": "ai"
@@ -5800,7 +5800,7 @@
       "origin": "ai"
     },
     "dataList[id=2110421].levelList[level=3].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] Nakłada 4 Rozdarcia",
+      "pl": "[OnSucceedAttack] Nakłada 4 Rozerwania",
       "kr_sha256": "ee730d99e0f716cf9881bf102b22c88957a6a1952a04891bd42367218e36cd4a",
       "en_sha256": "8b1367ff62f67bd7be5e8cd4f61c8bc80eb6eaa0f84657c2a3285e3d246b0041",
       "origin": "ai"
@@ -5950,13 +5950,13 @@
       "origin": "ai"
     },
     "dataList[id=2120211].levelList[level=3].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Wybuch Wstrząsu",
+      "pl": "[OnSucceedAttack] Wybuch Drżenia",
       "kr_sha256": "64cc48995e3107d11c01affb3271d248bdd3430bfb0ab32211c14e0c24f24d6a",
       "en_sha256": "d08ca17026a6950293a04b2517b9b3e062dd9e57bb9372fa4cbd07f43844d05a",
       "origin": "ai"
     },
     "dataList[id=2120211].levelList[level=3].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] Nakłada 4 Wstrząsu",
+      "pl": "[OnSucceedAttack] Nakłada 4 Drżenia",
       "kr_sha256": "ed7f2cde815d2d5cb69d23b9778d5d57dea5dee23ae7548f1dc411cf4c894ff7",
       "en_sha256": "a94f42b5896e04117813907308dfef524e933ff403e0f52c4e65f837a63f377f",
       "origin": "ai"
@@ -5979,7 +5979,7 @@
       "origin": "ai"
     },
     "dataList[id=2120211].levelList[level=4].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Wybuch Wstrząsu",
+      "pl": "[OnSucceedAttack] Wybuch Drżenia",
       "kr_sha256": "64cc48995e3107d11c01affb3271d248bdd3430bfb0ab32211c14e0c24f24d6a",
       "en_sha256": "d08ca17026a6950293a04b2517b9b3e062dd9e57bb9372fa4cbd07f43844d05a",
       "origin": "ai"
@@ -6147,7 +6147,7 @@
       "origin": "ai"
     },
     "dataList[id=2120321].levelList[level=1].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttackHead] Nakłada 3 Rozdarcia",
+      "pl": "[OnSucceedAttackHead] Nakłada 3 Rozerwania",
       "kr_sha256": "9985392761e5d94da2127f045060fd98a62248167749ff9a61d8d2040de0a5bb",
       "en_sha256": "4c4cd45fde3b343403b3bbb9b096e2b4bee30438066fee4bf78cf0ec55f17c26",
       "origin": "ai"
@@ -6176,7 +6176,7 @@
       "origin": "ai"
     },
     "dataList[id=2120321].levelList[level=3].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttackHead] Nakłada 5 Rozdarcia",
+      "pl": "[OnSucceedAttackHead] Nakłada 5 Rozerwania",
       "kr_sha256": "7971523ac14b9bfe8564722ff067aab0b2c3d1aa87c28f2098e9ed54f7be5d96",
       "en_sha256": "0c7c69e80e98343d281beaa95c4048b29bae880c7f9e1ad0416aba75b73a3d3f",
       "origin": "ai"

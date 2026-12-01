@@ -19,7 +19,7 @@
       "origin": "ai"
     },
     "dataList[id=971121].options[#0].messageDesc": {
-      "pl": "Test z Przewagą Lenistwa. Sukces daje podarunek E.G.O bez atrybutu.",
+      "pl": "Test z ułatwieniem (Lenistwo). Sukces: otrzymujesz E.G.O Gift (uniwersalny)",
       "kr_sha256": "84b1476be314df32de18f85777f744f515cf09fca6fe0d3140a5c13cc1616fef",
       "en_sha256": "03a9811121c220ced654ef20487ca2596ad1497fa94dd88201ab95eb15e2654c",
       "origin": "ai"
@@ -79,7 +79,7 @@
       "origin": "ai"
     },
     "dataList[id=971122].options[#1].messageDesc": {
-      "pl": "Test z Przewagą Gniewu. Sukces daje podarunek E.G.O Kłucia.",
+      "pl": "Test z ułatwieniem (Gniew). Sukces: otrzymujesz E.G.O Gift (Przebicie)",
       "kr_sha256": "ac53ba7935d996bef892747395c6aac4c8dcc3b7b893d7b869aa4abb399e065b",
       "en_sha256": "abc30393f342fbd86017d1bae341014b7b79521f15142588a493337f62eaf23c",
       "origin": "ai"
@@ -103,7 +103,7 @@
       "origin": "ai"
     },
     "dataList[id=97112302].options[#0].messageDesc": {
-      "pl": "Test z Przewagą Dumy. Sukces daje podarunek E.G.O bez atrybutu.",
+      "pl": "Test z ułatwieniem (Pycha). Sukces: otrzymujesz E.G.O Gift (uniwersalny)",
       "kr_sha256": "3313e883f6f773199ef279a1437496010973f71f1bf9c89d654e6863c6e5d2e1",
       "en_sha256": "7dca11d6dc7d95e5b5d70f8e36b56d65a0d7d43657282250b10a4b1cef182198",
       "origin": "ai"
@@ -145,7 +145,7 @@
       "origin": "ai"
     },
     "dataList[id=971123].options[#0].messageDesc": {
-      "pl": "Test z Przewagą Dumy. Sukces daje podarunek E.G.O bez atrybutu.",
+      "pl": "Test z ułatwieniem (Pycha). Sukces: otrzymujesz E.G.O Gift (uniwersalny)",
       "kr_sha256": "3313e883f6f773199ef279a1437496010973f71f1bf9c89d654e6863c6e5d2e1",
       "en_sha256": "7dca11d6dc7d95e5b5d70f8e36b56d65a0d7d43657282250b10a4b1cef182198",
       "origin": "ai"
@@ -169,13 +169,13 @@
       "origin": "ai"
     },
     "dataList[id=971123].options[#2].message": {
-      "pl": "Ofiarujemy Miecz Hartowany Łzami.\n<size=75%><color=#a16a3b>Wybór odblokowany z podarkiem E.G.O \"Miecz Hartowany Łzami\"</color></size>",
+      "pl": "Ofiarujemy Miecz Hartowany Łzami.\n<size=75%><color=#a16a3b>Wybór odblokowany z E.G.O Gift \"Miecz Hartowany Łzami\"</color></size>",
       "kr_sha256": "2bab5891daa6380253857c0c9b4a7875b97a5241353461b810a6fee738fdb45c",
       "en_sha256": "340a4ee5f2c1a6efd17462376a2ba9be1b142dffeceb8c7a96fc0b9e205339f5",
       "origin": "ai"
     },
     "dataList[id=971123].options[#2].messageDesc": {
-      "pl": "Wybierz, by zdobyć podarunek E.G.O Tonienia",
+      "pl": "Po wyborze otrzymujesz E.G.O Gift (Zatonięcie)",
       "kr_sha256": "929c78290550e7359530ad0e84a86c462c755a4d5c8de835e97053faf68a9df2",
       "en_sha256": "7edbabfe06f0bd20c9d63cfdde433da55550bcf65861a1e5d0f77f250270e9d2",
       "origin": "ai"
@@ -205,7 +205,7 @@
       "origin": "ai"
     },
     "dataList[id=971124].options[#0].messageDesc": {
-      "pl": "Wybierz, by zdobyć podarunek E.G.O Kłucia",
+      "pl": "Po wyborze otrzymujesz E.G.O Gift (Przebicie)",
       "kr_sha256": "a4ad25d84ba2d88a04b949bc37e37aaae34d20dee439cd80f021692f512d0486",
       "en_sha256": "3120106eea1bfac7ee85a22f620c9728b83078c38d3f0ceb168d409a6bc38616",
       "origin": "ai"
@@ -271,7 +271,7 @@
       "origin": "ai"
     },
     "dataList[id=971125].options[#1].messageDesc": {
-      "pl": "Wybierz, by zdobyć podarunek E.G.O Kłucia",
+      "pl": "Po wyborze otrzymujesz E.G.O Gift (Przebicie)",
       "kr_sha256": "a4ad25d84ba2d88a04b949bc37e37aaae34d20dee439cd80f021692f512d0486",
       "en_sha256": "3120106eea1bfac7ee85a22f620c9728b83078c38d3f0ceb168d409a6bc38616",
       "origin": "ai"

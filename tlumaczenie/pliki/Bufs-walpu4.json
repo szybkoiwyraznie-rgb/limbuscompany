@@ -151,7 +151,7 @@
       "origin": "ai"
     },
     "dataList[id=TrainTeamCaptain].desc": {
-      "pl": "Sloty tej postaci: +1\nLiczba Umiejętności 1: -1, liczba Umiejętności 3: +1\nNa początku tury odzyskuje 15 Poczytalności\nGdy Umiejętnościami nadaje Podpalenie, Krwawienie, Rozdarcie, Zatonięcie lub Wstrząs, wartość nadania +1 (również szczególne stany)\nGdy Umiejętnościami zyskuje Oddech lub Ładowanie (również szczególne ładowanie), wartość +1\nPrzy zabiciu wroga: +2 zasobu E.G.O atrybutu zabijającej Umiejętności, +1 zasobu każdego pozostałego atrybutu",
+      "pl": "Sloty tej postaci: +1\nLiczba Umiejętności 1: -1, liczba Umiejętności 3: +1\nNa początku tury odzyskuje 15 Poczytalności\nGdy Umiejętnościami nadaje Oparzenie, Krwawienie, Rozerwanie, Zatonięcie lub Drżenie, wartość nadania +1 (również szczególne stany)\nGdy Umiejętnościami zyskuje Oddech lub Ładunek (również szczególne ładowanie), wartość +1\nPrzy zabiciu wroga: +2 zasobu E.G.O atrybutu zabijającej Umiejętności, +1 zasobu każdego pozostałego atrybutu",
       "kr_sha256": "5a1b68141e27d9d4d40b5c5f76ecd8d778521dbd479c99dd8719993775e68744",
       "en_sha256": "e7bdd01ec29513d3505093ecba2cb65e431e59200aa722f0e253c288182b6d47",
       "origin": "ai"

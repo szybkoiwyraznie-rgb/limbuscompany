@@ -221,7 +221,7 @@
       "origin": "ai"
     },
     "dataList[id=40000804].levelList[level=1].desc": {
-      "pl": "do końca ataku bez oporu ta jednostka nie otrzymuje obrażeń HP i nie zyskuje negatywnych efektów\njeżeli Szybkość celu jest wyższa niż Szybkość tej jednostki, Moc Monety +1 za każde 1 różnicy Szybkości (maks. 6)\n- przy Szybkości 1 zamiast tego Moc Monety +6\njeżeli cel ma [DelusionHohenheimBigBird], do końca ataku Odporność celu na Kłucie +0.5\n[EndSkill] usuwa [DelusionHohenheimBigBird] z celu",
+      "pl": "do końca ataku bez oporu ta jednostka nie otrzymuje obrażeń HP i nie zyskuje negatywnych efektów\njeżeli Szybkość celu jest wyższa niż Szybkość tej jednostki, Moc Monety +1 za każde 1 różnicy Szybkości (maks. 6)\n- przy Szybkości 1 zamiast tego Moc Monety +6\njeżeli cel ma [DelusionHohenheimBigBird], do końca ataku Odporność celu na Przebicie +0.5\n[EndSkill] usuwa [DelusionHohenheimBigBird] z celu",
       "kr_sha256": "6f1515dadf8e32b1adcbbf9a6ffc25fc545efd85ae6353595ab5b22e1bb11441",
       "en_sha256": "521e23ed59646a0112edc543e95858337549937c13b32e63f7e14a303259e3d9",
       "origin": "ai"
@@ -506,7 +506,7 @@
       "origin": "ai"
     },
     "dataList[id=40000909].levelList[level=1].desc": {
-      "pl": "zadaje +50% obrażeń za każdy rodzaj negatywnego efektu celu (maks. 100%)\n[WhenUse] zadaje +20% obrażeń za każde 10 Siły [Vibration] celu\n[BeforeAttack] jeżeli cel ma mniej niż 50% HP, wywołane przez tę Umiejętność [VibrationExplosion] nie zużywa Licznika Wstrząsu\n[WhenUse] przy 0+ SP generuje 1 Mang (望)\n- Moc Monety +1, zadaje +50% obrażeń\n[WhenUse] zyskuje 3 [CriticalDmgUpVespa] w następnej turze\n[EndSkill] jeżeli ta Umiejętność wygenerowała Mang (望), traci 2 SP",
+      "pl": "zadaje +50% obrażeń za każdy rodzaj negatywnego efektu celu (maks. 100%)\n[WhenUse] zadaje +20% obrażeń za każde 10 Siły [Vibration] celu\n[BeforeAttack] jeżeli cel ma mniej niż 50% HP, wywołane przez tę Umiejętność [VibrationExplosion] nie zużywa Licznika Drżenia\n[WhenUse] przy 0+ SP generuje 1 Mang (望)\n- Moc Monety +1, zadaje +50% obrażeń\n[WhenUse] zyskuje 3 [CriticalDmgUpVespa] w następnej turze\n[EndSkill] jeżeli ta Umiejętność wygenerowała Mang (望), traci 2 SP",
       "kr_sha256": "0ef174839d45bb57fb1210f9ca2da3ec7d6954aaf5ee67e3dc0ab8d532e3bb93",
       "en_sha256": "2c08d29e76314d21be43377a3245f7cb212ed4370a4bad7ce0843b77dc6d3e0f",
       "origin": "ai"

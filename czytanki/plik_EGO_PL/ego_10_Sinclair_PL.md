@@ -37,14 +37,14 @@
 |          1 | Obżar. | Slash |         10 |        +15 |      1 |           +3 |    1 |
 |          3 | Obżar. | Slash |         14 |        +15 |      1 |           +3 |    1 |
 
-*Od ulepszenia 1:* Moneta 1: [Trafienie Awersem] nakłada 6 [Rozdarcie]  
+*Od ulepszenia 1:* Moneta 1: [Trafienie Awersem] nakłada 6 [Rozerwanie]  
 Moneta 1: [Przy Trafieniu] traci 10 SP
 
-*Od ulepszenia 3:* Moneta 1: [Trafienie Awersem] nakłada 12 [Rozdarcie]  
+*Od ulepszenia 3:* Moneta 1: [Trafienie Awersem] nakłada 12 [Rozerwanie]  
 Moneta 1: [Trafienie Awersem] traci 10 SP  
 Moneta 1: [Trafienie Rewersem] odzyskuje 10 SP
 
-*Od ulepszenia 4:* Moneta 1: [Trafienie Awersem] nakłada 12 [Rozdarcie]  
+*Od ulepszenia 4:* Moneta 1: [Trafienie Awersem] nakłada 12 [Rozerwanie]  
 Moneta 1: [Trafienie Awersem] traci 10 SP. następnej tury zyskuje 1 [Wzrost Mocy Ataku]  
 Moneta 1: [Trafienie Rewersem] zyskuje 10 SP. następnej tury zyskuje 1 [Ochrona]
 
@@ -111,19 +111,19 @@ Moneta 1: [Nieudane Zabicie] następnej tury zyskuje 3 [Wzrost Mocy Ataku]
 Atakuje cel z najniższym HP  
 jeżeli celem jest sojusznik, zadaje zawsze 0 obrażeń  
 Moneta 1: [Trafienie Awersem] jeżeli celem jest sojusznik, leczy HP celu o 5% Maks. HP tej jednostki  
-Moneta 1: [Trafienie Rewersem] nakłada 7 Podpalenia; jeżeli celem jest sojusznik, następnej tury nakłada 2 [Pośpiech]
+Moneta 1: [Trafienie Rewersem] nakłada 7 Oparzenia; jeżeli celem jest sojusznik, następnej tury nakłada 2 [Pośpiech]
 
 *Od ulepszenia 3:* [Bez Rozróżnienia]  
 Atakuje cel z najniższym HP  
 jeżeli celem jest sojusznik, zadaje zawsze 0 obrażeń  
 Moneta 1: [Trafienie Awersem] jeżeli celem jest sojusznik, leczy HP celu o 10% Maks. HP tej jednostki  
-Moneta 1: [Trafienie Rewersem] nakłada 7 Podpalenia; jeżeli celem jest sojusznik, następnej tury nakłada 2 [Pośpiech] i 1 Wzmocnienia Zasobów E.G.O
+Moneta 1: [Trafienie Rewersem] nakłada 7 Oparzenia; jeżeli celem jest sojusznik, następnej tury nakłada 2 [Pośpiech] i 1 Wzmocnienia Zasobów E.G.O
 
 *Od ulepszenia 4:* [Bez Rozróżnienia]  
 Atakuje cel z najniższym HP  
 jeżeli celem jest sojusznik, zadaje zawsze 0 obrażeń  
 Moneta 1: [Trafienie Awersem] jeżeli celem jest sojusznik, leczy HP celu o 10% Maks. HP tej jednostki  
-Moneta 1: [Trafienie Rewersem] nakłada 7 Podpalenia; jeżeli celem jest sojusznik, następnej tury nakłada 2 [Pośpiech] i 1 Wzmocnienia Zasobów E.G.O
+Moneta 1: [Trafienie Rewersem] nakłada 7 Oparzenia; jeżeli celem jest sojusznik, następnej tury nakłada 2 [Pośpiech] i 1 Wzmocnienia Zasobów E.G.O
 
 *Od ulepszenia 5:* [Bez Rozróżnienia]  
 Atakuje cel z najniższym aktualnym HP  
@@ -137,7 +137,7 @@ Moneta 1: [Moneta Niezniszczalna]
 Moneta 1: [Przy Trafieniu] jeżeli celem jest sojusznik,  
 Moneta 1: - leczy HP celu równe (5 x liczba sojuszników wskazanych celami tej Umiejętności)% Maks. HP tej jednostki (maks. 20%)  
 Moneta 1: - następnej tury nakłada 1 [Zysk Zasobów E.G.O +] i 2 [Pośpiech]  
-Moneta 1: [Trafienie Rewersem] nakłada 7 [Podpalenie]
+Moneta 1: [Trafienie Rewersem] nakłada 7 [Oparzenie]
 
 #### Erozja: Dożywotni Gulasz
 
@@ -151,29 +151,29 @@ Moneta 1: [Trafienie Rewersem] nakłada 7 [Podpalenie]
 Atakuje cel z najniższym HP  
   
 [Przed Atakiem] zużywa 3 losowe zasoby E.G.O, by zwiększyć obrażenia o 10%  
-Moneta 1: [Przy Trafieniu] Nakłada +2 Licznika Podpalenia
+Moneta 1: [Przy Trafieniu] Nakłada +2 Licznika Oparzenia
 
 *Od ulepszenia 3:* [Bez Rozróżnienia]  
 Atakuje cel z najniższym HP  
   
 [Przed Atakiem] zużywa 3 losowe zasoby E.G.O, by zwiększyć obrażenia o 20%  
-Moneta 1: [Przy Trafieniu] Nakłada +2 Licznika Podpalenia
+Moneta 1: [Przy Trafieniu] Nakłada +2 Licznika Oparzenia
 
 *Od ulepszenia 4:* [Bez Rozróżnienia]  
 Atakuje cel z najniższym HP  
   
 [Przed Atakiem] zużywa 3 losowe zasoby E.G.O, by zwiększyć obrażenia o 30%  
-Moneta 1: [Przy Trafieniu] Nakłada +2 Licznika Podpalenia
+Moneta 1: [Przy Trafieniu] Nakłada +2 Licznika Oparzenia
 
 *Od ulepszenia 5:* [Bez Rozróżnienia]  
 Atakuje cel z najniższym aktualnym HP  
 wymagany zasób E.G.O Obżarstwa do użycia tej Umiejętności wynosi 0  
 [Przegrane Starcie] Moc Bazowa -12  
-[Przed Atakiem] zadaje +15% obrażeń za każde 4 (suma Siły [Podpalenie] wszystkich celów ataku) (maks. 60%)  
+[Przed Atakiem] zadaje +15% obrażeń za każde 4 (suma Siły [Oparzenie] wszystkich celów ataku) (maks. 60%)  
 [Przed Atakiem] zużywa maks. 3 najbardziej posiadanych zasobów E.G.O i zadaje +10% obrażeń za każdy 1 zużyty zasób E.G.O (maks. 30%)  
 Moneta 1: [Moneta Niezniszczalna]  
-Moneta 1: [Przy Trafieniu] [Podpalenie] 2 Podpalenia  
-Moneta 1: [Przy Trafieniu] nakłada +2 Licznika [Podpalenie]  
+Moneta 1: [Przy Trafieniu] [Oparzenie] 2 Oparzenia  
+Moneta 1: [Przy Trafieniu] nakłada +2 Licznika [Oparzenie]  
 Moneta 1: [Trafienie bez Pęknięcia] jeżeli zużyto zasób E.G.O przez efekt tej Umiejętności, zadaje obrażenia Żądzy równe 50% końcowych obrażeń tej Monety
 
 ### Latarnia
@@ -186,15 +186,15 @@ Moneta 1: [Trafienie bez Pęknięcia] jeżeli zużyto zasób E.G.O przez efekt t
 | ---------: | ------ | ----- | ---------: | ---------: | -----: | -----------: | ---: |
 |          1 | Obżar. | Slash |         18 |         +6 |      1 |           −2 |    3 |
 
-*Od ulepszenia 1:* Moneta 1: [Trafienie Awersem] Nakłada 3 Rozdarcia  
+*Od ulepszenia 1:* Moneta 1: [Trafienie Awersem] Nakłada 3 Rozerwania  
 Moneta 1: [Przy Trafieniu] leczy 2 sojuszników z najniższym aktualnym procentem HP o 10% Maks. HP.
 
 *Od ulepszenia 3:* [Przed Atakiem] przy własnym HP niższym niż 50%, Waga Ataku +1  
-Moneta 1: [Trafienie Awersem] Nakłada 3 Rozdarcia  
+Moneta 1: [Trafienie Awersem] Nakłada 3 Rozerwania  
 Moneta 1: [Przy Trafieniu] leczy 2 sojuszników z najniższym aktualnym procentem HP o 12% Maks. HP.
 
 *Od ulepszenia 4:* [Przed Atakiem] przy własnym HP niższym niż 50%, Waga Ataku +2  
-Moneta 1: [Przy Trafieniu] Nakłada 3 Rozdarcia  
+Moneta 1: [Przy Trafieniu] Nakłada 3 Rozerwania  
 Moneta 1: [Przy Trafieniu] leczy 2 sojuszników z najniższym aktualnym procentem HP o 15% Maks. HP.
 
 #### Erozja: Latarnia
@@ -205,20 +205,20 @@ Moneta 1: [Przy Trafieniu] leczy 2 sojuszników z najniższym aktualnym procente
 
 *Od ulepszenia 1:* [Bez Rozróżnienia]  
 Atakuje cel z najwyższym HP  
-Moneta 1: [Trafienie Rewersem] nakłada +2 Licznika [Rozdarcie]  
+Moneta 1: [Trafienie Rewersem] nakłada +2 Licznika [Rozerwanie]  
 Moneta 1: [Przy Trafieniu] leczy własne HP o 30% zadanych obrażeń
 
 *Od ulepszenia 3:* [Bez Rozróżnienia]  
 Atakuje cel z najwyższym HP  
 [Przed Atakiem] przy własnym HP niższym niż 50%, Waga Ataku +1  
-Moneta 1: [Trafienie Rewersem] nakłada +3 Licznika [Rozdarcie]  
+Moneta 1: [Trafienie Rewersem] nakłada +3 Licznika [Rozerwanie]  
 Moneta 1: [Przy Trafieniu] nakłada 3 [Spadek Poziomu Obrony]  
 Moneta 1: [Przy Trafieniu] leczy własne HP o 50% zadanych obrażeń
 
 *Od ulepszenia 4:* [Bez Rozróżnienia]  
 Atakuje cel z najwyższym HP  
 [Przed Atakiem] przy własnym HP niższym niż 50%, Waga Ataku +2  
-Moneta 1: [Przy Trafieniu] Zwiększa Licznik Rozdarcia o 3  
+Moneta 1: [Przy Trafieniu] Zwiększa Licznik Rozerwania o 3  
 Moneta 1: [Przy Trafieniu] nakłada 5 [Spadek Poziomu Obrony]  
 Moneta 1: [Przy Trafieniu] leczy własne HP o 50% zadanych obrażeń
 
@@ -232,18 +232,18 @@ Moneta 1: [Przy Trafieniu] leczy własne HP o 50% zadanych obrażeń
 | ---------: | ------ | --- | ---------: | ---------: | -----: | -----------: | ---: |
 |          1 | Żądza  | Hit |         26 |        −10 |      1 |           +0 |    3 |
 
-*Od ulepszenia 1:* Moneta 1: [Przy Trafieniu] jeżeli cel nie ma [Podpalenie], nakłada 4 Podpalenia  
-Moneta 1: [Przy Trafieniu] nakłada 4 Podpalenia
+*Od ulepszenia 1:* Moneta 1: [Przy Trafieniu] jeżeli cel nie ma [Oparzenie], nakłada 4 Oparzenia  
+Moneta 1: [Przy Trafieniu] nakłada 4 Oparzenia
 
 *Od ulepszenia 3:* [Przed Atakiem] przy 4+ (Rezonansie Żądzy) Waga Ataku +1  
-Moneta 1: [Przy Trafieniu] jeżeli cel nie ma [Podpalenie], nakłada 4 Podpalenia  
-Moneta 1: [Przy Trafieniu] nakłada 4 Podpalenia
+Moneta 1: [Przy Trafieniu] jeżeli cel nie ma [Oparzenie], nakłada 4 Oparzenia  
+Moneta 1: [Przy Trafieniu] nakłada 4 Oparzenia
 
 *Od ulepszenia 4:* [Przed Atakiem] przy 4+ (Rezonansie Żądzy) Waga Ataku +1  
 [Przed Atakiem] przy 4+ (najwyższym Rezonansie Absolutnym Żądzy) dodatkowo Waga Ataku +1  
-Moneta 1: [Przy Trafieniu] jeżeli cel nie ma [Podpalenie], nakłada 4 Podpalenia  
-Moneta 1: [Przy Trafieniu] nakłada 4 Podpalenia  
-Moneta 1: [Trafienie Rewersem] jeżeli cel ma 10+ [Podpalenie], następnej tury nakłada 1 Redukcji Mocy Ataku i 1 Redukcji Mocy Obrony
+Moneta 1: [Przy Trafieniu] jeżeli cel nie ma [Oparzenie], nakłada 4 Oparzenia  
+Moneta 1: [Przy Trafieniu] nakłada 4 Oparzenia  
+Moneta 1: [Trafienie Rewersem] jeżeli cel ma 10+ [Oparzenie], następnej tury nakłada 1 Redukcji Mocy Ataku i 1 Redukcji Mocy Obrony
 
 #### Erozja: 9:2
 
@@ -253,23 +253,23 @@ Moneta 1: [Trafienie Rewersem] jeżeli cel ma 10+ [Podpalenie], następnej tury 
 
 *Od ulepszenia 1:* [Bez Rozróżnienia]  
 Atakuje losowy cel  
-Moneta 1: [Przy Trafieniu] jeżeli cel nie ma [Podpalenie], nakłada 6 Podpalenia  
-Moneta 1: [Przy Trafieniu] nakłada 4 Podpalenia
+Moneta 1: [Przy Trafieniu] jeżeli cel nie ma [Oparzenie], nakłada 6 Oparzenia  
+Moneta 1: [Przy Trafieniu] nakłada 4 Oparzenia
 
 *Od ulepszenia 3:* [Bez Rozróżnienia]  
 Atakuje losowy cel  
 [Przed Atakiem] przy 4+ (Rezonansie Żądzy) Waga Ataku +1  
-Moneta 1: [Przy Trafieniu] jeżeli cel nie ma [Podpalenie], nakłada 6 Podpalenia  
-Moneta 1: [Przy Trafieniu] nakłada 4 Podpalenia  
-Moneta 1: [Trafienie Rewersem] jeżeli cel ma 10+ [Podpalenie], następnej tury nakłada 1 Kruchości Żądzy
+Moneta 1: [Przy Trafieniu] jeżeli cel nie ma [Oparzenie], nakłada 6 Oparzenia  
+Moneta 1: [Przy Trafieniu] nakłada 4 Oparzenia  
+Moneta 1: [Trafienie Rewersem] jeżeli cel ma 10+ [Oparzenie], następnej tury nakłada 1 Kruchości Żądzy
 
 *Od ulepszenia 4:* [Bez Rozróżnienia]  
 Atakuje losowy cel  
 [Przed Atakiem] przy 4+ (Rezonansie Żądzy) Waga Ataku +1  
 [Przed Atakiem] przy 4+ (najwyższym Rezonansie Absolutnym Żądzy) dodatkowo Waga Ataku +1  
-Moneta 1: [Przy Trafieniu] jeżeli cel nie ma [Podpalenie], nakłada 6 Podpalenia  
-Moneta 1: [Przy Trafieniu] nakłada 4 Podpalenia  
-Moneta 1: [Trafienie Rewersem] jeżeli cel ma 10+ [Podpalenie], następnej tury nakłada 2 Kruchości Żądzy
+Moneta 1: [Przy Trafieniu] jeżeli cel nie ma [Oparzenie], nakłada 6 Oparzenia  
+Moneta 1: [Przy Trafieniu] nakłada 4 Oparzenia  
+Moneta 1: [Trafienie Rewersem] jeżeli cel ma 10+ [Oparzenie], następnej tury nakłada 2 Kruchości Żądzy
 
 ### Głuche Zawodzenie
 
@@ -412,8 +412,8 @@ Moneta 2: [Trafienie Rewersem] następnej tury nakłada 2 [Spadek Poziomu Obrony
 [Przed Atakiem] otrzymuje (posiadane [Igła Pogrzebania Kwiatów [埋花針]] x 2) obrażeń HP  
 - jeżeli przez ten efekt HP spadłoby poniżej progu Przełamania, ta jednostka nie zostaje Przełamana; zamiast tego usuwa próg Przełamania wyższy niż jej aktualne HP  
 [Koniec Ataku] przez 3 tury traci 10 SP na koniec tury  
-Moneta 1: [Przy Trafieniu] Nakłada +1 Licznika [Rozdarcie]  
-Moneta 2: [Przy Trafieniu] Nakłada 2 [Rozdarcie]  
+Moneta 1: [Przy Trafieniu] Nakłada +1 Licznika [Rozerwanie]  
+Moneta 2: [Przy Trafieniu] Nakłada 2 [Rozerwanie]  
 Moneta 2: [Przy Trafieniu] jeżeli aktualne HP tej jednostki jest poniżej 30% Maks. HP albo [Igła Pogrzebania Kwiatów [埋花針]] wynosi 20, ponownie używa tej Monety (1 raz na Umiejętność)  
 Moneta 2: [Ponowne Użycie - Przy Trafieniu] zużywa całe własne HP, by zadawać +20% obrażeń tą Monetą (1 raz na turę)
 
@@ -423,8 +423,8 @@ Moneta 2: [Ponowne Użycie - Przy Trafieniu] zużywa całe własne HP, by zadawa
 [Przed Atakiem] otrzymuje (posiadane [Igła Pogrzebania Kwiatów [埋花針]] x 2) obrażeń HP  
 - jeżeli przez ten efekt HP spadłoby poniżej progu Przełamania, ta jednostka nie zostaje Przełamana; zamiast tego usuwa próg Przełamania wyższy niż jej aktualne HP  
 [Koniec Ataku] przez 3 tury traci 10 SP na koniec tury  
-Moneta 1: [Przy Trafieniu] Nakłada +1 Licznika [Rozdarcie]  
-Moneta 2: [Przy Trafieniu] Nakłada 3 [Rozdarcie]  
+Moneta 1: [Przy Trafieniu] Nakłada +1 Licznika [Rozerwanie]  
+Moneta 2: [Przy Trafieniu] Nakłada 3 [Rozerwanie]  
 Moneta 2: [Przy Trafieniu] jeżeli aktualne HP tej jednostki jest poniżej 30% Maks. HP albo [Igła Pogrzebania Kwiatów [埋花針]] wynosi 20, ponownie używa tej Monety (1 raz na Umiejętność)  
 Moneta 2: [Ponowne Użycie - Przy Trafieniu] zużywa całe własne HP, by zadawać +20% obrażeń tą Monetą (1 raz na turę)
 
@@ -434,9 +434,9 @@ Moneta 2: [Ponowne Użycie - Przy Trafieniu] zużywa całe własne HP, by zadawa
 [Przed Atakiem] otrzymuje (posiadane [Igła Pogrzebania Kwiatów [埋花針]] x 2) obrażeń HP  
 - jeżeli przez ten efekt HP spadłoby poniżej progu Przełamania, ta jednostka nie zostaje Przełamana; zamiast tego usuwa próg Przełamania wyższy niż jej aktualne HP  
 [Koniec Ataku] przez 3 tury traci 10 SP na koniec tury  
-Moneta 1: [Przy Trafieniu] Nakłada +1 Licznika [Rozdarcie]  
+Moneta 1: [Przy Trafieniu] Nakłada +1 Licznika [Rozerwanie]  
 Moneta 2: zadaje +1% obrażeń za każde 2% brakującego HP (maks. 40%)  
-Moneta 2: [Przy Trafieniu] Nakłada 3 [Rozdarcie]  
+Moneta 2: [Przy Trafieniu] Nakłada 3 [Rozerwanie]  
 Moneta 2: [Przy Trafieniu] jeżeli aktualne HP tej jednostki jest poniżej 30% Maks. HP albo [Igła Pogrzebania Kwiatów [埋花針]] wynosi 20, ponownie używa tej Monety (1 raz na Umiejętność)  
 Moneta 2: [Ponowne Użycie - Przy Trafieniu] zużywa całe własne HP, by zadawać +20% obrażeń tą Monetą (1 raz na turę)
 
@@ -452,8 +452,8 @@ Atakuje losowy cel
 [Przed Atakiem] zyskuje (Rezonans Obżarstwa + 4) [Igła Pogrzebania Kwiatów [埋花針]] (maks. 10)  
 [Przed Atakiem] otrzymuje (posiadane [Igła Pogrzebania Kwiatów [埋花針]] x 2) obrażeń HP  
 - jeżeli przez ten efekt HP spadłoby poniżej progu Przełamania, ta jednostka nie zostaje Przełamana; zamiast tego usuwa próg Przełamania wyższy niż jej aktualne HP  
-Moneta 1: [Przy Trafieniu] Nakłada +1 Licznika [Rozdarcie]  
-Moneta 1: [Przy Trafieniu] Nakłada 2 [Rozdarcie]  
+Moneta 1: [Przy Trafieniu] Nakłada +1 Licznika [Rozerwanie]  
+Moneta 1: [Przy Trafieniu] Nakłada 2 [Rozerwanie]  
 Moneta 2: [Przy Trafieniu] jeżeli aktualne HP tej jednostki jest poniżej 30% Maks. HP albo [Igła Pogrzebania Kwiatów [埋花針]] wynosi 20, ponownie używa tej Monety (1 raz na Umiejętność)  
 Moneta 2: [Ponowne Użycie - Przy Trafieniu] zużywa całe własne HP, by zadawać +20% obrażeń tą Monetą (1 raz na turę)
 
@@ -464,8 +464,8 @@ przy 10+ [Igła Pogrzebania Kwiatów [埋花針]] Moc Bazowa +1
 [Przed Atakiem] zyskuje (Rezonans Obżarstwa + 4) [Igła Pogrzebania Kwiatów [埋花針]] (maks. 10)  
 [Przed Atakiem] otrzymuje (posiadane [Igła Pogrzebania Kwiatów [埋花針]] x 2) obrażeń HP  
 - jeżeli przez ten efekt HP spadłoby poniżej progu Przełamania, ta jednostka nie zostaje Przełamana; zamiast tego usuwa próg Przełamania wyższy niż jej aktualne HP  
-Moneta 1: [Przy Trafieniu] Nakłada +1 Licznika [Rozdarcie]  
-Moneta 1: [Przy Trafieniu] Nakłada 3 [Rozdarcie]  
+Moneta 1: [Przy Trafieniu] Nakłada +1 Licznika [Rozerwanie]  
+Moneta 1: [Przy Trafieniu] Nakłada 3 [Rozerwanie]  
 Moneta 2: [Przy Trafieniu] jeżeli aktualne HP tej jednostki jest poniżej 30% Maks. HP albo [Igła Pogrzebania Kwiatów [埋花針]] wynosi 20, ponownie używa tej Monety (1 raz na Umiejętność)  
 Moneta 2: [Ponowne Użycie - Przy Trafieniu] zużywa całe własne HP, by zadawać +20% obrażeń tą Monetą (1 raz na turę)
 
@@ -476,8 +476,8 @@ Moc Bazowa +1 za każde 10 [Igła Pogrzebania Kwiatów [埋花針]] na tej jedno
 [Przed Atakiem] zyskuje (Rezonans Obżarstwa + 4) [Igła Pogrzebania Kwiatów [埋花針]] (maks. 10)  
 [Przed Atakiem] otrzymuje (posiadane [Igła Pogrzebania Kwiatów [埋花針]] x 2) obrażeń HP  
 - jeżeli przez ten efekt HP spadłoby poniżej progu Przełamania, ta jednostka nie zostaje Przełamana; zamiast tego usuwa próg Przełamania wyższy niż jej aktualne HP  
-Moneta 1: [Przy Trafieniu] Nakłada +1 Licznika [Rozdarcie]  
-Moneta 1: [Przy Trafieniu] Nakłada 3 [Rozdarcie]  
+Moneta 1: [Przy Trafieniu] Nakłada +1 Licznika [Rozerwanie]  
+Moneta 1: [Przy Trafieniu] Nakłada 3 [Rozerwanie]  
 Moneta 2: zadaje +1% obrażeń za każde 2% brakującego HP (maks. 40%)  
 Moneta 2: [Przy Trafieniu] jeżeli aktualne HP tej jednostki jest poniżej 30% Maks. HP albo [Igła Pogrzebania Kwiatów [埋花針]] wynosi 20, ponownie używa tej Monety (1 raz na Umiejętność)  
 Moneta 2: [Ponowne Użycie - Przy Trafieniu] zużywa całe własne HP, by zadawać +20% obrażeń tą Monetą (1 raz na turę)
@@ -492,48 +492,48 @@ Moneta 2: [Ponowne Użycie - Przy Trafieniu] zużywa całe własne HP, by zadawa
 | ---------: | ------ | ----- | ---------: | ---------: | -----: | -----------: | ---: |
 |          1 | Gniew  | Slash |          6 |         +2 |      3 |           +2 |    3 |
 
-*Od ulepszenia 1:* Moc Walki +1 za każde 2 (suma [Krwawienie] i [Podpalenie]) na celu głównym (maks. 6)  
+*Od ulepszenia 1:* Moc Walki +1 za każde 2 (suma [Krwawienie] i [Oparzenie]) na celu głównym (maks. 6)  
 zadaje więcej obrażeń w zależności od brakującego HP (maks. 10%)  
 zadaje -50% obrażeń celom pobocznym  
 [Przy Zabiciu Celu] wszyscy sojusznicy następnej tury zyskują 2 [Rytm] (1 raz na Umiejętność)  
 [Koniec Ataku] odzyskuje 8 SP dla (1 + najwyższy Rezonans) sojuszników z najniższym SP innych niż ta jednostka (maks. 4 jednostki)  
 [Koniec Ataku] przez 2 tury traci 8 SP na koniec walki  
 Moneta 1: [Przy Trafieniu] Nakłada 2 [Krwawienie]  
-Moneta 2: [Przy Trafieniu] Nakłada 2 [Podpalenie]  
+Moneta 2: [Przy Trafieniu] Nakłada 2 [Oparzenie]  
 Moneta 3: [Trafienie Awersem] przy HP 10% lub wyższym, otrzymuje 4 ~ 8 obrażeń HP (1 raz na Monetę)  
 - po czym ponownie używa tej Monety (maks. 4 razy na Umiejętność)  
 - te obrażenia nie Przełamują i nie obniżają HP tej jednostki poniżej 1  
-Moneta 3: [Przy Trafieniu] Nakłada 1 [Podpalenie]  
+Moneta 3: [Przy Trafieniu] Nakłada 1 [Oparzenie]  
 Moneta 3: [Przy Trafieniu] Nakłada 1 [Krwawienie]  
 Moneta 3: [Przy Trafieniu] 1 losowy sojusznik następnej tury zyskuje 1 [Rytm] (1 raz na Monetę)
 
-*Od ulepszenia 3:* Moc Walki +1 za każde 2 (suma [Krwawienie] i [Podpalenie]) na celu głównym (maks. 8)  
+*Od ulepszenia 3:* Moc Walki +1 za każde 2 (suma [Krwawienie] i [Oparzenie]) na celu głównym (maks. 8)  
 zadaje więcej obrażeń w zależności od brakującego HP (maks. 15%)  
 zadaje -50% obrażeń celom pobocznym  
 [Przy Zabiciu Celu] wszyscy sojusznicy następnej tury zyskują 2 [Rytm] (1 raz na Umiejętność)  
 [Koniec Ataku] odzyskuje 10 SP dla (1 + najwyższy Rezonans) sojuszników z najniższym SP innych niż ta jednostka (maks. 4 jednostki)  
 [Koniec Ataku] przez 2 tury traci 8 SP na koniec walki  
 Moneta 1: [Przy Trafieniu] Nakłada 2 [Krwawienie]  
-Moneta 2: [Przy Trafieniu] Nakłada 2 [Podpalenie]  
+Moneta 2: [Przy Trafieniu] Nakłada 2 [Oparzenie]  
 Moneta 3: [Trafienie Awersem] przy HP 10% lub wyższym, otrzymuje 4 ~ 8 obrażeń HP (1 raz na Monetę)  
 - po czym ponownie używa tej Monety (maks. 4 razy na Umiejętność)  
 - te obrażenia nie Przełamują i nie obniżają HP tej jednostki poniżej 1  
-Moneta 3: [Przy Trafieniu] Nakłada 1 [Podpalenie]  
+Moneta 3: [Przy Trafieniu] Nakłada 1 [Oparzenie]  
 Moneta 3: [Przy Trafieniu] Nakłada 1 [Krwawienie]  
 Moneta 3: [Przy Trafieniu] 1 losowy sojusznik następnej tury zyskuje 1 ~ 2 [Rytm] (1 raz na Monetę)
 
-*Od ulepszenia 4:* Moc Walki +1 za każde 2 (suma [Krwawienie] i [Podpalenie]) na celu głównym (maks. 10)  
+*Od ulepszenia 4:* Moc Walki +1 za każde 2 (suma [Krwawienie] i [Oparzenie]) na celu głównym (maks. 10)  
 zadaje więcej obrażeń w zależności od brakującego HP (maks. 20%)  
 zadaje -50% obrażeń celom pobocznym  
 [Przy Zabiciu Celu] wszyscy sojusznicy następnej tury zyskują 2 [Rytm] (1 raz na Umiejętność)  
 [Koniec Ataku] odzyskuje 12 SP dla (1 + najwyższy Rezonans) sojuszników z najniższym SP innych niż ta jednostka (maks. 4 jednostki)  
 [Koniec Ataku] przez 2 tury traci 8 SP na koniec walki  
 Moneta 1: [Przy Trafieniu] Nakłada 2 [Krwawienie]  
-Moneta 2: [Przy Trafieniu] Nakłada 2 [Podpalenie]  
+Moneta 2: [Przy Trafieniu] Nakłada 2 [Oparzenie]  
 Moneta 3: [Trafienie Awersem] przy HP 10% lub wyższym, otrzymuje 4 ~ 8 obrażeń HP (1 raz na Monetę)  
 - po czym ponownie używa tej Monety (maks. 4 razy na Umiejętność)  
 - te obrażenia nie Przełamują i nie obniżają HP tej jednostki poniżej 1  
-Moneta 3: [Przy Trafieniu] Nakłada 1 [Podpalenie]  
+Moneta 3: [Przy Trafieniu] Nakłada 1 [Oparzenie]  
 Moneta 3: [Przy Trafieniu] Nakłada 1 [Krwawienie]  
 Moneta 3: [Przy Trafieniu] 1 losowy sojusznik następnej tury zyskuje 1 ~ 3 [Rytm] (1 raz na Monetę)
 
@@ -545,7 +545,7 @@ Moneta 3: [Przy Trafieniu] 1 losowy sojusznik następnej tury zyskuje 1 ~ 3 [Ryt
 
 *Od ulepszenia 1:* [Bez Rozróżnienia]  
 Atakuje losowy cel  
-Moc Walki +1 za każde 2 (suma [Krwawienie] i [Podpalenie]) na celu głównym (maks. 6)  
+Moc Walki +1 za każde 2 (suma [Krwawienie] i [Oparzenie]) na celu głównym (maks. 6)  
 zadaje więcej obrażeń w zależności od brakującego HP (maks. 10%)  
 zadaje -50% obrażeń celom pobocznym  
 [Przed Atakiem] zyskuje Wagę Ataku równą (najwyższy Rezonans / 2) (maks. 2, zaokrąglone w dół)  
@@ -556,18 +556,18 @@ zadaje -50% obrażeń celom pobocznym
 Moneta 1: [Moneta Niezniszczalna]  
 Moneta 1: [Przy Trafieniu] Nakłada 2 [Krwawienie]  
 Moneta 2: [Moneta Niezniszczalna]  
-Moneta 2: [Przy Trafieniu] Nakłada 2 [Podpalenie]  
+Moneta 2: [Przy Trafieniu] Nakłada 2 [Oparzenie]  
 Moneta 3: [Moneta Niezniszczalna]  
 Moneta 3: [Przy Trafieniu] przy HP 10% lub wyższym, otrzymuje 10 ~ 20 obrażeń HP (1 raz na Monetę)  
 - po czym ponownie używa tej Monety, jeżeli suma HP zużytego przez ten efekt jest niższa niż 50 (maks. 4 razy na Umiejętność)  
 - te obrażenia nie Przełamują i nie obniżają HP tej jednostki poniżej 1  
-Moneta 3: [Przy Trafieniu] Nakłada 1 [Podpalenie]  
+Moneta 3: [Przy Trafieniu] Nakłada 1 [Oparzenie]  
 Moneta 3: [Przy Trafieniu] Nakłada 1 [Krwawienie]  
 Moneta 3: [Przy Trafieniu] 1 losowy sojusznik następnej tury zyskuje 1 [Rytm] (1 raz na Monetę)
 
 *Od ulepszenia 3:* [Bez Rozróżnienia]  
 Atakuje losowy cel  
-Moc Walki +1 za każde 2 (suma [Krwawienie] i [Podpalenie]) na celu głównym (maks. 8)  
+Moc Walki +1 za każde 2 (suma [Krwawienie] i [Oparzenie]) na celu głównym (maks. 8)  
 zadaje więcej obrażeń w zależności od brakującego HP (maks. 15%)  
 zadaje -50% obrażeń celom pobocznym  
 [Przed Atakiem] zyskuje Wagę Ataku równą (najwyższy Rezonans / 2) (maks. 2, zaokrąglone w dół)  
@@ -578,18 +578,18 @@ zadaje -50% obrażeń celom pobocznym
 Moneta 1: [Moneta Niezniszczalna]  
 Moneta 1: [Przy Trafieniu] Nakłada 2 [Krwawienie]  
 Moneta 2: [Moneta Niezniszczalna]  
-Moneta 2: [Przy Trafieniu] Nakłada 2 [Podpalenie]  
+Moneta 2: [Przy Trafieniu] Nakłada 2 [Oparzenie]  
 Moneta 3: [Moneta Niezniszczalna]  
 Moneta 3: [Przy Trafieniu] przy HP 10% lub wyższym, otrzymuje 10 ~ 20 obrażeń HP (1 raz na Monetę)  
 - po czym ponownie używa tej Monety, jeżeli suma HP zużytego przez ten efekt jest niższa niż 50 (maks. 4 razy na Umiejętność)  
 - te obrażenia nie Przełamują i nie obniżają HP tej jednostki poniżej 1  
-Moneta 3: [Przy Trafieniu] Nakłada 1 [Podpalenie]  
+Moneta 3: [Przy Trafieniu] Nakłada 1 [Oparzenie]  
 Moneta 3: [Przy Trafieniu] Nakłada 1 [Krwawienie]  
 Moneta 3: [Przy Trafieniu] 1 losowy sojusznik następnej tury zyskuje 1 ~ 2 [Rytm] (1 raz na Monetę)
 
 *Od ulepszenia 4:* [Bez Rozróżnienia]  
 Atakuje losowy cel  
-Moc Walki +1 za każde 2 (suma [Krwawienie] i [Podpalenie]) na celu głównym (maks. 10)  
+Moc Walki +1 za każde 2 (suma [Krwawienie] i [Oparzenie]) na celu głównym (maks. 10)  
 zadaje więcej obrażeń w zależności od brakującego HP (maks. 20%)  
 zadaje -50% obrażeń celom pobocznym  
 [Przed Atakiem] zyskuje Wagę Ataku równą (najwyższy Rezonans / 2) (maks. 2, zaokrąglone w dół)  
@@ -600,12 +600,12 @@ zadaje -50% obrażeń celom pobocznym
 Moneta 1: [Moneta Niezniszczalna]  
 Moneta 1: [Przy Trafieniu] Nakłada 2 [Krwawienie]  
 Moneta 2: [Moneta Niezniszczalna]  
-Moneta 2: [Przy Trafieniu] Nakłada 2 [Podpalenie]  
+Moneta 2: [Przy Trafieniu] Nakłada 2 [Oparzenie]  
 Moneta 3: [Moneta Niezniszczalna]  
 Moneta 3: [Przy Trafieniu] przy HP 10% lub wyższym, otrzymuje 10 ~ 20 obrażeń HP (1 raz na Monetę)  
 - po czym ponownie używa tej Monety, jeżeli suma HP zużytego przez ten efekt jest niższa niż 50 (maks. 4 razy na Umiejętność)  
 - te obrażenia nie Przełamują i nie obniżają HP tej jednostki poniżej 1  
-Moneta 3: [Przy Trafieniu] Nakłada 1 [Podpalenie]  
+Moneta 3: [Przy Trafieniu] Nakłada 1 [Oparzenie]  
 Moneta 3: [Przy Trafieniu] Nakłada 1 [Krwawienie]  
 Moneta 3: [Przy Trafieniu] 1 losowy sojusznik następnej tury zyskuje 1 ~ 3 [Rytm] (1 raz na Monetę)
 

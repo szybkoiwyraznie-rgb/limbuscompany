@@ -13,7 +13,7 @@
       "origin": "ai"
     },
     "dataList[id=863201_1_1].content": {
-      "pl": "<color=#ebcaa2>Oporności fizyczne {0} osłabione\n- Oporność Cięcia, Kłucia i Uderzenia +0.3</color>",
+      "pl": "<color=#ebcaa2>Oporności fizyczne {0} osłabione\n- Oporność Cięcia, Przebicia i Uderzenia +0.3</color>",
       "kr_sha256": "c59a8b92194ca7ea0c1dc04f67a52a4336dc27bf52528883c7b7d0fa2e64a74c",
       "en_sha256": "af21c889a25a2b21a12e3ce279742c374e138fe3a66a30ad6fe6d5c9ae3c256e",
       "origin": "ai"

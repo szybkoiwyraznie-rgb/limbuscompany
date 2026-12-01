@@ -11,7 +11,7 @@
 
 ## Sceny fabularne
 
-### Etap 6-1 · Wichrowe Wzgórza
+### Etap 6-1 · Wuthering Heights
 
 *— Przed walką —*
 
@@ -693,7 +693,7 @@ Heathcliff bit his lips anxiously and followed Nelly.
 **Don Quixote:** I was scant expecting a raucous par-tay, yet… this is quite the depressing presentation...
 I followed Don Quixote to the halls. She appeared terribly disappointed.
 
-### Etap 6-9 · Gorące Powitanie
+### Etap 6-9 · Powitanie
 
 *— Przed walką —*
 
@@ -2712,7 +2712,7 @@ I thought I saw tears of joy rolling down his cheeks, but...
 **Aseah:** And Yi Sang, my dear fellow.
 **Aseah:** Live. So that I may have aught to look forward to in the time I have left.
 
-### Etap 6-38 · Dziki Gon
+### Etap 6-38 · Wild Hunt
 
 *— Przed walką —*
 
@@ -2770,7 +2770,7 @@ Heathcliff takes a step forward to seize him, but...
 **Faust:** This army will never stop until the Erlking's orders are withdrawn.
 **Nelly:** A brutal tempest... descends...
 
-### Etap 6-39 · Dziki Gon 2
+### Etap 6-39 · Wild Hunt 2
 
 *— Przed walką —*
 
@@ -2867,7 +2867,7 @@ And a mantle began to ripple into existence once again.
 A mantle of blood.
 **Dante:** ... Let's leave this to Vergilius. We have to keep moving.
 
-### Etap 6-43 · Złota Gałąź
+### Etap 6-43 · Złote Gałęzie
 
 *— Przed walką —*
 

@@ -198,21 +198,21 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 ##### Umiejętność: Cios rogiem teczki (×2)
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          3 |         +4 |      2 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Uderzenie |          3 |         +4 |      2 |    1 |
 
 ##### Umiejętność: Cios z całym ciężarem (×2)
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          3 |         +3 |      3 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Uderzenie |          3 |         +3 |      3 |    1 |
 
 ##### Umiejętność: Ujęcie obiektu
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          4 |         +4 |      3 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Pycha  | Uderzenie |          4 |         +4 |      3 |    1 |
 
 ##### Umiejętność: Uchwycenie chwili
 
@@ -260,21 +260,21 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 ##### Umiejętność: Uderzenie stalową płytą (×2)
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          3 |         +4 |      2 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Uderzenie |          3 |         +4 |      2 |    1 |
 
 ##### Umiejętność: Cios w łeb gwoździa (×2)
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          3 |         +3 |      3 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Uderzenie |          3 |         +3 |      3 |    1 |
 
 ##### Umiejętność: Korekta ostrości
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          4 |         +4 |      3 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Pycha  | Uderzenie |          4 |         +4 |      3 |    1 |
 
 ##### Umiejętność: Uchwycenie chwili
 
@@ -378,9 +378,9 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 ##### Umiejętność: Ojczysty łuk [Sal] - Wypuszczenie strzały
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |         10 |         +8 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Przebicie |         10 |         +8 |      1 |    1 |
 
 ##### Umiejętność: Obrona
 
@@ -402,10 +402,10 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 przy powrocie na pole walki zyskuje albo traci [Rodzima Szermierka [Sal]] zależnie od bieżącej Formy Bojowej Ojczyzny
 - w [Rodzima Postawa Bojowa - Polowanie na Niedźwiedzia]: zyskuje Liczniki
-- w [Rodzima Postawa Bojowa - Polowanie na Tygrysa]: traci Liczniki
-- **Brygantyna dujeong [Sal] - Żelazny mur** — otrzymuje o 30% mniej obrażeń od [Podpalenie], [Krwawienie], [Wstrząs], [Rozdarcie] i [Zatonięcie] (zaokrąglane w dół)
+- w [Rodzima Postawa Bojowa - Polowanie na tygrysa]: traci Liczniki
+- **Brygantyna dujeong [Sal] - Żelazny mur** — otrzymuje o 30% mniej obrażeń od [Oparzenie], [Krwawienie], [Drżenie], [Rozerwanie] i [Zatonięcie] (zaokrąglane w dół)
 
-korzysta z efektu [Zablokowana Panika]; jeżeli na koniec tury jednostka jest w Panice, SP wraca do 45
+korzysta z efektu [Stała panika]; jeżeli na koniec tury jednostka jest w Panice, SP wraca do 45
 
 przy pierwszym pojawieniu się w walce zyskuje 5 [Kolczuga Dujeong [Sal]]
 
@@ -422,7 +422,7 @@ przy spełnieniu poniższych warunków używa wzorca zawierającego Umiejętnoś
 - przy Niskim Morale albo w Panice
 - **Rozbieżne wspomnienia** — na Początku tury stosowane są następujące efekty:
 - w [Rodzima Postawa Bojowa - Polowanie na Niedźwiedzia], jeżeli Licznik [Rodzima Szermierka [Sal]] jest niższy niż 5, zyskuje (5 - Licznik [Rodzima Szermierka [Sal]]) **[Wrażliwość]**
-- w [Rodzima Postawa Bojowa - Polowanie na Tygrysa], jeżeli Licznik [Rodzima Szermierka [Sal]] przekracza 5, zyskuje **[Wrażliwość]** równe nadmiarowi Licznika [Rodzima Szermierka [Sal]] ponad 5
+- w [Rodzima Postawa Bojowa - Polowanie na tygrysa], jeżeli Licznik [Rodzima Szermierka [Sal]] przekracza 5, zyskuje **[Wrażliwość]** równe nadmiarowi Licznika [Rodzima Szermierka [Sal]] ponad 5
 - **Szlifowanie sztuk walki** — po wygranej w Starciu nakłada +2 Licznika [Oddech] (2 razy na turę)
 
 jeżeli Siła [Krwawienie] celu trafionego Umiejętnością jednostki jest niższa niż 5, na koniec Ataku nakłada 1 [Krwawienie] i +2 Licznika [Krwawienie] (1 raz na Umiejętność, 2 razy na turę, priorytet: główny cel)
@@ -629,21 +629,21 @@ jeżeli Siła [Krwawienie] celu trafionego Umiejętnością jednostki jest niżs
 
 ##### Umiejętność: Cios rogiem teczki (×2)
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          3 |         +4 |      2 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Uderzenie |          3 |         +4 |      2 |    1 |
 
 ##### Umiejętność: Cios z całym ciężarem (×2)
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          3 |         +3 |      3 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Uderzenie |          3 |         +3 |      3 |    1 |
 
 ##### Umiejętność: Ujęcie obiektu
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          4 |         +4 |      3 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Pycha  | Uderzenie |          4 |         +4 |      3 |    1 |
 
 ##### Umiejętność: Uchwycenie chwili
 
@@ -692,21 +692,21 @@ jeżeli Siła [Krwawienie] celu trafionego Umiejętnością jednostki jest niżs
 
 ##### Umiejętność: Uderzenie stalową płytą (×2)
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          3 |         +4 |      2 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Uderzenie |          3 |         +4 |      2 |    1 |
 
 ##### Umiejętność: Cios w łeb gwoździa (×2)
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          3 |         +3 |      3 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Uderzenie |          3 |         +3 |      3 |    1 |
 
 ##### Umiejętność: Korekta ostrości
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          4 |         +4 |      3 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Pycha  | Uderzenie |          4 |         +4 |      3 |    1 |
 
 ##### Umiejętność: Uchwycenie chwili
 
@@ -836,7 +836,7 @@ Na nim leżał czerwony dodatek, taki, jaki zawiesza się na dole rękojeści.
 
 - **Ostatni oddech** — jeżeli jednostka zostanie pokonana, na następnym Początku tury nakłada 5 [Oddech] i +2 Licznika [Oddech] wszystkim sojusznikom z Linii Miecza
 
-na Początku tury przy 20+ Siły [Oddech] wyposaża „Seria Cięć” w skrajnie lewy Slot
+na Początku tury przy 20+ Siły [Oddech] wyposaża „Ciąg cięć” w skrajnie lewy Slot
 - **Postawa zabójcy** — przy 1 Liczniku [Oddech] zamiast tracić Licznik [Oddech] traci 10 HP (ten efekt nie Przełamie jednostki i nie obniży jej HP poniżej 1)
 
 Umiejętnościami bazowymi zadaje +((procent brakującego HP jednostki) / 2) obrażeń przy trafieniu krytycznym (maks. 50%)
@@ -1452,9 +1452,9 @@ Kim w bambusowym kapeluszu dobył miecza jednym płynnym ruchem i wymierzył w n
 
 ##### Umiejętność: Ojczysty łuk [Sal] - Wypuszczenie strzały
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |         10 |         +8 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Przebicie |         10 |         +8 |      1 |    1 |
 
 ##### Umiejętność: Obrona
 
@@ -1472,18 +1472,18 @@ Kim w bambusowym kapeluszu dobył miecza jednym płynnym ruchem i wymierzył w n
 
 - **Ojczysta szermierka [Sal] - Zmiana postawy** — **na Początku tury zyskuje albo traci 2 Liczniki [Rodzima Szermierka [Sal]] zależnie od Formy Bojowej Ojczyzny (nie uruchamia się w pierwszej turze walki)**
 - w [Rodzima Postawa Bojowa - Polowanie na Niedźwiedzia]: zyskuje Liczniki
-- w [Rodzima Postawa Bojowa - Polowanie na Tygrysa]: traci Liczniki
+- w [Rodzima Postawa Bojowa - Polowanie na tygrysa]: traci Liczniki
 
 w turze, w której jednostka wyposażyła Umiejętności Zazdrości, nie podlega efektom korekty Licznika [Rodzima Szermierka [Sal]] i **resetuje Licznik [Rodzima Szermierka [Sal]] do 5 w następnej turze**
-- **Brygantyna dujeong [Sal] - Wielka góra** — otrzymuje o 30% mniej obrażeń od [Podpalenie], [Krwawienie], [Wstrząs], [Rozdarcie] i [Zatonięcie] (zaokrąglane w dół)
+- **Brygantyna dujeong [Sal] - Wielka góra** — otrzymuje o 30% mniej obrażeń od [Oparzenie], [Krwawienie], [Drżenie], [Rozerwanie] i [Zatonięcie] (zaokrąglane w dół)
 
-korzysta z efektu [Zablokowana Panika]; jeżeli na koniec tury jednostka jest w Panice, SP wraca do 45
+korzysta z efektu [Stała panika]; jeżeli na koniec tury jednostka jest w Panice, SP wraca do 45
 
 na Początku tury stosowane są następujące efekty:
 
 - w [Rodzima Postawa Bojowa - Polowanie na Niedźwiedzia], jeżeli Licznik [Rodzima Szermierka [Sal]] jest niższy niż 5, zyskuje (5 - Licznik [Rodzima Szermierka [Sal]]) **[Wrażliwość]**
 
-- w [Rodzima Postawa Bojowa - Polowanie na Tygrysa], jeżeli Licznik [Rodzima Szermierka [Sal]] przekracza 5, zyskuje **[Wrażliwość]** równe nadmiarowi Licznika [Rodzima Szermierka [Sal]] ponad 5
+- w [Rodzima Postawa Bojowa - Polowanie na tygrysa], jeżeli Licznik [Rodzima Szermierka [Sal]] przekracza 5, zyskuje **[Wrażliwość]** równe nadmiarowi Licznika [Rodzima Szermierka [Sal]] ponad 5
 - **Ojczysta szermierka [Sal] - Oddzielić ciało od ciała** — Początek walki: zyskuje 5 [Rodzima Szermierka [Sal]]
 
 co 3 tury zmienia Formę Bojową Ojczyzny

@@ -223,7 +223,7 @@ We agreed on a precise time before returning to our respective rooms.
 
 ### Etap 3 · Nieoczekiwana Wyprawa
 
-*Miejsce: Tylne Drzwi Autobusu*
+*Miejsce: Tylne Drzwi autobusu*
 
 > Gdy otworzyliśmy wypatrzone przez Don Quixote Tylne Drzwi i weszliśmy do środka, naszym oczom ukazało się wnętrze przypominające fabrykę.
 > Don Quixote, najwyraźniej nie będąc tu po raz pierwszy, swobodnie kogoś woła…

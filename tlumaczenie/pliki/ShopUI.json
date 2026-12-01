@@ -115,7 +115,7 @@
       "origin": "ai"
     },
     "dataList[id=mainui_shop_charge_enkephalin_tab].content": {
-      "pl": "Ładowanie Enkefaliny",
+      "pl": "Ładunek Enkefaliny",
       "kr_sha256": "891729905f4dc6a4b02656127f19f1f7727af0f1bfacdea1d9ca17f92f351205",
       "en_sha256": "f5891e03ebe6eb3efcb26b1e9dede2215f6551482c77ac23836f4541cf6557b2",
       "origin": "ai"
@@ -391,13 +391,13 @@
       "origin": "ai"
     },
     "dataList[id=shopui_charge_as_box].content": {
-      "pl": "Ładowanie za Skrzynki",
+      "pl": "Ładunek za Skrzynki",
       "kr_sha256": "e566a2febc0d8f9ff36482cbe749118bf309ca44df18a031b187f18d0c1f96c4",
       "en_sha256": "1317bd4117ed8e73556eb09673e44ad83a3f368154fcfb27b58c5bc21d89264f",
       "origin": "ai"
     },
     "dataList[id=shopui_charge_as_lunacy].content": {
-      "pl": "Ładowanie za Szaleństwo",
+      "pl": "Ładunek za Szaleństwo",
       "kr_sha256": "042deba4b52192dd850c728d59f0a924177b6c58bf97aae9d4ddfdc9f3bf3bc4",
       "en_sha256": "3b3dd15f3b710b7f5856febf8d5b7cea275c1402fc082d77723180ce83e3590f",
       "origin": "ai"

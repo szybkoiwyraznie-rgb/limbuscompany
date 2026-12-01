@@ -1158,7 +1158,7 @@ We emerged into a round room whose walls were lined with multicolored spools of 
 **Meursault:** .......
 **Meursault:** Identical, in the respect that neither can ever attain the genuine article.
 **Faust:** As for the underlying principle, it accumulates the flavors and experiences of its constituent ingredients, then uses those records to reconstruct for the consumer a—
-**Sous-chef:** What are you people supposed to be, you hear?
+**Zastępca szefa kuchni:** What are you people supposed to be, you hear?
 
 *— Trasa A —*
 

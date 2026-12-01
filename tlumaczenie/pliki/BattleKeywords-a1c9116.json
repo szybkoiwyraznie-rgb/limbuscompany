@@ -25,7 +25,7 @@
       "origin": "ai"
     },
     "dataList[id=BurstAgility].desc": {
-      "pl": "Wartość bazowa: 3\nGdy wywołane zostaje Rozdarcie po trafieniu Umiejętnością ataku celu o Szybkości 10 lub większej, maleje o 1, a Licznik Rozdarcia rośnie o 1\nPrzy wartości 0 otrzymuje obrażenia Obżarstwa równe Sile Rozdarcia, po czym znika\n※ Ten efekt nie odnawia się",
+      "pl": "Wartość bazowa: 3\nGdy wywołane zostaje Rozerwanie po trafieniu Umiejętnością ataku celu o Szybkości 10 lub większej, maleje o 1, a Licznik Rozerwania rośnie o 1\nPrzy wartości 0 otrzymuje obrażenia Obżarstwa równe Sile Rozerwania, po czym znika\n※ Ten efekt nie odnawia się",
       "kr_sha256": "df3baf8b12e36b275d43783f528224290db9a2c125f1c3856c5c417d5edbcfe9",
       "en_sha256": "b646043ca9e97042f437fd192993d6e333e643660c8aecf382df5394017bf1fd",
       "origin": "ai"

@@ -4849,7 +4849,7 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_03_identityinfo_page_08_desc_01].content": {
-      "pl": "U dołu ikony umiejętności widnieje jej typ ataku: Cięcie, Kłucie lub Obuch.",
+      "pl": "U dołu ikony umiejętności widnieje jej typ ataku: Cięcie, Przebicie lub Uderzenie.",
       "kr_sha256": "33978ca05240cfca99d39698c8d35935e2d12405357ebda9b0e67b0ac41bd9f3",
       "en_sha256": "c916919389fb1927e4c21dcc97b2bd1aeefafdf31eac5e354562223157f31f8b",
       "origin": "ai"
@@ -5023,7 +5023,7 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_04_egoinfo_page_08_desc_01].content": {
-      "pl": "U dołu ikony umiejętności widnieje jej typ ataku: Cięcie, Kłucie lub Obuch.",
+      "pl": "U dołu ikony umiejętności widnieje jej typ ataku: Cięcie, Przebicie lub Uderzenie.",
       "kr_sha256": "33978ca05240cfca99d39698c8d35935e2d12405357ebda9b0e67b0ac41bd9f3",
       "en_sha256": "c916919389fb1927e4c21dcc97b2bd1aeefafdf31eac5e354562223157f31f8b",
       "origin": "ai"
@@ -5377,7 +5377,7 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_09_stagedungeon_page_04_desc_01].content": {
-      "pl": "W trakcie eksploracji lochu zdobywasz Dary E.G.O — przedmioty zapewniające potężne efekty obowiązujące wyłącznie wewnątrz danego lochu.",
+      "pl": "W trakcie eksploracji lochu zdobywasz E.G.O Gift — przedmioty zapewniające potężne efekty obowiązujące wyłącznie wewnątrz danego lochu.",
       "kr_sha256": "aa31843e405af685784d916d8e369c632e8e4e9cbf0634f5ad901bfc2acaf7b6",
       "en_sha256": "8d290a2db19303a235257a9c6a1ab47c1b5681ee279507985d5248807cdfe56a",
       "origin": "ai"
@@ -5389,7 +5389,7 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_09_stagedungeon_page_04_title_01].content": {
-      "pl": "Dary E.G.O",
+      "pl": "E.G.O Gift",
       "kr_sha256": "92eb16c2f8c5a7d468fbe2e0ae40b6e970f3afa405d2463f785c84ae07ac9315",
       "en_sha256": "62203a689073286965bc24516ebfc1a0ef510b59b4567b413acabe402d95b898",
       "origin": "ai"
@@ -5419,25 +5419,25 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_10_mirrordungeon_page_02_desc_01].content": {
-      "pl": "Sprawdzisz tu Dary E.G.O pojawiające się w Lochach Lustra. Niektóre z nich wymagają spełnienia specjalnych warunków odblokowania.",
+      "pl": "Sprawdzisz tu E.G.O Gift pojawiające się w Lochach Lustra. Niektóre z nich wymagają spełnienia specjalnych warunków odblokowania.",
       "kr_sha256": "bb7a49de62357fb882a01853ed005c8a711f32d5001fd8471ee3f64ecc97e291",
       "en_sha256": "acdca77c2ac3dbbe01cf9627f98251b658c0d53aa1ef1903e2d5d548809aae18",
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_10_mirrordungeon_page_02_title_01].content": {
-      "pl": "Kompendium Darów E.G.O",
+      "pl": "Kompendium E.G.O Gift",
       "kr_sha256": "414ef64c97d8e2fdb2f7d4c455ae9194b24e93dc4b7deb18dc072116e8685c4e",
       "en_sha256": "d7adb32dd19ed77dcfa25e6cc6626797eccf7a4685d01b89466e1fcb472e7bc2",
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_10_mirrordungeon_page_03_desc_01].content": {
-      "pl": "Przy wejściu do Lochu Lustra losowane są początkowe Dary E.G.O — wybierz jeden, by korzystać z jego efektu przez całą wyprawę.",
+      "pl": "Przy wejściu do Lochu Lustra losowane są początkowe E.G.O Gift — wybierz jeden, by korzystać z jego efektu przez całą wyprawę.",
       "kr_sha256": "0e4033968cd5bdbfce73532e6e1a2dbb55860ab479de0c848206c344c729ff08",
       "en_sha256": "0cc8c2f3045be1a1c32c038c248a8bd2242b26f5b6745569e70d481d4fa4206f",
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_10_mirrordungeon_page_03_title_01].content": {
-      "pl": "Wybór początkowego Daru E.G.O",
+      "pl": "Wybór początkowego E.G.O Gift",
       "kr_sha256": "29563cff5bf952e1feec9537c242398720306a21f04e57afd9b6135b078c8d7d",
       "en_sha256": "c9c1b3a2d2cd0cc095dcfb5e7f1c0574f7cd5ece64cdc863b1e7c84e9eb268b9",
       "origin": "ai"
@@ -5491,7 +5491,7 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_10_mirrordungeon_page_08_desc_01].content": {
-      "pl": "W trakcie eksploracji lochu zdobywasz Dary E.G.O — przedmioty zapewniające potężne efekty obowiązujące wyłącznie wewnątrz danego lochu.",
+      "pl": "W trakcie eksploracji lochu zdobywasz E.G.O Gift — przedmioty zapewniające potężne efekty obowiązujące wyłącznie wewnątrz danego lochu.",
       "kr_sha256": "aa31843e405af685784d916d8e369c632e8e4e9cbf0634f5ad901bfc2acaf7b6",
       "en_sha256": "8d290a2db19303a235257a9c6a1ab47c1b5681ee279507985d5248807cdfe56a",
       "origin": "ai"
@@ -5503,7 +5503,7 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_10_mirrordungeon_page_08_title_01].content": {
-      "pl": "Dary E.G.O",
+      "pl": "E.G.O Gift",
       "kr_sha256": "92eb16c2f8c5a7d468fbe2e0ae40b6e970f3afa405d2463f785c84ae07ac9315",
       "en_sha256": "62203a689073286965bc24516ebfc1a0ef510b59b4567b413acabe402d95b898",
       "origin": "ai"
@@ -6301,13 +6301,13 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_18_hells_chicken_08_desc_01].content": {
-      "pl": "W lochach Hell’s Chicken pojawia się wybrana pula Darów E.G.O z Lochów Lustra.\nWspierają one mocne strony Tożsamości i E.G.O powiązanych z wydarzeniem.",
+      "pl": "W lochach Hell’s Chicken pojawia się wybrana pula E.G.O Gift z Lochów Lustra.\nWspierają one mocne strony Tożsamości i E.G.O powiązanych z wydarzeniem.",
       "kr_sha256": "bead3054c8f040243b39f25d9833efaa38e29fae34b989b2b69ab3e5df63bf2d",
       "en_sha256": "817c397e7c922a7b9ea184e4b5bf3353a9c3e21e43ccef5e3b7ce50a1a372fc1",
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_18_hells_chicken_08_title_01].content": {
-      "pl": "Wybór Darów E.G.O",
+      "pl": "Wybór E.G.O Gift",
       "kr_sha256": "f530ed4cce8291e90bf4155e05604b87f41ebd3a4c7bab200ccac550d9479636",
       "en_sha256": "0cbe2ce5b9a06b58c61ec9436754d67beaf157dfb267d945753308b25d526481",
       "origin": "ai"
@@ -6349,7 +6349,7 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_18_hells_chicken_11_desc_01].content": {
-      "pl": "W lochach Hell’s Chicken występują unikalne wydarzenia oraz Dary E.G.O.\nWęzły z wydarzeniami specjalnymi mają osobną ikonę pod komnatą, dzięki czemu łatwo je rozpoznać.",
+      "pl": "W lochach Hell’s Chicken występują unikalne wydarzenia oraz E.G.O Gift.\nWęzły z wydarzeniami specjalnymi mają osobną ikonę pod komnatą, dzięki czemu łatwo je rozpoznać.",
       "kr_sha256": "0aa683013d0fe2299c0c595733033be93ebb6082f62d9a7ca68dcb8f1a8ab26f",
       "en_sha256": "9ef1a5c2404cffb1e2a1a4f537a3e560af5e1b525f8f7e3fc1706c1f19927e16",
       "origin": "ai"
@@ -6403,13 +6403,13 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_19_mirrordungeon_desc_04].content": {
-      "pl": "Sprawdzisz tu Dary E.G.O pojawiające się w Lochach Lustra.\nPozycje oznaczone jako „Brak danych” zostaną odsłonięte po pierwszym zdobyciu ich podczas wyprawy.",
+      "pl": "Sprawdzisz tu E.G.O Gift pojawiające się w Lochach Lustra.\nPozycje oznaczone jako „Brak danych” zostaną odsłonięte po pierwszym zdobyciu ich podczas wyprawy.",
       "kr_sha256": "bb23afe60d396eee80b8a669b0b4aea455f8141ca4156f2a1f9289083b51e978",
       "en_sha256": "c6ba8751b8b285af5c7465f2b70c3a97279dfdb11549e51986afc108445a0c31",
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_19_mirrordungeon_desc_05].content": {
-      "pl": "Przy wejściu do Lochu Lustra losowane są początkowe Dary E.G.O — wybierz jeden, by korzystać z jego efektu przez całą wyprawę.",
+      "pl": "Przy wejściu do Lochu Lustra losowane są początkowe E.G.O Gift — wybierz jeden, by korzystać z jego efektu przez całą wyprawę.",
       "kr_sha256": "0e4033968cd5bdbfce73532e6e1a2dbb55860ab479de0c848206c344c729ff08",
       "en_sha256": "0cc8c2f3045be1a1c32c038c248a8bd2242b26f5b6745569e70d481d4fa4206f",
       "origin": "ai"
@@ -6421,7 +6421,7 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_19_mirrordungeon_desc_07].content": {
-      "pl": "Wyświetla listę aktualnie posiadanych Darów E.G.O.",
+      "pl": "Wyświetla listę aktualnie posiadanych E.G.O Gift.",
       "kr_sha256": "68038a8a8d1e4d83d78c65cc805e10dd963503f35e78a4c2b10a9906b36abeeb",
       "en_sha256": "a3dcb363de6909af4e542dc9bbb597512a4daa3a6cc6d3a438de93730aa260bc",
       "origin": "ai"
@@ -6433,7 +6433,7 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_19_mirrordungeon_desc_09].content": {
-      "pl": "Pokazuje aktualnie posiadany Koszt.\nKoszt służy do kupowania Darów E.G.O w Sklepie oraz dobierania nowych Tożsamości i E.G.O w Sklepach i Przystankach Odpoczynku.\nNa poziomie Normalnym zaczynasz bez Kosztu, lecz wybór początkowego składu jest bezpłatny.\nNa poziomie Trudnym otrzymujesz określoną pulę początkowego Kosztu, z której opłacasz również początkowy skład.",
+      "pl": "Pokazuje aktualnie posiadany Koszt.\nKoszt służy do kupowania E.G.O Gift w Sklepie oraz dobierania nowych Tożsamości i E.G.O w Sklepach i Przystankach Odpoczynku.\nNa poziomie Normalnym zaczynasz bez Kosztu, lecz wybór początkowego składu jest bezpłatny.\nNa poziomie Trudnym otrzymujesz określoną pulę początkowego Kosztu, z której opłacasz również początkowy skład.",
       "kr_sha256": "232c1841cbd160acd46bd867110d4b52dd736f2fbee1a3f456867fe2e5af3b11",
       "en_sha256": "54f82055a1707b072958679c580f12b41e3efd6d8cf8fef1f6f9a09f6bf22cd4",
       "origin": "ai"
@@ -6463,7 +6463,7 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_19_mirrordungeon_desc_14].content": {
-      "pl": "Podczas wyprawy zdobywasz Dary E.G.O.\nTo przedmioty zapewniające potężne efekty obowiązujące wyłącznie do końca bieżącego lochu.",
+      "pl": "Podczas wyprawy zdobywasz E.G.O Gift.\nTo przedmioty zapewniające potężne efekty obowiązujące wyłącznie do końca bieżącego lochu.",
       "kr_sha256": "6825ed0722ae49e6b2ed930d3c80853940c47923550a65216ffce79f147f8f8d",
       "en_sha256": "03f5d1155d54905d098e6568eabced42b0b83a227853d128538906cdeb7a3694",
       "origin": "ai"
@@ -6487,7 +6487,7 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_19_mirrordungeon_desc_18].content": {
-      "pl": "W Sklepie wydasz Koszt zdobyty w walkach na zakup Darów E.G.O, leczenie sojuszników, dobranie Tożsamości i E.G.O lub wzmocnienie wskazanych Tożsamości.",
+      "pl": "W Sklepie wydasz Koszt zdobyty w walkach na zakup E.G.O Gift, leczenie sojuszników, dobranie Tożsamości i E.G.O lub wzmocnienie wskazanych Tożsamości.",
       "kr_sha256": "096b53596fded345b33226ef88153094fe737bf414db210bfec2ddcb57fe8c1e",
       "en_sha256": "1bdbf6a0bc8455062281d513b821a8524f44e0e16296ca334b050a896e809a39",
       "origin": "ai"
@@ -6535,13 +6535,13 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_19_mirrordungeon_title_04].content": {
-      "pl": "Kompendium Darów E.G.O",
+      "pl": "Kompendium E.G.O Gift",
       "kr_sha256": "ca7d3ca26b161f2370a4be7e54f476ad8baea6e16a23aff361d8528d040d26c2",
       "en_sha256": "d7adb32dd19ed77dcfa25e6cc6626797eccf7a4685d01b89466e1fcb472e7bc2",
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_19_mirrordungeon_title_05].content": {
-      "pl": "Wybór początkowego Daru E.G.O",
+      "pl": "Wybór początkowego E.G.O Gift",
       "kr_sha256": "29563cff5bf952e1feec9537c242398720306a21f04e57afd9b6135b078c8d7d",
       "en_sha256": "c9c1b3a2d2cd0cc095dcfb5e7f1c0574f7cd5ece64cdc863b1e7c84e9eb268b9",
       "origin": "ai"
@@ -6553,7 +6553,7 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_19_mirrordungeon_title_07].content": {
-      "pl": "Posiadane Dary E.G.O",
+      "pl": "Posiadane E.G.O Gift",
       "kr_sha256": "4484aff0dd556992fd083fdb251570800080ddce5e8274421d107c273e496cb0",
       "en_sha256": "d41715f0374e06b8783b08b0162e3371acd7ff3dd1bac5b89fd409a2b4783b03",
       "origin": "ai"
@@ -6595,7 +6595,7 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_19_mirrordungeon_title_14].content": {
-      "pl": "Dary E.G.O",
+      "pl": "E.G.O Gift",
       "kr_sha256": "92eb16c2f8c5a7d468fbe2e0ae40b6e970f3afa405d2463f785c84ae07ac9315",
       "en_sha256": "62203a689073286965bc24516ebfc1a0ef510b59b4567b413acabe402d95b898",
       "origin": "ai"
@@ -8497,7 +8497,7 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mirrordungeon03_page_03_desc_03].content": {
-      "pl": "Tutaj przejrzysz Dary E.G.O występujące w Lochach Lustra. Zdobycie Daru E.G.O podczas wyprawy dodaje jego wpis do Kompendium.",
+      "pl": "Tutaj przejrzysz E.G.O Gift występujące w Lochach Lustra. Zdobycie E.G.O Gift podczas wyprawy dodaje jego wpis do Kompendium.",
       "kr_sha256": "5057e954d8d91d30e059fe032421bf43c569913841950696d86b6183f8245883",
       "en_sha256": "1167e375eb22d14f9567166cabeac871717453891573e2fcdb92555568dee19c",
       "origin": "ai"
@@ -8515,13 +8515,13 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mirrordungeon03_page_03_title_03].content": {
-      "pl": "Kompendium Darów E.G.O",
+      "pl": "Kompendium E.G.O Gift",
       "kr_sha256": "ca7d3ca26b161f2370a4be7e54f476ad8baea6e16a23aff361d8528d040d26c2",
       "en_sha256": "d7adb32dd19ed77dcfa25e6cc6626797eccf7a4685d01b89466e1fcb472e7bc2",
       "origin": "ai"
     },
     "dataList[id=tutorial_mirrordungeon03_page_04_desc_01].content": {
-      "pl": "W Lustrze Jeziora im więcej wzmocnień startowych aktywujesz, tym większa szansa na zdobycie Darów E.G.O wyższej rangi w trakcie wyprawy.",
+      "pl": "W Lustrze Jeziora im więcej wzmocnień startowych aktywujesz, tym większa szansa na zdobycie E.G.O Gift wyższej rangi w trakcie wyprawy.",
       "kr_sha256": "a7f055b64b3b363249cf24ac00f60b54c78b83fd625b50be719db4ed0e582fcb",
       "en_sha256": "c7e81d16028e7d424fab95d7782a0b05bf6398f1aaa781912953caf0c1bffd6f",
       "origin": "ai"
@@ -8557,31 +8557,31 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mirrordungeon03_page_05_desc_01].content": {
-      "pl": "Przy wejściu do Lochów Lustra prezentowanych jest łącznie 8 kategorii Darów E.G.O.",
+      "pl": "Przy wejściu do Lochów Lustra prezentowanych jest łącznie 8 kategorii E.G.O Gift.",
       "kr_sha256": "225591af7701a778840857ad05a608d471eef88032b34efc142fb031421e935d",
       "en_sha256": "7004b4e7f024380bd2244cd55ca00678219a66d3a7d1b02380a87822a9f513b5",
       "origin": "ai"
     },
     "dataList[id=tutorial_mirrordungeon03_page_05_desc_02].content": {
-      "pl": "Z wybranej kategorii możesz odebrać tyle Darów E.G.O, na ile pozwala twój limit wyboru.",
+      "pl": "Z wybranej kategorii możesz odebrać tyle E.G.O Gift, na ile pozwala twój limit wyboru.",
       "kr_sha256": "d7b145c74c08321d3b45fda1d68e0ca77326c05960aa76b1a749cd85b5871178",
       "en_sha256": "5b65f006d0ac514943d627e9ad201a509aa386cf6422aac02243121be1d1dd2e",
       "origin": "ai"
     },
     "dataList[id=tutorial_mirrordungeon03_page_05_desc_03].content": {
-      "pl": "Specjalne efekty Darów E.G.O wspomogą twoją drużynę podczas walk w Lochach Lustra.",
+      "pl": "Specjalne efekty E.G.O Gift wspomogą twoją drużynę podczas walk w Lochach Lustra.",
       "kr_sha256": "bb4ce05403df283eb28cd17c4ac83121475934a667423f29c0a82657391f9876",
       "en_sha256": "8ef0976c01fa053268bb9f386127cfad147b6a83b69bb2a239a4ee3afdf28e8b",
       "origin": "ai"
     },
     "dataList[id=tutorial_mirrordungeon03_page_05_desc_04].content": {
-      "pl": "Ukończenie Lochów Lustra z kategorią Darów E.G.O niewybraną w poprzedniej wyprawie zapewnia dodatkowy Gwiezdny Blask.",
+      "pl": "Ukończenie Lochów Lustra z kategorią E.G.O Gift niewybraną w poprzedniej wyprawie zapewnia dodatkowy Gwiezdny Blask.",
       "kr_sha256": "16bd4d569fc3f3bc2130607e231f6a92bdd86d860afb763dd8c74ab636b088da",
       "en_sha256": "f6da66bbe2accc005e485a43a1b74f74c13636bc568a2f3604af9b0df6aec6ad",
       "origin": "ai"
     },
     "dataList[id=tutorial_mirrordungeon03_page_05_title_01].content": {
-      "pl": "Wybór początkowego Daru E.G.O",
+      "pl": "Wybór początkowego E.G.O Gift",
       "kr_sha256": "29563cff5bf952e1feec9537c242398720306a21f04e57afd9b6135b078c8d7d",
       "en_sha256": "5a319e2e64bbe0c1e258fc79a5e0378eca29eb26d25d415d3f335224e913b7b6",
       "origin": "ai"
@@ -8689,7 +8689,7 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mirrordungeon03_page_10_desc_01].content": {
-      "pl": "Tutaj widnieją zdobyte Dary E.G.O — przedmioty zapewniające potężne efekty działające wewnątrz lochu.",
+      "pl": "Tutaj widnieją zdobyte E.G.O Gift — przedmioty zapewniające potężne efekty działające wewnątrz lochu.",
       "kr_sha256": "6488fb5c5416bbb0947f608c0d3d7693828534cc5037fb2627af29fbe622f9a5",
       "en_sha256": "465fa9e038432313e201da10785e28f32b88424e7a17dd037d9983d7e66f2847",
       "origin": "ai"
@@ -8701,7 +8701,7 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mirrordungeon03_page_10_title_01].content": {
-      "pl": "Dary E.G.O",
+      "pl": "E.G.O Gift",
       "kr_sha256": "92eb16c2f8c5a7d468fbe2e0ae40b6e970f3afa405d2463f785c84ae07ac9315",
       "en_sha256": "62203a689073286965bc24516ebfc1a0ef510b59b4567b413acabe402d95b898",
       "origin": "ai"
@@ -8719,13 +8719,13 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mirrordungeon03_page_11_desc_01].content": {
-      "pl": "W Sklepie możesz wydawać Koszt, aby kupować Dary E.G.O, leczyć sojuszników, dobierać skład lub wzmacniać wskazane Tożsamości.",
+      "pl": "W Sklepie możesz wydawać Koszt, aby kupować E.G.O Gift, leczyć sojuszników, dobierać skład lub wzmacniać wskazane Tożsamości.",
       "kr_sha256": "fcbf58965eee0e0dbb6b70e8e9e02d34f6721c921dfa61098c0410473529bf9c",
       "en_sha256": "c70a44ac7a39670ff91dda3b640e5d5f69ff34344dd787fc2d7a7006c6993c1f",
       "origin": "ai"
     },
     "dataList[id=tutorial_mirrordungeon03_page_11_desc_02].content": {
-      "pl": "W Sklepie możesz sprzedawać nieużywane Dary E.G.O, aby zyskać Koszt.",
+      "pl": "W Sklepie możesz sprzedawać nieużywane E.G.O Gift, aby zyskać Koszt.",
       "kr_sha256": "ea2e706b1a29d4a33be7e2d442bf3d7b6ebaa80701a3633a14a06016e6dc1200",
       "en_sha256": "6baa4f6f636e36d17787a9b5f59198f41c1308f9d58ad3b6281805ecef1f77f1",
       "origin": "ai"
@@ -8737,13 +8737,13 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mirrordungeon03_page_12_desc_01].content": {
-      "pl": "Na Przystanku Odpoczynku możesz wydać Koszt na leczenie sojuszników, dobór składu oraz ulepszanie Darów E.G.O.",
+      "pl": "Na Przystanku Odpoczynku możesz wydać Koszt na leczenie sojuszników, dobór składu oraz ulepszanie E.G.O Gift.",
       "kr_sha256": "ab4e666c0aae100ff65dda1537897a2b795a0320aaa62861e3e8b87a3b91302d",
       "en_sha256": "fac0d0fbb7c757c2d0f6fb6799dc4141d6618556f6606de2e0ddd488f09e7290",
       "origin": "ai"
     },
     "dataList[id=tutorial_mirrordungeon03_page_12_desc_02].content": {
-      "pl": "Możesz też syntezować Dary E.G.O, aby spróbować zdobyć inny Dar E.G.O.",
+      "pl": "Możesz też syntezować E.G.O Gift, aby spróbować zdobyć inny E.G.O Gift.",
       "kr_sha256": "e9cdab196500c702ce50c70d8fee8e25d02a88b1d5eeb05ea1bc1d170a2ce618",
       "en_sha256": "0c74f533a5cb2b364a354b44765c830cd6d0611e0b0ee4337c5cd6bda4b1f590",
       "origin": "ai"
@@ -8755,7 +8755,7 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mirrordungeon03_page_13_desc_01].content": {
-      "pl": "Po ukończeniu piętra wraz z Darem E.G.O nakładane jest powiązane z nim losowe wzmocnienie wrogów.",
+      "pl": "Po ukończeniu piętra wraz z E.G.O Gift nakładane jest powiązane z nim losowe wzmocnienie wrogów.",
       "kr_sha256": "d8912a3366d47a6146804485be8b197ead68201b76fdf50d56a0d4b72f6b0cd6",
       "en_sha256": "ce164aea948367f612fcb9d2503d6f6672a5b5539d782c09ba1d821bc0a011db",
       "origin": "ai"

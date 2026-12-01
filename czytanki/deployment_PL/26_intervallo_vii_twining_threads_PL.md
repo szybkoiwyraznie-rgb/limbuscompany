@@ -12,41 +12,41 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Wystąpienia w tej części: ×24 w 4 spotkaniach (poz. 60) · też jako wsparcie.*
 
-| Parametr          | Wartość                                                                                                                                     |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | 60                                                                                                                                          |
-| HP                | 81 (+2,79 za poziom)                                                                                                                        |
-| Szybkość          | 2–4                                                                                                                                         |
-| Sloty akcji       | start: 1 · maks. 3                                                                                                                          |
-| Progi przełamania | 60% / 0%                                                                                                                                    |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                              |
-| Typ paniki        | Gasnące Natchnienie                                                                                                                         |
-| Odporności        | Obuch ×1,25; Żądza ×1,25; Lenistwo ×0,75 (Odporna); Przygnębienie ×1,25; Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                         |
+| ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | 60                                                                                                                                              |
+| HP                | 81 (+2,79 za poziom)                                                                                                                            |
+| Szybkość          | 2–4                                                                                                                                             |
+| Sloty akcji       | start: 1 · maks. 3                                                                                                                              |
+| Progi przełamania | 60% / 0%                                                                                                                                        |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                  |
+| Typ paniki        | Gasnące Natchnienie                                                                                                                             |
+| Odporności        | Uderzenie ×1,25; Żądza ×1,25; Lenistwo ×0,75 (Odporna); Przygnębienie ×1,25; Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** - Jeśli atakowany cel ma Rozszarpaną Barwę, zadawane obrażenia +10%
 - Zyskaj 1 [Wrażliwość]
 **Efekt Paniki:** - Jeśli atakowany cel ma Rozszarpaną Barwę, zadawane obrażenia +20%
 - Zyskaj 2 [Wrażliwość]
 
-*Opis:* Fowistyczny Student
+*Opis:* Student fowizmu
 
 ##### Umiejętność: Barbarzyński cios (×3)
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          3 |         +4 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Uderzenie |          3 |         +4 |      2 |    1 |
 
 ##### Umiejętność: Szybki szkic (×2)
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          3 |         +3 |      3 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Uderzenie |          3 |         +3 |      3 |    1 |
 
 ##### Umiejętność: Fowizm - Nałożyć i rozpostrzeć
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Obuch |          4 |         +3 |      3 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Gniew  | Uderzenie |          4 |         +3 |      3 |    1 |
 
 ##### Umiejętność: Łata (×2)
 
@@ -67,23 +67,23 @@ za każde nałożone 4 [Rwana Barwa [Rouge]] zyskuje 1 [Wzrost Mocy Ataku] w nas
 
 *Wystąpienia w tej części: ×22 w 4 spotkaniach (poz. 60) · też jako wsparcie.*
 
-| Parametr          | Wartość                                                                                                                                     |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | 60                                                                                                                                          |
-| HP                | 64 (+2,21 za poziom)                                                                                                                        |
-| Szybkość          | 2–4                                                                                                                                         |
-| Sloty akcji       | start: 1 · maks. 3                                                                                                                          |
-| Progi przełamania | 70% / 0%                                                                                                                                    |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                              |
-| Typ paniki        | Gasnące Natchnienie                                                                                                                         |
-| Odporności        | Obuch ×1,25; Żądza ×1,25; Lenistwo ×0,75 (Odporna); Przygnębienie ×1,25; Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                         |
+| ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | 60                                                                                                                                              |
+| HP                | 64 (+2,21 za poziom)                                                                                                                            |
+| Szybkość          | 2–4                                                                                                                                             |
+| Sloty akcji       | start: 1 · maks. 3                                                                                                                              |
+| Progi przełamania | 70% / 0%                                                                                                                                        |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                  |
+| Typ paniki        | Gasnące Natchnienie                                                                                                                             |
+| Odporności        | Uderzenie ×1,25; Żądza ×1,25; Lenistwo ×0,75 (Odporna); Przygnębienie ×1,25; Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** - Jeśli atakowany cel ma Rozszarpaną Barwę, zadawane obrażenia +10%
 - Zyskaj 1 [Wrażliwość]
 **Efekt Paniki:** - Jeśli atakowany cel ma Rozszarpaną Barwę, zadawane obrażenia +20%
 - Zyskaj 2 [Wrażliwość]
 
-*Opis:* Fowistyczny Student
+*Opis:* Student fowizmu
 
 ##### Umiejętność: Przygotowanie dzieła (×3)
 
@@ -159,19 +159,19 @@ Otrzymywane obrażenia od celów niebędących [Cel Nakazu - Wskaziciel] +10%
 **Efekt Paniki:** Zadawane obrażenia celowi [Cel Nakazu - Wskaziciel] +30%
 Otrzymywane obrażenia od celów niebędących [Cel Nakazu - Wskaziciel] +20%
 
-*Opis:* Prozelita The Index
+*Opis:* Prozelita Wskaziciela
 
 **Części (anatomia):**
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                 |
-| ----------------- | ----------------------------------------------------------------------- |
-| Poziom            | —                                                                       |
-| HP                | 70 (+2,41 za poziom)                                                    |
-| Szybkość          | 3–5                                                                     |
-| Progi przełamania | 50% / 0%                                                                |
-| Odporności        | Cięcie ×0,75; Kłucie ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                    |
+| ----------------- | -------------------------------------------------------------------------- |
+| Poziom            | —                                                                          |
+| HP                | 70 (+2,41 za poziom)                                                       |
+| Szybkość          | 3–5                                                                        |
+| Progi przełamania | 50% / 0%                                                                   |
+| Odporności        | Cięcie ×0,75; Przebicie ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -239,39 +239,39 @@ przy trafieniu celu z [Cel Nakazu - Wskaziciel], zyskuje 1 [Oddech] i nakłada 1
 **Efekt Paniki:** - Jeśli atakowany cel ma Rozszarpaną Barwę, zadawane obrażenia +20%
 - Zyskaj 2 [Wrażliwość]
 
-*Opis:* Fowistyczny Student
+*Opis:* Student fowizmu
 
 **Części (anatomia):**
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                     |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                           |
-| HP                | 81 (+2,79 za poziom)                                                                                                                        |
-| Szybkość          | 2–4                                                                                                                                         |
-| Progi przełamania | 60% / 0%                                                                                                                                    |
-| Odporności        | Obuch ×1,25; Żądza ×1,25; Lenistwo ×0,75 (Odporna); Przygnębienie ×1,25; Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                         |
+| ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                               |
+| HP                | 81 (+2,79 za poziom)                                                                                                                            |
+| Szybkość          | 2–4                                                                                                                                             |
+| Progi przełamania | 60% / 0%                                                                                                                                        |
+| Odporności        | Uderzenie ×1,25; Żądza ×1,25; Lenistwo ×0,75 (Odporna); Przygnębienie ×1,25; Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
 ##### Umiejętność: Barbarzyński cios
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          3 |         +4 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Uderzenie |          3 |         +4 |      2 |    1 |
 
 ##### Umiejętność: Szybki szkic
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          3 |         +3 |      3 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Uderzenie |          3 |         +3 |      3 |    1 |
 
 ##### Umiejętność: Fowizm - Nałożyć i rozpostrzeć
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Obuch |          4 |         +3 |      3 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Gniew  | Uderzenie |          4 |         +3 |      3 |    1 |
 
 ##### Umiejętność: Łata
 
@@ -307,19 +307,19 @@ za każde nałożone 4 [Rwana Barwa [Rouge]] zyskuje 1 [Wzrost Mocy Ataku] w nas
 **Efekt Paniki:** - Jeśli atakowany cel ma Rozszarpaną Barwę, zadawane obrażenia +20%
 - Zyskaj 2 [Wrażliwość]
 
-*Opis:* Fowistyczny Student
+*Opis:* Student fowizmu
 
 **Części (anatomia):**
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                     |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                           |
-| HP                | 64 (+2,21 za poziom)                                                                                                                        |
-| Szybkość          | 2–4                                                                                                                                         |
-| Progi przełamania | 70% / 0%                                                                                                                                    |
-| Odporności        | Obuch ×1,25; Żądza ×1,25; Lenistwo ×0,75 (Odporna); Przygnębienie ×1,25; Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                         |
+| ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                               |
+| HP                | 64 (+2,21 za poziom)                                                                                                                            |
+| Szybkość          | 2–4                                                                                                                                             |
+| Progi przełamania | 70% / 0%                                                                                                                                        |
+| Odporności        | Uderzenie ×1,25; Żądza ×1,25; Lenistwo ×0,75 (Odporna); Przygnębienie ×1,25; Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -394,24 +394,24 @@ za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej t
 
 ##### Umiejętność: Wyraz barw podstawowych
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Obuch |          3 |         +3 |      2 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Uderzenie |          3 |         +3 |      2 |    1 |
 
 ##### Umiejętność: Gwałtowne zamalowanie
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          4 |         +3 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Pycha  | Uderzenie |          4 |         +3 |      2 |    1 |
 
 ##### Umiejętność: Fowizm - Pierwotne rozpętanie
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          3 |         +3 |      3 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Uderzenie |          3 |         +3 |      3 |    1 |
 
 ##### Umiejętność: Krytyka
 
-| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Obuch |          4 |         +4 |      1 |    1 |
+| Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Uderzenie |          4 |         +4 |      1 |    1 |

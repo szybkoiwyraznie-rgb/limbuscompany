@@ -1,7 +1,7 @@
 {
   "entries": {
     "dataList[id=971042].desc": {
-      "pl": "Jesteśmy na punkcie startowym Lochu Umysłu.\n\nZnaleźliśmy się w pokoju, który wygląda na warsztat sprzętów E.G.O.\n\n„Jeżeli w teście zdolności uzyskano poniżej 100% wskaźnika synchronizacji, weźcie stąd tylko jedno E.G.O.”\n\nGroźny znak ostrzegawczy wita nas wszystkich, a te same słowa powtarzają się bez końca z głośnika.\n\nGrzesznicy wszyscy ruszają, by się przyjrzeć, kuszeni znakiem, że możemy tu zabrać sprzęty E.G.O... lecz to, co tam znajdujemy, to podarunki E.G.O.\n\n„Co? To nie są sprzęty E.G.O. To są... te podarunki albo coś, prawda?”\n\n„Wygląda na to, że E.G.O manifestują się tu w kształcie podarunków E.G.O.”\n\n„Hm. Nie możemy zabrać ich wszystkich?”\n\n„To Loch Umysłu. Ponieważ różni się od zwyczajnych Lochów Lustra, wysoce zalecane jest, by trzymać się jego praw.\n\nCo robimy?",
+      "pl": "Jesteśmy na punkcie startowym Lochu Umysłu.\n\nZnaleźliśmy się w pokoju, który wygląda na warsztat sprzętów E.G.O.\n\n„Jeżeli w teście zdolności uzyskano poniżej 100% wskaźnika synchronizacji, weźcie stąd tylko jedno E.G.O.”\n\nGroźny znak ostrzegawczy wita nas wszystkich, a te same słowa powtarzają się bez końca z głośnika.\n\nGrzesznicy wszyscy ruszają, by się przyjrzeć, kuszeni znakiem, że możemy tu zabrać sprzęty E.G.O... lecz to, co tam znajdujemy, to E.G.O Gift.\n\n„Co? To nie są sprzęty E.G.O. To są... te podarunki albo coś, prawda?”\n\n„Wygląda na to, że E.G.O manifestują się tu w kształcie E.G.O Gift.”\n\n„Hm. Nie możemy zabrać ich wszystkich?”\n\n„To Loch Umysłu. Ponieważ różni się od zwyczajnych Lochów Lustra, wysoce zalecane jest, by trzymać się jego praw.\n\nCo robimy?",
       "kr_sha256": "b512d94263a8d54df0f72f7a38a27f245607dcb0a995c5c2e51f23e1a817f827",
       "en_sha256": "c2476b3d0fc8d07e29bd16b1a5399498898cfb7fda109628ed624574dcc9bd09",
       "origin": "ai"
@@ -19,7 +19,7 @@
       "origin": "ai"
     },
     "dataList[id=971042].options[#0].result[#0]": {
-      "pl": "To wydaje się najlepiej pasować do sytuacji, w której się znajdujemy.\n\nBierzemy podarunek E.G.O „Zapalające Rękawice”.",
+      "pl": "To wydaje się najlepiej pasować do sytuacji, w której się znajdujemy.\n\nBierzemy E.G.O Gift „Zapalające Rękawice”.",
       "kr_sha256": "bc011cbab6ea6e249d534226957017f92f59d12a7cf7be3209019eac3aa653e3",
       "en_sha256": "e1a71d6b060b57262b471128f3cb838bfcfa5535d4b11477d4875ab5c760b199",
       "origin": "ai"
@@ -37,7 +37,7 @@
       "origin": "ai"
     },
     "dataList[id=971042].options[#1].result[#0]": {
-      "pl": "To wydaje się najlepiej pasować do sytuacji, w której się znajdujemy.\n\nBierzemy podarunek E.G.O „Kolczaste Buty Bojowe”.",
+      "pl": "To wydaje się najlepiej pasować do sytuacji, w której się znajdujemy.\n\nBierzemy E.G.O Gift „Kolczaste Buty Bojowe”.",
       "kr_sha256": "37cdac267c3703015f7d2ad450ae76f2d764e946e5d5399ec7c540bee99cf8fb",
       "en_sha256": "0acba0c8e28e82f54c75aa4022d5c1766cb1ce885d31218bce3e1301882d9323",
       "origin": "ai"
@@ -55,7 +55,7 @@
       "origin": "ai"
     },
     "dataList[id=971042].options[#2].result[#0]": {
-      "pl": "To wydaje się najlepiej pasować do sytuacji, w której się znajdujemy.\n\nBierzemy podarunek E.G.O „Iluzoryczne Polowanie”.",
+      "pl": "To wydaje się najlepiej pasować do sytuacji, w której się znajdujemy.\n\nBierzemy E.G.O Gift „Iluzoryczne Polowanie”.",
       "kr_sha256": "f4a224634d741bbf021e65164ea3d4c970751703569d3fba2a44d30f04c66bb0",
       "en_sha256": "8e2dde5ad5f09bbb11a5cee98f6c00d67a29c2f961bcd77cf0b8fbd5e5323178",
       "origin": "ai"
@@ -85,7 +85,7 @@
       "origin": "ai"
     },
     "dataList[id=971043].options[#1].messageDesc": {
-      "pl": "Test z Przewagą Gniewu i Żądzy — podarunek E.G.O Poparzenia.",
+      "pl": "Test z ułatwieniem (Gniew · Żądza): otrzymujesz E.G.O Gift (Oparzenie)",
       "kr_sha256": "d9511e887525ac79a06765e4b1e4c1f0d499147bfef16385946336fee554db8c",
       "en_sha256": "154382762b0c4bf303c402d784fbd97bf7df780340881b79c95fea29101593dd",
       "origin": "ai"
@@ -103,7 +103,7 @@
       "origin": "ai"
     },
     "dataList[id=971044].options[#0].messageDesc": {
-      "pl": "Test z Przewagą Ochłoty i Smutku. Sukces daje podarunek E.G.O Rupture.",
+      "pl": "Test z ułatwieniem (Obżarstwo · Przygnębienie): otrzymujesz E.G.O Gift (Rozerwanie)",
       "kr_sha256": "6d83d539c6bd5b16bbe3b0169a055d73ba9f91e5db213ad4a601fc472111efac",
       "en_sha256": "0893b716218cf1a9e70368502bd56c90ab67c51609fa5a08ff30279f9b553ba7",
       "origin": "ai"
@@ -121,7 +121,7 @@
       "origin": "ai"
     },
     "dataList[id=971045].desc": {
-      "pl": "Wewnątrz jednostki izolacyjnej widzimy Ćmę Płomiennego Kwiatu.\n\nMałe, karmazynowe cząstki płomienia otaczają ją jak aura.\n\nPłonące skrzydła gasną na jedną chwilę, by w następnej wrzać z pełną siłą...\n\nNieustająca próba podpalenia wszystkiego wokół niej.\n\n„Cóż za piękny okaz, ta Ćma Płomiennego Kwiatu. Skończyliście obserwacje?”\n\n„Niedawno nauczyliśmy się bardzo dużo o tej Anomalii.”\n\n„Wciąż jest wiele nieznajomych, lecz i tak.”\n\n„Nawiasem mówiąc, pytanie na gorąco. Jaki podarunek E.G.O można zdobyć z Ćmy Płomiennego Kwiatu?”",
+      "pl": "Wewnątrz jednostki izolacyjnej widzimy Ćmę Płomiennego Kwiatu.\n\nMałe, karmazynowe cząstki płomienia otaczają ją jak aura.\n\nPłonące skrzydła gasną na jedną chwilę, by w następnej wrzać z pełną siłą...\n\nNieustająca próba podpalenia wszystkiego wokół niej.\n\n„Cóż za piękny okaz, ta Ćma Płomiennego Kwiatu. Skończyliście obserwacje?”\n\n„Niedawno nauczyliśmy się bardzo dużo o tej Anomalii.”\n\n„Wciąż jest wiele nieznajomych, lecz i tak.”\n\n„Nawiasem mówiąc, pytanie na gorąco. Jaki E.G.O Gift można zdobyć z Ćmy Płomiennego Kwiatu?”",
       "kr_sha256": "0eef1e56fe4e768bc5990003ee86daf244ab42b50bc9c884fec6d7e9f83cd6ce",
       "en_sha256": "5f9be3fc801e98cce8e14c069fc542055f45992dc172638a43e476ce102eca41",
       "origin": "ai"
@@ -133,7 +133,7 @@
       "origin": "ai"
     },
     "dataList[id=971045].options[#0].messageDesc": {
-      "pl": "Wybierz poprawną odpowiedź, by zdobyć podarunek E.G.O Poparzenia",
+      "pl": "Po wyborze poprawnej odpowiedzi otrzymujesz E.G.O Gift (Oparzenie)",
       "kr_sha256": "5c66cb5f012c57f93eee0614fbfceced0a6f517c745f047045a7ea8793326b96",
       "en_sha256": "7588875b06c7912b2357b3425b8848a8c3034f8b15eecb8bb30fcf21585f3c99",
       "origin": "ai"
@@ -151,7 +151,7 @@
       "origin": "ai"
     },
     "dataList[id=971045].options[#1].messageDesc": {
-      "pl": "Wybierz poprawną odpowiedź, by zdobyć podarunek E.G.O Poparzenia",
+      "pl": "Po wyborze poprawnej odpowiedzi otrzymujesz E.G.O Gift (Oparzenie)",
       "kr_sha256": "5c66cb5f012c57f93eee0614fbfceced0a6f517c745f047045a7ea8793326b96",
       "en_sha256": "7588875b06c7912b2357b3425b8848a8c3034f8b15eecb8bb30fcf21585f3c99",
       "origin": "ai"
@@ -163,7 +163,7 @@
       "origin": "ai"
     },
     "dataList[id=971046].desc": {
-      "pl": "Wewnątrz jednostki izolacyjnej widzimy Faelantern.\n\nWróżka o cyjanowym odcieniu leci ku powykręcanym, starożytnym gałęziom drzewa i mięko siada na jednej z nich.\n\nGałąź, na której siedzi wróżka, kołysze się, jakby kusiła nas, byśmy podeszli bliżej...\n\nJasne, niezliczone żółte oczy lśnią z cieni pod jej korzeniami.\n\n„Cóż za piękny okaz, ten Faelantern. Skończyliście obserwacje?”\n\n„Niedawno nauczyliśmy się bardzo dużo o tej Anomalii.”\n\n„Wciąż jest wiele nieznajomych, lecz i tak.”\n\n„Nawiasem mówiąc, pytanie na gorąco. Jaki podarunek E.G.O można zdobyć z Faelantern?”",
+      "pl": "Wewnątrz jednostki izolacyjnej widzimy Faelantern.\n\nWróżka o cyjanowym odcieniu leci ku powykręcanym, starożytnym gałęziom drzewa i mięko siada na jednej z nich.\n\nGałąź, na której siedzi wróżka, kołysze się, jakby kusiła nas, byśmy podeszli bliżej...\n\nJasne, niezliczone żółte oczy lśnią z cieni pod jej korzeniami.\n\n„Cóż za piękny okaz, ten Faelantern. Skończyliście obserwacje?”\n\n„Niedawno nauczyliśmy się bardzo dużo o tej Anomalii.”\n\n„Wciąż jest wiele nieznajomych, lecz i tak.”\n\n„Nawiasem mówiąc, pytanie na gorąco. Jaki E.G.O Gift można zdobyć z Faelantern?”",
       "kr_sha256": "1d2bddf376274e9f2a47e5ce7c9bb65c603c4187828c47e13a85f81905818dad",
       "en_sha256": "7cd482cfea162e64dd61884dce4063c57067117a903c945d7e7ce766bf172f23",
       "origin": "ai"
@@ -175,7 +175,7 @@
       "origin": "ai"
     },
     "dataList[id=971046].options[#0].messageDesc": {
-      "pl": "Wybierz poprawną odpowiedź, by zdobyć podarunek E.G.O Rupture",
+      "pl": "Po wyborze poprawnej odpowiedzi otrzymujesz E.G.O Gift (Rozerwanie)",
       "kr_sha256": "89958bc2245896ea0cee38b18dcb2f669c5c89ac2ecf08e0e5cdc20ea7770d9a",
       "en_sha256": "5adc1f7fd7433c000634cf520aa72c9ee45ee55655840a8d9eb44b25c357d4f8",
       "origin": "ai"
@@ -193,7 +193,7 @@
       "origin": "ai"
     },
     "dataList[id=971046].options[#1].messageDesc": {
-      "pl": "Wybierz poprawną odpowiedź, by zdobyć podarunek E.G.O Rupture",
+      "pl": "Po wyborze poprawnej odpowiedzi otrzymujesz E.G.O Gift (Rozerwanie)",
       "kr_sha256": "89958bc2245896ea0cee38b18dcb2f669c5c89ac2ecf08e0e5cdc20ea7770d9a",
       "en_sha256": "5adc1f7fd7433c000634cf520aa72c9ee45ee55655840a8d9eb44b25c357d4f8",
       "origin": "ai"
@@ -217,7 +217,7 @@
       "origin": "ai"
     },
     "dataList[id=971047].options[#0].messageDesc": {
-      "pl": "Uzdrawia wszystkich sojuszników\nTest z Przewagą Dumy i Zazdrości. Sukces daje podarunek E.G.O bez atrybutu.",
+      "pl": "Uzdrawia wszystkich sojuszników\nTest z Przewagą Pychy i Zazdrości. Sukces daje E.G.O Gift bez atrybutu.",
       "kr_sha256": "4c03c14655b2e99cd36efcf76c50da4f51a8aa299f0451bb2c0a9946750db4be",
       "en_sha256": "062383cd71bd045542e567aa1779f1abfc040f2b6520fe32a44a0ac2cea75418",
       "origin": "ai"
@@ -259,7 +259,7 @@
       "origin": "ai"
     },
     "dataList[id=971048].options[#1].messageDesc": {
-      "pl": "Test z Przewagą Gniewu i Smutku. Sukces daje podarunek E.G.O bez atrybutu.",
+      "pl": "Test z ułatwieniem (Gniew · Przygnębienie): otrzymujesz E.G.O Gift (uniwersalny)",
       "kr_sha256": "564ab61291107ee86fdd7374b59843bdbf596847bedae5d011144858220614ca",
       "en_sha256": "5ec88311640abb094e376c582fd94ce4840133f2ce199357edb7e8203e373a90",
       "origin": "ai"

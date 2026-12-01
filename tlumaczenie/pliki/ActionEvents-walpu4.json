@@ -79,7 +79,7 @@
       "origin": "ai"
     },
     "dataList[id=971032].options[#1].messageDesc": {
-      "pl": "Wybierz, by zdobyć podarunek E.G.O Charge",
+      "pl": "Po wyborze otrzymujesz E.G.O Gift (Ładunek)",
       "kr_sha256": "8b474a998ab9b0cad442f2437d9bf10e9f84c3b00295b27741357f36f6056099",
       "en_sha256": "79df51c7b108500eccca1247f833600e179c845fe2c2ceed2a8d0853719b5f72",
       "origin": "ai"
@@ -97,7 +97,7 @@
       "origin": "ai"
     },
     "dataList[id=971032].options[#2].messageDesc": {
-      "pl": "Test z Przewagą Zazdrości i Żądzy. Sukces daje podarki E.G.O Krwawienia i Charge.",
+      "pl": "Test z Przewagą Zazdrości i Żądzy. Sukces daje E.G.O Gift (Krwawienie) i Charge.",
       "kr_sha256": "dab79b2baa6b10f016fdaf808c7999e0bf50239e99b1bba4ffebde753fd2a5cd",
       "en_sha256": "4988ad7816c576b10dba17e677960ba7343ad585b9c2da4ae421074f8d8da6e9",
       "origin": "ai"
@@ -121,7 +121,7 @@
       "origin": "ai"
     },
     "dataList[id=971033].options[#0].messageDesc": {
-      "pl": "Wybierz, by zdobyć podarunek E.G.O Tonienia",
+      "pl": "Po wyborze otrzymujesz E.G.O Gift (Zatonięcie)",
       "kr_sha256": "929c78290550e7359530ad0e84a86c462c755a4d5c8de835e97053faf68a9df2",
       "en_sha256": "7edbabfe06f0bd20c9d63cfdde433da55550bcf65861a1e5d0f77f250270e9d2",
       "origin": "ai"
@@ -139,7 +139,7 @@
       "origin": "ai"
     },
     "dataList[id=971033].options[#1].messageDesc": {
-      "pl": "Wybierz, by zdobyć podarunek E.G.O Tonienia",
+      "pl": "Po wyborze otrzymujesz E.G.O Gift (Zatonięcie)",
       "kr_sha256": "929c78290550e7359530ad0e84a86c462c755a4d5c8de835e97053faf68a9df2",
       "en_sha256": "7edbabfe06f0bd20c9d63cfdde433da55550bcf65861a1e5d0f77f250270e9d2",
       "origin": "ai"
@@ -157,7 +157,7 @@
       "origin": "ai"
     },
     "dataList[id=971033].options[#2].messageDesc": {
-      "pl": "Test z Przewagą Żądzy i Lenistwa — 2 podarki E.G.O Tonienia (porażka rozpoczyna Spotkanie bojowe)",
+      "pl": "Test z Przewagą Żądzy i Lenistwa — 2 E.G.O Gift (Zatonięcie) (porażka rozpoczyna Spotkanie bojowe)",
       "kr_sha256": "6f772fd8a743ee47e4bcba2780d74976689d48dbb24954a628ec532db76f33ba",
       "en_sha256": "738c66e8bad3638e83fd56347b27d784aed255a74c58a5abfde6763425d9ec21",
       "origin": "ai"
@@ -169,7 +169,7 @@
       "origin": "ai"
     },
     "dataList[id=971034].name": {
-      "pl": "Podarki E.G.O od Jeden Grzech i Setki Dobrych Uczynków",
+      "pl": "E.G.O Gift od Jeden Grzech i Setki Dobrych Uczynków",
       "kr_sha256": "0ac631fd4f64d5ce289f64db7f9595b9ef6a7a2b39f094dd45b9b93997aaafbe",
       "en_sha256": "36fa8af12b495d0ef0b05de2e98f88d73649f3dc80cb83a2f16f2dbddf286bbe",
       "origin": "ai"
@@ -181,7 +181,7 @@
       "origin": "ai"
     },
     "dataList[id=971034].options[#0].messageDesc": {
-      "pl": "Test z Przewagą Lenistwa i Smutku. Sukces daje podarunek E.G.O bez atrybutu.",
+      "pl": "Test z ułatwieniem (Lenistwo · Przygnębienie): otrzymujesz E.G.O Gift (uniwersalny)",
       "kr_sha256": "af68226ff5b0d782ea93d4202940b33d4ecf3b85568ff55f9e67fda5bb59ed3c",
       "en_sha256": "84d96fccc6e01d4572fbc16284de2351910db5e12785c1f8c632b3cb04b94746",
       "origin": "ai"
@@ -193,7 +193,7 @@
       "origin": "ai"
     },
     "dataList[id=971034].options[#1].messageDesc": {
-      "pl": "Test z Przewagą Lenistwa i Smutku. Sukces daje podarunek E.G.O bez atrybutu.",
+      "pl": "Test z ułatwieniem (Lenistwo · Przygnębienie): otrzymujesz E.G.O Gift (uniwersalny)",
       "kr_sha256": "af68226ff5b0d782ea93d4202940b33d4ecf3b85568ff55f9e67fda5bb59ed3c",
       "en_sha256": "84d96fccc6e01d4572fbc16284de2351910db5e12785c1f8c632b3cb04b94746",
       "origin": "ai"
@@ -229,7 +229,7 @@
       "origin": "ai"
     },
     "dataList[id=971035].options[#1].messageDesc": {
-      "pl": "Wybierz, by zdobyć podarunek E.G.O Tonienia",
+      "pl": "Po wyborze otrzymujesz E.G.O Gift (Zatonięcie)",
       "kr_sha256": "929c78290550e7359530ad0e84a86c462c755a4d5c8de835e97053faf68a9df2",
       "en_sha256": "7edbabfe06f0bd20c9d63cfdde433da55550bcf65861a1e5d0f77f250270e9d2",
       "origin": "ai"
@@ -259,7 +259,7 @@
       "origin": "ai"
     },
     "dataList[id=971036].options[#0].messageDesc": {
-      "pl": "Test z Przewagą Lenistwa i Ochłoty — podarunek E.G.O bez atrybutu.",
+      "pl": "Test z ułatwieniem (Lenistwo · Obżarstwo): otrzymujesz E.G.O Gift (uniwersalny)",
       "kr_sha256": "6b6618e77f7e6e11b43abfd7ae3f5b69178c0460f1be6dcde6f6e0a7c72b1467",
       "en_sha256": "4b5165ce7b7c7aeecb2624056abcfcdbe1d4131b871fb015c2b1a5f211703ab4",
       "origin": "ai"
@@ -295,7 +295,7 @@
       "origin": "ai"
     },
     "dataList[id=971037].options[#0].messageDesc": {
-      "pl": "Test z Przewagą Lenistwa i Ochłoty — podarunek E.G.O Drgania.",
+      "pl": "Test z ułatwieniem (Lenistwo · Obżarstwo): otrzymujesz E.G.O Gift (Drżenie)",
       "kr_sha256": "fffb16a6aeb875e94431240374eeb477632b235f4176e5fd8439ababb29d0299",
       "en_sha256": "220893d4c9aaf8826afd47c00125224b3bbea2d3b37d9ecbc387f172cd8703ba",
       "origin": "ai"

@@ -13,7 +13,7 @@
       "origin": "ai"
     },
     "dataList[id=OutisNoHat].desc": {
-      "pl": "- Jeżeli ma Pośpiech, podstawowe Umiejętności zyskują +1 więcej Licznika Wstrząsu\n- Jeżeli Szybkość jest większa niż celu, zadaje +(różnica Szybkości x 3)% obrażeń (maks. 15%)",
+      "pl": "- Jeżeli ma Pośpiech, podstawowe Umiejętności zyskują +1 więcej Licznika Drżenia\n- Jeżeli Szybkość jest większa niż celu, zadaje +(różnica Szybkości x 3)% obrażeń (maks. 15%)",
       "kr_sha256": "bd8e82c37cb56bdd515b355cceb38c224d1f1744ae4b6988560df7a820e8b7d3",
       "en_sha256": "74a2d83947e1e6eac97fcdcd6875e873244327ea381c1a0420ba16c21c0aec7a",
       "origin": "ai"

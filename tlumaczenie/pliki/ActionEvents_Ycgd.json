@@ -31,7 +31,7 @@
       "origin": "ai"
     },
     "dataList[id=1050602].options[#1].messageDesc": {
-      "pl": "Test z Przewagą Dumy. Sukces daje podarunek E.G.O bez atrybutu.",
+      "pl": "Test z ułatwieniem (Pycha). Sukces: otrzymujesz E.G.O Gift (uniwersalny)",
       "kr_sha256": "3313e883f6f773199ef279a1437496010973f71f1bf9c89d654e6863c6e5d2e1",
       "en_sha256": "7dca11d6dc7d95e5b5d70f8e36b56d65a0d7d43657282250b10a4b1cef182198",
       "origin": "ai"
@@ -55,7 +55,7 @@
       "origin": "ai"
     },
     "dataList[id=10506].options[#0].messageDesc": {
-      "pl": "Podarunek E.G.O bez atrybutu zależnie od wyniku następnego wyboru",
+      "pl": "Zależnie od kolejnego wyboru otrzymujesz E.G.O Gift (uniwersalny)",
       "kr_sha256": "1536513bacc40a7be8bacf3ef995078dfd96f1c0e5c834ca5f287b2417e4f87f",
       "en_sha256": "7c5f641db8a12c3edbdd5455d687f22770aa96ef6b3727e7b63b3f9907911f96",
       "origin": "ai"
@@ -91,13 +91,13 @@
       "origin": "ai"
     },
     "dataList[id=10507].options[#0].messageDesc": {
-      "pl": "Test z Przewagą Żądzy i Dumy. Sukces daje podarunek E.G.O Cięcia.",
+      "pl": "Test z ułatwieniem (Żądza · Pycha). Sukces: otrzymujesz E.G.O Gift (Cięcie)",
       "kr_sha256": "4da6171465793845748dd3eb5f0f9abc5e93d217984966a2979a623970065c69",
       "en_sha256": "c0aacc49a91b57b3ff4b388bb5a54b1138dc49e29aff4c3a2a0f471aae7cb426",
       "origin": "ai"
     },
     "dataList[id=10507].options[#1].message": {
-      "pl": "Nieprawda. Cięcie, Kłucie i Obuchowe — każde ma swoje zastosowanie.",
+      "pl": "Nieprawda. Cięcie, Przebicie i Uderzenie — każde ma swoje zastosowanie.",
       "kr_sha256": "82d1e9a4a384534ac5dff8823b42c4906b5a8b24e49d68494124335f6a6d3e23",
       "en_sha256": "cb4cd0ab0649e73bfd5b8f10e4687a3d73c1498e45bbe3e9582b7800359d75c7",
       "origin": "ai"
@@ -139,7 +139,7 @@
       "origin": "ai"
     },
     "dataList[id=10508].options[#1].messageDesc": {
-      "pl": "Test z Przewagą Dumy i Gniewu. Sukces daje podarunek E.G.O Poise.",
+      "pl": "Test z ułatwieniem (Pycha · Gniew). Sukces: otrzymujesz E.G.O Gift (Oddech)",
       "kr_sha256": "b9cf9a3935bbe4ca008adc79b3c8df8b472527b463d350e24b77e8310bc24fd5",
       "en_sha256": "443a7471c6f5c7d1372f1c21c5881505747e2dbb6a691d7f44206091d014a6fb",
       "origin": "ai"
@@ -175,7 +175,7 @@
       "origin": "ai"
     },
     "dataList[id=10509].options[#0].messageDesc": {
-      "pl": "Test z Przewagą Smutku i Dumy. Sukces daje podarunek E.G.O Cięcia.",
+      "pl": "Test z ułatwieniem (Przygnębienie · Pycha). Sukces: otrzymujesz E.G.O Gift (Cięcie)",
       "kr_sha256": "24d7371d0a223bc661ff4d10cbfda69fc0308c15877a3a59213d321e34e55609",
       "en_sha256": "7a1d26e9b7d2665a22c4c4e32af4f4368d8dea1d62d73c51b32ec24afb4c1b22",
       "origin": "ai"
@@ -211,7 +211,7 @@
       "origin": "ai"
     },
     "dataList[id=10510].options[#0].messageDesc": {
-      "pl": "Test z Przewagą Żądzy i Dumy. Sukces daje podarunek E.G.O Poise.",
+      "pl": "Test z ułatwieniem (Żądza · Pycha). Sukces: otrzymujesz E.G.O Gift (Oddech)",
       "kr_sha256": "6076e0fbeb98780f4f327f1a51037a7e9a9f04fa962e7e55b9314cbc970b1c75",
       "en_sha256": "29777f4acc8e8571c15ff0e6d7eab39b1beaf9ab424139ca75af79ac525438ae",
       "origin": "ai"
@@ -223,7 +223,7 @@
       "origin": "ai"
     },
     "dataList[id=10510].options[#1].messageDesc": {
-      "pl": "Test z Przewagą Smutku i Dumy. Sukces daje podarunek E.G.O Cięcia.",
+      "pl": "Test z ułatwieniem (Przygnębienie · Pycha). Sukces: otrzymujesz E.G.O Gift (Cięcie)",
       "kr_sha256": "24d7371d0a223bc661ff4d10cbfda69fc0308c15877a3a59213d321e34e55609",
       "en_sha256": "7a1d26e9b7d2665a22c4c4e32af4f4368d8dea1d62d73c51b32ec24afb4c1b22",
       "origin": "ai"
@@ -247,13 +247,13 @@
       "origin": "ai"
     },
     "dataList[id=910701].options[#0].messageDesc": {
-      "pl": "Zdobądź podarunek E.G.O Poise",
+      "pl": "Otrzymujesz E.G.O Gift (Oddech)",
       "kr_sha256": "c1785ded50e8eb6a2777d52377d76724061ec5a4645f3fc6936eae89f17a443f",
       "en_sha256": "2caf3c215cf3335885a6ee6773defb082f225b93b3df2487f59e22468f321e46",
       "origin": "ai"
     },
     "dataList[id=910701].options[#0].result[#0]": {
-      "pl": "Podnosimy podarunek E.G.O, który z głuchym stuknięciem wypadł z automatu.",
+      "pl": "Podnosimy E.G.O Gift, który z głuchym stuknięciem wypadł z automatu.",
       "kr_sha256": "fadf6d0842bc3bc5ffa6a6bc42e81450ad1ec45c20ab26b23e6e66ad74633d8c",
       "en_sha256": "d0f6eb5c86d74de3728e7917e5ec3663cdb5bd033c730c25fcfc52452b631347",
       "origin": "ai"
@@ -265,13 +265,13 @@
       "origin": "ai"
     },
     "dataList[id=910701].options[#1].messageDesc": {
-      "pl": "Zdobądź podarunek E.G.O Cięcia",
+      "pl": "Otrzymujesz E.G.O Gift (Cięcie)",
       "kr_sha256": "ed3ce4e0fb80b877b3ebf3ce51e9f02c937bdf0384e917125a416c7c2c3d0cb2",
       "en_sha256": "f6e2a8de98c930e82579e7556df1011d8ccbad1075934eb64e62628e4eeadaba",
       "origin": "ai"
     },
     "dataList[id=910701].options[#1].result[#0]": {
-      "pl": "Podnosimy podarunek E.G.O, który z głuchym stuknięciem wypadł z automatu.",
+      "pl": "Podnosimy E.G.O Gift, który z głuchym stuknięciem wypadł z automatu.",
       "kr_sha256": "fadf6d0842bc3bc5ffa6a6bc42e81450ad1ec45c20ab26b23e6e66ad74633d8c",
       "en_sha256": "d0f6eb5c86d74de3728e7917e5ec3663cdb5bd033c730c25fcfc52452b631347",
       "origin": "ai"
@@ -289,7 +289,7 @@
       "origin": "ai"
     },
     "dataList[id=910701].options[#2].result[#0]": {
-      "pl": "Podnosimy podarunek E.G.O, który z głuchym stuknięciem wypadł z automatu.",
+      "pl": "Podnosimy E.G.O Gift, który z głuchym stuknięciem wypadł z automatu.",
       "kr_sha256": "fadf6d0842bc3bc5ffa6a6bc42e81450ad1ec45c20ab26b23e6e66ad74633d8c",
       "en_sha256": "d0f6eb5c86d74de3728e7917e5ec3663cdb5bd033c730c25fcfc52452b631347",
       "origin": "ai"
@@ -313,7 +313,7 @@
       "origin": "ai"
     },
     "dataList[id=910702].options[#0].result[#0]": {
-      "pl": "Po długiej serii chrzęstów, po chwili z urządzenia wypada podarunek E.G.O.",
+      "pl": "Po długiej serii chrzęstów, po chwili z urządzenia wypada E.G.O Gift.",
       "kr_sha256": "0765c7c9088d0c86068d6601755575e1cc2cec1d2c2122fdbec3ba5f13e5ffe3",
       "en_sha256": "7bceccd495a8f42d8064bac340383ca57b9b89cf72a03054e926b4a50e0ac415",
       "origin": "ai"
@@ -325,7 +325,7 @@
       "origin": "ai"
     },
     "dataList[id=910702].options[#1].result[#0]": {
-      "pl": "Po długiej serii chrzęstów, po chwili z urządzenia wypada podarunek E.G.O.",
+      "pl": "Po długiej serii chrzęstów, po chwili z urządzenia wypada E.G.O Gift.",
       "kr_sha256": "0765c7c9088d0c86068d6601755575e1cc2cec1d2c2122fdbec3ba5f13e5ffe3",
       "en_sha256": "7bceccd495a8f42d8064bac340383ca57b9b89cf72a03054e926b4a50e0ac415",
       "origin": "ai"
@@ -361,7 +361,7 @@
       "origin": "ai"
     },
     "dataList[id=911501].options[#0].result[#0]": {
-      "pl": "Po długiej serii chrzęstów, po chwili z urządzenia wypada podarunek E.G.O.",
+      "pl": "Po długiej serii chrzęstów, po chwili z urządzenia wypada E.G.O Gift.",
       "kr_sha256": "0765c7c9088d0c86068d6601755575e1cc2cec1d2c2122fdbec3ba5f13e5ffe3",
       "en_sha256": "7bceccd495a8f42d8064bac340383ca57b9b89cf72a03054e926b4a50e0ac415",
       "origin": "ai"
@@ -373,7 +373,7 @@
       "origin": "ai"
     },
     "dataList[id=911501].options[#1].result[#0]": {
-      "pl": "Po długiej serii chrzęstów, po chwili z urządzenia wypada podarunek E.G.O.",
+      "pl": "Po długiej serii chrzęstów, po chwili z urządzenia wypada E.G.O Gift.",
       "kr_sha256": "0765c7c9088d0c86068d6601755575e1cc2cec1d2c2122fdbec3ba5f13e5ffe3",
       "en_sha256": "7bceccd495a8f42d8064bac340383ca57b9b89cf72a03054e926b4a50e0ac415",
       "origin": "ai"
@@ -385,7 +385,7 @@
       "origin": "ai"
     },
     "dataList[id=911501].options[#2].result[#0]": {
-      "pl": "Po długiej serii chrzęstów, po chwili z urządzenia wypada podarunek E.G.O.",
+      "pl": "Po długiej serii chrzęstów, po chwili z urządzenia wypada E.G.O Gift.",
       "kr_sha256": "0765c7c9088d0c86068d6601755575e1cc2cec1d2c2122fdbec3ba5f13e5ffe3",
       "en_sha256": "7bceccd495a8f42d8064bac340383ca57b9b89cf72a03054e926b4a50e0ac415",
       "origin": "ai"
@@ -397,7 +397,7 @@
       "origin": "ai"
     },
     "dataList[id=911501].options[#3].result[#0]": {
-      "pl": "Po długiej serii chrzęstów, po chwili z urządzenia wypada podarunek E.G.O.",
+      "pl": "Po długiej serii chrzęstów, po chwili z urządzenia wypada E.G.O Gift.",
       "kr_sha256": "0765c7c9088d0c86068d6601755575e1cc2cec1d2c2122fdbec3ba5f13e5ffe3",
       "en_sha256": "7bceccd495a8f42d8064bac340383ca57b9b89cf72a03054e926b4a50e0ac415",
       "origin": "ai"
@@ -445,7 +445,7 @@
       "origin": "ai"
     },
     "dataList[id=911502].options[#1].messageDesc": {
-      "pl": "Test z Przewagą Żądzy i Dumy. Sukces daje podarunek E.G.O Cięcia.",
+      "pl": "Test z ułatwieniem (Żądza · Pycha). Sukces: otrzymujesz E.G.O Gift (Cięcie)",
       "kr_sha256": "4da6171465793845748dd3eb5f0f9abc5e93d217984966a2979a623970065c69",
       "en_sha256": "c0aacc49a91b57b3ff4b388bb5a54b1138dc49e29aff4c3a2a0f471aae7cb426",
       "origin": "ai"
@@ -481,7 +481,7 @@
       "origin": "ai"
     },
     "dataList[id=971049].options[#1].messageDesc": {
-      "pl": "Test z Przewagą Żądzy i Dumy. Sukces daje podarunek E.G.O Cięcia.",
+      "pl": "Test z ułatwieniem (Żądza · Pycha). Sukces: otrzymujesz E.G.O Gift (Cięcie)",
       "kr_sha256": "4da6171465793845748dd3eb5f0f9abc5e93d217984966a2979a623970065c69",
       "en_sha256": "c0aacc49a91b57b3ff4b388bb5a54b1138dc49e29aff4c3a2a0f471aae7cb426",
       "origin": "ai"

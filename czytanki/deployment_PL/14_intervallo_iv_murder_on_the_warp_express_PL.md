@@ -12,16 +12,16 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Wystąpienia w tej części: ×26 w 12 spotkaniach (poz. 40, 44, 45, 55) · też jako wsparcie.*
 
-| Parametr          | Wartość                                                                                               |
-| ----------------- | ----------------------------------------------------------------------------------------------------- |
-| Poziom            | 3                                                                                                     |
-| HP                | 62 (+2,14 za poziom)                                                                                  |
-| Szybkość          | 1–3                                                                                                   |
-| Sloty akcji       | start: 1/2/2/3 · maks. 3                                                                              |
-| Progi przełamania | 60% / 20% / 0%                                                                                        |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                        |
-| Typ paniki        | Wzburzenie                                                                                            |
-| Odporności        | Obuch ×1,5; Żądza ×0,75 (Odporna); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                   |
+| ----------------- | --------------------------------------------------------------------------------------------------------- |
+| Poziom            | 3                                                                                                         |
+| HP                | 62 (+2,14 za poziom)                                                                                      |
+| Szybkość          | 1–3                                                                                                       |
+| Sloty akcji       | start: 1/2/2/3 · maks. 3                                                                                  |
+| Progi przełamania | 60% / 20% / 0%                                                                                            |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                            |
+| Typ paniki        | Wzburzenie                                                                                                |
+| Odporności        | Uderzenie ×1,5; Żądza ×0,75 (Odporna); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
 **Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
@@ -30,21 +30,21 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 ##### Umiejętność: Stwardniałe ramię
 
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Kłucie |          2 |         +5 |      1 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Przebicie |          2 |         +5 |      1 |    1 |
 
 ##### Umiejętność: Wzmocnione pchnięcie Twardej Krwi
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          3 |         +4 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Przebicie |          3 |         +4 |      2 |    1 |
 
 ##### Umiejętność: Zbieranie krwi
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          3 |         +3 |      3 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Gniew  | Przebicie |          3 |         +3 |      3 |    1 |
 
 ##### Umiejętność: Kontra
 
@@ -65,16 +65,16 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych ob
 
 *Wystąpienia w tej części: ×30 w 14 spotkaniach (poz. 40, 42, 44, 45, 55) · też jako wsparcie.*
 
-| Parametr          | Wartość                                                                                               |
-| ----------------- | ----------------------------------------------------------------------------------------------------- |
-| Poziom            | 3                                                                                                     |
-| HP                | 62 (+2,14 za poziom)                                                                                  |
-| Szybkość          | 3–5                                                                                                   |
-| Sloty akcji       | start: 1/2/2/3 · maks. 3                                                                              |
-| Progi przełamania | 60% / 20% / 0%                                                                                        |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                        |
-| Typ paniki        | Wzburzenie                                                                                            |
-| Odporności        | Obuch ×1,5; Żądza ×0,75 (Odporna); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                   |
+| ----------------- | --------------------------------------------------------------------------------------------------------- |
+| Poziom            | 3                                                                                                         |
+| HP                | 62 (+2,14 za poziom)                                                                                      |
+| Szybkość          | 3–5                                                                                                       |
+| Sloty akcji       | start: 1/2/2/3 · maks. 3                                                                                  |
+| Progi przełamania | 60% / 20% / 0%                                                                                            |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                            |
+| Typ paniki        | Wzburzenie                                                                                                |
+| Odporności        | Uderzenie ×1,5; Żądza ×0,75 (Odporna); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
 **Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
@@ -124,16 +124,16 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych ob
 
 *Wystąpienia w tej części: ×24 w 14 spotkaniach (poz. 42, 44, 45, 55) · też jako wsparcie.*
 
-| Parametr          | Wartość                                                                                               |
-| ----------------- | ----------------------------------------------------------------------------------------------------- |
-| Poziom            | 3                                                                                                     |
-| HP                | 90 (+3,1 za poziom)                                                                                   |
-| Szybkość          | 1–3                                                                                                   |
-| Sloty akcji       | start: 1/2/2/3 · maks. 3                                                                              |
-| Progi przełamania | 60% / 20% / 0%                                                                                        |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                        |
-| Typ paniki        | Wzburzenie                                                                                            |
-| Odporności        | Obuch ×1,5; Żądza ×0,75 (Odporna); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                   |
+| ----------------- | --------------------------------------------------------------------------------------------------------- |
+| Poziom            | 3                                                                                                         |
+| HP                | 90 (+3,1 za poziom)                                                                                       |
+| Szybkość          | 1–3                                                                                                       |
+| Sloty akcji       | start: 1/2/2/3 · maks. 3                                                                                  |
+| Progi przełamania | 60% / 20% / 0%                                                                                            |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                            |
+| Typ paniki        | Wzburzenie                                                                                                |
+| Odporności        | Uderzenie ×1,5; Żądza ×0,75 (Odporna); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
 **Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
@@ -142,21 +142,21 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych ob
 
 ##### Umiejętność: Stwardniałe ramię
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Obuch |          2 |         +5 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Gniew  | Uderzenie |          2 |         +5 |      1 |    1 |
 
 ##### Umiejętność: Wzmocnione uderzenie Twardej Krwi
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          3 |         +8 |      1 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Uderzenie |          3 |         +8 |      1 |    1 |
 
 ##### Umiejętność: Zbieranie krwi
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          3 |         +3 |      3 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Uderzenie |          3 |         +3 |      3 |    1 |
 
 ##### Umiejętność: Kontra
 
@@ -189,23 +189,23 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych ob
 
 *Wystąpienia w tej części: ×17 w 10 spotkaniach (poz. 45, 55) · też jako wsparcie.*
 
-| Parametr          | Wartość                                                                                                             |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | 3                                                                                                                   |
-| HP                | 71 (+2,45 za poziom)                                                                                                |
-| Szybkość          | 2–4                                                                                                                 |
-| Sloty akcji       | start: 1/2/3 · maks. 3                                                                                              |
-| Progi przełamania | 60% / 10% / 0%                                                                                                      |
-| Typ paniki        | Wzburzenie                                                                                                          |
-| Odporności        | Kłucie ×0,75; Obuch ×1,5; Żądza ×0,75 (Odporna); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                    |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | 3                                                                                                                          |
+| HP                | 71 (+2,45 za poziom)                                                                                                       |
+| Szybkość          | 2–4                                                                                                                        |
+| Sloty akcji       | start: 1/2/3 · maks. 3                                                                                                     |
+| Progi przełamania | 60% / 10% / 0%                                                                                                             |
+| Typ paniki        | Wzburzenie                                                                                                                 |
+| Odporności        | Przebicie ×0,75; Uderzenie ×1,5; Żądza ×0,75 (Odporna); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Główne Ciało
 
 ##### Umiejętność: Pchnięcie
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          5 |         +5 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Przebicie |          5 |         +5 |      1 |    1 |
 
 ##### Umiejętność: Rozcięcie
 
@@ -233,23 +233,23 @@ Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepn
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
 - **Brutalne wysysanie krwi** — otrzymuje o 20% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Upływ prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
-(1 raz na Umiejętność. nie uruchamia się, jeżeli jednostka nie ma [Ładowanie])
+- **Upływ prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładunek], atakujący zabiera 1 Licznik [Ładunek] tej jednostki.
+(1 raz na Umiejętność. nie uruchamia się, jeżeli jednostka nie ma [Ładunek])
 - **Nieustępliwość** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
 
 #### Bezlitosny agent porządkowy-Bukłak Krwi
 
 *Wystąpienia w tej części: ×18 w 8 spotkaniach (poz. 45, 55) · też jako wsparcie.*
 
-| Parametr          | Wartość                                                                                                             |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | 3                                                                                                                   |
-| HP                | 83 (+2,86 za poziom)                                                                                                |
-| Szybkość          | 2–4                                                                                                                 |
-| Sloty akcji       | start: 1/2/3 · maks. 3                                                                                              |
-| Progi przełamania | 60% / 10% / 0%                                                                                                      |
-| Typ paniki        | Wzburzenie                                                                                                          |
-| Odporności        | Kłucie ×0,75; Obuch ×1,5; Żądza ×0,75 (Odporna); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                    |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | 3                                                                                                                          |
+| HP                | 83 (+2,86 za poziom)                                                                                                       |
+| Szybkość          | 2–4                                                                                                                        |
+| Sloty akcji       | start: 1/2/3 · maks. 3                                                                                                     |
+| Progi przełamania | 60% / 10% / 0%                                                                                                             |
+| Typ paniki        | Wzburzenie                                                                                                                 |
+| Odporności        | Przebicie ×0,75; Uderzenie ×1,5; Żądza ×0,75 (Odporna); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Główne Ciało
 
@@ -285,11 +285,11 @@ Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepn
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
 - **Brutalne wysysanie krwi** — otrzymuje o 20% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Upływ prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
-(1 raz na Umiejętność. nie uruchamia się, jeżeli jednostka nie ma [Ładowanie])
+- **Upływ prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładunek], atakujący zabiera 1 Licznik [Ładunek] tej jednostki.
+(1 raz na Umiejętność. nie uruchamia się, jeżeli jednostka nie ma [Ładunek])
 - **Nieustępliwość** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
 
-### Etap 9 · Agent Porządkowy
+### Etap 9 · Agent porządkowy
 
 - **Fala 1:** Wygłodniały agent porządkowy-Bukłak Krwi ×1 (poz. 45); Bezlitosny agent porządkowy-Bukłak Krwi ×1 (poz. 45); Łaknący pasażer-Bukłak Krwi ×1 (poz. 45); Brutalny pasażer-Bukłak Krwi ×1 (poz. 45); Szarżujący pasażer-Bukłak Krwi ×1 (poz. 45); Szarżujący pasażer-Bukłak Krwi ×1 (poz. 45) (wsparcie); Wygłodniały agent porządkowy-Bukłak Krwi ×1 (poz. 45) (wsparcie); Wygłodniały agent porządkowy-Bukłak Krwi ×1 (poz. 45) (wsparcie); Bezlitosny agent porządkowy-Bukłak Krwi ×1 (poz. 45) (wsparcie); Zażarty agent porządkowy-Bukłak Krwi ×1 (poz. 45) (wsparcie); Bezlitosny agent porządkowy-Bukłak Krwi ×1 (poz. 45) (wsparcie)
 
@@ -299,35 +299,35 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych ob
 
 *Wystąpienia w tej części: ×22 w 8 spotkaniach (poz. 45, 55) · też jako wsparcie.*
 
-| Parametr          | Wartość                                                                                                             |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | 3                                                                                                                   |
-| HP                | 77 (+2,66 za poziom)                                                                                                |
-| Szybkość          | 2–4                                                                                                                 |
-| Sloty akcji       | start: 1/2/3 · maks. 3                                                                                              |
-| Progi przełamania | 60% / 10% / 0%                                                                                                      |
-| Typ paniki        | Wzburzenie                                                                                                          |
-| Odporności        | Kłucie ×0,75; Obuch ×1,5; Żądza ×0,75 (Odporna); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                    |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | 3                                                                                                                          |
+| HP                | 77 (+2,66 za poziom)                                                                                                       |
+| Szybkość          | 2–4                                                                                                                        |
+| Sloty akcji       | start: 1/2/3 · maks. 3                                                                                                     |
+| Progi przełamania | 60% / 10% / 0%                                                                                                             |
+| Typ paniki        | Wzburzenie                                                                                                                 |
+| Odporności        | Przebicie ×0,75; Uderzenie ×1,5; Żądza ×0,75 (Odporna); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Główne Ciało
 
 ##### Umiejętność: Zamach włócznią
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          5 |         +5 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Przebicie |          5 |         +5 |      1 |    1 |
 
 ##### Umiejętność: Rozdrapanie rany
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Kłucie |          5 |         +4 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Przebicie |          5 |         +4 |      2 |    1 |
 
 ##### Umiejętność: Broń Twardej Krwi
 
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Kłucie |          5 |         +4 |      2 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Przebicie |          5 |         +4 |      2 |    1 |
 
 ##### Umiejętność: Garda
 
@@ -343,8 +343,8 @@ Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepn
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
 - **Brutalne wysysanie krwi** — otrzymuje o 20% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Upływ prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
-(1 raz na Umiejętność. nie uruchamia się, jeżeli jednostka nie ma [Ładowanie])
+- **Upływ prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładunek], atakujący zabiera 1 Licznik [Ładunek] tej jednostki.
+(1 raz na Umiejętność. nie uruchamia się, jeżeli jednostka nie ma [Ładunek])
 - **Nieustępliwość** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
 
 ### Etap 10 · Do Następnego Wagonu
@@ -363,29 +363,29 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych ob
 
 *Wystąpienia w tej części: ×15 w 4 spotkaniach (poz. 45, 55) · też jako wsparcie.*
 
-| Parametr          | Wartość                                                                                                             |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | 3                                                                                                                   |
-| HP                | 85 (+2,93 za poziom)                                                                                                |
-| Szybkość          | 3–4                                                                                                                 |
-| Sloty akcji       | start: 1/2/3 · maks. 3                                                                                              |
-| Progi przełamania | 60% / 0%                                                                                                            |
-| Typ paniki        | Wzburzenie                                                                                                          |
-| Odporności        | Cięcie ×0,75; Obuch ×1,2; Żądza ×0,75 (Odporna); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                 |
+| ----------------- | ----------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | 3                                                                                                                       |
+| HP                | 85 (+2,93 za poziom)                                                                                                    |
+| Szybkość          | 3–4                                                                                                                     |
+| Sloty akcji       | start: 1/2/3 · maks. 3                                                                                                  |
+| Progi przełamania | 60% / 0%                                                                                                                |
+| Typ paniki        | Wzburzenie                                                                                                              |
+| Odporności        | Cięcie ×0,75; Uderzenie ×1,2; Żądza ×0,75 (Odporna); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Główne Ciało
 
 ##### Umiejętność: Aktywacja protezy
 
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Kłucie |          3 |         +7 |      1 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Przebicie |          3 |         +7 |      1 |    1 |
 
 ##### Umiejętność: Znacznik harpuna
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          5 |         +4 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Przebicie |          5 |         +4 |      2 |    1 |
 
 ##### Umiejętność: Harpun Twardej Krwi
 
@@ -405,13 +405,13 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych ob
 Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
 - **Pragnienie krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Upływ prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
-(1 raz na Umiejętność. nie uruchamia się, jeżeli jednostka nie ma [Ładowanie])
+- **Upływ prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładunek], atakujący zabiera 1 Licznik [Ładunek] tej jednostki.
+(1 raz na Umiejętność. nie uruchamia się, jeżeli jednostka nie ma [Ładunek])
 - **Nieustępliwość** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
 - **Krew do mózgu** — otrzymuje o 30% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Proteza model L37** — Na początku tury: jeżeli Licznik [Ładowanie] jest niższy niż 5, nakłada 1 [Spadek Mocy Ataku]
-Na początku tury: przy 5+ Licznikach [Ładowanie], zyskuje 2 [Wzrost Mocy Starcia]
+- **Proteza model L37** — Na początku tury: jeżeli Licznik [Ładunek] jest niższy niż 5, nakłada 1 [Spadek Mocy Ataku]
+Na początku tury: przy 5+ Licznikach [Ładunek], zyskuje 2 [Wzrost Mocy Starcia]
 
 ### Etap 12 · Fikserzy z Protezami
 
@@ -441,33 +441,33 @@ Na początku tury: przy 5+ Licznikach [Ładowanie], zyskuje 2 [Wzrost Mocy Starc
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                               |
-| ----------------- | ----------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                     |
-| HP                | 52 (+1,79 za poziom)                                                                                  |
-| Szybkość          | 1–3                                                                                                   |
-| Progi przełamania | 60% / 20% / 0%                                                                                        |
-| Odporności        | Obuch ×1,5; Żądza ×0,75 (Odporna); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                   |
+| ----------------- | --------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                         |
+| HP                | 52 (+1,79 za poziom)                                                                                      |
+| Szybkość          | 1–3                                                                                                       |
+| Progi przełamania | 60% / 20% / 0%                                                                                            |
+| Odporności        | Uderzenie ×1,5; Żądza ×0,75 (Odporna); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
 ##### Umiejętność: Stwardniałe ramię
 
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Kłucie |          2 |         +5 |      1 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Przebicie |          2 |         +5 |      1 |    1 |
 
 ##### Umiejętność: Wzmocnione pchnięcie Twardej Krwi
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          3 |         +4 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Przebicie |          3 |         +4 |      2 |    1 |
 
 ##### Umiejętność: Zbieranie krwi
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          3 |         +3 |      3 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Gniew  | Przebicie |          3 |         +3 |      3 |    1 |
 
 ##### Umiejętność: Kontra
 
@@ -502,33 +502,33 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych ob
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                             |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                   |
-| HP                | 73 (+2,52 za poziom)                                                                                                |
-| Szybkość          | 2–4                                                                                                                 |
-| Progi przełamania | 60% / 10% / 0%                                                                                                      |
-| Odporności        | Kłucie ×0,75; Obuch ×1,5; Żądza ×0,75 (Odporna); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                    |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                          |
+| HP                | 73 (+2,52 za poziom)                                                                                                       |
+| Szybkość          | 2–4                                                                                                                        |
+| Progi przełamania | 60% / 10% / 0%                                                                                                             |
+| Odporności        | Przebicie ×0,75; Uderzenie ×1,5; Żądza ×0,75 (Odporna); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
 ##### Umiejętność: Zamach włócznią
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          5 |         +5 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Przebicie |          5 |         +5 |      1 |    1 |
 
 ##### Umiejętność: Rozdrapanie rany
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Kłucie |          5 |         +4 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Przebicie |          5 |         +4 |      2 |    1 |
 
 ##### Umiejętność: Broń Twardej Krwi
 
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Kłucie |          5 |         +4 |      2 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Przebicie |          5 |         +4 |      2 |    1 |
 
 ##### Umiejętność: Garda
 
@@ -544,8 +544,8 @@ Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepn
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
 - **Brutalne wysysanie krwi** — otrzymuje o 20% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Upływ prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
-(1 raz na Umiejętność. nie uruchamia się, jeżeli jednostka nie ma [Ładowanie])
+- **Upływ prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładunek], atakujący zabiera 1 Licznik [Ładunek] tej jednostki.
+(1 raz na Umiejętność. nie uruchamia się, jeżeli jednostka nie ma [Ładunek])
 - **Nieustępliwość** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
 - **Pęknięty bukłak krwi** — początek walki: przystępuje do walki tylko z połową Maks. HP
 
@@ -566,27 +566,27 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych ob
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                             |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                   |
-| HP                | 63 (+2,17 za poziom)                                                                                                |
-| Szybkość          | 3–4                                                                                                                 |
-| Progi przełamania | 60% / 0%                                                                                                            |
-| Odporności        | Cięcie ×0,75; Obuch ×1,2; Żądza ×0,75 (Odporna); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                 |
+| ----------------- | ----------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                       |
+| HP                | 63 (+2,17 za poziom)                                                                                                    |
+| Szybkość          | 3–4                                                                                                                     |
+| Progi przełamania | 60% / 0%                                                                                                                |
+| Odporności        | Cięcie ×0,75; Uderzenie ×1,2; Żądza ×0,75 (Odporna); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
 ##### Umiejętność: Aktywacja protezy
 
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Kłucie |          3 |         +7 |      1 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Przebicie |          3 |         +7 |      1 |    1 |
 
 ##### Umiejętność: Znacznik harpuna
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          5 |         +4 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Przebicie |          5 |         +4 |      2 |    1 |
 
 ##### Umiejętność: Harpun Twardej Krwi
 
@@ -606,13 +606,13 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych ob
 Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
 - **Pragnienie krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Upływ prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
-(1 raz na Umiejętność. nie uruchamia się, jeżeli jednostka nie ma [Ładowanie])
+- **Upływ prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładunek], atakujący zabiera 1 Licznik [Ładunek] tej jednostki.
+(1 raz na Umiejętność. nie uruchamia się, jeżeli jednostka nie ma [Ładunek])
 - **Nieustępliwość** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
 - **Krew do mózgu** — otrzymuje o 30% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Proteza model L37** — Na początku tury: jeżeli Licznik [Ładowanie] jest niższy niż 5, nakłada 1 [Spadek Mocy Ataku]
-Na początku tury: przy 5+ Licznikach [Ładowanie], zyskuje 2 [Wzrost Mocy Starcia]
+- **Proteza model L37** — Na początku tury: jeżeli Licznik [Ładunek] jest niższy niż 5, nakłada 1 [Spadek Mocy Ataku]
+Na początku tury: przy 5+ Licznikach [Ładunek], zyskuje 2 [Wzrost Mocy Starcia]
 - **Pęknięty bukłak krwi** — początek walki: przystępuje do walki tylko z połową Maks. HP
 
 #### Sasha
@@ -637,27 +637,27 @@ Na początku tury: przy 5+ Licznikach [Ładowanie], zyskuje 2 [Wzrost Mocy Starc
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                              |
-| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                    |
-| HP                | 198 (+6,83 za poziom)                                                                                                                                |
-| Szybkość          | 1–5                                                                                                                                                  |
-| Progi przełamania | 50% / 0%                                                                                                                                             |
-| Odporności        | Obuch ×1,2; Żądza ×0,5 (Nieskut.); Lenistwo ×0,75 (Odporna); Przygnębienie ×1,25; Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                  |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                        |
+| HP                | 198 (+6,83 za poziom)                                                                                                                                    |
+| Szybkość          | 1–5                                                                                                                                                      |
+| Progi przełamania | 50% / 0%                                                                                                                                                 |
+| Odporności        | Uderzenie ×1,2; Żądza ×0,5 (Nieskut.); Lenistwo ×0,75 (Odporna); Przygnębienie ×1,25; Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
 ##### Umiejętność: Aktywacja protezy
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Obuch |          4 |         +6 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Gniew  | Uderzenie |          4 |         +6 |      1 |    1 |
 
 ##### Umiejętność: Cofnięcie krwi Twardej Krwi
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          4 |         +3 |      3 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Uderzenie |          4 |         +3 |      3 |    1 |
 
 ##### Umiejętność: Ładowanie z konwersji bioenergii
 
@@ -673,9 +673,9 @@ Na początku tury: przy 5+ Licznikach [Ładowanie], zyskuje 2 [Wzrost Mocy Starc
 
 ##### Umiejętność: Transfuzja Twardej Krwi
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          4 |         +4 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Uderzenie |          4 |         +4 |      2 |    1 |
 
 ##### Umiejętność: Doładowanie z konwersji bioenergii
 
@@ -690,11 +690,11 @@ Na początku tury: przy 5+ Licznikach [Ładowanie], zyskuje 2 [Wzrost Mocy Starc
 Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
 - **Pragnienie krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Upływ prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
-(1 raz na Umiejętność. nie uruchamia się, jeżeli jednostka nie ma [Ładowanie])
+- **Upływ prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładunek], atakujący zabiera 1 Licznik [Ładunek] tej jednostki.
+(1 raz na Umiejętność. nie uruchamia się, jeżeli jednostka nie ma [Ładunek])
 - **Nieustępliwość** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
-- **Proteza model L37** — Na początku tury: jeżeli Licznik [Ładowanie] jest niższy niż 5, nakłada 1 [Spadek Mocy Ataku]
-Na początku tury: przy 5+ Licznikach [Ładowanie], zyskuje 2 [Wzrost Mocy Starcia]
+- **Proteza model L37** — Na początku tury: jeżeli Licznik [Ładunek] jest niższy niż 5, nakłada 1 [Spadek Mocy Ataku]
+Na początku tury: przy 5+ Licznikach [Ładunek], zyskuje 2 [Wzrost Mocy Starcia]
 - **Młody krewniak** — otrzymuje o 30% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 25% zadanych obrażeń
 
@@ -719,13 +719,13 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 25% zadanych ob
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                              |
-| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                    |
-| HP                | 417 (+28,76 za poziom)                                                                                                                               |
-| Szybkość          | 2–4                                                                                                                                                  |
-| Progi przełamania | 33% / -20%                                                                                                                                           |
-| Odporności        | Obuch ×1,2; Żądza ×0,5 (Nieskut.); Lenistwo ×0,75 (Odporna); Przygnębienie ×1,25; Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                  |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                        |
+| HP                | 417 (+28,76 za poziom)                                                                                                                                   |
+| Szybkość          | 2–4                                                                                                                                                      |
+| Progi przełamania | 33% / -20%                                                                                                                                               |
+| Odporności        | Uderzenie ×1,2; Żądza ×0,5 (Nieskut.); Lenistwo ×0,75 (Odporna); Przygnębienie ×1,25; Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Główne Ciało
 
@@ -755,9 +755,9 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 25% zadanych ob
 
 ##### Umiejętność: Krew… krew… krew…!
 
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Kłucie |          8 |         +4 |      2 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Przebicie |          8 |         +4 |      2 |    1 |
 
 ##### Umiejętność: Zostawcie mnie…!
 
@@ -779,11 +779,11 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 25% zadanych ob
 
 **Pasywki:**
 
-- **Zatrzymana krew** — Na koniec tury, w zależności od Licznika [Zmagazynowana Krew] jednostki:
+- **Zatrzymana krew** — Na koniec tury, w zależności od Licznika [Zatrzymana krew] jednostki:
 - przy 5 lub mniej Liczników: w następnej turze zyskuje 1 [Spętanie], 1 [Wrażliwość] i 1 [Spadek Poziomu Ataku] za każde (6 - Liczników)
 - przy więcej niż 5 Liczników: w następnej turze zyskuje 2 [Wzrost Poziomu Ataku] i 2 [Wzrost Poziomu Obrony] za każde (Liczników - 5)
-- **Nie wolno stracić krwi** — zmienia wzorzec, gdy [Zmagazynowana Krew] po raz pierwszy spadnie do 0
-ustawia Szybkość jednostki na 10 przy użyciu Umiejętności „Jestem... Księciem... tej Parady...!”
+- **Nie wolno stracić krwi** — zmienia wzorzec, gdy [Zatrzymana krew] po raz pierwszy spadnie do 0
+ustawia Szybkość jednostki na 10 przy użyciu Umiejętności „Jestem… księciem… tej parady…!”
 - **Szał księcia** — gdy HP jednostki spadnie do 30%, zyskuje [Krwawa Żądza]
 - **Glewia Twardej Krwi** — cel: jednostka z najwyższą sumą Siły [Krwawienie] i Licznika
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 2% Maks. HP
@@ -815,27 +815,27 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 2% Maks. HP
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                             |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                   |
-| HP                | 63 (+2,17 za poziom)                                                                                                |
-| Szybkość          | 3–4                                                                                                                 |
-| Progi przełamania | 60% / 0%                                                                                                            |
-| Odporności        | Cięcie ×0,75; Obuch ×1,2; Żądza ×0,75 (Odporna); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                 |
+| ----------------- | ----------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                       |
+| HP                | 63 (+2,17 za poziom)                                                                                                    |
+| Szybkość          | 3–4                                                                                                                     |
+| Progi przełamania | 60% / 0%                                                                                                                |
+| Odporności        | Cięcie ×0,75; Uderzenie ×1,2; Żądza ×0,75 (Odporna); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
 ##### Umiejętność: Aktywacja protezy
 
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Kłucie |          3 |         +7 |      1 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Przebicie |          3 |         +7 |      1 |    1 |
 
 ##### Umiejętność: Znacznik harpuna
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          5 |         +4 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Przebicie |          5 |         +4 |      2 |    1 |
 
 ##### Umiejętność: Harpun Twardej Krwi
 
@@ -855,13 +855,13 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 2% Maks. HP
 Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
 - **Pragnienie krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Upływ prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
-(1 raz na Umiejętność. nie uruchamia się, jeżeli jednostka nie ma [Ładowanie])
+- **Upływ prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładunek], atakujący zabiera 1 Licznik [Ładunek] tej jednostki.
+(1 raz na Umiejętność. nie uruchamia się, jeżeli jednostka nie ma [Ładunek])
 - **Nieustępliwość** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
 - **Krew do mózgu** — otrzymuje o 30% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Proteza model L37** — Na początku tury: jeżeli Licznik [Ładowanie] jest niższy niż 5, nakłada 1 [Spadek Mocy Ataku]
-Na początku tury: przy 5+ Licznikach [Ładowanie], zyskuje 2 [Wzrost Mocy Starcia]
+- **Proteza model L37** — Na początku tury: jeżeli Licznik [Ładunek] jest niższy niż 5, nakłada 1 [Spadek Mocy Ataku]
+Na początku tury: przy 5+ Licznikach [Ładunek], zyskuje 2 [Wzrost Mocy Starcia]
 
 #### Sasha
 
@@ -885,27 +885,27 @@ Na początku tury: przy 5+ Licznikach [Ładowanie], zyskuje 2 [Wzrost Mocy Starc
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                              |
-| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                    |
-| HP                | 198 (+6,83 za poziom)                                                                                                                                |
-| Szybkość          | 1–5                                                                                                                                                  |
-| Progi przełamania | 50% / 0%                                                                                                                                             |
-| Odporności        | Obuch ×1,2; Żądza ×0,5 (Nieskut.); Lenistwo ×0,75 (Odporna); Przygnębienie ×1,25; Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                  |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                        |
+| HP                | 198 (+6,83 za poziom)                                                                                                                                    |
+| Szybkość          | 1–5                                                                                                                                                      |
+| Progi przełamania | 50% / 0%                                                                                                                                                 |
+| Odporności        | Uderzenie ×1,2; Żądza ×0,5 (Nieskut.); Lenistwo ×0,75 (Odporna); Przygnębienie ×1,25; Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
 ##### Umiejętność: Aktywacja protezy
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Obuch |          4 |         +6 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Gniew  | Uderzenie |          4 |         +6 |      1 |    1 |
 
 ##### Umiejętność: Cofnięcie krwi Twardej Krwi
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          4 |         +3 |      3 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Uderzenie |          4 |         +3 |      3 |    1 |
 
 ##### Umiejętność: Ładowanie z konwersji bioenergii
 
@@ -921,9 +921,9 @@ Na początku tury: przy 5+ Licznikach [Ładowanie], zyskuje 2 [Wzrost Mocy Starc
 
 ##### Umiejętność: Transfuzja Twardej Krwi
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          4 |         +4 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Uderzenie |          4 |         +4 |      2 |    1 |
 
 ##### Umiejętność: Doładowanie z konwersji bioenergii
 
@@ -938,11 +938,11 @@ Na początku tury: przy 5+ Licznikach [Ładowanie], zyskuje 2 [Wzrost Mocy Starc
 Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
 - **Pragnienie krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Upływ prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
-(1 raz na Umiejętność. nie uruchamia się, jeżeli jednostka nie ma [Ładowanie])
+- **Upływ prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładunek], atakujący zabiera 1 Licznik [Ładunek] tej jednostki.
+(1 raz na Umiejętność. nie uruchamia się, jeżeli jednostka nie ma [Ładunek])
 - **Nieustępliwość** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
-- **Proteza model L37** — Na początku tury: jeżeli Licznik [Ładowanie] jest niższy niż 5, nakłada 1 [Spadek Mocy Ataku]
-Na początku tury: przy 5+ Licznikach [Ładowanie], zyskuje 2 [Wzrost Mocy Starcia]
+- **Proteza model L37** — Na początku tury: jeżeli Licznik [Ładunek] jest niższy niż 5, nakłada 1 [Spadek Mocy Ataku]
+Na początku tury: przy 5+ Licznikach [Ładunek], zyskuje 2 [Wzrost Mocy Starcia]
 - **Młody krewniak** — otrzymuje o 30% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 25% zadanych obrażeń
 
@@ -963,33 +963,33 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 25% zadanych ob
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                             |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                   |
-| HP                | 73 (+2,52 za poziom)                                                                                                |
-| Szybkość          | 2–4                                                                                                                 |
-| Progi przełamania | 60% / 10% / 0%                                                                                                      |
-| Odporności        | Kłucie ×0,75; Obuch ×1,5; Żądza ×0,75 (Odporna); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                    |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                          |
+| HP                | 73 (+2,52 za poziom)                                                                                                       |
+| Szybkość          | 2–4                                                                                                                        |
+| Progi przełamania | 60% / 10% / 0%                                                                                                             |
+| Odporności        | Przebicie ×0,75; Uderzenie ×1,5; Żądza ×0,75 (Odporna); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
 ##### Umiejętność: Zamach włócznią
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          5 |         +5 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Przebicie |          5 |         +5 |      1 |    1 |
 
 ##### Umiejętność: Rozdrapanie rany
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Kłucie |          5 |         +4 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Przebicie |          5 |         +4 |      2 |    1 |
 
 ##### Umiejętność: Broń Twardej Krwi
 
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Kłucie |          5 |         +4 |      2 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Przebicie |          5 |         +4 |      2 |    1 |
 
 ##### Umiejętność: Garda
 
@@ -1005,8 +1005,8 @@ Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepn
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
 - **Brutalne wysysanie krwi** — otrzymuje o 20% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Upływ prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
-(1 raz na Umiejętność. nie uruchamia się, jeżeli jednostka nie ma [Ładowanie])
+- **Upływ prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładunek], atakujący zabiera 1 Licznik [Ładunek] tej jednostki.
+(1 raz na Umiejętność. nie uruchamia się, jeżeli jednostka nie ma [Ładunek])
 - **Nieustępliwość** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
 
 #### Łaknący pasażer-Bukłak Krwi
@@ -1026,33 +1026,33 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych ob
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                               |
-| ----------------- | ----------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                     |
-| HP                | 52 (+1,79 za poziom)                                                                                  |
-| Szybkość          | 1–3                                                                                                   |
-| Progi przełamania | 60% / 20% / 0%                                                                                        |
-| Odporności        | Obuch ×1,5; Żądza ×0,75 (Odporna); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                   |
+| ----------------- | --------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                         |
+| HP                | 52 (+1,79 za poziom)                                                                                      |
+| Szybkość          | 1–3                                                                                                       |
+| Progi przełamania | 60% / 20% / 0%                                                                                            |
+| Odporności        | Uderzenie ×1,5; Żądza ×0,75 (Odporna); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
 ##### Umiejętność: Stwardniałe ramię
 
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Kłucie |          2 |         +5 |      1 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Przebicie |          2 |         +5 |      1 |    1 |
 
 ##### Umiejętność: Wzmocnione pchnięcie Twardej Krwi
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          3 |         +4 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Przebicie |          3 |         +4 |      2 |    1 |
 
 ##### Umiejętność: Zbieranie krwi
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          3 |         +3 |      3 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Gniew  | Przebicie |          3 |         +3 |      3 |    1 |
 
 ##### Umiejętność: Kontra
 
@@ -1090,13 +1090,13 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych ob
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                              |
-| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                    |
-| HP                | 417 (+28,76 za poziom)                                                                                                                               |
-| Szybkość          | 2–4                                                                                                                                                  |
-| Progi przełamania | 33% / -20%                                                                                                                                           |
-| Odporności        | Obuch ×1,2; Żądza ×0,5 (Nieskut.); Lenistwo ×0,75 (Odporna); Przygnębienie ×1,25; Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                  |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                        |
+| HP                | 417 (+28,76 za poziom)                                                                                                                                   |
+| Szybkość          | 2–4                                                                                                                                                      |
+| Progi przełamania | 33% / -20%                                                                                                                                               |
+| Odporności        | Uderzenie ×1,2; Żądza ×0,5 (Nieskut.); Lenistwo ×0,75 (Odporna); Przygnębienie ×1,25; Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Główne Ciało
 
@@ -1126,9 +1126,9 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych ob
 
 ##### Umiejętność: Krew… krew… krew…!
 
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Kłucie |          8 |         +4 |      2 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Przebicie |          8 |         +4 |      2 |    1 |
 
 ##### Umiejętność: Zostawcie mnie…!
 
@@ -1150,11 +1150,11 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych ob
 
 **Pasywki:**
 
-- **Zatrzymana krew** — Na koniec tury, w zależności od Licznika [Zmagazynowana Krew] jednostki:
+- **Zatrzymana krew** — Na koniec tury, w zależności od Licznika [Zatrzymana krew] jednostki:
 - przy 5 lub mniej Liczników: w następnej turze zyskuje 1 [Spętanie], 1 [Wrażliwość] i 1 [Spadek Poziomu Ataku] za każde (6 - Liczników)
 - przy więcej niż 5 Liczników: w następnej turze zyskuje 2 [Wzrost Poziomu Ataku] i 2 [Wzrost Poziomu Obrony] za każde (Liczników - 5)
-- **Nie wolno stracić krwi** — zmienia wzorzec, gdy [Zmagazynowana Krew] po raz pierwszy spadnie do 0
-ustawia Szybkość jednostki na 10 przy użyciu Umiejętności „Jestem... Księciem... tej Parady...!”
+- **Nie wolno stracić krwi** — zmienia wzorzec, gdy [Zatrzymana krew] po raz pierwszy spadnie do 0
+ustawia Szybkość jednostki na 10 przy użyciu Umiejętności „Jestem… księciem… tej parady…!”
 - **Szał księcia** — gdy HP jednostki spadnie do 30%, zyskuje [Krwawa Żądza]
 - **Glewia Twardej Krwi** — cel: jednostka z najwyższą sumą Siły [Krwawienie] i Licznika
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 2% Maks. HP
@@ -1182,27 +1182,27 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 2% Maks. HP
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                             |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                   |
-| HP                | 63 (+2,17 za poziom)                                                                                                |
-| Szybkość          | 3–4                                                                                                                 |
-| Progi przełamania | 60% / 0%                                                                                                            |
-| Odporności        | Cięcie ×0,75; Obuch ×1,2; Żądza ×0,75 (Odporna); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                 |
+| ----------------- | ----------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                       |
+| HP                | 63 (+2,17 za poziom)                                                                                                    |
+| Szybkość          | 3–4                                                                                                                     |
+| Progi przełamania | 60% / 0%                                                                                                                |
+| Odporności        | Cięcie ×0,75; Uderzenie ×1,2; Żądza ×0,75 (Odporna); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
 ##### Umiejętność: Aktywacja protezy
 
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Kłucie |          3 |         +7 |      1 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Przebicie |          3 |         +7 |      1 |    1 |
 
 ##### Umiejętność: Znacznik harpuna
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          5 |         +4 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Przebicie |          5 |         +4 |      2 |    1 |
 
 ##### Umiejętność: Harpun Twardej Krwi
 
@@ -1222,13 +1222,13 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 2% Maks. HP
 Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
 - **Pragnienie krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Upływ prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
-(1 raz na Umiejętność. nie uruchamia się, jeżeli jednostka nie ma [Ładowanie])
+- **Upływ prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładunek], atakujący zabiera 1 Licznik [Ładunek] tej jednostki.
+(1 raz na Umiejętność. nie uruchamia się, jeżeli jednostka nie ma [Ładunek])
 - **Nieustępliwość** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
 - **Krew do mózgu** — otrzymuje o 30% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Proteza model L37** — Na początku tury: jeżeli Licznik [Ładowanie] jest niższy niż 5, nakłada 1 [Spadek Mocy Ataku]
-Na początku tury: przy 5+ Licznikach [Ładowanie], zyskuje 2 [Wzrost Mocy Starcia]
+- **Proteza model L37** — Na początku tury: jeżeli Licznik [Ładunek] jest niższy niż 5, nakłada 1 [Spadek Mocy Ataku]
+Na początku tury: przy 5+ Licznikach [Ładunek], zyskuje 2 [Wzrost Mocy Starcia]
 - **Pęknięty bukłak krwi** — początek walki: przystępuje do walki tylko z połową Maks. HP
 
 #### Sasha
@@ -1253,27 +1253,27 @@ Na początku tury: przy 5+ Licznikach [Ładowanie], zyskuje 2 [Wzrost Mocy Starc
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                              |
-| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                    |
-| HP                | 198 (+6,83 za poziom)                                                                                                                                |
-| Szybkość          | 1–5                                                                                                                                                  |
-| Progi przełamania | 50% / 0%                                                                                                                                             |
-| Odporności        | Obuch ×1,2; Żądza ×0,5 (Nieskut.); Lenistwo ×0,75 (Odporna); Przygnębienie ×1,25; Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                  |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                        |
+| HP                | 198 (+6,83 za poziom)                                                                                                                                    |
+| Szybkość          | 1–5                                                                                                                                                      |
+| Progi przełamania | 50% / 0%                                                                                                                                                 |
+| Odporności        | Uderzenie ×1,2; Żądza ×0,5 (Nieskut.); Lenistwo ×0,75 (Odporna); Przygnębienie ×1,25; Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
 ##### Umiejętność: Aktywacja protezy
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Obuch |          4 |         +6 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Gniew  | Uderzenie |          4 |         +6 |      1 |    1 |
 
 ##### Umiejętność: Cofnięcie krwi Twardej Krwi
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          4 |         +3 |      3 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Uderzenie |          4 |         +3 |      3 |    1 |
 
 ##### Umiejętność: Ładowanie z konwersji bioenergii
 
@@ -1289,9 +1289,9 @@ Na początku tury: przy 5+ Licznikach [Ładowanie], zyskuje 2 [Wzrost Mocy Starc
 
 ##### Umiejętność: Transfuzja Twardej Krwi
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          4 |         +4 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Uderzenie |          4 |         +4 |      2 |    1 |
 
 ##### Umiejętność: Doładowanie z konwersji bioenergii
 
@@ -1306,11 +1306,11 @@ Na początku tury: przy 5+ Licznikach [Ładowanie], zyskuje 2 [Wzrost Mocy Starc
 Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
 - **Pragnienie krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Upływ prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
-(1 raz na Umiejętność. nie uruchamia się, jeżeli jednostka nie ma [Ładowanie])
+- **Upływ prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładunek], atakujący zabiera 1 Licznik [Ładunek] tej jednostki.
+(1 raz na Umiejętność. nie uruchamia się, jeżeli jednostka nie ma [Ładunek])
 - **Nieustępliwość** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
-- **Proteza model L37** — Na początku tury: jeżeli Licznik [Ładowanie] jest niższy niż 5, nakłada 1 [Spadek Mocy Ataku]
-Na początku tury: przy 5+ Licznikach [Ładowanie], zyskuje 2 [Wzrost Mocy Starcia]
+- **Proteza model L37** — Na początku tury: jeżeli Licznik [Ładunek] jest niższy niż 5, nakłada 1 [Spadek Mocy Ataku]
+Na początku tury: przy 5+ Licznikach [Ładunek], zyskuje 2 [Wzrost Mocy Starcia]
 - **Młody krewniak** — otrzymuje o 30% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 25% zadanych obrażeń
 
@@ -1331,33 +1331,33 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 25% zadanych ob
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                             |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                   |
-| HP                | 73 (+2,52 za poziom)                                                                                                |
-| Szybkość          | 2–4                                                                                                                 |
-| Progi przełamania | 60% / 10% / 0%                                                                                                      |
-| Odporności        | Kłucie ×0,75; Obuch ×1,5; Żądza ×0,75 (Odporna); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                    |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                          |
+| HP                | 73 (+2,52 za poziom)                                                                                                       |
+| Szybkość          | 2–4                                                                                                                        |
+| Progi przełamania | 60% / 10% / 0%                                                                                                             |
+| Odporności        | Przebicie ×0,75; Uderzenie ×1,5; Żądza ×0,75 (Odporna); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
 ##### Umiejętność: Zamach włócznią
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          5 |         +5 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Przebicie |          5 |         +5 |      1 |    1 |
 
 ##### Umiejętność: Rozdrapanie rany
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Kłucie |          5 |         +4 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Przebicie |          5 |         +4 |      2 |    1 |
 
 ##### Umiejętność: Broń Twardej Krwi
 
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Kłucie |          5 |         +4 |      2 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Przebicie |          5 |         +4 |      2 |    1 |
 
 ##### Umiejętność: Garda
 
@@ -1373,8 +1373,8 @@ Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepn
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
 - **Brutalne wysysanie krwi** — otrzymuje o 20% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Upływ prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
-(1 raz na Umiejętność. nie uruchamia się, jeżeli jednostka nie ma [Ładowanie])
+- **Upływ prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładunek], atakujący zabiera 1 Licznik [Ładunek] tej jednostki.
+(1 raz na Umiejętność. nie uruchamia się, jeżeli jednostka nie ma [Ładunek])
 - **Nieustępliwość** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
 - **Pęknięty bukłak krwi** — początek walki: przystępuje do walki tylko z połową Maks. HP
 
@@ -1395,33 +1395,33 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych ob
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                               |
-| ----------------- | ----------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                     |
-| HP                | 52 (+1,79 za poziom)                                                                                  |
-| Szybkość          | 1–3                                                                                                   |
-| Progi przełamania | 60% / 20% / 0%                                                                                        |
-| Odporności        | Obuch ×1,5; Żądza ×0,75 (Odporna); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                   |
+| ----------------- | --------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                         |
+| HP                | 52 (+1,79 za poziom)                                                                                      |
+| Szybkość          | 1–3                                                                                                       |
+| Progi przełamania | 60% / 20% / 0%                                                                                            |
+| Odporności        | Uderzenie ×1,5; Żądza ×0,75 (Odporna); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
 ##### Umiejętność: Stwardniałe ramię
 
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Kłucie |          2 |         +5 |      1 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Przebicie |          2 |         +5 |      1 |    1 |
 
 ##### Umiejętność: Wzmocnione pchnięcie Twardej Krwi
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          3 |         +4 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Przebicie |          3 |         +4 |      2 |    1 |
 
 ##### Umiejętność: Zbieranie krwi
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          3 |         +3 |      3 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Gniew  | Przebicie |          3 |         +3 |      3 |    1 |
 
 ##### Umiejętność: Kontra
 
@@ -1456,13 +1456,13 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych ob
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                  |
-| ----------------- | -------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                        |
-| HP                | 83 (+2,86 za poziom)                                                                                     |
-| Szybkość          | 1–3                                                                                                      |
-| Progi przełamania | 60% / 10% / 0%                                                                                           |
-| Odporności        | Kłucie ×0,75; Obuch ×1,5; Żądza ×0,7; Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                         |
+| ----------------- | --------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                               |
+| HP                | 83 (+2,86 za poziom)                                                                                            |
+| Szybkość          | 1–3                                                                                                             |
+| Progi przełamania | 60% / 10% / 0%                                                                                                  |
+| Odporności        | Przebicie ×0,75; Uderzenie ×1,5; Żądza ×0,7; Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -1498,8 +1498,8 @@ Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepn
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
 - **Brutalne wysysanie krwi** — otrzymuje o 20% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Upływ prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
-(1 raz na Umiejętność. nie uruchamia się, jeżeli jednostka nie ma [Ładowanie])
+- **Upływ prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładunek], atakujący zabiera 1 Licznik [Ładunek] tej jednostki.
+(1 raz na Umiejętność. nie uruchamia się, jeżeli jednostka nie ma [Ładunek])
 - **Nieustępliwość** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
 
 #### Zażarty agent porządkowy-Bukłak Krwi
@@ -1519,21 +1519,21 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych ob
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                  |
-| ----------------- | -------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                        |
-| HP                | 71 (+2,45 za poziom)                                                                                     |
-| Szybkość          | 1–3                                                                                                      |
-| Progi przełamania | 60% / 10% / 0%                                                                                           |
-| Odporności        | Kłucie ×0,75; Obuch ×1,5; Żądza ×0,7; Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                         |
+| ----------------- | --------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                               |
+| HP                | 71 (+2,45 za poziom)                                                                                            |
+| Szybkość          | 1–3                                                                                                             |
+| Progi przełamania | 60% / 10% / 0%                                                                                                  |
+| Odporności        | Przebicie ×0,75; Uderzenie ×1,5; Żądza ×0,7; Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
 ##### Umiejętność: Pchnięcie
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          5 |         +5 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Przebicie |          5 |         +5 |      1 |    1 |
 
 ##### Umiejętność: Rozcięcie
 
@@ -1561,8 +1561,8 @@ Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepn
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
 - **Brutalne wysysanie krwi** — otrzymuje o 20% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Upływ prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
-(1 raz na Umiejętność. nie uruchamia się, jeżeli jednostka nie ma [Ładowanie])
+- **Upływ prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładunek], atakujący zabiera 1 Licznik [Ładunek] tej jednostki.
+(1 raz na Umiejętność. nie uruchamia się, jeżeli jednostka nie ma [Ładunek])
 - **Nieustępliwość** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
 
 #### Wygłodniały agent porządkowy-Bukłak Krwi
@@ -1582,33 +1582,33 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych ob
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                  |
-| ----------------- | -------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                        |
-| HP                | 77 (+2,66 za poziom)                                                                                     |
-| Szybkość          | 1–3                                                                                                      |
-| Progi przełamania | 60% / 10% / 0%                                                                                           |
-| Odporności        | Kłucie ×0,75; Obuch ×1,5; Żądza ×0,7; Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                         |
+| ----------------- | --------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                               |
+| HP                | 77 (+2,66 za poziom)                                                                                            |
+| Szybkość          | 1–3                                                                                                             |
+| Progi przełamania | 60% / 10% / 0%                                                                                                  |
+| Odporności        | Przebicie ×0,75; Uderzenie ×1,5; Żądza ×0,7; Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
 ##### Umiejętność: Zamach włócznią
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          5 |         +5 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Przebicie |          5 |         +5 |      1 |    1 |
 
 ##### Umiejętność: Rozdrapanie rany
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Kłucie |          5 |         +4 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Przebicie |          5 |         +4 |      2 |    1 |
 
 ##### Umiejętność: Broń Twardej Krwi
 
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Kłucie |          5 |         +4 |      2 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Przebicie |          5 |         +4 |      2 |    1 |
 
 ##### Umiejętność: Garda
 
@@ -1624,24 +1624,24 @@ Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepn
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
 - **Brutalne wysysanie krwi** — otrzymuje o 20% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Upływ prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
-(1 raz na Umiejętność. nie uruchamia się, jeżeli jednostka nie ma [Ładowanie])
+- **Upływ prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładunek], atakujący zabiera 1 Licznik [Ładunek] tej jednostki.
+(1 raz na Umiejętność. nie uruchamia się, jeżeli jednostka nie ma [Ładunek])
 - **Nieustępliwość** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
 
 #### Łaknący pasażer-Bukłak Krwi
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr          | Wartość                                                                                               |
-| ----------------- | ----------------------------------------------------------------------------------------------------- |
-| Poziom            | 3                                                                                                     |
-| HP                | 62 (+2,14 za poziom)                                                                                  |
-| Szybkość          | 1–3                                                                                                   |
-| Sloty akcji       | start: 1/2/2/3 · maks. 3                                                                              |
-| Progi przełamania | 60% / 20% / 0%                                                                                        |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                        |
-| Typ paniki        | Wzburzenie                                                                                            |
-| Odporności        | Obuch ×1,5; Żądza ×0,75 (Odporna); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                   |
+| ----------------- | --------------------------------------------------------------------------------------------------------- |
+| Poziom            | 3                                                                                                         |
+| HP                | 62 (+2,14 za poziom)                                                                                      |
+| Szybkość          | 1–3                                                                                                       |
+| Sloty akcji       | start: 1/2/2/3 · maks. 3                                                                                  |
+| Progi przełamania | 60% / 20% / 0%                                                                                            |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                            |
+| Typ paniki        | Wzburzenie                                                                                                |
+| Odporności        | Uderzenie ×1,5; Żądza ×0,75 (Odporna); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
 **Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
@@ -1650,21 +1650,21 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych ob
 
 ##### Umiejętność: Stwardniałe ramię
 
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Kłucie |          2 |         +5 |      1 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Przebicie |          2 |         +5 |      1 |    1 |
 
 ##### Umiejętność: Wzmocnione pchnięcie Twardej Krwi
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          3 |         +4 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Przebicie |          3 |         +4 |      2 |    1 |
 
 ##### Umiejętność: Zbieranie krwi
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          3 |         +3 |      3 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Gniew  | Przebicie |          3 |         +3 |      3 |    1 |
 
 ##### Umiejętność: Kontra
 
@@ -1685,16 +1685,16 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych ob
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr          | Wartość                                                                                               |
-| ----------------- | ----------------------------------------------------------------------------------------------------- |
-| Poziom            | 3                                                                                                     |
-| HP                | 62 (+2,14 za poziom)                                                                                  |
-| Szybkość          | 3–5                                                                                                   |
-| Sloty akcji       | start: 1/2/2/3 · maks. 3                                                                              |
-| Progi przełamania | 60% / 20% / 0%                                                                                        |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                        |
-| Typ paniki        | Wzburzenie                                                                                            |
-| Odporności        | Obuch ×1,5; Żądza ×0,75 (Odporna); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                   |
+| ----------------- | --------------------------------------------------------------------------------------------------------- |
+| Poziom            | 3                                                                                                         |
+| HP                | 62 (+2,14 za poziom)                                                                                      |
+| Szybkość          | 3–5                                                                                                       |
+| Sloty akcji       | start: 1/2/2/3 · maks. 3                                                                                  |
+| Progi przełamania | 60% / 20% / 0%                                                                                            |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                            |
+| Typ paniki        | Wzburzenie                                                                                                |
+| Odporności        | Uderzenie ×1,5; Żądza ×0,75 (Odporna); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
 **Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
@@ -1738,16 +1738,16 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych ob
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr          | Wartość                                                                                               |
-| ----------------- | ----------------------------------------------------------------------------------------------------- |
-| Poziom            | 3                                                                                                     |
-| HP                | 90 (+3,1 za poziom)                                                                                   |
-| Szybkość          | 1–3                                                                                                   |
-| Sloty akcji       | start: 1/2/2/3 · maks. 3                                                                              |
-| Progi przełamania | 60% / 20% / 0%                                                                                        |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                        |
-| Typ paniki        | Wzburzenie                                                                                            |
-| Odporności        | Obuch ×1,5; Żądza ×0,75 (Odporna); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                   |
+| ----------------- | --------------------------------------------------------------------------------------------------------- |
+| Poziom            | 3                                                                                                         |
+| HP                | 90 (+3,1 za poziom)                                                                                       |
+| Szybkość          | 1–3                                                                                                       |
+| Sloty akcji       | start: 1/2/2/3 · maks. 3                                                                                  |
+| Progi przełamania | 60% / 20% / 0%                                                                                            |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                            |
+| Typ paniki        | Wzburzenie                                                                                                |
+| Odporności        | Uderzenie ×1,5; Żądza ×0,75 (Odporna); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
 **Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
@@ -1756,21 +1756,21 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych ob
 
 ##### Umiejętność: Stwardniałe ramię
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Obuch |          2 |         +5 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Gniew  | Uderzenie |          2 |         +5 |      1 |    1 |
 
 ##### Umiejętność: Wzmocnione uderzenie Twardej Krwi
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          3 |         +8 |      1 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Uderzenie |          3 |         +8 |      1 |    1 |
 
 ##### Umiejętność: Zbieranie krwi
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          3 |         +3 |      3 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Uderzenie |          3 |         +3 |      3 |    1 |
 
 ##### Umiejętność: Kontra
 
@@ -1791,15 +1791,15 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych ob
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr          | Wartość                                                                                                             |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | 3                                                                                                                   |
-| HP                | 83 (+2,86 za poziom)                                                                                                |
-| Szybkość          | 2–4                                                                                                                 |
-| Sloty akcji       | start: 1/2/3 · maks. 3                                                                                              |
-| Progi przełamania | 60% / 10% / 0%                                                                                                      |
-| Typ paniki        | Wzburzenie                                                                                                          |
-| Odporności        | Kłucie ×0,75; Obuch ×1,5; Żądza ×0,75 (Odporna); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                    |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | 3                                                                                                                          |
+| HP                | 83 (+2,86 za poziom)                                                                                                       |
+| Szybkość          | 2–4                                                                                                                        |
+| Sloty akcji       | start: 1/2/3 · maks. 3                                                                                                     |
+| Progi przełamania | 60% / 10% / 0%                                                                                                             |
+| Typ paniki        | Wzburzenie                                                                                                                 |
+| Odporności        | Przebicie ×0,75; Uderzenie ×1,5; Żądza ×0,75 (Odporna); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Główne Ciało
 
@@ -1835,31 +1835,31 @@ Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepn
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
 - **Brutalne wysysanie krwi** — otrzymuje o 20% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Upływ prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
-(1 raz na Umiejętność. nie uruchamia się, jeżeli jednostka nie ma [Ładowanie])
+- **Upływ prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładunek], atakujący zabiera 1 Licznik [Ładunek] tej jednostki.
+(1 raz na Umiejętność. nie uruchamia się, jeżeli jednostka nie ma [Ładunek])
 - **Nieustępliwość** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
 
 #### Zażarty agent porządkowy-Bukłak Krwi
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr          | Wartość                                                                                                             |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | 3                                                                                                                   |
-| HP                | 71 (+2,45 za poziom)                                                                                                |
-| Szybkość          | 2–4                                                                                                                 |
-| Sloty akcji       | start: 1/2/3 · maks. 3                                                                                              |
-| Progi przełamania | 60% / 10% / 0%                                                                                                      |
-| Typ paniki        | Wzburzenie                                                                                                          |
-| Odporności        | Kłucie ×0,75; Obuch ×1,5; Żądza ×0,75 (Odporna); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                    |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | 3                                                                                                                          |
+| HP                | 71 (+2,45 za poziom)                                                                                                       |
+| Szybkość          | 2–4                                                                                                                        |
+| Sloty akcji       | start: 1/2/3 · maks. 3                                                                                                     |
+| Progi przełamania | 60% / 10% / 0%                                                                                                             |
+| Typ paniki        | Wzburzenie                                                                                                                 |
+| Odporności        | Przebicie ×0,75; Uderzenie ×1,5; Żądza ×0,75 (Odporna); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Główne Ciało
 
 ##### Umiejętność: Pchnięcie
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          5 |         +5 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Przebicie |          5 |         +5 |      1 |    1 |
 
 ##### Umiejętność: Rozcięcie
 
@@ -1887,43 +1887,43 @@ Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepn
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
 - **Brutalne wysysanie krwi** — otrzymuje o 20% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Upływ prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
-(1 raz na Umiejętność. nie uruchamia się, jeżeli jednostka nie ma [Ładowanie])
+- **Upływ prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładunek], atakujący zabiera 1 Licznik [Ładunek] tej jednostki.
+(1 raz na Umiejętność. nie uruchamia się, jeżeli jednostka nie ma [Ładunek])
 - **Nieustępliwość** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
 
 #### Wygłodniały agent porządkowy-Bukłak Krwi
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr          | Wartość                                                                                                             |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | 3                                                                                                                   |
-| HP                | 77 (+2,66 za poziom)                                                                                                |
-| Szybkość          | 2–4                                                                                                                 |
-| Sloty akcji       | start: 1/2/3 · maks. 3                                                                                              |
-| Progi przełamania | 60% / 10% / 0%                                                                                                      |
-| Typ paniki        | Wzburzenie                                                                                                          |
-| Odporności        | Kłucie ×0,75; Obuch ×1,5; Żądza ×0,75 (Odporna); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                    |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | 3                                                                                                                          |
+| HP                | 77 (+2,66 za poziom)                                                                                                       |
+| Szybkość          | 2–4                                                                                                                        |
+| Sloty akcji       | start: 1/2/3 · maks. 3                                                                                                     |
+| Progi przełamania | 60% / 10% / 0%                                                                                                             |
+| Typ paniki        | Wzburzenie                                                                                                                 |
+| Odporności        | Przebicie ×0,75; Uderzenie ×1,5; Żądza ×0,75 (Odporna); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Główne Ciało
 
 ##### Umiejętność: Zamach włócznią
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          5 |         +5 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Przebicie |          5 |         +5 |      1 |    1 |
 
 ##### Umiejętność: Rozdrapanie rany
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Kłucie |          5 |         +4 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Przebicie |          5 |         +4 |      2 |    1 |
 
 ##### Umiejętność: Broń Twardej Krwi
 
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Kłucie |          5 |         +4 |      2 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Przebicie |          5 |         +4 |      2 |    1 |
 
 ##### Umiejętność: Garda
 
@@ -1939,37 +1939,37 @@ Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepn
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
 - **Brutalne wysysanie krwi** — otrzymuje o 20% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Upływ prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
-(1 raz na Umiejętność. nie uruchamia się, jeżeli jednostka nie ma [Ładowanie])
+- **Upływ prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładunek], atakujący zabiera 1 Licznik [Ładunek] tej jednostki.
+(1 raz na Umiejętność. nie uruchamia się, jeżeli jednostka nie ma [Ładunek])
 - **Nieustępliwość** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
 
 #### Fikser z protezą-Bukłak Krwi
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr          | Wartość                                                                                                                                  |
-| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | 3                                                                                                                                        |
-| HP                | 85 (+2,93 za poziom)                                                                                                                     |
-| Szybkość          | 3–4                                                                                                                                      |
-| Sloty akcji       | start: 1/2/3 · maks. 3                                                                                                                   |
-| Progi przełamania | 60% / 0%                                                                                                                                 |
-| Typ paniki        | Wzburzenie                                                                                                                               |
-| Odporności        | Cięcie ×0,75; Obuch ×1,2; Żądza ×0,75 (Odporna); Przygnębienie ×1,25; Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                      |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | 3                                                                                                                                            |
+| HP                | 85 (+2,93 za poziom)                                                                                                                         |
+| Szybkość          | 3–4                                                                                                                                          |
+| Sloty akcji       | start: 1/2/3 · maks. 3                                                                                                                       |
+| Progi przełamania | 60% / 0%                                                                                                                                     |
+| Typ paniki        | Wzburzenie                                                                                                                                   |
+| Odporności        | Cięcie ×0,75; Uderzenie ×1,2; Żądza ×0,75 (Odporna); Przygnębienie ×1,25; Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Główne Ciało
 
 ##### Umiejętność: Aktywacja protezy
 
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Kłucie |          3 |         +7 |      1 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Przebicie |          3 |         +7 |      1 |    1 |
 
 ##### Umiejętność: Znacznik harpuna
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          5 |         +4 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Przebicie |          5 |         +4 |      2 |    1 |
 
 ##### Umiejętność: Harpun Twardej Krwi
 
@@ -1989,28 +1989,28 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych ob
 Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
 - **Pragnienie krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Upływ prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
-(1 raz na Umiejętność. nie uruchamia się, jeżeli jednostka nie ma [Ładowanie])
+- **Upływ prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładunek], atakujący zabiera 1 Licznik [Ładunek] tej jednostki.
+(1 raz na Umiejętność. nie uruchamia się, jeżeli jednostka nie ma [Ładunek])
 - **Nieustępliwość** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
 - **Krew do mózgu** — otrzymuje o 30% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Proteza model L37** — Na początku tury: jeżeli Licznik [Ładowanie] jest niższy niż 5, nakłada 1 [Spadek Mocy Ataku]
-Na początku tury: przy 5+ Licznikach [Ładowanie], zyskuje 2 [Wzrost Mocy Starcia]
+- **Proteza model L37** — Na początku tury: jeżeli Licznik [Ładunek] jest niższy niż 5, nakłada 1 [Spadek Mocy Ataku]
+Na początku tury: przy 5+ Licznikach [Ładunek], zyskuje 2 [Wzrost Mocy Starcia]
 
 #### Sasha
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr          | Wartość                                                                                                                                              |
-| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | 3                                                                                                                                                    |
-| HP                | 198 (+6,83 za poziom)                                                                                                                                |
-| Szybkość          | 1–5                                                                                                                                                  |
-| Sloty akcji       | start: 1/2/3 · maks. 3                                                                                                                               |
-| Progi przełamania | 50% / 0%                                                                                                                                             |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                       |
-| Typ paniki        | Wzburzenie                                                                                                                                           |
-| Odporności        | Obuch ×1,2; Żądza ×0,5 (Nieskut.); Lenistwo ×0,75 (Odporna); Przygnębienie ×1,25; Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                  |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | 3                                                                                                                                                        |
+| HP                | 198 (+6,83 za poziom)                                                                                                                                    |
+| Szybkość          | 1–5                                                                                                                                                      |
+| Sloty akcji       | start: 1/2/3 · maks. 3                                                                                                                                   |
+| Progi przełamania | 50% / 0%                                                                                                                                                 |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                           |
+| Typ paniki        | Wzburzenie                                                                                                                                               |
+| Odporności        | Uderzenie ×1,2; Żądza ×0,5 (Nieskut.); Lenistwo ×0,75 (Odporna); Przygnębienie ×1,25; Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
 **Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
@@ -2019,15 +2019,15 @@ Na początku tury: przy 5+ Licznikach [Ładowanie], zyskuje 2 [Wzrost Mocy Starc
 
 ##### Umiejętność: Aktywacja protezy
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Obuch |          4 |         +6 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Gniew  | Uderzenie |          4 |         +6 |      1 |    1 |
 
 ##### Umiejętność: Cofnięcie krwi Twardej Krwi
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          4 |         +3 |      3 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Uderzenie |          4 |         +3 |      3 |    1 |
 
 ##### Umiejętność: Ładowanie z konwersji bioenergii
 
@@ -2043,9 +2043,9 @@ Na początku tury: przy 5+ Licznikach [Ładowanie], zyskuje 2 [Wzrost Mocy Starc
 
 ##### Umiejętność: Transfuzja Twardej Krwi
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          4 |         +4 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Uderzenie |          4 |         +4 |      2 |    1 |
 
 ##### Umiejętność: Doładowanie z konwersji bioenergii
 
@@ -2060,11 +2060,11 @@ Na początku tury: przy 5+ Licznikach [Ładowanie], zyskuje 2 [Wzrost Mocy Starc
 Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
 - **Pragnienie krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Upływ prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
-(1 raz na Umiejętność. nie uruchamia się, jeżeli jednostka nie ma [Ładowanie])
+- **Upływ prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładunek], atakujący zabiera 1 Licznik [Ładunek] tej jednostki.
+(1 raz na Umiejętność. nie uruchamia się, jeżeli jednostka nie ma [Ładunek])
 - **Nieustępliwość** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
-- **Proteza model L37** — Na początku tury: jeżeli Licznik [Ładowanie] jest niższy niż 5, nakłada 1 [Spadek Mocy Ataku]
-Na początku tury: przy 5+ Licznikach [Ładowanie], zyskuje 2 [Wzrost Mocy Starcia]
+- **Proteza model L37** — Na początku tury: jeżeli Licznik [Ładunek] jest niższy niż 5, nakłada 1 [Spadek Mocy Ataku]
+Na początku tury: przy 5+ Licznikach [Ładunek], zyskuje 2 [Wzrost Mocy Starcia]
 - **Młody krewniak** — otrzymuje o 30% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 25% zadanych obrażeń
 
@@ -2072,16 +2072,16 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 25% zadanych ob
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr          | Wartość                                                                                                                                              |
-| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | 3                                                                                                                                                    |
-| HP                | 198 (+6,83 za poziom)                                                                                                                                |
-| Szybkość          | 1–5                                                                                                                                                  |
-| Sloty akcji       | start: 1/2/3 · maks. 3                                                                                                                               |
-| Progi przełamania | 50% / 0%                                                                                                                                             |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                       |
-| Typ paniki        | Wzburzenie                                                                                                                                           |
-| Odporności        | Obuch ×1,2; Żądza ×0,5 (Nieskut.); Lenistwo ×0,75 (Odporna); Przygnębienie ×1,25; Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                  |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | 3                                                                                                                                                        |
+| HP                | 198 (+6,83 za poziom)                                                                                                                                    |
+| Szybkość          | 1–5                                                                                                                                                      |
+| Sloty akcji       | start: 1/2/3 · maks. 3                                                                                                                                   |
+| Progi przełamania | 50% / 0%                                                                                                                                                 |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                           |
+| Typ paniki        | Wzburzenie                                                                                                                                               |
+| Odporności        | Uderzenie ×1,2; Żądza ×0,5 (Nieskut.); Lenistwo ×0,75 (Odporna); Przygnębienie ×1,25; Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
 **Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
@@ -2090,15 +2090,15 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 25% zadanych ob
 
 ##### Umiejętność: Aktywacja protezy
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Obuch |          4 |         +6 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Gniew  | Uderzenie |          4 |         +6 |      1 |    1 |
 
 ##### Umiejętność: Cofnięcie krwi Twardej Krwi
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          4 |         +3 |      3 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Uderzenie |          4 |         +3 |      3 |    1 |
 
 ##### Umiejętność: Ładowanie z konwersji bioenergii
 
@@ -2114,9 +2114,9 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 25% zadanych ob
 
 ##### Umiejętność: Transfuzja Twardej Krwi
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          4 |         +4 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Uderzenie |          4 |         +4 |      2 |    1 |
 
 ##### Umiejętność: Doładowanie z konwersji bioenergii
 
@@ -2131,11 +2131,11 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 25% zadanych ob
 Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
 - **Pragnienie krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Upływ prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
-(1 raz na Umiejętność. nie uruchamia się, jeżeli jednostka nie ma [Ładowanie])
+- **Upływ prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładunek], atakujący zabiera 1 Licznik [Ładunek] tej jednostki.
+(1 raz na Umiejętność. nie uruchamia się, jeżeli jednostka nie ma [Ładunek])
 - **Nieustępliwość** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
-- **Proteza model L37** — Na początku tury: jeżeli Licznik [Ładowanie] jest niższy niż 5, nakłada 1 [Spadek Mocy Ataku]
-Na początku tury: przy 5+ Licznikach [Ładowanie], zyskuje 2 [Wzrost Mocy Starcia]
+- **Proteza model L37** — Na początku tury: jeżeli Licznik [Ładunek] jest niższy niż 5, nakłada 1 [Spadek Mocy Ataku]
+Na początku tury: przy 5+ Licznikach [Ładunek], zyskuje 2 [Wzrost Mocy Starcia]
 - **Młody krewniak** — otrzymuje o 30% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 25% zadanych obrażeń
 
@@ -2218,27 +2218,27 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 25% zadanych ob
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                              |
-| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                    |
-| HP                | 212 (+15,6 za poziom)                                                                                                                                |
-| Szybkość          | 2–6                                                                                                                                                  |
-| Progi przełamania | 40% / 20%                                                                                                                                            |
-| Odporności        | Obuch ×1,2; Żądza ×0,5 (Nieskut.); Lenistwo ×0,75 (Odporna); Przygnębienie ×1,25; Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                  |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                        |
+| HP                | 212 (+15,6 za poziom)                                                                                                                                    |
+| Szybkość          | 2–6                                                                                                                                                      |
+| Progi przełamania | 40% / 20%                                                                                                                                                |
+| Odporności        | Uderzenie ×1,2; Żądza ×0,5 (Nieskut.); Lenistwo ×0,75 (Odporna); Przygnębienie ×1,25; Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
 ##### Umiejętność: Aktywacja protezy
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Obuch |          4 |         +6 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Gniew  | Uderzenie |          4 |         +6 |      1 |    1 |
 
 ##### Umiejętność: Cofnięcie krwi Twardej Krwi
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          4 |         +3 |      3 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Uderzenie |          4 |         +3 |      3 |    1 |
 
 ##### Umiejętność: Ładowanie z konwersji bioenergii
 
@@ -2254,9 +2254,9 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 25% zadanych ob
 
 ##### Umiejętność: Transfuzja Twardej Krwi
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          4 |         +4 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Uderzenie |          4 |         +4 |      2 |    1 |
 
 ##### Umiejętność: Doładowanie z konwersji bioenergii
 
@@ -2271,15 +2271,15 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 25% zadanych ob
 Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
 - **Pragnienie krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Upływ prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
-(1 raz na Umiejętność. nie uruchamia się, jeżeli jednostka nie ma [Ładowanie])
+- **Upływ prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładunek], atakujący zabiera 1 Licznik [Ładunek] tej jednostki.
+(1 raz na Umiejętność. nie uruchamia się, jeżeli jednostka nie ma [Ładunek])
 - **Nieustępliwość** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
 - **Proteza model L37** — przy wejściu, przywraca 20 SP
-Na początku tury: przywraca 1 SP za każdy Licznik [Ładowanie] (maks. 15)
-Na początku tury: jeżeli Licznik [Ładowanie] jest niższy niż 5, nakłada 1 [Spadek Mocy Ataku]
-Na początku tury: przy 5+ Licznikach [Ładowanie], zyskuje 2 [Wzrost Mocy Starcia]
-Na początku tury: przy 10+ Licznikach [Ładowanie], zyskuje 1 [Wzmocnienie Monet Plus]
-Na początku tury: przy 15+ Licznikach [Ładowanie], Podstawowe Umiejętności ataku zadają dodatkowo +([Ładowanie] jednostki x 2)% obrażeń
+Na początku tury: przywraca 1 SP za każdy Licznik [Ładunek] (maks. 15)
+Na początku tury: jeżeli Licznik [Ładunek] jest niższy niż 5, nakłada 1 [Spadek Mocy Ataku]
+Na początku tury: przy 5+ Licznikach [Ładunek], zyskuje 2 [Wzrost Mocy Starcia]
+Na początku tury: przy 10+ Licznikach [Ładunek], zyskuje 1 [Wzmocnienie Monet Plus]
+Na początku tury: przy 15+ Licznikach [Ładunek], Podstawowe Umiejętności ataku zadają dodatkowo +([Ładunek] jednostki x 2)% obrażeń
 - **Młody krewniak** — otrzymuje o 30% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 25% zadanych obrażeń
 - **Koszmar La Manchalandu** — jeżeli wrogowie obejmują Bloodfiends z La Manchalandy, zyskuje następujące efekty:
@@ -2308,13 +2308,13 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 25% zadanych ob
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                              |
-| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                    |
-| HP                | 446 (+30,77 za poziom)                                                                                                                               |
-| Szybkość          | 2–4                                                                                                                                                  |
-| Progi przełamania | 33% / -20%                                                                                                                                           |
-| Odporności        | Obuch ×1,2; Żądza ×0,5 (Nieskut.); Lenistwo ×0,75 (Odporna); Przygnębienie ×1,25; Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                  |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                        |
+| HP                | 446 (+30,77 za poziom)                                                                                                                                   |
+| Szybkość          | 2–4                                                                                                                                                      |
+| Progi przełamania | 33% / -20%                                                                                                                                               |
+| Odporności        | Uderzenie ×1,2; Żądza ×0,5 (Nieskut.); Lenistwo ×0,75 (Odporna); Przygnębienie ×1,25; Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -2344,9 +2344,9 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 25% zadanych ob
 
 ##### Umiejętność: Krew… krew… krew…!
 
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Kłucie |          8 |         +4 |      2 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Przebicie |          8 |         +4 |      2 |    1 |
 
 ##### Umiejętność: Zostawcie mnie…!
 
@@ -2368,12 +2368,12 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 25% zadanych ob
 
 **Pasywki:**
 
-- **Zatrzymana krew** — Na koniec tury, w zależności od Licznika [Zmagazynowana Krew] jednostki:
+- **Zatrzymana krew** — Na koniec tury, w zależności od Licznika [Zatrzymana krew] jednostki:
 - nakłada na jednostkę +2 [Krwawienie] i +1 Licznika [Krwawienie] za każdy Licznik
 - przy 5 lub mniej Liczników: w następnej turze zyskuje 1 [Spętanie], 1 [Wrażliwość], 1 [Spadek Poziomu Ataku] i traci 5 SP za każde (6 - Liczników) (ten efekt nie może obniżyć SP jednostki poniżej -20)
 - przy więcej niż 5 Liczników: w następnej turze zyskuje 1 [Wzrost Poziomu Ataku], 1 [Wzrost Poziomu Obrony] i przywraca 8 SP za każde (Liczników - 5) (ten efekt nie może podnieść SP jednostki powyżej 30)
-- **Nie wolno stracić krwi** — zmienia wzorzec, gdy [Zmagazynowana Krew] po raz pierwszy spadnie do 0
-ustawia Szybkość jednostki na 10 przy użyciu Umiejętności „Jestem... Księciem... tej Parady...!”
+- **Nie wolno stracić krwi** — zmienia wzorzec, gdy [Zatrzymana krew] po raz pierwszy spadnie do 0
+ustawia Szybkość jednostki na 10 przy użyciu Umiejętności „Jestem… księciem… tej parady…!”
 - **Szał księcia** — gdy HP jednostki spadnie do 30%, zyskuje [Krwawa Żądza]
 - **Glewia Twardej Krwi** — cel: jednostka z najwyższą sumą Siły [Krwawienie] i Licznika
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 2% Maks. HP

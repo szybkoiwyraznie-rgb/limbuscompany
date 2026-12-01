@@ -19,7 +19,7 @@
       "origin": "ai"
     },
     "dataList[id=FavorBuff5001AllyTwo].desc": {
-      "pl": "- Ataki <color=#f8c200>Obżarstwa</color> lub z <color=#f8c200>Rozdarciem</color>: +25% obrażeń (E.G.O +100%)\n- Tożsamości <color=#f8c200>Korporacji H</color>: +15% zadawanych, -30% otrzymywanych\n- Na początku walki przy <color=#f8c200>Rezonansie Absolutnym</color> 4 razy zyskuj <color=#f8c200>1 Zasób E.G.O rzadkiego Grzechu</color>",
+      "pl": "- Ataki <color=#f8c200>Obżarstwa</color> lub z <color=#f8c200>Rozerwaniem</color>: +25% obrażeń (E.G.O +100%)\n- Tożsamości <color=#f8c200>H Corp.</color>: +15% zadawanych, -30% otrzymywanych\n- Na początku walki przy <color=#f8c200>Rezonansie Absolutnym</color> 4 razy zyskuj <color=#f8c200>1 Zasób E.G.O rzadkiego Grzechu</color>",
       "kr_sha256": "b5cad8ea6a84c265e47c852011d76c25180666de244fa153621dbed093d550da",
       "en_sha256": "c13c5ba3e2954c7c176662a831ff44a9c941fbabf04227f9ec1e42771d33b136",
       "origin": "ai"
@@ -133,7 +133,7 @@
       "origin": "ai"
     },
     "dataList[id=FavorBuff5001SecondPhaseForUI].desc": {
-      "pl": "- Umiejętności ataku Tożsamości, które <color=#f8c200>nakładają Rozdarcie</color> albo należą do Grzechu <color=#f8c200>Obżarstwa</color>, zadają obrażenia +25% (w przypadku Umiejętności E.G.O zamiast tego obrażenia +100%)\n- Tożsamości <color=#f8c200>Korporacji H</color> zadają wrogom obrażenia +15%, a otrzymują -30%\n- Jeżeli na początku walki wywołano <color=#f8c200>Rezonans Absolutny</color>, 4 razy zyskuj <color=#f8c200>1 Zasób E.G.O najmniej posiadanego Grzechu</color>\n- Gdy Ricardo jest w stanie <color=#f8c200>Przełamania</color>, a atakujący jest szybszy, jego <color=#f8c200>otrzymywane obrażenia rosną</color> o (różnica Szybkości x 2)% (maks. 20%)",
+      "pl": "- Umiejętności ataku Tożsamości, które <color=#f8c200>nakładają Rozerwanie</color> albo należą do Grzechu <color=#f8c200>Obżarstwa</color>, zadają obrażenia +25% (w przypadku Umiejętności E.G.O zamiast tego obrażenia +100%)\n- Tożsamości <color=#f8c200>H Corp.</color> zadają wrogom obrażenia +15%, a otrzymują -30%\n- Jeżeli na początku walki wywołano <color=#f8c200>Rezonans Absolutny</color>, 4 razy zyskuj <color=#f8c200>1 Zasób E.G.O najmniej posiadanego Grzechu</color>\n- Gdy Ricardo jest w stanie <color=#f8c200>Przełamania</color>, a atakujący jest szybszy, jego <color=#f8c200>otrzymywane obrażenia rosną</color> o (różnica Szybkości x 2)% (maks. 20%)",
       "kr_sha256": "9e47244169b773efc33e73d613b670983b1ab7a04820c72bf96e6227a0d12de5",
       "en_sha256": "d96ad943eb758738974e5cc168b71263fca07bdb92347ad5302546347dc71895",
       "origin": "ai"
@@ -145,7 +145,7 @@
       "origin": "ai"
     },
     "dataList[id=FavorBuff5012AllyOneForUI].desc": {
-      "pl": "- Umiejętności ataku Tożsamości, które <color=#f8c200>nakładają Podpalenie lub „Specjalne Podpalenie” albo należą do Grzechu Gniewu</color>, zadają obrażenia +25% (w przypadku Umiejętności E.G.O zamiast tego obrażenia +100%)\n- Gdy Wyładowanie Wstrząsu zadaje <color=#f8c200>obrażenia Przełamania</color> Tarczy wroga, zamiast tego zadaje <color=#f8c200>obrażenia od Gniewu</color>\n· Zadając w ten sposób <color=#f8c200>obrażenia od Gniewu</color> lub gdy cel otrzymuje obrażenia od <color=#f8c200>Podpalenia i „Specjalnego Podpalenia”</color>, jego <color=#f8c200>Tarcza</color> otrzymuje obrażenia +50% (zaokrąglane w dół)\n- Przy Rezonansie zyskuj 1 Zasób E.G.O Grzechu, który go wywołał, oraz 1 losowy najmniej posiadany Zasób E.G.O (2 razy na turę)",
+      "pl": "- Umiejętności ataku Tożsamości, które <color=#f8c200>nakładają Oparzenie lub „Specjalne Oparzenie” albo należą do Grzechu Gniewu</color>, zadają obrażenia +25% (w przypadku Umiejętności E.G.O zamiast tego obrażenia +100%)\n- Gdy Wyładowanie Drżenia zadaje <color=#f8c200>obrażenia Przełamania</color> Tarczy wroga, zamiast tego zadaje <color=#f8c200>obrażenia od Gniewu</color>\n· Zadając w ten sposób <color=#f8c200>obrażenia od Gniewu</color> lub gdy cel otrzymuje obrażenia od <color=#f8c200>Oparzenia i „Specjalnego Oparzenia”</color>, jego <color=#f8c200>Tarcza</color> otrzymuje obrażenia +50% (zaokrąglane w dół)\n- Przy Rezonansie zyskuj 1 Zasób E.G.O Grzechu, który go wywołał, oraz 1 losowy najmniej posiadany Zasób E.G.O (2 razy na turę)",
       "kr_sha256": "69b9778189085edac99706bc90619e24c6544db76ac5e988bdd9afd5fcd5258f",
       "en_sha256": "e9d3c4895ddcc847c46cc591fac80f24dc188a4c8f90ee4cdd4246ac0737f36f",
       "origin": "ai"
@@ -157,7 +157,7 @@
       "origin": "ai"
     },
     "dataList[id=FavorBuff5012AllyOne].desc": {
-      "pl": "- Umiejętności ataku Tożsamości, które nakładają Podpalenie lub „Specjalne Podpalenie” albo należą do Grzechu Gniewu, zadają obrażenia +25% (w przypadku Umiejętności E.G.O zamiast tego obrażenia +100%)\n- Gdy Wyładowanie Wstrząsu zadaje obrażenia Przełamania Tarczy wroga, zamiast tego zadaje obrażenia od Gniewu\n· Zadając w ten sposób obrażenia od Gniewu, zadaje Tarczy obrażenia +50% (zaokrąglane w dół)\n- Przy Rezonansie zyskuj 1 Zasób E.G.O Grzechu, który go wywołał, oraz 1 losowy najmniej posiadany Zasób E.G.O (2 razy na turę)",
+      "pl": "- Umiejętności ataku Tożsamości, które nakładają Oparzenie lub „Specjalne Oparzenie” albo należą do Grzechu Gniewu, zadają obrażenia +25% (w przypadku Umiejętności E.G.O zamiast tego obrażenia +100%)\n- Gdy Wyładowanie Drżenia zadaje obrażenia Przełamania Tarczy wroga, zamiast tego zadaje obrażenia od Gniewu\n· Zadając w ten sposób obrażenia od Gniewu, zadaje Tarczy obrażenia +50% (zaokrąglane w dół)\n- Przy Rezonansie zyskuj 1 Zasób E.G.O Grzechu, który go wywołał, oraz 1 losowy najmniej posiadany Zasób E.G.O (2 razy na turę)",
       "kr_sha256": "049b09cd86643bc74ef79c4ebc668a6e26f652b977136f533104ff6637a1a77e",
       "en_sha256": "b9bbd19988fac83e304fdf2b024831427298ee16a37262ac75f0f114b03df551",
       "origin": "ai"
@@ -169,7 +169,7 @@
       "origin": "ai"
     },
     "dataList[id=FavorBuff5012AllyOne].summary": {
-      "pl": "Umiejętności Podpalenia i „Specjalnego Podpalenia” zadają więcej obrażeń; obniżanie Progu Przełamania zadaje obrażenia od Gniewu",
+      "pl": "Umiejętności Oparzenia i „Specjalnego Oparzenia” zadają więcej obrażeń; obniżanie Progu Przełamania zadaje obrażenia od Gniewu",
       "kr_sha256": "1eaeea894d5f9c7a2966dbe7a2dcc809c2449241fb92a6ee6b1f8a437fc7256d",
       "en_sha256": "754122a15587e1a097987e3281011da180d6f2a18fe8c303cd9c1d0a655ae90b",
       "origin": "ai"
@@ -205,7 +205,7 @@
       "origin": "ai"
     },
     "dataList[id=FavorBuff5012EnemyOne].desc": {
-      "pl": "- Tarcza otrzymuje obrażenia +50% od Podpalenia i „Specjalnego Podpalenia” (zaokrąglane w dół)",
+      "pl": "- Tarcza otrzymuje obrażenia +50% od Oparzenia i „Specjalnego Oparzenia” (zaokrąglane w dół)",
       "kr_sha256": "fe0a0681ddcc71bb2a79ddc6e8b2ed043ced4250c802fde468374816a632b3a4",
       "en_sha256": "3306310dbda9afe52a782af1a0f4152d748e3389523180e5de4c57c5de5ac23d",
       "origin": "ai"
@@ -253,7 +253,7 @@
       "origin": "ai"
     },
     "dataList[id=FavorBuffLeiheng1stPhaseForUI].desc": {
-      "pl": "- Każda Tożsamość na polu bitwy <color=#f8c200>usuwa 1 Próg Przełamania</color> i zyskuje +8 do Podstawowego Poziomu Ataku i +8 do Podstawowego Poziomu Obrony (nie kumuluje się)\n- Przy <color=#f8c200>Rezonansie</color> zyskuj 1 Zasób E.G.O Grzechu, który go wywołał, oraz 1 losowy najmniej posiadany Zasób E.G.O (2 razy na turę)\n- Umiejętności E.G.O zadają obrażenia +50%\n- Umiejętności ataku Tożsamości, które <color=#f8c200>nakładają Rozdarcie</color> albo należą do Grzechu <color=#f8c200>Obżarstwa</color>, zadają obrażenia +25% (w przypadku Umiejętności E.G.O zamiast tego obrażenia +100%)\n- Gdy Tożsamość prowadzi Starcie z wrogiem, zyskuje Moc Starcia +1 za każde 2 <color=#f8c200>Spętania</color> na głównym celu (maks. 2)",
+      "pl": "- Każda Tożsamość na polu bitwy <color=#f8c200>usuwa 1 Próg Przełamania</color> i zyskuje +8 do Podstawowego Poziomu Ataku i +8 do Podstawowego Poziomu Obrony (nie kumuluje się)\n- Przy <color=#f8c200>Rezonansie</color> zyskuj 1 Zasób E.G.O Grzechu, który go wywołał, oraz 1 losowy najmniej posiadany Zasób E.G.O (2 razy na turę)\n- Umiejętności E.G.O zadają obrażenia +50%\n- Umiejętności ataku Tożsamości, które <color=#f8c200>nakładają Rozerwanie</color> albo należą do Grzechu <color=#f8c200>Obżarstwa</color>, zadają obrażenia +25% (w przypadku Umiejętności E.G.O zamiast tego obrażenia +100%)\n- Gdy Tożsamość prowadzi Starcie z wrogiem, zyskuje Moc Starcia +1 za każde 2 <color=#f8c200>Spętania</color> na głównym celu (maks. 2)",
       "kr_sha256": "85471cb1bfd48994b32c975b044fd632c54206ecae338e6e42f658fe6ee49ebd",
       "en_sha256": "f4736e66a815c7d2bc30ac161f2d5670fd89f34df9a41efb5092f03a2b32e5fa",
       "origin": "ai"
@@ -265,7 +265,7 @@
       "origin": "ai"
     },
     "dataList[id=FavorBuffLeiheng2ndPhaseForUI].desc": {
-      "pl": "- Każda Tożsamość na polu bitwy <color=#f8c200>usuwa 1 Próg Przełamania</color> i zyskuje +15 do Podstawowego Poziomu Ataku i +15 do Podstawowego Poziomu Obrony (nie kumuluje się)\n- Przy <color=#f8c200>Rezonansie</color> zyskuj 1 Zasób E.G.O Grzechu, który go wywołał, oraz 2 losowe najmniej posiadane Zasoby E.G.O (2 razy na turę)\n- Umiejętności E.G.O zadają obrażenia +50%\n- Umiejętności ataku Tożsamości, które <color=#f8c200>nakładają Podpalenie lub „Specjalne Podpalenie”</color> albo należą do Grzechu <color=#f8c200>Gniewu</color>, zadają obrażenia +25% (w przypadku Umiejętności E.G.O zamiast tego obrażenia +100%)",
+      "pl": "- Każda Tożsamość na polu bitwy <color=#f8c200>usuwa 1 Próg Przełamania</color> i zyskuje +15 do Podstawowego Poziomu Ataku i +15 do Podstawowego Poziomu Obrony (nie kumuluje się)\n- Przy <color=#f8c200>Rezonansie</color> zyskuj 1 Zasób E.G.O Grzechu, który go wywołał, oraz 2 losowe najmniej posiadane Zasoby E.G.O (2 razy na turę)\n- Umiejętności E.G.O zadają obrażenia +50%\n- Umiejętności ataku Tożsamości, które <color=#f8c200>nakładają Oparzenie lub „Specjalne Oparzenie”</color> albo należą do Grzechu <color=#f8c200>Gniewu</color>, zadają obrażenia +25% (w przypadku Umiejętności E.G.O zamiast tego obrażenia +100%)",
       "kr_sha256": "ee8405472c2623bf6f69735c4af8168c06de7880cf922731b4d19f77b5a657ea",
       "en_sha256": "150b76f760a66b4dca35045640aa9e0adbfc4be90fddda5f74432a324708b7af",
       "origin": "ai"
@@ -325,7 +325,7 @@
       "origin": "ai"
     },
     "dataList[id=FavorBuffLeihengTwo].desc": {
-      "pl": "- Każda Tożsamość na polu bitwy <color=#f8c200>usuwa 1 Próg Przełamania</color> i zyskuje +15 do Podstawowego Poziomu Ataku i +15 do Podstawowego Poziomu Obrony (nie kumuluje się)\n- Przy <color=#f8c200>Rezonansie</color> zyskuj 1 Zasób E.G.O Grzechu, który go wywołał, oraz 2 losowe najmniej posiadane Zasoby E.G.O (2 razy na turę)\n- Umiejętności E.G.O zadają obrażenia +50%\n- Umiejętności ataku Tożsamości, które <color=#f8c200>nakładają Podpalenie lub „Specjalne Podpalenie”</color> albo należą do Grzechu <color=#f8c200>Gniewu</color>, zadają obrażenia +25% (w przypadku Umiejętności E.G.O zamiast tego obrażenia +100%)",
+      "pl": "- Każda Tożsamość na polu bitwy <color=#f8c200>usuwa 1 Próg Przełamania</color> i zyskuje +15 do Podstawowego Poziomu Ataku i +15 do Podstawowego Poziomu Obrony (nie kumuluje się)\n- Przy <color=#f8c200>Rezonansie</color> zyskuj 1 Zasób E.G.O Grzechu, który go wywołał, oraz 2 losowe najmniej posiadane Zasoby E.G.O (2 razy na turę)\n- Umiejętności E.G.O zadają obrażenia +50%\n- Umiejętności ataku Tożsamości, które <color=#f8c200>nakładają Oparzenie lub „Specjalne Oparzenie”</color> albo należą do Grzechu <color=#f8c200>Gniewu</color>, zadają obrażenia +25% (w przypadku Umiejętności E.G.O zamiast tego obrażenia +100%)",
       "kr_sha256": "ee8405472c2623bf6f69735c4af8168c06de7880cf922731b4d19f77b5a657ea",
       "en_sha256": "150b76f760a66b4dca35045640aa9e0adbfc4be90fddda5f74432a324708b7af",
       "origin": "ai"
@@ -337,7 +337,7 @@
       "origin": "ai"
     },
     "dataList[id=FavorBuffLeiheng].desc": {
-      "pl": "- Każda Tożsamość na polu bitwy <color=#f8c200>usuwa 1 Próg Przełamania</color> i zyskuje +8 do Podstawowego Poziomu Ataku i +8 do Podstawowego Poziomu Obrony (nie kumuluje się)\n- Przy <color=#f8c200>Rezonansie</color> zyskuj 1 Zasób E.G.O Grzechu, który go wywołał, oraz 1 losowy najmniej posiadany Zasób E.G.O (2 razy na turę)\n- Umiejętności E.G.O zadają obrażenia +50%\n- Umiejętności ataku Tożsamości, które <color=#f8c200>nakładają Rozdarcie</color> albo należą do Grzechu <color=#f8c200>Obżarstwa</color>, zadają obrażenia +25% (w przypadku Umiejętności E.G.O zamiast tego obrażenia +100%)\n- Gdy Tożsamość prowadzi Starcie z wrogiem, zyskuje Moc Starcia +1 za każde 2 <color=#f8c200>Spętania</color> na głównym celu (maks. 2)",
+      "pl": "- Każda Tożsamość na polu bitwy <color=#f8c200>usuwa 1 Próg Przełamania</color> i zyskuje +8 do Podstawowego Poziomu Ataku i +8 do Podstawowego Poziomu Obrony (nie kumuluje się)\n- Przy <color=#f8c200>Rezonansie</color> zyskuj 1 Zasób E.G.O Grzechu, który go wywołał, oraz 1 losowy najmniej posiadany Zasób E.G.O (2 razy na turę)\n- Umiejętności E.G.O zadają obrażenia +50%\n- Umiejętności ataku Tożsamości, które <color=#f8c200>nakładają Rozerwanie</color> albo należą do Grzechu <color=#f8c200>Obżarstwa</color>, zadają obrażenia +25% (w przypadku Umiejętności E.G.O zamiast tego obrażenia +100%)\n- Gdy Tożsamość prowadzi Starcie z wrogiem, zyskuje Moc Starcia +1 za każde 2 <color=#f8c200>Spętania</color> na głównym celu (maks. 2)",
       "kr_sha256": "85471cb1bfd48994b32c975b044fd632c54206ecae338e6e42f658fe6ee49ebd",
       "en_sha256": "f4736e66a815c7d2bc30ac161f2d5670fd89f34df9a41efb5092f03a2b32e5fa",
       "origin": "ai"
@@ -493,7 +493,7 @@
       "origin": "ai"
     },
     "dataList[id=HugeIrritationReflectrial].desc": {
-      "pl": "- Na początek tury: zyskuje 1 Wzrostu Obrażeń i 1 Wzrostu Mocy za każde 15% brakującego HP (każde maks. 5)\n- Wartość Siły Wstrząsu nadawanej Umiejętnościami wrogom +3, wartość nadawanego Licznika Wstrząsu +1\n- Jeśli Szybkość tej jednostki przewyższa Szybkość celu o 3 lub więcej, zadaje +(różnica Szybkości x 5)% obrażeń (maks. 40%)\n- Ostatnie monety umiejętności 'Podwójne cięcie - Wybuch' i 'Potrójny cios - Seria' zmieniają się w Niezniszczalne Monety",
+      "pl": "- Na początek tury: zyskuje 1 Wzrostu Obrażeń i 1 Wzrostu Mocy za każde 15% brakującego HP (każde maks. 5)\n- Wartość Siły Drżenia nadawanej Umiejętnościami wrogom +3, wartość nadawanego Licznika Drżenia +1\n- Jeśli Szybkość tej jednostki przewyższa Szybkość celu o 3 lub więcej, zadaje +(różnica Szybkości x 5)% obrażeń (maks. 40%)\n- Ostatnie monety umiejętności 'Podwójne cięcie - Wybuch' i 'Potrójny cios - Seria' zmieniają się w Niezniszczalne Monety",
       "kr_sha256": "41590d545f67ef8ea4c7e4c62f4a27e01e3e050be3408b5604ccdb522fb0fc48",
       "en_sha256": "45fec4a3a697e5a191ee0d52627f34029937f988bca58c7b57fe617145e6ed1c",
       "origin": "ai"
@@ -529,7 +529,7 @@
       "origin": "ai"
     },
     "dataList[id=RicardoJokeRaid].desc": {
-      "pl": "Na koniec tury traci 1 ładunek\nDopóki aktywny jest ten efekt, obrażenia od Umiejętności oraz obniżenie Progu Przełamania z Wyładowania Wstrząsu są podwajane",
+      "pl": "Na koniec tury traci 1 ładunek\nDopóki aktywny jest ten efekt, obrażenia od Umiejętności oraz obniżenie Progu Przełamania z Wyładowania Drżenia są podwajane",
       "kr_sha256": "79103090502b19e14d1a7226cc8887b87837d6a1b67097e793265279ecf002b3",
       "en_sha256": "cc487d975d6bac3721bbccdfb0abd0c627aee7ec52cd6254512f14e9293fcbbd",
       "origin": "ai"

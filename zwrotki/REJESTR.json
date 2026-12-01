@@ -206,6 +206,14 @@
     "zwrotki/ai/K15_spojnosc_z_tlumaczem"
    ],
    "opis": "Korekta (E-107): teksty AI zgodne z Tłumaczem (LC_PL5) — decyzja Właściciela „Tłumacz decyduje”. A: wpis AI o tym samym KR (i tym samym rodzaju pola) co wpis Tłumacza dostaje jego przekład (1216 reguł ^plik :: adres). B: dawne nazwy AI jednostek, Umiejętności, Anomalii, miejsc i efektów, które Tłumacz przetłumaczył inaczej, zastąpione w tekstach AI jego formami odmienionymi przez Morfeusz 2 (360 reguł, tylko teksty, których KR zawiera KR nazwy; nazwy nieodmienne w przypadkach zależnych — tylko w cudzysłowie). Ręcznie: Dom Pająków 아비 → Ojciec Kciuka/Wskaziciela…, 제자 → Uczeń/Uczennica Kciuka… (bez „z”; tytuły Tożsamości „Dom Pająków: Piastun z …” jak u Tłumacza), 시테러 → Morski Postrach (zamiast Sea Terror z K11), 수셰프 → Zastępca szefa kuchni, Korporyzm, Śmieciokrab, Wróżkowa Królowa, Wróżka-Długonóżka, Jednonóg, Wróżkowa przynęta. 2363 adresy w 59 plikach. Tabele paczki_ai/K15_spojnosc_z_tlumaczem.tsv (wygenerowana: tools/spojnosc_tlumacza.py) i paczki_ai/K15_spojnosc_reczne.tsv; tools/korekta_ai.py podmiany (tylko origin: ai). Wpisy zostają origin: ai."
+  },
+  {
+   "id": "K16",
+   "pochodzenie": "ai",
+   "sciezki": [
+    "zwrotki/ai/K16_terminy_tlumacza"
+   ],
+   "opis": "Korekta (E-107): terminy statusów i słów kluczowych w tekstach AI według Tłumacza (decyzja Właściciela 30.11.2026: „zmień wszystko na terminy Tłumacza”; interpunkcja bez zmian). 화상 Podpalenie → Oparzenie, 진동 Wstrząs → Drżenie, 파열 Rozdarcie → Rozerwanie, 충전 Ładowanie → Ładunek, 관통 Kłucie → Przebicie, 타격 Obuch → Uderzenie, Dar/podarunek E.G.O → E.G.O Gift (nieodmienne; „E.G.O Gift (Oparzenie)”), Korp. X / Korporacja X → X Corp., Duma → Pycha, Smutek → Przygnębienie, Pożądanie → Żądza, Ochłota → Obżarstwo (błędy AI dla grzechów) — z uzgodnieniem przymiotników (Szczególny Wstrząs → Szczególne Drżenie, Szczególne Ładowanie → Szczególny Ładunek); terminy statusów tylko w tekstach z terminem KR / tokenem statusu, bez StoryData/. Opisy wyborów wydarzeń (messageDesc) o typowym KR przepisane według wzoru Tłumacza („Po wyborze otrzymujesz E.G.O Gift (Drżenie)”, „Test z ułatwieniem (Gniew · Żądza). Sukces: …”) — 198 wpisów. 3273 adresy w 45 plikach. Tabela paczki_ai/K16_terminy_tlumacza.tsv (wygenerowana: tools/terminy_tlumacza.py), tools/korekta_ai.py podmiany (tylko origin: ai). Wpisy zostają origin: ai."
   }
  ]
 }

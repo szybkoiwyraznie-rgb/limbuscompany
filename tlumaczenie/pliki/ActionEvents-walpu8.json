@@ -13,7 +13,7 @@
       "origin": "ai"
     },
     "dataList[id=971090].options[#0].message": {
-      "pl": "Nakazujemy Grzesznikowi z Ashen Constellation's Blessing przeprowadzenie \"Insight Work\" nad Anomalią.\n<size=75%><color=#a16a3b>Wybór odblokowany z podarkiem E.G.O \"Ashen Constellation's Blessing\"</color></size>",
+      "pl": "Nakazujemy Grzesznikowi z Ashen Constellation's Blessing przeprowadzenie \"Insight Work\" nad Anomalią.\n<size=75%><color=#a16a3b>Wybór odblokowany z E.G.O Gift \"Ashen Constellation's Blessing\"</color></size>",
       "kr_sha256": "feb086d78c7a8c34146b675b43c335bd0d9456ac91ec35668dfa1b4d41a2e41d",
       "en_sha256": "484fe728dcc9af81038c7faf64d77789fc6b897fc9498c7d383c137bb1d953d2",
       "origin": "ai"
@@ -37,7 +37,7 @@
       "origin": "ai"
     },
     "dataList[id=971090].options[#1].messageDesc": {
-      "pl": "Test z Przewagą Lenistwa i Gniewu. Sukces daje podarunek E.G.O Krwawienia.",
+      "pl": "Test z ułatwieniem (Lenistwo · Gniew). Sukces: otrzymujesz E.G.O Gift (Krwawienie)",
       "kr_sha256": "ff882205f3f1f34ae11d398c22d5388ae143a2fb266f4f192f8ab7379f324d2a",
       "en_sha256": "c8c3dad688b603c50a9cd4bb3449948635d007786eb909926cfbdc5462d261b5",
       "origin": "ai"
@@ -73,13 +73,13 @@
       "origin": "ai"
     },
     "dataList[id=971091].options[#0].message": {
-      "pl": "Nakazujemy Grzesznikowi z Trauma Shield przeprowadzenie \"Insight Work\" nad Anomalią.\n<size=75%><color=#a16a3b>Wybór odblokowany z podarkiem E.G.O \"Trauma Shield\"</color></size>",
+      "pl": "Nakazujemy Grzesznikowi z Trauma Shield przeprowadzenie \"Insight Work\" nad Anomalią.\n<size=75%><color=#a16a3b>Wybór odblokowany z E.G.O Gift \"Trauma Shield\"</color></size>",
       "kr_sha256": "c3c6c5e4a442553b457dd211ddf2788117ccb8c4f1644b022b904b38951da9c2",
       "en_sha256": "f1c61546059740486cf3706a203f4b7aaa44ad81e15a2c74544f4590d818d31e",
       "origin": "ai"
     },
     "dataList[id=971091].options[#0].messageDesc": {
-      "pl": "Wybierz, by zdobyć podarunek E.G.O Tonienia",
+      "pl": "Po wyborze otrzymujesz E.G.O Gift (Zatonięcie)",
       "kr_sha256": "929c78290550e7359530ad0e84a86c462c755a4d5c8de835e97053faf68a9df2",
       "en_sha256": "7edbabfe06f0bd20c9d63cfdde433da55550bcf65861a1e5d0f77f250270e9d2",
       "origin": "ai"
@@ -97,7 +97,7 @@
       "origin": "ai"
     },
     "dataList[id=971091].options[#1].messageDesc": {
-      "pl": "Test z Przewagą Żądzy i Smutku. Sukces daje podarunek E.G.O Tonienia.",
+      "pl": "Test z ułatwieniem (Żądza · Przygnębienie). Sukces: otrzymujesz E.G.O Gift (Zatonięcie)",
       "kr_sha256": "42ff5ed4b81a6c6c0822493d256e605b169e44edfd89c273b34324316334c2fb",
       "en_sha256": "7674ecb674468f3f55474cc99af5afada3ff43bfddccd179cae184669e8cb43e",
       "origin": "ai"
@@ -133,7 +133,7 @@
       "origin": "ai"
     },
     "dataList[id=971092].options[#0].message": {
-      "pl": "Mówimy, że przybyliśmy z Górnej Warstwy, i prezentujemy nasze podarki E.G.O.\n<size=75%><color=#a16a3b>Wybór odblokowany przy posiadaniu 5+ podarków E.G.O wyłącznych dla Theme Pack z pakietów \"The Noon of Violet\" i \"Hatred and Despair\"</color></size>",
+      "pl": "Mówimy, że przybyliśmy z Górnej Warstwy, i prezentujemy nasze E.G.O Gift.\n<size=75%><color=#a16a3b>Wybór odblokowany przy posiadaniu 5+ E.G.O Gift wyłącznych dla Theme Pack z pakietów \"The Noon of Violet\" i \"Hatred and Despair\"</color></size>",
       "kr_sha256": "4872064950d0ce82a0f63bfe4a311aeecfe39e189039f971583f5f34ffc3e79d",
       "en_sha256": "03620c248767656b4e14be7a216a1ccdb3da0cbd071a6bf56b7fa443e43d50fa",
       "origin": "ai"
@@ -145,7 +145,7 @@
       "origin": "ai"
     },
     "dataList[id=971092].options[#0].result[#0]": {
-      "pl": "Gdy ich oczy padają na różnorodność podarków E.G.O, które nosimy, przemija spojrzenie pełne litości.\n\n\"A jednak wciąż w jednym kawałku.\"\n\"Jak tam w Górnej Warstwie? Podobno obciążenie pracą jest tam dość ciężkie.\"\n\nJeden z pracowników rzucających słowa otuchy na chwilę znika, po czym wraca, podając kubek z kawą.\n\n\"No dawaj, łeb do góry. Przeżyjemy i ten dzień, co?\"",
+      "pl": "Gdy ich oczy padają na różnorodność E.G.O Gift, które nosimy, przemija spojrzenie pełne litości.\n\n\"A jednak wciąż w jednym kawałku.\"\n\"Jak tam w Górnej Warstwie? Podobno obciążenie pracą jest tam dość ciężkie.\"\n\nJeden z pracowników rzucających słowa otuchy na chwilę znika, po czym wraca, podając kubek z kawą.\n\n\"No dawaj, łeb do góry. Przeżyjemy i ten dzień, co?\"",
       "kr_sha256": "5ccf1539efd699f94d435ee67dfa6b2ed64fd5ebbb81b8c07c62aa27a7eafb65",
       "en_sha256": "135ac9fc8e5e19c792c009ed25963d07a90bda043d59b5e2a097d5cddaf334f1",
       "origin": "ai"
@@ -187,7 +187,7 @@
       "origin": "ai"
     },
     "dataList[id=971093].options[#0].messageDesc": {
-      "pl": "Zdobądź podarunek E.G.O Tonienia zależnie od wyniku następnego wyboru",
+      "pl": "Zależnie od kolejnego wyboru otrzymujesz E.G.O Gift (Zatonięcie)",
       "kr_sha256": "cbe7a7d9fa6c21776f3da12f0b03aad0c13786161dfafc55e9eb0ef2dc227776",
       "en_sha256": "4b0f48c27ded89de1d3842d5646352c751e657c8354d0ca441dbd6b398360a30",
       "origin": "ai"
@@ -235,7 +235,7 @@
       "origin": "ai"
     },
     "dataList[id=971094].options[#0].messageDesc": {
-      "pl": "Zdobądź podarunek E.G.O Tonienia zależnie od wyniku następnego wyboru",
+      "pl": "Zależnie od kolejnego wyboru otrzymujesz E.G.O Gift (Zatonięcie)",
       "kr_sha256": "cbe7a7d9fa6c21776f3da12f0b03aad0c13786161dfafc55e9eb0ef2dc227776",
       "en_sha256": "4b0f48c27ded89de1d3842d5646352c751e657c8354d0ca441dbd6b398360a30",
       "origin": "ai"
@@ -253,7 +253,7 @@
       "origin": "ai"
     },
     "dataList[id=971094].options[#1].messageDesc": {
-      "pl": "Wybierz, by zdobyć podarunek E.G.O Tonienia",
+      "pl": "Po wyborze otrzymujesz E.G.O Gift (Zatonięcie)",
       "kr_sha256": "929c78290550e7359530ad0e84a86c462c755a4d5c8de835e97053faf68a9df2",
       "en_sha256": "7edbabfe06f0bd20c9d63cfdde433da55550bcf65861a1e5d0f77f250270e9d2",
       "origin": "ai"
@@ -283,7 +283,7 @@
       "origin": "ai"
     },
     "dataList[id=971095].options[#0].messageDesc": {
-      "pl": "Wybierz, by zdobyć podarunek E.G.O Tonienia",
+      "pl": "Po wyborze otrzymujesz E.G.O Gift (Zatonięcie)",
       "kr_sha256": "929c78290550e7359530ad0e84a86c462c755a4d5c8de835e97053faf68a9df2",
       "en_sha256": "7edbabfe06f0bd20c9d63cfdde433da55550bcf65861a1e5d0f77f250270e9d2",
       "origin": "ai"
@@ -301,7 +301,7 @@
       "origin": "ai"
     },
     "dataList[id=971095].options[#1].messageDesc": {
-      "pl": "Wybierz, by zdobyć podarunek E.G.O Tonienia",
+      "pl": "Po wyborze otrzymujesz E.G.O Gift (Zatonięcie)",
       "kr_sha256": "929c78290550e7359530ad0e84a86c462c755a4d5c8de835e97053faf68a9df2",
       "en_sha256": "7edbabfe06f0bd20c9d63cfdde433da55550bcf65861a1e5d0f77f250270e9d2",
       "origin": "ai"
@@ -331,7 +331,7 @@
       "origin": "ai"
     },
     "dataList[id=971096].options[#0].messageDesc": {
-      "pl": "Test z Przewagą Gniewu i Lenistwa. Sukces daje podarunek E.G.O Poparzenia.",
+      "pl": "Test z ułatwieniem (Gniew · Lenistwo). Sukces: otrzymujesz E.G.O Gift (Oparzenie)",
       "kr_sha256": "45d230f6907520129ecc57b3fc2fd43b9ebaee2dadde0b7c5bb0adb68aa23312",
       "en_sha256": "e36de92aa2de44eead53f971a9d92aa3f863e87c1dc06b5f0814e031eab51ed1",
       "origin": "ai"
@@ -373,7 +373,7 @@
       "origin": "ai"
     },
     "dataList[id=971097].options[#0].messageDesc": {
-      "pl": "Test z Przewagą Gniewu i Żądzy. Sukces daje podarunek E.G.O Krwawienia.",
+      "pl": "Test z ułatwieniem (Gniew · Żądza). Sukces: otrzymujesz E.G.O Gift (Krwawienie)",
       "kr_sha256": "d6d7de2c2df70d57c74850b51545552f754b25ec730142470a6e325871997da5",
       "en_sha256": "d740aa4be11782f907a18f1bb6fdf8818f20e62ecf8cd79448ce17769f2a23bc",
       "origin": "ai"
@@ -385,7 +385,7 @@
       "origin": "ai"
     },
     "dataList[id=971097].options[#1].messageDesc": {
-      "pl": "Test z Przewagą Gniewu i Żądzy. Sukces daje podarunek E.G.O Krwawienia.",
+      "pl": "Test z ułatwieniem (Gniew · Żądza). Sukces: otrzymujesz E.G.O Gift (Krwawienie)",
       "kr_sha256": "d6d7de2c2df70d57c74850b51545552f754b25ec730142470a6e325871997da5",
       "en_sha256": "d740aa4be11782f907a18f1bb6fdf8818f20e62ecf8cd79448ce17769f2a23bc",
       "origin": "ai"
@@ -427,7 +427,7 @@
       "origin": "ai"
     },
     "dataList[id=971098].options[#0].messageDesc": {
-      "pl": "Test z Przewagą Gniewu i Żądzy. Sukces daje podarunek E.G.O Krwawienia.",
+      "pl": "Test z ułatwieniem (Gniew · Żądza). Sukces: otrzymujesz E.G.O Gift (Krwawienie)",
       "kr_sha256": "d6d7de2c2df70d57c74850b51545552f754b25ec730142470a6e325871997da5",
       "en_sha256": "d740aa4be11782f907a18f1bb6fdf8818f20e62ecf8cd79448ce17769f2a23bc",
       "origin": "ai"
@@ -469,7 +469,7 @@
       "origin": "ai"
     },
     "dataList[id=971099].options[#0].messageDesc": {
-      "pl": "Test z Przewagą Gniewu i Żądzy. Sukces daje podarunek E.G.O Krwawienia.",
+      "pl": "Test z ułatwieniem (Gniew · Żądza). Sukces: otrzymujesz E.G.O Gift (Krwawienie)",
       "kr_sha256": "d6d7de2c2df70d57c74850b51545552f754b25ec730142470a6e325871997da5",
       "en_sha256": "d740aa4be11782f907a18f1bb6fdf8818f20e62ecf8cd79448ce17769f2a23bc",
       "origin": "ai"

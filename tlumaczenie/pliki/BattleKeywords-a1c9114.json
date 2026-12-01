@@ -1,7 +1,7 @@
 {
   "entries": {
     "dataList[id=A1c971a].desc": {
-      "pl": "Na początku każdej tury zyskuje Podpalenie równe liczbie tur.",
+      "pl": "Na początku każdej tury zyskuje Oparzenie równe liczbie tur.",
       "kr_sha256": "53ce96d2481352b8386661763ddf757de853f906a8a0de624d6ae035ae7fb83d",
       "en_sha256": "2b7ac63526817591cb47ba442fecff239db45d502e6929d336d2a014e9b70269",
       "origin": "ai"

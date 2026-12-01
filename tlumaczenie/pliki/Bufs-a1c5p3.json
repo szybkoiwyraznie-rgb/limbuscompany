@@ -1,7 +1,7 @@
 {
   "entries": {
     "dataList[id=AaCePcBa].desc": {
-      "pl": "Staje się głównym celem ataków.\nPrzy trafieniu zyskuje dodatkowo podwójną ilość Siły Podpalenia i Licznika Podpalenia",
+      "pl": "Staje się głównym celem ataków.\nPrzy trafieniu zyskuje dodatkowo podwójną ilość Siły Oparzenia i Licznika Oparzenia",
       "kr_sha256": "dd48d4935101c0c674cfe67c7c60bb5ba5141a7e351fdfcd7e219293826e0ba0",
       "en_sha256": "4ce9c0dc6bc9f91c4f7273efe4892cb1bfadaea392003489aa1cfbe2a64e5691",
       "origin": "ai"

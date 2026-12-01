@@ -24,37 +24,37 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                                              |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                                    |
-| HP                | 639 (+22,02 za poziom)                                                                                                                                               |
-| Szybkość          | 1–4                                                                                                                                                                  |
-| Progi przełamania | 50%                                                                                                                                                                  |
-| Odporności        | Cięcie ×1,2; Obuch ×0,5; Gniew ×1,5 (Słaba); Żądza ×1,2; Lenistwo ×0,5 (Nieskut.); Pycha ×0,75 (Odporna); Zazdrość ×1,2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                  |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Poziom            | —                                                                                                                                                                        |
+| HP                | 639 (+22,02 za poziom)                                                                                                                                                   |
+| Szybkość          | 1–4                                                                                                                                                                      |
+| Progi przełamania | 50%                                                                                                                                                                      |
+| Odporności        | Cięcie ×1,2; Uderzenie ×0,5; Gniew ×1,5 (Słaba); Żądza ×1,2; Lenistwo ×0,5 (Nieskut.); Pycha ×0,75 (Odporna); Zazdrość ×1,2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
 ##### Prawe ramię
 
-| Parametr          | Wartość                                                                                                                                                              |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                                    |
-| HP                | 115 (+3,96 za poziom)                                                                                                                                                |
-| Szybkość          | 1–4                                                                                                                                                                  |
-| Progi przełamania | 50%                                                                                                                                                                  |
-| Odporności        | Cięcie ×1,2; Obuch ×0,5; Gniew ×1,5 (Słaba); Żądza ×1,2; Lenistwo ×0,5 (Nieskut.); Pycha ×0,75 (Odporna); Zazdrość ×1,2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                  |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Poziom            | —                                                                                                                                                                        |
+| HP                | 115 (+3,96 za poziom)                                                                                                                                                    |
+| Szybkość          | 1–4                                                                                                                                                                      |
+| Progi przełamania | 50%                                                                                                                                                                      |
+| Odporności        | Cięcie ×1,2; Uderzenie ×0,5; Gniew ×1,5 (Słaba); Żądza ×1,2; Lenistwo ×0,5 (Nieskut.); Pycha ×0,75 (Odporna); Zazdrość ×1,2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
 ##### Lewe ramię
 
-| Parametr          | Wartość                                                                                                                                                              |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                                    |
-| HP                | 115 (+3,96 za poziom)                                                                                                                                                |
-| Szybkość          | 1–4                                                                                                                                                                  |
-| Progi przełamania | 50%                                                                                                                                                                  |
-| Odporności        | Cięcie ×1,2; Obuch ×0,5; Gniew ×1,5 (Słaba); Żądza ×1,2; Lenistwo ×0,5 (Nieskut.); Pycha ×0,75 (Odporna); Zazdrość ×1,2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                  |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Poziom            | —                                                                                                                                                                        |
+| HP                | 115 (+3,96 za poziom)                                                                                                                                                    |
+| Szybkość          | 1–4                                                                                                                                                                      |
+| Progi przełamania | 50%                                                                                                                                                                      |
+| Odporności        | Cięcie ×1,2; Uderzenie ×0,5; Gniew ×1,5 (Słaba); Żądza ×1,2; Lenistwo ×0,5 (Nieskut.); Pycha ×0,75 (Odporna); Zazdrość ×1,2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -119,13 +119,13 @@ na koniec tury: bez żyjących sojuszników, zyskuje 20 [Wzrost Mocy Ataku] w na
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                                                       |
-| ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                                             |
-| HP                | 34 (+1,18 za poziom)                                                                                                                                                          |
-| Szybkość          | 2–5                                                                                                                                                                           |
-| Progi przełamania | 60%                                                                                                                                                                           |
-| Odporności        | Cięcie ×1,5; Obuch ×0,75; Gniew ×1,2; Żądza ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Pycha ×0,75 (Odporna); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                           |
+| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                                 |
+| HP                | 34 (+1,18 za poziom)                                                                                                                                                              |
+| Szybkość          | 2–5                                                                                                                                                                               |
+| Progi przełamania | 60%                                                                                                                                                                               |
+| Odporności        | Cięcie ×1,5; Uderzenie ×0,75; Gniew ×1,2; Żądza ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Pycha ×0,75 (Odporna); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -178,37 +178,37 @@ na koniec tury: bez żyjących sojuszników, zyskuje 20 [Wzrost Mocy Ataku] w na
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                                              |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                                    |
-| HP                | 639 (+22,02 za poziom)                                                                                                                                               |
-| Szybkość          | 5–7                                                                                                                                                                  |
-| Progi przełamania | 50%                                                                                                                                                                  |
-| Odporności        | Cięcie ×1,2; Obuch ×0,5; Gniew ×1,5 (Słaba); Żądza ×1,2; Lenistwo ×0,5 (Nieskut.); Pycha ×0,75 (Odporna); Zazdrość ×1,2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                  |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Poziom            | —                                                                                                                                                                        |
+| HP                | 639 (+22,02 za poziom)                                                                                                                                                   |
+| Szybkość          | 5–7                                                                                                                                                                      |
+| Progi przełamania | 50%                                                                                                                                                                      |
+| Odporności        | Cięcie ×1,2; Uderzenie ×0,5; Gniew ×1,5 (Słaba); Żądza ×1,2; Lenistwo ×0,5 (Nieskut.); Pycha ×0,75 (Odporna); Zazdrość ×1,2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
 ##### Prawe ramię
 
-| Parametr          | Wartość                                                                                                                                                              |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                                    |
-| HP                | 115 (+3,96 za poziom)                                                                                                                                                |
-| Szybkość          | 5–8                                                                                                                                                                  |
-| Progi przełamania | 50%                                                                                                                                                                  |
-| Odporności        | Cięcie ×1,2; Obuch ×0,5; Gniew ×1,5 (Słaba); Żądza ×1,2; Lenistwo ×0,5 (Nieskut.); Pycha ×0,75 (Odporna); Zazdrość ×1,2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                  |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Poziom            | —                                                                                                                                                                        |
+| HP                | 115 (+3,96 za poziom)                                                                                                                                                    |
+| Szybkość          | 5–8                                                                                                                                                                      |
+| Progi przełamania | 50%                                                                                                                                                                      |
+| Odporności        | Cięcie ×1,2; Uderzenie ×0,5; Gniew ×1,5 (Słaba); Żądza ×1,2; Lenistwo ×0,5 (Nieskut.); Pycha ×0,75 (Odporna); Zazdrość ×1,2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
 ##### Lewe ramię
 
-| Parametr          | Wartość                                                                                                                                                              |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                                    |
-| HP                | 115 (+3,96 za poziom)                                                                                                                                                |
-| Szybkość          | 5–9                                                                                                                                                                  |
-| Progi przełamania | 50%                                                                                                                                                                  |
-| Odporności        | Cięcie ×1,2; Obuch ×0,5; Gniew ×1,5 (Słaba); Żądza ×1,2; Lenistwo ×0,5 (Nieskut.); Pycha ×0,75 (Odporna); Zazdrość ×1,2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                  |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Poziom            | —                                                                                                                                                                        |
+| HP                | 115 (+3,96 za poziom)                                                                                                                                                    |
+| Szybkość          | 5–9                                                                                                                                                                      |
+| Progi przełamania | 50%                                                                                                                                                                      |
+| Odporności        | Cięcie ×1,2; Uderzenie ×0,5; Gniew ×1,5 (Słaba); Żądza ×1,2; Lenistwo ×0,5 (Nieskut.); Pycha ×0,75 (Odporna); Zazdrość ×1,2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -281,13 +281,13 @@ na początku tury: jeżeli jednostka zabiła sojusznika z Prepared Meat, traci 1
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                                                       |
-| ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                                             |
-| HP                | 57 (+1,97 za poziom)                                                                                                                                                          |
-| Szybkość          | 2–5                                                                                                                                                                           |
-| Progi przełamania | 60%                                                                                                                                                                           |
-| Odporności        | Cięcie ×1,5; Obuch ×0,75; Gniew ×1,2; Żądza ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Pycha ×0,75 (Odporna); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                           |
+| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                                 |
+| HP                | 57 (+1,97 za poziom)                                                                                                                                                              |
+| Szybkość          | 2–5                                                                                                                                                                               |
+| Progi przełamania | 60%                                                                                                                                                                               |
+| Odporności        | Cięcie ×1,5; Uderzenie ×0,75; Gniew ×1,2; Żądza ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Pycha ×0,75 (Odporna); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 

@@ -19,7 +19,7 @@
       "origin": "ai"
     },
     "dataList[id=971104].options[#0].messageDesc": {
-      "pl": "Test z Przewagą Żądzy i Zazdrości. Sukces daje podarunek E.G.O Charge.",
+      "pl": "Test z ułatwieniem (Żądza · Zazdrość). Sukces: otrzymujesz E.G.O Gift (Ładunek)",
       "kr_sha256": "bfc3dad4a2a3381584b80d90ef7d274f2dd3bc2e71cda534f5762d292a912029",
       "en_sha256": "e6bc6b1d1d722a73d6a3ad7ef296916dffec83707b0712adce4a963af049e2be",
       "origin": "ai"
@@ -31,7 +31,7 @@
       "origin": "ai"
     },
     "dataList[id=971104].options[#1].messageDesc": {
-      "pl": "Test z Przewagą Żądzy i Smutku. Sukces daje podarunek E.G.O Tonienia.",
+      "pl": "Test z ułatwieniem (Żądza · Przygnębienie). Sukces: otrzymujesz E.G.O Gift (Zatonięcie)",
       "kr_sha256": "42ff5ed4b81a6c6c0822493d256e605b169e44edfd89c273b34324316334c2fb",
       "en_sha256": "7674ecb674468f3f55474cc99af5afada3ff43bfddccd179cae184669e8cb43e",
       "origin": "ai"
@@ -73,7 +73,7 @@
       "origin": "ai"
     },
     "dataList[id=971105].options[#0].messageDesc": {
-      "pl": "Test z Przewagą Żądzy. Sukces daje podarunek E.G.O Krwawienia.",
+      "pl": "Test z ułatwieniem (Żądza). Sukces: otrzymujesz E.G.O Gift (Krwawienie)",
       "kr_sha256": "34d320b0e20faab50092c4e7af15d6d4861020814691a4e655c9200872c6323f",
       "en_sha256": "cccfc896645e8187a07a2e6ce426395e7f567f735559f8e1ea982f5b2a3afdeb",
       "origin": "ai"
@@ -115,7 +115,7 @@
       "origin": "ai"
     },
     "dataList[id=971106].options[#0].messageDesc": {
-      "pl": "Test z Przewagą Zazdrości. Sukces daje podarunek E.G.O Obuchowych.",
+      "pl": "Test z ułatwieniem (Zazdrość). Sukces: otrzymujesz E.G.O Gift (Uderzenie)",
       "kr_sha256": "f5fd7e1242f6eae6f9122097dbcf559146be67ea6939a996270f0f3f827c5dc0",
       "en_sha256": "e2ffe07c3a4278ddd450ea159cc6a481698aa77eaa2057b7cbb9677696f7a790",
       "origin": "ai"
@@ -157,7 +157,7 @@
       "origin": "ai"
     },
     "dataList[id=971107].options[#0].messageDesc": {
-      "pl": "Test z Przewagą Żądzy. Sukces daje podarunek E.G.O Krwawienia.",
+      "pl": "Test z ułatwieniem (Żądza). Sukces: otrzymujesz E.G.O Gift (Krwawienie)",
       "kr_sha256": "34d320b0e20faab50092c4e7af15d6d4861020814691a4e655c9200872c6323f",
       "en_sha256": "cccfc896645e8187a07a2e6ce426395e7f567f735559f8e1ea982f5b2a3afdeb",
       "origin": "ai"

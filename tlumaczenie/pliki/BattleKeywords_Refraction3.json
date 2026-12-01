@@ -61,7 +61,7 @@
       "origin": "ai"
     },
     "dataList[id=MRcAiBc].desc": {
-      "pl": "Na początku walki nakłada na sąsiednie Tożsamości (po obu stronach, według Szybkości) Podpalenie równe posiadanemu Podpaleniu.\nPrzy posiadaniu Iskry nie może zyskać Ognika.\nNa koniec tury maleje o 1",
+      "pl": "Na początku walki nakłada na sąsiednie Tożsamości (po obu stronach, według Szybkości) Oparzenie równe posiadanemu Oparzeniu.\nPrzy posiadaniu Iskry nie może zyskać Ognika.\nNa koniec tury maleje o 1",
       "kr_sha256": "820821806ac5f77fbe09738116c84e9aa3097a8fa9879b3745d2d5b12b0e70fb",
       "en_sha256": "d2c198371a27ca9d3484b1eada40f328ed56d7dc9eb552ce7293dc056a1b5322",
       "origin": "ai"

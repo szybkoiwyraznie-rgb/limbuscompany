@@ -2438,3 +2438,49 @@ ignorowanym `google_drive/stan_pracy/` (D-12), nie w Gicie.
   „…”) — do korekty AI zgodnej z kanonem Tłumacza.
 - **Wydanie:** patch v40 (`7 686 655` B, SHA-256 `377cde98…8082`); Czytanki
   v33 (112 MD, `3 149 753` B, SHA-256 `22b34d75…1a70`).
+
+## E-107 · 2026-12-01 · Teksty AI zgodne z Tłumaczem (K15, K16) — patch v41, Czytanki v34
+
+- **Polecenie Właściciela:** „Tłumacz decyduje, więc jeśli masz coś w
+  tłumaczeniach AI niezgodnych z Tłumaczem to teraz je popraw”. Ustalenia
+  (`ask_user`): terminy słów kluczowych zmienić wszędzie z odmianą i
+  zaktualizować słownik; interpunkcji/stylu nie ruszać; „Ojciec X” / „Uczeń X”
+  / „Uczennica X” w tekstach AI, 4 tytuły Tożsamości „Dom Pająków: Piastun z …”
+  zostają jak u Tłumacza.
+- **Narzędzia:** `tools/korekta_ai.py` — zakresy reguł `^plik :: adres`,
+  alternatywy ` | `, koniunkcja ` & `, negacja `!` (`scope_match`);
+  `tools/odmiana_nazw.py` (odmiana nazw wielowyrazowych, Morfeusz 2 —
+  zależność opcjonalna generatorów); `tools/spojnosc_tlumacza.py` (generator
+  K15); `tools/terminy_tlumacza.py` (generator K16). Testy
+  `tests/test_korekta_ai.py` 15 → 20.
+- **K15 — nazwy (2 363 adresy AI, 59 plików):** A — 1 216 reguł: wpis AI o tym
+  samym KR co wpis Tłumacza (ta sama rodzina pól) dostaje jego tekst (pominięte:
+  niejednoznaczne 49, inna rodzina pól 420, krótki KR w innej rodzinie 48);
+  B — 360 reguł (4 570 par): dawne nazwy AI cytowane w dłuższych tekstach AI →
+  nazwy Tłumacza we właściwym przypadku (pominięte m.in.: tylko w cudzysłowie
+  509, niejednoznaczna forma 303, jednowyrazowy krótki KR 226); 45 reguł
+  ręcznych (Ojciec/Uczeń/Uczennica Kciuka…, Morski Postrach zamiast Sea Terror
+  z K11, Zastępca szefa kuchni, Korporyzm, Śmieciokrab, odmiana Wróżkowej
+  Królowej, Wróżki-Długonóżki, Jednonoga, Wróżkowej przynęty).
+- **K16 — terminy (3 273 adresy AI, 45 plików):** 화상 Podpalenie → Oparzenie,
+  진동 Wstrząs → Drżenie, 파열 Rozdarcie → Rozerwanie, 충전 Ładowanie → Ładunek,
+  관통 Kłucie → Przebicie, 타격 Obuch → Uderzenie (przymiotnik „obuchowy” małą
+  literą), Dar/podarunek E.G.O → E.G.O Gift (nieodmienne), Korp. X → X Corp.,
+  Duma → Pycha, Smutek → Przygnębienie, Pożądanie → Żądza, Ochłota → Obżarstwo;
+  uzgodnienie rodzaju (Szczególne Drżenie, Szczególny Ładunek). Terminy
+  statusów tylko w tekstach z terminem KR lub tokenem statusu, poza
+  `StoryData/`; wyjątki: 뇌진탕 „Wstrząs Mózgu”, 점화, „Rozdarcie
+  przestrzeni”, 긍지/품격 Duma, 욕망. 198 opisów wyborów (`messageDesc`) według
+  wzoru Tłumacza: „Po wyborze otrzymujesz E.G.O Gift (Drżenie)”, „Test z
+  ułatwieniem (Gniew · Żądza). Sukces: otrzymujesz E.G.O Gift (Oparzenie)”.
+- **Razem:** `5 573` wpisy AI zmienione w `459` plikach magazynu; wpisów
+  Tłumacza `24 708` (bez zmian), AI `83 018`. Pokrycie gry bez zmian
+  (`59,48%`).
+- **Zostawione (świadomie):** różnice znaczeniowe, gdzie Tłumacz ma kilka form
+  lub forma AI jest poprawna w kontekście (Korpus/Tułów, Rozwój/Wzrost,
+  Strażnik/Strażnik Więzienny, Ksiądz/Kapelan, Gigant/Olbrzym), wyjątki r1
+  (UI „Wejdź”, wykrzykniki, „Bezruch”), narracja fabuły (`StoryData/`).
+  Znane drobne usterki do następnej korekty: „Dom Towarowy Sisyphe” w
+  mianowniku w kilku pozycjach zależnych, pojedyncze nazwy z cytatów.
+- **Wydanie:** patch v41 (`7 685 709` B, SHA-256 `29b00cf0…49a1`); Czytanki
+  v34 (112 MD, `3 148 962` B, SHA-256 `a92e2359…3fa0`).

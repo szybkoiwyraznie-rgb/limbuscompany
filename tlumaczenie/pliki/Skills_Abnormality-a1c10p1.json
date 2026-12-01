@@ -1412,7 +1412,7 @@
       "origin": "ai"
     },
     "dataList[id=148305].levelList[level=1].coinlist[#3].coindescs[#3].desc": {
-      "pl": "[UnBrokenCoinOnSucceedAttack] zadaje obrażenia Kłute równe 20% końcowych obrażeń tej Monety",
+      "pl": "[UnBrokenCoinOnSucceedAttack] zadaje obrażenia Przebicia równe 20% końcowych obrażeń tej Monety",
       "kr_sha256": "2cf1d4011a56176d894ba256cbd11462efc14cfd7ebeaa9664754f1c3284245e",
       "en_sha256": "563414b97cc116049af9518ae4ae65c609b68f0eab3d994dcb09f1fdbd181483",
       "origin": "ai"
@@ -1441,7 +1441,7 @@
       "origin": "ai"
     },
     "dataList[id=148401].levelList[level=1].desc": {
-      "pl": "[WhenUse] Moc Końcowa +1 za każde 4 [Laceration] celu (maks. 2)\n<color=#ff6000><mark=#ff000040><b><u>[WhenUse] jeżeli cel nie ma [Laceration], zadaje -80% obrażeń, a wszystkie Monety tej Umiejętności zamieniają się w [SuperCoin]y</u></b></mark></color>\n[WinDuel] usuwa 1 losowy pozytywny efekt celu (poza Ładowaniem i Równowagą), po czym zyskuje 1 [Nutrition]",
+      "pl": "[WhenUse] Moc Końcowa +1 za każde 4 [Laceration] celu (maks. 2)\n<color=#ff6000><mark=#ff000040><b><u>[WhenUse] jeżeli cel nie ma [Laceration], zadaje -80% obrażeń, a wszystkie Monety tej Umiejętności zamieniają się w [SuperCoin]y</u></b></mark></color>\n[WinDuel] usuwa 1 losowy pozytywny efekt celu (poza Ładunkiem i Równowagą), po czym zyskuje 1 [Nutrition]",
       "kr_sha256": "dc6db4b56d8395894e9082143b3aa0b16702eeddfd6fdf89fa866e32aa70a458",
       "en_sha256": "b39dcd63cbde93ff53b32a281be3126e2c6b17d67afd4b78fd054006dbc50897",
       "origin": "ai"
@@ -1464,7 +1464,7 @@
       "origin": "ai"
     },
     "dataList[id=148402].levelList[level=1].coinlist[#0].coindescs[#2].desc": {
-      "pl": "[OnSucceedAttack] usuwa 1 losowy pozytywny efekt celu (poza Ładowaniem i Równowagą), aby zyskać 1 [Nutrition]",
+      "pl": "[OnSucceedAttack] usuwa 1 losowy pozytywny efekt celu (poza Ładunkiem i Równowagą), aby zyskać 1 [Nutrition]",
       "kr_sha256": "6067fff6a6797c0eff8c1184ddeddff56341d8e710048bd2fd2d3f1b7ecee926",
       "en_sha256": "07597ee9ce4ccedea301cc85142a11e34cd755b20209b87b644ea6d09f703035",
       "origin": "ai"
@@ -1505,7 +1505,7 @@
       "origin": "ai"
     },
     "dataList[id=148403].levelList[level=1].coinlist[#0].coindescs[#2].desc": {
-      "pl": "[OnSucceedAttack] usuwa 1 losowy pozytywny efekt celu (poza Ładowaniem i Równowagą), aby zyskać 1 [Nutrition]",
+      "pl": "[OnSucceedAttack] usuwa 1 losowy pozytywny efekt celu (poza Ładunkiem i Równowagą), aby zyskać 1 [Nutrition]",
       "kr_sha256": "6067fff6a6797c0eff8c1184ddeddff56341d8e710048bd2fd2d3f1b7ecee926",
       "en_sha256": "07597ee9ce4ccedea301cc85142a11e34cd755b20209b87b644ea6d09f703035",
       "origin": "ai"
@@ -1558,7 +1558,7 @@
       "origin": "ai"
     },
     "dataList[id=148404].levelList[level=1].desc": {
-      "pl": "priorytet: cel z najniższym aktualnym HP\nzadaje +5% obrażeń za każde 1% utraconego HP celu (maks. 250%)\n[WhenUse] Moc Końcowa +2 za każde 4 [Laceration] celu (maks. 4)\n[WhenUse] jeżeli aktualne HP celu jest niższe niż 50%, Moc Bazowa +3\n[WinDuel] usuwa 1 losowy pozytywny efekt celu (poza Ładowaniem i Równowagą), aby zyskać 2 [Nutrition]\n[DefeatDuel] zadaje -80% obrażeń, a obrażenia z tej Umiejętności nie Przełamują celu",
+      "pl": "priorytet: cel z najniższym aktualnym HP\nzadaje +5% obrażeń za każde 1% utraconego HP celu (maks. 250%)\n[WhenUse] Moc Końcowa +2 za każde 4 [Laceration] celu (maks. 4)\n[WhenUse] jeżeli aktualne HP celu jest niższe niż 50%, Moc Bazowa +3\n[WinDuel] usuwa 1 losowy pozytywny efekt celu (poza Ładunkiem i Równowagą), aby zyskać 2 [Nutrition]\n[DefeatDuel] zadaje -80% obrażeń, a obrażenia z tej Umiejętności nie Przełamują celu",
       "kr_sha256": "ac9d80b1eff33e06c929ba0b72a3d2cd76d47f57abcf4c6cc3b585c60a33830c",
       "en_sha256": "bf6c26898ab801d1b82ac93454c9cc89ee9380878eb12803c8fbdb03c409e0dd",
       "origin": "ai"
@@ -1641,7 +1641,7 @@
       "origin": "ai"
     },
     "dataList[id=148405].levelList[level=1].desc": {
-      "pl": "priorytet: cel z najniższym aktualnym HP jako główny cel\nzadaje +5% obrażeń za każde 3% utraconego HP celu (maks. 50%)\n[WhenUse] Moc Końcowa +2 za każde 4 [Laceration] głównego celu (maks. 4)\n[WhenUse] jeżeli aktualne HP głównego celu jest niższe niż 50%, Moc Bazowa +2\n[WinDuel] usuwa 1 losowy pozytywny efekt głównego celu (poza Ładowaniem i Równowagą), aby zyskać 2 [Nutrition]\n[DefeatDuel] zadaje -80% obrażeń, a obrażenia z tej Umiejętności nie Przełamują celu",
+      "pl": "priorytet: cel z najniższym aktualnym HP jako główny cel\nzadaje +5% obrażeń za każde 3% utraconego HP celu (maks. 50%)\n[WhenUse] Moc Końcowa +2 za każde 4 [Laceration] głównego celu (maks. 4)\n[WhenUse] jeżeli aktualne HP głównego celu jest niższe niż 50%, Moc Bazowa +2\n[WinDuel] usuwa 1 losowy pozytywny efekt głównego celu (poza Ładunkiem i Równowagą), aby zyskać 2 [Nutrition]\n[DefeatDuel] zadaje -80% obrażeń, a obrażenia z tej Umiejętności nie Przełamują celu",
       "kr_sha256": "ecc20d0139e39e05210b1251a06866848c458a588423124a7af2974465e0001d",
       "en_sha256": "c232c43ad9a570bf5e74a6f5c401194d52cb31befee270756c043b5da4bbc561",
       "origin": "ai"

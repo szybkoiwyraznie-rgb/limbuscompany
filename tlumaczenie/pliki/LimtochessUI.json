@@ -829,7 +829,7 @@
       "origin": "ai"
     },
     "dataList[id=limtochess_defense_identity_condition_10116].content": {
-      "pl": "Użyj Umiejętności obrony zamiast Umiejętności 1 przy Liczniku Ładowania poniżej 7 i HP 60%+ po zapłacie kosztu HP. Używaj też Umiejętności obrony przy Liczniku Ładowania 15+ i HP poniżej 85%",
+      "pl": "Użyj Umiejętności obrony zamiast Umiejętności 1 przy Liczniku Ładunku poniżej 7 i HP 60%+ po zapłacie kosztu HP. Używaj też Umiejętności obrony przy Liczniku Ładunku 15+ i HP poniżej 85%",
       "kr_sha256": "1f4f7d2131231833ef571c9e678c0f55ed454130f34048073f6ab474f5811eea",
       "en_sha256": "6e248edbc667c6933c963669f8ad653e304a5fe703d6a6e032d5ab79f0abde58",
       "origin": "ai"
@@ -841,19 +841,19 @@
       "origin": "ai"
     },
     "dataList[id=limtochess_defense_identity_condition_10207].content": {
-      "pl": "Gdy jesteś celem ataku, użyj Umiejętności obrony przy Liczniku Wstrząsu poniżej 6",
+      "pl": "Gdy jesteś celem ataku, użyj Umiejętności obrony przy Liczniku Drżenia poniżej 6",
       "kr_sha256": "f6d92c9ff12ea2d9216d44f796a79bd1de37c57a440e3a95e6fd173af6e5a186",
       "en_sha256": "532d6a9a3a218c00e871ad7d18d6ffd4cf66955b5b37a5b3e55d35bb4131983b",
       "origin": "ai"
     },
     "dataList[id=limtochess_defense_identity_condition_10210].content": {
-      "pl": "Gdy jesteś celem ataku, użyj Umiejętności obrony przy Liczniku Ładowania poniżej 5",
+      "pl": "Gdy jesteś celem ataku, użyj Umiejętności obrony przy Liczniku Ładunku poniżej 5",
       "kr_sha256": "be9a73d7360ec46edab67228ca8f2df0f6a2c379e01d470ac9911426111a157e",
       "en_sha256": "aac122a51e582558f4b513c15f776b85032f63025e0dbeb91feff15c115eb32a",
       "origin": "ai"
     },
     "dataList[id=limtochess_defense_identity_condition_10211].content": {
-      "pl": "Użyj Umiejętności obrony, gdy jesteś celem ataku i masz 10+ Podpalenia na sobie",
+      "pl": "Użyj Umiejętności obrony, gdy jesteś celem ataku i masz 10+ Oparzenia na sobie",
       "kr_sha256": "9a7759ab8949b8b9b762fd2a46842e904653b68f046b3a8b844106ef632d5c80",
       "en_sha256": "592252a6f46945e6a234a468e1a9fbe980ca8b4b1014729f38068057fe3608a3",
       "origin": "ai"
@@ -967,13 +967,13 @@
       "origin": "ai"
     },
     "dataList[id=limtochess_defense_identity_condition_10503].content": {
-      "pl": "Użyj Umiejętności obrony zamiast Umiejętności 1 przy Liczniku Ładowania poniżej 5",
+      "pl": "Użyj Umiejętności obrony zamiast Umiejętności 1 przy Liczniku Ładunku poniżej 5",
       "kr_sha256": "a996f4786b3dc65cbcf52569869d2832c60faa8bc326741a0a111ad743150f15",
       "en_sha256": "0a1f0e6360b0e9c067db28c8f2ec7bc9f228a2f2d4c3a068e2f784a2108b7bcf",
       "origin": "ai"
     },
     "dataList[id=limtochess_defense_identity_condition_10506].content": {
-      "pl": "Gdy jesteś celem ataku, użyj Umiejętności obrony przy Liczniku Ładowania poniżej 5",
+      "pl": "Gdy jesteś celem ataku, użyj Umiejętności obrony przy Liczniku Ładunku poniżej 5",
       "kr_sha256": "be9a73d7360ec46edab67228ca8f2df0f6a2c379e01d470ac9911426111a157e",
       "en_sha256": "aac122a51e582558f4b513c15f776b85032f63025e0dbeb91feff15c115eb32a",
       "origin": "ai"
@@ -997,7 +997,7 @@
       "origin": "ai"
     },
     "dataList[id=limtochess_defense_identity_condition_10605].content": {
-      "pl": "Gdy jesteś celem ataku, użyj Umiejętności obrony, gdy masz 50% HP lub mniej i mniej niż 2 Ampułki Korp. K",
+      "pl": "Gdy jesteś celem ataku, użyj Umiejętności obrony, gdy masz 50% HP lub mniej i mniej niż 2 Ampułki K Corp.",
       "kr_sha256": "5791127684dbb65054ba6d1b3e3a3860b34f6e216a7ba6d4d83661e0c6c27180",
       "en_sha256": "8b489827ecd513bacc484c05808b65fe49b7bb15030cedfd5b3fb86686f17fbd",
       "origin": "ai"
@@ -1015,7 +1015,7 @@
       "origin": "ai"
     },
     "dataList[id=limtochess_defense_identity_condition_10612].content": {
-      "pl": "Gdy jesteś celem ataku, użyj Umiejętności obrony przy Liczniku Ładowania poniżej 10",
+      "pl": "Gdy jesteś celem ataku, użyj Umiejętności obrony przy Liczniku Ładunku poniżej 10",
       "kr_sha256": "5dfc1409786b749dbdb37c9e5c03c42fb6ee9d715155d4eab4ddc8593619080f",
       "en_sha256": "50f9dcadb20dad5421f12d38ffdfbaaf450cd2b124a37f451abf7d75af371564",
       "origin": "ai"
@@ -1057,7 +1057,7 @@
       "origin": "ai"
     },
     "dataList[id=limtochess_defense_identity_condition_10709].content": {
-      "pl": "Gdy jesteś celem ataku, użyj Umiejętności obrony przy Liczniku Ładowania poniżej 5",
+      "pl": "Gdy jesteś celem ataku, użyj Umiejętności obrony przy Liczniku Ładunku poniżej 5",
       "kr_sha256": "be9a73d7360ec46edab67228ca8f2df0f6a2c379e01d470ac9911426111a157e",
       "en_sha256": "aac122a51e582558f4b513c15f776b85032f63025e0dbeb91feff15c115eb32a",
       "origin": "ai"
@@ -1075,7 +1075,7 @@
       "origin": "ai"
     },
     "dataList[id=limtochess_defense_identity_condition_10713].content": {
-      "pl": "Użyj Umiejętności obrony przy Liczniku Ładowania poniżej 15, gdy można przygotować Nadładowanie",
+      "pl": "Użyj Umiejętności obrony przy Liczniku Ładunku poniżej 15, gdy można przygotować Nadładowanie",
       "kr_sha256": "e2eee06cb23d3d7200cb1ac7a972fa9d502d4ac021e07e9bb33ebeeff4a3baa6",
       "en_sha256": "0e87d341e5927dc8bf40d519ea6d91398f23552ccb97cf83e9817612ffe0e96f",
       "origin": "ai"
@@ -1141,7 +1141,7 @@
       "origin": "ai"
     },
     "dataList[id=limtochess_defense_identity_condition_10905].content": {
-      "pl": "Użyj Umiejętności obrony zamiast Umiejętności 1 przy Liczniku Ładowania poniżej 5",
+      "pl": "Użyj Umiejętności obrony zamiast Umiejętności 1 przy Liczniku Ładunku poniżej 5",
       "kr_sha256": "a996f4786b3dc65cbcf52569869d2832c60faa8bc326741a0a111ad743150f15",
       "en_sha256": "0a1f0e6360b0e9c067db28c8f2ec7bc9f228a2f2d4c3a068e2f784a2108b7bcf",
       "origin": "ai"
@@ -1183,7 +1183,7 @@
       "origin": "ai"
     },
     "dataList[id=limtochess_defense_identity_condition_10914].content": {
-      "pl": "Gdy jesteś celem ataku, użyj Umiejętności obrony przy Liczniku Ładowania poniżej 5",
+      "pl": "Gdy jesteś celem ataku, użyj Umiejętności obrony przy Liczniku Ładunku poniżej 5",
       "kr_sha256": "be9a73d7360ec46edab67228ca8f2df0f6a2c379e01d470ac9911426111a157e",
       "en_sha256": "aac122a51e582558f4b513c15f776b85032f63025e0dbeb91feff15c115eb32a",
       "origin": "ai"
@@ -1219,7 +1219,7 @@
       "origin": "ai"
     },
     "dataList[id=limtochess_defense_identity_condition_11010].content": {
-      "pl": "Gdy jesteś celem ataku, użyj Umiejętności obrony przy Liczniku Wstrząsu poniżej 3",
+      "pl": "Gdy jesteś celem ataku, użyj Umiejętności obrony przy Liczniku Drżenia poniżej 3",
       "kr_sha256": "c5e631521a3a8f12a9f57a9d27cf0e4a1915d84092be2a78b6dcc8197c53bb91",
       "en_sha256": "cf16055e1861d8d781eb76ce52743e6b24d31b50d92ec28728e9b68048015e55",
       "origin": "ai"
@@ -1267,7 +1267,7 @@
       "origin": "ai"
     },
     "dataList[id=limtochess_defense_identity_condition_11110].content": {
-      "pl": "Gdy jesteś celem ataku, użyj Umiejętności obrony przy Liczniku Ładowania poniżej 15",
+      "pl": "Gdy jesteś celem ataku, użyj Umiejętności obrony przy Liczniku Ładunku poniżej 15",
       "kr_sha256": "8511cd5fbb02d6bcae38b20813adfb31e28e374df42f032a9fd288b0a19440fa",
       "en_sha256": "40ac96bcf02196be321ca2acd82cf7cdf0f0075dd5dd12e7c5ac9f0294670b07",
       "origin": "ai"
@@ -2167,7 +2167,7 @@
       "origin": "ai"
     },
     "dataList[id=limtochess_event_boss_weakness_alley].content": {
-      "pl": "[Zalecane Grzechy: Obuch · Lenistwo · Pycha]",
+      "pl": "[Zalecane Grzechy: Uderzenie · Lenistwo · Pycha]",
       "kr_sha256": "d27fa886e3eb7014bf3533d6e43cd3bd8f5e0180348014fa493960593c0ae439",
       "en_sha256": "4426d1260ab76735a31e7bda7916e5482f9f7d4301234532e4d1974ba74831be",
       "origin": "ai"
@@ -2179,7 +2179,7 @@
       "origin": "ai"
     },
     "dataList[id=limtochess_event_boss_weakness_cleaners].content": {
-      "pl": "[Zalecane Grzechy: Kłucie · Żądza · Pycha]",
+      "pl": "[Zalecane Grzechy: Przebicie · Żądza · Pycha]",
       "kr_sha256": "2a4ed79bb52da37ee0fe647b97f6f1a8b4eb09674302db294231bb2832f2ccb3",
       "en_sha256": "23aaa4136926accd94638f683b8e21697b74dcf4b1fa01e574f4cf278f996673",
       "origin": "ai"
@@ -2191,7 +2191,7 @@
       "origin": "ai"
     },
     "dataList[id=limtochess_event_boss_weakness_ricardo].content": {
-      "pl": "[Zalecane Grzechy: Obuch · Lenistwo · Zazdrość]",
+      "pl": "[Zalecane Grzechy: Uderzenie · Lenistwo · Zazdrość]",
       "kr_sha256": "62b595a0122cae52e6e37ec1bc12fb2ececee1ccad987df86b6c972901ab31ef",
       "en_sha256": "6f9ddd9d90bf03e0a72845399b835e2dfcab47904c1eda72f47aa11cacb13e5a",
       "origin": "ai"
@@ -2995,7 +2995,7 @@
       "origin": "ai"
     },
     "dataList[id=limtochess_giftstatus_title].content": {
-      "pl": "Stan Darów E.G.O",
+      "pl": "Stan E.G.O Gift",
       "kr_sha256": "82f36000bd8639c30083097ab1dcdd10243c2a3c0ff60a80c7c2fe722fecf726",
       "en_sha256": "4b245fde39c1b7d515715c5c57aef1ca4d204998f68bbeb7da7c38b77ccb9e50",
       "origin": "ai"
@@ -5683,13 +5683,13 @@
       "origin": "ai"
     },
     "dataList[id=limtochess_synergy_set_n_corp_ego].content": {
-      "pl": "E.G.O Korp. N",
+      "pl": "E.G.O N Corp.",
       "kr_sha256": "86e8b46f24adc4ea16064b8127919beefaba85a166b26a3d3eeec48e977d0113",
       "en_sha256": "7b3daad030fa22753309a064e22eb28711c0c60e0f5a97eebc78ac4d9c082d8d",
       "origin": "ai"
     },
     "dataList[id=limtochess_synergy_set_n_corp_fanatic].content": {
-      "pl": "Fanatyk Korp. N",
+      "pl": "Fanatyk N Corp.",
       "kr_sha256": "fa446429ac2398f3c0657c944805d9870cee0a2cd75ac648bb0243d2290ef73b",
       "en_sha256": "a01b35c965ba58c5d9adba614ce2d998513cae890de8402acaaf2a4fd92b9f12",
       "origin": "ai"

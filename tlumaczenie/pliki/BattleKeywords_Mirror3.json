@@ -253,13 +253,13 @@
       "origin": "ai"
     },
     "dataList[id=MDcFaBa].desc": {
-      "pl": "Umiejętności nadają o 1 więcej Podpalenia",
+      "pl": "Umiejętności nadają o 1 więcej Oparzenia",
       "kr_sha256": "8209c9973a2b464fcad6f0125420bed60043a281b359fdeb6626c163d8ba4486",
       "en_sha256": "173413d862c10cc4fe3aa544fe6465b0ed5ba1c30710d13bd2c1a4c4817c7883",
       "origin": "ai"
     },
     "dataList[id=MDcFaBa].name": {
-      "pl": "Nadanie Dodatkowego Podpalenia",
+      "pl": "Nadanie Dodatkowego Oparzenia",
       "kr_sha256": "bc940c948a8ec39eaf2095d8865c1c25f6f89698736d753a09ddfc9d1b42c4af",
       "en_sha256": "acd8a27b352418088c60055c443cdb5be1a1bdd67c44e849f878b0ef53691985",
       "origin": "ai"
@@ -277,25 +277,25 @@
       "origin": "ai"
     },
     "dataList[id=MDcFaBc].desc": {
-      "pl": "Umiejętności nadają o 1 więcej Wstrząsu",
+      "pl": "Umiejętności nadają o 1 więcej Drżenia",
       "kr_sha256": "30d307da618ff90313da1521ac72b42ec5187dd3f3cbb7f85fa7788cf275f90c",
       "en_sha256": "18e149250de2f7506fc9079e600c455ec9988adce4bef899c242c0492e490725",
       "origin": "ai"
     },
     "dataList[id=MDcFaBc].name": {
-      "pl": "Nadanie Dodatkowego Wstrząsu",
+      "pl": "Nadanie Dodatkowego Drżenia",
       "kr_sha256": "dd8cc5d0ae5651635a118dec5f41ffc44d2d06283e9243938d4264e04978f83c",
       "en_sha256": "110b7a30f09879c8e300d6d15be5daedb0f5973e13b8361b540d747bfa50bcd6",
       "origin": "ai"
     },
     "dataList[id=MDcFaBd].desc": {
-      "pl": "Umiejętności nadają o 1 więcej Rozdarcia",
+      "pl": "Umiejętności nadają o 1 więcej Rozerwania",
       "kr_sha256": "b4e96908198224afe0a694a347a3b1494290b16253450ac8d48c0d625f3ca89e",
       "en_sha256": "b10376f6854f8a42637db0145a12548c962db59b0005bde4a61fa0593750b4b1",
       "origin": "ai"
     },
     "dataList[id=MDcFaBd].name": {
-      "pl": "Nadanie Dodatkowego Rozdarcia",
+      "pl": "Nadanie Dodatkowego Rozerwania",
       "kr_sha256": "e1f9b3b0a180941beedc9a0c633e9d429908309f0fd13811ab4cf73af463556d",
       "en_sha256": "41d49908bf2f94fa8623745d52ce20f852294e4284607bca13e090006f89332c",
       "origin": "ai"
@@ -361,13 +361,13 @@
       "origin": "ai"
     },
     "dataList[id=MDcFbBb].desc": {
-      "pl": "Odporność na wszystkie atrybuty -0.1 (poza Pożądaniem)",
+      "pl": "Odporność na wszystkie atrybuty -0.1 (poza Żądzą)",
       "kr_sha256": "bbd3b0124f2f87e422e8bff9d298377d0b08b52ba77256ce49af4c7550b2a3d9",
       "en_sha256": "0a0b5a67fedbc41cbe9075430b4f98793edd4d86d3bc92cd2d0aad09ffb08f8a",
       "origin": "ai"
     },
     "dataList[id=MDcFbBb].name": {
-      "pl": "Odporność Atrybutów (poza Pożądaniem)",
+      "pl": "Odporność Atrybutów (poza Żądzą)",
       "kr_sha256": "84716dbb056134e0d6f82f9680ea01568b2c946fd536cab91753a7822931394a",
       "en_sha256": "4967faed1feb35b9d1fd9da50aac983c4e8830f5ff62680c51e3f060763cfff2",
       "origin": "ai"

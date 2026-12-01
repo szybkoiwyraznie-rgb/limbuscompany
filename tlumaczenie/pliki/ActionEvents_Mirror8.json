@@ -19,7 +19,7 @@
       "origin": "ai"
     },
     "dataList[id=971115].options[#0].messageDesc": {
-      "pl": "Test z Przewagą Żądzy i Ochłoty. Sukces daje podarunek E.G.O bez atrybutu (porażka rozpoczyna Spotkanie bojowe)",
+      "pl": "Test z Przewagą Żądzy i Obżarstwa. Sukces daje E.G.O Gift bez atrybutu (porażka rozpoczyna Spotkanie bojowe)",
       "kr_sha256": "f9c01b3ebbd8a056fec881efd805f2feb3c21252833d54be313035f4f38a346e",
       "en_sha256": "bb9f896a2bbd981d64d6b5c9c6386ac79abb08250b16416bb8e9c235a1a4386b",
       "origin": "ai"
@@ -61,7 +61,7 @@
       "origin": "ai"
     },
     "dataList[id=971116].options[#0].messageDesc": {
-      "pl": "Test z Przewagą Żądzy i Ochłoty. Sukces daje podarunek E.G.O bez atrybutu",
+      "pl": "Test z ułatwieniem (Żądza · Obżarstwo): otrzymujesz E.G.O Gift (uniwersalny)",
       "kr_sha256": "e663033003e0c276f37338e6a330349535124c1fd287db52d28067090b2bb540",
       "en_sha256": "2c1e4681eba0ec6802d5a34b99bd592474433864f2ff42a3c48ab21c5aa5e22a",
       "origin": "ai"
@@ -103,7 +103,7 @@
       "origin": "ai"
     },
     "dataList[id=971117].options[#0].messageDesc": {
-      "pl": "Test z Przewagą Lenistwa i Zazdrości. Sukces daje podarunek E.G.O Drgania",
+      "pl": "Test z ułatwieniem (Lenistwo · Zazdrość): otrzymujesz E.G.O Gift (Drżenie)",
       "kr_sha256": "d83fcaf82528aeb638d11d29b91cada526418bd19520737678bdc5dfd34a673a",
       "en_sha256": "339bf0d3e942694928109233a95eae5f103a3956da386dbc5d6a4f3b0e0bead1",
       "origin": "ai"
@@ -133,7 +133,7 @@
       "origin": "ai"
     },
     "dataList[id=971117].options[#2].messageDesc": {
-      "pl": "Test z Przewagą Żądzy i Ochłoty. Sukces daje podarunek E.G.O Drgania",
+      "pl": "Test z ułatwieniem (Żądza · Obżarstwo): otrzymujesz E.G.O Gift (Drżenie)",
       "kr_sha256": "7a19df1a7a9dd7d450e317d2c29fa68df9db1c70823d5012916db1d9bbaf32cd",
       "en_sha256": "1601e5b7a37ca37a2231a22779e54dcd11bdd13c59c4c04dbd8e3feb576c043c",
       "origin": "ai"
@@ -157,7 +157,7 @@
       "origin": "ai"
     },
     "dataList[id=971118].options[#0].messageDesc": {
-      "pl": "Test z Przewagą Lenistwa i Zazdrości. Sukces daje podarunek E.G.O bez atrybutu",
+      "pl": "Test z ułatwieniem (Lenistwo · Zazdrość): otrzymujesz E.G.O Gift (uniwersalny)",
       "kr_sha256": "5bb46253005538a014c9e1fb824722c86440bad704b57b5870ae8b23e3f96029",
       "en_sha256": "ec0cf5fbf65f3496af3993bf8cb02819bd876ab8a64f29ffdc08ad9144002599",
       "origin": "ai"
@@ -199,7 +199,7 @@
       "origin": "ai"
     },
     "dataList[id=971119].options[#0].messageDesc": {
-      "pl": "Test z Przewagą Zazdrości. Sukces daje podarunek E.G.O Charge (porażka rozpoczyna Spotkanie bojowe)",
+      "pl": "Test z Przewagą Zazdrości. Sukces daje E.G.O Gift (Ładunek) (porażka rozpoczyna Spotkanie bojowe)",
       "kr_sha256": "fe5e5b675ea81a7f70d93a9bfb2acfad654b8fcaaf18981449afbe3f002da9d6",
       "en_sha256": "cda2108dfcd55ef7314fb85c6ad53dba3a9ac480b442adc2227746912783d7fb",
       "origin": "ai"
@@ -241,7 +241,7 @@
       "origin": "ai"
     },
     "dataList[id=971120].options[#0].messageDesc": {
-      "pl": "Test z Przewagą Zazdrości. Sukces daje podarunek E.G.O Charge.",
+      "pl": "Test z ułatwieniem (Zazdrość): otrzymujesz E.G.O Gift (Ładunek)",
       "kr_sha256": "91f3823d9de566d88e83a1a929955e0b1039bf882489fc3cc056cdd3eeffda22",
       "en_sha256": "ec92be422807cc6914be5c46eca12634c118dcdfe4747fe0b655f120e43d34fa",
       "origin": "ai"

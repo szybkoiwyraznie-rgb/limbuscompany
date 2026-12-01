@@ -243,7 +243,7 @@
       "en_sha256": "b7f7ed4bde30dea88d29266062e47389c103b12999b58f94497e945acb36fedc"
     },
     "dataList[id=1010501].desc": {
-      "pl": "Przy wywołaniu Wybuchu Wstrząsu na wrogu nakłada 1 [DefenseDown] za każde 4 podniesienia Progu Przełamania (maks. 5 [DefenseDown] na wroga na turę)",
+      "pl": "Przy wywołaniu Wybuchu Drżenia na wrogu nakłada 1 [DefenseDown] za każde 4 podniesienia Progu Przełamania (maks. 5 [DefenseDown] na wroga na turę)",
       "kr_sha256": "69352b2794414f6f9a5371442938bb1fa68d5f93c7b70aca3d2af15ece29c3c4",
       "en_sha256": "d334a938450c67760751c14ab1c9a1b668ce4633bc2907fb1c454b56cd0ed4a9",
       "origin": "ai"
@@ -254,7 +254,7 @@
       "en_sha256": "5dac9d0eb329ec62860f78ac1c4c0fc07e4c064a5f0bc595db3d36f4e834e733"
     },
     "dataList[id=1010521].desc": {
-      "pl": "1 sojusznik z najniższym Maks. HP: za każde 4 podniesienia Progu Przełamania zadane wywołaniem Wybuchu Wstrząsu na wrogu, nakłada w następnej turze 1 [DefenseDown] (maks. 3 [DefenseDown] na wroga na turę)",
+      "pl": "1 sojusznik z najniższym Maks. HP: za każde 4 podniesienia Progu Przełamania zadane wywołaniem Wybuchu Drżenia na wrogu, nakłada w następnej turze 1 [DefenseDown] (maks. 3 [DefenseDown] na wroga na turę)",
       "kr_sha256": "b8acdf8a31610e2d47ad3caabfe93891b26556ef07fb07cefa8f133ca3da42e9",
       "en_sha256": "e891e4728566b532837b4173c83d1b352fdf010f4c66a8d0045e9ae3c3c67037",
       "origin": "ai"
@@ -265,7 +265,7 @@
       "en_sha256": "d4fdb4969fdb0d79856eba1ebaa094357f028873e2822d959abe6dc33b3e47c9"
     },
     "dataList[id=1010601].desc": {
-      "pl": "- Na koniec tury zyskuje 1 Pośpiechu w następnej turze za każde 5 Licznika Ładowania na tej jednostce (maks. 2)\n- Gdy Umiejętność tej jednostki zużywa Licznik Ładowania, nakłada 3 Bariery Ładunku na 1 sojusznika o najniższym obecnym procentowym HP",
+      "pl": "- Na koniec tury zyskuje 1 Pośpiechu w następnej turze za każde 5 Licznika Ładunku na tej jednostce (maks. 2)\n- Gdy Umiejętność tej jednostki zużywa Licznik Ładunku, nakłada 3 Bariery Ładunku na 1 sojusznika o najniższym obecnym procentowym HP",
       "kr_sha256": "10f3674e1262575871f4397bba2ade08b82d77eb93d6605b86f073ec80a91742",
       "en_sha256": "508b810eaa585f31f9ec87da9bdc14fc1eecc14317bc679184974eb6a2c63f41",
       "origin": "ai"
@@ -276,7 +276,7 @@
       "en_sha256": "994b66a1804d8a86a34e0d0d9271e33d7ccd0b630b687e0edb8abe03e682dcdf"
     },
     "dataList[id=1010611].desc": {
-      "pl": "- Na koniec tury zyskuje 1 Pośpiechu w następnej turze za każde 5 Licznika Ładowania na tej jednostce (maks. 3)\n- Gdy Umiejętność tej jednostki zużywa Licznik Ładowania, nakłada 3 Bariery Ładunku na 1 sojusznika o najniższym obecnym procentowym HP",
+      "pl": "- Na koniec tury zyskuje 1 Pośpiechu w następnej turze za każde 5 Licznika Ładunku na tej jednostce (maks. 3)\n- Gdy Umiejętność tej jednostki zużywa Licznik Ładunku, nakłada 3 Bariery Ładunku na 1 sojusznika o najniższym obecnym procentowym HP",
       "kr_sha256": "8412535c6fb365f140da3156db1425f647874c3fbdcbb02e05f17bfce3625d9e",
       "en_sha256": "f26247b2a47448769502d1931dbc0c7b2ecbd1cec1814aa461b887df48673718",
       "origin": "ai"
@@ -287,7 +287,7 @@
       "en_sha256": "994b66a1804d8a86a34e0d0d9271e33d7ccd0b630b687e0edb8abe03e682dcdf"
     },
     "dataList[id=1010621].desc": {
-      "pl": "1 sojusznik z najwyższym Licznikiem Ładowania zadaje więcej obrażeń celom z <sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\">Rozdarciem</link></u></color>, proporcjonalnie do ich Rozdarcia (+1,5% za każde Rozdarcie, maks. +15% obrażeń)",
+      "pl": "1 sojusznik z najwyższym Licznikiem Ładunku zadaje więcej obrażeń celom z <sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\">Rozerwaniem</link></u></color>, proporcjonalnie do ich Rozerwania (+1,5% za każde Rozerwanie, maks. +15% obrażeń)",
       "kr_sha256": "6e2c88c6226d70808dfc154fb67091a7ee32f4e5747ee0bd4d8aa9a18e8bee30",
       "en_sha256": "f0e784879533a6109fac3c5d53ff90b851f1703f41eff7b81e3f242219cee08d",
       "origin": "ai"
@@ -783,7 +783,7 @@
       "origin": "ai"
     },
     "dataList[id=1011521].desc": {
-      "pl": "Umiejętności bazowe Cięcia, Kłucia i Obuchu użyte po raz pierwszy w tej turze przez dowolnego sojusznika zadają po +5% obrażeń (raz na typ wśród wszystkich sojuszników)\n- Tożsamości frakcji Wskaziciela zadają zamiast tego +10% obrażeń\n- Efekt jest rozliczany przed rozpoczęciem ataku",
+      "pl": "Umiejętności bazowe Cięcia, Przebicia i Uderzenia użyte po raz pierwszy w tej turze przez dowolnego sojusznika zadają po +5% obrażeń (raz na typ wśród wszystkich sojuszników)\n- Tożsamości frakcji Wskaziciela zadają zamiast tego +10% obrażeń\n- Efekt jest rozliczany przed rozpoczęciem ataku",
       "kr_sha256": "33bec8b30d810a577968b589be0b70f324464ba94e7dcc6b5a140c6219509482",
       "en_sha256": "ba255b5c2cd23e750684bd9f4005f7edfa9335b387c1f976189a78e142fd9a7c",
       "origin": "ai"
@@ -794,7 +794,7 @@
       "en_sha256": "9e4402f8dc2586aace6b26db1e23748174ba4776f2611df631ec7849eafc7d14"
     },
     "dataList[id=1011521].summary": {
-      "pl": "Umiejętności Cięcia, Kłucia i Obuchu użyte po raz pierwszy w tej turze zadają więcej obrażeń",
+      "pl": "Umiejętności Cięcia, Przebicia i Uderzenia użyte po raz pierwszy w tej turze zadają więcej obrażeń",
       "kr_sha256": "de7b334d3fcd44772b8cbcea605c66ee5b57d560be05891fc76cd2e26fff6998",
       "en_sha256": "669ae06eae195da0955dcf36a96737df05905cbd5238fb2bdf589cceaed56a7c",
       "origin": "ai"
@@ -915,7 +915,7 @@
       "en_sha256": "d93fadd64684d1f7d010e9b1050a368abf9be26cac069567783b3ab3c02d6303"
     },
     "dataList[id=1020201].desc": {
-      "pl": "Zyskuje 1 Licznik Ładowania na koniec ataku",
+      "pl": "Zyskuje 1 Licznik Ładunku na koniec ataku",
       "kr_sha256": "a3644101ea3e5f62300d09cea7bb287ab38a39d58c2b5ae600ad9523cce6765d",
       "en_sha256": "183eb1b7451a311976f107d1318364accfe0ee498c61fbb4a59b9a7e5aeeb9a7",
       "origin": "ai"
@@ -926,7 +926,7 @@
       "en_sha256": "4685f1fc51469cdbf7dcdf754c0526340c3aeeecd1b8cf7fa80253acbf2ef308"
     },
     "dataList[id=1020221].desc": {
-      "pl": "1 Sojusznik z najniższym Maks. HP: wartość zyskiwanych Liczników Ładowania +1",
+      "pl": "1 Sojusznik z najniższym Maks. HP: wartość zyskiwanych Liczników Ładunku +1",
       "kr_sha256": "6daf4ef0b21e4d50503ee35526ae80b07fe3e166782f0ec2c3adca0ba4df90ce",
       "en_sha256": "56fc076ecac3651b56a74016548da377262685b65ab2970892774c5b7d401f74",
       "origin": "ai"
@@ -959,7 +959,7 @@
       "en_sha256": "bf1366396ac7868ca03496efd043b6dd15c5f89e92bb6c6be62d3d5c264bcf39"
     },
     "dataList[id=1020401].desc": {
-      "pl": "Na początku walki odzyskuje 15 Poczytalności dla 2 sojuszników z najniższą Poczytalnością.\nJeżeli celem jest Fanatyk Korporacji N, nakłada 1 Fanatyzmu",
+      "pl": "Na początku walki odzyskuje 15 Poczytalności dla 2 sojuszników z najniższą Poczytalnością.\nJeżeli celem jest Fanatyk N Corp., nakłada 1 Fanatyzmu",
       "kr_sha256": "18a81f955074d3cf532ff9199f25871cb8789b4b61775d1b40f2b140e4e58779",
       "en_sha256": "ff44c747dfcbc5b2aaa13cdab3c43b3c63b3f3b3321bb2b3ef5eabd9fe47bbaf",
       "origin": "ai"
@@ -970,7 +970,7 @@
       "en_sha256": "62adbe1a2950f1f13be7d6bdf22daac8ce0b1a01db2d4015b30e858a1bd86ecb"
     },
     "dataList[id=1020421].desc": {
-      "pl": "Na początku walki odzyskuje 15 Poczytalności dla 1 sojusznika z najniższą Poczytalnością.\nJeżeli celem jest Fanatyk Korporacji N, nakłada 1 Fanatyzmu",
+      "pl": "Na początku walki odzyskuje 15 Poczytalności dla 1 sojusznika z najniższą Poczytalnością.\nJeżeli celem jest Fanatyk N Corp., nakłada 1 Fanatyzmu",
       "kr_sha256": "c84655e2c5121995752896b8a3e002b71c5ed6f1b527a866dcfc53ae92660051",
       "en_sha256": "18d8a7172ba103b52952c4aaa42b45f418ea61691a95f058b9d5a70580165233",
       "origin": "ai"
@@ -1014,7 +1014,7 @@
       "en_sha256": "0277479250c004003c65e1d305b9495ea9b3216f30d6cf61bfb6f08474914fe9"
     },
     "dataList[id=1020601].desc": {
-      "pl": "Gdy atakuje atrybutem Słabości lub Wrażliwości (przy odporności powyżej 1), zyskuje przed atakiem <sprite name=\"Breath\"><color=#f8c200><u><link=\"Breath\">Oddech</link></u></color> w liczbie <sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\">Rozdarcia</link></u></color> celu (maks. 20 na turę)",
+      "pl": "Gdy atakuje atrybutem Słabości lub Wrażliwości (przy odporności powyżej 1), zyskuje przed atakiem <sprite name=\"Breath\"><color=#f8c200><u><link=\"Breath\">Oddech</link></u></color> w liczbie <sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\">Rozerwania</link></u></color> celu (maks. 20 na turę)",
       "kr_sha256": "a85e311781022e22bbc57a5b670174b627610b2411c6cb86cecf88d8eb44b9e7",
       "en_sha256": "6353e05aeeb4ebddd80137021f0ce0b0a438a3a4015f32e19c0d18c5bc9fa591",
       "origin": "ai"
@@ -1025,13 +1025,13 @@
       "en_sha256": "299c41061eb05472bc2d0e45416c872e4fa56eab8df223936702524f8bcc0050"
     },
     "dataList[id=1020601].summary": {
-      "pl": "Gdy atakuje atrybutem Słabości lub Wrażliwości, zyskuje przed atakiem Oddech w liczbie Rozdarcia celu",
+      "pl": "Gdy atakuje atrybutem Słabości lub Wrażliwości, zyskuje przed atakiem Oddech w liczbie Rozerwania celu",
       "kr_sha256": "a455bec7a175a1c517f7c6d3d3c03bfb843163ae0924635adc12f3ea1f7e4957",
       "en_sha256": "30e97fd3f001ee0a6fb25842485ee2e51414c0aafd1d511d16da958331405e77",
       "origin": "ai"
     },
     "dataList[id=1020621].desc": {
-      "pl": "1 Sojusznik z najwyższą Szybkością: gdy atakuje atrybutem Wrażliwości (przy odporności powyżej 1.5), zadaje obrażenia proporcjonalnie do <sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\">Rozdarcia</link></u></color> celu\n(Za każde 1 Rozdarcie 1.5%. Maks. 15%)",
+      "pl": "1 Sojusznik z najwyższą Szybkością: gdy atakuje atrybutem Wrażliwości (przy odporności powyżej 1.5), zadaje obrażenia proporcjonalnie do <sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\">Rozerwania</link></u></color> celu\n(Za każde 1 Rozerwanie 1.5%. Maks. 15%)",
       "kr_sha256": "4ab4224e647baa2e18e1235aae3453ce2173fb4009cc2b36dd726b165dd0a0f4",
       "en_sha256": "1a3b342541eb526c52dcf876f4bc89ab8255bc96c45e1edf707801f2f9351eba",
       "origin": "ai"
@@ -1042,13 +1042,13 @@
       "en_sha256": "58a8bc4a7eb1ffda42fb103ff5e41aa125616cc92b36d5b63201c01b10764ec1"
     },
     "dataList[id=1020621].summary": {
-      "pl": "1 Sojusznik z najwyższą Szybkością: gdy atakuje atrybutem Wrażliwości, zadaje obrażenia proporcjonalnie do Rozdarcia celu",
+      "pl": "1 Sojusznik z najwyższą Szybkością: gdy atakuje atrybutem Wrażliwości, zadaje obrażenia proporcjonalnie do Rozerwania celu",
       "kr_sha256": "d3ffdd86f5e747ab13ee4a5e4c2f5341b265af371e8a8ea6ed752de6bc7f75a5",
       "en_sha256": "011117fbf4335bc39ed728bc08cc3b6774959f4be1a149216fa42944abdadc61",
       "origin": "ai"
     },
     "dataList[id=1020631].desc": {
-      "pl": "1 Sojusznik z najwyższą Szybkością: gdy atakuje atrybutem <style=\"highlight\">Słabości lub Wrażliwości (przy odporności powyżej 1)</style>, zadaje obrażenia proporcjonalnie do <sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\">Rozdarcia</link></u></color> celu\n(Za każde 1 Rozdarcie 1.5%. Maks. 15%)\n<style=\"highlight\">Jeżeli sojusznik, który otrzymał ten efekt, jest Fikserem Stowarzyszenia Seven, zadaje dodatkowe obrażenia\n(Za każde 1 Rozdarcie 0.5%. Maks. 5%)</style>",
+      "pl": "1 Sojusznik z najwyższą Szybkością: gdy atakuje atrybutem <style=\"highlight\">Słabości lub Wrażliwości (przy odporności powyżej 1)</style>, zadaje obrażenia proporcjonalnie do <sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\">Rozerwania</link></u></color> celu\n(Za każde 1 Rozerwanie 1.5%. Maks. 15%)\n<style=\"highlight\">Jeżeli sojusznik, który otrzymał ten efekt, jest Fikserem Stowarzyszenia Seven, zadaje dodatkowe obrażenia\n(Za każde 1 Rozerwanie 0.5%. Maks. 5%)</style>",
       "kr_sha256": "b1961f5c20d66ade15b4c71124877143bb41f3f2e6850e4bd2d16aee6a132919",
       "en_sha256": "e8e46b6a6d8bb69e7e70e6fe3edf831cb36f2b5047a93c1491370c6d1d0471d6",
       "origin": "ai"
@@ -1059,7 +1059,7 @@
       "en_sha256": "58a8bc4a7eb1ffda42fb103ff5e41aa125616cc92b36d5b63201c01b10764ec1"
     },
     "dataList[id=1020631].summary": {
-      "pl": "1 Sojusznik z najwyższą Szybkością: gdy atakuje atrybutem Słabości lub Wrażliwości, zadaje obrażenia proporcjonalnie do Rozdarcia celu\nJeżeli sojusznik jest Fikserem Stowarzyszenia Seven, zadaje dodatkowe obrażenia",
+      "pl": "1 Sojusznik z najwyższą Szybkością: gdy atakuje atrybutem Słabości lub Wrażliwości, zadaje obrażenia proporcjonalnie do Rozerwania celu\nJeżeli sojusznik jest Fikserem Stowarzyszenia Seven, zadaje dodatkowe obrażenia",
       "kr_sha256": "8ba385ae930ede88969a08621af29ce5a90c23f63aef57536dcdbce56fe0d63c",
       "en_sha256": "0568629148a1c62658e252a254e66e070f7f6daf1f4d0e2ace5eccf4315bc02e",
       "origin": "ai"
@@ -1541,7 +1541,7 @@
       "en_sha256": "289fc1053a465833f8a234dc082942b73e53c35b6d4551c432b8d6be2b4be06d"
     },
     "dataList[id=1021601].summary": {
-      "pl": "Uruchamia dodatkowy atak\nPrzy trafieniu ponownie użytych monet zadaje obrażenia Gniewu proporcjonalnie do Mocy Podpalenia",
+      "pl": "Uruchamia dodatkowy atak\nPrzy trafieniu ponownie użytych monet zadaje obrażenia Gniewu proporcjonalnie do Mocy Oparzenia",
       "kr_sha256": "80280a9387b2fcbd5f88ced04527fabc82a9fc8146397c781b2bdc5d1452337a",
       "en_sha256": "aebfdead257f5e81a04e71e1076e4aa10e2ed02ff8da0729cd021baf4e4cc065",
       "origin": "ai"
@@ -1564,7 +1564,7 @@
       "en_sha256": "38c417860c0be56d5559c25d95d8691f05677252c87f7c8efb843c5c4b4feea3"
     },
     "dataList[id=1021602].summary": {
-      "pl": "Otrzymuje mniej obrażeń od efektów Podpalenia",
+      "pl": "Otrzymuje mniej obrażeń od efektów Oparzenia",
       "kr_sha256": "2faa34b994fa82a3fa60d5000638480e419c97cdd9f6c418ba117679fa6941eb",
       "en_sha256": "327168500102ef15b94b1cf3b7292e36e92e6b18ea0a1a3b80de7d1a958fdf54",
       "origin": "ai"
@@ -1598,7 +1598,7 @@
       "en_sha256": "289fc1053a465833f8a234dc082942b73e53c35b6d4551c432b8d6be2b4be06d"
     },
     "dataList[id=1021611].summary": {
-      "pl": "Jeżeli ma Wyczucie Walki, zyskuje Trumnę Ognistego Motyla\nUruchamia dodatkowy atak\nPrzy trafieniu ponownie użytych monet zadaje obrażenia Gniewu proporcjonalnie do Mocy Podpalenia",
+      "pl": "Jeżeli ma Wyczucie Walki, zyskuje Trumnę Ognistego Motyla\nUruchamia dodatkowy atak\nPrzy trafieniu ponownie użytych monet zadaje obrażenia Gniewu proporcjonalnie do Mocy Oparzenia",
       "kr_sha256": "5a6c9ccd563621187a5bf062597fbfcaa002e47d8cd41d72c1b77fe76221bba5",
       "en_sha256": "eef895e29296b00cb537e2dc0a6367e8eaf4ae063fd64feb96284b4b48deb36b",
       "origin": "ai"
@@ -1632,7 +1632,7 @@
       "en_sha256": "b09fca3c7e77b7c4feb3242aa9aef27b1850b7aab95196752db4f73c2f30ed0c"
     },
     "dataList[id=1030121].desc": {
-      "pl": "1 Sojusznik z najwyższą Poczytalnością: Umiejętności Kłucia zadają +10% obrażeń",
+      "pl": "1 Sojusznik z najwyższą Poczytalnością: Umiejętności Przebicia zadają +10% obrażeń",
       "kr_sha256": "efa3a773476c98abff6edf07f3ea532e5d8efe79a0198f9928fd6ca8b2c1a098",
       "en_sha256": "ecf26b8b150f20c0474c2b2cfc043486b387b37ceb71a21f88d096ac88a5df38",
       "origin": "ai"
@@ -1643,7 +1643,7 @@
       "en_sha256": "be91940b79f469101df9a50544b6873aa5509a12f1f93f1cb5e3be3990d344b3"
     },
     "dataList[id=1030201].desc": {
-      "pl": "Na początku walki zwiększa w tej turze Licznik Ładowania o (Rezonans Przygnębienia / 3)",
+      "pl": "Na początku walki zwiększa w tej turze Licznik Ładunku o (Rezonans Przygnębienia / 3)",
       "kr_sha256": "c3d6c4f7e661a37840923407ad670462b0fff761a85c5f9d8642d83615f72948",
       "en_sha256": "b24101363dbaab4f193794c1755642287ee39955a97b35d9183862a7243e815e",
       "origin": "ai"
@@ -1687,7 +1687,7 @@
       "en_sha256": "d54e0aac45a3fe375419d87dc91bf999fc716176acdaa76ad181d527ad7443fa"
     },
     "dataList[id=1030401].desc": {
-      "pl": "Nakłada o 1 więcej Licznika Wstrząsu na cele z Gwoździami\nJeżeli ta jednostka ma Fanatyzm, nakłada o 1 więcej Gwoździ",
+      "pl": "Nakłada o 1 więcej Licznika Drżenia na cele z Gwoździami\nJeżeli ta jednostka ma Fanatyzm, nakłada o 1 więcej Gwoździ",
       "kr_sha256": "06d7d992b20fb5ad2ff3a240787fda6e1ab77f27de62cdaf6967d9fd4f296a1f",
       "en_sha256": "47b2037c923801349f13edc94454331f4dd014c526bf685a4aa1c6d526056ca5",
       "origin": "ai"
@@ -1951,7 +1951,7 @@
       "en_sha256": "c55ac272b333d30670cff6f85346bd3afaca4e51f8664602008da2a72f783c87"
     },
     "dataList[id=1031121].desc": {
-      "pl": "1 Sojusznik z najwyższą Szybkością: po wygranym Starciu z wrogiem mającym [Combustion] lub Specjalne Podpalenie, zyskuje w następnej turze 1 [Agility] (1 raz na turę)",
+      "pl": "1 Sojusznik z najwyższą Szybkością: po wygranym Starciu z wrogiem mającym [Combustion] lub Specjalne Oparzenie, zyskuje w następnej turze 1 [Agility] (1 raz na turę)",
       "kr_sha256": "0831c717f6ba3e7f3f89f61accff693aff7bb0aac3ee87b329b17ef3be63845e",
       "en_sha256": "c2753b078146d08dbb6ea66f573ffe7710e6cba9cfde7506cb07f3c1b5a033cf",
       "origin": "ai"
@@ -1962,7 +1962,7 @@
       "en_sha256": "5a4f094db5681fbac003e18a119793612ee17e3d5b2eabd12a775ca092a40f8b"
     },
     "dataList[id=1031131].desc": {
-      "pl": "1 Sojusznik z najwyższą Szybkością: po wygranym Starciu z wrogiem mającym [Combustion] lub Specjalne Podpalenie, zyskuje w następnej turze 1 [Agility] (1 raz na turę)\n<style=\"highlight\">- Jeżeli cel ma 20+ Mocy [Combustion], zyskuje dodatkowo 1 [Agility]</style>",
+      "pl": "1 Sojusznik z najwyższą Szybkością: po wygranym Starciu z wrogiem mającym [Combustion] lub Specjalne Oparzenie, zyskuje w następnej turze 1 [Agility] (1 raz na turę)\n<style=\"highlight\">- Jeżeli cel ma 20+ Mocy [Combustion], zyskuje dodatkowo 1 [Agility]</style>",
       "kr_sha256": "bac7bc6a36500bee089f25c06ce33938e3b5b4577abde63054288cff02771499",
       "en_sha256": "3d3b84d24adcde3fcb9670360085a7e8be47a316a4eca6ab9b2ca32cef597079",
       "origin": "ai"
@@ -2437,7 +2437,7 @@
       "en_sha256": "5d763be35e9c83edb24de2a100eb82babdd71aabede4c877310adb9995fd4a90"
     },
     "dataList[id=1040221].desc": {
-      "pl": "1 Sojusznik z najniższym Maks. HP nakłada o 1 więcej Rozdarcia",
+      "pl": "1 Sojusznik z najniższym Maks. HP nakłada o 1 więcej Rozerwania",
       "kr_sha256": "798ca337d082c7de514e65eb2640acefdc70323c52e6947895ce81e2223aa575",
       "en_sha256": "a7b64b98827a81e4410bbf0628a7c753835c80c34a884a9d4023691044289a4a",
       "origin": "ai"
@@ -2492,7 +2492,7 @@
       "en_sha256": "3df4847f2cad4e11d047bfcc43694f44078ad4a523511eec38d64d3e27f82734"
     },
     "dataList[id=1040501].desc": {
-      "pl": "Po pokonaniu wroga zyskuje +2 Licznika Ładowania (maks. 3 razy na turę)",
+      "pl": "Po pokonaniu wroga zyskuje +2 Licznika Ładunku (maks. 3 razy na turę)",
       "kr_sha256": "811947bfacd791ebfa164c6044c4486e9eb897df8e562fa9e107bc82bb692a21",
       "en_sha256": "b6debf75d8f7236c04e14c5fd60181d00f82e2a92e37608a662a84c3ca711dad",
       "origin": "ai"
@@ -2503,7 +2503,7 @@
       "en_sha256": "afecd9a08c5a537a92dee499c10c96cf12c96c7021b15e395dca4249aac8b4d1"
     },
     "dataList[id=1040521].desc": {
-      "pl": "Gdy Sojusznik z najniższym Maks. HP pokonuje wroga, zyskuje +2 Licznika Ładowania (1 raz na turę)",
+      "pl": "Gdy Sojusznik z najniższym Maks. HP pokonuje wroga, zyskuje +2 Licznika Ładunku (1 raz na turę)",
       "kr_sha256": "4a69c5b7c07d4c7f796c36d472297daa8366be162092272d49bc9bd9ce5dd672",
       "en_sha256": "03fb578e82fa6fb23f24469abea385409ff31a2a22573299f95de3eee969b92b",
       "origin": "ai"
@@ -2731,7 +2731,7 @@
       "en_sha256": "5ac2d932ba8373b530b4620a766972d0f061b5d6bb6c84010ec82ae4e4fa5568"
     },
     "dataList[id=1041002].summary": {
-      "pl": "Zyskując Licznik Ładowania, zamiast tego zyskuje Czerwone Oczy lub Skruchę",
+      "pl": "Zyskując Licznik Ładunku, zamiast tego zyskuje Czerwone Oczy lub Skruchę",
       "kr_sha256": "167e7d9049e34f95f533fe4931c5884b4ba95e8aa0ea8e108776c891e291b0ea",
       "en_sha256": "6a67ac433c75cbf8f442d976c4568a29c0e314c010192622e611c30900e8ea6d",
       "origin": "ai"
@@ -3148,7 +3148,7 @@
       "en_sha256": "a5c91dd6b34ad0944e3f17a455573756649721840599d57e316090faaae24f07"
     },
     "dataList[id=1041621].summary": {
-      "pl": "Zwiększa podniesienie Progu Przełamania przez Wybuch Wstrząsu\nPrzy trafieniu nakłada Moc Wstrząsu",
+      "pl": "Zwiększa podniesienie Progu Przełamania przez Wybuch Drżenia\nPrzy trafieniu nakłada Moc Drżenia",
       "kr_sha256": "ac6b4e1ed78cb511a1c614a99932e7a75c37c582938475c5083db539d0f572b2",
       "en_sha256": "0f50d98c5e98188f19ef4e4f3815608ec5c0635a4e3f2f7f7c2b2458f91e6e5b",
       "origin": "ai"
@@ -3176,7 +3176,7 @@
       "en_sha256": "838557924a5cdfb2f10f233635223e79be8443aef62f9d176cfe18787a2e8b03"
     },
     "dataList[id=1050201].desc": {
-      "pl": "Przy trafieniu nakłada 1 Podpalenia na losowego wroga. (maks. 4 razy)",
+      "pl": "Przy trafieniu nakłada 1 Oparzenia na losowego wroga. (maks. 4 razy)",
       "kr_sha256": "56fb7aad074f2e7eb60f8ca8b2a8d536f04e973eb17ff339b27d29772a87f7d9",
       "en_sha256": "46b8f41aae2917f3be496a92ff6e8c23203607f724a5482485db9bef39ddd132",
       "origin": "ai"
@@ -3187,7 +3187,7 @@
       "en_sha256": "b2a13762a26ba3562a8f71e9fc626cc5e8e9777f33bc3d755b58680a846dcd3a"
     },
     "dataList[id=1050221].desc": {
-      "pl": "1 Sojusznik z najniższą Szybkością nakłada o 1 więcej Podpalenia.",
+      "pl": "1 Sojusznik z najniższą Szybkością nakłada o 1 więcej Oparzenia.",
       "kr_sha256": "36a4f958882565a86a478965d6ca01e2ef99f61600ead505d90bb816bf172d39",
       "en_sha256": "305ee9434b1e892e90c5c5dbb4ad4a7f106035aa1efbf54a21f5d5c9f55504a4",
       "origin": "ai"
@@ -3198,7 +3198,7 @@
       "en_sha256": "46f162c874f2c55d0165a9a21c59e46b6197bf90982d31b80abb2896f685e46f"
     },
     "dataList[id=1050301].desc": {
-      "pl": "Przy trafieniu zyskuje +1 Licznika Ładowania. (maks. 6 razy)",
+      "pl": "Przy trafieniu zyskuje +1 Licznika Ładunku. (maks. 6 razy)",
       "kr_sha256": "052f70ceb51fb1ff97577a2d941e83b29cde7a26f7a114c41914ab2f14c8b8e7",
       "en_sha256": "664611739c976f1768baa193ac13ab0a827e1d4391f1e48e1d49dbc4ad7ae8b6",
       "origin": "ai"
@@ -3209,7 +3209,7 @@
       "en_sha256": "6f78a3ddf3f01db900c51d7bd35e696c224619fd91a89115357e37e84020b64e"
     },
     "dataList[id=1050321].desc": {
-      "pl": "1 Sojusznik z najniższą Szybkością nakłada o 1 więcej Rozdarcia.",
+      "pl": "1 Sojusznik z najniższą Szybkością nakłada o 1 więcej Rozerwania.",
       "kr_sha256": "32b8a1a3d3bd90d7e252c0f95c114d8d750bdbb9a61cecc032a1a120b10af6a9",
       "en_sha256": "ade4ecca70b223e6d3cdd712ceeb7fa9057c1c45439f59d0b7e778f8d287688a",
       "origin": "ai"
@@ -3231,7 +3231,7 @@
       "en_sha256": "39fd0e739858363255001aa7668e7a959a9b5380a8002ae50f441c06d49fcd57"
     },
     "dataList[id=1050421].desc": {
-      "pl": "1 Sojusznik z najniższym obecnym HP, jeżeli ma poniżej 50% HP, zyskuje 1 Wzrostu Mocy Ataku i 1 Ochrony. Jeżeli tą jednostką jest Fanatyk Korp. N, zyskuje dodatkowo 1 Fanatyzmu",
+      "pl": "1 Sojusznik z najniższym obecnym HP, jeżeli ma poniżej 50% HP, zyskuje 1 Wzrostu Mocy Ataku i 1 Ochrony. Jeżeli tą jednostką jest Fanatyk N Corp., zyskuje dodatkowo 1 Fanatyzmu",
       "kr_sha256": "876b0e898d593cac1ba2474bb5ed171cc2ffddd999be2330b43e6131d3a2a77d",
       "en_sha256": "f535e8c2c457a829d940e1cd92d2f1fb46204cac2cef5a0e8941fbe44b3fec85",
       "origin": "ai"
@@ -3264,7 +3264,7 @@
       "en_sha256": "fda34aff7115a4d90b7bca94f6d300453bd5e7d35e258bb25bec994ab85e0f1a"
     },
     "dataList[id=1050601].desc": {
-      "pl": "Na koniec tury Maks. Szybkość +2 (maks. 6) w następnej turze za każde 5 Licznika Ładowania.",
+      "pl": "Na koniec tury Maks. Szybkość +2 (maks. 6) w następnej turze za każde 5 Licznika Ładunku.",
       "kr_sha256": "ce927a6141c5011f8a25af5b192f32d06ad5b8f9ab95c9e6b7d1e7f7abc3e2d1",
       "en_sha256": "f0a77b14b883d9df8cccd6e1927d58fd0d6c58fd2d8247efb4557ce217702f5c",
       "origin": "ai"
@@ -3275,7 +3275,7 @@
       "en_sha256": "23dc191a1a58ce1f5adcfd907d8834d475777e42a6a25d8d161fd4ebfa54e19e"
     },
     "dataList[id=1050621].desc": {
-      "pl": "Na koniec tury 1 Sojusznik z najwyższym Licznikiem Ładowania zyskuje Maks. Szybkość +1 (maks. 3) w następnej turze za każde 5 Licznika Ładowania",
+      "pl": "Na koniec tury 1 Sojusznik z najwyższym Licznikiem Ładunku zyskuje Maks. Szybkość +1 (maks. 3) w następnej turze za każde 5 Licznika Ładunku",
       "kr_sha256": "ce7b075dc985c02f442e4f3a5935606fd9ef916de3750d5701e76a7fda51a6a3",
       "en_sha256": "02a4a2ba281907eb51523a5b17552c598658de4b4db4deadcea6837d214224d8",
       "origin": "ai"
@@ -3425,7 +3425,7 @@
       "origin": "ai"
     },
     "dataList[id=1051001].desc": {
-      "pl": "Za każdym razem, gdy inny sojusznik odrzuca Umiejętność, nakłada 1 [KnowledgeTraining] jemu i sobie (1 raz na Umiejętność, 3 razy na turę)\nNa koniec tury zyskuje w następnej turze Wzrost Obrażeń Kłucia i Obuchowych równy liczbie innych sojuszników, którzy odrzucili Umiejętności (maks. 3)",
+      "pl": "Za każdym razem, gdy inny sojusznik odrzuca Umiejętność, nakłada 1 [KnowledgeTraining] jemu i sobie (1 raz na Umiejętność, 3 razy na turę)\nNa koniec tury zyskuje w następnej turze Wzrost Obrażeń Przebicia i Uderzenia równy liczbie innych sojuszników, którzy odrzucili Umiejętności (maks. 3)",
       "kr_sha256": "efdcc9636870c398612a057ed5c9423c792568464766e34e1305b986a51aecea",
       "en_sha256": "bf3208d404f5df74af4514fce339b3b5b2fc362099e82e6f38e9aa4701155ee1",
       "origin": "ai"
@@ -3665,7 +3665,7 @@
       "en_sha256": "688cc8cc06866b4e4384b7a8a74f3fcfc0d2090af66e54840d12676a26a04e9d"
     },
     "dataList[id=1051421].desc": {
-      "pl": "Stosuje poniższe efekty w tej turze (maks. 2 razy na spotkanie)\n- Na koniec ataku sojuszniczą podstawową Umiejętnością Kłucia ten sojusznik odzyskuje HP równe 10% zadanych obrażeń HP tym atakiem\n- Jeżeli wszystkie podstawowe Umiejętności ataku wyposażone w sloty Umiejętności sojuszników są Umiejętnościami Kłucia, na koniec tury wszyscy sojusznicy odzyskują 10 Poczytalności",
+      "pl": "Stosuje poniższe efekty w tej turze (maks. 2 razy na spotkanie)\n- Na koniec ataku sojuszniczą podstawową Umiejętnością Przebicia ten sojusznik odzyskuje HP równe 10% zadanych obrażeń HP tym atakiem\n- Jeżeli wszystkie podstawowe Umiejętności ataku wyposażone w sloty Umiejętności sojuszników są Umiejętnościami Przebicia, na koniec tury wszyscy sojusznicy odzyskują 10 Poczytalności",
       "kr_sha256": "466f25d5607a611159c82b1b4588cddf4e6fb7f11f9fea97c2c03912451434a7",
       "en_sha256": "63381d0c3437a9db599ae334ded65504960fcb9ca18b97778329c746c038a8e0",
       "origin": "ai"
@@ -3775,7 +3775,7 @@
       "en_sha256": "59f994ffa301d768f2cedf71ca62191f90f17d1f9522c581754eff04b9c37d82"
     },
     "dataList[id=1060401].desc": {
-      "pl": "Przy 30+ Poczytalności podstawowe Umiejętności ataku nakładają o 1 więcej Podpalenia swoimi efektami i monet.",
+      "pl": "Przy 30+ Poczytalności podstawowe Umiejętności ataku nakładają o 1 więcej Oparzenia swoimi efektami i monet.",
       "kr_sha256": "d422ac7149c6457f49cfc54607117e2dfb863b44d11984d0c147ca60de18c472",
       "en_sha256": "f0f5614dea34909ff266fa8fd8d00f402d1848b923ebb9cfba9bdb9c8f72d19e",
       "origin": "ai"
@@ -3786,7 +3786,7 @@
       "en_sha256": "8a6d65ed278f1e123aabe6fd32ab16248795bee030048dffd67a2cc3c2857beb"
     },
     "dataList[id=1060421].desc": {
-      "pl": "1 Sojusznik z najwyższą Poczytalnością nakłada o 1 więcej Podpalenia podstawowymi Umiejętnościami ataku i ich efektami.",
+      "pl": "1 Sojusznik z najwyższą Poczytalnością nakłada o 1 więcej Oparzenia podstawowymi Umiejętnościami ataku i ich efektami.",
       "kr_sha256": "2081df0481f1b795202902ab7e693e9b3fd4a77fb8e8db1501c244589b283ecd",
       "en_sha256": "3400d71205df950ea41bb09b831bbac277b9bfca6865d293f2be97a318cb2bc4",
       "origin": "ai"
@@ -3797,7 +3797,7 @@
       "en_sha256": "7f21d990cd3f64d62bfb42f0f0f12ab6b44b5eb2c4551df2d6c65ebed5ef055a"
     },
     "dataList[id=1060501].desc": {
-      "pl": "Przy trafieniu, jeżeli ma mniej niż 20% HP, odzyskuje 90% Maks. HP i zyskuje 1 Ampułkę Korp. K.\nPo uruchomieniu tego efektu zyskuje 1 Wrażliwości co turę do końca walki. (1 raz na walkę)",
+      "pl": "Przy trafieniu, jeżeli ma mniej niż 20% HP, odzyskuje 90% Maks. HP i zyskuje 1 Ampułkę K Corp.\nPo uruchomieniu tego efektu zyskuje 1 Wrażliwości co turę do końca walki. (1 raz na walkę)",
       "kr_sha256": "f9cfbfafe70a5bb9c0e9bfbc491f865a822be77f7dc062e3f136acd3f1db44ff",
       "en_sha256": "53cd67829da49f8847a284773825932e5c707d6b86d859d86e2c565f9feb3fdc",
       "origin": "ai"
@@ -3808,7 +3808,7 @@
       "en_sha256": "3100de666bf822d9d6cdaeff3aa11115096982c4da08910720a9296b1b244afd"
     },
     "dataList[id=1060521].desc": {
-      "pl": "Na początku walki daje 2 Ampułki Korp. K 1 Sojusznikowi z najniższym procentem HP.",
+      "pl": "Na początku walki daje 2 Ampułki K Corp. 1 Sojusznikowi z najniższym procentem HP.",
       "kr_sha256": "539c99deed713d10c64f388650d4ad4bd42c097631f893c5ee93d533560e53a6",
       "en_sha256": "d803028a8aac39f82290602710b5956c571fb3e0443e5b30aaad40decadb2431",
       "origin": "ai"
@@ -3819,7 +3819,7 @@
       "en_sha256": "993655e3763ba7ca6481bd0dcb85ab85b6f07d563e22f0fd7368b042acb55a1b"
     },
     "dataList[id=1060601].desc": {
-      "pl": "Na początku walki przy 5+ Liczniku Ładowania zyskuje 2 Pośpiechu w następnej turze",
+      "pl": "Na początku walki przy 5+ Liczniku Ładunku zyskuje 2 Pośpiechu w następnej turze",
       "kr_sha256": "fe0b2977788f9358978c0c36660423f6aa63695194fc186a0ba20fc9804e0684",
       "en_sha256": "bfc1d20cf2fb1ca93d21b536db473ba9c2d85f37a8bef001f703d0215226c00d",
       "origin": "ai"
@@ -3830,7 +3830,7 @@
       "en_sha256": "09ebdbb11a5413fac20589f4139095dad89722696ba27c7612c778298da0fc43"
     },
     "dataList[id=1060621].desc": {
-      "pl": "Sojusznik z najniższą Szybkością zyskuje 2 Pośpiechu w następnej turze, jeżeli na początku walki ma 5+ Licznika Ładowania",
+      "pl": "Sojusznik z najniższą Szybkością zyskuje 2 Pośpiechu w następnej turze, jeżeli na początku walki ma 5+ Licznika Ładunku",
       "kr_sha256": "5bb84b8abadd58d74180dd5bc0c8d286a29be1f0e17e7a247e666077844a0a0b",
       "en_sha256": "1909927b962f9bd0e67476c63e9a3840779192f5cda1af2495d9307c9a7c8326",
       "origin": "ai"
@@ -4328,7 +4328,7 @@
       "en_sha256": "eb747c585a435f2803447b247def3429f558f9fdb1c2cf7d11f1338ae5dd81fc"
     },
     "dataList[id=1070301].desc": {
-      "pl": "W następnej turze zyskuje Licznik Ładowania równy (Rezonans Gniewu).\nPrzy 5+ Liczniku Ładowania zyskuje 1 [Agility] i Wzrost Mocy Ataku.",
+      "pl": "W następnej turze zyskuje Licznik Ładunku równy (Rezonans Gniewu).\nPrzy 5+ Liczniku Ładunku zyskuje 1 [Agility] i Wzrost Mocy Ataku.",
       "kr_sha256": "4e004305c25f57984c60769d33805e3a83da67feb66419b230e5fe1c3dc08522",
       "en_sha256": "2af21b122293892de806de17bec157fe414a3dc833f9255fb43303eecf2ff321",
       "origin": "ai"
@@ -4339,7 +4339,7 @@
       "en_sha256": "c175c6c76eca72da9e19bbdbf6e968bc78910985986ca537f5ac6fd87785ed6c"
     },
     "dataList[id=1070321].desc": {
-      "pl": "1 Sojusznik z najwyższą Szybkością zadaje +10% obrażeń Umiejętnościami Kłucia",
+      "pl": "1 Sojusznik z najwyższą Szybkością zadaje +10% obrażeń Umiejętnościami Przebicia",
       "kr_sha256": "ef7c0240427c509b495fabb63c37eb1dffae0dd83e483d3ea51caf990bcac81b",
       "en_sha256": "c2b8aef67b21711df0b38b22cc95d0283cdd6c65776ae421e07ccca0eabbe7bd",
       "origin": "ai"
@@ -4394,7 +4394,7 @@
       "en_sha256": "19df7709f86eda17ce94eafac5cf3b505ce70890b14b2dcb0d8447780e2f6e24"
     },
     "dataList[id=1070601].desc": {
-      "pl": "Atakując rodzajem obrażeń, na który cel jest Wrażliwy (Odporność powyżej 1.5), nakłada o 1 więcej Rozdarcia efektami Umiejętności",
+      "pl": "Atakując rodzajem obrażeń, na który cel jest Wrażliwy (Odporność powyżej 1.5), nakłada o 1 więcej Rozerwania efektami Umiejętności",
       "kr_sha256": "062768a94470fbd83326d819cdd83174c0b8b54d00048af54a4021103a277d37",
       "en_sha256": "74efe4ce703a34780f57ddebfd69cf322a0f7468e902414c73a990d5b76a7a73",
       "origin": "ai"
@@ -4405,13 +4405,13 @@
       "en_sha256": "fc10d2b74b5b64de5104ac4c98bbcf6e712446920d9b286583bb7855e20831be"
     },
     "dataList[id=1070601].summary": {
-      "pl": "Atakując rodzajem obrażeń, na który cel jest Wrażliwy, nakłada o 1 więcej Rozdarcia",
+      "pl": "Atakując rodzajem obrażeń, na który cel jest Wrażliwy, nakłada o 1 więcej Rozerwania",
       "kr_sha256": "8621c90c8f365120280a8052fe7db7074b44b32acd34fac7c72d59eba7813ab8",
       "en_sha256": "67bdd7af9677e756bed39a1abd3ef927476e378c6ef07eca266b904ac46596ba",
       "origin": "ai"
     },
     "dataList[id=1070611].desc": {
-      "pl": "Atakując rodzajem obrażeń, na który cel jest Wrażliwy (Odporność powyżej 1.5), nakłada o 1 więcej Rozdarcia efektami Umiejętności\n<style=\"highlight\">Na początku walki, jeżeli jest 4 lub więcej ocalałych Fikserów Stowarzyszenia Seven łącznie z tą jednostką, powyższy efekt nakłada o 1 więcej Rozdarcia</style>",
+      "pl": "Atakując rodzajem obrażeń, na który cel jest Wrażliwy (Odporność powyżej 1.5), nakłada o 1 więcej Rozerwania efektami Umiejętności\n<style=\"highlight\">Na początku walki, jeżeli jest 4 lub więcej ocalałych Fikserów Stowarzyszenia Seven łącznie z tą jednostką, powyższy efekt nakłada o 1 więcej Rozerwania</style>",
       "kr_sha256": "794494dbe85c97dc744e6d0450d1c4da70cce2fc4f7665ea0ba872796eb8ba79",
       "en_sha256": "b8be2776ba33e7884d9cc827971ddee09722a0238675d196fe3759c0eac983d5",
       "origin": "ai"
@@ -4422,13 +4422,13 @@
       "en_sha256": "fc10d2b74b5b64de5104ac4c98bbcf6e712446920d9b286583bb7855e20831be"
     },
     "dataList[id=1070611].summary": {
-      "pl": "Atakując rodzajem obrażeń, na który cel jest Wrażliwy, nakłada o 1 więcej Rozdarcia\nPrzy 4+ Fikserach Stowarzyszenia Seven wśród sojuszników nakłada dodatkowo o 1 więcej Rozdarcia",
+      "pl": "Atakując rodzajem obrażeń, na który cel jest Wrażliwy, nakłada o 1 więcej Rozerwania\nPrzy 4+ Fikserach Stowarzyszenia Seven wśród sojuszników nakłada dodatkowo o 1 więcej Rozerwania",
       "kr_sha256": "210896e966e308e6b6a370af4f1ec7424f7439d9be8de3975639d8282efced63",
       "en_sha256": "5e96f8de489e754281dc86fb1abf8e973a0e07850f918beea3e082c6368aa700",
       "origin": "ai"
     },
     "dataList[id=1070621].desc": {
-      "pl": "1 Sojusznik z najwyższym Maks. HP, atakując rodzajem obrażeń, na który cel jest Wrażliwy (Odporność powyżej 1.5), nakłada o 1 więcej Rozdarcia efektami Umiejętności",
+      "pl": "1 Sojusznik z najwyższym Maks. HP, atakując rodzajem obrażeń, na który cel jest Wrażliwy (Odporność powyżej 1.5), nakłada o 1 więcej Rozerwania efektami Umiejętności",
       "kr_sha256": "5c44d05d586b32004869ac78ac62a279d8d8c6c6a86e545a57c48a2700807504",
       "en_sha256": "e8a7437c68e51eb6cfea742cfb032ea5ab5b8d67a3d8bb7d19211038d7627f74",
       "origin": "ai"
@@ -4439,13 +4439,13 @@
       "en_sha256": "31492e2372f09eb8cb886f983cc5a50ca3f0a877eda740e72165791ff96fefb8"
     },
     "dataList[id=1070621].summary": {
-      "pl": "1 Sojusznik z najwyższym Maks. HP, atakując rodzajem obrażeń, na który cel jest Wrażliwy, nakłada o 1 więcej Rozdarcia",
+      "pl": "1 Sojusznik z najwyższym Maks. HP, atakując rodzajem obrażeń, na który cel jest Wrażliwy, nakłada o 1 więcej Rozerwania",
       "kr_sha256": "c17312e169ee88b1557cc0f41661cc0a7c75a8412c75cacbc487381c2d24efa5",
       "en_sha256": "1cee3f9e7db81b90cb49c47ea2425c5ec61b7b54a5d65e6b6b1363f5ee6609b8",
       "origin": "ai"
     },
     "dataList[id=1070631].desc": {
-      "pl": "1 Sojusznik z najwyższym Maks. HP, atakując rodzajem obrażeń, na który cel jest Wrażliwy (Odporność powyżej 1.5), nakłada o 1 więcej Rozdarcia efektami Umiejętności\n<style=\"highlight\">Jeżeli takim sojusznikiem jest Fikser Stowarzyszenia Seven, powyższy efekt nakłada o 1 więcej Rozdarcia</style>",
+      "pl": "1 Sojusznik z najwyższym Maks. HP, atakując rodzajem obrażeń, na który cel jest Wrażliwy (Odporność powyżej 1.5), nakłada o 1 więcej Rozerwania efektami Umiejętności\n<style=\"highlight\">Jeżeli takim sojusznikiem jest Fikser Stowarzyszenia Seven, powyższy efekt nakłada o 1 więcej Rozerwania</style>",
       "kr_sha256": "b045b9e4d1d6cd4235e80718eaaad3742fedf99402368111ee1b0b2c77a43ed2",
       "en_sha256": "865ff5dbc406f4643ad2155e402cbac385b9564dc490acc50bcc31566c4f6913",
       "origin": "ai"
@@ -4456,7 +4456,7 @@
       "en_sha256": "31492e2372f09eb8cb886f983cc5a50ca3f0a877eda740e72165791ff96fefb8"
     },
     "dataList[id=1070631].summary": {
-      "pl": "1 Sojusznik z najwyższym Maks. HP, atakując rodzajem obrażeń, na który cel jest Wrażliwy, nakłada o 1 więcej Rozdarcia\nJeżeli takim sojusznikiem jest Fikser Stowarzyszenia Seven, nakłada dodatkowo o 1 więcej Rozdarcia",
+      "pl": "1 Sojusznik z najwyższym Maks. HP, atakując rodzajem obrażeń, na który cel jest Wrażliwy, nakłada o 1 więcej Rozerwania\nJeżeli takim sojusznikiem jest Fikser Stowarzyszenia Seven, nakłada dodatkowo o 1 więcej Rozerwania",
       "kr_sha256": "b5589d97477362bcb18a09607c3d3be2994a312ca00a21160d718fc6d82ead3a",
       "en_sha256": "726e831b24b90afa5e468a7994852320cdf8c0b703991f578118d217f1390ed7",
       "origin": "ai"
@@ -4496,7 +4496,7 @@
       "origin": "ai"
     },
     "dataList[id=1070721].desc": {
-      "pl": "1 Sojusznik z najwyższym Maks. HP zadaje więcej obrażeń Kłuciem w zależności od brakującego HP\n- Zadaje +0.15% obrażeń za każde 1% brakującego HP (maks. 15%)",
+      "pl": "1 Sojusznik z najwyższym Maks. HP zadaje więcej obrażeń Przebiciem w zależności od brakującego HP\n- Zadaje +0.15% obrażeń za każde 1% brakującego HP (maks. 15%)",
       "kr_sha256": "a0459e06bcc9660b3250e6e75f5c77f0a3fdec906f199b5343897583dcc34e9e",
       "en_sha256": "d5934ccc468786cd598e9a3e00d12be6407f372255531cc1ec1fa9706f7a6be4",
       "origin": "ai"
@@ -4507,13 +4507,13 @@
       "en_sha256": "1dc26477ad0fa0c9e28e306b56978a9c1b3ab691369484ca601e8481d41abcc4"
     },
     "dataList[id=1070721].summary": {
-      "pl": "1 Sojusznik z najwyższym Maks. HP zadaje więcej obrażeń Kłuciem w zależności od brakującego HP",
+      "pl": "1 Sojusznik z najwyższym Maks. HP zadaje więcej obrażeń Przebiciem w zależności od brakującego HP",
       "kr_sha256": "eafa47a5e3421d38c000018796fa625a2bbc6cbf0ce5e75d9cad8ecdd2ea06a8",
       "en_sha256": "fba416186ca89e3f4c17c93f9ad3491c8ebcc31f30769fb999ef7965b1189859",
       "origin": "ai"
     },
     "dataList[id=1070731].desc": {
-      "pl": "1 Sojusznik z najwyższym Maks. HP zadaje więcej obrażeń Kłuciem w zależności od brakującego HP\n- Zadaje +0.3% obrażeń za każde 1% brakującego HP (maks. 30%)",
+      "pl": "1 Sojusznik z najwyższym Maks. HP zadaje więcej obrażeń Przebiciem w zależności od brakującego HP\n- Zadaje +0.3% obrażeń za każde 1% brakującego HP (maks. 30%)",
       "kr_sha256": "81341216e13197945f5c5392d8c2a35f519f99dfc96e4b6c0eebcd39ea0ebd7b",
       "en_sha256": "d9e1bc4dd28c12b448f7c11098157d165d35648a451fc2ed6257541175e23cdd",
       "origin": "ai"
@@ -4524,7 +4524,7 @@
       "en_sha256": "1dc26477ad0fa0c9e28e306b56978a9c1b3ab691369484ca601e8481d41abcc4"
     },
     "dataList[id=1070731].summary": {
-      "pl": "1 Sojusznik z najwyższym Maks. HP zadaje więcej obrażeń Kłuciem w zależności od brakującego HP",
+      "pl": "1 Sojusznik z najwyższym Maks. HP zadaje więcej obrażeń Przebiciem w zależności od brakującego HP",
       "kr_sha256": "eafa47a5e3421d38c000018796fa625a2bbc6cbf0ce5e75d9cad8ecdd2ea06a8",
       "en_sha256": "fba416186ca89e3f4c17c93f9ad3491c8ebcc31f30769fb999ef7965b1189859",
       "origin": "ai"
@@ -5118,7 +5118,7 @@
       "en_sha256": "9c9dd476e1eb5704f4021f7f33a4bf91d703d0530628d7fe6747b668d96255b4"
     },
     "dataList[id=1080401].desc": {
-      "pl": "Po wygranej w starciu każde trafienie nakłada 1 Wstrząsu",
+      "pl": "Po wygranej w starciu każde trafienie nakłada 1 Drżenia",
       "kr_sha256": "701397e8a0adbac16c38f9ab68e6004441108c3047cfd9bec970d0a5f6dc4f3a",
       "en_sha256": "aa51f1a8bc43eececf3ca534cf5a6df077b3a446f4f03bbefde021f649f01c0f",
       "origin": "ai"
@@ -5151,7 +5151,7 @@
       "en_sha256": "5a6f1b2077d473b57e82bae1d3f7f1b2987f0e4bbeedfbd2338e9bb8fab0bb5f"
     },
     "dataList[id=1080521].desc": {
-      "pl": "Gdy 1 Sojusznik z najwyższą Szybkością wywołuje [VibrationExplosion], nakłada 2 Rozdarcia",
+      "pl": "Gdy 1 Sojusznik z najwyższą Szybkością wywołuje [VibrationExplosion], nakłada 2 Rozerwania",
       "kr_sha256": "3806fdfa594b66196e03537460b1807c36c49db55c890e40035041609f7c3f01",
       "en_sha256": "a212013a6eeb93ec852963bda1ba3352e9a5270c4f42970cfa6786a648ace0be",
       "origin": "ai"
@@ -5162,7 +5162,7 @@
       "en_sha256": "fd0e95c80f3d9040f5830ad6d1768c5ee5febd43feca2c3e8df497fb3e785da5"
     },
     "dataList[id=1080601].desc": {
-      "pl": "Zadaje +10% obrażeń Uderzenia za każde 3 Licznika Podpalenia celu (maks. 30%)",
+      "pl": "Zadaje +10% obrażeń Uderzenia za każde 3 Licznika Oparzenia celu (maks. 30%)",
       "kr_sha256": "6a911986ac7ec93282871438a354014e5ee21ba07b42948cad48f15ba279bda5",
       "en_sha256": "dc6080afa1c8d79e869167b5c77d55534b3b039e9ab2e9c76d0072a0121d1d3d",
       "origin": "ai"
@@ -5173,7 +5173,7 @@
       "en_sha256": "71911b47d5db66846fc0c1485318ecd199c1bcb6e3c412418b6633ccdcb6795d"
     },
     "dataList[id=1080621].desc": {
-      "pl": "1 Sojusznik z najniższą Szybkością zadaje +5% obrażeń Uderzenia za każde 3 Licznika Podpalenia celu (maks. 15%)",
+      "pl": "1 Sojusznik z najniższą Szybkością zadaje +5% obrażeń Uderzenia za każde 3 Licznika Oparzenia celu (maks. 15%)",
       "kr_sha256": "de1f7ccf02024d85ee83477c6d7324574baf8bd12266e8298983958665ef6a56",
       "en_sha256": "6cb132ed7f25921681555c2673cf510d82e47b84bdee5a96027e169afc88e2b0",
       "origin": "ai"
@@ -5195,7 +5195,7 @@
       "en_sha256": "88163cd4c15bb9aaaf068d9313b9feedbdb19e63de455dcee38f8d302054cf6b"
     },
     "dataList[id=1080721].desc": {
-      "pl": "Gdy Sojusznik z najniższym Maks. HP trafi awersem i efektem monety nakłada Licznik Wstrząsu wrogowi, nakłada dodatkowo 1 Licznika Zatonięcia",
+      "pl": "Gdy Sojusznik z najniższym Maks. HP trafi awersem i efektem monety nakłada Licznik Drżenia wrogowi, nakłada dodatkowo 1 Licznika Zatonięcia",
       "kr_sha256": "ba1852c5f614220678597fb9b4c3941cd75003279f65f7d438a36e5cb4efa603",
       "en_sha256": "362ec8aeb8ff85e14a21b46c9cb6bf1ca848cd734279a3458e540833cfc8d3fe",
       "origin": "ai"
@@ -5747,7 +5747,7 @@
       "en_sha256": "44fba2877e707100a4d8b9b6c53586cd720334b0234a815eef8d842564d4375e"
     },
     "dataList[id=1090501].desc": {
-      "pl": "Przy [VibrationExplosion] zużywa 3 Licznika Ładowania, aby zwiększyć Podnoszenie Progu przez [VibrationExplosion] o +40%\nPo wywołaniu [VibrationExplosion] zyskuje w nast. turze 1 [Agility] i 1 Wzrost Obrażeń Uderzenia",
+      "pl": "Przy [VibrationExplosion] zużywa 3 Licznika Ładunku, aby zwiększyć Podnoszenie Progu przez [VibrationExplosion] o +40%\nPo wywołaniu [VibrationExplosion] zyskuje w nast. turze 1 [Agility] i 1 Wzrost Obrażeń Uderzenia",
       "kr_sha256": "195330036aeecc1fd87a34cecc8c11d0b5335b2f4672804e32d5fae7900c4f76",
       "en_sha256": "a11ddebb4f322315822894edeefdf219575c333d7770399b1ee11fa150b96601",
       "origin": "ai"
@@ -5824,7 +5824,7 @@
       "en_sha256": "46414f1530b7f17b2ffc832bf19bebc7f9948c2ff500e909a55bc024969c91de"
     },
     "dataList[id=1090801].summary": {
-      "pl": "Zadaje +5% obrażeń za każde 6 Mocy [Combustion] celu (maks. 15%)\nPrzy określonych warunkach Podpalenia i Pełnego Rezonansu Gniewu nakłada wzmocnienie na sojuszników",
+      "pl": "Zadaje +5% obrażeń za każde 6 Mocy [Combustion] celu (maks. 15%)\nPrzy określonych warunkach Oparzenia i Pełnego Rezonansu Gniewu nakłada wzmocnienie na sojuszników",
       "kr_sha256": "0afcb03aac24f9bea87f0d8f11bcb629e1c18294c21299c1510d7a5c70fa5a68",
       "en_sha256": "a0668900f098a298877454fc113baf82449c1eeacc135c4d0ce919d29bc9fd71",
       "origin": "ai"
@@ -5841,13 +5841,13 @@
       "en_sha256": "46414f1530b7f17b2ffc832bf19bebc7f9948c2ff500e909a55bc024969c91de"
     },
     "dataList[id=1090811].summary": {
-      "pl": "Zadaje +10% obrażeń za każde 6 Mocy [Combustion] celu (maks. 30%)\nPrzy określonych warunkach Podpalenia i Pełnego Rezonansu Gniewu nakłada wzmocnienie na sojuszników",
+      "pl": "Zadaje +10% obrażeń za każde 6 Mocy [Combustion] celu (maks. 30%)\nPrzy określonych warunkach Oparzenia i Pełnego Rezonansu Gniewu nakłada wzmocnienie na sojuszników",
       "kr_sha256": "7c9086dafe303d21d7090777b8932e8d18ff397f1c2f6ee12daf1842a32c48dc",
       "en_sha256": "3e57eca373755d2b4b938ce3ddba74c389440d32af6bf69bd912abb5b73e7880",
       "origin": "ai"
     },
     "dataList[id=1090821].desc": {
-      "pl": "1 Sojusznik z najniższą Poczytalnością zadaje przy trafieniu +5% obrażeń Kłuciem za każde 6 Mocy [Combustion] celu (maks. 15%)",
+      "pl": "1 Sojusznik z najniższą Poczytalnością zadaje przy trafieniu +5% obrażeń Przebiciem za każde 6 Mocy [Combustion] celu (maks. 15%)",
       "kr_sha256": "517ce21bd2e955d49f7300bba24259e249cf23334a8ee9cbb05c2fad8f4dcd7f",
       "en_sha256": "8bbf6e85b873ed5926263bbb00266cbfb66fdaef9f16d464c0b74b1203041e0a",
       "origin": "ai"
@@ -6155,7 +6155,7 @@
       "origin": "ai"
     },
     "dataList[id=1091421].desc": {
-      "pl": "1 Sojusznik z najniższą Poczytalnością: Umiejętności zużywające [Charge] albo Unikalne Ładowanie[TabExplain] i mające efekty nakładające [Sinking] wrogom zadają +10% obrażeń (z wyłączeniem Umiejętności E.G.O)",
+      "pl": "1 Sojusznik z najniższą Poczytalnością: Umiejętności zużywające [Charge] albo Unikalny Ładunek[TabExplain] i mające efekty nakładające [Sinking] wrogom zadają +10% obrażeń (z wyłączeniem Umiejętności E.G.O)",
       "kr_sha256": "627cd9b8015aa0281ae3891ff5ec8d5328a84480127ddc5cfe161c72e098229d",
       "en_sha256": "ee055730ccf27185be7b3ce9d4e04c0602f888afe241a58b67f44d78001330c8",
       "origin": "ai"
@@ -6454,7 +6454,7 @@
       "en_sha256": "7c6d96430497c3fbc35cce70ea63dbc3eed7d69a5c38320c0fcb5b15902b83c8"
     },
     "dataList[id=1100621].desc": {
-      "pl": "1 Sojusznik z najwyższym obecnym HP nakłada o 1 więcej Mocy Rozdarcia Umiejętnościami ataku i Kontry",
+      "pl": "1 Sojusznik z najwyższym obecnym HP nakłada o 1 więcej Mocy Rozerwania Umiejętnościami ataku i Kontry",
       "kr_sha256": "b77f75c828247197bfb73024bff48bd1f5b76dcf36b624fb7ded5e83f9c03d25",
       "en_sha256": "8aa1023200d1fe1c16fd13bfeb8480e2b630d8e767d98d818c39c7daef00e954",
       "origin": "ai"
@@ -6465,7 +6465,7 @@
       "en_sha256": "c3ed23e94f72ccfb094cbf75bee7d8cacbf7c267af14f039f29a1ac3532fa17d"
     },
     "dataList[id=1100701].desc": {
-      "pl": "Przy trafieniu awersem przy 10+ Licznika Wstrząsu, efekty monet nakładają o 1 więcej Wstrząsu i Licznika Wstrząsu",
+      "pl": "Przy trafieniu awersem przy 10+ Licznika Drżenia, efekty monet nakładają o 1 więcej Drżenia i Licznika Drżenia",
       "kr_sha256": "fbf6fa1890fe43db80c67a479c170e8c49a5b4127cb6b19e347cb45765fcb99f",
       "en_sha256": "be6f47bb9b3c049cd1389f4d1f1170b12e58d5c8a860d7d8f762206cca248c3a",
       "origin": "ai"
@@ -6476,7 +6476,7 @@
       "en_sha256": "a6f2c86d50945ab8979a8aa5b5fd08e4e0320127845e9bc9397e4386791a23af"
     },
     "dataList[id=1100721].desc": {
-      "pl": "1 Sojusznik z najwyższym Maks. HP nakłada o 1 więcej Wstrząsu efektami swoich Umiejętności ataku i monet",
+      "pl": "1 Sojusznik z najwyższym Maks. HP nakłada o 1 więcej Drżenia efektami swoich Umiejętności ataku i monet",
       "kr_sha256": "73b37a3d93fa2a91a876f34c9d042d82efdb7f48f3a68f4e7230d36744b43777",
       "en_sha256": "a952844a7d50ef445f497bcbcae9c94e45f373705afd034dd04c543634076c57",
       "origin": "ai"
@@ -7100,7 +7100,7 @@
       "en_sha256": "20f608586d11767fed6077416d3bd55d334e5e9ffadb7fad9e674fafc7aa89e4"
     },
     "dataList[id=1110501].desc": {
-      "pl": "Przy wywołaniu Wybuchu Wstrząsu u wroga zadaje obrażenia Lenistwa równe 30% Podniesionego Progu Przełamania (maks. 20, zaokrąglone w dół)",
+      "pl": "Przy wywołaniu Wybuchu Drżenia u wroga zadaje obrażenia Lenistwa równe 30% Podniesionego Progu Przełamania (maks. 20, zaokrąglone w dół)",
       "kr_sha256": "d60ecdd11195a856f2a0d09e58456efaff5eaea1293dde117bd97cc43e5a8226",
       "en_sha256": "f463e3db4558ff17046409b2a7b0c0dccdd13aab418ab5ded5c40c512fc98fa1",
       "origin": "ai"
@@ -7111,7 +7111,7 @@
       "en_sha256": "e7d66e663cd5c4de7fcd0134dada4063bc31044e6296f68645fc19eb2b24c7d6"
     },
     "dataList[id=1110521].desc": {
-      "pl": "1 Sojusznik z najwyższym Licznikiem Wstrząsu zyskuje +1 Licznika Wstrząsu z efektów Umiejętności",
+      "pl": "1 Sojusznik z najwyższym Licznikiem Drżenia zyskuje +1 Licznika Drżenia z efektów Umiejętności",
       "kr_sha256": "92e8f0c42a9f0f355a80ff6f99f2cae73258cf2b0fd81eb48c0def3fc6b6acd6",
       "en_sha256": "696621048ebe661b65862849d60fab8458cda736194765e909a9c1ee98b9d592",
       "origin": "ai"
@@ -7357,7 +7357,7 @@
       "origin": "ai"
     },
     "dataList[id=1111001].desc": {
-      "pl": "Zyskuje 1 [Charge] za każde łączne zużycie 10 Licznika [Charge] podczas walki\nNa koniec tury nakłada 1 [ParryingResultUp] w następnej turze na ([Charge]) pracowników Korp. W, włącznie z tą jednostką, w odwrotnej kolejności Przydziału (maks. 5 sojuszników)",
+      "pl": "Zyskuje 1 [Charge] za każde łączne zużycie 10 Licznika [Charge] podczas walki\nNa koniec tury nakłada 1 [ParryingResultUp] w następnej turze na ([Charge]) pracowników W Corp., włącznie z tą jednostką, w odwrotnej kolejności Przydziału (maks. 5 sojuszników)",
       "kr_sha256": "92211c4ed317cb382fdad13c32e541e7feeecc4675b5e9cba3fa0aa5b0c7ee67",
       "en_sha256": "916a1a1d1bb9d4de5659cc8e652aec9f730f3ed07870126e7ddd01d5b9c9b30d",
       "origin": "ai"
@@ -7782,7 +7782,7 @@
       "en_sha256": "dd13cffd38fa19e8393eb8c141bd54c8dc31717b6e84c895e213edb205d48a4a"
     },
     "dataList[id=1120201].desc": {
-      "pl": "Monety od 3. włącznie nakładają 1 Podpalenia przy trafieniu",
+      "pl": "Monety od 3. włącznie nakładają 1 Oparzenia przy trafieniu",
       "kr_sha256": "80b3ca18e9bf9d8a48fbfaecdda7cf60e6fddb514a9bac57ed2467cbbb35cbc9",
       "en_sha256": "193ea2e01d9cc3702017f5eb139529d8509ae9082625aff54641fbe78f8ba668",
       "origin": "ai"
@@ -7848,7 +7848,7 @@
       "en_sha256": "90612936b468cf862dab8260cda5036a9b1c61977252403da77918890f927f28"
     },
     "dataList[id=1120501].desc": {
-      "pl": "Nakłada +1 Rozdarcia na cele posiadające [Vibration]",
+      "pl": "Nakłada +1 Rozerwania na cele posiadające [Vibration]",
       "kr_sha256": "1e57c81121d8d2673adef7974844a81060dd0530eb4c32f5dfcded0f317878c0",
       "en_sha256": "c59d8ef83b5884c4091bcf80e734df2ccb529a1d982c05163434360887cefc6d",
       "origin": "ai"
@@ -7859,7 +7859,7 @@
       "en_sha256": "08be08805467e553eccf9cbf2de6f61586ac69a216cf2fec5e3041b472c17c98"
     },
     "dataList[id=1120521].desc": {
-      "pl": "1 Sojusznik z najniższą Szybkością nakłada +1 Rozdarcia na cele posiadające [Vibration]",
+      "pl": "1 Sojusznik z najniższą Szybkością nakłada +1 Rozerwania na cele posiadające [Vibration]",
       "kr_sha256": "959b15632339732089c0898c830ae0daa85f873ec9b1d81554a2e1f5b6bca717",
       "en_sha256": "c17ac51bee84047d408b8d16760685a4121efe87ee95cfcc0ca15172eaef19ef",
       "origin": "ai"
@@ -8285,7 +8285,7 @@
       "en_sha256": "ba4c458cfd05824573388175cab368a7dcf9c797de52af83da7ab044ba157860"
     },
     "dataList[id=1121521].desc": {
-      "pl": "Na koniec tury 2 sojuszników z najwcześniejszą kolejnością Przydziału każdy odzyskuje HP równy sumie Licznika [Charge] i zużytego Specjalnego Ładowania przez ich własne Umiejętności ataku w tej turze (maks. 10)",
+      "pl": "Na koniec tury 2 sojuszników z najwcześniejszą kolejnością Przydziału każdy odzyskuje HP równy sumie Licznika [Charge] i zużytego Specjalnego Ładunku przez ich własne Umiejętności ataku w tej turze (maks. 10)",
       "kr_sha256": "e552ecdbcee417b4da6ce78cb8280d24c1703b489913d46b0c6c4cc95c589794",
       "en_sha256": "31f9ac807e54fa06caa305115735a48ce17bfb7dbd89f3dc84f6d817d78af22c",
       "origin": "ai"
@@ -8296,7 +8296,7 @@
       "en_sha256": "19c8304db593e5dbdeb7af5fe6fa7c1ecf56c5a45d9d25cf7e059df8e9489fd6"
     },
     "dataList[id=1121531].desc": {
-      "pl": "Na koniec tury <style=\"highlight\">3</style> sojuszników z najwcześniejszą kolejnością Przydziału każdy odzyskuje HP równy sumie Licznika [Charge] i zużytego Specjalnego Ładowania przez ich własne Umiejętności ataku w tej turze (maks. 10)",
+      "pl": "Na koniec tury <style=\"highlight\">3</style> sojuszników z najwcześniejszą kolejnością Przydziału każdy odzyskuje HP równy sumie Licznika [Charge] i zużytego Specjalnego Ładunku przez ich własne Umiejętności ataku w tej turze (maks. 10)",
       "kr_sha256": "c445d0f42dc35c3761a972e25fe1fa37967f8db433ecb08cbae975a54feb9309",
       "en_sha256": "2bcb22d4c3cbcfd313bf3c11dc0359dc14e481cab957d9395c46a895207b6a72",
       "origin": "ai"
@@ -8324,7 +8324,7 @@
       "en_sha256": "e5ec6cbdb15e4fcbd5fe964a1aea4d7c447723c63be5b259ef7edeba6591f8bd"
     },
     "dataList[id=1121601].summary": {
-      "pl": "Po spełnieniu warunków zadaje obrażenia Gniewu zależnie od Mocy Podpalenia",
+      "pl": "Po spełnieniu warunków zadaje obrażenia Gniewu zależnie od Mocy Oparzenia",
       "kr_sha256": "da5b6cd9808c497820b44387a05b37a2991acef51737796afb219fd01897df1b",
       "en_sha256": "733c002efe9d3464dcdfd89cdcee55210b41a8e2c8e86a3f7970b64de1f9eb2b",
       "origin": "ai"
@@ -8369,7 +8369,7 @@
       "en_sha256": "e5ec6cbdb15e4fcbd5fe964a1aea4d7c447723c63be5b259ef7edeba6591f8bd"
     },
     "dataList[id=1121611].summary": {
-      "pl": "Zyskuje stosy [StigmaWorkshopHandStep1]\nPo spełnieniu warunków zadaje obrażenia Gniewu zależnie od Mocy Podpalenia",
+      "pl": "Zyskuje stosy [StigmaWorkshopHandStep1]\nPo spełnieniu warunków zadaje obrażenia Gniewu zależnie od Mocy Oparzenia",
       "kr_sha256": "532d6439647db453e761a9dd4e9a13ba65d3e3caa854c94f81d3e82c08525007",
       "en_sha256": "a4032e67f0a15a8e1592bf530dc978668a1606485a24939344fa3eaa60f7e77a",
       "origin": "ai"

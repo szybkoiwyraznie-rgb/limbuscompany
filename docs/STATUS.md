@@ -1,15 +1,15 @@
 # Status
 
-Stan na **2026-12-01** (E-106).
+Stan na **2026-12-01** (E-107).
 
 ## Gdzie jesteśmy
 
-- **Paczka do gry — patch v40:** `LCB_PL_Polski_26917622.zip` (`7 686 655` B,
-  SHA-256 `377cde98…8082`, build Steam **`26917622`**): `2 422` pliki JSON,
+- **Paczka do gry — patch v41:** `LCB_PL_Polski_26917622.zip` (`7 685 709` B,
+  SHA-256 `29b00cf0…49a1`, build Steam **`26917622`**): `2 422` pliki JSON,
   **`114 986 / 193 309` = `59,48%`** liści po polsku (z tego przekład
   Tłumacza `32 146` = `16,63%`), fallback EN dla reszty,
   0 znaczników diagnostycznych. Zbudowana z repozytorium (`build_lang.py`).
-- **Czytanki PL v33:** `LCB_Czytanki_PL_2026-11-30_v33.zip` — 112 plików MD w
+- **Czytanki PL v34:** `LCB_Czytanki_PL_2026-12-01_v34.zip` — 112 plików MD w
   6 seriach (fabuła, plik ID, E.G.O, META, Historie Grzeszników, deploymenty),
   jedno polecenie `build_czytanki.py`. W Gicie także fabuła i plik ID EN/KR.
 - **Magazyn przekładów (`tlumaczenie/`):** `1 552` pliki, **`24 708` wpisów
@@ -20,7 +20,7 @@ Stan na **2026-12-01** (E-106).
   Anomalii, mówcy, wydarzenia interaktywne) i **`83 018` wpisów AI**
   (`"origin": "ai"`), `197` mówców/tytułów/miejsc.
   Magazyn jest **pochodną `zwrotki/REJESTR.json`** (`P01-P50`, `LC_PL1`–`5`,
-  `R01`, `K01`–`K05`, `B01`, `B02`, `K06`–`K11`) — CI sprawdza zgodność bajt w bajt (D-13).
+  `R01`, `K01`–`K05`, `B01`, `B02`, `K06`–`K11`, `B03`, `K12`–`K16`) — CI sprawdza zgodność bajt w bajt (D-13).
 - **Nomenklatura Tłumacza (E-090):** wpisy AI ujednolicone z jego archiwum
   roboczym `stan_pracy.zip` — `K03` nazwy R1 (882 adresy), `K04` przecieki
   etykiet (1 587), `K05` terminy (3 549: Przełamanie, Przygnębienie,
@@ -109,7 +109,17 @@ Stan na **2026-12-01** (E-106).
   (3 819 nazw o innym brzmieniu, 1 195 różniących się wielkością liter —
   Tłumacz pisze nazwy Umiejętności zdaniowo) — pozostałe teksty AI cytują
   dawne formy (co najmniej 222 teksty z cytatem „…”) → korekta AI do formy
-  Tłumacza.
+  Tłumacza — zrobione w E-107.
+- **Teksty AI zgodne z Tłumaczem (E-107):** decyzja Właściciela „Tłumacz
+  decyduje”. `K15` — nazwy (2 363 adresy AI w 59 plikach: ten sam KR co wpis
+  Tłumacza → jego przekład, 1 216 reguł; dawne nazwy AI w dłuższych tekstach →
+  nazwy Tłumacza z odmianą, 360 reguł / 4 570 par; 45 reguł ręcznych: Ojciec /
+  Uczeń / Uczennica Kciuka…, Morski Postrach, Wróżkowa Królowa…). `K16` —
+  terminy (3 273 adresy w 45 plikach): Oparzenie, Drżenie, Rozerwanie,
+  Ładunek, Przebicie, Uderzenie, E.G.O Gift, X Corp., Pycha / Przygnębienie /
+  Żądza / Obżarstwo; 198 opisów wyborów według wzoru Tłumacza. Razem `5 573`
+  wpisy AI w `459` plikach; przekład Tłumacza nietknięty, interpunkcja AI bez
+  zmian. Słownik `paczki_ai/SLOWNIK_TERMINOW.md` zaktualizowany.
 - **AI-tymczasowe:** paczki `P01`–`P87` (D-11) i fala 4 (D-13: komentatorzy,
   piosenki, dymki, dzienniki obserwacji, zdarzenia Anomalii, kwestie E.G.O,
   lore Notatek Dantego, RPGSystem 6 742/6 742, kwestie 76 Tożsamości do
@@ -129,13 +139,13 @@ Stan na **2026-12-01** (E-106).
 ## Następny krok
 
 1. **Właściciel:**
-   - zainstalować i przetestować w grze patch v40 (wobec v39: zwrotka Tłumacza LC_PL5 — 12 770 tekstów AI zastąpionych jego przekładem: umiejętności, pasywki, nazwy wrogów, karty Tożsamości i E.G.O, mówcy — E-106; wobec v38: polskie nazwy jednostek i Umiejętności zamiast angielskich w pasywkach, umiejętnościach i przewodnikach — E-104; wobec v37: Lalka z Gliny Zagłady i Kalendarz Zagłady zamiast Clay Doll / Doomsday Calendar w pasywkach i umiejętnościach — E-103; wobec v36: Jurodiwi/Jurodiwy zamiast Yurodiviye/Yurodivy, opisy bossów Canto X po polsku — E-101; wobec v35: nazwy ustalone z koreańskiego według zasad a/b/c — Sea Terror, Atrybut, Pomocnik, Postawa Dobycia… — E-098;
+   - zainstalować i przetestować w grze patch v41 (wobec v40: teksty AI zgodne z Tłumaczem — jego nazwy jednostek i Umiejętności z odmianą, Oparzenie / Drżenie / Rozerwanie / Przebicie / Uderzenie, E.G.O Gift, X Corp., Ojciec / Uczeń Kciuka — E-107; wobec v39: zwrotka Tłumacza LC_PL5 — 12 770 tekstów AI zastąpionych jego przekładem: umiejętności, pasywki, nazwy wrogów, karty Tożsamości i E.G.O, mówcy — E-106; wobec v38: polskie nazwy jednostek i Umiejętności zamiast angielskich w pasywkach, umiejętnościach i przewodnikach — E-104; wobec v37: Lalka z Gliny Zagłady i Kalendarz Zagłady zamiast Clay Doll / Doomsday Calendar w pasywkach i umiejętnościach — E-103; wobec v36: Jurodiwi/Jurodiwy zamiast Yurodiviye/Yurodivy, opisy bossów Canto X po polsku — E-101; wobec v35: nazwy ustalone z koreańskiego według zasad a/b/c — Sea Terror, Atrybut, Pomocnik, Postawa Dobycia… — E-098;
      wobec v34: polskie nazwy własne w tekstach wydarzeń i pasywek — E-097;
      wobec v33: polskie nazwy Anomalii w Kompendium — E-096;
      wobec v32 kwestie komentatorów bez nadmiarowego „ — E-094; wobec v31 także 1 199
      nazw i opisów przeciwników i umiejętności po polsku — E-092, 1 937
      tekstów AI z formami Tłumacza i bez przecieków etykiet — E-093) i
-     przeczytać Czytanki v33 (nowości: przekład Tłumacza z LC_PL5 w kartach Tożsamości, E.G.O i przeciwników — E-106; deploymenty chronologicznie — pod każdym spotkaniem karty przeciwników przy ich pierwszym wystąpieniu w Canto — E-105; polskie nazwy jednostek w opisach walk — E-104; Lalka z Gliny Zagłady w pasywce Kalendarza — E-103; wszystkie wydarzenia Anomalii w walkach, także zwykłe wybory z `ActionEvents` z ciągami dalszymi, np. Kalendarz Zagłady — E-102; Jurodiwi, bez koreańskich notatek z danych gry, przynależność Tożsamości po polsku — E-101; wydarzenia fabularne lochów w miejscu
+     przeczytać Czytanki v34 (nowości: nazwy i terminy Tłumacza także w tekstach AI — E-107; przekład Tłumacza z LC_PL5 w kartach Tożsamości, E.G.O i przeciwników — E-106; deploymenty chronologicznie — pod każdym spotkaniem karty przeciwników przy ich pierwszym wystąpieniu w Canto — E-105; polskie nazwy jednostek w opisach walk — E-104; Lalka z Gliny Zagłady w pasywce Kalendarza — E-103; wszystkie wydarzenia Anomalii w walkach, także zwykłe wybory z `ActionEvents` z ciągami dalszymi, np. Kalendarz Zagłady — E-102; Jurodiwi, bez koreańskich notatek z danych gry, przynależność Tożsamości po polsku — E-101; wydarzenia fabularne lochów w miejscu
      na mapie — E-100; wszystkie walki lochów ze zwykłymi
      przeciwnikami i ich karty, wydarzenia Anomalii jako sama narracja — E-099;
      tutoriale lochu 1-11 w „Tekstach z misji” — E-095);

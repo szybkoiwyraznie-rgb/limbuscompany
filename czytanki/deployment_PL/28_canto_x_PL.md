@@ -28,21 +28,21 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 ##### Umiejętność: Bicie (×2)
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          4 |         +7 |      1 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Uderzenie |          4 |         +7 |      1 |    1 |
 
 ##### Umiejętność: Uderzenie całym ciałem
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Obuch |          3 |         +5 |      2 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Uderzenie |          3 |         +5 |      2 |    1 |
 
 ##### Umiejętność: Uderzenie z góry
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          3 |         +6 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Uderzenie |          3 |         +6 |      2 |    1 |
 
 ##### Umiejętność: Obrona
 
@@ -80,21 +80,21 @@ przy uruchomieniu powyższego efektu zyskuje w następnej turze 1 [Wzrost Mocy] 
 
 ##### Umiejętność: Cios (×2)
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          4 |         +7 |      1 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Uderzenie |          4 |         +7 |      1 |    1 |
 
 ##### Umiejętność: Pchnięcie ciałem
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Obuch |          3 |         +5 |      2 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Uderzenie |          3 |         +5 |      2 |    1 |
 
 ##### Umiejętność: Grzmotnięcie
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          3 |         +6 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Uderzenie |          3 |         +6 |      2 |    1 |
 
 ##### Umiejętność: Obrona
 
@@ -136,51 +136,51 @@ przy uruchomieniu powyższego efektu zyskuje w następnej turze 1 [Wzrost Mocy] 
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                     |
-| ----------------- | ------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                           |
-| HP                | 417 (+17,26 za poziom)                                                                      |
-| Szybkość          | 2–4                                                                                         |
-| Progi przełamania | 40%                                                                                         |
-| Odporności        | Cięcie ×0,8; Obuch ×1,2; Lenistwo ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                         |
+| ----------------- | ----------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                               |
+| HP                | 417 (+17,26 za poziom)                                                                          |
+| Szybkość          | 2–4                                                                                             |
+| Progi przełamania | 40%                                                                                             |
+| Odporności        | Cięcie ×0,8; Uderzenie ×1,2; Lenistwo ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
 ##### Umiejętność: Koszule są tutaj.
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Obuch |          3 |         +4 |      2 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Uderzenie |          3 |         +4 |      2 |    1 |
 
 ##### Umiejętność: Spodnie wystawiamy tutaj.
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Obuch |          4 |         +3 |      2 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Uderzenie |          4 |         +3 |      2 |    1 |
 
 ##### Umiejętność: Tego towaru nie można przymierzać, szanowny kliencie.
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          7 |         +6 |      1 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Uderzenie |          7 |         +6 |      1 |    1 |
 
 ##### Umiejętność: Proszę śmiało coś przymierzyć, szanowny kliencie.
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          6 |         +7 |      1 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Uderzenie |          6 |         +7 |      1 |    1 |
 
 ##### Umiejętność: Uprzejmie proszę nie uszkodzić towaru.
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          8 |         +5 |      1 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Uderzenie |          8 |         +5 |      1 |    1 |
 
 ##### Umiejętność: Szanowny kliencie! Proszę nie gnieść towaru!
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          7 |         +5 |      1 |    7 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Pycha  | Uderzenie |          7 |         +5 |      1 |    7 |
 
 ##### Umiejętność: Tego rozmiaru nie mamy, sprawdzę dostępność w centrali.
 
@@ -190,8 +190,8 @@ przy uruchomieniu powyższego efektu zyskuje w następnej turze 1 [Wzrost Mocy] 
 
 **Pasywki:**
 
-- **Le Noir: tkanina** — Na początku etapu: zyskuje 5 [Le Noir: Tkanina Czesankowa]
-Początek tury: zyskuje Tarczę równą (Stosy [Le Noir: Tkanina Czesankowa])% Maks. HP tej jednostki
+- **Le Noir: tkanina** — Na początku etapu: zyskuje 5 [Le Noir: wełna czesankowa]
+Początek tury: zyskuje Tarczę równą (Stosy [Le Noir: wełna czesankowa])% Maks. HP tej jednostki
 - **Prowadzenie klientów** — zadaje +10% obrażeń i otrzymuje +10% obrażeń od celu za każde 1 [Nieprzestrzeganie Instrukcji] celu
 zadaje +200% obrażeń celom mającym 3 [Nieprzestrzeganie Instrukcji]
 
@@ -221,21 +221,21 @@ Zyskaj 1 [Wrażliwość]
 
 ##### Umiejętność: Grzebanie (×2)
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          4 |         +6 |      1 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Uderzenie |          4 |         +6 |      1 |    1 |
 
 ##### Umiejętność: Wyrwanie
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          3 |         +4 |      2 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Uderzenie |          3 |         +4 |      2 |    1 |
 
 ##### Umiejętność: Mam!
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          3 |         +6 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Uderzenie |          3 |         +6 |      2 |    1 |
 
 ##### Umiejętność: Łapy precz! To moje!
 
@@ -283,21 +283,21 @@ Zyskaj 1 [Wrażliwość]
 
 ##### Umiejętność: Mniam, mniam (×2)
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          3 |         +4 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Uderzenie |          3 |         +4 |      2 |    1 |
 
 ##### Umiejętność: Mlask, mlask
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          4 |         +3 |      3 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Uderzenie |          4 |         +3 |      3 |    1 |
 
 ##### Umiejętność: Beknięcie na pusty żołądek
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          7 |         +8 |      1 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Uderzenie |          7 |         +8 |      1 |    1 |
 
 ##### Umiejętność: Guzdranie
 
@@ -334,51 +334,51 @@ Zyskaj 1 [Wrażliwość]
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                                                            |
-| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                                                  |
-| HP                | 626 (+25,9 za poziom)                                                                                                                                                              |
-| Szybkość          | 2–4                                                                                                                                                                                |
-| Progi przełamania | 20%                                                                                                                                                                                |
-| Odporności        | Cięcie ×0,9; Kłucie ×0,9; Obuch ×0,9; Gniew ×0,75 (Odporna); Żądza ×1,5 (Słaba); Lenistwo ×1,5 (Słaba); Przygnębienie ×0,5 (Nieskut.); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                                   |
+| ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                                         |
+| HP                | 626 (+25,9 za poziom)                                                                                                                                                                     |
+| Szybkość          | 2–4                                                                                                                                                                                       |
+| Progi przełamania | 20%                                                                                                                                                                                       |
+| Odporności        | Cięcie ×0,9; Przebicie ×0,9; Uderzenie ×0,9; Gniew ×0,75 (Odporna); Żądza ×1,5 (Słaba); Lenistwo ×1,5 (Słaba); Przygnębienie ×0,5 (Nieskut.); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
 ##### Umiejętność: Słyszę! Naprawdę słyszę!
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Obuch |          8 |         −4 |      2 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Uderzenie |          8 |         −4 |      2 |    1 |
 
 ##### Umiejętność: Znów mogę się przebrać!
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Obuch |          9 |         −4 |      2 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Uderzenie |          9 |         −4 |      2 |    1 |
 
 ##### Umiejętność: Moja wiara nie poszła na marne!
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |         12 |         −4 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Uderzenie |         12 |         −4 |      2 |    1 |
 
 ##### Umiejętność: Zdrapać! Zedrzeć! Obedrzeć!
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |         13 |         −5 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Uderzenie |         13 |         −5 |      2 |    1 |
 
 ##### Umiejętność: Ten świat jednak ma sens!
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Obuch |         15 |         −5 |      1 |    7 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Gniew  | Uderzenie |         15 |         −5 |      1 |    7 |
 
 ##### Umiejętność: On naprawdę jest ze mną!
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |         12 |         −5 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Uderzenie |         12 |         −5 |      1 |    1 |
 
 ##### Umiejętność: Bardziej sobą… Jeszcze bardziej sobą…!
 
@@ -410,13 +410,13 @@ Zyskaj 1 [Wrażliwość]
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                      |
-| ----------------- | ---------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                            |
-| HP                | 480 (+29,81 za poziom)                                                                                                       |
-| Szybkość          | 2–4                                                                                                                          |
-| Progi przełamania | 30%                                                                                                                          |
-| Odporności        | Cięcie ×1,2; Obuch ×0,5; Żądza ×1,2; Obżar. ×1,2; Przygnębienie ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                          |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                |
+| HP                | 480 (+29,81 za poziom)                                                                                                           |
+| Szybkość          | 2–4                                                                                                                              |
+| Progi przełamania | 30%                                                                                                                              |
+| Odporności        | Cięcie ×1,2; Uderzenie ×0,5; Żądza ×1,2; Obżar. ×1,2; Przygnębienie ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -472,9 +472,9 @@ Zyskaj 1 [Wrażliwość]
 
 - **Zastępca szefa kuchni** — **przy zabiciu celu Umiejętnością ataku zyskuje 1 [Pokrojone Składniki]**
 - przy użyciu Umiejętności zyskuje dodatkowo 1 [Pokrojone Składniki] za każde 3 efektów statusu tego celu (maks. 2)
-- **Gotuję pysznie, słyszysz?** — **jeżeli ta jednostka ma [Pokrojone Składniki], używa na samym końcu tury Umiejętności „Ach! To czas mojego lunchu, rozumiecie?”**
+- **Gotuję pysznie, słyszysz?** — **jeżeli ta jednostka ma [Pokrojone Składniki], używa na samym końcu tury Umiejętności „Ach! Mam przerwę na posiłek, słyszysz?”**
 (nie uruchamia się, jeżeli wszystkie inne cele zostały pokonane albo ta jednostka jest Przełamana)
-Koniec tury: jeżeli ta jednostka nie użyła Umiejętności „Ach! To czas mojego lunchu, rozumiecie?”, zyskuje 1 [Głoduję, jasne?]
+Koniec tury: jeżeli ta jednostka nie użyła Umiejętności „Ach! Mam przerwę na posiłek, słyszysz?”, zyskuje 1 [Głoduję, jasne?]
 - **Kulinarne ambicje** — co 4 tury używa potężnej Umiejętności Obżarstwa
 (jeżeli efekt nie mógł się uruchomić przez Przełamanie, uruchamia się w następnej turze)
 - Koniec tury: przy 5+ [Smakołyki zjedzone, siła nabyta, jasne?] używa w następnej turze potężnej Umiejętności Obżarstwa
@@ -509,27 +509,27 @@ Koniec tury: przy 3+ [Głoduję, jasne?] używa w następnej turze potężnej Um
 
 ##### Umiejętność: Mniam, mniam
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          3 |         +4 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Uderzenie |          3 |         +4 |      2 |    1 |
 
 ##### Umiejętność: Mlask, mlask
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          4 |         +3 |      3 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Uderzenie |          4 |         +3 |      3 |    1 |
 
 ##### Umiejętność: Beeeeek
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          7 |         +8 |      1 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Uderzenie |          7 |         +8 |      1 |    1 |
 
 **Pasywki:**
 
 - **Smakowity składnik.** — jeżeli ta jednostka ma 5+ efektów statusu, zyskuje 3 Poziomu Ataku i 3 Poziomu Obrony
 - **Zmiękczanie enzymatyczne** — przy trafieniu zyskuje w następnej turze 1 Spadek Poziomu Obrony i 1 Wzrost Poziomu Ataku (maks. 3 na turę)
-- **Głodny…** — Koniec tury: jeżeli Sous Chef nie użył Umiejętności „Ach! To czas mojego lunchu, rozumiecie?”, zyskuje 1 [Głoduję, jasne?]
+- **Głodny…** — Koniec tury: jeżeli Sous Chef nie użył Umiejętności „Ach! Mam przerwę na posiłek, słyszysz?”, zyskuje 1 [Głoduję, jasne?]
 
 ### Etap 10-9
 
@@ -539,44 +539,44 @@ Koniec tury: przy 3+ [Głoduję, jasne?] używa w następnej turze potężnej Um
 
 *Wystąpienia w tej części: ×3 w 1 spotkaniu (poz. 18).*
 
-| Parametr          | Wartość                                                                                                                       |
-| ----------------- | ----------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | 60                                                                                                                            |
-| HP                | 100 (+3,45 za poziom)                                                                                                         |
-| Szybkość          | 1–3                                                                                                                           |
-| Sloty akcji       | start: 2/3/3/3 · maks. 3                                                                                                      |
-| Progi przełamania | 30% / 0%                                                                                                                      |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                |
-| Typ paniki        | Z Powrotem do Skorupy…                                                                                                        |
-| Odporności        | Kłucie ×1,25; Gniew ×0,8; Lenistwo ×1,5 (Słaba); Obżar. ×1,2; Przygnębienie ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                          |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | 60                                                                                                                               |
+| HP                | 100 (+3,45 za poziom)                                                                                                            |
+| Szybkość          | 1–3                                                                                                                              |
+| Sloty akcji       | start: 2/3/3/3 · maks. 3                                                                                                         |
+| Progi przełamania | 30% / 0%                                                                                                                         |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                   |
+| Typ paniki        | Z Powrotem do Skorupy…                                                                                                           |
+| Odporności        | Przebicie ×1,25; Gniew ×0,8; Lenistwo ×1,5 (Słaba); Obżar. ×1,2; Przygnębienie ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Maks. Szybkość -1, Poziom Obrony +1
 **Efekt Paniki:** Maks. Szybkość -5, Poziom Obrony +3
 
 ##### Umiejętność: Nie dotykaj…! (×2)
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          2 |         +2 |      3 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Uderzenie |          2 |         +2 |      3 |    1 |
 
 ##### Umiejętność: Ręce przy sobie…!
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Obuch |          2 |         +3 |      3 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Uderzenie |          2 |         +3 |      3 |    1 |
 
 ##### Umiejętność: Nie wolno nic robić…!
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          3 |         +3 |      4 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Uderzenie |          3 |         +3 |      4 |    1 |
 
 **Pasywki:**
 
-- **Le Noir: tkanina** — Przy pierwszym pojawieniu się w walce zyskuje 5 [Le Noir: Tkanina Czesankowa]
+- **Le Noir: tkanina** — Przy pierwszym pojawieniu się w walce zyskuje 5 [Le Noir: wełna czesankowa]
 
-Początek tury: zyskuje Tarczę równą (10 + Stosy [Le Noir: Tkanina Czesankowa])% Maks. HP tej jednostki
-- **Zachowanie** — zyskuje 1 [Le Noir: Tkanina Czesankowa] za każde 5 łącznie zużytych Liczników [Zachowanie] tej jednostki w tej walce
+Początek tury: zyskuje Tarczę równą (10 + Stosy [Le Noir: wełna czesankowa])% Maks. HP tej jednostki
+- **Zachowanie** — zyskuje 1 [Le Noir: wełna czesankowa] za każde 5 łącznie zużytych Liczników [Zachowanie] tej jednostki w tej walce
 zyskuje 1 [Zachowanie] za każde 10 łącznie zużytych Liczników [Zachowanie] tej jednostki w tej walce
 - **Zmiana ku bezruchowi** — Początek tury: przy 10+ Licznika [Zachowanie] używa potężnej Umiejętności
 
@@ -605,81 +605,81 @@ Po przegranej w Starciu zyskuje 2 Licznika [Zachowanie]
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                                                                |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                                                      |
-| HP                | 313 (+64,76 za poziom)                                                                                                                                                                 |
-| Szybkość          | 1–2                                                                                                                                                                                    |
-| Progi przełamania | 40%                                                                                                                                                                                    |
-| Odporności        | Cięcie ×0,9; Kłucie ×0,9; Obuch ×0,9; Gniew ×1,25; Żądza ×1,5 (Słaba); Obżar. ×1,25; Przygnębienie ×0,75 (Odporna); Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                                       |
+| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                                             |
+| HP                | 313 (+64,76 za poziom)                                                                                                                                                                        |
+| Szybkość          | 1–2                                                                                                                                                                                           |
+| Progi przełamania | 40%                                                                                                                                                                                           |
+| Odporności        | Cięcie ×0,9; Przebicie ×0,9; Uderzenie ×0,9; Gniew ×1,25; Żądza ×1,5 (Słaba); Obżar. ×1,25; Przygnębienie ×0,75 (Odporna); Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
 ##### Umiejętność: Komunikat
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          6 |         +6 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Pycha  | Uderzenie |          6 |         +6 |      1 |    1 |
 
 ##### Umiejętność: Komunikat ostrzegawczy
 
-| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Obuch |          6 |         +6 |      1 |    1 |
+| Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Uderzenie |          6 |         +6 |      1 |    1 |
 
 ##### Umiejętność: Dziękuję… że słuchaliście…
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          6 |         +6 |      1 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Uderzenie |          6 |         +6 |      1 |    1 |
 
 ##### Umiejętność: Szarża
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Obuch |          3 |         +3 |      2 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Uderzenie |          3 |         +3 |      2 |    1 |
 
 ##### Umiejętność: Ciężka szarża
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          3 |         +2 |      3 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Uderzenie |          3 |         +2 |      3 |    1 |
 
 ##### Umiejętność: Dudnienie na całe piętro
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Obuch |          5 |         +3 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Gniew  | Uderzenie |          5 |         +3 |      2 |    1 |
 
 ##### Umiejętność: Bum! Bum! Ku-bum!
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Obuch |          6 |         +6 |      1 |    7 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Gniew  | Uderzenie |          6 |         +6 |      1 |    7 |
 
 ##### Umiejętność: Dudnienie na całe piętro
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Obuch |          5 |         +3 |      3 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Gniew  | Uderzenie |          5 |         +3 |      3 |    1 |
 
 ##### Umiejętność: Bum! Bum! Ku-bum! Ku-buuum!!!
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Obuch |          8 |         +8 |      1 |    7 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Gniew  | Uderzenie |          8 |         +8 |      1 |    7 |
 
 **Pasywki:**
 
 - **Patchwork** — Na początku etapu: zyskuje 30 [Warstwowy Patchwork]
 przy HP 50% lub mniej Umiejętność używana w pewnym wzorcu zostaje zastąpiona potężną Umiejętnością
 - **Kontrola czujności** — Początek tury: uruchamia następujące efekty
-**- jeżeli 1+ Grzeszników ma 10 [Czujność], zyskuje dodatkowy slot ataku i zakłada na tym slocie Umiejętność „Komunikat Ostrzegawczy”**
+**- jeżeli 1+ Grzeszników ma 10 [Czujność], zyskuje dodatkowy slot ataku i zakłada na tym slocie Umiejętność „Komunikat ostrzegawczy”**
 - nakłada 1 [Czujność] na wszystkich Grzeszników nieposiadających [Wdzięczność za Wysłuchanie]
-- zyskuje 1 [Powtarzanie Powtórzeń] za każdą Tożsamość mającą [Przerażające Nieskończone Odtwarzanie]
+- zyskuje 1 [Powtórka w pętli] za każdą Tożsamość mającą [Straszliwa nieskończona powtórka]
 
 **przy trafieniu Umiejętnością Grzesznika,** po zakończeniu ataku tej Umiejętności **nakłada [Czujność]** na tego Grzesznika w liczbie równej liczbie trafień tą Umiejętnością
-- **Wdzięczność** — Początek tury: **- jeżeli 1+ Grzeszników ma 3 [Wdzięczność za Wysłuchanie], zyskuje dodatkowy slot ataku i zakłada na tym slocie Umiejętność „Dziękuję... za wysłuchanie...”**
+- **Wdzięczność** — Początek tury: **- jeżeli 1+ Grzeszników ma 3 [Wdzięczność za Wysłuchanie], zyskuje dodatkowy slot ataku i zakłada na tym slocie Umiejętność „Dziękuję… że słuchaliście…”**
 - **Odstrzał spanikowanych** — zadaje +200% obrażeń celom w Panice
 
 ### Etap 10-11
@@ -709,13 +709,13 @@ W Starciu z celem mającym co najmniej 3 [Chrzest [Czerwień]]: Moc Starcia +3
 
 ##### Pępowina
 
-| Parametr          | Wartość                                                                                                                                                                         |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                                               |
-| HP                | 455 (+31,36 za poziom)                                                                                                                                                          |
-| Szybkość          | 2–4                                                                                                                                                                             |
-| Progi przełamania | 20% / 0%                                                                                                                                                                        |
-| Odporności        | Cięcie ×1,2; Kłucie ×1,2; Obuch ×1,2; Gniew ×0,75 (Odporna); Żądza ×1,2; Lenistwo ×1,2; Obżar. ×1,2; Przygnębienie ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                                |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                                      |
+| HP                | 455 (+31,36 za poziom)                                                                                                                                                                 |
+| Szybkość          | 2–4                                                                                                                                                                                    |
+| Progi przełamania | 20% / 0%                                                                                                                                                                               |
+| Odporności        | Cięcie ×1,2; Przebicie ×1,2; Uderzenie ×1,2; Gniew ×0,75 (Odporna); Żądza ×1,2; Lenistwo ×1,2; Obżar. ×1,2; Przygnębienie ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część Karmazynowego Boga
 
@@ -733,63 +733,63 @@ W Starciu z celem mającym co najmniej 3 [Chrzest [Czerwień]]: Moc Starcia +3
 
 ##### Umiejętność: Chlip…
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          5 |         +7 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Uderzenie |          5 |         +7 |      1 |    1 |
 
 ##### Umiejętność: Hy-hy…
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          5 |         +4 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Uderzenie |          5 |         +4 |      2 |    1 |
 
 ##### Umiejętność: Pu… pe…
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          4 |         +5 |      2 |    3 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Uderzenie |          4 |         +5 |      2 |    3 |
 
 ##### Umiejętność: Zim… no…
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Obuch |          6 |         +7 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Gniew  | Uderzenie |          6 |         +7 |      1 |    1 |
 
 ##### Umiejętność: Boli…! Ciało… samo się rusza…!!!
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Obuch |          4 |         +4 |      3 |    3 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Gniew  | Uderzenie |          4 |         +4 |      3 |    3 |
 
 ##### Umiejętność: Głodny… Zimno… Boli…!
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          4 |         +3 |      4 |    5 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Uderzenie |          4 |         +3 |      4 |    5 |
 
 ##### Umiejętność: Odej… dź…
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          4 |         +7 |      1 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Uderzenie |          4 |         +7 |      1 |    1 |
 
 ##### Umiejętność: Je… ść…
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          4 |         +4 |      2 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Uderzenie |          4 |         +4 |      2 |    1 |
 
 ##### Umiejętność: Cokol… wiek… zjeść…
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          5 |         +7 |      1 |    3 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Uderzenie |          5 |         +7 |      1 |    3 |
 
 ##### Umiejętność: Słyszę… głos…
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Obuch |          5 |         +4 |      3 |    3 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Gniew  | Uderzenie |          5 |         +4 |      3 |    3 |
 
 ##### Umiejętność: Prze… stań…
 
@@ -799,15 +799,15 @@ W Starciu z celem mającym co najmniej 3 [Chrzest [Czerwień]]: Moc Starcia +3
 
 ##### Umiejętność: Chcę… to… robić…
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Obuch |          4 |         +4 |      3 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Gniew  | Uderzenie |          4 |         +4 |      3 |    1 |
 
 ##### Umiejętność: Czym… ja… jestem…?
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          5 |         +4 |      3 |    3 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Uderzenie |          5 |         +4 |      3 |    3 |
 
 **Pasywki:**
 
@@ -822,15 +822,15 @@ dopóki ta jednostka ma [Paroksyzm], zyskuje następujące efekty:
 - przy trafieniu zyskuje 1 [Krwawienie]
 - przy trafieniu w którąś ze swoich Części zyskuje 1 [Worek Cierpienia]
 - Po przegranej w Starciu zyskuje 3 [Worek Cierpienia]
-- przy zabiciu celu mającego 3+ [Chrzest [Czerwień]] generuje w następnej turze „Wyrwane Ciało Karmazynowego Boga”
+- przy zabiciu celu mającego 3+ [Chrzest [Czerwień]] generuje w następnej turze „Wyrwane Ciało Szkarłatnego Boga”
 - koniec walki: przywraca 3 SP za każdego wroga mającego [Chrzest [Czerwień]]
 
-Koniec tury: **jeżeli suma [Worek Cierpienia] tej jednostki wynosi 30+** w momencie wygaśnięcia [Paroksyzm], w następnej turze osłabia swoje wzorce i Przełamuje jednostki „Wyrwane Ciało Karmazynowego Boga” na polu
+Koniec tury: **jeżeli suma [Worek Cierpienia] tej jednostki wynosi 30+** w momencie wygaśnięcia [Paroksyzm], w następnej turze osłabia swoje wzorce i Przełamuje jednostki „Wyrwane Ciało Szkarłatnego Boga” na polu
 
 ※ Stosy [Chrzest [Czerwień]] można zmniejszyć przez: **użycie Umiejętności E.G.O i Umiejętności obrony**
-※ „Wyrwane Ciało Karmazynowego Boga” zyskuje [Instynkt Życia] równe [Chrzest [Czerwień]] pokonanego celu
-※ „Wyrwane Ciało Karmazynowego Boga” mający [Instynkt Życia] nie zostaje pokonany
-※ na polu może powstać maks. 3 „Wyrwane Ciało Karmazynowego Boga”
+※ „Wyrwane Ciało Szkarłatnego Boga” zyskuje [Instynkt Życia] równe [Chrzest [Czerwień]] pokonanego celu
+※ „Wyrwane Ciało Szkarłatnego Boga” mający [Instynkt Życia] nie zostaje pokonany
+※ na polu może powstać maks. 3 „Wyrwane Ciało Szkarłatnego Boga”
 - **Przewaga** — zadaje +50% obrażeń celom wolniejszym niż ta jednostka
 - **Szał gwałtownych narodzin** — Koniec tury: jeżeli Część Lifecord nie jest zniszczona, a HP rdzenia tej jednostki jest niższe niż 50%, zyskuje [Paroksyzm]
 następnie nie traci Stosów [Paroksyzm], dopóki Część Lifecord nie zostanie zniszczona
@@ -854,20 +854,20 @@ następnie nie traci Stosów [Paroksyzm], dopóki Część Lifecord nie zostanie
 
 ##### Tułów
 
-| Parametr   | Wartość                                                                                                      |
-| ---------- | ------------------------------------------------------------------------------------------------------------ |
-| Poziom     | —                                                                                                            |
-| HP         | 1 (+0 za poziom)                                                                                             |
-| Szybkość   | 2–4                                                                                                          |
-| Odporności | Kłucie ×1,2; Obuch ×0,8; Żądza ×1,2; Lenistwo ×1,2; Obżar. ×1,2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr   | Wartość                                                                                                             |
+| ---------- | ------------------------------------------------------------------------------------------------------------------- |
+| Poziom     | —                                                                                                                   |
+| HP         | 1 (+0 za poziom)                                                                                                    |
+| Szybkość   | 2–4                                                                                                                 |
+| Odporności | Przebicie ×1,2; Uderzenie ×0,8; Żądza ×1,2; Lenistwo ×1,2; Obżar. ×1,2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
 ##### Umiejętność: Słabe skinienie
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Obuch |          3 |         +2 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Gniew  | Uderzenie |          3 |         +2 |      1 |    1 |
 
 **Pasywki:**
 
@@ -883,43 +883,43 @@ jednostka zostaje pokonana, gdy [Instynkt Życia] wygaśnie
 
 *Wystąpienia w tej części: ×3 w 1 spotkaniu (poz. 15).*
 
-| Parametr          | Wartość                                                                                                                    |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | 60                                                                                                                         |
-| HP                | 120 (+4,14 za poziom)                                                                                                      |
-| Szybkość          | 2–5                                                                                                                        |
-| Sloty akcji       | start: 2/2/2/2 · maks. 3                                                                                                   |
-| Progi przełamania | 30% / 0%                                                                                                                   |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                             |
-| Typ paniki        | Porzucić Skórę!                                                                                                            |
-| Odporności        | Kłucie ×1,25; Gniew ×0,8; Żądza ×1,5 (Słaba); Obżar. ×1,2; Przygnębienie ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                       |
+| ----------------- | ----------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | 60                                                                                                                            |
+| HP                | 120 (+4,14 za poziom)                                                                                                         |
+| Szybkość          | 2–5                                                                                                                           |
+| Sloty akcji       | start: 2/2/2/2 · maks. 3                                                                                                      |
+| Progi przełamania | 30% / 0%                                                                                                                      |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                |
+| Typ paniki        | Porzucić Skórę!                                                                                                               |
+| Odporności        | Przebicie ×1,25; Gniew ×0,8; Żądza ×1,5 (Słaba); Obżar. ×1,2; Przygnębienie ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Poziom Obrony -3, Poziom Ataku +1
 **Efekt Paniki:** Poziom Obrony -5, Poziom Ataku +2
 
 ##### Umiejętność: Stitching
 
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Kłucie |          3 |         +4 |      2 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Przebicie |          3 |         +4 |      2 |    1 |
 
 ##### Umiejętność: Stamping
 
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Kłucie |          4 |         +3 |      3 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Przebicie |          4 |         +3 |      3 |    1 |
 
 ##### Umiejętność: Triple Stitching
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          4 |         +4 |      3 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Przebicie |          4 |         +4 |      3 |    1 |
 
 ##### Umiejętność: Agresywny marketing
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          7 |         +7 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Gniew  | Przebicie |          7 |         +7 |      1 |    1 |
 
 **Pasywki:**
 
@@ -928,7 +928,7 @@ jednostka zostaje pokonana, gdy [Instynkt Życia] wygaśnie
 zyskuje 1 [Pulsacja] za każde 10 łącznie zużytych Liczników [Pulsacja] tej jednostki w tej walce
 - **Le Rouge: marynarka** — Koniec tury: zyskuje lub traci do 10 Licznika [Pulsacja]
 
-Przy trafieniu, jeżeli atakujący użył Umiejętności zyskujących [Ładowanie], przenosi na atakującego 1 Licznika [Pulsacja] jako 1 Licznika [Ładowanie] (1 raz na Umiejętność atakującego)
+Przy trafieniu, jeżeli atakujący użył Umiejętności zyskujących [Ładunek], przenosi na atakującego 1 Licznika [Pulsacja] jako 1 Licznika [Ładunek] (1 raz na Umiejętność atakującego)
 za każde uruchomienie powyższego efektu zyskuje 1 [Wzrost Poziomu Ataku]
 Początek tury: zużywa do 5 nadmiarowych Liczników [Pulsacja] tej jednostki powyżej 15, aby przywrócić (zużyte Liczniki [Pulsacja])% HP
 - **Desperacja** — Początek tury: przy 3+ Siły [Pulsacja] i 10+ Licznika [Pulsacja] używa potężnej Umiejętności
@@ -963,45 +963,45 @@ Po przegranej w Starciu zyskuje 2 Licznika [Pulsacja]
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                               |
-| ----------------- | --------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                     |
-| HP                | 417 (+17,26 za poziom)                                                                                                |
-| Szybkość          | 1–3                                                                                                                   |
-| Progi przełamania | 40% / 0%                                                                                                              |
-| Odporności        | Cięcie ×1,2; Kłucie ×1,2; Obuch ×1,2; Żądza ×1,25; Lenistwo ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                      |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                            |
+| HP                | 417 (+17,26 za poziom)                                                                                                       |
+| Szybkość          | 1–3                                                                                                                          |
+| Progi przełamania | 40% / 0%                                                                                                                     |
+| Odporności        | Cięcie ×1,2; Przebicie ×1,2; Uderzenie ×1,2; Żądza ×1,25; Lenistwo ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
 ##### Umiejętność: Patataj
 
-| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Obuch |          4 |         +2 |      2 |    1 |
+| Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Uderzenie |          4 |         +2 |      2 |    1 |
 
 ##### Umiejętność: Patataj, łup!
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          3 |         +3 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Uderzenie |          3 |         +3 |      2 |    1 |
 
 ##### Umiejętność: Odetnijcie je! Błagam!
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Obuch |          2 |         +4 |      3 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Uderzenie |          2 |         +4 |      3 |    1 |
 
 ##### Umiejętność: To patatajanie jest okropne…
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          3 |         +4 |      3 |    3 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Uderzenie |          3 |         +4 |      3 |    3 |
 
 **Pasywki:**
 
-- **Le Noir: tkanina** — Na początku etapu: zyskuje 3 [Le Noir: Tkanina Czesankowa]
+- **Le Noir: tkanina** — Na początku etapu: zyskuje 3 [Le Noir: wełna czesankowa]
 
-Początek tury: zyskuje Tarczę równą (Stosy [Le Noir: Tkanina Czesankowa])% Maks. HP tej jednostki (chyba że jest Przełamana)
+Początek tury: zyskuje Tarczę równą (Stosy [Le Noir: wełna czesankowa])% Maks. HP tej jednostki (chyba że jest Przełamana)
 
 ### Etap 10-14
 
@@ -1039,33 +1039,33 @@ Początek tury: zyskuje Tarczę równą (Stosy [Le Noir: Tkanina Czesankowa])% M
 
 ##### Umiejętność: Plugastwo!
 
-| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Obuch |          3 |         +4 |      2 |    1 |
+| Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Uderzenie |          3 |         +4 |      2 |    1 |
 
 ##### Umiejętność: Nie wstyd ci, że masz więcej niż jedną nogę?
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          3 |         +3 |      3 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Uderzenie |          3 |         +3 |      3 |    1 |
 
 ##### Umiejętność: Z litości odetnę ci tę jedną.
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Obuch |          3 |         +4 |      3 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Uderzenie |          3 |         +4 |      3 |    1 |
 
 ##### Umiejętność: One Kick
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          4 |         +4 |      3 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Uderzenie |          4 |         +4 |      3 |    1 |
 
 ##### Umiejętność: One Kick - Couture Multiple
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          5 |         +4 |      4 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Uderzenie |          5 |         +4 |      4 |    1 |
 
 **Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
 
@@ -1077,37 +1077,37 @@ Początek tury: zyskuje Tarczę równą (Stosy [Le Noir: Tkanina Czesankowa])% M
 
 *Wystąpienia w tej części: ×2 w 1 spotkaniu (poz. 38).*
 
-| Parametr          | Wartość                                                                                                     |
-| ----------------- | ----------------------------------------------------------------------------------------------------------- |
-| Poziom            | 60                                                                                                          |
-| HP                | 43 (+1,48 za poziom)                                                                                        |
-| Szybkość          | 1–3                                                                                                         |
-| Sloty akcji       | start: 1 · maks. 2                                                                                          |
-| Progi przełamania | 40% / 0%                                                                                                    |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                              |
-| Typ paniki        | Splątane Szycie                                                                                             |
-| Odporności        | Kłucie ×1,5; Obuch ×0,8; Pycha ×1,25; Zazdrość ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                            |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------ |
+| Poziom            | 60                                                                                                                 |
+| HP                | 43 (+1,48 za poziom)                                                                                               |
+| Szybkość          | 1–3                                                                                                                |
+| Sloty akcji       | start: 1 · maks. 2                                                                                                 |
+| Progi przełamania | 40% / 0%                                                                                                           |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                     |
+| Typ paniki        | Splątane Szycie                                                                                                    |
+| Odporności        | Przebicie ×1,5; Uderzenie ×0,8; Pycha ×1,25; Zazdrość ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: Zyskaj 1 [Spadek Mocy Ataku]
 **Efekt Paniki:** Początek Tury: Zyskaj 1 [Spadek Mocy Ataku] oraz 1 [Spadek Obrażeń]
 
 ##### Umiejętność: Ścieg przed igłą - Osnowa (×2)
 
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Kłucie |          4 |         +6 |      1 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Przebicie |          4 |         +6 |      1 |    1 |
 
 ##### Umiejętność: Fastryga - Osnowa (×2)
 
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Kłucie |          3 |         +4 |      2 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Przebicie |          3 |         +4 |      2 |    1 |
 
 ##### Umiejętność: Ścieg za igłą - Osnowa
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Kłucie |          5 |         +6 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Przebicie |          5 |         +6 |      1 |    1 |
 
 ##### Umiejętność: Ścieg kryty - Osnowa
 
@@ -1117,7 +1117,7 @@ Początek tury: zyskuje Tarczę równą (Stosy [Le Noir: Tkanina Czesankowa])% M
 
 **Pasywki:**
 
-- **Szycie** — nakłada o 1 więcej Stosów [Gwoździk] na cele mające 1.5+ Odporności na Kłucie lub Zazdrość
+- **Szycie** — nakłada o 1 więcej Stosów [Gwoździk] na cele mające 1.5+ Odporności na Przebicie lub Zazdrość
 - **Drobne, ostre gwoździe** — nakładając Umiejętnościami Siłę [Krwawienie] na wrogów mających [Gwoździk], nakłada dodatkowo (Stosy [Gwoździk] celu) Siły [Krwawienie] (maks. 3)
 - **Słyszę… głos innego boga…** — Przy pierwszym pojawieniu się w walce zyskuje 2 [Promienie Słońca]
 - Początek tury: gdy HP tej jednostki po raz pierwszy w tej walce spadnie poniżej 50%, [Promienie Słońca] zamienia się w [Parzące Promienie Słońca]
@@ -1126,37 +1126,37 @@ Początek tury: zyskuje Tarczę równą (Stosy [Le Noir: Tkanina Czesankowa])% M
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 38).*
 
-| Parametr          | Wartość                                                                                                     |
-| ----------------- | ----------------------------------------------------------------------------------------------------------- |
-| Poziom            | 60                                                                                                          |
-| HP                | 43 (+1,48 za poziom)                                                                                        |
-| Szybkość          | 1–3                                                                                                         |
-| Sloty akcji       | start: 1 · maks. 2                                                                                          |
-| Progi przełamania | 40% / 0%                                                                                                    |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                              |
-| Typ paniki        | Splątane Szycie                                                                                             |
-| Odporności        | Kłucie ×1,5; Obuch ×0,8; Pycha ×1,25; Zazdrość ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                            |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------ |
+| Poziom            | 60                                                                                                                 |
+| HP                | 43 (+1,48 za poziom)                                                                                               |
+| Szybkość          | 1–3                                                                                                                |
+| Sloty akcji       | start: 1 · maks. 2                                                                                                 |
+| Progi przełamania | 40% / 0%                                                                                                           |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                     |
+| Typ paniki        | Splątane Szycie                                                                                                    |
+| Odporności        | Przebicie ×1,5; Uderzenie ×0,8; Pycha ×1,25; Zazdrość ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: Zyskaj 1 [Spadek Mocy Ataku]
 **Efekt Paniki:** Początek Tury: Zyskaj 1 [Spadek Mocy Ataku] oraz 1 [Spadek Obrażeń]
 
 ##### Umiejętność: Ścieg przed igłą - Wątek (×2)
 
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Kłucie |          4 |         +6 |      1 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Przebicie |          4 |         +6 |      1 |    1 |
 
 ##### Umiejętność: Fastryga - Wątek (×2)
 
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Kłucie |          3 |         +4 |      2 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Przebicie |          3 |         +4 |      2 |    1 |
 
 ##### Umiejętność: Ścieg za igłą - Wątek
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Kłucie |          5 |         +6 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Przebicie |          5 |         +6 |      1 |    1 |
 
 ##### Umiejętność: Ścieg kryty - Wątek
 
@@ -1166,7 +1166,7 @@ Początek tury: zyskuje Tarczę równą (Stosy [Le Noir: Tkanina Czesankowa])% M
 
 **Pasywki:**
 
-- **Szycie** — nakłada o 1 więcej Stosów [Gwoździk] na cele mające 1.5+ Odporności na Kłucie lub Zazdrość
+- **Szycie** — nakłada o 1 więcej Stosów [Gwoździk] na cele mające 1.5+ Odporności na Przebicie lub Zazdrość
 - **Drobne, ostre gwoździe** — nakładając Umiejętnościami Siłę [Krwawienie] na wrogów mających [Gwoździk], nakłada dodatkowo (Stosy [Gwoździk] celu) Siły [Krwawienie] (maks. 3)
 - **Słyszę… głos innego boga…** — Przy pierwszym pojawieniu się w walce zyskuje 2 [Promienie Słońca]
 - Początek tury: gdy HP tej jednostki po raz pierwszy w tej walce spadnie poniżej 50%, [Promienie Słońca] zamienia się w [Parzące Promienie Słońca]
@@ -1195,39 +1195,39 @@ Początek tury: zyskuje Tarczę równą (Stosy [Le Noir: Tkanina Czesankowa])% M
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                                               |
-| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                                     |
-| HP                | 730 (+25,17 za poziom)                                                                                                                                                |
-| Szybkość          | 2–4                                                                                                                                                                   |
-| Progi przełamania | 60% / 0%                                                                                                                                                              |
-| Odporności        | Kłucie ×1,2; Obuch ×0,5; Żądza ×1,2; Lenistwo ×1,2; Obżar. ×1,2; Przygnębienie ×0,75 (Odporna); Zazdrość ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                      |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                            |
+| HP                | 730 (+25,17 za poziom)                                                                                                                                                       |
+| Szybkość          | 2–4                                                                                                                                                                          |
+| Progi przełamania | 60% / 0%                                                                                                                                                                     |
+| Odporności        | Przebicie ×1,2; Uderzenie ×0,5; Żądza ×1,2; Lenistwo ×1,2; Obżar. ×1,2; Przygnębienie ×0,75 (Odporna); Zazdrość ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
 ##### Umiejętność: Osnowa to, osnowa tamto
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Kłucie |          3 |         +4 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Pycha  | Przebicie |          3 |         +4 |      2 |    1 |
 
 ##### Umiejętność: Wątek siamto, wątek owamto
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Kłucie |          4 |         +4 |      3 |    4 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Pycha  | Przebicie |          4 |         +4 |      3 |    4 |
 
 ##### Umiejętność: Ściegi! Na! Cal!
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Kłucie |          3 |         +2 |      4 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Przebicie |          3 |         +2 |      4 |    1 |
 
 ##### Umiejętność: Minimum 20 ściegów na cal!!!
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          8 |         +8 |      1 |    7 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Gniew  | Przebicie |          8 |         +8 |      1 |    7 |
 
 ##### Umiejętność: Za równo, mówisz? Nie ręczny ścieg? Zbiórka!!!
 
@@ -1237,33 +1237,33 @@ Początek tury: zyskuje Tarczę równą (Stosy [Le Noir: Tkanina Czesankowa])% M
 
 ##### Umiejętność: Szyj ręcznie, mówię!!!
 
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Kłucie |          1 |         +1 |      1 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Przebicie |          1 |         +1 |      1 |    1 |
 
 ##### Umiejętność: Dwa szwy za szwem bocznym? Podwójna igła. Odpada!
 
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Kłucie |          8 |         +4 |      1 |    7 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Przebicie |          8 |         +4 |      1 |    7 |
 
 ##### Umiejętność: Guziki nie przyszyte na krzyż? Odpada!
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          4 |         +2 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Przebicie |          4 |         +2 |      2 |    1 |
 
 ##### Umiejętność: Ścieg ozdobny za bardzo widać?! To ci go wbiję w tyłek!
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Kłucie |          1 |         +1 |      1 |    7 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Pycha  | Przebicie |          1 |         +1 |      1 |    7 |
 
 ##### Umiejętność: Po prostu… żryj!!!
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Kłucie |         12 |         +6 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Przebicie |         12 |         +6 |      1 |    1 |
 
 **Pasywki:**
 
@@ -1295,33 +1295,33 @@ jeżeli HP tej jednostki spadnie poniżej jej Progu Przełamania, zyskuje w nast
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                      |
-| ----------------- | ------------------------------------------------------------------------------------------------------------ |
-| Poziom            | —                                                                                                            |
-| HP                | 43 (+1,2 za poziom)                                                                                          |
-| Szybkość          | 1–3                                                                                                          |
-| Progi przełamania | 40% / 0%                                                                                                     |
-| Odporności        | Kłucie ×1,5; Obuch ×0,8; Gniew ×1,2; Obżar. ×1,2; Zazdrość ×1,2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                             |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                   |
+| HP                | 43 (+1,2 za poziom)                                                                                                 |
+| Szybkość          | 1–3                                                                                                                 |
+| Progi przełamania | 40% / 0%                                                                                                            |
+| Odporności        | Przebicie ×1,5; Uderzenie ×0,8; Gniew ×1,2; Obżar. ×1,2; Zazdrość ×1,2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
 ##### Umiejętność: Ścieg przed igłą - Osnowa (×2)
 
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Kłucie |          4 |         +6 |      1 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Przebicie |          4 |         +6 |      1 |    1 |
 
 ##### Umiejętność: Fastryga - Osnowa (×2)
 
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Kłucie |          3 |         +4 |      2 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Przebicie |          3 |         +4 |      2 |    1 |
 
 ##### Umiejętność: Ścieg za igłą - Osnowa
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Kłucie |          5 |         +6 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Przebicie |          5 |         +6 |      1 |    1 |
 
 ##### Umiejętność: Ścieg kryty - Osnowa
 
@@ -1331,7 +1331,7 @@ jeżeli HP tej jednostki spadnie poniżej jej Progu Przełamania, zyskuje w nast
 
 **Pasywki:**
 
-- **Szycie** — nakłada o 1 więcej Stosów [Gwoździk] na cele mające 1.5+ Odporności na Kłucie lub Zazdrość
+- **Szycie** — nakłada o 1 więcej Stosów [Gwoździk] na cele mające 1.5+ Odporności na Przebicie lub Zazdrość
 - **Drobne, ostre gwoździe** — nakładając Umiejętnościami Siłę [Krwawienie] na wrogów mających [Gwoździk], nakłada dodatkowo (Stosy [Gwoździk] celu) Siły [Krwawienie] (maks. 3)
 
 #### Igiełek Wątku (wariant 2)
@@ -1354,33 +1354,33 @@ jeżeli HP tej jednostki spadnie poniżej jej Progu Przełamania, zyskuje w nast
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                      |
-| ----------------- | ------------------------------------------------------------------------------------------------------------ |
-| Poziom            | —                                                                                                            |
-| HP                | 43 (+1,2 za poziom)                                                                                          |
-| Szybkość          | 1–3                                                                                                          |
-| Progi przełamania | 40% / 0%                                                                                                     |
-| Odporności        | Kłucie ×1,5; Obuch ×0,8; Żądza ×1,2; Obżar. ×1,2; Zazdrość ×1,2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                             |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                   |
+| HP                | 43 (+1,2 za poziom)                                                                                                 |
+| Szybkość          | 1–3                                                                                                                 |
+| Progi przełamania | 40% / 0%                                                                                                            |
+| Odporności        | Przebicie ×1,5; Uderzenie ×0,8; Żądza ×1,2; Obżar. ×1,2; Zazdrość ×1,2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
 ##### Umiejętność: Ścieg przed igłą - Wątek (×2)
 
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Kłucie |          4 |         +6 |      1 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Przebicie |          4 |         +6 |      1 |    1 |
 
 ##### Umiejętność: Fastryga - Wątek (×2)
 
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Kłucie |          3 |         +4 |      2 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Przebicie |          3 |         +4 |      2 |    1 |
 
 ##### Umiejętność: Ścieg za igłą - Wątek
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Kłucie |          5 |         +6 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Przebicie |          5 |         +6 |      1 |    1 |
 
 ##### Umiejętność: Ścieg kryty - Wątek
 
@@ -1390,7 +1390,7 @@ jeżeli HP tej jednostki spadnie poniżej jej Progu Przełamania, zyskuje w nast
 
 **Pasywki:**
 
-- **Szycie** — nakłada o 1 więcej Stosów [Gwoździk] na cele mające 1.5+ Odporności na Kłucie lub Zazdrość
+- **Szycie** — nakłada o 1 więcej Stosów [Gwoździk] na cele mające 1.5+ Odporności na Przebicie lub Zazdrość
 - **Drobne, ostre gwoździe** — nakładając Umiejętnościami Siłę [Krwawienie] na wrogów mających [Gwoździk], nakłada dodatkowo (Stosy [Gwoździk] celu) Siły [Krwawienie] (maks. 3)
 
 ### Etap 10-17
@@ -1445,21 +1445,21 @@ Zyskaj 1 [Wrażliwość]
 
 ##### Umiejętność: Grzebanie (×2)
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          4 |         +6 |      1 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Uderzenie |          4 |         +6 |      1 |    1 |
 
 ##### Umiejętność: Wyrwanie
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          3 |         +4 |      2 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Uderzenie |          3 |         +4 |      2 |    1 |
 
 ##### Umiejętność: Mam!
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          3 |         +6 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Uderzenie |          3 |         +6 |      2 |    1 |
 
 ##### Umiejętność: Łapy precz! To moje!
 
@@ -1484,44 +1484,44 @@ Zyskaj 1 [Wrażliwość]
 
 *Wystąpienia w tej części: ×3 w 1 spotkaniu (poz. 35).*
 
-| Parametr          | Wartość                                                                                                                       |
-| ----------------- | ----------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | 60                                                                                                                            |
-| HP                | 100 (+3,45 za poziom)                                                                                                         |
-| Szybkość          | 1–3                                                                                                                           |
-| Sloty akcji       | start: 2/3/3/3 · maks. 3                                                                                                      |
-| Progi przełamania | 30% / 0%                                                                                                                      |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                |
-| Typ paniki        | Z Powrotem do Skorupy…                                                                                                        |
-| Odporności        | Kłucie ×1,25; Gniew ×0,8; Lenistwo ×1,5 (Słaba); Obżar. ×1,2; Przygnębienie ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                          |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | 60                                                                                                                               |
+| HP                | 100 (+3,45 za poziom)                                                                                                            |
+| Szybkość          | 1–3                                                                                                                              |
+| Sloty akcji       | start: 2/3/3/3 · maks. 3                                                                                                         |
+| Progi przełamania | 30% / 0%                                                                                                                         |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                   |
+| Typ paniki        | Z Powrotem do Skorupy…                                                                                                           |
+| Odporności        | Przebicie ×1,25; Gniew ×0,8; Lenistwo ×1,5 (Słaba); Obżar. ×1,2; Przygnębienie ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Maks. Szybkość -1, Poziom Obrony +1
 **Efekt Paniki:** Maks. Szybkość -5, Poziom Obrony +3
 
 ##### Umiejętność: Nie dotykaj…!
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          2 |         +2 |      3 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Uderzenie |          2 |         +2 |      3 |    1 |
 
 ##### Umiejętność: Ręce przy sobie…!
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Obuch |          2 |         +3 |      3 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Uderzenie |          2 |         +3 |      3 |    1 |
 
 ##### Umiejętność: Nie wolno nic robić…!
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          3 |         +3 |      4 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Uderzenie |          3 |         +3 |      4 |    1 |
 
 **Pasywki:**
 
-- **Le Noir: tkanina** — Przy pierwszym pojawieniu się w walce zyskuje 5 [Le Noir: Tkanina Czesankowa]
+- **Le Noir: tkanina** — Przy pierwszym pojawieniu się w walce zyskuje 5 [Le Noir: wełna czesankowa]
 
-Początek tury: zyskuje Tarczę równą (10 + Stosy [Le Noir: Tkanina Czesankowa])% Maks. HP tej jednostki
-- **Zachowanie** — zyskuje 1 [Le Noir: Tkanina Czesankowa] za każde 5 łącznie zużytych Liczników [Zachowanie] tej jednostki w tej walce
+Początek tury: zyskuje Tarczę równą (10 + Stosy [Le Noir: wełna czesankowa])% Maks. HP tej jednostki
+- **Zachowanie** — zyskuje 1 [Le Noir: wełna czesankowa] za każde 5 łącznie zużytych Liczników [Zachowanie] tej jednostki w tej walce
 zyskuje 1 [Zachowanie] za każde 10 łącznie zużytych Liczników [Zachowanie] tej jednostki w tej walce
 - **Zmiana ku bezruchowi** — Początek tury: przy 10+ Licznika [Zachowanie] używa potężnej Umiejętności
 
@@ -1535,16 +1535,16 @@ przy użyciu Umiejętności, przy 15+ Licznika [Zachowanie], zużywa 3 Licznika 
 
 *Wystąpienia w tej części: ×3 w 1 spotkaniu (poz. 35).*
 
-| Parametr          | Wartość                                                                                                                    |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | 60                                                                                                                         |
-| HP                | 100 (+3,45 za poziom)                                                                                                      |
-| Szybkość          | 1–3                                                                                                                        |
-| Sloty akcji       | start: 2/3/3/3 · maks. 3                                                                                                   |
-| Progi przełamania | 30% / 0%                                                                                                                   |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                             |
-| Typ paniki        | Porzucić Skórę!                                                                                                            |
-| Odporności        | Kłucie ×1,25; Gniew ×0,8; Żądza ×1,5 (Słaba); Obżar. ×1,2; Przygnębienie ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                       |
+| ----------------- | ----------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | 60                                                                                                                            |
+| HP                | 100 (+3,45 za poziom)                                                                                                         |
+| Szybkość          | 1–3                                                                                                                           |
+| Sloty akcji       | start: 2/3/3/3 · maks. 3                                                                                                      |
+| Progi przełamania | 30% / 0%                                                                                                                      |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                |
+| Typ paniki        | Porzucić Skórę!                                                                                                               |
+| Odporności        | Przebicie ×1,25; Gniew ×0,8; Żądza ×1,5 (Słaba); Obżar. ×1,2; Przygnębienie ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Poziom Obrony -3, Poziom Ataku +1
 **Efekt Paniki:** Poziom Obrony -5, Poziom Ataku +2
@@ -1553,27 +1553,27 @@ przy użyciu Umiejętności, przy 15+ Licznika [Zachowanie], zużywa 3 Licznika 
 
 ##### Umiejętność: Stitching (×2)
 
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Kłucie |          3 |         +4 |      2 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Przebicie |          3 |         +4 |      2 |    1 |
 
 ##### Umiejętność: Stamping
 
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Kłucie |          4 |         +3 |      3 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Przebicie |          4 |         +3 |      3 |    1 |
 
 ##### Umiejętność: Triple Stitching
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          4 |         +4 |      3 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Przebicie |          4 |         +4 |      3 |    1 |
 
 ##### Umiejętność: Agresywny marketing
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          7 |         +7 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Gniew  | Przebicie |          7 |         +7 |      1 |    1 |
 
 **Pasywki:**
 
@@ -1582,7 +1582,7 @@ przy użyciu Umiejętności, przy 15+ Licznika [Zachowanie], zużywa 3 Licznika 
 zyskuje 1 [Pulsacja] za każde 10 łącznie zużytych Liczników [Pulsacja] tej jednostki w tej walce
 - **Le Rouge: marynarka** — Koniec tury: zyskuje lub traci do 10 Licznika [Pulsacja]
 
-Przy trafieniu, jeżeli atakujący użył Umiejętności zyskujących [Ładowanie], przenosi na atakującego 1 Licznika [Pulsacja] jako 1 Licznika [Ładowanie] (1 raz na Umiejętność atakującego)
+Przy trafieniu, jeżeli atakujący użył Umiejętności zyskujących [Ładunek], przenosi na atakującego 1 Licznika [Pulsacja] jako 1 Licznika [Ładunek] (1 raz na Umiejętność atakującego)
 za każde uruchomienie powyższego efektu zyskuje 1 [Wzrost Poziomu Ataku]
 Początek tury: zużywa do 5 nadmiarowych Liczników [Pulsacja] tej jednostki powyżej 15, aby przywrócić (zużyte Liczniki [Pulsacja])% HP
 - **Denim z włókien mięśniowych** — Umiejętności zadają +1% obrażeń za każde 1 Siły [Pulsacja] tej jednostki (maks. 10%)
@@ -1644,33 +1644,33 @@ Umiejętności zadają +1% obrażeń za każde 1% utraconego HP tej jednostki
 
 ##### Umiejętność: Plugastwo!
 
-| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Obuch |          3 |         +4 |      2 |    1 |
+| Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Uderzenie |          3 |         +4 |      2 |    1 |
 
 ##### Umiejętność: Nie wstyd ci, że masz więcej niż jedną nogę?
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          3 |         +3 |      3 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Uderzenie |          3 |         +3 |      3 |    1 |
 
 ##### Umiejętność: Z litości odetnę ci tę jedną.
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Obuch |          3 |         +4 |      3 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Uderzenie |          3 |         +4 |      3 |    1 |
 
 ##### Umiejętność: One Kick
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          4 |         +4 |      3 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Uderzenie |          4 |         +4 |      3 |    1 |
 
 ##### Umiejętność: One Kick - Couture Multiple
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          5 |         +4 |      4 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Uderzenie |          5 |         +4 |      4 |    1 |
 
 ### Etap 1100401
 
@@ -1698,33 +1698,33 @@ Umiejętności zadają +1% obrażeń za każde 1% utraconego HP tej jednostki
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                                  |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                        |
-| HP                | 534 (+18,41 za poziom)                                                                                                                                   |
-| Szybkość          | 4–6                                                                                                                                                      |
-| Progi przełamania | 60% / 50% / 0%                                                                                                                                           |
-| Odporności        | Cięcie ×1,1; Kłucie ×1,1; Obuch ×1,1; Lenistwo ×1,25; Obżar. ×1,25; Przygnębienie ×1,5 (Słaba); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                         |
+| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                               |
+| HP                | 534 (+18,41 za poziom)                                                                                                                                          |
+| Szybkość          | 4–6                                                                                                                                                             |
+| Progi przełamania | 60% / 50% / 0%                                                                                                                                                  |
+| Odporności        | Cięcie ×1,1; Przebicie ×1,1; Uderzenie ×1,1; Lenistwo ×1,25; Obżar. ×1,25; Przygnębienie ×1,5 (Słaba); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
 ##### Umiejętność: (bez nazwy)
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          9 |         +3 |      2 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Uderzenie |          9 |         +3 |      2 |    1 |
 
 ##### Umiejętność: (bez nazwy)
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |         10 |         +4 |      2 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Uderzenie |         10 |         +4 |      2 |    1 |
 
 ##### Umiejętność: (bez nazwy)
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |         14 |         +5 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Uderzenie |         14 |         +5 |      2 |    1 |
 
 ##### Umiejętność: (bez nazwy)
 
@@ -1734,9 +1734,9 @@ Umiejętności zadają +1% obrażeń za każde 1% utraconego HP tej jednostki
 
 ##### Umiejętność: (bez nazwy)
 
-| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Obuch |          9 |         +7 |      1 |    7 |
+| Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Uderzenie |          9 |         +7 |      1 |    7 |
 
 **Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
 
@@ -1770,15 +1770,15 @@ Umiejętności zadają +1% obrażeń za każde 1% utraconego HP tej jednostki
 
 ##### Umiejętność: (bez nazwy)
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          6 |         +7 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Uderzenie |          6 |         +7 |      1 |    1 |
 
 ##### Umiejętność: (bez nazwy)
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          7 |         +6 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Uderzenie |          7 |         +6 |      1 |    1 |
 
 **Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
 
@@ -1812,15 +1812,15 @@ Umiejętności zadają +1% obrażeń za każde 1% utraconego HP tej jednostki
 
 ##### Umiejętność: (bez nazwy)
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          6 |         +7 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Uderzenie |          6 |         +7 |      1 |    1 |
 
 ##### Umiejętność: (bez nazwy)
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          7 |         +6 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Uderzenie |          7 |         +6 |      1 |    1 |
 
 **Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
 
@@ -1854,15 +1854,15 @@ Umiejętności zadają +1% obrażeń za każde 1% utraconego HP tej jednostki
 
 ##### Umiejętność: (bez nazwy)
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          6 |         +7 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Uderzenie |          6 |         +7 |      1 |    1 |
 
 ##### Umiejętność: (bez nazwy)
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          7 |         +6 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Uderzenie |          7 |         +6 |      1 |    1 |
 
 **Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
 
@@ -1896,15 +1896,15 @@ Umiejętności zadają +1% obrażeń za każde 1% utraconego HP tej jednostki
 
 ##### Umiejętność: (bez nazwy)
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          6 |         +7 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Uderzenie |          6 |         +7 |      1 |    1 |
 
 ##### Umiejętność: (bez nazwy)
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          7 |         +6 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Uderzenie |          7 |         +6 |      1 |    1 |
 
 **Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
 
@@ -1938,15 +1938,15 @@ Umiejętności zadają +1% obrażeń za każde 1% utraconego HP tej jednostki
 
 ##### Umiejętność: (bez nazwy)
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          6 |         +7 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Uderzenie |          6 |         +7 |      1 |    1 |
 
 ##### Umiejętność: (bez nazwy)
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          7 |         +6 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Uderzenie |          7 |         +6 |      1 |    1 |
 
 **Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
 
@@ -1980,15 +1980,15 @@ Umiejętności zadają +1% obrażeń za każde 1% utraconego HP tej jednostki
 
 ##### Umiejętność: (bez nazwy)
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          6 |         +7 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Uderzenie |          6 |         +7 |      1 |    1 |
 
 ##### Umiejętność: (bez nazwy)
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          7 |         +6 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Uderzenie |          7 |         +6 |      1 |    1 |
 
 **Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
 
@@ -2012,39 +2012,39 @@ Umiejętności zadają +1% obrażeń za każde 1% utraconego HP tej jednostki
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                    |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                          |
-| HP                | 104 (+3,59 za poziom)                                                                                                      |
-| Szybkość          | 2–4                                                                                                                        |
-| Progi przełamania | 40% / 0%                                                                                                                   |
-| Odporności        | Kłucie ×1,25; Gniew ×0,8; Żądza ×1,5 (Słaba); Obżar. ×1,2; Przygnębienie ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                       |
+| ----------------- | ----------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                             |
+| HP                | 104 (+3,59 za poziom)                                                                                                         |
+| Szybkość          | 2–4                                                                                                                           |
+| Progi przełamania | 40% / 0%                                                                                                                      |
+| Odporności        | Przebicie ×1,25; Gniew ×0,8; Żądza ×1,5 (Słaba); Obżar. ×1,2; Przygnębienie ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
 ##### Umiejętność: Stitching
 
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Kłucie |          3 |         +4 |      2 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Przebicie |          3 |         +4 |      2 |    1 |
 
 ##### Umiejętność: Stamping
 
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Kłucie |          4 |         +3 |      3 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Przebicie |          4 |         +3 |      3 |    1 |
 
 ##### Umiejętność: Triple Stitching
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          4 |         +4 |      3 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Przebicie |          4 |         +4 |      3 |    1 |
 
 ##### Umiejętność: Agresywny marketing
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          7 |         +7 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Gniew  | Przebicie |          7 |         +7 |      1 |    1 |
 
 #### jednostka 1500
 
@@ -2066,33 +2066,33 @@ Umiejętności zadają +1% obrażeń za każde 1% utraconego HP tej jednostki
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                      |
-| ----------------- | ------------------------------------------------------------------------------------------------------------ |
-| Poziom            | —                                                                                                            |
-| HP                | 50 (+3,1 za poziom)                                                                                          |
-| Szybkość          | 1–3                                                                                                          |
-| Progi przełamania | 40% / 0%                                                                                                     |
-| Odporności        | Kłucie ×1,5; Obuch ×0,8; Żądza ×1,2; Obżar. ×1,2; Zazdrość ×1,2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                             |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                   |
+| HP                | 50 (+3,1 za poziom)                                                                                                 |
+| Szybkość          | 1–3                                                                                                                 |
+| Progi przełamania | 40% / 0%                                                                                                            |
+| Odporności        | Przebicie ×1,5; Uderzenie ×0,8; Żądza ×1,2; Obżar. ×1,2; Zazdrość ×1,2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
 ##### Umiejętność: Ścieg przed igłą - Osnowa (×2)
 
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Kłucie |          4 |         +6 |      1 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Przebicie |          4 |         +6 |      1 |    1 |
 
 ##### Umiejętność: Fastryga - Osnowa (×2)
 
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Kłucie |          3 |         +4 |      2 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Przebicie |          3 |         +4 |      2 |    1 |
 
 ##### Umiejętność: Ścieg za igłą - Osnowa
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Kłucie |          5 |         +6 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Przebicie |          5 |         +6 |      1 |    1 |
 
 ##### Umiejętność: Ścieg kryty - Osnowa
 
@@ -2102,50 +2102,50 @@ Umiejętności zadają +1% obrażeń za każde 1% utraconego HP tej jednostki
 
 **Pasywki:**
 
-- **Szycie** — nakłada o 1 więcej Stosów [Gwoździk] na cele mające 1.5+ Odporności na Kłucie lub Zazdrość
+- **Szycie** — nakłada o 1 więcej Stosów [Gwoździk] na cele mające 1.5+ Odporności na Przebicie lub Zazdrość
 - **Drobne, ostre gwoździe** — nakładając Umiejętnościami Siłę [Krwawienie] na wrogów mających [Gwoździk], nakłada dodatkowo (Stosy [Gwoździk] celu) Siły [Krwawienie] (maks. 3)
 
 #### Sprzedawca Le Rouge [Nasłoneczniony]
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr          | Wartość                                                                          |
-| ----------------- | -------------------------------------------------------------------------------- |
-| Poziom            | 63                                                                               |
-| HP                | 72 (+2,48 za poziom)                                                             |
-| Szybkość          | 2–5                                                                              |
-| Sloty akcji       | start: 1/2/2/2 · maks. 2                                                         |
-| Progi przełamania | 60% / 30% / 0%                                                                   |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                   |
-| Typ paniki        | Porzucić Skórę!                                                                  |
-| Odporności        | Cięcie ×2; Kłucie ×0,75; Obuch ×0,5; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                 |
+| ----------------- | --------------------------------------------------------------------------------------- |
+| Poziom            | 63                                                                                      |
+| HP                | 72 (+2,48 za poziom)                                                                    |
+| Szybkość          | 2–5                                                                                     |
+| Sloty akcji       | start: 1/2/2/2 · maks. 2                                                                |
+| Progi przełamania | 60% / 30% / 0%                                                                          |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                          |
+| Typ paniki        | Porzucić Skórę!                                                                         |
+| Odporności        | Cięcie ×2; Przebicie ×0,75; Uderzenie ×0,5; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Poziom Obrony -3, Poziom Ataku +1
 **Efekt Paniki:** Poziom Obrony -5, Poziom Ataku +2
 
 ##### Umiejętność: Stitching (×9)
 
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Kłucie |          3 |         +4 |      2 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Przebicie |          3 |         +4 |      2 |    1 |
 
 ##### Umiejętność: Stamping (×6)
 
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Kłucie |          4 |         +3 |      3 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Przebicie |          4 |         +3 |      3 |    1 |
 
 ##### Umiejętność: Triple Stitching (×2)
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          4 |         +4 |      3 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Przebicie |          4 |         +4 |      3 |    1 |
 
 ##### Umiejętność: Agresywny marketing
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          7 |         +7 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Gniew  | Przebicie |          7 |         +7 |      1 |    1 |
 
 **Pasywki:**
 
@@ -2154,7 +2154,7 @@ Umiejętności zadają +1% obrażeń za każde 1% utraconego HP tej jednostki
 zyskuje 1 [Pulsacja] za każde 10 łącznie zużytych Liczników [Pulsacja] tej jednostki w tej walce
 - **Le Rouge: marynarka** — Koniec tury: zyskuje lub traci do 10 Licznika [Pulsacja]
 
-Przy trafieniu, jeżeli atakujący użył Umiejętności zyskujących [Ładowanie], przenosi na atakującego 1 Licznika [Pulsacja] jako 1 Licznika [Ładowanie] (1 raz na Umiejętność atakującego)
+Przy trafieniu, jeżeli atakujący użył Umiejętności zyskujących [Ładunek], przenosi na atakującego 1 Licznika [Pulsacja] jako 1 Licznika [Ładunek] (1 raz na Umiejętność atakującego)
 za każde uruchomienie powyższego efektu zyskuje 1 [Wzrost Poziomu Ataku]
 Początek tury: zużywa do 5 nadmiarowych Liczników [Pulsacja] tej jednostki powyżej 15, aby przywrócić (zużyte Liczniki [Pulsacja])% HP
 - **Desperacja** — Początek tury: przy 3+ Siły [Pulsacja] i 10+ Licznika [Pulsacja] używa potężnej Umiejętności
@@ -2169,44 +2169,44 @@ Po przegranej w Starciu zyskuje 2 Licznika [Pulsacja]
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr          | Wartość                                                                          |
-| ----------------- | -------------------------------------------------------------------------------- |
-| Poziom            | 63                                                                               |
-| HP                | 70 (+2,41 za poziom)                                                             |
-| Szybkość          | 1–3                                                                              |
-| Sloty akcji       | start: 1/2/2/2 · maks. 2                                                         |
-| Progi przełamania | 60% / 30% / 0%                                                                   |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                   |
-| Typ paniki        | Z Powrotem do Skorupy…                                                           |
-| Odporności        | Cięcie ×0,5; Kłucie ×2; Obuch ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                 |
+| ----------------- | --------------------------------------------------------------------------------------- |
+| Poziom            | 63                                                                                      |
+| HP                | 70 (+2,41 za poziom)                                                                    |
+| Szybkość          | 1–3                                                                                     |
+| Sloty akcji       | start: 1/2/2/2 · maks. 2                                                                |
+| Progi przełamania | 60% / 30% / 0%                                                                          |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                          |
+| Typ paniki        | Z Powrotem do Skorupy…                                                                  |
+| Odporności        | Cięcie ×0,5; Przebicie ×2; Uderzenie ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Maks. Szybkość -1, Poziom Obrony +1
 **Efekt Paniki:** Maks. Szybkość -5, Poziom Obrony +3
 
 ##### Umiejętność: Nie dotykaj…! (×3)
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          2 |         +2 |      3 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Uderzenie |          2 |         +2 |      3 |    1 |
 
 ##### Umiejętność: Ręce przy sobie…! (×2)
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Obuch |          2 |         +3 |      3 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Uderzenie |          2 |         +3 |      3 |    1 |
 
 ##### Umiejętność: Nie wolno nic robić…!
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          3 |         +3 |      4 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Uderzenie |          3 |         +3 |      4 |    1 |
 
 **Pasywki:**
 
-- **Le Noir: tkanina** — Przy pierwszym pojawieniu się w walce zyskuje 5 [Le Noir: Tkanina Czesankowa]
+- **Le Noir: tkanina** — Przy pierwszym pojawieniu się w walce zyskuje 5 [Le Noir: wełna czesankowa]
 
-Początek tury: zyskuje Tarczę równą (10 + Stosy [Le Noir: Tkanina Czesankowa])% Maks. HP tej jednostki
-- **Zachowanie** — zyskuje 1 [Le Noir: Tkanina Czesankowa] za każde 5 łącznie zużytych Liczników [Zachowanie] tej jednostki w tej walce
+Początek tury: zyskuje Tarczę równą (10 + Stosy [Le Noir: wełna czesankowa])% Maks. HP tej jednostki
+- **Zachowanie** — zyskuje 1 [Le Noir: wełna czesankowa] za każde 5 łącznie zużytych Liczników [Zachowanie] tej jednostki w tej walce
 zyskuje 1 [Zachowanie] za każde 10 łącznie zużytych Liczników [Zachowanie] tej jednostki w tej walce
 - **Zmiana ku bezruchowi** — Początek tury: przy 10+ Licznika [Zachowanie] używa potężnej Umiejętności
 
@@ -2220,16 +2220,16 @@ Po przegranej w Starciu zyskuje 2 Licznika [Zachowanie]
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr          | Wartość                                                                          |
-| ----------------- | -------------------------------------------------------------------------------- |
-| Poziom            | 63                                                                               |
-| HP                | 68 (+2,34 za poziom)                                                             |
-| Szybkość          | 2–3                                                                              |
-| Sloty akcji       | start: 1/2/2/2 · maks. 2                                                         |
-| Progi przełamania | 55% / 0%                                                                         |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                   |
-| Typ paniki        | FOMO                                                                             |
-| Odporności        | Cięcie ×0,75; Kłucie ×0,5; Obuch ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                 |
+| ----------------- | --------------------------------------------------------------------------------------- |
+| Poziom            | 63                                                                                      |
+| HP                | 68 (+2,34 za poziom)                                                                    |
+| Szybkość          | 2–3                                                                                     |
+| Sloty akcji       | start: 1/2/2/2 · maks. 2                                                                |
+| Progi przełamania | 55% / 0%                                                                                |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                          |
+| Typ paniki        | FOMO                                                                                    |
+| Odporności        | Cięcie ×0,75; Przebicie ×0,5; Uderzenie ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Poziom Ataku +1 za każde 20% brakujących PŻ (maks. 2)
 Zyskaj 1 [Wrażliwość]
@@ -2238,21 +2238,21 @@ Zyskaj 1 [Wrażliwość]
 
 ##### Umiejętność: Grzebanie (×3)
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          4 |         +6 |      1 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Uderzenie |          4 |         +6 |      1 |    1 |
 
 ##### Umiejętność: Wyrwanie (×2)
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          3 |         +4 |      2 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Uderzenie |          3 |         +4 |      2 |    1 |
 
 ##### Umiejętność: Mam!
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          3 |         +6 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Uderzenie |          3 |         +6 |      2 |    1 |
 
 ##### Umiejętność: Łapy precz! To moje!
 
@@ -2273,16 +2273,16 @@ Zyskaj 1 [Wrażliwość]
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr          | Wartość                                                                          |
-| ----------------- | -------------------------------------------------------------------------------- |
-| Poziom            | 63                                                                               |
-| HP                | 68 (+2,34 za poziom)                                                             |
-| Szybkość          | 2–3                                                                              |
-| Sloty akcji       | start: 1/2/2/2 · maks. 2                                                         |
-| Progi przełamania | 55% / 0%                                                                         |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                   |
-| Typ paniki        | FOMO                                                                             |
-| Odporności        | Cięcie ×0,75; Kłucie ×0,5; Obuch ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                 |
+| ----------------- | --------------------------------------------------------------------------------------- |
+| Poziom            | 63                                                                                      |
+| HP                | 68 (+2,34 za poziom)                                                                    |
+| Szybkość          | 2–3                                                                                     |
+| Sloty akcji       | start: 1/2/2/2 · maks. 2                                                                |
+| Progi przełamania | 55% / 0%                                                                                |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                          |
+| Typ paniki        | FOMO                                                                                    |
+| Odporności        | Cięcie ×0,75; Przebicie ×0,5; Uderzenie ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Poziom Ataku +1 za każde 20% brakujących PŻ (maks. 2)
 Zyskaj 1 [Wrażliwość]
@@ -2291,21 +2291,21 @@ Zyskaj 1 [Wrażliwość]
 
 ##### Umiejętność: Grzebanie (×3)
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          4 |         +6 |      1 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Uderzenie |          4 |         +6 |      1 |    1 |
 
 ##### Umiejętność: Wyrwanie (×2)
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          3 |         +4 |      2 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Uderzenie |          3 |         +4 |      2 |    1 |
 
 ##### Umiejętność: Mam!
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          3 |         +6 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Uderzenie |          3 |         +6 |      2 |    1 |
 
 ##### Umiejętność: Łapy precz! To moje!
 
@@ -2358,42 +2358,42 @@ Zyskaj 1 [Wrażliwość]
 
 ##### Umiejętność: Historia zakupów?
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Obuch |          3 |         +4 |      2 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Uderzenie |          3 |         +4 |      2 |    1 |
 
 ##### Umiejętność: Uprawnienia do zakupu?
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Obuch |          4 |         +4 |      2 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Uderzenie |          4 |         +4 |      2 |    1 |
 
 ##### Umiejętność: Stamping [Flanela]
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          3 |         +4 |      3 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Uderzenie |          3 |         +4 |      3 |    1 |
 
 ##### Umiejętność: Wzmocnienie tkaniny
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          6 |         +7 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Pycha  | Uderzenie |          6 |         +7 |      1 |    1 |
 
 ##### Umiejętność: Dla zachowania
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          7 |         +8 |      1 |    4 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Uderzenie |          7 |         +8 |      1 |    4 |
 
 **Pasywki:**
 
-- **Le Noir: tkanina** — Przy pierwszym pojawieniu się w walce zyskuje 5 [Le Noir: Tkanina Czesankowa]
+- **Le Noir: tkanina** — Przy pierwszym pojawieniu się w walce zyskuje 5 [Le Noir: wełna czesankowa]
 
-Początek tury: zyskuje Tarczę równą (Stosy [Le Noir: Tkanina Czesankowa])% Maks. HP tej jednostki
+Początek tury: zyskuje Tarczę równą (Stosy [Le Noir: wełna czesankowa])% Maks. HP tej jednostki
 
-gdy staje się Przełamana, traci wszystkie [Le Noir: Tkanina Czesankowa]
-Początek tury: gdy ta jednostka dochodzi do siebie po Przełamaniu, zyskuje 5 [Le Noir: Tkanina Czesankowa]
+gdy staje się Przełamana, traci wszystkie [Le Noir: wełna czesankowa]
+Początek tury: gdy ta jednostka dochodzi do siebie po Przełamaniu, zyskuje 5 [Le Noir: wełna czesankowa]
 - **Piekące promienie słońca** — poziom tej jednostki jest podniesiony pod wpływem słońca
 
 #### Maison du Noir
@@ -2416,31 +2416,31 @@ Początek tury: gdy ta jednostka dochodzi do siebie po Przełamaniu, zyskuje 5 [
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                     |
-| ----------------- | ------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                           |
-| HP                | 104 (+3,59 za poziom)                                                                       |
-| Szybkość          | 2–4                                                                                         |
-| Progi przełamania | 0%                                                                                          |
-| Odporności        | Cięcie ×0,8; Obuch ×1,2; Lenistwo ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                         |
+| ----------------- | ----------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                               |
+| HP                | 104 (+3,59 za poziom)                                                                           |
+| Szybkość          | 2–4                                                                                             |
+| Progi przełamania | 0%                                                                                              |
+| Odporności        | Cięcie ×0,8; Uderzenie ×1,2; Lenistwo ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 ##### Umiejętność: Twoja cena?
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Obuch |          3 |         +4 |      2 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Uderzenie |          3 |         +4 |      2 |    1 |
 
 ##### Umiejętność: Same wady
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Obuch |          4 |         +4 |      2 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Uderzenie |          4 |         +4 |      2 |    1 |
 
 ##### Umiejętność: Stamping [Filc]
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          3 |         +4 |      3 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Uderzenie |          3 |         +4 |      3 |    1 |
 
 ##### Umiejętność: Stamping [Pogłos]
 
@@ -2450,12 +2450,12 @@ Początek tury: gdy ta jednostka dochodzi do siebie po Przełamaniu, zyskuje 5 [
 
 **Pasywki:**
 
-- **Le Noir: tkanina** — Przy pierwszym pojawieniu się w walce zyskuje 5 [Le Noir: Tkanina Czesankowa]
+- **Le Noir: tkanina** — Przy pierwszym pojawieniu się w walce zyskuje 5 [Le Noir: wełna czesankowa]
 
-Początek tury: zyskuje Tarczę równą (Stosy [Le Noir: Tkanina Czesankowa])% Maks. HP tej jednostki
+Początek tury: zyskuje Tarczę równą (Stosy [Le Noir: wełna czesankowa])% Maks. HP tej jednostki
 
-gdy staje się Przełamana, traci wszystkie [Le Noir: Tkanina Czesankowa]
-Początek tury: gdy ta jednostka dochodzi do siebie po Przełamaniu, zyskuje 5 [Le Noir: Tkanina Czesankowa]
+gdy staje się Przełamana, traci wszystkie [Le Noir: wełna czesankowa]
+Początek tury: gdy ta jednostka dochodzi do siebie po Przełamaniu, zyskuje 5 [Le Noir: wełna czesankowa]
 - **Piekące promienie słońca** — poziom tej jednostki jest podniesiony pod wpływem słońca
 
 ### Etap 10-27
@@ -2476,21 +2476,22 @@ Początek tury: gdy ta jednostka dochodzi do siebie po Przełamaniu, zyskuje 5 [
 | Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** - Otrzymywane obrażenia +7,5%
-- Przy każdym otrzymanym trafieniu zyskaj +1 Licznika [Wstrząs] (raz na umiejętność, maks. 5 na turę)
+- Przy każdym otrzymanym trafieniu zyskaj +1 Licznika [Drżenie] (raz na umiejętność, maks. 5 na turę)
 **Efekt Paniki:** - Otrzymywane obrażenia +15%
-- Przy każdym otrzymanym trafieniu zyskaj 1 Siły [Wstrząs] oraz +1 Licznika [Wstrząs] (raz na umiejętność, maks. 5 na turę)
+- Przy każdym otrzymanym trafieniu zyskaj 1 Siły [Drżenie] oraz +1 Licznika [Drżenie] (raz na umiejętność, maks. 5 na turę)
 
 **Części (anatomia):**
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                                                                         |
-| ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                                                               |
-| HP                | 710 (+49,65 za poziom)                                                                                                                                                                          |
-| Szybkość          | 1–3                                                                                                                                                                                             |
-| Progi przełamania | 50% / -10% / -70%                                                                                                                                                                               |
-| Odporności        | Kłucie ×0,75; Obuch ×1,2; Gniew ×0,75 (Odporna); Żądza ×0,75 (Odporna); Lenistwo ×1,25; Przygnębienie ×0,75 (Odporna); Pycha ×1,25; Zazdrość ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                                     |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                                           |
+| HP                | 710 (+49,65 za poziom)                                                                                                                                                                      |
+| Szybkość          | 1–3                                                                                                                                                                                         |
+| Progi przełamania | 50% / -10% / -70%                                                                                                                                                                           |
+| Odporności        | Przebicie ×0,75; Uderzenie ×1,2; Gniew ×0,75 (Odporna); Żądza ×0,75 (Odporna); Lenistwo ×1,25; Przygnębienie ×0,75 (Odporna); Pycha ×1,25; Zazdrość ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 |
+|                   |   (Zabójcza)                                                                                                                                                                                |
 
 ##### Umiejętność: Trimming
 
@@ -2553,67 +2554,67 @@ Początek tury: gdy ta jednostka dochodzi do siebie po Przełamaniu, zyskuje 5 [
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                                          |
-| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                                |
-| HP                | 313 (+34 za poziom)                                                                                                                                              |
-| Szybkość          | 2–4                                                                                                                                                              |
-| Progi przełamania | 40%                                                                                                                                                              |
-| Odporności        | Obuch ×1,2; Gniew ×1,2; Żądza ×1,2; Obżar. ×0,75 (Odporna); Przygnębienie ×0,5 (Nieskut.); Zazdrość ×0,5 (Nieskut.); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                              |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                    |
+| HP                | 313 (+34 za poziom)                                                                                                                                                  |
+| Szybkość          | 2–4                                                                                                                                                                  |
+| Progi przełamania | 40%                                                                                                                                                                  |
+| Odporności        | Uderzenie ×1,2; Gniew ×1,2; Żądza ×1,2; Obżar. ×0,75 (Odporna); Przygnębienie ×0,5 (Nieskut.); Zazdrość ×0,5 (Nieskut.); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 ##### Umiejętność: Narodziny wiosny
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Kłucie |          4 |         +4 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Przebicie |          4 |         +4 |      2 |    1 |
 
 ##### Umiejętność: Zmierzch jesieni
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Kłucie |          3 |         +5 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Przebicie |          3 |         +5 |      2 |    1 |
 
 ##### Umiejętność: Lalka, która chciała być człowiekiem
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Obuch |          6 |         +5 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Gniew  | Uderzenie |          6 |         +5 |      2 |    1 |
 
 ##### Umiejętność: Człowiek, który chciał być lalką
 
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Kłucie |          4 |         +4 |      3 |    3 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Przebicie |          4 |         +4 |      3 |    3 |
 
 ##### Umiejętność: Wonny wieniec laurowy
 
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Kłucie |          5 |         +5 |      1 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Przebicie |          5 |         +5 |      1 |    1 |
 
 ##### Umiejętność: W nadziei powrotu do prochu…
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |         15 |         +6 |      1 |    7 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Uderzenie |         15 |         +6 |      1 |    7 |
 
 ##### Umiejętność: …wróci do grobu ze wszystkim, co pragnie żyć
 
-| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Kłucie |          4 |         +4 |      1 |    1 |
+| Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Przebicie |          4 |         +4 |      1 |    1 |
 
 ##### Umiejętność: Gdy kwiaty zastąpią żądze we wszystkich sercach…
 
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Kłucie |         12 |         +9 |      1 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Przebicie |         12 |         +9 |      1 |    1 |
 
 **Pasywki:**
 
 - **Lalka ulepiona z gliny** — Na początku etapu: przywraca HP do maksimum
 
-rdzeń i Części nie otrzymują obrażeń od [Podpalenie] i [Krwawienie]
+rdzeń i Części nie otrzymują obrażeń od [Oparzenie] i [Krwawienie]
 - **Niewiędnący kwiat** — Początek walki: zyskuje 1 [Płatki]
 
 jeżeli ta jednostka przechodzi w Przełamanie:
@@ -2621,17 +2622,17 @@ jeżeli ta jednostka przechodzi w Przełamanie:
 - przywraca 20 SP Grzesznikom i jednostkom wsparcia
 - Początek tury, w której doszła do siebie po Przełamaniu: resetuje [Płatki] do 1
 
-Początek tury: jeżeli żaden wróg nie ma [Wieniec Laurowy Zadośćuczynienia], **zakłada Umiejętność „Pachnący Wieniec Laurowy”**
-- jeżeli w tej turze założono „Z Nadzieją Powrotu w Proch...”, zakłada ją w następnej turze
+Początek tury: jeżeli żaden wróg nie ma [Wieniec Laurowy Zadośćuczynienia], **zakłada Umiejętność „Wonny wieniec laurowy”**
+- jeżeli w tej turze założono „W nadziei powrotu do prochu…”, zakłada ją w następnej turze
 
 **otrzymuje -50% obrażeń z Umiejętności wrogów nieposiadających [Wieniec Laurowy Zadośćuczynienia]**
 **otrzymuje +150% obrażeń od wrogów mających [Wieniec Laurowy Zadośćuczynienia]**
 - **Nadejście wiosny** — zadaje 20 obrażeń SP przełamanym wrogom
 
-Początek tury: **jeżeli istnieje cel w Panice lub w Korozji, używa „... Zostanie złożone do grobu ze wszystkim, co chce żyć” na tym celu** (maks. 2 razy na turę, używa na celach od najwolniejszych, z wyłączeniem jednostek wsparcia)
+Początek tury: **jeżeli istnieje cel w Panice lub w Korozji, używa „... …wróci do grobu ze wszystkim, co pragnie żyć” na tym celu** (maks. 2 razy na turę, używa na celach od najwolniejszych, z wyłączeniem jednostek wsparcia)
 
-jeżeli ta Umiejętność pokonała cel, w następnej turze powstaje 1 Ten, Który Wyłonił się z Ziemi
-- efekt nie uruchamia się, jeżeli na polu są 4 jednostki „Ten, Który Wyłonił się z Ziemi”
+jeżeli ta Umiejętność pokonała cel, w następnej turze powstaje 1 Ten, Który Wyszedł z Ziemi
+- efekt nie uruchamia się, jeżeli na polu są 4 jednostki „Ten, Który Wyszedł z Ziemi”
 
 #### Ten, Który Wyszedł z Ziemi
 
@@ -2650,37 +2651,37 @@ jeżeli ta Umiejętność pokonała cel, w następnej turze powstaje 1 Ten, Któ
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                                          |
-| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                                |
-| HP                | 104 (+3 za poziom)                                                                                                                                               |
-| Szybkość          | 1–3                                                                                                                                                              |
-| Progi przełamania | 0%                                                                                                                                                               |
-| Odporności        | Obuch ×1,2; Gniew ×1,2; Żądza ×1,2; Obżar. ×0,75 (Odporna); Przygnębienie ×0,5 (Nieskut.); Zazdrość ×0,5 (Nieskut.); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                              |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                    |
+| HP                | 104 (+3 za poziom)                                                                                                                                                   |
+| Szybkość          | 1–3                                                                                                                                                                  |
+| Progi przełamania | 0%                                                                                                                                                                   |
+| Odporności        | Uderzenie ×1,2; Gniew ×1,2; Żądza ×1,2; Obżar. ×0,75 (Odporna); Przygnębienie ×0,5 (Nieskut.); Zazdrość ×0,5 (Nieskut.); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 ##### Umiejętność: Kopiec kwiatów
 
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Kłucie |          4 |         +4 |      2 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Przebicie |          4 |         +4 |      2 |    1 |
 
 ##### Umiejętność: Pęknięcie w sercu
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Kłucie |          4 |         +4 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Przebicie |          4 |         +4 |      2 |    1 |
 
 ##### Umiejętność: Oplatająca rozpacz
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          4 |         +8 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Przebicie |          4 |         +8 |      1 |    1 |
 
 **Pasywki:**
 
-- **Z ziemi** — ta jednostka nie otrzymuje obrażeń od [Podpalenie] i [Krwawienie]
+- **Z ziemi** — ta jednostka nie otrzymuje obrażeń od [Oparzenie] i [Krwawienie]
 
-**podniesienie Progu Przełamania przez [Wstrząs] zwiększa się o 100%**
+**podniesienie Progu Przełamania przez [Drżenie] zwiększa się o 100%**
 
 **ta jednostka zostaje pokonana, gdy przechodzi w Przełamanie**
 
@@ -2718,27 +2719,27 @@ jeżeli ta Umiejętność pokonała cel, w następnej turze powstaje 1 Ten, Któ
 
 ##### Umiejętność: (bez nazwy)
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Obuch |          4 |         +4 |      2 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Uderzenie |          4 |         +4 |      2 |    1 |
 
 ##### Umiejętność: (bez nazwy)
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Obuch |          5 |         +3 |      2 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Uderzenie |          5 |         +3 |      2 |    1 |
 
 ##### Umiejętność: (bez nazwy)
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Obuch |          5 |         +3 |      2 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Uderzenie |          5 |         +3 |      2 |    1 |
 
 ##### Umiejętność: (bez nazwy)
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          9 |         +9 |      1 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Uderzenie |          9 |         +9 |      1 |    1 |
 
 ##### Umiejętność: (bez nazwy)
 
@@ -2748,9 +2749,9 @@ jeżeli ta Umiejętność pokonała cel, w następnej turze powstaje 1 Ten, Któ
 
 ##### Umiejętność: (bez nazwy)
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          9 |        +11 |      1 |    3 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Pycha  | Uderzenie |          9 |        +11 |      1 |    3 |
 
 ##### Umiejętność: (bez nazwy)
 
@@ -2858,57 +2859,57 @@ jeżeli ta Umiejętność pokonała cel, w następnej turze powstaje 1 Ten, Któ
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                             |
-| ----------------- | --------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                   |
-| HP                | 1750 (+50 za poziom)                                                                                |
-| Szybkość          | 2–4                                                                                                 |
-| Progi przełamania | 0%                                                                                                  |
-| Odporności        | Kłucie ×0,8; Obuch ×1,5; Lenistwo ×1,2; Obżar. ×0,8; Przygnębienie ×0,8; Pycha ×0,8; Zazdrość ×1,25 |
+| Parametr          | Wartość                                                                                                    |
+| ----------------- | ---------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                          |
+| HP                | 1750 (+50 za poziom)                                                                                       |
+| Szybkość          | 2–4                                                                                                        |
+| Progi przełamania | 0%                                                                                                         |
+| Odporności        | Przebicie ×0,8; Uderzenie ×1,5; Lenistwo ×1,2; Obżar. ×0,8; Przygnębienie ×0,8; Pycha ×0,8; Zazdrość ×1,25 |
 
 *Opis:* Część
 
 ##### Umiejętność: Zdzieranie skóry
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          4 |         +4 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Pycha  | Uderzenie |          4 |         +4 |      2 |    1 |
 
 ##### Umiejętność: Mizdrowanie
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          5 |         +5 |      3 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Pycha  | Uderzenie |          5 |         +5 |      3 |    1 |
 
 ##### Umiejętność: Brain Tanning
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          1 |         +1 |      1 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Uderzenie |          1 |         +1 |      1 |    1 |
 
 ##### Umiejętność: Splitting
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          4 |         +2 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Uderzenie |          4 |         +2 |      1 |    1 |
 
 ##### Umiejętność: Massive Splitting
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          4 |         +3 |      1 |    7 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Uderzenie |          4 |         +3 |      1 |    7 |
 
 ##### Umiejętność: Tumbling w tłuszczu mózgowym: grzech pierworodny
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          6 |         +4 |      3 |    7 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Uderzenie |          6 |         +4 |      3 |    7 |
 
 ##### Umiejętność: Punishing Burnishing Finishing
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Obuch |         22 |         +4 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Gniew  | Uderzenie |         22 |         +4 |      1 |    1 |
 
 **Pasywki:**
 
@@ -2922,7 +2923,7 @@ Koniec tury: zyskuje 1 [Wzrost Obrażeń] w następnej turze za każdego **Wygar
 - [Zasada: Zakaz Postawy Ofensywnej]
 - [Zasada: Zakaz Postawy Defensywnej]
 
-przy naruszeniu reguły nakłada 1 [Naruszenie Zasad Garbarni]
+przy naruszeniu reguły nakłada 1 [Naruszenie Zasad garbarni]
 - **Walka trwa dalej** — rozpoczyna tę walkę z 90% HP i 45 SP
 - **Stała panika** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
 - **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 30.
@@ -2942,33 +2943,33 @@ przy naruszeniu reguły nakłada 1 [Naruszenie Zasad Garbarni]
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                |
-| ----------------- | -------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                      |
-| HP                | 24 (+0,83 za poziom)                                                                   |
-| Szybkość          | 1–3                                                                                    |
-| Progi przełamania | 60% / 20%                                                                              |
-| Odporności        | Obuch ×1,5; Lenistwo ×1,2; Obżar. ×0,8; Przygnębienie ×0,8; Pycha ×0,8; Zazdrość ×1,25 |
+| Parametr          | Wartość                                                                                    |
+| ----------------- | ------------------------------------------------------------------------------------------ |
+| Poziom            | —                                                                                          |
+| HP                | 24 (+0,83 za poziom)                                                                       |
+| Szybkość          | 1–3                                                                                        |
+| Progi przełamania | 60% / 20%                                                                                  |
+| Odporności        | Uderzenie ×1,5; Lenistwo ×1,2; Obżar. ×0,8; Przygnębienie ×0,8; Pycha ×0,8; Zazdrość ×1,25 |
 
 *Opis:* Część
 
 ##### Umiejętność: Natrysk tłuszczu mózgowego (×2)
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          2 |         +4 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Uderzenie |          2 |         +4 |      2 |    1 |
 
 ##### Umiejętność: Wcieranie tłuszczu mózgowego (×2)
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          3 |         +3 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Uderzenie |          3 |         +3 |      2 |    1 |
 
 ##### Umiejętność: Pokutny embossing
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          4 |         +2 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Uderzenie |          4 |         +2 |      2 |    1 |
 
 **Pasywki:**
 
@@ -2998,75 +2999,75 @@ przy naruszeniu reguły nakłada 1 [Naruszenie Zasad Garbarni]
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                         |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                               |
-| HP                | 1000 (+100 za poziom)                                                                                                           |
-| Szybkość          | 1–1                                                                                                                             |
-| Progi przełamania | 50%                                                                                                                             |
-| Odporności        | Cięcie ×0,9; Kłucie ×0,9; Obuch ×0,9; Żądza ×1,25; Lenistwo ×1,25; Obżar. ×0,75 (Odporna); Pycha ×0,75 (Odporna); Zazdrość ×1,2 |
+| Parametr          | Wartość                                                                                                                                |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                      |
+| HP                | 1000 (+100 za poziom)                                                                                                                  |
+| Szybkość          | 1–1                                                                                                                                    |
+| Progi przełamania | 50%                                                                                                                                    |
+| Odporności        | Cięcie ×0,9; Przebicie ×0,9; Uderzenie ×0,9; Żądza ×1,25; Lenistwo ×1,25; Obżar. ×0,75 (Odporna); Pycha ×0,75 (Odporna); Zazdrość ×1,2 |
 
 *Opis:* Część
 
 ##### Umiejętność: Przybądź, gwoździu
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Obuch |          4 |         +4 |      2 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Uderzenie |          4 |         +4 |      2 |    1 |
 
 ##### Umiejętność: Powstań, gwoździu
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Obuch |          4 |         +4 |      3 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Uderzenie |          4 |         +4 |      3 |    1 |
 
 ##### Umiejętność: Stukanie
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          4 |         +4 |      2 |    3 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Pycha  | Uderzenie |          4 |         +4 |      2 |    3 |
 
 ##### Umiejętność: Milczące świadectwo
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          6 |         +4 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Uderzenie |          6 |         +4 |      1 |    1 |
 
 ##### Umiejętność: Proklamacja: Sanktuarium Zachowania
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |         15 |         +4 |      1 |    8 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Uderzenie |         15 |         +4 |      1 |    8 |
 
 ##### Umiejętność: Objawienie
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          6 |         +6 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Uderzenie |          6 |         +6 |      1 |    1 |
 
 ##### Umiejętność: Przymierze
 
-| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Obuch |         10 |         +2 |      1 |    1 |
+| Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Uderzenie |         10 |         +2 |      1 |    1 |
 
 ##### Umiejętność: Przetnę twe narodziny.
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |         15 |         +4 |      2 |    5 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Uderzenie |         15 |         +4 |      2 |    5 |
 
 ##### Umiejętność: Z każdym ciosem przetnę twe narodziny!
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |         15 |         +5 |      2 |    7 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Uderzenie |         15 |         +5 |      2 |    7 |
 
 ##### Umiejętność: Wierni, odpowiedzcie na wezwanie
 
-| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Obuch |         10 |         +2 |      1 |    3 |
+| Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Uderzenie |         10 |         +2 |      1 |    3 |
 
 **Pasywki:**
 
@@ -3092,33 +3093,33 @@ przy naruszeniu reguły nakłada 1 [Naruszenie Zasad Garbarni]
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                     |
-| ----------------- | ------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                           |
-| HP                | 78 (+2,7 za poziom)                                                                         |
-| Szybkość          | 2–4                                                                                         |
-| Progi przełamania | 60% / 0%                                                                                    |
-| Odporności        | Cięcie ×0,8; Obuch ×1,2; Lenistwo ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                         |
+| ----------------- | ----------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                               |
+| HP                | 78 (+2,7 za poziom)                                                                             |
+| Szybkość          | 2–4                                                                                             |
+| Progi przełamania | 60% / 0%                                                                                        |
+| Odporności        | Cięcie ×0,8; Uderzenie ×1,2; Lenistwo ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
 ##### Umiejętność: Nie dotykaj…!
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          2 |         +2 |      3 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Uderzenie |          2 |         +2 |      3 |    1 |
 
 ##### Umiejętność: Ręce przy sobie…!
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Obuch |          2 |         +3 |      3 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Uderzenie |          2 |         +3 |      3 |    1 |
 
 ##### Umiejętność: Nie wolno nic robić…!
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          3 |         +3 |      4 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Uderzenie |          3 |         +3 |      4 |    1 |
 
 ##### Umiejętność: Stamping [Pogłos]
 
@@ -3128,9 +3129,9 @@ przy naruszeniu reguły nakłada 1 [Naruszenie Zasad Garbarni]
 
 **Pasywki:**
 
-- **Le Noir: tkanina** — Przy pierwszym pojawieniu się w walce zyskuje 5 [Le Noir: Tkanina Czesankowa]
+- **Le Noir: tkanina** — Przy pierwszym pojawieniu się w walce zyskuje 5 [Le Noir: wełna czesankowa]
 
-Początek tury: zyskuje Tarczę równą (10 + Stosy [Le Noir: Tkanina Czesankowa])% Maks. HP tej jednostki
+Początek tury: zyskuje Tarczę równą (10 + Stosy [Le Noir: wełna czesankowa])% Maks. HP tej jednostki
 
 #### Maison du Noir (wariant 2)
 
@@ -3152,33 +3153,33 @@ Początek tury: zyskuje Tarczę równą (10 + Stosy [Le Noir: Tkanina Czesankowa
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                     |
-| ----------------- | ------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                           |
-| HP                | 104 (+3,59 za poziom)                                                                       |
-| Szybkość          | 2–4                                                                                         |
-| Progi przełamania | 0%                                                                                          |
-| Odporności        | Cięcie ×0,8; Obuch ×1,2; Lenistwo ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                         |
+| ----------------- | ----------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                               |
+| HP                | 104 (+3,59 za poziom)                                                                           |
+| Szybkość          | 2–4                                                                                             |
+| Progi przełamania | 0%                                                                                              |
+| Odporności        | Cięcie ×0,8; Uderzenie ×1,2; Lenistwo ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
 ##### Umiejętność: Twoja cena?
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Obuch |          3 |         +4 |      2 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Uderzenie |          3 |         +4 |      2 |    1 |
 
 ##### Umiejętność: Same wady
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Obuch |          4 |         +4 |      2 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Uderzenie |          4 |         +4 |      2 |    1 |
 
 ##### Umiejętność: Stamping [Filc]
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          3 |         +4 |      3 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Uderzenie |          3 |         +4 |      3 |    1 |
 
 ##### Umiejętność: Stamping [Pogłos]
 
@@ -3188,12 +3189,12 @@ Początek tury: zyskuje Tarczę równą (10 + Stosy [Le Noir: Tkanina Czesankowa
 
 **Pasywki:**
 
-- **Le Noir: tkanina** — Przy pierwszym pojawieniu się w walce zyskuje 5 [Le Noir: Tkanina Czesankowa]
+- **Le Noir: tkanina** — Przy pierwszym pojawieniu się w walce zyskuje 5 [Le Noir: wełna czesankowa]
 
-Początek tury: zyskuje Tarczę równą (Stosy [Le Noir: Tkanina Czesankowa])% Maks. HP tej jednostki
+Początek tury: zyskuje Tarczę równą (Stosy [Le Noir: wełna czesankowa])% Maks. HP tej jednostki
 
-gdy staje się Przełamana, traci wszystkie [Le Noir: Tkanina Czesankowa]
-Początek tury: gdy ta jednostka dochodzi do siebie po Przełamaniu, zyskuje 5 [Le Noir: Tkanina Czesankowa]
+gdy staje się Przełamana, traci wszystkie [Le Noir: wełna czesankowa]
+Początek tury: gdy ta jednostka dochodzi do siebie po Przełamaniu, zyskuje 5 [Le Noir: wełna czesankowa]
 - **Piekące promienie słońca** — poziom tej jednostki jest podniesiony pod wpływem słońca
 
 ### Etap 10-32
@@ -3222,39 +3223,39 @@ Początek tury: gdy ta jednostka dochodzi do siebie po Przełamaniu, zyskuje 5 [
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                                               |
-| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                                     |
-| HP                | 949 (+32,73 za poziom)                                                                                                                                                |
-| Szybkość          | 2–4                                                                                                                                                                   |
-| Progi przełamania | 40% / 0%                                                                                                                                                              |
-| Odporności        | Kłucie ×1,2; Obuch ×0,5; Żądza ×1,2; Lenistwo ×1,2; Obżar. ×1,2; Przygnębienie ×0,75 (Odporna); Zazdrość ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                      |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                            |
+| HP                | 949 (+32,73 za poziom)                                                                                                                                                       |
+| Szybkość          | 2–4                                                                                                                                                                          |
+| Progi przełamania | 40% / 0%                                                                                                                                                                     |
+| Odporności        | Przebicie ×1,2; Uderzenie ×0,5; Żądza ×1,2; Lenistwo ×1,2; Obżar. ×1,2; Przygnębienie ×0,75 (Odporna); Zazdrość ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
 ##### Umiejętność: Osnowa to, osnowa tamto
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Kłucie |          3 |         +4 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Pycha  | Przebicie |          3 |         +4 |      2 |    1 |
 
 ##### Umiejętność: Wątek siamto, wątek owamto
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Kłucie |          4 |         +4 |      3 |    4 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Pycha  | Przebicie |          4 |         +4 |      3 |    4 |
 
 ##### Umiejętność: Ściegi! Na! Cal!
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Kłucie |          3 |         +2 |      4 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Przebicie |          3 |         +2 |      4 |    1 |
 
 ##### Umiejętność: Minimum 20 ściegów na cal!!!
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          8 |         +8 |      1 |    7 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Gniew  | Przebicie |          8 |         +8 |      1 |    7 |
 
 ##### Umiejętność: Za równo, mówisz? Nie ręczny ścieg? Zbiórka!!!
 
@@ -3264,40 +3265,40 @@ Początek tury: gdy ta jednostka dochodzi do siebie po Przełamaniu, zyskuje 5 [
 
 ##### Umiejętność: Szyj ręcznie, mówię!!!
 
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Kłucie |          1 |         +1 |      1 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Przebicie |          1 |         +1 |      1 |    1 |
 
 ##### Umiejętność: Dwa szwy za szwem bocznym? Podwójna igła. Odpada!
 
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Kłucie |          8 |         +4 |      1 |    7 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Przebicie |          8 |         +4 |      1 |    7 |
 
 ##### Umiejętność: Guziki nie przyszyte na krzyż? Odpada!
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          4 |         +2 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Przebicie |          4 |         +2 |      2 |    1 |
 
 ##### Umiejętność: Ścieg ozdobny za bardzo widać?! To ci go wbiję w tyłek!
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Kłucie |          1 |         +1 |      1 |    7 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Pycha  | Przebicie |          1 |         +1 |      1 |    7 |
 
 ##### Umiejętność: Po prostu… żryj!!!
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Kłucie |         12 |         +6 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Przebicie |         12 |         +6 |      1 |    1 |
 
 **Pasywki:**
 
 - **Handmade** — Moc Końcowa Umiejętności +1 za każdego 1 Needlekin na polu
 - **Skargi widać nawet z zatkanymi uszami** — „Cry of the Cocoon” słychać w każdej turze
 nie może zostać unieruchomiona
-- **Szycie** — nakłada o 1 więcej Stosów [Gwoździk] na cele mające 1.5+ Odporności na Kłucie lub Zazdrość
+- **Szycie** — nakłada o 1 więcej Stosów [Gwoździk] na cele mające 1.5+ Odporności na Przebicie lub Zazdrość
 - **Drobne, ostre gwoździe** — nakładając Umiejętnościami Siłę [Krwawienie] na wrogów mających [Gwoździk], nakłada dodatkowo (Stosy [Gwoździk] celu) Siły [Krwawienie] (maks. 3)
 - **Piekące promienie słońca** — poziom tej jednostki jest podniesiony pod wpływem słońca
 
@@ -3327,13 +3328,13 @@ Na początku etapu: zyskuje [Parzące Promienie Słońca [Król Szycia]]
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                      |
-| ----------------- | ---------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                            |
-| HP                | 480 (+29,81 za poziom)                                                                                                       |
-| Szybkość          | 2–4                                                                                                                          |
-| Progi przełamania | 30%                                                                                                                          |
-| Odporności        | Cięcie ×1,2; Obuch ×0,5; Żądza ×1,2; Obżar. ×1,2; Przygnębienie ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                          |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                |
+| HP                | 480 (+29,81 za poziom)                                                                                                           |
+| Szybkość          | 2–4                                                                                                                              |
+| Progi przełamania | 30%                                                                                                                              |
+| Odporności        | Cięcie ×1,2; Uderzenie ×0,5; Żądza ×1,2; Obżar. ×1,2; Przygnębienie ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -3388,12 +3389,12 @@ Na początku etapu: zyskuje [Parzące Promienie Słońca [Król Szycia]]
 **Pasywki:**
 
 - **Piekące promienie słońca** — poziom tej jednostki jest podniesiony pod wpływem Deszczu Kłującego Słońca
-Na początku etapu: zyskuje [Parzące Promienie Słońca [Sous-chef]]
+Na początku etapu: zyskuje [Parzące Promienie Słońca [Zastępca szefa kuchni]]
 - **Zastępca szefa kuchni** — **przy zabiciu celu Umiejętnością ataku zyskuje 1 [Pokrojone Składniki]**
 - przy użyciu Umiejętności zyskuje dodatkowo 1 [Pokrojone Składniki] za każde 3 efektów statusu tego celu (maks. 2)
-- **Gotuję pysznie, słyszysz?** — **jeżeli ta jednostka ma [Pokrojone Składniki], używa na samym końcu tury Umiejętności „Ach! To czas mojego lunchu, rozumiecie?”**
+- **Gotuję pysznie, słyszysz?** — **jeżeli ta jednostka ma [Pokrojone Składniki], używa na samym końcu tury Umiejętności „Ach! Mam przerwę na posiłek, słyszysz?”**
 (nie uruchamia się, jeżeli wszystkie inne cele zostały pokonane albo ta jednostka jest Przełamana)
-Koniec tury: jeżeli ta jednostka nie użyła Umiejętności „Ach! To czas mojego lunchu, rozumiecie?”, zyskuje 1 [Głoduję, jasne?]
+Koniec tury: jeżeli ta jednostka nie użyła Umiejętności „Ach! Mam przerwę na posiłek, słyszysz?”, zyskuje 1 [Głoduję, jasne?]
 - **Kulinarne ambicje** — co 4 tury używa potężnej Umiejętności Obżarstwa
 (jeżeli efekt nie mógł się uruchomić przez Przełamanie, uruchamia się w następnej turze)
 - Koniec tury: przy 5+ [Smakołyki zjedzone, siła nabyta, jasne?] używa w następnej turze potężnej Umiejętności Obżarstwa
@@ -3428,27 +3429,27 @@ Koniec tury: przy 3+ [Głoduję, jasne?] używa w następnej turze potężnej Um
 
 ##### Umiejętność: Mniam, mniam
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          3 |         +4 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Uderzenie |          3 |         +4 |      2 |    1 |
 
 ##### Umiejętność: Mlask, mlask
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          4 |         +3 |      3 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Uderzenie |          4 |         +3 |      3 |    1 |
 
 ##### Umiejętność: Beeeeek
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          7 |         +8 |      1 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Uderzenie |          7 |         +8 |      1 |    1 |
 
 **Pasywki:**
 
 - **Smakowity składnik.** — jeżeli ta jednostka ma 5+ efektów statusu, zyskuje 3 Poziomu Ataku i 3 Poziomu Obrony
 - **Zmiękczanie enzymatyczne** — przy trafieniu zyskuje w następnej turze 1 Spadek Poziomu Obrony i 1 Wzrost Poziomu Ataku (maks. 3 na turę)
-- **Głodny…** — Koniec tury: jeżeli Sous Chef nie użył Umiejętności „Ach! To czas mojego lunchu, rozumiecie?”, zyskuje 1 [Głoduję, jasne?]
+- **Głodny…** — Koniec tury: jeżeli Sous Chef nie użył Umiejętności „Ach! Mam przerwę na posiłek, słyszysz?”, zyskuje 1 [Głoduję, jasne?]
 - **Piekące promienie słońca** — poziom tej jednostki jest podniesiony pod wpływem słońca
 
 ### Etap 10-34
@@ -3470,69 +3471,69 @@ Koniec tury: przy 3+ [Głoduję, jasne?] używa w następnej turze potężnej Um
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                                                                |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                                                      |
-| HP                | 313 (+64,76 za poziom)                                                                                                                                                                 |
-| Szybkość          | 1–2                                                                                                                                                                                    |
-| Progi przełamania | 40%                                                                                                                                                                                    |
-| Odporności        | Cięcie ×0,9; Kłucie ×0,9; Obuch ×0,9; Gniew ×1,25; Żądza ×1,5 (Słaba); Obżar. ×1,25; Przygnębienie ×0,75 (Odporna); Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                                       |
+| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                                             |
+| HP                | 313 (+64,76 za poziom)                                                                                                                                                                        |
+| Szybkość          | 1–2                                                                                                                                                                                           |
+| Progi przełamania | 40%                                                                                                                                                                                           |
+| Odporności        | Cięcie ×0,9; Przebicie ×0,9; Uderzenie ×0,9; Gniew ×1,25; Żądza ×1,5 (Słaba); Obżar. ×1,25; Przygnębienie ×0,75 (Odporna); Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
 ##### Umiejętność: Komunikat
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          6 |         +6 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Pycha  | Uderzenie |          6 |         +6 |      1 |    1 |
 
 ##### Umiejętność: Komunikat ostrzegawczy
 
-| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Obuch |          6 |         +6 |      1 |    1 |
+| Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Uderzenie |          6 |         +6 |      1 |    1 |
 
 ##### Umiejętność: Dziękuję… że słuchaliście…
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          6 |         +6 |      1 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Uderzenie |          6 |         +6 |      1 |    1 |
 
 ##### Umiejętność: Szarża
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Obuch |          3 |         +3 |      2 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Uderzenie |          3 |         +3 |      2 |    1 |
 
 ##### Umiejętność: Ciężka szarża
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          3 |         +2 |      3 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Uderzenie |          3 |         +2 |      3 |    1 |
 
 ##### Umiejętność: Dudnienie na całe piętro
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Obuch |          5 |         +3 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Gniew  | Uderzenie |          5 |         +3 |      2 |    1 |
 
 ##### Umiejętność: Bum! Bum! Ku-bum!
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Obuch |          6 |         +6 |      1 |    7 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Gniew  | Uderzenie |          6 |         +6 |      1 |    7 |
 
 ##### Umiejętność: Dudnienie na całe piętro
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Obuch |          5 |         +3 |      3 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Gniew  | Uderzenie |          5 |         +3 |      3 |    1 |
 
 ##### Umiejętność: Bum! Bum! Ku-bum! Ku-buuum!!!
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Obuch |          8 |         +8 |      1 |    7 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Gniew  | Uderzenie |          8 |         +8 |      1 |    7 |
 
 **Pasywki:**
 
@@ -3542,12 +3543,12 @@ Na początku etapu: przywraca całe HP i zyskuje [Parzące Promienie Słońca [M
 - **Patchwork** — Na początku etapu: zyskuje 30 [Warstwowy Patchwork]
 przy HP 50% lub mniej Umiejętność używana w pewnym wzorcu zostaje zastąpiona potężną Umiejętnością
 - **Kontrola czujności** — Początek tury: uruchamia następujące efekty
-**- jeżeli 1+ Grzeszników ma 10 [Czujność], zyskuje dodatkowy slot ataku i zakłada na tym slocie Umiejętność „Komunikat Ostrzegawczy”**
+**- jeżeli 1+ Grzeszników ma 10 [Czujność], zyskuje dodatkowy slot ataku i zakłada na tym slocie Umiejętność „Komunikat ostrzegawczy”**
 - nakłada 1 [Czujność] na wszystkich Grzeszników nieposiadających [Wdzięczność za Wysłuchanie]
-- zyskuje 1 [Powtarzanie Powtórzeń] za każdą Tożsamość mającą [Przerażające Nieskończone Odtwarzanie]
+- zyskuje 1 [Powtórka w pętli] za każdą Tożsamość mającą [Straszliwa nieskończona powtórka]
 
 **przy trafieniu Umiejętnością Grzesznika,** po zakończeniu ataku tej Umiejętności **nakłada [Czujność]** na tego Grzesznika w liczbie równej liczbie trafień tą Umiejętnością
-- **Wdzięczność** — Początek tury: **- jeżeli 1+ Grzeszników ma 3 [Wdzięczność za Wysłuchanie], zyskuje dodatkowy slot ataku i zakłada na tym slocie Umiejętność „Dziękuję... za wysłuchanie...”**
+- **Wdzięczność** — Początek tury: **- jeżeli 1+ Grzeszników ma 3 [Wdzięczność za Wysłuchanie], zyskuje dodatkowy slot ataku i zakłada na tym slocie Umiejętność „Dziękuję… że słuchaliście…”**
 - **Odstrzał spanikowanych** — zadaje +200% obrażeń celom w Panice
 
 ### Etap 10-38
@@ -3581,81 +3582,84 @@ przy HP 50% lub mniej Umiejętność używana w pewnym wzorcu zostaje zastąpion
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                                                                     |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                                                           |
-| HP                | 537 (+37,03 za poziom)                                                                                                                                                                      |
-| Szybkość          | 1–2                                                                                                                                                                                         |
-| Progi przełamania | 65% / 25%                                                                                                                                                                                   |
-| Odporności        | Cięcie ×0,8; Kłucie ×1,2; Obuch ×0,8; Gniew ×1,2; Żądza ×1,2; Obżar. ×1,2; Przygnębienie ×0,75 (Odporna); Pycha ×1,2; Zazdrość ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                                 |
+| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                                       |
+| HP                | 537 (+37,03 za poziom)                                                                                                                                                                  |
+| Szybkość          | 1–2                                                                                                                                                                                     |
+| Progi przełamania | 65% / 25%                                                                                                                                                                               |
+| Odporności        | Cięcie ×0,8; Przebicie ×1,2; Uderzenie ×0,8; Gniew ×1,2; Żądza ×1,2; Obżar. ×1,2; Przygnębienie ×0,75 (Odporna); Pycha ×1,2; Zazdrość ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 |
+|                   |   (Zabójcza)                                                                                                                                                                            |
 
 *Opis:* Część potwora Czarnej Nici
 
 ##### Lewe ramię
 
-| Parametr          | Wartość                                                                                                                                                                                     |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                                                           |
-| HP                | 403 (+27,78 za poziom)                                                                                                                                                                      |
-| Szybkość          | 1–2                                                                                                                                                                                         |
-| Progi przełamania | 65% / 25%                                                                                                                                                                                   |
-| Odporności        | Cięcie ×0,8; Kłucie ×1,2; Obuch ×0,8; Gniew ×1,2; Żądza ×1,2; Obżar. ×1,2; Przygnębienie ×0,75 (Odporna); Pycha ×1,2; Zazdrość ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                                 |
+| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                                       |
+| HP                | 403 (+27,78 za poziom)                                                                                                                                                                  |
+| Szybkość          | 1–2                                                                                                                                                                                     |
+| Progi przełamania | 65% / 25%                                                                                                                                                                               |
+| Odporności        | Cięcie ×0,8; Przebicie ×1,2; Uderzenie ×0,8; Gniew ×1,2; Żądza ×1,2; Obżar. ×1,2; Przygnębienie ×0,75 (Odporna); Pycha ×1,2; Zazdrość ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 |
+|                   |   (Zabójcza)                                                                                                                                                                            |
 
 *Opis:* Część potwora Czarnej Nici
 
 ##### Prawe ramię
 
-| Parametr          | Wartość                                                                                                                                                                                     |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                                                           |
-| HP                | 403 (+27,78 za poziom)                                                                                                                                                                      |
-| Szybkość          | 1–2                                                                                                                                                                                         |
-| Progi przełamania | 75% / 25%                                                                                                                                                                                   |
-| Odporności        | Cięcie ×0,8; Kłucie ×1,2; Obuch ×0,8; Gniew ×1,2; Żądza ×1,2; Obżar. ×1,2; Przygnębienie ×0,75 (Odporna); Pycha ×1,2; Zazdrość ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                                 |
+| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                                       |
+| HP                | 403 (+27,78 za poziom)                                                                                                                                                                  |
+| Szybkość          | 1–2                                                                                                                                                                                     |
+| Progi przełamania | 75% / 25%                                                                                                                                                                               |
+| Odporności        | Cięcie ×0,8; Przebicie ×1,2; Uderzenie ×0,8; Gniew ×1,2; Żądza ×1,2; Obżar. ×1,2; Przygnębienie ×0,75 (Odporna); Pycha ×1,2; Zazdrość ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 |
+|                   |   (Zabójcza)                                                                                                                                                                            |
 
 *Opis:* Część potwora Czarnej Nici
 
 ##### Umiejętność: Oddaj…
 
-| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Obuch |         12 |         −2 |      2 |    1 |
+| Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Uderzenie |         12 |         −2 |      2 |    1 |
 
 ##### Umiejętność: Dawaj…
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |         15 |         −2 |      2 |    3 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Pycha  | Uderzenie |         15 |         −2 |      2 |    3 |
 
 ##### Umiejętność: Nie zabieraj…
 
-| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Obuch |         17 |         −4 |      1 |    3 |
+| Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Uderzenie |         17 |         −4 |      1 |    3 |
 
 ##### Umiejętność: Splątane i skłębione
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |         14 |         −1 |      3 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Pycha  | Uderzenie |         14 |         −1 |      3 |    1 |
 
 ##### Umiejętność: Szamotanina pradawnego bytu
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |         15 |         −2 |      2 |    3 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Uderzenie |         15 |         −2 |      2 |    3 |
 
 ##### Umiejętność: Splątanie
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |         16 |         −2 |      2 |    3 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Uderzenie |         16 |         −2 |      2 |    3 |
 
 ##### Umiejętność: Paszcza otchłani
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Obuch |         18 |         −6 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Gniew  | Uderzenie |         18 |         −6 |      1 |    1 |
 
 ##### Umiejętność: Obmycie
 
@@ -3687,7 +3691,7 @@ przy trafieniu uruchamia następujące efekty:
 jeżeli [Kałuża Czarnej Wody] wygasło na koniec tury,
 - zyskuje (7 - pozostała Siła) [Pękające Czarne Szwy]
 - zyskuje 1 [Instynkt Dawnego Drapieżnika] w następnej turze
-- **Nieobeschnięta wilgoć** — otrzymuje -50% obrażeń HP i SP od [Podpalenie], [Krwawienie], [Wstrząs], [Rozdarcie] i [Zatonięcie]; podniesienie Progu Przełamania przez [Wstrząs] zmniejsza się o 50%
+- **Nieobeschnięta wilgoć** — otrzymuje -50% obrażeń HP i SP od [Oparzenie], [Krwawienie], [Drżenie], [Rozerwanie] i [Zatonięcie]; podniesienie Progu Przełamania przez [Drżenie] zmniejsza się o 50%
 
 typ Paniki tej jednostki nie ulega zmianie
 Koniec tury: jeżeli ta jednostka jest w Panice, jej SP wynosi 0
@@ -3718,13 +3722,13 @@ Koniec tury: jeżeli ta jednostka jest w Panice, jej SP wynosi 0
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                     |
-| ----------------- | --------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                           |
-| HP                | 535 (+44 za poziom)                                                                                                         |
-| Szybkość          | 3–6                                                                                                                         |
-| Progi przełamania | 60% / 30%                                                                                                                   |
-| Odporności        | Cięcie ×1,2; Kłucie ×0,75; Lenistwo ×1,2; Pycha ×0,75 (Odporna); Zazdrość ×1,2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                        |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------ |
+| Poziom            | —                                                                                                                              |
+| HP                | 535 (+44 za poziom)                                                                                                            |
+| Szybkość          | 3–6                                                                                                                            |
+| Progi przełamania | 60% / 30%                                                                                                                      |
+| Odporności        | Cięcie ×1,2; Przebicie ×0,75; Lenistwo ×1,2; Pycha ×0,75 (Odporna); Zazdrość ×1,2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 ##### Umiejętność: Rozruch
 
@@ -3734,27 +3738,27 @@ Koniec tury: jeżeli ta jednostka jest w Panice, jej SP wynosi 0
 
 ##### Umiejętność: Nawlekanie
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Kłucie |          6 |         +6 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Przebicie |          6 |         +6 |      1 |    1 |
 
 ##### Umiejętność: Ścieg łańcuszkowy
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          5 |         +2 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Gniew  | Przebicie |          5 |         +2 |      2 |    1 |
 
 ##### Umiejętność: Ścieg stębnowy
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          5 |         +2 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Przebicie |          5 |         +2 |      2 |    1 |
 
 ##### Umiejętność: Trzyigłowy Rainbow Overlock
 
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Kłucie |          5 |         +5 |      4 |    7 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Przebicie |          5 |         +5 |      4 |    7 |
 
 ### Etap 10-42
 
@@ -3792,33 +3796,33 @@ Koniec tury: jeżeli ta jednostka jest w Panice, jej SP wynosi 0
 
 ##### Umiejętność: Plugastwo!
 
-| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Obuch |          3 |         +4 |      2 |    1 |
+| Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Uderzenie |          3 |         +4 |      2 |    1 |
 
 ##### Umiejętność: Nie wstyd ci, że masz więcej niż jedną nogę?
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          3 |         +3 |      3 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Uderzenie |          3 |         +3 |      3 |    1 |
 
 ##### Umiejętność: Z litości odetnę ci tę jedną.
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Obuch |          3 |         +4 |      3 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Uderzenie |          3 |         +4 |      3 |    1 |
 
 ##### Umiejętność: One Kick
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          4 |         +4 |      3 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Uderzenie |          4 |         +4 |      3 |    1 |
 
 ##### Umiejętność: One Kick - Couture Multiple
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          5 |         +4 |      4 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Uderzenie |          5 |         +4 |      4 |    1 |
 
 **Pasywki:**
 
@@ -3852,21 +3856,21 @@ rozpoczyna tę walkę z 30 SP i 1000 trwałej Tarczy
 
 ##### Umiejętność: Bicie (×2)
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          4 |         +7 |      1 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Uderzenie |          4 |         +7 |      1 |    1 |
 
 ##### Umiejętność: Uderzenie całym ciałem
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Obuch |          3 |         +5 |      2 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Uderzenie |          3 |         +5 |      2 |    1 |
 
 ##### Umiejętność: Uderzenie z góry
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          3 |         +6 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Uderzenie |          3 |         +6 |      2 |    1 |
 
 ##### Umiejętność: Obrona
 
@@ -3905,21 +3909,21 @@ przy uruchomieniu powyższego efektu zyskuje w następnej turze 1 [Wzrost Mocy] 
 
 ##### Umiejętność: Cios (×2)
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          4 |         +7 |      1 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Uderzenie |          4 |         +7 |      1 |    1 |
 
 ##### Umiejętność: Pchnięcie ciałem
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Obuch |          3 |         +5 |      2 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Uderzenie |          3 |         +5 |      2 |    1 |
 
 ##### Umiejętność: Grzmotnięcie
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          3 |         +6 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Uderzenie |          3 |         +6 |      2 |    1 |
 
 ##### Umiejętność: Obrona
 
@@ -3962,51 +3966,51 @@ przy uruchomieniu powyższego efektu zyskuje w następnej turze 1 [Wzrost Mocy] 
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                     |
-| ----------------- | ------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                           |
-| HP                | 417 (+17,26 za poziom)                                                                      |
-| Szybkość          | 2–4                                                                                         |
-| Progi przełamania | 40%                                                                                         |
-| Odporności        | Cięcie ×0,8; Obuch ×1,2; Lenistwo ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                         |
+| ----------------- | ----------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                               |
+| HP                | 417 (+17,26 za poziom)                                                                          |
+| Szybkość          | 2–4                                                                                             |
+| Progi przełamania | 40%                                                                                             |
+| Odporności        | Cięcie ×0,8; Uderzenie ×1,2; Lenistwo ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
 ##### Umiejętność: Koszule są tutaj.
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Obuch |          3 |         +4 |      2 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Uderzenie |          3 |         +4 |      2 |    1 |
 
 ##### Umiejętność: Spodnie wystawiamy tutaj.
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Obuch |          4 |         +3 |      2 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Uderzenie |          4 |         +3 |      2 |    1 |
 
 ##### Umiejętność: Tego towaru nie można przymierzać, szanowny kliencie.
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          7 |         +6 |      1 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Uderzenie |          7 |         +6 |      1 |    1 |
 
 ##### Umiejętność: Proszę śmiało coś przymierzyć, szanowny kliencie.
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          6 |         +7 |      1 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Uderzenie |          6 |         +7 |      1 |    1 |
 
 ##### Umiejętność: Uprzejmie proszę nie uszkodzić towaru.
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          8 |         +5 |      1 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Uderzenie |          8 |         +5 |      1 |    1 |
 
 ##### Umiejętność: Szanowny kliencie! Proszę nie gnieść towaru!
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          7 |         +5 |      1 |    7 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Pycha  | Uderzenie |          7 |         +5 |      1 |    7 |
 
 ##### Umiejętność: Tego rozmiaru nie mamy, sprawdzę dostępność w centrali.
 
@@ -4016,8 +4020,8 @@ przy uruchomieniu powyższego efektu zyskuje w następnej turze 1 [Wzrost Mocy] 
 
 **Pasywki:**
 
-- **Le Noir: tkanina** — Na początku etapu: zyskuje 5 [Le Noir: Tkanina Czesankowa]
-Początek tury: zyskuje Tarczę równą (Stosy [Le Noir: Tkanina Czesankowa])% Maks. HP tej jednostki
+- **Le Noir: tkanina** — Na początku etapu: zyskuje 5 [Le Noir: wełna czesankowa]
+Początek tury: zyskuje Tarczę równą (Stosy [Le Noir: wełna czesankowa])% Maks. HP tej jednostki
 - **Prowadzenie klientów** — zadaje +10% obrażeń i otrzymuje +10% obrażeń od celu za każde 1 [Nieprzestrzeganie Instrukcji] celu
 zadaje +200% obrażeń celom mającym 3 [Nieprzestrzeganie Instrukcji]
 - **Piekące promienie słońca** — poziom tej jednostki jest podniesiony pod wpływem słońca
@@ -4042,39 +4046,39 @@ zadaje +200% obrażeń celom mającym 3 [Nieprzestrzeganie Instrukcji]
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                     |
-| ----------------- | ------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                           |
-| HP                | 104 (+3,59 za poziom)                                                                       |
-| Szybkość          | 2–4                                                                                         |
-| Progi przełamania | 40% / 0%                                                                                    |
-| Odporności        | Cięcie ×0,8; Obuch ×1,2; Lenistwo ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                         |
+| ----------------- | ----------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                               |
+| HP                | 104 (+3,59 za poziom)                                                                           |
+| Szybkość          | 2–4                                                                                             |
+| Progi przełamania | 40% / 0%                                                                                        |
+| Odporności        | Cięcie ×0,8; Uderzenie ×1,2; Lenistwo ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
 ##### Umiejętność: Nie dotykaj…!
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          2 |         +2 |      3 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Uderzenie |          2 |         +2 |      3 |    1 |
 
 ##### Umiejętność: Ręce przy sobie…!
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Obuch |          2 |         +3 |      3 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Uderzenie |          2 |         +3 |      3 |    1 |
 
 ##### Umiejętność: Nie wolno nic robić…!
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          3 |         +3 |      4 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Uderzenie |          3 |         +3 |      4 |    1 |
 
 **Pasywki:**
 
-- **Le Noir: tkanina** — Przy pierwszym pojawieniu się w walce zyskuje 5 [Le Noir: Tkanina Czesankowa]
+- **Le Noir: tkanina** — Przy pierwszym pojawieniu się w walce zyskuje 5 [Le Noir: wełna czesankowa]
 
-Początek tury: zyskuje Tarczę równą (10 + Stosy [Le Noir: Tkanina Czesankowa])% Maks. HP tej jednostki
+Początek tury: zyskuje Tarczę równą (10 + Stosy [Le Noir: wełna czesankowa])% Maks. HP tej jednostki
 - **Piekące promienie słońca** — poziom tej jednostki jest podniesiony pod wpływem słońca
 
 ### Etap 10-47
@@ -4103,39 +4107,39 @@ Początek tury: zyskuje Tarczę równą (10 + Stosy [Le Noir: Tkanina Czesankowa
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                |
-| ----------------- | ------------------------------------------------------------------------------------------------------ |
-| Poziom            | —                                                                                                      |
-| HP                | 313 (+10,79 za poziom)                                                                                 |
-| Szybkość          | 1–4                                                                                                    |
-| Progi przełamania | 20%                                                                                                    |
-| Odporności        | Kłucie ×1,2; Obuch ×0,8; Żądza ×1,5 (Słaba); Obżar. ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                       |
+| ----------------- | ------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                             |
+| HP                | 313 (+10,79 za poziom)                                                                                        |
+| Szybkość          | 1–4                                                                                                           |
+| Progi przełamania | 20%                                                                                                           |
+| Odporności        | Przebicie ×1,2; Uderzenie ×0,8; Żądza ×1,5 (Słaba); Obżar. ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
 ##### Umiejętność: Stitching
 
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Kłucie |          3 |         +4 |      2 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Przebicie |          3 |         +4 |      2 |    1 |
 
 ##### Umiejętność: Stamping
 
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Kłucie |          4 |         +3 |      3 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Przebicie |          4 |         +3 |      3 |    1 |
 
 ##### Umiejętność: Triple Stitching
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          4 |         +4 |      3 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Przebicie |          4 |         +4 |      3 |    1 |
 
 ##### Umiejętność: Agresywny marketing
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          7 |         +7 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Gniew  | Przebicie |          7 |         +7 |      1 |    1 |
 
 **Pasywki:**
 
@@ -4149,43 +4153,43 @@ Początek tury: zyskuje Tarczę równą (10 + Stosy [Le Noir: Tkanina Czesankowa
 
 *Wystąpienia w tej części: ×3 w 1 spotkaniu (poz. 45).*
 
-| Parametr          | Wartość                                                                                                                    |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | 60                                                                                                                         |
-| HP                | 120 (+4,14 za poziom)                                                                                                      |
-| Szybkość          | 2–5                                                                                                                        |
-| Sloty akcji       | start: 2/2/2/2 · maks. 3                                                                                                   |
-| Progi przełamania | 30% / 0%                                                                                                                   |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                             |
-| Typ paniki        | Porzucić Skórę!                                                                                                            |
-| Odporności        | Kłucie ×1,25; Gniew ×0,8; Żądza ×1,5 (Słaba); Obżar. ×1,2; Przygnębienie ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                       |
+| ----------------- | ----------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | 60                                                                                                                            |
+| HP                | 120 (+4,14 za poziom)                                                                                                         |
+| Szybkość          | 2–5                                                                                                                           |
+| Sloty akcji       | start: 2/2/2/2 · maks. 3                                                                                                      |
+| Progi przełamania | 30% / 0%                                                                                                                      |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                |
+| Typ paniki        | Porzucić Skórę!                                                                                                               |
+| Odporności        | Przebicie ×1,25; Gniew ×0,8; Żądza ×1,5 (Słaba); Obżar. ×1,2; Przygnębienie ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Poziom Obrony -3, Poziom Ataku +1
 **Efekt Paniki:** Poziom Obrony -5, Poziom Ataku +2
 
 ##### Umiejętność: Stitching
 
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Kłucie |          3 |         +4 |      2 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Przebicie |          3 |         +4 |      2 |    1 |
 
 ##### Umiejętność: Stamping
 
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Kłucie |          4 |         +3 |      3 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Przebicie |          4 |         +3 |      3 |    1 |
 
 ##### Umiejętność: Triple Stitching
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          4 |         +4 |      3 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Przebicie |          4 |         +4 |      3 |    1 |
 
 ##### Umiejętność: Agresywny marketing
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          7 |         +7 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Gniew  | Przebicie |          7 |         +7 |      1 |    1 |
 
 **Pasywki:**
 
@@ -4194,7 +4198,7 @@ Początek tury: zyskuje Tarczę równą (10 + Stosy [Le Noir: Tkanina Czesankowa
 zyskuje 1 [Pulsacja] za każde 10 łącznie zużytych Liczników [Pulsacja] tej jednostki w tej walce
 - **Le Rouge: marynarka** — Koniec tury: zyskuje lub traci do 10 Licznika [Pulsacja]
 
-Przy trafieniu, jeżeli atakujący użył Umiejętności zyskujących [Ładowanie], przenosi na atakującego 1 Licznika [Pulsacja] jako 1 Licznika [Ładowanie] (1 raz na Umiejętność atakującego)
+Przy trafieniu, jeżeli atakujący użył Umiejętności zyskujących [Ładunek], przenosi na atakującego 1 Licznika [Pulsacja] jako 1 Licznika [Ładunek] (1 raz na Umiejętność atakującego)
 za każde uruchomienie powyższego efektu zyskuje 1 [Wzrost Poziomu Ataku]
 Początek tury: zużywa do 5 nadmiarowych Liczników [Pulsacja] tej jednostki powyżej 15, aby przywrócić (zużyte Liczniki [Pulsacja])% HP
 - **Desperacja** — Początek tury: przy 3+ Siły [Pulsacja] i 10+ Licznika [Pulsacja] używa potężnej Umiejętności
@@ -4236,45 +4240,45 @@ Po przegranej w Starciu zyskuje 2 Licznika [Pulsacja]
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                               |
-| ----------------- | --------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                     |
-| HP                | 417 (+17,26 za poziom)                                                                                                |
-| Szybkość          | 1–3                                                                                                                   |
-| Progi przełamania | 40% / 0%                                                                                                              |
-| Odporności        | Cięcie ×1,2; Kłucie ×1,2; Obuch ×1,2; Żądza ×1,25; Lenistwo ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                      |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                            |
+| HP                | 417 (+17,26 za poziom)                                                                                                       |
+| Szybkość          | 1–3                                                                                                                          |
+| Progi przełamania | 40% / 0%                                                                                                                     |
+| Odporności        | Cięcie ×1,2; Przebicie ×1,2; Uderzenie ×1,2; Żądza ×1,25; Lenistwo ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
 ##### Umiejętność: Patataj
 
-| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Obuch |          4 |         +2 |      2 |    1 |
+| Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Uderzenie |          4 |         +2 |      2 |    1 |
 
 ##### Umiejętność: Patataj, łup!
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          3 |         +3 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Uderzenie |          3 |         +3 |      2 |    1 |
 
 ##### Umiejętność: Odetnijcie je! Błagam!
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Obuch |          2 |         +4 |      3 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Uderzenie |          2 |         +4 |      3 |    1 |
 
 ##### Umiejętność: To patatajanie jest okropne…
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          3 |         +4 |      3 |    3 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Uderzenie |          3 |         +4 |      3 |    3 |
 
 **Pasywki:**
 
-- **Le Noir: tkanina** — Na początku etapu: zyskuje 3 [Le Noir: Tkanina Czesankowa]
+- **Le Noir: tkanina** — Na początku etapu: zyskuje 3 [Le Noir: wełna czesankowa]
 
-Początek tury: zyskuje Tarczę równą (Stosy [Le Noir: Tkanina Czesankowa])% Maks. HP tej jednostki (chyba że jest Przełamana)
+Początek tury: zyskuje Tarczę równą (Stosy [Le Noir: wełna czesankowa])% Maks. HP tej jednostki (chyba że jest Przełamana)
 - **Piekące promienie słońca** — poziom tej jednostki jest podniesiony pod wpływem Deszczu Kłującego Słońca
 
 Na początku etapu: zyskuje 2 Siły [Zachowanie] i +15 Licznika [Zachowanie]
@@ -4312,21 +4316,21 @@ rozpoczyna tę walkę z 30 SP i 1000 trwałej Tarczy
 
 ##### Umiejętność: Mniam, mniam (×2)
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          3 |         +4 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Uderzenie |          3 |         +4 |      2 |    1 |
 
 ##### Umiejętność: Mlask, mlask
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          4 |         +3 |      3 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Uderzenie |          4 |         +3 |      3 |    1 |
 
 ##### Umiejętność: Beknięcie na pusty żołądek
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          7 |         +8 |      1 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Uderzenie |          7 |         +8 |      1 |    1 |
 
 ##### Umiejętność: Guzdranie
 
@@ -4380,21 +4384,21 @@ Zyskaj 1 [Wrażliwość]
 
 ##### Umiejętność: Grzebanie (×2)
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          4 |         +6 |      1 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Uderzenie |          4 |         +6 |      1 |    1 |
 
 ##### Umiejętność: Wyrwanie
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          3 |         +4 |      2 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Uderzenie |          3 |         +4 |      2 |    1 |
 
 ##### Umiejętność: Mam!
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          3 |         +6 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Uderzenie |          3 |         +6 |      2 |    1 |
 
 ##### Umiejętność: Łapy precz! To moje!
 
@@ -4432,44 +4436,44 @@ Zyskaj 1 [Wrażliwość]
 
 *Wystąpienia w tej części: ×3 w 1 spotkaniu (poz. 60).*
 
-| Parametr          | Wartość                                                                                                                       |
-| ----------------- | ----------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | 60                                                                                                                            |
-| HP                | 100 (+3,45 za poziom)                                                                                                         |
-| Szybkość          | 1–3                                                                                                                           |
-| Sloty akcji       | start: 2/3/3/3 · maks. 3                                                                                                      |
-| Progi przełamania | 30% / 0%                                                                                                                      |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                |
-| Typ paniki        | Z Powrotem do Skorupy…                                                                                                        |
-| Odporności        | Kłucie ×1,25; Gniew ×0,8; Lenistwo ×1,5 (Słaba); Obżar. ×1,2; Przygnębienie ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                          |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | 60                                                                                                                               |
+| HP                | 100 (+3,45 za poziom)                                                                                                            |
+| Szybkość          | 1–3                                                                                                                              |
+| Sloty akcji       | start: 2/3/3/3 · maks. 3                                                                                                         |
+| Progi przełamania | 30% / 0%                                                                                                                         |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                   |
+| Typ paniki        | Z Powrotem do Skorupy…                                                                                                           |
+| Odporności        | Przebicie ×1,25; Gniew ×0,8; Lenistwo ×1,5 (Słaba); Obżar. ×1,2; Przygnębienie ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Maks. Szybkość -1, Poziom Obrony +1
 **Efekt Paniki:** Maks. Szybkość -5, Poziom Obrony +3
 
 ##### Umiejętność: Nie dotykaj…!
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          2 |         +2 |      3 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Uderzenie |          2 |         +2 |      3 |    1 |
 
 ##### Umiejętność: Ręce przy sobie…!
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Obuch |          2 |         +3 |      3 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Uderzenie |          2 |         +3 |      3 |    1 |
 
 ##### Umiejętność: Nie wolno nic robić…!
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          3 |         +3 |      4 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Uderzenie |          3 |         +3 |      4 |    1 |
 
 **Pasywki:**
 
-- **Le Noir: tkanina** — Przy pierwszym pojawieniu się w walce zyskuje 5 [Le Noir: Tkanina Czesankowa]
+- **Le Noir: tkanina** — Przy pierwszym pojawieniu się w walce zyskuje 5 [Le Noir: wełna czesankowa]
 
-Początek tury: zyskuje Tarczę równą (10 + Stosy [Le Noir: Tkanina Czesankowa])% Maks. HP tej jednostki
-- **Zachowanie** — zyskuje 1 [Le Noir: Tkanina Czesankowa] za każde 5 łącznie zużytych Liczników [Zachowanie] tej jednostki w tej walce
+Początek tury: zyskuje Tarczę równą (10 + Stosy [Le Noir: wełna czesankowa])% Maks. HP tej jednostki
+- **Zachowanie** — zyskuje 1 [Le Noir: wełna czesankowa] za każde 5 łącznie zużytych Liczników [Zachowanie] tej jednostki w tej walce
 zyskuje 1 [Zachowanie] za każde 10 łącznie zużytych Liczników [Zachowanie] tej jednostki w tej walce
 - **Zmiana ku bezruchowi** — Początek tury: przy 10+ Licznika [Zachowanie] używa potężnej Umiejętności
 
@@ -4484,16 +4488,16 @@ przy użyciu Umiejętności, przy 15+ Licznika [Zachowanie], zużywa 3 Licznika 
 
 *Wystąpienia w tej części: ×3 w 1 spotkaniu (poz. 60).*
 
-| Parametr          | Wartość                                                                                                                    |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | 60                                                                                                                         |
-| HP                | 100 (+3,45 za poziom)                                                                                                      |
-| Szybkość          | 1–3                                                                                                                        |
-| Sloty akcji       | start: 2/3/3/3 · maks. 3                                                                                                   |
-| Progi przełamania | 30% / 0%                                                                                                                   |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                             |
-| Typ paniki        | Porzucić Skórę!                                                                                                            |
-| Odporności        | Kłucie ×1,25; Gniew ×0,8; Żądza ×1,5 (Słaba); Obżar. ×1,2; Przygnębienie ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                       |
+| ----------------- | ----------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | 60                                                                                                                            |
+| HP                | 100 (+3,45 za poziom)                                                                                                         |
+| Szybkość          | 1–3                                                                                                                           |
+| Sloty akcji       | start: 2/3/3/3 · maks. 3                                                                                                      |
+| Progi przełamania | 30% / 0%                                                                                                                      |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                |
+| Typ paniki        | Porzucić Skórę!                                                                                                               |
+| Odporności        | Przebicie ×1,25; Gniew ×0,8; Żądza ×1,5 (Słaba); Obżar. ×1,2; Przygnębienie ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Poziom Obrony -3, Poziom Ataku +1
 **Efekt Paniki:** Poziom Obrony -5, Poziom Ataku +2
@@ -4502,27 +4506,27 @@ przy użyciu Umiejętności, przy 15+ Licznika [Zachowanie], zużywa 3 Licznika 
 
 ##### Umiejętność: Stitching (×2)
 
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Kłucie |          3 |         +4 |      2 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Przebicie |          3 |         +4 |      2 |    1 |
 
 ##### Umiejętność: Stamping
 
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Kłucie |          4 |         +3 |      3 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Przebicie |          4 |         +3 |      3 |    1 |
 
 ##### Umiejętność: Triple Stitching
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          4 |         +4 |      3 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Przebicie |          4 |         +4 |      3 |    1 |
 
 ##### Umiejętność: Agresywny marketing
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          7 |         +7 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Gniew  | Przebicie |          7 |         +7 |      1 |    1 |
 
 **Pasywki:**
 
@@ -4531,7 +4535,7 @@ przy użyciu Umiejętności, przy 15+ Licznika [Zachowanie], zużywa 3 Licznika 
 zyskuje 1 [Pulsacja] za każde 10 łącznie zużytych Liczników [Pulsacja] tej jednostki w tej walce
 - **Le Rouge: marynarka** — Koniec tury: zyskuje lub traci do 10 Licznika [Pulsacja]
 
-Przy trafieniu, jeżeli atakujący użył Umiejętności zyskujących [Ładowanie], przenosi na atakującego 1 Licznika [Pulsacja] jako 1 Licznika [Ładowanie] (1 raz na Umiejętność atakującego)
+Przy trafieniu, jeżeli atakujący użył Umiejętności zyskujących [Ładunek], przenosi na atakującego 1 Licznika [Pulsacja] jako 1 Licznika [Ładunek] (1 raz na Umiejętność atakującego)
 za każde uruchomienie powyższego efektu zyskuje 1 [Wzrost Poziomu Ataku]
 Początek tury: zużywa do 5 nadmiarowych Liczników [Pulsacja] tej jednostki powyżej 15, aby przywrócić (zużyte Liczniki [Pulsacja])% HP
 - **Denim z włókien mięśniowych** — Umiejętności zadają +1% obrażeń za każde 1 Siły [Pulsacja] tej jednostki (maks. 10%)
@@ -4548,37 +4552,37 @@ Umiejętności zadają +1% obrażeń za każde 1% utraconego HP tej jednostki
 
 *Wystąpienia w tej części: ×2 w 1 spotkaniu (poz. 59).*
 
-| Parametr          | Wartość                                                                                                     |
-| ----------------- | ----------------------------------------------------------------------------------------------------------- |
-| Poziom            | 60                                                                                                          |
-| HP                | 43 (+1,48 za poziom)                                                                                        |
-| Szybkość          | 1–3                                                                                                         |
-| Sloty akcji       | start: 1 · maks. 2                                                                                          |
-| Progi przełamania | 40% / 0%                                                                                                    |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                              |
-| Typ paniki        | Splątane Szycie                                                                                             |
-| Odporności        | Kłucie ×1,5; Obuch ×0,8; Pycha ×1,25; Zazdrość ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                            |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------ |
+| Poziom            | 60                                                                                                                 |
+| HP                | 43 (+1,48 za poziom)                                                                                               |
+| Szybkość          | 1–3                                                                                                                |
+| Sloty akcji       | start: 1 · maks. 2                                                                                                 |
+| Progi przełamania | 40% / 0%                                                                                                           |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                     |
+| Typ paniki        | Splątane Szycie                                                                                                    |
+| Odporności        | Przebicie ×1,5; Uderzenie ×0,8; Pycha ×1,25; Zazdrość ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: Zyskaj 1 [Spadek Mocy Ataku]
 **Efekt Paniki:** Początek Tury: Zyskaj 1 [Spadek Mocy Ataku] oraz 1 [Spadek Obrażeń]
 
 ##### Umiejętność: Ścieg przed igłą - Osnowa (×2)
 
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Kłucie |          4 |         +6 |      1 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Przebicie |          4 |         +6 |      1 |    1 |
 
 ##### Umiejętność: Fastryga - Osnowa (×2)
 
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Kłucie |          3 |         +4 |      2 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Przebicie |          3 |         +4 |      2 |    1 |
 
 ##### Umiejętność: Ścieg za igłą - Osnowa
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Kłucie |          5 |         +6 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Przebicie |          5 |         +6 |      1 |    1 |
 
 ##### Umiejętność: Ścieg kryty - Osnowa
 
@@ -4588,7 +4592,7 @@ Umiejętności zadają +1% obrażeń za każde 1% utraconego HP tej jednostki
 
 **Pasywki:**
 
-- **Szycie** — nakłada o 1 więcej Stosów [Gwoździk] na cele mające 1.5+ Odporności na Kłucie lub Zazdrość
+- **Szycie** — nakłada o 1 więcej Stosów [Gwoździk] na cele mające 1.5+ Odporności na Przebicie lub Zazdrość
 - **Drobne, ostre gwoździe** — nakładając Umiejętnościami Siłę [Krwawienie] na wrogów mających [Gwoździk], nakłada dodatkowo (Stosy [Gwoździk] celu) Siły [Krwawienie] (maks. 3)
 - **Słyszę… głos innego boga…** — Przy pierwszym pojawieniu się w walce zyskuje 2 [Promienie Słońca]
 - Początek tury: gdy HP tej jednostki po raz pierwszy w tej walce spadnie poniżej 50%, [Promienie Słońca] zamienia się w [Parzące Promienie Słońca]
@@ -4598,37 +4602,37 @@ Umiejętności zadają +1% obrażeń za każde 1% utraconego HP tej jednostki
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 59).*
 
-| Parametr          | Wartość                                                                                                     |
-| ----------------- | ----------------------------------------------------------------------------------------------------------- |
-| Poziom            | 60                                                                                                          |
-| HP                | 43 (+1,48 za poziom)                                                                                        |
-| Szybkość          | 1–3                                                                                                         |
-| Sloty akcji       | start: 1 · maks. 2                                                                                          |
-| Progi przełamania | 40% / 0%                                                                                                    |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                              |
-| Typ paniki        | Splątane Szycie                                                                                             |
-| Odporności        | Kłucie ×1,5; Obuch ×0,8; Pycha ×1,25; Zazdrość ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                            |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------ |
+| Poziom            | 60                                                                                                                 |
+| HP                | 43 (+1,48 za poziom)                                                                                               |
+| Szybkość          | 1–3                                                                                                                |
+| Sloty akcji       | start: 1 · maks. 2                                                                                                 |
+| Progi przełamania | 40% / 0%                                                                                                           |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                     |
+| Typ paniki        | Splątane Szycie                                                                                                    |
+| Odporności        | Przebicie ×1,5; Uderzenie ×0,8; Pycha ×1,25; Zazdrość ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: Zyskaj 1 [Spadek Mocy Ataku]
 **Efekt Paniki:** Początek Tury: Zyskaj 1 [Spadek Mocy Ataku] oraz 1 [Spadek Obrażeń]
 
 ##### Umiejętność: Ścieg przed igłą - Wątek (×2)
 
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Kłucie |          4 |         +6 |      1 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Przebicie |          4 |         +6 |      1 |    1 |
 
 ##### Umiejętność: Fastryga - Wątek (×2)
 
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Kłucie |          3 |         +4 |      2 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Przebicie |          3 |         +4 |      2 |    1 |
 
 ##### Umiejętność: Ścieg za igłą - Wątek
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Kłucie |          5 |         +6 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Przebicie |          5 |         +6 |      1 |    1 |
 
 ##### Umiejętność: Ścieg kryty - Wątek
 
@@ -4638,7 +4642,7 @@ Umiejętności zadają +1% obrażeń za każde 1% utraconego HP tej jednostki
 
 **Pasywki:**
 
-- **Szycie** — nakłada o 1 więcej Stosów [Gwoździk] na cele mające 1.5+ Odporności na Kłucie lub Zazdrość
+- **Szycie** — nakłada o 1 więcej Stosów [Gwoździk] na cele mające 1.5+ Odporności na Przebicie lub Zazdrość
 - **Drobne, ostre gwoździe** — nakładając Umiejętnościami Siłę [Krwawienie] na wrogów mających [Gwoździk], nakłada dodatkowo (Stosy [Gwoździk] celu) Siły [Krwawienie] (maks. 3)
 - **Słyszę… głos innego boga…** — Przy pierwszym pojawieniu się w walce zyskuje 2 [Promienie Słońca]
 - Początek tury: gdy HP tej jednostki po raz pierwszy w tej walce spadnie poniżej 50%, [Promienie Słońca] zamienia się w [Parzące Promienie Słońca]
@@ -4668,31 +4672,31 @@ Umiejętności zadają +1% obrażeń za każde 1% utraconego HP tej jednostki
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                     |
-| ----------------- | ------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                           |
-| HP                | 104 (+3,59 za poziom)                                                                       |
-| Szybkość          | 2–4                                                                                         |
-| Progi przełamania | 0%                                                                                          |
-| Odporności        | Cięcie ×0,8; Obuch ×1,2; Lenistwo ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                         |
+| ----------------- | ----------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                               |
+| HP                | 104 (+3,59 za poziom)                                                                           |
+| Szybkość          | 2–4                                                                                             |
+| Progi przełamania | 0%                                                                                              |
+| Odporności        | Cięcie ×0,8; Uderzenie ×1,2; Lenistwo ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 ##### Umiejętność: Twoja cena?
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Obuch |          3 |         +4 |      2 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Uderzenie |          3 |         +4 |      2 |    1 |
 
 ##### Umiejętność: Same wady
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Obuch |          4 |         +4 |      2 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Uderzenie |          4 |         +4 |      2 |    1 |
 
 ##### Umiejętność: Stamping [Filc]
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          3 |         +4 |      3 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Uderzenie |          3 |         +4 |      3 |    1 |
 
 ##### Umiejętność: Stamping [Pogłos]
 
@@ -4702,12 +4706,12 @@ Umiejętności zadają +1% obrażeń za każde 1% utraconego HP tej jednostki
 
 **Pasywki:**
 
-- **Le Noir: tkanina** — Przy pierwszym pojawieniu się w walce zyskuje 5 [Le Noir: Tkanina Czesankowa]
+- **Le Noir: tkanina** — Przy pierwszym pojawieniu się w walce zyskuje 5 [Le Noir: wełna czesankowa]
 
-Początek tury: zyskuje Tarczę równą (Stosy [Le Noir: Tkanina Czesankowa])% Maks. HP tej jednostki
+Początek tury: zyskuje Tarczę równą (Stosy [Le Noir: wełna czesankowa])% Maks. HP tej jednostki
 
-gdy staje się Przełamana, traci wszystkie [Le Noir: Tkanina Czesankowa]
-Początek tury: gdy ta jednostka dochodzi do siebie po Przełamaniu, zyskuje 5 [Le Noir: Tkanina Czesankowa]
+gdy staje się Przełamana, traci wszystkie [Le Noir: wełna czesankowa]
+Początek tury: gdy ta jednostka dochodzi do siebie po Przełamaniu, zyskuje 5 [Le Noir: wełna czesankowa]
 - **Piekące promienie słońca** — poziom tej jednostki jest podniesiony pod wpływem słońca
 
 ### Etap 10-92
@@ -4734,39 +4738,39 @@ Początek tury: gdy ta jednostka dochodzi do siebie po Przełamaniu, zyskuje 5 [
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                       |
-| ----------------- | ----------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                             |
-| HP                | 104 (+3,59 za poziom)                                                                                                         |
-| Szybkość          | 2–4                                                                                                                           |
-| Progi przełamania | 40% / 0%                                                                                                                      |
-| Odporności        | Kłucie ×1,25; Gniew ×0,8; Lenistwo ×1,5 (Słaba); Obżar. ×1,2; Przygnębienie ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                          |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                |
+| HP                | 104 (+3,59 za poziom)                                                                                                            |
+| Szybkość          | 2–4                                                                                                                              |
+| Progi przełamania | 40% / 0%                                                                                                                         |
+| Odporności        | Przebicie ×1,25; Gniew ×0,8; Lenistwo ×1,5 (Słaba); Obżar. ×1,2; Przygnębienie ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
 ##### Umiejętność: Nie dotykaj…!
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          2 |         +2 |      3 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Uderzenie |          2 |         +2 |      3 |    1 |
 
 ##### Umiejętność: Ręce przy sobie…!
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Obuch |          2 |         +3 |      3 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Uderzenie |          2 |         +3 |      3 |    1 |
 
 ##### Umiejętność: Nie wolno nic robić…!
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          3 |         +3 |      4 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Uderzenie |          3 |         +3 |      4 |    1 |
 
 **Pasywki:**
 
-- **Le Noir: tkanina** — Przy pierwszym pojawieniu się w walce zyskuje 5 [Le Noir: Tkanina Czesankowa]
+- **Le Noir: tkanina** — Przy pierwszym pojawieniu się w walce zyskuje 5 [Le Noir: wełna czesankowa]
 
-Początek tury: zyskuje Tarczę równą (10 + Stosy [Le Noir: Tkanina Czesankowa])% Maks. HP tej jednostki
+Początek tury: zyskuje Tarczę równą (10 + Stosy [Le Noir: wełna czesankowa])% Maks. HP tej jednostki
 
 ### Etap 110999
 
@@ -4806,63 +4810,63 @@ Początek tury: zyskuje Tarczę równą (10 + Stosy [Le Noir: Tkanina Czesankowa
 
 ##### Umiejętność: (bez nazwy)
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          1 |         +1 |      1 |    7 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Uderzenie |          1 |         +1 |      1 |    7 |
 
 ##### Umiejętność: (bez nazwy)
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Obuch |          1 |         +1 |      1 |    7 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Gniew  | Uderzenie |          1 |         +1 |      1 |    7 |
 
 ##### Umiejętność: (bez nazwy)
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          1 |         +1 |      1 |    7 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Pycha  | Uderzenie |          1 |         +1 |      1 |    7 |
 
 ##### Umiejętność: (bez nazwy)
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          1 |         +1 |      1 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Uderzenie |          1 |         +1 |      1 |    1 |
 
 ##### Umiejętność: (bez nazwy)
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Obuch |          1 |         +1 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Gniew  | Uderzenie |          1 |         +1 |      1 |    1 |
 
 ##### Umiejętność: (bez nazwy)
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          1 |         +1 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Uderzenie |          1 |         +1 |      1 |    1 |
 
 ##### Umiejętność: (bez nazwy)
 
-| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Obuch |          1 |         +1 |      2 |    1 |
+| Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Uderzenie |          1 |         +1 |      2 |    1 |
 
 ##### Umiejętność: (bez nazwy)
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          1 |         +1 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Uderzenie |          1 |         +1 |      2 |    1 |
 
 ##### Umiejętność: (bez nazwy)
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          1 |         +1 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Pycha  | Uderzenie |          1 |         +1 |      2 |    1 |
 
 ##### Umiejętność: (bez nazwy)
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Obuch |          1 |         +1 |      2 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Uderzenie |          1 |         +1 |      2 |    1 |
 
 **Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
 
@@ -4896,21 +4900,21 @@ Początek tury: zyskuje Tarczę równą (10 + Stosy [Le Noir: Tkanina Czesankowa
 
 ##### Umiejętność: (bez nazwy)
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          1 |         +1 |      1 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Uderzenie |          1 |         +1 |      1 |    1 |
 
 ##### Umiejętność: (bez nazwy)
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          1 |         +1 |      2 |    2 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Uderzenie |          1 |         +1 |      2 |    2 |
 
 ##### Umiejętność: (bez nazwy)
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          1 |         +1 |      1 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Uderzenie |          1 |         +1 |      1 |    1 |
 
 ##### Umiejętność: (bez nazwy)
 
@@ -4950,21 +4954,21 @@ Początek tury: zyskuje Tarczę równą (10 + Stosy [Le Noir: Tkanina Czesankowa
 
 ##### Umiejętność: (bez nazwy)
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Obuch |          1 |         +1 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Gniew  | Uderzenie |          1 |         +1 |      1 |    1 |
 
 ##### Umiejętność: (bez nazwy)
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Obuch |          1 |         +1 |      2 |    2 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Gniew  | Uderzenie |          1 |         +1 |      2 |    2 |
 
 ##### Umiejętność: (bez nazwy)
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Obuch |          1 |         +1 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Gniew  | Uderzenie |          1 |         +1 |      1 |    1 |
 
 ##### Umiejętność: (bez nazwy)
 
@@ -5004,21 +5008,21 @@ Początek tury: zyskuje Tarczę równą (10 + Stosy [Le Noir: Tkanina Czesankowa
 
 ##### Umiejętność: (bez nazwy)
 
-| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Obuch |          1 |         +1 |      1 |    1 |
+| Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Uderzenie |          1 |         +1 |      1 |    1 |
 
 ##### Umiejętność: (bez nazwy)
 
-| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Obuch |          1 |         +1 |      2 |    2 |
+| Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Uderzenie |          1 |         +1 |      2 |    2 |
 
 ##### Umiejętność: (bez nazwy)
 
-| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Obuch |          1 |         +1 |      1 |    1 |
+| Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Uderzenie |          1 |         +1 |      1 |    1 |
 
 ##### Umiejętność: (bez nazwy)
 
@@ -5056,39 +5060,39 @@ Początek tury: zyskuje Tarczę równą (10 + Stosy [Le Noir: Tkanina Czesankowa
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                |
-| ----------------- | ------------------------------------------------------------------------------------------------------ |
-| Poziom            | —                                                                                                      |
-| HP                | 313 (+10,79 za poziom)                                                                                 |
-| Szybkość          | 1–4                                                                                                    |
-| Progi przełamania | 20%                                                                                                    |
-| Odporności        | Kłucie ×1,2; Obuch ×0,8; Żądza ×1,5 (Słaba); Obżar. ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                       |
+| ----------------- | ------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                             |
+| HP                | 313 (+10,79 za poziom)                                                                                        |
+| Szybkość          | 1–4                                                                                                           |
+| Progi przełamania | 20%                                                                                                           |
+| Odporności        | Przebicie ×1,2; Uderzenie ×0,8; Żądza ×1,5 (Słaba); Obżar. ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
 ##### Umiejętność: Stitching
 
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Kłucie |          3 |         +4 |      2 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Przebicie |          3 |         +4 |      2 |    1 |
 
 ##### Umiejętność: Stamping
 
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Kłucie |          4 |         +3 |      3 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Przebicie |          4 |         +3 |      3 |    1 |
 
 ##### Umiejętność: Triple Stitching
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          4 |         +4 |      3 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Przebicie |          4 |         +4 |      3 |    1 |
 
 ##### Umiejętność: Agresywny marketing
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          7 |         +7 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Gniew  | Przebicie |          7 |         +7 |      1 |    1 |
 
 ### Etap 10-36
 
@@ -5118,42 +5122,42 @@ Początek tury: zyskuje Tarczę równą (10 + Stosy [Le Noir: Tkanina Czesankowa
 
 ##### Tułów
 
-| Parametr   | Wartość                                                                                                                               |
-| ---------- | ------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom     | —                                                                                                                                     |
-| HP         | 366 (+36,6 za poziom)                                                                                                                 |
-| Szybkość   | 2–2                                                                                                                                   |
-| Odporności | Cięcie ×0,9; Kłucie ×0,9; Obuch ×0,9; Żądza ×1,2; Lenistwo ×1,2; Obżar. ×1,2; Pycha ×1,2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr   | Wartość                                                                                                                                      |
+| ---------- | -------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom     | —                                                                                                                                            |
+| HP         | 366 (+36,6 za poziom)                                                                                                                        |
+| Szybkość   | 2–2                                                                                                                                          |
+| Odporności | Cięcie ×0,9; Przebicie ×0,9; Uderzenie ×0,9; Żądza ×1,2; Lenistwo ×1,2; Obżar. ×1,2; Pycha ×1,2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 ##### Umiejętność: Zgrzeszyłeś…
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          3 |         +3 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Pycha  | Uderzenie |          3 |         +3 |      2 |    1 |
 
 ##### Umiejętność: Pokutuj
 
-| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Obuch |          4 |         +3 |      2 |    1 |
+| Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Uderzenie |          4 |         +3 |      2 |    1 |
 
 ##### Umiejętność: Potępienie
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          4 |         +2 |      3 |    2 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Uderzenie |          4 |         +2 |      3 |    2 |
 
 ##### Umiejętność: Poczucie grzechu cię zdusi
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          4 |         +2 |      4 |    2 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Uderzenie |          4 |         +2 |      4 |    2 |
 
 ##### Umiejętność: Kara
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          4 |         +2 |      5 |    7 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Uderzenie |          4 |         +2 |      5 |    7 |
 
 **Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
 
@@ -5171,13 +5175,13 @@ Początek tury: zyskuje Tarczę równą (10 + Stosy [Le Noir: Tkanina Czesankowa
 
 ##### Tułów
 
-| Parametr   | Wartość                                                                                                                                                                                           |
-| ---------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom     | —                                                                                                                                                                                                 |
-| HP         | 59 (+0 za poziom)                                                                                                                                                                                 |
-| Szybkość   | 1–1                                                                                                                                                                                               |
-| Odporności | Cięcie ×2; Kłucie ×2; Obuch ×2; Gniew ×2 (Zabójcza); Żądza ×2 (Zabójcza); Lenistwo ×2 (Zabójcza); Obżar. ×2 (Zabójcza); Przygnębienie ×2 (Zabójcza); Pycha ×2 (Zabójcza); Zazdrość ×2 (Zabójcza); |
-|            |   Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza)                                                                                                                                                     |
+| Parametr   | Wartość                                                                                                                                                                                      |
+| ---------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom     | —                                                                                                                                                                                            |
+| HP         | 59 (+0 za poziom)                                                                                                                                                                            |
+| Szybkość   | 1–1                                                                                                                                                                                          |
+| Odporności | Cięcie ×2; Przebicie ×2; Uderzenie ×2; Gniew ×2 (Zabójcza); Żądza ×2 (Zabójcza); Lenistwo ×2 (Zabójcza); Obżar. ×2 (Zabójcza); Przygnębienie ×2 (Zabójcza); Pycha ×2 (Zabójcza); Zazdrość ×2 |
+|            |   (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza)                                                                                                                                    |
 
 ##### Umiejętności
 
@@ -5207,31 +5211,31 @@ Początek tury: zyskuje Tarczę równą (10 + Stosy [Le Noir: Tkanina Czesankowa
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                                     |
-| ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                           |
-| HP                | 543 (+25 za poziom)                                                                                                                                         |
-| Szybkość          | 2–4                                                                                                                                                         |
-| Progi przełamania | 70%                                                                                                                                                         |
-| Odporności        | Cięcie ×0,9; Kłucie ×0,9; Obuch ×0,9; Żądza ×1,2; Lenistwo ×1,2; Przygnębienie ×0,8; Pycha ×1,2; Zazdrość ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                            |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Poziom            | —                                                                                                                                                                  |
+| HP                | 543 (+25 za poziom)                                                                                                                                                |
+| Szybkość          | 2–4                                                                                                                                                                |
+| Progi przełamania | 70%                                                                                                                                                                |
+| Odporności        | Cięcie ×0,9; Przebicie ×0,9; Uderzenie ×0,9; Żądza ×1,2; Lenistwo ×1,2; Przygnębienie ×0,8; Pycha ×1,2; Zazdrość ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 ##### Umiejętność: Przygotowanie gwoździ krawieckich
 
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Kłucie |          3 |         +4 |      2 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Przebicie |          3 |         +4 |      2 |    1 |
 
 ##### Umiejętność: Wykroje i projekty
 
-| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Kłucie |          4 |         +4 |      2 |    1 |
+| Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Przebicie |          4 |         +4 |      2 |    1 |
 
 ##### Umiejętność: Stały punkt widzenia
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          3 |         +3 |      4 |    3 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Gniew  | Przebicie |          3 |         +3 |      4 |    3 |
 
 ##### Umiejętność: Zgodnie z perspektywą
 
@@ -5241,9 +5245,9 @@ Początek tury: zyskuje Tarczę równą (10 + Stosy [Le Noir: Tkanina Czesankowa
 
 ##### Umiejętność: Uchwycenie
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          5 |         +5 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Przebicie |          5 |         +5 |      1 |    1 |
 
 **Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
 
@@ -5293,31 +5297,31 @@ Początek tury: zyskuje Tarczę równą (10 + Stosy [Le Noir: Tkanina Czesankowa
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                              |
-| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                    |
-| HP                | 80 (+10 za poziom)                                                                                                                                   |
-| Szybkość          | 1–3                                                                                                                                                  |
-| Progi przełamania | 50%                                                                                                                                                  |
-| Odporności        | Cięcie ×0,8; Kłucie ×0,8; Obuch ×0,8; Żądza ×1,5 (Słaba); Przygnębienie ×0,8; Pycha ×1,2; Zazdrość ×1,2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                     |
+| ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                           |
+| HP                | 80 (+10 za poziom)                                                                                                                                          |
+| Szybkość          | 1–3                                                                                                                                                         |
+| Progi przełamania | 50%                                                                                                                                                         |
+| Odporności        | Cięcie ×0,8; Przebicie ×0,8; Uderzenie ×0,8; Żądza ×1,5 (Słaba); Przygnębienie ×0,8; Pycha ×1,2; Zazdrość ×1,2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 ##### Umiejętność: Wykrój: “Pożądaj.”
 
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Kłucie |          7 |         +9 |      1 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Przebicie |          7 |         +9 |      1 |    1 |
 
 ##### Umiejętność: Wykrój: “Załóż.”
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          6 |         +6 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Przebicie |          6 |         +6 |      2 |    1 |
 
 ##### Umiejętność: Wykrój: “Spożyj.”
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          7 |         +9 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Gniew  | Przebicie |          7 |         +9 |      2 |    1 |
 
 ##### Umiejętność: Wykrój: “Zgarnij.”
 
@@ -5342,31 +5346,31 @@ Początek tury: zyskuje Tarczę równą (10 + Stosy [Le Noir: Tkanina Czesankowa
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                                 |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                       |
-| HP                | 80 (+10 za poziom)                                                                                                                                      |
-| Szybkość          | 1–3                                                                                                                                                     |
-| Progi przełamania | 50%                                                                                                                                                     |
-| Odporności        | Cięcie ×0,8; Kłucie ×0,8; Obuch ×0,8; Lenistwo ×1,5 (Słaba); Przygnębienie ×0,8; Pycha ×1,2; Zazdrość ×1,2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                        |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                              |
+| HP                | 80 (+10 za poziom)                                                                                                                                             |
+| Szybkość          | 1–3                                                                                                                                                            |
+| Progi przełamania | 50%                                                                                                                                                            |
+| Odporności        | Cięcie ×0,8; Przebicie ×0,8; Uderzenie ×0,8; Lenistwo ×1,5 (Słaba); Przygnębienie ×0,8; Pycha ×1,2; Zazdrość ×1,2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 ##### Umiejętność: Krój: “Zachowaj.”
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Obuch |          7 |         +9 |      1 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Uderzenie |          7 |         +9 |      1 |    1 |
 
 ##### Umiejętność: Krój: “Świadcz w milczeniu.”
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          6 |         +6 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Uderzenie |          6 |         +6 |      2 |    1 |
 
 ##### Umiejętność: Krój: “Przypnij.”
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          7 |         +9 |      2 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Uderzenie |          7 |         +9 |      2 |    1 |
 
 ##### Umiejętność: Krój: “Przybądź, gwoździu.”
 
@@ -5400,12 +5404,12 @@ Początek tury: zyskuje Tarczę równą (10 + Stosy [Le Noir: Tkanina Czesankowa
 
 ##### Tułów
 
-| Parametr   | Wartość                                                                                                                                                     |
-| ---------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom     | —                                                                                                                                                           |
-| HP         | 1500 (+50 za poziom)                                                                                                                                        |
-| Szybkość   | 2–4                                                                                                                                                         |
-| Odporności | Cięcie ×0,8; Kłucie ×0,8; Obuch ×0,8; Gniew ×0,75 (Odporna); Żądza ×1,2; Obżar. ×1,2; Zazdrość ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr   | Wartość                                                                                                                                                            |
+| ---------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Poziom     | —                                                                                                                                                                  |
+| HP         | 1500 (+50 za poziom)                                                                                                                                               |
+| Szybkość   | 2–4                                                                                                                                                                |
+| Odporności | Cięcie ×0,8; Przebicie ×0,8; Uderzenie ×0,8; Gniew ×0,75 (Odporna); Żądza ×1,2; Obżar. ×1,2; Zazdrość ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 ##### Umiejętność: Je m'expulse
 
@@ -5415,15 +5419,15 @@ Początek tury: zyskuje Tarczę równą (10 + Stosy [Le Noir: Tkanina Czesankowa
 
 ##### Umiejętność: Je me crache
 
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Kłucie |          8 |         +9 |      1 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Przebicie |          8 |         +9 |      1 |    1 |
 
 ##### Umiejętność: Je m'abjecte
 
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Kłucie |          6 |         +5 |      2 |    3 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Przebicie |          6 |         +5 |      2 |    3 |
 
 ##### Umiejętność: La Pulsion
 
@@ -5451,15 +5455,15 @@ Początek tury: zyskuje Tarczę równą (10 + Stosy [Le Noir: Tkanina Czesankowa
 
 ##### Umiejętność: Dégagé
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          8 |         +7 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Przebicie |          8 |         +7 |      1 |    1 |
 
 ##### Umiejętność: Le Point de Capiton
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          8 |         +5 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Przebicie |          8 |         +5 |      2 |    1 |
 
 ##### Umiejętność: Le Nom-du-Père
 
@@ -5496,19 +5500,19 @@ Początek tury: zyskuje Tarczę równą (10 + Stosy [Le Noir: Tkanina Czesankowa
 - **Le Moi** — gdy Grzesznik mający [Doświadczenie z Pwie] wygra Starcie z określoną Umiejętnością, **The Crimson God zyskuje 1 [Wspomnienia Pwie]**
 gdy The Crimson God osiągnie 5 Stosów [Wspomnienia Pwie], przybiera nowy wzorzec; wygranie Starcia z Umiejętnością w tym nowym wzorcu wygrywa walkę
 
-podnosi maks. wartość Siły i Liczników [Podpalenie], [Krwawienie], [Wstrząs], [Rozdarcie] i [Zatonięcie] odpowiednio do 50 i 15
+podnosi maks. wartość Siły i Liczników [Oparzenie], [Krwawienie], [Drżenie], [Rozerwanie] i [Zatonięcie] odpowiednio do 50 i 15
 
-otrzymuje -50% obrażeń HP i SP od [Podpalenie], [Krwawienie], [Wstrząs], [Rozdarcie] i [Zatonięcie]
-- Panika zablokowana
+otrzymuje -50% obrażeń HP i SP od [Oparzenie], [Krwawienie], [Drżenie], [Rozerwanie] i [Zatonięcie]
+- Stała panika
 - Koniec tury: jeżeli ta jednostka jest w Panice, jej SP wynosi 0
 - **Pouvoirs de la vie** — gdy sojusznik przechodzi w Przełamanie z powodu obrażeń, **przywraca sojusznika z Przełamania, po czym używa Umiejętności „Le Manque-à-être” wywołującej Atak Wsparcia tego sojusznika** (1 raz na turę)
 
-po śmierci sojusznika, na początku następnej tury przywołuje Wyrwane Ciało Karmazynowego Boga posiadające 3 [Głos Czerwonego Boga]
+po śmierci sojusznika, na początku następnej tury przywołuje Wyrwane Ciało Szkarłatnego Boga posiadające 3 [Głos Czerwonego Boga]
 - **Czas dać odpowiedź** — jeżeli spełniony jest 1 z poniższych warunków, przybiera nowy wzorzec:
 - **posiada 3 Stosy [Wspomnienia Pwie]**
 - aktualne HP spada poniżej 25% Maks. HP
 - **Ręka, której nie mogli ani odepchnąć, ani pochwycić** — Początek tury: zyskuje 2 [Ochrona] za każdą jednostkę Starszego Personelu Le Rouge na polu
-- traci 2 [Ochrona] za każdym razem, gdy Starszy Personel Le Rouge zostanie pokonany
+- traci 2 [Ochrona] za każdym razem, gdy Starszy personel Le Rouge zostanie pokonany
 
 jeżeli **wszystkie jednostki Starszego Personelu Le Rouge zostały pokonane**, stosuje następujące efekty:
 - zyskuje 2 [Wrażliwość]
@@ -5529,18 +5533,18 @@ jeżeli **wszystkie jednostki Starszego Personelu Le Rouge zostały pokonane**, 
 
 ##### Tułów
 
-| Parametr   | Wartość                                                                                                                                                       |
-| ---------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom     | —                                                                                                                                                             |
-| HP         | 150 (+0 za poziom)                                                                                                                                            |
-| Szybkość   | 1–2                                                                                                                                                           |
-| Odporności | Cięcie ×1,2; Kłucie ×1,2; Obuch ×1,2; Gniew ×0,75 (Odporna); Żądza ×1,25; Obżar. ×1,25; Zazdrość ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr   | Wartość                                                                                                                                                              |
+| ---------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom     | —                                                                                                                                                                    |
+| HP         | 150 (+0 za poziom)                                                                                                                                                   |
+| Szybkość   | 1–2                                                                                                                                                                  |
+| Odporności | Cięcie ×1,2; Przebicie ×1,2; Uderzenie ×1,2; Gniew ×0,75 (Odporna); Żądza ×1,25; Obżar. ×1,25; Zazdrość ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 ##### Umiejętność: Przyj… mij… nas…
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          7 |         +5 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Uderzenie |          7 |         +5 |      1 |    1 |
 
 ##### Umiejętność: O… szkarłatny… głosie…
 
@@ -5550,7 +5554,7 @@ jeżeli **wszystkie jednostki Starszego Personelu Le Rouge zostały pokonane**, 
 
 **Pasywki:**
 
-- **Ciało zmuszone, by znów żyć** — gdy [Głos Czerwonego Boga] wygasa, wraca do postaci Starszego Personelu Le Rouge; przywraca 5 SP za każde 10 HP, które pozostały tej jednostce w postaci Wyrwanego Ciała Karmazynowego Boga; zyskuje 2 Licznika [Pulsacja]
+- **Ciało zmuszone, by znów żyć** — gdy [Głos Czerwonego Boga] wygasa, wraca do postaci Starszego Personelu Le Rouge; przywraca 5 SP za każde 10 HP, które pozostały tej jednostce w postaci Wyrwanego Ciała Szkarłatnego Boga; zyskuje 2 Licznika [Pulsacja]
 - jeżeli zyskane Liczniki [Pulsacja] osiągnęły 10+, zużywa wszystkie Liczniki [Pulsacja]; następnie zyskuje 1 [Niepowstrzymana Furia [Le Désir]] w następnej turze za każde 5 zużytych Stosów
 - **Ochłapy przywarte do ziemi** — Grzesznicy nie mogą wskazać tej jednostki jako celu
 
@@ -5574,13 +5578,13 @@ jeżeli **wszystkie jednostki Starszego Personelu Le Rouge zostały pokonane**, 
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                 |
-| ----------------- | ------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                       |
-| HP                | 92 (+3,17 za poziom)                                                                                    |
-| Szybkość          | 3–4                                                                                                     |
-| Progi przełamania | 25%                                                                                                     |
-| Odporności        | Kłucie ×1,2; Żądza ×1,5 (Słaba); Obżar. ×1,25; Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                    |
+| ----------------- | ---------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                          |
+| HP                | 92 (+3,17 za poziom)                                                                                       |
+| Szybkość          | 3–4                                                                                                        |
+| Progi przełamania | 25%                                                                                                        |
+| Odporności        | Przebicie ×1,2; Żądza ×1,5 (Słaba); Obżar. ×1,25; Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 ##### Umiejętność: Tym sierpem odpowiadam! (×3)
 
@@ -5651,43 +5655,43 @@ jeżeli **wszystkie jednostki Starszego Personelu Le Rouge zostały pokonane**, 
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                               |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                     |
-| HP                | 366 (+36,6 za poziom)                                                                                                                 |
-| Szybkość          | 2–2                                                                                                                                   |
-| Progi przełamania | 65% / -5%                                                                                                                             |
-| Odporności        | Cięcie ×0,9; Kłucie ×0,9; Obuch ×0,9; Żądza ×1,2; Lenistwo ×1,2; Obżar. ×1,2; Pycha ×1,2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                      |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                            |
+| HP                | 366 (+36,6 za poziom)                                                                                                                        |
+| Szybkość          | 2–2                                                                                                                                          |
+| Progi przełamania | 65% / -5%                                                                                                                                    |
+| Odporności        | Cięcie ×0,9; Przebicie ×0,9; Uderzenie ×0,9; Żądza ×1,2; Lenistwo ×1,2; Obżar. ×1,2; Pycha ×1,2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 ##### Umiejętność: Zgrzeszyłeś…
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          2 |         +2 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Pycha  | Uderzenie |          2 |         +2 |      2 |    1 |
 
 ##### Umiejętność: Pokutuj
 
-| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Obuch |          3 |         +2 |      2 |    1 |
+| Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Uderzenie |          3 |         +2 |      2 |    1 |
 
 ##### Umiejętność: Gwóźdź pokuty
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          4 |         +3 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Pycha  | Uderzenie |          4 |         +3 |      2 |    1 |
 
 ##### Umiejętność: Gwóźdź kary
 
-| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Obuch |          5 |         +3 |      2 |    1 |
+| Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Uderzenie |          5 |         +3 |      2 |    1 |
 
 ##### Umiejętność: Sąd
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          3 |         +3 |      3 |    2 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Uderzenie |          3 |         +3 |      3 |    2 |
 
 ##### Umiejętność: Pokutuj przed Bogiem
 
@@ -5697,27 +5701,27 @@ jeżeli **wszystkie jednostki Starszego Personelu Le Rouge zostały pokonane**, 
 
 ##### Umiejętność: Odpokutuj
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          3 |         +2 |      3 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Pycha  | Uderzenie |          3 |         +2 |      3 |    1 |
 
 ##### Umiejętność: Przyjmij karę
 
-| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Obuch |          3 |         +2 |      3 |    1 |
+| Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Uderzenie |          3 |         +2 |      3 |    1 |
 
 ##### Umiejętność: Sąd…! Wyrok…! Potępienie…!
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          4 |         +2 |      5 |    7 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Uderzenie |          4 |         +2 |      5 |    7 |
 
 ##### Umiejętność: Wykonanie wyroku
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |         19 |         +4 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Uderzenie |         19 |         +4 |      1 |    1 |
 
 **Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
 
@@ -5741,31 +5745,31 @@ jeżeli **wszystkie jednostki Starszego Personelu Le Rouge zostały pokonane**, 
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                               |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                     |
-| HP                | 366 (+36,6 za poziom)                                                                                                                 |
-| Szybkość          | 2–2                                                                                                                                   |
-| Progi przełamania | 65%                                                                                                                                   |
-| Odporności        | Cięcie ×0,5; Kłucie ×0,5; Obuch ×0,5; Żądza ×1,2; Lenistwo ×1,2; Obżar. ×1,2; Pycha ×1,2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                      |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                            |
+| HP                | 366 (+36,6 za poziom)                                                                                                                        |
+| Szybkość          | 2–2                                                                                                                                          |
+| Progi przełamania | 65%                                                                                                                                          |
+| Odporności        | Cięcie ×0,5; Przebicie ×0,5; Uderzenie ×0,5; Żądza ×1,2; Lenistwo ×1,2; Obżar. ×1,2; Pycha ×1,2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 ##### Umiejętność: Ech… może wrócisz już na początek?
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          3 |         +2 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Pycha  | Uderzenie |          3 |         +2 |      2 |    1 |
 
 ##### Umiejętność: Daj mi wreszcie wyjść z pracy.
 
-| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Obuch |          4 |         +3 |      2 |    1 |
+| Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Uderzenie |          4 |         +3 |      2 |    1 |
 
 ##### Umiejętność: “Sąd”
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          3 |         +3 |      3 |    2 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Uderzenie |          3 |         +3 |      3 |    2 |
 
 ##### Umiejętność: “Pokutuj przed Bogiem”, tak to szło?
 
@@ -5775,33 +5779,33 @@ jeżeli **wszystkie jednostki Starszego Personelu Le Rouge zostały pokonane**, 
 
 ##### Umiejętność: “Odpokutuj”
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          3 |         +2 |      3 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Pycha  | Uderzenie |          3 |         +2 |      3 |    1 |
 
 ##### Umiejętność: “Przyjmij karę”
 
-| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Obuch |          3 |         +2 |      3 |    1 |
+| Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Uderzenie |          3 |         +2 |      3 |    1 |
 
 ##### Umiejętność: Naprawdę chcesz zepsuć System Sisyphe?
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          4 |         +2 |      5 |    7 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Uderzenie |          4 |         +2 |      5 |    7 |
 
 ##### Umiejętność: Przymusowe usunięcie
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |         23 |         +8 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Uderzenie |         23 |         +8 |      1 |    1 |
 
 ##### Umiejętność: Shift + Delete
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |         23 |         +8 |      3 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Uderzenie |         23 |         +8 |      3 |    1 |
 
 **Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
 
@@ -5822,13 +5826,13 @@ jeżeli **wszystkie jednostki Starszego Personelu Le Rouge zostały pokonane**, 
 
 ##### (bez nazwy)
 
-| Parametr          | Wartość                                                                                                |
-| ----------------- | ------------------------------------------------------------------------------------------------------ |
-| Poziom            | —                                                                                                      |
-| HP                | 313 (+64,76 za poziom)                                                                                 |
-| Szybkość          | 1–2                                                                                                    |
-| Progi przełamania | 50%                                                                                                    |
-| Odporności        | Kłucie ×1,2; Obuch ×0,8; Żądza ×1,5 (Słaba); Obżar. ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                       |
+| ----------------- | ------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                             |
+| HP                | 313 (+64,76 za poziom)                                                                                        |
+| Szybkość          | 1–2                                                                                                           |
+| Progi przełamania | 50%                                                                                                           |
+| Odporności        | Przebicie ×1,2; Uderzenie ×0,8; Żądza ×1,5 (Słaba); Obżar. ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 ##### Umiejętności
 
@@ -5849,13 +5853,13 @@ jeżeli **wszystkie jednostki Starszego Personelu Le Rouge zostały pokonane**, 
 
 ##### (bez nazwy)
 
-| Parametr          | Wartość                                                                                                |
-| ----------------- | ------------------------------------------------------------------------------------------------------ |
-| Poziom            | —                                                                                                      |
-| HP                | 313 (+64,76 za poziom)                                                                                 |
-| Szybkość          | 1–2                                                                                                    |
-| Progi przełamania | 50%                                                                                                    |
-| Odporności        | Kłucie ×1,2; Obuch ×0,8; Żądza ×1,5 (Słaba); Obżar. ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                       |
+| ----------------- | ------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                             |
+| HP                | 313 (+64,76 za poziom)                                                                                        |
+| Szybkość          | 1–2                                                                                                           |
+| Progi przełamania | 50%                                                                                                           |
+| Odporności        | Przebicie ×1,2; Uderzenie ×0,8; Żądza ×1,5 (Słaba); Obżar. ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 ##### Umiejętności
 
@@ -5876,13 +5880,13 @@ jeżeli **wszystkie jednostki Starszego Personelu Le Rouge zostały pokonane**, 
 
 ##### (bez nazwy)
 
-| Parametr          | Wartość                                                                                                |
-| ----------------- | ------------------------------------------------------------------------------------------------------ |
-| Poziom            | —                                                                                                      |
-| HP                | 313 (+64,76 za poziom)                                                                                 |
-| Szybkość          | 1–2                                                                                                    |
-| Progi przełamania | 50%                                                                                                    |
-| Odporności        | Kłucie ×1,2; Obuch ×0,8; Żądza ×1,5 (Słaba); Obżar. ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                       |
+| ----------------- | ------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                             |
+| HP                | 313 (+64,76 za poziom)                                                                                        |
+| Szybkość          | 1–2                                                                                                           |
+| Progi przełamania | 50%                                                                                                           |
+| Odporności        | Przebicie ×1,2; Uderzenie ×0,8; Żądza ×1,5 (Słaba); Obżar. ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 ##### Umiejętności
 
@@ -5908,12 +5912,12 @@ jeżeli **wszystkie jednostki Starszego Personelu Le Rouge zostały pokonane**, 
 
 ##### Tułów
 
-| Parametr   | Wartość                                                                                                                                                     |
-| ---------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom     | —                                                                                                                                                           |
-| HP         | 543 (+25 za poziom)                                                                                                                                         |
-| Szybkość   | 2–4                                                                                                                                                         |
-| Odporności | Cięcie ×0,9; Kłucie ×0,9; Obuch ×0,9; Żądza ×1,2; Lenistwo ×1,2; Przygnębienie ×0,8; Pycha ×1,2; Zazdrość ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr   | Wartość                                                                                                                                                            |
+| ---------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Poziom     | —                                                                                                                                                                  |
+| HP         | 543 (+25 za poziom)                                                                                                                                                |
+| Szybkość   | 2–4                                                                                                                                                                |
+| Odporności | Cięcie ×0,9; Przebicie ×0,9; Uderzenie ×0,9; Żądza ×1,2; Lenistwo ×1,2; Przygnębienie ×0,8; Pycha ×1,2; Zazdrość ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 ##### Umiejętność: Pierwszy krok
 
@@ -5923,27 +5927,27 @@ jeżeli **wszystkie jednostki Starszego Personelu Le Rouge zostały pokonane**, 
 
 ##### Umiejętność: Drugie stąpnięcie
 
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Kłucie |          6 |         +6 |      2 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Przebicie |          6 |         +6 |      2 |    1 |
 
 ##### Umiejętność: Trzeci etap
 
-| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Obuch |          5 |         +5 |      3 |    1 |
+| Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Uderzenie |          5 |         +5 |      3 |    1 |
 
 ##### Umiejętność: Trzeba trzymać się wykroju.
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          8 |         +5 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Uderzenie |          8 |         +5 |      2 |    1 |
 
 ##### Umiejętność: Pamiętam nasze rozmowy w kawiarni
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          1 |         +1 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Uderzenie |          1 |         +1 |      1 |    1 |
 
 ##### Umiejętność: Zdarzały się nam drobne sprzeczki.
 
@@ -5971,27 +5975,27 @@ jeżeli **wszystkie jednostki Starszego Personelu Le Rouge zostały pokonane**, 
 
 ##### Umiejętność: Uprawnienia: Przebudowa
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |         24 |        +24 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Gniew  | Przebicie |         24 |        +24 |      1 |    1 |
 
 ##### Umiejętność: Uprawnienia: Blokada
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          7 |         +7 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Pycha  | Uderzenie |          7 |         +7 |      2 |    1 |
 
 ##### Umiejętność: Przynajmniej na tej scenie wszystko jest ustalone.
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          4 |         +3 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Gniew  | Przebicie |          4 |         +3 |      2 |    1 |
 
 ##### Umiejętność: Nie trzymasz się zamierzonego wykroju.
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |         10 |         +5 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Przebicie |         10 |         +5 |      2 |    1 |
 
 ##### Umiejętność: Do tego miejsca sięga projekt.
 
@@ -6001,9 +6005,9 @@ jeżeli **wszystkie jednostki Starszego Personelu Le Rouge zostały pokonane**, 
 
 ##### Umiejętność: Uprawnienia: Spojrzenie
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Obuch |          9 |         +7 |      2 |    3 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Gniew  | Uderzenie |          9 |         +7 |      2 |    3 |
 
 **Pasywki:**
 
@@ -6012,21 +6016,21 @@ jeżeli **wszystkie jednostki Starszego Personelu Le Rouge zostały pokonane**, 
 
 Początek tury: przywołuje „Plan Systemu Sisyphe - Le Rouge” i „Plan Systemu Sisyphe - Le Noir” tak, by na polu było po 2 z każdego
 
-od 2. tury po zmianie Fazy zamienia 1 jednostkę Planu w postać „Krojczyni Jeanne Sartre”
+od 2. tury po zmianie Fazy zamienia 1 jednostkę Planu w postać „Krawcowa Jeanne Sartre”
 - priorytet: jednostki Planu bez [Wrażliwość]
-- z wyłączeniem jednostki Planu, która przeszła w stan „Krojczyni Jeanne Sartre” w poprzedniej turze
+- z wyłączeniem jednostki Planu, która przeszła w stan „Krawcowa Jeanne Sartre” w poprzedniej turze
 - jeżeli jest Przełamana, dochodzi do siebie
 
-po wejściu w stan „Krojczyni Jeanne Sartre” używa Umiejętności „Na tej scenie wszystko jest ustalone.”
-- jeżeli Umiejętność Meursaulta wygra Starcie z „Na tej scenie wszystko jest ustalone.”, ta jednostka Planu od następnej tury zyskuje 5 [Wrażliwość] co turę
+po wejściu w stan „Krawcowa Jeanne Sartre” używa Umiejętności „Przynajmniej na tej scenie wszystko jest ustalone.”
+- jeżeli Umiejętność Meursaulta wygra Starcie z „Przynajmniej na tej scenie wszystko jest ustalone.”, ta jednostka Planu od następnej tury zyskuje 5 [Wrażliwość] co turę
 
-za każdym razem, gdy stan „Krojczyni Jeanne Sartre” zostanie zdeaktywowany, od następnej tury 1 jednostka Planu wyposaża Umiejętność Jeanne „Uprawnienia: Ban”
+za każdym razem, gdy stan „Krawcowa Jeanne Sartre” zostanie zdeaktywowany, od następnej tury 1 jednostka Planu wyposaża Umiejętność Jeanne „Uprawnienia: Blokada”
 - liczba jednostek Planu wyposażających Umiejętności Jeanne rośnie łącznie o 1
 
 pokonanie jednostki Planu uruchamia następujące efekty:
 - Jeanne traci 5% HP
 - wszystkie pozostałe jednostki Planu zyskują 1 [Délaissement]
-- od następnej tury 1 jednostka Planu wyposaża Umiejętność Jeanne „Uprawnienia: Wzrok” zamiast „Uprawnienia: Ban”
+- od następnej tury 1 jednostka Planu wyposaża Umiejętność Jeanne „Uprawnienia: Spojrzenie” zamiast „Uprawnienia: Blokada”
 
 #### Krawcowa Jeanne Sartre
 
@@ -6043,25 +6047,25 @@ pokonanie jednostki Planu uruchamia następujące efekty:
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                              |
-| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                    |
-| HP                | 80 (+10 za poziom)                                                                                                                                   |
-| Szybkość          | 1–3                                                                                                                                                  |
-| Progi przełamania | 50%                                                                                                                                                  |
-| Odporności        | Cięcie ×0,8; Kłucie ×0,8; Obuch ×0,8; Żądza ×1,5 (Słaba); Przygnębienie ×0,8; Pycha ×1,2; Zazdrość ×1,2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                     |
+| ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                           |
+| HP                | 80 (+10 za poziom)                                                                                                                                          |
+| Szybkość          | 1–3                                                                                                                                                         |
+| Progi przełamania | 50%                                                                                                                                                         |
+| Odporności        | Cięcie ×0,8; Przebicie ×0,8; Uderzenie ×0,8; Żądza ×1,5 (Słaba); Przygnębienie ×0,8; Pycha ×1,2; Zazdrość ×1,2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 ##### Umiejętność: Przynajmniej na tej scenie wszystko jest ustalone.
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          4 |         +3 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Gniew  | Przebicie |          4 |         +3 |      2 |    1 |
 
 ##### Umiejętność: Nie trzymasz się zamierzonego wykroju.
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |         10 |         +5 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Przebicie |         10 |         +5 |      2 |    1 |
 
 ##### Umiejętność: Do tego miejsca sięga projekt.
 
@@ -6086,25 +6090,25 @@ pokonanie jednostki Planu uruchamia następujące efekty:
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                                 |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                       |
-| HP                | 80 (+10 za poziom)                                                                                                                                      |
-| Szybkość          | 1–3                                                                                                                                                     |
-| Progi przełamania | 50%                                                                                                                                                     |
-| Odporności        | Cięcie ×0,8; Kłucie ×0,8; Obuch ×0,8; Lenistwo ×1,5 (Słaba); Przygnębienie ×0,8; Pycha ×1,2; Zazdrość ×1,2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                        |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                              |
+| HP                | 80 (+10 za poziom)                                                                                                                                             |
+| Szybkość          | 1–3                                                                                                                                                            |
+| Progi przełamania | 50%                                                                                                                                                            |
+| Odporności        | Cięcie ×0,8; Przebicie ×0,8; Uderzenie ×0,8; Lenistwo ×1,5 (Słaba); Przygnębienie ×0,8; Pycha ×1,2; Zazdrość ×1,2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 ##### Umiejętność: Przynajmniej na tej scenie wszystko jest ustalone.
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          4 |         +3 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Gniew  | Przebicie |          4 |         +3 |      2 |    1 |
 
 ##### Umiejętność: Nie trzymasz się zamierzonego wykroju.
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |         10 |         +5 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Przebicie |         10 |         +5 |      2 |    1 |
 
 ##### Umiejętność: Do tego miejsca sięga projekt.
 

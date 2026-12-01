@@ -103,7 +103,7 @@
       "origin": "ai"
     },
     "dataList[id=9800].desc": {
-      "pl": "Koszt zakupu i ulepszania wszystkich Darów E.G.O jest ustalony na 1.\n\nWszyscy sojusznicy zyskują 1 [AttackUp] za każde 500 Kosztu (maks. 20)",
+      "pl": "Koszt zakupu i ulepszania wszystkich E.G.O Gift jest ustalony na 1.\n\nWszyscy sojusznicy zyskują 1 [AttackUp] za każde 500 Kosztu (maks. 20)",
       "kr_sha256": "2286076502fc09d44087c6a07695d9e81b0286ac07142a700f535adf5e81c1f8",
       "en_sha256": "1ae11b296c18bea23c1f8dd1927c42526162b4406beba1447d1ead26679a7e42",
       "origin": "ai"
@@ -139,7 +139,7 @@
       "origin": "ai"
     },
     "dataList[id=9802].desc": {
-      "pl": "Przy trafieniu Umiejętnością zużywającą Liczniki [Charge], nakłada 1 [Burst] (3 wywołania na Umiejętność; wliczając Szczególne Ładowanie)\n\nEfekty tego Daru są wzmocnione w zależności od liczby Tożsamości w zespole z Umiejętnościami ataku nakładającymi [Burst] lub zyskującymi [Charge] (poza Umiejętnościami E.G.O; wlicza wszystkie jednostki zespołu).\n\n- Przy co najmniej 6 Tożsamościach\nPrzy zadaniu obrażeń [Burst] wrogowi, zwiększa Liczniki [Charge] o 1 (3 razy na Umiejętność)\n\n- Przy co najmniej 8 Tożsamościach\nPrzy trafieniu Umiejętnością zużywającą Liczniki [Charge], zwiększa Liczniki [Burst] o 1 (3 razy na Umiejętność; wliczając Szczególne Ładowanie)",
+      "pl": "Przy trafieniu Umiejętnością zużywającą Liczniki [Charge], nakłada 1 [Burst] (3 wywołania na Umiejętność; wliczając Szczególny Ładunek)\n\nEfekty tego Daru są wzmocnione w zależności od liczby Tożsamości w zespole z Umiejętnościami ataku nakładającymi [Burst] lub zyskującymi [Charge] (poza Umiejętnościami E.G.O; wlicza wszystkie jednostki zespołu).\n\n- Przy co najmniej 6 Tożsamościach\nPrzy zadaniu obrażeń [Burst] wrogowi, zwiększa Liczniki [Charge] o 1 (3 razy na Umiejętność)\n\n- Przy co najmniej 8 Tożsamościach\nPrzy trafieniu Umiejętnością zużywającą Liczniki [Charge], zwiększa Liczniki [Burst] o 1 (3 razy na Umiejętność; wliczając Szczególny Ładunek)",
       "kr_sha256": "26b4aba3b3766e7bdd07477b5ed545068a49f4f9e71f74ce91803079b98c8b83",
       "en_sha256": "1ba20f24b5ebd8ad48f7df8f694158b3f7d8f16dcaf591660f37fdcfb96eff44",
       "origin": "ai"
@@ -151,19 +151,19 @@
       "origin": "ai"
     },
     "dataList[id=9802].simpleDesc[abilityID=980202].simpleDesc": {
-      "pl": "Zwiększa Liczniki Ładowania o 1",
+      "pl": "Zwiększa Liczniki Ładunku o 1",
       "kr_sha256": "7c016d3bb2dd4c1127e2758042b8c8ad6ade23abce926d87808435eab815c586",
       "en_sha256": "36ccabf218e18205223d1538d408300f8c8224b1eb4be5d2e579cb3bd2d022c7",
       "origin": "ai"
     },
     "dataList[id=9802].simpleDesc[abilityID=980203].simpleDesc": {
-      "pl": "Zwiększa Liczniki Rozdarcia o 1",
+      "pl": "Zwiększa Liczniki Rozerwania o 1",
       "kr_sha256": "84e37037481f35b5048c3261e2683535923ccc3148fb0a5bc3f8f55756876ad7",
       "en_sha256": "b77d6c89253f03a1c2acd054792b333390937676781dd6e6f32e59c03d6eca08",
       "origin": "ai"
     },
     "dataList[id=9802].simpleDesc[abilityID=9802].simpleDesc": {
-      "pl": "Nakłada 1 Rozdarcie",
+      "pl": "Nakłada 1 Rozerwanie",
       "kr_sha256": "ddd80f9aa1de1245f14aa527476ca2832dd779fa7116b857b37d1adee5ae9a28",
       "en_sha256": "229039a35bfc0a06f199152772cc4556ad1cec350042afbd866e9e7579944720",
       "origin": "ai"
@@ -187,13 +187,13 @@
       "origin": "ai"
     },
     "dataList[id=9803].simpleDesc[abilityID=980303].simpleDesc": {
-      "pl": "Zwiększa Liczniki Rozdarcia o 1",
+      "pl": "Zwiększa Liczniki Rozerwania o 1",
       "kr_sha256": "84e37037481f35b5048c3261e2683535923ccc3148fb0a5bc3f8f55756876ad7",
       "en_sha256": "b77d6c89253f03a1c2acd054792b333390937676781dd6e6f32e59c03d6eca08",
       "origin": "ai"
     },
     "dataList[id=9803].simpleDesc[abilityID=9803].simpleDesc": {
-      "pl": "Nakłada 3 Moc Rozdarcia i zwiększa Liczniki Rozdarcia o 1",
+      "pl": "Nakłada 3 Moc Rozerwania i zwiększa Liczniki Rozerwania o 1",
       "kr_sha256": "c4ddb5b78727c4a527b8820dffe2b5b36d212427b21ef0fcafa383216051b72e",
       "en_sha256": "ffc2b68be2585bf3bea1f45b718079217805d5d73c1607c1ec941f3dfa08b650",
       "origin": "ai"

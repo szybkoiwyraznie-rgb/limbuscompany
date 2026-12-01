@@ -13,7 +13,7 @@
       "origin": "ai"
     },
     "dataList[id=2050511].levelList[level=1].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] Wybuch Wstrząsu",
+      "pl": "[OnSucceedAttack] Wybuch Drżenia",
       "kr_sha256": "64cc48995e3107d11c01affb3271d248bdd3430bfb0ab32211c14e0c24f24d6a",
       "en_sha256": "d08ca17026a6950293a04b2517b9b3e062dd9e57bb9372fa4cbd07f43844d05a",
       "origin": "ai"
@@ -1477,7 +1477,7 @@
       "origin": "ai"
     },
     "dataList[id=2051011].levelList[level=1].coinlist[#0].coindescs[#4].desc": {
-      "pl": "jeżeli to pierwsza Moneta,\n- zadaje +((Licznik [Charge] x 5)% obrażeń (maks. 100%)\n- przy trafieniu krytycznym +(Siła [Breath] x Licznik [Breath])% obrażeń (maks. 100%)\n- tylko dla tej Monety zmienia Odporność celu na Kłucie na Kruchość",
+      "pl": "jeżeli to pierwsza Moneta,\n- zadaje +((Licznik [Charge] x 5)% obrażeń (maks. 100%)\n- przy trafieniu krytycznym +(Siła [Breath] x Licznik [Breath])% obrażeń (maks. 100%)\n- tylko dla tej Monety zmienia Odporność celu na Przebicie na Kruchość",
       "kr_sha256": "0820a225f4695fe3035e1cad297df2b1f812f6470e144cbfb764f935e1844a09",
       "en_sha256": "ccaa354c9d9b7193b43840228f9e79199385f1280e332175ecc8e171e2fe4e1a",
       "origin": "ai"
@@ -1554,7 +1554,7 @@
       "origin": "ai"
     },
     "dataList[id=2051011].levelList[level=3].coinlist[#0].coindescs[#4].desc": {
-      "pl": "jeżeli to pierwsza Moneta,\n- zadaje +((Licznik [Charge] x 5)% obrażeń (maks. 100%)\n- przy trafieniu krytycznym +(Siła [Breath] x Licznik [Breath])% obrażeń (maks. 100%)\n- tylko dla tej Monety zmienia Odporność celu na Kłucie na Kruchość<style=\"highlight\"></style>",
+      "pl": "jeżeli to pierwsza Moneta,\n- zadaje +((Licznik [Charge] x 5)% obrażeń (maks. 100%)\n- przy trafieniu krytycznym +(Siła [Breath] x Licznik [Breath])% obrażeń (maks. 100%)\n- tylko dla tej Monety zmienia Odporność celu na Przebicie na Kruchość<style=\"highlight\"></style>",
       "kr_sha256": "ea958b6b2c9f7276d786b05f01ac65b20ec639582e79efec0c84aa640cbbf637",
       "en_sha256": "f2bea07c8a359ee13df7f7bbc33620ddfa0d2ab9431623672026c3ec139c039f",
       "origin": "ai"
@@ -1643,7 +1643,7 @@
       "origin": "ai"
     },
     "dataList[id=2051011].levelList[level=4].coinlist[#0].coindescs[#4].desc": {
-      "pl": "jeżeli to pierwsza Moneta,\n- zadaje +((Licznik [Charge] x 5)% obrażeń (maks. 100%)\n- przy trafieniu krytycznym +(Siła [Breath] x Licznik [Breath])% obrażeń (maks. 100%)\n- tylko dla tej Monety zmienia Odporność celu na Kłucie na Kruchość<style=\"highlight\"></style>",
+      "pl": "jeżeli to pierwsza Moneta,\n- zadaje +((Licznik [Charge] x 5)% obrażeń (maks. 100%)\n- przy trafieniu krytycznym +(Siła [Breath] x Licznik [Breath])% obrażeń (maks. 100%)\n- tylko dla tej Monety zmienia Odporność celu na Przebicie na Kruchość<style=\"highlight\"></style>",
       "kr_sha256": "ea958b6b2c9f7276d786b05f01ac65b20ec639582e79efec0c84aa640cbbf637",
       "en_sha256": "f2bea07c8a359ee13df7f7bbc33620ddfa0d2ab9431623672026c3ec139c039f",
       "origin": "ai"
@@ -1816,7 +1816,7 @@
       "origin": "ai"
     },
     "dataList[id=2051021].levelList[level=1].coinlist[#1].coindescs[#9].desc": {
-      "pl": "- [OnSucceedAttack] zadaje obrażenia Kłucia równe 10% końcowych obrażeń tej Monety",
+      "pl": "- [OnSucceedAttack] zadaje obrażenia Przebicia równe 10% końcowych obrażeń tej Monety",
       "kr_sha256": "848cf95c602479d85d3d2a4ce432799ae30edbe518ff12767037178185756f6d",
       "en_sha256": "39af695ed54253047f47630a5d90f9ca6a560f0bdd822c15ff62c5027ea14594",
       "origin": "ai"
@@ -1935,7 +1935,7 @@
       "origin": "ai"
     },
     "dataList[id=2051021].levelList[level=3].coinlist[#1].coindescs[#9].desc": {
-      "pl": "- [OnSucceedAttack] zadaje obrażenia Kłucia równe <style=\"highlight\">15</style>% końcowych obrażeń tej Monety",
+      "pl": "- [OnSucceedAttack] zadaje obrażenia Przebicia równe <style=\"highlight\">15</style>% końcowych obrażeń tej Monety",
       "kr_sha256": "ce6e451480e829e196b540a3b79ffeb485fe008337bdc4d3a51eb78c961ef084",
       "en_sha256": "034b1ac9c24da3a360fa4e4e7249fa5f5e3d40ad0650b7539588872f70a74441",
       "origin": "ai"
@@ -1994,7 +1994,7 @@
       "origin": "ai"
     },
     "dataList[id=2051021].levelList[level=4].coinlist[#1].coindescs[#10].desc": {
-      "pl": "- [OnSucceedAttack] zadaje obrażenia Kłucia równe <style=\"highlight\">20</style>% końcowych obrażeń tej Monety",
+      "pl": "- [OnSucceedAttack] zadaje obrażenia Przebicia równe <style=\"highlight\">20</style>% końcowych obrażeń tej Monety",
       "kr_sha256": "43bee59071b20f7d33284b7323ec5d096bf11f31ff404eeebedf721576f03479",
       "en_sha256": "126902454cc3f3fd3b01db76f8d4e8119f37e5a2139e2662179e7e1737857a0a",
       "origin": "ai"

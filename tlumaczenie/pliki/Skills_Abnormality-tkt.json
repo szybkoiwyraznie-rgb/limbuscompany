@@ -397,7 +397,7 @@
       "origin": "ai"
     },
     "dataList[id=827903].levelList[level=1].coinlist[#1].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] nakłada 5 Podpalenia",
+      "pl": "[OnSucceedAttack] nakłada 5 Oparzenia",
       "kr_sha256": "8c7bcf3fc8cf822951c83d0e0c7009db5a7ede5a1cdebaa507d317e291a1f029",
       "en_sha256": "37087dc4734ab4f1ded7576805e91978691e5707c55c9fb2dad9575b1ae89590",
       "origin": "ai"

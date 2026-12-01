@@ -1,7 +1,7 @@
 {
   "entries": {
     "dataList[id=AntiSheepGround].desc": {
-      "pl": "- Maks. 1\n- Posiadając ten efekt, przy wygranej w Starciu z Umiejętnością 'Odmowa uziemienia' nakłada na cel 1 Podłączenia\n- Zmalekuje Licznik Ładowania celu o połowę\n- Znika w następnej turze",
+      "pl": "- Maks. 1\n- Posiadając ten efekt, przy wygranej w Starciu z Umiejętnością 'Odmowa uziemienia' nakłada na cel 1 Podłączenia\n- Zmalekuje Licznik Ładunku celu o połowę\n- Znika w następnej turze",
       "kr_sha256": "fa9c801c1c1be5abd8eb8726cf7faaca287be90db8a5b78ea27fe78308e42b97",
       "en_sha256": "af939e5ccf96a560a9b2d0a58b5ec7e131ab3799b742eddc08eab76230f0fda1",
       "origin": "ai"
@@ -61,7 +61,7 @@
       "origin": "ai"
     },
     "dataList[id=ConnectedPlug].desc": {
-      "pl": "Na koniec tury:\n- Maks. 3\n- Przy 3 popada w stan Przełamania na następną turę.\n- Przy 3 zużywa całe Ładowanie.",
+      "pl": "Na koniec tury:\n- Maks. 3\n- Przy 3 popada w stan Przełamania na następną turę.\n- Przy 3 zużywa cały Ładunek.",
       "kr_sha256": "ce006a0b4e9023a69780b9e1b26731324d620d9525b11e76e5dac913368f1158",
       "en_sha256": "42319d73a1b73bdc82e5f1f15bec192bb0da9d1ebad0c71509440cfde6c130c0",
       "origin": "ai"

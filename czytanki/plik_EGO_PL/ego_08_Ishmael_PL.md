@@ -40,16 +40,16 @@
 
 *Od ulepszenia 1:* Atakuje najdalszy cel (tylko w zwykłych walkach)  
 Moneta 1: [Przy Trafieniu] nakłada 4 [Spętanie] następnej tury  
-Moneta 1: [Trafienie Awersem] Nakłada 1 [Wstrząs]
+Moneta 1: [Trafienie Awersem] Nakłada 1 [Drżenie]
 
 *Od ulepszenia 3:* Atakuje najdalszy cel (tylko w zwykłych walkach)  
 Moneta 1: [Przy Trafieniu] nakłada 6 [Spętanie] następnej tury  
-Moneta 1: [Przy Trafieniu] Nakłada 3 [Wstrząs]
+Moneta 1: [Przy Trafieniu] Nakłada 3 [Drżenie]
 
 *Od ulepszenia 4:* Atakuje najdalszy cel (tylko w zwykłych walkach)  
 Moneta 1: [Przy Trafieniu] nakłada 6 [Spętanie] następnej tury  
-Moneta 1: [Przy Trafieniu] Nakłada 3 [Wstrząs]  
-Moneta 1: [Przy Trafieniu] Wybuch Wstrząsu
+Moneta 1: [Przy Trafieniu] Nakłada 3 [Drżenie]  
+Moneta 1: [Przy Trafieniu] Wybuch Drżenia
 
 ### Różowe Pożądanie
 
@@ -113,18 +113,18 @@ Moneta 1: [Przy Trafieniu] nakłada 5 [Spętanie] następnej tury
 |          4 | Gniew  | Penetrate |         19 |        +22 |      1 |           +3 |    3 |
 
 *Od ulepszenia 1:* Atakuje najdalszy cel (tylko w zwykłych walkach)  
-Moneta 1: nakłada Podpalenie równe (Rezonansu Gniewu / 2)  
-Moneta 1: [Trafienie Awersem] nakłada 3 Podpalenia na 3 losowych wrogów
+Moneta 1: nakłada Oparzenie równe (Rezonansu Gniewu / 2)  
+Moneta 1: [Trafienie Awersem] nakłada 3 Oparzenia na 3 losowych wrogów
 
 *Od ulepszenia 3:* Atakuje najdalszy cel (tylko w zwykłych walkach)  
 Moneta 1: [Trafienie Awersem] podnosi Próg Przełamania o wartość 40% zadanych obrażeń  
-Moneta 1: [Przy Trafieniu] nakłada Podpalenie równe Rezonansowi Gniewu  
-Moneta 1: [Trafienie Awersem] nakłada 3 Podpalenia na 3 losowych wrogów
+Moneta 1: [Przy Trafieniu] nakłada Oparzenie równe Rezonansowi Gniewu  
+Moneta 1: [Trafienie Awersem] nakłada 3 Oparzenia na 3 losowych wrogów
 
 *Od ulepszenia 4:* Atakuje najdalszy cel (tylko w zwykłych walkach)  
 Moneta 1: [Trafienie Awersem] podnosi Próg Przełamania o wartość 40% zadanych obrażeń  
-Moneta 1: [Przy Trafieniu] nakłada Podpalenie równe Rezonansowi Gniewu  
-Moneta 1: [Koniec Ataku Awersem] nakłada 5 Podpalenia na 3 losowych wrogów
+Moneta 1: [Przy Trafieniu] nakłada Oparzenie równe Rezonansowi Gniewu  
+Moneta 1: [Koniec Ataku Awersem] nakłada 5 Oparzenia na 3 losowych wrogów
 
 #### Erozja: Gwiazda Płomiennego Kwiatu
 
@@ -137,18 +137,18 @@ Moneta 1: [Koniec Ataku Awersem] nakłada 5 Podpalenia na 3 losowych wrogów
 *Od ulepszenia 1:* [Bez Rozróżnienia]  
 Atakuje losowy cel  
 [Przy Użyciu] traci HP równe 10% Maks. HP  
-Moneta 1: [Przy Trafieniu] nakłada Podpalenie równe Rezonansowi Gniewu na wszystkich jednostek
+Moneta 1: [Przy Trafieniu] nakłada Oparzenie równe Rezonansowi Gniewu na wszystkich jednostek
 
 *Od ulepszenia 3:* [Bez Rozróżnienia]  
 Atakuje losowy cel  
 [Przy Użyciu] traci HP równe 10% Maks. HP  
-Moneta 1: [Przy Trafieniu] nakłada Podpalenie równe (Rezonansu Gniewu x 2) na wszystkich jednostek  
+Moneta 1: [Przy Trafieniu] nakłada Oparzenie równe (Rezonansu Gniewu x 2) na wszystkich jednostek  
 Moneta 1: [Przy Trafieniu] podnosi Próg Przełamania o wartość 60% zadanych obrażeń
 
 *Od ulepszenia 4:* [Bez Rozróżnienia]  
 Atakuje losowy cel  
 [Przy Użyciu] traci HP równe 10% Maks. HP  
-Moneta 1: [Koniec Ataku] nakłada Podpalenie równe (Rezonansu Gniewu x 2) na wszystkich jednostek  
+Moneta 1: [Koniec Ataku] nakłada Oparzenie równe (Rezonansu Gniewu x 2) na wszystkich jednostek  
 Moneta 1: [Przy Trafieniu] podnosi Próg Przełamania o wartość 60% zadanych obrażeń
 
 ### Capote
@@ -164,11 +164,11 @@ Moneta 1: [Przy Trafieniu] podnosi Próg Przełamania o wartość 60% zadanych o
 |          4 | Gniew  | Hit |         20 |         +7 |      1 |           +0 |    2 |
 
 *Od ulepszenia 1:* [Koniec Ataku] następnej tury nakłada 1 zwiększenia zadawanych obrażeń od Gniewu na wszystkich sojuszników  
-Moneta 1: [Przy Trafieniu] Nakłada 3 Podpalenia  
+Moneta 1: [Przy Trafieniu] Nakłada 3 Oparzenia  
 Moneta 1: [Przy Trafieniu] zadaje celowi 7 obrażeń SP
 
 *Od ulepszenia 3:* [Koniec Ataku] następnej tury nakłada 1 zwiększenia zadawanych obrażeń od Gniewu na wszystkich sojuszników  
-Moneta 1: [Przy Trafieniu] nakłada 4 Podpalenia  
+Moneta 1: [Przy Trafieniu] nakłada 4 Oparzenia  
 Moneta 1: [Przy Trafieniu] zadaje celowi 15 obrażeń SP
 
 #### Erozja: Capote
@@ -182,16 +182,16 @@ Moneta 1: [Przy Trafieniu] zadaje celowi 15 obrażeń SP
 *Od ulepszenia 1:* [Bez Rozróżnienia]  
 Atakuje losowy cel  
 [Koniec Ataku] następnej tury nakłada 1 Kruchości Gniewu i zwiększenia obrażeń od Gniewu wszystkim jednostkom  
-Moneta 1: [Przy Trafieniu] Nakłada 3 Podpalenia  
+Moneta 1: [Przy Trafieniu] Nakłada 3 Oparzenia  
 Moneta 1: [Przy Trafieniu] zadaje celowi 7 obrażeń SP  
-Moneta 1: [Przy Trafieniu] wyzwala [Wybuch Wstrząsu], po czym zmniejsza Licznik [Wstrząs] celu o 2
+Moneta 1: [Przy Trafieniu] wyzwala [Wybuch Drżenia], po czym zmniejsza Licznik [Drżenie] celu o 2
 
 *Od ulepszenia 3:* [Bez Rozróżnienia]  
 Atakuje losowy cel  
 [Koniec Ataku] następnej tury nakłada 1 Kruchości Gniewu i zwiększenia obrażeń od Gniewu wszystkim jednostkom  
-Moneta 1: [Przy Trafieniu] nakłada 5 Podpalenia  
+Moneta 1: [Przy Trafieniu] nakłada 5 Oparzenia  
 Moneta 1: [Przy Trafieniu] zadaje celowi 15 obrażeń SP  
-Moneta 1: [Przy Trafieniu] wyzwala [Wybuch Wstrząsu], po czym zmniejsza Licznik [Wstrząs] o 2; jeżeli [Wybuch Wstrząsu] Przełamał cel, nakłada +2 Licznika [Podpalenie] na 3 losowych jednostek
+Moneta 1: [Przy Trafieniu] wyzwala [Wybuch Drżenia], po czym zmniejsza Licznik [Drżenie] o 2; jeżeli [Wybuch Drżenia] Przełamał cel, nakłada +2 Licznika [Oparzenie] na 3 losowych jednostek
 
 ### Ślepa Obsesja
 
@@ -205,16 +205,16 @@ Moneta 1: [Przy Trafieniu] wyzwala [Wybuch Wstrząsu], po czym zmniejsza Licznik
 |          4 | Pycha  | Penetrate |         20 |        +15 |      1 |           +0 |    7 |
 
 *Od ulepszenia 1:* [Koniec Ataku] odzyskuje 15 SP dla 4 sojuszników z najniższym SP  
-Moneta 1: [Trafienie Awersem] zyskuje +3 Licznika [Ładowanie]  
+Moneta 1: [Trafienie Awersem] zyskuje +3 Licznika [Ładunek]  
 Moneta 1: [Przy Trafieniu] nakłada 1 Licznika Równowagi na 1 losowego sojusznika
 
 *Od ulepszenia 3:* [Koniec Ataku] odzyskuje 20 SP dla 4 sojuszników z najniższym SP  
-Moneta 1: [Trafienie Awersem] Zyskuje +4 Licznika Ładowania  
+Moneta 1: [Trafienie Awersem] Zyskuje +4 Licznika Ładunku  
 Moneta 1: [Przy Trafieniu] nakłada 1 Licznika Równowagi na 1 losowego sojusznika  
 Moneta 1: [Koniec Ataku Awersem] nakłada 1 [Wzrost Mocy Przebicia] i 1 [Wzrost Obrażeń] na 4 sojuszników z najwyższym SP
 
 *Od ulepszenia 4:* [Koniec Ataku] odzyskuje 25 SP dla 4 sojuszników z najniższym SP  
-Moneta 1: [Przy Trafieniu] zyskuje +6 Licznika [Ładowanie]  
+Moneta 1: [Przy Trafieniu] zyskuje +6 Licznika [Ładunek]  
 Moneta 1: [Przy Trafieniu] nakłada 2 Licznika Równowagi na 1 losowego sojusznika  
 Moneta 1: [Koniec Ataku] nakłada 2 [Wzrost Mocy Przebicia] i 2 [Wzrost Obrażeń] na 4 sojuszników z najwyższym SP
 
@@ -397,26 +397,26 @@ Moneta 1: [Przy Trafieniu] Nakłada w następnej turze 2 [Echa Rezydencji]
 | ---------: | -------- | --- | ---------: | ---------: | -----: | -----------: | ---: |
 |          1 | Lenistwo | Hit |         12 |         +5 |      2 |           +1 |    3 |
 
-*Od ulepszenia 1:* [Przed Atakiem] zyskuje (najwyższy Rezonans + 5) Licznika [Wstrząs] (maks. 10)  
+*Od ulepszenia 1:* [Przed Atakiem] zyskuje (najwyższy Rezonans + 5) Licznika [Drżenie] (maks. 10)  
 [Koniec Ataku] jeżeli wśród celów ataku są jednostki Przełamane, z Niskim Moral lub w Panice, odzyskuje 10 SP  
-Moneta 1: [Przy Trafieniu] nakłada +5 Licznika [Wstrząs]  
-Moneta 2: [Przy Trafieniu] Wywołuje [Wybuch Wstrząsu]. Zmniejsza Licznik [Wstrząs] celu o 1
+Moneta 1: [Przy Trafieniu] nakłada +5 Licznika [Drżenie]  
+Moneta 2: [Przy Trafieniu] Wywołuje [Wybuch Drżenia]. Zmniejsza Licznik [Drżenie] celu o 1
 
 *Od ulepszenia 3:* jeżeli SP celu jest niższy niż 0, zadaje +1% obrażeń za każdy 1 punktu SP poniżej 0 (maks. 45%)  
-[Przed Atakiem] zyskuje (najwyższy Rezonans + 5) Licznika [Wstrząs] (maks. 10)  
+[Przed Atakiem] zyskuje (najwyższy Rezonans + 5) Licznika [Drżenie] (maks. 10)  
 [Koniec Ataku] jeżeli wśród celów ataku są jednostki Przełamane, z Niskim Moral lub w Panice, odzyskuje 10 SP  
-Moneta 1: [Przy Trafieniu] nakłada +5 Licznika [Wstrząs]  
+Moneta 1: [Przy Trafieniu] nakłada +5 Licznika [Drżenie]  
 Moneta 1: [Przy Trafieniu] jeżeli cel nie jest Przełamany, z Niskim Moral ani w Panice, nakłada 5 [Zatonięcie]  
-Moneta 1: [Przy Trafieniu] jeżeli cel nie jest Przełamany, z Niskim Moral ani w Panice, wyzwala [Wybuch Wstrząsu], po czym zmniejsza Licznik [Wstrząs] celu o 2  
-Moneta 2: [Przy Trafieniu] Wywołuje [Wybuch Wstrząsu]. Zmniejsza Licznik [Wstrząs] celu o 1
+Moneta 1: [Przy Trafieniu] jeżeli cel nie jest Przełamany, z Niskim Moral ani w Panice, wyzwala [Wybuch Drżenia], po czym zmniejsza Licznik [Drżenie] celu o 2  
+Moneta 2: [Przy Trafieniu] Wywołuje [Wybuch Drżenia]. Zmniejsza Licznik [Drżenie] celu o 1
 
 *Od ulepszenia 4:* jeżeli SP celu jest niższy niż 0, zadaje +1% obrażeń za każdy 1 punktu SP poniżej 0 (maks. 45%)  
-[Przed Atakiem] zyskuje (najwyższy Rezonans + 5) Licznika [Wstrząs] (maks. 10)  
+[Przed Atakiem] zyskuje (najwyższy Rezonans + 5) Licznika [Drżenie] (maks. 10)  
 [Koniec Ataku] jeżeli wśród celów ataku są jednostki Przełamane, z Niskim Moral lub w Panice, odzyskuje 10 SP  
-Moneta 1: [Przy Trafieniu] nakłada +5 Licznika [Wstrząs]  
+Moneta 1: [Przy Trafieniu] nakłada +5 Licznika [Drżenie]  
 Moneta 1: [Przy Trafieniu] jeżeli cel nie jest Przełamany, z Niskim Moral ani w Panice, nakłada 5 [Zatonięcie]  
-Moneta 1: [Przy Trafieniu] jeżeli cel nie jest Przełamany, z Niskim Moral ani w Panice, wyzwala [Wybuch Wstrząsu] 2 razy. po czym zmniejsza Licznik [Wstrząs] celu o 2  
-Moneta 2: [Przy Trafieniu] Wywołuje [Wybuch Wstrząsu]. Zmniejsza Licznik [Wstrząs] celu o 1
+Moneta 1: [Przy Trafieniu] jeżeli cel nie jest Przełamany, z Niskim Moral ani w Panice, wyzwala [Wybuch Drżenia] 2 razy. po czym zmniejsza Licznik [Drżenie] celu o 2  
+Moneta 2: [Przy Trafieniu] Wywołuje [Wybuch Drżenia]. Zmniejsza Licznik [Drżenie] celu o 1
 
 #### Erozja: Świąteczny Koszmar
 
@@ -426,36 +426,36 @@ Moneta 2: [Przy Trafieniu] Wywołuje [Wybuch Wstrząsu]. Zmniejsza Licznik [Wstr
 
 *Od ulepszenia 1:* [Bez Rozróżnienia]  
 Atakuje losowy cel  
-[Przed Atakiem] zyskuje (najwyższy Rezonans + 5) Licznika [Wstrząs] (maks. 10)  
+[Przed Atakiem] zyskuje (najwyższy Rezonans + 5) Licznika [Drżenie] (maks. 10)  
 [Przed Atakiem] odzyskuje 10 HP  
-Moneta 1: [Przy Trafieniu] nakłada +5 Licznika [Wstrząs]  
-Moneta 2: [Przy Trafieniu] Wywołuje [Wybuch Wstrząsu]. Zmniejsza Licznik [Wstrząs] celu o 1  
-Moneta 3: [Przy Trafieniu] Wywołuje [Wybuch Wstrząsu]. Zmniejsza Licznik [Wstrząs] celu o 1
+Moneta 1: [Przy Trafieniu] nakłada +5 Licznika [Drżenie]  
+Moneta 2: [Przy Trafieniu] Wywołuje [Wybuch Drżenia]. Zmniejsza Licznik [Drżenie] celu o 1  
+Moneta 3: [Przy Trafieniu] Wywołuje [Wybuch Drżenia]. Zmniejsza Licznik [Drżenie] celu o 1
 
 *Od ulepszenia 3:* [Bez Rozróżnienia]  
 Atakuje losowy cel  
 jeżeli główny cel ataku jest Przełamany, z Niskim Moral lub w Panice, Moc Bazowa +1  
-[Przed Atakiem] zyskuje (najwyższy Rezonans + 5) Licznika [Wstrząs] (maks. 10)  
+[Przed Atakiem] zyskuje (najwyższy Rezonans + 5) Licznika [Drżenie] (maks. 10)  
 [Przed Atakiem] odzyskuje 10 HP  
 [Koniec Ataku] odzyskuje 5 SP za każdego 1 wroga Przełamanego, z Niskim Moral lub w Panice  
-Moneta 1: [Przy Trafieniu] nakłada +5 Licznika [Wstrząs]  
+Moneta 1: [Przy Trafieniu] nakłada +5 Licznika [Drżenie]  
 Moneta 1: [Przy Trafieniu] jeżeli cel nie jest Przełamany, z Niskim Moral ani w Panice, nakłada 5 [Zatonięcie] i +2 Licznika [Zatonięcie]  
-Moneta 2: [Przy Trafieniu] Wywołuje [Wybuch Wstrząsu]. Zmniejsza Licznik [Wstrząs] celu o 1  
-Moneta 3: [Przy Trafieniu] jeżeli cel nie jest Przełamany, z Niskim Moral ani w Panice, wyzwala [Wybuch Wstrząsu], po czym zmniejsza Licznik [Wstrząs] celu o 1  
-Moneta 3: [Przy Trafieniu] Wywołuje [Wybuch Wstrząsu]. Zmniejsza Licznik [Wstrząs] celu o 1
+Moneta 2: [Przy Trafieniu] Wywołuje [Wybuch Drżenia]. Zmniejsza Licznik [Drżenie] celu o 1  
+Moneta 3: [Przy Trafieniu] jeżeli cel nie jest Przełamany, z Niskim Moral ani w Panice, wyzwala [Wybuch Drżenia], po czym zmniejsza Licznik [Drżenie] celu o 1  
+Moneta 3: [Przy Trafieniu] Wywołuje [Wybuch Drżenia]. Zmniejsza Licznik [Drżenie] celu o 1
 
 *Od ulepszenia 4:* [Bez Rozróżnienia]  
 Atakuje losowy cel  
 jeżeli główny cel ataku jest Przełamany, z Niskim Moral lub w Panice, Moc Bazowa +2  
-[Przed Atakiem] zyskuje (najwyższy Rezonans + 5) Licznika [Wstrząs] (maks. 10)  
+[Przed Atakiem] zyskuje (najwyższy Rezonans + 5) Licznika [Drżenie] (maks. 10)  
 [Przed Atakiem] odzyskuje 10 HP  
 [Koniec Ataku] odzyskuje 5 SP za każdego 1 wroga Przełamanego, z Niskim Moral lub w Panice  
-Moneta 1: [Przy Trafieniu] nakłada +5 Licznika [Wstrząs]  
+Moneta 1: [Przy Trafieniu] nakłada +5 Licznika [Drżenie]  
 Moneta 1: [Przy Trafieniu] jeżeli cel nie jest Przełamany, z Niskim Moral ani w Panice, nakłada 5 [Zatonięcie] i +2 Licznika [Zatonięcie]  
-Moneta 2: [Przy Trafieniu] jeżeli cel nie jest Przełamany, z Niskim Moral ani w Panice, wyzwala [Wybuch Wstrząsu], po czym zmniejsza Licznik [Wstrząs] celu o 1  
-Moneta 2: [Przy Trafieniu] Wywołuje [Wybuch Wstrząsu]. Zmniejsza Licznik [Wstrząs] celu o 1  
-Moneta 3: [Przy Trafieniu] jeżeli cel nie jest Przełamany, z Niskim Moral ani w Panice, wyzwala [Wybuch Wstrząsu], po czym zmniejsza Licznik [Wstrząs] celu o 1  
-Moneta 3: [Przy Trafieniu] Wywołuje [Wybuch Wstrząsu]. Zmniejsza Licznik [Wstrząs] celu o 1
+Moneta 2: [Przy Trafieniu] jeżeli cel nie jest Przełamany, z Niskim Moral ani w Panice, wyzwala [Wybuch Drżenia], po czym zmniejsza Licznik [Drżenie] celu o 1  
+Moneta 2: [Przy Trafieniu] Wywołuje [Wybuch Drżenia]. Zmniejsza Licznik [Drżenie] celu o 1  
+Moneta 3: [Przy Trafieniu] jeżeli cel nie jest Przełamany, z Niskim Moral ani w Panice, wyzwala [Wybuch Drżenia], po czym zmniejsza Licznik [Drżenie] celu o 1  
+Moneta 3: [Przy Trafieniu] Wywołuje [Wybuch Drżenia]. Zmniejsza Licznik [Drżenie] celu o 1
 
 ### Śmiertelna Stonoga
 
@@ -469,17 +469,17 @@ Moneta 3: [Przy Trafieniu] Wywołuje [Wybuch Wstrząsu]. Zmniejsza Licznik [Wstr
 
 *Od ulepszenia 1:* [Koniec Ataku] nakłada [Trucizna Skolopendry] równe sumie LICZBY RODZAJÓW negatywnych efektów tej jednostki i głównego celu (maks. 5)  
 Moneta 1: [Przy Trafieniu] Nakłada 1 [Zatonięcie]  
-Moneta 2: [Przy Trafieniu] Nakłada 1 [Rozdarcie]  
+Moneta 2: [Przy Trafieniu] Nakłada 1 [Rozerwanie]  
 Moneta 2: [Przy Trafieniu] przy Rezonansie Obżarstwa lub Przygnębienia 4+ nakłada [Trucizna Skolopendry] równe wartości tego Rezonansu (maks. 4)
 
 *Od ulepszenia 3:* [Koniec Ataku] nakłada [Trucizna Skolopendry] równe sumie LICZBY RODZAJÓW negatywnych efektów tej jednostki i głównego celu (maks. 8)  
 Moneta 1: [Przy Trafieniu] Nakłada 1 [Zatonięcie]  
-Moneta 2: [Przy Trafieniu] Nakłada 1 [Rozdarcie]  
+Moneta 2: [Przy Trafieniu] Nakłada 1 [Rozerwanie]  
 Moneta 2: [Przy Trafieniu] przy Rezonansie Obżarstwa lub Przygnębienia 4+ nakłada [Trucizna Skolopendry] równe wartości tego Rezonansu (maks. 4)
 
 *Od ulepszenia 4:* [Koniec Ataku] nakłada [Trucizna Skolopendry] równe sumie LICZBY RODZAJÓW negatywnych efektów tej jednostki i głównego celu (maks. 10)  
 Moneta 1: [Przy Trafieniu] Nakłada 2 [Zatonięcie]  
-Moneta 2: [Przy Trafieniu] Nakłada 2 [Rozdarcie]  
+Moneta 2: [Przy Trafieniu] Nakłada 2 [Rozerwanie]  
 Moneta 2: [Przy Trafieniu] przy Rezonansie Obżarstwa lub Przygnębienia 4+ nakłada [Trucizna Skolopendry] równe wartości tego Rezonansu (maks. 5)
 
 #### Erozja: Śmiertelna Stonoga
@@ -492,21 +492,21 @@ Moneta 2: [Przy Trafieniu] przy Rezonansie Obżarstwa lub Przygnębienia 4+ nak�
 Atakuje losowy cel  
 [Koniec Ataku] nakłada [Trucizna Skolopendry] równe sumie LICZBY RODZAJÓW negatywnych efektów tej jednostki i głównego celu (maks. 8)  
 Moneta 1: [Przy Trafieniu] Nakłada 2 [Zatonięcie]  
-Moneta 2: [Przy Trafieniu] Nakłada 2 [Rozdarcie]  
+Moneta 2: [Przy Trafieniu] Nakłada 2 [Rozerwanie]  
 Moneta 2: [Przy Trafieniu] przy Rezonansie Obżarstwa lub Przygnębienia 4+ nakłada [Trucizna Skolopendry] równe wartości tego Rezonansu (maks. 4)
 
 *Od ulepszenia 3:* [Bez Rozróżnienia]  
 Atakuje losowy cel  
 [Koniec Ataku] nakłada [Trucizna Skolopendry] równe sumie LICZBY RODZAJÓW negatywnych efektów tej jednostki i głównego celu (maks. 10)  
 Moneta 1: [Przy Trafieniu] Nakłada 2 [Zatonięcie]  
-Moneta 2: [Przy Trafieniu] Nakłada 2 [Rozdarcie]  
+Moneta 2: [Przy Trafieniu] Nakłada 2 [Rozerwanie]  
 Moneta 2: [Przy Trafieniu] przy Rezonansie Obżarstwa lub Przygnębienia 4+ nakłada [Trucizna Skolopendry] równe wartości tego Rezonansu (maks. 4)
 
 *Od ulepszenia 4:* [Bez Rozróżnienia]  
 Atakuje losowy cel  
 [Koniec Ataku] nakłada [Trucizna Skolopendry] równe sumie LICZBY RODZAJÓW negatywnych efektów tej jednostki i głównego celu (maks. 10)  
 Moneta 1: [Przy Trafieniu] Nakłada 2 [Zatonięcie]  
-Moneta 2: [Przy Trafieniu] Nakłada 2 [Rozdarcie]  
+Moneta 2: [Przy Trafieniu] Nakłada 2 [Rozerwanie]  
 Moneta 2: [Przy Trafieniu] przy Rezonansie Obżarstwa lub Przygnębienia 4+ nakłada [Trucizna Skolopendry] równe wartości tego Rezonansu (maks. 5)
 
 ### Elegia Fal
@@ -526,13 +526,13 @@ Moneta 2: [Przy Trafieniu] przy Rezonansie Obżarstwa lub Przygnębienia 4+ nak�
 [Koniec Ataku] jeżeli zginął co najmniej 1 cel ataku, zadaje (Siła [Zatonięcie] każdego celu / 2) obrażeń od Przygnębienia 2 losowym wrogom (maks. 15; priorytet celom ataku z najwyższą Siłą [Zatonięcie])  
 Moneta 1: [Moneta Niezniszczalna]  
 Moneta 1: [Przy Trafieniu] Nakłada 1 [Zatonięcie]  
-Moneta 1: [Przy Trafieniu] Nakłada 1 [Wstrząs]  
+Moneta 1: [Przy Trafieniu] Nakłada 1 [Drżenie]  
 Moneta 2: [Moneta Niezniszczalna]  
 Moneta 2: [Trafienie bez Pęknięcia] nakłada 1 [Spętanie] następnej tury  
 Moneta 3: [Moneta Niezniszczalna]  
 Moneta 3: [Przy Trafieniu] jeżeli wśród celów ataku są jednostki Przełamane, ze Zniszczoną Częścią lub pokonane, nakłada 2 [Zatonięcie] na 1 losowego wroga, który nie jest celem ataku (1 raz na turę; w walkach skupionych każda Część liczy się jako 1 cel)  
 Moneta 3: - jeżeli celów ataku jest tylko 1, zamiast tego dotyczy 3 celów  
-Moneta 3: [Przy Trafieniu] Wywołuje [Wybuch Wstrząsu]. Zmniejsza Licznik [Wstrząs] celu o 1
+Moneta 3: [Przy Trafieniu] Wywołuje [Wybuch Drżenia]. Zmniejsza Licznik [Drżenie] celu o 1
 
 *Od ulepszenia 3:* jeżeli liczba celów ataku wynosi 1, Moc Monety +2, +100% obrażeń (w walkach skupionych ocenia się względem Rdzenia)  
 [Przy Użyciu] jeżeli główny cel ma [Zatonięcie] 4+, Moc Walce +1  
@@ -541,13 +541,13 @@ Moneta 3: [Przy Trafieniu] Wywołuje [Wybuch Wstrząsu]. Zmniejsza Licznik [Wstr
 [Koniec Ataku] jeżeli zginął co najmniej 1 cel ataku, zadaje (Siła [Zatonięcie] każdego celu / 2) obrażeń od Przygnębienia 2 losowym wrogom (maks. 15; priorytet celom ataku z najwyższą Siłą [Zatonięcie])  
 Moneta 1: [Moneta Niezniszczalna]  
 Moneta 1: [Przy Trafieniu] Nakłada 2 [Zatonięcie]  
-Moneta 1: [Przy Trafieniu] Nakłada 2 [Wstrząs]  
+Moneta 1: [Przy Trafieniu] Nakłada 2 [Drżenie]  
 Moneta 2: [Moneta Niezniszczalna]  
 Moneta 2: [Trafienie bez Pęknięcia] nakłada 1 [Spętanie] następnej tury  
 Moneta 3: [Moneta Niezniszczalna]  
 Moneta 3: [Przy Trafieniu] jeżeli wśród celów ataku są jednostki Przełamane, ze Zniszczoną Częścią lub pokonane, nakłada 2 [Zatonięcie] na 1 losowego wroga, który nie jest celem ataku (1 raz na turę; w walkach skupionych każda Część liczy się jako 1 cel)  
 Moneta 3: - jeżeli celów ataku jest tylko 1, zamiast tego dotyczy 3 celów  
-Moneta 3: [Przy Trafieniu] Wywołuje [Wybuch Wstrząsu]. Zmniejsza Licznik [Wstrząs] celu o 1
+Moneta 3: [Przy Trafieniu] Wywołuje [Wybuch Drżenia]. Zmniejsza Licznik [Drżenie] celu o 1
 
 *Od ulepszenia 4:* jeżeli liczba celów ataku wynosi 1, Moc Monety +2, +100% obrażeń (w walkach skupionych ocenia się względem Rdzenia)  
 [Przy Użyciu] Moc Walce +1 za każde 4 [Zatonięcie] głównego celu (maks. 2)  
@@ -556,13 +556,13 @@ Moneta 3: [Przy Trafieniu] Wywołuje [Wybuch Wstrząsu]. Zmniejsza Licznik [Wstr
 [Koniec Ataku] jeżeli zginął co najmniej 1 cel ataku, zadaje (Siła [Zatonięcie] każdego celu / 2) obrażeń od Przygnębienia 2 losowym wrogom (maks. 15; priorytet celom ataku z najwyższą Siłą [Zatonięcie])  
 Moneta 1: [Moneta Niezniszczalna]  
 Moneta 1: [Przy Trafieniu] Nakłada 3 [Zatonięcie]  
-Moneta 1: [Przy Trafieniu] Nakłada 3 [Wstrząs]  
+Moneta 1: [Przy Trafieniu] Nakłada 3 [Drżenie]  
 Moneta 2: [Moneta Niezniszczalna]  
 Moneta 2: [Trafienie bez Pęknięcia] nakłada 2 [Spętanie] następnej tury  
 Moneta 3: [Moneta Niezniszczalna]  
 Moneta 3: [Przy Trafieniu] jeżeli wśród celów ataku są jednostki Przełamane, ze Zniszczoną Częścią lub pokonane, nakłada 2 [Zatonięcie] na 1 losowego wroga, który nie jest celem ataku (1 raz na turę; w walkach skupionych każda Część liczy się jako 1 cel)  
 Moneta 3: - jeżeli celów ataku jest tylko 1, zamiast tego dotyczy 3 celów  
-Moneta 3: [Przy Trafieniu] Wywołuje [Wybuch Wstrząsu]. Zmniejsza Licznik [Wstrząs] celu o 1
+Moneta 3: [Przy Trafieniu] Wywołuje [Wybuch Drżenia]. Zmniejsza Licznik [Drżenie] celu o 1
 
 #### Erozja: Elegia Fal
 
@@ -579,9 +579,9 @@ Atakuje losowy cel
 [Koniec Ataku] następnej tury nakłada 1 [Wzrost Obrażeń Uderzenia] na (liczba najwyższego Rezonansu) losowych sojuszników (wliczając tę jednostkę, maks. 4 sojuszników, 1 raz na turę)  
 Moneta 1: [Przy Trafieniu] Nakłada 1 [Zatonięcie]  
 Moneta 2: [Przy Trafieniu] Nakłada 1 [Zatonięcie]  
-Moneta 3: [Przy Trafieniu] Nakłada 1 [Wstrząs]  
-Moneta 4: [Przy Trafieniu] Nakłada 1 [Wstrząs]  
-Moneta 4: [Przy Trafieniu] Wywołuje [Wybuch Wstrząsu]. Zmniejsza Licznik [Wstrząs] celu o 1
+Moneta 3: [Przy Trafieniu] Nakłada 1 [Drżenie]  
+Moneta 4: [Przy Trafieniu] Nakłada 1 [Drżenie]  
+Moneta 4: [Przy Trafieniu] Wywołuje [Wybuch Drżenia]. Zmniejsza Licznik [Drżenie] celu o 1
 
 *Od ulepszenia 3:* [Bez Rozróżnienia]  
 Atakuje losowy cel  
@@ -593,10 +593,10 @@ Atakuje losowy cel
 - jeżeli ten Rezonans był Rezonansem Przygnębienia lub Rezonansem Absolutnym, dodatkowo nakłada 1 [Wzrost Obrażeń Przygnębienia]  
 Moneta 1: [Przy Trafieniu] Nakłada 1 [Zatonięcie]  
 Moneta 2: [Przy Trafieniu] Nakłada 1 [Zatonięcie]  
-Moneta 3: [Przy Trafieniu] Nakłada 1 [Wstrząs]  
-Moneta 4: [Przy Trafieniu] Nakłada 1 [Wstrząs]  
+Moneta 3: [Przy Trafieniu] Nakłada 1 [Drżenie]  
+Moneta 4: [Przy Trafieniu] Nakłada 1 [Drżenie]  
 Moneta 4: [Przy Trafieniu] jeżeli wśród celów ataku są jednostki Przełamane, ze Zniszczoną Częścią lub pokonane, następnej tury nakłada 1 [Wrażliwość na Przygnębienie] na 1 losowego wroga, który nie jest celem ataku (1 raz na turę; w walkach skupionych każda Część liczy się jako 1 cel)  
-Moneta 4: [Przy Trafieniu] Wywołuje [Wybuch Wstrząsu]. Zmniejsza Licznik [Wstrząs] celu o 1
+Moneta 4: [Przy Trafieniu] Wywołuje [Wybuch Drżenia]. Zmniejsza Licznik [Drżenie] celu o 1
 
 *Od ulepszenia 4:* [Bez Rozróżnienia]  
 Atakuje losowy cel  
@@ -608,10 +608,10 @@ Atakuje losowy cel
 - jeżeli ten Rezonans był Rezonansem Przygnębienia lub Rezonansem Absolutnym, dodatkowo nakłada 1 [Wzrost Obrażeń Przygnębienia]  
 Moneta 1: [Przy Trafieniu] Nakłada 1 [Zatonięcie]  
 Moneta 2: [Przy Trafieniu] Nakłada 2 [Zatonięcie]  
-Moneta 3: [Przy Trafieniu] Nakłada 1 [Wstrząs]  
-Moneta 4: [Przy Trafieniu] Nakłada 2 [Wstrząs]  
+Moneta 3: [Przy Trafieniu] Nakłada 1 [Drżenie]  
+Moneta 4: [Przy Trafieniu] Nakłada 2 [Drżenie]  
 Moneta 4: [Przy Trafieniu] jeżeli wśród celów ataku są jednostki Przełamane, ze Zniszczoną Częścią lub pokonane, następnej tury nakłada 1 [Wrażliwość na Przygnębienie] na 1 losowego wroga, który nie jest celem ataku (1 raz na turę; w walkach skupionych każda Część liczy się jako 1 cel)  
-Moneta 4: [Przy Trafieniu] Wywołuje [Wybuch Wstrząsu]. Zmniejsza Licznik [Wstrząs] celu o 1
+Moneta 4: [Przy Trafieniu] Wywołuje [Wybuch Drżenia]. Zmniejsza Licznik [Drżenie] celu o 1
 
 ## Kwestie E.G.O
 

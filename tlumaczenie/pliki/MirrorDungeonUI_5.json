@@ -283,13 +283,13 @@
       "origin": "ai"
     },
     "dataList[id=mirror_dungeon_get_ego_gift_with_enemy_buff_less_count].content": {
-      "pl": "Pozostały niewykorzystane wybory Darów E.G.O.\n\nKontynuować bez wyboru Daru E.G.O?\n\n(※ Pominięcie wyboru nałoży losowe Próby w liczbie równej pozostałym wyborom.)",
+      "pl": "Pozostały niewykorzystane wybory E.G.O Gift.\n\nKontynuować bez wyboru E.G.O Gift?\n\n(※ Pominięcie wyboru nałoży losowe Próby w liczbie równej pozostałym wyborom.)",
       "kr_sha256": "692e5d74583eb49c47d2300237c56c8606fe860cb693392f4ed275a80f487668",
       "en_sha256": "910f21c6f04c0f70bf5c4c151e5f1a5385901872a346085dfcc8c8684dade865",
       "origin": "ai"
     },
     "dataList[id=mirror_dungeon_give_up_ego_gift_ask_with_random_category].content": {
-      "pl": "Kontynuować bez wyboru Daru E.G.O?\n\nW takim przypadku słowo kluczowe początkowego Daru E.G.O\nzostanie wybrane losowo.",
+      "pl": "Kontynuować bez wyboru E.G.O Gift?\n\nW takim przypadku słowo kluczowe początkowego E.G.O Gift\nzostanie wybrane losowo.",
       "kr_sha256": "d222ce04467d907eabb339ce9d374fc414b2601c03b7f1eb8b0c586563eba08d",
       "en_sha256": "e45966dbadab677b5998e8345997c672d10f4d9a543be7f368255d98dc70ca7d",
       "origin": "ai"
@@ -505,7 +505,7 @@
       "origin": "ai"
     },
     "dataList[id=mirrordungeon_egogift_combine_guide_result_label].content": {
-      "pl": "Podczas Syntezy ranga powstającego Daru E.G.O zależy od sumy punktów składników:",
+      "pl": "Podczas Syntezy ranga powstającego E.G.O Gift zależy od sumy punktów składników:",
       "kr_sha256": "f12a18defc3ebafa178474ca9547ad0b65fadf25536136332defa44a4b2ca2b7",
       "en_sha256": "40671d8290a80ac66f6ab1c8d363787ee2d84fe64fc19c95d7cb36a368347a05",
       "origin": "ai"
@@ -601,7 +601,7 @@
       "origin": "ai"
     },
     "dataList[id=mirrordungeon_egogift_combine_guide_score_desc].content": {
-      "pl": "W zależności od rangi Daru E.G.O jego wartość punktowa jako składnika Syntezy wynosi:",
+      "pl": "W zależności od rangi E.G.O Gift jego wartość punktowa jako składnika Syntezy wynosi:",
       "kr_sha256": "119599a4103f1214269f71294b7908db2664e0169afac446d2c29eab5cdd8fbd",
       "en_sha256": "7cf1cfd0651d974483671108391ff1a32a28d5766f56597f681b5b6f62f8d1bd",
       "origin": "ai"
@@ -673,31 +673,31 @@
       "origin": "ai"
     },
     "dataList[id=mirrordungeon_egogift_combine_guide_score_tier_header].content": {
-      "pl": "Ranga Daru E.G.O",
+      "pl": "Ranga E.G.O Gift",
       "kr_sha256": "e3433384f11ef00026f8cc70329481b09e15970b589ed0210bc9601a8decdd96",
       "en_sha256": "fd1e4d86771f53bfe542bcee03760452f27860004a872b3faccb5d5cae44d698",
       "origin": "ai"
     },
     "dataList[id=mirrordungeon_egogift_combine_guide_season_5_etc_1].content": {
-      "pl": "※ Aktualnie posiadane Dary E.G.O są wykluczone z puli wyników Syntezy.",
+      "pl": "※ Aktualnie posiadane E.G.O Gift są wykluczone z puli wyników Syntezy.",
       "kr_sha256": "fc5c85734ebd8d030900d14949b038591935ca9f214328cf7f03dbb668d7a119",
       "en_sha256": "50ee7b2dae2aa3b1ace46bc2f938a330baab1db6eacfda40a6c12a54c0025e21",
       "origin": "ai"
     },
     "dataList[id=mirrordungeon_egogift_combine_guide_season_5_etc_2].content": {
-      "pl": "※ Dary E.G.O użyte jako składniki danej Syntezy nie mogą pojawić się jako jej bezpośredni wynik (mogą jednak pojawić się ponownie w kolejnych Syntezach).",
+      "pl": "※ E.G.O Gift użyte jako składniki danej Syntezy nie mogą pojawić się jako jej bezpośredni wynik (mogą jednak pojawić się ponownie w kolejnych Syntezach).",
       "kr_sha256": "2ef1e1660fad6489c6a704cfa19d68b5dced4a45fd2bfe214ab1b719229ea56c",
       "en_sha256": "73b5f2c5bdd94bd4e719193386bcf1e2bd4b46d2e453cd5397f24926174e2f06",
       "origin": "ai"
     },
     "dataList[id=mirrordungeon_egogift_combine_guide_season_5_etc_3].content": {
-      "pl": "※ Jeśli nie można już zdobyć kolejnych Darów E.G.O danej rangi i słowa kluczowego, otrzymasz Dar E.G.O tej samej rangi z innym słowem kluczowym.",
+      "pl": "※ Jeśli nie można już zdobyć kolejnych E.G.O Gift danej rangi i słowa kluczowego, otrzymasz E.G.O Gift tej samej rangi z innym słowem kluczowym.",
       "kr_sha256": "b20b330eca562cd017e1c745f778945d861a9d1c00100964413b696d1a21992a",
       "en_sha256": "aeec8e255a28990ff0d4af9e9b82341ba93c1f64282bbe74692392a067f30610",
       "origin": "ai"
     },
     "dataList[id=mirrordungeon_egogift_combine_guide_season_5_etc_4].content": {
-      "pl": "※ Jeśli nie można już zdobyć żadnych zwykłych Darów E.G.O danej rangi, otrzymasz Dar E.G.O do Syntezy/Sprzedaży tej samej rangi.",
+      "pl": "※ Jeśli nie można już zdobyć żadnych zwykłych E.G.O Gift danej rangi, otrzymasz E.G.O Gift do Syntezy/Sprzedaży tej samej rangi.",
       "kr_sha256": "0cabc4276244c154a57c5692eb6f3deb0bc8fe54ce5c5e673ffd4657df78f51e",
       "en_sha256": "3499357fa9a5294e4b80c1dd58373e99cddffa62733450469924870f312b7304",
       "origin": "ai"

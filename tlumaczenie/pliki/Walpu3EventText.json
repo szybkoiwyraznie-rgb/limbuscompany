@@ -121,19 +121,19 @@
       "origin": "ai"
     },
     "dataList[id=missionConditionTitle_10018].content": {
-      "pl": "Nałóż na jedną Anomalie określoną Siłę jednego z efektów: Podpalenie, Krwawienie, Rozdarcie albo Zatonięcie",
+      "pl": "Nałóż na jedną Anomalie określoną Siłę jednego z efektów: Oparzenie, Krwawienie, Rozerwanie albo Zatonięcie",
       "kr_sha256": "e37d5ed3b3cd6049f602399dd29fefb638e78c8e3d37feaea18ddca9ee17f63d",
       "en_sha256": "3ea1ad36f35258c43cabebe3ee2b2278cd7d659d5f781fffd088466835d529a1",
       "origin": "ai"
     },
     "dataList[id=missionConditionTitle_10019].content": {
-      "pl": "Pokonaj Anomalie obrażeniami Podpalenia, Krwawienia, Rozdarcia albo Zatonięcia w jednej walce",
+      "pl": "Pokonaj Anomalie obrażeniami Oparzenia, Krwawienia, Rozerwania albo Zatonięcia w jednej walce",
       "kr_sha256": "839860bc87b306300fce64b838b4d8554c96b83e9102aafd9e34274868a8cc57",
       "en_sha256": "530eafb3808b9220c906fdd850dc800c8237d32ec942af7d914386e7728eb951",
       "origin": "ai"
     },
     "dataList[id=missionConditionTitle_10020].content": {
-      "pl": "Pokonaj Wróżkową Królową obrażeniami Podpalenia, Krwawienia, Rozdarcia albo Zatonięcia w jednej walce",
+      "pl": "Pokonaj Wróżkową Królową obrażeniami Oparzenia, Krwawienia, Rozerwania albo Zatonięcia w jednej walce",
       "kr_sha256": "c1432d2b5963dc6498e24fa7f2ea51c42ac624de1b5e48db5166e68c292a7669",
       "en_sha256": "bb93f528cc3ad60cfe3eb3fee5452493a0a3e145eb6578113609496ab2e75ff1",
       "origin": "ai"
@@ -193,19 +193,19 @@
       "origin": "ai"
     },
     "dataList[id=missionConditionTitle_20018].content": {
-      "pl": "Nałóż na jedną Anomalie określoną Siłę jednego z efektów: Podpalenie, Krwawienie, Rozdarcie albo Zatonięcie",
+      "pl": "Nałóż na jedną Anomalie określoną Siłę jednego z efektów: Oparzenie, Krwawienie, Rozerwanie albo Zatonięcie",
       "kr_sha256": "e37d5ed3b3cd6049f602399dd29fefb638e78c8e3d37feaea18ddca9ee17f63d",
       "en_sha256": "3ea1ad36f35258c43cabebe3ee2b2278cd7d659d5f781fffd088466835d529a1",
       "origin": "ai"
     },
     "dataList[id=missionConditionTitle_20019].content": {
-      "pl": "Pokonaj Anomalie obrażeniami Podpalenia, Krwawienia, Rozdarcia albo Zatonięcia w jednej walce",
+      "pl": "Pokonaj Anomalie obrażeniami Oparzenia, Krwawienia, Rozerwania albo Zatonięcia w jednej walce",
       "kr_sha256": "839860bc87b306300fce64b838b4d8554c96b83e9102aafd9e34274868a8cc57",
       "en_sha256": "530eafb3808b9220c906fdd850dc800c8237d32ec942af7d914386e7728eb951",
       "origin": "ai"
     },
     "dataList[id=missionConditionTitle_20020].content": {
-      "pl": "Pokonaj Wróżkową Królową obrażeniami Podpalenia, Krwawienia, Rozdarcia albo Zatonięcia w jednej walce",
+      "pl": "Pokonaj Wróżkową Królową obrażeniami Oparzenia, Krwawienia, Rozerwania albo Zatonięcia w jednej walce",
       "kr_sha256": "c1432d2b5963dc6498e24fa7f2ea51c42ac624de1b5e48db5166e68c292a7669",
       "en_sha256": "bb93f528cc3ad60cfe3eb3fee5452493a0a3e145eb6578113609496ab2e75ff1",
       "origin": "ai"

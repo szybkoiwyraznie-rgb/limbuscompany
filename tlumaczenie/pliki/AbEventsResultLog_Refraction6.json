@@ -25,7 +25,7 @@
       "origin": "ai"
     },
     "dataList[id=955101_2_2].content": {
-      "pl": "- Zyskuje 1 ładunek losowego efektu, wybranego spośród Wzrostu Obrażeń Cięcia, Wzrostu Obrażeń Kłucia i Wzrostu Obrażeń Uderzenia. Przy użyciu Umiejętności E.G.O danego typu ataku zadaje obrażenia +50%",
+      "pl": "- Zyskuje 1 ładunek losowego efektu, wybranego spośród Wzrostu Obrażeń Cięcia, Wzrostu Obrażeń Przebicia i Wzrostu Obrażeń Uderzenia. Przy użyciu Umiejętności E.G.O danego typu ataku zadaje obrażenia +50%",
       "kr_sha256": "c761b8ff1d893f57b01076d322ad73cd68b41616c219156d88c5cbc66c3353e2",
       "en_sha256": "07c9fc29117a50e58cc75da9588c3d4a4bb78788e702d4e99c4d93d5f54693ad",
       "origin": "ai"
@@ -67,7 +67,7 @@
       "origin": "ai"
     },
     "dataList[id=956401_1].content": {
-      "pl": "W Spotkaniu z Motylem Splątanych Żywotów::Motyl w Sekcji 5 wyłączony zostaje pierwszy efekt Pasywu „Przeszłość”:\n„Gdy Motyl Splątanych Żywotów zostaje trafiony przez Grzesznika, nakłada na niego Podpalenie i Licznik Podpalenia”",
+      "pl": "W Spotkaniu z Motylem Splątanych Żywotów::Motyl w Sekcji 5 wyłączony zostaje pierwszy efekt Pasywu „Przeszłość”:\n„Gdy Motyl Splątanych Żywotów zostaje trafiony przez Grzesznika, nakłada na niego Oparzenie i Licznik Oparzenia”",
       "kr_sha256": "d57cde3e53f8921c1933bb58b00a72945ae0cd50668f94c76447d06e9b9190bf",
       "en_sha256": "469c3c8881dd35e7246d10cc3fc7e116956c29cbc1a46a733ec7289af4f96705",
       "origin": "ai"
@@ -79,7 +79,7 @@
       "origin": "ai"
     },
     "dataList[id=956401_3].content": {
-      "pl": "W Spotkaniu z Motylem Splątanych Żywotów::Motyl w Sekcji 5 wyłączony zostaje trzeci efekt Pasywu „Przeszłość”:\n„Motyl Splątanych Żywotów nakłada Spadek Wydajności Leczenia PŻ i Kruchość Gniewu na Grzeszników z dostatecznym Podpaleniem”",
+      "pl": "W Spotkaniu z Motylem Splątanych Żywotów::Motyl w Sekcji 5 wyłączony zostaje trzeci efekt Pasywu „Przeszłość”:\n„Motyl Splątanych Żywotów nakłada Spadek Wydajności Leczenia PŻ i Kruchość Gniewu na Grzeszników z dostatecznym Oparzeniem”",
       "kr_sha256": "1ce539a218df994ce84dec54ffd8ca5230866ac8960e5079a42c177a3f9ecae0",
       "en_sha256": "16f2721084e8a18133010dad9237e586a6e6d8e88a56c8a3c0f7cbb35fc9a5a0",
       "origin": "ai"

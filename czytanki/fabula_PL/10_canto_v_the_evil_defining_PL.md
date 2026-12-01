@@ -2404,7 +2404,7 @@ The harpoon was still in his hand, and if he wished to strike us with it... we c
 **???:** I'm looking for the fish that consumed this structure.
 **???:** Are you two also here to fish?
 
-### Etap 5-34 · Starzec Indygo
+### Etap 5-34 · Indygowy Starzec
 
 *Miejsce: Autobus-Łódź Mephistopheles*
 
@@ -2533,7 +2533,7 @@ A body that was torn asunder. Shattered bones, strips of muscle tissue, flesh...
 
 *Miejsce: Szalupa Mephistophelesa*
 
-> Zgodnie z ustaleniami ze Starcem Indygo wiosłowaliśmy w stronę szarego Jeziora. Ponad mętną taflą majaczyły białawe kształty przypominające rafy, między którymi musieliśmy ostrożnie lawirować.
+> Zgodnie z ustaleniami ze Indygowym Starcem wiosłowaliśmy w stronę szarego Jeziora. Ponad mętną taflą majaczyły białawe kształty przypominające rafy, między którymi musieliśmy ostrożnie lawirować.
 
 *— Przed walką —*
 

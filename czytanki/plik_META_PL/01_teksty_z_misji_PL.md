@@ -710,11 +710,11 @@ Pasywki Tożsamości niewystawionych do walki działają jako pasywki wsparcia.
 
 Poszczególne części Anomalii różnią się odpornościami oraz używanymi umiejętnościami.
 
-Podczas starć skupionych mogą pojawić się wydarzenia wymagające wyboru — w zależności od wyniku można uzyskać rozmaite efekty lub Dary E.G.O.
+Podczas starć skupionych mogą pojawić się wydarzenia wymagające wyboru — w zależności od wyniku można uzyskać rozmaite efekty lub E.G.O Gift.
 
 Test w wydarzeniu może zakończyć się powodzeniem nawet bez wymaganego Grzechu.
 
-Podczas eksploracji lochu Dary E.G.O można zdobywać zarówno z wydarzeń, jak i z walk.
+Podczas eksploracji lochu E.G.O Gift można zdobywać zarówno z wydarzeń, jak i z walk.
 
 W zależności od tego, czy wypadnie awers, czy rewers, Moc monety wzrasta lub maleje.
 

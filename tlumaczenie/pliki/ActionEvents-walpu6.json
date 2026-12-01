@@ -19,7 +19,7 @@
       "origin": "ai"
     },
     "dataList[id=971060].options[#0].messageDesc": {
-      "pl": "Test z Przewagą Smutku, Dumy i Zazdrości — podarunek E.G.O Tonienia.",
+      "pl": "Test z ułatwieniem (Przygnębienie · Pycha · Zazdrość): otrzymujesz E.G.O Gift (Zatonięcie)",
       "kr_sha256": "4c9563618dfc6cd8de43edc5debaf86dd166deff843b612ace3b4b666479bfc4",
       "en_sha256": "af9581629876ce5221c1b3becbb7666aa613187bdbd2c21c45075e784e7da705",
       "origin": "ai"
@@ -31,7 +31,7 @@
       "origin": "ai"
     },
     "dataList[id=971060].options[#1].messageDesc": {
-      "pl": "Test z Przewagą Smutku, Dumy i Zazdrości — podarunek E.G.O.",
+      "pl": "Test z ułatwieniem (Przygnębienie · Pycha · Zazdrość): otrzymujesz E.G.O Gift",
       "kr_sha256": "59c034a33c76747d8c5e47a850e6278756eaf444ae26bd1a2d526f7a3e86f344",
       "en_sha256": "a64414f190bdfa6b5dc9e2317f4fccafe6766674ef1d4849462949481ca7f464",
       "origin": "ai"
@@ -55,7 +55,7 @@
       "origin": "ai"
     },
     "dataList[id=971061].options[#0].messageDesc": {
-      "pl": "Test z Przewagą Gniewu, Dumy i Zazdrości — podarunek E.G.O Charge.",
+      "pl": "Test z ułatwieniem (Gniew · Pycha · Zazdrość): otrzymujesz E.G.O Gift (Ładunek)",
       "kr_sha256": "64a46090dd8162d1c388f519bd8875ef81016605d32fe8af10ae3873909fb1fb",
       "en_sha256": "b6630728def9034937eed1c2976265b9e7f0fb076da6c1e03488d269300f70ea",
       "origin": "ai"
@@ -67,7 +67,7 @@
       "origin": "ai"
     },
     "dataList[id=971061].options[#1].messageDesc": {
-      "pl": "Wybierz, by zdobyć podarunek E.G.O Charge",
+      "pl": "Po wyborze otrzymujesz E.G.O Gift (Ładunek)",
       "kr_sha256": "8b474a998ab9b0cad442f2437d9bf10e9f84c3b00295b27741357f36f6056099",
       "en_sha256": "79df51c7b108500eccca1247f833600e179c845fe2c2ceed2a8d0853719b5f72",
       "origin": "ai"

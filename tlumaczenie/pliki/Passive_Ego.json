@@ -12,7 +12,7 @@
       "en_sha256": "6c61fe498281f4216fd03973936e6f88b0142654174538f4eb41987dfc4c965a"
     },
     "dataList[id=2010211].desc": {
-      "pl": "Po wygranym Starciu nakłada na cel (Rezonans Absolutny Gniewu/2) Podpalenia (1 raz na Umiejętność)",
+      "pl": "Po wygranym Starciu nakłada na cel (Rezonans Absolutny Gniewu/2) Oparzenia (1 raz na Umiejętność)",
       "kr_sha256": "7c3ca48691173bb9709b932016e743947f6dd03453ee945c975ddbd18b818d2b",
       "en_sha256": "5e62c6b0f21061959661743b4645458ec73446142c4bccfa11d77550764ae6e4",
       "origin": "ai"
@@ -40,7 +40,7 @@
       "origin": "ai"
     },
     "dataList[id=2010311].desc": {
-      "pl": "Co turę zyskuje 3 Ochrony przed Obuchem i Ochrony przed Lenistwem",
+      "pl": "Co turę zyskuje 3 Ochrony przed Uderzeniem i Ochrony przed Lenistwem",
       "kr_sha256": "9df0128268d509b717c009ef78da5e07a1a7db262a1499fdbcee55038c1c0cb2",
       "en_sha256": "9990e6a67143ab4a0cc73ce50a67a83e5e0e6edebfb2b58c00c8400ca372611f",
       "origin": "ai"
@@ -51,7 +51,7 @@
       "en_sha256": "d734c316e5dc13db7b5b2680e972b95011f30259ac477e2fe180af771d0b2569"
     },
     "dataList[id=2010411].desc": {
-      "pl": "Na początku tury: jeżeli w poprzedniej turze nie otrzymano obrażeń, +4 do własnych Liczników Ładowania.\nPrzy trafieniu atakiem we wroga o wolniejszej Prędkości +1 do Licznika Rozdarcia celu (maks. 3 razy na turę).",
+      "pl": "Na początku tury: jeżeli w poprzedniej turze nie otrzymano obrażeń, +4 do własnych Liczników Ładunku.\nPrzy trafieniu atakiem we wroga o wolniejszej Prędkości +1 do Licznika Rozerwania celu (maks. 3 razy na turę).",
       "kr_sha256": "68cb18369cc8ea7a9bde4eea0c66a77f7c3c4d89cba636b62d31627ba672edb8",
       "en_sha256": "2fbc3596b981ca40792ca5c85b292ada721bac5c303b9cb08fb8aa06c96a9728",
       "origin": "ai"
@@ -257,7 +257,7 @@
       "origin": "ai"
     },
     "dataList[id=2021011].desc": {
-      "pl": "Ten efekt uruchamia się natychmiast po użyciu Umiejętności E.G.O\n\nza każde 10 własnego [Combustion] Siła [Combustion] nakładana wrogom efektami Umiejętności Podstawowego Ataku i efektami Monet tej jednostki +1 (maks. 2, z wyłączeniem Szczególnego <noparse>Podpalenia</noparse>)\n\nPo użyciu Umiejętności „Maks. Dostrojenie Gwiazdy Płomiennego Kwiatu 【Zdegradowana Korozja】” ta jednostka nie umiera na koniec ataku tej Umiejętności; zamiast tego odzyskuje 40% całkowitego HP, a następnej tury zyskuje 2 [HitDamageUp] i 1 [CrimsonDamageUp] (wywołuje 1 raz na walkę)",
+      "pl": "Ten efekt uruchamia się natychmiast po użyciu Umiejętności E.G.O\n\nza każde 10 własnego [Combustion] Siła [Combustion] nakładana wrogom efektami Umiejętności Podstawowego Ataku i efektami Monet tej jednostki +1 (maks. 2, z wyłączeniem Szczególnego <noparse>Oparzenia</noparse>)\n\nPo użyciu Umiejętności „Maks. Dostrojenie Gwiazdy Płomiennego Kwiatu 【Zdegradowana Korozja】” ta jednostka nie umiera na koniec ataku tej Umiejętności; zamiast tego odzyskuje 40% całkowitego HP, a następnej tury zyskuje 2 [HitDamageUp] i 1 [CrimsonDamageUp] (wywołuje 1 raz na walkę)",
       "kr_sha256": "7c19a36091a54f567ea4300e537e814f609d7c53648d168c83dae898efe406cf",
       "en_sha256": "0baa6d133742370b4172467ca13873771d1cc746f94aa9eb75dc3bbc706daedf",
       "origin": "ai"
@@ -373,7 +373,7 @@
       "en_sha256": "de2c41f4a419c512926f2fcdb16e408859e5d08b9b07633139b06b072d103962"
     },
     "dataList[id=2030811].desc": {
-      "pl": "Przy trafieniu Umiejętnościami tej jednostki: jeżeli cel ma 15+ [Burst] albo ta jednostka zadała Trafienie Krytyczne, nakłada 1 [DefenseDown] (maks. 6)\n- gdy ten efekt Pasywnego się uruchamia, nie kumuluje się z efektem Daru E.G.O „Stara Drewniana Lalka”.",
+      "pl": "Przy trafieniu Umiejętnościami tej jednostki: jeżeli cel ma 15+ [Burst] albo ta jednostka zadała Trafienie Krytyczne, nakłada 1 [DefenseDown] (maks. 6)\n- gdy ten efekt Pasywnego się uruchamia, nie kumuluje się z efektem E.G.O Gift „Stara Drewniana Lalka”.",
       "kr_sha256": "000f776cb7802771cbfb8a657128f49d1fcbaa879ae720ac7fa430478c92c744",
       "en_sha256": "05bfdd5911ec4de3d21c233a5996476a019bb3ca8e1b9ea3f7a70d643ebda609",
       "origin": "ai"
@@ -838,7 +838,7 @@
       "en_sha256": "fe8059512243fd7cd6ae039d50038a6859ca35e01bbf1de3cd2f5c6da8697be4"
     },
     "dataList[id=2070511].desc": {
-      "pl": "gdy ta jednostka ma stan lub negatywny efekt, a główny cel ataku lub atakujący tę jednostkę ma pozytywny efekt:\n- efekty Umiejętności i Monety nakładają +1 więcej Siły Podpalenia, Krwawienia, Wstrząsu, Rozdarcia i Zatonięcia na tę jednostkę i wrogów\n- efekty Umiejętności i Monety dają +1 więcej Licznika [Breath] i [Charge] tej jednostce",
+      "pl": "gdy ta jednostka ma stan lub negatywny efekt, a główny cel ataku lub atakujący tę jednostkę ma pozytywny efekt:\n- efekty Umiejętności i Monety nakładają +1 więcej Siły Oparzenia, Krwawienia, Drżenia, Rozerwania i Zatonięcia na tę jednostkę i wrogów\n- efekty Umiejętności i Monety dają +1 więcej Licznika [Breath] i [Charge] tej jednostce",
       "kr_sha256": "59e7103460f5a4803f383705e80db091d2f5f0044619b8eced13534fac8f4226",
       "en_sha256": "8dfcad14ec8c5cb8affb7f139eba1dbae2db887eed954cdb0bc0dae731956805",
       "origin": "ai"
@@ -888,7 +888,7 @@
       "origin": "ai"
     },
     "dataList[id=2070911].desc": {
-      "pl": "przy trafieniu wroga Umiejętnością nakładającą Siłę [Combustion] lub Szczególne Podpalenie[TabExplain] albo Umiejętnością Grzechu Zazdrości, nakłada dodatkowo Siłę [Combustion] równą połowie liczby Monet tej Umiejętności na cel\n(zaokrąglone w górę, 3 razy na turę)",
+      "pl": "przy trafieniu wroga Umiejętnością nakładającą Siłę [Combustion] lub Szczególne Oparzenie[TabExplain] albo Umiejętnością Grzechu Zazdrości, nakłada dodatkowo Siłę [Combustion] równą połowie liczby Monet tej Umiejętności na cel\n(zaokrąglone w górę, 3 razy na turę)",
       "kr_sha256": "246ba60bec95ebc5372070716b872740ca943abcc72915c7dd0bf113df6f0468",
       "en_sha256": "5435ed49c5864741a75e4a29ee03a89c958bd78f8c8f25503742707c4332a2ce",
       "origin": "ai"
@@ -921,7 +921,7 @@
       "en_sha256": "3a6234b34ec9259a26b43dfdc86b1f235503e909a4a9a1949986ad9e1c359bb5"
     },
     "dataList[id=2080311].desc": {
-      "pl": "przy trafieniu, jeżeli cel ma [Combustion], nakłada 1 Podpalenia na 3 losowych wrogów",
+      "pl": "przy trafieniu, jeżeli cel ma [Combustion], nakłada 1 Oparzenia na 3 losowych wrogów",
       "kr_sha256": "a0aca150b16b3e04a5cde850c9657f9f2cb73790a3e3cb14f9fd58e3ceaff9e7",
       "en_sha256": "3af311f0d96c849a16ed02a3541b77bd7d9c227b7428e2f6bafb2775a0b1691b",
       "origin": "ai"
@@ -1065,7 +1065,7 @@
       "en_sha256": "f2fc87e875fa0f4ca24e04bd69e0969f07fd404675f9e0c5b86593b64fdb8cfe"
     },
     "dataList[id=2090411].desc": {
-      "pl": "przy trafieniu Monetą na Wierzch Umiejętnością Kłucia nakłada 1 [Binding] (maks. 2 razy na turę)",
+      "pl": "przy trafieniu Monetą na Wierzch Umiejętnością Przebicia nakłada 1 [Binding] (maks. 2 razy na turę)",
       "kr_sha256": "4dc012fe775429e18f9f2182e700bd3f80e75d4a66b07f85e5f45b42b7e0397f",
       "en_sha256": "3daf4e8e4d86e26547108085f9cdd29815323409670b5fb45a17dd2d8bd1d408",
       "origin": "ai"
@@ -1170,7 +1170,7 @@
       "en_sha256": "637d1ead7ce13fc8fd6b84a8245461ee1b0f1c049f3fa4e9aef750c3c895aa97"
     },
     "dataList[id=2100311].desc": {
-      "pl": "przy trafieniu Reszką, jeżeli celem jest wróg, nakłada 1 Podpalenia",
+      "pl": "przy trafieniu Reszką, jeżeli celem jest wróg, nakłada 1 Oparzenia",
       "kr_sha256": "b5d1b3d2abab349bef11017a7398cb802401427b913dd17cc544da053763b0a4",
       "en_sha256": "d522f5bde249dda474b3942b484d8bb4abf1b13a590ed8e2f252c4638171df79",
       "origin": "ai"

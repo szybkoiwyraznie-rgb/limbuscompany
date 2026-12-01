@@ -301,7 +301,7 @@
       "origin": "ai"
     },
     "dataList[id=push_notification_message_full_stamina_5_text].content": {
-      "pl": "Ładowanie Enkefaliny zostało zakończone, Kierowniku.",
+      "pl": "Ładunek Enkefaliny zostało zakończone, Kierowniku.",
       "kr_sha256": "9ccf8836436be955af24dc063ba7e869883f271eebcfb3f803246f34c054935d",
       "en_sha256": "bce1d2f7c4be0608e82da75a3c919bda2a009a990df84832cfb552c573c877b3",
       "origin": "ai"

@@ -20,13 +20,13 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 | HP           | 80 (+4,2 za poziom)                            |
 | Sloty akcji  | start: 2 · maks. 2                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Biuro Świtu                                    |
+| Typ paniki   | Biuro Jutrzenka                                |
 | Odporności   | wszystkie ×1 (Zwykła)                          |
 
-**Efekt Niskiego Morale:** Zadawane obrażenia wrogom z [Podpalenie] -5%
-Obrażenia Przełamania przeciw wrogom z [Wstrząs] +5%
-**Efekt Paniki:** Zadawane obrażenia wrogom z [Podpalenie] -10%
-Obrażenia Przełamania przeciw wrogom z [Wstrząs] +10%
+**Efekt Niskiego Morale:** Zadawane obrażenia wrogom z [Oparzenie] -5%
+Obrażenia Przełamania przeciw wrogom z [Drżenie] +5%
+**Efekt Paniki:** Zadawane obrażenia wrogom z [Oparzenie] -10%
+Obrażenia Przełamania przeciw wrogom z [Drżenie] +10%
 
 *Opis:* Główne Ciało
 
@@ -34,13 +34,13 @@ Obrażenia Przełamania przeciw wrogom z [Wstrząs] +10%
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                   |
-| ----------------- | --------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                         |
-| HP                | 80 (+4,2 za poziom)                                                                                       |
-| Szybkość          | 2–5                                                                                                       |
-| Progi przełamania | 70% / 45%                                                                                                 |
-| Odporności        | Obuch ×1,2; Lenistwo ×1,25; Obżar. ×1,25; Pycha ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                       |
+| ----------------- | ------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                             |
+| HP                | 80 (+4,2 za poziom)                                                                                           |
+| Szybkość          | 2–5                                                                                                           |
+| Progi przełamania | 70% / 45%                                                                                                     |
+| Odporności        | Uderzenie ×1,2; Lenistwo ×1,25; Obżar. ×1,25; Pycha ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -58,9 +58,9 @@ Obrażenia Przełamania przeciw wrogom z [Wstrząs] +10%
 
 ##### Umiejętność: Piętno
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          4 |         +6 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Gniew  | Przebicie |          4 |         +6 |      2 |    1 |
 
 ##### Umiejętność: Unik
 
@@ -80,13 +80,13 @@ Obrażenia Przełamania przeciw wrogom z [Wstrząs] +10%
 | HP           | 80 (+6,2 za poziom)                            |
 | Sloty akcji  | start: 2 · maks. 2                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Biuro Świtu                                    |
+| Typ paniki   | Biuro Jutrzenka                                |
 | Odporności   | wszystkie ×1 (Zwykła)                          |
 
-**Efekt Niskiego Morale:** Zadawane obrażenia wrogom z [Podpalenie] -5%
-Obrażenia Przełamania przeciw wrogom z [Wstrząs] +5%
-**Efekt Paniki:** Zadawane obrażenia wrogom z [Podpalenie] -10%
-Obrażenia Przełamania przeciw wrogom z [Wstrząs] +10%
+**Efekt Niskiego Morale:** Zadawane obrażenia wrogom z [Oparzenie] -5%
+Obrażenia Przełamania przeciw wrogom z [Drżenie] +5%
+**Efekt Paniki:** Zadawane obrażenia wrogom z [Oparzenie] -10%
+Obrażenia Przełamania przeciw wrogom z [Drżenie] +10%
 
 *Opis:* Główne Ciało
 
@@ -158,13 +158,13 @@ Obrażenia Przełamania przeciw wrogom z [Wstrząs] +10%
 | HP           | 80 (+5,5 za poziom)                            |
 | Sloty akcji  | start: 2 · maks. 2                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Biuro Świtu                                    |
+| Typ paniki   | Biuro Jutrzenka                                |
 | Odporności   | wszystkie ×1 (Zwykła)                          |
 
-**Efekt Niskiego Morale:** Zadawane obrażenia wrogom z [Podpalenie] -5%
-Obrażenia Przełamania przeciw wrogom z [Wstrząs] +5%
-**Efekt Paniki:** Zadawane obrażenia wrogom z [Podpalenie] -10%
-Obrażenia Przełamania przeciw wrogom z [Wstrząs] +10%
+**Efekt Niskiego Morale:** Zadawane obrażenia wrogom z [Oparzenie] -5%
+Obrażenia Przełamania przeciw wrogom z [Drżenie] +5%
+**Efekt Paniki:** Zadawane obrażenia wrogom z [Oparzenie] -10%
+Obrażenia Przełamania przeciw wrogom z [Drżenie] +10%
 
 *Opis:* Główne Ciało
 
@@ -172,13 +172,13 @@ Obrażenia Przełamania przeciw wrogom z [Wstrząs] +10%
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                 |
-| ----------------- | ----------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                       |
-| HP                | 80 (+5,5 za poziom)                                                                                                     |
-| Szybkość          | 2–5                                                                                                                     |
-| Progi przełamania | 65% / 40%                                                                                                               |
-| Odporności        | Cięcie ×0,8; Kłucie ×1,2; Lenistwo ×1,25; Obżar. ×1,25; Pycha ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                    |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                          |
+| HP                | 80 (+5,5 za poziom)                                                                                                        |
+| Szybkość          | 2–5                                                                                                                        |
+| Progi przełamania | 65% / 40%                                                                                                                  |
+| Odporności        | Cięcie ×0,8; Przebicie ×1,2; Lenistwo ×1,25; Obżar. ×1,25; Pycha ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -230,13 +230,13 @@ Obrażenia Przełamania przeciw wrogom z [Wstrząs] +10%
 | HP           | 80 (+6,2 za poziom)                            |
 | Sloty akcji  | start: 2 · maks. 2                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Biuro Klina                                    |
+| Typ paniki   | Biuro Klin                                     |
 | Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Obrażenia krytyczne -5%
-Obrażenia Przełamania przeciw wrogom z [Wstrząs] +5%
+Obrażenia Przełamania przeciw wrogom z [Drżenie] +5%
 **Efekt Paniki:** Obrażenia krytyczne -10%
-Obrażenia Przełamania przeciw wrogom z [Wstrząs] +10%
+Obrażenia Przełamania przeciw wrogom z [Drżenie] +10%
 
 *Opis:* Główne Ciało
 
@@ -244,39 +244,39 @@ Obrażenia Przełamania przeciw wrogom z [Wstrząs] +10%
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                    |
-| ----------------- | ---------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                          |
-| HP                | 80 (+6,2 za poziom)                                                                                        |
-| Szybkość          | 2–6                                                                                                        |
-| Progi przełamania | 60% / 40%                                                                                                  |
-| Odporności        | Kłucie ×0,8; Lenistwo ×1,25; Obżar. ×1,25; Pycha ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                       |
+| ----------------- | ------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                             |
+| HP                | 80 (+6,2 za poziom)                                                                                           |
+| Szybkość          | 2–6                                                                                                           |
+| Progi przełamania | 60% / 40%                                                                                                     |
+| Odporności        | Przebicie ×0,8; Lenistwo ×1,25; Obżar. ×1,25; Pycha ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
 ##### Umiejętność: Błyskawiczne pchnięcia
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          3 |         +3 |      3 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Przebicie |          3 |         +3 |      3 |    1 |
 
 ##### Umiejętność: Iskrząca włócznia
 
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Kłucie |          4 |         +4 |      2 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Przebicie |          4 |         +4 |      2 |    1 |
 
 ##### Umiejętność: Wbicie
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          8 |        +10 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Gniew  | Przebicie |          8 |        +10 |      1 |    1 |
 
 ##### Umiejętność: Szyk klina
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Kłucie |          5 |         +5 |      3 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Pycha  | Przebicie |          5 |         +5 |      3 |    1 |
 
 ##### Umiejętność: Złapanie oddechu
 
@@ -302,13 +302,13 @@ Obrażenia Przełamania przeciw wrogom z [Wstrząs] +10%
 | HP           | 80 (+5,5 za poziom)                            |
 | Sloty akcji  | start: 1 · maks. 1                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Biuro Klina                                    |
+| Typ paniki   | Biuro Klin                                     |
 | Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Obrażenia krytyczne -5%
-Obrażenia Przełamania przeciw wrogom z [Wstrząs] +5%
+Obrażenia Przełamania przeciw wrogom z [Drżenie] +5%
 **Efekt Paniki:** Obrażenia krytyczne -10%
-Obrażenia Przełamania przeciw wrogom z [Wstrząs] +10%
+Obrażenia Przełamania przeciw wrogom z [Drżenie] +10%
 
 *Opis:* Główne Ciało
 
@@ -316,39 +316,39 @@ Obrażenia Przełamania przeciw wrogom z [Wstrząs] +10%
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                |
-| ----------------- | ---------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                      |
-| HP                | 80 (+5,5 za poziom)                                                                                                    |
-| Szybkość          | 2–5                                                                                                                    |
-| Progi przełamania | 65% / 40%                                                                                                              |
-| Odporności        | Cięcie ×1,2; Obuch ×0,8; Lenistwo ×1,25; Obżar. ×1,25; Pycha ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                    |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                          |
+| HP                | 80 (+5,5 za poziom)                                                                                                        |
+| Szybkość          | 2–5                                                                                                                        |
+| Progi przełamania | 65% / 40%                                                                                                                  |
+| Odporności        | Cięcie ×1,2; Uderzenie ×0,8; Lenistwo ×1,25; Obżar. ×1,25; Pycha ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
 ##### Umiejętność: Zderzenie
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Kłucie |          3 |         +3 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Przebicie |          3 |         +3 |      2 |    1 |
 
 ##### Umiejętność: Na fali natarcia
 
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Kłucie |          3 |         +3 |      3 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Przebicie |          3 |         +3 |      3 |    1 |
 
 ##### Umiejętność: Zamach włócznią
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          2 |         +3 |      4 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Gniew  | Przebicie |          2 |         +3 |      4 |    1 |
 
 ##### Umiejętność: Przebiję cię szybko i pewnie
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Kłucie |          5 |         +3 |      3 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Pycha  | Przebicie |          5 |         +3 |      3 |    1 |
 
 ##### Umiejętność: Złapanie oddechu
 
@@ -368,13 +368,13 @@ Obrażenia Przełamania przeciw wrogom z [Wstrząs] +10%
 | HP           | 80 (+5,5 za poziom)                            |
 | Sloty akcji  | start: 1 · maks. 1                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Biuro Klina                                    |
+| Typ paniki   | Biuro Klin                                     |
 | Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Obrażenia krytyczne -5%
-Obrażenia Przełamania przeciw wrogom z [Wstrząs] +5%
+Obrażenia Przełamania przeciw wrogom z [Drżenie] +5%
 **Efekt Paniki:** Obrażenia krytyczne -10%
-Obrażenia Przełamania przeciw wrogom z [Wstrząs] +10%
+Obrażenia Przełamania przeciw wrogom z [Drżenie] +10%
 
 *Opis:* Główne Ciało
 
@@ -382,39 +382,39 @@ Obrażenia Przełamania przeciw wrogom z [Wstrząs] +10%
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                |
-| ----------------- | ---------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                      |
-| HP                | 80 (+5,5 za poziom)                                                                                                    |
-| Szybkość          | 2–5                                                                                                                    |
-| Progi przełamania | 65% / 40%                                                                                                              |
-| Odporności        | Cięcie ×1,2; Obuch ×0,8; Lenistwo ×1,25; Obżar. ×1,25; Pycha ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                    |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                          |
+| HP                | 80 (+5,5 za poziom)                                                                                                        |
+| Szybkość          | 2–5                                                                                                                        |
+| Progi przełamania | 65% / 40%                                                                                                                  |
+| Odporności        | Cięcie ×1,2; Uderzenie ×0,8; Lenistwo ×1,25; Obżar. ×1,25; Pycha ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
 ##### Umiejętność: Zderzenie
 
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Kłucie |          6 |         +4 |      1 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Przebicie |          6 |         +4 |      1 |    1 |
 
 ##### Umiejętność: Cios w lukę
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Kłucie |          4 |         +5 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Przebicie |          4 |         +5 |      2 |    1 |
 
 ##### Umiejętność: Zamach włócznią
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          4 |         +4 |      3 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Gniew  | Przebicie |          4 |         +4 |      3 |    1 |
 
 ##### Umiejętność: Ma włócznia przebije cię na wylot!
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Kłucie |          5 |         +4 |      3 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Pycha  | Przebicie |          5 |         +4 |      3 |    1 |
 
 ##### Umiejętność: Złapanie oddechu
 
@@ -434,13 +434,13 @@ Obrażenia Przełamania przeciw wrogom z [Wstrząs] +10%
 | HP           | 80 (+4,2 za poziom)                            |
 | Sloty akcji  | start: 2 · maks. 2                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Biuro Świtu                                    |
+| Typ paniki   | Biuro Jutrzenka                                |
 | Odporności   | wszystkie ×1 (Zwykła)                          |
 
-**Efekt Niskiego Morale:** Zadawane obrażenia wrogom z [Podpalenie] -5%
-Obrażenia Przełamania przeciw wrogom z [Wstrząs] +5%
-**Efekt Paniki:** Zadawane obrażenia wrogom z [Podpalenie] -10%
-Obrażenia Przełamania przeciw wrogom z [Wstrząs] +10%
+**Efekt Niskiego Morale:** Zadawane obrażenia wrogom z [Oparzenie] -5%
+Obrażenia Przełamania przeciw wrogom z [Drżenie] +5%
+**Efekt Paniki:** Zadawane obrażenia wrogom z [Oparzenie] -10%
+Obrażenia Przełamania przeciw wrogom z [Drżenie] +10%
 
 *Opis:* Główne Ciało
 
@@ -448,13 +448,13 @@ Obrażenia Przełamania przeciw wrogom z [Wstrząs] +10%
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                   |
-| ----------------- | --------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                         |
-| HP                | 80 (+4,2 za poziom)                                                                                       |
-| Szybkość          | 2–5                                                                                                       |
-| Progi przełamania | 70% / 45%                                                                                                 |
-| Odporności        | Obuch ×1,2; Lenistwo ×1,25; Obżar. ×1,25; Pycha ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                       |
+| ----------------- | ------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                             |
+| HP                | 80 (+4,2 za poziom)                                                                                           |
+| Szybkość          | 2–5                                                                                                           |
+| Progi przełamania | 70% / 45%                                                                                                     |
+| Odporności        | Uderzenie ×1,2; Lenistwo ×1,25; Obżar. ×1,25; Pycha ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -472,9 +472,9 @@ Obrażenia Przełamania przeciw wrogom z [Wstrząs] +10%
 
 ##### Umiejętność: Piętno
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          4 |         +6 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Gniew  | Przebicie |          4 |         +6 |      2 |    1 |
 
 ##### Umiejętność: Unik
 
@@ -504,9 +504,9 @@ Obrażenia Przełamania przeciw wrogom z [Wstrząs] +10%
 | Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Zyskaj 1 [Wrażliwość]
-Zadawane obrażenia wrogom z [Podpalenie] +10%
+Zadawane obrażenia wrogom z [Oparzenie] +10%
 **Efekt Paniki:** Zyskaj 1 [Wrażliwość]
-Zadawane obrażenia wrogom z [Podpalenie] +25%
+Zadawane obrażenia wrogom z [Oparzenie] +25%
 
 *Opis:* Główne Ciało
 
@@ -514,13 +514,13 @@ Zadawane obrażenia wrogom z [Podpalenie] +25%
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                             |
-| ----------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                   |
-| HP                | 1160 (+31 za poziom)                                                                                                                |
-| Szybkość          | 1–5                                                                                                                                 |
-| Progi przełamania | 45%                                                                                                                                 |
-| Odporności        | Cięcie ×0,8; Kłucie ×0,8; Obuch ×0,8; Lenistwo ×1,25; Obżar. ×1,25; Pycha ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                    |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------ |
+| Poziom            | —                                                                                                                                          |
+| HP                | 1160 (+31 za poziom)                                                                                                                       |
+| Szybkość          | 1–5                                                                                                                                        |
+| Progi przełamania | 45%                                                                                                                                        |
+| Odporności        | Cięcie ×0,8; Przebicie ×0,8; Uderzenie ×0,8; Lenistwo ×1,25; Obżar. ×1,25; Pycha ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 

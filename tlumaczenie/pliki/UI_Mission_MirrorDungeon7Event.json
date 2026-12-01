@@ -79,7 +79,7 @@
       "origin": "ai"
     },
     "dataList[id=mission_ui_condition_tags_201006013].content": {
-      "pl": "Ukończ piętro 15 Lochów Lustra bez zdobycia Daru E.G.O „Pamięć Księżyca”",
+      "pl": "Ukończ piętro 15 Lochów Lustra bez zdobycia E.G.O Gift „Pamięć Księżyca”",
       "kr_sha256": "a000464eb1e1174eeb0de2554ffb1c1ed3e8d7abcbc4a152d997044746312eb9",
       "en_sha256": "4df9bb50d9907669cbf50937a6c2964a3430dd11811cd9454d4303d7f3216832",
       "origin": "ai"
@@ -133,37 +133,37 @@
       "origin": "ai"
     },
     "dataList[id=ui_condition_clear_201100011_CLEAR].content": {
-      "pl": "Oczyść Przeklęty Dar E.G.O i odblokuj dar „Jedność z Ostrzem” w Kompendium Darów E.G.O",
+      "pl": "Oczyść Przeklęty E.G.O Gift i odblokuj dar „Jedność z Ostrzem” w Kompendium E.G.O Gift",
       "kr_sha256": "c290a1aa14ac4c6dc7153856ebf356bb5f6787d45914415430c3debe76df576e",
       "en_sha256": "ccd39c310054fbf8204d27101c205aaa738d0692d16dd90b4a33ed5b56bf8ee3",
       "origin": "ai"
     },
     "dataList[id=ui_condition_clear_201100011_NONE].content": {
-      "pl": "Oczyść Przeklęty Dar E.G.O i odblokuj dar ??? w Kompendium Darów E.G.O",
+      "pl": "Oczyść Przeklęty E.G.O Gift i odblokuj dar ??? w Kompendium E.G.O Gift",
       "kr_sha256": "0c6128f5c3f0d07b8aef957c7f7f4986325dc7b92636f893de915efa69e49a45",
       "en_sha256": "513c3636782973ad55ca54de642ee92dad4f853e0383c18f8079a489f85b9932",
       "origin": "ai"
     },
     "dataList[id=ui_condition_clear_201100012_CLEAR].content": {
-      "pl": "Oczyść Przeklęty Dar E.G.O i odblokuj dar „Złota Godzina” w Kompendium Darów E.G.O",
+      "pl": "Oczyść Przeklęty E.G.O Gift i odblokuj dar „Złota Godzina” w Kompendium E.G.O Gift",
       "kr_sha256": "a8e0683244ab3d632b5cd03396a25705de6b28ecb6de89da90160f1d1a708d63",
       "en_sha256": "19eb12c7d3de55d8c571fd2d362b4bf19110c34064bbc8bf91fdb1e6565fff8e",
       "origin": "ai"
     },
     "dataList[id=ui_condition_clear_201100012_NONE].content": {
-      "pl": "Oczyść Przeklęty Dar E.G.O i odblokuj dar ??? w Kompendium Darów E.G.O",
+      "pl": "Oczyść Przeklęty E.G.O Gift i odblokuj dar ??? w Kompendium E.G.O Gift",
       "kr_sha256": "0c6128f5c3f0d07b8aef957c7f7f4986325dc7b92636f893de915efa69e49a45",
       "en_sha256": "513c3636782973ad55ca54de642ee92dad4f853e0383c18f8079a489f85b9932",
       "origin": "ai"
     },
     "dataList[id=ui_condition_clear_201100013_CLEAR].content": {
-      "pl": "Oczyść Przeklęty Dar E.G.O i odblokuj dar „Potencjalności” w Kompendium Darów E.G.O",
+      "pl": "Oczyść Przeklęty E.G.O Gift i odblokuj dar „Potencjalności” w Kompendium E.G.O Gift",
       "kr_sha256": "1f956e5ce5a587f03a6acc575d791f758b06714fb06531a1a67abc3e21947f0c",
       "en_sha256": "92a36c154fb6104e2d5ebe052596c3ecbad7733cd458e452e73310a0dc1aa896",
       "origin": "ai"
     },
     "dataList[id=ui_condition_clear_201100013_NONE].content": {
-      "pl": "Oczyść Przeklęty Dar E.G.O i odblokuj dar ??? w Kompendium Darów E.G.O",
+      "pl": "Oczyść Przeklęty E.G.O Gift i odblokuj dar ??? w Kompendium E.G.O Gift",
       "kr_sha256": "0c6128f5c3f0d07b8aef957c7f7f4986325dc7b92636f893de915efa69e49a45",
       "en_sha256": "513c3636782973ad55ca54de642ee92dad4f853e0383c18f8079a489f85b9932",
       "origin": "ai"

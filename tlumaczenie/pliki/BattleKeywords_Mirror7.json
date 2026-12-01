@@ -163,7 +163,7 @@
       "origin": "ai"
     },
     "dataList[id=MD7Limit131].desc": {
-      "pl": "Wartość Podpalenia, Krwawienia, Wstrząsu, Rozdarcia i Zatonięcia nadawana przez wrogów Umiejętnościami rośnie dwukrotnie",
+      "pl": "Wartość Oparzenia, Krwawienia, Drżenia, Rozerwania i Zatonięcia nadawana przez wrogów Umiejętnościami rośnie dwukrotnie",
       "kr_sha256": "56305adb0e829bc83998951986d0717f471745bfe35e7db48440b9b8ce593c28",
       "en_sha256": "2f233b5e20704bc41dc0d30cc2821e8d3925ea8a443226a2e022a60f9049a094",
       "origin": "ai"
@@ -175,7 +175,7 @@
       "origin": "ai"
     },
     "dataList[id=MD7Limit141].desc": {
-      "pl": "Na początek tury nakłada na wszystkich sojuszników (tożsamości) 5 Mocy losowego efektu z puli: Podpalenie, Krwawienie, Wstrząs, Rozdarcie i Zatonięcie",
+      "pl": "Na początek tury nakłada na wszystkich sojuszników (tożsamości) 5 Mocy losowego efektu z puli: Oparzenie, Krwawienie, Drżenie, Rozerwanie i Zatonięcie",
       "kr_sha256": "c7b92ed05e8d416475fdfe21b1b851ca93fa6fbb861c377dda0393a2e449b9bf",
       "en_sha256": "50688b8614087202a0fc79ac1f5f81ee5ff3a3420d2fd6b3c7484e7b2d04014e",
       "origin": "ai"
@@ -283,7 +283,7 @@
       "origin": "ai"
     },
     "dataList[id=RingFingerPhysical].desc": {
-      "pl": "- Umiejętności podstawowe używane przeciwko wrogom posiadającym 20+ Krwawienia zyskują Moc Monet +1 i zadają +20% obrażeń (dla Umiejętności o Wadze 2+ obliczane jako suma Krwawień wszystkich celów)\n- Umiejętności podstawowe zużywające Szczególne Ładowanie zyskują Moc Monet +1 (z wyłączeniem Umiejętności E.G.O)\n- Znika na koniec tury",
+      "pl": "- Umiejętności podstawowe używane przeciwko wrogom posiadającym 20+ Krwawienia zyskują Moc Monet +1 i zadają +20% obrażeń (dla Umiejętności o Wadze 2+ obliczane jako suma Krwawień wszystkich celów)\n- Umiejętności podstawowe zużywające Szczególny Ładunek zyskują Moc Monet +1 (z wyłączeniem Umiejętności E.G.O)\n- Znika na koniec tury",
       "kr_sha256": "7003ccf7c1f69f458e2e0e4b068d171d98fb7ac5839d6c1fce18c0833131a266",
       "en_sha256": "5a9a0a3303951130419b53c7a97fa1fab21616b2e4fcab95ce18913a70913270",
       "origin": "ai"

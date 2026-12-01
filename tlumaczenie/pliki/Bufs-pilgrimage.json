@@ -115,7 +115,7 @@
       "origin": "ai"
     },
     "dataList[id=DOQ_Panic].desc": {
-      "pl": "Wszystkie odporności zmieniają się na Zwykłą\nPodwaja Siłę Podpalenia, Krwawienia, Wstrząsu i Rozdarcia otrzymywaną przez Umiejętności",
+      "pl": "Wszystkie odporności zmieniają się na Zwykłą\nPodwaja Siłę Oparzenia, Krwawienia, Drżenia i Rozerwania otrzymywaną przez Umiejętności",
       "kr_sha256": "bd96fa9c0d1c85c0e165eed6bda5297577c5021145780b0f15af973f85d6ba45",
       "en_sha256": "bc833d2ddbe256c442a163ec991d5d7700a843d7c5737d4731a31791aa8567ed",
       "origin": "ai"
@@ -127,7 +127,7 @@
       "origin": "ai"
     },
     "dataList[id=DOQ_Panic].summary": {
-      "pl": "Wszystkie odporności zmieniają się na Zwykłą\nPodwaja Siłę Podpalenia, Krwawienia, Wstrząsu i Rozdarcia otrzymywaną przez Umiejętności",
+      "pl": "Wszystkie odporności zmieniają się na Zwykłą\nPodwaja Siłę Oparzenia, Krwawienia, Drżenia i Rozerwania otrzymywaną przez Umiejętności",
       "kr_sha256": "bd96fa9c0d1c85c0e165eed6bda5297577c5021145780b0f15af973f85d6ba45",
       "en_sha256": "bc833d2ddbe256c442a163ec991d5d7700a843d7c5737d4731a31791aa8567ed",
       "origin": "ai"

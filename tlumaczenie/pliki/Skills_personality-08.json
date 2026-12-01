@@ -1,7 +1,7 @@
 {
   "entries": {
     "dataList[id=1080701].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Zwiększa własny Licznik Wstrząsu o 3",
+      "pl": "[OnSucceedAttack] Zwiększa własny Licznik Drżenia o 3",
       "kr_sha256": "1deec773795c17663bbfceaba3fdf06b994994966dca39fb6f47b5ee1073a470",
       "en_sha256": "1551a2f9eac8b58ace92ac21ea4942f940a9cfbdedc07f0ea1a8f81e603bc786",
       "origin": "ai"
@@ -18,7 +18,7 @@
       "en_sha256": "04894d63eebdf289966472cb23ad8f46c0b9b27413ee26429f4326957e7521d5"
     },
     "dataList[id=1080701].levelList[level=2].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Zwiększa własny Licznik Wstrząsu o 3",
+      "pl": "[OnSucceedAttack] Zwiększa własny Licznik Drżenia o 3",
       "kr_sha256": "1deec773795c17663bbfceaba3fdf06b994994966dca39fb6f47b5ee1073a470",
       "en_sha256": "1551a2f9eac8b58ace92ac21ea4942f940a9cfbdedc07f0ea1a8f81e603bc786",
       "origin": "ai"
@@ -30,7 +30,7 @@
       "origin": "ai"
     },
     "dataList[id=1080701].levelList[level=2].desc": {
-      "pl": "[WhenUse] Zwiększa własny Licznik Wstrząsu o 3",
+      "pl": "[WhenUse] Zwiększa własny Licznik Drżenia o 3",
       "kr_sha256": "1abf5aaa179be37e4437b136eaf3240ebb9e1b1e650df3934601e9d17c7136ef",
       "en_sha256": "3939caa39eb2421176f8e80a23ec09473acff935e240daefbeb499cb90b13ee2",
       "origin": "ai"
@@ -41,7 +41,7 @@
       "en_sha256": "04894d63eebdf289966472cb23ad8f46c0b9b27413ee26429f4326957e7521d5"
     },
     "dataList[id=1080701].levelList[level=4].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Zwiększa własny Licznik Wstrząsu o 3",
+      "pl": "[OnSucceedAttack] Zwiększa własny Licznik Drżenia o 3",
       "kr_sha256": "1deec773795c17663bbfceaba3fdf06b994994966dca39fb6f47b5ee1073a470",
       "en_sha256": "1551a2f9eac8b58ace92ac21ea4942f940a9cfbdedc07f0ea1a8f81e603bc786",
       "origin": "ai"
@@ -53,7 +53,7 @@
       "origin": "ai"
     },
     "dataList[id=1080701].levelList[level=4].desc": {
-      "pl": "[WhenUse] Zwiększa własny Licznik Wstrząsu o 3",
+      "pl": "[WhenUse] Zwiększa własny Licznik Drżenia o 3",
       "kr_sha256": "1abf5aaa179be37e4437b136eaf3240ebb9e1b1e650df3934601e9d17c7136ef",
       "en_sha256": "3939caa39eb2421176f8e80a23ec09473acff935e240daefbeb499cb90b13ee2",
       "origin": "ai"
@@ -64,7 +64,7 @@
       "en_sha256": "04894d63eebdf289966472cb23ad8f46c0b9b27413ee26429f4326957e7521d5"
     },
     "dataList[id=1080702].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Nakłada +2 Licznika Wstrząsu",
+      "pl": "[OnSucceedAttack] Nakłada +2 Licznika Drżenia",
       "kr_sha256": "851481865c345b7e87569a63659ddf58554095e69170e3ad2179df341c9617a3",
       "en_sha256": "f5c16a32e6fa0b75f0d68259e3ea7c7bc28d549102f4312e531a21a26a66aea5",
       "origin": "ai"
@@ -87,13 +87,13 @@
       "en_sha256": "7cbfd94e5533748be27bd0f50800b9a72c1ade1df46eb5f3fa1b564596937929"
     },
     "dataList[id=1080702].levelList[level=2].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Nakłada +3 Licznika Wstrząsu",
+      "pl": "[OnSucceedAttack] Nakłada +3 Licznika Drżenia",
       "kr_sha256": "31cd4cba0ce99ab8ac267c5bbb938276db343bad877c2889a957eb020dfa254a",
       "en_sha256": "91de357213c936111fd4137d718bc5420fd8c58052e3c830f32f8bb1ffdfa0bb",
       "origin": "ai"
     },
     "dataList[id=1080702].levelList[level=2].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] Zwiększa własny Licznik Wstrząsu o 2",
+      "pl": "[OnSucceedAttack] Zwiększa własny Licznik Drżenia o 2",
       "kr_sha256": "ebe3387b195ec83d305140dcad79d911d7780f7eb79db3bb4eada942e5d1eeaf",
       "en_sha256": "cc0369421b53cee5211d591252935cea254b6e6220d000fe72490d2a27660fd1",
       "origin": "ai"
@@ -111,7 +111,7 @@
       "origin": "ai"
     },
     "dataList[id=1080702].levelList[level=2].desc": {
-      "pl": "Przy 5+ Liczniku Wstrząsu Moc Monet +1",
+      "pl": "Przy 5+ Liczniku Drżenia Moc Monet +1",
       "kr_sha256": "fc544aae0adc28b90311518536e6585112529176de286b80e3b2f1aaba0662fd",
       "en_sha256": "64e519af34b3f602d408361afcfe369327c67811b56fa6c24502d75b25841a3e",
       "origin": "ai"
@@ -122,13 +122,13 @@
       "en_sha256": "7cbfd94e5533748be27bd0f50800b9a72c1ade1df46eb5f3fa1b564596937929"
     },
     "dataList[id=1080702].levelList[level=4].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Nakłada +3 Licznika Wstrząsu",
+      "pl": "[OnSucceedAttack] Nakłada +3 Licznika Drżenia",
       "kr_sha256": "31cd4cba0ce99ab8ac267c5bbb938276db343bad877c2889a957eb020dfa254a",
       "en_sha256": "91de357213c936111fd4137d718bc5420fd8c58052e3c830f32f8bb1ffdfa0bb",
       "origin": "ai"
     },
     "dataList[id=1080702].levelList[level=4].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] Zwiększa własny Licznik Wstrząsu o 2",
+      "pl": "[OnSucceedAttack] Zwiększa własny Licznik Drżenia o 2",
       "kr_sha256": "ebe3387b195ec83d305140dcad79d911d7780f7eb79db3bb4eada942e5d1eeaf",
       "en_sha256": "cc0369421b53cee5211d591252935cea254b6e6220d000fe72490d2a27660fd1",
       "origin": "ai"
@@ -146,7 +146,7 @@
       "origin": "ai"
     },
     "dataList[id=1080702].levelList[level=4].desc": {
-      "pl": "Przy 5+ Liczniku Wstrząsu Moc Monet +1",
+      "pl": "Przy 5+ Liczniku Drżenia Moc Monet +1",
       "kr_sha256": "fc544aae0adc28b90311518536e6585112529176de286b80e3b2f1aaba0662fd",
       "en_sha256": "64e519af34b3f602d408361afcfe369327c67811b56fa6c24502d75b25841a3e",
       "origin": "ai"
@@ -169,7 +169,7 @@
       "origin": "ai"
     },
     "dataList[id=1080703].levelList[level=3].coinlist[#1].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] Zużywa 5 Licznika Wstrząsu, aby nakładać w następnej turze 1 Wrażliwość",
+      "pl": "[OnSucceedAttack] Zużywa 5 Licznika Drżenia, aby nakładać w następnej turze 1 Wrażliwość",
       "kr_sha256": "563a6a9513b7b5e62e6ffa221e38e40409a1467b9fe1e7f419daf20e2a00c111",
       "en_sha256": "dff827305a7aaa04ae9d8087184bbc1ed155ebcaa157bc3ec42fd81c9587ed75",
       "origin": "ai"
@@ -181,13 +181,13 @@
       "origin": "ai"
     },
     "dataList[id=1080703].levelList[level=3].coinlist[#2].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] Zużywa 5 Licznika Wstrząsu, aby nakładać w następnej turze 2 Wrażliwości",
+      "pl": "[OnSucceedAttack] Zużywa 5 Licznika Drżenia, aby nakładać w następnej turze 2 Wrażliwości",
       "kr_sha256": "2587dab2ccd172b0f3652c140bfd15950275ff1a8b99ee15820bdffbb10c97f1",
       "en_sha256": "bdb767381c15e2e38aba9abbaae54d1ff7fe4c573053b00c52911a14c6b2988b",
       "origin": "ai"
     },
     "dataList[id=1080703].levelList[level=3].desc": {
-      "pl": "Przy 5+ Liczniku Wstrząsu Moc Monet +1\nJeżeli cel ma 6+ Zatonięcia, zadaje +20% obrażeń",
+      "pl": "Przy 5+ Liczniku Drżenia Moc Monet +1\nJeżeli cel ma 6+ Zatonięcia, zadaje +20% obrażeń",
       "kr_sha256": "e573275eef7c3360c161830857fb33d47b0c13ad3659cf9a656d2b2288227238",
       "en_sha256": "bac213bd4c8801e4faf8eca6bfa24341c9adf7e7366f783f3aff997fe523cbf3",
       "origin": "ai"
@@ -210,7 +210,7 @@
       "origin": "ai"
     },
     "dataList[id=1080703].levelList[level=4].coinlist[#1].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] Zużywa 5 Licznika Wstrząsu, aby nakładać w następnej turze 1 Wrażliwość",
+      "pl": "[OnSucceedAttack] Zużywa 5 Licznika Drżenia, aby nakładać w następnej turze 1 Wrażliwość",
       "kr_sha256": "563a6a9513b7b5e62e6ffa221e38e40409a1467b9fe1e7f419daf20e2a00c111",
       "en_sha256": "dff827305a7aaa04ae9d8087184bbc1ed155ebcaa157bc3ec42fd81c9587ed75",
       "origin": "ai"
@@ -222,13 +222,13 @@
       "origin": "ai"
     },
     "dataList[id=1080703].levelList[level=4].coinlist[#2].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] Zużywa 5 Licznika Wstrząsu, aby nakładać w następnej turze 2 Wrażliwości",
+      "pl": "[OnSucceedAttack] Zużywa 5 Licznika Drżenia, aby nakładać w następnej turze 2 Wrażliwości",
       "kr_sha256": "2587dab2ccd172b0f3652c140bfd15950275ff1a8b99ee15820bdffbb10c97f1",
       "en_sha256": "bdb767381c15e2e38aba9abbaae54d1ff7fe4c573053b00c52911a14c6b2988b",
       "origin": "ai"
     },
     "dataList[id=1080703].levelList[level=4].desc": {
-      "pl": "Moc Monet +1 za każde 5 Licznika Wstrząsu (maks. 2)\nJeżeli cel ma 6+ Zatonięcia, zadaje +40% obrażeń",
+      "pl": "Moc Monet +1 za każde 5 Licznika Drżenia (maks. 2)\nJeżeli cel ma 6+ Zatonięcia, zadaje +40% obrażeń",
       "kr_sha256": "2eebc1afc26491991ab395d2dd6d050473e87fb8e140c73828a93828731d23de",
       "en_sha256": "b157cd2456392528329352231c1c2d3cbd6e40e45ed87f85b3a2808156d8919f",
       "origin": "ai"
@@ -239,7 +239,7 @@
       "en_sha256": "e4f3972d57db675299621929fd132d806d15e988b21fecb3adf3e9cbeacb8c11"
     },
     "dataList[id=1080704].levelList[level=1].desc": {
-      "pl": "[WhenUse] Zyskuje 2 Ochrony przed Rozdarciami (maks. 6 na turę)",
+      "pl": "[WhenUse] Zyskuje 2 Ochrony przed Rozerwaniami (maks. 6 na turę)",
       "kr_sha256": "6d417ef57d58e46e683bf4e0e4f90b83963edaa8df998175f0d319b2211841a4",
       "en_sha256": "4d9fd498272ed3615b7bc34292f42591cc97157fe23c5f6348b7e36aec650697",
       "origin": "ai"
@@ -307,7 +307,7 @@
       "origin": "ai"
     },
     "dataList[id=1080802].levelList[level=1].coinlist[#2].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttackHead] Nakłada 1 Podpalenia",
+      "pl": "[OnSucceedAttackHead] Nakłada 1 Oparzenia",
       "kr_sha256": "53003caa90d542d6ab9da949105e7783eccb0fdd434420f107a93254ca0c0eb6",
       "en_sha256": "fa77408483a59781beec5e62bf8d390d6d3149541a3e6715298405f45f19efd1",
       "origin": "ai"
@@ -330,7 +330,7 @@
       "origin": "ai"
     },
     "dataList[id=1080802].levelList[level=2].coinlist[#2].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Nakłada 1 Podpalenia",
+      "pl": "[OnSucceedAttack] Nakłada 1 Oparzenia",
       "kr_sha256": "7d367a413d0a8517a72d4c3c80c98519d6c260c30fae6e93c4791d3b1ce0c96e",
       "en_sha256": "fb638450a7c63bf99ac742dbb34924919aab7f1257f3d10ab9da932791ff85df",
       "origin": "ai"
@@ -353,7 +353,7 @@
       "origin": "ai"
     },
     "dataList[id=1080802].levelList[level=4].coinlist[#2].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Nakłada 1 Podpalenia",
+      "pl": "[OnSucceedAttack] Nakłada 1 Oparzenia",
       "kr_sha256": "7d367a413d0a8517a72d4c3c80c98519d6c260c30fae6e93c4791d3b1ce0c96e",
       "en_sha256": "fb638450a7c63bf99ac742dbb34924919aab7f1257f3d10ab9da932791ff85df",
       "origin": "ai"
@@ -382,7 +382,7 @@
       "origin": "ai"
     },
     "dataList[id=1080803].levelList[level=3].coinlist[#3].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Nakłada +1 Licznika Podpalenia",
+      "pl": "[OnSucceedAttack] Nakłada +1 Licznika Oparzenia",
       "kr_sha256": "0f80efad22468b62f6115bf3e3a572209d20b58496c6a26f606d739fe75154c9",
       "en_sha256": "ef03092ef696ba5c7eb40373c3052d0b256003bbc65e33ae33909e57f06ab0c2",
       "origin": "ai"
@@ -411,7 +411,7 @@
       "origin": "ai"
     },
     "dataList[id=1080803].levelList[level=4].coinlist[#3].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Nakłada +1 Licznika Podpalenia",
+      "pl": "[OnSucceedAttack] Nakłada +1 Licznika Oparzenia",
       "kr_sha256": "0f80efad22468b62f6115bf3e3a572209d20b58496c6a26f606d739fe75154c9",
       "en_sha256": "ef03092ef696ba5c7eb40373c3052d0b256003bbc65e33ae33909e57f06ab0c2",
       "origin": "ai"

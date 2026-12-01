@@ -155,7 +155,7 @@
       "en_sha256": "aca21889388d2dc6e7894ade08f6b7f4de282c5a9780eadf663dd967007b0ebe"
     },
     "dataList[id=851901].levelList[level=1].desc": {
-      "pl": "[WhenUse] zyskuje +4 Liczniki Ładowania",
+      "pl": "[WhenUse] zyskuje +4 Liczniki Ładunku",
       "kr_sha256": "41b190a173b1c8ea29ea9ae9fcd9edf09127a1990caf4c17d91c02d8d563be31",
       "en_sha256": "6cf01b19f49b3747f66e32b70c87d4c17d1ad967fe3b3aff00d5fbec4f4064a8",
       "origin": "ai"
@@ -194,7 +194,7 @@
       "origin": "ai"
     },
     "dataList[id=851904].levelList[level=1].desc": {
-      "pl": "[WhenUse] zużywa wszystkie Liczniki Ładowania",
+      "pl": "[WhenUse] zużywa wszystkie Liczniki Ładunku",
       "kr_sha256": "8ae7c12d4a25c4181d7d3c3500b3316c60b0341bc7bd49abe57c0b8a6afb32b2",
       "en_sha256": "ab7771e5b58e5c65caa5056be77231bfa3ad189454f974485e615d5c891998dc",
       "origin": "ai"
@@ -205,7 +205,7 @@
       "en_sha256": "6447eefc86b4f7ab2c1fd2cf2e9f620f6be25143fc2097e3fe313fa58476dda0"
     },
     "dataList[id=851905].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada 10 Podpalenia",
+      "pl": "[OnSucceedAttack] nakłada 10 Oparzenia",
       "kr_sha256": "d768f745d9e7e42850eaecc6412a1189d3cab53567879d810e5c59fbc784ce82",
       "en_sha256": "ebab92c320fc1ced399fe0d541961250ca553a749546ce725b8189c9ddecfaee",
       "origin": "ai"
@@ -222,13 +222,13 @@
       "en_sha256": "af8321a736cd594430b2d85ec7ea9f733de8d893b83844ac25ee4ed9cc2da480"
     },
     "dataList[id=851906].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] zużywa 2 Ładowania, by nałożyć 5 Podpalenia",
+      "pl": "[OnSucceedAttack] zużywa 2 Ładunku, by nałożyć 5 Oparzenia",
       "kr_sha256": "47739ee9369be02157b9a9a637115e83fb6fb9f8420801da2461f18fe00da32b",
       "en_sha256": "399e1ed3698d54e71b131cab309c17d0be01b28d7e0121d9396249a6b5d1da9e",
       "origin": "ai"
     },
     "dataList[id=851906].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] zużywa 2 Ładowania, by nałożyć 5 Podpalenia",
+      "pl": "[OnSucceedAttack] zużywa 2 Ładunku, by nałożyć 5 Oparzenia",
       "kr_sha256": "47739ee9369be02157b9a9a637115e83fb6fb9f8420801da2461f18fe00da32b",
       "en_sha256": "399e1ed3698d54e71b131cab309c17d0be01b28d7e0121d9396249a6b5d1da9e",
       "origin": "ai"
@@ -267,7 +267,7 @@
       "origin": "ai"
     },
     "dataList[id=851909].levelList[level=1].desc": {
-      "pl": "[CantDuel]\n[CantChangeTarget]\nceluje w jednostkę z największym HP\n[WhenUse] zużywa całe Ładowanie",
+      "pl": "[CantDuel]\n[CantChangeTarget]\nceluje w jednostkę z największym HP\n[WhenUse] zużywa cały Ładunek",
       "kr_sha256": "15ed4ed2bf325afaa87e2a1ffd1717533877ba7169b7bd7a177fcda0d1da0999",
       "en_sha256": "9cfeddc725e96f1e4baf1814da0c70231150978097a5fd9156bdadb335666e97",
       "origin": "ai"
@@ -278,7 +278,7 @@
       "en_sha256": "6447eefc86b4f7ab2c1fd2cf2e9f620f6be25143fc2097e3fe313fa58476dda0"
     },
     "dataList[id=852101].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttackHead] nakłada 1 Rozdarcia",
+      "pl": "[OnSucceedAttackHead] nakłada 1 Rozerwania",
       "kr_sha256": "5061289d28f944bab63abeb751e36042c2efde1af10b0f935d90e5399d4289f3",
       "en_sha256": "99daaee53c6363421bb79cb700ec5aebb11c8400e9a42af531edd5dae13cc2ea",
       "origin": "ai"
@@ -289,13 +289,13 @@
       "en_sha256": "9349619170d1fc6ac19acf4486d7c073825d2e8f595d33803c8dc6b1f8a98c3b"
     },
     "dataList[id=852102].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttackHead] nakłada 3 Rozdarcia",
+      "pl": "[OnSucceedAttackHead] nakłada 3 Rozerwania",
       "kr_sha256": "9985392761e5d94da2127f045060fd98a62248167749ff9a61d8d2040de0a5bb",
       "en_sha256": "a578d395d7cf028a704188d389e6289ec0f47f245590dc17f7ac384a10464eb6",
       "origin": "ai"
     },
     "dataList[id=852102].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada +3 Licznik Rozdarcia",
+      "pl": "[OnSucceedAttack] nakłada +3 Licznik Rozerwania",
       "kr_sha256": "54c53d9775387080838ea1ae8cfcc4493142066fa699231c34cc1cb37236028b",
       "en_sha256": "6aba208827d141b3d4e7eeb303eaee97849b859641ec326afe806bbcafb4b941",
       "origin": "ai"
@@ -306,13 +306,13 @@
       "en_sha256": "eef3fc174cdfbdd2502346af0b9a203c0e068832776d43befc815752f6735fbf"
     },
     "dataList[id=852103].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada +2 Licznik Rozdarcia",
+      "pl": "[OnSucceedAttack] nakłada +2 Licznik Rozerwania",
       "kr_sha256": "d49a61b9617284b0496bbe4ae0d0049f69b9b78433abaf209e7ec215097bc177",
       "en_sha256": "1e324e5c66da9c3c7abab6f1cdd87899c5f35f97336d6fbd80aa3947bb5ce617",
       "origin": "ai"
     },
     "dataList[id=852103].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttackHead] zadaje obrażenia HP równe Sile Rozdarcia\nusuwa całe Rozdarcie z celu.",
+      "pl": "[OnSucceedAttackHead] zadaje obrażenia HP równe Sile Rozerwania\nusuwa całe Rozerwanie z celu.",
       "kr_sha256": "064f7eb7b172b517fbab2e6d8778011ce2a31e672dc3a0ddbe133c2589c9b7ea",
       "en_sha256": "2d32076982412af4c8c5da1dbf11adaa0663b00973d17ea73522489265d80ab2",
       "origin": "ai"
@@ -329,7 +329,7 @@
       "en_sha256": "208528a9841f9f658ea55928edbcf921ea71461600e19a9caefa172e73faab88"
     },
     "dataList[id=852301].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttackHead] nakłada 3 Rozdarcia",
+      "pl": "[OnSucceedAttackHead] nakłada 3 Rozerwania",
       "kr_sha256": "9985392761e5d94da2127f045060fd98a62248167749ff9a61d8d2040de0a5bb",
       "en_sha256": "a578d395d7cf028a704188d389e6289ec0f47f245590dc17f7ac384a10464eb6",
       "origin": "ai"
@@ -340,7 +340,7 @@
       "en_sha256": "5cdd9c9c80c760252e31137125045d478bbd4ffc82b89c6448d5d967c79df0b8"
     },
     "dataList[id=852302].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttackHead] nakłada 3 Rozdarcia",
+      "pl": "[OnSucceedAttackHead] nakłada 3 Rozerwania",
       "kr_sha256": "9985392761e5d94da2127f045060fd98a62248167749ff9a61d8d2040de0a5bb",
       "en_sha256": "a578d395d7cf028a704188d389e6289ec0f47f245590dc17f7ac384a10464eb6",
       "origin": "ai"

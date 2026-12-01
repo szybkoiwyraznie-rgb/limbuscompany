@@ -91,7 +91,7 @@
       "origin": "ai"
     },
     "dataList[id=1006].desc": {
-      "pl": "W pierwszej turze każdej walki nakłada 1 Podpalenie na wszystkich wrogach (5 wywołań)",
+      "pl": "W pierwszej turze każdej walki nakłada 1 Oparzenie na wszystkich wrogach (5 wywołań)",
       "kr_sha256": "2cc8948dca541b966981faf5fd26088e7bff54e1ae5533736ae38a57f5856960",
       "en_sha256": "e162989ae68292725746e047e401b4d76ea1a8ba0c63ca3d97961d849c905e2c",
       "origin": "ai"
@@ -103,7 +103,7 @@
       "origin": "ai"
     },
     "dataList[id=1006].simpleDesc[abilityID=1006].simpleDesc": {
-      "pl": "Nakłada 1 Podpalenie",
+      "pl": "Nakłada 1 Oparzenie",
       "kr_sha256": "2727e873cc996f6cdb05564d26e0e96520916a6f8bbd0b3130c28844eb9c4e5f",
       "en_sha256": "52b1283518d4c70785af0667326fff1b7867804c9b63e39fd2cedc6bf19f405d",
       "origin": "ai"
@@ -391,7 +391,7 @@
       "origin": "ai"
     },
     "dataList[id=1037].name": {
-      "pl": "Pieczęć Korporacji N",
+      "pl": "Pieczęć N Corp.",
       "kr_sha256": "1837ad8f705143e457cde0e67a3bd830bbf2bbbb55d6abfc408f386eb17af7d6",
       "en_sha256": "3631c4e6802fc273130d4df1d6ed1bc1628b1c55a74a9a4f9bb836357e3a5a7f",
       "origin": "ai"
@@ -565,7 +565,7 @@
       "origin": "ai"
     },
     "dataList[id=1049].desc": {
-      "pl": "Przy nakładaniu Wstrząsu Umiejętnością, 50% szans na nałożenie 1 dodatkowego.",
+      "pl": "Przy nakładaniu Drżenia Umiejętnością, 50% szans na nałożenie 1 dodatkowego.",
       "kr_sha256": "8bd875aa05bc1682b714f1eb2813dfdbb26dfb9abc8c582d4d6afcb5488e862d",
       "en_sha256": "e5468dc9e86116c32217ebf53920d8bc9008713c7500538d5d76c946717a28ce",
       "origin": "ai"
@@ -577,7 +577,7 @@
       "origin": "ai"
     },
     "dataList[id=1049].simpleDesc[abilityID=1049].simpleDesc": {
-      "pl": "Nakłada 1 dodatkowy Wstrząs",
+      "pl": "Nakłada 1 dodatkowe Drżenie",
       "kr_sha256": "01d5dc5d4fc19dd91e2352dce70a73ad85f5914f2b329a6a298a848498da1865",
       "en_sha256": "2d6d142cb70ed9ed59eb9be4d817b10fda9524ef1e196a3299857ee18b77df8c",
       "origin": "ai"
@@ -637,7 +637,7 @@
       "origin": "ai"
     },
     "dataList[id=1052].simpleDesc[abilityID=1052].simpleDesc": {
-      "pl": "Nakładając Podpalenie Umiejętnością, dodaje +5 do Licznika Podpalenia.",
+      "pl": "Nakładając Oparzenie Umiejętnością, dodaje +5 do Licznika Oparzenia.",
       "kr_sha256": "14fe2c0bd6aeba64767182d35cf9f403dd0e7f17f7e71a80120fd131edb51712",
       "en_sha256": "43cbab253d92c4e8c822e969befcd9f0b8f9b45572b169adc2088b1d03e99c57",
       "origin": "ai"
@@ -655,7 +655,7 @@
       "origin": "ai"
     },
     "dataList[id=1053].simpleDesc[abilityID=1053].simpleDesc": {
-      "pl": "Nakładając Rozdarcie Umiejętnością, dodaje +5 do Licznika Rozdarcia.",
+      "pl": "Nakładając Rozerwanie Umiejętnością, dodaje +5 do Licznika Rozerwania.",
       "kr_sha256": "e5b52f695889b3a3b880a155fff744dcad8bf93ba06ccc5701f0e2dcbea2b817",
       "en_sha256": "482b67a9b7e07f8e3ffe8c2e656244b3bdaf6c58ae7d5373015e51ee9c7ac774",
       "origin": "ai"

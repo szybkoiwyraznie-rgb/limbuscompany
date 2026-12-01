@@ -13,13 +13,13 @@
       "origin": "ai"
     },
     "dataList[id=19812].simpleDesc[abilityID=19812].simpleDesc": {
-      "pl": "Wywołuje Wyładowanie Wstrząsu na celu",
+      "pl": "Wywołuje Wyładowanie Drżenia na celu",
       "kr_sha256": "0686dfd485c79e7d48f4990e893ee0bcc446d63b6e5bba18bacec08f99223b94",
       "en_sha256": "987459b78fd04a7068f5d287493569e1e72bb1e7e7cf7eb097b2d831b986956b",
       "origin": "ai"
     },
     "dataList[id=19813].desc": {
-      "pl": "[Efekt wyłącznie dla Tożsamości na Przydziałach <style=\"upgradeHighlight\">#2</style>, #3]\n\nGdy HP spadłoby do 0, nie spada poniżej 1 i natychmiast leczy 80% Maks. HP. Dochodzi do siebie z Przełamania (wywołuje 1 raz na walkę na Tożsamość, zaokrąglenie w górę)\nPo wywołaniu efektu tego Daru E.G.O od następnej tury do końca walki na początku tury zyskuje 2 [Enhancement] i 1 [Vulnerable]\nJeżeli dotknięta jednostka jest pracownikiem T Corp., przy zdobywaniu [TimeRentalTwoPersonality] zyskuje 1 dodatkowo\nJeżeli dotknięta jednostka jest pracownikiem T Corp. i cel posiada [TimeSuspend], Umiejętności ataku zadają +<style=\"upgradeHighlight\">12,5</style>% obrażeń",
+      "pl": "[Efekt wyłącznie dla Tożsamości na Przydziałach <style=\"upgradeHighlight\">#2</style>, #3]\n\nGdy HP spadłoby do 0, nie spada poniżej 1 i natychmiast leczy 80% Maks. HP. Dochodzi do siebie z Przełamania (wywołuje 1 raz na walkę na Tożsamość, zaokrąglenie w górę)\nPo wywołaniu efektu tego E.G.O Gift od następnej tury do końca walki na początku tury zyskuje 2 [Enhancement] i 1 [Vulnerable]\nJeżeli dotknięta jednostka jest pracownikiem T Corp., przy zdobywaniu [TimeRentalTwoPersonality] zyskuje 1 dodatkowo\nJeżeli dotknięta jednostka jest pracownikiem T Corp. i cel posiada [TimeSuspend], Umiejętności ataku zadają +<style=\"upgradeHighlight\">12,5</style>% obrażeń",
       "kr_sha256": "a22e594f7519ea4ff2e0699eb9ff2330a50af207dbc288fd2b0ef7ea9b4f9365",
       "en_sha256": "1a9b89279a655481716836c66467452d9de3466f5ba6605872925c3ee5942db2",
       "origin": "ai"
@@ -61,7 +61,7 @@
       "origin": "ai"
     },
     "dataList[id=19814].simpleDesc[abilityID=19814].simpleDesc": {
-      "pl": "Wywołuje Splątanie Amplitudy w Wstrząs - Dystrybucja",
+      "pl": "Wywołuje Splątanie Amplitudy w Drżenie - Dystrybucja",
       "kr_sha256": "6655fe7bd0ef4a2f07bccbd4e0a6c2b61bef2da9a914298f6187a61cec01c434",
       "en_sha256": "9aee5f5cfcdad85d7ad5f1a144e066d7d64d49f191e4f5248e56993ea07ca9ae",
       "origin": "ai"
@@ -79,13 +79,13 @@
       "origin": "ai"
     },
     "dataList[id=29812].simpleDesc[abilityID=29812].simpleDesc": {
-      "pl": "Wywołuje Wyładowanie Wstrząsu na celu",
+      "pl": "Wywołuje Wyładowanie Drżenia na celu",
       "kr_sha256": "0686dfd485c79e7d48f4990e893ee0bcc446d63b6e5bba18bacec08f99223b94",
       "en_sha256": "987459b78fd04a7068f5d287493569e1e72bb1e7e7cf7eb097b2d831b986956b",
       "origin": "ai"
     },
     "dataList[id=29813].desc": {
-      "pl": "[Efekt wyłącznie dla Tożsamości na Przydziałach <style=\"upgradeHighlight\">#1</style>, #2, #3]\n\nGdy HP spadłoby do 0, nie spada poniżej 1 i natychmiast leczy 80% Maks. HP. Dochodzi do siebie z Przełamania (wywołuje 1 raz na walkę na Tożsamość, zaokrąglenie w górę)\nPo wywołaniu efektu tego Daru E.G.O od następnej tury do końca walki na początku tury <style=\"upgradeHighlight\">zyskuje 2 [Enhancement]</style>\nJeżeli dotknięta jednostka jest pracownikiem T Corp., przy zdobywaniu [TimeRentalTwoPersonality] zyskuje <style=\"upgradeHighlight\">2</style> dodatkowo\nJeżeli dotknięta jednostka jest pracownikiem T Corp. i cel posiada [TimeSuspend], Umiejętności ataku zadają +<style=\"upgradeHighlight\">15</style>% obrażeń",
+      "pl": "[Efekt wyłącznie dla Tożsamości na Przydziałach <style=\"upgradeHighlight\">#1</style>, #2, #3]\n\nGdy HP spadłoby do 0, nie spada poniżej 1 i natychmiast leczy 80% Maks. HP. Dochodzi do siebie z Przełamania (wywołuje 1 raz na walkę na Tożsamość, zaokrąglenie w górę)\nPo wywołaniu efektu tego E.G.O Gift od następnej tury do końca walki na początku tury <style=\"upgradeHighlight\">zyskuje 2 [Enhancement]</style>\nJeżeli dotknięta jednostka jest pracownikiem T Corp., przy zdobywaniu [TimeRentalTwoPersonality] zyskuje <style=\"upgradeHighlight\">2</style> dodatkowo\nJeżeli dotknięta jednostka jest pracownikiem T Corp. i cel posiada [TimeSuspend], Umiejętności ataku zadają +<style=\"upgradeHighlight\">15</style>% obrażeń",
       "kr_sha256": "fc833b8be919d11083bd9963b6df810cfe6e99f8213912badf780751a5b7177e",
       "en_sha256": "ab07800b723d5d1a4e141d0207bd95b5bb76c9c13ccfdfd8b53dfc2b5ef24b91",
       "origin": "ai"
@@ -127,7 +127,7 @@
       "origin": "ai"
     },
     "dataList[id=29814].simpleDesc[abilityID=29814].simpleDesc": {
-      "pl": "Wywołuje Splątanie Amplitudy w Wstrząs - Dystrybucja",
+      "pl": "Wywołuje Splątanie Amplitudy w Drżenie - Dystrybucja",
       "kr_sha256": "6655fe7bd0ef4a2f07bccbd4e0a6c2b61bef2da9a914298f6187a61cec01c434",
       "en_sha256": "9aee5f5cfcdad85d7ad5f1a144e066d7d64d49f191e4f5248e56993ea07ca9ae",
       "origin": "ai"
@@ -145,13 +145,13 @@
       "origin": "ai"
     },
     "dataList[id=9812].simpleDesc[abilityID=9812].simpleDesc": {
-      "pl": "Wywołuje Wyładowanie Wstrząsu na celu",
+      "pl": "Wywołuje Wyładowanie Drżenia na celu",
       "kr_sha256": "0686dfd485c79e7d48f4990e893ee0bcc446d63b6e5bba18bacec08f99223b94",
       "en_sha256": "987459b78fd04a7068f5d287493569e1e72bb1e7e7cf7eb097b2d831b986956b",
       "origin": "ai"
     },
     "dataList[id=9813].desc": {
-      "pl": "[Efekt wyłącznie dla Tożsamości na Przydziale #3]\n\nGdy HP spadłoby do 0, nie spada poniżej 1 i natychmiast leczy 80% Maks. HP. Dochodzi do siebie z Przełamania (wywołuje 1 raz na walkę na Tożsamość, zaokrąglenie w górę)\nPo wywołaniu efektu tego Daru E.G.O od następnej tury do końca walki na początku tury zyskuje 2 [Enhancement] i 1 [Vulnerable]\nJeżeli dotknięta jednostka jest pracownikiem T Corp., przy zdobywaniu [TimeRentalTwoPersonality] zyskuje 1 dodatkowo\nJeżeli dotknięta jednostka jest pracownikiem T Corp. i cel posiada [TimeSuspend], Umiejętności ataku zadają +10% obrażeń",
+      "pl": "[Efekt wyłącznie dla Tożsamości na Przydziale #3]\n\nGdy HP spadłoby do 0, nie spada poniżej 1 i natychmiast leczy 80% Maks. HP. Dochodzi do siebie z Przełamania (wywołuje 1 raz na walkę na Tożsamość, zaokrąglenie w górę)\nPo wywołaniu efektu tego E.G.O Gift od następnej tury do końca walki na początku tury zyskuje 2 [Enhancement] i 1 [Vulnerable]\nJeżeli dotknięta jednostka jest pracownikiem T Corp., przy zdobywaniu [TimeRentalTwoPersonality] zyskuje 1 dodatkowo\nJeżeli dotknięta jednostka jest pracownikiem T Corp. i cel posiada [TimeSuspend], Umiejętności ataku zadają +10% obrażeń",
       "kr_sha256": "9dc150fa54d06e06fdc572d6d44653185b2b11a4a5824909eb13484a829a2faf",
       "en_sha256": "82c8eb47e910cd6f761052ea139adcb8c41f4283b1ce7caf9e0a5bedaaadcd85",
       "origin": "ai"
@@ -193,7 +193,7 @@
       "origin": "ai"
     },
     "dataList[id=9814].simpleDesc[abilityID=9814].simpleDesc": {
-      "pl": "Wywołuje Splątanie Amplitudy w Wstrząs - Dystrybucja",
+      "pl": "Wywołuje Splątanie Amplitudy w Drżenie - Dystrybucja",
       "kr_sha256": "6655fe7bd0ef4a2f07bccbd4e0a6c2b61bef2da9a914298f6187a61cec01c434",
       "en_sha256": "9aee5f5cfcdad85d7ad5f1a144e066d7d64d49f191e4f5248e56993ea07ca9ae",
       "origin": "ai"

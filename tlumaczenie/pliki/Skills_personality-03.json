@@ -4229,13 +4229,13 @@
       "origin": "ai"
     },
     "dataList[id=1031605].levelList[level=3].coinlist[#2].coindescs[#2].desc": {
-      "pl": "Zadaje +(40 / odporność celu na Kłucie)% obrażeń (maks. 80%, zaokrąglone w dół)",
+      "pl": "Zadaje +(40 / odporność celu na Przebicie)% obrażeń (maks. 80%, zaokrąglone w dół)",
       "kr_sha256": "18fb0779b3dca549e9bafe1a77b2fcc9a507350a0621459c1cbecfc77612ce77",
       "en_sha256": "09a40ec1d4e14053d1bd4fedb5a7e21467e7cd3e38ce6591906edef1c0ccec97",
       "origin": "ai"
     },
     "dataList[id=1031605].levelList[level=3].coinlist[#2].coindescs[#2].summary": {
-      "pl": "Zadaje więcej obrażeń im niższa jest odporność celu na Kłucie",
+      "pl": "Zadaje więcej obrażeń im niższa jest odporność celu na Przebicie",
       "kr_sha256": "4297b58b8450826a2627c9e003d8da2a03f45f867a9f055e1d9599028527984f",
       "en_sha256": "6a6cf07e86432878e015918d7b71f18b36e7a15ceba3eadd57c3fc6f786266c9",
       "origin": "ai"
@@ -4277,13 +4277,13 @@
       "origin": "ai"
     },
     "dataList[id=1031605].levelList[level=3].coinlist[#2].coindescs[#6].desc": {
-      "pl": "[OnSucceedAttack] Zadaje obrażenia Kłucia równe ([WedgeMarkGreen] celu x 7)% końcowych obrażeń tej monety (maks. 56%)",
+      "pl": "[OnSucceedAttack] Zadaje obrażenia Przebicia równe ([WedgeMarkGreen] celu x 7)% końcowych obrażeń tej monety (maks. 56%)",
       "kr_sha256": "25ba1968e48885a73bfb16d80de58fa58391a9bc7f974abdc837d22779d82778",
       "en_sha256": "c5d82e89898363a82122921bd532d2c74e9643102f82eb3a440cc26bc3d07c8d",
       "origin": "ai"
     },
     "dataList[id=1031605].levelList[level=3].coinlist[#2].coindescs[#6].summary": {
-      "pl": "[OnSucceedAttack] Zadaje obrażenia Kłucia proporcjonalnie do [WedgeMarkGreen] celu",
+      "pl": "[OnSucceedAttack] Zadaje obrażenia Przebicia proporcjonalnie do [WedgeMarkGreen] celu",
       "kr_sha256": "423a4f0ce7b01c1667866517244365808ecb51cfbd3314f7ca04d1c7bcf685a3",
       "en_sha256": "e38c1c44e464776cb3a035527a575a187ac7b1df867f9c822ac3112647d85a10",
       "origin": "ai"
@@ -4348,13 +4348,13 @@
       "origin": "ai"
     },
     "dataList[id=1031605].levelList[level=4].coinlist[#2].coindescs[#2].desc": {
-      "pl": "Zadaje +(40 / odporność celu na Kłucie)% obrażeń (maks. 80%, zaokrąglone w dół)",
+      "pl": "Zadaje +(40 / odporność celu na Przebicie)% obrażeń (maks. 80%, zaokrąglone w dół)",
       "kr_sha256": "18fb0779b3dca549e9bafe1a77b2fcc9a507350a0621459c1cbecfc77612ce77",
       "en_sha256": "09a40ec1d4e14053d1bd4fedb5a7e21467e7cd3e38ce6591906edef1c0ccec97",
       "origin": "ai"
     },
     "dataList[id=1031605].levelList[level=4].coinlist[#2].coindescs[#2].summary": {
-      "pl": "Zadaje więcej obrażeń im niższa jest odporność celu na Kłucie",
+      "pl": "Zadaje więcej obrażeń im niższa jest odporność celu na Przebicie",
       "kr_sha256": "4297b58b8450826a2627c9e003d8da2a03f45f867a9f055e1d9599028527984f",
       "en_sha256": "6a6cf07e86432878e015918d7b71f18b36e7a15ceba3eadd57c3fc6f786266c9",
       "origin": "ai"
@@ -4396,13 +4396,13 @@
       "origin": "ai"
     },
     "dataList[id=1031605].levelList[level=4].coinlist[#2].coindescs[#6].desc": {
-      "pl": "[OnSucceedAttack] Zadaje obrażenia Kłucia równe ([WedgeMarkGreen] celu x 7)% końcowych obrażeń tej monety (maks. 56%)",
+      "pl": "[OnSucceedAttack] Zadaje obrażenia Przebicia równe ([WedgeMarkGreen] celu x 7)% końcowych obrażeń tej monety (maks. 56%)",
       "kr_sha256": "25ba1968e48885a73bfb16d80de58fa58391a9bc7f974abdc837d22779d82778",
       "en_sha256": "c5d82e89898363a82122921bd532d2c74e9643102f82eb3a440cc26bc3d07c8d",
       "origin": "ai"
     },
     "dataList[id=1031605].levelList[level=4].coinlist[#2].coindescs[#6].summary": {
-      "pl": "[OnSucceedAttack] Zadaje obrażenia Kłucia proporcjonalnie do [WedgeMarkGreen] celu",
+      "pl": "[OnSucceedAttack] Zadaje obrażenia Przebicia proporcjonalnie do [WedgeMarkGreen] celu",
       "kr_sha256": "423a4f0ce7b01c1667866517244365808ecb51cfbd3314f7ca04d1c7bcf685a3",
       "en_sha256": "e38c1c44e464776cb3a035527a575a187ac7b1df867f9c822ac3112647d85a10",
       "origin": "ai"

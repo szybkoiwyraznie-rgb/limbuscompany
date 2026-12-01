@@ -12,33 +12,33 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Wystąpienia w tej części: ×86 w 12 spotkaniach (poz. 50) · też jako wsparcie.*
 
-| Parametr          | Wartość                                                                                                                                                  |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | 55                                                                                                                                                       |
-| HP                | 16 (+1,12 za poziom)                                                                                                                                     |
-| Szybkość          | 2–3                                                                                                                                                      |
-| Sloty akcji       | start: 1/1/1/1 · maks. 1                                                                                                                                 |
-| Progi przełamania | 60% / 0%                                                                                                                                                 |
-| Odporności        | Cięcie ×1,2; Kłucie ×1,2; Obuch ×1,2; Lenistwo ×1,25; Obżar. ×1,25; Przygnębienie ×1,5 (Słaba); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                         |
+| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | 55                                                                                                                                                              |
+| HP                | 16 (+1,12 za poziom)                                                                                                                                            |
+| Szybkość          | 2–3                                                                                                                                                             |
+| Sloty akcji       | start: 1/1/1/1 · maks. 1                                                                                                                                        |
+| Progi przełamania | 60% / 0%                                                                                                                                                        |
+| Odporności        | Cięcie ×1,2; Przebicie ×1,2; Uderzenie ×1,2; Lenistwo ×1,25; Obżar. ×1,25; Przygnębienie ×1,5 (Słaba); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Standardowy Wróg
 
 ##### Umiejętność: Grzmotnięcie
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          3 |         +5 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Pycha  | Uderzenie |          3 |         +5 |      1 |    1 |
 
 ##### Umiejętność: Rozszarpanie
 
-| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Obuch |          3 |         +3 |      2 |    1 |
+| Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Uderzenie |          3 |         +3 |      2 |    1 |
 
 **Pasywki:**
 
 - **Groza Głębin** — nakłada o 2 więcej Siły [Zatonięcie] przy trafieniu celów bez [Zatonięcie]
-- **Raj Znamienia Głębin** — gdy jednostka znajduje się na [Piętno Morza Otchłani]: zyskuje Moc Starcia +2, a nakładane przy trafieniu [Uszkodzenie Nerwów] są podwojone
+- **Raj Znamienia Głębin** — gdy jednostka znajduje się na [Piętno Morza Otchłani]: zyskuje Moc Starcia +2, a nakładane przy trafieniu [Uszkodzenie nerwów] są podwojone
 
 ### Etap 4 · Statek Masas
 
@@ -50,14 +50,14 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Wystąpienia w tej części: ×106 w 10 spotkaniach (poz. 48) · też jako wsparcie.*
 
-| Parametr          | Wartość                                                                                                                                                  |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | 55                                                                                                                                                       |
-| HP                | 20 (+1,2 za poziom)                                                                                                                                      |
-| Szybkość          | 3–5                                                                                                                                                      |
-| Sloty akcji       | start: 1/1/1/1 · maks. 1                                                                                                                                 |
-| Progi przełamania | 60% / 0%                                                                                                                                                 |
-| Odporności        | Cięcie ×1,5; Kłucie ×1,5; Obuch ×1,5; Lenistwo ×1,25; Obżar. ×1,25; Przygnębienie ×1,5 (Słaba); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                         |
+| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | 55                                                                                                                                                              |
+| HP                | 20 (+1,2 za poziom)                                                                                                                                             |
+| Szybkość          | 3–5                                                                                                                                                             |
+| Sloty akcji       | start: 1/1/1/1 · maks. 1                                                                                                                                        |
+| Progi przełamania | 60% / 0%                                                                                                                                                        |
+| Odporności        | Cięcie ×1,5; Przebicie ×1,5; Uderzenie ×1,5; Lenistwo ×1,25; Obżar. ×1,25; Przygnębienie ×1,5 (Słaba); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Standardowy Wróg
 
@@ -87,14 +87,14 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 57).*
 
-| Parametr          | Wartość                                                                                                                                       |
-| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | 55                                                                                                                                            |
-| HP                | 40 (+5 za poziom)                                                                                                                             |
-| Szybkość          | 1–1                                                                                                                                           |
-| Sloty akcji       | start: 1/1/1/1 · maks. 1                                                                                                                      |
-| Progi przełamania | 60% / 0%                                                                                                                                      |
-| Odporności        | Cięcie ×0,8; Kłucie ×0,8; Obuch ×0,8; Gniew ×0,8; Żądza ×0,8; Przygnębienie ×1,25; Zazdrość ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                              |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | 55                                                                                                                                                   |
+| HP                | 40 (+5 za poziom)                                                                                                                                    |
+| Szybkość          | 1–1                                                                                                                                                  |
+| Sloty akcji       | start: 1/1/1/1 · maks. 1                                                                                                                             |
+| Progi przełamania | 60% / 0%                                                                                                                                             |
+| Odporności        | Cięcie ×0,8; Przebicie ×0,8; Uderzenie ×0,8; Gniew ×0,8; Żądza ×0,8; Przygnębienie ×1,25; Zazdrość ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Standardowy Wróg
 
@@ -118,18 +118,18 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Pasywki:**
 
-- **Oczekiwanie na rozkaz** — w stanie [Stan Oczekiwania] nie używa Umiejętności ataku, dopóki nie otrzyma obrażeń.
+- **Oczekiwanie na rozkaz** — w stanie [Oczekiwanie na rozkaz] nie używa Umiejętności ataku, dopóki nie otrzyma obrażeń.
 
-gdy jednostka otrzyma obrażenia w stanie [Stan Oczekiwania], przechodzi w stan [Stan Bojowy] i od następnej tury używa Umiejętności ataku
-- **Wejście do walki** — na początku tury w stanie [Stan Bojowy]:
-- nakłada 3 [Uszkodzenie Nerwów] wszystkim wrogom z mniej niż 15 [Uszkodzenie Nerwów]
+gdy jednostka otrzyma obrażenia w stanie [Oczekiwanie na rozkaz], przechodzi w stan [Wejście do walki] i od następnej tury używa Umiejętności ataku
+- **Wejście do walki** — na początku tury w stanie [Wejście do walki]:
+- nakłada 3 [Uszkodzenie nerwów] wszystkim wrogom z mniej niż 15 [Uszkodzenie nerwów]
 - Minimalna i Maksymalna Szybkość +3
 zyskuje 1 [Wzrost Poziomu Ataku] za każde 10% brakującego HP (maks. 8)
 
-na koniec tury w stanie [Stan Bojowy], otrzymuje stałe obrażenia równe 10% HP
-- **Odruch przetrwania** — podczas Starcia z celem albo przy trafieniu Atakiem Jednostronnym, nakłada 2 [Uszkodzenie Nerwów] na cel
-- jeżeli jednostka znajduje się na [Piętno Morza Otchłani], nakłada dodatkowo 1 [Uszkodzenie Nerwów]
-- **Raj Znamienia Głębin** — gdy jednostka znajduje się na [Piętno Morza Otchłani]: zyskuje Moc Końcowa +2 i Moc Monety +2, a nakładane przy trafieniu [Uszkodzenie Nerwów] są podwojone
+na koniec tury w stanie [Wejście do walki], otrzymuje stałe obrażenia równe 10% HP
+- **Odruch przetrwania** — podczas Starcia z celem albo przy trafieniu Atakiem Jednostronnym, nakłada 2 [Uszkodzenie nerwów] na cel
+- jeżeli jednostka znajduje się na [Piętno Morza Otchłani], nakłada dodatkowo 1 [Uszkodzenie nerwów]
+- **Raj Znamienia Głębin** — gdy jednostka znajduje się na [Piętno Morza Otchłani]: zyskuje Moc Końcowa +2 i Moc Monety +2, a nakładane przy trafieniu [Uszkodzenie nerwów] są podwojone
 
 ### Etap 6 · Inkwizytor
 
@@ -152,13 +152,13 @@ na koniec tury w stanie [Stan Bojowy], otrzymuje stałe obrażenia równe 10% HP
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                                  |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                        |
-| HP                | 20 (+1,2 za poziom)                                                                                                                                      |
-| Szybkość          | 3–5                                                                                                                                                      |
-| Progi przełamania | 60% / 0%                                                                                                                                                 |
-| Odporności        | Cięcie ×1,5; Kłucie ×1,5; Obuch ×1,5; Lenistwo ×1,25; Obżar. ×1,25; Przygnębienie ×1,5 (Słaba); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                         |
+| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                               |
+| HP                | 20 (+1,2 za poziom)                                                                                                                                             |
+| Szybkość          | 3–5                                                                                                                                                             |
+| Progi przełamania | 60% / 0%                                                                                                                                                        |
+| Odporności        | Cięcie ×1,5; Przebicie ×1,5; Uderzenie ×1,5; Lenistwo ×1,25; Obżar. ×1,25; Przygnębienie ×1,5 (Słaba); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -191,27 +191,27 @@ na koniec tury w stanie [Stan Bojowy], otrzymuje stałe obrażenia równe 10% HP
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                                  |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                        |
-| HP                | 16 (+1,12 za poziom)                                                                                                                                     |
-| Szybkość          | 2–3                                                                                                                                                      |
-| Progi przełamania | 60% / 0%                                                                                                                                                 |
-| Odporności        | Cięcie ×1,2; Kłucie ×1,2; Obuch ×1,2; Lenistwo ×1,25; Obżar. ×1,25; Przygnębienie ×1,5 (Słaba); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                         |
+| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                               |
+| HP                | 16 (+1,12 za poziom)                                                                                                                                            |
+| Szybkość          | 2–3                                                                                                                                                             |
+| Progi przełamania | 60% / 0%                                                                                                                                                        |
+| Odporności        | Cięcie ×1,2; Przebicie ×1,2; Uderzenie ×1,2; Lenistwo ×1,25; Obżar. ×1,25; Przygnębienie ×1,5 (Słaba); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
 ##### Umiejętność: Grzmotnięcie
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          3 |         +5 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Pycha  | Uderzenie |          3 |         +5 |      1 |    1 |
 
 ##### Umiejętność: Rozszarpanie
 
-| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Obuch |          3 |         +3 |      2 |    1 |
+| Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Uderzenie |          3 |         +3 |      2 |    1 |
 
 #### Fundator z Głębin
 
@@ -230,27 +230,27 @@ na koniec tury w stanie [Stan Bojowy], otrzymuje stałe obrażenia równe 10% HP
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                                  |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                        |
-| HP                | 36 (+2,8 za poziom)                                                                                                                                      |
-| Szybkość          | 2–3                                                                                                                                                      |
-| Progi przełamania | 40% / 0%                                                                                                                                                 |
-| Odporności        | Cięcie ×1,2; Kłucie ×1,2; Obuch ×1,2; Lenistwo ×1,25; Obżar. ×1,25; Przygnębienie ×1,5 (Słaba); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                         |
+| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                               |
+| HP                | 36 (+2,8 za poziom)                                                                                                                                             |
+| Szybkość          | 2–3                                                                                                                                                             |
+| Progi przełamania | 40% / 0%                                                                                                                                                        |
+| Odporności        | Cięcie ×1,2; Przebicie ×1,2; Uderzenie ×1,2; Lenistwo ×1,25; Obżar. ×1,25; Przygnębienie ×1,5 (Słaba); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
 ##### Umiejętność: Rozdzierające ugryzienie
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          3 |         +3 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Pycha  | Uderzenie |          3 |         +3 |      2 |    1 |
 
 ##### Umiejętność: Nieustanne pożeranie
 
-| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Obuch |          2 |         +3 |      3 |    1 |
+| Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Uderzenie |          2 |         +3 |      3 |    1 |
 
 #### Miotacz z Głębin
 
@@ -269,27 +269,27 @@ na koniec tury w stanie [Stan Bojowy], otrzymuje stałe obrażenia równe 10% HP
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                       |
-| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                             |
-| HP                | 18 (+1,6 za poziom)                                                                                                                           |
-| Szybkość          | 1–2                                                                                                                                           |
-| Progi przełamania | 40% / 0%                                                                                                                                      |
-| Odporności        | Cięcie ×1,2; Kłucie ×1,2; Obuch ×1,2; Gniew ×0,8; Żądza ×0,8; Przygnębienie ×1,25; Zazdrość ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                              |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                    |
+| HP                | 18 (+1,6 za poziom)                                                                                                                                  |
+| Szybkość          | 1–2                                                                                                                                                  |
+| Progi przełamania | 40% / 0%                                                                                                                                             |
+| Odporności        | Cięcie ×1,2; Przebicie ×1,2; Uderzenie ×1,2; Gniew ×0,8; Żądza ×0,8; Przygnębienie ×1,25; Zazdrość ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
 ##### Umiejętność: Przebicie życia
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Kłucie |          4 |         +2 |      3 |    3 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Pycha  | Przebicie |          4 |         +2 |      3 |    3 |
 
 ##### Umiejętność: Wytrysk
 
-| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Kłucie |          4 |         +3 |      3 |    3 |
+| Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Przebicie |          4 |         +3 |      3 |    3 |
 
 ### Etap 7 · Obracający się Zegar
 
@@ -316,13 +316,13 @@ na koniec tury w stanie [Stan Bojowy], otrzymuje stałe obrażenia równe 10% HP
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                                  |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                        |
-| HP                | 67 (+2,29 za poziom)                                                                                                                                     |
-| Szybkość          | 1–4                                                                                                                                                      |
-| Progi przełamania | 60% / 0%                                                                                                                                                 |
-| Odporności        | Cięcie ×1,1; Kłucie ×1,1; Obuch ×1,1; Lenistwo ×1,25; Obżar. ×1,25; Przygnębienie ×1,5 (Słaba); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                         |
+| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                               |
+| HP                | 67 (+2,29 za poziom)                                                                                                                                            |
+| Szybkość          | 1–4                                                                                                                                                             |
+| Progi przełamania | 60% / 0%                                                                                                                                                        |
+| Odporności        | Cięcie ×1,1; Przebicie ×1,1; Uderzenie ×1,1; Lenistwo ×1,25; Obżar. ×1,25; Przygnębienie ×1,5 (Słaba); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -340,9 +340,9 @@ na koniec tury w stanie [Stan Bojowy], otrzymuje stałe obrażenia równe 10% HP
 
 ##### Umiejętność: Szybkie dźgnięcia
 
-| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Kłucie |          3 |         +5 |      2 |    1 |
+| Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Przebicie |          3 |         +5 |      2 |    1 |
 
 **Pasywki:**
 
@@ -369,21 +369,21 @@ na koniec tury w stanie [Stan Bojowy], otrzymuje stałe obrażenia równe 10% HP
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                                  |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                        |
-| HP                | 67 (+2,29 za poziom)                                                                                                                                     |
-| Szybkość          | 1–4                                                                                                                                                      |
-| Progi przełamania | 60% / 0%                                                                                                                                                 |
-| Odporności        | Cięcie ×1,1; Kłucie ×1,1; Obuch ×1,1; Lenistwo ×1,25; Obżar. ×1,25; Przygnębienie ×1,5 (Słaba); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                         |
+| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                               |
+| HP                | 67 (+2,29 za poziom)                                                                                                                                            |
+| Szybkość          | 1–4                                                                                                                                                             |
+| Progi przełamania | 60% / 0%                                                                                                                                                        |
+| Odporności        | Cięcie ×1,1; Przebicie ×1,1; Uderzenie ×1,1; Lenistwo ×1,25; Obżar. ×1,25; Przygnębienie ×1,5 (Słaba); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
 ##### Umiejętność: Wstrzyknięcie komórek
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          3 |         +6 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Przebicie |          3 |         +6 |      1 |    1 |
 
 ##### Umiejętność: Cięcie rozrywające (×2)
 
@@ -434,21 +434,21 @@ na koniec tury w stanie [Stan Bojowy], otrzymuje stałe obrażenia równe 10% HP
 
 ##### Umiejętność: Zjednoczona wola
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          3 |         +4 |      2 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Uderzenie |          3 |         +4 |      2 |    1 |
 
 ##### Umiejętność: Szerząca się błogość
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          3 |         +4 |      2 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Uderzenie |          3 |         +4 |      2 |    1 |
 
 ##### Umiejętność: Obrzęd wyzwolenia
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          4 |         +4 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Pycha  | Uderzenie |          4 |         +4 |      2 |    1 |
 
 ##### Umiejętność: Przystosowanie do środowiska
 
@@ -458,8 +458,8 @@ na koniec tury w stanie [Stan Bojowy], otrzymuje stałe obrażenia równe 10% HP
 
 **Pasywki:**
 
-- **Seaborn** — przy wejściu na etap, zyskuje 5 [Asymilacja Sea Terror]
-zamiast efektów [Spadek Poziomu Ataku] i [Spadek Poziomu Obrony] z [Asymilacja Sea Terror], zyskuje [Wzrost Poziomu Ataku] i [Wzrost Poziomu Obrony]
+- **Seaborn** — przy wejściu na etap, zyskuje 5 [Asymilacja Morskiego Postrachu]
+zamiast efektów [Spadek Poziomu Ataku] i [Spadek Poziomu Obrony] z [Asymilacja Morskiego Postrachu], zyskuje [Wzrost Poziomu Ataku] i [Wzrost Poziomu Obrony]
 - **Kult Głębin** — na początku tury, przywraca 3 SP za każdego ocalałego sojusznika
 - **Błona komórkowa** — jeżeli po otrzymaniu trafienia jednostka ma pozostałą Tarczę, nakłada 2 [Zatonięcie] na cel
 - **Stała panika** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
@@ -488,13 +488,13 @@ zamiast efektów [Spadek Poziomu Ataku] i [Spadek Poziomu Obrony] z [Asymilacja 
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                       |
-| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                             |
-| HP                | 40 (+5 za poziom)                                                                                                                             |
-| Szybkość          | 1–1                                                                                                                                           |
-| Progi przełamania | 60% / 0%                                                                                                                                      |
-| Odporności        | Cięcie ×0,8; Kłucie ×0,8; Obuch ×0,8; Gniew ×0,8; Żądza ×0,8; Przygnębienie ×1,25; Zazdrość ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                              |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                    |
+| HP                | 40 (+5 za poziom)                                                                                                                                    |
+| Szybkość          | 1–1                                                                                                                                                  |
+| Progi przełamania | 60% / 0%                                                                                                                                             |
+| Odporności        | Cięcie ×0,8; Przebicie ×0,8; Uderzenie ×0,8; Gniew ×0,8; Żądza ×0,8; Przygnębienie ×1,25; Zazdrość ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -547,7 +547,7 @@ zamiast efektów [Spadek Poziomu Ataku] i [Spadek Poziomu Obrony] z [Asymilacja 
 
 **Efekt Niskiego Morale:** Wszystkie odporności zmieniają się na „Zwykła”
 **Efekt Paniki:** Wszystkie odporności zmieniają się na „Zwykła”
-Podwaja ilość Siły [Podpalenie], [Krwawienie], [Wstrząs] oraz [Rozdarcie] zyskiwanej z efektów umiejętności
+Podwaja ilość Siły [Oparzenie], [Krwawienie], [Drżenie] oraz [Rozerwanie] zyskiwanej z efektów umiejętności
 
 *Opis:* Główne Ciało
 
@@ -564,7 +564,7 @@ Pewnego dnia przestał czuć między oddechami woń życia.*
 Szuka fal, karci je i ostatecznie doprowadza do ich zguby.*
 
 Po tym, jak przez głębie Amiyi przesmyknęły się słabe wspomnienia,  
-rycerz Seaborn wymierza wielką włócznię w wynurzone Sea Terrory.
+rycerz Seaborn wymierza wielką włócznię w wynurzone Morskie Postrachy.
 
 Drga, jakby czuł wstręt, lecz nie przestaje.
 
@@ -572,7 +572,7 @@ Drga, jakby czuł wstręt, lecz nie przestaje.
 "Nie wolno tak."  
 "To jest... ląd."
 
-Rycerz i Sea Terrory nie zdają się być po tej samej stronie.  
+Rycerz i Morskie Postrachy nie zdają się być po tej samej stronie.  
 Może da się z nim porozmawiać?
 
 **Wybór 1:** Przebijając się przez szał ryku, zwracamy się do rycerza.
@@ -636,7 +636,7 @@ Więc nie musieliśmy znosić lodowatej samotności w pojedynkę.*
 *Porażka:* *Szarża rycerza przebija wichr jak niepowstrzymana fala.  
 Samotności nie można było podzielić.*
 
-**Punkt wyboru 3** — Ostatni Rycerz i Rocinante
+**Punkt wyboru 3** — Ostatni Rycerz i Rosynant
 
 Rycerz dosiada dziko rżącego konia.  
 Włócznia wzniesiona, rycerz dzieli fale i pędzi przez morze.
@@ -653,14 +653,14 @@ Celujcie w nogi, nie we włócznię.*
 
 **Wybór 1:** Trzeba powstrzymać szarżę rycerza.
 
-*Dalej: Ostatni Rycerz i Rocinante (ciąg dalszy poniżej).*
+*Dalej: Ostatni Rycerz i Rosynant (ciąg dalszy poniżej).*
 
 **Wybór 2:** Trzeba się przyjrzeć sytuacji nieco dłużej.
 
 Wysokie, potężne rżenie niesie się echem.  
 Koń rycerza przestrzega przed czymś.
 
-**Ostatni Rycerz i Rocinante — ciąg dalszy** *(po wyborze „Trzeba powstrzymać szarżę rycerza.”)*
+**Ostatni Rycerz i Rosynant — ciąg dalszy** *(po wyborze „Trzeba powstrzymać szarżę rycerza.”)*
 
 *Wybór:* Kto zdoła powstrzymać szarżę rycerza?
 
@@ -669,7 +669,7 @@ Koń rycerza przestrzega przed czymś.
 Inkwizytorka natychmiast korzysta z tej krótkiej luki—  
 Oślepiający błysk wystrzeliwuje z jej ręcznego działka i rycerz spada z konia.
 
-*Dalej: Ostatni Rycerz i Rocinante (ciąg dalszy poniżej).*
+*Dalej: Ostatni Rycerz i Rosynant (ciąg dalszy poniżej).*
 
 *Porażka:* Grzesznik rzuca się prosto pod nogi Rycerza i gorzko za to płaci.
 
@@ -677,7 +677,7 @@ Oślepiający błysk wystrzeliwuje z jej ręcznego działka i rycerz spada z kon
 A tam, gdzie morze — Rycerz pędzi.  
 A pędząc, nie potrafi się zatrzymać.*
 
-**Ostatni Rycerz i Rocinante — ciąg dalszy** *(po sukcesie)*
+**Ostatni Rycerz i Rosynant — ciąg dalszy** *(po sukcesie)*
 
 Gęsty cień zbiera się pod samotnym Rycerzem.  
 Sporu spod wody dobiega szelest ciała ocierającego się o ciało.
@@ -719,45 +719,45 @@ Nie zostanie związany, ilekroć fale na niego runą.*
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                                                              |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom            | —                                                                                                                                                                                    |
-| HP                | 157 (+4,32 za poziom)                                                                                                                                                                |
-| Szybkość          | 1–2                                                                                                                                                                                  |
-| Progi przełamania | 50%                                                                                                                                                                                  |
-| Odporności        | Cięcie ×0,5; Kłucie ×0,5; Obuch ×0,5; Gniew ×0,8; Żądza ×0,8; Lenistwo ×0,8; Obżar. ×0,8; Przygnębienie ×0,8; Pycha ×0,8; Zazdrość ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                                     |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                                           |
+| HP                | 157 (+4,32 za poziom)                                                                                                                                                                       |
+| Szybkość          | 1–2                                                                                                                                                                                         |
+| Progi przełamania | 50%                                                                                                                                                                                         |
+| Odporności        | Cięcie ×0,5; Przebicie ×0,5; Uderzenie ×0,5; Gniew ×0,8; Żądza ×0,8; Lenistwo ×0,8; Obżar. ×0,8; Przygnębienie ×0,8; Pycha ×0,8; Zazdrość ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
 ##### Umiejętność: Lanca przebijająca fale
 
-| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Kłucie |          3 |         +6 |      1 |    1 |
+| Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Przebicie |          3 |         +6 |      1 |    1 |
 
 ##### Umiejętność: Lanca krusząca fale
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Kłucie |          4 |         +5 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Pycha  | Przebicie |          4 |         +5 |      2 |    1 |
 
 ##### Umiejętność: Polowanie na fale
 
-| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Kłucie |          5 |         +3 |      3 |    3 |
+| Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Przebicie |          5 |         +3 |      3 |    3 |
 
 ##### Umiejętność: Zabić morze, zabić morze!!
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          2 |         +1 |      3 |    7 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Pycha  | Uderzenie |          2 |         +1 |      3 |    7 |
 
 ##### Umiejętność: Zabić morze, zabić morze!!
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          7 |         +3 |      3 |    7 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Pycha  | Uderzenie |          7 |         +3 |      3 |    7 |
 
 ##### Umiejętność: Nieugięty rycerz
 
@@ -772,7 +772,7 @@ Nie zostanie związany, ilekroć fale na niego runą.*
 - początek walki: jeżeli jednostka ma Niskie Morale, zyskiwane [Ochrona] jest zmniejszone o połowę
 - początek walki: jeżeli jednostka jest Przełamana albo w Panice, nie zyskuje [Ochrona]
 - **Wybraniec losu** — gdy jednostka otrzyma obrażenia sprowadzające HP do 0, niweluje je; następnie jednostka zostaje wyleczona do 100% HP i SP, a wzorzec zostaje zmieniony (1 raz na walkę)
-- **Spojrzenie z góry na wszelkie życie** — gdy uruchamia się Pasywka „Ulubione Dziecko Losu”, uruchamia następujące efekty:
+- **Spojrzenie z góry na wszelkie życie** — gdy uruchamia się Pasywka „Wybraniec losu”, uruchamia następujące efekty:
 - na koniec tury, zyskuje 1 [Spętanie] w następnej turze
 - przy otrzymaniu trafienia, nakłada 1 [Chłód] na cel (1 raz na Umiejętność)
 - **Wróg fal** — atakując cele z [Zamarznięcie], zadaje +175% obrażeń
@@ -822,21 +822,21 @@ Nie zostanie związany, ilekroć fale na niego runą.*
 
 ##### Umiejętność: Zjednoczona wola
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          3 |         +4 |      2 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Uderzenie |          3 |         +4 |      2 |    1 |
 
 ##### Umiejętność: Szerząca się błogość
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          3 |         +4 |      2 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Uderzenie |          3 |         +4 |      2 |    1 |
 
 ##### Umiejętność: Obrzęd wyzwolenia
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          4 |         +4 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Pycha  | Uderzenie |          4 |         +4 |      2 |    1 |
 
 ##### Umiejętność: Przystosowanie do środowiska
 
@@ -846,19 +846,19 @@ Nie zostanie związany, ilekroć fale na niego runą.*
 
 ##### Umiejętność: Dla współbraci na lądzie
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          3 |         +4 |      3 |    5 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Uderzenie |          3 |         +4 |      3 |    5 |
 
 **Pasywki:**
 
-- **Seaborn** — przy wejściu na etap, zyskuje 5 [Asymilacja Sea Terror]
-zamiast efektów [Spadek Poziomu Ataku] i [Spadek Poziomu Obrony] z [Asymilacja Sea Terror], zyskuje [Wzrost Poziomu Ataku] i [Wzrost Poziomu Obrony]
+- **Seaborn** — przy wejściu na etap, zyskuje 5 [Asymilacja Morskiego Postrachu]
+zamiast efektów [Spadek Poziomu Ataku] i [Spadek Poziomu Obrony] z [Asymilacja Morskiego Postrachu], zyskuje [Wzrost Poziomu Ataku] i [Wzrost Poziomu Obrony]
 - **Kult Głębin** — na początku tury, przywraca 3 SP za każdego ocalałego sojusznika
 - **Błona komórkowa** — jeżeli po otrzymaniu trafienia jednostka ma pozostałą Tarczę, nakłada 2 [Zatonięcie] na cel
-- **Wezwanie współbraci** — na koniec tury, jeżeli ocalałych sojuszników jest 2 lub mniej, zużywa 10 SP jednostki, by przywołać 2 jednostki „Biegacz Wybrzeża” na pole walki
+- **Wezwanie współbraci** — na koniec tury, jeżeli ocalałych sojuszników jest 2 lub mniej, zużywa 10 SP jednostki, by przywołać 2 jednostki „Szaleniec z Wybrzeża” na pole walki
 
-na koniec tury, jeżeli [Piętno Morza Otchłani] istnieje na tym etapie, nakłada 2 [Wzrost Mocy Ataku] w następnej turze wszystkim jednostkom Sea Terrorów
+na koniec tury, jeżeli [Piętno Morza Otchłani] istnieje na tym etapie, nakłada 2 [Wzrost Mocy Ataku] w następnej turze wszystkim jednostkom Morskich Postrachów
 - dodatkowo nakłada 1 [Wzrost Poziomu Ataku] za każdy Etap [Piętno Morza Otchłani]
 - **Stała panika** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
 - **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
@@ -1007,7 +1007,7 @@ Im może na tym nie zależeć, lecz zawsze znajdzie się ktoś, kto potrzebuje p
 
 "Ach, jeśli wybieracie się w morze, przyjmiecie to?"
 
-"To notatki badawcze zbierane latami o Sea Terrorach. Weźcie je; wam, może, znajdą większe zastosowanie niż mnie czy mieszkańcom lądu."
+"To notatki badawcze zbierane latami o Morskich Postrachach. Weźcie je; wam, może, znajdą większe zastosowanie niż mnie czy mieszkańcom lądu."
 
 Po wręczeniu notatek Ægir odchodzi, z ulgą na twarzy.
 
@@ -1193,7 +1193,7 @@ Gdy schodziliśmy ze skalnego urwiska po pożegnaniu ze starcem, od tyłu dobieg
 
 Na urwisku starca już nie było.
 
-**Wydarzenie · Kościół Głębin rozdaje tu jedzenie z Sea Terrorów pod przykrywką pomocy, by zamienić Iberczyków w Sea Terrory** (sektor 5; ścieżka 2 z 3) — *Głębia Mayors*
+**Wydarzenie · Kościół Głębin rozdaje tu jedzenie z Morskich Postrachów pod przykrywką pomocy, by zamienić Iberczyków w Morskie Postrachy** (sektor 5; ścieżka 2 z 3) — *Głębia Mayors*
 
 Przed naprężonym budynkiem ustawia się długa kolej ludzi.
 
@@ -1229,9 +1229,9 @@ ale udało nam się przyspieszyć kroku i zniknąć.
 
 **Wybór 2:** Wsuwamy je do torby i udajemy, że zjedliśmy.
 
-*Dalej: Kościół Głębin rozdaje tu jedzenie z Sea Terrorów pod przykrywką pomocy, by zamienić Iberczyków w Sea Terrory (ciąg dalszy poniżej).*
+*Dalej: Kościół Głębin rozdaje tu jedzenie z Morskich Postrachów pod przykrywką pomocy, by zamienić Iberczyków w Morskie Postrachy (ciąg dalszy poniżej).*
 
-**Kościół Głębin rozdaje tu jedzenie z Sea Terrorów pod przykrywką pomocy, by zamienić Iberczyków w Sea Terrory — ciąg dalszy** *(po wyborze „Wsuwamy je do torby i udajemy, że zjedliśmy.”)*
+**Kościół Głębin rozdaje tu jedzenie z Morskich Postrachów pod przykrywką pomocy, by zamienić Iberczyków w Morskie Postrachy — ciąg dalszy** *(po wyborze „Wsuwamy je do torby i udajemy, że zjedliśmy.”)*
 
 *Wybór:* Kto wyjdzie naprzód?
 
@@ -1382,9 +1382,9 @@ Po wystarczającym odpoczynku kontynuujemy marsz ku refraktowemu światłu.
 | Typ paniki   | Serce Współczucia                              |
 | Odporności   | wszystkie ×1 (Zwykła)                          |
 
-**Efekt Niskiego Morale:** - Zadawane obrażenia +([Uszkodzenie Nerwów] na celu / 2)% (maks. 15%)
+**Efekt Niskiego Morale:** - Zadawane obrażenia +([Uszkodzenie nerwów] na celu / 2)% (maks. 15%)
 - Początek Tury: zyskaj 1 [Wzrost Obrażeń] i 2 [Wrażliwość]
-**Efekt Paniki:** - Zadawane obrażenia +([Uszkodzenie Nerwów] na celu)% (maks. 30%)
+**Efekt Paniki:** - Zadawane obrażenia +([Uszkodzenie nerwów] na celu)% (maks. 30%)
 - Początek Tury: zyskaj 2 [Wzrost Obrażeń] i 3 [Wrażliwość]
 
 *Opis:* Główne Ciało
@@ -1393,7 +1393,7 @@ Po wystarczającym odpoczynku kontynuujemy marsz ku refraktowemu światłu.
 
 *Zapowiedź pojawia się w walce, zanim wydarzenie się zacznie.*
 
-**Punkt wyboru 1** — Mayors, Tęskniący Dryf — pierwsze Zdarzenie Wyboru
+**Punkt wyboru 1** — Mayors, Tęskniący Rozbitek — pierwsze Zdarzenie Wyboru
 
 Rozpacz, której doświadczyła Mayors.
 
@@ -1425,7 +1425,7 @@ Zamiast światła przed nami zapada drobny cień mroku.
 
 Dziwna moc przepływa przeze mnie, po czym rozlewa się ku Grzesznikom.
 
-**Punkt wyboru 2** — Mayors, Tęskniący Dryf — drugie Zdarzenie Wyboru
+**Punkt wyboru 2** — Mayors, Tęskniący Rozbitek — drugie Zdarzenie Wyboru
 
 Fale porwały okna na przeszłość Mayors, rychło pożerając je z pola widzenia.
 
@@ -1455,7 +1455,7 @@ Na gniazdach po bokach maszyn widziały się rozmaite przyrządy.
 
 "O rety! Czyż ta cudowna, tajemnicza maszyna zdoła wesprzeć nas w bitwach?!"
 
-Rhodes Island, tamująca hordy Sea Terrorów, na pierwszy rzut oka nie ma ani chwili wytchnienia.
+Rhodes Island, tamująca hordy Morskich Postrachów, na pierwszy rzut oka nie ma ani chwili wytchnienia.
 
 Lepiej zabrać tylko jedną, a resztę pozostawić im.
 
@@ -1507,21 +1507,21 @@ Nie rozumiem dokładnie zasady działania, ale brzmi to zdecydowanie pomocnie.
 
 ##### Umiejętność: Boczna ścieżka niecierpliwego ego
 
-| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Obuch |         12 |        +12 |      1 |    7 |
+| Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Uderzenie |         12 |        +12 |      1 |    7 |
 
 ##### Umiejętność: Echa wytchnienia
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          6 |         +6 |      1 |    3 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Uderzenie |          6 |         +6 |      1 |    3 |
 
 ##### Umiejętność: Echa wznoszenia
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          6 |         +6 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Uderzenie |          6 |         +6 |      1 |    1 |
 
 ##### Umiejętność: Ekosystem w obiegu
 
@@ -1531,33 +1531,33 @@ Nie rozumiem dokładnie zasady działania, ale brzmi to zdecydowanie pomocnie.
 
 ##### Umiejętność: Z głęboko błękitną życzliwością.
 
-| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Obuch |          3 |         +4 |      3 |   13 |
+| Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Uderzenie |          3 |         +4 |      3 |   13 |
 
 ##### Umiejętność: Łuk przypływu
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Obuch |          4 |         +4 |      2 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Uderzenie |          4 |         +4 |      2 |    1 |
 
 ##### Umiejętność: Gwałtowne prądy
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          3 |         +4 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Pycha  | Uderzenie |          3 |         +4 |      2 |    1 |
 
 ##### Umiejętność: Kołyszące się fale
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          6 |         +6 |      1 |    3 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Uderzenie |          6 |         +6 |      1 |    3 |
 
 ##### Umiejętność: Zanim dobroć, w którą wierzą, straci wartość.
 
-| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Obuch |          3 |         +5 |      3 |    7 |
+| Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Uderzenie |          3 |         +5 |      3 |    7 |
 
 **Pasywki:**
 
@@ -1588,14 +1588,14 @@ Nie rozumiem dokładnie zasady działania, ale brzmi to zdecydowanie pomocnie.
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 57).*
 
-| Parametr          | Wartość                                                                                                                                       |
-| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | 55                                                                                                                                            |
-| HP                | 64 (+8 za poziom)                                                                                                                             |
-| Szybkość          | 1–1                                                                                                                                           |
-| Sloty akcji       | start: 1/1/1/1 · maks. 1                                                                                                                      |
-| Progi przełamania | 60% / 0%                                                                                                                                      |
-| Odporności        | Cięcie ×0,8; Kłucie ×0,8; Obuch ×0,8; Gniew ×0,8; Żądza ×0,8; Przygnębienie ×1,25; Zazdrość ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                              |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | 55                                                                                                                                                   |
+| HP                | 64 (+8 za poziom)                                                                                                                                    |
+| Szybkość          | 1–1                                                                                                                                                  |
+| Sloty akcji       | start: 1/1/1/1 · maks. 1                                                                                                                             |
+| Progi przełamania | 60% / 0%                                                                                                                                             |
+| Odporności        | Cięcie ×0,8; Przebicie ×0,8; Uderzenie ×0,8; Gniew ×0,8; Żądza ×0,8; Przygnębienie ×1,25; Zazdrość ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Standardowy Wróg
 
@@ -1619,18 +1619,18 @@ Nie rozumiem dokładnie zasady działania, ale brzmi to zdecydowanie pomocnie.
 
 **Pasywki:**
 
-- **Oczekiwanie na rozkaz** — w stanie [Stan Oczekiwania] nie używa Umiejętności ataku, dopóki nie otrzyma obrażeń.
+- **Oczekiwanie na rozkaz** — w stanie [Oczekiwanie na rozkaz] nie używa Umiejętności ataku, dopóki nie otrzyma obrażeń.
 
-gdy jednostka otrzyma obrażenia w stanie [Stan Oczekiwania], przechodzi w stan [Stan Bojowy] i od następnej tury używa Umiejętności ataku
-- **Wejście do walki** — na początku tury w stanie [Stan Bojowy]:
-- nakłada 3 [Uszkodzenie Nerwów] wszystkim wrogom z mniej niż 15 [Uszkodzenie Nerwów]
+gdy jednostka otrzyma obrażenia w stanie [Oczekiwanie na rozkaz], przechodzi w stan [Wejście do walki] i od następnej tury używa Umiejętności ataku
+- **Wejście do walki** — na początku tury w stanie [Wejście do walki]:
+- nakłada 3 [Uszkodzenie nerwów] wszystkim wrogom z mniej niż 15 [Uszkodzenie nerwów]
 - Minimalna i Maksymalna Szybkość +3
 zyskuje 1 [Wzrost Poziomu Ataku] za każde 10% brakującego HP (maks. 8)
 
-na koniec tury w stanie [Stan Bojowy], otrzymuje stałe obrażenia równe 10% HP
-- **Odruch przetrwania** — podczas Starcia z celem albo przy trafieniu Atakiem Jednostronnym, nakłada 2 [Uszkodzenie Nerwów] na cel
-- jeżeli jednostka znajduje się na [Piętno Morza Otchłani], nakłada dodatkowo 1 [Uszkodzenie Nerwów]
-- **Raj Znamienia Głębin** — gdy jednostka znajduje się na [Piętno Morza Otchłani]: zyskuje Moc Końcowa +2 i Moc Monety +2, a nakładane przy trafieniu [Uszkodzenie Nerwów] są podwojone
+na koniec tury w stanie [Wejście do walki], otrzymuje stałe obrażenia równe 10% HP
+- **Odruch przetrwania** — podczas Starcia z celem albo przy trafieniu Atakiem Jednostronnym, nakłada 2 [Uszkodzenie nerwów] na cel
+- jeżeli jednostka znajduje się na [Piętno Morza Otchłani], nakłada dodatkowo 1 [Uszkodzenie nerwów]
+- **Raj Znamienia Głębin** — gdy jednostka znajduje się na [Piętno Morza Otchłani]: zyskuje Moc Końcowa +2 i Moc Monety +2, a nakładane przy trafieniu [Uszkodzenie nerwów] są podwojone
 
 ### Etap 6 · Inkwizytor
 
@@ -1677,21 +1677,21 @@ na koniec tury w stanie [Stan Bojowy], otrzymuje stałe obrażenia równe 10% HP
 
 ##### Umiejętność: Zjednoczona wola
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          3 |         +4 |      2 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Uderzenie |          3 |         +4 |      2 |    1 |
 
 ##### Umiejętność: Szerząca się błogość
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          3 |         +4 |      2 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Uderzenie |          3 |         +4 |      2 |    1 |
 
 ##### Umiejętność: Obrzęd wyzwolenia
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          4 |         +4 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Pycha  | Uderzenie |          4 |         +4 |      2 |    1 |
 
 ##### Umiejętność: Przystosowanie do środowiska
 
@@ -1701,8 +1701,8 @@ na koniec tury w stanie [Stan Bojowy], otrzymuje stałe obrażenia równe 10% HP
 
 **Pasywki:**
 
-- **Seaborn** — przy wejściu na etap, zyskuje 5 [Asymilacja Sea Terror]
-zamiast efektów [Spadek Poziomu Ataku] i [Spadek Poziomu Obrony] z [Asymilacja Sea Terror], zyskuje [Wzrost Poziomu Ataku] i [Wzrost Poziomu Obrony]
+- **Seaborn** — przy wejściu na etap, zyskuje 5 [Asymilacja Morskiego Postrachu]
+zamiast efektów [Spadek Poziomu Ataku] i [Spadek Poziomu Obrony] z [Asymilacja Morskiego Postrachu], zyskuje [Wzrost Poziomu Ataku] i [Wzrost Poziomu Obrony]
 - **Kult Głębin** — na początku tury, przywraca 3 SP za każdego ocalałego sojusznika
 - **Błona komórkowa** — jeżeli po otrzymaniu trafienia jednostka ma pozostałą Tarczę, nakłada 2 [Zatonięcie] na cel
 - **Stała panika** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
@@ -1731,13 +1731,13 @@ zamiast efektów [Spadek Poziomu Ataku] i [Spadek Poziomu Obrony] z [Asymilacja 
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                       |
-| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                             |
-| HP                | 64 (+8 za poziom)                                                                                                                             |
-| Szybkość          | 1–1                                                                                                                                           |
-| Progi przełamania | 60% / 0%                                                                                                                                      |
-| Odporności        | Cięcie ×0,8; Kłucie ×0,8; Obuch ×0,8; Gniew ×0,8; Żądza ×0,8; Przygnębienie ×1,25; Zazdrość ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                              |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                    |
+| HP                | 64 (+8 za poziom)                                                                                                                                    |
+| Szybkość          | 1–1                                                                                                                                                  |
+| Progi przełamania | 60% / 0%                                                                                                                                             |
+| Odporności        | Cięcie ×0,8; Przebicie ×0,8; Uderzenie ×0,8; Gniew ×0,8; Żądza ×0,8; Przygnębienie ×1,25; Zazdrość ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -1790,7 +1790,7 @@ zamiast efektów [Spadek Poziomu Ataku] i [Spadek Poziomu Obrony] z [Asymilacja 
 
 **Efekt Niskiego Morale:** Wszystkie odporności zmieniają się na „Zwykła”
 **Efekt Paniki:** Wszystkie odporności zmieniają się na „Zwykła”
-Podwaja ilość Siły [Podpalenie], [Krwawienie], [Wstrząs] oraz [Rozdarcie] zyskiwanej z efektów umiejętności
+Podwaja ilość Siły [Oparzenie], [Krwawienie], [Drżenie] oraz [Rozerwanie] zyskiwanej z efektów umiejętności
 
 *Opis:* Główne Ciało
 
@@ -1807,7 +1807,7 @@ Pewnego dnia przestał czuć między oddechami woń życia.*
 Szuka fal, karci je i ostatecznie doprowadza do ich zguby.*
 
 Po tym, jak przez głębie Amiyi przesmyknęły się słabe wspomnienia,  
-rycerz Seaborn wymierza wielką włócznię w wynurzone Sea Terrory.
+rycerz Seaborn wymierza wielką włócznię w wynurzone Morskie Postrachy.
 
 Drga, jakby czuł wstręt, lecz nie przestaje.
 
@@ -1815,7 +1815,7 @@ Drga, jakby czuł wstręt, lecz nie przestaje.
 "Nie wolno tak."  
 "To jest... ląd."
 
-Rycerz i Sea Terrory nie zdają się być po tej samej stronie.  
+Rycerz i Morskie Postrachy nie zdają się być po tej samej stronie.  
 Może da się z nim porozmawiać?
 
 **Wybór 1:** Przebijając się przez szał ryku, zwracamy się do rycerza.
@@ -1879,7 +1879,7 @@ Więc nie musieliśmy znosić lodowatej samotności w pojedynkę.*
 *Porażka:* *Szarża rycerza przebija wichr jak niepowstrzymana fala.  
 Samotności nie można było podzielić.*
 
-**Punkt wyboru 3** — Ostatni Rycerz i Rocinante
+**Punkt wyboru 3** — Ostatni Rycerz i Rosynant
 
 Rycerz dosiada dziko rżącego konia.  
 Włócznia wzniesiona, rycerz dzieli fale i pędzi przez morze.
@@ -1896,14 +1896,14 @@ Celujcie w nogi, nie we włócznię.*
 
 **Wybór 1:** Trzeba powstrzymać szarżę rycerza.
 
-*Dalej: Ostatni Rycerz i Rocinante (ciąg dalszy poniżej).*
+*Dalej: Ostatni Rycerz i Rosynant (ciąg dalszy poniżej).*
 
 **Wybór 2:** Trzeba się przyjrzeć sytuacji nieco dłużej.
 
 Wysokie, potężne rżenie niesie się echem.  
 Koń rycerza przestrzega przed czymś.
 
-**Ostatni Rycerz i Rocinante — ciąg dalszy** *(po wyborze „Trzeba powstrzymać szarżę rycerza.”)*
+**Ostatni Rycerz i Rosynant — ciąg dalszy** *(po wyborze „Trzeba powstrzymać szarżę rycerza.”)*
 
 *Wybór:* Kto zdoła powstrzymać szarżę rycerza?
 
@@ -1912,7 +1912,7 @@ Koń rycerza przestrzega przed czymś.
 Inkwizytorka natychmiast korzysta z tej krótkiej luki—  
 Oślepiający błysk wystrzeliwuje z jej ręcznego działka i rycerz spada z konia.
 
-*Dalej: Ostatni Rycerz i Rocinante (ciąg dalszy poniżej).*
+*Dalej: Ostatni Rycerz i Rosynant (ciąg dalszy poniżej).*
 
 *Porażka:* Grzesznik rzuca się prosto pod nogi Rycerza i gorzko za to płaci.
 
@@ -1920,7 +1920,7 @@ Oślepiający błysk wystrzeliwuje z jej ręcznego działka i rycerz spada z kon
 A tam, gdzie morze — Rycerz pędzi.  
 A pędząc, nie potrafi się zatrzymać.*
 
-**Ostatni Rycerz i Rocinante — ciąg dalszy** *(po sukcesie)*
+**Ostatni Rycerz i Rosynant — ciąg dalszy** *(po sukcesie)*
 
 Gęsty cień zbiera się pod samotnym Rycerzem.  
 Sporu spod wody dobiega szelest ciała ocierającego się o ciało.
@@ -1962,45 +1962,45 @@ Nie zostanie związany, ilekroć fale na niego runą.*
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                                                              |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom            | —                                                                                                                                                                                    |
-| HP                | 203 (+9,12 za poziom)                                                                                                                                                                |
-| Szybkość          | 1–2                                                                                                                                                                                  |
-| Progi przełamania | 50%                                                                                                                                                                                  |
-| Odporności        | Cięcie ×0,5; Kłucie ×0,5; Obuch ×0,5; Gniew ×0,8; Żądza ×0,8; Lenistwo ×0,8; Obżar. ×0,8; Przygnębienie ×0,8; Pycha ×0,8; Zazdrość ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                                     |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                                           |
+| HP                | 203 (+9,12 za poziom)                                                                                                                                                                       |
+| Szybkość          | 1–2                                                                                                                                                                                         |
+| Progi przełamania | 50%                                                                                                                                                                                         |
+| Odporności        | Cięcie ×0,5; Przebicie ×0,5; Uderzenie ×0,5; Gniew ×0,8; Żądza ×0,8; Lenistwo ×0,8; Obżar. ×0,8; Przygnębienie ×0,8; Pycha ×0,8; Zazdrość ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
 ##### Umiejętność: Lanca przebijająca fale
 
-| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Kłucie |          3 |         +6 |      1 |    1 |
+| Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Przebicie |          3 |         +6 |      1 |    1 |
 
 ##### Umiejętność: Lanca krusząca fale
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Kłucie |          4 |         +5 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Pycha  | Przebicie |          4 |         +5 |      2 |    1 |
 
 ##### Umiejętność: Polowanie na fale
 
-| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Kłucie |          5 |         +3 |      3 |    3 |
+| Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Przebicie |          5 |         +3 |      3 |    3 |
 
 ##### Umiejętność: Zabić morze, zabić morze!!
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          2 |         +1 |      3 |    7 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Pycha  | Uderzenie |          2 |         +1 |      3 |    7 |
 
 ##### Umiejętność: Zabić morze, zabić morze!!
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          7 |         +3 |      3 |    7 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Pycha  | Uderzenie |          7 |         +3 |      3 |    7 |
 
 ##### Umiejętność: Nieugięty rycerz
 
@@ -2015,7 +2015,7 @@ Nie zostanie związany, ilekroć fale na niego runą.*
 - początek walki: jeżeli jednostka ma Niskie Morale, zyskiwane [Ochrona] jest zmniejszone o połowę
 - początek walki: jeżeli jednostka jest Przełamana albo w Panice, nie zyskuje [Ochrona]
 - **Wybraniec losu** — gdy jednostka otrzyma obrażenia sprowadzające HP do 0, niweluje je; następnie jednostka zostaje wyleczona do 100% HP i SP, a wzorzec zostaje zmieniony (1 raz na walkę)
-- **Spojrzenie z góry na wszelkie życie** — gdy uruchamia się Pasywka „Ulubione Dziecko Losu”, uruchamia następujące efekty:
+- **Spojrzenie z góry na wszelkie życie** — gdy uruchamia się Pasywka „Wybraniec losu”, uruchamia następujące efekty:
 - na koniec tury, zyskuje 1 [Spętanie] w następnej turze
 - przy otrzymaniu trafienia, nakłada 1 [Chłód] na cel (1 raz na Umiejętność)
 - **Wróg fal** — atakując cele z [Zamarznięcie], zadaje +175% obrażeń
@@ -2065,21 +2065,21 @@ Nie zostanie związany, ilekroć fale na niego runą.*
 
 ##### Umiejętność: Zjednoczona wola
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          3 |         +4 |      2 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Uderzenie |          3 |         +4 |      2 |    1 |
 
 ##### Umiejętność: Szerząca się błogość
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          3 |         +4 |      2 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Uderzenie |          3 |         +4 |      2 |    1 |
 
 ##### Umiejętność: Obrzęd wyzwolenia
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          4 |         +4 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Pycha  | Uderzenie |          4 |         +4 |      2 |    1 |
 
 ##### Umiejętność: Przystosowanie do środowiska
 
@@ -2089,19 +2089,19 @@ Nie zostanie związany, ilekroć fale na niego runą.*
 
 ##### Umiejętność: Dla współbraci na lądzie
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          3 |         +4 |      3 |    5 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Uderzenie |          3 |         +4 |      3 |    5 |
 
 **Pasywki:**
 
-- **Seaborn** — przy wejściu na etap, zyskuje 5 [Asymilacja Sea Terror]
-zamiast efektów [Spadek Poziomu Ataku] i [Spadek Poziomu Obrony] z [Asymilacja Sea Terror], zyskuje [Wzrost Poziomu Ataku] i [Wzrost Poziomu Obrony]
+- **Seaborn** — przy wejściu na etap, zyskuje 5 [Asymilacja Morskiego Postrachu]
+zamiast efektów [Spadek Poziomu Ataku] i [Spadek Poziomu Obrony] z [Asymilacja Morskiego Postrachu], zyskuje [Wzrost Poziomu Ataku] i [Wzrost Poziomu Obrony]
 - **Kult Głębin** — na początku tury, przywraca 3 SP za każdego ocalałego sojusznika
 - **Błona komórkowa** — jeżeli po otrzymaniu trafienia jednostka ma pozostałą Tarczę, nakłada 2 [Zatonięcie] na cel
-- **Wezwanie współbraci** — na koniec tury, jeżeli ocalałych sojuszników jest 2 lub mniej, zużywa 10 SP jednostki, by przywołać 2 jednostki „Biegacz Wybrzeża” na pole walki
+- **Wezwanie współbraci** — na koniec tury, jeżeli ocalałych sojuszników jest 2 lub mniej, zużywa 10 SP jednostki, by przywołać 2 jednostki „Szaleniec z Wybrzeża” na pole walki
 
-na koniec tury, jeżeli [Piętno Morza Otchłani] istnieje na tym etapie, nakłada 2 [Wzrost Mocy Ataku] w następnej turze wszystkim jednostkom Sea Terrorów
+na koniec tury, jeżeli [Piętno Morza Otchłani] istnieje na tym etapie, nakłada 2 [Wzrost Mocy Ataku] w następnej turze wszystkim jednostkom Morskich Postrachów
 - dodatkowo nakłada 1 [Wzrost Poziomu Ataku] za każdy Etap [Piętno Morza Otchłani]
 - **Stała panika** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
 - **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
@@ -2250,7 +2250,7 @@ Im może na tym nie zależeć, lecz zawsze znajdzie się ktoś, kto potrzebuje p
 
 "Ach, jeśli wybieracie się w morze, przyjmiecie to?"
 
-"To notatki badawcze zbierane latami o Sea Terrorach. Weźcie je; wam, może, znajdą większe zastosowanie niż mnie czy mieszkańcom lądu."
+"To notatki badawcze zbierane latami o Morskich Postrachach. Weźcie je; wam, może, znajdą większe zastosowanie niż mnie czy mieszkańcom lądu."
 
 Po wręczeniu notatek Ægir odchodzi, z ulgą na twarzy.
 
@@ -2436,7 +2436,7 @@ Gdy schodziliśmy ze skalnego urwiska po pożegnaniu ze starcem, od tyłu dobieg
 
 Na urwisku starca już nie było.
 
-**Wydarzenie · Kościół Głębin rozdaje tu jedzenie z Sea Terrorów pod przykrywką pomocy, by zamienić Iberczyków w Sea Terrory** (sektor 5; ścieżka 2 z 3) — *Głębia Mayors*
+**Wydarzenie · Kościół Głębin rozdaje tu jedzenie z Morskich Postrachów pod przykrywką pomocy, by zamienić Iberczyków w Morskie Postrachy** (sektor 5; ścieżka 2 z 3) — *Głębia Mayors*
 
 Przed naprężonym budynkiem ustawia się długa kolej ludzi.
 
@@ -2472,9 +2472,9 @@ ale udało nam się przyspieszyć kroku i zniknąć.
 
 **Wybór 2:** Wsuwamy je do torby i udajemy, że zjedliśmy.
 
-*Dalej: Kościół Głębin rozdaje tu jedzenie z Sea Terrorów pod przykrywką pomocy, by zamienić Iberczyków w Sea Terrory (ciąg dalszy poniżej).*
+*Dalej: Kościół Głębin rozdaje tu jedzenie z Morskich Postrachów pod przykrywką pomocy, by zamienić Iberczyków w Morskie Postrachy (ciąg dalszy poniżej).*
 
-**Kościół Głębin rozdaje tu jedzenie z Sea Terrorów pod przykrywką pomocy, by zamienić Iberczyków w Sea Terrory — ciąg dalszy** *(po wyborze „Wsuwamy je do torby i udajemy, że zjedliśmy.”)*
+**Kościół Głębin rozdaje tu jedzenie z Morskich Postrachów pod przykrywką pomocy, by zamienić Iberczyków w Morskie Postrachy — ciąg dalszy** *(po wyborze „Wsuwamy je do torby i udajemy, że zjedliśmy.”)*
 
 *Wybór:* Kto wyjdzie naprzód?
 
@@ -2625,9 +2625,9 @@ Po wystarczającym odpoczynku kontynuujemy marsz ku refraktowemu światłu.
 | Typ paniki   | Serce Współczucia                              |
 | Odporności   | wszystkie ×1 (Zwykła)                          |
 
-**Efekt Niskiego Morale:** - Zadawane obrażenia +([Uszkodzenie Nerwów] na celu / 2)% (maks. 15%)
+**Efekt Niskiego Morale:** - Zadawane obrażenia +([Uszkodzenie nerwów] na celu / 2)% (maks. 15%)
 - Początek Tury: zyskaj 1 [Wzrost Obrażeń] i 2 [Wrażliwość]
-**Efekt Paniki:** - Zadawane obrażenia +([Uszkodzenie Nerwów] na celu)% (maks. 30%)
+**Efekt Paniki:** - Zadawane obrażenia +([Uszkodzenie nerwów] na celu)% (maks. 30%)
 - Początek Tury: zyskaj 2 [Wzrost Obrażeń] i 3 [Wrażliwość]
 
 *Opis:* Główne Ciało
@@ -2636,7 +2636,7 @@ Po wystarczającym odpoczynku kontynuujemy marsz ku refraktowemu światłu.
 
 *Zapowiedź pojawia się w walce, zanim wydarzenie się zacznie.*
 
-**Punkt wyboru 1** — Mayors, Tęskniący Dryf — pierwsze Zdarzenie Wyboru
+**Punkt wyboru 1** — Mayors, Tęskniący Rozbitek — pierwsze Zdarzenie Wyboru
 
 Rozpacz, której doświadczyła Mayors.
 
@@ -2668,7 +2668,7 @@ Zamiast światła przed nami zapada drobny cień mroku.
 
 Dziwna moc przepływa przeze mnie, po czym rozlewa się ku Grzesznikom.
 
-**Punkt wyboru 2** — Mayors, Tęskniący Dryf — drugie Zdarzenie Wyboru
+**Punkt wyboru 2** — Mayors, Tęskniący Rozbitek — drugie Zdarzenie Wyboru
 
 Fale porwały okna na przeszłość Mayors, rychło pożerając je z pola widzenia.
 
@@ -2698,7 +2698,7 @@ Na gniazdach po bokach maszyn widziały się rozmaite przyrządy.
 
 "O rety! Czyż ta cudowna, tajemnicza maszyna zdoła wesprzeć nas w bitwach?!"
 
-Rhodes Island, tamująca hordy Sea Terrorów, na pierwszy rzut oka nie ma ani chwili wytchnienia.
+Rhodes Island, tamująca hordy Morskich Postrachów, na pierwszy rzut oka nie ma ani chwili wytchnienia.
 
 Lepiej zabrać tylko jedną, a resztę pozostawić im.
 
@@ -2750,21 +2750,21 @@ Nie rozumiem dokładnie zasady działania, ale brzmi to zdecydowanie pomocnie.
 
 ##### Umiejętność: Boczna ścieżka niecierpliwego ego
 
-| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Obuch |         12 |        +12 |      1 |    7 |
+| Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Uderzenie |         12 |        +12 |      1 |    7 |
 
 ##### Umiejętność: Echa wytchnienia
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          6 |         +6 |      1 |    3 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Uderzenie |          6 |         +6 |      1 |    3 |
 
 ##### Umiejętność: Echa wznoszenia
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          6 |         +6 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Uderzenie |          6 |         +6 |      1 |    1 |
 
 ##### Umiejętność: Ekosystem w obiegu
 
@@ -2774,33 +2774,33 @@ Nie rozumiem dokładnie zasady działania, ale brzmi to zdecydowanie pomocnie.
 
 ##### Umiejętność: Z głęboko błękitną życzliwością.
 
-| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Obuch |          3 |         +4 |      3 |   13 |
+| Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Uderzenie |          3 |         +4 |      3 |   13 |
 
 ##### Umiejętność: Łuk przypływu
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Obuch |          4 |         +3 |      2 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Uderzenie |          4 |         +3 |      2 |    1 |
 
 ##### Umiejętność: Gwałtowne prądy
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          4 |         +3 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Pycha  | Uderzenie |          4 |         +3 |      2 |    1 |
 
 ##### Umiejętność: Kołyszące się fale
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          3 |         +9 |      1 |    3 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Uderzenie |          3 |         +9 |      1 |    3 |
 
 ##### Umiejętność: Zanim dobroć, w którą wierzą, straci wartość.
 
-| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Obuch |          3 |         +5 |      3 |    7 |
+| Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Uderzenie |          3 |         +5 |      3 |    7 |
 
 **Pasywki:**
 

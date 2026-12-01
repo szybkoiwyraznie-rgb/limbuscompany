@@ -19,7 +19,7 @@
       "origin": "ai"
     },
     "dataList[id=AlriuneSillage].desc": {
-      "pl": "- Maks. ładunków: 30\n- Na koniec tury otrzymuje obrażenia Poczytalności równe liczbie ładunków\n- Przy otrzymaniu obrażeń od Zatonięcia zyskuje 1 ładunek\n- Przy Wyładowaniu Wstrząsu nakłada 1–2 „Subtelnego Aromatu” na 3 innych losowych sojuszników\n- Przy Maks. ładunków zyskuje 2 Wstrząsu i wywołuje Wyładowanie Wstrząsu, otrzymuje obrażenia Przygnębienia równe własnemu Zatonięciu, a Subtelny Aromat znika; do końca tury nie można go zyskać\n- Przy śmierci rozdziela losowo między sojuszników połowę własnych ładunków „Subtelnego Aromatu” (zaokrąglane w dół)",
+      "pl": "- Maks. ładunków: 30\n- Na koniec tury otrzymuje obrażenia Poczytalności równe liczbie ładunków\n- Przy otrzymaniu obrażeń od Zatonięcia zyskuje 1 ładunek\n- Przy Wyładowaniu Drżenia nakłada 1–2 „Subtelnego Aromatu” na 3 innych losowych sojuszników\n- Przy Maks. ładunków zyskuje 2 Drżenia i wywołuje Wyładowanie Drżenia, otrzymuje obrażenia Przygnębienia równe własnemu Zatonięciu, a Subtelny Aromat znika; do końca tury nie można go zyskać\n- Przy śmierci rozdziela losowo między sojuszników połowę własnych ładunków „Subtelnego Aromatu” (zaokrąglane w dół)",
       "kr_sha256": "966829e1a0b4d1e93904f3dd9953c10ebcd832541b9c4c51640ea17fa414b789",
       "en_sha256": "6a6e13d6f570437b5a6f3fcc9019a43d2384e00efe1379be3405bca8331a3b1a",
       "origin": "ai"
@@ -481,7 +481,7 @@
       "origin": "ai"
     },
     "dataList[id=NoirNail].desc": {
-      "pl": "- Maks. ładunków: 3\n- Gdy na tej jednostce wywołane zostaje Wyładowanie Wstrząsu,\n· otrzymuje obrażenia Lenistwa równe własnej Siły Wstrząsu\n· zyskuje 1 Wrażliwości\n· traci 1 ładunek",
+      "pl": "- Maks. ładunków: 3\n- Gdy na tej jednostce wywołane zostaje Wyładowanie Drżenia,\n· otrzymuje obrażenia Lenistwa równe własnej Siły Drżenia\n· zyskuje 1 Wrażliwości\n· traci 1 ładunek",
       "kr_sha256": "0fab3b1b553d51e9b20b7e58ae00d255b6eee173094c2f6bdbbdb8f8ea22fe33",
       "en_sha256": "6a6fd1f42f73750e4005176f9bc51acfb38bc5cea5f51d08f4053e6754578cbb",
       "origin": "ai"
@@ -721,7 +721,7 @@
       "origin": "ai"
     },
     "dataList[id=SisyphusDiamond].desc": {
-      "pl": "- Umiejętności nakładają na wrogów o 1 więcej Siły Podpalenia, Krwawienia, Wstrząsu, Rozdarcia i Zatonięcia\n- Zyskuje o 2 więcej Licznika przy zdobywaniu Licznika Ładunku i Licznika Oddechu\n- Przy zdobyciu tego efektu zyskuje 10 Licznika Ładunku (1 raz na walkę)\n- Moc Starcia +2\n- Moc Końcowa +1\n- Zadaje obrażenia +10%",
+      "pl": "- Umiejętności nakładają na wrogów o 1 więcej Siły Oparzenia, Krwawienia, Drżenia, Rozerwania i Zatonięcia\n- Zyskuje o 2 więcej Licznika przy zdobywaniu Licznika Ładunku i Licznika Oddechu\n- Przy zdobyciu tego efektu zyskuje 10 Licznika Ładunku (1 raz na walkę)\n- Moc Starcia +2\n- Moc Końcowa +1\n- Zadaje obrażenia +10%",
       "kr_sha256": "24db689457a42a741a831397f97d601ab1f57fcc9ceb60136a148f6d847f1ee2",
       "en_sha256": "8e0e5be244194c92133c44a25bd613c565fdb119bf85b93c7a3756cd9e3d9215",
       "origin": "ai"
@@ -733,7 +733,7 @@
       "origin": "ai"
     },
     "dataList[id=SisyphusOnyx].desc": {
-      "pl": "- Umiejętności nakładają na wrogów o 1 więcej Siły Podpalenia, Krwawienia, Wstrząsu, Rozdarcia i Zatonięcia\n- Zyskuje o 2 więcej Licznika przy zdobywaniu Licznika Ładunku i Licznika Oddechu\n- Przy zdobyciu tego efektu zyskuje 10 Licznika Ładunku (1 raz na walkę)\n- Moc Starcia +2\n- Moc Końcowa +1",
+      "pl": "- Umiejętności nakładają na wrogów o 1 więcej Siły Oparzenia, Krwawienia, Drżenia, Rozerwania i Zatonięcia\n- Zyskuje o 2 więcej Licznika przy zdobywaniu Licznika Ładunku i Licznika Oddechu\n- Przy zdobyciu tego efektu zyskuje 10 Licznika Ładunku (1 raz na walkę)\n- Moc Starcia +2\n- Moc Końcowa +1",
       "kr_sha256": "04fc30a834cef23c879fae08d6456dfae0f797354b9fc8a7ef06e62f5f0f98c5",
       "en_sha256": "b5685fa8efbf843390f3de430d23c1444d3bc433ef7547b2696ea49625fa35ab",
       "origin": "ai"
@@ -745,7 +745,7 @@
       "origin": "ai"
     },
     "dataList[id=SisyphusSapphire].desc": {
-      "pl": "- Umiejętności nakładają na wrogów o 1 więcej Siły Podpalenia, Krwawienia, Wstrząsu, Rozdarcia i Zatonięcia\n- Zyskuje o 2 więcej Licznika przy zdobywaniu Licznika Ładunku i Licznika Oddechu\n- Przy zdobyciu tego efektu zyskuje 10 Licznika Ładunku (1 raz na walkę)\n- Moc Starcia +1\n- Moc Końcowa +1",
+      "pl": "- Umiejętności nakładają na wrogów o 1 więcej Siły Oparzenia, Krwawienia, Drżenia, Rozerwania i Zatonięcia\n- Zyskuje o 2 więcej Licznika przy zdobywaniu Licznika Ładunku i Licznika Oddechu\n- Przy zdobyciu tego efektu zyskuje 10 Licznika Ładunku (1 raz na walkę)\n- Moc Starcia +1\n- Moc Końcowa +1",
       "kr_sha256": "aa998a256686c23a1ed35e0cee724dd79d4fe68f24c7b362bfa055c7a3eda7b7",
       "en_sha256": "ecccfeac898ad9178a318b2e9a66e66ab80cd535dcb1bde0e20fe7a9989ce2b8",
       "origin": "ai"
@@ -829,7 +829,7 @@
       "origin": "ai"
     },
     "dataList[id=ThirdTailor_LowMorale].desc": {
-      "pl": "- Niskie Morale\nOtrzymuje obrażenia +7,5%\nPrzy każdym trafieniu zyskuje +1 Licznika Wstrząsu (1 raz na Umiejętność, maks. 5 na turę)",
+      "pl": "- Niskie Morale\nOtrzymuje obrażenia +7,5%\nPrzy każdym trafieniu zyskuje +1 Licznika Drżenia (1 raz na Umiejętność, maks. 5 na turę)",
       "kr_sha256": "78dfa37df2283b633ef5d272eab3e823cea49de55a94ae2038948d76c8a20b90",
       "en_sha256": "73eed867174c50451195205d6f7585b9e788ccb6320e31fbf7ee3085c5d552ff",
       "origin": "ai"
@@ -847,7 +847,7 @@
       "origin": "ai"
     },
     "dataList[id=ThirdTailor_Panic].desc": {
-      "pl": "- Panika\nOtrzymuje obrażenia +15%\nPrzy każdym trafieniu zyskuje 1 Siły Wstrząsu i +1 Licznika Wstrząsu (1 raz na Umiejętność, maks. 5 na turę)",
+      "pl": "- Panika\nOtrzymuje obrażenia +15%\nPrzy każdym trafieniu zyskuje 1 Siły Drżenia i +1 Licznika Drżenia (1 raz na Umiejętność, maks. 5 na turę)",
       "kr_sha256": "4e34038ba87a3693af1b630e2bacfa9e0732113a071de30b4767ab15bbc31e69",
       "en_sha256": "c4bce3a050209860595208ad8712295e04efefea9805c25e9d3a053a113d7061",
       "origin": "ai"
@@ -883,7 +883,7 @@
       "origin": "ai"
     },
     "dataList[id=VibrationResonance].desc": {
-      "pl": "- Maks. ładunków: 2\n- Otrzymuje -90% obrażeń od Wyładowania Wstrząsu i -90% obniżenia Progu Przełamania\n- Zadaje obrażenia +20%\n- Na koniec tury traci 1 ładunek",
+      "pl": "- Maks. ładunków: 2\n- Otrzymuje -90% obrażeń od Wyładowania Drżenia i -90% obniżenia Progu Przełamania\n- Zadaje obrażenia +20%\n- Na koniec tury traci 1 ładunek",
       "kr_sha256": "7ed71affe54b96b724f1acdc82edc570ffdc6412996f70f675faca7a5a79642e",
       "en_sha256": "1cd191a06f32c32d680e2206b3fc9705003a4424806d7a81eedf3fdbae3bc203",
       "origin": "ai"

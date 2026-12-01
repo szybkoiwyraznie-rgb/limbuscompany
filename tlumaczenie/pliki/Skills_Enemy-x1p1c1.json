@@ -44,19 +44,19 @@
       "en_sha256": "43b3b93e2aa18a2c7b0b46fd0d0307b6d1703f3d8999d479b354786110959aa0"
     },
     "dataList[id=9104101].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada 1 Wstrząsu w następnej turze",
+      "pl": "[OnSucceedAttack] nakłada 1 Drżenia w następnej turze",
       "kr_sha256": "b35916eff2256599c9a4e1027847afe86e5f72d0b86c86164c8b249e946ce165",
       "en_sha256": "59fcfbea907c5d9349bcc7f9a8c8182dcafc831718c32d76d033d501b2c85303",
       "origin": "ai"
     },
     "dataList[id=9104101].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada 1 Wstrząsu w następnej turze",
+      "pl": "[OnSucceedAttack] nakłada 1 Drżenia w następnej turze",
       "kr_sha256": "b35916eff2256599c9a4e1027847afe86e5f72d0b86c86164c8b249e946ce165",
       "en_sha256": "59fcfbea907c5d9349bcc7f9a8c8182dcafc831718c32d76d033d501b2c85303",
       "origin": "ai"
     },
     "dataList[id=9104101].levelList[level=1].coinlist[#2].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada 1 Wstrząsu w następnej turze",
+      "pl": "[OnSucceedAttack] nakłada 1 Drżenia w następnej turze",
       "kr_sha256": "b35916eff2256599c9a4e1027847afe86e5f72d0b86c86164c8b249e946ce165",
       "en_sha256": "59fcfbea907c5d9349bcc7f9a8c8182dcafc831718c32d76d033d501b2c85303",
       "origin": "ai"
@@ -67,7 +67,7 @@
       "en_sha256": "b69c471301048793379bdcd59a1238a8413872d7c57fbe7614b3d96db0d627c5"
     },
     "dataList[id=9104102].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] zwiększa Licznik Wstrząsu o 1 w następnej turze",
+      "pl": "[OnSucceedAttack] zwiększa Licznik Drżenia o 1 w następnej turze",
       "kr_sha256": "3c97c1443d9060c4f47c9afbb23a8540252aff2983af3edbccc65fa5b8544a96",
       "en_sha256": "0dcd86aa36196972944f51bf43426634b01cedeae2e63225c502ee2901322cb1",
       "origin": "ai"
@@ -78,13 +78,13 @@
       "en_sha256": "a66738358b3ca6f8f88e62fa8a6e2ce5138ab904c3d080cf8d95400f8396e358"
     },
     "dataList[id=9104103].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttackHead] nakłada 3 Wstrząsu w następnej turze",
+      "pl": "[OnSucceedAttackHead] nakłada 3 Drżenia w następnej turze",
       "kr_sha256": "abe977c6de0a1117ef177f98605dcb8d8ceb9d2ad226dac38ab41ac11baf3748",
       "en_sha256": "019b2e2694d63c9dd69dfff7f1934c8e9b141941c9ea7424f0d3692d3116b4b0",
       "origin": "ai"
     },
     "dataList[id=9104103].levelList[level=1].coinlist[#2].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Wybuch Wstrząsu",
+      "pl": "[OnSucceedAttack] Wybuch Drżenia",
       "kr_sha256": "64cc48995e3107d11c01affb3271d248bdd3430bfb0ab32211c14e0c24f24d6a",
       "en_sha256": "f928f0ea310391d44d724554aeca288101e1d4cf8df9d6a09b51d3f45017c2f3",
       "origin": "ai"

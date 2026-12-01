@@ -103,7 +103,7 @@
       "origin": "ai"
     },
     "dataList[id=ChoiSwordsmanshipOne].flavor": {
-      "pl": "W górach Dystryktu 19 Korporacji S żyją rozmaite bestie.\nSpośród nich niedźwiedź ma siłę i potęgę skał toczących się z urwiska — nie wolno dać się odepchnąć w pierwszym Starciu; trzeba ściąć go jednym ciosem.",
+      "pl": "W górach Dystryktu 19 S Corp. żyją rozmaite bestie.\nSpośród nich niedźwiedź ma siłę i potęgę skał toczących się z urwiska — nie wolno dać się odepchnąć w pierwszym Starciu; trzeba ściąć go jednym ciosem.",
       "kr_sha256": "402da2dad40d5417662a0c6951ca3048554c9b8178aafc42b164803d89baac22",
       "en_sha256": "9230276a01725fef6f4a3db88f3eece68ec5b1c8124aad0f1dcd09c0158b97d3",
       "origin": "ai"
@@ -169,7 +169,7 @@
       "origin": "ai"
     },
     "dataList[id=DimensionalBagEzraDTwo].flavor": {
-      "pl": "„Ten ma w sobie osobliwość Korporacji G — Kulę! Działa tak: wzlatujesz, wciskasz przełącznik w powietrzu i dociskasz ciężarem grawitacji. Jak trafi porządnie, to boli... brutalnie.”",
+      "pl": "„Ten ma w sobie osobliwość G Corp. — Kulę! Działa tak: wzlatujesz, wciskasz przełącznik w powietrzu i dociskasz ciężarem grawitacji. Jak trafi porządnie, to boli... brutalnie.”",
       "kr_sha256": "59fd2c267571f422f157c4491722a8e0643b7107a9553e84656eedf8a705d992",
       "en_sha256": "b925cab4622ba4b2c65494b2e54672653f446e02ea9cd50e000baab78da7180d",
       "origin": "ai"
@@ -193,7 +193,7 @@
       "origin": "ai"
     },
     "dataList[id=LensmanNail].desc": {
-      "pl": "- Maks. stosów: 10\n- Na początku tury zyskuje 1 Spadek Poziomu Ataku za każde 2 Spętań (maks. 3)\n- Na początku tury zyskuje Krwawienie równe stosom\n- Przy Wyładowaniu Wstrząsu zyskuje Licznik Krwawienia równy stosom (1 raz na turę)\n- Na koniec tury zyskuje Spętań równych stosom w następnej turze (maks. 6), a wartość maleje o 1",
+      "pl": "- Maks. stosów: 10\n- Na początku tury zyskuje 1 Spadek Poziomu Ataku za każde 2 Spętań (maks. 3)\n- Na początku tury zyskuje Krwawienie równe stosom\n- Przy Wyładowaniu Drżenia zyskuje Licznik Krwawienia równy stosom (1 raz na turę)\n- Na koniec tury zyskuje Spętań równych stosom w następnej turze (maks. 6), a wartość maleje o 1",
       "kr_sha256": "1874cb3185c9261d244436e98e3b9e08956a07e240f21eacd0871a0bece11d9a",
       "en_sha256": "9eed03f2078d59584a1e00c1172b1888e19c9e006670664ff79d594ea26760c0",
       "origin": "ai"

@@ -195,19 +195,19 @@
       "en_sha256": "c8d3fc567bbcbf384407a4ca279787fdb6e73932155e962e562507acfbf53094"
     },
     "dataList[id=1020701].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Zwiększa własny Licznik Wstrząsu o 3",
+      "pl": "[OnSucceedAttack] Zwiększa własny Licznik Drżenia o 3",
       "kr_sha256": "1deec773795c17663bbfceaba3fdf06b994994966dca39fb6f47b5ee1073a470",
       "en_sha256": "4bc8a98518f9f5dec387d4228846014c385fbbe613f4eec9c3aa7289ececa6ea",
       "origin": "ai"
     },
     "dataList[id=1020701].levelList[level=1].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] Nakłada +2 Licznika Wstrząsu",
+      "pl": "[OnSucceedAttack] Nakłada +2 Licznika Drżenia",
       "kr_sha256": "851481865c345b7e87569a63659ddf58554095e69170e3ad2179df341c9617a3",
       "en_sha256": "3e976f86972fd6ab1b45ff8291a6777bb6029d51927e472fa88532ce42269a17",
       "origin": "ai"
     },
     "dataList[id=1020701].levelList[level=1].desc": {
-      "pl": "[WhenUse] Zwiększa własny Licznik Wstrząsu o 3",
+      "pl": "[WhenUse] Zwiększa własny Licznik Drżenia o 3",
       "kr_sha256": "1abf5aaa179be37e4437b136eaf3240ebb9e1b1e650df3934601e9d17c7136ef",
       "en_sha256": "eb1b697d65a84541a67463742edd7351e199f84223771c1ce02e94885c5bf039",
       "origin": "ai"
@@ -218,19 +218,19 @@
       "en_sha256": "bd32461f9de1b38c0da4802f7f0596bbe692ce3bb428f3f074ecfff149678045"
     },
     "dataList[id=1020701].levelList[level=2].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Zwiększa własny Licznik Wstrząsu o 3",
+      "pl": "[OnSucceedAttack] Zwiększa własny Licznik Drżenia o 3",
       "kr_sha256": "1deec773795c17663bbfceaba3fdf06b994994966dca39fb6f47b5ee1073a470",
       "en_sha256": "4bc8a98518f9f5dec387d4228846014c385fbbe613f4eec9c3aa7289ececa6ea",
       "origin": "ai"
     },
     "dataList[id=1020701].levelList[level=2].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] Nakłada +3 Licznika Wstrząsu",
+      "pl": "[OnSucceedAttack] Nakłada +3 Licznika Drżenia",
       "kr_sha256": "31cd4cba0ce99ab8ac267c5bbb938276db343bad877c2889a957eb020dfa254a",
       "en_sha256": "0d0a8b310ae73d7837df8e76ee61e270e33df641c1b545167c371fa5d39e68f2",
       "origin": "ai"
     },
     "dataList[id=1020701].levelList[level=2].desc": {
-      "pl": "[WhenUse] Zwiększa własny Licznik Wstrząsu o 3",
+      "pl": "[WhenUse] Zwiększa własny Licznik Drżenia o 3",
       "kr_sha256": "1abf5aaa179be37e4437b136eaf3240ebb9e1b1e650df3934601e9d17c7136ef",
       "en_sha256": "eb1b697d65a84541a67463742edd7351e199f84223771c1ce02e94885c5bf039",
       "origin": "ai"
@@ -241,19 +241,19 @@
       "en_sha256": "bd32461f9de1b38c0da4802f7f0596bbe692ce3bb428f3f074ecfff149678045"
     },
     "dataList[id=1020701].levelList[level=4].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Zwiększa własny Licznik Wstrząsu o 3",
+      "pl": "[OnSucceedAttack] Zwiększa własny Licznik Drżenia o 3",
       "kr_sha256": "1deec773795c17663bbfceaba3fdf06b994994966dca39fb6f47b5ee1073a470",
       "en_sha256": "4bc8a98518f9f5dec387d4228846014c385fbbe613f4eec9c3aa7289ececa6ea",
       "origin": "ai"
     },
     "dataList[id=1020701].levelList[level=4].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] Nakłada +3 Licznika Wstrząsu",
+      "pl": "[OnSucceedAttack] Nakłada +3 Licznika Drżenia",
       "kr_sha256": "31cd4cba0ce99ab8ac267c5bbb938276db343bad877c2889a957eb020dfa254a",
       "en_sha256": "0d0a8b310ae73d7837df8e76ee61e270e33df641c1b545167c371fa5d39e68f2",
       "origin": "ai"
     },
     "dataList[id=1020701].levelList[level=4].desc": {
-      "pl": "[WhenUse] Zwiększa własny Licznik Wstrząsu o 3\n[DefeatDuel] Zwiększa własny Licznik Wstrząsu o 3",
+      "pl": "[WhenUse] Zwiększa własny Licznik Drżenia o 3\n[DefeatDuel] Zwiększa własny Licznik Drżenia o 3",
       "kr_sha256": "e0cc6a06c43a440def9d83936c55277b6952dbecf6945126d470daeee7b8cbed",
       "en_sha256": "3ae8f9d8e3b5f6faa040c756fb52ec18a2db441fb17b43568acf9430b0a420e9",
       "origin": "ai"
@@ -270,13 +270,13 @@
       "origin": "ai"
     },
     "dataList[id=1020702].levelList[level=1].coinlist[#2].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Nakłada 4 Wstrząsu",
+      "pl": "[OnSucceedAttack] Nakłada 4 Drżenia",
       "kr_sha256": "ed7f2cde815d2d5cb69d23b9778d5d57dea5dee23ae7548f1dc411cf4c894ff7",
       "en_sha256": "a94f42b5896e04117813907308dfef524e933ff403e0f52c4e65f837a63f377f",
       "origin": "ai"
     },
     "dataList[id=1020702].levelList[level=1].desc": {
-      "pl": "[WhenUse] Zwiększa własny Licznik Wstrząsu o 4",
+      "pl": "[WhenUse] Zwiększa własny Licznik Drżenia o 4",
       "kr_sha256": "012a50c19eea7e33505037a00965ea926416a5c81cbf2117133a13ae39105925",
       "en_sha256": "7515689b1775ac498d1a66342b4e6c36ab4d39b46ed90866b3641e07387b7064",
       "origin": "ai"
@@ -287,7 +287,7 @@
       "en_sha256": "0cdc9dbd7bcb1d42ab05088f646f347fc76824cbe1adae6b5e539e788a0e252c"
     },
     "dataList[id=1020702].levelList[level=2].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttackHead] Zwiększa własny Licznik Wstrząsu o 1",
+      "pl": "[OnSucceedAttackHead] Zwiększa własny Licznik Drżenia o 1",
       "kr_sha256": "305dea1cd739c74f9109c166f811c9be48c3913a9ef5e9808ea0caa4b8736f1e",
       "en_sha256": "f0e781a95f32bbf86aa6870be8cea652671fbf64a316ba7bda6f40dc7f150999",
       "origin": "ai"
@@ -299,7 +299,7 @@
       "origin": "ai"
     },
     "dataList[id=1020702].levelList[level=2].coinlist[#2].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Nakłada 5 Wstrząsu",
+      "pl": "[OnSucceedAttack] Nakłada 5 Drżenia",
       "kr_sha256": "466b54aee88557076afc58f9cc203c990b5894f77d32f874b523ee12ecfed1fe",
       "en_sha256": "2643f13a6e910ce0e935b2a3f93641de670ad79e42a344193bb6b1137e8afd9e",
       "origin": "ai"
@@ -311,7 +311,7 @@
       "origin": "ai"
     },
     "dataList[id=1020702].levelList[level=2].desc": {
-      "pl": "[StartBattle] Zużywa 5 własnego Licznika Wstrząsu, aby zwiększyć wagę ataku tej Umiejętności o 1\n[WhenUse] Zwiększa własny Licznik Wstrząsu o 4",
+      "pl": "[StartBattle] Zużywa 5 własnego Licznika Drżenia, aby zwiększyć wagę ataku tej Umiejętności o 1\n[WhenUse] Zwiększa własny Licznik Drżenia o 4",
       "kr_sha256": "639b933d17978ef9846d238312bc5b4748d15894eea604187b7fdffe75d2042c",
       "en_sha256": "cf0913b8c4afb437af75cb6c70104a9cf00d3d8f890026048a48c5fd7a03fb70",
       "origin": "ai"
@@ -322,7 +322,7 @@
       "en_sha256": "0cdc9dbd7bcb1d42ab05088f646f347fc76824cbe1adae6b5e539e788a0e252c"
     },
     "dataList[id=1020702].levelList[level=4].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttackHead] Zwiększa własny Licznik Wstrząsu o 1",
+      "pl": "[OnSucceedAttackHead] Zwiększa własny Licznik Drżenia o 1",
       "kr_sha256": "305dea1cd739c74f9109c166f811c9be48c3913a9ef5e9808ea0caa4b8736f1e",
       "en_sha256": "f0e781a95f32bbf86aa6870be8cea652671fbf64a316ba7bda6f40dc7f150999",
       "origin": "ai"
@@ -334,7 +334,7 @@
       "origin": "ai"
     },
     "dataList[id=1020702].levelList[level=4].coinlist[#2].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Nakłada 5 Wstrząsu",
+      "pl": "[OnSucceedAttack] Nakłada 5 Drżenia",
       "kr_sha256": "466b54aee88557076afc58f9cc203c990b5894f77d32f874b523ee12ecfed1fe",
       "en_sha256": "2643f13a6e910ce0e935b2a3f93641de670ad79e42a344193bb6b1137e8afd9e",
       "origin": "ai"
@@ -346,7 +346,7 @@
       "origin": "ai"
     },
     "dataList[id=1020702].levelList[level=4].desc": {
-      "pl": "[StartBattle] Zużywa 5 własnego Licznika Wstrząsu, aby zwiększyć wagę ataku tej Umiejętności o 1\n[WhenUse] Zwiększa własny Licznik Wstrząsu o 4",
+      "pl": "[StartBattle] Zużywa 5 własnego Licznika Drżenia, aby zwiększyć wagę ataku tej Umiejętności o 1\n[WhenUse] Zwiększa własny Licznik Drżenia o 4",
       "kr_sha256": "639b933d17978ef9846d238312bc5b4748d15894eea604187b7fdffe75d2042c",
       "en_sha256": "cf0913b8c4afb437af75cb6c70104a9cf00d3d8f890026048a48c5fd7a03fb70",
       "origin": "ai"
@@ -357,25 +357,25 @@
       "en_sha256": "0cdc9dbd7bcb1d42ab05088f646f347fc76824cbe1adae6b5e539e788a0e252c"
     },
     "dataList[id=1020703].levelList[level=3].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Wybuch Wstrząsu\nPrzy Wybuchu Wstrząsu zadaje obrażenia Gniewu równe 20% końcowego podniesienia Progu Przełamania (maks. 13)",
+      "pl": "[OnSucceedAttack] Wybuch Drżenia\nPrzy Wybuchu Drżenia zadaje obrażenia Gniewu równe 20% końcowego podniesienia Progu Przełamania (maks. 13)",
       "kr_sha256": "6b677461bba2f4306223cb9adf6c0799abee59cd7d5e141b10a2a36b14a96d9d",
       "en_sha256": "8eb93813c20eba4fd538b5560d46311ab177695a34690abcec8a7733314567d9",
       "origin": "ai"
     },
     "dataList[id=1020703].levelList[level=3].coinlist[#1].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Wybuch Wstrząsu\nPrzy Wybuchu Wstrząsu zadaje obrażenia Gniewu równe 20% końcowego podniesienia Progu Przełamania (maks. 13)",
+      "pl": "[OnSucceedAttack] Wybuch Drżenia\nPrzy Wybuchu Drżenia zadaje obrażenia Gniewu równe 20% końcowego podniesienia Progu Przełamania (maks. 13)",
       "kr_sha256": "6b677461bba2f4306223cb9adf6c0799abee59cd7d5e141b10a2a36b14a96d9d",
       "en_sha256": "8eb93813c20eba4fd538b5560d46311ab177695a34690abcec8a7733314567d9",
       "origin": "ai"
     },
     "dataList[id=1020703].levelList[level=3].coinlist[#2].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Wybuch Wstrząsu\nPrzy Wybuchu Wstrząsu zadaje obrażenia Gniewu równe 20% końcowego podniesienia Progu Przełamania (maks. 13)\nZmniejsza Licznik Wstrząsu o 3",
+      "pl": "[OnSucceedAttack] Wybuch Drżenia\nPrzy Wybuchu Drżenia zadaje obrażenia Gniewu równe 20% końcowego podniesienia Progu Przełamania (maks. 13)\nZmniejsza Licznik Drżenia o 3",
       "kr_sha256": "8f24339e4039ea5e6318cae897ccacebd51e14fb24f53db63d67bb6c5dd9ee99",
       "en_sha256": "64de76348074f4e39a597eb7b986feb52dc8b28a6bb034ceba7f9b55234920ce",
       "origin": "ai"
     },
     "dataList[id=1020703].levelList[level=3].desc": {
-      "pl": "[StartBattle] Zużywa 5 własnego Licznika Wstrząsu, aby zwiększyć wagę ataku tej Umiejętności o 1 (maks. +2)\n[DefeatDuel] Traci 20 Poczytalności\nZadaje +3% obrażeń za każdy 1 rodzaj negatywnych efektów na celu (maks. 15%)\n[EnemyKill] Zwiększa własny Licznik Wstrząsu o 2",
+      "pl": "[StartBattle] Zużywa 5 własnego Licznika Drżenia, aby zwiększyć wagę ataku tej Umiejętności o 1 (maks. +2)\n[DefeatDuel] Traci 20 Poczytalności\nZadaje +3% obrażeń za każdy 1 rodzaj negatywnych efektów na celu (maks. 15%)\n[EnemyKill] Zwiększa własny Licznik Drżenia o 2",
       "kr_sha256": "e205a579e29f5c64bbd76f0e17bf21d3e5c156ee93a9ccc396be186c8d945cdf",
       "en_sha256": "a4f5d153dd251bedcb686483cf31e361d37cfff3c712ac001515c62b492dd3dd",
       "origin": "ai"
@@ -386,25 +386,25 @@
       "en_sha256": "c0b7d4cc07a45047c48c983a5abb9e8823525b685aa2b48c57affdbf24a92a4a"
     },
     "dataList[id=1020703].levelList[level=4].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Wybuch Wstrząsu\nPrzy Wybuchu Wstrząsu zadaje obrażenia Gniewu równe 30% końcowego podniesienia Progu Przełamania (maks. 20)",
+      "pl": "[OnSucceedAttack] Wybuch Drżenia\nPrzy Wybuchu Drżenia zadaje obrażenia Gniewu równe 30% końcowego podniesienia Progu Przełamania (maks. 20)",
       "kr_sha256": "b719021807710dcec13c70f4ebb142c3f4e59036757d6833d4f78388076b76e8",
       "en_sha256": "40e2374abd9b3ad3a9fe83a2ddb2618fa4415f8b9ec798032324106c7c3b45c7",
       "origin": "ai"
     },
     "dataList[id=1020703].levelList[level=4].coinlist[#1].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Wybuch Wstrząsu\nPrzy Wybuchu Wstrząsu zadaje obrażenia Gniewu równe 30% końcowego podniesienia Progu Przełamania (maks. 20)",
+      "pl": "[OnSucceedAttack] Wybuch Drżenia\nPrzy Wybuchu Drżenia zadaje obrażenia Gniewu równe 30% końcowego podniesienia Progu Przełamania (maks. 20)",
       "kr_sha256": "b719021807710dcec13c70f4ebb142c3f4e59036757d6833d4f78388076b76e8",
       "en_sha256": "40e2374abd9b3ad3a9fe83a2ddb2618fa4415f8b9ec798032324106c7c3b45c7",
       "origin": "ai"
     },
     "dataList[id=1020703].levelList[level=4].coinlist[#2].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Wybuch Wstrząsu\nPrzy Wybuchu Wstrząsu zadaje obrażenia Gniewu równe 30% końcowego podniesienia Progu Przełamania (maks. 20)\nZmniejsza Licznik Wstrząsu o 3",
+      "pl": "[OnSucceedAttack] Wybuch Drżenia\nPrzy Wybuchu Drżenia zadaje obrażenia Gniewu równe 30% końcowego podniesienia Progu Przełamania (maks. 20)\nZmniejsza Licznik Drżenia o 3",
       "kr_sha256": "fb8656dcc04216ca08b84886a967bac4fbe2937527060a932b8e517c2867bad8",
       "en_sha256": "cf01ed8cc6587886ad44684ea8b93d699bf386c6c651f5ae42f1e99e73774901",
       "origin": "ai"
     },
     "dataList[id=1020703].levelList[level=4].desc": {
-      "pl": "[StartBattle] Zużywa 5 własnego Licznika Wstrząsu, aby zwiększyć wagę ataku tej Umiejętności o 1 (maks. +2)\n[DefeatDuel] Traci 20 Poczytalności\nZadaje +6% obrażeń za każdy 1 rodzaj negatywnych efektów na celu (maks. 30%)\n[EnemyKill] Zwiększa własny Licznik Wstrząsu o 2",
+      "pl": "[StartBattle] Zużywa 5 własnego Licznika Drżenia, aby zwiększyć wagę ataku tej Umiejętności o 1 (maks. +2)\n[DefeatDuel] Traci 20 Poczytalności\nZadaje +6% obrażeń za każdy 1 rodzaj negatywnych efektów na celu (maks. 30%)\n[EnemyKill] Zwiększa własny Licznik Drżenia o 2",
       "kr_sha256": "a2fe65d6ccba6f4fae1bb58ba2a6f45b63eec539afe597a5d3c42d7801b19c05",
       "en_sha256": "5897513b20482a7b47863bc571501b994b82c1cc0c196e4c30648ae28c4a3f84",
       "origin": "ai"
@@ -415,7 +415,7 @@
       "en_sha256": "c0b7d4cc07a45047c48c983a5abb9e8823525b685aa2b48c57affdbf24a92a4a"
     },
     "dataList[id=1020704].levelList[level=1].desc": {
-      "pl": "[WhenUse] Zwiększa własny Licznik Wstrząsu o 3",
+      "pl": "[WhenUse] Zwiększa własny Licznik Drżenia o 3",
       "kr_sha256": "1abf5aaa179be37e4437b136eaf3240ebb9e1b1e650df3934601e9d17c7136ef",
       "en_sha256": "eb1b697d65a84541a67463742edd7351e199f84223771c1ce02e94885c5bf039",
       "origin": "ai"
@@ -426,7 +426,7 @@
       "en_sha256": "c4a0d7a3bef9c75b95366d003dee798bc0b743d19d314a0c655a3c6e7a567ede"
     },
     "dataList[id=1020704].levelList[level=4].desc": {
-      "pl": "[WhenUse] Zwiększa własny Licznik Wstrząsu o 6",
+      "pl": "[WhenUse] Zwiększa własny Licznik Drżenia o 6",
       "kr_sha256": "81527b6b494455f703d83c85ac911947bb2ac4fb938c682af5f23c552f46a0fc",
       "en_sha256": "0aa9b642ccaf0e89a39fb4d370563fae4663c11b9dfc32244d4f30e566309e67",
       "origin": "ai"
@@ -2766,7 +2766,7 @@
       "origin": "ai"
     },
     "dataList[id=1021504].levelList[level=1].desc": {
-      "pl": "[CanDuelGuard]\nUmiejętność wyłącznie dla [IronMaidenPersonality]\n[WinDuel] Zwiększa Licznik [Laceration] atakującego o 1 (maks. 2 razy na turę)\n[WinDuel] Zadaje atakującemu obrażenia Kłucia równe jego Mocy [Laceration] (maks. 20 obrażeń)",
+      "pl": "[CanDuelGuard]\nUmiejętność wyłącznie dla [IronMaidenPersonality]\n[WinDuel] Zwiększa Licznik [Laceration] atakującego o 1 (maks. 2 razy na turę)\n[WinDuel] Zadaje atakującemu obrażenia Przebicia równe jego Mocy [Laceration] (maks. 20 obrażeń)",
       "kr_sha256": "9784bff236c5b76f39f174104da58c76d2329350c012537e116681ab1c31b797",
       "en_sha256": "120f7a37c488223786907b16e14e50c84dd68c38f8b81a96aff1a2ced06383ef",
       "origin": "ai"
@@ -2783,7 +2783,7 @@
       "origin": "ai"
     },
     "dataList[id=1021504].levelList[level=4].desc": {
-      "pl": "[CanDuelGuard]\nUmiejętność wyłącznie dla [IronMaidenPersonality]\n[WinDuel] Zwiększa Licznik [Laceration] atakującego o 2 (maks. 2 razy na turę)\n[WinDuel] Zadaje atakującemu obrażenia Kłucia równe <style=\"highlight\">(Moc [Laceration] atakującego x 2)</style> (maks. <style=\"highlight\">30</style> obrażeń)",
+      "pl": "[CanDuelGuard]\nUmiejętność wyłącznie dla [IronMaidenPersonality]\n[WinDuel] Zwiększa Licznik [Laceration] atakującego o 2 (maks. 2 razy na turę)\n[WinDuel] Zadaje atakującemu obrażenia Przebicia równe <style=\"highlight\">(Moc [Laceration] atakującego x 2)</style> (maks. <style=\"highlight\">30</style> obrażeń)",
       "kr_sha256": "37101800edc5b8d3b36e2d32dc546b7bc7c4fb8d0a1fff8921f4fd5c172770a5",
       "en_sha256": "e62fdf6aa1b6381d129c1fa3a6f39fb7426380eb2a33efe2ab6dea83f08021ed",
       "origin": "ai"
@@ -3542,7 +3542,7 @@
       "origin": "ai"
     },
     "dataList[id=1021606].levelList[level=3].coinlist[#2].coindescs[#2].desc": {
-      "pl": "[OnSucceedAttack] [VibrationExplosion]. Zmniejsza Licznik Wstrząsu celu o 1 (2 razy na Umiejętność)",
+      "pl": "[OnSucceedAttack] [VibrationExplosion]. Zmniejsza Licznik Drżenia celu o 1 (2 razy na Umiejętność)",
       "kr_sha256": "10875a3651f80e81d1f36bb48ff1bf15e92b35a2cc891e74669bc1ba9222c8b2",
       "en_sha256": "684d50e6b8b2ad20f7f0a7c338c7d5daa65286700612fa3e46ff93ab58daa5ef",
       "origin": "ai"
@@ -3589,7 +3589,7 @@
       "origin": "ai"
     },
     "dataList[id=1021606].levelList[level=4].coinlist[#2].coindescs[#3].desc": {
-      "pl": "[OnSucceedAttack] [VibrationExplosion]. Zmniejsza Licznik Wstrząsu celu o 1 (<style=\"highlight\">3</style> razy na Umiejętność)",
+      "pl": "[OnSucceedAttack] [VibrationExplosion]. Zmniejsza Licznik Drżenia celu o 1 (<style=\"highlight\">3</style> razy na Umiejętność)",
       "kr_sha256": "8312e694cb03e96082b6e919c67814bd5522df0d562096bb2089f292273daa95",
       "en_sha256": "4ceeb176ec8eae11174055b498e59b69722ab28b8fe11e2f792ed2ac1ea3b045",
       "origin": "ai"
@@ -3630,7 +3630,7 @@
       "origin": "ai"
     },
     "dataList[id=1021607].levelList[level=3].coinlist[#2].coindescs[#2].desc": {
-      "pl": "[OnSucceedAttack] [VibrationExplosion]. Zmniejsza Licznik Wstrząsu celu o 1 (2 razy na Umiejętność)",
+      "pl": "[OnSucceedAttack] [VibrationExplosion]. Zmniejsza Licznik Drżenia celu o 1 (2 razy na Umiejętność)",
       "kr_sha256": "10875a3651f80e81d1f36bb48ff1bf15e92b35a2cc891e74669bc1ba9222c8b2",
       "en_sha256": "684d50e6b8b2ad20f7f0a7c338c7d5daa65286700612fa3e46ff93ab58daa5ef",
       "origin": "ai"
@@ -3677,7 +3677,7 @@
       "origin": "ai"
     },
     "dataList[id=1021607].levelList[level=4].coinlist[#2].coindescs[#3].desc": {
-      "pl": "[OnSucceedAttack] [VibrationExplosion]. Zmniejsza Licznik Wstrząsu celu o 1 (<style=\"highlight\">3</style> razy na Umiejętność)",
+      "pl": "[OnSucceedAttack] [VibrationExplosion]. Zmniejsza Licznik Drżenia celu o 1 (<style=\"highlight\">3</style> razy na Umiejętność)",
       "kr_sha256": "8312e694cb03e96082b6e919c67814bd5522df0d562096bb2089f292273daa95",
       "en_sha256": "4ceeb176ec8eae11174055b498e59b69722ab28b8fe11e2f792ed2ac1ea3b045",
       "origin": "ai"

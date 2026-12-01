@@ -73,7 +73,7 @@
       "origin": "ai"
     },
     "dataList[id=BloodyHand_3rd].desc": {
-      "pl": "- Efekty zdobywające Rękę zbroczoną krwią zdobywają zamiast tego ten efekt\n- Maks. wartości: 30\n- Wartość bazowa: 20\n- Zyskuje 1 Mocy Ataku\n- Przy 30 stosach Umiejętności tej jednostki nakładają przy trafieniu dodatkowe 2 Rozdarcia i +1 Licznika Rozdarcia\n- Przy 30 stosach Umiejętności tej jednostki nakładają przy trafieniu po 3 Siły Krwawienia na sobie i na celu",
+      "pl": "- Efekty zdobywające Rękę zbroczoną krwią zdobywają zamiast tego ten efekt\n- Maks. wartości: 30\n- Wartość bazowa: 20\n- Zyskuje 1 Mocy Ataku\n- Przy 30 stosach Umiejętności tej jednostki nakładają przy trafieniu dodatkowe 2 Rozerwania i +1 Licznika Rozerwania\n- Przy 30 stosach Umiejętności tej jednostki nakładają przy trafieniu po 3 Siły Krwawienia na sobie i na celu",
       "kr_sha256": "5244b1d9997eaf2c618abf1cfd180e74c637947ea53665aede85eef491e8858d",
       "en_sha256": "16b75b1056143926d2a3d474f2b5b5cedace42f538133844dc0012d1a3a938a0",
       "origin": "ai"
@@ -265,7 +265,7 @@
       "origin": "ai"
     },
     "dataList[id=RegainedStrength_2nd].desc": {
-      "pl": "- Maks. 20\n- Powracający Popęd Krwi 2. stopnia\n- Na początku tury zyskuje 1 Wzrost Poziomu Ataku i 1 Wzrost Poziomu Obrony za każde 5 wartości\n- Umiejętności zużywające Powracający Popęd Krwi zyskują Moc Starcia +1 i nakładają o 1 więcej Siły i Licznika Krwawienia oraz Rozdarcia",
+      "pl": "- Maks. 20\n- Powracający Popęd Krwi 2. stopnia\n- Na początku tury zyskuje 1 Wzrost Poziomu Ataku i 1 Wzrost Poziomu Obrony za każde 5 wartości\n- Umiejętności zużywające Powracający Popęd Krwi zyskują Moc Starcia +1 i nakładają o 1 więcej Siły i Licznika Krwawienia oraz Rozerwania",
       "kr_sha256": "82ebddbcc109fc9e9d97c672b909b92bee94936ae9c0fdc488f418714eedefcb",
       "en_sha256": "9b5a4ee0d3f546a3a62ea46d178de106e84dc1ee02c58823777cc6e3882ce65d",
       "origin": "ai"
@@ -277,7 +277,7 @@
       "origin": "ai"
     },
     "dataList[id=RegainedStrength_3rd].desc": {
-      "pl": "- Maks. 30\n- Powracający Popęd Krwi 3. stopnia\n- Na początku tury zyskuje 2 Wzrostu Poziomu Ataku i 1 Wzrost Poziomu Obrony za każde 5 wartości\n- Umiejętności zużywające Powracający Popęd Krwi zyskują Moc Monety +1 i nakładają o 1 więcej Siły i Licznika Krwawienia oraz Rozdarcia",
+      "pl": "- Maks. 30\n- Powracający Popęd Krwi 3. stopnia\n- Na początku tury zyskuje 2 Wzrostu Poziomu Ataku i 1 Wzrost Poziomu Obrony za każde 5 wartości\n- Umiejętności zużywające Powracający Popęd Krwi zyskują Moc Monety +1 i nakładają o 1 więcej Siły i Licznika Krwawienia oraz Rozerwania",
       "kr_sha256": "1bcebc9c83e6fd3b56938a266e3f246aaf5bc7bc2d4bdce80018ea01bdec790b",
       "en_sha256": "e97cbd68662325575ea20b69c82d89c32190b5334ea7b69c37a4425ef6bef615",
       "origin": "ai"
@@ -373,7 +373,7 @@
       "origin": "ai"
     },
     "dataList[id=ThornNoose].desc": {
-      "pl": "- Maks. 3 stosów\n- Na koniec tury zyskuje 2 Siły Rozdarcia i 2 Licznika Rozdarcia\n- Na koniec tury przy 1+ stosach Szybkość w następnej turze wynosi 1.\n- Na koniec tury przy 2 stosach otrzymuje 20 obrażeń Obżarstwa.\n- Na koniec tury przy 3 stosach przechodzi w wymuszone Przełamanie w następnej turze; efekt i połączona Kolczasta Pętla znikają.\n- Na początku tury rośnie o 1",
+      "pl": "- Maks. 3 stosów\n- Na koniec tury zyskuje 2 Siły Rozerwania i 2 Licznika Rozerwania\n- Na koniec tury przy 1+ stosach Szybkość w następnej turze wynosi 1.\n- Na koniec tury przy 2 stosach otrzymuje 20 obrażeń Obżarstwa.\n- Na koniec tury przy 3 stosach przechodzi w wymuszone Przełamanie w następnej turze; efekt i połączona Kolczasta Pętla znikają.\n- Na początku tury rośnie o 1",
       "kr_sha256": "670a70ccb575e318e699ffd604c9d1fae3f62544bfe84c24483e732b62dea00b",
       "en_sha256": "e75cacb866a6c46e0860a3d3d70b2e0bb6b76d875ae68b51c533ef7c9b2fb0ce",
       "origin": "ai"

@@ -112,7 +112,7 @@
       "en_sha256": "d1f3583d56ca1ad1d0720c3cd7202c454489ec104890f63acb01c8cd804f2d6c"
     },
     "dataList[id=800204].desc": {
-      "pl": "Podczas Fazy 3\nna początku tury nakłada 3 Podpalenia wszystkim wrogom.",
+      "pl": "Podczas Fazy 3\nna początku tury nakłada 3 Oparzenia wszystkim wrogom.",
       "kr_sha256": "e19f74db84461338a0dacb2c84d559d6008068346a1cf43770ca54f5b9f7ee3e",
       "en_sha256": "66b789e043bab918ce4144ddf53c1a380eefd2988b42dbf8ab552e8de6316f01",
       "origin": "ai"
@@ -441,7 +441,7 @@
       "en_sha256": "bedecc54748a50c19450badff2fe72047e89359b3ad77fa21ae45be79e4871af"
     },
     "dataList[id=802903].desc": {
-      "pl": "na początku tury, jeżeli niezniszczona Część ma Krwawienie lub Podpalenie, przywraca HP równe 15% Maks. HP i zyskuje 3 Wzrost Mocy Ataku.\nwielkość przywracania i efektów maleje w zależności od liczby Znaku, aż do 0.",
+      "pl": "na początku tury, jeżeli niezniszczona Część ma Krwawienie lub Oparzenie, przywraca HP równe 15% Maks. HP i zyskuje 3 Wzrost Mocy Ataku.\nwielkość przywracania i efektów maleje w zależności od liczby Znaku, aż do 0.",
       "kr_sha256": "976956687fafc790f2932c1901f9d65080107d2e6281eacbbc87600ec86929b4",
       "en_sha256": "81908a1ee2664427bc7f4195b913236811cbe31f65c5d62de2ef6de0e613c03e",
       "origin": "ai"
@@ -826,7 +826,7 @@
       "en_sha256": "45500ac76a163fb6bbb257a7618a1b06f9dfb6427ca163aceda4e48832394121"
     },
     "dataList[id=804601].desc": {
-      "pl": "po zniszczeniu pleców, co turę zyskuje 3 Wrażliwości. nakłada o 2 więcej Rozdarcia.",
+      "pl": "po zniszczeniu pleców, co turę zyskuje 3 Wrażliwości. nakłada o 2 więcej Rozerwania.",
       "kr_sha256": "cd7ce0a32a9c94a77b8d024944c462cf75dafcc3954089d418a2fa58eb4ed42c",
       "en_sha256": "bbd340fb75337956912f6648fa86ea977235b6dcd1fb1a1c8ee8e6e174ddf026",
       "origin": "ai"
@@ -859,7 +859,7 @@
       "en_sha256": "ab9ff22d9dabc95c46337b890b473e4c19a1afc1d72eb1d9f070d696599aefa5"
     },
     "dataList[id=804701].desc": {
-      "pl": "na koniec tury, jeżeli ta jednostka ma Podpalenie, nakłada tyle samo Podpalenia wszystkim jednostkom z Splątanym Talizmanem Przekleństwa w następnej turze",
+      "pl": "na koniec tury, jeżeli ta jednostka ma Oparzenie, nakłada tyle samo Oparzenia wszystkim jednostkom z Splątanym Talizmanem Przekleństwa w następnej turze",
       "kr_sha256": "2719a2d5dc80d77ef12e0d9729b6ec09c3ad5a347d066bb9ad4b06c4d4cbb191",
       "en_sha256": "31fccfbc5088c002d486e2c5be179810f6b1c4f28c406d3011500109ded42375",
       "origin": "ai"
@@ -1132,7 +1132,7 @@
       "en_sha256": "4e916b8c70cc8400fa6a6728b725b8d00409a9435ba22c12eeaa6ea3732788f6"
     },
     "dataList[id=805804].desc": {
-      "pl": "jeżeli Wróżka ma Wstrząs, na koniec tury otrzymuje obrażenia równe jego Sile. (maks. 20)",
+      "pl": "jeżeli Wróżka ma Drżenie, na koniec tury otrzymuje obrażenia równe jego Sile. (maks. 20)",
       "kr_sha256": "b4094e1172d034f43b1fef3283088f28868728d97731ef191fa5bfb4b82c889f",
       "en_sha256": "ecee0dcab34272af9d03d4bb3e668546ccfcbaa17a29d16fa6ad45bdafb246c1",
       "origin": "ai"
@@ -1143,7 +1143,7 @@
       "en_sha256": "8045b4d20ab36ec9b02f7d88b7fde2ded95662d37d8d137c02a62dc16aeb7ce4"
     },
     "dataList[id=805805].desc": {
-      "pl": "jeżeli Część ma Podpalenie, otrzymywane obrażenia rosną proporcjonalnie do jego wartości. (maks. +15%)",
+      "pl": "jeżeli Część ma Oparzenie, otrzymywane obrażenia rosną proporcjonalnie do jego wartości. (maks. +15%)",
       "kr_sha256": "bd34b16fd7567bdcf8e218fdb2f4bd7766d5a5d6f0b21d8c201f249a84cb12e9",
       "en_sha256": "5cdfbeda4e6c66dcc9d1812e897e0ef23d21bcb75e0f8b5cd1767bfed146dcbb",
       "origin": "ai"

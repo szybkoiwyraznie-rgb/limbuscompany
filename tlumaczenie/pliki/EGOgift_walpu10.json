@@ -31,7 +31,7 @@
       "origin": "ai"
     },
     "dataList[id=9294].desc": {
-      "pl": "Początek walki: nakłada [CursedBlessing] na 1 losowego sojusznika\nJeżeli Tożsamość z [CursedBlessing] przeżyje 6 wygranych walk, ten Dar E.G.O się zmienia (Duma Rycerza)\n{0}",
+      "pl": "Początek walki: nakłada [CursedBlessing] na 1 losowego sojusznika\nJeżeli Tożsamość z [CursedBlessing] przeżyje 6 wygranych walk, ten E.G.O Gift się zmienia (Duma Rycerza)\n{0}",
       "kr_sha256": "77c1ebe81b3f9b64e361f2f9df4bc90afd873c007e995d9164995720f97aac82",
       "en_sha256": "446fdb74169d604456762f365172740cb4b227ae2fc2faaa3e921062412274be",
       "origin": "ai"
@@ -67,7 +67,7 @@
       "origin": "ai"
     },
     "dataList[id=9296].desc": {
-      "pl": "Podstawowe Umiejętności Kłucia nakładające Siłę, Licznik lub Szczególne [Sinking] zyskują +1 do Mocy Końcowej\n\nGdy sojusznik trafi Umiejętnością, a cel ma SP ≤ -20, zadaje celowi obrażenia Przygnębienia równe Sile [Sinking] celu (1 raz na Umiejętność)\n- Jeżeli to była Umiejętność Kłucia, zadaje dodatkowe stałe obrażenia równe (Licznik [Sinking] celu / 2) (1 raz na Umiejętność)\n\n[Lobotomy E.G.O::<noparse>Miecz Hartowany Łzami</noparse> — Efekt wyłącznie dla Rodion]\nGdy ostatnia Moneta Podstawowej Umiejętności zużywającej [BlackTearsAlly] i mającej Wagę Ataku 1 trafi wroga, zadaje wszystkim wrogom obrażenia Pychy równe (zużyte [BlackTearsAlly])% obrażeń końcowych\n\n[<noparse>Miecz Hartowany Łzami</noparse> — Efekt wyłącznie dla Umiejętności E.G.O Hong Lu]\nUmiejętność E.G.O zyskuje +1 do Mocy Końcowej",
+      "pl": "Podstawowe Umiejętności Przebicia nakładające Siłę, Licznik lub Szczególne [Sinking] zyskują +1 do Mocy Końcowej\n\nGdy sojusznik trafi Umiejętnością, a cel ma SP ≤ -20, zadaje celowi obrażenia Przygnębienia równe Sile [Sinking] celu (1 raz na Umiejętność)\n- Jeżeli to była Umiejętność Przebicia, zadaje dodatkowe stałe obrażenia równe (Licznik [Sinking] celu / 2) (1 raz na Umiejętność)\n\n[Lobotomy E.G.O::<noparse>Miecz Hartowany Łzami</noparse> — Efekt wyłącznie dla Rodion]\nGdy ostatnia Moneta Podstawowej Umiejętności zużywającej [BlackTearsAlly] i mającej Wagę Ataku 1 trafi wroga, zadaje wszystkim wrogom obrażenia Pychy równe (zużyte [BlackTearsAlly])% obrażeń końcowych\n\n[<noparse>Miecz Hartowany Łzami</noparse> — Efekt wyłącznie dla Umiejętności E.G.O Hong Lu]\nUmiejętność E.G.O zyskuje +1 do Mocy Końcowej",
       "kr_sha256": "14bcdab3b3051cfa6839b4c7be2cbfc781781d22cb4a0c75e183cb655730d9a8",
       "en_sha256": "2a676b75f6bf6b568880dc03065be0f414dc00bb85b9a8ca2c2f920635ce1b1a",
       "origin": "ai"
@@ -115,7 +115,7 @@
       "origin": "ai"
     },
     "dataList[id=9298].simpleDesc[abilityID=9298].simpleDesc": {
-      "pl": "W Starciu nakłada Wstrząs\nWywołuje Wyładowanie Wstrząsu przy spełnionych warunkach; Umiejętności zadają więcej obrażeń krytycznych",
+      "pl": "W Starciu nakłada Drżenie\nWywołuje Wyładowanie Drżenia przy spełnionych warunkach; Umiejętności zadają więcej obrażeń krytycznych",
       "kr_sha256": "8913c1a68397994037adcb51d3a638405f10eca6662e504b7c4d186d7657dfeb",
       "en_sha256": "b5aa9f2ae031a5b332d942e3b86d3dfd4fe0ae2d168e60bb8eabdfaba3222121",
       "origin": "ai"
@@ -139,7 +139,7 @@
       "origin": "ai"
     },
     "dataList[id=9300].desc": {
-      "pl": "Przy trafieniu krytycznym Podstawową Umiejętnością ataku Kłucia nakłada na cel [EmbeddedSpearhead] na koniec ataku (1 raz na turę na Tożsamość; w starciach skupionych liczone per Część)",
+      "pl": "Przy trafieniu krytycznym Podstawową Umiejętnością ataku Przebicia nakłada na cel [EmbeddedSpearhead] na koniec ataku (1 raz na turę na Tożsamość; w starciach skupionych liczone per Część)",
       "kr_sha256": "dd147b0153aa4016377163b26a9203ef53cec4db5c41735469049f14883484a9",
       "en_sha256": "cf26dfe58541dc8f647a99cb7acfde200840d823fb7a23cef61d4da60c3b2714",
       "origin": "ai"

@@ -91,7 +91,7 @@
       "origin": "ai"
     },
     "dataList[id=9706].desc": {
-      "pl": "Umiejętności Obuchowe zadają +10% obrażeń\n\nOstatnia moneta Umiejętności Obuchowej nakłada na wroga Moc [Vibration] 2. (1 raz na turę)",
+      "pl": "Umiejętności Uderzenia zadają +10% obrażeń\n\nOstatnia moneta Umiejętności Uderzenia nakłada na wroga Moc [Vibration] 2. (1 raz na turę)",
       "kr_sha256": "e7a8f57dd6cb19f87ac3c775d75aab3fdf3fe6c61b13431717aa40b3b479117e",
       "en_sha256": "12bb6894aceb1e45b87d2d9dec07e9ccae562dc2b3e648f44e0047a1bd2bb2f5",
       "origin": "ai"
@@ -109,7 +109,7 @@
       "origin": "ai"
     },
     "dataList[id=9706].simpleDesc[abilityID=9706].simpleDesc": {
-      "pl": "Umiejętności Obuchowe zadają +10% obrażeń",
+      "pl": "Umiejętności Uderzenia zadają +10% obrażeń",
       "kr_sha256": "a30c8ea46a4b818f0d7d87541f0385a1a17704652450115e253735a8229bb8b6",
       "en_sha256": "7fdf097cc0624f2f1172147800951b7e0d5671d465c957456781b38b5e58ef8d",
       "origin": "ai"
@@ -451,7 +451,7 @@
       "origin": "ai"
     },
     "dataList[id=9721].desc": {
-      "pl": "Gdy Umiejętność ataku (poza Umiejętnościami E.G.O) nakładająca Moc [Vibration], Licznik [Vibration] lub 'Szczególny Wstrząs' zadaje wrogowi obrażenia, zadaje +10% obrażeń.\n\nJeżeli ta Umiejętność po raz pierwszy w tej turze wywoła [VibrationExplosion] na wrogu, nakłada w następnej turze +2 Licznika [Vibration] (1 raz na turę).",
+      "pl": "Gdy Umiejętność ataku (poza Umiejętnościami E.G.O) nakładająca Moc [Vibration], Licznik [Vibration] lub 'Szczególne Drżenie' zadaje wrogowi obrażenia, zadaje +10% obrażeń.\n\nJeżeli ta Umiejętność po raz pierwszy w tej turze wywoła [VibrationExplosion] na wrogu, nakłada w następnej turze +2 Licznika [Vibration] (1 raz na turę).",
       "kr_sha256": "8c1b971d3bdc8025be50239ae223783fd0916859fb6c49be39446d7fbd8aaed7",
       "en_sha256": "f1161c9ec7b6bc5a97f8db5c56a226ab4319c8a0ff45ba5ea9c4024f5ab7d9b3",
       "origin": "ai"
@@ -499,7 +499,7 @@
       "origin": "ai"
     },
     "dataList[id=9723].desc": {
-      "pl": "Na koniec tury nakłada w następnej turze 1 [Binding] na najszybszego wroga (w przypadku Anomalii — jedna Partia).\n\nJeżeli cel ma [Vibration] lub 'Szczególny Wstrząs', zamiast tego nakłada 2 [Binding].\n\nGdy sojusznik atakuje cel z [Binding], zadaje +(5 + (2.5 x wartość [Binding]))% obrażeń (maks. 15%).",
+      "pl": "Na koniec tury nakłada w następnej turze 1 [Binding] na najszybszego wroga (w przypadku Anomalii — jedna Partia).\n\nJeżeli cel ma [Vibration] lub 'Szczególne Drżenie', zamiast tego nakłada 2 [Binding].\n\nGdy sojusznik atakuje cel z [Binding], zadaje +(5 + (2.5 x wartość [Binding]))% obrażeń (maks. 15%).",
       "kr_sha256": "859d311ced556390563b49e87c475dbde5d5522b93d224c57111f8a5c2e71ef8",
       "en_sha256": "0f5636e56121e9de4307e552b927322c87511fe7c6806d0c5450d973b20b2b6b",
       "origin": "ai"
@@ -523,7 +523,7 @@
       "origin": "ai"
     },
     "dataList[id=9724].desc": {
-      "pl": "Na pierwszym początku tury fali nakłada Moc [Vibration] równą (9-bieżąca Szybkość) na 3 wrogów z najniższą Szybkością (min. 3).\n\nZadaje +10% obrażeń celom z 12+ Moc [Vibration] lub 'Szczególny Wstrząs' na początku tury.",
+      "pl": "Na pierwszym początku tury fali nakłada Moc [Vibration] równą (9-bieżąca Szybkość) na 3 wrogów z najniższą Szybkością (min. 3).\n\nZadaje +10% obrażeń celom z 12+ Moc [Vibration] lub 'Szczególne Drżenie' na początku tury.",
       "kr_sha256": "86bf8c65dd6786deb1a6b85aea8867760176729f42378058d6a8cd93f607e2ee",
       "en_sha256": "4d64ac16c3e4b1bd478e860d37f8c8902f3fcfc2aa0eb651f73728862c8f9fd3",
       "origin": "ai"
@@ -547,7 +547,7 @@
       "origin": "ai"
     },
     "dataList[id=9725].desc": {
-      "pl": "Na pierwszym początku tury fali nakłada (9-bieżąca Szybkość) Moc [Vibration] (min. 3) i tyle samo Licznika [Vibration], ile wynosi połowa tej wartości (zaokrąglone w górę; w przypadku Anomalii — jedna Partia) na 1 wroga z najwyższą Szybkością.\n\nOtrzymuje -10% obrażeń od celów z 12+ Moc [Vibration] lub 'Szczególny Wstrząs' na początku tury.",
+      "pl": "Na pierwszym początku tury fali nakłada (9-bieżąca Szybkość) Moc [Vibration] (min. 3) i tyle samo Licznika [Vibration], ile wynosi połowa tej wartości (zaokrąglone w górę; w przypadku Anomalii — jedna Partia) na 1 wroga z najwyższą Szybkością.\n\nOtrzymuje -10% obrażeń od celów z 12+ Moc [Vibration] lub 'Szczególne Drżenie' na początku tury.",
       "kr_sha256": "437f2bc32acf074e9591acb570d24df1fbe19976abb7d04cde5f67668d8f50f9",
       "en_sha256": "acf5d924ba967a7fbf31adf22e6a5bc43c394662b9d7afc136ddb25dc0822f27",
       "origin": "ai"
@@ -571,7 +571,7 @@
       "origin": "ai"
     },
     "dataList[id=9726].desc": {
-      "pl": "Gdy sojusznik z Umiejętnością ataku (poza Umiejętnościami E.G.O) nakładającą Moc [Vibration], Licznik [Vibration] lub 'Szczególny Wstrząs' wygrywa starcie z wrogiem, nakłada 2 Moc [Vibration] i +2 Licznika [Vibration] (2 razy na turę).\n\nTożsamości Jurodiwych: efekt jest wzmocniony i nakładają 3 Moc [Vibration] i +3 Licznika [Vibration] (3 razy na turę).\n\nGdy ta Tożsamość prowadzi starcie z wrogiem o wyższym Poziomie Ataku, zyskuje Moc Starcia +2, a gdy atakuje po wygranej w starciu, zadaje +20% obrażeń.",
+      "pl": "Gdy sojusznik z Umiejętnością ataku (poza Umiejętnościami E.G.O) nakładającą Moc [Vibration], Licznik [Vibration] lub 'Szczególne Drżenie' wygrywa starcie z wrogiem, nakłada 2 Moc [Vibration] i +2 Licznika [Vibration] (2 razy na turę).\n\nTożsamości Jurodiwych: efekt jest wzmocniony i nakładają 3 Moc [Vibration] i +3 Licznika [Vibration] (3 razy na turę).\n\nGdy ta Tożsamość prowadzi starcie z wrogiem o wyższym Poziomie Ataku, zyskuje Moc Starcia +2, a gdy atakuje po wygranej w starciu, zadaje +20% obrażeń.",
       "kr_sha256": "e2409e4ec3e3d5e0d0dc033a2389a35482f47d728e84c5455dbb2a4c5049cfd9",
       "en_sha256": "f8d6c137e07f4f33cf94b2e917dd516f6ae7acd7000209f7a03909ba7e7a47c0",
       "origin": "ai"
@@ -625,7 +625,7 @@
       "origin": "ai"
     },
     "dataList[id=9728].desc": {
-      "pl": "Na początku tury uruchamia się przez całą potyczkę, gdy co najmniej 5 Tożsamości ma Umiejętności ataku nakładające Moc [Vibration], Licznik [Vibration] lub 'Szczególny Wstrząs' (poza Umiejętnościami E.G.O; z pominięciem Tożsamości w rezerwie).\n\nUmiejętność 3 sojuszników nakładających Moc [Vibration], Licznik [Vibration] lub 'Szczególny Wstrząs' zyskuje Moc Monet Plus +2 i zadaje +25% obrażeń.\n- Umiejętności z monetą Minus: zamiast Mocy Monet Plus zyskują Moc Bazową +(8/liczba monet) (min. 1; zaokrąglone w dół).\n\nGdy sojusznik nakładający Moc [Vibration], Licznik [Vibration] lub 'Szczególny Wstrząs' wywoła Umiejętnością ataku (łącznie z Umiejętnościami E.G.O) [Switch_Vibration] lub [FusionVibration] na wrogu, przekształcane wartości Moc [Vibration] i Licznik [Vibration] są mnożone x 1.5 (działa wyłącznie przy przekształceniu w inny typ „Wstrząsu”) i nakłada w następnej turze 5 [DefenseDown] (1 raz na turę).\n\nNa początku tury nakłada (12-bieżąca Szybkość) Moc [Vibration] (min. 6) na 3 wrogów z najniższą Szybkością (do 1 razy na falę).",
+      "pl": "Na początku tury uruchamia się przez całą potyczkę, gdy co najmniej 5 Tożsamości ma Umiejętności ataku nakładające Moc [Vibration], Licznik [Vibration] lub 'Szczególne Drżenie' (poza Umiejętnościami E.G.O; z pominięciem Tożsamości w rezerwie).\n\nUmiejętność 3 sojuszników nakładających Moc [Vibration], Licznik [Vibration] lub 'Szczególne Drżenie' zyskuje Moc Monet Plus +2 i zadaje +25% obrażeń.\n- Umiejętności z monetą Minus: zamiast Mocy Monet Plus zyskują Moc Bazową +(8/liczba monet) (min. 1; zaokrąglone w dół).\n\nGdy sojusznik nakładający Moc [Vibration], Licznik [Vibration] lub 'Szczególne Drżenie' wywoła Umiejętnością ataku (łącznie z Umiejętnościami E.G.O) [Switch_Vibration] lub [FusionVibration] na wrogu, przekształcane wartości Moc [Vibration] i Licznik [Vibration] są mnożone x 1.5 (działa wyłącznie przy przekształceniu w inny typ „Drżenia”) i nakłada w następnej turze 5 [DefenseDown] (1 raz na turę).\n\nNa początku tury nakłada (12-bieżąca Szybkość) Moc [Vibration] (min. 6) na 3 wrogów z najniższą Szybkością (do 1 razy na falę).",
       "kr_sha256": "29555af246f10024ea9a44a3919b421feaacff1a749a56e8f364051783944374",
       "en_sha256": "5b5a22e0b5c347e202ccda9224ac4aedfc129412dcb611fec6ca7045008f50f2",
       "origin": "ai"
@@ -655,7 +655,7 @@
       "origin": "ai"
     },
     "dataList[id=9729].desc": {
-      "pl": "Na początku tury uruchamia się przez całą potyczkę, gdy co najmniej 5 Tożsamości ma Umiejętności ataku nakładające Moc [Vibration], Licznik [Vibration] lub 'Szczególny Wstrząs' (poza Umiejętnościami E.G.O; z pominięciem Tożsamości w rezerwie).\n\nUmiejętność 3 sojuszników nakładających Moc [Vibration], Licznik [Vibration] lub 'Szczególny Wstrząs' zyskuje Moc Monet Plus +2 i zadaje +25% obrażeń.\n- Umiejętności z monetą Minus: zamiast Mocy Monet Plus zyskują Moc Bazową +(8/liczba monet) (min. 1; zaokrąglone w dół).\n\nGdy sojusznik nakładający Moc [Vibration], Licznik [Vibration] lub 'Szczególny Wstrząs' zadaje obrażenia wrogowi o co najmniej 2 Szybkości wolniejszemu od siebie, zadaje +(Moc [Vibration] celu, maks. 25)% obrażeń i nakłada 2 [DefenseDown] za każdym razem, gdy zadaje obrażenia (maks. 6).\n\nNa początku tury nakłada (12-bieżąca Szybkość) Moc [Vibration] (min. 6) i połowę tej wartości Licznika [Vibration] (zaokrąglone w górę; w przypadku Anomalii — jedna Partia; do 1 razy na falę) na 1 wroga z najwyższą Szybkością.",
+      "pl": "Na początku tury uruchamia się przez całą potyczkę, gdy co najmniej 5 Tożsamości ma Umiejętności ataku nakładające Moc [Vibration], Licznik [Vibration] lub 'Szczególne Drżenie' (poza Umiejętnościami E.G.O; z pominięciem Tożsamości w rezerwie).\n\nUmiejętność 3 sojuszników nakładających Moc [Vibration], Licznik [Vibration] lub 'Szczególne Drżenie' zyskuje Moc Monet Plus +2 i zadaje +25% obrażeń.\n- Umiejętności z monetą Minus: zamiast Mocy Monet Plus zyskują Moc Bazową +(8/liczba monet) (min. 1; zaokrąglone w dół).\n\nGdy sojusznik nakładający Moc [Vibration], Licznik [Vibration] lub 'Szczególne Drżenie' zadaje obrażenia wrogowi o co najmniej 2 Szybkości wolniejszemu od siebie, zadaje +(Moc [Vibration] celu, maks. 25)% obrażeń i nakłada 2 [DefenseDown] za każdym razem, gdy zadaje obrażenia (maks. 6).\n\nNa początku tury nakłada (12-bieżąca Szybkość) Moc [Vibration] (min. 6) i połowę tej wartości Licznika [Vibration] (zaokrąglone w górę; w przypadku Anomalii — jedna Partia; do 1 razy na falę) na 1 wroga z najwyższą Szybkością.",
       "kr_sha256": "e0a66e0846458d0833367d142b8ac1f0dfd5173ada62578b7c4a9d14a2317f99",
       "en_sha256": "4188341cdabe607d6d77bec0754854de441189a95817c91647e09943a1401d29",
       "origin": "ai"
@@ -685,7 +685,7 @@
       "origin": "ai"
     },
     "dataList[id=9730].desc": {
-      "pl": "Na początku tury uruchamia się przez całą potyczkę, gdy co najmniej 5 Tożsamości ma Umiejętności ataku nakładające Moc [Vibration], Licznik [Vibration] lub 'Szczególny Wstrząs' (poza Umiejętnościami E.G.O; z pominięciem Tożsamości w rezerwie).\n\nUmiejętność 3 sojuszników nakładających Moc [Vibration], Licznik [Vibration] lub 'Szczególny Wstrząs' zyskuje Moc Monet Plus +2 i zadaje +25% obrażeń.\n- Umiejętności z monetą Minus: zamiast Mocy Monet Plus zyskują Moc Bazową +(8/liczba monet) (min. 1; zaokrąglone w dół).\n\nTożsamości Jurodiwych: efekt jest wzmocniony i Umiejętność 3 zyskuje Moc Monet +2, zadając +(25 + suma Mocy [Vibration] i Licznika [Vibration] celu, maks. 100)% obrażeń.\n\nTożsamości Jurodiwych: na początku tury zyskują +3 Licznika [Vibration].",
+      "pl": "Na początku tury uruchamia się przez całą potyczkę, gdy co najmniej 5 Tożsamości ma Umiejętności ataku nakładające Moc [Vibration], Licznik [Vibration] lub 'Szczególne Drżenie' (poza Umiejętnościami E.G.O; z pominięciem Tożsamości w rezerwie).\n\nUmiejętność 3 sojuszników nakładających Moc [Vibration], Licznik [Vibration] lub 'Szczególne Drżenie' zyskuje Moc Monet Plus +2 i zadaje +25% obrażeń.\n- Umiejętności z monetą Minus: zamiast Mocy Monet Plus zyskują Moc Bazową +(8/liczba monet) (min. 1; zaokrąglone w dół).\n\nTożsamości Jurodiwych: efekt jest wzmocniony i Umiejętność 3 zyskuje Moc Monet +2, zadając +(25 + suma Mocy [Vibration] i Licznika [Vibration] celu, maks. 100)% obrażeń.\n\nTożsamości Jurodiwych: na początku tury zyskują +3 Licznika [Vibration].",
       "kr_sha256": "0aa6e7f74968a64a6d3f8e50007cae4f03280efb61faad1e0c60cec22a563b31",
       "en_sha256": "daa55cb9d83a78e4d8f478cc96f75539f924130b32e5f4400d0082a164f4deef",
       "origin": "ai"
@@ -715,7 +715,7 @@
       "origin": "ai"
     },
     "dataList[id=9731].desc": {
-      "pl": "Na początku tury uruchamia się przez całą potyczkę, gdy co najmniej 5 Tożsamości ma Umiejętności ataku nakładające Moc [Vibration], Licznik [Vibration] lub 'Szczególny Wstrząs' (poza Umiejętnościami E.G.O; z pominięciem Tożsamości w rezerwie).\n\nUmiejętność 3 sojuszników nakładających Moc [Vibration], Licznik [Vibration] lub 'Szczególny Wstrząs' zyskuje Moc Monet Plus +2 i zadaje +25% obrażeń.\n- Umiejętności z monetą Minus: zamiast Mocy Monet Plus zyskują Moc Bazową +(8/liczba monet) (min. 1; zaokrąglone w dół).\n\nGdy sojusznik nakładający Moc [Vibration], Licznik [Vibration] lub 'Szczególny Wstrząs' prowadzi starcie z wrogiem szybszym o co najmniej 2 Szybkości, zyskuje Moc Starcia +2 i zadaje +(Moc [Vibration] celu, maks. 50)% obrażeń.\n\nNa początku tury trzej najwolniejsi sojusznicy, od najwolniejszego do najszybszego, zyskują kolejno 5 [AttackUp], 3 [AttackUp] i 2 [AttackUp].",
+      "pl": "Na początku tury uruchamia się przez całą potyczkę, gdy co najmniej 5 Tożsamości ma Umiejętności ataku nakładające Moc [Vibration], Licznik [Vibration] lub 'Szczególne Drżenie' (poza Umiejętnościami E.G.O; z pominięciem Tożsamości w rezerwie).\n\nUmiejętność 3 sojuszników nakładających Moc [Vibration], Licznik [Vibration] lub 'Szczególne Drżenie' zyskuje Moc Monet Plus +2 i zadaje +25% obrażeń.\n- Umiejętności z monetą Minus: zamiast Mocy Monet Plus zyskują Moc Bazową +(8/liczba monet) (min. 1; zaokrąglone w dół).\n\nGdy sojusznik nakładający Moc [Vibration], Licznik [Vibration] lub 'Szczególne Drżenie' prowadzi starcie z wrogiem szybszym o co najmniej 2 Szybkości, zyskuje Moc Starcia +2 i zadaje +(Moc [Vibration] celu, maks. 50)% obrażeń.\n\nNa początku tury trzej najwolniejsi sojusznicy, od najwolniejszego do najszybszego, zyskują kolejno 5 [AttackUp], 3 [AttackUp] i 2 [AttackUp].",
       "kr_sha256": "5f7c4db53929240a2847f08d078c50f5ba3c72806c6420ed1c7fe70e0b1db42f",
       "en_sha256": "0fb45386b3178cec50bc036b4cee54e2f8956977e649019a0dbd0976b4948dc2",
       "origin": "ai"

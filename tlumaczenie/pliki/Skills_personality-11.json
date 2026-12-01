@@ -1,13 +1,13 @@
 {
   "entries": {
     "dataList[id=1110501].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttackHead] Obniża Próg Przełamania o Licznik Wstrząsu (maks. 10)",
+      "pl": "[OnSucceedAttackHead] Obniża Próg Przełamania o Licznik Drżenia (maks. 10)",
       "kr_sha256": "613d9e9eeb3b78d2e09c1bff2ad7ccb4a040e011d0f8fa4dda916e453216e15a",
       "en_sha256": "552ecbca3396dd3e40f19afe7947553d91be52ee68999ef4fad721cecc765a60",
       "origin": "ai"
     },
     "dataList[id=1110501].levelList[level=1].desc": {
-      "pl": "Jeżeli ta Umiejętność zostanie odrzucona, zyskuje +3 Licznika Wstrząsu",
+      "pl": "Jeżeli ta Umiejętność zostanie odrzucona, zyskuje +3 Licznika Drżenia",
       "kr_sha256": "5a2eaf235e0a219997466ce172569776c5e5c485ce0c2055c5356e35f5cf4077",
       "en_sha256": "3dbd088b527e378593ea3b2a471f1b87aeb41b0422274e218e677d271aada421",
       "origin": "ai"
@@ -18,13 +18,13 @@
       "en_sha256": "27218a9f19b769a8054a61d24f41f2cd262b7c783255c309e1f095fd6a1e70df"
     },
     "dataList[id=1110501].levelList[level=2].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Obniża Próg Przełamania o Licznik Wstrząsu (maks. 10)",
+      "pl": "[OnSucceedAttack] Obniża Próg Przełamania o Licznik Drżenia (maks. 10)",
       "kr_sha256": "22e4f44b8506771a51c20306cfe7ce49a4883be06287466fd47acb94b76d2aa0",
       "en_sha256": "67bd309513d24953ef8eb21c5cd0678206023e5779dfe4442e0c3f61ee3aab55",
       "origin": "ai"
     },
     "dataList[id=1110501].levelList[level=2].desc": {
-      "pl": "Gdy Umiejętność odrzucona, Zwiększa Licznik Wstrząsu o 4\n[WhenUse] Zwiększa własny Licznik Wstrząsu o 2\nPrzy Liczniku Wstrząsu 6 lub wyższym Moc Końcowa +1",
+      "pl": "Gdy Umiejętność odrzucona, Zwiększa Licznik Drżenia o 4\n[WhenUse] Zwiększa własny Licznik Drżenia o 2\nPrzy Liczniku Drżenia 6 lub wyższym Moc Końcowa +1",
       "kr_sha256": "2f6d36eec3d1ff2614bb551303b807c975d04e98dba3679155de288230984af9",
       "en_sha256": "02f4afe42238494c646bb3d27861ce9c18e1ae7e9fcba7264992f2f28636748b",
       "origin": "ai"
@@ -35,13 +35,13 @@
       "en_sha256": "27218a9f19b769a8054a61d24f41f2cd262b7c783255c309e1f095fd6a1e70df"
     },
     "dataList[id=1110501].levelList[level=4].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Obniża Próg Przełamania o Licznik Wstrząsu (maks. 10)",
+      "pl": "[OnSucceedAttack] Obniża Próg Przełamania o Licznik Drżenia (maks. 10)",
       "kr_sha256": "22e4f44b8506771a51c20306cfe7ce49a4883be06287466fd47acb94b76d2aa0",
       "en_sha256": "67bd309513d24953ef8eb21c5cd0678206023e5779dfe4442e0c3f61ee3aab55",
       "origin": "ai"
     },
     "dataList[id=1110501].levelList[level=4].desc": {
-      "pl": "Gdy Umiejętność odrzucona, Zwiększa Licznik Wstrząsu o 4\n[WhenUse] Zwiększa własny Licznik Wstrząsu o 2\nPrzy Liczniku Wstrząsu 6 lub wyższym Moc Końcowa +2",
+      "pl": "Gdy Umiejętność odrzucona, Zwiększa Licznik Drżenia o 4\n[WhenUse] Zwiększa własny Licznik Drżenia o 2\nPrzy Liczniku Drżenia 6 lub wyższym Moc Końcowa +2",
       "kr_sha256": "6abe015632b4bcbdfee03fbab38d56de7c5891cb8bd9036648d5a4d88a4d1bed",
       "en_sha256": "23bf64f3f9d051752590ad0366faaf0207efa58cf0f2e98f124decedd7b14d92",
       "origin": "ai"
@@ -64,7 +64,7 @@
       "origin": "ai"
     },
     "dataList[id=1110502].levelList[level=1].coinlist[#2].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Przy Liczniku Wstrząsu 6 lub wyższym wywołuje Wybuch Wstrząsu. Zmniejsza Licznik Wstrząsu celu o 1",
+      "pl": "[OnSucceedAttack] Przy Liczniku Drżenia 6 lub wyższym wywołuje Wybuch Drżenia. Zmniejsza Licznik Drżenia celu o 1",
       "kr_sha256": "4c4bdb84e1337b8861cbae0c746ed81838e7ac0dfced78aa043db0f25d6aa347",
       "en_sha256": "8cfa25233899f77898d01be3bef0501166ba420b2038adb824eb1ee9a2ffe86a",
       "origin": "ai"
@@ -93,7 +93,7 @@
       "origin": "ai"
     },
     "dataList[id=1110502].levelList[level=2].coinlist[#2].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Przy Liczniku Wstrząsu 6 lub wyższym wywołuje Wybuch Wstrząsu. Zmniejsza Licznik Wstrząsu celu o 1",
+      "pl": "[OnSucceedAttack] Przy Liczniku Drżenia 6 lub wyższym wywołuje Wybuch Drżenia. Zmniejsza Licznik Drżenia celu o 1",
       "kr_sha256": "4c4bdb84e1337b8861cbae0c746ed81838e7ac0dfced78aa043db0f25d6aa347",
       "en_sha256": "8cfa25233899f77898d01be3bef0501166ba420b2038adb824eb1ee9a2ffe86a",
       "origin": "ai"
@@ -122,7 +122,7 @@
       "origin": "ai"
     },
     "dataList[id=1110502].levelList[level=4].coinlist[#2].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Przy Liczniku Wstrząsu 6 lub wyższym wywołuje Wybuch Wstrząsu. Zmniejsza Licznik Wstrząsu celu o 1",
+      "pl": "[OnSucceedAttack] Przy Liczniku Drżenia 6 lub wyższym wywołuje Wybuch Drżenia. Zmniejsza Licznik Drżenia celu o 1",
       "kr_sha256": "4c4bdb84e1337b8861cbae0c746ed81838e7ac0dfced78aa043db0f25d6aa347",
       "en_sha256": "8cfa25233899f77898d01be3bef0501166ba420b2038adb824eb1ee9a2ffe86a",
       "origin": "ai"
@@ -139,37 +139,37 @@
       "en_sha256": "87bd786502645b41722cc9421c3b8b79c1a64b1ab6e44eb856cdf1c1efc54b1d"
     },
     "dataList[id=1110503].levelList[level=3].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Nakłada 4 Wstrząsu",
+      "pl": "[OnSucceedAttack] Nakłada 4 Drżenia",
       "kr_sha256": "ed7f2cde815d2d5cb69d23b9778d5d57dea5dee23ae7548f1dc411cf4c894ff7",
       "en_sha256": "9e4fb115e759bd1f84baf6fc1eb9ec754782a6622ccb4db9f8cc9f947bf34144",
       "origin": "ai"
     },
     "dataList[id=1110503].levelList[level=3].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] Jeżeli Umiejętność zużyła Licznik Wstrząsu, zwiększa Licznik Wstrząsu o 3",
+      "pl": "[OnSucceedAttack] Jeżeli Umiejętność zużyła Licznik Drżenia, zwiększa Licznik Drżenia o 3",
       "kr_sha256": "fdec013ee9bee54efcf54e0f95edf26929336c02ec4bad5d25355188725ebb22",
       "en_sha256": "34fcc10f66c8ce55291452490ec735a4f447278383759ed771739c672cd26b3d",
       "origin": "ai"
     },
     "dataList[id=1110503].levelList[level=3].coinlist[#1].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttackHead] Wywołuje Wybuch Wstrząsu. Zmniejsza Licznik Wstrząsu celu o 1",
+      "pl": "[OnSucceedAttackHead] Wywołuje Wybuch Drżenia. Zmniejsza Licznik Drżenia celu o 1",
       "kr_sha256": "39a80dad5423a6d7fcb329bc43b7db8af436dd0f359a1bdf13a6990590f18dfd",
       "en_sha256": "020f23761f1b9508c97e6cdf156e30f49edb7efc9da682cbb8af9576ec6ab24b",
       "origin": "ai"
     },
     "dataList[id=1110503].levelList[level=3].coinlist[#2].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttackHead] Wywołuje Wybuch Wstrząsu. Zmniejsza Licznik Wstrząsu celu o 1",
+      "pl": "[OnSucceedAttackHead] Wywołuje Wybuch Drżenia. Zmniejsza Licznik Drżenia celu o 1",
       "kr_sha256": "39a80dad5423a6d7fcb329bc43b7db8af436dd0f359a1bdf13a6990590f18dfd",
       "en_sha256": "020f23761f1b9508c97e6cdf156e30f49edb7efc9da682cbb8af9576ec6ab24b",
       "origin": "ai"
     },
     "dataList[id=1110503].levelList[level=3].coinlist[#3].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttackHead] Wywołuje Wybuch Wstrząsu. Zmniejsza Licznik Wstrząsu celu o 1",
+      "pl": "[OnSucceedAttackHead] Wywołuje Wybuch Drżenia. Zmniejsza Licznik Drżenia celu o 1",
       "kr_sha256": "39a80dad5423a6d7fcb329bc43b7db8af436dd0f359a1bdf13a6990590f18dfd",
       "en_sha256": "020f23761f1b9508c97e6cdf156e30f49edb7efc9da682cbb8af9576ec6ab24b",
       "origin": "ai"
     },
     "dataList[id=1110503].levelList[level=3].desc": {
-      "pl": "[WhenUse] Odrzuca Umiejętności ze wszystkich slotów, według malejącej rangi\nZużywa 10 Licznika Wstrząsu, aby zyskać Moc Monet +1",
+      "pl": "[WhenUse] Odrzuca Umiejętności ze wszystkich slotów, według malejącej rangi\nZużywa 10 Licznika Drżenia, aby zyskać Moc Monet +1",
       "kr_sha256": "22e2eefa49437aa6549255e6aa29d7798f852b6431a4c7ecea245c3ab676fbbd",
       "en_sha256": "744ae19242c99da8a37912a7e2449ba4d4470f225893c008a6b73464b1322153",
       "origin": "ai"
@@ -180,37 +180,37 @@
       "en_sha256": "26e8c2df630f5ad5ef0c08e66615c9f9341f89ad50743e670e6177cdbaa8fb97"
     },
     "dataList[id=1110503].levelList[level=4].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Nakłada 4 Wstrząsu",
+      "pl": "[OnSucceedAttack] Nakłada 4 Drżenia",
       "kr_sha256": "ed7f2cde815d2d5cb69d23b9778d5d57dea5dee23ae7548f1dc411cf4c894ff7",
       "en_sha256": "9e4fb115e759bd1f84baf6fc1eb9ec754782a6622ccb4db9f8cc9f947bf34144",
       "origin": "ai"
     },
     "dataList[id=1110503].levelList[level=4].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] Jeżeli Umiejętność zużyła Licznik Wstrząsu, zwiększa Licznik Wstrząsu o 3",
+      "pl": "[OnSucceedAttack] Jeżeli Umiejętność zużyła Licznik Drżenia, zwiększa Licznik Drżenia o 3",
       "kr_sha256": "fdec013ee9bee54efcf54e0f95edf26929336c02ec4bad5d25355188725ebb22",
       "en_sha256": "34fcc10f66c8ce55291452490ec735a4f447278383759ed771739c672cd26b3d",
       "origin": "ai"
     },
     "dataList[id=1110503].levelList[level=4].coinlist[#1].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Wywołuje Wybuch Wstrząsu. Zmniejsza Licznik Wstrząsu celu o 1",
+      "pl": "[OnSucceedAttack] Wywołuje Wybuch Drżenia. Zmniejsza Licznik Drżenia celu o 1",
       "kr_sha256": "bcb6d8fd16f75373f17dd6cc1bdd541923541aca9bd67ca935ead499474ee70b",
       "en_sha256": "2594021341a6e272122d6be03eb46bc0f27b0b446f342b8aecadbcf329312fce",
       "origin": "ai"
     },
     "dataList[id=1110503].levelList[level=4].coinlist[#2].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Wywołuje Wybuch Wstrząsu. Zmniejsza Licznik Wstrząsu celu o 1",
+      "pl": "[OnSucceedAttack] Wywołuje Wybuch Drżenia. Zmniejsza Licznik Drżenia celu o 1",
       "kr_sha256": "bcb6d8fd16f75373f17dd6cc1bdd541923541aca9bd67ca935ead499474ee70b",
       "en_sha256": "2594021341a6e272122d6be03eb46bc0f27b0b446f342b8aecadbcf329312fce",
       "origin": "ai"
     },
     "dataList[id=1110503].levelList[level=4].coinlist[#3].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Wywołuje Wybuch Wstrząsu. Zmniejsza Licznik Wstrząsu celu o 1",
+      "pl": "[OnSucceedAttack] Wywołuje Wybuch Drżenia. Zmniejsza Licznik Drżenia celu o 1",
       "kr_sha256": "bcb6d8fd16f75373f17dd6cc1bdd541923541aca9bd67ca935ead499474ee70b",
       "en_sha256": "2594021341a6e272122d6be03eb46bc0f27b0b446f342b8aecadbcf329312fce",
       "origin": "ai"
     },
     "dataList[id=1110503].levelList[level=4].desc": {
-      "pl": "[WhenUse] Odrzuca Umiejętności ze wszystkich slotów, według malejącej rangi\nZużywa 10 Licznika Wstrząsu, aby zyskać Moc Monet +2",
+      "pl": "[WhenUse] Odrzuca Umiejętności ze wszystkich slotów, według malejącej rangi\nZużywa 10 Licznika Drżenia, aby zyskać Moc Monet +2",
       "kr_sha256": "1205f47ed9fd72a6429c9d22f15cf715d2cb599ae98ee48fe7f22621c5314a43",
       "en_sha256": "ade031dade4d27d0db4dc7460cac6f7374911bad316bebf36a78e154f0d859eb",
       "origin": "ai"
@@ -2087,7 +2087,7 @@
       "origin": "ai"
     },
     "dataList[id=1111303].levelList[level=3].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] Zużywa do 3 [Vibration] celu\n- Zwiększa własny Licznik Wstrząsu o (zużyte [Vibration] x 2)\n- Nakłada ([Vibration] zużyte - 1) [Binding] w następnej turze",
+      "pl": "[OnSucceedAttack] Zużywa do 3 [Vibration] celu\n- Zwiększa własny Licznik Drżenia o (zużyte [Vibration] x 2)\n- Nakłada ([Vibration] zużyte - 1) [Binding] w następnej turze",
       "kr_sha256": "30042581a8a6eb4634db14ecb6f15ef57b353d59b6d5c63f560d25da69c1c0bb",
       "en_sha256": "b1c0db93583fa70ea89f56ad70463c3d80978aba0286ad74dcef914cbb6b152d",
       "origin": "ai"
@@ -2140,7 +2140,7 @@
       "origin": "ai"
     },
     "dataList[id=1111303].levelList[level=4].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] Zużywa do 3 [Vibration] celu<style=\"highlight\"></style>\n- Zwiększa własny Licznik Wstrząsu o (zużyte [Vibration] x 2)<style=\"highlight\"></style>\n- Nakłada ([Vibration] zużyte - 1) [Binding] w następnej turze<style=\"highlight\"></style>",
+      "pl": "[OnSucceedAttack] Zużywa do 3 [Vibration] celu<style=\"highlight\"></style>\n- Zwiększa własny Licznik Drżenia o (zużyte [Vibration] x 2)<style=\"highlight\"></style>\n- Nakłada ([Vibration] zużyte - 1) [Binding] w następnej turze<style=\"highlight\"></style>",
       "kr_sha256": "a70ee26bde2581c3b14a8049ad66f1769efd8b54c740bc9c36d575ee3e6bf9f8",
       "en_sha256": "728cb2e6e9626efa4c9dd1d3baee858fb478ba77966aa617a7f0dd4f2bab1bda",
       "origin": "ai"

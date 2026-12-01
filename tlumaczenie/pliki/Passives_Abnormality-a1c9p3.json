@@ -52,7 +52,7 @@
       "en_sha256": "09e80c8ece902cea3e6d0f5fc889855dba2824aeb2754927aa29cb1932b6ab71"
     },
     "dataList[id=131405].desc": {
-      "pl": "zadaje o 15% więcej obrażeń Tarczom za każdy punkt Podpalenia głównego celu (maks. 300%)\nprzy użyciu Umiejętności, jeżeli Umiejętność ataku celu jest Umiejętnością Cięcia albo Przebicia, Moc Starcia +1\njeżeli efekty Umiejętności tej jednostki uruchomiły [VibrationExplosion], zyskuje 2 [AttackDmgUp] w następnej turze (3 razy na turę)\njeżeli efekty Umiejętności tej jednostki zadały trafienie krytyczne, przywraca 5 SP",
+      "pl": "zadaje o 15% więcej obrażeń Tarczom za każdy punkt Oparzenia głównego celu (maks. 300%)\nprzy użyciu Umiejętności, jeżeli Umiejętność ataku celu jest Umiejętnością Cięcia albo Przebicia, Moc Starcia +1\njeżeli efekty Umiejętności tej jednostki uruchomiły [VibrationExplosion], zyskuje 2 [AttackDmgUp] w następnej turze (3 razy na turę)\njeżeli efekty Umiejętności tej jednostki zadały trafienie krytyczne, przywraca 5 SP",
       "kr_sha256": "5ffb7201a9f1c0c3d20239b811d65ad887f86a8a1adf890da7001f954d4337d8",
       "en_sha256": "0f6563cc92b9d8d23054795d52f0875f3ede5d4d340dd2c02b48e6ec89b0c837",
       "origin": "ai"

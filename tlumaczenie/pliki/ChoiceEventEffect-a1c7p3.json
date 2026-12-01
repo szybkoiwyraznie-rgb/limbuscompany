@@ -19,13 +19,13 @@
       "origin": "ai"
     },
     "dataList[id=Choice_901070404].content": {
-      "pl": "Wszyscy Grzesznicy zyskują <color=#e30000>4 Licznik Rozdarcia</color> na początku następnej walki",
+      "pl": "Wszyscy Grzesznicy zyskują <color=#e30000>4 Licznik Rozerwania</color> na początku następnej walki",
       "kr_sha256": "aa6476380f42c9920502b00d03f5d98392e494a1ed7fd1994d78b0b7fbb46ada",
       "en_sha256": "b38a7d12387d3611867b87f3be23406f53989422ac8d3ed9e1969c99ec722d8f",
       "origin": "ai"
     },
     "dataList[id=Choice_901070405].content": {
-      "pl": "Wszyscy Grzesznicy zyskują <color=#e30000>4 Rozdarcia i 4 Licznik Rozdarcia</color> na początku następnej walki",
+      "pl": "Wszyscy Grzesznicy zyskują <color=#e30000>4 Rozerwania i 4 Licznik Rozerwania</color> na początku następnej walki",
       "kr_sha256": "c8293b12ad5905d7e1eb4263963b861bb71edd36d4c887a78936920d9b4c9b66",
       "en_sha256": "91c3b79fcc5b6b8b97a3ce1f7a21073b0a8145cdfb72b64ee327f74eaf3d1afd",
       "origin": "ai"

@@ -679,7 +679,7 @@
       "origin": "ai"
     },
     "dataList[id=9767].desc": {
-      "pl": "[Efekt wyłącznie dla Tożsamości na Przydziale #1]\n\nW każdej turze zyskuje 2 [Enhancement] i 1 [Vulnerable]\n\nJeżeli główny cel ma obniżony Poziom Obrony, zyskuje 5 [Breath] przed atakiem\n\nUmiejętności Kłucia Pychy zadają +(50/liczba monet)% obrażeń. (łącznie z E.G.O)",
+      "pl": "[Efekt wyłącznie dla Tożsamości na Przydziale #1]\n\nW każdej turze zyskuje 2 [Enhancement] i 1 [Vulnerable]\n\nJeżeli główny cel ma obniżony Poziom Obrony, zyskuje 5 [Breath] przed atakiem\n\nUmiejętności Przebicia Pychy zadają +(50/liczba monet)% obrażeń. (łącznie z E.G.O)",
       "kr_sha256": "f24f1b3ac7b1513b096ce91a293fd6c4fee2b9ec959ac7bea4308f8146553234",
       "en_sha256": "df7a28e85cf98d949182fc75d3699a8f9c94c6645eb20b20dce7b001173c721c",
       "origin": "ai"
@@ -697,7 +697,7 @@
       "origin": "ai"
     },
     "dataList[id=9767].simpleDesc[abilityID=97672].simpleDesc": {
-      "pl": "Umiejętności Kłucia zadają więcej obrażeń",
+      "pl": "Umiejętności Przebicia zadają więcej obrażeń",
       "kr_sha256": "0f920f5e74112e1c5df65de71733b8836617671d75ea3d81040c15c5cc072411",
       "en_sha256": "e4d236653987a07d0964dd40b853326b86b81b8e0f38cb43297e116f4aaee50c",
       "origin": "ai"
@@ -709,7 +709,7 @@
       "origin": "ai"
     },
     "dataList[id=9768].desc": {
-      "pl": "Jeżeli odporność celu na Kłucie wynosi 1.5 lub mniej, Odporność na Kłucie +0.3",
+      "pl": "Jeżeli odporność celu na Przebicie wynosi 1.5 lub mniej, Odporność na Przebicie +0.3",
       "kr_sha256": "85a458566137724b4a0ecd52026c26e9e669cc923815f51b476176333989bd34",
       "en_sha256": "7122eb9bc8e229bb0e61e2b9ca76959514b697d45f6b464029a589646d291615",
       "origin": "ai"
@@ -799,7 +799,7 @@
       "origin": "ai"
     },
     "dataList[id=9772].desc": {
-      "pl": "Gdy Podstawowa Umiejętność ataku nakładająca Moc [Combustion] lub 'Szczególne Podpalenie' wygra starcie z wrogiem, nakłada 2 Moc [Combustion] (2 razy na turę na Tożsamość).\n\nGdy Podstawowa Umiejętność ataku nakładająca Licznik [Combustion] wygra starcie z wrogiem, zwiększa Licznik [Combustion] celu o 2. (3 razy na turę na wroga)\n\nPodstawowe Umiejętności ataku nakładające Moc [Combustion], Licznik [Combustion] lub 'Szczególne Podpalenie' zyskują Poziom Ataku równy liczbie posiadanych Umiejętności (maks. 3).\n- Jeżeli dana Umiejętność ma 3 lub więcej, Poziom Ataku rośnie dodatkowo o 2.",
+      "pl": "Gdy Podstawowa Umiejętność ataku nakładająca Moc [Combustion] lub 'Szczególne Oparzenie' wygra starcie z wrogiem, nakłada 2 Moc [Combustion] (2 razy na turę na Tożsamość).\n\nGdy Podstawowa Umiejętność ataku nakładająca Licznik [Combustion] wygra starcie z wrogiem, zwiększa Licznik [Combustion] celu o 2. (3 razy na turę na wroga)\n\nPodstawowe Umiejętności ataku nakładające Moc [Combustion], Licznik [Combustion] lub 'Szczególne Oparzenie' zyskują Poziom Ataku równy liczbie posiadanych Umiejętności (maks. 3).\n- Jeżeli dana Umiejętność ma 3 lub więcej, Poziom Ataku rośnie dodatkowo o 2.",
       "kr_sha256": "f18e76197dcb561af77e12b70686e5c04ab486288511d6c546d0628da230a973",
       "en_sha256": "3b9f19d864663326ee516079ad74243e0d455eb597f6b9dea24f74ad166f3448",
       "origin": "ai"
@@ -859,7 +859,7 @@
       "origin": "ai"
     },
     "dataList[id=9774].desc": {
-      "pl": "Podstawowe Umiejętności ataku nakładające Licznik [Combustion] zadają +20% obrażeń i nakładają +1 Licznika [Combustion]. Gdy ta Umiejętność trafi wroga z [Combustion] lub 'Szczególnym Podpaleniem', nakłada 1 [DefenseDown] (2 razy na turę na Tożsamość)\n\nTożsamości, których wszystkie Podstawowe Umiejętności ataku nakładają Moc [Combustion], Licznik [Combustion] lub 'Szczególne Podpalenie', zyskują na początku tury [AttackUp] równy liczbie przeżytych tur (z pominięciem tury wejścia, maks. 5)",
+      "pl": "Podstawowe Umiejętności ataku nakładające Licznik [Combustion] zadają +20% obrażeń i nakładają +1 Licznika [Combustion]. Gdy ta Umiejętność trafi wroga z [Combustion] lub 'Szczególnym Oparzeniem', nakłada 1 [DefenseDown] (2 razy na turę na Tożsamość)\n\nTożsamości, których wszystkie Podstawowe Umiejętności ataku nakładają Moc [Combustion], Licznik [Combustion] lub 'Szczególne Oparzenie', zyskują na początku tury [AttackUp] równy liczbie przeżytych tur (z pominięciem tury wejścia, maks. 5)",
       "kr_sha256": "6ac593c5a485550e997257c529a920cb5ef2d9bdfa7a961084648746c2236e7e",
       "en_sha256": "ded9621fcba2104bc61e56510b3c3d887baf90dfb22e2d8343ea0f5e241e2c8c",
       "origin": "ai"
@@ -907,7 +907,7 @@
       "origin": "ai"
     },
     "dataList[id=9776].desc": {
-      "pl": "Na początku tury zwiększa Licznik [Combustion] o 1~2 wszystkich wrogów (w przypadku Anomalii — wszystkich Partii)\n\nGdy wrogowie z [Combustion] zostaną trafieni 5 razy Umiejętnościami ataku sojuszników (łącznie z E.G.O) nakładającymi Moc [Combustion], Licznik [Combustion] lub 'Szczególne Podpalenie', [Combustion] wywołuje się raz, a Licznik [Combustion] maleje o 1 (2 razy na turę na wroga; Anomalie liczone per Partia)",
+      "pl": "Na początku tury zwiększa Licznik [Combustion] o 1~2 wszystkich wrogów (w przypadku Anomalii — wszystkich Partii)\n\nGdy wrogowie z [Combustion] zostaną trafieni 5 razy Umiejętnościami ataku sojuszników (łącznie z E.G.O) nakładającymi Moc [Combustion], Licznik [Combustion] lub 'Szczególne Oparzenie', [Combustion] wywołuje się raz, a Licznik [Combustion] maleje o 1 (2 razy na turę na wroga; Anomalie liczone per Partia)",
       "kr_sha256": "e6448f6a8d7b75b8a88e4b9649bc22572d169e7148d3ad5c29a029ee5dcfe839",
       "en_sha256": "52451e7bebef72d7e520453ca137857d354fe633324b8fe72e6e8f29193ff8f3",
       "origin": "ai"
@@ -1171,7 +1171,7 @@
       "origin": "ai"
     },
     "dataList[id=9786].desc": {
-      "pl": "Umiejętności Obuchowe zyskują Moc Starcia +1\n- Tożsamości Środkowego: zamiast tego zyskują Moc Starcia +1 i Moc Monet +1\n- Tożsamości Środkowego: jeżeli główny cel ma [RetaliationBook], zamiast tego zyskują Moc Starcia +1, Moc Monet +1 i zadają +10% obrażeń",
+      "pl": "Umiejętności Uderzenia zyskują Moc Starcia +1\n- Tożsamości Środkowego: zamiast tego zyskują Moc Starcia +1 i Moc Monet +1\n- Tożsamości Środkowego: jeżeli główny cel ma [RetaliationBook], zamiast tego zyskują Moc Starcia +1, Moc Monet +1 i zadają +10% obrażeń",
       "kr_sha256": "31c2e1e128cafcc03933a5a18e2f970d489caacce85ccfde5a4298fc16277420",
       "en_sha256": "7c640852dfb3dcef6dc3dd384dc3eb0f9e57f80e2a73ad42dc2d5dcc3b4a4520",
       "origin": "ai"
@@ -1201,19 +1201,19 @@
       "origin": "ai"
     },
     "dataList[id=9787].simpleDesc[abilityID=97871].simpleDesc": {
-      "pl": "Nakłada Moc Rozdarcia i Licznik Rozdarcia",
+      "pl": "Nakłada Moc Rozerwania i Licznik Rozerwania",
       "kr_sha256": "1e1d04c6b28ca30e856936b3f90aee242b31f2a9d3d2c7bab373a5b1fbb7a02a",
       "en_sha256": "e03684a89ef1f5113c8cadd458d1f72f08be522e757f985ebc7f6df259540f5d",
       "origin": "ai"
     },
     "dataList[id=9787].simpleDesc[abilityID=9787].simpleDesc": {
-      "pl": "Nakłada Rozdarcie",
+      "pl": "Nakłada Rozerwanie",
       "kr_sha256": "f34ebb54c86a2ab5927d632ad4dd129fa5414f4366cf3c7e13e28abff7436c13",
       "en_sha256": "25c51c16ce8c1ad8e368c45d55649bf5bead30e5b47e5963d3e4ce00eba2831b",
       "origin": "ai"
     },
     "dataList[id=9788].desc": {
-      "pl": "Gdy Szybkość jest wyższa niż celu, nakłada dodatkowo (różnica Szybkości/3) Mocy Rozdarcia lub Licznika Rozdarcia na cel Umiejętnościami je nakładającymi (maks. 3)",
+      "pl": "Gdy Szybkość jest wyższa niż celu, nakłada dodatkowo (różnica Szybkości/3) Mocy Rozerwania lub Licznika Rozerwania na cel Umiejętnościami je nakładającymi (maks. 3)",
       "kr_sha256": "a0633d440e5b6f6003bcc1353fbd076c05f856e35bb805ebdc72ce34e23b31dc",
       "en_sha256": "1ea01dfd250844889423f909d57084ce05bf062a3816d297f1eb3552d610c414",
       "origin": "ai"
@@ -1225,7 +1225,7 @@
       "origin": "ai"
     },
     "dataList[id=9788].simpleDesc[abilityID=9788].simpleDesc": {
-      "pl": "Nakłada Rozdarcie lub Licznik Rozdarcia",
+      "pl": "Nakłada Rozerwanie lub Licznik Rozerwania",
       "kr_sha256": "608976bba60718c48e62a3fe401ce83931335154a3ddaaec559aeba7743fc961",
       "en_sha256": "0935a960e0b5173d02741dfbfa74568e14d4cc7a24ff3ffd1523d5c51166b2e8",
       "origin": "ai"
@@ -1303,7 +1303,7 @@
       "origin": "ai"
     },
     "dataList[id=9792].desc": {
-      "pl": "Na początku tury uruchamia się, gdy jest co najmniej 2 Tożsamości Środkowego (liczone na polu).\n\nGdy Tożsamość tej samej frakcji zostanie trafiona, wszyscy z tej samej frakcji zadają +5% obrażeń Uderzenia (do 15% na turę)\nTożsamości Środkowego: zamiast tego zyskują Wzrost Poziomu Ataku 1 i zadają +10% obrażeń Uderzenia (do 3 na turę, maks. 30%)\n\nUmiejętności Obuchowe zyskują Moc Bazową +1\n- Tożsamości Środkowego: zamiast tego zyskują Moc Bazową +1 i Moc Monet +1\n- Tożsamości Środkowego: jeżeli cel ma [RetaliationBook], zamiast tego zyskują Moc Bazową +1, Moc Monet +1 i zadają +30% obrażeń\n\nTożsamości Środkowego: podczas walki minimalna Szybkość +1 i Maks. Szybkość +1",
+      "pl": "Na początku tury uruchamia się, gdy jest co najmniej 2 Tożsamości Środkowego (liczone na polu).\n\nGdy Tożsamość tej samej frakcji zostanie trafiona, wszyscy z tej samej frakcji zadają +5% obrażeń Uderzenia (do 15% na turę)\nTożsamości Środkowego: zamiast tego zyskują Wzrost Poziomu Ataku 1 i zadają +10% obrażeń Uderzenia (do 3 na turę, maks. 30%)\n\nUmiejętności Uderzenia zyskują Moc Bazową +1\n- Tożsamości Środkowego: zamiast tego zyskują Moc Bazową +1 i Moc Monet +1\n- Tożsamości Środkowego: jeżeli cel ma [RetaliationBook], zamiast tego zyskują Moc Bazową +1, Moc Monet +1 i zadają +30% obrażeń\n\nTożsamości Środkowego: podczas walki minimalna Szybkość +1 i Maks. Szybkość +1",
       "kr_sha256": "b78ca70fea44fc85e1aa0694702a784892f718b3cf17f856e518c3e71532563b",
       "en_sha256": "ad4b425ee72960ab853fc71861810986061129bd08d61483bc1ea28c21dabe2a",
       "origin": "ai"
@@ -1315,7 +1315,7 @@
       "origin": "ai"
     },
     "dataList[id=9792].simpleDesc[abilityID=97921].simpleDesc": {
-      "pl": "Wzrost Mocy Umiejętności Obuchowych",
+      "pl": "Wzrost Mocy Umiejętności Uderzenia",
       "kr_sha256": "80a67e938174c0ed876864b0cd8455f82dde59831aab89420f1fb19cc8167561",
       "en_sha256": "98623c623ef6b7cd2697432d4ce8df3571b2bbec3e73d56972a3647a7748e88c",
       "origin": "ai"
@@ -1345,7 +1345,7 @@
       "origin": "ai"
     },
     "dataList[id=9793].simpleDesc[abilityID=97931].simpleDesc": {
-      "pl": "Nakłada Rozdarcie",
+      "pl": "Nakłada Rozerwanie",
       "kr_sha256": "f34ebb54c86a2ab5927d632ad4dd129fa5414f4366cf3c7e13e28abff7436c13",
       "en_sha256": "25c51c16ce8c1ad8e368c45d55649bf5bead30e5b47e5963d3e4ce00eba2831b",
       "origin": "ai"
@@ -1363,7 +1363,7 @@
       "origin": "ai"
     },
     "dataList[id=9793].simpleDesc[abilityID=9793].simpleDesc": {
-      "pl": "Nakłada Rozdarcie",
+      "pl": "Nakłada Rozerwanie",
       "kr_sha256": "f34ebb54c86a2ab5927d632ad4dd129fa5414f4366cf3c7e13e28abff7436c13",
       "en_sha256": "25c51c16ce8c1ad8e368c45d55649bf5bead30e5b47e5963d3e4ce00eba2831b",
       "origin": "ai"

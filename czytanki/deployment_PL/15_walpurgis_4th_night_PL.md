@@ -27,33 +27,33 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                      |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                            |
-| HP                | 89 (+3,08 za poziom)                                                                                                                         |
-| Szybkość          | 1–2                                                                                                                                          |
-| Progi przełamania | 20%                                                                                                                                          |
-| Odporności        | Kłucie ×1,2; Obuch ×1,2; Żądza ×1,5 (Słaba); Lenistwo ×2 (Zabójcza); Przygnębienie ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                             |
+| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                   |
+| HP                | 89 (+3,08 za poziom)                                                                                                                                |
+| Szybkość          | 1–2                                                                                                                                                 |
+| Progi przełamania | 20%                                                                                                                                                 |
+| Odporności        | Przebicie ×1,2; Uderzenie ×1,2; Żądza ×1,5 (Słaba); Lenistwo ×2 (Zabójcza); Przygnębienie ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
 ##### Umiejętność: Zrozumienie
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Obuch |          4 |         +5 |      1 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Uderzenie |          4 |         +5 |      1 |    1 |
 
 ##### Umiejętność: Postrzeganie (×2)
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Obuch |          4 |         +4 |      2 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Uderzenie |          4 |         +4 |      2 |    1 |
 
 ##### Umiejętność: Rozpad
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Obuch |          5 |         +5 |      1 |    6 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Uderzenie |          5 |         +5 |      1 |    6 |
 
 **Pasywki:**
 
@@ -76,27 +76,27 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                      |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                            |
-| HP                | 89 (+3,39 za poziom)                                                                                                                         |
-| Szybkość          | 1–2                                                                                                                                          |
-| Progi przełamania | 20%                                                                                                                                          |
-| Odporności        | Kłucie ×1,2; Obuch ×1,2; Żądza ×1,5 (Słaba); Lenistwo ×2 (Zabójcza); Przygnębienie ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                             |
+| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                   |
+| HP                | 89 (+3,39 za poziom)                                                                                                                                |
+| Szybkość          | 1–2                                                                                                                                                 |
+| Progi przełamania | 20%                                                                                                                                                 |
+| Odporności        | Przebicie ×1,2; Uderzenie ×1,2; Żądza ×1,5 (Słaba); Lenistwo ×2 (Zabójcza); Przygnębienie ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
 ##### Umiejętność: Zrozumienie
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Obuch |          4 |         +5 |      1 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Uderzenie |          4 |         +5 |      1 |    1 |
 
 ##### Umiejętność: Zbawienie
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Obuch |          6 |         +3 |      2 |    3 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Uderzenie |          6 |         +3 |      2 |    3 |
 
 ##### Umiejętność: Niepojęte
 
@@ -106,9 +106,9 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 ##### Umiejętność: Rozpad
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Obuch |          5 |         +5 |      1 |    6 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Uderzenie |          5 |         +5 |      1 |    6 |
 
 **Pasywki:**
 
@@ -131,21 +131,21 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                      |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                            |
-| HP                | 89 (+3,71 za poziom)                                                                                                                         |
-| Szybkość          | 1–2                                                                                                                                          |
-| Progi przełamania | 20%                                                                                                                                          |
-| Odporności        | Kłucie ×1,2; Obuch ×1,2; Żądza ×1,5 (Słaba); Lenistwo ×2 (Zabójcza); Przygnębienie ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                             |
+| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                   |
+| HP                | 89 (+3,71 za poziom)                                                                                                                                |
+| Szybkość          | 1–2                                                                                                                                                 |
+| Progi przełamania | 20%                                                                                                                                                 |
+| Odporności        | Przebicie ×1,2; Uderzenie ×1,2; Żądza ×1,5 (Słaba); Lenistwo ×2 (Zabójcza); Przygnębienie ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
 ##### Umiejętność: Zrozumienie
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Obuch |          4 |         +5 |      1 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Uderzenie |          4 |         +5 |      1 |    1 |
 
 ##### Umiejętność: Niepojęte
 
@@ -155,9 +155,9 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 ##### Umiejętność: Rozpad
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Obuch |          5 |         +5 |      1 |    6 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Uderzenie |          5 |         +5 |      1 |    6 |
 
 **Pasywki:**
 
@@ -252,13 +252,13 @@ Jesteśmy teraz wszyscy gotowi stoczyć następną bitwę.
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                                   |
-| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                         |
-| HP                | 309 (+21,34 za poziom)                                                                                                                                    |
-| Szybkość          | 1–2                                                                                                                                                       |
-| Progi przełamania | 30%                                                                                                                                                       |
-| Odporności        | Cięcie ×0,5; Obuch ×1,2; Gniew ×0,8; Żądza ×1,25; Lenistwo ×1,25; Przygnębienie ×2 (Zabójcza); Zazdrość ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                       |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                             |
+| HP                | 309 (+21,34 za poziom)                                                                                                                                        |
+| Szybkość          | 1–2                                                                                                                                                           |
+| Progi przełamania | 30%                                                                                                                                                           |
+| Odporności        | Cięcie ×0,5; Uderzenie ×1,2; Gniew ×0,8; Żądza ×1,25; Lenistwo ×1,25; Przygnębienie ×2 (Zabójcza); Zazdrość ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -288,21 +288,21 @@ Jesteśmy teraz wszyscy gotowi stoczyć następną bitwę.
 
 ##### Umiejętność: Miłosierdzie
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Obuch |          6 |         +4 |      2 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Uderzenie |          6 |         +4 |      2 |    1 |
 
 ##### Umiejętność: Miłość
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Obuch |          6 |         +5 |      2 |    3 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Uderzenie |          6 |         +5 |      2 |    3 |
 
 ##### Umiejętność: Migoczące znaki zrozumienia
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Obuch |          5 |         +6 |      2 |    6 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Uderzenie |          5 |         +6 |      2 |    6 |
 
 ##### Umiejętność: Niepojęte
 
@@ -312,9 +312,9 @@ Jesteśmy teraz wszyscy gotowi stoczyć następną bitwę.
 
 ##### Umiejętność: Nacierające ramiona spoczynku
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Obuch |         20 |         +0 |      2 |   10 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Uderzenie |         20 |         +0 |      2 |   10 |
 
 **Pasywki:**
 
@@ -357,33 +357,33 @@ Jesteśmy teraz wszyscy gotowi stoczyć następną bitwę.
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                      |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                            |
-| HP                | 89 (+3,08 za poziom)                                                                                                                         |
-| Szybkość          | 1–2                                                                                                                                          |
-| Progi przełamania | 20%                                                                                                                                          |
-| Odporności        | Kłucie ×1,2; Obuch ×1,2; Żądza ×1,5 (Słaba); Lenistwo ×2 (Zabójcza); Przygnębienie ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                             |
+| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                   |
+| HP                | 89 (+3,08 za poziom)                                                                                                                                |
+| Szybkość          | 1–2                                                                                                                                                 |
+| Progi przełamania | 20%                                                                                                                                                 |
+| Odporności        | Przebicie ×1,2; Uderzenie ×1,2; Żądza ×1,5 (Słaba); Lenistwo ×2 (Zabójcza); Przygnębienie ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
 ##### Umiejętność: Zrozumienie
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Obuch |          4 |         +5 |      1 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Uderzenie |          4 |         +5 |      1 |    1 |
 
 ##### Umiejętność: Postrzeganie (×2)
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Obuch |          4 |         +4 |      2 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Uderzenie |          4 |         +4 |      2 |    1 |
 
 ##### Umiejętność: Rozpad
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Obuch |          5 |         +5 |      1 |    6 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Uderzenie |          5 |         +5 |      1 |    6 |
 
 **Pasywki:**
 
@@ -406,27 +406,27 @@ Jesteśmy teraz wszyscy gotowi stoczyć następną bitwę.
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                      |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                            |
-| HP                | 89 (+3,39 za poziom)                                                                                                                         |
-| Szybkość          | 1–2                                                                                                                                          |
-| Progi przełamania | 20%                                                                                                                                          |
-| Odporności        | Kłucie ×1,2; Obuch ×1,2; Żądza ×1,5 (Słaba); Lenistwo ×2 (Zabójcza); Przygnębienie ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                             |
+| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                   |
+| HP                | 89 (+3,39 za poziom)                                                                                                                                |
+| Szybkość          | 1–2                                                                                                                                                 |
+| Progi przełamania | 20%                                                                                                                                                 |
+| Odporności        | Przebicie ×1,2; Uderzenie ×1,2; Żądza ×1,5 (Słaba); Lenistwo ×2 (Zabójcza); Przygnębienie ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
 ##### Umiejętność: Zrozumienie
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Obuch |          4 |         +5 |      1 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Uderzenie |          4 |         +5 |      1 |    1 |
 
 ##### Umiejętność: Zbawienie
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Obuch |          6 |         +3 |      2 |    3 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Uderzenie |          6 |         +3 |      2 |    3 |
 
 ##### Umiejętność: Niepojęte
 
@@ -436,9 +436,9 @@ Jesteśmy teraz wszyscy gotowi stoczyć następną bitwę.
 
 ##### Umiejętność: Rozpad
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Obuch |          5 |         +5 |      1 |    6 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Uderzenie |          5 |         +5 |      1 |    6 |
 
 **Pasywki:**
 
@@ -461,21 +461,21 @@ Jesteśmy teraz wszyscy gotowi stoczyć następną bitwę.
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                      |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                            |
-| HP                | 89 (+3,71 za poziom)                                                                                                                         |
-| Szybkość          | 1–2                                                                                                                                          |
-| Progi przełamania | 20%                                                                                                                                          |
-| Odporności        | Kłucie ×1,2; Obuch ×1,2; Żądza ×1,5 (Słaba); Lenistwo ×2 (Zabójcza); Przygnębienie ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                             |
+| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                   |
+| HP                | 89 (+3,71 za poziom)                                                                                                                                |
+| Szybkość          | 1–2                                                                                                                                                 |
+| Progi przełamania | 20%                                                                                                                                                 |
+| Odporności        | Przebicie ×1,2; Uderzenie ×1,2; Żądza ×1,5 (Słaba); Lenistwo ×2 (Zabójcza); Przygnębienie ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
 ##### Umiejętność: Zrozumienie
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Obuch |          4 |         +5 |      1 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Uderzenie |          4 |         +5 |      1 |    1 |
 
 ##### Umiejętność: Niepojęte
 
@@ -485,9 +485,9 @@ Jesteśmy teraz wszyscy gotowi stoczyć następną bitwę.
 
 ##### Umiejętność: Rozpad
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Obuch |          5 |         +5 |      1 |    6 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Uderzenie |          5 |         +5 |      1 |    6 |
 
 **Pasywki:**
 
@@ -509,13 +509,13 @@ Jesteśmy teraz wszyscy gotowi stoczyć następną bitwę.
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                                   |
-| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                         |
-| HP                | 309 (+21,34 za poziom)                                                                                                                                    |
-| Szybkość          | 1–2                                                                                                                                                       |
-| Progi przełamania | 30%                                                                                                                                                       |
-| Odporności        | Cięcie ×0,5; Obuch ×1,2; Gniew ×0,8; Żądza ×1,25; Lenistwo ×1,25; Przygnębienie ×2 (Zabójcza); Zazdrość ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                       |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                             |
+| HP                | 309 (+21,34 za poziom)                                                                                                                                        |
+| Szybkość          | 1–2                                                                                                                                                           |
+| Progi przełamania | 30%                                                                                                                                                           |
+| Odporności        | Cięcie ×0,5; Uderzenie ×1,2; Gniew ×0,8; Żądza ×1,25; Lenistwo ×1,25; Przygnębienie ×2 (Zabójcza); Zazdrość ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -545,21 +545,21 @@ Jesteśmy teraz wszyscy gotowi stoczyć następną bitwę.
 
 ##### Umiejętność: Miłosierdzie
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Obuch |          6 |         +4 |      2 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Uderzenie |          6 |         +4 |      2 |    1 |
 
 ##### Umiejętność: Miłość
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Obuch |          6 |         +5 |      2 |    3 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Uderzenie |          6 |         +5 |      2 |    3 |
 
 ##### Umiejętność: Migoczące znaki zrozumienia
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Obuch |          5 |         +6 |      2 |    6 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Uderzenie |          5 |         +6 |      2 |    6 |
 
 ##### Umiejętność: Niepojęte
 
@@ -569,9 +569,9 @@ Jesteśmy teraz wszyscy gotowi stoczyć następną bitwę.
 
 ##### Umiejętność: Nacierające ramiona spoczynku
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Obuch |         20 |         +0 |      2 |   10 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Uderzenie |         20 |         +0 |      2 |   10 |
 
 **Pasywki:**
 

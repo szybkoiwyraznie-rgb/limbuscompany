@@ -245,13 +245,13 @@
       "origin": "ai"
     },
     "dataList[id=2040611].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Zwiększa Licznik Ładowania o 2",
+      "pl": "[OnSucceedAttack] Zwiększa Licznik Ładunku o 2",
       "kr_sha256": "a1dc8a1f11153290994dafaea46140e999d57ea924e77d42f3356c27f8fdb07c",
       "en_sha256": "b0a5a0af40661610e7a8364bdb286d7a0dc31bdc7bc454f93010b33df5283188",
       "origin": "ai"
     },
     "dataList[id=2040611].levelList[level=1].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[CriticalOnSucceedAttack] zyskuje +2 Licznika Ładowania",
+      "pl": "[CriticalOnSucceedAttack] zyskuje +2 Licznika Ładunku",
       "kr_sha256": "18a68455817a72e976b004415e8b27ab046d97e4895b28ff930ef0fc2b2fb155",
       "en_sha256": "b09caa0482e625fd43f2a48cbbc9ece0f09435aee7504050fefb711f0054687d",
       "origin": "ai"
@@ -274,13 +274,13 @@
       "origin": "ai"
     },
     "dataList[id=2040611].levelList[level=3].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Zwiększa Licznik Ładowania o 2",
+      "pl": "[OnSucceedAttack] Zwiększa Licznik Ładunku o 2",
       "kr_sha256": "a1dc8a1f11153290994dafaea46140e999d57ea924e77d42f3356c27f8fdb07c",
       "en_sha256": "b0a5a0af40661610e7a8364bdb286d7a0dc31bdc7bc454f93010b33df5283188",
       "origin": "ai"
     },
     "dataList[id=2040611].levelList[level=3].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[CriticalOnSucceedAttack] zyskuje +2 Licznika Ładowania",
+      "pl": "[CriticalOnSucceedAttack] zyskuje +2 Licznika Ładunku",
       "kr_sha256": "18a68455817a72e976b004415e8b27ab046d97e4895b28ff930ef0fc2b2fb155",
       "en_sha256": "b09caa0482e625fd43f2a48cbbc9ece0f09435aee7504050fefb711f0054687d",
       "origin": "ai"
@@ -303,13 +303,13 @@
       "origin": "ai"
     },
     "dataList[id=2040611].levelList[level=4].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Zwiększa Licznik Ładowania o 2",
+      "pl": "[OnSucceedAttack] Zwiększa Licznik Ładunku o 2",
       "kr_sha256": "a1dc8a1f11153290994dafaea46140e999d57ea924e77d42f3356c27f8fdb07c",
       "en_sha256": "b0a5a0af40661610e7a8364bdb286d7a0dc31bdc7bc454f93010b33df5283188",
       "origin": "ai"
     },
     "dataList[id=2040611].levelList[level=4].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[CriticalOnSucceedAttack] zyskuje +2 Licznika Ładowania",
+      "pl": "[CriticalOnSucceedAttack] zyskuje +2 Licznika Ładunku",
       "kr_sha256": "18a68455817a72e976b004415e8b27ab046d97e4895b28ff930ef0fc2b2fb155",
       "en_sha256": "b09caa0482e625fd43f2a48cbbc9ece0f09435aee7504050fefb711f0054687d",
       "origin": "ai"
@@ -338,7 +338,7 @@
       "origin": "ai"
     },
     "dataList[id=2040621].levelList[level=1].desc": {
-      "pl": "[CantIdentify]\nAtakuje losowy cel\n[BeforeAttack] zyskuje 4 Równowagi. Zużywa 2 Liczników Ładowania, by zyskać 1 Równowagę (maks. 10)\n[EndSkill] zyskuje +4 Licznika Ładowania za każdą jednostkę pokonaną przez tę Umiejętność",
+      "pl": "[CantIdentify]\nAtakuje losowy cel\n[BeforeAttack] zyskuje 4 Równowagi. Zużywa 2 Liczników Ładunku, by zyskać 1 Równowagę (maks. 10)\n[EndSkill] zyskuje +4 Licznika Ładunku za każdą jednostkę pokonaną przez tę Umiejętność",
       "kr_sha256": "285065014a19891a57ca152831a43a778f0c25208ddf242e2d6d5b23838267f5",
       "en_sha256": "209eebca2b9b8fee1529e863a952b2991ff5f47582bd1936fc9cbd5e8cbcb412",
       "origin": "ai"
@@ -361,7 +361,7 @@
       "origin": "ai"
     },
     "dataList[id=2040621].levelList[level=3].desc": {
-      "pl": "[CantIdentify]\nAtakuje losowy cel\n[BeforeAttack] zyskuje 4 Równowagi. Zużywa 2 Liczników Ładowania, by zyskać 1 Równowagę (maks. 10)\n[EndSkill] zyskuje +4 Licznika Ładowania za każdą jednostkę pokonaną przez tę Umiejętność",
+      "pl": "[CantIdentify]\nAtakuje losowy cel\n[BeforeAttack] zyskuje 4 Równowagi. Zużywa 2 Liczników Ładunku, by zyskać 1 Równowagę (maks. 10)\n[EndSkill] zyskuje +4 Licznika Ładunku za każdą jednostkę pokonaną przez tę Umiejętność",
       "kr_sha256": "285065014a19891a57ca152831a43a778f0c25208ddf242e2d6d5b23838267f5",
       "en_sha256": "209eebca2b9b8fee1529e863a952b2991ff5f47582bd1936fc9cbd5e8cbcb412",
       "origin": "ai"
@@ -390,7 +390,7 @@
       "origin": "ai"
     },
     "dataList[id=2040621].levelList[level=4].desc": {
-      "pl": "[CantIdentify]\nAtakuje losowy cel\n[BeforeAttack] zyskuje 4 Równowagi. Zużywa 2 Liczników Ładowania, by zyskać 1 Równowagę (maks. 10)\n[EndSkill] zyskuje +4 Licznika Ładowania za każdą jednostkę pokonaną przez tę Umiejętność",
+      "pl": "[CantIdentify]\nAtakuje losowy cel\n[BeforeAttack] zyskuje 4 Równowagi. Zużywa 2 Liczników Ładunku, by zyskać 1 Równowagę (maks. 10)\n[EndSkill] zyskuje +4 Licznika Ładunku za każdą jednostkę pokonaną przez tę Umiejętność",
       "kr_sha256": "285065014a19891a57ca152831a43a778f0c25208ddf242e2d6d5b23838267f5",
       "en_sha256": "209eebca2b9b8fee1529e863a952b2991ff5f47582bd1936fc9cbd5e8cbcb412",
       "origin": "ai"

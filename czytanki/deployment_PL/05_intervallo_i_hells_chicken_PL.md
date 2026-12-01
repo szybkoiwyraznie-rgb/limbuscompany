@@ -12,16 +12,16 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Wystąpienia w tej części: ×16 w 8 spotkaniach (poz. 25, 28).*
 
-| Parametr          | Wartość                                                              |
-| ----------------- | -------------------------------------------------------------------- |
-| Poziom            | 2                                                                    |
-| HP                | 48 (+1,66 za poziom)                                                 |
-| Szybkość          | 2–4                                                                  |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                               |
-| Progi przełamania | 45%                                                                  |
-| Poczytalność      | Niskie Morale przy SP -10 · Panika przy SP -45                       |
-| Typ paniki        | Przytłoczenie                                                        |
-| Odporności        | Cięcie ×2; Kłucie ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                 |
+| ----------------- | ----------------------------------------------------------------------- |
+| Poziom            | 2                                                                       |
+| HP                | 48 (+1,66 za poziom)                                                    |
+| Szybkość          | 2–4                                                                     |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                                  |
+| Progi przełamania | 45%                                                                     |
+| Poczytalność      | Niskie Morale przy SP -10 · Panika przy SP -45                          |
+| Typ paniki        | Przytłoczenie                                                           |
+| Odporności        | Cięcie ×2; Przebicie ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
 **Efekt Paniki:** Nie wykonuje działań w tej turze.
@@ -30,15 +30,15 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 ##### Umiejętność: Kii (×4)
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          2 |         +7 |      1 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Uderzenie |          2 |         +7 |      1 |    1 |
 
 ##### Umiejętność: Kiiik (×2)
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          4 |         +3 |      2 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Uderzenie |          4 |         +3 |      2 |    1 |
 
 ##### Umiejętność: Obrona
 
@@ -61,16 +61,16 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 *Wystąpienia w tej części: ×14 w 7 spotkaniach (poz. 25, 28) · też jako wsparcie.*
 
-| Parametr          | Wartość                                                              |
-| ----------------- | -------------------------------------------------------------------- |
-| Poziom            | 2                                                                    |
-| HP                | 45 (+1,55 za poziom)                                                 |
-| Szybkość          | 2–4                                                                  |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                               |
-| Progi przełamania | 45%                                                                  |
-| Poczytalność      | Niskie Morale przy SP -10 · Panika przy SP -45                       |
-| Typ paniki        | Przytłoczenie                                                        |
-| Odporności        | Cięcie ×2; Kłucie ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                 |
+| ----------------- | ----------------------------------------------------------------------- |
+| Poziom            | 2                                                                       |
+| HP                | 45 (+1,55 za poziom)                                                    |
+| Szybkość          | 2–4                                                                     |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                                  |
+| Progi przełamania | 45%                                                                     |
+| Poczytalność      | Niskie Morale przy SP -10 · Panika przy SP -45                          |
+| Typ paniki        | Przytłoczenie                                                           |
+| Odporności        | Cięcie ×2; Przebicie ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
 **Efekt Paniki:** Nie wykonuje działań w tej turze.
@@ -79,15 +79,15 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 ##### Umiejętność: Kiiik (×4)
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          3 |         +9 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Gniew  | Przebicie |          3 |         +9 |      1 |    1 |
 
 ##### Umiejętność: Kiiiik (×2)
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Obuch |          4 |         +3 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Gniew  | Uderzenie |          4 |         +3 |      2 |    1 |
 
 ##### Umiejętność: Obrona
 
@@ -104,16 +104,16 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 *Wystąpienia w tej części: ×13 w 7 spotkaniach (poz. 25, 28) · też jako wsparcie.*
 
-| Parametr          | Wartość                                                              |
-| ----------------- | -------------------------------------------------------------------- |
-| Poziom            | 2                                                                    |
-| HP                | 42 (+1,45 za poziom)                                                 |
-| Szybkość          | 3–4                                                                  |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                               |
-| Progi przełamania | 50%                                                                  |
-| Poczytalność      | Niskie Morale przy SP -10 · Panika przy SP -45                       |
-| Typ paniki        | Przytłoczenie                                                        |
-| Odporności        | Cięcie ×2; Kłucie ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                 |
+| ----------------- | ----------------------------------------------------------------------- |
+| Poziom            | 2                                                                       |
+| HP                | 42 (+1,45 za poziom)                                                    |
+| Szybkość          | 3–4                                                                     |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                                  |
+| Progi przełamania | 50%                                                                     |
+| Poczytalność      | Niskie Morale przy SP -10 · Panika przy SP -45                          |
+| Typ paniki        | Przytłoczenie                                                           |
+| Odporności        | Cięcie ×2; Przebicie ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
 **Efekt Paniki:** Nie wykonuje działań w tej turze.
@@ -147,16 +147,16 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 *Wystąpienia w tej części: ×3 w 3 spotkaniach (poz. 25, 28) · też jako wsparcie.*
 
-| Parametr          | Wartość                                                              |
-| ----------------- | -------------------------------------------------------------------- |
-| Poziom            | 2                                                                    |
-| HP                | 70 (+2,41 za poziom)                                                 |
-| Szybkość          | 1–3                                                                  |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                               |
-| Progi przełamania | 60%                                                                  |
-| Poczytalność      | Niskie Morale przy SP -10 · Panika przy SP -45                       |
-| Typ paniki        | Przytłoczenie                                                        |
-| Odporności        | Cięcie ×2; Kłucie ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                 |
+| ----------------- | ----------------------------------------------------------------------- |
+| Poziom            | 2                                                                       |
+| HP                | 70 (+2,41 za poziom)                                                    |
+| Szybkość          | 1–3                                                                     |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                                  |
+| Progi przełamania | 60%                                                                     |
+| Poczytalność      | Niskie Morale przy SP -10 · Panika przy SP -45                          |
+| Typ paniki        | Przytłoczenie                                                           |
+| Odporności        | Cięcie ×2; Przebicie ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
 **Efekt Paniki:** Nie wykonuje działań w tej turze.
@@ -165,21 +165,21 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 ##### Umiejętność: Kigigiik (×4)
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          3 |         +6 |      1 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Uderzenie |          3 |         +6 |      1 |    1 |
 
 ##### Umiejętność: Kigigiik (×2)
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          4 |         +6 |      1 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Uderzenie |          4 |         +6 |      1 |    1 |
 
 ##### Umiejętność: Kiigigik (×2)
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          6 |         +8 |      1 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Uderzenie |          6 |         +8 |      1 |    1 |
 
 ##### Umiejętność: Obrona
 
@@ -213,27 +213,27 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                                                    |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                                          |
-| HP                | 31 (+0,75 za poziom)                                                                                                                                                       |
-| Szybkość          | 1–4                                                                                                                                                                        |
-| Progi przełamania | 60%                                                                                                                                                                        |
-| Odporności        | Cięcie ×1,5; Obuch ×0,75; Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Przygnębienie ×0,75 (Odporna); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                        |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Poziom            | —                                                                                                                                                                              |
+| HP                | 31 (+0,75 za poziom)                                                                                                                                                           |
+| Szybkość          | 1–4                                                                                                                                                                            |
+| Progi przełamania | 60%                                                                                                                                                                            |
+| Odporności        | Cięcie ×1,5; Uderzenie ×0,75; Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Przygnębienie ×0,75 (Odporna); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
 ##### Umiejętność: Kokokokok (×6)
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          4 |         +7 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Uderzenie |          4 |         +7 |      1 |    1 |
 
 ##### Umiejętność: Kokok (×2)
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          4 |         +3 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Uderzenie |          4 |         +3 |      2 |    1 |
 
 ##### Umiejętność: Kghhk (×2)
 
@@ -262,27 +262,27 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                                                    |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                                          |
-| HP                | 31 (+0,75 za poziom)                                                                                                                                                       |
-| Szybkość          | 1–2                                                                                                                                                                        |
-| Progi przełamania | 40%                                                                                                                                                                        |
-| Odporności        | Cięcie ×1,5; Obuch ×0,75; Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Przygnębienie ×0,75 (Odporna); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                        |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Poziom            | —                                                                                                                                                                              |
+| HP                | 31 (+0,75 za poziom)                                                                                                                                                           |
+| Szybkość          | 1–2                                                                                                                                                                            |
+| Progi przełamania | 40%                                                                                                                                                                            |
+| Odporności        | Cięcie ×1,5; Uderzenie ×0,75; Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Przygnębienie ×0,75 (Odporna); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
 ##### Umiejętność: Koookok (×6)
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          4 |         +8 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Uderzenie |          4 |         +8 |      1 |    1 |
 
 ##### Umiejętność: Kokokok (×2)
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          4 |         +3 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Uderzenie |          4 |         +3 |      2 |    1 |
 
 ##### Umiejętność: Kghk (×2)
 
@@ -317,27 +317,27 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                                                    |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                                          |
-| HP                | 31 (+0,64 za poziom)                                                                                                                                                       |
-| Szybkość          | 3–5                                                                                                                                                                        |
-| Progi przełamania | 70%                                                                                                                                                                        |
-| Odporności        | Cięcie ×1,5; Obuch ×0,75; Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Przygnębienie ×0,75 (Odporna); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                        |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Poziom            | —                                                                                                                                                                              |
+| HP                | 31 (+0,64 za poziom)                                                                                                                                                           |
+| Szybkość          | 3–5                                                                                                                                                                            |
+| Progi przełamania | 70%                                                                                                                                                                            |
+| Odporności        | Cięcie ×1,5; Uderzenie ×0,75; Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Przygnębienie ×0,75 (Odporna); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
 ##### Umiejętność: Kghhk! (×6)
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          7 |         +6 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Uderzenie |          7 |         +6 |      1 |    1 |
 
 ##### Umiejętność: Kghok! (×2)
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          4 |         +4 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Uderzenie |          4 |         +4 |      2 |    1 |
 
 ##### Umiejętność: Kghk! (×2)
 
@@ -373,45 +373,45 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                                     |
-| ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                           |
-| HP                | 146 (+5,05 za poziom)                                                                                                                                       |
-| Szybkość          | 2–5                                                                                                                                                         |
-| Progi przełamania | 40%                                                                                                                                                         |
-| Odporności        | Kłucie ×0,75; Obuch ×0,5; Żądza ×1,25; Lenistwo ×0,5 (Nieskut.); Przygnębienie ×0,5 (Nieskut.); Zazdrość ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                            |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Poziom            | —                                                                                                                                                                  |
+| HP                | 146 (+5,05 za poziom)                                                                                                                                              |
+| Szybkość          | 2–5                                                                                                                                                                |
+| Progi przełamania | 40%                                                                                                                                                                |
+| Odporności        | Przebicie ×0,75; Uderzenie ×0,5; Żądza ×1,25; Lenistwo ×0,5 (Nieskut.); Przygnębienie ×0,5 (Nieskut.); Zazdrość ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
 ##### Kubeł Kurczaków
 
-| Parametr          | Wartość                                                                                                                                            |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                  |
-| HP                | 63 (+2,16 za poziom)                                                                                                                               |
-| Szybkość          | 2–5                                                                                                                                                |
-| Progi przełamania | 40%                                                                                                                                                |
-| Odporności        | Kłucie ×1,5; Obuch ×0,75; Żądza ×1,5 (Słaba); Lenistwo ×0,5 (Nieskut.); Przygnębienie ×0,5 (Nieskut.); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                   |
+| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                         |
+| HP                | 63 (+2,16 za poziom)                                                                                                                                      |
+| Szybkość          | 2–5                                                                                                                                                       |
+| Progi przełamania | 40%                                                                                                                                                       |
+| Odporności        | Przebicie ×1,5; Uderzenie ×0,75; Żądza ×1,5 (Słaba); Lenistwo ×0,5 (Nieskut.); Przygnębienie ×0,5 (Nieskut.); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
 ##### Umiejętność: Kgh! (×4)
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Obuch |          5 |         +3 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Gniew  | Uderzenie |          5 |         +3 |      2 |    1 |
 
 ##### Umiejętność: Khk (×2)
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Obuch |          5 |         +2 |      4 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Gniew  | Uderzenie |          5 |         +2 |      4 |    1 |
 
 ##### Umiejętność: Kghhk! (×2)
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          8 |         +6 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Uderzenie |          8 |         +6 |      1 |    1 |
 
 ##### Umiejętność: Kghhk… (×2)
 
@@ -448,27 +448,27 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                                                    |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                                          |
-| HP                | 52 (+1,43 za poziom)                                                                                                                                                       |
-| Szybkość          | 2–5                                                                                                                                                                        |
-| Progi przełamania | 70%                                                                                                                                                                        |
-| Odporności        | Cięcie ×1,5; Obuch ×0,75; Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Przygnębienie ×0,75 (Odporna); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                        |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Poziom            | —                                                                                                                                                                              |
+| HP                | 52 (+1,43 za poziom)                                                                                                                                                           |
+| Szybkość          | 2–5                                                                                                                                                                            |
+| Progi przełamania | 70%                                                                                                                                                                            |
+| Odporności        | Cięcie ×1,5; Uderzenie ×0,75; Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Przygnębienie ×0,75 (Odporna); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
 ##### Umiejętność: Kghk (×6)
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          7 |         +6 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Uderzenie |          7 |         +6 |      1 |    1 |
 
 ##### Umiejętność: Kghuuok (×2)
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          5 |         +3 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Uderzenie |          5 |         +3 |      2 |    1 |
 
 ##### Umiejętność: Khk! (×2)
 
@@ -522,45 +522,45 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                                     |
-| ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                           |
-| HP                | 197 (+10,21 za poziom)                                                                                                                                      |
-| Szybkość          | 3–5                                                                                                                                                         |
-| Progi przełamania | 40%                                                                                                                                                         |
-| Odporności        | Kłucie ×0,75; Obuch ×0,5; Żądza ×1,25; Lenistwo ×0,5 (Nieskut.); Przygnębienie ×0,5 (Nieskut.); Zazdrość ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                            |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Poziom            | —                                                                                                                                                                  |
+| HP                | 197 (+10,21 za poziom)                                                                                                                                             |
+| Szybkość          | 3–5                                                                                                                                                                |
+| Progi przełamania | 40%                                                                                                                                                                |
+| Odporności        | Przebicie ×0,75; Uderzenie ×0,5; Żądza ×1,25; Lenistwo ×0,5 (Nieskut.); Przygnębienie ×0,5 (Nieskut.); Zazdrość ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
 ##### Kubeł Kurczaków
 
-| Parametr          | Wartość                                                                                                                                            |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                  |
-| HP                | 85 (+4,38 za poziom)                                                                                                                               |
-| Szybkość          | 3–5                                                                                                                                                |
-| Progi przełamania | 40%                                                                                                                                                |
-| Odporności        | Kłucie ×1,5; Obuch ×0,75; Żądza ×1,5 (Słaba); Lenistwo ×0,5 (Nieskut.); Przygnębienie ×0,5 (Nieskut.); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                   |
+| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                         |
+| HP                | 85 (+4,38 za poziom)                                                                                                                                      |
+| Szybkość          | 3–5                                                                                                                                                       |
+| Progi przełamania | 40%                                                                                                                                                       |
+| Odporności        | Przebicie ×1,5; Uderzenie ×0,75; Żądza ×1,5 (Słaba); Lenistwo ×0,5 (Nieskut.); Przygnębienie ×0,5 (Nieskut.); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
 ##### Umiejętność: Kgh! (×4)
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Obuch |          5 |         +3 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Gniew  | Uderzenie |          5 |         +3 |      2 |    1 |
 
 ##### Umiejętność: Khk (×2)
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Obuch |          5 |         +2 |      4 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Gniew  | Uderzenie |          5 |         +2 |      4 |    1 |
 
 ##### Umiejętność: Kghhk! (×2)
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          8 |         +6 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Uderzenie |          8 |         +6 |      1 |    1 |
 
 ##### Umiejętność: Kghhk… (×2)
 

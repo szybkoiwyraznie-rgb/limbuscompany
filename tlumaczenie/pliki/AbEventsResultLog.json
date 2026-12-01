@@ -607,13 +607,13 @@
       "origin": "ai"
     },
     "dataList[id=acquire_ego_gift].content": {
-      "pl": "<color=#ebcaa2>Zdobyto podarunek E.G.O!</color>",
+      "pl": "<color=#ebcaa2>Zdobyto E.G.O Gift!</color>",
       "kr_sha256": "40e8df85c6eb36a6f8ac978c439df0dc565a2ae8f56fab66664ee90216aa9179",
       "en_sha256": "e642bdc43f4a2a36ca9b94fd956043c624377bb1219e7087472d674d52c8da31",
       "origin": "ai"
     },
     "dataList[id=acquire_ego_gift_if_win].content": {
-      "pl": "<color=#ebcaa2>Wygraj bitwę, by zdobyć podarunek E.G.O!</color>",
+      "pl": "<color=#ebcaa2>Wygraj bitwę, by zdobyć E.G.O Gift!</color>",
       "kr_sha256": "84845b9b81ba6e6b99ddc2d0b3b1d348416570a919c173ef7afcee1a11433e15",
       "en_sha256": "e98bea0ceb26479514dbe8aadd7e2b867d57e6a89a4f540b30d8c840e36e37df",
       "origin": "ai"
@@ -757,7 +757,7 @@
       "origin": "ai"
     },
     "dataList[id=disappear_ego_gift].content": {
-      "pl": "<color=#ebcaa2>Podarunek E.G.O ‘{0}’</color> <color=#e30000>wygasł.</color>",
+      "pl": "<color=#ebcaa2>E.G.O Gift ‘{0}’</color> <color=#e30000>wygasł.</color>",
       "kr_sha256": "776e6cf03f94d80dff0f565eeff98276a49ecfa6521b95c049f1cee7e53e2c35",
       "en_sha256": "a928a1fc1e1e71155ed3e49b3c2f87a283826fa2435416e5485ce154686f1365",
       "origin": "ai"

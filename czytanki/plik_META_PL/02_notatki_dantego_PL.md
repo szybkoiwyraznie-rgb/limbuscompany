@@ -917,7 +917,7 @@ I za każdym razem trzeba to wszystko fizycznie uprzątnąć.
 
 - Yi Sang mówi, że większość naukowców i techników S Corp. należała do Koła „Pi”. Pewnie dlatego stara Liga Dziewięciu Literatów musiała uciec do T Corp. — z powodu wewnętrznej walki o władzę.
 
-- Zbiegłych mieszkańców poluje i przyprowadza z powrotem do S Corp. Fikserzy zwani „Ch'unokkun”. Ci uchodźcy zdają się być określani czasem jako „Nobi”…
+- Zbiegłych mieszkańców poluje i przyprowadza z powrotem do S Corp. Fikserzy zwani „Łowca zbiegów”. Ci uchodźcy zdają się być określani czasem jako „Nobi”…
 
 - Nie sądzę, by ten termin niósł ten sam kontekst co górniccy „niewolnicy”, których widzieliśmy w podziemiach kasyna J Corp… ale wciąż nie zdołałem spiąć, co ich różni.
 
@@ -949,7 +949,7 @@ I za każdym razem trzeba to wszystko fizycznie uprzątnąć.
 
 - Ich Gniazdo leży w Dystrykcie 24… tak mi przynajmniej powiedziano.
 
-- Nie byłem tam, nie wiem, czy mamy plany, by tam iść, ale pamiętam, że słyszałem, jak łódka Starca Indygo była wykonana ze stopu X Corp.
+- Nie byłem tam, nie wiem, czy mamy plany, by tam iść, ale pamiętam, że słyszałem, jak łódka Indygowego Starca była wykonana ze stopu X Corp.
 
 - Według Tożsamości można wykopywać z ich wykopisk wszelakie rzeczy, jak mikrofalówki czy opony samochodowe. Czyżby więc po prostu odkopywali te gotowe produkty i… natychmiast ich używali? Jak to w ogóle możliwe?
 
@@ -1237,7 +1237,7 @@ Zleceń nie mają zbyt wielu, więc organizują podobno także takie wydarzenia 
 
 - Nawet Don Quixote nie zdaje się być zbyt pewna, czemu w ogóle używa się kolorów do ich nazywania. Niektóre z przypisywanych spekulacji mówią, że kolory łatwo zapamiętać i że kolory reprezentują unikatowy sposób życia, którego każdy Barwny Fikser się trzyma.
 
-- Czerwone Spojrzenie. Starzec Indygo. Żółty Harpun… To już trzech Barwnych Fikserów, z którymi walczyliśmy ramię w ramię. Może w przyszłości zetkną nas z innymi, ale na pewno wolalbym nie spotkać ich jako przeciwników.
+- Szkarłatne Spojrzenie. Indygowy Starzec. Żółty Harpun… To już trzech Barwnych Fikserów, z którymi walczyliśmy ramię w ramię. Może w przyszłości zetkną nas z innymi, ale na pewno wolalbym nie spotkać ich jako przeciwników.
 
 ## Syndykaty
 
@@ -1799,7 +1799,7 @@ Czuję przy tym chyba coś podobnego do tego, co czuję, patrząc na gwiazdę i 
 
 - Puszkowany produkt, który daje użytkownikowi doświadczenie, którego nigdy wcześniej nie miał, po prostu przez zjedzenie zawartości.
 
-- Z tego, co widzę, surowy składnik jest produkowany w miejscu zwanym „Grand Magasin Sisyphe” i powiązanych z nim Konserwach.
+- Z tego, co widzę, surowy składnik jest produkowany w miejscu zwanym „Dom Towarowy Sisyphe” i powiązanych z nim Konserwach.
 
 - Podobno istnieje wersja masowa tego produktu, stworzona przez zmieszanie wszelakich informacji z bazowym składnikiem. Dają intensywne i stymulujące doświadczenie po skonsumowaniu, a w N Corp. jedzenie tych masowych Konserwowych Doświadczeń uważane jest za formę rozrywki jak wyjście na miasto czy kolacja w restauracji.
 
@@ -1905,7 +1905,7 @@ Tak jak mówiła Ishmael… zastanawiam się, czy nie za wcześnie na Wielkie Je
 
 - Obok tego pragnienia krwi zdają się mieć też silne pragnienie rozmnóżki swojej „Rodziny”. Zdaje się… „Sancho” była nietypowa tym, że nie stworzyła własnej Rodziny. Generacje Kindred różnicuje oddzielenie od First Kindred, a po przyjęciu w poczet Rodziny zaczynają naprawdę o siebie dbać i traktować się nawzajem jak… no, rodzina.
 
-- Rocinante maskuje bardziej oczywiste rysy Krwiożerczej Don Quixote i częściowo tłumi jej pragnienie krwi. Ale o Rocinante wciąż dużo nie wiemy — jak działa albo czy ma coś wspólnego z ciałem „Don Quixote”, które wciąż jest w P Corp…
+- Rosynant maskuje bardziej oczywiste rysy Krwiożerczej Don Quixote i częściowo tłumi jej pragnienie krwi. Ale o Rosynant wciąż dużo nie wiemy — jak działa albo czy ma coś wspólnego z ciałem „Don Quixote”, które wciąż jest w P Corp…
 
 - Ale i tak nie może w pełni stłumić jej naturalnych instynktów, jak pragnienia krwi i rozmnóżki Rodziny, więc Don Quixote znosi to wszystko czystą siłą woli. Zastanawia mnie jednak… co takiego różni naszą Don Quixote od First Kindred Don Quixote, że mają tak silną odporność na pragnienie krwi w porównaniu z innymi Krwiożerczymi?
 

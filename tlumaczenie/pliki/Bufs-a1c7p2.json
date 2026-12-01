@@ -1,7 +1,7 @@
 {
   "entries": {
     "dataList[id=BloodyHand].desc": {
-      "pl": "- Maks. wartości: 10\n- Wartość bazowa: 0\n- Przy 10 stosach Umiejętności tej jednostki nakładają przy trafieniu dodatkowe 1 Rozdarcia",
+      "pl": "- Maks. wartości: 10\n- Wartość bazowa: 0\n- Przy 10 stosach Umiejętności tej jednostki nakładają przy trafieniu dodatkowe 1 Rozerwania",
       "kr_sha256": "f5bb6f194ec326aed40d844d97b1fbada541409696b3c01ea5f6091d3005dd5c",
       "en_sha256": "041304616358b23eaa9eb5282568d03c6dfb7872cf33bc3b061a55a434b7c053",
       "origin": "ai"

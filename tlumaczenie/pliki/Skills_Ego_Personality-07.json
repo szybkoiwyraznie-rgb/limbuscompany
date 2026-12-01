@@ -7,7 +7,7 @@
       "origin": "ai"
     },
     "dataList[id=2070511].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttackHead] następnej tury nakłada po 1 Siły losowo wybranego z efektów: Podpalenie, Krwawienie, Wstrząs, Rozdarcie lub Zatonięcie (2 + (Absolutnego Rezonansu Obżarstwa)) razy. (maks. 5 razy)",
+      "pl": "[OnSucceedAttackHead] następnej tury nakłada po 1 Siły losowo wybranego z efektów: Oparzenie, Krwawienie, Drżenie, Rozerwanie lub Zatonięcie (2 + (Absolutnego Rezonansu Obżarstwa)) razy. (maks. 5 razy)",
       "kr_sha256": "db2396563aa4ac1f445510f9e8b42d8c6a2fda19840ba97b35fe8db414c6606f",
       "en_sha256": "132656ae7973f5a3d2a0b9fd05bbf48a6f923542d04183242f2dd33c8c79e126",
       "origin": "ai"
@@ -24,7 +24,7 @@
       "origin": "ai"
     },
     "dataList[id=2070511].levelList[level=3].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttackHead] następnej tury nakłada po 1 Siły losowo wybranego z efektów: Podpalenie, Krwawienie, Wstrząs, Rozdarcie lub Zatonięcie (2 + (Absolutnego Rezonansu Obżarstwa)) razy. (maks. 5 razy)",
+      "pl": "[OnSucceedAttackHead] następnej tury nakłada po 1 Siły losowo wybranego z efektów: Oparzenie, Krwawienie, Drżenie, Rozerwanie lub Zatonięcie (2 + (Absolutnego Rezonansu Obżarstwa)) razy. (maks. 5 razy)",
       "kr_sha256": "db2396563aa4ac1f445510f9e8b42d8c6a2fda19840ba97b35fe8db414c6606f",
       "en_sha256": "132656ae7973f5a3d2a0b9fd05bbf48a6f923542d04183242f2dd33c8c79e126",
       "origin": "ai"
@@ -47,7 +47,7 @@
       "origin": "ai"
     },
     "dataList[id=2070511].levelList[level=4].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] następnej tury nakłada po 1 Siły losowo wybranego z efektów: Podpalenie, Krwawienie, Wstrząs, Rozdarcie lub Zatonięcie (2 + (Absolutnego Rezonansu Obżarstwa)) razy. (maks. 7 razy)",
+      "pl": "[OnSucceedAttack] następnej tury nakłada po 1 Siły losowo wybranego z efektów: Oparzenie, Krwawienie, Drżenie, Rozerwanie lub Zatonięcie (2 + (Absolutnego Rezonansu Obżarstwa)) razy. (maks. 7 razy)",
       "kr_sha256": "44b6b283ecabdd5d4d8b9820aac19afb35bab48ff1d393c81d8a41b38c7a7d36",
       "en_sha256": "50dacb8889afdfa443e661546c839e6c741b20add129f6e1b0037bc2b98facd7",
       "origin": "ai"
@@ -70,7 +70,7 @@
       "origin": "ai"
     },
     "dataList[id=2070521].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] następnej tury nakłada po 1 Siły losowo wybranego z efektów: Podpalenie, Krwawienie, Wstrząs, Rozdarcie lub Zatonięcie (2 + (Absolutnego Rezonansu Obżarstwa)) razy. (maks. 7 razy)",
+      "pl": "[OnSucceedAttack] następnej tury nakłada po 1 Siły losowo wybranego z efektów: Oparzenie, Krwawienie, Drżenie, Rozerwanie lub Zatonięcie (2 + (Absolutnego Rezonansu Obżarstwa)) razy. (maks. 7 razy)",
       "kr_sha256": "44b6b283ecabdd5d4d8b9820aac19afb35bab48ff1d393c81d8a41b38c7a7d36",
       "en_sha256": "50dacb8889afdfa443e661546c839e6c741b20add129f6e1b0037bc2b98facd7",
       "origin": "ai"
@@ -93,7 +93,7 @@
       "origin": "ai"
     },
     "dataList[id=2070521].levelList[level=3].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] następnej tury nakłada po 1 Siły losowo wybranego z efektów: Podpalenie, Krwawienie, Wstrząs, Rozdarcie lub Zatonięcie (2 + (Absolutnego Rezonansu Obżarstwa)) razy. (maks. 7 razy)",
+      "pl": "[OnSucceedAttack] następnej tury nakłada po 1 Siły losowo wybranego z efektów: Oparzenie, Krwawienie, Drżenie, Rozerwanie lub Zatonięcie (2 + (Absolutnego Rezonansu Obżarstwa)) razy. (maks. 7 razy)",
       "kr_sha256": "44b6b283ecabdd5d4d8b9820aac19afb35bab48ff1d393c81d8a41b38c7a7d36",
       "en_sha256": "50dacb8889afdfa443e661546c839e6c741b20add129f6e1b0037bc2b98facd7",
       "origin": "ai"
@@ -116,7 +116,7 @@
       "origin": "ai"
     },
     "dataList[id=2070521].levelList[level=4].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] następnej tury nakłada po 1 Siły losowo wybranego z efektów: Podpalenie, Krwawienie, Wstrząs, Rozdarcie lub Zatonięcie (2 + (Absolutnego Rezonansu Obżarstwa)) razy. (maks. 7 razy)",
+      "pl": "[OnSucceedAttack] następnej tury nakłada po 1 Siły losowo wybranego z efektów: Oparzenie, Krwawienie, Drżenie, Rozerwanie lub Zatonięcie (2 + (Absolutnego Rezonansu Obżarstwa)) razy. (maks. 7 razy)",
       "kr_sha256": "44b6b283ecabdd5d4d8b9820aac19afb35bab48ff1d393c81d8a41b38c7a7d36",
       "en_sha256": "50dacb8889afdfa443e661546c839e6c741b20add129f6e1b0037bc2b98facd7",
       "origin": "ai"
@@ -589,7 +589,7 @@
       "origin": "ai"
     },
     "dataList[id=2070811].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] wyzwala [VibrationExplosion]. zmniejsza Licznik [Vibration] celu o 1.\n- przy wyzwoleniu Wstrząsu nakłada 1 [AmberTakeDamageUp] w tej turze\n- jeżeli najwyższy Rezonans był Rezonansem Absolutnym Nieczułości 4+, nakłada 1 [AmberTakeDamageUp] także następnej tury",
+      "pl": "[OnSucceedAttack] wyzwala [VibrationExplosion]. zmniejsza Licznik [Vibration] celu o 1.\n- przy wyzwoleniu Drżenia nakłada 1 [AmberTakeDamageUp] w tej turze\n- jeżeli najwyższy Rezonans był Rezonansem Absolutnym Nieczułości 4+, nakłada 1 [AmberTakeDamageUp] także następnej tury",
       "kr_sha256": "340866c3074317a2f9c52e206637cdeed4f09786b65a4618d7474e20e1840f51",
       "en_sha256": "1240b2a8064365385ddf2cd2dd6fc05d79e5ae055a3e1728136f052a9e211d3d",
       "origin": "ai"
@@ -630,7 +630,7 @@
       "origin": "ai"
     },
     "dataList[id=2070811].levelList[level=3].coinlist[#1].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] wyzwala [VibrationExplosion]. zmniejsza Licznik [Vibration] celu o 1.\n- przy wyzwoleniu Wstrząsu nakłada 1 [AmberTakeDamageUp] w tej turze\n- jeżeli najwyższy Rezonans był <style=\"highlight\">Rezonansem Absolutnym Nieczułości</style>, nakłada 1 [AmberTakeDamageUp] także następnej tury",
+      "pl": "[OnSucceedAttack] wyzwala [VibrationExplosion]. zmniejsza Licznik [Vibration] celu o 1.\n- przy wyzwoleniu Drżenia nakłada 1 [AmberTakeDamageUp] w tej turze\n- jeżeli najwyższy Rezonans był <style=\"highlight\">Rezonansem Absolutnym Nieczułości</style>, nakłada 1 [AmberTakeDamageUp] także następnej tury",
       "kr_sha256": "37da6c770c5ea6860c7870d1a21e1fef063d561847616df2541de01fd37b9205",
       "en_sha256": "db23370fc5cfe0d77cc0a8a91d59d975d8f13a77191ad18ce840b8b3a00781e8",
       "origin": "ai"
@@ -671,7 +671,7 @@
       "origin": "ai"
     },
     "dataList[id=2070811].levelList[level=4].coinlist[#1].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] wyzwala [VibrationExplosion]. zmniejsza Licznik [Vibration] celu o 1.\n- przy wyzwoleniu Wstrząsu nakłada 1 [AmberTakeDamageUp] w tej turze\n- jeżeli najwyższy Rezonans był <style=\"highlight\">Rezonansem Nieczułości 3+</style>, nakłada 1 [AmberTakeDamageUp] także następnej tury",
+      "pl": "[OnSucceedAttack] wyzwala [VibrationExplosion]. zmniejsza Licznik [Vibration] celu o 1.\n- przy wyzwoleniu Drżenia nakłada 1 [AmberTakeDamageUp] w tej turze\n- jeżeli najwyższy Rezonans był <style=\"highlight\">Rezonansem Nieczułości 3+</style>, nakłada 1 [AmberTakeDamageUp] także następnej tury",
       "kr_sha256": "f7a21ea088b8680eba3781e9f6c4e0072c7e898a45763635505442075c4937dd",
       "en_sha256": "cbacdd5b35e40489ae4a7ad40b1afb886ddbb320906e87407c84758d574f95e5",
       "origin": "ai"
@@ -718,7 +718,7 @@
       "origin": "ai"
     },
     "dataList[id=2070821].levelList[level=1].coinlist[#1].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] wyzwala [VibrationExplosion]. zmniejsza Licznik [Vibration] celu o 1.\n- przy wyzwoleniu Wstrząsu nakłada 2 [AmberTakeDamageUp] w tej turze\n- jeżeli najwyższy Rezonans był Rezonansem Absolutnym Nieczułości 4+, nakłada 2 [AmberTakeDamageUp] także następnej tury",
+      "pl": "[OnSucceedAttack] wyzwala [VibrationExplosion]. zmniejsza Licznik [Vibration] celu o 1.\n- przy wyzwoleniu Drżenia nakłada 2 [AmberTakeDamageUp] w tej turze\n- jeżeli najwyższy Rezonans był Rezonansem Absolutnym Nieczułości 4+, nakłada 2 [AmberTakeDamageUp] także następnej tury",
       "kr_sha256": "666891fb22bf3a67920d45d67de3671da87fbd0f9c5a87d14c63da2b329f8078",
       "en_sha256": "d81853fd15b27a8b6abbb2d4d3dddbba2a7b6276b03d82bde493609b1bb91ec4",
       "origin": "ai"
@@ -765,7 +765,7 @@
       "origin": "ai"
     },
     "dataList[id=2070821].levelList[level=3].coinlist[#1].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] wyzwala [VibrationExplosion]. zmniejsza Licznik [Vibration] celu o 1.\n- przy wyzwoleniu Wstrząsu nakłada 2 [AmberTakeDamageUp] w tej turze\n- jeżeli najwyższy Rezonans był <style=\"highlight\">Rezonansem Absolutnym Nieczułości</style>, nakłada 2 [AmberTakeDamageUp] także następnej tury",
+      "pl": "[OnSucceedAttack] wyzwala [VibrationExplosion]. zmniejsza Licznik [Vibration] celu o 1.\n- przy wyzwoleniu Drżenia nakłada 2 [AmberTakeDamageUp] w tej turze\n- jeżeli najwyższy Rezonans był <style=\"highlight\">Rezonansem Absolutnym Nieczułości</style>, nakłada 2 [AmberTakeDamageUp] także następnej tury",
       "kr_sha256": "ec3cad43e6487667d6091f33214669d7d8a27265a1f08a45fbb0665526ca60b4",
       "en_sha256": "c445659cc4255221f010ad3241437765f9ce36c18afaa7d4ae6da322c3f1443c",
       "origin": "ai"
@@ -812,7 +812,7 @@
       "origin": "ai"
     },
     "dataList[id=2070821].levelList[level=4].coinlist[#1].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] wyzwala [VibrationExplosion]. zmniejsza Licznik [Vibration] celu o 1.\n- przy wyzwoleniu Wstrząsu nakłada 2 [AmberTakeDamageUp] w tej turze\n- jeżeli najwyższy Rezonans był <style=\"highlight\">Rezonansem Nieczułości 3+</style>, nakłada 2 [AmberTakeDamageUp] także następnej tury",
+      "pl": "[OnSucceedAttack] wyzwala [VibrationExplosion]. zmniejsza Licznik [Vibration] celu o 1.\n- przy wyzwoleniu Drżenia nakłada 2 [AmberTakeDamageUp] w tej turze\n- jeżeli najwyższy Rezonans był <style=\"highlight\">Rezonansem Nieczułości 3+</style>, nakłada 2 [AmberTakeDamageUp] także następnej tury",
       "kr_sha256": "8f3a9dbfc4f6d22501925090f1d8ece69edd45d7a0824e71c841bb60a615114e",
       "en_sha256": "34fd94b05900852368d631c18dfaa2c36d7d3dc983ee50f08f44daf93ea6e443",
       "origin": "ai"

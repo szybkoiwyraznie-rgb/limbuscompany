@@ -7,7 +7,7 @@
       "origin": "ai"
     },
     "dataList[id=857101].levelList[level=1].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] nakłada 10 Podpalenia na siebie",
+      "pl": "[OnSucceedAttack] nakłada 10 Oparzenia na siebie",
       "kr_sha256": "ebcd99ea45b19b037c0cb2c0902ef69d0063178e52e03454cbbab87851fe379e",
       "en_sha256": "c2d5962ca91ed27e177a48ef0645983ce19aed5f9250d52a07c251e411d593e6",
       "origin": "ai"
@@ -19,7 +19,7 @@
       "origin": "ai"
     },
     "dataList[id=857101].levelList[level=1].coinlist[#1].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] nakłada 10 Podpalenia na siebie",
+      "pl": "[OnSucceedAttack] nakłada 10 Oparzenia na siebie",
       "kr_sha256": "ebcd99ea45b19b037c0cb2c0902ef69d0063178e52e03454cbbab87851fe379e",
       "en_sha256": "c2d5962ca91ed27e177a48ef0645983ce19aed5f9250d52a07c251e411d593e6",
       "origin": "ai"

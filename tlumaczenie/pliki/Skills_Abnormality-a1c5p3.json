@@ -30,7 +30,7 @@
       "origin": "ai"
     },
     "dataList[id=810002].levelList[level=1].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] jeżeli cel ma [Combustion], nakłada 4 Podpalenia",
+      "pl": "[OnSucceedAttack] jeżeli cel ma [Combustion], nakłada 4 Oparzenia",
       "kr_sha256": "a17c802cc62cb8a457186de481fee3e2522fafe43c1968297a5c57988080460e",
       "en_sha256": "6847152680b7ab552137a2e24683bbdbba88cae9ac81eae773573bdd4d991335",
       "origin": "ai"
@@ -42,7 +42,7 @@
       "origin": "ai"
     },
     "dataList[id=810002].levelList[level=1].coinlist[#1].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] jeżeli cel ma [Combustion], nakłada 4 Podpalenia",
+      "pl": "[OnSucceedAttack] jeżeli cel ma [Combustion], nakłada 4 Oparzenia",
       "kr_sha256": "a17c802cc62cb8a457186de481fee3e2522fafe43c1968297a5c57988080460e",
       "en_sha256": "6847152680b7ab552137a2e24683bbdbba88cae9ac81eae773573bdd4d991335",
       "origin": "ai"
@@ -65,7 +65,7 @@
       "origin": "ai"
     },
     "dataList[id=810003].levelList[level=1].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] nakłada 5 Podpalenia i 2 Licznika Podpalenia",
+      "pl": "[OnSucceedAttack] nakłada 5 Oparzenia i 2 Licznika Oparzenia",
       "kr_sha256": "542a1435a5ad131fc6d396345644fc28b5b38c8e41bac5aa2c741f734cb845b0",
       "en_sha256": "9c94e35e4e4043b10eedb8418c22f15aa39e5e38ac497f0e34bec3c2dc293202",
       "origin": "ai"
@@ -77,13 +77,13 @@
       "origin": "ai"
     },
     "dataList[id=810003].levelList[level=1].coinlist[#1].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] nakłada 5 Podpalenia i 2 Licznika Podpalenia",
+      "pl": "[OnSucceedAttack] nakłada 5 Oparzenia i 2 Licznika Oparzenia",
       "kr_sha256": "542a1435a5ad131fc6d396345644fc28b5b38c8e41bac5aa2c741f734cb845b0",
       "en_sha256": "9c94e35e4e4043b10eedb8418c22f15aa39e5e38ac497f0e34bec3c2dc293202",
       "origin": "ai"
     },
     "dataList[id=810003].levelList[level=1].desc": {
-      "pl": "gaśnie wszystkie Candle w następnej turze.\nprzy trafieniu celu z [AaCePcBa] odbiera mu dodatkowo 5% Maks. HP.\n[DefeatDuel] nakłada 10 Podpalenia. Nakłada na cel w następnej turze Oznaczenie.\n[EndBattle] przywraca wszystkie Candle do Maks. HP",
+      "pl": "gaśnie wszystkie Candle w następnej turze.\nprzy trafieniu celu z [AaCePcBa] odbiera mu dodatkowo 5% Maks. HP.\n[DefeatDuel] nakłada 10 Oparzenia. Nakłada na cel w następnej turze Oznaczenie.\n[EndBattle] przywraca wszystkie Candle do Maks. HP",
       "kr_sha256": "9b946290df8766abcceee5b0b5dbc4d54696c5fb708b7ef3b1ebd860889599fa",
       "en_sha256": "6d85cd7e4c32461d72614b67fc94e0f2678a3317d779158e66d6c9dc7c4b40b7",
       "origin": "ai"
@@ -100,7 +100,7 @@
       "origin": "ai"
     },
     "dataList[id=810004].levelList[level=1].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] nakłada 10 Podpalenia na siebie",
+      "pl": "[OnSucceedAttack] nakłada 10 Oparzenia na siebie",
       "kr_sha256": "ebcd99ea45b19b037c0cb2c0902ef69d0063178e52e03454cbbab87851fe379e",
       "en_sha256": "c2d5962ca91ed27e177a48ef0645983ce19aed5f9250d52a07c251e411d593e6",
       "origin": "ai"
@@ -112,7 +112,7 @@
       "origin": "ai"
     },
     "dataList[id=810004].levelList[level=1].coinlist[#1].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] nakłada 10 Podpalenia na siebie",
+      "pl": "[OnSucceedAttack] nakłada 10 Oparzenia na siebie",
       "kr_sha256": "ebcd99ea45b19b037c0cb2c0902ef69d0063178e52e03454cbbab87851fe379e",
       "en_sha256": "c2d5962ca91ed27e177a48ef0645983ce19aed5f9250d52a07c251e411d593e6",
       "origin": "ai"
@@ -146,7 +146,7 @@
       "en_sha256": "bfb61265c110de6c302051973d69ae0fae997970e6f71031e82361e67078871b"
     },
     "dataList[id=810006].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] jeżeli cel ma [Combustion], nakłada 3 Podpalenia.",
+      "pl": "[OnSucceedAttack] jeżeli cel ma [Combustion], nakłada 3 Oparzenia.",
       "kr_sha256": "8c2738438a79c2c14af4141f2a05992134a9a374d23c051c5a0e57f202f2a24b",
       "en_sha256": "af0559ba3ccdcbdea546afb0d032a64ec6264eff017f20698067eec18094adbf",
       "origin": "ai"
@@ -1060,7 +1060,7 @@
       "origin": "ai"
     },
     "dataList[id=810505].levelList[level=1].coinlist[#2].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada celowi Podpalenie równe Krwawieniu celu",
+      "pl": "[OnSucceedAttack] nakłada celowi Oparzenie równe Krwawieniu celu",
       "kr_sha256": "fa21dc97144e99fcb7808ba976d7ac3e9cad7a0c0666f60df7be051f99e81cd3",
       "en_sha256": "5016a8774044cf14e0246cf36242f4504dcdef385f43096f34ecf4bb9cfa60ea",
       "origin": "ai"
@@ -1105,7 +1105,7 @@
       "en_sha256": "c31ed09651d330dbc09d4436792ed82f06ed9063e2ee9853191b17e3721a1a77"
     },
     "dataList[id=810508].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada 1 Licznika Podpalenia",
+      "pl": "[OnSucceedAttack] nakłada 1 Licznika Oparzenia",
       "kr_sha256": "0f80efad22468b62f6115bf3e3a572209d20b58496c6a26f606d739fe75154c9",
       "en_sha256": "ef03092ef696ba5c7eb40373c3052d0b256003bbc65e33ae33909e57f06ab0c2",
       "origin": "ai"
@@ -1117,7 +1117,7 @@
       "origin": "ai"
     },
     "dataList[id=810508].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada 1 Licznika Podpalenia",
+      "pl": "[OnSucceedAttack] nakłada 1 Licznika Oparzenia",
       "kr_sha256": "0f80efad22468b62f6115bf3e3a572209d20b58496c6a26f606d739fe75154c9",
       "en_sha256": "ef03092ef696ba5c7eb40373c3052d0b256003bbc65e33ae33909e57f06ab0c2",
       "origin": "ai"
@@ -1129,7 +1129,7 @@
       "origin": "ai"
     },
     "dataList[id=810508].levelList[level=1].coinlist[#2].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada 1 Licznika Podpalenia",
+      "pl": "[OnSucceedAttack] nakłada 1 Licznika Oparzenia",
       "kr_sha256": "0f80efad22468b62f6115bf3e3a572209d20b58496c6a26f606d739fe75154c9",
       "en_sha256": "ef03092ef696ba5c7eb40373c3052d0b256003bbc65e33ae33909e57f06ab0c2",
       "origin": "ai"
@@ -1505,7 +1505,7 @@
       "en_sha256": "32a02e441a2757122aff919a853f84e07c9759c71b815a0e728e9839f7d4e625"
     },
     "dataList[id=810701].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada 6 Podpalenia i 2 Licznika Podpalenia",
+      "pl": "[OnSucceedAttack] nakłada 6 Oparzenia i 2 Licznika Oparzenia",
       "kr_sha256": "0a3a8dc26a11625493d319b0eba02c9906bd4efd335f2432d4e7fc6f448988eb",
       "en_sha256": "5c9ae7831b34d9fed8ebea5001f74813b6588f795366a87a00ee9a73463a9386",
       "origin": "ai"
@@ -1522,7 +1522,7 @@
       "en_sha256": "f608a786f1c22fa49d8e70b6cbd6186efaebce46d6ec4648d139ff4600d019b2"
     },
     "dataList[id=810702].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada 1 Podpalenia i 1 Licznika Podpalenia",
+      "pl": "[OnSucceedAttack] nakłada 1 Oparzenia i 1 Licznika Oparzenia",
       "kr_sha256": "ecc467042b1086c646ae6ed505791904a08a7bc21cd50f7183451f20c04145b0",
       "en_sha256": "d3c5b9cceb7ba7d28d3ced5aed8254e36bc64f03e51ce4832d0dd1951c8ba690",
       "origin": "ai"

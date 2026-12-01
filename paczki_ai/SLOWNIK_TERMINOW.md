@@ -7,7 +7,30 @@ Ten plik obowiązuje wszystkie agenty Arena wykonujące tymczasowy przekład int
 
 > **Zasady Właściciela dla nazw (E-098, wiążące):** (a) tłumaczymy **z koreańskiego**, nie z angielskiego — EN służy tylko do kontroli; (b) jeżeli słowo KR jest **zapisem fonetycznym** słowa angielskiego lub z innego języka (시테러, 시본, 하모니, 헬스 치킨, 쿠모기리), zostaje ta obca forma (Sea Terror, Seaborn, Harmony, Hell’s Chicken, Kumogiri); zwykłe zapożyczenia pospolite tłumaczy się jak u Tłumacza (던전 → loch, 유닛 → jednostka, 기타 → gitara, 세트 → zestaw); (c) jeżeli słowo KR jest użyte **znaczeniowo**, tłumaczymy je na polski (명흔 → Piętno Morza Otchłani, 겁화 → Ogień Kalpy, 발도 자세 → Postawa Dobycia). Formę zawsze ustalać z kolumny KR, nie z EN. Korekta: `K11` (`paczki_ai/K11_zasady_kr_nazwy.tsv`).
 
+> **Aktualizacja 30.11.2026 (E-107, zwrotka Tłumacza `LC_PL5`):** decyzja Właściciela „Tłumacz decyduje — zmień wszystko na terminy Tłumacza” (interpunkcja AI bez zmian). Zwrotki `K15` (nazwy: ten sam KR co wpis Tłumacza → jego przekład; dawne nazwy AI w tekstach → nazwy Tłumacza z odmianą; `tools/spojnosc_tlumacza.py`) i `K16` (terminy statusów, E.G.O Gift, X Corp., opisy wyborów według wzoru Tłumacza; `tools/terminy_tlumacza.py`). Wiersze tabeli poniżej i §1–§3 uwzględniają `LC_PL5`; przy rozbieżności z dziennikiem paczek obowiązuje ta tabela.
+
 ### Formy wycofane → forma Tłumacza
+
+| Dawna forma AI | Forma Tłumacza (`LC_PL5`, E-107) | Źródło |
+|---|---|---|
+| Podpalenie (화상) | **Oparzenie** | LC_PL5: „E.G.O Gift (Oparzenie)”, „Załamane Oparzenie i Rozerwanie” (K16) |
+| Wstrząs (진동) | **Drżenie** (r. nijaki: Szczególne Drżenie, Licznik Drżenia) | LC_PL5: „E.G.O Gift (Drżenie)”, „Nałożenie załamanego Drżenia” (K16) |
+| Rozdarcie (파열) | **Rozerwanie** | LC_PL5 (K16) |
+| Ładowanie (충전, status) | **Ładunek** (r. męski: Szczególny Ładunek, Licznik Ładunku); „ładowanie” zostaje w nazwach Umiejętności | LC_PL5: „Załamany Ładunek”, „E.G.O Gift (Ładunek)” (K16) |
+| Kłucie (관통) | **Przebicie** (Umiejętności Przebicia, obrażenia Przebicia) | LC_PL5: „E.G.O Gift (Przebicie)” (K16) |
+| Obuch (타격) | **Uderzenie** (Umiejętności Uderzenia); przymiotnik **obuchowy** małą literą | LC_PL5: „E.G.O Gift (Uderzenie)”, „Klątwa obuchowa” (K16) |
+| Dar E.G.O, podarunek E.G.O | **E.G.O Gift** — nieodmienne, r. męski („2 różne E.G.O Gift”, „E.G.O Gift (uniwersalny)”, „E.G.O Gift (Krwawienie)”) | LC_PL5 (K16) |
+| Korp. X, Korporacja X | **X Corp.** (nieodmienne: „strażnicy K Corp.”) | LC_PL5 (K16) |
+| Test z Przewagą X i Y. Sukces daje podarunek E.G.O Z | **Test z ułatwieniem (X · Y). Sukces: otrzymujesz E.G.O Gift (Z)**; „Po wyborze otrzymujesz E.G.O Gift (Z)”; „Po wygranej walce otrzymujesz …” | LC_PL5, opisy wyborów (K16) |
+| Duma / Smutek / Pożądanie / Ochłota (grzechy) | **Pycha** / **Przygnębienie** / **Żądza** / **Obżarstwo** | LC_PL5, §3 (K16) |
+| Sea Terror (시테러) | **Morski Postrach** (D. Morskiego Postrachu; l.mn. Morskie Postrachy) — zastępuje zasadę (b) z K11 | LC_PL5 ScenarioModelCodes (K15) |
+| Piastun z Kciuka…, Uczeń z Kciuka… (아비, 제자) | **Ojciec Kciuka / Wskaziciela / Środkowego Palca / Serdecznego Palca / Małego Palca**, **Uczeń Kciuka / Środkowego Palca / Małego Palca**, **Uczennica Wskaziciela / Serdecznego Palca**; tytuły Tożsamości jak u Tłumacza: **Dom Pająków: Piastun z …** / **Uczeń z …** | LC_PL5 Enemies, Personalities (K15) |
+| Sous-chef (수셰프) | **Zastępca szefa kuchni** | LC_PL5 Enemies (K15) |
+| Różowe Buciki (분홍신) | **Czerwone Trzewiki** | LC_PL5 (K15) |
+| Grand Magasin Sisyphe; Biuro Świtu; Biuro Klina; Szkoła Korporyzmu | **Dom Towarowy Sisyphe**; **Biuro Jutrzenka**; **Biuro Klin**; **Korporyzm** | LC_PL5 (K15) |
+| inne nazwy jednostek, Umiejętności, Anomalii i efektów | forma Tłumacza z `LC_PL5` (pełna lista: `paczki_ai/K15_spojnosc_z_tlumaczem.tsv`, część B) | K15 |
+
+#### Wcześniejsze formy wycofane (E-090…E-104)
 
 | Dawna forma AI | Forma Tłumacza | Źródło |
 |---|---|---|
@@ -31,7 +54,7 @@ Ten plik obowiązuje wszystkie agenty Arena wykonujące tymczasowy przekład int
 | Ishmaela, Charonowi, Hong Lua… | **Ishmael**, **Charon**, **Hong Lu** — nieodmienne | terminologia.md |
 | Piekielny Kurczak | **Hell’s Chicken** (bez tłumaczenia, WIĄŻĄCE) | glossary 헬스 치킨 |
 | Mżawka (여우비) | **Ślepy Deszcz** | glossary 여우비 (K08, K10) |
-| Morski Koszmar, Morski Terror, Postrach Mórz | **Sea Terror** (l.mn. **Sea Terrory**, D. l.mn. **Sea Terrorów**; D. l.poj. nieodmienne: „Próbka Sea Terror”, „Asymilacja Sea Terror”) | zasada (b): 시테러 fonetyczne (K11, E-098) |
+| Morski Koszmar, Morski Terror, Postrach Mórz, Sea Terror | **Morski Postrach** (E-107, LC_PL5; dawniej Sea Terror — K11, zasada b) | LC_PL5 (K15) |
 | Zrodzony z Morza | **Seaborn** (l.mn. **Seaborni**) | zasada (b): 시본 (K11) |
 | Harmonia (하모니), Harmoniki (하모닉스), Gitara Harmonia | **Harmony**, **Harmonics**, **Gitara Harmony** | zasada (b) (K11) |
 | Afiniczność (속성) | **Atrybut** („Umiejętność ataku o Atrybucie X”, „Wszystkie Atrybuty”, „Odporność na wszystkie Atrybuty”, 참격 속성 → „Atrybut Cięcia”) | decyzja Właściciela (K11, E-098); „Grzech X” dla grzechów zostaje |
@@ -50,7 +73,7 @@ Ten plik obowiązuje wszystkie agenty Arena wykonujące tymczasowy przekład int
 | Gang/Szajka Tieqiu, 콩콩이파 | **Ekipa Tieqiu**, **Gang Tingtang** | glossary R1 |
 | Naznaczające Zło, Rozdzierające Serca, Koniec Snu, Nierozerwalne, Pod Spojrzeniem | **Uznana za zło**, **Rozdarty**, **Przebudzona**, **Nierozerwana**, **Obserwowany**; także **Niezmienny**, **Skazany na patrzenie** | terminologia.md (tytuły Canto IV–X) |
 | Oddam Ciało, by Złamać Ich Kości; Czas Zabijania Czasu; Okresowe Badania LCB; Nocne Sprzątanie; Wiosenny Szlif; Pielgrzymka Współczucia; Splatanie Pasm; Pamięć Doświadczenia | **Poświęcić ciało, by zmiażdżyć kości**; **Czas zabijania czasu**; **Okresowe badania LCB**; **Nocne zamiatanie**; **Wiosenne szlify**; **Pielgrzymka dobrej woli**; **Splatanie nici**; **Pamięć doświadczeń** | glossary (tytuły Intervallo) |
-| Dom Pajęczyn; Ojciec (Zastępczy) / Uczeń Kciuka, Wskazującego, Środkowego, Serdecznego, Małego Palca, The Index… | **Dom Pająków**; **Piastun** / **Uczeń** **z Kciuka**, **ze Wskaziciela**, **ze Środkowego Palca**, **z Serdecznego Palca**, **z Małego Palca** (Piastuna, Piastunowi…) | glossary 거미집, 아비, 제자 (E-093 `K06`) |
+| Dom Pajęczyn; Ojciec (Zastępczy) / Uczeń Kciuka, Wskazującego, Środkowego, Serdecznego, Małego Palca, The Index… | **Dom Pająków**; od E-107 (LC_PL5): **Ojciec Kciuka…**, **Uczeń / Uczennica Kciuka…** (bez „z”); „Piastun z …” tylko w tytułach Tożsamości Tłumacza | glossary 거미집, 아비, 제자 (E-093 `K06`, E-107 `K15`) |
 | Walka Projekcyjna][anjyckejorP aklaW | **Bój odbić][ćibdo jóB** (D. **Boju odbić**) | K03 사영전투 (E-093) |
 | Lasso / Kolczaste Lasso; Magiczna Amunicja / Magiczny Pocisk; Mroczny Pocisk; Czerwone Oko, Pokuta (적안・참회) | **Pętla** / **Kolczasta Pętla**; **Zaczarowana Kula**; **Złowieszcza Kula**; **Czerwone Oczy**, **Skrucha** | glossary 올가미, 마탄, 흉탄, 적안 (E-093) |
 | Telepole, Torakalgia, Lisi Deszcz, Skrucha (후회), Rozpruwacz Wymiarów, Uroczysty Lament, Gwiazda Żarzącego Kwiatu, Nieoślepiająca Chwała - Żar, 4. Płomyk Zapałki, Łzy Splamionej Krwi, Dni Przeszłe, Tatuaż Zemsty, Ta, Która Ściska, Pogarda, Trwoga | **Słup Telegraficzny**, **Ból w Piersi**, **Ślepy Deszcz**, **Żal**, **Rozdzieracz Wymiarów**, **Uroczysta Żałoba**, **Gwiazda Płomiennego Kwiatu**, **Nieolśniewająca Chwała - Blask**, **Płomień Czwartej Zapałki**, **Łzy Skażonej Krwi** (오혈 = **Skażona Krew**), **Minione Dni**, **Tatuaż urazy**, **Dzierżąca**, **Pogarda, Bojaźń** | glossary R1 (E.G.O, E-093) |
@@ -136,8 +159,8 @@ Ten plik obowiązuje wszystkie agenty Arena wykonujące tymczasowy przekład int
 
 ### Typy ataku i odporności (`ResistText.json`)
 - `Slash` (참격) → **Cięcie** (obrażenia **cięte**)
-- `Pierce` (관통) → **Kłucie** (obrażenia **kłute**)
-- `Blunt` (타격) → **Obuch** (obrażenia **obuchowe**)
+- `Pierce` (관통) → **Przebicie** (E-107, LC_PL5; dawniej Kłucie)
+- `Blunt` (타격) → **Uderzenie** (E-107, LC_PL5; dawniej Obuch; przymiotnik **obuchowy**)
 - Odporności: `Fatal` → **Zabójcza**, `Weak` → **Słaba**, `Normal` → **Zwykła**, `Endured` → **Odporna**, `Ineff.` → **Nieskut.**
 
 ### Mechanika walki i rozwoju
@@ -150,17 +173,17 @@ Ten plik obowiązuje wszystkie agenty Arena wykonujące tymczasowy przekład int
 - `Resonance` / `Absolute Resonance` → **Rezonans** / **Rezonans Absolutny**
 - `Uptie` (동기화) → **Synchronizacja** (`Uptie Tier` → **Poziom Synchronizacji**)
 - `Threadspin` (환상해체 / 끈 엮기) → **Interpretacja Anomalii** (`E.G.O 해석` → **Interpretacja E.G.O**)
-- `E.G.O Gift` → **Dar E.G.O**, `E.G.O Corrosion` → **Korozja E.G.O**, `Awakening` → **Przebudzenie**
+- `E.G.O Gift` → **E.G.O Gift** (E-107, LC_PL5; nieodmienne, dawniej Dar E.G.O), `E.G.O Corrosion` → **Korozja E.G.O**, `Awakening` → **Przebudzenie**
 - `Lunacy` (광기) → **Szaleństwo** (`Paid Lunacy` → **Płatne Szaleństwo**, `Free Lunacy` → **Darmowe Szaleństwo**), `Egoshard` → **Odłamek E.G.O**
 
 ### 7 głównych archetypów statusów (`Potency` → **Siła**, `Count` → **Licznik**)
-- `Burn` (화상) → **Podpalenie**
+- `Burn` (화상) → **Oparzenie** (E-107, LC_PL5; dawniej Podpalenie)
 - `Bleed` (출혈) → **Krwawienie** (`Bleed Deluge` → **Potop Krwawienia**)
-- `Tremor` (진동) → **Wstrząs** (`Tremor Burst` → **Wyładowanie Wstrząsu**, `Amplitude Entanglement` → **Splątanie Amplitudy**)
-- `Rupture` (파열) → **Rozdarcie**
+- `Tremor` (진동) → **Drżenie** (E-107, LC_PL5; dawniej Wstrząs; `Tremor Burst` → **Wyładowanie Drżenia**, `Amplitude Entanglement` → **Splątanie Amplitudy**)
+- `Rupture` (파열) → **Rozerwanie** (E-107, LC_PL5; dawniej Rozdarcie)
 - `Sinking` (침잠) → **Zatonięcie** (`Sinking Deluge` → **Potop Zatonięcia**)
 - `Poise` (호흡) → **Oddech**
-- `Charge` (충전) → **Ładunek**
+- `Charge` (충전) → **Ładunek** (E-107: także w tekstach AI, dawniej Ładowanie)
 
 ### Podstawowe wzmocnienia, osłabienia i pojęcia frakcyjne (`P01–P02`)
 - `Haste` / `Bind` → **Pośpiech** / **Spętanie**

@@ -151,7 +151,7 @@
       "origin": "ai"
     },
     "dataList[id=PainfulScarRailway_LowMorale].desc": {
-      "pl": "- Niskie Morale\n- Na początek tury zyskuje Moc Podpalenia 5 i Moc Krwawienia 5",
+      "pl": "- Niskie Morale\n- Na początek tury zyskuje Moc Oparzenia 5 i Moc Krwawienia 5",
       "kr_sha256": "2ac62fff04467b20de977b60422ac9300da1e058332276dfbd3a484531b62784",
       "en_sha256": "43697b17ce2d3be36176be5c2d2345ab44d8e41d3adf9878fe81e069490e6e12",
       "origin": "ai"
@@ -163,7 +163,7 @@
       "origin": "ai"
     },
     "dataList[id=PainfulScarRailway_Panic].desc": {
-      "pl": "- Panika\n- Na początek tury zyskuje Moc Podpalenia 5, Licznik Podpalenia 3, Moc Krwawienia 5 i Licznik Krwawienia 3",
+      "pl": "- Panika\n- Na początek tury zyskuje Moc Oparzenia 5, Licznik Oparzenia 3, Moc Krwawienia 5 i Licznik Krwawienia 3",
       "kr_sha256": "b7a64304f6eea5e2c237f4ff47e6691aa697d4c080b32db0b7d6223bcf44a2cd",
       "en_sha256": "e3c083e2bdf1d3e023f5a763b2564fd155ffce88aa699c5a7a34da73f15c1875",
       "origin": "ai"
@@ -247,7 +247,7 @@
       "origin": "ai"
     },
     "dataList[id=StackPastActivate].desc": {
-      "pl": "- Pasyw 'Przeszłość' aktywny\n- Efekty zależne od wartości\n· 0~10: Umiejętności nadają Moc Podpalenia i Licznik Podpalenia +1\n· 11~20: Moc Starcia +1, Umiejętności nadają Moc Podpalenia +2 i Licznik Podpalenia +1\n· 21~30: Moc Końcowa +2, Umiejętności nadają Moc Podpalenia +3 i Licznik Podpalenia +2\n- Maks. 30",
+      "pl": "- Pasyw 'Przeszłość' aktywny\n- Efekty zależne od wartości\n· 0~10: Umiejętności nadają Moc Oparzenia i Licznik Oparzenia +1\n· 11~20: Moc Starcia +1, Umiejętności nadają Moc Oparzenia +2 i Licznik Oparzenia +1\n· 21~30: Moc Końcowa +2, Umiejętności nadają Moc Oparzenia +3 i Licznik Oparzenia +2\n- Maks. 30",
       "kr_sha256": "c5be2e1f2d8fc325623a72cdde326d4b01ebc2a0a6036d75fba98870a85ea806",
       "en_sha256": "7d5b975b4e594c4db9ff28edfdfe272a1513e8233ebd4b1d8e68a32dfe2aab8d",
       "origin": "ai"

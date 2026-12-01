@@ -312,13 +312,13 @@
       "en_sha256": "8b12f2e27abdb18419d47a3ec9f050f9b95731c821e143afbb158f800fe339c4"
     },
     "dataList[id=9009201].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada 3 Wstrząsu",
+      "pl": "[OnSucceedAttack] nakłada 3 Drżenia",
       "kr_sha256": "f48cd5745a914acfda84ab4ab6806b56323e5b4aaa220c01aa26a1c329540dfa",
       "en_sha256": "d0f33de244fb95e0ae4a13e4e68a6a0d3fc8b6af766c2e66a5f4559115a247f7",
       "origin": "ai"
     },
     "dataList[id=9009201].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada 3 Wstrząsu",
+      "pl": "[OnSucceedAttack] nakłada 3 Drżenia",
       "kr_sha256": "f48cd5745a914acfda84ab4ab6806b56323e5b4aaa220c01aa26a1c329540dfa",
       "en_sha256": "d0f33de244fb95e0ae4a13e4e68a6a0d3fc8b6af766c2e66a5f4559115a247f7",
       "origin": "ai"
@@ -329,7 +329,7 @@
       "en_sha256": "537642ded33bfb31713665a00dd87c73558e29a640d62021e84d719b8107dca8"
     },
     "dataList[id=9009202].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada 4 Licznika Wstrząsu",
+      "pl": "[OnSucceedAttack] nakłada 4 Licznika Drżenia",
       "kr_sha256": "2575b9c31a0ab1a55ca32abb3a2a967bc2239316b51d8fa284d3051871ba84ea",
       "en_sha256": "2ca0e11a6a12d0d15c06bc71669932e48681830e088bef84815e2cdf98881e37",
       "origin": "ai"
@@ -346,13 +346,13 @@
       "en_sha256": "44afd78ede8f445c4c80a8c1fd21fde22e0e574bf25ce019e432d75927bceff5"
     },
     "dataList[id=9009203].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] uruchamia Wyładowanie Wstrząsu",
+      "pl": "[OnSucceedAttack] uruchamia Wyładowanie Drżenia",
       "kr_sha256": "64cc48995e3107d11c01affb3271d248bdd3430bfb0ab32211c14e0c24f24d6a",
       "en_sha256": "f928f0ea310391d44d724554aeca288101e1d4cf8df9d6a09b51d3f45017c2f3",
       "origin": "ai"
     },
     "dataList[id=9009203].levelList[level=1].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] zmniejsza Licznik Wstrząsu o 2",
+      "pl": "[OnSucceedAttack] zmniejsza Licznik Drżenia o 2",
       "kr_sha256": "bbb6d76f2a6891aed83b753907e551af1cc67af8bfc28530d9be051974453d2c",
       "en_sha256": "e4981ca800660fe607e0ab8451ad99fcfe985ce6af45cb5746fe8e1382efc05b",
       "origin": "ai"
@@ -364,7 +364,7 @@
       "origin": "ai"
     },
     "dataList[id=9009203].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada 10 Rozdarcia i 4 Licznika Rozdarcia",
+      "pl": "[OnSucceedAttack] nakłada 10 Rozerwania i 4 Licznika Rozerwania",
       "kr_sha256": "56fc3cafa046cc5b9ac9b414dea1cc4c01ba8dcfa23006596ce979314cf3a5fb",
       "en_sha256": "e99d62b383c1715642a41cd7c2d670769ebd1808a132ec041091eca391d43932",
       "origin": "ai"
@@ -375,7 +375,7 @@
       "en_sha256": "60ccee69031c754129b82e2c8c73f5ababce00c82f33a189d367807417c2263e"
     },
     "dataList[id=9009204].levelList[level=1].desc": {
-      "pl": "[StartBattle] zyskuje 1 Ochrony za każde 2 Zbielałych sojuszników (nie licząc tej jednostki)\nprzy trafieniu, gdy ta jednostka ma Tarczę, nakłada 1 Wstrząsu na atakującego",
+      "pl": "[StartBattle] zyskuje 1 Ochrony za każde 2 Zbielałych sojuszników (nie licząc tej jednostki)\nprzy trafieniu, gdy ta jednostka ma Tarczę, nakłada 1 Drżenia na atakującego",
       "kr_sha256": "a99f011083feb9fb850254cf1297d1e9a734fb16047fe0b3e6366d971de948ef",
       "en_sha256": "37bab0741e42af689d436e779611d1d288ab63011494d2e6a68fc36278260334",
       "origin": "ai"

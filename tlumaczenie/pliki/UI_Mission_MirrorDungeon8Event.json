@@ -67,7 +67,7 @@
       "origin": "ai"
     },
     "dataList[id=mission_ui_condition_tags_201004011].content": {
-      "pl": "Ukończ Lochy Lustra, wydając {0} Kosztu na Dary E.G.O w jednej wizycie w Sklepie",
+      "pl": "Ukończ Lochy Lustra, wydając {0} Kosztu na E.G.O Gift w jednej wizycie w Sklepie",
       "kr_sha256": "5f5e345d8662115c3bc1a2c10726d1a20dd1401dabeb8d92cfe5457237e1cc59",
       "en_sha256": "16a3c858e499d7e73e2d00e02b638356b693e10fb07adea1661c09d4845b8d37",
       "origin": "ai"
@@ -85,7 +85,7 @@
       "origin": "ai"
     },
     "dataList[id=mission_ui_condition_tags_201004014].content": {
-      "pl": "Ukończ Lochy Lustra po łącznym {0} aktywacjach efektu Żetonu Rabatowego Darów E.G.O w jednym przebiegu",
+      "pl": "Ukończ Lochy Lustra po łącznym {0} aktywacjach efektu Żetonu Rabatowego E.G.O Gift w jednym przebiegu",
       "kr_sha256": "996cbac212a761d9637605ecdd9fa0a1f5329f9432ce041f3e67152d69f6784f",
       "en_sha256": "4510fac74453dec73c6c51b1d93b9e76b97dd4ae5ccd55aee8626db7ce045480",
       "origin": "ai"
@@ -121,13 +121,13 @@
       "origin": "ai"
     },
     "dataList[id=mission_ui_condition_tags_201005019].content": {
-      "pl": "Wykonaj {0} lub więcej różnych Konwersji Amplitudy Wstrząsu na jednym wrogu w jednej turze",
+      "pl": "Wykonaj {0} lub więcej różnych Konwersji Amplitudy Drżenia na jednym wrogu w jednej turze",
       "kr_sha256": "ae06a6c7fe399cc1f7767cd277e4ac34a49a5183f3d751266fc44381d096d338",
       "en_sha256": "a2e93c3ce4acf1c0517d8059f40d15396855aea6e10ef16396310439705be547",
       "origin": "ai"
     },
     "dataList[id=mission_ui_condition_tags_201005101].content": {
-      "pl": "Ukończ piętro {0} lub wyższy Lochów Lustra bez Darów E.G.O Fuzji",
+      "pl": "Ukończ piętro {0} lub wyższy Lochów Lustra bez E.G.O Gift Fuzji",
       "kr_sha256": "ecc7a2a8ca96cc83ea119fdfc1db2879bf7ca28aaa92a18428c8b42d36267cd0",
       "en_sha256": "99ce3171e4a61c46ba427d98d0d3912d9ddb5da243ba3758350a2ce8096145d6",
       "origin": "ai"

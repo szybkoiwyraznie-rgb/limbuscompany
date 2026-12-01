@@ -1250,7 +1250,7 @@
       "origin": "ai"
     },
     "dataList[id=1121101].levelList[level=4].desc": {
-      "pl": "<style=\"highlight\">Moc Monet +1 za każde 3 Podpalenia celu (maks. 2)</style>",
+      "pl": "<style=\"highlight\">Moc Monet +1 za każde 3 Oparzenia celu (maks. 2)</style>",
       "kr_sha256": "bbbb2a58af72b1a40d24e6f8926b44f985b4af1a53279acf69efad5c9aa5a114",
       "en_sha256": "2316af347d873270f87123446359d653fa6b4ebf51a9e519b19c2236f7a69b53",
       "origin": "ai"
@@ -3367,7 +3367,7 @@
       "origin": "ai"
     },
     "dataList[id=1121603].levelList[level=4].desc": {
-      "pl": "<style=\"highlight\">Zadaje +(suma Mocy [Combustion] własnej i celu)% obrażeń (maks. 30%)</style>\n[StartBattle] Nakłada 2 [Protection] na 2 losowych sojuszników poza tą jednostką\n(najpierw sojusznicy bez [Protection]; wśród nich sojusznicy Biura Jutrzenka[TabExplain]; 1 raz na turę)\n[BeforeUse] Przy 30 stosach [StigmaWorkshopHandStep1] stosuje „Brzask” zamiast tego (1 raz na turę)\n<style=\"highlight\">[WhenUse] Moc Monet +1 za każde 6 (suma [Combustion] i [Vibration] celu) (maks. 2)</style>\n[WhenUse] Przy 20+ stosach [StigmaWorkshopHandStep1] uruchamia poniższe efekty\n- Moc Końcowa +1\n- Wszystkie monety tej Umiejętności stają się [SuperCoin]ami\n<style=\"highlight\">- Przy trafieniu ostatnią monetą uruchamia [Combustion] celu. Zmniejsza Licznik Podpalenia celu o 1</style>\n[EndSkill] Nakłada 1 [DawnLight] w następnej turze na wszystkich Sojuszników\n- Przy 20+ stosach [StigmaWorkshopHandStep1] nakłada dodatkowo 1 [DawnLight]",
+      "pl": "<style=\"highlight\">Zadaje +(suma Mocy [Combustion] własnej i celu)% obrażeń (maks. 30%)</style>\n[StartBattle] Nakłada 2 [Protection] na 2 losowych sojuszników poza tą jednostką\n(najpierw sojusznicy bez [Protection]; wśród nich sojusznicy Biura Jutrzenka[TabExplain]; 1 raz na turę)\n[BeforeUse] Przy 30 stosach [StigmaWorkshopHandStep1] stosuje „Brzask” zamiast tego (1 raz na turę)\n<style=\"highlight\">[WhenUse] Moc Monet +1 za każde 6 (suma [Combustion] i [Vibration] celu) (maks. 2)</style>\n[WhenUse] Przy 20+ stosach [StigmaWorkshopHandStep1] uruchamia poniższe efekty\n- Moc Końcowa +1\n- Wszystkie monety tej Umiejętności stają się [SuperCoin]ami\n<style=\"highlight\">- Przy trafieniu ostatnią monetą uruchamia [Combustion] celu. Zmniejsza Licznik Oparzenia celu o 1</style>\n[EndSkill] Nakłada 1 [DawnLight] w następnej turze na wszystkich Sojuszników\n- Przy 20+ stosach [StigmaWorkshopHandStep1] nakłada dodatkowo 1 [DawnLight]",
       "kr_sha256": "9eaa494a0b3a9b8e4d091dfdf4dfa7ddc23efeddec4a2b97c703fcda6c0800ee",
       "en_sha256": "c8bacf3f77a94b0a5372415eb4e5e3fe3a00b0c993e4399f4b4a8888fada7b05",
       "origin": "ai"

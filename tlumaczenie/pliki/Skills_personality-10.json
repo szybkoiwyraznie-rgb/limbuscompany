@@ -1,13 +1,13 @@
 {
   "entries": {
     "dataList[id=1100701].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Zwiększa własny Licznik Wstrząsu o 1",
+      "pl": "[OnSucceedAttack] Zwiększa własny Licznik Drżenia o 1",
       "kr_sha256": "6db4a9fa9f3d4766579e928ed89b11c4bccb625ec95478f70b0b65cb965630c9",
       "en_sha256": "48117c5f8da2ee770a05e58435a290ebf0b08d94e7388d98358883281e6a91cb",
       "origin": "ai"
     },
     "dataList[id=1100701].levelList[level=1].coinlist[#3].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Zwiększa własny Licznik Wstrząsu o 1",
+      "pl": "[OnSucceedAttack] Zwiększa własny Licznik Drżenia o 1",
       "kr_sha256": "6db4a9fa9f3d4766579e928ed89b11c4bccb625ec95478f70b0b65cb965630c9",
       "en_sha256": "48117c5f8da2ee770a05e58435a290ebf0b08d94e7388d98358883281e6a91cb",
       "origin": "ai"
@@ -18,31 +18,31 @@
       "en_sha256": "6d8defb6eb10771dcc8e40b293bd1b897b712bacea5766799075a5e8f8f29fbc"
     },
     "dataList[id=1100701].levelList[level=2].coinlist[#1].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Zwiększa własny Licznik Wstrząsu o 2",
+      "pl": "[OnSucceedAttack] Zwiększa własny Licznik Drżenia o 2",
       "kr_sha256": "ebe3387b195ec83d305140dcad79d911d7780f7eb79db3bb4eada942e5d1eeaf",
       "en_sha256": "cc0369421b53cee5211d591252935cea254b6e6220d000fe72490d2a27660fd1",
       "origin": "ai"
     },
     "dataList[id=1100701].levelList[level=2].coinlist[#1].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttackHead] Nakłada +1 Licznika Wstrząsu",
+      "pl": "[OnSucceedAttackHead] Nakłada +1 Licznika Drżenia",
       "kr_sha256": "1c1f7c9ef3d5cd5ad63355ba5d8cc16d7d068c40dedfe2ec562bab2b4c52a4e3",
       "en_sha256": "5c26dcd258f815e246bcc54bc642e2bd253b228f89988163ef361b7265034b1f",
       "origin": "ai"
     },
     "dataList[id=1100701].levelList[level=2].coinlist[#3].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Zwiększa własny Licznik Wstrząsu o 2",
+      "pl": "[OnSucceedAttack] Zwiększa własny Licznik Drżenia o 2",
       "kr_sha256": "ebe3387b195ec83d305140dcad79d911d7780f7eb79db3bb4eada942e5d1eeaf",
       "en_sha256": "cc0369421b53cee5211d591252935cea254b6e6220d000fe72490d2a27660fd1",
       "origin": "ai"
     },
     "dataList[id=1100701].levelList[level=2].coinlist[#3].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttackHead] Nakłada +1 Licznika Wstrząsu",
+      "pl": "[OnSucceedAttackHead] Nakłada +1 Licznika Drżenia",
       "kr_sha256": "1c1f7c9ef3d5cd5ad63355ba5d8cc16d7d068c40dedfe2ec562bab2b4c52a4e3",
       "en_sha256": "5c26dcd258f815e246bcc54bc642e2bd253b228f89988163ef361b7265034b1f",
       "origin": "ai"
     },
     "dataList[id=1100701].levelList[level=2].desc": {
-      "pl": "Przy 10+ Licznika Wstrząsu Moc Monet +1",
+      "pl": "Przy 10+ Licznika Drżenia Moc Monet +1",
       "kr_sha256": "9322eac3315385a5db6f83cd3f3fef5794198f7d50075e44df2174ac15eb6b5a",
       "en_sha256": "ea84678044cd42084b63b3d00f92b6b11693928f75ed37a8c781724e9ba715e6",
       "origin": "ai"
@@ -53,7 +53,7 @@
       "en_sha256": "6d8defb6eb10771dcc8e40b293bd1b897b712bacea5766799075a5e8f8f29fbc"
     },
     "dataList[id=1100701].levelList[level=4].coinlist[#1].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Zwiększa własny Licznik Wstrząsu o 2",
+      "pl": "[OnSucceedAttack] Zwiększa własny Licznik Drżenia o 2",
       "kr_sha256": "ebe3387b195ec83d305140dcad79d911d7780f7eb79db3bb4eada942e5d1eeaf",
       "en_sha256": "cc0369421b53cee5211d591252935cea254b6e6220d000fe72490d2a27660fd1",
       "origin": "ai"
@@ -65,7 +65,7 @@
       "origin": "ai"
     },
     "dataList[id=1100701].levelList[level=4].coinlist[#3].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Zwiększa własny Licznik Wstrząsu o 2",
+      "pl": "[OnSucceedAttack] Zwiększa własny Licznik Drżenia o 2",
       "kr_sha256": "ebe3387b195ec83d305140dcad79d911d7780f7eb79db3bb4eada942e5d1eeaf",
       "en_sha256": "cc0369421b53cee5211d591252935cea254b6e6220d000fe72490d2a27660fd1",
       "origin": "ai"
@@ -77,7 +77,7 @@
       "origin": "ai"
     },
     "dataList[id=1100701].levelList[level=4].desc": {
-      "pl": "Przy 10+ Licznika Wstrząsu Moc Monet +1",
+      "pl": "Przy 10+ Licznika Drżenia Moc Monet +1",
       "kr_sha256": "9322eac3315385a5db6f83cd3f3fef5794198f7d50075e44df2174ac15eb6b5a",
       "en_sha256": "ea84678044cd42084b63b3d00f92b6b11693928f75ed37a8c781724e9ba715e6",
       "origin": "ai"
@@ -94,7 +94,7 @@
       "origin": "ai"
     },
     "dataList[id=1100702].levelList[level=1].desc": {
-      "pl": "[WhenUse] Zwiększa własny Licznik Wstrząsu o 2",
+      "pl": "[WhenUse] Zwiększa własny Licznik Drżenia o 2",
       "kr_sha256": "bc014bce3246a2d11a10ad9b215886cd4e87cf89dd9c1afd7701b7726770223d",
       "en_sha256": "0fc9ec01663c48fe65a8cfabb922af3e3cc234e9bfb6b847b6f4718d48aa53b5",
       "origin": "ai"
@@ -105,13 +105,13 @@
       "en_sha256": "ea6c2045be8e3e883e4df05fdd046e249df67effbe9d3230e69decbccf196b51"
     },
     "dataList[id=1100702].levelList[level=2].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Nakłada 4 Wstrząsu",
+      "pl": "[OnSucceedAttack] Nakłada 4 Drżenia",
       "kr_sha256": "ed7f2cde815d2d5cb69d23b9778d5d57dea5dee23ae7548f1dc411cf4c894ff7",
       "en_sha256": "9e4fb115e759bd1f84baf6fc1eb9ec754782a6622ccb4db9f8cc9f947bf34144",
       "origin": "ai"
     },
     "dataList[id=1100702].levelList[level=2].desc": {
-      "pl": "[WhenUse] Zwiększa własny Licznik Wstrząsu o 4",
+      "pl": "[WhenUse] Zwiększa własny Licznik Drżenia o 4",
       "kr_sha256": "012a50c19eea7e33505037a00965ea926416a5c81cbf2117133a13ae39105925",
       "en_sha256": "637fcae22a0fa3480380891be5465bac04e4d4a027b3ef5210c38e66ca530876",
       "origin": "ai"
@@ -122,13 +122,13 @@
       "en_sha256": "ea6c2045be8e3e883e4df05fdd046e249df67effbe9d3230e69decbccf196b51"
     },
     "dataList[id=1100702].levelList[level=4].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Nakłada 6 Wstrząsu",
+      "pl": "[OnSucceedAttack] Nakłada 6 Drżenia",
       "kr_sha256": "a24de5d9e33a664c599f547be8501bac15e7d6378367ffa4294ba9d9342f5075",
       "en_sha256": "7fc9fa91bcf0332d930063d6f5fdff35bf806093dffcad6de30bfcbc1757eecf",
       "origin": "ai"
     },
     "dataList[id=1100702].levelList[level=4].desc": {
-      "pl": "[WhenUse] Zwiększa własny Licznik Wstrząsu o 6",
+      "pl": "[WhenUse] Zwiększa własny Licznik Drżenia o 6",
       "kr_sha256": "81527b6b494455f703d83c85ac911947bb2ac4fb938c682af5f23c552f46a0fc",
       "en_sha256": "917b31bc35db57cb944a17dcfe905b11a20e22ec29c776f1642c32baeb66edfa",
       "origin": "ai"
@@ -139,7 +139,7 @@
       "en_sha256": "ea6c2045be8e3e883e4df05fdd046e249df67effbe9d3230e69decbccf196b51"
     },
     "dataList[id=1100703].levelList[level=3].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Przy 10+ Licznika Wstrząsu zużywa cały Licznik Wstrząsu, aby nakładać na cel tyle samo Licznika Wstrząsu\n[OnSucceedAttack] Przy mniej niż 10 Licznika Wstrząsu zyskuje 6 Wstrząsu i wywołuje na sobie [VibrationExplosion]\nZadaje celowi obrażenia Uderzenia równe obrażeniom [VibrationExplosion]",
+      "pl": "[OnSucceedAttack] Przy 10+ Licznika Drżenia zużywa cały Licznik Drżenia, aby nakładać na cel tyle samo Licznika Drżenia\n[OnSucceedAttack] Przy mniej niż 10 Licznika Drżenia zyskuje 6 Drżenia i wywołuje na sobie [VibrationExplosion]\nZadaje celowi obrażenia Uderzenia równe obrażeniom [VibrationExplosion]",
       "kr_sha256": "f70cd4962840a4aa14a9dd516c3cfa77b67c3323421b711b6c1f8ab5bd9637ee",
       "en_sha256": "3730390606e96e59f152610c7ba743969eb6a4242adbfa249b0dc9aa30c841cb",
       "origin": "ai"
@@ -150,13 +150,13 @@
       "en_sha256": "b12075ac7a57a26acbeac376487c2930835903824b71f8e0383bb7e147feacce"
     },
     "dataList[id=1100703].levelList[level=4].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Przy 10+ Licznika Wstrząsu zużywa cały Licznik Wstrząsu, aby nakładać na cel tyle samo Licznika Wstrząsu\n[OnSucceedAttack] Przy mniej niż 10 Licznika Wstrząsu zyskuje 10 Wstrząsu i wywołuje na sobie [VibrationExplosion]\nZadaje celowi obrażenia Uderzenia równe obrażeniom [VibrationExplosion]",
+      "pl": "[OnSucceedAttack] Przy 10+ Licznika Drżenia zużywa cały Licznik Drżenia, aby nakładać na cel tyle samo Licznika Drżenia\n[OnSucceedAttack] Przy mniej niż 10 Licznika Drżenia zyskuje 10 Drżenia i wywołuje na sobie [VibrationExplosion]\nZadaje celowi obrażenia Uderzenia równe obrażeniom [VibrationExplosion]",
       "kr_sha256": "ebca720039982704ab770f7770d3e7c641729a5cfb0cd6fef7b975fe16ea1f76",
       "en_sha256": "efd65930744898b0e084a897bc2e362a99529123f5fb8c875be56b1c775e4646",
       "origin": "ai"
     },
     "dataList[id=1100703].levelList[level=4].desc": {
-      "pl": "Moc Monet +1 za każde 10 Licznika Wstrząsu (maks. 2)",
+      "pl": "Moc Monet +1 za każde 10 Licznika Drżenia (maks. 2)",
       "kr_sha256": "5579db17c0807d2d3852603d96fe2454786ff903a5bb0ff9ec0d7152c5761228",
       "en_sha256": "31df6a92ede8e43b818a74b759e87a895a3b1aa1d03c82e8a55f74761a175b64",
       "origin": "ai"
@@ -167,7 +167,7 @@
       "en_sha256": "b12075ac7a57a26acbeac376487c2930835903824b71f8e0383bb7e147feacce"
     },
     "dataList[id=1100704].levelList[level=1].desc": {
-      "pl": "[WhenUse] Zyskuje 1 Ochrony przed Rozdarciami (maks. 3 razy na turę)",
+      "pl": "[WhenUse] Zyskuje 1 Ochrony przed Rozerwaniami (maks. 3 razy na turę)",
       "kr_sha256": "c31554342279e4f076bee092ebb7802b4f5d4c8e0443dc3d6e25974ed14bfda6",
       "en_sha256": "b57de1d72a0a4147d0a3c360ce2c7e94a326120188d3035bb281d70faaceb8d6",
       "origin": "ai"
@@ -1484,7 +1484,7 @@
       "origin": "ai"
     },
     "dataList[id=1101301].levelList[level=4].desc": {
-      "pl": "[WhenUse] Moc Monet +1 za każde 6 (suma [Combustion] i [Vibration] celu) (maks. 2)\n<style=\"highlight\">[WhenUse] Jeżeli [Vibration] celu jest „Wstrząsem Specjalnym”, Moc Starcia +1</style>",
+      "pl": "[WhenUse] Moc Monet +1 za każde 6 (suma [Combustion] i [Vibration] celu) (maks. 2)\n<style=\"highlight\">[WhenUse] Jeżeli [Vibration] celu jest „Drżeniem Specjalnym”, Moc Starcia +1</style>",
       "kr_sha256": "521c85522bc6256cddb4a28866b5b672ff0b755377d229a4a5802129b1bd9b09",
       "en_sha256": "db82f84a28c959ab00500f77645d1c50c4eca220f648ce18d27d32398a4479f8",
       "origin": "ai"
@@ -1583,7 +1583,7 @@
       "origin": "ai"
     },
     "dataList[id=1101302].levelList[level=4].desc": {
-      "pl": "[WhenUse] Moc Monet +1 za każde 6 (suma [Combustion] i [Vibration] celu) (maks. 2)\n<style=\"highlight\">[WhenUse] Zadaje +10% obrażeń za każde 4 (suma [Combustion] i [Vibration] celu) (maks. 30%)\n[WhenUse] Jeżeli cel ma 10+ „Wstrząsu Specjalnego”, Moc Bazowa +2</style>",
+      "pl": "[WhenUse] Moc Monet +1 za każde 6 (suma [Combustion] i [Vibration] celu) (maks. 2)\n<style=\"highlight\">[WhenUse] Zadaje +10% obrażeń za każde 4 (suma [Combustion] i [Vibration] celu) (maks. 30%)\n[WhenUse] Jeżeli cel ma 10+ „Drżenia Specjalnego”, Moc Bazowa +2</style>",
       "kr_sha256": "3b2e2be3da868b4def425ba5ec313c8977556a6706564d96c16b13fc5259c4c9",
       "en_sha256": "bf58535b4839d981b36852b25857f4d4f2e6edf7b0fc569dd38935abe2786f96",
       "origin": "ai"

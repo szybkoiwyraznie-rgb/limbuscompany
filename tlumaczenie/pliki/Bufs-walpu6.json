@@ -13,7 +13,7 @@
       "origin": "ai"
     },
     "dataList[id=BestWelfareTeamMember].desc": {
-      "pl": "- Gdy Umiejętnościami nadaje Moc Podpalenia, Krwawienia, Rozdarcia, Zatonięcia lub Wstrząsu, wartość nadania +1 (również szczególne stany)\n- Ignoruje Panikę i Korozję, a w następnej turze Poczytalność spada do 0 (1 na walkę)\n- Jeśli ten efekt działa na Lobotomy E.G.O::Miecz Ostrzony Łzami Rodion, na początku każdej tury zyskuje 1 Wzrost Obrażeń Przebicia",
+      "pl": "- Gdy Umiejętnościami nadaje Moc Oparzenia, Krwawienia, Rozerwania, Zatonięcia lub Drżenia, wartość nadania +1 (również szczególne stany)\n- Ignoruje Panikę i Korozję, a w następnej turze Poczytalność spada do 0 (1 na walkę)\n- Jeśli ten efekt działa na Lobotomy E.G.O::Miecz Ostrzony Łzami Rodion, na początku każdej tury zyskuje 1 Wzrost Obrażeń Przebicia",
       "kr_sha256": "3eff3e520d788577db2f7bbed86932d95118e96ca85387533d96a28c9d95398b",
       "en_sha256": "ac9f4ba319c207f33a0646868e89e6cb5f545051fbaab40ece98e29caca99b95",
       "origin": "ai"
@@ -49,7 +49,7 @@
       "origin": "ai"
     },
     "dataList[id=CentralCommandTeamCaptain].desc": {
-      "pl": "- Sloty tej postaci: +1; liczba Umiejętności 1: -1; liczba Umiejętności 3: +1\n- Gdy Umiejętnościami nadaje Moc Podpalenia, Krwawienia, Rozdarcia, Zatonięcia lub Wstrząsu, wartość nadania +1 (również szczególne stany)\n- Gdy Umiejętnościami zyskuje Moc Oddechu lub Licznik Ładowania (również szczególne ładowanie), wartość +1\n- Ignoruje Panikę i Korozję, a w następnej turze Poczytalność spada do 0 (1 na walkę)\n- Podstawowe Umiejętności ataku o Wadze 2+ zadają +30% obrażeń\n- Przy zabiciu wroga: +2 zasobu E.G.O atrybutu zabijającej Umiejętności, +1 zasobu każdego pozostałego atrybutu",
+      "pl": "- Sloty tej postaci: +1; liczba Umiejętności 1: -1; liczba Umiejętności 3: +1\n- Gdy Umiejętnościami nadaje Moc Oparzenia, Krwawienia, Rozerwania, Zatonięcia lub Drżenia, wartość nadania +1 (również szczególne stany)\n- Gdy Umiejętnościami zyskuje Moc Oddechu lub Licznik Ładunku (również szczególne ładowanie), wartość +1\n- Ignoruje Panikę i Korozję, a w następnej turze Poczytalność spada do 0 (1 na walkę)\n- Podstawowe Umiejętności ataku o Wadze 2+ zadają +30% obrażeń\n- Przy zabiciu wroga: +2 zasobu E.G.O atrybutu zabijającej Umiejętności, +1 zasobu każdego pozostałego atrybutu",
       "kr_sha256": "345c9f8556d2fdb285e6522d8be039308e3b47e2a9bbd0fbe88f4cc6700f1bca",
       "en_sha256": "1f9d785261df974d1fd05f182a7b1a40bd4a7e18b378785e4308423b818508f2",
       "origin": "ai"
@@ -187,7 +187,7 @@
       "origin": "ai"
     },
     "dataList[id=MagicalGirlResponse].desc": {
-      "pl": "- Maks. stosów: 2\n- Przy uzyskaniu tego efektu zyskuje 1 Wzrost Mocy Ataku i 1 Wzrost Obrażeń\n- Podstawowe Umiejętności ataku, które zyskują lub zużywają Licznik Ładowania, zyskują Moc Końcową +1 i zadają +10% obrażeń\n- Na koniec tury maleje o 1",
+      "pl": "- Maks. stosów: 2\n- Przy uzyskaniu tego efektu zyskuje 1 Wzrost Mocy Ataku i 1 Wzrost Obrażeń\n- Podstawowe Umiejętności ataku, które zyskują lub zużywają Licznik Ładunku, zyskują Moc Końcową +1 i zadają +10% obrażeń\n- Na koniec tury maleje o 1",
       "kr_sha256": "abf427564f88fbe11efdf36642a700c7172bb377e126c8fe375be51977c923e1",
       "en_sha256": "43ee479f4f0e4b5d1eb3a8f60fa83df685c312a2cc4c12e3d754c92c1f895489",
       "origin": "ai"
@@ -223,7 +223,7 @@
       "origin": "ai"
     },
     "dataList[id=PowerOfLoveAndJustice].desc": {
-      "pl": "- Za każdą Moc nadaje +1 więcej Mocy Rozdarcia",
+      "pl": "- Za każdą Moc nadaje +1 więcej Mocy Rozerwania",
       "kr_sha256": "f51a4fc10cf40dfca7ddcd4ef7e1306633bae139ae7d1ec449e01f8dca364284",
       "en_sha256": "c71217a4b8d79641f220d4501395d92b5f897e35f77e76f9af861c3dbca0efbe",
       "origin": "ai"
@@ -271,7 +271,7 @@
       "origin": "ai"
     },
     "dataList[id=ThePowerOfLoveAndHate].desc": {
-      "pl": "- Maks. Licznika: 20\n- Szczególne Ładowanie\n- Zużywane przez określone Umiejętności dla efektów dodatkowych. Licznik może osiągnąć 20. Na koniec tury Licznik maleje o 1\n(Podlega w ten sam sposób efektom zwiększającym lub zmniejszającym Moc i Licznik Ładowania)\n\n<color=#1aece7>Skumulowane zużycie Licznika: {2}</color>",
+      "pl": "- Maks. Licznika: 20\n- Szczególny Ładunek\n- Zużywane przez określone Umiejętności dla efektów dodatkowych. Licznik może osiągnąć 20. Na koniec tury Licznik maleje o 1\n(Podlega w ten sam sposób efektom zwiększającym lub zmniejszającym Moc i Licznik Ładunku)\n\n<color=#1aece7>Skumulowane zużycie Licznika: {2}</color>",
       "kr_sha256": "791308f89d1c33381b1eb4446224ead425fd288b17e9e045d24becced74354d8",
       "en_sha256": "d7290e57c556ac8b32946f5e775cabb76e96c52a806b2f7001b7dd6625704e05",
       "origin": "ai"

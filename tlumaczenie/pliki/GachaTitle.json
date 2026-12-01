@@ -7,7 +7,7 @@
       "origin": "ai"
     },
     "dataList[id=102].content": {
-      "pl": "Nowa Ekstrakcja Celowana: Korp. N #1",
+      "pl": "Nowa Ekstrakcja Celowana: N Corp. #1",
       "kr_sha256": "5674d1b107e052a14e673766f759d25257bd5e375b3fc7a7af1d24aadadfe066",
       "en_sha256": "8a9cfbc050e0d68abd7cec80e009fd28cf58a40511f38a499376938c22c5160a",
       "origin": "ai"
@@ -19,7 +19,7 @@
       "origin": "ai"
     },
     "dataList[id=104].content": {
-      "pl": "Nowa Ekstrakcja Celowana: Korp. N #2",
+      "pl": "Nowa Ekstrakcja Celowana: N Corp. #2",
       "kr_sha256": "b3bbd7465518e2c82b9d75e027397c1fb82a6c91d43cb4f0a5730bfb4b946bd5",
       "en_sha256": "bbbbed3cbcaa44ca29d1bd1055b55466a714ea3b4efc73978b59d0e2bf16ee5d",
       "origin": "ai"
@@ -61,7 +61,7 @@
       "origin": "ai"
     },
     "dataList[id=110].content": {
-      "pl": "Nowa Ekstrakcja Celowana: Korp. N #3",
+      "pl": "Nowa Ekstrakcja Celowana: N Corp. #3",
       "kr_sha256": "8806530762865e698ef98f7858c2a5b8bd14ae8ea9f1ebf2ba95839be9d11383",
       "en_sha256": "b9bffbeb5b4468d03a9d36e3fbdb81879eb9808904adaf6d18c6815a1ebd9d75",
       "origin": "ai"
@@ -115,7 +115,7 @@
       "origin": "ai"
     },
     "dataList[id=119].content": {
-      "pl": "Nowa Ekstrakcja Celowana: Korp. K i Sojusz Wyzwolenia Technologii #3",
+      "pl": "Nowa Ekstrakcja Celowana: K Corp. i Sojusz Wyzwolenia Technologii #3",
       "kr_sha256": "7f966b61ee0cb16ffa44613a2f552e682e802bd897266caf8527b24e5e12b6d0",
       "en_sha256": "ee55123802423ca279821a41c60ac06c4072073e647147912a6fb759534b2073",
       "origin": "ai"
@@ -805,7 +805,7 @@
       "origin": "ai"
     },
     "dataList[id=232].content": {
-      "pl": "Nowa Ekstrakcja Celowana: Korp. N E.G.O::Złowroga Kula Yi Sang",
+      "pl": "Nowa Ekstrakcja Celowana: N Corp. E.G.O::Złowroga Kula Yi Sang",
       "kr_sha256": "5de211c0c9fd90000d5b05fc477be30cebab8c63508a9230af0d186d3a576859",
       "en_sha256": "b0d24cd33406c16309a4a57ba26b1ca0a85ab2cf87a79493052e6a9662fdf8f1",
       "origin": "ai"

@@ -133,7 +133,7 @@
       "origin": "ai"
     },
     "dataList[id=HornetPoison].desc": {
-      "pl": "- Przy trafieniu przez Vespę otrzymuje obrażenia stałe równe Siłe tego efektu\n- Po zakończeniu tury traci 1 Licznika (Działa tak samo jak zwykły Wstrząs wobec efektów zwiększających Licznik Wstrząsu)",
+      "pl": "- Przy trafieniu przez Vespę otrzymuje obrażenia stałe równe Siłe tego efektu\n- Po zakończeniu tury traci 1 Licznika (Działa tak samo jak zwykłe Drżenie wobec efektów zwiększających Licznik Drżenia)",
       "kr_sha256": "d7618cc55e991201709bd4113c865346acc389983653ba5329d7dfc649cedda6",
       "en_sha256": "f8c4f834fd5deace933da8f09f1463908ce671e4dead59603c56673fdf1a70a1",
       "origin": "ai"
@@ -517,7 +517,7 @@
       "origin": "ai"
     },
     "dataList[id=TimeEntangleFour].desc": {
-      "pl": "Splot Powideł 4. stopnia\n- Min. i Maks. Szybkość tej jednostki -2\n- Przy trafieniu działają następujące efekty:\n  · Nakłada 1 Zatrucia\n  · Nakłada 2 Krwawienia\n  · Nakłada 1 Spętanie w następnej turze\n  · Nakłada 2 Podpalenia",
+      "pl": "Splot Powideł 4. stopnia\n- Min. i Maks. Szybkość tej jednostki -2\n- Przy trafieniu działają następujące efekty:\n  · Nakłada 1 Zatrucia\n  · Nakłada 2 Krwawienia\n  · Nakłada 1 Spętanie w następnej turze\n  · Nakłada 2 Oparzenia",
       "kr_sha256": "8fdc8768d1c89ceabb03454c05ac977b98bfcb8ec62cbd284b4a6c522c709cb0",
       "en_sha256": "0776f453dfd23c31ba0731c6e177f23dc9c1f3629c42bd3a64dcc27ca8f59678",
       "origin": "ai"
@@ -535,7 +535,7 @@
       "origin": "ai"
     },
     "dataList[id=TimeEntangleOne].desc": {
-      "pl": "Splot Powideł 1. stopnia\n- Przy trafieniu działają następujące efekty:\n  · Nakłada 2 Podpalenia",
+      "pl": "Splot Powideł 1. stopnia\n- Przy trafieniu działają następujące efekty:\n  · Nakłada 2 Oparzenia",
       "kr_sha256": "13286a9c7fa4c3cca3c422e2057e72d7533ee624dd54b1fc6e0fc9180f914cc8",
       "en_sha256": "d14fec78b4a7dd99d7ae2ec097cfebd3076e757860f79eabe322379380f1279c",
       "origin": "ai"
@@ -553,7 +553,7 @@
       "origin": "ai"
     },
     "dataList[id=TimeEntangleThree].desc": {
-      "pl": "Splot Powideł 3. stopnia\n- Przy trafieniu działają następujące efekty:\n  · Nakłada 2 Krwawienia\n  · Nakłada 1 Spętanie w następnej turze\n  · Nakłada 2 Podpalenia",
+      "pl": "Splot Powideł 3. stopnia\n- Przy trafieniu działają następujące efekty:\n  · Nakłada 2 Krwawienia\n  · Nakłada 1 Spętanie w następnej turze\n  · Nakłada 2 Oparzenia",
       "kr_sha256": "cc019811d266f063cfa10bdc2a7832c89607a5e90ee66ca97efba03ecaa780bc",
       "en_sha256": "3a59aa845841ce4fdee8ea24b2a4c38fa1eca4e7f0b712cb798325ac12e08621",
       "origin": "ai"
@@ -571,7 +571,7 @@
       "origin": "ai"
     },
     "dataList[id=TimeEntangleTwo].desc": {
-      "pl": "Splot Powideł 2. stopnia\n- Przy trafieniu działają następujące efekty:\n  · Nakłada 1 Spętanie w następnej turze\n  · Nakłada 2 Podpalenia",
+      "pl": "Splot Powideł 2. stopnia\n- Przy trafieniu działają następujące efekty:\n  · Nakłada 1 Spętanie w następnej turze\n  · Nakłada 2 Oparzenia",
       "kr_sha256": "6804d77c362e3bf6614f4b383a0c237461daa9d3b7cf2b82c6d409afb53cc178",
       "en_sha256": "c9c7456fd5c002402a72dde3e8ccca8d04be68024bc2d839ee9820c998c3672f",
       "origin": "ai"
@@ -685,7 +685,7 @@
       "origin": "ai"
     },
     "dataList[id=Vespa_LowMorale].desc": {
-      "pl": "- Niskie Morale\n- Zyskuje 1 Wzrost Mocy Kłucia i 1 Spadek Wydajności Leczenia Poczytalności",
+      "pl": "- Niskie Morale\n- Zyskuje 1 Wzrost Mocy Przebicia i 1 Spadek Wydajności Leczenia Poczytalności",
       "kr_sha256": "3dcb036daea5e6d8b2885fe2e7d9b779493af95d1c5bdfc3a51906a7cfd0a9d7",
       "en_sha256": "390c3508d54bcade9574485c356fc7ca27eebfa1e62017082146b840a3378f54",
       "origin": "ai"
@@ -697,7 +697,7 @@
       "origin": "ai"
     },
     "dataList[id=Vespa_Panic].desc": {
-      "pl": "- Panika\n- Zyskuje 2 Wzrostu Mocy Kłucia, 1 Wzrost Obrażeń Kłucia i 2 Spadek Wydajności Leczenia Poczytalności",
+      "pl": "- Panika\n- Zyskuje 2 Wzrostu Mocy Przebicia, 1 Wzrost Obrażeń Przebicia i 2 Spadek Wydajności Leczenia Poczytalności",
       "kr_sha256": "0cff1dd5e5c112bd57eeab2b82825603945223f5866d4058742697b682b09ed8",
       "en_sha256": "31feb4d85e8e4678d226b2777b6473f8f83a3de5564ede82a8f646c24bde6834",
       "origin": "ai"

@@ -164,7 +164,7 @@ Just as we braced...
 **???:** Sorry I'm late.
 **Magical Girl?** (*???*): Here comes~ Magical Girl!
 
-### Etap 3 · Czarodziejka
+### Etap 3 · Magiczna Dziewczyna
 
 #### L Corp. HQ Central Command
 

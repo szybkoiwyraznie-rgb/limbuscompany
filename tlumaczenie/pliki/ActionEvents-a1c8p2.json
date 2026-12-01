@@ -463,7 +463,7 @@
       "origin": "ai"
     },
     "dataList[id=10806].options[#0].messageDesc": {
-      "pl": "Test z Przewagą Żądzy, Ochłoty i Zazdrości. Sukces daje monety.",
+      "pl": "Test z Przewagą Żądzy, Obżarstwa i Zazdrości. Sukces daje monety.",
       "kr_sha256": "3544557c190de81c2ff867100a1f31bf424d2247e4597996a36bbcfb7814fba6",
       "en_sha256": "20259e6e4749eda6f2d36f75cbf3486af41d5853df22d5a2b3f674e6c93a45e2",
       "origin": "ai"
@@ -493,7 +493,7 @@
       "origin": "ai"
     },
     "dataList[id=10807].options[#0].messageDesc": {
-      "pl": "Test z Przewagą Ochłoty i Dumy. Sukces daje monety.",
+      "pl": "Test z Przewagą Obżarstwa i Pychy. Sukces daje monety.",
       "kr_sha256": "d1b557b1262f5aaaca95b5215268f26efbfdcceb76a6ccfbd89b5b5cbf0a3ae5",
       "en_sha256": "1e45d5d3ddd3bdb2a3c66cc0e778d8834a53fdf88427ad77e15ddc36c27727e2",
       "origin": "ai"
@@ -529,7 +529,7 @@
       "origin": "ai"
     },
     "dataList[id=10808].options[#0].messageDesc": {
-      "pl": "Test z Przewagą Smutku. Sukces daje Artefakt.",
+      "pl": "Test z Przewagą Przygnębienia. Sukces daje Artefakt.",
       "kr_sha256": "6907233a525a5dd4fe6443afab472be611e57f6fdae24f37f5b2407c86068375",
       "en_sha256": "8dbb2dbd5de8fd72d5c0a205bd1fc6ab58f46a1b28ed46f98e97be1d0740fbd7",
       "origin": "ai"
@@ -787,7 +787,7 @@
       "origin": "ai"
     },
     "dataList[id=10813].options[#1].messageDesc": {
-      "pl": "Test z Przewagą Żądzy i Ochłoty. Sukces daje monety, porażka je zabiera.",
+      "pl": "Test z Przewagą Żądzy i Obżarstwa. Sukces daje monety, porażka je zabiera.",
       "kr_sha256": "bda41e08546f8eaa02ba370fc9e96eacf8bd59cc3bd3886c1ce63da877437878",
       "en_sha256": "1ff07d2cd9680135ca3474410c7029127c8bb347233fa291b62f1c87da5a5b0c",
       "origin": "ai"

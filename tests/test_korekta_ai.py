@@ -14,7 +14,9 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
 import tempfile
 
-from tools.korekta_ai import apply_rules, apply_substitutions, fix_artifacts, load_map, load_substitutions
+from tools.korekta_ai import (apply_rules, apply_substitutions, fix_artifacts, load_map, load_substitutions,
+                              rules_for_file, scope_match)
+from tools import terminy_tlumacza
 
 
 def fix(pl: str, kr: str, en: str = "") -> str:
@@ -129,6 +131,95 @@ class SubstitutionTests(unittest.TestCase):
                          "- Trafienie krytyczne!\n- Ta bitwa prawie nasza, co?")
         self.assertEqual(apply_substitutions("„Warstwa została zdjęta...”", "", rules, counts, f), "Warstwa została zdjęta...")
         self.assertEqual(apply_substitutions("Mówi się „zaufanie” — tak.", "", rules, counts, f), "Mówi się „zaufanie” — tak.")
+
+
+class ScopeTests(unittest.TestCase):
+    """Zakresy reguł podmian: ^plik :: adres, alternatywy | , koniunkcja & , negacja ! (E-107)."""
+
+    def rules(self, text: str):
+        with tempfile.TemporaryDirectory() as d:
+            p = Path(d) / "r.tsv"
+            p.write_text(text, encoding="utf-8")
+            return load_substitutions(p)
+
+    def test_exact_entry_scope(self) -> None:
+        rules = self.rules("^A.json :: dataList[id=1].name\t\\AStara\\Z\tNowa\n")
+        counts: collections.Counter = collections.Counter()
+        self.assertEqual(apply_substitutions("Stara", "x", rules, counts, "A.json", "dataList[id=1].name"), "Nowa")
+        self.assertEqual(apply_substitutions("Stara", "x", rules, counts, "A.json", "dataList[id=2].name"), "Stara")
+        self.assertEqual(apply_substitutions("Stara", "x", rules, counts, "B.json", "dataList[id=1].name"), "Stara")
+        self.assertEqual(len(rules_for_file(rules, "A.json", ["x"])), 1)
+        self.assertEqual(rules_for_file(rules, "B.json", ["x"]), [])
+
+    def test_alternatives_and_negation(self) -> None:
+        sc = "가나 | [Tok] & !@Story/ & !다라"
+        self.assertTrue(scope_match(sc, "가나 마", "A.json", "a"))
+        self.assertTrue(scope_match(sc, "[Tok] 1", "A.json", "a"))
+        self.assertFalse(scope_match(sc, "마바", "A.json", "a"))
+        self.assertFalse(scope_match(sc, "가나", "Story/A.json", "a"))
+        self.assertFalse(scope_match(sc, "가나 다라", "A.json", "a"))
+        # sprawdzenie wstępne całego pliku: negacji KR nie rozstrzyga, negację pliku tak
+        self.assertTrue(scope_match(sc, "가나 다라", "A.json", None))
+        self.assertFalse(scope_match(sc, "가나", "Story/A.json", None))
+
+
+class TerminyTlumaczaTests(unittest.TestCase):
+    """K16: terminy statusów i opisy wyborów według Tłumacza (syntetyczne zdania)."""
+
+    def test_choice_descriptions(self) -> None:
+        f = terminy_tlumacza.opis_wyboru
+        self.assertEqual(f("선택 시, 진동 E.G.O GIFT 획득"), "Po wyborze otrzymujesz E.G.O Gift (Drżenie)")
+        self.assertEqual(f("분노 · 색욕 유리 판정 성공 시, 화상 E.G.O GIFT 획득"),
+                         "Test z ułatwieniem (Gniew · Żądza). Sukces: otrzymujesz E.G.O Gift (Oparzenie)")
+        self.assertEqual(f("탐식 · 오만 유리 판정 진행 시, 범용 E.G.O GIFT 획득"),
+                         "Test z ułatwieniem (Obżarstwo · Pycha): otrzymujesz E.G.O Gift (uniwersalny)")
+        self.assertEqual(f("전투 승리 시, 파열 E.G.O GIFT · 충전 E.G.O GIFT 획득"),
+                         "Po wygranej walce otrzymujesz E.G.O Gift (Rozerwanie) i E.G.O Gift (Ładunek)")
+        self.assertEqual(f("전투 승리 시, 출혈 E.G.O GIFT 2종 획득"),
+                         "Po wygranej walce otrzymujesz 2 różne E.G.O Gift (Krwawienie)")
+        self.assertEqual(f("E.G.O GIFT 획득"), "Otrzymujesz E.G.O Gift")
+        self.assertIsNone(f("선택 시, 기물 획득"))
+
+    def test_term_rules(self) -> None:
+        with tempfile.TemporaryDirectory() as d:
+            p = Path(d) / "k16.tsv"
+            lines = ["\t".join(r) for r in terminy_tlumacza.OGOLNE + terminy_tlumacza.statusy()]
+            p.write_text("\n".join(lines) + "\n", encoding="utf-8")
+            rules = load_substitutions(p)
+        c: collections.Counter = collections.Counter()
+
+        def sub(pl: str, kr: str, f: str = "Bufs.json") -> str:
+            return apply_substitutions(pl, kr, rules, c, f, "a")
+
+        self.assertEqual(sub("Nakłada 2 Podpalenia", "화상 2 부여"), "Nakłada 2 Oparzenia")
+        self.assertEqual(sub("Szczególny Wstrząs i Licznik Wstrząsu", "특수 진동"), "Szczególne Drżenie i Licznik Drżenia")
+        self.assertEqual(sub("Szczególne Ładowanie, 3 Licznika Ładowania", "충전"), "Szczególny Ładunek, 3 Licznika Ładunku")
+        self.assertEqual(sub("Umiejętności Kłucia, obrażenia Obuchowe", "관통 타격"),
+                         "Umiejętności Przebicia, obrażenia Uderzenia")
+        self.assertEqual(sub("Kup 2 Dary E.G.O. Daje podarunek E.G.O Charge", "기프트"),
+                         "Kup 2 E.G.O Gift. Daje E.G.O Gift (Ładunek)")
+        self.assertEqual(sub("Ampułka Korporacji K i Korp. W.", ""), "Ampułka K Corp. i W Corp.")
+        # bez terminu KR / w narracji — bez zmian
+        self.assertEqual(sub("Wstrząs Mózgu", "뇌진탕"), "Wstrząs Mózgu")
+        self.assertEqual(sub("Podpalenie", "화상", "StoryData/S1.json"), "Podpalenie")
+        self.assertEqual(sub("Rozdarcie przestrzeni", "공간 절단 파열"), "Rozdarcie przestrzeni")
+        self.assertEqual(sub("Szlachetna Duma", "고귀한 품격 오만"), "Szlachetna Duma")
+
+
+try:  # Morfeusz 2 — opcjonalny, tylko dla generatora K15
+    import morfeusz2  # noqa: F401
+    HAS_MORFEUSZ = True
+except ImportError:
+    HAS_MORFEUSZ = False
+
+
+@unittest.skipUnless(HAS_MORFEUSZ, "morfeusz2 niezainstalowany")
+class OdmianaNazwTests(unittest.TestCase):
+    def test_declension(self) -> None:
+        from tools import odmiana_nazw as odm
+        self.assertEqual(odm.odmien("Spętany Król", "gen"), "Spętanego Króla")
+        self.assertEqual(odm.odmien("Złota godzina", "acc"), "Złotą godzinę")
+        self.assertIsNone(odm.wszystkie_formy("Zmiażdżyć kości"))
 
 
 if __name__ == "__main__":

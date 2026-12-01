@@ -1593,7 +1593,7 @@
       "origin": "ai"
     },
     "dataList[id=901039].options[#0].messageDesc": {
-      "pl": "Zdobądź podarunek E.G.O bez atrybutu zależnie od następnego wyboru",
+      "pl": "Zależnie od kolejnego wyboru otrzymujesz E.G.O Gift (uniwersalny)",
       "kr_sha256": "7c7c61ff1c71f52af5e599b49c3ad33a9920350626fd727918e04cb90f17b6ca",
       "en_sha256": "7c5f641db8a12c3edbdd5455d687f22770aa96ef6b3727e7b63b3f9907911f96",
       "origin": "ai"
@@ -1664,7 +1664,7 @@
       "origin": "ai"
     },
     "dataList[id=901041].options[#1].messageDesc": {
-      "pl": "Test z Przewagą Gniewu i Ochłoty — podarunek E.G.O Tonienia.",
+      "pl": "Test z ułatwieniem (Gniew · Obżarstwo). Sukces: otrzymujesz E.G.O Gift (Zatonięcie)",
       "kr_sha256": "0e7852ab876a410d7e2b270cc7511e1e589d59bf87f45b15b8fa2e514bbb8cb4",
       "en_sha256": "98fd689aa1b971fd180c798df472f909408f8784b2ef7bd03b1255c93e32f55a",
       "origin": "ai"
@@ -1682,7 +1682,7 @@
       "origin": "ai"
     },
     "dataList[id=901042].options[#0].messageDesc": {
-      "pl": "Test z Przewagą Gniewu i Dumy. Sukces daje podarunek E.G.O Krwawienia.",
+      "pl": "Test z ułatwieniem (Gniew · Pycha). Sukces: otrzymujesz E.G.O Gift (Krwawienie)",
       "kr_sha256": "07a712b85954a891934f0909773d05c80fc2f934bc0e7932da78a2bfc9fa6947",
       "en_sha256": "cbc2aee91be11f7dbe81b3b3a06965e0eb6f072d526be1f3cd3ed74e84800942",
       "origin": "ai"
@@ -1706,7 +1706,7 @@
       "origin": "ai"
     },
     "dataList[id=901043].options[#0].messageDesc": {
-      "pl": "Test z Przewagą Smutku i Zazdrości — podarunek E.G.O Charge.",
+      "pl": "Test z ułatwieniem (Przygnębienie · Zazdrość): otrzymujesz E.G.O Gift (Ładunek)",
       "kr_sha256": "cde8f54f0a24b09990b0a373d5204355323077f8cdd776539822cc06ed8cdcb8",
       "en_sha256": "7a87e9487b4354d1cb4fcf92708244a22906b6563bb6dc7c79119d05f3119d25",
       "origin": "ai"
@@ -1747,7 +1747,7 @@
       "origin": "ai"
     },
     "dataList[id=901047].options[#1].messageDesc": {
-      "pl": "Wygraj walkę, by zdobyć 2 podarki E.G.O Rupture",
+      "pl": "Po wygranej walce otrzymujesz 2 różne E.G.O Gift (Rozerwanie)",
       "kr_sha256": "7ac6192c1b4e6be39ba67ea30ce7456862ecfef7de5002036b80700b25af02da",
       "en_sha256": "afd5cc00e247494ee374fd7bf1f8a859041dafc86be592bc81865a7852daa01c",
       "origin": "ai"
@@ -1765,7 +1765,7 @@
       "origin": "ai"
     },
     "dataList[id=901047].options[#2].messageDesc": {
-      "pl": "Test z Przewagą Dumy i Zazdrości. Sukces daje podarunek E.G.O Rupture.",
+      "pl": "Test z ułatwieniem (Pycha · Zazdrość). Sukces: otrzymujesz E.G.O Gift (Rozerwanie)",
       "kr_sha256": "c66beceda6746e495e7ca1c9a6a79b11f21d07f7566a7be0e38ea77c9cbc0d49",
       "en_sha256": "0eedf9da9bafeb21ea31f1ab0c56bedca9e34a36bf1d3cf0e07cb2e68a789854",
       "origin": "ai"
@@ -1795,7 +1795,7 @@
       "origin": "ai"
     },
     "dataList[id=901049].options[#2].messageDesc": {
-      "pl": "Test z Przewagą Smutku i Dumy. Sukces daje podarunek E.G.O Tonienia.",
+      "pl": "Test z ułatwieniem (Przygnębienie · Pycha). Sukces: otrzymujesz E.G.O Gift (Zatonięcie)",
       "kr_sha256": "30612c10160f7c5e3a3bb1d44fa01bc48289263868d765522baa1d7059e3ca47",
       "en_sha256": "f8b3607b6ba296536cfadf494eb52809b6a1bddfcc2d4d03a6d2a46ceef572ca",
       "origin": "ai"
@@ -1813,7 +1813,7 @@
       "origin": "ai"
     },
     "dataList[id=901051].options[#0].messageDesc": {
-      "pl": "Test z Przewagą Lenistwa i Smutku. Sukces daje podarunek E.G.O Poise.",
+      "pl": "Test z ułatwieniem (Lenistwo · Przygnębienie). Sukces: otrzymujesz E.G.O Gift (Oddech)",
       "kr_sha256": "2c830fe94d09835562077eeee908cc23079967772ed84639e3914b86f31b1c02",
       "en_sha256": "89ec5abaa79832b93caa05b2ccbf3e24172f357cccd02cc1018ca24d95486e6c",
       "origin": "ai"
@@ -1837,7 +1837,7 @@
       "origin": "ai"
     },
     "dataList[id=901056].options[#0].messageDesc": {
-      "pl": "Wygraj walkę, by zdobyć 2 podarki E.G.O Poise",
+      "pl": "Po wygranej walce otrzymujesz 2 różne E.G.O Gift (Oddech)",
       "kr_sha256": "8a7a533e8b5c6a644383164b03bd754273527e4b953e7750c474d66e909e0f50",
       "en_sha256": "87266d3ddb591619b1b223a069d2c6e3e4b81de6ff0df887d534aad5d610de4d",
       "origin": "ai"
@@ -1855,7 +1855,7 @@
       "origin": "ai"
     },
     "dataList[id=901056].options[#1].messageDesc": {
-      "pl": "Test z Przewagą Ochłoty i Smutku. Sukces daje podarunek E.G.O Poise.",
+      "pl": "Test z ułatwieniem (Obżarstwo · Przygnębienie). Sukces: otrzymujesz E.G.O Gift (Oddech)",
       "kr_sha256": "b0145df008db1f2ae5264b1b4fd5730697821f00308c9fde9f554ccee07ccbb9",
       "en_sha256": "a1d15d6ead9c49949288bbff5137542f2120b372781a4b790a1a5e844e19ff9c",
       "origin": "ai"
@@ -1885,7 +1885,7 @@
       "origin": "ai"
     },
     "dataList[id=90105701].options[#1].messageDesc": {
-      "pl": "Wybierz, by zdobyć podarunek E.G.O Charge",
+      "pl": "Po wyborze otrzymujesz E.G.O Gift (Ładunek)",
       "kr_sha256": "8b474a998ab9b0cad442f2437d9bf10e9f84c3b00295b27741357f36f6056099",
       "en_sha256": "79df51c7b108500eccca1247f833600e179c845fe2c2ceed2a8d0853719b5f72",
       "origin": "ai"
@@ -1909,7 +1909,7 @@
       "origin": "ai"
     },
     "dataList[id=901057].options[#0].messageDesc": {
-      "pl": "Zdobądź podarunek E.G.O Charge zależnie od następnego wyboru",
+      "pl": "Zależnie od kolejnego wyboru otrzymujesz E.G.O Gift (Ładunek)",
       "kr_sha256": "0a7f23458c923fd94a5bcbc96ef5789576ed3301c00ad5b88edeac6a55ff67ea",
       "en_sha256": "7098112f1053b4f312825d59062667abcf6ad5d89f02e2a045b065ec7d1bf855",
       "origin": "ai"
@@ -1945,7 +1945,7 @@
       "origin": "ai"
     },
     "dataList[id=90105901].options[#0].messageDesc": {
-      "pl": "Wygraj walkę, by zdobyć 2 podarki E.G.O Tonienia",
+      "pl": "Po wygranej walce otrzymujesz 2 różne E.G.O Gift (Zatonięcie)",
       "kr_sha256": "e27c8686d89b79686f8a56f2a8bd244295dcf0005c387df072886d1c62a1080a",
       "en_sha256": "b02370494ad71ca8f1918eda2bfc51c0f8faf0c41af9695531c1b7556175bbdd",
       "origin": "ai"
@@ -1981,7 +1981,7 @@
       "origin": "ai"
     },
     "dataList[id=901059].options[#0].messageDesc": {
-      "pl": "Zdobądź podarunek E.G.O Tonienia zależnie od wyniku następnego wyboru",
+      "pl": "Zależnie od kolejnego wyboru otrzymujesz E.G.O Gift (Zatonięcie)",
       "kr_sha256": "cbe7a7d9fa6c21776f3da12f0b03aad0c13786161dfafc55e9eb0ef2dc227776",
       "en_sha256": "4b0f48c27ded89de1d3842d5646352c751e657c8354d0ca441dbd6b398360a30",
       "origin": "ai"
@@ -1999,7 +1999,7 @@
       "origin": "ai"
     },
     "dataList[id=901059].options[#1].messageDesc": {
-      "pl": "Wybierz, by zdobyć podarunek E.G.O Tonienia",
+      "pl": "Po wyborze otrzymujesz E.G.O Gift (Zatonięcie)",
       "kr_sha256": "929c78290550e7359530ad0e84a86c462c755a4d5c8de835e97053faf68a9df2",
       "en_sha256": "7edbabfe06f0bd20c9d63cfdde433da55550bcf65861a1e5d0f77f250270e9d2",
       "origin": "ai"
@@ -2017,7 +2017,7 @@
       "origin": "ai"
     },
     "dataList[id=901059].options[#2].messageDesc": {
-      "pl": "Wybierz, by zdobyć podarunek E.G.O Tonienia",
+      "pl": "Po wyborze otrzymujesz E.G.O Gift (Zatonięcie)",
       "kr_sha256": "929c78290550e7359530ad0e84a86c462c755a4d5c8de835e97053faf68a9df2",
       "en_sha256": "7edbabfe06f0bd20c9d63cfdde433da55550bcf65861a1e5d0f77f250270e9d2",
       "origin": "ai"
@@ -2041,7 +2041,7 @@
       "origin": "ai"
     },
     "dataList[id=901062].options[#0].messageDesc": {
-      "pl": "Wybierz, by zdobyć podarunek E.G.O Charge",
+      "pl": "Po wyborze otrzymujesz E.G.O Gift (Ładunek)",
       "kr_sha256": "8b474a998ab9b0cad442f2437d9bf10e9f84c3b00295b27741357f36f6056099",
       "en_sha256": "79df51c7b108500eccca1247f833600e179c845fe2c2ceed2a8d0853719b5f72",
       "origin": "ai"
@@ -2071,7 +2071,7 @@
       "origin": "ai"
     },
     "dataList[id=901062].options[#2].messageDesc": {
-      "pl": "Test z Przewagą Smutku i Dumy. Sukces daje podarunek E.G.O Tonienia.",
+      "pl": "Test z ułatwieniem (Przygnębienie · Pycha). Sukces: otrzymujesz E.G.O Gift (Zatonięcie)",
       "kr_sha256": "30612c10160f7c5e3a3bb1d44fa01bc48289263868d765522baa1d7059e3ca47",
       "en_sha256": "f8b3607b6ba296536cfadf494eb52809b6a1bddfcc2d4d03a6d2a46ceef572ca",
       "origin": "ai"
@@ -2106,7 +2106,7 @@
       "origin": "ai"
     },
     "dataList[id=901063].options[#1].messageDesc": {
-      "pl": "Test z Przewagą Smutku i Dumy. Sukces daje podarunek E.G.O Kłucia.",
+      "pl": "Test z ułatwieniem (Przygnębienie · Pycha). Sukces: otrzymujesz E.G.O Gift (Przebicie)",
       "kr_sha256": "ffbbb0a0ed5a225d6d1bf6949c0e177b31cdc88e0553b9bd060b67c1c6a4885e",
       "en_sha256": "7a1c46f7fa36723ed7a1164e8502227bdf22b8dc050a5b55d8e5e7d98e77cefb",
       "origin": "ai"
@@ -2118,7 +2118,7 @@
       "origin": "ai"
     },
     "dataList[id=901063].options[#2].messageDesc": {
-      "pl": "Wygraj walkę, by zdobyć podarunek E.G.O Poise i podarunek E.G.O Kłucia",
+      "pl": "Po wygranej walce otrzymujesz E.G.O Gift (Oddech) i E.G.O Gift (Przebicie)",
       "kr_sha256": "53ba4b063525a776355c032b8abff7a146a26d52d8b7e4de6ad62ae95cea4102",
       "en_sha256": "71cd179ee62b4f526c4220132d5f39653cd4dcfa2a3b16745e8aa2fd5e00a819",
       "origin": "ai"
@@ -2177,7 +2177,7 @@
       "origin": "ai"
     },
     "dataList[id=901076].options[#0].messageDesc": {
-      "pl": "Test z Przewagą Gniewu i Żądzy. Sukces daje podarunek E.G.O bez atrybutu.",
+      "pl": "Test z ułatwieniem (Gniew · Żądza). Sukces: otrzymujesz E.G.O Gift (uniwersalny)",
       "kr_sha256": "b1d4f64540a9740346985364bd2b02ae0b785020a93c2bb6c90a470b6ef41fac",
       "en_sha256": "0aac2486718638204361febed1d8cb82b945310c71458f814eda1b6f70f1d58a",
       "origin": "ai"
@@ -2207,7 +2207,7 @@
       "origin": "ai"
     },
     "dataList[id=901077].options[#0].messageDesc": {
-      "pl": "Test z Przewagą Lenistwa i Smutku — podarunek E.G.O bez atrybutu.",
+      "pl": "Test z ułatwieniem (Lenistwo · Przygnębienie): otrzymujesz E.G.O Gift (uniwersalny)",
       "kr_sha256": "af68226ff5b0d782ea93d4202940b33d4ecf3b85568ff55f9e67fda5bb59ed3c",
       "en_sha256": "326cc694c9d081afe0be76795c3db8e5fb6b64c453403d208acdb28850699f12",
       "origin": "ai"
@@ -2237,7 +2237,7 @@
       "origin": "ai"
     },
     "dataList[id=901078].options[#0].messageDesc": {
-      "pl": "Test z Przewagą Żądzy i Smutku — podarunek E.G.O bez atrybutu.",
+      "pl": "Test z ułatwieniem (Żądza · Przygnębienie): otrzymujesz E.G.O Gift (uniwersalny)",
       "kr_sha256": "a42fba47e615fb77df662866f530013a4e58658f5f5f5fd0d8dc75c6e3898597",
       "en_sha256": "4560597d464aa32da7c8c5fe059f6356e283d6de39f48531e9880d9839c7a1f1",
       "origin": "ai"
@@ -2273,7 +2273,7 @@
       "origin": "ai"
     },
     "dataList[id=901079].options[#1].messageDesc": {
-      "pl": "Test z Przewagą Ochłoty i Dumy. Sukces daje podarunek E.G.O bez atrybutu.",
+      "pl": "Test z ułatwieniem (Obżarstwo · Pycha). Sukces: otrzymujesz E.G.O Gift (uniwersalny)",
       "kr_sha256": "3dfb627a622f9dc86b6a63129b17e63a403b302a5d7e259e7cf126b634044e21",
       "en_sha256": "5876cecafde321b3aaabf7c48112d13519744e932e7e04ad1c8ecf71c838b231",
       "origin": "ai"
@@ -2326,7 +2326,7 @@
       "origin": "ai"
     },
     "dataList[id=901100].options[#0].messageDesc": {
-      "pl": "Test z Przewagą Gniewu i Żądzy. Sukces daje podarunek E.G.O Rupture.",
+      "pl": "Test z ułatwieniem (Gniew · Żądza). Sukces: otrzymujesz E.G.O Gift (Rozerwanie)",
       "kr_sha256": "a1eebad7229bb3676619044690504c096ae70d495c7903ba30ec93fc76b26bf3",
       "en_sha256": "d81a38bbef3976ab39f5393124955bf3d7777b7ebcfca15ff212b71b3ae3c426",
       "origin": "ai"
@@ -2356,7 +2356,7 @@
       "origin": "ai"
     },
     "dataList[id=901101].options[#0].messageDesc": {
-      "pl": "Test z Przewagą Dumy i Zazdrości. Sukces daje podarunek E.G.O Charge.",
+      "pl": "Test z ułatwieniem (Pycha · Zazdrość). Sukces: otrzymujesz E.G.O Gift (Ładunek)",
       "kr_sha256": "27353776950f1790d4a270f8295c0c49d4aeed999f46fcd19d3d0284c48013e3",
       "en_sha256": "bf7fc02d0d1aeaeab8788caacc51219ee6f505654f8518ea08f63b4d37ecd355",
       "origin": "ai"
@@ -2368,7 +2368,7 @@
       "origin": "ai"
     },
     "dataList[id=901101].options[#1].messageDesc": {
-      "pl": "Wygraj walkę, by zdobyć podarunek E.G.O Charge",
+      "pl": "Po wygranej walce otrzymujesz E.G.O Gift (Ładunek)",
       "kr_sha256": "292293b10214ed4ac37a04c3f6fe0c831449dada2150c598b4cdf30507e3c2e8",
       "en_sha256": "d5f7fbe4c65b3a44a7bb3d2f82da2ebd643f97f082cde23384cf32d407fd8f1a",
       "origin": "ai"
@@ -2392,7 +2392,7 @@
       "origin": "ai"
     },
     "dataList[id=901102].options[#0].messageDesc": {
-      "pl": "Wybierz, by zdobyć podarunek E.G.O Charge",
+      "pl": "Po wyborze otrzymujesz E.G.O Gift (Ładunek)",
       "kr_sha256": "8b474a998ab9b0cad442f2437d9bf10e9f84c3b00295b27741357f36f6056099",
       "en_sha256": "79df51c7b108500eccca1247f833600e179c845fe2c2ceed2a8d0853719b5f72",
       "origin": "ai"
@@ -2422,7 +2422,7 @@
       "origin": "ai"
     },
     "dataList[id=901102].options[#2].messageDesc": {
-      "pl": "Wygraj walkę, by zdobyć podarunek E.G.O Charge i podarunek E.G.O Drgania",
+      "pl": "Po wygranej walce otrzymujesz E.G.O Gift (Ładunek) i E.G.O Gift (Drżenie)",
       "kr_sha256": "8a98836900f27eb6d363e28e08347d869de15ea5dad7d180f892f0d982302dda",
       "en_sha256": "1e20d4bb0ef68f150e599b97423958d833511de1a2bdb30d555f7d5eb983805e",
       "origin": "ai"
@@ -2458,7 +2458,7 @@
       "origin": "ai"
     },
     "dataList[id=901103].options[#1].messageDesc": {
-      "pl": "Test z Przewagą Gniewu i Żądzy — podarunek E.G.O Poparzenia.",
+      "pl": "Test z ułatwieniem (Gniew · Żądza): otrzymujesz E.G.O Gift (Oparzenie)",
       "kr_sha256": "d9511e887525ac79a06765e4b1e4c1f0d499147bfef16385946336fee554db8c",
       "en_sha256": "154382762b0c4bf303c402d784fbd97bf7df780340881b79c95fea29101593dd",
       "origin": "ai"
@@ -2505,7 +2505,7 @@
       "origin": "ai"
     },
     "dataList[id=901104].options[#1].messageDesc": {
-      "pl": "Wygraj walkę, by zdobyć podarunek E.G.O Krwawienia",
+      "pl": "Po wygranej walce otrzymujesz E.G.O Gift (Krwawienie)",
       "kr_sha256": "16fa40a0894db829d54a236c6da31049bfa26639f431fc44b9a2df4be3bad222",
       "en_sha256": "ef45036f0547f9845c7b1ef5beb35796f3d1c9b2966cb1d8d60f675332424d6e",
       "origin": "ai"
@@ -2527,7 +2527,7 @@
       "en_sha256": "6cae1c72f5ab2a1542f5921b0ae2b9b8d58bb2b70992f9e329a03c79e7b3a003"
     },
     "dataList[id=902003].options[#0].messageDesc": {
-      "pl": "Test z Przewagą Gniewu i Żądzy — podarunek E.G.O.",
+      "pl": "Test z ułatwieniem (Gniew · Żądza). Sukces: otrzymujesz E.G.O Gift",
       "kr_sha256": "bcb814b36c64fdafa7f1446b1927c3c81c5551c0985569d4ffca586b96675bcd",
       "en_sha256": "340f3817103b2e554db780bd71fa52985759073479b4de82818130e86e668c20",
       "origin": "ai"
@@ -2548,7 +2548,7 @@
       "en_sha256": "e7a620c158be87228a0b9c26907b1dd0de7d332b1a4b85e01155fa45448960fd"
     },
     "dataList[id=902005].options[#0].messageDesc": {
-      "pl": "Test z Przewagą Gniewu i Ochłoty — podarunek E.G.O.",
+      "pl": "Test z ułatwieniem (Gniew · Obżarstwo). Sukces: otrzymujesz E.G.O Gift",
       "kr_sha256": "1901ab25918cb378100cc469d2c08c068124c403efdc114d1afa9027bb6b310e",
       "en_sha256": "ef87866c08191901588a993cfbd1fa07bf464f75d84217edeb4e53018e52ad81",
       "origin": "ai"
@@ -2574,7 +2574,7 @@
       "en_sha256": "8588d80d148528e3e5389b12cb07611072410737e4d17ce8fc7b5b3b0cda5416"
     },
     "dataList[id=902006].options[#1].messageDesc": {
-      "pl": "Test z Przewagą Żądzy i Lenistwa — podarunek E.G.O.",
+      "pl": "Test z ułatwieniem (Żądza · Lenistwo). Sukces: otrzymujesz E.G.O Gift",
       "kr_sha256": "8c7202912fa26a39b7d12226edc5808787ab03666b4cbe34d048138107b96544",
       "en_sha256": "4b9beab936a73f24880ad7f01a48084f4167c91d71d8872fc4a4078ddd03fa78",
       "origin": "ai"

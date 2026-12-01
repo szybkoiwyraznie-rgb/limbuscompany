@@ -1,13 +1,13 @@
 {
   "entries": {
     "dataList[id=1010501].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttackHead] Nakłada +2 Licznika Wstrząsu",
+      "pl": "[OnSucceedAttackHead] Nakłada +2 Licznika Drżenia",
       "kr_sha256": "17e1e97e8a03601966bd461445d932e9b80b2023f8562eeb3d38bd4354b3fdbc",
       "en_sha256": "9ad7fda080701d19f4d9459664338f018e9225832a1e00d84bedcff29559e90f",
       "origin": "ai"
     },
     "dataList[id=1010501].levelList[level=1].desc": {
-      "pl": "Jeżeli ta Umiejętność zostanie odrzucona, zyskuje +3 Licznika Wstrząsu",
+      "pl": "Jeżeli ta Umiejętność zostanie odrzucona, zyskuje +3 Licznika Drżenia",
       "kr_sha256": "5a2eaf235e0a219997466ce172569776c5e5c485ce0c2055c5356e35f5cf4077",
       "en_sha256": "52b46f1aefd486e2ff5f17a48eae1d4046ca78bf2173cb9d68a07cab114e329b",
       "origin": "ai"
@@ -18,13 +18,13 @@
       "en_sha256": "a7ed4710b90b6ca3fb746eddb305f946ac60ee565b6c27b940fec476e5c08dff"
     },
     "dataList[id=1010501].levelList[level=2].coinlist[#1].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Nakłada +2 Licznika Wstrząsu",
+      "pl": "[OnSucceedAttack] Nakłada +2 Licznika Drżenia",
       "kr_sha256": "851481865c345b7e87569a63659ddf58554095e69170e3ad2179df341c9617a3",
       "en_sha256": "3e976f86972fd6ab1b45ff8291a6777bb6029d51927e472fa88532ce42269a17",
       "origin": "ai"
     },
     "dataList[id=1010501].levelList[level=2].desc": {
-      "pl": "Jeżeli ta Umiejętność zostanie odrzucona, zyskuje +4 Licznika Wstrząsu\n[WhenUse] Zyskuje +2 Licznika Wstrząsu",
+      "pl": "Jeżeli ta Umiejętność zostanie odrzucona, zyskuje +4 Licznika Drżenia\n[WhenUse] Zyskuje +2 Licznika Drżenia",
       "kr_sha256": "441ab6f9c07431bde115ed37cc98970d2bbb276681b6349a1e2cdecd70313200",
       "en_sha256": "fe3cf2b54f4df5e2da32b0b5013f34035da901eca56a56e2b27d40d25fa5e235",
       "origin": "ai"
@@ -35,13 +35,13 @@
       "en_sha256": "a7ed4710b90b6ca3fb746eddb305f946ac60ee565b6c27b940fec476e5c08dff"
     },
     "dataList[id=1010501].levelList[level=4].coinlist[#1].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Nakłada +2 Licznika Wstrząsu",
+      "pl": "[OnSucceedAttack] Nakłada +2 Licznika Drżenia",
       "kr_sha256": "851481865c345b7e87569a63659ddf58554095e69170e3ad2179df341c9617a3",
       "en_sha256": "3e976f86972fd6ab1b45ff8291a6777bb6029d51927e472fa88532ce42269a17",
       "origin": "ai"
     },
     "dataList[id=1010501].levelList[level=4].desc": {
-      "pl": "Jeżeli ta Umiejętność zostanie odrzucona, zyskuje +4 Licznika Wstrząsu\n[WhenUse] Zyskuje +2 Licznika Wstrząsu\nPrzy 5+ Licznika Wstrząsu Moc Monet +1",
+      "pl": "Jeżeli ta Umiejętność zostanie odrzucona, zyskuje +4 Licznika Drżenia\n[WhenUse] Zyskuje +2 Licznika Drżenia\nPrzy 5+ Licznika Drżenia Moc Monet +1",
       "kr_sha256": "4a6a350be9d1f69923e60c259606db9be488f0c1b9eca13f4e59324530c06308",
       "en_sha256": "7dc28c2cac09679d3932752464d1e0849b90a350b49b21d30c7dbe8d3851b14c",
       "origin": "ai"
@@ -52,13 +52,13 @@
       "en_sha256": "a7ed4710b90b6ca3fb746eddb305f946ac60ee565b6c27b940fec476e5c08dff"
     },
     "dataList[id=1010502].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Przy 5+ Licznika Wstrząsu wywołuje Wybuch Wstrząsu; następnie zmniejsza Licznik Wstrząsu celu o 2",
+      "pl": "[OnSucceedAttack] Przy 5+ Licznika Drżenia wywołuje Wybuch Drżenia; następnie zmniejsza Licznik Drżenia celu o 2",
       "kr_sha256": "9b33052651be6d1b1eb8604675c5b69763bce8cb1113c5e452ab58af621644c4",
       "en_sha256": "079707b18ce433fa9423e32e5bde55dbef6ec51fbd7dcb9a7176ce606f1dc551",
       "origin": "ai"
     },
     "dataList[id=1010502].levelList[level=1].desc": {
-      "pl": "Jeżeli ta Umiejętność zostanie odrzucona, zyskuje +3 Licznika Wstrząsu\n[WhenUse] Odrzuca 1 Umiejętność najniższej Rangi ze wszystkich swoich slotów",
+      "pl": "Jeżeli ta Umiejętność zostanie odrzucona, zyskuje +3 Licznika Drżenia\n[WhenUse] Odrzuca 1 Umiejętność najniższej Rangi ze wszystkich swoich slotów",
       "kr_sha256": "9d87dd09f692482dfbecdae10250ddfa46e575cc1fe03441a70b4756164c580b",
       "en_sha256": "d41fe7ba4456d9c1f90fdc94d2e3d54a3f08d576c1798dde3fad7bc1c7364dcd",
       "origin": "ai"
@@ -69,19 +69,19 @@
       "en_sha256": "b12075ac7a57a26acbeac376487c2930835903824b71f8e0383bb7e147feacce"
     },
     "dataList[id=1010502].levelList[level=2].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Nakłada +2 Licznika Wstrząsu",
+      "pl": "[OnSucceedAttack] Nakłada +2 Licznika Drżenia",
       "kr_sha256": "851481865c345b7e87569a63659ddf58554095e69170e3ad2179df341c9617a3",
       "en_sha256": "3e976f86972fd6ab1b45ff8291a6777bb6029d51927e472fa88532ce42269a17",
       "origin": "ai"
     },
     "dataList[id=1010502].levelList[level=2].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] Przy 5+ Licznika Wstrząsu wywołuje Wybuch Wstrząsu; następnie zmniejsza Licznik Wstrząsu celu o 2",
+      "pl": "[OnSucceedAttack] Przy 5+ Licznika Drżenia wywołuje Wybuch Drżenia; następnie zmniejsza Licznik Drżenia celu o 2",
       "kr_sha256": "9b33052651be6d1b1eb8604675c5b69763bce8cb1113c5e452ab58af621644c4",
       "en_sha256": "079707b18ce433fa9423e32e5bde55dbef6ec51fbd7dcb9a7176ce606f1dc551",
       "origin": "ai"
     },
     "dataList[id=1010502].levelList[level=2].desc": {
-      "pl": "Jeżeli ta Umiejętność zostanie odrzucona, zyskuje +4 Licznika Wstrząsu\n[WhenUse] Odrzuca 1 Umiejętność najniższej Rangi ze wszystkich swoich slotów",
+      "pl": "Jeżeli ta Umiejętność zostanie odrzucona, zyskuje +4 Licznika Drżenia\n[WhenUse] Odrzuca 1 Umiejętność najniższej Rangi ze wszystkich swoich slotów",
       "kr_sha256": "305f1c0026c6be546cd19016913b427acd538ffeacd4987512a8f7017a132922",
       "en_sha256": "945afc254cc3c7101fd91b958292e6f14a0886573c67d1234a8bfdaca3614701",
       "origin": "ai"
@@ -92,19 +92,19 @@
       "en_sha256": "b12075ac7a57a26acbeac376487c2930835903824b71f8e0383bb7e147feacce"
     },
     "dataList[id=1010502].levelList[level=4].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Nakłada +3 Licznika Wstrząsu",
+      "pl": "[OnSucceedAttack] Nakłada +3 Licznika Drżenia",
       "kr_sha256": "31cd4cba0ce99ab8ac267c5bbb938276db343bad877c2889a957eb020dfa254a",
       "en_sha256": "0d0a8b310ae73d7837df8e76ee61e270e33df641c1b545167c371fa5d39e68f2",
       "origin": "ai"
     },
     "dataList[id=1010502].levelList[level=4].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] Przy 5+ Licznika Wstrząsu wywołuje Wybuch Wstrząsu; następnie zmniejsza Licznik Wstrząsu celu o 2",
+      "pl": "[OnSucceedAttack] Przy 5+ Licznika Drżenia wywołuje Wybuch Drżenia; następnie zmniejsza Licznik Drżenia celu o 2",
       "kr_sha256": "9b33052651be6d1b1eb8604675c5b69763bce8cb1113c5e452ab58af621644c4",
       "en_sha256": "079707b18ce433fa9423e32e5bde55dbef6ec51fbd7dcb9a7176ce606f1dc551",
       "origin": "ai"
     },
     "dataList[id=1010502].levelList[level=4].desc": {
-      "pl": "Jeżeli ta Umiejętność zostanie odrzucona, zyskuje +4 Licznika Wstrząsu\n[WhenUse] Odrzuca 1 Umiejętność najniższej Rangi ze wszystkich swoich slotów",
+      "pl": "Jeżeli ta Umiejętność zostanie odrzucona, zyskuje +4 Licznika Drżenia\n[WhenUse] Odrzuca 1 Umiejętność najniższej Rangi ze wszystkich swoich slotów",
       "kr_sha256": "305f1c0026c6be546cd19016913b427acd538ffeacd4987512a8f7017a132922",
       "en_sha256": "945afc254cc3c7101fd91b958292e6f14a0886573c67d1234a8bfdaca3614701",
       "origin": "ai"
@@ -115,13 +115,13 @@
       "en_sha256": "b12075ac7a57a26acbeac376487c2930835903824b71f8e0383bb7e147feacce"
     },
     "dataList[id=1010503].levelList[level=3].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Nakłada 4 Wstrząsu",
+      "pl": "[OnSucceedAttack] Nakłada 4 Drżenia",
       "kr_sha256": "ed7f2cde815d2d5cb69d23b9778d5d57dea5dee23ae7548f1dc411cf4c894ff7",
       "en_sha256": "a94f42b5896e04117813907308dfef524e933ff403e0f52c4e65f837a63f377f",
       "origin": "ai"
     },
     "dataList[id=1010503].levelList[level=3].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] Jeżeli Umiejętność zużyła Licznik Wstrząsu, wywołuje Wybuch Wstrząsu",
+      "pl": "[OnSucceedAttack] Jeżeli Umiejętność zużyła Licznik Drżenia, wywołuje Wybuch Drżenia",
       "kr_sha256": "53488007fa1461e251eae38eea101a765898ddcc6cf7d2dcc1c2e0cd3bc23d87",
       "en_sha256": "5860f2535d25f49e2461efefc3439ef177b29d639a80182d5eeb1c77976b04d2",
       "origin": "ai"
@@ -133,13 +133,13 @@
       "origin": "ai"
     },
     "dataList[id=1010503].levelList[level=3].coinlist[#2].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] Jeżeli Umiejętność zużyła Licznik Wstrząsu, wywołuje Wybuch Wstrząsu",
+      "pl": "[OnSucceedAttack] Jeżeli Umiejętność zużyła Licznik Drżenia, wywołuje Wybuch Drżenia",
       "kr_sha256": "53488007fa1461e251eae38eea101a765898ddcc6cf7d2dcc1c2e0cd3bc23d87",
       "en_sha256": "5860f2535d25f49e2461efefc3439ef177b29d639a80182d5eeb1c77976b04d2",
       "origin": "ai"
     },
     "dataList[id=1010503].levelList[level=3].desc": {
-      "pl": "[WhenUse] Odrzuca 1 Umiejętność najniższej Rangi ze wszystkich swoich slotów.\n[WhenUse] Zużywa 10 Licznika Wstrząsu, by zyskać Moc Monet +1",
+      "pl": "[WhenUse] Odrzuca 1 Umiejętność najniższej Rangi ze wszystkich swoich slotów.\n[WhenUse] Zużywa 10 Licznika Drżenia, by zyskać Moc Monet +1",
       "kr_sha256": "ea9b73a9a73af9ad406023f1fc7d1ce8cea41312cee617467051049adba85bdc",
       "en_sha256": "a90800a3a9c18f7c4be98c7a0d4587456ce4c2cafad9c5501f7ae7c61ac325e3",
       "origin": "ai"
@@ -150,13 +150,13 @@
       "en_sha256": "8004317ed29bac1045394dab61214b4b23952ac0cc85934c2514bd675765fd1b"
     },
     "dataList[id=1010503].levelList[level=4].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Nakłada 4 Wstrząsu",
+      "pl": "[OnSucceedAttack] Nakłada 4 Drżenia",
       "kr_sha256": "ed7f2cde815d2d5cb69d23b9778d5d57dea5dee23ae7548f1dc411cf4c894ff7",
       "en_sha256": "a94f42b5896e04117813907308dfef524e933ff403e0f52c4e65f837a63f377f",
       "origin": "ai"
     },
     "dataList[id=1010503].levelList[level=4].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] Jeżeli Umiejętność zużyła Licznik Wstrząsu, wywołuje Wybuch Wstrząsu",
+      "pl": "[OnSucceedAttack] Jeżeli Umiejętność zużyła Licznik Drżenia, wywołuje Wybuch Drżenia",
       "kr_sha256": "53488007fa1461e251eae38eea101a765898ddcc6cf7d2dcc1c2e0cd3bc23d87",
       "en_sha256": "5860f2535d25f49e2461efefc3439ef177b29d639a80182d5eeb1c77976b04d2",
       "origin": "ai"
@@ -168,13 +168,13 @@
       "origin": "ai"
     },
     "dataList[id=1010503].levelList[level=4].coinlist[#2].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] Jeżeli Umiejętność zużyła Licznik Wstrząsu, wywołuje Wybuch Wstrząsu",
+      "pl": "[OnSucceedAttack] Jeżeli Umiejętność zużyła Licznik Drżenia, wywołuje Wybuch Drżenia",
       "kr_sha256": "53488007fa1461e251eae38eea101a765898ddcc6cf7d2dcc1c2e0cd3bc23d87",
       "en_sha256": "5860f2535d25f49e2461efefc3439ef177b29d639a80182d5eeb1c77976b04d2",
       "origin": "ai"
     },
     "dataList[id=1010503].levelList[level=4].desc": {
-      "pl": "[WhenUse] Odrzuca 1 Umiejętność najniższej Rangi ze wszystkich swoich slotów.\n[WhenUse] Zużywa 10 Licznika Wstrząsu, by zyskać Moc Monet +2",
+      "pl": "[WhenUse] Odrzuca 1 Umiejętność najniższej Rangi ze wszystkich swoich slotów.\n[WhenUse] Zużywa 10 Licznika Drżenia, by zyskać Moc Monet +2",
       "kr_sha256": "a1a976fd64d33f7c4417e0eb386310bbc9795b337114f66d70cebe6b26acdf1a",
       "en_sha256": "f7871279c9c48be3837babcbec2cdf784ce2321e48dafb7d248cf9013f486b23",
       "origin": "ai"
@@ -207,13 +207,13 @@
       "en_sha256": "c8d3fc567bbcbf384407a4ca279787fdb6e73932155e962e562507acfbf53094"
     },
     "dataList[id=1010601].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Zyskuje +2 Licznika Ładowania",
+      "pl": "[OnSucceedAttack] Zyskuje +2 Licznika Ładunku",
       "kr_sha256": "393fc49561f7934359e243562ff1cec0c82d4406a88905f5c231a8be24cf1be7",
       "en_sha256": "2fdd109b1732369008e8d08aae74830fd6d30b9a7a4116d1ff09278268a1f079",
       "origin": "ai"
     },
     "dataList[id=1010601].levelList[level=1].desc": {
-      "pl": "[WhenUse] Zyskuje +2 Licznika Ładowania",
+      "pl": "[WhenUse] Zyskuje +2 Licznika Ładunku",
       "kr_sha256": "be0f5f9c488fc6544714e53e695d6b954c92e1e56cbc89eeee2c1afddd8f76c0",
       "en_sha256": "ac1afd9ec3e2785c329f72e0241c6957028bd33b2552e63b9bdd91d27f7aee28",
       "origin": "ai"
@@ -224,19 +224,19 @@
       "en_sha256": "c2dace495dc653be4e790dbefd09779fd226d807c1fa4e174745626405b34a46"
     },
     "dataList[id=1010601].levelList[level=2].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Zyskuje +2 Licznika Ładowania",
+      "pl": "[OnSucceedAttack] Zyskuje +2 Licznika Ładunku",
       "kr_sha256": "393fc49561f7934359e243562ff1cec0c82d4406a88905f5c231a8be24cf1be7",
       "en_sha256": "2fdd109b1732369008e8d08aae74830fd6d30b9a7a4116d1ff09278268a1f079",
       "origin": "ai"
     },
     "dataList[id=1010601].levelList[level=2].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttackHead] Nakłada 2 Rozdarcia",
+      "pl": "[OnSucceedAttackHead] Nakłada 2 Rozerwania",
       "kr_sha256": "0e2ca768f2f7825836552ee0771d13c3b3a0b4e661aa37f0ec89bf49f32fbc16",
       "en_sha256": "55d80a39375df37e25f9a668bdb37810e8d80d817f368b72c6c6d49dad30b41f",
       "origin": "ai"
     },
     "dataList[id=1010601].levelList[level=2].desc": {
-      "pl": "[WhenUse] Zyskuje +2 Licznika Ładowania",
+      "pl": "[WhenUse] Zyskuje +2 Licznika Ładunku",
       "kr_sha256": "be0f5f9c488fc6544714e53e695d6b954c92e1e56cbc89eeee2c1afddd8f76c0",
       "en_sha256": "ac1afd9ec3e2785c329f72e0241c6957028bd33b2552e63b9bdd91d27f7aee28",
       "origin": "ai"
@@ -247,19 +247,19 @@
       "en_sha256": "c2dace495dc653be4e790dbefd09779fd226d807c1fa4e174745626405b34a46"
     },
     "dataList[id=1010601].levelList[level=4].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Zyskuje +2 Licznika Ładowania",
+      "pl": "[OnSucceedAttack] Zyskuje +2 Licznika Ładunku",
       "kr_sha256": "393fc49561f7934359e243562ff1cec0c82d4406a88905f5c231a8be24cf1be7",
       "en_sha256": "2fdd109b1732369008e8d08aae74830fd6d30b9a7a4116d1ff09278268a1f079",
       "origin": "ai"
     },
     "dataList[id=1010601].levelList[level=4].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] Nakłada 2 Rozdarcia",
+      "pl": "[OnSucceedAttack] Nakłada 2 Rozerwania",
       "kr_sha256": "5e2c6054d380d65486e4c857079f99ec154e4616f59cfff361c8d4025a63f426",
       "en_sha256": "6a691c8c776c7a2cbec13e2bf5e7db9a0cad8e5a9cd92680f33fd55fc157eb35",
       "origin": "ai"
     },
     "dataList[id=1010601].levelList[level=4].desc": {
-      "pl": "[WhenUse] Zyskuje +2 Licznika Ładowania\nPrzy 10+ Licznika Ładowania Moc Monet +2",
+      "pl": "[WhenUse] Zyskuje +2 Licznika Ładunku\nPrzy 10+ Licznika Ładunku Moc Monet +2",
       "kr_sha256": "5f7c58af2d7aa36f74e6b3e515f166321aedb60979c97b5943a98e81072ef414",
       "en_sha256": "c542d176f59a3e92b2e5461066e4b78b670d1240ac8fc93f2a435390deffd2ba",
       "origin": "ai"
@@ -276,13 +276,13 @@
       "origin": "ai"
     },
     "dataList[id=1010602].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Nakłada 3 Rozdarcia",
+      "pl": "[OnSucceedAttack] Nakłada 3 Rozerwania",
       "kr_sha256": "e59dade59d8d046842dda56dc1bb4fa658fa8e0412fc7db9677a49aab3a59d32",
       "en_sha256": "da587981f0ca2a8daae97080635c6a404594603b800202e1785ff7f212f997cb",
       "origin": "ai"
     },
     "dataList[id=1010602].levelList[level=1].desc": {
-      "pl": "[WhenUse] Zyskuje +5 Licznika Ładowania",
+      "pl": "[WhenUse] Zyskuje +5 Licznika Ładunku",
       "kr_sha256": "1b436e0f832e20233f5ae0146f4f8aa6c9c0ccded7610233f5f9d905846e5679",
       "en_sha256": "ae98514ad12e1bf993c2d7ff8a39831951a9dc9917019032903fb83365f94545",
       "origin": "ai"
@@ -299,19 +299,19 @@
       "origin": "ai"
     },
     "dataList[id=1010602].levelList[level=2].coinlist[#1].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Nakłada 3 Rozdarcia",
+      "pl": "[OnSucceedAttack] Nakłada 3 Rozerwania",
       "kr_sha256": "e59dade59d8d046842dda56dc1bb4fa658fa8e0412fc7db9677a49aab3a59d32",
       "en_sha256": "da587981f0ca2a8daae97080635c6a404594603b800202e1785ff7f212f997cb",
       "origin": "ai"
     },
     "dataList[id=1010602].levelList[level=2].coinlist[#1].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] Przy 10+ Licznika Ładowania nakłada 3 Rozdarcia",
+      "pl": "[OnSucceedAttack] Przy 10+ Licznika Ładunku nakłada 3 Rozerwania",
       "kr_sha256": "1e0846bce213d295d50fd7243c37d719fb644ee76dd31b13563ffc0b68f57280",
       "en_sha256": "a37ecf943bc52acd4ba749da0e45b278016ad1600d6d8851a92ce6430101168e",
       "origin": "ai"
     },
     "dataList[id=1010602].levelList[level=2].desc": {
-      "pl": "[WhenUse] Zyskuje +6 Licznika Ładowania\nPrzy 10+ Licznika Ładowania Moc Monet +1",
+      "pl": "[WhenUse] Zyskuje +6 Licznika Ładunku\nPrzy 10+ Licznika Ładunku Moc Monet +1",
       "kr_sha256": "a83da6ea74409972cf05d159080a59bd24d3ca19e6b41c9a176796e61162c2d3",
       "en_sha256": "cc89720f659e521db89bd0709250fa7d7acde56407e747161eda3f874c866c2f",
       "origin": "ai"
@@ -328,19 +328,19 @@
       "origin": "ai"
     },
     "dataList[id=1010602].levelList[level=4].coinlist[#1].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Nakłada 3 Rozdarcia",
+      "pl": "[OnSucceedAttack] Nakłada 3 Rozerwania",
       "kr_sha256": "e59dade59d8d046842dda56dc1bb4fa658fa8e0412fc7db9677a49aab3a59d32",
       "en_sha256": "da587981f0ca2a8daae97080635c6a404594603b800202e1785ff7f212f997cb",
       "origin": "ai"
     },
     "dataList[id=1010602].levelList[level=4].coinlist[#1].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] Przy 10+ Licznika Ładowania nakłada 3 Rozdarcia i +2 Licznika Rozdarcia",
+      "pl": "[OnSucceedAttack] Przy 10+ Licznika Ładunku nakłada 3 Rozerwania i +2 Licznika Rozerwania",
       "kr_sha256": "93b3a219e3da275ff5d270ae603eac2db93cbd06d794481cb6c1d6a5de5dff3f",
       "en_sha256": "215ee9af0d3fa4c6dd117ac3eb51b80d2e8222a899baa58441c8d8240ad9885c",
       "origin": "ai"
     },
     "dataList[id=1010602].levelList[level=4].desc": {
-      "pl": "[WhenUse] Zyskuje +7 Licznika Ładowania\nPrzy 10+ Licznika Ładowania Moc Monet +1",
+      "pl": "[WhenUse] Zyskuje +7 Licznika Ładunku\nPrzy 10+ Licznika Ładunku Moc Monet +1",
       "kr_sha256": "d94e63d532b0b9efc1e381ca495048186c2c876df0c5ef566e0b22ce8b6d6d20",
       "en_sha256": "981a378d524f97ea929141a7f5875a96326b5b70a2ada09f4b6e45deb93c54bb",
       "origin": "ai"
@@ -351,25 +351,25 @@
       "en_sha256": "4b063c9ee26c066f58e6e31991a98800e59973a95c4cf135e4c2a92317fbce27"
     },
     "dataList[id=1010603].levelList[level=3].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttackHead] Nakłada 1 Rozdarcia",
+      "pl": "[OnSucceedAttackHead] Nakłada 1 Rozerwania",
       "kr_sha256": "5061289d28f944bab63abeb751e36042c2efde1af10b0f935d90e5399d4289f3",
       "en_sha256": "fe496874a840e2daa96d7b21e1990e94082974d136ae8a71b88003de708acf16",
       "origin": "ai"
     },
     "dataList[id=1010603].levelList[level=3].coinlist[#1].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttackHead] Nakłada 1 Rozdarcia",
+      "pl": "[OnSucceedAttackHead] Nakłada 1 Rozerwania",
       "kr_sha256": "5061289d28f944bab63abeb751e36042c2efde1af10b0f935d90e5399d4289f3",
       "en_sha256": "fe496874a840e2daa96d7b21e1990e94082974d136ae8a71b88003de708acf16",
       "origin": "ai"
     },
     "dataList[id=1010603].levelList[level=3].coinlist[#2].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Nakłada 2 Rozdarcia za każde 5 Licznika Ładowania zużytego przez Umiejętność (maks. 6)",
+      "pl": "[OnSucceedAttack] Nakłada 2 Rozerwania za każde 5 Licznika Ładunku zużytego przez Umiejętność (maks. 6)",
       "kr_sha256": "b6a52e60be28228003ab2ac9c8c8d08275e2c11390950e32573e8911c25a5978",
       "en_sha256": "b40b7dc057a91e720ee684799ee8b0f93fb0b2ff5bd8492c7a6dbc9ed3c1baa7",
       "origin": "ai"
     },
     "dataList[id=1010603].levelList[level=3].coinlist[#2].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] Jeżeli Umiejętność zużyła przy użyciu 15 Licznika Ładowania, nakłada 2 Pęknięcia Wymiaru",
+      "pl": "[OnSucceedAttack] Jeżeli Umiejętność zużyła przy użyciu 15 Licznika Ładunku, nakłada 2 Pęknięcia Wymiaru",
       "kr_sha256": "4f6a8dbbfc0f50189772308d511537cb13aec5f2e16a0e874358bad4d259185a",
       "en_sha256": "42b08a7ded905887e6c5fa53fd694fd046a760f3eaac035815f9b27726f1fe19",
       "origin": "ai"
@@ -381,7 +381,7 @@
       "origin": "ai"
     },
     "dataList[id=1010603].levelList[level=3].desc": {
-      "pl": "[WhenUse] Przy mniej niż 15 Licznika Ładowania zużywa 10 Licznika Ładowania, by zyskać Moc Monet +1\n[WhenUse] Zużywa 15 Licznika Ładowania, by zyskać Moc Monet +2",
+      "pl": "[WhenUse] Przy mniej niż 15 Licznika Ładunku zużywa 10 Licznika Ładunku, by zyskać Moc Monet +1\n[WhenUse] Zużywa 15 Licznika Ładunku, by zyskać Moc Monet +2",
       "kr_sha256": "898f38ac4b042868aca3176bf7bdb0a4210aa150de029dbcbd5dd18008b77a6f",
       "en_sha256": "992d6bffa58748b12c9eb9954db6f323ff65d027fb041f414149c5b85cd6dd83",
       "origin": "ai"
@@ -392,25 +392,25 @@
       "en_sha256": "5db65b0a4b1854b8c228b874bab459fbfeaa78bd83a2826ca6628908cb40d5f6"
     },
     "dataList[id=1010603].levelList[level=4].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttackHead] Nakłada 1 Rozdarcia",
+      "pl": "[OnSucceedAttackHead] Nakłada 1 Rozerwania",
       "kr_sha256": "5061289d28f944bab63abeb751e36042c2efde1af10b0f935d90e5399d4289f3",
       "en_sha256": "fe496874a840e2daa96d7b21e1990e94082974d136ae8a71b88003de708acf16",
       "origin": "ai"
     },
     "dataList[id=1010603].levelList[level=4].coinlist[#1].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttackHead] Nakłada 1 Rozdarcia",
+      "pl": "[OnSucceedAttackHead] Nakłada 1 Rozerwania",
       "kr_sha256": "5061289d28f944bab63abeb751e36042c2efde1af10b0f935d90e5399d4289f3",
       "en_sha256": "fe496874a840e2daa96d7b21e1990e94082974d136ae8a71b88003de708acf16",
       "origin": "ai"
     },
     "dataList[id=1010603].levelList[level=4].coinlist[#2].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Nakłada 3 Rozdarcia za każde 5 Licznika Ładowania zużytego przez Umiejętność (maks. 9)",
+      "pl": "[OnSucceedAttack] Nakłada 3 Rozerwania za każde 5 Licznika Ładunku zużytego przez Umiejętność (maks. 9)",
       "kr_sha256": "35c922210471e312b07918b6b127dc3b8bbdad5515e4b5913e5f1a67fa5991ad",
       "en_sha256": "70465ff1d6a813fd96a03faf8db51028a839488b683619df2e3a6e4213ce7c0c",
       "origin": "ai"
     },
     "dataList[id=1010603].levelList[level=4].coinlist[#2].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] Jeżeli Umiejętność zużyła przy użyciu 15 Licznika Ładowania, nakłada 2 Pęknięcia Wymiaru",
+      "pl": "[OnSucceedAttack] Jeżeli Umiejętność zużyła przy użyciu 15 Licznika Ładunku, nakłada 2 Pęknięcia Wymiaru",
       "kr_sha256": "4f6a8dbbfc0f50189772308d511537cb13aec5f2e16a0e874358bad4d259185a",
       "en_sha256": "42b08a7ded905887e6c5fa53fd694fd046a760f3eaac035815f9b27726f1fe19",
       "origin": "ai"
@@ -422,7 +422,7 @@
       "origin": "ai"
     },
     "dataList[id=1010603].levelList[level=4].desc": {
-      "pl": "[WhenUse] Przy mniej niż 15 Licznika Ładowania zużywa 10 Licznika Ładowania, by zyskać Moc Monet +1\n[WhenUse] Zużywa 15 Licznika Ładowania, by zyskać Moc Monet +2\n[BeforeAttack] Jeżeli zużyto 15 Licznika Ładowania, nakłada +3 Licznika Rozdarcia",
+      "pl": "[WhenUse] Przy mniej niż 15 Licznika Ładunku zużywa 10 Licznika Ładunku, by zyskać Moc Monet +1\n[WhenUse] Zużywa 15 Licznika Ładunku, by zyskać Moc Monet +2\n[BeforeAttack] Jeżeli zużyto 15 Licznika Ładunku, nakłada +3 Licznika Rozerwania",
       "kr_sha256": "9ad8a06ae2d50b05dd470e28dea2a608fb598f406bb1f54dd0279492980b1e1d",
       "en_sha256": "ddf71a71347322ea32a9fecff99ffdd518c7b42169186916ab9cc7dec6eb636c",
       "origin": "ai"
@@ -433,7 +433,7 @@
       "en_sha256": "5db65b0a4b1854b8c228b874bab459fbfeaa78bd83a2826ca6628908cb40d5f6"
     },
     "dataList[id=1010604].levelList[level=1].desc": {
-      "pl": "Moc Bazowa +1 za każde 5 Licznika Ładowania (maks. 2)",
+      "pl": "Moc Bazowa +1 za każde 5 Licznika Ładunku (maks. 2)",
       "kr_sha256": "a8abad395d74d32f1f2094178da00c46c7dc50b79488901d3444c87bb8bde2aa",
       "en_sha256": "0641b7872ceb494cd11757a9681a99953f393d2c7e9b762a95fc1982fedbfff7",
       "origin": "ai"
@@ -444,7 +444,7 @@
       "en_sha256": "dc2dd1708364dc3abef3be68a8021bf230ca2df0d69e21cf47ff2d68764b6c8e"
     },
     "dataList[id=1010604].levelList[level=4].desc": {
-      "pl": "Moc Bazowa +1 za każde 5 Licznika Ładowania (maks. 2)\n[OnSucceedEvade] W następnej turze, gdy Umiejętność po raz pierwszy nadaje Rozdarcie, nadaje o 1 więcej Rozdarcia (maks. +3 na turę)",
+      "pl": "Moc Bazowa +1 za każde 5 Licznika Ładunku (maks. 2)\n[OnSucceedEvade] W następnej turze, gdy Umiejętność po raz pierwszy nadaje Rozerwanie, nadaje o 1 więcej Rozerwania (maks. +3 na turę)",
       "kr_sha256": "27add02572690a002de455c6253df3df75f2a059c8c0ec052ee4b05ab9dba5a5",
       "en_sha256": "ae2335a412602453d9b138e697639f7eb90d9bc30d94c1003e38a9b12e9a2058",
       "origin": "ai"
@@ -2273,7 +2273,7 @@
       "origin": "ai"
     },
     "dataList[id=1011303].levelList[level=3].coinlist[#0].coindescs[#2].desc": {
-      "pl": "Jeżeli głównym celem jest sojusznik, aktywują się następujące efekty:\n- Odporność głównego celu na Kłucie staje się Zabójcza dla tego ataku",
+      "pl": "Jeżeli głównym celem jest sojusznik, aktywują się następujące efekty:\n- Odporność głównego celu na Przebicie staje się Zabójcza dla tego ataku",
       "kr_sha256": "790072c4552df335e4d98612114d0942b0508862c043359ce4e8f46719d5d68a",
       "en_sha256": "0f268fcbc1e61149fa5306e3fd7a43767a8c5688db8b5a1e6bb1c54966b1a208",
       "origin": "ai"
@@ -2380,7 +2380,7 @@
       "origin": "ai"
     },
     "dataList[id=1011303].levelList[level=4].coinlist[#0].coindescs[#2].desc": {
-      "pl": "Jeżeli głównym celem jest sojusznik, aktywują się następujące efekty:\n- Odporność głównego celu na Kłucie staje się Zabójcza dla tego ataku",
+      "pl": "Jeżeli głównym celem jest sojusznik, aktywują się następujące efekty:\n- Odporność głównego celu na Przebicie staje się Zabójcza dla tego ataku",
       "kr_sha256": "790072c4552df335e4d98612114d0942b0508862c043359ce4e8f46719d5d68a",
       "en_sha256": "0f268fcbc1e61149fa5306e3fd7a43767a8c5688db8b5a1e6bb1c54966b1a208",
       "origin": "ai"
@@ -3007,7 +3007,7 @@
       "origin": "ai"
     },
     "dataList[id=1011501].levelList[level=1].desc": {
-      "pl": "(75-[KarmaOfIndexAlly]/2)% szans na pojawienie się broni Obuchowej\n- Monety broni Obuchowej zadają +10% obrażeń\nJeżeli ta Umiejętność jest oznaczona [IndexPrescriptTargetMarkToEnemy], zadaje +15% obrażeń\n[WhenUse] Zamienia w [SuperCoin] tyle monet, ile wynosi ([UnlockBuff_Base] stopień - 1), zaczynając od ostatniej\n[WhenUse] Zyskuje +1 Licznika [Breath]",
+      "pl": "(75-[KarmaOfIndexAlly]/2)% szans na pojawienie się broni obuchowej\n- Monety broni obuchowej zadają +10% obrażeń\nJeżeli ta Umiejętność jest oznaczona [IndexPrescriptTargetMarkToEnemy], zadaje +15% obrażeń\n[WhenUse] Zamienia w [SuperCoin] tyle monet, ile wynosi ([UnlockBuff_Base] stopień - 1), zaczynając od ostatniej\n[WhenUse] Zyskuje +1 Licznika [Breath]",
       "kr_sha256": "38a3f1824c56fdee754119e1fcce07d2fd8b910fe09338a9be06b08d083aae58",
       "en_sha256": "4db5230dd0428bdccfb394235390abc9493d8e55a01b1531ed1ae3bcb7ccce59",
       "origin": "ai"
@@ -3030,7 +3030,7 @@
       "origin": "ai"
     },
     "dataList[id=1011501].levelList[level=2].desc": {
-      "pl": "(75-[KarmaOfIndexAlly]/2)% szans na pojawienie się broni Obuchowej\n- Monety broni Obuchowej zadają +10% obrażeń\nJeżeli ta Umiejętność jest oznaczona [IndexPrescriptTargetMarkToEnemy], zadaje +15% obrażeń\n<style=\"highlight\">Przy 6+ sumy [Breath] tej jednostki i [Sinking] celu, Moc Monet +1</style>\n[WhenUse] Zamienia w [SuperCoin] tyle monet, ile wynosi ([UnlockBuff_Base] stopień - 1), zaczynając od ostatniej\n[WhenUse] Zyskuje +<style=\"highlight\">2</style> Licznika [Breath]",
+      "pl": "(75-[KarmaOfIndexAlly]/2)% szans na pojawienie się broni obuchowej\n- Monety broni obuchowej zadają +10% obrażeń\nJeżeli ta Umiejętność jest oznaczona [IndexPrescriptTargetMarkToEnemy], zadaje +15% obrażeń\n<style=\"highlight\">Przy 6+ sumy [Breath] tej jednostki i [Sinking] celu, Moc Monet +1</style>\n[WhenUse] Zamienia w [SuperCoin] tyle monet, ile wynosi ([UnlockBuff_Base] stopień - 1), zaczynając od ostatniej\n[WhenUse] Zyskuje +<style=\"highlight\">2</style> Licznika [Breath]",
       "kr_sha256": "302a3298e90084058b7d6f6caff58d4373ee7ac52896ea9ee264421ea6e48b3f",
       "en_sha256": "cbd0b5e979e2ebc72d98382c91ee2418270a4a2ff51998e9fa5b94c411f48729",
       "origin": "ai"
@@ -3053,7 +3053,7 @@
       "origin": "ai"
     },
     "dataList[id=1011501].levelList[level=4].desc": {
-      "pl": "(75-[KarmaOfIndexAlly]/2)% szans na pojawienie się broni Obuchowej\n- Monety broni Obuchowej zadają <style=\"highlight\">+15%</style> obrażeń\nJeżeli ta Umiejętność jest oznaczona [IndexPrescriptTargetMarkToEnemy], <style=\"highlight\">Moc Starcia +1</style> i zadaje <style=\"highlight\">+20%</style> obrażeń\n<style=\"highlight\">Moc Monet +1 za każde 6 sumy [Breath] tej jednostki i [Sinking] celu (maks. 2)</style>\n[WhenUse] Zamienia w [SuperCoin] tyle monet, ile wynosi ([UnlockBuff_Base] stopień - 1), zaczynając od ostatniej\n[WhenUse] Zyskuje + 2 Licznika [Breath]",
+      "pl": "(75-[KarmaOfIndexAlly]/2)% szans na pojawienie się broni obuchowej\n- Monety broni obuchowej zadają <style=\"highlight\">+15%</style> obrażeń\nJeżeli ta Umiejętność jest oznaczona [IndexPrescriptTargetMarkToEnemy], <style=\"highlight\">Moc Starcia +1</style> i zadaje <style=\"highlight\">+20%</style> obrażeń\n<style=\"highlight\">Moc Monet +1 za każde 6 sumy [Breath] tej jednostki i [Sinking] celu (maks. 2)</style>\n[WhenUse] Zamienia w [SuperCoin] tyle monet, ile wynosi ([UnlockBuff_Base] stopień - 1), zaczynając od ostatniej\n[WhenUse] Zyskuje + 2 Licznika [Breath]",
       "kr_sha256": "1fdad47c10f84680e457a789aff1e3276c17b57fe439a4f78bf3d6599f8d5f99",
       "en_sha256": "46b257ee0d5b983ad7644bd6262126fd80ee20955b3c56fb25563233632b261a",
       "origin": "ai"
@@ -3082,7 +3082,7 @@
       "origin": "ai"
     },
     "dataList[id=1011502].levelList[level=1].desc": {
-      "pl": "(75-[KarmaOfIndexAlly]/2)% szans na pojawienie się broni Kłutej\n- Monety broni Kłutej zadają +10% obrażeń\nJeżeli ta Umiejętność jest oznaczona [IndexPrescriptTargetMarkToEnemy], Moc Starcia +1\n[WhenUse] Zamienia w [SuperCoin] tyle monet, ile wynosi [UnlockBuff_Base] stopień, zaczynając od ostatniej\n[WhenUse] Zyskuje 3 [Breath]",
+      "pl": "(75-[KarmaOfIndexAlly]/2)% szans na pojawienie się broni przebijającej\n- Monety broni przebijającej zadają +10% obrażeń\nJeżeli ta Umiejętność jest oznaczona [IndexPrescriptTargetMarkToEnemy], Moc Starcia +1\n[WhenUse] Zamienia w [SuperCoin] tyle monet, ile wynosi [UnlockBuff_Base] stopień, zaczynając od ostatniej\n[WhenUse] Zyskuje 3 [Breath]",
       "kr_sha256": "e488d75c22569b989ec6f1ff71b28eacbefde81a610a2d0212c92e6bff86bd02",
       "en_sha256": "8240a12a83d88edf0b39b18accd062288121d10110ff0ee9283abffecac5c480",
       "origin": "ai"
@@ -3111,7 +3111,7 @@
       "origin": "ai"
     },
     "dataList[id=1011502].levelList[level=2].desc": {
-      "pl": "(75-[KarmaOfIndexAlly]/2)% szans na pojawienie się broni Kłutej\n- Monety broni Kłutej zadają +10% obrażeń\nJeżeli ta Umiejętność jest oznaczona [IndexPrescriptTargetMarkToEnemy], Moc Starcia +1\n<style=\"highlight\">Przy 6+ sumy [Breath] tej jednostki i [Sinking] celu, Moc Monet +1</style>\n[WhenUse] Zamienia w [SuperCoin] tyle monet, ile wynosi [UnlockBuff_Base] stopień, zaczynając od ostatniej\n[WhenUse] Zyskuje 3 [Breath]",
+      "pl": "(75-[KarmaOfIndexAlly]/2)% szans na pojawienie się broni przebijającej\n- Monety broni przebijającej zadają +10% obrażeń\nJeżeli ta Umiejętność jest oznaczona [IndexPrescriptTargetMarkToEnemy], Moc Starcia +1\n<style=\"highlight\">Przy 6+ sumy [Breath] tej jednostki i [Sinking] celu, Moc Monet +1</style>\n[WhenUse] Zamienia w [SuperCoin] tyle monet, ile wynosi [UnlockBuff_Base] stopień, zaczynając od ostatniej\n[WhenUse] Zyskuje 3 [Breath]",
       "kr_sha256": "a3a08f9c6bc535dbc08223a2f15ad47f9e8a1dac67e84d61f3c1567497d21598",
       "en_sha256": "55286dda2345e61d09304ec09e436a40bcd66aaabed26a29fec40826a9e9e5dc",
       "origin": "ai"
@@ -3140,7 +3140,7 @@
       "origin": "ai"
     },
     "dataList[id=1011502].levelList[level=4].desc": {
-      "pl": "(75-[KarmaOfIndexAlly]/2)% szans na pojawienie się broni Kłutej\n- Monety broni Kłutej zadają <style=\"highlight\">+15%</style> obrażeń\nJeżeli ta Umiejętność jest oznaczona [IndexPrescriptTargetMarkToEnemy], <style=\"highlight\">Moc Końcowa +1</style>\n<style=\"highlight\">Moc Monet +1 za każde 6 sumy [Breath] tej jednostki i [Sinking] celu (maks. 2)</style>\n[WhenUse] Zamienia w [SuperCoin] tyle monet, ile wynosi [UnlockBuff_Base] stopień, zaczynając od ostatniej\n[WhenUse] Zyskuje 3 [Breath]",
+      "pl": "(75-[KarmaOfIndexAlly]/2)% szans na pojawienie się broni przebijającej\n- Monety broni przebijającej zadają <style=\"highlight\">+15%</style> obrażeń\nJeżeli ta Umiejętność jest oznaczona [IndexPrescriptTargetMarkToEnemy], <style=\"highlight\">Moc Końcowa +1</style>\n<style=\"highlight\">Moc Monet +1 za każde 6 sumy [Breath] tej jednostki i [Sinking] celu (maks. 2)</style>\n[WhenUse] Zamienia w [SuperCoin] tyle monet, ile wynosi [UnlockBuff_Base] stopień, zaczynając od ostatniej\n[WhenUse] Zyskuje 3 [Breath]",
       "kr_sha256": "d69d328bd979831be5c6e1fc687731ef4e1d334dbdb24500e29d9fa99bea8557",
       "en_sha256": "594e0b51ef67d42690349fcf2e41f2aa5cc73e67873f2f035522568df9806338",
       "origin": "ai"
@@ -4124,7 +4124,7 @@
       "origin": "ai"
     },
     "dataList[id=1011705].levelList[level=3].coinlist[#0].coindescs[#4].desc": {
-      "pl": "[OnSucceedAttack] Zadaje obrażenia Obuchem równe ([MoodooJoesu] × 4)% ostatecznych obrażeń tej monety (maks. 16%; zaokrąglone w dół)",
+      "pl": "[OnSucceedAttack] Zadaje obrażenia Uderzeniem równe ([MoodooJoesu] × 4)% ostatecznych obrażeń tej monety (maks. 16%; zaokrąglone w dół)",
       "kr_sha256": "782bcd7c6f5b5e24694f674c55654ac20b0193088f93c40b58f109567ef4bc66",
       "en_sha256": "e279c3f6749dd9c411fcbd930db65399296df002553cfe243e18b92bf9b4db22",
       "origin": "ai"
@@ -4166,7 +4166,7 @@
       "origin": "ai"
     },
     "dataList[id=1011705].levelList[level=4].coinlist[#0].coindescs[#4].desc": {
-      "pl": "[OnSucceedAttack] Zadaje obrażenia Obuchem równe ([MoodooJoesu] × <style=\"highlight\">5</style>)% ostatecznych obrażeń tej monety (maks. <style=\"highlight\">20%</style>; zaokrąglone w dół)",
+      "pl": "[OnSucceedAttack] Zadaje obrażenia Uderzeniem równe ([MoodooJoesu] × <style=\"highlight\">5</style>)% ostatecznych obrażeń tej monety (maks. <style=\"highlight\">20%</style>; zaokrąglone w dół)",
       "kr_sha256": "0dec90a148c7305082241079faa3873482528e8fc1ef8e107d26a8b6427fff48",
       "en_sha256": "ae0cbc96875b0ac033b8d7fe85a491f0ead85421b9f683fe028a3ae9653cbcdc",
       "origin": "ai"

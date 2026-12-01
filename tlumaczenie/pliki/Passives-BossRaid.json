@@ -117,7 +117,7 @@
       "origin": "ai"
     },
     "dataList[id=501201].flavor": {
-      "pl": "Szermierka Ojczyzny, tradycyjna sztuka miecza przekazywana w Korp. S, dzieli się także na trzy gałęzie: Sal, Pi i Ppyeo.\nW jej naukach przekazywane są również techniki do siekania i przecinania gigantycznych istot takich jak Sangu.\nAby w pełni je wykonać, szermierz musi dzierżyć wielki hwando, zdolny znieść obciążenie tych technik.",
+      "pl": "Szermierka Ojczyzny, tradycyjna sztuka miecza przekazywana w S Corp., dzieli się także na trzy gałęzie: Sal, Pi i Ppyeo.\nW jej naukach przekazywane są również techniki do siekania i przecinania gigantycznych istot takich jak Sangu.\nAby w pełni je wykonać, szermierz musi dzierżyć wielki hwando, zdolny znieść obciążenie tych technik.",
       "kr_sha256": "c9b7d1196b164137b7ee3aad4b78a7c3e901acb71a221183e3da0bd499986dd2",
       "en_sha256": "0402cbcea1e049807f138b99d5c1be62a3612796e11b685683b17e8ad9b613ba",
       "origin": "ai"
@@ -134,7 +134,7 @@
       "origin": "ai"
     },
     "dataList[id=501202].flavor": {
-      "pl": "Wschodnie Pancerze Warstride to broń, którą się raczej „pilotuje”, niż „zakłada”, a Brigandyna Dujeong Korp. S jest jedną z nich.\nPodobnie jak skafandry Pancerza Napędowego Korp. R czy pełne zbroje płytowe zachodnich rycerzy, Brigandyna Dujeong gwałtownie podnosi zdolności bojowe użytkownika w ataku i obronie.\nJednak pancerze o tak znakomitych osiągach nie są łatwo dostępne. Każdy z nich ma inne metody obsługi, a do działania wymagają osobnego paliwa.\nNiemniej pewne jest jedno: tak jak w przypadku skafandrow Pancerza Napędowego, pełnych zbroi płytowych i innych pancerzy Warstride, gdy tylko pilot oswoi się z rozszerzonym zasięgiem i wzmocnioną mocą wyjściową Brigandyny Dujeong, siła zabijania na polu bitwy rośnie skokowo.",
+      "pl": "Wschodnie Pancerze Warstride to broń, którą się raczej „pilotuje”, niż „zakłada”, a Brigandyna Dujeong S Corp. jest jedną z nich.\nPodobnie jak skafandry Pancerza Napędowego R Corp. czy pełne zbroje płytowe zachodnich rycerzy, Brigandyna Dujeong gwałtownie podnosi zdolności bojowe użytkownika w ataku i obronie.\nJednak pancerze o tak znakomitych osiągach nie są łatwo dostępne. Każdy z nich ma inne metody obsługi, a do działania wymagają osobnego paliwa.\nNiemniej pewne jest jedno: tak jak w przypadku skafandrow Pancerza Napędowego, pełnych zbroi płytowych i innych pancerzy Warstride, gdy tylko pilot oswoi się z rozszerzonym zasięgiem i wzmocnioną mocą wyjściową Brigandyny Dujeong, siła zabijania na polu bitwy rośnie skokowo.",
       "kr_sha256": "fb21c8011d8ea5639ce5bac5836283f116524513dd1c400ea4ad831bc207e592",
       "en_sha256": "0c54da51eac2e03efbd12cccdefdd839db53736978c779ce4863bdfc41bfee05",
       "origin": "ai"
@@ -240,7 +240,7 @@
       "origin": "ai"
     },
     "dataList[id=501305].flavor": {
-      "pl": "Trzy Kręgi Dworskie Sal, Pi i Ppyeo przekształciły standardową Brigandynę Dujeong Korp. S w formy zgodne z własnymi doktrynami.\nWedług starych opowieści „Sal” zawsze otwierało rzeź jako pierwsze, eagerly siekąc ciało wroga przed innymi.\n„Pi” zbiera krew wylatującą z każdej rozciętej rany i wykorzystuje ją, by podtrzymać trwanie bitwy.\n„Ppyeo” zadaje ostateczny cios rzezi. Przerywa stawy zginając przeciwnika na kolana, by w końcu ściąć jego kręgi szyjne i zakończyć życie.",
+      "pl": "Trzy Kręgi Dworskie Sal, Pi i Ppyeo przekształciły standardową Brigandynę Dujeong S Corp. w formy zgodne z własnymi doktrynami.\nWedług starych opowieści „Sal” zawsze otwierało rzeź jako pierwsze, eagerly siekąc ciało wroga przed innymi.\n„Pi” zbiera krew wylatującą z każdej rozciętej rany i wykorzystuje ją, by podtrzymać trwanie bitwy.\n„Ppyeo” zadaje ostateczny cios rzezi. Przerywa stawy zginając przeciwnika na kolana, by w końcu ściąć jego kręgi szyjne i zakończyć życie.",
       "kr_sha256": "48dd38cb2af03df71d2759b3a9976d4e1380a12f2f9e63e92057d152a468fbe4",
       "en_sha256": "06b17b2e387506c734462a0585783774a43904df801d4629ed2637d8ec52d6ba",
       "origin": "ai"
@@ -251,7 +251,7 @@
       "en_sha256": "4fd127913d6a61608e908e25d889d7f32b8de067983865e76fe8e4ff806244b0"
     },
     "dataList[id=501401].desc": {
-      "pl": "Ta jednostka nie może zginąć, otrzymuje wyłącznie obrażenia z Umiejętności celujących w nią jako główny cel i nie otrzymuje żadnych innych obrażeń \n\nSzybkość jest na stałe ustawiona na 1\n\nNa początku tury po wejściu na scenę zyskuje 3 [PhotoTransitionChoiCamera]\n\n<color=#ff6000><mark color=#ff000040><b><u>Jeżeli HP tej jednostki osiąga 1 albo liczba stosów [PhotoTransitionChoiCamera] na początku tury spada do 0</u></b></mark></color>, uruchamia poniższe efekty\n- Usuwa z pola bitwy Personel Korp. N Klasy 2 oraz tę jednostkę\n- Sprowadza Im Gyeong-eop z powrotem\n- Zmienia mapę</u></b></mark></color>",
+      "pl": "Ta jednostka nie może zginąć, otrzymuje wyłącznie obrażenia z Umiejętności celujących w nią jako główny cel i nie otrzymuje żadnych innych obrażeń \n\nSzybkość jest na stałe ustawiona na 1\n\nNa początku tury po wejściu na scenę zyskuje 3 [PhotoTransitionChoiCamera]\n\n<color=#ff6000><mark color=#ff000040><b><u>Jeżeli HP tej jednostki osiąga 1 albo liczba stosów [PhotoTransitionChoiCamera] na początku tury spada do 0</u></b></mark></color>, uruchamia poniższe efekty\n- Usuwa z pola bitwy Personel N Corp. Klasy 2 oraz tę jednostkę\n- Sprowadza Im Gyeong-eop z powrotem\n- Zmienia mapę</u></b></mark></color>",
       "kr_sha256": "a69fd729e66479a3eb3daf5e692b0ef162870ab83a9752cc3274665eb40d9501",
       "en_sha256": "10cdb561cbebd02840df80beb59b1159d591e08eb0d362a2581d014eb14d1669",
       "origin": "ai"

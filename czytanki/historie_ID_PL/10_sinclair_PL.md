@@ -248,7 +248,7 @@ His grand plan of taking the massive sum of the contract fee, his plan of taking
 **Cold Association Member:** ...!
 ... scattered to nothingness as the child's blade swiftly yet brutally penetrated his skull.
 
-## Fikser Biura Świtu: historia Sinclaira — Fikser Biura Jutrzenka
+## Fikser Biura Jutrzenka: historia Sinclaira
 
 **Sinclair** (*Dawn Office*): You know, you could try different kinds of tea once in a while. Is my ssanghwa-cha really that delicious?
 Master answers teasingly as though I was asking him the most obvious question in the world. My seonbae will be back from a contract soon, so I open the window wide for her return.
@@ -977,7 +977,7 @@ Ah yes, of course. *That* child would say...
 | 11006 | Lobotomy E.G.O::Szkarłatny Talizman: historia Sinclaira | EN (fallback) |
 | 11007 | Fikser Stoczni Trzonowca: historia Sinclaira | EN (fallback) |
 | 11008 | Dyrektor Południowej Sekcji 4 Stowarzyszenia Cinq: historia Sinclaira | EN (fallback) |
-| 11009 | Fikser Biura Świtu: historia Sinclaira | EN (fallback) |
+| 11009 | Fikser Biura Jutrzenka: historia Sinclaira | EN (fallback) |
 | 11010 | P11010 | EN (fallback) |
 | 11011 | P11011 | EN (fallback) |
 | 11012 | P11012 | EN (fallback) |

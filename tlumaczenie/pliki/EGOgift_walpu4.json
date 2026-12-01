@@ -19,7 +19,7 @@
       "origin": "ai"
     },
     "dataList[id=9745].desc": {
-      "pl": "Podstawowe Umiejętności ataku zużywają dodatkowo połowę zużywanych Liczników [Charge] lub Szczególnego Ładowania\nZadaje +2% obrażeń za każdy Licznik [Charge] lub Szczególne Ładowanie zużyte przez Podstawowe Umiejętności ataku (maks. 20%)",
+      "pl": "Podstawowe Umiejętności ataku zużywają dodatkowo połowę zużywanych Liczników [Charge] lub Szczególnego Ładunku\nZadaje +2% obrażeń za każdy Licznik [Charge] lub Szczególny Ładunek zużyte przez Podstawowe Umiejętności ataku (maks. 20%)",
       "kr_sha256": "2ac0d6c9cf797ebb746ba2ab80e8b10cd8b504dd569c7c31f0d93c37063d8769",
       "en_sha256": "32ed57ff367249f62bf27888e1b35411b5850cd3b935d17db5cf3b01e48b4372",
       "origin": "ai"
@@ -31,7 +31,7 @@
       "origin": "ai"
     },
     "dataList[id=9745].simpleDesc[abilityID=9745].simpleDesc": {
-      "pl": "Zużywa dodatkowe Liczniki [Charge] lub Szczególne Ładowanie, by zadawać więcej obrażeń",
+      "pl": "Zużywa dodatkowe Liczniki [Charge] lub Szczególny Ładunek, by zadawać więcej obrażeń",
       "kr_sha256": "74c41041931a950211e2eeb9771d068e7ff3362db57d14a8c62813f819b86752",
       "en_sha256": "0576bdd9975bcc80b0b8ce9ee53740fc25f59984d5cd9513dc41eebd672cda45",
       "origin": "ai"

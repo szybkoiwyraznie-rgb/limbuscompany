@@ -12,23 +12,23 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Wystąpienia w tej części: ×12 w 4 spotkaniach (poz. 35) · też jako wsparcie.*
 
-| Parametr          | Wartość                                                                                                                                                                 |
-| ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | 2                                                                                                                                                                       |
-| HP                | 49 (+1,45 za poziom)                                                                                                                                                    |
-| Szybkość          | 1–4                                                                                                                                                                     |
-| Sloty akcji       | start: 1/2/2 · maks. 3                                                                                                                                                  |
-| Progi przełamania | 35% / 0%                                                                                                                                                                |
-| Typ paniki        | Przytłoczenie                                                                                                                                                           |
-| Odporności        | Cięcie ×0,75; Kłucie ×2; Żądza ×0,75 (Odporna); Lenistwo ×1,5 (Słaba); Obżar. ×0,75 (Odporna); Przygnębienie ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                    |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | 2                                                                                                                                                                          |
+| HP                | 49 (+1,45 za poziom)                                                                                                                                                       |
+| Szybkość          | 1–4                                                                                                                                                                        |
+| Sloty akcji       | start: 1/2/2 · maks. 3                                                                                                                                                     |
+| Progi przełamania | 35% / 0%                                                                                                                                                                   |
+| Typ paniki        | Przytłoczenie                                                                                                                                                              |
+| Odporności        | Cięcie ×0,75; Przebicie ×2; Żądza ×0,75 (Odporna); Lenistwo ×1,5 (Słaba); Obżar. ×0,75 (Odporna); Przygnębienie ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Zwykły Wróg
 
 ##### Umiejętność: Kłak (×3)
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          2 |         +2 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Przebicie |          2 |         +2 |      2 |    1 |
 
 ##### Umiejętność: Wślizg skorupą! (×2)
 
@@ -38,15 +38,15 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 ##### Umiejętność: Kłaaak!
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          3 |         +2 |      3 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Przebicie |          3 |         +2 |      3 |    1 |
 
 ##### Umiejętność: Piana z pyska
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          4 |         +7 |      1 |    2 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Uderzenie |          4 |         +7 |      1 |    2 |
 
 ##### Umiejętność: Krabi unik
 
@@ -64,41 +64,41 @@ zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
 *Wystąpienia w tej części: ×13 w 4 spotkaniach (poz. 35) · też jako wsparcie.*
 
-| Parametr          | Wartość                                                                                                                                                                 |
-| ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | 2                                                                                                                                                                       |
-| HP                | 49 (+1,45 za poziom)                                                                                                                                                    |
-| Szybkość          | 1–4                                                                                                                                                                     |
-| Sloty akcji       | start: 1/2/2 · maks. 3                                                                                                                                                  |
-| Progi przełamania | 35% / 0%                                                                                                                                                                |
-| Typ paniki        | Przytłoczenie                                                                                                                                                           |
-| Odporności        | Cięcie ×0,75; Kłucie ×2; Żądza ×0,75 (Odporna); Lenistwo ×1,5 (Słaba); Obżar. ×0,75 (Odporna); Przygnębienie ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                    |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | 2                                                                                                                                                                          |
+| HP                | 49 (+1,45 za poziom)                                                                                                                                                       |
+| Szybkość          | 1–4                                                                                                                                                                        |
+| Sloty akcji       | start: 1/2/2 · maks. 3                                                                                                                                                     |
+| Progi przełamania | 35% / 0%                                                                                                                                                                   |
+| Typ paniki        | Przytłoczenie                                                                                                                                                              |
+| Odporności        | Cięcie ×0,75; Przebicie ×2; Żądza ×0,75 (Odporna); Lenistwo ×1,5 (Słaba); Obżar. ×0,75 (Odporna); Przygnębienie ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Zwykły Wróg
 
 ##### Umiejętność: Kłak (×3)
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          2 |         +2 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Przebicie |          2 |         +2 |      2 |    1 |
 
 ##### Umiejętność: Wślizg skorupą! (×2)
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Kłucie |          3 |         +6 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Przebicie |          3 |         +6 |      1 |    1 |
 
 ##### Umiejętność: Kłaaak!
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          3 |         +2 |      3 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Przebicie |          3 |         +2 |      3 |    1 |
 
 ##### Umiejętność: Piana z pyska
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          4 |         +7 |      1 |    2 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Uderzenie |          4 |         +7 |      1 |    2 |
 
 ##### Umiejętność: Krabi unik
 
@@ -116,41 +116,41 @@ zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
 *Wystąpienia w tej części: ×15 w 5 spotkaniach (poz. 35) · też jako wsparcie.*
 
-| Parametr          | Wartość                                                                                                                                                                 |
-| ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | 2                                                                                                                                                                       |
-| HP                | 49 (+1,45 za poziom)                                                                                                                                                    |
-| Szybkość          | 1–4                                                                                                                                                                     |
-| Sloty akcji       | start: 1/2/2 · maks. 3                                                                                                                                                  |
-| Progi przełamania | 35% / 0%                                                                                                                                                                |
-| Typ paniki        | Przytłoczenie                                                                                                                                                           |
-| Odporności        | Cięcie ×0,75; Kłucie ×2; Żądza ×0,75 (Odporna); Lenistwo ×1,5 (Słaba); Obżar. ×0,75 (Odporna); Przygnębienie ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                    |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | 2                                                                                                                                                                          |
+| HP                | 49 (+1,45 za poziom)                                                                                                                                                       |
+| Szybkość          | 1–4                                                                                                                                                                        |
+| Sloty akcji       | start: 1/2/2 · maks. 3                                                                                                                                                     |
+| Progi przełamania | 35% / 0%                                                                                                                                                                   |
+| Typ paniki        | Przytłoczenie                                                                                                                                                              |
+| Odporności        | Cięcie ×0,75; Przebicie ×2; Żądza ×0,75 (Odporna); Lenistwo ×1,5 (Słaba); Obżar. ×0,75 (Odporna); Przygnębienie ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Zwykły Wróg
 
 ##### Umiejętność: Kłak (×3)
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          2 |         +2 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Przebicie |          2 |         +2 |      2 |    1 |
 
 ##### Umiejętność: Wślizg skorupą! (×2)
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          3 |         +6 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Uderzenie |          3 |         +6 |      1 |    1 |
 
 ##### Umiejętność: Kłaaak!
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          2 |         +2 |      3 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Przebicie |          2 |         +2 |      3 |    1 |
 
 ##### Umiejętność: Piana z pyska
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          4 |         +7 |      1 |    2 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Uderzenie |          4 |         +7 |      1 |    2 |
 
 ##### Umiejętność: Krabi unik
 
@@ -180,41 +180,41 @@ zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 35) · też jako wsparcie.*
 
-| Parametr          | Wartość                                                                                                                                                       |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | 2                                                                                                                                                             |
-| HP                | 137 (+3,23 za poziom)                                                                                                                                         |
-| Szybkość          | 2–4                                                                                                                                                           |
-| Sloty akcji       | start: 2/2/2 · maks. 3                                                                                                                                        |
-| Progi przełamania | 35% / 0%                                                                                                                                                      |
-| Typ paniki        | Przytłoczenie                                                                                                                                                 |
-| Odporności        | Cięcie ×0,5; Kłucie ×2; Żądza ×0,75 (Odporna); Lenistwo ×1,2; Obżar. ×0,75 (Odporna); Przygnębienie ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                          |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | 2                                                                                                                                                                |
+| HP                | 137 (+3,23 za poziom)                                                                                                                                            |
+| Szybkość          | 2–4                                                                                                                                                              |
+| Sloty akcji       | start: 2/2/2 · maks. 3                                                                                                                                           |
+| Progi przełamania | 35% / 0%                                                                                                                                                         |
+| Typ paniki        | Przytłoczenie                                                                                                                                                    |
+| Odporności        | Cięcie ×0,5; Przebicie ×2; Żądza ×0,75 (Odporna); Lenistwo ×1,2; Obżar. ×0,75 (Odporna); Przygnębienie ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Zwykły Wróg
 
 ##### Umiejętność: Walnięcie (×3)
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          3 |         +6 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Przebicie |          3 |         +6 |      1 |    1 |
 
 ##### Umiejętność: Walenie (×2)
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          3 |         +2 |      3 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Przebicie |          3 |         +2 |      3 |    1 |
 
 ##### Umiejętność: Piana z pyska
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          4 |         +3 |      2 |    2 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Uderzenie |          4 |         +3 |      2 |    2 |
 
 ##### Umiejętność: Wystrzał krabowych flaków!
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          5 |         +8 |      1 |    3 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Uderzenie |          5 |         +8 |      1 |    3 |
 
 ##### Umiejętność: KŁOO!
 
@@ -250,47 +250,47 @@ zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 35) · też jako wsparcie.*
 
-| Parametr          | Wartość                                                                                                                                                       |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | 2                                                                                                                                                             |
-| HP                | 137 (+3,23 za poziom)                                                                                                                                         |
-| Szybkość          | 2–4                                                                                                                                                           |
-| Sloty akcji       | start: 2/2/2 · maks. 3                                                                                                                                        |
-| Progi przełamania | 35% / 0%                                                                                                                                                      |
-| Typ paniki        | Przytłoczenie                                                                                                                                                 |
-| Odporności        | Cięcie ×0,5; Kłucie ×2; Żądza ×0,75 (Odporna); Lenistwo ×1,2; Obżar. ×0,75 (Odporna); Przygnębienie ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                          |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | 2                                                                                                                                                                |
+| HP                | 137 (+3,23 za poziom)                                                                                                                                            |
+| Szybkość          | 2–4                                                                                                                                                              |
+| Sloty akcji       | start: 2/2/2 · maks. 3                                                                                                                                           |
+| Progi przełamania | 35% / 0%                                                                                                                                                         |
+| Typ paniki        | Przytłoczenie                                                                                                                                                    |
+| Odporności        | Cięcie ×0,5; Przebicie ×2; Żądza ×0,75 (Odporna); Lenistwo ×1,2; Obżar. ×0,75 (Odporna); Przygnębienie ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Zwykły Wróg
 
 ##### Umiejętność: Walnięcie (×3)
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          3 |         +5 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Przebicie |          3 |         +5 |      1 |    1 |
 
 ##### Umiejętność: Walenie (×2)
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          2 |         +2 |      3 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Przebicie |          2 |         +2 |      3 |    1 |
 
 ##### Umiejętność: Piana z pyska
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          5 |         +3 |      2 |    2 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Uderzenie |          5 |         +3 |      2 |    2 |
 
 ##### Umiejętność: Wślizg skorupą!!!
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Kłucie |          6 |         +4 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Przebicie |          6 |         +4 |      1 |    1 |
 
 ##### Umiejętność: Wystrzał ze starej skorupy
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          6 |        +10 |      1 |    5 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Uderzenie |          6 |        +10 |      1 |    5 |
 
 ##### Umiejętność: KŁOO!
 
@@ -303,7 +303,7 @@ zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 - **Krab krabowi wilkiem** — przy mniej niż 70% HP, wskazuje innego sojusznika z najniższym aktualnym HP.
 atakując sojusznika, przywraca HP równe zadanym obrażeniom.
 zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
-- **Pocisk ze starej skorupy** — na początku walki: zyskuje 1 Strzał Zrzuconym Pancerzem
+- **Pocisk ze starej skorupy** — na początku walki: zyskuje 1 Pocisk ze starej skorupy
 
 ### Etap 11 · Ostatnia Część
 
@@ -328,39 +328,39 @@ zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                                       |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                             |
-| HP                | 120 (+2,15 za poziom)                                                                                                                                         |
-| Szybkość          | 2–4                                                                                                                                                           |
-| Progi przełamania | 40% / 15% / 0%                                                                                                                                                |
-| Odporności        | Cięcie ×0,5; Kłucie ×2; Żądza ×0,75 (Odporna); Lenistwo ×1,2; Obżar. ×0,75 (Odporna); Przygnębienie ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                          |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                |
+| HP                | 120 (+2,15 za poziom)                                                                                                                                            |
+| Szybkość          | 2–4                                                                                                                                                              |
+| Progi przełamania | 40% / 15% / 0%                                                                                                                                                   |
+| Odporności        | Cięcie ×0,5; Przebicie ×2; Żądza ×0,75 (Odporna); Lenistwo ×1,2; Obżar. ×0,75 (Odporna); Przygnębienie ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
 ##### Umiejętność: Walnięcie (×3)
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          3 |         +6 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Przebicie |          3 |         +6 |      1 |    1 |
 
 ##### Umiejętność: Walenie (×2)
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          3 |         +2 |      3 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Przebicie |          3 |         +2 |      3 |    1 |
 
 ##### Umiejętność: Piana z pyska
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          4 |         +3 |      2 |    2 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Uderzenie |          4 |         +3 |      2 |    2 |
 
 ##### Umiejętność: Wystrzał krabowych flaków!
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          5 |         +8 |      1 |    3 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Uderzenie |          5 |         +8 |      1 |    3 |
 
 ##### Umiejętność: KŁOO!
 
@@ -391,21 +391,21 @@ zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                                                 |
-| ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                                       |
-| HP                | 40 (+1 za poziom)                                                                                                                                                       |
-| Szybkość          | 1–4                                                                                                                                                                     |
-| Progi przełamania | 45% / 20% / 0%                                                                                                                                                          |
-| Odporności        | Cięcie ×0,75; Kłucie ×2; Żądza ×0,75 (Odporna); Lenistwo ×1,5 (Słaba); Obżar. ×0,75 (Odporna); Przygnębienie ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                    |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                          |
+| HP                | 40 (+1 za poziom)                                                                                                                                                          |
+| Szybkość          | 1–4                                                                                                                                                                        |
+| Progi przełamania | 45% / 20% / 0%                                                                                                                                                             |
+| Odporności        | Cięcie ×0,75; Przebicie ×2; Żądza ×0,75 (Odporna); Lenistwo ×1,5 (Słaba); Obżar. ×0,75 (Odporna); Przygnębienie ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
 ##### Umiejętność: Kłak (×3)
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          2 |         +2 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Przebicie |          2 |         +2 |      2 |    1 |
 
 ##### Umiejętność: Wślizg skorupą! (×2)
 
@@ -415,15 +415,15 @@ zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
 ##### Umiejętność: Kłaaak!
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          3 |         +2 |      3 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Przebicie |          3 |         +2 |      3 |    1 |
 
 ##### Umiejętność: Piana z pyska
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          4 |         +7 |      1 |    2 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Uderzenie |          4 |         +7 |      1 |    2 |
 
 ##### Umiejętność: Krabi unik
 
@@ -454,39 +454,39 @@ zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                                                 |
-| ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                                       |
-| HP                | 40 (+1 za poziom)                                                                                                                                                       |
-| Szybkość          | 1–4                                                                                                                                                                     |
-| Progi przełamania | 45% / 20% / 0%                                                                                                                                                          |
-| Odporności        | Cięcie ×0,75; Kłucie ×2; Żądza ×0,75 (Odporna); Lenistwo ×1,5 (Słaba); Obżar. ×0,75 (Odporna); Przygnębienie ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                    |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                          |
+| HP                | 40 (+1 za poziom)                                                                                                                                                          |
+| Szybkość          | 1–4                                                                                                                                                                        |
+| Progi przełamania | 45% / 20% / 0%                                                                                                                                                             |
+| Odporności        | Cięcie ×0,75; Przebicie ×2; Żądza ×0,75 (Odporna); Lenistwo ×1,5 (Słaba); Obżar. ×0,75 (Odporna); Przygnębienie ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
 ##### Umiejętność: Kłak (×3)
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          2 |         +2 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Przebicie |          2 |         +2 |      2 |    1 |
 
 ##### Umiejętność: Wślizg skorupą! (×2)
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          3 |         +6 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Uderzenie |          3 |         +6 |      1 |    1 |
 
 ##### Umiejętność: Kłaaak!
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          2 |         +2 |      3 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Przebicie |          2 |         +2 |      3 |    1 |
 
 ##### Umiejętność: Piana z pyska
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          4 |         +7 |      1 |    2 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Uderzenie |          4 |         +7 |      1 |    2 |
 
 ##### Umiejętność: Krabi unik
 
@@ -517,45 +517,45 @@ zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                                        |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                              |
-| HP                | 120 (+2,15 za poziom)                                                                                                                                          |
-| Szybkość          | 2–4                                                                                                                                                            |
-| Progi przełamania | 40% / 15% / 0%                                                                                                                                                 |
-| Odporności        | Cięcie ×0,75; Kłucie ×2; Żądza ×0,75 (Odporna); Lenistwo ×1,2; Obżar. ×0,75 (Odporna); Przygnębienie ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                           |
+| ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                 |
+| HP                | 120 (+2,15 za poziom)                                                                                                                                             |
+| Szybkość          | 2–4                                                                                                                                                               |
+| Progi przełamania | 40% / 15% / 0%                                                                                                                                                    |
+| Odporności        | Cięcie ×0,75; Przebicie ×2; Żądza ×0,75 (Odporna); Lenistwo ×1,2; Obżar. ×0,75 (Odporna); Przygnębienie ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
 ##### Umiejętność: Walnięcie (×3)
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          3 |         +5 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Przebicie |          3 |         +5 |      1 |    1 |
 
 ##### Umiejętność: Walenie (×2)
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          2 |         +2 |      3 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Przebicie |          2 |         +2 |      3 |    1 |
 
 ##### Umiejętność: Piana z pyska
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          5 |         +3 |      2 |    2 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Uderzenie |          5 |         +3 |      2 |    2 |
 
 ##### Umiejętność: Wślizg skorupą!!!
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Kłucie |          6 |         +4 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Przebicie |          6 |         +4 |      1 |    1 |
 
 ##### Umiejętność: Wystrzał ze starej skorupy
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          6 |        +10 |      1 |    5 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Uderzenie |          6 |        +10 |      1 |    5 |
 
 ##### Umiejętność: KŁOO!
 
@@ -568,7 +568,7 @@ zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 - **Krab krabowi wilkiem** — przy mniej niż 70% HP, wskazuje innego sojusznika z najniższym aktualnym HP.
 atakując sojusznika, przywraca HP równe zadanym obrażeniom.
 zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
-- **Pocisk ze starej skorupy** — na początku walki: zyskuje 1 Strzał Zrzuconym Pancerzem
+- **Pocisk ze starej skorupy** — na początku walki: zyskuje 1 Pocisk ze starej skorupy
 
 #### Kolczasty śmieciokrab (wariant 2)
 
@@ -587,39 +587,39 @@ zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                                                 |
-| ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                                       |
-| HP                | 40 (+1 za poziom)                                                                                                                                                       |
-| Szybkość          | 1–4                                                                                                                                                                     |
-| Progi przełamania | 45% / 20% / 0%                                                                                                                                                          |
-| Odporności        | Cięcie ×0,75; Kłucie ×2; Żądza ×0,75 (Odporna); Lenistwo ×1,5 (Słaba); Obżar. ×0,75 (Odporna); Przygnębienie ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                    |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                          |
+| HP                | 40 (+1 za poziom)                                                                                                                                                          |
+| Szybkość          | 1–4                                                                                                                                                                        |
+| Progi przełamania | 45% / 20% / 0%                                                                                                                                                             |
+| Odporności        | Cięcie ×0,75; Przebicie ×2; Żądza ×0,75 (Odporna); Lenistwo ×1,5 (Słaba); Obżar. ×0,75 (Odporna); Przygnębienie ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
 ##### Umiejętność: Kłak (×3)
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          2 |         +2 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Przebicie |          2 |         +2 |      2 |    1 |
 
 ##### Umiejętność: Wślizg skorupą! (×2)
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Kłucie |          3 |         +6 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Przebicie |          3 |         +6 |      1 |    1 |
 
 ##### Umiejętność: Kłaaak!
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          3 |         +2 |      3 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Przebicie |          3 |         +2 |      3 |    1 |
 
 ##### Umiejętność: Piana z pyska
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          4 |         +7 |      1 |    2 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Uderzenie |          4 |         +7 |      1 |    2 |
 
 ##### Umiejętność: Krabi unik
 
@@ -650,57 +650,57 @@ zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
 ##### Głowa
 
-| Parametr          | Wartość                                                                                                                                               |
-| ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                     |
-| HP                | 178 (+5,12 za poziom)                                                                                                                                 |
-| Szybkość          | 2–4                                                                                                                                                   |
-| Progi przełamania | 20% / 0%                                                                                                                                              |
-| Odporności        | Cięcie ×0,5; Kłucie ×2; Żądza ×0,5 (Nieskut.); Lenistwo ×1,2; Obżar. ×0,75 (Odporna); Przygnębienie ×1,2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                  |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                        |
+| HP                | 178 (+5,12 za poziom)                                                                                                                                    |
+| Szybkość          | 2–4                                                                                                                                                      |
+| Progi przełamania | 20% / 0%                                                                                                                                                 |
+| Odporności        | Cięcie ×0,5; Przebicie ×2; Żądza ×0,5 (Nieskut.); Lenistwo ×1,2; Obżar. ×0,75 (Odporna); Przygnębienie ×1,2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
 ##### Muszla
 
-| Parametr          | Wartość                                                                                                                                        |
-| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                              |
-| HP                | 51 (+1,46 za poziom)                                                                                                                           |
-| Szybkość          | 2–4                                                                                                                                            |
-| Progi przełamania | 60% / 30% / 0%                                                                                                                                 |
-| Odporności        | Cięcie ×0,5; Obuch ×2; Żądza ×0,5 (Nieskut.); Obżar. ×0,75 (Odporna); Przygnębienie ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                            |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                  |
+| HP                | 51 (+1,46 za poziom)                                                                                                                               |
+| Szybkość          | 2–4                                                                                                                                                |
+| Progi przełamania | 60% / 30% / 0%                                                                                                                                     |
+| Odporności        | Cięcie ×0,5; Uderzenie ×2; Żądza ×0,5 (Nieskut.); Obżar. ×0,75 (Odporna); Przygnębienie ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
 ##### Umiejętność: Bezładne walenie
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          3 |         +2 |      3 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Przebicie |          3 |         +2 |      3 |    1 |
 
 ##### Umiejętność: Mocno! Walnąć
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          5 |         +7 |      1 |    3 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Przebicie |          5 |         +7 |      1 |    3 |
 
 ##### Umiejętność: Piana z pyska
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          3 |         +4 |      2 |    5 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Uderzenie |          3 |         +4 |      2 |    5 |
 
 ##### Umiejętność: Atak skorupą!!!
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          5 |        +10 |      1 |    5 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Uderzenie |          5 |        +10 |      1 |    5 |
 
 ##### Umiejętność: Krabowa zadyma
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          5 |        +11 |      1 |    5 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Uderzenie |          5 |        +11 |      1 |    5 |
 
 ##### Umiejętność: Pancerz z piany
 
@@ -718,7 +718,7 @@ zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
 - **Awaryjne uzupełnienie składników** — gdy ta jednostka zabije swojego sojusznika, przywraca HP równe 5% Maks. HP.
 na koniec tury, jeżeli przywróciła 15% Maks. HP dzięki powyższemu efektowi, odnawia muszlę.
-- **Krab krabowi wilkiem** — przy mniej niż 70% HP, Umiejętności „Brutalne Walenie”, „Mocne! Bicie” i „Foaming” wskazują innego sojusznika z najniższym aktualnym HP.
+- **Krab krabowi wilkiem** — przy mniej niż 70% HP, Umiejętności „Bezładne walenie”, „Mocno! Walnąć” i „Foaming” wskazują innego sojusznika z najniższym aktualnym HP.
 atakując sojusznika, przywraca HP równe zadanym obrażeniom.
 zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 

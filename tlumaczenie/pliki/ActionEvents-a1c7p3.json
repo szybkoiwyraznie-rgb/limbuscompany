@@ -13,7 +13,7 @@
       "origin": "ai"
     },
     "dataList[id=1070101].options[#0].messageDesc": {
-      "pl": "Rozpoczyna Spotkanie bojowe. Zwycięstwo daje podarunek E.G.O",
+      "pl": "Rozpoczyna Spotkanie bojowe. Zwycięstwo daje E.G.O Gift",
       "kr_sha256": "2a0cdb13f9d7c9852f94b9db918d3c6cf7bdcd60bbdd486a57258e7770e3866c",
       "en_sha256": "7e309d69ae77052dcde0f3a5393a1c6583d34c2c4d79b0c98aa289927547f6c7",
       "origin": "ai"
@@ -31,7 +31,7 @@
       "origin": "ai"
     },
     "dataList[id=1070101].options[#1].messageDesc": {
-      "pl": "Wykonaj test Dumy. Zaliczenie daje podarunek E.G.O.",
+      "pl": "Wykonaj test Pychy. Zaliczenie daje E.G.O Gift.",
       "kr_sha256": "ee39a353ec39c93eb2333980ff97ed5a53d845707476659d125f8e0857cf3608",
       "en_sha256": "12cb901dbc2d25fe1e9cfaa3d0c0cd970dc57f4586317c4c542d757369923fe2",
       "origin": "ai"
@@ -43,7 +43,7 @@
       "origin": "ai"
     },
     "dataList[id=1070101].options[#2].messageDesc": {
-      "pl": "Zdobyto Dar E.G.O",
+      "pl": "Otrzymujesz E.G.O Gift",
       "kr_sha256": "349c55a3dea1b02e2e847031f508dab350c3872e0d1ef8928e846cb04fe51a37",
       "en_sha256": "c3ab9c111895f477a839ecec27746ac6f7ced8c6be4d483c8e9d8207c7b02724",
       "origin": "ai"
@@ -61,7 +61,7 @@
       "origin": "ai"
     },
     "dataList[id=1070103].options[#0].messageDesc": {
-      "pl": "Niektórzy Grzesznicy tracą PŻ. Zdobądź podarunek E.G.O",
+      "pl": "Niektórzy Grzesznicy tracą PŻ. Zdobądź E.G.O Gift",
       "kr_sha256": "e73c679120449c146a5d5b6192d3dac3a88c8230099412416c7465e06c34969d",
       "en_sha256": "6bfbe5ce51a1e9b4f187d177f30c448ac544978c97dbd7625766b2ae058a7088",
       "origin": "ai"
@@ -97,7 +97,7 @@
       "origin": "ai"
     },
     "dataList[id=10701].options[#0].messageDesc": {
-      "pl": "Wszyscy sojusznicy tracą PŻ. Zdobądź podarunek E.G.O.",
+      "pl": "Wszyscy sojusznicy tracą PŻ. Zdobądź E.G.O Gift.",
       "kr_sha256": "0f50b9cecbabdc539bb9590b726d02c05fef5945b9792f3327c6d087659a5d21",
       "en_sha256": "3d53818e090b5b33c1c1caef5829ef61f1169fffddbd2c70b3ad43d8d8a80058",
       "origin": "ai"
@@ -115,7 +115,7 @@
       "origin": "ai"
     },
     "dataList[id=10701].options[#1].messageDesc": {
-      "pl": "Wszyscy sojusznicy zdobywają podarki E.G.O dające Krwawienie",
+      "pl": "Wszyscy sojusznicy zdobywają E.G.O Gift dające Krwawienie",
       "kr_sha256": "63b8fca869c956efaa0a8539c4395675a1805925e800fe52ecdaab39b7eb46af",
       "en_sha256": "ad0ad2c0d616c7dc79e1e4353714022e084c30a63b296673ff999535f9b09b99",
       "origin": "ai"
@@ -139,7 +139,7 @@
       "origin": "ai"
     },
     "dataList[id=1070201].options[#0].messageDesc": {
-      "pl": "Losowy Grzesznik traci PŻ. Losowa szansa na podarunek E.G.O",
+      "pl": "Losowy Grzesznik traci PŻ. Losowa szansa na E.G.O Gift",
       "kr_sha256": "4d8d853680085f5cfcca6d12aee1b1579e318d9615220ec96f5cfeb67d8e0d14",
       "en_sha256": "7f808bb09aa447ab56f3d4e75f021d8dcf6bd8fd19109e0c5c1dcb4c3fdaa153",
       "origin": "ai"
@@ -199,7 +199,7 @@
       "origin": "ai"
     },
     "dataList[id=10702].options[#0].messageDesc": {
-      "pl": "Losowy Grzesznik traci PŻ. Losowa szansa na podarunek E.G.O",
+      "pl": "Losowy Grzesznik traci PŻ. Losowa szansa na E.G.O Gift",
       "kr_sha256": "4d8d853680085f5cfcca6d12aee1b1579e318d9615220ec96f5cfeb67d8e0d14",
       "en_sha256": "7f808bb09aa447ab56f3d4e75f021d8dcf6bd8fd19109e0c5c1dcb4c3fdaa153",
       "origin": "ai"
@@ -289,7 +289,7 @@
       "origin": "ai"
     },
     "dataList[id=1070302].options[#0].messageDesc": {
-      "pl": "OSTRZEŻENIE) Dalsze jedzenie skutkuje zdobyciem podarku E.G.O z wadą",
+      "pl": "OSTRZEŻENIE) Dalsze jedzenie skutkuje zdobyciem E.G.O Gift z wadą",
       "kr_sha256": "f85225161fe9563d1c533455d05aeadd0da5c8a9ba687c0d4b1eb2d277b4b808",
       "en_sha256": "9096dd2904f7557d7f625e6746daebc88812509e681237bdb52a422b93940aeb",
       "origin": "ai"
@@ -301,7 +301,7 @@
       "origin": "ai"
     },
     "dataList[id=1070302].options[#1].messageDesc": {
-      "pl": "OSTRZEŻENIE) Dalsze jedzenie skutkuje zdobyciem podarku E.G.O z wadą",
+      "pl": "OSTRZEŻENIE) Dalsze jedzenie skutkuje zdobyciem E.G.O Gift z wadą",
       "kr_sha256": "f85225161fe9563d1c533455d05aeadd0da5c8a9ba687c0d4b1eb2d277b4b808",
       "en_sha256": "9096dd2904f7557d7f625e6746daebc88812509e681237bdb52a422b93940aeb",
       "origin": "ai"
@@ -313,7 +313,7 @@
       "origin": "ai"
     },
     "dataList[id=1070302].options[#2].messageDesc": {
-      "pl": "OSTRZEŻENIE) Dalsze jedzenie skutkuje zdobyciem podarku E.G.O z wadą",
+      "pl": "OSTRZEŻENIE) Dalsze jedzenie skutkuje zdobyciem E.G.O Gift z wadą",
       "kr_sha256": "f85225161fe9563d1c533455d05aeadd0da5c8a9ba687c0d4b1eb2d277b4b808",
       "en_sha256": "9096dd2904f7557d7f625e6746daebc88812509e681237bdb52a422b93940aeb",
       "origin": "ai"
@@ -343,7 +343,7 @@
       "origin": "ai"
     },
     "dataList[id=1070303].options[#0].messageDesc": {
-      "pl": "Zdobądź podarunek E.G.O z wadami",
+      "pl": "Zdobądź E.G.O Gift z wadami",
       "kr_sha256": "63d51808ea5514999796cc3d311e8fbd206172c45344422d761d22ee37089736",
       "en_sha256": "aa8a4bf2d3320b7aa3fe73e298105028fc33aa88ed604e3a8a8d40d8f0159001",
       "origin": "ai"
@@ -361,7 +361,7 @@
       "origin": "ai"
     },
     "dataList[id=1070303].options[#1].messageDesc": {
-      "pl": "Zdobądź podarunek E.G.O z wadami",
+      "pl": "Zdobądź E.G.O Gift z wadami",
       "kr_sha256": "63d51808ea5514999796cc3d311e8fbd206172c45344422d761d22ee37089736",
       "en_sha256": "aa8a4bf2d3320b7aa3fe73e298105028fc33aa88ed604e3a8a8d40d8f0159001",
       "origin": "ai"
@@ -379,7 +379,7 @@
       "origin": "ai"
     },
     "dataList[id=1070303].options[#2].messageDesc": {
-      "pl": "Zdobądź podarunek E.G.O z wadami",
+      "pl": "Zdobądź E.G.O Gift z wadami",
       "kr_sha256": "63d51808ea5514999796cc3d311e8fbd206172c45344422d761d22ee37089736",
       "en_sha256": "aa8a4bf2d3320b7aa3fe73e298105028fc33aa88ed604e3a8a8d40d8f0159001",
       "origin": "ai"
@@ -397,7 +397,7 @@
       "origin": "ai"
     },
     "dataList[id=1070303].options[#3].messageDesc": {
-      "pl": "Zdobądź podarunek E.G.O z wadami",
+      "pl": "Zdobądź E.G.O Gift z wadami",
       "kr_sha256": "63d51808ea5514999796cc3d311e8fbd206172c45344422d761d22ee37089736",
       "en_sha256": "aa8a4bf2d3320b7aa3fe73e298105028fc33aa88ed604e3a8a8d40d8f0159001",
       "origin": "ai"
@@ -445,7 +445,7 @@
       "origin": "ai"
     },
     "dataList[id=10704].options[#0].messageDesc": {
-      "pl": "Zyskaj zasoby E.G.O Gniewu i Dumy",
+      "pl": "Zyskaj zasoby E.G.O Gniewu i Pychy",
       "kr_sha256": "263bc369b1f239b17c3f3f08daacc7824ba37207c184674a21270d8824f0b18b",
       "en_sha256": "9d55dcb9db991a15a668d52e1c553f8066c326cfa2a232faad499e21be38124d",
       "origin": "ai"
@@ -463,7 +463,7 @@
       "origin": "ai"
     },
     "dataList[id=10704].options[#1].messageDesc": {
-      "pl": "Zyskaj zasoby E.G.O Żądzy i Ochłoty",
+      "pl": "Zyskaj zasoby E.G.O Żądzy i Obżarstwa",
       "kr_sha256": "10c6d6f82ed2200878c2fbf30138062bc7d73774086e24e222a3d850c18df5f2",
       "en_sha256": "a5e34fa48cfc0b71329ca71a7e5a95fb9ada73f946adc2f7a7e5568c49efa54b",
       "origin": "ai"
@@ -481,7 +481,7 @@
       "origin": "ai"
     },
     "dataList[id=10704].options[#2].messageDesc": {
-      "pl": "Zyskaj zasoby E.G.O Smutku i Zazdrości",
+      "pl": "Zyskaj zasoby E.G.O Przygnębienia i Zazdrości",
       "kr_sha256": "206c97eb3fbc26215e1415fb6cf4ccdffd62bfe108032b5a370625ea205579c5",
       "en_sha256": "d698dbb0b25b91abfd385f286c43aa145be82d85130948b5b318098d0a29d641",
       "origin": "ai"

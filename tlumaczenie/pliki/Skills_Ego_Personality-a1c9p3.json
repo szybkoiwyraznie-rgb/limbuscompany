@@ -106,7 +106,7 @@
       "origin": "ai"
     },
     "dataList[id=2060112].levelList[level=4].desc": {
-      "pl": "[EndSkill] odzyskuje 15 SP dla tej jednostki i wszystkich sojuszników\n[EndSkill] usuwa Podpalenie od tej jednostki i wszystkich sojuszników",
+      "pl": "[EndSkill] odzyskuje 15 SP dla tej jednostki i wszystkich sojuszników\n[EndSkill] usuwa Oparzenie od tej jednostki i wszystkich sojuszników",
       "kr_sha256": "132c390c91180811cf9a8b9639be0694aa0ab1544f0b765a675666a6f33b6f18",
       "en_sha256": "8a91deec245aafbcd69d765a94772fed2619486b3eb788964c4f34e87252de68",
       "origin": "ai"

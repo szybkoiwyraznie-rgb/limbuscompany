@@ -42,7 +42,7 @@
       "origin": "ai"
     },
     "dataList[id=2090411].levelList[level=3].coinlist[#0].coindescs[#2].desc": {
-      "pl": "[OnSucceedAttackHead] Wybuch Wstrząsu",
+      "pl": "[OnSucceedAttackHead] Wybuch Drżenia",
       "kr_sha256": "0a7f1001aff6323553da135f4736d751c542c9a8f771d548a8be1eaad19a9785",
       "en_sha256": "7901b0eac7db4a94ac68dc1731811846ef0c53cba7e4a3d3273c4be9cfa0d3fa",
       "origin": "ai"
@@ -77,7 +77,7 @@
       "origin": "ai"
     },
     "dataList[id=2090411].levelList[level=4].coinlist[#0].coindescs[#2].desc": {
-      "pl": "[OnSucceedAttack] Wybuch Wstrząsu",
+      "pl": "[OnSucceedAttack] Wybuch Drżenia",
       "kr_sha256": "64cc48995e3107d11c01affb3271d248bdd3430bfb0ab32211c14e0c24f24d6a",
       "en_sha256": "f928f0ea310391d44d724554aeca288101e1d4cf8df9d6a09b51d3f45017c2f3",
       "origin": "ai"
@@ -106,7 +106,7 @@
       "origin": "ai"
     },
     "dataList[id=2090421].levelList[level=1].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] Wybuch Wstrząsu",
+      "pl": "[OnSucceedAttack] Wybuch Drżenia",
       "kr_sha256": "64cc48995e3107d11c01affb3271d248bdd3430bfb0ab32211c14e0c24f24d6a",
       "en_sha256": "f928f0ea310391d44d724554aeca288101e1d4cf8df9d6a09b51d3f45017c2f3",
       "origin": "ai"
@@ -141,7 +141,7 @@
       "origin": "ai"
     },
     "dataList[id=2090421].levelList[level=3].coinlist[#0].coindescs[#2].desc": {
-      "pl": "[OnSucceedAttack] Wybuch Wstrząsu",
+      "pl": "[OnSucceedAttack] Wybuch Drżenia",
       "kr_sha256": "64cc48995e3107d11c01affb3271d248bdd3430bfb0ab32211c14e0c24f24d6a",
       "en_sha256": "f928f0ea310391d44d724554aeca288101e1d4cf8df9d6a09b51d3f45017c2f3",
       "origin": "ai"
@@ -176,7 +176,7 @@
       "origin": "ai"
     },
     "dataList[id=2090421].levelList[level=4].coinlist[#0].coindescs[#2].desc": {
-      "pl": "[OnSucceedAttack] Wybuch Wstrząsu",
+      "pl": "[OnSucceedAttack] Wybuch Drżenia",
       "kr_sha256": "64cc48995e3107d11c01affb3271d248bdd3430bfb0ab32211c14e0c24f24d6a",
       "en_sha256": "f928f0ea310391d44d724554aeca288101e1d4cf8df9d6a09b51d3f45017c2f3",
       "origin": "ai"
@@ -280,7 +280,7 @@
       "origin": "ai"
     },
     "dataList[id=2090521].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Wybuch Wstrząsu",
+      "pl": "[OnSucceedAttack] Wybuch Drżenia",
       "kr_sha256": "64cc48995e3107d11c01affb3271d248bdd3430bfb0ab32211c14e0c24f24d6a",
       "en_sha256": "f928f0ea310391d44d724554aeca288101e1d4cf8df9d6a09b51d3f45017c2f3",
       "origin": "ai"
@@ -309,7 +309,7 @@
       "origin": "ai"
     },
     "dataList[id=2090521].levelList[level=3].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Wybuch Wstrząsu",
+      "pl": "[OnSucceedAttack] Wybuch Drżenia",
       "kr_sha256": "64cc48995e3107d11c01affb3271d248bdd3430bfb0ab32211c14e0c24f24d6a",
       "en_sha256": "f928f0ea310391d44d724554aeca288101e1d4cf8df9d6a09b51d3f45017c2f3",
       "origin": "ai"
@@ -344,7 +344,7 @@
       "origin": "ai"
     },
     "dataList[id=2090521].levelList[level=4].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Wybuch Wstrząsu",
+      "pl": "[OnSucceedAttack] Wybuch Drżenia",
       "kr_sha256": "64cc48995e3107d11c01affb3271d248bdd3430bfb0ab32211c14e0c24f24d6a",
       "en_sha256": "f928f0ea310391d44d724554aeca288101e1d4cf8df9d6a09b51d3f45017c2f3",
       "origin": "ai"
@@ -829,7 +829,7 @@
       "origin": "ai"
     },
     "dataList[id=2090811].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] [Combustion] 6 Podpalenia",
+      "pl": "[OnSucceedAttack] [Combustion] 6 Oparzenia",
       "kr_sha256": "70c97b2553033511f4cef670c2b01e6feca3367370c17ab6f29440f901dd30bd",
       "en_sha256": "9b4bab8d4395401ea98a501583451ac263ad263971f31c9f1f27a3343f5576c0",
       "origin": "ai"
@@ -858,7 +858,7 @@
       "origin": "ai"
     },
     "dataList[id=2090811].levelList[level=3].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] [Combustion] <style=\"highlight\">8</style> Podpalenia",
+      "pl": "[OnSucceedAttack] [Combustion] <style=\"highlight\">8</style> Oparzenia",
       "kr_sha256": "56c0b4a6f3526cb921d391dd3331f7a4b54cc7ac4c81d89e4466bf9c33376a60",
       "en_sha256": "b7962aaa9095c73bc13b700fc8944aa39573e8b5ae03d03c959c1f1259450709",
       "origin": "ai"
@@ -887,7 +887,7 @@
       "origin": "ai"
     },
     "dataList[id=2090811].levelList[level=4].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] [Combustion] 8 Podpalenia<style=\"highlight\"></style>",
+      "pl": "[OnSucceedAttack] [Combustion] 8 Oparzenia<style=\"highlight\"></style>",
       "kr_sha256": "4066078edb32d31a4cd114bdb0cfb9cf125dbed67ff9a0c8229808df88e12c28",
       "en_sha256": "d140de506434a85c5c8f5a9ee623433502d8cc66cc80b6330a30d7684085a110",
       "origin": "ai"
@@ -922,7 +922,7 @@
       "origin": "ai"
     },
     "dataList[id=2090821].levelList[level=1].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[UnBrokenCoinOnSucceedAttack] [Combustion] 6 Podpalenia",
+      "pl": "[UnBrokenCoinOnSucceedAttack] [Combustion] 6 Oparzenia",
       "kr_sha256": "ae41a91b17aca3d97a5e7acde99089f5925e8ef0a2df21c57296526e5d427926",
       "en_sha256": "8358e9f24129c7127b59d9b15abbb0c575759e2ad826fcea2bd731fb8f8fe573",
       "origin": "ai"
@@ -975,7 +975,7 @@
       "origin": "ai"
     },
     "dataList[id=2090821].levelList[level=3].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[UnBrokenCoinOnSucceedAttack] [Combustion] <style=\"highlight\">8</style> Podpalenia",
+      "pl": "[UnBrokenCoinOnSucceedAttack] [Combustion] <style=\"highlight\">8</style> Oparzenia",
       "kr_sha256": "f5b583b11873924f988df1bb5222e91c2b3281500e888b456ef29544f3737864",
       "en_sha256": "12dd153ff8feb9805c5787bf28e2b38344f7cecd09bb947cb5075fae055b3a63",
       "origin": "ai"

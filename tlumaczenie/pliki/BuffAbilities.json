@@ -67,7 +67,7 @@
       "origin": "ai"
     },
     "dataList[id=Crack].desc": {
-      "pl": "W stanie Przełamania, przy sumie Mocy i Licznika Wstrząsu wynoszącej 20 lub więcej, Poziom Przełamania rośnie o 1\nTen efekt nie może przekroczyć maksymalnego Poziomu Przełamania",
+      "pl": "W stanie Przełamania, przy sumie Mocy i Licznika Drżenia wynoszącej 20 lub więcej, Poziom Przełamania rośnie o 1\nTen efekt nie może przekroczyć maksymalnego Poziomu Przełamania",
       "kr_sha256": "8afed584c28e07bab44cbc7ccd2f4cbc44f2ce028f7c1417933c3924fc4df14b",
       "en_sha256": "5d4f2fc118b59db8c71d6c047956ee6ae5cebed905dd8f3c7e2de606794a2379",
       "origin": "ai"
@@ -79,7 +79,7 @@
       "origin": "ai"
     },
     "dataList[id=DefAdderByStackCeilToInt].desc": {
-      "pl": "Poziom Obrony maleje o 1 za każde 4 Mocy Wstrząsu",
+      "pl": "Poziom Obrony maleje o 1 za każde 4 Mocy Drżenia",
       "kr_sha256": "9e8b75c3fe2102c12c1c3a04324695d8f60a6638761d3e8da71f29b4bdb7201c",
       "en_sha256": "6af6b28cd67c40467974e2ce9bd8e64b9693ebaa167f01efdef046992958e99b",
       "origin": "ai"
@@ -193,7 +193,7 @@
       "origin": "ai"
     },
     "dataList[id=GiveRandomNegativeSinbuffOnRoundStart].desc": {
-      "pl": "Na początek tury zyskuje losowo {0} z: Podpalenia, Krwawienia, Wstrząsu, Rozdarcia, Zatonięcia",
+      "pl": "Na początek tury zyskuje losowo {0} z: Oparzenia, Krwawienia, Drżenia, Rozerwania, Zatonięcia",
       "kr_sha256": "be75eba21bfaca3e8ab79ddefbcb25d434e5b08a9c8b4cb79da7671c625d0c61",
       "en_sha256": "9780435d6cf432cf005109e2f5f9104045f58365831d0f9a8ae608824ec9924b",
       "origin": "ai"
@@ -205,7 +205,7 @@
       "origin": "ai"
     },
     "dataList[id=Heishou10114].desc": {
-      "pl": "Wataha Heishou - Gałąź Wu, Adept Yi Sang: przy trafieniu ostatnią monetą Umiejętności bazowej wywołuje Wybuch Wstrząsu (raz na turę)",
+      "pl": "Wataha Heishou - Gałąź Wu, Adept Yi Sang: przy trafieniu ostatnią monetą Umiejętności bazowej wywołuje Wybuch Drżenia (raz na turę)",
       "kr_sha256": "ae757e2c644517c1e334ba291e4f49750ab767394bffffe94cd32aabc548c2f2",
       "en_sha256": "f8925eaacf940284fd858564f32c8e544441fa6ce36a7d5ca96431c4560222c0",
       "origin": "ai"
@@ -217,7 +217,7 @@
       "origin": "ai"
     },
     "dataList[id=Heishou10313].desc": {
-      "pl": "Wataha Heishou - Gałąź Wei, Don Quixote: nakładając Rozdarcie Umiejętnością, nadaje 1 Zatonięcia (3 razy na turę)",
+      "pl": "Wataha Heishou - Gałąź Wei, Don Quixote: nakładając Rozerwanie Umiejętnością, nadaje 1 Zatonięcia (3 razy na turę)",
       "kr_sha256": "3a8285e2875524d3820c1fa96702a24619914e79dfde2dfd69b51495e83b30ae",
       "en_sha256": "0d174d3ccbabb38106326dab0b5f5c03ab012fce4e31c64a7d0bfd7be86ccdb0",
       "origin": "ai"
@@ -235,25 +235,25 @@
       "origin": "ai"
     },
     "dataList[id=Heishou10912].desc": {
-      "pl": "Wataha Heishou - Gałąź Si, Rodion: przy trafieniu krytycznym nadaje 1 Rozdarcia (3 razy na turę)",
+      "pl": "Wataha Heishou - Gałąź Si, Rodion: przy trafieniu krytycznym nadaje 1 Rozerwania (3 razy na turę)",
       "kr_sha256": "ca4d05132e2d8d86b82dece8423d25bcf8ec1e287920eb39b2d4eea10a70c1c5",
       "en_sha256": "cff87aed4a52eee7407f83e6b4383dc53fdcde2951b3fb127ff4d8d9a1d2b2ea",
       "origin": "ai"
     },
     "dataList[id=Heishou11014].desc": {
-      "pl": "Wataha Heishou - Gałąź You, Sinclair: nakładając Rozdarcie Umiejętnością, nadaje 1 Podpalenia (3 razy na turę)",
+      "pl": "Wataha Heishou - Gałąź You, Sinclair: nakładając Rozerwanie Umiejętnością, nadaje 1 Oparzenia (3 razy na turę)",
       "kr_sha256": "3be4bcdbefd61fae34ac65b6ed9aedd1d030c43acaddcbccb5732ed61294b067",
       "en_sha256": "da2aac41793629c582f204622948ede5a9d72c9953f8a0c26260f698abfb399f",
       "origin": "ai"
     },
     "dataList[id=Heishou11112].desc": {
-      "pl": "Wataha Heishou - Gałąź Mao, Outis: przy trafieniu atakiem jednostronnym zwiększa Licznik Rozdarcia o 1 (raz na turę)",
+      "pl": "Wataha Heishou - Gałąź Mao, Outis: przy trafieniu atakiem jednostronnym zwiększa Licznik Rozerwania o 1 (raz na turę)",
       "kr_sha256": "5531cbf5845f08003d29ef29e0ef1d7b51220116f0fda42b424aff6c06cdb857",
       "en_sha256": "65848b0b1b3dbf64b51b94d8fe23b176783ca5ce12e883d627a0e002a428aead",
       "origin": "ai"
     },
     "dataList[id=Heishou11212].desc": {
-      "pl": "Wataha Heishou - Gałąź Si, Gregor: zadając obrażenia Rozdarcia, zyskuje 1 Licznika Oddechu (raz na turę)",
+      "pl": "Wataha Heishou - Gałąź Si, Gregor: zadając obrażenia Rozerwania, zyskuje 1 Licznika Oddechu (raz na turę)",
       "kr_sha256": "92b91bfaa8ef445d93937a528a1b499197506681ac330d3aebe609d7f154558a",
       "en_sha256": "4c946753f8c53c7269d042e71db9ff0cc4e8646376122f3b54bd6d87fdfb79a9",
       "origin": "ai"
@@ -331,13 +331,13 @@
       "origin": "ai"
     },
     "dataList[id=MD7LimitSinBuffGiveBooster].desc": {
-      "pl": "Umiejętności i monety nakładają x{0} więcej Podpalenia, Krwawienia, Wstrząsu, Rozdarcia i Zatonięcia",
+      "pl": "Umiejętności i monety nakładają x{0} więcej Oparzenia, Krwawienia, Drżenia, Rozerwania i Zatonięcia",
       "kr_sha256": "c9bbf40ee762c1f60d043eeb86f3277153010bd51ea07157f2bb44dfc0ed552f",
       "en_sha256": "d589a4471569a358d3d4483ec9feaf4efcf9c9caf428e91884bed3ac4f8156e9",
       "origin": "ai"
     },
     "dataList[id=MRR501].desc": {
-      "pl": "Umiejętności i monety nakładają na wrogów +{0} Mocy Podpalenia, Krwawienia, Wstrząsu, Rozdarcia i Zatonięcia",
+      "pl": "Umiejętności i monety nakładają na wrogów +{0} Mocy Oparzenia, Krwawienia, Drżenia, Rozerwania i Zatonięcia",
       "kr_sha256": "6ef62e13b5ca32e7e0df05875e57a30297d6931f2817e4ae621cff6288b67fe1",
       "en_sha256": "adb8cb775c9fc8ba49d389502f833ce1e7b5aea135fddb5019ab3068897fc640",
       "origin": "ai"
@@ -721,13 +721,13 @@
       "origin": "ai"
     },
     "dataList[id=SpiderHouse10716].desc": {
-      "pl": "Dom Pająków: Uczeń z Kciuka Heathcliff: wygrywając Starcie Umiejętnością bazową, nadaje 2 Wstrząsu i wywołuje Wybuch Wstrząsu; Licznik Wstrząsu celu maleje o 1 (2 razy na turę)",
+      "pl": "Dom Pająków: Uczeń z Kciuka Heathcliff: wygrywając Starcie Umiejętnością bazową, nadaje 2 Drżenia i wywołuje Wybuch Drżenia; Licznik Drżenia celu maleje o 1 (2 razy na turę)",
       "kr_sha256": "e9995b76f47147eb5d35cf2d79158e62213e28c6c41c2608b173000fbc933a9e",
       "en_sha256": "91f91943f9cc3c6738623f74723b1249dbbc3f85e1df5338cf23bfe17742f196",
       "origin": "ai"
     },
     "dataList[id=SpiderHouse10814].desc": {
-      "pl": "Dom Pająków: Uczeń ze Środkowego Palca Ishmael\n- Poziom Obrony +2; Umiejętności bazowe nadają +1 Mocy Podpalenia",
+      "pl": "Dom Pająków: Uczeń ze Środkowego Palca Ishmael\n- Poziom Obrony +2; Umiejętności bazowe nadają +1 Mocy Oparzenia",
       "kr_sha256": "b4f44a4dc1798fd2af43cef56fa473ab8b2cf9ebf1df4e30f5456767da603718",
       "en_sha256": "0aedf9c6d37ea54a196a6efb866eeece70b0d8107a87309990a55c2854c7ae4d",
       "origin": "ai"
@@ -781,67 +781,67 @@
       "origin": "ai"
     },
     "dataList[id=TimeSuspend].desc": {
-      "pl": "Przy aktywacji efektu zadaje {3} obrażeń Lenistwem i wywołuje Wybuch Wstrząsu {0} razy",
+      "pl": "Przy aktywacji efektu zadaje {3} obrażeń Lenistwem i wywołuje Wybuch Drżenia {0} razy",
       "kr_sha256": "65f845d41fd97f6cd38ae08cd2023e15e925b410970d1279ab199fbf03384f17",
       "en_sha256": "87208249a0a76ba6fbeb2a6a5af10365435565b1d4321baa6e1fdea5c241cab2",
       "origin": "ai"
     },
     "dataList[id=VibrationBleeding].desc": {
-      "pl": "Przez {1} tur, przy Wybuchu Wstrząsu, otrzymuje ({0} + Moc Krwawienia) / 2 obrażeń atrybutu Żądzy, a Licznik Krwawienia maleje o 1",
+      "pl": "Przez {1} tur, przy Wybuchu Drżenia, otrzymuje ({0} + Moc Krwawienia) / 2 obrażeń atrybutu Żądzy, a Licznik Krwawienia maleje o 1",
       "kr_sha256": "351a3fb86c6239657900708a580aa270c8857dca19890696650ed8d06509cfae",
       "en_sha256": "f043641236c0857431a48f5c3af46603c27cee5d2d9da61e70770033e905444f",
       "origin": "ai"
     },
     "dataList[id=VibrationChainPersonality].desc": {
-      "pl": "Moc Starcia maleje o 1 za każde 10 Mocy Wstrząsu (maks. 3)",
+      "pl": "Moc Starcia maleje o 1 za każde 10 Mocy Drżenia (maks. 3)",
       "kr_sha256": "d5eca22f2a095be1bbc9905ddb2a1ea91284ed3c0628cd6c7bace316301313bc",
       "en_sha256": "603302dda99d9ccec3c81ac9f0800aaa22790f9687d6a347c4bd22037a53772b",
       "origin": "ai"
     },
     "dataList[id=VibrationChainPersonality].name": {
-      "pl": "Wstrząs - Łańcuch",
+      "pl": "Drżenie - Łańcuch",
       "kr_sha256": "9a87c3e0184be2b5a467f4bca5582f2e952e715c9689a83c29ba74b30995ad26",
       "en_sha256": "a9f02cd5bbb5d130cbc8d28e49dad668a8389605eb470667a72e4d040cef8aaa",
       "origin": "ai"
     },
     "dataList[id=VibrationChain].desc": {
-      "pl": "Moc Starcia maleje o 1 za każde 10 Mocy Wstrząsu celu (maks. 3)",
+      "pl": "Moc Starcia maleje o 1 za każde 10 Mocy Drżenia celu (maks. 3)",
       "kr_sha256": "4138e33dd08c3e38e52c4fe80711389fe16a90548aa6ab4e18387a3e39c858f4",
       "en_sha256": "f8a5d9e95ffedaafc6b086a2676fe92141b4352cd685a84169caf60a3b2946b5",
       "origin": "ai"
     },
     "dataList[id=VibrationContinue].desc": {
-      "pl": "- Przy wywołaniu Wybuchu Wstrząsu efektem Umiejętności lub Monety, {0}% szans na wywołanie dodatkowego Wybuchu Wstrząsu (maks. 50%)\n- Przy wywołaniu Wybuchu Wstrząsu efektem Umiejętności lub Monety, {1}% szans na wywołanie dodatkowego Wybuchu Wstrząsu (maks. 50%)",
+      "pl": "- Przy wywołaniu Wybuchu Drżenia efektem Umiejętności lub Monety, {0}% szans na wywołanie dodatkowego Wybuchu Drżenia (maks. 50%)\n- Przy wywołaniu Wybuchu Drżenia efektem Umiejętności lub Monety, {1}% szans na wywołanie dodatkowego Wybuchu Drżenia (maks. 50%)",
       "kr_sha256": "8e5cfca50c7e42044520145fa62212425df1e2daf39f88721f9a6c69c9e0351e",
       "en_sha256": "8c664c69d8e9bd3ce5e12383629f388b977adaa654afb442fa4e29fd2e11a0af",
       "origin": "ai"
     },
     "dataList[id=VibrationDistribution].desc": {
-      "pl": "Na koniec tury zyskuje Wzrost Poziomu Ataku w następnej turze równy (suma Liczników Wstrząsu - Rozdzielania sojuszników / liczba sojuszników z Wstrząsem - Rozdzielaniem) (maks. 5)",
+      "pl": "Na koniec tury zyskuje Wzrost Poziomu Ataku w następnej turze równy (suma Liczników Drżenia - Rozdzielania sojuszników / liczba sojuszników z Drżeniem - Rozdzielaniem) (maks. 5)",
       "kr_sha256": "963f3a2bc688cd1eb704658dd60366774c61c8c4e92e2be5872c3d9f6972735b",
       "en_sha256": "6c862ea11964b4d830c4be19d4e60e3416a3237d0868e520b096e808d67fc7f6",
       "origin": "ai"
     },
     "dataList[id=VibrationEcho].desc": {
-      "pl": "Przez {1} tur przy trafieniu atakami wywołującymi Wyładowanie Wstrząsu otrzymuje {0} obrażeń Lenistwa",
+      "pl": "Przez {1} tur przy trafieniu atakami wywołującymi Wyładowanie Drżenia otrzymuje {0} obrażeń Lenistwa",
       "kr_sha256": "20e018cd57a22da64fe4e739074379cdbc23cd4f8c0e28f6d38ff46680598407",
       "en_sha256": "e3038eec46af90646c1d6734acced76b2ff3bd7c9c1341e1ee49ddbe428672ef",
       "origin": "ai"
     },
     "dataList[id=VibrationFocusing].desc": {
-      "pl": "Przez {1} tur, przy Wybuchu Wstrząsu, otrzymuje obrażenia Lenistwa równe {0} x (60 + suma Mocy Ładowania lub Szczególnego Ładowania atakującego x 8)%, a Licznik maleje o 1\n· Przy Wybuchu Wstrząsu wywołanym Umiejętnościami i Pasywami postaci frakcji Le Noir Licznik nie maleje",
+      "pl": "Przez {1} tur, przy Wybuchu Drżenia, otrzymuje obrażenia Lenistwa równe {0} x (60 + suma Mocy Ładunku lub Szczególnego Ładunku atakującego x 8)%, a Licznik maleje o 1\n· Przy Wybuchu Drżenia wywołanym Umiejętnościami i Pasywami postaci frakcji Le Noir Licznik nie maleje",
       "kr_sha256": "e46491d478823f3fd871ca9add340160f09ba7f907ab7e2fed534b983629f942",
       "en_sha256": "8a7899b146c7a782c01f727979716a3b3b66e4695b49197393beb2d8c2d7cfad",
       "origin": "ai"
     },
     "dataList[id=VibrationIgnition].desc": {
-      "pl": "Przez {1} tur, przy Wybuchu Wstrząsu, otrzymuje ({0} + Moc Podpalenia) / 2 obrażeń Gniewu, a Licznik Wstrząsu maleje o 1",
+      "pl": "Przez {1} tur, przy Wybuchu Drżenia, otrzymuje ({0} + Moc Oparzenia) / 2 obrażeń Gniewu, a Licznik Drżenia maleje o 1",
       "kr_sha256": "0a55f5f8c296e6ae1cb3801b8018dd187a39bb250c59c9c39b97383fbf13aef9",
       "en_sha256": "82e2bb9c0a8555ce1b473d9d35db19b39665c2e2bb865e2e0450a0a24e960f73",
       "origin": "ai"
     },
     "dataList[id=Vibration].desc": {
-      "pl": "Przez {1} tur przy trafieniu atakami wywołującymi Wyładowanie Wstrząsu Próg Przełamania rośnie o {0}",
+      "pl": "Przez {1} tur przy trafieniu atakami wywołującymi Wyładowanie Drżenia Próg Przełamania rośnie o {0}",
       "kr_sha256": "3c29307eb37321483e399173031aa7a2bdff7551e9d706a18de9aa1793921bab",
       "en_sha256": "02f3e2f972453bc5fb44e58f9adb1a00e10868ece3d2eadfc115d155a9f9460c",
       "origin": "ai"

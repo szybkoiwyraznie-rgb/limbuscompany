@@ -145,7 +145,7 @@
       "origin": "ai"
     },
     "dataList[id=9235].desc": {
-      "pl": "Efekty tego Daru E.G.O są wzmocnione zależnie od liczby Tożsamości w składzie z Umiejętnościami zyskującymi lub zużywającymi [Bullet] (z wyjątkiem Umiejętności E.G.O; liczy wszystkie jednostki składu)\n\n- Przy 2+\nPrzy użyciu Umiejętności zyskującej lub zużywającej [Bullet] następna tura zyskuje 2 [Agility] i 4 [AttackUp] (1 raz na Tożsamość na turę)\n\n- Przy 5+\nUmiejętności używane przez Tożsamości zyskujące lub zużywające [Bullet]: +1 do Mocy Starcia, +10% obrażeń\nUmiejętności zyskujące lub zużywające [Bullet] zadają +(100 / liczba Monet)% obrażeń\nJeżeli dotknięta jednostka zużyła całe [Bullet], na początku następnej tury zyskuje 4 [Bullet] (1 raz na Tożsamość na walkę)\n\n- Przy 8+\nNa początku tury: nakłada 1 [DesperadoBuff] na Tożsamości zyskujące lub zużywające [Bullet]\n• Jeżeli dotknięta jednostka nie zużyła [Bullet] w poprzedniej turze, nakłada dodatkowo 1 [DesperadoBuff]\nNa koniec walki: zadaje (suma wszystkich [DesperadoBuff] sojuszników x 3) obrażeń Kłucia 1 losowemu wrogowi (maks. 30)\n• Następnie powtarza powyższy efekt (liczba Tożsamości w składzie zyskujących lub zużywających [Bullet] - 1) razy",
+      "pl": "Efekty tego E.G.O Gift są wzmocnione zależnie od liczby Tożsamości w składzie z Umiejętnościami zyskującymi lub zużywającymi [Bullet] (z wyjątkiem Umiejętności E.G.O; liczy wszystkie jednostki składu)\n\n- Przy 2+\nPrzy użyciu Umiejętności zyskującej lub zużywającej [Bullet] następna tura zyskuje 2 [Agility] i 4 [AttackUp] (1 raz na Tożsamość na turę)\n\n- Przy 5+\nUmiejętności używane przez Tożsamości zyskujące lub zużywające [Bullet]: +1 do Mocy Starcia, +10% obrażeń\nUmiejętności zyskujące lub zużywające [Bullet] zadają +(100 / liczba Monet)% obrażeń\nJeżeli dotknięta jednostka zużyła całe [Bullet], na początku następnej tury zyskuje 4 [Bullet] (1 raz na Tożsamość na walkę)\n\n- Przy 8+\nNa początku tury: nakłada 1 [DesperadoBuff] na Tożsamości zyskujące lub zużywające [Bullet]\n• Jeżeli dotknięta jednostka nie zużyła [Bullet] w poprzedniej turze, nakłada dodatkowo 1 [DesperadoBuff]\nNa koniec walki: zadaje (suma wszystkich [DesperadoBuff] sojuszników x 3) obrażeń Przebicia 1 losowemu wrogowi (maks. 30)\n• Następnie powtarza powyższy efekt (liczba Tożsamości w składzie zyskujących lub zużywających [Bullet] - 1) razy",
       "kr_sha256": "6d69d310c3f436ae67abbdf63c8610d782ada8c213f6d6e65c3703c74fa33603",
       "en_sha256": "9fbd53f2897d16aad01b3829a91269bbbde2242fc86faa5caf6c1c0cf25f467c",
       "origin": "ai"
@@ -181,7 +181,7 @@
       "origin": "ai"
     },
     "dataList[id=9235].simpleDesc[abilityID=92355].simpleDesc": {
-      "pl": "Zadaje obrażenia Kłucia 1 losowemu wrogowi",
+      "pl": "Zadaje obrażenia Przebicia 1 losowemu wrogowi",
       "kr_sha256": "8e0385727fafdfc35895d4f691216d261a7d238984c91795684be94b5d25149c",
       "en_sha256": "7933aa79fb8ffb16840af5d94fc3908727e36b2a8e9daafb413b39c11d45ca1a",
       "origin": "ai"
@@ -259,7 +259,7 @@
       "origin": "ai"
     },
     "dataList[id=9239].desc": {
-      "pl": "Przy trafieniu wroga Umiejętnością Kłucia następna tura zyskuje 1 [Agility] i 1 [PenetrateDamageUp] (2 razy na turę na Tożsamość)\n- Jeżeli ta Umiejętność pokona wroga, dodatkowo zyskuje 1 [Agility] i 2 [PenetrateDamageUp] następnej tury (1 raz na turę na Tożsamość)\n\nGdy sojusznik trafi wroga Umiejętnością nakładającą Siłę, Licznik [Sinking] lub Szczególne Zatonięcie, nakłada 2 [PinkPetals]\n- +1 dodatkowego [PinkPetals] za każde 5 Siły [Sinking] wroga (maks. 4)\n- Jeżeli wróg ma 10+ wartości [PinkPetals], przy trafieniu nakłada 2 [Vibration] (3 razy na turę)\n\nNa koniec tury: wrogom (lub Partiom Anomalii) z sumą Sił [Sinking] i [Vibration] wynoszącą 5+ nakłada następnej tury 2 [Binding] i 3 [DefenseDown]\n- Jeżeli suma Sił [Sinking] i [Vibration] celu wynosi 10+, efekt wzmocniony: nakłada 2 [Binding], 1 [Paralysis] i 4 [DefenseDown]\n\nNa koniec tury: jeżeli wszyscy wrogowie mają [PinkPetals], wszyscy sojusznicy następnej tury zyskują 1 [Enhancement]",
+      "pl": "Przy trafieniu wroga Umiejętnością Przebicia następna tura zyskuje 1 [Agility] i 1 [PenetrateDamageUp] (2 razy na turę na Tożsamość)\n- Jeżeli ta Umiejętność pokona wroga, dodatkowo zyskuje 1 [Agility] i 2 [PenetrateDamageUp] następnej tury (1 raz na turę na Tożsamość)\n\nGdy sojusznik trafi wroga Umiejętnością nakładającą Siłę, Licznik [Sinking] lub Szczególne Zatonięcie, nakłada 2 [PinkPetals]\n- +1 dodatkowego [PinkPetals] za każde 5 Siły [Sinking] wroga (maks. 4)\n- Jeżeli wróg ma 10+ wartości [PinkPetals], przy trafieniu nakłada 2 [Vibration] (3 razy na turę)\n\nNa koniec tury: wrogom (lub Partiom Anomalii) z sumą Sił [Sinking] i [Vibration] wynoszącą 5+ nakłada następnej tury 2 [Binding] i 3 [DefenseDown]\n- Jeżeli suma Sił [Sinking] i [Vibration] celu wynosi 10+, efekt wzmocniony: nakłada 2 [Binding], 1 [Paralysis] i 4 [DefenseDown]\n\nNa koniec tury: jeżeli wszyscy wrogowie mają [PinkPetals], wszyscy sojusznicy następnej tury zyskują 1 [Enhancement]",
       "kr_sha256": "c81a9d2f091c9cd4f19c60edcc2fb2c9d5f74e99ae292d9917ba80bd4321bdaa",
       "en_sha256": "93be4c706923f0f9fc7f100de261d69b3cd25265c34cce381b9f088db08de11e",
       "origin": "ai"

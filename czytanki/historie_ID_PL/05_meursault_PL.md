@@ -197,7 +197,7 @@ The child really didn't fit into this group...
 But that was none of his business.
 It didn't matter if he fit in or not. He will carry out the tasks as written in the Book.
 
-## Mentor Rodu Ostrza: historia Meursaulta — Przywódca Rodu Ostrza
+## Przywódca Rodu Ostrza: historia Meursaulta
 
 **Meursault** (*???*): I have made my move.
 **???:** ... Oh, so you have.
@@ -806,7 +806,7 @@ If only the instruction manual specified that such a moment of passion could be 
 | 10505 | Fikser Warsztatu Różanego Klucza: historia Meursaulta | EN (fallback) |
 | 10506 | Zespół Nosorożców 4. Stada R Corp.: historia Meursaulta | EN (fallback) |
 | 10507 | Młodszy Brat Środkowego: historia Meursaulta | EN (fallback) |
-| 10508 | Mentor Rodu Ostrza: historia Meursaulta | EN (fallback) |
+| 10508 | Przywódca Rodu Ostrza: historia Meursaulta | EN (fallback) |
 | 10509 | Szef Martwych Królików: historia Meursaulta | EN (fallback) |
 | 10510 | P10510 | EN (fallback) |
 | 10511 | P10511 | EN (fallback) |

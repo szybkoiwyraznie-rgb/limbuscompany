@@ -551,7 +551,7 @@
       "en_sha256": "f7ceb9224629e0c0577bb5428a0902c84fba08f08ed637e6b4850a86d3876dbd"
     },
     "dataList[id=962106].desc": {
-      "pl": "przy trafieniu: jeżeli cel ma [Charge], zmniejsza Licznik [Charge] celu o 1 i zyskuje 1 [SelfCharge] (3 razy na turę, w tym Szczególne Ładowanie, z wyłączeniem Szczególnego Ładowania o stałej Siłe)",
+      "pl": "przy trafieniu: jeżeli cel ma [Charge], zmniejsza Licznik [Charge] celu o 1 i zyskuje 1 [SelfCharge] (3 razy na turę, w tym Szczególny Ładunek, z wyłączeniem Szczególnego Ładunku o stałej Siłe)",
       "kr_sha256": "99519abce4c0be2d73495efd3b12c8acc1696d3794676b93456e5e1fa4d1b5a5",
       "en_sha256": "72805f34841772cc85aefe48cc8652f1f1d1decfc64a9cbbf4965615c452fe97",
       "origin": "ai"

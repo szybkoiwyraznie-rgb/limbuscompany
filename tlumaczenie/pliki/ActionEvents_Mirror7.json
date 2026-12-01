@@ -19,7 +19,7 @@
       "origin": "ai"
     },
     "dataList[id=971085].options[#0].messageDesc": {
-      "pl": "Wybierz, by zdobyć podarunek E.G.O Przeklęte",
+      "pl": "Wybierz, by zdobyć E.G.O Gift Przeklęte",
       "kr_sha256": "b5120f773b5ed76129438497af2ced337a7be55b6e14e6161f4fb595a1464640",
       "en_sha256": "21bdbd15641babfd277dfa2a5651c3256de9d765d29ba3a2ecb16e4ed9a6bfea",
       "origin": "ai"
@@ -61,7 +61,7 @@
       "origin": "ai"
     },
     "dataList[id=971086].options[#0].messageDesc": {
-      "pl": "Wybierz, by zdobyć podarunek E.G.O Przeklęte",
+      "pl": "Wybierz, by zdobyć E.G.O Gift Przeklęte",
       "kr_sha256": "b5120f773b5ed76129438497af2ced337a7be55b6e14e6161f4fb595a1464640",
       "en_sha256": "21bdbd15641babfd277dfa2a5651c3256de9d765d29ba3a2ecb16e4ed9a6bfea",
       "origin": "ai"
@@ -103,7 +103,7 @@
       "origin": "ai"
     },
     "dataList[id=971087].options[#0].messageDesc": {
-      "pl": "Wybierz, by zdobyć podarunek E.G.O Przeklęte",
+      "pl": "Wybierz, by zdobyć E.G.O Gift Przeklęte",
       "kr_sha256": "b5120f773b5ed76129438497af2ced337a7be55b6e14e6161f4fb595a1464640",
       "en_sha256": "21bdbd15641babfd277dfa2a5651c3256de9d765d29ba3a2ecb16e4ed9a6bfea",
       "origin": "ai"
@@ -185,7 +185,7 @@
       "origin": "ai"
     },
     "dataList[id=97108801].options[#2].messageDesc": {
-      "pl": "Wybierz, by zdobyć podarunek E.G.O",
+      "pl": "Po wyborze otrzymujesz E.G.O Gift",
       "kr_sha256": "44d4bca2b15d6f57114a7b305a0acadbd5798c13e45b3fe70bbf71f6de66376e",
       "en_sha256": "5b121a4223be7733cc6fd776c6027de36eb0a1c2ed6169314da5a8995cb17d17",
       "origin": "ai"
@@ -434,7 +434,7 @@
       "origin": "ai"
     },
     "dataList[id=971111].options[#0].messageDesc": {
-      "pl": "Wybierz, by zdobyć podarunek E.G.O Cięcia",
+      "pl": "Po wyborze otrzymujesz E.G.O Gift (Cięcie)",
       "kr_sha256": "96b8814530b3a52bb8b63a3ea43bd7c2f247e84f0dd32b35bc819cf40008f4bb",
       "en_sha256": "b7fbdb0e4fe7c6d08575cd6a080a4f15c4d9c0a524cf8e22d80dfdd12169f920",
       "origin": "ai"
@@ -452,7 +452,7 @@
       "origin": "ai"
     },
     "dataList[id=971111].options[#1].messageDesc": {
-      "pl": "Test z Przewagą Lenistwa i Dumy — uzdrawia wybraną Tożsamość.",
+      "pl": "Test z Przewagą Lenistwa i Pychy — uzdrawia wybraną Tożsamość.",
       "kr_sha256": "4abb08d42b28b0d8e50a8dbba83881650b0c9ea8bcb7c4d1756f9b3c85a5bed3",
       "en_sha256": "216cf9650a820429f2210f8a7fdca004f416567f14b75aa59ac18cff42c342b6",
       "origin": "ai"
@@ -494,7 +494,7 @@
       "origin": "ai"
     },
     "dataList[id=97111201].options[#1].messageDesc": {
-      "pl": "Test z Przewagą Żądzy i Dumy — podarunek E.G.O Cięcia.",
+      "pl": "Test z ułatwieniem (Żądza · Pycha): otrzymujesz E.G.O Gift (Cięcie)",
       "kr_sha256": "766c9f2e4a4e210818e3bb915eb454fdd8b02784ffcbeb9c680c399dd5713f00",
       "en_sha256": "32866a0ea430c65282871c60a2c8690b7fdc18b0112bf061ceb4f78754ed2d4c",
       "origin": "ai"
@@ -536,7 +536,7 @@
       "origin": "ai"
     },
     "dataList[id=971112].options[#1].messageDesc": {
-      "pl": "Zdobądź podarunek E.G.O Cięcia zależnie od następnego wyboru",
+      "pl": "Zależnie od kolejnego wyboru otrzymujesz E.G.O Gift (Cięcie)",
       "kr_sha256": "cb09160b6373f49b326fd250a442d9d1fd787bcd663c3ab0ca64da6f4cb2be3b",
       "en_sha256": "f77397e31a859ad61d9c84a55aa17f027a6f50c67ef1eb1dd4e51162424b8477",
       "origin": "ai"

@@ -511,7 +511,7 @@
       "origin": "ai"
     },
     "dataList[id=9106303].levelList[level=1].coinlist[#0].coindescs[#3].desc": {
-      "pl": "[UnBrokenCoinOnSucceedAttack] zadaje obrażenia Kłute równe Siły [Laceration] celu (maks. 30)",
+      "pl": "[UnBrokenCoinOnSucceedAttack] zadaje obrażenia Przebicia równe Siły [Laceration] celu (maks. 30)",
       "kr_sha256": "faf3857bb025b61cd7ef3ebfa30b09c76c69ebbcd270785f44c4f86b76838bd4",
       "en_sha256": "d9f164dd5ab609704b70f16b1d0d45973d877f0969ac3d8039891231200a1069",
       "origin": "ai"
@@ -615,7 +615,7 @@
       "origin": "ai"
     },
     "dataList[id=9106403].levelList[level=1].coinlist[#0].coindescs[#3].desc": {
-      "pl": "[UnBrokenCoinOnSucceedAttack] zadaje obrażenia Kłute równe Siły [Laceration] celu (maks. 30)",
+      "pl": "[UnBrokenCoinOnSucceedAttack] zadaje obrażenia Przebicia równe Siły [Laceration] celu (maks. 30)",
       "kr_sha256": "faf3857bb025b61cd7ef3ebfa30b09c76c69ebbcd270785f44c4f86b76838bd4",
       "en_sha256": "d9f164dd5ab609704b70f16b1d0d45973d877f0969ac3d8039891231200a1069",
       "origin": "ai"

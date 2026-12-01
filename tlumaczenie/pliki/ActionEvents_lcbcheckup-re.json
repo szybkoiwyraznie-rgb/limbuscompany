@@ -19,7 +19,7 @@
       "origin": "ai"
     },
     "dataList[id=10711].options[#0].messageDesc": {
-      "pl": "Test z Przewagą Gniewu. Sukces daje podarunek E.G.O Poparzenia.",
+      "pl": "Test z ułatwieniem (Gniew). Sukces: otrzymujesz E.G.O Gift (Oparzenie)",
       "kr_sha256": "b962010cfa28ccdde6142fb4707971ab64d3b6cb9f8982cfe48fec546fd685c8",
       "en_sha256": "04c9bc59c646e7e8acbf06a18809b331507f9ad209253dc089b020bd78ba5765",
       "origin": "ai"
@@ -61,7 +61,7 @@
       "origin": "ai"
     },
     "dataList[id=10712].options[#0].messageDesc": {
-      "pl": "Test z Przewagą Ochłoty. Sukces daje podarunek E.G.O Rupture.",
+      "pl": "Test z ułatwieniem (Obżarstwo). Sukces: otrzymujesz E.G.O Gift (Rozerwanie)",
       "kr_sha256": "8bde5d828ff57c3583f03a5b1aff7422a69cca9b30fee96d9c27efa0fda3a596",
       "en_sha256": "da7922d9eaa06f93f3fa1dc07515320a0a5f9a1c19464053a38016914dbb740a",
       "origin": "ai"
@@ -85,7 +85,7 @@
       "origin": "ai"
     },
     "dataList[id=10713].desc": {
-      "pl": "Po szkle jednostki izolacyjnej widzimy Skolopendrę Porażającą.\n\n„Ah, pośrodku badania jest, jak Skolopendra Porażająca staje się efektywnie „nieśmiertelna” na krótką chwilę tuż przed stłumieniem.”\n\n„Zobaczcie, praca naukowa naszego zespołu skupia się na odkrywaniu potencjalnych źródeł energii, pozwalających na wysoce wydajne sprzęty ładujące.”\n\n„Wierzę, że wszyscy jesteście świadomi nazwy podarunku E.G.O wydobywanego z tej Anomalii?”\n\n... Co to było znowu?",
+      "pl": "Po szkle jednostki izolacyjnej widzimy Skolopendrę Porażającą.\n\n„Ah, pośrodku badania jest, jak Skolopendra Porażająca staje się efektywnie „nieśmiertelna” na krótką chwilę tuż przed stłumieniem.”\n\n„Zobaczcie, praca naukowa naszego zespołu skupia się na odkrywaniu potencjalnych źródeł energii, pozwalających na wysoce wydajne sprzęty ładujące.”\n\n„Wierzę, że wszyscy jesteście świadomi nazwy E.G.O Gift wydobywanego z tej Anomalii?”\n\n... Co to było znowu?",
       "kr_sha256": "db909c04a44cdfed059fc2312302bb2452a0c767f7b204002ffb26c0a9f1114a",
       "en_sha256": "31ce238bf545b7095b8cbfc5260c097d46a1c294fda07177143982d0c7aac111",
       "origin": "ai"
@@ -103,13 +103,13 @@
       "origin": "ai"
     },
     "dataList[id=10713].options[#0].messageDesc": {
-      "pl": "Wybierz poprawną odpowiedź, by zdobyć podarunek E.G.O Charge",
+      "pl": "Po wyborze poprawnej odpowiedzi otrzymujesz E.G.O Gift (Ładunek)",
       "kr_sha256": "a350517593836570401898189f662a5fc92231a3bae7d028efda4a645376d7f3",
       "en_sha256": "a43c222df4c0f379ed5936a3323000995280a836dca070c2e710a829656f604c",
       "origin": "ai"
     },
     "dataList[id=10713].options[#0].result[#0]": {
-      "pl": "„Zgadza się! Ponadto bezpiecznie zatrzymują tymczasowe przeładowania, jest też praktycznie żadnej straty w wyjściu! To rzeczywiście najbardziej niezwykłe zjawisko...”\n\nBadacz gawędził z radością szybkim tempem, po czym wyciągnął coś z szafki za nim.\n\n„Niedawno wdrożyliśmy nowy mechanizm kalibrowania Ekstrakcji—wyprodukował całkiem niezwykłą formę podarunku E.G.O.”\n\n„Może bylibyście gotowi wypróbować go? Och, docenilibyśmy też jakiekolwiek uwagi o jego działaniu...”",
+      "pl": "„Zgadza się! Ponadto bezpiecznie zatrzymują tymczasowe przeładowania, jest też praktycznie żadnej straty w wyjściu! To rzeczywiście najbardziej niezwykłe zjawisko...”\n\nBadacz gawędził z radością szybkim tempem, po czym wyciągnął coś z szafki za nim.\n\n„Niedawno wdrożyliśmy nowy mechanizm kalibrowania Ekstrakcji—wyprodukował całkiem niezwykłą formę E.G.O Gift.”\n\n„Może bylibyście gotowi wypróbować go? Och, docenilibyśmy też jakiekolwiek uwagi o jego działaniu...”",
       "kr_sha256": "f075d07f9b5436e80dba5b55be22505b111883fb974315994aeb863f6b4f4f3f",
       "en_sha256": "1c1357922b92539613c1f120c510d56a89bd6fe8f38bf1c45cfb3eca13c63a9e",
       "origin": "ai"
@@ -121,7 +121,7 @@
       "origin": "ai"
     },
     "dataList[id=10713].options[#1].messageDesc": {
-      "pl": "Wybierz poprawną odpowiedź, by zdobyć podarunek E.G.O Charge",
+      "pl": "Po wyborze poprawnej odpowiedzi otrzymujesz E.G.O Gift (Ładunek)",
       "kr_sha256": "a350517593836570401898189f662a5fc92231a3bae7d028efda4a645376d7f3",
       "en_sha256": "a43c222df4c0f379ed5936a3323000995280a836dca070c2e710a829656f604c",
       "origin": "ai"
@@ -169,7 +169,7 @@
       "origin": "ai"
     },
     "dataList[id=10714].options[#1].messageDesc": {
-      "pl": "Test z Przewagą Gniewu i Zazdrości. Sukces daje podarunek E.G.O bez atrybutu.",
+      "pl": "Test z ułatwieniem (Gniew · Zazdrość). Sukces: otrzymujesz E.G.O Gift (uniwersalny)",
       "kr_sha256": "36c0b20e4745fa421b3f6ed895f1fafe6e5254e2d9387814bc3d3b60e1bb0169",
       "en_sha256": "9412d6dc861082fdae0416152c2cfaa05452ce8aeaac64a05ad915c150657509",
       "origin": "ai"
@@ -211,7 +211,7 @@
       "origin": "ai"
     },
     "dataList[id=971100].options[#0].messageDesc": {
-      "pl": "Test z Przewagą Gniewu. Sukces daje podarunek E.G.O Poparzenia.",
+      "pl": "Test z ułatwieniem (Gniew). Sukces: otrzymujesz E.G.O Gift (Oparzenie)",
       "kr_sha256": "b962010cfa28ccdde6142fb4707971ab64d3b6cb9f8982cfe48fec546fd685c8",
       "en_sha256": "04c9bc59c646e7e8acbf06a18809b331507f9ad209253dc089b020bd78ba5765",
       "origin": "ai"
@@ -253,7 +253,7 @@
       "origin": "ai"
     },
     "dataList[id=971101].options[#0].messageDesc": {
-      "pl": "Test z Przewagą Ochłoty. Sukces daje podarunek E.G.O Rupture.",
+      "pl": "Test z ułatwieniem (Obżarstwo). Sukces: otrzymujesz E.G.O Gift (Rozerwanie)",
       "kr_sha256": "8bde5d828ff57c3583f03a5b1aff7422a69cca9b30fee96d9c27efa0fda3a596",
       "en_sha256": "da7922d9eaa06f93f3fa1dc07515320a0a5f9a1c19464053a38016914dbb740a",
       "origin": "ai"
@@ -277,7 +277,7 @@
       "origin": "ai"
     },
     "dataList[id=971102].desc": {
-      "pl": "Po szkle jednostki izolacyjnej widzimy Skolopendrę Porażającą.\n\n„Ah, pośrodku badania jest, jak Skolopendra Porażająca staje się efektywnie „nieśmiertelna” na krótką chwilę tuż przed stłumieniem.”\n\n„Zobaczcie, praca naukowa naszego zespołu skupia się na odkrywaniu potencjalnych źródeł energii, pozwalających na wysoce wydajne sprzęty ładujące.”\n\n„Wierzę, że wszyscy jesteście świadomi nazwy podarunku E.G.O wydobywanego z tej Anomalii?”\n\n... Co to było znowu?",
+      "pl": "Po szkle jednostki izolacyjnej widzimy Skolopendrę Porażającą.\n\n„Ah, pośrodku badania jest, jak Skolopendra Porażająca staje się efektywnie „nieśmiertelna” na krótką chwilę tuż przed stłumieniem.”\n\n„Zobaczcie, praca naukowa naszego zespołu skupia się na odkrywaniu potencjalnych źródeł energii, pozwalających na wysoce wydajne sprzęty ładujące.”\n\n„Wierzę, że wszyscy jesteście świadomi nazwy E.G.O Gift wydobywanego z tej Anomalii?”\n\n... Co to było znowu?",
       "kr_sha256": "db909c04a44cdfed059fc2312302bb2452a0c767f7b204002ffb26c0a9f1114a",
       "en_sha256": "31ce238bf545b7095b8cbfc5260c097d46a1c294fda07177143982d0c7aac111",
       "origin": "ai"
@@ -295,13 +295,13 @@
       "origin": "ai"
     },
     "dataList[id=971102].options[#0].messageDesc": {
-      "pl": "Wybierz poprawną odpowiedź, by zdobyć podarunek E.G.O Charge",
+      "pl": "Po wyborze poprawnej odpowiedzi otrzymujesz E.G.O Gift (Ładunek)",
       "kr_sha256": "a350517593836570401898189f662a5fc92231a3bae7d028efda4a645376d7f3",
       "en_sha256": "a43c222df4c0f379ed5936a3323000995280a836dca070c2e710a829656f604c",
       "origin": "ai"
     },
     "dataList[id=971102].options[#0].result[#0]": {
-      "pl": "„Zgadza się! Ponadto bezpiecznie zatrzymują tymczasowe przeładowania, jest też praktycznie żadnej straty w wyjściu! To rzeczywiście najbardziej niezwykłe zjawisko...”\n\nBadacz gawędził z radością szybkim tempem, po czym wyciągnął coś z szafki za nim.\n\n„Niedawno wdrożyliśmy nowy mechanizm kalibrowania Ekstrakcji—wyprodukował całkiem niezwykłą formę podarunku E.G.O.”\n\n„Może bylibyście gotowi wypróbować go? Och, docenilibyśmy też jakiekolwiek uwagi o jego działaniu...”",
+      "pl": "„Zgadza się! Ponadto bezpiecznie zatrzymują tymczasowe przeładowania, jest też praktycznie żadnej straty w wyjściu! To rzeczywiście najbardziej niezwykłe zjawisko...”\n\nBadacz gawędził z radością szybkim tempem, po czym wyciągnął coś z szafki za nim.\n\n„Niedawno wdrożyliśmy nowy mechanizm kalibrowania Ekstrakcji—wyprodukował całkiem niezwykłą formę E.G.O Gift.”\n\n„Może bylibyście gotowi wypróbować go? Och, docenilibyśmy też jakiekolwiek uwagi o jego działaniu...”",
       "kr_sha256": "f075d07f9b5436e80dba5b55be22505b111883fb974315994aeb863f6b4f4f3f",
       "en_sha256": "1c1357922b92539613c1f120c510d56a89bd6fe8f38bf1c45cfb3eca13c63a9e",
       "origin": "ai"
@@ -313,7 +313,7 @@
       "origin": "ai"
     },
     "dataList[id=971102].options[#1].messageDesc": {
-      "pl": "Wybierz poprawną odpowiedź, by zdobyć podarunek E.G.O Charge",
+      "pl": "Po wyborze poprawnej odpowiedzi otrzymujesz E.G.O Gift (Ładunek)",
       "kr_sha256": "a350517593836570401898189f662a5fc92231a3bae7d028efda4a645376d7f3",
       "en_sha256": "a43c222df4c0f379ed5936a3323000995280a836dca070c2e710a829656f604c",
       "origin": "ai"
@@ -361,7 +361,7 @@
       "origin": "ai"
     },
     "dataList[id=971103].options[#1].messageDesc": {
-      "pl": "Test z Przewagą Gniewu i Zazdrości. Sukces daje podarunek E.G.O bez atrybutu.",
+      "pl": "Test z ułatwieniem (Gniew · Zazdrość). Sukces: otrzymujesz E.G.O Gift (uniwersalny)",
       "kr_sha256": "36c0b20e4745fa421b3f6ed895f1fafe6e5254e2d9387814bc3d3b60e1bb0169",
       "en_sha256": "9412d6dc861082fdae0416152c2cfaa05452ce8aeaac64a05ad915c150657509",
       "origin": "ai"

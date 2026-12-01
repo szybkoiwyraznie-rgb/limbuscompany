@@ -13,7 +13,7 @@
       "origin": "ai"
     },
     "dataList[id=971051].options[#0].messageDesc": {
-      "pl": "Test z Przewagą Ochłoty i Dumy — podarunek E.G.O Rupture.",
+      "pl": "Test z ułatwieniem (Obżarstwo · Pycha): otrzymujesz E.G.O Gift (Rozerwanie)",
       "kr_sha256": "c9a30ba8bb42f75c3265ef5738c09b467e50e5feb7f7970589b35efc3e0fbd76",
       "en_sha256": "00bdf249dbca5df4d844850cb966163886bdb4c81914ec4b7c8d9aa7e9206221",
       "origin": "ai"
@@ -37,7 +37,7 @@
       "origin": "ai"
     },
     "dataList[id=971052].options[#0].messageDesc": {
-      "pl": "Test z Przewagą Ochłoty, Dumy i Żądzy — podarunek E.G.O Obuchowych.",
+      "pl": "Test z ułatwieniem (Obżarstwo · Pycha · Zazdrość): otrzymujesz E.G.O Gift (Uderzenie)",
       "kr_sha256": "82ceba44be963f23f137a789c6ba131375c024c08ca134dad7f1cd8cf06751f0",
       "en_sha256": "361f8ebd8e8fc335d1ea1c1131e93f4f0f333d2c4b3c4b27e1274bcacf388413",
       "origin": "ai"
@@ -67,7 +67,7 @@
       "origin": "ai"
     },
     "dataList[id=971053].options[#0].messageDesc": {
-      "pl": "Test z Przewagą Ochłoty i Dumy — podarunek E.G.O Rupture.",
+      "pl": "Test z ułatwieniem (Obżarstwo · Pycha): otrzymujesz E.G.O Gift (Rozerwanie)",
       "kr_sha256": "c9a30ba8bb42f75c3265ef5738c09b467e50e5feb7f7970589b35efc3e0fbd76",
       "en_sha256": "00bdf249dbca5df4d844850cb966163886bdb4c81914ec4b7c8d9aa7e9206221",
       "origin": "ai"
@@ -79,7 +79,7 @@
       "origin": "ai"
     },
     "dataList[id=971053].options[#1].messageDesc": {
-      "pl": "Test z Przewagą Ochłoty i Dumy — podarunek E.G.O Rupture.",
+      "pl": "Test z ułatwieniem (Obżarstwo · Pycha): otrzymujesz E.G.O Gift (Rozerwanie)",
       "kr_sha256": "c9a30ba8bb42f75c3265ef5738c09b467e50e5feb7f7970589b35efc3e0fbd76",
       "en_sha256": "00bdf249dbca5df4d844850cb966163886bdb4c81914ec4b7c8d9aa7e9206221",
       "origin": "ai"
@@ -109,7 +109,7 @@
       "origin": "ai"
     },
     "dataList[id=971054].options[#1].messageDesc": {
-      "pl": "Szansa 50%, że rozpocznie się Spotkanie bojowe. Zwycięstwo daje podarunek E.G.O bez atrybutu",
+      "pl": "Szansa 50%, że rozpocznie się Spotkanie bojowe. Zwycięstwo daje E.G.O Gift bez atrybutu",
       "kr_sha256": "91d203683646a0ca98b6031e388bd3b670633538a9405e93e0bbc7f0720b09cd",
       "en_sha256": "2f3a646dfb06c2e6d5e34568c02f7f379335dc4f0d49f5c5dc9f96700eb967bf",
       "origin": "ai"
