@@ -213,10 +213,13 @@ except ImportError:
     HAS_MORFEUSZ = False
 
 
-@unittest.skipUnless(HAS_MORFEUSZ, "morfeusz2 niezainstalowany")
 class OdmianaNazwTests(unittest.TestCase):
     def test_declension(self) -> None:
+        """Moduł importuje się bez Morfeusza (zależność generatora); z Morfeuszem — odmiana."""
         from tools import odmiana_nazw as odm
+        self.assertTrue(callable(odm.odmien))
+        if not HAS_MORFEUSZ:  # CI: bez morfeusz2 — sprawdzamy tylko leniwy import
+            return
         self.assertEqual(odm.odmien("Spętany Król", "gen"), "Spętanego Króla")
         self.assertEqual(odm.odmien("Złota godzina", "acc"), "Złotą godzinę")
         self.assertIsNone(odm.wszystkie_formy("Zmiażdżyć kości"))
