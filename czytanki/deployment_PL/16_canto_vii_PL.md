@@ -1871,7 +1871,7 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 - **Wygłodniały i Zwiędnięty** — Początek walki: zyskuje [Zwiędnięcie]
 - **Ciebie Wytnę Pierwszego!** — priorytet: [Cel Szycia].
-- **Nie Potrzebuję Brzydkich Rzeczy!!** — jeżeli istnieją wrogowie z HP równym 30% lub mniej, używa Umiejętności „I Don't Need Ugly Things!!”.
+- **Nie Potrzebuję Brzydkich Rzeczy!!** — jeżeli istnieją wrogowie z HP równym 30% lub mniej, używa Umiejętności „Nie Potrzebuję Brzydkich Rzeczy!!”.
 - **Krew... Krew... Krew...!** — Koniec tury: jeżeli jest w Panice, na początku następnej tury dochodzi do siebie z Paniki, a SP wraca do 0.
 przy dochodzeniu do siebie z Paniki:
 - zużywa 30 [Krwawa Uczta], by zyskać 2 [Wzrost Mocy Ataku] i 1 [Zakrwawione Ostrza Nożyc] w następnej turze, oraz przywraca 20 SP.
@@ -4454,7 +4454,7 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 **Pasywki:**
 
 - **Ostatnia Walka** — przy 15% HP Szybkość jednostki zostaje ustalona na 1 i zyskuje 1 Spadek Mocy Ataku.
-nowo przywołane Stare Parasole mają o 30% więcej HP. co turę używa 'Cries Seeking Something'.
+nowo przywołane Stare Parasole mają o 30% więcej HP. co turę używa 'Płacz Szukający Czegoś'.
 
 #### Stary Parasol
 
@@ -4493,7 +4493,7 @@ nowo przywołane Stare Parasole mają o 30% więcej HP. co turę używa 'Cries S
 **Pasywki:**
 
 - **Stary i Porzucony** — gdy ta jednostka zostaje pokonana, pokonujący ją Grzesznik zyskuje 2 Pośpiechu w następnej turze.
-wszystkie Części Drifting Fox otrzymują 2 Spętania i 1 Odłamki Parasola.
+wszystkie Części Błędnego Lisa otrzymują 2 Spętania i 1 Odłamki Parasola.
 
 #### Wróżkowy Dżentelmen
 
@@ -4580,7 +4580,7 @@ wszystkie Części Drifting Fox otrzymują 2 Spętania i 1 Odłamki Parasola.
 
 **Pasywki:**
 
-- **Od Gorzały Czkawka!** — jeżeli 'I'll Have This!' trafi wroga z 5+ Pijackim Nastrojem, przechodzi w stan Przełamania.
+- **Od Gorzały Czkawka!** — jeżeli 'To Ja To Zjem!' trafi wroga z 5+ Pijackim Nastrojem, przechodzi w stan Przełamania.
 - **Pobudzający Zapach, Prawda?** — tajemniczy zapach wydobywający się z wnętrza podnosi na duchu.
 na początku fali nakłada 5 Uniesienia losowemu Grzesznikowi.
 
@@ -4736,7 +4736,7 @@ na początku fali nakłada 5 Uniesienia losowemu Grzesznikowi.
 
 **Pasywki:**
 
-- **Skażające Liście** — na początku tury nakłada 1 HP Healing Boost i 1 Wzrost Mocy Ataku na Fairy-Long-Legs.
+- **Skażające Liście** — na początku tury nakłada 1 HP Healing Boost i 1 Wzrost Mocy Ataku na Długonogą Wróżkę.
 
 #### Spiżowy Byk — Łzawiący
 
@@ -7673,7 +7673,7 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 - **Wygłodniały i Zwiędnięty** — Początek walki: zyskuje [Zwiędnięcie]
 - **Ciebie Wytnę Pierwszego!** — priorytet: [Cel Szycia].
-- **Nie Potrzebuję Brzydkich Rzeczy!!** — jeżeli istnieją wrogowie z HP równym 30% lub mniej, używa Umiejętności „I Don't Need Ugly Things!!”.
+- **Nie Potrzebuję Brzydkich Rzeczy!!** — jeżeli istnieją wrogowie z HP równym 30% lub mniej, używa Umiejętności „Nie Potrzebuję Brzydkich Rzeczy!!”.
 - **Krew... Krew... Krew...!** — Koniec tury: jeżeli jest w Panice, na początku następnej tury dochodzi do siebie z Paniki, a SP wraca do 0.
 przy dochodzeniu do siebie z Paniki:
 - zużywa 30 [Krwawa Uczta], by zyskać 2 [Wzrost Mocy Ataku] i 1 [Zakrwawione Ostrza Nożyc] w następnej turze, oraz przywraca 20 SP.
@@ -8811,11 +8811,11 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 **Pasywki:**
 
 - **Odłamek Daremnego, Naiwnego Snu** — gdy ta jednostka zostaje usunięta, zwiększa [Krwawa Uczta] o 30
-przy pokonaniu przez Grzesznika tworzy Memories of the Dreaming Adventure
+przy pokonaniu przez Grzesznika tworzy Wspomnienia Śnionej Przygody
 - **Samolubne Życzenie Kosztem Rodziny** — gdy zostaje pokonana przez Don Quixote:
 - Don Quixote zyskuje 5 [Powracający Popęd Krwi].
 - wszyscy Grzesznicy otrzymują 30 obrażeń Żądzy i zyskują po 8 Siły i Licznika [Krwawienie].
-- **Nigdy nie powinnam była śnić tego nieodpowiedzialnego snu** — jeżeli ta jednostka ma [Nieodpowiedzialny Sen], Memories of the Dreaming Adventure nie zostaną utworzone przy śmierci
+- **Nigdy nie powinnam była śnić tego nieodpowiedzialnego snu** — jeżeli ta jednostka ma [Nieodpowiedzialny Sen], Wspomnienia Śnionej Przygody nie zostaną utworzone przy śmierci
 - **Przygoda kończy się tutaj.** — Don Quixote zyskuje Tarczę na każdym Początku tury.
 
 #### Przebijająca Włócznia

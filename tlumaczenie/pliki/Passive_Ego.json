@@ -277,7 +277,7 @@
       "origin": "ai"
     },
     "dataList[id=2021011].desc": {
-      "pl": "Ten efekt uruchamia się natychmiast po użyciu Umiejętności E.G.O\n\nza każde 10 własnego [Combustion] Siła [Combustion] nakładana wrogom efektami Umiejętności Podstawowego Ataku i efektami Monet tej jednostki +1 (maks. 2, z wyłączeniem Szczególnego <noparse>Podpalenia</noparse>)\n\nPo użyciu Umiejętności „A.B.S Max Attunement 【Degraded Corrosion】” ta jednostka nie umiera na koniec ataku tej Umiejętności; zamiast tego odzyskuje 40% całkowitego HP, a następnej tury zyskuje 2 [HitDamageUp] i 1 [CrimsonDamageUp] (wywołuje 1 raz na walkę)",
+      "pl": "Ten efekt uruchamia się natychmiast po użyciu Umiejętności E.G.O\n\nza każde 10 własnego [Combustion] Siła [Combustion] nakładana wrogom efektami Umiejętności Podstawowego Ataku i efektami Monet tej jednostki +1 (maks. 2, z wyłączeniem Szczególnego <noparse>Podpalenia</noparse>)\n\nPo użyciu Umiejętności „Maks. Dostrojenie Gwiazdy Płomiennego Kwiatu 【Zdegradowana Korozja】” ta jednostka nie umiera na koniec ataku tej Umiejętności; zamiast tego odzyskuje 40% całkowitego HP, a następnej tury zyskuje 2 [HitDamageUp] i 1 [CrimsonDamageUp] (wywołuje 1 raz na walkę)",
       "kr_sha256": "7c19a36091a54f567ea4300e537e814f609d7c53648d168c83dae898efe406cf",
       "en_sha256": "0baa6d133742370b4172467ca13873771d1cc746f94aa9eb75dc3bbc706daedf",
       "origin": "ai"
@@ -841,7 +841,7 @@
       "origin": "ai"
     },
     "dataList[id=2061111].desc": {
-      "pl": "Odporności tej jednostki na typy ataku wyższe niż 1,5 są korygowane do 1,5 (z wyłączeniem stanu Przełamania)\njeżeli ta jednostka jest Przełamana, otrzymuje -30% obrażeń (w tym wymuszone Przełamanie)\n\nprzy 999 [DespairKnightEGOMind] użycie Umiejętności E.G.O „The Sword Sharpened with Tears” (zarówno Przebudzenia, jak i Korozji) nie zużywa zasobów E.G.O\n\nzyskuje [DespairKnightEGOMind] równe obrażeniom otrzymanym przez sojuszników, wliczając tę jednostkę (wliczając obrażenia Tarczy)\nprzy śmierci sojusznika zyskuje 1 [DespairKnightEGOSword] (1 raz na turę)\nprzy pokonaniu sojusznika posiadającego [DespairKnightEGOProtect] zyskuje 1 [DespairKnightEGOSword] (1 raz na turę)\n\nPoziom Ataku +1 i Poziom Obrony -1 za każdych 2 pokonanych sojuszników (maks. 5)",
+      "pl": "Odporności tej jednostki na typy ataku wyższe niż 1,5 są korygowane do 1,5 (z wyłączeniem stanu Przełamania)\njeżeli ta jednostka jest Przełamana, otrzymuje -30% obrażeń (w tym wymuszone Przełamanie)\n\nprzy 999 [DespairKnightEGOMind] użycie Umiejętności E.G.O „Miecz Hartowany Łzami” (zarówno Przebudzenia, jak i Korozji) nie zużywa zasobów E.G.O\n\nzyskuje [DespairKnightEGOMind] równe obrażeniom otrzymanym przez sojuszników, wliczając tę jednostkę (wliczając obrażenia Tarczy)\nprzy śmierci sojusznika zyskuje 1 [DespairKnightEGOSword] (1 raz na turę)\nprzy pokonaniu sojusznika posiadającego [DespairKnightEGOProtect] zyskuje 1 [DespairKnightEGOSword] (1 raz na turę)\n\nPoziom Ataku +1 i Poziom Obrony -1 za każdych 2 pokonanych sojuszników (maks. 5)",
       "kr_sha256": "c3cfe9668c5372a3f9f1497acd88ef26a7c5fcdb50a349a314fdef06b20f7e39",
       "en_sha256": "e109d51fddfbf90f2b05a3c65d971a71a67f701dc06d7b2db449293593f288ea",
       "origin": "ai"
@@ -901,7 +901,7 @@
       "origin": "ai"
     },
     "dataList[id=2070411].name": {
-      "pl": "Dhyāna",
+      "pl": "Medytacja",
       "kr_sha256": "2c7acf59af704efb1cb39009e065a97d62b6d6ed9741e14e51dc32022648f1d5",
       "en_sha256": "fe8059512243fd7cd6ae039d50038a6859ca35e01bbf1de3cd2f5c6da8697be4",
       "origin": "ai"
@@ -1633,7 +1633,7 @@
       "origin": "ai"
     },
     "dataList[id=50002].desc": {
-      "pl": "(3) Umiejętności sojuszników z Monetą Minus zadają +10% obrażeń\nna koniec ataku na wroga będącego celem głównym Umiejętności E.G.O „The Sword Sharpened with Tears\", nakłada 1 [DespairKnightEGOAlly] (1 raz na turę)",
+      "pl": "(3) Umiejętności sojuszników z Monetą Minus zadają +10% obrażeń\nna koniec ataku na wroga będącego celem głównym Umiejętności E.G.O „Miecz Hartowany Łzami\", nakłada 1 [DespairKnightEGOAlly] (1 raz na turę)",
       "kr_sha256": "f7b91bff1f11406f1bf5a9699eb36cd629354a91f98d96d1a9e412410eb81e82",
       "en_sha256": "157d80602b5e619b980ef3cfc8e2c2c68d3498f7510e4620d0c52d198bac906b",
       "origin": "ai"
@@ -1645,7 +1645,7 @@
       "origin": "ai"
     },
     "dataList[id=50002].summary": {
-      "pl": "(3) Umiejętności sojuszników z Monetą Minus zadają +10% obrażeń\nna koniec ataku „The Sword Sharpened with Tears\", nakłada 1 [DespairKnightEGOAlly]",
+      "pl": "(3) Umiejętności sojuszników z Monetą Minus zadają +10% obrażeń\nna koniec ataku „Miecz Hartowany Łzami\", nakłada 1 [DespairKnightEGOAlly]",
       "kr_sha256": "3095d4924f757f7dd3cb4907a8b9fd60c61cdc4cc5e247eea64a20851c709495",
       "en_sha256": "c1f1227d14d5c16bdf9190d14714d2f6bc98f422d573bb9707a5e2ed554d7bee",
       "origin": "ai"

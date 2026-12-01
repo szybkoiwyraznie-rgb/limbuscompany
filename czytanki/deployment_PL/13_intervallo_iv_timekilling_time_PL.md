@@ -49,7 +49,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 **Pasywki:**
 
 - **Złoty Czas I** — na koniec tury, jeżeli HP wynosi od 16% do 20%, natychmiast przywraca 60% Maks. HP i dochodzi do siebie z Przełamania. (maks. 1 raz)
-- **Odrzut Czasu I** — po uaktywnieniu Golden Time, zyskuje 2 [Wrażliwość] na początku następnej tury
+- **Odrzut Czasu I** — po uaktywnieniu Złotego Czasu, zyskuje 2 [Wrażliwość] na początku następnej tury
 - **Gotowość do Pożyczenia Czasu** — na początku tury, jeżeli ta jednostka nie ma [Pożyczony Czas Korporacji T], zyskuje +5 Licznika Wstrząsu
 - **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
@@ -100,7 +100,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 **Pasywki:**
 
 - **Złoty Czas II** — na koniec tury, jeżeli HP wynosi od 10% do 20%, natychmiast przywraca 80% Maks. HP i dochodzi do siebie z Przełamania. (maks. 1 raz)
-- **Odrzut Czasu II** — po uaktywnieniu Golden Time, zyskuje 3 [Wrażliwość] na początku następnej tury
+- **Odrzut Czasu II** — po uaktywnieniu Złotego Czasu, zyskuje 3 [Wrażliwość] na początku następnej tury
 - **Wypożyczony Czas** — na początku walki: zyskuje +4 Licznika [Pożyczony Czas Korporacji T]
 - **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
@@ -1667,7 +1667,7 @@ Nie pozostaje nic innego, jak zawrócić na drogę.
 **Pasywki:**
 
 - **Złoty Czas I** — na koniec tury, jeżeli HP wynosi od 16% do 20%, natychmiast przywraca 60% Maks. HP i dochodzi do siebie z Przełamania. (maks. 1 raz)
-- **Odrzut Czasu I** — po uaktywnieniu Golden Time, zyskuje 2 [Wrażliwość] na początku następnej tury
+- **Odrzut Czasu I** — po uaktywnieniu Złotego Czasu, zyskuje 2 [Wrażliwość] na początku następnej tury
 - **Gotowość do Pożyczenia Czasu** — na początku tury, jeżeli ta jednostka nie ma [Pożyczony Czas Korporacji T], zyskuje +5 Licznika Wstrząsu
 - **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
@@ -1718,7 +1718,7 @@ Nie pozostaje nic innego, jak zawrócić na drogę.
 **Pasywki:**
 
 - **Złoty Czas II** — na koniec tury, jeżeli HP wynosi od 10% do 20%, natychmiast przywraca 80% Maks. HP i dochodzi do siebie z Przełamania. (maks. 1 raz)
-- **Odrzut Czasu II** — po uaktywnieniu Golden Time, zyskuje 3 [Wrażliwość] na początku następnej tury
+- **Odrzut Czasu II** — po uaktywnieniu Złotego Czasu, zyskuje 3 [Wrażliwość] na początku następnej tury
 - **Wypożyczony Czas** — na początku walki: zyskuje +4 Licznika [Pożyczony Czas Korporacji T]
 - **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
@@ -1775,7 +1775,7 @@ Nie pozostaje nic innego, jak zawrócić na drogę.
 **Pasywki:**
 
 - **Złoty Czas I** — na koniec tury, jeżeli HP wynosi od 16% do 20%, natychmiast przywraca 60% Maks. HP i dochodzi do siebie z Przełamania. (maks. 1 raz)
-- **Odrzut Czasu I** — po uaktywnieniu Golden Time, zyskuje 2 [Wrażliwość] na początku następnej tury
+- **Odrzut Czasu I** — po uaktywnieniu Złotego Czasu, zyskuje 2 [Wrażliwość] na początku następnej tury
 - **Gotowość do Pożyczenia Czasu** — na początku tury, jeżeli ta jednostka nie ma [Pożyczony Czas Korporacji T], zyskuje +5 Licznika Wstrząsu
 - **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
@@ -1838,7 +1838,7 @@ Nie pozostaje nic innego, jak zawrócić na drogę.
 **Pasywki:**
 
 - **Złoty Czas II** — na koniec tury, jeżeli HP wynosi od 10% do 20%, natychmiast przywraca 80% Maks. HP i dochodzi do siebie z Przełamania. (maks. 1 raz)
-- **Odrzut Czasu II** — po uaktywnieniu Golden Time, zyskuje 3 [Wrażliwość] na początku następnej tury
+- **Odrzut Czasu II** — po uaktywnieniu Złotego Czasu, zyskuje 3 [Wrażliwość] na początku następnej tury
 - **Wypożyczony Czas** — na początku walki: zyskuje +4 Licznika [Pożyczony Czas Korporacji T]
 - **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
@@ -1901,7 +1901,7 @@ Nie pozostaje nic innego, jak zawrócić na drogę.
 **Pasywki:**
 
 - **Złoty Czas II** — na koniec tury, jeżeli HP wynosi od 10% do 20%, natychmiast przywraca 80% Maks. HP i dochodzi do siebie z Przełamania. (maks. 1 raz)
-- **Odrzut Czasu II** — po uaktywnieniu Golden Time, zyskuje 3 [Wrażliwość] na początku następnej tury
+- **Odrzut Czasu II** — po uaktywnieniu Złotego Czasu, zyskuje 3 [Wrażliwość] na początku następnej tury
 - **Wypożyczony Czas** — na początku walki: zyskuje +4 Licznika [Pożyczony Czas Korporacji T]
 - **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
@@ -2295,7 +2295,7 @@ Nie pozostaje nic innego, jak zawrócić na drogę.
 **Pasywki:**
 
 - **Złoty Czas I** — na koniec tury, jeżeli HP wynosi od 16% do 20%, natychmiast przywraca 60% Maks. HP i dochodzi do siebie z Przełamania. (maks. 1 raz)
-- **Odrzut Czasu I** — po uaktywnieniu Golden Time, zyskuje 2 [Wrażliwość] na początku następnej tury
+- **Odrzut Czasu I** — po uaktywnieniu Złotego Czasu, zyskuje 2 [Wrażliwość] na początku następnej tury
 - **Gotowość do Pożyczenia Czasu** — na początku tury, jeżeli ta jednostka nie ma [Pożyczony Czas Korporacji T], zyskuje +5 Licznika Wstrząsu
 - **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
@@ -2346,7 +2346,7 @@ Nie pozostaje nic innego, jak zawrócić na drogę.
 **Pasywki:**
 
 - **Złoty Czas II** — na koniec tury, jeżeli HP wynosi od 10% do 20%, natychmiast przywraca 80% Maks. HP i dochodzi do siebie z Przełamania. (maks. 1 raz)
-- **Odrzut Czasu II** — po uaktywnieniu Golden Time, zyskuje 3 [Wrażliwość] na początku następnej tury
+- **Odrzut Czasu II** — po uaktywnieniu Złotego Czasu, zyskuje 3 [Wrażliwość] na początku następnej tury
 - **Wypożyczony Czas** — na początku walki: zyskuje +4 Licznika [Pożyczony Czas Korporacji T]
 - **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
@@ -3930,7 +3930,7 @@ Nie pozostaje nic innego, jak zawrócić na drogę.
 **Pasywki:**
 
 - **Złoty Czas I** — na koniec tury, jeżeli HP wynosi od 16% do 20%, natychmiast przywraca 60% Maks. HP i dochodzi do siebie z Przełamania. (maks. 1 raz)
-- **Odrzut Czasu I** — po uaktywnieniu Golden Time, zyskuje 2 [Wrażliwość] na początku następnej tury
+- **Odrzut Czasu I** — po uaktywnieniu Złotego Czasu, zyskuje 2 [Wrażliwość] na początku następnej tury
 - **Gotowość do Pożyczenia Czasu** — na początku tury, jeżeli ta jednostka nie ma [Pożyczony Czas Korporacji T], zyskuje +5 Licznika Wstrząsu
 - **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
@@ -3981,7 +3981,7 @@ Nie pozostaje nic innego, jak zawrócić na drogę.
 **Pasywki:**
 
 - **Złoty Czas II** — na koniec tury, jeżeli HP wynosi od 10% do 20%, natychmiast przywraca 80% Maks. HP i dochodzi do siebie z Przełamania. (maks. 1 raz)
-- **Odrzut Czasu II** — po uaktywnieniu Golden Time, zyskuje 3 [Wrażliwość] na początku następnej tury
+- **Odrzut Czasu II** — po uaktywnieniu Złotego Czasu, zyskuje 3 [Wrażliwość] na początku następnej tury
 - **Wypożyczony Czas** — na początku walki: zyskuje +4 Licznika [Pożyczony Czas Korporacji T]
 - **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
@@ -4038,7 +4038,7 @@ Nie pozostaje nic innego, jak zawrócić na drogę.
 **Pasywki:**
 
 - **Złoty Czas I** — na koniec tury, jeżeli HP wynosi od 16% do 20%, natychmiast przywraca 60% Maks. HP i dochodzi do siebie z Przełamania. (maks. 1 raz)
-- **Odrzut Czasu I** — po uaktywnieniu Golden Time, zyskuje 2 [Wrażliwość] na początku następnej tury
+- **Odrzut Czasu I** — po uaktywnieniu Złotego Czasu, zyskuje 2 [Wrażliwość] na początku następnej tury
 - **Gotowość do Pożyczenia Czasu** — na początku tury, jeżeli ta jednostka nie ma [Pożyczony Czas Korporacji T], zyskuje +5 Licznika Wstrząsu
 - **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
@@ -4101,7 +4101,7 @@ Nie pozostaje nic innego, jak zawrócić na drogę.
 **Pasywki:**
 
 - **Złoty Czas II** — na koniec tury, jeżeli HP wynosi od 10% do 20%, natychmiast przywraca 80% Maks. HP i dochodzi do siebie z Przełamania. (maks. 1 raz)
-- **Odrzut Czasu II** — po uaktywnieniu Golden Time, zyskuje 3 [Wrażliwość] na początku następnej tury
+- **Odrzut Czasu II** — po uaktywnieniu Złotego Czasu, zyskuje 3 [Wrażliwość] na początku następnej tury
 - **Wypożyczony Czas** — na początku walki: zyskuje +4 Licznika [Pożyczony Czas Korporacji T]
 - **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
@@ -4164,7 +4164,7 @@ Nie pozostaje nic innego, jak zawrócić na drogę.
 **Pasywki:**
 
 - **Złoty Czas II** — na koniec tury, jeżeli HP wynosi od 10% do 20%, natychmiast przywraca 80% Maks. HP i dochodzi do siebie z Przełamania. (maks. 1 raz)
-- **Odrzut Czasu II** — po uaktywnieniu Golden Time, zyskuje 3 [Wrażliwość] na początku następnej tury
+- **Odrzut Czasu II** — po uaktywnieniu Złotego Czasu, zyskuje 3 [Wrażliwość] na początku następnej tury
 - **Wypożyczony Czas** — na początku walki: zyskuje +4 Licznika [Pożyczony Czas Korporacji T]
 - **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
@@ -4378,7 +4378,7 @@ jeżeli ta jednostka zyskuje [Wstrząs - Dystrybucja], gdy nie ma żyjących soj
 
 **Pasywki:**
 
-- **Hiperprzyspieszenie Czasu** — na koniec tury, jeżeli ta jednostka żyje, nakłada 1 [Ochrona] w następnej turze na losową Część The Time Ripper.
+- **Hiperprzyspieszenie Czasu** — na koniec tury, jeżeli ta jednostka żyje, nakłada 1 [Ochrona] w następnej turze na losową Część Rozpruwacza Czasu.
 
 #### Rozpruwacz Czasu
 

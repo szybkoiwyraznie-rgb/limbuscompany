@@ -13,7 +13,7 @@
       "origin": "ai"
     },
     "dataList[id=857302].desc": {
-      "pl": "w turze użycia „Devouring Fluid”, Szybkość tej Części zostaje ustalona na 3.",
+      "pl": "w turze użycia „Płyn Podżerający”, Szybkość tej Części zostaje ustalona na 3.",
       "kr_sha256": "501910ae8e4ae1f7aef477a65615bef38ccf2d3b66a858d1eebae0a229c0a0c9",
       "en_sha256": "5be43af2055da9aa7751519f45aae30e87337857aabcd61aa4f8ca2bf114e035",
       "origin": "ai"
@@ -85,7 +85,7 @@
       "origin": "ai"
     },
     "dataList[id=857704].desc": {
-      "pl": "przy użyciu „Ardor Blossom Star”, jeżeli anomalia ma 0 [MRcAiBa], używa „Stoke the Flames”.",
+      "pl": "przy użyciu „Gwiazda Płomiennego Kwiatu”, jeżeli anomalia ma 0 [MRcAiBa], używa „Rozdmuchanie Płomieni”.",
       "kr_sha256": "93863f2995077e58a78b246bc1af9efa3b9bd5bfb6218a9a4ad2207f5891c72a",
       "en_sha256": "c18bc07e03cb1ce735b52b11e733c3bf22681796edc950596047ebfee0bbfc09",
       "origin": "ai"
@@ -145,7 +145,7 @@
       "origin": "ai"
     },
     "dataList[id=857805].desc": {
-      "pl": "jeżeli ta jednostka przegrywa Starcie używając „Scattering Gossypium”, w następnej turze używa „Encroaching Gossypium”.",
+      "pl": "jeżeli ta jednostka przegrywa Starcie używając „Rozsypująca Się Bawełna”, w następnej turze używa „Zalewająca Bawełna”.",
       "kr_sha256": "1f861ba7436322938d32c6b82733a6669c5f6bd2e7c163707f359a63ed350c8d",
       "en_sha256": "40f6717468873979ad2f22fdeccca4d7326e1d861c5499a632f468d4d17d0ed4",
       "origin": "ai"

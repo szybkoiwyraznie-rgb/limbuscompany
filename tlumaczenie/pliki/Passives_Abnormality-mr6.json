@@ -97,7 +97,7 @@
       "origin": "ai"
     },
     "dataList[id=124107].desc": {
-      "pl": "jeżeli HP jednostki spadło do 60% lub mniej na koniec tury, albo jeżeli w następnej turze jednostka ma użyć potężnego ataku („Tanglecleaver”) po raz drugi w tej walce, zmienia wzorzec w następnej turze\n- na początku tej tury, zyskuje 1 [Irritation]\n- na początku tej tury, zyskuje 18 [BulletPropellantSpecial] i natychmiast przeładowuje\n· jeżeli jednostka zużyje całe [BulletPropellantSpecial], efekt zmienia się w [BulletPropellant], a jednostka przywołuje 2 jednostki „Stern Soldato of the Thumb” w następnej turze, aby zaopatrzyły ją w [BulletPropellantSpecial]\n- jeżeli jednostka jest Przełamana, dochodzi do siebie z Przełamania",
+      "pl": "jeżeli HP jednostki spadło do 60% lub mniej na koniec tury, albo jeżeli w następnej turze jednostka ma użyć potężnego ataku („Tanglecleaver”) po raz drugi w tej walce, zmienia wzorzec w następnej turze\n- na początku tej tury, zyskuje 1 [Irritation]\n- na początku tej tury, zyskuje 18 [BulletPropellantSpecial] i natychmiast przeładowuje\n· jeżeli jednostka zużyje całe [BulletPropellantSpecial], efekt zmienia się w [BulletPropellant], a jednostka przywołuje 2 jednostki „Surowy Soldato Kciuka” w następnej turze, aby zaopatrzyły ją w [BulletPropellantSpecial]\n- jeżeli jednostka jest Przełamana, dochodzi do siebie z Przełamania",
       "kr_sha256": "5b707dba3ef514016c3295c602d45836ef76ab42656cc8b2e36f72ac4b6711b0",
       "en_sha256": "eceb790a49acc6de52bed9d645ab097fdf00f2611444132cbb1b63f48ad39898",
       "origin": "ai"
@@ -145,7 +145,7 @@
       "origin": "ai"
     },
     "dataList[id=124302].desc": {
-      "pl": "początek walki: Vergilius zyskuje 1 [HungryCharon]\nprzy 3 [HungryCharon], używa dewastującego ataku („Vroom-Vroom”)\n※ nie uruchamia się przy „początku walki”, jeżeli jednostka jest Przełamana wskutek [FullCharon]",
+      "pl": "początek walki: Vergilius zyskuje 1 [HungryCharon]\nprzy 3 [HungryCharon], używa dewastującego ataku („Wru-Wru”)\n※ nie uruchamia się przy „początku walki”, jeżeli jednostka jest Przełamana wskutek [FullCharon]",
       "kr_sha256": "e94024ea1d1d26c42a45a064d6c975d182012be906bcbc61ae25227418936c10",
       "en_sha256": "109a171b75b7bce02503e82bdd521991c8bea9718b5658eed184bb5d94d518d6",
       "origin": "ai"

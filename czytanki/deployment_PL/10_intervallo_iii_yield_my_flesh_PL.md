@@ -1865,7 +1865,7 @@ Jeden z Grzeszników wzdycha z westchnieniem.
 
 Aeng-du stoi z błagalnym spojrzeniem, byśmy coś zrobili, ale w końcu nie wychodzi naprzód.
 
-Jeśli mamy przetrwać nadchodzące zmagania i zmierzyć się z Bamboo-hatted Kim, który czeka na końcu tej ścieżki...
+Jeśli mamy przetrwać nadchodzące zmagania i zmierzyć się z Kimem w Bambusowym Kapeluszu, który czeka na końcu tej ścieżki...
 
 ... lepiej unikać walk ponad potrzebę.
 
@@ -2509,7 +2509,7 @@ Jeden z Grzeszników wzdycha z westchnieniem.
 
 Aeng-du stoi z błagalnym spojrzeniem, byśmy coś zrobili, ale w końcu nie wychodzi naprzód.
 
-Jeśli mamy przetrwać nadchodzące zmagania i zmierzyć się z Bamboo-hatted Kim, który czeka na końcu tej ścieżki...
+Jeśli mamy przetrwać nadchodzące zmagania i zmierzyć się z Kimem w Bambusowym Kapeluszu, który czeka na końcu tej ścieżki...
 
 ... lepiej unikać walk ponad potrzebę.
 

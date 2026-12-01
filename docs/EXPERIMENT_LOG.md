@@ -2311,3 +2311,64 @@ ignorowanym `google_drive/stan_pracy/` (D-12), nie w Gicie.
 - **Wydanie:** patch v38 (`7 691 230` B, SHA-256 `022da8cc…95a5`; `114 982 /
   193 309` liści, bez zmian liczby); Czytanki v30 (112 MD, `3 223 454` B,
   SHA-256 `af629217…b9b3`; zmiana tylko w Canto I).
+
+## E-104 · 2026-11-30 · Angielskie nazwy jednostek i Umiejętności w tekstach AI (K14) — patch v39, Czytanki v31
+
+- **Polecenie właściciela:** „Jeśli koreańskie nazwy są fonetycznie angielskie
+  to je zostaw, jeśli nie to zmień. Nie musisz mnie pytać.” — dotyczy
+  angielskich nazw jednostek, części, Anomalii i Umiejętności, które zostały w
+  tekstach AI (uwaga z E-103).
+- **Skan:** nazwy (`name`, `levelList[].name`) z `Enemies`, `AbnormalityGuides`,
+  `Skills_*`/`Passives_*` (Abnormality, Enemy, Assist) i `Assist` bez Hangul,
+  szukane w tekstach `origin: ai` — 300 nazw, 1 502 wystąpienia. Dla każdej
+  porównana nazwa KR: zapis fonetyczny angielskiego → EN zostaje (D-14 b),
+  KR znaczeniowy → polska forma z nazwy jednostki/Umiejętności (D-14 c),
+  odmieniona w kontekście („przywołuje 2 Świece Kary”, „za każdego żywego
+  Wygarbowanego Więźnia”, „HP Strażnika”, „po uaktywnieniu Złotego Czasu”,
+  „przez Kroczącą Perłę”, „Rdzeń Znaku Róż zostaje zabity”); nazwy bez
+  łatwej odmiany w cudzysłowie („używa „Szkarłatne Rozpłatanie””, „część
+  „Odwrócona Łuska””).
+- **Zakres (449 adresów AI, 0 wpisów Tłumacza):** m.in. Candle of Retribution
+  → Świeca Kary, Green Slime → Zielony Śluz, Fairy Wine → Wino Wróżek, Tanned
+  Prisoner → Wygarbowany Więzień, The Warden / The Chaplain → Strażnik /
+  Ksiądz, Fairy Gentleman → Wróżkowy Dżentelmen, Bamboo-hatted Kim → Kim w
+  Bambusowym Kapeluszu, Inverted Scale → Odwrócona Łuska, Sign of Roses → Znak
+  Róż, Steam Blaster → Miotacz Pary, Le Rouge Senior Staff → Starszy Personel
+  Le Rouge, Ripped Flesh of the Crimson God → Wyrwane Ciało Karmazynowego
+  Boga, wymiary Refrakcji, części i przywołańce bossów, cytowane Umiejętności,
+  dymki walki pozostawione po angielsku. Wedge Office → Biuro Klina
+  (`Fikser <noparse>Biura Klina</noparse> Sinclair`, `Szef … Outis`; przy okazji
+  „Biura Klin” → „Biura Klina” w tytułach Tożsamości). Nazwy-wpisy z KR
+  znaczeniowym: Become Strong? Genuinely? → Silniejszy? Naprawdę?, Coil /
+  Feral Mane / Mimicry Corroded → Skorodowany Zwój / Skorodowana Zwierzęca
+  Grzywa / Skorodowane Mimicry, Four-hundred Roses → Czterysta Róż, Kromer the
+  Attempted Protoplast → Kromer, która chciała być Pierwszym Człowiekiem, Pink
+  Shoes-A → Różowe Buty-A, W Corp. Bloodbag → Worek Krwi Korp. W, Peccatulum
+  Irae/Luxuriae/… → Peccatulum Gniewu/Żądzy/…, a także łacina, włoski i
+  hiszpański z KR znaczeniowym (Vicarius Dei → Namiestnik Boga, Dies Irae →
+  Dzień Sądu, Unctio Extrema → Ostatnie Namaszczenie, Sacramentum
+  Paenitentiae → Sakrament Spowiedzi, Regola Infranta → Złamana Reguła, Se
+  Acabó la Fiesta → Koniec Imprezy, Dhyāna → Medytacja, Nirmāna → Przemiana).
+  육참 = Oddam Ciało (SŁOWNIK) także w nazwach Umiejętności z formą
+  „Poświęcić Ciało”; 재단사 잔느 사르트르 = Krojczyni Jeanne Sartre.
+- **Zostaje EN (KR fonetyczny):** Lobotomy E.G.O, Sous Chef (수셰프), Refracted
+  Clover → Załamany Clover (클로버), nazwy francuskie Le Rouge/Le Fauvisme,
+  włoskie i hiszpańskie zapisane w KR fonetycznie (Sezionatura…, La Spada di
+  Palermo, Hora de Fiesta = 파티 타임, ¡Excelente!…), imiona chińskie i
+  koreańskie, Ch'unokkun, wykrzykniki, NOT FOR DISPLAY. Trzy nazwy, które AI
+  wcześniej spolszczyło mimo zapisu fonetycznego, wróciły do EN: Punishing
+  Burnishing Finishing (퍼니싱 버니싱 피니싱), Single Kick (- Couture Multiple)
+  (원 킥), Violet~ Breaking Slam! (바이올렛 브레이크 슬램!).
+- **Świadome wyjątki:** tytuły utworów `LobbyBGM` (KR też po angielsku) bez
+  zmian; seria Le Fauvisme / Casque de Fauve zostaje po francusku jak w
+  SŁOWNIKU, choć część KR jest znaczeniowa; „Kim w Słomkowym Kapeluszu” w
+  węzłach lochu (52 wystąpienia) nie ujednolicone z nazwą jednostki.
+- **Narzędzia:** tabela `paczki_ai/K14_nazwy_jednostek.tsv` (258 reguł:
+  kontekstowe formy przed formą ogólną; wzorce całych wpisów zawężone
+  zakresem KR tam, gdzie trzeba ominąć `LobbyBGM`), zwrotka
+  `zwrotki/ai/K14_nazwy_jednostek` (`korekta_ai.py podmiany`). Po imporcie w
+  tekstach AI nie zostało żadne angielskie wystąpienie nazw spoza listy
+  wyjątków.
+- **Wydanie:** patch v39 (`7 690 791` B, SHA-256 `ee0de652…deb2`; `114 982 /
+  193 309` liści, bez zmian liczby); Czytanki v31 (112 MD, `3 222 381` B,
+  SHA-256 `a74a8f79…351f`).

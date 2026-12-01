@@ -301,7 +301,7 @@
       "origin": "ai"
     },
     "dataList[id=852101].levelList[level=1].name": {
-      "pl": "No Entry",
+      "pl": "Wstęp Wzbroniony",
       "kr_sha256": "f8849d58f6aa475a22daa3eaf195bb0eac3688f79b97255adc1060d4df578d76",
       "en_sha256": "9349619170d1fc6ac19acf4486d7c073825d2e8f595d33803c8dc6b1f8a98c3b",
       "origin": "ai"
@@ -493,7 +493,7 @@
       "origin": "ai"
     },
     "dataList[id=852706].levelList[level=1].name": {
-      "pl": "Dhyāna",
+      "pl": "Medytacja",
       "kr_sha256": "2c7acf59af704efb1cb39009e065a97d62b6d6ed9741e14e51dc32022648f1d5",
       "en_sha256": "fe8059512243fd7cd6ae039d50038a6859ca35e01bbf1de3cd2f5c6da8697be4",
       "origin": "ai"

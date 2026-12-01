@@ -1688,7 +1688,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 - **Hora de Fiesta** — na początku tury wszyscy sojusznicy przywracają 10 Poczytalności
 przy 20+ Poczytalności, zyskuje 1 Wzrost Mocy Ataku i 1 Wzrost Mocy Obrony na początku tury.
-- **Se Acabó la Fiesta** — gdy ta jednostka zostaje pokonana, wszyscy jej sojusznicy tracą 45 Poczytalności.
+- **Koniec Imprezy** — gdy ta jednostka zostaje pokonana, wszyscy jej sojusznicy tracą 45 Poczytalności.
 
 ### Etap 2-19 · Filia J-03
 

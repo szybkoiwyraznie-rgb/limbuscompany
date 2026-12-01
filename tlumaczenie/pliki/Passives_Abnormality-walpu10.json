@@ -1,7 +1,7 @@
 {
   "entries": {
     "dataList[id=158001].desc": {
-      "pl": "na początku tury nakłada 2 [Protection] sojusznikowi z najniższym procentem pozostałego HP\n\n<color=#ff6000><mark color=#ff000040><b><u>przy 30% HP lub mniej,</color></mark></b></u> gdy sojusznik z tej samej frakcji trafi Umiejętnością 3, używa Umiejętności „Flash of Sunup\" przeciwko wskazanemu wrogowi (1 raz na turę)",
+      "pl": "na początku tury nakłada 2 [Protection] sojusznikowi z najniższym procentem pozostałego HP\n\n<color=#ff6000><mark color=#ff000040><b><u>przy 30% HP lub mniej,</color></mark></b></u> gdy sojusznik z tej samej frakcji trafi Umiejętnością 3, używa Umiejętności „Błysk Świtu\" przeciwko wskazanemu wrogowi (1 raz na turę)",
       "kr_sha256": "4e88115d2050b4a736bd8f57c207110086ff52a3d171830d9634773345d24c8a",
       "en_sha256": "651fdc55bcdb9964f16a9d3b351eaafebbba8be7097ffb145ce7e0b00e758a88",
       "origin": "ai"
@@ -13,7 +13,7 @@
       "origin": "ai"
     },
     "dataList[id=158002].desc": {
-      "pl": "przy pierwszym wejściu na scenę: zyskuje 0 [DawnOfficeStigmaSOne]\n\nzyskuje [DawnOfficeStigmaSOne], gdy spełnione są poniższe warunki\n- przy trafieniu podstawową Umiejętnością: zyskuje 3 Stosy (1 raz na Umiejętność)\n · jeżeli to „Flash of Sunup\" użyta przez pasyw <noparse>Biuro Świtu</noparse> - Strażnik, zyskuje dodatkowo 1 Stos\n · jeżeli cel ma [Combustion], zyskuje 1 więcej\n- zyskuje Stosy równe (obrażenia otrzymane z aktywacji [Combustion] na sobie / 2)\n\nprzy 30 [DawnOfficeStigmaSOne] używa potężnej Umiejętności\n\n<color=#ff6000><mark color=#ff000040><b><u>przy trafieniu Umiejętnością tej jednostki, jeżeli cel ma [Combustion], podnosi Próg Przełamania celu o 30% końcowych obrażeń ostatniej monety tej Umiejętności</color></mark></b></u>\n- ten efekt nie aktywuje się na zniszczonych monetach",
+      "pl": "przy pierwszym wejściu na scenę: zyskuje 0 [DawnOfficeStigmaSOne]\n\nzyskuje [DawnOfficeStigmaSOne], gdy spełnione są poniższe warunki\n- przy trafieniu podstawową Umiejętnością: zyskuje 3 Stosy (1 raz na Umiejętność)\n · jeżeli to „Błysk Świtu\" użyta przez pasyw <noparse>Biuro Świtu</noparse> - Strażnik, zyskuje dodatkowo 1 Stos\n · jeżeli cel ma [Combustion], zyskuje 1 więcej\n- zyskuje Stosy równe (obrażenia otrzymane z aktywacji [Combustion] na sobie / 2)\n\nprzy 30 [DawnOfficeStigmaSOne] używa potężnej Umiejętności\n\n<color=#ff6000><mark color=#ff000040><b><u>przy trafieniu Umiejętnością tej jednostki, jeżeli cel ma [Combustion], podnosi Próg Przełamania celu o 30% końcowych obrażeń ostatniej monety tej Umiejętności</color></mark></b></u>\n- ten efekt nie aktywuje się na zniszczonych monetach",
       "kr_sha256": "68a1d7cfaddcbd2185ba47f46ad7d4b8417d2cbee95cd1d02b6eb3eea1b57f75",
       "en_sha256": "47d9ff620321bca1f54b804a6d4d8450f22723b6542959091cb76c95433980b6",
       "origin": "ai"
@@ -55,7 +55,7 @@
       "origin": "ai"
     },
     "dataList[id=158101].desc": {
-      "pl": "na początku tury nakłada 2 [ParryingResultUp] sojusznikowi z najwyższą Szybkością\n- przy równej Szybkości, w kolejności: Philip, Salvador, Yuna\n\n<color=#ff6000><mark color=#ff000040><b><u>przy 30% HP lub mniej,</color></mark></b></u> gdy sojusznik z tej samej frakcji trafi Umiejętnością 3, używa „<noparse>Seconded Offensive</noparse>\" przeciwko wskazanemu wrogowi (1 raz na turę)",
+      "pl": "na początku tury nakłada 2 [ParryingResultUp] sojusznikowi z najwyższą Szybkością\n- przy równej Szybkości, w kolejności: Philip, Salvador, Yuna\n\n<color=#ff6000><mark color=#ff000040><b><u>przy 30% HP lub mniej,</color></mark></b></u> gdy sojusznik z tej samej frakcji trafi Umiejętnością 3, używa „<noparse>Łączenie</noparse>\" przeciwko wskazanemu wrogowi (1 raz na turę)",
       "kr_sha256": "a673f761ff1a617d7a0acde6edb8eda2d3659c5e6340bb6d67eb50d8fa877d2c",
       "en_sha256": "b37bfdd0127bae7ef0ebe672ff847d8d471fd36417148a336964bee7d47f6bcd",
       "origin": "ai"
@@ -67,7 +67,7 @@
       "origin": "ai"
     },
     "dataList[id=158102].desc": {
-      "pl": "przy pierwszym wejściu na scenę: zyskuje 0 [DawnOfficeStigmaYOne]\n\nzyskuje [DawnOfficeStigmaYOne], gdy spełnione są poniższe warunki\n- przy trafieniu podstawową Umiejętnością: zyskuje 3 Stosy (1 raz na Umiejętność)\n · jeżeli to „<noparse>Seconded Offensive</noparse>\" użyta przez pasyw <noparse>Biura Świtu</noparse> - Seonbae, zyskuje dodatkowo 1 Stos\n · jeżeli cel ma [Combustion], zyskuje 1 więcej\n- zyskuje Stosy równe (obrażenia otrzymane z aktywacji [Combustion] na sobie / 2)\n\n<color=#ff6000><mark color=#ff000040><b><u>przy 30 [DawnOfficeStigmaYOne] używa potężnej Umiejętności</color></mark></b></u>",
+      "pl": "przy pierwszym wejściu na scenę: zyskuje 0 [DawnOfficeStigmaYOne]\n\nzyskuje [DawnOfficeStigmaYOne], gdy spełnione są poniższe warunki\n- przy trafieniu podstawową Umiejętnością: zyskuje 3 Stosy (1 raz na Umiejętność)\n · jeżeli to „<noparse>Łączenie</noparse>\" użyta przez pasyw <noparse>Biura Świtu</noparse> - Seonbae, zyskuje dodatkowo 1 Stos\n · jeżeli cel ma [Combustion], zyskuje 1 więcej\n- zyskuje Stosy równe (obrażenia otrzymane z aktywacji [Combustion] na sobie / 2)\n\n<color=#ff6000><mark color=#ff000040><b><u>przy 30 [DawnOfficeStigmaYOne] używa potężnej Umiejętności</color></mark></b></u>",
       "kr_sha256": "e823e81cdeca29a026ec772d0b4d9a0f8bd7dfae65081e0ceda42f86e5593ed5",
       "en_sha256": "de663f25180d3b2812a248af65b47b3982c0e7a00d0fcba32f4570404d3c7a9c",
       "origin": "ai"
@@ -319,7 +319,7 @@
       "origin": "ai"
     },
     "dataList[id=158702].desc": {
-      "pl": "naprzemiennie przechodzi między stanami [PhilipShield] i [PhilipSword], nakładając [Combustion] odpowiednio przy otrzymaniu trafienia i przy atakowaniu\n\nprzy 0 [PhilipReady] używa „Blazing Strike\"\n- po zakończeniu tury użycia „Blazing Strike\" zyskuje ponownie 4 [PhilipReady] w następnej turze",
+      "pl": "naprzemiennie przechodzi między stanami [PhilipShield] i [PhilipSword], nakładając [Combustion] odpowiednio przy otrzymaniu trafienia i przy atakowaniu\n\nprzy 0 [PhilipReady] używa „Płonący Cios\"\n- po zakończeniu tury użycia „Płonący Cios\" zyskuje ponownie 4 [PhilipReady] w następnej turze",
       "kr_sha256": "478a24edfa74d57e0c70c3d9884dd119f3bfe93eab07fab6abf054ce078b34b5",
       "en_sha256": "8552b11c3c21ee129a4c7310c3a791b7083f562e9f8b87bcef16c4cad54432c8",
       "origin": "ai"

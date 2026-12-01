@@ -871,7 +871,7 @@ And once again, the season changes.
 No, this isn't the wheel of seasons. A greater cycle is beginning to turn, ever so slowly...
 **Sinclair:** ... The wheel of Ages.
 
-## P11017 — Fikser Biura Klin
+## P11017 — Fikser Biura Klina
 
 **Sinclair** (*Wedge Office Fixer*): Look. You've got some *weird* frame of reference, okay? We took 'em out together with a joint move, and you're taking all the credit for it?
 **Don Quixote** (*Wedge Office Fixer*): 'Tis known in all the corners of the City in all of its vastness, elevation, and depth—the warrior who hath pierced the heart last taketh the final glory and credit! Fair is fair, wouldst thou not say?

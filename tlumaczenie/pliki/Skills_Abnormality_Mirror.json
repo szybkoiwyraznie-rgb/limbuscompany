@@ -841,13 +841,13 @@
       "origin": "ai"
     },
     "dataList[id=808705].levelList[level=1].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttackHead] zadaje +15% obrażeń za każdy Old Umbrella",
+      "pl": "[OnSucceedAttackHead] zadaje +15% obrażeń za każdy Stary Parasol",
       "kr_sha256": "87626553faff00dae5cdeb0106a6e31a459f15e454f28ea7876e604367c9406a",
       "en_sha256": "3ae2597288bc32ef5bfef1b80fe07d4581d5639a3e7520843aceee437f68beb7",
       "origin": "ai"
     },
     "dataList[id=808705].levelList[level=1].desc": {
-      "pl": "[WhenUse] przywołuje Old Umbrella w następnej turze",
+      "pl": "[WhenUse] przywołuje Stary Parasol w następnej turze",
       "kr_sha256": "d539f26311f55dac8dbf9784daa99745b4bc336c2e97a9815293add33ddb7743",
       "en_sha256": "2ef9133d1067adb4775214cb744b4aca86bbe6dbd13ccb02ed70425e5aefa789",
       "origin": "ai"
@@ -1093,13 +1093,13 @@
       "origin": "ai"
     },
     "dataList[id=809006].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] jeżeli jednostka zaatakowała Fairy Wine, w następnej turze przywraca 10% HP i zyskuje 2 Wzrostu Mocy Ataku, 2 Pośpiechu i 2 Ochrony.",
+      "pl": "[OnSucceedAttack] jeżeli jednostka zaatakowała Wino Wróżek, w następnej turze przywraca 10% HP i zyskuje 2 Wzrostu Mocy Ataku, 2 Pośpiechu i 2 Ochrony.",
       "kr_sha256": "badb5c647ffd59cdcd88212e2b3650ab098ff75bfc963462bbb8bc96304e514c",
       "en_sha256": "301538f5765b013e8a037d95ebff8cb9a9f510ae8d0e6176b8fa2d5857d29300",
       "origin": "ai"
     },
     "dataList[id=809006].levelList[level=1].desc": {
-      "pl": "priorytet: Fairy Wine",
+      "pl": "priorytet: Wino Wróżek",
       "kr_sha256": "b7e2f4382f7622414a47add9fe91f6f4f9cc68dd1f6501f4ca0dd4b42a448193",
       "en_sha256": "a66cb812bcf15f8c31dbb14f48a30c7e052c975fb157aeb9daf9655328d5f4a7",
       "origin": "ai"
@@ -1153,7 +1153,7 @@
       "origin": "ai"
     },
     "dataList[id=809201].levelList[level=1].name": {
-      "pl": "Brush Wounds",
+      "pl": "Przeszarpnięcie Ran",
       "kr_sha256": "b20806e19382ccc584bf967557b80d438a65264e43c99d8eeaac7b0fa0ffea33",
       "en_sha256": "8c504685be9f9d42da5ae9c4dfc2a1883b8def8a2ddc17d80bb1e1be3e84bba5",
       "origin": "ai"

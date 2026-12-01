@@ -181,6 +181,14 @@
     "zwrotki/ai/K13_lalka_z_gliny"
    ],
    "opis": "Korekta (E-103): 종말 토우 = Lalka z Gliny Zagłady, 종말의 달력 = Kalendarz Zagłady (jak nazwy jednostek w Enemies i AbnormalityGuides) zamiast angielskich Clay Doll / Doomsday Calendar w opisach pasywek i umiejętności Kalendarza Zagłady (Canto I, Lochy Lustra 7 Extreme). 9 adresów. Tabela paczki_ai/K13_lalka_z_gliny.tsv, tools/korekta_ai.py podmiany (tylko origin: ai). Wpisy zostają origin: ai."
+  },
+  {
+   "id": "K14",
+   "pochodzenie": "ai",
+   "sciezki": [
+    "zwrotki/ai/K14_nazwy_jednostek"
+   ],
+   "opis": "Korekta (E-104): angielskie nazwy jednostek, części, Anomalii i Umiejętności w tekstach AI (pasywki, umiejętności, przewodniki, wydarzenia, dymki walki) zastąpione polskimi formami z nazw jednostek/Umiejętności, odmienionymi w kontekście (np. Candle of Retribution → Świeca Kary, Tanned Prisoner → Wygarbowany Więzień, The Warden → Strażnik, Wedge Office → Biuro Klina). Zasada Właściciela: KR fonetyczny zapis angielskiego → zostaje EN (Lobotomy E.G.O, Sous Chef, Punishing Burnishing Finishing, Single Kick, Violet~ Breaking Slam! — trzy ostatnie przywrócone z polskich form AI); KR znaczeniowy → polski (także nazwy łacińskie/włoskie/hiszpańskie z KR znaczeniowym). Tytuły utworów LobbyBGM bez zmian. 449 adresów. Tabela paczki_ai/K14_nazwy_jednostek.tsv, tools/korekta_ai.py podmiany (tylko origin: ai). Wpisy zostają origin: ai."
   }
  ]
 }

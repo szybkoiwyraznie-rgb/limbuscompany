@@ -1,7 +1,7 @@
 {
   "entries": {
     "dataList[id=838101].desc": {
-      "pl": "zyskuje 1 [FestivalFever] za każdym razem, gdy efekty Umiejętności nakładają pozytywny Efekt na innych sojuszników (1 raz na typ Efektu)\n\nPoczątek tury: zyskuje [FestivalFever] równe liczbie innych sojuszników (maks. 3)\nKoniec tury: przywraca SP równe własnego [FestivalFever] (nie uruchamia się przy SP równym -45)\n\nKoniec tury: przy 10+ [FestivalFever] używa w następnej turze potężnej Umiejętności (jednak jeżeli aktywny jest efekt „The Parade Repeats for Eternity”, ten efekt się nie uruchamia)",
+      "pl": "zyskuje 1 [FestivalFever] za każdym razem, gdy efekty Umiejętności nakładają pozytywny Efekt na innych sojuszników (1 raz na typ Efektu)\n\nPoczątek tury: zyskuje [FestivalFever] równe liczbie innych sojuszników (maks. 3)\nKoniec tury: przywraca SP równe własnego [FestivalFever] (nie uruchamia się przy SP równym -45)\n\nKoniec tury: przy 10+ [FestivalFever] używa w następnej turze potężnej Umiejętności (jednak jeżeli aktywny jest efekt „Parada Powtarza się Wiecznie”, ten efekt się nie uruchamia)",
       "kr_sha256": "746d85888e9b8ebabbe0d7031702822abe8737c7fc0463ab83e689986164d7d9",
       "en_sha256": "37ef33f7711ccd8aab2e59cae790707312a2b539b469587df25cb48b06fbf8df",
       "origin": "ai"

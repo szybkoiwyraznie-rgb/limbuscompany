@@ -553,7 +553,7 @@
       "origin": "ai"
     },
     "dataList[id=803102].desc": {
-      "pl": "dopóki trwa stan Fluid Sac, Core przywraca HP równe (20 * Licznik Fluid Sac).",
+      "pl": "dopóki trwa stan Wodnego Pęcherza, Core przywraca HP równe (20 * Licznik Wodnego Pęcherza).",
       "kr_sha256": "652d22a72ed4a0bb38c06d8b1827a72003fe69ae66dd61de05eaeb0d2497e3ef",
       "en_sha256": "3d4a727485dae80327db1349271cbcd24f376fd64541a3824dac74fed80f2df3",
       "origin": "ai"
@@ -565,7 +565,7 @@
       "origin": "ai"
     },
     "dataList[id=803103].desc": {
-      "pl": "jeżeli Korpus zostaje zniszczony w stanie Blood Sac, wszyscy wrogowie otrzymują 20 stałych obrażeń.",
+      "pl": "jeżeli Korpus zostaje zniszczony w stanie Worka Krwi, wszyscy wrogowie otrzymują 20 stałych obrażeń.",
       "kr_sha256": "726957f0d463643f1ed97097bb45decec3f3b5254ff2bc1ad0adf3fe5023107d",
       "en_sha256": "79fb59bc265245ed935c8ed565ee34377fb65d19742d49db326728f22fbb295c",
       "origin": "ai"
@@ -601,7 +601,7 @@
       "origin": "ai"
     },
     "dataList[id=803203].desc": {
-      "pl": "gdy Słup Telekomunikacyjny zostaje przełamany lub zniszczony, Błyskawice spadają do 0. w tej turze wszystkie umiejętności ataku Alleyway Watchdog zostają anulowane.",
+      "pl": "gdy Słup Telekomunikacyjny zostaje przełamany lub zniszczony, Błyskawice spadają do 0. w tej turze wszystkie umiejętności ataku Psa Stróżującego Zaułków zostają anulowane.",
       "kr_sha256": "cff8d0301710bb74d54437d519c13f80861c40b93533a7553de38b2d151a7d80",
       "en_sha256": "0a19ed6c311117e5f5729286b456c2cca7f7227c6a9032b9ba420628d68a9314",
       "origin": "ai"
@@ -805,7 +805,7 @@
       "origin": "ai"
     },
     "dataList[id=804401].desc": {
-      "pl": "na początku 5. tury przywołuje 4 Soon-to-bloom Flower ze 3 Growing",
+      "pl": "na początku 5. tury przywołuje 4 jednostki „Kwiat, Który Wkrótce Zakwitnie” ze 3 Growing",
       "kr_sha256": "3aedeff2719572c66145e25b862ec69342da173d6b91f7fda2265cebd0067a92",
       "en_sha256": "d2c0e954ee267d6955887936f3bcc61d4031462411058a781710ab8824cd7ab3",
       "origin": "ai"
@@ -841,7 +841,7 @@
       "origin": "ai"
     },
     "dataList[id=804404].desc": {
-      "pl": "jeżeli 'Magnificent Spring Breeze' przegra w Starciu, traci 10 Poczytalności",
+      "pl": "jeżeli 'Wspaniała Wiosenna Bryza' przegra w Starciu, traci 10 Poczytalności",
       "kr_sha256": "176916191b5f867ef2c916b151cb8f7df8772cc8b709f2b4445d8abc61ddb9f8",
       "en_sha256": "43684efac602c773ac8a95a2d77d9ee4e423dc182b49af2c940d1fef4e54d4b6",
       "origin": "ai"
@@ -889,7 +889,7 @@
       "origin": "ai"
     },
     "dataList[id=804504].desc": {
-      "pl": "po użyciu 'Coil Up', jeżeli Tarcza została zużyta, zużywa Samoładowanie.\nwszystkie Części przechodzą w stan Przełamania w następnej turze.",
+      "pl": "po użyciu 'Zwinięcie w Kłębek', jeżeli Tarcza została zużyta, zużywa Samoładowanie.\nwszystkie Części przechodzą w stan Przełamania w następnej turze.",
       "kr_sha256": "84b4e19d03b6afe1c55540933a2a8d687f69124764106f6efb8e7098cef3a2f4",
       "en_sha256": "a2cbf3955c7184aac549d550c4054df5a91046e22468c45aa1f5d821dda15962",
       "origin": "ai"
@@ -925,7 +925,7 @@
       "origin": "ai"
     },
     "dataList[id=804603].desc": {
-      "pl": "przy 15% HP Szybkość jednostki zostaje ustalona na 1 i zyskuje 1 Spadek Mocy Ataku.\nnowo przywołane Stare Parasole mają o 30% więcej HP. co turę używa 'Cries Seeking Something'.",
+      "pl": "przy 15% HP Szybkość jednostki zostaje ustalona na 1 i zyskuje 1 Spadek Mocy Ataku.\nnowo przywołane Stare Parasole mają o 30% więcej HP. co turę używa 'Płacz Szukający Czegoś'.",
       "kr_sha256": "6c1f14cc0478db7a113c8e6eba0d18dc4e9361b7950b6a736f02a305ea7fac2f",
       "en_sha256": "23a4793ce262a84a39d4e33824d3212274ac1bec2310ea03775320b6a25cc899",
       "origin": "ai"
@@ -961,7 +961,7 @@
       "origin": "ai"
     },
     "dataList[id=804801].desc": {
-      "pl": "jeżeli 'I'll Have This!' trafi wroga z 5+ Pijackim Nastrojem, przechodzi w stan Przełamania.",
+      "pl": "jeżeli 'To Ja To Zjem!' trafi wroga z 5+ Pijackim Nastrojem, przechodzi w stan Przełamania.",
       "kr_sha256": "85bd4808668f23eff68afad55d03487c076a88fa90a795fdd4a34d834cb4bc5e",
       "en_sha256": "f2d793d18bf153e62fc4ec8d7178581c53c712f7417d4d14089a9db8477e2254",
       "origin": "ai"
@@ -1009,7 +1009,7 @@
       "origin": "ai"
     },
     "dataList[id=805001].desc": {
-      "pl": "gdy HP spadnie do 85% i 50% Maks. HP, przywołuje 2 Tree of Desires i zmienia wzór zachowania.",
+      "pl": "gdy HP spadnie do 85% i 50% Maks. HP, przywołuje 2 Drzewa Pożądań i zmienia wzór zachowania.",
       "kr_sha256": "a646484473d141360df1bb4134b0e19cd9937aacaeb8a74493aacaf10978b9e2",
       "en_sha256": "5e2351edf9a56afbb1d9e93b30419e6761c1820e2cdc1f03ad0100f9e35eaaa7",
       "origin": "ai"
@@ -1021,7 +1021,7 @@
       "origin": "ai"
     },
     "dataList[id=805002].desc": {
-      "pl": "gdy HP spadnie do 85% Maks. HP, przywołuje 2 Tree of Desires i zmienia wzór zachowania.",
+      "pl": "gdy HP spadnie do 85% Maks. HP, przywołuje 2 Drzewa Pożądań i zmienia wzór zachowania.",
       "kr_sha256": "ba665b48f9e37391427c123dfb696198c65af34edf64529efdd33d2ecc99d636",
       "en_sha256": "e6f6fb4eebb69d5afe9baa282729d1e1c51360a201267ded87820cb7f3ef4788",
       "origin": "ai"
@@ -1033,7 +1033,7 @@
       "origin": "ai"
     },
     "dataList[id=805003].desc": {
-      "pl": "gdy HP spadnie do 50% Maks. HP, przywołuje 2 Tree of Desires i zmienia wzór zachowania.",
+      "pl": "gdy HP spadnie do 50% Maks. HP, przywołuje 2 Drzewa Pożądań i zmienia wzór zachowania.",
       "kr_sha256": "33f5aef82ec353b18ef11f322a3941729eab9bf6a7c2bdba4f530111f65373ce",
       "en_sha256": "e9e35dd2dd8cc135ad13216d3550a44c65e456867875f4450bc3738e7d1ac585",
       "origin": "ai"
@@ -1045,7 +1045,7 @@
       "origin": "ai"
     },
     "dataList[id=805004].desc": {
-      "pl": "jeżeli 'Time of Harvest' przegra w Starciu, traci 5 Poczytalności",
+      "pl": "jeżeli 'Czas Żniw' przegra w Starciu, traci 5 Poczytalności",
       "kr_sha256": "15a5546e833589ff8fa80bc84c839ac9bc9f287af7511f6afdefa6e3d031a5df",
       "en_sha256": "469ab29c7b7bff1295609d5cf7d098a61561c287a743580029e9f73ba95e1c03",
       "origin": "ai"
@@ -1081,7 +1081,7 @@
       "origin": "ai"
     },
     "dataList[id=805007].desc": {
-      "pl": "po 3-krotnym użyciu Umiejętności 'Please Be My Nutrient', w następnej turze przechodzi w stan Przełamania",
+      "pl": "po 3-krotnym użyciu Umiejętności 'Bądź Moim Pokarmem', w następnej turze przechodzi w stan Przełamania",
       "kr_sha256": "49fb264f354dc46575810cda69f3834f984b256cf17d0d9fce45174972fc9638",
       "en_sha256": "5efcc42bc3b04ec44bf8e6a0cc15b3d287a0454176d107a7ed100400cf1bcf01",
       "origin": "ai"
@@ -1093,7 +1093,7 @@
       "origin": "ai"
     },
     "dataList[id=805201].desc": {
-      "pl": "gdy ta jednostka zostaje pokonana, pokonujący ją Grzesznik zyskuje 2 Pośpiechu w następnej turze.\nwszystkie Części Drifting Fox otrzymują 2 Spętania i 1 Odłamki Parasola.",
+      "pl": "gdy ta jednostka zostaje pokonana, pokonujący ją Grzesznik zyskuje 2 Pośpiechu w następnej turze.\nwszystkie Części Błędnego Lisa otrzymują 2 Spętania i 1 Odłamki Parasola.",
       "kr_sha256": "a992f54c130ee5e3e33a4c4db31c3c83843c511e4504deba8fa58769ac3e628d",
       "en_sha256": "1cd078fb3ff576a9a3d0eb39aac2e8cee960aa9049871ba7e55b2a8d41fa2358",
       "origin": "ai"
@@ -1141,7 +1141,7 @@
       "origin": "ai"
     },
     "dataList[id=805602].desc": {
-      "pl": "gdy ta jednostka ma Earnest Accomplishment, stosowane są następujące efekty:\n- może zostać pokonana wyłącznie atakami Dongranga.\n- jeżeli Grzesznik sprowadzi HP tej jednostki do 1, Grzesznik przywraca HP, a ta jednostka zyskuje Empty Honor.\n- jeżeli Dongrang pokona tę jednostkę, Dongrang przywraca HP, a w następnej turze zostaje wzmocniony",
+      "pl": "gdy ta jednostka ma Szczere Osiągnięcie, stosowane są następujące efekty:\n- może zostać pokonana wyłącznie atakami Dongranga.\n- jeżeli Grzesznik sprowadzi HP tej jednostki do 1, Grzesznik przywraca HP, a ta jednostka zyskuje Pustą Chwałę.\n- jeżeli Dongrang pokona tę jednostkę, Dongrang przywraca HP, a w następnej turze zostaje wzmocniony",
       "kr_sha256": "b585c2fa682e57c0939a1aa4aff4b2a2e7bb6af0e422c1f120c9c1d0fce8d107",
       "en_sha256": "27648d1b16a7661b3d300fc4843a394ca9e4743823cb2747b8f2e9f968da7d06",
       "origin": "ai"
@@ -1153,7 +1153,7 @@
       "origin": "ai"
     },
     "dataList[id=805603].desc": {
-      "pl": "gdy ta jednostka ma Empty Honor, stosowane są następujące efekty:\n- może zostać pokonana wyłącznie atakami Dongranga.\n- jeżeli Dongrang pokona tę jednostkę, Dongrang traci HP, zyskuje 1 Emptiness i w następnej turze zostaje osłabiony",
+      "pl": "gdy ta jednostka ma Pustą Chwałę, stosowane są następujące efekty:\n- może zostać pokonana wyłącznie atakami Dongranga.\n- jeżeli Dongrang pokona tę jednostkę, Dongrang traci HP, zyskuje 1 Emptiness i w następnej turze zostaje osłabiony",
       "kr_sha256": "4b3521a0a4bf200fc5647e4e25fb568aa369934423627ca36fcd4c4549c4fca3",
       "en_sha256": "5e807231ead2319d849bce9efb1fb85ca5006bf946f6e6f9c6ee92bf4167f54a",
       "origin": "ai"
@@ -1285,7 +1285,7 @@
       "origin": "ai"
     },
     "dataList[id=80620101].desc": {
-      "pl": "na początku tury nakłada 1 HP Healing Boost i 1 Wzrost Mocy Ataku na Fairy-Long-Legs.",
+      "pl": "na początku tury nakłada 1 HP Healing Boost i 1 Wzrost Mocy Ataku na Długonogą Wróżkę.",
       "kr_sha256": "698f42a1424e86e1cb209c33bffe9136a8d66a2f6998384be0bd17f738532de3",
       "en_sha256": "d3dda3cb437f107a072563237342147e81d05ca90753f0cd0fbef0715ecad8af",
       "origin": "ai"
@@ -1297,7 +1297,7 @@
       "origin": "ai"
     },
     "dataList[id=806201].desc": {
-      "pl": "na początku tury nakłada 1 HP Healing Boost i 1 Wzrost Mocy Ataku na Fairy-Long-Legs.",
+      "pl": "na początku tury nakłada 1 HP Healing Boost i 1 Wzrost Mocy Ataku na Długonogą Wróżkę.",
       "kr_sha256": "698f42a1424e86e1cb209c33bffe9136a8d66a2f6998384be0bd17f738532de3",
       "en_sha256": "d3dda3cb437f107a072563237342147e81d05ca90753f0cd0fbef0715ecad8af",
       "origin": "ai"

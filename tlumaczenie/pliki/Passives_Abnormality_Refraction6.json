@@ -343,7 +343,7 @@
       "origin": "ai"
     },
     "dataList[id=955401].desc": {
-      "pl": "otrzymuje -30% obrażeń HP i Poczytalności od [Combustion], [Vibration], [Burst] i [Sinking]\notrzymuje -50% obrażeń od [Laceration]\n\nna początku tury, jeżeli jest Przełamana, dochodzi do siebie z Przełamania. następnie zyskuje 2 [CrimsonTakeDamageUp] i do następnej tury nie może użyć „Installation Art no. 3: Improvised Ribcage\" (1 raz na walkę)\n\nna koniec tury za każde 4 [Combustion] na sobie zyskuje 1 [DefenseDown] w następnej turze (maks. 15)",
+      "pl": "otrzymuje -30% obrażeń HP i Poczytalności od [Combustion], [Vibration], [Burst] i [Sinking]\notrzymuje -50% obrażeń od [Laceration]\n\nna początku tury, jeżeli jest Przełamana, dochodzi do siebie z Przełamania. następnie zyskuje 2 [CrimsonTakeDamageUp] i do następnej tury nie może użyć „Sztuka Instalacji nr 3: Improwizowana Klatka Piersiowa\" (1 raz na walkę)\n\nna koniec tury za każde 4 [Combustion] na sobie zyskuje 1 [DefenseDown] w następnej turze (maks. 15)",
       "kr_sha256": "ed739ce6741563df623f3d9408754e4e2bbc5f3dd87c769c5177ba70d5f3edba",
       "en_sha256": "c72bc4d0968ef0e85b8347df2f641810ce1ca1a3b177676c14f3554ee7041226",
       "origin": "ai"
@@ -367,7 +367,7 @@
       "origin": "ai"
     },
     "dataList[id=955602].desc": {
-      "pl": "na koniec tury, jeżeli ta jednostka jest jedynym żyjącym sojusznikiem albo HP Core wynosi 50% lub mniej, używa w następnej turze „Let's Play Together Forever~!\" (1 raz na walkę)",
+      "pl": "na koniec tury, jeżeli ta jednostka jest jedynym żyjącym sojusznikiem albo HP Core wynosi 50% lub mniej, używa w następnej turze „Bawmy się Razem Zawsze~!\" (1 raz na walkę)",
       "kr_sha256": "361fae2d7af944e967cba0eb815d5e5d262f329b1c81c70fe8ae370cb3645092",
       "en_sha256": "e5f8233fc2371e830932103fa7198f5d5478d004272b426be909bfd6e1f80b4e",
       "origin": "ai"
@@ -379,7 +379,7 @@
       "origin": "ai"
     },
     "dataList[id=955603].desc": {
-      "pl": "na początku tury część „Stuffed Toy\" <color=#ff9000><mark=#ff000040><b><u>zyskuje [Protection] równą liczbie sojuszników poza tą jednostką</u></b></mark></color>\n\ngdy część „Stuffed Toy\" zostanie zniszczona, Will You Play? i pozostali sojusznicy giną",
+      "pl": "na początku tury część „Pluszowa Zabawka\" <color=#ff9000><mark=#ff000040><b><u>zyskuje [Protection] równą liczbie sojuszników poza tą jednostką</u></b></mark></color>\n\ngdy część „Pluszowa Zabawka\" zostanie zniszczona, „Pobawisz się?” i pozostali sojusznicy giną",
       "kr_sha256": "2a179c1892b48055a3135544dcf4290e9934aebb023516e645dd86d42e8294b6",
       "en_sha256": "fd15a2eee1230be78b09277737f03d09f0970768c35fbca458698e9ea11df8de",
       "origin": "ai"
@@ -415,7 +415,7 @@
       "origin": "ai"
     },
     "dataList[id=956301].desc": {
-      "pl": "na początku walki zyskuje Tarczę równą 1.3% HP\nHP nie spada poniżej 90%\n\njeżeli Tarcza tej jednostki pęknie przed końcem 3. tury,\ntura natychmiast się kończy, a w następnej turze aktywuje się <color=#ff6000><mark=#ff000040><b><u>unikatowy wzorzec</u></b></mark></color>\n\npo zakończeniu ataku Umiejętności „The Quickening\": kończy walkę",
+      "pl": "na początku walki zyskuje Tarczę równą 1.3% HP\nHP nie spada poniżej 90%\n\njeżeli Tarcza tej jednostki pęknie przed końcem 3. tury,\ntura natychmiast się kończy, a w następnej turze aktywuje się <color=#ff6000><mark=#ff000040><b><u>unikatowy wzorzec</u></b></mark></color>\n\npo zakończeniu ataku Umiejętności „Pierwsze Ruchy Płodu\": kończy walkę",
       "kr_sha256": "c33d90aac070c3dab81cad7e9969c895c38b89826ce7a71a65a41add39db8f05",
       "en_sha256": "21a4b93ce1935cb3557cce30205c5c5c365a32afecc5eddbf79ff59a670dab97",
       "origin": "ai"
@@ -679,7 +679,7 @@
       "origin": "ai"
     },
     "dataList[id=956802].desc": {
-      "pl": "część Inverted Scale otrzymuje obrażenia tylko z Umiejętności, dla których jest głównym celem; nie otrzymuje obrażeń z innych źródeł\ngdy część Inverted Scale zostanie trafiona, znika ze slotów Umiejętności w następnej turze; za każdy Stos [YesdragonSelfRefraction] zużyty przez Umiejętność „Wrath of the Inverted Scale\" zyskuje 1 [AttackUp] i 1 [DefenseDown]",
+      "pl": "część „Odwrócona Łuska” otrzymuje obrażenia tylko z Umiejętności, dla których jest głównym celem; nie otrzymuje obrażeń z innych źródeł\ngdy część „Odwrócona Łuska” zostanie trafiona, znika ze slotów Umiejętności w następnej turze; za każdy Stos [YesdragonSelfRefraction] zużyty przez Umiejętność „Gniew Odwróconej Łuski\" zyskuje 1 [AttackUp] i 1 [DefenseDown]",
       "kr_sha256": "667ab795fdcf15746be4ff06488966dceee65d9f123b365c32b1a2a846eeaf35",
       "en_sha256": "5b22a74864d7403795375ce63bc9ea9c652eee2e244f3c1761acf544117ca81a",
       "origin": "ai"
@@ -727,7 +727,7 @@
       "origin": "ai"
     },
     "dataList[id=956902].desc": {
-      "pl": "nie może zginąć dopóki część Flower-burying Wedge nie zostanie zniszczona",
+      "pl": "nie może zginąć dopóki część „Klin Grzebiący Kwiaty” nie zostanie zniszczona",
       "kr_sha256": "e4498eacfeca9010237c53832401c4c72f9d42fd90cec7e2ec07148ffc032290",
       "en_sha256": "1f585bf923362304a337c63173abc9804391196bc529f38feb7ad3881077615f",
       "origin": "ai"
@@ -739,7 +739,7 @@
       "origin": "ai"
     },
     "dataList[id=956903].desc": {
-      "pl": "gdy część Inverted Scale zostanie zniszczona, pasywka „Thundering Wrath\" nie aktywuje się\ndopóki część Inverted Scale jest zniszczona, wszystkie Części zyskują 3 [AttackUp] i 6 [DefenseDown]",
+      "pl": "gdy część „Odwrócona Łuska” zostanie zniszczona, pasywka „Thundering Wrath\" nie aktywuje się\ndopóki część „Odwrócona Łuska” jest zniszczona, wszystkie Części zyskują 3 [AttackUp] i 6 [DefenseDown]",
       "kr_sha256": "5285a0ea922e92992ebd3fafd974ae0b35127304d547e10e51159c1b89de6658",
       "en_sha256": "f267decd5bfe39d24e836b99373087286e368a4aa86dabe679944c80a1e8a7ec",
       "origin": "ai"
@@ -763,7 +763,7 @@
       "origin": "ai"
     },
     "dataList[id=956907].desc": {
-      "pl": "na początku walki zyskuje 3 [YesdragonSelfRefraction]\nna koniec tury zyskuje 1 [YesdragonSelfRefraction] w następnej turze\nza każdym razem gdy pasywka „Thundering Wrath\" się aktywuje, z tego efektu zyskuje o 1 [YesdragonSelfRefraction] więcej\n- gdy część Inverted Scale zostanie zniszczona, przyrost wartości zostaje zresetowany",
+      "pl": "na początku walki zyskuje 3 [YesdragonSelfRefraction]\nna koniec tury zyskuje 1 [YesdragonSelfRefraction] w następnej turze\nza każdym razem gdy pasywka „Thundering Wrath\" się aktywuje, z tego efektu zyskuje o 1 [YesdragonSelfRefraction] więcej\n- gdy część „Odwrócona Łuska” zostanie zniszczona, przyrost wartości zostaje zresetowany",
       "kr_sha256": "22711ceda34dcccac5f536f82bca6dc0bbbcb3f30f3ac894d75a105009519d68",
       "en_sha256": "b96ca7a9ee3c6efee404726d79833410737eaab508b4909a321c17870ce8a5b6",
       "origin": "ai"
@@ -775,7 +775,7 @@
       "origin": "ai"
     },
     "dataList[id=956908].desc": {
-      "pl": "część Inverted Scale otrzymuje obrażenia tylko z Umiejętności, dla których jest głównym celem; nie otrzymuje obrażeń z innych źródeł\ngdy część Inverted Scale zostanie trafiona, znika ze slotów Umiejętności w następnej turze; za każdy Stos [YesdragonSelfRefraction] zużyty przez Umiejętność „Wrath of the Inverted Scale\" zyskuje 1 [AttackUp] i 1 [DefenseDown]",
+      "pl": "część „Odwrócona Łuska” otrzymuje obrażenia tylko z Umiejętności, dla których jest głównym celem; nie otrzymuje obrażeń z innych źródeł\ngdy część „Odwrócona Łuska” zostanie trafiona, znika ze slotów Umiejętności w następnej turze; za każdy Stos [YesdragonSelfRefraction] zużyty przez Umiejętność „Gniew Odwróconej Łuski\" zyskuje 1 [AttackUp] i 1 [DefenseDown]",
       "kr_sha256": "667ab795fdcf15746be4ff06488966dceee65d9f123b365c32b1a2a846eeaf35",
       "en_sha256": "5b22a74864d7403795375ce63bc9ea9c652eee2e244f3c1761acf544117ca81a",
       "origin": "ai"

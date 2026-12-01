@@ -1392,8 +1392,8 @@ Nie trzeba mówić, że potężny atak wnet dosięgnął Grzesznika.
 - **Uwięziona Wymiarowa Ucieczka** — gdy wszystkie Wymiary zostaną zniszczone, ta jednostka dobrowolnie wydostaje się z „Dimensional Rift” w następnej turze i się ujawnia
 następnie traci 5 Licznika [Ładowanie], a wszystkie jej Części otrzymują 30 obrażeń Próg Przełamania
 - **Próba Wymuszonego Otwarcia Wymiaru - Częściowe Zwolnienie Powstrzymania** — gdy HP Korpusu spadnie do 60% lub mniej, tur się kończy, a jednostka przybiera nowy wzorzec
-- wyłącza Pasyw „Dimensional Escape”
-- wyłącza Pasyw „Trapped Dimensional Escape”
+- wyłącza Pasyw „Wymiarowa Ucieczka”
+- wyłącza Pasyw „Uwięziona Wymiarowa Ucieczka”
 - jeżeli żadna z Rąk nie została zniszczona, co kilka tur używa potężnej Umiejętności
 
 #### Krwawiący Wymiar
@@ -1442,7 +1442,7 @@ następnie traci 5 Licznika [Ładowanie], a wszystkie jej Części otrzymują 30
 
 **Pasywki:**
 
-- **Krwawiący Wymiar** — jeżeli przeszła przez Hemorrhaging Dimension, zadaje +10% obrażeń
+- **Krwawiący Wymiar** — jeżeli przeszła przez Krwawiący Wymiar, zadaje +10% obrażeń
 
 #### Wymiar Wrzącej Trucizny
 
@@ -1490,7 +1490,7 @@ następnie traci 5 Licznika [Ładowanie], a wszystkie jej Części otrzymują 30
 
 **Pasywki:**
 
-- **Wymiar Wrzącej Trucizny** — jeżeli przeszła przez Poisonous Dimension, Korpus zyskuje +20% Maks. HP
+- **Wymiar Wrzącej Trucizny** — jeżeli przeszła przez Wymiar Wrzącej Trucizny, Korpus zyskuje +20% Maks. HP
 
 #### Nieustannie Wstrząsany Wymiar
 
@@ -1538,7 +1538,7 @@ następnie traci 5 Licznika [Ładowanie], a wszystkie jej Części otrzymują 30
 
 **Pasywki:**
 
-- **Nieustannie Wstrząsany Wymiar** — jeżeli przeszła przez Tremoring Dimension, zyskuje 1 Szybkości
+- **Nieustannie Wstrząsany Wymiar** — jeżeli przeszła przez Nieustannie Wstrząsany Wymiar, zyskuje 1 Szybkości
 
 #### Wymiar Emitujący Prąd
 
@@ -1586,7 +1586,7 @@ następnie traci 5 Licznika [Ładowanie], a wszystkie jej Części otrzymują 30
 
 **Pasywki:**
 
-- **Wymiar Emitujący Prąd** — jeżeli przeszła przez Electrifying Dimension, zyskuje Moc Monety +1
+- **Wymiar Emitujący Prąd** — jeżeli przeszła przez Wymiar Emitujący Prąd, zyskuje Moc Monety +1
 
 ### Etap 9-10 · Nieufność
 
@@ -2510,7 +2510,7 @@ Jeśli nie nałożono żadnego z nich: zyskaj 3 [Spadek Poziomu Obrony]
 - **Esecuzione della Regola - Etap Przygotowań** — jeżeli ta jednostka uruchomiła [Wybuch Wstrząsu] w poprzedniej turze, zyskuje 1 [Wzrost Mocy Ataku] i 1 [Wzrost Obrażeń] w następnej turze
 - **Esecuzione della Regola - Zmiażdżenie Żuchwy** — zadaje +10% obrażeń Przełamanym wrogom
 jeżeli w poprzedniej turze któryś wróg przeszedł w Przełamanie: w następnej turze nakłada 2 [Wstrząs] przy trafieniu Umiejętnością po wygranej w Starciu (2 razy na turę)
-- **Regola Infranta** — jeżeli został pokonany co najmniej 1 sojusznik, zyskuje 1 [Wzrost Mocy Starcia] od następnej tury
+- **Złamana Reguła** — jeżeli został pokonany co najmniej 1 sojusznik, zyskuje 1 [Wzrost Mocy Starcia] od następnej tury
 
 #### Sztywny Soldato Kciuka
 
@@ -2557,7 +2557,7 @@ Jeśli nie nałożono żadnego z nich: zyskaj 3 [Spadek Poziomu Obrony]
 - **Esecuzione della Regola - Etap Przygotowań** — jeżeli ta jednostka uruchomiła [Wybuch Wstrząsu] w poprzedniej turze, zyskuje 1 [Wzrost Mocy Ataku] i 1 [Wzrost Obrażeń] w następnej turze
 - **Esecuzione della Regola - Zmiażdżenie Żuchwy** — zadaje +10% obrażeń Przełamanym wrogom
 jeżeli w poprzedniej turze któryś wróg przeszedł w Przełamanie: w następnej turze nakłada 2 [Wstrząs] przy trafieniu Umiejętnością po wygranej w Starciu (2 razy na turę)
-- **Regola Infranta** — jeżeli został pokonany co najmniej 1 sojusznik, zyskuje 1 [Wzrost Mocy Starcia] od następnej tury
+- **Złamana Reguła** — jeżeli został pokonany co najmniej 1 sojusznik, zyskuje 1 [Wzrost Mocy Starcia] od następnej tury
 
 #### Krzepki Młodszy Brat Środkowego Palca
 
@@ -3730,7 +3730,7 @@ Nie trzeba mówić, że wnet świat ognia spadł na Grzeszników.
 
 - **Rozdmuchanie Płomieni** — gdy Część Skrzydeł zostaje zniszczona, nakłada ostatniemu atakującemu [Drgający Ognik] równy Licznikowi [Ognik], po czym wszystkie [Ognik] tej jednostki wygasają.
 
-przy użyciu „Ardor Blossom Star” z liczbą [Ognik] równą 0, dodatkowo używa „Stoke the Flames”
+przy użyciu „Gwiazda Płomiennego Kwiatu” z liczbą [Ognik] równą 0, dodatkowo używa „Rozdmuchanie Płomieni”
 - **Zazębujący się Szkarłatny Płomień** — jeżeli ta jednostka ma [Ognik], przekształca liczbę Umiejętności niebędących Gniewem równą Licznikowi [Ognik] w Umiejętności Gniewu
 
 przy trafieniu nakłada [Podpalenie] równy (liczba Umiejętności Gniewu, których Ćma Szkarłatnego Płomienia użyje w tej turze)
@@ -4476,8 +4476,8 @@ wszystkie Buffy i Debuffy wygasają, gdy Korpus ponownie się ukryje
 - **Uwięziona Wymiarowa Ucieczka** — gdy wszystkie Wymiary zostaną zniszczone, ta jednostka dobrowolnie wydostaje się z „Dimensional Rift” w następnej turze i się ujawnia
 następnie traci 5 Licznika [Ładowanie], a wszystkie jej Części otrzymują 30 obrażeń Próg Przełamania
 - **Próba Wymuszonego Otwarcia Wymiaru - Częściowe Zwolnienie Powstrzymania** — gdy HP Korpusu spadnie do 60% lub mniej, tur się kończy, a jednostka przybiera nowy wzorzec
-- wyłącza Pasyw „Dimensional Escape”
-- wyłącza Pasyw „Trapped Dimensional Escape”
+- wyłącza Pasyw „Wymiarowa Ucieczka”
+- wyłącza Pasyw „Uwięziona Wymiarowa Ucieczka”
 - jeżeli żadna z Rąk nie została zniszczona, co kilka tur używa potężnej Umiejętności
 
 #### Krwawiący Wymiar
@@ -4527,7 +4527,7 @@ następnie traci 5 Licznika [Ładowanie], a wszystkie jej Części otrzymują 30
 
 **Pasywki:**
 
-- **Krwawiący Wymiar** — jeżeli przeszła przez Hemorrhaging Dimension, zadaje +10% obrażeń
+- **Krwawiący Wymiar** — jeżeli przeszła przez Krwawiący Wymiar, zadaje +10% obrażeń
 
 #### Wymiar Wrzącej Trucizny
 
@@ -4576,7 +4576,7 @@ następnie traci 5 Licznika [Ładowanie], a wszystkie jej Części otrzymują 30
 
 **Pasywki:**
 
-- **Wymiar Wrzącej Trucizny** — jeżeli przeszła przez Poisonous Dimension, Korpus zyskuje +20% Maks. HP
+- **Wymiar Wrzącej Trucizny** — jeżeli przeszła przez Wymiar Wrzącej Trucizny, Korpus zyskuje +20% Maks. HP
 
 #### Nieustannie Wstrząsany Wymiar
 
@@ -4625,7 +4625,7 @@ następnie traci 5 Licznika [Ładowanie], a wszystkie jej Części otrzymują 30
 
 **Pasywki:**
 
-- **Nieustannie Wstrząsany Wymiar** — jeżeli przeszła przez Tremoring Dimension, zyskuje 1 Szybkości
+- **Nieustannie Wstrząsany Wymiar** — jeżeli przeszła przez Nieustannie Wstrząsany Wymiar, zyskuje 1 Szybkości
 
 #### Wymiar Emitujący Prąd
 
@@ -4674,7 +4674,7 @@ następnie traci 5 Licznika [Ładowanie], a wszystkie jej Części otrzymują 30
 
 **Pasywki:**
 
-- **Wymiar Emitujący Prąd** — jeżeli przeszła przez Electrifying Dimension, zyskuje Moc Monety +1
+- **Wymiar Emitujący Prąd** — jeżeli przeszła przez Wymiar Emitujący Prąd, zyskuje Moc Monety +1
 
 #### Ćma Szkarłatnego Płomienia
 
@@ -4763,7 +4763,7 @@ następnie traci 5 Licznika [Ładowanie], a wszystkie jej Części otrzymują 30
 
 - **Rozdmuchanie Płomieni** — gdy Część Skrzydeł zostaje zniszczona, nakłada ostatniemu atakującemu [Drgający Ognik] równy Licznikowi [Ognik], po czym wszystkie [Ognik] tej jednostki wygasają.
 
-przy użyciu „Ardor Blossom Star” z liczbą [Ognik] równą 0, dodatkowo używa „Stoke the Flames”
+przy użyciu „Gwiazda Płomiennego Kwiatu” z liczbą [Ognik] równą 0, dodatkowo używa „Rozdmuchanie Płomieni”
 - **Zazębujący się Szkarłatny Płomień** — jeżeli ta jednostka ma [Ognik], przekształca liczbę Umiejętności niebędących Gniewem równą Licznikowi [Ognik] w Umiejętności Gniewu
 
 przy trafieniu nakłada [Podpalenie] równy (liczba Umiejętności Gniewu, których Ćma Szkarłatnego Płomienia użyje w tej turze)
@@ -5209,13 +5209,13 @@ otrzymuje o 50% mniej obrażeń od [Krwawienie]
 
 **Pasywki:**
 
-- **Zbiór Składników** — jeżeli Corpus Theater zostanie zniszczone przez The Ring Nursefather, powiązana jednostka staje się niedostępna w tej walce
-- **Ucieczka przed Sztuką** — jeżeli Corpus Theater zostanie zniszczone przez jednostkę inną niż The Ring Nursefather, uruchamiają się następujące efekty:
+- **Zbiór Składników** — jeżeli Teatr Ciała zostanie zniszczony przez The Ring Nursefather, powiązana jednostka staje się niedostępna w tej walce
+- **Ucieczka przed Sztuką** — jeżeli Teatr Ciała zostanie zniszczony przez jednostkę inną niż The Ring Nursefather, uruchamiają się następujące efekty:
 - powiązana jednostka wraca do walki w następnej turze; jeżeli ma mniej niż 10 SP, przywraca SP do 10
 - The Ring Nursefather i The Ring Apprentice tracą 10 SP
 - zyskuje po 2 zasobów E.G.O każdej Afinności
 - **Materiał Łatwopalny** — otrzymuje 2x obrażeń od [Podpalenie]
-- **Więzy** — nakłada następujące efekty na jednostkę powiązaną z Corpus Theater:
+- **Więzy** — nakłada następujące efekty na jednostkę powiązaną z Teatrem Ciała:
 - przechodzi w stan „unieruchomienia”
 - bonusy, HP i SP tej jednostki nie mogą się zmieniać
 
@@ -5406,15 +5406,15 @@ przy trafieniu Umiejętnością ataku, jeżeli jednostka nakłada negatywny efek
 - **Całe Moje Ciało Oddałem Tibii** — otrzymuje o 30% mniej obrażeń HP i SP od [Podpalenie], [Rozdarcie] i [Zatonięcie]; otrzymuje o 30% mniej wzrostu Próg Przełamania od [Wstrząs]
 otrzymuje o 50% mniej obrażeń od [Krwawienie]
 
-na Początku tury, jeżeli jest w Przełamaniu, dochodzi do siebie z Przełamania. następnie zyskuje 2 [Wrażliwość na Gniew] i do następnej tury nie może użyć „Installation Art no. 3: Improvised Ribcage” (1 raz na walkę)
+na Początku tury, jeżeli jest w Przełamaniu, dochodzi do siebie z Przełamania. następnie zyskuje 2 [Wrażliwość na Gniew] i do następnej tury nie może użyć „Sztuka Instalacji nr 3: Improwizowana Klatka Piersiowa” (1 raz na walkę)
 
 na koniec tury zyskuje 1 [Spadek Poziomu Obrony] w następnej turze za każde 4 [Podpalenie] jednostki (maks. 15)
 - **Dzieło Miłe dla Zmysłów** — gdy [Dzieło: Tibia] wygasają, wymienione niżej jednostki przywracają 30 SP i zyskują 2 [Wzrost Poziomu Ataku] i 2 [Wzrost Poziomu Obrony] w następnej turze:
-- The Ring Nursefather - Callisto
-- The Ring Apprentice - Albina
-- Corpus Theater
+- Piastun z Serdecznego Palca - Callisto
+- Uczennica z Serdecznego Palca - Albina
+- Teatr Ciała
 - **Przekroczenie Ciała** — przy HP niższym niż 50% dochodzi do siebie z Przełamania i kończy tę turę
-- po uruchomieniu tego efektu wyposaża „Closing Time - Installation Art no. 1: Your Flesh and Bones as the Gallery's Seats” na ostatnim slocie Umiejętności tej jednostki na początku następnej tury
+- po uruchomieniu tego efektu wyposaża „Zamknięcie - Instalacja nr 1 „Wasze Ciało i Kości jako Siedziska Galerii”” na ostatnim slocie Umiejętności tej jednostki na początku następnej tury
 - **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
 
@@ -5603,7 +5603,7 @@ otrzymuje o 50% mniej wzrostu Próg Przełamania (zaokrąglając w dół)
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          4 |         +2 |      4 |    1 |
 
-##### Umiejętność: Fioletowy~ Rozbijający Slam!
+##### Umiejętność: Violet~ Breaking Slam!
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -5740,12 +5740,12 @@ na Początku pierwszej tury każdego wzorca zyskuje [Dysocjacja] równy (Etap [S
 na Etapie 3 i 4 [Splot Powideł], **jeżeli jednostka straci wszystkie [Dysocjacja], wzorzec się zmienia, a ona przechodzi w Przełamanie na następną turę**
 
 otrzymuje o 30% mniej obrażeń HP i SP od [Podpalenie], [Krwawienie], [Rozdarcie] i [Zatonięcie]; otrzymuje o 30% mniej wzrostu Próg Przełamania od [Wstrząs]
-- **Powidok Przyszłości** — co kilka tur używa Umiejętności „Destinated Opponent”
+- **Powidok Przyszłości** — co kilka tur używa Umiejętności „Wyznaczony Przeciwnik”
 **tylko cel wskazany atakiem może stoczyć Starcie z tym slocie Umiejętności**
 
-jeżeli Umiejętność „Destinated Opponent” tej jednostki przegra Starcie, otrzymuje 36~60 stałych obrażeń
+jeżeli Umiejętność „Wyznaczony Przeciwnik” tej jednostki przegra Starcie, otrzymuje 36~60 stałych obrażeń
 
-na koniec walki: **jeżeli wszystkie Umiejętności „Destinated Opponent” użyte przez tę jednostkę w tej turze przegrały Starcie**, zyskuje 1 [Wrażliwość] w następnej turze
+na koniec walki: **jeżeli wszystkie Umiejętności „Wyznaczony Przeciwnik” użyte przez tę jednostkę w tej turze przegrały Starcie**, zyskuje 1 [Wrażliwość] w następnej turze
 - **„Dam Ci Fory”** — Umiejętności tej jednostki zadają o 50% mniej końcowych obrażeń celom, które użyły Umiejętności obrony
 
 na koniec tury co 4 tury w tej walce zyskuje 2 [Wrażliwość] i 2 [Wzrost Obrażeń] (kumuluje się; maks. 2 razy na walkę)
@@ -6063,9 +6063,9 @@ na koniec tury zyskuje 1 [Spadek Poziomu Obrony] w następnej turze za każde 4 
 - **Szkoła Korporyzmu** — przy trafieniu Umiejętnościami ataku, jeżeli jednostka nakłada negatywny efekt i jednocześnie zyskuje pozytywny efekt, na koniec Ataku przywraca 4 SP
 - jeżeli przy przywracaniu SP tym efektem jednostka ma Maks. SP, zyskuje 1 [Wzrost Mocy] w następnej turze (1 raz na turę)
 - **Dzieło Miłe dla Zmysłów** — gdy [Dzieło: Tibia] wygasają, wymienione niżej jednostki przywracają 30 SP i zyskują 2 [Wzrost Poziomu Ataku] i 2 [Wzrost Poziomu Obrony] w następnej turze:
-- The Ring Nursefather - Callisto
-- The Ring Apprentice - Albina
-- Corpus Theater
+- Piastun z Serdecznego Palca - Callisto
+- Uczennica z Serdecznego Palca - Albina
+- Teatr Ciała
 - **Zdrowe Ciało to Zdrowy Składnik** — ta jednostka zadaje +150% obrażeń Grzesznikowi i jednostce wsparcia o najwyższym poziomie i priorytet: atakowanie ich
 - **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
@@ -6103,13 +6103,13 @@ na koniec tury zyskuje 1 [Spadek Poziomu Obrony] w następnej turze za każde 4 
 
 **Pasywki:**
 
-- **Zbiór Składników** — jeżeli Corpus Theater zostanie zniszczone przez The Ring Nursefather, powiązana jednostka staje się niedostępna w tej walce
-- **Ucieczka przed Sztuką** — jeżeli Corpus Theater zostanie zniszczone przez jednostkę inną niż The Ring Nursefather, uruchamiają się następujące efekty:
+- **Zbiór Składników** — jeżeli Teatr Ciała zostanie zniszczony przez The Ring Nursefather, powiązana jednostka staje się niedostępna w tej walce
+- **Ucieczka przed Sztuką** — jeżeli Teatr Ciała zostanie zniszczony przez jednostkę inną niż The Ring Nursefather, uruchamiają się następujące efekty:
 - powiązana jednostka wraca do walki w następnej turze; jeżeli ma mniej niż 10 SP, przywraca SP do 10
 - The Ring Nursefather i The Ring Apprentice tracą 10 SP
 - zyskuje po 2 zasobów E.G.O każdej Afinności
 - **Materiał Łatwopalny** — otrzymuje 2x obrażeń od [Podpalenie]
-- **Więzy** — nakłada następujące efekty na jednostkę powiązaną z Corpus Theater:
+- **Więzy** — nakłada następujące efekty na jednostkę powiązaną z Teatrem Ciała:
 - przechodzi w stan „unieruchomienia”
 - bonusy, HP i SP tej jednostki nie mogą się zmieniać
 
@@ -6311,7 +6311,7 @@ wskazuje jednostkę posiadającą [Głęboki Oddech - Czerwień]
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          4 |         +2 |      4 |    1 |
 
-##### Umiejętność: Fioletowy~ Rozbijający Slam!
+##### Umiejętność: Violet~ Breaking Slam!
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -6464,7 +6464,7 @@ na Początku tury zyskuje 2 [Spadek Mocy] za każde 25% brakującego HP Korpusu
 następnie obowiązują następujące efekty:
 - SP wraca do 0
 - zyskuje 50 [Szkodnik Obrony [Karaluchy]]
-- ilość nakładanych przez Pasyw „The Emperor's Legion” [Szkodnik Ataku [Karaluchy]] rośnie dwukrotnie
+- ilość nakładanych przez Pasyw „Legion Imperatora” [Szkodnik Ataku [Karaluchy]] rośnie dwukrotnie
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
 - **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
@@ -6601,12 +6601,12 @@ na Początku tury, przy SP niższym niż 0, zyskuje 1 [Prąd Wstecz - Gorycz]
 zyskuje 1 [Prąd Wstecz - Gorycz] za każde 2 SP poniżej 0
 - **Rozpad Czasoprzestrzennego Powidoku** — na koniec tury zyskuje 1 [Paroksyzm - Splot Powideł] za każde 5 różnicy między aktualnym SP tej jednostki a SP na Początku tury (maks. 5 na turę)
 traci 1 [Paroksyzm - Splot Powideł] za każde 100 obrażeń otrzymanych łącznie (w tym obrażenia Tarczy)
-- **Powidok Przyszłości** — co kilka tur używa Umiejętności „Destinated Opponent”
+- **Powidok Przyszłości** — co kilka tur używa Umiejętności „Wyznaczony Przeciwnik”
 **tylko cel wskazany atakiem może stoczyć Starcie z tym slocie Umiejętności**
 
-jeżeli Umiejętność „Destinated Opponent” tej jednostki przegra Starcie, otrzymuje 36~60 stałych obrażeń
+jeżeli Umiejętność „Wyznaczony Przeciwnik” tej jednostki przegra Starcie, otrzymuje 36~60 stałych obrażeń
 
-na koniec walki: **jeżeli wszystkie Umiejętności „Destinated Opponent” użyte przez tę jednostkę w tej turze przegrały Starcie**, zyskuje 1 [Wrażliwość] w następnej turze
+na koniec walki: **jeżeli wszystkie Umiejętności „Wyznaczony Przeciwnik” użyte przez tę jednostkę w tej turze przegrały Starcie**, zyskuje 1 [Wrażliwość] w następnej turze
 - **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 30.
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
 

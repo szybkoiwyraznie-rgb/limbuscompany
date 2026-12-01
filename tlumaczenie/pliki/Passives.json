@@ -2485,7 +2485,7 @@
       "origin": "ai"
     },
     "dataList[id=1031602].desc": {
-      "pl": "W oknie składu drużyny:\n- Przy wybraniu Fiksera Biura Klin Don Quixote Tożsamość Sinclaira zostaje automatycznie ustawiona jako Fikser Biura Klin Sinclair\n- Przy odłożeniu Fiksera Biura Klin Sinclair automatycznie zostaje ustawiona ostatnio wybrana Tożsamość Sinclaira, która nie jest Fikserem Biura Klin Don Quixote (jeżeli w momencie wejścia do okna składu drużyny wybraną Tożsamością był już Fikser Biura Klin Don Quixote, po odłożeniu tej Tożsamości automatycznie ustawia się Grzesznik LCB Don Quixote)\n\nOd początku tury do rozpoczęcia walki: jeżeli Szybkość tej jednostki jest niższa niż Szybkość sojuszniczej Tożsamości Fiksera Biura Klin Sinclair, jej Szybkość rośnie do ich zrównania (efekt nie działa, gdy którakolwiek z tych Tożsamości ma -45 Poczytalności albo jest pod efektem blokującym Szybkość)",
+      "pl": "W oknie składu drużyny:\n- Przy wybraniu Fiksera Biura Klina Don Quixote Tożsamość Sinclaira zostaje automatycznie ustawiona jako Fikser Biura Klina Sinclair\n- Przy odłożeniu Fiksera Biura Klina Sinclair automatycznie zostaje ustawiona ostatnio wybrana Tożsamość Sinclaira, która nie jest Fikserem Biura Klina Don Quixote (jeżeli w momencie wejścia do okna składu drużyny wybraną Tożsamością był już Fikser Biura Klina Don Quixote, po odłożeniu tej Tożsamości automatycznie ustawia się Grzesznik LCB Don Quixote)\n\nOd początku tury do rozpoczęcia walki: jeżeli Szybkość tej jednostki jest niższa niż Szybkość sojuszniczej Tożsamości Fiksera Biura Klina Sinclair, jej Szybkość rośnie do ich zrównania (efekt nie działa, gdy którakolwiek z tych Tożsamości ma -45 Poczytalności albo jest pod efektem blokującym Szybkość)",
       "kr_sha256": "574d3379650c8073c9e99c70861b97c942f840508eb09ca65912e04fa8ec2aa2",
       "en_sha256": "b67565281aea8a7ceeb5ae4c2089c85e85b3e2f52691ac8f34415dfce130e2b8",
       "origin": "ai"
@@ -2521,7 +2521,7 @@
       "origin": "ai"
     },
     "dataList[id=1031604].desc": {
-      "pl": "Gdy sojusznicza Tożsamość Fikserki Biura Świtu[TabExplain] Faust użyje Umiejętności „Rozczłonkowanie w Południe”, moneta 1 tej Umiejętności zyskuje poniższe efekty (1 raz na turę):\n- [ComboSkill]: Fikser Biura Klin[TabExplain] Don Quixote\n· [OnSucceedAttack] Nakłada 2 [Combustion] i zwiększa Licznik [Combustion] o 2\n· [OnSucceedAttack] Nakłada 2 [Vibration]\n· [OnSucceedAttack] Nakłada 1 [WedgeMarkYellow]\n· [OnSucceedAttack] Tożsamość sojusznicza <noparse>Biura Klin</noparse> — Szefowa Otis zyskuje 1 [ComboWedgeDawn]",
+      "pl": "Gdy sojusznicza Tożsamość Fikserki Biura Świtu[TabExplain] Faust użyje Umiejętności „Rozczłonkowanie w Południe”, moneta 1 tej Umiejętności zyskuje poniższe efekty (1 raz na turę):\n- [ComboSkill]: Fikser Biura Klina[TabExplain] Don Quixote\n· [OnSucceedAttack] Nakłada 2 [Combustion] i zwiększa Licznik [Combustion] o 2\n· [OnSucceedAttack] Nakłada 2 [Vibration]\n· [OnSucceedAttack] Nakłada 1 [WedgeMarkYellow]\n· [OnSucceedAttack] Tożsamość sojusznicza <noparse>Biura Klina</noparse> — Szefowa Otis zyskuje 1 [ComboWedgeDawn]",
       "kr_sha256": "d3b3d63e103c923a3985a81fde08bb147a5665a1f53e9ea281ac668b94417a0c",
       "en_sha256": "6bfea2280e30c5d407f2ca6d216977742bfdc10ff4df85b7174f437cc3ceaf8d",
       "origin": "ai"
@@ -3331,7 +3331,7 @@
       "origin": "ai"
     },
     "dataList[id=1041603].desc": {
-      "pl": "Przy wejściu na pole zyskuje 25 [NoirSuitAlly]\n\nNa początku tury\n- zyskuje Tarczę równą (([NoirSuitAlly]\n+ [RealisationAlly]) / 5)% Maks. HP\n- jeżeli ma [RealisationAlly], „Potrójny Podbijany Ścieg” stosuje się jako „Jedno Kopnięcie - Couture Multiple”",
+      "pl": "Przy wejściu na pole zyskuje 25 [NoirSuitAlly]\n\nNa początku tury\n- zyskuje Tarczę równą (([NoirSuitAlly]\n+ [RealisationAlly]) / 5)% Maks. HP\n- jeżeli ma [RealisationAlly], „Potrójny Podbijany Ścieg” stosuje się jako „Single Kick - Couture Multiple”",
       "kr_sha256": "63223edd1b39872eace86d6ceaef22e56e4531a1bcdf8a0771267b77734d6cf9",
       "en_sha256": "dd1bea1020aa92b6f02b1f7f04f9125bd15db5aea5a4346eb37f71ebc4d27892",
       "origin": "ai"
@@ -3349,7 +3349,7 @@
       "origin": "ai"
     },
     "dataList[id=1041604].desc": {
-      "pl": "Za każde łączne zużycie 10 własnego Licznika [ChargeNoirAlly] podczas walki zyskuje 1 Mocy [ChargeNoirAlly]\n\nNa koniec tury poniżej 3 Mocy [ChargeNoirAlly] zużywa całe Liczniki [ChargeNoirAlly], aby zyskać (zużyta wartość x 5) Tarczy w następnej turze\n\nPrzy 3+ Mocy [ChargeNoirAlly] podstawowe Umiejętności tej jednostki zyskują o 1 więcej Licznika [ChargeNoirAlly], gdy ma poniżej 12 Licznika [ChargeNoirAlly]\n\nPrzy użyciu podstawowej Umiejętności ataku,\n- Jeżeli cel ma 6+ Mocy [Vibration], Moc Monet +1\n- Przy 3+ Mocy [ChargeNoirAlly] Moc Monet +1\n- Zadaje +(własna Moc [ChargeNoirAlly] x 2)% obrażeń (maks. 10%)\n· Jeżeli tą Umiejętnością jest „Potrójny Podbijany Ścieg” albo „Jedno Kopnięcie - Couture Multiple”, zamiast tego zadaje +(własna Moc [ChargeNoirAlly] x 4)% obrażeń (maks. 20%)",
+      "pl": "Za każde łączne zużycie 10 własnego Licznika [ChargeNoirAlly] podczas walki zyskuje 1 Mocy [ChargeNoirAlly]\n\nNa koniec tury poniżej 3 Mocy [ChargeNoirAlly] zużywa całe Liczniki [ChargeNoirAlly], aby zyskać (zużyta wartość x 5) Tarczy w następnej turze\n\nPrzy 3+ Mocy [ChargeNoirAlly] podstawowe Umiejętności tej jednostki zyskują o 1 więcej Licznika [ChargeNoirAlly], gdy ma poniżej 12 Licznika [ChargeNoirAlly]\n\nPrzy użyciu podstawowej Umiejętności ataku,\n- Jeżeli cel ma 6+ Mocy [Vibration], Moc Monet +1\n- Przy 3+ Mocy [ChargeNoirAlly] Moc Monet +1\n- Zadaje +(własna Moc [ChargeNoirAlly] x 2)% obrażeń (maks. 10%)\n· Jeżeli tą Umiejętnością jest „Potrójny Podbijany Ścieg” albo „Single Kick - Couture Multiple”, zamiast tego zadaje +(własna Moc [ChargeNoirAlly] x 4)% obrażeń (maks. 20%)",
       "kr_sha256": "494cb89f85b7c2a1684d192e43ec7ec6c95bc22563e8d19cbb109a2d3db4dadb",
       "en_sha256": "58ac2b6e4a0eff3bfe05c5a78ec697d4c3a082f2bc389c2c777582cc53636412",
       "origin": "ai"
@@ -7453,7 +7453,7 @@
       "origin": "ai"
     },
     "dataList[id=1101702].desc": {
-      "pl": "W menu wyposażenia drużyny:\n- Wybranie <noparse>Wedge Office</noparse> Fikser Sinclair automatycznie wybiera Tożsamość Don Quixote jako <noparse>Wedge Office</noparse> Fikser Don Quixote\n- Odwołanie <noparse>Wedge Office</noparse> Fikser Don Quixote automatycznie wybiera Tożsamość Sinclair jako najnowszą wybraną Tożsamość, która nie jest <noparse>Wedge Office</noparse> Fikser Sinclair (jeżeli Tożsamość <noparse>Wedge Office</noparse> Fikser Sinclair była już wybrana przy wejściu do menu wyposażenia, jej odwołanie automatycznie wybierze Grzesznik LCB Sinclair)\n\nOd początku tury do rozpoczęcia walki, jeżeli Szybkość jest niższa niż Szybkość sojusznika Tożsamości <noparse>Wedge Office</noparse> Fikser Don Quixote, Szybkość rośnie, aż wartości się zrównają (ten efekt nie uruchamia się, jeżeli którakolwiek z tych dwóch Tożsamości ma -45 Poczytalności albo działa na nią efekt unieruchamiający Szybkość)",
+      "pl": "W menu wyposażenia drużyny:\n- Wybranie Fiksera <noparse>Biura Klina</noparse> Sinclair automatycznie wybiera Tożsamość Don Quixote jako Fikser <noparse>Biura Klina</noparse> Don Quixote\n- Odwołanie Fiksera <noparse>Biura Klina</noparse> Don Quixote automatycznie wybiera Tożsamość Sinclair jako najnowszą wybraną Tożsamość, która nie jest Fikserem <noparse>Biura Klina</noparse> Sinclair (jeżeli Tożsamość Fikser <noparse>Biura Klina</noparse> Sinclair była już wybrana przy wejściu do menu wyposażenia, jej odwołanie automatycznie wybierze Grzesznik LCB Sinclair)\n\nOd początku tury do rozpoczęcia walki, jeżeli Szybkość jest niższa niż Szybkość sojusznika Tożsamości Fikser <noparse>Biura Klina</noparse> Don Quixote, Szybkość rośnie, aż wartości się zrównają (ten efekt nie uruchamia się, jeżeli którakolwiek z tych dwóch Tożsamości ma -45 Poczytalności albo działa na nią efekt unieruchamiający Szybkość)",
       "kr_sha256": "44e99803b6cad63bcf2feea937827ffb35e1423a9103089328ee9c4c96c28567",
       "en_sha256": "2b124a2e8975003e21506700a8b519767ed4811bc393e2f35af6ab12cc159f34",
       "origin": "ai"
@@ -7489,7 +7489,7 @@
       "origin": "ai"
     },
     "dataList[id=1101704].desc": {
-      "pl": "Gdy sojusznik Tożsamości <noparse>Dawn Office</noparse> Fikser Faust używa Umiejętności „Rozczłonkowanie w Południe”, moneta 2 tej Umiejętności zyskuje poniższe efekty (1 raz na turę):\n- [ComboSkill]: <noparse>Wedge Office</noparse> Fikser Sinclair\n· [OnSucceedAttack] Nakłada 2 [Combustion] i zwiększa Licznik [Combustion] o 2\n· [OnSucceedAttack] Nakłada 2 [Vibration]\n· [OnSucceedAttack] Nakłada 1 [WedgeMarkGreen]\n· [OnSucceedAttack] Sojusznik Tożsamości <noparse>Wedge Office</noparse> Rep Outis zyskuje 1 [ComboWedgeDawn]",
+      "pl": "Gdy sojusznik Tożsamości <noparse>Dawn Office</noparse> Fikser Faust używa Umiejętności „Rozczłonkowanie w Południe”, moneta 2 tej Umiejętności zyskuje poniższe efekty (1 raz na turę):\n- [ComboSkill]: Fikser <noparse>Biura Klina</noparse> Sinclair\n· [OnSucceedAttack] Nakłada 2 [Combustion] i zwiększa Licznik [Combustion] o 2\n· [OnSucceedAttack] Nakłada 2 [Vibration]\n· [OnSucceedAttack] Nakłada 1 [WedgeMarkGreen]\n· [OnSucceedAttack] Sojusznik Tożsamości Szef <noparse>Biura Klina</noparse> Outis zyskuje 1 [ComboWedgeDawn]",
       "kr_sha256": "61f3b19f8f1fdf59b2f1c1da56b6b5bfff37e55ad7f39a7310b20e8c4552a026",
       "en_sha256": "41bf162f5ed96f236aae8112326cac48dc56b1145a959e4e2f15509d5b2dd2cb",
       "origin": "ai"

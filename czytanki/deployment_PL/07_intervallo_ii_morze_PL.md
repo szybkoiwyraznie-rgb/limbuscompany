@@ -813,7 +813,7 @@ zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 - **Świat, w Którym Krab Zjada Kraba** — przy mniej niż 70% HP, wskazuje innego sojusznika z najniższym aktualnym HP.
 atakując sojusznika, przywraca HP równe zadanym obrażeniom.
 zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
-- **Strzał Zrzuconym Pancerzem** — na początku walki: zyskuje 1 Molted Shell Shot
+- **Strzał Zrzuconym Pancerzem** — na początku walki: zyskuje 1 Strzał Zrzuconym Pancerzem
 
 ### Etap 11 · Ostatnia Część
 
@@ -1078,7 +1078,7 @@ zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 - **Świat, w Którym Krab Zjada Kraba** — przy mniej niż 70% HP, wskazuje innego sojusznika z najniższym aktualnym HP.
 atakując sojusznika, przywraca HP równe zadanym obrażeniom.
 zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
-- **Strzał Zrzuconym Pancerzem** — na początku walki: zyskuje 1 Molted Shell Shot
+- **Strzał Zrzuconym Pancerzem** — na początku walki: zyskuje 1 Strzał Zrzuconym Pancerzem
 
 #### Kolczasty Krab
 
@@ -1182,7 +1182,7 @@ zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
 *Opis:* Część
 
-##### Umiejętność: Brutalne Walicie
+##### Umiejętność: Brutalne Walenie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -1228,7 +1228,7 @@ zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
 - **Awaryjna Dostawa Składników Odżywczych** — gdy ta jednostka zabije swojego sojusznika, przywraca HP równe 5% Maks. HP.
 na koniec tury, jeżeli przywróciła 15% Maks. HP dzięki powyższemu efektowi, odnawia muszlę.
-- **Świat, w Którym Krab Zjada Kraba** — przy mniej niż 70% HP, Umiejętności Brutal Pummelling, Powerful! Pummel i Foaming wskazują innego sojusznika z najniższym aktualnym HP.
+- **Świat, w Którym Krab Zjada Kraba** — przy mniej niż 70% HP, Umiejętności „Brutalne Walenie”, „Mocne! Bicie” i „Foaming” wskazują innego sojusznika z najniższym aktualnym HP.
 atakując sojusznika, przywraca HP równe zadanym obrażeniom.
 zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
@@ -1495,7 +1495,7 @@ zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 - **Świat, w Którym Krab Zjada Kraba** — przy mniej niż 70% HP, wskazuje innego sojusznika z najniższym aktualnym HP.
 atakując sojusznika, przywraca HP równe zadanym obrażeniom.
 zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
-- **Strzał Zrzuconym Pancerzem** — na początku walki: zyskuje 1 Molted Shell Shot
+- **Strzał Zrzuconym Pancerzem** — na początku walki: zyskuje 1 Strzał Zrzuconym Pancerzem
 
 #### Kolczasty Krab
 
@@ -1599,7 +1599,7 @@ zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
 *Opis:* Część
 
-##### Umiejętność: Brutalne Walicie
+##### Umiejętność: Brutalne Walenie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -1645,6 +1645,6 @@ zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
 - **Awaryjna Dostawa Składników Odżywczych** — gdy ta jednostka zabije swojego sojusznika, przywraca HP równe 5% Maks. HP.
 na koniec tury, jeżeli przywróciła 15% Maks. HP dzięki powyższemu efektowi, odnawia muszlę.
-- **Świat, w Którym Krab Zjada Kraba** — przy mniej niż 70% HP, Umiejętności Brutal Pummelling, Powerful! Pummel i Foaming wskazują innego sojusznika z najniższym aktualnym HP.
+- **Świat, w Którym Krab Zjada Kraba** — przy mniej niż 70% HP, Umiejętności „Brutalne Walenie”, „Mocne! Bicie” i „Foaming” wskazują innego sojusznika z najniższym aktualnym HP.
 atakując sojusznika, przywraca HP równe zadanym obrażeniom.
 zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.

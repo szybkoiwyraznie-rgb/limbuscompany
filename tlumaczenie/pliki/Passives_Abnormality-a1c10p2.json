@@ -1,7 +1,7 @@
 {
   "entries": {
     "dataList[id=148305].desc": {
-      "pl": "poziom tej jednostki jest podniesiony pod wpływem Shower of Stinging Sunshine\n\nNa początku etapu: zyskuje 2 Siły [ChargeNoir] i +15 Licznika [ChargeNoir]\n\nrozpoczyna tę walkę z 30 SP i 1000 trwałej Tarczy",
+      "pl": "poziom tej jednostki jest podniesiony pod wpływem Deszczu Kłującego Słońca\n\nNa początku etapu: zyskuje 2 Siły [ChargeNoir] i +15 Licznika [ChargeNoir]\n\nrozpoczyna tę walkę z 30 SP i 1000 trwałej Tarczy",
       "kr_sha256": "152b2ca5f4abba5aad1be24d895b192c0cb4a01200dab092453e9867548175fc",
       "en_sha256": "7cc233de83cf1fcce05a3fa7116fea827f330bcecdd70119776d7f7f8898d1cf",
       "origin": "ai"
@@ -19,7 +19,7 @@
       "origin": "ai"
     },
     "dataList[id=148801].desc": {
-      "pl": "Początek tury: jeżeli na polu jest 2 lub mniej Tanned Prisoner, tworzy dodatkowy slot\nKoniec tury: zyskuje 1 [AttackDmgUp] w następnej turze za każdego <color=#ff6000><mark=#ff000040><b><u>Tanned Prisoner na polu</u></b></mark></color>",
+      "pl": "Początek tury: jeżeli na polu jest 2 lub mniej Wygarbowanych Więźniów, tworzy dodatkowy slot\nKoniec tury: zyskuje 1 [AttackDmgUp] w następnej turze za każdego <color=#ff6000><mark=#ff000040><b><u>Wygarbowanego Więźnia na polu</u></b></mark></color>",
       "kr_sha256": "ccd1addb55e1a7fb29b9a2edcb0cef99e9bad947b5b59813c69dc03ceae47e5b",
       "en_sha256": "b6113b1be69094125d66eb0042a218f191c37079cda152f8f48dd19ec6fde3e9",
       "origin": "ai"
@@ -103,7 +103,7 @@
       "origin": "ai"
     },
     "dataList[id=149101].desc": {
-      "pl": "po śmierci Poziom Obrony The Overseer trwale maleje o 1 na resztę tej walki",
+      "pl": "po śmierci Poziom Obrony Nadzorcy trwale maleje o 1 na resztę tej walki",
       "kr_sha256": "43561f3444b1a41c0a94d52434b279473c14a8b82eb1390afb2cbd9bae13f05b",
       "en_sha256": "9dac2824631e330325293626a269e45b79e381e5824de698bb16d8cef730a740",
       "origin": "ai"
@@ -151,7 +151,7 @@
       "origin": "ai"
     },
     "dataList[id=149504].desc": {
-      "pl": "za każde trafienie Annette the Alterationist przez Grzesznika <color=#ff6000><mark=#ff000040><b><u>podnosi Próg Przełamania o wartość 0.8% HP</u></b></mark></color>\n\n<color=#ff6000><mark=#ff000040><b><u>gdy przechodzi w Przełamanie, traci całą Tarczę, wszystkie [FinishedFabric] i [LargeTailoringShears], a następnie zyskuje 3 [Vulnerable]</u></b></mark></color>\n\nPoczątek tury: przy HP 60% lub mniej:\n- zyskuje 1 [ResultEnhancement] i 1 [SlashDamageUp] za każde 20% utraconego HP (maks. 3 każde)\n- ostatnia Moneta „Trimming” i druga Moneta „Cutting” zamieniają się w [SuperCoin]",
+      "pl": "za każde trafienie Krawcowej Annette przez Grzesznika <color=#ff6000><mark=#ff000040><b><u>podnosi Próg Przełamania o wartość 0.8% HP</u></b></mark></color>\n\n<color=#ff6000><mark=#ff000040><b><u>gdy przechodzi w Przełamanie, traci całą Tarczę, wszystkie [FinishedFabric] i [LargeTailoringShears], a następnie zyskuje 3 [Vulnerable]</u></b></mark></color>\n\nPoczątek tury: przy HP 60% lub mniej:\n- zyskuje 1 [ResultEnhancement] i 1 [SlashDamageUp] za każde 20% utraconego HP (maks. 3 każde)\n- ostatnia Moneta „Trimming” i druga Moneta „Cutting” zamieniają się w [SuperCoin]",
       "kr_sha256": "fab01288fea73cef7c0aa5c1e0ae185b327f7beef04c17086292d54767091be6",
       "en_sha256": "43241373a9e749b2f5e05f968a30117872e60350c8ff8a45b577f5834644779b",
       "origin": "ai"
@@ -235,7 +235,7 @@
       "origin": "ai"
     },
     "dataList[id=150102].desc": {
-      "pl": "Początek walki: zyskuje 1 [AlriunePetal]\n\njeżeli ta jednostka przechodzi w Przełamanie:\n- zyskuje 2 [Vulnerable] w następnej turze\n- przywraca 20 SP Grzesznikom i jednostkom wsparcia\n- Początek tury, w której doszła do siebie po Przełamaniu: resetuje [AlriunePetal] do 1\n\nPoczątek tury: jeżeli żaden wróg nie ma [FlowerLaurelWreath], <color=#ff6000><mark color=#ff000040><b><u>zakłada Umiejętność „Fragrant Laurel Wreath”</u></b></mark></color>\n- jeżeli w tej turze założono „Bearing the hope to return to dust...”, zakłada ją w następnej turze\n\n<color=#ff6000><mark color=#ff000040><b><u>otrzymuje -50% obrażeń z Umiejętności wrogów nieposiadających [FlowerLaurelWreath]</u></b></mark></color>\n<color=#ff6000><mark color=#ff000040><b><u>otrzymuje +150% obrażeń od wrogów mających [FlowerLaurelWreath]</u></b></mark></color>",
+      "pl": "Początek walki: zyskuje 1 [AlriunePetal]\n\njeżeli ta jednostka przechodzi w Przełamanie:\n- zyskuje 2 [Vulnerable] w następnej turze\n- przywraca 20 SP Grzesznikom i jednostkom wsparcia\n- Początek tury, w której doszła do siebie po Przełamaniu: resetuje [AlriunePetal] do 1\n\nPoczątek tury: jeżeli żaden wróg nie ma [FlowerLaurelWreath], <color=#ff6000><mark color=#ff000040><b><u>zakłada Umiejętność „Pachnący Wieniec Laurowy”</u></b></mark></color>\n- jeżeli w tej turze założono „Z Nadzieją Powrotu w Proch...”, zakłada ją w następnej turze\n\n<color=#ff6000><mark color=#ff000040><b><u>otrzymuje -50% obrażeń z Umiejętności wrogów nieposiadających [FlowerLaurelWreath]</u></b></mark></color>\n<color=#ff6000><mark color=#ff000040><b><u>otrzymuje +150% obrażeń od wrogów mających [FlowerLaurelWreath]</u></b></mark></color>",
       "kr_sha256": "87fc266ffddbaa063d18965e71b6a7e0061941499eeb6d7c2103f0c7fcb11637",
       "en_sha256": "2ea5afe6546e641ca11682c5739c732bf3dc9633cbeb4e158d96625807628c3d",
       "origin": "ai"
@@ -253,7 +253,7 @@
       "origin": "ai"
     },
     "dataList[id=150103].desc": {
-      "pl": "zadaje 20 obrażeń SP przełamanym wrogom\n\nPoczątek tury: <color=#ff6000><mark color=#ff000040><b><u>jeżeli istnieje cel w Panice lub w Korozji, używa „... It shall go back to the grave with all that desires to live” na tym celu</u></b></mark></color> (maks. 2 razy na turę, używa na celach od najwolniejszych, z wyłączeniem jednostek wsparcia)\n\njeżeli ta Umiejętność pokonała cel, w następnej turze powstaje 1 One Who Emerged from the Earth\n- efekt nie uruchamia się, jeżeli na polu są 4 One Who Emerged from the Earth",
+      "pl": "zadaje 20 obrażeń SP przełamanym wrogom\n\nPoczątek tury: <color=#ff6000><mark color=#ff000040><b><u>jeżeli istnieje cel w Panice lub w Korozji, używa „... Zostanie złożone do grobu ze wszystkim, co chce żyć” na tym celu</u></b></mark></color> (maks. 2 razy na turę, używa na celach od najwolniejszych, z wyłączeniem jednostek wsparcia)\n\njeżeli ta Umiejętność pokonała cel, w następnej turze powstaje 1 Ten, Który Wyłonił się z Ziemi\n- efekt nie uruchamia się, jeżeli na polu są 4 jednostki „Ten, Który Wyłonił się z Ziemi”",
       "kr_sha256": "3b17a938332c55951deadbb5d0d15569e6ad41fa5df90589090a1588199099de",
       "en_sha256": "ac0e675ef659ade4c0299efffda4c1accb0a3ab6ba70dfd4bee4e0f2845bb27e",
       "origin": "ai"
@@ -613,7 +613,7 @@
       "origin": "ai"
     },
     "dataList[id=151101].desc": {
-      "pl": "poziom tej jednostki jest podniesiony pod wpływem Shower of Stinging Sunshine\nNa początku etapu: zyskuje [SapsareeGold]",
+      "pl": "poziom tej jednostki jest podniesiony pod wpływem Deszczu Kłującego Słońca\nNa początku etapu: zyskuje [SapsareeGold]",
       "kr_sha256": "fcd0840085307f1754cff6ef0f5fbd18d774654606ab4b50bcfcad5d6bb54ed4",
       "en_sha256": "f5e0da4707183174580f27132ae3b4eb44b09e29bf0383e4ad9f0d51ae590fe4",
       "origin": "ai"
@@ -631,7 +631,7 @@
       "origin": "ai"
     },
     "dataList[id=151201].desc": {
-      "pl": "poziom tej jednostki jest podniesiony pod wpływem Shower of Stinging Sunshine\n\nNa początku etapu: przywraca całe HP i zyskuje [GoldenManager]",
+      "pl": "poziom tej jednostki jest podniesiony pod wpływem Deszczu Kłującego Słońca\n\nNa początku etapu: przywraca całe HP i zyskuje [GoldenManager]",
       "kr_sha256": "a95d42beaee874f7f25e380ee8af0a862c8ff5e1caea5646ba9aa2ca3c3da3da",
       "en_sha256": "ab53de3a83b373a9babf8150482725b924775ef658af120d67fda34ce79e2219",
       "origin": "ai"

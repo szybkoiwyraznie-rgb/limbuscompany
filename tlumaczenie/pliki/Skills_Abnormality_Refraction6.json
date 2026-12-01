@@ -589,7 +589,7 @@
       "origin": "ai"
     },
     "dataList[id=955605].levelList[level=1].desc": {
-      "pl": "<color=#ff6000><mark=#ff000040><b><u>jeżeli to atak bez kontr lub ta Umiejętność przegrywa Starcie, zadaje +300% obrażeń</u></b></mark></color>\n[StartDuel] <color=#ff6000><mark=#ff000040><b><u>jeżeli cel ma [ResultReduction], Moc Starcia +20</u></b></mark></color>\n[WinDuel] ta Umiejętność nie aktywuje Umiejętności obronnej celu\n[WinDuel] kończy tę Umiejętność i używa na celu „You Win...\"",
+      "pl": "<color=#ff6000><mark=#ff000040><b><u>jeżeli to atak bez kontr lub ta Umiejętność przegrywa Starcie, zadaje +300% obrażeń</u></b></mark></color>\n[StartDuel] <color=#ff6000><mark=#ff000040><b><u>jeżeli cel ma [ResultReduction], Moc Starcia +20</u></b></mark></color>\n[WinDuel] ta Umiejętność nie aktywuje Umiejętności obronnej celu\n[WinDuel] kończy tę Umiejętność i używa na celu „Wygrałeś...\"",
       "kr_sha256": "2fbf6260e71b270c173bab9b5c35b12e1c7b3260928988e01a8c788f87fbbd8e",
       "en_sha256": "64b9663cd2f3bd159e3af2cb8ac27b001cdee59edd8a4eea1e817b3f98554b47",
       "origin": "ai"
@@ -1345,7 +1345,7 @@
       "origin": "ai"
     },
     "dataList[id=956801].levelList[level=1].desc": {
-      "pl": "ta Umiejętność aktywuje się tylko gdy <color=#ff6000><mark=#ff000040><b><u>część „Inverted Scale\" zostanie trafiona jako główny cel</u></b></mark></color>\n[WhenUse] zużywa <color=#ff6000><mark=#ff000040><b><u>wszystkie własne [YesdragonSelfRefraction]</u></b></mark></color> i ponownie używa ostatniej monety (liczba zużytych Stosów) razy (maks. 5)",
+      "pl": "ta Umiejętność aktywuje się tylko gdy <color=#ff6000><mark=#ff000040><b><u>część „Odwrócona Łuska\" zostanie trafiona jako główny cel</u></b></mark></color>\n[WhenUse] zużywa <color=#ff6000><mark=#ff000040><b><u>wszystkie własne [YesdragonSelfRefraction]</u></b></mark></color> i ponownie używa ostatniej monety (liczba zużytych Stosów) razy (maks. 5)",
       "kr_sha256": "03617c1746628d3f572f95adce21ba82e7c9d54128ec85a9e987f6ba92ffedbf",
       "en_sha256": "e82c24d980e62ca7e84d42ff363522241be23610b69e9410fe69048364a15d49",
       "origin": "ai"
@@ -1405,7 +1405,7 @@
       "origin": "ai"
     },
     "dataList[id=956804].levelList[level=1].desc": {
-      "pl": "[WhenUse] Moc Bazowa +1 <color=#ff6000><mark=#ff000040><b><u>za każde 2 [YesdragonSelfRefraction]</u></b></mark></color> na sobie\n[WhenUse] jeżeli cel ma [Binding] lub [Paralysis], Moc Bazowa +2\n[WhenUse] <color=#ff6000><mark=#ff000040><b><u>przyzywa \"<noparse>Flower-burying Pin</noparse>\" w następnej turze</u></b></mark></color>\n[DefeatDuel] odnawia celowi 5 Poczytalności\n[DefeatDuel] <color=#ff6000><mark=#ff000040><b><u>nie przyzywa \"<noparse>Flower-burying Pin</noparse>\"</u></b></mark></color>, a głowa otrzymuje <color=#ff6000><mark=#ff000040><b><u>stałe obrażenia</u></b></mark></color>",
+      "pl": "[WhenUse] Moc Bazowa +1 <color=#ff6000><mark=#ff000040><b><u>za każde 2 [YesdragonSelfRefraction]</u></b></mark></color> na sobie\n[WhenUse] jeżeli cel ma [Binding] lub [Paralysis], Moc Bazowa +2\n[WhenUse] <color=#ff6000><mark=#ff000040><b><u>przyzywa \"<noparse>Szpila Grzebiąca Kwiaty</noparse>\" w następnej turze</u></b></mark></color>\n[DefeatDuel] odnawia celowi 5 Poczytalności\n[DefeatDuel] <color=#ff6000><mark=#ff000040><b><u>nie przyzywa \"<noparse>Szpila Grzebiąca Kwiaty</noparse>\"</u></b></mark></color>, a głowa otrzymuje <color=#ff6000><mark=#ff000040><b><u>stałe obrażenia</u></b></mark></color>",
       "kr_sha256": "f64dd9435079503ee646d47f884e15416f961736491b977fdabcdd5c936c3706",
       "en_sha256": "3f8a8241ddac17e658df2f23599c8569b07f1800a4024291bbb37dd4aa72b499",
       "origin": "ai"
@@ -1507,7 +1507,7 @@
       "origin": "ai"
     },
     "dataList[id=956807].levelList[level=1].desc": {
-      "pl": "[CantDuel][CantChangeTarget]\n<color=#ff6000><mark=#ff000040><b><u>wskazuje \"<noparse>Flower-burying Pin</noparse>\" jako cel</u></b></mark></color>\njeżeli \"<noparse>Flower-burying Pin</noparse>\" zginie, ta Umiejętność zostaje anulowana",
+      "pl": "[CantDuel][CantChangeTarget]\n<color=#ff6000><mark=#ff000040><b><u>wskazuje \"<noparse>Szpila Grzebiąca Kwiaty</noparse>\" jako cel</u></b></mark></color>\njeżeli \"<noparse>Szpila Grzebiąca Kwiaty</noparse>\" zginie, ta Umiejętność zostaje anulowana",
       "kr_sha256": "cd3469d6ae1e1830ee4fb6c209c2fe5e87b4585b19c363527f3301ce2aab033f",
       "en_sha256": "366b5dfaa786f9d737e0f6ffaf329e09b06a94adf07c1bb28c7de72cfccaa4f4",
       "origin": "ai"
@@ -1693,7 +1693,7 @@
       "origin": "ai"
     },
     "dataList[id=956905].levelList[level=1].desc": {
-      "pl": "[WhenUse] Moc Bazowa +1 <color=#ff6000><mark=#ff000040><b><u>za każde 2 [YesdragonSelfRefraction]</u></b></mark></color> na sobie\n[WhenUse] jeżeli cel ma [Binding] lub [Paralysis], Moc Bazowa +2\n[WhenUse] jeżeli ta jednostka ma <color=#ff6000><mark=#ff000040><b><u>5+ [YesdragonSelfRefraction]</u></b></mark></color>, Moc Monet +1\n[WhenUse] <color=#ff6000><mark=#ff000040><b><u>przyzywa \"<noparse>Flower-burying Pin</noparse>\" w następnej turze</u></b></mark></color>\n[DefeatDuel]<color=#ff6000><mark=#ff000040><b><u>nie przyzywa \"<noparse>Flower-burying Pin</noparse>\"</u></b></mark></color>",
+      "pl": "[WhenUse] Moc Bazowa +1 <color=#ff6000><mark=#ff000040><b><u>za każde 2 [YesdragonSelfRefraction]</u></b></mark></color> na sobie\n[WhenUse] jeżeli cel ma [Binding] lub [Paralysis], Moc Bazowa +2\n[WhenUse] jeżeli ta jednostka ma <color=#ff6000><mark=#ff000040><b><u>5+ [YesdragonSelfRefraction]</u></b></mark></color>, Moc Monet +1\n[WhenUse] <color=#ff6000><mark=#ff000040><b><u>przyzywa \"<noparse>Szpila Grzebiąca Kwiaty</noparse>\" w następnej turze</u></b></mark></color>\n[DefeatDuel]<color=#ff6000><mark=#ff000040><b><u>nie przyzywa \"<noparse>Szpila Grzebiąca Kwiaty</noparse>\"</u></b></mark></color>",
       "kr_sha256": "561cb5eb9bae51899c449aeb936e15871809df0520c3fd5fbe7d21e3bf34be70",
       "en_sha256": "56eb5f82882066214d3862a64b454b0639c70deff542eaf892e01242fbb4d060",
       "origin": "ai"
@@ -1825,7 +1825,7 @@
       "origin": "ai"
     },
     "dataList[id=956908].levelList[level=1].desc": {
-      "pl": "[CantDuel][CantChangeTarget]\n<color=#ff6000><mark=#ff000040><b><u>wskazuje \"<noparse>Flower-burying Pin</noparse>\" jako cel</u></b></mark></color>\njeżeli \"<noparse>Flower-burying Pin</noparse>\" zginie, ta Umiejętność zostaje anulowana",
+      "pl": "[CantDuel][CantChangeTarget]\n<color=#ff6000><mark=#ff000040><b><u>wskazuje \"<noparse>Szpila Grzebiąca Kwiaty</noparse>\" jako cel</u></b></mark></color>\njeżeli \"<noparse>Szpila Grzebiąca Kwiaty</noparse>\" zginie, ta Umiejętność zostaje anulowana",
       "kr_sha256": "cd3469d6ae1e1830ee4fb6c209c2fe5e87b4585b19c363527f3301ce2aab033f",
       "en_sha256": "366b5dfaa786f9d737e0f6ffaf329e09b06a94adf07c1bb28c7de72cfccaa4f4",
       "origin": "ai"

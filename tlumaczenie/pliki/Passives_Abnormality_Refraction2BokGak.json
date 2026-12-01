@@ -13,7 +13,7 @@
       "origin": "ai"
     },
     "dataList[id=960102].desc": {
-      "pl": "na początku tury, gdy Fairy Wine jest na polu, wszystkie Części zyskują 5 [Binding]",
+      "pl": "na początku tury, gdy Wino Wróżek jest na polu, wszystkie Części zyskują 5 [Binding]",
       "kr_sha256": "22372d39fc8f45656fea9b198366c0fa0e2add1f5464ceae167568c4da04ba87",
       "en_sha256": "9dbb1b30bedc0726d686b6ae51f5acee2be00f2b804470425506bdde6fffe135",
       "origin": "ai"
@@ -25,7 +25,7 @@
       "origin": "ai"
     },
     "dataList[id=960201].desc": {
-      "pl": "przy 0 HP, nakłada 5 [TipsinessRail] na 3 losowe Tożsamości w następnej turze, a pozostałym Tożsamościom nakłada 5 [ParryingResultDown] w następnej turze\n\nna koniec tury Fairy Wine znika z pola; Fairy Gentleman przywraca 10% HP Core i zyskuje 2 [Enhancement], 2 [Agility] i 2 [Protection] w następnej turze",
+      "pl": "przy 0 HP, nakłada 5 [TipsinessRail] na 3 losowe Tożsamości w następnej turze, a pozostałym Tożsamościom nakłada 5 [ParryingResultDown] w następnej turze\n\nna koniec tury Wino Wróżek znika z pola; Wróżkowy Dżentelmen przywraca 10% HP Core i zyskuje 2 [Enhancement], 2 [Agility] i 2 [Protection] w następnej turze",
       "kr_sha256": "c2b7f1748405922fb1801fbe71548d80b5f4747a175ee43b6d2e19f19419f204",
       "en_sha256": "7369cb77627248f87df12d1d8c0b3b7d13209333b6be4abafd4215a248a7105c",
       "origin": "ai"
@@ -61,7 +61,7 @@
       "origin": "ai"
     },
     "dataList[id=960401].desc": {
-      "pl": "stosuje następujące efekty na Fairy-Long-Legs i Fairy Gentleman:\n- na początku tury: zyskuje 1 [Enhancement]\n- na koniec tury: zyskuje 1 [Enhancement] i 1 [AttackDmgUp] w następnej turze (co turę zyskuje o 1 więcej)",
+      "pl": "stosuje następujące efekty na Długonogą Wróżkę i Wróżkowego Dżentelmena:\n- na początku tury: zyskuje 1 [Enhancement]\n- na koniec tury: zyskuje 1 [Enhancement] i 1 [AttackDmgUp] w następnej turze (co turę zyskuje o 1 więcej)",
       "kr_sha256": "102475049868f4efa66f4b9d2615fb70dedb3b661fb33b578235349f5aac00c5",
       "en_sha256": "845ecb500f10020410f923f86a23cf5dd922b091e303c772942cc3837c42cb29",
       "origin": "ai"
@@ -109,7 +109,7 @@
       "origin": "ai"
     },
     "dataList[id=960504].desc": {
-      "pl": "przy 60% lub mniej HP Core, tura się kończy i wzorzec się zmienia\n- dezaktywuje pasywkę „Dimensional Escape”\n- dezaktywuje pasywkę „Trapped Dimensional Escape”\n- jeżeli żadne ramię nie jest zniszczone, co kilka tur używa potężnej Umiejętności",
+      "pl": "przy 60% lub mniej HP Core, tura się kończy i wzorzec się zmienia\n- dezaktywuje pasywkę „Wymiarowa Ucieczka”\n- dezaktywuje pasywkę „Uwięziona Wymiarowa Ucieczka”\n- jeżeli żadne ramię nie jest zniszczone, co kilka tur używa potężnej Umiejętności",
       "kr_sha256": "f2e00b49d325eceac6b8b32e510d823d59a27c082f3bc6d1bc5077e7f8a2c3bc",
       "en_sha256": "828a79578fc4d7c610e74a601efbfc2c01800bddeb7aa0916f34d708ea51636f",
       "origin": "ai"
@@ -121,7 +121,7 @@
       "origin": "ai"
     },
     "dataList[id=960601].desc": {
-      "pl": "jeżeli przeszła przez Hemorrhaging Dimension[TabExplain], zadaje +10% obrażeń",
+      "pl": "jeżeli przeszła przez Krwawiący Wymiar[TabExplain], zadaje +10% obrażeń",
       "kr_sha256": "3841d42eae97e312cd8f55abe3f1aacd9748f044d498ae71f95baf1ba6fb88c7",
       "en_sha256": "f125a0f1e05fff9d189a27168e9be593d8077b3cb09581af65298f49bbd11985",
       "origin": "ai"
@@ -133,7 +133,7 @@
       "origin": "ai"
     },
     "dataList[id=960701].desc": {
-      "pl": "jeżeli przeszła przez Poisonous Dimension[TabExplain], Korpus zyskuje +20% Maks. HP",
+      "pl": "jeżeli przeszła przez Wymiar Wrzącej Trucizny[TabExplain], Korpus zyskuje +20% Maks. HP",
       "kr_sha256": "a619ce324dd2ba943a8a2b15b01e49e89d8031172678b37b3f17df75a5f47042",
       "en_sha256": "e0e271b895b7bd327a3f2af0af1aadb80b53adcac6830d6ff5f518e8fb9af048",
       "origin": "ai"
@@ -145,7 +145,7 @@
       "origin": "ai"
     },
     "dataList[id=960801].desc": {
-      "pl": "Minimalna i Maksymalna Szybkość +1 po przejściu przez Tremoring Dimension[TabExplain]",
+      "pl": "Minimalna i Maksymalna Szybkość +1 po przejściu przez Nieustannie Wstrząsany Wymiar[TabExplain]",
       "kr_sha256": "7fbab83bc5551c3cded0d8db0e6ea9e77254f0381e01b6caed52f5c661a7009b",
       "en_sha256": "8fa50429a323b06be55f390007b498a5fb69b6f3f4563d1c0288321a53099061",
       "origin": "ai"
@@ -157,7 +157,7 @@
       "origin": "ai"
     },
     "dataList[id=960901].desc": {
-      "pl": "zyskuje +1 Moc Monet po przejściu przez Electrifying Dimension[TabExplain]",
+      "pl": "zyskuje +1 Moc Monet po przejściu przez Wymiar Emitujący Prąd[TabExplain]",
       "kr_sha256": "e551866cce1350f7176dd6bc7a73aae752f4da7699b03dd00f22543efb5c234f",
       "en_sha256": "dddaefb536a376c054d1590a78f35a68391a6ada0224cb08ce9c3da9a12daae5",
       "origin": "ai"
@@ -229,7 +229,7 @@
       "origin": "ai"
     },
     "dataList[id=961006].desc": {
-      "pl": "ginie, gdy Core Sign of Roses zostaje zabite",
+      "pl": "ginie, gdy Rdzeń Znaku Róż zostaje zabity",
       "kr_sha256": "0cd91d0f59d50f191eb1b4d04bf5749d2ec4f2d0e9f68684cc051605c38c289a",
       "en_sha256": "079ea1d7f1ac15c76bac3811bea7d2e19c03319b68611640c7472066fdbb18cd",
       "origin": "ai"
@@ -409,7 +409,7 @@
       "origin": "ai"
     },
     "dataList[id=961802].desc": {
-      "pl": "po uaktywnieniu Golden Time, zyskuje 2 [Vulnerable] na początku następnej tury",
+      "pl": "po uaktywnieniu Złotego Czasu, zyskuje 2 [Vulnerable] na początku następnej tury",
       "kr_sha256": "aa3d05808c6f823f835da896715ddd4cd2fc39fce395d04beb119029199b7245",
       "en_sha256": "10a04f51d52b431e740044cef812f7a1bc8366d6dc7a08b6f6f3633f8e0544d0",
       "origin": "ai"
@@ -661,7 +661,7 @@
       "origin": "ai"
     },
     "dataList[id=962303].desc": {
-      "pl": "gdy Steam Blaster zostaje zniszczony, całkowicie traci [Breath] wszystkich Części\npo zniszczeniu Steam Blastera, za każdym razem, gdy jednostka zyskuje [Breath], zyskuje 1 [Vulnerable] za każde zyskane [Breath]\npo zniszczeniu Steam Blastera, traci 1 [Breath] przy każdym użyciu Umiejętności ataku",
+      "pl": "gdy Miotacz Pary zostaje zniszczony, całkowicie traci [Breath] wszystkich Części\npo zniszczeniu Miotacza Pary, za każdym razem, gdy jednostka zyskuje [Breath], zyskuje 1 [Vulnerable] za każde zyskane [Breath]\npo zniszczeniu Miotacza Pary, traci 1 [Breath] przy każdym użyciu Umiejętności ataku",
       "kr_sha256": "d4f64d312e1dc50c2b10de4e4f3eab65f6750162bc24cf633bf3072fbb21bdb4",
       "en_sha256": "fcd7902df63f83b04fbeaa4e1cb7d0ff331104d2d72eb5703a7958f3ecf72f9d",
       "origin": "ai"
@@ -697,7 +697,7 @@
       "origin": "ai"
     },
     "dataList[id=962306].desc": {
-      "pl": "gdy Steam Blaster zostanie trafiony, traci 1 [Breath] i 1 Licznik [Breath]",
+      "pl": "gdy Miotacz Pary zostanie trafiony, traci 1 [Breath] i 1 Licznik [Breath]",
       "kr_sha256": "8dcf2c91ad2145de768c0a3bd8641cc7eabf9050e868b639b4dcf21d4e167fe2",
       "en_sha256": "e71bb5ac6bbc11d8a52be2a5af19e2714b554a4f36620f16ef5b40f81beddfd9",
       "origin": "ai"
@@ -757,7 +757,7 @@
       "origin": "ai"
     },
     "dataList[id=962403].desc": {
-      "pl": "przy 15% HP uruchamia następujące efekty:\n- co turę zyskuje 10 [Binding] i 1 [Reduction]\n- nowo przywołane Stare Parasole mają o 30% więcej HP\n- co turę używa „Cries Seeking Something” lub „Pleading Cries”",
+      "pl": "przy 15% HP uruchamia następujące efekty:\n- co turę zyskuje 10 [Binding] i 1 [Reduction]\n- nowo przywołane Stare Parasole mają o 30% więcej HP\n- co turę używa „Płacz Szukający Czegoś” lub „Błagalne Jęki”",
       "kr_sha256": "d504cc6b795475a4e6277d95918a5f67019f3e7df5624835c71d227488e2917e",
       "en_sha256": "1f491c3161891add4e77734edd7122c5965317e18a03707a45abf4ed397dd4ee",
       "origin": "ai"
@@ -805,7 +805,7 @@
       "origin": "ai"
     },
     "dataList[id=962501].desc": {
-      "pl": "gdy ta jednostka ginie na koniec Umiejętności Tożsamości, ta Tożsamość przywraca 10 Poczytalności i zyskuje 2 [Agility] w następnej turze\n\ngdy ta jednostka ginie, nakłada 1 [ShardOfUmbrella] i 2 [Binding] na wszystkie Części Drifting Fox",
+      "pl": "gdy ta jednostka ginie na koniec Umiejętności Tożsamości, ta Tożsamość przywraca 10 Poczytalności i zyskuje 2 [Agility] w następnej turze\n\ngdy ta jednostka ginie, nakłada 1 [ShardOfUmbrella] i 2 [Binding] na wszystkie Części Błędnego Lisa",
       "kr_sha256": "574b3265642fe4254c98223ed10567419d56d2699090668f50682a3fd05124aa",
       "en_sha256": "fe44e5bcb9b0125d6f28ee18e1fe6af8e067371374e49a9db28e1151d0aefe71",
       "origin": "ai"

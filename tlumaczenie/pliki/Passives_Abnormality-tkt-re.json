@@ -49,7 +49,7 @@
       "origin": "ai"
     },
     "dataList[id=123001].desc": {
-      "pl": "na koniec tury, jeżeli ta jednostka żyje, nakłada 1 [Protection] w następnej turze na losową Część The Time Ripper.",
+      "pl": "na koniec tury, jeżeli ta jednostka żyje, nakłada 1 [Protection] w następnej turze na losową Część Rozpruwacza Czasu.",
       "kr_sha256": "d8686bc6e22181a8639cc315aa0f90bbd214ec5502924694b11f48824204e072",
       "en_sha256": "12f0c38113f115a04e05396ad47c6923d877f08610d4b956ebb60b49330719c7",
       "origin": "ai"

@@ -39,7 +39,7 @@
 |      000 | Wataha Heishou - Gałąź Wei                                 |               6 | Żądza             | Rozdarcie, Zatonięcie            |
 |      000 | Pełnomocnik Wskaziciela - Rozkwitłe E.G.O:: Pełnomocnictwo |               7 | Żądza             | Oddech, Zatonięcie               |
 |      000 | Haute Couture:: Le Noir Menedżer marki                     |               8 | Pycha             | Ładowanie, Wstrząs               |
-|      000 | Fikser Biura Klin                                          | wydarzenie 9110 | Lenistwo          | Oddech, Wstrząs                  |
+|      000 | Fikser Biura Klina                                         | wydarzenie 9110 | Lenistwo          | Oddech, Wstrząs                  |
 
 ## Profile
 
@@ -2991,7 +2991,7 @@ Na początku walki za każdego 1 Sojusznika [Tożsamość Ładowania] na polu ws
 - **Zwycięstwo EX CLEAR:** ... An orderly conclusion, drawn exactly as foretold by fate. Verily, the Obsidian God's wisdom is vast.
 - **Porażka:** I... have followed the path of unerring order... and never veered off course... Even when... the price of that devotion... was to be my life...
 
-### 000 Fikser Biura Klin — Don Quixote
+### 000 Fikser Biura Klina — Don Quixote
 
 > Szesnasta Tożsamość Don Quixote
 
@@ -3017,7 +3017,7 @@ Na początku walki za każdego 1 Sojusznika [Tożsamość Ładowania] na polu ws
 |          3 | Lenistwo | Kłucie |          6 |         +7 |      1 |           +2 |    1 |
 
 *Od ulepszenia 1:* [Przy Użyciu] Zyskuje 3 [Oddech]  
-[Więź]: Przy Rezonansie z Umiejętnościami Fiksera Biura Klin Sinclaira uruchamia następujące efekty (1 raz na turę):  
+[Więź]: Przy Rezonansie z Umiejętnościami Fiksera Biura Klina Sinclaira uruchamia następujące efekty (1 raz na turę):  
 - [Przy Użyciu] Moc Starcia +1  
 - [Przy Użyciu] Zyskuje 1 [Ocena Pola Walki]  
 - [Przy Użyciu] Używa ostatniej monety ponownie  
@@ -3027,7 +3027,7 @@ Moneta 1: [Ponowne Użycie - Przy Trafieniu] Nakłada 1 [Klin - Sinclair]
 
 *Od ulepszenia 2:* [Przy Użyciu] Moc Końcowa +1 za każde 4 (suma własnej Mocy [Oddech] i Mocy [Wstrząs] celu) (maks. 2)  
 [Przy Użyciu] Zyskuje 4 [Oddech]  
-[Więź]: Przy Rezonansie z Umiejętnościami Fiksera Biura Klin Sinclaira uruchamia następujące efekty (1 raz na turę):  
+[Więź]: Przy Rezonansie z Umiejętnościami Fiksera Biura Klina Sinclaira uruchamia następujące efekty (1 raz na turę):  
 - [Przy Użyciu] Moc Starcia +2  
 - [Przy Użyciu] Zyskuje 1 [Ocena Pola Walki]  
 - [Przy Użyciu] Używa ostatniej monety ponownie  
@@ -3037,7 +3037,7 @@ Moneta 1: [Ponowne Użycie - Przy Trafieniu] Nakłada 1 [Klin - Sinclair]
 
 *Od ulepszenia 4:* [Przy Użyciu] Moc Końcowa +1 za każde 4 (suma własnej Mocy [Oddech] i Mocy [Wstrząs] celu) (maks. 3)  
 [Przy Użyciu] Zyskuje 4 [Oddech]  
-[Więź]: Przy Rezonansie z Umiejętnościami Fiksera Biura Klin Sinclaira uruchamia następujące efekty (1 raz na turę):  
+[Więź]: Przy Rezonansie z Umiejętnościami Fiksera Biura Klina Sinclaira uruchamia następujące efekty (1 raz na turę):  
 - [Przy Użyciu] Moc Starcia +2  
 - [Przy Użyciu] Zyskuje 1 [Ocena Pola Walki]  
 - [Przy Użyciu] Używa ostatniej monety ponownie  
@@ -3080,7 +3080,7 @@ Moneta 2: [Przy Trafieniu] Nakłada +2 Licznika [Wstrząs]
 
 *Od ulepszenia 3:* [Przy Użyciu] Jeżeli cel ma 6+ (suma własnej Mocy [Oddech] i Mocy [Wstrząs] celu), Moc Monet +1  
 [Przy Użyciu] Zyskuje 2 [Oddech]  
-[Więź]: Przy Rezonansie z Umiejętnościami Fiksera Biura Klin Sinclaira uruchamia następujące efekty (1 raz na turę):  
+[Więź]: Przy Rezonansie z Umiejętnościami Fiksera Biura Klina Sinclaira uruchamia następujące efekty (1 raz na turę):  
 - [Przy Użyciu] Moc Starcia +1  
 - [Przy Użyciu] Zyskuje 1 [Ocena Pola Walki]  
 - [Przy Użyciu] Zadaje +20% obrażeń  
@@ -3094,7 +3094,7 @@ Moneta 3: [Przy Trafieniu] Wywołuje [Wybuch Wstrząsu]. Zmniejsza Licznik [Wstr
 
 *Od ulepszenia 4:* [Przy Użyciu] Jeżeli cel ma 6+ (suma własnej Mocy [Oddech] i Mocy [Wstrząs] celu), Moc Monet +1  
 [Przy Użyciu] Zyskuje 2 [Oddech]  
-[Więź]: Przy Rezonansie z Umiejętnościami Fiksera Biura Klin Sinclaira uruchamia następujące efekty (1 raz na turę):  
+[Więź]: Przy Rezonansie z Umiejętnościami Fiksera Biura Klina Sinclaira uruchamia następujące efekty (1 raz na turę):  
 - [Przy Użyciu] Moc Starcia +3  
 - [Przy Użyciu] Zyskuje 1 [Ocena Pola Walki]  
 - [Przy Użyciu] Zadaje +40% obrażeń  
@@ -3117,13 +3117,13 @@ Moneta 3: [Przy Trafieniu] Wywołuje [Wybuch Wstrząsu]. Zmniejsza Licznik [Wstr
 Moc Starcia +1 za każde 2 [Klin - Sinclair] na celu (maks. 4)  
 [Przy Użyciu] Jeżeli cel ma 6+ (suma własnej Mocy [Oddech] i Mocy [Wstrząs] celu), Moc Monet +1  
 [Przy Użyciu] Zyskuje 2 [Oddech]  
-[Więź]: Przy Rezonansie z Umiejętnościami Fiksera Biura Klin Sinclaira uruchamia następujące efekty (1 raz na turę):  
+[Więź]: Przy Rezonansie z Umiejętnościami Fiksera Biura Klina Sinclaira uruchamia następujące efekty (1 raz na turę):  
 - [Przy Użyciu] Moc Starcia +1  
 - [Przy Użyciu] Zyskuje 1 [Ocena Pola Walki]  
 - [Przy Użyciu] Zadaje +30% obrażeń  
 [Wygrane Starcie] Nakłada 4 [Wstrząs] na celu i wywołuje [Wybuch Wstrząsu]  
 [Koniec Ataku] Całe [Klin - Sinclair] celu wygasa  
-[Koniec Ataku] Tożsamość sojusznicza Biura Klin — Szefowa Otis zyskuje 3 [Przewaga]  
+[Koniec Ataku] Tożsamość sojusznicza Biura Klina — Szefowa Otis zyskuje 3 [Przewaga]  
 Moneta 1: [Moneta Niezniszczalna]  
 Moneta 1: [Przy Trafieniu] Zyskuje 4 [Oddech]  
 Moneta 2: [Moneta Niezniszczalna]  
@@ -3141,13 +3141,13 @@ Moneta 3: [Przy Trafieniu] Wywołuje [Wybuch Wstrząsu] 2 razy. Zmniejsza Liczni
 Moc Starcia +1 za każde 2 [Klin - Sinclair] na celu (maks. 4)  
 [Przy Użyciu] Jeżeli cel ma 6+ (suma własnej Mocy [Oddech] i Mocy [Wstrząs] celu), Moc Monet +1  
 [Przy Użyciu] Zyskuje 2 [Oddech]  
-[Więź]: Przy Rezonansie z Umiejętnościami Fiksera Biura Klin Sinclaira uruchamia następujące efekty (1 raz na turę):  
+[Więź]: Przy Rezonansie z Umiejętnościami Fiksera Biura Klina Sinclaira uruchamia następujące efekty (1 raz na turę):  
 - [Przy Użyciu] Moc Starcia +3  
 - [Przy Użyciu] Zyskuje 1 [Ocena Pola Walki]  
 - [Przy Użyciu] Zadaje +50% obrażeń  
 [Wygrane Starcie] Nakłada 4 [Wstrząs] na celu i wywołuje [Wybuch Wstrząsu]  
 [Koniec Ataku] Całe [Klin - Sinclair] celu wygasa  
-[Koniec Ataku] Tożsamość sojusznicza Biura Klin — Szefowa Otis zyskuje 3 [Przewaga]  
+[Koniec Ataku] Tożsamość sojusznicza Biura Klina — Szefowa Otis zyskuje 3 [Przewaga]  
 Moneta 1: [Moneta Niezniszczalna]  
 Moneta 1: [Przy Trafieniu] Zyskuje 4 [Oddech]  
 Moneta 2: [Moneta Niezniszczalna]  
@@ -3188,10 +3188,10 @@ Moneta 3: [Przy Trafieniu] Wywołuje [Wybuch Wstrząsu] 2 razy. Zmniejsza Liczni
 *od ulepszenia 1*
 
 W oknie składu drużyny:  
-- Przy wybraniu Fiksera Biura Klin Don Quixote Tożsamość Sinclaira zostaje automatycznie ustawiona jako Fikser Biura Klin Sinclair  
-- Przy odłożeniu Fiksera Biura Klin Sinclair automatycznie zostaje ustawiona ostatnio wybrana Tożsamość Sinclaira, która nie jest Fikserem Biura Klin Don Quixote (jeżeli w momencie wejścia do okna składu drużyny wybraną Tożsamością był już Fikser Biura Klin Don Quixote, po odłożeniu tej Tożsamości automatycznie ustawia się Grzesznik LCB Don Quixote)  
+- Przy wybraniu Fiksera Biura Klina Don Quixote Tożsamość Sinclaira zostaje automatycznie ustawiona jako Fikser Biura Klina Sinclair  
+- Przy odłożeniu Fiksera Biura Klina Sinclair automatycznie zostaje ustawiona ostatnio wybrana Tożsamość Sinclaira, która nie jest Fikserem Biura Klina Don Quixote (jeżeli w momencie wejścia do okna składu drużyny wybraną Tożsamością był już Fikser Biura Klina Don Quixote, po odłożeniu tej Tożsamości automatycznie ustawia się Grzesznik LCB Don Quixote)  
   
-Od początku tury do rozpoczęcia walki: jeżeli Szybkość tej jednostki jest niższa niż Szybkość sojuszniczej Tożsamości Fiksera Biura Klin Sinclair, jej Szybkość rośnie do ich zrównania (efekt nie działa, gdy którakolwiek z tych Tożsamości ma -45 Poczytalności albo jest pod efektem blokującym Szybkość)
+Od początku tury do rozpoczęcia walki: jeżeli Szybkość tej jednostki jest niższa niż Szybkość sojuszniczej Tożsamości Fiksera Biura Klina Sinclair, jej Szybkość rośnie do ich zrównania (efekt nie działa, gdy którakolwiek z tych Tożsamości ma -45 Poczytalności albo jest pod efektem blokującym Szybkość)
 
 #### Pasywka bojowa: Wbijanie Klinu
 
@@ -3208,21 +3208,21 @@ Jeżeli spełniony jest dowolny z poniższych warunków, nakłada 1 [Klin - Don 
 *od ulepszenia 1*
 
 Gdy sojusznicza Tożsamość Fikserki Biura Świtu Faust użyje Umiejętności „Rozczłonkowanie w Południe”, moneta 1 tej Umiejętności zyskuje poniższe efekty (1 raz na turę):  
-- [Więź]: Fikser Biura Klin Don Quixote  
+- [Więź]: Fikser Biura Klina Don Quixote  
 · [Przy Trafieniu] Nakłada 2 [Podpalenie] i zwiększa Licznik [Podpalenie] o 2  
 · [Przy Trafieniu] Nakłada 2 [Wstrząs]  
 · [Przy Trafieniu] Nakłada 1 [Klin - Don Quixote]  
-· [Przy Trafieniu] Tożsamość sojusznicza Biura Klin — Szefowa Otis zyskuje 1 [Braterstwo Świtu]
+· [Przy Trafieniu] Tożsamość sojusznicza Biura Klina — Szefowa Otis zyskuje 1 [Braterstwo Świtu]
 
 #### Pasywka bojowa: Ho, Młody Sinclairze! Trzymaj Krok!!
 
 *od ulepszenia 2*
 
 W oknie składu drużyny:  
-- Przy wybraniu Fiksera Biura Klin Don Quixote Tożsamość Sinclaira zostaje automatycznie ustawiona jako Fikser Biura Klin Sinclair  
-- Przy odłożeniu Fiksera Biura Klin Sinclair automatycznie zostaje ustawiona ostatnio wybrana Tożsamość Sinclaira, która nie jest Fikserem Biura Klin Don Quixote (jeżeli w momencie wejścia do okna składu drużyny wybraną Tożsamością był już Fikser Biura Klin Don Quixote, po odłożeniu tej Tożsamości automatycznie ustawia się Grzesznik LCB Don Quixote)  
+- Przy wybraniu Fiksera Biura Klina Don Quixote Tożsamość Sinclaira zostaje automatycznie ustawiona jako Fikser Biura Klina Sinclair  
+- Przy odłożeniu Fiksera Biura Klina Sinclair automatycznie zostaje ustawiona ostatnio wybrana Tożsamość Sinclaira, która nie jest Fikserem Biura Klina Don Quixote (jeżeli w momencie wejścia do okna składu drużyny wybraną Tożsamością był już Fikser Biura Klina Don Quixote, po odłożeniu tej Tożsamości automatycznie ustawia się Grzesznik LCB Don Quixote)  
   
-Od początku tury do rozpoczęcia walki: jeżeli Szybkość tej jednostki jest niższa niż Szybkość sojuszniczej Tożsamości Fiksera Biura Klin Sinclair, jej Szybkość rośnie do ich zrównania (efekt nie działa, gdy którakolwiek z tych Tożsamości ma -45 Poczytalności albo jest pod efektem blokującym Szybkość)
+Od początku tury do rozpoczęcia walki: jeżeli Szybkość tej jednostki jest niższa niż Szybkość sojuszniczej Tożsamości Fiksera Biura Klina Sinclair, jej Szybkość rośnie do ich zrównania (efekt nie działa, gdy którakolwiek z tych Tożsamości ma -45 Poczytalności albo jest pod efektem blokującym Szybkość)
 
 #### Pasywka bojowa: Wbijanie Klinu
 
@@ -3239,11 +3239,11 @@ Jeżeli spełniony jest dowolny z poniższych warunków, nakłada 1 [Klin - Don 
 *od ulepszenia 2*
 
 Gdy sojusznicza Tożsamość Fikserki Biura Świtu Faust użyje Umiejętności „Rozczłonkowanie w Południe”, moneta 1 tej Umiejętności zyskuje poniższe efekty (1 raz na turę):  
-- [Więź]: Fikser Biura Klin Don Quixote  
+- [Więź]: Fikser Biura Klina Don Quixote  
 · [Przy Trafieniu] Nakłada 2 [Podpalenie] i zwiększa Licznik [Podpalenie] o 2  
 · [Przy Trafieniu] Nakłada 2 [Wstrząs]  
 · [Przy Trafieniu] Nakłada 1 [Klin - Don Quixote]  
-· [Przy Trafieniu] Tożsamość sojusznicza Biura Klin — Szefowa Otis zyskuje 1 [Braterstwo Świtu]
+· [Przy Trafieniu] Tożsamość sojusznicza Biura Klina — Szefowa Otis zyskuje 1 [Braterstwo Świtu]
 
 #### Pasywka bojowa: Łowcy Miasta
 
@@ -3258,10 +3258,10 @@ Przy ponad 20 Mocy [Oddech] podstawowe Umiejętności zadają +(nadwyżka)% wię
 *od ulepszenia 4*
 
 W oknie składu drużyny:  
-- Przy wybraniu Fiksera Biura Klin Don Quixote Tożsamość Sinclaira zostaje automatycznie ustawiona jako Fikser Biura Klin Sinclair  
-- Przy odłożeniu Fiksera Biura Klin Sinclair automatycznie zostaje ustawiona ostatnio wybrana Tożsamość Sinclaira, która nie jest Fikserem Biura Klin Don Quixote (jeżeli w momencie wejścia do okna składu drużyny wybraną Tożsamością był już Fikser Biura Klin Don Quixote, po odłożeniu tej Tożsamości automatycznie ustawia się Grzesznik LCB Don Quixote)  
+- Przy wybraniu Fiksera Biura Klina Don Quixote Tożsamość Sinclaira zostaje automatycznie ustawiona jako Fikser Biura Klina Sinclair  
+- Przy odłożeniu Fiksera Biura Klina Sinclair automatycznie zostaje ustawiona ostatnio wybrana Tożsamość Sinclaira, która nie jest Fikserem Biura Klina Don Quixote (jeżeli w momencie wejścia do okna składu drużyny wybraną Tożsamością był już Fikser Biura Klina Don Quixote, po odłożeniu tej Tożsamości automatycznie ustawia się Grzesznik LCB Don Quixote)  
   
-Od początku tury do rozpoczęcia walki: jeżeli Szybkość tej jednostki jest niższa niż Szybkość sojuszniczej Tożsamości Fiksera Biura Klin Sinclair, jej Szybkość rośnie do ich zrównania (efekt nie działa, gdy którakolwiek z tych Tożsamości ma -45 Poczytalności albo jest pod efektem blokującym Szybkość)
+Od początku tury do rozpoczęcia walki: jeżeli Szybkość tej jednostki jest niższa niż Szybkość sojuszniczej Tożsamości Fiksera Biura Klina Sinclair, jej Szybkość rośnie do ich zrównania (efekt nie działa, gdy którakolwiek z tych Tożsamości ma -45 Poczytalności albo jest pod efektem blokującym Szybkość)
 
 #### Pasywka bojowa: Wbijanie Klinu
 
@@ -3278,11 +3278,11 @@ Jeżeli spełniony jest dowolny z poniższych warunków, nakłada 1 [Klin - Don 
 *od ulepszenia 4*
 
 Gdy sojusznicza Tożsamość Fikserki Biura Świtu Faust użyje Umiejętności „Rozczłonkowanie w Południe”, moneta 1 tej Umiejętności zyskuje poniższe efekty (1 raz na turę):  
-- [Więź]: Fikser Biura Klin Don Quixote  
+- [Więź]: Fikser Biura Klina Don Quixote  
 · [Przy Trafieniu] Nakłada 2 [Podpalenie] i zwiększa Licznik [Podpalenie] o 2  
 · [Przy Trafieniu] Nakłada 2 [Wstrząs]  
 · [Przy Trafieniu] Nakłada 1 [Klin - Don Quixote]  
-· [Przy Trafieniu] Tożsamość sojusznicza Biura Klin — Szefowa Otis zyskuje 1 [Braterstwo Świtu]
+· [Przy Trafieniu] Tożsamość sojusznicza Biura Klina — Szefowa Otis zyskuje 1 [Braterstwo Świtu]
 
 #### Pasywka bojowa: Łowcy Miasta
 

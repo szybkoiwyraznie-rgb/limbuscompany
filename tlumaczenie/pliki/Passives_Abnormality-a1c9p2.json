@@ -13,7 +13,7 @@
       "origin": "ai"
     },
     "dataList[id=132002].desc": {
-      "pl": "gdy Część Skrzydeł zostaje zniszczona, nakłada ostatniemu atakującemu [MRcAiBb] równy Licznikowi [MRcAiBa], po czym wszystkie [MRcAiBa] tej jednostki wygasają.\n\nprzy użyciu „Ardor Blossom Star” z liczbą [MRcAiBa] równą 0, dodatkowo używa „Stoke the Flames”",
+      "pl": "gdy Część Skrzydeł zostaje zniszczona, nakłada ostatniemu atakującemu [MRcAiBb] równy Licznikowi [MRcAiBa], po czym wszystkie [MRcAiBa] tej jednostki wygasają.\n\nprzy użyciu „Gwiazda Płomiennego Kwiatu” z liczbą [MRcAiBa] równą 0, dodatkowo używa „Rozdmuchanie Płomieni”",
       "kr_sha256": "2d361cefb0c6be1f1771b09f199c87ee45c1766e40047f1d35df24dce83c8709",
       "en_sha256": "7ab8f2e54f89c4d950c831b45e9a9a15d24cadecf71fde9103983fc0989e3bf4",
       "origin": "ai"
@@ -97,7 +97,7 @@
       "origin": "ai"
     },
     "dataList[id=132103].desc": {
-      "pl": "po użyciu „Coil Up”, jeżeli Tarcza została zużyta, zużywa wszystkie [SelfCharge]\nwszystkie Części przechodzą w Przełamanie w następnej turze",
+      "pl": "po użyciu „Zwinięcie w Kłębek”, jeżeli Tarcza została zużyta, zużywa wszystkie [SelfCharge]\nwszystkie Części przechodzą w Przełamanie w następnej turze",
       "kr_sha256": "9b8e6749a40cfdfec006f45d661dd060e5b1609ab26263dac78c72599f075524",
       "en_sha256": "02e950a2c2afc2183685ea3ac1b87c844ad7632c6a96050626744f4a69b0b0af",
       "origin": "ai"

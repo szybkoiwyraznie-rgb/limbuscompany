@@ -2244,7 +2244,7 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 25% zadanych ob
 - przy 5 lub mniej Liczników: w następnej turze zyskuje 1 [Spętanie], 1 [Wrażliwość] i 1 [Spadek Poziomu Ataku] za każde (6 - Liczników)
 - przy więcej niż 5 Liczników: w następnej turze zyskuje 2 [Wzrost Poziomu Ataku] i 2 [Wzrost Poziomu Obrony] za każde (Liczników - 5)
 - **Nie Wolno Tracić Krwi** — zmienia wzorzec, gdy [Zmagazynowana Krew] po raz pierwszy spadnie do 0
-ustawia Szybkość jednostki na 10 przy użyciu Umiejętności „I Am... The Prince... of the Parade...!”
+ustawia Szybkość jednostki na 10 przy użyciu Umiejętności „Jestem... Księciem... tej Parady...!”
 - **Szał Księcia** — gdy HP jednostki spadnie do 30%, zyskuje [Krwawa Żądza]
 - **Glewia z Twardej Krwi** — cel: jednostka z najwyższą sumą Siły [Krwawienie] i Licznika
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 2% Maks. HP
@@ -2615,7 +2615,7 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych ob
 - przy 5 lub mniej Liczników: w następnej turze zyskuje 1 [Spętanie], 1 [Wrażliwość] i 1 [Spadek Poziomu Ataku] za każde (6 - Liczników)
 - przy więcej niż 5 Liczników: w następnej turze zyskuje 2 [Wzrost Poziomu Ataku] i 2 [Wzrost Poziomu Obrony] za każde (Liczników - 5)
 - **Nie Wolno Tracić Krwi** — zmienia wzorzec, gdy [Zmagazynowana Krew] po raz pierwszy spadnie do 0
-ustawia Szybkość jednostki na 10 przy użyciu Umiejętności „I Am... The Prince... of the Parade...!”
+ustawia Szybkość jednostki na 10 przy użyciu Umiejętności „Jestem... Księciem... tej Parady...!”
 - **Szał Księcia** — gdy HP jednostki spadnie do 30%, zyskuje [Krwawa Żądza]
 - **Glewia z Twardej Krwi** — cel: jednostka z najwyższą sumą Siły [Krwawienie] i Licznika
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 2% Maks. HP
@@ -5851,7 +5851,7 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 25% zadanych ob
 - przy 5 lub mniej Liczników: w następnej turze zyskuje 1 [Spętanie], 1 [Wrażliwość], 1 [Spadek Poziomu Ataku] i traci 5 SP za każde (6 - Liczników) (ten efekt nie może obniżyć SP jednostki poniżej -20)
 - przy więcej niż 5 Liczników: w następnej turze zyskuje 1 [Wzrost Poziomu Ataku], 1 [Wzrost Poziomu Obrony] i przywraca 8 SP za każde (Liczników - 5) (ten efekt nie może podnieść SP jednostki powyżej 30)
 - **Nie Wolno Tracić Krwi** — zmienia wzorzec, gdy [Zmagazynowana Krew] po raz pierwszy spadnie do 0
-ustawia Szybkość jednostki na 10 przy użyciu Umiejętności „I Am... The Prince... of the Parade...!”
+ustawia Szybkość jednostki na 10 przy użyciu Umiejętności „Jestem... Księciem... tej Parady...!”
 - **Szał Księcia** — gdy HP jednostki spadnie do 30%, zyskuje [Krwawa Żądza]
 - **Glewia z Twardej Krwi** — cel: jednostka z najwyższą sumą Siły [Krwawienie] i Licznika
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 2% Maks. HP

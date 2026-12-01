@@ -19,7 +19,7 @@
       "origin": "ai"
     },
     "dataList[id=139001].levelList[level=1].name": {
-      "pl": "Downward Slam",
+      "pl": "Rozbicie",
       "kr_sha256": "da2b793754905366d755c754f52f0bfc32bebd558d664e9447b59ed41045085e",
       "en_sha256": "5b180dc7cc325d7f3f211dee9f4ea37de9427398fefe1e9eb22ffa313ae843db",
       "origin": "ai"
@@ -43,7 +43,7 @@
       "origin": "ai"
     },
     "dataList[id=139002].levelList[level=1].name": {
-      "pl": "Downward Slam",
+      "pl": "Rozbicie",
       "kr_sha256": "da2b793754905366d755c754f52f0bfc32bebd558d664e9447b59ed41045085e",
       "en_sha256": "5b180dc7cc325d7f3f211dee9f4ea37de9427398fefe1e9eb22ffa313ae843db",
       "origin": "ai"
@@ -2251,7 +2251,7 @@
       "origin": "ai"
     },
     "dataList[id=140801].levelList[level=1].name": {
-      "pl": "Brush Wounds",
+      "pl": "Przeszarpnięcie Ran",
       "kr_sha256": "b20806e19382ccc584bf967557b80d438a65264e43c99d8eeaac7b0fa0ffea33",
       "en_sha256": "8c504685be9f9d42da5ae9c4dfc2a1883b8def8a2ddc17d80bb1e1be3e84bba5",
       "origin": "ai"
@@ -2443,13 +2443,13 @@
       "origin": "ai"
     },
     "dataList[id=140906].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] jeżeli ta jednostka zaatakowała Fairy Wine, w następnej turze stosuje następujące efekty:\n- przywraca 10% HP\n- zyskuje 2 [Enhancement]\n- zyskuje 2 [Agility]\n- zyskuje 2 [Protection]",
+      "pl": "[OnSucceedAttack] jeżeli ta jednostka zaatakowała Wino Wróżek, w następnej turze stosuje następujące efekty:\n- przywraca 10% HP\n- zyskuje 2 [Enhancement]\n- zyskuje 2 [Agility]\n- zyskuje 2 [Protection]",
       "kr_sha256": "dc1aa6ca56ed1f58868f45bd0e756c8554dbbe8efc21ad56d5e4044ae44564d8",
       "en_sha256": "244a502924404e3bd71a11f22ae59ac31727c59eae77b1dcbbf9d9db31f2ed2d",
       "origin": "ai"
     },
     "dataList[id=140906].levelList[level=1].desc": {
-      "pl": "priorytet: Fairy Wine",
+      "pl": "priorytet: Wino Wróżek",
       "kr_sha256": "b7e2f4382f7622414a47add9fe91f6f4f9cc68dd1f6501f4ca0dd4b42a448193",
       "en_sha256": "a66cb812bcf15f8c31dbb14f48a30c7e052c975fb157aeb9daf9655328d5f4a7",
       "origin": "ai"

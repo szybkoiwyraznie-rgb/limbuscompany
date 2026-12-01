@@ -355,7 +355,7 @@
       "origin": "ai"
     },
     "dataList[id=854204].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] jeżeli cel ma 5+ <sprite name=\"Tipsiness\"><color=#a16a3b><u><link=\"TipsinessRail\">Pijackiego Nastroju</link></u></color>, zadaje 0 obrażeń.\nFairy Gentleman przechodzi w stan Przełamania w następnej turze.",
+      "pl": "[OnSucceedAttack] jeżeli cel ma 5+ <sprite name=\"Tipsiness\"><color=#a16a3b><u><link=\"TipsinessRail\">Pijackiego Nastroju</link></u></color>, zadaje 0 obrażeń.\nWróżkowy Dżentelmen przechodzi w stan Przełamania w następnej turze.",
       "kr_sha256": "26a376f52f640255d4a0a0a86cf05e7fecf6a3fc87bbbb1e8b88437a95d4678a",
       "en_sha256": "2828ef4d93a27abb026e1d15d013f6e75e95341464a894c579c4b02931bdb946",
       "origin": "ai"
@@ -403,7 +403,7 @@
       "origin": "ai"
     },
     "dataList[id=854206].levelList[level=1].desc": {
-      "pl": "[StartBattle] przywołuje Fairy Wine w następnej turze\n[DefeatDuel] Fairy Wine zostaje przywołane z 70% HP",
+      "pl": "[StartBattle] przywołuje Wino Wróżek w następnej turze\n[DefeatDuel] Wino Wróżek zostaje przywołane z 70% HP",
       "kr_sha256": "45df93735e9acd77417fcd62976fe7090728f00216cc7fad129378bff17a97fa",
       "en_sha256": "ff67031a3beec5b6dac1acff786670b7c365c3796f34dc2106d47afc00fa7e41",
       "origin": "ai"
@@ -607,7 +607,7 @@
       "origin": "ai"
     },
     "dataList[id=854501].levelList[level=1].name": {
-      "pl": "Brush Wounds",
+      "pl": "Przeszarpnięcie Ran",
       "kr_sha256": "b20806e19382ccc584bf967557b80d438a65264e43c99d8eeaac7b0fa0ffea33",
       "en_sha256": "8c504685be9f9d42da5ae9c4dfc2a1883b8def8a2ddc17d80bb1e1be3e84bba5",
       "origin": "ai"
@@ -667,7 +667,7 @@
       "origin": "ai"
     },
     "dataList[id=854504].levelList[level=1].desc": {
-      "pl": "[StartBattle] przywołuje Refracted Clover w następnej turze.\n[DefeatDuel] Refracted Clover zostaje przywołane z 50% HP.",
+      "pl": "[StartBattle] przywołuje Załamany Clover w następnej turze.\n[DefeatDuel] Załamany Clover zostaje przywołany z 50% HP.",
       "kr_sha256": "26cbb9624105047843289d16e9179182bbe61e7b9b05cba8bc4edd9485d69abf",
       "en_sha256": "1768845cad0a00fc6391369fc3cebdeff784eb91f3e1947c9b1d0767b2f376f0",
       "origin": "ai"
@@ -763,7 +763,7 @@
       "origin": "ai"
     },
     "dataList[id=854704].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] jeżeli cel ma 5+ <sprite name=\"Tipsiness\"><color=#a16a3b><u><link=\"TipsinessRail\">Pijackiego Nastroju</link></u></color>, zadaje 0 obrażeń.\nFairy Gentleman przechodzi w stan Przełamania w następnej turze.",
+      "pl": "[OnSucceedAttack] jeżeli cel ma 5+ <sprite name=\"Tipsiness\"><color=#a16a3b><u><link=\"TipsinessRail\">Pijackiego Nastroju</link></u></color>, zadaje 0 obrażeń.\nWróżkowy Dżentelmen przechodzi w stan Przełamania w następnej turze.",
       "kr_sha256": "26a376f52f640255d4a0a0a86cf05e7fecf6a3fc87bbbb1e8b88437a95d4678a",
       "en_sha256": "2828ef4d93a27abb026e1d15d013f6e75e95341464a894c579c4b02931bdb946",
       "origin": "ai"
@@ -811,7 +811,7 @@
       "origin": "ai"
     },
     "dataList[id=854706].levelList[level=1].desc": {
-      "pl": "[StartBattle] przywołuje Fairy Wine w następnej turze\n[DefeatDuel] Fairy Wine zostaje przywołane z 50% HP",
+      "pl": "[StartBattle] przywołuje Wino Wróżek w następnej turze\n[DefeatDuel] Wino Wróżek zostaje przywołane z 50% HP",
       "kr_sha256": "ea02f88dd1d9395cb44f2693e322af152e60efd013c8fdfd26e6c12db8c0a1d6",
       "en_sha256": "8f1926eed1e7f5eb54eb04c4d81b487b8a3b26e62b49bbc83a7fc4eb81fbffa8",
       "origin": "ai"

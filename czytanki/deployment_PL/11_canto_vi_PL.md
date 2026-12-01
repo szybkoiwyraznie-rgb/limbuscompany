@@ -5678,10 +5678,10 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 - **Wstręt do Siebie** — wszystkie Umiejętności wskazują Heathcliffa jako cel.
 jeżeli Heathcliff ginie, ta jednostka wygrywa walkę.
 - **Wybuchowe Emocje** — gdy ta jednostka ma efekty Afinności typu „Explosive”: staje się podatna na odpowiadające Afinności i odporniejsza na wszystkie pozostałe Afinności; przy trafieniu zyskuje specjalny efekt.
-- **Rozlewające się Emocje** — gdy sojusznik z efektem Explosive Emotions tej samej Afinności co ta jednostka ginie: jednostka traci swój efekt Explosive Emotions, zabija wszystkich pozostałych sojuszników i zyskuje [Głęboka Żałoba] w następnej turze.
-wszyscy Grzesznicy zyskują efekt odpowiednich Explosive Emotions i ochronę przed odpowiadającą Afinnością.
-- **Nagromadzona Uraza** — gdy ta jednostka ma efekt Explosive Emotions, Afinność wszystkich Umiejętności zmienia się na odpowiadającą Afinność.
-nawet po wygaśnięciu efektu Explosive Emotions zmienione Afinności Umiejętności pozostają do końca Fazy.
+- **Rozlewające się Emocje** — gdy sojusznik z efektem Wybuchowych Emocji tej samej Afinności co ta jednostka ginie: jednostka traci swój efekt Wybuchowych Emocji, zabija wszystkich pozostałych sojuszników i zyskuje [Głęboka Żałoba] w następnej turze.
+wszyscy Grzesznicy zyskują efekt odpowiednich Wybuchowych Emocji i ochronę przed odpowiadającą Afinnością.
+- **Nagromadzona Uraza** — gdy ta jednostka ma efekt Wybuchowych Emocji, Afinność wszystkich Umiejętności zmienia się na odpowiadającą Afinność.
+nawet po wygaśnięciu efektu Wybuchowych Emocji zmienione Afinności Umiejętności pozostają do końca Fazy.
 - **Trwająca Zemsta** — przybiera nowy wzorzec przy 75% i 35% Maks. HP.
 przy zmianie wzorca zmniejsza o połowę Siłę i Licznik każdego negatywnego efektu należącego do tej jednostki
 - **Wrogość** — jeżeli aktualne HP celu jest wyższe niż HP tej jednostki, Moc Starcia +2 i zadaje +20% obrażeń

@@ -25,7 +25,7 @@
       "origin": "ai"
     },
     "dataList[id=853903].desc": {
-      "pl": "przy 15% HP, co turę zyskuje 10 Spętania i 1 Spadek Mocy Ataku\nnowo przywołane Stare Parasole mają o 30% więcej HP. co turę używa 'Cries Seeking Something'.",
+      "pl": "przy 15% HP, co turę zyskuje 10 Spętania i 1 Spadek Mocy Ataku\nnowo przywołane Stare Parasole mają o 30% więcej HP. co turę używa 'Płacz Szukający Czegoś'.",
       "kr_sha256": "bd1f053e77fc4b9292cef031ef34561e2879dcbe59ee9e3005df620b01c2bd20",
       "en_sha256": "3e6c3c499547c2514bd6a7f3abcc108b91a6f96677b727b8b68b16858498e645",
       "origin": "ai"
@@ -73,7 +73,7 @@
       "origin": "ai"
     },
     "dataList[id=854001].desc": {
-      "pl": "gdy ta jednostka zostaje pokonana, pokonująca ją jednostka zyskuje 2 Pośpiechu w następnej turze.\nwszystkie Części Drifting Fox otrzymują 2 Spętania.\nnakłada 1 Odłamki Parasola na Drifting Fox.",
+      "pl": "gdy ta jednostka zostaje pokonana, pokonująca ją jednostka zyskuje 2 Pośpiechu w następnej turze.\nwszystkie Części Błędnego Lisa otrzymują 2 Spętania.\nnakłada 1 Odłamki Parasola na Błędnego Lisa.",
       "kr_sha256": "70391ebd9889ed384d40173be7c1bf99c4d9ee38ce984cf30d87df7dbc852f2a",
       "en_sha256": "ae4a9f5066bfd273e629f4589fb3adc909d4f815337bf05b03df1ef48a7755b4",
       "origin": "ai"
@@ -157,7 +157,7 @@
       "origin": "ai"
     },
     "dataList[id=854202].desc": {
-      "pl": "gdy Fairy Wine jest na polu, wszystkie Części zyskują 5 <sprite name=\"Binding\"><color=#e30000><u><link=\"Binding\">Spętania</link></u></color>",
+      "pl": "gdy Wino Wróżek jest na polu, wszystkie Części zyskują 5 <sprite name=\"Binding\"><color=#e30000><u><link=\"Binding\">Spętania</link></u></color>",
       "kr_sha256": "6869b1a2ac632f2f282b0919119c10f714812fe8ba6f544e522d686e74562196",
       "en_sha256": "c4f2f276fccb76b65bcaed9ba8ed1f1d40c1ca6d8962a707cba594fcb4da3cd6",
       "origin": "ai"
@@ -193,7 +193,7 @@
       "origin": "ai"
     },
     "dataList[id=854301].desc": {
-      "pl": "gdy pokonane przez Tożsamość, nakłada 5 Pijackiego Nastroju wszystkim Tożsamościom w następnej turze.\njeżeli nie pokonane, Fairy Gentleman przywraca 10% HP i zyskuje 2 Wzrost Mocy Ataku, 2 Pośpiechu i 2 Ochrony w następnej turze.\nwygasa na koniec tury",
+      "pl": "gdy pokonane przez Tożsamość, nakłada 5 Pijackiego Nastroju wszystkim Tożsamościom w następnej turze.\njeżeli nie pokonane, Wróżkowy Dżentelmen przywraca 10% HP i zyskuje 2 Wzrost Mocy Ataku, 2 Pośpiechu i 2 Ochrony w następnej turze.\nwygasa na koniec tury",
       "kr_sha256": "0256bc6d6173e32736e1ce84ad0e8efa60d25db7dcbd882eda0148226f64dd5c",
       "en_sha256": "7a2ab0344c8c76686cfb1f8c39a2937a72bcfee49baa973e7ba9e4ac9e24555e",
       "origin": "ai"
@@ -289,7 +289,7 @@
       "origin": "ai"
     },
     "dataList[id=854601].desc": {
-      "pl": "stosuje następujące efekty na Fairy-Long-Legs i Fairy Gentleman:\n- na początku tury: zyskuje 3 HP Healing Boost i 1 Wzrost Mocy Ataku\n- jeżeli Clover przetrwa 4+ tury, dodatkowo zyskuje 1 Wzrost Mocy Ataku i 2 Wzrost Obrażeń",
+      "pl": "stosuje następujące efekty na Długonogą Wróżkę i Wróżkowego Dżentelmena:\n- na początku tury: zyskuje 3 HP Healing Boost i 1 Wzrost Mocy Ataku\n- jeżeli Clover przetrwa 4+ tury, dodatkowo zyskuje 1 Wzrost Mocy Ataku i 2 Wzrost Obrażeń",
       "kr_sha256": "cdc6af03c038f6dbf3a4dcecbd1a8cb368e5694d6b4f685d2c3cd82e55a41483",
       "en_sha256": "bab71e04267c46bc0940f29d64da93a1a46c99a051aa7b063b818516986ab2b0",
       "origin": "ai"
@@ -313,7 +313,7 @@
       "origin": "ai"
     },
     "dataList[id=854702].desc": {
-      "pl": "gdy Fairy Wine jest na polu, wszystkie Części zyskują 5 <sprite name=\"Binding\"><color=#e30000><u><link=\"Binding\">Spętania</link></u></color>",
+      "pl": "gdy Wino Wróżek jest na polu, wszystkie Części zyskują 5 <sprite name=\"Binding\"><color=#e30000><u><link=\"Binding\">Spętania</link></u></color>",
       "kr_sha256": "d6a6b5303a9f3dea111dbdf3279beb9d07e5d8fdb72ec31d96b5f5af227dfe46",
       "en_sha256": "c4f2f276fccb76b65bcaed9ba8ed1f1d40c1ca6d8962a707cba594fcb4da3cd6",
       "origin": "ai"
@@ -349,7 +349,7 @@
       "origin": "ai"
     },
     "dataList[id=854801].desc": {
-      "pl": "gdy pokonane przez Tożsamość, nakłada 5 Pijackiego Nastroju wszystkim Tożsamościom w następnej turze.\njeżeli nie pokonane, Fairy Gentleman przywraca 10% HP i zyskuje 2 Wzrost Mocy Ataku, 2 Pośpiechu i 2 Ochrony w następnej turze.\nwygasa na koniec tury",
+      "pl": "gdy pokonane przez Tożsamość, nakłada 5 Pijackiego Nastroju wszystkim Tożsamościom w następnej turze.\njeżeli nie pokonane, Wróżkowy Dżentelmen przywraca 10% HP i zyskuje 2 Wzrost Mocy Ataku, 2 Pośpiechu i 2 Ochrony w następnej turze.\nwygasa na koniec tury",
       "kr_sha256": "0256bc6d6173e32736e1ce84ad0e8efa60d25db7dcbd882eda0148226f64dd5c",
       "en_sha256": "7a2ab0344c8c76686cfb1f8c39a2937a72bcfee49baa973e7ba9e4ac9e24555e",
       "origin": "ai"
@@ -517,7 +517,7 @@
       "origin": "ai"
     },
     "dataList[id=855102].desc": {
-      "pl": "po uaktywnieniu Golden Time, zyskuje 2 Wrażliwości na początku tury.",
+      "pl": "po uaktywnieniu Złotego Czasu, zyskuje 2 Wrażliwości na początku tury.",
       "kr_sha256": "e693fbe5f057563593784394c216306c828e28157095ead7eeb54d2d9387a572",
       "en_sha256": "790333e14c2b19f962a7d1c662d08f628373a70817966fa19c00856ad7c80231",
       "origin": "ai"
@@ -589,7 +589,7 @@
       "origin": "ai"
     },
     "dataList[id=855503].desc": {
-      "pl": "gdy Steam Blaster zostaje zniszczony, całkowicie zużywa Oddech wszystkich Części.\npo zniszczeniu Steam Blastera, za każdym razem, gdy jednostka zyskuje <sprite name=\"Breath\"><color=#f8c200><u><link=\"Breath\">Oddech</link></u></color>, zyskuje <sprite name=\"Vulnerable\"><color=#e30000><u><link=\"Vulnerable\">Wrażliwość</link></u></color> w liczbie równej zyskanemu <sprite name=\"Breath\"><color=#f8c200><u><link=\"Breath\">Oddechowi</link></u></color>.\npo zniszczeniu Steam Blastera, traci 1 Oddech przy każdym użyciu Umiejętności ataku.",
+      "pl": "gdy Miotacz Pary zostaje zniszczony, całkowicie zużywa Oddech wszystkich Części.\npo zniszczeniu Miotacza Pary, za każdym razem, gdy jednostka zyskuje <sprite name=\"Breath\"><color=#f8c200><u><link=\"Breath\">Oddech</link></u></color>, zyskuje <sprite name=\"Vulnerable\"><color=#e30000><u><link=\"Vulnerable\">Wrażliwość</link></u></color> w liczbie równej zyskanemu <sprite name=\"Breath\"><color=#f8c200><u><link=\"Breath\">Oddechowi</link></u></color>.\npo zniszczeniu Miotacza Pary, traci 1 Oddech przy każdym użyciu Umiejętności ataku.",
       "kr_sha256": "171f0917a987324bb170490476667ad79cc83b2a1dbf05da94f257609e7f2246",
       "en_sha256": "2ae7c5d4dcf243a966f9bcda801c60d407b0e26f62e02758400758dd17ba312d",
       "origin": "ai"
@@ -625,7 +625,7 @@
       "origin": "ai"
     },
     "dataList[id=855506].desc": {
-      "pl": "gdy Steam Blaster zostanie trafiony, traci 1 <sprite name=\"Breath\"><color=#f8c200><u><link=\"Breath\">Oddechu</link></u></color> i 1 Licznika Oddechu",
+      "pl": "gdy Miotacz Pary zostanie trafiony, traci 1 <sprite name=\"Breath\"><color=#f8c200><u><link=\"Breath\">Oddechu</link></u></color> i 1 Licznika Oddechu",
       "kr_sha256": "507813691c4862852ebcbc29ec75b871416e20ffa84e220feed8346eca69cd07",
       "en_sha256": "81518e1628e400d224ea522fc1c3493502fc52eff7abccdb25485628a326c0f7",
       "origin": "ai"
@@ -721,7 +721,7 @@
       "origin": "ai"
     },
     "dataList[id=855606].desc": {
-      "pl": "ginie razem z Sign of Roses",
+      "pl": "ginie razem ze Znakiem Róż",
       "kr_sha256": "6574daabfd4b0ab45c7c9684256dce8ecb6e6f854b360862ffef6ccb3f4ebdea",
       "en_sha256": "96a53e7b6ca37c9884d20ff7cba0ddd574c9c74e09da65a1003e2eabe7d6674a",
       "origin": "ai"
@@ -745,7 +745,7 @@
       "origin": "ai"
     },
     "dataList[id=856001].desc": {
-      "pl": "zadaje +10% obrażeń po przejściu przez Hemorrhaging Dimension[TabExplain]",
+      "pl": "zadaje +10% obrażeń po przejściu przez Krwawiący Wymiar[TabExplain]",
       "kr_sha256": "3841d42eae97e312cd8f55abe3f1aacd9748f044d498ae71f95baf1ba6fb88c7",
       "en_sha256": "f125a0f1e05fff9d189a27168e9be593d8077b3cb09581af65298f49bbd11985",
       "origin": "ai"
@@ -757,7 +757,7 @@
       "origin": "ai"
     },
     "dataList[id=856101].desc": {
-      "pl": "Core zyskuje +20% Maks. HP po przejściu przez Poisonous Dimension[TabExplain]",
+      "pl": "Core zyskuje +20% Maks. HP po przejściu przez Wymiar Wrzącej Trucizny[TabExplain]",
       "kr_sha256": "fc8ba23e48a56f14a6061f9a51653a0717cc4953a54017ade212766b18cd9849",
       "en_sha256": "e0e271b895b7bd327a3f2af0af1aadb80b53adcac6830d6ff5f518e8fb9af048",
       "origin": "ai"
@@ -769,7 +769,7 @@
       "origin": "ai"
     },
     "dataList[id=856201].desc": {
-      "pl": "Minimalna i Maksymalna Szybkość +1 po przejściu przez Tremoring Dimension[TabExplain]",
+      "pl": "Minimalna i Maksymalna Szybkość +1 po przejściu przez Nieustannie Wstrząsany Wymiar[TabExplain]",
       "kr_sha256": "32b3af6226fb3f4c160351ae49e9d995694aaf09d8d84f332ff305a0bf796cef",
       "en_sha256": "8fa50429a323b06be55f390007b498a5fb69b6f3f4563d1c0288321a53099061",
       "origin": "ai"
@@ -781,7 +781,7 @@
       "origin": "ai"
     },
     "dataList[id=856301].desc": {
-      "pl": "zyskuje +1 Moc Monet po przejściu przez Electrifying Dimension[TabExplain]",
+      "pl": "zyskuje +1 Moc Monet po przejściu przez Wymiar Emitujący Prąd[TabExplain]",
       "kr_sha256": "e551866cce1350f7176dd6bc7a73aae752f4da7699b03dd00f22543efb5c234f",
       "en_sha256": "b89325d6a37429f5d58919154c58ca148572eae3ad7d3fa6207eb1d4daf696ef",
       "origin": "ai"
@@ -841,7 +841,7 @@
       "origin": "ai"
     },
     "dataList[id=856405].desc": {
-      "pl": "ginie, gdy Core Sign of Roses zostaje zabite",
+      "pl": "ginie, gdy Rdzeń Znaku Róż zostaje zabity",
       "kr_sha256": "2f6576a13861cc21de13de11db2d0b4fbd5908afe1f57a6389d4e0466fda7ab0",
       "en_sha256": "079ea1d7f1ac15c76bac3811bea7d2e19c03319b68611640c7472066fdbb18cd",
       "origin": "ai"
@@ -889,7 +889,7 @@
       "origin": "ai"
     },
     "dataList[id=856504].desc": {
-      "pl": "ginie, gdy Core Sign of Roses zostaje zabite",
+      "pl": "ginie, gdy Rdzeń Znaku Róż zostaje zabity",
       "kr_sha256": "2f6576a13861cc21de13de11db2d0b4fbd5908afe1f57a6389d4e0466fda7ab0",
       "en_sha256": "079ea1d7f1ac15c76bac3811bea7d2e19c03319b68611640c7472066fdbb18cd",
       "origin": "ai"
@@ -937,7 +937,7 @@
       "origin": "ai"
     },
     "dataList[id=856604].desc": {
-      "pl": "ginie, gdy Core Sign of Roses zostaje zabite",
+      "pl": "ginie, gdy Rdzeń Znaku Róż zostaje zabity",
       "kr_sha256": "2f6576a13861cc21de13de11db2d0b4fbd5908afe1f57a6389d4e0466fda7ab0",
       "en_sha256": "079ea1d7f1ac15c76bac3811bea7d2e19c03319b68611640c7472066fdbb18cd",
       "origin": "ai"
@@ -985,7 +985,7 @@
       "origin": "ai"
     },
     "dataList[id=856704].desc": {
-      "pl": "ginie, gdy Core Sign of Roses zostaje zabite",
+      "pl": "ginie, gdy Rdzeń Znaku Róż zostaje zabity",
       "kr_sha256": "2f6576a13861cc21de13de11db2d0b4fbd5908afe1f57a6389d4e0466fda7ab0",
       "en_sha256": "079ea1d7f1ac15c76bac3811bea7d2e19c03319b68611640c7472066fdbb18cd",
       "origin": "ai"
@@ -1045,7 +1045,7 @@
       "origin": "ai"
     },
     "dataList[id=856805].desc": {
-      "pl": "ginie, gdy Core Sign of Roses zostaje zabite",
+      "pl": "ginie, gdy Rdzeń Znaku Róż zostaje zabity",
       "kr_sha256": "2f6576a13861cc21de13de11db2d0b4fbd5908afe1f57a6389d4e0466fda7ab0",
       "en_sha256": "079ea1d7f1ac15c76bac3811bea7d2e19c03319b68611640c7472066fdbb18cd",
       "origin": "ai"
@@ -1105,7 +1105,7 @@
       "origin": "ai"
     },
     "dataList[id=856905].desc": {
-      "pl": "ginie, gdy Core Sign of Roses zostaje zabite",
+      "pl": "ginie, gdy Rdzeń Znaku Róż zostaje zabity",
       "kr_sha256": "2f6576a13861cc21de13de11db2d0b4fbd5908afe1f57a6389d4e0466fda7ab0",
       "en_sha256": "079ea1d7f1ac15c76bac3811bea7d2e19c03319b68611640c7472066fdbb18cd",
       "origin": "ai"
@@ -1165,7 +1165,7 @@
       "origin": "ai"
     },
     "dataList[id=857005].desc": {
-      "pl": "ginie, gdy Core Sign of Roses zostaje zabite",
+      "pl": "ginie, gdy Rdzeń Znaku Róż zostaje zabity",
       "kr_sha256": "2f6576a13861cc21de13de11db2d0b4fbd5908afe1f57a6389d4e0466fda7ab0",
       "en_sha256": "079ea1d7f1ac15c76bac3811bea7d2e19c03319b68611640c7472066fdbb18cd",
       "origin": "ai"

@@ -1066,7 +1066,7 @@ Well, now that I've seen the Brand Manager up the escalator...
 **Dubois:** "The human forms... converge again and again... upon the structure of a... tree..."
 **Dubois:** "Past life." Past life, in a past life, I...
 
-## P10316 — Fikser Biura Klin
+## P10316 — Fikser Biura Klina
 
 **Sinclair** (*Wedge Office Fixer*): Look. You've got some *weird* frame of reference, okay? We took 'em out together with a joint move, and you're taking all the credit for it?
 **Don Quixote** (*Wedge Office Fixer*): 'Tis known in all the corners of the City in all of its vastness, elevation, and depth—the warrior who hath pierced the heart last taketh the final glory and credit! Fair is fair, wouldst thou not say?

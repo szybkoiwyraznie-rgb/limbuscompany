@@ -1456,7 +1456,7 @@ Młodzieniec odszedł, cmokając językiem z rozczarowania.
 
 „... Hmm.”
 
-Ledwie młodzieniec zniknął nam z oczu, Bamboo-hatted Kim, który przemykał z tyłu grupy, nagle westchnął głęboko.
+Ledwie młodzieniec zniknął nam z oczu, Kim w Bambusowym Kapeluszu, który przemykał z tyłu grupy, nagle westchnął głęboko.
 
 „Maście coś do powiedzenia, Mentorze?”  
 „Uh, to... ja. To ja jestem tamtym młodzieńcem.”
@@ -1562,7 +1562,7 @@ Mężczyzna rozszerzył oczy w krótkim zdziwieniu, po czym zaczął kontemplacy
 „Aż pewnego dnia człowiek o nieskalanej uczciwości, sprawiedliwa dusza, odnalazł mnie i poprosił, bym służył za jego klingę. Lecz obawiam się, że my brud może splamić i jego dłonie.”  
 „Co pan powie? Czy pan doradzi, bym skusił się na tę okazję i zagrał tę figurę? Albo...”
 
-**Wybór 1:** Oddajemy odpowiedź Bamboo-hatted Kim.
+**Wybór 1:** Oddajemy odpowiedź Kimowi w Bambusowym Kapeluszu.
 
 „Wstyd ci może być dawnych posunięć, no i co z tego?”
 
@@ -1578,7 +1578,7 @@ Mężczyzna rozszerzył oczy w krótkim zdziwieniu, po czym zaczął kontemplacy
 „Choć dopiero się poznaliśmy, zdaje się, że twój wzrok wnika aż w moje kości, nieznajomy.”  
 „Przyjmij to na znak podziękowania za twoje «mieszać».”
 
-Żarówka jakby zaświeciła mu w głowie; światło błysnęło w oczach mężczyzny, czyli Bamboo-hatted Kim z przeszłości, i zerwał się na nogi i pędem ruszył, lecz nie wcześniej, nie wręczywszy nam czegoś.
+Żarówka jakby zaświeciła mu w głowie; światło błysnęło w oczach mężczyzny, czyli Kim w Bambusowym Kapeluszu z przeszłości, i zerwał się na nogi i pędem ruszył, lecz nie wcześniej, nie wręczywszy nam czegoś.
 
 „... Nie tak, byś i tak mógł cokolwiek zmienić w biegu tej przegranej partii.”  
 Chyba słyszałem, jak szemrał Kim.
@@ -1636,7 +1636,7 @@ Zauważam zarys figury, wpatrującej się bezmyślnie w ciemność nieoświetlon
 
 „Hah...”
 
-Bamboo-hatted Kim wypuszcza westchnienie, lecz nim zdąży je w pełni wydychać...
+Kim w Bambusowym Kapeluszu wypuszcza westchnienie, lecz nim zdąży je w pełni wydychać...
 
 „Kto tam?!”
 
@@ -1971,7 +1971,7 @@ Kim w bambusowym kapeluszu dobył miecza jednym płynnym ruchem i wymierzył w n
 
 - **Ostatni Oddech** — jeżeli jednostka zostanie pokonana, na następnym Początku tury nakłada 5 [Oddech] i +2 Licznika [Oddech] wszystkim sojusznikom z Linii Miecza
 
-na Początku tury przy 20+ Siły [Oddech] wyposaża „Slash Series” w skrajnie lewy Slot
+na Początku tury przy 20+ Siły [Oddech] wyposaża „Seria Cięć” w skrajnie lewy Slot
 - **Postawa Salsu** — przy 1 Liczniku [Oddech] zamiast tracić Licznik [Oddech] traci 10 HP (ten efekt nie Przełamie jednostki i nie obniży jej HP poniżej 1)
 
 Umiejętnościami bazowymi zadaje +((procent brakującego HP jednostki) / 2) obrażeń przy trafieniu krytycznym (maks. 50%)
@@ -2028,7 +2028,7 @@ na Początku tury, jeżeli Kim w Bambusowym Kapeluszu jest na polu walki, zyskuj
 
 - **Ostatni Oddech** — jeżeli jednostka zostanie pokonana, na następnym Początku tury nakłada 5 [Oddech] i +2 Licznika [Oddech] wszystkim sojusznikom z Linii Miecza
 
-na Początku tury przy 20+ Siły [Oddech] wyposaża „Slash Series” w skrajnie lewy Slot
+na Początku tury przy 20+ Siły [Oddech] wyposaża „Seria Cięć” w skrajnie lewy Slot
 - **Postawa Salsu** — przy 1 Liczniku [Oddech] zamiast tracić Licznik [Oddech] traci 10 HP (ten efekt nie Przełamie jednostki i nie obniży jej HP poniżej 1)
 
 Umiejętnościami bazowymi zadaje +((procent brakującego HP jednostki) / 2) obrażeń przy trafieniu krytycznym (maks. 50%)
@@ -2313,4 +2313,4 @@ przy HP równym 55% lub mniej używa potężnej Umiejętności niezależnie od L
 
 jeżeli Siła [Krwawienie] celu trafionego Umiejętnością jednostki jest niższa niż 5, na koniec Ataku nakłada 1 [Krwawienie] i +2 Licznika [Krwawienie] (1 raz na Umiejętność, 2 razy na turę, priorytet: główny cel)
 - **Rozsadzające głowę wspomnienie** — po przegranej w Starciu zyskuje 1 [Rozsadzające głowę wspomnienie] (1 raz na turę)
-- **Poświęcić Ciało** — zadaje i otrzymuje +20% obrażeń przy trafieniu krytycznym w starciu z Kimem w Bambusowym Kapeluszu
+- **Oddam Ciało** — zadaje i otrzymuje +20% obrażeń przy trafieniu krytycznym w starciu z Kimem w Bambusowym Kapeluszu

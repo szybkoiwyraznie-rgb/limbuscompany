@@ -13,7 +13,7 @@
       "origin": "ai"
     },
     "dataList[id=148501].levelList[level=1].desc": {
-      "pl": "[WhenUse]\n- <color=#ff6000><mark=#ff000040><b><u>Moc Końcowa +1 za każdą 1 Candle of Retribution na polu</u></b></mark></color> (maks. 4)\n- przy 10+ Licznika [ChargeNoir] Moc Starcia +1\n[WhenUse] zyskuje 3 Licznika [ChargeNoir]\n[DefeatDuel] obrażenia z tej Umiejętności nie Przełamują celu",
+      "pl": "[WhenUse]\n- <color=#ff6000><mark=#ff000040><b><u>Moc Końcowa +1 za każdą 1 Świecę Kary na polu</u></b></mark></color> (maks. 4)\n- przy 10+ Licznika [ChargeNoir] Moc Starcia +1\n[WhenUse] zyskuje 3 Licznika [ChargeNoir]\n[DefeatDuel] obrażenia z tej Umiejętności nie Przełamują celu",
       "kr_sha256": "85795990a245fed5afe19ea2ad358ca235d6a20fadc1a9b4e00204889f429b3f",
       "en_sha256": "09f114b478f8c96463bc5cd052e2dce50b82530d92eb1d832e4d7aaef76b1605",
       "origin": "ai"
@@ -49,7 +49,7 @@
       "origin": "ai"
     },
     "dataList[id=148502].levelList[level=1].desc": {
-      "pl": "[WhenUse]\n- <color=#ff6000><mark=#ff000040><b><u>Moc Końcowa +2 za każdą 1 Candle of Retribution na polu</u></b></mark></color> (maks. 8)\n- przy 15+ Licznika [ChargeNoir] zużywa 5 Licznika [ChargeNoir], aby zyskać Moc Końcową +2\n[WhenUse] zyskuje 5 Licznika [ChargeNoir]\n[DefeatDuel] obrażenia z tej Umiejętności nie Przełamują celu",
+      "pl": "[WhenUse]\n- <color=#ff6000><mark=#ff000040><b><u>Moc Końcowa +2 za każdą 1 Świecę Kary na polu</u></b></mark></color> (maks. 8)\n- przy 15+ Licznika [ChargeNoir] zużywa 5 Licznika [ChargeNoir], aby zyskać Moc Końcową +2\n[WhenUse] zyskuje 5 Licznika [ChargeNoir]\n[DefeatDuel] obrażenia z tej Umiejętności nie Przełamują celu",
       "kr_sha256": "664b8e8ef4717937ac9b62026a679bd02ae98f4b7d9288968b60bdb5c8935126",
       "en_sha256": "b6bb3eff35d71149e665b0ffe4ba94accd4ef155ccfc13a18fe2c66d8cc02472",
       "origin": "ai"
@@ -97,7 +97,7 @@
       "origin": "ai"
     },
     "dataList[id=148503].levelList[level=1].desc": {
-      "pl": "może stoczyć Starcie z tą Umiejętnością niezależnie od Szybkości\n[BeforeAttack] <color=#ff6000><mark=#ff000040><b><u>zyskuje Wagę Ataku równą liczbie Candle of Retribution na polu (maks. 2)</u></b></mark></color>\n[WhenUse]\n- jeżeli główny cel ma <color=#ff6000><mark=#ff000040><b><u>Szybkość 1</u></b></mark></color>, zadaje +50% obrażeń\n- <color=#ff6000><mark=#ff000040><b><u>Moc Końcowa +2 za każdą 1 Candle of Retribution na polu (maks. 8)</u></b></mark></color>\n- przy 15+ Licznika [ChargeNoir] zużywa 10 Licznika [ChargeNoir], aby zyskać Moc Monety +1\n[DefeatDuel] zyskuje 3 [Paralysis], zadaje -50% obrażeń, a obrażenia z tej Umiejętności nie Przełamują celu",
+      "pl": "może stoczyć Starcie z tą Umiejętnością niezależnie od Szybkości\n[BeforeAttack] <color=#ff6000><mark=#ff000040><b><u>zyskuje Wagę Ataku równą liczbie Świec Kary na polu (maks. 2)</u></b></mark></color>\n[WhenUse]\n- jeżeli główny cel ma <color=#ff6000><mark=#ff000040><b><u>Szybkość 1</u></b></mark></color>, zadaje +50% obrażeń\n- <color=#ff6000><mark=#ff000040><b><u>Moc Końcowa +2 za każdą 1 Świecę Kary na polu (maks. 8)</u></b></mark></color>\n- przy 15+ Licznika [ChargeNoir] zużywa 10 Licznika [ChargeNoir], aby zyskać Moc Monety +1\n[DefeatDuel] zyskuje 3 [Paralysis], zadaje -50% obrażeń, a obrażenia z tej Umiejętności nie Przełamują celu",
       "kr_sha256": "ecc7fd83162e16d5074bc5c05bb2d5900ce121ba094a642cdddc1e0eba55cb06",
       "en_sha256": "a04cb14cf0d10ba6e147cae415cb9fd5d8cf59ce1eb63d43b1ac843145a92521",
       "origin": "ai"
@@ -181,7 +181,7 @@
       "origin": "ai"
     },
     "dataList[id=148504].levelList[level=1].desc": {
-      "pl": "może stoczyć Starcie z tą Umiejętnością niezależnie od Szybkości\n[BeforeAttack] zyskuje Wagę Ataku równą liczbie Candle of Retribution na polu (maks. 4)\n[WhenUse]\n- jeżeli główny cel ma <color=#ff6000><mark=#ff000040><b><u>Szybkość 1</u></b></mark></color>, zadaje +100% obrażeń\n- <color=#ff6000><mark=#ff000040><b><u>Moc Końcowa +2 za każdą 1 Candle of Retribution na polu (maks. 8)</u></b></mark></color>\n- jeżeli na polu nie ma Candle of Retribution, Moc Starcia -3\n- przy 15+ Licznika [ChargeNoir] zużywa 10 Licznika [ChargeNoir], aby zyskać Moc Końcową +1 i Moc Monety +1\n[DefeatDuel] zyskuje 4 [Paralysis], zadaje -50% obrażeń, a obrażenia z tej Umiejętności nie Przełamują celu",
+      "pl": "może stoczyć Starcie z tą Umiejętnością niezależnie od Szybkości\n[BeforeAttack] zyskuje Wagę Ataku równą liczbie Świec Kary na polu (maks. 4)\n[WhenUse]\n- jeżeli główny cel ma <color=#ff6000><mark=#ff000040><b><u>Szybkość 1</u></b></mark></color>, zadaje +100% obrażeń\n- <color=#ff6000><mark=#ff000040><b><u>Moc Końcowa +2 za każdą 1 Świecę Kary na polu (maks. 8)</u></b></mark></color>\n- jeżeli na polu nie ma Świec Kary, Moc Starcia -3\n- przy 15+ Licznika [ChargeNoir] zużywa 10 Licznika [ChargeNoir], aby zyskać Moc Końcową +1 i Moc Monety +1\n[DefeatDuel] zyskuje 4 [Paralysis], zadaje -50% obrażeń, a obrażenia z tej Umiejętności nie Przełamują celu",
       "kr_sha256": "584639fbfe6e4773b1ff0410d12014cbfd0356b30c46ed363451416ef0f1f3a2",
       "en_sha256": "e51f2f9de876b8d9ec92eddfbbc83d654786d0ccd75cd5ddd0bb0fbb7a742112",
       "origin": "ai"
@@ -229,7 +229,7 @@
       "origin": "ai"
     },
     "dataList[id=148505].levelList[level=1].desc": {
-      "pl": "może stoczyć Starcie z tą Umiejętnością niezależnie od Szybkości\n[WhenUse]\n- jeżeli główny cel ma <color=#ff6000><mark=#ff000040><b><u>Szybkość 1</u></b></mark></color>, zadaje +100% obrażeń\n- <color=#ff6000><mark=#ff000040><b><u>Moc Końcowa +2 za każdą 1 Candle of Retribution na polu (maks. 8)</u></b></mark></color>\n- jeżeli na polu nie ma Candle of Retribution, Moc Starcia -5\n- jeżeli ta jednostka ma Liczniki [ChargeNoir], zużywa wszystkie [ChargeNoir] tej jednostki, aby zyskać Moc Monety +2\n[DefeatDuel] zyskuje 4 [Paralysis], zadaje -50% obrażeń, a obrażenia z tej Umiejętności nie Przełamują celu",
+      "pl": "może stoczyć Starcie z tą Umiejętnością niezależnie od Szybkości\n[WhenUse]\n- jeżeli główny cel ma <color=#ff6000><mark=#ff000040><b><u>Szybkość 1</u></b></mark></color>, zadaje +100% obrażeń\n- <color=#ff6000><mark=#ff000040><b><u>Moc Końcowa +2 za każdą 1 Świecę Kary na polu (maks. 8)</u></b></mark></color>\n- jeżeli na polu nie ma Świec Kary, Moc Starcia -5\n- jeżeli ta jednostka ma Liczniki [ChargeNoir], zużywa wszystkie [ChargeNoir] tej jednostki, aby zyskać Moc Monety +2\n[DefeatDuel] zyskuje 4 [Paralysis], zadaje -50% obrażeń, a obrażenia z tej Umiejętności nie Przełamują celu",
       "kr_sha256": "9843286b2cb4ebea05df74ca58a966ba9b1cc31bfc037f4a15912a390da6a4d0",
       "en_sha256": "190028bba3c176d89f1745d1a0c2699baedcb411a9771f819df8f9e44f511e87",
       "origin": "ai"
@@ -271,7 +271,7 @@
       "origin": "ai"
     },
     "dataList[id=148601].levelList[level=1].desc": {
-      "pl": "<color=#ff6000><mark=#ff000040><b><u>jeżeli HP The Warden wynosi 50% lub mniej</u></b></mark></color>, pierwsza <color=#ff6000><mark=#ff000040><b><u>Moneta tej Umiejętności zamienia się w [SuperCoin]</u></b></mark></color>\njeżeli cel ma <color=#ff6000><mark=#ff000040><b><u>9 [ConfessionSecondPhase], Moc Końcowa +2</u></b></mark></color>\n[WhenUse] zyskuje 4 Licznika [ChargeNoir]\n[WhenUse] zyskuje 1 [Breath] i 1 Licznika [Breath]\n[DefeatDuel] obrażenia z tej Umiejętności nie Przełamują celu",
+      "pl": "<color=#ff6000><mark=#ff000040><b><u>jeżeli HP Strażnika wynosi 50% lub mniej</u></b></mark></color>, pierwsza <color=#ff6000><mark=#ff000040><b><u>Moneta tej Umiejętności zamienia się w [SuperCoin]</u></b></mark></color>\njeżeli cel ma <color=#ff6000><mark=#ff000040><b><u>9 [ConfessionSecondPhase], Moc Końcowa +2</u></b></mark></color>\n[WhenUse] zyskuje 4 Licznika [ChargeNoir]\n[WhenUse] zyskuje 1 [Breath] i 1 Licznika [Breath]\n[DefeatDuel] obrażenia z tej Umiejętności nie Przełamują celu",
       "kr_sha256": "1a932fcf087eb8e75f63e883922b64f5c1b2c446dc1df1af31d80fdc63d5d706",
       "en_sha256": "e8355695200129ce6a6cb67d0cd81424211a4bd1fee257d1e89403eee0417fb1",
       "origin": "ai"
@@ -313,7 +313,7 @@
       "origin": "ai"
     },
     "dataList[id=148602].levelList[level=1].desc": {
-      "pl": "<color=#ff6000><mark=#ff000040><b><u>jeżeli HP The Warden wynosi 50% lub mniej</u></b></mark></color>, pierwsza <color=#ff6000><mark=#ff000040><b><u>Moneta tej Umiejętności zamienia się w [SuperCoin]</u></b></mark></color>\njeżeli cel ma <color=#ff6000><mark=#ff000040><b><u>6+/9+ [ConfessionSecondPhase], Moc Końcowa +2/+3</u></b></mark></color>\n[WhenUse] zyskuje 4 Licznika [ChargeNoir]\n[WhenUse] zyskuje 2 [Breath] i 2 Licznika [Breath]\n[DefeatDuel] obrażenia z tej Umiejętności nie Przełamują celu",
+      "pl": "<color=#ff6000><mark=#ff000040><b><u>jeżeli HP Strażnika wynosi 50% lub mniej</u></b></mark></color>, pierwsza <color=#ff6000><mark=#ff000040><b><u>Moneta tej Umiejętności zamienia się w [SuperCoin]</u></b></mark></color>\njeżeli cel ma <color=#ff6000><mark=#ff000040><b><u>6+/9+ [ConfessionSecondPhase], Moc Końcowa +2/+3</u></b></mark></color>\n[WhenUse] zyskuje 4 Licznika [ChargeNoir]\n[WhenUse] zyskuje 2 [Breath] i 2 Licznika [Breath]\n[DefeatDuel] obrażenia z tej Umiejętności nie Przełamują celu",
       "kr_sha256": "9309bbf848b71ff3b0fdf6612f74f998cbb812fa74e87d36fe38573b96e683da",
       "en_sha256": "e909377b265f1a64f9e75be586a3227ef655246dde5066c10863d0e1b19fc6d1",
       "origin": "ai"
@@ -373,7 +373,7 @@
       "origin": "ai"
     },
     "dataList[id=148604].levelList[level=1].desc": {
-      "pl": "<color=#ff6000><mark=#ff000040><b><u>gdy Grzesznik mający [GoldenFabricWarderSecondPhase]</u></b></mark></color> atakuje w Fazie Łączenia slot z założoną tą Umiejętnością jako główny cel, ta Umiejętność Grzesznika zadaje +100% obrażeń (dla Umiejętności E.G.O zamiast tego +200% obrażeń)\n[EndBattle] jeżeli Stosy [EncompassingVoiceSecondPhase] są niższe niż 100, zyskuje do 100 Stosów\n- The Warden traci SP równe zyskanym Stosom (maks. 45)",
+      "pl": "<color=#ff6000><mark=#ff000040><b><u>gdy Grzesznik mający [GoldenFabricWarderSecondPhase]</u></b></mark></color> atakuje w Fazie Łączenia slot z założoną tą Umiejętnością jako główny cel, ta Umiejętność Grzesznika zadaje +100% obrażeń (dla Umiejętności E.G.O zamiast tego +200% obrażeń)\n[EndBattle] jeżeli Stosy [EncompassingVoiceSecondPhase] są niższe niż 100, zyskuje do 100 Stosów\n- Strażnik traci SP równe zyskanym Stosom (maks. 45)",
       "kr_sha256": "ed9e2362ee79ffcd817a47a5e8ac83ba906b090ce75a251f1aa6373c3580299f",
       "en_sha256": "50cc0554fc1568f972577d6809a3f98e902780aa3d11f3cdc6a68ca9f62cc250",
       "origin": "ai"
@@ -685,7 +685,7 @@
       "origin": "ai"
     },
     "dataList[id=148704].levelList[level=1].desc": {
-      "pl": "<color=#ff6000><mark=#ff000040><b><u>gdy Grzesznik mający [GoldenFabricWarderThirdPhase]</u></b></mark></color> atakuje w Fazie Łączenia slot z założoną tą Umiejętnością jako główny cel, ta Umiejętność Grzesznika zadaje +100% obrażeń (dla Umiejętności E.G.O zamiast tego +200% obrażeń)\n[EndBattle] jeżeli Stosy [EncompassingVoiceThirdPhase] są niższe niż 100, zyskuje do 100 Stosów\n- The Chaplain traci SP równe zyskanym Stosom (maks. 45)",
+      "pl": "<color=#ff6000><mark=#ff000040><b><u>gdy Grzesznik mający [GoldenFabricWarderThirdPhase]</u></b></mark></color> atakuje w Fazie Łączenia slot z założoną tą Umiejętnością jako główny cel, ta Umiejętność Grzesznika zadaje +100% obrażeń (dla Umiejętności E.G.O zamiast tego +200% obrażeń)\n[EndBattle] jeżeli Stosy [EncompassingVoiceThirdPhase] są niższe niż 100, zyskuje do 100 Stosów\n- Ksiądz traci SP równe zyskanym Stosom (maks. 45)",
       "kr_sha256": "a786536bc24ead41d5c29fc8908a8961666fa328883119e2d9a654e427d4df61",
       "en_sha256": "0c029be223a07117f1a5fe83dc4aadfbf3c451e5e83a89b79328827b59c1e686",
       "origin": "ai"
@@ -889,7 +889,7 @@
       "origin": "ai"
     },
     "dataList[id=148709].levelList[level=1].desc": {
-      "pl": "ta Umiejętność nie uruchamia Umiejętności obrony celu\npriorytet: Grzesznicy inni niż Meursault\n<color=#ff6000><mark=#ff000040><b><u>w Starciu z Meursaultem</u></b></mark></color> Moc Starcia -20\nnie przechodzi w Przełamanie przed użyciem tej Umiejętności\n[DefeatDuel] zyskuje 10 [Vulnerable] w tej turze i następnej\n[EndSkill] jeżeli The Chaplain przegrał Starcie, <color=#ff6000><mark=#ff000040><b><u>The Chaplain traci 50% swojej aktualnej Tarczy</u></b></mark></color> (min. 0)",
+      "pl": "ta Umiejętność nie uruchamia Umiejętności obrony celu\npriorytet: Grzesznicy inni niż Meursault\n<color=#ff6000><mark=#ff000040><b><u>w Starciu z Meursaultem</u></b></mark></color> Moc Starcia -20\nnie przechodzi w Przełamanie przed użyciem tej Umiejętności\n[DefeatDuel] zyskuje 10 [Vulnerable] w tej turze i następnej\n[EndSkill] jeżeli Ksiądz przegrał Starcie, <color=#ff6000><mark=#ff000040><b><u>Ksiądz traci 50% swojej aktualnej Tarczy</u></b></mark></color> (min. 0)",
       "kr_sha256": "43b222467076013a9f8f5335dfa1130a4e1f5aeeb8e8883179c53381c146199f",
       "en_sha256": "46068c5bdd1c0af3339f73fb51f796e57b72eac062f977e4dd628363a74627f4",
       "origin": "ai"
@@ -1021,7 +1021,7 @@
       "origin": "ai"
     },
     "dataList[id=151704].levelList[level=1].desc": {
-      "pl": "[CantDuel]\n[CantChangeTarget]\n[SupportAlly]\npriorytet: Le Rouge Senior Staff\n\n[WhenUse] przy 10+ Licznika [ChargeRouge] zużywa do 10 Licznika [ChargeRouge] i zyskuje Wagę Ataku +2",
+      "pl": "[CantDuel]\n[CantChangeTarget]\n[SupportAlly]\npriorytet: Starszy Personel Le Rouge\n\n[WhenUse] przy 10+ Licznika [ChargeRouge] zużywa do 10 Licznika [ChargeRouge] i zyskuje Wagę Ataku +2",
       "kr_sha256": "177f9c5cf2d19744e58d84c25e695205af6763cb20ffb8a32dcdd2c1f3aa8633",
       "en_sha256": "09ab43eb2d592a4004c3354aa6acfe59c21010d88959ba3385c464c54f6927b7",
       "origin": "ai"
@@ -1111,7 +1111,7 @@
       "origin": "ai"
     },
     "dataList[id=151706].levelList[level=1].desc": {
-      "pl": "może stoczyć Starcie z tą Umiejętnością niezależnie od Szybkości\n\n[WhenUse] <color=#ff6000><mark=#ff000040><b><u>przywraca 15 SP i zyskuje Moc Starcia +2 za każdego Le Rouge Senior Staff na polu</u></b></mark></color>\n[WhenUse] jeżeli <color=#ff6000><mark=#ff000040><b><u>wszyscy Le Rouge Senior Staff zostali pokonani</u></b></mark></color>, Moc Starcia -3\n[DefeatDuel]\n- <color=#ff6000><mark=#ff000040><b><u>zyskuje 1 [BuffetDream].</u></b></mark></color>\n- zadaje -80% obrażeń, a obrażenia z tej Umiejętności nie Przełamują celu\n[EndSkill] zamienia [BuffetScruple] głównego celu w [BuffetResolve]",
+      "pl": "może stoczyć Starcie z tą Umiejętnością niezależnie od Szybkości\n\n[WhenUse] <color=#ff6000><mark=#ff000040><b><u>przywraca 15 SP i zyskuje Moc Starcia +2 za każdą jednostkę Starszego Personelu Le Rouge na polu</u></b></mark></color>\n[WhenUse] jeżeli <color=#ff6000><mark=#ff000040><b><u>wszystkie jednostki Starszego Personelu Le Rouge zostały pokonane</u></b></mark></color>, Moc Starcia -3\n[DefeatDuel]\n- <color=#ff6000><mark=#ff000040><b><u>zyskuje 1 [BuffetDream].</u></b></mark></color>\n- zadaje -80% obrażeń, a obrażenia z tej Umiejętności nie Przełamują celu\n[EndSkill] zamienia [BuffetScruple] głównego celu w [BuffetResolve]",
       "kr_sha256": "c3dfd8d007ca327d99fed1dad7011cc616f8010617f2ae1965acba6bee963b38",
       "en_sha256": "0cb352c8e16f52ce84c162fca9fbeb56976f8afc87119520d240140ae31a5763",
       "origin": "ai"
@@ -1465,7 +1465,7 @@
       "origin": "ai"
     },
     "dataList[id=151714].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[EndCoin] ożywia w następnej turze „Ripped Flesh of the Crimson God” jako „Le Rouge Senior Staff”",
+      "pl": "[EndCoin] ożywia w następnej turze „Wyrwane Ciało Karmazynowego Boga” jako „Starszy Personel Le Rouge”",
       "kr_sha256": "d781c075ad5e6964cf2e2d92c557cc741f2ffc51fce416c7a14dfe921d9c2ea3",
       "en_sha256": "dc3166ca67ee94ad29c2322cd73fe0a684c3a882abcf9c66652c2e07f996565e",
       "origin": "ai"
@@ -1885,7 +1885,7 @@
       "origin": "ai"
     },
     "dataList[id=152301].levelList[level=1].desc": {
-      "pl": "[BeforeUse] jeżeli Umiejętność Meursaulta, który wyznaczył Starcie, nie jest <color=#ff6000><mark color=#ff000040><b><u>Umiejętnością 1</u></b></mark></color>, zmienia tę Umiejętność na „You've got to keep to the pattern”\n[WinDuel] kończy tę Umiejętność i używa „Those times when we chatted together at the café” na celu",
+      "pl": "[BeforeUse] jeżeli Umiejętność Meursaulta, który wyznaczył Starcie, nie jest <color=#ff6000><mark color=#ff000040><b><u>Umiejętnością 1</u></b></mark></color>, zmienia tę Umiejętność na „You've got to keep to the pattern”\n[WinDuel] kończy tę Umiejętność i używa „Te czasy, gdy rozmawialiśmy razem w kawiarni” na celu",
       "kr_sha256": "661a3fae68b500908c7dbe0dcb8385d040da21d4837be17ca888eebd4d375802",
       "en_sha256": "0062c62d71e443136f57afbfea39c240f9907d60962f248c8109f30cbf522d27",
       "origin": "ai"
@@ -1897,7 +1897,7 @@
       "origin": "ai"
     },
     "dataList[id=152302].levelList[level=1].desc": {
-      "pl": "[BeforeUse] jeżeli Umiejętność Meursaulta, który wyznaczył Starcie, nie jest <color=#ff6000><mark color=#ff000040><b><u>Umiejętnością 2</u></b></mark></color>, zmienia tę Umiejętność na „You've got to keep to the pattern”\n[WinDuel] kończy tę Umiejętność i używa „Those times when we chatted together at the café” na celu",
+      "pl": "[BeforeUse] jeżeli Umiejętność Meursaulta, który wyznaczył Starcie, nie jest <color=#ff6000><mark color=#ff000040><b><u>Umiejętnością 2</u></b></mark></color>, zmienia tę Umiejętność na „You've got to keep to the pattern”\n[WinDuel] kończy tę Umiejętność i używa „Te czasy, gdy rozmawialiśmy razem w kawiarni” na celu",
       "kr_sha256": "05edf77d77d2908e842ef4fbb219f4c981d104eec6ac6feebb14be570118ae4b",
       "en_sha256": "746dd3cc8fb71460d6dce2438054a776435e014408a29dc93938a9344a4fa27e",
       "origin": "ai"
@@ -1909,7 +1909,7 @@
       "origin": "ai"
     },
     "dataList[id=152303].levelList[level=1].desc": {
-      "pl": "[BeforeUse] jeżeli Umiejętność Meursaulta, który wyznaczył Starcie, nie jest <color=#ff6000><mark color=#ff000040><b><u>Umiejętnością 3 lub Umiejętnością E.G.O</u></b></mark></color>, zmienia tę Umiejętność na „You've got to keep to the pattern”\n[WinDuel] kończy tę Umiejętność i używa „Those times when we chatted together at the café” na celu",
+      "pl": "[BeforeUse] jeżeli Umiejętność Meursaulta, który wyznaczył Starcie, nie jest <color=#ff6000><mark color=#ff000040><b><u>Umiejętnością 3 lub Umiejętnością E.G.O</u></b></mark></color>, zmienia tę Umiejętność na „You've got to keep to the pattern”\n[WinDuel] kończy tę Umiejętność i używa „Te czasy, gdy rozmawialiśmy razem w kawiarni” na celu",
       "kr_sha256": "6d3dcb789ec6a440ead0c6eb0917ed1c50341273d23dbc7a50e4c76fdac0c7c0",
       "en_sha256": "6edb4966e527d962daa4a1eeffe184be7f02ab83809a43fc516393eb67268955",
       "origin": "ai"
@@ -2047,7 +2047,7 @@
       "origin": "ai"
     },
     "dataList[id=152403].levelList[level=1].desc": {
-      "pl": "[BeforeUse] jeżeli cel wyznaczony do Starcia <color=#ff6000><mark color=#ff000040><b><u>nie jest Meursaultem albo ta Umiejętność wykonuje atak jednostronny,</u></b></mark></color> zmienia tę Umiejętność na „You went off-pattern.”\n[DefeatDuel] Meursault zyskuje 10 [JeanneLogos]",
+      "pl": "[BeforeUse] jeżeli cel wyznaczony do Starcia <color=#ff6000><mark color=#ff000040><b><u>nie jest Meursaultem albo ta Umiejętność wykonuje atak jednostronny,</u></b></mark></color> zmienia tę Umiejętność na „Zboczyłeś ze wzorca.”\n[DefeatDuel] Meursault zyskuje 10 [JeanneLogos]",
       "kr_sha256": "21f85f9ccd3bc8797d5f0906676f077435c6db8fc645ce0aa528e83a0c690215",
       "en_sha256": "856bfc0df62ea434ca15fdffefd4f8db66861abb2c2dfdaee64905644d7ada8f",
       "origin": "ai"

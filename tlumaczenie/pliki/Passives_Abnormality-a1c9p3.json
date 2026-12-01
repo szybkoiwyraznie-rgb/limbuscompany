@@ -67,7 +67,7 @@
       "origin": "ai"
     },
     "dataList[id=131406].desc": {
-      "pl": "gdy „The Thumb Apprentice - Lucio” zostaje pokonany, uruchamia się Pasyw „Time to Hunt”",
+      "pl": "gdy „Uczeń z Kciuka - Lucio” zostaje pokonany, uruchamia się Pasyw „Czas na Łowy”",
       "kr_sha256": "7f774de36d258a250d99c96ed3843f400b6b2f29fe0babd75c23363b417c23ba",
       "en_sha256": "ce12c62be7f84cd74837453d6908238df8f419bffc78de931eac21f43212c655",
       "origin": "ai"
@@ -97,7 +97,7 @@
       "origin": "ai"
     },
     "dataList[id=131409].desc": {
-      "pl": "przy otrzymaniu trafienia albo gdy „The Thumb Apprentice - Lucio” zostaje pokonany, zyskuje [ObsessionAndGreed] w następnej turze",
+      "pl": "przy otrzymaniu trafienia albo gdy „Uczeń z Kciuka - Lucio” zostaje pokonany, zyskuje [ObsessionAndGreed] w następnej turze",
       "kr_sha256": "c294808c0ab08db3931dbe5695abfe1e7485a4269100c63d3d877e3cc2c502f3",
       "en_sha256": "83bde8d4b4fb00373c2fe1bf96ccb99f6c379b848f42e56ddc3f58e3139eac92",
       "origin": "ai"
@@ -133,7 +133,7 @@
       "origin": "ai"
     },
     "dataList[id=132214].desc": {
-      "pl": "co kilka tur używa Umiejętności „Destinated Opponent”\n<color=#ff6000><mark=#ff000040><b><u>tylko cel wskazany atakiem może stoczyć Starcie z tym slocie Umiejętności</u></b></mark></color>\n\njeżeli Umiejętność „Destinated Opponent” tej jednostki przegra Starcie, otrzymuje 36~60 stałych obrażeń\n\nna koniec walki: <color=#ff6000><mark=#ff000040><b><u>jeżeli wszystkie Umiejętności „Destinated Opponent” użyte przez tę jednostkę w tej turze przegrały Starcie</u></b></mark></color>, zyskuje 1 [Vulnerable] w następnej turze",
+      "pl": "co kilka tur używa Umiejętności „Wyznaczony Przeciwnik”\n<color=#ff6000><mark=#ff000040><b><u>tylko cel wskazany atakiem może stoczyć Starcie z tym slocie Umiejętności</u></b></mark></color>\n\njeżeli Umiejętność „Wyznaczony Przeciwnik” tej jednostki przegra Starcie, otrzymuje 36~60 stałych obrażeń\n\nna koniec walki: <color=#ff6000><mark=#ff000040><b><u>jeżeli wszystkie Umiejętności „Wyznaczony Przeciwnik” użyte przez tę jednostkę w tej turze przegrały Starcie</u></b></mark></color>, zyskuje 1 [Vulnerable] w następnej turze",
       "kr_sha256": "ee55629ed317cb30a6875ad0a0b216da23299cfaf98a91b821d249b359e6ef2c",
       "en_sha256": "2965b4ba248841c37a85cef7d9458e268bf5d9b4a0201deb8a8f0d23eada0a8f",
       "origin": "ai"
@@ -253,7 +253,7 @@
       "origin": "ai"
     },
     "dataList[id=132603].desc": {
-      "pl": "od momentu, gdy The Thumb Nursefather wejdzie na pole bitwy, nie używa Pasywu „Hunter's Mark”, a zamiast tego zyskuje następujące efekty:\n- przy mniej niż 30 SP przywraca SP do 30\n- na Początku tury zyskuje 3 [SupportProtect]\n<color=#ff6000><mark=#ff000040><b><u>- może stoczyć Starcie niezależnie od Szybkości\n- priorytet: Starcie z Vergiliusem</u></b></mark></color>\n- gdy The Thumb Nursefather wygra Starcie i użyje Ataku na cel, następuje po nim „Colpi Sottani” jako nieprzeciwstawiany atak na tego samego celu (2 razy na turę)",
+      "pl": "od momentu, gdy The Thumb Nursefather wejdzie na pole bitwy, nie używa Pasywu „Znak Łowcy”, a zamiast tego zyskuje następujące efekty:\n- przy mniej niż 30 SP przywraca SP do 30\n- na Początku tury zyskuje 3 [SupportProtect]\n<color=#ff6000><mark=#ff000040><b><u>- może stoczyć Starcie niezależnie od Szybkości\n- priorytet: Starcie z Vergiliusem</u></b></mark></color>\n- gdy The Thumb Nursefather wygra Starcie i użyje Ataku na cel, następuje po nim „Colpi Sottani” jako nieprzeciwstawiany atak na tego samego celu (2 razy na turę)",
       "kr_sha256": "b57ced488f4101f95961f6b6b4a6837eacebaf1a33fa5f1c6ebed5acc42cfb07",
       "en_sha256": "6944b279c98ac1006cafc65f47373513a22d584d960dcfa32855645b2b528adf",
       "origin": "ai"
@@ -415,7 +415,7 @@
       "origin": "ai"
     },
     "dataList[id=133101].desc": {
-      "pl": "otrzymuje o 30% mniej obrażeń HP i SP od [Combustion], [Burst] i [Sinking]; otrzymuje o 30% mniej wzrostu Próg Przełamania od [Vibration]\notrzymuje o 50% mniej obrażeń od [Laceration]\n\nna Początku tury, jeżeli jest w Przełamaniu, dochodzi do siebie z Przełamania. następnie zyskuje 2 [CrimsonTakeDamageUp] i do następnej tury nie może użyć „Installation Art no. 3: Improvised Ribcage” (1 raz na walkę)\n\nna koniec tury zyskuje 1 [DefenseDown] w następnej turze za każde 4 [Combustion] jednostki (maks. 15)",
+      "pl": "otrzymuje o 30% mniej obrażeń HP i SP od [Combustion], [Burst] i [Sinking]; otrzymuje o 30% mniej wzrostu Próg Przełamania od [Vibration]\notrzymuje o 50% mniej obrażeń od [Laceration]\n\nna Początku tury, jeżeli jest w Przełamaniu, dochodzi do siebie z Przełamania. następnie zyskuje 2 [CrimsonTakeDamageUp] i do następnej tury nie może użyć „Sztuka Instalacji nr 3: Improwizowana Klatka Piersiowa” (1 raz na walkę)\n\nna koniec tury zyskuje 1 [DefenseDown] w następnej turze za każde 4 [Combustion] jednostki (maks. 15)",
       "kr_sha256": "ed739ce6741563df623f3d9408754e4e2bbc5f3dd87c769c5177ba70d5f3edba",
       "en_sha256": "ca02d193128186979473d9aab7e62019c42a2c73c3b8f34c627ecdf8c2b3158b",
       "origin": "ai"
@@ -475,7 +475,7 @@
       "origin": "ai"
     },
     "dataList[id=133105].desc": {
-      "pl": "gdy [MineTheRings] wygasają, wymienione niżej jednostki przywracają 30 SP i zyskują 2 [AttackUp] i 2 [DefenseUp] w następnej turze:\n- The Ring Nursefather - Callisto\n- The Ring Apprentice - Albina\n- Corpus Theater[TabExplain]",
+      "pl": "gdy [MineTheRings] wygasają, wymienione niżej jednostki przywracają 30 SP i zyskują 2 [AttackUp] i 2 [DefenseUp] w następnej turze:\n- Piastun z Serdecznego Palca - Callisto\n- Uczennica z Serdecznego Palca - Albina\n- Teatr Ciała[TabExplain]",
       "kr_sha256": "3657aed8a320ff7957d118cb175b0e947fd523423c6437f8c1def12c1e377d78",
       "en_sha256": "a862bb7600de9b3ffa53c15389ec0cf53722b3190865b6601c52321d5a8a555d",
       "origin": "ai"
@@ -499,7 +499,7 @@
       "origin": "ai"
     },
     "dataList[id=133107].desc": {
-      "pl": "przy HP niższym niż 50% dochodzi do siebie z Przełamania i kończy tę turę\n- po uruchomieniu tego efektu wyposaża „Closing Time - Installation Art no. 1: Your Flesh and Bones as the Gallery's Seats” na ostatnim slocie Umiejętności tej jednostki na początku następnej tury",
+      "pl": "przy HP niższym niż 50% dochodzi do siebie z Przełamania i kończy tę turę\n- po uruchomieniu tego efektu wyposaża „Zamknięcie - Instalacja nr 1 „Wasze Ciało i Kości jako Siedziska Galerii”” na ostatnim slocie Umiejętności tej jednostki na początku następnej tury",
       "kr_sha256": "80e89202f601c6ea9d677cb2726ecfe3723c24afd927b1dbf03605eb5d34ef34",
       "en_sha256": "a63129b84cf1389bf7cf16bd7a2dc5ad5a4f511d756d8d20144a567198bae831",
       "origin": "ai"
@@ -523,7 +523,7 @@
       "origin": "ai"
     },
     "dataList[id=133201].desc": {
-      "pl": "nakłada następujące efekty na jednostkę powiązaną z Corpus Theater:\n- przechodzi w stan „unieruchomienia”\n- bonusy, HP i SP tej jednostki nie mogą się zmieniać",
+      "pl": "nakłada następujące efekty na jednostkę powiązaną z Teatrem Ciała:\n- przechodzi w stan „unieruchomienia”\n- bonusy, HP i SP tej jednostki nie mogą się zmieniać",
       "kr_sha256": "f26cbee6c6b58e515f65a0c9e577aec808a2e630a9685ce70d2cccdac8de4329",
       "en_sha256": "c0199d17ec846afb95c38dd324de86d7f6630f2c684d108d2d66c337fcc73075",
       "origin": "ai"
@@ -535,7 +535,7 @@
       "origin": "ai"
     },
     "dataList[id=133202].desc": {
-      "pl": "jeżeli Corpus Theater zostanie zniszczone przez The Ring Nursefather, powiązana jednostka staje się niedostępna w tej walce",
+      "pl": "jeżeli Teatr Ciała zostanie zniszczony przez The Ring Nursefather, powiązana jednostka staje się niedostępna w tej walce",
       "kr_sha256": "fd728a6807bdebfbfc11d4f5a17f70d9323bc286c93cd47ee333824cf6d03aef",
       "en_sha256": "52116575efe989c450d23fa6cbd01413918bf78212e69a2efc7b8db618174f29",
       "origin": "ai"
@@ -547,7 +547,7 @@
       "origin": "ai"
     },
     "dataList[id=133203].desc": {
-      "pl": "jeżeli Corpus Theater zostanie zniszczone przez jednostkę inną niż The Ring Nursefather, uruchamiają się następujące efekty:\n- powiązana jednostka wraca do walki w następnej turze; jeżeli ma mniej niż 10 SP, przywraca SP do 10\n- The Ring Nursefather i The Ring Apprentice tracą 10 SP\n- zyskuje po 2 zasobów E.G.O każdej Afinności",
+      "pl": "jeżeli Teatr Ciała zostanie zniszczony przez jednostkę inną niż The Ring Nursefather, uruchamiają się następujące efekty:\n- powiązana jednostka wraca do walki w następnej turze; jeżeli ma mniej niż 10 SP, przywraca SP do 10\n- The Ring Nursefather i The Ring Apprentice tracą 10 SP\n- zyskuje po 2 zasobów E.G.O każdej Afinności",
       "kr_sha256": "3b4d7f2677fb05b92bccda1f2dabdf8a36b94fcccabc27dc1615c8f68005cc47",
       "en_sha256": "08e5a21768d5194795438efbe890e25d0c7a984ed8c6ba85d29d438528b9b28b",
       "origin": "ai"
@@ -859,7 +859,7 @@
       "origin": "ai"
     },
     "dataList[id=133906].desc": {
-      "pl": "przy 50% HP albo przy przejściu w Przełamanie dochodzi do siebie z Przełamania, usuwa wszystkie negatywne efekty i przybiera nowy wzorzec\nnastępnie obowiązują następujące efekty:\n- SP wraca do 0\n- zyskuje 50 [DefenseBug]\n- ilość nakładanych przez Pasyw „The Emperor's Legion” [OffenseBug] rośnie dwukrotnie",
+      "pl": "przy 50% HP albo przy przejściu w Przełamanie dochodzi do siebie z Przełamania, usuwa wszystkie negatywne efekty i przybiera nowy wzorzec\nnastępnie obowiązują następujące efekty:\n- SP wraca do 0\n- zyskuje 50 [DefenseBug]\n- ilość nakładanych przez Pasyw „Legion Imperatora” [OffenseBug] rośnie dwukrotnie",
       "kr_sha256": "10d7a8fd8dd8b872df5f2c1cbcbf2d42420464026d909eb54713fd4554d5a8ba",
       "en_sha256": "4832ffa64f2d3ccaac5faf6f38ffe329baced8abd256e4461e7fac49e8e1bae8",
       "origin": "ai"

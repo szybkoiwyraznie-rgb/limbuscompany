@@ -2287,7 +2287,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 jeżeli Szybkość tej jednostki jest mniejsza niż celu, zadaje 10% mniej obrażeń za każdy punkt różnicy Szybkości (maks. 30%)
 - **Szarża** — Minimalna i Maksymalna Szybkość +1 za każde 5 [Oddech] (maks. 4)
 - **Przyzwanie Celów** — przy 75%- HP, zmienia wzorzec
-przy zmianie wzorca przywołuje G Corp. Head Manager i Downcast Veteran; następnie nakłada Napiętnowanego na cel z najniższym aktualnym HP
+przy zmianie wzorca przywołuje Szefa Wydziału G Corp. i Zmroczonego Rozbitego Żołnierza; następnie nakłada Napiętnowanego na cel z najniższym aktualnym HP
 - Minimalna i Maksymalna Szybkość tej jednostki wynosi 1.
 - zyskuje 300 HP Tarczy.
 - **Wskazanie Celu** — przy użyciu Wystrzału Wskazanego Celu: wśród celów z najniższą Szybkością, nakłada [Napiętnowany] na cel z najniższym aktualnym HP
@@ -2521,7 +2521,7 @@ przy zmianie wzorca przywołuje G Corp. Head Manager i Downcast Veteran; następ
 
 **Pasywki:**
 
-- **Wyznaczona Egzekucja** — gdy jednostka ginie od Der Fluchschütze, nakłada na Der Fluchschütze 1 [Pośpiech], 1 [Wzrost Mocy Ataku] i 2 [Wzrost Obrażeń] w następnej turze
+- **Wyznaczona Egzekucja** — gdy jednostka ginie od Strzelca Przeklętej Kuli, nakłada na Strzelca Przeklętej Kuli 1 [Pośpiech], 1 [Wzrost Mocy Ataku] i 2 [Wzrost Obrażeń] w następnej turze
 - **Pierwszy Cios Wygrywa** — gdy jednostka ginie od Grzesznika, daje 3 zasoby E.G.O atrybutu Umiejętności, która ją zabiła
 - **To Nie Ja** — jeżeli jednostka nie ma Napiętnowanego na początku walki, zyskuje 300 Tarczy.
 
@@ -2565,7 +2565,7 @@ przy zmianie wzorca przywołuje G Corp. Head Manager i Downcast Veteran; następ
 
 **Pasywki:**
 
-- **Wyznaczona Egzekucja** — gdy jednostka ginie od Der Fluchschütze, nakłada na Der Fluchschütze 1 [Pośpiech], 1 [Wzrost Mocy Ataku] i 2 [Wzrost Obrażeń] w następnej turze
+- **Wyznaczona Egzekucja** — gdy jednostka ginie od Strzelca Przeklętej Kuli, nakłada na Strzelca Przeklętej Kuli 1 [Pośpiech], 1 [Wzrost Mocy Ataku] i 2 [Wzrost Obrażeń] w następnej turze
 - **Pierwszy Cios Wygrywa** — gdy jednostka ginie od Grzesznika, daje 3 zasoby E.G.O atrybutu Umiejętności, która ją zabiła
 - **To Nie Ja** — jeżeli jednostka nie ma Napiętnowanego na początku walki, zyskuje 300 Tarczy.
 
@@ -4589,7 +4589,7 @@ jeżeli Siła [Krwawienie] celu trafionego Umiejętnością jednostki jest niżs
 
 - **Ostatni Oddech** — jeżeli jednostka zostanie pokonana, na następnym Początku tury nakłada 5 [Oddech] i +2 Licznika [Oddech] wszystkim sojusznikom z Linii Miecza
 
-na Początku tury przy 20+ Siły [Oddech] wyposaża „Slash Series” w skrajnie lewy Slot
+na Początku tury przy 20+ Siły [Oddech] wyposaża „Seria Cięć” w skrajnie lewy Slot
 - **Postawa Salsu** — przy 1 Liczniku [Oddech] zamiast tracić Licznik [Oddech] traci 10 HP (ten efekt nie Przełamie jednostki i nie obniży jej HP poniżej 1)
 
 Umiejętnościami bazowymi zadaje +((procent brakującego HP jednostki) / 2) obrażeń przy trafieniu krytycznym (maks. 50%)
@@ -4646,7 +4646,7 @@ na Początku tury, jeżeli Kim w Bambusowym Kapeluszu jest na polu walki, zyskuj
 
 - **Ostatni Oddech** — jeżeli jednostka zostanie pokonana, na następnym Początku tury nakłada 5 [Oddech] i +2 Licznika [Oddech] wszystkim sojusznikom z Linii Miecza
 
-na Początku tury przy 20+ Siły [Oddech] wyposaża „Slash Series” w skrajnie lewy Slot
+na Początku tury przy 20+ Siły [Oddech] wyposaża „Seria Cięć” w skrajnie lewy Slot
 - **Postawa Salsu** — przy 1 Liczniku [Oddech] zamiast tracić Licznik [Oddech] traci 10 HP (ten efekt nie Przełamie jednostki i nie obniży jej HP poniżej 1)
 
 Umiejętnościami bazowymi zadaje +((procent brakującego HP jednostki) / 2) obrażeń przy trafieniu krytycznym (maks. 50%)
@@ -4835,7 +4835,7 @@ gdy [Piętno Morza Otchłani] pojawi się na polu walki, jednostka staje się ak
 **Pasywki:**
 
 - **Złoty Czas II** — na koniec tury, jeżeli HP wynosi od 10% do 20%, natychmiast przywraca 80% Maks. HP i dochodzi do siebie z Przełamania. (maks. 1 raz)
-- **Odrzut Czasu II** — po uaktywnieniu Golden Time, zyskuje 3 [Wrażliwość] na początku następnej tury
+- **Odrzut Czasu II** — po uaktywnieniu Złotego Czasu, zyskuje 3 [Wrażliwość] na początku następnej tury
 - **Wypożyczony Czas** — na początku walki: zyskuje +4 Licznika [Pożyczony Czas Korporacji T]
 - **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
@@ -9148,7 +9148,7 @@ za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej t
 jeżeli trafi zniszczonym [Moneta Niezniszczalna], nie aktywuje efektu [Zatonięcie] celu (nie zużywa też Licznika)
 - **Rzeka Bezsilnych Łez** — na początku tury, jeżeli żaden z mieczy na polu nie ma [Bezsilne Łzy], nakłada [Bezsilne Łzy] na 1 losowy miecz (1 raz na turę; nie aktywuje się, jeżeli jakiś miecz ma [Bezsilne Łzy])
 - **Dzielony Smutek** — przy pierwszym Przełamaniu dochodzi do siebie z Przełamania w następnej turze, po czym co turę zyskuje 10 [Ochrona] i 500 Tarczy
-w następnej turze przyzywa Heart-breaking Sword, Heart-tearing Sword i Heart-piercing Sword
+w następnej turze przyzywa Miecz Łamiący Serce, Miecz Rozdzierający Serce i Miecz Przeszywający Serce
 - **Wysłużony Rycerz** — za każdym razem, gdy miecz wbije się w tę jednostkę, zyskuje 1 [Pokruszona Duma], a zyskiwane co turę [Ochrona] maleje o 3, a zyskiwane co turę HP Tarczy maleje o 100
 przy 3 [Pokruszona Duma] jednostka przestaje zyskiwać [Ochrona] i Tarczę co turę, a zamiast tego zostaje Przełamana w następnej turze i zyskuje [Zwietczały Rycerz]
 - **Pusta Duma** — na koniec tury po pierwszym Przełamaniu, jeżeli jakiś Grzesznik ma 5+ [Zimne, Czarne Łzy], używa w następnej turze Umiejętności obszarowej
@@ -9440,7 +9440,7 @@ na koniec tury, jeżeli HP tej jednostki spadnie do 1, gdy nie ma [Bezsilne Łzy
 | Progi przełamania | 60% / 20%                                                                                                                                                    |
 | Odporności        | Kłucie ×1,5; Obuch ×0,75; Gniew ×2 (Zabójcza); Żądza ×1,2; Obżar. ×0,8; Przygnębienie ×2 (Zabójcza); Pycha ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
-*Opis:* Korpus BongBong [Orange]
+*Opis:* Korpus BongBong [Pomarańczowy]
 
 ##### Umiejętność: Natarcie (×2)
 
@@ -9469,7 +9469,7 @@ na koniec tury, jeżeli HP tej jednostki spadnie do 1, gdy nie ma [Bezsilne Łzy
 **Pasywki:**
 
 - **Wędrująca Próba** — przy pojawieniu się zyskuje 1~3 [Przygotowanie do Wędrówki Stada]
-na początku tury, przy 0 [Przygotowanie do Wędrówki Stada], używa Umiejętności „Herd Migration"
+na początku tury, przy 0 [Przygotowanie do Wędrówki Stada], używa Umiejętności „Wędrówka Stada"
 (jeżeli jednostka jest Przełamana, dochodzi do siebie z Przełamania przy aktywacji tego efektu)
 
 jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
@@ -9501,7 +9501,7 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 | Progi przełamania | 60% / 20%                                                                                                                                                    |
 | Odporności        | Kłucie ×1,5; Obuch ×0,75; Gniew ×2 (Zabójcza); Żądza ×1,2; Obżar. ×0,8; Przygnębienie ×2 (Zabójcza); Pycha ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
-*Opis:* Korpus BongBong [Orange]
+*Opis:* Korpus BongBong [Pomarańczowy]
 
 ##### Umiejętność: Natarcie (×2)
 
@@ -9530,7 +9530,7 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 **Pasywki:**
 
 - **Wędrująca Próba** — przy pojawieniu się zyskuje 1~3 [Przygotowanie do Wędrówki Stada]
-na początku tury, przy 0 [Przygotowanie do Wędrówki Stada], używa Umiejętności „Herd Migration"
+na początku tury, przy 0 [Przygotowanie do Wędrówki Stada], używa Umiejętności „Wędrówka Stada"
 (jeżeli jednostka jest Przełamana, dochodzi do siebie z Przełamania przy aktywacji tego efektu)
 
 jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
@@ -9562,7 +9562,7 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 | Progi przełamania | 60% / 20%                                                                                                                                                    |
 | Odporności        | Kłucie ×1,5; Obuch ×0,75; Gniew ×2 (Zabójcza); Żądza ×1,2; Obżar. ×0,8; Przygnębienie ×2 (Zabójcza); Pycha ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
-*Opis:* Korpus BongBong [Orange]
+*Opis:* Korpus BongBong [Pomarańczowy]
 
 ##### Umiejętność: Natarcie (×2)
 
@@ -9591,7 +9591,7 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 **Pasywki:**
 
 - **Wędrująca Próba** — przy pojawieniu się zyskuje 1~3 [Przygotowanie do Wędrówki Stada]
-na początku tury, przy 0 [Przygotowanie do Wędrówki Stada], używa Umiejętności „Herd Migration"
+na początku tury, przy 0 [Przygotowanie do Wędrówki Stada], używa Umiejętności „Wędrówka Stada"
 (jeżeli jednostka jest Przełamana, dochodzi do siebie z Przełamania przy aktywacji tego efektu)
 
 jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
@@ -9623,7 +9623,7 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 | Progi przełamania | 70% / 40% / 0%                                                                                                                                                                      |
 | Odporności        | Cięcie ×0,75; Kłucie ×1,5; Obuch ×0,5; Gniew ×2 (Zabójcza); Obżar. ×0,75 (Odporna); Przygnębienie ×2 (Zabójcza); Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
-*Opis:* Korpus BunBun [Juicy Squeezer - Orange]
+*Opis:* Korpus BunBun [Wyciskarka Soku - Pomarańczowa]
 
 ##### Umiejętność: Chrupanie z Połykaniem
 
@@ -9652,10 +9652,10 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 **Pasywki:**
 
 - **Wędrująca Próba** — na początku walki zyskuje 3 [Przygotowanie do Wędrówki Stada]
-na początku tury, przy 0 [Przygotowanie do Wędrówki Stada], używa Umiejętności „Herd Migration"
+na początku tury, przy 0 [Przygotowanie do Wędrówki Stada], używa Umiejętności „Wędrówka Stada"
 (jeżeli jednostka jest Przełamana, dochodzi do siebie z Przełamania przy aktywacji tego efektu)
 
-jeżeli na polu bitwy nie pozostał żaden „BongBong" poza „BongBongami przywołanymi przez tę jednostkę", efekty Umiejętności „Herd Migration" nie aktywują się, a jednostka zyskuje 3 [Przygotowanie do Wędrówki Stada] w następnej turze
+jeżeli na polu bitwy nie pozostał żaden „BongBong" poza „BongBongami przywołanymi przez tę jednostkę", efekty Umiejętności „Wędrówka Stada" nie aktywują się, a jednostka zyskuje 3 [Przygotowanie do Wędrówki Stada] w następnej turze
 - **Trwająca Próba** — gdy po wycofaniu tej jednostki upłyną 4 tury, „ta jednostka" i wszystkie „BongBongi przywołane przez tę jednostkę" wracają na pole bitwy w liczbie dostępnych slotów. Następnie zyskuje 3 [Przygotowanie do Wędrówki Stada]
 
 jeżeli przy próbie powrotu wszystkie sloty bojowe są zajęte, wycofuje 1 losową jednostkę BongBong i wraca na pole bitwy.
@@ -9989,7 +9989,7 @@ gdy zostanie trafiona atakiem atrybutu Lenistwa, nakładana liczba [Porażenie] 
 - **Błyskawica** — dopóki Słup Telegraficzny nie zostanie zniszczony, zyskuje 1 [Piorun] po ataku
 za każdym razem, gdy Słup Telegraficzny zostanie trafiony atakiem, traci 1 [Piorun]
 - **Rozpadające się Odłamki** — gdy Słup Telegraficzny zostaje Przełamany lub zniszczony, [Piorun] spada do 0;
-wszystkie Umiejętności ataku Alleyway Watchdog zostają w tej turze anulowane
+wszystkie Umiejętności ataku Psa Stróżującego Zaułków zostają w tej turze anulowane
 
 #### Czteronogi
 
@@ -13150,7 +13150,7 @@ po zmianie wzoru zyskuje następujące efekty:
 przy HP Korpusu 30% lub mniej, zyskuje [HO! HO! HO!] co turę.
 - **Gaśnięcie Światełek** — traci wszystkie Liczniki [Ładowanie], gdy przechodzi w Przełamanie.
 - **Rozproszony Oddech** — traci 1 [Oddech], gdy otrzymuje trafienie od Umiejętności ataku
-- **NIE MOGĘ ZAPAKOWAĆ PREZENTÓW!!** — Moc Bazowa „Let's Get Packing” -2, jeżeli Część Gift Sack została zniszczona.
+- **NIE MOGĘ ZAPAKOWAĆ PREZENTÓW!!** — Moc Bazowa „Pakuję” -2, jeżeli Część „Worek z Prezentami” została zniszczona.
 
 ### Etap 13
 
@@ -13444,7 +13444,7 @@ przy HP Korpusu 30% lub mniej, zyskuje [HO! HO! HO!] co turę.
 przy HP Korpusu 30% lub mniej, zyskuje [HO! HO! HO!] co turę.
 - **Gaśnięcie Światełek** — traci wszystkie Liczniki [Ładowanie], gdy przechodzi w Przełamanie.
 - **Rozproszony Oddech** — traci 1 [Oddech], gdy otrzymuje trafienie od Umiejętności ataku
-- **NIE MOGĘ ZAPAKOWAĆ PREZENTÓW!!** — Moc Bazowa „Let's Get Packing” -2, jeżeli Część Gift Sack została zniszczona.
+- **NIE MOGĘ ZAPAKOWAĆ PREZENTÓW!!** — Moc Bazowa „Pakuję” -2, jeżeli Część „Worek z Prezentami” została zniszczona.
 
 ## Część: Wydarzenie: Nowy Rok (`91-16`)
 

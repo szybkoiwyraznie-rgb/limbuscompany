@@ -1417,7 +1417,7 @@
       "origin": "ai"
     },
     "dataList[id=132805].levelList[level=1].name": {
-      "pl": "Fioletowy~ Rozbijający Slam!",
+      "pl": "Violet~ Breaking Slam!",
       "kr_sha256": "93d8188ddf7cf41a632075ddab58b145aa2a9596f35542a28c1ab260b871fdd1",
       "en_sha256": "38c68325906389cbf359ff3235f640aefdf7a1a2a7e5f46d4b2d6ecec622844a",
       "origin": "ai"
@@ -1567,7 +1567,7 @@
       "origin": "ai"
     },
     "dataList[id=133103].levelList[level=1].desc": {
-      "pl": "priorytet: Corpus Theaters\n[WhenUse] jeżeli cel ma 6+ [Laceration], Moc Monety +1\n[DefeatDuel] zadaje o 80% mniej obrażeń, a obrażenia zadawane tą Umiejętnością nie mogą Przełamać celu",
+      "pl": "priorytet: Teatry Ciała\n[WhenUse] jeżeli cel ma 6+ [Laceration], Moc Monety +1\n[DefeatDuel] zadaje o 80% mniej obrażeń, a obrażenia zadawane tą Umiejętnością nie mogą Przełamać celu",
       "kr_sha256": "6623ef6eaa0a494f223b3a0b1eb19730c03d09b51977a64f44391efd30a7185c",
       "en_sha256": "4eddc289db47d3fd086d4f3caf562628e8612d7aedba26f8dc25c181de03654e",
       "origin": "ai"
@@ -1681,7 +1681,7 @@
       "origin": "ai"
     },
     "dataList[id=133105].levelList[level=1].desc": {
-      "pl": "priorytet: The Ring Apprentice - Albina\n[DefeatDuel] zyskuje <color=#ff6000><mark=#ff000040><b><u>4 [AttackDmgDown]</u></b></mark></color>",
+      "pl": "priorytet: Uczennica z Serdecznego Palca - Albina\n[DefeatDuel] zyskuje <color=#ff6000><mark=#ff000040><b><u>4 [AttackDmgDown]</u></b></mark></color>",
       "kr_sha256": "428e0ac9eb8e3403cf7f4f9e71dd72d62dcdca3383415c05a7bf2b660d7644f4",
       "en_sha256": "c078d73370887517ee7aba56d49e38842cb60e48dca7354ef98744291d9e6391",
       "origin": "ai"

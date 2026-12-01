@@ -181,7 +181,7 @@
       "origin": "ai"
     },
     "dataList[id=817201].desc": {
-      "pl": "gdy sojusznik z efektem Explosive Emotions tej samej Afinności co ta jednostka ginie: jednostka traci swój efekt Explosive Emotions, zabija wszystkich pozostałych sojuszników i zyskuje [AaCfPbBd] w następnej turze.\nwszyscy Grzesznicy zyskują efekt odpowiednich Explosive Emotions i ochronę przed odpowiadającą Afinnością.",
+      "pl": "gdy sojusznik z efektem Wybuchowych Emocji tej samej Afinności co ta jednostka ginie: jednostka traci swój efekt Wybuchowych Emocji, zabija wszystkich pozostałych sojuszników i zyskuje [AaCfPbBd] w następnej turze.\nwszyscy Grzesznicy zyskują efekt odpowiednich Wybuchowych Emocji i ochronę przed odpowiadającą Afinnością.",
       "kr_sha256": "0f1034e791149b47f97a8a638e487a7ba622f11e9c10518f9b7347684fd3efea",
       "en_sha256": "999bf759a68ef6c099cfe389f7bfb5c3276dc8640ef9e71cb9bb27f7efe321c9",
       "origin": "ai"
@@ -193,7 +193,7 @@
       "origin": "ai"
     },
     "dataList[id=817202].desc": {
-      "pl": "gdy ta jednostka ma efekt Explosive Emotions, Afinność wszystkich Umiejętności zmienia się na odpowiadającą Afinność.\nnawet po wygaśnięciu efektu Explosive Emotions zmienione Afinności Umiejętności pozostają do końca Fazy.",
+      "pl": "gdy ta jednostka ma efekt Wybuchowych Emocji, Afinność wszystkich Umiejętności zmienia się na odpowiadającą Afinność.\nnawet po wygaśnięciu efektu Wybuchowych Emocji zmienione Afinności Umiejętności pozostają do końca Fazy.",
       "kr_sha256": "0630925db80491d6f7730d0c2b4a052f9419796c6e104bb19a41e61a16c937df",
       "en_sha256": "5ac8c0df51c9723dc24b0826ae30e5accaccb5e39b98f1470a722a850e88e2ea",
       "origin": "ai"

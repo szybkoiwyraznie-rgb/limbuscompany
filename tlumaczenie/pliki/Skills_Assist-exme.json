@@ -451,13 +451,13 @@
       "origin": "ai"
     },
     "dataList[id=40004004].levelList[level=1].desc": {
-      "pl": "celuje w Slot Umiejętności z najwyższą maksymalną Mocą\n[WhenUse] do końca tej Umiejętności:\n- otrzymuje o 2% mniej obrażeń z Ataków za każde 1 [Breath] tej jednostki (min. -80%)\n- Moc Starcia -1 za każde 1 [Breath] tej jednostki (min. -30)\n- nie przechodzi w Przełamanie od otrzymywanych obrażeń\n[WinDuel] zyskuje 5 [Breath]\n[DefeatDuel] po otrzymaniu trafienia używa „To Claim Their Bones”\n[EndBattle] do następnej tury nie może użyć „Yield My Flesh”",
+      "pl": "celuje w Slot Umiejętności z najwyższą maksymalną Mocą\n[WhenUse] do końca tej Umiejętności:\n- otrzymuje o 2% mniej obrażeń z Ataków za każde 1 [Breath] tej jednostki (min. -80%)\n- Moc Starcia -1 za każde 1 [Breath] tej jednostki (min. -30)\n- nie przechodzi w Przełamanie od otrzymywanych obrażeń\n[WinDuel] zyskuje 5 [Breath]\n[DefeatDuel] po otrzymaniu trafienia używa „Łamanie Kości”\n[EndBattle] do następnej tury nie może użyć „Oddam Ciało”",
       "kr_sha256": "50c5ec246aec71e4ce87cbca763fb208bc4e6bb5121b22d57495ba84ac16ceea",
       "en_sha256": "e628cbec8e7feaa2223ff1c2d0dd1a43a02ce763ba5e3bdbdc4f926ba283cc3c",
       "origin": "ai"
     },
     "dataList[id=40004004].levelList[level=1].name": {
-      "pl": "Poświęcić Ciało",
+      "pl": "Oddam Ciało",
       "kr_sha256": "d944fcaef320d3d7fe1dff98413f36a7bc465c43fdebcb234ed1718cbbdb2034",
       "en_sha256": "880b673d55bd2fb9e2ee3b4ad59e152f564c0d214c001f360a94871c7cf654b0",
       "origin": "ai"

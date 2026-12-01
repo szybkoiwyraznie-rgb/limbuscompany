@@ -97,7 +97,7 @@
       "origin": "ai"
     },
     "dataList[id=951803].desc": {
-      "pl": "gdy Słup Telekomunikacyjny zostaje Przełamany lub zniszczony, [DogThunder] spada do 0;\nwszystkie Umiejętności ataku Alleyway Watchdog zostają w tej turze anulowane",
+      "pl": "gdy Słup Telekomunikacyjny zostaje Przełamany lub zniszczony, [DogThunder] spada do 0;\nwszystkie Umiejętności ataku Psa Stróżującego Zaułków zostają w tej turze anulowane",
       "kr_sha256": "4414433ccf3e78a9a557b4f5dfc02f4ddd48c64dbf43a9eb7d8ce91470df6285",
       "en_sha256": "3ce2c0a513e6f4c48b5d8ba003ee4c378243681b745b3269c99e880c476256d2",
       "origin": "ai"
@@ -367,13 +367,13 @@
       "origin": "ai"
     },
     "dataList[id=953401].name": {
-      "pl": "Dhyāna",
+      "pl": "Medytacja",
       "kr_sha256": "2c7acf59af704efb1cb39009e065a97d62b6d6ed9741e14e51dc32022648f1d5",
       "en_sha256": "fe8059512243fd7cd6ae039d50038a6859ca35e01bbf1de3cd2f5c6da8697be4",
       "origin": "ai"
     },
     "dataList[id=953402].desc": {
-      "pl": "wszystkie jednostki przenoszą 10 [Cycle] na swoje cele przy trafieniu\n(stos przenoszonego [Cycle] rośnie o 5 za każde starcie)\n[Cycle] nie jest przenoszona na My Form Empties, dopóki żyją jego sojusznicy",
+      "pl": "wszystkie jednostki przenoszą 10 [Cycle] na swoje cele przy trafieniu\n(stos przenoszonego [Cycle] rośnie o 5 za każde starcie)\n[Cycle] nie jest przenoszona na jednostkę „Forma, Którą Wypełnia Pustka”, dopóki żyją jego sojusznicy",
       "kr_sha256": "f6ae9100f7143b77403fb12001845d8b57cee9719fc3b4218fee55ff4bfdd146",
       "en_sha256": "89a0fa5d14099429cf469947f902e06587276ed11ae67461dd77919f24e3829a",
       "origin": "ai"
@@ -403,7 +403,7 @@
       "origin": "ai"
     },
     "dataList[id=953404].name": {
-      "pl": "Nirmāna",
+      "pl": "Przemiana",
       "kr_sha256": "d1a537bb70f1b6f2466ca3ff40caa32b2936e2b96cf40a25b4fd00e379fa349f",
       "en_sha256": "7d8287c6c1beeb7a2df615b328146397b6b2268e3c4a2037dd9abd8064c68ebf",
       "origin": "ai"

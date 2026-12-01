@@ -40,7 +40,7 @@
 |      000 | Wataha Heishou - Gałąź You                        |               6 | Żądza             | Rozdarcie, Podpalenie  |
 |      000 | Dom Pająków: Uczeń z Małego Palca                 |               7 | Przygnębienie     | Oddech, Krwawienie     |
 |      000 | Haute Couture:: Szkarłatny Bóg Le Rouge           |               8 | Obżar.            | Ładowanie, Krwawienie  |
-|      000 | Fikser Biura Klin                                 | wydarzenie 9110 | Obżar.            | Oddech, Wstrząs        |
+|      000 | Fikser Biura Klina                                | wydarzenie 9110 | Obżar.            | Oddech, Wstrząs        |
 
 ## Profile
 
@@ -2940,7 +2940,7 @@ Na koniec ataku Umiejętnością ataku ten sojusznik odzyskuje 5% Maks. HP (min.
 - **Zwycięstwo EX CLEAR:** Mark my words, Obsidian God. At the end of this adventure... I *will* wrest free of my fate as you have gazed it.
 - **Porażka:** ... I am once again reduced to an experience. I am still nothing more than an experience that ravenously devours...
 
-### 000 Fikser Biura Klin — Sinclair
+### 000 Fikser Biura Klina — Sinclair
 
 > Siedemnasta Tożsamość Sinclair
 
@@ -2966,7 +2966,7 @@ Na koniec ataku Umiejętnością ataku ten sojusznik odzyskuje 5% Maks. HP (min.
 |          3 | Obżar. | Kłucie |          3 |         +4 |      2 |           +2 |    1 |
 
 *Od ulepszenia 1:* [Przy Użyciu] Zyskuje 1 [Oddech]  
-[Więź]: Po Rezonansie z Umiejętnościami Wedge Office Fikser Don Quixote uruchamia poniższe efekty (1 raz na turę):  
+[Więź]: Po Rezonansie z Umiejętnościami Fiksera Biura Klina Don Quixote uruchamia poniższe efekty (1 raz na turę):  
 - [Przy Użyciu] Moc Starcia +1  
 - [Przy Użyciu] Zyskuje 1 [Ocena Pola Walki]  
 - [Przy Użyciu] Ponownie używa ostatnią monetę 1 raz  
@@ -2976,7 +2976,7 @@ Moneta 2: [Ponowne Użycie - Przy Trafieniu] Nakłada 1 [Klin - Don Quixote]
 
 *Od ulepszenia 2:* [Przy Użyciu] Moc Końcowa +1 za każde 4 (suma Mocy [Oddech] własnej i Mocy [Wstrząs] celu) (maks. 2)  
 [Przy Użyciu] Zyskuje 2 [Oddech]  
-[Więź]: Po Rezonansie z Umiejętnościami Wedge Office Fikser Don Quixote uruchamia poniższe efekty (1 raz na turę):  
+[Więź]: Po Rezonansie z Umiejętnościami Fiksera Biura Klina Don Quixote uruchamia poniższe efekty (1 raz na turę):  
 - [Przy Użyciu] Moc Starcia +2  
 - [Przy Użyciu] Zyskuje 1 [Ocena Pola Walki]  
 - [Przy Użyciu] Ponownie używa ostatnią monetę 1 raz  
@@ -2986,7 +2986,7 @@ Moneta 2: [Ponowne Użycie - Przy Trafieniu] Nakłada 1 [Klin - Don Quixote]
 
 *Od ulepszenia 4:* [Przy Użyciu] Moc Końcowa +1 za każde 4 (suma Mocy [Oddech] własnej i Mocy [Wstrząs] celu) (maks. 3)  
 [Przy Użyciu] Zyskuje 2 [Oddech]  
-[Więź]: Po Rezonansie z Umiejętnościami Wedge Office Fikser Don Quixote uruchamia poniższe efekty (1 raz na turę):  
+[Więź]: Po Rezonansie z Umiejętnościami Fiksera Biura Klina Don Quixote uruchamia poniższe efekty (1 raz na turę):  
 - [Przy Użyciu] Moc Starcia +2  
 - [Przy Użyciu] Zyskuje 1 [Ocena Pola Walki]  
 - [Przy Użyciu] Ponownie używa ostatnią monetę 1 raz  
@@ -3026,7 +3026,7 @@ Moneta 3: Zadaje +5% obrażeń za każde 1 [Ocena Pola Walki] (maks. 20%)
 
 *Od ulepszenia 3:* [Przy Użyciu] Przy 6+ (suma Mocy [Oddech] własnej i Mocy [Wstrząs] celu) Moc Monet +1  
 [Przy Użyciu] Zyskuje 2 [Oddech]  
-[Więź]: Po Rezonansie z Umiejętnościami Wedge Office Fikser Don Quixote uruchamia poniższe efekty (1 raz na turę):  
+[Więź]: Po Rezonansie z Umiejętnościami Fiksera Biura Klina Don Quixote uruchamia poniższe efekty (1 raz na turę):  
 - [Przy Użyciu] Moc Starcia +1  
 - [Przy Użyciu] Zyskuje 1 [Ocena Pola Walki]  
 - [Przy Użyciu] Zadaje +20% obrażeń  
@@ -3039,7 +3039,7 @@ Moneta 4: [Przy Trafieniu] Wywołuje [Wybuch Wstrząsu]. Zmniejsza Licznik [Wstr
 
 *Od ulepszenia 4:* [Przy Użyciu] Przy 6+ (suma Mocy [Oddech] własnej i Mocy [Wstrząs] celu) Moc Monet +1  
 [Przy Użyciu] Zyskuje 2 [Oddech]  
-[Więź]: Po Rezonansie z Umiejętnościami Wedge Office Fikser Don Quixote uruchamia poniższe efekty (1 raz na turę):  
+[Więź]: Po Rezonansie z Umiejętnościami Fiksera Biura Klina Don Quixote uruchamia poniższe efekty (1 raz na turę):  
 - [Przy Użyciu] Moc Starcia +3  
 - [Przy Użyciu] Zyskuje 1 [Ocena Pola Walki]  
 - [Przy Użyciu] Zadaje +30% obrażeń  
@@ -3061,12 +3061,12 @@ Moneta 4: [Przy Trafieniu] Wywołuje [Wybuch Wstrząsu]. Zmniejsza Licznik [Wstr
 Moc Starcia +1 za każde 2 [Klin - Don Quixote] celu (maks. 4)  
 [Przy Użyciu] Przy 6+ (suma Mocy [Oddech] własnej i Mocy [Wstrząs] celu) Moc Monet +1  
 [Przy Użyciu] Zyskuje 2 [Oddech]  
-[Więź]: Po Rezonansie z Umiejętnościami Wedge Office Fikser Don Quixote uruchamia poniższe efekty (1 raz na turę):  
+[Więź]: Po Rezonansie z Umiejętnościami Fiksera Biura Klina Don Quixote uruchamia poniższe efekty (1 raz na turę):  
 - [Przy Użyciu] Moc Starcia +1  
 - [Przy Użyciu] Zyskuje 1 [Ocena Pola Walki]  
 - [Przy Użyciu] Zadaje +20% obrażeń  
 [Koniec Ataku] Usuwa cały [Klin - Don Quixote] celu  
-[Koniec Ataku] Sojusznik Tożsamości Wedge Office Rep Outis zyskuje 3 [Przewaga]  
+[Koniec Ataku] Sojusznik Tożsamości Szef Biura Klina Outis zyskuje 3 [Przewaga]  
 Moneta 1: [Moneta Niezniszczalna]  
 Moneta 1: [Przy Trafieniu] Zyskuje 4 [Oddech]  
 Moneta 2: [Moneta Niezniszczalna]  
@@ -3083,12 +3083,12 @@ Moneta 3: [Ponowne Użycie - Przy Trafieniu] Wywołuje [Wybuch Wstrząsu] 2 razy
 Moc Starcia +1 za każde 2 [Klin - Don Quixote] celu (maks. 4)  
 [Przy Użyciu] Przy 6+ (suma Mocy [Oddech] własnej i Mocy [Wstrząs] celu) Moc Monet +1  
 [Przy Użyciu] Zyskuje 2 [Oddech]  
-[Więź]: Po Rezonansie z Umiejętnościami Wedge Office Fikser Don Quixote uruchamia poniższe efekty (1 raz na turę):  
+[Więź]: Po Rezonansie z Umiejętnościami Fiksera Biura Klina Don Quixote uruchamia poniższe efekty (1 raz na turę):  
 - [Przy Użyciu] Moc Starcia +3  
 - [Przy Użyciu] Zyskuje 1 [Ocena Pola Walki]  
 - [Przy Użyciu] Zadaje +30% obrażeń  
 [Koniec Ataku] Usuwa cały [Klin - Don Quixote] celu  
-[Koniec Ataku] Sojusznik Tożsamości Wedge Office Rep Outis zyskuje 3 [Przewaga]  
+[Koniec Ataku] Sojusznik Tożsamości Szef Biura Klina Outis zyskuje 3 [Przewaga]  
 Moneta 1: [Moneta Niezniszczalna]  
 Moneta 1: [Przy Trafieniu] Zyskuje 4 [Oddech]  
 Moneta 2: [Moneta Niezniszczalna]  
@@ -3128,10 +3128,10 @@ Moneta 3: [Ponowne Użycie - Przy Trafieniu] Wywołuje [Wybuch Wstrząsu] 2 razy
 *od ulepszenia 1*
 
 W menu wyposażenia drużyny:  
-- Wybranie Wedge Office Fikser Sinclair automatycznie wybiera Tożsamość Don Quixote jako Wedge Office Fikser Don Quixote  
-- Odwołanie Wedge Office Fikser Don Quixote automatycznie wybiera Tożsamość Sinclair jako najnowszą wybraną Tożsamość, która nie jest Wedge Office Fikser Sinclair (jeżeli Tożsamość Wedge Office Fikser Sinclair była już wybrana przy wejściu do menu wyposażenia, jej odwołanie automatycznie wybierze Grzesznik LCB Sinclair)  
+- Wybranie Fiksera Biura Klina Sinclair automatycznie wybiera Tożsamość Don Quixote jako Fikser Biura Klina Don Quixote  
+- Odwołanie Fiksera Biura Klina Don Quixote automatycznie wybiera Tożsamość Sinclair jako najnowszą wybraną Tożsamość, która nie jest Fikserem Biura Klina Sinclair (jeżeli Tożsamość Fikser Biura Klina Sinclair była już wybrana przy wejściu do menu wyposażenia, jej odwołanie automatycznie wybierze Grzesznik LCB Sinclair)  
   
-Od początku tury do rozpoczęcia walki, jeżeli Szybkość jest niższa niż Szybkość sojusznika Tożsamości Wedge Office Fikser Don Quixote, Szybkość rośnie, aż wartości się zrównają (ten efekt nie uruchamia się, jeżeli którakolwiek z tych dwóch Tożsamości ma -45 Poczytalności albo działa na nią efekt unieruchamiający Szybkość)
+Od początku tury do rozpoczęcia walki, jeżeli Szybkość jest niższa niż Szybkość sojusznika Tożsamości Fikser Biura Klina Don Quixote, Szybkość rośnie, aż wartości się zrównają (ten efekt nie uruchamia się, jeżeli którakolwiek z tych dwóch Tożsamości ma -45 Poczytalności albo działa na nią efekt unieruchamiający Szybkość)
 
 #### Pasywka bojowa: Wbijanie Klinu
 
@@ -3148,21 +3148,21 @@ Po spełnieniu któregokolwiek z poniższych warunków nakłada 1 [Klin - Sincla
 *od ulepszenia 1*
 
 Gdy sojusznik Tożsamości Dawn Office Fikser Faust używa Umiejętności „Rozczłonkowanie w Południe”, moneta 2 tej Umiejętności zyskuje poniższe efekty (1 raz na turę):  
-- [Więź]: Wedge Office Fikser Sinclair  
+- [Więź]: Fikser Biura Klina Sinclair  
 · [Przy Trafieniu] Nakłada 2 [Podpalenie] i zwiększa Licznik [Podpalenie] o 2  
 · [Przy Trafieniu] Nakłada 2 [Wstrząs]  
 · [Przy Trafieniu] Nakłada 1 [Klin - Sinclair]  
-· [Przy Trafieniu] Sojusznik Tożsamości Wedge Office Rep Outis zyskuje 1 [Braterstwo Świtu]
+· [Przy Trafieniu] Sojusznik Tożsamości Szef Biura Klina Outis zyskuje 1 [Braterstwo Świtu]
 
 #### Pasywka bojowa: Panie Don Quixote... skupmy się na zadaniu.
 
 *od ulepszenia 2*
 
 W menu wyposażenia drużyny:  
-- Wybranie Wedge Office Fikser Sinclair automatycznie wybiera Tożsamość Don Quixote jako Wedge Office Fikser Don Quixote  
-- Odwołanie Wedge Office Fikser Don Quixote automatycznie wybiera Tożsamość Sinclair jako najnowszą wybraną Tożsamość, która nie jest Wedge Office Fikser Sinclair (jeżeli Tożsamość Wedge Office Fikser Sinclair była już wybrana przy wejściu do menu wyposażenia, jej odwołanie automatycznie wybierze Grzesznik LCB Sinclair)  
+- Wybranie Fiksera Biura Klina Sinclair automatycznie wybiera Tożsamość Don Quixote jako Fikser Biura Klina Don Quixote  
+- Odwołanie Fiksera Biura Klina Don Quixote automatycznie wybiera Tożsamość Sinclair jako najnowszą wybraną Tożsamość, która nie jest Fikserem Biura Klina Sinclair (jeżeli Tożsamość Fikser Biura Klina Sinclair była już wybrana przy wejściu do menu wyposażenia, jej odwołanie automatycznie wybierze Grzesznik LCB Sinclair)  
   
-Od początku tury do rozpoczęcia walki, jeżeli Szybkość jest niższa niż Szybkość sojusznika Tożsamości Wedge Office Fikser Don Quixote, Szybkość rośnie, aż wartości się zrównają (ten efekt nie uruchamia się, jeżeli którakolwiek z tych dwóch Tożsamości ma -45 Poczytalności albo działa na nią efekt unieruchamiający Szybkość)
+Od początku tury do rozpoczęcia walki, jeżeli Szybkość jest niższa niż Szybkość sojusznika Tożsamości Fikser Biura Klina Don Quixote, Szybkość rośnie, aż wartości się zrównają (ten efekt nie uruchamia się, jeżeli którakolwiek z tych dwóch Tożsamości ma -45 Poczytalności albo działa na nią efekt unieruchamiający Szybkość)
 
 #### Pasywka bojowa: Wbijanie Klinu
 
@@ -3179,11 +3179,11 @@ Po spełnieniu któregokolwiek z poniższych warunków nakłada 1 [Klin - Sincla
 *od ulepszenia 2*
 
 Gdy sojusznik Tożsamości Dawn Office Fikser Faust używa Umiejętności „Rozczłonkowanie w Południe”, moneta 2 tej Umiejętności zyskuje poniższe efekty (1 raz na turę):  
-- [Więź]: Wedge Office Fikser Sinclair  
+- [Więź]: Fikser Biura Klina Sinclair  
 · [Przy Trafieniu] Nakłada 2 [Podpalenie] i zwiększa Licznik [Podpalenie] o 2  
 · [Przy Trafieniu] Nakłada 2 [Wstrząs]  
 · [Przy Trafieniu] Nakłada 1 [Klin - Sinclair]  
-· [Przy Trafieniu] Sojusznik Tożsamości Wedge Office Rep Outis zyskuje 1 [Braterstwo Świtu]
+· [Przy Trafieniu] Sojusznik Tożsamości Szef Biura Klina Outis zyskuje 1 [Braterstwo Świtu]
 
 #### Pasywka bojowa: Łowcy Miasta
 
@@ -3198,10 +3198,10 @@ Przy ponad 20 Mocy [Oddech] podstawowe Umiejętności zadają +(nadwyżka)% wię
 *od ulepszenia 4*
 
 W menu wyposażenia drużyny:  
-- Wybranie Wedge Office Fikser Sinclair automatycznie wybiera Tożsamość Don Quixote jako Wedge Office Fikser Don Quixote  
-- Odwołanie Wedge Office Fikser Don Quixote automatycznie wybiera Tożsamość Sinclair jako najnowszą wybraną Tożsamość, która nie jest Wedge Office Fikser Sinclair (jeżeli Tożsamość Wedge Office Fikser Sinclair była już wybrana przy wejściu do menu wyposażenia, jej odwołanie automatycznie wybierze Grzesznik LCB Sinclair)  
+- Wybranie Fiksera Biura Klina Sinclair automatycznie wybiera Tożsamość Don Quixote jako Fikser Biura Klina Don Quixote  
+- Odwołanie Fiksera Biura Klina Don Quixote automatycznie wybiera Tożsamość Sinclair jako najnowszą wybraną Tożsamość, która nie jest Fikserem Biura Klina Sinclair (jeżeli Tożsamość Fikser Biura Klina Sinclair była już wybrana przy wejściu do menu wyposażenia, jej odwołanie automatycznie wybierze Grzesznik LCB Sinclair)  
   
-Od początku tury do rozpoczęcia walki, jeżeli Szybkość jest niższa niż Szybkość sojusznika Tożsamości Wedge Office Fikser Don Quixote, Szybkość rośnie, aż wartości się zrównają (ten efekt nie uruchamia się, jeżeli którakolwiek z tych dwóch Tożsamości ma -45 Poczytalności albo działa na nią efekt unieruchamiający Szybkość)
+Od początku tury do rozpoczęcia walki, jeżeli Szybkość jest niższa niż Szybkość sojusznika Tożsamości Fikser Biura Klina Don Quixote, Szybkość rośnie, aż wartości się zrównają (ten efekt nie uruchamia się, jeżeli którakolwiek z tych dwóch Tożsamości ma -45 Poczytalności albo działa na nią efekt unieruchamiający Szybkość)
 
 #### Pasywka bojowa: Wbijanie Klinu
 
@@ -3218,11 +3218,11 @@ Po spełnieniu któregokolwiek z poniższych warunków nakłada 1 [Klin - Sincla
 *od ulepszenia 4*
 
 Gdy sojusznik Tożsamości Dawn Office Fikser Faust używa Umiejętności „Rozczłonkowanie w Południe”, moneta 2 tej Umiejętności zyskuje poniższe efekty (1 raz na turę):  
-- [Więź]: Wedge Office Fikser Sinclair  
+- [Więź]: Fikser Biura Klina Sinclair  
 · [Przy Trafieniu] Nakłada 2 [Podpalenie] i zwiększa Licznik [Podpalenie] o 2  
 · [Przy Trafieniu] Nakłada 2 [Wstrząs]  
 · [Przy Trafieniu] Nakłada 1 [Klin - Sinclair]  
-· [Przy Trafieniu] Sojusznik Tożsamości Wedge Office Rep Outis zyskuje 1 [Braterstwo Świtu]
+· [Przy Trafieniu] Sojusznik Tożsamości Szef Biura Klina Outis zyskuje 1 [Braterstwo Świtu]
 
 #### Pasywka bojowa: Łowcy Miasta
 

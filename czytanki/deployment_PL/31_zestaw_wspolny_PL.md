@@ -905,7 +905,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 - **Hora de Fiesta** — na początku tury wszyscy sojusznicy przywracają 10 Poczytalności
 przy 20+ Poczytalności, zyskuje 1 Wzrost Mocy Ataku i 1 Wzrost Mocy Obrony na początku tury.
-- **Se Acabó la Fiesta** — gdy ta jednostka zostaje pokonana, wszyscy jej sojusznicy tracą 45 Poczytalności.
+- **Koniec Imprezy** — gdy ta jednostka zostaje pokonana, wszyscy jej sojusznicy tracą 45 Poczytalności.
 
 #### Hołdujący Inkwizytor N Corp.
 

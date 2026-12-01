@@ -79,7 +79,7 @@
       "origin": "ai"
     },
     "dataList[id=837203].desc": {
-      "pl": "jeżeli istnieją wrogowie z HP równym 30% lub mniej, używa Umiejętności „I Don't Need Ugly Things!!”.",
+      "pl": "jeżeli istnieją wrogowie z HP równym 30% lub mniej, używa Umiejętności „Nie Potrzebuję Brzydkich Rzeczy!!”.",
       "kr_sha256": "9837b276dc4a41eacbe747c6c9d2a347147f1f80a32f1f8769684fdbbb597c2a",
       "en_sha256": "dfd8abc96f1b825c6164e154662a6834c21bf43a3a9cccb245546f40f09c56e5",
       "origin": "ai"

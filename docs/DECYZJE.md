@@ -270,6 +270,12 @@ Polecenie właściciela po E-097 („Proste i jednoznaczne”):
 - Kanon Tłumacza nadal ma pierwszeństwo; korekty dotyczą wyłącznie wpisów
   `origin: ai` i zostają `origin: ai`. Wykonanie: zwrotka `K11` (E-098),
   tabela form w `paczki_ai/SLOWNIK_TERMINOW.md`.
+- **Nazwy jednostek i Umiejętności w tekstach AI (E-104):** właściciel:
+  „Jeśli koreańskie nazwy są fonetycznie angielskie to je zostaw, jeśli nie
+  to zmień. Nie musisz mnie pytać.” — angielska nazwa w tekście AI zostaje
+  tylko przy KR fonetycznym (Lobotomy E.G.O, Sous Chef, Single Kick), w
+  przeciwnym razie polska forma z nazwy jednostki, odmieniona. Wykonanie:
+  zwrotka `K14`.
 
 ## Otwarte (decyduje właściciel; agent przygotowuje opcje)
 

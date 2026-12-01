@@ -97,7 +97,7 @@
       "origin": "ai"
     },
     "dataList[id=600605].desc": {
-      "pl": "w tej walce stosuje następujące efekty na Little Brother Werner:\n- <color=#ff6000><mark=#ff000040><b><u>otrzymuje +25% obrażeń od Umiejętności Uderzenia (w przypadku Umiejętności E.G.O, zamiast tego +100% obrażeń)</u></b></mark></color>",
+      "pl": "w tej walce stosuje następujące efekty na Młodszego Brata Wernera:\n- <color=#ff6000><mark=#ff000040><b><u>otrzymuje +25% obrażeń od Umiejętności Uderzenia (w przypadku Umiejętności E.G.O, zamiast tego +100% obrażeń)</u></b></mark></color>",
       "kr_sha256": "34e36525c35bd810c17ab6bf73ddfaee65d58e61648a5ea9ab7341837f92b4d1",
       "en_sha256": "1e61fc3ee772d068dec94ecadeec8647e4395604a0d4dc3685aa99ede2352cc9",
       "origin": "ai"
@@ -151,7 +151,7 @@
       "origin": "ai"
     },
     "dataList[id=601104].desc": {
-      "pl": "gdy Słup Telegraficzny zostaje Przełamany lub zniszczony, [DogThunder] spada do 0;\nwszystkie Umiejętności ataku Alleyway Watchdog zostają w tej turze anulowane",
+      "pl": "gdy Słup Telegraficzny zostaje Przełamany lub zniszczony, [DogThunder] spada do 0;\nwszystkie Umiejętności ataku Psa Stróżującego Zaułków zostają w tej turze anulowane",
       "kr_sha256": "4414433ccf3e78a9a557b4f5dfc02f4ddd48c64dbf43a9eb7d8ce91470df6285",
       "en_sha256": "c0357a96b2866dd883953bc947a9b0065f82f12d2eeabcd208a3243ea80e6201",
       "origin": "ai"

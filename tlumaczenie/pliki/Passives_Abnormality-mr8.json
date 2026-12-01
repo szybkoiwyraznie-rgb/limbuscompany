@@ -1,7 +1,7 @@
 {
   "entries": {
     "dataList[id=155101].desc": {
-      "pl": "<color=#ff6000><mark=#ff000040><b><u>jeżeli jednostka ma [SapsareeCooking], używa Umiejętności „Aah! I'm on lunch break, you hear?” na samym końcu tury</u></b></mark></color>\n(nie uruchamia się, jeżeli wszystkie inne cele zostały pokonane albo jednostka jest Przełamana)\nna koniec tury, jeżeli jednostka nie użyła Umiejętności „Aah! I'm on lunch break, you hear?”, zyskuje 1 [SapsareeHungry]",
+      "pl": "<color=#ff6000><mark=#ff000040><b><u>jeżeli jednostka ma [SapsareeCooking], używa Umiejętności „Ach! To czas mojego lunchu, rozumiecie?” na samym końcu tury</u></b></mark></color>\n(nie uruchamia się, jeżeli wszystkie inne cele zostały pokonane albo jednostka jest Przełamana)\nna koniec tury, jeżeli jednostka nie użyła Umiejętności „Ach! To czas mojego lunchu, rozumiecie?”, zyskuje 1 [SapsareeHungry]",
       "kr_sha256": "a54ba51fbe3e538ec6ad955a2c458982d6cc2d2c40b53165d7e6c1c432a04e2f",
       "en_sha256": "f33711d1cb1267b10384e5749dfe047b2bfe24217e2a4dfb543f6c7adcf88edf",
       "origin": "ai"

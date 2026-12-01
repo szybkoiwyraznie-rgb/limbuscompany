@@ -25,7 +25,7 @@
       "origin": "ai"
     },
     "dataList[id=863003].desc": {
-      "pl": "przy 75%- HP, zmienia wzorzec\nprzy zmianie wzorca przywołuje G Corp. Head Manager i Downcast Veteran; następnie nakłada Napiętnowanego na cel z najniższym aktualnym HP\n- Minimalna i Maksymalna Szybkość tej jednostki wynosi 1.\n- zyskuje 300 HP Tarczy.",
+      "pl": "przy 75%- HP, zmienia wzorzec\nprzy zmianie wzorca przywołuje Szefa Wydziału G Corp. i Zmroczonego Rozbitego Żołnierza; następnie nakłada Napiętnowanego na cel z najniższym aktualnym HP\n- Minimalna i Maksymalna Szybkość tej jednostki wynosi 1.\n- zyskuje 300 HP Tarczy.",
       "kr_sha256": "a42df91b329c119518ccde3803edbf15837e4a32de4e279e50bd3043bc4374bf",
       "en_sha256": "688c4524a0f66aea2ae6e4399f022bbb6a6aac36cdc7c66cfd44af65a7340e2c",
       "origin": "ai"
@@ -49,7 +49,7 @@
       "origin": "ai"
     },
     "dataList[id=863101].desc": {
-      "pl": "gdy jednostka ginie od Der Fluchschütze, nakłada na Der Fluchschütze 1 [Agility], 1 [Enhancement] i 2 [AttackDmgUp] w następnej turze",
+      "pl": "gdy jednostka ginie od Strzelca Przeklętej Kuli, nakłada na Strzelca Przeklętej Kuli 1 [Agility], 1 [Enhancement] i 2 [AttackDmgUp] w następnej turze",
       "kr_sha256": "01f8043f259eadd1c63f360fdb48686d2500a7f6058eb00c8ebfb9b1f9805e03",
       "en_sha256": "b9ed7ddd5050eca60b9ac61f10ca1ffa17e3a4b03b3377ad205a4229566ca02a",
       "origin": "ai"
@@ -85,7 +85,7 @@
       "origin": "ai"
     },
     "dataList[id=863201].desc": {
-      "pl": "na początku pierwszej tury, w której pojawił się „Sleeping Bag of a Bygone Day”, zyskuje 10 Siły [Breath] i +10 Licznik [Breath]\n\nna koniec tury, jeżeli Siła [Breath] lub Licznik [Breath] jest niższy niż 10, zużywa HP Części-Głowy równe 2% Maks. HP Core, by zyskać 5 [Breath] i +5 Licznik [Breath] (ten efekt nie może zniszczyć Części ani pokonać jednostki)",
+      "pl": "na początku pierwszej tury, w której pojawił się „Śpiwór Minionych Dni”, zyskuje 10 Siły [Breath] i +10 Licznik [Breath]\n\nna koniec tury, jeżeli Siła [Breath] lub Licznik [Breath] jest niższy niż 10, zużywa HP Części-Głowy równe 2% Maks. HP Core, by zyskać 5 [Breath] i +5 Licznik [Breath] (ten efekt nie może zniszczyć Części ani pokonać jednostki)",
       "kr_sha256": "a1ca119eb9828ea6c32acdb18cbb37e743f881c00a11826faad663c2e4daffad",
       "en_sha256": "eeec44041332ed0a5d90c64de365cad40919faad327e8bac2e7a28213ab410bf",
       "origin": "ai"
@@ -157,7 +157,7 @@
       "origin": "ai"
     },
     "dataList[id=863207].desc": {
-      "pl": "przy 40% lub mniej HP Core, w następnej turze używa „Share the Pain”",
+      "pl": "przy 40% lub mniej HP Core, w następnej turze używa „Dziel Ból”",
       "kr_sha256": "44ac4fd24e4160bbd5d7c82b128e86cb504f25583f617fbcb9f9ab62450360b6",
       "en_sha256": "862f3c0d41e0142ad84ab8f87b9d971c6c9748e502388791c0e5758dc4a5e81f",
       "origin": "ai"

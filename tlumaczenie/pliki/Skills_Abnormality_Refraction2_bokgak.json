@@ -73,7 +73,7 @@
       "origin": "ai"
     },
     "dataList[id=960104].levelList[level=1].coinlist[#0].coindescs[#2].desc": {
-      "pl": "Fairy Gentleman przechodzi w stan Przełamania w następnej turze",
+      "pl": "Wróżkowy Dżentelmen przechodzi w stan Przełamania w następnej turze",
       "kr_sha256": "42b08792eb89f642954de8e7bf9595cdcb418739194c74515c88da0477f9c0d1",
       "en_sha256": "d8396a1076e66e50116229e99820a14bcbeebeb73890f3d510eecdc43b23cc16",
       "origin": "ai"
@@ -127,7 +127,7 @@
       "origin": "ai"
     },
     "dataList[id=960106].levelList[level=1].desc": {
-      "pl": "[StartBattle] przywołuje Refracted Fairy Wine w następnej turze\n[DefeatDuel] Refracted Fairy Wine zostaje przywołane z 50% HP\n[DefeatDuel] zadaje o 80% mniej obrażeń, a te obrażenia nie Przełamują celu",
+      "pl": "[StartBattle] przywołuje Załamane Wino Wróżek w następnej turze\n[DefeatDuel] Załamane Wino Wróżek zostaje przywołane z 50% HP\n[DefeatDuel] zadaje o 80% mniej obrażeń, a te obrażenia nie Przełamują celu",
       "kr_sha256": "140e97c089d8c4770f0b475995aab46d12f0dc45bac9cf42854e5c17f807db4d",
       "en_sha256": "d3b3c564113af335a95efaecda0993fc9dfff268c78a2253e54625daffa9bdab",
       "origin": "ai"
@@ -163,7 +163,7 @@
       "origin": "ai"
     },
     "dataList[id=960301].levelList[level=1].name": {
-      "pl": "Brush Wounds",
+      "pl": "Przeszarpnięcie Ran",
       "kr_sha256": "b20806e19382ccc584bf967557b80d438a65264e43c99d8eeaac7b0fa0ffea33",
       "en_sha256": "8c504685be9f9d42da5ae9c4dfc2a1883b8def8a2ddc17d80bb1e1be3e84bba5",
       "origin": "ai"
@@ -229,7 +229,7 @@
       "origin": "ai"
     },
     "dataList[id=960304].levelList[level=1].desc": {
-      "pl": "priorytet: cel z największą Siłą [Laceration]\n[StartBattle] przywołuje Refracted Clover w następnej turze\n[DefeatDuel] Refracted Clover zostaje przywołane z 50% HP\n[DefeatDuel] zadaje o 80% mniej obrażeń, a te obrażenia nie Przełamują celu",
+      "pl": "priorytet: cel z największą Siłą [Laceration]\n[StartBattle] przywołuje Załamany Clover w następnej turze\n[DefeatDuel] Załamany Clover zostaje przywołany z 50% HP\n[DefeatDuel] zadaje o 80% mniej obrażeń, a te obrażenia nie Przełamują celu",
       "kr_sha256": "9ca8fadfecbf00a519a5ec8d3d78196fd271ceea1d5c72bcdc1e66610e06d0b4",
       "en_sha256": "b40db547c8d90c10c116ebfff67109f518550468007667dfe8ac98b7d91145d3",
       "origin": "ai"

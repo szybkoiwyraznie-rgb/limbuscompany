@@ -2445,7 +2445,7 @@ powiązane Syreny nie mogą stracić przez te obrażenia więcej HP niż do 1.
 **Pasywki:**
 
 - **Ostatnia Walka** — przy 15% HP Szybkość jednostki zostaje ustalona na 1 i zyskuje 1 Spadek Mocy Ataku.
-nowo przywołane Stare Parasole mają o 30% więcej HP. co turę używa 'Cries Seeking Something'.
+nowo przywołane Stare Parasole mają o 30% więcej HP. co turę używa 'Płacz Szukający Czegoś'.
 
 #### Stary Parasol
 
@@ -2484,7 +2484,7 @@ nowo przywołane Stare Parasole mają o 30% więcej HP. co turę używa 'Cries S
 **Pasywki:**
 
 - **Stary i Porzucony** — gdy ta jednostka zostaje pokonana, pokonujący ją Grzesznik zyskuje 2 Pośpiechu w następnej turze.
-wszystkie Części Drifting Fox otrzymują 2 Spętania i 1 Odłamki Parasola.
+wszystkie Części Błędnego Lisa otrzymują 2 Spętania i 1 Odłamki Parasola.
 
 #### Wróżkowy Dżentelmen
 
@@ -2571,7 +2571,7 @@ wszystkie Części Drifting Fox otrzymują 2 Spętania i 1 Odłamki Parasola.
 
 **Pasywki:**
 
-- **Od Gorzały Czkawka!** — jeżeli 'I'll Have This!' trafi wroga z 5+ Pijackim Nastrojem, przechodzi w stan Przełamania.
+- **Od Gorzały Czkawka!** — jeżeli 'To Ja To Zjem!' trafi wroga z 5+ Pijackim Nastrojem, przechodzi w stan Przełamania.
 - **Pobudzający Zapach, Prawda?** — tajemniczy zapach wydobywający się z wnętrza podnosi na duchu.
 na początku fali nakłada 5 Uniesienia losowemu Grzesznikowi.
 
@@ -2727,7 +2727,7 @@ na początku fali nakłada 5 Uniesienia losowemu Grzesznikowi.
 
 **Pasywki:**
 
-- **Skażające Liście** — na początku tury nakłada 1 HP Healing Boost i 1 Wzrost Mocy Ataku na Fairy-Long-Legs.
+- **Skażające Liście** — na początku tury nakłada 1 HP Healing Boost i 1 Wzrost Mocy Ataku na Długonogą Wróżkę.
 
 #### Spiżowy Byk — Łzawiący
 
@@ -6515,9 +6515,9 @@ Ani ono, ani Grzesznika. Nie zostanie po tym nic prócz ran.
 
 **Pasywki:**
 
-- **Obnażona Perła** — Początek tury: jeżeli jej Green Slime wynosi 0, przechodzi w Przełamanie. Odporności Afinności Pearl maleją o 0.5 każda.
-gdy dochodzi do siebie z Przełamania, zyskuje 10 Green Slime.
-- **Zbierający Się Śluz** — w turze użycia Devouring Fluid Szybkość tej części wynosi 1.
+- **Obnażona Perła** — Początek tury: jeżeli jej Zielony Śluz wynosi 0, przechodzi w Przełamanie. Odporności Afinności Pearl maleją o 0.5 każda.
+gdy dochodzi do siebie z Przełamania, zyskuje 10 Zielonego Śluzu.
+- **Zbierający Się Śluz** — w turze użycia Płynu Podżerającego Szybkość tej części wynosi 1.
 
 #### Zielony Śluz
 
@@ -6550,8 +6550,8 @@ gdy dochodzi do siebie z Przełamania, zyskuje 10 Green Slime.
 
 **Pasywki:**
 
-- **Zielony Śluz** — gdy zostaje pokonana przez Ambling Pearl, Ambling Pearl zyskuje 3 Green Slime.
-- **Skażający Śluz** — Koniec tury: nakłada (2 + liczba żyjących Green Slime) Zatrucia wszystkim wrogom.
+- **Zielony Śluz** — gdy zostaje pokonana przez Kroczącą Perłę, Krocząca Perła zyskuje 3 Zielonego Śluzu.
+- **Skażający Śluz** — Koniec tury: nakłada (2 + liczba żyjących Zielonych Śluzów) Zatrucia wszystkim wrogom.
 
 #### Peccatulum Obżarstwa
 
@@ -7051,9 +7051,9 @@ zwiększa Licznik Oddechu o 3. od 2. tury, jeżeli część Fluorescence jest zn
 
 - **Utwardzenie** — otrzymuje obrażenia tylko przy wartości równej lub wyższej niż 12.
 obrażenia poniżej 12 są zerowane.
-- **Toczące się Szczątki** — gdy Dream-Devouring Siltcurrent użyje Blind Obsession, a ta jednostka nie zostanie zniszczona do końca tury, zadaje 20 obrażeń losowej Tożsamości.
+- **Toczące się Szczątki** — gdy Mułowy Prąd Pożerający Sny użyje Ślepej Obsesji, a ta jednostka nie zostanie zniszczona do końca tury, zadaje 20 obrażeń losowej Tożsamości.
 - **Zniszczone Szczątki** — przy śmierci HP nie spada poniżej 1.
-staje się Destroyed Flotsam.
+staje się Zniszczonymi Szczątkami.
 
 #### Ahab
 
@@ -7659,7 +7659,7 @@ Początek Fazy 2: przywraca HP do 50% Maks. HP i przywołuje 4 sojuszników; na 
 - **Kapitan Pequoda** — Początek tury: przy SP innym niż -45 przywraca 15 SP.
 Koniec tury: jeżeli jest w Panice, dochodzi do siebie i SP wraca do 0.
 - **Zagmatwane Rozkazy** — gdy ta jednostka przechodzi w Przełamanie, na koniec tury, jeżeli SP wszystkich pozostałych sojuszników jest poniżej 0, ich SP wraca do 0.
-- **Bezduszna Decyzja** — Początek Fazy 2: przywraca HP do maksimum; Queequeg i Starbuck nie uruchamiają już pasywki Captain's Orders. Ponadto Queequeg nie przechodzi w Przełamanie, nawet gdy wartość jej Bariery Wsparcia osiągnie 0.
+- **Bezduszna Decyzja** — Początek Fazy 2: przywraca HP do maksimum; Queequeg i Starbuck nie uruchamiają już pasywki „Rozkazy Kapitana”. Ponadto Queequeg nie przechodzi w Przełamanie, nawet gdy wartość jej Bariery Wsparcia osiągnie 0.
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
 
 #### Rozkwitłe E.G.O::Harpun Gazowy

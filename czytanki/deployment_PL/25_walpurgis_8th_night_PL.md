@@ -33,7 +33,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | Progi przełamania | 60% / 20%                                                                                                                                                    |
 | Odporności        | Kłucie ×1,5; Obuch ×0,75; Gniew ×2 (Zabójcza); Żądza ×1,2; Obżar. ×0,8; Przygnębienie ×2 (Zabójcza); Pycha ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
-*Opis:* Korpus BongBong [Orange]
+*Opis:* Korpus BongBong [Pomarańczowy]
 
 ##### Umiejętność: Natarcie (×2)
 
@@ -62,7 +62,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 **Pasywki:**
 
 - **Wędrująca Próba** — przy pojawieniu się zyskuje 1~3 [Przygotowanie do Wędrówki Stada]
-na początku tury, przy 0 [Przygotowanie do Wędrówki Stada], używa Umiejętności „Herd Migration"
+na początku tury, przy 0 [Przygotowanie do Wędrówki Stada], używa Umiejętności „Wędrówka Stada"
 (jeżeli jednostka jest Przełamana, dochodzi do siebie z Przełamania przy aktywacji tego efektu)
 
 jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
@@ -94,7 +94,7 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 | Progi przełamania | 60% / 20%                                                                                                                                                    |
 | Odporności        | Kłucie ×1,5; Obuch ×0,75; Gniew ×2 (Zabójcza); Żądza ×1,2; Obżar. ×0,8; Przygnębienie ×2 (Zabójcza); Pycha ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
-*Opis:* Korpus BongBong [Orange]
+*Opis:* Korpus BongBong [Pomarańczowy]
 
 ##### Umiejętność: Natarcie (×2)
 
@@ -123,7 +123,7 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 **Pasywki:**
 
 - **Wędrująca Próba** — przy pojawieniu się zyskuje 1~3 [Przygotowanie do Wędrówki Stada]
-na początku tury, przy 0 [Przygotowanie do Wędrówki Stada], używa Umiejętności „Herd Migration"
+na początku tury, przy 0 [Przygotowanie do Wędrówki Stada], używa Umiejętności „Wędrówka Stada"
 (jeżeli jednostka jest Przełamana, dochodzi do siebie z Przełamania przy aktywacji tego efektu)
 
 jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
@@ -155,7 +155,7 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 | Progi przełamania | 60% / 20%                                                                                                                                                    |
 | Odporności        | Kłucie ×1,5; Obuch ×0,75; Gniew ×2 (Zabójcza); Żądza ×1,2; Obżar. ×0,8; Przygnębienie ×2 (Zabójcza); Pycha ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
-*Opis:* Korpus BongBong [Orange]
+*Opis:* Korpus BongBong [Pomarańczowy]
 
 ##### Umiejętność: Natarcie (×2)
 
@@ -184,7 +184,7 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 **Pasywki:**
 
 - **Wędrująca Próba** — przy pojawieniu się zyskuje 1~3 [Przygotowanie do Wędrówki Stada]
-na początku tury, przy 0 [Przygotowanie do Wędrówki Stada], używa Umiejętności „Herd Migration"
+na początku tury, przy 0 [Przygotowanie do Wędrówki Stada], używa Umiejętności „Wędrówka Stada"
 (jeżeli jednostka jest Przełamana, dochodzi do siebie z Przełamania przy aktywacji tego efektu)
 
 jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
@@ -216,7 +216,7 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 | Progi przełamania | 70% / 40% / 0%                                                                                                                                                                       |
 | Odporności        | Cięcie ×0,75; Kłucie ×1,25; Obuch ×0,5; Gniew ×2 (Zabójcza); Obżar. ×0,5 (Nieskut.); Przygnębienie ×2 (Zabójcza); Pycha ×0,5 (Nieskut.); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
-*Opis:* Korpus BunBun [Juicy Squeezer - Orange]
+*Opis:* Korpus BunBun [Wyciskarka Soku - Pomarańczowa]
 
 ##### Umiejętność: Chrupanie z Połykaniem
 
@@ -247,10 +247,10 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 - **Krucha Pomarańczowa Bańka** — przy otrzymaniu trafienia atakiem bez kontr, otrzymuje +100% obrażeń
 podczas Starcia z **Umiejętnościami zużywającymi amunicję** Moc Starcia -3, a wszystkie monety jej Umiejętności ataku zmieniają się w zwykłe monety.
 - **Wędrująca Próba** — na początku walki zyskuje 3 [Przygotowanie do Wędrówki Stada]
-na początku tury, przy 0 [Przygotowanie do Wędrówki Stada], używa Umiejętności „Herd Migration"
+na początku tury, przy 0 [Przygotowanie do Wędrówki Stada], używa Umiejętności „Wędrówka Stada"
 (jeżeli jednostka jest Przełamana, dochodzi do siebie z Przełamania przy aktywacji tego efektu)
 
-jeżeli na polu bitwy nie pozostał żaden „BongBong" poza „BongBongami przywołanymi przez tę jednostkę", efekty Umiejętności „Herd Migration" nie aktywują się, a jednostka zyskuje 3 [Przygotowanie do Wędrówki Stada] w następnej turze
+jeżeli na polu bitwy nie pozostał żaden „BongBong" poza „BongBongami przywołanymi przez tę jednostkę", efekty Umiejętności „Wędrówka Stada" nie aktywują się, a jednostka zyskuje 3 [Przygotowanie do Wędrówki Stada] w następnej turze
 - **Trwająca Próba** — gdy po wycofaniu tej jednostki upłyną 4 tury, „ta jednostka" i wszystkie „BongBongi przywołane przez tę jednostkę" wracają na pole bitwy w liczbie dostępnych slotów. Następnie zyskuje 3 [Przygotowanie do Wędrówki Stada]
 
 jeżeli przy próbie powrotu wszystkie sloty bojowe są zajęte, wycofuje 1 losową jednostkę BongBong i wraca na pole bitwy.
@@ -286,7 +286,7 @@ na koniec tury, przy 0 [Przygotowanie do Wędrówki Stada], przywołuje w nastę
 | Progi przełamania | 60% / 20%                                                                                                                                                    |
 | Odporności        | Kłucie ×1,5; Obuch ×0,75; Gniew ×2 (Zabójcza); Żądza ×1,2; Obżar. ×0,8; Przygnębienie ×2 (Zabójcza); Pycha ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
-*Opis:* Korpus BongBong [Orange]
+*Opis:* Korpus BongBong [Pomarańczowy]
 
 ##### Umiejętność: Natarcie (×2)
 
@@ -315,7 +315,7 @@ na koniec tury, przy 0 [Przygotowanie do Wędrówki Stada], przywołuje w nastę
 **Pasywki:**
 
 - **Wędrująca Próba** — przy pojawieniu się zyskuje 1~3 [Przygotowanie do Wędrówki Stada]
-na początku tury, przy 0 [Przygotowanie do Wędrówki Stada], używa Umiejętności „Herd Migration"
+na początku tury, przy 0 [Przygotowanie do Wędrówki Stada], używa Umiejętności „Wędrówka Stada"
 (jeżeli jednostka jest Przełamana, dochodzi do siebie z Przełamania przy aktywacji tego efektu)
 
 jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
@@ -347,7 +347,7 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 | Progi przełamania | 60% / 20%                                                                                                                                                    |
 | Odporności        | Kłucie ×1,5; Obuch ×0,75; Gniew ×2 (Zabójcza); Żądza ×1,2; Obżar. ×0,8; Przygnębienie ×2 (Zabójcza); Pycha ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
-*Opis:* Korpus BongBong [Orange]
+*Opis:* Korpus BongBong [Pomarańczowy]
 
 ##### Umiejętność: Natarcie (×2)
 
@@ -376,7 +376,7 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 **Pasywki:**
 
 - **Wędrująca Próba** — przy pojawieniu się zyskuje 1~3 [Przygotowanie do Wędrówki Stada]
-na początku tury, przy 0 [Przygotowanie do Wędrówki Stada], używa Umiejętności „Herd Migration"
+na początku tury, przy 0 [Przygotowanie do Wędrówki Stada], używa Umiejętności „Wędrówka Stada"
 (jeżeli jednostka jest Przełamana, dochodzi do siebie z Przełamania przy aktywacji tego efektu)
 
 jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
@@ -408,7 +408,7 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 | Progi przełamania | 60% / 20%                                                                                                                                                    |
 | Odporności        | Kłucie ×1,5; Obuch ×0,75; Gniew ×2 (Zabójcza); Żądza ×1,2; Obżar. ×0,8; Przygnębienie ×2 (Zabójcza); Pycha ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
-*Opis:* Korpus BongBong [Orange]
+*Opis:* Korpus BongBong [Pomarańczowy]
 
 ##### Umiejętność: Natarcie (×2)
 
@@ -437,7 +437,7 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 **Pasywki:**
 
 - **Wędrująca Próba** — przy pojawieniu się zyskuje 1~3 [Przygotowanie do Wędrówki Stada]
-na początku tury, przy 0 [Przygotowanie do Wędrówki Stada], używa Umiejętności „Herd Migration"
+na początku tury, przy 0 [Przygotowanie do Wędrówki Stada], używa Umiejętności „Wędrówka Stada"
 (jeżeli jednostka jest Przełamana, dochodzi do siebie z Przełamania przy aktywacji tego efektu)
 
 jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
@@ -469,7 +469,7 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 | Progi przełamania | 70% / 40% / 0%                                                                                                                                                                      |
 | Odporności        | Cięcie ×0,75; Kłucie ×1,5; Obuch ×0,5; Gniew ×2 (Zabójcza); Obżar. ×0,75 (Odporna); Przygnębienie ×2 (Zabójcza); Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
-*Opis:* Korpus BunBun [Juicy Squeezer - Orange]
+*Opis:* Korpus BunBun [Wyciskarka Soku - Pomarańczowa]
 
 ##### Umiejętność: Chrupanie z Połykaniem
 
@@ -498,10 +498,10 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 **Pasywki:**
 
 - **Wędrująca Próba** — na początku walki zyskuje 3 [Przygotowanie do Wędrówki Stada]
-na początku tury, przy 0 [Przygotowanie do Wędrówki Stada], używa Umiejętności „Herd Migration"
+na początku tury, przy 0 [Przygotowanie do Wędrówki Stada], używa Umiejętności „Wędrówka Stada"
 (jeżeli jednostka jest Przełamana, dochodzi do siebie z Przełamania przy aktywacji tego efektu)
 
-jeżeli na polu bitwy nie pozostał żaden „BongBong" poza „BongBongami przywołanymi przez tę jednostkę", efekty Umiejętności „Herd Migration" nie aktywują się, a jednostka zyskuje 3 [Przygotowanie do Wędrówki Stada] w następnej turze
+jeżeli na polu bitwy nie pozostał żaden „BongBong" poza „BongBongami przywołanymi przez tę jednostkę", efekty Umiejętności „Wędrówka Stada" nie aktywują się, a jednostka zyskuje 3 [Przygotowanie do Wędrówki Stada] w następnej turze
 - **Trwająca Próba** — gdy po wycofaniu tej jednostki upłyną 4 tury, „ta jednostka" i wszystkie „BongBongi przywołane przez tę jednostkę" wracają na pole bitwy w liczbie dostępnych slotów. Następnie zyskuje 3 [Przygotowanie do Wędrówki Stada]
 
 jeżeli przy próbie powrotu wszystkie sloty bojowe są zajęte, wycofuje 1 losową jednostkę BongBong i wraca na pole bitwy.
@@ -539,7 +539,7 @@ na koniec tury, przy 0 [Przygotowanie do Wędrówki Stada], przywołuje w nastę
 | Progi przełamania | 60% / 20%                                                                                                                                                    |
 | Odporności        | Kłucie ×1,5; Obuch ×0,75; Gniew ×2 (Zabójcza); Żądza ×1,2; Obżar. ×0,8; Przygnębienie ×2 (Zabójcza); Pycha ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
-*Opis:* Korpus BongBong [Orange]
+*Opis:* Korpus BongBong [Pomarańczowy]
 
 ##### Umiejętność: Natarcie (×2)
 
@@ -568,7 +568,7 @@ na koniec tury, przy 0 [Przygotowanie do Wędrówki Stada], przywołuje w nastę
 **Pasywki:**
 
 - **Wędrująca Próba** — przy pojawieniu się zyskuje 1~3 [Przygotowanie do Wędrówki Stada]
-na początku tury, przy 0 [Przygotowanie do Wędrówki Stada], używa Umiejętności „Herd Migration"
+na początku tury, przy 0 [Przygotowanie do Wędrówki Stada], używa Umiejętności „Wędrówka Stada"
 (jeżeli jednostka jest Przełamana, dochodzi do siebie z Przełamania przy aktywacji tego efektu)
 
 jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
@@ -600,7 +600,7 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 | Progi przełamania | 60% / 20%                                                                                                                                                    |
 | Odporności        | Kłucie ×1,5; Obuch ×0,75; Gniew ×2 (Zabójcza); Żądza ×1,2; Obżar. ×0,8; Przygnębienie ×2 (Zabójcza); Pycha ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
-*Opis:* Korpus BongBong [Orange]
+*Opis:* Korpus BongBong [Pomarańczowy]
 
 ##### Umiejętność: Natarcie (×2)
 
@@ -629,7 +629,7 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 **Pasywki:**
 
 - **Wędrująca Próba** — przy pojawieniu się zyskuje 1~3 [Przygotowanie do Wędrówki Stada]
-na początku tury, przy 0 [Przygotowanie do Wędrówki Stada], używa Umiejętności „Herd Migration"
+na początku tury, przy 0 [Przygotowanie do Wędrówki Stada], używa Umiejętności „Wędrówka Stada"
 (jeżeli jednostka jest Przełamana, dochodzi do siebie z Przełamania przy aktywacji tego efektu)
 
 jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
@@ -661,7 +661,7 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 | Progi przełamania | 60% / 20%                                                                                                                                                    |
 | Odporności        | Kłucie ×1,5; Obuch ×0,75; Gniew ×2 (Zabójcza); Żądza ×1,2; Obżar. ×0,8; Przygnębienie ×2 (Zabójcza); Pycha ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
-*Opis:* Korpus BongBong [Orange]
+*Opis:* Korpus BongBong [Pomarańczowy]
 
 ##### Umiejętność: Natarcie (×2)
 
@@ -690,7 +690,7 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 **Pasywki:**
 
 - **Wędrująca Próba** — przy pojawieniu się zyskuje 1~3 [Przygotowanie do Wędrówki Stada]
-na początku tury, przy 0 [Przygotowanie do Wędrówki Stada], używa Umiejętności „Herd Migration"
+na początku tury, przy 0 [Przygotowanie do Wędrówki Stada], używa Umiejętności „Wędrówka Stada"
 (jeżeli jednostka jest Przełamana, dochodzi do siebie z Przełamania przy aktywacji tego efektu)
 
 jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
@@ -722,7 +722,7 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 | Progi przełamania | 70% / 40% / 0%                                                                                                                                                                       |
 | Odporności        | Cięcie ×0,75; Kłucie ×1,25; Obuch ×0,5; Gniew ×2 (Zabójcza); Obżar. ×0,5 (Nieskut.); Przygnębienie ×2 (Zabójcza); Pycha ×0,5 (Nieskut.); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
-*Opis:* Korpus BunBun [Juicy Squeezer - Orange]
+*Opis:* Korpus BunBun [Wyciskarka Soku - Pomarańczowa]
 
 ##### Umiejętność: Chrupanie z Połykaniem
 
@@ -753,10 +753,10 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 - **Krucha Pomarańczowa Bańka** — przy otrzymaniu trafienia atakiem bez kontr, otrzymuje +100% obrażeń
 podczas Starcia z **Umiejętnościami zużywającymi amunicję** Moc Starcia -3, a wszystkie monety jej Umiejętności ataku zmieniają się w zwykłe monety.
 - **Wędrująca Próba** — na początku walki zyskuje 3 [Przygotowanie do Wędrówki Stada]
-na początku tury, przy 0 [Przygotowanie do Wędrówki Stada], używa Umiejętności „Herd Migration"
+na początku tury, przy 0 [Przygotowanie do Wędrówki Stada], używa Umiejętności „Wędrówka Stada"
 (jeżeli jednostka jest Przełamana, dochodzi do siebie z Przełamania przy aktywacji tego efektu)
 
-jeżeli na polu bitwy nie pozostał żaden „BongBong" poza „BongBongami przywołanymi przez tę jednostkę", efekty Umiejętności „Herd Migration" nie aktywują się, a jednostka zyskuje 3 [Przygotowanie do Wędrówki Stada] w następnej turze
+jeżeli na polu bitwy nie pozostał żaden „BongBong" poza „BongBongami przywołanymi przez tę jednostkę", efekty Umiejętności „Wędrówka Stada" nie aktywują się, a jednostka zyskuje 3 [Przygotowanie do Wędrówki Stada] w następnej turze
 - **Trwająca Próba** — gdy po wycofaniu tej jednostki upłyną 4 tury, „ta jednostka" i wszystkie „BongBongi przywołane przez tę jednostkę" wracają na pole bitwy w liczbie dostępnych slotów. Następnie zyskuje 3 [Przygotowanie do Wędrówki Stada]
 
 jeżeli przy próbie powrotu wszystkie sloty bojowe są zajęte, wycofuje 1 losową jednostkę BongBong i wraca na pole bitwy.
@@ -792,7 +792,7 @@ na koniec tury, przy 0 [Przygotowanie do Wędrówki Stada], przywołuje w nastę
 | Progi przełamania | 60% / 20%                                                                                                                                                    |
 | Odporności        | Kłucie ×1,5; Obuch ×0,75; Gniew ×2 (Zabójcza); Żądza ×1,2; Obżar. ×0,8; Przygnębienie ×2 (Zabójcza); Pycha ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
-*Opis:* Korpus BongBong [Orange]
+*Opis:* Korpus BongBong [Pomarańczowy]
 
 ##### Umiejętność: Natarcie (×2)
 
@@ -821,7 +821,7 @@ na koniec tury, przy 0 [Przygotowanie do Wędrówki Stada], przywołuje w nastę
 **Pasywki:**
 
 - **Wędrująca Próba** — przy pojawieniu się zyskuje 1~3 [Przygotowanie do Wędrówki Stada]
-na początku tury, przy 0 [Przygotowanie do Wędrówki Stada], używa Umiejętności „Herd Migration"
+na początku tury, przy 0 [Przygotowanie do Wędrówki Stada], używa Umiejętności „Wędrówka Stada"
 (jeżeli jednostka jest Przełamana, dochodzi do siebie z Przełamania przy aktywacji tego efektu)
 
 jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
@@ -853,7 +853,7 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 | Progi przełamania | 60% / 20%                                                                                                                                                    |
 | Odporności        | Kłucie ×1,5; Obuch ×0,75; Gniew ×2 (Zabójcza); Żądza ×1,2; Obżar. ×0,8; Przygnębienie ×2 (Zabójcza); Pycha ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
-*Opis:* Korpus BongBong [Orange]
+*Opis:* Korpus BongBong [Pomarańczowy]
 
 ##### Umiejętność: Natarcie (×2)
 
@@ -882,7 +882,7 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 **Pasywki:**
 
 - **Wędrująca Próba** — przy pojawieniu się zyskuje 1~3 [Przygotowanie do Wędrówki Stada]
-na początku tury, przy 0 [Przygotowanie do Wędrówki Stada], używa Umiejętności „Herd Migration"
+na początku tury, przy 0 [Przygotowanie do Wędrówki Stada], używa Umiejętności „Wędrówka Stada"
 (jeżeli jednostka jest Przełamana, dochodzi do siebie z Przełamania przy aktywacji tego efektu)
 
 jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
@@ -914,7 +914,7 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 | Progi przełamania | 60% / 20%                                                                                                                                                    |
 | Odporności        | Kłucie ×1,5; Obuch ×0,75; Gniew ×2 (Zabójcza); Żądza ×1,2; Obżar. ×0,8; Przygnębienie ×2 (Zabójcza); Pycha ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
-*Opis:* Korpus BongBong [Orange]
+*Opis:* Korpus BongBong [Pomarańczowy]
 
 ##### Umiejętność: Natarcie (×2)
 
@@ -943,7 +943,7 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 **Pasywki:**
 
 - **Wędrująca Próba** — przy pojawieniu się zyskuje 1~3 [Przygotowanie do Wędrówki Stada]
-na początku tury, przy 0 [Przygotowanie do Wędrówki Stada], używa Umiejętności „Herd Migration"
+na początku tury, przy 0 [Przygotowanie do Wędrówki Stada], używa Umiejętności „Wędrówka Stada"
 (jeżeli jednostka jest Przełamana, dochodzi do siebie z Przełamania przy aktywacji tego efektu)
 
 jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
@@ -975,7 +975,7 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 | Progi przełamania | 70% / 40% / 0%                                                                                                                                                                      |
 | Odporności        | Cięcie ×0,75; Kłucie ×1,5; Obuch ×0,5; Gniew ×2 (Zabójcza); Obżar. ×0,75 (Odporna); Przygnębienie ×2 (Zabójcza); Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
-*Opis:* Korpus BunBun [Juicy Squeezer - Orange]
+*Opis:* Korpus BunBun [Wyciskarka Soku - Pomarańczowa]
 
 ##### Umiejętność: Chrupanie z Połykaniem
 
@@ -1004,10 +1004,10 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 **Pasywki:**
 
 - **Wędrująca Próba** — na początku walki zyskuje 3 [Przygotowanie do Wędrówki Stada]
-na początku tury, przy 0 [Przygotowanie do Wędrówki Stada], używa Umiejętności „Herd Migration"
+na początku tury, przy 0 [Przygotowanie do Wędrówki Stada], używa Umiejętności „Wędrówka Stada"
 (jeżeli jednostka jest Przełamana, dochodzi do siebie z Przełamania przy aktywacji tego efektu)
 
-jeżeli na polu bitwy nie pozostał żaden „BongBong" poza „BongBongami przywołanymi przez tę jednostkę", efekty Umiejętności „Herd Migration" nie aktywują się, a jednostka zyskuje 3 [Przygotowanie do Wędrówki Stada] w następnej turze
+jeżeli na polu bitwy nie pozostał żaden „BongBong" poza „BongBongami przywołanymi przez tę jednostkę", efekty Umiejętności „Wędrówka Stada" nie aktywują się, a jednostka zyskuje 3 [Przygotowanie do Wędrówki Stada] w następnej turze
 - **Trwająca Próba** — gdy po wycofaniu tej jednostki upłyną 4 tury, „ta jednostka" i wszystkie „BongBongi przywołane przez tę jednostkę" wracają na pole bitwy w liczbie dostępnych slotów. Następnie zyskuje 3 [Przygotowanie do Wędrówki Stada]
 
 jeżeli przy próbie powrotu wszystkie sloty bojowe są zajęte, wycofuje 1 losową jednostkę BongBong i wraca na pole bitwy.

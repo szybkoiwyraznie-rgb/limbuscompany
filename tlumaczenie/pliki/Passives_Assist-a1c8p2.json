@@ -1,7 +1,7 @@
 {
   "entries": {
     "dataList[id=40000201].desc": {
-      "pl": "Gdy sojusznik zadaje obrażenia wrogowi atakiem, po zakończeniu tego ataku wykonuje atak bez oporu Umiejętnością „Weakness Thrust” (2 razy na turę)",
+      "pl": "Gdy sojusznik zadaje obrażenia wrogowi atakiem, po zakończeniu tego ataku wykonuje atak bez oporu Umiejętnością „Pchnięcie w Słaby Punkt” (2 razy na turę)",
       "kr_sha256": "20a6640e18fad0fd5ff158ec8ce7ee5f39083092099695bd8348dae698ad89d8",
       "en_sha256": "3a7f7922bbee86d8d5bc2f9c03b531a2526ea5149b03ac23cc4a50ad26faa0da",
       "origin": "ai"
@@ -13,7 +13,7 @@
       "origin": "ai"
     },
     "dataList[id=40000202].desc": {
-      "pl": "Gdy wróg zaatakuje sojusznika poza tą jednostką, a po ataku HP tego sojusznika będzie niższe niż 25%, wykonuje atak bez oporu na atakującym Umiejętnością „Aiding Strike” (1 raz na walkę)",
+      "pl": "Gdy wróg zaatakuje sojusznika poza tą jednostką, a po ataku HP tego sojusznika będzie niższe niż 25%, wykonuje atak bez oporu na atakującym Umiejętnością „Wspierający Cios” (1 raz na walkę)",
       "kr_sha256": "8ec453326c2e27c70e0beeb206626eb1898f4134a0a6ae089430c249eea0760b",
       "en_sha256": "48d21072d21d2f8f7fcbb3605017463a17a6436b508b26ffcb05c8cf12e5f1a7",
       "origin": "ai"

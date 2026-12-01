@@ -79,7 +79,7 @@
       "origin": "ai"
     },
     "dataList[id=148802].levelList[level=1].desc": {
-      "pl": "zadaje <color=#ff6000><mark=#ff000040><b><u>+10% obrażeń za każdego żywego Tanned Prisoner</u></b></mark></color> na polu\n[DefeatDuel] ta Umiejętność zadaje -80% obrażeń, a jej obrażenia nie Przełamują celu",
+      "pl": "zadaje <color=#ff6000><mark=#ff000040><b><u>+10% obrażeń za każdego żywego Wygarbowanego Więźnia</u></b></mark></color> na polu\n[DefeatDuel] ta Umiejętność zadaje -80% obrażeń, a jej obrażenia nie Przełamują celu",
       "kr_sha256": "3767d452e9f48fb7df7155d72eadce9984b0e5bd8d28de50d5ec5ed24b460673",
       "en_sha256": "c4bb03cadcfd87ef241cfa27c9769a1bb3ff255ba0e1be930a1f135aedd7e932",
       "origin": "ai"
@@ -121,7 +121,7 @@
       "origin": "ai"
     },
     "dataList[id=148804].levelList[level=1].desc": {
-      "pl": "[EndBattle] przywołuje w następnej turze do 2 Tanned Prisoner i nakłada [B3FreshMob]\n\n- liczba przywołanych Tanned Prisoner nie może sprawić, by na polu było ich więcej niż 6\n- zużywa 0.5% Maks. HP za każdego przywołanego Tanned Prisoner\n- <color=#ff6000><mark color=#ff000040><b><u>dezaktywuje ten efekt, jeżeli spełniony jest którykolwiek z poniższych warunków:</u></b></mark></color>\n· jeżeli slot, w którym użyto tej Umiejętności, jest głównym celem 2+ Umiejętności ataku\n· jeżeli na polu przeżywa 6+ Tanned Prisoner",
+      "pl": "[EndBattle] przywołuje w następnej turze do 2 Wygarbowanych Więźniów i nakłada [B3FreshMob]\n\n- liczba przywołanych Wygarbowanych Więźniów nie może sprawić, by na polu było ich więcej niż 6\n- zużywa 0.5% Maks. HP za każdego przywołanego Wygarbowanego Więźnia\n- <color=#ff6000><mark color=#ff000040><b><u>dezaktywuje ten efekt, jeżeli spełniony jest którykolwiek z poniższych warunków:</u></b></mark></color>\n· jeżeli slot, w którym użyto tej Umiejętności, jest głównym celem 2+ Umiejętności ataku\n· jeżeli na polu przeżywa 6+ Wygarbowanych Więźniów",
       "kr_sha256": "c3c3eec5b29411df1effe9cd77c5cc708d5b490e283ebbc0d6b858a43ed6a69e",
       "en_sha256": "790f5269ba492ac7f39ed33c9242e2a96646dda119dd20af7cccca413fa0b611",
       "origin": "ai"
@@ -145,7 +145,7 @@
       "origin": "ai"
     },
     "dataList[id=148805].levelList[level=1].desc": {
-      "pl": "[EndBattle] przywołuje w następnej turze do 4 Tanned Prisoner i nakłada [B3FreshMob]\n- po przywołaniu na polu nie może być więcej niż 6 Tanned Prisoner\n- zużywa 0.5% Maks. HP za każdego przywołanego Tanned Prisoner\n\n[StartBattle] nakłada w następnej turze 1 [AttackDmgUp] na wszystkich sojuszników",
+      "pl": "[EndBattle] przywołuje w następnej turze do 4 Wygarbowanych Więźniów i nakłada [B3FreshMob]\n- po przywołaniu na polu nie może być więcej niż 6 Wygarbowanych Więźniów\n- zużywa 0.5% Maks. HP za każdego przywołanego Wygarbowanego Więźnia\n\n[StartBattle] nakłada w następnej turze 1 [AttackDmgUp] na wszystkich sojuszników",
       "kr_sha256": "b7c4868cc534ec601d998248c07c85f1f5473d06f203fc0a38f02a0937dc5182",
       "en_sha256": "e4fe9951df70bc61e2b22c38e18bc2427ca5baa2fc3cae5d1d7e2baa8efee356",
       "origin": "ai"
@@ -193,7 +193,7 @@
       "origin": "ai"
     },
     "dataList[id=148806].levelList[level=1].desc": {
-      "pl": "zadaje <color=#ff6000><mark color=#ff000040><b><u>+10% obrażeń za każdego żywego Tanned Prisoner</u></b></mark></color> na polu\n[StartBattle] nakłada 2 [Enhancement] na wszystkich innych sojuszników\n[WhenUse] jeżeli aktualne HP tej jednostki jest niższe niż 50% Maks. HP, Moc Końcowa +1 za każdego Tanned Prisoner na polu\n[DefeatDuel] ta Umiejętność zadaje -80% obrażeń, a jej obrażenia nie Przełamują celu",
+      "pl": "zadaje <color=#ff6000><mark color=#ff000040><b><u>+10% obrażeń za każdego żywego Wygarbowanego Więźnia</u></b></mark></color> na polu\n[StartBattle] nakłada 2 [Enhancement] na wszystkich innych sojuszników\n[WhenUse] jeżeli aktualne HP tej jednostki jest niższe niż 50% Maks. HP, Moc Końcowa +1 za każdego Wygarbowanego Więźnia na polu\n[DefeatDuel] ta Umiejętność zadaje -80% obrażeń, a jej obrażenia nie Przełamują celu",
       "kr_sha256": "09a1a4ec9e72b992464b9e598831692d53852a78ccf8bc185e03e41274db2db4",
       "en_sha256": "f699b0a09527cf69206e255e43c5400c2256e2c02193ad42f7af1f63fa4a5b03",
       "origin": "ai"
@@ -247,13 +247,13 @@
       "origin": "ai"
     },
     "dataList[id=148807].levelList[level=1].desc": {
-      "pl": "[CantDuel]\nta Umiejętność nie uruchamia Umiejętności obrony (łącznie z Obronami zdolnymi do Starcia)\n\n[EndSkill] rozkazuje 3 losowym Tanned Prisoner użycie losowych Umiejętności na celu (priorytet: sojusznicy spoza Przełamania)",
+      "pl": "[CantDuel]\nta Umiejętność nie uruchamia Umiejętności obrony (łącznie z Obronami zdolnymi do Starcia)\n\n[EndSkill] rozkazuje 3 losowym Wygarbowanym Więźniom użycie losowych Umiejętności na celu (priorytet: sojusznicy spoza Przełamania)",
       "kr_sha256": "588bcfb46875ace93d3f3b85b0b5ca79e35760ab3f3d56deb1ae604a61eb6d49",
       "en_sha256": "dd52a51a05f5487683691e26a745932be472e2f1ddd5ce339b539d99e6035374",
       "origin": "ai"
     },
     "dataList[id=148807].levelList[level=1].name": {
-      "pl": "Karzące Polerujące Wykończenie",
+      "pl": "Punishing Burnishing Finishing",
       "kr_sha256": "19faa98c5bf566a864ade49fd3ab417fa3d02cb0662e5217b641522a69420cbb",
       "en_sha256": "a955b35ac75fd46e57ec403c7d443d88a170878136645d9701698239c1a20aba",
       "origin": "ai"
@@ -301,7 +301,7 @@
       "origin": "ai"
     },
     "dataList[id=149103].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] przywraca 1% HP Częściom i rdzeniu The Overseer",
+      "pl": "[OnSucceedAttack] przywraca 1% HP Częściom i rdzeniu Nadzorcy",
       "kr_sha256": "b08bad4c8947a09d0ada97b0fe2f6052875329221caca43841b47234d6d38d6d",
       "en_sha256": "38a84d7d1ca14bca92d2fdf08579ffe2f0b5a7bc8f7a469da7418b572c261ec8",
       "origin": "ai"
@@ -313,7 +313,7 @@
       "origin": "ai"
     },
     "dataList[id=149103].levelList[level=1].coinlist[#1].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] przywraca 1% HP Częściom i rdzeniu The Overseer",
+      "pl": "[OnSucceedAttack] przywraca 1% HP Częściom i rdzeniu Nadzorcy",
       "kr_sha256": "a6ea1a8fb0649099830cd75afc113c077d2e6e21d57df8e8dd23c78eefb137c9",
       "en_sha256": "38a84d7d1ca14bca92d2fdf08579ffe2f0b5a7bc8f7a469da7418b572c261ec8",
       "origin": "ai"

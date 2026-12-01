@@ -1,0 +1,261 @@
+# K14 — angielskie nazwy jednostek, części, Anomalii i Umiejętności w tekstach AI (E-104). Zasada Właściciela: KR fonetyczny zapis angielskiego → zostaje EN; KR znaczeniowy → polski (forma z nazwy jednostki/Umiejętności, odmieniona).
+# Zostają w EN/obcej formie m.in.: Lobotomy E.G.O, Punishing Burnishing Finishing (퍼니싱 버니싱 피니싱), Single Kick (원 킥), Violet~ Breaking Slam! (바이올렛 브레이크 슬램!), Hora de Fiesta (파티 타임), nazwy francuskie/włoskie/hiszpańskie zapisane w KR fonetycznie, imiona chińskie/koreańskie, Ch'unokkun, wykrzykniki, tytuły utworów LobbyBGM.
+# Kolumny: zakres (* / =KR / fragment KR / @plik) / wzorzec regex / zamiana / uwaga.
+*	(Wybranie|Odwołanie|z Umiejętnościami) <noparse>Wedge Office</noparse> Fikser	\1 Fiksera <noparse>Biura Klina</noparse>	쐐기 사무소 해결사 — dopełniacz jak w Passives 1031602
+*	nie jest <noparse>Wedge Office</noparse> Fikser	nie jest Fikserem <noparse>Biura Klina</noparse>	쐐기 사무소 해결사
+*	<noparse>Wedge Office</noparse> Fikser	Fikser <noparse>Biura Klina</noparse>	쐐기 사무소 해결사 — jak tytuł Tożsamości
+*	<noparse>Wedge Office</noparse> Rep	Szef <noparse>Biura Klina</noparse>	쐐기 사무소 대표 — jak tytuł Tożsamości Outis
+*	(?<![A-Za-z\[])Wedge\ Office(?![A-Za-z])(?! Battle| Phase)	Biuro Klina	쐐기 사무소
+*	Biura Klin(?![a-ząćęłńóśźż])	Biura Klina	dopełniacz: klin → klina (tytuły Tożsamości)
+*	\+1 więcej Candle of Retribution	+1 Świecę Kary więcej	형벌 촛대
+*	za każdą 1 Candle of Retribution	za każdą 1 Świecę Kary	형벌 촛대
+*	(\d) Candle of Retribution	\1 Świece Kary	형벌 촛대
+*	(nie ma|liczbie) Candle of Retribution	\1 Świec Kary	형벌 촛대
+*	gdy Candle of Retribution zostanie zniszczone	gdy Świeca Kary zostanie zniszczona	형벌 촛대
+*	przywołuje Candle of Retribution	przywołuje Świecę Kary	형벌 촛대
+*	(?<![A-Za-z\[])Candle\ of\ Retribution(?![A-Za-z])(?! Battle| Phase)	Świeca Kary	형벌 촛대
+*	zyskuje (\d+) Green Slime	zyskuje \1 Zielonego Śluzu	녹색 점액
+*	zużywa (\d+) Green Slime	zużywa \1 Zielonego Śluzu	녹색 점액
+*	liczba żyjących Green Slime	liczba żyjących Zielonych Śluzów	녹색 점액
+*	priorytet: Green Slime pokonuje Green Slime	priorytet: Zielony Śluz pokonuje Zielony Śluz	녹색 점액
+*	(?<![A-Za-z\[])Green\ Slime(?![A-Za-z])(?! Battle| Phase)	Zielony Śluz	녹색 점액
+*	(?<![A-Za-z\[])Refracted\ Fairy\ Wine(?![A-Za-z])(?! Battle| Phase)	Załamane Wino Wróżek	굴절된 요정주
+*	(?<![A-Za-z\[])Fairy\ Wine(?![A-Za-z])(?! Battle| Phase)	Wino Wróżek	요정주
+*	(\d\+?|mniej|przywołanych|żyjących) Tanned Prisoner	\1 Wygarbowanych Więźniów	무두질된 죄수
+*	(każdego(?: żywego| przywołanego)?) Tanned Prisoner	\1 Wygarbowanego Więźnia	무두질된 죄수
+*	(każdego <color=#ff6000><mark=#ff000040><b><u>)Tanned Prisoner	\1Wygarbowanego Więźnia	무두질된 죄수
+*	losowym Tanned Prisoner	losowym Wygarbowanym Więźniom	무두질된 죄수
+*	(?<![A-Za-z\[])Tanned\ Prisoner(?![A-Za-z])(?! Battle| Phase)	Wygarbowany Więzień	무두질된 죄수
+*	HP The Warden	HP Strażnika	간수
+*	(?<![A-Za-z\[])The\ Warden(?![A-Za-z])(?! Battle| Phase)	Strażnik	간수
+*	HP The Chaplain	HP Księdza	신부
+*	(?<![A-Za-z\[])The\ Chaplain(?![A-Za-z])(?! Battle| Phase)	Ksiądz	신부
+*	Fairy Gentlemana	Wróżkowego Dżentelmena	신사 요정
+*	na Fairy-Long-Legs i Fairy Gentleman	na Długonogą Wróżkę i Wróżkowego Dżentelmena	키다리 요정 / 신사 요정
+*	(?<![A-Za-z\[])Fairy\ Gentleman(?![A-Za-z])(?! Battle| Phase)	Wróżkowy Dżentelmen	신사 요정
+*	(?<![A-Za-z\[])Fairy\-Long\-Legs(?![A-Za-z])(?! Battle| Phase)	Długonogą Wróżkę	키다리 요정 (wszystkie wystąpienia: „na …”)
+*	z Bamboo-hatted Kim	z Kimem w Bambusowym Kapeluszu	김삿갓
+*	odpowiedź Bamboo-hatted Kim	odpowiedź Kimowi w Bambusowym Kapeluszu	김삿갓
+*	(?<![A-Za-z\[])Bamboo\-hatted\ Kim(?![A-Za-z])(?! Battle| Phase)	Kim w Bambusowym Kapeluszu	김삿갓
+*	Wrath of the Inverted Scale	Gniew Odwróconej Łuski	역린의 분노
+*	część Inverted Scale	część „Odwrócona Łuska”	역린
+*	(?<![A-Za-z\[])Inverted\ Scale(?![A-Za-z])(?! Battle| Phase)	Odwrócona Łuska	역린
+*	(?<![A-Za-z\[])BunBun\ \[Juicy\ Squeezer\ \-\ Orange\](?![A-Za-z])(?! Battle| Phase)	BunBun [Wyciskarka Soku - Pomarańczowa]	큥큥이[오렌지맛 착즙기]
+*	(?<![A-Za-z\[])BongBong\ \[Orange\](?![A-Za-z])(?! Battle| Phase)	BongBong [Pomarańczowy]	뀽뀽이[오렌지맛]
+*	gdy Core Sign of Roses zostaje zabite	gdy Rdzeń Znaku Róż zostaje zabity	장미 표지판 (jak Bufs_Refraction2)
+*	razem z Sign of Roses	razem ze Znakiem Róż	장미 표지판
+*	(?<![A-Za-z\[])Sign\ of\ Roses(?![A-Za-z])(?! Battle| Phase)	Znak Róż	장미 표지판
+*	przywołuje Ripped Flesh of the Crimson God posiadającego	przywołuje Wyrwane Ciało Karmazynowego Boga posiadające	붉은 신의 뜯긴 살점
+*	w postaci Ripped Flesh of the Crimson God	w postaci Wyrwanego Ciała Karmazynowego Boga	붉은 신의 뜯긴 살점
+*	(?<![A-Za-z\[])Ripped\ Flesh\ of\ the\ Crimson\ God(?![A-Za-z])(?! Battle| Phase)	Wyrwane Ciało Karmazynowego Boga	붉은 신의 뜯긴 살점
+*	za każdego Le Rouge Senior Staff	za każdą jednostkę Starszego Personelu Le Rouge	르루주 고위 스태프
+*	wszyscy Le Rouge Senior Staff zostali pokonani	wszystkie jednostki Starszego Personelu Le Rouge zostały pokonane	르루주 고위 스태프
+*	do postaci Le Rouge Senior Staff	do postaci Starszego Personelu Le Rouge	르루주 고위 스태프
+*	(?<![A-Za-z\[])Le\ Rouge\ Senior\ Staff(?![A-Za-z])(?! Battle| Phase)	Starszy Personel Le Rouge	르루주 고위 스태프
+=재단사 잔느 사르트르	^Jeanne Sartre, Krawcowa Krawiectwa$	Krojczyni Jeanne Sartre	재단사 잔느 사르트르 — nazwa jednostki wg KR
+*	(?<![A-Za-z\[])Jeanne\ Sartre,\ the\ Sartorial\ Tailor(?![A-Za-z])(?! Battle| Phase)	Krojczyni Jeanne Sartre	재단사 잔느 사르트르
+*	(?<![A-Za-z\[])Flower\-burying\ Pin(?![A-Za-z])(?! Battle| Phase)	Szpila Grzebiąca Kwiaty	매화침
+*	część Flower-burying Wedge	część „Klin Grzebiący Kwiaty”	매화첨
+*	(?:The )?Sword Sharpened with Tears	Miecz Hartowany Łzami	눈물로 벼려낸 검
+*	Steam Blastera	Miotacza Pary	증기총
+*	(?<![A-Za-z\[])Steam\ Blaster(?![A-Za-z])(?! Battle| Phase)	Miotacz Pary	증기총
+*	^Brush\ Wounds$	Przeszarpnięcie Ran	상처 훑기
+*	^No\ Entry$	Wstęp Wzbroniony	출입 금지
+*	^Downward\ Slam$	Rozbicie	내려치기
+*	użyje Blind Obsession	użyje Ślepej Obsesji	맹목
+*	zyskuje 1 Blind Obsession	zyskuje 1 Ślepej Obsesji	맹목
+*	zużywa cały Blind Obsession	zużywa całą Ślepą Obsesję	맹목
+*	(?<![A-Za-z\[])Blind\ Obsession(?![A-Za-z])(?! Battle| Phase)	Ślepa Obsesja	맹목
+*	(?<![A-Za-z\[])Explosive\ Emotions(?![A-Za-z])(?! Battle| Phase)	Wybuchowych Emocji	폭발하는 감정 (wszystkie wystąpienia w dopełniaczu)
+*	(?<![A-Za-z\[])Golden\ Time(?![A-Za-z])(?! Battle| Phase)	Złotego Czasu	황금 시간 („po uaktywnieniu …”)
+*	(?<![A-Za-z\[])Der\ Fluchschütze(?![A-Za-z])(?! Battle| Phase)	Strzelca Przeklętej Kuli	흉탄의 사수 (wszystkie wystąpienia w dopełniaczu/bierniku)
+*	przez Ambling Pearl	przez Kroczącą Perłę	걷는 진주
+*	(?<![A-Za-z\[])Ambling\ Pearl(?![A-Za-z])(?! Battle| Phase)	Krocząca Perła	걷는 진주
+*	priorytet: Corpus Theaters	priorytet: Teatry Ciała	신체관극
+*	z Corpus Theater	z Teatrem Ciała	신체관극
+*	jeżeli Corpus Theater zostanie zniszczone	jeżeli Teatr Ciała zostanie zniszczony	신체관극
+*	(?<![A-Za-z\[])Corpus\ Theater(?![A-Za-z])(?! Battle| Phase)	Teatr Ciała	신체관극
+*	(?<![A-Za-z\[])Drifting\ Fox(?![A-Za-z])(?! Battle| Phase)	Błędnego Lisa	떠돌이 여우 („Części …”, „na …”)
+*	(?<![A-Za-z\[])Old\ Umbrella(?![A-Za-z])(?! Battle| Phase)	Stary Parasol	낡은 우산
+*	Refracted Clover zostaje przywołane	Załamany Clover zostaje przywołany	굴절된 클로버
+*	(?<![A-Za-z\[])Refracted\ Clover(?![A-Za-z])(?! Battle| Phase)	Załamany Clover	굴절된 클로버 (클로버 fonetyczne)
+*	Tarcza Annette the Alterationist	Tarcza Krawcowej Annette	수선사 아네트
+*	trafienie Annette the Alterationist	trafienie Krawcowej Annette	수선사 아네트
+*	(?<![A-Za-z\[])Annette\ the\ Alterationist(?![A-Za-z])(?! Battle| Phase)	Krawcowa Annette	수선사 아네트
+*	(?<![A-Za-z\[])Demonfire\ Spinecleaver(?![A-Za-z])(?! Battle| Phase)	Przechwyt Demonognia	귀화요격
+*	Even the Balance - Lucent Rippling Flame	Rozliczenie - Błękitny Falujący Płomień	상전 청린화
+*	(?<![A-Za-z\[])Lucent\ Rippling\ Flame(?![A-Za-z])(?! Battle| Phase)	Błękitny Falujący Płomień	청린화
+*	„Timekilling Time BokGak”	„Czas Zabijania Czasu BokGak”	시간 살인 시간 (pakiet tematyczny)
+*	(?<![A-Za-z\[])Shower\ of\ Stinging\ Sunshine(?![A-Za-z])(?! Battle| Phase)	Deszczu Kłującego Słońca	따갑게 내리쬐는 햇살 („pod wpływem …”)
+*	(?<![A-Za-z\[])The\ Overseer(?![A-Za-z])(?! Battle| Phase)	Nadzorcy	통제자 (dopełniacz)
+*	(?<![A-Za-z\[])Grand\ Magasin\ Sisyphe\ Blueprint(?![A-Za-z])(?! Battle| Phase)	Plan Grand Magasin Sisyphe	시지프 백화점 설계도
+*	użycia Devouring Fluid	użycia Płynu Podżerającego	잠식 액체
+*	(?<![A-Za-z\[])Devouring\ Fluid(?![A-Za-z])(?! Battle| Phase)	Płyn Podżerający	잠식 액체
+*	(?<![A-Za-z\[])Hemorrhaging\ Dimension(?![A-Za-z])(?! Battle| Phase)	Krwawiący Wymiar	피가 흐르는 차원
+*	(?<![A-Za-z\[])Poisonous\ Dimension(?![A-Za-z])(?! Battle| Phase)	Wymiar Wrzącej Trucizny	독이 들끓는 차원
+*	(?<![A-Za-z\[])Tremoring\ Dimension(?![A-Za-z])(?! Battle| Phase)	Nieustannie Wstrząsany Wymiar	끊임없이 진동하는 차원
+*	(?<![A-Za-z\[])Electrifying\ Dimension(?![A-Za-z])(?! Battle| Phase)	Wymiar Emitujący Prąd	전류를 뿜어내는 차원
+*	(?<![A-Za-z\[])Destinated\ Opponent(?![A-Za-z])(?! Battle| Phase)	Wyznaczony Przeciwnik	확정된 상대
+*	(?<![A-Za-z\[])Installation\ Art\ no\.\ 3:\ Improvised\ Ribcage(?![A-Za-z])(?! Battle| Phase)	Sztuka Instalacji nr 3: Improwizowana Klatka Piersiowa	설치 미술 제 3호
+*	(?<![A-Za-z\[])The\ Ring\ Apprentice\ \-\ Albina(?![A-Za-z])(?! Battle| Phase)	Uczennica z Serdecznego Palca - Albina	약지 제자 - 알비나
+*	(?<![A-Za-z\[])The\ Ring\ Nursefather\ \-\ Callisto(?![A-Za-z])(?! Battle| Phase)	Piastun z Serdecznego Palca - Callisto	약지 아비 - 칼리스토
+*	(?<![A-Za-z\[])The\ Thumb\ Apprentice\ \-\ Lucio(?![A-Za-z])(?! Battle| Phase)	Uczeń z Kciuka - Lucio	엄지 제자 - 루치오
+*	(?<![A-Za-z\[])Herd\ Migration(?![A-Za-z])(?! Battle| Phase)	Wędrówka Stada	무리 이동
+*	(?<![A-Za-z\[])Alleyway\ Watchdog(?![A-Za-z])(?! Battle| Phase)	Psa Stróżującego Zaułków	골목파수견 („ataku …”)
+*	(?<![A-Za-z\[])Cries\ Seeking\ Something(?![A-Za-z])(?! Battle| Phase)	Płacz Szukający Czegoś	무언가를 찾는 울음소리
+*	(?<![A-Za-z\[])Pleading\ Cries(?![A-Za-z])(?! Battle| Phase)	Błagalne Jęki	애원하는 울음소리
+*	przywołuje 2 Tree of Desires	przywołuje 2 Drzewa Pożądań	욕망의 나무
+*	(?<![A-Za-z\[])Master's\ Portrait(?![A-Za-z])(?! Battle| Phase)	Portret Pana	주인님의 초상화
+*	(?<![A-Za-z\[])Those\ times\ when\ we\ chatted\ together\ at\ the\ café(?![A-Za-z])(?! Battle| Phase)	Te czasy, gdy rozmawialiśmy razem w kawiarni	우리 같이 카페에서…
+*	jednostki Coagulated Dream	jednostki „Skrzepnięty Sen”	굳어진 꿈
+*	(?<![A-Za-z\[])Coagulated\ Dream(?![A-Za-z])(?! Battle| Phase)	Skrzepnięty Sen	굳어진 꿈
+*	używa Crimson Cleave	używa „Szkarłatne Rozpłatanie”	적참
+*	(?<![A-Za-z\[])Crimson\ Point(?![A-Za-z])(?! Battle| Phase)	Szkarłatny Punkt	붉은 점
+*	^A\ Certain\ Sinclair$	Pewien Sinclair	어느 싱클레어 (por. 어느 표지 = Pewien Znak)
+*	Część A Certain Sinclair	Część „Pewien Sinclair”	어느 싱클레어
+*	^Judgment\.\.\.\ Sentencing\.\.\.\ Condemnation!$	Sąd...! Wyrok...! Potępienie!	심판…! 선고…! 단죄…!
+*	(?<![A-Za-z\[])Judgment\.\.\.\ Sentencing\.\.\.\ Condemnation!(?![A-Za-z])(?! Battle| Phase)	Sąd...! Wyrok...! Potępienie!	심판…! 선고…! 단죄…!
+*	(?<![A-Za-z\[])A\.B\.S\ Max\ Attunement\ 【Degraded\ Corrosion】(?![A-Za-z])(?! Battle| Phase)	Maks. Dostrojenie Gwiazdy Płomiennego Kwiatu 【Zdegradowana Korozja】	홍염살 최대 감응 【열화침식】
+*	(?<![A-Za-z\[])Ardor\ Blossom\ Star(?![A-Za-z])(?! Battle| Phase)	Gwiazda Płomiennego Kwiatu	홍염살
+*	^LCE\ E\.G\.O::Ardor\ Blossom\ Star\ Alyssa$	LCE E.G.O::Gwiazda Płomiennego Kwiatu Alyssa	LCE E.G.O::홍염살 알리사
+*	na polu są 4 One Who Emerged from the Earth	na polu są 4 jednostki „Ten, Który Wyłonił się z Ziemi”	흙에서 태어난 자
+*	(?<![A-Za-z\[])One\ Who\ Emerged\ from\ the\ Earth(?![A-Za-z])(?! Battle| Phase)	Ten, Który Wyłonił się z Ziemi	흙에서 태어난 자
+*	(?<![A-Za-z\[])Death\ Unto\ the\ Condemned(?![A-Za-z])(?! Battle| Phase)	Egzekucja Skazańca	사형 집행
+*	(?<![A-Za-z\[])Systemwide\ Ban(?![A-Za-z])(?! Battle| Phase)	Ban Systemowy	강제 퇴장
+*	(?<![A-Za-z\[])Rights:\ Ban(?![A-Za-z])(?! Battle| Phase)	Uprawnienia: Ban	권한: 차단
+*	(?<![A-Za-z\[])Rights:\ Gaze(?![A-Za-z])(?! Battle| Phase)	Uprawnienia: Wzrok	권한: 시선
+*	(?<![A-Za-z\[])Dream\-Devouring\ Siltcurrent(?![A-Za-z])(?! Battle| Phase)	Mułowy Prąd Pożerający Sny	꿈먹는 탁류
+*	staje się Destroyed Flotsam	staje się Zniszczonymi Szczątkami	파괴된 표류물
+*	(?<![A-Za-z\[])A\ Sad\ Embrace(?![A-Za-z])(?! Battle| Phase)	Smutny Uścisk	서글픈 포옹
+*	(?<![A-Za-z\[])Memories\ of\ the\ Dreaming\ Adventure(?![A-Za-z])(?! Battle| Phase)	Wspomnienia Śnionej Przygody	꿈꾸는 모험의 기억
+*	(?<![A-Za-z\[])Stern\ Soldato\ of\ the\ Thumb(?![A-Za-z])(?! Battle| Phase)	Surowy Soldato Kciuka	엄격한 엄지 솔다토
+*	(?<![A-Za-z\[])Trapped\ Dimensional\ Escape(?![A-Za-z])(?! Battle| Phase)	Uwięziona Wymiarowa Ucieczka	갇혀버린 차원 탈출
+*	(?<![A-Za-z\[])Dimensional\ Escape(?![A-Za-z])(?! Battle| Phase)	Wymiarowa Ucieczka	차원 도주
+*	(?<![A-Za-z\[])Stoke\ the\ Flames(?![A-Za-z])(?! Battle| Phase)	Rozdmuchanie Płomieni	불씨 지피기
+*	(?<![A-Za-z\[])Coil\ Up(?![A-Za-z])(?! Battle| Phase)	Zwinięcie w Kłębek	똬리틀기
+*	(?<![A-Za-z\[])Flash\ of\ Sunup(?![A-Za-z])(?! Battle| Phase)	Błysk Świtu	여명의 섬광
+*	(?<![A-Za-z\[])Seconded\ Offensive(?![A-Za-z])(?! Battle| Phase)	Łączenie	연계
+*	(?<![A-Za-z\[])Blazing\ Strike(?![A-Za-z])(?! Battle| Phase)	Płonący Cios	타오르는 일격
+*	(?<![A-Za-z\[])Fluid\ Sac(?![A-Za-z])(?! Battle| Phase)	Wodnego Pęcherza	물주머니 („stan …”, „Licznik …”)
+*	przywołuje 4 Soon-to-bloom Flower	przywołuje 4 jednostki „Kwiat, Który Wkrótce Zakwitnie”	곧 피어날 꽃
+*	za każdą żywą Soon-to-bloom Flower	za każdy żywy „Kwiat, Który Wkrótce Zakwitnie”	곧 피어날 꽃
+*	wszystkie Soon-to-bloom Flowers	wszystkie „Kwiaty, Które Wkrótce Zakwitną”	곧 피어날 꽃
+*	(?<![A-Za-z\[])Empty\ Honor(?![A-Za-z])(?! Battle| Phase)	Pustą Chwałę	공허한 영예 („zyskuje/ma …”)
+*	na My Form Empties	na jednostkę „Forma, Którą Wypełnia Pustka”	나는 비워내느니
+*	(?<![A-Za-z\[])Stuffed\ Toy(?![A-Za-z])(?! Battle| Phase)	Pluszowa Zabawka	인형
+*	(?<![A-Za-z\[])Slash\ Series(?![A-Za-z])(?! Battle| Phase)	Seria Cięć	연참
+*	(?<![A-Za-z\[])Molted\ Shell\ Shot(?![A-Za-z])(?! Battle| Phase)	Strzał Zrzuconym Pancerzem	오래된 게딱지 탄
+*	(?<![A-Za-z\[])Rough\ Expression\ of\ Love(?![A-Za-z])(?! Battle| Phase)	Brutalne Wyrażenie Miłości	거친 애정표현
+*	(?<![A-Za-z\[])Expression\ of\ Love(?![A-Za-z])(?! Battle| Phase)	Wyrażenie Miłości	애정표현
+*	(?<![A-Za-z\[])Baoyu,\ the\ Precious\ Jade(?![A-Za-z])(?! Battle| Phase)	Baoyu, Drogocenny Nefryt	보옥
+*	O Xianren\.\.\.!	O, Xianrenowie...!	선인이시여...!
+*	(?<![A-Za-z\[])Peccatulum\ Irae(?![A-Za-z])(?! Battle| Phase)	Peccatulum Gniewu	분노 죄종
+*	(?<![A-Za-z\[])Peccatulum\ Pigritiae(?![A-Za-z])(?! Battle| Phase)	Peccatulum Lenistwa	나태 죄종
+*	(?<![A-Za-z\[])Peccatulum\ Morositatis(?![A-Za-z])(?! Battle| Phase)	Peccatulum Przygnębienia	우울 죄종
+*	^Peccatulum\ Luxuriae\?\?$	Peccatulum Żądzy??	색욕 죄종??
+*	^Peccatulum\ Superbiae\?\?$	Peccatulum Pychy??	오만 죄종??
+*	(?<![A-Za-z\[])The\ Knight\ of\ Despair(?![A-Za-z])(?! Battle| Phase)	Rycerz Rozpaczy	절망의 기사
+*	Haute Couture::Le Rouge King of Needleworks Heathcliff	Haute Couture::Król Szycia Le Rouge Heathcliff	바느질의 왕 — jak nazwa Tożsamości
+*	(?<![A-Za-z\[])Warning\ Announcement(?![A-Za-z])(?! Battle| Phase)	Komunikat Ostrzegawczy	경고방송
+*	(?<![A-Za-z\[])Thank\ you\.\.\.\ for\ listening\.\.\.(?![A-Za-z])(?! Battle| Phase)	Dziękuję... za wysłuchanie...	들어줘서… 고맙다…
+*	(?<![A-Za-z\[])Aggressive\ Marketing(?![A-Za-z])(?! Battle| Phase)	Agresywny Marketing	공격적 마케팅
+*	(?<![A-Za-z\[])Fragrant\ Laurel\ Wreath(?![A-Za-z])(?! Battle| Phase)	Pachnący Wieniec Laurowy	좋은 향기가 나는 월계관
+*	(?<![A-Za-z\[])Bearing\ the\ hope\ to\ return\ to\ dust\.\.\.(?![A-Za-z])(?! Battle| Phase)	Z Nadzieją Powrotu w Proch...	흙으로 돌아가고자…
+*	\.\.\. It shall go back to the grave with all that desires to live	... Zostanie złożone do grobu ze wszystkim, co chce żyć	살고자 하는 모든 것들과 무덤으로 돌아가리
+*	(?<![A-Za-z\[])Do\ you\ seriously\ mean\ to\ break\ the\ Sisyphe\ System\?(?![A-Za-z])(?! Battle| Phase)	Naprawdę chcecie zepsuć System Sisyphe?	시지프 시스템을 진짜 망가트리려고?
+*	(?<![A-Za-z\[])With\ sickles\ mine\ I\ answer\ your\ calling!(?![A-Za-z])(?! Battle| Phase)	Tym Sierpem Odpowiadam na Wasze Wołanie!	이 낫으로 답하나이다!
+*	(?<![A-Za-z\[])We\ had\ our\ little\ quarrels,\ yes\.(?![A-Za-z])(?! Battle| Phase)	Mieliśmy swoje małe kłótnie, tak.	작은 다툼들도 있었지.
+*	(?<![A-Za-z\[])Sisyphe\ System\ Blueprint\ \-\ Le\ Rouge(?![A-Za-z])(?! Battle| Phase)	Plan Systemu Sisyphe - Le Rouge	시지프 시스템 설계도 - 르루주
+*	(?<![A-Za-z\[])Sisyphe\ System\ Blueprint\ \-\ Le\ Noir(?![A-Za-z])(?! Battle| Phase)	Plan Systemu Sisyphe - Le Noir	시지프 시스템 설계도 - 르누아르
+*	(?<![A-Za-z\[])Department\ Store\ Blueprint(?![A-Za-z])(?! Battle| Phase)	Schemat Domu Towarowego	백화점 설계도
+*	pasywki Captain's Orders	pasywki „Rozkazy Kapitana”	선장의 명령
+*	(?<![A-Za-z\[])I\ Don't\ Need\ Ugly\ Things!!(?![A-Za-z])(?! Battle| Phase)	Nie Potrzebuję Brzydkich Rzeczy!!	아름답지 않은 건 필요없어!!
+*	(?<![A-Za-z\[])The\ Parade\ Repeats\ for\ Eternity(?![A-Za-z])(?! Battle| Phase)	Parada Powtarza się Wiecznie	퍼레이드는 영원히 반복될거야
+*	(?<![A-Za-z\[])Shi\ Hua\.\.\.\ something\?(?![A-Za-z])(?! Battle| Phase)	Shi Hua… coś tam?	사화?
+*	(?<![A-Za-z\[])Let's\ Get\ Packing(?![A-Za-z])(?! Battle| Phase)	Pakuję	포장하겠어요
+*	Część Gift Sack	Część „Worek z Prezentami”	선물 주머니
+*	(?<![A-Za-z\[])Repressed\ Flesh(?![A-Za-z])(?! Battle| Phase)	Tłumione Ciało	억압당한 육체
+*	(?<![A-Za-z\[])Time\ to\ Hunt(?![A-Za-z])(?! Battle| Phase)	Czas na Łowy	사냥 시간
+*	(?<![A-Za-z\[])Hunter's\ Mark(?![A-Za-z])(?! Battle| Phase)	Znak Łowcy	사냥 표식
+*	(?<![A-Za-z\[])Closing\ Time\ \-\ Installation\ Art\ no\.\ 1:\ Your\ Flesh\ and\ Bones\ as\ the\ Gallery's\ Seats(?![A-Za-z])(?! Battle| Phase)	Zamknięcie - Instalacja nr 1 „Wasze Ciało i Kości jako Siedziska Galerii”	폐장 - 설치미술 제 1호
+*	(?<![A-Za-z\[])The\ Emperor's\ Legion(?![A-Za-z])(?! Battle| Phase)	Legion Imperatora	황제의 군세
+*	(?<![A-Za-z\[])I\ Am\.\.\.\ The\ Prince\.\.\.\ of\ the\ Parade\.\.\.!(?![A-Za-z])(?! Battle| Phase)	Jestem... Księciem... tej Parady...!	나는... 이 행진의... 왕자이다...!
+*	(?<![A-Za-z\[])Vroom\-Vroom(?![A-Za-z])(?! Battle| Phase)	Wru-Wru	부릉부릉
+*	(?<![A-Za-z\[])The\ Time\ Ripper(?![A-Za-z])(?! Battle| Phase)	Rozpruwacza Czasu	시간 살인마 („Część …”)
+*	(?<![A-Za-z\[])Sword\ of\ a\ Forgotten\ Knight(?![A-Za-z])(?! Battle| Phase)	Miecz Zapomnianego Rycerza	잊혀진 기사의 검
+*	(?<![A-Za-z\[])Heart\-breaking\ Sword(?![A-Za-z])(?! Battle| Phase)	Miecz Łamiący Serce	마음을 부수는 검
+*	(?<![A-Za-z\[])Heart\-tearing\ Sword(?![A-Za-z])(?! Battle| Phase)	Miecz Rozdzierający Serce	마음을 찢는 검
+*	(?<![A-Za-z\[])Heart\-piercing\ Sword(?![A-Za-z])(?! Battle| Phase)	Miecz Przeszywający Serce	마음을 꿰뚫는 검
+*	w stanie Blood Sac	w stanie Worka Krwi	피주머니
+*	(?<![A-Za-z\[])Magnificent\ Spring\ Breeze(?![A-Za-z])(?! Battle| Phase)	Wspaniała Wiosenna Bryza	찬란한 봄바람
+*	(?<![A-Za-z\[])I'll\ Have\ This!(?![A-Za-z])(?! Battle| Phase)	To Ja To Zjem!	이건 내가 먹어야지!
+*	(?<![A-Za-z\[])Time\ of\ Harvest(?![A-Za-z])(?! Battle| Phase)	Czas Żniw	수확의 시간
+*	(?<![A-Za-z\[])Please\ Be\ My\ Nutrient(?![A-Za-z])(?! Battle| Phase)	Bądź Moim Pokarmem	양분이 되어주세요
+*	(?<![A-Za-z\[])Earnest\ Accomplishment(?![A-Za-z])(?! Battle| Phase)	Szczere Osiągnięcie	간절한 성과
+=마구 마구 찍기	^Brutalne Walicie$	Brutalne Walenie	마구 마구 찍기 — literówka w nazwie
+*	Umiejętności Brutal Pummelling, Powerful! Pummel i Foaming	Umiejętności „Brutalne Walenie”, „Mocne! Bicie” i „Foaming”	마구 마구 찍기 / 세게! 찍기
+*	(?<![A-Za-z\[])Scattering\ Gossypium(?![A-Za-z])(?! Battle| Phase)	Rozsypująca Się Bawełna	흩뿌려지는 목화
+*	(?<![A-Za-z\[])Encroaching\ Gossypium(?![A-Za-z])(?! Battle| Phase)	Zalewająca Bawełna	뒤덮혀오는 목화
+*	\[ThundercloudFormation\] Dreaming Electric Sheep	[ThundercloudFormation] na Śniącą Elektryczną Owcę	꿈꾸는 전기양
+*	przywołuje G Corp\. Head Manager i Downcast Veteran	przywołuje Szefa Wydziału G Corp. i Zmroczonego Rozbitego Żołnierza	짙어진 패잔병
+*	(?<![A-Za-z\[])Sleeping\ Bag\ of\ a\ Bygone\ Day(?![A-Za-z])(?! Battle| Phase)	Śpiwór Minionych Dni	지난 날의 침낭
+*	(?<![A-Za-z\[])Share\ the\ Pain(?![A-Za-z])(?! Battle| Phase)	Dziel Ból	고통 함께하기
+*	(?<![A-Za-z\[])Let's\ Play\ Together\ Forever\~!(?![A-Za-z])(?! Battle| Phase)	Bawmy się Razem Zawsze~!	영원히 같이 놀자~!
+*	Will You Play\? i pozostali	„Pobawisz się?” i pozostali	놀아줄래
+*	(?<![A-Za-z\[])The\ Quickening(?![A-Za-z])(?! Battle| Phase)	Pierwsze Ruchy Płodu	태동 시작
+*	(?<![A-Za-z\[])Grab\ My\ Hand(?![A-Za-z])(?! Battle| Phase)	Złap Mnie za Rękę	내 손 잡아
+*	(?<![A-Za-z\[])I'll\ End\ It\ for\ You\.\.\.(?![A-Za-z])(?! Battle| Phase)	Skończę to za Ciebie…	내가 끝내줄게…
+*	(?<![A-Za-z\[])Weakness\ Thrust(?![A-Za-z])(?! Battle| Phase)	Pchnięcie w Słaby Punkt	빈틈찌르기
+*	(?<![A-Za-z\[])Aiding\ Strike(?![A-Za-z])(?! Battle| Phase)	Wspierający Cios	가척아원
+*	(?<![A-Za-z\[])Abate\ the\ Smoke(?![A-Za-z])(?! Battle| Phase)	Rozwianie Dymu	연기 거두기
+*	(?<![A-Za-z\[])Multifold\ Retribution(?![A-Za-z])(?! Battle| Phase)	Wielokrotna Zemsta	배로 갚기
+*	(?<![A-Za-z\[])Wicked\ Deathrite\ Monk(?![A-Za-z])(?! Battle| Phase)	Niegodziwego Mnicha Obrzędu Śmierci	사특한 주살승 („poświęca losowego …”)
+*	(?<![A-Za-z\[])Little\ Brother\ Werner(?![A-Za-z])(?! Battle| Phase)	Młodszego Brata Wernera	작은 아우 베르너 („efekty na …”)
+*	^Erlking\ Heathcliff$	Król Olch Heathcliff	마왕 히스클리프
+*	(?<![A-Za-z\[])I'm\ collecting\ ingredients,\ you\ hear\?(?![A-Za-z])(?! Battle| Phase)	Zbieram składniki, rozumiecie?	재료를 얻는 거예요
+*	(?<![A-Za-z\[])You\ went\ off\-pattern\.(?![A-Za-z])(?! Battle| Phase)	Zboczyłeś ze wzorca.	의도된 패턴대로 하지 않았잖아.
+*	(?<![A-Za-z\[])Ascendant\ Heishou\ \-\ Mao\ Technique:\ Cloudsplitting\ Manifestation(?![A-Za-z])(?! Battle| Phase)	Wyższy Heishou - Technika Mao: Objawienie Morza Chmur	흑수 묘 오의 - 운해현현
+*	(?<![A-Za-z\[])Leaping\ Cracked\ Jar(?![A-Za-z])(?! Battle| Phase)	Skaczące Pęknięte Naczynie	뛰어드는 금 간 항아리
+*	(?<![A-Za-z\[])Ultimate\ True\ Decapitation\ Deathblow\ \(眞\-眞鎭終斬\)(?![A-Za-z])(?! Battle| Phase)	Ostateczna Prawdziwa Dekapitacja (眞-眞鎭終斬)	진 - 진진종참
+*	(?<![A-Za-z\[])Heart\ of\ the\ Townsfolk(?![A-Za-z])(?! Battle| Phase)	Serce Mieszkańca Miasteczka	마을 주민의 심장
+*	(?<![A-Za-z\[])You\ Win\.\.\.(?![A-Za-z])(?! Battle| Phase)	Wygrałeś...	네가 이겼어
+*	(?<![A-Za-z\[])Pink\ Shoes(?![A-Za-z])(?! Battle| Phase)	Różowe Buty	분홍신
+*	(?<![A-Za-z\[])Aah!\ I'm\ on\ lunch\ break,\ you\ hear\?(?![A-Za-z])(?! Battle| Phase)	Ach! To czas mojego lunchu, rozumiecie?	앗! 제 식사시간인거예요
+*	(?<![A-Za-z\[])At\ least\ on\ this\ stage,\ everything's\ set\ and\ fixed\.(?![A-Za-z])(?! Battle| Phase)	Na tej scenie wszystko jest ustalone.	이 무대에서만큼은…
+*	(?<![A-Za-z\[])Burst\ Forth\ the\ Pulsing\ Crimson\ under\ Your\ Skin\.(?![A-Za-z])(?! Battle| Phase)	Niech Pulsujący Karmazyn Wybuchnie pod Twoją Skórą.	당신의 피부 아래…
+*	^With\ each\ smite,\ I\ sever\ thine\ advent!$	Każdym ciosem utnę twoje nadejście!	거듭 내리쳐, 탄생을 끊으리라!
+*	^No\ Way\ I'm\ Letting\ Our\ Junior\ Steal\ all\ the\ Spotlight!$	Nie Pozwolę, Żeby Nasz Najmłodszy Zgarnął Całą Chwałę!	멋있는 걸 막내가…
+*	^You\ dare!$	Jak śmiesz!	감히!
+*	^With\ Love!$	Z Miłością!	사랑으로!
+*	^In\ the\ Name\ of\ Justice!$	W Imię Sprawiedliwości!	정의의 이름으로!
+*	^Write\ Their\ Sins!$	Wyryj Ich Grzechy!	새겨라!
+스텝	^First\ Step$	Pierwszy Krok	첫번째 스텝
+브랜드	^Le\ Noir's\ Brand\ Manager$	Dyrektor Marki Le Noir	르누아르 브랜드 매니저
+미생	^The\ Crimson\ God\ \[Inchoate\ Life\]$	Karmazynowy Bóg [Zarodek Życia]	붉은 신[미생]
+=육참	^Poświęcić Ciało$	Oddam Ciało	육참 — ujednolicenie nazwy Umiejętności z SŁOWNIKIEM
+*	^Yield My Flesh([!.])$	Oddam Ciało\1	육참!
+*	^To Claim Their Bones!$	Łamanie Kości!	골단!
+*	„Yield My Flesh”	„Oddam Ciało”	육참
+*	„To Claim Their Bones”	„Łamanie Kości”	골단
+*	^Become\ Strong\?\ Genuinely\?$	Silniejszy? Naprawdę?	강해졌나? 진짜?
+*	^Coil\ Corroded$	Skorodowany Zwój	또아리 침식자
+*	^Feral\ Mane\ Corroded$	Skorodowana Zwierzęca Grzywa	짐승 갈기 침식자
+*	^Mimicry\ Corroded$	Skorodowane Mimicry	미미크리 침식자 (미미크리 fonetyczne)
+*	^Four\-hundred\ Roses$	Czterysta Róż	사백 송이 장미
+*	^Kromer\ the\ Attempted\ Protoplast$	Kromer, która chciała być Pierwszym Człowiekiem	첫사람이 되려한 크로머
+*	^Pink\ Shoes\-A$	Różowe Buty-A	분홍신-a
+*	^Muddled\ Heishou\ of\ the\ Corpse\ Palanquin$	Zamroczony Heishou z Karawanu	혼각온량흑수 (흑수 = Heishou)
+*	^W\ Corp\.\ Bloodbag$	Worek Krwi Korp. W	W사 피주머니
+*	^Regola\ Infranta$	Złamana Reguła	어긋난 규율
+*	^Se\ Acabó\ la\ Fiesta$	Koniec Imprezy	파티 종료
+*	^Vicarius\ Dei$	Namiestnik Boga	신의 대리인
+*	^Dies\ Irae$	Dzień Sądu	심판의 날
+*	„Dies Irae”	„Dzień Sądu”	심판의 날
+*	^Unctio\ Extrema$	Ostatnie Namaszczenie	종부성사
+*	^Sacramentum\ Paenitentiae$	Sakrament Spowiedzi	고백성사
+*	^Dhyāna$	Medytacja	참선
+*	^Nirmāna$	Przemiana	변
+*	^You\ do\ not\ know\ the\ fate\ of\ a\ Hierarch\ without\ the\ Xianren's\ care!$	Czy wiesz, co czeka Głowę Rodu bez opieki Starszyzny?!	어르신들의 보살핌이 없는 가주가 어떻게 될지 알고 있느냐!
+*	Karzące Polerujące Wykończenie	Punishing Burnishing Finishing	퍼니싱 버니싱 피니싱 — fonetyczne
+*	Jedno Kopnięcie	Single Kick	원 킥 (- 쿠튀르 뮐티플) — fonetyczne
+*	Fioletowy~ Rozbijający Slam!	Violet~ Breaking Slam!	바이올렛 브레이크 슬램! — fonetyczne

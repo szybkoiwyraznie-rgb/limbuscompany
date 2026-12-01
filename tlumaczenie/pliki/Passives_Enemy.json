@@ -349,7 +349,7 @@
       "origin": "ai"
     },
     "dataList[id=9007002].desc": {
-      "pl": "po uaktywnieniu Golden Time, zyskuje 3 Wrażliwości na koniec tury.",
+      "pl": "po uaktywnieniu Złotego Czasu, zyskuje 3 Wrażliwości na koniec tury.",
       "kr_sha256": "7d50fb7f30e29e0798a9a5f4b59f216fe09150e27fb563bd0f156518ed6100a3",
       "en_sha256": "e908252b80c47785a9d617ff3d591166b8e63294411e3bed12a2266b4d5b8167",
       "origin": "ai"
@@ -403,7 +403,7 @@
       "origin": "ai"
     },
     "dataList[id=9100402].name": {
-      "pl": "Se Acabó la Fiesta",
+      "pl": "Koniec Imprezy",
       "kr_sha256": "6c61decff3bcdcdb8d069968c695b033f72368223171b848270ec5aadf7516c6",
       "en_sha256": "a04bf38e36ffde03be74e7c8e5e749102dfd5878d08920985ca28cc1f639a9fd",
       "origin": "ai"

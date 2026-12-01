@@ -13,7 +13,7 @@
       "origin": "ai"
     },
     "dataList[id=148501].name": {
-      "pl": "Vicarius Dei",
+      "pl": "Namiestnik Boga",
       "kr_sha256": "2eb70fee7fdea8611ce3ae1a32b79f606fab06fd8004dc3c2080c23f29c60efc",
       "en_sha256": "da7d988f46c31982c87cb26515d7c626ee003cbc4f1bbee5e1c5bf2401e1a1a7",
       "origin": "ai"
@@ -25,7 +25,7 @@
       "origin": "ai"
     },
     "dataList[id=148502].desc": {
-      "pl": "Początek tury: <color=#ff6000><mark=#ff000040><b><u>przywołuje 2 Candle of Retribution</u></b></mark></color>\n- z każdą kolejną turą przywołuje na początku tury <color=#ff6000><mark=#ff000040><b><u>+1 więcej Candle of Retribution</u></b></mark></color>\n- na polu może istnieć maks. 4 Candle of Retribution\n\nza każdym razem, gdy Candle of Retribution zostanie zniszczone, The Warden zyskuje 1 [Vulnerable]\n\nprzy użyciu Umiejętności:\n- jeżeli główny cel ma <color=#ff6000><mark=#ff000040><b><u>Szybkość 1</u></b></mark></color>, wszystkie Monety Umiejętności tej jednostki\nzamieniają się w [SuperCoin]y, Moc Końcowa +2, zadaje +100% obrażeń\n- jeżeli na polu nie ma Candle of Retribution, Moc Starcia -1",
+      "pl": "Początek tury: <color=#ff6000><mark=#ff000040><b><u>przywołuje 2 Świece Kary</u></b></mark></color>\n- z każdą kolejną turą przywołuje na początku tury <color=#ff6000><mark=#ff000040><b><u>+1 Świecę Kary więcej</u></b></mark></color>\n- na polu może istnieć maks. 4 Świece Kary\n\nza każdym razem, gdy Świeca Kary zostanie zniszczona, Strażnik zyskuje 1 [Vulnerable]\n\nprzy użyciu Umiejętności:\n- jeżeli główny cel ma <color=#ff6000><mark=#ff000040><b><u>Szybkość 1</u></b></mark></color>, wszystkie Monety Umiejętności tej jednostki\nzamieniają się w [SuperCoin]y, Moc Końcowa +2, zadaje +100% obrażeń\n- jeżeli na polu nie ma Świec Kary, Moc Starcia -1",
       "kr_sha256": "4b62a6835521dca609fe210b8d63323878a5e14c9726be7ea87c4b0fb4d44263",
       "en_sha256": "b47edcab2dcced9240186934997542d9201a4c24997e37dc0ed1e5d324315f08",
       "origin": "ai"
@@ -43,7 +43,7 @@
       "origin": "ai"
     },
     "dataList[id=148502].summary": {
-      "pl": "przywołuje Candle of Retribution co turę, zyskuje [Vulnerable] gdy Candle zostanie zniszczone\njeżeli główny cel ma Szybkość 1, wzmacnia Umiejętność",
+      "pl": "przywołuje Świecę Kary co turę, zyskuje [Vulnerable] gdy Candle zostanie zniszczone\njeżeli główny cel ma Szybkość 1, wzmacnia Umiejętność",
       "kr_sha256": "65915a112395c0a46198bc6a3047bd256b0575ec2c2574b1433a1be0e4ec9637",
       "en_sha256": "59daf0eb5da45a06c777fe5c3e40854fb7348b9ebd82a928bc72249d68991fdb",
       "origin": "ai"
@@ -133,7 +133,7 @@
       "origin": "ai"
     },
     "dataList[id=148602].desc": {
-      "pl": "Początek tury: jeżeli ta jednostka ma [SpreadingVoiceSecondPhase], przybiera nowy wzorzec i <color=#ff6000><mark=#ff000040><b><u>używa potężnej Umiejętności „Judgment... Sentencing... Condemnation!”</u></b></mark></color>\n- Szybkość min. i maks. +20 w tej turze\n- gdy <color=#ff6000><mark=#ff000040><b><u>The Warden przegra Starcie w tym wzorcu</u></b></mark></color>, w następnej turze przybiera zmieniony wzorzec i <color=#ff6000><mark=#ff000040><b><u>używa potężnej Umiejętności „Death Unto the Condemned”</u></b></mark></color>\n\nza każdą konwersją [SpreadingVoiceSecondPhase] i [EncompassingVoiceSecondPhase] <color=#ff6000><mark=#ff000040><b><u>przywraca 45 SP</u></b></mark></color> i <color=#ff6000><mark=#ff000040><b><u>zyskuje 1 [LeaderVoiceSecondPhase]</u></b></mark></color>\n\nprzy HP 50% lub mniej, kończy turę (z wyjątkiem pewnych Umiejętności); jeżeli jest Przełamana, dochodzi do siebie\nprzy HP 1 lub mniej, zmienia Fazę",
+      "pl": "Początek tury: jeżeli ta jednostka ma [SpreadingVoiceSecondPhase], przybiera nowy wzorzec i <color=#ff6000><mark=#ff000040><b><u>używa potężnej Umiejętności „Sąd...! Wyrok...! Potępienie!”</u></b></mark></color>\n- Szybkość min. i maks. +20 w tej turze\n- gdy <color=#ff6000><mark=#ff000040><b><u>Strażnik przegra Starcie w tym wzorcu</u></b></mark></color>, w następnej turze przybiera zmieniony wzorzec i <color=#ff6000><mark=#ff000040><b><u>używa potężnej Umiejętności „Egzekucja Skazańca”</u></b></mark></color>\n\nza każdą konwersją [SpreadingVoiceSecondPhase] i [EncompassingVoiceSecondPhase] <color=#ff6000><mark=#ff000040><b><u>przywraca 45 SP</u></b></mark></color> i <color=#ff6000><mark=#ff000040><b><u>zyskuje 1 [LeaderVoiceSecondPhase]</u></b></mark></color>\n\nprzy HP 50% lub mniej, kończy turę (z wyjątkiem pewnych Umiejętności); jeżeli jest Przełamana, dochodzi do siebie\nprzy HP 1 lub mniej, zmienia Fazę",
       "kr_sha256": "b0b130ae6b9674ecc0945be1b01bc46a2b3ae5c1b5ed4c7feac9f4f72c5d8835",
       "en_sha256": "ca57828a0b03633b0f46e4773159207d1d6476bef5068845417c3e9b7542f4d0",
       "origin": "ai"
@@ -145,13 +145,13 @@
       "origin": "ai"
     },
     "dataList[id=148602].name": {
-      "pl": "Dies Irae",
+      "pl": "Dzień Sądu",
       "kr_sha256": "040fb6f7a1b5591d4125d82035a4486395d071952f2d97a5c7e10afbb59eab72",
       "en_sha256": "b8d36270d4ad358e44adcc64a900b7f7938d8cc7fac30035105384b8806b8617",
       "origin": "ai"
     },
     "dataList[id=148602].summary": {
-      "pl": "jeżeli ta jednostka ma [SpreadingVoiceSecondPhase], używa potężnej Umiejętności\npo przegranej w Starciu w tym wzorcu używa „Death Unto the Condemned” w następnej turze",
+      "pl": "jeżeli ta jednostka ma [SpreadingVoiceSecondPhase], używa potężnej Umiejętności\npo przegranej w Starciu w tym wzorcu używa „Egzekucja Skazańca” w następnej turze",
       "kr_sha256": "fef8dd6746fe71172a5b2dd19639f602def30726210581c48b74c9e3fe213ff6",
       "en_sha256": "d33dc00b1ccf1bd5206856208f71bcc025dc10699b61b87ba581f9591be3312c",
       "origin": "ai"
@@ -199,7 +199,7 @@
       "origin": "ai"
     },
     "dataList[id=148605].desc": {
-      "pl": "gdy The Warden nakłada [ConfessionSecondPhase] na Grzeszników efektami swoich Umiejętności, stosuje się:\n- następujące efekty są <color=#ff6000><mark=#ff000040><b><u>łącznie nazywane [ConfessionSecondPhase]:</u></b></mark></color>\n  · [RestrainingNailSecondPhase]\n  · [ExecutionNailSecondPhase]\n  · [CeremonialNail]\n  · [MarkingNail]\n- gdy The Warden nakłada Nail[TabExplain] lub Hammernail na Grzeszników, <color=#ff6000><mark=#ff000040><b><u>pozostaje wyłącznie ostatnio nałożony efekt</u></b></mark></color>; Stosy między Nail[TabExplain] a Hammernail sumują się\n- <color=#ff6000><mark=#ff000040><b><u>Hammernail nie zamienia się w Nail[TabExplain]</u></b></mark></color>\n\nprzy trafieniu Grzesznika <color=#ff6000><mark=#ff000040><b><u>zadaje +3% obrażeń za każdą 1 [ConfessionSecondPhase] celu</u></b></mark></color> (maks. 27%, osobno dla każdego celu)\n\nPoczątek tury: <color=#ff6000><mark=#ff000040><b><u>jeżeli HP The Warden wynosi 50% lub mniej</u></b></mark></color>, wszystkie Umiejętności nakładają <color=#ff6000><mark=#ff000040><b><u>dodatkowo +1 [ConfessionSecondPhase]</u></b></mark></color>",
+      "pl": "gdy Strażnik nakłada [ConfessionSecondPhase] na Grzeszników efektami swoich Umiejętności, stosuje się:\n- następujące efekty są <color=#ff6000><mark=#ff000040><b><u>łącznie nazywane [ConfessionSecondPhase]:</u></b></mark></color>\n  · [RestrainingNailSecondPhase]\n  · [ExecutionNailSecondPhase]\n  · [CeremonialNail]\n  · [MarkingNail]\n- gdy Strażnik nakłada Nail[TabExplain] lub Hammernail na Grzeszników, <color=#ff6000><mark=#ff000040><b><u>pozostaje wyłącznie ostatnio nałożony efekt</u></b></mark></color>; Stosy między Nail[TabExplain] a Hammernail sumują się\n- <color=#ff6000><mark=#ff000040><b><u>Hammernail nie zamienia się w Nail[TabExplain]</u></b></mark></color>\n\nprzy trafieniu Grzesznika <color=#ff6000><mark=#ff000040><b><u>zadaje +3% obrażeń za każdą 1 [ConfessionSecondPhase] celu</u></b></mark></color> (maks. 27%, osobno dla każdego celu)\n\nPoczątek tury: <color=#ff6000><mark=#ff000040><b><u>jeżeli HP Strażnika wynosi 50% lub mniej</u></b></mark></color>, wszystkie Umiejętności nakładają <color=#ff6000><mark=#ff000040><b><u>dodatkowo +1 [ConfessionSecondPhase]</u></b></mark></color>",
       "kr_sha256": "829fbbb163192c08c7129a3fcc64a7feaac4294323c708f20fcf8c09e1097f8a",
       "en_sha256": "522aeb5558c22fe7d148612394e79896774702592d063a6d599117c6cb07e75e",
       "origin": "ai"
@@ -259,7 +259,7 @@
       "origin": "ai"
     },
     "dataList[id=148702].desc": {
-      "pl": "Początek tury: jeżeli ta jednostka ma [SpreadingVoiceThirdPhase], przybiera nowy wzorzec i używa <color=#ff6000><mark=#ff000040><b><u>potężnej Umiejętności „Do you seriously mean to break the Sisyphe System?”</u></b></mark></color>\n- Szybkość min. i maks. +20 w tej turze\n- gdy <color=#ff6000><mark=#ff000040><b><u>The Chaplain przegra Starcie</u></b></mark></color> w tym wzorcu, w następnej turze przybiera zmieniony wzorzec i używa <color=#ff6000><mark=#ff000040><b><u>potężnej Umiejętności „Systemwide Ban”</u></b></mark></color>\n\nza każdą konwersją [SpreadingVoiceThirdPhase] i [EncompassingVoiceThirdPhase] <color=#ff6000><mark=#ff000040><b><u>przywraca 45 SP</u></b></mark></color> i <color=#ff6000><mark=#ff000040><b><u>zyskuje 1 [LeaderVoiceThirdPhase]</u></b></mark></color>",
+      "pl": "Początek tury: jeżeli ta jednostka ma [SpreadingVoiceThirdPhase], przybiera nowy wzorzec i używa <color=#ff6000><mark=#ff000040><b><u>potężnej Umiejętności „Naprawdę chcecie zepsuć System Sisyphe?”</u></b></mark></color>\n- Szybkość min. i maks. +20 w tej turze\n- gdy <color=#ff6000><mark=#ff000040><b><u>Ksiądz przegra Starcie</u></b></mark></color> w tym wzorcu, w następnej turze przybiera zmieniony wzorzec i używa <color=#ff6000><mark=#ff000040><b><u>potężnej Umiejętności „Ban Systemowy”</u></b></mark></color>\n\nza każdą konwersją [SpreadingVoiceThirdPhase] i [EncompassingVoiceThirdPhase] <color=#ff6000><mark=#ff000040><b><u>przywraca 45 SP</u></b></mark></color> i <color=#ff6000><mark=#ff000040><b><u>zyskuje 1 [LeaderVoiceThirdPhase]</u></b></mark></color>",
       "kr_sha256": "2e404545dbf49315be2842787c022887a5c74630af9d11308b45cd40862ad847",
       "en_sha256": "e5fac50e9f09c1c874ff2f9d1412796cfd54acc58626c117fa7e2b559c91d4b5",
       "origin": "ai"
@@ -271,13 +271,13 @@
       "origin": "ai"
     },
     "dataList[id=148702].name": {
-      "pl": "„Dies Irae”",
+      "pl": "„Dzień Sądu”",
       "kr_sha256": "e120f00923a19bf15837e63b1b9a3b9c8697c0d7b3097cb8637f34ea875db2bc",
       "en_sha256": "87e84c8a0c06cbcdbf573495523071b2fc7fbbeb896e04d1d130da1308dc1214",
       "origin": "ai"
     },
     "dataList[id=148702].summary": {
-      "pl": "jeżeli ta jednostka ma [SpreadingVoiceThirdPhase], używa potężnej Umiejętności\npo przegranej w Starciu w tym wzorcu używa „Systemwide Ban” w następnej turze",
+      "pl": "jeżeli ta jednostka ma [SpreadingVoiceThirdPhase], używa potężnej Umiejętności\npo przegranej w Starciu w tym wzorcu używa „Ban Systemowy” w następnej turze",
       "kr_sha256": "c40cb353f7d12562c83ea9e0c8074651e5f58124920e0a1039d61720ba63bbf3",
       "en_sha256": "8f152dbc1b00d834287213b719155cd9c6d21b03ccc72194696b3e7a528199a5",
       "origin": "ai"
@@ -331,7 +331,7 @@
       "origin": "ai"
     },
     "dataList[id=148705].desc": {
-      "pl": "gdy The Chaplain nakłada [ConfessionThirdPhase] na Grzeszników efektami swoich Umiejętności, stosuje się:\n- następujące efekty są <color=#ff6000><mark=#ff000040><b><u>łącznie nazywane [ConfessionThirdPhase]</u></b></mark></color>:\n  · [RestrainingNailThirdPhase]\n  · [ExecutionNailThirdPhase]\n  · [GoldenNail]\n- gdy The Chaplain nakłada Nail[TabExplain] na Grzeszników, <color=#ff6000><mark=#ff000040><b><u>pozostaje wyłącznie ostatnio nałożony efekt</u></b></mark></color>; Stosy między efektami sumują się\n<color=#ff6000><mark=#ff000040><b><u>- [RestrainingNailThirdPhase] i [ExecutionNailThirdPhase] nie zamieniają się w [GoldenNail]</u></b></mark></color>\n\nprzy trafieniu Grzesznika <color=#ff6000><mark=#ff000040><b><u>zadaje +5% obrażeń za każdą 1 [ConfessionThirdPhase]</u></b></mark></color> na celu (maks. 45%, osobno dla każdego celu)\n\nPoczątek tury: <color=#ff6000><mark=#ff000040><b><u>jeżeli HP The Chaplain wynosi 50% lub mniej</u></b></mark></color>, wszystkie Umiejętności nakładają <color=#ff6000><mark=#ff000040><b><u>dodatkowo +1 [ConfessionThirdPhase]</u></b></mark></color>",
+      "pl": "gdy Ksiądz nakłada [ConfessionThirdPhase] na Grzeszników efektami swoich Umiejętności, stosuje się:\n- następujące efekty są <color=#ff6000><mark=#ff000040><b><u>łącznie nazywane [ConfessionThirdPhase]</u></b></mark></color>:\n  · [RestrainingNailThirdPhase]\n  · [ExecutionNailThirdPhase]\n  · [GoldenNail]\n- gdy Ksiądz nakłada Nail[TabExplain] na Grzeszników, <color=#ff6000><mark=#ff000040><b><u>pozostaje wyłącznie ostatnio nałożony efekt</u></b></mark></color>; Stosy między efektami sumują się\n<color=#ff6000><mark=#ff000040><b><u>- [RestrainingNailThirdPhase] i [ExecutionNailThirdPhase] nie zamieniają się w [GoldenNail]</u></b></mark></color>\n\nprzy trafieniu Grzesznika <color=#ff6000><mark=#ff000040><b><u>zadaje +5% obrażeń za każdą 1 [ConfessionThirdPhase]</u></b></mark></color> na celu (maks. 45%, osobno dla każdego celu)\n\nPoczątek tury: <color=#ff6000><mark=#ff000040><b><u>jeżeli HP Księdza wynosi 50% lub mniej</u></b></mark></color>, wszystkie Umiejętności nakładają <color=#ff6000><mark=#ff000040><b><u>dodatkowo +1 [ConfessionThirdPhase]</u></b></mark></color>",
       "kr_sha256": "bda6138ad81e9cbc96ffb68ae175e2ad0ad22335042b89d057a3cbd77dc6ef24",
       "en_sha256": "c5cf50bfc8edb1660074d728cb2f317510752f7c01c1e3fa4bb7b6c26e4433b5",
       "origin": "ai"
@@ -379,7 +379,7 @@
       "origin": "ai"
     },
     "dataList[id=148711].desc": {
-      "pl": "Początek tury: losowi Grzesznicy zyskują [GoldenHideWarderThirdPhase] i [GoldenFabricWarderThirdPhase]\n\n<color=#ff6000><mark=#ff000040><b><u>gdy „Kierownik” podejmie określone działanie, The Chaplain zadaje losowemu Grzesznikowi obrażenia proporcjonalne do Maks. HP tego Grzesznika i nakłada na niego [GoldenNail]</u></b></mark></color>\n\n<color=#ff6000><mark=#ff000040><b><u>gdy HP spadnie poniżej 50%, The Chaplain manipuluje swoim statusem na poziomie systemu</u></b></mark></color>\n<color=#ff6000><mark=#ff000040><b><u>przywraca HP i SP do maksimum i usuwa wszystkie negatywne efekty z siebie</u></b></mark></color>",
+      "pl": "Początek tury: losowi Grzesznicy zyskują [GoldenHideWarderThirdPhase] i [GoldenFabricWarderThirdPhase]\n\n<color=#ff6000><mark=#ff000040><b><u>gdy „Kierownik” podejmie określone działanie, Ksiądz zadaje losowemu Grzesznikowi obrażenia proporcjonalne do Maks. HP tego Grzesznika i nakłada na niego [GoldenNail]</u></b></mark></color>\n\n<color=#ff6000><mark=#ff000040><b><u>gdy HP spadnie poniżej 50%, Ksiądz manipuluje swoim statusem na poziomie systemu</u></b></mark></color>\n<color=#ff6000><mark=#ff000040><b><u>przywraca HP i SP do maksimum i usuwa wszystkie negatywne efekty z siebie</u></b></mark></color>",
       "kr_sha256": "6588ca37562e197863372e5375bf4716a1f6e3a0d93ff13325d166cb3513c3a7",
       "en_sha256": "24f3f1fbacedb269fc4f1311adfa13aa5b0ef6f61e221f0ee1a3a8c32ab47a05",
       "origin": "ai"
@@ -469,7 +469,7 @@
       "origin": "ai"
     },
     "dataList[id=151704].desc": {
-      "pl": "gdy sojusznik przechodzi w Przełamanie z powodu obrażeń, <color=#ff6000><mark=#ff000040><b><u>przywraca sojusznika z Przełamania, po czym używa Umiejętności „Le Manque-à-être” wywołującej <noparse>Atak Wsparcia</noparse> tego sojusznika</u></b></mark></color> (1 raz na turę)\n\npo śmierci sojusznika, na początku następnej tury przywołuje Ripped Flesh of the Crimson God posiadającego 3 [BuffetRevival]",
+      "pl": "gdy sojusznik przechodzi w Przełamanie z powodu obrażeń, <color=#ff6000><mark=#ff000040><b><u>przywraca sojusznika z Przełamania, po czym używa Umiejętności „Le Manque-à-être” wywołującej <noparse>Atak Wsparcia</noparse> tego sojusznika</u></b></mark></color> (1 raz na turę)\n\npo śmierci sojusznika, na początku następnej tury przywołuje Wyrwane Ciało Karmazynowego Boga posiadające 3 [BuffetRevival]",
       "kr_sha256": "5bcfeb5be13f65cc7e12cac0f2071fb340285c71969449c5ea6d6b151f53bba8",
       "en_sha256": "3da10d15baa5b017e377bc4077cb5a366d948610da1188fc221336bd27183a7d",
       "origin": "ai"
@@ -571,7 +571,7 @@
       "origin": "ai"
     },
     "dataList[id=151709].desc": {
-      "pl": "Początek tury: zyskuje 2 [Protection] za każdego Le Rouge Senior Staff na polu\n- traci 2 [Protection] za każdym razem, gdy Le Rouge Senior Staff zostanie pokonany\n\njeżeli <color=#ff6000><mark=#ff000040><b><u>wszyscy Le Rouge Senior Staff zostali pokonani</u></b></mark></color>, stosuje następujące efekty:\n- zyskuje 2 [Vulnerable]\n- przy użyciu Umiejętności, jeżeli cel <color=#ff6000><mark=#ff000040><b><u>ma [BuffetScruple], Moc Monety -1</u></b></mark></color>",
+      "pl": "Początek tury: zyskuje 2 [Protection] za każdą jednostkę Starszego Personelu Le Rouge na polu\n- traci 2 [Protection] za każdym razem, gdy Starszy Personel Le Rouge zostanie pokonany\n\njeżeli <color=#ff6000><mark=#ff000040><b><u>wszystkie jednostki Starszego Personelu Le Rouge zostały pokonane</u></b></mark></color>, stosuje następujące efekty:\n- zyskuje 2 [Vulnerable]\n- przy użyciu Umiejętności, jeżeli cel <color=#ff6000><mark=#ff000040><b><u>ma [BuffetScruple], Moc Monety -1</u></b></mark></color>",
       "kr_sha256": "097b4e489f3d0db4bcb5639f0399852660c159de6bfe6064625f8788c428f76a",
       "en_sha256": "7bb1c868dc69376fa90eded476999188b8fbb4acf6520fa141419c0c79a24c9a",
       "origin": "ai"
@@ -595,7 +595,7 @@
       "origin": "ai"
     },
     "dataList[id=151801].desc": {
-      "pl": "gdy [BuffetRevival] wygasa, wraca do postaci Le Rouge Senior Staff; przywraca 5 SP za każde 10 HP, które pozostały tej jednostce w postaci Ripped Flesh of the Crimson God; zyskuje 2 Licznika [ChargeRouge]\n- jeżeli zyskane Liczniki [ChargeRouge] osiągnęły 10+, zużywa wszystkie Liczniki [ChargeRouge]; następnie zyskuje 1 [BuffetRouge] w następnej turze za każde 5 zużytych Stosów",
+      "pl": "gdy [BuffetRevival] wygasa, wraca do postaci Starszego Personelu Le Rouge; przywraca 5 SP za każde 10 HP, które pozostały tej jednostce w postaci Wyrwanego Ciała Karmazynowego Boga; zyskuje 2 Licznika [ChargeRouge]\n- jeżeli zyskane Liczniki [ChargeRouge] osiągnęły 10+, zużywa wszystkie Liczniki [ChargeRouge]; następnie zyskuje 1 [BuffetRouge] w następnej turze za każde 5 zużytych Stosów",
       "kr_sha256": "d3b503f367b806a836afcc2dc12a9a59b450c49af1888d70a6cd180992481222",
       "en_sha256": "c88893c3925bc056d667ae2bb06bde30aa6af3e95eed561d589c1019af994cdb",
       "origin": "ai"
@@ -697,7 +697,7 @@
       "origin": "ai"
     },
     "dataList[id=152103].desc": {
-      "pl": "gdy The Crimson God jest na polu, ta jednostka nie traci Liczników [ChargeRouge] na Koniec tury\n\ngdy przechodzi w Przełamanie od trafienia: gdy ta jednostka dochodzi do siebie po Przełamaniu dzięki Umiejętności The Crimson God, używa „With sickles mine I answer your calling!” jako atak jednostronny na atakującego",
+      "pl": "gdy The Crimson God jest na polu, ta jednostka nie traci Liczników [ChargeRouge] na Koniec tury\n\ngdy przechodzi w Przełamanie od trafienia: gdy ta jednostka dochodzi do siebie po Przełamaniu dzięki Umiejętności The Crimson God, używa „Tym Sierpem Odpowiadam na Wasze Wołanie!” jako atak jednostronny na atakującego",
       "kr_sha256": "968a2a7676fd591594e23e5d257857e671d5f51809ace1c6febe8f0a71661a58",
       "en_sha256": "9c19683d3c90630483e96d9870f92a4bcdd5563745e036313dedf28ec34335d6",
       "origin": "ai"
@@ -787,7 +787,7 @@
       "origin": "ai"
     },
     "dataList[id=152203].desc": {
-      "pl": "<color=#ff6000><mark color=#ff000040><b><u>co 3 tury przywołuje 3 „Grand Magasin Sisyphe Blueprint”</u></b></mark></color> i zyskuje Tarczę równą Maks. HP tej jednostki\n- w tej turze, gdy przechodzi w Przełamanie, dochodzi do siebie i nie może ponownie przejść w Przełamanie przez resztę tej tury\n\n<color=#ff6000><mark color=#ff000040><b><u>po zabiciu „Grand Magasin Sisyphe Blueprint” Umiejętnością „Focusing” zyskuje [JeanneDesign]</u></b></mark></color>\n\n<color=#ff6000><mark color=#ff000040><b><u>przy 3 [JeanneDesign] zamienia [JeanneDesign] w [JeanneManager]</u></b></mark></color>\n<color=#ff6000><mark color=#ff000040><b><u>jeżeli nie zabiła ani jednego „Grand Magasin Sisyphe Blueprint” swoją Umiejętnością „Focusing”</u></b></mark></color>, zyskuje 1 [Vulnerable] w następnej turze",
+      "pl": "<color=#ff6000><mark color=#ff000040><b><u>co 3 tury przywołuje 3 „Plan Grand Magasin Sisyphe”</u></b></mark></color> i zyskuje Tarczę równą Maks. HP tej jednostki\n- w tej turze, gdy przechodzi w Przełamanie, dochodzi do siebie i nie może ponownie przejść w Przełamanie przez resztę tej tury\n\n<color=#ff6000><mark color=#ff000040><b><u>po zabiciu „Plan Grand Magasin Sisyphe” Umiejętnością „Focusing” zyskuje [JeanneDesign]</u></b></mark></color>\n\n<color=#ff6000><mark color=#ff000040><b><u>przy 3 [JeanneDesign] zamienia [JeanneDesign] w [JeanneManager]</u></b></mark></color>\n<color=#ff6000><mark color=#ff000040><b><u>jeżeli nie zabiła ani jednego „Plan Grand Magasin Sisyphe” swoją Umiejętnością „Focusing”</u></b></mark></color>, zyskuje 1 [Vulnerable] w następnej turze",
       "kr_sha256": "c5c483a6765386ee35c4a280dd45f83ce84ec47338aff5f2d0adc8600a5eff77",
       "en_sha256": "cb1cf80febb7cfa49ac91e05c7403a53a06ee687f09811619821800f8899e422",
       "origin": "ai"
@@ -823,7 +823,7 @@
       "origin": "ai"
     },
     "dataList[id=152301].desc": {
-      "pl": "nie otrzymuje żadnych obrażeń w tej Fazie\n\nPoczątek tury (1 raz na walkę):\n- Jeanne zyskuje 1 [JeannePartnerTwo] i 1 [JeannePathos]\n- Meursault zyskuje 1 [JeannePartner] i 1 [JeanneLogos]\n\nprzy otrzymaniu ataku jednostronnego albo przegranej w Starciu uruchamia Umiejętność „We had our little quarrels, yes.”\n<color=#ff6000><mark color=#ff000040><b><u>generuje unikalną Umiejętność w górnym slocie Umiejętności Meursaulta</u></b></mark></color>",
+      "pl": "nie otrzymuje żadnych obrażeń w tej Fazie\n\nPoczątek tury (1 raz na walkę):\n- Jeanne zyskuje 1 [JeannePartnerTwo] i 1 [JeannePathos]\n- Meursault zyskuje 1 [JeannePartner] i 1 [JeanneLogos]\n\nprzy otrzymaniu ataku jednostronnego albo przegranej w Starciu uruchamia Umiejętność „Mieliśmy swoje małe kłótnie, tak.”\n<color=#ff6000><mark color=#ff000040><b><u>generuje unikalną Umiejętność w górnym slocie Umiejętności Meursaulta</u></b></mark></color>",
       "kr_sha256": "19e5d73aa949adf5e34d0f61c24c6037e1646dcfe7d589e16cb7e1c34bd6b2e6",
       "en_sha256": "9e6b9df1d3f0bbceb99a03a71b57fb2018188d0e81d8a93e3649a7ab20f4ffc5",
       "origin": "ai"
@@ -877,7 +877,7 @@
       "origin": "ai"
     },
     "dataList[id=152402].desc": {
-      "pl": "SP tej jednostki jest stałe i wynosi 45\n\nPoczątek tury: przywołuje „Sisyphe System Blueprint - Le Rouge” i „Sisyphe System Blueprint - Le Noir” tak, by na polu było po 2 z każdego\n\nod 2. tury po zmianie Fazy zamienia 1 jednostkę Blueprint w postać „Jeanne Sartre, the Sartorial Tailor”\n- priorytet: jednostki Blueprint bez [Vulnerable]\n- z wyłączeniem jednostki Blueprint, która przeszła w stan „Jeanne Sartre, the Sartorial Tailor” w poprzedniej turze\n- jeżeli jest Przełamana, dochodzi do siebie\n\npo wejściu w stan „Jeanne Sartre, the Sartorial Tailor” używa Umiejętności „At least on this stage, everything's set and fixed.”\n- jeżeli Umiejętność Meursaulta wygra Starcie z „At least on this stage, everything's set and fixed.”, ta jednostka Blueprint od następnej tury zyskuje 5 [Vulnerable] co turę\n\nza każdym razem, gdy stan „Jeanne Sartre, the Sartorial Tailor” zostanie zdeaktywowany, od następnej tury 1 jednostka Blueprint wyposaża Umiejętność Jeanne „Rights: Ban”\n- liczba jednostek Blueprint wyposażających Umiejętności Jeanne rośnie łącznie o 1\n\npokonanie jednostki Blueprint uruchamia następujące efekty:\n- Jeanne traci 5% HP\n- wszystkie pozostałe jednostki Blueprint zyskują 1 [JeanneBlueprint]\n- od następnej tury 1 jednostka Blueprint wyposaża Umiejętność Jeanne „Rights: Gaze” zamiast „Rights: Ban”",
+      "pl": "SP tej jednostki jest stałe i wynosi 45\n\nPoczątek tury: przywołuje „Plan Systemu Sisyphe - Le Rouge” i „Plan Systemu Sisyphe - Le Noir” tak, by na polu było po 2 z każdego\n\nod 2. tury po zmianie Fazy zamienia 1 jednostkę Blueprint w postać „Krojczyni Jeanne Sartre”\n- priorytet: jednostki Blueprint bez [Vulnerable]\n- z wyłączeniem jednostki Blueprint, która przeszła w stan „Krojczyni Jeanne Sartre” w poprzedniej turze\n- jeżeli jest Przełamana, dochodzi do siebie\n\npo wejściu w stan „Krojczyni Jeanne Sartre” używa Umiejętności „Na tej scenie wszystko jest ustalone.”\n- jeżeli Umiejętność Meursaulta wygra Starcie z „Na tej scenie wszystko jest ustalone.”, ta jednostka Blueprint od następnej tury zyskuje 5 [Vulnerable] co turę\n\nza każdym razem, gdy stan „Krojczyni Jeanne Sartre” zostanie zdeaktywowany, od następnej tury 1 jednostka Blueprint wyposaża Umiejętność Jeanne „Uprawnienia: Ban”\n- liczba jednostek Blueprint wyposażających Umiejętności Jeanne rośnie łącznie o 1\n\npokonanie jednostki Blueprint uruchamia następujące efekty:\n- Jeanne traci 5% HP\n- wszystkie pozostałe jednostki Blueprint zyskują 1 [JeanneBlueprint]\n- od następnej tury 1 jednostka Blueprint wyposaża Umiejętność Jeanne „Uprawnienia: Wzrok” zamiast „Uprawnienia: Ban”",
       "kr_sha256": "de613098e7b76b9d6963cfe8220bec6846866008a2b02bbfa332ee3542813012",
       "en_sha256": "9a794e20eef5f3fe909550b45e2e2b5750cd496ed307c3963484d40ebce86307",
       "origin": "ai"
@@ -895,7 +895,7 @@
       "origin": "ai"
     },
     "dataList[id=152501].desc": {
-      "pl": "w trakcie walki <color=#ff6000><mark color=#ff000040><b><u>bezpośrednio przed pierwszym otrzymanym trafieniem</u></b></mark></color> <color=#ff6000><mark color=#ff000040><b><u>używa wyposażonego „Department Store Blueprint”</u></b></mark></color> niezależnie od tego, jak Umiejętności tej jednostki są Łączone (1 raz na turę)\n\notrzymuje -50% obrażeń od podstawowych Umiejętności\n\n<color=#ff6000><mark color=#ff000040><b><u>otrzymuje +100% obrażeń od Umiejętności E.G.O</u></b></mark></color>\n\nta jednostka zostaje pokonana, gdy zostanie trafiona Umiejętnością „Focusing” „Jeanne Sartre, the Sartorial Tailor”",
+      "pl": "w trakcie walki <color=#ff6000><mark color=#ff000040><b><u>bezpośrednio przed pierwszym otrzymanym trafieniem</u></b></mark></color> <color=#ff6000><mark color=#ff000040><b><u>używa wyposażonego „Schemat Domu Towarowego”</u></b></mark></color> niezależnie od tego, jak Umiejętności tej jednostki są Łączone (1 raz na turę)\n\notrzymuje -50% obrażeń od podstawowych Umiejętności\n\n<color=#ff6000><mark color=#ff000040><b><u>otrzymuje +100% obrażeń od Umiejętności E.G.O</u></b></mark></color>\n\nta jednostka zostaje pokonana, gdy zostanie trafiona Umiejętnością „Focusing” „Krojczyni Jeanne Sartre”",
       "kr_sha256": "2ef0b32dba6cbc0762fe1d7fad95453115e9f03e4d494ab9566d08b413ad1ac9",
       "en_sha256": "96fdea6439939b01df9331403ca50f5cd280908be62b532de142c55e27fdf17c",
       "origin": "ai"
@@ -931,7 +931,7 @@
       "origin": "ai"
     },
     "dataList[id=152601].desc": {
-      "pl": "w Starciach z tym samym celem zyskuje Moc Starcia +1 za każde 10 Starć\n\nod tury po pojawieniu się na polu 1 jednostka Blueprint przechodzi w <color=#ff6000><mark color=#ff000040><b><u>stan „Jeanne Sartre, the Sartorial Tailor”</u></b></mark></color>\n- priorytet: jednostki Blueprint bez [Vulnerable]\n- z wyłączeniem jednostki Blueprint, która przeszła w stan „Jeanne Sartre, the Sartorial Tailor” w poprzedniej turze\n- jeżeli jest Przełamana, dochodzi do siebie\n\npo wejściu w stan „Jeanne Sartre, the Sartorial Tailor” używa <color=#ff6000><mark color=#ff000040><b><u>Umiejętności „At least on this stage, everything's set and fixed.”</u></b></mark></color>\n- jeżeli <color=#ff6000><mark color=#ff000040><b><u>Umiejętność Meursaulta wygra Starcie</u></b></mark></color> z „At least on this stage, everything's set and fixed.”, ta jednostka Blueprint <color=#ff6000><mark color=#ff000040><b><u>zyskuje 5 [Vulnerable] co turę</u></b></mark></color> od następnej tury\n\npokonanie jednostki Blueprint uruchamia następujące efekty:\n- <color=#ff6000><mark color=#ff000040><b><u>Jeanne traci 5% HP</u></b></mark></color>\n- wszystkie pozostałe jednostki Blueprint zyskują 1 [JeanneBlueprint]",
+      "pl": "w Starciach z tym samym celem zyskuje Moc Starcia +1 za każde 10 Starć\n\nod tury po pojawieniu się na polu 1 jednostka Blueprint przechodzi w <color=#ff6000><mark color=#ff000040><b><u>stan „Krojczyni Jeanne Sartre”</u></b></mark></color>\n- priorytet: jednostki Blueprint bez [Vulnerable]\n- z wyłączeniem jednostki Blueprint, która przeszła w stan „Krojczyni Jeanne Sartre” w poprzedniej turze\n- jeżeli jest Przełamana, dochodzi do siebie\n\npo wejściu w stan „Krojczyni Jeanne Sartre” używa <color=#ff6000><mark color=#ff000040><b><u>Umiejętności „Na tej scenie wszystko jest ustalone.”</u></b></mark></color>\n- jeżeli <color=#ff6000><mark color=#ff000040><b><u>Umiejętność Meursaulta wygra Starcie</u></b></mark></color> z „Na tej scenie wszystko jest ustalone.”, ta jednostka Blueprint <color=#ff6000><mark color=#ff000040><b><u>zyskuje 5 [Vulnerable] co turę</u></b></mark></color> od następnej tury\n\npokonanie jednostki Blueprint uruchamia następujące efekty:\n- <color=#ff6000><mark color=#ff000040><b><u>Jeanne traci 5% HP</u></b></mark></color>\n- wszystkie pozostałe jednostki Blueprint zyskują 1 [JeanneBlueprint]",
       "kr_sha256": "c1a9b789cff6e13016967649fedca1d37656319f53d70e6018645341ddb9b9b4",
       "en_sha256": "6966c6815b8735a93cc3b9f8913afddb3268849374270ba09dd3d72af7c334c5",
       "origin": "ai"

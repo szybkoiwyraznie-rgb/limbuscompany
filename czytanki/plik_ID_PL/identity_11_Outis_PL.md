@@ -39,7 +39,7 @@
 |      000 | Poborca siłowy 3. klasy T Corp.                    |               6 | Pycha             | Wstrząs                |
 |      000 | Dowódca Zespołu 3 Awangardy Udjat LCA              |               7 | Pycha             | Wstrząs, Zatonięcie    |
 |      000 | Dom Pająków: Piastun ze Środkowego Palca           |               7 | Żądza             | Podpalenie, Krwawienie |
-|      000 | Szef Biura Klin                                    | wydarzenie 9110 | Żądza             | Wstrząs, Oddech        |
+|      000 | Szef Biura Klina                                   | wydarzenie 9110 | Żądza             | Wstrząs, Oddech        |
 
 ## Profile
 
@@ -2628,7 +2628,7 @@ Na początku walki nakłada 1 [Wzrost Obrażeń] i 1 [Ochrona] na sojuszników w
 - **Zwycięstwo EX CLEAR:** Hahahaha! Having a good time, Kiddo? Mama's the best, huh?
 - **Porażka:** That's one cheap shot of a gimmick! Tsk. Got my hands full right now, so I'll make a note in the Book and come back to it. Don't think you've gotten away with this.
 
-### 000 Szef Biura Klin — Outis
+### 000 Szef Biura Klina — Outis
 
 > Szesnasta Tożsamość Outis
 

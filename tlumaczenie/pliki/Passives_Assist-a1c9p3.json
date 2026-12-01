@@ -1,7 +1,7 @@
 {
   "entries": {
     "dataList[id=40000701].desc": {
-      "pl": "Koniec tury: jeżeli wszyscy sojusznicy poza tą jednostką zostali unieruchomieni przez efekty zewnętrzne, w następnej turze wyposaża Umiejętność „A.B.S Max Attunement 【Degraded Corrosion】”",
+      "pl": "Koniec tury: jeżeli wszyscy sojusznicy poza tą jednostką zostali unieruchomieni przez efekty zewnętrzne, w następnej turze wyposaża Umiejętność „Maks. Dostrojenie Gwiazdy Płomiennego Kwiatu 【Zdegradowana Korozja】”",
       "kr_sha256": "116fb06b6614aab67d15c8d983245e679ce3e6349b3ac2db1bd273a90bb88284",
       "en_sha256": "6151818bf1c3ff0a488eefd99bef5a9fc9a4695c7f83da43f134d3b5228bc630",
       "origin": "ai"
@@ -511,7 +511,7 @@
       "origin": "ai"
     },
     "dataList[id=40001309].desc": {
-      "pl": "Nie otrzymuje obrażeń SP od efektów zewnętrznych i nie może zostać unieruchomiona\n\nJeżeli przed końcem tury sojusznik zostanie unieruchomiony przez efekty zewnętrzne, używa „Abate the Smoke[TabExplain]”",
+      "pl": "Nie otrzymuje obrażeń SP od efektów zewnętrznych i nie może zostać unieruchomiona\n\nJeżeli przed końcem tury sojusznik zostanie unieruchomiony przez efekty zewnętrzne, używa „Rozwianie Dymu[TabExplain]”",
       "kr_sha256": "a9a84a0e54aba15198cb398a56b18e3735c34c667a369536ca7749039e72438e",
       "en_sha256": "7115b8619f29bab90d78323c76899184053e834224421ee5d112d90b0ccef381",
       "origin": "ai"

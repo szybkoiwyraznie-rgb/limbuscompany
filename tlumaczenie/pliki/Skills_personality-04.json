@@ -4303,7 +4303,7 @@
       "origin": "ai"
     },
     "dataList[id=1041604].levelList[level=3].desc": {
-      "pl": "[DuelCounter]\n[StartBattle]\n- Przy 60+ [NoirSuitAlly]\nefekt ten zmienia się w [RealisationAlly] w następnej turze\n- Poniżej 60 [RealisationAlly]\nefekt ten zmienia się w [NoirSuitAlly] w następnej turze\n<style=\"highlight\">[BeforeUse] Przy 60+ [RealisationAlly] uruchamia się jako „Jedno Kopnięcie - Couture Multiple” (1 raz na turę)\n- Jeżeli ten efekt się uruchomił, zużywa całe [RealisationAlly] na koniec ataku</style>\n[WhenUse] Zwiększa własny Licznik [ChargeNoirAlly] o 2 (2 razy na turę)",
+      "pl": "[DuelCounter]\n[StartBattle]\n- Przy 60+ [NoirSuitAlly]\nefekt ten zmienia się w [RealisationAlly] w następnej turze\n- Poniżej 60 [RealisationAlly]\nefekt ten zmienia się w [NoirSuitAlly] w następnej turze\n<style=\"highlight\">[BeforeUse] Przy 60+ [RealisationAlly] uruchamia się jako „Single Kick - Couture Multiple” (1 raz na turę)\n- Jeżeli ten efekt się uruchomił, zużywa całe [RealisationAlly] na koniec ataku</style>\n[WhenUse] Zwiększa własny Licznik [ChargeNoirAlly] o 2 (2 razy na turę)",
       "kr_sha256": "b0e8ca7f28852d194cfb511f3b542453941f7748e8c43808189420b9df04a051",
       "en_sha256": "6ad8ac6376d465c4d57a058b35a47971498c7474cafed36110f6d9deb0bbd9d3",
       "origin": "ai"
@@ -4327,7 +4327,7 @@
       "origin": "ai"
     },
     "dataList[id=1041604].levelList[level=4].desc": {
-      "pl": "[DuelCounter]\n[StartBattle]\n- Przy 60+ [NoirSuitAlly]\nefekt ten zmienia się w [RealisationAlly] w następnej turze\n- Poniżej 60 [RealisationAlly]\nefekt ten zmienia się w [NoirSuitAlly] w następnej turze\n[BeforeUse] Przy 60+ [RealisationAlly] uruchamia się jako „Jedno Kopnięcie - Couture Multiple” (1 raz na turę)\n- Jeżeli ten efekt się uruchomił, zużywa całe [RealisationAlly] na koniec ataku\n<style=\"highlight\">[WhenUse] Przy 3+/5+ Mocy [ChargeNoirAlly] Moc Monet +1/+2</style>\n[WhenUse] Zwiększa własny Licznik [ChargeNoirAlly] o 2 (2 razy na turę)",
+      "pl": "[DuelCounter]\n[StartBattle]\n- Przy 60+ [NoirSuitAlly]\nefekt ten zmienia się w [RealisationAlly] w następnej turze\n- Poniżej 60 [RealisationAlly]\nefekt ten zmienia się w [NoirSuitAlly] w następnej turze\n[BeforeUse] Przy 60+ [RealisationAlly] uruchamia się jako „Single Kick - Couture Multiple” (1 raz na turę)\n- Jeżeli ten efekt się uruchomił, zużywa całe [RealisationAlly] na koniec ataku\n<style=\"highlight\">[WhenUse] Przy 3+/5+ Mocy [ChargeNoirAlly] Moc Monet +1/+2</style>\n[WhenUse] Zwiększa własny Licznik [ChargeNoirAlly] o 2 (2 razy na turę)",
       "kr_sha256": "b01f0dec71830b649d82a6158ea9efff11ccc21249edd9e52683432b2166c8cb",
       "en_sha256": "f5a3c5025de25d0f7dc44bed04274212d8d0f62a3b66fae30a985031cccb48d1",
       "origin": "ai"
@@ -4381,7 +4381,7 @@
       "origin": "ai"
     },
     "dataList[id=1041605].levelList[level=3].name": {
-      "pl": "Jedno Kopnięcie - Couture Multiple",
+      "pl": "Single Kick - Couture Multiple",
       "kr_sha256": "0f636ad6e6bd81b7ed376f0cd6debff8b19da2e321d0affb915db7638bab2d52",
       "en_sha256": "a0025cc30d8ff46632140445efffd8f7af1c292a5c1fef73b0d3416a8547e2b3",
       "origin": "ai"
@@ -4435,7 +4435,7 @@
       "origin": "ai"
     },
     "dataList[id=1041605].levelList[level=4].name": {
-      "pl": "Jedno Kopnięcie - Couture Multiple",
+      "pl": "Single Kick - Couture Multiple",
       "kr_sha256": "0f636ad6e6bd81b7ed376f0cd6debff8b19da2e321d0affb915db7638bab2d52",
       "en_sha256": "a0025cc30d8ff46632140445efffd8f7af1c292a5c1fef73b0d3416a8547e2b3",
       "origin": "ai"

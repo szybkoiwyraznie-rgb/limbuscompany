@@ -229,7 +229,7 @@
       "origin": "ai"
     },
     "dataList[id=130904].desc": {
-      "pl": "gdy HP Korpusu spadnie do 60% lub mniej, tur się kończy, a jednostka przybiera nowy wzorzec\n- wyłącza Pasyw „Dimensional Escape”\n- wyłącza Pasyw „Trapped Dimensional Escape”\n- jeżeli żadna z Rąk nie została zniszczona, co kilka tur używa potężnej Umiejętności",
+      "pl": "gdy HP Korpusu spadnie do 60% lub mniej, tur się kończy, a jednostka przybiera nowy wzorzec\n- wyłącza Pasyw „Wymiarowa Ucieczka”\n- wyłącza Pasyw „Uwięziona Wymiarowa Ucieczka”\n- jeżeli żadna z Rąk nie została zniszczona, co kilka tur używa potężnej Umiejętności",
       "kr_sha256": "49a064b30771b84acefbca1417b6436a694e3d70bff6156a374d07fe24bde23b",
       "en_sha256": "9354a6feb5e99cf8270cfccda3970c67d00fcfdbc1653e16490bfb43a10477a8",
       "origin": "ai"
@@ -241,7 +241,7 @@
       "origin": "ai"
     },
     "dataList[id=131001].desc": {
-      "pl": "jeżeli przeszła przez Hemorrhaging Dimension[TabExplain], zadaje +10% obrażeń",
+      "pl": "jeżeli przeszła przez Krwawiący Wymiar[TabExplain], zadaje +10% obrażeń",
       "kr_sha256": "3841d42eae97e312cd8f55abe3f1aacd9748f044d498ae71f95baf1ba6fb88c7",
       "en_sha256": "f125a0f1e05fff9d189a27168e9be593d8077b3cb09581af65298f49bbd11985",
       "origin": "ai"
@@ -253,7 +253,7 @@
       "origin": "ai"
     },
     "dataList[id=131101].desc": {
-      "pl": "jeżeli przeszła przez Poisonous Dimension[TabExplain], Korpus zyskuje +20% Maks. HP",
+      "pl": "jeżeli przeszła przez Wymiar Wrzącej Trucizny[TabExplain], Korpus zyskuje +20% Maks. HP",
       "kr_sha256": "557a81f8042702e0cc4c5ae06012112a2fbb73b68f6a299d69b252815e5f7fa7",
       "en_sha256": "e0e271b895b7bd327a3f2af0af1aadb80b53adcac6830d6ff5f518e8fb9af048",
       "origin": "ai"
@@ -265,7 +265,7 @@
       "origin": "ai"
     },
     "dataList[id=131201].desc": {
-      "pl": "jeżeli przeszła przez Tremoring Dimension[TabExplain], zyskuje 1 Szybkości",
+      "pl": "jeżeli przeszła przez Nieustannie Wstrząsany Wymiar[TabExplain], zyskuje 1 Szybkości",
       "kr_sha256": "851379d04a74aa39912570bad8683bdcead8c87b88bc58852ac5d5319499bee6",
       "en_sha256": "e366a9ffcba18507d9982c9f6aceea40176967cfae078afd0286ad1fcb6b3586",
       "origin": "ai"
@@ -277,7 +277,7 @@
       "origin": "ai"
     },
     "dataList[id=131301].desc": {
-      "pl": "jeżeli przeszła przez Electrifying Dimension[TabExplain], zyskuje Moc Monety +1",
+      "pl": "jeżeli przeszła przez Wymiar Emitujący Prąd[TabExplain], zyskuje Moc Monety +1",
       "kr_sha256": "e551866cce1350f7176dd6bc7a73aae752f4da7699b03dd00f22543efb5c234f",
       "en_sha256": "b89325d6a37429f5d58919154c58ca148572eae3ad7d3fa6207eb1d4daf696ef",
       "origin": "ai"
@@ -349,7 +349,7 @@
       "origin": "ai"
     },
     "dataList[id=131901].desc": {
-      "pl": "na Początku tury, jeżeli ta jednostka nie jest w Przełamaniu, zyskuje 2 [Protection], 10 [DefenseUp] i HP Tarczy równe 10% aktualnego HP jednostki\n\nza każde użycie Umiejętności „Repressed Flesh” w tej walce ten efekt daje o 1 mniej [Protection], o 5 mniej [DefenseUp] i zmniejsza wspomniany procent o 5%",
+      "pl": "na Początku tury, jeżeli ta jednostka nie jest w Przełamaniu, zyskuje 2 [Protection], 10 [DefenseUp] i HP Tarczy równe 10% aktualnego HP jednostki\n\nza każde użycie Umiejętności „Tłumione Ciało” w tej walce ten efekt daje o 1 mniej [Protection], o 5 mniej [DefenseUp] i zmniejsza wspomniany procent o 5%",
       "kr_sha256": "92dba3fb42c67e0a5ba1f5f3b975c98a81f4423a36ed3b7bf85a7fd0f86b01e7",
       "en_sha256": "a5f746fcf6e4a1fd928747316eb1b0f056c8c219b2a29931f1363882e516412f",
       "origin": "ai"

@@ -5573,8 +5573,8 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Cena Rozkwitu** — jeżeli 'Magnificent Spring Breeze' przegra w Starciu, traci 10 Poczytalności
-- **W Pełnym Rozkwicie** — na początku 5. tury przywołuje 4 Soon-to-bloom Flower ze 3 Growing
+- **Cena Rozkwitu** — jeżeli 'Wspaniała Wiosenna Bryza' przegra w Starciu, traci 10 Poczytalności
+- **W Pełnym Rozkwicie** — na początku 5. tury przywołuje 4 jednostki „Kwiat, Który Wkrótce Zakwitnie” ze 3 Growing
 - **Rozkwitający Umysł** — gdy HP spadnie do 50%, przechodzi do następnej fazy. HP nie spada poniżej 50%, dopóki faza się nie zmieni.
 - **Pojedynek** — gdy HP spadnie poniżej 50%, używa specjalnej Umiejętności wskazującej 1 jednostkę, a przez następne 2 tury staje się odporna na Przełamanie i Panikę.
 jeżeli Yi Sang ma 'Dueling', Dongbaek zyskuje 1 Wzrost Mocy Ataku.
@@ -6300,7 +6300,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 *Opis:* Zwykły Wróg
 
-##### Umiejętność: No Entry (×5)
+##### Umiejętność: Wstęp Wzbroniony (×5)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
@@ -7229,18 +7229,18 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 *Zapowiedź:* Powietrze wypełnia odurzający zapach; prawie można się nim upić.
 
-Fairy Gentleman przemówił z wesołym śmiechem.  
+Wróżkowy Dżentelmen przemówił z wesołym śmiechem.  
 "Huhu... Nie myślałem, że wypije się tyle."  
 Słychać też krótkie czknięcie.  
 "Przyznaję, lekko mnie to zaskoczyło... Lekko."  
-Fairy Gentleman przystawia trzymany w dłoni kieliszek do ust.  
+Wróżkowy Dżentelmen przystawia trzymany w dłoni kieliszek do ust.  
 "Ej! Ona próbuje się trzeźwić?"  
 "Musimy trzymać tego łobuzniaka w otumanieniu!"  
-…Chyba trzeba powstrzymać Fairy Gentlemana przed piciem z kieliszka.
+…Chyba trzeba powstrzymać Wróżkowego Dżentelmena przed piciem z kieliszka.
 
 *Wybór:* Kto zabierze kieliszek dżentelmenowi?
 
-*Sukces:* Grzesznik stanął przed górującym brzuchem Fairy Gentlemana.  
+*Sukces:* Grzesznik stanął przed górującym brzuchem Wróżkowego Dżentelmena.  
 "Ah, tego ci nawet tobie, uprzywilejowany gościu, nie mogę się podzielić."  
 Zamiast żądać, Grzesznik po prostu wpatruje się w Wróżkę.  
 "...Ahem."  
@@ -7253,13 +7253,13 @@ Grzesznik skinął głową.
 "Fu, haha. Dobrze. Poddaję się. Weź."  
 Grzesznik dopiero teraz uśmiechnął się lekko, odbierając kieliszek.
 
-*Porażka:* Grzesznik stanął przed górującym brzuchem Fairy Gentlemana.  
+*Porażka:* Grzesznik stanął przed górującym brzuchem Wróżkowego Dżentelmena.  
 "Ah, tego ci nawet tobie, uprzywilejowany gościu, nie mogę się podzielić."  
 Zamiast żądać, Grzesznik po prostu wpatruje się w Wróżkę.  
 "...Ahem."  
 Całkowita bezruch, ani mięśniem nie poruszy.  
 "...Takie stanie nic nie zmieni w mojej odpowiedzi, wiecie?"  
-Po głośnym śmiechu Fairy Gentleman wlał zawartość kieliszka prosto do brzucha.  
+Po głośnym śmiechu Wróżkowy Dżentelmen wlał zawartość kieliszka prosto do brzucha.  
 "Choćbym cię jak brata lubił, nie mogę oddać ci wszystkiego, co moje, prawda? Haha."  
 Pobity, Grzesznik wrócił.
 
@@ -7333,7 +7333,7 @@ Pobity, Grzesznik wrócił.
 
 **Pasywki:**
 
-- **Od Gorzały Czkawka!** — jeżeli 'I'll Have This!' trafi wroga z 5+ Pijackim Nastrojem, przechodzi w stan Przełamania.
+- **Od Gorzały Czkawka!** — jeżeli 'To Ja To Zjem!' trafi wroga z 5+ Pijackim Nastrojem, przechodzi w stan Przełamania.
 - **Pobudzający Zapach, Prawda?** — tajemniczy zapach wydobywający się z wnętrza podnosi na duchu.
 na początku fali nakłada 5 Uniesienia losowemu Grzesznikowi.
 
@@ -7714,7 +7714,7 @@ ale to musiała być kumulacja przygnębienia i tlącej wilgoci, którą czuł t
 **Pasywki:**
 
 - **Ostatnia Walka** — przy 15% HP Szybkość jednostki zostaje ustalona na 1 i zyskuje 1 Spadek Mocy Ataku.
-nowo przywołane Stare Parasole mają o 30% więcej HP. co turę używa 'Cries Seeking Something'.
+nowo przywołane Stare Parasole mają o 30% więcej HP. co turę używa 'Płacz Szukający Czegoś'.
 
 #### Stary Parasol
 
@@ -7752,7 +7752,7 @@ nowo przywołane Stare Parasole mają o 30% więcej HP. co turę używa 'Cries S
 **Pasywki:**
 
 - **Stary i Porzucony** — gdy ta jednostka zostaje pokonana, pokonujący ją Grzesznik zyskuje 2 Pośpiechu w następnej turze.
-wszystkie Części Drifting Fox otrzymują 2 Spętania i 1 Odłamki Parasola.
+wszystkie Części Błędnego Lisa otrzymują 2 Spętania i 1 Odłamki Parasola.
 
 #### Ożywiony Pracownik 3. Klasy K Corp.
 
@@ -7774,7 +7774,7 @@ wszystkie Części Drifting Fox otrzymują 2 Spętania i 1 Odłamki Parasola.
 
 *Opis:* Zwykły Wróg
 
-##### Umiejętność: No Entry (×5)
+##### Umiejętność: Wstęp Wzbroniony (×5)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
@@ -8044,7 +8044,7 @@ podwaja posiadaną liczbę Samoładowania.
 **Pasywki:**
 
 - **Złoty Czas** — na koniec tury, jeżeli HP wynosi między 12% a 24%, natychmiast przywraca do 65% Maks. HP i dochodzi do siebie z Przełamania. (tylko 1 raz)
-- **Reakcja Cofnięcia Czasu** — po uaktywnieniu Golden Time, zyskuje 3 Wrażliwości na koniec tury.
+- **Reakcja Cofnięcia Czasu** — po uaktywnieniu Złotego Czasu, zyskuje 3 Wrażliwości na koniec tury.
 
 #### Dongrang, Który Zaprzecza Wszystku
 
@@ -8130,11 +8130,11 @@ podwaja posiadaną liczbę Samoładowania.
 **Pasywki:**
 
 - **Jaśniejąca Próżność** — gdy ta jednostka jest obecna, Dongrang zyskuje 1 Ochronę i 1 Wzrost Mocy Ataku na początku każdej tury
-- **Szczere Osiągnięcie** — gdy ta jednostka ma Earnest Accomplishment, stosowane są następujące efekty:
+- **Szczere Osiągnięcie** — gdy ta jednostka ma Szczere Osiągnięcie, stosowane są następujące efekty:
 - może zostać pokonana wyłącznie atakami Dongranga.
-- jeżeli Grzesznik sprowadzi HP tej jednostki do 1, Grzesznik przywraca HP, a ta jednostka zyskuje Empty Honor.
+- jeżeli Grzesznik sprowadzi HP tej jednostki do 1, Grzesznik przywraca HP, a ta jednostka zyskuje Pustą Chwałę.
 - jeżeli Dongrang pokona tę jednostkę, Dongrang przywraca HP, a w następnej turze zostaje wzmocniony
-- **Pusta Chwała** — gdy ta jednostka ma Empty Honor, stosowane są następujące efekty:
+- **Pusta Chwała** — gdy ta jednostka ma Pustą Chwałę, stosowane są następujące efekty:
 - może zostać pokonana wyłącznie atakami Dongranga.
 - jeżeli Dongrang pokona tę jednostkę, Dongrang traci HP, zyskuje 1 Emptiness i w następnej turze zostaje osłabiony
 
@@ -8374,12 +8374,12 @@ Dongrang sam wbił głębiej broń tkwiącą w nim.
 
 **Pasywki:**
 
-- **Ku Ideałowi** — gdy HP spadnie do 85% i 50% Maks. HP, przywołuje 2 Tree of Desires i zmienia wzór zachowania.
-- **Ku Ideałowi** — gdy HP spadnie do 85% Maks. HP, przywołuje 2 Tree of Desires i zmienia wzór zachowania.
-- **Ku Ideałowi** — gdy HP spadnie do 50% Maks. HP, przywołuje 2 Tree of Desires i zmienia wzór zachowania.
-- **Cena Zaniedbania** — jeżeli 'Time of Harvest' przegra w Starciu, traci 5 Poczytalności
+- **Ku Ideałowi** — gdy HP spadnie do 85% i 50% Maks. HP, przywołuje 2 Drzewa Pożądań i zmienia wzór zachowania.
+- **Ku Ideałowi** — gdy HP spadnie do 85% Maks. HP, przywołuje 2 Drzewa Pożądań i zmienia wzór zachowania.
+- **Ku Ideałowi** — gdy HP spadnie do 50% Maks. HP, przywołuje 2 Drzewa Pożądań i zmienia wzór zachowania.
+- **Cena Zaniedbania** — jeżeli 'Czas Żniw' przegra w Starciu, traci 5 Poczytalności
 - **Gorzki Uśmiech** — w Panice zyskuje 2 Ochrony, a na początku następnej tury SP wraca do 0.
-- **Wyczerpujący Wysiłek** — po 3-krotnym użyciu Umiejętności 'Please Be My Nutrient', w następnej turze przechodzi w stan Przełamania
+- **Wyczerpujący Wysiłek** — po 3-krotnym użyciu Umiejętności 'Bądź Moim Pokarmem', w następnej turze przechodzi w stan Przełamania
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
 
 #### Drzewo Pożądań

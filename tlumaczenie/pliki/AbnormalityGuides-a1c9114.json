@@ -1,7 +1,7 @@
 {
   "entries": {
     "dataList[id=1080].name": {
-      "pl": "Klasa 3 Peccatulum Pigritiae",
+      "pl": "Klasa 3 Peccatulum Lenistwa",
       "kr_sha256": "31b0e4ce2cbb9afc9b5e141605a74561655735decbb6ddaf2ba1b7dd3fae9c5a",
       "en_sha256": "3d2097ace22089837637b4f52742de2006d7abcbba1fd239e8e76c31a5b35c24",
       "origin": "ai"
@@ -13,7 +13,7 @@
       "origin": "ai"
     },
     "dataList[id=1081].name": {
-      "pl": "Klasa 3 Peccatulum Morositatis",
+      "pl": "Klasa 3 Peccatulum Przygnębienia",
       "kr_sha256": "d6c4d54d5c78a248720ce5e530b85dc37ef3e8f03145ba7af1bd9da05cbe6305",
       "en_sha256": "580de53520c70a3284efe73b328a70b7f45a764c2999d77ac93ae0a8e4a446e2",
       "origin": "ai"

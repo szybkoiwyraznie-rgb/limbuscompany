@@ -193,7 +193,7 @@
       "origin": "ai"
     },
     "dataList[id=810101].levelList[level=1].desc": {
-      "pl": "[StartBattle] zużywa 1 Green Slime",
+      "pl": "[StartBattle] zużywa 1 Zielonego Śluzu",
       "kr_sha256": "e4b19c48768088bbdf44d23b43071edbbbccc806177a1cc0a02657593fab1afa",
       "en_sha256": "02eaa9981ff4c60bf98b9bd4e4499614c9eb09ccae46655357cee03f9e475a7d",
       "origin": "ai"
@@ -229,7 +229,7 @@
       "origin": "ai"
     },
     "dataList[id=810102].levelList[level=1].desc": {
-      "pl": "[StartBattle] zużywa 1 Green Slime",
+      "pl": "[StartBattle] zużywa 1 Zielonego Śluzu",
       "kr_sha256": "e4b19c48768088bbdf44d23b43071edbbbccc806177a1cc0a02657593fab1afa",
       "en_sha256": "02eaa9981ff4c60bf98b9bd4e4499614c9eb09ccae46655357cee03f9e475a7d",
       "origin": "ai"
@@ -265,7 +265,7 @@
       "origin": "ai"
     },
     "dataList[id=810103].levelList[level=1].desc": {
-      "pl": "[StartBattle] zużywa 1 Green Slime",
+      "pl": "[StartBattle] zużywa 1 Zielonego Śluzu",
       "kr_sha256": "e4b19c48768088bbdf44d23b43071edbbbccc806177a1cc0a02657593fab1afa",
       "en_sha256": "02eaa9981ff4c60bf98b9bd4e4499614c9eb09ccae46655357cee03f9e475a7d",
       "origin": "ai"
@@ -301,7 +301,7 @@
       "origin": "ai"
     },
     "dataList[id=810104].levelList[level=1].desc": {
-      "pl": "[StartBattle] zużywa 2 Green Slime\n[WhenUse] nakłada 3 Larw",
+      "pl": "[StartBattle] zużywa 2 Zielonego Śluzu\n[WhenUse] nakłada 3 Larw",
       "kr_sha256": "eee14fc75c4e8576eb9a46ec3f8fbe7f9071e38193f6868cded2b92b0d082a8c",
       "en_sha256": "fdcfa339fc9264ed10a276659042a5099bd98a0dc7b4a07bd25de242fd6ab537",
       "origin": "ai"
@@ -355,7 +355,7 @@
       "origin": "ai"
     },
     "dataList[id=810106].levelList[level=1].desc": {
-      "pl": "[CantDuel][CantChangeTarget]\npriorytet: Green Slime\npokonuje Green Slime przy ataku",
+      "pl": "[CantDuel][CantChangeTarget]\npriorytet: Zielony Śluz\npokonuje Zielony Śluz przy ataku",
       "kr_sha256": "d30b202952b7b3236c4bd11416bb37e7b041bed5c2f3692a1c05c5dbd8065966",
       "en_sha256": "b220eb611d6e1eae73cde4bb35819de2921566a2fcf1b6158e1c88ab2e110b94",
       "origin": "ai"
@@ -481,7 +481,7 @@
       "origin": "ai"
     },
     "dataList[id=810204].levelList[level=1].desc": {
-      "pl": "[DefeatDuel] część Fluorescence tej jednostki traci 34% Maks. HP tej części.\n[DefeatDuel] zyskuje 1 Blind Obsession",
+      "pl": "[DefeatDuel] część Fluorescence tej jednostki traci 34% Maks. HP tej części.\n[DefeatDuel] zyskuje 1 Ślepej Obsesji",
       "kr_sha256": "661b2b6c2f47f77dd17850c2772c281b9db2ebae139892a5be2bc00b1b38cce6",
       "en_sha256": "a714bc3c42e191d03bb7f7164b3dc932a11f621ba84e0812a5bcf091226e3001",
       "origin": "ai"
@@ -529,7 +529,7 @@
       "origin": "ai"
     },
     "dataList[id=810206].levelList[level=1].desc": {
-      "pl": "[CantDuel][CantChangeTarget] atakuje zniszczone Flotsam\n[EndSkill] część Fluorescence tej jednostki traci 34% Maks. HP tej części.\n[EndBattle] zyskuje 1 Blind Obsession.",
+      "pl": "[CantDuel][CantChangeTarget] atakuje zniszczone Flotsam\n[EndSkill] część Fluorescence tej jednostki traci 34% Maks. HP tej części.\n[EndBattle] zyskuje 1 Ślepej Obsesji.",
       "kr_sha256": "c1efbef32b6bc9be28766e9fce77e01b9b44eb5f898df0e0d1bac41940d43adb",
       "en_sha256": "d0b45b57d996ee596c8dbcc6e6800ff16f6e984d89038de3b64d1e913cbfd9f9",
       "origin": "ai"
@@ -583,7 +583,7 @@
       "origin": "ai"
     },
     "dataList[id=810208].levelList[level=1].desc": {
-      "pl": "[StartBattle] zużywa cały Blind Obsession\n[StartBattle] niszczy wszystkie Flotsam i zniszczone Flotsam",
+      "pl": "[StartBattle] zużywa całą Ślepą Obsesję\n[StartBattle] niszczy wszystkie Flotsam i zniszczone Flotsam",
       "kr_sha256": "8dbc9e988bbab57c4f152932d11211efb246387d75a8adb9d2a03f54be3a59fc",
       "en_sha256": "db132668faad3e1d0149e76c6c34c8a94839f1e60d02972226e16e1936b5007c",
       "origin": "ai"

@@ -2827,7 +2827,7 @@ Moneta 3: Zadaje +(stos [Le Noir: Płaszcz z Gabardyny])% obrażeń (maks. 100%)
 Moneta 3: [Przy Trafieniu] Wywołuje [Wybuch Wstrząsu]. Zmniejsza Licznik [Wstrząs] celu o 1  
 Moneta 3: [Przy Trafieniu] Przy 3+ Mocy [Zachowanie] wywołuje [Wybuch Wstrząsu] 2 razy. Zmniejsza Licznik [Wstrząs] celu o 2
 
-#### Umiejętność 4 (×0): Jedno Kopnięcie - Couture Multiple
+#### Umiejętność 4 (×0): Single Kick - Couture Multiple
 
 | Ulepszenie | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | -------- | ----- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -2893,7 +2893,7 @@ Moneta 2: [Przy Trafieniu] Nakłada 1 [Wstrząs] (2 razy na turę)
 efekt ten zmienia się w [Armure Éveillée] w następnej turze  
 - Poniżej 60 [Armure Éveillée]  
 efekt ten zmienia się w [Le Noir: Płaszcz z Gabardyny] w następnej turze  
-[Przed Użyciem] Przy 60+ [Armure Éveillée] uruchamia się jako „Jedno Kopnięcie - Couture Multiple” (1 raz na turę)  
+[Przed Użyciem] Przy 60+ [Armure Éveillée] uruchamia się jako „Single Kick - Couture Multiple” (1 raz na turę)  
 - Jeżeli ten efekt się uruchomił, zużywa całe [Armure Éveillée] na koniec ataku  
 [Przy Użyciu] Zwiększa własny Licznik [Zachowanie] o 2 (2 razy na turę)  
 Moneta 2: [Moneta Niezniszczalna]  
@@ -2905,7 +2905,7 @@ Moneta 2: [Przy Trafieniu] Nakłada 1 [Wstrząs] (2 razy na turę)
 efekt ten zmienia się w [Armure Éveillée] w następnej turze  
 - Poniżej 60 [Armure Éveillée]  
 efekt ten zmienia się w [Le Noir: Płaszcz z Gabardyny] w następnej turze  
-[Przed Użyciem] Przy 60+ [Armure Éveillée] uruchamia się jako „Jedno Kopnięcie - Couture Multiple” (1 raz na turę)  
+[Przed Użyciem] Przy 60+ [Armure Éveillée] uruchamia się jako „Single Kick - Couture Multiple” (1 raz na turę)  
 - Jeżeli ten efekt się uruchomił, zużywa całe [Armure Éveillée] na koniec ataku  
 [Przy Użyciu] Przy 3+/5+ Mocy [Zachowanie] Moc Monet +1/+2  
 [Przy Użyciu] Zwiększa własny Licznik [Zachowanie] o 2 (2 razy na turę)  
@@ -2935,7 +2935,7 @@ Przy użyciu podstawowej Umiejętności ataku,
 - Jeżeli cel ma 6+ Mocy [Wstrząs], Moc Monet +1  
 - Przy 3+ Mocy [Zachowanie] Moc Monet +1  
 - Zadaje +(własna Moc [Zachowanie] x 2)% obrażeń (maks. 10%)  
-· Jeżeli tą Umiejętnością jest „Potrójny Podbijany Ścieg” albo „Jedno Kopnięcie - Couture Multiple”, zamiast tego zadaje +(własna Moc [Zachowanie] x 4)% obrażeń (maks. 20%)
+· Jeżeli tą Umiejętnością jest „Potrójny Podbijany Ścieg” albo „Single Kick - Couture Multiple”, zamiast tego zadaje +(własna Moc [Zachowanie] x 4)% obrażeń (maks. 20%)
 
 #### Pasywka bojowa: Le Noir: Tkanina Gabardyna
 
@@ -2960,7 +2960,7 @@ Przy użyciu podstawowej Umiejętności ataku,
 - Jeżeli cel ma 6+ Mocy [Wstrząs], Moc Monet +1  
 - Przy 3+ Mocy [Zachowanie] Moc Monet +1  
 - Zadaje +(własna Moc [Zachowanie] x 2)% obrażeń (maks. 10%)  
-· Jeżeli tą Umiejętnością jest „Potrójny Podbijany Ścieg” albo „Jedno Kopnięcie - Couture Multiple”, zamiast tego zadaje +(własna Moc [Zachowanie] x 4)% obrażeń (maks. 20%)
+· Jeżeli tą Umiejętnością jest „Potrójny Podbijany Ścieg” albo „Single Kick - Couture Multiple”, zamiast tego zadaje +(własna Moc [Zachowanie] x 4)% obrażeń (maks. 20%)
 
 #### Pasywka bojowa: Deprawiacja
 
@@ -2980,7 +2980,7 @@ Przy wejściu na pole zyskuje 25 [Le Noir: Płaszcz z Gabardyny]
 Na początku tury  
 - zyskuje Tarczę równą (([Le Noir: Płaszcz z Gabardyny]  
 + [Armure Éveillée]) / 5)% Maks. HP  
-- jeżeli ma [Armure Éveillée], „Potrójny Podbijany Ścieg” stosuje się jako „Jedno Kopnięcie - Couture Multiple”
+- jeżeli ma [Armure Éveillée], „Potrójny Podbijany Ścieg” stosuje się jako „Single Kick - Couture Multiple”
 
 #### Pasywka bojowa: Zachowanie
 
@@ -2996,7 +2996,7 @@ Przy użyciu podstawowej Umiejętności ataku,
 - Jeżeli cel ma 6+ Mocy [Wstrząs], Moc Monet +1  
 - Przy 3+ Mocy [Zachowanie] Moc Monet +1  
 - Zadaje +(własna Moc [Zachowanie] x 2)% obrażeń (maks. 10%)  
-· Jeżeli tą Umiejętnością jest „Potrójny Podbijany Ścieg” albo „Jedno Kopnięcie - Couture Multiple”, zamiast tego zadaje +(własna Moc [Zachowanie] x 4)% obrażeń (maks. 20%)
+· Jeżeli tą Umiejętnością jest „Potrójny Podbijany Ścieg” albo „Single Kick - Couture Multiple”, zamiast tego zadaje +(własna Moc [Zachowanie] x 4)% obrażeń (maks. 20%)
 
 #### Pasywka bojowa: Deprawiacja
 

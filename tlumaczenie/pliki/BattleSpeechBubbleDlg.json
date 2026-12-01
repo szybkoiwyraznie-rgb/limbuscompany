@@ -403,7 +403,7 @@
       "origin": "ai"
     },
     "dataList[id=8SV-052].dlg": {
-      "pl": "You dare!",
+      "pl": "Jak śmiesz!",
       "kr_sha256": "b4de2636b5ac86578fd669681268845a663803fa1cddde29b0b950e88f3d1fba",
       "en_sha256": "77c3a11dc30bab04b2b0c5a3f5c1a3bbd4e46e8db173af922597e368f85bdf05",
       "origin": "ai"
@@ -973,13 +973,13 @@
       "origin": "ai"
     },
     "dataList[id=battle_s2_10312_1_2-02].dlg": {
-      "pl": "With Love!",
+      "pl": "Z Miłością!",
       "kr_sha256": "82744ceff18186d629f3cc6dbb951dbf1c89120a29fdbe035280dd21b7c43c88",
       "en_sha256": "6d7994ac32f278bf46d71ad8ad3ad8979101ac29ab18c1d6dd1c2d95eab16cae",
       "origin": "ai"
     },
     "dataList[id=battle_s2_10312_1_3].dlg": {
-      "pl": "In the Name of Justice!",
+      "pl": "W Imię Sprawiedliwości!",
       "kr_sha256": "2a94f19f9db25aa8fd3a962b908516a32892c1176a7c4d33371d93c447281488",
       "en_sha256": "a546f16f6d568029ce55634ebc617fadd943d8f200e54bea4aef331af6da9025",
       "origin": "ai"
@@ -1885,7 +1885,7 @@
       "origin": "ai"
     },
     "dataList[id=battle_s3_10416_1_4].dlg": {
-      "pl": "Write Their Sins!",
+      "pl": "Wyryj Ich Grzechy!",
       "kr_sha256": "11d30b87ad1f19c0e6a2a480e6030cf40c8892c18a7b6aa2658087d4fc35f002",
       "en_sha256": "98a4af1377c930f473c41f7b6c9911dca68685e4835372e8b55a9d7eb4c9499c",
       "origin": "ai"
@@ -1903,25 +1903,25 @@
       "origin": "ai"
     },
     "dataList[id=battle_s3_10508_1_1-01].dlg": {
-      "pl": "Yield My Flesh!",
+      "pl": "Oddam Ciało!",
       "kr_sha256": "52658fca5ba6feaf9c5ec4f732940611d2449b124985870e4ef156c36b815ad9",
       "en_sha256": "df34f064348bf6c67e0bf3fa19b01805807222059dbcf07799646e2897c8853d",
       "origin": "ai"
     },
     "dataList[id=battle_s3_10508_1_1-02].dlg": {
-      "pl": "Yield My Flesh.",
+      "pl": "Oddam Ciało.",
       "kr_sha256": "2f35f9d3f3f0199bd1ac3aa474cf228f6fcbcb17435d3ad9301b6c2ad29f6a08",
       "en_sha256": "0fca6967455981e3dfa90e9d3ab58801538b79e968be92341f6d62a1f6c21a03",
       "origin": "ai"
     },
     "dataList[id=battle_s3_10508_1_4-03].dlg": {
-      "pl": "To Claim Their Bones!",
+      "pl": "Łamanie Kości!",
       "kr_sha256": "cd97f34ccf044f57e42b03b77c102ed5f6dc95ca7b4864e7c30b6c66dce39e9d",
       "en_sha256": "d7d73e2c62e0006e483412dbde0dc63b79fcc6ac6b4ab6486dbd867b59109b3e",
       "origin": "ai"
     },
     "dataList[id=battle_s3_10508_1_4].dlg": {
-      "pl": "To Claim Their Bones!",
+      "pl": "Łamanie Kości!",
       "kr_sha256": "cd97f34ccf044f57e42b03b77c102ed5f6dc95ca7b4864e7c30b6c66dce39e9d",
       "en_sha256": "d7d73e2c62e0006e483412dbde0dc63b79fcc6ac6b4ab6486dbd867b59109b3e",
       "origin": "ai"
@@ -2371,13 +2371,13 @@
       "origin": "ai"
     },
     "dataList[id=battle_s3_10815_1_1-01].dlg": {
-      "pl": "Demonfire Spinecleaver (鬼火腰擊).",
+      "pl": "Przechwyt Demonognia (鬼火腰擊).",
       "kr_sha256": "3aa2b90f53363edd6b3bdef22a8e2b01a6433ab5a24ffc889a6cfd2bb7f98f2e",
       "en_sha256": "9dc0e30c5c1d8a75d391d1aebe31e956c2b6ba9812f29eef2900ef14794ec29c",
       "origin": "ai"
     },
     "dataList[id=battle_s3_10815_1_1-02].dlg": {
-      "pl": "Demonfire Spinecleaver (鬼火腰擊).",
+      "pl": "Przechwyt Demonognia (鬼火腰擊).",
       "kr_sha256": "3aa2b90f53363edd6b3bdef22a8e2b01a6433ab5a24ffc889a6cfd2bb7f98f2e",
       "en_sha256": "9dc0e30c5c1d8a75d391d1aebe31e956c2b6ba9812f29eef2900ef14794ec29c",
       "origin": "ai"
@@ -2407,19 +2407,19 @@
       "origin": "ai"
     },
     "dataList[id=battle_s3_10815_1_4-01].dlg": {
-      "pl": "Lucent Rippling Flame (淸潾火)!",
+      "pl": "Błękitny Falujący Płomień (淸潾火)!",
       "kr_sha256": "48eb4af74dd67ee9d42d273b3fba2874abbe59a3732e30719266ddb01b08566f",
       "en_sha256": "9f5c8037cac85cf85be0553ad5f09c7e7c80bfec20a751995ea8fe549651e4d1",
       "origin": "ai"
     },
     "dataList[id=battle_s3_10815_1_4-03].dlg": {
-      "pl": "Lucent Rippling Flame (淸潾火)!",
+      "pl": "Błękitny Falujący Płomień (淸潾火)!",
       "kr_sha256": "48eb4af74dd67ee9d42d273b3fba2874abbe59a3732e30719266ddb01b08566f",
       "en_sha256": "9f5c8037cac85cf85be0553ad5f09c7e7c80bfec20a751995ea8fe549651e4d1",
       "origin": "ai"
     },
     "dataList[id=battle_s3_10815_1_5].dlg": {
-      "pl": "Demonfire Spinecleaver (鬼火腰擊). Stance Shift—Third Gambit.",
+      "pl": "Przechwyt Demonognia (鬼火腰擊). Stance Shift—Third Gambit.",
       "kr_sha256": "83092ba35f6c935e4da08d912d5cb8416ca3fa62b665b52788d0291e4a2afce4",
       "en_sha256": "14b0d043df8aa45544db6c72fbe724d29efd296c0f7ca3648b1f8779900bfd19",
       "origin": "ai"
@@ -4429,13 +4429,13 @@
       "origin": "ai"
     },
     "dataList[id=battle_special_10815_3_1].dlg": {
-      "pl": "Yield My Flesh!",
+      "pl": "Oddam Ciało!",
       "kr_sha256": "52658fca5ba6feaf9c5ec4f732940611d2449b124985870e4ef156c36b815ad9",
       "en_sha256": "df34f064348bf6c67e0bf3fa19b01805807222059dbcf07799646e2897c8853d",
       "origin": "ai"
     },
     "dataList[id=battle_special_10815_3_2].dlg": {
-      "pl": "To Claim Their Bones!",
+      "pl": "Łamanie Kości!",
       "kr_sha256": "cd97f34ccf044f57e42b03b77c102ed5f6dc95ca7b4864e7c30b6c66dce39e9d",
       "en_sha256": "d7d73e2c62e0006e483412dbde0dc63b79fcc6ac6b4ab6486dbd867b59109b3e",
       "origin": "ai"

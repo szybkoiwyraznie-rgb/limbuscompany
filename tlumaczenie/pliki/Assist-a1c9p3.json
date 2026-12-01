@@ -19,7 +19,7 @@
       "origin": "ai"
     },
     "dataList[id=400007].name": {
-      "pl": "LCE E.G.O::Ardor Blossom Star Alyssa",
+      "pl": "LCE E.G.O::Gwiazda Płomiennego Kwiatu Alyssa",
       "kr_sha256": "754f20093508e25e5230aa251278d6b7a3d54f0cd5fe3d6a6f345242888bd02a",
       "en_sha256": "2bc09efecded76456b0ba876321c37a81363f8b84a5263b7ed0bda9042e8a014",
       "origin": "ai"
@@ -121,7 +121,7 @@
       "origin": "ai"
     },
     "dataList[id=40001301].desc": {
-      "pl": "Część A Certain Sinclair",
+      "pl": "Część „Pewien Sinclair”",
       "kr_sha256": "2684a6c165b3f908c2109894d9011f303f2bef20752692083b9b48c015aa3736",
       "en_sha256": "92422e3a78a1ea16e8b4cd3937f4b81fa90c45d9500798241682cfcb75b0c0aa",
       "origin": "ai"
@@ -139,7 +139,7 @@
       "origin": "ai"
     },
     "dataList[id=400013].name": {
-      "pl": "A Certain Sinclair",
+      "pl": "Pewien Sinclair",
       "kr_sha256": "59293ef73584585038a8016979f8a4a02f59b7709d35d376bfd4321f34513ded",
       "en_sha256": "e90331de9f8c0e59957fca00dcf9879cc4d99f93a93e6bd29f91045b4ca25d73",
       "origin": "ai"

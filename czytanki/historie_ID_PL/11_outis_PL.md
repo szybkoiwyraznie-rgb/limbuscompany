@@ -982,7 +982,7 @@ There was no room left in me for "pity."
 **Outis:** Hah! Bring it on!
 **Outis:** I'll be damned if I let you take even a single scrap from me!
 
-## P11116 — Szef Biura Klin
+## P11116 — Szef Biura Klina
 
 [Report No. 5A71-1. Routine Activity Record and Supporting Documentation. Filed by Outis, Representative of Wedge Office.]
 Today, I took custody of the effects left behind by our partner Office.

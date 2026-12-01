@@ -1267,7 +1267,7 @@
       "origin": "ai"
     },
     "dataList[id=138303].levelList[level=1].desc": {
-      "pl": "priorytet: Corpus Theaters\n[WhenUse] jeżeli cel ma 6+ [Laceration], Moc Monety +1\n[DefeatDuel] zadaje o 80% mniej końcowych obrażeń, a obrażenia zadawane tą Umiejętnością nie mogą Przełamać celu",
+      "pl": "priorytet: Teatry Ciała\n[WhenUse] jeżeli cel ma 6+ [Laceration], Moc Monety +1\n[DefeatDuel] zadaje o 80% mniej końcowych obrażeń, a obrażenia zadawane tą Umiejętnością nie mogą Przełamać celu",
       "kr_sha256": "db04fd17cbbbbb6f2d76fddc7b43003c2297754c3de563b5f361f1a54548caad",
       "en_sha256": "362dc6b44ad8ca2c6f2802e1d8683edb33eba597e1802ba55f48eb3227322623",
       "origin": "ai"
@@ -1381,7 +1381,7 @@
       "origin": "ai"
     },
     "dataList[id=138305].levelList[level=1].desc": {
-      "pl": "priorytet: The Ring Apprentice - Albina\n[DefeatDuel] zyskuje <color=#ff6000><mark=#ff000040><b><u>8 [AttackDmgDown]</u></b></mark></color>",
+      "pl": "priorytet: Uczennica z Serdecznego Palca - Albina\n[DefeatDuel] zyskuje <color=#ff6000><mark=#ff000040><b><u>8 [AttackDmgDown]</u></b></mark></color>",
       "kr_sha256": "aaa0ec28dd67e04e9be54011ce1ec8ca95cd3d833f69e9edaca4e08dbdaf71d9",
       "en_sha256": "f73bc61c4ed7ed46b85f0beb626bdb4c1823d12b7ce6394b026156ba3f15b8e6",
       "origin": "ai"

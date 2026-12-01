@@ -25,7 +25,7 @@
       "origin": "ai"
     },
     "dataList[id=810101].desc": {
-      "pl": "Początek tury: jeżeli jej Green Slime wynosi 0, przechodzi w Przełamanie. Odporności Afinności Pearl maleją o 0.5 każda.\ngdy dochodzi do siebie z Przełamania, zyskuje 10 Green Slime.",
+      "pl": "Początek tury: jeżeli jej Zielony Śluz wynosi 0, przechodzi w Przełamanie. Odporności Afinności Pearl maleją o 0.5 każda.\ngdy dochodzi do siebie z Przełamania, zyskuje 10 Zielonego Śluzu.",
       "kr_sha256": "2f0e3d5c9326dc901e6ead9252550c009388543d0c0d30c71d7256019043c841",
       "en_sha256": "7f5736152ebf73ee1a3a85426e9962cf783350e21611c731007d8c616dd15ea1",
       "origin": "ai"
@@ -61,7 +61,7 @@
       "origin": "ai"
     },
     "dataList[id=810104].desc": {
-      "pl": "w turze użycia Devouring Fluid Szybkość tej części wynosi 1.",
+      "pl": "w turze użycia Płynu Podżerającego Szybkość tej części wynosi 1.",
       "kr_sha256": "31fe1037841cad2cbba1c5a4b86d7a3ac318b8502e305cc82ebf9f0c00a523ff",
       "en_sha256": "0248814dee30d678e9b4b24d4fd685882dc3e4325ddcd11134bfea7a25dc24c9",
       "origin": "ai"
@@ -229,7 +229,7 @@
       "origin": "ai"
     },
     "dataList[id=810504].desc": {
-      "pl": "Początek Fazy 2: przywraca HP do maksimum; Queequeg i Starbuck nie uruchamiają już pasywki Captain's Orders. Ponadto Queequeg nie przechodzi w Przełamanie, nawet gdy wartość jej Bariery Wsparcia osiągnie 0.",
+      "pl": "Początek Fazy 2: przywraca HP do maksimum; Queequeg i Starbuck nie uruchamiają już pasywki „Rozkazy Kapitana”. Ponadto Queequeg nie przechodzi w Przełamanie, nawet gdy wartość jej Bariery Wsparcia osiągnie 0.",
       "kr_sha256": "22e3d79eabded5d0723a86037ac86f3db2da531494902f2ff9a94d4c88d0c39a",
       "en_sha256": "98de4bd0cfc6bcdbe0d67bef92d0eb4902e7a1eeb5b45af92f65c1217839ae12",
       "origin": "ai"
@@ -361,7 +361,7 @@
       "origin": "ai"
     },
     "dataList[id=810802].desc": {
-      "pl": "gdy Dream-Devouring Siltcurrent użyje Blind Obsession, a ta jednostka nie zostanie zniszczona do końca tury, zadaje 20 obrażeń losowej Tożsamości.",
+      "pl": "gdy Mułowy Prąd Pożerający Sny użyje Ślepej Obsesji, a ta jednostka nie zostanie zniszczona do końca tury, zadaje 20 obrażeń losowej Tożsamości.",
       "kr_sha256": "f3161a8897af5af1a7b29694777fc889c05798f1af66b588870001b028831cbc",
       "en_sha256": "e23e962eda30873627578c1c0d7087d567d37ecae6f0fb7a3cd8123128283db6",
       "origin": "ai"
@@ -373,7 +373,7 @@
       "origin": "ai"
     },
     "dataList[id=810803].desc": {
-      "pl": "przy śmierci HP nie spada poniżej 1.\nstaje się Destroyed Flotsam.",
+      "pl": "przy śmierci HP nie spada poniżej 1.\nstaje się Zniszczonymi Szczątkami.",
       "kr_sha256": "837c7796a921fd88fb9d02af426d16bd313b018ffd3393a02bad4a221d95a441",
       "en_sha256": "bf58196c3be8cd03d09c55744501794e7f8acbc719b6f2f0a8c4008838fcb4a0",
       "origin": "ai"
@@ -385,7 +385,7 @@
       "origin": "ai"
     },
     "dataList[id=810901].desc": {
-      "pl": "gdy zostaje pokonana przez Ambling Pearl, Ambling Pearl zyskuje 3 Green Slime.",
+      "pl": "gdy zostaje pokonana przez Kroczącą Perłę, Krocząca Perła zyskuje 3 Zielonego Śluzu.",
       "kr_sha256": "c54dede9af448cf3f51f038f0fdbcc4448373a1f952f221eb391f16b914d0fd2",
       "en_sha256": "1f2fbc6c1fa28fa83cca468e9c1ccd84e604da4990c7818b1cf5f534084f53e8",
       "origin": "ai"
@@ -397,7 +397,7 @@
       "origin": "ai"
     },
     "dataList[id=810902].desc": {
-      "pl": "Koniec tury: nakłada (2 + liczba żyjących Green Slime) Zatrucia wszystkim wrogom.",
+      "pl": "Koniec tury: nakłada (2 + liczba żyjących Zielonych Śluzów) Zatrucia wszystkim wrogom.",
       "kr_sha256": "2421b33c42519c5845c73ee3799bb09daa6dd1a2b643fe7f393070cde308aad8",
       "en_sha256": "5998cf2ad00e3893123a4ada695ec67a10c448ab1eae7a3f80c2141c52034457",
       "origin": "ai"
@@ -433,7 +433,7 @@
       "origin": "ai"
     },
     "dataList[id=813701].desc": {
-      "pl": "Początek tury: jeżeli jej Green Slime wynosi 0, przechodzi w Przełamanie. Odporności Afinności Pearl maleją o 0.5 każda.\ngdy dochodzi do siebie z Przełamania, zyskuje 10 Green Slime.",
+      "pl": "Początek tury: jeżeli jej Zielony Śluz wynosi 0, przechodzi w Przełamanie. Odporności Afinności Pearl maleją o 0.5 każda.\ngdy dochodzi do siebie z Przełamania, zyskuje 10 Zielonego Śluzu.",
       "kr_sha256": "2f0e3d5c9326dc901e6ead9252550c009388543d0c0d30c71d7256019043c841",
       "en_sha256": "7f5736152ebf73ee1a3a85426e9962cf783350e21611c731007d8c616dd15ea1",
       "origin": "ai"
@@ -469,7 +469,7 @@
       "origin": "ai"
     },
     "dataList[id=813704].desc": {
-      "pl": "w turze użycia Devouring Fluid Szybkość tej części wynosi 1.",
+      "pl": "w turze użycia Płynu Podżerającego Szybkość tej części wynosi 1.",
       "kr_sha256": "31fe1037841cad2cbba1c5a4b86d7a3ac318b8502e305cc82ebf9f0c00a523ff",
       "en_sha256": "0248814dee30d678e9b4b24d4fd685882dc3e4325ddcd11134bfea7a25dc24c9",
       "origin": "ai"
@@ -481,7 +481,7 @@
       "origin": "ai"
     },
     "dataList[id=813801].desc": {
-      "pl": "gdy zostaje pokonana przez Ambling Pearl, Ambling Pearl zyskuje 3 Green Slime.",
+      "pl": "gdy zostaje pokonana przez Kroczącą Perłę, Krocząca Perła zyskuje 3 Zielonego Śluzu.",
       "kr_sha256": "c54dede9af448cf3f51f038f0fdbcc4448373a1f952f221eb391f16b914d0fd2",
       "en_sha256": "1f2fbc6c1fa28fa83cca468e9c1ccd84e604da4990c7818b1cf5f534084f53e8",
       "origin": "ai"
@@ -493,7 +493,7 @@
       "origin": "ai"
     },
     "dataList[id=813802].desc": {
-      "pl": "Koniec tury: nakłada (2 + liczba żyjących Green Slime) Zatrucia wszystkim wrogom.",
+      "pl": "Koniec tury: nakłada (2 + liczba żyjących Zielonych Śluzów) Zatrucia wszystkim wrogom.",
       "kr_sha256": "2421b33c42519c5845c73ee3799bb09daa6dd1a2b643fe7f393070cde308aad8",
       "en_sha256": "5998cf2ad00e3893123a4ada695ec67a10c448ab1eae7a3f80c2141c52034457",
       "origin": "ai"
@@ -553,7 +553,7 @@
       "origin": "ai"
     },
     "dataList[id=814002].desc": {
-      "pl": "gdy Dream-Devouring Siltcurrent użyje Blind Obsession, a ta jednostka nie zostanie zniszczona do końca tury, zadaje 20 obrażeń losowej Tożsamości.",
+      "pl": "gdy Mułowy Prąd Pożerający Sny użyje Ślepej Obsesji, a ta jednostka nie zostanie zniszczona do końca tury, zadaje 20 obrażeń losowej Tożsamości.",
       "kr_sha256": "f3161a8897af5af1a7b29694777fc889c05798f1af66b588870001b028831cbc",
       "en_sha256": "e23e962eda30873627578c1c0d7087d567d37ecae6f0fb7a3cd8123128283db6",
       "origin": "ai"
@@ -565,7 +565,7 @@
       "origin": "ai"
     },
     "dataList[id=814003].desc": {
-      "pl": "przy śmierci HP nie spada poniżej 1.\nstaje się Destroyed Flotsam.",
+      "pl": "przy śmierci HP nie spada poniżej 1.\nstaje się Zniszczonymi Szczątkami.",
       "kr_sha256": "837c7796a921fd88fb9d02af426d16bd313b018ffd3393a02bad4a221d95a441",
       "en_sha256": "bf58196c3be8cd03d09c55744501794e7f8acbc719b6f2f0a8c4008838fcb4a0",
       "origin": "ai"

@@ -469,7 +469,7 @@
       "origin": "ai"
     },
     "dataList[id=118703].levelList[level=1].desc": {
-      "pl": "priorytet: cel z najwcześniejszą kolejnością rozmieszczenia\n[WhenUse] jeżeli jest Baoyu, the Precious Jade, wszystkie Monety tej Umiejętności stają się [SuperCoin]\n[WhenUse] Moc Monety +1 za każde 5 (suma [Laceration] i [Burst]) celu (maks. 2)",
+      "pl": "priorytet: cel z najwcześniejszą kolejnością rozmieszczenia\n[WhenUse] jeżeli jest Baoyu, Drogocenny Nefryt, wszystkie Monety tej Umiejętności stają się [SuperCoin]\n[WhenUse] Moc Monety +1 za każde 5 (suma [Laceration] i [Burst]) celu (maks. 2)",
       "kr_sha256": "e02c360453a76d10f7cfbced0a02e994a1b5e303833df6a19981c1e9491f387d",
       "en_sha256": "152a5e3d124ae2566c7c604fad1a801746807aec2446f1a620074fb70645f046",
       "origin": "ai"
@@ -499,7 +499,7 @@
       "origin": "ai"
     },
     "dataList[id=118704].levelList[level=1].name": {
-      "pl": "Proszę, Bądźcie mi świadkami, O Xianren...!",
+      "pl": "Proszę, Bądźcie mi świadkami, O, Xianrenowie...!",
       "kr_sha256": "1f1be99c06621308f07fe3adb3c5f2955dd60dbe52ac04356ed79a75da7a988e",
       "en_sha256": "fd76256c26831f292f3b6b93db85336b394c9a054591f817af7a0665ed2abc10",
       "origin": "ai"
@@ -895,7 +895,7 @@
       "origin": "ai"
     },
     "dataList[id=124010].levelList[level=1].desc": {
-      "pl": "[CantDuel]\n[WhenUse] nie zadaje wrogom żadnych obrażeń; tworzy jednostki Coagulated Dream w następnej turze\n[WhenUse] za każde 5 [RegainedStrength] nakłada o 1 więcej Licznika [Laceration] (maks. 2)",
+      "pl": "[CantDuel]\n[WhenUse] nie zadaje wrogom żadnych obrażeń; tworzy jednostki „Skrzepnięty Sen” w następnej turze\n[WhenUse] za każde 5 [RegainedStrength] nakłada o 1 więcej Licznika [Laceration] (maks. 2)",
       "kr_sha256": "464eeb8723d76749e597811d3a0598532613fde10575c7ba53f4ff7865665509",
       "en_sha256": "66db9da1bd17746a00953eb4701276a1aa0e3a093f85dbe482006d727aa912a6",
       "origin": "ai"

@@ -3027,7 +3027,7 @@ Moneta 3: Ta moneta trafia wszystkie cele ataku
 Moneta 3: [Przy Trafieniu] Nakłada +2 Licznika [Wstrząs]  
 Moneta 3: [Przy Trafieniu] Wywołuje [Wybuch Wstrząsu]. Zmniejsza Licznik [Wstrząs] celu o 1
 
-#### Umiejętność 4 (×0): Karzące Polerujące Wykończenie
+#### Umiejętność 4 (×0): Punishing Burnishing Finishing
 
 | Ulepszenie | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | -------- | ----- | ---------: | ---------: | -----: | -----------: | ---: |

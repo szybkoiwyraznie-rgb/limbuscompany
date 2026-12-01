@@ -1522,7 +1522,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 przy HP Korpusu 30% lub mniej, zyskuje [HO! HO! HO!] co turę.
 - **Gaśnięcie Światełek** — traci wszystkie Liczniki [Ładowanie], gdy przechodzi w Przełamanie.
 - **Rozproszony Oddech** — traci 1 [Oddech], gdy otrzymuje trafienie od Umiejętności ataku
-- **NIE MOGĘ ZAPAKOWAĆ PREZENTÓW!!** — Moc Bazowa „Let's Get Packing” -2, jeżeli Część Gift Sack została zniszczona.
+- **NIE MOGĘ ZAPAKOWAĆ PREZENTÓW!!** — Moc Bazowa „Pakuję” -2, jeżeli Część „Worek z Prezentami” została zniszczona.
 
 ### Etap 13 · Santata
 
@@ -1816,4 +1816,4 @@ przy HP Korpusu 30% lub mniej, zyskuje [HO! HO! HO!] co turę.
 przy HP Korpusu 30% lub mniej, zyskuje [HO! HO! HO!] co turę.
 - **Gaśnięcie Światełek** — traci wszystkie Liczniki [Ładowanie], gdy przechodzi w Przełamanie.
 - **Rozproszony Oddech** — traci 1 [Oddech], gdy otrzymuje trafienie od Umiejętności ataku
-- **NIE MOGĘ ZAPAKOWAĆ PREZENTÓW!!** — Moc Bazowa „Let's Get Packing” -2, jeżeli Część Gift Sack została zniszczona.
+- **NIE MOGĘ ZAPAKOWAĆ PREZENTÓW!!** — Moc Bazowa „Pakuję” -2, jeżeli Część „Worek z Prezentami” została zniszczona.

@@ -1,13 +1,13 @@
 {
   "entries": {
     "dataList[id=battleTip_11027_1].content": {
-      "pl": "Tarcza Annette the Alterationist pęka, gdy wpada w Przełamanie. Spróbuj Tożsamości ze Wstrząsem albo wieloma atakami.",
+      "pl": "Tarcza Krawcowej Annette pęka, gdy wpada w Przełamanie. Spróbuj Tożsamości ze Wstrząsem albo wieloma atakami.",
       "kr_sha256": "02b5b911238d113a3ce2c82841db3078724d228bd880c30229034f4c129fb26d",
       "en_sha256": "c4fe3c9b8ff865eaacf3323bafbb2846ee8333d4e071d64d7966e2fdb26b74f1",
       "origin": "ai"
     },
     "dataList[id=battleTip_11027_2].content": {
-      "pl": "Gdy Annette the Alterationist używa specjalnej Umiejętności na obiekcie reperacji, obrona może być lepszym wyborem niż atak.",
+      "pl": "Gdy Krawcowa Annette używa specjalnej Umiejętności na obiekcie reperacji, obrona może być lepszym wyborem niż atak.",
       "kr_sha256": "4c65cc14287036f5aa3aa432e56e61610f3f85dc7e238d87907bc7fe1b4255d2",
       "en_sha256": "e7001c2e64bb5258fac0814db0efba7a36689fc724292cfb9c8b4786ff4a5987",
       "origin": "ai"

@@ -1225,7 +1225,7 @@
       "origin": "ai"
     },
     "dataList[id=115203].levelList[level=1].desc": {
-      "pl": "priorytet: Hong Lu\n[WhenUse] gdy obecny jest Baoyu, the Precious Jade, zmienia wszystkie Monety tej Umiejętności w [SuperCoin]y\n[WhenUse] Moc Monety +1 za każde 5 (suma [Laceration] i [Burst] celu) (maks. 2)",
+      "pl": "priorytet: Hong Lu\n[WhenUse] gdy obecny jest Baoyu, Drogocenny Nefryt, zmienia wszystkie Monety tej Umiejętności w [SuperCoin]y\n[WhenUse] Moc Monety +1 za każde 5 (suma [Laceration] i [Burst] celu) (maks. 2)",
       "kr_sha256": "f55ea218365ef64a2654e88d3b2c7da107ed62a3c963e891404de8bf2e4aed0a",
       "en_sha256": "ec3d95f7fe0abd533352ee8c51392b225518a0ea60030236b747bfb0733678e2",
       "origin": "ai"
@@ -1255,7 +1255,7 @@
       "origin": "ai"
     },
     "dataList[id=115204].levelList[level=1].name": {
-      "pl": "Proszę, Bądźcie mi świadkami, O Xianren...!",
+      "pl": "Proszę, Bądźcie mi świadkami, O, Xianrenowie...!",
       "kr_sha256": "1f1be99c06621308f07fe3adb3c5f2955dd60dbe52ac04356ed79a75da7a988e",
       "en_sha256": "fd76256c26831f292f3b6b93db85336b394c9a054591f817af7a0665ed2abc10",
       "origin": "ai"
@@ -1321,7 +1321,7 @@
       "origin": "ai"
     },
     "dataList[id=115205].levelList[level=1].name": {
-      "pl": "You do not know the fate of a Hierarch without the Xianren's care!",
+      "pl": "Czy wiesz, co czeka Głowę Rodu bez opieki Starszyzny?!",
       "kr_sha256": "5fefa61ce04dea8f880f3aad5718879dc599c1f7a0098b3eb9c40b9f8778a7fe",
       "en_sha256": "37e19dcc5d6738027de7e20da835ce18af5ec8423cc76cbfcf4599fb60fcd834",
       "origin": "ai"

@@ -525,9 +525,9 @@ Zyskaj 1 [Wrażliwość]
 
 - **Sous-chef** — **przy zabiciu celu Umiejętnością ataku zyskuje 1 [Pokrojone Składniki]**
 - przy użyciu Umiejętności zyskuje dodatkowo 1 [Pokrojone Składniki] za każde 3 efektów statusu tego celu (maks. 2)
-- **Umiem gotować takie pyszności, słyszysz?** — **jeżeli ta jednostka ma [Pokrojone Składniki], używa na samym końcu tury Umiejętności „Aah! I'm on lunch break, you hear?”**
+- **Umiem gotować takie pyszności, słyszysz?** — **jeżeli ta jednostka ma [Pokrojone Składniki], używa na samym końcu tury Umiejętności „Ach! To czas mojego lunchu, rozumiecie?”**
 (nie uruchamia się, jeżeli wszystkie inne cele zostały pokonane albo ta jednostka jest Przełamana)
-Koniec tury: jeżeli ta jednostka nie użyła Umiejętności „Aah! I'm on lunch break, you hear?”, zyskuje 1 [Głoduję, jasne?]
+Koniec tury: jeżeli ta jednostka nie użyła Umiejętności „Ach! To czas mojego lunchu, rozumiecie?”, zyskuje 1 [Głoduję, jasne?]
 - **Kulinarne Ambicje** — co 4 tury używa potężnej Umiejętności Obżarstwa
 (jeżeli efekt nie mógł się uruchomić przez Przełamanie, uruchamia się w następnej turze)
 - Koniec tury: przy 5+ [Smakołyki zjedzone, siła nabyta, jasne?] używa w następnej turze potężnej Umiejętności Obżarstwa
@@ -582,7 +582,7 @@ Koniec tury: przy 3+ [Głoduję, jasne?] używa w następnej turze potężnej Um
 
 - **Smakowity Składnik Kulinarny.** — jeżeli ta jednostka ma 5+ efektów statusu, zyskuje 3 Poziomu Ataku i 3 Poziomu Obrony
 - **Enzymatyczne Zmiękczanie** — przy trafieniu zyskuje w następnej turze 1 Spadek Poziomu Obrony i 1 Wzrost Poziomu Ataku (maks. 3 na turę)
-- **Głodny…** — Koniec tury: jeżeli Sous Chef nie użył Umiejętności „Aah! I'm on lunch break, you hear?”, zyskuje 1 [Głoduję, jasne?]
+- **Głodny…** — Koniec tury: jeżeli Sous Chef nie użył Umiejętności „Ach! To czas mojego lunchu, rozumiecie?”, zyskuje 1 [Głoduję, jasne?]
 
 ### Etap 10-9
 
@@ -727,12 +727,12 @@ Po przegranej w Starciu zyskuje 2 Licznika [Zachowanie]
 - **Patchwork** — Na początku etapu: zyskuje 30 [Warstwowy Patchwork]
 przy HP 50% lub mniej Umiejętność używana w pewnym wzorcu zostaje zastąpiona potężną Umiejętnością
 - **Kontrola Ostrożności** — Początek tury: uruchamia następujące efekty
-**- jeżeli 1+ Grzeszników ma 10 [Czujność], zyskuje dodatkowy slot ataku i zakłada na tym slocie Umiejętność „Warning Announcement”**
+**- jeżeli 1+ Grzeszników ma 10 [Czujność], zyskuje dodatkowy slot ataku i zakłada na tym slocie Umiejętność „Komunikat Ostrzegawczy”**
 - nakłada 1 [Czujność] na wszystkich Grzeszników nieposiadających [Wdzięczność za Wysłuchanie]
 - zyskuje 1 [Powtarzanie Powtórzeń] za każdą Tożsamość mającą [Przerażające Nieskończone Odtwarzanie]
 
 **przy trafieniu Umiejętnością Grzesznika,** po zakończeniu ataku tej Umiejętności **nakłada [Czujność]** na tego Grzesznika w liczbie równej liczbie trafień tą Umiejętnością
-- **Wdzięczność** — Początek tury: **- jeżeli 1+ Grzeszników ma 3 [Wdzięczność za Wysłuchanie], zyskuje dodatkowy slot ataku i zakłada na tym slocie Umiejętność „Thank you... for listening...”**
+- **Wdzięczność** — Początek tury: **- jeżeli 1+ Grzeszników ma 3 [Wdzięczność za Wysłuchanie], zyskuje dodatkowy slot ataku i zakłada na tym slocie Umiejętność „Dziękuję... za wysłuchanie...”**
 - **Eliminacja Spanikowanych** — zadaje +200% obrażeń celom w Panice
 
 ### Etap 10-11
@@ -875,15 +875,15 @@ dopóki ta jednostka ma [Paroksyzm], zyskuje następujące efekty:
 - przy trafieniu zyskuje 1 [Krwawienie]
 - przy trafieniu w którąś ze swoich Części zyskuje 1 [Worek Cierpienia]
 - Po przegranej w Starciu zyskuje 3 [Worek Cierpienia]
-- przy zabiciu celu mającego 3+ [Chrzest [Czerwień]] generuje w następnej turze „Ripped Flesh of the Crimson God”
+- przy zabiciu celu mającego 3+ [Chrzest [Czerwień]] generuje w następnej turze „Wyrwane Ciało Karmazynowego Boga”
 - koniec walki: przywraca 3 SP za każdego wroga mającego [Chrzest [Czerwień]]
 
-Koniec tury: **jeżeli suma [Worek Cierpienia] tej jednostki wynosi 30+** w momencie wygaśnięcia [Paroksyzm], w następnej turze osłabia swoje wzorce i Przełamuje jednostki „Ripped Flesh of the Crimson God” na polu
+Koniec tury: **jeżeli suma [Worek Cierpienia] tej jednostki wynosi 30+** w momencie wygaśnięcia [Paroksyzm], w następnej turze osłabia swoje wzorce i Przełamuje jednostki „Wyrwane Ciało Karmazynowego Boga” na polu
 
 ※ Stosy [Chrzest [Czerwień]] można zmniejszyć przez: **użycie Umiejętności E.G.O i Umiejętności obrony**
-※ „Ripped Flesh of the Crimson God” zyskuje [Instynkt Życia] równe [Chrzest [Czerwień]] pokonanego celu
-※ „Ripped Flesh of the Crimson God” mający [Instynkt Życia] nie zostaje pokonany
-※ na polu może powstać maks. 3 „Ripped Flesh of the Crimson God”
+※ „Wyrwane Ciało Karmazynowego Boga” zyskuje [Instynkt Życia] równe [Chrzest [Czerwień]] pokonanego celu
+※ „Wyrwane Ciało Karmazynowego Boga” mający [Instynkt Życia] nie zostaje pokonany
+※ na polu może powstać maks. 3 „Wyrwane Ciało Karmazynowego Boga”
 - **Dysproporcja** — zadaje +50% obrażeń celom wolniejszym niż ta jednostka
 - **Szał Gwałtownych, Traumatycznych Narodzin** — Koniec tury: jeżeli Część Lifecord nie jest zniszczona, a HP rdzenia tej jednostki jest niższe niż 50%, zyskuje [Paroksyzm]
 następnie nie traci Stosów [Paroksyzm], dopóki Część Lifecord nie zostanie zniszczona
@@ -1108,13 +1108,13 @@ Początek tury: zyskuje Tarczę równą (Stosy [Le Noir: Tkanina Czesankowa])% M
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Obuch |          3 |         +4 |      3 |    1 |
 
-##### Umiejętność: Jedno Kopnięcie
+##### Umiejętność: Single Kick
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Obuch |          4 |         +4 |      3 |    1 |
 
-##### Umiejętność: Jedno Kopnięcie - Couture Multiple
+##### Umiejętność: Single Kick - Couture Multiple
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
@@ -2249,9 +2249,9 @@ Zyskaj 1 [Wrażliwość]
 
 - **Sous-chef** — **przy zabiciu celu Umiejętnością ataku zyskuje 1 [Pokrojone Składniki]**
 - przy użyciu Umiejętności zyskuje dodatkowo 1 [Pokrojone Składniki] za każde 3 efektów statusu tego celu (maks. 2)
-- **Umiem gotować takie pyszności, słyszysz?** — **jeżeli ta jednostka ma [Pokrojone Składniki], używa na samym końcu tury Umiejętności „Aah! I'm on lunch break, you hear?”**
+- **Umiem gotować takie pyszności, słyszysz?** — **jeżeli ta jednostka ma [Pokrojone Składniki], używa na samym końcu tury Umiejętności „Ach! To czas mojego lunchu, rozumiecie?”**
 (nie uruchamia się, jeżeli wszystkie inne cele zostały pokonane albo ta jednostka jest Przełamana)
-Koniec tury: jeżeli ta jednostka nie użyła Umiejętności „Aah! I'm on lunch break, you hear?”, zyskuje 1 [Głoduję, jasne?]
+Koniec tury: jeżeli ta jednostka nie użyła Umiejętności „Ach! To czas mojego lunchu, rozumiecie?”, zyskuje 1 [Głoduję, jasne?]
 - **Kulinarne Ambicje** — co 4 tury używa potężnej Umiejętności Obżarstwa
 (jeżeli efekt nie mógł się uruchomić przez Przełamanie, uruchamia się w następnej turze)
 - Koniec tury: przy 5+ [Smakołyki zjedzone, siła nabyta, jasne?] używa w następnej turze potężnej Umiejętności Obżarstwa
@@ -2306,7 +2306,7 @@ Koniec tury: przy 3+ [Głoduję, jasne?] używa w następnej turze potężnej Um
 
 - **Smakowity Składnik Kulinarny.** — jeżeli ta jednostka ma 5+ efektów statusu, zyskuje 3 Poziomu Ataku i 3 Poziomu Obrony
 - **Enzymatyczne Zmiękczanie** — przy trafieniu zyskuje w następnej turze 1 Spadek Poziomu Obrony i 1 Wzrost Poziomu Ataku (maks. 3 na turę)
-- **Głodny…** — Koniec tury: jeżeli Sous Chef nie użył Umiejętności „Aah! I'm on lunch break, you hear?”, zyskuje 1 [Głoduję, jasne?]
+- **Głodny…** — Koniec tury: jeżeli Sous Chef nie użył Umiejętności „Ach! To czas mojego lunchu, rozumiecie?”, zyskuje 1 [Głoduję, jasne?]
 
 ### Etap 10-43
 
@@ -2360,13 +2360,13 @@ Koniec tury: przy 3+ [Głoduję, jasne?] używa w następnej turze potężnej Um
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Obuch |          3 |         +4 |      3 |    1 |
 
-##### Umiejętność: Jedno Kopnięcie
+##### Umiejętność: Single Kick
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Obuch |          4 |         +4 |      3 |    1 |
 
-##### Umiejętność: Jedno Kopnięcie - Couture Multiple
+##### Umiejętność: Single Kick - Couture Multiple
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
@@ -3400,17 +3400,17 @@ jeżeli ta jednostka przechodzi w Przełamanie:
 - przywraca 20 SP Grzesznikom i jednostkom wsparcia
 - Początek tury, w której doszła do siebie po Przełamaniu: resetuje [Płatki] do 1
 
-Początek tury: jeżeli żaden wróg nie ma [Wieniec Laurowy Zadośćuczynienia], **zakłada Umiejętność „Fragrant Laurel Wreath”**
-- jeżeli w tej turze założono „Bearing the hope to return to dust...”, zakłada ją w następnej turze
+Początek tury: jeżeli żaden wróg nie ma [Wieniec Laurowy Zadośćuczynienia], **zakłada Umiejętność „Pachnący Wieniec Laurowy”**
+- jeżeli w tej turze założono „Z Nadzieją Powrotu w Proch...”, zakłada ją w następnej turze
 
 **otrzymuje -50% obrażeń z Umiejętności wrogów nieposiadających [Wieniec Laurowy Zadośćuczynienia]**
 **otrzymuje +150% obrażeń od wrogów mających [Wieniec Laurowy Zadośćuczynienia]**
 - **Nadejście Wiosny** — zadaje 20 obrażeń SP przełamanym wrogom
 
-Początek tury: **jeżeli istnieje cel w Panice lub w Korozji, używa „... It shall go back to the grave with all that desires to live” na tym celu** (maks. 2 razy na turę, używa na celach od najwolniejszych, z wyłączeniem jednostek wsparcia)
+Początek tury: **jeżeli istnieje cel w Panice lub w Korozji, używa „... Zostanie złożone do grobu ze wszystkim, co chce żyć” na tym celu** (maks. 2 razy na turę, używa na celach od najwolniejszych, z wyłączeniem jednostek wsparcia)
 
-jeżeli ta Umiejętność pokonała cel, w następnej turze powstaje 1 One Who Emerged from the Earth
-- efekt nie uruchamia się, jeżeli na polu są 4 One Who Emerged from the Earth
+jeżeli ta Umiejętność pokonała cel, w następnej turze powstaje 1 Ten, Który Wyłonił się z Ziemi
+- efekt nie uruchamia się, jeżeli na polu są 4 jednostki „Ten, Który Wyłonił się z Ziemi”
 
 #### Ten, Który Wyłonił się z Ziemi
 
@@ -3683,7 +3683,7 @@ jeżeli ta Umiejętność pokonała cel, w następnej turze powstaje 1 One Who E
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Obuch |          6 |         +4 |      3 |    7 |
 
-##### Umiejętność: Karzące Polerujące Wykończenie
+##### Umiejętność: Punishing Burnishing Finishing
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
@@ -3691,8 +3691,8 @@ jeżeli ta Umiejętność pokonała cel, w następnej turze powstaje 1 One Who E
 
 **Pasywki:**
 
-- **Zbiór Surowej Skóry: W Stylu Grzechu Pierworodnego** — Początek tury: jeżeli na polu jest 2 lub mniej Tanned Prisoner, tworzy dodatkowy slot
-Koniec tury: zyskuje 1 [Wzrost Obrażeń] w następnej turze za każdego **Tanned Prisoner na polu**
+- **Zbiór Surowej Skóry: W Stylu Grzechu Pierworodnego** — Początek tury: jeżeli na polu jest 2 lub mniej Wygarbowanych Więźniów, tworzy dodatkowy slot
+Koniec tury: zyskuje 1 [Wzrost Obrażeń] w następnej turze za każdego **Wygarbowanego Więźnia na polu**
 - **Przygotowanie do Ponownego Garbowania** — tworzy dodatkowy slot, jeżeli na polu jest sojusznik — z wyłączeniem tej jednostki — mający mniej niż 80% HP
 - **Garbarnia Grzechu Pierworodnego: Pełne Obroty** — gdy HP rdzenia tej jednostki spadnie poniżej 50% Maks. HP, kończy turę, przechodzi do nowego wzorca, a wszyscy sojusznicy — łącznie z tą jednostką — zyskują [Rozpad Zasad] na resztę tej walki
 - **Zasady Garbarni** — od tury 2 na początku każdej tury nakłada losowo 1 z poniższych efektów na 3 losowych wrogów
@@ -3751,7 +3751,7 @@ przy naruszeniu reguły nakłada 1 [Naruszenie Zasad Garbarni]
 
 **Pasywki:**
 
-- **Wygarbowany Więzień** — po śmierci Poziom Obrony The Overseer trwale maleje o 1 na resztę tej walki
+- **Wygarbowany Więzień** — po śmierci Poziom Obrony Nadzorcy trwale maleje o 1 na resztę tej walki
 
 ### Etap 10-31
 
@@ -4282,13 +4282,13 @@ Na początku etapu: zyskuje [Parzące Promienie Słońca [Król Szycia]]
 
 **Pasywki:**
 
-- **Deszcz Kłującego Słońca** — poziom tej jednostki jest podniesiony pod wpływem Shower of Stinging Sunshine
+- **Deszcz Kłującego Słońca** — poziom tej jednostki jest podniesiony pod wpływem Deszczu Kłującego Słońca
 Na początku etapu: zyskuje [Parzące Promienie Słońca [Sous-chef]]
 - **Sous-chef** — **przy zabiciu celu Umiejętnością ataku zyskuje 1 [Pokrojone Składniki]**
 - przy użyciu Umiejętności zyskuje dodatkowo 1 [Pokrojone Składniki] za każde 3 efektów statusu tego celu (maks. 2)
-- **Umiem gotować takie pyszności, słyszysz?** — **jeżeli ta jednostka ma [Pokrojone Składniki], używa na samym końcu tury Umiejętności „Aah! I'm on lunch break, you hear?”**
+- **Umiem gotować takie pyszności, słyszysz?** — **jeżeli ta jednostka ma [Pokrojone Składniki], używa na samym końcu tury Umiejętności „Ach! To czas mojego lunchu, rozumiecie?”**
 (nie uruchamia się, jeżeli wszystkie inne cele zostały pokonane albo ta jednostka jest Przełamana)
-Koniec tury: jeżeli ta jednostka nie użyła Umiejętności „Aah! I'm on lunch break, you hear?”, zyskuje 1 [Głoduję, jasne?]
+Koniec tury: jeżeli ta jednostka nie użyła Umiejętności „Ach! To czas mojego lunchu, rozumiecie?”, zyskuje 1 [Głoduję, jasne?]
 - **Kulinarne Ambicje** — co 4 tury używa potężnej Umiejętności Obżarstwa
 (jeżeli efekt nie mógł się uruchomić przez Przełamanie, uruchamia się w następnej turze)
 - Koniec tury: przy 5+ [Smakołyki zjedzone, siła nabyta, jasne?] używa w następnej turze potężnej Umiejętności Obżarstwa
@@ -4343,7 +4343,7 @@ Koniec tury: przy 3+ [Głoduję, jasne?] używa w następnej turze potężnej Um
 
 - **Smakowity Składnik Kulinarny.** — jeżeli ta jednostka ma 5+ efektów statusu, zyskuje 3 Poziomu Ataku i 3 Poziomu Obrony
 - **Enzymatyczne Zmiękczanie** — przy trafieniu zyskuje w następnej turze 1 Spadek Poziomu Obrony i 1 Wzrost Poziomu Ataku (maks. 3 na turę)
-- **Głodny…** — Koniec tury: jeżeli Sous Chef nie użył Umiejętności „Aah! I'm on lunch break, you hear?”, zyskuje 1 [Głoduję, jasne?]
+- **Głodny…** — Koniec tury: jeżeli Sous Chef nie użył Umiejętności „Ach! To czas mojego lunchu, rozumiecie?”, zyskuje 1 [Głoduję, jasne?]
 - **Deszcz Kłującego Słońca** — poziom tej jednostki jest podniesiony pod wpływem słońca
 
 ### Etap 10-34
@@ -4431,18 +4431,18 @@ Koniec tury: przy 3+ [Głoduję, jasne?] używa w następnej turze potężnej Um
 
 **Pasywki:**
 
-- **Deszcz Kłującego Słońca** — poziom tej jednostki jest podniesiony pod wpływem Shower of Stinging Sunshine
+- **Deszcz Kłującego Słońca** — poziom tej jednostki jest podniesiony pod wpływem Deszczu Kłującego Słońca
 
 Na początku etapu: przywraca całe HP i zyskuje [Parzące Promienie Słońca [Menedżer Piętra 3]]
 - **Patchwork** — Na początku etapu: zyskuje 30 [Warstwowy Patchwork]
 przy HP 50% lub mniej Umiejętność używana w pewnym wzorcu zostaje zastąpiona potężną Umiejętnością
 - **Kontrola Ostrożności** — Początek tury: uruchamia następujące efekty
-**- jeżeli 1+ Grzeszników ma 10 [Czujność], zyskuje dodatkowy slot ataku i zakłada na tym slocie Umiejętność „Warning Announcement”**
+**- jeżeli 1+ Grzeszników ma 10 [Czujność], zyskuje dodatkowy slot ataku i zakłada na tym slocie Umiejętność „Komunikat Ostrzegawczy”**
 - nakłada 1 [Czujność] na wszystkich Grzeszników nieposiadających [Wdzięczność za Wysłuchanie]
 - zyskuje 1 [Powtarzanie Powtórzeń] za każdą Tożsamość mającą [Przerażające Nieskończone Odtwarzanie]
 
 **przy trafieniu Umiejętnością Grzesznika,** po zakończeniu ataku tej Umiejętności **nakłada [Czujność]** na tego Grzesznika w liczbie równej liczbie trafień tą Umiejętnością
-- **Wdzięczność** — Początek tury: **- jeżeli 1+ Grzeszników ma 3 [Wdzięczność za Wysłuchanie], zyskuje dodatkowy slot ataku i zakłada na tym slocie Umiejętność „Thank you... for listening...”**
+- **Wdzięczność** — Początek tury: **- jeżeli 1+ Grzeszników ma 3 [Wdzięczność za Wysłuchanie], zyskuje dodatkowy slot ataku i zakłada na tym slocie Umiejętność „Dziękuję... za wysłuchanie...”**
 - **Eliminacja Spanikowanych** — zadaje +200% obrażeń celom w Panice
 
 ### Etap 10-38
@@ -4703,13 +4703,13 @@ Koniec tury: jeżeli ta jednostka jest w Panice, jej SP wynosi 0
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Obuch |          3 |         +4 |      3 |    1 |
 
-##### Umiejętność: Jedno Kopnięcie
+##### Umiejętność: Single Kick
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Obuch |          4 |         +4 |      3 |    1 |
 
-##### Umiejętność: Jedno Kopnięcie - Couture Multiple
+##### Umiejętność: Single Kick - Couture Multiple
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
@@ -4717,7 +4717,7 @@ Koniec tury: jeżeli ta jednostka jest w Panice, jej SP wynosi 0
 
 **Pasywki:**
 
-- **Deszcz Kłującego Słońca** — poziom tej jednostki jest podniesiony pod wpływem Shower of Stinging Sunshine
+- **Deszcz Kłującego Słońca** — poziom tej jednostki jest podniesiony pod wpływem Deszczu Kłującego Słońca
 
 Na początku etapu: zyskuje 2 Siły [Zachowanie] i +15 Licznika [Zachowanie]
 
@@ -5290,7 +5290,7 @@ Początek tury: zyskuje Tarczę równą (10 + Stosy [Le Noir: Tkanina Czesankowa
 - **Le Noir: Tkanina** — Na początku etapu: zyskuje 3 [Le Noir: Tkanina Czesankowa]
 
 Początek tury: zyskuje Tarczę równą (Stosy [Le Noir: Tkanina Czesankowa])% Maks. HP tej jednostki (chyba że jest Przełamana)
-- **Deszcz Kłującego Słońca** — poziom tej jednostki jest podniesiony pod wpływem Shower of Stinging Sunshine
+- **Deszcz Kłującego Słońca** — poziom tej jednostki jest podniesiony pod wpływem Deszczu Kłującego Słońca
 
 Na początku etapu: zyskuje 2 Siły [Zachowanie] i +15 Licznika [Zachowanie]
 
@@ -5632,9 +5632,9 @@ Zyskaj 1 [Wrażliwość]
 
 - **Sous-chef** — **przy zabiciu celu Umiejętnością ataku zyskuje 1 [Pokrojone Składniki]**
 - przy użyciu Umiejętności zyskuje dodatkowo 1 [Pokrojone Składniki] za każde 3 efektów statusu tego celu (maks. 2)
-- **Umiem gotować takie pyszności, słyszysz?** — **jeżeli ta jednostka ma [Pokrojone Składniki], używa na samym końcu tury Umiejętności „Aah! I'm on lunch break, you hear?”**
+- **Umiem gotować takie pyszności, słyszysz?** — **jeżeli ta jednostka ma [Pokrojone Składniki], używa na samym końcu tury Umiejętności „Ach! To czas mojego lunchu, rozumiecie?”**
 (nie uruchamia się, jeżeli wszystkie inne cele zostały pokonane albo ta jednostka jest Przełamana)
-Koniec tury: jeżeli ta jednostka nie użyła Umiejętności „Aah! I'm on lunch break, you hear?”, zyskuje 1 [Głoduję, jasne?]
+Koniec tury: jeżeli ta jednostka nie użyła Umiejętności „Ach! To czas mojego lunchu, rozumiecie?”, zyskuje 1 [Głoduję, jasne?]
 - **Kulinarne Ambicje** — co 4 tury używa potężnej Umiejętności Obżarstwa
 (jeżeli efekt nie mógł się uruchomić przez Przełamanie, uruchamia się w następnej turze)
 - Koniec tury: przy 5+ [Smakołyki zjedzone, siła nabyta, jasne?] używa w następnej turze potężnej Umiejętności Obżarstwa
@@ -5689,7 +5689,7 @@ Koniec tury: przy 3+ [Głoduję, jasne?] używa w następnej turze potężnej Um
 
 - **Smakowity Składnik Kulinarny.** — jeżeli ta jednostka ma 5+ efektów statusu, zyskuje 3 Poziomu Ataku i 3 Poziomu Obrony
 - **Enzymatyczne Zmiękczanie** — przy trafieniu zyskuje w następnej turze 1 Spadek Poziomu Obrony i 1 Wzrost Poziomu Ataku (maks. 3 na turę)
-- **Głodny…** — Koniec tury: jeżeli Sous Chef nie użył Umiejętności „Aah! I'm on lunch break, you hear?”, zyskuje 1 [Głoduję, jasne?]
+- **Głodny…** — Koniec tury: jeżeli Sous Chef nie użył Umiejętności „Ach! To czas mojego lunchu, rozumiecie?”, zyskuje 1 [Głoduję, jasne?]
 - **Deszcz Kłującego Słońca** — poziom tej jednostki jest podniesiony pod wpływem słońca
 
 ### Etap 10-55
@@ -5778,9 +5778,9 @@ Koniec tury: przy 3+ [Głoduję, jasne?] używa w następnej turze potężnej Um
 
 - **Sous-chef** — **przy zabiciu celu Umiejętnością ataku zyskuje 1 [Pokrojone Składniki]**
 - przy użyciu Umiejętności zyskuje dodatkowo 1 [Pokrojone Składniki] za każde 3 efektów statusu tego celu (maks. 2)
-- **Umiem gotować takie pyszności, słyszysz?** — **jeżeli ta jednostka ma [Pokrojone Składniki], używa na samym końcu tury Umiejętności „Aah! I'm on lunch break, you hear?”**
+- **Umiem gotować takie pyszności, słyszysz?** — **jeżeli ta jednostka ma [Pokrojone Składniki], używa na samym końcu tury Umiejętności „Ach! To czas mojego lunchu, rozumiecie?”**
 (nie uruchamia się, jeżeli wszystkie inne cele zostały pokonane albo ta jednostka jest Przełamana)
-Koniec tury: jeżeli ta jednostka nie użyła Umiejętności „Aah! I'm on lunch break, you hear?”, zyskuje 1 [Głoduję, jasne?]
+Koniec tury: jeżeli ta jednostka nie użyła Umiejętności „Ach! To czas mojego lunchu, rozumiecie?”, zyskuje 1 [Głoduję, jasne?]
 - **Kulinarne Ambicje** — co 4 tury używa potężnej Umiejętności Obżarstwa
 (jeżeli efekt nie mógł się uruchomić przez Przełamanie, uruchamia się w następnej turze)
 - Koniec tury: przy 5+ [Smakołyki zjedzone, siła nabyta, jasne?] używa w następnej turze potężnej Umiejętności Obżarstwa
@@ -5835,7 +5835,7 @@ Koniec tury: przy 3+ [Głoduję, jasne?] używa w następnej turze potężnej Um
 
 - **Smakowity Składnik Kulinarny.** — jeżeli ta jednostka ma 5+ efektów statusu, zyskuje 3 Poziomu Ataku i 3 Poziomu Obrony
 - **Enzymatyczne Zmiękczanie** — przy trafieniu zyskuje w następnej turze 1 Spadek Poziomu Obrony i 1 Wzrost Poziomu Ataku (maks. 3 na turę)
-- **Głodny…** — Koniec tury: jeżeli Sous Chef nie użył Umiejętności „Aah! I'm on lunch break, you hear?”, zyskuje 1 [Głoduję, jasne?]
+- **Głodny…** — Koniec tury: jeżeli Sous Chef nie użył Umiejętności „Ach! To czas mojego lunchu, rozumiecie?”, zyskuje 1 [Głoduję, jasne?]
 - **Deszcz Kłującego Słońca** — poziom tej jednostki jest podniesiony pod wpływem słońca
 
 ### Etap 10-56
@@ -6699,9 +6699,9 @@ przy uruchomieniu powyższego efektu zyskuje w następnej turze 1 [Wzrost Mocy] 
 
 ### Etap 10-39
 
-- **Fala 1:** Jeanne Sartre, Krawcowa Krawiectwa ×1 (poz. 90); Plan Grand Magasin Sisyphe ×3 (poz. 65) (wsparcie); Plan Systemu Sisyphe - Le Rouge ×1 (poz. 65) (wsparcie); Plan Systemu Sisyphe - Le Noir ×1 (poz. 65) (wsparcie)
+- **Fala 1:** Krojczyni Jeanne Sartre ×1 (poz. 90); Plan Grand Magasin Sisyphe ×3 (poz. 65) (wsparcie); Plan Systemu Sisyphe - Le Rouge ×1 (poz. 65) (wsparcie); Plan Systemu Sisyphe - Le Noir ×1 (poz. 65) (wsparcie)
 
-#### Jeanne Sartre, Krawcowa Krawiectwa
+#### Krojczyni Jeanne Sartre
 
 *Wystąpienia: ×1 (poz. 90).*
 
@@ -7017,14 +7017,14 @@ otrzymuje -50% obrażeń HP i SP od [Podpalenie], [Krwawienie], [Wstrząs], [Roz
 - Koniec tury: jeżeli ta jednostka jest w Panice, jej SP wynosi 0
 - **Pouvoirs de la vie** — gdy sojusznik przechodzi w Przełamanie z powodu obrażeń, **przywraca sojusznika z Przełamania, po czym używa Umiejętności „Le Manque-à-être” wywołującej Atak Wsparcia tego sojusznika** (1 raz na turę)
 
-po śmierci sojusznika, na początku następnej tury przywołuje Ripped Flesh of the Crimson God posiadającego 3 [Głos Czerwonego Boga]
+po śmierci sojusznika, na początku następnej tury przywołuje Wyrwane Ciało Karmazynowego Boga posiadające 3 [Głos Czerwonego Boga]
 - **Czas na Odpowiedź** — jeżeli spełniony jest 1 z poniższych warunków, przybiera nowy wzorzec:
 - **posiada 3 Stosy [Wspomnienia Pwie]**
 - aktualne HP spada poniżej 25% Maks. HP
-- **Dłoń, której nie mogli ani odepchnąć, ani utrzymać** — Początek tury: zyskuje 2 [Ochrona] za każdego Le Rouge Senior Staff na polu
-- traci 2 [Ochrona] za każdym razem, gdy Le Rouge Senior Staff zostanie pokonany
+- **Dłoń, której nie mogli ani odepchnąć, ani utrzymać** — Początek tury: zyskuje 2 [Ochrona] za każdą jednostkę Starszego Personelu Le Rouge na polu
+- traci 2 [Ochrona] za każdym razem, gdy Starszy Personel Le Rouge zostanie pokonany
 
-jeżeli **wszyscy Le Rouge Senior Staff zostali pokonani**, stosuje następujące efekty:
+jeżeli **wszystkie jednostki Starszego Personelu Le Rouge zostały pokonane**, stosuje następujące efekty:
 - zyskuje 2 [Wrażliwość]
 - przy użyciu Umiejętności, jeżeli cel **ma [Doświadczenie z Pwie], Moc Monety -1**
 
@@ -7064,7 +7064,7 @@ jeżeli **wszyscy Le Rouge Senior Staff zostali pokonani**, stosuje następując
 
 **Pasywki:**
 
-- **Ciało Zmuszone do Ponownego Życia** — gdy [Głos Czerwonego Boga] wygasa, wraca do postaci Le Rouge Senior Staff; przywraca 5 SP za każde 10 HP, które pozostały tej jednostce w postaci Ripped Flesh of the Crimson God; zyskuje 2 Licznika [Pulsacja]
+- **Ciało Zmuszone do Ponownego Życia** — gdy [Głos Czerwonego Boga] wygasa, wraca do postaci Starszego Personelu Le Rouge; przywraca 5 SP za każde 10 HP, które pozostały tej jednostce w postaci Wyrwanego Ciała Karmazynowego Boga; zyskuje 2 Licznika [Pulsacja]
 - jeżeli zyskane Liczniki [Pulsacja] osiągnęły 10+, zużywa wszystkie Liczniki [Pulsacja]; następnie zyskuje 1 [Niepowstrzymana Furia [Le Désir]] w następnej turze za każde 5 zużytych Stosów
 - **Ciało Przywarte do Ziemi** — Grzesznicy nie mogą wskazać tej jednostki jako celu
 
@@ -7524,25 +7524,25 @@ jeżeli **wszyscy Le Rouge Senior Staff zostali pokonani**, stosuje następując
 - **L'enfer, c'est les autres** — gdy HP Jeanne spadnie do 10% lub mniej...
 - **Spojrzenie: Grand Magasin Sisyphe** — SP tej jednostki jest stałe i wynosi 45
 
-Początek tury: przywołuje „Sisyphe System Blueprint - Le Rouge” i „Sisyphe System Blueprint - Le Noir” tak, by na polu było po 2 z każdego
+Początek tury: przywołuje „Plan Systemu Sisyphe - Le Rouge” i „Plan Systemu Sisyphe - Le Noir” tak, by na polu było po 2 z każdego
 
-od 2. tury po zmianie Fazy zamienia 1 jednostkę Blueprint w postać „Jeanne Sartre, the Sartorial Tailor”
+od 2. tury po zmianie Fazy zamienia 1 jednostkę Blueprint w postać „Krojczyni Jeanne Sartre”
 - priorytet: jednostki Blueprint bez [Wrażliwość]
-- z wyłączeniem jednostki Blueprint, która przeszła w stan „Jeanne Sartre, the Sartorial Tailor” w poprzedniej turze
+- z wyłączeniem jednostki Blueprint, która przeszła w stan „Krojczyni Jeanne Sartre” w poprzedniej turze
 - jeżeli jest Przełamana, dochodzi do siebie
 
-po wejściu w stan „Jeanne Sartre, the Sartorial Tailor” używa Umiejętności „At least on this stage, everything's set and fixed.”
-- jeżeli Umiejętność Meursaulta wygra Starcie z „At least on this stage, everything's set and fixed.”, ta jednostka Blueprint od następnej tury zyskuje 5 [Wrażliwość] co turę
+po wejściu w stan „Krojczyni Jeanne Sartre” używa Umiejętności „Na tej scenie wszystko jest ustalone.”
+- jeżeli Umiejętność Meursaulta wygra Starcie z „Na tej scenie wszystko jest ustalone.”, ta jednostka Blueprint od następnej tury zyskuje 5 [Wrażliwość] co turę
 
-za każdym razem, gdy stan „Jeanne Sartre, the Sartorial Tailor” zostanie zdeaktywowany, od następnej tury 1 jednostka Blueprint wyposaża Umiejętność Jeanne „Rights: Ban”
+za każdym razem, gdy stan „Krojczyni Jeanne Sartre” zostanie zdeaktywowany, od następnej tury 1 jednostka Blueprint wyposaża Umiejętność Jeanne „Uprawnienia: Ban”
 - liczba jednostek Blueprint wyposażających Umiejętności Jeanne rośnie łącznie o 1
 
 pokonanie jednostki Blueprint uruchamia następujące efekty:
 - Jeanne traci 5% HP
 - wszystkie pozostałe jednostki Blueprint zyskują 1 [Délaissement]
-- od następnej tury 1 jednostka Blueprint wyposaża Umiejętność Jeanne „Rights: Gaze” zamiast „Rights: Ban”
+- od następnej tury 1 jednostka Blueprint wyposaża Umiejętność Jeanne „Uprawnienia: Wzrok” zamiast „Uprawnienia: Ban”
 
-#### Jeanne Sartre, Krawcowa Krawiectwa
+#### Krojczyni Jeanne Sartre
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -7585,7 +7585,7 @@ pokonanie jednostki Blueprint uruchamia następujące efekty:
 
 **Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
 
-#### Jeanne Sartre, Krawcowa Krawiectwa
+#### Krojczyni Jeanne Sartre
 
 *Wystąpienia: ×0 (poz. —).*
 

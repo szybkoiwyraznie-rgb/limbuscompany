@@ -4057,7 +4057,7 @@
       "origin": "ai"
     },
     "dataList[id=1031601].levelList[level=1].desc": {
-      "pl": "[WhenUse] Zyskuje 3 [Breath]\n[ComboSkill]: Przy Rezonansie z Umiejętnościami Fiksera Biura Klin Sinclaira uruchamia następujące efekty (1 raz na turę):\n- [WhenUse] Moc Starcia +1\n- [WhenUse] Zyskuje 1 [BattleFieldKnow]\n- [WhenUse] Używa ostatniej monety ponownie\n[WinDuel] Zyskuje w następnej turze 1 [PenetrateDamageUp] (1 raz na turę)",
+      "pl": "[WhenUse] Zyskuje 3 [Breath]\n[ComboSkill]: Przy Rezonansie z Umiejętnościami Fiksera Biura Klina Sinclaira uruchamia następujące efekty (1 raz na turę):\n- [WhenUse] Moc Starcia +1\n- [WhenUse] Zyskuje 1 [BattleFieldKnow]\n- [WhenUse] Używa ostatniej monety ponownie\n[WinDuel] Zyskuje w następnej turze 1 [PenetrateDamageUp] (1 raz na turę)",
       "kr_sha256": "721adaea362cce8074dc2e90786cc19694fc76cf613f3006e9911bb5726dc672",
       "en_sha256": "0a27e49c4b636721cca976b7c47af23513f1741651c4987dd3d7d79c5ad3eae2",
       "origin": "ai"
@@ -4081,7 +4081,7 @@
       "origin": "ai"
     },
     "dataList[id=1031601].levelList[level=2].desc": {
-      "pl": "<style=\"highlight\">[WhenUse] Moc Końcowa +1 za każde 4 (suma własnej Mocy [Breath] i Mocy [Vibration] celu) (maks. 2)</style>\n[WhenUse] Zyskuje <style=\"highlight\">4</style> [Breath]\n[ComboSkill]: Przy Rezonansie z Umiejętnościami Fiksera Biura Klin Sinclaira uruchamia następujące efekty (1 raz na turę):\n- [WhenUse] Moc Starcia +<style=\"highlight\">2</style>\n- [WhenUse] Zyskuje 1 [BattleFieldKnow]\n- [WhenUse] Używa ostatniej monety ponownie\n[WinDuel] Zyskuje w następnej turze 1 [PenetrateDamageUp] (1 raz na turę)",
+      "pl": "<style=\"highlight\">[WhenUse] Moc Końcowa +1 za każde 4 (suma własnej Mocy [Breath] i Mocy [Vibration] celu) (maks. 2)</style>\n[WhenUse] Zyskuje <style=\"highlight\">4</style> [Breath]\n[ComboSkill]: Przy Rezonansie z Umiejętnościami Fiksera Biura Klina Sinclaira uruchamia następujące efekty (1 raz na turę):\n- [WhenUse] Moc Starcia +<style=\"highlight\">2</style>\n- [WhenUse] Zyskuje 1 [BattleFieldKnow]\n- [WhenUse] Używa ostatniej monety ponownie\n[WinDuel] Zyskuje w następnej turze 1 [PenetrateDamageUp] (1 raz na turę)",
       "kr_sha256": "843611f16f43ecfe84a08d076c4037e47556fbc5591c9647b42dbea020fb0aac",
       "en_sha256": "4ce754f064a97ab62ed4f1c08ee73cf3add751ef9f98b9c05536aebd2eb4c474",
       "origin": "ai"
@@ -4105,7 +4105,7 @@
       "origin": "ai"
     },
     "dataList[id=1031601].levelList[level=4].desc": {
-      "pl": "[WhenUse] Moc Końcowa +1 za każde 4 (suma własnej Mocy [Breath] i Mocy [Vibration] celu) (maks. <style=\"highlight\">3</style>)\n[WhenUse] Zyskuje 4 [Breath]\n[ComboSkill]: Przy Rezonansie z Umiejętnościami Fiksera Biura Klin Sinclaira uruchamia następujące efekty (1 raz na turę):\n- [WhenUse] Moc Starcia +2\n- [WhenUse] Zyskuje 1 [BattleFieldKnow]\n- [WhenUse] Używa ostatniej monety ponownie\n[WinDuel] Zyskuje w następnej turze 1 [PenetrateDamageUp] (1 raz na turę)",
+      "pl": "[WhenUse] Moc Końcowa +1 za każde 4 (suma własnej Mocy [Breath] i Mocy [Vibration] celu) (maks. <style=\"highlight\">3</style>)\n[WhenUse] Zyskuje 4 [Breath]\n[ComboSkill]: Przy Rezonansie z Umiejętnościami Fiksera Biura Klina Sinclaira uruchamia następujące efekty (1 raz na turę):\n- [WhenUse] Moc Starcia +2\n- [WhenUse] Zyskuje 1 [BattleFieldKnow]\n- [WhenUse] Używa ostatniej monety ponownie\n[WinDuel] Zyskuje w następnej turze 1 [PenetrateDamageUp] (1 raz na turę)",
       "kr_sha256": "5def206c6ba9f37c728cd7844e7f0710b1f9602828bfde068b5cfa51a7f26a72",
       "en_sha256": "3cd0817a44103104c2181a0345198960a716b27af26abaf9bedd5cf92c1300d4",
       "origin": "ai"
@@ -4237,7 +4237,7 @@
       "origin": "ai"
     },
     "dataList[id=1031603].levelList[level=3].desc": {
-      "pl": "[WhenUse] Jeżeli cel ma 6+ (suma własnej Mocy [Breath] i Mocy [Vibration] celu), Moc Monet +1\n[WhenUse] Zyskuje 2 [Breath]\n[ComboSkill]: Przy Rezonansie z Umiejętnościami Fiksera Biura Klin Sinclaira uruchamia następujące efekty (1 raz na turę):\n- [WhenUse] Moc Starcia +1\n- [WhenUse] Zyskuje 1 [BattleFieldKnow]\n- [WhenUse] Zadaje +20% obrażeń\n[WinDuel] Nakłada 2 [Vibration] na celu i wywołuje [VibrationExplosion]. Zmniejsza Licznik [Vibration] celu o 1",
+      "pl": "[WhenUse] Jeżeli cel ma 6+ (suma własnej Mocy [Breath] i Mocy [Vibration] celu), Moc Monet +1\n[WhenUse] Zyskuje 2 [Breath]\n[ComboSkill]: Przy Rezonansie z Umiejętnościami Fiksera Biura Klina Sinclaira uruchamia następujące efekty (1 raz na turę):\n- [WhenUse] Moc Starcia +1\n- [WhenUse] Zyskuje 1 [BattleFieldKnow]\n- [WhenUse] Zadaje +20% obrażeń\n[WinDuel] Nakłada 2 [Vibration] na celu i wywołuje [VibrationExplosion]. Zmniejsza Licznik [Vibration] celu o 1",
       "kr_sha256": "5c600e93794b7014b2bc6a6e142a495a92f4c5f11060d6a2ac5558b40856bade",
       "en_sha256": "3d520054c9936a888310bb646f619bcd1c340c0dfa5d9878c3dd1cb63b27852b",
       "origin": "ai"
@@ -4285,7 +4285,7 @@
       "origin": "ai"
     },
     "dataList[id=1031603].levelList[level=4].desc": {
-      "pl": "[WhenUse] Jeżeli cel ma 6+ (suma własnej Mocy [Breath] i Mocy [Vibration] celu), Moc Monet +1\n[WhenUse] Zyskuje 2 [Breath]\n[ComboSkill]: Przy Rezonansie z Umiejętnościami Fiksera Biura Klin Sinclaira uruchamia następujące efekty (1 raz na turę):\n- [WhenUse] Moc Starcia +<style=\"highlight\">3</style>\n- [WhenUse] Zyskuje 1 [BattleFieldKnow]\n- [WhenUse] Zadaje +<style=\"highlight\">40</style>% obrażeń\n[WinDuel] Nakłada 2 [Vibration] na celu i wywołuje [VibrationExplosion]. Zmniejsza Licznik [Vibration] celu o 1",
+      "pl": "[WhenUse] Jeżeli cel ma 6+ (suma własnej Mocy [Breath] i Mocy [Vibration] celu), Moc Monet +1\n[WhenUse] Zyskuje 2 [Breath]\n[ComboSkill]: Przy Rezonansie z Umiejętnościami Fiksera Biura Klina Sinclaira uruchamia następujące efekty (1 raz na turę):\n- [WhenUse] Moc Starcia +<style=\"highlight\">3</style>\n- [WhenUse] Zyskuje 1 [BattleFieldKnow]\n- [WhenUse] Zadaje +<style=\"highlight\">40</style>% obrażeń\n[WinDuel] Nakłada 2 [Vibration] na celu i wywołuje [VibrationExplosion]. Zmniejsza Licznik [Vibration] celu o 1",
       "kr_sha256": "3381d1a3029dce91b18216030a23dd284f68287b4265442d4a4e4f94176096c8",
       "en_sha256": "fa348b62ed481ac961b33758d12d4e46507e021f3c6f929058fd821e8cd390a4",
       "origin": "ai"
@@ -4441,7 +4441,7 @@
       "origin": "ai"
     },
     "dataList[id=1031605].levelList[level=3].desc": {
-      "pl": "Ta Umiejętność liczy się jako Umiejętność ataku, nawet gdy uruchamia zamiast Umiejętności obrony; nie podlega efektom zmieniającym Moc Obrony, a podlega efektom zmieniającym Moc Ataku\nMoc Starcia +1 za każde 2 [WedgeMarkGreen] na celu (maks. 4)\n[WhenUse] Jeżeli cel ma 6+ (suma własnej Mocy [Breath] i Mocy [Vibration] celu), Moc Monet +1\n[WhenUse] Zyskuje 2 [Breath]\n[ComboSkill]: Przy Rezonansie z Umiejętnościami Fiksera Biura Klin Sinclaira uruchamia następujące efekty (1 raz na turę):\n- [WhenUse] Moc Starcia +1\n- [WhenUse] Zyskuje 1 [BattleFieldKnow]\n- [WhenUse] Zadaje +30% obrażeń\n[WinDuel] Nakłada 4 [Vibration] na celu i wywołuje [VibrationExplosion]\n[EndSkill] Całe [WedgeMarkGreen] celu wygasa\n[EndSkill] Tożsamość sojusznicza <noparse>Biura Klin</noparse> — Szefowa Otis zyskuje 3 [ComboWedge]",
+      "pl": "Ta Umiejętność liczy się jako Umiejętność ataku, nawet gdy uruchamia zamiast Umiejętności obrony; nie podlega efektom zmieniającym Moc Obrony, a podlega efektom zmieniającym Moc Ataku\nMoc Starcia +1 za każde 2 [WedgeMarkGreen] na celu (maks. 4)\n[WhenUse] Jeżeli cel ma 6+ (suma własnej Mocy [Breath] i Mocy [Vibration] celu), Moc Monet +1\n[WhenUse] Zyskuje 2 [Breath]\n[ComboSkill]: Przy Rezonansie z Umiejętnościami Fiksera Biura Klina Sinclaira uruchamia następujące efekty (1 raz na turę):\n- [WhenUse] Moc Starcia +1\n- [WhenUse] Zyskuje 1 [BattleFieldKnow]\n- [WhenUse] Zadaje +30% obrażeń\n[WinDuel] Nakłada 4 [Vibration] na celu i wywołuje [VibrationExplosion]\n[EndSkill] Całe [WedgeMarkGreen] celu wygasa\n[EndSkill] Tożsamość sojusznicza <noparse>Biura Klina</noparse> — Szefowa Otis zyskuje 3 [ComboWedge]",
       "kr_sha256": "d18f1951fcaf5e9cd21477a885b78028f83324a0833eae87ebc226acf1b623f8",
       "en_sha256": "b7240e5b2cfe8d73eafea714aebfa133e9df1f3e4ac542baceafefbcb20263c4",
       "origin": "ai"
@@ -4561,7 +4561,7 @@
       "origin": "ai"
     },
     "dataList[id=1031605].levelList[level=4].desc": {
-      "pl": "Ta Umiejętność liczy się jako Umiejętność ataku, nawet gdy uruchamia zamiast Umiejętności obrony; nie podlega efektom zmieniającym Moc Obrony, a podlega efektom zmieniającym Moc Ataku\nMoc Starcia +1 za każde 2 [WedgeMarkGreen] na celu (maks. 4)\n[WhenUse] Jeżeli cel ma 6+ (suma własnej Mocy [Breath] i Mocy [Vibration] celu), Moc Monet +1\n[WhenUse] Zyskuje 2 [Breath]\n[ComboSkill]: Przy Rezonansie z Umiejętnościami Fiksera Biura Klin Sinclaira uruchamia następujące efekty (1 raz na turę):\n- [WhenUse] Moc Starcia +<style=\"highlight\">3</style>\n- [WhenUse] Zyskuje 1 [BattleFieldKnow]\n- [WhenUse] Zadaje +<style=\"highlight\">50</style>% obrażeń\n[WinDuel] Nakłada 4 [Vibration] na celu i wywołuje [VibrationExplosion]\n[EndSkill] Całe [WedgeMarkGreen] celu wygasa\n[EndSkill] Tożsamość sojusznicza <noparse>Biura Klin</noparse> — Szefowa Otis zyskuje 3 [ComboWedge]",
+      "pl": "Ta Umiejętność liczy się jako Umiejętność ataku, nawet gdy uruchamia zamiast Umiejętności obrony; nie podlega efektom zmieniającym Moc Obrony, a podlega efektom zmieniającym Moc Ataku\nMoc Starcia +1 za każde 2 [WedgeMarkGreen] na celu (maks. 4)\n[WhenUse] Jeżeli cel ma 6+ (suma własnej Mocy [Breath] i Mocy [Vibration] celu), Moc Monet +1\n[WhenUse] Zyskuje 2 [Breath]\n[ComboSkill]: Przy Rezonansie z Umiejętnościami Fiksera Biura Klina Sinclaira uruchamia następujące efekty (1 raz na turę):\n- [WhenUse] Moc Starcia +<style=\"highlight\">3</style>\n- [WhenUse] Zyskuje 1 [BattleFieldKnow]\n- [WhenUse] Zadaje +<style=\"highlight\">50</style>% obrażeń\n[WinDuel] Nakłada 4 [Vibration] na celu i wywołuje [VibrationExplosion]\n[EndSkill] Całe [WedgeMarkGreen] celu wygasa\n[EndSkill] Tożsamość sojusznicza <noparse>Biura Klina</noparse> — Szefowa Otis zyskuje 3 [ComboWedge]",
       "kr_sha256": "201b44464fc91942c3b5ecde1829df872c611c3df1d4a26c3b4bc8114cc48ad0",
       "en_sha256": "699bb92cbb308c4f4b5483cc8161e97481d1809d6665d803896ddc555365ed54",
       "origin": "ai"

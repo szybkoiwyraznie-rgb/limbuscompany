@@ -1237,13 +1237,13 @@
       "origin": "ai"
     },
     "dataList[id=804801].eventDesc": {
-      "pl": "Fairy Gentleman przemówił z wesołym śmiechem.\n\"Huhu... Nie myślałem, że wypije się tyle.\"\nSłychać też krótkie czknięcie.\n\"Przyznaję, lekko mnie to zaskoczyło... Lekko.\"\nFairy Gentleman przystawia trzymany w dłoni kieliszek do ust.\n\"Ej! Ona próbuje się trzeźwić?\"\n\"Musimy trzymać tego łobuzniaka w otumanieniu!\"\n…Chyba trzeba powstrzymać Fairy Gentlemana przed piciem z kieliszka.",
+      "pl": "Wróżkowy Dżentelmen przemówił z wesołym śmiechem.\n\"Huhu... Nie myślałem, że wypije się tyle.\"\nSłychać też krótkie czknięcie.\n\"Przyznaję, lekko mnie to zaskoczyło... Lekko.\"\nWróżkowy Dżentelmen przystawia trzymany w dłoni kieliszek do ust.\n\"Ej! Ona próbuje się trzeźwić?\"\n\"Musimy trzymać tego łobuzniaka w otumanieniu!\"\n…Chyba trzeba powstrzymać Wróżkowego Dżentelmena przed piciem z kieliszka.",
       "kr_sha256": "98b44a2ffd6522a06c29920a5b34a1156bff052982cfedcc4f440fb811781da0",
       "en_sha256": "2b727cb9905e9313431f977487e68776bc2246baa9344bd924ce22181a7ba451",
       "origin": "ai"
     },
     "dataList[id=804801].failureDesc[#0]": {
-      "pl": "Grzesznik {0} stanął przed górującym brzuchem Fairy Gentlemana.\n\"Ah, tego ci nawet tobie, uprzywilejowany gościu, nie mogę się podzielić.\"\nZamiast żądać, [{0}] po prostu wpatruje się w Wróżkę.\n\"...Ahem.\"\nCałkowita bezruch, ani mięśniem nie poruszy.\n\"...Takie stanie nic nie zmieni w mojej odpowiedzi, wiecie?\"\nPo głośnym śmiechu Fairy Gentleman wlał zawartość kieliszka prosto do brzucha.\n\"Choćbym cię jak brata lubił, nie mogę oddać ci wszystkiego, co moje, prawda? Haha.\"\nPobity, [{0}] wrócił.",
+      "pl": "Grzesznik {0} stanął przed górującym brzuchem Wróżkowego Dżentelmena.\n\"Ah, tego ci nawet tobie, uprzywilejowany gościu, nie mogę się podzielić.\"\nZamiast żądać, [{0}] po prostu wpatruje się w Wróżkę.\n\"...Ahem.\"\nCałkowita bezruch, ani mięśniem nie poruszy.\n\"...Takie stanie nic nie zmieni w mojej odpowiedzi, wiecie?\"\nPo głośnym śmiechu Wróżkowy Dżentelmen wlał zawartość kieliszka prosto do brzucha.\n\"Choćbym cię jak brata lubił, nie mogę oddać ci wszystkiego, co moje, prawda? Haha.\"\nPobity, [{0}] wrócił.",
       "kr_sha256": "ee65f23e96b87a7269086ec3941e3de61400bf995cf5f22e77a89666f5deed84",
       "en_sha256": "8b709dd6e36f2b2bb98ed1ecaab5102a83a166372630956d73a338da0e609f80",
       "origin": "ai"
@@ -1255,7 +1255,7 @@
       "origin": "ai"
     },
     "dataList[id=804801].successDesc[#0]": {
-      "pl": "Grzesznik {0} stanął przed górującym brzuchem Fairy Gentlemana.\n\"Ah, tego ci nawet tobie, uprzywilejowany gościu, nie mogę się podzielić.\"\nZamiast żądać, [{0}] po prostu wpatruje się w Wróżkę.\n\"...Ahem.\"\nCałkowita bezruch, ani mięśniem nie poruszy.\n\"...A-alright! Mogę oddać... trochę.\"\nGrzesznik {0} potrząsnął głową.\n\"Myślisz, że oddam ci wszystko?\"\nGrzesznik {0} skinął głową.\n\"Ty...\"\n\"Fu, haha. Dobrze. Poddaję się. Weź.\"\nGrzesznik {0} dopiero teraz uśmiechnął się lekko, odbierając kieliszek.",
+      "pl": "Grzesznik {0} stanął przed górującym brzuchem Wróżkowego Dżentelmena.\n\"Ah, tego ci nawet tobie, uprzywilejowany gościu, nie mogę się podzielić.\"\nZamiast żądać, [{0}] po prostu wpatruje się w Wróżkę.\n\"...Ahem.\"\nCałkowita bezruch, ani mięśniem nie poruszy.\n\"...A-alright! Mogę oddać... trochę.\"\nGrzesznik {0} potrząsnął głową.\n\"Myślisz, że oddam ci wszystko?\"\nGrzesznik {0} skinął głową.\n\"Ty...\"\n\"Fu, haha. Dobrze. Poddaję się. Weź.\"\nGrzesznik {0} dopiero teraz uśmiechnął się lekko, odbierając kieliszek.",
       "kr_sha256": "dff2c505b7656d6414417a7945a6b924b8709340815d1c0fdb5816943548278c",
       "en_sha256": "bcdd2daa3103a3e689adbded091ca9b3e582eea60517c1127d3c41d3144e487b",
       "origin": "ai"

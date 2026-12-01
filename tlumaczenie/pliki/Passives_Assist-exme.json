@@ -25,7 +25,7 @@
       "origin": "ai"
     },
     "dataList[id=40003802].desc": {
-      "pl": "Koniec Umiejętności: zyskuje 1 [WindBlade] za każde 3 [Breath] (maks. 5, 2 razy na turę)\n\nKoniec Umiejętności ataku bazowego: przy 15+ [WindBlade] uruchamia na wrogu „Even the Balance - Lucent Rippling Flame” (1 raz na turę)\n\nPo przegranej starciu Umiejętnością obrony, przy 3+ [Agility], do końca tej Umiejętności nie może zostać Przełamana przez obrażenia, a po trafieniu uruchamia na wrogu „To Claim Their Bones” (2 razy na turę, poza wymuszonym Przełamaniem)",
+      "pl": "Koniec Umiejętności: zyskuje 1 [WindBlade] za każde 3 [Breath] (maks. 5, 2 razy na turę)\n\nKoniec Umiejętności ataku bazowego: przy 15+ [WindBlade] uruchamia na wrogu „Rozliczenie - Błękitny Falujący Płomień” (1 raz na turę)\n\nPo przegranej starciu Umiejętnością obrony, przy 3+ [Agility], do końca tej Umiejętności nie może zostać Przełamana przez obrażenia, a po trafieniu uruchamia na wrogu „Łamanie Kości” (2 razy na turę, poza wymuszonym Przełamaniem)",
       "kr_sha256": "d45cfda51b66ba2e377acfe46f95eb57f89cb5eb23ecdfa4da1369f33d346fce",
       "en_sha256": "2042c8fc7097b915e42364761cb12f6d8e69167afbee23a81190c763275502f8",
       "origin": "ai"
@@ -133,7 +133,7 @@
       "origin": "ai"
     },
     "dataList[id=40004005].desc": {
-      "pl": "W tej walce: gdy ta jednostka ma otrzymać obrażenia obniżające jej HP do 0, nie otrzymuje ich, a przez resztę tury jej HP nie spada poniżej 1 (1 raz na walkę)\n\nKoniec tury: przy 30+ Siły [Breath] zamraża Szybkość tej jednostki na 20 w następnej turze i wyposaża „Yield My Flesh” w skrajnie lewym slocie\n- jeżeli przez efekt Umiejętności „Yield My Flesh” jest niedostępna, ten efekt nie działa",
+      "pl": "W tej walce: gdy ta jednostka ma otrzymać obrażenia obniżające jej HP do 0, nie otrzymuje ich, a przez resztę tury jej HP nie spada poniżej 1 (1 raz na walkę)\n\nKoniec tury: przy 30+ Siły [Breath] zamraża Szybkość tej jednostki na 20 w następnej turze i wyposaża „Oddam Ciało” w skrajnie lewym slocie\n- jeżeli przez efekt Umiejętności „Oddam Ciało” jest niedostępna, ten efekt nie działa",
       "kr_sha256": "db560b6a03724b98dd17fc8a68456fd8cbda0998100713881e6553a2f1caf8f9",
       "en_sha256": "5dfe69f3b2df6a0044c6f8b0bb79f55cbe1b541f53c8bf81e9f1336f29bd9fee",
       "origin": "ai"

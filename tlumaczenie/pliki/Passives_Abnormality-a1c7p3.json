@@ -121,7 +121,7 @@
       "origin": "ai"
     },
     "dataList[id=837801].name": {
-      "pl": "Unctio Extrema",
+      "pl": "Ostatnie Namaszczenie",
       "kr_sha256": "29d4990c19009764eee105efe5da7c12c58366f66c7ee473bd3eb0e99b597038",
       "en_sha256": "7e5dfa18f47baeacbbe45c2f9fb72dea79046d5ff71439035a0e79950c421c84",
       "origin": "ai"
@@ -133,7 +133,7 @@
       "origin": "ai"
     },
     "dataList[id=837802].name": {
-      "pl": "Sacramentum Paenitentiae",
+      "pl": "Sakrament Spowiedzi",
       "kr_sha256": "8969bd4f1f57e445963dd96fc016d930bbaaade2564c6d6d21087abaa6f731c7",
       "en_sha256": "cfcab3d225a594a91a10d572af046704f9ae71ecdfa5d7f8c4e53abd8d5f9a43",
       "origin": "ai"
@@ -199,7 +199,7 @@
       "origin": "ai"
     },
     "dataList[id=837903].desc": {
-      "pl": "jeżeli Przełamanie nastąpiło przez efekt końca tury „A Sad Embrace”, na Początku następnej tury zyskuje 10 [FaintMemory]",
+      "pl": "jeżeli Przełamanie nastąpiło przez efekt końca tury „Smutny Uścisk”, na Początku następnej tury zyskuje 10 [FaintMemory]",
       "kr_sha256": "0a28a1a8a1df65cdd92da8ed2218f4935d385f23de49b9fa87db11db9bcdfe0d",
       "en_sha256": "a21a19b9a54054b440a18c51d413d81246416d0e35f6605fc9dbc49c72fc7e9b",
       "origin": "ai"
@@ -493,7 +493,7 @@
       "origin": "ai"
     },
     "dataList[id=841101].desc": {
-      "pl": "gdy ta jednostka zostaje usunięta, zwiększa [BloodDinner] o 30\nprzy pokonaniu przez Grzesznika tworzy Memories of the Dreaming Adventure",
+      "pl": "gdy ta jednostka zostaje usunięta, zwiększa [BloodDinner] o 30\nprzy pokonaniu przez Grzesznika tworzy Wspomnienia Śnionej Przygody",
       "kr_sha256": "bac475fdee8d01a252ce85cf431c8e7202df03dd18d7ea955dcbd79b4deda991",
       "en_sha256": "40c7d655376515f030d715d29b7f95251a6d88450b194e425cc413d5cab098a6",
       "origin": "ai"
@@ -517,7 +517,7 @@
       "origin": "ai"
     },
     "dataList[id=841103].desc": {
-      "pl": "jeżeli ta jednostka ma [Precarious], Memories of the Dreaming Adventure nie zostaną utworzone przy śmierci",
+      "pl": "jeżeli ta jednostka ma [Precarious], Wspomnienia Śnionej Przygody nie zostaną utworzone przy śmierci",
       "kr_sha256": "4cad32235be96b7a4dbfe736a1329421227871b330f9c976f0614f8b5d14ca92",
       "en_sha256": "c39aee0b5beb2dfe423bfb3bc76312af6203d0313cf478f5bf7023b944509728",
       "origin": "ai"

@@ -169,7 +169,7 @@
       "origin": "ai"
     },
     "dataList[id=971123].options[#2].message": {
-      "pl": "Ofiarujemy Sword Sharpened with Tears.\n<size=75%><color=#a16a3b>Wybór odblokowany z podarkiem E.G.O \"Sword Sharpened with Tears\"</color></size>",
+      "pl": "Ofiarujemy Miecz Hartowany Łzami.\n<size=75%><color=#a16a3b>Wybór odblokowany z podarkiem E.G.O \"Miecz Hartowany Łzami\"</color></size>",
       "kr_sha256": "2bab5891daa6380253857c0c9b4a7875b97a5241353461b810a6fee738fdb45c",
       "en_sha256": "340a4ee5f2c1a6efd17462376a2ba9be1b142dffeceb8c7a96fc0b9e205339f5",
       "origin": "ai"
@@ -187,7 +187,7 @@
       "origin": "ai"
     },
     "dataList[id=971124].desc": {
-      "pl": "Nad eleganckimi, staroświeckimi drzwiami wisi szyld \"Wedge Office\".\n\nOstrożnie pukamy; drzwi otwierają dwie drobne Fixerki.\n\n\"Przybyliście, by dać nam kontrakt?\"\n\"Czy to sposób, by zwracać się do gościa? Powinno być kulturalniej.\"\n\"No zaczynajcie. To co mam powiedzieć?\"\n\"<i>Czy mogę zapytać</i>, czy przybywacie </i>zlecić</i> kontrakt?\"\n\"... Co w tym miałoby być bardziej 'kulturalne'?\"\n\"Nazywa się to 'tonem profesjonalnym'. Jak można być tak ślepym?\"\n\nGdy dwie Fixerki, wyglądające jak bliźniaczki, sprzeczkają się między sobą, z tylnego pokoju wychodzi mężczyzna w schludnym czarnym płaszczu, by nas powitać.\n\n\"Nie sądzę, byśmy się znali. Nie wyglądacie na klientów z zleceniem... Szukacie pracy?\"",
+      "pl": "Nad eleganckimi, staroświeckimi drzwiami wisi szyld \"Biuro Klina\".\n\nOstrożnie pukamy; drzwi otwierają dwie drobne Fixerki.\n\n\"Przybyliście, by dać nam kontrakt?\"\n\"Czy to sposób, by zwracać się do gościa? Powinno być kulturalniej.\"\n\"No zaczynajcie. To co mam powiedzieć?\"\n\"<i>Czy mogę zapytać</i>, czy przybywacie </i>zlecić</i> kontrakt?\"\n\"... Co w tym miałoby być bardziej 'kulturalne'?\"\n\"Nazywa się to 'tonem profesjonalnym'. Jak można być tak ślepym?\"\n\nGdy dwie Fixerki, wyglądające jak bliźniaczki, sprzeczkają się między sobą, z tylnego pokoju wychodzi mężczyzna w schludnym czarnym płaszczu, by nas powitać.\n\n\"Nie sądzę, byśmy się znali. Nie wyglądacie na klientów z zleceniem... Szukacie pracy?\"",
       "kr_sha256": "ac66396a2e7e63a98a3e4e96641ff4473859458c3988d3ec72dfe423cd7e109c",
       "en_sha256": "91af3e6455c47c0e69f6a84600cd5bf479f3936f52a460e6e6994b64958d0ca2",
       "origin": "ai"

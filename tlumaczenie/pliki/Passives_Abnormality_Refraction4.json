@@ -97,7 +97,7 @@
       "origin": "ai"
     },
     "dataList[id=860501].desc": {
-      "pl": "jeżeli slot Umiejętności jest podpięty do „Master's Portrait”, przy ujawnieniu Portrait powstaje fala uderzeniowa w tym samym kolorze, co aura wokół „Master's Portrait”",
+      "pl": "jeżeli slot Umiejętności jest podpięty do „Portret Pana”, przy ujawnieniu Portrait powstaje fala uderzeniowa w tym samym kolorze, co aura wokół „Portret Pana”",
       "kr_sha256": "9716d693aa3f2c408e940f186ee8e7c522a1e888d0a96acfc943bdc9e7d99d34",
       "en_sha256": "6596c906e365bdffdad24c1005c079c7843819902763ab384caa8a7e74364bb3",
       "origin": "ai"
@@ -157,7 +157,7 @@
       "origin": "ai"
     },
     "dataList[id=860507].desc": {
-      "pl": "gdy Portrety są obecne, Odporność na Atrybuty i Typy Ataku maleje o 0.5, a jednostka zyskuje 8 [Protection].\njeżeli wrogowie pokonali „Master's Portrait”, nakłada [UninvitedGuest] na jednostkę, która je pokonała; następnie zyskuje 0.5 Odporności na Typy Ataku i 5 Wrażliwości na następną turę.",
+      "pl": "gdy Portrety są obecne, Odporność na Atrybuty i Typy Ataku maleje o 0.5, a jednostka zyskuje 8 [Protection].\njeżeli wrogowie pokonali „Portret Pana”, nakłada [UninvitedGuest] na jednostkę, która je pokonała; następnie zyskuje 0.5 Odporności na Typy Ataku i 5 Wrażliwości na następną turę.",
       "kr_sha256": "3e6fc2db0b8b9546e5e7f0858dea29257d92bfd53c3dde2ea9c70c509700dbdc",
       "en_sha256": "cddb040a9983152ca9fc734e61391d75d526acddfddeda158bbb53f43ac93803",
       "origin": "ai"
@@ -265,7 +265,7 @@
       "origin": "ai"
     },
     "dataList[id=862801].desc": {
-      "pl": "na koniec tury, nakłada 4 [ThundercloudFormation] Dreaming Electric Sheep w następnej turze.\njeżeli jednostka już ten efekt ma, nie nakłada kolejnego.",
+      "pl": "na koniec tury, nakłada 4 [ThundercloudFormation] na Śniącą Elektryczną Owcę w następnej turze.\njeżeli jednostka już ten efekt ma, nie nakłada kolejnego.",
       "kr_sha256": "95135e8f6efda5d5ae269960324fcdc2722ade6f64296a46cfeba612454545aa",
       "en_sha256": "d8828dd714c3d851eb09944f6f12823ab5145adbf955cf719ef3bafa52adde4c",
       "origin": "ai"
