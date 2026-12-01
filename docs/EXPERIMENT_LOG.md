@@ -2398,4 +2398,3 @@ ignorowanym `google_drive/stan_pracy/` (D-12), nie w Gicie.
   `test_cards_only_at_first_encounter`; testy 111/111.
 - **Wydanie:** Czytanki v32 (112 MD, `3 151 771` B, SHA-256 `3f4ec651…2e14`);
   patch v39 bez zmian.
-
