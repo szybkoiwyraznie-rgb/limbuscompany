@@ -13,7 +13,7 @@
       "origin": "ai"
     },
     "dataList[id=1123].panicName": {
-      "pl": "Biuro Świtu",
+      "pl": "Biuro Jutrzenka",
       "kr_sha256": "66f216aa28436977b6d6a4b78f286d88d47a112721d1e6b08136862968a74980",
       "en_sha256": "a91eb4b0f9898e739db1453e70a833cef94df8c299c897f8c8a0784ae8229fbe",
       "origin": "ai"
@@ -31,7 +31,7 @@
       "origin": "ai"
     },
     "dataList[id=1124].panicName": {
-      "pl": "Biuro Klina",
+      "pl": "Biuro Klin",
       "kr_sha256": "07fc5ca9213d2e2c13ff45beea36fee30ec827b8998babe72d21b0dabf3e8cbf",
       "en_sha256": "05ddbe5003ced79da2bef677a8ff8d2cbd72ae0e7312cba075e71fbc448343a7",
       "origin": "ai"

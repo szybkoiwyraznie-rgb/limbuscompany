@@ -157,7 +157,7 @@
       "en_sha256": "5771fa05333ecba358eb5a85f5558522ea4fd7103fde77a70b899ba20f01d591"
     },
     "dataList[id=40000901].desc": {
-      "pl": "Początek etapu: zyskuje [YellowHarpoon]\n\nPoczątek tury: jeżeli ta jednostka ma 0+ SP, a Piastun ze Środkowego Palca ma 2 [ReinforcedTattooSpider], zyskuje [YellowHarpoonSin]\n\nPrzy SP niższym niż 0 traci [YellowHarpoonSin]",
+      "pl": "Początek etapu: zyskuje [YellowHarpoon]\n\nPoczątek tury: jeżeli ta jednostka ma 0+ SP, a Ojciec Środkowego Palca ma 2 [ReinforcedTattooSpider], zyskuje [YellowHarpoonSin]\n\nPrzy SP niższym niż 0 traci [YellowHarpoonSin]",
       "kr_sha256": "b09cb5a60ff04262f468de9651157d1df4892884b3f6c8b89bb4bc8514cd42c2",
       "en_sha256": "eea2966c0bc25522e23bffa9767d5841c59a97f622ac324c3e921ca00339bbb6",
       "origin": "ai"
@@ -213,7 +213,7 @@
       "en_sha256": "848efc79cbd18276afb4b69199d46db7d1023888c7c3149341706f6bf7a849bd"
     },
     "dataList[id=40001002].desc": {
-      "pl": "Gdy Piastun ze Środkowego Palca ma Lævateinn, ta jednostka zyskuje [MosesSin] i każdej tury używa „Inhale Deep the Red Breath”\n\nJeżeli ta jednostka ma [MosesRedBreathCharge], nie przechodzi w Panikę\n\n<color=#ff6000><mark color=#ff000040><b><u>Koniec tury: przy 3 [MosesRedBreathCharge] używa potężnej Umiejętności</u></b></mark></color>",
+      "pl": "Gdy Ojciec Środkowego Palca ma Lævateinn, ta jednostka zyskuje [MosesSin] i każdej tury używa „Inhale Deep the Red Breath”\n\nJeżeli ta jednostka ma [MosesRedBreathCharge], nie przechodzi w Panikę\n\n<color=#ff6000><mark color=#ff000040><b><u>Koniec tury: przy 3 [MosesRedBreathCharge] używa potężnej Umiejętności</u></b></mark></color>",
       "kr_sha256": "8eeac9378896bda46bd7a03cf3d76fa79e64f9459ee91394e0bf9b0dcf17c96d",
       "en_sha256": "bae515662506d580bdeada57cc06ee799469067eb39fb5d9e1adaeb6e5f44e52",
       "origin": "ai"
@@ -336,7 +336,7 @@
       "en_sha256": "b3b7161ae3e8b1744718471b0e619491f957bbdc69004abce3dde9e3ffb9fca0"
     },
     "dataList[id=40001205].desc": {
-      "pl": "Gdy „Piastun z Kciuka - Valencina” ma [ObsessionAndGreed], ta jednostka zyskuje [VergiliusSin] w następnej turze",
+      "pl": "Gdy „Ojciec Kciuka - Valencina” ma [ObsessionAndGreed], ta jednostka zyskuje [VergiliusSin] w następnej turze",
       "kr_sha256": "dc031bdb289a0d8e24f4ed2836402b85022efe46ba5210119334a3be42d8240c",
       "en_sha256": "f07b76828c993c69f2e7e2458a3904535ea0180320091f235d83af2e4ea2d690",
       "origin": "ai"
@@ -398,7 +398,7 @@
       "origin": "ai"
     },
     "dataList[id=40001301].flavor": {
-      "pl": "W Drugiej Wojnie Dymów kluczową rolę odgrywały oddziały partyzanckie.\nNajwiększą postrachem były jednostki powietrznodesantowe, zrzucane wprost na teren operacji, które nieoczekiwianie odmieniały losy bitwy.\nDzięki technologiom takim jak Singularities of the Wings pojawiały się bez ostrzeżenia, natychmiast wykonywały zadanie, a po jego osiągnięciu znikwały bez śladu.\nSpośród nich „Abraxas Chariot” — obok „Descenders of 101 Doors” i „The Dimension Roamers” — należało do tych, które budziły najwięcej trwogi.",
+      "pl": "W Drugiej Wojnie Dymnej kluczową rolę odgrywały oddziały partyzanckie.\nNajwiększą postrachem były jednostki powietrznodesantowe, zrzucane wprost na teren operacji, które nieoczekiwianie odmieniały losy bitwy.\nDzięki technologiom takim jak Singularities of the Wings pojawiały się bez ostrzeżenia, natychmiast wykonywały zadanie, a po jego osiągnięciu znikwały bez śladu.\nSpośród nich „Abraxas Chariot” — obok „Descenders of 101 Doors” i „The Dimension Roamers” — należało do tych, które budziły najwięcej trwogi.",
       "kr_sha256": "3323c67b17e882e1df3972701eaae129dd7469cddb91658a8118a4a345714677",
       "en_sha256": "168113a1641e7404674cc186a6003c7b22eb1129a6f018db0ed241658bad9548",
       "origin": "ai"
@@ -415,7 +415,7 @@
       "origin": "ai"
     },
     "dataList[id=40001302].flavor": {
-      "pl": "Druga Wojna Dymów była konfliktem między ludźmi a ludźmi, którzy już nie wyglądali jak ludzie.",
+      "pl": "Druga Wojna Dymna była konfliktem między ludźmi a ludźmi, którzy już nie wyglądali jak ludzie.",
       "kr_sha256": "2db6b95b474fcb572ac957b3b02471dc47df5c5d03e133503d75053ae417080f",
       "en_sha256": "e6012e54a2d42770c0cce00b97f9949347becf096c4b862af63bc2f54b44f487",
       "origin": "ai"
@@ -482,7 +482,7 @@
       "origin": "ai"
     },
     "dataList[id=40001309].flavor": {
-      "pl": "Dym Drugiej Wojny nie różnił się istotnie od dymu z czasów Pierwszej — wdzierał się w umysł i zacierał osąd.\nPrzetrwać w Wojnie Dymów mógł tylko ten, kto nauczył się przyjmować dym jako część codzienności, tak naturalnie jak oddech.",
+      "pl": "Dym Drugiej Wojny nie różnił się istotnie od dymu z czasów Pierwszej — wdzierał się w umysł i zacierał osąd.\nPrzetrwać w Wojnie Dymnej mógł tylko ten, kto nauczył się przyjmować dym jako część codzienności, tak naturalnie jak oddech.",
       "kr_sha256": "2a02399990e42caa876d1d607b1162a569cdc28e5782af7446d6383b8ccb3487",
       "en_sha256": "0309f8b1faf8bc680ecb722729ddab606fb89e296c2782d014a1fa874981a4c5",
       "origin": "ai"

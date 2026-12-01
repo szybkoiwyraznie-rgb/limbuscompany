@@ -49,7 +49,7 @@
       "origin": "ai"
     },
     "dataList[id=863301].options[#0].message": {
-      "pl": "Ignorujemy ich.",
+      "pl": "Zignorować.",
       "kr_sha256": "910496dc298a31f95eba1ae6239ce9e375b13a79d7a664c166daed21f89f397a",
       "en_sha256": "003d041cefcaa4d2a964f85b0bff2a47614dbafa3cfeac70f3ceef730fc3ba2f",
       "origin": "ai"
@@ -109,7 +109,7 @@
       "origin": "ai"
     },
     "dataList[id=863301].options[#3].messageDesc": {
-      "pl": "Wybierz, by częściowo usunąć Krwawą Ucztę, podnieść Moc Ataku Anomalii i obniżyć jej Poziom Obrony",
+      "pl": "Wybierz, by częściowo usunąć Krwawą ucztę, podnieść Moc Ataku Anomalii i obniżyć jej Poziom Obrony",
       "kr_sha256": "9b2f3103accc4d709673f9d7eb78f3d32659c2b834ba86fd0a983b32e9afb9ca",
       "en_sha256": "46a8385808ea4d4e8693061f79ca1b40e85e95ef6e4fd5f87830cfe29542f3a4",
       "origin": "ai"

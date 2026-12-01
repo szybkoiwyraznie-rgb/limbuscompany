@@ -97,7 +97,7 @@
       "origin": "ai"
     },
     "dataList[id=UnitKeyword_DAWN].content": {
-      "pl": "Biuro Świtu",
+      "pl": "Biuro Jutrzenka",
       "kr_sha256": "66f216aa28436977b6d6a4b78f286d88d47a112721d1e6b08136862968a74980",
       "en_sha256": "a91eb4b0f9898e739db1453e70a833cef94df8c299c897f8c8a0784ae8229fbe",
       "origin": "ai"
@@ -109,7 +109,7 @@
       "origin": "ai"
     },
     "dataList[id=UnitKeyword_DEVYAT].content": {
-      "pl": "Stowarzyszenie Diewiat'",
+      "pl": "Stowarzyszenie Devyat'",
       "kr_sha256": "d30edc3768ba81749fe16f2b0a532e5ad0a19d61cfbe980e1f4889eb2e6b18c8",
       "en_sha256": "c3b5119c1234b6896e33264f4fe2910f2df07770e7ddb3269c57a8a559cb3ca8",
       "origin": "ai"
@@ -169,7 +169,7 @@
       "origin": "ai"
     },
     "dataList[id=UnitKeyword_FIXER].content": {
-      "pl": "Fikser",
+      "pl": "Fikserzy",
       "kr_sha256": "33bd340026548f3bc130a833485832a6a36d478fdff5d743e6499dcfb8d5b00b",
       "en_sha256": "3461c4f78c8ac0f15bcdadb4fba60a6ab5da6261bc4e0ad7aa5f443b899c0d98",
       "origin": "ai"
@@ -319,7 +319,7 @@
       "origin": "ai"
     },
     "dataList[id=UnitKeyword_NIGHTSTILETTO].content": {
-      "pl": "Nocne Szydła",
+      "pl": "Nocne szydło",
       "kr_sha256": "d8f0098876edec88f3490857becd9ad373315a3cc0d0a3162285d805d5baacc1",
       "en_sha256": "ed9e9a094b0059315d18d8cf7bd7cbc4aa5beb33e7d79e143d10392457bab359",
       "origin": "ai"
@@ -385,7 +385,7 @@
       "origin": "ai"
     },
     "dataList[id=UnitKeyword_RING_FINGER_PHYSICAL].content": {
-      "pl": "Szkoła Korporyzmu",
+      "pl": "Korporyzm",
       "kr_sha256": "8778733118aee101f83c7e32c2cb43efca8b38ff79bea04a750ee74321f5242c",
       "en_sha256": "df975f85e890b8dc3922668e40e44ab7600a49101ca422966755cb058de5e14e",
       "origin": "ai"
@@ -469,7 +469,7 @@
       "origin": "ai"
     },
     "dataList[id=UnitKeyword_WEDGE].content": {
-      "pl": "Biuro Klina",
+      "pl": "Biuro Klin",
       "kr_sha256": "07fc5ca9213d2e2c13ff45beea36fee30ec827b8998babe72d21b0dabf3e8cbf",
       "en_sha256": "05ddbe5003ced79da2bef677a8ff8d2cbd72ae0e7312cba075e71fbc448343a7",
       "origin": "ai"
@@ -481,7 +481,7 @@
       "origin": "ai"
     },
     "dataList[id=UnitKeyword_WILD_HUNT].content": {
-      "pl": "Dziki Gon",
+      "pl": "Wild Hunt",
       "kr_sha256": "a28edcf0ecc0462f8780017ee7b17bfc2b3f79c7d66fe82275065b06c4aacc32",
       "en_sha256": "ba587d058d24553b04fd27c79527c52d573b9493e61766a6883e2568d2aeb7d4",
       "origin": "ai"

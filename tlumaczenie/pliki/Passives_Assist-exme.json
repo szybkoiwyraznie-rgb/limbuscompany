@@ -24,7 +24,7 @@
       "origin": "ai"
     },
     "dataList[id=40003802].desc": {
-      "pl": "Koniec Umiejętności: zyskuje 1 [WindBlade] za każde 3 [Breath] (maks. 5, 2 razy na turę)\n\nKoniec Umiejętności ataku bazowego: przy 15+ [WindBlade] uruchamia na wrogu „Rozliczenie - Błękitny Falujący Płomień” (1 raz na turę)\n\nPo przegranej starciu Umiejętnością obrony, przy 3+ [Agility], do końca tej Umiejętności nie może zostać Przełamana przez obrażenia, a po trafieniu uruchamia na wrogu „Łamanie Kości” (2 razy na turę, poza wymuszonym Przełamaniem)",
+      "pl": "Koniec Umiejętności: zyskuje 1 [WindBlade] za każde 3 [Breath] (maks. 5, 2 razy na turę)\n\nKoniec Umiejętności ataku bazowego: przy 15+ [WindBlade] uruchamia na wrogu „Wyrównanie szans - Lśniący falisty płomień” (1 raz na turę)\n\nPo przegranej starciu Umiejętnością obrony, przy 3+ [Agility], do końca tej Umiejętności nie może zostać Przełamana przez obrażenia, a po trafieniu uruchamia na wrogu „Zmiażdżyć kości” (2 razy na turę, poza wymuszonym Przełamaniem)",
       "kr_sha256": "d45cfda51b66ba2e377acfe46f95eb57f89cb5eb23ecdfa4da1369f33d346fce",
       "en_sha256": "2042c8fc7097b915e42364761cb12f6d8e69167afbee23a81190c763275502f8",
       "origin": "ai"

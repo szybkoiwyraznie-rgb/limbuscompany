@@ -1431,7 +1431,7 @@
       "origin": "ai"
     },
     "dataList[id=951904].levelList[level=1].desc": {
-      "pl": "[WhenUse] zużywa wszystkie Liczniki [Charge]\n[DefeatDuel] odsłania Serce Mieszkańca Miasteczka w następnej turze",
+      "pl": "[WhenUse] zużywa wszystkie Liczniki [Charge]\n[DefeatDuel] odsłania Serce Mieszkańców Miasteczka w następnej turze",
       "kr_sha256": "34484495aea72f38f18026f446dee75826dd9020a2d613a33b17991ea8437262",
       "en_sha256": "618b587aa82255b676687654e72527a7a9ab60de31c77f1868ce0462cb63d1f4",
       "origin": "ai"

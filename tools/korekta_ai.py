@@ -24,7 +24,9 @@ Tryby:
 * ``podmiany`` — podmienia w tekstach AI stare formy nazw na formy Tłumacza jawną
   tabelą ``--podmiany`` (TSV: zakres KR, wzorzec regex, zamiana, uwaga): reguła działa
   tylko na wpisach, których KR zawiera ``zakres KR`` (``*`` = bez ograniczenia, ``=KR`` = KR
-  dokładnie równy, ``@ścieżka`` = plik logiczny zaczyna się od ``ścieżka``), np.
+  dokładnie równy, ``@ścieżka`` = plik logiczny zaczyna się od ``ścieżka``, ``^plik :: adres`` =
+  dokładnie ten wpis, jak w linii ``źródło:`` zwrotek; warunki można łączyć `` & ``, negować ``!``,
+  a alternatywy podawać `` | ``, np. ``화상 | [Combustion] & !@StoryData/``), np.
   ``paczki_ai/K06_nazwy_tlumacza_w_tekstach.tsv`` (E-093),
   ``paczki_ai/K07_cudzyslowy_komentatorow.tsv`` (E-094).
 
@@ -337,16 +339,45 @@ def load_substitutions(path: Path) -> list[tuple[str, re.Pattern, str, str]]:
     return rules
 
 
-def apply_substitutions(pl: str, kr: str, rules, counts: collections.Counter, logical: str = "") -> str:
+def _cond_match(cond: str, kr: str, logical: str, addr: str | None) -> bool:
+    """Jeden warunek zakresu; ``addr``/``kr`` = None → sprawdzenie wstępne dla całego pliku."""
+    if cond.startswith("!"):
+        inner = cond[1:]
+        if addr is None and not inner.startswith("@"):
+            return True  # negacji warunku KR nie da się rozstrzygnąć dla całego pliku
+        return not _cond_match(inner, kr, logical, addr)
+    if cond.startswith("^"):
+        if addr is None:
+            return cond[1:].startswith(logical + " :: ")
+        return cond[1:] == f"{logical} :: {addr}"
+    if cond.startswith("@"):
+        return logical.startswith(cond[1:])
+    if cond.startswith("="):
+        return cond[1:] in kr if addr is None else cond[1:] == kr.strip()
+    return cond == "*" or cond in kr
+
+
+def scope_match(scope: str, kr: str, logical: str, addr: str | None) -> bool:
+    """Zakres reguły: warunki rozdzielone `` & `` (wszystkie muszą być spełnione), ``!`` = negacja,
+    alternatywy w warunku KR rozdzielone `` | ``."""
+    for cond in scope.split(" & "):
+        alts = cond.split(" | ")
+        if not any(_cond_match(c, kr, logical, addr) for c in alts):
+            return False
+    return True
+
+
+def rules_for_file(rules, logical: str, kr_texts) -> list:
+    """Reguły, które mogą zadziałać w pliku ``logical`` (przyspieszenie; kolejność zachowana)."""
+    kr_all = "\n".join(kr_texts)
+    return [rule for rule in rules if scope_match(rule[0], kr_all, logical, None)]
+
+
+def apply_substitutions(pl: str, kr: str, rules, counts: collections.Counter, logical: str = "",
+                        addr: str = "") -> str:
     new = pl
     for scope, pattern, repl, _ in rules:
-        if scope.startswith("@"):
-            if not logical.startswith(scope[1:]):
-                continue
-        elif scope.startswith("="):
-            if scope[1:] != kr.strip():
-                continue
-        elif scope != "*" and scope not in kr:
+        if not scope_match(scope, kr, logical, addr):
             continue
         new, n = pattern.subn(repl, new)
         if n:
@@ -422,6 +453,7 @@ def main(argv: list[str] | None = None) -> int:
             doc = json.loads(f.read_text(encoding="utf-8"))
             entries = doc["entries"]
             kr_map = en_map = None
+            file_rules = None
             dirty = False
             for addr, entry in entries.items():
                 if entry.get("origin") != "ai" or (logical, addr) in protected:
@@ -430,7 +462,9 @@ def main(argv: list[str] | None = None) -> int:
                     kr_map, en_map = load_sources(snapshot, logical)
                 kr, en, pl = kr_map.get(addr, ""), en_map.get(addr, ""), entry["pl"]
                 if args.tryb == "podmiany":
-                    new = apply_substitutions(pl, kr, subst, counts, logical)
+                    if file_rules is None:
+                        file_rules = rules_for_file(subst, logical, kr_map.values())
+                    new = apply_substitutions(pl, kr, file_rules, counts, logical, addr)
                 elif args.tryb == "mapa":
                     new = pl
                     if pl.strip() == en.strip() and (kr.strip(), en.strip()) in mapping:

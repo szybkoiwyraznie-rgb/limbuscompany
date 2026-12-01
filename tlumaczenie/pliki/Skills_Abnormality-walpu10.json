@@ -755,7 +755,7 @@
       "en_sha256": "96a241f4ae02ff1f4e0e94fe7c0e22b6b0721f20201179edebb6197a4f0575d3"
     },
     "dataList[id=158304].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[ComboSkill]: Biuro Klina[TabExplain] Fikser Pamela",
+      "pl": "[ComboSkill]: Biuro Klin[TabExplain] Fikser Pamela",
       "kr_sha256": "1d9792a0918dc98a79639bbc15a56a822c1a48c261eaace1a85ed0fd8ca1d990",
       "en_sha256": "3cf4b0097fc29b1d201b80eb79e3fb0bcc91cae84079be7fa14032a9c0b26053",
       "origin": "ai"
@@ -779,7 +779,7 @@
       "origin": "ai"
     },
     "dataList[id=158304].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
-      "pl": "[ComboSkill]: Biuro Klina[TabExplain] Fikser Pameli",
+      "pl": "[ComboSkill]: Biuro Klin[TabExplain] Fikser Pameli",
       "kr_sha256": "8fcd4bdd251af652c936b32e3b41e83d66328c68061a6ece854c9c0cddfe33d6",
       "en_sha256": "4da7798c7c91e8d9cb81f43df00a2856942d24829bba80a178d39ad35fc80079",
       "origin": "ai"
@@ -821,7 +821,7 @@
       "origin": "ai"
     },
     "dataList[id=158304].levelList[level=1].desc": {
-      "pl": "zadaje +30% obrażeń za każdego celu ataku poniżej Wagi Ataku tej Umiejętności\n[WhenUse]\n- zwiększa Licznik [Breath] o 3\n- <color=#ff6000><mark color=#ff000040><b><u>zwiększa Wagę Ataku o liczbę pozostałych działających sojuszników Biura Klina</color></mark></b></u> (maks. 2)\n[EndSkill]\n- zużywa 25 [WalpuTenComboWedge] na sobie\n- zyskuje w następnej turze [WalpuTenComboWedge] równe (liczba niewykorzystanych monet x 5)\n- nakłada 1 [PenetrateResultUp] w następnej turze pozostałym sojusznikom Biura Klina",
+      "pl": "zadaje +30% obrażeń za każdego celu ataku poniżej Wagi Ataku tej Umiejętności\n[WhenUse]\n- zwiększa Licznik [Breath] o 3\n- <color=#ff6000><mark color=#ff000040><b><u>zwiększa Wagę Ataku o liczbę pozostałych działających sojuszników Biura Klin</color></mark></b></u> (maks. 2)\n[EndSkill]\n- zużywa 25 [WalpuTenComboWedge] na sobie\n- zyskuje w następnej turze [WalpuTenComboWedge] równe (liczba niewykorzystanych monet x 5)\n- nakłada 1 [PenetrateResultUp] w następnej turze pozostałym sojusznikom Biura Klin",
       "kr_sha256": "89843992b25ca4b201ff2ff67c3568da400792982d17244708518e7b6cb33cc0",
       "en_sha256": "cda14831645283bba95f63970ec644a5c7639c3ca77fa0f10d5309f7ba5c61d4",
       "origin": "ai"
@@ -914,7 +914,7 @@
       "origin": "ai"
     },
     "dataList[id=158401].levelList[level=1].desc": {
-      "pl": "[WhenUse] Moc Końcowa +1 za każde 4 (suma Mocy [Breath] na sobie i Mocy [Vibration] na celu) (maks. 3)\n[WhenUse] zyskuje 2 [Breath]\n[WhenUse] <color=#ff6000><mark color=#ff000040><b><u>[ComboSkill]: Biuro Klina[TabExplain] Fikser Pamela</color></mark></b></u> (1 raz na turę)\n- zyskuje 1 [WalpuTenBattleFieldKnow]\n- ponownie używa ostatniej monety (1 raz na Umiejętność)",
+      "pl": "[WhenUse] Moc Końcowa +1 za każde 4 (suma Mocy [Breath] na sobie i Mocy [Vibration] na celu) (maks. 3)\n[WhenUse] zyskuje 2 [Breath]\n[WhenUse] <color=#ff6000><mark color=#ff000040><b><u>[ComboSkill]: Biuro Klin[TabExplain] Fikser Pamela</color></mark></b></u> (1 raz na turę)\n- zyskuje 1 [WalpuTenBattleFieldKnow]\n- ponownie używa ostatniej monety (1 raz na Umiejętność)",
       "kr_sha256": "8c6834de7248c9959393c0632e5db85dea6c40489efcc3a11c05a37e3686e921",
       "en_sha256": "cc53b9cb0ed68bec1870faa64a0a886b81c8b0c09d7137b8ede286317f142e96",
       "origin": "ai"
@@ -1002,7 +1002,7 @@
       "origin": "ai"
     },
     "dataList[id=158403].levelList[level=1].desc": {
-      "pl": "[WhenUse] przy 6+ (suma Mocy [Breath] na sobie i Mocy [Vibration] na celu), Moc Monet +1\n[WhenUse] zyskuje 2 [Breath]\n[WhenUse] <color=#ff6000><mark color=#ff000040><b><u>[ComboSkill]: Biuro Klina[TabExplain] Fikser Pamela</color></mark></b></u> (1 raz na turę)\n- zyskuje 1 [WalpuTenBattleFieldKnow]\n- zadaje +30% obrażeń",
+      "pl": "[WhenUse] przy 6+ (suma Mocy [Breath] na sobie i Mocy [Vibration] na celu), Moc Monet +1\n[WhenUse] zyskuje 2 [Breath]\n[WhenUse] <color=#ff6000><mark color=#ff000040><b><u>[ComboSkill]: Biuro Klin[TabExplain] Fikser Pamela</color></mark></b></u> (1 raz na turę)\n- zyskuje 1 [WalpuTenBattleFieldKnow]\n- zadaje +30% obrażeń",
       "kr_sha256": "3a1ce5a4353dab7f2f1937aca4ddb750e852bcd7d32a872c04174f3f4947139e",
       "en_sha256": "2457e848d021facdd25a41f77e2d5b0ba51c85313da1e30991d762c6aaa7a09d",
       "origin": "ai"
@@ -1067,7 +1067,7 @@
       "origin": "ai"
     },
     "dataList[id=158404].levelList[level=1].desc": {
-      "pl": "Moc Starcia +1 za każde [WalpuTenWedgeMarkSilver] na celu (maks. 5)\n[WhenUse] przy 6+ (suma Mocy [Breath] na sobie i Mocy [Vibration] na celu), Moc Monet +1\n[WhenUse] zyskuje 2 [Breath]\n[WhenUse] wszystkie monety tej Umiejętności zmieniają się w [SuperCoin]y\n[WhenUse] <color=#ff6000><mark color=#ff000040><b><u>[ComboSkill]: Biuro Klina[TabExplain] Fikser Pamela</color></mark></b></u> (1 raz na turę)\n- zyskuje 1 [WalpuTenBattleFieldKnow]\n- zadaje +30% obrażeń\n[EndSkill] zużywa wszystkie [WalpuTenWedgeMarkSilver] celu",
+      "pl": "Moc Starcia +1 za każde [WalpuTenWedgeMarkSilver] na celu (maks. 5)\n[WhenUse] przy 6+ (suma Mocy [Breath] na sobie i Mocy [Vibration] na celu), Moc Monet +1\n[WhenUse] zyskuje 2 [Breath]\n[WhenUse] wszystkie monety tej Umiejętności zmieniają się w [SuperCoin]y\n[WhenUse] <color=#ff6000><mark color=#ff000040><b><u>[ComboSkill]: Biuro Klin[TabExplain] Fikser Pamela</color></mark></b></u> (1 raz na turę)\n- zyskuje 1 [WalpuTenBattleFieldKnow]\n- zadaje +30% obrażeń\n[EndSkill] zużywa wszystkie [WalpuTenWedgeMarkSilver] celu",
       "kr_sha256": "4de72507a4b54f430ecdb1e82159154d1fa054e3f357e77c78a1d261decff2c3",
       "en_sha256": "a9492a7717208d97254bd1e90eef38dce0c879fc0477c5cae0ba6a8ef2ab497a",
       "origin": "ai"
@@ -1101,7 +1101,7 @@
       "origin": "ai"
     },
     "dataList[id=158501].levelList[level=1].desc": {
-      "pl": "[WhenUse] Moc Końcowa +1 za każde 4 (suma Mocy [Breath] na sobie i Mocy [Vibration] na celu) (maks. 3)\n[WhenUse] zyskuje 4 [Breath]\n[WhenUse] <color=#ff6000><mark color=#ff000040><b><u>[ComboSkill]: Biuro Klina[TabExplain] Fikser Pameli</color></mark></b></u> (1 raz na turę)\n- zyskuje 1 [WalpuTenBattleFieldKnow]\n- ponownie używa ostatniej monety (1 raz na Umiejętność)\n[WinDuel] zyskuje w następnej turze 1 [PenetrateDamageUp] (1 raz na turę)\n[BeforeAttack] ostatnia moneta zyskuje Moc Końcowa +1 za każdy [WalpuTenBattleFieldKnow] na sobie (maks. 2)",
+      "pl": "[WhenUse] Moc Końcowa +1 za każde 4 (suma Mocy [Breath] na sobie i Mocy [Vibration] na celu) (maks. 3)\n[WhenUse] zyskuje 4 [Breath]\n[WhenUse] <color=#ff6000><mark color=#ff000040><b><u>[ComboSkill]: Biuro Klin[TabExplain] Fikser Pameli</color></mark></b></u> (1 raz na turę)\n- zyskuje 1 [WalpuTenBattleFieldKnow]\n- ponownie używa ostatniej monety (1 raz na Umiejętność)\n[WinDuel] zyskuje w następnej turze 1 [PenetrateDamageUp] (1 raz na turę)\n[BeforeAttack] ostatnia moneta zyskuje Moc Końcowa +1 za każdy [WalpuTenBattleFieldKnow] na sobie (maks. 2)",
       "kr_sha256": "a591258013f2e02123a9169b5d8fdfd643db0c0721871f11b25739a3b34622f2",
       "en_sha256": "f720e2e274164109df840158319949dd6fd75cf39e63f34f291b6d6b220855d1",
       "origin": "ai"
@@ -1171,7 +1171,7 @@
       "origin": "ai"
     },
     "dataList[id=158503].levelList[level=1].desc": {
-      "pl": "[WhenUse] przy 6+ (suma Mocy [Breath] na sobie i Mocy [Vibration] na celu), Moc Monet +1\n[WhenUse] zyskuje 2 [Breath]\n[WhenUse] <color=#ff6000><mark color=#ff000040><b><u>[ComboSkill]: Biuro Klina[TabExplain] Fikser Pameli</color></mark></b></u> (1 raz na turę)\n- zyskuje 1 [WalpuTenBattleFieldKnow]\n- zadaje +40% obrażeń\n[WinDuel] nakłada 2 [Vibration] na cel, po czym uruchamia [VibrationExplosion] i zmniejsza Licznik [Vibration] celu o 1\n[BeforeAttack] ostatnia moneta zyskuje Moc Końcowa +1 za każdy [WalpuTenBattleFieldKnow] na sobie (maks. 4)",
+      "pl": "[WhenUse] przy 6+ (suma Mocy [Breath] na sobie i Mocy [Vibration] na celu), Moc Monet +1\n[WhenUse] zyskuje 2 [Breath]\n[WhenUse] <color=#ff6000><mark color=#ff000040><b><u>[ComboSkill]: Biuro Klin[TabExplain] Fikser Pameli</color></mark></b></u> (1 raz na turę)\n- zyskuje 1 [WalpuTenBattleFieldKnow]\n- zadaje +40% obrażeń\n[WinDuel] nakłada 2 [Vibration] na cel, po czym uruchamia [VibrationExplosion] i zmniejsza Licznik [Vibration] celu o 1\n[BeforeAttack] ostatnia moneta zyskuje Moc Końcowa +1 za każdy [WalpuTenBattleFieldKnow] na sobie (maks. 4)",
       "kr_sha256": "a51973d68b514e10f050c84e9c76c45e31ec668f8f369914a0d6782d9099ab1f",
       "en_sha256": "5521e7c18128355363efd7fbac4f834fb544b35884b742c07e9b99f531c308db",
       "origin": "ai"
@@ -1218,7 +1218,7 @@
       "origin": "ai"
     },
     "dataList[id=158504].levelList[level=1].desc": {
-      "pl": "Moc Starcia +1 za każde [WalpuTenWedgeMarkGold] na celu (maks. 5)\n[WhenUse] przy 6+ (suma Mocy [Breath] na sobie i Mocy [Vibration] na celu), Moc Monet +1\n[WhenUse] zyskuje 2 [Breath]\n[WhenUse] wszystkie monety tej Umiejętności zmieniają się w [SuperCoin]y\n[WhenUse] <color=#ff6000><mark color=#ff000040><b><u>[ComboSkill]: Biuro Klina[TabExplain] Fikser Pameli</color></mark></b></u> (1 raz na turę)\n- zyskuje 1 [WalpuTenBattleFieldKnow]\n- zadaje +30% obrażeń\n[WinDuel] nakłada 4 [Vibration] na cel, po czym uruchamia [VibrationExplosion]\n[BeforeAttack] ostatnia moneta zyskuje Moc Końcowa +([WalpuTenBattleFieldKnow] na sobie + [WalpuTenWedgeMarkGold] na celu) (maks. 8)\n[EndSkill] zużywa wszystkie [WalpuTenWedgeMarkGold] celu",
+      "pl": "Moc Starcia +1 za każde [WalpuTenWedgeMarkGold] na celu (maks. 5)\n[WhenUse] przy 6+ (suma Mocy [Breath] na sobie i Mocy [Vibration] na celu), Moc Monet +1\n[WhenUse] zyskuje 2 [Breath]\n[WhenUse] wszystkie monety tej Umiejętności zmieniają się w [SuperCoin]y\n[WhenUse] <color=#ff6000><mark color=#ff000040><b><u>[ComboSkill]: Biuro Klin[TabExplain] Fikser Pameli</color></mark></b></u> (1 raz na turę)\n- zyskuje 1 [WalpuTenBattleFieldKnow]\n- zadaje +30% obrażeń\n[WinDuel] nakłada 4 [Vibration] na cel, po czym uruchamia [VibrationExplosion]\n[BeforeAttack] ostatnia moneta zyskuje Moc Końcowa +([WalpuTenBattleFieldKnow] na sobie + [WalpuTenWedgeMarkGold] na celu) (maks. 8)\n[EndSkill] zużywa wszystkie [WalpuTenWedgeMarkGold] celu",
       "kr_sha256": "fbf954aaf3a13b9df85407582ede760cc0d79d1576a92b9d05a1365a75b43c67",
       "en_sha256": "a717a7a8fd5618d82afc28e6110cd841094bbeb1b7bbe569b7e8758cb42cb1f2",
       "origin": "ai"

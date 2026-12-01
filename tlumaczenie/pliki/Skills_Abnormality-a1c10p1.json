@@ -742,7 +742,7 @@
       "origin": "ai"
     },
     "dataList[id=147505].levelList[level=1].desc": {
-      "pl": "Umiejętność wyłącznie dla [SupportProtect]\n[DefeatDuel] zyskuje 5 [Vulnerable]\n<color=#ff6000><mark=#ff000040><b><u>[EndSkillAll] jeżeli ta jednostka żyje, Sous Chef używa „Zbieram składniki, rozumiecie?” na tej jednostce</u></b></mark></color>\n(nie uruchamia się, jeżeli Sous Chef jest w stanie Przełamania)",
+      "pl": "Umiejętność wyłącznie dla [SupportProtect]\n[DefeatDuel] zyskuje 5 [Vulnerable]\n<color=#ff6000><mark=#ff000040><b><u>[EndSkillAll] jeżeli ta jednostka żyje, Sous Chef używa „Zbieram składniki, słyszysz?” na tej jednostce</u></b></mark></color>\n(nie uruchamia się, jeżeli Sous Chef jest w stanie Przełamania)",
       "kr_sha256": "38f713e42d2dcfc79d632cdb7abfeb9646c50b752ed5597ba3dd3b1ceacc1e42",
       "en_sha256": "3d8d9842545ff195d4966fa726d5a8519faead8a3a2efa7220bc0959fcb8f8b3",
       "origin": "ai"

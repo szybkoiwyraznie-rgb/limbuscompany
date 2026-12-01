@@ -199,7 +199,7 @@
       "origin": "ai"
     },
     "dataList[id=EgoErodeReplica].name": {
-      "pl": "Korozja E.G.O - Korporacja N",
+      "pl": "Korozja E.G.O - N Corp.",
       "kr_sha256": "873de636d54cfc22078d17de42ebdf1c2a167ff1accd7b0920f9df9f53a62cbd",
       "en_sha256": "7307a2a02bac1ea80c12cbbb508fbcc29b555433a398c266eea23fe73bb9a3f3",
       "origin": "ai"
@@ -433,7 +433,7 @@
       "origin": "ai"
     },
     "dataList[id=HugeIrritation].desc": {
-      "pl": "- Na początku tury zyskuje 1 Wzrost Obrażeń i 1 Wzrost Mocy za każde 15% brakującego HP (każdy maks. 5)\n- Umiejętności nakładają na wrogów o 3 więcej Siły Wstrząsu i +1 Licznika Wstrząsu\n- Jeżeli Szybkość tej jednostki jest o 3 lub więcej większa od Szybkości celu, zadaje +(różnica Szybkości x 5)% obrażeń (maks. 20%)\n- Ostatnie Monety „Podwójnego Cięcia - Wybuch” i „Potrójnego Cięcia - Wybuch” stają się Niezniszczalnymi Monetami",
+      "pl": "- Na początku tury zyskuje 1 Wzrost Obrażeń i 1 Wzrost Mocy za każde 15% brakującego HP (każdy maks. 5)\n- Umiejętności nakładają na wrogów o 3 więcej Siły Wstrząsu i +1 Licznika Wstrząsu\n- Jeżeli Szybkość tej jednostki jest o 3 lub więcej większa od Szybkości celu, zadaje +(różnica Szybkości x 5)% obrażeń (maks. 20%)\n- Ostatnie Monety „Podwójnego cięcia - Wybuch” i „Potrójnego ciosu - Wybuch” stają się Niezniszczalnymi Monetami",
       "kr_sha256": "5ad7e4650e8f3000105f11f657e113e6a08a33b75f5258cdbc11913f62d32984",
       "en_sha256": "3c480a377e8a782c5f8318a9a2de7cf2e7f72e620bd9ad2699f5373d9f63304d",
       "origin": "ai"
@@ -457,7 +457,7 @@
       "origin": "ai"
     },
     "dataList[id=Irritation].desc": {
-      "pl": "- Na początku tury zyskuje 1 Wzrost Obrażeń i 1 Wzrost Mocy za każde 20% brakującego HP (każdy maks. 3)\n- Umiejętności nakładają na wrogów o 2 więcej Siły Wstrząsu\n- Jeżeli Szybkość tej jednostki jest o 3 lub więcej większa od Szybkości celu, zadaje +(różnica Szybkości x 5)% obrażeń (maks. 20%)\n- Ostatnia Moneta „Potrójnego Cięcia - Wybuch” staje się Niezniszczalną Monetą\n- Przy określonym wzorcu ten buff zmienia się w Shin (心) - Gwiazdę Tiantui [天退星]",
+      "pl": "- Na początku tury zyskuje 1 Wzrost Obrażeń i 1 Wzrost Mocy za każde 20% brakującego HP (każdy maks. 3)\n- Umiejętności nakładają na wrogów o 2 więcej Siły Wstrząsu\n- Jeżeli Szybkość tej jednostki jest o 3 lub więcej większa od Szybkości celu, zadaje +(różnica Szybkości x 5)% obrażeń (maks. 20%)\n- Ostatnia Moneta „Potrójnego ciosu - Wybuch” staje się Niezniszczalną Monetą\n- Przy określonym wzorcu ten buff zmienia się w Shin (心) - Gwiazdę Tiantui [天退星]",
       "kr_sha256": "703e345b4e97374a11575381d3205db17b34c221230b238007c79ff24ef20a64",
       "en_sha256": "6e327c89f4674e2e37e2fa03c997bbdd9f9d830dde774924e320eb4e2f69ab19",
       "origin": "ai"
@@ -583,7 +583,7 @@
       "origin": "ai"
     },
     "dataList[id=OutpouringAnger].name": {
-      "pl": "Ostatnie Zrywy",
+      "pl": "Ostatni zryw",
       "kr_sha256": "5b8ccbebe952e051896405353f1be4bf098a2d906abccc5dd5fba13696b0919c",
       "en_sha256": "9c6aa95845a73edcec9a9568deba187100fbe690f0a6dfcc010810f04e6a9245",
       "origin": "ai"

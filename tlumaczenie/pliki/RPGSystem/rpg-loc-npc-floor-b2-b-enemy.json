@@ -7,7 +7,7 @@
       "origin": "ai"
     },
     "dataList[key=N202203].displayName": {
-      "pl": "Pracownik Le Noir",
+      "pl": "Sprzedawca Le Noir",
       "kr_sha256": "9c276a618eca19b6e8cf4a9edb70a13fde7830bac1a4d245f456a53b789feec5",
       "en_sha256": "b65be5f49f08d9b287aae5587aca25daa5447dca4039ab44335896edad325c76",
       "origin": "ai"
@@ -25,7 +25,7 @@
       "origin": "ai"
     },
     "dataList[key=N202207].displayName": {
-      "pl": "Pracownik Le Noir",
+      "pl": "Sprzedawca Le Noir",
       "kr_sha256": "9c276a618eca19b6e8cf4a9edb70a13fde7830bac1a4d245f456a53b789feec5",
       "en_sha256": "b65be5f49f08d9b287aae5587aca25daa5447dca4039ab44335896edad325c76",
       "origin": "ai"
@@ -85,7 +85,7 @@
       "origin": "ai"
     },
     "dataList[key=N202272].displayName": {
-      "pl": "Rozwścieczony Pracownik Le Noir",
+      "pl": "Rozwścieczony Sprzedawca Le Noir",
       "kr_sha256": "3ef2b9c9245e2173259f68ad4e847f242c2d40b939d4f75d98a6a8099504a8e3",
       "en_sha256": "305c8e568441274eb155c660f5142e13cc66b8c07f42d2cc864b73c81b9f3c37",
       "origin": "ai"
@@ -127,7 +127,7 @@
       "origin": "ai"
     },
     "dataList[key=N202279].displayName": {
-      "pl": "Rozwścieczony Pracownik Le Noir",
+      "pl": "Rozwścieczony Sprzedawca Le Noir",
       "kr_sha256": "3ef2b9c9245e2173259f68ad4e847f242c2d40b939d4f75d98a6a8099504a8e3",
       "en_sha256": "305c8e568441274eb155c660f5142e13cc66b8c07f42d2cc864b73c81b9f3c37",
       "origin": "ai"

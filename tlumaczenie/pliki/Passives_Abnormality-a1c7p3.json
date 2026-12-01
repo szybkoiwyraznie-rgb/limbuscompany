@@ -183,7 +183,7 @@
       "en_sha256": "534500ad642190fed48b5b5f3938b942bd3278f883eddb4ec2d0a1c77c4b0f18"
     },
     "dataList[id=837903].desc": {
-      "pl": "jeżeli Przełamanie nastąpiło przez efekt końca tury „Smutny Uścisk”, na Początku następnej tury zyskuje 10 [FaintMemory]",
+      "pl": "jeżeli Przełamanie nastąpiło przez efekt końca tury „Smutny uścisk”, na Początku następnej tury zyskuje 10 [FaintMemory]",
       "kr_sha256": "0a28a1a8a1df65cdd92da8ed2218f4935d385f23de49b9fa87db11db9bcdfe0d",
       "en_sha256": "a21a19b9a54054b440a18c51d413d81246416d0e35f6605fc9dbc49c72fc7e9b",
       "origin": "ai"
@@ -453,7 +453,7 @@
       "en_sha256": "18a59980326b6ed33ba1b6080881cbda6a9d2d81085310aafda7710a00e7a85c"
     },
     "dataList[id=841101].desc": {
-      "pl": "gdy ta jednostka zostaje usunięta, zwiększa [BloodDinner] o 30\nprzy pokonaniu przez Grzesznika tworzy Wspomnienia Śnionej Przygody",
+      "pl": "gdy ta jednostka zostaje usunięta, zwiększa [BloodDinner] o 30\nprzy pokonaniu przez Grzesznika tworzy Wspomnienia Wyśnionej Przygody",
       "kr_sha256": "bac475fdee8d01a252ce85cf431c8e7202df03dd18d7ea955dcbd79b4deda991",
       "en_sha256": "40c7d655376515f030d715d29b7f95251a6d88450b194e425cc413d5cab098a6",
       "origin": "ai"
@@ -475,7 +475,7 @@
       "en_sha256": "c1e28de23d1c23fcb95e3340d5ffe0ffe27355c950f7f02ce7c4b25fd1cc52d2"
     },
     "dataList[id=841103].desc": {
-      "pl": "jeżeli ta jednostka ma [Precarious], Wspomnienia Śnionej Przygody nie zostaną utworzone przy śmierci",
+      "pl": "jeżeli ta jednostka ma [Precarious], Wspomnienia Wyśnionej Przygody nie zostaną utworzone przy śmierci",
       "kr_sha256": "4cad32235be96b7a4dbfe736a1329421227871b330f9c976f0614f8b5d14ca92",
       "en_sha256": "c39aee0b5beb2dfe423bfb3bc76312af6203d0313cf478f5bf7023b944509728",
       "origin": "ai"

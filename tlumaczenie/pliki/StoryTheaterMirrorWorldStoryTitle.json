@@ -77,7 +77,7 @@
       "origin": "ai"
     },
     "dataList[id=MirrorWorld_Story_Title_P10115].content": {
-      "pl": "Dom Pająków — Piastun ze Wskaziciela: historia Yi Sanga",
+      "pl": "Dom Pająków — Ojciec Wskaziciela: historia Yi Sanga",
       "kr_sha256": "92970eabdf2ffa3be7cf6795b065f1a7b0b2ace93c2a858dc64c590d489b774c",
       "en_sha256": "591ba5613be50448eb7d90b41f41353842766694e621fa28c29585f1d443d7a6",
       "origin": "ai"
@@ -170,13 +170,13 @@
       "origin": "ai"
     },
     "dataList[id=MirrorWorld_Story_Title_P10215].content": {
-      "pl": "Dom Pająków — Uczennica z Serdecznego Palca: historia Faust",
+      "pl": "Dom Pająków — Uczennica Serdecznego Palca: historia Faust",
       "kr_sha256": "ee9b204534b765cf4f32abdff87245d82d27a18558f9731c9fc65c23e1666d86",
       "en_sha256": "53108823fa381bc0fd54498f303869809935c2b18467b43506f896a6fa90626a",
       "origin": "ai"
     },
     "dataList[id=MirrorWorld_Story_Title_P10216].content": {
-      "pl": "Fikserka Biura Świtu: historia Faust",
+      "pl": "Fikserka Biura Jutrzenka: historia Faust",
       "kr_sha256": "d3362ef7c52422b889a441067eb6f18c3722723d6f3850c5c97cad62acbfdd45",
       "en_sha256": "849e3ee41d1adba19582b4c96283ae882fdcdaccb98cd84801d8e34387f207f1",
       "origin": "ai"
@@ -263,7 +263,7 @@
       "origin": "ai"
     },
     "dataList[id=MirrorWorld_Story_Title_P10316].content": {
-      "pl": "Fikserka Biura Klina: historia Don Quixote",
+      "pl": "Fikserka Biura Klin: historia Don Quixote",
       "kr_sha256": "6d5ab6541ee8ea22ffedceba43850e38f6ab767dc7750d9021c65326f4c6d3f1",
       "en_sha256": "8aeccf1a01a229581f8d23778d25f279edbc251d0e54c638af2106848a19f82e",
       "origin": "ai"
@@ -389,7 +389,7 @@
       "origin": "ai"
     },
     "dataList[id=MirrorWorld_Story_Title_P10508].content": {
-      "pl": "Mentor Rodu Ostrza: historia Meursaulta",
+      "pl": "Przywódca Rodu Ostrza: historia Meursaulta",
       "kr_sha256": "ce3efcde6c7d4074b0ff8b13ad77e2fa45968b88b7fd585c2c718480dd04d78b",
       "en_sha256": "26fac6e93bd8d9b62b2306504b9eaac1352d02c491a9a5ccfd916747bafb8b7c",
       "origin": "ai"
@@ -506,7 +506,7 @@
       "origin": "ai"
     },
     "dataList[id=MirrorWorld_Story_Title_P10614].content": {
-      "pl": "Dom Pająków — Piastun z Serdecznego Palca: historia Hong Lu",
+      "pl": "Dom Pająków — Ojciec Serdecznego Palca: historia Hong Lu",
       "kr_sha256": "48f89ebe3c1f9561b4d1ac7741cfc7b9cb846285d60f6aba8e5f236297a6441c",
       "en_sha256": "cc17e4fd2686c4ce4cbd0ff7065960960b6dd50a00fdcdc202ab83025ce9f03b",
       "origin": "ai"
@@ -575,7 +575,7 @@
       "origin": "ai"
     },
     "dataList[id=MirrorWorld_Story_Title_P10710].content": {
-      "pl": "Dziki Gon: historia Heathcliffa",
+      "pl": "Wild Hunt: historia Heathcliffa",
       "kr_sha256": "9b1429cc40d92322d50ad5d70727665b3459d6b2be7c5966c0fae25a7e572dd8",
       "en_sha256": "a24c9fb825e4f21dfc740a24e14a6f56a67fbbedd19a7efb46e6cd113d6d12cc",
       "origin": "ai"
@@ -611,7 +611,7 @@
       "origin": "ai"
     },
     "dataList[id=MirrorWorld_Story_Title_P10716].content": {
-      "pl": "Dom Pająków — Uczeń z Kciuka: historia Heathcliffa",
+      "pl": "Dom Pająków — Uczeń Kciuka: historia Heathcliffa",
       "kr_sha256": "c53c028420fb9873edd51e3263434de0d640a5c23110aeb425d40fde9c264191",
       "en_sha256": "5184a62eb47b4388460826413bc93e46db6b110ea947f1da7e524014ed84a508",
       "origin": "ai"
@@ -692,7 +692,7 @@
       "origin": "ai"
     },
     "dataList[id=MirrorWorld_Story_Title_P10814].content": {
-      "pl": "Dom Pająków — Uczennica ze Środkowego Palca: historia Ishmael",
+      "pl": "Dom Pająków — Uczennica Środkowego Palca: historia Ishmael",
       "kr_sha256": "3e1c8003019dea909fc53cdf14820de79cee0e830dc7e73c31d331d987c48df7",
       "en_sha256": "783b2fcd6bc96f889a4c99541ce3071d27aa7aced0a00ec96dcb8463d37280c0",
       "origin": "ai"
@@ -841,7 +841,7 @@
       "origin": "ai"
     },
     "dataList[id=MirrorWorld_Story_Title_P11009].content": {
-      "pl": "Fikser Biura Świtu: historia Sinclaira",
+      "pl": "Fikser Biura Jutrzenka: historia Sinclaira",
       "kr_sha256": "4b8338e773c464858075355ab58a6b126bca9c8277dc8552b17c8a71d7df1df4",
       "en_sha256": "77e59144025b91864623c4d2abd44bad7e36dc296ba340a2d3e367950e94ed91",
       "origin": "ai"
@@ -877,7 +877,7 @@
       "origin": "ai"
     },
     "dataList[id=MirrorWorld_Story_Title_P11015].content": {
-      "pl": "Dom Pająków — Uczeń z Małego Palca: historia Sinclaira",
+      "pl": "Dom Pająków — Uczeń Małego Palca: historia Sinclaira",
       "kr_sha256": "599282defa874a05bb885b9475380161b1100e9f1ae91c42a28b6f2697cdd640",
       "en_sha256": "15919f3c23f0322b226c08c69e40ebfd91d3f3e0cdde1888203f24b9729154dd",
       "origin": "ai"
@@ -889,7 +889,7 @@
       "origin": "ai"
     },
     "dataList[id=MirrorWorld_Story_Title_P11017].content": {
-      "pl": "Fikser Biura Klina: historia Sinclaira",
+      "pl": "Fikser Biura Klin: historia Sinclaira",
       "kr_sha256": "c4ff105b0fe100b3b6a79ede9732f378c89afec771bb3f41eb7684c4774826c9",
       "en_sha256": "f9139a8f359a760c41771632a7a210981271d66be3bab07fc3a3613df3ff8a86",
       "origin": "ai"
@@ -976,7 +976,7 @@
       "origin": "ai"
     },
     "dataList[id=MirrorWorld_Story_Title_P11116].content": {
-      "pl": "Szefowa Biura Klina: historia Outis",
+      "pl": "Szefowa Biura Klin: historia Outis",
       "kr_sha256": "cecb2fead05bcdec9b928cad692f36c007dea5233da5e1401d6de3ed69df553f",
       "en_sha256": "098fc2f4732d2af924e0c1d48387005e8cb7efc7b2e05f83de8fc079cb92cac1",
       "origin": "ai"
@@ -1045,7 +1045,7 @@
       "origin": "ai"
     },
     "dataList[id=MirrorWorld_Story_Title_P11213].content": {
-      "pl": "Capitano Nocnych Szydeł: historia Gregora",
+      "pl": "Capitano Nocnego szydła: historia Gregora",
       "kr_sha256": "f804aaa1a1d0644345240570945e6b8cd0b1c7613233b51b73b9b98d05b1646c",
       "en_sha256": "5c3d2a99f8da9effca1e97e2fba7da70565e505fcc93896cf68abf8f754214dc",
       "origin": "ai"
@@ -1063,7 +1063,7 @@
       "origin": "ai"
     },
     "dataList[id=MirrorWorld_Story_Title_P11216].content": {
-      "pl": "Szef Biura Świtu: historia Gregora",
+      "pl": "Szef Biura Jutrzenka: historia Gregora",
       "kr_sha256": "723b26e47e60e4df83770642945675dbc8850eac69326a3036a3829f49378f06",
       "en_sha256": "086ee050fe473ead4b9a23c8216f8d3b26ba5a44a8a57f2be91b5cf634e8fdfe",
       "origin": "ai"

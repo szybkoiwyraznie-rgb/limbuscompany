@@ -193,7 +193,7 @@
       "origin": "ai"
     },
     "dataList[id=2035].desc": {
-      "pl": "Na początku tury uruchamia się, gdy jest co najmniej 3 Tożsamości Rodu Ostrza (liczone na polu).\n\nWszyscy sojusznicy zadają +50% obrażeń Cięcia.\n\nTożsamości Rodu Ostrza: Umiejętność 1 zyskuje Moc Monet +1; jeżeli ta Umiejętność ma jedną monetę, zyskuje Moc Monet +3.\n\n[Wyłącznie dla Mentor Rodu Ostrza Meursault] Umiejętność „Oddam Ciało” zyskuje Moc Końcową Starcia -12, Umiejętność „Łamanie Kości” zadaje +50% obrażeń.",
+      "pl": "Na początku tury uruchamia się, gdy jest co najmniej 3 Tożsamości Rodu Ostrza (liczone na polu).\n\nWszyscy sojusznicy zadają +50% obrażeń Cięcia.\n\nTożsamości Rodu Ostrza: Umiejętność 1 zyskuje Moc Monet +1; jeżeli ta Umiejętność ma jedną monetę, zyskuje Moc Monet +3.\n\n[Wyłącznie dla Przywódca Rodu Ostrza Meursault] Umiejętność „Oddam Ciało” zyskuje Moc Końcową Starcia -12, Umiejętność „Zmiażdżyć kości” zadaje +50% obrażeń.",
       "kr_sha256": "3fc755c3ebc3bf230e8ed1ab1fbf20fc6abeb64caeb9ef3533ca6f0006a6bbf5",
       "en_sha256": "fc055fe8aa13df1b66841753530252f812bdd983694e451d938d2c8e8c056405",
       "origin": "ai"
@@ -211,7 +211,7 @@
       "origin": "ai"
     },
     "dataList[id=2035].simpleDesc[abilityID=20352].simpleDesc": {
-      "pl": "Umiejętność „Oddam Ciało” zyskuje Moc Końcową Starcia -12, „Łamanie Kości” zadaje +50% obrażeń",
+      "pl": "Umiejętność „Oddam Ciało” zyskuje Moc Końcową Starcia -12, „Zmiażdżyć kości” zadaje +50% obrażeń",
       "kr_sha256": "486130d721dab2eb8d136dc39c5f9d22026ebb37c877c672da63145dbbd9d39d",
       "en_sha256": "b2c275dc4eb885d9009854381b2d063493e4b02c6076d09b4aa69f1baace0ba7",
       "origin": "ai"

@@ -102,7 +102,7 @@
       "en_sha256": "a98ea5e4966c3f5558e724144bba1639fac0482cf26b5ce73594f7f0d26225b1"
     },
     "dataList[id=147402].desc": {
-      "pl": "<color=#ff6000><mark=#ff000040><b><u>jeżeli ta jednostka ma [SapsareeCooking], używa na samym końcu tury Umiejętności „Ach! To czas mojego lunchu, rozumiecie?”</u></b></mark></color>\n(nie uruchamia się, jeżeli wszystkie inne cele zostały pokonane albo ta jednostka jest Przełamana)\nKoniec tury: jeżeli ta jednostka nie użyła Umiejętności „Ach! To czas mojego lunchu, rozumiecie?”, zyskuje 1 [SapsareeHungry]",
+      "pl": "<color=#ff6000><mark=#ff000040><b><u>jeżeli ta jednostka ma [SapsareeCooking], używa na samym końcu tury Umiejętności „Ach! Mam przerwę na posiłek, słyszysz?”</u></b></mark></color>\n(nie uruchamia się, jeżeli wszystkie inne cele zostały pokonane albo ta jednostka jest Przełamana)\nKoniec tury: jeżeli ta jednostka nie użyła Umiejętności „Ach! Mam przerwę na posiłek, słyszysz?”, zyskuje 1 [SapsareeHungry]",
       "kr_sha256": "a54ba51fbe3e538ec6ad955a2c458982d6cc2d2c40b53165d7e6c1c432a04e2f",
       "en_sha256": "f33711d1cb1267b10384e5749dfe047b2bfe24217e2a4dfb543f6c7adcf88edf",
       "origin": "ai"
@@ -204,7 +204,7 @@
       "en_sha256": "107af91f8f95716613ab6610589bfb88017c3e9125264d8f037ebb99793a368c"
     },
     "dataList[id=147503].desc": {
-      "pl": "Koniec tury: jeżeli Sous Chef nie użył Umiejętności „Ach! To czas mojego lunchu, rozumiecie?”, zyskuje 1 [SapsareeHungry]",
+      "pl": "Koniec tury: jeżeli Sous Chef nie użył Umiejętności „Ach! Mam przerwę na posiłek, słyszysz?”, zyskuje 1 [SapsareeHungry]",
       "kr_sha256": "a9e5a8ffeafd03361c30927b68311d8da2c42ab3dadb34b714988f1ec9a3d1db",
       "en_sha256": "c313791e979f277d79caf2147283030b5abe7a5fa378683ec6511597958e184d",
       "origin": "ai"
@@ -238,7 +238,7 @@
       "en_sha256": "5d87ebc1b418c0e64e6efbd28b96fd5e35effb79ea8de25567873ae0d86783c8"
     },
     "dataList[id=148102].desc": {
-      "pl": "Początek tury: uruchamia następujące efekty\n<color=#ff6000><mark=#ff000040><b><u>- jeżeli 1+ Grzeszników ma 10 [Wariness], zyskuje dodatkowy slot ataku i zakłada na tym slocie Umiejętność „Komunikat Ostrzegawczy”</u></b></mark></color>\n- nakłada 1 [Wariness] na wszystkich Grzeszników nieposiadających [ReliefSense]\n- zyskuje 1 [HorribleEat] za każdą Tożsamość mającą [HorribleTerror]\n\n<color=#ff6000><mark=#ff000040><b><u>przy trafieniu Umiejętnością Grzesznika,</u></b></mark></color> po zakończeniu ataku tej Umiejętności <color=#ff6000><mark=#ff000040><b><u>nakłada [Wariness]</u></b></mark></color> na tego Grzesznika w liczbie równej liczbie trafień tą Umiejętnością",
+      "pl": "Początek tury: uruchamia następujące efekty\n<color=#ff6000><mark=#ff000040><b><u>- jeżeli 1+ Grzeszników ma 10 [Wariness], zyskuje dodatkowy slot ataku i zakłada na tym slocie Umiejętność „Komunikat ostrzegawczy”</u></b></mark></color>\n- nakłada 1 [Wariness] na wszystkich Grzeszników nieposiadających [ReliefSense]\n- zyskuje 1 [HorribleEat] za każdą Tożsamość mającą [HorribleTerror]\n\n<color=#ff6000><mark=#ff000040><b><u>przy trafieniu Umiejętnością Grzesznika,</u></b></mark></color> po zakończeniu ataku tej Umiejętności <color=#ff6000><mark=#ff000040><b><u>nakłada [Wariness]</u></b></mark></color> na tego Grzesznika w liczbie równej liczbie trafień tą Umiejętnością",
       "kr_sha256": "396104f4b34c91a87317c212164f5b6b214baa8562f15a542162777086ae71bb",
       "en_sha256": "4a8237015cbcf2714b90d6b23ea3a7608dbd9cf4e9a61d73db75dccd990d4056",
       "origin": "ai"
@@ -255,7 +255,7 @@
       "en_sha256": "3194f11eb689ee4050c3ddfe2d5c407f39b17464ef979860acd9677b0675f16a"
     },
     "dataList[id=148103].desc": {
-      "pl": "Początek tury: <color=#ff6000><mark=#ff000040><b><u>- jeżeli 1+ Grzeszników ma 3 [ReliefSense], zyskuje dodatkowy slot ataku i zakłada na tym slocie Umiejętność „Dziękuję... za wysłuchanie...”</u></b></mark></color>",
+      "pl": "Początek tury: <color=#ff6000><mark=#ff000040><b><u>- jeżeli 1+ Grzeszników ma 3 [ReliefSense], zyskuje dodatkowy slot ataku i zakłada na tym slocie Umiejętność „Dziękuję… że słuchaliście…”</u></b></mark></color>",
       "kr_sha256": "2f2b90ff6b6ebc6faf2e73abc1eb0438c968fc2eec93d9135f6b97416f2af11c",
       "en_sha256": "7b74e449648d2364d724540280897b76a3e79083e3792e97afd8d593f289cef8",
       "origin": "ai"
@@ -391,7 +391,7 @@
       "en_sha256": "9ca6fa0d8440abbca9060a1171352e63c6c6da19cd1d4cfec3291675beeab390"
     },
     "dataList[id=148303].desc": {
-      "pl": "Początek tury: jeżeli ta jednostka ma [Realisation], zamiast „Single Kick” stosuje „Single Kick - Couture Multiple”\n\nprzy wywołaniu [VibrationExplosion] podniesienie Progu Przełamania przez [VibrationExplosion] zwiększa się o 20%\n- przy 12+ Licznika [ChargeNoir] wywołując [VibrationExplosion] zużywa 1 Licznika [ChargeNoir] tej jednostki, a podniesienie Progu Przełamania przez [VibrationExplosion] zwiększa się zamiast tego o 40% (na każdego celu)\n\njeżeli przy wywołaniu [VibrationExplosion] cel nie ma Progu Przełamania, zadaje obrażenia stałe równe Stosom [DefenseUp] tej jednostki (maks. 20)",
+      "pl": "Początek tury: jeżeli ta jednostka ma [Realisation], zamiast „One Kick” stosuje „One Kick - Couture Multiple”\n\nprzy wywołaniu [VibrationExplosion] podniesienie Progu Przełamania przez [VibrationExplosion] zwiększa się o 20%\n- przy 12+ Licznika [ChargeNoir] wywołując [VibrationExplosion] zużywa 1 Licznika [ChargeNoir] tej jednostki, a podniesienie Progu Przełamania przez [VibrationExplosion] zwiększa się zamiast tego o 40% (na każdego celu)\n\njeżeli przy wywołaniu [VibrationExplosion] cel nie ma Progu Przełamania, zadaje obrażenia stałe równe Stosom [DefenseUp] tej jednostki (maks. 20)",
       "kr_sha256": "bea8e6643a624b8eae71413fda3a18f61c8043075d1c9c7075045b44acfa6347",
       "en_sha256": "bf4dec6b87e054c59fbecbc0c96848a5886ead3906ece1de20ca0386a2bdee61",
       "origin": "ai"
@@ -442,7 +442,7 @@
       "en_sha256": "93bc3eff1b6fec33133b6a23f856a14a534170193ae06aa4caa276d8f95a9aa3"
     },
     "dataList[id=148402].desc": {
-      "pl": "Początek tury: <color=#ff6000><mark=#ff000040><b><u>przy 15+ Licznika [ChargeRouge], jeżeli ta jednostka nie ma [Gourmandise], zużywa wszystkie Liczniki [ChargeRouge] tej jednostki i zyskuje [Gourmandise]</u></b></mark></color>\n\ndopóki ta jednostka ma [Gourmandise], zyskuje następujące efekty:\n- przy użyciu Umiejętności zyskuje 3 Licznika [Laceration]\n- przy trafieniu zyskuje 1 [Laceration]\n- przy trafieniu w którąś ze swoich Części zyskuje 1 [BuffetSick]\n- Po przegranej w Starciu zyskuje 3 [BuffetSick]\n- przy zabiciu celu mającego 3+ [BloodyMucus] generuje w następnej turze „Wyrwane Ciało Karmazynowego Boga”\n- koniec walki: przywraca 3 SP za każdego wroga mającego [BloodyMucus]\n\nKoniec tury: <color=#ff6000><mark=#ff000040><b><u>jeżeli suma [BuffetSick] tej jednostki wynosi 30+</u></b></mark></color> w momencie wygaśnięcia [Gourmandise], w następnej turze osłabia swoje wzorce i Przełamuje jednostki „Wyrwane Ciało Karmazynowego Boga” na polu\n\n※ Stosy [BloodyMucus] można zmniejszyć przez: <color=#ff6000><mark=#ff000040><b><u>użycie Umiejętności E.G.O i Umiejętności obrony</u></b></mark></color>\n※ „Wyrwane Ciało Karmazynowego Boga” zyskuje [DeterioratingBody] równe [BloodyMucus] pokonanego celu\n※ „Wyrwane Ciało Karmazynowego Boga” mający [DeterioratingBody] nie zostaje pokonany\n※ na polu może powstać maks. 3 „Wyrwane Ciało Karmazynowego Boga”",
+      "pl": "Początek tury: <color=#ff6000><mark=#ff000040><b><u>przy 15+ Licznika [ChargeRouge], jeżeli ta jednostka nie ma [Gourmandise], zużywa wszystkie Liczniki [ChargeRouge] tej jednostki i zyskuje [Gourmandise]</u></b></mark></color>\n\ndopóki ta jednostka ma [Gourmandise], zyskuje następujące efekty:\n- przy użyciu Umiejętności zyskuje 3 Licznika [Laceration]\n- przy trafieniu zyskuje 1 [Laceration]\n- przy trafieniu w którąś ze swoich Części zyskuje 1 [BuffetSick]\n- Po przegranej w Starciu zyskuje 3 [BuffetSick]\n- przy zabiciu celu mającego 3+ [BloodyMucus] generuje w następnej turze „Wyrwane Ciało Szkarłatnego Boga”\n- koniec walki: przywraca 3 SP za każdego wroga mającego [BloodyMucus]\n\nKoniec tury: <color=#ff6000><mark=#ff000040><b><u>jeżeli suma [BuffetSick] tej jednostki wynosi 30+</u></b></mark></color> w momencie wygaśnięcia [Gourmandise], w następnej turze osłabia swoje wzorce i Przełamuje jednostki „Wyrwane Ciało Szkarłatnego Boga” na polu\n\n※ Stosy [BloodyMucus] można zmniejszyć przez: <color=#ff6000><mark=#ff000040><b><u>użycie Umiejętności E.G.O i Umiejętności obrony</u></b></mark></color>\n※ „Wyrwane Ciało Szkarłatnego Boga” zyskuje [DeterioratingBody] równe [BloodyMucus] pokonanego celu\n※ „Wyrwane Ciało Szkarłatnego Boga” mający [DeterioratingBody] nie zostaje pokonany\n※ na polu może powstać maks. 3 „Wyrwane Ciało Szkarłatnego Boga”",
       "kr_sha256": "89c25724c848dc96f413ab8a550c20f072a93f26d4b13fa01cbdfdf0abdce76a",
       "en_sha256": "3767f8afba4dc5b8b42fa86b06805410e1b5d2538a03cb99e5c22f3b678a2ec6",
       "origin": "ai"
@@ -606,7 +606,7 @@
       "en_sha256": "4cfdb8ac3692f5d596f5d8017525a90b3c1581c469809877dcc7c28dcd6e6e98"
     },
     "dataList[id=149302].desc": {
-      "pl": "Początek tury: przy 3+ Siły [ChargeRouge] i 10+ Licznika [ChargeRouge] używa Umiejętności „Agresywny Marketing”\n\nUmiejętności zadają +1% obrażeń za każde 1% utraconego HP tej jednostki",
+      "pl": "Początek tury: przy 3+ Siły [ChargeRouge] i 10+ Licznika [ChargeRouge] używa Umiejętności „Agresywny marketing”\n\nUmiejętności zadają +1% obrażeń za każde 1% utraconego HP tej jednostki",
       "kr_sha256": "f5a4d11f0c7757c891acec593b281c3b9ef1ce684caef6ddea96bd323442c023",
       "en_sha256": "9a66997d8bcc3e1cc3bea71953c603b65d8a52793c004b810178edfb5cb7e61f",
       "origin": "ai"

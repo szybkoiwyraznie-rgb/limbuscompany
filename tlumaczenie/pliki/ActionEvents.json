@@ -241,7 +241,7 @@
       "origin": "ai"
     },
     "dataList[id=102001].options[#0].messageDesc": {
-      "pl": "Zdobądź podarunek E.G.O",
+      "pl": "Otrzymujesz E.G.O Gift",
       "kr_sha256": "fe41b507428a2ee15688c93a59404e938322f50cd5f2d1e6710740cf4f83d731",
       "en_sha256": "c3ab9c111895f477a839ecec27746ac6f7ced8c6be4d483c8e9d8207c7b02724",
       "origin": "ai"
@@ -259,7 +259,7 @@
       "origin": "ai"
     },
     "dataList[id=102001].options[#1].messageDesc": {
-      "pl": "Zdobądź podarunek E.G.O",
+      "pl": "Otrzymujesz E.G.O Gift",
       "kr_sha256": "fe41b507428a2ee15688c93a59404e938322f50cd5f2d1e6710740cf4f83d731",
       "en_sha256": "c3ab9c111895f477a839ecec27746ac6f7ced8c6be4d483c8e9d8207c7b02724",
       "origin": "ai"
@@ -277,7 +277,7 @@
       "origin": "ai"
     },
     "dataList[id=102001].options[#2].messageDesc": {
-      "pl": "Zdobądź podarunek E.G.O",
+      "pl": "Otrzymujesz E.G.O Gift",
       "kr_sha256": "fe41b507428a2ee15688c93a59404e938322f50cd5f2d1e6710740cf4f83d731",
       "en_sha256": "c3ab9c111895f477a839ecec27746ac6f7ced8c6be4d483c8e9d8207c7b02724",
       "origin": "ai"
@@ -385,7 +385,7 @@
       "origin": "ai"
     },
     "dataList[id=10200301].options[#0].messageDesc": {
-      "pl": "Zdobądź podarunek E.G.O",
+      "pl": "Otrzymujesz E.G.O Gift",
       "kr_sha256": "fe41b507428a2ee15688c93a59404e938322f50cd5f2d1e6710740cf4f83d731",
       "en_sha256": "c3ab9c111895f477a839ecec27746ac6f7ced8c6be4d483c8e9d8207c7b02724",
       "origin": "ai"
@@ -481,7 +481,7 @@
       "origin": "ai"
     },
     "dataList[id=103001].options[#2].message": {
-      "pl": "Milczymy.",
+      "pl": "Milczeć.",
       "kr_sha256": "7ba07eb6ba6308ff3d9f6d09feb2030cd2a83eb3195e62898f09b53a1522d9c7",
       "en_sha256": "42c883076450d5283bb804bb3dc19bca89acdea812a091a92b8687f6d11d4734",
       "origin": "ai"
@@ -1045,7 +1045,7 @@
       "origin": "ai"
     },
     "dataList[id=10309].options[#0].messageDesc": {
-      "pl": "Zdobądź podarunek E.G.O",
+      "pl": "Otrzymujesz E.G.O Gift",
       "kr_sha256": "fe41b507428a2ee15688c93a59404e938322f50cd5f2d1e6710740cf4f83d731",
       "en_sha256": "c3ab9c111895f477a839ecec27746ac6f7ced8c6be4d483c8e9d8207c7b02724",
       "origin": "ai"
@@ -1333,7 +1333,7 @@
       "origin": "ai"
     },
     "dataList[id=10401].options[#1].message": {
-      "pl": "Odpuszczamy.",
+      "pl": "Odejść.",
       "kr_sha256": "0e067c4551d4e3a8737a09ff7aa2e968cb2f71aa7622dd80227d9c58fb034eb6",
       "en_sha256": "d62d5a38472fbd70949a25fbec720f106c83099c1f302f6c6179f69c57cf0795",
       "origin": "ai"
@@ -2038,7 +2038,7 @@
       "origin": "ai"
     },
     "dataList[id=801501].options[#1].message": {
-      "pl": "Odmawiamy.",
+      "pl": "Odmówić.",
       "kr_sha256": "74e57466045f2325801170746f05561e43ba78de7ae78c02e9cdb4e66bc55918",
       "en_sha256": "f78d9bb769de02f1c309398d6ed3b061d7859760f168244c7a9b9e0d19d82e0b",
       "origin": "ai"
@@ -2107,7 +2107,7 @@
       "origin": "ai"
     },
     "dataList[id=910301].options[#0].messageDesc": {
-      "pl": "Zdobądź podarunek E.G.O",
+      "pl": "Otrzymujesz E.G.O Gift",
       "kr_sha256": "fe41b507428a2ee15688c93a59404e938322f50cd5f2d1e6710740cf4f83d731",
       "en_sha256": "6e1be3233a4e2916d0131f8bc6bd7f911687edd598065938f85e4436d9d60ccc",
       "origin": "ai"
@@ -2125,7 +2125,7 @@
       "origin": "ai"
     },
     "dataList[id=910301].options[#1].messageDesc": {
-      "pl": "Zdobądź podarunek E.G.O",
+      "pl": "Otrzymujesz E.G.O Gift",
       "kr_sha256": "fe41b507428a2ee15688c93a59404e938322f50cd5f2d1e6710740cf4f83d731",
       "en_sha256": "6e1be3233a4e2916d0131f8bc6bd7f911687edd598065938f85e4436d9d60ccc",
       "origin": "ai"
@@ -2143,7 +2143,7 @@
       "origin": "ai"
     },
     "dataList[id=910301].options[#2].messageDesc": {
-      "pl": "Zdobądź podarunek E.G.O",
+      "pl": "Otrzymujesz E.G.O Gift",
       "kr_sha256": "fe41b507428a2ee15688c93a59404e938322f50cd5f2d1e6710740cf4f83d731",
       "en_sha256": "6e1be3233a4e2916d0131f8bc6bd7f911687edd598065938f85e4436d9d60ccc",
       "origin": "ai"

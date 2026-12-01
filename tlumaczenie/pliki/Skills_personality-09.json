@@ -911,7 +911,7 @@
       "en_sha256": "a987e9c2dcc95317c9a579ef82faeb61ec6e24fc557526af3882b303726fdfe8"
     },
     "dataList[id=1091004].levelList[level=1].desc": {
-      "pl": "[StartBattle] Przy 15+ [DevyatDimensionalSack] stosuje się jako „To... strategiczna przerwa!” (1 raz na turę)\n[StartBattle] Jeżeli ma zostać użyta, zyskuje Tarczę równy ([DevyatDimensionalSack]/2)% Maks. HP (maks. 15%, 1 raz na turę)\n[WhenUse] Zyskuje 2 [DevyatDimensionalSack] (1 raz na turę)\n- Jeżeli ma mniej niż 15 [DevyatDimensionalSack], dodatkowo zyskuje 1 [DevyatDimensionalSack]",
+      "pl": "[StartBattle] Przy 15+ [DevyatDimensionalSack] stosuje się jako „To tylko… strategiczna przerwa!” (1 raz na turę)\n[StartBattle] Jeżeli ma zostać użyta, zyskuje Tarczę równy ([DevyatDimensionalSack]/2)% Maks. HP (maks. 15%, 1 raz na turę)\n[WhenUse] Zyskuje 2 [DevyatDimensionalSack] (1 raz na turę)\n- Jeżeli ma mniej niż 15 [DevyatDimensionalSack], dodatkowo zyskuje 1 [DevyatDimensionalSack]",
       "kr_sha256": "ad2a1cdc020c409fd464b096dbbff009f0257567fb8bf0fd9d8d0472827286e3",
       "en_sha256": "66afe88f51cd27a9de5637be3a36b14a2493262691df884d5f80248d2957fdf1",
       "origin": "ai"
@@ -922,7 +922,7 @@
       "en_sha256": "8de5a7798a1662a4c2414f7abfadfaa461b9ae24f650f204fad244ba67f48de6"
     },
     "dataList[id=1091004].levelList[level=4].desc": {
-      "pl": "[StartBattle] Przy 15+ [DevyatDimensionalSack] stosuje się jako „To... strategiczna przerwa!” (1 raz na turę)\n[StartBattle] Jeżeli ma zostać użyta, zyskuje Tarczę równy <style=\"highlight\">([DevyatDimensionalSack])%</style> Maks. HP (maks. <style=\"highlight\">25%</style>, 1 raz na turę)\n[WhenUse] Zyskuje 2 [DevyatDimensionalSack] (1 raz na turę)\n- Jeżeli ma mniej niż 15 [DevyatDimensionalSack], dodatkowo zyskuje 1 [DevyatDimensionalSack]",
+      "pl": "[StartBattle] Przy 15+ [DevyatDimensionalSack] stosuje się jako „To tylko… strategiczna przerwa!” (1 raz na turę)\n[StartBattle] Jeżeli ma zostać użyta, zyskuje Tarczę równy <style=\"highlight\">([DevyatDimensionalSack])%</style> Maks. HP (maks. <style=\"highlight\">25%</style>, 1 raz na turę)\n[WhenUse] Zyskuje 2 [DevyatDimensionalSack] (1 raz na turę)\n- Jeżeli ma mniej niż 15 [DevyatDimensionalSack], dodatkowo zyskuje 1 [DevyatDimensionalSack]",
       "kr_sha256": "7a0685ca6fa1ca18b2b98f19da0acc8b21f6f7022f189d9b9d21e78c563e3742",
       "en_sha256": "22d457c9abb8655612cce762dce2ae873211935373d0063060647a6725bcc80b",
       "origin": "ai"
@@ -2757,7 +2757,7 @@
       "origin": "ai"
     },
     "dataList[id=1091503].levelList[level=3].desc": {
-      "pl": "Jeżeli cel ma [IntenseColorsRodion], zadaje +20% obrażeń\n[BeforeUse] Jeżeli cel ma 6+ rodzajów negatywnych efektów, stosuje się jako „Wykwint Nieustannie Pulsującej Szkarłatności pod Twoją Skórą” (1 raz na turę)\n[WhenUse] Moc Monet +1 za każde 4 (suma [Laceration] i [Sinking] celu) (maks. 2)",
+      "pl": "Jeżeli cel ma [IntenseColorsRodion], zadaje +20% obrażeń\n[BeforeUse] Jeżeli cel ma 6+ rodzajów negatywnych efektów, stosuje się jako „Wyrwij spod skóry pulsującą czerwień” (1 raz na turę)\n[WhenUse] Moc Monet +1 za każde 4 (suma [Laceration] i [Sinking] celu) (maks. 2)",
       "kr_sha256": "6c6678c67f13e78b62fdb0dbbb6e486c8574313ec853bc29efdcb75941584f99",
       "en_sha256": "85a3ff314d476d4544bec973fa1171d4619d496249daee1fb3c5afd61770a915",
       "origin": "ai"
@@ -2822,7 +2822,7 @@
       "origin": "ai"
     },
     "dataList[id=1091503].levelList[level=4].desc": {
-      "pl": "<style=\"highlight\">Zadaje +20% obrażeń za każdy 1 rodzaj negatywnego efektu na celu (maks. 60%)</style>\nJeżeli cel ma [IntenseColorsRodion], zadaje +20% obrażeń\n[BeforeUse] Jeżeli cel ma 6+ rodzajów negatywnych efektów, stosuje się jako „Wykwint Nieustannie Pulsującej Szkarłatności pod Twoją Skórą” (1 raz na turę)\n[WhenUse] Moc Monet +1 za każde 4 (suma [Laceration] i [Sinking] celu) (maks. 2)",
+      "pl": "<style=\"highlight\">Zadaje +20% obrażeń za każdy 1 rodzaj negatywnego efektu na celu (maks. 60%)</style>\nJeżeli cel ma [IntenseColorsRodion], zadaje +20% obrażeń\n[BeforeUse] Jeżeli cel ma 6+ rodzajów negatywnych efektów, stosuje się jako „Wyrwij spod skóry pulsującą czerwień” (1 raz na turę)\n[WhenUse] Moc Monet +1 za każde 4 (suma [Laceration] i [Sinking] celu) (maks. 2)",
       "kr_sha256": "643447748e16e7552b2a29d06ee694c102f67c76a9fee20c11f1c2f5168e7aef",
       "en_sha256": "e37398988b0cf8e4fc2109f79d8bb7262630e8baa3d63037dee931457bbe3a9b",
       "origin": "ai"

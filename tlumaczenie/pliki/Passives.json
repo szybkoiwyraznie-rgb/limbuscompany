@@ -632,7 +632,7 @@
       "en_sha256": "38fd73e015d798568e7652a20eb06d0592a57e9d63f337b2e19080fb0081a09c"
     },
     "dataList[id=1011402].desc": {
-      "pl": "[HeishouCombo]\nGdy Władca Hongyuan Hong Lu aktywuje [HeishouCombo], zyskuje następujący efekt jako [HeishouComboCountHonglu]:\n- Przy trafieniu ostatnią monetą Umiejętności bazowej wywołuje raz [VibrationExplosion] (raz na turę)\n\nJeżeli Kandydatka na Głowę Rodu Ishmael jest na polu walki, aktywują się następujące efekty:\n- Gdy Kandydatka na Głowę Rodu Ishmael nakłada [Burst] lub Licznika [Burst] efektami Umiejętności, zyskuje 3 Mocy [Breath] (2 razy na turę; nie dotyczy Umiejętności E.G.O)\n- Na początku tury nakłada 1 [Enhancement] na Kandydatkę na Głowę Rodu Ishmael. Jeżeli Ishmael ma 10+ Mocy [Breath], nakłada dodatkowe 1 [Enhancement]\n- Po użyciu Umiejętności „Sierpowe Ścięcie Obsydianowego Jeźdźca Burzy” Kandydatka na Głowę Rodu Ishmael atakuje „Szkarłatną Wiosną” jako Atak Wsparcia[TabExplain] (raz na turę)",
+      "pl": "[HeishouCombo]\nGdy Władca Hongyuan Hong Lu aktywuje [HeishouCombo], zyskuje następujący efekt jako [HeishouComboCountHonglu]:\n- Przy trafieniu ostatnią monetą Umiejętności bazowej wywołuje raz [VibrationExplosion] (raz na turę)\n\nJeżeli Kandydatka na Głowę Rodu Ishmael jest na polu walki, aktywują się następujące efekty:\n- Gdy Kandydatka na Głowę Rodu Ishmael nakłada [Burst] lub Licznika [Burst] efektami Umiejętności, zyskuje 3 Mocy [Breath] (2 razy na turę; nie dotyczy Umiejętności E.G.O)\n- Na początku tury nakłada 1 [Enhancement] na Kandydatkę na Głowę Rodu Ishmael. Jeżeli Ishmael ma 10+ Mocy [Breath], nakłada dodatkowe 1 [Enhancement]\n- Po użyciu Umiejętności „Sierpowe Ścięcie Obsydianowego Jeźdźca Burzy” Kandydatka na Głowę Rodu Ishmael atakuje „Szkarłatną wiosną” jako Atak Wsparcia[TabExplain] (raz na turę)",
       "kr_sha256": "14046b30f4c320c6bd214add930e064169f0a0e6d714f9c220e060837ea7f403",
       "en_sha256": "d67d17c7afb746463fc74d0d01a85615330da632b2ba8a16eb34e2b129580a33",
       "origin": "ai"
@@ -811,7 +811,7 @@
       "en_sha256": "dedd8ffcce534aa7e1b15c456923c7a59e13078fb417d75bfa4e236c66bb8c72"
     },
     "dataList[id=1011602].desc": {
-      "pl": "Zyskuje 1 Mocy [Charge] za każde skumulowane zużycie 10 Licznika [Charge] w tym spotkaniu\n\nGdy Umiejętność innego sojusznika trafi wroga: na koniec ataku zużywa 1 [DriftingDimensionYisang], by aktywować „Cięcie Wymiaru” na tym celu; następnie zyskuje 1 [FourDimensionYisang]",
+      "pl": "Zyskuje 1 Mocy [Charge] za każde skumulowane zużycie 10 Licznika [Charge] w tym spotkaniu\n\nGdy Umiejętność innego sojusznika trafi wroga: na koniec ataku zużywa 1 [DriftingDimensionYisang], by aktywować „Przecięcie wymiaru” na tym celu; następnie zyskuje 1 [FourDimensionYisang]",
       "kr_sha256": "8691a0d48c06c52df06223973d48b34a5a0ce790ca24fdbb5fb9893f94475b80",
       "en_sha256": "87a490ca91d9afd9668a37ef25e2bf70b2d53179045b66a4ad9c63aa0ae07f3d",
       "origin": "ai"
@@ -839,7 +839,7 @@
       "origin": "ai"
     },
     "dataList[id=1011701].name": {
-      "pl": "Zadośćuczyniące Tłoczenie",
+      "pl": "Pokutny embossing",
       "kr_sha256": "da8ca3f9935edd1ac6dd258e291ab8f81e63819d4b4502db1e7d5d5332fbdcf4",
       "en_sha256": "c64c6ed64667088c214624c015dfe3e84646fe3fe6fce977056df1b142c57d9e",
       "origin": "ai"
@@ -851,7 +851,7 @@
       "origin": "ai"
     },
     "dataList[id=1011702].name": {
-      "pl": "Zbiór Surowej Skóry: W Stylu Grzechu Pierworodnego",
+      "pl": "Pozyskiwanie surowej skóry: grzech pierworodny",
       "kr_sha256": "90ec32f837c4597766bf698bab4af502a1c921299959be9ee11684f25775ab47",
       "en_sha256": "7ca3353c0bdd5499ba762b51d6d2c23d3f3c3dab42ec9fcd78d12cf44736d2de",
       "origin": "ai"
@@ -863,7 +863,7 @@
       "origin": "ai"
     },
     "dataList[id=1011703].name": {
-      "pl": "Zasady Tannery",
+      "pl": "Zasady garbarni",
       "kr_sha256": "9e1bf915c514fa9dbc4bcb765ba332b999dc72a6f20e56b129d5d4b98b0ceb9f",
       "en_sha256": "10383dd0ed81f67c056ef68d2ce8f3211162d7ef7c4af4369a87a90754bbba68",
       "origin": "ai"
@@ -875,7 +875,7 @@
       "origin": "ai"
     },
     "dataList[id=1011711].name": {
-      "pl": "Zadośćuczyniące Tłoczenie",
+      "pl": "Pokutny embossing",
       "kr_sha256": "da8ca3f9935edd1ac6dd258e291ab8f81e63819d4b4502db1e7d5d5332fbdcf4",
       "en_sha256": "c64c6ed64667088c214624c015dfe3e84646fe3fe6fce977056df1b142c57d9e",
       "origin": "ai"
@@ -1266,7 +1266,7 @@
       "en_sha256": "c821b08662be0c50fcd6d521cda24425c101da5922b71fc58386f7ced18dadf5"
     },
     "dataList[id=1021111].desc": {
-      "pl": "Na początku walki, jeżeli brakuje tej jednostce 80%+ HP i [Combustion] jest poniżej 30, zyskuje [Combustion] do 30. (1 raz na spotkanie)\n\nNa koniec tury zyskuje w następnej turze 1 [AttackUp] za każde 6 [Combustion] (maks. 5)\n\nPo śmierci uruchamia następujące efekty:\n- Nakłada 2 [Combustion] na wszystkich wrogów i dzieli własne [Combustion] między nich (maks. 3 na wroga)\n- Zyskuje po 2 zasoby E.G.O dla 2 atrybutów o najmniejszym stanie\n\nJeżeli ta jednostka umarła wskutek efektu Umiejętności „Maks. Dostrojenie Gwiazdy Płomiennego Kwiatu 【Degradacja】”, efekt jest wzmocniony:\n- Nakłada 3 [Combustion] na wszystkich wrogów i dzieli własne [Combustion] między nich (maks. 5 na wroga)\n- Zyskuje po 2 zasoby E.G.O dla 2 atrybutów o najmniejszym stanie\n- Jeżeli ta jednostka miała 30+ [Combustion], nakłada 3 [AttackUp] na 1 Sojusznika wchodzącego z rezerwy",
+      "pl": "Na początku walki, jeżeli brakuje tej jednostce 80%+ HP i [Combustion] jest poniżej 30, zyskuje [Combustion] do 30. (1 raz na spotkanie)\n\nNa koniec tury zyskuje w następnej turze 1 [AttackUp] za każde 6 [Combustion] (maks. 5)\n\nPo śmierci uruchamia następujące efekty:\n- Nakłada 2 [Combustion] na wszystkich wrogów i dzieli własne [Combustion] między nich (maks. 3 na wroga)\n- Zyskuje po 2 zasoby E.G.O dla 2 atrybutów o najmniejszym stanie\n\nJeżeli ta jednostka umarła wskutek efektu Umiejętności „Pełne zestrojenie z G.P.K. [Degradująca Korozja]”, efekt jest wzmocniony:\n- Nakłada 3 [Combustion] na wszystkich wrogów i dzieli własne [Combustion] między nich (maks. 5 na wroga)\n- Zyskuje po 2 zasoby E.G.O dla 2 atrybutów o najmniejszym stanie\n- Jeżeli ta jednostka miała 30+ [Combustion], nakłada 3 [AttackUp] na 1 Sojusznika wchodzącego z rezerwy",
       "kr_sha256": "dd635a73447548f366d34e3d0213df07ea8f869e9808a072b6be8a016fcc5dae",
       "en_sha256": "0ac65a23af93d3308d037ec7a963e9f1e9ba1e090d5fce663c1589c26f622090",
       "origin": "ai"
@@ -1524,7 +1524,7 @@
       "origin": "ai"
     },
     "dataList[id=1021601].desc": {
-      "pl": "Jeżeli inne Tożsamości Biura Świtu[TabExplain] spełnią poniższe warunki, Fikserka Biura Świtu[TabExplain] Faust używa Umiejętności „Łączenie” na namierzonym wrogu (1 raz na turę na Tożsamość)\n- Na koniec ataku podstawowej Umiejętności: jeżeli trafiony wróg został Przełamany, używa „Łączenia” na tym wrogu\n(Nie uruchamia się, jeżeli wróg był już Przełamany przed atakiem tej Umiejętności)\n- Na koniec ataku Umiejętności „Ostrze Rozcinające Świt” i „Biały Świt” Szefa Biura Świtu[TabExplain] Gregora albo Umiejętności „Napiętnowanie” i „Płonące Uderzenie” Fiksera Biura Świtu[TabExplain] Sinclaira używa „Łączenia” na trafionym wrogu (najpierw Przełamani)\n\nJeżeli na polu jest Fikser Biura Świtu[TabExplain] Sinclair, gdy ponownie użyte monety podstawowych Umiejętności Fikserki Biura Świtu[TabExplain] Faust trafią, zadaje dodatkowe obrażenia Gniewu równe Mocy [Combustion] namierzonego wroga (maks. 10, maks. 20 na turę)\n- Liczy się jako uruchomienie [Combustion]",
+      "pl": "Jeżeli inne Tożsamości Biura Jutrzenka[TabExplain] spełnią poniższe warunki, Fikserka Biura Jutrzenka[TabExplain] Faust używa Umiejętności „Łączenie” na namierzonym wrogu (1 raz na turę na Tożsamość)\n- Na koniec ataku podstawowej Umiejętności: jeżeli trafiony wróg został Przełamany, używa „Łączenia” na tym wrogu\n(Nie uruchamia się, jeżeli wróg był już Przełamany przed atakiem tej Umiejętności)\n- Na koniec ataku Umiejętności „Ostrze Rozcinające Brzask” i „Biały Brzask” Szefa Biura Jutrzenka[TabExplain] Gregora albo Umiejętności „Napiętnowanie” i „Płonące Uderzenie” Fiksera Biura Jutrzenka[TabExplain] Sinclaira używa „Łączenia” na trafionym wrogu (najpierw Przełamani)\n\nJeżeli na polu jest Fikser Biura Jutrzenka[TabExplain] Sinclair, gdy ponownie użyte monety podstawowych Umiejętności Fikserki Biura Jutrzenka[TabExplain] Faust trafią, zadaje dodatkowe obrażenia Gniewu równe Mocy [Combustion] namierzonego wroga (maks. 10, maks. 20 na turę)\n- Liczy się jako uruchomienie [Combustion]",
       "kr_sha256": "51a3c3bae0ac58783fac295c5c5c0214ae3ba89bf1def568e5beb0820c6e924c",
       "en_sha256": "1a96458c831f874ad636537d6e7289a28b7a9b70d416d1f01d75653c26d84407",
       "origin": "ai"
@@ -1570,7 +1570,7 @@
       "origin": "ai"
     },
     "dataList[id=1021603].desc": {
-      "pl": "Jeżeli na polu jest Fikser Biura Świtu[TabExplain] Sinclair, uruchamia następujące efekty:\n- Fikser Biura Świtu[TabExplain] Sinclair zyskuje [DawnFaust]\n- Na początku tury: jeżeli Fikserka Biura Świtu[TabExplain] Faust jest pokonana, [DawnFaust] Fiksera Biura Świtu[TabExplain] Sinclaira zmienia się w [DawnFaustDying]",
+      "pl": "Jeżeli na polu jest Fikser Biura Jutrzenka[TabExplain] Sinclair, uruchamia następujące efekty:\n- Fikser Biura Jutrzenka[TabExplain] Sinclair zyskuje [DawnFaust]\n- Na początku tury: jeżeli Fikserka Biura Jutrzenka[TabExplain] Faust jest pokonana, [DawnFaust] Fiksera Biura Jutrzenka[TabExplain] Sinclaira zmienia się w [DawnFaustDying]",
       "kr_sha256": "42b0a37eed3cb8db660572abd04319d1b9da382b004253ca869626b08d0071e2",
       "en_sha256": "fe5d26708cbde86968ae46bb7ae1e9774bcb38ddfac460f95106a8b8f01f1204",
       "origin": "ai"
@@ -1581,7 +1581,7 @@
       "en_sha256": "c506a7e005d969bc9b014a7508bfdf9f60a045a8857c7a7740c037365b5d384a"
     },
     "dataList[id=1021611].desc": {
-      "pl": "<style=\"highlight\">Na początku walki, gdy ta jednostka ma [Firstlight], zyskuje (stos x 3) [StigmaWorkshopCelloCaseOne]</style>\n\nJeżeli inne Tożsamości Biura Świtu[TabExplain] spełnią poniższe warunki, Fikserka Biura Świtu[TabExplain] Faust używa Umiejętności „Łączenie” na namierzonym wrogu (1 raz na turę na Tożsamość)\n- Na koniec ataku podstawowej Umiejętności: jeżeli trafiony wróg został Przełamany, używa „Łączenia” na tym wrogu\n(Nie uruchamia się, jeżeli wróg był już Przełamany przed atakiem tej Umiejętności)\n- Na koniec ataku Umiejętności „Ostrze Rozcinające Świt” i „Biały Świt” Szefa Biura Świtu[TabExplain] Gregora albo Umiejętności „Napiętnowanie” i „Płonące Uderzenie” Fiksera Biura Świtu[TabExplain] Sinclaira używa „Łączenia” na trafionym wrogu (najpierw Przełamani)\n\nJeżeli na polu jest Fikser Biura Świtu[TabExplain] Sinclair, gdy ponownie użyte monety podstawowych Umiejętności Fikserki Biura Świtu[TabExplain] Faust trafią, zadaje dodatkowe obrażenia Gniewu równe Mocy [Combustion] namierzonego wroga (maks. 10, maks. 20 na turę)\n- Liczy się jako uruchomienie [Combustion]",
+      "pl": "<style=\"highlight\">Na początku walki, gdy ta jednostka ma [Firstlight], zyskuje (stos x 3) [StigmaWorkshopCelloCaseOne]</style>\n\nJeżeli inne Tożsamości Biura Jutrzenka[TabExplain] spełnią poniższe warunki, Fikserka Biura Jutrzenka[TabExplain] Faust używa Umiejętności „Łączenie” na namierzonym wrogu (1 raz na turę na Tożsamość)\n- Na koniec ataku podstawowej Umiejętności: jeżeli trafiony wróg został Przełamany, używa „Łączenia” na tym wrogu\n(Nie uruchamia się, jeżeli wróg był już Przełamany przed atakiem tej Umiejętności)\n- Na koniec ataku Umiejętności „Ostrze Rozcinające Brzask” i „Biały Brzask” Szefa Biura Jutrzenka[TabExplain] Gregora albo Umiejętności „Napiętnowanie” i „Płonące Uderzenie” Fiksera Biura Jutrzenka[TabExplain] Sinclaira używa „Łączenia” na trafionym wrogu (najpierw Przełamani)\n\nJeżeli na polu jest Fikser Biura Jutrzenka[TabExplain] Sinclair, gdy ponownie użyte monety podstawowych Umiejętności Fikserki Biura Jutrzenka[TabExplain] Faust trafią, zadaje dodatkowe obrażenia Gniewu równe Mocy [Combustion] namierzonego wroga (maks. 10, maks. 20 na turę)\n- Liczy się jako uruchomienie [Combustion]",
       "kr_sha256": "5a0ac229264a0292e587dc7315f8658d14788b043d7a58797be7695f8ae8f2bf",
       "en_sha256": "2ea4baa2e12ce670a749ce10ddd051bf919541cbdc69ef87907c6863547e8d36",
       "origin": "ai"
@@ -2313,7 +2313,7 @@
       "origin": "ai"
     },
     "dataList[id=1031602].desc": {
-      "pl": "W oknie składu drużyny:\n- Przy wybraniu Fiksera Biura Klina Don Quixote Tożsamość Sinclaira zostaje automatycznie ustawiona jako Fikser Biura Klina Sinclair\n- Przy odłożeniu Fiksera Biura Klina Sinclair automatycznie zostaje ustawiona ostatnio wybrana Tożsamość Sinclaira, która nie jest Fikserem Biura Klina Don Quixote (jeżeli w momencie wejścia do okna składu drużyny wybraną Tożsamością był już Fikser Biura Klina Don Quixote, po odłożeniu tej Tożsamości automatycznie ustawia się Grzesznik LCB Don Quixote)\n\nOd początku tury do rozpoczęcia walki: jeżeli Szybkość tej jednostki jest niższa niż Szybkość sojuszniczej Tożsamości Fiksera Biura Klina Sinclair, jej Szybkość rośnie do ich zrównania (efekt nie działa, gdy którakolwiek z tych Tożsamości ma -45 Poczytalności albo jest pod efektem blokującym Szybkość)",
+      "pl": "W oknie składu drużyny:\n- Przy wybraniu Fiksera Biura Klin Don Quixote Tożsamość Sinclaira zostaje automatycznie ustawiona jako Fikser Biura Klin Sinclair\n- Przy odłożeniu Fiksera Biura Klin Sinclair automatycznie zostaje ustawiona ostatnio wybrana Tożsamość Sinclaira, która nie jest Fikserem Biura Klin Don Quixote (jeżeli w momencie wejścia do okna składu drużyny wybraną Tożsamością był już Fikser Biura Klin Don Quixote, po odłożeniu tej Tożsamości automatycznie ustawia się Grzesznik LCB Don Quixote)\n\nOd początku tury do rozpoczęcia walki: jeżeli Szybkość tej jednostki jest niższa niż Szybkość sojuszniczej Tożsamości Fiksera Biura Klin Sinclair, jej Szybkość rośnie do ich zrównania (efekt nie działa, gdy którakolwiek z tych Tożsamości ma -45 Poczytalności albo jest pod efektem blokującym Szybkość)",
       "kr_sha256": "574d3379650c8073c9e99c70861b97c942f840508eb09ca65912e04fa8ec2aa2",
       "en_sha256": "b67565281aea8a7ceeb5ae4c2089c85e85b3e2f52691ac8f34415dfce130e2b8",
       "origin": "ai"
@@ -2347,7 +2347,7 @@
       "origin": "ai"
     },
     "dataList[id=1031604].desc": {
-      "pl": "Gdy sojusznicza Tożsamość Fikserki Biura Świtu[TabExplain] Faust użyje Umiejętności „Rozczłonkowanie w Południe”, moneta 1 tej Umiejętności zyskuje poniższe efekty (1 raz na turę):\n- [ComboSkill]: Fikser Biura Klina[TabExplain] Don Quixote\n· [OnSucceedAttack] Nakłada 2 [Combustion] i zwiększa Licznik [Combustion] o 2\n· [OnSucceedAttack] Nakłada 2 [Vibration]\n· [OnSucceedAttack] Nakłada 1 [WedgeMarkYellow]\n· [OnSucceedAttack] Tożsamość sojusznicza <noparse>Biura Klina</noparse> — Szefowa Otis zyskuje 1 [ComboWedgeDawn]",
+      "pl": "Gdy sojusznicza Tożsamość Fikserki Biura Jutrzenka[TabExplain] Faust użyje Umiejętności „Rozczłonkowanie w samo południe”, moneta 1 tej Umiejętności zyskuje poniższe efekty (1 raz na turę):\n- [ComboSkill]: Fikser Biura Klin[TabExplain] Don Quixote\n· [OnSucceedAttack] Nakłada 2 [Combustion] i zwiększa Licznik [Combustion] o 2\n· [OnSucceedAttack] Nakłada 2 [Vibration]\n· [OnSucceedAttack] Nakłada 1 [WedgeMarkYellow]\n· [OnSucceedAttack] Tożsamość sojusznicza <noparse>Biura Klin</noparse> — Szefowa Otis zyskuje 1 [ComboWedgeDawn]",
       "kr_sha256": "d3b3d63e103c923a3985a81fde08bb147a5665a1f53e9ea281ac668b94417a0c",
       "en_sha256": "6bfea2280e30c5d407f2ca6d216977742bfdc10ff4df85b7174f437cc3ceaf8d",
       "origin": "ai"
@@ -2826,7 +2826,7 @@
       "en_sha256": "28f47632709f1bc55aa457b614dc31f19dbb7452f6d26e18a1f2fe3c6d43e146"
     },
     "dataList[id=1041203].desc": {
-      "pl": "Na początku walki Umiejętność „Korekta Celowania Ogniem” E.G.O N Corp.::<noparse>Przebity Pocisk</noparse> Yi Sang zyskuje poniższe efekty:\n- Przed użyciem Umiejętności, jeżeli E.G.O N Corp.::<noparse>Pogarda</noparse>, Groza Ryōshū ma [ContemptPersonality] i może użyć podstawowych Umiejętności, używa „Przyjmę Ostrzał / Zawsze” na Ryōshū (1 raz na turę; „Przyjmę Ostrzał / Zawsze” odzwierciedla poziom Uptie Yi Sanga)\n- Przed użyciem Umiejętności, jeżeli głównym celem nie jest E.G.O N Corp.::<noparse>Pogarda</noparse>, Groza Ryōshū i ona może użyć podstawowych Umiejętności, Ryōshū używa swojej Umiejętności 1 jako ataku nieopartego na głównym celu (1 raz na turę; [CantIdentify]; Umiejętność 1 zadaje -50% obrażeń; ta Umiejętność nie zabija głównego celu)",
+      "pl": "Na początku walki Umiejętność „Korekta Celowania Ogniem” E.G.O N Corp.::<noparse>Przebity Pocisk</noparse> Yi Sang zyskuje poniższe efekty:\n- Przed użyciem Umiejętności, jeżeli E.G.O N Corp.::<noparse>Pogarda</noparse>, Groza Ryōshū ma [ContemptPersonality] i może użyć podstawowych Umiejętności, używa „Wystrzelę / Kiedy zechcesz” na Ryōshū (1 raz na turę; „Wystrzelę / Kiedy zechcesz” odzwierciedla poziom Uptie Yi Sanga)\n- Przed użyciem Umiejętności, jeżeli głównym celem nie jest E.G.O N Corp.::<noparse>Pogarda</noparse>, Groza Ryōshū i ona może użyć podstawowych Umiejętności, Ryōshū używa swojej Umiejętności 1 jako ataku nieopartego na głównym celu (1 raz na turę; [CantIdentify]; Umiejętność 1 zadaje -50% obrażeń; ta Umiejętność nie zabija głównego celu)",
       "kr_sha256": "7beb1d54f75c91d461a5900d86b563ba5fd3a37f7885fae523a8b56c34c9243e",
       "en_sha256": "0a7734e576bdb6dee2674797f9187fbbbc16e61e2c30189b6740ba6e8ff9fba0",
       "origin": "ai"
@@ -2865,7 +2865,7 @@
       "origin": "ai"
     },
     "dataList[id=1041301].desc": {
-      "pl": "Jeżeli sojusznik ginie od ataku wroga lub jego HP po ataku spada poniżej 25%, na koniec tego ataku Wędrowny szermierz z Hongyuan Ryōshū używa „Cios Wsparcia” jako ataku nieopartego na tym wrogu (1 raz na spotkanie)\n- Władca Hongyuan Hong Lu może dodatkowo uruchomić ten efekt 1 raz ponad limit\n\nGdy „Hej, Odstąp” uruchamia się dzięki pasywce „I. L. T. L. T.”, ta Umiejętność zadaje +30% obrażeń przy trafieniu krytycznym i odzyskuje 2–4 Poczytalności 1 innemu Sojusznikowi z najniższą Poczytalnością (1 raz na turę; wyłączając sojuszników z Poczytalnością -40 lub niższą)",
+      "pl": "Jeżeli sojusznik ginie od ataku wroga lub jego HP po ataku spada poniżej 25%, na koniec tego ataku Wędrowny szermierz z Hongyuan Ryōshū używa „Cios Wsparcia” jako ataku nieopartego na tym wrogu (1 raz na spotkanie)\n- Władca Hongyuan Hong Lu może dodatkowo uruchomić ten efekt 1 raz ponad limit\n\nGdy „Hej, odsuń się” uruchamia się dzięki pasywce „I. L. T. L. T.”, ta Umiejętność zadaje +30% obrażeń przy trafieniu krytycznym i odzyskuje 2–4 Poczytalności 1 innemu Sojusznikowi z najniższą Poczytalnością (1 raz na turę; wyłączając sojuszników z Poczytalnością -40 lub niższą)",
       "kr_sha256": "c30e01a1fe1167437f41b93039ec9732b12a4fd87f3f3273f3e2de5b65458e91",
       "en_sha256": "3e86ed6540c44b29600d81660bd194dda70f9baeca9b70faa3b82f4aec847de6",
       "origin": "ai"
@@ -2882,7 +2882,7 @@
       "origin": "ai"
     },
     "dataList[id=1041302].desc": {
-      "pl": "Gdy Umiejętność innego sojusznika trafi wroga, na koniec tego ataku używa „Hej, Odstąp” jako ataku nieopartego (1 raz na turę)\n\nW turze, w której ta jednostka weszła na pole przez Wejście z rezerwy lub Powrót, zyskuje 2 [ProtectStanceRyoshu]\nGdy otrzymuje rozkaz ataku nieopartego od pasywki „Heishou Lord” Władcy Hongyuan Hong Lu, liczy się jako frakcja Watahy Heishou lub Rodu Jia",
+      "pl": "Gdy Umiejętność innego sojusznika trafi wroga, na koniec tego ataku używa „Hej, odsuń się” jako ataku nieopartego (1 raz na turę)\n\nW turze, w której ta jednostka weszła na pole przez Wejście z rezerwy lub Powrót, zyskuje 2 [ProtectStanceRyoshu]\nGdy otrzymuje rozkaz ataku nieopartego od pasywki „Władca Heishou” Władcy Hongyuan Hong Lu, liczy się jako frakcja Watahy Heishou lub Rodu Jia",
       "kr_sha256": "dddcdf497a3ddbbb7955b54d4d46ee7d5b9d7bcb0f27146a93316a89cbce2cfd",
       "en_sha256": "789bf711625503f8957fbdcd44f1c99c39b8b075c1831358081c77d3143da67e",
       "origin": "ai"
@@ -2927,7 +2927,7 @@
       "origin": "ai"
     },
     "dataList[id=1041402].desc": {
-      "pl": "Zawsze aktywne: rozpoczyna spotkania z 6 [BulletGodok]\n\nPrzy 1+ [BulletGodok], jeżeli na koniec ataku tej jednostki lub sojusznika wróg ma Poczytalność poniżej -40 albo jest Przełamany, używa „Kabum. Kabum.” jako ataku nieopartego (1 raz na turę)\n\nNa koniec ataku przy 0 [BulletGodok] używa „Historie, Które Nie Ustają” jako ataku nieopartego na celu i zużywa 10 Poczytalności, aby [FullReload]",
+      "pl": "Zawsze aktywne: rozpoczyna spotkania z 6 [BulletGodok]\n\nPrzy 1+ [BulletGodok], jeżeli na koniec ataku tej jednostki lub sojusznika wróg ma Poczytalność poniżej -40 albo jest Przełamany, używa „Pif. Paf.” jako ataku nieopartego (1 raz na turę)\n\nNa koniec ataku przy 0 [BulletGodok] używa „Niekończące się opowieści” jako ataku nieopartego na celu i zużywa 10 Poczytalności, aby [FullReload]",
       "kr_sha256": "62ca71bf789181319e414667d8722cb1a1ddbb401ab23dd1d84cfbdf1356b224",
       "en_sha256": "6a473c61995cee26da57b55902dabb9a27c7162c047ac0696b0e80effbcf34fb",
       "origin": "ai"
@@ -2944,7 +2944,7 @@
       "origin": "ai"
     },
     "dataList[id=1041411].desc": {
-      "pl": "Gdy wróg otrzymuje obrażenia [Sinking], zyskuje 1 [AlriuneEGOWe]\nZyskuje [AlriuneEGOWe] równy nakładanym [AlriuneEGOThey] za każdym razem, gdy wrogowie zyskują [AlriuneEGOThey]\nGdy wywołany zostaje [VibrationExplosion], zyskuje 2 [AlriuneEGOWe]\n\nNa koniec Umiejętności ataku przy 30+ [AlriuneEGOWe] uruchamia „Wspaniałomyślny Koniec” na celu z najwyższym Stosem [AlriuneEGOThey]\n\nZadaje +([AlriuneEGOThey] celu)% obrażeń Przełamanym celom\n\nJeżeli ta jednostka straciła w tej turze 10%+ HP, odzyskuje 3% HP i 10 Poczytalności (1 raz na turę)",
+      "pl": "Gdy wróg otrzymuje obrażenia [Sinking], zyskuje 1 [AlriuneEGOWe]\nZyskuje [AlriuneEGOWe] równy nakładanym [AlriuneEGOThey] za każdym razem, gdy wrogowie zyskują [AlriuneEGOThey]\nGdy wywołany zostaje [VibrationExplosion], zyskuje 2 [AlriuneEGOWe]\n\nNa koniec Umiejętności ataku przy 30+ [AlriuneEGOWe] uruchamia „Wspaniały koniec” na celu z najwyższym Stosem [AlriuneEGOThey]\n\nZadaje +([AlriuneEGOThey] celu)% obrażeń Przełamanym celom\n\nJeżeli ta jednostka straciła w tej turze 10%+ HP, odzyskuje 3% HP i 10 Poczytalności (1 raz na turę)",
       "kr_sha256": "a4b7e36456ae8d8fb7e773b515261468c4afac3cb213ae95770d4194484bc630",
       "en_sha256": "23a98d66096dcf1cbabc398216e26c4bebd728ebfabae9ac40722f906f77d326",
       "origin": "ai"
@@ -3103,7 +3103,7 @@
       "origin": "ai"
     },
     "dataList[id=1041603].desc": {
-      "pl": "Przy wejściu na pole zyskuje 25 [NoirSuitAlly]\n\nNa początku tury\n- zyskuje Tarczę równą (([NoirSuitAlly]\n+ [RealisationAlly]) / 5)% Maks. HP\n- jeżeli ma [RealisationAlly], „Potrójny Podbijany Ścieg” stosuje się jako „Single Kick - Couture Multiple”",
+      "pl": "Przy wejściu na pole zyskuje 25 [NoirSuitAlly]\n\nNa początku tury\n- zyskuje Tarczę równą (([NoirSuitAlly]\n+ [RealisationAlly]) / 5)% Maks. HP\n- jeżeli ma [RealisationAlly], „Triple Stamped Stitching” stosuje się jako „One Kick - Couture Multiple”",
       "kr_sha256": "63223edd1b39872eace86d6ceaef22e56e4531a1bcdf8a0771267b77734d6cf9",
       "en_sha256": "dd1bea1020aa92b6f02b1f7f04f9125bd15db5aea5a4346eb37f71ebc4d27892",
       "origin": "ai"
@@ -3120,7 +3120,7 @@
       "origin": "ai"
     },
     "dataList[id=1041604].desc": {
-      "pl": "Za każde łączne zużycie 10 własnego Licznika [ChargeNoirAlly] podczas walki zyskuje 1 Mocy [ChargeNoirAlly]\n\nNa koniec tury poniżej 3 Mocy [ChargeNoirAlly] zużywa całe Liczniki [ChargeNoirAlly], aby zyskać (zużyta wartość x 5) Tarczy w następnej turze\n\nPrzy 3+ Mocy [ChargeNoirAlly] podstawowe Umiejętności tej jednostki zyskują o 1 więcej Licznika [ChargeNoirAlly], gdy ma poniżej 12 Licznika [ChargeNoirAlly]\n\nPrzy użyciu podstawowej Umiejętności ataku,\n- Jeżeli cel ma 6+ Mocy [Vibration], Moc Monet +1\n- Przy 3+ Mocy [ChargeNoirAlly] Moc Monet +1\n- Zadaje +(własna Moc [ChargeNoirAlly] x 2)% obrażeń (maks. 10%)\n· Jeżeli tą Umiejętnością jest „Potrójny Podbijany Ścieg” albo „Single Kick - Couture Multiple”, zamiast tego zadaje +(własna Moc [ChargeNoirAlly] x 4)% obrażeń (maks. 20%)",
+      "pl": "Za każde łączne zużycie 10 własnego Licznika [ChargeNoirAlly] podczas walki zyskuje 1 Mocy [ChargeNoirAlly]\n\nNa koniec tury poniżej 3 Mocy [ChargeNoirAlly] zużywa całe Liczniki [ChargeNoirAlly], aby zyskać (zużyta wartość x 5) Tarczy w następnej turze\n\nPrzy 3+ Mocy [ChargeNoirAlly] podstawowe Umiejętności tej jednostki zyskują o 1 więcej Licznika [ChargeNoirAlly], gdy ma poniżej 12 Licznika [ChargeNoirAlly]\n\nPrzy użyciu podstawowej Umiejętności ataku,\n- Jeżeli cel ma 6+ Mocy [Vibration], Moc Monet +1\n- Przy 3+ Mocy [ChargeNoirAlly] Moc Monet +1\n- Zadaje +(własna Moc [ChargeNoirAlly] x 2)% obrażeń (maks. 10%)\n· Jeżeli tą Umiejętnością jest „Triple Stamped Stitching” albo „One Kick - Couture Multiple”, zamiast tego zadaje +(własna Moc [ChargeNoirAlly] x 4)% obrażeń (maks. 20%)",
       "kr_sha256": "494cb89f85b7c2a1684d192e43ec7ec6c95bc22563e8d19cbb109a2d3db4dadb",
       "en_sha256": "58ac2b6e4a0eff3bfe05c5a78ec697d4c3a082f2bc389c2c777582cc53636412",
       "origin": "ai"
@@ -3918,7 +3918,7 @@
       "en_sha256": "a54cb46f70fbda61e49a934c561d8cdaf4698cbdda993d45c4a6970e8105c67a"
     },
     "dataList[id=1061001].desc": {
-      "pl": "Jeżeli cel jest <Krwiożercą> albo <Workiem Krwi>, zadaje +10% obrażeń\nPrzy użyciu Umiejętności, jeżeli ma [Laceration], przy trafieniu nakłada 3 [Burst] (1 raz na turę)",
+      "pl": "Jeżeli cel jest <Krwiożercą> albo <Bukłakiem Krwi>, zadaje +10% obrażeń\nPrzy użyciu Umiejętności, jeżeli ma [Laceration], przy trafieniu nakłada 3 [Burst] (1 raz na turę)",
       "kr_sha256": "ed10212cde6baeb30874386357513e345764037416e67de59bc7a1ff22051fa1",
       "en_sha256": "839158852b8ccf8415e3403577adbcc3dd6439300287ec0e77d33c7df6d176fc",
       "origin": "ai"
@@ -3929,7 +3929,7 @@
       "en_sha256": "711d96d9ab12bb300d42251bdde397e479f4cb39c6a04d9fc6f7f7fa4996fbf6"
     },
     "dataList[id=1061011].desc": {
-      "pl": "Jeżeli cel jest <Krwiożercą> albo <Workiem Krwi> albo ma 10+ [Burst], zadaje +10% obrażeń\nPrzy użyciu Umiejętności, jeżeli ma [Laceration], przy trafieniu nakłada 3 [Burst] (2 razy na turę)",
+      "pl": "Jeżeli cel jest <Krwiożercą> albo <Bukłakiem Krwi> albo ma 10+ [Burst], zadaje +10% obrażeń\nPrzy użyciu Umiejętności, jeżeli ma [Laceration], przy trafieniu nakłada 3 [Burst] (2 razy na turę)",
       "kr_sha256": "43f9870b9cead451e88a50449a7d857dad729acf92e007553f01f704b0e5c4fa",
       "en_sha256": "7c9311e6bfb11cf737c628d2b22d1d93959de116ecbe17279e0e0e5091ca3f9f",
       "origin": "ai"
@@ -4084,7 +4084,7 @@
       "en_sha256": "58be56c17217049fb5cb3ddf77da2527342ba4f30b34104e04030bf2f4f79066"
     },
     "dataList[id=1061401].desc": {
-      "pl": "Zanim Apprentis Ringu Faust użyje Umiejętności 3 (poza Umiejętnościami E.G.O), Abi Ringu Hong Lu używa na niej „O, Jak Uwielbiamy Ciało i Krew” (1 raz na turę)\n\nPrzy trafieniu, jeżeli Umiejętność ataku nakłada negatywny efekt, odzyskuje 4 Poczytalności na koniec ataku (3 razy na turę)",
+      "pl": "Zanim Apprentis Ringu Faust użyje Umiejętności 3 (poza Umiejętnościami E.G.O), Abi Ringu Hong Lu używa na niej „Ach, jakże kochamy krew i ciało” (1 raz na turę)\n\nPrzy trafieniu, jeżeli Umiejętność ataku nakłada negatywny efekt, odzyskuje 4 Poczytalności na koniec ataku (3 razy na turę)",
       "kr_sha256": "35035a99fbae15f680ff5ad981bef8c0f563e6067093b6ec01641102ab16d6ff",
       "en_sha256": "ed4169be23feafbd72100dd606de7e2d9916890cccb16f80d7ac0584f6ba32f3",
       "origin": "ai"
@@ -4135,7 +4135,7 @@
       "origin": "ai"
     },
     "dataList[id=1061411].desc": {
-      "pl": "Zanim Apprentis Ringu Faust użyje Umiejętności 3 (poza Umiejętnościami E.G.O), Abi Ringu Hong Lu używa na niej „O, Jak Uwielbiamy Ciało i Krew” (1 raz na turę)\n\nPrzy trafieniu, jeżeli Umiejętność ataku nakłada negatywny efekt, odzyskuje 4 Poczytalności na koniec ataku (3 razy na turę)\n- Jeżeli Poczytalność jest na maksimum w momencie tego odzysku, zyskuje 1 [SlashDamageUp] w następnej turze (1 raz na turę)",
+      "pl": "Zanim Apprentis Ringu Faust użyje Umiejętności 3 (poza Umiejętnościami E.G.O), Abi Ringu Hong Lu używa na niej „Ach, jakże kochamy krew i ciało” (1 raz na turę)\n\nPrzy trafieniu, jeżeli Umiejętność ataku nakłada negatywny efekt, odzyskuje 4 Poczytalności na koniec ataku (3 razy na turę)\n- Jeżeli Poczytalność jest na maksimum w momencie tego odzysku, zyskuje 1 [SlashDamageUp] w następnej turze (1 raz na turę)",
       "kr_sha256": "3367ec0185f59cfb1eef172d3c01578cbae2ea0cb75b00f260ef969409f55eb2",
       "en_sha256": "910250e2c048a19528f091cf1c2434449b6e128f5771d922907238fe7800e6b2",
       "origin": "ai"
@@ -4240,7 +4240,7 @@
       "en_sha256": "195c5714ce092df320c938ad832f14bfc89659cf6ace85931c82080b3959a2db"
     },
     "dataList[id=1061701].desc": {
-      "pl": "Moc Starcia Umiejętności obrony +1 za każdą Moc [ChargeNoirAlly] (maks. 5)\n\nPrzy 8+ [NoirBindArmorAlly] po zużyciu Licznika [ChargeNoirAlly] Umiejętnością „Komunikat Ostrzegawczy” zyskuje na koniec tej Umiejętności Licznik [ChargeNoirAlly] równy liczbie zużytego Licznika [ChargeNoirAlly] (1 raz na turę)",
+      "pl": "Moc Starcia Umiejętności obrony +1 za każdą Moc [ChargeNoirAlly] (maks. 5)\n\nPrzy 8+ [NoirBindArmorAlly] po zużyciu Licznika [ChargeNoirAlly] Umiejętnością „Komunikat ostrzegawczy” zyskuje na koniec tej Umiejętności Licznik [ChargeNoirAlly] równy liczbie zużytego Licznika [ChargeNoirAlly] (1 raz na turę)",
       "kr_sha256": "762ec2d89b159874c458b99a6555ca04ff24ed86a54007deb91843cd34a98294",
       "en_sha256": "8c9ef4174fd7fb0ce6764001ee5e224a4bdc1a78cd21ef785a45449d11cbacdc",
       "origin": "ai"
@@ -4770,7 +4770,7 @@
       "en_sha256": "ae37fcfcd0b53181e36372c2c03e866acc61ebd6f7008706b13183934eaf347e"
     },
     "dataList[id=1071211].desc": {
-      "pl": "Jeżeli 2 lub więcej Tożsamości Klanu Kurokumo (łącznie z tą jednostką) uczestniczy w walce, zyskuje 1 [BlackCloudBlade] (maks. 1)\n\nZadaje +10% obrażeń wrogom, którzy w tej turze użyli Umiejętności obrony albo mieli Maks. HP przed atakiem\n\nJeżeli wróg w tej turze zaatakował Umiejętnością innego sojusznika (poza tą jednostką) i zadał obrażenia, atakuje nieoparciego agresora Umiejętnością 1 (1 raz na turę)\n\n<style=\"highlight\">Jeżeli wróg zabił innego sojusznika albo HP zaatakowanego sojusznika jest poniżej 25% po jego ataku, atakuje nieoparciego agresora <Zasady Zauloków> (1 raz na sojusznika; 2 razy na turę; Umiejętność uruchomiona tym efektem liczy się jako Umiejętność ataku)</style>",
+      "pl": "Jeżeli 2 lub więcej Tożsamości Klanu Kurokumo (łącznie z tą jednostką) uczestniczy w walce, zyskuje 1 [BlackCloudBlade] (maks. 1)\n\nZadaje +10% obrażeń wrogom, którzy w tej turze użyli Umiejętności obrony albo mieli Maks. HP przed atakiem\n\nJeżeli wróg w tej turze zaatakował Umiejętnością innego sojusznika (poza tą jednostką) i zadał obrażenia, atakuje nieoparciego agresora Umiejętnością 1 (1 raz na turę)\n\n<style=\"highlight\">Jeżeli wróg zabił innego sojusznika albo HP zaatakowanego sojusznika jest poniżej 25% po jego ataku, atakuje nieoparciego agresora <Zasady Zaułków> (1 raz na sojusznika; 2 razy na turę; Umiejętność uruchomiona tym efektem liczy się jako Umiejętność ataku)</style>",
       "kr_sha256": "ee2919858e69d47e57b7f7f83d25f6e291074aca9928bb51236d25a1ca0159a0",
       "en_sha256": "24dafe117b02425e7241fd461e1b56ac67e708ebd25f52efe3cf052d3a3804f2",
       "origin": "ai"
@@ -4920,7 +4920,7 @@
       "en_sha256": "f7a0a43e88e3e0377232b5ab03244ee11b7359e7aaa53269c09e5520969098c6"
     },
     "dataList[id=1071512].desc": {
-      "pl": "Gdy ta jednostka albo sojusznik frakcji Środkowego zostaje trafiony przez wroga, nakłada 1 [VendettaMark] na tego wroga i zyskuje 1 [VengeanceBookHeathcliff] (1 raz na Umiejętność)\nGdy Tożsamość sojusznika ginie, zyskuje 3 [VengeanceBookHeathcliff]\n\n<style=\"highlight\">Na początku tury przy 15+ [MiddleFingerTattooID] stosuje poniższe efekty:\n- Zamienia jedną podstawową Umiejętność na „WSZYSCY, EGZEKUCJA!!” (najpierw Umiejętność lewego dolnego pola slotu po lewej stronie panelu)\n· Jeżeli zamieniona Umiejętność stanie się niedostępna, bo została zamieniona na inną, ponownie uruchamia powyższy efekt\n- Zmienia muzykę walki do końca tury (z wyłączeniem niektórych spotkań)\n\nNa początku walki w turze Wejścia z rezerwy albo Powrotu używa „MOJE KUPONY NA FRYZUROOOOOOO!!!!” na losowym celu\n- Na koniec ataku tej Umiejętności nakłada 1 [AttackUp] i 1 [DefenseUp] na wszystkich sojuszników frakcji Środkowego</style>",
+      "pl": "Gdy ta jednostka albo sojusznik frakcji Środkowego zostaje trafiony przez wroga, nakłada 1 [VendettaMark] na tego wroga i zyskuje 1 [VengeanceBookHeathcliff] (1 raz na Umiejętność)\nGdy Tożsamość sojusznika ginie, zyskuje 3 [VengeanceBookHeathcliff]\n\n<style=\"highlight\">Na początku tury przy 15+ [MiddleFingerTattooID] stosuje poniższe efekty:\n- Zamienia jedną podstawową Umiejętność na „WSZYSTKICH NA EGZEKUCJĘ!!” (najpierw Umiejętność lewego dolnego pola slotu po lewej stronie panelu)\n· Jeżeli zamieniona Umiejętność stanie się niedostępna, bo została zamieniona na inną, ponownie uruchamia powyższy efekt\n- Zmienia muzykę walki do końca tury (z wyłączeniem niektórych spotkań)\n\nNa początku walki w turze Wejścia z rezerwy albo Powrotu używa „MOJE KUPONY DO FRYZJEEEEEEERA!!!!” na losowym celu\n- Na koniec ataku tej Umiejętności nakłada 1 [AttackUp] i 1 [DefenseUp] na wszystkich sojuszników frakcji Środkowego</style>",
       "kr_sha256": "cad0874837689a3052833aaa98f7cf07f2dc9f30a74f728bcb616c70e152378c",
       "en_sha256": "9cbb57eeffefd2812277efd0cdfb76a563a1aace9ee9889a4f8f574664826469",
       "origin": "ai"
@@ -4964,7 +4964,7 @@
       "en_sha256": "74740571d38025c13f1cad4eaeaa63c1a5fc32cd20804a40edebff46ccb1a5ff"
     },
     "dataList[id=1071603].desc": {
-      "pl": "Jeżeli Dom Pająków: Piastun z Kciuka Rodion jest na polu, uruchamia poniższe efekty:\n(nie aktywuje w turze Paniki albo Przełamania tej jednostki)\n- Gdy Abi Kciuka Rodion (posiadająca [FutureEyeOnRodion]) trafia wroga podstawową Umiejętnością, na koniec tego ataku podąża „La Spada di Palermo” jako atak nieoparty przeciwko celowi (1 raz na turę)\n- Na początku walki, jeżeli Abi Kciuka Rodion (posiadająca [FutureEyeOffRodion]) jest celem ataku nieopartego wroga, Uczeń z Kciuka Heathcliff zyskuje 1 [SupportProtect]\n(ten [SupportProtect] uruchamia się wyłącznie dla Dom Pająków: Piastun z Kciuka Rodion)",
+      "pl": "Jeżeli Dom Pająków: Piastun z Kciuka Rodion jest na polu, uruchamia poniższe efekty:\n(nie aktywuje w turze Paniki albo Przełamania tej jednostki)\n- Gdy Abi Kciuka Rodion (posiadająca [FutureEyeOnRodion]) trafia wroga podstawową Umiejętnością, na koniec tego ataku podąża „La Spada di Palermo” jako atak nieoparty przeciwko celowi (1 raz na turę)\n- Na początku walki, jeżeli Abi Kciuka Rodion (posiadająca [FutureEyeOffRodion]) jest celem ataku nieopartego wroga, Uczeń Kciuka Heathcliff zyskuje 1 [SupportProtect]\n(ten [SupportProtect] uruchamia się wyłącznie dla Dom Pająków: Piastun z Kciuka Rodion)",
       "kr_sha256": "22b2407567d46bcfdba1b6e8a0acb5eebb4d08c42be56129fff133ab1572a767",
       "en_sha256": "148a06ec4e0b5dd06f401ee24be2af3977d4955cf66bd0988c51277809260152",
       "origin": "ai"
@@ -5030,7 +5030,7 @@
       "en_sha256": "4defd2bd9d1f7e6fff49c13c0a010145ef2df98b4072c88e7d0c141142a56566"
     },
     "dataList[id=1071713].desc": {
-      "pl": "Za każde utratę 3% HP zyskuje 1 Licznika [ChargeRougeAlly] (maks. 20 na turę)\n\nZa każde utratę 1.5% HP zyskuje 1 [NiddlePinGather]\n\nEfekty zużycia HP własnych podstawowych Umiejętności nie Przełamują ani nie obniżają HP tej jednostki poniżej 1 (przy 1 HP efekty zużycia HP podstawowych Umiejętności uruchamiane są bezpłatnie)\n\nPrzy 3 [NeedlekinAlly], na koniec Umiejętności ataku używa Umiejętności „Podwójny ścieg za szwem bocznym? Podwójna igła! Odrzucone!” na losowych wrogach",
+      "pl": "Za każde utratę 3% HP zyskuje 1 Licznika [ChargeRougeAlly] (maks. 20 na turę)\n\nZa każde utratę 1.5% HP zyskuje 1 [NiddlePinGather]\n\nEfekty zużycia HP własnych podstawowych Umiejętności nie Przełamują ani nie obniżają HP tej jednostki poniżej 1 (przy 1 HP efekty zużycia HP podstawowych Umiejętności uruchamiane są bezpłatnie)\n\nPrzy 3 [NeedlekinAlly], na koniec Umiejętności ataku używa Umiejętności „Dwa szwy za szwem bocznym? Podwójna igła. Odpada!” na losowych wrogach",
       "kr_sha256": "fd2a808130e8f1520c1e9938dba05b4738d43257d7bdf46ec8bd0548aaae6021",
       "en_sha256": "f6805e7c72364f467f401ac1159c916e0ea183f52b788c2ad7c1123cae1e4c0a",
       "origin": "ai"
@@ -5400,7 +5400,7 @@
       "origin": "ai"
     },
     "dataList[id=1081202].desc": {
-      "pl": "Przy Odwrócie z walki nakłada 1 Wzrost Poziomu Ataku w następnej turze sojusznikom w kolejności przydziału\n- Liczba objętych sojuszników: liczba stosów [StartXichun]\n- Jeżeli objętym sojusznikiem jest jednostka „Rodu Jia”, zamiast tego nakłada 2 Wzrostu Poziomu Ataku w następnej turze\n- Nie dotyczy sojuszników, którzy w następnej turze Powracają albo Wchodzą z rezerwy\n\nW turze Wejścia z rezerwy albo Powrotu zyskuje [WaitingXichun], a na początku walki, jako pierwsza Umiejętność w kolejce, używa „Szkarłatny Cios - Wyrzutnia【始】” na losowym celu",
+      "pl": "Przy Odwrócie z walki nakłada 1 Wzrost Poziomu Ataku w następnej turze sojusznikom w kolejności przydziału\n- Liczba objętych sojuszników: liczba stosów [StartXichun]\n- Jeżeli objętym sojusznikiem jest jednostka „Rodu Jia”, zamiast tego nakłada 2 Wzrostu Poziomu Ataku w następnej turze\n- Nie dotyczy sojuszników, którzy w następnej turze Powracają albo Wchodzą z rezerwy\n\nW turze Wejścia z rezerwy albo Powrotu zyskuje [WaitingXichun], a na początku walki, jako pierwsza Umiejętność w kolejce, używa „Szkarłatny cios - Wyrzutnia【始】” na losowym celu",
       "kr_sha256": "a2d9a74130718af8713fcbd0a1248bd860a47673694b6c85a59b0976f8d26cf7",
       "en_sha256": "830b7ad173752de59c4cb8da097d14a29ed86ef898bc410a992590fc554427d1",
       "origin": "ai"
@@ -5411,7 +5411,7 @@
       "en_sha256": "48c6ec838bea387ffcab0e380604bb547c6856f4868c22bbd96b0d0cbd20dc29"
     },
     "dataList[id=1081202].summary": {
-      "pl": "Na początku walki w turze Wejścia z rezerwy albo Powrotu, jako pierwsza Umiejętność w kolejce, używa \"Szkarłatny Cios - Wyrzutnia(始)\" na losowym celu",
+      "pl": "Na początku walki w turze Wejścia z rezerwy albo Powrotu, jako pierwsza Umiejętność w kolejce, używa \"Szkarłatny cios - Wyrzutnia(始)\" na losowym celu",
       "kr_sha256": "469e07ee3fd818f5b2902adcc47124d421fccb6c50d5c88cf17205634474fbc7",
       "en_sha256": "e5b4012595dcf04122baa498ce35f8e97885a7c8329650bfb8ab5d18f23cd20c",
       "origin": "ai"
@@ -5580,7 +5580,7 @@
       "origin": "ai"
     },
     "dataList[id=1081513].desc": {
-      "pl": "<style=\"highlight\">Na koniec podstawowej Umiejętności ataku, przy 15+ stosach [WindBladeIshmael], stosuje „Rozliczenie - Błękitny Falujący Płomień” (1 raz na turę)</style>\n\nPrzy przegranej w starciu Umiejętności obrony, przy 3+ [Agility], do końca Umiejętności obrony nie może zostać Przełamana obrażeniami, a po trafieniu stosuje „Odbieranie Kości” (2 razy na turę, z wyłączeniem wymuszonego Przełamania)",
+      "pl": "<style=\"highlight\">Na koniec podstawowej Umiejętności ataku, przy 15+ stosach [WindBladeIshmael], stosuje „Wyrównanie szans - Lśniący falisty płomień” (1 raz na turę)</style>\n\nPrzy przegranej w starciu Umiejętności obrony, przy 3+ [Agility], do końca Umiejętności obrony nie może zostać Przełamana obrażeniami, a po trafieniu stosuje „Odbieranie Kości” (2 razy na turę, z wyłączeniem wymuszonego Przełamania)",
       "kr_sha256": "9fab25c128ab213239e9621051c348b412e94bff05813f7cd12e9dba4d40b0a7",
       "en_sha256": "341891c341125a99dedb8b1f3bb5991ae4be00361a53bcce98687766b5752133",
       "origin": "ai"
@@ -5625,7 +5625,7 @@
       "en_sha256": "caaaa365f1476d0b5ffe07c2a3121bf8e10083da7bf5c375be7a91416a8f6254"
     },
     "dataList[id=1081602].desc": {
-      "pl": "Za każde łączne zużycie 10 własnego Licznika [ChargeRougeAlly] podczas walki zyskuje 1 [ChargeRougeAlly]\n\nEfekty zużycia HP własnych podstawowych Umiejętności nie Przełamują ani nie obniżają HP tej jednostki poniżej 1\n(Przy 1 HP efekty zużycia HP podstawowych Umiejętności uruchamiane są bezpłatnie)\n\nW tym spotkaniu, gdy ta jednostka otrzymuje obrażenia redukujące HP do 0, unieważnia te obrażenia; natychmiast zyskuje 2 [RougeIshmaelCocoon] i wchodzi w stan [RougeIshmaelCocoon] (1 raz na spotkanie)\n- Jeżeli weszła w stan [RougeIshmaelCocoon] przez efekty Umiejętności obrony, powyższy efekt nie uruchamia się do końca spotkania\n\nWchodząc w stan [RougeIshmaelCocoon], zyskuje Tarczę równą własnemu Maks. HP\n- Tarcza zyskana tym efektem nie wygasa na koniec tury\n- Gdy stan [RougeIshmaelCocoon] wygasa, Tarcza zyskana powyższym efektem wygasa\n\nW stanie [RougeIshmaelCocoon] dostępna jest wyłącznie Umiejętność „Na Głos Chętnie Wycofuję się do Siebie” (Umiejętności E.G.O niedostępne)\n\nNa koniec tury, przy 0 stosów [RougeIshmaelCocoon], stan [RougeIshmaelCocoon] wygasa, jednostka wchodzi w stan [RougeIshmaelEclose] i zyskuje 5 Licznika [ChargeRougeAlly]",
+      "pl": "Za każde łączne zużycie 10 własnego Licznika [ChargeRougeAlly] podczas walki zyskuje 1 [ChargeRougeAlly]\n\nEfekty zużycia HP własnych podstawowych Umiejętności nie Przełamują ani nie obniżają HP tej jednostki poniżej 1\n(Przy 1 HP efekty zużycia HP podstawowych Umiejętności uruchamiane są bezpłatnie)\n\nW tym spotkaniu, gdy ta jednostka otrzymuje obrażenia redukujące HP do 0, unieważnia te obrażenia; natychmiast zyskuje 2 [RougeIshmaelCocoon] i wchodzi w stan [RougeIshmaelCocoon] (1 raz na spotkanie)\n- Jeżeli weszła w stan [RougeIshmaelCocoon] przez efekty Umiejętności obrony, powyższy efekt nie uruchamia się do końca spotkania\n\nWchodząc w stan [RougeIshmaelCocoon], zyskuje Tarczę równą własnemu Maks. HP\n- Tarcza zyskana tym efektem nie wygasa na koniec tury\n- Gdy stan [RougeIshmaelCocoon] wygasa, Tarcza zyskana powyższym efektem wygasa\n\nW stanie [RougeIshmaelCocoon] dostępna jest wyłącznie Umiejętność „Jak każe głos, chętnie zamykam się w sobie” (Umiejętności E.G.O niedostępne)\n\nNa koniec tury, przy 0 stosów [RougeIshmaelCocoon], stan [RougeIshmaelCocoon] wygasa, jednostka wchodzi w stan [RougeIshmaelEclose] i zyskuje 5 Licznika [ChargeRougeAlly]",
       "kr_sha256": "50954c4e208ebe52d6178ece14e091b2dfbdd076ad53f5ade456de0b25951d3c",
       "en_sha256": "52dc6829bf1973e8ac66a389cf09a15ed9e6c0375ca42b03254e1104b397642f",
       "origin": "ai"
@@ -6188,7 +6188,7 @@
       "en_sha256": "737250f70bb33b35b515147673bd1e3ff398a9e5a6deaa48b90b4ae53813a3cd"
     },
     "dataList[id=1091503].desc": {
-      "pl": "Na koniec walki nakłada 1 [IntenseColorsRodion] w następnej turze wrogom mającym jednocześnie [BearClawWoundAlly], [EagleClawWoundAlly] i [BoldBrushstrokesRodion]\n- Jeżeli cel ma po 3+/6+/9+ [BearClawWoundAlly] i [EagleClawWoundAlly], zamiast tego nakłada 2/3/4 [IntenseColorsRodion] (liczba opiera się na efekcie z najmniejszą liczbą stosów)\n\nPo spełnieniu 1 z poniższych warunków, na koniec tury zyskuje 1 [FaubismWolfMaskRodion]\n- Nałożyła [IntenseColorsRodion] 3 razy (liczy się jako 1 raz na turę niezależnie od liczby nałożeń podczas walki)\n- Użyła „Krytyki” 2 razy\n- Użyła „Wykwint Nieustannie Pulsującej Szkarłatności pod Twoją Skórą”",
+      "pl": "Na koniec walki nakłada 1 [IntenseColorsRodion] w następnej turze wrogom mającym jednocześnie [BearClawWoundAlly], [EagleClawWoundAlly] i [BoldBrushstrokesRodion]\n- Jeżeli cel ma po 3+/6+/9+ [BearClawWoundAlly] i [EagleClawWoundAlly], zamiast tego nakłada 2/3/4 [IntenseColorsRodion] (liczba opiera się na efekcie z najmniejszą liczbą stosów)\n\nPo spełnieniu 1 z poniższych warunków, na koniec tury zyskuje 1 [FaubismWolfMaskRodion]\n- Nałożyła [IntenseColorsRodion] 3 razy (liczy się jako 1 raz na turę niezależnie od liczby nałożeń podczas walki)\n- Użyła „Krytyki” 2 razy\n- Użyła „Wyrwij spod skóry pulsującą czerwień”",
       "kr_sha256": "9a3dedccaa5ef781a3924b3632005849ede3684b7e6d3b105c20548a48d3788b",
       "en_sha256": "c90c87f6798f9c03966f2d6dce9f4987b87c6631675ded6d9805eee71c2be2c3",
       "origin": "ai"
@@ -6293,7 +6293,7 @@
       "origin": "ai"
     },
     "dataList[id=1091702].desc": {
-      "pl": "Za każde łączne zużycie 10 własnego Licznika [ChargeKhaki] podczas walki zyskuje 1 Mocy [ChargeKhaki]\n\nNa koniec ataku innego sojusznika z [NoirScissorShield] stosuje „Wycenianie Szablonów” przeciwko celowi tego sojusznika (1 raz na turę)\n- [BeforeUse] Jeżeli cel ma 2+ [NoirScissorAlly], zamiast tego stosuje „Wycinankę” (1 raz na turę)",
+      "pl": "Za każde łączne zużycie 10 własnego Licznika [ChargeKhaki] podczas walki zyskuje 1 Mocy [ChargeKhaki]\n\nNa koniec ataku innego sojusznika z [NoirScissorShield] stosuje „Kopiowanie wykroju” przeciwko celowi tego sojusznika (1 raz na turę)\n- [BeforeUse] Jeżeli cel ma 2+ [NoirScissorAlly], zamiast tego stosuje „Wycięcie” (1 raz na turę)",
       "kr_sha256": "46669845f8590c1a00e392fa731dbd37cc51d4b1b5823bbe4a75ff927306255c",
       "en_sha256": "7ec3ad4589fe6cf3b5f23f9575b8308f637464af8b241528332f2ec91f53e3fd",
       "origin": "ai"
@@ -6921,7 +6921,7 @@
       "origin": "ai"
     },
     "dataList[id=1101702].desc": {
-      "pl": "W menu wyposażenia drużyny:\n- Wybranie Fiksera <noparse>Biura Klina</noparse> Sinclair automatycznie wybiera Tożsamość Don Quixote jako Fikser <noparse>Biura Klina</noparse> Don Quixote\n- Odwołanie Fiksera <noparse>Biura Klina</noparse> Don Quixote automatycznie wybiera Tożsamość Sinclair jako najnowszą wybraną Tożsamość, która nie jest Fikserem <noparse>Biura Klina</noparse> Sinclair (jeżeli Tożsamość Fikser <noparse>Biura Klina</noparse> Sinclair była już wybrana przy wejściu do menu wyposażenia, jej odwołanie automatycznie wybierze Grzesznik LCB Sinclair)\n\nOd początku tury do rozpoczęcia walki, jeżeli Szybkość jest niższa niż Szybkość sojusznika Tożsamości Fikser <noparse>Biura Klina</noparse> Don Quixote, Szybkość rośnie, aż wartości się zrównają (ten efekt nie uruchamia się, jeżeli którakolwiek z tych dwóch Tożsamości ma -45 Poczytalności albo działa na nią efekt unieruchamiający Szybkość)",
+      "pl": "W menu wyposażenia drużyny:\n- Wybranie Fiksera <noparse>Biura Klin</noparse> Sinclair automatycznie wybiera Tożsamość Don Quixote jako Fikser <noparse>Biura Klin</noparse> Don Quixote\n- Odwołanie Fiksera <noparse>Biura Klin</noparse> Don Quixote automatycznie wybiera Tożsamość Sinclair jako najnowszą wybraną Tożsamość, która nie jest Fikserem <noparse>Biura Klin</noparse> Sinclair (jeżeli Tożsamość Fikser <noparse>Biura Klin</noparse> Sinclair była już wybrana przy wejściu do menu wyposażenia, jej odwołanie automatycznie wybierze Grzesznik LCB Sinclair)\n\nOd początku tury do rozpoczęcia walki, jeżeli Szybkość jest niższa niż Szybkość sojusznika Tożsamości Fikser <noparse>Biura Klin</noparse> Don Quixote, Szybkość rośnie, aż wartości się zrównają (ten efekt nie uruchamia się, jeżeli którakolwiek z tych dwóch Tożsamości ma -45 Poczytalności albo działa na nią efekt unieruchamiający Szybkość)",
       "kr_sha256": "44e99803b6cad63bcf2feea937827ffb35e1423a9103089328ee9c4c96c28567",
       "en_sha256": "2b124a2e8975003e21506700a8b519767ed4811bc393e2f35af6ab12cc159f34",
       "origin": "ai"
@@ -6955,7 +6955,7 @@
       "origin": "ai"
     },
     "dataList[id=1101704].desc": {
-      "pl": "Gdy sojusznik Tożsamości <noparse>Dawn Office</noparse> Fikser Faust używa Umiejętności „Rozczłonkowanie w Południe”, moneta 2 tej Umiejętności zyskuje poniższe efekty (1 raz na turę):\n- [ComboSkill]: Fikser <noparse>Biura Klina</noparse> Sinclair\n· [OnSucceedAttack] Nakłada 2 [Combustion] i zwiększa Licznik [Combustion] o 2\n· [OnSucceedAttack] Nakłada 2 [Vibration]\n· [OnSucceedAttack] Nakłada 1 [WedgeMarkGreen]\n· [OnSucceedAttack] Sojusznik Tożsamości Szef <noparse>Biura Klina</noparse> Outis zyskuje 1 [ComboWedgeDawn]",
+      "pl": "Gdy sojusznik Tożsamości <noparse>Dawn Office</noparse> Fikser Faust używa Umiejętności „Rozczłonkowanie w samo południe”, moneta 2 tej Umiejętności zyskuje poniższe efekty (1 raz na turę):\n- [ComboSkill]: Fikser <noparse>Biura Klin</noparse> Sinclair\n· [OnSucceedAttack] Nakłada 2 [Combustion] i zwiększa Licznik [Combustion] o 2\n· [OnSucceedAttack] Nakłada 2 [Vibration]\n· [OnSucceedAttack] Nakłada 1 [WedgeMarkGreen]\n· [OnSucceedAttack] Sojusznik Tożsamości Szef <noparse>Biura Klin</noparse> Outis zyskuje 1 [ComboWedgeDawn]",
       "kr_sha256": "61f3b19f8f1fdf59b2f1c1da56b6b5bfff37e55ad7f39a7310b20e8c4552a026",
       "en_sha256": "41bf162f5ed96f236aae8112326cac48dc56b1145a959e4e2f15509d5b2dd2cb",
       "origin": "ai"
@@ -6966,7 +6966,7 @@
       "en_sha256": "0c16b1d73ea0f61211be1c08f6dc488951d2033266868de1c594ecf31200f25a"
     },
     "dataList[id=1101704].summary": {
-      "pl": "Przy Wspólnym Ataku, przy trafieniu monetą 2 Umiejętności „Rozczłonkowanie w Południe”, nakłada [Combustion], [Vibration], [WedgeMarkGreen] i zwiększa Licznik [Combustion]; Outis zyskuje [ComboWedgeDawn]",
+      "pl": "Przy Wspólnym Ataku, przy trafieniu monetą 2 Umiejętności „Rozczłonkowanie w samo południe”, nakłada [Combustion], [Vibration], [WedgeMarkGreen] i zwiększa Licznik [Combustion]; Outis zyskuje [ComboWedgeDawn]",
       "kr_sha256": "2ec1532a9d0299ea0f159faf0155be76792e2fbcf76925694f5cf530fe01ac95",
       "en_sha256": "61507ba66c5c0b01953cae74919d70e8917dd857dbadf6a642b16d876bf4a672",
       "origin": "ai"
@@ -7563,7 +7563,7 @@
       "en_sha256": "c35802d6f56133047fce2f085be1d3478587b4e0b7865765d07a0b349da7d486"
     },
     "dataList[id=1111503].desc": {
-      "pl": "Przy pierwszym wejściu na scenę zyskuje [MiddleFatherSwordOneOutis]\n\nPrzy HP poniżej 80% na koniec Umiejętności stosuje „Czas Rozpakować!” jako atak nieoparty, zamieniając [MiddleFatherSwordOneOutis] w [MiddleFatherSwordTwoOutis]",
+      "pl": "Przy pierwszym wejściu na scenę zyskuje [MiddleFatherSwordOneOutis]\n\nPrzy HP poniżej 80% na koniec Umiejętności stosuje „Pora rozpakować!” jako atak nieoparty, zamieniając [MiddleFatherSwordOneOutis] w [MiddleFatherSwordTwoOutis]",
       "kr_sha256": "78230b2a962c8126b0e53b6b659e945ba5b1da110603ea30925349256d44fb00",
       "en_sha256": "be60e9a28d2389587fde0a5e8f8475382780d5e35e7919eb28fe344cb0973a12",
       "origin": "ai"
@@ -7613,7 +7613,7 @@
       "en_sha256": "93d85a4e8c5a8fa70727cf51b207736fc8d67a97b033d6415ceceea40f7fd6d4"
     },
     "dataList[id=1111507].desc": {
-      "pl": "Przy pierwszym wejściu na scenę zyskuje [MiddleFatherSwordOneOutis]\n\n<style=\"highlight\">Na początku tury, przy 0 stosów [CountSkillMidOutis], zyskuje [CountSkillMidOutis] według etapu odpięczętowania\n- [MiddleFatherSwordOneOutis]: zyskuje 1 stos [CountSkillMidOutis]\n- [MiddleFatherSwordTwoOutis]: zyskuje 2 stosy [CountSkillMidOutis]\n- [MiddleFatherSwordThreeOutis]: zyskuje 2 stosy [CountSkillMidOutis]\n\nPo spełnieniu poniższych warunków traci 1 stos [CountSkillMidOutis] (1 raz na turę)\n- Przy użyciu Umiejętności „Pieczątka Zemsty” (łącznie z uruchomieniem przez Kontrę)\n- Przy sumie Pełnych Rezonansów Zazdrości 6 lub wyższej traci 1 stos na koniec tury\n\nPrzy 0 stosów [CountSkillMidOutis] stosuje „Czas Rozpakować!” jako atak nieoparty na koniec Umiejętności\n- Na koniec tury, przy 0 stosów [CountSkillMidOutis], jeżeli nie użyła „Czas Rozpakować!” w tej turze, stosuje tę Umiejętność na początku walki następnej tury\n- Gdy miecz ma stan [MiddleFatherSwordOneOutis], przy HP poniżej 80% stosuje tę Umiejętność niezależnie od stosów [CountSkillMidOutis]\n\nPrzy HP 50% lub niższym zyskuje 3 [MiddleFatherGutsOutis] (1 raz na spotkanie)\n\nPrzy pierwszym Przełamaniu w tym spotkaniu dochodzi z Przełamania na koniec tury i zyskuje 15 [ResentmentSpiderOutis] (z wyłączeniem wymuszonego Przełamania)\n\nNa początku tury, przy 15 [ResentmentSpiderOutis], zamienia jedną podstawową Umiejętność na panelu na „Pieczątkę Zemsty” albo „Całkowitą Zagładę” (3 razy na spotkanie)\n- Dotyczy wyłącznie dolnej Umiejętności lewego slotu na panelu\n- Nie uruchamia się, jeżeli w danym slocie znajduje się już któraś z tych Umiejętności</style>",
+      "pl": "Przy pierwszym wejściu na scenę zyskuje [MiddleFatherSwordOneOutis]\n\n<style=\"highlight\">Na początku tury, przy 0 stosów [CountSkillMidOutis], zyskuje [CountSkillMidOutis] według etapu odpięczętowania\n- [MiddleFatherSwordOneOutis]: zyskuje 1 stos [CountSkillMidOutis]\n- [MiddleFatherSwordTwoOutis]: zyskuje 2 stosy [CountSkillMidOutis]\n- [MiddleFatherSwordThreeOutis]: zyskuje 2 stosy [CountSkillMidOutis]\n\nPo spełnieniu poniższych warunków traci 1 stos [CountSkillMidOutis] (1 raz na turę)\n- Przy użyciu Umiejętności „Pieczątka Zemsty” (łącznie z uruchomieniem przez Kontrę)\n- Przy sumie Pełnych Rezonansów Zazdrości 6 lub wyższej traci 1 stos na koniec tury\n\nPrzy 0 stosów [CountSkillMidOutis] stosuje „Pora rozpakować!” jako atak nieoparty na koniec Umiejętności\n- Na koniec tury, przy 0 stosów [CountSkillMidOutis], jeżeli nie użyła „Pora rozpakować!” w tej turze, stosuje tę Umiejętność na początku walki następnej tury\n- Gdy miecz ma stan [MiddleFatherSwordOneOutis], przy HP poniżej 80% stosuje tę Umiejętność niezależnie od stosów [CountSkillMidOutis]\n\nPrzy HP 50% lub niższym zyskuje 3 [MiddleFatherGutsOutis] (1 raz na spotkanie)\n\nPrzy pierwszym Przełamaniu w tym spotkaniu dochodzi z Przełamania na koniec tury i zyskuje 15 [ResentmentSpiderOutis] (z wyłączeniem wymuszonego Przełamania)\n\nNa początku tury, przy 15 [ResentmentSpiderOutis], zamienia jedną podstawową Umiejętność na panelu na „Pieczątkę Zemsty” albo „Całkowitą Zagładę” (3 razy na spotkanie)\n- Dotyczy wyłącznie dolnej Umiejętności lewego slotu na panelu\n- Nie uruchamia się, jeżeli w danym slocie znajduje się już któraś z tych Umiejętności</style>",
       "kr_sha256": "2964ec79727a276ebd5e8eea49e5f55cfc32202c5c66856db11135301cde85c1",
       "en_sha256": "7e76617ae7af6ff1ba8f4d5a3b9b2dc00e01fa57de786ce28bbc310fb851a468",
       "origin": "ai"
@@ -7630,7 +7630,7 @@
       "en_sha256": "140a910ebf0779ab319c58822c0e62d998ed082fbec70aed858c7980b878ce0d"
     },
     "dataList[id=1111513].desc": {
-      "pl": "Przy pierwszym wejściu na scenę zyskuje [MiddleFatherSwordOneOutis]\n\n<style=\"highlight\">Po zdjęciu każdej pieczęci z miecza zyskuje [CountSkillMidOutis] według etapu odpięczętowania\n- [MiddleFatherSwordOneOutis]: zyskuje 1 stos [CountSkillMidOutis]\n- [MiddleFatherSwordTwoOutis]: zyskuje 2 stosy [CountSkillMidOutis]\n- [MiddleFatherSwordThreeOutis]: zyskuje 2 stosy [CountSkillMidOutis]\n\nPo spełnieniu poniższych warunków traci 1 stos [CountSkillMidOutis] (1 raz na turę)\n- Przy użyciu Umiejętności „Pieczątka Zemsty” (łącznie z uruchomieniem przez Kontrę)\n- Przy sumie Pełnych Rezonansów Zazdrości 6 lub wyższej traci 1 stos na koniec tury\n\nPrzy 0 stosów [CountSkillMidOutis] stosuje „Czas Rozpakować!” jako atak nieoparty na koniec Umiejętności\n- Na koniec tury, przy 0 stosów [CountSkillMidOutis], jeżeli nie użyła „Czas Rozpakować!” w tej turze, stosuje tę Umiejętność na początku walki następnej tury\n- Gdy miecz ma stan [MiddleFatherSwordOneOutis], przy HP poniżej 80% stosuje tę Umiejętność niezależnie od stosów [CountSkillMidOutis]\n\nPrzy HP 50% lub niższym zyskuje 3 [MiddleFatherGutsOutis] (1 raz na spotkanie)\n\nPrzy pierwszym Przełamaniu w tym spotkaniu dochodzi z Przełamania na koniec tury i zyskuje 15 [ResentmentSpiderOutis] (z wyłączeniem wymuszonego Przełamania)\n\nNa początku tury, przy 15 [ResentmentSpiderOutis], zamienia jedną podstawową Umiejętność na panelu na „Pieczątkę Zemsty” albo „Całkowitą Zagładę” (3 razy na spotkanie)\n- Dotyczy wyłącznie dolnej Umiejętności lewego slotu na panelu\n- Nie uruchamia się, jeżeli w danym slocie znajduje się już któraś z tych Umiejętności</style>",
+      "pl": "Przy pierwszym wejściu na scenę zyskuje [MiddleFatherSwordOneOutis]\n\n<style=\"highlight\">Po zdjęciu każdej pieczęci z miecza zyskuje [CountSkillMidOutis] według etapu odpięczętowania\n- [MiddleFatherSwordOneOutis]: zyskuje 1 stos [CountSkillMidOutis]\n- [MiddleFatherSwordTwoOutis]: zyskuje 2 stosy [CountSkillMidOutis]\n- [MiddleFatherSwordThreeOutis]: zyskuje 2 stosy [CountSkillMidOutis]\n\nPo spełnieniu poniższych warunków traci 1 stos [CountSkillMidOutis] (1 raz na turę)\n- Przy użyciu Umiejętności „Pieczątka Zemsty” (łącznie z uruchomieniem przez Kontrę)\n- Przy sumie Pełnych Rezonansów Zazdrości 6 lub wyższej traci 1 stos na koniec tury\n\nPrzy 0 stosów [CountSkillMidOutis] stosuje „Pora rozpakować!” jako atak nieoparty na koniec Umiejętności\n- Na koniec tury, przy 0 stosów [CountSkillMidOutis], jeżeli nie użyła „Pora rozpakować!” w tej turze, stosuje tę Umiejętność na początku walki następnej tury\n- Gdy miecz ma stan [MiddleFatherSwordOneOutis], przy HP poniżej 80% stosuje tę Umiejętność niezależnie od stosów [CountSkillMidOutis]\n\nPrzy HP 50% lub niższym zyskuje 3 [MiddleFatherGutsOutis] (1 raz na spotkanie)\n\nPrzy pierwszym Przełamaniu w tym spotkaniu dochodzi z Przełamania na koniec tury i zyskuje 15 [ResentmentSpiderOutis] (z wyłączeniem wymuszonego Przełamania)\n\nNa początku tury, przy 15 [ResentmentSpiderOutis], zamienia jedną podstawową Umiejętność na panelu na „Pieczątkę Zemsty” albo „Całkowitą Zagładę” (3 razy na spotkanie)\n- Dotyczy wyłącznie dolnej Umiejętności lewego slotu na panelu\n- Nie uruchamia się, jeżeli w danym slocie znajduje się już któraś z tych Umiejętności</style>",
       "kr_sha256": "9aa976fcabf8dd088f538a623b2005a057b31db1305a5efeb2739f00a1345400",
       "en_sha256": "35a28420df3c3256da8f198caeed12630141731438bcf3ba6c93c9063d53bc09",
       "origin": "ai"
@@ -7664,7 +7664,7 @@
       "origin": "ai"
     },
     "dataList[id=1111601].flavor": {
-      "pl": "Samo naostrzenie grotu włóczni ma ograniczony wpływ na siłę przebicia. Włócznie kute z opatentowanych stopów albo z materiałów odnalezionych w Ruinach mogą dawać lepsze rezultaty, lecz ich cena potrafi dorównać kilkuletniemu budżetowi przeciętnego Biura Fikserów. O wiele bardziej ekonomiczne jest wykorzystanie okolicznych prądów powietrza i owinięcie ich wokół broni, co daje imponującą siłę przebicia za ułamek kosztów. Ta technika jest dobrze znana, a wiele warsztatów ma swoje własne warianty.\nWłócznie Biura Klina są dziełem jednego z takich warsztatów. Połączone z charakterystycznym włóczniarstwem Biura, mistrzowsko wykorzystującym ruchy obrotowe, przebijały niezliczonych przeciwników.",
+      "pl": "Samo naostrzenie grotu włóczni ma ograniczony wpływ na siłę przebicia. Włócznie kute z opatentowanych stopów albo z materiałów odnalezionych w Ruinach mogą dawać lepsze rezultaty, lecz ich cena potrafi dorównać kilkuletniemu budżetowi przeciętnego Biura Fikserów. O wiele bardziej ekonomiczne jest wykorzystanie okolicznych prądów powietrza i owinięcie ich wokół broni, co daje imponującą siłę przebicia za ułamek kosztów. Ta technika jest dobrze znana, a wiele warsztatów ma swoje własne warianty.\nWłócznie Biura Klin są dziełem jednego z takich warsztatów. Połączone z charakterystycznym włóczniarstwem Biura, mistrzowsko wykorzystującym ruchy obrotowe, przebijały niezliczonych przeciwników.",
       "kr_sha256": "30b83663b0b6b45f6d086387136f646ba3cbe1357d26f09cdf711ea9e8ec1280",
       "en_sha256": "902601de694bdda9b026888cab8325323f0d636fc3ce7f245463d5f10d61b734",
       "origin": "ai"
@@ -7692,7 +7692,7 @@
       "origin": "ai"
     },
     "dataList[id=1111603].desc": {
-      "pl": "Na początku tury, jeżeli na polu bitwy jest 2+ Tożsamości sojuszników z Biura Klina[TabExplain] (włącznie z tą jednostką), nakłada stosy [WedgeOffice] na wszystkie Tożsamości sojuszników z Biura Klina[TabExplain] równy ich liczbie na polu",
+      "pl": "Na początku tury, jeżeli na polu bitwy jest 2+ Tożsamości sojuszników z Biura Klin[TabExplain] (włącznie z tą jednostką), nakłada stosy [WedgeOffice] na wszystkie Tożsamości sojuszników z Biura Klin[TabExplain] równy ich liczbie na polu",
       "kr_sha256": "cdb141de9a7152196acebed5fce7b2bac79577971bb616ea9e01a0bd94c27755",
       "en_sha256": "ef5be9101b0eb3d4f9ad54ead59dc7664be3ddadc5d89fb058cdc81d4745369f",
       "origin": "ai"
@@ -7709,7 +7709,7 @@
       "origin": "ai"
     },
     "dataList[id=1111604].desc": {
-      "pl": "Przy użyciu Umiejętności przez Sojuszników Tożsamości (włącznie z tą jednostką) zyskuje 1 [ComboWedge] (1 raz na turę na Tożsamość)\nPrzy wygranej starcia przez sojuszników z Biura Klina[TabExplain] albo Biura Świtu[TabExplain] zyskuje 2 [ComboWedge] (1 raz na turę na Tożsamość)\n\nNa koniec ataku, przy 25+ [ComboWedge], stosuje „Przyjęcie Szyku Klina” (1 raz na turę)",
+      "pl": "Przy użyciu Umiejętności przez Sojuszników Tożsamości (włącznie z tą jednostką) zyskuje 1 [ComboWedge] (1 raz na turę na Tożsamość)\nPrzy wygranej starcia przez sojuszników z Biura Klin[TabExplain] albo Biura Jutrzenka[TabExplain] zyskuje 2 [ComboWedge] (1 raz na turę na Tożsamość)\n\nNa koniec ataku, przy 25+ [ComboWedge], stosuje „Szyk klina” (1 raz na turę)",
       "kr_sha256": "8ddfc584b11cc20c7ba7e6bf357548193a4c45478fc08bb795bd0d71292161b3",
       "en_sha256": "5c90269acd20e926d4c3f2272662fcdf302366d692ae22a3adf4504e07f6c92b",
       "origin": "ai"
@@ -7726,13 +7726,13 @@
       "en_sha256": "90f7db30304e872817099dd141ecf6a21e706bc88670cb9151119eeb7d64584e"
     },
     "dataList[id=1111604].summary": {
-      "pl": "Przy 25+ [ComboWedge] stosuje „Przyjęcie Szyku Klina”",
+      "pl": "Przy 25+ [ComboWedge] stosuje „Szyk klina”",
       "kr_sha256": "90c3f369ca1202cf4b93ec94c13e0c45c65205bf8d9623fb98711042b0aa2edf",
       "en_sha256": "1a772ac64a033552a9beb909ba26e19560611654ba43dd40b15a71f2c1dceb6f",
       "origin": "ai"
     },
     "dataList[id=1111605].desc": {
-      "pl": "Gdy sojusznik Tożsamości Biura Świtu[TabExplain] Rep Gregor używa Umiejętności „Świt”, stosuje poniższe efekty:\n- [ComboSkill]: Biuro Klina[TabExplain] Rep Outis\n· [WhenUse] Zadaje +30% obrażeń\n· [WhenUse] Sojusznik Tożsamości Biura Klina[TabExplain] Rep Outis zyskuje 1 [ComboWedgeDawn]\n\nNa początku tury zamienia jedną podstawową Umiejętność według stosów [ComboWedgeDawn]\n· Przy 4 [ComboWedgeDawn] zamienia tę Umiejętność w „...Wszystkie jednostki, gotowość do szarży.”\n· Przy 5 [ComboWedgeDawn] zamienia tę Umiejętność w „Klin w Ślad za Świtem”\n(najpierw dolna Umiejętność lewego slotu na panelu. Jeżeli jednostka posiada już jedną z tych Umiejętności, nie duplikuje jej; zamiast tego zamienia ją w Umiejętność zgodną z warunkiem stosów [ComboWedgeDawn])",
+      "pl": "Gdy sojusznik Tożsamości Biura Jutrzenka[TabExplain] Rep Gregor używa Umiejętności „Brzask”, stosuje poniższe efekty:\n- [ComboSkill]: Biuro Klin[TabExplain] Rep Outis\n· [WhenUse] Zadaje +30% obrażeń\n· [WhenUse] Sojusznik Tożsamości Biura Klin[TabExplain] Rep Outis zyskuje 1 [ComboWedgeDawn]\n\nNa początku tury zamienia jedną podstawową Umiejętność według stosów [ComboWedgeDawn]\n· Przy 4 [ComboWedgeDawn] zamienia tę Umiejętność w „…Wszystkie jednostki, gotowość do zderzenia.”\n· Przy 5 [ComboWedgeDawn] zamienia tę Umiejętność w „Klin w Ślad za Brzaskiem”\n(najpierw dolna Umiejętność lewego slotu na panelu. Jeżeli jednostka posiada już jedną z tych Umiejętności, nie duplikuje jej; zamiast tego zamienia ją w Umiejętność zgodną z warunkiem stosów [ComboWedgeDawn])",
       "kr_sha256": "61d704f4b1f2538242da682dc7aa7216f0552d0d51d5cd4078c70e51648059a1",
       "en_sha256": "3ac13a4418baf1e8cb441fa1a902d334e9fedbe9be5d791899cc560be45b29e0",
       "origin": "ai"
@@ -7743,7 +7743,7 @@
       "en_sha256": "6b82dc05e5e9d2d16900e4840c6aa51f34e825fa9a033eb853ef6bb836e69334"
     },
     "dataList[id=1111605].summary": {
-      "pl": "Wzmocnienie Umiejętności „Świt” Biura Świtu[TabExplain] Rep Gregor",
+      "pl": "Wzmocnienie Umiejętności „Brzask” Biura Jutrzenka[TabExplain] Rep Gregor",
       "kr_sha256": "5c5788b5879b2603aed37f17dd3c2db8cfb3922a3b24f8e29bbd46e87088de24",
       "en_sha256": "6752c9132e0b386c5c71f747520326aa2e4dfe6e5f14b058a759702cd270457c",
       "origin": "ai"
@@ -7837,7 +7837,7 @@
       "en_sha256": "550c5f326751ae136a1750e7e48b3087f1cd9bb3ae87a69333dc05648d22edff"
     },
     "dataList[id=1120421].desc": {
-      "pl": "Na początku fazy walki 1 Sojusznik z najniższym HP odzyskuje 5 HP\nZwiększa leczenie pasywki „Ruch Kuchenny” Szef Kuchni Ryōshū R.B.O.P. o 5",
+      "pl": "Na początku fazy walki 1 Sojusznik z najniższym HP odzyskuje 5 HP\nZwiększa leczenie pasywki „Improwizacja w kuchni” Szef Kuchni Ryōshū R.B.O.P. o 5",
       "kr_sha256": "c6f0545efa6a3c5ef35ceca50509e8bdea6983dd088d96f541733d3cf197e011",
       "en_sha256": "7ef3cc6c10435fc6bcc0792c07fae5e014aca5952e035e0a55e1984ffd45d076",
       "origin": "ai"
@@ -8135,7 +8135,7 @@
       "origin": "ai"
     },
     "dataList[id=1121302].desc": {
-      "pl": "Umiejętność „Mercé” Tożsamości Capitano Nocnych Szydeł Gregor może być użyta maks. 2 razy na turę, z wyjątkiem ponownego użycia zewnętrznymi efektami",
+      "pl": "Umiejętność „Mercé” Tożsamości Capitano Nocnego szydła Gregor może być użyta maks. 2 razy na turę, z wyjątkiem ponownego użycia zewnętrznymi efektami",
       "kr_sha256": "ee742909b7cc537629c9c7a98ed8d7643782afd07dd834c29fd0b7a288c949b7",
       "en_sha256": "86e6d20b9b28218bf1ea5f499dfb90a615ebfe6e2fe036fa63790c94577f95d1",
       "origin": "ai"
@@ -8307,13 +8307,13 @@
       "en_sha256": "19c8304db593e5dbdeb7af5fe6fa7c1ecf56c5a45d9d25cf7e059df8e9489fd6"
     },
     "dataList[id=1121601].desc": {
-      "pl": "Gdy inne Tożsamości Biura Świtu[TabExplain] spełnią poniższe warunki, Biuro Świtu[TabExplain] Rep Gregor stosuje Umiejętność „Błysk Świtu” przeciwko wskazanemu wrogowi (1 raz na turę na Tożsamość)\n- Na koniec ataku podstawową Umiejętnością: jeżeli trafiony wróg został Przełamany, stosuje „Błysk Świtu” przeciwko temu wrogowi\n(nie uruchamia się, jeżeli ten wróg był już Przełamany przed rozpoczęciem ataku tej Umiejętności)\n- Na koniec ataku Umiejętnościami „Wyrzut”, „Wyrzut - Zenit[TabExplain]” i „Rozczłonkowanie w Południe[TabExplain]” Biura Świtu[TabExplain] Fikser Faust albo „Stygmatyzacja” i „Płonący[TabExplain] Cios” Biura Świtu[TabExplain] Fikser Sinclair stosuje „Błysk Świtu” na trafionym wrogu (najpierw Przełamani)\n\nJeżeli Biuro Świtu[TabExplain] Fikser Sinclair jest na polu bitwy, przy trafieniu dodatkową monetą podstawowych Umiejętności Biura Świtu[TabExplain] Rep Gregor zadaje dodatkowo obrażenia Gniewu równe Mocy [Combustion] wskazanego wroga (maks. 10, maks. 20 na turę)\n- Traktowane jako uruchomienie [Combustion]",
+      "pl": "Gdy inne Tożsamości Biura Jutrzenka[TabExplain] spełnią poniższe warunki, Biuro Jutrzenka[TabExplain] Rep Gregor stosuje Umiejętność „Błysk świtu” przeciwko wskazanemu wrogowi (1 raz na turę na Tożsamość)\n- Na koniec ataku podstawową Umiejętnością: jeżeli trafiony wróg został Przełamany, stosuje „Błysk świtu” przeciwko temu wrogowi\n(nie uruchamia się, jeżeli ten wróg był już Przełamany przed rozpoczęciem ataku tej Umiejętności)\n- Na koniec ataku Umiejętnościami „Wyrzut”, „Wyrzut - Zenit[TabExplain]” i „Rozczłonkowanie w samo południe[TabExplain]” Biura Jutrzenka[TabExplain] Fikser Faust albo „Stygmatyzacja” i „Płonący[TabExplain] Cios” Biura Jutrzenka[TabExplain] Fikser Sinclair stosuje „Błysk świtu” na trafionym wrogu (najpierw Przełamani)\n\nJeżeli Biuro Jutrzenka[TabExplain] Fikser Sinclair jest na polu bitwy, przy trafieniu dodatkową monetą podstawowych Umiejętności Biura Jutrzenka[TabExplain] Rep Gregor zadaje dodatkowo obrażenia Gniewu równe Mocy [Combustion] wskazanego wroga (maks. 10, maks. 20 na turę)\n- Traktowane jako uruchomienie [Combustion]",
       "kr_sha256": "2db2dbad35297ef3f3fc6ce1b8f565f262214e303580d009cf5c3dd458ec37b0",
       "en_sha256": "2dcad2e95e988081375fdb5242aff47b9befc186345f70f1f474a30d8d4cf6c4",
       "origin": "ai"
     },
     "dataList[id=1121601].flavor": {
-      "pl": "Broń warsztatowa klasy A+, niezmienny towarzysz swojego właściciela, <i>Fiksera Świtu</i>, od pierwszych dni pracy Fiksera, przez Wojnę Dymu i jej następstwa. Każdy dobrze wykonany kontrakt przydawał sławy Warsztatowi Stigma, który w dowodzie wdzięczności wielokrotnie ulepszał i rozbudowywał możliwości tej broni. Tak jak z czasem budowała się ugruntowana renoma Fiksera, tak i ten miecz był kuty, przekuwany i dostrajany przez lata.\nMorgenfeuer, niegdyś oceniane jako broń klasy S, nieuchronnie traciło żar i ostrość w schyłkowych latach Fiksera Świtu, gdy ten wycofał się z pierwszej linii na rzecz kształcenia następnego pokolenia.",
+      "pl": "Broń warsztatowa klasy A+, niezmienny towarzysz swojego właściciela, <i>Fiksera Brzasku</i>, od pierwszych dni pracy Fiksera, przez Wojnę Dymu i jej następstwa. Każdy dobrze wykonany kontrakt przydawał sławy Warsztatowi Stigma, który w dowodzie wdzięczności wielokrotnie ulepszał i rozbudowywał możliwości tej broni. Tak jak z czasem budowała się ugruntowana renoma Fiksera, tak i ten miecz był kuty, przekuwany i dostrajany przez lata.\nMorgenfeuer, niegdyś oceniane jako broń klasy S, nieuchronnie traciło żar i ostrość w schyłkowych latach Fiksera Brzasku, gdy ten wycofał się z pierwszej linii na rzecz kształcenia następnego pokolenia.",
       "kr_sha256": "c1769bb349e66acb616cbd5b0c687a71591a28e977117ab1c266cbbf83f95469",
       "en_sha256": "596248e9698e152ad34184115ff960fdcfcae20a19aa4fb8d09e75055762aa9b",
       "origin": "ai"
@@ -8341,7 +8341,7 @@
       "en_sha256": "7e50f4d19aa899e994e9cbea4c72822271b8227e35e01dbf8dd6b859aedf8efb"
     },
     "dataList[id=1121603].desc": {
-      "pl": "Przy pierwszym wejściu na scenę, jeżeli na polu bitwy jest 2+ Tożsamości sojuszników z Biura Świtu[TabExplain] (włącznie z tą jednostką), nakłada stosy [DawnTeam] na wszystkie Tożsamości Biura Świtu[TabExplain] równy ich liczbie na polu\n\nJeżeli Biuro Świtu[TabExplain] Fikser Sinclair jest na polu bitwy, uruchamia poniższe efekty:\n- Biuro Świtu[TabExplain] Fikser Sinclair zyskuje [DawnGregor]\n- Na początku tury, jeżeli Biuro Świtu[TabExplain] Rep Gregor jest pokonane, zamienia [DawnGregor] Biura Świtu[TabExplain] Fikser Sinclair w [DawnGregorDying]\n- Na początku tury, jeżeli HP Biura Świtu[TabExplain] Fikser Sinclair jest poniżej 50%, nakłada na niego [RunSinclair] (1 raz na spotkanie)",
+      "pl": "Przy pierwszym wejściu na scenę, jeżeli na polu bitwy jest 2+ Tożsamości sojuszników z Biura Jutrzenka[TabExplain] (włącznie z tą jednostką), nakłada stosy [DawnTeam] na wszystkie Tożsamości Biura Jutrzenka[TabExplain] równy ich liczbie na polu\n\nJeżeli Biuro Jutrzenka[TabExplain] Fikser Sinclair jest na polu bitwy, uruchamia poniższe efekty:\n- Biuro Jutrzenka[TabExplain] Fikser Sinclair zyskuje [DawnGregor]\n- Na początku tury, jeżeli Biuro Jutrzenka[TabExplain] Rep Gregor jest pokonane, zamienia [DawnGregor] Biura Jutrzenka[TabExplain] Fikser Sinclair w [DawnGregorDying]\n- Na początku tury, jeżeli HP Biura Jutrzenka[TabExplain] Fikser Sinclair jest poniżej 50%, nakłada na niego [RunSinclair] (1 raz na spotkanie)",
       "kr_sha256": "25a356dad13c4d63aa3b81272c3b5af073beb256a07148fc258ac6200bbf3733",
       "en_sha256": "bfc4e6ee8dd00644c3cc5d2f09391f2866953f6da9929d944126142c5422aef7",
       "origin": "ai"
@@ -8352,13 +8352,13 @@
       "en_sha256": "a91eb4b0f9898e739db1453e70a833cef94df8c299c897f8c8a0784ae8229fbe"
     },
     "dataList[id=1121611].desc": {
-      "pl": "Posiadając [DawnLight], przy trafieniu podstawową Umiejętnością ataku zyskuje 2 stosy [StigmaWorkshopHandStep1]\n\nGdy inne Tożsamości Biura Świtu[TabExplain] spełnią poniższe warunki, Biuro Świtu[TabExplain] Rep Gregor stosuje Umiejętność „Błysk Świtu” przeciwko wskazanemu wrogowi (1 raz na turę na Tożsamość)\n- Na koniec ataku podstawową Umiejętnością: jeżeli trafiony wróg został Przełamany, stosuje „Błysk Świtu” przeciwko temu wrogowi\n(nie uruchamia się, jeżeli ten wróg był już Przełamany przed rozpoczęciem ataku tej Umiejętności)\n- Na koniec ataku Umiejętnościami „Wyrzut”, „Wyrzut - Zenit[TabExplain]” i „Rozczłonkowanie w Południe[TabExplain]” Biura Świtu[TabExplain] Fikser Faust albo „Stygmatyzacja” i „Płonący[TabExplain] Cios” Biura Świtu[TabExplain] Fikser Sinclair stosuje „Błysk Świtu” na trafionym wrogu (najpierw Przełamani)\n\nJeżeli Biuro Świtu[TabExplain] Fikser Sinclair jest na polu bitwy, przy trafieniu dodatkową monetą podstawowych Umiejętności Biura Świtu[TabExplain] Rep Gregor zadaje dodatkowo obrażenia Gniewu równe Mocy [Combustion] wskazanego wroga (maks. 10, maks. 20 na turę)\n- Traktowane jako uruchomienie [Combustion]",
+      "pl": "Posiadając [DawnLight], przy trafieniu podstawową Umiejętnością ataku zyskuje 2 stosy [StigmaWorkshopHandStep1]\n\nGdy inne Tożsamości Biura Jutrzenka[TabExplain] spełnią poniższe warunki, Biuro Jutrzenka[TabExplain] Rep Gregor stosuje Umiejętność „Błysk świtu” przeciwko wskazanemu wrogowi (1 raz na turę na Tożsamość)\n- Na koniec ataku podstawową Umiejętnością: jeżeli trafiony wróg został Przełamany, stosuje „Błysk świtu” przeciwko temu wrogowi\n(nie uruchamia się, jeżeli ten wróg był już Przełamany przed rozpoczęciem ataku tej Umiejętności)\n- Na koniec ataku Umiejętnościami „Wyrzut”, „Wyrzut - Zenit[TabExplain]” i „Rozczłonkowanie w samo południe[TabExplain]” Biura Jutrzenka[TabExplain] Fikser Faust albo „Stygmatyzacja” i „Płonący[TabExplain] Cios” Biura Jutrzenka[TabExplain] Fikser Sinclair stosuje „Błysk świtu” na trafionym wrogu (najpierw Przełamani)\n\nJeżeli Biuro Jutrzenka[TabExplain] Fikser Sinclair jest na polu bitwy, przy trafieniu dodatkową monetą podstawowych Umiejętności Biura Jutrzenka[TabExplain] Rep Gregor zadaje dodatkowo obrażenia Gniewu równe Mocy [Combustion] wskazanego wroga (maks. 10, maks. 20 na turę)\n- Traktowane jako uruchomienie [Combustion]",
       "kr_sha256": "721439d2c4188f32ee389902149b38b78c13105a5646eb62ae21acd8ef0f9a07",
       "en_sha256": "f2f1f9ce87bc4083fcc9926ad26cf6173857384b851c78b178e14ba7cedcb981",
       "origin": "ai"
     },
     "dataList[id=1121611].flavor": {
-      "pl": "Broń warsztatowa klasy A+, niezmienny towarzysz swojego właściciela, <i>Fiksera Świtu</i>, od pierwszych dni pracy Fiksera, przez Wojnę Dymu i jej następstwa. Każdy dobrze wykonany kontrakt przydawał sławy Warsztatowi Stigma, który w dowodzie wdzięczności wielokrotnie ulepszał i rozbudowywał możliwości tej broni. Tak jak z czasem budowała się ugruntowana renoma Fiksera, tak i ten miecz był kuty, przekuwany i dostrajany przez lata.\nMorgenfeuer, niegdyś oceniane jako broń klasy S, nieuchronnie traciło żar i ostrość w schyłkowych latach Fiksera Świtu, gdy ten wycofał się z pierwszej linii na rzecz kształcenia następnego pokolenia.",
+      "pl": "Broń warsztatowa klasy A+, niezmienny towarzysz swojego właściciela, <i>Fiksera Brzasku</i>, od pierwszych dni pracy Fiksera, przez Wojnę Dymu i jej następstwa. Każdy dobrze wykonany kontrakt przydawał sławy Warsztatowi Stigma, który w dowodzie wdzięczności wielokrotnie ulepszał i rozbudowywał możliwości tej broni. Tak jak z czasem budowała się ugruntowana renoma Fiksera, tak i ten miecz był kuty, przekuwany i dostrajany przez lata.\nMorgenfeuer, niegdyś oceniane jako broń klasy S, nieuchronnie traciło żar i ostrość w schyłkowych latach Fiksera Brzasku, gdy ten wycofał się z pierwszej linii na rzecz kształcenia następnego pokolenia.",
       "kr_sha256": "c1769bb349e66acb616cbd5b0c687a71591a28e977117ab1c266cbbf83f95469",
       "en_sha256": "596248e9698e152ad34184115ff960fdcfcae20a19aa4fb8d09e75055762aa9b",
       "origin": "ai"
@@ -8381,7 +8381,7 @@
       "origin": "ai"
     },
     "dataList[id=1121621].flavor": {
-      "pl": "Proteza wyprodukowana specjalnie dla Fiksera Świtu przez Warsztat Stigma — warsztat normalnie wyspecjalizowany w broni krawędziowej. Jeżeli osoba nie rozumiejąca specyfiki Warsztatu Stigma spróbuje użyć tej żarzącej się protezy, jej żar stopi ciało użytkownika.",
+      "pl": "Proteza wyprodukowana specjalnie dla Fiksera Brzasku przez Warsztat Stigma — warsztat normalnie wyspecjalizowany w broni krawędziowej. Jeżeli osoba nie rozumiejąca specyfiki Warsztatu Stigma spróbuje użyć tej żarzącej się protezy, jej żar stopi ciało użytkownika.",
       "kr_sha256": "b3bb0d70955d3fe642d1cd62f091235214095474adf88bbc9d2fbfb274c000db",
       "en_sha256": "7901d1ba9a10c57ffd26dfc899000667faf3e7816430fa309192531503610f0d",
       "origin": "ai"
@@ -8446,7 +8446,7 @@
       "origin": "ai"
     },
     "dataList[id=999901].name": {
-      "pl": "Czerwone Spojrzenie",
+      "pl": "Szkarłatne Spojrzenie",
       "kr_sha256": "39739d74dd388d350cb97d9784b92b0fc0b9470086a39193d9c718185630adef",
       "en_sha256": "fa336e27323267f1a91043514b671f3038f70b1975a51c9c901b7dab3ef5e650",
       "origin": "ai"
@@ -8485,7 +8485,7 @@
       "en_sha256": "b3b7161ae3e8b1744718471b0e619491f957bbdc69004abce3dde9e3ffb9fca0"
     },
     "dataList[id=999905].desc": {
-      "pl": "Umiejętność „Czerwone Spojrzenie” dostępna",
+      "pl": "Umiejętność „Szkarłatne Spojrzenie” dostępna",
       "kr_sha256": "eace1f85a15d84a5af5e1ab59386f70fd37f241491f1ef5e4ca0c9549284063d",
       "en_sha256": "61cd97c4854236972cfcec58db4fd2b779f060c1f900fb3244198efd3f41fa2a",
       "origin": "ai"

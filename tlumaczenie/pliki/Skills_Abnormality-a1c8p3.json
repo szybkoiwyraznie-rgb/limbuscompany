@@ -1195,7 +1195,7 @@
       "origin": "ai"
     },
     "dataList[id=115203].levelList[level=1].desc": {
-      "pl": "priorytet: Hong Lu\n[WhenUse] gdy obecny jest Baoyu, Drogocenny Nefryt, zmienia wszystkie Monety tej Umiejętności w [SuperCoin]y\n[WhenUse] Moc Monety +1 za każde 5 (suma [Laceration] i [Burst] celu) (maks. 2)",
+      "pl": "priorytet: Hong Lu\n[WhenUse] gdy obecny jest Baoyu, Drogocenny Jadeit, zmienia wszystkie Monety tej Umiejętności w [SuperCoin]y\n[WhenUse] Moc Monety +1 za każde 5 (suma [Laceration] i [Burst] celu) (maks. 2)",
       "kr_sha256": "f55ea218365ef64a2654e88d3b2c7da107ed62a3c963e891404de8bf2e4aed0a",
       "en_sha256": "ec3d95f7fe0abd533352ee8c51392b225518a0ea60030236b747bfb0733678e2",
       "origin": "ai"

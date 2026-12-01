@@ -361,7 +361,7 @@
       "origin": "ai"
     },
     "dataList[id=LvDownLittleFingerBoss].name": {
-      "pl": "Wyczekiwanie",
+      "pl": "Obserwacja z dystansu",
       "kr_sha256": "b0e93f1c2082736286360df94e6ae9293074c2fb2988c090f722e55d347dfdcf",
       "en_sha256": "b374328a696f2702d1059c7f7f8e7dfbc5f9c1a82f82af05a80609cf3fc4d748",
       "origin": "ai"
@@ -433,7 +433,7 @@
       "origin": "ai"
     },
     "dataList[id=RyoshuParrySoji].desc": {
-      "pl": "- Liczba Slotów Umiejętności +1\n- Zadaje i otrzymuje +20% obrażeń od i wobec Piastuna z Małego Palca; po wygranym Starciu zadaje Piastunowi z Małego Palca 5 obrażeń Poczytalności\n- Przy otrzymaniu obrażeń, które przełamałyby ją, nie zostaje przełamana i usuwa dany Próg Przełamania; w następnej turze zyskuje 1 Wzrost Mocy Ataku (1 raz na turę)\n- W tej walce po użyciu Umiejętności zyskuje +1 Zasób E.G.O Grzechu tej Umiejętności i +1 losowy Zasób E.G.O najmniej posiadanego Grzechu (2 razy na turę)\n- Wycofanie niemożliwe",
+      "pl": "- Liczba Slotów Umiejętności +1\n- Zadaje i otrzymuje +20% obrażeń od i wobec Ojca Małego Palca; po wygranym Starciu zadaje Ojcu Małego Palca 5 obrażeń Poczytalności\n- Przy otrzymaniu obrażeń, które przełamałyby ją, nie zostaje przełamana i usuwa dany Próg Przełamania; w następnej turze zyskuje 1 Wzrost Mocy Ataku (1 raz na turę)\n- W tej walce po użyciu Umiejętności zyskuje +1 Zasób E.G.O Grzechu tej Umiejętności i +1 losowy Zasób E.G.O najmniej posiadanego Grzechu (2 razy na turę)\n- Wycofanie niemożliwe",
       "kr_sha256": "316ada4b621d68c541454c379956cd4864baa25af12021adbda3fbba794c8136",
       "en_sha256": "a2eec73502dcc200073f6bfa5241a81700ea99e2134ff276cba0fc2fda590741",
       "origin": "ai"

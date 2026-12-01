@@ -56,7 +56,7 @@
       "en_sha256": "c2cfec66629abd71488212efd5fbb8c6d88459318d65929dffc0e9d02ad26623"
     },
     "dataList[id=137901].desc": {
-      "pl": "otrzymuje o 50% mniej końcowych obrażeń, jeżeli „Uczeń z Kciuka - Lucio” jest na polu walki",
+      "pl": "otrzymuje o 50% mniej końcowych obrażeń, jeżeli „Uczeń Kciuka - Lucio” jest na polu walki",
       "kr_sha256": "b41b62057f3d690488a6e398968b6cc3165367036b1b81bc1cf2f8e03f048efe",
       "en_sha256": "7892d6e14d1ef9da2e567a4a6f405ae84205bde519d69631eb1d698c5354669d",
       "origin": "ai"
@@ -112,7 +112,7 @@
       "en_sha256": "aa5f80179d3ccb7f9cd992c7dc33ddf27e9213886341f810d334aa4a2937269a"
     },
     "dataList[id=137906].desc": {
-      "pl": "gdy „Uczeń z Kciuka - Lucio” zostanie pokonany, uruchamia się Pasywka „Czas na Łowy”",
+      "pl": "gdy „Uczeń Kciuka - Lucio” zostanie pokonany, uruchamia się Pasywka „Godzina łowów”",
       "kr_sha256": "7f774de36d258a250d99c96ed3843f400b6b2f29fe0babd75c23363b417c23ba",
       "en_sha256": "ce12c62be7f84cd74837453d6908238df8f419bffc78de931eac21f43212c655",
       "origin": "ai"
@@ -140,7 +140,7 @@
       "en_sha256": "b991604729c6632e280a4f147710b6a28fce1bc56f60181b6ed69c2dfbb588e2"
     },
     "dataList[id=137909].desc": {
-      "pl": "gdy jednostka zostanie trafiona albo gdy „Uczeń z Kciuka - Lucio” zostanie pokonany, zyskuje [ObsessionAndGreed] w następnej turze",
+      "pl": "gdy jednostka zostanie trafiona albo gdy „Uczeń Kciuka - Lucio” zostanie pokonany, zyskuje [ObsessionAndGreed] w następnej turze",
       "kr_sha256": "c294808c0ab08db3931dbe5695abfe1e7485a4269100c63d3d877e3cc2c502f3",
       "en_sha256": "83bde8d4b4fb00373c2fe1bf96ccb99f6c379b848f42e56ddc3f58e3139eac92",
       "origin": "ai"
@@ -163,7 +163,7 @@
       "origin": "ai"
     },
     "dataList[id=137910].flavor": {
-      "pl": "Styl Palermitański ma wiele wspólnego z twórcą tej techniki miecza — La Famiglia Bognatelli.\nZarówno Famiglia, jak i ten styl walki słyną z bezlitosnego skupienia na jednej zdobyczy podczas polowania, które kończy Coup de Grâce — śmiało można je nazwać sekcją. Te egzekucje nie odbywają się w cieniu, lecz dumnie, na widoku publicznym.\nTa wspaniała i groźna sztuka miecza przyniosła Famiglii wiele honorów i prestiżu, aż w końcu zapewniła jej miejsce wśród Sette Famiglie Zaułków.\nValencina, mistrzyni Stylu Palermitańskiego, używała go, by polować i zabijać licznych oficerów i tak zwanych zahartowanych w boju żołnierzy podczas Wojny Dymów, stając się prawdziwym „Bohaterem Wojny”.\nIronia losu — nikt nie przypuszczał, że jej upadek będzie tak głęboki, jak niegdyś jej sława.",
+      "pl": "Styl Palermitański ma wiele wspólnego z twórcą tej techniki miecza — La Famiglia Bognatelli.\nZarówno Famiglia, jak i ten styl walki słyną z bezlitosnego skupienia na jednej zdobyczy podczas polowania, które kończy Coup de Grâce — śmiało można je nazwać sekcją. Te egzekucje nie odbywają się w cieniu, lecz dumnie, na widoku publicznym.\nTa wspaniała i groźna sztuka miecza przyniosła Famiglii wiele honorów i prestiżu, aż w końcu zapewniła jej miejsce wśród Sette Famiglie Zaułków.\nValencina, mistrzyni Stylu Palermitańskiego, używała go, by polować i zabijać licznych oficerów i tak zwanych zahartowanych w boju żołnierzy podczas Wojny Dymnej, stając się prawdziwym „Bohaterem Wojny”.\nIronia losu — nikt nie przypuszczał, że jej upadek będzie tak głęboki, jak niegdyś jej sława.",
       "kr_sha256": "8db45bc20587dff153da3b34dcd06d30e1f86bd8b4812b26aef5a6c1f52066a8",
       "en_sha256": "6e710fd047ae9d6c2580e3eea6a276db301f6909ee62ed5e0df7369915238857",
       "origin": "ai"
@@ -399,7 +399,7 @@
       "en_sha256": "c85b5f574c13dcdb10b260970ba9b1ceeb97b991bbd8571eda1df9436cf6bb6a"
     },
     "dataList[id=138301].desc": {
-      "pl": "otrzymuje o 30% mniej obrażeń HP i SP od [Combustion], [Vibration], [Burst] i [Sinking]\notrzymuje o 50% mniej obrażeń od [Laceration]\n\nna początku tury, jeżeli jednostka jest Przełamana, dochodzi do siebie z Przełamania. następnie zyskuje 2 [CrimsonTakeDamageUp] i do następnej tury nie może używać „Sztuka Instalacji nr 3: Improwizowana Klatka Piersiowa” (1 raz na walkę)\n\nna koniec tury, zyskuje 1 [DefenseDown] w następnej turze za każde 4 [Combustion] jednostki (maks. 15)",
+      "pl": "otrzymuje o 30% mniej obrażeń HP i SP od [Combustion], [Vibration], [Burst] i [Sinking]\notrzymuje o 50% mniej obrażeń od [Laceration]\n\nna początku tury, jeżeli jednostka jest Przełamana, dochodzi do siebie z Przełamania. następnie zyskuje 2 [CrimsonTakeDamageUp] i do następnej tury nie może używać „Instalacja nr 3: “Prowizoryczna klatka żeber”” (1 raz na walkę)\n\nna koniec tury, zyskuje 1 [DefenseDown] w następnej turze za każde 4 [Combustion] jednostki (maks. 15)",
       "kr_sha256": "ed739ce6741563df623f3d9408754e4e2bbc5f3dd87c769c5177ba70d5f3edba",
       "en_sha256": "74b4b52644a0b6317e8b8d9f4f44a430fcec8dfada890611e118f7007b5e3e9e",
       "origin": "ai"
@@ -432,7 +432,7 @@
       "en_sha256": "0c878e28cc8cc8c002aedb5655f103be7c675136eec5d980d3771c2ffd2ac351"
     },
     "dataList[id=138801].desc": {
-      "pl": "rozpoczyna walkę ze stanem [HeatingWireOffSpider]\n\nna początku tury, jeżeli jednostka ma 3+ [GotACompliment], zyskuje [HeatingWireOnSpider] i dodatkowo nakłada [Combustion] Umiejętnościami nakładającymi [Laceration]\n- na koniec tury, jeżeli jednostka ma mniej niż 3 [GotACompliment], zmienia [HeatingWireOnSpider] w [HeatingWireOffSpider]\n\njeżeli „Piastun ze Środkowego Palca - Matthias” ma [MiddleFatherSwordFour], jednostka nie przechodzi w stan [HeatingWireOffSpider]",
+      "pl": "rozpoczyna walkę ze stanem [HeatingWireOffSpider]\n\nna początku tury, jeżeli jednostka ma 3+ [GotACompliment], zyskuje [HeatingWireOnSpider] i dodatkowo nakłada [Combustion] Umiejętnościami nakładającymi [Laceration]\n- na koniec tury, jeżeli jednostka ma mniej niż 3 [GotACompliment], zmienia [HeatingWireOnSpider] w [HeatingWireOffSpider]\n\njeżeli „Ojciec Środkowego Palca - Matthias” ma [MiddleFatherSwordFour], jednostka nie przechodzi w stan [HeatingWireOffSpider]",
       "kr_sha256": "db72430a0086eecb900ff5ae0d77c0a80b4cf54b8d0d16a88de275141e8c6405",
       "en_sha256": "b34efebd98c6e1aa22d9ec769b5c16f0f66bcec958e7b05895fa72a70fe9c8ce",
       "origin": "ai"
@@ -499,7 +499,7 @@
       "en_sha256": "d593d833270c7afa712d37bf98d667902e4a5907a4a8f6de7f796ef348d37622"
     },
     "dataList[id=141706].desc": {
-      "pl": "gdy Piastun z Serdecznego Palca wchodzi na etap, jeżeli SP jednostki poniżej 20, przywraca SP do 20",
+      "pl": "gdy Ojciec Serdecznego Palca wchodzi na etap, jeżeli SP jednostki poniżej 20, przywraca SP do 20",
       "kr_sha256": "9d87a0ad1513e37e7c6cfdf5e76d5ea29cd7ea5cb882e48f47ab67bb70ab97ad",
       "en_sha256": "64879bc846c1340601077ea87a72e17e376de3713a5324ddc26b36daa9f3732c",
       "origin": "ai"
@@ -510,7 +510,7 @@
       "en_sha256": "98bd07ae3c92e36c9644c24bd6e69180bcf6fa343787b0d8198e311c040e8e2c"
     },
     "dataList[id=141801].desc": {
-      "pl": "- na początku tury, zyskuje 3 [SupportProtect]\n- jeżeli Piastun z Kciuka wygra Starcie i użyje Ataku na cel, następuje po nim „Colpi Sottani” jako Atak Jednostronny przeciwko temu samemu celowi (2 razy na turę)",
+      "pl": "- na początku tury, zyskuje 3 [SupportProtect]\n- jeżeli Ojciec Kciuka wygra Starcie i użyje Ataku na cel, następuje po nim „Colpi Sottani” jako Atak Jednostronny przeciwko temu samemu celowi (2 razy na turę)",
       "kr_sha256": "471c9f8d64e3458ace606507a78a1218eb7e5c47a7a1a58ce776d94fac1cf36f",
       "en_sha256": "0f6318673fd2959dbfd3bb73c8bfbf85ea9a6e7b96fa54391a0cd0f9578fac3f",
       "origin": "ai"

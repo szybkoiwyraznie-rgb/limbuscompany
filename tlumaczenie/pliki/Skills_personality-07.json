@@ -799,7 +799,7 @@
       "origin": "ai"
     },
     "dataList[id=1071003].levelList[level=3].desc": {
-      "pl": "[WinDuel] Odzyskuje 10 Poczytalności\n[BeforeUse] Jeżeli ma [NightPathfinding], stosuje się jako „Zalujcie, Opłakujcie, Rozpaczajcie”\n[WhenUse] Moc Monet +1 za każde 6 [Sinking] celu (maks. 2)\nZadaje +7% obrażeń za każde 1 [Coffin] (maks. 70%)\n[WhenUse] Zyskuje 1 [Coffin]\n[EndSkill] Jeżeli atak tej Umiejętności zabija cel, zyskuje 2 [Coffin]",
+      "pl": "[WinDuel] Odzyskuje 10 Poczytalności\n[BeforeUse] Jeżeli ma [NightPathfinding], stosuje się jako „Lamentuj, opłakuj i rozpaczaj”\n[WhenUse] Moc Monet +1 za każde 6 [Sinking] celu (maks. 2)\nZadaje +7% obrażeń za każde 1 [Coffin] (maks. 70%)\n[WhenUse] Zyskuje 1 [Coffin]\n[EndSkill] Jeżeli atak tej Umiejętności zabija cel, zyskuje 2 [Coffin]",
       "kr_sha256": "15e5deda6f7988fedde885a3cfc76e2530658300454f2ccdbb85158dc690070c",
       "en_sha256": "2aff5ac79ac895e992ff2d3bcdac7cb1694d1e792079e461f3130af1703a6300",
       "origin": "ai"
@@ -834,7 +834,7 @@
       "origin": "ai"
     },
     "dataList[id=1071003].levelList[level=4].desc": {
-      "pl": "[WinDuel] Odzyskuje 10 Poczytalności\n[BeforeUse] Jeżeli ma [NightPathfinding], stosuje się jako „Zalujcie, Opłakujcie, Rozpaczajcie”\n[WhenUse] Moc Monet +1 za <style=\"highlight\">każde 3</style> [Sinking] celu (maks. <style=\"highlight\">4</style>)\nZadaje +12% obrażeń za każde 1 [Coffin] (maks. 120%)\n[WhenUse] Zyskuje 1 [Coffin]\n[EndSkill] Jeżeli atak tej Umiejętności zabija cel, zyskuje 2 [Coffin]",
+      "pl": "[WinDuel] Odzyskuje 10 Poczytalności\n[BeforeUse] Jeżeli ma [NightPathfinding], stosuje się jako „Lamentuj, opłakuj i rozpaczaj”\n[WhenUse] Moc Monet +1 za <style=\"highlight\">każde 3</style> [Sinking] celu (maks. <style=\"highlight\">4</style>)\nZadaje +12% obrażeń za każde 1 [Coffin] (maks. 120%)\n[WhenUse] Zyskuje 1 [Coffin]\n[EndSkill] Jeżeli atak tej Umiejętności zabija cel, zyskuje 2 [Coffin]",
       "kr_sha256": "029cdf6b81a9caba53d4ec915402d62ab8066842f5ec7f4360f6697cbd71d812",
       "en_sha256": "84e93ab6197ead3dc21b90dbde0f7fbbf3b72a2b37ca20e44ec6113678828528",
       "origin": "ai"
@@ -868,7 +868,7 @@
       "origin": "ai"
     },
     "dataList[id=1071004].levelList[level=3].desc": {
-      "pl": "[DuelCounter]\n<style=\"highlight\">[BeforeUse] Jeżeli ma [NightPathfinding] i 15+ Poczytalności, odpowiada Kontrą „Zalujcie, Opłakujcie, Rozpaczajcie” (1 raz na turę)</style>\n[StartBattle] Jeżeli nie ma [NightPathfinding], zyskuje 1 [NightPathfinding] w następnej turze (1 raz na turę)\n<style=\"highlight\">[WhenUse] Jeżeli cel ma 6+ [Sinking], Moc Monet +1</style>\n[EndBattle] Jeżeli ma [NightPathfinding], traci [NightPathfinding]",
+      "pl": "[DuelCounter]\n<style=\"highlight\">[BeforeUse] Jeżeli ma [NightPathfinding] i 15+ Poczytalności, odpowiada Kontrą „Lamentuj, opłakuj i rozpaczaj” (1 raz na turę)</style>\n[StartBattle] Jeżeli nie ma [NightPathfinding], zyskuje 1 [NightPathfinding] w następnej turze (1 raz na turę)\n<style=\"highlight\">[WhenUse] Jeżeli cel ma 6+ [Sinking], Moc Monet +1</style>\n[EndBattle] Jeżeli ma [NightPathfinding], traci [NightPathfinding]",
       "kr_sha256": "4fde456615a4ef7fbd4ef46b189c52862e93ddf0ea52587212c1f2968ccdb2e8",
       "en_sha256": "85a262bfafbcbd6960cb98b514d7ce8deea13c1ac9a3438fe1c6f490a05d8f5f",
       "origin": "ai"
@@ -885,7 +885,7 @@
       "origin": "ai"
     },
     "dataList[id=1071004].levelList[level=4].desc": {
-      "pl": "[DuelCounter]\n[BeforeUse] Jeżeli ma [NightPathfinding] i 15+ Poczytalności, odpowiada Kontrą „Zalujcie, Opłakujcie, Rozpaczajcie” (1 raz na turę)\n[StartBattle] Jeżeli nie ma [NightPathfinding], zyskuje 1 [NightPathfinding] w następnej turze (1 raz na turę)\n[WhenUse] <style=\"highlight\">Moc Monet +1 za każde 3 [Sinking] celu (maks. 2)</style>\n<style=\"highlight\">[WinDuel] Zyskuje w następnej turze [AttackUp] równy (liczba Starć / 3) (maks. 3, 1 raz na turę)</style>\n[EndBattle] Jeżeli ma [NightPathfinding], traci [NightPathfinding]",
+      "pl": "[DuelCounter]\n[BeforeUse] Jeżeli ma [NightPathfinding] i 15+ Poczytalności, odpowiada Kontrą „Lamentuj, opłakuj i rozpaczaj” (1 raz na turę)\n[StartBattle] Jeżeli nie ma [NightPathfinding], zyskuje 1 [NightPathfinding] w następnej turze (1 raz na turę)\n[WhenUse] <style=\"highlight\">Moc Monet +1 za każde 3 [Sinking] celu (maks. 2)</style>\n<style=\"highlight\">[WinDuel] Zyskuje w następnej turze [AttackUp] równy (liczba Starć / 3) (maks. 3, 1 raz na turę)</style>\n[EndBattle] Jeżeli ma [NightPathfinding], traci [NightPathfinding]",
       "kr_sha256": "952fb5a7ed123a81eff288e93dde296c63f04773f52fce3eca7bf08b75677d6c",
       "en_sha256": "0e420c65435e13a3e68f447577316f6ef395a96aa1239ebead2257f6eb1ad11c",
       "origin": "ai"
@@ -1270,7 +1270,7 @@
       "origin": "ai"
     },
     "dataList[id=1071103].levelList[level=3].desc": {
-      "pl": "[BeforeUse] Jeżeli ma [Bullet_LogicAtelier], stosuje się jako „Pocisk Rozdrabniający AL-HV”\nJeżeli Szybkość celu jest niższa niż Szybkość tej jednostki, zadaje +10% obrażeń za każde 1 różnicy Szybkości (maks. 50%)\n[WhenUse] Zyskuje 5 [Breath]\n[WhenUse] Zużywa całe [LogicAtelierAM], zyskując Moc [Breath] równą (zużyta wartość x 2) i zadając +(zużyta wartość x 12.5)% obrażeń",
+      "pl": "[BeforeUse] Jeżeli ma [Bullet_LogicAtelier], stosuje się jako „Pocisk miażdżący HV Logic Atelier”\nJeżeli Szybkość celu jest niższa niż Szybkość tej jednostki, zadaje +10% obrażeń za każde 1 różnicy Szybkości (maks. 50%)\n[WhenUse] Zyskuje 5 [Breath]\n[WhenUse] Zużywa całe [LogicAtelierAM], zyskując Moc [Breath] równą (zużyta wartość x 2) i zadając +(zużyta wartość x 12.5)% obrażeń",
       "kr_sha256": "21a537d6bbaab8a2458516023650460248295c4cd163b8d3f2a682c7bbbb6ce3",
       "en_sha256": "65e549d85b4fcc495852053044eb440462c6ff3201b1b8b63bfaf7d173705c67",
       "origin": "ai"
@@ -1305,7 +1305,7 @@
       "origin": "ai"
     },
     "dataList[id=1071103].levelList[level=4].desc": {
-      "pl": "[BeforeUse] Jeżeli ma [Bullet_LogicAtelier], stosuje się jako „Pocisk Rozdrabniający AL-HV”\nJeżeli Szybkość celu jest niższa niż Szybkość tej jednostki, zadaje +10% obrażeń za każde 1 różnicy Szybkości (maks. 50%)\n[WhenUse] Zyskuje 5 [Breath]\n[WhenUse] Zużywa całe [LogicAtelierAM], zyskując Moc [Breath] równą (zużyta wartość x 2) i zadając +(zużyta wartość x 12.5)% obrażeń\n<style=\"highlight\">[EndSkill] Zwiększa własny Licznik [Breath] o 2</style>",
+      "pl": "[BeforeUse] Jeżeli ma [Bullet_LogicAtelier], stosuje się jako „Pocisk miażdżący HV Logic Atelier”\nJeżeli Szybkość celu jest niższa niż Szybkość tej jednostki, zadaje +10% obrażeń za każde 1 różnicy Szybkości (maks. 50%)\n[WhenUse] Zyskuje 5 [Breath]\n[WhenUse] Zużywa całe [LogicAtelierAM], zyskując Moc [Breath] równą (zużyta wartość x 2) i zadając +(zużyta wartość x 12.5)% obrażeń\n<style=\"highlight\">[EndSkill] Zwiększa własny Licznik [Breath] o 2</style>",
       "kr_sha256": "39096af0c132be2f8cf3f4d558cb6c264ca5c5df1c0f37517e174e0ccebe0c91",
       "en_sha256": "b57929badecd75f9063d66197d7d004ce5f8986ef2a0b026a0945c1ef80ae5b9",
       "origin": "ai"
@@ -1316,7 +1316,7 @@
       "en_sha256": "4b31f212bc3b93c48e5f5e4f644b8c8357de33ae1cb7e01e222c132ea3a9680c"
     },
     "dataList[id=1071104].levelList[level=1].desc": {
-      "pl": "Na początku tury przy 0 amunicji stosuje się jako „Szukanie Osłony”\n[WhenUse] Jeżeli Tożsamość Rep Biura Kropka Hong Lu jest na polu, prosi ją o [MeleeCover] (1 raz na turę)\n[EndBattle] Zyskuje 1 [LogicAtelierAM] w następnej turze (1 raz na turę)",
+      "pl": "Na początku tury przy 0 amunicji stosuje się jako „Za osłoną”\n[WhenUse] Jeżeli Tożsamość Rep Biura Kropka Hong Lu jest na polu, prosi ją o [MeleeCover] (1 raz na turę)\n[EndBattle] Zyskuje 1 [LogicAtelierAM] w następnej turze (1 raz na turę)",
       "kr_sha256": "dc055a6e3246bbbe3075e6b1ce8162ee30e2a57372dd326c7551eabd332bedb4",
       "en_sha256": "e0197824d7bad26b05d989b9343b87cb751c9bde65c0ce4916f3cbe328d1a2ff",
       "origin": "ai"
@@ -1327,7 +1327,7 @@
       "en_sha256": "46aa2f1adb4c0fd0dedb9f01040b2b8e4cf9ad08b35876ebda6ccef3093b6460"
     },
     "dataList[id=1071104].levelList[level=4].desc": {
-      "pl": "Na początku tury przy 0 amunicji stosuje się jako „Szukanie Osłony”\n[WhenUse] Jeżeli Tożsamość Rep Biura Kropka Hong Lu jest na polu, prosi ją o [MeleeCover] (1 raz na turę)\n<style=\"highlight\">[OnSucceedEvade] Zyskuje 3 [Breath] (maks. 3 razy na turę)</style>\n[EndBattle] Zyskuje 1 [LogicAtelierAM] w następnej turze (1 raz na turę)",
+      "pl": "Na początku tury przy 0 amunicji stosuje się jako „Za osłoną”\n[WhenUse] Jeżeli Tożsamość Rep Biura Kropka Hong Lu jest na polu, prosi ją o [MeleeCover] (1 raz na turę)\n<style=\"highlight\">[OnSucceedEvade] Zyskuje 3 [Breath] (maks. 3 razy na turę)</style>\n[EndBattle] Zyskuje 1 [LogicAtelierAM] w następnej turze (1 raz na turę)",
       "kr_sha256": "261b67cb01f66fe08467ba265ae2bdc3ca48f1a5d03599eeba23b09e9319378e",
       "en_sha256": "617e4aa1480d72e2cd205cc9406b74bf0c8010db7f00112171a8bee4a004c4aa",
       "origin": "ai"
@@ -2081,7 +2081,7 @@
       "origin": "ai"
     },
     "dataList[id=1071304].levelList[level=4].desc": {
-      "pl": "[CanDuelGuard]\n[StartBattle] Przy mniej niż 15 Licznika [Charge] uruchamia poniższe efekty:\n- Zyskuje [WOverCharge] w następnej turze (maks. 1 na turę)\n- Na koniec tury usuwa pierwszy Próg Przełamania tej jednostki (1 raz na spotkanie)\n<style=\"highlight\">- Na koniec tury dodaje 1 „Rozcięcie Przestrzeni - CCA Overdrive” do listy Umiejętności na następną turę (1 raz na turę)</style>",
+      "pl": "[CanDuelGuard]\n[StartBattle] Przy mniej niż 15 Licznika [Charge] uruchamia poniższe efekty:\n- Zyskuje [WOverCharge] w następnej turze (maks. 1 na turę)\n- Na koniec tury usuwa pierwszy Próg Przełamania tej jednostki (1 raz na spotkanie)\n<style=\"highlight\">- Na koniec tury dodaje 1 „Rozdarcie przestrzeni - CCA Overdrive” do listy Umiejętności na następną turę (1 raz na turę)</style>",
       "kr_sha256": "709bf15c36d99e041a544c9ae812ae4fdefd2984d03dc20b23699ae4a414b663",
       "en_sha256": "bc7babab7f7453da17e7ce3e3a93f9ceb1b5aa642a308937ade62c9d63385711",
       "origin": "ai"
@@ -2929,7 +2929,7 @@
       "origin": "ai"
     },
     "dataList[id=1071504].levelList[level=4].desc": {
-      "pl": "<style=\"highlight\">[StartBattle] Przy 6+ sumie Pełnych Rezonansów Zazdrości odpowiada Kontrą Umiejętnością „MOJE KUPONY NA FRYZUROOOOOOO!!!!” (uruchamia od Umiejętności lewego slotu na panelu; maks. 2 razy na turę)\n[StartBattle] Odzyskuje (Rezonans Zazdrości + 3) Poczytalności dla 3 Tożsamości frakcji Środkowego z najniższą Poczytalnością (łącznie z tą jednostką; 1 raz na turę, maks. 10 Poczytalności; wyłączając sojuszników z Poczytalnością -40 lub niższą)</style>\n[StartBattle] Zyskuje Tarczę równą 25% brakującego HP (1 raz na turę)",
+      "pl": "<style=\"highlight\">[StartBattle] Przy 6+ sumie Pełnych Rezonansów Zazdrości odpowiada Kontrą Umiejętnością „MOJE KUPONY DO FRYZJEEEEEEERA!!!!” (uruchamia od Umiejętności lewego slotu na panelu; maks. 2 razy na turę)\n[StartBattle] Odzyskuje (Rezonans Zazdrości + 3) Poczytalności dla 3 Tożsamości frakcji Środkowego z najniższą Poczytalnością (łącznie z tą jednostką; 1 raz na turę, maks. 10 Poczytalności; wyłączając sojuszników z Poczytalnością -40 lub niższą)</style>\n[StartBattle] Zyskuje Tarczę równą 25% brakującego HP (1 raz na turę)",
       "kr_sha256": "0d44156942b6b014b32a26ea395aa9d67649af589cd1ed8fbc0820d1de81ef9a",
       "en_sha256": "ec46dc52b13a0a7f060c68bf1c656760cc077b17c1f8aaafc98b7be36f3b459c",
       "origin": "ai"

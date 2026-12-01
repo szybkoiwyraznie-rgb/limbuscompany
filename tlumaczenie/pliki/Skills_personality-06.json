@@ -982,7 +982,7 @@
       "origin": "ai"
     },
     "dataList[id=1061002].levelList[level=4].desc": {
-      "pl": "Jeżeli cel ma 6+ [Burst], Moc Monet +1\n[WhenUse] Jeżeli cel ma 15+ [Burst] Mocy i 3+ Licznika [Burst], ta Umiejętność nie nakłada [Burst] ani Licznika [Burst]; zamiast tego zyskuje Moc Monet +1\n- Jeżeli cel jest <Krwiożercą> albo <Workiem Krwi>, zyskuje dodatkowo Moc Monet +1\n[WinDuel] Zwiększa Licznik [Burst] celu o 1",
+      "pl": "Jeżeli cel ma 6+ [Burst], Moc Monet +1\n[WhenUse] Jeżeli cel ma 15+ [Burst] Mocy i 3+ Licznika [Burst], ta Umiejętność nie nakłada [Burst] ani Licznika [Burst]; zamiast tego zyskuje Moc Monet +1\n- Jeżeli cel jest <Krwiożercą> albo <Bukłakiem Krwi>, zyskuje dodatkowo Moc Monet +1\n[WinDuel] Zwiększa Licznik [Burst] celu o 1",
       "kr_sha256": "056643de33d7e2f3058f68fc77de0c51565882c316514223afde2de98ffdfb38",
       "en_sha256": "fbeb4e3a04141db7f948683940a46603bc17805a08ef1c20d058acce4d1755ec",
       "origin": "ai"
@@ -1034,7 +1034,7 @@
       "origin": "ai"
     },
     "dataList[id=1061003].levelList[level=4].desc": {
-      "pl": "Jeżeli cel ma 6+ [Burst], Moc Monet +1\n[WhenUse] Jeżeli cel ma 15+ [Burst] Mocy i 3+ Licznika [Burst], ta Umiejętność nie nakłada [Burst] ani Licznika [Burst]; zamiast tego zyskuje Moc Monet +1\n- Jeżeli cel jest <Krwiożercą> albo <Workiem Krwi>, zyskuje dodatkowo Moc Monet +1\n[WinDuel] Zwiększa Licznik [Burst] celu o 2",
+      "pl": "Jeżeli cel ma 6+ [Burst], Moc Monet +1\n[WhenUse] Jeżeli cel ma 15+ [Burst] Mocy i 3+ Licznika [Burst], ta Umiejętność nie nakłada [Burst] ani Licznika [Burst]; zamiast tego zyskuje Moc Monet +1\n- Jeżeli cel jest <Krwiożercą> albo <Bukłakiem Krwi>, zyskuje dodatkowo Moc Monet +1\n[WinDuel] Zwiększa Licznik [Burst] celu o 2",
       "kr_sha256": "b0964314fe0a05dcac58692e9425c8c151636a6dc15c60d8b024b665a7cc8d5b",
       "en_sha256": "fa795acbdd23d05c2c88e78e7fe9e0b131bbfb5eda926a0d37e614c7e97f910f",
       "origin": "ai"
@@ -1443,7 +1443,7 @@
       "en_sha256": "4c7fa76e667b185d346c6eaece124863db8c6a0a9cf48633fb02abace73758e7"
     },
     "dataList[id=1061104].levelList[level=1].desc": {
-      "pl": "Na początku tury przy 0 [Bullet] stosuje się jako „Po Drugiej Stronie Cienia”\n[OnSucceedEvade] Zyskuje 1 [Breath] (3 razy na turę)",
+      "pl": "Na początku tury przy 0 [Bullet] stosuje się jako „Po drugiej stronie cienia”\n[OnSucceedEvade] Zyskuje 1 [Breath] (3 razy na turę)",
       "kr_sha256": "30a1bb9b4ef4d5b1aefe3122874731b045aa6f08bbd0002619b48b35eadf8b10",
       "en_sha256": "3fe1d21dfefc62db2a30558e66bdc18b2048371671637038680a85d6a195bba2",
       "origin": "ai"
@@ -1454,7 +1454,7 @@
       "en_sha256": "46aa2f1adb4c0fd0dedb9f01040b2b8e4cf9ad08b35876ebda6ccef3093b6460"
     },
     "dataList[id=1061104].levelList[level=4].desc": {
-      "pl": "Na początku tury przy 0 [Bullet] stosuje się jako „Po Drugiej Stronie Cienia”\n[OnSucceedEvade] Zyskuje 1 [Breath] (maks. <style=\"highlight\">5</style> razy na turę)",
+      "pl": "Na początku tury przy 0 [Bullet] stosuje się jako „Po drugiej stronie cienia”\n[OnSucceedEvade] Zyskuje 1 [Breath] (maks. <style=\"highlight\">5</style> razy na turę)",
       "kr_sha256": "40cbacaac3fe4e5dc69f16a91d396233cde519e30af00e4f5b4667985041ce5f",
       "en_sha256": "88200cb9a9183ece1b4088e06b9a0d5f6f521357f7be0f5e0fef039b5c7dacba",
       "origin": "ai"
@@ -2383,7 +2383,7 @@
       "origin": "ai"
     },
     "dataList[id=1061303].levelList[level=3].desc": {
-      "pl": "Ta Umiejętność nie uruchamia Umiejętności obrony\n\n[WhenUse] Zyskuje 3 [Breath] i zwiększa Licznik [Breath] o 1\n\n[EndSkill] Wśród sojuszniczych Watah Heishou zdolnych do działania wybiera 1 jednostkę z najmniejszym stosem [HeishouComboCount], nakłada [HeishouComboCount], po czym rozkazuje [HeishouCombo]. (1 raz na turę)\n- Po zakończeniu [HeishouCombo] Władca Hongyuan Hong Lu uruchamia „Wytyczam Drogę Władcy”\n- Jeżeli [HeishouCombo] się nie uruchomiło albo Tożsamość wykonująca kombinację zostanie Przełamana albo pokonana przed jego zakończeniem, zamiast tego używa „Samotny Stand: Poświęcenie, by Zdobyć Ogród”",
+      "pl": "Ta Umiejętność nie uruchamia Umiejętności obrony\n\n[WhenUse] Zyskuje 3 [Breath] i zwiększa Licznik [Breath] o 1\n\n[EndSkill] Wśród sojuszniczych Watah Heishou zdolnych do działania wybiera 1 jednostkę z najmniejszym stosem [HeishouComboCount], nakłada [HeishouComboCount], po czym rozkazuje [HeishouCombo]. (1 raz na turę)\n- Po zakończeniu [HeishouCombo] Władca Hongyuan Hong Lu uruchamia „Wytyczę drogę władcy”\n- Jeżeli [HeishouCombo] się nie uruchomiło albo Tożsamość wykonująca kombinację zostanie Przełamana albo pokonana przed jego zakończeniem, zamiast tego używa „Samotny Stand: Poświęcenie, by Zdobyć Ogród”",
       "kr_sha256": "44019ae04ac92dd18148e103945c553a1172bc5fc2a15aea21964ccb35a13290",
       "en_sha256": "83e1cfc44a194f47ef516898aeb740c40b87d92183debdfa6fe0023b39a2a343",
       "origin": "ai"
@@ -2412,7 +2412,7 @@
       "origin": "ai"
     },
     "dataList[id=1061303].levelList[level=4].desc": {
-      "pl": "Ta Umiejętność nie uruchamia Umiejętności obrony\n\n<style=\"highlight\">[WhenUse] Moc Monet +1 za każde 4 (suma [Burst] celu i własnego [Breath]) (maks. 3)</style>\n[WhenUse] Zyskuje <style=\"highlight\">5</style> [Breath] i zwiększa Licznik [Breath] o <style=\"highlight\">3</style>\n\n[EndSkill] Wśród sojuszniczych Watah Heishou zdolnych do działania wybiera 1 jednostkę z najmniejszym stosem [HeishouComboCount], nakłada [HeishouComboCount], po czym rozkazuje [HeishouCombo]. (1 raz na turę)\n- Po zakończeniu [HeishouCombo] Władca Hongyuan Hong Lu uruchamia „Wytyczam Drogę Władcy”\n- Jeżeli [HeishouCombo] się nie uruchomiło albo Tożsamość wykonująca kombinację zostanie Przełamana albo pokonana przed jego zakończeniem, zamiast tego używa „Samotny Stand: Poświęcenie, by Zdobyć Ogród”",
+      "pl": "Ta Umiejętność nie uruchamia Umiejętności obrony\n\n<style=\"highlight\">[WhenUse] Moc Monet +1 za każde 4 (suma [Burst] celu i własnego [Breath]) (maks. 3)</style>\n[WhenUse] Zyskuje <style=\"highlight\">5</style> [Breath] i zwiększa Licznik [Breath] o <style=\"highlight\">3</style>\n\n[EndSkill] Wśród sojuszniczych Watah Heishou zdolnych do działania wybiera 1 jednostkę z najmniejszym stosem [HeishouComboCount], nakłada [HeishouComboCount], po czym rozkazuje [HeishouCombo]. (1 raz na turę)\n- Po zakończeniu [HeishouCombo] Władca Hongyuan Hong Lu uruchamia „Wytyczę drogę władcy”\n- Jeżeli [HeishouCombo] się nie uruchomiło albo Tożsamość wykonująca kombinację zostanie Przełamana albo pokonana przed jego zakończeniem, zamiast tego używa „Samotny Stand: Poświęcenie, by Zdobyć Ogród”",
       "kr_sha256": "ec495fc39caf524c33c69bbaf5adf2b8ade4bb38c23e869df08f0b02ede96f81",
       "en_sha256": "ce56417ad2351b52a72ea6d91c2d1570ef8a6c7b27d5981e87e6d3ec0eecdcf2",
       "origin": "ai"
@@ -2743,7 +2743,7 @@
       "origin": "ai"
     },
     "dataList[id=1061402].levelList[level=1].coinlist[#2].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] Jeżeli cel ma 5+ rodzajów negatywnych efektów, używa na celu Umiejętności „Sztuka Instalacji nr 3: Improwizowana Klatka Piersiowa” (1 raz na turę)",
+      "pl": "[OnSucceedAttack] Jeżeli cel ma 5+ rodzajów negatywnych efektów, używa na celu Umiejętności „Instalacja nr 3: “Prowizoryczna klatka żeber”” (1 raz na turę)",
       "kr_sha256": "2951ac2b1b4431551601ae3f34eeba7db6840ad785870d04b78e02008abd1ffb",
       "en_sha256": "dbbf34e2265592c2cf919414bd65583795f0a2ab08d6924b0a85b20c6c1419b3",
       "origin": "ai"
@@ -2784,7 +2784,7 @@
       "origin": "ai"
     },
     "dataList[id=1061402].levelList[level=2].coinlist[#2].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] Jeżeli cel ma 5+ rodzajów negatywnych efektów, używa na celu Umiejętności „Sztuka Instalacji nr 3: Improwizowana Klatka Piersiowa” (1 raz na turę)",
+      "pl": "[OnSucceedAttack] Jeżeli cel ma 5+ rodzajów negatywnych efektów, używa na celu Umiejętności „Instalacja nr 3: “Prowizoryczna klatka żeber”” (1 raz na turę)",
       "kr_sha256": "2951ac2b1b4431551601ae3f34eeba7db6840ad785870d04b78e02008abd1ffb",
       "en_sha256": "dbbf34e2265592c2cf919414bd65583795f0a2ab08d6924b0a85b20c6c1419b3",
       "origin": "ai"
@@ -2825,7 +2825,7 @@
       "origin": "ai"
     },
     "dataList[id=1061402].levelList[level=4].coinlist[#2].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] Jeżeli cel ma 5+ rodzajów negatywnych efektów, używa na celu Umiejętności „Sztuka Instalacji nr 3: Improwizowana Klatka Piersiowa” (1 raz na turę)",
+      "pl": "[OnSucceedAttack] Jeżeli cel ma 5+ rodzajów negatywnych efektów, używa na celu Umiejętności „Instalacja nr 3: “Prowizoryczna klatka żeber”” (1 raz na turę)",
       "kr_sha256": "2951ac2b1b4431551601ae3f34eeba7db6840ad785870d04b78e02008abd1ffb",
       "en_sha256": "dbbf34e2265592c2cf919414bd65583795f0a2ab08d6924b0a85b20c6c1419b3",
       "origin": "ai"
@@ -4438,7 +4438,7 @@
       "origin": "ai"
     },
     "dataList[id=1061704].levelList[level=4].desc": {
-      "pl": "[DuelCounter]\n<style=\"highlight\">Zadaje +25% obrażeń za każde 2 Mocy [ChargeNoirAlly] (maks. 75%)</style>\n[StartBattle] Jeżeli nie ma [SupportProtect], zyskuje 1 [SupportProtect]\n<style=\"highlight\">[BeforeUse] Jeżeli ma [TimeToListenHonglu], stosuje się jako „Przerażające Nieskończone Odtwarzanie” (1 raz na spotkanie)\n[WhenUse] Moc Monet +1 za każde 3 Mocy [ChargeNoirAlly] (maks. 2)</style>\n[WhenUse] <style=\"highlight\">Zyskuje (3 x Moc własnego [ChargeNoirAlly])</style> [NoirBindArmorAlly] (maks. <style=\"highlight\">15</style> na Umiejętność)\n[WhenUse] Zwiększa własny Licznik [ChargeNoirAlly] o <style=\"highlight\">4</style>",
+      "pl": "[DuelCounter]\n<style=\"highlight\">Zadaje +25% obrażeń za każde 2 Mocy [ChargeNoirAlly] (maks. 75%)</style>\n[StartBattle] Jeżeli nie ma [SupportProtect], zyskuje 1 [SupportProtect]\n<style=\"highlight\">[BeforeUse] Jeżeli ma [TimeToListenHonglu], stosuje się jako „Straszliwa nieskończona powtórka” (1 raz na spotkanie)\n[WhenUse] Moc Monet +1 za każde 3 Mocy [ChargeNoirAlly] (maks. 2)</style>\n[WhenUse] <style=\"highlight\">Zyskuje (3 x Moc własnego [ChargeNoirAlly])</style> [NoirBindArmorAlly] (maks. <style=\"highlight\">15</style> na Umiejętność)\n[WhenUse] Zwiększa własny Licznik [ChargeNoirAlly] o <style=\"highlight\">4</style>",
       "kr_sha256": "1167ede26e2716b04c48f0d213cde7f26371836bb5f3f78dc222f53fe3b91b0b",
       "en_sha256": "100448c8d0f4fee8e7bb28e16beeb4850271fe582e181d64f7b8d0213775c5bf",
       "origin": "ai"

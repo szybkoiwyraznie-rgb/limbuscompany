@@ -13,7 +13,7 @@
       "origin": "ai"
     },
     "dataList[id=9293].desc": {
-      "pl": "Umiejętności ataku dodatkowo wywołane przez Umiejętności z efektem [ComboSkill] lub przez efekty Umiejętności/Pasywek sojuszników zadają +10% obrażeń\n- Za każde wywołanie powyższego efektu +2% obrażeń dodatkowo (maks. 10%)\n- Przy użyciu Umiejętności z efektem [ComboSkill] zyskuje 1 [AttackDmgUp] (maks. 2 na Tożsamość)\n- Jeżeli sojusznik należy do frakcji <noparse>Biura Świtu</noparse> lub <noparse>Biura Klinów</noparse>, zyskuje 1 [Enhancement] (maks. 2 na Tożsamość)",
+      "pl": "Umiejętności ataku dodatkowo wywołane przez Umiejętności z efektem [ComboSkill] lub przez efekty Umiejętności/Pasywek sojuszników zadają +10% obrażeń\n- Za każde wywołanie powyższego efektu +2% obrażeń dodatkowo (maks. 10%)\n- Przy użyciu Umiejętności z efektem [ComboSkill] zyskuje 1 [AttackDmgUp] (maks. 2 na Tożsamość)\n- Jeżeli sojusznik należy do frakcji <noparse>Biura Jutrzenka</noparse> lub <noparse>Biura Klin</noparse>, zyskuje 1 [Enhancement] (maks. 2 na Tożsamość)",
       "kr_sha256": "706e23d52157bf3d48ac4e09209a9f5cb267433aa3e64b03f5abd936c23758b3",
       "en_sha256": "6bdc10f928536994050e60b417084bb3a7b3e3291c7ac381ebbe1d4328e1bada",
       "origin": "ai"
@@ -37,7 +37,7 @@
       "origin": "ai"
     },
     "dataList[id=9294].name": {
-      "pl": "Pusta Duma",
+      "pl": "Marna duma",
       "kr_sha256": "b255804ceab004547ec0a1205acbcafc50291f3c2c91b36e52963258e47c1454",
       "en_sha256": "ed791c7805c5d261510f1970340c8d7cd2f9644d626aae0f59ba19d7628e4404",
       "origin": "ai"
@@ -73,7 +73,7 @@
       "origin": "ai"
     },
     "dataList[id=9296].name": {
-      "pl": "Miecz Przesiąknięty Żałobą",
+      "pl": "Miecz spowity żalem",
       "kr_sha256": "500805c1640d7b279d4698b301bd2dc289bf33652fe69aa6459142e9afb907d9",
       "en_sha256": "5be6ba5eaeab975d2a17a940f59154d74742b71fa035f5c92ef015e48fd0ca3d",
       "origin": "ai"
@@ -85,7 +85,7 @@
       "origin": "ai"
     },
     "dataList[id=9297].desc": {
-      "pl": "Wywołuje na początku tury, gdy jest co najmniej 3 Tożsamości frakcji <noparse>Biura Klinów</noparse> (licząc Tożsamości w Rezerwie)\n\n[<noparse>Biuro Klinów</noparse> — Efekt wyłącznie dla Rep Outis]\n- Na początku tury, gdy warunek powyżej zostanie spełniony po raz pierwszy, zyskuje 20 [ComboWedge]\n- Przy użyciu „Przyjęcia Szyku Klina”, „...Wszystkie jednostki, gotowość do szarży.” lub „Klin Przebijający za Świtem” następna tura zyskuje 1 [ComboWedgeDawn] (2 razy na turę)\n- Jeżeli użyto „Przyjęcia Szyku Klina”, na początku następnej tury odzyskuje połowę [ComboWedge] zużytego przez tę Umiejętność (1 raz na turę, zaokrąglenie w dół)",
+      "pl": "Wywołuje na początku tury, gdy jest co najmniej 3 Tożsamości frakcji <noparse>Biura Klin</noparse> (licząc Tożsamości w Rezerwie)\n\n[<noparse>Biuro Klin</noparse> — Efekt wyłącznie dla Rep Outis]\n- Na początku tury, gdy warunek powyżej zostanie spełniony po raz pierwszy, zyskuje 20 [ComboWedge]\n- Przy użyciu „Szyku klina”, „…Wszystkie jednostki, gotowość do zderzenia.” lub „Klin nadciągający za świtem” następna tura zyskuje 1 [ComboWedgeDawn] (2 razy na turę)\n- Jeżeli użyto „Szyku klina”, na początku następnej tury odzyskuje połowę [ComboWedge] zużytego przez tę Umiejętność (1 raz na turę, zaokrąglenie w dół)",
       "kr_sha256": "ecc19b8007816dff878c2dd9d570fb1ae62309db8564eba9a79c818cf97e4e70",
       "en_sha256": "f97827d8bd769396409444587ccd947048e1f8ae14a460c199b3c8c65d7a6ca4",
       "origin": "ai"

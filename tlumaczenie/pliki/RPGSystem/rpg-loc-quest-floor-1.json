@@ -1,7 +1,7 @@
 {
   "entries": {
     "dataList[key=Q1011].description": {
-      "pl": "Przybyliśmy do miejsca zwanego Grand Magasin Sisyphe. Gdzie może być Meursault? Najpierw dobrze się rozejrzyjmy.",
+      "pl": "Przybyliśmy do miejsca zwanego Dom Towarowy Sisyphe. Gdzie może być Meursault? Najpierw dobrze się rozejrzyjmy.",
       "kr_sha256": "a7b366eaa5ed2e719be91cc503f8855f91908cc1399f09097907e219166d5e7a",
       "en_sha256": "2a35a9023d9ce568790ccdd54856dc8026bc302528951fc80aae99fbefc2d112",
       "origin": "ai"
@@ -19,7 +19,7 @@
       "origin": "ai"
     },
     "dataList[key=Q1012].description": {
-      "pl": "W Grand Magasin Sisyphe spotkaliśmy rodzoną siostrę Kromer. Najpierw wróćmy do toalety i przegrupujmy się.",
+      "pl": "W Dom Towarowy Sisyphe spotkaliśmy rodzoną siostrę Kromer. Najpierw wróćmy do toalety i przegrupujmy się.",
       "kr_sha256": "76cefbdd9f42d5ed8dd23ee90a9094fef3f8fd95df40b4a454f73c131aed4df5",
       "en_sha256": "67bf6fd7b06018165536267ff43db2180e8c182c84f8564feb39d41475914bdf",
       "origin": "ai"
@@ -133,7 +133,7 @@
       "origin": "ai"
     },
     "dataList[key=Q1031].description": {
-      "pl": "Meursault opowiedział nam, co wie o Grand Magasin Sisyphe. Nie wszystko zrozumiałem, ale jedno jest pewne: nie wygląda na to, by było tu normalne wyjście. Rozglądajmy się dalej.",
+      "pl": "Meursault opowiedział nam, co wie o Dom Towarowy Sisyphe. Nie wszystko zrozumiałem, ale jedno jest pewne: nie wygląda na to, by było tu normalne wyjście. Rozglądajmy się dalej.",
       "kr_sha256": "49f68930ccaa5084c0c9b23a75281c11a5e6e3083135223538abb419f670466b",
       "en_sha256": "b8e372755c4c6296e76235e0df9f76fc6ab55cff90761128ee7a5a20476c2fdb",
       "origin": "ai"
@@ -145,7 +145,7 @@
       "origin": "ai"
     },
     "dataList[key=Q1031].title": {
-      "pl": "Zbadaj Grand Magasin Sisyphe",
+      "pl": "Zbadaj Dom Towarowy Sisyphe",
       "kr_sha256": "0c9c12a7af25e4fc4658da8bd52f5e94eeb80461dc1af72bbdff261ab90deda5",
       "en_sha256": "56a4f498d81201e53af89aa122a4e684c786d946647932f63e4fb7750d6a0717",
       "origin": "ai"
@@ -163,7 +163,7 @@
       "origin": "ai"
     },
     "dataList[key=Q1032].title": {
-      "pl": "Zbadaj Grand Magasin Sisyphe (2)",
+      "pl": "Zbadaj Dom Towarowy Sisyphe (2)",
       "kr_sha256": "9cdfce9eb4b13dd2ab0f48d9b9d1d5d68f8db4612776b58eca810abc64c5b5d5",
       "en_sha256": "00bfb8de69e8f22a65cf4b84e753514e2cbaaccefda0e00dd56e1b087caa04f1",
       "origin": "ai"

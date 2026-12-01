@@ -139,7 +139,7 @@
       "origin": "ai"
     },
     "dataList[id=40000307].levelList[level=1].desc": {
-      "pl": "[CantDuel]\nzadaje obrażenia wyłącznie efektami Monet\nnie zadaje obrażeń Mieczowi Łamiącemu Serce, Mieczowi Rozdzierającemu Serce ani Mieczowi Przebijającemu Serce\nkończy turę po trafieniu wroga z [WornOutKnight] i HP 600 lub mniej\n[EndBattle] zyskuje [UsedTooMuchPower]",
+      "pl": "[CantDuel]\nzadaje obrażenia wyłącznie efektami Monet\nnie zadaje obrażeń Mieczowi Kruszącemu Serca, Mieczowi Rozdzierającemu Serca ani Mieczowi Przebijającemu Serce\nkończy turę po trafieniu wroga z [WornOutKnight] i HP 600 lub mniej\n[EndBattle] zyskuje [UsedTooMuchPower]",
       "kr_sha256": "d5ff4972d6ed59f712d79ea049e826303e57926dfddc8a130b9765ef857e1bf4",
       "en_sha256": "6d53518760c940dfcc14db92b7b0f74bb2986ca3d1610fc225fed76f9449dece",
       "origin": "ai"

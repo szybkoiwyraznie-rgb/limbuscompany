@@ -1,7 +1,7 @@
 {
   "entries": {
     "dataList[key=D-PB-FLOOR3MASTER].texts[#0].speaker": {
-      "pl": "Kierownik 3. Piętra",
+      "pl": "Kierownik piętra 3",
       "kr_sha256": "75d680b98de16a66ce47fd0ee062c8f898072c5944f94d1ce0739d606d432d58",
       "en_sha256": "5a2de83464ba0083aaf9125aa6fc3aa35ae0277656d3a18cf43ceca429b1c3d4",
       "origin": "ai"
@@ -883,7 +883,7 @@
       "origin": "ai"
     },
     "dataList[key=D3011R].texts[#0].speaker": {
-      "pl": "Kierownik 3. Piętra",
+      "pl": "Kierownik piętra 3",
       "kr_sha256": "75d680b98de16a66ce47fd0ee062c8f898072c5944f94d1ce0739d606d432d58",
       "en_sha256": "5a2de83464ba0083aaf9125aa6fc3aa35ae0277656d3a18cf43ceca429b1c3d4",
       "origin": "ai"
@@ -895,7 +895,7 @@
       "origin": "ai"
     },
     "dataList[key=D3011].texts[#0].speaker": {
-      "pl": "Kierownik 3. Piętra",
+      "pl": "Kierownik piętra 3",
       "kr_sha256": "75d680b98de16a66ce47fd0ee062c8f898072c5944f94d1ce0739d606d432d58",
       "en_sha256": "5a2de83464ba0083aaf9125aa6fc3aa35ae0277656d3a18cf43ceca429b1c3d4",
       "origin": "ai"
@@ -943,7 +943,7 @@
       "origin": "ai"
     },
     "dataList[key=D3011].texts[#13].speaker": {
-      "pl": "Kierownik 3. Piętra",
+      "pl": "Kierownik piętra 3",
       "kr_sha256": "75d680b98de16a66ce47fd0ee062c8f898072c5944f94d1ce0739d606d432d58",
       "en_sha256": "5a2de83464ba0083aaf9125aa6fc3aa35ae0277656d3a18cf43ceca429b1c3d4",
       "origin": "ai"
@@ -1021,7 +1021,7 @@
       "origin": "ai"
     },
     "dataList[key=D3011].texts[#7].speaker": {
-      "pl": "Kierownik 3. Piętra",
+      "pl": "Kierownik piętra 3",
       "kr_sha256": "75d680b98de16a66ce47fd0ee062c8f898072c5944f94d1ce0739d606d432d58",
       "en_sha256": "5a2de83464ba0083aaf9125aa6fc3aa35ae0277656d3a18cf43ceca429b1c3d4",
       "origin": "ai"
@@ -1057,7 +1057,7 @@
       "origin": "ai"
     },
     "dataList[key=D3012].texts[#0].speaker": {
-      "pl": "Kierownik 3. Piętra",
+      "pl": "Kierownik piętra 3",
       "kr_sha256": "75d680b98de16a66ce47fd0ee062c8f898072c5944f94d1ce0739d606d432d58",
       "en_sha256": "5a2de83464ba0083aaf9125aa6fc3aa35ae0277656d3a18cf43ceca429b1c3d4",
       "origin": "ai"
@@ -1069,7 +1069,7 @@
       "origin": "ai"
     },
     "dataList[key=D3012].texts[#1].speaker": {
-      "pl": "Kierownik 3. Piętra",
+      "pl": "Kierownik piętra 3",
       "kr_sha256": "75d680b98de16a66ce47fd0ee062c8f898072c5944f94d1ce0739d606d432d58",
       "en_sha256": "5a2de83464ba0083aaf9125aa6fc3aa35ae0277656d3a18cf43ceca429b1c3d4",
       "origin": "ai"
@@ -1081,7 +1081,7 @@
       "origin": "ai"
     },
     "dataList[key=D3013].texts[#0].speaker": {
-      "pl": "Kierownik 3. Piętra",
+      "pl": "Kierownik piętra 3",
       "kr_sha256": "75d680b98de16a66ce47fd0ee062c8f898072c5944f94d1ce0739d606d432d58",
       "en_sha256": "5a2de83464ba0083aaf9125aa6fc3aa35ae0277656d3a18cf43ceca429b1c3d4",
       "origin": "ai"
@@ -1093,7 +1093,7 @@
       "origin": "ai"
     },
     "dataList[key=D3013].texts[#1].speaker": {
-      "pl": "Kierownik 3. Piętra",
+      "pl": "Kierownik piętra 3",
       "kr_sha256": "75d680b98de16a66ce47fd0ee062c8f898072c5944f94d1ce0739d606d432d58",
       "en_sha256": "5a2de83464ba0083aaf9125aa6fc3aa35ae0277656d3a18cf43ceca429b1c3d4",
       "origin": "ai"
@@ -1105,7 +1105,7 @@
       "origin": "ai"
     },
     "dataList[key=D3014].texts[#0].speaker": {
-      "pl": "Kierownik 3. Piętra",
+      "pl": "Kierownik piętra 3",
       "kr_sha256": "75d680b98de16a66ce47fd0ee062c8f898072c5944f94d1ce0739d606d432d58",
       "en_sha256": "5a2de83464ba0083aaf9125aa6fc3aa35ae0277656d3a18cf43ceca429b1c3d4",
       "origin": "ai"
@@ -1147,7 +1147,7 @@
       "origin": "ai"
     },
     "dataList[key=D3017].texts[#0].speaker": {
-      "pl": "Kierownik 3. Piętra",
+      "pl": "Kierownik piętra 3",
       "kr_sha256": "75d680b98de16a66ce47fd0ee062c8f898072c5944f94d1ce0739d606d432d58",
       "en_sha256": "5a2de83464ba0083aaf9125aa6fc3aa35ae0277656d3a18cf43ceca429b1c3d4",
       "origin": "ai"
@@ -1195,7 +1195,7 @@
       "origin": "ai"
     },
     "dataList[key=D3020].texts[#0].speaker": {
-      "pl": "Kierownik 3. Piętra",
+      "pl": "Kierownik piętra 3",
       "kr_sha256": "75d680b98de16a66ce47fd0ee062c8f898072c5944f94d1ce0739d606d432d58",
       "en_sha256": "5a2de83464ba0083aaf9125aa6fc3aa35ae0277656d3a18cf43ceca429b1c3d4",
       "origin": "ai"
@@ -1207,7 +1207,7 @@
       "origin": "ai"
     },
     "dataList[key=D3020].texts[#1].speaker": {
-      "pl": "Kierownik 3. Piętra",
+      "pl": "Kierownik piętra 3",
       "kr_sha256": "75d680b98de16a66ce47fd0ee062c8f898072c5944f94d1ce0739d606d432d58",
       "en_sha256": "5a2de83464ba0083aaf9125aa6fc3aa35ae0277656d3a18cf43ceca429b1c3d4",
       "origin": "ai"

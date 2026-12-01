@@ -31,7 +31,7 @@
       "origin": "ai"
     },
     "dataList[id=EngageToBattleEnemy].name": {
-      "pl": "Gotowość Bojowa",
+      "pl": "Gotów do boju",
       "kr_sha256": "a2c9fb78df8bf34e456162822d7f880d4f6c995adf0287a23f2ec1bb02e5a4ae",
       "en_sha256": "ae37fcfcd0b53181e36372c2c03e866acc61ebd6f7008706b13183934eaf347e",
       "origin": "ai"

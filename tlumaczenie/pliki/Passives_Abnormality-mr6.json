@@ -133,7 +133,7 @@
       "en_sha256": "80a42931deed100ccadab515f4f29d4d20e18137aeda8b27a0b76a5f2aa52bab"
     },
     "dataList[id=124302].desc": {
-      "pl": "początek walki: Vergilius zyskuje 1 [HungryCharon]\nprzy 3 [HungryCharon], używa dewastującego ataku („Wru-Wru”)\n※ nie uruchamia się przy „początku walki”, jeżeli jednostka jest Przełamana wskutek [FullCharon]",
+      "pl": "początek walki: Vergilius zyskuje 1 [HungryCharon]\nprzy 3 [HungryCharon], używa dewastującego ataku („Brum-brum”)\n※ nie uruchamia się przy „początku walki”, jeżeli jednostka jest Przełamana wskutek [FullCharon]",
       "kr_sha256": "e94024ea1d1d26c42a45a064d6c975d182012be906bcbc61ae25227418936c10",
       "en_sha256": "109a171b75b7bce02503e82bdd521991c8bea9718b5658eed184bb5d94d518d6",
       "origin": "ai"

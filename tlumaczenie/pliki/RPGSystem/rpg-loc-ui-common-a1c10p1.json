@@ -145,7 +145,7 @@
       "origin": "ai"
     },
     "dataList[key=Log_BattleLose].text": {
-      "pl": "Porażka w walce",
+      "pl": "Porażka",
       "kr_sha256": "448c75d266c787bab94bce60c9c5028fc5b71b8d644e8dc4dcc89ee47bc1713c",
       "en_sha256": "1eab7b2380371620a593fae59c97a9c386e4df3e7faa4ae5dd5bf15de814024b",
       "origin": "ai"
@@ -157,7 +157,7 @@
       "origin": "ai"
     },
     "dataList[key=Log_BattleWin].text": {
-      "pl": "Zwycięstwo w walce",
+      "pl": "Zwycięstwo",
       "kr_sha256": "20c307a80057a5550d4707dd81fc5d3468fd507534ae688f005a956eb34a933e",
       "en_sha256": "d6edf64a4c64519a8638703509fedfd58324eaee1af90b697c19c4b75405941a",
       "origin": "ai"
@@ -319,7 +319,7 @@
       "origin": "ai"
     },
     "dataList[key=ProgressPopup_Title].text": {
-      "pl": "Grand Magasin Sisyphe",
+      "pl": "Dom Towarowy Sisyphe",
       "kr_sha256": "ece981d4b3d91d81efb97b76b6727d3d3c2ceae1a0ff9517006de80c20a8c217",
       "en_sha256": "b48e3eeb97b86b5e651c56157dcb5372350ea30642def253868a0227d5412b45",
       "origin": "ai"

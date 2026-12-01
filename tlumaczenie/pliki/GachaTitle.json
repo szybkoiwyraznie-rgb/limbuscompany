@@ -223,7 +223,7 @@
       "origin": "ai"
     },
     "dataList[id=136].content": {
-      "pl": "Nowa Ekstrakcja Celowana E.G.O: Ya Śūnyatā Tad Rūpam dla Heathcliffa",
+      "pl": "Nowa Ekstrakcja Celowana E.G.O: Pustka jest formą dla Heathcliffa",
       "kr_sha256": "df5cac8ea7d2566382e252935ebe6a5821c04ae74c7c5f6c0d2017c861cf4277",
       "en_sha256": "d78b6dc4b29d7c80e1add4a686662324d6e7523ed3a51076a24d9d3dfcc2043a",
       "origin": "ai"
@@ -277,7 +277,7 @@
       "origin": "ai"
     },
     "dataList[id=145].content": {
-      "pl": "Nowa Ekstrakcja Celowana: Harpunnik Pequoda Heathcliff i Pierwszy Oficer Yi Sang",
+      "pl": "Nowa Ekstrakcja Celowana: Harpunnik Pequoda Heathcliff i Pierwszy oficer Yi Sang",
       "kr_sha256": "189e70ea259941744fc30a81bfc32ed3a05a6a7231ec018e824c8fb2b74242a6",
       "en_sha256": "89f37a9820a00601c08c652c6b31f291c14cf2494502302ba331396f284b871d",
       "origin": "ai"
@@ -529,7 +529,7 @@
       "origin": "ai"
     },
     "dataList[id=187].content": {
-      "pl": "Nowa Ekstrakcja Celowana Tożsamości: Dziki Gon Heathcliff",
+      "pl": "Nowa Ekstrakcja Celowana Tożsamości: Wild Hunt Heathcliff",
       "kr_sha256": "68e1675c5d08ccf922fe37c7db7f227e391baf49778be7522e0f508f6f4fcfa7",
       "en_sha256": "c61e6d66c7e98b2558a48ebd7e6788ed729a251b0bb0a48659a6d24d95750990",
       "origin": "ai"
@@ -901,7 +901,7 @@
       "origin": "ai"
     },
     "dataList[id=248].content": {
-      "pl": "Nowa Ekstrakcja Celowana: Morderstwo w Ekspresie WARP BokGak",
+      "pl": "Nowa Ekstrakcja Celowana: Morderstwo w Warp Expressie BokGak",
       "kr_sha256": "c8c841d09e8c34f3144f322766510e5a63bd177eefd79e83a87beb8d86623f0c",
       "en_sha256": "fe49de1ef5ebdd415c9004a68c3ef1d505a6e54d0a019f3fdd51d750a4f8a5d7",
       "origin": "ai"
@@ -979,7 +979,7 @@
       "origin": "ai"
     },
     "dataList[id=261].content": {
-      "pl": "Nowa Ekstrakcja Celowana: Dom Pająków — Uczeń ze Środkowego Palca Ishmael",
+      "pl": "Nowa Ekstrakcja Celowana: Dom Pająków — Uczeń Środkowego Palca Ishmael",
       "kr_sha256": "63a45892ebb6812f0bf182da74dde044760a25f0393082a167d0f37b8291cb01",
       "en_sha256": "6f42902ed886cd1b11aefe3cb979b42faf157183cc8ac759f390965c03404eaa",
       "origin": "ai"
@@ -991,7 +991,7 @@
       "origin": "ai"
     },
     "dataList[id=263].content": {
-      "pl": "Nowa Ekstrakcja Celowana: Dom Pająków — Uczeń z Małego Palca Sinclair i Lobotomy E.G.O::Lampa Gregor",
+      "pl": "Nowa Ekstrakcja Celowana: Dom Pająków — Uczeń Małego Palca Sinclair i Lobotomy E.G.O::Lampa Gregor",
       "kr_sha256": "9dbcb6df1b4a0bc3dbfdcbcb97ba3c293cae0d2b33e96084a04190223f80917d",
       "en_sha256": "6c21820bc60626229df0103f5592b62f8adba658af9739b0b00a830bddb65506",
       "origin": "ai"
@@ -1009,7 +1009,7 @@
       "origin": "ai"
     },
     "dataList[id=266].content": {
-      "pl": "Nowa Ekstrakcja Celowana: Dom Pająków — Piastun ze Wskaziciela Yi Sang",
+      "pl": "Nowa Ekstrakcja Celowana: Dom Pająków — Ojciec Wskaziciela Yi Sang",
       "kr_sha256": "85db448ac1097e0ad52bac466ef6f394d998e3d17ae9fef068cfda004e90228b",
       "en_sha256": "812925dc5f78cbf90f95828e984d1c3f63f26082b6a23afe2479e873922cba63",
       "origin": "ai"
@@ -1045,7 +1045,7 @@
       "origin": "ai"
     },
     "dataList[id=272].content": {
-      "pl": "Nowa Ekstrakcja Celowana: Dom Pająków — Piastun z Serdecznego Palca Hong Lu i Uczennica z Serdecznego Palca Faust",
+      "pl": "Nowa Ekstrakcja Celowana: Dom Pająków — Ojciec Serdecznego Palca Hong Lu i Uczennica Serdecznego Palca Faust",
       "kr_sha256": "ffdd767c62d4a65ac14e2263d9b766270b2c8118491707418f95d6835870ff57",
       "en_sha256": "68b01feccc93559d753ce967c52623b0bac0c04875e1bce6facb9a6338b14911",
       "origin": "ai"
@@ -1093,7 +1093,7 @@
       "origin": "ai"
     },
     "dataList[id=280].content": {
-      "pl": "Nowa Ekstrakcja Celowana Tożsamości: Dom Pająków — Piastun ze Środkowego Palca Outis",
+      "pl": "Nowa Ekstrakcja Celowana Tożsamości: Dom Pająków — Ojciec Środkowego Palca Outis",
       "kr_sha256": "332eb49517c6e80faafbd002227240c3456ee15bf99da0b73dc97bf0f3bf3de6",
       "en_sha256": "ba12d1874b78ff508790549524b8d567a83a5bb1ad7dc42944abb7d21143c99f",
       "origin": "ai"
@@ -1117,7 +1117,7 @@
       "origin": "ai"
     },
     "dataList[id=284].content": {
-      "pl": "Nowa Ekstrakcja Celowana Tożsamości: Dom Pająków — Piastun z Kciuka Rodion i Uczeń z Kciuka Heathcliff",
+      "pl": "Nowa Ekstrakcja Celowana Tożsamości: Dom Pająków — Ojciec Kciuka Rodion i Uczeń Kciuka Heathcliff",
       "kr_sha256": "e72fd777084badfe0b57b516a71ef89a9dc82a29aea48c87352ea1a941e61eeb",
       "en_sha256": "73b25a679b65162845f9d3cf37a9a201ff5f9280f417f5d56dc08ba2b68fe79f",
       "origin": "ai"

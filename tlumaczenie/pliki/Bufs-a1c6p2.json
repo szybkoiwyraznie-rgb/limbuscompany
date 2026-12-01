@@ -43,7 +43,7 @@
       "origin": "ai"
     },
     "dataList[id=AaCfPbBc].name": {
-      "pl": "Wybuchowy Gniew",
+      "pl": "Wybuchowy gniew",
       "kr_sha256": "7a5c2e4b4568317d827835d146a2504059cf2c31da5785b2f099988351c97512",
       "en_sha256": "6623d659d794503a9540619981aa119973d4b7def6cfcd64faf67f278a4fcdff",
       "origin": "ai"
@@ -61,13 +61,13 @@
       "origin": "ai"
     },
     "dataList[id=AaCfPbBd].name": {
-      "pl": "Głęboka Żałoba",
+      "pl": "Głęboka strata",
       "kr_sha256": "5d01c7b3a6a699b97db0c2406461d95aa7f130a5b7c3a94e29d89bd6340fc746",
       "en_sha256": "24e5f72da90993c03641f240a1873c7e62e1fc9f51c7e4789bcb214433bce4e2",
       "origin": "ai"
     },
     "dataList[id=AaCfPbBe].desc": {
-      "pl": "- Przez tę turę nie otrzymuje obrażeń, a po zakończeniu ataku nakłada 1 Kompleksu Niższości, po czym znika\n- Maks. 1",
+      "pl": "- Przez tę turę nie otrzymuje obrażeń, a po zakończeniu ataku nakłada 1 Kompleksu niższości, po czym znika\n- Maks. 1",
       "kr_sha256": "8a0f8a0ae77d051d4d1a1a918c50b2c0e1e5df90ce3383642af8a1c032a00916",
       "en_sha256": "207de6f513d70817c4a76c97453c9d1c61c0c89a303b655d7b72ccf2e99a7dde",
       "origin": "ai"
@@ -85,7 +85,7 @@
       "origin": "ai"
     },
     "dataList[id=AaCfPbBf].name": {
-      "pl": "Kompleks Niższości",
+      "pl": "Kompleks niższości",
       "kr_sha256": "94216496e813a2a65fbf42f33040f286cdc4699747a06ad674acd0d1ad33ca3e",
       "en_sha256": "49fc4f6fc80fc5f6c1a7474256efe2c2063121807435f79578cee9eb285c20ad",
       "origin": "ai"

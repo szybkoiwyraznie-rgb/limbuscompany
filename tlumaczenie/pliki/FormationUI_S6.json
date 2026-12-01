@@ -145,7 +145,7 @@
       "origin": "ai"
     },
     "dataList[id=ego_sort_label_syncLevel].content": {
-      "pl": "Analiza Anomalii",
+      "pl": "Interpretacja Anomalii",
       "kr_sha256": "92c48bfa94cdf90c990c236c2c639ea41b2489a704a8ce9a00f55787edc271dc",
       "en_sha256": "2f9e7f5666e06fb81797f10de9a40e38cc63d83ef533aada97813df36ae987d2",
       "origin": "ai"

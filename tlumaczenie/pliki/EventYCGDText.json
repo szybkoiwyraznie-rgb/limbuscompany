@@ -67,13 +67,13 @@
       "origin": "ai"
     },
     "dataList[id=ycgd_rewardpage_desc].content": {
-      "pl": "Ukończoną każdą etap wydarzenia i loch, zdobywasz\n<color=#1998fe>[Zakrwawione Pochwy]</color>, a z pewnym prawdopodobieństwem\ndodatkowo <color=#7fc6ff>[Przepełnioną Żalem Pochwę]</color>.\n\n<color=#7fc6ff>[Przepełniona Żalem Pochwa]</color> od razu zamienia się na 20 <color=#1998fe>[Zakrwawionych Pochew]</color>.",
+      "pl": "Ukończoną każdą etap wydarzenia i loch, zdobywasz\n<color=#1998fe>[Zakrwawione Pochwy]</color>, a z pewnym prawdopodobieństwem\ndodatkowo <color=#7fc6ff>[Przepełnioną Żalem Pochwę]</color>.\n\n<color=#7fc6ff>[Pochwa przesiąknięta żalem]</color> od razu zamienia się na 20 <color=#1998fe>[Zakrwawionych Pochew]</color>.",
       "kr_sha256": "65830478163794a36ae5c87f8af1598cab80df80a047faebdc9cf6bceca664a6",
       "en_sha256": "19afab81b99dc928086a4144f83ddce2d75ee07e09c7b1fa2c1f4e5e817ddae9",
       "origin": "ai"
     },
     "dataList[id=ycgd_scrap_guide_desc].content": {
-      "pl": "Ukończywszy etapy wydarzenia lub Głównej Fabuły albo Lochy Lustra, z pewnym prawdopodobieństwem zdobędziesz <color=#1998fe>[Przepełnioną Żalem Pochwę]</color>.\n\n<color=#1998fe>[Przepełniona Żalem Pochwa]</color> od razu zamienia się na 20 <color=#008d0d>[Zakrwawionych Pochew]</color>.",
+      "pl": "Ukończywszy etapy wydarzenia lub Głównej Fabuły albo Lochy Lustra, z pewnym prawdopodobieństwem zdobędziesz <color=#1998fe>[Przepełnioną Żalem Pochwę]</color>.\n\n<color=#1998fe>[Pochwa przesiąknięta żalem]</color> od razu zamienia się na 20 <color=#008d0d>[Zakrwawionych Pochew]</color>.",
       "kr_sha256": "0c702087f8143f5f3f40ecd361f85cbdfb80c96c0300295bae86dca18db58f1e",
       "en_sha256": "2f364715faae711e065b70b1f1d08228b62253bb280a6d66ff32b7d10be1b820",
       "origin": "ai"

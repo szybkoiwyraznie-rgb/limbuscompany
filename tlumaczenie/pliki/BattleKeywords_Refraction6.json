@@ -25,7 +25,7 @@
       "origin": "ai"
     },
     "dataList[id=HeatedWingScalesExplain].desc": {
-      "pl": "- +0.25 do Odporności na Typy Ataku i Atrybuty Umiejętności, które prowadziły Starcie z Umiejętnością 'Splątany Żywot - Regres' Motyla Splątanych Żywotów::Kokonu",
+      "pl": "- +0.25 do Odporności na Typy Ataku i Atrybuty Umiejętności, które prowadziły Starcie z Umiejętnością 'Splątane żywoty - Powrót' Motyla Splątanych Żywotów::Kokonu",
       "kr_sha256": "100a2c7e8577236c49c688aa660c51d696d0e2f991d7a006805ca4c37c993328",
       "en_sha256": "fa98a4c88f6c3cd7b0cfedd3735aa1730b76b7e1df55be4eea06ace08867e385",
       "origin": "ai"
@@ -37,7 +37,7 @@
       "origin": "ai"
     },
     "dataList[id=HeatedWingScales].desc": {
-      "pl": "- +0.25 do Odporności na Typy Ataku i Atrybuty Umiejętności, które prowadziły Starcie z 'Splątany Żywot - Regres' Motyla Splątanych Żywotów::Kokonu",
+      "pl": "- +0.25 do Odporności na Typy Ataku i Atrybuty Umiejętności, które prowadziły Starcie z 'Splątane żywoty - Powrót' Motyla Splątanych Żywotów::Kokonu",
       "kr_sha256": "c87292fe9e980515ed383323a9d01a11d4ab903bbaa72735bbcb13ef43e1cc3a",
       "en_sha256": "fa98a4c88f6c3cd7b0cfedd3735aa1730b76b7e1df55be4eea06ace08867e385",
       "origin": "ai"
@@ -55,7 +55,7 @@
       "origin": "ai"
     },
     "dataList[id=MiddleFingerLeashBuff].name": {
-      "pl": "Stłumiona Siła",
+      "pl": "Stłumiona moc",
       "kr_sha256": "4f90ec3e439a09722f3c754f9a7accb2c0c50cf67c0b33b8c417b95625f32207",
       "en_sha256": "a354c7d8b6f96c7655c5dce7f5995809113bf64803a4eca8819ef0b68511366a",
       "origin": "ai"
@@ -133,7 +133,7 @@
       "origin": "ai"
     },
     "dataList[id=ObservationTheRingsRail].desc": {
-      "pl": "- Bazowy Poziom Ataku -20\n- Bazowy Poziom Obrony -20\n- Jeśli Uczeń z Serdecznego Palca może walczyć, na początek tury zyskuje 7 Ochrony",
+      "pl": "- Bazowy Poziom Ataku -20\n- Bazowy Poziom Obrony -20\n- Jeśli Uczennica Serdecznego Palca może walczyć, na początek tury zyskuje 7 Ochrony",
       "kr_sha256": "b77b31b89f95efb3580a837207e04726e4afb0fd0c4ebd152940a7c48c055595",
       "en_sha256": "4c649988395f2cebaa2ef5ebc244b67e890c08e1f34257b283aa7cf2f0312a08",
       "origin": "ai"
@@ -175,7 +175,7 @@
       "origin": "ai"
     },
     "dataList[id=RustedWingScalesExplain].desc": {
-      "pl": "- +0.25 do Odporności na Typy Ataku i Atrybuty Umiejętności, które prowadziły Starcie z Umiejętnością 'Splątany Żywot - Nadejście' Motyla Splątanych Żywotów::Kokonu",
+      "pl": "- +0.25 do Odporności na Typy Ataku i Atrybuty Umiejętności, które prowadziły Starcie z Umiejętnością 'Splątane żywoty - Nadejście' Motyla Splątanych Żywotów::Kokonu",
       "kr_sha256": "0c513d58cf6a10f911f842134a258c398180f4d4ec38ac557ce6efec803741b1",
       "en_sha256": "b4fa917605407e401aedef5a282eeac2454314d021d4b7ffc15f9b32eb964825",
       "origin": "ai"
@@ -187,7 +187,7 @@
       "origin": "ai"
     },
     "dataList[id=RustedWingScales].desc": {
-      "pl": "- +0.25 do Odporności na Typy Ataku i Atrybuty Umiejętności, które prowadziły Starcie z Umiejętnością 'Splątany Żywot - Nadejście' Motyla Splątanych Żywotów::Kokonu",
+      "pl": "- +0.25 do Odporności na Typy Ataku i Atrybuty Umiejętności, które prowadziły Starcie z Umiejętnością 'Splątane żywoty - Nadejście' Motyla Splątanych Żywotów::Kokonu",
       "kr_sha256": "0c513d58cf6a10f911f842134a258c398180f4d4ec38ac557ce6efec803741b1",
       "en_sha256": "b4fa917605407e401aedef5a282eeac2454314d021d4b7ffc15f9b32eb964825",
       "origin": "ai"
@@ -223,7 +223,7 @@
       "origin": "ai"
     },
     "dataList[id=StackFutureActivate].desc": {
-      "pl": "- Pasyw 'Przyszłość [未來]' aktywny\n- Efekty zależne od wartości\n· 0~10: Umiejętności nadają Moc Krwawienia i Licznik Krwawienia +1\n· 11~20: Moc Starcia +1, Umiejętności nadają Moc Krwawienia +2 i Licznik Krwawienia +1\n· 21~30: Moc Końcowa +2, Umiejętności nadają Moc Krwawienia +3 i Licznik Krwawienia +2\n- Maks. 30",
+      "pl": "- Pasyw 'Przyszłość' aktywny\n- Efekty zależne od wartości\n· 0~10: Umiejętności nadają Moc Krwawienia i Licznik Krwawienia +1\n· 11~20: Moc Starcia +1, Umiejętności nadają Moc Krwawienia +2 i Licznik Krwawienia +1\n· 21~30: Moc Końcowa +2, Umiejętności nadają Moc Krwawienia +3 i Licznik Krwawienia +2\n- Maks. 30",
       "kr_sha256": "b23dff89a8e8325ed94ca36b1665eb2abcb09f15a898d944ae6e11270c3e73e3",
       "en_sha256": "661437be2c562823b29ef693b1c77f60fb336e92f61791982c29c7398701cb37",
       "origin": "ai"
@@ -235,7 +235,7 @@
       "origin": "ai"
     },
     "dataList[id=StackFuture].desc": {
-      "pl": "- Pasyw 'Przyszłość [未來]' nieaktywny\n- Maks. 30",
+      "pl": "- Pasyw 'Przyszłość' nieaktywny\n- Maks. 30",
       "kr_sha256": "c483f81cf39d2a145006d84453a55b41e676a1a22a66bdb6a3bbc9ec8377308f",
       "en_sha256": "969ae30e8c8f1a33047eaf7642ee9d4559ab4e06065b83a791208a0d8b7da137",
       "origin": "ai"
@@ -247,7 +247,7 @@
       "origin": "ai"
     },
     "dataList[id=StackPastActivate].desc": {
-      "pl": "- Pasyw 'Przeszłość [過去]' aktywny\n- Efekty zależne od wartości\n· 0~10: Umiejętności nadają Moc Podpalenia i Licznik Podpalenia +1\n· 11~20: Moc Starcia +1, Umiejętności nadają Moc Podpalenia +2 i Licznik Podpalenia +1\n· 21~30: Moc Końcowa +2, Umiejętności nadają Moc Podpalenia +3 i Licznik Podpalenia +2\n- Maks. 30",
+      "pl": "- Pasyw 'Przeszłość' aktywny\n- Efekty zależne od wartości\n· 0~10: Umiejętności nadają Moc Podpalenia i Licznik Podpalenia +1\n· 11~20: Moc Starcia +1, Umiejętności nadają Moc Podpalenia +2 i Licznik Podpalenia +1\n· 21~30: Moc Końcowa +2, Umiejętności nadają Moc Podpalenia +3 i Licznik Podpalenia +2\n- Maks. 30",
       "kr_sha256": "c5be2e1f2d8fc325623a72cdde326d4b01ebc2a0a6036d75fba98870a85ea806",
       "en_sha256": "7d5b975b4e594c4db9ff28edfdfe272a1513e8233ebd4b1d8e68a32dfe2aab8d",
       "origin": "ai"
@@ -259,7 +259,7 @@
       "origin": "ai"
     },
     "dataList[id=StackPast].desc": {
-      "pl": "- Pasyw 'Przeszłość [過去]' nieaktywny\n- Maks. 30",
+      "pl": "- Pasyw 'Przeszłość' nieaktywny\n- Maks. 30",
       "kr_sha256": "1cfe493712cc13fec82b05ccc31afba34106b7b4746befa8b44f0ec66990f81c",
       "en_sha256": "27bf8023ef46c3f67c41bb86129e13db3cc8c2f984184ca79dfc47b956b11e8a",
       "origin": "ai"
@@ -271,7 +271,7 @@
       "origin": "ai"
     },
     "dataList[id=StackPresentActivate].desc": {
-      "pl": "- Pasyw 'Teraźniejszość [現在]' aktywny\n- Efekty zależne od wartości\n· 0~10: Umiejętności zyskują Moc Oddechu i Licznik Oddechu +1\n· 11~20: Moc Starcia +1, Umiejętności zyskują Moc Oddechu +2 i Licznik Oddechu +1\n· 21~30: Moc Końcowa +2, Umiejętności zyskują Moc Oddechu +3 i Licznik Oddechu +2\n- Maks. 30",
+      "pl": "- Pasyw 'Teraźniejszość' aktywny\n- Efekty zależne od wartości\n· 0~10: Umiejętności zyskują Moc Oddechu i Licznik Oddechu +1\n· 11~20: Moc Starcia +1, Umiejętności zyskują Moc Oddechu +2 i Licznik Oddechu +1\n· 21~30: Moc Końcowa +2, Umiejętności zyskują Moc Oddechu +3 i Licznik Oddechu +2\n- Maks. 30",
       "kr_sha256": "e75e0188d6030d7cd6539b1f1d02425691d372bd3804bc7d09faf37824f48a2b",
       "en_sha256": "2696bebc63b64a9c08ec2992c5d9161edfc11bc681cce71199f7e287dc038e97",
       "origin": "ai"
@@ -283,7 +283,7 @@
       "origin": "ai"
     },
     "dataList[id=StackPresent].desc": {
-      "pl": "- Pasyw 'Teraźniejszość [現在]' nieaktywny\n- Maks. 30",
+      "pl": "- Pasyw 'Teraźniejszość' nieaktywny\n- Maks. 30",
       "kr_sha256": "227e9a19b868f107439451cf34fc686bcaabfe915e77758374d1f05d9c9e57ac",
       "en_sha256": "e877e14d9e672adc49e4afc818cd4a69b13022ddfcb4894594e2f781e5fe3a13",
       "origin": "ai"

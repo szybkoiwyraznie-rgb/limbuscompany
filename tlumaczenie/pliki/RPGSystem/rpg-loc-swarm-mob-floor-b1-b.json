@@ -37,25 +37,25 @@
       "origin": "ai"
     },
     "dataList[key=swarm_resident].displayName": {
-      "pl": "Spragniony Le Kaki",
+      "pl": "Spragniony Kaki",
       "kr_sha256": "7c6f60f38f85007abac6dbc330c6849b4191e558e5aba06df335f79aeb8dfd57",
       "en_sha256": "68f062c22e1e6bfd574b9a071d5722d820cb47fe1ffd273256b95dc32a6911ee",
       "origin": "ai"
     },
     "dataList[key=swarm_resident_b].displayName": {
-      "pl": "Głodny Le Kaki",
+      "pl": "Głodny Kaki",
       "kr_sha256": "9198c387fbc2b258b047c2a94d87d9ab0ff9141d495e57d70dcd580e92065e33",
       "en_sha256": "15bd0f7d5677a709f255905ecf8eec7abd53dee8cc5c490d8d3a8a92e5cac7b1",
       "origin": "ai"
     },
     "dataList[key=swarm_resident_b_fisher].displayName": {
-      "pl": "Głodny Le Kaki",
+      "pl": "Głodny Kaki",
       "kr_sha256": "9198c387fbc2b258b047c2a94d87d9ab0ff9141d495e57d70dcd580e92065e33",
       "en_sha256": "15bd0f7d5677a709f255905ecf8eec7abd53dee8cc5c490d8d3a8a92e5cac7b1",
       "origin": "ai"
     },
     "dataList[key=swarm_resident_fisher].displayName": {
-      "pl": "Spragniony Le Kaki",
+      "pl": "Spragniony Kaki",
       "kr_sha256": "7c6f60f38f85007abac6dbc330c6849b4191e558e5aba06df335f79aeb8dfd57",
       "en_sha256": "68f062c22e1e6bfd574b9a071d5722d820cb47fe1ffd273256b95dc32a6911ee",
       "origin": "ai"

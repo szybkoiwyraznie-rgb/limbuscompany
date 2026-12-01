@@ -217,7 +217,7 @@
       "origin": "ai"
     },
     "dataList[id=1106].name": {
-      "pl": "Morderstwo w Ekspresie WARP",
+      "pl": "Morderstwo w Warp Expressie",
       "kr_sha256": "318990182fc982c44a6bba37ac09862e88c03d83d0e7cbf3fcc7c238e20814ca",
       "en_sha256": "3b0ffebe3a4479ed6d080e22cfdd588937949981eebddfef7079bf342adf51a4",
       "origin": "ai"
@@ -325,7 +325,7 @@
       "origin": "ai"
     },
     "dataList[id=1123].name": {
-      "pl": "Morderstwo w Ekspresie WARP BokGak",
+      "pl": "Morderstwo w Warp Expressie BokGak",
       "kr_sha256": "b4825fdb64b6090c928dbc6094810e65ddf19046ad7ec9fe1385621e80bfb922",
       "en_sha256": "155c1a9cc744f942f2297d09ed06a53c1c4ce756babde00ade1fcc698a011471",
       "origin": "ai"
@@ -361,7 +361,7 @@
       "origin": "ai"
     },
     "dataList[id=1129].name": {
-      "pl": "Klin Przebijający za Świtem",
+      "pl": "Klin nadciągający za świtem",
       "kr_sha256": "aac0924cebf509239ec526fa71cf1113fdf5bdc47957579a816a83cd16a6b666",
       "en_sha256": "005ceaec6754c77c13bac49cd3c5576eebf24618d798d955aa823336f42d280f",
       "origin": "ai"
@@ -571,7 +571,7 @@
       "origin": "ai"
     },
     "dataList[id=1408].name": {
-      "pl": "Niepowstrzymany Rozmach",
+      "pl": "Niepowstrzymany impet",
       "kr_sha256": "01e595fc515707193b6be5d0a46f574cb7d224cdbfd7e235fff511ae96eba8f3",
       "en_sha256": "38b40a99e68b4b229216e607fb64cac9a15e408afd21b1fafb6217a65bf5db1d",
       "origin": "ai"
@@ -673,7 +673,7 @@
       "origin": "ai"
     },
     "dataList[id=1511].name": {
-      "pl": "Kod Fioletowy",
+      "pl": "Code Purple",
       "kr_sha256": "d7f5163b846c2d8541c222fd2d863926558823b920343e1af2bb506b83bc2d40",
       "en_sha256": "39bbeeec1be1d37ccc3979af777715be1e9115f3e7fc8ae607e24a2f03014f3b",
       "origin": "ai"

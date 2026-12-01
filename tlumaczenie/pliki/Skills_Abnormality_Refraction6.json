@@ -575,7 +575,7 @@
       "origin": "ai"
     },
     "dataList[id=955605].levelList[level=1].desc": {
-      "pl": "<color=#ff6000><mark=#ff000040><b><u>jeżeli to atak bez kontr lub ta Umiejętność przegrywa Starcie, zadaje +300% obrażeń</u></b></mark></color>\n[StartDuel] <color=#ff6000><mark=#ff000040><b><u>jeżeli cel ma [ResultReduction], Moc Starcia +20</u></b></mark></color>\n[WinDuel] ta Umiejętność nie aktywuje Umiejętności obronnej celu\n[WinDuel] kończy tę Umiejętność i używa na celu „Wygrałeś...\"",
+      "pl": "<color=#ff6000><mark=#ff000040><b><u>jeżeli to atak bez kontr lub ta Umiejętność przegrywa Starcie, zadaje +300% obrażeń</u></b></mark></color>\n[StartDuel] <color=#ff6000><mark=#ff000040><b><u>jeżeli cel ma [ResultReduction], Moc Starcia +20</u></b></mark></color>\n[WinDuel] ta Umiejętność nie aktywuje Umiejętności obronnej celu\n[WinDuel] kończy tę Umiejętność i używa na celu „Wygrałeś…\"",
       "kr_sha256": "2fbf6260e71b270c173bab9b5c35b12e1c7b3260928988e01a8c788f87fbbd8e",
       "en_sha256": "64b9663cd2f3bd159e3af2cb8ac27b001cdee59edd8a4eea1e817b3f98554b47",
       "origin": "ai"

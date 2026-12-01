@@ -19,7 +19,7 @@
       "origin": "ai"
     },
     "dataList[id=600202].desc": {
-      "pl": "na początku 3. tury jednostka wyposaża „Postawę Dobycia” w slotach Umiejętności i używa jej wielokrotnie w tej turze\n- na początku tamtej tury, zyskuje (25 + (procent brakującego HP jednostki) / 2)[SharpSensibility] (zaokrąglone w dół)\n- w tamtej turze, <color=#ff6000><mark=#ff000040><b><u>gdy zostanie trafiona 1 raz Umiejętnością E.G.O Grzesznika o bazowej Wadze Ataku 1, „Postawa Dobycia” zostaje anulowana</u></b></mark></color> i stosowane są następujące efekty (każda Umiejętność liczy się jako jedno trafienie):\n  · [SharpSensibility] zmienia się na 0\n  · zyskuje +1 wszystkich zasobów E.G.O\n  · zyskuje 5 [Vulnerable] na następną turę; Moc Starcia „Kumogiri” i „Cięcia Przestrzeni” -5\n- powtarza powyższe co 2 tury. <color=#ff6000><mark=#ff000040><b><u>za każdym razem, gdy jednostka wchodzi w ten wzór, liczba trafień wymaganych do anulowania „Postawy Dobycia” rośnie o 1 (maks. +3)</u></b></mark></color>\n\nna początku tury: jeżeli jednostka miała wyposażoną „Postawę Dobycia” na koniec poprzedniej tury, używa „Kumogiri”\n\ngdy HP jednostki po raz pierwszy w tej walce spadnie do 50% lub mniej, tura natychmiast się kończy; następnie, jeżeli jest mniej niż 5 sojuszników z Klanu Kurokumo poza tą jednostką i Jun, przywołuje do 5 sojuszników: Wprawna Członkini Klanu Kurokumo i Zmęczona Członkini Klanu Kurokumo.\n(wymienione jednostki pojawiają się z 30 Poczytalności)\n\npo zmianie wzoru zyskuje następujące efekty:\n- zadaje +(procent brakującego HP jednostki)% obrażeń (maks. 100%)\n- zamienia „Kumogiri” w „Cięcie Przestrzeni”",
+      "pl": "na początku 3. tury jednostka wyposaża „Postawę Dobycia” w slotach Umiejętności i używa jej wielokrotnie w tej turze\n- na początku tamtej tury, zyskuje (25 + (procent brakującego HP jednostki) / 2)[SharpSensibility] (zaokrąglone w dół)\n- w tamtej turze, <color=#ff6000><mark=#ff000040><b><u>gdy zostanie trafiona 1 raz Umiejętnością E.G.O Grzesznika o bazowej Wadze Ataku 1, „Postawa Dobycia” zostaje anulowana</u></b></mark></color> i stosowane są następujące efekty (każda Umiejętność liczy się jako jedno trafienie):\n  · [SharpSensibility] zmienia się na 0\n  · zyskuje +1 wszystkich zasobów E.G.O\n  · zyskuje 5 [Vulnerable] na następną turę; Moc Starcia „Kumogiri” i „Cięcia Przestrzeni” -5\n- powtarza powyższe co 2 tury. <color=#ff6000><mark=#ff000040><b><u>za każdym razem, gdy jednostka wchodzi w ten wzór, liczba trafień wymaganych do anulowania „Postawy Dobycia” rośnie o 1 (maks. +3)</u></b></mark></color>\n\nna początku tury: jeżeli jednostka miała wyposażoną „Postawę Dobycia” na koniec poprzedniej tury, używa „Kumogiri”\n\ngdy HP jednostki po raz pierwszy w tej walce spadnie do 50% lub mniej, tura natychmiast się kończy; następnie, jeżeli jest mniej niż 5 sojuszników z Klanu Kurokumo poza tą jednostką i Jun, przywołuje do 5 sojuszników: Wprawna członkini Klanu Kurokumo i Znużona członkini Klanu Kurokumo.\n(wymienione jednostki pojawiają się z 30 Poczytalności)\n\npo zmianie wzoru zyskuje następujące efekty:\n- zadaje +(procent brakującego HP jednostki)% obrażeń (maks. 100%)\n- zamienia „Kumogiri” w „Cięcie Przestrzeni”",
       "kr_sha256": "6a8cbdc762d6056609abc5b1f5ee19a19a0b3930766079ca8a3821f144035e94",
       "en_sha256": "2b2d4b77bbc8a9fa6244993c3fb67e3323b0a03d00f23eb1791c371476fb9bba",
       "origin": "ai"
@@ -79,7 +79,7 @@
       "origin": "ai"
     },
     "dataList[id=600508].desc": {
-      "pl": "w tej walce stosuje następujące efekty na Ricardo:\n- Maks. HP +25%, usunięcie jednego Progu Przełamania (25%)\n- <color=#ff6000><mark=#ff000040><b><u>otrzymuje +50% obrażeń od Umiejętności Uderzenia (w przypadku Umiejętności E.G.O, zamiast tego +100% obrażeń)</u></b></mark></color>\n- Poczytalność nie spada poniżej 0\n- Minimalna i Maksymalna Szybkość +1 za każdym razem, gdy ginie sojusznik tej jednostki ze „The Middle” (każda maks. 3)\n- po użyciu Umiejętności „Assemble”, przywołuje 2 dodatkowych sojuszników",
+      "pl": "w tej walce stosuje następujące efekty na Ricardo:\n- Maks. HP +25%, usunięcie jednego Progu Przełamania (25%)\n- <color=#ff6000><mark=#ff000040><b><u>otrzymuje +50% obrażeń od Umiejętności Uderzenia (w przypadku Umiejętności E.G.O, zamiast tego +100% obrażeń)</u></b></mark></color>\n- Poczytalność nie spada poniżej 0\n- Minimalna i Maksymalna Szybkość +1 za każdym razem, gdy ginie sojusznik tej jednostki ze „Środkowy Palec” (każda maks. 3)\n- po użyciu Umiejętności „Assemble”, przywołuje 2 dodatkowych sojuszników",
       "kr_sha256": "27c1683cad717fdb5d3fb8355c234b3b8d9cb8531818fb635b1e8810a4c06f4d",
       "en_sha256": "fd8efe911a7d6a63af21db32401822500bc7ab29299269d094d59c6b98151e9a",
       "origin": "ai"
@@ -151,13 +151,13 @@
       "origin": "ai"
     },
     "dataList[id=601104].desc": {
-      "pl": "gdy Słup Telegraficzny zostaje Przełamany lub zniszczony, [DogThunder] spada do 0;\nwszystkie Umiejętności ataku Psa Stróżującego Zaułków zostają w tej turze anulowane",
+      "pl": "gdy Słup Telegraficzny zostaje Przełamany lub zniszczony, [DogThunder] spada do 0;\nwszystkie Umiejętności ataku Zaułkowego Psa Stróżującego zostają w tej turze anulowane",
       "kr_sha256": "4414433ccf3e78a9a557b4f5dfc02f4ddd48c64dbf43a9eb7d8ce91470df6285",
       "en_sha256": "c0357a96b2866dd883953bc947a9b0065f82f12d2eeabcd208a3243ea80e6201",
       "origin": "ai"
     },
     "dataList[id=601104].name": {
-      "pl": "Rozpadające się Odłamki",
+      "pl": "Kruszące się odłamki",
       "kr_sha256": "838348bf714ba35f654c45ec550648c4ad4968875c694443c287dd044b42050c",
       "en_sha256": "ce8ab6783caa0cf8b621bfc6b4b3bcf8a26a52c81ea20d0103d064c96ca54622",
       "origin": "ai"

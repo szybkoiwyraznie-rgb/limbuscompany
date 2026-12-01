@@ -23,7 +23,7 @@
       "en_sha256": "19df7709f86eda17ce94eafac5cf3b505ce70890b14b2dcb0d8447780e2f6e24"
     },
     "dataList[id=853903].desc": {
-      "pl": "przy 15% HP, co turę zyskuje 10 Spętania i 1 Spadek Mocy Ataku\nnowo przywołane Stare Parasole mają o 30% więcej HP. co turę używa 'Płacz Szukający Czegoś'.",
+      "pl": "przy 15% HP, co turę zyskuje 10 Spętania i 1 Spadek Mocy Ataku\nnowo przywołane Stare Parasole mają o 30% więcej HP. co turę używa 'Płacz, który czegoś szuka'.",
       "kr_sha256": "bd1f053e77fc4b9292cef031ef34561e2879dcbe59ee9e3005df620b01c2bd20",
       "en_sha256": "3e6c3c499547c2514bd6a7f3abcc108b91a6f96677b727b8b68b16858498e645",
       "origin": "ai"
@@ -144,7 +144,7 @@
       "en_sha256": "e377f59b8e8953cadbb3a4c5b25c091835fad161c67ff4b6004358c1ff1325f2"
     },
     "dataList[id=854202].desc": {
-      "pl": "gdy Wino Wróżek jest na polu, wszystkie Części zyskują 5 <sprite name=\"Binding\"><color=#e30000><u><link=\"Binding\">Spętania</link></u></color>",
+      "pl": "gdy Wróżkowe Wino jest na polu, wszystkie Części zyskują 5 <sprite name=\"Binding\"><color=#e30000><u><link=\"Binding\">Spętania</link></u></color>",
       "kr_sha256": "6869b1a2ac632f2f282b0919119c10f714812fe8ba6f544e522d686e74562196",
       "en_sha256": "c4f2f276fccb76b65bcaed9ba8ed1f1d40c1ca6d8962a707cba594fcb4da3cd6",
       "origin": "ai"
@@ -265,7 +265,7 @@
       "en_sha256": "de1aa17c7ff1365cee2aa62e1514277f271eafeef445cd7a3ea195ee4f78eed4"
     },
     "dataList[id=854601].desc": {
-      "pl": "stosuje następujące efekty na Długonogą Wróżkę i Wróżkowego Dżentelmena:\n- na początku tury: zyskuje 3 HP Healing Boost i 1 Wzrost Mocy Ataku\n- jeżeli Clover przetrwa 4+ tury, dodatkowo zyskuje 1 Wzrost Mocy Ataku i 2 Wzrost Obrażeń",
+      "pl": "stosuje następujące efekty na Wróżkę-Długonóżkę i Wróżkowego Dżentelmena:\n- na początku tury: zyskuje 3 HP Healing Boost i 1 Wzrost Mocy Ataku\n- jeżeli Clover przetrwa 4+ tury, dodatkowo zyskuje 1 Wzrost Mocy Ataku i 2 Wzrost Obrażeń",
       "kr_sha256": "cdc6af03c038f6dbf3a4dcecbd1a8cb368e5694d6b4f685d2c3cd82e55a41483",
       "en_sha256": "bab71e04267c46bc0940f29d64da93a1a46c99a051aa7b063b818516986ab2b0",
       "origin": "ai"
@@ -287,7 +287,7 @@
       "en_sha256": "e377f59b8e8953cadbb3a4c5b25c091835fad161c67ff4b6004358c1ff1325f2"
     },
     "dataList[id=854702].desc": {
-      "pl": "gdy Wino Wróżek jest na polu, wszystkie Części zyskują 5 <sprite name=\"Binding\"><color=#e30000><u><link=\"Binding\">Spętania</link></u></color>",
+      "pl": "gdy Wróżkowe Wino jest na polu, wszystkie Części zyskują 5 <sprite name=\"Binding\"><color=#e30000><u><link=\"Binding\">Spętania</link></u></color>",
       "kr_sha256": "d6a6b5303a9f3dea111dbdf3279beb9d07e5d8fdb72ec31d96b5f5af227dfe46",
       "en_sha256": "c4f2f276fccb76b65bcaed9ba8ed1f1d40c1ca6d8962a707cba594fcb4da3cd6",
       "origin": "ai"
@@ -474,7 +474,7 @@
       "en_sha256": "242f54ec1a96418ad1600ff385153cf43cbd14d0ab31b4f3f849aeac6c33f70c"
     },
     "dataList[id=855102].desc": {
-      "pl": "po uaktywnieniu Złotego Czasu, zyskuje 2 Wrażliwości na początku tury.",
+      "pl": "po uaktywnieniu Złotej godziny, zyskuje 2 Wrażliwości na początku tury.",
       "kr_sha256": "e693fbe5f057563593784394c216306c828e28157095ead7eeb54d2d9387a572",
       "en_sha256": "790333e14c2b19f962a7d1c662d08f628373a70817966fa19c00856ad7c80231",
       "origin": "ai"
@@ -540,7 +540,7 @@
       "en_sha256": "9aca948cbd6a7360624a0a031dc82af509d9c479d855e7b9ddd883dc6c0d8c3b"
     },
     "dataList[id=855503].desc": {
-      "pl": "gdy Miotacz Pary zostaje zniszczony, całkowicie zużywa Oddech wszystkich Części.\npo zniszczeniu Miotacza Pary, za każdym razem, gdy jednostka zyskuje <sprite name=\"Breath\"><color=#f8c200><u><link=\"Breath\">Oddech</link></u></color>, zyskuje <sprite name=\"Vulnerable\"><color=#e30000><u><link=\"Vulnerable\">Wrażliwość</link></u></color> w liczbie równej zyskanemu <sprite name=\"Breath\"><color=#f8c200><u><link=\"Breath\">Oddechowi</link></u></color>.\npo zniszczeniu Miotacza Pary, traci 1 Oddech przy każdym użyciu Umiejętności ataku.",
+      "pl": "gdy Parowy Miotacz zostaje zniszczony, całkowicie zużywa Oddech wszystkich Części.\npo zniszczeniu Parowego Miotacza, za każdym razem, gdy jednostka zyskuje <sprite name=\"Breath\"><color=#f8c200><u><link=\"Breath\">Oddech</link></u></color>, zyskuje <sprite name=\"Vulnerable\"><color=#e30000><u><link=\"Vulnerable\">Wrażliwość</link></u></color> w liczbie równej zyskanemu <sprite name=\"Breath\"><color=#f8c200><u><link=\"Breath\">Oddechowi</link></u></color>.\npo zniszczeniu Parowego Miotacza, traci 1 Oddech przy każdym użyciu Umiejętności ataku.",
       "kr_sha256": "171f0917a987324bb170490476667ad79cc83b2a1dbf05da94f257609e7f2246",
       "en_sha256": "2ae7c5d4dcf243a966f9bcda801c60d407b0e26f62e02758400758dd17ba312d",
       "origin": "ai"
@@ -573,7 +573,7 @@
       "en_sha256": "04e58a16f82023b390ed1169e528b207db99de4557a42e44a05a8b83d23af847"
     },
     "dataList[id=855506].desc": {
-      "pl": "gdy Miotacz Pary zostanie trafiony, traci 1 <sprite name=\"Breath\"><color=#f8c200><u><link=\"Breath\">Oddechu</link></u></color> i 1 Licznika Oddechu",
+      "pl": "gdy Parowy Miotacz zostanie trafiony, traci 1 <sprite name=\"Breath\"><color=#f8c200><u><link=\"Breath\">Oddechu</link></u></color> i 1 Licznika Oddechu",
       "kr_sha256": "507813691c4862852ebcbc29ec75b871416e20ffa84e220feed8346eca69cd07",
       "en_sha256": "81518e1628e400d224ea522fc1c3493502fc52eff7abccdb25485628a326c0f7",
       "origin": "ai"
@@ -705,7 +705,7 @@
       "en_sha256": "9414c60c3ef8b57ec76ae01ba8cb9cd1e559c094e22ca24c2b9ae49f971aaf96"
     },
     "dataList[id=856201].desc": {
-      "pl": "Minimalna i Maksymalna Szybkość +1 po przejściu przez Nieustannie Wstrząsany Wymiar[TabExplain]",
+      "pl": "Minimalna i Maksymalna Szybkość +1 po przejściu przez Nieustannie Drżący Wymiar[TabExplain]",
       "kr_sha256": "32b3af6226fb3f4c160351ae49e9d995694aaf09d8d84f332ff305a0bf796cef",
       "en_sha256": "8fa50429a323b06be55f390007b498a5fb69b6f3f4563d1c0288321a53099061",
       "origin": "ai"
@@ -716,7 +716,7 @@
       "en_sha256": "063249787f1fdd799b3f7a54e6e21d6ad77bb0721dbf46bdcab5a5d4830acd92"
     },
     "dataList[id=856301].desc": {
-      "pl": "zyskuje +1 Moc Monet po przejściu przez Wymiar Emitujący Prąd[TabExplain]",
+      "pl": "zyskuje +1 Moc Monet po przejściu przez Wymiar Tryskający Prądem[TabExplain]",
       "kr_sha256": "e551866cce1350f7176dd6bc7a73aae752f4da7699b03dd00f22543efb5c234f",
       "en_sha256": "b89325d6a37429f5d58919154c58ca148572eae3ad7d3fa6207eb1d4daf696ef",
       "origin": "ai"

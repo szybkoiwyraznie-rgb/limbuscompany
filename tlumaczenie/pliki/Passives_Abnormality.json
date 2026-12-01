@@ -518,7 +518,7 @@
       "en_sha256": "24e873fb91cd8b65080f1cf8a87cd74c3ef06ee68fe8107813d60d94d1e4213b"
     },
     "dataList[id=803103].desc": {
-      "pl": "jeżeli Korpus zostaje zniszczony w stanie Worka Krwi, wszyscy wrogowie otrzymują 20 stałych obrażeń.",
+      "pl": "jeżeli Korpus zostaje zniszczony w stanie Bukłaka Krwi, wszyscy wrogowie otrzymują 20 stałych obrażeń.",
       "kr_sha256": "726957f0d463643f1ed97097bb45decec3f3b5254ff2bc1ad0adf3fe5023107d",
       "en_sha256": "79fb59bc265245ed935c8ed565ee34377fb65d19742d49db326728f22fbb295c",
       "origin": "ai"
@@ -551,7 +551,7 @@
       "en_sha256": "41e68f2cdb3806bb899cb2f3c3d80a2171f37c85b60e8e486742234e4e5f5738"
     },
     "dataList[id=803203].desc": {
-      "pl": "gdy Słup Telekomunikacyjny zostaje przełamany lub zniszczony, Błyskawice spadają do 0. w tej turze wszystkie umiejętności ataku Psa Stróżującego Zaułków zostają anulowane.",
+      "pl": "gdy Słup Telekomunikacyjny zostaje przełamany lub zniszczony, Błyskawice spadają do 0. w tej turze wszystkie umiejętności ataku Zaułkowego Psa Stróżującego zostają anulowane.",
       "kr_sha256": "cff8d0301710bb74d54437d519c13f80861c40b93533a7553de38b2d151a7d80",
       "en_sha256": "0a19ed6c311117e5f5729286b456c2cca7f7227c6a9032b9ba420628d68a9314",
       "origin": "ai"
@@ -738,7 +738,7 @@
       "en_sha256": "225fdc7c2c7e46673571437bb966daa7340033c491f340441920ea35909c77ea"
     },
     "dataList[id=804401].desc": {
-      "pl": "na początku 5. tury przywołuje 4 jednostki „Kwiat, Który Wkrótce Zakwitnie” ze 3 Growing",
+      "pl": "na początku 5. tury przywołuje 4 jednostki „Kwiat Bliski Rozkwitu” ze 3 Growing",
       "kr_sha256": "3aedeff2719572c66145e25b862ec69342da173d6b91f7fda2265cebd0067a92",
       "en_sha256": "d2c0e954ee267d6955887936f3bcc61d4031462411058a781710ab8824cd7ab3",
       "origin": "ai"
@@ -771,7 +771,7 @@
       "en_sha256": "5108aa705ffcb4e01b21a98629b9999b93993db7799801e43932c411ed63e797"
     },
     "dataList[id=804404].desc": {
-      "pl": "jeżeli 'Wspaniała Wiosenna Bryza' przegra w Starciu, traci 10 Poczytalności",
+      "pl": "jeżeli 'Wspaniały wiosenny wiatr' przegra w Starciu, traci 10 Poczytalności",
       "kr_sha256": "176916191b5f867ef2c916b151cb8f7df8772cc8b709f2b4445d8abc61ddb9f8",
       "en_sha256": "43684efac602c773ac8a95a2d77d9ee4e423dc182b49af2c940d1fef4e54d4b6",
       "origin": "ai"
@@ -815,7 +815,7 @@
       "en_sha256": "506454f12edff6c2714bda5755c0e1fa356a8fe8f9ec9f1e9f900d9d8c187ee5"
     },
     "dataList[id=804504].desc": {
-      "pl": "po użyciu 'Zwinięcie w Kłębek', jeżeli Tarcza została zużyta, zużywa Samoładowanie.\nwszystkie Części przechodzą w stan Przełamania w następnej turze.",
+      "pl": "po użyciu 'Zwinięcie się w kłębek', jeżeli Tarcza została zużyta, zużywa Samoładowanie.\nwszystkie Części przechodzą w stan Przełamania w następnej turze.",
       "kr_sha256": "84b4e19d03b6afe1c55540933a2a8d687f69124764106f6efb8e7098cef3a2f4",
       "en_sha256": "a2cbf3955c7184aac549d550c4054df5a91046e22468c45aa1f5d821dda15962",
       "origin": "ai"
@@ -848,7 +848,7 @@
       "en_sha256": "19df7709f86eda17ce94eafac5cf3b505ce70890b14b2dcb0d8447780e2f6e24"
     },
     "dataList[id=804603].desc": {
-      "pl": "przy 15% HP Szybkość jednostki zostaje ustalona na 1 i zyskuje 1 Spadek Mocy Ataku.\nnowo przywołane Stare Parasole mają o 30% więcej HP. co turę używa 'Płacz Szukający Czegoś'.",
+      "pl": "przy 15% HP Szybkość jednostki zostaje ustalona na 1 i zyskuje 1 Spadek Mocy Ataku.\nnowo przywołane Stare Parasole mają o 30% więcej HP. co turę używa 'Płacz, który czegoś szuka'.",
       "kr_sha256": "6c1f14cc0478db7a113c8e6eba0d18dc4e9361b7950b6a736f02a305ea7fac2f",
       "en_sha256": "23a4793ce262a84a39d4e33824d3212274ac1bec2310ea03775320b6a25cc899",
       "origin": "ai"
@@ -881,7 +881,7 @@
       "en_sha256": "3e8b05cbf461d81c02fe086931ea10b6296431432c3803f2c5ecca031371893d"
     },
     "dataList[id=804801].desc": {
-      "pl": "jeżeli 'To Ja To Zjem!' trafi wroga z 5+ Pijackim Nastrojem, przechodzi w stan Przełamania.",
+      "pl": "jeżeli 'To wypiję ja!' trafi wroga z 5+ Pijackim Nastrojem, przechodzi w stan Przełamania.",
       "kr_sha256": "85bd4808668f23eff68afad55d03487c076a88fa90a795fdd4a34d834cb4bc5e",
       "en_sha256": "f2d793d18bf153e62fc4ec8d7178581c53c712f7417d4d14089a9db8477e2254",
       "origin": "ai"
@@ -945,7 +945,7 @@
       "en_sha256": "6c7f1a4a580c63bade7f27b1ff6b2acd1cefb6c0c6e8694ee954969b1205955a"
     },
     "dataList[id=805001].desc": {
-      "pl": "gdy HP spadnie do 85% i 50% Maks. HP, przywołuje 2 Drzewa Pożądań i zmienia wzór zachowania.",
+      "pl": "gdy HP spadnie do 85% i 50% Maks. HP, przywołuje 2 Drzewa Pragnień i zmienia wzór zachowania.",
       "kr_sha256": "a646484473d141360df1bb4134b0e19cd9937aacaeb8a74493aacaf10978b9e2",
       "en_sha256": "5e2351edf9a56afbb1d9e93b30419e6761c1820e2cdc1f03ad0100f9e35eaaa7",
       "origin": "ai"
@@ -956,7 +956,7 @@
       "en_sha256": "cb75c9ee31ebee20d94a9eea9ce7449dd4800046d52f1f0b3a1f69a1afb313ad"
     },
     "dataList[id=805002].desc": {
-      "pl": "gdy HP spadnie do 85% Maks. HP, przywołuje 2 Drzewa Pożądań i zmienia wzór zachowania.",
+      "pl": "gdy HP spadnie do 85% Maks. HP, przywołuje 2 Drzewa Pragnień i zmienia wzór zachowania.",
       "kr_sha256": "ba665b48f9e37391427c123dfb696198c65af34edf64529efdd33d2ecc99d636",
       "en_sha256": "e6f6fb4eebb69d5afe9baa282729d1e1c51360a201267ded87820cb7f3ef4788",
       "origin": "ai"
@@ -967,7 +967,7 @@
       "en_sha256": "cb75c9ee31ebee20d94a9eea9ce7449dd4800046d52f1f0b3a1f69a1afb313ad"
     },
     "dataList[id=805003].desc": {
-      "pl": "gdy HP spadnie do 50% Maks. HP, przywołuje 2 Drzewa Pożądań i zmienia wzór zachowania.",
+      "pl": "gdy HP spadnie do 50% Maks. HP, przywołuje 2 Drzewa Pragnień i zmienia wzór zachowania.",
       "kr_sha256": "33f5aef82ec353b18ef11f322a3941729eab9bf6a7c2bdba4f530111f65373ce",
       "en_sha256": "e9e35dd2dd8cc135ad13216d3550a44c65e456867875f4450bc3738e7d1ac585",
       "origin": "ai"
@@ -978,7 +978,7 @@
       "en_sha256": "cb75c9ee31ebee20d94a9eea9ce7449dd4800046d52f1f0b3a1f69a1afb313ad"
     },
     "dataList[id=805004].desc": {
-      "pl": "jeżeli 'Czas Żniw' przegra w Starciu, traci 5 Poczytalności",
+      "pl": "jeżeli 'Czas żniw' przegra w Starciu, traci 5 Poczytalności",
       "kr_sha256": "15a5546e833589ff8fa80bc84c839ac9bc9f287af7511f6afdefa6e3d031a5df",
       "en_sha256": "469ab29c7b7bff1295609d5cf7d098a61561c287a743580029e9f73ba95e1c03",
       "origin": "ai"
@@ -1011,7 +1011,7 @@
       "en_sha256": "95a38ef8bd2f0247b812fe9b67f65f895505ccd75b03f974febffe7cb466c102"
     },
     "dataList[id=805007].desc": {
-      "pl": "po 3-krotnym użyciu Umiejętności 'Bądź Moim Pokarmem', w następnej turze przechodzi w stan Przełamania",
+      "pl": "po 3-krotnym użyciu Umiejętności 'Proszę, zostań moją pożywką', w następnej turze przechodzi w stan Przełamania",
       "kr_sha256": "49fb264f354dc46575810cda69f3834f984b256cf17d0d9fce45174972fc9638",
       "en_sha256": "5efcc42bc3b04ec44bf8e6a0cc15b3d287a0454176d107a7ed100400cf1bcf01",
       "origin": "ai"
@@ -1066,7 +1066,7 @@
       "en_sha256": "af8e3895c6fdebc46a58db4c19d144c55948dcddee212b1438297653d3eba0ee"
     },
     "dataList[id=805602].desc": {
-      "pl": "gdy ta jednostka ma Szczere Osiągnięcie, stosowane są następujące efekty:\n- może zostać pokonana wyłącznie atakami Dongranga.\n- jeżeli Grzesznik sprowadzi HP tej jednostki do 1, Grzesznik przywraca HP, a ta jednostka zyskuje Pustą Chwałę.\n- jeżeli Dongrang pokona tę jednostkę, Dongrang przywraca HP, a w następnej turze zostaje wzmocniony",
+      "pl": "gdy ta jednostka ma Upragnione osiągnięcie, stosowane są następujące efekty:\n- może zostać pokonana wyłącznie atakami Dongranga.\n- jeżeli Grzesznik sprowadzi HP tej jednostki do 1, Grzesznik przywraca HP, a ta jednostka zyskuje Pusty zaszczyt.\n- jeżeli Dongrang pokona tę jednostkę, Dongrang przywraca HP, a w następnej turze zostaje wzmocniony",
       "kr_sha256": "b585c2fa682e57c0939a1aa4aff4b2a2e7bb6af0e422c1f120c9c1d0fce8d107",
       "en_sha256": "27648d1b16a7661b3d300fc4843a394ca9e4743823cb2747b8f2e9f968da7d06",
       "origin": "ai"
@@ -1077,7 +1077,7 @@
       "en_sha256": "fe7533a4eff9939a04ca1868a637df67027ffdf1b63d346bc9c70842c0cf23e3"
     },
     "dataList[id=805603].desc": {
-      "pl": "gdy ta jednostka ma Pustą Chwałę, stosowane są następujące efekty:\n- może zostać pokonana wyłącznie atakami Dongranga.\n- jeżeli Dongrang pokona tę jednostkę, Dongrang traci HP, zyskuje 1 Emptiness i w następnej turze zostaje osłabiony",
+      "pl": "gdy ta jednostka ma Pusty zaszczyt, stosowane są następujące efekty:\n- może zostać pokonana wyłącznie atakami Dongranga.\n- jeżeli Dongrang pokona tę jednostkę, Dongrang traci HP, zyskuje 1 Emptiness i w następnej turze zostaje osłabiony",
       "kr_sha256": "4b3521a0a4bf200fc5647e4e25fb568aa369934423627ca36fcd4c4549c4fca3",
       "en_sha256": "5e807231ead2319d849bce9efb1fb85ca5006bf946f6e6f9c6ee92bf4167f54a",
       "origin": "ai"
@@ -1198,7 +1198,7 @@
       "en_sha256": "225e53dd288ec8f83a1dd269addafb40214c95a276979adb37ec2950b5ef915e"
     },
     "dataList[id=80620101].desc": {
-      "pl": "na początku tury nakłada 1 HP Healing Boost i 1 Wzrost Mocy Ataku na Długonogą Wróżkę.",
+      "pl": "na początku tury nakłada 1 HP Healing Boost i 1 Wzrost Mocy Ataku na Wróżkę-Długonóżkę.",
       "kr_sha256": "698f42a1424e86e1cb209c33bffe9136a8d66a2f6998384be0bd17f738532de3",
       "en_sha256": "d3dda3cb437f107a072563237342147e81d05ca90753f0cd0fbef0715ecad8af",
       "origin": "ai"
@@ -1209,7 +1209,7 @@
       "en_sha256": "eac64bf1ffd8334d0f7571ef0f57f7fce78100a5448a70207654f5119f84f549"
     },
     "dataList[id=806201].desc": {
-      "pl": "na początku tury nakłada 1 HP Healing Boost i 1 Wzrost Mocy Ataku na Długonogą Wróżkę.",
+      "pl": "na początku tury nakłada 1 HP Healing Boost i 1 Wzrost Mocy Ataku na Wróżkę-Długonóżkę.",
       "kr_sha256": "698f42a1424e86e1cb209c33bffe9136a8d66a2f6998384be0bd17f738532de3",
       "en_sha256": "d3dda3cb437f107a072563237342147e81d05ca90753f0cd0fbef0715ecad8af",
       "origin": "ai"

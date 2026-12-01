@@ -235,7 +235,7 @@
       "origin": "ai"
     },
     "dataList[key=I990311].displayName": {
-      "pl": "Czerwony Gwóźdź",
+      "pl": "Szkarłatny gwóźdź",
       "kr_sha256": "afe29c4617356ef7d6c6e6c43f1251cbc9d2f748aef2358650eb765af201c45f",
       "en_sha256": "a22173eefcce3c6d7f336c9d790eea8786157ccf859bd89512bed06689655ded",
       "origin": "ai"
@@ -721,7 +721,7 @@
       "origin": "ai"
     },
     "dataList[key=I990812].statText": {
-      "pl": "W Symbolicznym odblokowuje <color=#F8C200>Pocisk Czarnej Wody</color> Pwie\n- Wystrzeliwuje w najbliższego wroga w promieniu 5 pól (odnowienie 2.5 s)\n- Trafiony wróg otrzymuje łącznie 2 <color=#fe4b48>Obrażenia</color> w ciągu 3 sekund\n\nW walce w Zacienionym Moc Pulsacji Pwie +1\n- Po użyciu „Ożyw się”, jeśli Pwie jest w Niepowstrzymanym Szale i ma Licznik Pulsacji 10+, zużywa 10 Licznika Pulsacji i nakłada na cel 1 <color=#F8C200>Zwiększenie Mocy Podstawowej</color>\n- Użycie „Nie Bolej” przy Mocy Pulsacji 3+: Waga Ataku +2; przy trafieniu leczy SP równy Mocy Umiejętności\n- Odblokowuje „Chrzest Szkarłatnych Gwoździ” (atakuje 3 wrogów)",
+      "pl": "W Symbolicznym odblokowuje <color=#F8C200>Pocisk Czarnej Wody</color> Pwie\n- Wystrzeliwuje w najbliższego wroga w promieniu 5 pól (odnowienie 2.5 s)\n- Trafiony wróg otrzymuje łącznie 2 <color=#fe4b48>Obrażenia</color> w ciągu 3 sekund\n\nW walce w Zacienionym Moc Pulsacji Pwie +1\n- Po użyciu „Ożyw się”, jeśli Pwie jest w Niepowstrzymanym Szale i ma Licznik Pulsacji 10+, zużywa 10 Licznika Pulsacji i nakłada na cel 1 <color=#F8C200>Zwiększenie Mocy Podstawowej</color>\n- Użycie „Nie Bolej” przy Mocy Pulsacji 3+: Waga Ataku +2; przy trafieniu leczy SP równy Mocy Umiejętności\n- Odblokowuje „Chrzest szkarłatnych gwoździ” (atakuje 3 wrogów)",
       "kr_sha256": "7036c7c6e40993d208523b5a11b90d05ad4b92535d86a109334ac0883b42da07",
       "en_sha256": "9bf27d5cddfafb652d02137d591133de03c409781598937bbbd56d5f9245ab32",
       "origin": "ai"
@@ -739,7 +739,7 @@
       "origin": "ai"
     },
     "dataList[key=I990813].statText": {
-      "pl": "W Symbolicznym wzmacnia <color=#F8C200>Pocisk Czarnej Wody</color> Pwie\n- W miejscu trafienia tworzy <color=#F8C200>Kafel Czarnej Wody</color> w promieniu 1 pola (utrzymuje się 5 s)\n- Wrogowie na kafelku otrzymują co 2 sekundy 2 <color=#fe4b48>Obrażenia</color> i tracą 20% Szybkości Ruchu\n\nW walce w Zacienionym wzmacnia umiejętność Pwie „Chrzest Szkarłatnych Gwoździ”\n- Przy użyciu: +1 Moc Podstawowa za każde 4 <color=#F8C200>Krwawienia</color> na celu (maks. 2)",
+      "pl": "W Symbolicznym wzmacnia <color=#F8C200>Pocisk Czarnej Wody</color> Pwie\n- W miejscu trafienia tworzy <color=#F8C200>Kafel Czarnej Wody</color> w promieniu 1 pola (utrzymuje się 5 s)\n- Wrogowie na kafelku otrzymują co 2 sekundy 2 <color=#fe4b48>Obrażenia</color> i tracą 20% Szybkości Ruchu\n\nW walce w Zacienionym wzmacnia umiejętność Pwie „Chrzest szkarłatnych gwoździ”\n- Przy użyciu: +1 Moc Podstawowa za każde 4 <color=#F8C200>Krwawienia</color> na celu (maks. 2)",
       "kr_sha256": "18e027a4d6058f676aaee54949a7c137bb25fb83e86baa7bc4edd8b83757de67",
       "en_sha256": "bc773f768b1319a61f5d5644c73a44a3200626dded729b02a47123817b1ad168",
       "origin": "ai"
@@ -829,7 +829,7 @@
       "origin": "ai"
     },
     "dataList[key=I990916].statText": {
-      "pl": "W Symbolicznym odblokowuje <color=#F8C200>Pocisk Igły</color> Pwie\n- Wystrzeliwuje pocisk zadający 3 <color=#fe4b48>Obrażenia</color> najdalszemu wrogowi w promieniu 10 pól (odnowienie 3 s, 0.5 s Hitstun)\n- Przy trafieniu (100 / liczba wywołań tego efektu)% szans na wystrzelenie kolejnego pocisku w pobliskiego wroga\n\nW walce w Zacienionym Moc Pulsacji Pwie +1\n- Użycie „Odejdź”: +1 Waga Ataku za każde 2 Moc Pulsacji (maks. 2)",
+      "pl": "W Symbolicznym odblokowuje <color=#F8C200>Pocisk Igły</color> Pwie\n- Wystrzeliwuje pocisk zadający 3 <color=#fe4b48>Obrażenia</color> najdalszemu wrogowi w promieniu 10 pól (odnowienie 3 s, 0.5 s Hitstun)\n- Przy trafieniu (100 / liczba wywołań tego efektu)% szans na wystrzelenie kolejnego pocisku w pobliskiego wroga\n\nW walce w Zacienionym Moc Pulsacji Pwie +1\n- Użycie „Idź sobie”: +1 Waga Ataku za każde 2 Moc Pulsacji (maks. 2)",
       "kr_sha256": "fd860e9463d8070e8f61dd1e802a29bdbbf84fdb8b4aa8379c000129c6b0f6a5",
       "en_sha256": "63dea4e18655c308ab1e91d64bbb557b20a1904755f447ac649a01b3287e3a9c",
       "origin": "ai"
@@ -997,7 +997,7 @@
       "origin": "ai"
     },
     "dataList[key=I991012].statText": {
-      "pl": "W Symbolicznym Pwie zostawia na swojej drodze <color=#F8C200>Le Vomissement</color>\n- Wrogowie w promieniu 1 pola od Pwie i wrogowie na <color=#F8C200>Le Vomissement</color> otrzymują 4 <color=#fe4b48>Obrażenia</color> co 2 sekundy\n- Wrogom poszkodowanym przez ten efekt nakłada <color=#F8C200>Złote Objawienie</color>\n- Śmierć wroga z <color=#F8C200>Złotym Objawieniem</color> zadaje 4 <color=#fe4b48>Obrażenia</color> w promieniu 1 pola (0.1 s Hitstun)\n\nW walce w Zacienionym Moc Pulsacji Pwie +1\n- Poziom Obrony +10\n- Koniec tury: jeśli Pwie jest Przełamane, zdejmuje Przełamanie i <color=#00ff9c>leczy</color> 50% maksymalnego <color=#00ff9c>HP</color> (raz na potyczkę)\n- Trafienie „Szkarłatnym Gwoździem (2. moneta)”, „Odejdź” lub „Chrzestem Szkarłatnych Gwoździ” nakłada 1 <color=#F8C200>Złote Objawienie</color>\n- Użycie „Chrzest Szkarłatnych Gwoździ” przy Mocy Pulsacji 5+: Waga Ataku +2 i Moc Monety +(Moc Pulsacji - 3)\n- Trafienie „Nie Bolej”: dodatkowo <color=#00ff9c>leczy</color> (Moc Pulsacji x 2)% <color=#00ff9c>HP</color> i (Moc Pulsacji x 3) SP\n- Trafienie „Złap Mą Rękę”: następnej tury nakłada celowi Tarczę równą 50% jego maksymalnego <color=#00ff9c>HP</color>",
+      "pl": "W Symbolicznym Pwie zostawia na swojej drodze <color=#F8C200>Le Vomissement</color>\n- Wrogowie w promieniu 1 pola od Pwie i wrogowie na <color=#F8C200>Le Vomissement</color> otrzymują 4 <color=#fe4b48>Obrażenia</color> co 2 sekundy\n- Wrogom poszkodowanym przez ten efekt nakłada <color=#F8C200>Złote Objawienie</color>\n- Śmierć wroga z <color=#F8C200>Złotym Objawieniem</color> zadaje 4 <color=#fe4b48>Obrażenia</color> w promieniu 1 pola (0.1 s Hitstun)\n\nW walce w Zacienionym Moc Pulsacji Pwie +1\n- Poziom Obrony +10\n- Koniec tury: jeśli Pwie jest Przełamane, zdejmuje Przełamanie i <color=#00ff9c>leczy</color> 50% maksymalnego <color=#00ff9c>HP</color> (raz na potyczkę)\n- Trafienie „Szkarłatnym Gwoździem (2. moneta)”, „Idź sobie” lub „Chrzestem Szkarłatnych Gwoździ” nakłada 1 <color=#F8C200>Złote Objawienie</color>\n- Użycie „Chrzest szkarłatnych gwoździ” przy Mocy Pulsacji 5+: Waga Ataku +2 i Moc Monety +(Moc Pulsacji - 3)\n- Trafienie „Nie Bolej”: dodatkowo <color=#00ff9c>leczy</color> (Moc Pulsacji x 2)% <color=#00ff9c>HP</color> i (Moc Pulsacji x 3) SP\n- Trafienie „Złap Mą Rękę”: następnej tury nakłada celowi Tarczę równą 50% jego maksymalnego <color=#00ff9c>HP</color>",
       "kr_sha256": "548481c72bcae76657ca210649b969ebcbaf645b93ed0e0a776fcc25e212afd5",
       "en_sha256": "9d9519f7cb28d036958df763e2b8f5446268370a073fd23d914e4e9739bee97b",
       "origin": "ai"
@@ -1057,7 +1057,7 @@
       "origin": "ai"
     },
     "dataList[key=I991017].description": {
-      "pl": "Sadza pozostawiona przez istotę, która nie należy do Grand Magasin.\nSystem Sisyphe z epoki na epokę zmieniał swoje oblicze. Grand Magasin Sisyphe to po prostu forma, którą jeden z jego Gigantów — Architekt, a zarazem Krawiec — uznał za najwygodniejszą i najodpowiedniejszą do urzeczywistnienia w Symbolicznym.\nW zależności od tego, kto piastuje tę funkcję, System Sisyphe zmienia się w Grand Magasin, Akwarium, stację benzynową, jaskinię, pasmo górskie albo w coś zupełnie innego.\nCzy to Grand Magasin, czy jaskinia — forma nie ma znaczenia. System Sisyphe zawsze wybuduje w sobie strukturę, która z jakiś powodów tworzy spadek (przepaść wysokości). Gigant potrzebuje tylko spojrzenia, zdolnego wyobrazić sobie taką strukturę.",
+      "pl": "Sadza pozostawiona przez istotę, która nie należy do Grand Magasin.\nSystem Sisyphe z epoki na epokę zmieniał swoje oblicze. Dom Towarowy Sisyphe to po prostu forma, którą jeden z jego Gigantów — Architekt, a zarazem Krawiec — uznał za najwygodniejszą i najodpowiedniejszą do urzeczywistnienia w Symbolicznym.\nW zależności od tego, kto piastuje tę funkcję, System Sisyphe zmienia się w Grand Magasin, Akwarium, stację benzynową, jaskinię, pasmo górskie albo w coś zupełnie innego.\nCzy to Grand Magasin, czy jaskinia — forma nie ma znaczenia. System Sisyphe zawsze wybuduje w sobie strukturę, która z jakiś powodów tworzy spadek (przepaść wysokości). Gigant potrzebuje tylko spojrzenia, zdolnego wyobrazić sobie taką strukturę.",
       "kr_sha256": "1e3fbdc6574323037d64a0cc06185fd4b4732a13775253ddb1392ea146933b76",
       "en_sha256": "3520081a4eb7ea3e6558430d11aa5851b8e68fdc6973b468c262652fcff3e3b4",
       "origin": "ai"

@@ -19,19 +19,19 @@
       "origin": "ai"
     },
     "dataList[id=10638].title": {
-      "pl": "Dziki Gon",
+      "pl": "Wild Hunt",
       "kr_sha256": "a28edcf0ecc0462f8780017ee7b17bfc2b3f79c7d66fe82275065b06c4aacc32",
       "en_sha256": "ba587d058d24553b04fd27c79527c52d573b9493e61766a6883e2568d2aeb7d4",
       "origin": "ai"
     },
     "dataList[id=10639].title": {
-      "pl": "Dziki Gon 2",
+      "pl": "Wild Hunt 2",
       "kr_sha256": "25143864672ead22a1ebe5a3303925f3c00c0a135cfc0f145480f100ab92974f",
       "en_sha256": "1ef20b9198ade4b85f2934ca677558e9dd24d69b5a42597deb0cbaeb1cd8699e",
       "origin": "ai"
     },
     "dataList[id=10640].title": {
-      "pl": "Dziki Gon 3",
+      "pl": "Wild Hunt 3",
       "kr_sha256": "2c2b6fc972f90831343282faf6a5f2d1851026a5cefc137cea4413a414521e71",
       "en_sha256": "e44bab8792968c61c531c20bfdee3a3910de0278b2106912af73e27939e24461",
       "origin": "ai"
@@ -49,7 +49,7 @@
       "origin": "ai"
     },
     "dataList[id=10643].title": {
-      "pl": "Złota Gałąź",
+      "pl": "Złote Gałęzie",
       "kr_sha256": "cff10e7bf01bb0fbe6552424c5f5ebd78e28fbd45156b68b7f446c60efb13bb6",
       "en_sha256": "061749cc2d984b917dea26f0366b0f0793e7cddfd088213b26dac584d24319e6",
       "origin": "ai"

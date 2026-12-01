@@ -1035,13 +1035,13 @@
       "en_sha256": "1ff8e85c5602829018b797c1ed65521dc42751a05b98888c16719ad57b7705c9"
     },
     "dataList[id=809006].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] jeżeli jednostka zaatakowała Wino Wróżek, w następnej turze przywraca 10% HP i zyskuje 2 Wzrostu Mocy Ataku, 2 Pośpiechu i 2 Ochrony.",
+      "pl": "[OnSucceedAttack] jeżeli jednostka zaatakowała Wróżkowe Wino, w następnej turze przywraca 10% HP i zyskuje 2 Wzrostu Mocy Ataku, 2 Pośpiechu i 2 Ochrony.",
       "kr_sha256": "badb5c647ffd59cdcd88212e2b3650ab098ff75bfc963462bbb8bc96304e514c",
       "en_sha256": "301538f5765b013e8a037d95ebff8cb9a9f510ae8d0e6176b8fa2d5857d29300",
       "origin": "ai"
     },
     "dataList[id=809006].levelList[level=1].desc": {
-      "pl": "priorytet: Wino Wróżek",
+      "pl": "priorytet: Wróżkowe Wino",
       "kr_sha256": "b7e2f4382f7622414a47add9fe91f6f4f9cc68dd1f6501f4ca0dd4b42a448193",
       "en_sha256": "a66cb812bcf15f8c31dbb14f48a30c7e052c975fb157aeb9daf9655328d5f4a7",
       "origin": "ai"

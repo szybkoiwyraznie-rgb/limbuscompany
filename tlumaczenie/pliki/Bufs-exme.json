@@ -91,7 +91,7 @@
       "origin": "ai"
     },
     "dataList[id=ChoiSwordsmanshipMany].name": {
-      "pl": "Rodzima Postawa Bojowa - Polowanie na Tygrysa",
+      "pl": "Rodzima Postawa Bojowa - Polowanie na tygrysa",
       "kr_sha256": "27ba5f9146ff0d2a04b63787f59e0a2b27e5e5997e65c1aeece629820a24f383",
       "en_sha256": "88a5a4dbfeb86e63eb08e15de485f3b264c634a0c3ff42c26cfd154f9493eb7f",
       "origin": "ai"
@@ -241,7 +241,7 @@
       "origin": "ai"
     },
     "dataList[id=PhotoTransitionChoiCamera].desc": {
-      "pl": "- Wartość bazowa: 3\n- Na koniec tury wartość maleje o 1\n- <color=#ff6000><mark color=#ff000040><b><u>Na początek tury przy wartości 0 znika i mapa ulega zmianie</u></b></mark></color>\n- Po powrocie na pole walki, zależnie od liczby tur spędzonych na wycofaniu, Im Gyeong-eop zyskuje lub traci wartość Sztuki Miecza Ojczyzny [Sal] zgodnie z obecną Rodzimą Postawą Bojową (obecnie {0} tur)\n· Rodzima Postawa Bojowa - Polowanie na Niedźwiedzia: zyskuje\n· Rodzima Postawa Bojowa - Polowanie na Tygrysa: traci",
+      "pl": "- Wartość bazowa: 3\n- Na koniec tury wartość maleje o 1\n- <color=#ff6000><mark color=#ff000040><b><u>Na początek tury przy wartości 0 znika i mapa ulega zmianie</u></b></mark></color>\n- Po powrocie na pole walki, zależnie od liczby tur spędzonych na wycofaniu, Im Gyeong-eop zyskuje lub traci wartość Sztuki Miecza Ojczyzny [Sal] zgodnie z obecną Rodzimą Postawą Bojową (obecnie {0} tur)\n· Rodzima Postawa Bojowa - Polowanie na Niedźwiedzia: zyskuje\n· Rodzima Postawa Bojowa - Polowanie na tygrysa: traci",
       "kr_sha256": "dbff74b64e918d5b74899f9f7dae541db5afcb76f3f11b726dd8f33bbd7bc672",
       "en_sha256": "fe435ecde19dfc741b8e0efc6c433d59adf46934af6ade65a78eee8fe9f1058c",
       "origin": "ai"
@@ -253,7 +253,7 @@
       "origin": "ai"
     },
     "dataList[id=PhotoTransitionChoi].desc": {
-      "pl": "- Wartość bazowa: 3\n- Na koniec tury maleje o 1\n- <color=#ff6000><mark color=#ff000040><b><u>Na początku tury przy 0 stosów wycofuje się, a mapa się zmienia</u></b></mark></color>\n- Przy powrocie na pole, zależnie od aktualnej Rodzimej Postawy Bojowej, zyskuje lub traci Rodzimą Szermierkę [Sal] w liczbie tur spędzonych w odwrocie\n· Rodzima Postawa Bojowa - Polowanie na Niedźwiedzia: zyskuje\n· Rodzima Postawa Bojowa - Polowanie na Tygrysa: traci",
+      "pl": "- Wartość bazowa: 3\n- Na koniec tury maleje o 1\n- <color=#ff6000><mark color=#ff000040><b><u>Na początku tury przy 0 stosów wycofuje się, a mapa się zmienia</u></b></mark></color>\n- Przy powrocie na pole, zależnie od aktualnej Rodzimej Postawy Bojowej, zyskuje lub traci Rodzimą Szermierkę [Sal] w liczbie tur spędzonych w odwrocie\n· Rodzima Postawa Bojowa - Polowanie na Niedźwiedzia: zyskuje\n· Rodzima Postawa Bojowa - Polowanie na tygrysa: traci",
       "kr_sha256": "6961ae66ff4a46f8502331936fb6b9c3a36e08c39c57d69dc9aa0c01c420f560",
       "en_sha256": "bf5cb47582f8b6d86cfb25cd0e0c5f38c7905cf2a6650837a63df6b123be68db",
       "origin": "ai"

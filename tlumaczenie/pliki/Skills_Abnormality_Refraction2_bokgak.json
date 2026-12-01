@@ -122,7 +122,7 @@
       "origin": "ai"
     },
     "dataList[id=960106].levelList[level=1].desc": {
-      "pl": "[StartBattle] przywołuje Załamane Wino Wróżek w następnej turze\n[DefeatDuel] Załamane Wino Wróżek zostaje przywołane z 50% HP\n[DefeatDuel] zadaje o 80% mniej obrażeń, a te obrażenia nie Przełamują celu",
+      "pl": "[StartBattle] przywołuje Załamane Wróżkowe Wino w następnej turze\n[DefeatDuel] Załamane Wróżkowe Wino zostaje przywołane z 50% HP\n[DefeatDuel] zadaje o 80% mniej obrażeń, a te obrażenia nie Przełamują celu",
       "kr_sha256": "140e97c089d8c4770f0b475995aab46d12f0dc45bac9cf42854e5c17f807db4d",
       "en_sha256": "d3b3c564113af335a95efaecda0993fc9dfff268c78a2253e54625daffa9bdab",
       "origin": "ai"

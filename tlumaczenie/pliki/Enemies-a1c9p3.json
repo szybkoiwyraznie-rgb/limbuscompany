@@ -12,7 +12,7 @@
       "en_sha256": "6ccaa6415b5ee449e3c5c716f57b4608ebe3b780f5aa6b077bc5d8eee5d961f9"
     },
     "dataList[id=1314].desc": {
-      "pl": "Piastun z Kciuka",
+      "pl": "Ojciec Kciuka",
       "kr_sha256": "708833628b6d3b18796dedf84294243482568b70f2a8a969fd82a590e0a28e2f",
       "en_sha256": "99c0fe7fa701b0f4c7b314d3e6e373a9b19a527c6d01edf4859353b24310fe12",
       "origin": "ai"
@@ -23,7 +23,7 @@
       "en_sha256": "562a6e4b7d95839827bc0ffd11871dc42a29a4edb3b8fbd8335615aabfa5a059"
     },
     "dataList[id=1323].desc": {
-      "pl": "Piastun z Małego Palca",
+      "pl": "Ojciec Małego Palca",
       "kr_sha256": "b1ca1bc0a1d0a26308fff2951d4ebea68f3e238cde9d5a861118b7352595c09c",
       "en_sha256": "ed182b141891ddbde6cf7f623ed63e181b53b6adf027cc2cdb93768acc6e3e10",
       "origin": "ai"
@@ -34,7 +34,7 @@
       "en_sha256": "86551296e15a5779e55013b6d37ddbe88c147e444374fdd94c7c1cc0f1e43ce8"
     },
     "dataList[id=1324].desc": {
-      "pl": "Piastun z Małego Palca",
+      "pl": "Ojciec Małego Palca",
       "kr_sha256": "b1ca1bc0a1d0a26308fff2951d4ebea68f3e238cde9d5a861118b7352595c09c",
       "en_sha256": "ed182b141891ddbde6cf7f623ed63e181b53b6adf027cc2cdb93768acc6e3e10",
       "origin": "ai"
@@ -45,7 +45,7 @@
       "en_sha256": "7243d9b7629e5eeb38d62f5b0466c17b6b20bcb5472326800d5c9a934a14477a"
     },
     "dataList[id=132701].desc": {
-      "pl": "Część Piastuna ze Środkowego Palca",
+      "pl": "Część Ojca Środkowego Palca",
       "kr_sha256": "874204ccfa6a6ce130c91a0bf384eda3b96934710792da70f2e2f635e6ea1e93",
       "en_sha256": "b808bc64d34fdc677d3f80a76e5f31be02a679ac8b7de5e0d59675b56def969f",
       "origin": "ai"
@@ -56,7 +56,7 @@
       "en_sha256": "6ccaa6415b5ee449e3c5c716f57b4608ebe3b780f5aa6b077bc5d8eee5d961f9"
     },
     "dataList[id=1327].desc": {
-      "pl": "Piastun ze Środkowego Palca",
+      "pl": "Ojciec Środkowego Palca",
       "kr_sha256": "df195f8bb05cea8cf95cdd682d68d9b9689bc96c44c6dcbc4a4c0270e6321726",
       "en_sha256": "ed41d8d6f5a647e0340080001ea6c9c5a63f84868ee16287c8fcf8c1bebdb746",
       "origin": "ai"
@@ -67,7 +67,7 @@
       "en_sha256": "5ad26e41407f09b10d870fd9e5a09a5c7e245c7afebb184356d8048cedbac8a8"
     },
     "dataList[id=132801].desc": {
-      "pl": "Część Ucznia ze Środkowego Palca",
+      "pl": "Część Ucznia Środkowego Palca",
       "kr_sha256": "5b8de43aa478c07f7206fd75d824bd01f78a5f52c5b090429c387e7fc14f0724",
       "en_sha256": "3521991b4dedd41b633c961341f31107bc33f32fd28885c1132bfac725088506",
       "origin": "ai"
@@ -78,7 +78,7 @@
       "en_sha256": "6ccaa6415b5ee449e3c5c716f57b4608ebe3b780f5aa6b077bc5d8eee5d961f9"
     },
     "dataList[id=1328].desc": {
-      "pl": "Uczeń ze Środkowego Palca",
+      "pl": "Uczeń Środkowego Palca",
       "kr_sha256": "304d9b936c2461115aacb792e3d52dbcd43b021584ee987fee4e448b3827401b",
       "en_sha256": "8f0f4d8636eac0ee926e718adb93214204e3be5fcf3ffd3b2354ba3b45cc628e",
       "origin": "ai"
@@ -100,7 +100,7 @@
       "en_sha256": "6ccaa6415b5ee449e3c5c716f57b4608ebe3b780f5aa6b077bc5d8eee5d961f9"
     },
     "dataList[id=1331].desc": {
-      "pl": "Piastun z Serdecznego Palca",
+      "pl": "Ojciec Serdecznego Palca",
       "kr_sha256": "df0667860bcf0ecba40646cfc2d0fc776283268c69bb9a2e51a50d96977538df",
       "en_sha256": "f758e2489d6f1530a8b6f2aa8b4789dce9cad2f317c7b64fe09658e9e3d92e14",
       "origin": "ai"
@@ -229,7 +229,7 @@
       "en_sha256": "6ccaa6415b5ee449e3c5c716f57b4608ebe3b780f5aa6b077bc5d8eee5d961f9"
     },
     "dataList[id=1347].desc": {
-      "pl": "Piastun ze Wskaziciela",
+      "pl": "Ojciec Wskaziciela",
       "kr_sha256": "ca18108b68d08d265a4550fc575af7cea97b138ee40d99e662ab4b85d556e4df",
       "en_sha256": "e8e988350b03f03b5bc0ed6db0333a972c2cdce1d3ffe6356877d9dc655264a7",
       "origin": "ai"
@@ -251,7 +251,7 @@
       "en_sha256": "6ccaa6415b5ee449e3c5c716f57b4608ebe3b780f5aa6b077bc5d8eee5d961f9"
     },
     "dataList[id=1348].desc": {
-      "pl": "Piastun ze Wskaziciela",
+      "pl": "Ojciec Wskaziciela",
       "kr_sha256": "ca18108b68d08d265a4550fc575af7cea97b138ee40d99e662ab4b85d556e4df",
       "en_sha256": "e8e988350b03f03b5bc0ed6db0333a972c2cdce1d3ffe6356877d9dc655264a7",
       "origin": "ai"

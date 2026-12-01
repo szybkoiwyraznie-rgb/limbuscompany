@@ -116,25 +116,25 @@
       "en_sha256": "529bc3b07127ecb7e53a4dcf1991d9152c24537d919178022b2c42657f79a26b"
     },
     "dataList[id=857704].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada Licznika [Combustion] równy liczbie Umiejętności Gniewu, których Ćma Szkarłatnego Płomienia użyje w tej turze",
+      "pl": "[OnSucceedAttack] nakłada Licznika [Combustion] równy liczbie Umiejętności Gniewu, których Ćma Płomiennego Kwiatu użyje w tej turze",
       "kr_sha256": "e7b8e51efd0645ee35eeaa93316d55796047042c09057d8fe6de8602808e2fe5",
       "en_sha256": "4d2fce37d1b9f81d9e5f4248c3803afab193a198c86175ed7bc3298806a7e6c1",
       "origin": "ai"
     },
     "dataList[id=857704].levelList[level=1].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttackHead] wrogowi z najniższą Szybkością nakłada Licznika [Combustion] równy liczbie Umiejętności Gniewu, których Ćma Szkarłatnego Płomienia użyje w tej turze",
+      "pl": "[OnSucceedAttackHead] wrogowi z najniższą Szybkością nakłada Licznika [Combustion] równy liczbie Umiejętności Gniewu, których Ćma Płomiennego Kwiatu użyje w tej turze",
       "kr_sha256": "47cc1c22b97061cf9f175b50fd78e3810c7da45038e1b14525cf25f35ccb7e75",
       "en_sha256": "c8537cda90afcd6033c07397335c259812c7dec15f49598090e514f5950e146c",
       "origin": "ai"
     },
     "dataList[id=857704].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada [Combustion] równy liczbie Umiejętności Gniewu, których Ćma Szkarłatnego Płomienia użyje w tej turze",
+      "pl": "[OnSucceedAttack] nakłada [Combustion] równy liczbie Umiejętności Gniewu, których Ćma Płomiennego Kwiatu użyje w tej turze",
       "kr_sha256": "bb8f6740168c6acdbf2103846c3b22a9b48bd149beb1e8f9a75e5e0257966e62",
       "en_sha256": "7d962663993bcbaf0f2ee2bcb6439f965bcc4fc75aa66b75c029260eec801186",
       "origin": "ai"
     },
     "dataList[id=857704].levelList[level=1].coinlist[#1].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttackHead] wrogowi z najniższą Szybkością nakłada [Combustion] w liczbie równej liczbie Umiejętności Gniewu, których Ćma Szkarłatnego Płomienia użyje w tej turze",
+      "pl": "[OnSucceedAttackHead] wrogowi z najniższą Szybkością nakłada [Combustion] w liczbie równej liczbie Umiejętności Gniewu, których Ćma Płomiennego Kwiatu użyje w tej turze",
       "kr_sha256": "0cdb2f24a2ccd29350848fa5148f8ad6fbd1a2a2a34714be27b720f23cb83b02",
       "en_sha256": "2fd296746f4f03409aef31b5bc00942b59bcfcab56cc81c0a875e6290834db17",
       "origin": "ai"
@@ -151,25 +151,25 @@
       "en_sha256": "e2d4e698a7218c2659a7781aefd76eaf35c682772350bd80ee74d754fc57b627"
     },
     "dataList[id=857705].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada [Combustion] równy liczbie Umiejętności Gniewu, których Ćma Szkarłatnego Płomienia użyje w tej turze",
+      "pl": "[OnSucceedAttack] nakłada [Combustion] równy liczbie Umiejętności Gniewu, których Ćma Płomiennego Kwiatu użyje w tej turze",
       "kr_sha256": "bb8f6740168c6acdbf2103846c3b22a9b48bd149beb1e8f9a75e5e0257966e62",
       "en_sha256": "7d962663993bcbaf0f2ee2bcb6439f965bcc4fc75aa66b75c029260eec801186",
       "origin": "ai"
     },
     "dataList[id=857705].levelList[level=1].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttackHead] wrogowi z najniższą Szybkością nakłada [Combustion] i Licznik [Combustion] w liczbie równej liczbie Umiejętności Gniewu, których Ćma Szkarłatnego Płomienia użyje w tej turze",
+      "pl": "[OnSucceedAttackHead] wrogowi z najniższą Szybkością nakłada [Combustion] i Licznik [Combustion] w liczbie równej liczbie Umiejętności Gniewu, których Ćma Płomiennego Kwiatu użyje w tej turze",
       "kr_sha256": "04d0e0148e1a17e06de5b78d3e4ee227c15e0c12a460dd6b9216163df1457338",
       "en_sha256": "e4476c15ef5e04bdc248d02c52486e1751a68a4d8eabe501fe8af7c7b705fc0a",
       "origin": "ai"
     },
     "dataList[id=857705].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada [Combustion] równy liczbie Umiejętności Gniewu, których Ćma Szkarłatnego Płomienia użyje w tej turze",
+      "pl": "[OnSucceedAttack] nakłada [Combustion] równy liczbie Umiejętności Gniewu, których Ćma Płomiennego Kwiatu użyje w tej turze",
       "kr_sha256": "bb8f6740168c6acdbf2103846c3b22a9b48bd149beb1e8f9a75e5e0257966e62",
       "en_sha256": "7d962663993bcbaf0f2ee2bcb6439f965bcc4fc75aa66b75c029260eec801186",
       "origin": "ai"
     },
     "dataList[id=857705].levelList[level=1].coinlist[#1].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttackHead] wrogowi z najniższą Szybkością nakłada [Combustion] i Licznik [Combustion] w liczbie równej liczbie Umiejętności Gniewu, których Ćma Szkarłatnego Płomienia użyje w tej turze",
+      "pl": "[OnSucceedAttackHead] wrogowi z najniższą Szybkością nakłada [Combustion] i Licznik [Combustion] w liczbie równej liczbie Umiejętności Gniewu, których Ćma Płomiennego Kwiatu użyje w tej turze",
       "kr_sha256": "04d0e0148e1a17e06de5b78d3e4ee227c15e0c12a460dd6b9216163df1457338",
       "en_sha256": "e4476c15ef5e04bdc248d02c52486e1751a68a4d8eabe501fe8af7c7b705fc0a",
       "origin": "ai"
@@ -187,7 +187,7 @@
       "origin": "ai"
     },
     "dataList[id=857705].levelList[level=1].desc": {
-      "pl": "zyskuje Moc Starcia równą (liczba Umiejętności Gniewu, których Ćma Szkarłatnego Płomienia użyje w tej turze x2)\n[WhenUse] nakłada (liczba Umiejętności Gniewu, których Ćma Szkarłatnego Płomienia użyje w tej turze x2) [Combustion] wszystkim wrogom",
+      "pl": "zyskuje Moc Starcia równą (liczba Umiejętności Gniewu, których Ćma Płomiennego Kwiatu użyje w tej turze x2)\n[WhenUse] nakłada (liczba Umiejętności Gniewu, których Ćma Płomiennego Kwiatu użyje w tej turze x2) [Combustion] wszystkim wrogom",
       "kr_sha256": "d48b802fca3497b3116db5dcc32e7291a2b79f535dc70f867865566c69fda1dc",
       "en_sha256": "afedcd8a8522193708786e0c082d86581e6a03ef80760c4cc4864232806940bf",
       "origin": "ai"

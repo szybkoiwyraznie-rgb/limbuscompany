@@ -55,7 +55,7 @@
       "origin": "ai"
     },
     "dataList[id=mission_ui_condition_tags_201003050].content": {
-      "pl": "Pokonaj bossów Pakietów Tematycznych „Kropka Postawiona Kulą”, „Poświęcić ciało, by zmiażdżyć kości BokGak” i „Pamięć doświadczeń”, mając w składzie (bez liczenia rezerwy) co najmniej 6 Tożsamości Rodu Ostrza, w tym „Mentor Rodu Ostrza Meursault”",
+      "pl": "Pokonaj bossów Pakietów Tematycznych „Kropka Postawiona Kulą”, „Poświęcić ciało, by zmiażdżyć kości BokGak” i „Pamięć doświadczeń”, mając w składzie (bez liczenia rezerwy) co najmniej 6 Tożsamości Rodu Ostrza, w tym „Przywódca Rodu Ostrza Meursault”",
       "kr_sha256": "cde4cecc240d16bedb194cd282e8eac350a45af7e782d7a5104a5c3392fa7773",
       "en_sha256": "c58de3778706ccfe9bb20ff22b10651508b6b80b2a4bc448a201c69d50f0cb1b",
       "origin": "ai"
@@ -115,7 +115,7 @@
       "origin": "ai"
     },
     "dataList[id=mission_ui_condition_tags_201005018].content": {
-      "pl": "Pokonaj {0} wrogów przez efekt „Karma” w walce z Anomalią „Forma, Którą Wypełnia Pustka”",
+      "pl": "Pokonaj {0} wrogów przez efekt „Karma” w walce z Anomalią „Moja Postać Się Opróżnia”",
       "kr_sha256": "61665aecf66d10f952809fd687b82edbf959f2f7be2d83ccd113e39273d74f62",
       "en_sha256": "56f3362852bc82e1d57832002278b2c8506f024daa2dc9b868c473b858ecc8b5",
       "origin": "ai"

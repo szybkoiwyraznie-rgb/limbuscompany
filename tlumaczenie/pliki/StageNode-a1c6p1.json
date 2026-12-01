@@ -1,7 +1,7 @@
 {
   "entries": {
     "dataList[id=10601].title": {
-      "pl": "Wichrowe Wzgórza",
+      "pl": "Wuthering Heights",
       "kr_sha256": "4597398437997bcde19b5a979b586f1d1580f1ffdb0bb588d8910d9bd897a97b",
       "en_sha256": "404fcf69f65aa086b9797b4b9794c128e8102b48b7ea4c5afba4a8363ecb63db",
       "origin": "ai"
@@ -49,7 +49,7 @@
       "origin": "ai"
     },
     "dataList[id=10609].title": {
-      "pl": "Gorące Powitanie",
+      "pl": "Powitanie",
       "kr_sha256": "87a19b97b79dbbb7af7baa50ef0b429eb471dc6a70852a0e7449d1471891aa47",
       "en_sha256": "3e4df9630c5a6c4eeae02112f0c348cb30b889681e8de77632f58e28f989b9de",
       "origin": "ai"

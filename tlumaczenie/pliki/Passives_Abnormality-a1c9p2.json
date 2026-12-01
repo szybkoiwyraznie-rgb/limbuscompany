@@ -89,7 +89,7 @@
       "en_sha256": "506454f12edff6c2714bda5755c0e1fa356a8fe8f9ec9f1e9f900d9d8c187ee5"
     },
     "dataList[id=132103].desc": {
-      "pl": "po użyciu „Zwinięcie w Kłębek”, jeżeli Tarcza została zużyta, zużywa wszystkie [SelfCharge]\nwszystkie Części przechodzą w Przełamanie w następnej turze",
+      "pl": "po użyciu „Zwinięcie się w kłębek”, jeżeli Tarcza została zużyta, zużywa wszystkie [SelfCharge]\nwszystkie Części przechodzą w Przełamanie w następnej turze",
       "kr_sha256": "9b8e6749a40cfdfec006f45d661dd060e5b1609ab26263dac78c72599f075524",
       "en_sha256": "02e950a2c2afc2183685ea3ac1b87c844ad7632c6a96050626744f4a69b0b0af",
       "origin": "ai"

@@ -259,7 +259,7 @@
       "origin": "ai"
     },
     "dataList[id=PanicChangeLock].name": {
-      "pl": "Zablokowana Panika",
+      "pl": "Stała panika",
       "kr_sha256": "022645407df8f1f503b3d72fa79a606d0cf612893766211214b3e4678922de6c",
       "en_sha256": "a5e1553c8afe13b2d619f5b5d64dc7dbc5f20873838ae1e557d124c8ceaeab2f",
       "origin": "ai"

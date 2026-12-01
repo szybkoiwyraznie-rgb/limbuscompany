@@ -79,7 +79,7 @@
       "origin": "ai"
     },
     "dataList[id=DawnOfficeStigmaYOne].desc": {
-      "pl": "- Maks. stosów: 30\n- Przy trafieniu podstawową Umiejętnością zyskuje 3 stosy\n · Jeśli to Umiejętność 1 użyta przez pasyw „Biuro Świtu - Seonbae”, dodatkowo +1 stos\n · Jeśli cel ma Podpalenie, dodatkowo +1 stos\n- Na koniec tury, powyżej 20 stosów, w następnej turze otrzymuje Podpalenie równe połowie nadwyżki (zaokrąglone w dół)\n · Przy 30 stosach zamiast tego otrzymuje 5 Podpalenia i +2 Licznika Podpalenia",
+      "pl": "- Maks. stosów: 30\n- Przy trafieniu podstawową Umiejętnością zyskuje 3 stosy\n · Jeśli to Umiejętność 1 użyta przez pasyw „Biuro Jutrzenka - Starszy kolega”, dodatkowo +1 stos\n · Jeśli cel ma Podpalenie, dodatkowo +1 stos\n- Na koniec tury, powyżej 20 stosów, w następnej turze otrzymuje Podpalenie równe połowie nadwyżki (zaokrąglone w dół)\n · Przy 30 stosach zamiast tego otrzymuje 5 Podpalenia i +2 Licznika Podpalenia",
       "kr_sha256": "1fc5cadb2c0b1acbb216496fec20b260d017a4abd9b15b114ad13791fa24d8fa",
       "en_sha256": "809202eec970797c2b7eb60d7d40298875ae079bca0c0fcb095187216aa7b293",
       "origin": "ai"
@@ -97,7 +97,7 @@
       "origin": "ai"
     },
     "dataList[id=DawnOfficeStigmaYThree].desc": {
-      "pl": "- Maks. stosów: 30\n- Przy trafieniu podstawową Umiejętnością zyskuje 3 stosy\n · Jeśli to Umiejętność 1 użyta przez pasyw „Biuro Świtu - Seonbae”, dodatkowo +1 stos\n · Jeśli cel ma Podpalenie, dodatkowo +1 stos\n- Na koniec tury, powyżej 20 stosów, w następnej turze otrzymuje Podpalenie równe połowie nadwyżki (zaokrąglone w dół)\n · Przy 30 stosach zamiast tego otrzymuje 5 Podpalenia i +2 Licznika Podpalenia",
+      "pl": "- Maks. stosów: 30\n- Przy trafieniu podstawową Umiejętnością zyskuje 3 stosy\n · Jeśli to Umiejętność 1 użyta przez pasyw „Biuro Jutrzenka - Starszy kolega”, dodatkowo +1 stos\n · Jeśli cel ma Podpalenie, dodatkowo +1 stos\n- Na koniec tury, powyżej 20 stosów, w następnej turze otrzymuje Podpalenie równe połowie nadwyżki (zaokrąglone w dół)\n · Przy 30 stosach zamiast tego otrzymuje 5 Podpalenia i +2 Licznika Podpalenia",
       "kr_sha256": "1fc5cadb2c0b1acbb216496fec20b260d017a4abd9b15b114ad13791fa24d8fa",
       "en_sha256": "809202eec970797c2b7eb60d7d40298875ae079bca0c0fcb095187216aa7b293",
       "origin": "ai"
@@ -115,7 +115,7 @@
       "origin": "ai"
     },
     "dataList[id=DawnOfficeStigmaYTwo].desc": {
-      "pl": "- Maks. stosów: 30\n- Przy trafieniu podstawową Umiejętnością zyskuje 3 stosy\n · Jeśli to Umiejętność 1 użyta przez pasyw „Biuro Świtu - Seonbae”, dodatkowo +1 stos\n · Jeśli cel ma Podpalenie, dodatkowo +1 stos\n- Na koniec tury, powyżej 20 stosów, w następnej turze otrzymuje Podpalenie równe połowie nadwyżki (zaokrąglone w dół)\n · Przy 30 stosach zamiast tego otrzymuje 5 Podpalenia i +2 Licznika Podpalenia",
+      "pl": "- Maks. stosów: 30\n- Przy trafieniu podstawową Umiejętnością zyskuje 3 stosy\n · Jeśli to Umiejętność 1 użyta przez pasyw „Biuro Jutrzenka - Starszy kolega”, dodatkowo +1 stos\n · Jeśli cel ma Podpalenie, dodatkowo +1 stos\n- Na koniec tury, powyżej 20 stosów, w następnej turze otrzymuje Podpalenie równe połowie nadwyżki (zaokrąglone w dół)\n · Przy 30 stosach zamiast tego otrzymuje 5 Podpalenia i +2 Licznika Podpalenia",
       "kr_sha256": "1fc5cadb2c0b1acbb216496fec20b260d017a4abd9b15b114ad13791fa24d8fa",
       "en_sha256": "809202eec970797c2b7eb60d7d40298875ae079bca0c0fcb095187216aa7b293",
       "origin": "ai"
@@ -139,7 +139,7 @@
       "origin": "ai"
     },
     "dataList[id=DawnOffice_LowMorale].name": {
-      "pl": "Biuro Świtu",
+      "pl": "Biuro Jutrzenka",
       "kr_sha256": "66f216aa28436977b6d6a4b78f286d88d47a112721d1e6b08136862968a74980",
       "en_sha256": "a91eb4b0f9898e739db1453e70a833cef94df8c299c897f8c8a0784ae8229fbe",
       "origin": "ai"
@@ -151,7 +151,7 @@
       "origin": "ai"
     },
     "dataList[id=DawnOffice_Panic].name": {
-      "pl": "Biuro Świtu",
+      "pl": "Biuro Jutrzenka",
       "kr_sha256": "66f216aa28436977b6d6a4b78f286d88d47a112721d1e6b08136862968a74980",
       "en_sha256": "a91eb4b0f9898e739db1453e70a833cef94df8c299c897f8c8a0784ae8229fbe",
       "origin": "ai"
@@ -295,7 +295,7 @@
       "origin": "ai"
     },
     "dataList[id=LoneFixer].name": {
-      "pl": "Samotny Fixer",
+      "pl": "Samotny Fikser",
       "kr_sha256": "ec698a149e919a48ebc1f79c120db1434398069cc2a6bd38eb85ea08cdf78c71",
       "en_sha256": "ba94931cee42791eca4020a57a72730eddf6da99060c9de97149ac1238ac55bd",
       "origin": "ai"
@@ -331,13 +331,13 @@
       "origin": "ai"
     },
     "dataList[id=PhilipReady].desc": {
-      "pl": "Po upływie określonej liczby tur używa „Płonącego Ciosu”",
+      "pl": "Po upływie określonej liczby tur używa „Płonącego ciosu”",
       "kr_sha256": "4f16828f18e044346d95e2b71a2e6e56448d2a6e0a78a5b4243c6e960a9130f4",
       "en_sha256": "992c41549b323ac4f57d39b8dfece1ac78e825f0e98efaa081d3d81ac4bd379b",
       "origin": "ai"
     },
     "dataList[id=PhilipReady].name": {
-      "pl": "Przygotowanie Płonącego Ciosu",
+      "pl": "Przygotowanie Płonącego ciosu",
       "kr_sha256": "b005925180fe9dd789201026d2b2722d9dd32205ba775fab449967c2383928fb",
       "en_sha256": "9615f859b30f86ad0e2c4ddcfe58e27a335ad1d63942b578cca2e70a58091407",
       "origin": "ai"
@@ -349,7 +349,7 @@
       "origin": "ai"
     },
     "dataList[id=PhilipShield].name": {
-      "pl": "Tarcza z Piór",
+      "pl": "Tarcza z piór",
       "kr_sha256": "e0923cede4ff3dba1b1de5f8c84194d951579937cfeb4832b5a5fe2fe801551c",
       "en_sha256": "40af1e78298d9004902a2b26a2367c7d4eead99fdca1c362553d710d5e8530b7",
       "origin": "ai"
@@ -361,7 +361,7 @@
       "origin": "ai"
     },
     "dataList[id=PhilipSword].name": {
-      "pl": "Kipiący Miecz",
+      "pl": "Rozżarzone ostrze",
       "kr_sha256": "98e6af74e44bb4e65a193a0149dca879354e0501ba5b9c84af48f76d4da67bc3",
       "en_sha256": "97df7cba2dab046cd90056a5777a3bb74792b44d3a239089f832b1e987c29fcf",
       "origin": "ai"
@@ -415,7 +415,7 @@
       "origin": "ai"
     },
     "dataList[id=WalpuTenWedgeMarkGold].desc": {
-      "pl": "- Maks. stosów: 5\n- Na koniec tury zyskuje +1 Licznika Wstrząsu\n- Na początku tury, jeśli na polu nie ma wrogów z „Biura Klina”, efekt znika",
+      "pl": "- Maks. stosów: 5\n- Na koniec tury zyskuje +1 Licznika Wstrząsu\n- Na początku tury, jeśli na polu nie ma wrogów z „Biura Klin”, efekt znika",
       "kr_sha256": "90cdd1249dd2448413a503c5244d5c1d5a55c1cbf6dd3f15d674730a5c6327e5",
       "en_sha256": "5e2cc7ed82b0b48d06f99936b435657989fd3e2506d78e3c9635c8cf3b65aaf9",
       "origin": "ai"
@@ -427,7 +427,7 @@
       "origin": "ai"
     },
     "dataList[id=WalpuTenWedgeMarkSilver].desc": {
-      "pl": "- Maks. stosów: 5\n- Na koniec tury zyskuje +1 Licznika Wstrząsu\n- Na początku tury, jeśli na polu nie ma wrogów z „Biura Klina”, efekt znika",
+      "pl": "- Maks. stosów: 5\n- Na koniec tury zyskuje +1 Licznika Wstrząsu\n- Na początku tury, jeśli na polu nie ma wrogów z „Biura Klin”, efekt znika",
       "kr_sha256": "90cdd1249dd2448413a503c5244d5c1d5a55c1cbf6dd3f15d674730a5c6327e5",
       "en_sha256": "5e2cc7ed82b0b48d06f99936b435657989fd3e2506d78e3c9635c8cf3b65aaf9",
       "origin": "ai"
@@ -439,13 +439,13 @@
       "origin": "ai"
     },
     "dataList[id=WalpuTenWedgeOffice].desc": {
-      "pl": "- Maks. stosów: 3\n- Poziom Ataku +1 za każdy stos\n- Od 3 stosów: na początku tury zyskuje 1 Wzrost Obrażeń Przebicia\n- Na początku tury, jeśli wszyscy inni sojusznicy z „Biurem Klina” nie żyją, efekt znika",
+      "pl": "- Maks. stosów: 3\n- Poziom Ataku +1 za każdy stos\n- Od 3 stosów: na początku tury zyskuje 1 Wzrost Obrażeń Przebicia\n- Na początku tury, jeśli wszyscy inni sojusznicy z „Biurem Klin” nie żyją, efekt znika",
       "kr_sha256": "3711dbfe9ad32f7f04df374b4708aa963a8280ee800d5b68a11706544af4885a",
       "en_sha256": "a9623e00e252049f37550209926942d68a5f0affa0f1a9d0830922bcfdbc395c",
       "origin": "ai"
     },
     "dataList[id=WalpuTenWedgeOffice].name": {
-      "pl": "Biuro Klina",
+      "pl": "Biuro Klin",
       "kr_sha256": "07fc5ca9213d2e2c13ff45beea36fee30ec827b8998babe72d21b0dabf3e8cbf",
       "en_sha256": "05ddbe5003ced79da2bef677a8ff8d2cbd72ae0e7312cba075e71fbc448343a7",
       "origin": "ai"
@@ -481,7 +481,7 @@
       "origin": "ai"
     },
     "dataList[id=WedgeOffice_LowMorale].name": {
-      "pl": "Biuro Klina",
+      "pl": "Biuro Klin",
       "kr_sha256": "07fc5ca9213d2e2c13ff45beea36fee30ec827b8998babe72d21b0dabf3e8cbf",
       "en_sha256": "05ddbe5003ced79da2bef677a8ff8d2cbd72ae0e7312cba075e71fbc448343a7",
       "origin": "ai"
@@ -493,7 +493,7 @@
       "origin": "ai"
     },
     "dataList[id=WedgeOffice_Panic].name": {
-      "pl": "Biuro Klina",
+      "pl": "Biuro Klin",
       "kr_sha256": "07fc5ca9213d2e2c13ff45beea36fee30ec827b8998babe72d21b0dabf3e8cbf",
       "en_sha256": "05ddbe5003ced79da2bef677a8ff8d2cbd72ae0e7312cba075e71fbc448343a7",
       "origin": "ai"

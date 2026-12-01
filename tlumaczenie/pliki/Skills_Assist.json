@@ -586,13 +586,13 @@
       "origin": "ai"
     },
     "dataList[id=40000102].levelList[level=5].coinlist[#3].coindescs[#3].desc": {
-      "pl": "[CriticalEnemyTargetKillFail] używa „Szkarłatne Rozpłatanie” na celu",
+      "pl": "[CriticalEnemyTargetKillFail] używa „Szkarłatne cięcie” na celu",
       "kr_sha256": "fea562f707c39ba26aa6b8e3d610bf2fdcf2013bf89f35b45d4230f7bebd551c",
       "en_sha256": "c53b9508017aeea15afffa27d99a6efc39fca52eba9d49f82371bd86a49d99a0",
       "origin": "ai"
     },
     "dataList[id=40000102].levelList[level=5].coinlist[#3].coindescs[#4].desc": {
-      "pl": "[CriticalEnemyTargetKill] używa „Szkarłatne Rozpłatanie” na losowym wrogu",
+      "pl": "[CriticalEnemyTargetKill] używa „Szkarłatne cięcie” na losowym wrogu",
       "kr_sha256": "fac4b065da6d51a91b20107a43ec16fc938571103aad69b872cf013b7ebe8f0e",
       "en_sha256": "3253d61d5e4f90600cec8ef289350be60f447f644bf93adf265824dda7999702",
       "origin": "ai"
@@ -889,7 +889,7 @@
       "en_sha256": "eb392ec5e2a78b0aac0bab8a5e8eada41384ddee6dfdc5db317a452f8a2f6ec5"
     },
     "dataList[id=40000104].levelList[level=4].desc": {
-      "pl": "[WhenUse] Moc Bazowa +2 za każde 2 rodzaje negatywnych efektów celu (maks. 10)\n[OnSucceedEvade] zyskuje 3 [Breath] w następnej turze. (maks. 2 razy na Umiejętność)\n[OnSucceedEvade] używa „Szkarłatne Rozpłatanie” (1 raz na turę)",
+      "pl": "[WhenUse] Moc Bazowa +2 za każde 2 rodzaje negatywnych efektów celu (maks. 10)\n[OnSucceedEvade] zyskuje 3 [Breath] w następnej turze. (maks. 2 razy na Umiejętność)\n[OnSucceedEvade] używa „Szkarłatne cięcie” (1 raz na turę)",
       "kr_sha256": "a7cae4fa63665ba1244770693ac55d1c3fb7d134cef42771f69ddd9204d3465b",
       "en_sha256": "3e7c6f12605732796216a20101e88a9787703efec4e791ceae9183640ad08d32",
       "origin": "ai"

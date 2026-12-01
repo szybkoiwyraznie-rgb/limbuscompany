@@ -23,7 +23,7 @@
       "en_sha256": "9f2955a83f510d1d3bf5e990d0a2f5db5af194eaa1a0acffe94560beafcff4ac"
     },
     "dataList[id=9014203].desc": {
-      "pl": "po uaktywnieniu Złotego Czasu, zyskuje 2 [Vulnerable] na początku następnej tury",
+      "pl": "po uaktywnieniu Złotej godziny, zyskuje 2 [Vulnerable] na początku następnej tury",
       "kr_sha256": "aa3d05808c6f823f835da896715ddd4cd2fc39fce395d04beb119029199b7245",
       "en_sha256": "10a04f51d52b431e740044cef812f7a1bc8366d6dc7a08b6f6f3633f8e0544d0",
       "origin": "ai"
@@ -56,7 +56,7 @@
       "en_sha256": "0a53af0cb52cf0158fbb3f74a7be214cbad517b4354cc272c686bdc20163b41c"
     },
     "dataList[id=9014302].desc": {
-      "pl": "po uaktywnieniu Złotego Czasu, zyskuje 3 [Vulnerable] na początku następnej tury",
+      "pl": "po uaktywnieniu Złotej godziny, zyskuje 3 [Vulnerable] na początku następnej tury",
       "kr_sha256": "81c45c90e2375afc2223f7133013fb2b067bc2a089d4379028861a6d15fe6003",
       "en_sha256": "e6d35eb2056693567cfed12fb5bdd0cee9df4ac11992f7a17eef1200e1d188d1",
       "origin": "ai"

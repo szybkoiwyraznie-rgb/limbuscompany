@@ -232,7 +232,7 @@
       "origin": "ai"
     },
     "dataList[id=1030604].levelList[level=4].desc": {
-      "pl": "[StartBattle] Jeżeli suma Pełnych Rezonansów Zazdrości wynosi 6 lub więcej, w Kontrze używa Umiejętności „Sprawiedliwa Zemsta”.\nPrzy uruchomieniu tego efektu atrybut tej Umiejętności zmienia się na Zazdrość.\n(Uruchamia od skrajnie lewej Umiejętności w Panelu Sterowania. Maks. 2 razy na turę)",
+      "pl": "[StartBattle] Jeżeli suma Pełnych Rezonansów Zazdrości wynosi 6 lub więcej, w Kontrze używa Umiejętności „Sprawiedliwa zemsta”.\nPrzy uruchomieniu tego efektu atrybut tej Umiejętności zmienia się na Zazdrość.\n(Uruchamia od skrajnie lewej Umiejętności w Panelu Sterowania. Maks. 2 razy na turę)",
       "kr_sha256": "c96ffd58bb24ffb74243a18e8cd3519342da4ee54ea5d0b8232ed9134c2a0ff2",
       "en_sha256": "2e3418bf92d0d03140ff53789fad34b15cb2063408e178b0a4f74e42545ff57c",
       "origin": "ai"
@@ -3694,7 +3694,7 @@
       "origin": "ai"
     },
     "dataList[id=1031504].levelList[level=3].desc": {
-      "pl": "[StartBattle] Zyskuje 3 [OathFieldDonQuixote] (1 raz na turę)\n[StartBattle] Odzyskuje <style=\"highlight\">5</style> Poczytalności na sobie i 1 innej Tożsamości sojuszniczej „Le Noir” z najniższą Poczytalnością (1 raz na turę)\n<style=\"highlight\">[StartBattle] Zależnie od [NoirShieldUpDonQuixote] stosuje następujące efekty:\n- Przy 100 [NoirShieldUpDonQuixote] zamiast tego uruchamia „Każdym Ciosiem Przerwie Twe Narodziny!” (1 raz na turę; uruchamia się również przy atakach nieopartych)\n- Poniżej 100 [NoirShieldUpDonQuixote] zyskuje Tarczę równą ([NoirShieldUpDonQuixote] / 10)% Maks. HP (1 raz na turę)</style>\n[StartBattle] Zwiększa własny Licznik [ChargeNoirAlly] o <style=\"highlight\">3</style> (1 raz na turę)\n<style=\"highlight\">[WhenUse] Jeżeli cel ma 6+ (suma Mocy [Vibration] i [NoirNailDonQuixote]), Moc Monet +1</style>\n[WhenUse] Przy 3+ Mocy [ChargeNoirAlly] Moc Monet +1 i <style=\"highlight\">zadaje +10% obrażeń</style>",
+      "pl": "[StartBattle] Zyskuje 3 [OathFieldDonQuixote] (1 raz na turę)\n[StartBattle] Odzyskuje <style=\"highlight\">5</style> Poczytalności na sobie i 1 innej Tożsamości sojuszniczej „Le Noir” z najniższą Poczytalnością (1 raz na turę)\n<style=\"highlight\">[StartBattle] Zależnie od [NoirShieldUpDonQuixote] stosuje następujące efekty:\n- Przy 100 [NoirShieldUpDonQuixote] zamiast tego uruchamia „Każdym Ciosiem Przetnę twe narodziny!” (1 raz na turę; uruchamia się również przy atakach nieopartych)\n- Poniżej 100 [NoirShieldUpDonQuixote] zyskuje Tarczę równą ([NoirShieldUpDonQuixote] / 10)% Maks. HP (1 raz na turę)</style>\n[StartBattle] Zwiększa własny Licznik [ChargeNoirAlly] o <style=\"highlight\">3</style> (1 raz na turę)\n<style=\"highlight\">[WhenUse] Jeżeli cel ma 6+ (suma Mocy [Vibration] i [NoirNailDonQuixote]), Moc Monet +1</style>\n[WhenUse] Przy 3+ Mocy [ChargeNoirAlly] Moc Monet +1 i <style=\"highlight\">zadaje +10% obrażeń</style>",
       "kr_sha256": "a04bd6fcac7ace2deea61f20019ed9c6f3a19c46c498a23eb80da1b9db691643",
       "en_sha256": "cfba84bea120fd12119a7f824f3ad14ee995d039f0f8c9a839c66b20d12acc24",
       "origin": "ai"
@@ -3723,7 +3723,7 @@
       "origin": "ai"
     },
     "dataList[id=1031504].levelList[level=4].desc": {
-      "pl": "[StartBattle] Zyskuje 3 [OathFieldDonQuixote] (1 raz na turę)\n[StartBattle] Odzyskuje <style=\"highlight\">6</style> Poczytalności na sobie i 1 innej Tożsamości sojuszniczej „Le Noir” z najniższą Poczytalnością (1 raz na turę)\n[StartBattle] Zależnie od [NoirShieldUpDonQuixote] stosuje następujące efekty:\n- Przy 100 [NoirShieldUpDonQuixote] zamiast tego uruchamia „Każdym Ciosiem Przerwie Twe Narodziny!” (1 raz na turę; uruchamia się również przy atakach nieopartych)\n- Poniżej 100 [NoirShieldUpDonQuixote] zyskuje Tarczę równą ([NoirShieldUpDonQuixote] / 10)% Maks. HP (1 raz na turę)\n[StartBattle] Zwiększa własny Licznik [ChargeNoirAlly] o <style=\"highlight\">4</style> (1 raz na turę)\n[WhenUse] Moc Monet +1 za każde <style=\"highlight\">6</style> (suma Mocy [Vibration] i [NoirNailDonQuixote] celu) <style=\"highlight\">(maks. 2)</style>\n[WhenUse] Przy 3+ Mocy [ChargeNoirAlly] Moc Monet +1 i zadaje +<style=\"highlight\">20</style>% obrażeń",
+      "pl": "[StartBattle] Zyskuje 3 [OathFieldDonQuixote] (1 raz na turę)\n[StartBattle] Odzyskuje <style=\"highlight\">6</style> Poczytalności na sobie i 1 innej Tożsamości sojuszniczej „Le Noir” z najniższą Poczytalnością (1 raz na turę)\n[StartBattle] Zależnie od [NoirShieldUpDonQuixote] stosuje następujące efekty:\n- Przy 100 [NoirShieldUpDonQuixote] zamiast tego uruchamia „Każdym Ciosiem Przetnę twe narodziny!” (1 raz na turę; uruchamia się również przy atakach nieopartych)\n- Poniżej 100 [NoirShieldUpDonQuixote] zyskuje Tarczę równą ([NoirShieldUpDonQuixote] / 10)% Maks. HP (1 raz na turę)\n[StartBattle] Zwiększa własny Licznik [ChargeNoirAlly] o <style=\"highlight\">4</style> (1 raz na turę)\n[WhenUse] Moc Monet +1 za każde <style=\"highlight\">6</style> (suma Mocy [Vibration] i [NoirNailDonQuixote] celu) <style=\"highlight\">(maks. 2)</style>\n[WhenUse] Przy 3+ Mocy [ChargeNoirAlly] Moc Monet +1 i zadaje +<style=\"highlight\">20</style>% obrażeń",
       "kr_sha256": "21a6dfee472c08c12774e665e66efaa3eb243adde6d9e0894af6ba13d513f5d0",
       "en_sha256": "233ee03850f26c9bcdee2067d33e956c64500fdf82c772f842159a5d9a2a78f0",
       "origin": "ai"
@@ -3922,7 +3922,7 @@
       "origin": "ai"
     },
     "dataList[id=1031601].levelList[level=1].desc": {
-      "pl": "[WhenUse] Zyskuje 3 [Breath]\n[ComboSkill]: Przy Rezonansie z Umiejętnościami Fiksera Biura Klina Sinclaira uruchamia następujące efekty (1 raz na turę):\n- [WhenUse] Moc Starcia +1\n- [WhenUse] Zyskuje 1 [BattleFieldKnow]\n- [WhenUse] Używa ostatniej monety ponownie\n[WinDuel] Zyskuje w następnej turze 1 [PenetrateDamageUp] (1 raz na turę)",
+      "pl": "[WhenUse] Zyskuje 3 [Breath]\n[ComboSkill]: Przy Rezonansie z Umiejętnościami Fiksera Biura Klin Sinclaira uruchamia następujące efekty (1 raz na turę):\n- [WhenUse] Moc Starcia +1\n- [WhenUse] Zyskuje 1 [BattleFieldKnow]\n- [WhenUse] Używa ostatniej monety ponownie\n[WinDuel] Zyskuje w następnej turze 1 [PenetrateDamageUp] (1 raz na turę)",
       "kr_sha256": "721adaea362cce8074dc2e90786cc19694fc76cf613f3006e9911bb5726dc672",
       "en_sha256": "0a27e49c4b636721cca976b7c47af23513f1741651c4987dd3d7d79c5ad3eae2",
       "origin": "ai"
@@ -3945,7 +3945,7 @@
       "origin": "ai"
     },
     "dataList[id=1031601].levelList[level=2].desc": {
-      "pl": "<style=\"highlight\">[WhenUse] Moc Końcowa +1 za każde 4 (suma własnej Mocy [Breath] i Mocy [Vibration] celu) (maks. 2)</style>\n[WhenUse] Zyskuje <style=\"highlight\">4</style> [Breath]\n[ComboSkill]: Przy Rezonansie z Umiejętnościami Fiksera Biura Klina Sinclaira uruchamia następujące efekty (1 raz na turę):\n- [WhenUse] Moc Starcia +<style=\"highlight\">2</style>\n- [WhenUse] Zyskuje 1 [BattleFieldKnow]\n- [WhenUse] Używa ostatniej monety ponownie\n[WinDuel] Zyskuje w następnej turze 1 [PenetrateDamageUp] (1 raz na turę)",
+      "pl": "<style=\"highlight\">[WhenUse] Moc Końcowa +1 za każde 4 (suma własnej Mocy [Breath] i Mocy [Vibration] celu) (maks. 2)</style>\n[WhenUse] Zyskuje <style=\"highlight\">4</style> [Breath]\n[ComboSkill]: Przy Rezonansie z Umiejętnościami Fiksera Biura Klin Sinclaira uruchamia następujące efekty (1 raz na turę):\n- [WhenUse] Moc Starcia +<style=\"highlight\">2</style>\n- [WhenUse] Zyskuje 1 [BattleFieldKnow]\n- [WhenUse] Używa ostatniej monety ponownie\n[WinDuel] Zyskuje w następnej turze 1 [PenetrateDamageUp] (1 raz na turę)",
       "kr_sha256": "843611f16f43ecfe84a08d076c4037e47556fbc5591c9647b42dbea020fb0aac",
       "en_sha256": "4ce754f064a97ab62ed4f1c08ee73cf3add751ef9f98b9c05536aebd2eb4c474",
       "origin": "ai"
@@ -3968,7 +3968,7 @@
       "origin": "ai"
     },
     "dataList[id=1031601].levelList[level=4].desc": {
-      "pl": "[WhenUse] Moc Końcowa +1 za każde 4 (suma własnej Mocy [Breath] i Mocy [Vibration] celu) (maks. <style=\"highlight\">3</style>)\n[WhenUse] Zyskuje 4 [Breath]\n[ComboSkill]: Przy Rezonansie z Umiejętnościami Fiksera Biura Klina Sinclaira uruchamia następujące efekty (1 raz na turę):\n- [WhenUse] Moc Starcia +2\n- [WhenUse] Zyskuje 1 [BattleFieldKnow]\n- [WhenUse] Używa ostatniej monety ponownie\n[WinDuel] Zyskuje w następnej turze 1 [PenetrateDamageUp] (1 raz na turę)",
+      "pl": "[WhenUse] Moc Końcowa +1 za każde 4 (suma własnej Mocy [Breath] i Mocy [Vibration] celu) (maks. <style=\"highlight\">3</style>)\n[WhenUse] Zyskuje 4 [Breath]\n[ComboSkill]: Przy Rezonansie z Umiejętnościami Fiksera Biura Klin Sinclaira uruchamia następujące efekty (1 raz na turę):\n- [WhenUse] Moc Starcia +2\n- [WhenUse] Zyskuje 1 [BattleFieldKnow]\n- [WhenUse] Używa ostatniej monety ponownie\n[WinDuel] Zyskuje w następnej turze 1 [PenetrateDamageUp] (1 raz na turę)",
       "kr_sha256": "5def206c6ba9f37c728cd7844e7f0710b1f9602828bfde068b5cfa51a7f26a72",
       "en_sha256": "3cd0817a44103104c2181a0345198960a716b27af26abaf9bedd5cf92c1300d4",
       "origin": "ai"
@@ -4096,7 +4096,7 @@
       "origin": "ai"
     },
     "dataList[id=1031603].levelList[level=3].desc": {
-      "pl": "[WhenUse] Jeżeli cel ma 6+ (suma własnej Mocy [Breath] i Mocy [Vibration] celu), Moc Monet +1\n[WhenUse] Zyskuje 2 [Breath]\n[ComboSkill]: Przy Rezonansie z Umiejętnościami Fiksera Biura Klina Sinclaira uruchamia następujące efekty (1 raz na turę):\n- [WhenUse] Moc Starcia +1\n- [WhenUse] Zyskuje 1 [BattleFieldKnow]\n- [WhenUse] Zadaje +20% obrażeń\n[WinDuel] Nakłada 2 [Vibration] na celu i wywołuje [VibrationExplosion]. Zmniejsza Licznik [Vibration] celu o 1",
+      "pl": "[WhenUse] Jeżeli cel ma 6+ (suma własnej Mocy [Breath] i Mocy [Vibration] celu), Moc Monet +1\n[WhenUse] Zyskuje 2 [Breath]\n[ComboSkill]: Przy Rezonansie z Umiejętnościami Fiksera Biura Klin Sinclaira uruchamia następujące efekty (1 raz na turę):\n- [WhenUse] Moc Starcia +1\n- [WhenUse] Zyskuje 1 [BattleFieldKnow]\n- [WhenUse] Zadaje +20% obrażeń\n[WinDuel] Nakłada 2 [Vibration] na celu i wywołuje [VibrationExplosion]. Zmniejsza Licznik [Vibration] celu o 1",
       "kr_sha256": "5c600e93794b7014b2bc6a6e142a495a92f4c5f11060d6a2ac5558b40856bade",
       "en_sha256": "3d520054c9936a888310bb646f619bcd1c340c0dfa5d9878c3dd1cb63b27852b",
       "origin": "ai"
@@ -4143,7 +4143,7 @@
       "origin": "ai"
     },
     "dataList[id=1031603].levelList[level=4].desc": {
-      "pl": "[WhenUse] Jeżeli cel ma 6+ (suma własnej Mocy [Breath] i Mocy [Vibration] celu), Moc Monet +1\n[WhenUse] Zyskuje 2 [Breath]\n[ComboSkill]: Przy Rezonansie z Umiejętnościami Fiksera Biura Klina Sinclaira uruchamia następujące efekty (1 raz na turę):\n- [WhenUse] Moc Starcia +<style=\"highlight\">3</style>\n- [WhenUse] Zyskuje 1 [BattleFieldKnow]\n- [WhenUse] Zadaje +<style=\"highlight\">40</style>% obrażeń\n[WinDuel] Nakłada 2 [Vibration] na celu i wywołuje [VibrationExplosion]. Zmniejsza Licznik [Vibration] celu o 1",
+      "pl": "[WhenUse] Jeżeli cel ma 6+ (suma własnej Mocy [Breath] i Mocy [Vibration] celu), Moc Monet +1\n[WhenUse] Zyskuje 2 [Breath]\n[ComboSkill]: Przy Rezonansie z Umiejętnościami Fiksera Biura Klin Sinclaira uruchamia następujące efekty (1 raz na turę):\n- [WhenUse] Moc Starcia +<style=\"highlight\">3</style>\n- [WhenUse] Zyskuje 1 [BattleFieldKnow]\n- [WhenUse] Zadaje +<style=\"highlight\">40</style>% obrażeń\n[WinDuel] Nakłada 2 [Vibration] na celu i wywołuje [VibrationExplosion]. Zmniejsza Licznik [Vibration] celu o 1",
       "kr_sha256": "3381d1a3029dce91b18216030a23dd284f68287b4265442d4a4e4f94176096c8",
       "en_sha256": "fa348b62ed481ac961b33758d12d4e46507e021f3c6f929058fd821e8cd390a4",
       "origin": "ai"
@@ -4165,7 +4165,7 @@
       "en_sha256": "230e167f8546b9c509d6faf962879b5500c0b3d224bbee807ada00968f565b27"
     },
     "dataList[id=1031604].levelList[level=3].desc": {
-      "pl": "<style=\"highlight\">[StartBattle] Jeżeli cel ma 4+ [WedgeMarkGreen], zamiast tego uruchamia „Włócznia Przebi Cię Precyzyjnie!” (1 raz na turę; uruchamia się również przy atakach nieopartych)</style>\n[WhenUse] Przy 6+ Mocy [Breath] Moc Monet +1\n[OnSucceedEvade] Zyskuje <style=\"highlight\">2</style> [Breath] (3 razy na turę)\n[OnBattleEnd] Jeżeli ta jednostka nie zyskała w tej turze [BattleFieldKnow] efektami Umiejętności, zyskuje 1 [BattleFieldKnow] (1 raz na turę)",
+      "pl": "<style=\"highlight\">[StartBattle] Jeżeli cel ma 4+ [WedgeMarkGreen], zamiast tego uruchamia „Ma włócznia przebije cię na wylot!” (1 raz na turę; uruchamia się również przy atakach nieopartych)</style>\n[WhenUse] Przy 6+ Mocy [Breath] Moc Monet +1\n[OnSucceedEvade] Zyskuje <style=\"highlight\">2</style> [Breath] (3 razy na turę)\n[OnBattleEnd] Jeżeli ta jednostka nie zyskała w tej turze [BattleFieldKnow] efektami Umiejętności, zyskuje 1 [BattleFieldKnow] (1 raz na turę)",
       "kr_sha256": "6125351839aa3bea6a8b2b626e9250e89d3428f8089f583745a14d7b09cb788b",
       "en_sha256": "0521f3486371867456e163f535b0fa82521a6a77005409418589e057a67eff5a",
       "origin": "ai"
@@ -4176,7 +4176,7 @@
       "en_sha256": "230e167f8546b9c509d6faf962879b5500c0b3d224bbee807ada00968f565b27"
     },
     "dataList[id=1031604].levelList[level=4].desc": {
-      "pl": "[StartBattle] Jeżeli cel ma 4+ [WedgeMarkGreen], zamiast tego uruchamia „Włócznia Przebi Cię Precyzyjnie!” (1 raz na turę; uruchamia się również przy atakach nieopartych)\n[WhenUse] Przy 6+ Mocy [Breath] Moc Monet +1\n[OnSucceedEvade] Zyskuje 2 [Breath] (3 razy na turę)\n<style=\"highlight\">[OnSucceedEvade] Zyskuje w następnej turze 1 [Agility] (1 raz na turę)</style>\n[OnBattleEnd] Jeżeli ta jednostka nie zyskała w tej turze [BattleFieldKnow] efektami Umiejętności, zyskuje 1 [BattleFieldKnow] (1 raz na turę)",
+      "pl": "[StartBattle] Jeżeli cel ma 4+ [WedgeMarkGreen], zamiast tego uruchamia „Ma włócznia przebije cię na wylot!” (1 raz na turę; uruchamia się również przy atakach nieopartych)\n[WhenUse] Przy 6+ Mocy [Breath] Moc Monet +1\n[OnSucceedEvade] Zyskuje 2 [Breath] (3 razy na turę)\n<style=\"highlight\">[OnSucceedEvade] Zyskuje w następnej turze 1 [Agility] (1 raz na turę)</style>\n[OnBattleEnd] Jeżeli ta jednostka nie zyskała w tej turze [BattleFieldKnow] efektami Umiejętności, zyskuje 1 [BattleFieldKnow] (1 raz na turę)",
       "kr_sha256": "967bebd0448d08f4c80d8d6086ed2894b5619fc6b833ec0b69f564f00830569b",
       "en_sha256": "8eb4f87bade53bbe8411ce9c27b858a0aaf370d03b99e3057438dc23ac689bc5",
       "origin": "ai"
@@ -4295,7 +4295,7 @@
       "origin": "ai"
     },
     "dataList[id=1031605].levelList[level=3].desc": {
-      "pl": "Ta Umiejętność liczy się jako Umiejętność ataku, nawet gdy uruchamia zamiast Umiejętności obrony; nie podlega efektom zmieniającym Moc Obrony, a podlega efektom zmieniającym Moc Ataku\nMoc Starcia +1 za każde 2 [WedgeMarkGreen] na celu (maks. 4)\n[WhenUse] Jeżeli cel ma 6+ (suma własnej Mocy [Breath] i Mocy [Vibration] celu), Moc Monet +1\n[WhenUse] Zyskuje 2 [Breath]\n[ComboSkill]: Przy Rezonansie z Umiejętnościami Fiksera Biura Klina Sinclaira uruchamia następujące efekty (1 raz na turę):\n- [WhenUse] Moc Starcia +1\n- [WhenUse] Zyskuje 1 [BattleFieldKnow]\n- [WhenUse] Zadaje +30% obrażeń\n[WinDuel] Nakłada 4 [Vibration] na celu i wywołuje [VibrationExplosion]\n[EndSkill] Całe [WedgeMarkGreen] celu wygasa\n[EndSkill] Tożsamość sojusznicza <noparse>Biura Klina</noparse> — Szefowa Otis zyskuje 3 [ComboWedge]",
+      "pl": "Ta Umiejętność liczy się jako Umiejętność ataku, nawet gdy uruchamia zamiast Umiejętności obrony; nie podlega efektom zmieniającym Moc Obrony, a podlega efektom zmieniającym Moc Ataku\nMoc Starcia +1 za każde 2 [WedgeMarkGreen] na celu (maks. 4)\n[WhenUse] Jeżeli cel ma 6+ (suma własnej Mocy [Breath] i Mocy [Vibration] celu), Moc Monet +1\n[WhenUse] Zyskuje 2 [Breath]\n[ComboSkill]: Przy Rezonansie z Umiejętnościami Fiksera Biura Klin Sinclaira uruchamia następujące efekty (1 raz na turę):\n- [WhenUse] Moc Starcia +1\n- [WhenUse] Zyskuje 1 [BattleFieldKnow]\n- [WhenUse] Zadaje +30% obrażeń\n[WinDuel] Nakłada 4 [Vibration] na celu i wywołuje [VibrationExplosion]\n[EndSkill] Całe [WedgeMarkGreen] celu wygasa\n[EndSkill] Tożsamość sojusznicza <noparse>Biura Klin</noparse> — Szefowa Otis zyskuje 3 [ComboWedge]",
       "kr_sha256": "d18f1951fcaf5e9cd21477a885b78028f83324a0833eae87ebc226acf1b623f8",
       "en_sha256": "b7240e5b2cfe8d73eafea714aebfa133e9df1f3e4ac542baceafefbcb20263c4",
       "origin": "ai"
@@ -4414,7 +4414,7 @@
       "origin": "ai"
     },
     "dataList[id=1031605].levelList[level=4].desc": {
-      "pl": "Ta Umiejętność liczy się jako Umiejętność ataku, nawet gdy uruchamia zamiast Umiejętności obrony; nie podlega efektom zmieniającym Moc Obrony, a podlega efektom zmieniającym Moc Ataku\nMoc Starcia +1 za każde 2 [WedgeMarkGreen] na celu (maks. 4)\n[WhenUse] Jeżeli cel ma 6+ (suma własnej Mocy [Breath] i Mocy [Vibration] celu), Moc Monet +1\n[WhenUse] Zyskuje 2 [Breath]\n[ComboSkill]: Przy Rezonansie z Umiejętnościami Fiksera Biura Klina Sinclaira uruchamia następujące efekty (1 raz na turę):\n- [WhenUse] Moc Starcia +<style=\"highlight\">3</style>\n- [WhenUse] Zyskuje 1 [BattleFieldKnow]\n- [WhenUse] Zadaje +<style=\"highlight\">50</style>% obrażeń\n[WinDuel] Nakłada 4 [Vibration] na celu i wywołuje [VibrationExplosion]\n[EndSkill] Całe [WedgeMarkGreen] celu wygasa\n[EndSkill] Tożsamość sojusznicza <noparse>Biura Klina</noparse> — Szefowa Otis zyskuje 3 [ComboWedge]",
+      "pl": "Ta Umiejętność liczy się jako Umiejętność ataku, nawet gdy uruchamia zamiast Umiejętności obrony; nie podlega efektom zmieniającym Moc Obrony, a podlega efektom zmieniającym Moc Ataku\nMoc Starcia +1 za każde 2 [WedgeMarkGreen] na celu (maks. 4)\n[WhenUse] Jeżeli cel ma 6+ (suma własnej Mocy [Breath] i Mocy [Vibration] celu), Moc Monet +1\n[WhenUse] Zyskuje 2 [Breath]\n[ComboSkill]: Przy Rezonansie z Umiejętnościami Fiksera Biura Klin Sinclaira uruchamia następujące efekty (1 raz na turę):\n- [WhenUse] Moc Starcia +<style=\"highlight\">3</style>\n- [WhenUse] Zyskuje 1 [BattleFieldKnow]\n- [WhenUse] Zadaje +<style=\"highlight\">50</style>% obrażeń\n[WinDuel] Nakłada 4 [Vibration] na celu i wywołuje [VibrationExplosion]\n[EndSkill] Całe [WedgeMarkGreen] celu wygasa\n[EndSkill] Tożsamość sojusznicza <noparse>Biura Klin</noparse> — Szefowa Otis zyskuje 3 [ComboWedge]",
       "kr_sha256": "201b44464fc91942c3b5ecde1829df872c611c3df1d4a26c3b4bc8114cc48ad0",
       "en_sha256": "699bb92cbb308c4f4b5483cc8161e97481d1809d6665d803896ddc555365ed54",
       "origin": "ai"

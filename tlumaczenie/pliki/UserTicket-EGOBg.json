@@ -283,7 +283,7 @@
       "origin": "ai"
     },
     "dataList[id=30].name": {
-      "pl": "Biuro Świtu",
+      "pl": "Biuro Jutrzenka",
       "kr_sha256": "66f216aa28436977b6d6a4b78f286d88d47a112721d1e6b08136862968a74980",
       "en_sha256": "a91eb4b0f9898e739db1453e70a833cef94df8c299c897f8c8a0784ae8229fbe",
       "origin": "ai"
@@ -337,25 +337,25 @@
       "origin": "ai"
     },
     "dataList[id=35].desc": {
-      "pl": "Zdobyto z wydarzenia Morderstwo w Ekspresie WARP",
+      "pl": "Zdobyto z wydarzenia Morderstwo w Warp Expressie",
       "kr_sha256": "5270e569935df54494d3f58b8e06a6246c7c9d6f3a376b0f5ca2f27ad4503f4a",
       "en_sha256": "22deb80cc5f9ca461050c1c762e361bc8acfd96e2035ba7f4b57668f2b3d44e7",
       "origin": "ai"
     },
     "dataList[id=35].name": {
-      "pl": "Morderstwo w Ekspresie WARP",
+      "pl": "Morderstwo w Warp Expressie",
       "kr_sha256": "318990182fc982c44a6bba37ac09862e88c03d83d0e7cbf3fcc7c238e20814ca",
       "en_sha256": "3b0ffebe3a4479ed6d080e22cfdd588937949981eebddfef7079bf342adf51a4",
       "origin": "ai"
     },
     "dataList[id=36].desc": {
-      "pl": "Zdobyto z wydarzenia Morderstwo w Ekspresie WARP",
+      "pl": "Zdobyto z wydarzenia Morderstwo w Warp Expressie",
       "kr_sha256": "5270e569935df54494d3f58b8e06a6246c7c9d6f3a376b0f5ca2f27ad4503f4a",
       "en_sha256": "22deb80cc5f9ca461050c1c762e361bc8acfd96e2035ba7f4b57668f2b3d44e7",
       "origin": "ai"
     },
     "dataList[id=36].name": {
-      "pl": "Morderstwo w Ekspresie WARP — Specjalny Bilet",
+      "pl": "Morderstwo w Warp Expressie — Specjalny Bilet",
       "kr_sha256": "38f86cf8442e4bd485385ad63b952650300d95c4da49332a535c9b98386d58b6",
       "en_sha256": "b109e68af61270fff127fb319c886cedb1477ac2b54294d4033ef7c519c5cba5",
       "origin": "ai"
@@ -871,7 +871,7 @@
       "origin": "ai"
     },
     "dataList[id=78].name": {
-      "pl": "Fikser o Świcie",
+      "pl": "Fikser o brzasku",
       "kr_sha256": "9acb7d0c46c0560bab54a7544efd0d6f870ca5edca2be5ccc8d90d5e130394c9",
       "en_sha256": "50adf92df3203e210a5c6202c62388d87aaf102c72d03c8ce0b850196f54a965",
       "origin": "ai"
@@ -943,7 +943,7 @@
       "origin": "ai"
     },
     "dataList[id=86].name": {
-      "pl": "Biuro Klinów",
+      "pl": "Biuro Klin",
       "kr_sha256": "07fc5ca9213d2e2c13ff45beea36fee30ec827b8998babe72d21b0dabf3e8cbf",
       "en_sha256": "05ddbe5003ced79da2bef677a8ff8d2cbd72ae0e7312cba075e71fbc448343a7",
       "origin": "ai"

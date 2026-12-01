@@ -2408,7 +2408,7 @@
       "origin": "ai"
     },
     "dataList[id=1081404].levelList[level=4].desc": {
-      "pl": "<style=\"highlight\">[StartBattle] Przy 6+ sumie Pełnych Rezonansów Zazdrości odpowiada Kontrą „Fioletowe~ Rozbicie”\n(uruchamia od najbardziej lewego slotu na panelu; maks. 2 razy na turę)</style>\n[StartBattle] Zyskuje Tarczę równą 25% brakującego HP (1 raz na turę)",
+      "pl": "<style=\"highlight\">[StartBattle] Przy 6+ sumie Pełnych Rezonansów Zazdrości odpowiada Kontrą „Fioletowe~ łamiące walnięcie”\n(uruchamia od najbardziej lewego slotu na panelu; maks. 2 razy na turę)</style>\n[StartBattle] Zyskuje Tarczę równą 25% brakującego HP (1 raz na turę)",
       "kr_sha256": "f3ca5937cf10334e99d1fb99bae827fd85e0a6165ff4135be075c7845619c957",
       "en_sha256": "c805f428cf84cd884602254f8d9c1acf5f99aa52ec15ba90f947e57453523484",
       "origin": "ai"

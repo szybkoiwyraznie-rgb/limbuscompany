@@ -97,25 +97,25 @@
       "origin": "ai"
     },
     "dataList[id=missionConditionTitle_10014].content": {
-      "pl": "Ukończ Tłumienie, zniszczywszy obie części ramion Królowej Wróżek w jednej walce",
+      "pl": "Ukończ Tłumienie, zniszczywszy obie części ramion Wróżkowej Królowej w jednej walce",
       "kr_sha256": "0c2a96d462bf9e59407473aed4ac71f51e973b362483c57a4be7f6697149ebfe",
       "en_sha256": "1e45f953b18e1e4da87047a4bb47c216f96eb6eea3f1bccbc7898e585650b45b",
       "origin": "ai"
     },
     "dataList[id=missionConditionTitle_10015].content": {
-      "pl": "Ukończ Tłumienie, gdy Królowa Wróżek nie pokona ani jednej Zgraji Wróżek",
+      "pl": "Ukończ Tłumienie, gdy Wróżkowa Królowa nie pokona ani jednej Zgraji Wróżek",
       "kr_sha256": "c7f68d91dca3ee8dd314b70bdbc6873994b5fff97d9944d11adac7bb183eae03",
       "en_sha256": "a6b370f36c3e1d635afebd093ace3977269e317c41914b7b14f20c3a8930eaa9",
       "origin": "ai"
     },
     "dataList[id=missionConditionTitle_10016].content": {
-      "pl": "W jednej walce Królowa Wróżek pokonuje Zgraję Wróżek",
+      "pl": "W jednej walce Wróżkowa Królowa pokonuje Zgraję Wróżek",
       "kr_sha256": "0af7ab0afb6962acfe8bf2209bbc2bd408e4d0386f89e221571c6f479391008e",
       "en_sha256": "057b95eb82c0b62617c9cf9155bb3d82c49a7c760a73067d4edde0bddcffaa32",
       "origin": "ai"
     },
     "dataList[id=missionConditionTitle_10017].content": {
-      "pl": "W jednej walce Królowa Wróżek pokonuje Zgraję Wróżek w pierwszej turze",
+      "pl": "W jednej walce Wróżkowa Królowa pokonuje Zgraję Wróżek w pierwszej turze",
       "kr_sha256": "586b61ec5a7aba276690db39d2a2d34739350f57df5d691fe0dd3712aeaffe3b",
       "en_sha256": "2ca58f1c931cdcb1093fe348ae28699309c2d9dbbc78cfcfbb074d325c997649",
       "origin": "ai"
@@ -133,7 +133,7 @@
       "origin": "ai"
     },
     "dataList[id=missionConditionTitle_10020].content": {
-      "pl": "Pokonaj Królową Wróżek obrażeniami Podpalenia, Krwawienia, Rozdarcia albo Zatonięcia w jednej walce",
+      "pl": "Pokonaj Wróżkową Królową obrażeniami Podpalenia, Krwawienia, Rozdarcia albo Zatonięcia w jednej walce",
       "kr_sha256": "c1432d2b5963dc6498e24fa7f2ea51c42ac624de1b5e48db5166e68c292a7669",
       "en_sha256": "bb93f528cc3ad60cfe3eb3fee5452493a0a3e145eb6578113609496ab2e75ff1",
       "origin": "ai"
@@ -169,25 +169,25 @@
       "origin": "ai"
     },
     "dataList[id=missionConditionTitle_20014].content": {
-      "pl": "Ukończ Tłumienie, zniszczywszy obie części ramion Królowej Wróżek w jednej walce",
+      "pl": "Ukończ Tłumienie, zniszczywszy obie części ramion Wróżkowej Królowej w jednej walce",
       "kr_sha256": "0c2a96d462bf9e59407473aed4ac71f51e973b362483c57a4be7f6697149ebfe",
       "en_sha256": "1e45f953b18e1e4da87047a4bb47c216f96eb6eea3f1bccbc7898e585650b45b",
       "origin": "ai"
     },
     "dataList[id=missionConditionTitle_20015].content": {
-      "pl": "Ukończ Tłumienie, gdy Królowa Wróżek nie pokona ani jednej Zgraji Wróżek",
+      "pl": "Ukończ Tłumienie, gdy Wróżkowa Królowa nie pokona ani jednej Zgraji Wróżek",
       "kr_sha256": "c7f68d91dca3ee8dd314b70bdbc6873994b5fff97d9944d11adac7bb183eae03",
       "en_sha256": "a6b370f36c3e1d635afebd093ace3977269e317c41914b7b14f20c3a8930eaa9",
       "origin": "ai"
     },
     "dataList[id=missionConditionTitle_20016].content": {
-      "pl": "W jednej walce Królowa Wróżek pokonuje Zgraję Wróżek",
+      "pl": "W jednej walce Wróżkowa Królowa pokonuje Zgraję Wróżek",
       "kr_sha256": "0af7ab0afb6962acfe8bf2209bbc2bd408e4d0386f89e221571c6f479391008e",
       "en_sha256": "057b95eb82c0b62617c9cf9155bb3d82c49a7c760a73067d4edde0bddcffaa32",
       "origin": "ai"
     },
     "dataList[id=missionConditionTitle_20017].content": {
-      "pl": "W jednej walce Królowa Wróżek pokonuje określoną liczbę Zgraj Wróżek w ciągu jednej tury",
+      "pl": "W jednej walce Wróżkowa Królowa pokonuje określoną liczbę Zgraj Wróżek w ciągu jednej tury",
       "kr_sha256": "304e92c555b6e0521a4330073f5aeada47e5d261f0688c97a41b4f42186e22a0",
       "en_sha256": "7b19b1b412db0c14a9d45435024bc11736ae61dbf561369527495b3037572a5d",
       "origin": "ai"
@@ -205,7 +205,7 @@
       "origin": "ai"
     },
     "dataList[id=missionConditionTitle_20020].content": {
-      "pl": "Pokonaj Królową Wróżek obrażeniami Podpalenia, Krwawienia, Rozdarcia albo Zatonięcia w jednej walce",
+      "pl": "Pokonaj Wróżkową Królową obrażeniami Podpalenia, Krwawienia, Rozdarcia albo Zatonięcia w jednej walce",
       "kr_sha256": "c1432d2b5963dc6498e24fa7f2ea51c42ac624de1b5e48db5166e68c292a7669",
       "en_sha256": "bb93f528cc3ad60cfe3eb3fee5452493a0a3e145eb6578113609496ab2e75ff1",
       "origin": "ai"

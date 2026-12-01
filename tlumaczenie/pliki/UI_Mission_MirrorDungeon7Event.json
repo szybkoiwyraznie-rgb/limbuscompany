@@ -25,7 +25,7 @@
       "origin": "ai"
     },
     "dataList[id=mission_ui_condition_tags_201003033].content": {
-      "pl": "Pokonaj bossa Pakietu Tematycznego „Rozdarty”, mając w składzie (bez rezerwy) 3 lub więcej Tożsamości Wuthering Heights, w tym „Dziki Gon Heathcliff” (nieosiągalne przy składzie wypożyczonym)",
+      "pl": "Pokonaj bossa Pakietu Tematycznego „Rozdarty”, mając w składzie (bez rezerwy) 3 lub więcej Tożsamości Wuthering Heights, w tym „Wild Hunt Heathcliff” (nieosiągalne przy składzie wypożyczonym)",
       "kr_sha256": "a310fa50c6a2b6e9d151a9932b275df4aaee788e459b886bf76bf244cb36e878",
       "en_sha256": "6268ae63cc7e7447a0c8498fc75814081c8d25b8bbccd2dfe3787c97b123c3af",
       "origin": "ai"
@@ -37,7 +37,7 @@
       "origin": "ai"
     },
     "dataList[id=mission_ui_condition_tags_201003035].content": {
-      "pl": "Pokonaj bossa Pakietu Tematycznego „Morderstwo w Ekspresie WARP BokGak”, mając w składzie (bez rezerwy) 4 lub więcej Tożsamości Krwiożerczych (nieosiągalne przy składzie wypożyczonym)",
+      "pl": "Pokonaj bossa Pakietu Tematycznego „Morderstwo w Warp Expressie BokGak”, mając w składzie (bez rezerwy) 4 lub więcej Tożsamości Krwiożerczych (nieosiągalne przy składzie wypożyczonym)",
       "kr_sha256": "ca8645f23f25d653b633e2e00c2874c1ce3f6b0acb76094b07dd3d661aa70f90",
       "en_sha256": "f032fbec9292b53027f3ff3131f5529a1e5c25e1f595dd10e386947f5ffdee1a",
       "origin": "ai"
@@ -55,19 +55,19 @@
       "origin": "ai"
     },
     "dataList[id=mission_ui_condition_tags_201003038].content": {
-      "pl": "Pokonaj bossa Pakietu Tematycznego „Czas Zabijania Czasu BokGak”, mając w składzie (bez rezerwy) 2 lub więcej Tożsamości T Corp. (nieosiągalne przy składzie wypożyczonym)",
+      "pl": "Pokonaj bossa Pakietu Tematycznego „Czas zabijania czasu BokGak”, mając w składzie (bez rezerwy) 2 lub więcej Tożsamości T Corp. (nieosiągalne przy składzie wypożyczonym)",
       "kr_sha256": "49e221510fa3a75f382260eeea99367865493ecb27d5a85bc7022130421573b5",
       "en_sha256": "d7fcf74e4031635d539e1742dbdfca1720c2e15f1a51e09fd908a15888689fad",
       "origin": "ai"
     },
     "dataList[id=mission_ui_condition_tags_201003039].content": {
-      "pl": "Pokonaj bossa Pakietu Tematycznego „Piękny Głos”, mając w składzie (bez rezerwy) Tożsamość „Dziki Gon Heathcliff” (nieosiągalne przy składzie wypożyczonym)",
+      "pl": "Pokonaj bossa Pakietu Tematycznego „Piękny Głos”, mając w składzie (bez rezerwy) Tożsamość „Wild Hunt Heathcliff” (nieosiągalne przy składzie wypożyczonym)",
       "kr_sha256": "b2b9cfba3257514ff0e55be54db522e2ea74f970bc8fd6a4e14b2ff5e8e93983",
       "en_sha256": "d407cec177fb2d3c4986d64a062696f79ac9595913d7d3d588a676b3d55e02fa",
       "origin": "ai"
     },
     "dataList[id=mission_ui_condition_tags_201003040].content": {
-      "pl": "Pokonaj bossów 5 Pakietów Tematycznych: „Morderstwo w Ekspresie WARP”, „Morderstwo w Ekspresie WARP BokGak”, „Ponowne Otwarcie La Manchalandu”, „Niekończąca się Procesja”, „Kończący się Sen”, mając w składzie (bez rezerwy) Tożsamość „Zarządczyni La Manchalandu Don Quixote” (nieosiągalne przy składzie wypożyczonym)",
+      "pl": "Pokonaj bossów 5 Pakietów Tematycznych: „Morderstwo w Warp Expressie”, „Morderstwo w Warp Expressie BokGak”, „Ponowne Otwarcie La Manchalandu”, „Niekończąca się Procesja”, „Kończący się Sen”, mając w składzie (bez rezerwy) Tożsamość „Zarządczyni La Manchalandu Don Quixote” (nieosiągalne przy składzie wypożyczonym)",
       "kr_sha256": "12d2a1074c2540233910c2810425d5f4f50d71cdaaa2e379321420816ce215f1",
       "en_sha256": "1040023cfdda8448a453e00a97b4a184126bd8fbb283fe06cbe7f90d891882f5",
       "origin": "ai"

@@ -415,7 +415,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoEvent5502_P7_D1].content": {
-      "pl": "Po zwycięstwie w walce masz niewielką szansę na zdobycie [Przepełnionej Żalem Pochwy].\nZdobyta [Przepełniona Żalem Pochwa] zamienia się automatycznie na 20 [Zakrwawionych Pochew].",
+      "pl": "Po zwycięstwie w walce masz niewielką szansę na zdobycie [Przepełnionej Żalem Pochwy].\nZdobyta [Pochwa przesiąknięta żalem] zamienia się automatycznie na 20 [Zakrwawionych Pochew].",
       "kr_sha256": "345d46287f344e83bb41087ac9a88b2e426a30629224a0e4e48f046aacead8da",
       "en_sha256": "b02de6b8780a334a7397be8e03dea9c6d9c8f7b8c81f03b9aefc3ed067de1316",
       "origin": "ai"
@@ -571,7 +571,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoEvent6512_P1_D1].content": {
-      "pl": "Wybierz baner wydarzenia w Oknie lub Jeździe, aby przejść do [okna wydarzenia Morderstwo w Ekspresie WARP BokGak].",
+      "pl": "Wybierz baner wydarzenia w Oknie lub Jeździe, aby przejść do [okna wydarzenia Morderstwo w Warp Expressie BokGak].",
       "kr_sha256": "b3031f34d74ef56ec9c182da85b5eed6548d448e111ed6ff9c60f97bf950f4c6",
       "en_sha256": "db9767a4a43508749cdf14d0009a0934344c8980115c7408e42a1eb379bb1125",
       "origin": "ai"
@@ -583,7 +583,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoEvent6512_P2_D1].content": {
-      "pl": "Tutaj widnieje czas trwania wydarzenia Morderstwo w Ekspresie WARP BokGak. W trakcie wydarzenia ukończenie etapów wydarzenia, Lochów Lustra lub pierwsze od startu wydarzenia ukończenie etapów Głównej Opowieści zapewnia [Pakiety Rekonstrukcyjne Pasażera].\n※ [Pakietów Rekonstrukcyjnych Pasażera] nie można zdobyć w Lochach Wydobywczych ani w Lustrzanej Kolei Refrakcyjnej.",
+      "pl": "Tutaj widnieje czas trwania wydarzenia Morderstwo w Warp Expressie BokGak. W trakcie wydarzenia ukończenie etapów wydarzenia, Lochów Lustra lub pierwsze od startu wydarzenia ukończenie etapów Głównej Opowieści zapewnia [Pakiety Rekonstrukcyjne Pasażera].\n※ [Pakietów Rekonstrukcyjnych Pasażera] nie można zdobyć w Lochach Wydobywczych ani w Lustrzanej Kolei Refrakcyjnej.",
       "kr_sha256": "8c8d39f885637dc10ccb38628d443ce8182e950c5ebad3dcc1140125d51a5c34",
       "en_sha256": "30bc8975c825e7f86978c57c093ba262a550a0efe6d02dd18cfcb0fbd8a165b1",
       "origin": "ai"
@@ -595,7 +595,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoEvent6512_P3_D1].content": {
-      "pl": "Wydarzenie Morderstwo w Ekspresie WARP BokGak obejmuje łącznie 15 etapów wraz z fabularnymi.\nWalki wydarzenia zapewniają dodatkowo [Pakiety Rekonstrukcyjne Pasażera] za pierwsze ukończenie każdego etapu (1 raz na walkę).",
+      "pl": "Wydarzenie Morderstwo w Warp Expressie BokGak obejmuje łącznie 15 etapów wraz z fabularnymi.\nWalki wydarzenia zapewniają dodatkowo [Pakiety Rekonstrukcyjne Pasażera] za pierwsze ukończenie każdego etapu (1 raz na walkę).",
       "kr_sha256": "54358250d6db8d8e7a7cf7e6c5b825402c90f38a44968ff72600f27f3cb6b951",
       "en_sha256": "c29a7ad19bea5eec8e8c3b59abe220b5992c4dc6e7aab967aec14dd3209a842d",
       "origin": "ai"
@@ -655,7 +655,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoEvent6512_P8_D1].content": {
-      "pl": "W trakcie wydarzenia dostępny jest poziom Hard Morderstwa w Ekspresie WARP. Odblokowuje się on po ukończeniu etapu 7-36 Głównej Opowieści.",
+      "pl": "W trakcie wydarzenia dostępny jest poziom Hard Morderstwa w Warp Expressie. Odblokowuje się on po ukończeniu etapu 7-36 Głównej Opowieści.",
       "kr_sha256": "73c4d3a92b5cd4ee5baf1afbf4f1766940ccb95e73f868147c5df73fb08ec9ea",
       "en_sha256": "82712d24e0512d6fc13ae3814a1f61ff83f0c72553c3037c4c2e63a4817d6c42",
       "origin": "ai"
@@ -679,13 +679,13 @@
       "origin": "ai"
     },
     "dataList[id=TutoEvent6512_P9_D1].content": {
-      "pl": "Nawet po zakończeniu wydarzenia walki oraz fabułę Morderstwa w Ekspresie WARP możesz w każdej chwili odtworzyć w menu Jazda — [Deviazione] oraz Teatr — [Opowieści Poboczne].",
+      "pl": "Nawet po zakończeniu wydarzenia walki oraz fabułę Morderstwa w Warp Expressie możesz w każdej chwili odtworzyć w menu Jazda — [Deviazione] oraz Teatr — [Opowieści Poboczne].",
       "kr_sha256": "31483a8232ff97bec1ebc552f75c28390a505e37d30dd4d4f8e7bb4f0a6498f6",
       "en_sha256": "a470cdff0fde4a6ecf20c774bd5ec62d4e4d49b2753fda1250f00f3902c0dc0b",
       "origin": "ai"
     },
     "dataList[id=TutoEvent6512_Title].content": {
-      "pl": "Morderstwo w Ekspresie WARP BokGak",
+      "pl": "Morderstwo w Warp Expressie BokGak",
       "kr_sha256": "b4825fdb64b6090c928dbc6094810e65ddf19046ad7ec9fe1385621e80bfb922",
       "en_sha256": "155c1a9cc744f942f2297d09ed06a53c1c4ce756babde00ade1fcc698a011471",
       "origin": "ai"
@@ -1351,13 +1351,13 @@
       "origin": "ai"
     },
     "dataList[id=TutoEvent8502_P11_D1].content": {
-      "pl": "Po zwycięstwie w walce masz niewielką szansę na zdobycie [Lśniącej Próbki Sea Terror], która automatycznie zamienia się na 20 [Próbek Sea Terror].",
+      "pl": "Po zwycięstwie w walce masz niewielką szansę na zdobycie [Lśniącej Próbki Morskiego Postrachu], która automatycznie zamienia się na 20 [Próbek Morskiego Postrachu].",
       "kr_sha256": "fa529c10d0a95b8adfa642cdc50213eaed049f6573db31c4377d3862d4dcc6e5",
       "en_sha256": "0f490f0959a3ee9cce1d116c021976d0f955d814bfb9234a8216253acc4bb05c",
       "origin": "ai"
     },
     "dataList[id=TutoEvent8502_P11_T1].content": {
-      "pl": "Lśniąca Próbka Sea Terror",
+      "pl": "Lśniąca Próbka Morskiego Postrachu",
       "kr_sha256": "3feb1627d669d12ed1e6c1f0c1caf8b80f5f071490cec19639ab95f8c7b94609",
       "en_sha256": "3f076d93cf98674f6a7ce11690889d72485a2ec735b265199ac1b7a4efbd628d",
       "origin": "ai"
@@ -1393,7 +1393,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoEvent8502_P2_D1].content": {
-      "pl": "Tutaj widnieje czas trwania wydarzenia Pielgrzymka dobrej woli. W trakcie wydarzenia ukończenie etapów wydarzenia, Lochów Lustra lub pierwsze od startu wydarzenia ukończenie etapów Głównej Opowieści zapewnia [Próbki Sea Terror].\n※ [Próbek Sea Terror] nie można zdobyć w Lochach Wydobywczych ani w Lustrzanej Kolei Refrakcyjnej.",
+      "pl": "Tutaj widnieje czas trwania wydarzenia Pielgrzymka dobrej woli. W trakcie wydarzenia ukończenie etapów wydarzenia, Lochów Lustra lub pierwsze od startu wydarzenia ukończenie etapów Głównej Opowieści zapewnia [Próbki Morskiego Postrachu].\n※ [Próbek Morskiego Postrachu] nie można zdobyć w Lochach Wydobywczych ani w Lustrzanej Kolei Refrakcyjnej.",
       "kr_sha256": "d93053b04631ef46e3e5133bfbf244a99657875dd74b583385f392d573a40f8a",
       "en_sha256": "72c2211be62ee7dd6caf9e85d0893706a4a43c3400ad28c08f79ec2fd689e6a8",
       "origin": "ai"
@@ -1411,7 +1411,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoEvent8502_P3_D1].content": {
-      "pl": "Wydarzenie Pielgrzymka dobrej woli obejmuje łącznie 14 etapów wraz z fabularnymi.\nWalki wydarzenia zapewniają dodatkowo [Próbki Sea Terror] za pierwsze ukończenie każdego etapu (1 raz na walkę).",
+      "pl": "Wydarzenie Pielgrzymka dobrej woli obejmuje łącznie 14 etapów wraz z fabularnymi.\nWalki wydarzenia zapewniają dodatkowo [Próbki Morskiego Postrachu] za pierwsze ukończenie każdego etapu (1 raz na walkę).",
       "kr_sha256": "a4da643c7f0f70f8c74aa6b22fc9d1aafd1b17716e8c6a0f23fbdf62998c87bd",
       "en_sha256": "db09db81a5dcf6748dc8a2a3c2ae9bcfa98b6e5deab612021c35c4687ea1cced",
       "origin": "ai"
@@ -1423,7 +1423,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoEvent8502_P4_D1].content": {
-      "pl": "Wystawienie premiowanych E.G.O wydarzenia zwiększa liczbę [Próbek Sea Terror] zdobywanych na etapach i w Lochach Lustra.",
+      "pl": "Wystawienie premiowanych E.G.O wydarzenia zwiększa liczbę [Próbek Morskiego Postrachu] zdobywanych na etapach i w Lochach Lustra.",
       "kr_sha256": "3f7c32a0d1b55217028738be947a762d23e89c3029b6c2888e1263aa3812d9c0",
       "en_sha256": "4c70158e98d96d44c3ca3e760290835be3879bd43e2cb95f11b5bac24eb97613",
       "origin": "ai"
@@ -1435,7 +1435,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoEvent8502_P5_D1].content": {
-      "pl": "Wydawaj zdobyte [Próbki Sea Terror] w [Wymianie nagród], aby odbierać rozmaite nagrody.",
+      "pl": "Wydawaj zdobyte [Próbki Morskiego Postrachu] w [Wymianie nagród], aby odbierać rozmaite nagrody.",
       "kr_sha256": "b91956244cbf07d48e45f51911e0e4fbf9034c16952a56c6aaeff5ca6dc1ed74",
       "en_sha256": "aa0849c120c363fe09a047432684cde110e61cc733a74e53413e9c129f71133c",
       "origin": "ai"
@@ -7507,7 +7507,7 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_26_ycgd_08_desc_01].content": {
-      "pl": "Po zwycięstwie w walce masz niewielką szansę na zdobycie [Przepełnionej Żalem Pochwy].\n\nZdobyta [Przepełniona Żalem Pochwa] jest automatycznie zamieniana na 20 [Zakrwawionych Pochew].",
+      "pl": "Po zwycięstwie w walce masz niewielką szansę na zdobycie [Przepełnionej Żalem Pochwy].\n\nZdobyta [Pochwa przesiąknięta żalem] jest automatycznie zamieniana na 20 [Zakrwawionych Pochew].",
       "kr_sha256": "2a7edd6a29a7ad8f1573d362ac9822f2afc48f3de1f904e5735e3de209f1e75a",
       "en_sha256": "b02de6b8780a334a7397be8e03dea9c6d9c8f7b8c81f03b9aefc3ed067de1316",
       "origin": "ai"
@@ -7639,25 +7639,25 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_29_mowe_01_desc_01].content": {
-      "pl": "[Strona wydarzenia Morderstwo w Ekspresie WARP] odblokowuje się po ukończeniu etapu 0-4 Głównej Opowieści. Wejdziesz na nią przez baner wydarzenia w Oknie lub Jeździe.",
+      "pl": "[Strona wydarzenia Morderstwo w Warp Expressie] odblokowuje się po ukończeniu etapu 0-4 Głównej Opowieści. Wejdziesz na nią przez baner wydarzenia w Oknie lub Jeździe.",
       "kr_sha256": "f41ee525fcce7342603d235565bb25c0c7bcfa262ae374cc4088a3b5fc795800",
       "en_sha256": "7d007b32292769eafea76641b5a3a6c6b60d81e77ce1c5ca9ade21d797993513",
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_29_mowe_01_title].content": {
-      "pl": "Morderstwo w Ekspresie WARP",
+      "pl": "Morderstwo w Warp Expressie",
       "kr_sha256": "318990182fc982c44a6bba37ac09862e88c03d83d0e7cbf3fcc7c238e20814ca",
       "en_sha256": "3b0ffebe3a4479ed6d080e22cfdd588937949981eebddfef7079bf342adf51a4",
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_29_mowe_01_title_01].content": {
-      "pl": "Odblokowanie Morderstwa w Ekspresie WARP",
+      "pl": "Odblokowanie Morderstwa w Warp Expressie",
       "kr_sha256": "b82284c420e44d5bc006af1f6fff49697f3349212a4ccfa1d2e4fafe1a61e670",
       "en_sha256": "1c7cf44bc796bc56074c59653805bec4ad99437046eda0648ab9ceede39cb2cb",
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_29_mowe_02_desc_01].content": {
-      "pl": "Tutaj widnieje czas trwania wydarzenia Morderstwo w Ekspresie WARP. W trakcie wydarzenia ukończenie etapów wydarzenia, Lochów Lustra lub pierwsze od startu wydarzenia ukończenie etapów Głównej Opowieści zapewnia [Pakiety Rekonstrukcyjne Pasażera]. ※ [Pakietów Rekonstrukcyjnych Pasażera] nie można zdobyć w Lochach Wydobywczych ani w Lustrzanej Kolei Refrakcyjnej.",
+      "pl": "Tutaj widnieje czas trwania wydarzenia Morderstwo w Warp Expressie. W trakcie wydarzenia ukończenie etapów wydarzenia, Lochów Lustra lub pierwsze od startu wydarzenia ukończenie etapów Głównej Opowieści zapewnia [Pakiety Rekonstrukcyjne Pasażera]. ※ [Pakietów Rekonstrukcyjnych Pasażera] nie można zdobyć w Lochach Wydobywczych ani w Lustrzanej Kolei Refrakcyjnej.",
       "kr_sha256": "731659d663ff46c1ed3859b10bbd7a1b169e4332a7d36dce03dec0b4d900a9b9",
       "en_sha256": "80da388865ad1ece8c5b265ce26f7c95b1e6a1d13a1d2f9e3fa4b2f5f13a12aa",
       "origin": "ai"
@@ -7669,13 +7669,13 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_29_mowe_03_desc_01].content": {
-      "pl": "Morderstwo w Ekspresie WARP obejmuje łącznie 15 etapów wraz z fabularnymi.\nWalki wydarzenia zapewniają dodatkowo [Pakiety Rekonstrukcyjne Pasażera] za pierwsze ukończenie (1 raz).",
+      "pl": "Morderstwo w Warp Expressie obejmuje łącznie 15 etapów wraz z fabularnymi.\nWalki wydarzenia zapewniają dodatkowo [Pakiety Rekonstrukcyjne Pasażera] za pierwsze ukończenie (1 raz).",
       "kr_sha256": "27e86a1734f7177a4c3e64760ca0665c1827d350be8359455826e8cba10fcb95",
       "en_sha256": "62664744d53136956761f00718a69a910859a7e2c0c6059439bcbc8876391a6f",
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_29_mowe_03_desc_02].content": {
-      "pl": "Etapy Morderstwa w Ekspresie WARP zapewniają znacznie więcej [Pakietów Rekonstrukcyjnych Pasażera] niż etapy Głównej Opowieści.",
+      "pl": "Etapy Morderstwa w Warp Expressie zapewniają znacznie więcej [Pakietów Rekonstrukcyjnych Pasażera] niż etapy Głównej Opowieści.",
       "kr_sha256": "ea4a5415e48bf9fa528156e892c7a927fa39f91a836471cc6d2af0b2d364be3c",
       "en_sha256": "8a49d351d5b64a866d2ecd15368dc00d5527df3beb7bf9c9790132c7d8702fc5",
       "origin": "ai"
@@ -7687,7 +7687,7 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_29_mowe_04_desc_01].content": {
-      "pl": "Wystawienie w drużynie Tożsamości i E.G.O wydarzenia Morderstwo w Ekspresie WARP zwiększa liczbę zdobywanych [Pakietów Rekonstrukcyjnych Pasażera].",
+      "pl": "Wystawienie w drużynie Tożsamości i E.G.O wydarzenia Morderstwo w Warp Expressie zwiększa liczbę zdobywanych [Pakietów Rekonstrukcyjnych Pasażera].",
       "kr_sha256": "64f8da0f1f8bac0ff87661d65c7491686baa6f8bc102d07d3a9303618aecf38c",
       "en_sha256": "c939f671b5327ee47f7d77444beebe5d1306d03b5b844894c2a101af2797b359",
       "origin": "ai"
@@ -7723,7 +7723,7 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_29_mowe_07_desc_01].content": {
-      "pl": "Część walk Morderstwa w Ekspresie WARP to Walki Seryjne. W Walkach Seryjnych śmierć sojusznika nie obniża Poczytalności (PP) pozostałych.",
+      "pl": "Część walk Morderstwa w Warp Expressie to Walki Seryjne. W Walkach Seryjnych śmierć sojusznika nie obniża Poczytalności (PP) pozostałych.",
       "kr_sha256": "8c407193a95a7c4678677cba69b117ef1021f2eb1ea806aafb14db022f324452",
       "en_sha256": "4aae2b40d47f5de5104bd6ab7b67d814c5182ef7f1b89a477241eb6e88604712",
       "origin": "ai"
@@ -7747,13 +7747,13 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_29_mowe_09_desc_01].content": {
-      "pl": "Nawet po zakończeniu wydarzenia walki oraz fabułę Morderstwa w Ekspresie WARP możesz w każdej chwili odtworzyć w menu Jazda oraz Teatr — [Opowieści Poboczne].",
+      "pl": "Nawet po zakończeniu wydarzenia walki oraz fabułę Morderstwa w Warp Expressie możesz w każdej chwili odtworzyć w menu Jazda oraz Teatr — [Opowieści Poboczne].",
       "kr_sha256": "3b0fa37e8a42d3f937000ba8d420522a433e6afd9748b5248252909bf47d2766",
       "en_sha256": "b64eab14d13ad89bd4c1579e202cb8397eca19fb3a91584feb492714f8ede9b2",
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_railway2_mainTitle].content": {
-      "pl": "Lustrzana Kolej Refrakcyjna — Linia 2",
+      "pl": "Lustrzana Kolej Refrakcyjna, linia 2",
       "kr_sha256": "fe166b29f5584f5fd48655367d93c499a1ea2cb416e63eda0a258c9a25ff9d90",
       "en_sha256": "f781033a8b9d23e0b5dafc5d395cba8ea472ef2af3a244fa139711969653a8d0",
       "origin": "ai"
@@ -8005,7 +8005,7 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_railway3_title_01].content": {
-      "pl": "Lustrzana Kolej Refrakcyjna — Linia 3",
+      "pl": "Lustrzana Kolej Refrakcyjna, linia 3",
       "kr_sha256": "56505a448d9469638905a56ef8e9f8b942d92b352face9e5def2e2af3e4ea5ed",
       "en_sha256": "d42de9d014b36386c214137b9f5c9d797b5116d320c3349a056bc31fa07a5df0",
       "origin": "ai"
@@ -8329,7 +8329,7 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_railway4_title_01].content": {
-      "pl": "Lustrzana Kolej Refrakcyjna — Linia 4",
+      "pl": "Lustrzana Kolej Refrakcyjna, linia 4",
       "kr_sha256": "bf23fd1d917e107310abd6ae9c17fdbc634c94e0a2d3ad6920975d953641057e",
       "en_sha256": "25abf018ca4ac4ccabfe71630311690c5a5a23459af90717e421382986c862f0",
       "origin": "ai"

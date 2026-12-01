@@ -1,7 +1,7 @@
 {
   "entries": {
     "dataList[id=960101].desc": {
-      "pl": "gdy Lewe Ramię zostaje zniszczone, co turę zyskuje 4 [Reduction]",
+      "pl": "gdy Lewe ramię zostaje zniszczone, co turę zyskuje 4 [Reduction]",
       "kr_sha256": "d177049a9888ff36b9ebf4c1457b08a4f0cf5d110587c511cb7a9bdaf2aa5662",
       "en_sha256": "a6e089f68319acc7d25380db7a784c007a7d695621819e027136ff85d373c1f7",
       "origin": "ai"
@@ -12,7 +12,7 @@
       "en_sha256": "9c26516d2cb5be823d843fcd9269ba4a1160ad9566591a79a543f458e346f132"
     },
     "dataList[id=960102].desc": {
-      "pl": "na początku tury, gdy Wino Wróżek jest na polu, wszystkie Części zyskują 5 [Binding]",
+      "pl": "na początku tury, gdy Wróżkowe Wino jest na polu, wszystkie Części zyskują 5 [Binding]",
       "kr_sha256": "22372d39fc8f45656fea9b198366c0fa0e2add1f5464ceae167568c4da04ba87",
       "en_sha256": "9dbb1b30bedc0726d686b6ae51f5acee2be00f2b804470425506bdde6fffe135",
       "origin": "ai"
@@ -23,7 +23,7 @@
       "en_sha256": "720509af750cc4a2b36b7687af0a4c50b745e9a69898f7cfbdbe9304089d6343"
     },
     "dataList[id=960201].desc": {
-      "pl": "przy 0 HP, nakłada 5 [TipsinessRail] na 3 losowe Tożsamości w następnej turze, a pozostałym Tożsamościom nakłada 5 [ParryingResultDown] w następnej turze\n\nna koniec tury Wino Wróżek znika z pola; Wróżkowy Dżentelmen przywraca 10% HP Core i zyskuje 2 [Enhancement], 2 [Agility] i 2 [Protection] w następnej turze",
+      "pl": "przy 0 HP, nakłada 5 [TipsinessRail] na 3 losowe Tożsamości w następnej turze, a pozostałym Tożsamościom nakłada 5 [ParryingResultDown] w następnej turze\n\nna koniec tury Wróżkowe Wino znika z pola; Wróżkowy Dżentelmen przywraca 10% HP Core i zyskuje 2 [Enhancement], 2 [Agility] i 2 [Protection] w następnej turze",
       "kr_sha256": "c2b7f1748405922fb1801fbe71548d80b5f4747a175ee43b6d2e19f19419f204",
       "en_sha256": "7369cb77627248f87df12d1d8c0b3b7d13209333b6be4abafd4215a248a7105c",
       "origin": "ai"
@@ -34,7 +34,7 @@
       "en_sha256": "7241d6136a309ddf6a1099ed2d7d8486868743cd3f8b2731e062e8e0a13ad2ff"
     },
     "dataList[id=960301].desc": {
-      "pl": "gdy Lewe Ramię zostaje zniszczone, co turę zyskuje 4 [Reduction]",
+      "pl": "gdy Lewe ramię zostaje zniszczone, co turę zyskuje 4 [Reduction]",
       "kr_sha256": "d177049a9888ff36b9ebf4c1457b08a4f0cf5d110587c511cb7a9bdaf2aa5662",
       "en_sha256": "a6e089f68319acc7d25380db7a784c007a7d695621819e027136ff85d373c1f7",
       "origin": "ai"
@@ -56,7 +56,7 @@
       "en_sha256": "37a0b8771236f4e3b1172c37c7831e58305bb2f4caee25feca45a9b96ad15caf"
     },
     "dataList[id=960401].desc": {
-      "pl": "stosuje następujące efekty na Długonogą Wróżkę i Wróżkowego Dżentelmena:\n- na początku tury: zyskuje 1 [Enhancement]\n- na koniec tury: zyskuje 1 [Enhancement] i 1 [AttackDmgUp] w następnej turze (co turę zyskuje o 1 więcej)",
+      "pl": "stosuje następujące efekty na Wróżkę-Długonóżkę i Wróżkowego Dżentelmena:\n- na początku tury: zyskuje 1 [Enhancement]\n- na koniec tury: zyskuje 1 [Enhancement] i 1 [AttackDmgUp] w następnej turze (co turę zyskuje o 1 więcej)",
       "kr_sha256": "102475049868f4efa66f4b9d2615fb70dedb3b661fb33b578235349f5aac00c5",
       "en_sha256": "845ecb500f10020410f923f86a23cf5dd922b091e303c772942cc3837c42cb29",
       "origin": "ai"
@@ -100,7 +100,7 @@
       "en_sha256": "11c86b14fec53c1a92d625f8496d8e24310696782be3d8c435c27b9fdb0cb22e"
     },
     "dataList[id=960504].desc": {
-      "pl": "przy 60% lub mniej HP Core, tura się kończy i wzorzec się zmienia\n- dezaktywuje pasywkę „Wymiarowa Ucieczka”\n- dezaktywuje pasywkę „Uwięziona Wymiarowa Ucieczka”\n- jeżeli żadne ramię nie jest zniszczone, co kilka tur używa potężnej Umiejętności",
+      "pl": "przy 60% lub mniej HP Core, tura się kończy i wzorzec się zmienia\n- dezaktywuje pasywkę „Ucieczka w wymiar”\n- dezaktywuje pasywkę „Ucieczka z wymiaru, który uwięził”\n- jeżeli żadne ramię nie jest zniszczone, co kilka tur używa potężnej Umiejętności",
       "kr_sha256": "f2e00b49d325eceac6b8b32e510d823d59a27c082f3bc6d1bc5077e7f8a2c3bc",
       "en_sha256": "828a79578fc4d7c610e74a601efbfc2c01800bddeb7aa0916f34d708ea51636f",
       "origin": "ai"
@@ -133,7 +133,7 @@
       "en_sha256": "9414c60c3ef8b57ec76ae01ba8cb9cd1e559c094e22ca24c2b9ae49f971aaf96"
     },
     "dataList[id=960801].desc": {
-      "pl": "Minimalna i Maksymalna Szybkość +1 po przejściu przez Nieustannie Wstrząsany Wymiar[TabExplain]",
+      "pl": "Minimalna i Maksymalna Szybkość +1 po przejściu przez Nieustannie Drżący Wymiar[TabExplain]",
       "kr_sha256": "7fbab83bc5551c3cded0d8db0e6ea9e77254f0381e01b6caed52f5c661a7009b",
       "en_sha256": "8fa50429a323b06be55f390007b498a5fb69b6f3f4563d1c0288321a53099061",
       "origin": "ai"
@@ -144,7 +144,7 @@
       "en_sha256": "063249787f1fdd799b3f7a54e6e21d6ad77bb0721dbf46bdcab5a5d4830acd92"
     },
     "dataList[id=960901].desc": {
-      "pl": "zyskuje +1 Moc Monet po przejściu przez Wymiar Emitujący Prąd[TabExplain]",
+      "pl": "zyskuje +1 Moc Monet po przejściu przez Wymiar Tryskający Prądem[TabExplain]",
       "kr_sha256": "e551866cce1350f7176dd6bc7a73aae752f4da7699b03dd00f22543efb5c234f",
       "en_sha256": "dddaefb536a376c054d1590a78f35a68391a6ada0224cb08ce9c3da9a12daae5",
       "origin": "ai"
@@ -375,7 +375,7 @@
       "en_sha256": "242f54ec1a96418ad1600ff385153cf43cbd14d0ab31b4f3f849aeac6c33f70c"
     },
     "dataList[id=961802].desc": {
-      "pl": "po uaktywnieniu Złotego Czasu, zyskuje 2 [Vulnerable] na początku następnej tury",
+      "pl": "po uaktywnieniu Złotej godziny, zyskuje 2 [Vulnerable] na początku następnej tury",
       "kr_sha256": "aa3d05808c6f823f835da896715ddd4cd2fc39fce395d04beb119029199b7245",
       "en_sha256": "10a04f51d52b431e740044cef812f7a1bc8366d6dc7a08b6f6f3633f8e0544d0",
       "origin": "ai"
@@ -606,7 +606,7 @@
       "en_sha256": "9aca948cbd6a7360624a0a031dc82af509d9c479d855e7b9ddd883dc6c0d8c3b"
     },
     "dataList[id=962303].desc": {
-      "pl": "gdy Miotacz Pary zostaje zniszczony, całkowicie traci [Breath] wszystkich Części\npo zniszczeniu Miotacza Pary, za każdym razem, gdy jednostka zyskuje [Breath], zyskuje 1 [Vulnerable] za każde zyskane [Breath]\npo zniszczeniu Miotacza Pary, traci 1 [Breath] przy każdym użyciu Umiejętności ataku",
+      "pl": "gdy Parowy Miotacz zostaje zniszczony, całkowicie traci [Breath] wszystkich Części\npo zniszczeniu Parowego Miotacza, za każdym razem, gdy jednostka zyskuje [Breath], zyskuje 1 [Vulnerable] za każde zyskane [Breath]\npo zniszczeniu Parowego Miotacza, traci 1 [Breath] przy każdym użyciu Umiejętności ataku",
       "kr_sha256": "d4f64d312e1dc50c2b10de4e4f3eab65f6750162bc24cf633bf3072fbb21bdb4",
       "en_sha256": "fcd7902df63f83b04fbeaa4e1cb7d0ff331104d2d72eb5703a7958f3ecf72f9d",
       "origin": "ai"
@@ -639,7 +639,7 @@
       "en_sha256": "04e58a16f82023b390ed1169e528b207db99de4557a42e44a05a8b83d23af847"
     },
     "dataList[id=962306].desc": {
-      "pl": "gdy Miotacz Pary zostanie trafiony, traci 1 [Breath] i 1 Licznik [Breath]",
+      "pl": "gdy Parowy Miotacz zostanie trafiony, traci 1 [Breath] i 1 Licznik [Breath]",
       "kr_sha256": "8dcf2c91ad2145de768c0a3bd8641cc7eabf9050e868b639b4dcf21d4e167fe2",
       "en_sha256": "e71bb5ac6bbc11d8a52be2a5af19e2714b554a4f36620f16ef5b40f81beddfd9",
       "origin": "ai"
@@ -694,7 +694,7 @@
       "en_sha256": "19df7709f86eda17ce94eafac5cf3b505ce70890b14b2dcb0d8447780e2f6e24"
     },
     "dataList[id=962403].desc": {
-      "pl": "przy 15% HP uruchamia następujące efekty:\n- co turę zyskuje 10 [Binding] i 1 [Reduction]\n- nowo przywołane Stare Parasole mają o 30% więcej HP\n- co turę używa „Płacz Szukający Czegoś” lub „Błagalne Jęki”",
+      "pl": "przy 15% HP uruchamia następujące efekty:\n- co turę zyskuje 10 [Binding] i 1 [Reduction]\n- nowo przywołane Stare Parasole mają o 30% więcej HP\n- co turę używa „Płacz, który czegoś szuka” lub „Błagalny płacz”",
       "kr_sha256": "d504cc6b795475a4e6277d95918a5f67019f3e7df5624835c71d227488e2917e",
       "en_sha256": "1f491c3161891add4e77734edd7122c5965317e18a03707a45abf4ed397dd4ee",
       "origin": "ai"

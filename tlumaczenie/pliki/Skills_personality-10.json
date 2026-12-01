@@ -540,7 +540,7 @@
       "origin": "ai"
     },
     "dataList[id=1100903].levelList[level=3].desc": {
-      "pl": "Jeżeli cel ma 10+ [Combustion], Moc Monet +1\nJeżeli jest w stanie Niestabilnego E.G.O, stosuje się jako „Płonący Cios”[TabExplain]\n[WinDuel] Odzyskuje 10 Poczytalności\n[DefeatDuel] Traci 10 Poczytalności",
+      "pl": "Jeżeli cel ma 10+ [Combustion], Moc Monet +1\nJeżeli jest w stanie Niestabilnego E.G.O, stosuje się jako „Płonący cios”[TabExplain]\n[WinDuel] Odzyskuje 10 Poczytalności\n[DefeatDuel] Traci 10 Poczytalności",
       "kr_sha256": "002490b5a90635ccbae3c26a3715dcb6e16884051825c8ee277b2208b31acd3f",
       "en_sha256": "ababb09d2f83428c57122dc5d0d3f84cd0988678481ad37a5a84188e5f024bda",
       "origin": "ai"
@@ -563,7 +563,7 @@
       "origin": "ai"
     },
     "dataList[id=1100903].levelList[level=4].desc": {
-      "pl": "<style=\"highlight\">Moc Monet +1 za każde 7 [Combustion] celu (maks. 2)</style>\nJeżeli jest w stanie Niestabilnego E.G.O, stosuje się jako „Płonący Cios”[TabExplain]\n[WinDuel] Odzyskuje 10 Poczytalności\n[DefeatDuel] Traci 10 Poczytalności",
+      "pl": "<style=\"highlight\">Moc Monet +1 za każde 7 [Combustion] celu (maks. 2)</style>\nJeżeli jest w stanie Niestabilnego E.G.O, stosuje się jako „Płonący cios”[TabExplain]\n[WinDuel] Odzyskuje 10 Poczytalności\n[DefeatDuel] Traci 10 Poczytalności",
       "kr_sha256": "66cde4f3810937984aa6c970c6abeb97610d4b1023bff198889fd60bb27a4937",
       "en_sha256": "03a9953f1888ec3e3fd763c12953d464149e638471c95eaa33350d3a1b25d196",
       "origin": "ai"
@@ -1146,7 +1146,7 @@
       "en_sha256": "ac46d38db0c79c4fc57b0d1e9feaf4f0286241510873e872962433107253abd9"
     },
     "dataList[id=1101104].levelList[level=1].desc": {
-      "pl": "[StartBattle] Przy 15+ [DevyatDimensionalSackSinclair] stosuje się jako „Z-zaraz, muszę coś wyregulować...!” (1 raz na turę)\n[StartBattle] Jeżeli Umiejętność ma się uruchomić, zyskuje Tarczę równą ([DevyatDimensionalSackSinclair]/2)% Maks. HP (maks. 15%, 1 raz na turę)",
+      "pl": "[StartBattle] Przy 15+ [DevyatDimensionalSackSinclair] stosuje się jako „C-chwileczkę, muszę coś naprawić…!” (1 raz na turę)\n[StartBattle] Jeżeli Umiejętność ma się uruchomić, zyskuje Tarczę równą ([DevyatDimensionalSackSinclair]/2)% Maks. HP (maks. 15%, 1 raz na turę)",
       "kr_sha256": "1e8d2599dbd8ba03b654f168eb38ef9ce2f48653afb5cf8d6800c698bf38caa3",
       "en_sha256": "586ef7323345d87437ceb79186da108fdbbcf7cce3784df7b638073fc3a8007c",
       "origin": "ai"
@@ -1157,7 +1157,7 @@
       "en_sha256": "266440fc708a04b3acb657a268853bc4df4e315fa33c5d76f33e8020245802d3"
     },
     "dataList[id=1101104].levelList[level=4].desc": {
-      "pl": "[StartBattle] Przy 15+ [DevyatDimensionalSackSinclair] stosuje się jako „Z-zaraz, muszę coś wyregulować...!” (1 raz na turę)\n[StartBattle] Jeżeli Umiejętność ma się uruchomić, zyskuje Tarczę równą <style=\"highlight\">([DevyatDimensionalSackSinclair])</style>% Maks. HP (maks. <style=\"highlight\">25</style>%, 1 raz na turę)",
+      "pl": "[StartBattle] Przy 15+ [DevyatDimensionalSackSinclair] stosuje się jako „C-chwileczkę, muszę coś naprawić…!” (1 raz na turę)\n[StartBattle] Jeżeli Umiejętność ma się uruchomić, zyskuje Tarczę równą <style=\"highlight\">([DevyatDimensionalSackSinclair])</style>% Maks. HP (maks. <style=\"highlight\">25</style>%, 1 raz na turę)",
       "kr_sha256": "25743f8d44d6ec1502a34a1488b2b09df697a67632b2c260661eae07155b10c7",
       "en_sha256": "b901d0dc61e6a3212e346603cc90078f21437f931b826a49f74a2ae5659dab6a",
       "origin": "ai"
@@ -1421,7 +1421,7 @@
       "origin": "ai"
     },
     "dataList[id=1101204].levelList[level=4].desc": {
-      "pl": "<style=\"highlight\">[StartBattle] Zachowanie Umiejętności zmienia się zależnie od sumy Pełnych Rezonansów Zazdrości:\n- Przy sumie 4+ stosuje „Zwróć z Nawiązką” jako Kontrę\n- Przy sumie 6+ stosuje „Zapisz Wszystkich” jako Kontrę\n(uruchamia się od lewego slotu na panelu; maks. 2 razy na turę)</style>\n[StartBattle] Zyskuje Tarczę równą <style=\"highlight\">30%</style> brakującego HP (1 raz na turę)",
+      "pl": "<style=\"highlight\">[StartBattle] Zachowanie Umiejętności zmienia się zależnie od sumy Pełnych Rezonansów Zazdrości:\n- Przy sumie 4+ stosuje „Odpłacę z procentem” jako Kontrę\n- Przy sumie 6+ stosuje „Zapisz to sobie dobrze” jako Kontrę\n(uruchamia się od lewego slotu na panelu; maks. 2 razy na turę)</style>\n[StartBattle] Zyskuje Tarczę równą <style=\"highlight\">30%</style> brakującego HP (1 raz na turę)",
       "kr_sha256": "70d4f53a3814c0193af828a16459300d5a60403b948c2dfe4a72351307ed28a6",
       "en_sha256": "b74dd2e7e8e2695c8e4ae87cc3281a73dc92cd340e6e5bd2b6f73751c46cc6ca",
       "origin": "ai"
@@ -3402,7 +3402,7 @@
       "origin": "ai"
     },
     "dataList[id=1101701].levelList[level=1].desc": {
-      "pl": "[WhenUse] Zyskuje 1 [Breath]\n[ComboSkill]: Po Rezonansie z Umiejętnościami Fiksera <noparse>Biura Klina</noparse> Don Quixote uruchamia poniższe efekty (1 raz na turę):\n- [WhenUse] Moc Starcia +1\n- [WhenUse] Zyskuje 1 [BattleFieldKnow]\n- [WhenUse] Ponownie używa ostatnią monetę 1 raz",
+      "pl": "[WhenUse] Zyskuje 1 [Breath]\n[ComboSkill]: Po Rezonansie z Umiejętnościami Fiksera <noparse>Biura Klin</noparse> Don Quixote uruchamia poniższe efekty (1 raz na turę):\n- [WhenUse] Moc Starcia +1\n- [WhenUse] Zyskuje 1 [BattleFieldKnow]\n- [WhenUse] Ponownie używa ostatnią monetę 1 raz",
       "kr_sha256": "a214880555a48d9900d9b5c48f001b6a78ee4f77296c20beb583cec28c9723dc",
       "en_sha256": "f2501a1805cfc806ea115da5a33628b60dd84a4dcb8748e2ca77b05a2c7f1047",
       "origin": "ai"
@@ -3431,7 +3431,7 @@
       "origin": "ai"
     },
     "dataList[id=1101701].levelList[level=2].desc": {
-      "pl": "<style=\"highlight\">[WhenUse] Moc Końcowa +1 za każde 4 (suma Mocy [Breath] własnej i Mocy [Vibration] celu) (maks. 2)</style>\n[WhenUse] Zyskuje <style=\"highlight\">2</style> [Breath]\n[ComboSkill]: Po Rezonansie z Umiejętnościami Fiksera <noparse>Biura Klina</noparse> Don Quixote uruchamia poniższe efekty (1 raz na turę):\n- [WhenUse] Moc Starcia +<style=\"highlight\">2</style>\n- [WhenUse] Zyskuje 1 [BattleFieldKnow]\n- [WhenUse] Ponownie używa ostatnią monetę 1 raz",
+      "pl": "<style=\"highlight\">[WhenUse] Moc Końcowa +1 za każde 4 (suma Mocy [Breath] własnej i Mocy [Vibration] celu) (maks. 2)</style>\n[WhenUse] Zyskuje <style=\"highlight\">2</style> [Breath]\n[ComboSkill]: Po Rezonansie z Umiejętnościami Fiksera <noparse>Biura Klin</noparse> Don Quixote uruchamia poniższe efekty (1 raz na turę):\n- [WhenUse] Moc Starcia +<style=\"highlight\">2</style>\n- [WhenUse] Zyskuje 1 [BattleFieldKnow]\n- [WhenUse] Ponownie używa ostatnią monetę 1 raz",
       "kr_sha256": "5632fc5dd08f802daeae795b34e425b8ae7471d44c6c3b2a3a3ee15cb9ebf2e9",
       "en_sha256": "822dc64cc000586a1b6db2f2e9681640ad36df68b3dfc8ce3072e594ce49b541",
       "origin": "ai"
@@ -3460,7 +3460,7 @@
       "origin": "ai"
     },
     "dataList[id=1101701].levelList[level=4].desc": {
-      "pl": "[WhenUse] Moc Końcowa +1 za każde 4 (suma Mocy [Breath] własnej i Mocy [Vibration] celu) (maks. <style=\"highlight\">3</style>)\n[WhenUse] Zyskuje 2 [Breath]\n[ComboSkill]: Po Rezonansie z Umiejętnościami Fiksera <noparse>Biura Klina</noparse> Don Quixote uruchamia poniższe efekty (1 raz na turę):\n- [WhenUse] Moc Starcia +2\n- [WhenUse] Zyskuje 1 [BattleFieldKnow]\n- [WhenUse] Ponownie używa ostatnią monetę 1 raz",
+      "pl": "[WhenUse] Moc Końcowa +1 za każde 4 (suma Mocy [Breath] własnej i Mocy [Vibration] celu) (maks. <style=\"highlight\">3</style>)\n[WhenUse] Zyskuje 2 [Breath]\n[ComboSkill]: Po Rezonansie z Umiejętnościami Fiksera <noparse>Biura Klin</noparse> Don Quixote uruchamia poniższe efekty (1 raz na turę):\n- [WhenUse] Moc Starcia +2\n- [WhenUse] Zyskuje 1 [BattleFieldKnow]\n- [WhenUse] Ponownie używa ostatnią monetę 1 raz",
       "kr_sha256": "d0837b29c6ecf35492ce77f60db1573dcc4c106c033d72cdfd457b59c5f0b8cb",
       "en_sha256": "2d0975976475f633348c19108ddecee19785d7b69fce453054d55e9ec329ae4a",
       "origin": "ai"
@@ -3588,7 +3588,7 @@
       "origin": "ai"
     },
     "dataList[id=1101703].levelList[level=3].desc": {
-      "pl": "[WhenUse] Przy 6+ (suma Mocy [Breath] własnej i Mocy [Vibration] celu) Moc Monet +1\n[WhenUse] Zyskuje 2 [Breath]\n[ComboSkill]: Po Rezonansie z Umiejętnościami Fiksera <noparse>Biura Klina</noparse> Don Quixote uruchamia poniższe efekty (1 raz na turę):\n- [WhenUse] Moc Starcia +1\n- [WhenUse] Zyskuje 1 [BattleFieldKnow]\n- [WhenUse] Zadaje +20% obrażeń",
+      "pl": "[WhenUse] Przy 6+ (suma Mocy [Breath] własnej i Mocy [Vibration] celu) Moc Monet +1\n[WhenUse] Zyskuje 2 [Breath]\n[ComboSkill]: Po Rezonansie z Umiejętnościami Fiksera <noparse>Biura Klin</noparse> Don Quixote uruchamia poniższe efekty (1 raz na turę):\n- [WhenUse] Moc Starcia +1\n- [WhenUse] Zyskuje 1 [BattleFieldKnow]\n- [WhenUse] Zadaje +20% obrażeń",
       "kr_sha256": "ad77d38010c0bc759825bdee4603a4fd136f1dcec6e99fbed168ca910353a2d4",
       "en_sha256": "d179461f0fbdc3b625797e54e632df2ecf543b6d0056f8ce0714f7b5fd781f25",
       "origin": "ai"
@@ -3635,7 +3635,7 @@
       "origin": "ai"
     },
     "dataList[id=1101703].levelList[level=4].desc": {
-      "pl": "[WhenUse] Przy 6+ (suma Mocy [Breath] własnej i Mocy [Vibration] celu) Moc Monet +1\n[WhenUse] Zyskuje 2 [Breath]\n[ComboSkill]: Po Rezonansie z Umiejętnościami Fiksera <noparse>Biura Klina</noparse> Don Quixote uruchamia poniższe efekty (1 raz na turę):\n- [WhenUse] Moc Starcia +<style=\"highlight\">3</style>\n- [WhenUse] Zyskuje 1 [BattleFieldKnow]\n- [WhenUse] Zadaje +<style=\"highlight\">30%</style> obrażeń",
+      "pl": "[WhenUse] Przy 6+ (suma Mocy [Breath] własnej i Mocy [Vibration] celu) Moc Monet +1\n[WhenUse] Zyskuje 2 [Breath]\n[ComboSkill]: Po Rezonansie z Umiejętnościami Fiksera <noparse>Biura Klin</noparse> Don Quixote uruchamia poniższe efekty (1 raz na turę):\n- [WhenUse] Moc Starcia +<style=\"highlight\">3</style>\n- [WhenUse] Zyskuje 1 [BattleFieldKnow]\n- [WhenUse] Zadaje +<style=\"highlight\">30%</style> obrażeń",
       "kr_sha256": "91c6290644e1b36e58607dacd5b6918b74f8fbaa02b72ff040db52ea8aaeb328",
       "en_sha256": "66e3ef31e39eef287e73bfa3e062c8bf937558e598bce55d4549c339b388aafb",
       "origin": "ai"
@@ -3657,7 +3657,7 @@
       "en_sha256": "230e167f8546b9c509d6faf962879b5500c0b3d224bbee807ada00968f565b27"
     },
     "dataList[id=1101704].levelList[level=3].desc": {
-      "pl": "<style=\"highlight\">[StartBattle] Jeżeli cel ma 4+ [WedgeMarkYellow], zamiast tego stosuje „Przebiję cię Szybko i Pewnie” (1 raz na turę; uruchamia się także przy atakach nieopartych)</style>\n[WhenUse] Przy Mocy [Breath] 6 lub wyższej Moc Monet +1\n[OnSucceedEvade] Zyskuje <style=\"highlight\">2</style> [Breath] (3 razy na turę)\n[OnBattleEnd] Jeżeli w tej turze nie zyskała [BattleFieldKnow] efektami Umiejętności, zyskuje 1 [BattleFieldKnow] (1 raz na turę)",
+      "pl": "<style=\"highlight\">[StartBattle] Jeżeli cel ma 4+ [WedgeMarkYellow], zamiast tego stosuje „Przebiję cię szybko i pewnie” (1 raz na turę; uruchamia się także przy atakach nieopartych)</style>\n[WhenUse] Przy Mocy [Breath] 6 lub wyższej Moc Monet +1\n[OnSucceedEvade] Zyskuje <style=\"highlight\">2</style> [Breath] (3 razy na turę)\n[OnBattleEnd] Jeżeli w tej turze nie zyskała [BattleFieldKnow] efektami Umiejętności, zyskuje 1 [BattleFieldKnow] (1 raz na turę)",
       "kr_sha256": "1db4c292794eff6c8849f0f15e0c6eff171cdaad54220c621127aba85e4298d4",
       "en_sha256": "3b76a51d89414877895a28b48915e1e7671a534200a9ee145fafce2506bf2482",
       "origin": "ai"
@@ -3668,7 +3668,7 @@
       "en_sha256": "230e167f8546b9c509d6faf962879b5500c0b3d224bbee807ada00968f565b27"
     },
     "dataList[id=1101704].levelList[level=4].desc": {
-      "pl": "[StartBattle] Jeżeli cel ma 4+ [WedgeMarkYellow], zamiast tego stosuje „Przebiję cię Szybko i Pewnie” (1 raz na turę; uruchamia się także przy atakach nieopartych)\n[WhenUse] Przy Mocy [Breath] 6 lub wyższej Moc Monet +1\n[OnSucceedEvade] Zyskuje 2 [Breath] (3 razy na turę)\n<style=\"highlight\">[OnSucceedEvade] Zyskuje 1 [Agility] w następnej turze (1 raz na turę)</style>\n[OnBattleEnd] Jeżeli w tej turze nie zyskała [BattleFieldKnow] efektami Umiejętności, zyskuje 1 [BattleFieldKnow] (1 raz na turę)",
+      "pl": "[StartBattle] Jeżeli cel ma 4+ [WedgeMarkYellow], zamiast tego stosuje „Przebiję cię szybko i pewnie” (1 raz na turę; uruchamia się także przy atakach nieopartych)\n[WhenUse] Przy Mocy [Breath] 6 lub wyższej Moc Monet +1\n[OnSucceedEvade] Zyskuje 2 [Breath] (3 razy na turę)\n<style=\"highlight\">[OnSucceedEvade] Zyskuje 1 [Agility] w następnej turze (1 raz na turę)</style>\n[OnBattleEnd] Jeżeli w tej turze nie zyskała [BattleFieldKnow] efektami Umiejętności, zyskuje 1 [BattleFieldKnow] (1 raz na turę)",
       "kr_sha256": "da18e1d2a8ddb8ef9598ee1b7bfddf3115e481be4418e37efe0d41ece6ffa59f",
       "en_sha256": "05d47e3146d841a647a4855c9324765f4879c16973f5360122127b5f1d7c6d39",
       "origin": "ai"
@@ -3769,7 +3769,7 @@
       "origin": "ai"
     },
     "dataList[id=1101705].levelList[level=3].desc": {
-      "pl": "Ta Umiejętność traktowana jest jako Umiejętność ataku nawet przy uruchomieniu zamiast Umiejętności obrony; nie podlega efektom zmieniającym Moc obrony, a podlega efektom zmieniającym Moc ataku\nMoc Starcia +1 za każde 2 [WedgeMarkYellow] celu (maks. 4)\n[WhenUse] Przy 6+ (suma Mocy [Breath] własnej i Mocy [Vibration] celu) Moc Monet +1\n[WhenUse] Zyskuje 2 [Breath]\n[ComboSkill]: Po Rezonansie z Umiejętnościami Fiksera <noparse>Biura Klina</noparse> Don Quixote uruchamia poniższe efekty (1 raz na turę):\n- [WhenUse] Moc Starcia +1\n- [WhenUse] Zyskuje 1 [BattleFieldKnow]\n- [WhenUse] Zadaje +20% obrażeń\n[EndSkill] Usuwa cały [WedgeMarkYellow] celu\n[EndSkill] Sojusznik Tożsamości Szef <noparse>Biura Klina</noparse> Outis zyskuje 3 [ComboWedge]",
+      "pl": "Ta Umiejętność traktowana jest jako Umiejętność ataku nawet przy uruchomieniu zamiast Umiejętności obrony; nie podlega efektom zmieniającym Moc obrony, a podlega efektom zmieniającym Moc ataku\nMoc Starcia +1 za każde 2 [WedgeMarkYellow] celu (maks. 4)\n[WhenUse] Przy 6+ (suma Mocy [Breath] własnej i Mocy [Vibration] celu) Moc Monet +1\n[WhenUse] Zyskuje 2 [Breath]\n[ComboSkill]: Po Rezonansie z Umiejętnościami Fiksera <noparse>Biura Klin</noparse> Don Quixote uruchamia poniższe efekty (1 raz na turę):\n- [WhenUse] Moc Starcia +1\n- [WhenUse] Zyskuje 1 [BattleFieldKnow]\n- [WhenUse] Zadaje +20% obrażeń\n[EndSkill] Usuwa cały [WedgeMarkYellow] celu\n[EndSkill] Sojusznik Tożsamości Szef <noparse>Biura Klin</noparse> Outis zyskuje 3 [ComboWedge]",
       "kr_sha256": "5a21a8b9d59bf5e9fc9f340e33272586feabbd3498f7d61a3c58e21aff2ace2c",
       "en_sha256": "c848e3b21acbbab7b308271f4526f803e0224c21668a37c131c52757884a5bf4",
       "origin": "ai"
@@ -3870,7 +3870,7 @@
       "origin": "ai"
     },
     "dataList[id=1101705].levelList[level=4].desc": {
-      "pl": "Ta Umiejętność traktowana jest jako Umiejętność ataku nawet przy uruchomieniu zamiast Umiejętności obrony; nie podlega efektom zmieniającym Moc obrony, a podlega efektom zmieniającym Moc ataku\nMoc Starcia +1 za każde 2 [WedgeMarkYellow] celu (maks. 4)\n[WhenUse] Przy 6+ (suma Mocy [Breath] własnej i Mocy [Vibration] celu) Moc Monet +1\n[WhenUse] Zyskuje 2 [Breath]\n[ComboSkill]: Po Rezonansie z Umiejętnościami Fiksera <noparse>Biura Klina</noparse> Don Quixote uruchamia poniższe efekty (1 raz na turę):\n- [WhenUse] Moc Starcia +<style=\"highlight\">3</style>\n- [WhenUse] Zyskuje 1 [BattleFieldKnow]\n- [WhenUse] Zadaje +<style=\"highlight\">30%</style> obrażeń\n[EndSkill] Usuwa cały [WedgeMarkYellow] celu\n[EndSkill] Sojusznik Tożsamości Szef <noparse>Biura Klina</noparse> Outis zyskuje 3 [ComboWedge]",
+      "pl": "Ta Umiejętność traktowana jest jako Umiejętność ataku nawet przy uruchomieniu zamiast Umiejętności obrony; nie podlega efektom zmieniającym Moc obrony, a podlega efektom zmieniającym Moc ataku\nMoc Starcia +1 za każde 2 [WedgeMarkYellow] celu (maks. 4)\n[WhenUse] Przy 6+ (suma Mocy [Breath] własnej i Mocy [Vibration] celu) Moc Monet +1\n[WhenUse] Zyskuje 2 [Breath]\n[ComboSkill]: Po Rezonansie z Umiejętnościami Fiksera <noparse>Biura Klin</noparse> Don Quixote uruchamia poniższe efekty (1 raz na turę):\n- [WhenUse] Moc Starcia +<style=\"highlight\">3</style>\n- [WhenUse] Zyskuje 1 [BattleFieldKnow]\n- [WhenUse] Zadaje +<style=\"highlight\">30%</style> obrażeń\n[EndSkill] Usuwa cały [WedgeMarkYellow] celu\n[EndSkill] Sojusznik Tożsamości Szef <noparse>Biura Klin</noparse> Outis zyskuje 3 [ComboWedge]",
       "kr_sha256": "a077e24ebfd8e7df51d71c6abb7cee16eab29caf9616fc999a926ebbc1b5227a",
       "en_sha256": "a52341368714a2c144d15a1407c45958271d2c734f010abd52b6d83eaf32db4c",
       "origin": "ai"

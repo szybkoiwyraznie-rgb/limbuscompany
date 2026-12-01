@@ -7,7 +7,7 @@
       "origin": "ai"
     },
     "dataList[id=AaCePcBa].name": {
-      "pl": "Oznaczony",
+      "pl": "Naznaczenie",
       "kr_sha256": "7e8f90bd8ee5bc408867138e5704da86cac544457a56105612663e35710f72f0",
       "en_sha256": "9a2e1f2d2519b988e481b7e4f1188ff69bc4efbb9196d0ab2c9c22b215745eef",
       "origin": "ai"
@@ -127,7 +127,7 @@
       "origin": "ai"
     },
     "dataList[id=AaCePcBl].name": {
-      "pl": "Pojmanie",
+      "pl": "Pochwycenie",
       "kr_sha256": "310da02bd21e76527175e12c38301184c534d8e28d2991f9cdfde02e1a1ad3b6",
       "en_sha256": "1900b478a5860384597f32d4b22c4bfb537daf25016106d3657d44442b183f2b",
       "origin": "ai"
@@ -151,7 +151,7 @@
       "origin": "ai"
     },
     "dataList[id=AaCePcBo].desc": {
-      "pl": "Na początku tury odzyskuje 3 Poczytalności za wartość.\nMaleje przy nieudanym Uniku i użyciu „Ciężaru Poczucia Winy”.\nNa koniec tury przy 0 — Przełamanie.",
+      "pl": "Na początku tury odzyskuje 3 Poczytalności za wartość.\nMaleje przy nieudanym Uniku i użyciu „Ciężaru winy”.\nNa koniec tury przy 0 — Przełamanie.",
       "kr_sha256": "54a36bd6820cc6f9a4e02c6db9723a50f2beee19c834ac5c00e873d2fdad793e",
       "en_sha256": "78a5b43a6c7f4cc9f38c4ce90123980b713a9e5de80cd9d876204311d554844d",
       "origin": "ai"

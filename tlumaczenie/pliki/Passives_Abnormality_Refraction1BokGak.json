@@ -89,7 +89,7 @@
       "en_sha256": "41e68f2cdb3806bb899cb2f3c3d80a2171f37c85b60e8e486742234e4e5f5738"
     },
     "dataList[id=951803].desc": {
-      "pl": "gdy Słup Telekomunikacyjny zostaje Przełamany lub zniszczony, [DogThunder] spada do 0;\nwszystkie Umiejętności ataku Psa Stróżującego Zaułków zostają w tej turze anulowane",
+      "pl": "gdy Słup Telekomunikacyjny zostaje Przełamany lub zniszczony, [DogThunder] spada do 0;\nwszystkie Umiejętności ataku Zaułkowego Psa Stróżującego zostają w tej turze anulowane",
       "kr_sha256": "4414433ccf3e78a9a557b4f5dfc02f4ddd48c64dbf43a9eb7d8ce91470df6285",
       "en_sha256": "3ce2c0a513e6f4c48b5d8ba003ee4c378243681b745b3269c99e880c476256d2",
       "origin": "ai"
@@ -342,7 +342,7 @@
       "en_sha256": "fe8059512243fd7cd6ae039d50038a6859ca35e01bbf1de3cd2f5c6da8697be4"
     },
     "dataList[id=953402].desc": {
-      "pl": "wszystkie jednostki przenoszą 10 [Cycle] na swoje cele przy trafieniu\n(stos przenoszonego [Cycle] rośnie o 5 za każde starcie)\n[Cycle] nie jest przenoszona na jednostkę „Forma, Którą Wypełnia Pustka”, dopóki żyją jego sojusznicy",
+      "pl": "wszystkie jednostki przenoszą 10 [Cycle] na swoje cele przy trafieniu\n(stos przenoszonego [Cycle] rośnie o 5 za każde starcie)\n[Cycle] nie jest przenoszona na jednostkę „Moja Postać Się Opróżnia”, dopóki żyją jego sojusznicy",
       "kr_sha256": "f6ae9100f7143b77403fb12001845d8b57cee9719fc3b4218fee55ff4bfdd146",
       "en_sha256": "89a0fa5d14099429cf469947f902e06587276ed11ae67461dd77919f24e3829a",
       "origin": "ai"

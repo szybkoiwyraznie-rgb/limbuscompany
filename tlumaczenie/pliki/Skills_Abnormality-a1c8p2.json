@@ -443,7 +443,7 @@
       "origin": "ai"
     },
     "dataList[id=113307].levelList[level=1].desc": {
-      "pl": "[CanDuelGuard]\n[BeforeUse] przy 2+ [SupportProtect], uruchamia zamiast tego „Wyższy Heishou - Technika Mao: Objawienie Morza Chmur”\n[WhenUse] zyskuje 1 Poziomu Obrony za każde 5% HP łącznie utracone przez jednostkę w tej walce (maks. 10)\n[WhenUse] do zakończenia tej Umiejętności nie może przejść w Przełamanie od obrażeń",
+      "pl": "[CanDuelGuard]\n[BeforeUse] przy 2+ [SupportProtect], uruchamia zamiast tego „Sekretna technika Gałęzi Mao Heishou: Objawienie Morza Chmur”\n[WhenUse] zyskuje 1 Poziomu Obrony za każde 5% HP łącznie utracone przez jednostkę w tej walce (maks. 10)\n[WhenUse] do zakończenia tej Umiejętności nie może przejść w Przełamanie od obrażeń",
       "kr_sha256": "2c3e187923b759ff7d37e311a3fca33e2ad536b51b1e577ab289ccecc33de13c",
       "en_sha256": "a8e807d3faf84ea276e86cfebc02eb37b3179ae7bf936ad0830d8cea74edacc6",
       "origin": "ai"
@@ -1218,7 +1218,7 @@
       "origin": "ai"
     },
     "dataList[id=115704].levelList[level=1].desc": {
-      "pl": "[WhenUse] przywraca 15 SP\n[WhenUse] jeżeli cel ma 3+ typy negatywnych efektów, Moc Bazowa +1\n[EndSkill] 1 Słoik z najniższym aktualnym HP używa wobec celu Umiejętności „Skaczące Pęknięte Naczynie” (ignoruje Przełamanie)",
+      "pl": "[WhenUse] przywraca 15 SP\n[WhenUse] jeżeli cel ma 3+ typy negatywnych efektów, Moc Bazowa +1\n[EndSkill] 1 Słoik z najniższym aktualnym HP używa wobec celu Umiejętności „Skaczący pęknięty dzban” (ignoruje Przełamanie)",
       "kr_sha256": "ee80569b969055be8a47f6038166a717be02f4b545783320f54c645bcb28894d",
       "en_sha256": "65a95e60e9ef40ee2506c7a6ae30147fa81226a73e974b08f7f440613962c1f6",
       "origin": "ai"

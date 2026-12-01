@@ -34,7 +34,7 @@
       "en_sha256": "7ee53fcd551fe6110cbc9814c3ee5ca453bfbd3d86a01699d68bbdcdb2f4c08f"
     },
     "dataList[id=835002].desc": {
-      "pl": "zmienia wzorzec, gdy [KeptBlood] po raz pierwszy spadnie do 0\nustawia Szybkość jednostki na 10 przy użyciu Umiejętności „Jestem... Księciem... tej Parady...!”",
+      "pl": "zmienia wzorzec, gdy [KeptBlood] po raz pierwszy spadnie do 0\nustawia Szybkość jednostki na 10 przy użyciu Umiejętności „Jestem… księciem… tej parady…!”",
       "kr_sha256": "2285a45795ab820faae016c712de449b99e14c21f176116a6c5abad0a62056d9",
       "en_sha256": "d40277c0198d8ec4a74b6885013830256679af4d106117bc55fa1f43de29fc15",
       "origin": "ai"

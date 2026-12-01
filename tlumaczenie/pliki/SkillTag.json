@@ -235,7 +235,7 @@
       "origin": "ai"
     },
     "dataList[id=OnBattleEnd].name": {
-      "pl": "[Koniec Walki]",
+      "pl": "[Koniec walki]",
       "kr_sha256": "7855de9bb5f59e018da11878222bf4fce3e48ee43f603a2216818f93da043bbd",
       "en_sha256": "0143e2b21fd81c276d283448eff0ebe402e8a1eae3400b8238a3d9e653b8442c",
       "origin": "ai"

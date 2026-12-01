@@ -78,7 +78,7 @@
       "en_sha256": "b955f0d50bc9a122d9f2231c3d0feaad7db90f67af6a4d7052d12bd807e56dd3"
     },
     "dataList[id=9020902].desc": {
-      "pl": "na Początku tury, przy HP równym 50% lub mniej, poświęca losowego Niegodziwego Mnicha Obrzędu Śmierci, by przywrócić HP równe (10% Maks. HP tej jednostki + 50% Maks. HP poświęconej jednostki), przywraca 25 SP i dochodzi do siebie z Przełamania (1 raz na turę)",
+      "pl": "na Początku tury, przy HP równym 50% lub mniej, poświęca losowego Nikczemnego Mnicha Śmiertelnego Rytu, by przywrócić HP równe (10% Maks. HP tej jednostki + 50% Maks. HP poświęconej jednostki), przywraca 25 SP i dochodzi do siebie z Przełamania (1 raz na turę)",
       "kr_sha256": "b507ec9a7c84a0a87e341c5c18ea52ce82672fa4ddb9a043378771b887371650",
       "en_sha256": "53d6c3f5e60bfbe5c46744092f0ef50793e0624730c6eba267ed6d5bb4c6bdcb",
       "origin": "ai"

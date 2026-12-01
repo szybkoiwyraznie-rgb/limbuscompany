@@ -385,13 +385,13 @@
       "origin": "ai"
     },
     "dataList[id=FutureEyeOff].desc": {
-      "pl": "- Maks. stosów: 30\n- Umiejętności ataku zadają -20% obrażeń\n- Wszystkie Monety Umiejętności zużywających Pocisk Przyspieszenia stają się Niezniszczalnymi Monetami\n- Na początku tury rośnie o 10\n- Przy 30 stosach zamienia się w „Oko Prekognicji”",
+      "pl": "- Maks. stosów: 30\n- Umiejętności ataku zadają -20% obrażeń\n- Wszystkie Monety Umiejętności zużywających Pocisk Przyspieszenia stają się Niezniszczalnymi Monetami\n- Na początku tury rośnie o 10\n- Przy 30 stosach zamienia się w „Oko przewidywania”",
       "kr_sha256": "9bdc5aa8ff858d111a26f76cfa6199b891a82a61b41ab7ba9ea4d554b6c2040d",
       "en_sha256": "10c3f89938ef56a079160ba4aab81fb1bcf88f1bb580aaba7f74c90dc36bc0a5",
       "origin": "ai"
     },
     "dataList[id=FutureEyeOff].name": {
-      "pl": "Oko Prekognicji - Przegrzanie",
+      "pl": "Oko przewidywania - Przegrzanie",
       "kr_sha256": "c09ead32f25b688fda591925676aaabdbd6c3bedc413770cb81d3a857f47c6b8",
       "en_sha256": "c4e196eda44ba1a4e99e825ddcb4997bc2d1489b8a9eea2344dff6b045e0ba23",
       "origin": "ai"
@@ -409,7 +409,7 @@
       "origin": "ai"
     },
     "dataList[id=FutureEyeOn].name": {
-      "pl": "Oko Prekognicji",
+      "pl": "Oko przewidywania",
       "kr_sha256": "d12dd170addfc19bb7d7c5a860d16054c495e1c67b16439c51da54ada7a4ae71",
       "en_sha256": "8f945d161c1ac8fd71f0709f48d5ea22dd68c46423bf8f42ec400ed656e64aa8",
       "origin": "ai"
@@ -715,13 +715,13 @@
       "origin": "ai"
     },
     "dataList[id=LivingSpecimenTheRings].desc": {
-      "pl": "- Przechodzi w stan „Unieruchomienia”, w którym buffy, HP i Poczytalność nie mogą się zmieniać. Tworzy Teatr Ciała połączony z tą postacią",
+      "pl": "- Przechodzi w stan „Unieruchomienia”, w którym buffy, HP i Poczytalność nie mogą się zmieniać. Tworzy Teatr Ciał połączony z tą postacią",
       "kr_sha256": "4e52102dcee47f37efc125e7a0d360042fbb3631a834e75e9e6a22e68b258025",
       "en_sha256": "cc151c5f9a5f5f36c8995a2483644d0e2ba6f4eb16f35d4bfe9aebddfb901154",
       "origin": "ai"
     },
     "dataList[id=LivingSpecimenTheRings].name": {
-      "pl": "Teatr Ciała",
+      "pl": "Teatr Ciał",
       "kr_sha256": "ac8b6041dda54d4d0468b4656a60cc7e8820b907cc52d8781b690617c9473231",
       "en_sha256": "ce3ab2a81920d0c8f2c427d7cfa3fe5e294a0b6d5e175787a24f11984f13d1eb",
       "origin": "ai"
@@ -739,7 +739,7 @@
       "origin": "ai"
     },
     "dataList[id=LookingFuture].name": {
-      "pl": "Przyspieszająca Przyszłość",
+      "pl": "Przyspieszająca przyszłość",
       "kr_sha256": "e9e1aefe3c5c0eb6ecf389f849004dc58b324d3ebdef9fe80132573f352ca4db",
       "en_sha256": "4631a3a8bab65cdc8ee21e01c4a40ea90b46cd486611d8ce2bae2f0864544952",
       "origin": "ai"
@@ -757,7 +757,7 @@
       "origin": "ai"
     },
     "dataList[id=LvDownLittleFingerBossTwo].name": {
-      "pl": "Rana Ostrza Gwiazdy Tiansha [天殺星傷]",
+      "pl": "Rana gwiazdy niebobójczej",
       "kr_sha256": "c0e65f504277092120ddfb387a92696d42d32f309819ed24400c982b5ce0c69c",
       "en_sha256": "ed15ed3ec4c7bff25fb2413aeb2f59c0837ea2c6d16446568ab58978dbb4169b",
       "origin": "ai"
@@ -775,7 +775,7 @@
       "origin": "ai"
     },
     "dataList[id=LvUpFireFly].name": {
-      "pl": "Wzrost Dostrojenia E.G.O",
+      "pl": "Wzrost dostrojenia E.G.O",
       "kr_sha256": "87ec11f3632539837fa512f9d6ba96def7f38df6037d1c6339ea0e318d471c18",
       "en_sha256": "0a87812802173559dc36159fd9ba9b7af832501ba7e6a20233d4ac82d8095402",
       "origin": "ai"
@@ -805,7 +805,7 @@
       "origin": "ai"
     },
     "dataList[id=LvUpHohenheimBigBird].name": {
-      "pl": "Wzrost Dostrojenia E.G.O",
+      "pl": "Wzrost dostrojenia E.G.O",
       "kr_sha256": "87ec11f3632539837fa512f9d6ba96def7f38df6037d1c6339ea0e318d471c18",
       "en_sha256": "0a87812802173559dc36159fd9ba9b7af832501ba7e6a20233d4ac82d8095402",
       "origin": "ai"
@@ -1117,7 +1117,7 @@
       "origin": "ai"
     },
     "dataList[id=ObservationTheRings].desc": {
-      "pl": "- Podstawowy Poziom Ataku -20\n- Podstawowy Poziom Obrony -20\n- Funkcje wycofania Grzeszników i jednostek wsparcia nie działają\n- Jeżeli Uczeń z Serdecznego Palca jest gotów do walki, na początku tury zyskuje 7 Ochrony",
+      "pl": "- Podstawowy Poziom Ataku -20\n- Podstawowy Poziom Obrony -20\n- Funkcje wycofania Grzeszników i jednostek wsparcia nie działają\n- Jeżeli Uczennica Serdecznego Palca jest gotów do walki, na początku tury zyskuje 7 Ochrony",
       "kr_sha256": "a47604acc4bbfda9374a996c1b2e1a707c2618e5a96b152ea50c2e0fce48106d",
       "en_sha256": "8acbdf181ec8877e034ec4a1c5dea4d931b74ee5483fc46ce376eddfc61ed2f3",
       "origin": "ai"
@@ -1165,7 +1165,7 @@
       "origin": "ai"
     },
     "dataList[id=ObsessionAndGreed].name": {
-      "pl": "Shin (心) - Valencina",
+      "pl": "Shin - Valencina",
       "kr_sha256": "cfbbb8c149a75140dbd1af4a5379863a1beef2076197cb2905e107752e810f23",
       "en_sha256": "dfb51ba97442b5203ef6e5fca94d9250176c8d3e2359db308f9169b2fa95c5d1",
       "origin": "ai"
@@ -1249,7 +1249,7 @@
       "origin": "ai"
     },
     "dataList[id=ReinforcedTattooSpider].name": {
-      "pl": "Środkowy - Tatuaż urazy [<s>Wielki Brat</s>]",
+      "pl": "Środkowy - Tatuaż urazy [<s>Wielki brat</s>]",
       "kr_sha256": "cf454dfb7359c96848a45f8c72e3148bff554739564c37e854bcdae6bc7a681b",
       "en_sha256": "9f8f64d91565a1a70f99c99524b2b94d89de89da8221d9e24a22cb153444c4af",
       "origin": "ai"
@@ -1603,7 +1603,7 @@
       "origin": "ai"
     },
     "dataList[id=RyoshuParrySojiThree].desc": {
-      "pl": "- Zadaje i otrzymuje +20% obrażeń od i wobec Piastuna z Małego Palca; po wygranym Starciu zadaje Piastunowi z Małego Palca 5 obrażeń Poczytalności\n- Przy otrzymaniu obrażeń, które przełamałyby ją, nie zostaje przełamana i usuwa dany Próg Przełamania; w następnej turze zyskuje 1 Wzrost Mocy Ataku\n- W tej walce po użyciu Umiejętności zyskuje +1 Zasób E.G.O Grzechu tej Umiejętności i +1 losowy Zasób E.G.O najmniej posiadanego Grzechu (2 razy na turę)\n- Wycofanie niemożliwe (w tym sojuszników)",
+      "pl": "- Zadaje i otrzymuje +20% obrażeń od i wobec Ojca Małego Palca; po wygranym Starciu zadaje Ojcu Małego Palca 5 obrażeń Poczytalności\n- Przy otrzymaniu obrażeń, które przełamałyby ją, nie zostaje przełamana i usuwa dany Próg Przełamania; w następnej turze zyskuje 1 Wzrost Mocy Ataku\n- W tej walce po użyciu Umiejętności zyskuje +1 Zasób E.G.O Grzechu tej Umiejętności i +1 losowy Zasób E.G.O najmniej posiadanego Grzechu (2 razy na turę)\n- Wycofanie niemożliwe (w tym sojuszników)",
       "kr_sha256": "c583b067e7251a39eba200f3851b77ef0579f4aacb7038005d6035defe0d9a96",
       "en_sha256": "2a6eff7c68e5672b34a28f9a6e463990052efc9765c3da4294db1fae11c5d067",
       "origin": "ai"
@@ -1621,7 +1621,7 @@
       "origin": "ai"
     },
     "dataList[id=RyoshuParrySojiTwo].desc": {
-      "pl": "- Zadaje i otrzymuje +20% obrażeń od i wobec Piastuna z Małego Palca; po wygranym Starciu zadaje Piastunowi z Małego Palca 5 obrażeń Poczytalności\n- Przy otrzymaniu obrażeń, które przełamałyby ją, nie zostaje przełamana i usuwa dany Próg Przełamania; w następnej turze zyskuje 1 Wzrost Mocy Ataku\n- Wycofanie niemożliwe",
+      "pl": "- Zadaje i otrzymuje +20% obrażeń od i wobec Ojca Małego Palca; po wygranym Starciu zadaje Ojcu Małego Palca 5 obrażeń Poczytalności\n- Przy otrzymaniu obrażeń, które przełamałyby ją, nie zostaje przełamana i usuwa dany Próg Przełamania; w następnej turze zyskuje 1 Wzrost Mocy Ataku\n- Wycofanie niemożliwe",
       "kr_sha256": "61b8e104a154620d551d8482bb60c4f41da5b611f8b6eeff2455d1231c1c53f6",
       "en_sha256": "4aec49553bb537bf65ff03504a0ea5dde97e6fa3ab631bcab96f14aa44a0bf5a",
       "origin": "ai"
@@ -1639,7 +1639,7 @@
       "origin": "ai"
     },
     "dataList[id=RyoshuParrySojiWe].desc": {
-      "pl": "- Liczba Slotów Umiejętności +3\nZadaje +50% obrażeń Piastunowi z Małego Palca\n- W tej walce po użyciu Umiejętności zyskuje +1 Zasób E.G.O Grzechu tej Umiejętności i +1 losowy Zasób E.G.O najmniej posiadanego Grzechu (2 razy na turę)\n- Wycofanie niemożliwe",
+      "pl": "- Liczba Slotów Umiejętności +3\nZadaje +50% obrażeń Ojcu Małego Palca\n- W tej walce po użyciu Umiejętności zyskuje +1 Zasób E.G.O Grzechu tej Umiejętności i +1 losowy Zasób E.G.O najmniej posiadanego Grzechu (2 razy na turę)\n- Wycofanie niemożliwe",
       "kr_sha256": "b665e8bcc3615343213730b87e6973473b448868c3096310d75af46b515e0318",
       "en_sha256": "dad04a539bd189c6323c2e48e578e33f0450a160bb6f9f18ae978540d43c9d47",
       "origin": "ai"
@@ -1717,7 +1717,7 @@
       "origin": "ai"
     },
     "dataList[id=SignAwakenSinclair].name": {
-      "pl": "Znak - Manifestacja Przyszłości",
+      "pl": "Znak - Objawienie Przyszłości",
       "kr_sha256": "c88ab6607d3e939ae5d9e24ea884ce13d53138a5816b13754d193fb2db6c91f8",
       "en_sha256": "4d2c888184098e01471e433a312bee98af1d21d5f11d7c9cd9a0301a9974fee4",
       "origin": "ai"
@@ -1807,7 +1807,7 @@
       "origin": "ai"
     },
     "dataList[id=SpecimenTheRings].desc": {
-      "pl": "Walka kończy się porażką, gdy wszyscy Grzesznicy i jednostki wsparcia przechodzą w Teatr Ciała",
+      "pl": "Walka kończy się porażką, gdy wszyscy Grzesznicy i jednostki wsparcia przechodzą w Teatr Ciał",
       "kr_sha256": "b5c19cf5c8319db74e8fb2283023a98e61ef14d9c263760e06e1230290a56ed3",
       "en_sha256": "de179b718e20d532d3e62e733c5be9cf50026cb799263a9bc9400b9dcca9c93b",
       "origin": "ai"
@@ -1843,7 +1843,7 @@
       "origin": "ai"
     },
     "dataList[id=TeachersPrey].desc": {
-      "pl": "Szybkość zostaje zablokowana na 1; wszystkie Umiejętności ataku „Piastuna z Kciuka - Valenciny” celują w tę jednostkę",
+      "pl": "Szybkość zostaje zablokowana na 1; wszystkie Umiejętności ataku „Ojca Kciuka - Valenciny” celują w tę jednostkę",
       "kr_sha256": "53da7933d9b30beafbb07f3f034577858d89b0336b87e9b88150208377ffe110",
       "en_sha256": "b4d1324bcaf0c3b8f6f47e424fa27a938aeb67c40c108045a9f1c88b3fde115e",
       "origin": "ai"
@@ -1927,7 +1927,7 @@
       "origin": "ai"
     },
     "dataList[id=VengeanceBookSpider].desc": {
-      "pl": "Gdy Piastun ze Środkowego Palca - Matthias albo Uczeń ze Środkowego Palca - Kira trafi Umiejętnością cel z tym efektem, odzyskuje 7 Poczytalności (1 raz na Umiejętność)",
+      "pl": "Gdy Ojciec Środkowego Palca - Matthias albo Uczeń Środkowego Palca - Kira trafi Umiejętnością cel z tym efektem, odzyskuje 7 Poczytalności (1 raz na Umiejętność)",
       "kr_sha256": "7be330a43d5f0a5ca0f1ec8a602c2d8740d87ca44c02c2c19725a64960572dde",
       "en_sha256": "8065c2fa30b6f177fed7195a0b3afea010520e8873787234d2686a49267558c7",
       "origin": "ai"
@@ -1993,7 +1993,7 @@
       "origin": "ai"
     },
     "dataList[id=WillAwakenSinclair].name": {
-      "pl": "Shin (心) - Pewien Sinclair",
+      "pl": "Shin - Pewien Sinclair",
       "kr_sha256": "63403dfaccb0db0f81dfc7932dd3e44cbe118a7c202f0f7f21f8d3c12de54f86",
       "en_sha256": "f3910a1a52a39937dbb918a84ae679b654ca723001b2e8cdbaab992a6d2f0d95",
       "origin": "ai"

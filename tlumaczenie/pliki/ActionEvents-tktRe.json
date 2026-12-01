@@ -55,7 +55,7 @@
       "origin": "ai"
     },
     "dataList[id=10815].options[#0].messageDesc": {
-      "pl": "Test z Przewagą Żądzy i Lenistwa. Sukces daje podarunek E.G.O bez atrybutu.",
+      "pl": "Test z ułatwieniem (Żądza · Lenistwo). Sukces: otrzymujesz E.G.O Gift (uniwersalny)",
       "kr_sha256": "f008592839bd495589e4e78e473941692ca572613ad0174dc65a5e04a6bc3e2a",
       "en_sha256": "60b79ee3c6bdd22a2e99134670b3e7914c48b6136369ddf5bff1600023fbd788",
       "origin": "ai"
@@ -133,7 +133,7 @@
       "origin": "ai"
     },
     "dataList[id=10816].options[#2].messageDesc": {
-      "pl": "Wybierz, by zdobyć podarunek E.G.O Drgania",
+      "pl": "Po wyborze otrzymujesz E.G.O Gift (Drżenie)",
       "kr_sha256": "4effa1eb79c81a5ca004a21af136d7c906727a508cae8a1a12af373088371f9a",
       "en_sha256": "0645d8596b18d8f13a09837141505e399c0850184547dd0c5ba8b1efbbd4f0ac",
       "origin": "ai"

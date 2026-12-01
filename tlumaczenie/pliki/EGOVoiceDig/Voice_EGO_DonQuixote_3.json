@@ -7,7 +7,7 @@
       "origin": "ai"
     },
     "dataList[id=battle_awaken_20301_1].dlg": {
-      "pl": "Galopuj, Rocinante! Sprawiedliwość zwycięży!",
+      "pl": "Galopuj, Rosynant! Sprawiedliwość zwycięży!",
       "kr_sha256": "f5eb6f295553213b24f25b75da3a49712e5e56a4ba69bd8e3de01e7dca831213",
       "en_sha256": "f70e364b8813675289effb987c851e38af22b708695cafdfa6640954c933a899",
       "origin": "ai"
@@ -19,7 +19,7 @@
       "origin": "ai"
     },
     "dataList[id=battle_awaken_20301_2].dlg": {
-      "pl": "Naprzód, Rocinante! Raz za razem, dopóki sen nie znajdzie się w naszym zasięgu!",
+      "pl": "Naprzód, Rosynant! Raz za razem, dopóki sen nie znajdzie się w naszym zasięgu!",
       "kr_sha256": "ba6f2f6211ae187487325c17240278694c3050ca2c581ed43a9a52d6fe08ba3e",
       "en_sha256": "729f108951004b7d8ef11abce18c8e765009aea01658f506498cfafde2d7af2c",
       "origin": "ai"
@@ -115,7 +115,7 @@
       "origin": "ai"
     },
     "dataList[id=battle_awaken_20309_1].dlg": {
-      "pl": "<i>ARCANA SLAVE!</i>",
+      "pl": "<i>Arcana Slave!</i>",
       "kr_sha256": "f4e98db26bb75bd473ea5e85bd4434cee5ca62357953c5a53c565a7aaa8c88d9",
       "en_sha256": "cb9867c33dd79d98917e81804a649b0d8c09852f95c3b0505ab63953e3feea1c",
       "origin": "ai"

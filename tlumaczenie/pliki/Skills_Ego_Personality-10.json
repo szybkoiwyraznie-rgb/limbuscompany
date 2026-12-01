@@ -181,7 +181,7 @@
       "en_sha256": "ee4b4532f4c4fc3628b33c3cfab34ee318fbbbde4d382b70c3f0649a5de39294"
     },
     "dataList[id=2100511].levelList[level=1].abName": {
-      "pl": "Prorok Skóry",
+      "pl": "Prorok ze Skóry",
       "kr_sha256": "07abae8db0facb76f4dbe5f2d3d59136ab72c6e402c2f3de3ceb224536d1e9c1",
       "en_sha256": "868833435b84a114a9d401c0932e200e0dbb20e164e88edb1ef1bc6d917d0643",
       "origin": "ai"
@@ -204,7 +204,7 @@
       "en_sha256": "61456c3ba4db5db7414a046a471fd6aee7719e68ce26e4f94664a0dbc9013ab7"
     },
     "dataList[id=2100511].levelList[level=3].abName": {
-      "pl": "Prorok Skóry",
+      "pl": "Prorok ze Skóry",
       "kr_sha256": "07abae8db0facb76f4dbe5f2d3d59136ab72c6e402c2f3de3ceb224536d1e9c1",
       "en_sha256": "868833435b84a114a9d401c0932e200e0dbb20e164e88edb1ef1bc6d917d0643",
       "origin": "ai"
@@ -233,7 +233,7 @@
       "en_sha256": "61456c3ba4db5db7414a046a471fd6aee7719e68ce26e4f94664a0dbc9013ab7"
     },
     "dataList[id=2100511].levelList[level=4].abName": {
-      "pl": "Prorok Skóry",
+      "pl": "Prorok ze Skóry",
       "kr_sha256": "07abae8db0facb76f4dbe5f2d3d59136ab72c6e402c2f3de3ceb224536d1e9c1",
       "en_sha256": "868833435b84a114a9d401c0932e200e0dbb20e164e88edb1ef1bc6d917d0643",
       "origin": "ai"
@@ -268,7 +268,7 @@
       "en_sha256": "61456c3ba4db5db7414a046a471fd6aee7719e68ce26e4f94664a0dbc9013ab7"
     },
     "dataList[id=2100521].levelList[level=1].abName": {
-      "pl": "Prorok Skóry",
+      "pl": "Prorok ze Skóry",
       "kr_sha256": "07abae8db0facb76f4dbe5f2d3d59136ab72c6e402c2f3de3ceb224536d1e9c1",
       "en_sha256": "868833435b84a114a9d401c0932e200e0dbb20e164e88edb1ef1bc6d917d0643",
       "origin": "ai"
@@ -297,7 +297,7 @@
       "en_sha256": "61456c3ba4db5db7414a046a471fd6aee7719e68ce26e4f94664a0dbc9013ab7"
     },
     "dataList[id=2100521].levelList[level=3].abName": {
-      "pl": "Prorok Skóry",
+      "pl": "Prorok ze Skóry",
       "kr_sha256": "07abae8db0facb76f4dbe5f2d3d59136ab72c6e402c2f3de3ceb224536d1e9c1",
       "en_sha256": "868833435b84a114a9d401c0932e200e0dbb20e164e88edb1ef1bc6d917d0643",
       "origin": "ai"
@@ -332,7 +332,7 @@
       "en_sha256": "61456c3ba4db5db7414a046a471fd6aee7719e68ce26e4f94664a0dbc9013ab7"
     },
     "dataList[id=2100521].levelList[level=4].abName": {
-      "pl": "Prorok Skóry",
+      "pl": "Prorok ze Skóry",
       "kr_sha256": "07abae8db0facb76f4dbe5f2d3d59136ab72c6e402c2f3de3ceb224536d1e9c1",
       "en_sha256": "868833435b84a114a9d401c0932e200e0dbb20e164e88edb1ef1bc6d917d0643",
       "origin": "ai"
@@ -367,7 +367,7 @@
       "en_sha256": "61456c3ba4db5db7414a046a471fd6aee7719e68ce26e4f94664a0dbc9013ab7"
     },
     "dataList[id=2100611].levelList[level=1].abName": {
-      "pl": "Szlochająca Ropucha",
+      "pl": "Zapłakana Ropucha",
       "kr_sha256": "123640286422e5594e004103cc561e2f9dda7b7c4f76a3cd941484b0c097a0fe",
       "en_sha256": "f77301ee2ec147ec7b5f0c99f40d4450782c11c8c3dd51d78210d6c6c5197f3d",
       "origin": "ai"
@@ -408,7 +408,7 @@
       "en_sha256": "f2633adbcf823e95e999d13820b36808ab6d7d0b0e2487305e6a15425c9b6f8e"
     },
     "dataList[id=2100611].levelList[level=3].abName": {
-      "pl": "Szlochająca Ropucha",
+      "pl": "Zapłakana Ropucha",
       "kr_sha256": "123640286422e5594e004103cc561e2f9dda7b7c4f76a3cd941484b0c097a0fe",
       "en_sha256": "f77301ee2ec147ec7b5f0c99f40d4450782c11c8c3dd51d78210d6c6c5197f3d",
       "origin": "ai"
@@ -443,7 +443,7 @@
       "en_sha256": "f2633adbcf823e95e999d13820b36808ab6d7d0b0e2487305e6a15425c9b6f8e"
     },
     "dataList[id=2100611].levelList[level=4].abName": {
-      "pl": "Szlochająca Ropucha",
+      "pl": "Zapłakana Ropucha",
       "kr_sha256": "123640286422e5594e004103cc561e2f9dda7b7c4f76a3cd941484b0c097a0fe",
       "en_sha256": "f77301ee2ec147ec7b5f0c99f40d4450782c11c8c3dd51d78210d6c6c5197f3d",
       "origin": "ai"
@@ -478,7 +478,7 @@
       "en_sha256": "f2633adbcf823e95e999d13820b36808ab6d7d0b0e2487305e6a15425c9b6f8e"
     },
     "dataList[id=2100621].levelList[level=1].abName": {
-      "pl": "Szlochająca Ropucha",
+      "pl": "Zapłakana Ropucha",
       "kr_sha256": "123640286422e5594e004103cc561e2f9dda7b7c4f76a3cd941484b0c097a0fe",
       "en_sha256": "f77301ee2ec147ec7b5f0c99f40d4450782c11c8c3dd51d78210d6c6c5197f3d",
       "origin": "ai"
@@ -519,7 +519,7 @@
       "en_sha256": "f2633adbcf823e95e999d13820b36808ab6d7d0b0e2487305e6a15425c9b6f8e"
     },
     "dataList[id=2100621].levelList[level=3].abName": {
-      "pl": "Szlochająca Ropucha",
+      "pl": "Zapłakana Ropucha",
       "kr_sha256": "123640286422e5594e004103cc561e2f9dda7b7c4f76a3cd941484b0c097a0fe",
       "en_sha256": "f77301ee2ec147ec7b5f0c99f40d4450782c11c8c3dd51d78210d6c6c5197f3d",
       "origin": "ai"
@@ -560,7 +560,7 @@
       "en_sha256": "f2633adbcf823e95e999d13820b36808ab6d7d0b0e2487305e6a15425c9b6f8e"
     },
     "dataList[id=2100621].levelList[level=4].abName": {
-      "pl": "Szlochająca Ropucha",
+      "pl": "Zapłakana Ropucha",
       "kr_sha256": "123640286422e5594e004103cc561e2f9dda7b7c4f76a3cd941484b0c097a0fe",
       "en_sha256": "f77301ee2ec147ec7b5f0c99f40d4450782c11c8c3dd51d78210d6c6c5197f3d",
       "origin": "ai"
@@ -607,7 +607,7 @@
       "en_sha256": "f2633adbcf823e95e999d13820b36808ab6d7d0b0e2487305e6a15425c9b6f8e"
     },
     "dataList[id=2100711].levelList[level=1].abName": {
-      "pl": "Cierpiący Miś",
+      "pl": "Obolały Miś",
       "kr_sha256": "14a99a294e85474d72b219c4567635c518c8f8f04550f8c0af82caeef9548763",
       "en_sha256": "e059ad99b03a0630085070ef60ca7e23f9dd2731d3b0d72e01863e3cfd1f0bd9",
       "origin": "ai"
@@ -642,7 +642,7 @@
       "en_sha256": "8ba182266467481bf5c28c044081e5b291d3463e121c918ee10aa699d83361b4"
     },
     "dataList[id=2100711].levelList[level=3].abName": {
-      "pl": "Cierpiący Miś",
+      "pl": "Obolały Miś",
       "kr_sha256": "14a99a294e85474d72b219c4567635c518c8f8f04550f8c0af82caeef9548763",
       "en_sha256": "e059ad99b03a0630085070ef60ca7e23f9dd2731d3b0d72e01863e3cfd1f0bd9",
       "origin": "ai"
@@ -683,7 +683,7 @@
       "en_sha256": "8ba182266467481bf5c28c044081e5b291d3463e121c918ee10aa699d83361b4"
     },
     "dataList[id=2100711].levelList[level=4].abName": {
-      "pl": "Cierpiący Miś",
+      "pl": "Obolały Miś",
       "kr_sha256": "14a99a294e85474d72b219c4567635c518c8f8f04550f8c0af82caeef9548763",
       "en_sha256": "e059ad99b03a0630085070ef60ca7e23f9dd2731d3b0d72e01863e3cfd1f0bd9",
       "origin": "ai"
@@ -730,7 +730,7 @@
       "en_sha256": "8ba182266467481bf5c28c044081e5b291d3463e121c918ee10aa699d83361b4"
     },
     "dataList[id=2100721].levelList[level=1].abName": {
-      "pl": "Cierpiący Miś",
+      "pl": "Obolały Miś",
       "kr_sha256": "14a99a294e85474d72b219c4567635c518c8f8f04550f8c0af82caeef9548763",
       "en_sha256": "e059ad99b03a0630085070ef60ca7e23f9dd2731d3b0d72e01863e3cfd1f0bd9",
       "origin": "ai"
@@ -765,7 +765,7 @@
       "en_sha256": "8ba182266467481bf5c28c044081e5b291d3463e121c918ee10aa699d83361b4"
     },
     "dataList[id=2100721].levelList[level=3].abName": {
-      "pl": "Cierpiący Miś",
+      "pl": "Obolały Miś",
       "kr_sha256": "14a99a294e85474d72b219c4567635c518c8f8f04550f8c0af82caeef9548763",
       "en_sha256": "e059ad99b03a0630085070ef60ca7e23f9dd2731d3b0d72e01863e3cfd1f0bd9",
       "origin": "ai"
@@ -806,7 +806,7 @@
       "en_sha256": "8ba182266467481bf5c28c044081e5b291d3463e121c918ee10aa699d83361b4"
     },
     "dataList[id=2100721].levelList[level=4].abName": {
-      "pl": "Cierpiący Miś",
+      "pl": "Obolały Miś",
       "kr_sha256": "14a99a294e85474d72b219c4567635c518c8f8f04550f8c0af82caeef9548763",
       "en_sha256": "e059ad99b03a0630085070ef60ca7e23f9dd2731d3b0d72e01863e3cfd1f0bd9",
       "origin": "ai"

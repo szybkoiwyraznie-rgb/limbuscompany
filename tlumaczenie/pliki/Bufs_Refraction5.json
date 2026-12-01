@@ -1,7 +1,7 @@
 {
   "entries": {
     "dataList[id=FellBulletGroggy].desc": {
-      "pl": "- Nie można go usunąć\n- Jeśli na koniec tury osiąga 0, w następnej turze popada w stan Przełamania\n- Przy użyciu Umiejętności 'Wystrzał Wskazanego Celu', jeśli cel nie posiada Napiętnowania, maleje o 1\n- Jeśli Umiejętność 'Wystrzał Wskazanego Celu' przegra Starcie, maleje o 1\n- Jeśli sojusznik wskazany jako cel przed użyciem Umiejętności 'Wystrzał Wskazanego Celu' zginie, maleje o 1",
+      "pl": "- Nie można go usunąć\n- Jeśli na koniec tury osiąga 0, w następnej turze popada w stan Przełamania\n- Przy użyciu Umiejętności 'Ostrzał wskazanego celu', jeśli cel nie posiada Napiętnowania, maleje o 1\n- Jeśli Umiejętność 'Ostrzał wskazanego celu' przegra Starcie, maleje o 1\n- Jeśli sojusznik wskazany jako cel przed użyciem Umiejętności 'Ostrzał wskazanego celu' zginie, maleje o 1",
       "kr_sha256": "ad11d2049e505913e4a0d97011d225cdcf9f1e5937cb88d8b315bda2d6ccd88f",
       "en_sha256": "74ad5decea334c8be568988ec2ee497834d8d51da6d302dfcf0135e07ae77f1b",
       "origin": "ai"
@@ -13,7 +13,7 @@
       "origin": "ai"
     },
     "dataList[id=FellBulletMark].desc": {
-      "pl": "- Staje się celem Strzelca Przeklętej Kuli\n- Znika na koniec tury",
+      "pl": "- Staje się celem Strzelca Złowieszczej Kuli\n- Znika na koniec tury",
       "kr_sha256": "9ad86c6b2c8432d9ccb887b327295bb295e0b257e4d140db6739f2e41e102087",
       "en_sha256": "32b8aed6bb064d91735c6f0658559bf59d9ffe45040b9fbe21f4e2d3967e6cbd",
       "origin": "ai"
@@ -37,7 +37,7 @@
       "origin": "ai"
     },
     "dataList[id=MRR503].name": {
-      "pl": "Załamany Umysł",
+      "pl": "Załamany umysł",
       "kr_sha256": "5131dbeac80eaaf863af122b0fad7c1f82556cad1b236729a527f3d274c7f85c",
       "en_sha256": "7507ad7e8a73c23d67bf47b2669d0eac0da1bb77eb39c1f0c589b4746d6fbc7f",
       "origin": "ai"
@@ -49,7 +49,7 @@
       "origin": "ai"
     },
     "dataList[id=MRR505].name": {
-      "pl": "Załamane Ładowanie",
+      "pl": "Załamany Ładunek",
       "kr_sha256": "2677cb5917acb76ec51778a016defc85f2e106576f017049dc3e0f58b2d6b785",
       "en_sha256": "069e19ade65719bf6edc78d85221c644c6caad4347c1c3ffc9ca903ae2d32bc6",
       "origin": "ai"

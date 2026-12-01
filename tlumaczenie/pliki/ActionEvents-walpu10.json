@@ -49,7 +49,7 @@
       "origin": "ai"
     },
     "dataList[id=971122].name": {
-      "pl": "Biuro Świtu",
+      "pl": "Biuro Jutrzenka",
       "kr_sha256": "66f216aa28436977b6d6a4b78f286d88d47a112721d1e6b08136862968a74980",
       "en_sha256": "a91eb4b0f9898e739db1453e70a833cef94df8c299c897f8c8a0784ae8229fbe",
       "origin": "ai"
@@ -187,13 +187,13 @@
       "origin": "ai"
     },
     "dataList[id=971124].desc": {
-      "pl": "Nad eleganckimi, staroświeckimi drzwiami wisi szyld \"Biuro Klina\".\n\nOstrożnie pukamy; drzwi otwierają dwie drobne Fixerki.\n\n\"Przybyliście, by dać nam kontrakt?\"\n\"Czy to sposób, by zwracać się do gościa? Powinno być kulturalniej.\"\n\"No zaczynajcie. To co mam powiedzieć?\"\n\"<i>Czy mogę zapytać</i>, czy przybywacie </i>zlecić</i> kontrakt?\"\n\"... Co w tym miałoby być bardziej 'kulturalne'?\"\n\"Nazywa się to 'tonem profesjonalnym'. Jak można być tak ślepym?\"\n\nGdy dwie Fixerki, wyglądające jak bliźniaczki, sprzeczkają się między sobą, z tylnego pokoju wychodzi mężczyzna w schludnym czarnym płaszczu, by nas powitać.\n\n\"Nie sądzę, byśmy się znali. Nie wyglądacie na klientów z zleceniem... Szukacie pracy?\"",
+      "pl": "Nad eleganckimi, staroświeckimi drzwiami wisi szyld \"Biuro Klin\".\n\nOstrożnie pukamy; drzwi otwierają dwie drobne Fixerki.\n\n\"Przybyliście, by dać nam kontrakt?\"\n\"Czy to sposób, by zwracać się do gościa? Powinno być kulturalniej.\"\n\"No zaczynajcie. To co mam powiedzieć?\"\n\"<i>Czy mogę zapytać</i>, czy przybywacie </i>zlecić</i> kontrakt?\"\n\"... Co w tym miałoby być bardziej 'kulturalne'?\"\n\"Nazywa się to 'tonem profesjonalnym'. Jak można być tak ślepym?\"\n\nGdy dwie Fixerki, wyglądające jak bliźniaczki, sprzeczkają się między sobą, z tylnego pokoju wychodzi mężczyzna w schludnym czarnym płaszczu, by nas powitać.\n\n\"Nie sądzę, byśmy się znali. Nie wyglądacie na klientów z zleceniem... Szukacie pracy?\"",
       "kr_sha256": "ac66396a2e7e63a98a3e4e96641ff4473859458c3988d3ec72dfe423cd7e109c",
       "en_sha256": "91af3e6455c47c0e69f6a84600cd5bf479f3936f52a460e6e6994b64958d0ca2",
       "origin": "ai"
     },
     "dataList[id=971124].name": {
-      "pl": "Biuro Klina",
+      "pl": "Biuro Klin",
       "kr_sha256": "07fc5ca9213d2e2c13ff45beea36fee30ec827b8998babe72d21b0dabf3e8cbf",
       "en_sha256": "05ddbe5003ced79da2bef677a8ff8d2cbd72ae0e7312cba075e71fbc448343a7",
       "origin": "ai"
@@ -223,7 +223,7 @@
       "origin": "ai"
     },
     "dataList[id=971124].options[#1].messageDesc": {
-      "pl": "Wybierz, by zdobyć podarunek E.G.O Drgania",
+      "pl": "Po wyborze otrzymujesz E.G.O Gift (Drżenie)",
       "kr_sha256": "4effa1eb79c81a5ca004a21af136d7c906727a508cae8a1a12af373088371f9a",
       "en_sha256": "0645d8596b18d8f13a09837141505e399c0850184547dd0c5ba8b1efbbd4f0ac",
       "origin": "ai"
@@ -241,7 +241,7 @@
       "origin": "ai"
     },
     "dataList[id=971125].name": {
-      "pl": "Biuro Klina",
+      "pl": "Biuro Klin",
       "kr_sha256": "07fc5ca9213d2e2c13ff45beea36fee30ec827b8998babe72d21b0dabf3e8cbf",
       "en_sha256": "05ddbe5003ced79da2bef677a8ff8d2cbd72ae0e7312cba075e71fbc448343a7",
       "origin": "ai"
@@ -253,7 +253,7 @@
       "origin": "ai"
     },
     "dataList[id=971125].options[#0].messageDesc": {
-      "pl": "Wybierz, by zdobyć podarunek E.G.O Drgania",
+      "pl": "Po wyborze otrzymujesz E.G.O Gift (Drżenie)",
       "kr_sha256": "4effa1eb79c81a5ca004a21af136d7c906727a508cae8a1a12af373088371f9a",
       "en_sha256": "0645d8596b18d8f13a09837141505e399c0850184547dd0c5ba8b1efbbd4f0ac",
       "origin": "ai"

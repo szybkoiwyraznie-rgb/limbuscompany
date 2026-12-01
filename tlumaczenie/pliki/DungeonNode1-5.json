@@ -73,31 +73,31 @@
       "origin": "ai"
     },
     "dataList[id=10501].stageList[id=10507].title": {
-      "pl": "Miasteczko Pequod",
+      "pl": "Pequod Town",
       "kr_sha256": "e156f19bacc52a5d8cd57202623963adb2d9651d375f38cdea9825ddfc19879d",
       "en_sha256": "7ae93f1d3206e9edd9d397e060eebae4398106513a1df1575b3b6e482da0fc68",
       "origin": "ai"
     },
     "dataList[id=10501].stageList[id=10508].desc": {
-      "pl": "Nieznajomi zaprowadzili nas do osady zwanej Miasteczkiem Pequod. Tam Ishmael ujrzała twarz kogoś, kogo tak żarliwie pragnęła znów zobaczyć żywym.",
+      "pl": "Nieznajomi zaprowadzili nas do osady zwanej Pequod Town. Tam Ishmael ujrzała twarz kogoś, kogo tak żarliwie pragnęła znów zobaczyć żywym.",
       "kr_sha256": "20101280ead25ecefd175349c91dc4281f6c3af6ac52123adc398075d902a3ae",
       "en_sha256": "ef4450576c494ba53380b6e6ef0f53026c3658efea87ea05f1e932a8d5d1be1c",
       "origin": "ai"
     },
     "dataList[id=10501].stageList[id=10508].title": {
-      "pl": "Miasteczko Pequod 2",
+      "pl": "Pequod Town 2",
       "kr_sha256": "73aa3e8c3d86f2151f9d6a1b2c7d7f28812b57b02574d8e0ceb14c7ca7e9343f",
       "en_sha256": "529a5b057c4873a50a7950a3a8b899a671084a0029876ba116a4017e009e04d9",
       "origin": "ai"
     },
     "dataList[id=10501].stageList[id=10509].desc": {
-      "pl": "Nieznajomi zaprowadzili nas do osady zwanej Miasteczkiem Pequod. Tam Ishmael ujrzała twarz kogoś, kogo tak żarliwie pragnęła znów zobaczyć żywym.",
+      "pl": "Nieznajomi zaprowadzili nas do osady zwanej Pequod Town. Tam Ishmael ujrzała twarz kogoś, kogo tak żarliwie pragnęła znów zobaczyć żywym.",
       "kr_sha256": "20101280ead25ecefd175349c91dc4281f6c3af6ac52123adc398075d902a3ae",
       "en_sha256": "ef4450576c494ba53380b6e6ef0f53026c3658efea87ea05f1e932a8d5d1be1c",
       "origin": "ai"
     },
     "dataList[id=10501].stageList[id=10509].title": {
-      "pl": "Miasteczko Pequod 3",
+      "pl": "Pequod Town 3",
       "kr_sha256": "6fc9cb4d1d1d90cdf748d8c1784661dedcedf141e9eb6480477b41f05b19832f",
       "en_sha256": "d288dc9d9b64bd557cbf50530d4a0487baf52bb83f42dda27d2380cb309c6874",
       "origin": "ai"
@@ -151,7 +151,7 @@
       "origin": "ai"
     },
     "dataList[id=10501].stageList[id=10514].title": {
-      "pl": "Wyjście z Miasteczka Pequod",
+      "pl": "Wyjście z Pequod Town",
       "kr_sha256": "56214ac3b532fb536f010e9ebb37c2d784fccfc5337e1d69e34e67f9b391cea7",
       "en_sha256": "d00929607ff7809d93564e6b8d4fe94b57afbc2c314cfec1891fc2caedb52a81",
       "origin": "ai"

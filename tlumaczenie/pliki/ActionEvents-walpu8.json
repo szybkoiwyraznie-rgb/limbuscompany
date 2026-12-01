@@ -19,7 +19,7 @@
       "origin": "ai"
     },
     "dataList[id=971090].options[#0].messageDesc": {
-      "pl": "Wybierz, by zdobyć podarunek E.G.O Krwawienia",
+      "pl": "Po wyborze otrzymujesz E.G.O Gift (Krwawienie)",
       "kr_sha256": "7f4c2560457b7dd838cde4219379ad3b472ca133b5a2882ed4fe2b2d780df571",
       "en_sha256": "c03a40e23bd73db3c45fadb266504367d45a9569fcaa18df181f6f00a01eb7a8",
       "origin": "ai"
@@ -139,7 +139,7 @@
       "origin": "ai"
     },
     "dataList[id=971092].options[#0].messageDesc": {
-      "pl": "Wybierz, by zdobyć podarunek E.G.O bez atrybutu",
+      "pl": "Po wyborze otrzymujesz E.G.O Gift (uniwersalny)",
       "kr_sha256": "370bd929df0443b477c27b42f610ab1d35178d747569adc2c6b27ee653b03fac",
       "en_sha256": "08c043cbd10017d118d2a839cbb59bf13ac60964893a2b0ee93f66c1e8b4c802",
       "origin": "ai"
@@ -337,7 +337,7 @@
       "origin": "ai"
     },
     "dataList[id=971096].options[#1].message": {
-      "pl": "Odmawiamy.",
+      "pl": "Odmówić.",
       "kr_sha256": "74e57466045f2325801170746f05561e43ba78de7ae78c02e9cdb4e66bc55918",
       "en_sha256": "f78d9bb769de02f1c309398d6ed3b061d7859760f168244c7a9b9e0d19d82e0b",
       "origin": "ai"

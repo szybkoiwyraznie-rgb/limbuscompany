@@ -109,7 +109,7 @@
       "origin": "ai"
     },
     "dataList[id=910707].desc": {
-      "pl": "Aeng-du bez wytchnienia wycina kolejnych wrogów w budynku, rozpaczliwie szukając swojego mentora — Kima w Słomkowym Kapeluszu.\nJej rany z pewnością jeszcze się nie zagoiły… To musi być czysta determinacja.\nJakim człowiekiem był właściwie Kim w Słomkowym Kapeluszu?",
+      "pl": "Aeng-du bez wytchnienia wycina kolejnych wrogów w budynku, rozpaczliwie szukając swojego mentora — Kima w Słomkowym Kapeluszu.\nJej rany z pewnością jeszcze się nie zagoiły… To musi być czysta determinacja.\nJakim człowiekiem był właściwie Kim w Bambusowym Kapeluszu?",
       "kr_sha256": "295b531c55a012332ee24a70a8b93b68745fe82d739d4113450da62fc9e49574",
       "en_sha256": "677cbf4acd140eaa33cc695d6674ee4f9300aeda3784164a00a6906618578367",
       "origin": "ai"
@@ -121,13 +121,13 @@
       "origin": "ai"
     },
     "dataList[id=910707].title": {
-      "pl": "Kim w Słomkowym Kapeluszu i Towarzysze",
+      "pl": "Kim w Bambusowym Kapeluszu i Towarzysze",
       "kr_sha256": "467a881d5479cc6388bd50b0294bce01438f02da4d68c2d418716b72ad2fe71d",
       "en_sha256": "00858e6fb52a1bf9dd874ad31839150a31a1a3d1715fbf9f6e4a946a84a1617c",
       "origin": "ai"
     },
     "dataList[id=910708].desc": {
-      "pl": "Aeng-du bez wytchnienia wycina kolejnych wrogów w budynku, rozpaczliwie szukając swojego mentora — Kima w Słomkowym Kapeluszu.\nJej rany z pewnością jeszcze się nie zagoiły… To musi być czysta determinacja.\nJakim człowiekiem był właściwie Kim w Słomkowym Kapeluszu?",
+      "pl": "Aeng-du bez wytchnienia wycina kolejnych wrogów w budynku, rozpaczliwie szukając swojego mentora — Kima w Słomkowym Kapeluszu.\nJej rany z pewnością jeszcze się nie zagoiły… To musi być czysta determinacja.\nJakim człowiekiem był właściwie Kim w Bambusowym Kapeluszu?",
       "kr_sha256": "295b531c55a012332ee24a70a8b93b68745fe82d739d4113450da62fc9e49574",
       "en_sha256": "677cbf4acd140eaa33cc695d6674ee4f9300aeda3784164a00a6906618578367",
       "origin": "ai"
@@ -139,7 +139,7 @@
       "origin": "ai"
     },
     "dataList[id=910708].title": {
-      "pl": "Kim w Słomkowym Kapeluszu i Towarzysze 2",
+      "pl": "Kim w Bambusowym Kapeluszu i Towarzysze 2",
       "kr_sha256": "ace81ca0421398fbb0b749a0e11a64d5f240d69dbc9e05a0574c580a979065fb",
       "en_sha256": "cb34454f40e3962a3afc5c4da82e389124c4738d9f9a1ac45ac5d7b2385e50dd",
       "origin": "ai"
@@ -193,7 +193,7 @@
       "origin": "ai"
     },
     "dataList[id=910711].title": {
-      "pl": "Kim w Słomkowym Kapeluszu",
+      "pl": "Kim w Bambusowym Kapeluszu",
       "kr_sha256": "c5821d9ab78d47b0c740e118449c2341ecd507076936bf49f2c0ab60b39916e5",
       "en_sha256": "5dfaa54722c0a4c2483a0368f56be63b2324f3e09406403237defb65cd049527",
       "origin": "ai"

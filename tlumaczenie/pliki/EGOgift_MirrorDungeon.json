@@ -1843,7 +1843,7 @@
       "origin": "ai"
     },
     "dataList[id=19198].desc": {
-      "pl": "Przy trafieniu po wygranej Starciu Umiejętnością podstawową ataku Kłucia nakłada 1 Więź na wroga na następną turę (1 raz na turę na Tożsamość; maks. <style=\"upgradeHighlight\">2</style> na tego samego wroga).\n- Tożsamości Stowarzyszenia Cinq: dodatkowo zyskują 1 Pośpiech na następną turę (1 raz na turę na Tożsamość)\n\nTożsamości Stowarzyszenia Cinq zyskują <style=\"upgradeHighlight\">4</style> Moc Oddechu przy wygranej Starciu i trafieniu Umiejętnością podstawową ataku wroga (w przypadku Anomalii — Partii) posiadającego ich Wyzwanie na Pojedynek, Punkt Witalny lub Atak Skupiony (1 raz na turę na Tożsamość).",
+      "pl": "Przy trafieniu po wygranej Starciu Umiejętnością podstawową ataku Kłucia nakłada 1 Więź na wroga na następną turę (1 raz na turę na Tożsamość; maks. <style=\"upgradeHighlight\">2</style> na tego samego wroga).\n- Tożsamości Stowarzyszenia Cinq: dodatkowo zyskują 1 Pośpiech na następną turę (1 raz na turę na Tożsamość)\n\nTożsamości Stowarzyszenia Cinq zyskują <style=\"upgradeHighlight\">4</style> Moc Oddechu przy wygranej Starciu i trafieniu Umiejętnością podstawową ataku wroga (w przypadku Anomalii — Partii) posiadającego ich Wyzwanie na Pojedynek, Punkt Witalny lub Skupiony atak (1 raz na turę na Tożsamość).",
       "kr_sha256": "4c63721df2495d5b431444e5827f293fcc146976e36c4272ac0572faea14fe13",
       "en_sha256": "2e4c2d7cb9e2344fd5288b7f6cd64d623b5aec4e864b132a2596dcc14f858e49",
       "origin": "ai"
@@ -3745,7 +3745,7 @@
       "origin": "ai"
     },
     "dataList[id=29198].desc": {
-      "pl": "Przy trafieniu po wygranej Starciu Umiejętnością podstawową ataku Kłucia nakłada 1 Więź na wroga na następną turę (1 raz na turę na Tożsamość; maks. 2 na tego samego wroga).\n- Tożsamości Stowarzyszenia Cinq: dodatkowo zyskują 1 Pośpiech na następną turę (<style=\"upgradeHighlight\">2</style> razy na turę na Tożsamość)\n\nTożsamości Stowarzyszenia Cinq zyskują 4 Moc Oddechu przy wygranej Starciu i trafieniu Umiejętnością podstawową ataku wroga (w przypadku Anomalii — Partii) posiadającego ich Wyzwanie na Pojedynek, Punkt Witalny lub Atak Skupiony (<style=\"upgradeHighlight\">2</style> razy na turę na Tożsamość).",
+      "pl": "Przy trafieniu po wygranej Starciu Umiejętnością podstawową ataku Kłucia nakłada 1 Więź na wroga na następną turę (1 raz na turę na Tożsamość; maks. 2 na tego samego wroga).\n- Tożsamości Stowarzyszenia Cinq: dodatkowo zyskują 1 Pośpiech na następną turę (<style=\"upgradeHighlight\">2</style> razy na turę na Tożsamość)\n\nTożsamości Stowarzyszenia Cinq zyskują 4 Moc Oddechu przy wygranej Starciu i trafieniu Umiejętnością podstawową ataku wroga (w przypadku Anomalii — Partii) posiadającego ich Wyzwanie na Pojedynek, Punkt Witalny lub Skupiony atak (<style=\"upgradeHighlight\">2</style> razy na turę na Tożsamość).",
       "kr_sha256": "80512ccee3725a1c1d2c32c914478079748d2b854c90c482a69d75cc4773ad69",
       "en_sha256": "c5e9083993349d5d714120e9958d8e821f6bd10c603af56ce992aaddfc44a3bf",
       "origin": "ai"
@@ -3979,7 +3979,7 @@
       "origin": "ai"
     },
     "dataList[id=9008].name": {
-      "pl": "Oblepiony Żelazny Pal",
+      "pl": "Lepki żelazny pal",
       "kr_sha256": "5c17d1fd01975fadb54ebb6fe65e76cc0a986a69c1b4842e104e03fc4fc471ec",
       "en_sha256": "534500ad642190fed48b5b5f3938b942bd3278f883eddb4ec2d0a1c77c4b0f18",
       "origin": "ai"
@@ -4201,7 +4201,7 @@
       "origin": "ai"
     },
     "dataList[id=9018].name": {
-      "pl": "Korona z Róż",
+      "pl": "Korona z róż",
       "kr_sha256": "00f52ffba3e50ad0fa6366437d4ce1d2f84449d37566ea104cb0c349d6e92356",
       "en_sha256": "5d43b6a25af17bc86427bd050e8baf2e4eb9cbe5993d7c39d830284cab31a3bd",
       "origin": "ai"
@@ -4243,7 +4243,7 @@
       "origin": "ai"
     },
     "dataList[id=9020].name": {
-      "pl": "Białe Gossypium",
+      "pl": "Biała bawełna",
       "kr_sha256": "955b45b53f7154e0440c4bf85b2562f3910cd42ee8fb54754b367b6360811904",
       "en_sha256": "0bec481c3e0a33e0694b8a615c21c867427832ad5cee206e5713a8fb352ce90b",
       "origin": "ai"
@@ -4321,7 +4321,7 @@
       "origin": "ai"
     },
     "dataList[id=9024].name": {
-      "pl": "Stopiona Gałka Oczna",
+      "pl": "Roztopiona gałka oczna",
       "kr_sha256": "24f7f9b41eec564fbd43c63746c221b85714409d77c5a68fdc9d17139e758028",
       "en_sha256": "a29741de211c308504c23388a71927a5bdd6f209eb5c1a9183e8475b823a098c",
       "origin": "ai"
@@ -4897,7 +4897,7 @@
       "origin": "ai"
     },
     "dataList[id=9050].name": {
-      "pl": "Czerwono Ubarwiona Bawełna",
+      "pl": "Bawełna zbroczona czerwienią",
       "kr_sha256": "663c4c497f46dce8bda6da05e774cf6a0dd94f10dcf05fad425f733549dc2297",
       "en_sha256": "5da9546a791b58365299f44e5c49c29f61be72c8346768c11c22f6f8fce564b4",
       "origin": "ai"
@@ -5035,7 +5035,7 @@
       "origin": "ai"
     },
     "dataList[id=9056].name": {
-      "pl": "Czterolistna Koniczyna",
+      "pl": "Czterolistna koniczyna",
       "kr_sha256": "621e8c733d49dfd51e27b6a3f85adcf947d77c65c3ded0825aac4ae497715d0f",
       "en_sha256": "37e84a0bf83ad7a778867bc516db9e64e74f548fbdc548e1df4a25d5012c29ff",
       "origin": "ai"
@@ -5317,7 +5317,7 @@
       "origin": "ai"
     },
     "dataList[id=9068].name": {
-      "pl": "Wspaniałe Powitanie",
+      "pl": "Wystawne powitanie",
       "kr_sha256": "b240eb707aaf5de6d2b6a4bf360cc08b74d7a9226b8c9ab8cc4ab9f606cc13e1",
       "en_sha256": "c8ce171a887191f7fcf409cf49012de7f850dab064f84f360237c473ff7c8a1c",
       "origin": "ai"
@@ -6475,7 +6475,7 @@
       "origin": "ai"
     },
     "dataList[id=9119].name": {
-      "pl": "Zniszczony Parasol",
+      "pl": "Postrzępiony parasol",
       "kr_sha256": "7dc4779326594a46a7946af9e0957e65a8b10e66a618c987935d70d42b652006",
       "en_sha256": "19df7709f86eda17ce94eafac5cf3b505ce70890b14b2dcb0d8447780e2f6e24",
       "origin": "ai"
@@ -7729,7 +7729,7 @@
       "origin": "ai"
     },
     "dataList[id=9198].desc": {
-      "pl": "Przy trafieniu po wygranej Starciu Umiejętnością podstawową ataku Kłucia nakłada 1 Spętanie na wroga na następną turę (1 raz na turę na Tożsamość; nie nakłada się na tego samego wroga).\n- Tożsamości Stowarzyszenia Cinq: dodatkowo zyskują 1 Pośpiech na następną turę (1 raz na turę na Tożsamość)\n\nTożsamości Stowarzyszenia Cinq zyskują 2 Moc Oddechu przy wygranej Starciu i trafieniu Umiejętnością podstawową ataku wroga (w przypadku Anomalii — Partii) posiadającego ich Wyzwanie na Pojedynek, Punkt Witalny lub Atak Skupiony (1 raz na turę na Tożsamość).",
+      "pl": "Przy trafieniu po wygranej Starciu Umiejętnością podstawową ataku Kłucia nakłada 1 Spętanie na wroga na następną turę (1 raz na turę na Tożsamość; nie nakłada się na tego samego wroga).\n- Tożsamości Stowarzyszenia Cinq: dodatkowo zyskują 1 Pośpiech na następną turę (1 raz na turę na Tożsamość)\n\nTożsamości Stowarzyszenia Cinq zyskują 2 Moc Oddechu przy wygranej Starciu i trafieniu Umiejętnością podstawową ataku wroga (w przypadku Anomalii — Partii) posiadającego ich Wyzwanie na Pojedynek, Punkt Witalny lub Skupiony atak (1 raz na turę na Tożsamość).",
       "kr_sha256": "58d31df9d761cc51921fb8debc70807e6f2b696c9939a0bc592149b10ba847c0",
       "en_sha256": "4b6f20028b70b762ce783ab0175ed54f7bf9495c134f05a2fe4d0a7c86fbc4af",
       "origin": "ai"
@@ -7777,7 +7777,7 @@
       "origin": "ai"
     },
     "dataList[id=9200].desc": {
-      "pl": "Moc Starcia podstawowych Umiejętności ataku Kłucia +2. Na początku walki zyskuje [AttackUp] w liczbie równej liczbie Tożsamości używających podstawowych Umiejętności ataku Kłucia w tej turze (maks. 3).\n\nSojusznicy, których wszystkie podstawowe Umiejętności ataku są typu Kłucia, zyskują na początku tury 2 [PenetrateDamageUp] (z pominięciem Umiejętności wzmocnionych lub wymagających specjalnych warunków).\n\nMoc Umiejętności Uniku +2. Za każde 2 udane Uniki sojuszniczej Tożsamości w tej turze zyskuje ona 1 [AttackDmgUp] na następną turę (maks. 3).\n\nTożsamości Stowarzyszenia Cinq zyskują na początku tury 1 [PenetrateResultUp] i 2 [PenetrateDamageUp]. Przy trafieniu podstawową Umiejętnością wroga posiadającego Wyzwanie na Pojedynek, Punkt Witalny lub Atak Skupiony nałożone przez tę Tożsamość, jeżeli zadano obrażenia, zyskuje ona 2 [PenetrateDamageUp] i 1 [Agility] na następną turę (1 raz na turę na Tożsamość).",
+      "pl": "Moc Starcia podstawowych Umiejętności ataku Kłucia +2. Na początku walki zyskuje [AttackUp] w liczbie równej liczbie Tożsamości używających podstawowych Umiejętności ataku Kłucia w tej turze (maks. 3).\n\nSojusznicy, których wszystkie podstawowe Umiejętności ataku są typu Kłucia, zyskują na początku tury 2 [PenetrateDamageUp] (z pominięciem Umiejętności wzmocnionych lub wymagających specjalnych warunków).\n\nMoc Umiejętności Uniku +2. Za każde 2 udane Uniki sojuszniczej Tożsamości w tej turze zyskuje ona 1 [AttackDmgUp] na następną turę (maks. 3).\n\nTożsamości Stowarzyszenia Cinq zyskują na początku tury 1 [PenetrateResultUp] i 2 [PenetrateDamageUp]. Przy trafieniu podstawową Umiejętnością wroga posiadającego Wyzwanie na Pojedynek, Punkt Witalny lub Skupiony atak nałożone przez tę Tożsamość, jeżeli zadano obrażenia, zyskuje ona 2 [PenetrateDamageUp] i 1 [Agility] na następną turę (1 raz na turę na Tożsamość).",
       "kr_sha256": "06a1f60043047f52ab01b763253a8a4892bfd3c0758dc3f899ad3238d51a1c90",
       "en_sha256": "b52559ea956088e8106af1850508b2b079c1828a1858b7882b7688ab35ffe9ac",
       "origin": "ai"

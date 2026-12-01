@@ -55,7 +55,7 @@
       "origin": "ai"
     },
     "dataList[id=19].name": {
-      "pl": "Biuro Świtu",
+      "pl": "Biuro Jutrzenka",
       "kr_sha256": "66f216aa28436977b6d6a4b78f286d88d47a112721d1e6b08136862968a74980",
       "en_sha256": "a91eb4b0f9898e739db1453e70a833cef94df8c299c897f8c8a0784ae8229fbe",
       "origin": "ai"
@@ -115,7 +115,7 @@
       "origin": "ai"
     },
     "dataList[id=28].name": {
-      "pl": "Wergiliusz",
+      "pl": "Vergilius",
       "kr_sha256": "c17124f4fb2ab4276f551a7e1bf05b8cc4c900b7ae180a011d42f66344f5aea9",
       "en_sha256": "e449e72b3014d1b6ab496b37e0d75809028066486a9cf88c7b7a4636a88e568c",
       "origin": "ai"
@@ -241,7 +241,7 @@
       "origin": "ai"
     },
     "dataList[id=49].name": {
-      "pl": "Kim w Słomkowym Kapeluszu i Aeng-du",
+      "pl": "Kim w Bambusowym Kapeluszu i Aeng-du",
       "kr_sha256": "0d5d9d27505afa57a3521764f0b1daac25131d8b9dc99c770eab395c03623607",
       "en_sha256": "f14c2daa0c7fd74a0185828ece7c046082c8978a03ba1959c55ef19ecbfcd55e",
       "origin": "ai"

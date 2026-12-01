@@ -19,7 +19,7 @@
       "origin": "ai"
     },
     "dataList[id=971080].options[#0].messageDesc": {
-      "pl": "Wybierz, by zdobyć podarunek E.G.O Krwawienia",
+      "pl": "Po wyborze otrzymujesz E.G.O Gift (Krwawienie)",
       "kr_sha256": "7f4c2560457b7dd838cde4219379ad3b472ca133b5a2882ed4fe2b2d780df571",
       "en_sha256": "c03a40e23bd73db3c45fadb266504367d45a9569fcaa18df181f6f00a01eb7a8",
       "origin": "ai"
@@ -217,7 +217,7 @@
       "origin": "ai"
     },
     "dataList[id=971084].options[#1].messageDesc": {
-      "pl": "Test z Przewagą Zazdrości i Gniewu. Sukces daje podarunek E.G.O Charge.",
+      "pl": "Test z ułatwieniem (Zazdrość · Gniew). Sukces: otrzymujesz E.G.O Gift (Ładunek)",
       "kr_sha256": "8cf65ede3c5f9abfe6b86d4dd5b655d726748a3d04eea6e35a141b294e258930",
       "en_sha256": "2b2ce06d2a329aa3dd6d2e7c7996548bc1f49a67f939ad61babbba46b7a7e82f",
       "origin": "ai"

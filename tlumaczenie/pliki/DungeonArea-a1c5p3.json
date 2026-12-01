@@ -7,7 +7,7 @@
       "origin": "ai"
     },
     "dataList[id=dungeon_1_5_0102].content": {
-      "pl": "Miasteczko Pequod",
+      "pl": "Pequod Town",
       "kr_sha256": "e156f19bacc52a5d8cd57202623963adb2d9651d375f38cdea9825ddfc19879d",
       "en_sha256": "7ae93f1d3206e9edd9d397e060eebae4398106513a1df1575b3b6e482da0fc68",
       "origin": "ai"
@@ -25,7 +25,7 @@
       "origin": "ai"
     },
     "dataList[id=dungeon_1_5_0201].content": {
-      "pl": "Wyjście z Miasteczka Pequod",
+      "pl": "Wyjście z Pequod Town",
       "kr_sha256": "56214ac3b532fb536f010e9ebb37c2d784fccfc5337e1d69e34e67f9b391cea7",
       "en_sha256": "d00929607ff7809d93564e6b8d4fe94b57afbc2c314cfec1891fc2caedb52a81",
       "origin": "ai"

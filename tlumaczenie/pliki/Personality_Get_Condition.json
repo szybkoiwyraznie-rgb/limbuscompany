@@ -541,13 +541,13 @@
       "origin": "ai"
     },
     "dataList[id=10316_getCondition_gacksung].content": {
-      "pl": "Doprowadź Tożsamość Fikser Biura Klina Don Quixote do 3. stopnia Synchronizacji",
+      "pl": "Doprowadź Tożsamość Fikser Biura Klin Don Quixote do 3. stopnia Synchronizacji",
       "kr_sha256": "bbbca33c8ad8bdb3564d2f5f8ede6e5fae9324c00912674c3d4271a80f1dc5a3",
       "en_sha256": "deb6c98b615c630087659df4116fccadff186b14a859632a153101cf092a06a9",
       "origin": "ai"
     },
     "dataList[id=10316_getCondition_normal].content": {
-      "pl": "Zdobądź Tożsamość Fikser Biura Klina Don Quixote",
+      "pl": "Zdobądź Tożsamość Fikser Biura Klin Don Quixote",
       "kr_sha256": "d227ae29caf38d88d6f3471a250b0f9e682905e839b81b07cfe2395ce18dd423",
       "en_sha256": "1af3496211b42b130d37f6d84613a5a3451dfc9b01936b6ee1cc31c7280b1cd4",
       "origin": "ai"
@@ -1189,13 +1189,13 @@
       "origin": "ai"
     },
     "dataList[id=10710_getCondition_gacksung].content": {
-      "pl": "Doprowadź Tożsamość Dziki Gon Heathcliff do 3. stopnia Synchronizacji",
+      "pl": "Doprowadź Tożsamość Wild Hunt Heathcliff do 3. stopnia Synchronizacji",
       "kr_sha256": "d3ab950b7716ded6d561a015d5503d678179ed312c168861f43f5237f9500c97",
       "en_sha256": "a6a68e2b039ce2f30b5d93faf99a7a6624090af1db1b0d0b01a79b00ea28e306",
       "origin": "ai"
     },
     "dataList[id=10710_getCondition_normal].content": {
-      "pl": "Zdobądź Tożsamość Dziki Gon Heathcliff",
+      "pl": "Zdobądź Tożsamość Wild Hunt Heathcliff",
       "kr_sha256": "a1d21a356ea8fd78be211e03b7b926b48cb32487472a79606d683eb6065bf631",
       "en_sha256": "704aaf0628287442b00635aea8b69d2aaa7463bd4b4a71de67c412337c0941a3",
       "origin": "ai"
@@ -1837,13 +1837,13 @@
       "origin": "ai"
     },
     "dataList[id=11017_getCondition_gacksung].content": {
-      "pl": "Doprowadź Tożsamość Fikser Biura Klina Sinclair do 3. stopnia Synchronizacji",
+      "pl": "Doprowadź Tożsamość Fikser Biura Klin Sinclair do 3. stopnia Synchronizacji",
       "kr_sha256": "cd78085cff5489e2d2f8b64791bec22b8d08fe6920b1ff0f466929dbfc8dde98",
       "en_sha256": "c00e03727a279927be630a7d93d4e87d2caeade2e9f462693b2f75eae1dce5ea",
       "origin": "ai"
     },
     "dataList[id=11017_getCondition_normal].content": {
-      "pl": "Zdobądź Tożsamość Fikser Biura Klina Sinclair",
+      "pl": "Zdobądź Tożsamość Fikser Biura Klin Sinclair",
       "kr_sha256": "f1fd1cfd5b53f00b58e7e02291efcb3779dd5d17fe0fecac8e061ca1a9556ae1",
       "en_sha256": "976b22111c0f511740076a610bfb655bba9c759426374d16e24767b1251f684f",
       "origin": "ai"
@@ -2017,13 +2017,13 @@
       "origin": "ai"
     },
     "dataList[id=11116_getCondition_gacksung].content": {
-      "pl": "Doprowadź Tożsamość Szef Biura Klina Outis do 3. stopnia Synchronizacji",
+      "pl": "Doprowadź Tożsamość Szef Biura Klin Outis do 3. stopnia Synchronizacji",
       "kr_sha256": "472bb12aef4df3d473ddd7b2a0fc04e0e407d1df23f4cceb066719edb4109e74",
       "en_sha256": "57142f494df0d5ebdfd502240a4196bfef26b51534e35ceb7b46d57c94103ee2",
       "origin": "ai"
     },
     "dataList[id=11116_getCondition_normal].content": {
-      "pl": "Zdobądź Tożsamość Szef Biura Klina Outis",
+      "pl": "Zdobądź Tożsamość Szef Biura Klin Outis",
       "kr_sha256": "6b12248066f2a8f06ef0230d2660086e01932381766c61a27dbefe2b7ff1f5d0",
       "en_sha256": "7e9cc4289c471012be42373f63a0f48c18ba8aaa9b344fb99cb3199d6eff19ec",
       "origin": "ai"
@@ -2161,13 +2161,13 @@
       "origin": "ai"
     },
     "dataList[id=11213_getCondition_gacksung].content": {
-      "pl": "Doprowadź Tożsamość Capitano Nocnych Szydeł Gregor do 3. stopnia Synchronizacji",
+      "pl": "Doprowadź Tożsamość Capitano Nocnego szydła Gregor do 3. stopnia Synchronizacji",
       "kr_sha256": "de95f70006bcff8b3892da73ee640d604b25496533e9c996198df4b5579795ee",
       "en_sha256": "02ca31d92f23945d2daf156b914004f51b6c27d574e72c116858d6137dc94c0e",
       "origin": "ai"
     },
     "dataList[id=11213_getCondition_normal].content": {
-      "pl": "Zdobądź Tożsamość Capitano Nocnych Szydeł Gregor",
+      "pl": "Zdobądź Tożsamość Capitano Nocnego szydła Gregor",
       "kr_sha256": "67216f0f35b76578d19161c4f9e39ff6898a0e07af7e8a8c2efd60f769b5d071",
       "en_sha256": "93a10b4d8a877719e6a37167852cf6fdfb0c29f776e5326933055a44d4659ef7",
       "origin": "ai"

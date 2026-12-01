@@ -19,7 +19,7 @@
       "origin": "ai"
     },
     "dataList[id=10901].options[#0].messageDesc": {
-      "pl": "Wybierz, by zdobyć podarunek E.G.O Poise",
+      "pl": "Po wyborze otrzymujesz E.G.O Gift (Oddech)",
       "kr_sha256": "f23c0d268fd5e958e9d78a80a41d15b29429290d772c10fec9c7406659108915",
       "en_sha256": "c0a7fdd1159936f02684d62d812ce1b331e4eeaf8a77b1e8bfe951126fb82132",
       "origin": "ai"
@@ -37,7 +37,7 @@
       "origin": "ai"
     },
     "dataList[id=10901].options[#1].messageDesc": {
-      "pl": "Wybierz, by zdobyć podarunek E.G.O Krwawienia",
+      "pl": "Po wyborze otrzymujesz E.G.O Gift (Krwawienie)",
       "kr_sha256": "7f4c2560457b7dd838cde4219379ad3b472ca133b5a2882ed4fe2b2d780df571",
       "en_sha256": "c03a40e23bd73db3c45fadb266504367d45a9569fcaa18df181f6f00a01eb7a8",
       "origin": "ai"
@@ -55,7 +55,7 @@
       "origin": "ai"
     },
     "dataList[id=10901].options[#2].messageDesc": {
-      "pl": "Wybierz, by zdobyć podarunek E.G.O bez atrybutu",
+      "pl": "Po wyborze otrzymujesz E.G.O Gift (uniwersalny)",
       "kr_sha256": "370bd929df0443b477c27b42f610ab1d35178d747569adc2c6b27ee653b03fac",
       "en_sha256": "08c043cbd10017d118d2a839cbb59bf13ac60964893a2b0ee93f66c1e8b4c802",
       "origin": "ai"
@@ -73,7 +73,7 @@
       "origin": "ai"
     },
     "dataList[id=10901].options[#3].messageDesc": {
-      "pl": "Wybierz, by zdobyć podarunek E.G.O Cięcia",
+      "pl": "Po wyborze otrzymujesz E.G.O Gift (Cięcie)",
       "kr_sha256": "9db0c2aa4420e2ccdbd4e77e8a6354c86abe02ccb86ed652be615f62d45527aa",
       "en_sha256": "b7fbdb0e4fe7c6d08575cd6a080a4f15c4d9c0a524cf8e22d80dfdd12169f920",
       "origin": "ai"
@@ -121,7 +121,7 @@
       "origin": "ai"
     },
     "dataList[id=10902].options[#1].messageDesc": {
-      "pl": "Test z Przewagą Ochłoty i Dumy — podarunek E.G.O bez atrybutu.",
+      "pl": "Test z ułatwieniem (Obżarstwo · Pycha): otrzymujesz E.G.O Gift (uniwersalny)",
       "kr_sha256": "8193bcb8258f770a925a2b18f35852476ed050e4ac0151f21c923a48efc52a58",
       "en_sha256": "6dff7f5968bc4b21b335e6c8ff28cedfef8d2d87d32e247ad47621b8bd4b2540",
       "origin": "ai"

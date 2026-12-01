@@ -379,7 +379,7 @@
       "origin": "ai"
     },
     "dataList[id=9SV-BAT13-03-01].dlg": {
-      "pl": "Oto mój atak specjalny! Violet~ Breaking Slam!!!",
+      "pl": "Oto mój atak specjalny! Violet Break Slam!!!",
       "kr_sha256": "797614d8062f9c2088feb415815785d33b7035adf0f2ac4fcdbd553454d1bf1b",
       "en_sha256": "27b29baee645ea9b188925342c52d78c37ba6d0413149b9710bb39d0d7ae7c30",
       "origin": "ai"
@@ -1057,7 +1057,7 @@
       "origin": "ai"
     },
     "dataList[id=9SV-BAT2-06].dlg": {
-      "pl": "Szkarłatny Punkt.",
+      "pl": "Szkarłatny punkt.",
       "kr_sha256": "eb58d900e0fdc537171b3ab24344e02e4803fc8d303a2211bd228fee7fd6a229",
       "en_sha256": "7090e191c87324c6ea10f128c9ce7bf4319dad61647d1b78583d86b4d5d2f361",
       "origin": "ai"
@@ -1279,7 +1279,7 @@
       "origin": "ai"
     },
     "dataList[id=9SV-BAT6-06-3].dlg": {
-      "pl": "Nie Pozwolę, Żeby Nasz Najmłodszy Zgarnął Całą Chwałę!",
+      "pl": "Nie dam młodemu zgarnąć całej chwały!",
       "kr_sha256": "215828fba85b48d7ba85bcee4c17e92cf985d95f58fa874d98b7beb94af72305",
       "en_sha256": "a9e63eda472e14fe9942928a52785b6b48cc2c655b0c3716d64163901bbfd451",
       "origin": "ai"
@@ -1393,13 +1393,13 @@
       "origin": "ai"
     },
     "dataList[id=9SV-BAT6-BR3-3-01].dlg": {
-      "pl": "Rozproszcie się!",
+      "pl": "Rozlej się!",
       "kr_sha256": "90d06182102d051c0fb258171b592350ae862ca105b32ec74752ab66baf94f74",
       "en_sha256": "480d6ee97e4d9e84aaec30265023a587132a2b07c09bbb045534ced24b9d1d9f",
       "origin": "ai"
     },
     "dataList[id=9SV-BAT6-BR3-3].dlg": {
-      "pl": "Rozproszcie się!",
+      "pl": "Rozlej się!",
       "kr_sha256": "90d06182102d051c0fb258171b592350ae862ca105b32ec74752ab66baf94f74",
       "en_sha256": "480d6ee97e4d9e84aaec30265023a587132a2b07c09bbb045534ced24b9d1d9f",
       "origin": "ai"

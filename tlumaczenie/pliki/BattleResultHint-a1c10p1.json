@@ -13,19 +13,19 @@
       "origin": "ai"
     },
     "dataList[id=battleTip_11008_1].content": {
-      "pl": "Sous-chef zdobywa „Pokrojone Składniki” od pokonanych celów. Na koniec tury zjada je, kumulując „Zjadam przysmaki i nabieram sił, słyszysz?”.\nIm więcej stosów, tym silniejsza i częstsza jest jej potężna Umiejętność „Moje sygnaturowe cięcie, słyszysz?”",
+      "pl": "Zastępca szefa kuchni zdobywa „Pokrojone Składniki” od pokonanych celów. Na koniec tury zjada je, kumulując „Zjadam przysmaki i nabieram sił, słyszysz?”.\nIm więcej stosów, tym silniejsza i częstsza jest jej potężna Umiejętność „Moje sygnaturowe cięcie, słyszysz?”",
       "kr_sha256": "67f8539e5489b5d0fdc7687fb7d02f7da6ba6a71f0eba9dcc9fe289d7d134215",
       "en_sha256": "678d0cdb2d39449d34e3962ca1d2631e258fceed76ac103e66c927d2cd21dbd8",
       "origin": "ai"
     },
     "dataList[id=battleTip_11008_2].content": {
-      "pl": "Sous-chef traktuje jako składniki również Skórzane Portfele — sama defensywa Grzeszników nie zatrzyma jej gotowania.",
+      "pl": "Zastępca szefa kuchni traktuje jako składniki również Skórzane Portfele — sama defensywa Grzeszników nie zatrzyma jej gotowania.",
       "kr_sha256": "165bc7675a99c189fa8375655539538f6ae93edc1373debbd014ae5dd7eba070",
       "en_sha256": "fcd7705b19d6be9c51b377bb712af0e498378d07758f34b34b0d65010953786c",
       "origin": "ai"
     },
     "dataList[id=battleTip_11008_3].content": {
-      "pl": "W turze, gdy Sous-chef nie pokona nikogo, kumuluje „Mam apetyt, słyszysz?”.\nPrzy 3 stosach użyje kolejnej potężnej Umiejętności — czasem warto pozwolić jej ugotować",
+      "pl": "W turze, gdy Zastępca szefa kuchni nie pokona nikogo, kumuluje „Mam apetyt, słyszysz?”.\nPrzy 3 stosach użyje kolejnej potężnej Umiejętności — czasem warto pozwolić jej ugotować",
       "kr_sha256": "f05e98a8a6e5f892fd528cefca8d00d67c8c47abfa962bdd7bf0b030d1f24431",
       "en_sha256": "e3484312150271679ebe88889828b5024f6aad8dcba09bb46eace2510e9d3f34",
       "origin": "ai"

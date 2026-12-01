@@ -31,7 +31,7 @@
       "origin": "ai"
     },
     "dataList[id=132001].title": {
-      "pl": "Ćma Szkarłatnego Płomienia",
+      "pl": "Ćma Płomiennego Kwiatu",
       "kr_sha256": "e62537de8100f88a4a00a3df455754b4cc28d307f814c5f56a08fb201f26204e",
       "en_sha256": "90d6003c546111f17f336276bf94abb5ee1edc2c92b00cfa9e70eec1e0e94a8f",
       "origin": "ai"
@@ -49,7 +49,7 @@
       "origin": "ai"
     },
     "dataList[id=876301].failureDesc[#0]": {
-      "pl": "Kolczaste lasso trafiło Grzesznika {0} z całej siły.\n\nWidok wijącego się w bólu Grzesznika zdaje się rozpędzać Łowcę Róż.",
+      "pl": "Kolczaste lasso trafiło Grzesznika {0} z całej siły.\n\nWidok wijącego się w bólu Grzesznika zdaje się rozpędzać Łowczynię Róż.",
       "kr_sha256": "c879f858f112eef0c05238d8ca102a0d1f0ad9bb633833124dc6e42abdaa1dc4",
       "en_sha256": "4421a6884d7d2ba626066cd35c2d59718a4ba74899d4d3947b41b8d43fce5b4e",
       "origin": "ai"
@@ -61,13 +61,13 @@
       "origin": "ai"
     },
     "dataList[id=876301].successDesc[#0]": {
-      "pl": "Grzesznik {0}, z odruchem szybkim jak błyskawica, odbija kolczaste lasso w bok.\n\nOdbite lasso pędzi w przeciwnym kierunku.\n\nŁowca Róż na moment przystaje, zaskoczony obrotem spraw.",
+      "pl": "Grzesznik {0}, z odruchem szybkim jak błyskawica, odbija kolczaste lasso w bok.\n\nOdbite lasso pędzi w przeciwnym kierunku.\n\nŁowczyni Róż na moment przystaje, zaskoczony obrotem spraw.",
       "kr_sha256": "ea4795ba4533007b13ed0c42cf4453da9309c3e2f1768e642c3d15ce2153c845",
       "en_sha256": "ad619c1e817d643928a7a97d36b63e35263d638c82a8470f3c565c611a05c964",
       "origin": "ai"
     },
     "dataList[id=876301].title": {
-      "pl": "Łowca Róż",
+      "pl": "Łowczyni Róż",
       "kr_sha256": "474818877d63090b89de7e915096e99151442960e998feab34b2f64e994119e0",
       "en_sha256": "fe0bf7499ff29f40d79410a8a5be512e21df4f13de4f315d668eba866be73644",
       "origin": "ai"
@@ -139,7 +139,7 @@
       "origin": "ai"
     },
     "dataList[id=876701].title": {
-      "pl": "Zbłąkany Pasażer",
+      "pl": "Zabłąkany Pasażer",
       "kr_sha256": "edb4b8f792c8eba62c0da0130aa3dbf634e04a3d4144ddd52b287ebdeb1644d1",
       "en_sha256": "903e6d3cb38d6c3f7e8272fb62661b21bf3b0371965db4f80d81b76fbbcac5a8",
       "origin": "ai"

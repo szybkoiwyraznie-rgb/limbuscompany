@@ -114,7 +114,7 @@
       "origin": "ai"
     },
     "dataList[id=139101].levelList[level=1].desc": {
-      "pl": "[WhenUse] Moc Starcia +1 za każdą inną żywą Lalkę z Gliny Zagłady",
+      "pl": "[WhenUse] Moc Starcia +1 za każdą inną żywą Glinianą Lalkę Zagłady",
       "kr_sha256": "138f34f24c053635b436c54600eb129e6fd142194fadb07fb25a8576e7f3418b",
       "en_sha256": "82c5240a27857374c20aaf2bb3fd52be5725a79edf05277ae0c8a6f3e3388a47",
       "origin": "ai"
@@ -137,7 +137,7 @@
       "origin": "ai"
     },
     "dataList[id=139102].levelList[level=1].desc": {
-      "pl": "[WhenUse] Moc Starcia +1 za każdą inną żywą Lalkę z Gliny Zagłady",
+      "pl": "[WhenUse] Moc Starcia +1 za każdą inną żywą Glinianą Lalkę Zagłady",
       "kr_sha256": "138f34f24c053635b436c54600eb129e6fd142194fadb07fb25a8576e7f3418b",
       "en_sha256": "82c5240a27857374c20aaf2bb3fd52be5725a79edf05277ae0c8a6f3e3388a47",
       "origin": "ai"
@@ -160,7 +160,7 @@
       "origin": "ai"
     },
     "dataList[id=139201].levelList[level=1].desc": {
-      "pl": "[WhenUse] Moc Starcia +2 za każdą inną żywą Lalkę z Gliny Zagłady",
+      "pl": "[WhenUse] Moc Starcia +2 za każdą inną żywą Glinianą Lalkę Zagłady",
       "kr_sha256": "ea1508c6775c0bdf725eb24fe2bdff35de910887cd03563dc494cdb30faa571d",
       "en_sha256": "77bd2688b6933d41f5fedbd0c17e0c99ad35e838bbe2cde2fc8e8402e9145bb7",
       "origin": "ai"
@@ -183,7 +183,7 @@
       "origin": "ai"
     },
     "dataList[id=139202].levelList[level=1].desc": {
-      "pl": "[WhenUse] Moc Starcia +2 za każdą inną żywą Lalkę z Gliny Zagłady",
+      "pl": "[WhenUse] Moc Starcia +2 za każdą inną żywą Glinianą Lalkę Zagłady",
       "kr_sha256": "ea1508c6775c0bdf725eb24fe2bdff35de910887cd03563dc494cdb30faa571d",
       "en_sha256": "77bd2688b6933d41f5fedbd0c17e0c99ad35e838bbe2cde2fc8e8402e9145bb7",
       "origin": "ai"
@@ -218,7 +218,7 @@
       "origin": "ai"
     },
     "dataList[id=139203].levelList[level=1].desc": {
-      "pl": "[WhenUse] Moc Starcia +2 za każdą inną żywą Lalkę z Gliny Zagłady",
+      "pl": "[WhenUse] Moc Starcia +2 za każdą inną żywą Glinianą Lalkę Zagłady",
       "kr_sha256": "ea1508c6775c0bdf725eb24fe2bdff35de910887cd03563dc494cdb30faa571d",
       "en_sha256": "77bd2688b6933d41f5fedbd0c17e0c99ad35e838bbe2cde2fc8e8402e9145bb7",
       "origin": "ai"
@@ -2343,13 +2343,13 @@
       "en_sha256": "1ff8e85c5602829018b797c1ed65521dc42751a05b98888c16719ad57b7705c9"
     },
     "dataList[id=140906].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] jeżeli ta jednostka zaatakowała Wino Wróżek, w następnej turze stosuje następujące efekty:\n- przywraca 10% HP\n- zyskuje 2 [Enhancement]\n- zyskuje 2 [Agility]\n- zyskuje 2 [Protection]",
+      "pl": "[OnSucceedAttack] jeżeli ta jednostka zaatakowała Wróżkowe Wino, w następnej turze stosuje następujące efekty:\n- przywraca 10% HP\n- zyskuje 2 [Enhancement]\n- zyskuje 2 [Agility]\n- zyskuje 2 [Protection]",
       "kr_sha256": "dc1aa6ca56ed1f58868f45bd0e756c8554dbbe8efc21ad56d5e4044ae44564d8",
       "en_sha256": "244a502924404e3bd71a11f22ae59ac31727c59eae77b1dcbbf9d9db31f2ed2d",
       "origin": "ai"
     },
     "dataList[id=140906].levelList[level=1].desc": {
-      "pl": "priorytet: Wino Wróżek",
+      "pl": "priorytet: Wróżkowe Wino",
       "kr_sha256": "b7e2f4382f7622414a47add9fe91f6f4f9cc68dd1f6501f4ca0dd4b42a448193",
       "en_sha256": "a66cb812bcf15f8c31dbb14f48a30c7e052c975fb157aeb9daf9655328d5f4a7",
       "origin": "ai"

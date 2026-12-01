@@ -127,13 +127,13 @@
       "origin": "ai"
     },
     "dataList[id=TimeRentalTwo].desc": {
-      "pl": "Na koniec tury\n- W następnej turze zyskuje {1} Pośpiechu, Wzrostu Mocy Starcia i Wrażliwości.\n- Przy 1 Liczniku zamiast powyższego efektu zyskuje w następnej turze {0} Spętań\n- Zyskuje 1 Siły i traci 1 Licznika\n- Jeżeli ma więcej Spętań niż Pośpiechu, efekt Pożyczonego Czasu znika, a jednostka zostaje przełamana.",
+      "pl": "Na koniec tury\n- W następnej turze zyskuje {1} Pośpiechu, Wzrostu Mocy Starcia i Wrażliwości.\n- Przy 1 Liczniku zamiast powyższego efektu zyskuje w następnej turze {0} Spętań\n- Zyskuje 1 Siły i traci 1 Licznika\n- Jeżeli ma więcej Spętań niż Pośpiechu, efekt Pożyczonego czasu znika, a jednostka zostaje przełamana.",
       "kr_sha256": "6883f556e7c2d7103c9481d89c360af102c61d6ee316eed7ec861052c21af327",
       "en_sha256": "a7360282673551bba7512735fd7a3f76efa57671ad6deb9223c048a536a81878",
       "origin": "ai"
     },
     "dataList[id=TimeRentalTwo].name": {
-      "pl": "Pożyczony Czas Korporacji T",
+      "pl": "Pożyczony czas Korporacji T",
       "kr_sha256": "165e4c03b821c5cf67260dd2d522352b5b2da76b07b4b98897fc7c9eb654b0b8",
       "en_sha256": "9a4c0ef8e50b3e434f64bad883c27ed4c7cf6842da18ada8e8dcec1325b13dd7",
       "origin": "ai"

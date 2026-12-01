@@ -25,7 +25,7 @@
       "origin": "ai"
     },
     "dataList[id=BloodyCrave].desc": {
-      "pl": "- Zyskuje 1 Wzrost Mocy Starcia i 1 Wzrost Obrażeń\n- Przy trafieniu zyskuje 1 Zmagazynowanej Krwi\n- Jeżeli w tej turze nie zdobył Zmagazynowanej Krwi, zamiast powyższych efektów zyskuje w następnej turze 2 Wrażliwości, 1 Pośpiech i 4 Wzrostu Poziomu Ataku",
+      "pl": "- Zyskuje 1 Wzrost Mocy Starcia i 1 Wzrost Obrażeń\n- Przy trafieniu zyskuje 1 Zatrzymanej krwi\n- Jeżeli w tej turze nie zdobył Zatrzymanej krwi, zamiast powyższych efektów zyskuje w następnej turze 2 Wrażliwości, 1 Pośpiech i 4 Wzrostu Poziomu Ataku",
       "kr_sha256": "4cf2039a808cf057c20437c6d5b1dd691d71c2206b65e61df5004197b5b9e4e2",
       "en_sha256": "d42a37be972f8f7ce17aff58706caaf9372831eb9b43ebd088f1744a11421fc5",
       "origin": "ai"
@@ -55,7 +55,7 @@
       "origin": "ai"
     },
     "dataList[id=KeptBlood].name": {
-      "pl": "Zmagazynowana Krew",
+      "pl": "Zatrzymana krew",
       "kr_sha256": "4cddfc64fc89594089142ab57f64e0284e2372b3d62ca0c5cb8a5f96e7d010b5",
       "en_sha256": "7ee53fcd551fe6110cbc9814c3ee5ca453bfbd3d86a01699d68bbdcdb2f4c08f",
       "origin": "ai"

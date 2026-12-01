@@ -127,7 +127,7 @@
       "origin": "ai"
     },
     "dataList[id=10508].options[#0].messageDesc": {
-      "pl": "Test z Przewagą Żądzy i Smutku. Sukces daje podarunek E.G.O Krwawienia.",
+      "pl": "Test z ułatwieniem (Żądza · Przygnębienie). Sukces: otrzymujesz E.G.O Gift (Krwawienie)",
       "kr_sha256": "ba824824e7549f5a24f3fe4fd86c708cf5534cdbffe479dfbc6645b0fad419c7",
       "en_sha256": "b1370182279fbf3e016ef3c0f34ddbc2ed181a2da94c28b668d00db123aa7ef7",
       "origin": "ai"
@@ -241,7 +241,7 @@
       "origin": "ai"
     },
     "dataList[id=910701].options[#0].message": {
-      "pl": "Przyciskamy jeden z przycisków w górnym rzędzie.",
+      "pl": "Nacisnąć jeden z przycisków w górnym rzędzie.",
       "kr_sha256": "7ed6fa22a733f18f1146e38b9b959a28c741f96bc571d57a9cae8004f62d13d2",
       "en_sha256": "a5801470f3f5f97e3a3851adcb438e07717a3eda56cb8c743f9c00c9b98620e6",
       "origin": "ai"
@@ -259,7 +259,7 @@
       "origin": "ai"
     },
     "dataList[id=910701].options[#1].message": {
-      "pl": "Przyciskamy jeden z przycisków w środkowym rzędzie.",
+      "pl": "Nacisnąć jeden z przycisków w środkowym rzędzie.",
       "kr_sha256": "d5ad0463497a22ef9d043b3d0d399d707d8ecb286e7a84a944f7538bbafe3c46",
       "en_sha256": "bce7f3b33073348f8640179eb8b230b5323656af0482bfdfdd56c6f1067a39e4",
       "origin": "ai"
@@ -277,13 +277,13 @@
       "origin": "ai"
     },
     "dataList[id=910701].options[#2].message": {
-      "pl": "Przyciskamy jeden z przycisków w dolnym rzędzie.",
+      "pl": "Nacisnąć jeden z przycisków w dolnym rzędzie.",
       "kr_sha256": "9515c8809500e5701062717c60429d6cc7807a70cf5ceab187496948081aafe9",
       "en_sha256": "2c8e6a1a367db56f7a830733d06369a94c1a83c39dbdca5acace40d0531f6ec6",
       "origin": "ai"
     },
     "dataList[id=910701].options[#2].messageDesc": {
-      "pl": "Zdobądź podarunek E.G.O bez atrybutu",
+      "pl": "Otrzymujesz E.G.O Gift (uniwersalny)",
       "kr_sha256": "627390042f01189e5490f2ac76d61614ff3fc97a52e3eb871e19c4e3a97dae8e",
       "en_sha256": "caf802972f5c60a8b4015a8a90fc255f5f427b4346e945575c97348f2055834d",
       "origin": "ai"
@@ -505,7 +505,7 @@
       "origin": "ai"
     },
     "dataList[id=971050].options[#0].messageDesc": {
-      "pl": "Test z Przewagą Żądzy i Dumy. Sukces daje podarunek E.G.O bez atrybutu.",
+      "pl": "Test z ułatwieniem (Żądza · Pycha). Sukces: otrzymujesz E.G.O Gift (uniwersalny)",
       "kr_sha256": "3077eba7a5adcdc8455fb09f1cc7d82f8c972e21292d716fd2d06c0152bf50f0",
       "en_sha256": "f1a542eb70b9b105a03990e5991a6b6527d147e6e60fb7974a7d200cdb1589c5",
       "origin": "ai"

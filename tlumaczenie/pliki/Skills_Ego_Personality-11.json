@@ -205,7 +205,7 @@
       "en_sha256": "992b3299061eb2b2e226baccfbb2ba6c122d1e0a85c66a1b9aee3bac5f9c76b3"
     },
     "dataList[id=2110611].levelList[level=1].abName": {
-      "pl": "Król w Okowach",
+      "pl": "Spętany Król",
       "kr_sha256": "fcb57fc25729c4559666f2f949ba022607f8891714afb69115fd2faf362dd4b3",
       "en_sha256": "136295ed0633523630baf3864d64dc49be3f27377baec1c5c9fc2bb76a62215d",
       "origin": "ai"
@@ -240,7 +240,7 @@
       "en_sha256": "f61993f45462313356a2bc51f7c65cc036652c81698b897a6fba6b3ddf047464"
     },
     "dataList[id=2110611].levelList[level=3].abName": {
-      "pl": "Król w Okowach",
+      "pl": "Spętany Król",
       "kr_sha256": "fcb57fc25729c4559666f2f949ba022607f8891714afb69115fd2faf362dd4b3",
       "en_sha256": "136295ed0633523630baf3864d64dc49be3f27377baec1c5c9fc2bb76a62215d",
       "origin": "ai"
@@ -275,7 +275,7 @@
       "en_sha256": "f61993f45462313356a2bc51f7c65cc036652c81698b897a6fba6b3ddf047464"
     },
     "dataList[id=2110611].levelList[level=4].abName": {
-      "pl": "Król w Okowach",
+      "pl": "Spętany Król",
       "kr_sha256": "fcb57fc25729c4559666f2f949ba022607f8891714afb69115fd2faf362dd4b3",
       "en_sha256": "136295ed0633523630baf3864d64dc49be3f27377baec1c5c9fc2bb76a62215d",
       "origin": "ai"
@@ -310,7 +310,7 @@
       "en_sha256": "f61993f45462313356a2bc51f7c65cc036652c81698b897a6fba6b3ddf047464"
     },
     "dataList[id=2110621].levelList[level=1].abName": {
-      "pl": "Król w Okowach",
+      "pl": "Spętany Król",
       "kr_sha256": "fcb57fc25729c4559666f2f949ba022607f8891714afb69115fd2faf362dd4b3",
       "en_sha256": "136295ed0633523630baf3864d64dc49be3f27377baec1c5c9fc2bb76a62215d",
       "origin": "ai"
@@ -351,7 +351,7 @@
       "en_sha256": "f61993f45462313356a2bc51f7c65cc036652c81698b897a6fba6b3ddf047464"
     },
     "dataList[id=2110621].levelList[level=3].abName": {
-      "pl": "Król w Okowach",
+      "pl": "Spętany Król",
       "kr_sha256": "fcb57fc25729c4559666f2f949ba022607f8891714afb69115fd2faf362dd4b3",
       "en_sha256": "136295ed0633523630baf3864d64dc49be3f27377baec1c5c9fc2bb76a62215d",
       "origin": "ai"
@@ -398,7 +398,7 @@
       "en_sha256": "f61993f45462313356a2bc51f7c65cc036652c81698b897a6fba6b3ddf047464"
     },
     "dataList[id=2110621].levelList[level=4].abName": {
-      "pl": "Król w Okowach",
+      "pl": "Spętany Król",
       "kr_sha256": "fcb57fc25729c4559666f2f949ba022607f8891714afb69115fd2faf362dd4b3",
       "en_sha256": "136295ed0633523630baf3864d64dc49be3f27377baec1c5c9fc2bb76a62215d",
       "origin": "ai"
@@ -451,7 +451,7 @@
       "en_sha256": "f61993f45462313356a2bc51f7c65cc036652c81698b897a6fba6b3ddf047464"
     },
     "dataList[id=2110711].levelList[level=1].abName": {
-      "pl": "Zbłąkany Pasażer",
+      "pl": "Zabłąkany Pasażer",
       "kr_sha256": "edb4b8f792c8eba62c0da0130aa3dbf634e04a3d4144ddd52b287ebdeb1644d1",
       "en_sha256": "903e6d3cb38d6c3f7e8272fb62661b21bf3b0371965db4f80d81b76fbbcac5a8",
       "origin": "ai"
@@ -486,7 +486,7 @@
       "en_sha256": "fef76c84108a8991a8eff678aa4c88252194663801c0ba5a263d9ae5a0048df6"
     },
     "dataList[id=2110711].levelList[level=3].abName": {
-      "pl": "Zbłąkany Pasażer",
+      "pl": "Zabłąkany Pasażer",
       "kr_sha256": "edb4b8f792c8eba62c0da0130aa3dbf634e04a3d4144ddd52b287ebdeb1644d1",
       "en_sha256": "903e6d3cb38d6c3f7e8272fb62661b21bf3b0371965db4f80d81b76fbbcac5a8",
       "origin": "ai"
@@ -521,7 +521,7 @@
       "en_sha256": "fef76c84108a8991a8eff678aa4c88252194663801c0ba5a263d9ae5a0048df6"
     },
     "dataList[id=2110711].levelList[level=4].abName": {
-      "pl": "Zbłąkany Pasażer",
+      "pl": "Zabłąkany Pasażer",
       "kr_sha256": "edb4b8f792c8eba62c0da0130aa3dbf634e04a3d4144ddd52b287ebdeb1644d1",
       "en_sha256": "903e6d3cb38d6c3f7e8272fb62661b21bf3b0371965db4f80d81b76fbbcac5a8",
       "origin": "ai"
@@ -556,7 +556,7 @@
       "en_sha256": "fef76c84108a8991a8eff678aa4c88252194663801c0ba5a263d9ae5a0048df6"
     },
     "dataList[id=2110721].levelList[level=1].abName": {
-      "pl": "Zbłąkany Pasażer",
+      "pl": "Zabłąkany Pasażer",
       "kr_sha256": "edb4b8f792c8eba62c0da0130aa3dbf634e04a3d4144ddd52b287ebdeb1644d1",
       "en_sha256": "903e6d3cb38d6c3f7e8272fb62661b21bf3b0371965db4f80d81b76fbbcac5a8",
       "origin": "ai"
@@ -591,7 +591,7 @@
       "en_sha256": "fef76c84108a8991a8eff678aa4c88252194663801c0ba5a263d9ae5a0048df6"
     },
     "dataList[id=2110721].levelList[level=3].abName": {
-      "pl": "Zbłąkany Pasażer",
+      "pl": "Zabłąkany Pasażer",
       "kr_sha256": "edb4b8f792c8eba62c0da0130aa3dbf634e04a3d4144ddd52b287ebdeb1644d1",
       "en_sha256": "903e6d3cb38d6c3f7e8272fb62661b21bf3b0371965db4f80d81b76fbbcac5a8",
       "origin": "ai"
@@ -626,7 +626,7 @@
       "en_sha256": "fef76c84108a8991a8eff678aa4c88252194663801c0ba5a263d9ae5a0048df6"
     },
     "dataList[id=2110721].levelList[level=4].abName": {
-      "pl": "Zbłąkany Pasażer",
+      "pl": "Zabłąkany Pasażer",
       "kr_sha256": "edb4b8f792c8eba62c0da0130aa3dbf634e04a3d4144ddd52b287ebdeb1644d1",
       "en_sha256": "903e6d3cb38d6c3f7e8272fb62661b21bf3b0371965db4f80d81b76fbbcac5a8",
       "origin": "ai"
@@ -847,7 +847,7 @@
       "en_sha256": "b92fae600ceaf3cccaeb5e4e8db25dbed443f2ebf14684e4195cab3b23822ad0"
     },
     "dataList[id=2110911].levelList[level=1].abName": {
-      "pl": "Pobawisz się?",
+      "pl": "Pobawisz się ze mną?",
       "kr_sha256": "f7f120a5f9f8a1644de0dc751e856c00747ec60b84e6185c7cb114ef6e8e84cf",
       "en_sha256": "647b8fad6b6c0da74fa6214e4da9ea087ff2ba06e58df6a32942fe927efa520a",
       "origin": "ai"
@@ -894,7 +894,7 @@
       "en_sha256": "5720c328ea58799cae76ef1f70a8b93bc9c71b18baf403ece9f86f08abdbf81c"
     },
     "dataList[id=2110911].levelList[level=3].abName": {
-      "pl": "Pobawisz się?",
+      "pl": "Pobawisz się ze mną?",
       "kr_sha256": "f7f120a5f9f8a1644de0dc751e856c00747ec60b84e6185c7cb114ef6e8e84cf",
       "en_sha256": "647b8fad6b6c0da74fa6214e4da9ea087ff2ba06e58df6a32942fe927efa520a",
       "origin": "ai"
@@ -947,7 +947,7 @@
       "en_sha256": "5720c328ea58799cae76ef1f70a8b93bc9c71b18baf403ece9f86f08abdbf81c"
     },
     "dataList[id=2110911].levelList[level=4].abName": {
-      "pl": "Pobawisz się?",
+      "pl": "Pobawisz się ze mną?",
       "kr_sha256": "f7f120a5f9f8a1644de0dc751e856c00747ec60b84e6185c7cb114ef6e8e84cf",
       "en_sha256": "647b8fad6b6c0da74fa6214e4da9ea087ff2ba06e58df6a32942fe927efa520a",
       "origin": "ai"
@@ -1000,7 +1000,7 @@
       "en_sha256": "5720c328ea58799cae76ef1f70a8b93bc9c71b18baf403ece9f86f08abdbf81c"
     },
     "dataList[id=2110921].levelList[level=1].abName": {
-      "pl": "Pobawisz się?",
+      "pl": "Pobawisz się ze mną?",
       "kr_sha256": "f7f120a5f9f8a1644de0dc751e856c00747ec60b84e6185c7cb114ef6e8e84cf",
       "en_sha256": "647b8fad6b6c0da74fa6214e4da9ea087ff2ba06e58df6a32942fe927efa520a",
       "origin": "ai"
@@ -1047,7 +1047,7 @@
       "en_sha256": "5720c328ea58799cae76ef1f70a8b93bc9c71b18baf403ece9f86f08abdbf81c"
     },
     "dataList[id=2110921].levelList[level=3].abName": {
-      "pl": "Pobawisz się?",
+      "pl": "Pobawisz się ze mną?",
       "kr_sha256": "f7f120a5f9f8a1644de0dc751e856c00747ec60b84e6185c7cb114ef6e8e84cf",
       "en_sha256": "647b8fad6b6c0da74fa6214e4da9ea087ff2ba06e58df6a32942fe927efa520a",
       "origin": "ai"
@@ -1100,7 +1100,7 @@
       "en_sha256": "5720c328ea58799cae76ef1f70a8b93bc9c71b18baf403ece9f86f08abdbf81c"
     },
     "dataList[id=2110921].levelList[level=4].abName": {
-      "pl": "Pobawisz się?",
+      "pl": "Pobawisz się ze mną?",
       "kr_sha256": "f7f120a5f9f8a1644de0dc751e856c00747ec60b84e6185c7cb114ef6e8e84cf",
       "en_sha256": "647b8fad6b6c0da74fa6214e4da9ea087ff2ba06e58df6a32942fe927efa520a",
       "origin": "ai"

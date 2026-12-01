@@ -381,7 +381,7 @@
       "origin": "ai"
     },
     "dataList[id=854206].levelList[level=1].desc": {
-      "pl": "[StartBattle] przywołuje Wino Wróżek w następnej turze\n[DefeatDuel] Wino Wróżek zostaje przywołane z 70% HP",
+      "pl": "[StartBattle] przywołuje Wróżkowe Wino w następnej turze\n[DefeatDuel] Wróżkowe Wino zostaje przywołane z 70% HP",
       "kr_sha256": "45df93735e9acd77417fcd62976fe7090728f00216cc7fad129378bff17a97fa",
       "en_sha256": "ff67031a3beec5b6dac1acff786670b7c365c3796f34dc2106d47afc00fa7e41",
       "origin": "ai"
@@ -771,7 +771,7 @@
       "origin": "ai"
     },
     "dataList[id=854706].levelList[level=1].desc": {
-      "pl": "[StartBattle] przywołuje Wino Wróżek w następnej turze\n[DefeatDuel] Wino Wróżek zostaje przywołane z 50% HP",
+      "pl": "[StartBattle] przywołuje Wróżkowe Wino w następnej turze\n[DefeatDuel] Wróżkowe Wino zostaje przywołane z 50% HP",
       "kr_sha256": "ea02f88dd1d9395cb44f2693e322af152e60efd013c8fdfd26e6c12db8c0a1d6",
       "en_sha256": "8f1926eed1e7f5eb54eb04c4d81b487b8a3b26e62b49bbc83a7fc4eb81fbffa8",
       "origin": "ai"
@@ -1095,7 +1095,7 @@
       "en_sha256": "c2a2f5ed258a86a59de7e2334d52654b2adadbc8e0f5784ed50b19ea107e47b8"
     },
     "dataList[id=855102].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] zyskuje 3 Pożyczony Czas w następnej turze",
+      "pl": "[OnSucceedAttack] zyskuje 3 Pożyczony czas w następnej turze",
       "kr_sha256": "51c2fe4dd1d19096f86e399d13db5ffcb83d38250e5c7a7b482aac76b018ba63",
       "en_sha256": "0c5138d92c0c13a3aead80e7ade8578a36bfde80fdaf4a9f3b7b543aadf35960",
       "origin": "ai"
@@ -1130,7 +1130,7 @@
       "origin": "ai"
     },
     "dataList[id=855103].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] zadaje +20% obrażeń za każdy <sprite name=\"TimeRental\"><color=#f8c200><u><link=\"TimeRental\">Pożyczony Czas</link></u></color>",
+      "pl": "[OnSucceedAttack] zadaje +20% obrażeń za każdy <sprite name=\"TimeRental\"><color=#f8c200><u><link=\"TimeRental\">Pożyczony czas</link></u></color>",
       "kr_sha256": "200f316774e90f55028033f9cefbec408ea0b649209b61b4e399281d344200f0",
       "en_sha256": "2d326ba2cb2758786f9e35922ce307d951c69bf235f70b98bd13cfdceda80a73",
       "origin": "ai"
@@ -1142,7 +1142,7 @@
       "origin": "ai"
     },
     "dataList[id=855103].levelList[level=1].desc": {
-      "pl": "Moc Umiejętności +1 za każdy <sprite name=\"TimeRental\"><color=#f8c200><u><link=\"TimeRental\">Pożyczony Czas</link></u></color>\n[DefeatDuel] zużywa 3 Liczniki Ładowania",
+      "pl": "Moc Umiejętności +1 za każdy <sprite name=\"TimeRental\"><color=#f8c200><u><link=\"TimeRental\">Pożyczony czas</link></u></color>\n[DefeatDuel] zużywa 3 Liczniki Ładowania",
       "kr_sha256": "fc952aef54351d76844454ed09062650a4ece61af51519534ad70cc6a3e00dcb",
       "en_sha256": "19c652f3c41cf943e57e0fd354302fb0dc00e8e70acfd97d74be6dc61aa358d0",
       "origin": "ai"

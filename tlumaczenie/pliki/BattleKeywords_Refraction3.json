@@ -25,7 +25,7 @@
       "origin": "ai"
     },
     "dataList[id=MRcAfBb].name": {
-      "pl": "Czerwono Ubarwiona Bawełna",
+      "pl": "Bawełna zbroczona czerwienią",
       "kr_sha256": "663c4c497f46dce8bda6da05e774cf6a0dd94f10dcf05fad425f733549dc2297",
       "en_sha256": "5da9546a791b58365299f44e5c49c29f61be72c8346768c11c22f6f8fce564b4",
       "origin": "ai"
@@ -43,7 +43,7 @@
       "origin": "ai"
     },
     "dataList[id=MRcAiBa].name": {
-      "pl": "Ognik",
+      "pl": "Iskra płomienia",
       "kr_sha256": "914f926af38fae4e501ff5bc38fe4bb39b8af4e6b0f389ee0c0f8737bcb2d716",
       "en_sha256": "cb1655db847dad4c82840dd4673a6af736cc3cc437db70c23f357ac82b47cc43",
       "origin": "ai"
@@ -67,7 +67,7 @@
       "origin": "ai"
     },
     "dataList[id=MRcAiBc].name": {
-      "pl": "Iskra",
+      "pl": "Podpalenie",
       "kr_sha256": "adaaab0aedc42a23d799f41a242b3216c80842e05c043992b995f2600b330951",
       "en_sha256": "529bc3b07127ecb7e53a4dcf1991d9152c24537d919178022b2c42657f79a26b",
       "origin": "ai"
@@ -127,7 +127,7 @@
       "origin": "ai"
     },
     "dataList[id=MRcAmBd].name": {
-      "pl": "Wszystkowidzące Spojrzenie",
+      "pl": "Spojrzenie widzące wszystko",
       "kr_sha256": "493da77cdebb8b5b5453efc0685fcdc0878b1f0448d1f33ee38e3b31611c402f",
       "en_sha256": "583685b6264275a843f778dce94cc832fe95fc849e3add378aef7ffb481992ee",
       "origin": "ai"

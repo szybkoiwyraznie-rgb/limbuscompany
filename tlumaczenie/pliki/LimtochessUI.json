@@ -805,7 +805,7 @@
       "origin": "ai"
     },
     "dataList[id=limtochess_defense_identity_condition_10111].content": {
-      "pl": "Użyj Umiejętności obrony zamiast Umiejętności 1 przy Wabiku Wróżek poniżej 3",
+      "pl": "Użyj Umiejętności obrony zamiast Umiejętności 1 przy Wróżkowej przynęcie poniżej 3",
       "kr_sha256": "f918e13d14f1510181e82eec983321f213c5ffef1a83579093afe79f8168e240",
       "en_sha256": "5b008913e453714cce3542d2a42aabd49acc11e289398eb0c04a9a215b5904dd",
       "origin": "ai"
@@ -883,13 +883,13 @@
       "origin": "ai"
     },
     "dataList[id=limtochess_defense_identity_condition_10309].content": {
-      "pl": "Użyj Umiejętności obrony, gdy można rozpocząć Pożyczony Czas",
+      "pl": "Użyj Umiejętności obrony, gdy można rozpocząć Pożyczony czas",
       "kr_sha256": "bbf4c09e87ad1ddf7fede1af205f6d8a6bdfbe1507c0f49da7746e0b7df3ba2c",
       "en_sha256": "effa4e671cdb0a19d03390bdc6a014571e02a0fad77235bd5cdfe464f8d45517",
       "origin": "ai"
     },
     "dataList[id=limtochess_defense_identity_condition_10310].content": {
-      "pl": "Użyj Umiejętności obrony zamiast Umiejętności 1, gdy masz 10+ Krwawej Uczty, mniej niż 10 Twardej Krwi i 60%+ HP",
+      "pl": "Użyj Umiejętności obrony zamiast Umiejętności 1, gdy masz 10+ Krwawej uczty, mniej niż 10 Twardej Krwi i 60%+ HP",
       "kr_sha256": "18ca318501d2f0e0a3652200dedcadb748a50ae80ef66e3291ed398765d2761a",
       "en_sha256": "6dfa29d7b28eecd1e41144d4ccf8893e50db9e053699a3cd9554a6c7df2a47d0",
       "origin": "ai"
@@ -1153,7 +1153,7 @@
       "origin": "ai"
     },
     "dataList[id=limtochess_defense_identity_condition_10909].content": {
-      "pl": "Użyj Umiejętności obrony, gdy można rozpocząć Pożyczony Czas",
+      "pl": "Użyj Umiejętności obrony, gdy można rozpocząć Pożyczony czas",
       "kr_sha256": "bbf4c09e87ad1ddf7fede1af205f6d8a6bdfbe1507c0f49da7746e0b7df3ba2c",
       "en_sha256": "effa4e671cdb0a19d03390bdc6a014571e02a0fad77235bd5cdfe464f8d45517",
       "origin": "ai"
@@ -1279,7 +1279,7 @@
       "origin": "ai"
     },
     "dataList[id=limtochess_defense_identity_condition_11113].content": {
-      "pl": "Użyj Umiejętności obrony, gdy można rozpocząć Pożyczony Czas",
+      "pl": "Użyj Umiejętności obrony, gdy można rozpocząć Pożyczony czas",
       "kr_sha256": "bbf4c09e87ad1ddf7fede1af205f6d8a6bdfbe1507c0f49da7746e0b7df3ba2c",
       "en_sha256": "effa4e671cdb0a19d03390bdc6a014571e02a0fad77235bd5cdfe464f8d45517",
       "origin": "ai"
@@ -1291,7 +1291,7 @@
       "origin": "ai"
     },
     "dataList[id=limtochess_defense_identity_condition_11210].content": {
-      "pl": "Użyj Umiejętności obrony przy HP 40% lub mniej, jeśli masz Krwawą Ucztę. W przeciwnym razie użyj Umiejętności obrony zamiast Umiejętności 1 przy Zmęczonym Sercu poniżej 3 i HP 60%+ po zapłacie kosztu Krwawienia",
+      "pl": "Użyj Umiejętności obrony przy HP 40% lub mniej, jeśli masz Krwawą ucztę. W przeciwnym razie użyj Umiejętności obrony zamiast Umiejętności 1 przy Zużytym sercu poniżej 3 i HP 60%+ po zapłacie kosztu Krwawienia",
       "kr_sha256": "8ad528c867a72eec2d0fad1fd782906c6e061d637fd1b21ef18a456402d81c75",
       "en_sha256": "30537260e7b06ead78fb0d157f1ed5e18780e7c45461f4808cee9f6562a81c40",
       "origin": "ai"
@@ -1681,7 +1681,7 @@
       "origin": "ai"
     },
     "dataList[id=limtochess_egoreplace_sync_label].content": {
-      "pl": "Analiza Anomalii",
+      "pl": "Interpretacja Anomalii",
       "kr_sha256": "92c48bfa94cdf90c990c236c2c639ea41b2489a704a8ce9a00f55787edc271dc",
       "en_sha256": "358844d8ed1b124df0d9b2b23efd54492b1705616e8c121db7bcaa9d39137163",
       "origin": "ai"
@@ -1921,7 +1921,7 @@
       "origin": "ai"
     },
     "dataList[id=limtochess_elite_head_recruit].content": {
-      "pl": "Wystawienie do składu",
+      "pl": "Wybór do składu",
       "kr_sha256": "5a395c8fe5a087078de6dc0d515363f6894fac8808305c43e1845dd9f0d0a5d4",
       "en_sha256": "59f7b430b12aac74d4ccb826bb7813d26011b4dacf9805a776245cfb30001d6e",
       "origin": "ai"
@@ -4183,7 +4183,7 @@
       "origin": "ai"
     },
     "dataList[id=limtochess_report_detail_ally_death].content": {
-      "pl": "Śmierć Sojusznika",
+      "pl": "Śmierć sojusznika",
       "kr_sha256": "799f5b4441c724a22ba095d2d03a9467f2ec24c625c3f7e78b1ec6922d00f72a",
       "en_sha256": "eebaab5b4f511d3e29fd9ffa54b4dd988c5b1b4fe5284777db47909464c4d2a5",
       "origin": "ai"
@@ -5551,7 +5551,7 @@
       "origin": "ai"
     },
     "dataList[id=limtochess_synergy_set_dawn_office].content": {
-      "pl": "Biuro Świtu",
+      "pl": "Biuro Jutrzenka",
       "kr_sha256": "66f216aa28436977b6d6a4b78f286d88d47a112721d1e6b08136862968a74980",
       "en_sha256": "a91eb4b0f9898e739db1453e70a833cef94df8c299c897f8c8a0784ae8229fbe",
       "origin": "ai"
@@ -5761,13 +5761,13 @@
       "origin": "ai"
     },
     "dataList[id=limtochess_synergy_set_wedge_dawn_office].content": {
-      "pl": "Klin + Biuro Świtu",
+      "pl": "Klin + Biuro Jutrzenka",
       "kr_sha256": "2aebf717fc81c5ad89bf667b9b0f799a3eca4fc46cdd3f31cc39f42e3abc0610",
       "en_sha256": "c0b598acf92cdd93dda6d43721ee7fabe29233c243059d578d312cb5e168e768",
       "origin": "ai"
     },
     "dataList[id=limtochess_synergy_set_wedge_office].content": {
-      "pl": "Biuro Klina",
+      "pl": "Biuro Klin",
       "kr_sha256": "07fc5ca9213d2e2c13ff45beea36fee30ec827b8998babe72d21b0dabf3e8cbf",
       "en_sha256": "05ddbe5003ced79da2bef677a8ff8d2cbd72ae0e7312cba075e71fbc448343a7",
       "origin": "ai"

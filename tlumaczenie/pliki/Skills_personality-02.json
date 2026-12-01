@@ -1259,7 +1259,7 @@
       "origin": "ai"
     },
     "dataList[id=1021103].levelList[level=3].desc": {
-      "pl": "[StartBattle] Zyskuje 7 [Combustion] i zwiększa własny Licznik [Combustion] o 1\n[BeforeUse] Przy 30+ [Combustion] zamiast tego uruchamia „Maks. Dostrojenie Gwiazdy Płomiennego Kwiatu 【Degradacja】”\nZadaje +7.5% obrażeń za każde 5 [Combustion] (maks. 30%)\n[WhenUse] Przy 10+ ([Combustion] własnej + [Combustion] celu) Moc Bazowa +1\n[WhenUse] Jeżeli brakuje tej jednostce 30%+ HP, Moc Monet +1",
+      "pl": "[StartBattle] Zyskuje 7 [Combustion] i zwiększa własny Licznik [Combustion] o 1\n[BeforeUse] Przy 30+ [Combustion] zamiast tego uruchamia „Pełne zestrojenie z G.P.K. [Degradująca Korozja]”\nZadaje +7.5% obrażeń za każde 5 [Combustion] (maks. 30%)\n[WhenUse] Przy 10+ ([Combustion] własnej + [Combustion] celu) Moc Bazowa +1\n[WhenUse] Jeżeli brakuje tej jednostce 30%+ HP, Moc Monet +1",
       "kr_sha256": "ba5e675b33f945274f9e759fff2749dfb55ef2d7ca4bb44f643e611b682f7b4f",
       "en_sha256": "cb4a137a2d8063fead8d7ce23ab0e851ddbf35d767216ab2c0b40d05ef90aaf4",
       "origin": "ai"
@@ -1282,7 +1282,7 @@
       "origin": "ai"
     },
     "dataList[id=1021103].levelList[level=4].desc": {
-      "pl": "[StartBattle] Zyskuje 7 [Combustion] i zwiększa własny Licznik [Combustion] o 1\n[BeforeUse] Przy 30+ [Combustion] zamiast tego uruchamia „Maks. Dostrojenie Gwiazdy Płomiennego Kwiatu 【Degradacja】”\nZadaje +12.5% obrażeń za każde 5 [Combustion] (maks. 50%)\n[WhenUse] Moc Bazowa +1 za każde 10 ([Combustion] własnej + [Combustion] celu) (maks. 2)\n[WhenUse] Moc Monet +1 za każde 30% brakującego HP tej jednostki (maks. 2)",
+      "pl": "[StartBattle] Zyskuje 7 [Combustion] i zwiększa własny Licznik [Combustion] o 1\n[BeforeUse] Przy 30+ [Combustion] zamiast tego uruchamia „Pełne zestrojenie z G.P.K. [Degradująca Korozja]”\nZadaje +12.5% obrażeń za każde 5 [Combustion] (maks. 50%)\n[WhenUse] Moc Bazowa +1 za każde 10 ([Combustion] własnej + [Combustion] celu) (maks. 2)\n[WhenUse] Moc Monet +1 za każde 30% brakującego HP tej jednostki (maks. 2)",
       "kr_sha256": "ea0259535909ad17e58e5e77672019f2b0c32cf99973808f609a8fb83a46fc75",
       "en_sha256": "10d8245d4f64ae20c0d6eb5c92dbea2e39dd71877b882f4a7eada4336b7f24ff",
       "origin": "ai"
@@ -1601,7 +1601,7 @@
       "origin": "ai"
     },
     "dataList[id=1021203].levelList[level=3].desc": {
-      "pl": "Jeżeli Szybkość tej jednostki jest większa niż celu, zadaje +(różnica Szybkości x Moc [Burst] celu)% obrażeń (maks. 50%)\nJeżeli Szybkość tej jednostki jest większa od celu o 2 lub więcej, Moc Monet +1\n[StartBattle] Zyskuje 1 [SupportProtect] (1 raz na turę)\n[BeforeUse] Przy 10+ [EnhanceZilu] zamiast tego uruchamia „Wyższy Heishou - Technika Mao: Objawienie Morza Chmur”\n[WhenUse] Zyskuje 3 [LegStrength]\n[WinDuel] Zwiększa Licznik [Burst] o 2",
+      "pl": "Jeżeli Szybkość tej jednostki jest większa niż celu, zadaje +(różnica Szybkości x Moc [Burst] celu)% obrażeń (maks. 50%)\nJeżeli Szybkość tej jednostki jest większa od celu o 2 lub więcej, Moc Monet +1\n[StartBattle] Zyskuje 1 [SupportProtect] (1 raz na turę)\n[BeforeUse] Przy 10+ [EnhanceZilu] zamiast tego uruchamia „Sekretna technika Gałęzi Mao Heishou: Objawienie Morza Chmur”\n[WhenUse] Zyskuje 3 [LegStrength]\n[WinDuel] Zwiększa Licznik [Burst] o 2",
       "kr_sha256": "bbf36351c8fb83bb40c594e0ecb3634c6c11af1ad7e47fdf3c7ecb4bc46cdd1f",
       "en_sha256": "ad363153aa941e9aff23d9de5ed7353f63dde65904d556bf71696138f58b8a17",
       "origin": "ai"
@@ -1654,7 +1654,7 @@
       "origin": "ai"
     },
     "dataList[id=1021203].levelList[level=4].desc": {
-      "pl": "Jeżeli Szybkość tej jednostki jest większa niż celu, zadaje +(różnica Szybkości x Moc [Burst] celu)% obrażeń (maks. 50%)\n<style=\"highlight\">Zyskuje Moc Monet zależnie od przewagi Szybkości (Moc Monet +1 za każde 2 różnicy Szybkości; maks. 2)</style>\n[StartBattle] Zyskuje 1 [SupportProtect] (1 raz na turę)\n[BeforeUse] Przy 10+ [EnhanceZilu] zamiast tego uruchamia „Wyższy Heishou - Technika Mao: Objawienie Morza Chmur”\n<style=\"highlight\">[WhenUse] Jeżeli cel ma 15+ [Burst], Moc Monet +1</style>\n[WhenUse] Zyskuje 3 [LegStrength]\n[WinDuel] Zwiększa Licznik [Burst] o 2",
+      "pl": "Jeżeli Szybkość tej jednostki jest większa niż celu, zadaje +(różnica Szybkości x Moc [Burst] celu)% obrażeń (maks. 50%)\n<style=\"highlight\">Zyskuje Moc Monet zależnie od przewagi Szybkości (Moc Monet +1 za każde 2 różnicy Szybkości; maks. 2)</style>\n[StartBattle] Zyskuje 1 [SupportProtect] (1 raz na turę)\n[BeforeUse] Przy 10+ [EnhanceZilu] zamiast tego uruchamia „Sekretna technika Gałęzi Mao Heishou: Objawienie Morza Chmur”\n<style=\"highlight\">[WhenUse] Jeżeli cel ma 15+ [Burst], Moc Monet +1</style>\n[WhenUse] Zyskuje 3 [LegStrength]\n[WinDuel] Zwiększa Licznik [Burst] o 2",
       "kr_sha256": "ad169e81cdf4e3167c4c8769c42a48992fe516941c9cc4c69e925ed86f58fc13",
       "en_sha256": "ca83909a5d1aa954552a9e4bcd5dff3b40a1616105b6151f538296a479e42d41",
       "origin": "ai"
@@ -1841,7 +1841,7 @@
       "origin": "ai"
     },
     "dataList[id=1021206].levelList[level=1].desc": {
-      "pl": "[CanDuelGuard]\nUmiejętność wyłącznie dla [SupportProtect]\n[BeforeUse] Przy 10+ [EnhanceZilu] zamiast tego uruchamia „Wyższy Heishou - Technika Mao: Objawienie Morza Chmur”\n[WhenUse] Ta Umiejętność zyskuje +1 Poziomu Obrony za każde 10% łącznie utraconego HP tej jednostki podczas tej potyczki (maks. 6; według Maks. HP z chwili uruchomienia)\n[WhenUse] Do końca działania tej Umiejętności nie zostaje Przełamana przez obrażenia\n[WhenUse] Zyskuje 2 [Protection] (1 raz na turę)",
+      "pl": "[CanDuelGuard]\nUmiejętność wyłącznie dla [SupportProtect]\n[BeforeUse] Przy 10+ [EnhanceZilu] zamiast tego uruchamia „Sekretna technika Gałęzi Mao Heishou: Objawienie Morza Chmur”\n[WhenUse] Ta Umiejętność zyskuje +1 Poziomu Obrony za każde 10% łącznie utraconego HP tej jednostki podczas tej potyczki (maks. 6; według Maks. HP z chwili uruchomienia)\n[WhenUse] Do końca działania tej Umiejętności nie zostaje Przełamana przez obrażenia\n[WhenUse] Zyskuje 2 [Protection] (1 raz na turę)",
       "kr_sha256": "09d0692829af80881c06e7eae87c420d22cbc7b717306b22979ff078dae51770",
       "en_sha256": "bb374b59f571fe5b62da2cc7861ae79fd2bf6139da79ca15a0b3c234ada05f31",
       "origin": "ai"
@@ -1858,7 +1858,7 @@
       "origin": "ai"
     },
     "dataList[id=1021206].levelList[level=4].desc": {
-      "pl": "[CanDuelGuard]\nUmiejętność wyłącznie dla [SupportProtect]\n[BeforeUse] Przy 10+ [EnhanceZilu] zamiast tego uruchamia „Wyższy Heishou - Technika Mao: Objawienie Morza Chmur”\n[WhenUse] Ta Umiejętność zyskuje +1 Poziomu Obrony za każde 10% łącznie utraconego HP tej jednostki podczas tej potyczki (maks. 6; według Maks. HP z chwili uruchomienia)\n[WhenUse] Do końca działania tej Umiejętności nie zostaje Przełamana przez obrażenia\n[WhenUse] Zyskuje 2 [Protection] (1 raz na turę)<style=\"highlight\"></style>",
+      "pl": "[CanDuelGuard]\nUmiejętność wyłącznie dla [SupportProtect]\n[BeforeUse] Przy 10+ [EnhanceZilu] zamiast tego uruchamia „Sekretna technika Gałęzi Mao Heishou: Objawienie Morza Chmur”\n[WhenUse] Ta Umiejętność zyskuje +1 Poziomu Obrony za każde 10% łącznie utraconego HP tej jednostki podczas tej potyczki (maks. 6; według Maks. HP z chwili uruchomienia)\n[WhenUse] Do końca działania tej Umiejętności nie zostaje Przełamana przez obrażenia\n[WhenUse] Zyskuje 2 [Protection] (1 raz na turę)<style=\"highlight\"></style>",
       "kr_sha256": "4c1c7bdb94504e084aa8348d3e5680403af1b00fe5f53b48b84e244dc61e896f",
       "en_sha256": "e6632e77575d5eac9fd49412541a2d14df476ab6a2000beb5e5a533d3f055b05",
       "origin": "ai"
@@ -3340,7 +3340,7 @@
       "origin": "ai"
     },
     "dataList[id=1021603].levelList[level=3].desc": {
-      "pl": "[BeforeUse] Przy 30 [StigmaWorkshopCelloCaseOne] zamiast tego uruchamia „Wystrzał - Południe” (1 raz na turę)\n[WhenUse] Jeżeli cel ma 6+ (suma [Combustion] i [Vibration]), Moc Monet +1\n[WhenUse] Zyskuje 5 [StigmaWorkshopCelloCaseOne]\n[WhenUse] Za każde 10 [StigmaWorkshopCelloCaseOne] zyskuje następujące efekty:\n- Moc Starcia +1 (maks. 2)\n- Zwiększa Licznik [Combustion] celu o 1 (maks. 2)\n- Zwiększa Licznik [Vibration] celu o 1 (maks. 2)\n- Używa ostatniej monety ponownie (maks. 2 razy na Umiejętność)",
+      "pl": "[BeforeUse] Przy 30 [StigmaWorkshopCelloCaseOne] zamiast tego uruchamia „Wyrzut - samo południe” (1 raz na turę)\n[WhenUse] Jeżeli cel ma 6+ (suma [Combustion] i [Vibration]), Moc Monet +1\n[WhenUse] Zyskuje 5 [StigmaWorkshopCelloCaseOne]\n[WhenUse] Za każde 10 [StigmaWorkshopCelloCaseOne] zyskuje następujące efekty:\n- Moc Starcia +1 (maks. 2)\n- Zwiększa Licznik [Combustion] celu o 1 (maks. 2)\n- Zwiększa Licznik [Vibration] celu o 1 (maks. 2)\n- Używa ostatniej monety ponownie (maks. 2 razy na Umiejętność)",
       "kr_sha256": "8b73c7a2096286cd559be352fe2de3690e15464d2434bcd4914c09abc8f59174",
       "en_sha256": "622eaa355d6cab7ebf8b854f95b5cdacd3ac453671cf0b84fc210542531c2962",
       "origin": "ai"
@@ -3375,7 +3375,7 @@
       "origin": "ai"
     },
     "dataList[id=1021603].levelList[level=4].desc": {
-      "pl": "[BeforeUse] Przy 30 [StigmaWorkshopCelloCaseOne] zamiast tego uruchamia „Wystrzał - Południe” (1 raz na turę)\n[WhenUse] Moc Monet +1 za każde <style=\"highlight\">6</style> (suma [Combustion] i [Vibration] celu) <style=\"highlight\">(maks. 2)</style>\n[WhenUse] Zyskuje <style=\"highlight\">8</style> [StigmaWorkshopCelloCaseOne]\n[WhenUse] Za każde 10 [StigmaWorkshopCelloCaseOne] zyskuje następujące efekty:\n- Moc Starcia +1 (maks. <style=\"highlight\">3</style>)\n- Zwiększa Licznik [Combustion] celu o 1 (maks. <style=\"highlight\">3</style>)\n- Zwiększa Licznik [Vibration] celu o 1 (maks. <style=\"highlight\">3</style>)\n- Używa ostatniej monety ponownie (maks. 2 razy na Umiejętność)",
+      "pl": "[BeforeUse] Przy 30 [StigmaWorkshopCelloCaseOne] zamiast tego uruchamia „Wyrzut - samo południe” (1 raz na turę)\n[WhenUse] Moc Monet +1 za każde <style=\"highlight\">6</style> (suma [Combustion] i [Vibration] celu) <style=\"highlight\">(maks. 2)</style>\n[WhenUse] Zyskuje <style=\"highlight\">8</style> [StigmaWorkshopCelloCaseOne]\n[WhenUse] Za każde 10 [StigmaWorkshopCelloCaseOne] zyskuje następujące efekty:\n- Moc Starcia +1 (maks. <style=\"highlight\">3</style>)\n- Zwiększa Licznik [Combustion] celu o 1 (maks. <style=\"highlight\">3</style>)\n- Zwiększa Licznik [Vibration] celu o 1 (maks. <style=\"highlight\">3</style>)\n- Używa ostatniej monety ponownie (maks. 2 razy na Umiejętność)",
       "kr_sha256": "a84e02c3431b24c526643a4a80e08a226206b6d57caace9d407ea371cef2f1e0",
       "en_sha256": "f2662a4469ad972d3dfb577aecd26b3782124cf689eaaa5baa8f5d3940c546d4",
       "origin": "ai"
@@ -3421,7 +3421,7 @@
       "origin": "ai"
     },
     "dataList[id=1021604].levelList[level=3].desc": {
-      "pl": "[DuelCounter]\n<style=\"highlight\">[BeforeUse] Przy 30 [StigmaWorkshopCelloCaseOne] zamiast tego uruchamia „Rozczłonkowanie w Południe” (1 raz na turę)\n- Jeżeli ta jednostka ma [CaseOverheating], ten efekt nie uruchamia się\n[WhenUse] Przy 5+ [Combustion] Moc Monet +1</style>\n[WhenUse] Traci 5 [Combustion] (1 raz na turę)\n[WinDuel] Traci 3 [Combustion] (1 raz na turę)",
+      "pl": "[DuelCounter]\n<style=\"highlight\">[BeforeUse] Przy 30 [StigmaWorkshopCelloCaseOne] zamiast tego uruchamia „Rozczłonkowanie w samo południe” (1 raz na turę)\n- Jeżeli ta jednostka ma [CaseOverheating], ten efekt nie uruchamia się\n[WhenUse] Przy 5+ [Combustion] Moc Monet +1</style>\n[WhenUse] Traci 5 [Combustion] (1 raz na turę)\n[WinDuel] Traci 3 [Combustion] (1 raz na turę)",
       "kr_sha256": "adcd74cf04cb5cf680b679932f4c4740e0307152d1f20f0872b02cbaefb62f42",
       "en_sha256": "8ddafb572c282c6cbd5a0b4d75ac7ec96e0e5a550593566d8849c0b8ef9c0520",
       "origin": "ai"
@@ -3444,7 +3444,7 @@
       "origin": "ai"
     },
     "dataList[id=1021604].levelList[level=4].desc": {
-      "pl": "[DuelCounter]\n<style=\"highlight\">[StartBattle] Zyskuje 6 [StigmaWorkshopCelloCaseOne] (1 raz na spotkanie)</style>\n[BeforeUse] Przy 30 [StigmaWorkshopCelloCaseOne] zamiast tego uruchamia „Rozczłonkowanie w Południe” (1 raz na turę)\n- Jeżeli ta jednostka ma [CaseOverheating], ten efekt nie uruchamia się\n[WhenUse] Moc Monet +1 za każde <style=\"highlight\">5</style> [Combustion] <style=\"highlight\">(maks. 2)</style>\n[WhenUse] Traci 5 [Combustion] (1 raz na turę)\n[WinDuel] Traci 3 [Combustion] (1 raz na turę)",
+      "pl": "[DuelCounter]\n<style=\"highlight\">[StartBattle] Zyskuje 6 [StigmaWorkshopCelloCaseOne] (1 raz na spotkanie)</style>\n[BeforeUse] Przy 30 [StigmaWorkshopCelloCaseOne] zamiast tego uruchamia „Rozczłonkowanie w samo południe” (1 raz na turę)\n- Jeżeli ta jednostka ma [CaseOverheating], ten efekt nie uruchamia się\n[WhenUse] Moc Monet +1 za każde <style=\"highlight\">5</style> [Combustion] <style=\"highlight\">(maks. 2)</style>\n[WhenUse] Traci 5 [Combustion] (1 raz na turę)\n[WinDuel] Traci 3 [Combustion] (1 raz na turę)",
       "kr_sha256": "3d5f930dfcc5b727fe33fe8a363cef99555f4405cfc2a732bf2eef9ee34fdf4f",
       "en_sha256": "a376e9176ab3405ab7ce6f0700b10eb77508230cd54869c633d8aca2a74bc5b2",
       "origin": "ai"

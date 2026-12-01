@@ -493,7 +493,7 @@
       "origin": "ai"
     },
     "dataList[id=HugeIrritationReflectrial].desc": {
-      "pl": "- Na początku tury zyskuje 1 Wzrost Obrażeń i 1 Wzrost Mocy za każde 15% utraconego HP (każdy maks. 5)\n- Umiejętności nakładają o 3 więcej Siły Wstrząsu i o 1 więcej Licznika Wstrząsu\n- Jeżeli Szybkość tej jednostki jest wyższa od Szybkości celu o 3 lub więcej, zadaje obrażenia +(różnica Szybkości względem celu x 5)% (maks. 40%)\n- Ostatnie Monety Umiejętności „Podwójne Cięcie – Wybuch” i „Potrójne Cięcie – Wybuch” zamieniają się w Niezniszczalne Monety",
+      "pl": "- Na początku tury zyskuje 1 Wzrost Obrażeń i 1 Wzrost Mocy za każde 15% utraconego HP (każdy maks. 5)\n- Umiejętności nakładają o 3 więcej Siły Wstrząsu i o 1 więcej Licznika Wstrząsu\n- Jeżeli Szybkość tej jednostki jest wyższa od Szybkości celu o 3 lub więcej, zadaje obrażenia +(różnica Szybkości względem celu x 5)% (maks. 40%)\n- Ostatnie Monety Umiejętności „Podwójne cięcie – Wybuch” i „Potrójny cios – Wybuch” zamieniają się w Niezniszczalne Monety",
       "kr_sha256": "41590d545f67ef8ea4c7e4c62f4a27e01e3e050be3408b5604ccdb522fb0fc48",
       "en_sha256": "45fec4a3a697e5a191ee0d52627f34029937f988bca58c7b57fe617145e6ed1c",
       "origin": "ai"

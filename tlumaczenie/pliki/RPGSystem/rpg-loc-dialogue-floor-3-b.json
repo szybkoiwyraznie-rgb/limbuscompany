@@ -277,7 +277,7 @@
       "origin": "ai"
     },
     "dataList[key=D3115].texts[#2].text": {
-      "pl": "Nie, nie byłem tu wcześniej. Powiedział mi o tym miejscu ktoś na stanowisku kierowniczym w Grand Magasin Sisyphe.",
+      "pl": "Nie, nie byłem tu wcześniej. Powiedział mi o tym miejscu ktoś na stanowisku kierowniczym w Dom Towarowy Sisyphe.",
       "kr_sha256": "1a5aa2d0b5fcff70fb4b00edde1fad78b7dc860987582243ba3d9e7496192815",
       "en_sha256": "08242d7dd18d7510160eceece3adb8136ea1b8aa0d162aa79d489113f61b325b",
       "origin": "ai"
@@ -337,7 +337,7 @@
       "origin": "ai"
     },
     "dataList[key=D3181].texts[#0].speaker": {
-      "pl": "Kierownik 3. Piętra",
+      "pl": "Kierownik piętra 3",
       "kr_sha256": "75d680b98de16a66ce47fd0ee062c8f898072c5944f94d1ce0739d606d432d58",
       "en_sha256": "5a2de83464ba0083aaf9125aa6fc3aa35ae0277656d3a18cf43ceca429b1c3d4",
       "origin": "ai"
@@ -349,7 +349,7 @@
       "origin": "ai"
     },
     "dataList[key=D3181].texts[#1].speaker": {
-      "pl": "Kierownik 3. Piętra",
+      "pl": "Kierownik piętra 3",
       "kr_sha256": "75d680b98de16a66ce47fd0ee062c8f898072c5944f94d1ce0739d606d432d58",
       "en_sha256": "5a2de83464ba0083aaf9125aa6fc3aa35ae0277656d3a18cf43ceca429b1c3d4",
       "origin": "ai"
@@ -385,7 +385,7 @@
       "origin": "ai"
     },
     "dataList[key=D3182].texts[#0].speaker": {
-      "pl": "Kierownik 3. Piętra",
+      "pl": "Kierownik piętra 3",
       "kr_sha256": "75d680b98de16a66ce47fd0ee062c8f898072c5944f94d1ce0739d606d432d58",
       "en_sha256": "5a2de83464ba0083aaf9125aa6fc3aa35ae0277656d3a18cf43ceca429b1c3d4",
       "origin": "ai"
@@ -1747,7 +1747,7 @@
       "origin": "ai"
     },
     "dataList[key=D32052D].texts[#5].text": {
-      "pl": "<color=#ebcaa2>W zamian Grand Magasin Sisyphe zdecydował się po prostu... wyczyścić wspomnienia każdego klienta uwięzionego w środku. To względnie prosty proces, nie wspominając, że o wiele, wiele tańszy. Całkowity restart systemu, jeśli tak wolisz.</color>",
+      "pl": "<color=#ebcaa2>W zamian Dom Towarowy Sisyphe zdecydował się po prostu... wyczyścić wspomnienia każdego klienta uwięzionego w środku. To względnie prosty proces, nie wspominając, że o wiele, wiele tańszy. Całkowity restart systemu, jeśli tak wolisz.</color>",
       "kr_sha256": "9c75f819fcdd452d3661d4cc60bbc5780c4d61e357a1d39c37e8eba2b8af90c0",
       "en_sha256": "9b5e65ac3e229ab020937efe9298f737515528b986654e896838992fecc8ba9d",
       "origin": "ai"
@@ -2869,7 +2869,7 @@
       "origin": "ai"
     },
     "dataList[key=D3220].texts[#0].speaker": {
-      "pl": "Kierownik 3. Piętra",
+      "pl": "Kierownik piętra 3",
       "kr_sha256": "75d680b98de16a66ce47fd0ee062c8f898072c5944f94d1ce0739d606d432d58",
       "en_sha256": "5a2de83464ba0083aaf9125aa6fc3aa35ae0277656d3a18cf43ceca429b1c3d4",
       "origin": "ai"
@@ -2881,7 +2881,7 @@
       "origin": "ai"
     },
     "dataList[key=D3220].texts[#1].speaker": {
-      "pl": "Kierownik 3. Piętra",
+      "pl": "Kierownik piętra 3",
       "kr_sha256": "75d680b98de16a66ce47fd0ee062c8f898072c5944f94d1ce0739d606d432d58",
       "en_sha256": "5a2de83464ba0083aaf9125aa6fc3aa35ae0277656d3a18cf43ceca429b1c3d4",
       "origin": "ai"
@@ -4783,7 +4783,7 @@
       "origin": "ai"
     },
     "dataList[key=D3922].texts[#0].speaker": {
-      "pl": "Kierownik 3. Piętra",
+      "pl": "Kierownik piętra 3",
       "kr_sha256": "75d680b98de16a66ce47fd0ee062c8f898072c5944f94d1ce0739d606d432d58",
       "en_sha256": "5a2de83464ba0083aaf9125aa6fc3aa35ae0277656d3a18cf43ceca429b1c3d4",
       "origin": "ai"
@@ -4795,7 +4795,7 @@
       "origin": "ai"
     },
     "dataList[key=D3922].texts[#1].speaker": {
-      "pl": "Kierownik 3. Piętra",
+      "pl": "Kierownik piętra 3",
       "kr_sha256": "75d680b98de16a66ce47fd0ee062c8f898072c5944f94d1ce0739d606d432d58",
       "en_sha256": "5a2de83464ba0083aaf9125aa6fc3aa35ae0277656d3a18cf43ceca429b1c3d4",
       "origin": "ai"

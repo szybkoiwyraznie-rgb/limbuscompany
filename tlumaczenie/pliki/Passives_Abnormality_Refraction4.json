@@ -1,7 +1,7 @@
 {
   "entries": {
     "dataList[id=828001].desc": {
-      "pl": "- zyskuje [BandageOfTheBoundKing] i [BigWelcome] na czas walki.\n- na początku każdej tury Król w Spętaniu obdarza tę jednostkę łaską.\n- łaska Króla w Spętaniu zmienia się co turę, w następującej kolejności: [Enhancement], przywrócenie Poczytalności i przywrócenie HP. jeżeli mniej niż 6 Wasali (Peccatulum Zazdrości) przeżywa, łaska zostaje wzmocniona.",
+      "pl": "- zyskuje [BandageOfTheBoundKing] i [BigWelcome] na czas walki.\n- na początku każdej tury Spętany Król obdarza tę jednostkę łaską.\n- łaska Spętanego Króla zmienia się co turę, w następującej kolejności: [Enhancement], przywrócenie Poczytalności i przywrócenie HP. jeżeli mniej niż 6 Wasali (Peccatulum Zazdrości) przeżywa, łaska zostaje wzmocniona.",
       "kr_sha256": "fd3c65ee010e3c6e65b76473ca780c99b7a5bd58916bdc2a333060efa05d1fb5",
       "en_sha256": "175f79cc57b26ea809726c25a509e29b0475afefc6c09a4a50fadc4a3d30095e",
       "origin": "ai"
@@ -87,7 +87,7 @@
       "en_sha256": "7507ad7e8a73c23d67bf47b2669d0eac0da1bb77eb39c1f0c589b4746d6fbc7f"
     },
     "dataList[id=860501].desc": {
-      "pl": "jeżeli slot Umiejętności jest podpięty do „Portret Pana”, przy ujawnieniu Portrait powstaje fala uderzeniowa w tym samym kolorze, co aura wokół „Portret Pana”",
+      "pl": "jeżeli slot Umiejętności jest podpięty do „Portret pana”, przy ujawnieniu Portrait powstaje fala uderzeniowa w tym samym kolorze, co aura wokół „Portret pana”",
       "kr_sha256": "9716d693aa3f2c408e940f186ee8e7c522a1e888d0a96acfc943bdc9e7d99d34",
       "en_sha256": "6596c906e365bdffdad24c1005c079c7843819902763ab384caa8a7e74364bb3",
       "origin": "ai"
@@ -142,7 +142,7 @@
       "en_sha256": "8aa60de8ab0ee38bb76396aa9583e5f0e44d2f832ba226b93e4e89da73b474cb"
     },
     "dataList[id=860507].desc": {
-      "pl": "gdy Portrety są obecne, Odporność na Atrybuty i Typy Ataku maleje o 0.5, a jednostka zyskuje 8 [Protection].\njeżeli wrogowie pokonali „Portret Pana”, nakłada [UninvitedGuest] na jednostkę, która je pokonała; następnie zyskuje 0.5 Odporności na Typy Ataku i 5 Wrażliwości na następną turę.",
+      "pl": "gdy Portrety są obecne, Odporność na Atrybuty i Typy Ataku maleje o 0.5, a jednostka zyskuje 8 [Protection].\njeżeli wrogowie pokonali „Portret pana”, nakłada [UninvitedGuest] na jednostkę, która je pokonała; następnie zyskuje 0.5 Odporności na Typy Ataku i 5 Wrażliwości na następną turę.",
       "kr_sha256": "3e6fc2db0b8b9546e5e7f0858dea29257d92bfd53c3dde2ea9c70c509700dbdc",
       "en_sha256": "cddb040a9983152ca9fc734e61391d75d526acddfddeda158bbb53f43ac93803",
       "origin": "ai"
@@ -274,7 +274,7 @@
       "en_sha256": "8948a5bfee4fd7701017bf4e2c2e097f86a121bd99d168830329896308050fac"
     },
     "dataList[id=862901].desc": {
-      "pl": "na początku 2. tury przywołuje świtę Króla w Spętaniu.\nwasale Króla w Spętaniu ginąc, są zastępowani kolejnymi wasalami; łącznie przywoływanych jest 12 wasali.",
+      "pl": "na początku 2. tury przywołuje świtę Spętanego Króla.\nwasale Spętanego Króla ginąc, są zastępowani kolejnymi wasalami; łącznie przywoływanych jest 12 wasali.",
       "kr_sha256": "8c9fe8e176d0fb94ec73e4d75b4f21a1bfebb87297deee4ecfe0bbe760a13dbb",
       "en_sha256": "4ded63e480f955676f8b27f8cbbe18649b57cb019a1706720415c7c78dd95c94",
       "origin": "ai"

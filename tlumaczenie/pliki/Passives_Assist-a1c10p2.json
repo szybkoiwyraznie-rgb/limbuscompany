@@ -70,7 +70,7 @@
       "origin": "ai"
     },
     "dataList[id=40004104].desc": {
-      "pl": "Gdy w walce któryś sojusznik zostanie Przełamany, używa na nim Umiejętności „Złap Mnie za Rękę” (2 razy na turę)",
+      "pl": "Gdy w walce któryś sojusznik zostanie Przełamany, używa na nim Umiejętności „Złap mnie za rękę” (2 razy na turę)",
       "kr_sha256": "7b4d7a9f7a2d211d3180ad20acaf95868db5d9c61645fbfc3cb4e591896781a2",
       "en_sha256": "6b5c8c58f74a8a458bc8d7d7bf4e1346111b5e93e86df2a58c990a87a572a28e",
       "origin": "ai"
@@ -104,7 +104,7 @@
       "origin": "ai"
     },
     "dataList[id=40004107].desc": {
-      "pl": "Gdy Umiejętność ataku nie pokonuje wroga, używa na nim Umiejętności „Skończę to za Ciebie…” (1 raz na turę)",
+      "pl": "Gdy Umiejętność ataku nie pokonuje wroga, używa na nim Umiejętności „Ja to za ciebie skończę…” (1 raz na turę)",
       "kr_sha256": "41404a9a7ef7f7ba816a492aa1b599c24046de28b7f969a0d37eccdcc0d58781",
       "en_sha256": "d89df191328ce307edf99bfe40bc82cc2ba23f79879eb1994046d3e3562ef46e",
       "origin": "ai"

@@ -175,7 +175,7 @@
       "en_sha256": "5827845d38f2e596a93100c1ffadfdd946c5143a14e82449d5119a973ed9f963"
     },
     "dataList[id=2050611].levelList[level=1].abName": {
-      "pl": "Marząca Elektryczna Owca",
+      "pl": "Śniąca Elektryczna Owca",
       "kr_sha256": "325226144eb3a17c821aaaf08065bbfb5a219a4a361071d31a11b6573f69841f",
       "en_sha256": "632ae70ba2a82564c74635ab1f4741e18f71ed800f0a6de63f00fa685011f437",
       "origin": "ai"
@@ -198,7 +198,7 @@
       "en_sha256": "0259bf7b15783053b76157dc71eeb38b46f5f5719683022424b397de0e04e4fa"
     },
     "dataList[id=2050611].levelList[level=3].abName": {
-      "pl": "Marząca Elektryczna Owca",
+      "pl": "Śniąca Elektryczna Owca",
       "kr_sha256": "325226144eb3a17c821aaaf08065bbfb5a219a4a361071d31a11b6573f69841f",
       "en_sha256": "632ae70ba2a82564c74635ab1f4741e18f71ed800f0a6de63f00fa685011f437",
       "origin": "ai"
@@ -221,7 +221,7 @@
       "en_sha256": "0259bf7b15783053b76157dc71eeb38b46f5f5719683022424b397de0e04e4fa"
     },
     "dataList[id=2050611].levelList[level=4].abName": {
-      "pl": "Marząca Elektryczna Owca",
+      "pl": "Śniąca Elektryczna Owca",
       "kr_sha256": "325226144eb3a17c821aaaf08065bbfb5a219a4a361071d31a11b6573f69841f",
       "en_sha256": "632ae70ba2a82564c74635ab1f4741e18f71ed800f0a6de63f00fa685011f437",
       "origin": "ai"
@@ -244,7 +244,7 @@
       "en_sha256": "0259bf7b15783053b76157dc71eeb38b46f5f5719683022424b397de0e04e4fa"
     },
     "dataList[id=2050621].levelList[level=1].abName": {
-      "pl": "Marząca Elektryczna Owca",
+      "pl": "Śniąca Elektryczna Owca",
       "kr_sha256": "325226144eb3a17c821aaaf08065bbfb5a219a4a361071d31a11b6573f69841f",
       "en_sha256": "632ae70ba2a82564c74635ab1f4741e18f71ed800f0a6de63f00fa685011f437",
       "origin": "ai"
@@ -273,7 +273,7 @@
       "en_sha256": "0259bf7b15783053b76157dc71eeb38b46f5f5719683022424b397de0e04e4fa"
     },
     "dataList[id=2050621].levelList[level=3].abName": {
-      "pl": "Marząca Elektryczna Owca",
+      "pl": "Śniąca Elektryczna Owca",
       "kr_sha256": "325226144eb3a17c821aaaf08065bbfb5a219a4a361071d31a11b6573f69841f",
       "en_sha256": "632ae70ba2a82564c74635ab1f4741e18f71ed800f0a6de63f00fa685011f437",
       "origin": "ai"
@@ -302,7 +302,7 @@
       "en_sha256": "0259bf7b15783053b76157dc71eeb38b46f5f5719683022424b397de0e04e4fa"
     },
     "dataList[id=2050621].levelList[level=4].abName": {
-      "pl": "Marząca Elektryczna Owca",
+      "pl": "Śniąca Elektryczna Owca",
       "kr_sha256": "325226144eb3a17c821aaaf08065bbfb5a219a4a361071d31a11b6573f69841f",
       "en_sha256": "632ae70ba2a82564c74635ab1f4741e18f71ed800f0a6de63f00fa685011f437",
       "origin": "ai"
@@ -751,7 +751,7 @@
       "en_sha256": "2ef9f6687727c07fcc968a94defac40863b0ccf31e8ca40dcf527a8d3aecc325"
     },
     "dataList[id=2050811].levelList[level=1].abName": {
-      "pl": "Maszyna Transportowa na Parę",
+      "pl": "Parowa Maszyna Transportowa",
       "kr_sha256": "ce49388c698aeb00ac802c21e3422c70abc2703a602b05de3ab5773795871192",
       "en_sha256": "c531672179e03aa8c13519aa5f0a08fc264203a70bc8bdc7c102aaa8217ee3d9",
       "origin": "ai"
@@ -816,7 +816,7 @@
       "en_sha256": "ebb4ba0eb0ac31a97c1fea450faa7f924400d1e5b8204a8be1d10fad7176039d"
     },
     "dataList[id=2050811].levelList[level=3].abName": {
-      "pl": "Maszyna Transportowa na Parę",
+      "pl": "Parowa Maszyna Transportowa",
       "kr_sha256": "ce49388c698aeb00ac802c21e3422c70abc2703a602b05de3ab5773795871192",
       "en_sha256": "c531672179e03aa8c13519aa5f0a08fc264203a70bc8bdc7c102aaa8217ee3d9",
       "origin": "ai"
@@ -881,7 +881,7 @@
       "en_sha256": "ebb4ba0eb0ac31a97c1fea450faa7f924400d1e5b8204a8be1d10fad7176039d"
     },
     "dataList[id=2050811].levelList[level=4].abName": {
-      "pl": "Maszyna Transportowa na Parę",
+      "pl": "Parowa Maszyna Transportowa",
       "kr_sha256": "ce49388c698aeb00ac802c21e3422c70abc2703a602b05de3ab5773795871192",
       "en_sha256": "c531672179e03aa8c13519aa5f0a08fc264203a70bc8bdc7c102aaa8217ee3d9",
       "origin": "ai"
@@ -952,7 +952,7 @@
       "en_sha256": "ebb4ba0eb0ac31a97c1fea450faa7f924400d1e5b8204a8be1d10fad7176039d"
     },
     "dataList[id=2050821].levelList[level=1].abName": {
-      "pl": "Maszyna Transportowa na Parę",
+      "pl": "Parowa Maszyna Transportowa",
       "kr_sha256": "ce49388c698aeb00ac802c21e3422c70abc2703a602b05de3ab5773795871192",
       "en_sha256": "c531672179e03aa8c13519aa5f0a08fc264203a70bc8bdc7c102aaa8217ee3d9",
       "origin": "ai"
@@ -1005,7 +1005,7 @@
       "en_sha256": "ebb4ba0eb0ac31a97c1fea450faa7f924400d1e5b8204a8be1d10fad7176039d"
     },
     "dataList[id=2050821].levelList[level=3].abName": {
-      "pl": "Maszyna Transportowa na Parę",
+      "pl": "Parowa Maszyna Transportowa",
       "kr_sha256": "ce49388c698aeb00ac802c21e3422c70abc2703a602b05de3ab5773795871192",
       "en_sha256": "c531672179e03aa8c13519aa5f0a08fc264203a70bc8bdc7c102aaa8217ee3d9",
       "origin": "ai"
@@ -1058,7 +1058,7 @@
       "en_sha256": "ebb4ba0eb0ac31a97c1fea450faa7f924400d1e5b8204a8be1d10fad7176039d"
     },
     "dataList[id=2050821].levelList[level=4].abName": {
-      "pl": "Maszyna Transportowa na Parę",
+      "pl": "Parowa Maszyna Transportowa",
       "kr_sha256": "ce49388c698aeb00ac802c21e3422c70abc2703a602b05de3ab5773795871192",
       "en_sha256": "c531672179e03aa8c13519aa5f0a08fc264203a70bc8bdc7c102aaa8217ee3d9",
       "origin": "ai"
@@ -1129,7 +1129,7 @@
       "origin": "ai"
     },
     "dataList[id=2050911].levelList[level=1].desc": {
-      "pl": "pierwsze użycie w walce zużywa 15 mniej SP\n- jeżeli to Mentor Rodu Ostrza Meursault, wymaga odpowiednio o 1 mniej zasobów E.G.O Gniewu, Pychy i Zazdrości\nMoc Walce +1 i zadaje +6% obrażeń za każde 4 [Breath] na tej jednostce (odpowiednio maks. 4, maks. 12%)\njeżeli ta jednostka zyskała [AlcoholKimPersonal] w tej walce, zadaje +60% obrażeń głównemu celowi\n- Mentor Rodu Ostrza Meursault zadaje zamiast tego +120% obrażeń głównemu celowi\n[BeforeAttack] zyskuje (Absolutny Rezonans / 2) Wagi Ataku (maks. 2, zaokrąglone w dół)\n[BeforeAttack] (3 + Absolutny Rezonans) sojuszników z najwcześniejszą kolejnością depozyzu zyskuje +4 Licznika [Breath]\n[EndSkill] 4 innych sojuszników Tożsamości Rodu Ostrza z najniższym SP odzyskuje 10 SP\n[EndSkill] zyskuje 4 [AlcoholKimPersonal] następnej tury",
+      "pl": "pierwsze użycie w walce zużywa 15 mniej SP\n- jeżeli to Przywódca Rodu Ostrza Meursault, wymaga odpowiednio o 1 mniej zasobów E.G.O Gniewu, Pychy i Zazdrości\nMoc Walce +1 i zadaje +6% obrażeń za każde 4 [Breath] na tej jednostce (odpowiednio maks. 4, maks. 12%)\njeżeli ta jednostka zyskała [AlcoholKimPersonal] w tej walce, zadaje +60% obrażeń głównemu celowi\n- Przywódca Rodu Ostrza Meursault zadaje zamiast tego +120% obrażeń głównemu celowi\n[BeforeAttack] zyskuje (Absolutny Rezonans / 2) Wagi Ataku (maks. 2, zaokrąglone w dół)\n[BeforeAttack] (3 + Absolutny Rezonans) sojuszników z najwcześniejszą kolejnością depozyzu zyskuje +4 Licznika [Breath]\n[EndSkill] 4 innych sojuszników Tożsamości Rodu Ostrza z najniższym SP odzyskuje 10 SP\n[EndSkill] zyskuje 4 [AlcoholKimPersonal] następnej tury",
       "kr_sha256": "537f81ccfb055b27955183a014e3288fec0726be0287a149aae3aeb8d04176ee",
       "en_sha256": "27bb937c9fb72e77aee6f81be8489fe82dcb792c394a9f6ea54205a7df4176cc",
       "origin": "ai"
@@ -1158,7 +1158,7 @@
       "origin": "ai"
     },
     "dataList[id=2050911].levelList[level=3].desc": {
-      "pl": "pierwsze użycie w walce zużywa 15 mniej SP\n- jeżeli to Mentor Rodu Ostrza Meursault, wymaga odpowiednio o 1 mniej zasobów E.G.O Gniewu, Pychy i Zazdrości\nMoc Walce +1 i zadaje +6% obrażeń za każde 4 [Breath] na tej jednostce (odpowiednio maks. <style=\"highlight\">6</style>, maks. <style=\"highlight\">24</style>%)\njeżeli ta jednostka zyskała [AlcoholKimPersonal] w tej walce, zadaje +<style=\"highlight\">80</style>% obrażeń głównemu celowi\n- Mentor Rodu Ostrza Meursault zadaje zamiast tego +<style=\"highlight\">160</style>% obrażeń głównemu celowi\n[BeforeAttack] zyskuje (Absolutny Rezonans / 2) Wagi Ataku (maks. 2, zaokrąglone w dół)\n[BeforeAttack] (3 + Absolutny Rezonans) sojuszników z najwcześniejszą kolejnością depozyzu zyskuje +4 Licznika [Breath]\n[EndSkill] 4 innych sojuszników Tożsamości Rodu Ostrza z najniższym SP odzyskuje 10 SP\n[EndSkill] zyskuje 4 [AlcoholKimPersonal] następnej tury",
+      "pl": "pierwsze użycie w walce zużywa 15 mniej SP\n- jeżeli to Przywódca Rodu Ostrza Meursault, wymaga odpowiednio o 1 mniej zasobów E.G.O Gniewu, Pychy i Zazdrości\nMoc Walce +1 i zadaje +6% obrażeń za każde 4 [Breath] na tej jednostce (odpowiednio maks. <style=\"highlight\">6</style>, maks. <style=\"highlight\">24</style>%)\njeżeli ta jednostka zyskała [AlcoholKimPersonal] w tej walce, zadaje +<style=\"highlight\">80</style>% obrażeń głównemu celowi\n- Przywódca Rodu Ostrza Meursault zadaje zamiast tego +<style=\"highlight\">160</style>% obrażeń głównemu celowi\n[BeforeAttack] zyskuje (Absolutny Rezonans / 2) Wagi Ataku (maks. 2, zaokrąglone w dół)\n[BeforeAttack] (3 + Absolutny Rezonans) sojuszników z najwcześniejszą kolejnością depozyzu zyskuje +4 Licznika [Breath]\n[EndSkill] 4 innych sojuszników Tożsamości Rodu Ostrza z najniższym SP odzyskuje 10 SP\n[EndSkill] zyskuje 4 [AlcoholKimPersonal] następnej tury",
       "kr_sha256": "36a75b7f172e3820eeb4ad951118566dc267b4feb097b63356c1f51934df4bbb",
       "en_sha256": "9da783e3745ea35301a3a48a324da2d1ad267bcbed07815e6c8ebebf3b95a00a",
       "origin": "ai"
@@ -1187,7 +1187,7 @@
       "origin": "ai"
     },
     "dataList[id=2050911].levelList[level=4].desc": {
-      "pl": "pierwsze użycie w walce zużywa 15 mniej SP\n- jeżeli to Mentor Rodu Ostrza Meursault, wymaga odpowiednio o 1 mniej zasobów E.G.O Gniewu, Pychy i Zazdrości\nMoc Walce +1 i zadaje +6% obrażeń za każde 4 [Breath] na tej jednostce (odpowiednio maks. <style=\"highlight\">8</style>, maks. <style=\"highlight\">30</style>%)\njeżeli ta jednostka zyskała [AlcoholKimPersonal] w tej walce, zadaje +<style=\"highlight\">100</style>% obrażeń głównemu celowi\n- Mentor Rodu Ostrza Meursault zadaje zamiast tego +<style=\"highlight\">200</style>% obrażeń głównemu celowi\n[BeforeAttack] zyskuje (Absolutny Rezonans / 2) Wagi Ataku (maks. 2, zaokrąglone w dół)\n[BeforeAttack] (3 + Absolutny Rezonans) sojuszników z najwcześniejszą kolejnością depozyzu zyskuje +4 Licznika [Breath]\n[EndSkill] 4 innych sojuszników Tożsamości Rodu Ostrza z najniższym SP odzyskuje 10 SP\n[EndSkill] zyskuje 4 [AlcoholKimPersonal] następnej tury",
+      "pl": "pierwsze użycie w walce zużywa 15 mniej SP\n- jeżeli to Przywódca Rodu Ostrza Meursault, wymaga odpowiednio o 1 mniej zasobów E.G.O Gniewu, Pychy i Zazdrości\nMoc Walce +1 i zadaje +6% obrażeń za każde 4 [Breath] na tej jednostce (odpowiednio maks. <style=\"highlight\">8</style>, maks. <style=\"highlight\">30</style>%)\njeżeli ta jednostka zyskała [AlcoholKimPersonal] w tej walce, zadaje +<style=\"highlight\">100</style>% obrażeń głównemu celowi\n- Przywódca Rodu Ostrza Meursault zadaje zamiast tego +<style=\"highlight\">200</style>% obrażeń głównemu celowi\n[BeforeAttack] zyskuje (Absolutny Rezonans / 2) Wagi Ataku (maks. 2, zaokrąglone w dół)\n[BeforeAttack] (3 + Absolutny Rezonans) sojuszników z najwcześniejszą kolejnością depozyzu zyskuje +4 Licznika [Breath]\n[EndSkill] 4 innych sojuszników Tożsamości Rodu Ostrza z najniższym SP odzyskuje 10 SP\n[EndSkill] zyskuje 4 [AlcoholKimPersonal] następnej tury",
       "kr_sha256": "8e8712e9da1bf978cfcb4a23f496339df7fc8660b115c04e1febcfac40e9021f",
       "en_sha256": "a18f109936d44fecd6e8ac8f44ed4b052ef9472d8cf52934683eb886388e9f59",
       "origin": "ai"
@@ -1270,7 +1270,7 @@
       "origin": "ai"
     },
     "dataList[id=2050921].levelList[level=1].desc": {
-      "pl": "[CantIdentify]\nAtakuje losowy cel\nMoc Walce +2 i zadaje +6% obrażeń za każde 4 [Breath] na tej jednostce (odpowiednio maks. 8, maks. 12%)\njeżeli ta jednostka zyskała [AlcoholKimPersonal] w tej walce, zadaje +60% obrażeń głównemu celowi\n- Mentor Rodu Ostrza Meursault zadaje 120% obrażeń głównemu celowi\n[BeforeAttack] Moc Bazowa -2 za każdą zniszczoną Monetę (maks. -8)\n[BeforeAttack] wszyscy wrogowie i sojusznicy zyskują +4 Licznika [Breath], 1 [SlashDamageUp] i 1 [SlashTakeDamageUp]\n[EndSkill] 4 innych sojuszników Tożsamości Rodu Ostrza z najniższym SP odzyskuje 10 SP\n[EndSkill] zyskuje 4 [AlcoholKimPersonal] następnej tury",
+      "pl": "[CantIdentify]\nAtakuje losowy cel\nMoc Walce +2 i zadaje +6% obrażeń za każde 4 [Breath] na tej jednostce (odpowiednio maks. 8, maks. 12%)\njeżeli ta jednostka zyskała [AlcoholKimPersonal] w tej walce, zadaje +60% obrażeń głównemu celowi\n- Przywódca Rodu Ostrza Meursault zadaje 120% obrażeń głównemu celowi\n[BeforeAttack] Moc Bazowa -2 za każdą zniszczoną Monetę (maks. -8)\n[BeforeAttack] wszyscy wrogowie i sojusznicy zyskują +4 Licznika [Breath], 1 [SlashDamageUp] i 1 [SlashTakeDamageUp]\n[EndSkill] 4 innych sojuszników Tożsamości Rodu Ostrza z najniższym SP odzyskuje 10 SP\n[EndSkill] zyskuje 4 [AlcoholKimPersonal] następnej tury",
       "kr_sha256": "5fc259237194debbf12bb3f32ad0215694dd37c0e18d5db738221630e1780062",
       "en_sha256": "e51858819b8995288769db286d9473385de5f66bd203054569fc621b152de6ef",
       "origin": "ai"
@@ -1353,7 +1353,7 @@
       "origin": "ai"
     },
     "dataList[id=2050921].levelList[level=3].desc": {
-      "pl": "[CantIdentify]\nAtakuje losowy cel\nMoc Walce +2 i zadaje +6% obrażeń za każde 4 [Breath] na tej jednostce (odpowiednio maks. <style=\"highlight\">12</style>, maks. <style=\"highlight\">24</style>%)\njeżeli ta jednostka zyskała [AlcoholKimPersonal] w tej walce, zadaje +<style=\"highlight\">80</style>% obrażeń głównemu celowi\n- Mentor Rodu Ostrza Meursault zadaje +<style=\"highlight\">160</style>% obrażeń głównemu celowi\n[BeforeAttack] Moc Bazowa -2 za każdą zniszczoną Monetę (maks. -8)\n[BeforeAttack] wszyscy wrogowie i sojusznicy zyskują +4 Licznika [Breath], 1 [SlashDamageUp] i 1 [SlashTakeDamageUp]\n[EndSkill] 4 innych sojuszników Tożsamości Rodu Ostrza z najniższym SP odzyskuje 10 SP\n[EndSkill] zyskuje 4 [AlcoholKimPersonal] następnej tury",
+      "pl": "[CantIdentify]\nAtakuje losowy cel\nMoc Walce +2 i zadaje +6% obrażeń za każde 4 [Breath] na tej jednostce (odpowiednio maks. <style=\"highlight\">12</style>, maks. <style=\"highlight\">24</style>%)\njeżeli ta jednostka zyskała [AlcoholKimPersonal] w tej walce, zadaje +<style=\"highlight\">80</style>% obrażeń głównemu celowi\n- Przywódca Rodu Ostrza Meursault zadaje +<style=\"highlight\">160</style>% obrażeń głównemu celowi\n[BeforeAttack] Moc Bazowa -2 za każdą zniszczoną Monetę (maks. -8)\n[BeforeAttack] wszyscy wrogowie i sojusznicy zyskują +4 Licznika [Breath], 1 [SlashDamageUp] i 1 [SlashTakeDamageUp]\n[EndSkill] 4 innych sojuszników Tożsamości Rodu Ostrza z najniższym SP odzyskuje 10 SP\n[EndSkill] zyskuje 4 [AlcoholKimPersonal] następnej tury",
       "kr_sha256": "75f41498655a095f8c26a0e649049ac9a10be026e521489b18ba77d9ba83d713",
       "en_sha256": "e93da847771952e9b21158c258a50a270f75df57da9c27fa81bc0809815c006b",
       "origin": "ai"
@@ -1436,7 +1436,7 @@
       "origin": "ai"
     },
     "dataList[id=2050921].levelList[level=4].desc": {
-      "pl": "[CantIdentify]\nAtakuje losowy cel\nMoc Walce +2 i zadaje +6% obrażeń za każde 4 [Breath] na tej jednostce (odpowiednio maks. <style=\"highlight\">16</style>, maks. <style=\"highlight\">30</style>%)\njeżeli ta jednostka zyskała [AlcoholKimPersonal] w tej walce, zadaje +<style=\"highlight\">100</style>% obrażeń głównemu celowi\n- Mentor Rodu Ostrza Meursault zadaje +<style=\"highlight\">200</style>% obrażeń głównemu celowi\n[BeforeAttack] Moc Bazowa -2 za każdą zniszczoną Monetę (maks. -8)\n[BeforeAttack] wszyscy wrogowie i sojusznicy zyskują +4 Licznika [Breath], 1 [SlashDamageUp] i 1 [SlashTakeDamageUp]\n[EndSkill] 4 innych sojuszników Tożsamości Rodu Ostrza z najniższym SP odzyskuje 10 SP\n[EndSkill] zyskuje 4 [AlcoholKimPersonal] następnej tury",
+      "pl": "[CantIdentify]\nAtakuje losowy cel\nMoc Walce +2 i zadaje +6% obrażeń za każde 4 [Breath] na tej jednostce (odpowiednio maks. <style=\"highlight\">16</style>, maks. <style=\"highlight\">30</style>%)\njeżeli ta jednostka zyskała [AlcoholKimPersonal] w tej walce, zadaje +<style=\"highlight\">100</style>% obrażeń głównemu celowi\n- Przywódca Rodu Ostrza Meursault zadaje +<style=\"highlight\">200</style>% obrażeń głównemu celowi\n[BeforeAttack] Moc Bazowa -2 za każdą zniszczoną Monetę (maks. -8)\n[BeforeAttack] wszyscy wrogowie i sojusznicy zyskują +4 Licznika [Breath], 1 [SlashDamageUp] i 1 [SlashTakeDamageUp]\n[EndSkill] 4 innych sojuszników Tożsamości Rodu Ostrza z najniższym SP odzyskuje 10 SP\n[EndSkill] zyskuje 4 [AlcoholKimPersonal] następnej tury",
       "kr_sha256": "28605fccac62a413b8e1f0855f0777d32b75e3465ccba66ae485281b34f36a7f",
       "en_sha256": "750b4a2e81bb9b0259d556773f09a7cf35575aca36b4e4f0b14192c6c4f0b3b2",
       "origin": "ai"

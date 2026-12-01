@@ -1640,7 +1640,7 @@
       "origin": "ai"
     },
     "dataList[id=133105].levelList[level=1].desc": {
-      "pl": "priorytet: Uczennica z Serdecznego Palca - Albina\n[DefeatDuel] zyskuje <color=#ff6000><mark=#ff000040><b><u>4 [AttackDmgDown]</u></b></mark></color>",
+      "pl": "priorytet: Uczennica Serdecznego Palca - Albina\n[DefeatDuel] zyskuje <color=#ff6000><mark=#ff000040><b><u>4 [AttackDmgDown]</u></b></mark></color>",
       "kr_sha256": "428e0ac9eb8e3403cf7f4f9e71dd72d62dcdca3383415c05a7bf2b660d7644f4",
       "en_sha256": "c078d73370887517ee7aba56d49e38842cb60e48dca7354ef98744291d9e6391",
       "origin": "ai"

@@ -331,13 +331,13 @@
       "origin": "ai"
     },
     "dataList[id=9110].openCondition": {
-      "pl": "Ukończ Morderstwo w Ekspresie WARP",
+      "pl": "Ukończ Morderstwo w Warp Expressie",
       "kr_sha256": "3cb3331231b52fc49222db56a98524fd8bcc35c3306457c62e09c53b75e15cb6",
       "en_sha256": "7a443aff28248d7cbc0d6d221362d67b47f9d5191d0c2f6f3782ca19cd1671d7",
       "origin": "ai"
     },
     "dataList[id=9110].relatedChapterText": {
-      "pl": "Morderstwo w Ekspresie WARP",
+      "pl": "Morderstwo w Warp Expressie",
       "kr_sha256": "318990182fc982c44a6bba37ac09862e88c03d83d0e7cbf3fcc7c238e20814ca",
       "en_sha256": "3b0ffebe3a4479ed6d080e22cfdd588937949981eebddfef7079bf342adf51a4",
       "origin": "ai"

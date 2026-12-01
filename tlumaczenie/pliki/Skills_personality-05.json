@@ -403,7 +403,7 @@
       "en_sha256": "811a2280c909f5f408f5e7e5f6b40e33cd1357047cb21bc234c9a48d69b44946"
     },
     "dataList[id=1050803].levelList[level=3].desc": {
-      "pl": "[WhenUse] Prowokacja tego slotu +3 w następnej turze\n[WhenUse] Do końca działania tej Umiejętności nie może zostać Przełamana przez obrażenia\n[WinDuel] Zyskuje 5 [Breath]\n[DefeatDuel] Po otrzymaniu trafienia używa Umiejętności „Łamanie Kości”\n[CriticalActivated] Zadaje +2% obrażeń przy trafieniu krytycznym za każde 1 Mocy Oddechu (maks. 50%)\n+15% obrażeń przy trafieniu krytycznym\nZadaje +0.5% obrażeń za każde 1% brakującego HP (maks. 25%)",
+      "pl": "[WhenUse] Prowokacja tego slotu +3 w następnej turze\n[WhenUse] Do końca działania tej Umiejętności nie może zostać Przełamana przez obrażenia\n[WinDuel] Zyskuje 5 [Breath]\n[DefeatDuel] Po otrzymaniu trafienia używa Umiejętności „Zmiażdżyć kości”\n[CriticalActivated] Zadaje +2% obrażeń przy trafieniu krytycznym za każde 1 Mocy Oddechu (maks. 50%)\n+15% obrażeń przy trafieniu krytycznym\nZadaje +0.5% obrażeń za każde 1% brakującego HP (maks. 25%)",
       "kr_sha256": "117dbf9af12ceaf40eb05ff414c5f2adcd731b2ecf14e0015140265cfb69c8aa",
       "en_sha256": "146fb6316cef070d1d8b6bbe30f63e2e76f97d4ceba9f2fb09cdf23a74bbc621",
       "origin": "ai"
@@ -414,7 +414,7 @@
       "en_sha256": "880b673d55bd2fb9e2ee3b4ad59e152f564c0d214c001f360a94871c7cf654b0"
     },
     "dataList[id=1050803].levelList[level=4].desc": {
-      "pl": "[WhenUse] Prowokacja tego slotu +3 w następnej turze\n[WhenUse] Do końca działania tej Umiejętności nie może zostać Przełamana przez obrażenia\n[WinDuel] Zyskuje 5 [Breath]\n[DefeatDuel] Po otrzymaniu trafienia używa Umiejętności „Łamanie Kości”\n[CriticalActivated] Zadaje +3% obrażeń przy trafieniu krytycznym za każde 1 Mocy Oddechu (maks. 75%)\n+30% obrażeń przy trafieniu krytycznym\nZadaje +0.5% obrażeń za każde 1% brakującego HP (maks. 25%)",
+      "pl": "[WhenUse] Prowokacja tego slotu +3 w następnej turze\n[WhenUse] Do końca działania tej Umiejętności nie może zostać Przełamana przez obrażenia\n[WinDuel] Zyskuje 5 [Breath]\n[DefeatDuel] Po otrzymaniu trafienia używa Umiejętności „Zmiażdżyć kości”\n[CriticalActivated] Zadaje +3% obrażeń przy trafieniu krytycznym za każde 1 Mocy Oddechu (maks. 75%)\n+30% obrażeń przy trafieniu krytycznym\nZadaje +0.5% obrażeń za każde 1% brakującego HP (maks. 25%)",
       "kr_sha256": "ba20a4c67056f2748e831cdd0f46f9684e8701045765e0056c68c41b5671aade",
       "en_sha256": "46857d1069be0d46eb72d801a3e5560147807cacbd1a6d6da3743aa63003839b",
       "origin": "ai"
@@ -2073,7 +2073,7 @@
       "origin": "ai"
     },
     "dataList[id=1051305].levelList[level=3].desc": {
-      "pl": "Przy trafieniu tą Umiejętnością odzyskuje HP równe 50% zadanych obrażeń HP (maks. 85 na Umiejętność)\n[WhenUse] Moc Starcia +2 za każde 3 [Laceration] głównego celu (maks. 8)\n[WhenUse] Zadaje +5% obrażeń za każde 2 Licznika [Laceration] głównego celu (maks. 20%)\n[WhenUse] Nakłada 2 [BloodArmorMeursault] na (najwyższy Rezonans / N) innych sojuszników (maks. 4 sojuszników; najpierw <La Manchaland>, następnie <Krwiożerca>(Wyżsi Pokrewni); wyłączając sojuszników z maks. stosem)\n[EndSkill] Zużywa całe własne [BloodArmorMeursault]\n[EndSkill] Jeżeli ta Umiejętność pokonała cel, zwiększa Krwawą Ucztę dodatkowo o 10 za każdego pokonanego (1 raz na turę)",
+      "pl": "Przy trafieniu tą Umiejętnością odzyskuje HP równe 50% zadanych obrażeń HP (maks. 85 na Umiejętność)\n[WhenUse] Moc Starcia +2 za każde 3 [Laceration] głównego celu (maks. 8)\n[WhenUse] Zadaje +5% obrażeń za każde 2 Licznika [Laceration] głównego celu (maks. 20%)\n[WhenUse] Nakłada 2 [BloodArmorMeursault] na (najwyższy Rezonans / N) innych sojuszników (maks. 4 sojuszników; najpierw <La Manchaland>, następnie <Krwiożerca>(Wyżsi Pokrewni); wyłączając sojuszników z maks. stosem)\n[EndSkill] Zużywa całe własne [BloodArmorMeursault]\n[EndSkill] Jeżeli ta Umiejętność pokonała cel, zwiększa Krwawą ucztę dodatkowo o 10 za każdego pokonanego (1 raz na turę)",
       "kr_sha256": "ce1a615f379cf0a066ec4e233b1607b01a594edb9b7e63d7a5f1e2b604806a1b",
       "en_sha256": "ad34c3400f82b438c5e5ee09245a187904825f8374cd726f159bb5887a988410",
       "origin": "ai"
@@ -2144,7 +2144,7 @@
       "origin": "ai"
     },
     "dataList[id=1051305].levelList[level=4].desc": {
-      "pl": "Przy trafieniu tą Umiejętnością odzyskuje HP równe 50% zadanych obrażeń HP (maks. <style=\"highlight\">100</style> na Umiejętność)\n[WhenUse] Moc Starcia +2 za każde 3 [Laceration] głównego celu (maks. 8)\n[WhenUse] Zadaje +<style=\"highlight\">10</style>% obrażeń za każde 2 Licznika [Laceration] głównego celu (maks. <style=\"highlight\">40</style>%)\n[WhenUse] Nakłada 2 [BloodArmorMeursault] na (najwyższy Rezonans / N) innych sojuszników (maks. 4 sojuszników; najpierw <La Manchaland>, następnie <Krwiożerca>(Wyżsi Pokrewni); wyłączając sojuszników z maks. stosem)\n<style=\"highlight\">- Jeżeli był to Rezonans Żądzy, nakłada dodatkowo 1 [BloodArmorMeursault]</style>\n[EndSkill] Zużywa całe własne [BloodArmorMeursault]\n[EndSkill] Jeżeli ta Umiejętność pokonała cel, zwiększa Krwawą Ucztę dodatkowo o 10 za każdego pokonanego (1 raz na turę)",
+      "pl": "Przy trafieniu tą Umiejętnością odzyskuje HP równe 50% zadanych obrażeń HP (maks. <style=\"highlight\">100</style> na Umiejętność)\n[WhenUse] Moc Starcia +2 za każde 3 [Laceration] głównego celu (maks. 8)\n[WhenUse] Zadaje +<style=\"highlight\">10</style>% obrażeń za każde 2 Licznika [Laceration] głównego celu (maks. <style=\"highlight\">40</style>%)\n[WhenUse] Nakłada 2 [BloodArmorMeursault] na (najwyższy Rezonans / N) innych sojuszników (maks. 4 sojuszników; najpierw <La Manchaland>, następnie <Krwiożerca>(Wyżsi Pokrewni); wyłączając sojuszników z maks. stosem)\n<style=\"highlight\">- Jeżeli był to Rezonans Żądzy, nakłada dodatkowo 1 [BloodArmorMeursault]</style>\n[EndSkill] Zużywa całe własne [BloodArmorMeursault]\n[EndSkill] Jeżeli ta Umiejętność pokonała cel, zwiększa Krwawą ucztę dodatkowo o 10 za każdego pokonanego (1 raz na turę)",
       "kr_sha256": "93ab8e6d0351919e189808b4ac76f5a365d04ed2201caa19240ba876273865dd",
       "en_sha256": "3d08eedc232829826d83c05b5dd9332542bb018fa8a976853b803255fee300ae",
       "origin": "ai"

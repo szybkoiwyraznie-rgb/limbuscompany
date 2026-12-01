@@ -571,7 +571,7 @@
       "origin": "ai"
     },
     "dataList[id=GoldenFabricWarderFirstPhase].name": {
-      "pl": "Bezruch",
+      "pl": "Zatrzymanie",
       "kr_sha256": "7a39039ca2ca3a324765ceafc87cdc087aba05c3724c48a07e90b47ea094512c",
       "en_sha256": "88939fa793a3e79692da14bb58d45ae01993bc394d1fccca1c97efe017cbec96",
       "origin": "ai"
@@ -595,7 +595,7 @@
       "origin": "ai"
     },
     "dataList[id=GoldenFabricWarderSecondPhase].name": {
-      "pl": "Bezruch",
+      "pl": "Zatrzymanie",
       "kr_sha256": "7a39039ca2ca3a324765ceafc87cdc087aba05c3724c48a07e90b47ea094512c",
       "en_sha256": "88939fa793a3e79692da14bb58d45ae01993bc394d1fccca1c97efe017cbec96",
       "origin": "ai"
@@ -619,7 +619,7 @@
       "origin": "ai"
     },
     "dataList[id=GoldenFabricWarderThirdPhase].name": {
-      "pl": "Bezruch",
+      "pl": "Zatrzymanie",
       "kr_sha256": "7a39039ca2ca3a324765ceafc87cdc087aba05c3724c48a07e90b47ea094512c",
       "en_sha256": "88939fa793a3e79692da14bb58d45ae01993bc394d1fccca1c97efe017cbec96",
       "origin": "ai"
@@ -757,7 +757,7 @@
       "origin": "ai"
     },
     "dataList[id=JeanneBlueprint].flavor": {
-      "pl": "Nawet w rozpaczliwej wolności, która niczego nie gwarantuje, wewnątrz Grand Magasin Sisyphe można cieszyć się błogosławieństwem bycia skrojonym wedle projektu i spojrzenia — i utrwalonym.",
+      "pl": "Nawet w rozpaczliwej wolności, która niczego nie gwarantuje, wewnątrz Dom Towarowy Sisyphe można cieszyć się błogosławieństwem bycia skrojonym wedle projektu i spojrzenia — i utrwalonym.",
       "kr_sha256": "53d8b589a9a14fbd595ac333bfd0ce7f721a364b86f42c6453103d4ebf2e658e",
       "en_sha256": "d28c2fee0d51a4325f79ae65ddee9e68bcf7712efc56274bf105be400d27fea2",
       "origin": "ai"

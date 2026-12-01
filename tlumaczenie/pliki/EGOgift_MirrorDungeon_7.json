@@ -43,7 +43,7 @@
       "origin": "ai"
     },
     "dataList[id=19225].name": {
-      "pl": "Pajęcza Nić+",
+      "pl": "Pajęczyny+",
       "kr_sha256": "809e0eb1b8232831407c6b8fd4111085ec5ee6ffb07acbf22a9afceb8f772ea7",
       "en_sha256": "5e93abe63f88f8d1d5bd0c316e20858b1bf87fc2c274fcbb0a6e4f9b68144537",
       "origin": "ai"
@@ -97,7 +97,7 @@
       "origin": "ai"
     },
     "dataList[id=29225].name": {
-      "pl": "Pajęcza Nić++",
+      "pl": "Pajęczyny++",
       "kr_sha256": "006157fb92363e6915fcd555111c216aa2da589fe5e8f9ed61a6e1257b733c24",
       "en_sha256": "e02edc3b5d52503a9a75238d413d4f0e1d8f55329aed1029fd960f99d395841d",
       "origin": "ai"
@@ -427,7 +427,7 @@
       "origin": "ai"
     },
     "dataList[id=9221].name": {
-      "pl": "Broń Termiczna",
+      "pl": "Broń termiczna",
       "kr_sha256": "48fa4d2dc95ec7b778b43cd99f98dbbd2d0f9b47a92f976ea46ad1782469a3f4",
       "en_sha256": "c4cd00c4cd9f0f3438d39ad12ee976ab12c2ddc21d94853dd0d9ea3a73a2070a",
       "origin": "ai"
@@ -523,7 +523,7 @@
       "origin": "ai"
     },
     "dataList[id=9225].name": {
-      "pl": "Pajęcza Nić",
+      "pl": "Pajęczyny",
       "kr_sha256": "5806eb3f0ec42e5a771d5be37889b507ea11772d0946aa00adc1d88c6d1743a6",
       "en_sha256": "1de0130a2165e139695638f73024d914298557b0411c49745a80730e6289291e",
       "origin": "ai"
@@ -775,7 +775,7 @@
       "origin": "ai"
     },
     "dataList[id=9256].name": {
-      "pl": "Niedoskonałe Oko Prekognicji",
+      "pl": "Niedoskonałe Oko przewidywania",
       "kr_sha256": "82ed609a5d7a46d7696b00092392db109f4f349a1830ed19f7f3888771ebd1cc",
       "en_sha256": "c80e21eba4d84d6e31c0184fc48f4993ffa36f57022a2be61d7755f959c1b4d0",
       "origin": "ai"
@@ -961,7 +961,7 @@
       "origin": "ai"
     },
     "dataList[id=9282].desc": {
-      "pl": "Na początku tury uruchamia się, gdy są co najmniej 3 Tożsamości <noparse>Biura Świtu</noparse> (wliczając jednostki zapasowe)\nJeżeli to pierwsza tura, nakłada 2 [DawnLight] na wszystkich sojuszników\nNa początku walki Fikser Biura Jutrzenka Sinclair odzyskuje 10 Poczytalności, a próg Poczytalności wejścia w stan Niestabilne E.G.O::Woskowe Skrzydło przez efekt pasywki „Niestabilna Skorupa Ego” maleje do 25\n\n[Efekt wyłącznie dla Tożsamości <noparse>Biura Świtu</noparse>]\nPrzy trafieniu atakiem podstawową Umiejętnością nakłada na cel 2 [Combustion] i 2 [Vibration] (1 raz na Umiejętność)\nTożsamości <noparse>Biura Świtu</noparse> są traktowane jako Tożsamości nakładające [Combustion] i [Vibration]\n- Dzięki temu efektowi podstawowe Umiejętności są traktowane jako Umiejętności nakładające [Combustion] i [Vibration]\nJeżeli na początku spotkania Tożsamość Fikser Biura Jutrzenka Faust jest na polu, nakłada 1 [Firstlight]",
+      "pl": "Na początku tury uruchamia się, gdy są co najmniej 3 Tożsamości <noparse>Biura Jutrzenka</noparse> (wliczając jednostki zapasowe)\nJeżeli to pierwsza tura, nakłada 2 [DawnLight] na wszystkich sojuszników\nNa początku walki Fikser Biura Jutrzenka Sinclair odzyskuje 10 Poczytalności, a próg Poczytalności wejścia w stan Niestabilne E.G.O::Woskowe Skrzydło przez efekt pasywki „Niestabilna skorupa ego” maleje do 25\n\n[Efekt wyłącznie dla Tożsamości <noparse>Biura Jutrzenka</noparse>]\nPrzy trafieniu atakiem podstawową Umiejętnością nakłada na cel 2 [Combustion] i 2 [Vibration] (1 raz na Umiejętność)\nTożsamości <noparse>Biura Jutrzenka</noparse> są traktowane jako Tożsamości nakładające [Combustion] i [Vibration]\n- Dzięki temu efektowi podstawowe Umiejętności są traktowane jako Umiejętności nakładające [Combustion] i [Vibration]\nJeżeli na początku spotkania Tożsamość Fikser Biura Jutrzenka Faust jest na polu, nakłada 1 [Firstlight]",
       "kr_sha256": "4b0a9e6ae56d77f63c3b1588689b57533675db96bc66fda28d05dc4cd60381fe",
       "en_sha256": "000df2d1d13756f61fceca508e9e8079d7f851f43fbbea8cb8d8a2c1b7a9947a",
       "origin": "ai"

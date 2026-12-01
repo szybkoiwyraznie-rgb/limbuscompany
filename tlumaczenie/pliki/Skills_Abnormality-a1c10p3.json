@@ -13,7 +13,7 @@
       "origin": "ai"
     },
     "dataList[id=148501].levelList[level=1].desc": {
-      "pl": "[WhenUse]\n- <color=#ff6000><mark=#ff000040><b><u>Moc Końcowa +1 za każdą 1 Świecę Kary na polu</u></b></mark></color> (maks. 4)\n- przy 10+ Licznika [ChargeNoir] Moc Starcia +1\n[WhenUse] zyskuje 3 Licznika [ChargeNoir]\n[DefeatDuel] obrażenia z tej Umiejętności nie Przełamują celu",
+      "pl": "[WhenUse]\n- <color=#ff6000><mark=#ff000040><b><u>Moc Końcowa +1 za każdą 1 Świecznik Kary na polu</u></b></mark></color> (maks. 4)\n- przy 10+ Licznika [ChargeNoir] Moc Starcia +1\n[WhenUse] zyskuje 3 Licznika [ChargeNoir]\n[DefeatDuel] obrażenia z tej Umiejętności nie Przełamują celu",
       "kr_sha256": "85795990a245fed5afe19ea2ad358ca235d6a20fadc1a9b4e00204889f429b3f",
       "en_sha256": "09f114b478f8c96463bc5cd052e2dce50b82530d92eb1d832e4d7aaef76b1605",
       "origin": "ai"
@@ -48,7 +48,7 @@
       "origin": "ai"
     },
     "dataList[id=148502].levelList[level=1].desc": {
-      "pl": "[WhenUse]\n- <color=#ff6000><mark=#ff000040><b><u>Moc Końcowa +2 za każdą 1 Świecę Kary na polu</u></b></mark></color> (maks. 8)\n- przy 15+ Licznika [ChargeNoir] zużywa 5 Licznika [ChargeNoir], aby zyskać Moc Końcową +2\n[WhenUse] zyskuje 5 Licznika [ChargeNoir]\n[DefeatDuel] obrażenia z tej Umiejętności nie Przełamują celu",
+      "pl": "[WhenUse]\n- <color=#ff6000><mark=#ff000040><b><u>Moc Końcowa +2 za każdą 1 Świecznik Kary na polu</u></b></mark></color> (maks. 8)\n- przy 15+ Licznika [ChargeNoir] zużywa 5 Licznika [ChargeNoir], aby zyskać Moc Końcową +2\n[WhenUse] zyskuje 5 Licznika [ChargeNoir]\n[DefeatDuel] obrażenia z tej Umiejętności nie Przełamują celu",
       "kr_sha256": "664b8e8ef4717937ac9b62026a679bd02ae98f4b7d9288968b60bdb5c8935126",
       "en_sha256": "b6bb3eff35d71149e665b0ffe4ba94accd4ef155ccfc13a18fe2c66d8cc02472",
       "origin": "ai"
@@ -95,7 +95,7 @@
       "origin": "ai"
     },
     "dataList[id=148503].levelList[level=1].desc": {
-      "pl": "może stoczyć Starcie z tą Umiejętnością niezależnie od Szybkości\n[BeforeAttack] <color=#ff6000><mark=#ff000040><b><u>zyskuje Wagę Ataku równą liczbie Świec Kary na polu (maks. 2)</u></b></mark></color>\n[WhenUse]\n- jeżeli główny cel ma <color=#ff6000><mark=#ff000040><b><u>Szybkość 1</u></b></mark></color>, zadaje +50% obrażeń\n- <color=#ff6000><mark=#ff000040><b><u>Moc Końcowa +2 za każdą 1 Świecę Kary na polu (maks. 8)</u></b></mark></color>\n- przy 15+ Licznika [ChargeNoir] zużywa 10 Licznika [ChargeNoir], aby zyskać Moc Monety +1\n[DefeatDuel] zyskuje 3 [Paralysis], zadaje -50% obrażeń, a obrażenia z tej Umiejętności nie Przełamują celu",
+      "pl": "może stoczyć Starcie z tą Umiejętnością niezależnie od Szybkości\n[BeforeAttack] <color=#ff6000><mark=#ff000040><b><u>zyskuje Wagę Ataku równą liczbie Świec Kary na polu (maks. 2)</u></b></mark></color>\n[WhenUse]\n- jeżeli główny cel ma <color=#ff6000><mark=#ff000040><b><u>Szybkość 1</u></b></mark></color>, zadaje +50% obrażeń\n- <color=#ff6000><mark=#ff000040><b><u>Moc Końcowa +2 za każdą 1 Świecznik Kary na polu (maks. 8)</u></b></mark></color>\n- przy 15+ Licznika [ChargeNoir] zużywa 10 Licznika [ChargeNoir], aby zyskać Moc Monety +1\n[DefeatDuel] zyskuje 3 [Paralysis], zadaje -50% obrażeń, a obrażenia z tej Umiejętności nie Przełamują celu",
       "kr_sha256": "ecc7fd83162e16d5074bc5c05bb2d5900ce121ba094a642cdddc1e0eba55cb06",
       "en_sha256": "a04cb14cf0d10ba6e147cae415cb9fd5d8cf59ce1eb63d43b1ac843145a92521",
       "origin": "ai"
@@ -178,7 +178,7 @@
       "origin": "ai"
     },
     "dataList[id=148504].levelList[level=1].desc": {
-      "pl": "może stoczyć Starcie z tą Umiejętnością niezależnie od Szybkości\n[BeforeAttack] zyskuje Wagę Ataku równą liczbie Świec Kary na polu (maks. 4)\n[WhenUse]\n- jeżeli główny cel ma <color=#ff6000><mark=#ff000040><b><u>Szybkość 1</u></b></mark></color>, zadaje +100% obrażeń\n- <color=#ff6000><mark=#ff000040><b><u>Moc Końcowa +2 za każdą 1 Świecę Kary na polu (maks. 8)</u></b></mark></color>\n- jeżeli na polu nie ma Świec Kary, Moc Starcia -3\n- przy 15+ Licznika [ChargeNoir] zużywa 10 Licznika [ChargeNoir], aby zyskać Moc Końcową +1 i Moc Monety +1\n[DefeatDuel] zyskuje 4 [Paralysis], zadaje -50% obrażeń, a obrażenia z tej Umiejętności nie Przełamują celu",
+      "pl": "może stoczyć Starcie z tą Umiejętnością niezależnie od Szybkości\n[BeforeAttack] zyskuje Wagę Ataku równą liczbie Świec Kary na polu (maks. 4)\n[WhenUse]\n- jeżeli główny cel ma <color=#ff6000><mark=#ff000040><b><u>Szybkość 1</u></b></mark></color>, zadaje +100% obrażeń\n- <color=#ff6000><mark=#ff000040><b><u>Moc Końcowa +2 za każdą 1 Świecznik Kary na polu (maks. 8)</u></b></mark></color>\n- jeżeli na polu nie ma Świec Kary, Moc Starcia -3\n- przy 15+ Licznika [ChargeNoir] zużywa 10 Licznika [ChargeNoir], aby zyskać Moc Końcową +1 i Moc Monety +1\n[DefeatDuel] zyskuje 4 [Paralysis], zadaje -50% obrażeń, a obrażenia z tej Umiejętności nie Przełamują celu",
       "kr_sha256": "584639fbfe6e4773b1ff0410d12014cbfd0356b30c46ed363451416ef0f1f3a2",
       "en_sha256": "e51f2f9de876b8d9ec92eddfbbc83d654786d0ccd75cd5ddd0bb0fbb7a742112",
       "origin": "ai"
@@ -225,7 +225,7 @@
       "origin": "ai"
     },
     "dataList[id=148505].levelList[level=1].desc": {
-      "pl": "może stoczyć Starcie z tą Umiejętnością niezależnie od Szybkości\n[WhenUse]\n- jeżeli główny cel ma <color=#ff6000><mark=#ff000040><b><u>Szybkość 1</u></b></mark></color>, zadaje +100% obrażeń\n- <color=#ff6000><mark=#ff000040><b><u>Moc Końcowa +2 za każdą 1 Świecę Kary na polu (maks. 8)</u></b></mark></color>\n- jeżeli na polu nie ma Świec Kary, Moc Starcia -5\n- jeżeli ta jednostka ma Liczniki [ChargeNoir], zużywa wszystkie [ChargeNoir] tej jednostki, aby zyskać Moc Monety +2\n[DefeatDuel] zyskuje 4 [Paralysis], zadaje -50% obrażeń, a obrażenia z tej Umiejętności nie Przełamują celu",
+      "pl": "może stoczyć Starcie z tą Umiejętnością niezależnie od Szybkości\n[WhenUse]\n- jeżeli główny cel ma <color=#ff6000><mark=#ff000040><b><u>Szybkość 1</u></b></mark></color>, zadaje +100% obrażeń\n- <color=#ff6000><mark=#ff000040><b><u>Moc Końcowa +2 za każdą 1 Świecznik Kary na polu (maks. 8)</u></b></mark></color>\n- jeżeli na polu nie ma Świec Kary, Moc Starcia -5\n- jeżeli ta jednostka ma Liczniki [ChargeNoir], zużywa wszystkie [ChargeNoir] tej jednostki, aby zyskać Moc Monety +2\n[DefeatDuel] zyskuje 4 [Paralysis], zadaje -50% obrażeń, a obrażenia z tej Umiejętności nie Przełamują celu",
       "kr_sha256": "9843286b2cb4ebea05df74ca58a966ba9b1cc31bfc037f4a15912a390da6a4d0",
       "en_sha256": "190028bba3c176d89f1745d1a0c2699baedcb411a9771f819df8f9e44f511e87",
       "origin": "ai"
@@ -994,7 +994,7 @@
       "origin": "ai"
     },
     "dataList[id=151704].levelList[level=1].desc": {
-      "pl": "[CantDuel]\n[CantChangeTarget]\n[SupportAlly]\npriorytet: Starszy Personel Le Rouge\n\n[WhenUse] przy 10+ Licznika [ChargeRouge] zużywa do 10 Licznika [ChargeRouge] i zyskuje Wagę Ataku +2",
+      "pl": "[CantDuel]\n[CantChangeTarget]\n[SupportAlly]\npriorytet: Starszy personel Le Rouge\n\n[WhenUse] przy 10+ Licznika [ChargeRouge] zużywa do 10 Licznika [ChargeRouge] i zyskuje Wagę Ataku +2",
       "kr_sha256": "177f9c5cf2d19744e58d84c25e695205af6763cb20ffb8a32dcdd2c1f3aa8633",
       "en_sha256": "09ab43eb2d592a4004c3354aa6acfe59c21010d88959ba3385c464c54f6927b7",
       "origin": "ai"
@@ -1428,7 +1428,7 @@
       "en_sha256": "922f603f7ed8b419b9c565dda7a1e7f3b587a55527348209408dc6ec13a3ee88"
     },
     "dataList[id=151714].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[EndCoin] ożywia w następnej turze „Wyrwane Ciało Karmazynowego Boga” jako „Starszy Personel Le Rouge”",
+      "pl": "[EndCoin] ożywia w następnej turze „Wyrwane Ciało Szkarłatnego Boga” jako „Starszy personel Le Rouge”",
       "kr_sha256": "d781c075ad5e6964cf2e2d92c557cc741f2ffc51fce416c7a14dfe921d9c2ea3",
       "en_sha256": "dc3166ca67ee94ad29c2322cd73fe0a684c3a882abcf9c66652c2e07f996565e",
       "origin": "ai"
@@ -1834,7 +1834,7 @@
       "en_sha256": "4ba95b42b81c1db5a079385378f730bae078e0ffd485ec6a66c1f9aea922a6e3"
     },
     "dataList[id=152301].levelList[level=1].desc": {
-      "pl": "[BeforeUse] jeżeli Umiejętność Meursaulta, który wyznaczył Starcie, nie jest <color=#ff6000><mark color=#ff000040><b><u>Umiejętnością 1</u></b></mark></color>, zmienia tę Umiejętność na „You've got to keep to the pattern”\n[WinDuel] kończy tę Umiejętność i używa „Te czasy, gdy rozmawialiśmy razem w kawiarni” na celu",
+      "pl": "[BeforeUse] jeżeli Umiejętność Meursaulta, który wyznaczył Starcie, nie jest <color=#ff6000><mark color=#ff000040><b><u>Umiejętnością 1</u></b></mark></color>, zmienia tę Umiejętność na „You've got to keep to the pattern”\n[WinDuel] kończy tę Umiejętność i używa „Pamiętam nasze rozmowy w kawiarni” na celu",
       "kr_sha256": "661a3fae68b500908c7dbe0dcb8385d040da21d4837be17ca888eebd4d375802",
       "en_sha256": "0062c62d71e443136f57afbfea39c240f9907d60962f248c8109f30cbf522d27",
       "origin": "ai"
@@ -1845,7 +1845,7 @@
       "en_sha256": "4c3966912fb812bf010d852a5bc559b5a6ee7af84b09d737f486f5ed5399d4c7"
     },
     "dataList[id=152302].levelList[level=1].desc": {
-      "pl": "[BeforeUse] jeżeli Umiejętność Meursaulta, który wyznaczył Starcie, nie jest <color=#ff6000><mark color=#ff000040><b><u>Umiejętnością 2</u></b></mark></color>, zmienia tę Umiejętność na „You've got to keep to the pattern”\n[WinDuel] kończy tę Umiejętność i używa „Te czasy, gdy rozmawialiśmy razem w kawiarni” na celu",
+      "pl": "[BeforeUse] jeżeli Umiejętność Meursaulta, który wyznaczył Starcie, nie jest <color=#ff6000><mark color=#ff000040><b><u>Umiejętnością 2</u></b></mark></color>, zmienia tę Umiejętność na „You've got to keep to the pattern”\n[WinDuel] kończy tę Umiejętność i używa „Pamiętam nasze rozmowy w kawiarni” na celu",
       "kr_sha256": "05edf77d77d2908e842ef4fbb219f4c981d104eec6ac6feebb14be570118ae4b",
       "en_sha256": "746dd3cc8fb71460d6dce2438054a776435e014408a29dc93938a9344a4fa27e",
       "origin": "ai"
@@ -1856,7 +1856,7 @@
       "en_sha256": "f655e2edd88b3d8c0cbf8badb2aa0fd3acefda8f4759ee2de4ddeed5919ec2c9"
     },
     "dataList[id=152303].levelList[level=1].desc": {
-      "pl": "[BeforeUse] jeżeli Umiejętność Meursaulta, który wyznaczył Starcie, nie jest <color=#ff6000><mark color=#ff000040><b><u>Umiejętnością 3 lub Umiejętnością E.G.O</u></b></mark></color>, zmienia tę Umiejętność na „You've got to keep to the pattern”\n[WinDuel] kończy tę Umiejętność i używa „Te czasy, gdy rozmawialiśmy razem w kawiarni” na celu",
+      "pl": "[BeforeUse] jeżeli Umiejętność Meursaulta, który wyznaczył Starcie, nie jest <color=#ff6000><mark color=#ff000040><b><u>Umiejętnością 3 lub Umiejętnością E.G.O</u></b></mark></color>, zmienia tę Umiejętność na „You've got to keep to the pattern”\n[WinDuel] kończy tę Umiejętność i używa „Pamiętam nasze rozmowy w kawiarni” na celu",
       "kr_sha256": "6d3dcb789ec6a440ead0c6eb0917ed1c50341273d23dbc7a50e4c76fdac0c7c0",
       "en_sha256": "6edb4966e527d962daa4a1eeffe184be7f02ab83809a43fc516393eb67268955",
       "origin": "ai"
@@ -1988,7 +1988,7 @@
       "en_sha256": "336d4b571c9c9a9361cd292f8ffb9d7eb059d73965b4c225f58f62647feae1c6"
     },
     "dataList[id=152403].levelList[level=1].desc": {
-      "pl": "[BeforeUse] jeżeli cel wyznaczony do Starcia <color=#ff6000><mark color=#ff000040><b><u>nie jest Meursaultem albo ta Umiejętność wykonuje atak jednostronny,</u></b></mark></color> zmienia tę Umiejętność na „Zboczyłeś ze wzorca.”\n[DefeatDuel] Meursault zyskuje 10 [JeanneLogos]",
+      "pl": "[BeforeUse] jeżeli cel wyznaczony do Starcia <color=#ff6000><mark color=#ff000040><b><u>nie jest Meursaultem albo ta Umiejętność wykonuje atak jednostronny,</u></b></mark></color> zmienia tę Umiejętność na „Nie trzymasz się zamierzonego wykroju.”\n[DefeatDuel] Meursault zyskuje 10 [JeanneLogos]",
       "kr_sha256": "21f85f9ccd3bc8797d5f0906676f077435c6db8fc645ce0aa528e83a0c690215",
       "en_sha256": "856bfc0df62ea434ca15fdffefd4f8db66861abb2c2dfdaee64905644d7ada8f",
       "origin": "ai"

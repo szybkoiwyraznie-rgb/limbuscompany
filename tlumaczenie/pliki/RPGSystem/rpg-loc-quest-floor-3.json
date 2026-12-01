@@ -37,13 +37,13 @@
       "origin": "ai"
     },
     "dataList[key=Q3003].description": {
-      "pl": "Poznaliśmy krawcową Annette. Przyda się, gdy kiedyś będziemy potrzebować utkać tkaninę. A teraz czas wyjść z Warsztatu Poprawek.",
+      "pl": "Poznaliśmy krawcową Annette. Przyda się, gdy kiedyś będziemy potrzebować utkać tkaninę. A teraz czas wyjść z Pracowni krawieckiej.",
       "kr_sha256": "0c8bf54f59b53ebc2740255de4967d2f2296e1d719a19be05302132d0cbd1991",
       "en_sha256": "457d1d823c2948330e6b95dca42f3e1f34056ae8ff81fe5440c6981bbec9d0b5",
       "origin": "ai"
     },
     "dataList[key=Q3003].steps[#0].goalDescription1": {
-      "pl": "Wyjdź z Warsztatu Poprawek i udaj się na korytarz",
+      "pl": "Wyjdź z Pracowni krawieckiej i udaj się na korytarz",
       "kr_sha256": "f12feece0e89d8ad9041e8daea2ddd2d5161f990a1b1b679b714c4c0f140c8be",
       "en_sha256": "b2dc402676af019b86a0275ea04220131b1668e977621a458c259ca7ee21e750",
       "origin": "ai"
@@ -109,7 +109,7 @@
       "origin": "ai"
     },
     "dataList[key=Q3007].description": {
-      "pl": "Otrzymaliśmy od Kierownika 3. Piętra taśmę z Pomieszczenia Zapowiedzi. Może na tej taśmie zapisany jest głos Giganta? Wróćmy do Boutique du Rouge i przekażmy ją L'Inamovible.",
+      "pl": "Otrzymaliśmy od Kierownika piętra 3 taśmę z Pomieszczenia Zapowiedzi. Może na tej taśmie zapisany jest głos Giganta? Wróćmy do Boutique du Rouge i przekażmy ją L'Inamovible.",
       "kr_sha256": "2124a2e63cb92c4adb07cc597d7d662a449f5e5a99e7eec9493c6ecc1eb2a29e",
       "en_sha256": "3e0070f5e8803767a2be0a97c956bbb265ceb0048e9ae475a97555238bedc5a2",
       "origin": "ai"
@@ -127,7 +127,7 @@
       "origin": "ai"
     },
     "dataList[key=Q3008].description": {
-      "pl": "Otrzymaliśmy od Kierownika 3. Piętra taśmę z Pomieszczenia Zapowiedzi. Może na tej taśmie zapisany jest głos Giganta? Wróćmy do Boutique du Rouge i przekażmy ją L'Inamovible.",
+      "pl": "Otrzymaliśmy od Kierownika piętra 3 taśmę z Pomieszczenia Zapowiedzi. Może na tej taśmie zapisany jest głos Giganta? Wróćmy do Boutique du Rouge i przekażmy ją L'Inamovible.",
       "kr_sha256": "2124a2e63cb92c4adb07cc597d7d662a449f5e5a99e7eec9493c6ecc1eb2a29e",
       "en_sha256": "3e0070f5e8803767a2be0a97c956bbb265ceb0048e9ae475a97555238bedc5a2",
       "origin": "ai"
@@ -163,19 +163,19 @@
       "origin": "ai"
     },
     "dataList[key=Q3010].description": {
-      "pl": "Spotkanie wciąż trwa i nie widać, by miało się kiedyś skończyć. Outis i Sinclair wymienili spojrzenia, po czym zasugerowali wypad do Warsztatu Poprawek… Chyba mają jakiś plan?",
+      "pl": "Spotkanie wciąż trwa i nie widać, by miało się kiedyś skończyć. Outis i Sinclair wymienili spojrzenia, po czym zasugerowali wypad do Pracowni krawieckiej… Chyba mają jakiś plan?",
       "kr_sha256": "27872d770a382aa1b89dddda7c321cd01fb31134ae2a9d54c54a74962fa5bffa",
       "en_sha256": "41df27c7fa018f712ebd4ec0f85681ac8c3548e9f0cac3d48ef110f502da6284",
       "origin": "ai"
     },
     "dataList[key=Q3010].steps[#0].goalDescription1": {
-      "pl": "Udaj się do Warsztatu Poprawek",
+      "pl": "Udaj się do Pracowni krawieckiej",
       "kr_sha256": "e7ccbd9765df4fab378fd607559856c2b6cedc159f49eb1d435ede61486586c3",
       "en_sha256": "30dcdc2967ebae721b9193a30d1c50ffc96566d95be561664fecb0aa3c7c36e8",
       "origin": "ai"
     },
     "dataList[key=Q3010].title": {
-      "pl": "Udaj się do Warsztatu Poprawek",
+      "pl": "Udaj się do Pracowni krawieckiej",
       "kr_sha256": "e7ccbd9765df4fab378fd607559856c2b6cedc159f49eb1d435ede61486586c3",
       "en_sha256": "30dcdc2967ebae721b9193a30d1c50ffc96566d95be561664fecb0aa3c7c36e8",
       "origin": "ai"
@@ -253,7 +253,7 @@
       "origin": "ai"
     },
     "dataList[key=Q4014].description": {
-      "pl": "Ze szczątków Szczęśliwej Szafy uzyskaliśmy przepis opisujący „Złotą Tkaninę i Gwóźdź”. Chyba to jest broń, o której mówiła Surowa Noga? Przekażmy zgodnie z obietnicą te informacje Surowej Nodze, pracownikowi Salonu Obuwia Le Noir na 4. piętrze, a potem wróćmy do Flannela i Felta z Maison du Noir na 3. piętrze.",
+      "pl": "Ze szczątków Szczęśliwej Szafy uzyskaliśmy przepis opisujący „Złotą Tkaninę i Gwóźdź”. Chyba to jest broń, o której mówiła Jednonóg? Przekażmy zgodnie z obietnicą te informacje Jednonogowi, pracownikowi Salonu Obuwia Le Noir na 4. piętrze, a potem wróćmy do Flannela i Felta z Maison du Noir na 3. piętrze.",
       "kr_sha256": "963ca14965b0a14a8957746043ad17bc1efaa5b086645c6c1b9811fd8af71daa",
       "en_sha256": "7e0e7fe163027ba691c1e7a19c9b807aeb58880f26fd687cc168d0b1c00a9f9b",
       "origin": "ai"
@@ -265,7 +265,7 @@
       "origin": "ai"
     },
     "dataList[key=Q4014].steps[#1].goalDescription1": {
-      "pl": "Zagadaj Surową Nogę w Salonie Obuwia Le Noir na 4. piętrze",
+      "pl": "Zagadaj Jednonoga w Salonie Obuwia Le Noir na 4. piętrze",
       "kr_sha256": "6393b2efdf3356b51090824b9a04e8f98010a67027a3ee1a7cd42915218acd92",
       "en_sha256": "8c02c64a65eb90c06f0a04fe1829144fa9779f6070f6c31ae92410a6c4f40520",
       "origin": "ai"
@@ -289,13 +289,13 @@
       "origin": "ai"
     },
     "dataList[key=Q4015].steps[#0].goalDescription1": {
-      "pl": "Udaj się do Warsztatu Poprawek",
+      "pl": "Udaj się do Pracowni krawieckiej",
       "kr_sha256": "e7ccbd9765df4fab378fd607559856c2b6cedc159f49eb1d435ede61486586c3",
       "en_sha256": "30dcdc2967ebae721b9193a30d1c50ffc96566d95be561664fecb0aa3c7c36e8",
       "origin": "ai"
     },
     "dataList[key=Q4015].title": {
-      "pl": "Udaj się do Warsztatu Poprawek",
+      "pl": "Udaj się do Pracowni krawieckiej",
       "kr_sha256": "e7ccbd9765df4fab378fd607559856c2b6cedc159f49eb1d435ede61486586c3",
       "en_sha256": "30dcdc2967ebae721b9193a30d1c50ffc96566d95be561664fecb0aa3c7c36e8",
       "origin": "ai"

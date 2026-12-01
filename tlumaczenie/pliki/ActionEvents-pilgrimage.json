@@ -1,7 +1,7 @@
 {
   "entries": {
     "dataList[id=128801].desc": {
-      "pl": "<i>Pewnego dnia zasiane przez niego ziarna pszenicy nie wykiełkowały.\nPewnego dnia przestał czuć między oddechami woń życia.</i>\n\n<i>Toteż płynie pod prąd, polując na fale.\nSzuka fal, karci je i ostatecznie doprowadza do ich zguby.</i>\n\nPo tym, jak przez głębie Amiyi przesmyknęły się słabe wspomnienia,\nrycerz Seaborn wymierza wielką włócznię w wynurzone Sea Terrory.\n\nDrga, jakby czuł wstręt, lecz nie przestaje.\n\n\"Zagradzacie drogę i przykrywacie lądy.\"\n\"Nie wolno tak.\"\n\"To jest... ląd.\"\n\nRycerz i Sea Terrory nie zdają się być po tej samej stronie.\nMoże da się z nim porozmawiać?",
+      "pl": "<i>Pewnego dnia zasiane przez niego ziarna pszenicy nie wykiełkowały.\nPewnego dnia przestał czuć między oddechami woń życia.</i>\n\n<i>Toteż płynie pod prąd, polując na fale.\nSzuka fal, karci je i ostatecznie doprowadza do ich zguby.</i>\n\nPo tym, jak przez głębie Amiyi przesmyknęły się słabe wspomnienia,\nrycerz Seaborn wymierza wielką włócznię w wynurzone Morskie Postrachy.\n\nDrga, jakby czuł wstręt, lecz nie przestaje.\n\n\"Zagradzacie drogę i przykrywacie lądy.\"\n\"Nie wolno tak.\"\n\"To jest... ląd.\"\n\nRycerz i Morskie Postrachy nie zdają się być po tej samej stronie.\nMoże da się z nim porozmawiać?",
       "kr_sha256": "c40788b9b4052013ca5dfd096da539646daf9a1e5ea3bd5733b06ea6c9ad77fe",
       "en_sha256": "b2efe292d35b9ddd46b9cea9fb983410a9a625f9cb4d8a52d5d4dfb250906f71",
       "origin": "ai"
@@ -97,7 +97,7 @@
       "origin": "ai"
     },
     "dataList[id=129701].name": {
-      "pl": "Mayors, Tęskniący Dryf — pierwsze Zdarzenie Wyboru",
+      "pl": "Mayors, Tęskniący Rozbitek — pierwsze Zdarzenie Wyboru",
       "kr_sha256": "7b77d98069f05e30f2e382e287fb9966eeef0e9f541410fb341ef812423816f1",
       "en_sha256": "25bee66ef0d7551531523da858d849c89158b558d98abc3a74c81808e2650626",
       "origin": "ai"
@@ -121,13 +121,13 @@
       "origin": "ai"
     },
     "dataList[id=129702].desc": {
-      "pl": "Fale porwały okna na przeszłość Mayors, rychło pożerając je z pola widzenia.\n\nWygląda to niemal tak, jakby Mayors i Loch Umysłu — nie, ocean sam w sobie — zlewały się w jedno.\n\n\"Większość Zniekształconych, które spotkała drużyna autobusu, przybrała formę ogólnie pojętej 'istoty żywej'.\"\n\n\"Lecz nie ma nic, co powstrzymałoby formę Zniekształconego przed przełamaniem tej granicy — kształt może być dowolny, według pragnień jednostki.\"\n\n\"Jeśli jej Zniekształcenie będzie się dalej pogłębiać... może w końcu skorodować tę samą przestrzeń, w której stoimy.\"\n\nGdy łapaliśmy oddech, z drżącej głębi potoczyło się na ziemię kilka małych maszyn.\n\nChyba te tajemnicze maszyny z domu Mayors, które widzieliśmy, prześwitując jej wspomnienia.\n\nMaszyny wciąż głośno buczały, jakby fale je połamały...\n\nNa gniazdach po bokach maszyn widziały się rozmaite przyrządy.\n\n\"Choć wyglądają drogo... to w jakiej obfitości.\"\n\n\"No wiecie. Może jest jak ci Fikserzy, co to oszaleli na punkcie kupowania każdego nowego sprzętu prosto z Warsztatu.\"\n\n\"He, pod maszyną jest napisane... Pomocnik.\"\n\n\"Struktura dziwnie podobna do Dłoni Świętego, którą przyniósł Inkwizytor.\"\n\n\"O rety! Czyż ta cudowna, tajemnicza maszyna zdoła wesprzeć nas w bitwach?!\"\n\nRhodes Island, tamująca hordy Sea Terrorów, na pierwszy rzut oka nie ma ani chwili wytchnienia.\n\nLepiej zabrać tylko jedną, a resztę pozostawić im.\n\nPo krótkiej naradzie z Grzesznikami postanowiliśmy zabrać zaledwie jedną maszynę.",
+      "pl": "Fale porwały okna na przeszłość Mayors, rychło pożerając je z pola widzenia.\n\nWygląda to niemal tak, jakby Mayors i Loch Umysłu — nie, ocean sam w sobie — zlewały się w jedno.\n\n\"Większość Zniekształconych, które spotkała drużyna autobusu, przybrała formę ogólnie pojętej 'istoty żywej'.\"\n\n\"Lecz nie ma nic, co powstrzymałoby formę Zniekształconego przed przełamaniem tej granicy — kształt może być dowolny, według pragnień jednostki.\"\n\n\"Jeśli jej Zniekształcenie będzie się dalej pogłębiać... może w końcu skorodować tę samą przestrzeń, w której stoimy.\"\n\nGdy łapaliśmy oddech, z drżącej głębi potoczyło się na ziemię kilka małych maszyn.\n\nChyba te tajemnicze maszyny z domu Mayors, które widzieliśmy, prześwitując jej wspomnienia.\n\nMaszyny wciąż głośno buczały, jakby fale je połamały...\n\nNa gniazdach po bokach maszyn widziały się rozmaite przyrządy.\n\n\"Choć wyglądają drogo... to w jakiej obfitości.\"\n\n\"No wiecie. Może jest jak ci Fikserzy, co to oszaleli na punkcie kupowania każdego nowego sprzętu prosto z Warsztatu.\"\n\n\"He, pod maszyną jest napisane... Pomocnik.\"\n\n\"Struktura dziwnie podobna do Dłoni Świętego, którą przyniósł Inkwizytor.\"\n\n\"O rety! Czyż ta cudowna, tajemnicza maszyna zdoła wesprzeć nas w bitwach?!\"\n\nRhodes Island, tamująca hordy Morskich Postrachów, na pierwszy rzut oka nie ma ani chwili wytchnienia.\n\nLepiej zabrać tylko jedną, a resztę pozostawić im.\n\nPo krótkiej naradzie z Grzesznikami postanowiliśmy zabrać zaledwie jedną maszynę.",
       "kr_sha256": "8680c6fba2d35ba81325375a022849210b4fb37fb56ff34f3c02d94b0d5ed7d7",
       "en_sha256": "e849b908af65dfca8db7e07ad7dcfe6c8fb8115319310464a7704991e81fff3e",
       "origin": "ai"
     },
     "dataList[id=129702].name": {
-      "pl": "Mayors, Tęskniący Dryf — drugie Zdarzenie Wyboru",
+      "pl": "Mayors, Tęskniący Rozbitek — drugie Zdarzenie Wyboru",
       "kr_sha256": "29f9b6f028f623ce860e6206f9aeb334c61e357ea2af84055c8eb0037916a4ba",
       "en_sha256": "a5424b34871ede67c2190eb959c7f1ee3a81eb7ef740fd3558e7a5c0909b0694",
       "origin": "ai"
@@ -481,7 +481,7 @@
       "origin": "ai"
     },
     "dataList[id=971077].title": {
-      "pl": "Kościół Głębin rozdaje tu jedzenie z Sea Terrorów pod przykrywką pomocy, by zamienić Iberczyków w Sea Terrory",
+      "pl": "Kościół Głębin rozdaje tu jedzenie z Morskich Postrachów pod przykrywką pomocy, by zamienić Iberczyków w Morskie Postrachy",
       "kr_sha256": "3b3a708f23c71484becab3aaeba8d45f8a15485b32d87309baf0508e4971d1c0",
       "en_sha256": "5abfef39ebdaa01e8c1bb28baaafae23cf10871d94fff6d07a24852fab29fb42",
       "origin": "ai"
@@ -499,7 +499,7 @@
       "origin": "ai"
     },
     "dataList[id=971078].options[#0].messageDesc": {
-      "pl": "Test z Przewagą Gniewu i Smutku. Sukces daje podarunek E.G.O bez atrybutu.",
+      "pl": "Test z ułatwieniem (Gniew · Przygnębienie). Sukces: otrzymujesz E.G.O Gift (uniwersalny)",
       "kr_sha256": "74ccaee77086e4deab454d04b237b48911949c97cc9ea5c3c58c33aeef14e4d6",
       "en_sha256": "fc0b97d6d38455adadc1aa6cf1b968eff28d64ce662c85f7c7292f79f9cfb6ef",
       "origin": "ai"
@@ -523,7 +523,7 @@
       "origin": "ai"
     },
     "dataList[id=971078].title": {
-      "pl": "Inkwizytor Zaciskający Walkę z Sea Terrorami",
+      "pl": "Inkwizytor Zaciskający Walkę z Morskimi Postrachami",
       "kr_sha256": "5f74da9e60376448565e37405a8cd0bd8a89c05bfc1af7ecd9c3d41c9e258823",
       "en_sha256": "2ed5e958a1153ccd4f8e2c9d95ebb78219a6fede4b32a74e2aa9f0ca660a3311",
       "origin": "ai"

@@ -23,7 +23,7 @@
       "en_sha256": "7195caf836b01f4af8b49681eca5924b0806c1766247234bb832000009a82043"
     },
     "dataList[id=863003].desc": {
-      "pl": "przy 75%- HP, zmienia wzorzec\nprzy zmianie wzorca przywołuje Szefa Wydziału G Corp. i Zmroczonego Rozbitego Żołnierza; następnie nakłada Napiętnowanego na cel z najniższym aktualnym HP\n- Minimalna i Maksymalna Szybkość tej jednostki wynosi 1.\n- zyskuje 300 HP Tarczy.",
+      "pl": "przy 75%- HP, zmienia wzorzec\nprzy zmianie wzorca przywołuje Szefa Wydziału G Corp. i Posępnego weterana; następnie nakłada Napiętnowanego na cel z najniższym aktualnym HP\n- Minimalna i Maksymalna Szybkość tej jednostki wynosi 1.\n- zyskuje 300 HP Tarczy.",
       "kr_sha256": "a42df91b329c119518ccde3803edbf15837e4a32de4e279e50bd3043bc4374bf",
       "en_sha256": "688c4524a0f66aea2ae6e4399f022bbb6a6aac36cdc7c66cfd44af65a7340e2c",
       "origin": "ai"
@@ -34,7 +34,7 @@
       "en_sha256": "6f8af9e1ed9b8bf14625c79374022bfa96226a68c4f7d232902de5ba609aee0c"
     },
     "dataList[id=863004].desc": {
-      "pl": "przy użyciu Wystrzału Wskazanego Celu: wśród celów z najniższą Szybkością, nakłada [FellBulletMark] na cel z najniższym aktualnym HP",
+      "pl": "przy użyciu Ostrzału wskazanego celu: wśród celów z najniższą Szybkością, nakłada [FellBulletMark] na cel z najniższym aktualnym HP",
       "kr_sha256": "5137488ea214ef4e0cb4295e4cbf39983438340833c912ce6438ba5913f289bf",
       "en_sha256": "2205b85c20a9d43adcd4e2aaf26b7d2736b277bb6ed6cfc5d62c244c718502f8",
       "origin": "ai"
@@ -45,7 +45,7 @@
       "en_sha256": "d8e71032b725ade3580e62f80395b91d91fa3223b1e7fe27a3510f587cdb835a"
     },
     "dataList[id=863101].desc": {
-      "pl": "gdy jednostka ginie od Strzelca Przeklętej Kuli, nakłada na Strzelca Przeklętej Kuli 1 [Agility], 1 [Enhancement] i 2 [AttackDmgUp] w następnej turze",
+      "pl": "gdy jednostka ginie od Strzelca Złowieszczej Kuli, nakłada na Strzelca Złowieszczej Kuli 1 [Agility], 1 [Enhancement] i 2 [AttackDmgUp] w następnej turze",
       "kr_sha256": "01f8043f259eadd1c63f360fdb48686d2500a7f6058eb00c8ebfb9b1f9805e03",
       "en_sha256": "b9ed7ddd5050eca60b9ac61f10ca1ffa17e3a4b03b3377ad205a4229566ca02a",
       "origin": "ai"
@@ -144,7 +144,7 @@
       "en_sha256": "f396aa3d31e738318e5327bae4b807eac6e639b429426d5022b3bfd9d61ad912"
     },
     "dataList[id=863207].desc": {
-      "pl": "przy 40% lub mniej HP Core, w następnej turze używa „Dziel Ból”",
+      "pl": "przy 40% lub mniej HP Core, w następnej turze używa „Dzielenie bólu”",
       "kr_sha256": "44ac4fd24e4160bbd5d7c82b128e86cb504f25583f617fbcb9f9ab62450360b6",
       "en_sha256": "862f3c0d41e0142ad84ab8f87b9d971c6c9748e502388791c0e5758dc4a5e81f",
       "origin": "ai"

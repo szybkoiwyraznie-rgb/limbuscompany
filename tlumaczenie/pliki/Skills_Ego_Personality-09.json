@@ -1,7 +1,7 @@
 {
   "entries": {
     "dataList[id=2090411].levelList[level=1].abName": {
-      "pl": "Krocząca Perła",
+      "pl": "Wędrowna Perła",
       "kr_sha256": "1a86c81bb57c016cc6c123814ddde49be3db56b5d1da8ca1b06df7643a47154d",
       "en_sha256": "0e65a532c2cef06d90e58f284c6154aa456d6771d475e60f2aea5eb7fc67adb7",
       "origin": "ai"
@@ -24,7 +24,7 @@
       "en_sha256": "b64572c090fcf071236a1fca7ce05640f0e805bdc3d8532d8df15a9af6d9c4ae"
     },
     "dataList[id=2090411].levelList[level=3].abName": {
-      "pl": "Krocząca Perła",
+      "pl": "Wędrowna Perła",
       "kr_sha256": "1a86c81bb57c016cc6c123814ddde49be3db56b5d1da8ca1b06df7643a47154d",
       "en_sha256": "0e65a532c2cef06d90e58f284c6154aa456d6771d475e60f2aea5eb7fc67adb7",
       "origin": "ai"
@@ -59,7 +59,7 @@
       "en_sha256": "b64572c090fcf071236a1fca7ce05640f0e805bdc3d8532d8df15a9af6d9c4ae"
     },
     "dataList[id=2090411].levelList[level=4].abName": {
-      "pl": "Krocząca Perła",
+      "pl": "Wędrowna Perła",
       "kr_sha256": "1a86c81bb57c016cc6c123814ddde49be3db56b5d1da8ca1b06df7643a47154d",
       "en_sha256": "0e65a532c2cef06d90e58f284c6154aa456d6771d475e60f2aea5eb7fc67adb7",
       "origin": "ai"
@@ -94,7 +94,7 @@
       "en_sha256": "b64572c090fcf071236a1fca7ce05640f0e805bdc3d8532d8df15a9af6d9c4ae"
     },
     "dataList[id=2090421].levelList[level=1].abName": {
-      "pl": "Krocząca Perła",
+      "pl": "Wędrowna Perła",
       "kr_sha256": "1a86c81bb57c016cc6c123814ddde49be3db56b5d1da8ca1b06df7643a47154d",
       "en_sha256": "0e65a532c2cef06d90e58f284c6154aa456d6771d475e60f2aea5eb7fc67adb7",
       "origin": "ai"
@@ -123,7 +123,7 @@
       "en_sha256": "b64572c090fcf071236a1fca7ce05640f0e805bdc3d8532d8df15a9af6d9c4ae"
     },
     "dataList[id=2090421].levelList[level=3].abName": {
-      "pl": "Krocząca Perła",
+      "pl": "Wędrowna Perła",
       "kr_sha256": "1a86c81bb57c016cc6c123814ddde49be3db56b5d1da8ca1b06df7643a47154d",
       "en_sha256": "0e65a532c2cef06d90e58f284c6154aa456d6771d475e60f2aea5eb7fc67adb7",
       "origin": "ai"
@@ -158,7 +158,7 @@
       "en_sha256": "b64572c090fcf071236a1fca7ce05640f0e805bdc3d8532d8df15a9af6d9c4ae"
     },
     "dataList[id=2090421].levelList[level=4].abName": {
-      "pl": "Krocząca Perła",
+      "pl": "Wędrowna Perła",
       "kr_sha256": "1a86c81bb57c016cc6c123814ddde49be3db56b5d1da8ca1b06df7643a47154d",
       "en_sha256": "0e65a532c2cef06d90e58f284c6154aa456d6771d475e60f2aea5eb7fc67adb7",
       "origin": "ai"
@@ -595,7 +595,7 @@
       "en_sha256": "7118274c9c815114d63f6e862c7c9fe67ce98a022a01471db96735dae6ec566d"
     },
     "dataList[id=2090711].levelList[level=1].abName": {
-      "pl": "Cierpiący Miś",
+      "pl": "Obolały Miś",
       "kr_sha256": "14a99a294e85474d72b219c4567635c518c8f8f04550f8c0af82caeef9548763",
       "en_sha256": "e059ad99b03a0630085070ef60ca7e23f9dd2731d3b0d72e01863e3cfd1f0bd9",
       "origin": "ai"
@@ -630,7 +630,7 @@
       "en_sha256": "8ba182266467481bf5c28c044081e5b291d3463e121c918ee10aa699d83361b4"
     },
     "dataList[id=2090711].levelList[level=3].abName": {
-      "pl": "Cierpiący Miś",
+      "pl": "Obolały Miś",
       "kr_sha256": "14a99a294e85474d72b219c4567635c518c8f8f04550f8c0af82caeef9548763",
       "en_sha256": "e059ad99b03a0630085070ef60ca7e23f9dd2731d3b0d72e01863e3cfd1f0bd9",
       "origin": "ai"
@@ -665,7 +665,7 @@
       "en_sha256": "8ba182266467481bf5c28c044081e5b291d3463e121c918ee10aa699d83361b4"
     },
     "dataList[id=2090711].levelList[level=4].abName": {
-      "pl": "Cierpiący Miś",
+      "pl": "Obolały Miś",
       "kr_sha256": "14a99a294e85474d72b219c4567635c518c8f8f04550f8c0af82caeef9548763",
       "en_sha256": "e059ad99b03a0630085070ef60ca7e23f9dd2731d3b0d72e01863e3cfd1f0bd9",
       "origin": "ai"
@@ -700,7 +700,7 @@
       "en_sha256": "8ba182266467481bf5c28c044081e5b291d3463e121c918ee10aa699d83361b4"
     },
     "dataList[id=2090721].levelList[level=1].abName": {
-      "pl": "Cierpiący Miś",
+      "pl": "Obolały Miś",
       "kr_sha256": "14a99a294e85474d72b219c4567635c518c8f8f04550f8c0af82caeef9548763",
       "en_sha256": "e059ad99b03a0630085070ef60ca7e23f9dd2731d3b0d72e01863e3cfd1f0bd9",
       "origin": "ai"
@@ -741,7 +741,7 @@
       "en_sha256": "8ba182266467481bf5c28c044081e5b291d3463e121c918ee10aa699d83361b4"
     },
     "dataList[id=2090721].levelList[level=3].abName": {
-      "pl": "Cierpiący Miś",
+      "pl": "Obolały Miś",
       "kr_sha256": "14a99a294e85474d72b219c4567635c518c8f8f04550f8c0af82caeef9548763",
       "en_sha256": "e059ad99b03a0630085070ef60ca7e23f9dd2731d3b0d72e01863e3cfd1f0bd9",
       "origin": "ai"
@@ -782,7 +782,7 @@
       "en_sha256": "8ba182266467481bf5c28c044081e5b291d3463e121c918ee10aa699d83361b4"
     },
     "dataList[id=2090721].levelList[level=4].abName": {
-      "pl": "Cierpiący Miś",
+      "pl": "Obolały Miś",
       "kr_sha256": "14a99a294e85474d72b219c4567635c518c8f8f04550f8c0af82caeef9548763",
       "en_sha256": "e059ad99b03a0630085070ef60ca7e23f9dd2731d3b0d72e01863e3cfd1f0bd9",
       "origin": "ai"

@@ -320,7 +320,7 @@
       "en_sha256": "242f54ec1a96418ad1600ff385153cf43cbd14d0ab31b4f3f849aeac6c33f70c"
     },
     "dataList[id=9007002].desc": {
-      "pl": "po uaktywnieniu Złotego Czasu, zyskuje 3 Wrażliwości na koniec tury.",
+      "pl": "po uaktywnieniu Złotej godziny, zyskuje 3 Wrażliwości na koniec tury.",
       "kr_sha256": "7d50fb7f30e29e0798a9a5f4b59f216fe09150e27fb563bd0f156518ed6100a3",
       "en_sha256": "e908252b80c47785a9d617ff3d591166b8e63294411e3bed12a2266b4d5b8167",
       "origin": "ai"

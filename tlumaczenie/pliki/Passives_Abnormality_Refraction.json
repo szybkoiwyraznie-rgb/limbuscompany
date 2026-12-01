@@ -111,7 +111,7 @@
       "en_sha256": "fe8059512243fd7cd6ae039d50038a6859ca35e01bbf1de3cd2f5c6da8697be4"
     },
     "dataList[id=852702].desc": {
-      "pl": "NIE DO OGLĄDANIA ANI PATRZENIA",
+      "pl": "Nic tu nie ma",
       "kr_sha256": "97a8faf6f9f60c96aa0c7a44df6cde370b0326cadf605b19c8f1549a4cbc9d06",
       "en_sha256": "1abb0ffc56c94fbf0ab8715317300e6ea0e56d345cccdfda1b980f47b06440f0",
       "origin": "ai"
@@ -122,7 +122,7 @@
       "en_sha256": "1dc9ba0b64a8256b98487d403398a522ff6707ded6e23ad5eaac42c829458144"
     },
     "dataList[id=852703].desc": {
-      "pl": "wszystkie jednostki przenoszą 10 Karmy na swoje cele po udanym ataku.\n(+5 za każde starcie.)\nKarma nie jest przenoszona na jednostkę „Forma, Którą Wypełnia Pustka”, dopóki żyją jego sojusznicy.",
+      "pl": "wszystkie jednostki przenoszą 10 Karmy na swoje cele po udanym ataku.\n(+5 za każde starcie.)\nKarma nie jest przenoszona na jednostkę „Moja Postać Się Opróżnia”, dopóki żyją jego sojusznicy.",
       "kr_sha256": "d9a35c58c08ab52e9591435422e2acba6e9760a55c057a8b1c5c64faffb5b1b9",
       "en_sha256": "4d61ae5eb74f7e2c8c8dbcf29f883952f689bb569236d9507d7b4aad489f49f4",
       "origin": "ai"

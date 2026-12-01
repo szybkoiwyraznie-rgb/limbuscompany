@@ -271,7 +271,7 @@
       "origin": "ai"
     },
     "dataList[id=ChargeKhaki].name": {
-      "pl": "Bezwładność Dryfowania",
+      "pl": "Bezwładność dryfu",
       "kr_sha256": "47d7764893093f7c9ce6e109a347c2314d5ccc876171005c4d405b7cb9cda284",
       "en_sha256": "1fd78544bba2eed7c305ed00198a0a97cb8cf501033fb0b6584460915d1a1461",
       "origin": "ai"
@@ -577,7 +577,7 @@
       "origin": "ai"
     },
     "dataList[id=RestrictBoss].desc": {
-      "pl": "Gdy na początku walki Umiejętność ataku celuje w Nadzorcę, ten efekt znika, a atakujący zyskuje 1 Naruszenia Zasad Garbarni\nNa koniec tury ten efekt znika",
+      "pl": "Gdy na początku walki Umiejętność ataku celuje w Nadzorcę, ten efekt znika, a atakujący zyskuje 1 Naruszenia Zasad garbarni\nNa koniec tury ten efekt znika",
       "kr_sha256": "a9e2490f15c0d91d0aee3e672987795072761e812a7707b6c318b1bf3c9db03a",
       "en_sha256": "4e204b3720fbb7c12847f519465a914eecc5a4ed9c20897264cc83ac8206d76f",
       "origin": "ai"
@@ -589,7 +589,7 @@
       "origin": "ai"
     },
     "dataList[id=RestrictDef].desc": {
-      "pl": "Jeżeli na początku walki wyposażono Umiejętności obrony, ten efekt znika, a jednostka zyskuje 1 Naruszenia Zasad Garbarni\nNa koniec tury ten efekt znika",
+      "pl": "Jeżeli na początku walki wyposażono Umiejętności obrony, ten efekt znika, a jednostka zyskuje 1 Naruszenia Zasad garbarni\nNa koniec tury ten efekt znika",
       "kr_sha256": "7dcf7f7acfbe179c19dc60d42c08499cdf2e24ab935dc577e33ade793f9bcc30",
       "en_sha256": "2957292547859e8c5e4b8795223ef5413b8e31f6129f6d4467f52c9949ff3843",
       "origin": "ai"
@@ -613,7 +613,7 @@
       "origin": "ai"
     },
     "dataList[id=RestrictDenied].name": {
-      "pl": "Naruszenie Zasad Garbarni",
+      "pl": "Naruszenie Zasad garbarni",
       "kr_sha256": "70f3a6a04a794eebd0560134f27c998e4edac49bc4b3f9a5e00594a109800c34",
       "en_sha256": "dee6fd2ce23835a05b978ff02d4e4dfe26337e268cda3a2f1d805736f4863f21",
       "origin": "ai"
@@ -637,7 +637,7 @@
       "origin": "ai"
     },
     "dataList[id=RestrictMob].desc": {
-      "pl": "Gdy na początku walki Umiejętność ataku celuje w Wygarbowanego Więźnia, ten efekt znika, a atakujący zyskuje 1 Naruszenia Zasad Garbarni\nNa koniec tury ten efekt znika",
+      "pl": "Gdy na początku walki Umiejętność ataku celuje w Wygarbowanego Więźnia, ten efekt znika, a atakujący zyskuje 1 Naruszenia Zasad garbarni\nNa koniec tury ten efekt znika",
       "kr_sha256": "0cc640faa060662f8dbebbe4b52801eeed81ce96939ebbd501409eb4114524d0",
       "en_sha256": "1d175b450e46445cfc3e057ba839c6075e817923c1a9ac8655c59bdf478cb3a5",
       "origin": "ai"
@@ -649,7 +649,7 @@
       "origin": "ai"
     },
     "dataList[id=RestrictTier1].desc": {
-      "pl": "Jeżeli na początku walki wyposażono Umiejętność ataku, ten efekt znika, a jednostka zyskuje 1 Naruszenia Zasad Garbarni (z wyłączeniem Umiejętności E.G.O)\nNa koniec tury ten efekt znika",
+      "pl": "Jeżeli na początku walki wyposażono Umiejętność ataku, ten efekt znika, a jednostka zyskuje 1 Naruszenia Zasad garbarni (z wyłączeniem Umiejętności E.G.O)\nNa koniec tury ten efekt znika",
       "kr_sha256": "5a3d05f265dd82a61a40d343289cc5da3b1dd33709e294d17dab1492ff3a6df3",
       "en_sha256": "5256263d85f4ebb656bf0236d698ce6581ad7c139752e10ae6aefad97862c851",
       "origin": "ai"
@@ -673,13 +673,13 @@
       "origin": "ai"
     },
     "dataList[id=SapsareeGold].flavor": {
-      "pl": "„Sous-chef ma serce gorące, jasne? Sous-chef jest nabity pewnością siebie, jasne?!”",
+      "pl": "„Zastępca szefa kuchni ma serce gorące, jasne? Zastępca szefa kuchni jest nabity pewnością siebie, jasne?!”",
       "kr_sha256": "11b35cc4e5639df50ccc03633dc31f3f8957433c97fd469fd8a8c5400e60e617",
       "en_sha256": "6a5ce18513e1fc6088f43e8187db1af658b79e527cb2ab87cc597a38d2db5d6d",
       "origin": "ai"
     },
     "dataList[id=SapsareeGold].name": {
-      "pl": "Parzące Promienie Słońca [Sous-chef]",
+      "pl": "Parzące Promienie Słońca [Zastępca szefa kuchni]",
       "kr_sha256": "0ed39c22519f485d520fd04758a501e6ed20890b5b8eda92fba4d430b39f344c",
       "en_sha256": "75bc045a6a68d89dfc21e1b359acd1441401d4ecad2f5ca22629200e8a1743fb",
       "origin": "ai"
@@ -757,7 +757,7 @@
       "origin": "ai"
     },
     "dataList[id=SpreadingDye].desc": {
-      "pl": "- Jeżeli cel posiada Spętanie, nakłada o 1 więcej Siły Krwawienia i Licznika Krwawienia\n- Przy użyciu Umiejętności, jeżeli główny cel posiada Barwioną Nić lub Barwnik Smołowy, ta Umiejętność zyskuje Moc Końcową +1 i zadaje obrażenia +20%",
+      "pl": "- Jeżeli cel posiada Spętanie, nakłada o 1 więcej Siły Krwawienia i Licznika Krwawienia\n- Przy użyciu Umiejętności, jeżeli główny cel posiada Farbiarnię lub Barwnik Smołowy, ta Umiejętność zyskuje Moc Końcową +1 i zadaje obrażenia +20%",
       "kr_sha256": "3fc6a8c81fa9cefd526917fe335ef8f7e3ed3a25562b43bce13537326ce9372b",
       "en_sha256": "f28ba94c963c016f13eb378206a53f9f494b0c346847ad464d4030aae888a191",
       "origin": "ai"
@@ -877,7 +877,7 @@
       "origin": "ai"
     },
     "dataList[id=ThreadDye].name": {
-      "pl": "Barwiona Nić",
+      "pl": "Farbiarnia",
       "kr_sha256": "3f54dffc0a74378e443f13e354e40f0f6b0be57fc904ebd9b343320cc94841d6",
       "en_sha256": "bb3cc78a98be2b4e2ce01900d4779123ff0eb08cbd7206f7a0ee3216be1beb8a",
       "origin": "ai"

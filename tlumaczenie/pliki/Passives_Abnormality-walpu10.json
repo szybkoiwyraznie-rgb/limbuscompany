@@ -1,7 +1,7 @@
 {
   "entries": {
     "dataList[id=158001].desc": {
-      "pl": "na początku tury nakłada 2 [Protection] sojusznikowi z najniższym procentem pozostałego HP\n\n<color=#ff6000><mark color=#ff000040><b><u>przy 30% HP lub mniej,</color></mark></b></u> gdy sojusznik z tej samej frakcji trafi Umiejętnością 3, używa Umiejętności „Błysk Świtu\" przeciwko wskazanemu wrogowi (1 raz na turę)",
+      "pl": "na początku tury nakłada 2 [Protection] sojusznikowi z najniższym procentem pozostałego HP\n\n<color=#ff6000><mark color=#ff000040><b><u>przy 30% HP lub mniej,</color></mark></b></u> gdy sojusznik z tej samej frakcji trafi Umiejętnością 3, używa Umiejętności „Błysk świtu\" przeciwko wskazanemu wrogowi (1 raz na turę)",
       "kr_sha256": "4e88115d2050b4a736bd8f57c207110086ff52a3d171830d9634773345d24c8a",
       "en_sha256": "651fdc55bcdb9964f16a9d3b351eaafebbba8be7097ffb145ce7e0b00e758a88",
       "origin": "ai"
@@ -12,13 +12,13 @@
       "en_sha256": "0d7ee1a7f7eda7689c25802877bc82307f47c5bfa9e188e3c24174b7dbcc7f52"
     },
     "dataList[id=158002].desc": {
-      "pl": "przy pierwszym wejściu na scenę: zyskuje 0 [DawnOfficeStigmaSOne]\n\nzyskuje [DawnOfficeStigmaSOne], gdy spełnione są poniższe warunki\n- przy trafieniu podstawową Umiejętnością: zyskuje 3 Stosy (1 raz na Umiejętność)\n · jeżeli to „Błysk Świtu\" użyta przez pasyw <noparse>Biuro Świtu</noparse> - Strażnik, zyskuje dodatkowo 1 Stos\n · jeżeli cel ma [Combustion], zyskuje 1 więcej\n- zyskuje Stosy równe (obrażenia otrzymane z aktywacji [Combustion] na sobie / 2)\n\nprzy 30 [DawnOfficeStigmaSOne] używa potężnej Umiejętności\n\n<color=#ff6000><mark color=#ff000040><b><u>przy trafieniu Umiejętnością tej jednostki, jeżeli cel ma [Combustion], podnosi Próg Przełamania celu o 30% końcowych obrażeń ostatniej monety tej Umiejętności</color></mark></b></u>\n- ten efekt nie aktywuje się na zniszczonych monetach",
+      "pl": "przy pierwszym wejściu na scenę: zyskuje 0 [DawnOfficeStigmaSOne]\n\nzyskuje [DawnOfficeStigmaSOne], gdy spełnione są poniższe warunki\n- przy trafieniu podstawową Umiejętnością: zyskuje 3 Stosy (1 raz na Umiejętność)\n · jeżeli to „Błysk świtu\" użyta przez pasyw <noparse>Biuro Jutrzenka</noparse> - Strażnik, zyskuje dodatkowo 1 Stos\n · jeżeli cel ma [Combustion], zyskuje 1 więcej\n- zyskuje Stosy równe (obrażenia otrzymane z aktywacji [Combustion] na sobie / 2)\n\nprzy 30 [DawnOfficeStigmaSOne] używa potężnej Umiejętności\n\n<color=#ff6000><mark color=#ff000040><b><u>przy trafieniu Umiejętnością tej jednostki, jeżeli cel ma [Combustion], podnosi Próg Przełamania celu o 30% końcowych obrażeń ostatniej monety tej Umiejętności</color></mark></b></u>\n- ten efekt nie aktywuje się na zniszczonych monetach",
       "kr_sha256": "68a1d7cfaddcbd2185ba47f46ad7d4b8417d2cbee95cd1d02b6eb3eea1b57f75",
       "en_sha256": "47d9ff620321bca1f54b804a6d4d8450f22723b6542959091cb76c95433980b6",
       "origin": "ai"
     },
     "dataList[id=158002].flavor": {
-      "pl": "Broń warsztatowa klasy A+, niezmienny towarzysz swojego właściciela, <i>Fiksera Świtu</i>, od pierwszych dni pracy Fiksera, przez Wojnę Dymu i jej następstwa. Każdy dobrze wykonany kontrakt przydawał sławy Warsztatowi Stigma, który w dowodzie wdzięczności wielokrotnie ulepszał i rozbudowywał możliwości tej broni. Tak jak z czasem budowała się ugruntowana renoma Fiksera, tak i ten miecz był kuty, przekuwany i dostrajany przez lata.\nMorgenfeuer, niegdyś oceniane jako broń klasy S, nieuchronnie traciło żar i ostrość w schyłkowych latach Fiksera Świtu, gdy ten wycofał się z pierwszej linii na rzecz kształcenia następnego pokolenia.",
+      "pl": "Broń warsztatowa klasy A+, niezmienny towarzysz swojego właściciela, <i>Fiksera Brzasku</i>, od pierwszych dni pracy Fiksera, przez Wojnę Dymu i jej następstwa. Każdy dobrze wykonany kontrakt przydawał sławy Warsztatowi Stigma, który w dowodzie wdzięczności wielokrotnie ulepszał i rozbudowywał możliwości tej broni. Tak jak z czasem budowała się ugruntowana renoma Fiksera, tak i ten miecz był kuty, przekuwany i dostrajany przez lata.\nMorgenfeuer, niegdyś oceniane jako broń klasy S, nieuchronnie traciło żar i ostrość w schyłkowych latach Fiksera Brzasku, gdy ten wycofał się z pierwszej linii na rzecz kształcenia następnego pokolenia.",
       "kr_sha256": "c1769bb349e66acb616cbd5b0c687a71591a28e977117ab1c266cbbf83f95469",
       "en_sha256": "596248e9698e152ad34184115ff960fdcfcae20a19aa4fb8d09e75055762aa9b",
       "origin": "ai"
@@ -62,7 +62,7 @@
       "en_sha256": "f9b2dfd742a17ba798bc4bb76f15af738fb0aa82a1a388c372573ccdf5c3e1c9"
     },
     "dataList[id=158102].desc": {
-      "pl": "przy pierwszym wejściu na scenę: zyskuje 0 [DawnOfficeStigmaYOne]\n\nzyskuje [DawnOfficeStigmaYOne], gdy spełnione są poniższe warunki\n- przy trafieniu podstawową Umiejętnością: zyskuje 3 Stosy (1 raz na Umiejętność)\n · jeżeli to „<noparse>Łączenie</noparse>\" użyta przez pasyw <noparse>Biura Świtu</noparse> - Seonbae, zyskuje dodatkowo 1 Stos\n · jeżeli cel ma [Combustion], zyskuje 1 więcej\n- zyskuje Stosy równe (obrażenia otrzymane z aktywacji [Combustion] na sobie / 2)\n\n<color=#ff6000><mark color=#ff000040><b><u>przy 30 [DawnOfficeStigmaYOne] używa potężnej Umiejętności</color></mark></b></u>",
+      "pl": "przy pierwszym wejściu na scenę: zyskuje 0 [DawnOfficeStigmaYOne]\n\nzyskuje [DawnOfficeStigmaYOne], gdy spełnione są poniższe warunki\n- przy trafieniu podstawową Umiejętnością: zyskuje 3 Stosy (1 raz na Umiejętność)\n · jeżeli to „<noparse>Łączenie</noparse>\" użyta przez pasyw <noparse>Biura Jutrzenka</noparse> - Seonbae, zyskuje dodatkowo 1 Stos\n · jeżeli cel ma [Combustion], zyskuje 1 więcej\n- zyskuje Stosy równe (obrażenia otrzymane z aktywacji [Combustion] na sobie / 2)\n\n<color=#ff6000><mark color=#ff000040><b><u>przy 30 [DawnOfficeStigmaYOne] używa potężnej Umiejętności</color></mark></b></u>",
       "kr_sha256": "e823e81cdeca29a026ec772d0b4d9a0f8bd7dfae65081e0ceda42f86e5593ed5",
       "en_sha256": "de663f25180d3b2812a248af65b47b3982c0e7a00d0fcba32f4570404d3c7a9c",
       "origin": "ai"
@@ -151,7 +151,7 @@
       "en_sha256": "43da1d0a042ea19273c97e05f174cd7c3a8398fa6f19e49ef65b590dfd5979a6"
     },
     "dataList[id=158302].desc": {
-      "pl": "przy pierwszym wejściu na scenę, aktywują się następujące efekty\n- przywraca 45 Poczytalności\n- nakłada 3 [WalpuTenWedgeOffice] wszystkim sojusznikom Biura Klina\n\nna początku tury, <color=#ff6000><mark color=#ff000040><b><u>jeżeli jakiś sojusznik jest Przełamany</color></mark></b></u>, Biuro Klina[TabExplain] Rep Oscar zyskuje 2 [SupportProtect] (z wyłączeniem siebie)\n<color=#ff6000><mark color=#ff000040><b><u>gdy w trakcie walki sojusznik zostanie Przełamany</color></mark></b></u>, Biuro Klina[TabExplain] Rep Oscar zyskuje 1 [SupportProtect] (1 raz na turę; sprawdzane stale)\n- jeżeli Biuro Klina[TabExplain] Rep Oscar jest Przełamany w chwili zdobycia [SupportProtect] z powyższych dwóch efektów, dochodzi do siebie z Przełamania (z wyłączeniem wymuszonego Przełamania)",
+      "pl": "przy pierwszym wejściu na scenę, aktywują się następujące efekty\n- przywraca 45 Poczytalności\n- nakłada 3 [WalpuTenWedgeOffice] wszystkim sojusznikom Biura Klin\n\nna początku tury, <color=#ff6000><mark color=#ff000040><b><u>jeżeli jakiś sojusznik jest Przełamany</color></mark></b></u>, Biuro Klin[TabExplain] Rep Oscar zyskuje 2 [SupportProtect] (z wyłączeniem siebie)\n<color=#ff6000><mark color=#ff000040><b><u>gdy w trakcie walki sojusznik zostanie Przełamany</color></mark></b></u>, Biuro Klin[TabExplain] Rep Oscar zyskuje 1 [SupportProtect] (1 raz na turę; sprawdzane stale)\n- jeżeli Biuro Klin[TabExplain] Rep Oscar jest Przełamany w chwili zdobycia [SupportProtect] z powyższych dwóch efektów, dochodzi do siebie z Przełamania (z wyłączeniem wymuszonego Przełamania)",
       "kr_sha256": "cd16a597078167acc70d605b036cef2622aede152beeaa447c922e92fad1e7fe",
       "en_sha256": "7d3350e95c33a99790f2ac9b2ef18430610bbb61aa872b84a82e8e48504997aa",
       "origin": "ai"
@@ -162,7 +162,7 @@
       "en_sha256": "05ddbe5003ced79da2bef677a8ff8d2cbd72ae0e7312cba075e71fbc448343a7"
     },
     "dataList[id=158303].desc": {
-      "pl": "gdy sojusznik, łącznie z tą jednostką, spełni poniższe warunki, zyskuje 1 [WalpuTenComboWedge] (1 raz na warunek na postać na turę)\njeżeli ta postać należy do Biura Klina[TabExplain], zamiast tego zyskuje 2 [WalpuTenComboWedge]\n- przy użyciu Umiejętności\n- po wygranej Starcia\n- gdy wywoła [VibrationExplosion] podstawową Umiejętnością",
+      "pl": "gdy sojusznik, łącznie z tą jednostką, spełni poniższe warunki, zyskuje 1 [WalpuTenComboWedge] (1 raz na warunek na postać na turę)\njeżeli ta postać należy do Biura Klin[TabExplain], zamiast tego zyskuje 2 [WalpuTenComboWedge]\n- przy użyciu Umiejętności\n- po wygranej Starcia\n- gdy wywoła [VibrationExplosion] podstawową Umiejętnością",
       "kr_sha256": "26393074015039a1ec2c588fe18c0ff22d1f92ef5a8cbf13023415645343c22e",
       "en_sha256": "123dabc0e6180a62e3f0652da31f824965cc266d75e13d77f2a7bb11643b7044",
       "origin": "ai"
@@ -185,7 +185,7 @@
       "origin": "ai"
     },
     "dataList[id=158304].flavor": {
-      "pl": "Samo naostrzenie grotu ma ograniczone możliwości zwiększania siły przebicia, a włócznia kuta z opatentowanych stopów albo materiałów odnalezionych w Ruinach kosztuje tyle, co kilkaletni budżet niejednego biura. Znacznie oszczędniejszą metodą jest uchwycenie okolicznych prądów powietrza i oplecenie nimi broni — to daje imponującą siłę przebicia za ułamek ceny. Technika jest dobrze ugruntowana, wiele warsztatów oferuje własne jej warianty.\n\nWłócznie Biura Klina pochodzą właśnie z takiego warsztatu. W połączeniu z charakterystycznym włócznictwem biura, mistrzowsko wykorzystującym ruchy skrętne i obrotowe, przebiły niezliczone rzesze przeciwników.",
+      "pl": "Samo naostrzenie grotu ma ograniczone możliwości zwiększania siły przebicia, a włócznia kuta z opatentowanych stopów albo materiałów odnalezionych w Ruinach kosztuje tyle, co kilkaletni budżet niejednego biura. Znacznie oszczędniejszą metodą jest uchwycenie okolicznych prądów powietrza i oplecenie nimi broni — to daje imponującą siłę przebicia za ułamek ceny. Technika jest dobrze ugruntowana, wiele warsztatów oferuje własne jej warianty.\n\nWłócznie Biura Klin pochodzą właśnie z takiego warsztatu. W połączeniu z charakterystycznym włócznictwem biura, mistrzowsko wykorzystującym ruchy skrętne i obrotowe, przebiły niezliczone rzesze przeciwników.",
       "kr_sha256": "700fda59fe9d8d728f8de6f77ff594f39342f2e642bdacc07fd1c267754ef9f2",
       "en_sha256": "619293e5fd77d0041a74c6e9122fe55465aff1be14e826180689406600d6971c",
       "origin": "ai"
@@ -296,7 +296,7 @@
       "en_sha256": "8079e01915b63ec9f3f2247cf456976e634a13c3cab2cb7a8a030c56de719132"
     },
     "dataList[id=158702].desc": {
-      "pl": "naprzemiennie przechodzi między stanami [PhilipShield] i [PhilipSword], nakładając [Combustion] odpowiednio przy otrzymaniu trafienia i przy atakowaniu\n\nprzy 0 [PhilipReady] używa „Płonący Cios\"\n- po zakończeniu tury użycia „Płonący Cios\" zyskuje ponownie 4 [PhilipReady] w następnej turze",
+      "pl": "naprzemiennie przechodzi między stanami [PhilipShield] i [PhilipSword], nakładając [Combustion] odpowiednio przy otrzymaniu trafienia i przy atakowaniu\n\nprzy 0 [PhilipReady] używa „Płonący cios\"\n- po zakończeniu tury użycia „Płonący cios\" zyskuje ponownie 4 [PhilipReady] w następnej turze",
       "kr_sha256": "478a24edfa74d57e0c70c3d9884dd119f3bfe93eab07fab6abf054ce078b34b5",
       "en_sha256": "8552b11c3c21ee129a4c7310c3a791b7083f562e9f8b87bcef16c4cad54432c8",
       "origin": "ai"

@@ -103,7 +103,7 @@
       "origin": "ai"
     },
     "dataList[id=AaCfPaBa_Alt2].name": {
-      "pl": "Ścina Głowy Heathcliffów",
+      "pl": "Ściąć Heathcliffów",
       "kr_sha256": "23b35c7fd89c2613679bb06c2a3f0fb4429511c7a3369a4a539dda8299bd3863",
       "en_sha256": "1aa614d1652a753510ff41bb66f22f63569751f72c740680cadf8b2f4f12971c",
       "origin": "ai"
@@ -127,7 +127,7 @@
       "origin": "ai"
     },
     "dataList[id=AaCfPcBa_Alt2].name": {
-      "pl": "Ścina Głowy Heathcliffów",
+      "pl": "Ściąć Heathcliffów",
       "kr_sha256": "23b35c7fd89c2613679bb06c2a3f0fb4429511c7a3369a4a539dda8299bd3863",
       "en_sha256": "1aa614d1652a753510ff41bb66f22f63569751f72c740680cadf8b2f4f12971c",
       "origin": "ai"
@@ -247,7 +247,7 @@
       "origin": "ai"
     },
     "dataList[id=AlcoholKimPersonal].desc": {
-      "pl": "- Maks.: 4\n- Na początku tury zyskuje 1 Oddechu za każdą wartość\n· Jeśli to Mentor Rodu Ostrza Meursault, zamiast tego zyskuje 2 Oddechu za każdą wartość\n- Zadaje +(Moc Oddechu x 1,5)% obrażeń krytycznych bazowymi Umiejętnościami (maks. 15%)\n- Bazowe Umiejętności zyskujące Moc i Licznik Oddechu zyskują Moc Starcia +1\n- Na koniec tury maleje o 1",
+      "pl": "- Maks.: 4\n- Na początku tury zyskuje 1 Oddechu za każdą wartość\n· Jeśli to Przywódca Rodu Ostrza Meursault, zamiast tego zyskuje 2 Oddechu za każdą wartość\n- Zadaje +(Moc Oddechu x 1,5)% obrażeń krytycznych bazowymi Umiejętnościami (maks. 15%)\n- Bazowe Umiejętności zyskujące Moc i Licznik Oddechu zyskują Moc Starcia +1\n- Na koniec tury maleje o 1",
       "kr_sha256": "f3820b3114da25f64ca9a6a9c36b1163cb92942971331afc851c0d60220bc62c",
       "en_sha256": "c960b9d973dd6f0931263b265ecc4c5f8b1708915f4dffba294ec8825481a6ad",
       "origin": "ai"
@@ -973,7 +973,7 @@
       "origin": "ai"
     },
     "dataList[id=BladelineagePride].name": {
-      "pl": "Postawa Salsu",
+      "pl": "Postawa zabójcy",
       "kr_sha256": "fb6916eb0964a8d299af770b9f493c649b82530e9dcfbb82b9b09c8bc520bd5a",
       "en_sha256": "26471ced9b57c5f6e096f4413f65c4be7421be9beb033c372068bc03774b7905",
       "origin": "ai"
@@ -985,7 +985,7 @@
       "origin": "ai"
     },
     "dataList[id=Blame_LowMorale].name": {
-      "pl": "Pogarda",
+      "pl": "Potępienie",
       "kr_sha256": "958c4d374dd6fbdfbcafde5314c957be999147c6e37f534953cd6655cc6a44ab",
       "en_sha256": "0c675161f4ae389170c5f5f2d218684540bdc72f802d392e0b7c0658ee670bb8",
       "origin": "ai"
@@ -997,7 +997,7 @@
       "origin": "ai"
     },
     "dataList[id=Blame_Panic].name": {
-      "pl": "Pogarda",
+      "pl": "Potępienie",
       "kr_sha256": "958c4d374dd6fbdfbcafde5314c957be999147c6e37f534953cd6655cc6a44ab",
       "en_sha256": "0c675161f4ae389170c5f5f2d218684540bdc72f802d392e0b7c0658ee670bb8",
       "origin": "ai"
@@ -1069,7 +1069,7 @@
       "origin": "ai"
     },
     "dataList[id=BloodPocket].name": {
-      "pl": "Sakiewka Krwi",
+      "pl": "Bukłak Krwi",
       "kr_sha256": "47d3096951d3359200b84e1d056019c949853b1943ec56e802b15161b4e976f5",
       "en_sha256": "1b1ed9a6bdd8fa3dcbc36493d7b51de8b707983c722984a33bf780d7e9118831",
       "origin": "ai"
@@ -1081,73 +1081,73 @@
       "origin": "ai"
     },
     "dataList[id=BloodScissorPersonalityFirst].desc": {
-      "pl": "- Maks.: 10\n- Zakrwawione Ostrza Nożyc, etap 1\n- Przy 10 lub więcej zamienia się w Zakrwawione Ostrza Nożyc II\n- Przy 20 lub więcej zamienia się w Zakrwawione Ostrza Nożyc III\n- Po zużyciu stosów, gdy ich brakuje, wraca do poprzedniego etapu\n- Nie spada poniżej 1\n- Na etapie II zyskuje proporcjonalnie do stosów 1 Wzrost Poziomu Ataku i 1 Spadek Poziomu Obrony\n- Na etapie III zyskuje proporcjonalnie do stosów 1 Wzrost Poziomu Ataku",
+      "pl": "- Maks.: 10\n- Krwawe ostrza nożyc, etap 1\n- Przy 10 lub więcej zamienia się w Krwawe ostrza nożyc II\n- Przy 20 lub więcej zamienia się w Krwawe ostrza nożyc III\n- Po zużyciu stosów, gdy ich brakuje, wraca do poprzedniego etapu\n- Nie spada poniżej 1\n- Na etapie II zyskuje proporcjonalnie do stosów 1 Wzrost Poziomu Ataku i 1 Spadek Poziomu Obrony\n- Na etapie III zyskuje proporcjonalnie do stosów 1 Wzrost Poziomu Ataku",
       "kr_sha256": "5c41f411317d6514b35c675723015347e0116b359d91ab9585a4a3f4356b99bc",
       "en_sha256": "23e779656fc94829a3ebd2b237edb64f4153653901f3793a7a93628cb6a754bb",
       "origin": "ai"
     },
     "dataList[id=BloodScissorPersonalityFirst].name": {
-      "pl": "Zakrwawione Ostrza Nożyc",
+      "pl": "Krwawe ostrza nożyc",
       "kr_sha256": "bd9326d7506e5da2b0b6b41a6452991e4b63a92a4311db6d75d937c853eb7c13",
       "en_sha256": "109e89441c0584316118c7f401a93696e2e9b7b4b73f143620cf62b344c56dc1",
       "origin": "ai"
     },
     "dataList[id=BloodScissorPersonalitySecond].desc": {
-      "pl": "- Maks.: 20\n- Zakrwawione Ostrza Nożyc, etap 2\n- Na początku tury za każde 5 stosów: 1 Wzrost Poziomu Ataku i 1 Spadek Poziomu Obrony\n- Przy 10 lub więcej zamienia się w Zakrwawione Ostrza Nożyc II\n- Przy 20 lub więcej zamienia się w Zakrwawione Ostrza Nożyc III\n- Po zużyciu stosów, gdy ich brakuje, wraca do poprzedniego etapu\n- Nie spada poniżej 1\n- Na etapie II zyskuje proporcjonalnie do stosów 1 Wzrost Poziomu Ataku i 1 Spadek Poziomu Obrony\n- Na etapie III zyskuje proporcjonalnie do stosów 1 Wzrost Poziomu Ataku",
+      "pl": "- Maks.: 20\n- Krwawe ostrza nożyc, etap 2\n- Na początku tury za każde 5 stosów: 1 Wzrost Poziomu Ataku i 1 Spadek Poziomu Obrony\n- Przy 10 lub więcej zamienia się w Krwawe ostrza nożyc II\n- Przy 20 lub więcej zamienia się w Krwawe ostrza nożyc III\n- Po zużyciu stosów, gdy ich brakuje, wraca do poprzedniego etapu\n- Nie spada poniżej 1\n- Na etapie II zyskuje proporcjonalnie do stosów 1 Wzrost Poziomu Ataku i 1 Spadek Poziomu Obrony\n- Na etapie III zyskuje proporcjonalnie do stosów 1 Wzrost Poziomu Ataku",
       "kr_sha256": "36267b0fe880345c94239c166661231d7637b377ad022650185a586e208d2b11",
       "en_sha256": "07cf41110a8db0608ffbc237e64af1d33f36340e52546f069a8ba78784d77c10",
       "origin": "ai"
     },
     "dataList[id=BloodScissorPersonalitySecond].name": {
-      "pl": "Zakrwawione Ostrza Nożyc II",
+      "pl": "Krwawe ostrza nożyc II",
       "kr_sha256": "02c0fdf90f3af49b7ce32c16b5e1f9fcabee8382166b8e439b7d8fe7d7472d1b",
       "en_sha256": "635ab26cfe80f2e717bfa36fec6bb3340a9a02bdd1a11c6cf909805f4ede0346",
       "origin": "ai"
     },
     "dataList[id=BloodScissorPersonalityThird].desc": {
-      "pl": "- Maks.: 30\n- Zakrwawione Ostrza Nożyc, etap 3\n- Na początku tury za każde 5 stosów: 1 Wzrost Poziomu Ataku\n- Przy 10 lub więcej zamienia się w Zakrwawione Ostrza Nożyc II\n- Przy 20 lub więcej zamienia się w Zakrwawione Ostrza Nożyc III\n- Po zużyciu stosów, gdy ich brakuje, wraca do poprzedniego etapu\n- Nie spada poniżej 1\n- Na etapie II zyskuje proporcjonalnie do stosów 1 Wzrost Poziomu Ataku i 1 Spadek Poziomu Obrony\n- Na etapie III zyskuje proporcjonalnie do stosów 1 Wzrost Poziomu Ataku",
+      "pl": "- Maks.: 30\n- Krwawe ostrza nożyc, etap 3\n- Na początku tury za każde 5 stosów: 1 Wzrost Poziomu Ataku\n- Przy 10 lub więcej zamienia się w Krwawe ostrza nożyc II\n- Przy 20 lub więcej zamienia się w Krwawe ostrza nożyc III\n- Po zużyciu stosów, gdy ich brakuje, wraca do poprzedniego etapu\n- Nie spada poniżej 1\n- Na etapie II zyskuje proporcjonalnie do stosów 1 Wzrost Poziomu Ataku i 1 Spadek Poziomu Obrony\n- Na etapie III zyskuje proporcjonalnie do stosów 1 Wzrost Poziomu Ataku",
       "kr_sha256": "17e6ff74f905f82aa8f86590e6e97183eb25d50092a5dce3f08fee2600227443",
       "en_sha256": "530b282b2104f006440724a85e46821a23e24b8781d15c9448508817a652de49",
       "origin": "ai"
     },
     "dataList[id=BloodScissorPersonalityThird].name": {
-      "pl": "Zakrwawione Ostrza Nożyc III",
+      "pl": "Krwawe ostrza nożyc III",
       "kr_sha256": "ed11404c5c07cbc36e9071a05589c4cfcbf0041cfac84913f080264985eef545",
       "en_sha256": "22c382b368a738a0762230a1d528ef28528b03f86f8dfeb6458d18c3653f56df",
       "origin": "ai"
     },
     "dataList[id=BloodyHandGregFirst].desc": {
-      "pl": "- Maks.: 10\n- Zakrwawiona Dłoń, etap 1\n- Przy 10 lub więcej zamienia się w Zakrwawioną Dłoń II\n- Przy 20 lub więcej zamienia się w Zakrwawioną Dłoń III\n- Po zużyciu stosów, gdy ich brakuje, wraca do poprzedniego etapu\n- Na etapie II zyskuje proporcjonalnie do stosów 1 Wzrost Poziomu Ataku\n- Na etapie III zyskuje proporcjonalnie do stosów 1 Wzrost Poziomu Ataku, a każde trafienie Umiejętnością bazową dodatkowo nadaje 1 Rozdarcia i 1 Krwawienia",
+      "pl": "- Maks.: 10\n- Ręka zbroczona krwią, etap 1\n- Przy 10 lub więcej zamienia się w Rękę zbroczoną krwią II\n- Przy 20 lub więcej zamienia się w Rękę zbroczoną krwią III\n- Po zużyciu stosów, gdy ich brakuje, wraca do poprzedniego etapu\n- Na etapie II zyskuje proporcjonalnie do stosów 1 Wzrost Poziomu Ataku\n- Na etapie III zyskuje proporcjonalnie do stosów 1 Wzrost Poziomu Ataku, a każde trafienie Umiejętnością bazową dodatkowo nadaje 1 Rozdarcia i 1 Krwawienia",
       "kr_sha256": "750ed60d81422a09b97d16aaf524a1f3f9f3ee193feac802921e9d6003a83428",
       "en_sha256": "6c2684ce5cc36031d45dc8f61ac1b4facbd1ab9b78beb518ee1627c01d8d2ed9",
       "origin": "ai"
     },
     "dataList[id=BloodyHandGregFirst].name": {
-      "pl": "Zakrwawiona Dłoń",
+      "pl": "Ręka zbroczona krwią",
       "kr_sha256": "952a1b29dba155ef94a3492437f03e583f57ecd905cf04ed519b40e6fc5a3d9d",
       "en_sha256": "0e50eb6e2cc106e9e3e1e53de70ef24c5fa4394bf862cddab0aee94c740251c0",
       "origin": "ai"
     },
     "dataList[id=BloodyHandGregSecond].desc": {
-      "pl": "- Maks.: 20\n- Zakrwawiona Dłoń, etap 2\n- Na początku tury za każde 10 stosów: 1 Wzrost Poziomu Ataku\n- Przy 10 lub więcej zamienia się w Zakrwawioną Dłoń II\n- Przy 20 lub więcej zamienia się w Zakrwawioną Dłoń III\n- Po zużyciu stosów, gdy ich brakuje, wraca do poprzedniego etapu\n- Na etapie II zyskuje proporcjonalnie do stosów 1 Wzrost Poziomu Ataku\n- Na etapie III zyskuje proporcjonalnie do stosów 1 Wzrost Poziomu Ataku, a każde trafienie Umiejętnością bazową dodatkowo nadaje 1 Rozdarcia i 1 Krwawienia",
+      "pl": "- Maks.: 20\n- Ręka zbroczona krwią, etap 2\n- Na początku tury za każde 10 stosów: 1 Wzrost Poziomu Ataku\n- Przy 10 lub więcej zamienia się w Rękę zbroczoną krwią II\n- Przy 20 lub więcej zamienia się w Rękę zbroczoną krwią III\n- Po zużyciu stosów, gdy ich brakuje, wraca do poprzedniego etapu\n- Na etapie II zyskuje proporcjonalnie do stosów 1 Wzrost Poziomu Ataku\n- Na etapie III zyskuje proporcjonalnie do stosów 1 Wzrost Poziomu Ataku, a każde trafienie Umiejętnością bazową dodatkowo nadaje 1 Rozdarcia i 1 Krwawienia",
       "kr_sha256": "45dd8c9e35e150c8143e535675d333e04dacc07e5cfd0d93d50f1ada4f406366",
       "en_sha256": "b22648d8e09e8597b3c6d394488358b61369bb554323c5637fb14908b69aa668",
       "origin": "ai"
     },
     "dataList[id=BloodyHandGregSecond].name": {
-      "pl": "Zakrwawiona Dłoń II",
+      "pl": "Ręka zbroczona krwią II",
       "kr_sha256": "7a59c49f7e569a1773a769222f787b1d87091c4135fb81aa9617d48ce859635d",
       "en_sha256": "336ba42c4baab8d970c3197f6d0ada6c9d78c207647cb4893ec061d271c55fe3",
       "origin": "ai"
     },
     "dataList[id=BloodyHandGregThird].desc": {
-      "pl": "- Maks.: 30\n- Zakrwawiona Dłoń, etap 3\n- Na początku tury za każde 10 stosów: 1 Wzrost Poziomu Ataku\n- Każde trafienie Umiejętnością bazową dodatkowo nadaje 1 Rozdarcia i 1 Krwawienia\n- Przy 10 lub więcej zamienia się w Zakrwawioną Dłoń II\n- Przy 20 lub więcej zamienia się w Zakrwawioną Dłoń III\n- Po zużyciu stosów, gdy ich brakuje, wraca do poprzedniego etapu\n- Na etapie II zyskuje proporcjonalnie do stosów 1 Wzrost Poziomu Ataku\n- Na etapie III zyskuje proporcjonalnie do stosów 1 Wzrost Poziomu Ataku, a każde trafienie Umiejętnością bazową dodatkowo nadaje 1 Rozdarcia i 1 Krwawienia",
+      "pl": "- Maks.: 30\n- Ręka zbroczona krwią, etap 3\n- Na początku tury za każde 10 stosów: 1 Wzrost Poziomu Ataku\n- Każde trafienie Umiejętnością bazową dodatkowo nadaje 1 Rozdarcia i 1 Krwawienia\n- Przy 10 lub więcej zamienia się w Rękę zbroczoną krwią II\n- Przy 20 lub więcej zamienia się w Rękę zbroczoną krwią III\n- Po zużyciu stosów, gdy ich brakuje, wraca do poprzedniego etapu\n- Na etapie II zyskuje proporcjonalnie do stosów 1 Wzrost Poziomu Ataku\n- Na etapie III zyskuje proporcjonalnie do stosów 1 Wzrost Poziomu Ataku, a każde trafienie Umiejętnością bazową dodatkowo nadaje 1 Rozdarcia i 1 Krwawienia",
       "kr_sha256": "e3f30baf97c696f69bed9ab19457b74dc52ee826ded2d43c1dae7ce8824f8fc0",
       "en_sha256": "050575773118f33dafa3972a299f334901d7ad1ea89db09c2ac51494c930deb2",
       "origin": "ai"
     },
     "dataList[id=BloodyHandGregThird].name": {
-      "pl": "Zakrwawiona Dłoń III",
+      "pl": "Ręka zbroczona krwią III",
       "kr_sha256": "9837ba61d12228a0785f26ef7fe9d830e6685ba59254ab42b280ab6d7662f644",
       "en_sha256": "0ded07236f281cb8146cf4c3b54adc01cb504dcc3084cc8e41281bb50a82b679",
       "origin": "ai"
@@ -1495,7 +1495,7 @@
       "origin": "ai"
     },
     "dataList[id=Bull_ReinforcedSadness].name": {
-      "pl": "Rozszerzający Smutek",
+      "pl": "Wzbierający smutek",
       "kr_sha256": "eea80e69f8d0e74614d72ae6145a325bb78802cf086f503c23a86444903f0081",
       "en_sha256": "f05ccb4ef4bd3d5d21e1809ea3f64abce81d251836ad1eae078a286b47bf1fe6",
       "origin": "ai"
@@ -1609,7 +1609,7 @@
       "origin": "ai"
     },
     "dataList[id=Bullet_Crab].name": {
-      "pl": "Pocisk ze Starego Pancerza Kraba",
+      "pl": "Pocisk ze starej skorupy",
       "kr_sha256": "ed8c22fbb9a898638f6fbf6a578c05d6c04535dcc4ab539656d215f29cfa41a4",
       "en_sha256": "694a04b9186a0578144a2828bddb9bf802bf7b7011387094ce7f0d670df44350",
       "origin": "ai"
@@ -1831,7 +1831,7 @@
       "origin": "ai"
     },
     "dataList[id=ChargeKhakiAlly].name": {
-      "pl": "Bezwładność Dryfu",
+      "pl": "Bezwładność dryfu",
       "kr_sha256": "47d7764893093f7c9ce6e109a347c2314d5ccc876171005c4d405b7cb9cda284",
       "en_sha256": "1fd78544bba2eed7c305ed00198a0a97cb8cf501033fb0b6584460915d1a1461",
       "origin": "ai"
@@ -2161,7 +2161,7 @@
       "origin": "ai"
     },
     "dataList[id=Choice_9010400101].name": {
-      "pl": "Postanowienie",
+      "pl": "Determinacja",
       "kr_sha256": "cca36bb53d51212b9d1da928c188652cee834214844908f768dd8e2252a61e75",
       "en_sha256": "6198935708ba423f3eb3dab483fe8cac27b5813bcac4fd47e19879e28ab1a089",
       "origin": "ai"
@@ -2809,7 +2809,7 @@
       "origin": "ai"
     },
     "dataList[id=CyclingKarma].name": {
-      "pl": "Krążąca Karma",
+      "pl": "Krążąca karma",
       "kr_sha256": "656645b28ad534884624cbcacfd29e9602c755e4d963545c9254a17a1eec8dcb",
       "en_sha256": "c539442eb96381cf3335145048afd81d904a85a732b01387667dbd586768bc67",
       "origin": "ai"
@@ -2995,7 +2995,7 @@
       "origin": "ai"
     },
     "dataList[id=DawnFaustDying].desc": {
-      "pl": "- Minimalna Szybkość +2\n- Przy użyciu bazowej Umiejętności ataku zyskuje Moc Bazową +3 i zadaje +(90 / liczba monet)% obrażeń\n\n- Dodaje następujące efekty do „Ostrza Zachodu Słońca”:\n· Przy trafieniu ostatnią monetą, jeśli cel ma 15 lub więcej Podpalenia, aktywuje Podpalenie celu. Traci 1 Licznik Podpalenia celu\n\n- Dodaje następujące efekty do „Płonącego Ciosu”:\n· Zadaje +150% obrażeń\n· Przy użyciu wszystkie monety stają się Niezniszczalnymi Monetami\n· Przy trafieniu wroga aktywuje Podpalenie celu. Traci 1 Licznik Podpalenia celu\n· Przy użyciu zużywa do 100 Strefy Żaru i zadaje +1,5% obrażeń za każdą zużytą wartość (maks. 150%)\n\n- Gdy w tej turze otrzyma obrażenia, które obniżają HP do 0, dochodzi do siebie z Przełamania spowodowanego tymi obrażeniami, a HP nie spada poniżej 1 w tej turze (raz na walkę)\n\n※ Efekty Strefy Żaru\n- Gromadzi wszystkie obrażenia Podpaleniem zadane w tej strefie\n- Resetuje się przy zmianie strefy walki\n- Wartość współdzielona przez wszystkie jednostki",
+      "pl": "- Minimalna Szybkość +2\n- Przy użyciu bazowej Umiejętności ataku zyskuje Moc Bazową +3 i zadaje +(90 / liczba monet)% obrażeń\n\n- Dodaje następujące efekty do „Ostrza Zachodu Słońca”:\n· Przy trafieniu ostatnią monetą, jeśli cel ma 15 lub więcej Podpalenia, aktywuje Podpalenie celu. Traci 1 Licznik Podpalenia celu\n\n- Dodaje następujące efekty do „Płonącego ciosu”:\n· Zadaje +150% obrażeń\n· Przy użyciu wszystkie monety stają się Niezniszczalnymi Monetami\n· Przy trafieniu wroga aktywuje Podpalenie celu. Traci 1 Licznik Podpalenia celu\n· Przy użyciu zużywa do 100 Strefy Żaru i zadaje +1,5% obrażeń za każdą zużytą wartość (maks. 150%)\n\n- Gdy w tej turze otrzyma obrażenia, które obniżają HP do 0, dochodzi do siebie z Przełamania spowodowanego tymi obrażeniami, a HP nie spada poniżej 1 w tej turze (raz na walkę)\n\n※ Efekty Strefy Żaru\n- Gromadzi wszystkie obrażenia Podpaleniem zadane w tej strefie\n- Resetuje się przy zmianie strefy walki\n- Wartość współdzielona przez wszystkie jednostki",
       "kr_sha256": "7f334dd9a8ae732bd013656599f16e5ea1bccdcff852bf283455ae62f13c815b",
       "en_sha256": "1007c9072255b48aafa20254657696f90e791b898ff7bbcc1a37a03a801c59fa",
       "origin": "ai"
@@ -3019,7 +3019,7 @@
       "origin": "ai"
     },
     "dataList[id=DawnFaust].desc": {
-      "pl": "- Minimalna Szybkość +2\n- Przy użyciu bazowej Umiejętności ataku zyskuje Moc Bazową +2 i zadaje +(45 / liczba monet)% obrażeń\n\n- Dodaje następujące efekty do „Ostrza Zachodu Słońca”:\n· Przy trafieniu ostatnią monetą, jeśli cel ma 15 lub więcej Podpalenia, aktywuje Podpalenie celu. Traci 1 Licznik Podpalenia celu\n\n- Dodaje następujące efekty do „Płonącego Ciosu”:\n· Zadaje +100% obrażeń\n· Przy użyciu wszystkie monety stają się Niezniszczalnymi Monetami\n· Przy trafieniu wroga aktywuje Podpalenie celu. Traci 1 Licznik Podpalenia celu\n· Przy 3 lub więcej Niestabilnej Żarliwości zużywa przy użyciu do 100 Strefy Żaru\n· Zadaje +1% obrażeń za każdą zużytą wartość (maks. 100%)\n\n※ Efekty Strefy Żaru\n- Gromadzi wszystkie obrażenia Podpaleniem zadane w tej strefie\n- Resetuje się przy zmianie strefy walki\n- Wartość współdzielona przez wszystkie jednostki",
+      "pl": "- Minimalna Szybkość +2\n- Przy użyciu bazowej Umiejętności ataku zyskuje Moc Bazową +2 i zadaje +(45 / liczba monet)% obrażeń\n\n- Dodaje następujące efekty do „Ostrza Zachodu Słońca”:\n· Przy trafieniu ostatnią monetą, jeśli cel ma 15 lub więcej Podpalenia, aktywuje Podpalenie celu. Traci 1 Licznik Podpalenia celu\n\n- Dodaje następujące efekty do „Płonącego ciosu”:\n· Zadaje +100% obrażeń\n· Przy użyciu wszystkie monety stają się Niezniszczalnymi Monetami\n· Przy trafieniu wroga aktywuje Podpalenie celu. Traci 1 Licznik Podpalenia celu\n· Przy 3 lub więcej Niestabilnej Żarliwości zużywa przy użyciu do 100 Strefy Żaru\n· Zadaje +1% obrażeń za każdą zużytą wartość (maks. 100%)\n\n※ Efekty Strefy Żaru\n- Gromadzi wszystkie obrażenia Podpaleniem zadane w tej strefie\n- Resetuje się przy zmianie strefy walki\n- Wartość współdzielona przez wszystkie jednostki",
       "kr_sha256": "cd0263644e3268f3d668b37c6be5f16e129e984d1ea5a71ac0cacdc1d874c839",
       "en_sha256": "8baa528e474ea2e6560d9ad931df92e2005c15945e560ecc4972124e1bbc0e17",
       "origin": "ai"
@@ -3079,7 +3079,7 @@
       "origin": "ai"
     },
     "dataList[id=DawnLight].desc": {
-      "pl": "- Maks.: 3\n- Zadaje +10% obrażeń bazowymi Umiejętnościami nadającymi Moc, Licznik lub Szczególne Podpalenie\n· Jeśli ta Umiejętność jest atrybutu Gniewu, zamiast tego zadaje +15% obrażeń\n- Bazowe Umiejętności nadające Moc, Licznik lub Szczególne Podpalenie zyskują Moc Starcia +1\n· Jeśli ta jednostka to osobowość Biura Świtu, zamiast tego zyskuje Moc Bazową +1\n- Na koniec tury maleje o 1",
+      "pl": "- Maks.: 3\n- Zadaje +10% obrażeń bazowymi Umiejętnościami nadającymi Moc, Licznik lub Szczególne Podpalenie\n· Jeśli ta Umiejętność jest atrybutu Gniewu, zamiast tego zadaje +15% obrażeń\n- Bazowe Umiejętności nadające Moc, Licznik lub Szczególne Podpalenie zyskują Moc Starcia +1\n· Jeśli ta jednostka to osobowość Biura Jutrzenka, zamiast tego zyskuje Moc Bazową +1\n- Na koniec tury maleje o 1",
       "kr_sha256": "190982b8a33b67bda973d164e7c192445865e87cf926d0ae8a2c82150904bc5f",
       "en_sha256": "a4a864a33acda80fe777dc5ed8eb538e977727fe05782acfad71f148037db542",
       "origin": "ai"
@@ -3097,19 +3097,19 @@
       "origin": "ai"
     },
     "dataList[id=DawnTeam].desc": {
-      "pl": "- Maks.: 3\n- Poziom Ataku +1 za każdą wartość\n- Przy 3 wartości na początku tury regeneruje 5 Poczytalności\n- Na początku tury znika, jeśli wszystkie inne sojusznicze osobowości z „Biurem Świtu” poległy",
+      "pl": "- Maks.: 3\n- Poziom Ataku +1 za każdą wartość\n- Przy 3 wartości na początku tury regeneruje 5 Poczytalności\n- Na początku tury znika, jeśli wszystkie inne sojusznicze osobowości z „Biurem Jutrzenka” poległy",
       "kr_sha256": "4aacec1972d26aa2e96dc0b839c5e830ca52fb2c01862842d0d3ef1c42654c2d",
       "en_sha256": "844b22fb8586c0082dc6bc4086c524283cb1eb5f73018767750af918094b20e4",
       "origin": "ai"
     },
     "dataList[id=DawnTeam].flavor": {
-      "pl": "Biuro Świtu tego Świata Zwierciadlanego, w przeciwieństwie do innych, wciąż nie straciło całkiem swojego żaru. Można śmiało przypuszczać, że dwie wiodące postaci tego Biura mają kompetencje wystarczające do pracy na stanowisku Rozwiązującego 1. klasy.\n\nTrzeba jednak zaznaczyć, że klasy Biura i jego Rozwiązujących nie odbiegają od innych obserwowanych Światów Zwierciadlanych, gdyż zdolności bojowe to daleko nie jedyne kryterium nadawania klas. Nieoddanie sprawy zgodnie z warunkami klauzul kontraktu do satysfakcji zleceniodawcy czy umyślne omijanie wysokiego ryzyka, które wpływa na awans klas, uniemożliwiają Rozwiązującym wspinaczkę po drabinie klas.",
+      "pl": "Biuro Jutrzenka tego Świata Zwierciadlanego, w przeciwieństwie do innych, wciąż nie straciło całkiem swojego żaru. Można śmiało przypuszczać, że dwie wiodące postaci tego Biura mają kompetencje wystarczające do pracy na stanowisku Rozwiązującego 1. klasy.\n\nTrzeba jednak zaznaczyć, że klasy Biura i jego Rozwiązujących nie odbiegają od innych obserwowanych Światów Zwierciadlanych, gdyż zdolności bojowe to daleko nie jedyne kryterium nadawania klas. Nieoddanie sprawy zgodnie z warunkami klauzul kontraktu do satysfakcji zleceniodawcy czy umyślne omijanie wysokiego ryzyka, które wpływa na awans klas, uniemożliwiają Rozwiązującym wspinaczkę po drabinie klas.",
       "kr_sha256": "f26b724e44ef17a26e77f915119f4ed0a274b196ca6aeb8e7aabbf236eddb935",
       "en_sha256": "2a4411d99da18121351954b0f2002de335374a0b064498e200ed1319f6604f61",
       "origin": "ai"
     },
     "dataList[id=DawnTeam].name": {
-      "pl": "Biuro Świtu",
+      "pl": "Biuro Jutrzenka",
       "kr_sha256": "66f216aa28436977b6d6a4b78f286d88d47a112721d1e6b08136862968a74980",
       "en_sha256": "a91eb4b0f9898e739db1453e70a833cef94df8c299c897f8c8a0784ae8229fbe",
       "origin": "ai"
@@ -3121,7 +3121,7 @@
       "origin": "ai"
     },
     "dataList[id=Decay].name": {
-      "pl": "Gnijąca Skóra",
+      "pl": "Gnijąca skóra",
       "kr_sha256": "be4362a4bcb32bcd77f4ce8f0e3857a60a0e76db4202ea81dd36f1e3116c0a2d",
       "en_sha256": "b4f1554b3d80cad5fe04051f956f87c3f8a5447c7152efce7e4669bb195c8ef7",
       "origin": "ai"
@@ -3295,7 +3295,7 @@
       "origin": "ai"
     },
     "dataList[id=DespairKnightEGOAlly].name": {
-      "pl": "Ostrze Zapomnianego Rycerza",
+      "pl": "Miecz Zapomnianego Rycerza",
       "kr_sha256": "d8c65cdbab2134b0bbe9c397fa30d9c09bf1915008e6725c0f613a2aff3fabe0",
       "en_sha256": "fe210e3c2d661812fcf215837e93476e9e39ce726da13ad0489454a37e9c8557",
       "origin": "ai"
@@ -3307,7 +3307,7 @@
       "origin": "ai"
     },
     "dataList[id=DespairKnightEGOMind].name": {
-      "pl": "Zwietrzała Duma",
+      "pl": "Wytarta duma",
       "kr_sha256": "f26c8a615448d143dbfc3f0ba8693001d55ab0d205af6c5525f7eba693c3cb89",
       "en_sha256": "52f92e05e6e0597b98982a0a2068e6e30b57a1df1e5eeaae9204f5b77cd43329",
       "origin": "ai"
@@ -3457,7 +3457,7 @@
       "origin": "ai"
     },
     "dataList[id=DistortedDongrangEarnestAchievement].name": {
-      "pl": "Gorliwy Dorobek",
+      "pl": "Upragnione osiągnięcie",
       "kr_sha256": "faa00a2127d84138309906d94d36d6315fa45729387f6df67e1f8037935798bd",
       "en_sha256": "fe7533a4eff9939a04ca1868a637df67027ffdf1b63d346bc9c70842c0cf23e3",
       "origin": "ai"
@@ -3481,7 +3481,7 @@
       "origin": "ai"
     },
     "dataList[id=DistortedDongrangEmptyHonor].name": {
-      "pl": "Pusta Chwała",
+      "pl": "Pusty zaszczyt",
       "kr_sha256": "cf80b9ebd0ec7e47e6c6e5b7b70da7ab10dfb65e7bc0211afc4d2c22aab26f61",
       "en_sha256": "e2914fb384ffd57a170312a1495b3850a09b5f6d9c07e8973e2fb0c479c00c6d",
       "origin": "ai"
@@ -3505,7 +3505,7 @@
       "origin": "ai"
     },
     "dataList[id=DistortedDongrangFruition].name": {
-      "pl": "Dojrzały Owoc",
+      "pl": "Zawiązany owoc",
       "kr_sha256": "83657a0e74be9604d39dee70a719b764ae2006cbaf2fbf17fadcaef34ef870db",
       "en_sha256": "adc549063d105b9cb29a1aa64aed1c3d451f98074020034aa28d919f5bc33048",
       "origin": "ai"
@@ -3529,7 +3529,7 @@
       "origin": "ai"
     },
     "dataList[id=DistortedDongrangRadiantVanity].name": {
-      "pl": "Jaśniejąca Próżność",
+      "pl": "Lśniąca próżność",
       "kr_sha256": "f70f936399e3204863223eef49dfcba20c6c9943ac947e5816710e02c6f5479c",
       "en_sha256": "af8e3895c6fdebc46a58db4c19d144c55948dcddee212b1438297653d3eba0ee",
       "origin": "ai"
@@ -3541,7 +3541,7 @@
       "origin": "ai"
     },
     "dataList[id=DogThunder].name": {
-      "pl": "Piorun",
+      "pl": "Błyskawica",
       "kr_sha256": "cb427961331d503d491757460c23345ce4194040dee5178d4595ef81e3385109",
       "en_sha256": "41e68f2cdb3806bb899cb2f3c3d80a2171f37c85b60e8e486742234e4e5f5738",
       "origin": "ai"
@@ -3583,7 +3583,7 @@
       "origin": "ai"
     },
     "dataList[id=DongbaekFullBloomDisplay].name": {
-      "pl": "Pełen Rozkwit",
+      "pl": "Pełen rozkwit",
       "kr_sha256": "c48512662c7f3822950d2f291ec9222d1e17e2d6abee1dd1403b75e700aec799",
       "en_sha256": "ba4e2182e200632890ae3d33ea26e77cd77a9e9ecc40304f6a99be738623f123",
       "origin": "ai"
@@ -3595,7 +3595,7 @@
       "origin": "ai"
     },
     "dataList[id=DongbaekFullBloom].name": {
-      "pl": "Pełen Rozkwit",
+      "pl": "Pełen rozkwit",
       "kr_sha256": "c48512662c7f3822950d2f291ec9222d1e17e2d6abee1dd1403b75e700aec799",
       "en_sha256": "ba4e2182e200632890ae3d33ea26e77cd77a9e9ecc40304f6a99be738623f123",
       "origin": "ai"
@@ -3637,7 +3637,7 @@
       "origin": "ai"
     },
     "dataList[id=DongbaekShowdown].name": {
-      "pl": "Konfrontacja",
+      "pl": "Pojedynek",
       "kr_sha256": "a79f1e9662aafa9a834d0e48c553ce43203b7504069a87dca2271a2f558c371d",
       "en_sha256": "5108aa705ffcb4e01b21a98629b9999b93993db7799801e43932c411ed63e797",
       "origin": "ai"
@@ -3829,13 +3829,13 @@
       "origin": "ai"
     },
     "dataList[id=EgoAwakenDongrangRadiantDesire].name": {
-      "pl": "Jaśniejące Pożądanie",
+      "pl": "Lśniące pragnienie",
       "kr_sha256": "674c852a8cd5f437c663a29ce49df3c765128507101dc68e6f885335813b880a",
       "en_sha256": "225e53dd288ec8f83a1dd269addafb40214c95a276979adb37ec2950b5ef915e",
       "origin": "ai"
     },
     "dataList[id=EgoAwakenDongrangSeed].desc": {
-      "pl": "Na koniec tury, przy wartości 5+, przechodzi w stan Poboru Substancji na 2 tury; poniżej 5 wartość maleje o 1",
+      "pl": "Na koniec tury, przy wartości 5+, przechodzi w stan Wchłaniania składników odżywczych na 2 tury; poniżej 5 wartość maleje o 1",
       "kr_sha256": "a1c3eb7d26c5a28c4f7c982d1ce867e888f6de4d9f88d178f2f287090ccd6cd3",
       "en_sha256": "4bf6e326c4ddec1de97928a21d41d3d80040f46c2bb4cd753ae311f2441aae05",
       "origin": "ai"
@@ -3865,7 +3865,7 @@
       "origin": "ai"
     },
     "dataList[id=EgoAwakenDongrangTreeDisplay].name": {
-      "pl": "Pobór Substancji",
+      "pl": "Wchłanianie składników odżywczych",
       "kr_sha256": "991b4d8591bbae775101408cd7cf07771164443c0dd34bff4051dc8f8d4f4119",
       "en_sha256": "9146c48577d5a59a7acab75e4ee2cdfbc43bf5c38623ede5db1ed44e3dd62e66",
       "origin": "ai"
@@ -3877,7 +3877,7 @@
       "origin": "ai"
     },
     "dataList[id=EgoAwakenDongrangTree].name": {
-      "pl": "Pobór Substancji",
+      "pl": "Wchłanianie składników odżywczych",
       "kr_sha256": "991b4d8591bbae775101408cd7cf07771164443c0dd34bff4051dc8f8d4f4119",
       "en_sha256": "9146c48577d5a59a7acab75e4ee2cdfbc43bf5c38623ede5db1ed44e3dd62e66",
       "origin": "ai"
@@ -3943,7 +3943,7 @@
       "origin": "ai"
     },
     "dataList[id=EmergencyFeed].name": {
-      "pl": "Awaryjna Dostawa Substancji",
+      "pl": "Awaryjne uzupełnienie składników",
       "kr_sha256": "c26d04949393f5b76881e6bdc2677d7a32ddf12837a47dc2a91cafd6d7fee033",
       "en_sha256": "99e45d6388909ba89a659abfaa8290816452be7c02f0a833ad1fc6594f5a8b32",
       "origin": "ai"
@@ -4021,7 +4021,7 @@
       "origin": "ai"
     },
     "dataList[id=EngageToBattle].name": {
-      "pl": "Gotowość Bojowa",
+      "pl": "Gotów do boju",
       "kr_sha256": "a2c9fb78df8bf34e456162822d7f880d4f6c995adf0287a23f2ec1bb02e5a4ae",
       "en_sha256": "ae37fcfcd0b53181e36372c2c03e866acc61ebd6f7008706b13183934eaf347e",
       "origin": "ai"
@@ -4039,7 +4039,7 @@
       "origin": "ai"
     },
     "dataList[id=EnhanceZilu].name": {
-      "pl": "Ostrze Gwiazdy Tianjiu",
+      "pl": "Ostrze Gwiazdy Dociekań Niebios",
       "kr_sha256": "d041eb40312d0b93cdd3474b5391c6cd6e66c38168eae426d9fa3d4362e6cabe",
       "en_sha256": "32dda891fc8dc8a81938cdc64d766c588b209ff14827c17db1c1c19c7049ae3f",
       "origin": "ai"
@@ -4069,7 +4069,7 @@
       "origin": "ai"
     },
     "dataList[id=Enrage].name": {
-      "pl": "Furia",
+      "pl": "Szał",
       "kr_sha256": "0ff25a2c05e21fd17aaec38bf0fbdc72b0e3caeffeee0b6983572d2d23611175",
       "en_sha256": "148b8f01ccb30c07d3bd3fb26370f7976cdc4a08a1e1d2c6be996306d8cc274e",
       "origin": "ai"
@@ -4135,7 +4135,7 @@
       "origin": "ai"
     },
     "dataList[id=Exalted].name": {
-      "pl": "Podniesienie Moralu",
+      "pl": "Podniesienie morale",
       "kr_sha256": "ed7e8eb2d793a160b1bf50953f063f0c101eafb079137510f252400faffc8d32",
       "en_sha256": "7cd2ad10cb6acdeab4889fe1177e62756ae9352e7aeb1ddb9ea0c47169ee1a7c",
       "origin": "ai"
@@ -4183,7 +4183,7 @@
       "origin": "ai"
     },
     "dataList[id=FaubismMaskMeursault].name": {
-      "pl": "Le Fauvisme - Masque de Chien",
+      "pl": "Fowizm - Masque de Chien",
       "kr_sha256": "cbb12757c75d930943df746acde331747359171f76bfb8dcf686b5ae1f373daf",
       "en_sha256": "5bf248a42704d0ac0e39502aa2a241f7a13e7b5f379fcfe8c706ab9045f53843",
       "origin": "ai"
@@ -4231,7 +4231,7 @@
       "origin": "ai"
     },
     "dataList[id=FestivalFeverRodion].desc": {
-      "pl": "- Maks. wartości: 10\n- Znika na koniec tury\n- Zadaje +({0} x 1.5)% obrażeń celom z Krwawieniem\n- Umiejętności zużywające lub zyskujące Krwawą Ucztę zadają zamiast tego +({0} x 3)% obrażeń",
+      "pl": "- Maks. wartości: 10\n- Znika na koniec tury\n- Zadaje +({0} x 1.5)% obrażeń celom z Krwawieniem\n- Umiejętności zużywające lub zyskujące Krwawą ucztę zadają zamiast tego +({0} x 3)% obrażeń",
       "kr_sha256": "637beb62ec6cdea7f40a462ffb9443303e1f10b7576db8636cf687d5dbbb1b33",
       "en_sha256": "ed8ddf238c806bac803065f024924d452891a35566a10c093c631f5a1cf04282",
       "origin": "ai"
@@ -4345,7 +4345,7 @@
       "origin": "ai"
     },
     "dataList[id=ForwardToTheBoundKing].name": {
-      "pl": "Przed Królem w Spętaniu",
+      "pl": "Przed Spętanym Królem",
       "kr_sha256": "679f10ce2093d774efcd8160a9ee022ef9b74fdee6b1d4db7e284093805bd819",
       "en_sha256": "72b4d38b1b23c5322ba9c8224a890a11b45ed73e3b8f1f75abb8b18c2965b047",
       "origin": "ai"
@@ -4381,7 +4381,7 @@
       "origin": "ai"
     },
     "dataList[id=Fragile_Mind_LowMorale].name": {
-      "pl": "Chwiejne Serce",
+      "pl": "Chwiejne serce",
       "kr_sha256": "d508c13b6ff9351e65f9f4b9f1d9ab9ec665e2226bc63587e4a64e861ff690b0",
       "en_sha256": "4f37b7b2dd014e497786ba4c80e982db0ec38fbe7e877bd50edd4f922a7cd0ae",
       "origin": "ai"
@@ -4399,7 +4399,7 @@
       "origin": "ai"
     },
     "dataList[id=Fragile_Mind_Panic].name": {
-      "pl": "Roztrzęsione Serce",
+      "pl": "Rozchwiane serce",
       "kr_sha256": "49b59230c5ac35fb7e783508db1de6b6e3acf6c462c8fb6395f4f574eeb99dce",
       "en_sha256": "2b34c3bf0606532c3218388579b79a45968eb6ce8b574fc36feb1bbb855b50a7",
       "origin": "ai"
@@ -4531,13 +4531,13 @@
       "origin": "ai"
     },
     "dataList[id=FutureEyeOffRodion].desc": {
-      "pl": "- Maks.: 30\n- Poziom Ataku +3, Poziom Obrony -3\n- Na początku tury zyskuje 10 wartości\n- Przy 30 wartości przekształca się w „Oko Prekognicji”",
+      "pl": "- Maks.: 30\n- Poziom Ataku +3, Poziom Obrony -3\n- Na początku tury zyskuje 10 wartości\n- Przy 30 wartości przekształca się w „Oko przewidywania”",
       "kr_sha256": "1992ab8d826a5e62b623e66adbe5fd4ded90132e2107e2c6a4db5abb2de5d12c",
       "en_sha256": "ce52e9fd4cd11382a48485e3d686a0b155b874acec5e196e701b55890c794e3a",
       "origin": "ai"
     },
     "dataList[id=FutureEyeOffRodion].name": {
-      "pl": "Oko Prekognicji - Przegrzanie",
+      "pl": "Oko przewidywania - Przegrzanie",
       "kr_sha256": "c09ead32f25b688fda591925676aaabdbd6c3bedc413770cb81d3a857f47c6b8",
       "en_sha256": "c4e196eda44ba1a4e99e825ddcb4997bc2d1489b8a9eea2344dff6b045e0ba23",
       "origin": "ai"
@@ -4549,7 +4549,7 @@
       "origin": "ai"
     },
     "dataList[id=FutureEyeOnRodion].name": {
-      "pl": "Oko Prekognicji",
+      "pl": "Oko przewidywania",
       "kr_sha256": "d12dd170addfc19bb7d7c5a860d16054c495e1c67b16439c51da54ada7a4ae71",
       "en_sha256": "8f945d161c1ac8fd71f0709f48d5ea22dd68c46423bf8f42ec400ed656e64aa8",
       "origin": "ai"
@@ -4615,7 +4615,7 @@
       "origin": "ai"
     },
     "dataList[id=GlowingLantern].name": {
-      "pl": "Wabik Wróżek",
+      "pl": "Wróżkowa przynęta",
       "kr_sha256": "73891c11b7cd46fbd031bb21e8d5c3a311316c0ca9c76b7e902dd13e3e83a4c3",
       "en_sha256": "afb08d7c391bd65497d5b1aaefe84ddb1743f31ff4ac09ba5ef1a6c7aeddcb6f",
       "origin": "ai"
@@ -4729,7 +4729,7 @@
       "origin": "ai"
     },
     "dataList[id=GreedyReady].name": {
-      "pl": "Ściskające Żądze",
+      "pl": "Zaciskające się pragnienia",
       "kr_sha256": "f22ffff0e0e5232d47bd2d2ea7dcab25fa6e39c204574478af635e5741d4bf1a",
       "en_sha256": "ed8480271db69c0436a5d9e115995e782cbb429fffd6a6e235cfccaed3706f52",
       "origin": "ai"
@@ -4771,13 +4771,13 @@
       "origin": "ai"
     },
     "dataList[id=GrudgePersonal].desc": {
-      "pl": "- Maks.: 999\n- Moc Końcowa Umiejętności „Łamanie Kości” rośnie o (wartość / 100) (maks. 6, zaokrąglona w dół)\n- Przy trafieniu ostatnią monetą Umiejętności „Rzeź Ciała” lub „Łamanie Kości” zadaje +(wartość / 10)% obrażeń, po czym ten efekt znika",
+      "pl": "- Maks.: 999\n- Moc Końcowa Umiejętności „Zmiażdżyć kości” rośnie o (wartość / 100) (maks. 6, zaokrąglona w dół)\n- Przy trafieniu ostatnią monetą Umiejętności „Rzeź Ciała” lub „Zmiażdżyć kości” zadaje +(wartość / 10)% obrażeń, po czym ten efekt znika",
       "kr_sha256": "36a1f36353b7223a576985f6ff3af233ba27423d5fb26573368b47d49ba93b45",
       "en_sha256": "775dcc303da2fbbc7b5d2e651c19280735f1e3cab355e043c27c4941ffc087f2",
       "origin": "ai"
     },
     "dataList[id=GrudgePersonal].name": {
-      "pl": "Narastający Żal",
+      "pl": "Narastająca uraza",
       "kr_sha256": "dceff05c70e04bddec64938b79a6b7010f9610b2655cc4a2d448dfbf83830862",
       "en_sha256": "9ef409850958d37dcf2d2c209df3e498dd89c042f1a740cbd4a3dda006883666",
       "origin": "ai"
@@ -4945,13 +4945,13 @@
       "origin": "ai"
     },
     "dataList[id=HeishouSupportProtect].desc": {
-      "pl": "- Specjalna Obrona Wsparcia\n- Maks.: 1\n- Gdy Władca Hongyuan Hong Lu ma zostać zaatakowany atakiem niekwestionowanym wroga, zużywa 1 wartości, by przekierować cel ataku na siebie, i kopiuje Umiejętność „Straż Władcy” tej osobowości\n- Gdy Obrona Wsparcia jest u wielu sojuszników, pierwszeństwo ma ten z najwyższą wartością\n- Liczy się jako Obrona Wsparcia i jest wliczana do jej wartości\n- Znika na koniec tury",
+      "pl": "- Specjalna Obrona Wsparcia\n- Maks.: 1\n- Gdy Władca Hongyuan Hong Lu ma zostać zaatakowany atakiem niekwestionowanym wroga, zużywa 1 wartości, by przekierować cel ataku na siebie, i kopiuje Umiejętność „Straż” tej osobowości\n- Gdy Obrona Wsparcia jest u wielu sojuszników, pierwszeństwo ma ten z najwyższą wartością\n- Liczy się jako Obrona Wsparcia i jest wliczana do jej wartości\n- Znika na koniec tury",
       "kr_sha256": "dd9bd8a6975fb1f1bc8b7bade6af86f0ed74a4a6622128f1fc3131c2fc13226d",
       "en_sha256": "f8ce72ca0f1aa31041a5b605fe88e070a43a4c78204e0ff247358ad5e4a1445c",
       "origin": "ai"
     },
     "dataList[id=HeishouSupportProtect].name": {
-      "pl": "Straż Władcy",
+      "pl": "Straż",
       "kr_sha256": "4eb2e16d1c95e386e090d8d35cc83e5166b54a521daeeba6fa4fda3817353aa6",
       "en_sha256": "0360953ca01485580298b1d290e0a3635bbb32f134add0c5024de6a1e5537ba9",
       "origin": "ai"
@@ -5143,7 +5143,7 @@
       "origin": "ai"
     },
     "dataList[id=HoldingBreath].name": {
-      "pl": "Głęboki Wdech",
+      "pl": "Głęboki wdech",
       "kr_sha256": "83337333dafa5d66eeb4bc6939edccd18de9c870bded1e2955aafa43e7f8d619",
       "en_sha256": "bc297380865a1b4de63b38b5156dd6b9816c78c2eaf39ecdec757e98ea450df0",
       "origin": "ai"
@@ -5707,7 +5707,7 @@
       "origin": "ai"
     },
     "dataList[id=Liu_Meursault_Guard_Buff].name": {
-      "pl": "Wielka Góra",
+      "pl": "Góra Tai",
       "kr_sha256": "3281e343c28c40632f4a6659d7cdd9edd3f9d1058145b2277cd02e1c9afdda9e",
       "en_sha256": "b2a13762a26ba3562a8f71e9fc626cc5e8e9777f33bc3d755b58680a846dcd3a",
       "origin": "ai"
@@ -5725,7 +5725,7 @@
       "origin": "ai"
     },
     "dataList[id=LivingSpecimenPersonality].name": {
-      "pl": "Teatr Ciała",
+      "pl": "Teatr Ciał",
       "kr_sha256": "ac8b6041dda54d4d0468b4656a60cc7e8820b907cc52d8781b690617c9473231",
       "en_sha256": "ce3ab2a81920d0c8f2c427d7cfa3fe5e294a0b6d5e175787a24f11984f13d1eb",
       "origin": "ai"
@@ -5755,7 +5755,7 @@
       "origin": "ai"
     },
     "dataList[id=LookingFutureRodion].name": {
-      "pl": "Przyspieszająca Przyszłość",
+      "pl": "Przyspieszająca przyszłość",
       "kr_sha256": "e9e1aefe3c5c0eb6ecf389f849004dc58b324d3ebdef9fe80132573f352ca4db",
       "en_sha256": "4631a3a8bab65cdc8ee21e01c4a40ea90b46cd486611d8ce2bae2f0864544952",
       "origin": "ai"
@@ -5821,13 +5821,13 @@
       "origin": "ai"
     },
     "dataList[id=MeleeCover].desc": {
-      "pl": "- Gdy jednostka A nadaje ten efekt jednostce B: B wykonuje atak niekwestionowany Umiejętnością „Wsparcie z Bliska” przeciwko temu samemu wrogowi, który zaatakował A. Aktywuje się po zakończeniu Umiejętności A.\n- Umiejętność użyta dzięki efektowi „Wsparcie z Bliska” nie wpływa na nadchodzącą listę Umiejętności B",
+      "pl": "- Gdy jednostka A nadaje ten efekt jednostce B: B wykonuje atak niekwestionowany Umiejętnością „Wsparcie w zwarciu” przeciwko temu samemu wrogowi, który zaatakował A. Aktywuje się po zakończeniu Umiejętności A.\n- Umiejętność użyta dzięki efektowi „Wsparcie w zwarciu” nie wpływa na nadchodzącą listę Umiejętności B",
       "kr_sha256": "14cafb10a2baee60b4124faa07d96427c98a2eb1ce05b21eecd42346fc641ebc",
       "en_sha256": "05b3a51988245dfe32668b205e4d18efc42add74c65e3465702870c5c774144c",
       "origin": "ai"
     },
     "dataList[id=MeleeCover].name": {
-      "pl": "Wsparcie z Bliska",
+      "pl": "Wsparcie w zwarciu",
       "kr_sha256": "2eabefa84adf69118e3ed6491b252003a60dbc3a32e8fe92a130e15bbf436882",
       "en_sha256": "5c29a7a1cdd47fdccdb073fb48b129d0fc5f9edc7db654a20987d5c8b2adef66",
       "origin": "ai"
@@ -5989,7 +5989,7 @@
       "origin": "ai"
     },
     "dataList[id=Meursault_Last_Remodeling].name": {
-      "pl": "Ostateczna Przeróbka",
+      "pl": "Ostatnia modyfikacja",
       "kr_sha256": "07289a9e000612d47558b19129d21877c00f159c3447a13371109f7fc6d1f2a5",
       "en_sha256": "c02d03dec67027f79983c42725a8595cc93a058a9d0c88329202d761be288038",
       "origin": "ai"
@@ -6325,7 +6325,7 @@
       "origin": "ai"
     },
     "dataList[id=NiddlePinGather].name": {
-      "pl": "Małe i Ostre Gwoździe",
+      "pl": "Drobne, ostre gwoździe",
       "kr_sha256": "0390786cd04f9cb840a31dcde9fdc397be0fba2dd581b7cc470089bde5c24afa",
       "en_sha256": "337d0738a03655cecd62e205810b171d1767bbdd6ce5b7b3de528aa914326e7d",
       "origin": "ai"
@@ -6589,7 +6589,7 @@
       "origin": "ai"
     },
     "dataList[id=Overwhelm_Panic].name": {
-      "pl": "Przytłoczenie",
+      "pl": "Zdominowanie",
       "kr_sha256": "bf56e0403ddc021df805bb8b73a8e080bf07682d67c3a8933ccc02dabc9c933a",
       "en_sha256": "02cad233591466ad3927bbdb5c8ddf82568f8523267bfba6eda55d257dddde03",
       "origin": "ai"
@@ -6919,7 +6919,7 @@
       "origin": "ai"
     },
     "dataList[id=PinkRibbon_Ishmael].name": {
-      "pl": "Różowa Wstążka",
+      "pl": "Różowe wstążki",
       "kr_sha256": "a3beef7f2504c9fb26bb01a3aec5788775a4b54f0e360a25c5ec5db1feea3c9f",
       "en_sha256": "3a6234b34ec9259a26b43dfdc86b1f235503e909a4a9a1949986ad9e1c359bb5",
       "origin": "ai"
@@ -6991,13 +6991,13 @@
       "origin": "ai"
     },
     "dataList[id=Predation].name": {
-      "pl": "Drapieżność",
+      "pl": "Pożeranie",
       "kr_sha256": "92ea4bfceedd42c9edc5e86b5661716fa3b6787f01c3fed8604d5a58d79418b5",
       "en_sha256": "fa68705a68199e91029dbb5bd3247defb55760edbe26cf3010b1a14bbd429d29",
       "origin": "ai"
     },
     "dataList[id=PreparedMeat].desc": {
-      "pl": "Jeśli warunki zostaną spełnione, Królowa Wróżek zabija tę jednostkę na koniec tury",
+      "pl": "Jeśli warunki zostaną spełnione, Wróżkowa Królowa zabija tę jednostkę na koniec tury",
       "kr_sha256": "0cf0c658d366705bf21dea00bfe6517a869a9d74c5f26e502719b22b05c20b8b",
       "en_sha256": "87dc376987e521da49057937b207ac9b07a5274db5ebbe02a1155ef85c73fd19",
       "origin": "ai"
@@ -7015,7 +7015,7 @@
       "origin": "ai"
     },
     "dataList[id=PriceOfCare].name": {
-      "pl": "Nienasycony Głód",
+      "pl": "Nienasycony głód",
       "kr_sha256": "4fc437cbdc2b82919ccc03141af5364217692932e09e69c6b5cc2f907648f9ff",
       "en_sha256": "2f8d322dda2b909e6bbd2bf37af7f4447fba1353335cf67b54f7c794bd036bb2",
       "origin": "ai"
@@ -7351,7 +7351,7 @@
       "origin": "ai"
     },
     "dataList[id=ReinforcedAssemble].desc": {
-      "pl": "Nie będziemy się bać, albowiem Dzierżąca jest z nami.",
+      "pl": "Nie znamy lęku, albowiem Dzierżąca jest z nami.",
       "kr_sha256": "aa21e352367a6ebb8dc00549f0a7de783157dcc96528d41df64a212d1dc0f539",
       "en_sha256": "9a9ccb55a6cfa6b5abb12b911f4a385c870580b38ecdaf4f25be8b4f129b9248",
       "origin": "ai"
@@ -7579,13 +7579,13 @@
       "origin": "ai"
     },
     "dataList[id=RootSoupKimPersonal].desc": {
-      "pl": "- Gdy sojusznik, łącznie z tą jednostką, otrzyma obrażenia HP, zyskuje Narastający Żal równy otrzymanym obrażeniom\n- Pasyw Pamięci aktywuje się z pominięciem warunków, z pełnym efektem\n- Przy Rezonansie Pychy nadaje Szermierkę Ojczyzny - Prawdziwy Przekaz wszystkim sojusznikom Rodu Ostrza poza tą jednostką\n- Przy użyciu Umiejętności „Rzeź Ciała”, do końca tej Umiejętności:\n· HP tej jednostki nie spada poniżej 10 (raz na turę)\n· Traci Mocy Starcia równe (Moc Oddechu / 2) (zaokrąglona w dół)\n- Przy użyciu Umiejętności „Łamanie Kości” zyskuje 4 Oddechu\n\n※ Efekty Szermierki Ojczyzny - Prawdziwego Przekazu\n- Moc Końcowa bazowych Umiejętności ataku rośnie o (liczba sojuszników Rodu Ostrza na polu / 3) (maks. 2, zaokrąglona w dół)\n- Jeśli ta jednostka to Salsu Rodu Ostrza, bazowe Umiejętności zyskują Moc Końcową +1 i zadają +(120 / liczba monet)% obrażeń\n- Na koniec tury zyskuje w następnej turze 1 Pośpiechu, po czym ten efekt znika",
+      "pl": "- Gdy sojusznik, łącznie z tą jednostką, otrzyma obrażenia HP, zyskuje Narastający Żal równy otrzymanym obrażeniom\n- Pasyw Pamięci aktywuje się z pominięciem warunków, z pełnym efektem\n- Przy Rezonansie Pychy nadaje Szermierkę Ojczyzny - Prawdziwy Przekaz wszystkim sojusznikom Rodu Ostrza poza tą jednostką\n- Przy użyciu Umiejętności „Rzeź Ciała”, do końca tej Umiejętności:\n· HP tej jednostki nie spada poniżej 10 (raz na turę)\n· Traci Mocy Starcia równe (Moc Oddechu / 2) (zaokrąglona w dół)\n- Przy użyciu Umiejętności „Zmiażdżyć kości” zyskuje 4 Oddechu\n\n※ Efekty Szermierki Ojczyzny - Prawdziwego Przekazu\n- Moc Końcowa bazowych Umiejętności ataku rośnie o (liczba sojuszników Rodu Ostrza na polu / 3) (maks. 2, zaokrąglona w dół)\n- Jeśli ta jednostka to Salsu Rodu Ostrza, bazowe Umiejętności zyskują Moc Końcową +1 i zadają +(120 / liczba monet)% obrażeń\n- Na koniec tury zyskuje w następnej turze 1 Pośpiechu, po czym ten efekt znika",
       "kr_sha256": "eac4772cbc3f11a28b7c34aa2f5e91e005f20719c85dc71a84edfa9fb6cda76d",
       "en_sha256": "82d0b087a204711c79700d976259648bcda34b80dce3c7a00ba8ecf19aae1b14",
       "origin": "ai"
     },
     "dataList[id=RootSoupKimPersonal].name": {
-      "pl": "Pochwa Przesiąknięta Urazą",
+      "pl": "Pochwa przesiąknięta żalem",
       "kr_sha256": "a30d9388099df92d4edaa2460724f923de5b1dd44d8a82e7dda0a004e90cfadb",
       "en_sha256": "23ad219109ccf471ef97c8241cbe58354feae94d67c883f8f3e428fe2eed68cc",
       "origin": "ai"
@@ -7735,7 +7735,7 @@
       "origin": "ai"
     },
     "dataList[id=RuleDontA].desc": {
-      "pl": "- <color=#ff0000>Na początku walki</color> jeśli główny cel skrajnie lewej <color=#ff0000>Umiejętności Ataku na slotach Umiejętności tej jednostki jest wrogiem Le Noir</color>, aktywują się następujące efekty (wliczając jednostki wsparcia)\n· Zyskuje 1 Naruszenia Zasad Garbarni\n· Ten efekt znika\n- Na koniec tury ten efekt znika",
+      "pl": "- <color=#ff0000>Na początku walki</color> jeśli główny cel skrajnie lewej <color=#ff0000>Umiejętności Ataku na slotach Umiejętności tej jednostki jest wrogiem Le Noir</color>, aktywują się następujące efekty (wliczając jednostki wsparcia)\n· Zyskuje 1 Naruszenia Zasad garbarni\n· Ten efekt znika\n- Na koniec tury ten efekt znika",
       "kr_sha256": "6e631e0a6136c68abb39f9bab293419e7cf2073011d5cfdcac7f27889392e2b6",
       "en_sha256": "3c26bf696b95869ccf0157f63ec959954cffdf4f92ca1015084ca9d5b6826234",
       "origin": "ai"
@@ -7747,7 +7747,7 @@
       "origin": "ai"
     },
     "dataList[id=RuleDontB].desc": {
-      "pl": "- <color=#ff0000>Na początku walki</color> jeśli Umiejętność wroga namierzanego przez skrajnie lewą <color=#ff0000>Umiejętność Ataku na slotach Umiejętności tej jednostki jest Umiejętnością Ataku</color>, aktywują się następujące efekty (wliczając jednostki wsparcia)\n· Zyskuje 1 Naruszenia Zasad Garbarni\n· Ten efekt znika\n- Na koniec tury ten efekt znika",
+      "pl": "- <color=#ff0000>Na początku walki</color> jeśli Umiejętność wroga namierzanego przez skrajnie lewą <color=#ff0000>Umiejętność Ataku na slotach Umiejętności tej jednostki jest Umiejętnością Ataku</color>, aktywują się następujące efekty (wliczając jednostki wsparcia)\n· Zyskuje 1 Naruszenia Zasad garbarni\n· Ten efekt znika\n- Na koniec tury ten efekt znika",
       "kr_sha256": "c0f94f66ba55d805af2ecc792b20fd64e85056f16592c88cfd75d8b43f903496",
       "en_sha256": "0ec894bb1c120b05813bf0398907e8a05a5e688b71a05100ba619f261fedf8a8",
       "origin": "ai"
@@ -7759,7 +7759,7 @@
       "origin": "ai"
     },
     "dataList[id=RuleDontC].desc": {
-      "pl": "- <color=#ff0000>Na początku walki</color> jeśli Umiejętność wroga namierzanego przez skrajnie lewą <color=#ff0000>Umiejętność Ataku na slotach Umiejętności tej jednostki jest Umiejętnością Obrony</color>, aktywują się następujące efekty (wliczając jednostki wsparcia)\n· Zyskuje 1 Naruszenia Zasad Garbarni\n· Ten efekt znika\n- Na koniec tury ten efekt znika",
+      "pl": "- <color=#ff0000>Na początku walki</color> jeśli Umiejętność wroga namierzanego przez skrajnie lewą <color=#ff0000>Umiejętność Ataku na slotach Umiejętności tej jednostki jest Umiejętnością Obrony</color>, aktywują się następujące efekty (wliczając jednostki wsparcia)\n· Zyskuje 1 Naruszenia Zasad garbarni\n· Ten efekt znika\n- Na koniec tury ten efekt znika",
       "kr_sha256": "2dc71e87daa8bb486ebfc52dbbf6ca9e9a1adcb74c83dbc38611844f81bfcb0c",
       "en_sha256": "c4ce6ec5542d8b62ab3a94efd8cbe9daf71084327878beb6859ee36526343727",
       "origin": "ai"
@@ -7789,7 +7789,7 @@
       "origin": "ai"
     },
     "dataList[id=RuleViolation].name": {
-      "pl": "Naruszenie Zasad Garbarni",
+      "pl": "Naruszenie Zasad garbarni",
       "kr_sha256": "70f3a6a04a794eebd0560134f27c998e4edac49bc4b3f9a5e00594a109800c34",
       "en_sha256": "dee6fd2ce23835a05b978ff02d4e4dfe26337e268cda3a2f1d805736f4863f21",
       "origin": "ai"
@@ -7837,7 +7837,7 @@
       "origin": "ai"
     },
     "dataList[id=Run_Panic].name": {
-      "pl": "Przytłoczenie",
+      "pl": "Zdominowanie",
       "kr_sha256": "bf56e0403ddc021df805bb8b73a8e080bf07682d67c3a8933ccc02dabc9c933a",
       "en_sha256": "ea56bc85d03bae84ab8a68b54ea337199793fbd8445b907459bf34203cd0ec53",
       "origin": "ai"
@@ -8797,7 +8797,7 @@
       "origin": "ai"
     },
     "dataList[id=SojiRyoshuShin].name": {
-      "pl": "Serce (心) - Gwiazda Dihui [地慧星]",
+      "pl": "Serce (心) - Gwiazda Mądrości Ziemi",
       "kr_sha256": "a56e0807a522c56cf8dc63f80250ddc413fa7ae7c7ba81bde6feeefc24a55f45",
       "en_sha256": "fa8144021e63836bec1be4d6e71ad7a7ee04a855c832dd3245869f4c8c90c08d",
       "origin": "ai"
@@ -9133,7 +9133,7 @@
       "origin": "ai"
     },
     "dataList[id=SwordPlayOfTheHomeland].name": {
-      "pl": "Szermierka Ojczyzny",
+      "pl": "Ojczysta szermierka",
       "kr_sha256": "0a914d496c45899d80b4078945c03706ff05be2acce495940c28ce0cb0b305ca",
       "en_sha256": "f2b8979fdb49ece56539eb4d804aca9a2ce3311ee6bad541d2246069d18446fa",
       "origin": "ai"
@@ -9151,7 +9151,7 @@
       "origin": "ai"
     },
     "dataList[id=SwordPlayOfTheMemorial].name": {
-      "pl": "Pamięć",
+      "pl": "Ku pamięci",
       "kr_sha256": "adecdd6c671cd4e47ee1ec6e2f9ba239254a180a2c0788dda3135065858a5e7d",
       "en_sha256": "330ad3f77f97e9b85726a0ae96827f23883dfe96ea1472fd3e278b0a138494f1",
       "origin": "ai"
@@ -9385,13 +9385,13 @@
       "origin": "ai"
     },
     "dataList[id=TimeRentalTwoPersonality].desc": {
-      "pl": "Na koniec tury, przy Liczniku 2+:\n- W następnej turze zyskuje {1} Pośpiechu, Wzrostów Mocy Starcia i Wrażliwości\n- Jeśli w następnej turze ma otrzymać więcej Spętań niż Pośpiechu, efekt Pożyczonego Czasu znika na początku następnej tury, a jednostka zostaje przełamana\nNa koniec tury, przy Liczniku 1, w następnej turze zyskuje {0} Spętań\nNa koniec tury wartość rośnie o 1, a Licznik maleje o 1",
+      "pl": "Na koniec tury, przy Liczniku 2+:\n- W następnej turze zyskuje {1} Pośpiechu, Wzrostów Mocy Starcia i Wrażliwości\n- Jeśli w następnej turze ma otrzymać więcej Spętań niż Pośpiechu, efekt Pożyczonego czasu znika na początku następnej tury, a jednostka zostaje przełamana\nNa koniec tury, przy Liczniku 1, w następnej turze zyskuje {0} Spętań\nNa koniec tury wartość rośnie o 1, a Licznik maleje o 1",
       "kr_sha256": "5c4240b48b8fb73fbf7ae521eebd73a62b7100a2163db518fc4d7a8720064ce9",
       "en_sha256": "2b28cd16338c5237903dc7e91f4e1b3e160cba3b0568ca3a0c4694ac59037ba7",
       "origin": "ai"
     },
     "dataList[id=TimeRentalTwoPersonality].name": {
-      "pl": "Pożyczony Czas",
+      "pl": "Pożyczony czas",
       "kr_sha256": "95171872520fb873df76db5551918f8e3c53e234543704204f5afdcc25f4c280",
       "en_sha256": "a47c6ba0532a3c1f10432e94dbb8cd9629abbc74bd057b4af48be665af617038",
       "origin": "ai"
@@ -9403,7 +9403,7 @@
       "origin": "ai"
     },
     "dataList[id=TimeRental].name": {
-      "pl": "Pożyczony Czas Wyobraźni",
+      "pl": "Pożyczony czas Wyobraźni",
       "kr_sha256": "5d2aa4a8c207b8fd1397cc7e07532053e6c0597c59fcc3cf50295670357fb09d",
       "en_sha256": "e64848746d4d0d4d4a6c8cf91a1b0f2d51e2ac2146864df4431f9c9b6e7861fb",
       "origin": "ai"
@@ -9907,7 +9907,7 @@
       "origin": "ai"
     },
     "dataList[id=WOverCharge].name": {
-      "pl": "Nadładowanie",
+      "pl": "Przeciążenie",
       "kr_sha256": "165b42ad8d5c4f0497c8270c9c5ef5f7a9ca03687e842577efa47bc1b7c3cd4f",
       "en_sha256": "4482985c50f6c74d3357d8e0ffbcf1b5a90a90b65fe386b7594ec73f8c32fcde",
       "origin": "ai"
@@ -10081,7 +10081,7 @@
       "origin": "ai"
     },
     "dataList[id=WedgeMarkGreen].desc": {
-      "pl": "- Maks.: 8\n- Przy wystarczającej wartości wzmacnia określoną Umiejętność Rozwiązującego Biura Klinów Don Quixote\n- Na koniec tury zyskuje 1 Licznik Wstrząsu\n- Na początku tury znika, jeśli na polu nie ma wrogich jednostek Biura Klinów",
+      "pl": "- Maks.: 8\n- Przy wystarczającej wartości wzmacnia określoną Umiejętność Rozwiązującego Biura Klin Don Quixote\n- Na koniec tury zyskuje 1 Licznik Wstrząsu\n- Na początku tury znika, jeśli na polu nie ma wrogich jednostek Biura Klin",
       "kr_sha256": "3ac66d8927353a4b96d095b7743717d1d7d49df68c54737c0ab7a5de2930dae6",
       "en_sha256": "0d01b75b39dab8f46058f4be7d5b8126343940d37f4e5c16e4dc6bb13e38c95a",
       "origin": "ai"
@@ -10093,7 +10093,7 @@
       "origin": "ai"
     },
     "dataList[id=WedgeMarkYellow].desc": {
-      "pl": "- Maks.: 8\n- Przy wystarczającej wartości wzmacnia określoną Umiejętność Rozwiązującego Biura Klinów Sinclaira\n- Na koniec tury zyskuje 1 Licznik Wstrząsu\n- Na początku tury znika, jeśli na polu nie ma wrogich jednostek Biura Klinów",
+      "pl": "- Maks.: 8\n- Przy wystarczającej wartości wzmacnia określoną Umiejętność Rozwiązującego Biura Klin Sinclaira\n- Na koniec tury zyskuje 1 Licznik Wstrząsu\n- Na początku tury znika, jeśli na polu nie ma wrogich jednostek Biura Klin",
       "kr_sha256": "f5522e335e308f9b41968857b9ad5d0fde730dadbc12863dc217b571de63a6bf",
       "en_sha256": "a67df9ace9e5dcc6942de9750801885712eb85fc60bdf17a4ceec5136631d06b",
       "origin": "ai"
@@ -10111,7 +10111,7 @@
       "origin": "ai"
     },
     "dataList[id=WedgeOffice].name": {
-      "pl": "Biuro Klinów",
+      "pl": "Biuro Klin",
       "kr_sha256": "07fc5ca9213d2e2c13ff45beea36fee30ec827b8998babe72d21b0dabf3e8cbf",
       "en_sha256": "05ddbe5003ced79da2bef677a8ff8d2cbd72ae0e7312cba075e71fbc448343a7",
       "origin": "ai"
@@ -10123,7 +10123,7 @@
       "origin": "ai"
     },
     "dataList[id=Whistle_Courage].name": {
-      "pl": "Odwaga Pokonująca Strach",
+      "pl": "Odwaga silniejsza od strachu",
       "kr_sha256": "452c11e59a8928b2b0714d71ebdc7b07665cd0bfe3d538e6da842b3f2fe5011e",
       "en_sha256": "bedecc54748a50c19450badff2fe72047e89359b3ad77fa21ae45be79e4871af",
       "origin": "ai"
@@ -10141,7 +10141,7 @@
       "origin": "ai"
     },
     "dataList[id=Whistle_Fear].name": {
-      "pl": "Przerażające Gwizdki",
+      "pl": "Groza gwizdania",
       "kr_sha256": "289eada5d9d3b3c47d963862a30c3d35529bb34655608ea729e97b56a6860e7e",
       "en_sha256": "e98c03d0999d276dbaf75d01143ed02c5f5648af12e8bd50f30c22f88d724f2f",
       "origin": "ai"
@@ -10177,7 +10177,7 @@
       "origin": "ai"
     },
     "dataList[id=WildHunt].name": {
-      "pl": "Dziki Gon",
+      "pl": "Wild Hunt",
       "kr_sha256": "a28edcf0ecc0462f8780017ee7b17bfc2b3f79c7d66fe82275065b06c4aacc32",
       "en_sha256": "db26758da1c46f40a1158fc32e6650acd451c4295b8b5e7cb3b5cdbc6b1f7bbe",
       "origin": "ai"
@@ -10201,7 +10201,7 @@
       "origin": "ai"
     },
     "dataList[id=WornHeartGreg].name": {
-      "pl": "Zmęczone Serce",
+      "pl": "Zużyte serce",
       "kr_sha256": "b57b03bd35b09b0fb0d7065161b62fa11ab30eebd2412e88de7a11185ad22720",
       "en_sha256": "1f6e2cbf0b9dcb8fa128ff671308cf0637882d05227886045c3a73431456e504",
       "origin": "ai"
@@ -10369,7 +10369,7 @@
       "origin": "ai"
     },
     "dataList[id=Zazen].name": {
-      "pl": "Medytacja",
+      "pl": "Medytacja zen",
       "kr_sha256": "2c7acf59af704efb1cb39009e065a97d62b6d6ed9741e14e51dc32022648f1d5",
       "en_sha256": "fe8059512243fd7cd6ae039d50038a6859ca35e01bbf1de3cd2f5c6da8697be4",
       "origin": "ai"

@@ -1,7 +1,7 @@
 {
   "entries": {
     "dataList[id=2020511].levelList[level=1].abName": {
-      "pl": "Prorok Skóry",
+      "pl": "Prorok ze Skóry",
       "kr_sha256": "07abae8db0facb76f4dbe5f2d3d59136ab72c6e402c2f3de3ceb224536d1e9c1",
       "en_sha256": "868833435b84a114a9d401c0932e200e0dbb20e164e88edb1ef1bc6d917d0643",
       "origin": "ai"
@@ -18,7 +18,7 @@
       "en_sha256": "61456c3ba4db5db7414a046a471fd6aee7719e68ce26e4f94664a0dbc9013ab7"
     },
     "dataList[id=2020511].levelList[level=3].abName": {
-      "pl": "Prorok Skóry",
+      "pl": "Prorok ze Skóry",
       "kr_sha256": "07abae8db0facb76f4dbe5f2d3d59136ab72c6e402c2f3de3ceb224536d1e9c1",
       "en_sha256": "868833435b84a114a9d401c0932e200e0dbb20e164e88edb1ef1bc6d917d0643",
       "origin": "ai"
@@ -47,7 +47,7 @@
       "en_sha256": "61456c3ba4db5db7414a046a471fd6aee7719e68ce26e4f94664a0dbc9013ab7"
     },
     "dataList[id=2020511].levelList[level=4].abName": {
-      "pl": "Prorok Skóry",
+      "pl": "Prorok ze Skóry",
       "kr_sha256": "07abae8db0facb76f4dbe5f2d3d59136ab72c6e402c2f3de3ceb224536d1e9c1",
       "en_sha256": "868833435b84a114a9d401c0932e200e0dbb20e164e88edb1ef1bc6d917d0643",
       "origin": "ai"
@@ -76,7 +76,7 @@
       "en_sha256": "61456c3ba4db5db7414a046a471fd6aee7719e68ce26e4f94664a0dbc9013ab7"
     },
     "dataList[id=2020511].levelList[level=5].abName": {
-      "pl": "Prorok Skóry",
+      "pl": "Prorok ze Skóry",
       "kr_sha256": "07abae8db0facb76f4dbe5f2d3d59136ab72c6e402c2f3de3ceb224536d1e9c1",
       "en_sha256": "868833435b84a114a9d401c0932e200e0dbb20e164e88edb1ef1bc6d917d0643",
       "origin": "ai"
@@ -111,7 +111,7 @@
       "en_sha256": "61456c3ba4db5db7414a046a471fd6aee7719e68ce26e4f94664a0dbc9013ab7"
     },
     "dataList[id=2020521].levelList[level=1].abName": {
-      "pl": "Prorok Skóry",
+      "pl": "Prorok ze Skóry",
       "kr_sha256": "07abae8db0facb76f4dbe5f2d3d59136ab72c6e402c2f3de3ceb224536d1e9c1",
       "en_sha256": "868833435b84a114a9d401c0932e200e0dbb20e164e88edb1ef1bc6d917d0643",
       "origin": "ai"
@@ -140,7 +140,7 @@
       "en_sha256": "61456c3ba4db5db7414a046a471fd6aee7719e68ce26e4f94664a0dbc9013ab7"
     },
     "dataList[id=2020521].levelList[level=3].abName": {
-      "pl": "Prorok Skóry",
+      "pl": "Prorok ze Skóry",
       "kr_sha256": "07abae8db0facb76f4dbe5f2d3d59136ab72c6e402c2f3de3ceb224536d1e9c1",
       "en_sha256": "868833435b84a114a9d401c0932e200e0dbb20e164e88edb1ef1bc6d917d0643",
       "origin": "ai"
@@ -175,7 +175,7 @@
       "en_sha256": "61456c3ba4db5db7414a046a471fd6aee7719e68ce26e4f94664a0dbc9013ab7"
     },
     "dataList[id=2020521].levelList[level=4].abName": {
-      "pl": "Prorok Skóry",
+      "pl": "Prorok ze Skóry",
       "kr_sha256": "07abae8db0facb76f4dbe5f2d3d59136ab72c6e402c2f3de3ceb224536d1e9c1",
       "en_sha256": "868833435b84a114a9d401c0932e200e0dbb20e164e88edb1ef1bc6d917d0643",
       "origin": "ai"
@@ -210,7 +210,7 @@
       "en_sha256": "61456c3ba4db5db7414a046a471fd6aee7719e68ce26e4f94664a0dbc9013ab7"
     },
     "dataList[id=2020521].levelList[level=5].abName": {
-      "pl": "Prorok Skóry",
+      "pl": "Prorok ze Skóry",
       "kr_sha256": "07abae8db0facb76f4dbe5f2d3d59136ab72c6e402c2f3de3ceb224536d1e9c1",
       "en_sha256": "868833435b84a114a9d401c0932e200e0dbb20e164e88edb1ef1bc6d917d0643",
       "origin": "ai"
@@ -569,7 +569,7 @@
       "en_sha256": "05c3a7bd5d1b293995a0ccc52b2018002c4b37cff7a7c0af39dc83ef1f05b456"
     },
     "dataList[id=2020711].levelList[level=1].abName": {
-      "pl": "Łowca Róż",
+      "pl": "Łowczyni Róż",
       "kr_sha256": "474818877d63090b89de7e915096e99151442960e998feab34b2f64e994119e0",
       "en_sha256": "fe0bf7499ff29f40d79410a8a5be512e21df4f13de4f315d668eba866be73644",
       "origin": "ai"
@@ -604,7 +604,7 @@
       "en_sha256": "eeed3deb90f4a83e4145c38462dfae950d2ff70a28b2328e3c6034ccea077bce"
     },
     "dataList[id=2020711].levelList[level=3].abName": {
-      "pl": "Łowca Róż",
+      "pl": "Łowczyni Róż",
       "kr_sha256": "474818877d63090b89de7e915096e99151442960e998feab34b2f64e994119e0",
       "en_sha256": "fe0bf7499ff29f40d79410a8a5be512e21df4f13de4f315d668eba866be73644",
       "origin": "ai"
@@ -639,7 +639,7 @@
       "en_sha256": "eeed3deb90f4a83e4145c38462dfae950d2ff70a28b2328e3c6034ccea077bce"
     },
     "dataList[id=2020711].levelList[level=4].abName": {
-      "pl": "Łowca Róż",
+      "pl": "Łowczyni Róż",
       "kr_sha256": "474818877d63090b89de7e915096e99151442960e998feab34b2f64e994119e0",
       "en_sha256": "fe0bf7499ff29f40d79410a8a5be512e21df4f13de4f315d668eba866be73644",
       "origin": "ai"
@@ -674,7 +674,7 @@
       "en_sha256": "eeed3deb90f4a83e4145c38462dfae950d2ff70a28b2328e3c6034ccea077bce"
     },
     "dataList[id=2020721].levelList[level=1].abName": {
-      "pl": "Łowca Róż",
+      "pl": "Łowczyni Róż",
       "kr_sha256": "474818877d63090b89de7e915096e99151442960e998feab34b2f64e994119e0",
       "en_sha256": "fe0bf7499ff29f40d79410a8a5be512e21df4f13de4f315d668eba866be73644",
       "origin": "ai"
@@ -709,7 +709,7 @@
       "en_sha256": "eeed3deb90f4a83e4145c38462dfae950d2ff70a28b2328e3c6034ccea077bce"
     },
     "dataList[id=2020721].levelList[level=3].abName": {
-      "pl": "Łowca Róż",
+      "pl": "Łowczyni Róż",
       "kr_sha256": "474818877d63090b89de7e915096e99151442960e998feab34b2f64e994119e0",
       "en_sha256": "fe0bf7499ff29f40d79410a8a5be512e21df4f13de4f315d668eba866be73644",
       "origin": "ai"
@@ -750,7 +750,7 @@
       "en_sha256": "eeed3deb90f4a83e4145c38462dfae950d2ff70a28b2328e3c6034ccea077bce"
     },
     "dataList[id=2020721].levelList[level=4].abName": {
-      "pl": "Łowca Róż",
+      "pl": "Łowczyni Róż",
       "kr_sha256": "474818877d63090b89de7e915096e99151442960e998feab34b2f64e994119e0",
       "en_sha256": "fe0bf7499ff29f40d79410a8a5be512e21df4f13de4f315d668eba866be73644",
       "origin": "ai"
@@ -1175,7 +1175,7 @@
       "en_sha256": "32a302bf4d6354abc9eb679089ef3451dad97738f02787fa82949d846c4bc9bf"
     },
     "dataList[id=2021011].levelList[level=1].abName": {
-      "pl": "Ćma Szkarłatnego Płomienia",
+      "pl": "Ćma Płomiennego Kwiatu",
       "kr_sha256": "e62537de8100f88a4a00a3df455754b4cc28d307f814c5f56a08fb201f26204e",
       "en_sha256": "90d6003c546111f17f336276bf94abb5ee1edc2c92b00cfa9e70eec1e0e94a8f",
       "origin": "ai"
@@ -1204,7 +1204,7 @@
       "en_sha256": "b93de2c76947fc39f60fe4d3ca5a683ed312a162e43d8bf38b504ef5d47dc69c"
     },
     "dataList[id=2021011].levelList[level=3].abName": {
-      "pl": "Ćma Szkarłatnego Płomienia",
+      "pl": "Ćma Płomiennego Kwiatu",
       "kr_sha256": "e62537de8100f88a4a00a3df455754b4cc28d307f814c5f56a08fb201f26204e",
       "en_sha256": "90d6003c546111f17f336276bf94abb5ee1edc2c92b00cfa9e70eec1e0e94a8f",
       "origin": "ai"
@@ -1239,7 +1239,7 @@
       "en_sha256": "b93de2c76947fc39f60fe4d3ca5a683ed312a162e43d8bf38b504ef5d47dc69c"
     },
     "dataList[id=2021011].levelList[level=4].abName": {
-      "pl": "Ćma Szkarłatnego Płomienia",
+      "pl": "Ćma Płomiennego Kwiatu",
       "kr_sha256": "e62537de8100f88a4a00a3df455754b4cc28d307f814c5f56a08fb201f26204e",
       "en_sha256": "90d6003c546111f17f336276bf94abb5ee1edc2c92b00cfa9e70eec1e0e94a8f",
       "origin": "ai"
@@ -1280,7 +1280,7 @@
       "en_sha256": "b93de2c76947fc39f60fe4d3ca5a683ed312a162e43d8bf38b504ef5d47dc69c"
     },
     "dataList[id=2021021].levelList[level=1].abName": {
-      "pl": "Ćma Szkarłatnego Płomienia",
+      "pl": "Ćma Płomiennego Kwiatu",
       "kr_sha256": "e62537de8100f88a4a00a3df455754b4cc28d307f814c5f56a08fb201f26204e",
       "en_sha256": "90d6003c546111f17f336276bf94abb5ee1edc2c92b00cfa9e70eec1e0e94a8f",
       "origin": "ai"
@@ -1315,7 +1315,7 @@
       "en_sha256": "b93de2c76947fc39f60fe4d3ca5a683ed312a162e43d8bf38b504ef5d47dc69c"
     },
     "dataList[id=2021021].levelList[level=3].abName": {
-      "pl": "Ćma Szkarłatnego Płomienia",
+      "pl": "Ćma Płomiennego Kwiatu",
       "kr_sha256": "e62537de8100f88a4a00a3df455754b4cc28d307f814c5f56a08fb201f26204e",
       "en_sha256": "90d6003c546111f17f336276bf94abb5ee1edc2c92b00cfa9e70eec1e0e94a8f",
       "origin": "ai"
@@ -1356,7 +1356,7 @@
       "en_sha256": "b93de2c76947fc39f60fe4d3ca5a683ed312a162e43d8bf38b504ef5d47dc69c"
     },
     "dataList[id=2021021].levelList[level=4].abName": {
-      "pl": "Ćma Szkarłatnego Płomienia",
+      "pl": "Ćma Płomiennego Kwiatu",
       "kr_sha256": "e62537de8100f88a4a00a3df455754b4cc28d307f814c5f56a08fb201f26204e",
       "en_sha256": "90d6003c546111f17f336276bf94abb5ee1edc2c92b00cfa9e70eec1e0e94a8f",
       "origin": "ai"

@@ -1,7 +1,7 @@
 {
   "entries": {
     "dataList[id=announcer_advatk_attr_55_1].dlg": {
-      "pl": "Każdy towar Grand Magasin Sisyphe prezentowany jest w tym sezonie w formie i na miejscu najlepiej mu odpowiadających.",
+      "pl": "Każdy towar Dom Towarowy Sisyphe prezentowany jest w tym sezonie w formie i na miejscu najlepiej mu odpowiadających.",
       "kr_sha256": "2ead9f2f6f590c79f412966a98dc3232444fe28c45577c9c9fba650806977a05",
       "en_sha256": "05dac0db8db096c1b480b0a458190874c71bd2ab36e947e413984553c67f3ae6",
       "origin": "ai"
@@ -13,7 +13,7 @@
       "origin": "ai"
     },
     "dataList[id=announcer_ally_adv_55_1].dlg": {
-      "pl": "Teraźniejszość szyta według przeszłości. Przyszłość utrzymana w kształcie dziś. Grand Magasin Sisyphe kwitnie w tym sezonie, jak zawsze, dzięki wartościowemu i cennemu konsumpcji naszych klientów.",
+      "pl": "Teraźniejszość szyta według przeszłości. Przyszłość utrzymana w kształcie dziś. Dom Towarowy Sisyphe kwitnie w tym sezonie, jak zawsze, dzięki wartościowemu i cennemu konsumpcji naszych klientów.",
       "kr_sha256": "c008e4a8b0a68e439db57961d66f74be3e09f41fb8cb0abec465a26b7bc2db79",
       "en_sha256": "a7cd48b29bd49aab330ca0707a36ac74f861af7612baec61629b98409b4739ff",
       "origin": "ai"
@@ -37,7 +37,7 @@
       "origin": "ai"
     },
     "dataList[id=announcer_ally_specialbuff_55_1].dlg": {
-      "pl": "Strefa Gastronomiczna organizuje wyprzedaż limitowaną przed końcem sezonu. Klientów tęskniących za nostalgicznym smakiem zapraszamy na poziom -1.",
+      "pl": "Strefa gastronomiczna organizuje wyprzedaż limitowaną przed końcem sezonu. Klientów tęskniących za nostalgicznym smakiem zapraszamy na poziom -1.",
       "kr_sha256": "26f2191fdf8777dfbf818cc6881f45b4b234ff0d00bb9d9071e6fbda5a5b73b3",
       "en_sha256": "4f598a9cbf5f47b9e274e0c5e745dea2c59d8fb3b056eee22123c67fee0e9f94",
       "origin": "ai"
@@ -139,13 +139,13 @@
       "origin": "ai"
     },
     "dataList[id=announcer_equip_55_1].dlg": {
-      "pl": "Najserdeczniejsze powitanie kierujemy do cenionych gości Grand Magasin Sisyphe odwiedzających nas dziś. Grand Magasin Sisyphe zawsze z pełnym zaangażowaniem ceni każde doświadczenie, jakie nasi klienci nabywają w naszych murach.",
+      "pl": "Najserdeczniejsze powitanie kierujemy do cenionych gości Dom Towarowy Sisyphe odwiedzających nas dziś. Dom Towarowy Sisyphe zawsze z pełnym zaangażowaniem ceni każde doświadczenie, jakie nasi klienci nabywają w naszych murach.",
       "kr_sha256": "a8bc2e42ddfaeed7e7202d029e3c0a90b8c816d21a2d4040467768c12b8aa1a6",
       "en_sha256": "5b6ccae5f67574c682d590079ba278f6e9bec2f9bd901f4c901d6e7a89578832",
       "origin": "ai"
     },
     "dataList[id=announcer_killenemy_55_1].dlg": {
-      "pl": "Klientów pragnących odzyskać materiał odzieżowy z podłogi zapraszamy do Strefy Gastronomicznej na poziomie -1.",
+      "pl": "Klientów pragnących odzyskać materiał odzieżowy z podłogi zapraszamy do Strefy gastronomicznej na poziomie -1.",
       "kr_sha256": "d5a80ac29601c60af927bf5a3bda02dc415a6d9965bfa59b5b1deadf667c9e9a",
       "en_sha256": "c3d3894fb3c0cd00b6321eb3c3e21c84ecc21db5a0f05fa2a5dea58e195436bd",
       "origin": "ai"
@@ -175,7 +175,7 @@
       "origin": "ai"
     },
     "dataList[id=announcer_round_takebigdmg_55_2].dlg": {
-      "pl": "Prosimy przyjąć informację, że Grand Magasin Sisyphe oferuje usługę poprawek, która czyni z klientów towary. Jeśli budżet na gałki oczne jest ograniczony albo pozostaliście w tyle za najnowszymi trendami mody, zapraszamy do przerobienia na produkty.",
+      "pl": "Prosimy przyjąć informację, że Dom Towarowy Sisyphe oferuje usługę poprawek, która czyni z klientów towary. Jeśli budżet na gałki oczne jest ograniczony albo pozostaliście w tyle za najnowszymi trendami mody, zapraszamy do przerobienia na produkty.",
       "kr_sha256": "f433268948ef93816747571263e2c8b0445c0e97d269b639f9d5fdc8c8480d2d",
       "en_sha256": "178d1bc03020a659fffc1537ef4189586f5b28e14fccbbbd2fd5df8ec590fd72",
       "origin": "ai"

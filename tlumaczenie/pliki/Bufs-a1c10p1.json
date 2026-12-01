@@ -175,7 +175,7 @@
       "origin": "ai"
     },
     "dataList[id=HorribleEat].name": {
-      "pl": "Powtarzanie Powtórzeń",
+      "pl": "Powtórka w pętli",
       "kr_sha256": "b0d3dc333f5b69856853cd7998ad89ba18f2d47f11f42a224e644dbf0166cd18",
       "en_sha256": "7375599569a75212692ef5a46d27e25f1f229aa6f03b0bf5621fd5b39084d063",
       "origin": "ai"
@@ -193,7 +193,7 @@
       "origin": "ai"
     },
     "dataList[id=HorribleTerror].name": {
-      "pl": "Przerażające Nieskończone Odtwarzanie",
+      "pl": "Straszliwa nieskończona powtórka",
       "kr_sha256": "1e9e548762ddd0480196971fca2dedb6bed2bf1021eced50d5f08e2479a8d35f",
       "en_sha256": "d21cab7debe53c70218db1a5e8d79ac6efc5eb42b87080160f033099e367f7e9",
       "origin": "ai"
@@ -421,7 +421,7 @@
       "origin": "ai"
     },
     "dataList[id=NoirBindArmor].name": {
-      "pl": "Le Noir: Tkanina Czesankowa",
+      "pl": "Le Noir: wełna czesankowa",
       "kr_sha256": "9cb3653e144b8e47d77c7e1c41e0742289407e41dd5cf6bddb654caf2b0d0a61",
       "en_sha256": "ea265ed181231b63fecdfa06a718431e2efc20fb8f61a7d2a8215b6a5a666b0e",
       "origin": "ai"
@@ -715,7 +715,7 @@
       "origin": "ai"
     },
     "dataList[id=SapsareeHungry].desc": {
-      "pl": "- Maks. ładunków: 3\n- Poziom Ataku +1 za każdy ładunek\n- Przy 3 ładunkach zadaje obrażenia +50%\n- Znika, gdy Sous-chef użyje Umiejętności „Ach! To czas mojego posiłku, jasne?”",
+      "pl": "- Maks. ładunków: 3\n- Poziom Ataku +1 za każdy ładunek\n- Przy 3 ładunkach zadaje obrażenia +50%\n- Znika, gdy Zastępca szefa kuchni użyje Umiejętności „Ach! To czas mojego posiłku, jasne?”",
       "kr_sha256": "457ac3d22ba0d36f6d08d1a573a46b8419681194ae638e7842505e9dcd96a334",
       "en_sha256": "0587ca22070935ca42e2f2db679bcab5d42336e28e272f9578f90f480087786a",
       "origin": "ai"
@@ -733,7 +733,7 @@
       "origin": "ai"
     },
     "dataList[id=SapsareeShield].desc": {
-      "pl": "- Gdy Sous-chef ma otrzymać Atak Jednostronny od wroga, zużywa 1 ładunek, aby przekierować celowanie wroga na siebie, i używa Umiejętności zarezerwowanej dla Obrony Wsparcia\n- Jeżeli kilku sojuszników posiada Obronę Wsparcia, pierwszeństwo ma ten z najwyższą liczbą ładunków\n- Ten efekt liczy się jako Obrona Wsparcia i jest uwzględniany przy obliczaniu ładunków Obrony Wsparcia\n- Znika na koniec tury",
+      "pl": "- Gdy Zastępca szefa kuchni ma otrzymać Atak Jednostronny od wroga, zużywa 1 ładunek, aby przekierować celowanie wroga na siebie, i używa Umiejętności zarezerwowanej dla Obrony Wsparcia\n- Jeżeli kilku sojuszników posiada Obronę Wsparcia, pierwszeństwo ma ten z najwyższą liczbą ładunków\n- Ten efekt liczy się jako Obrona Wsparcia i jest uwzględniany przy obliczaniu ładunków Obrony Wsparcia\n- Znika na koniec tury",
       "kr_sha256": "1c183fea51bda1902c7876c7b1d1c6ad181f9c2968805411cd8e6fa465aa35ef",
       "en_sha256": "8fd7b1d56c9088946451acf0ddee92304a526135de061a996e55cdc87449920a",
       "origin": "ai"
@@ -901,7 +901,7 @@
       "origin": "ai"
     },
     "dataList[id=UnresolvedFeelings].desc": {
-      "pl": "- Maks. ładunków: 30\n- Zyskuje Poziom Obrony równy liczbie ładunków\n- Przy trafieniu przez cel posiadający „Wdzięczność za Wysłuchanie” traci ładunki w liczbie jego ładunków (2 razy na turę na Tożsamość)\n- Po przegranej w Starciu Umiejętnością „Dziękuję... za wysłuchanie...” traci 5 ładunków",
+      "pl": "- Maks. ładunków: 30\n- Zyskuje Poziom Obrony równy liczbie ładunków\n- Przy trafieniu przez cel posiadający „Wdzięczność za Wysłuchanie” traci ładunki w liczbie jego ładunków (2 razy na turę na Tożsamość)\n- Po przegranej w Starciu Umiejętnością „Dziękuję… że słuchaliście…” traci 5 ładunków",
       "kr_sha256": "a549db30e75f11223cb485f7d75784d1baa03ec6c939cafc55eae25cb15fd960",
       "en_sha256": "55410cd8182983b91af0f75059e77dae9c30682ece2d14a301e8afcc024df7c4",
       "origin": "ai"

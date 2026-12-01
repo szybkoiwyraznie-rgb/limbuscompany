@@ -221,7 +221,7 @@
       "en_sha256": "4732cda512d708fa44c23be23b34e54b32e66b0bd9b2a25c8d13d253847d22c4"
     },
     "dataList[id=150102].desc": {
-      "pl": "Początek walki: zyskuje 1 [AlriunePetal]\n\njeżeli ta jednostka przechodzi w Przełamanie:\n- zyskuje 2 [Vulnerable] w następnej turze\n- przywraca 20 SP Grzesznikom i jednostkom wsparcia\n- Początek tury, w której doszła do siebie po Przełamaniu: resetuje [AlriunePetal] do 1\n\nPoczątek tury: jeżeli żaden wróg nie ma [FlowerLaurelWreath], <color=#ff6000><mark color=#ff000040><b><u>zakłada Umiejętność „Pachnący Wieniec Laurowy”</u></b></mark></color>\n- jeżeli w tej turze założono „Z Nadzieją Powrotu w Proch...”, zakłada ją w następnej turze\n\n<color=#ff6000><mark color=#ff000040><b><u>otrzymuje -50% obrażeń z Umiejętności wrogów nieposiadających [FlowerLaurelWreath]</u></b></mark></color>\n<color=#ff6000><mark color=#ff000040><b><u>otrzymuje +150% obrażeń od wrogów mających [FlowerLaurelWreath]</u></b></mark></color>",
+      "pl": "Początek walki: zyskuje 1 [AlriunePetal]\n\njeżeli ta jednostka przechodzi w Przełamanie:\n- zyskuje 2 [Vulnerable] w następnej turze\n- przywraca 20 SP Grzesznikom i jednostkom wsparcia\n- Początek tury, w której doszła do siebie po Przełamaniu: resetuje [AlriunePetal] do 1\n\nPoczątek tury: jeżeli żaden wróg nie ma [FlowerLaurelWreath], <color=#ff6000><mark color=#ff000040><b><u>zakłada Umiejętność „Wonny wieniec laurowy”</u></b></mark></color>\n- jeżeli w tej turze założono „W nadziei powrotu do prochu…”, zakłada ją w następnej turze\n\n<color=#ff6000><mark color=#ff000040><b><u>otrzymuje -50% obrażeń z Umiejętności wrogów nieposiadających [FlowerLaurelWreath]</u></b></mark></color>\n<color=#ff6000><mark color=#ff000040><b><u>otrzymuje +150% obrażeń od wrogów mających [FlowerLaurelWreath]</u></b></mark></color>",
       "kr_sha256": "87fc266ffddbaa063d18965e71b6a7e0061941499eeb6d7c2103f0c7fcb11637",
       "en_sha256": "2ea5afe6546e641ca11682c5739c732bf3dc9633cbeb4e158d96625807628c3d",
       "origin": "ai"
@@ -238,7 +238,7 @@
       "en_sha256": "5b3a762139ab33046fdc62911828e53c33247102d657e6f12d299ae5dd051d3e"
     },
     "dataList[id=150103].desc": {
-      "pl": "zadaje 20 obrażeń SP przełamanym wrogom\n\nPoczątek tury: <color=#ff6000><mark color=#ff000040><b><u>jeżeli istnieje cel w Panice lub w Korozji, używa „... Zostanie złożone do grobu ze wszystkim, co chce żyć” na tym celu</u></b></mark></color> (maks. 2 razy na turę, używa na celach od najwolniejszych, z wyłączeniem jednostek wsparcia)\n\njeżeli ta Umiejętność pokonała cel, w następnej turze powstaje 1 Ten, Który Wyłonił się z Ziemi\n- efekt nie uruchamia się, jeżeli na polu są 4 jednostki „Ten, Który Wyłonił się z Ziemi”",
+      "pl": "zadaje 20 obrażeń SP przełamanym wrogom\n\nPoczątek tury: <color=#ff6000><mark color=#ff000040><b><u>jeżeli istnieje cel w Panice lub w Korozji, używa „... …wróci do grobu ze wszystkim, co pragnie żyć” na tym celu</u></b></mark></color> (maks. 2 razy na turę, używa na celach od najwolniejszych, z wyłączeniem jednostek wsparcia)\n\njeżeli ta Umiejętność pokonała cel, w następnej turze powstaje 1 Ten, Który Wyszedł z Ziemi\n- efekt nie uruchamia się, jeżeli na polu są 4 jednostki „Ten, Który Wyszedł z Ziemi”",
       "kr_sha256": "3b17a938332c55951deadbb5d0d15569e6ad41fa5df90589090a1588199099de",
       "en_sha256": "ac0e675ef659ade4c0299efffda4c1accb0a3ab6ba70dfd4bee4e0f2845bb27e",
       "origin": "ai"

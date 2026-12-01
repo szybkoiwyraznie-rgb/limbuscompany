@@ -91,7 +91,7 @@
       "origin": "ai"
     },
     "dataList[id=9205].simpleDesc[abilityID=9205].simpleDesc": {
-      "pl": "Wytwarza Krwawą Ucztę",
+      "pl": "Wytwarza Krwawą ucztę",
       "kr_sha256": "ab32d3099823bd5e29d254cd162501f89445b9025c12e1e82d85983c928c9c62",
       "en_sha256": "3583088a86e9572d8a1faa31e695e36ba0cfb3aba3ec87b57271127e1eb957d7",
       "origin": "ai"
@@ -265,7 +265,7 @@
       "origin": "ai"
     },
     "dataList[id=9842].simpleDesc[abilityID=9842].simpleDesc": {
-      "pl": "Wytwarza Krwawą Ucztę i nakłada Krwawienie oraz Licznik Krwawienia",
+      "pl": "Wytwarza Krwawą ucztę i nakłada Krwawienie oraz Licznik Krwawienia",
       "kr_sha256": "626924443e338696f0e34da704cd8f9305caaae0d6704c5e6d3fa340bc779f7c",
       "en_sha256": "147e3839c99d717cca74ada30687e9a0d9311f36d69470b59d2546a2cef84c12",
       "origin": "ai"
@@ -277,7 +277,7 @@
       "origin": "ai"
     },
     "dataList[id=9843].name": {
-      "pl": "Glaiva z Twardej Krwi",
+      "pl": "Glewia Twardej Krwi",
       "kr_sha256": "d60e8eb668fd41d16780710180de4aa7f0f447a11581985d4874b1a4529ac159",
       "en_sha256": "d9d54475f244d368e99b2b5079b4e24a7439473817c0b8f9dca257023ce1e413",
       "origin": "ai"

@@ -2099,7 +2099,7 @@
       "origin": "ai"
     },
     "dataList[id=1121304].levelList[level=4].desc": {
-      "pl": "[CanDuelGuard]\n<style=\"highlight\">[StartBattle] W tej turze zwiększa liczbę możliwych użyć „Mercé” uruchamianego efektem „Egzekutor Czystki Famiglie” do 2 na turę</style>\n[StartBattle] Zyskuje 1 [Agility] w następnej turze (1 raz na turę)\n[WhenUse] Moc Monet +1 <style=\"highlight\">za każde</style> 6 (suma [Laceration] i [Vibration] celu) <style=\"highlight\">(maks. 2)</style>\n[WinDuel] <style=\"highlight\">Nakłada 2 [Vibration]</style>",
+      "pl": "[CanDuelGuard]\n<style=\"highlight\">[StartBattle] W tej turze zwiększa liczbę możliwych użyć „Mercé” uruchamianego efektem „Czyściciel Famiglie” do 2 na turę</style>\n[StartBattle] Zyskuje 1 [Agility] w następnej turze (1 raz na turę)\n[WhenUse] Moc Monet +1 <style=\"highlight\">za każde</style> 6 (suma [Laceration] i [Vibration] celu) <style=\"highlight\">(maks. 2)</style>\n[WinDuel] <style=\"highlight\">Nakłada 2 [Vibration]</style>",
       "kr_sha256": "e081bd7c68ab5502bc4ba2c286eda373686d8d6580d89cd443bc55b83a5781e5",
       "en_sha256": "9d9824a61f495034de3c2ae26b3f57b94192db0f28871a23e01247df6e28748e",
       "origin": "ai"
@@ -2894,7 +2894,7 @@
       "origin": "ai"
     },
     "dataList[id=1121503].levelList[level=3].desc": {
-      "pl": "[StartBattle] Zyskuje [HighVoltageExoshell] równy [Charge] (maks. 3, 1 raz na turę)\n[BeforeUse] Przy 3+ [Charge] stosuje „Maks. Moc - Wyładowanie Ultra Wysokonapięciowego Prądu” (1 raz na turę)\n[WhenUse] Przy 3+ [Charge] Moc Monet +1\n- Przy 3+ [Charge] ostatnia moneta staje się [SuperCoin]em\n[WhenUse] Przy 10+ Licznika [Charge] zużywa 10 Licznika [Charge], aby zyskać Moc Monet +2",
+      "pl": "[StartBattle] Zyskuje [HighVoltageExoshell] równy [Charge] (maks. 3, 1 raz na turę)\n[BeforeUse] Przy 3+ [Charge] stosuje „Maksymalna moc - rozładowanie prądu ultrawysokiego napięcia” (1 raz na turę)\n[WhenUse] Przy 3+ [Charge] Moc Monet +1\n- Przy 3+ [Charge] ostatnia moneta staje się [SuperCoin]em\n[WhenUse] Przy 10+ Licznika [Charge] zużywa 10 Licznika [Charge], aby zyskać Moc Monet +2",
       "kr_sha256": "f4bea877cd79742fe1dd8920b747d8a7890239c34fcfd30f18f363e716982be4",
       "en_sha256": "e7c79edafb3a7eaf11c28bd42198325d0c9a20623233da654f5441ecb92dfb5a",
       "origin": "ai"
@@ -2935,7 +2935,7 @@
       "origin": "ai"
     },
     "dataList[id=1121503].levelList[level=4].desc": {
-      "pl": "[StartBattle] Zyskuje [HighVoltageExoshell] równy [Charge] (maks. <style=\"highlight\">5</style>, 1 raz na turę)\n[BeforeUse] Przy 3+ [Charge] stosuje „Maks. Moc - Wyładowanie Ultra Wysokonapięciowego Prądu” (1 raz na turę)\n[WhenUse] Przy [Charge] 3<style=\"highlight\">/5</style>+ Moc Monet +1<style=\"highlight\">/+2</style>\n- Przy 3+ [Charge] ostatnia moneta staje się [SuperCoin]em\n[WhenUse] Przy 10+ Licznika [Charge] zużywa 10 Licznika [Charge], aby zyskać Moc Monet +2",
+      "pl": "[StartBattle] Zyskuje [HighVoltageExoshell] równy [Charge] (maks. <style=\"highlight\">5</style>, 1 raz na turę)\n[BeforeUse] Przy 3+ [Charge] stosuje „Maksymalna moc - rozładowanie prądu ultrawysokiego napięcia” (1 raz na turę)\n[WhenUse] Przy [Charge] 3<style=\"highlight\">/5</style>+ Moc Monet +1<style=\"highlight\">/+2</style>\n- Przy 3+ [Charge] ostatnia moneta staje się [SuperCoin]em\n[WhenUse] Przy 10+ Licznika [Charge] zużywa 10 Licznika [Charge], aby zyskać Moc Monet +2",
       "kr_sha256": "d0fec9a92ca90c9aa5bee01c43e4b605990581bf57bdfaf30e5c11611abf8f4c",
       "en_sha256": "04e95bc9e47f80e266afb8172c5354167299229de25865b5764cdcfe45a12160",
       "origin": "ai"
@@ -3320,7 +3320,7 @@
       "origin": "ai"
     },
     "dataList[id=1121603].levelList[level=3].desc": {
-      "pl": "[StartBattle] Nakłada 2 [Protection] na 2 losowych sojuszników poza tą jednostką\n(najpierw sojusznicy bez [Protection]; wśród nich sojusznicy Biura Świtu[TabExplain]; 1 raz na turę)\n[BeforeUse] Przy 30 stosach [StigmaWorkshopHandStep1] stosuje „Świt” zamiast tego (1 raz na turę)\n[WhenUse] Przy 20+ stosach [StigmaWorkshopHandStep1] uruchamia poniższe efekty\n- Moc Końcowa +1\n- Wszystkie monety tej Umiejętności stają się [SuperCoin]ami\n[EndSkill] Nakłada 1 [DawnLight] w następnej turze na wszystkich Sojuszników\n- Przy 20+ stosach [StigmaWorkshopHandStep1] nakłada dodatkowo 1 [DawnLight]",
+      "pl": "[StartBattle] Nakłada 2 [Protection] na 2 losowych sojuszników poza tą jednostką\n(najpierw sojusznicy bez [Protection]; wśród nich sojusznicy Biura Jutrzenka[TabExplain]; 1 raz na turę)\n[BeforeUse] Przy 30 stosach [StigmaWorkshopHandStep1] stosuje „Brzask” zamiast tego (1 raz na turę)\n[WhenUse] Przy 20+ stosach [StigmaWorkshopHandStep1] uruchamia poniższe efekty\n- Moc Końcowa +1\n- Wszystkie monety tej Umiejętności stają się [SuperCoin]ami\n[EndSkill] Nakłada 1 [DawnLight] w następnej turze na wszystkich Sojuszników\n- Przy 20+ stosach [StigmaWorkshopHandStep1] nakłada dodatkowo 1 [DawnLight]",
       "kr_sha256": "d79660f2709bb252a120da00fb0b2a8acd05c3925dab51584268a7a12b421a2b",
       "en_sha256": "e24ec8454e7b6c34e20e794b0cfa5e6289be9a325781b6a5ca0580857d740889",
       "origin": "ai"
@@ -3367,7 +3367,7 @@
       "origin": "ai"
     },
     "dataList[id=1121603].levelList[level=4].desc": {
-      "pl": "<style=\"highlight\">Zadaje +(suma Mocy [Combustion] własnej i celu)% obrażeń (maks. 30%)</style>\n[StartBattle] Nakłada 2 [Protection] na 2 losowych sojuszników poza tą jednostką\n(najpierw sojusznicy bez [Protection]; wśród nich sojusznicy Biura Świtu[TabExplain]; 1 raz na turę)\n[BeforeUse] Przy 30 stosach [StigmaWorkshopHandStep1] stosuje „Świt” zamiast tego (1 raz na turę)\n<style=\"highlight\">[WhenUse] Moc Monet +1 za każde 6 (suma [Combustion] i [Vibration] celu) (maks. 2)</style>\n[WhenUse] Przy 20+ stosach [StigmaWorkshopHandStep1] uruchamia poniższe efekty\n- Moc Końcowa +1\n- Wszystkie monety tej Umiejętności stają się [SuperCoin]ami\n<style=\"highlight\">- Przy trafieniu ostatnią monetą uruchamia [Combustion] celu. Zmniejsza Licznik Podpalenia celu o 1</style>\n[EndSkill] Nakłada 1 [DawnLight] w następnej turze na wszystkich Sojuszników\n- Przy 20+ stosach [StigmaWorkshopHandStep1] nakłada dodatkowo 1 [DawnLight]",
+      "pl": "<style=\"highlight\">Zadaje +(suma Mocy [Combustion] własnej i celu)% obrażeń (maks. 30%)</style>\n[StartBattle] Nakłada 2 [Protection] na 2 losowych sojuszników poza tą jednostką\n(najpierw sojusznicy bez [Protection]; wśród nich sojusznicy Biura Jutrzenka[TabExplain]; 1 raz na turę)\n[BeforeUse] Przy 30 stosach [StigmaWorkshopHandStep1] stosuje „Brzask” zamiast tego (1 raz na turę)\n<style=\"highlight\">[WhenUse] Moc Monet +1 za każde 6 (suma [Combustion] i [Vibration] celu) (maks. 2)</style>\n[WhenUse] Przy 20+ stosach [StigmaWorkshopHandStep1] uruchamia poniższe efekty\n- Moc Końcowa +1\n- Wszystkie monety tej Umiejętności stają się [SuperCoin]ami\n<style=\"highlight\">- Przy trafieniu ostatnią monetą uruchamia [Combustion] celu. Zmniejsza Licznik Podpalenia celu o 1</style>\n[EndSkill] Nakłada 1 [DawnLight] w następnej turze na wszystkich Sojuszników\n- Przy 20+ stosach [StigmaWorkshopHandStep1] nakłada dodatkowo 1 [DawnLight]",
       "kr_sha256": "9eaa494a0b3a9b8e4d091dfdf4dfa7ddc23efeddec4a2b97c703fcda6c0800ee",
       "en_sha256": "c8bacf3f77a94b0a5372415eb4e5e3fe3a00b0c993e4399f4b4a8888fada7b05",
       "origin": "ai"
@@ -3425,7 +3425,7 @@
       "origin": "ai"
     },
     "dataList[id=1121604].levelList[level=3].desc": {
-      "pl": "[DuelCounter]\n[StartBattle] Zyskuje 1 [SupportProtect] (1 raz na turę)\n<style=\"highlight\">[BeforeUse] Przy 30 stosach [StigmaWorkshopHandStep1] stosuje „Świt” zamiast tego (1 raz na turę)</style>\n[WhenUse] Zyskuje 5 stosów [StigmaWorkshopHandStep1] (1 raz na turę)\n[WinDuel] Traci 2 Licznika [Combustion] (1 raz na turę)\n[EndSkillAll] Traci 5 Mocy [Combustion] (1 raz na turę)",
+      "pl": "[DuelCounter]\n[StartBattle] Zyskuje 1 [SupportProtect] (1 raz na turę)\n<style=\"highlight\">[BeforeUse] Przy 30 stosach [StigmaWorkshopHandStep1] stosuje „Brzask” zamiast tego (1 raz na turę)</style>\n[WhenUse] Zyskuje 5 stosów [StigmaWorkshopHandStep1] (1 raz na turę)\n[WinDuel] Traci 2 Licznika [Combustion] (1 raz na turę)\n[EndSkillAll] Traci 5 Mocy [Combustion] (1 raz na turę)",
       "kr_sha256": "a86a48f7508f4cc0cf97498b07e2b1b95f752d91f95f5678584f004f980e8cba",
       "en_sha256": "9e9a6a709d5211144276475f2ac0ee3b7678f10af8205dddc3d778c15c89939b",
       "origin": "ai"
@@ -3454,7 +3454,7 @@
       "origin": "ai"
     },
     "dataList[id=1121604].levelList[level=4].desc": {
-      "pl": "[DuelCounter]\n[StartBattle] Zyskuje 1 [SupportProtect] (1 raz na turę)\n[BeforeUse] Przy 30 stosach [StigmaWorkshopHandStep1] stosuje „Świt” zamiast tego (1 raz na turę)\n[WhenUse] Zyskuje 5 stosów [StigmaWorkshopHandStep1] (1 raz na turę)\n<style=\"highlight\">[WhenUse] Moc Końcowa +1 za każde 4 (suma [Combustion] i [Vibration] celu) (maks. 2)</style>\n[WinDuel] Traci 2 Licznika [Combustion] (1 raz na turę)\n[EndSkillAll] Traci 5 Mocy [Combustion] (1 raz na turę)",
+      "pl": "[DuelCounter]\n[StartBattle] Zyskuje 1 [SupportProtect] (1 raz na turę)\n[BeforeUse] Przy 30 stosach [StigmaWorkshopHandStep1] stosuje „Brzask” zamiast tego (1 raz na turę)\n[WhenUse] Zyskuje 5 stosów [StigmaWorkshopHandStep1] (1 raz na turę)\n<style=\"highlight\">[WhenUse] Moc Końcowa +1 za każde 4 (suma [Combustion] i [Vibration] celu) (maks. 2)</style>\n[WinDuel] Traci 2 Licznika [Combustion] (1 raz na turę)\n[EndSkillAll] Traci 5 Mocy [Combustion] (1 raz na turę)",
       "kr_sha256": "55efbe3032d9b99a2474eca8fd5bdbd8f5c39c0b3669b645bdfa258dc8232cdd",
       "en_sha256": "7f48f85ec22f90924aba76d9a66d17554ab94f4db8ebba20b40d9c729dc6f371",
       "origin": "ai"
@@ -3531,7 +3531,7 @@
       "origin": "ai"
     },
     "dataList[id=1121605].levelList[level=3].desc": {
-      "pl": "Zadaje +50% obrażeń za każdy nadmiarowy Waga ataku ponad liczbę rzeczywistych celów (w walkach skupionych Party)\n[WhenUse] Nakłada 2 [Protection] w następnej turze na 2 losowych sojuszników poza tą jednostką\n(najpierw sojusznicy bez [Protection]; wśród nich sojusznicy Biura Świtu[TabExplain]; 1 raz na turę)\n[WhenUse] Przy 15+ Mocy [Combustion] Moc Monet +1\n[EndSkill] Uruchamia poniższe efekty\n- Nakłada 3 [DawnLight] w następnej turze na wszystkich Sojuszników\n- Zużywa do 15 Mocy [Combustion], odzyskując HP równy (15 + zużyta Moc [Combustion])% Maks. HP\n- Zużywa wszystkie stosy [StigmaWorkshopHandStep1]",
+      "pl": "Zadaje +50% obrażeń za każdy nadmiarowy Waga ataku ponad liczbę rzeczywistych celów (w walkach skupionych Party)\n[WhenUse] Nakłada 2 [Protection] w następnej turze na 2 losowych sojuszników poza tą jednostką\n(najpierw sojusznicy bez [Protection]; wśród nich sojusznicy Biura Jutrzenka[TabExplain]; 1 raz na turę)\n[WhenUse] Przy 15+ Mocy [Combustion] Moc Monet +1\n[EndSkill] Uruchamia poniższe efekty\n- Nakłada 3 [DawnLight] w następnej turze na wszystkich Sojuszników\n- Zużywa do 15 Mocy [Combustion], odzyskując HP równy (15 + zużyta Moc [Combustion])% Maks. HP\n- Zużywa wszystkie stosy [StigmaWorkshopHandStep1]",
       "kr_sha256": "ef656d9e9d1cc19d4f0a8c13b160c19479d68623e57df6abe14afcea1d978ffb",
       "en_sha256": "d554502698b41c33c2a938f07490b2472be9cfa13983901e5421eaa4a184b5a2",
       "origin": "ai"
@@ -3614,7 +3614,7 @@
       "origin": "ai"
     },
     "dataList[id=1121605].levelList[level=4].desc": {
-      "pl": "Zadaje +<style=\"highlight\">75</style>% obrażeń za każdy nadmiarowy Waga ataku ponad liczbę rzeczywistych celów (w walkach skupionych Party)\n[WhenUse] Nakłada 2 [Protection] w następnej turze na 2 losowych sojuszników poza tą jednostką\n(najpierw sojusznicy bez [Protection]; wśród nich sojusznicy Biura Świtu[TabExplain]; 1 raz na turę)\n[WhenUse] Przy 15+ Mocy [Combustion] Moc Monet +1\n<style=\"highlight\">[WhenUse] Moc Monet +1 za każde 6 (suma [Combustion] i [Vibration] głównego celu) (maks. 2)</style>\n[EndSkill] Uruchamia poniższe efekty\n- Nakłada 3 [DawnLight] w następnej turze na wszystkich Sojuszników\n- Zużywa do 15 Mocy [Combustion], odzyskując HP równy (15 + zużyta Moc [Combustion])% Maks. HP\n- Zużywa wszystkie stosy [StigmaWorkshopHandStep1]",
+      "pl": "Zadaje +<style=\"highlight\">75</style>% obrażeń za każdy nadmiarowy Waga ataku ponad liczbę rzeczywistych celów (w walkach skupionych Party)\n[WhenUse] Nakłada 2 [Protection] w następnej turze na 2 losowych sojuszników poza tą jednostką\n(najpierw sojusznicy bez [Protection]; wśród nich sojusznicy Biura Jutrzenka[TabExplain]; 1 raz na turę)\n[WhenUse] Przy 15+ Mocy [Combustion] Moc Monet +1\n<style=\"highlight\">[WhenUse] Moc Monet +1 za każde 6 (suma [Combustion] i [Vibration] głównego celu) (maks. 2)</style>\n[EndSkill] Uruchamia poniższe efekty\n- Nakłada 3 [DawnLight] w następnej turze na wszystkich Sojuszników\n- Zużywa do 15 Mocy [Combustion], odzyskując HP równy (15 + zużyta Moc [Combustion])% Maks. HP\n- Zużywa wszystkie stosy [StigmaWorkshopHandStep1]",
       "kr_sha256": "f67c8a49f78828d70d56bcf53fa2de4c79e899f1188eabe950ccaf00cd28250f",
       "en_sha256": "61d0a972676eb5cc1ce6b7bb1b152fc9b2d13a2be7bc9531d2009a0552ef78b5",
       "origin": "ai"
@@ -3666,7 +3666,7 @@
       "origin": "ai"
     },
     "dataList[id=1121606].levelList[level=4].desc": {
-      "pl": "[DuelCounter]\nUmiejętność wyłącznie dla stanu [SupportProtect]\n[WhenUse] Zyskuje 5 stosów [StigmaWorkshopHandStep1] (1 raz na turę)\n[WhenUse] Zyskuje 2 [Protection] (1 raz na turę)\n<style=\"highlight\">[WhenUse] Moc Monet +1 za każde 6 (suma [Combustion] i [Vibration] celu) (maks. 2)\n[WhenUse] Przy 20+ stosach [StigmaWorkshopHandStep1] albo jeżeli użyła Umiejętności „Świt” w tej turze, wszystkie monety tej Umiejętności stają się [SuperCoin]ami</style>",
+      "pl": "[DuelCounter]\nUmiejętność wyłącznie dla stanu [SupportProtect]\n[WhenUse] Zyskuje 5 stosów [StigmaWorkshopHandStep1] (1 raz na turę)\n[WhenUse] Zyskuje 2 [Protection] (1 raz na turę)\n<style=\"highlight\">[WhenUse] Moc Monet +1 za każde 6 (suma [Combustion] i [Vibration] celu) (maks. 2)\n[WhenUse] Przy 20+ stosach [StigmaWorkshopHandStep1] albo jeżeli użyła Umiejętności „Brzask” w tej turze, wszystkie monety tej Umiejętności stają się [SuperCoin]ami</style>",
       "kr_sha256": "56955adec45f1f31e1a842da87e6d9d603b2bbad8fecc0ad5540752c38150cbd",
       "en_sha256": "35d4559b014b2cd7d4a704d7ec655a45b8477ae6323fe41529a8b8377f7a41c9",
       "origin": "ai"

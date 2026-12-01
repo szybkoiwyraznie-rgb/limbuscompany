@@ -78,7 +78,7 @@
       "en_sha256": "9aca948cbd6a7360624a0a031dc82af509d9c479d855e7b9ddd883dc6c0d8c3b"
     },
     "dataList[id=139303].desc": {
-      "pl": "gdy Miotacz Pary zostaje zniszczony, wszystkie Części tracą cały [Breath]\npo zniszczeniu Miotacza Pary, za każdym razem, gdy jednostka zyskuje [Breath], zyskuje [Vulnerable] w liczbie równej zyskanemu [Breath]\npo zniszczeniu Miotacza Pary, traci 1 [Breath] przy użyciu Umiejętności ataku",
+      "pl": "gdy Parowy Miotacz zostaje zniszczony, wszystkie Części tracą cały [Breath]\npo zniszczeniu Parowego Miotacza, za każdym razem, gdy jednostka zyskuje [Breath], zyskuje [Vulnerable] w liczbie równej zyskanemu [Breath]\npo zniszczeniu Parowego Miotacza, traci 1 [Breath] przy użyciu Umiejętności ataku",
       "kr_sha256": "ac47e341882b46348b6c1d67d7e87d7f743a9f00cf482072144d26f1b37f7e8b",
       "en_sha256": "3321a067cdb0918bde08b5b71b5764bdc6ed252a69e7f3b27a2d70b348dd0b0c",
       "origin": "ai"
@@ -89,7 +89,7 @@
       "en_sha256": "0f29f5b3543476a222621e38044f417995941effa94fdf98d9e91ffde7940342"
     },
     "dataList[id=139304].desc": {
-      "pl": "gdy Miotacz Pary zostanie trafiony, traci 1 [Breath] i 1 Licznik [Breath]",
+      "pl": "gdy Parowy Miotacz zostanie trafiony, traci 1 [Breath] i 1 Licznik [Breath]",
       "kr_sha256": "8dcf2c91ad2145de768c0a3bd8641cc7eabf9050e868b639b4dcf21d4e167fe2",
       "en_sha256": "e71bb5ac6bbc11d8a52be2a5af19e2714b554a4f36620f16ef5b40f81beddfd9",
       "origin": "ai"

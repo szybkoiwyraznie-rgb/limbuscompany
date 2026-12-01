@@ -227,7 +227,7 @@
       "origin": "ai"
     },
     "dataList[id=P10508].content": {
-      "pl": "Mentor Rodu Ostrza: historia Meursaulta",
+      "pl": "Przywódca Rodu Ostrza: historia Meursaulta",
       "kr_sha256": "ce3efcde6c7d4074b0ff8b13ad77e2fa45968b88b7fd585c2c718480dd04d78b",
       "en_sha256": "26fac6e93bd8d9b62b2306504b9eaac1352d02c491a9a5ccfd916747bafb8b7c",
       "origin": "ai"
@@ -445,7 +445,7 @@
       "origin": "ai"
     },
     "dataList[id=P11009].content": {
-      "pl": "Fikser Biura Świtu: historia Sinclaira",
+      "pl": "Fikser Biura Jutrzenka: historia Sinclaira",
       "kr_sha256": "4b8338e773c464858075355ab58a6b126bca9c8277dc8552b17c8a71d7df1df4",
       "en_sha256": "77e59144025b91864623c4d2abd44bad7e36dc296ba340a2d3e367950e94ed91",
       "origin": "ai"
@@ -619,7 +619,7 @@
       "origin": "ai"
     },
     "dataList[id=blade_meursault_analysis].content": {
-      "pl": "Wymaga jasnych i krótkich rozkazów — niewymagających żadnego własnego osądu.",
+      "pl": "Wymaga jasnych i krótkich poleceń, niezostawiających mu pola do własnego osądu.",
       "kr_sha256": "7534f8b2d3e52edb72f40fc617b72b720f1de0cc6479f3bd78eff0c6391e2f2f",
       "en_sha256": "0764ab27b49c72bef6b3420967e7c4c3729b7094396899cac4e8c95ab17f959e",
       "origin": "ai"
@@ -739,7 +739,7 @@
       "origin": "ai"
     },
     "dataList[id=deadrabbit_meursault_analysis].content": {
-      "pl": "Wymaga jasnych i krótkich rozkazów — niewymagających żadnego własnego osądu.",
+      "pl": "Wymaga jasnych i krótkich poleceń, niezostawiających mu pola do własnego osądu.",
       "kr_sha256": "7534f8b2d3e52edb72f40fc617b72b720f1de0cc6479f3bd78eff0c6391e2f2f",
       "en_sha256": "0764ab27b49c72bef6b3420967e7c4c3729b7094396899cac4e8c95ab17f959e",
       "origin": "ai"
@@ -751,19 +751,19 @@
       "origin": "ai"
     },
     "dataList[id=dialog01].content": {
-      "pl": "Rozmowa #1",
+      "pl": "Rozmowa 1",
       "kr_sha256": "43da8f2faf5af065a534f87945d13e2671f10c1f1b86cbf5539f9d5668181a0f",
       "en_sha256": "d8327e49baa7a80f1b8defc3401ed37a42b9d7b85b6c0f3e613314864c7823c1",
       "origin": "ai"
     },
     "dataList[id=dialog02].content": {
-      "pl": "Rozmowa #2",
+      "pl": "Rozmowa 2",
       "kr_sha256": "ae22d4fc09a33be838e1721a7aa26d5dbd2dd2aab86575413ab771d478069747",
       "en_sha256": "5667ed9b7c638fc696d15f04daa524129cb2c0d508d0ad864d0321c196679e8d",
       "origin": "ai"
     },
     "dataList[id=dialog03].content": {
-      "pl": "Rozmowa #3",
+      "pl": "Rozmowa 3",
       "kr_sha256": "65e016ef58165be68acb39554fb899828842c8c1029509638e067da9d0efde1f",
       "en_sha256": "aacd498edfed5f3978d9299ac7428f48d6348071bc1c00bf0dade7576403c647",
       "origin": "ai"
@@ -817,7 +817,7 @@
       "origin": "ai"
     },
     "dataList[id=failure].content": {
-      "pl": "Porażka w walce",
+      "pl": "Porażka",
       "kr_sha256": "448c75d266c787bab94bce60c9c5028fc5b71b8d644e8dc4dcc89ee47bc1713c",
       "en_sha256": "c042d1d12f19d17b9cd47e4060e47cecce7eae63306e79578ba5013276f5e528",
       "origin": "ai"
@@ -871,7 +871,7 @@
       "origin": "ai"
     },
     "dataList[id=kcorp_meursault_analysis].content": {
-      "pl": "Wymaga jasnych i krótkich rozkazów — niewymagających żadnego własnego osądu.",
+      "pl": "Wymaga jasnych i krótkich poleceń, niezostawiających mu pola do własnego osądu.",
       "kr_sha256": "7534f8b2d3e52edb72f40fc617b72b720f1de0cc6479f3bd78eff0c6391e2f2f",
       "en_sha256": "0764ab27b49c72bef6b3420967e7c4c3729b7094396899cac4e8c95ab17f959e",
       "origin": "ai"
@@ -1009,7 +1009,7 @@
       "origin": "ai"
     },
     "dataList[id=liu_meursault_analysis].content": {
-      "pl": "Wymaga jasnych i krótkich rozkazów — niewymagających żadnego własnego osądu.",
+      "pl": "Wymaga jasnych i krótkich poleceń, niezostawiających mu pola do własnego osądu.",
       "kr_sha256": "7534f8b2d3e52edb72f40fc617b72b720f1de0cc6479f3bd78eff0c6391e2f2f",
       "en_sha256": "0764ab27b49c72bef6b3420967e7c4c3729b7094396899cac4e8c95ab17f959e",
       "origin": "ai"
@@ -1063,7 +1063,7 @@
       "origin": "ai"
     },
     "dataList[id=middlefinger_meursault_analysis].content": {
-      "pl": "Wymaga jasnych i krótkich rozkazów — niewymagających żadnego własnego osądu.",
+      "pl": "Wymaga jasnych i krótkich poleceń, niezostawiających mu pola do własnego osądu.",
       "kr_sha256": "7534f8b2d3e52edb72f40fc617b72b720f1de0cc6479f3bd78eff0c6391e2f2f",
       "en_sha256": "0764ab27b49c72bef6b3420967e7c4c3729b7094396899cac4e8c95ab17f959e",
       "origin": "ai"
@@ -1123,7 +1123,7 @@
       "origin": "ai"
     },
     "dataList[id=ncorp_meursault_analysis].content": {
-      "pl": "Wymaga jasnych i krótkich rozkazów — niewymagających żadnego własnego osądu.",
+      "pl": "Wymaga jasnych i krótkich poleceń, niezostawiających mu pola do własnego osądu.",
       "kr_sha256": "7534f8b2d3e52edb72f40fc617b72b720f1de0cc6479f3bd78eff0c6391e2f2f",
       "en_sha256": "0764ab27b49c72bef6b3420967e7c4c3729b7094396899cac4e8c95ab17f959e",
       "origin": "ai"
@@ -1141,7 +1141,7 @@
       "origin": "ai"
     },
     "dataList[id=organization].content": {
-      "pl": "Wystawienie do składu",
+      "pl": "Wybór do składu",
       "kr_sha256": "5a395c8fe5a087078de6dc0d515363f6894fac8808305c43e1845dd9f0d0a5d4",
       "en_sha256": "870a8ffd98f4f2bd5041ee4cebde82de4bdeb253fac88c5469a2f15f15614186",
       "origin": "ai"
@@ -1183,7 +1183,7 @@
       "origin": "ai"
     },
     "dataList[id=rcorp_meursault_analysis].content": {
-      "pl": "Wymaga jasnych i krótkich rozkazów — niewymagających żadnego własnego osądu.",
+      "pl": "Wymaga jasnych i krótkich poleceń, niezostawiających mu pola do własnego osądu.",
       "kr_sha256": "7534f8b2d3e52edb72f40fc617b72b720f1de0cc6479f3bd78eff0c6391e2f2f",
       "en_sha256": "0764ab27b49c72bef6b3420967e7c4c3729b7094396899cac4e8c95ab17f959e",
       "origin": "ai"
@@ -1285,19 +1285,19 @@
       "origin": "ai"
     },
     "dataList[id=success].content": {
-      "pl": "Zwycięstwo w walce",
+      "pl": "Zwycięstwo",
       "kr_sha256": "20c307a80057a5550d4707dd81fc5d3468fd507534ae688f005a956eb34a933e",
       "en_sha256": "0c2da8a1e7ba0be26f0cf72e7344ed93faadc6f099de861d2dacc8ac4a99f895",
       "origin": "ai"
     },
     "dataList[id=sync_dialog01].content": {
-      "pl": "Rozmowa po Synchronizacji #1",
+      "pl": "Rozmowa po synchronizacji 1",
       "kr_sha256": "e5d82a8beeb0245da4845fe51a4668374a236c0f0c6717796be8507a51eef742",
       "en_sha256": "9025c513445fdc92e21675fa2270acaf1579626457e3ee8fd320430b9a2c7252",
       "origin": "ai"
     },
     "dataList[id=sync_dialog02].content": {
-      "pl": "Rozmowa po Synchronizacji #2",
+      "pl": "Rozmowa po synchronizacji 2",
       "kr_sha256": "84c0b9a53a4fdb0a084aed3120e5e16671c4081479d7377a7cec25cab42eade5",
       "en_sha256": "07acdb67bce97a9af6a88dbe6db0fc03f455593a1d4831b027c98b6d56e4bec6",
       "origin": "ai"
@@ -1345,7 +1345,7 @@
       "origin": "ai"
     },
     "dataList[id=wcorp_meursault_analysis].content": {
-      "pl": "Wymaga jasnych i krótkich rozkazów — niewymagających żadnego własnego osądu.",
+      "pl": "Wymaga jasnych i krótkich poleceń, niezostawiających mu pola do własnego osądu.",
       "kr_sha256": "7534f8b2d3e52edb72f40fc617b72b720f1de0cc6479f3bd78eff0c6391e2f2f",
       "en_sha256": "0764ab27b49c72bef6b3420967e7c4c3729b7094396899cac4e8c95ab17f959e",
       "origin": "ai"

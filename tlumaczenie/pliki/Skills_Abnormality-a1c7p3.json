@@ -739,7 +739,7 @@
       "origin": "ai"
     },
     "dataList[id=837901].levelList[level=1].desc": {
-      "pl": "priorytet: cele z najmniejszą liczbą negatywnych efektów\n[WhenUse] jeżeli cel nie ma żadnych negatywnych efektów, używa w następnej turze „Brutalne Wyrażenie Miłości”\n\n[WhenUse] jeżeli liczba typów negatywnych efektów celu przekracza [FaintMemory] tej jednostki, używa w następnej turze „Smutny Uścisk”",
+      "pl": "priorytet: cele z najmniejszą liczbą negatywnych efektów\n[WhenUse] jeżeli cel nie ma żadnych negatywnych efektów, używa w następnej turze „Szorstka czułość”\n\n[WhenUse] jeżeli liczba typów negatywnych efektów celu przekracza [FaintMemory] tej jednostki, używa w następnej turze „Smutny uścisk”",
       "kr_sha256": "4cbb60384df3ce868f3e4e88a48059a5ec2f2681399f958d450653e6f0426961",
       "en_sha256": "b8ff3820aa25d495d66f3e793548b34aa98ede853adfd5ae23459691767d51a0",
       "origin": "ai"
@@ -1728,7 +1728,7 @@
       "origin": "ai"
     },
     "dataList[id=841010].levelList[level=1].desc": {
-      "pl": "[CantDuel]\n[WhenUse] tworzy Skrzepnięty Sen w następnej turze",
+      "pl": "[CantDuel]\n[WhenUse] tworzy Skrzepły Sen w następnej turze",
       "kr_sha256": "aa0a491d1c67db8c2a3db5742a65aaf78e245e702fc585f2340828794e2e6942",
       "en_sha256": "101f406b575e07e23278fd12621c3c6acc094dd506dc079cc1026a1a4447fb6e",
       "origin": "ai"
@@ -1796,7 +1796,7 @@
       "en_sha256": "9615ff92d29ca4d9d56d27a71cb12f40a870c155fb5839364fe4faed57b74c73"
     },
     "dataList[id=841301].levelList[level=1].desc": {
-      "pl": "[StartBattle] nakłada 1 [ParryingResultUp] i 1 [AttackDmgUp] losowemu Grzesznikowi\n[StartBattle] nakłada 1 [Vulnerable] na Don Quixote i jego Skrzepnięty Sen",
+      "pl": "[StartBattle] nakłada 1 [ParryingResultUp] i 1 [AttackDmgUp] losowemu Grzesznikowi\n[StartBattle] nakłada 1 [Vulnerable] na Don Quixote i jego Skrzepły Sen",
       "kr_sha256": "827323b2132592c50f0a5f07e15a1355c11857c0520a1d172416220c6dfe2332",
       "en_sha256": "40d13a24f576c6f2472812656731c21da0873011adfe01bd435f1f69d7b82c8e",
       "origin": "ai"

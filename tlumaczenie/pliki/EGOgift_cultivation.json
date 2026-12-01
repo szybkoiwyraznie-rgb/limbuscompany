@@ -205,7 +205,7 @@
       "origin": "ai"
     },
     "dataList[id=9827].desc": {
-      "pl": "Ilość wytwarzanej Krwawej Uczty w walce jest dwukrotnie większa\nUmiejętności nakładające Siłę, Licznik [Laceration] lub Szczególne Krwawienie: na koniec ataku leczy HP równe 30% zadanych obrażeń HP (maks. 20)\n- Jednostka, która leczyła się tym efektem, na początku następnej tury zyskuje 1 [Enhancement] (maks. 2)\n\nZa każde 50 [BloodDinner_Common_Accumulation] wszyscy sojusznicy na początku następnej tury zyskują 1 [AttackUp] (maks. 5)\nJednostki La Manchaland dodatkowo zyskują 1 [AttackUp] za każde 30 własnego [BloodDinner_Accumulation] na początku następnej tury (maks. 3)",
+      "pl": "Ilość wytwarzanej Krwawej uczty w walce jest dwukrotnie większa\nUmiejętności nakładające Siłę, Licznik [Laceration] lub Szczególne Krwawienie: na koniec ataku leczy HP równe 30% zadanych obrażeń HP (maks. 20)\n- Jednostka, która leczyła się tym efektem, na początku następnej tury zyskuje 1 [Enhancement] (maks. 2)\n\nZa każde 50 [BloodDinner_Common_Accumulation] wszyscy sojusznicy na początku następnej tury zyskują 1 [AttackUp] (maks. 5)\nJednostki La Manchaland dodatkowo zyskują 1 [AttackUp] za każde 30 własnego [BloodDinner_Accumulation] na początku następnej tury (maks. 3)",
       "kr_sha256": "14b0de480277a7761c4c6fb463b60339efaa79badf3d67c58b74c1f2c6beddb2",
       "en_sha256": "d5de99251e75d68e58b86c04eb543a022a32503c622df3ce7a0f6abc1e6cad22",
       "origin": "ai"
@@ -235,7 +235,7 @@
       "origin": "ai"
     },
     "dataList[id=9827].simpleDesc[abilityID=9827].simpleDesc": {
-      "pl": "Generuje więcej Krwawej Uczty",
+      "pl": "Generuje więcej Krwawej uczty",
       "kr_sha256": "c416021c74cf85b801b9f395f9f1fc6d022c2923f8ad99debda283cca43aca51",
       "en_sha256": "ea490f6aeea2904f07099228b1199ce5b5ffef8dd360d98791895a05e0e58410",
       "origin": "ai"

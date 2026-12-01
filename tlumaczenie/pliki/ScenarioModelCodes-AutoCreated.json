@@ -94,7 +94,7 @@
       "en_sha256": "68af9a0f01cfb0d20b2c10cbbb506d09abf975995185499e13ef6286ab0302ce"
     },
     "dataList[id=3층플로어매니저].name": {
-      "pl": "Kierownik 3. Piętra",
+      "pl": "Kierownik piętra 3",
       "kr_sha256": "75d680b98de16a66ce47fd0ee062c8f898072c5944f94d1ce0739d606d432d58",
       "en_sha256": "5a2de83464ba0083aaf9125aa6fc3aa35ae0277656d3a18cf43ceca429b1c3d4",
       "origin": "ai"
@@ -3539,7 +3539,7 @@
       "en_sha256": "9aab8fb624848f09af69f8fd5db8ec7ab0fcc0dff994eefe60e9a790b6c30165"
     },
     "dataList[id=수셰프].name": {
-      "pl": "Sous-chef",
+      "pl": "Zastępca szefa kuchni",
       "kr_sha256": "5af97ef7743351695eaea0bdeb0651783ac3cfa1af8e50283332a0105ee5b4e5",
       "en_sha256": "a98ea5e4966c3f5558e724144bba1639fac0482cf26b5ce73594f7f0d26225b1",
       "origin": "ai"

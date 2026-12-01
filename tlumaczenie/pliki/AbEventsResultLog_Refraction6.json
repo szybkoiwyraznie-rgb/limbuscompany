@@ -73,7 +73,7 @@
       "origin": "ai"
     },
     "dataList[id=956401_2].content": {
-      "pl": "W Spotkaniu z Motylem Splątanych Żywotów::Motyl w Sekcji 5 wyłączony zostaje drugi efekt Pasywu „Przeszłość”:\n„Umiejętność »Ogień Kalpy«, dostępna wyłącznie w Stanie Przeszłości Motyla Splątanych Żywotów, zyskuje Moc Końcową, a jej ostatnia Moneta zadaje obrażenia Poczytalności przy trafieniu”",
+      "pl": "W Spotkaniu z Motylem Splątanych Żywotów::Motyl w Sekcji 5 wyłączony zostaje drugi efekt Pasywu „Przeszłość”:\n„Umiejętność »Ogień kalpy«, dostępna wyłącznie w Stanie Przeszłości Motyla Splątanych Żywotów, zyskuje Moc Końcową, a jej ostatnia Moneta zadaje obrażenia Poczytalności przy trafieniu”",
       "kr_sha256": "769745a7359cf31ac6023a49703400cd48e61c6ce2f344b273bf6b7332df29d1",
       "en_sha256": "7af72cfdf162b9efdb08d2e8664433dc5fdeb7acefff4ccb0d9cd3113350e8b6",
       "origin": "ai"
@@ -91,7 +91,7 @@
       "origin": "ai"
     },
     "dataList[id=956501_2].content": {
-      "pl": "W Spotkaniu z Motylem Splątanych Żywotów::Motyl w Sekcji 5 wyłączony zostaje drugi efekt Pasywu „Teraźniejszość”:\n„Umiejętność »Odparcie Zła«, dostępna wyłącznie w Stanie Teraźniejszości Motyla Splątanych Żywotów, zyskuje Moc Końcową, a jej ostatnia Moneta podnosi próg Przełamania przy trafieniu”",
+      "pl": "W Spotkaniu z Motylem Splątanych Żywotów::Motyl w Sekcji 5 wyłączony zostaje drugi efekt Pasywu „Teraźniejszość”:\n„Umiejętność »Pogromienie zła«, dostępna wyłącznie w Stanie Teraźniejszości Motyla Splątanych Żywotów, zyskuje Moc Końcową, a jej ostatnia Moneta podnosi próg Przełamania przy trafieniu”",
       "kr_sha256": "7b3d50aeda18f96d0b62382182d1bd1ec436ce0fb25096af75179e24e9601570",
       "en_sha256": "4010d08fd2edaa4009f8371469379f309eb5a8cdddc66f851da54ccd74bdc37b",
       "origin": "ai"
@@ -109,7 +109,7 @@
       "origin": "ai"
     },
     "dataList[id=956601_2].content": {
-      "pl": "W Spotkaniu z Motylem Splątanych Żywotów::Motyl w Sekcji 5 wyłączony zostaje drugi efekt Pasywu „Przyszłość”:\n„Umiejętność »Krwisty Kwiat«, dostępna wyłącznie w Stanie Przyszłości Motyla Splątanych Żywotów, zyskuje Moc Końcową; przy trafieniu jej ostatnia Moneta przywraca mu PŻ”",
+      "pl": "W Spotkaniu z Motylem Splątanych Żywotów::Motyl w Sekcji 5 wyłączony zostaje drugi efekt Pasywu „Przyszłość”:\n„Umiejętność »Krwawy kwiat«, dostępna wyłącznie w Stanie Przyszłości Motyla Splątanych Żywotów, zyskuje Moc Końcową; przy trafieniu jej ostatnia Moneta przywraca mu PŻ”",
       "kr_sha256": "32050e36db3b859cac619c5a1a9c74be463261c94d0c093a4925d48454847bdf",
       "en_sha256": "e22d1be3efc90293e54f5c994806f71b376c52449eda6119de2c436df57a66dc",
       "origin": "ai"

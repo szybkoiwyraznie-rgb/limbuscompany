@@ -103,7 +103,7 @@
       "origin": "ai"
     },
     "dataList[id=9835].simpleDesc[abilityID=98352].simpleDesc": {
-      "pl": "Jeżeli jednostka ma Uszkodzenie Nerwów, zużywa je i zyskuje proporcjonalne Podpalenie",
+      "pl": "Jeżeli jednostka ma Uszkodzenie nerwów, zużywa je i zyskuje proporcjonalne Podpalenie",
       "kr_sha256": "9b2098ff64138e02451fbd59598095f9eaf8c53037545c183c38350dd4daa3fa",
       "en_sha256": "94fbf5e1fa8105486c3f07e5a986099ab5eb89d0b6edd663e346259cc988ecda",
       "origin": "ai"

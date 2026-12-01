@@ -133,7 +133,7 @@
       "en_sha256": "992b3299061eb2b2e226baccfbb2ba6c122d1e0a85c66a1b9aee3bac5f9c76b3"
     },
     "dataList[id=2070611].levelList[level=1].abName": {
-      "pl": "Król w Okowach",
+      "pl": "Spętany Król",
       "kr_sha256": "fcb57fc25729c4559666f2f949ba022607f8891714afb69115fd2faf362dd4b3",
       "en_sha256": "136295ed0633523630baf3864d64dc49be3f27377baec1c5c9fc2bb76a62215d",
       "origin": "ai"
@@ -168,7 +168,7 @@
       "en_sha256": "f61993f45462313356a2bc51f7c65cc036652c81698b897a6fba6b3ddf047464"
     },
     "dataList[id=2070611].levelList[level=3].abName": {
-      "pl": "Król w Okowach",
+      "pl": "Spętany Król",
       "kr_sha256": "fcb57fc25729c4559666f2f949ba022607f8891714afb69115fd2faf362dd4b3",
       "en_sha256": "136295ed0633523630baf3864d64dc49be3f27377baec1c5c9fc2bb76a62215d",
       "origin": "ai"
@@ -209,7 +209,7 @@
       "en_sha256": "f61993f45462313356a2bc51f7c65cc036652c81698b897a6fba6b3ddf047464"
     },
     "dataList[id=2070611].levelList[level=4].abName": {
-      "pl": "Król w Okowach",
+      "pl": "Spętany Król",
       "kr_sha256": "fcb57fc25729c4559666f2f949ba022607f8891714afb69115fd2faf362dd4b3",
       "en_sha256": "136295ed0633523630baf3864d64dc49be3f27377baec1c5c9fc2bb76a62215d",
       "origin": "ai"
@@ -250,7 +250,7 @@
       "en_sha256": "f61993f45462313356a2bc51f7c65cc036652c81698b897a6fba6b3ddf047464"
     },
     "dataList[id=2070621].levelList[level=1].abName": {
-      "pl": "Król w Okowach",
+      "pl": "Spętany Król",
       "kr_sha256": "fcb57fc25729c4559666f2f949ba022607f8891714afb69115fd2faf362dd4b3",
       "en_sha256": "136295ed0633523630baf3864d64dc49be3f27377baec1c5c9fc2bb76a62215d",
       "origin": "ai"
@@ -291,7 +291,7 @@
       "en_sha256": "f61993f45462313356a2bc51f7c65cc036652c81698b897a6fba6b3ddf047464"
     },
     "dataList[id=2070621].levelList[level=3].abName": {
-      "pl": "Król w Okowach",
+      "pl": "Spętany Król",
       "kr_sha256": "fcb57fc25729c4559666f2f949ba022607f8891714afb69115fd2faf362dd4b3",
       "en_sha256": "136295ed0633523630baf3864d64dc49be3f27377baec1c5c9fc2bb76a62215d",
       "origin": "ai"
@@ -332,7 +332,7 @@
       "en_sha256": "f61993f45462313356a2bc51f7c65cc036652c81698b897a6fba6b3ddf047464"
     },
     "dataList[id=2070621].levelList[level=4].abName": {
-      "pl": "Król w Okowach",
+      "pl": "Spętany Król",
       "kr_sha256": "fcb57fc25729c4559666f2f949ba022607f8891714afb69115fd2faf362dd4b3",
       "en_sha256": "136295ed0633523630baf3864d64dc49be3f27377baec1c5c9fc2bb76a62215d",
       "origin": "ai"
@@ -373,7 +373,7 @@
       "en_sha256": "f61993f45462313356a2bc51f7c65cc036652c81698b897a6fba6b3ddf047464"
     },
     "dataList[id=2070711].levelList[level=1].abName": {
-      "pl": "Strzelec Przeklętej Kuli",
+      "pl": "Strzelec Złowieszczej Kuli",
       "kr_sha256": "1f9d73b27beedb97ca9a33e21af9249434160212473d97a11be86930378fb0fc",
       "en_sha256": "2b8e4074aa3fe1d16dd33620a31cfd47bc5c93d661da9a8dfc54a8b964254720",
       "origin": "ai"
@@ -414,7 +414,7 @@
       "en_sha256": "edf02308fdfe774b6b7ac84410f1aaba014cf7ec92cd8db49d685b13ee535bb8"
     },
     "dataList[id=2070711].levelList[level=3].abName": {
-      "pl": "Strzelec Przeklętej Kuli",
+      "pl": "Strzelec Złowieszczej Kuli",
       "kr_sha256": "1f9d73b27beedb97ca9a33e21af9249434160212473d97a11be86930378fb0fc",
       "en_sha256": "2b8e4074aa3fe1d16dd33620a31cfd47bc5c93d661da9a8dfc54a8b964254720",
       "origin": "ai"
@@ -455,7 +455,7 @@
       "en_sha256": "edf02308fdfe774b6b7ac84410f1aaba014cf7ec92cd8db49d685b13ee535bb8"
     },
     "dataList[id=2070711].levelList[level=4].abName": {
-      "pl": "Strzelec Przeklętej Kuli",
+      "pl": "Strzelec Złowieszczej Kuli",
       "kr_sha256": "1f9d73b27beedb97ca9a33e21af9249434160212473d97a11be86930378fb0fc",
       "en_sha256": "2b8e4074aa3fe1d16dd33620a31cfd47bc5c93d661da9a8dfc54a8b964254720",
       "origin": "ai"
@@ -496,7 +496,7 @@
       "en_sha256": "edf02308fdfe774b6b7ac84410f1aaba014cf7ec92cd8db49d685b13ee535bb8"
     },
     "dataList[id=2070721].levelList[level=1].abName": {
-      "pl": "Strzelec Przeklętej Kuli",
+      "pl": "Strzelec Złowieszczej Kuli",
       "kr_sha256": "1f9d73b27beedb97ca9a33e21af9249434160212473d97a11be86930378fb0fc",
       "en_sha256": "2b8e4074aa3fe1d16dd33620a31cfd47bc5c93d661da9a8dfc54a8b964254720",
       "origin": "ai"
@@ -519,7 +519,7 @@
       "en_sha256": "edf02308fdfe774b6b7ac84410f1aaba014cf7ec92cd8db49d685b13ee535bb8"
     },
     "dataList[id=2070721].levelList[level=3].abName": {
-      "pl": "Strzelec Przeklętej Kuli",
+      "pl": "Strzelec Złowieszczej Kuli",
       "kr_sha256": "1f9d73b27beedb97ca9a33e21af9249434160212473d97a11be86930378fb0fc",
       "en_sha256": "2b8e4074aa3fe1d16dd33620a31cfd47bc5c93d661da9a8dfc54a8b964254720",
       "origin": "ai"
@@ -542,7 +542,7 @@
       "en_sha256": "edf02308fdfe774b6b7ac84410f1aaba014cf7ec92cd8db49d685b13ee535bb8"
     },
     "dataList[id=2070721].levelList[level=4].abName": {
-      "pl": "Strzelec Przeklętej Kuli",
+      "pl": "Strzelec Złowieszczej Kuli",
       "kr_sha256": "1f9d73b27beedb97ca9a33e21af9249434160212473d97a11be86930378fb0fc",
       "en_sha256": "2b8e4074aa3fe1d16dd33620a31cfd47bc5c93d661da9a8dfc54a8b964254720",
       "origin": "ai"

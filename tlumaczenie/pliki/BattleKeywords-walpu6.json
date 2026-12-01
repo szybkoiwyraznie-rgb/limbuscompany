@@ -61,7 +61,7 @@
       "origin": "ai"
     },
     "dataList[id=ChasingArcana].desc": {
-      "pl": "- Maks. stosów: 3\n- +1 na początku tury\n- Przy 3 stosach w następnej turze zyskuje 20 Szybkości i używa ARCANA SLAVE",
+      "pl": "- Maks. stosów: 3\n- +1 na początku tury\n- Przy 3 stosach w następnej turze zyskuje 20 Szybkości i używa Arcana Slave",
       "kr_sha256": "2001eda8e8bba58ec0e039780ed26a778f8a240feebd838739266d610c54b46b",
       "en_sha256": "4ffe2b683238c682f05d2aed211735fb030e526318873d21fb53039eee4bece3",
       "origin": "ai"
@@ -73,7 +73,7 @@
       "origin": "ai"
     },
     "dataList[id=ChasingArcanahard].desc": {
-      "pl": "- Maks. stosów: 3\n- +1 na początku tury\n- Przy 3 stosach w następnej turze zyskuje 20 Spętań i używa ARCANA SLAVE",
+      "pl": "- Maks. stosów: 3\n- +1 na początku tury\n- Przy 3 stosach w następnej turze zyskuje 20 Spętań i używa Arcana Slave",
       "kr_sha256": "37dbd44c033fdbeed4dd178ce0299f2011159560dd5b50174c4f1790c0823ab7",
       "en_sha256": "9cc4e10b2c17021e6dc06a9bae6e629de3f983123eb7c6584c993e346ac66513",
       "origin": "ai"
@@ -97,7 +97,7 @@
       "origin": "ai"
     },
     "dataList[id=CollapsedPride].desc": {
-      "pl": "Używana przez pasyw „Zwietczały Rycerz”",
+      "pl": "Używana przez pasyw „Wysłużony rycerz”",
       "kr_sha256": "e1e99bd56db90dd012bb92d8a74ff8c042b1e899fda9257cf38dfadcbfa6948b",
       "en_sha256": "fb374694c613267da6020a1e8df151551e50dbe4ebb1a3a457684893fef2ce42",
       "origin": "ai"
@@ -337,7 +337,7 @@
       "origin": "ai"
     },
     "dataList[id=WornOutKnight].name": {
-      "pl": "Zwietczały Rycerz",
+      "pl": "Wysłużony rycerz",
       "kr_sha256": "77f781468394962499d35eff968d3b7c81c6494428f1386cb8a2e2d244805084",
       "en_sha256": "dbbf4a55726ba6f38eb19d02ea300a2f788a6bb55d20d27c4492bad16b81bb6b",
       "origin": "ai"

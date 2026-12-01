@@ -259,7 +259,7 @@
       "origin": "ai"
     },
     "dataList[id=9432].desc": {
-      "pl": "Na koniec tury, gdy przełamie, dochodzi do siebie z Przełamania, a na początku następnej tury nakłada 4 Moc [Sinking] i 4 Licznika [Sinking] na wszystkich wrogów (1 raz na potyczkę, poza wymuszonym Przełamaniem, w potyczkach skupionych liczone per Partia)\n- Liczba aktywacji na potyczkę rośnie o 1 za każdą parę Tożsamości Wuthering Heights i Rodziny Edgar w składzie (maks. 4 na potyczkę, łącznie z rezerwą)\n\nPrzy zabiciu wroga zwiększa Licznik [Sinking] o 2 wroga z najmniejszym Licznikiem [Sinking] (3 razy na turę, w potyczkach skupionych liczone per Partia)",
+      "pl": "Na koniec tury, gdy przełamie, dochodzi do siebie z Przełamania, a na początku następnej tury nakłada 4 Moc [Sinking] i 4 Licznika [Sinking] na wszystkich wrogów (1 raz na potyczkę, poza wymuszonym Przełamaniem, w potyczkach skupionych liczone per Partia)\n- Liczba aktywacji na potyczkę rośnie o 1 za każdą parę Tożsamości Wuthering Heights i Rodu Edgarów w składzie (maks. 4 na potyczkę, łącznie z rezerwą)\n\nPrzy zabiciu wroga zwiększa Licznik [Sinking] o 2 wroga z najmniejszym Licznikiem [Sinking] (3 razy na turę, w potyczkach skupionych liczone per Partia)",
       "kr_sha256": "9cf958d5580efc47dcffe30fa3a02a1dc6980201e3519a70d13d33b51cff3af9",
       "en_sha256": "033c7a1d2fb1957c3c29739f3fcc2ed157a37aa084a53f22f3b381d81429d16b",
       "origin": "ai"

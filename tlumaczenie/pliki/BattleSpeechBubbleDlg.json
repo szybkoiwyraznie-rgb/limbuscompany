@@ -73,13 +73,13 @@
       "origin": "ai"
     },
     "dataList[id=6SV-019-003].dlg": {
-      "pl": "Z Miłością!",
+      "pl": "Z miłością!",
       "kr_sha256": "82744ceff18186d629f3cc6dbb951dbf1c89120a29fdbe035280dd21b7c43c88",
       "en_sha256": "37a2a855198299fee8b64125d255387a7421ac88cb24b29b3b2baf83861e809c",
       "origin": "ai"
     },
     "dataList[id=6SV-019-004].dlg": {
-      "pl": "W Imię Sprawiedliwości!",
+      "pl": "W imię sprawiedliwości!",
       "kr_sha256": "2a94f19f9db25aa8fd3a962b908516a32892c1176a7c4d33371d93c447281488",
       "en_sha256": "71d520cbaf5015d02c6be1981a56b3361857e5ba3c52a0c736185443c69ae195",
       "origin": "ai"
@@ -133,7 +133,7 @@
       "origin": "ai"
     },
     "dataList[id=6SV-026].dlg": {
-      "pl": "<i>ARCANA SLAVE!</i>",
+      "pl": "<i>Arcana Slave!</i>",
       "kr_sha256": "f4e98db26bb75bd473ea5e85bd4434cee5ca62357953c5a53c565a7aaa8c88d9",
       "en_sha256": "cb9867c33dd79d98917e81804a649b0d8c09852f95c3b0505ab63953e3feea1c",
       "origin": "ai"
@@ -973,13 +973,13 @@
       "origin": "ai"
     },
     "dataList[id=battle_s2_10312_1_2-02].dlg": {
-      "pl": "Z Miłością!",
+      "pl": "Z miłością!",
       "kr_sha256": "82744ceff18186d629f3cc6dbb951dbf1c89120a29fdbe035280dd21b7c43c88",
       "en_sha256": "6d7994ac32f278bf46d71ad8ad3ad8979101ac29ab18c1d6dd1c2d95eab16cae",
       "origin": "ai"
     },
     "dataList[id=battle_s2_10312_1_3].dlg": {
-      "pl": "W Imię Sprawiedliwości!",
+      "pl": "W imię sprawiedliwości!",
       "kr_sha256": "2a94f19f9db25aa8fd3a962b908516a32892c1176a7c4d33371d93c447281488",
       "en_sha256": "a546f16f6d568029ce55634ebc617fadd943d8f200e54bea4aef331af6da9025",
       "origin": "ai"
@@ -1885,7 +1885,7 @@
       "origin": "ai"
     },
     "dataList[id=battle_s3_10416_1_4].dlg": {
-      "pl": "Wyryj Ich Grzechy!",
+      "pl": "Wyryjcie to!",
       "kr_sha256": "11d30b87ad1f19c0e6a2a480e6030cf40c8892c18a7b6aa2658087d4fc35f002",
       "en_sha256": "98a4af1377c930f473c41f7b6c9911dca68685e4835372e8b55a9d7eb4c9499c",
       "origin": "ai"
@@ -1915,13 +1915,13 @@
       "origin": "ai"
     },
     "dataList[id=battle_s3_10508_1_4-03].dlg": {
-      "pl": "Łamanie Kości!",
+      "pl": "Zmiażdżyć kości!",
       "kr_sha256": "cd97f34ccf044f57e42b03b77c102ed5f6dc95ca7b4864e7c30b6c66dce39e9d",
       "en_sha256": "d7d73e2c62e0006e483412dbde0dc63b79fcc6ac6b4ab6486dbd867b59109b3e",
       "origin": "ai"
     },
     "dataList[id=battle_s3_10508_1_4].dlg": {
-      "pl": "Łamanie Kości!",
+      "pl": "Zmiażdżyć kości!",
       "kr_sha256": "cd97f34ccf044f57e42b03b77c102ed5f6dc95ca7b4864e7c30b6c66dce39e9d",
       "en_sha256": "d7d73e2c62e0006e483412dbde0dc63b79fcc6ac6b4ab6486dbd867b59109b3e",
       "origin": "ai"
@@ -2101,7 +2101,7 @@
       "origin": "ai"
     },
     "dataList[id=battle_s3_10705_1_1].dlg": {
-      "pl": "Rozproszcie się!",
+      "pl": "Rozlej się!",
       "kr_sha256": "90d06182102d051c0fb258171b592350ae862ca105b32ec74752ab66baf94f74",
       "en_sha256": "e27d3f23eae4438d2023ae63231d4f67864bdfddb80a178cd5d52520d24b6db1",
       "origin": "ai"
@@ -2359,7 +2359,7 @@
       "origin": "ai"
     },
     "dataList[id=battle_s3_10814_1_2].dlg": {
-      "pl": "Oto mój atak specjalny! Violet~ Breaking Slam!!!",
+      "pl": "Oto mój atak specjalny! Violet Break Slam!!!",
       "kr_sha256": "72231ae0d57757751a1b7aa1f917d406d94ae1f94532a99415544612daf241ca",
       "en_sha256": "27b29baee645ea9b188925342c52d78c37ba6d0413149b9710bb39d0d7ae7c30",
       "origin": "ai"
@@ -2407,13 +2407,13 @@
       "origin": "ai"
     },
     "dataList[id=battle_s3_10815_1_4-01].dlg": {
-      "pl": "Błękitny Falujący Płomień (淸潾火)!",
+      "pl": "Lśniący falisty płomień (淸潾火)!",
       "kr_sha256": "48eb4af74dd67ee9d42d273b3fba2874abbe59a3732e30719266ddb01b08566f",
       "en_sha256": "9f5c8037cac85cf85be0553ad5f09c7e7c80bfec20a751995ea8fe549651e4d1",
       "origin": "ai"
     },
     "dataList[id=battle_s3_10815_1_4-03].dlg": {
-      "pl": "Błękitny Falujący Płomień (淸潾火)!",
+      "pl": "Lśniący falisty płomień (淸潾火)!",
       "kr_sha256": "48eb4af74dd67ee9d42d273b3fba2874abbe59a3732e30719266ddb01b08566f",
       "en_sha256": "9f5c8037cac85cf85be0553ad5f09c7e7c80bfec20a751995ea8fe549651e4d1",
       "origin": "ai"
@@ -2473,7 +2473,7 @@
       "origin": "ai"
     },
     "dataList[id=battle_s3_10903_1_2].dlg": {
-      "pl": "Wejście siłowe!",
+      "pl": "Breaching!",
       "kr_sha256": "ed9d36e4b24382bf365475c8df6b607fa620d4a5d3a62841697f4a6479bb83e4",
       "en_sha256": "c6999948f95fa8d0ba54b69a1862e096e10511038ba998aac2caeb8e7e66c108",
       "origin": "ai"
@@ -3103,7 +3103,7 @@
       "origin": "ai"
     },
     "dataList[id=battle_s3_400034_1].dlg": {
-      "pl": "Chodź Tu!",
+      "pl": "Chodź tu!",
       "kr_sha256": "78cb3c8c99d8de8bdd2b476eebf511379e4bcdb281410c74ee8a2bfa2fc2c1a3",
       "en_sha256": "4f09b088777c78a92e3f64b0e5778575178fb7049033bc4b9cd00f53585e4f5b",
       "origin": "ai"
@@ -3751,7 +3751,7 @@
       "origin": "ai"
     },
     "dataList[id=battle_special_10414_1-4].dlg": {
-      "pl": "Kabum. Kabum.",
+      "pl": "Pif. Paf.",
       "kr_sha256": "aa3459d10f9af6569e5d39d05e498e3e5fa0ae2471d0f75f9f1123c5149e4071",
       "en_sha256": "cdb20cd6148e17d242f7dac9486f01b1b48c17361c49d9237e696b5aceb55781",
       "origin": "ai"
@@ -4435,7 +4435,7 @@
       "origin": "ai"
     },
     "dataList[id=battle_special_10815_3_2].dlg": {
-      "pl": "Łamanie Kości!",
+      "pl": "Zmiażdżyć kości!",
       "kr_sha256": "cd97f34ccf044f57e42b03b77c102ed5f6dc95ca7b4864e7c30b6c66dce39e9d",
       "en_sha256": "d7d73e2c62e0006e483412dbde0dc63b79fcc6ac6b4ab6486dbd867b59109b3e",
       "origin": "ai"

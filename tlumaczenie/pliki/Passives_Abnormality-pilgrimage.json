@@ -23,7 +23,7 @@
       "en_sha256": "ab7bd8d9d7608127721b43362a4935a944d02023e6075ce2195830de540cd63a"
     },
     "dataList[id=128803].desc": {
-      "pl": "gdy uruchamia się Pasywka „Ulubione Dziecko Losu”, uruchamia następujące efekty:\n- na koniec tury, zyskuje 1 [Binding] w następnej turze\n- przy otrzymaniu trafienia, nakłada 1 [ColdAirDOQ] na cel (1 raz na Umiejętność)",
+      "pl": "gdy uruchamia się Pasywka „Wybraniec losu”, uruchamia następujące efekty:\n- na koniec tury, zyskuje 1 [Binding] w następnej turze\n- przy otrzymaniu trafienia, nakłada 1 [ColdAirDOQ] na cel (1 raz na Umiejętność)",
       "kr_sha256": "59cfa60f6f70f7989b1dc7a4b89a10b3bf862253af05741973fd99c4c39cb9a8",
       "en_sha256": "dd387f2af127aaf6fc8c66af2ba0dcc5e4f4d68d8cd300cb2d79e6a1b0b659a2",
       "origin": "ai"
@@ -122,7 +122,7 @@
       "en_sha256": "a9bd13ba6e2b6f4a3a01cd4d85dde8500c85eee85b2ac5cbcd7d59044b610095"
     },
     "dataList[id=129104].desc": {
-      "pl": "na koniec tury, jeżeli ocalałych sojuszników jest 2 lub mniej, zużywa 10 SP jednostki, by przywołać 2 jednostki „Biegacz Wybrzeża” na pole walki\n\nna koniec tury, jeżeli [NetherseaBrandUnit] istnieje na tym etapie, nakłada 2 [Enhancement] w następnej turze wszystkim jednostkom Sea Terrorów\n- dodatkowo nakłada 1 [AttackUp] za każdy Etap [NetherseaBrandUnit]",
+      "pl": "na koniec tury, jeżeli ocalałych sojuszników jest 2 lub mniej, zużywa 10 SP jednostki, by przywołać 2 jednostki „Szaleniec z Wybrzeża” na pole walki\n\nna koniec tury, jeżeli [NetherseaBrandUnit] istnieje na tym etapie, nakłada 2 [Enhancement] w następnej turze wszystkim jednostkom Morskich Postrachów\n- dodatkowo nakłada 1 [AttackUp] za każdy Etap [NetherseaBrandUnit]",
       "kr_sha256": "94fcfd1518bf05642db7046c2dec924861bc0c7263280f05ff6f0d60e762fcdd",
       "en_sha256": "e6f195ea93be9a0ae4e57e0f428fe574619d881727fe8c4b1ae2afe56781735e",
       "origin": "ai"
@@ -133,13 +133,13 @@
       "en_sha256": "782a675f62602d5a65c0765689985aec6ed62fbd983236205f316081f8efe850"
     },
     "dataList[id=129104].summary": {
-      "pl": "jeżeli istnieje [NetherseaBrandUnit] na polu walki, nakłada buff ofensywny w następnej turze wszystkim jednostkom Sea Terrorów",
+      "pl": "jeżeli istnieje [NetherseaBrandUnit] na polu walki, nakłada buff ofensywny w następnej turze wszystkim jednostkom Morskich Postrachów",
       "kr_sha256": "e47ae361df2bf836006691561e562f71a43aea275f9d448e9520d16d947141e7",
       "en_sha256": "02ba3630f0795f5b2448085cc4ab7ce3f5fb1fca2c00c015a8edaf941e781662",
       "origin": "ai"
     },
     "dataList[id=129701].desc": {
-      "pl": "otrzymuje o 90% mniej obrażeń od [Combustion], [Laceration], [Vibration], [Burst] i [Sinking]\nna początku tury, zyskuje 10 [Protection]\n\nna koniec tury, zużywa [AbyssalVitality], by przywołać hordę Sea Terrorów\n- jeżeli na polu walki jest mniej niż 3 Biegaczy Wybrzeża albo Ślizgaczy Morskiej Niziny, losowo przywołuje jedną z tych jednostek, aż ich suma wyniesie 3 w następnej turze, i zużywa (liczba przywołanych jednostek x 4) [AbyssalVitality]\n- jeżeli Założyciela Głębin nie ma na polu walki, zużywa 8 [AbyssalVitality], by przywołać go w następnej turze\n- jeżeli Wydzielacza Głębin nie ma na polu walki, zużywa 12 [AbyssalVitality], by przywołać go w następnej turze\n- jeżeli Żniwiarza Morskiej Niecki nie ma na polu walki, zużywa 20 [AbyssalVitality], by przywołać go w następnej turze",
+      "pl": "otrzymuje o 90% mniej obrażeń od [Combustion], [Laceration], [Vibration], [Burst] i [Sinking]\nna początku tury, zyskuje 10 [Protection]\n\nna koniec tury, zużywa [AbyssalVitality], by przywołać hordę Morskich Postrachów\n- jeżeli na polu walki jest mniej niż 3 Biegaczy Wybrzeża albo Ślizgaczy Morskiej Niziny, losowo przywołuje jedną z tych jednostek, aż ich suma wyniesie 3 w następnej turze, i zużywa (liczba przywołanych jednostek x 4) [AbyssalVitality]\n- jeżeli Fundatora z Głębin nie ma na polu walki, zużywa 8 [AbyssalVitality], by przywołać go w następnej turze\n- jeżeli Wydzielacza Głębin nie ma na polu walki, zużywa 12 [AbyssalVitality], by przywołać go w następnej turze\n- jeżeli Żniwiarza z Zatoki nie ma na polu walki, zużywa 20 [AbyssalVitality], by przywołać go w następnej turze",
       "kr_sha256": "c0e8d906626938505201b6d600e72e5d7f4aa3a5ccb2d72687b5fd549902cf8f",
       "en_sha256": "a580a6fdb9baa2418eefa61c71d21323c56c035d03682b5d54f05f97ba886cda",
       "origin": "ai"
@@ -156,7 +156,7 @@
       "origin": "ai"
     },
     "dataList[id=129702].desc": {
-      "pl": "za każdym razem, gdy przywołany przez tę jednostkę Sea Terror zginie, jednostka otrzymuje stałe obrażenia HP równe Maks. HP tej jednostki",
+      "pl": "za każdym razem, gdy przywołany przez tę jednostkę Morskiego Postrachu zginie, jednostka otrzymuje stałe obrażenia HP równe Maks. HP tej jednostki",
       "kr_sha256": "a36797d78819efbae05f5c174f5e11bc12d1c4ff085702b4632e5997cb43e091",
       "en_sha256": "662e7db5de0df6d5263fb2aac08b49008f4c844a29b98841dd65b8ec23654b16",
       "origin": "ai"
@@ -167,7 +167,7 @@
       "en_sha256": "96e741ce113f62f3221a19fc2b0d88d26c090443e71a27eb59925015fae41925"
     },
     "dataList[id=129703].desc": {
-      "pl": "przy HP 50% lub mniej, natychmiast kończy fazę walki i zmienia wzorzec\n- dezaktywuje Pasywkę „Fototaktyczny Pochód”\n- zyskuje 100 [AbyssalVitality]\n- przy zyskiwaniu tej Pasywki albo dochodzeniu do siebie z Przełamania, zyskuje Tarczę równą utraconemu HP (maks. 1 raz na turę)\n- przy zyskiwaniu Tarczy, uruchamia efekty [IndelibleGoodwill]\n\nna początku tury:\n- nakłada 5 [NervousImpairment] wszystkim wrogom z mniej niż 15 [NervousImpairment]\n- zyskuje [Vulnerable] równe dwukrotności liczby użyć „Zanim dobroć, w którą wierzą, straci wartość.” w tej walce (maks. 6)\n\npo zmianie wzorca: co turę zmniejsza liczbę slotów Umiejętności jednostki o liczbę Przełamanych wrogów (maks. 6; nie dotyczy tur, w których jednostka używa potężnej Umiejętności)",
+      "pl": "przy HP 50% lub mniej, natychmiast kończy fazę walki i zmienia wzorzec\n- dezaktywuje Pasywkę „Fototaktyczny pochód”\n- zyskuje 100 [AbyssalVitality]\n- przy zyskiwaniu tej Pasywki albo dochodzeniu do siebie z Przełamania, zyskuje Tarczę równą utraconemu HP (maks. 1 raz na turę)\n- przy zyskiwaniu Tarczy, uruchamia efekty [IndelibleGoodwill]\n\nna początku tury:\n- nakłada 5 [NervousImpairment] wszystkim wrogom z mniej niż 15 [NervousImpairment]\n- zyskuje [Vulnerable] równe dwukrotności liczby użyć „Zanim dobroć, w którą wierzą, straci wartość.” w tej walce (maks. 6)\n\npo zmianie wzorca: co turę zmniejsza liczbę slotów Umiejętności jednostki o liczbę Przełamanych wrogów (maks. 6; nie dotyczy tur, w których jednostka używa potężnej Umiejętności)",
       "kr_sha256": "adf6f28c746eda2daaf579108175ff6b2646357f1baeefabae80715403d993d0",
       "en_sha256": "e4570c01cb21b5c8a893c2850ac456c96479e1507e3d1907f31325a66b260d20",
       "origin": "ai"
@@ -195,7 +195,7 @@
       "en_sha256": "cae58f7325ea08130daa225b00598d30cbd4611b9e0a558326160fcc5df8867f"
     },
     "dataList[id=129705].desc": {
-      "pl": "gdy Umiejętność jednostki trafi Żniwiarza Morskiej Niecki, zmienia go ze stanu [WaitingforCommandMod] w stan [ParticipationMod]",
+      "pl": "gdy Umiejętność jednostki trafi Żniwiarza z Zatoki, zmienia go ze stanu [WaitingforCommandMod] w stan [ParticipationMod]",
       "kr_sha256": "cf3a70e166aa699e286f6881f7bf021b4b4e4506e4695f2f3aadccc55fae096f",
       "en_sha256": "ee82d0a37e2944137c2b7202128265079b80166b9e75ad4dab680755a7bfa2a1",
       "origin": "ai"

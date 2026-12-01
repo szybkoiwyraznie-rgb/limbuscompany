@@ -56,7 +56,7 @@
       "en_sha256": "878e5002fe01081d14f737e37a245311eecf3cedb4119179ff3b3864b904806c"
     },
     "dataList[id=810104].desc": {
-      "pl": "w turze użycia Płynu Podżerającego Szybkość tej części wynosi 1.",
+      "pl": "w turze użycia Pochłaniającego płynu Szybkość tej części wynosi 1.",
       "kr_sha256": "31fe1037841cad2cbba1c5a4b86d7a3ac318b8502e305cc82ebf9f0c00a523ff",
       "en_sha256": "0248814dee30d678e9b4b24d4fd685882dc3e4325ddcd11134bfea7a25dc24c9",
       "origin": "ai"
@@ -331,7 +331,7 @@
       "en_sha256": "949dbd463e0447f4d2a4e139a0ba8ab3732bc2a193287d9e6653d182180f1c78"
     },
     "dataList[id=810802].desc": {
-      "pl": "gdy Mułowy Prąd Pożerający Sny użyje Ślepej Obsesji, a ta jednostka nie zostanie zniszczona do końca tury, zadaje 20 obrażeń losowej Tożsamości.",
+      "pl": "gdy Mętny Nurt Pożerający Sny użyje Ślepej Obsesji, a ta jednostka nie zostanie zniszczona do końca tury, zadaje 20 obrażeń losowej Tożsamości.",
       "kr_sha256": "f3161a8897af5af1a7b29694777fc889c05798f1af66b588870001b028831cbc",
       "en_sha256": "e23e962eda30873627578c1c0d7087d567d37ecae6f0fb7a3cd8123128283db6",
       "origin": "ai"
@@ -342,7 +342,7 @@
       "en_sha256": "e1bd8cf5d586f6cc0cd7fcdeb3250e4cd7fa147fbee8eec1853176a2b7ef1129"
     },
     "dataList[id=810803].desc": {
-      "pl": "przy śmierci HP nie spada poniżej 1.\nstaje się Zniszczonymi Szczątkami.",
+      "pl": "przy śmierci HP nie spada poniżej 1.\nstaje się Zniszczonymi szczątkami.",
       "kr_sha256": "837c7796a921fd88fb9d02af426d16bd313b018ffd3393a02bad4a221d95a441",
       "en_sha256": "bf58196c3be8cd03d09c55744501794e7f8acbc719b6f2f0a8c4008838fcb4a0",
       "origin": "ai"
@@ -353,7 +353,7 @@
       "en_sha256": "c726ee69d1ea95a97b0fa5051462b6ea08e1b66a17e937a9cb1b945ff3d0629a"
     },
     "dataList[id=810901].desc": {
-      "pl": "gdy zostaje pokonana przez Kroczącą Perłę, Krocząca Perła zyskuje 3 Zielonego Śluzu.",
+      "pl": "gdy zostaje pokonana przez Wędrowną Perłę, Wędrowna Perła zyskuje 3 Zielonego Śluzu.",
       "kr_sha256": "c54dede9af448cf3f51f038f0fdbcc4448373a1f952f221eb391f16b914d0fd2",
       "en_sha256": "1f2fbc6c1fa28fa83cca468e9c1ccd84e604da4990c7818b1cf5f534084f53e8",
       "origin": "ai"
@@ -430,7 +430,7 @@
       "en_sha256": "878e5002fe01081d14f737e37a245311eecf3cedb4119179ff3b3864b904806c"
     },
     "dataList[id=813704].desc": {
-      "pl": "w turze użycia Płynu Podżerającego Szybkość tej części wynosi 1.",
+      "pl": "w turze użycia Pochłaniającego płynu Szybkość tej części wynosi 1.",
       "kr_sha256": "31fe1037841cad2cbba1c5a4b86d7a3ac318b8502e305cc82ebf9f0c00a523ff",
       "en_sha256": "0248814dee30d678e9b4b24d4fd685882dc3e4325ddcd11134bfea7a25dc24c9",
       "origin": "ai"
@@ -441,7 +441,7 @@
       "en_sha256": "0a13f8c80583cd0563f16804bce8e81a8cb9210a99eb332677ffc722c3070459"
     },
     "dataList[id=813801].desc": {
-      "pl": "gdy zostaje pokonana przez Kroczącą Perłę, Krocząca Perła zyskuje 3 Zielonego Śluzu.",
+      "pl": "gdy zostaje pokonana przez Wędrowną Perłę, Wędrowna Perła zyskuje 3 Zielonego Śluzu.",
       "kr_sha256": "c54dede9af448cf3f51f038f0fdbcc4448373a1f952f221eb391f16b914d0fd2",
       "en_sha256": "1f2fbc6c1fa28fa83cca468e9c1ccd84e604da4990c7818b1cf5f534084f53e8",
       "origin": "ai"
@@ -507,7 +507,7 @@
       "en_sha256": "949dbd463e0447f4d2a4e139a0ba8ab3732bc2a193287d9e6653d182180f1c78"
     },
     "dataList[id=814002].desc": {
-      "pl": "gdy Mułowy Prąd Pożerający Sny użyje Ślepej Obsesji, a ta jednostka nie zostanie zniszczona do końca tury, zadaje 20 obrażeń losowej Tożsamości.",
+      "pl": "gdy Mętny Nurt Pożerający Sny użyje Ślepej Obsesji, a ta jednostka nie zostanie zniszczona do końca tury, zadaje 20 obrażeń losowej Tożsamości.",
       "kr_sha256": "f3161a8897af5af1a7b29694777fc889c05798f1af66b588870001b028831cbc",
       "en_sha256": "e23e962eda30873627578c1c0d7087d567d37ecae6f0fb7a3cd8123128283db6",
       "origin": "ai"
@@ -518,7 +518,7 @@
       "en_sha256": "e1bd8cf5d586f6cc0cd7fcdeb3250e4cd7fa147fbee8eec1853176a2b7ef1129"
     },
     "dataList[id=814003].desc": {
-      "pl": "przy śmierci HP nie spada poniżej 1.\nstaje się Zniszczonymi Szczątkami.",
+      "pl": "przy śmierci HP nie spada poniżej 1.\nstaje się Zniszczonymi szczątkami.",
       "kr_sha256": "837c7796a921fd88fb9d02af426d16bd313b018ffd3393a02bad4a221d95a441",
       "en_sha256": "bf58196c3be8cd03d09c55744501794e7f8acbc719b6f2f0a8c4008838fcb4a0",
       "origin": "ai"

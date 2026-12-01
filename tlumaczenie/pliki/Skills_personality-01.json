@@ -3559,7 +3559,7 @@
       "origin": "ai"
     },
     "dataList[id=1011603].levelList[level=3].desc": {
-      "pl": "[BeforeUse] Przy 15+ Licznika [Charge] aktywuje „Czterowymiarowe Złamanie Szeregów Czasu”\n[WhenUse] Przy 7~14 Licznika [Charge]:\n - Zużywa całe Liczniki [Charge] i zyskuje Moc Monet +1 za każde 7 zużytego Licznika [Charge] (maks. 2)\n\n[WhenUse] Zyskuje 1 [DriftingDimensionYisang] i 1 [FourDimensionYisang]",
+      "pl": "[BeforeUse] Przy 15+ Licznika [Charge] aktywuje „Przecięcie szeregu czasowego w czterowymiarowym załamaniu”\n[WhenUse] Przy 7~14 Licznika [Charge]:\n - Zużywa całe Liczniki [Charge] i zyskuje Moc Monet +1 za każde 7 zużytego Licznika [Charge] (maks. 2)\n\n[WhenUse] Zyskuje 1 [DriftingDimensionYisang] i 1 [FourDimensionYisang]",
       "kr_sha256": "81a0d77b9c1ee34e4b6ad421a6b5cabad7d1ac40314feaa648d289586f6a93fe",
       "en_sha256": "552606b3da88bf311062ab9a3047fa872a4dbbc0e853b101433a960aed2d997c",
       "origin": "ai"
@@ -3612,7 +3612,7 @@
       "origin": "ai"
     },
     "dataList[id=1011603].levelList[level=4].desc": {
-      "pl": "[BeforeUse] Przy 15+ Licznika [Charge] aktywuje „Czterowymiarowe Złamanie Szeregów Czasu”\n[WhenUse] Przy 7~14 Licznika [Charge]:\n - Zużywa całe Liczniki [Charge] i zyskuje Moc Monet +1 za każde 7 zużytego Licznika [Charge] (maks. 2)\n\n<style=\"highlight\">[WhenUse] Moc Końcowa +1 za każde 6 sumy [Burst] i [DimensionRift] celu (maks. 4)</style>\n[WhenUse] Zyskuje 1 [DriftingDimensionYisang] i 1 [FourDimensionYisang]",
+      "pl": "[BeforeUse] Przy 15+ Licznika [Charge] aktywuje „Przecięcie szeregu czasowego w czterowymiarowym załamaniu”\n[WhenUse] Przy 7~14 Licznika [Charge]:\n - Zużywa całe Liczniki [Charge] i zyskuje Moc Monet +1 za każde 7 zużytego Licznika [Charge] (maks. 2)\n\n<style=\"highlight\">[WhenUse] Moc Końcowa +1 za każde 6 sumy [Burst] i [DimensionRift] celu (maks. 4)</style>\n[WhenUse] Zyskuje 1 [DriftingDimensionYisang] i 1 [FourDimensionYisang]",
       "kr_sha256": "4ff36ead36a90b98acbc4f1ff44351cac57465eb60c919a9842aa07f8945dc60",
       "en_sha256": "50ae9936b2ca59d2f7ab35f86493415a81e611ab179dbc93bab6b4f5971d32fe",
       "origin": "ai"
@@ -3758,7 +3758,7 @@
       "origin": "ai"
     },
     "dataList[id=1011701].levelList[level=1].name": {
-      "pl": "Zdzieranie Skóry",
+      "pl": "Zdzieranie skóry",
       "kr_sha256": "f735e4a04b460ffa19b7c0d97df8217b253813b8bf1d6af8ef849566253c3ff7",
       "en_sha256": "7a3286c28a210222595d55aafc12704546c29294a17e6f97c10eb2a362293f26",
       "origin": "ai"
@@ -3782,7 +3782,7 @@
       "origin": "ai"
     },
     "dataList[id=1011701].levelList[level=2].name": {
-      "pl": "Zdzieranie Skóry",
+      "pl": "Zdzieranie skóry",
       "kr_sha256": "f735e4a04b460ffa19b7c0d97df8217b253813b8bf1d6af8ef849566253c3ff7",
       "en_sha256": "7a3286c28a210222595d55aafc12704546c29294a17e6f97c10eb2a362293f26",
       "origin": "ai"
@@ -3806,7 +3806,7 @@
       "origin": "ai"
     },
     "dataList[id=1011701].levelList[level=4].name": {
-      "pl": "Zdzieranie Skóry",
+      "pl": "Zdzieranie skóry",
       "kr_sha256": "f735e4a04b460ffa19b7c0d97df8217b253813b8bf1d6af8ef849566253c3ff7",
       "en_sha256": "7a3286c28a210222595d55aafc12704546c29294a17e6f97c10eb2a362293f26",
       "origin": "ai"
@@ -3848,7 +3848,7 @@
       "origin": "ai"
     },
     "dataList[id=1011702].levelList[level=1].name": {
-      "pl": "Rozszczepianie",
+      "pl": "Splitting",
       "kr_sha256": "e25d5e36212f3042e6518283f625d2f87d1182b4dddf9efb36efc012565fdad0",
       "en_sha256": "56f1d512baead8e090fe38a52a7f6a3bda83a2afc5ded484a532b9da64834c5a",
       "origin": "ai"
@@ -3896,7 +3896,7 @@
       "origin": "ai"
     },
     "dataList[id=1011702].levelList[level=2].name": {
-      "pl": "Rozszczepianie",
+      "pl": "Splitting",
       "kr_sha256": "e25d5e36212f3042e6518283f625d2f87d1182b4dddf9efb36efc012565fdad0",
       "en_sha256": "56f1d512baead8e090fe38a52a7f6a3bda83a2afc5ded484a532b9da64834c5a",
       "origin": "ai"
@@ -3944,7 +3944,7 @@
       "origin": "ai"
     },
     "dataList[id=1011702].levelList[level=4].name": {
-      "pl": "Rozszczepianie",
+      "pl": "Splitting",
       "kr_sha256": "e25d5e36212f3042e6518283f625d2f87d1182b4dddf9efb36efc012565fdad0",
       "en_sha256": "56f1d512baead8e090fe38a52a7f6a3bda83a2afc5ded484a532b9da64834c5a",
       "origin": "ai"
@@ -3992,7 +3992,7 @@
       "origin": "ai"
     },
     "dataList[id=1011703].levelList[level=3].name": {
-      "pl": "Tumbling Skór w Tłuszczu Mózgu: W Stylu Grzechu Pierworodnego",
+      "pl": "Tumbling w tłuszczu mózgowym: grzech pierworodny",
       "kr_sha256": "aa320cf1cfeb5c35625cedf59af1ec2218030d2b0da2b482316e02771940fcbf",
       "en_sha256": "6438a8d0f6024cec0e7a2662489d0ddab4413ad05c2db73b12d36c3ba9778496",
       "origin": "ai"
@@ -4040,7 +4040,7 @@
       "origin": "ai"
     },
     "dataList[id=1011703].levelList[level=4].name": {
-      "pl": "Tumbling Skór w Tłuszczu Mózgu: W Stylu Grzechu Pierworodnego",
+      "pl": "Tumbling w tłuszczu mózgowym: grzech pierworodny",
       "kr_sha256": "aa320cf1cfeb5c35625cedf59af1ec2218030d2b0da2b482316e02771940fcbf",
       "en_sha256": "6438a8d0f6024cec0e7a2662489d0ddab4413ad05c2db73b12d36c3ba9778496",
       "origin": "ai"
