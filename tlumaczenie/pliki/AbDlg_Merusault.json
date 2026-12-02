@@ -31,10 +31,9 @@
       "origin": "ai"
     },
     "dataList[id=1].dialog": {
-      "pl": "Żaden problem.",
+      "pl": "Bez problemu.",
       "kr_sha256": "20b781f55370b2361ff7f68315cd49f93a52ab92589ff685879eebea45ce87b5",
-      "en_sha256": "511aaae1886e5fe9f6b59c2f861632a3f1823a2596ea106ade906152170126dc",
-      "origin": "ai"
+      "en_sha256": "511aaae1886e5fe9f6b59c2f861632a3f1823a2596ea106ade906152170126dc"
     },
     "dataList[id=1].teller": {
       "pl": "Meursault",
@@ -43,10 +42,9 @@
       "origin": "ai"
     },
     "dataList[id=2].dialog": {
-      "pl": "Da się to zrobić.",
+      "pl": "Wykonalne.",
       "kr_sha256": "6971f0ef7fc354a2395b871f97e030e80162d21721a00307c2bfa61ad97d039d",
-      "en_sha256": "79532b2dc4a04c3ea0c4c08997f39afd599e88070d184c9398fdfc4313bf27b5",
-      "origin": "ai"
+      "en_sha256": "79532b2dc4a04c3ea0c4c08997f39afd599e88070d184c9398fdfc4313bf27b5"
     },
     "dataList[id=2].teller": {
       "pl": "Meursault",
@@ -57,8 +55,7 @@
     "dataList[id=3].dialog": {
       "pl": "Spróbuję.",
       "kr_sha256": "3133e74081d574833b15633b72d0de426ef0895817ce91d24698639985fbd04a",
-      "en_sha256": "0d369a0fd13b7975549fdeaa66e2eb2bc636e5a9f057d34a772900b61f18f423",
-      "origin": "ai"
+      "en_sha256": "0d369a0fd13b7975549fdeaa66e2eb2bc636e5a9f057d34a772900b61f18f423"
     },
     "dataList[id=3].teller": {
       "pl": "Meursault",
@@ -67,10 +64,9 @@
       "origin": "ai"
     },
     "dataList[id=4].dialog": {
-      "pl": "Są lepsze opcje.",
+      "pl": "Lepszy byłby ktoś inny.",
       "kr_sha256": "a126abda617f126f9a51da90427129be1b97944490543165ca205913e896d8fc",
-      "en_sha256": "8625cc6d32e6380575527a442926f740defca98540292d7ad7e4b280aa754ca9",
-      "origin": "ai"
+      "en_sha256": "8625cc6d32e6380575527a442926f740defca98540292d7ad7e4b280aa754ca9"
     },
     "dataList[id=4].teller": {
       "pl": "Meursault",
@@ -79,10 +75,9 @@
       "origin": "ai"
     },
     "dataList[id=5].dialog": {
-      "pl": "Musisz być wariatem.",
+      "pl": "Kierownik chyba oszalał.",
       "kr_sha256": "fb16fb9f445fd3d0c41f7f7bd0f8774ba73245e79deb886defc5b91009095752",
-      "en_sha256": "820794e87de42687988bfa95ec08c960f5b35c801846ca405f5fdb0e66e96d77",
-      "origin": "ai"
+      "en_sha256": "820794e87de42687988bfa95ec08c960f5b35c801846ca405f5fdb0e66e96d77"
     },
     "dataList[id=5].teller": {
       "pl": "Meursault",
@@ -91,10 +86,9 @@
       "origin": "ai"
     },
     "dataList[id=6].dialog": {
-      "pl": "Udało się.",
+      "pl": "Wykonano.",
       "kr_sha256": "f53cc0d194b367128dd483be181125ad506566113b67013a189a0aef29120a07",
-      "en_sha256": "8f7026d1700ab55be1a2253125bb2a6b2e40ebc2bef349ab93785726930e38f2",
-      "origin": "ai"
+      "en_sha256": "8f7026d1700ab55be1a2253125bb2a6b2e40ebc2bef349ab93785726930e38f2"
     },
     "dataList[id=6].teller": {
       "pl": "Meursault",
@@ -103,10 +97,9 @@
       "origin": "ai"
     },
     "dataList[id=7].dialog": {
-      "pl": "Nie udało się.",
+      "pl": "Porażka.",
       "kr_sha256": "b03b6a09cc71bffa83eb2601c424665387bd8f53172df936d38d26b20de8b14e",
-      "en_sha256": "fbaa4c04b66273c619a016d2dbe6fb9720cb2acfd4425b55f04895ad6454b3ac",
-      "origin": "ai"
+      "en_sha256": "fbaa4c04b66273c619a016d2dbe6fb9720cb2acfd4425b55f04895ad6454b3ac"
     },
     "dataList[id=7].teller": {
       "pl": "Meursault",

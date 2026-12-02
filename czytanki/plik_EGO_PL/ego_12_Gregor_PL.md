@@ -698,29 +698,29 @@ Moneta 2: [Przy Trafieniu] jeżeli ta Moneta zużyła Licznik [Ładunek], zadaje
 
 ## Kwestie E.G.O
 
-- **Aktywacja E.G.O:** Moje ramię… było już przemienione.
-- **Aktywacja E.G.O:** Słuchaj, pewny jesteś, że po tym jeszcze staniesz?
-- **Aktywacja E.G.O:** Może przeczytać ci bajkę?
-- **Aktywacja E.G.O:** Dobrze, spróbuj to przetrwać... Usmaży cię dokładnie na tyle, by zabić.
-- **Aktywacja E.G.O:** Nie powiem, że przyniosłem ci podarunek... Aha! Weź to zamiast niego!
-- **Aktywacja E.G.O:** Pozwól... że przedstawię ci ten dwór...
-- **Aktywacja E.G.O:** Jakie nieszczęsne, tragiczne dzieci... Pozostaje mi jedynie je opłakiwać.
-- **Aktywacja E.G.O:** Widziałeś potwora, hm...? Czy przypadkiem nie wyglądał on *tak*?!
-- **Aktywacja E.G.O:** Nie lękaj się braku blasku.
-- **Aktywacja E.G.O:** Zapewniam... ten miecz!
+- **Aktywacja E.G.O:** Moja ręka… zmieniła się.
+- **Aktywacja E.G.O:** Ej. Pewny jesteś, że wytrzymasz?
+- **Aktywacja E.G.O:** Przeczytać ci bajkę?
+- **Aktywacja E.G.O:** No, spróbuj wytrzymać… Usmaży cię akurat na śmierć.
+- **Aktywacja E.G.O:** Prezentu nie przyniosłem… Masz! Niech będzie to!
+- **Aktywacja E.G.O:** Oprowadzę cię… po rezydencji…
+- **Aktywacja E.G.O:** Biedne, smutne dzieci… mogę tylko złożyć wyrazy żalu.
+- **Aktywacja E.G.O:** Mówisz, że widziałeś potwora…? Czy przypadkiem nie wyglądał tak?!
+- **Aktywacja E.G.O:** Nie bój się tego, że nie olśniewa.
+- **Aktywacja E.G.O:** Ten miecz!
 - **Aktywacja E.G.O:** Ten honor!
-- **Aktywacja E.G.O:** I ta chwała!
-- **Aktywacja E.G.O:** ...Nie utraci blasku.
-- **Aktywacja E.G.O:** ... Ha! Wygrzebałem prawdziwe trofeum! Teraz każdy turysta, który odmówi współpracy... zostanie potraktowany zgodnie z Regułą A62GBFE1!
-- **Korozja E.G.O:** Razem… gnijemy.
-- **Korozja E.G.O:** Za późno… Wszyscy już są zauroczeni.
-- **Korozja E.G.O:** Muheheheheh... Jesteś nowym obiektem testowym?
-- **Korozja E.G.O:** Ręce precz! ... Nie próbuj rozplatać tych cierni. Tak jest... lepiej.
-- **Korozja E.G.O:** Kamerdynerzy... Gdzie są zarządcy tego domu? Ty musisz wiedzieć... Zaprowadź mnie do nich, natychmiast!
-- **Korozja E.G.O:** Ta wiara to nic prócz pustej nadziei, prawda...? Odpuść ją i zanurz się łagodnie w głęboką, kojącą noc.
-- **Korozja E.G.O:** Strach, groza i niepokój. W cieniu pod twoim łóżkiem czeka... potwór!!
-- **Korozja E.G.O:** W tym czasie, tym śnie,
-- **Korozja E.G.O:** i tej fałszywej chwale,
-- **Korozja E.G.O:** pozbawionej czegokolwiek godnego sentymentu…
-- **Korozja E.G.O:** nawet olśniewające światła nie zranią ich oczu...
-- **Korozja E.G.O:** Wywołuję Administratora... PORAŻKA, PORAŻKA. Restart... ODRZUCONO, ODRZUCONO! Protokół Przechwycenia... KONTYNUUJ, KONTYNUUJ! KONTYNUUJ WYKONYWANIE PROTOKOŁU!!
+- **Aktywacja E.G.O:** Ta chwała!
+- **Aktywacja E.G.O:** …nie wyblakną.
+- **Aktywacja E.G.O:** …Ha! Dobra, porządnie wyciągnięty! Zwiedzający, który nie współpracuje…! Egzekwuję przepis A62GBFE1!
+- **Korozja E.G.O:** Razem… będziemy gnić.
+- **Korozja E.G.O:** Już wszyscy… dali się omamić.
+- **Korozja E.G.O:** Uhuhuhu… Ty jesteś nowym obiektem doświadczalnym?
+- **Korozja E.G.O:** Nie dotykaj! …Nie próbuj rozplątywać tych pnączy. Tak… to jest pomoc.
+- **Korozja E.G.O:** Lokaje… gdzie są kamerdynerzy? Ty przecież wiesz… prowadź natychmiast!
+- **Korozja E.G.O:** Ta wiara to tylko próżne pragnienie, prawda…? Odpuść i po prostu zaśnijmy spokojnie.
+- **Korozja E.G.O:** Strach, groza, niepokój. Pod ciemnym łóżkiem… mieszka potwór!!
+- **Korozja E.G.O:** W tej epoce niewartej tęsknoty,
+- **Korozja E.G.O:** w śnie,
+- **Korozja E.G.O:** w pustej sławie.
+- **Korozja E.G.O:** choćby zabłysło światło, nikogo nie oślepi…
+- **Korozja E.G.O:** Wezwanie administratora… nieudane, nieudane. Restart… odmowa, odmowa! Kontynuować procedurę schwytania, kontynuować! Kontynuować!!!

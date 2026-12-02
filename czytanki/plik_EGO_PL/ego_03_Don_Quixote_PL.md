@@ -664,32 +664,32 @@ Moneta 3: [Przy Trafieniu] Nakłada 6 [Krwawienie]
 
 ## Kwestie E.G.O
 
-- **Aktywacja E.G.O:** Galopuj, Rosynant! Sprawiedliwość zwycięży!
-- **Aktywacja E.G.O:** Naprzód, Rosynant! Raz za razem, dopóki sen nie znajdzie się w naszym zasięgu!
-- **Aktywacja E.G.O:** Weź i to na dokładkę!
-- **Aktywacja E.G.O:** Ho! Porazę ich wszystkich prądem!!!
-- **Aktywacja E.G.O:** Pozdrowienia!!!!!! Zaklinam cię, byś spróbował tej zupy!!!!
-- **Aktywacja E.G.O:** Teraz, wypowiedzmy życzenia! Życzę, by ten kamień uderzył cię celnie i chętnie!
-- **Aktywacja E.G.O:** Jaki kolor dostrzegają twe oczy w tej elektrycznej iskrze?!
-- **Aktywacja E.G.O:** Nasiąknięty krwią wszystkich... tak...! Kwitnij w euforii, kwitnij! O, kwitnij!
-- **Aktywacja E.G.O:** Heheh! Pełen jesteś życzeń... Które z nich pragniesz widzieć spełnione?!
-- **Aktywacja E.G.O:** *Arcana Slave!*
-- **Aktywacja E.G.O:** Słuchaj mnie, ty, co jesteś błękitniejszy niż sprawiedliwość i bardziej szkarłatny niż miłość…
-- **Aktywacja E.G.O:** W imię tych zakopanych w przeznaczeniu…
-- **Aktywacja E.G.O:** Składam tę przysięgę światłu.
-- **Aktywacja E.G.O:** Dostrzeż plugawe istoty, które stają przed nami…
-- **Aktywacja E.G.O:** Niech twoja siła złączy się z moją, byśmy mogli ofiarować wszystkim potęgę miłości…
-- **Aktywacja E.G.O:** Przegrałeś! A zasady to zasady... Więc natychmiast oddaj swe ramię!
-- **Korozja E.G.O:** …Zgnieć ich.
-- **Korozja E.G.O:** Ewerrgh… S—Skosztuj odrobinę…
-- **Korozja E.G.O:** Musisz życzyć... z całego serca... Inaczej... nieszczęście... spadnie na ciebie...
-- **Korozja E.G.O:** Proszę, przestań... przestań mi zabierać rzeczy...
-- **Korozja E.G.O:** Nie znacie naszego pragnienia! Wezmę waszą krew, jeśli muszę... i... i rozkwitnie... jej szkarłat coraz głębszy!
-- **Korozja E.G.O:** Huuh... nadzieje, pożądania, wszystkie te udręki zostaną złamane...! A ja wyzwolę cię spod ich jarzma!
-- **Korozja E.G.O:** Do plugawych istot, które stają na mojej drodze…
-- **Korozja E.G.O:** Nngh... istoty, które nie są ani dobre, ani złe, istoty, które zasługują na usunięcie...
-- **Korozja E.G.O:** Ukażę im wielką potęgę miłości…
-- **Korozja E.G.O:** Hah. Nic z tego nie ma znaczenia.
-- **Korozja E.G.O:** Ktoś musi wcielić się w rolę łotrzyka. I to jesteś ty.
-- **Korozja E.G.O:** Jestem wybrana… Nie jestem jak wy… Jestem inna!!!
-- **Korozja E.G.O:** Przyjaciel! Przyjaciel przyszedł! Patrz, ja... ja pokażę nożyczki, a ty co wybierasz?
+- **Aktywacja E.G.O:** Gnaj, Rosynancie! Sprawiedliwość zwycięży!
+- **Aktywacja E.G.O:** Gnajmy, Rosynancie! Raz za razem, aż sięgniemy marzenia!
+- **Aktywacja E.G.O:** Przyjmijże i to!
+- **Aktywacja E.G.O:** Ha! Wszystkich przypiekę piorunem!!!
+- **Aktywacja E.G.O:** Hej, ty!!!!!! Skosztujże zupy, nim odejdziesz!!!!
+- **Aktywacja E.G.O:** Nuże, pomódlmy się! Niechaj ten kamień ochoczo w ciebie trafi!
+- **Aktywacja E.G.O:** Jakiej barwy jest ta elektryczna iskra… w twych oczach?!
+- **Aktywacja E.G.O:** Chłonąc bez końca wszelką krew… tak…! Kwitnij w zachwycie, kwitnij, kwitnij!
+- **Aktywacja E.G.O:** Hu, hu! Spośród tych niezliczonych życzeń… któreż pragniesz spełnić?!
+- **Aktywacja E.G.O:** Arcana Slave!
+- **Aktywacja E.G.O:** Ty, coś błękitniejszy nad sprawiedliwość, ty, coś czerwieńszy nad miłość,
+- **Aktywacja E.G.O:** na imię twe, w przeznaczeniu pogrzebane,
+- **Aktywacja E.G.O:** przysięgam tu oto na światło:
+- **Aktywacja E.G.O:** tym nienawistnym bytom, co drogę nam zastępują,
+- **Aktywacja E.G.O:** złączywszy moc moją i twoją, ukażemy wielką potęgę miłości…
+- **Aktywacja E.G.O:** Przegrałeś! Reguły to reguły… nuże, dawajże tu to ramię!
+- **Korozja E.G.O:** …Zmiażdżyć.
+- **Korozja E.G.O:** Bleee… z-zjedz…
+- **Korozja E.G.O:** Żarliwie… módl się… bo inaczej… spotka cię nieszczęście…
+- **Korozja E.G.O:** Nie odbieraj mi… już niczego…
+- **Korozja E.G.O:** Nie znacie naszego pragnienia! Spiję choćby waszą krew… i rozkwitnę… jeszcze… jeszcze czerwieniej!
+- **Korozja E.G.O:** Uff… Nadzieje, żądze, wszelkie strapienia skruszę…! I wyzwolę cię!
+- **Korozja E.G.O:** O nienawistny bycie, co drogę mi zastępujesz…
+- **Korozja E.G.O:** Kh… Ty, coś ni dobrem, ni złem, co zniknąć winno…
+- **Korozja E.G.O:** Wielką potęgę miłości…
+- **Korozja E.G.O:** Ha. Po co to wszystko.
+- **Korozja E.G.O:** Ktoś musi być czarnym charakterem. I tym kimś jesteś ty.
+- **Korozja E.G.O:** Zostałam wybrana… Nie jestem taka jak wy, jestem inna!!!
+- **Korozja E.G.O:** Przyjaciel! Przyjaciel przyszedł! No, to… p-pokażę nożyce…! A ty co pokażesz?!

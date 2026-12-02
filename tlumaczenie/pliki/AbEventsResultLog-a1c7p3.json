@@ -1,46 +1,39 @@
 {
   "entries": {
     "dataList[id=837601_failure_1_1].content": {
-      "pl": "Grzesznik {0} <color=#e30000>otrzymuje obrażenia równe 15% swoich maks. PŻ</color>",
+      "pl": "Grzesznik {0} otrzymuje <color=#e30000>obrażenia równe 15% maks. HP</color>",
       "kr_sha256": "da9d5a270b96bfa2a01650e435e7a6cc39e3f19221ef66b4a89b49ec13351f16",
-      "en_sha256": "981985f25f177fb67f4c69be227849d3fc6cc64eaf76e94d64870fbc96c15124",
-      "origin": "ai"
+      "en_sha256": "981985f25f177fb67f4c69be227849d3fc6cc64eaf76e94d64870fbc96c15124"
     },
     "dataList[id=837601_failure_1_2].content": {
-      "pl": "Łowczyni Róż zyskuje <color=#f8c200>3 Wzrosty Poziomu Ataku i 3 Wzrosty Poziomu Obrony</color>",
+      "pl": "Łowczyni Róż otrzymuje <color=#f8c200>3 Wzrostu Poziomu Ataku i 3 Wzrostu Poziomu Obrony</color>",
       "kr_sha256": "10ba0bd6d1eb16a8c307685ddaa33e6545044ff30a7f4392269e885cb4b5109c",
-      "en_sha256": "ef35f1e8f43a7b960d99f6b5eff685b130e1e71e6cf72e0fd13642a450b3ba0d",
-      "origin": "ai"
+      "en_sha256": "ef35f1e8f43a7b960d99f6b5eff685b130e1e71e6cf72e0fd13642a450b3ba0d"
     },
     "dataList[id=837601_success_1_1].content": {
-      "pl": "Łowczyni Róż zyskuje <color=#e30000>3 Spadki Poziomu Ataku i 3 Spadki Poziomu Obrony</color>",
+      "pl": "Łowczyni Róż otrzymuje <color=#e30000>3 Spadku Poziomu Ataku i 3 Spadku Poziomu Obrony</color>",
       "kr_sha256": "8aff05027070983f4d4c2aa6307bc678bee1dd476f2c0525cb77b4ea0c8cbc0a",
-      "en_sha256": "6836f9107a3cf045b6b9e7cc54ddeee5c097e1d806d96cc798ed766af850cca1",
-      "origin": "ai"
+      "en_sha256": "6836f9107a3cf045b6b9e7cc54ddeee5c097e1d806d96cc798ed766af850cca1"
     },
     "dataList[id=837601_success_1_2].content": {
-      "pl": "Łowczyni Róż zyskuje <color=#e30000>3 Spadki Poziomu Ataku i 3 Spadki Poziomu Obrony</color>",
+      "pl": "Łowczyni Róż otrzymuje <color=#e30000>3 Spadku Poziomu Ataku i 3 Spadku Poziomu Obrony</color>",
       "kr_sha256": "8aff05027070983f4d4c2aa6307bc678bee1dd476f2c0525cb77b4ea0c8cbc0a",
-      "en_sha256": "6836f9107a3cf045b6b9e7cc54ddeee5c097e1d806d96cc798ed766af850cca1",
-      "origin": "ai"
+      "en_sha256": "6836f9107a3cf045b6b9e7cc54ddeee5c097e1d806d96cc798ed766af850cca1"
     },
     "dataList[id=837901].content": {
       "pl": "<color=#ebcaa2>Wszyscy Grzesznicy</color> <color=#fe4b48>otrzymują {0} obrażeń Poczytalności</color>",
       "kr_sha256": "f54a98cfc30831ee02c6920278745773257181d2cad68789ff49114c59cc084b",
-      "en_sha256": "f03ee7bd10d7539fcbb894e19513dd3bc53b4da0ef206bf543f19180d8328ffe",
-      "origin": "ai"
+      "en_sha256": "f03ee7bd10d7539fcbb894e19513dd3bc53b4da0ef206bf543f19180d8328ffe"
     },
     "dataList[id=837902_1].content": {
-      "pl": "<color=#ebcaa2>[{0}]</color> <color=#e30000>otrzymuje {1} obrażeń PŻ</color> oraz <color=#80c9ff>odzyskuje {2} Poczytalności</color>",
+      "pl": "<color=#ebcaa2>Grzesznik [{0}]</color>: <color=#e30000>{1} obrażeń HP</color>, <color=#80c9ff>+{2} Poczytalności</color>",
       "kr_sha256": "12246aeb7f8fdfc46f87a0540ce5acf4797434f66934be29dff9fb2fcc36b008",
-      "en_sha256": "94f9231e10660a3c98ac5eb5660c9eaca4fd00645bc6739d0d556789713897d7",
-      "origin": "ai"
+      "en_sha256": "94f9231e10660a3c98ac5eb5660c9eaca4fd00645bc6739d0d556789713897d7"
     },
     "dataList[id=837902_2].content": {
-      "pl": "<color=#ebcaa2>[{0}]</color> zyskuje %{2} [{1}]/% co turę",
+      "pl": "<color=#ebcaa2>[{0}]</color> co turę otrzymuje %[{1}] {2}/%",
       "kr_sha256": "1df44d5a67e2e05ea46d85cad4143e4693290c7a40e660fb77522f3b18a05b8b",
-      "en_sha256": "08f94ea9998d9266f1b253223f74eb957a502dd07dff690fbdad431e50e2092d",
-      "origin": "ai"
+      "en_sha256": "08f94ea9998d9266f1b253223f74eb957a502dd07dff690fbdad431e50e2092d"
     }
   }
 }

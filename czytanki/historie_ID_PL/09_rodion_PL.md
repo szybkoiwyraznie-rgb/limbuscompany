@@ -64,109 +64,109 @@ Po czym trochę się porozciągało i zwróciło do pozostałych:
 
 ## Szefowa Warsztatu Różanego Klucza: historia Rodion — Szef Warsztatu Różany Klucz
 
-**Rodion** (*Rosespanner Workshop*): Alright... I'm going all in~ Come at me if you can!
-Amidst the sounds of keyboards, flapping papers, and voices...
-Sounded a song too cheery for an Office like this place.
-**Rodion:** Yes...! That's what I'm talking about~
-The child looks thrilled and enthused, unlike everyone else whose brows are furrowed.
-On her screen is an online casino game that is said to be pretty popular on the side of the Backstreets where the child's Office is.
-The child seems to be deeply into this game lately.
-**Rodion:** Alright... I just need one good card...
-**Concerned Employee** (*Rosespanner Workshop*): Um, boss...
-**Rodion:** ...Huh? I'm trying to focus here, can it wait a bit?
-**Concerned Employee:** It can't wait. I need you to check this...
-Could that be the child's subordinate? Speaking to the child with a rather grumpy voice, the employee held a stack of paper in their arms.
-**Rodion:** Bah, c'mon...
-**Concerned Employee:** Here, I've got five days' worth of documents awaiting your approval. Read them quickly, and...
-**Rodion:** HERE IT IS!!!!!!
-...The scream silenced the various noises that had filled the Office for a second.
-**Rodion:** I've got it, I've got the thing! Check this out, babe! Royal. Straight. Flush!
-**Concerned Employee:** ...What's that?
-**Rodion:** You wanna know? That's the sound of three months' salary for everyone here rolling into my account!
-**Rodion:** Aighty~ Listen up, everybody! I just...
-No one in the Office pays attention to the child, but she goes on anyway.
-...The employee next to her whose patience was reaching its limit also went on.
-**Concerned Employee:** Boss! The work isn't going anywhere without your stamp on the papers! You need to work!
-**Rodion:** Yeesh, you're loud! Why are you like that~
-The child finally turned to face the nagging employee.
-**Rodion:** Lemme see... Approvals? You know I approve 'em most of the time, don't you? I even gave you my stamp!
-**Concerned Employee:** Still, there are procedures to...
-**Rodion:** Meh, what good are procedures in our teeny tiny workshop? We have to outsource everything 'cause we don't have the space for it!
-**Rodion:** And I gotta say... You think I'm not working? I'm the one who's bringing in the jobs, y'know~
-**Concerned Employee:** ...And those jobs are piling up on our desks.
-**Rodion:** That's not the rep's job to care~ Counting on my lovely staff, I am~
-**Concerned Employee:** ……
-**Rodion:** And also, I've never once had any of your salaries in arrears! Ain't I doing enough?
-Still, if we go on like this...
-**Rodion:** Ope, it's time for outdoor work. Aight, make way for the boss~ I'm about to get some work done as you so pleaded!
-Leaving behind the stunned employee, the child stormed out.
-...People have different definitions of what makes a good leader.
-To that employee, at least, the child must seem totally inept.
-And yet…
-**Rodion:** Huzzah~!
-The child was undoubtedly excellent at her "outdoor work".
-Thanks to her superb ability to "tune up", her workshop has never been left wanting for work...
-And her roguish magnetism made it that much easier to expand the workshop's customer base. She climbed to the seat of the representative because she was capable.
-A diamond rolling on a mudhill is still a diamond, as they say.
-**Rodion:** Aight... That's a wrap for this one... Haah, I need jobs with better pay...
-The child didn't want to care about the details, but she wanted her Office to grow nonetheless...
-To that end, she kept searching and searching for leads on juicy jobs.
-Perhaps the effort has paid off.
-**Rodion:** Oh? K Corp... A request from the Nest?
-**Rodion:** ...Hunh, this one's a request for "scrapping", not tuning up... Hm, guess it's time for a bit of a workout~
-It looks like the child has run into one hell of a job.
+**Rodion** (*Warsztat Różany Klucz*): No to… va banque~ No dalej, dawaj!
+Wśród stukotu klawiatur, szelestu przewracanych kartek i gwaru rozmów…
+…rozbrzmiewała wesoła piosenka, jakiej trudno by się spodziewać w biurze.
+**Rodion:** O to chodzi…! Ładnie się ułożyło~
+W przeciwieństwie do innych, którzy marszczą czoła, dziecko ma minę rozradowaną i podekscytowaną.
+Kasynowa gra online, która podobno jest ostatnio modna w Zaułkach, gdzie mieści się biuro dziecka.
+Od jakiegoś czasu dziecko najwyraźniej całkiem w niej przepadło.
+**Rodion:** Dobra… jeszcze tylko jedna dobra karta…
+**Concerned Employee** (*Warsztat Różany Klucz*): Przepraszam, szefowo…
+**Rodion:** …Hę? Teraz się skupiam, nie może być później?
+**Concerned Employee:** Nie może być później. Musi pani to przejrzeć…
+Może to ktoś z podwładnych dziecka? Osoba, która wołała je lekko nadąsanym głosem, trzymała w objęciach naręcze papierów.
+**Rodion:** Ech, no weź…
+**Concerned Employee:** Proszę, tu zaległe dokumenty do podpisu z 5 dni. Niech pani szybko przeczyta i…
+**Rodion:** JEST!!!!!!
+…Na moment cały gwar wypełniający biuro ucichł jak nożem uciął.
+**Rodion:** Jest, mówię ci, jest! Złotko, patrz no! Royal. Straight. Flush!
+**Concerned Employee:** …A co to jest?
+**Rodion:** Co to jest? To, że trzymiesięczne pensje wszystkich tutaj właśnie wpłynęły mi na konto!
+**Rodion:** No~ Posłuchajcie wszyscy! Przed chwilą…
+Nikt w biurze nie słucha dziecka, ale ono się tym nie przejmuje.
+…Podobnie jak osoba, której cierpliwość właśnie się wyczerpała.
+**Concerned Employee:** Szefowo! Bez podpisów robota stoi! Trzeba pracować!
+**Rodion:** Ojej, nie krzycz tak! O co ci w ogóle chodzi~
+Dopiero wtedy dziecko odwróciło się do kogoś, kto je tak poganiał.
+**Rodion:** No pokaż… Podpisy? Przecież wiesz, że prawie nigdy niczego nie odrzucam. Dałam ci pieczątkę, nie?
+**Concerned Employee:** Ale procedury…
+**Rodion:** Ech, jakie procedury w warsztaciku wielkości pudełka zapałek? I tak nie mamy gdzie pracować, to wszystko zlecamy na zewnątrz!
+**Rodion:** A poza tym… że niby ja nie pracuję? Przecież to ja przynoszę zlecenia z zewnątrz~
+**Concerned Employee:** …I te zlecenia leżą i się piętrzą, bo nie ma kto ich robić.
+**Rodion:** Tym się szefowa nie zajmuje~ Szefowa ufa wam, moi mili~
+**Concerned Employee:** …
+**Rodion:** A poza tym nigdy nie spóźniłam się wam z wypłatą! To chyba wystarczy, nie?
+Mimo to, jeśli tak dalej pójdzie…
+**Rodion:** Ach, czas na robotę w terenie. No~ Z drogi~ Tak jak mówisz, złotko, szefowa idzie popracować!
+Zostawiwszy osłupiały personel samemu sobie, dziecko wybiegło za drzwi.
+…Każdy ma inne wyobrażenie o tym, jak powinien wyglądać porządny szef.
+Ale przynajmniej w oczach tej jednej osoby dziecko jest szefem kompletnie do niczego.
+Ale…
+**Rodion:** Hop-siup~!
+Za to w “pracy w terenie” dziecko było naprawdę świetne.
+Od początku wielu ludzi szukało go ze względu na wyjątkowy talent do “ulepszania”…
+…a do tego miało dar zjednywania sobie ludzi bez cienia skrępowania, więc mnożyło kontrahentów i w końcu doszło aż do stanowiska szefa.
+Złoto i w błocie się świeci, jak to mówią.
+**Rodion:** No… z tym zleceniem koniec… Ech, nie ma czegoś, co lepiej płaci…
+Dziecko nie znosiło zawracać sobie głowy szczegółami, ale bardzo chciało, żeby jego biuro rosło…
+…więc pilnie wyszukiwało informacji o nowych zleceniach.
+Może właśnie dzięki temu…
+**Rodion:** O? K Corp.… zlecenie z Gniazda?
+**Rodion:** …Ee, ale to nie zlecenie na ulepszenie, tylko na “złomowanie”… Hm, trzeba będzie się trochę rozruszać~
+Wygląda na to, że dziecko znalazło sobie nie lada robotę.
 
 ## Południowa Sekcja 5 Stowarzyszenia Zwei: historia Rodion
 
-**Rodion** (*Zwei Section 5*): Hello~?
-**Heathcliff** (*Zwei Section 5*): …….
-**Rodion:** I'm talking to you, Heathcliff.
-**Heathcliff:** ...What.
-It's a bright, sunny day in the City.
-The child sat on a bench, wearing a pair of pitch black sunglasses.
-Next to her was another child, totally confident that he didn't look suspicious in the slightest.
-**Rodion:** Do you seriously think you don't look suspicious with the way you're acting?
-**Heathcliff:** ...Long as you don't keep bugging me with the prattle. What, there a problem?
-**Rodion:** Yeah, I've got a problem. Who reads both pages of a newspaper like that in this day and age?
-**Heathcliff:** ...Ugh.
-**Rodion:** If you're going to do that, at least stop peeking over the pages.
-**Rodion:** You're going to scare our VIP away, 'kay?
-The child sighed deeply, belittling her coworker.
-The two children were conducting a covert mission. Specifically, it was 'appointed-persons protection', one of the Zwei's job categories.
-It's a well-known fact that the Zwei Association specializes in client protection, but their exact methodology isn't so public.
-Covert supervision was one of those methodologies: a service for people who want protection without interruption to their daily lives.
-**Rodion:** Haah... Won't something please happen? Just dawdling here is starting to get boring.
-However, the child appears rather disgruntled.
-Understandably so, as she was assigned an appointed-persons protection job only because of her proclivity to act naturally in unfamiliar circumstances...
-Not because this was what she wanted to do per se.
-**Rodion:** Ugh... I should've picked a different job. But this looked so cool on paper...
-...Perhaps the child wasn't entirely free of fault.
-**Heathcliff:** …Hold on, he's on the move.
-**Rodion:** What? He's supposed to faff around there for another hour or... oi!
-The child next to her rose to his feet, crumpling the paper.
-**Rodion:** Woohoo~ Something's finally happening!
-**Heathcliff:** Blimey, speak of the devil...
-An excited child and a frustrated child...
-The duo subtly strode up behind the VIP.
-**Shady Dealer** (*???*): ...Hey.
-**Clumsy VIP** (*???*): H-Hey?
-**Shady Dealer:** You really don't get what's going down, do you?
-**Shady Dealer:** Look, I'm threatening you right now, got it~?
-**Clumsy VIP:** W-What in the? I'm just here to meet someone for the contract payment...
-**Shady Dealer:** Meet someone? More like greet my blade. Now, say hello!
-**Clumsy VIP:** A—Ahh...
-**Rodion:** Alright, hold your horses!
-A heavy thwack echoed through the narrow alley.
-**Clumsy VIP:** W—Who are?! Ah… The Zwei?
-**Rodion:** Yep~ Haven't seen each other since we signed the contract, eh?
-**Clumsy VIP:** Where in the world were you...
-**Rodion:** Listen, can you stick to the routine you told us before~?
-**Rodion:** It's not easy being stealthy around you when you veer off your usual course...
-**Rodion:** Anyways! From this point on, the Zwei's here to protect you!
-**Rodion:** Heath! Get this lout straight outta here~!
-With that, the child stepped in front of the client with her characteristic defensive stance.
-**Rodion:** Alright, who's up next? Come on out!
-Grinning that there was finally something to do.
+**Rodion** (*Zwei Section 5*): Hej~
+**Heathcliff** (*Zwei Section 5*): …
+**Rodion:** Do ciebie mówię, Heathcliff.
+**Heathcliff:** …Czego.
+Słoneczny dzień w Mieście.
+Dziecko siedziało na ławce w czarnych jak smoła okularach przeciwsłonecznych.
+A obok siedziało drugie dziecko, święcie przekonane, że w żadnym razie nie może wyglądać podejrzanie.
+**Rodion:** Naprawdę myślisz, że jak tak siedzisz, to nie wyglądasz podejrzanie?
+**Heathcliff:** …Gdybyś tylko do mnie nie gadała, to pewnie bym nie wyglądał. No co, nie pasuje ci?
+**Rodion:** No, nie pasuje. Kto dziś czyta gazetę, rozkładając ręce na całą szerokość?
+**Heathcliff:** …Ech.
+**Rodion:** Jakbyś jeszcze siedział z nosem w gazecie, to pół biedy. Ale czemu co chwila zerkasz zza niej?
+**Rodion:** Nasz szanowny VIP się wystraszy i zwieje, no?
+Dziecko zbeształo kolegę i westchnęło przeciągle.
+Dwoje dzieci wykonywało zadanie w ukryciu. Konkretnie tak zwaną ochronę osób wyznaczonych, jeden ze sposobów działania Stowarzyszenia Zwei.
+Powszechnie wiadomo, że Stowarzyszenie Zwei zajmuje się ochroną klientów, ale niewielu wie, w jakich dokładnie formach ta ochrona się odbywa.
+Ochrona z ukrycia to jedna z nich. Usługa, można powiedzieć, dla ludzi, którzy potrzebują ochrony, ale nie chcą, by ktoś wkraczał w ich codzienność.
+**Rodion:** Haa… Niech się coś wydarzy~ Takie kiszenie się w miejscu jest strasznie nudne.
+Ale dziecko wygląda, jakby było mu to nie w smak.
+Nic dziwnego, bo ochronę osób wyznaczonych powierzono mu tylko dlatego, że umie udawać i wszędzie się wkręcić…
+…a wcale nie dlatego, że samo tego chciało.
+**Rodion:** Ech… Trzeba było wtedy powiedzieć, że wolę inną robotę. Wydawało się takie fajne…
+…Chyba jednak dziecko nie jest tu całkiem bez winy.
+**Heathcliff:** …Zaraz, ten typ się rusza?
+**Rodion:** Co? Miał tam jeszcze z godzinę się obijać… O!
+Dziecko obok w mgnieniu oka zmięło gazetę i wstało.
+**Rodion:** Hura~ Wreszcie coś się dzieje!
+**Heathcliff:** Cholera, wykrakałaś, serio…
+Jedno dziecko podekscytowane, drugie poirytowane…
+Oboje niepostrzeżenie przyspieszyli i przykleili się do VIP-a.
+**Shady Dealer** (*???*): …Ej.
+**Clumsy VIP** (*???*): E-ej?
+**Shady Dealer:** Ty dalej nie łapiesz?
+**Shady Dealer:** Właśnie cię szantażuję, kapujesz~
+**Clumsy VIP:** C-co takiego? Przecież to miało być spotkanie w sprawie płatności za umowę…
+**Shady Dealer:** Spotkanie, a jakże, z moim ostrzem. No, przywitaj się.
+**Clumsy VIP:** Y-yyy…
+**Rodion:** Dość tego!
+W wąskim zaułku rozległo się potężne, głuche uderzenie.
+**Clumsy VIP:** K-kto?! Ach… Zwei?
+**Rodion:** Tak~ Pierwszy raz się widzimy od podpisania umowy, prawda?
+**Clumsy VIP:** Gdzie wy się podziewaliście…
+**Rodion:** Niedobrze, jak ruchy aż tak odbiegają od planu, który nam podano~
+**Rodion:** Trudno się trzymać w pobliżu tak, żeby nikt nie zauważył…
+**Rodion:** W każdym razie! Od tej chwili ochronę zapewnia Zwei~
+**Rodion:** Heath! Sprzątnij mi tego bezczelnego zbója~
+Mówiąc to, dziecko stanęło przed klientem w charakterystycznej postawie obronnej.
+**Rodion:** No, gdzie reszta? Wyłazić!
+Szczerząc się z radości, że wreszcie coś się dzieje.
 
 ## Południowa Sekcja 4 Stowarzyszenia Dieci: historia Rodion
 
@@ -322,7 +322,7 @@ Embezzlement is a common practice among the lower-ranking, underpaid Collection 
 They fine people for more than they owe, and take the surplus time for themselves.
 Most Citizens of T Corp. already know this, but they simply allow it to happen because they don't want to risk beefing with a Collector, which is usually more trouble than it's worth.
 **Rodion:** Besides, you should consider yourself lucky that it's me you're dealing with. The other guys would've tried to rip you off for ten hours per item or something ridiculous like that.
-**Backstreets Inventor:** …….
+**Backstreets Inventor:** …
 **Rodion:** Hey, hands off the timepiece.
 The child quickly stopped the inventor from reaching the timepiece hanging from his waist.
 Even the time-rich can't immediately make use of the abundance of time they have within the same day...
@@ -493,7 +493,7 @@ It's going to be so... beautiful...
 I see a small group of people fleeing, navigating past the bodies growing cold and stiff.
 But it won't matter. Don't they know that there's no getting away from the snakes?
 **Fearful Villager** (*Jia Family*): Gaaaaah!
-**Rodion** (*Heishou Pack - Si Branch*): …….
+**Rodion** (*Heishou Pack - Si Branch*): …
 While it is not as deadly as the Night in the Backstreets, the nighttime of Hongyuan is when various grievances and resentments come to light and clash.
 Maybe that's why...
 Nighttime is when those who harass and bully vendors and merchants during daytime then tremble and fall on the dirt to scurry under their desks.
@@ -534,7 +534,7 @@ Now that I'm thinking about it, my lord probably didn't know for sure that there
 There wouldn't have been that awkwardly worded clause if he did. He would've just told me to kill the child.
 He must've sent a Heishou for this job... as a warning.
 A warning to others that he shouldn't even hear rumors of something like this.
-**Rodion:** …….
+**Rodion:** …
 **Dziecko:** Nngh...
 **Rodion:** Well, I see how it is.
 **Rodion:** If the lord's gonna get me outta here... well, he can't afford to use us snakes for the big missions, right?
@@ -600,11 +600,11 @@ I'm so cold.
 Clack, clack.
 The child's footsteps alone exude a crushing sense of melancholy.
 Every step insidiously seems to convey these distracting thoughts and palpable dissatisfaction to the very hallways of the Welfare Team.
-**Rodion** (*Welfare Team Agent*): …….
+**Rodion** (*Welfare Team Agent*): …
 This sensation becomes even more blatant, more invasive, when she passes the once-familiar and frequented Containment Unit.
 'Why wasn't I chosen? Why didn't you choose me?' the resentful heart seems to convey.
 **Tactless Employee** (*Welfare Team Agent*): Heya, Miss Rodion. Another busy day, huh?
-**Rodion:** …….
+**Rodion:** …
 **Tactless Employee:** Miss Rodion?
 **Rodion:** Eh? Ah! H-heya. Sorry, I was uh... thinking about something. Ha ha.
 **Tactless Employee:** Are you sure you're okay? I heard you've been pulling a lot of all-nighters lately.
@@ -613,7 +613,7 @@ This sensation becomes even more blatant, more invasive, when she passes the onc
 **Rodion:** Even the Sephirot have to answer to someone, you know. It's entirely up to the manager to decide which Abnormality we get to work on.
 **Tactless Employee:** That's... true.
 **Tactless Employee:** I've got the opposite problem. I kept getting assigned to the same Abnormality over and over again... and it wasn't even that interesting. Most of the time, she just doesn't say anything or just whines and moans, so I'm usually the one who has to talk.
-**Rodion:** …….
+**Rodion:** …
 **Tactless Employee:** And whenever she did say something, it just never made any sense, you know? Saying stuff like she used to be a... a...
 **Rodion:** A Knight.
 **Tactless Employee:** Ooh, yeah, right!
@@ -840,7 +840,7 @@ But then it hits me—beneath all of it, there's just a single thing I actually 
 Because keeping it in will hurt more than what's waiting for us.
 I swallow whatever migraine meds I had on me, the same meds I'd been saving so I could guzzle some goddamn wine down my throat tonight, and finally say the words I never got to say.
 **Rodion:** Merry Christmas.
-**Commander:** …….
+**Commander:** …
 **Commander:** Thank you for your service, Rodion.
 **Commander:** Merry Christmas.
 
@@ -1392,16 +1392,16 @@ There was a nail, made of bone, embedded in the scissors... and only then did I 
 | 10902 | Wakashu Klanu Kurokumo: historia Rodion | PL |
 | 10903 | Zastępca kierownika LCCB: historia Rodion | PL |
 | 10904 | Średni Młot N Corp.: historia Rodion | PL |
-| 10905 | Szefowa Warsztatu Różanego Klucza: historia Rodion | EN (fallback) |
-| 10906 | Południowa Sekcja 5 Stowarzyszenia Zwei: historia Rodion | EN (fallback) |
+| 10905 | Szefowa Warsztatu Różanego Klucza: historia Rodion | PL |
+| 10906 | Południowa Sekcja 5 Stowarzyszenia Zwei: historia Rodion | PL |
 | 10907 | Południowa Sekcja 4 Stowarzyszenia Dieci: historia Rodion | EN (fallback) |
 | 10908 | Dyrektor Południowej Sekcji 4 Stowarzyszenia Liu: historia Rodion | EN (fallback) |
-| 10909 | P10909 | EN (fallback) |
+| 10909 | P10909 | PL |
 | 10910 | P10910 | EN (fallback) |
 | 10911 | P10911 | EN (fallback) |
 | 10912 | P10912 | PL |
-| 10913 | P10913 | EN (fallback) |
-| 10914 | P10914 | EN (fallback) |
+| 10913 | P10913 | PL |
+| 10914 | P10914 | PL |
 | 10915 | P10915 | EN (fallback) |
 | 10916 | P10916 | EN (fallback) |
 | 10917 | P10917 | EN (fallback) |

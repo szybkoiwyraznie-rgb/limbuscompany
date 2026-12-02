@@ -1,184 +1,154 @@
 {
   "entries": {
     "dataList[id=816601].behaveDesc": {
-      "pl": "Z kim mam iść?",
+      "pl": "Z kim pójść, żeby to coś dało?",
       "kr_sha256": "2d21ad5212d329106e44b65bb68c854a1693598b409a69db911a9b07424f739c",
-      "en_sha256": "5f09fda91ec97306379ea1ebc7d042529d7dc4cc5b4ded6c5aebc0db4c1b3634",
-      "origin": "ai"
+      "en_sha256": "5f09fda91ec97306379ea1ebc7d042529d7dc4cc5b4ded6c5aebc0db4c1b3634"
     },
     "dataList[id=816601].eventDesc": {
-      "pl": "Heathcliff, Pogrążony w Żałobie, drży i chwiejnie się kołysze.\nCo to za ciecz sącząca się z jego ust? Krew... czy łzy pełne smutku?\n... To może być nasza szansa, by przekazać Heathcliffowi coś ważnego.",
+      "pl": "Heathcliff o Rozdartym Sercu otrząsa się z parsknięciem i chwieje na nogach.\nCiecz, która spływa mu z pyska… to krew czy łzy pełne smutku?\nMoże teraz uda się coś Heathcliffowi przekazać.",
       "kr_sha256": "3d89608393ac0095d3938b928f2fc723dcd9df082157edfcd16d02db4bcd92f3",
-      "en_sha256": "4ca82167d817036b5af353e47f815a86f9b86093c7ceecea687f6213b2d98ae1",
-      "origin": "ai"
+      "en_sha256": "4ca82167d817036b5af353e47f815a86f9b86093c7ceecea687f6213b2d98ae1"
     },
     "dataList[id=816601].failureDesc[#0]": {
-      "pl": "Podeszedłem do Heathcliffa, mając [{0}] u swego boku.\n\n\"<Heathcliffie.>\"\n\nOstrożnie próbuję z nim rozmawiać, lecz on cofa się, jakby obawiał się czegoś przerażającego.\n\n... Może mój głos do niego nie dociera.\n\nProszę Grzesznika {0}, by przekazał Heathcliffowi moje słowa.\n\n\"<Nie mogę współczuć wszystkiemu, co przeszedłeś. Nie mam takiego doświadczenia...>\"\n\n\"<... Ale wiem jedno: te działania nic nie zdejmią z twej agonii.>\"\n\n\"...!!!!\"\n\nNagle wyrywa się z niego żałobny lament.\n\nMoże moje słowa nie zostały zrozumiane, a może po prostu sypnęłem solą na jego rany.\n\nTen boleczny krzyk zdaje się przeszywać nasze serca. Moje i Grzeszników...",
+      "pl": "Razem z Grzesznikiem {0} podchodzę do Heathcliffa o Rozdartym Sercu.\n\n“<Heathcliff.>”\n\nOstrożnie się odzywam, ale on kuli głowę, jakby stał przed czymś strasznym.\n\n…Może mój głos do niego nie dociera.\n\nProszę Grzesznika {0} o przekazanie mu moich słów.\n\n“<Nie umiem wczuć się w całą twoją przeszłość…>”\n\n“<ale wiem przynajmniej, że to, co robisz, nie ukoi twojego bólu.>”\n\n“…!!!!”\n\nNagle wyrywa się z niego żałosny płacz.\n\nNie dotarło, co mówiłem? Czy tylko na siłę rozdrapałem mu ranę?\n\nTen rozdzierający płacz wbija się boleśnie we mnie i w Grzeszników…",
       "kr_sha256": "eac4ddda06a92867f36b2d066586340bb5b0700762f8e7fa287bf80fd8a75755",
-      "en_sha256": "b509e5a87c56ce4e38eb22bde8896791bb6c5f223ef79ffbb85bebd065009bf3",
-      "origin": "ai"
+      "en_sha256": "b509e5a87c56ce4e38eb22bde8896791bb6c5f223ef79ffbb85bebd065009bf3"
     },
     "dataList[id=816601].successDesc[#0]": {
-      "pl": "Podeszedłem do Heathcliffa, mając [{0}] u swego boku.\n\n\"<Heathcliffie.>\"\n\nOstrożnie próbuję z nim rozmawiać, lecz on cofa się, jakby obawiał się czegoś przerażającego.\n\n... Może mój głos do niego nie dociera.\n\nProszę Grzesznika {0}, by przekazał Heathcliffowi moje słowa.\n\n\"<Nie mogę współczuć wszystkiemu, co przeszedłeś. Nie mam takiego doświadczenia...>\"\n\n\"<... Ale wiem jedno: te działania nic nie zdejmią z twej agonii.>\"\n\nMoże owe słowa na coś u niego wpłynęły.\n\nHeathcliff, Pogrążony w Żałobie, wił się i cichutko warczał, jakby coś wewnątrz go boleło.\n\nNie wiem, czy to mu pomogło, czy tylko sypnęliśmy solą na jego rany, ale...\n\n... podnosi się na nogi. Na pewno to jeszcze nie koniec.",
+      "pl": "Razem z Grzesznikiem {0} podchodzę do Heathcliffa o Rozdartym Sercu.\n\n“<Heathcliff.>”\n\nOstrożnie się odzywam, ale on kuli głowę, jakby stał przed czymś strasznym.\n\n…Może mój głos do niego nie dociera.\n\nProszę Grzesznika {0} o przekazanie mu w moim imieniu tego, co chcę powiedzieć.\n\n“<Nie umiem wczuć się w całą twoją przeszłość…>”\n\n“<ale wiem przynajmniej, że to, co robisz, nie ukoi twojego bólu.>”\n\nCzy te słowa coś zmieniły?\n\nHeathcliff o Rozdartym Sercu wije się, jakby coś go w środku kłuło, i charczy.\n\nCzy mu to pomogło… czy tylko rozdrapało ranę, nie wiem…\n\nale skoro znów się podnosi, to na pewno jeszcze nie koniec.",
       "kr_sha256": "a7af3fdb0e7b436cb077add1fb4888753202a28ec877bb9adabc539711cdfece",
-      "en_sha256": "1385497edd794302ba947bbb77ee9314e2fbd0a57ad10e6d80cb003ba35401ba",
-      "origin": "ai"
+      "en_sha256": "1385497edd794302ba947bbb77ee9314e2fbd0a57ad10e6d80cb003ba35401ba"
     },
     "dataList[id=816601].title": {
       "pl": "Heathcliff o Rozdartym Sercu",
       "kr_sha256": "8e6040711e34cc14779a0a90fbb63969edf184db7b94712ccde0c4a8d3f836ec",
-      "en_sha256": "858a393fbc4ff220f3df60d5587efc90782d47520a523eb295047c314bd03aea",
-      "origin": "ai"
+      "en_sha256": "858a393fbc4ff220f3df60d5587efc90782d47520a523eb295047c314bd03aea"
     },
     "dataList[id=816602].behaveDesc": {
-      "pl": "Teraz muszę przyjąć w siebie smutek Heathcliffa. Kto pójdzie ze mną?",
+      "pl": "Teraz trzeba przyjąć smutek Heathcliffa. Z kim pójść?",
       "kr_sha256": "1a834ffdd16c9e1f819576c95f11c0e791595e26d4fb553c94076f1c78b39d43",
-      "en_sha256": "17c786f396b4123a38171ee0a9b414a907725b62175d59252a15190d4b6bac50",
-      "origin": "ai"
+      "en_sha256": "17c786f396b4123a38171ee0a9b414a907725b62175d59252a15190d4b6bac50"
     },
     "dataList[id=816602].eventDesc": {
-      "pl": "Heathcliff, Pogrążony w Żałobie, znów osuwa się na ziemię.\n\nŚpierczo dyszy i dziko potrząsa głową. Trudno na to patrzeć.\n\nCiecz wciąż się rozlewa, zbierając na ziemi w małą kałużę.",
+      "pl": "Heathcliff o Rozdartym Sercu znów traci równowagę i osuwa się na ziemię.\n\nDyszy ciężko i bezładnie kręci głową; aż żal patrzeć.\n\nCiecz kapiąca na ziemię zebrała się już w kałużę.",
       "kr_sha256": "a5cb783b2708e60bed9dc18e94dae08766d3d412e9121825de1ca480aaf8230b",
-      "en_sha256": "43ab711997476192dd46bcb62e1f130af004c92013f372f8d1e87620f6b7546a",
-      "origin": "ai"
+      "en_sha256": "43ab711997476192dd46bcb62e1f130af004c92013f372f8d1e87620f6b7546a"
     },
     "dataList[id=816602].failureDesc[#0]": {
-      "pl": "Podeszedłem do Heathcliffa, mając [{0}] u swego boku.\n\n\"<Nie pozwól, by ta nienawiść cię pochłonęła, Heathcliffie.>\"\n\nNie... coś podobnego mówiłem też wtedy, gdy Sinclair niemal się roztopił.\n\nMuszę znaleźć słowa, które naprawdę dotrą do serca Heathcliffa...\n\n\"...!\"\n\nMoże zbyt długo się wahałem.\n\nA może poczuł się zagrożony przez Grzesznika tuż obok mnie, stojącego z dobytą bronią.\n\nHeathcliff, Pogrążony w Żałobie, nagle się podskoczył i przybrał napiętą, agresywną postawę.\n\nMoże słowa już nic tu nie poradzą...",
+      "pl": "Razem z Grzesznikiem {0} raz jeszcze podchodzę do Heathcliffa o Rozdartym Sercu.\n\n“<Nie daj się pożreć tej nienawiści, Heathcliff.>”\n\nCoś podobnego wykrzyczałem już, gdy Sinclair miał się roztopić.\n\nTrzeba czegoś, co naprawdę do niego trafi…\n\n“…!”\n\nZa długo się zastanawiałem?\n\nA może sprowokował go Grzesznik obok, który na wszelki wypadek czekał z wymierzoną bronią?\n\nHeathcliff o Rozdartym Sercu nagle podskoczył i znów przyjął napiętą postawę.\n\nCzyżby słowami nie dało się go już przekonać…",
       "kr_sha256": "152e92039ee0cf73eff844f7a0df6c020b31168c92386b24a5ec3f342970067d",
-      "en_sha256": "af05992a2c6ec23d5681e8493709c6808691c3b0ec5f5f54f42748f4c9d82c60",
-      "origin": "ai"
+      "en_sha256": "af05992a2c6ec23d5681e8493709c6808691c3b0ec5f5f54f42748f4c9d82c60"
     },
     "dataList[id=816602].successDesc[#0]": {
-      "pl": "Znów podeszedłem do Heathcliffa, mając [{0}] u swego boku.\n\n\"<Nie pozwól, by ta nienawiść cię pochłonęła, Heathcliffie.>\"\n\nAch, nie. To nie to...\n\nMuszę znaleźć słowa, które naprawdę dotrą do jego serca.\n\n\"<Wszystko się zmieniło. Ty, ludzie wokół ciebie... to już nie ta przeszłość.>\"\n\n\"<Wciąż możesz się zmienić i jesteś w stanie to zrobić. A obok są i tacy, którzy ci w tym pomogą.>\"\n\n\"<Odkręcę zegar tyle razy, ile potrzebujesz.>\"\n\n\"<Aż w końcu zobaczysz ścieżkę, którą naprawdę masz kroczyć...>\"\n\n... Czyżby nas usłyszał?\n\nPozostaje mi tylko mieć nadzieję, że ten cichy pomruk to dobry znak...",
+      "pl": "Razem z Grzesznikiem {0} raz jeszcze podchodzę do Heathcliffa o Rozdartym Sercu.\n\n“<Nie daj się pożreć tej nienawiści, Heathcliff.>”\n\nNie, nie tak…\n\nTrzeba czegoś, co naprawdę do niego trafi…\n\n“<Ty i ludzie wokół ciebie to już nie to samo, co kiedyś.>”\n\n“<Masz szanse, masz możliwości… i są ludzie, którzy ci pomogą.>”\n\n“<A zegar cofnę tyle razy, ile będzie trzeba.>”\n\n“<Aż zobaczysz drogę, którą masz iść…>”\n\n…Czy to w ogóle do niego dociera?\n\nPozostaje mieć nadzieję, że to ciche charczenie to dobry znak…",
       "kr_sha256": "685325fe10160d51f581f4ea4fed9d03f42d08c205ddbc62c5fba98eac404cf7",
-      "en_sha256": "8e825f52975667fd35c6d0b96dfa23de0720121fdce73f0add54694ccc1838c2",
-      "origin": "ai"
+      "en_sha256": "8e825f52975667fd35c6d0b96dfa23de0720121fdce73f0add54694ccc1838c2"
     },
     "dataList[id=816602].title": {
       "pl": "Heathcliff o Rozdartym Sercu",
       "kr_sha256": "8e6040711e34cc14779a0a90fbb63969edf184db7b94712ccde0c4a8d3f836ec",
-      "en_sha256": "858a393fbc4ff220f3df60d5587efc90782d47520a523eb295047c314bd03aea",
-      "origin": "ai"
+      "en_sha256": "858a393fbc4ff220f3df60d5587efc90782d47520a523eb295047c314bd03aea"
     },
     "dataList[id=817101].behaveDesc": {
       "pl": "Kto zagada do Nelly?",
       "kr_sha256": "e671a5adace68b058e2d6cb460a47e2ca21884a1ab938a30e1e6e2b6de4cdd04",
-      "en_sha256": "7f14aacfec6433330b436d0269a6fb6da26c1409bddbcef667a405091e6be5fb",
-      "origin": "ai"
+      "en_sha256": "7f14aacfec6433330b436d0269a6fb6da26c1409bddbcef667a405091e6be5fb"
     },
     "dataList[id=817101].eventDesc": {
-      "pl": "Przed nami stoi kobieta. Ciało i umysł ma wycieńczone, przytłoczone; tonie w zapomnieniu czasu.",
+      "pl": "Nieruchomo stoi tu ktoś wyniszczony na ciele i duszy, tonący w upływie lat.",
       "kr_sha256": "8e19714d1a0ce9a70f53c557ab603eff5ed7413751c2aadb6671787384e6a1c6",
-      "en_sha256": "f7cf506dde8040b32f10bf9acd6852bce5323a6ebae1bab50327e01063d709ff",
-      "origin": "ai"
+      "en_sha256": "f7cf506dde8040b32f10bf9acd6852bce5323a6ebae1bab50327e01063d709ff"
     },
     "dataList[id=817101].failureDesc[#0]": {
-      "pl": "Grzesznik {0} podszedł do Nelly.\n\nW oczach Nelly płonęło dziwne pragnienie.\n\nMoże to była zazdrość, a może oczekiwanie na coś...\n\n\"Ona...\"\n\n\"Dała mi zwierciadło najpiękniejsze, najbardziej kuszące. Olśniewało jak lśniący manicure.\"\n\nNelly zadrżała, porwana przez niezrozumiałe uczucie, i szepnęła chłodnym, obojętnym głosem.\n\n\"Tam zobaczyłam. Ten... ten rodzaj życia, który został mi wyznaczony.\"\n\nMoże smutek w jej głosie rozproszył {0}.\n\nŁańcuchy, które wyrwały się z walizki Nelly, oplatają całe ciało {0}.\n\nGrzesznik {0} został przybity do balustrady, z odsłoniętymi newralgicznymi punktami.\n\n... Nie pozostaje nam nic innego, jak kontynuować tę walkę.",
+      "pl": "Grzesznik {0} podszedł do Nelly.\n\nZ bliska widać, że jej oczy wypełnia dziwne pragnienie.\n\nWyglądało jak zazdrość, a zarazem jak jakieś wyczekiwanie…\n\n“Ona…”\n\n“Dała mi lustro urzekające jak wymyślny lakier na paznokciach.”\n\nNelly, owładnięta niepojętym uczuciem, zadrżała lekko i wymamrotała chłodnym głosem:\n\n“Zobaczyłam w nim… jakie życie mnie czeka.”\n\nMoże ten żałosny głos sprawił, że i Grzesznik {0} się zawahał.\n\nŁańcuch z torby Nelly oplótł całe ciało Grzesznika {0}.\n\nGrzesznik {0} został przykuty do balustrady, z odsłoniętymi czułymi punktami.\n\n…Chyba nie pozostaje nic innego, jak walczyć dalej.",
       "kr_sha256": "25b5171dd57e20b1188df87ec52114de978970d0a5c0c2e0de9ce2d0aade2943",
-      "en_sha256": "401671dbd5912e460447cdf937a282ecbc28e6b879f2aca3685c68b279497fa9",
-      "origin": "ai"
+      "en_sha256": "401671dbd5912e460447cdf937a282ecbc28e6b879f2aca3685c68b279497fa9"
     },
     "dataList[id=817101].failureDesc[#1]": {
-      "pl": "Grzesznik {0} podszedł do Nelly.\n\nW oczach Nelly płonęło dziwne pragnienie.\n\nMoże to była zazdrość, a może oczekiwanie na coś...\n\n\"Ona...\"\n\n\"Dała mi zwierciadło najpiękniejsze, najbardziej kuszące. Olśniewało jak lśniący manicure.\"\n\nNelly zadrżała, porwana przez niezrozumiałe uczucie, i szepnęła chłodnym, obojętnym głosem.\n\n\"Tam zobaczyłam. Ten... ten rodzaj życia, który został mi wyznaczony.\"\n\nMoże smutek w jej głosie rozproszył {0}.\n\nŁańcuchy, które wyrwały się z walizki Nelly, oplatają całe ciało {0}.\n\n\"Nie chcę już dłużej być przywiązana do ciebie... ani do Panienki. Stało się.\"\n\nGrzesznik {0} został przybity do balustrady, z odsłoniętymi newralgicznymi punktami.\n\n... Nie pozostaje nam nic innego, jak kontynuować tę walkę.",
+      "pl": "Grzesznik {0} podszedł do Nelly.\n\nZ bliska widać, że jej oczy wypełnia dziwne pragnienie.\n\nWyglądało jak zazdrość, a zarazem jak jakieś wyczekiwanie…\n\n“Ona…”\n\n“Dała mi lustro urzekające jak wymyślny lakier na paznokciach.”\n\nNelly, owładnięta niepojętym uczuciem, zadrżała lekko i wymamrotała chłodnym głosem:\n\n“Zobaczyłam w nim… jakie życie mnie czeka.”\n\nMoże ten żałosny głos sprawił, że i Grzesznik {0} się zawahał.\n\nŁańcuch z torby Nelly oplótł całe ciało Grzesznika {0}.\n\n“Już nigdy… nie będę uwiązana do ciebie ani do panienki.”\n\nGrzesznik {0} został przykuty do balustrady, z odsłoniętymi czułymi punktami.\n\n…Chyba nie pozostaje nic innego, jak walczyć dalej.",
       "kr_sha256": "d7718b255a17b37ddd9f08e256bb812e778d8a742974c1b715af27eef9259b4b",
-      "en_sha256": "b8deb4854d5b38af372ff084f0c2e27329b29460710f84044b1843d956085517",
-      "origin": "ai"
+      "en_sha256": "b8deb4854d5b38af372ff084f0c2e27329b29460710f84044b1843d956085517"
     },
     "dataList[id=817101].successDesc[#0]": {
-      "pl": "Grzesznik {0} podszedł do Nelly.\n\nW oczach Nelly płonęło dziwne pragnienie.\n\nMoże to była zazdrość, a może oczekiwanie na coś...\n\n\"Ona...\"\n\n\"Dała mi zwierciadło najpiękniejsze, najbardziej kuszące. Olśniewało jak lśniący manicure.\"\n\nNelly zadrżała, porwana przez niezrozumiałe uczucie, i szepnęła chłodnym, obojętnym głosem.\n\n\"Tam zobaczyłam. Ten... ten rodzaj życia, który został mi wyznaczony.\"\n\nGrzesznik {0} odskoczył w tył, przestraszywszy się nagłego metalicznego dźwięku, lecz widocznie było już za późno.\n\nŁańcuchy, które wyrwały się z walizki Nelly, oplatają ramię {0}.\n\nChoć ruchy Grzesznika {0} są ograniczone... może da się to przewrotnie wykorzystać przeciwko Nelly.",
+      "pl": "Grzesznik {0} podszedł do Nelly.\n\nZ bliska widać, że jej oczy wypełnia dziwne pragnienie.\n\nWyglądało jak zazdrość, a zarazem jak jakieś wyczekiwanie…\n\n “Ona…”\n\n“Dała mi lustro urzekające jak wymyślny lakier na paznokciach.”\n\nNelly, owładnięta niepojętym uczuciem, zadrżała lekko i wymamrotała chłodnym głosem:\n\n“Zobaczyłam w nim… jakie życie mnie czeka.”\n\nNa złowieszczy szczęk żelaza Grzesznik {0} błyskawicznie odskoczył, ale chyba odrobinę za późno.\n\nŁańcuch, który wysunął się z torby Nelly, oplótł ramię Grzesznika {0}.\n\nRuchy są skrępowane, ale może ten łańcuch na ramieniu da się obrócić przeciw niej.",
       "kr_sha256": "8e5da8eabc3acbd4f553e314d638551266a0b829f027015d746cc32ce27990e5",
-      "en_sha256": "44a9c75072b94cd893c5f1e4b73fc29abd8b247f1d27f47099d3957de724cf3d",
-      "origin": "ai"
+      "en_sha256": "44a9c75072b94cd893c5f1e4b73fc29abd8b247f1d27f47099d3957de724cf3d"
     },
     "dataList[id=817101].successDesc[#1]": {
-      "pl": "Grzesznik {0} podszedł do Nelly.\n\nW oczach Nelly płonęło dziwne pragnienie.\n\nMoże to była zazdrość, a może oczekiwanie na coś...\n\n\"Ona...\"\n\n\"Dała mi zwierciadło najpiękniejsze, najbardziej kuszące. Olśniewało jak lśniący manicure.\"\n\nNelly zadrżała, porwana przez niezrozumiałe uczucie, i szepnęła chłodnym, obojętnym głosem.\n\n\"Tam zobaczyłam. Ten... ten rodzaj życia, który został mi wyznaczony.\"\n\nGrzesznik {0} odskoczył w tył, przestraszywszy się nagłego metalicznego dźwięku, lecz widocznie było już za późno.\n\nŁańcuchy, które wyrwały się z walizki Nelly, oplatają ramię {0}.\n\n\"Nie chcę już dłużej być przywiązana do ciebie... ani do Panienki. Stało się.\"\n\nChoć ruchy Grzesznika {0} są ograniczone... może da się to przewrotnie wykorzystać przeciwko Nelly.",
+      "pl": "Grzesznik {0} podszedł do Nelly.\n\nZ bliska widać, że jej oczy wypełnia dziwne pragnienie.\n\nWyglądało jak zazdrość, a zarazem jak jakieś wyczekiwanie…\n\n “Ona…”\n\n“Dała mi lustro urzekające jak wymyślny lakier na paznokciach.”\n\nNelly, owładnięta niepojętym uczuciem, zadrżała lekko i wymamrotała chłodnym głosem:\n\n“Zobaczyłam w nim… jakie życie mnie czeka.”\n\nNa złowieszczy szczęk żelaza Grzesznik {0} błyskawicznie odskoczył, ale chyba odrobinę za późno.\n\nŁańcuch, który wysunął się z torby Nelly, oplótł ramię Grzesznika {0}.\n\n“Już nigdy… nie będę uwiązana do ciebie ani do panienki.”\n\nRuchy są skrępowane, ale może ten łańcuch na ramieniu da się obrócić przeciw niej.",
       "kr_sha256": "77219b38614e273562abe6f2565f1bca9aa4600d28bb2e860f1cf6df2c74f78a",
-      "en_sha256": "aae2269c81a3c1cf545149129d93f136252e02ed02bc537981c0a2537d30e6ca",
-      "origin": "ai"
+      "en_sha256": "aae2269c81a3c1cf545149129d93f136252e02ed02bc537981c0a2537d30e6ca"
     },
     "dataList[id=817101].title": {
       "pl": "Nelly",
       "kr_sha256": "c595b92faaa82b9c4cfbb8608364c59f25047b940cc6b41465fdf55b3c2895e4",
-      "en_sha256": "35bfdf65c705f454159c6d84e368245c7e1c0787c9e60d63da36a54b6f99df79",
-      "origin": "ai"
+      "en_sha256": "35bfdf65c705f454159c6d84e368245c7e1c0787c9e60d63da36a54b6f99df79"
     },
     "dataList[id=817302].behaveDesc": {
-      "pl": "Krzycz. Krzycz, że możemy ją usłyszeć.",
+      "pl": "Krzyknąć na głos, że ją słyszymy.",
       "kr_sha256": "26117ca5ca131acbec3d0a72e00e2c7498a51095d3b49ceed0aecbd3950ec073",
-      "en_sha256": "5076be2083fae89c356b25523e297cf4e490969407dab4ce9a26ff348ea56fd5",
-      "origin": "ai"
+      "en_sha256": "5076be2083fae89c356b25523e297cf4e490969407dab4ce9a26ff348ea56fd5"
     },
     "dataList[id=817302].eventDesc": {
-      "pl": "\"Co się... dzieje...?\"\n\nSłaby, rozpaczliwy głos niesie echem. Straszliwie drży.\n\n\"Nie o to prosiłam... nie o to...\"\n\nOstrożnie zadaję głosowi pytanie.\n\n\"<Czyżby to przez to wszystko...>\"\n\n\"Nigdy nie chciałam Heathcliffa, który istnieje tylko dla Catherine i wyłącznie dla niej...\"\n\n... Wydaje mi się, że nie słyszy naszych głosów.\n\n\"Chciałam tylko... żeby każdy Heathcliff był szczęśliwy...\"\n\n\"Chciałam tylko... zabić każde moje istnienie...\"\n\n\"Proszę... niech ktoś mi pomoże.\"\n\n\"Czy ktoś mnie w ogóle słyszy?!\"",
+      "pl": "“Co… co się stało…”\n\nWątły, żałosny głos rozbrzmiewa, cały drżący.\n\n“Nie tego chciałam…”\n\nOstrożnie odzywam się do tego głosu, który brzmi na okropnie zagubiony.\n\n“<Czyli jednak to wszystko…>”\n\n“Nigdy nie chciałam Heathcliffa, który istniałby tylko dla mnie…”\n\n…Nasze głosy chyba do niej nie docierały.\n\n“Chciałam tylko, żeby każdy Heathcliff był szczęśliwy.”\n\n“Dlatego… chciałam tylko zabić każde wcielenie siebie…”\n\n“Proszę… niech ktoś mi pomoże.”\n\n“Nikt mnie nie słyszy?!”",
       "kr_sha256": "05761beeeac18bd30b38414b54a74f024e5df833eebeabe692a53ffd0fbdddeb",
-      "en_sha256": "07d55c521f5fff202bcd9782eb642ce7f42fdcfc90b9472f5f38782b19813f61",
-      "origin": "ai"
+      "en_sha256": "07d55c521f5fff202bcd9782eb642ce7f42fdcfc90b9472f5f38782b19813f61"
     },
     "dataList[id=817302].failureDesc[#0]": {
-      "pl": "\"<Chyba naprawdę nas nie słyszy...>\"\n\nHeathcliff i ja krzyczeliśmy, jak tylko mogliśmy, lecz żadne słowo do niej nie dotarło.\n\nPanuje całkowita cisza, przerywana jedynie cichym płaczem Catherine.\n\n\"... Nie szkodzi. I tak nie spodziewałem się, że będzie tak łatwo.\"\n\n\"Ale ten głos... to przecież ona. Jestem pewien.\"\n\n\"Będę krzyczał w kółko, aż mnie usłyszy. Będę krzyczał, że już nigdy nie ucieknę.\"\n\nHeathcliff zaciska zęby, pełen determinacji. Pozostali Grzesznicy ustawiają się obok niego jak w linii, jakby zaczerpnęli otuchy z jego postanowienia.\n\nTak. Jeszcze możemy to zrobić.",
+      "pl": "“<Nie słyszy nas…?>”\n\nKrzyczałem razem z Heathcliffem, ale chyba nie dotarło…\n\nSłychać tylko cichutki, tłumiony płacz Catherine.\n\n“…Nieważne. Wcale nie liczyłem, że pójdzie gładko.”\n\n“To… to na pewno głos Cathy.”\n\n“Będę krzyczał, aż usłyszy. Że już nigdy nie ucieknę.”\n\nObok Heathcliffa, który zgrzyta zębami, zbierając się w sobie, stają w szeregu Grzesznicy, jakby nabrali otuchy.\n\nTak, jeszcze mamy szansę.",
       "kr_sha256": "783136757b3a0d9424eb139a4236841ac58253f90023d15eeb11849f37666b11",
-      "en_sha256": "3fb1626b70d25fb1494b8289e9e2080f8517fc4e5c7f63aa73210bcd05cab5d0",
-      "origin": "ai"
+      "en_sha256": "3fb1626b70d25fb1494b8289e9e2080f8517fc4e5c7f63aa73210bcd05cab5d0"
     },
     "dataList[id=817302].successDesc[#0]": {
-      "pl": "\"To...\"\n\nSkądś zaczyna bije ciepłe światło Złotej Gałęzi.\n\n\"Heathcliffie?! To ty? To ty tam jesteś?\"\n\n\"T-tak, Cathy! Wróciłem! Ja...\"\n\nSmutek. Radość. Gniew. Obsesja... Czuję burzę uczuć szalejących w Heathcliffie.\n\n\"Ach... A jednak cisza... Nie słyszę jego głosu...\"\n\nTe same uczucia słychać w głosie Catherine.\n\n\"Diabli wzięli...\"\n\nCiepło powoli gaśnie, pochłaniane przez chłód.\n\nGłosu Catherine już nie słyszę.\n\n\"Ćś. Wiedziałem, że nie będzie tak łatwo.\"\n\nLecz Heathcliff nie pozwala, by rozczarowanie go powstrzymało. Z determinacją maszeruje naprzód.\n\n... Pozostali Grzesznicy podążają za nim, gotowi do walki.",
+      "pl": "“To…”\n\nSkądś wylewa się ciepłe światło Złotej Gałęzi.\n\n“Heathcliff, to ty? Jesteś tu?”\n\n“T-tak! Cathy! Przyszedłem! To ja…”\n\nŻal, radość, gniew, przywiązanie… od Heathcliffa bije mnóstwo uczuć.\n\n“Ach… nie słyszę…”\n\nI te same uczucia słychać w głosie Catherine.\n\n“Cholera…”\n\nCzuję, jak ciepło powoli słabnie.\n\n…Głosu Catherine już nie słychać.\n\n“Tsk, wcale nie liczyłem, że pójdzie gładko.”\n\nZamiast się zniechęcić, Heathcliff zebrał się w sobie i ruszył naprzód.\n\n…Za nim, jeden po drugim, poprawiając chwyt na broni, powoli ruszają Grzesznicy.",
       "kr_sha256": "fd9b2d6c777c50982bc9f1f363f661b2e17226c281e24b13ef2d6ad6c7d516dd",
-      "en_sha256": "a5af4f07568c1e913103dfb0544924350451b18a1877b81b607ba7025eda6d1a",
-      "origin": "ai"
+      "en_sha256": "a5af4f07568c1e913103dfb0544924350451b18a1877b81b607ba7025eda6d1a"
     },
     "dataList[id=817304].behaveDesc": {
       "pl": "Którego Grzesznika wysłać?",
       "kr_sha256": "5cfe14e1c361bfc825e837b700b6434f9f82c61c13d8e41f1878c68cce57eaa8",
-      "en_sha256": "7fb1dd3ff73779a7eb0a19b13664af82085713e07267b88242b475fc548001a2",
-      "origin": "ai"
+      "en_sha256": "7fb1dd3ff73779a7eb0a19b13664af82085713e07267b88242b475fc548001a2"
     },
     "dataList[id=817304].eventDesc": {
-      "pl": "\"Cathy, ja...!\"\n\nZanim Heathcliff zdążył coś powiedzieć, piskliwy krzyk przecina nam głowy.\n\n\"Catherine!!! Nie zawracaj mi teraz głowy!!!\"\n\n\"Obiecałyśmy, nieprawdaż? Obiecałyśmy zabić nas wszystkie, żeby Heathcliff mógł znaleźć szczęście!!!\"\n\nW tym ostrym głosie brzmi dziwne ciepło, jakby to był ktoś inny.\n\n\"Nie, ja...\"\n\nMoże dwie Catherine walczą o panowanie.\n\nJedna z jej kolosalnych dłoni dygotuje i chwieje się.\n\n... To może być nasza szansa, by obezwładnić tę dłoń.",
+      "pl": "“Cathy! Ja…!”\n\nGdy Heathcliff próbuje coś wykrzyczeć, rozlega się przenikliwy wrzask, od którego zdaje się pękać głowa.\n\n“Catherine!!! Nie przeszkadzaj mi teraz!!!”\n\n“Przecież obiecałyśmy, że zabijemy wszystkich Heathcliffów, żeby wszyscy byli szczęśliwi!!!”\n\nSpośród wysokich, ostrych tonów przebija się głos ciepły jak żywe ciepło.\n\n“Nie… ja…”\n\nCzy to dwie Catherine walczą ze sobą?\n\nCatherine chwieje się, a jej ogromne dłonie drgają.\n\nMoże wykorzystać tę chwilę, by unieszkodliwić te dłonie?",
       "kr_sha256": "f20214679bbf9a4c444b30dbd0f251aaa8a7b90124ce91a9251a806a30ba3365",
-      "en_sha256": "7f3c00fdc269ac423cdd86b3492aa088da06f2c7f5672d87b9b22b9dd60097d9",
-      "origin": "ai"
+      "en_sha256": "7f3c00fdc269ac423cdd86b3492aa088da06f2c7f5672d87b9b22b9dd60097d9"
     },
     "dataList[id=817304].failureDesc[#0]": {
-      "pl": "[{0}] natychmiast pojął, o co mi chodzi, i pędem rzucił się w stronę dłoni.\n\n\"PRECZ!!!\"\n\nMoże ktoś, kogo uznała za nieważnego, rzucał się w oczy tym bardziej.\n\nGrzesznik {0} ledwo zdążył uknąć się przed wymachującą dłonią.",
+      "pl": "Grzesznik {0} od razu pojął mój zamiar i rzucił się ku ogromnej dłoni.\n\n“Precz!!!”\n\nAle w tym zamęcie bardziej ją chyba rozdrażnił obcy, który na nią natarł.\n\nGrzesznik {0} o włos uniknął zamachu dłoni.",
       "kr_sha256": "df274c25d800bebd84547149afd076b0f2d7ed75380c3bd84b416e501de3a5d7",
-      "en_sha256": "9575fc192f544c50bcb00ec278655f35a429213dfb534e45d32f15e164780ee6",
-      "origin": "ai"
+      "en_sha256": "9575fc192f544c50bcb00ec278655f35a429213dfb534e45d32f15e164780ee6"
     },
     "dataList[id=817304].failureDesc[#1]": {
-      "pl": "\"Doskonale wiem, do czego zmierzasz...!\"\n\nHeathcliff ma na twarzy najpoważniejszy wyraz, jaki u niego widziałem, gdy pędzi w stronę ogromnej dłoni.\n\n\"Heathcliffie?! Jak mogłeś...!\"\n\nRozpoznała Heathcliffa natychmiast, mimo całego tego chaosu.\n\n\"Cholera!\"\n\nHeathcliff ledwo zdążył uknąć się przed wymachującą dłonią.\n\n\"<Heathcliffie...>\"\n\n\"Nie stój z tak przygnębioną gębą, Zegarowa Łepko. Bądź śmiały.\"\n\n\"Ja już się nie poddam. Już nigdy się nie poddam.\"",
+      "pl": "“Nie musisz mówić, wiem…!”\n\nHeathcliff z poważniejszą niż kiedykolwiek miną rzucił się ku ogromnej dłoni.\n\n“Heathcliff?! Jak to…”\n\nAle nawet w tym zamęcie ruchy Heathcliffa najwyraźniej dało się bezbłędnie wyczuć.\n\n“Cholera!”\n\nHeathcliff o włos uniknął zamachu dłoni.\n\n“<Heathcliff…>”\n\n“Nie mamrocz tak pod nosem, Zegarowy Łbie…”\n\n“Ja już nigdy się nie poddam.”",
       "kr_sha256": "cfa6d58e90dc53c1d27bbb6c419d2d4406bc324f0be8b7cfda2ac5fd0bfbe1c4",
-      "en_sha256": "8d8e59225e0411735d72b2b77aa23b74d363e1b0bc4ccb49c80cbf4e71776cef",
-      "origin": "ai"
+      "en_sha256": "8d8e59225e0411735d72b2b77aa23b74d363e1b0bc4ccb49c80cbf4e71776cef"
     },
     "dataList[id=817304].successDesc[#0]": {
-      "pl": "[{0}] natychmiast pojął, o co mi chodzi, i pędem rzucił się w stronę dłoni.\n\n\"N-nie może być...!\"\n\nDobrze. Zaskoczyliśmy ją... i obezwładniliśmy dłoń.\n\nInstynktownie wiedziałem...\n\n... że jesteśmy tak, tak blisko.",
+      "pl": "Grzesznik {0} od razu pojął mój zamiar i rzucił się ku ogromnej dłoni.\n\n“N-niemożliwe…!”\n\nTego się nie spodziewała, bo dłoń w mgnieniu oka została unieszkodliwiona.\n\nWyczułem to instynktownie.\n\nJuż niewiele zostało.",
       "kr_sha256": "ae471ae8b2fa5e9c01dee30ff0c4b793df7ae49e9a687d7bcab3e6c0bf8f70ec",
-      "en_sha256": "643ec5a432868d171c67051e2554411ff58c8155a72f8ba6f8e5a2eec272886a",
-      "origin": "ai"
+      "en_sha256": "643ec5a432868d171c67051e2554411ff58c8155a72f8ba6f8e5a2eec272886a"
     },
     "dataList[id=817304].successDesc[#1]": {
-      "pl": "\"Doskonale wiem, co masz na myśli...!\"\n\nHeathcliff ma na twarzy najpoważniejszy wyraz, jaki u niego widziałem, gdy pędzi w stronę ogromnej dłoni.\n\n\"Ach, Heathcliffie...!\"\n\n\"Oddaj mi moją Cathy... Tyle jej jeszcze muszę powiedzieć...!\"\n\nNagłe natarcie Heathcliffa całkowicie zaskoczyło dłoń i z powodzeniem ją obezwładniło.\n\nInstynktownie wiedziałem...\n\n... że jesteśmy tak, tak blisko.",
+      "pl": "“Nie musisz mówić, wiem…!”\n\nHeathcliff z poważniejszą niż kiedykolwiek miną rzucił się ku ogromnej dłoni.\n\n“Kh, Heathcliff…!”\n\n“Oddawaj moją Cathy… Muszę jej jeszcze coś powiedzieć…!”\n\nZaskoczona nagłym atakiem Heathcliffa ogromna dłoń, niezdolna do większego oporu, została unieszkodliwiona.\n\nWyczułem to instynktownie.\n\nJuż niewiele zostało.",
       "kr_sha256": "eee4bc5f79f2b10cd0ff8970738fa8ec832d941a8cc8f5e9db0b861b8482d194",
-      "en_sha256": "f09d4cd79432ddc23bc17c1403af3ee113f784da91e7f6d0c89b9e96981461d3",
-      "origin": "ai"
+      "en_sha256": "f09d4cd79432ddc23bc17c1403af3ee113f784da91e7f6d0c89b9e96981461d3"
     },
     "dataList[id=817305].behaveDesc": {
-      "pl": "Wyrwij się z trumny.",
+      "pl": "Wykopać wieko i wyjść z trumny.",
       "kr_sha256": "93a25fd974226b49fb2ab2c1e9c21420eefb2d0cb8646072decf5416dc2e27f1",
-      "en_sha256": "c9cf4798f5754071fe2334a12c864cf41e3dfff460a55b9876c683fc953462ee",
-      "origin": "ai"
+      "en_sha256": "c9cf4798f5754071fe2334a12c864cf41e3dfff460a55b9876c683fc953462ee"
     },
     "dataList[id=817305].eventDesc": {
-      "pl": "Niech to diabli, to...\n\n... trumna Cathy.\n\nTak zimno... i tak ciemno w środku.\n\n... Tu spędziłaś całe życie, zamknięta...\n\nTylko... dla mojego szczęścia...\n\nTy, która tak, tak nienawidziłaś ciemności...",
+      "pl": "Cholera… Tutaj…\n\nTo trumna… w której zamknięta była Cathy?\n\nZimno… i tak ciemno.\n\n…Przez cały czas w takim miejscu…\n\nDla mojego… szczęścia…\n\nTy, która tak nienawidziłaś ciemności…",
       "kr_sha256": "78aded8c6bb5844afc7ef484bc4a8b70b2c7f8d4af4f35f06d62a70673618616",
-      "en_sha256": "b22fe9fce50a46a5d48fd32a6c26df1972dbefcb19d5a31382c9bc625a2be83e",
-      "origin": "ai"
+      "en_sha256": "b22fe9fce50a46a5d48fd32a6c26df1972dbefcb19d5a31382c9bc625a2be83e"
     },
     "dataList[id=817305].successDesc[#0]": {
-      "pl": "Gdybym... gdybym tylko odczekał, aż usłyszę twoje słowa do końca.\n\nGdybym tylko... nie uciekał. Gdybym tylko sam podszedł, by z tobą porozmawiać.\n\nCo za beznadziejny, głupi chałas.\n\nALE...!\n\n“…!”\n\n\"Więc wydostałeś się z trumny, Heathcliffie?\"\n\n\"Bezsens. Wszystko to bezsens...! Powinieneś zostać tam, dusząc się w największym żalu swego życia!\"\n\n“Zamknij się.”\n\nJuż nie ucieknę. Nie tutaj, na końcu wszystkich rzeczy.\n\nWiem, że jest za późno. Ale... skorzystam z tej szansy, zanim ona także przepadnie na zawsze.\n\nNawet jeśli ta szansa nie doprowadzi mnie do mojego szczęścia.\n\nNawet jeśli ta droga nie zakończy się twoim szczęściem.\n\nBo na pewno wiem jedno: dopóki nasze słowa pozostaną niewypowiedziane...\n\n... nikt nigdy nie będzie szczęśliwy.\n\n“…Rozumiem.”\n\n\"Masz rację. Pragnąć twego szczęścia, nawet nie próbując z tobą rozmawiać, ze strachu... Nigdy... nigdy nie powinienem był tego robić. Pomyliłem się.\"\n\nWydało mi się...\n\nŻe usłyszałem głos Cathy.",
+      "pl": "Gdybym tylko… mógł wysłuchać cię do końca.\n\nGdybym tylko… nie uciekł i zdołał ci powiedzieć.\n\nŻałosne… i parszywe.\n\nAle!\n\n“…!”\n\n“Wyrwałeś się z trumny, Heathcliff!”\n\n“Daremny trud… Lepiej było tam zdechnąć, rozpamiętując żal całego życia!”\n\n“Zamknij się.”\n\nTym razem nie ucieknę. Do samego końca.\n\nJest już za późno, ale zanim będzie za późno na zawsze… chwycę tę szansę.\n\nNawet jeśli to nie przyszłość, w której ja będę szczęśliwy.\n\nNawet jeśli to nie zakończenie, w którym ty będziesz szczęśliwa.\n\nDopóki nie dokończymy rozmowy, której nie zdołaliśmy odbyć…\n\nnikt nie będzie szczęśliwy, to pewne.\n\n“…Rozumiem.”\n\n“Tak. Błąd zaczął się już wtedy, gdy ze strachu milczałam i tylko życzyłam ci szczęścia.”\n\nPrzez moment.\n\nWydało mi się, że słyszę głos Cathy.",
       "kr_sha256": "a5001bdfe11bb13bc701aa4037c7de672c54c31282d9d079b2b6380d671521f6",
-      "en_sha256": "c9e08592da0551685c072f8e4f1d3d3aeb6c8732f91e7b02d83d7bda32d6f741",
-      "origin": "ai"
+      "en_sha256": "c9e08592da0551685c072f8e4f1d3d3aeb6c8732f91e7b02d83d7bda32d6f741"
     }
   }
 }

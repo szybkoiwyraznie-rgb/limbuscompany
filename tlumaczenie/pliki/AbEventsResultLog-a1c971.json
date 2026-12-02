@@ -1,22 +1,19 @@
 {
   "entries": {
     "dataList[id=108201_1_1].content": {
-      "pl": "Pasyw Oddechu Zniekształconego Hohenheima 「Adaptacja」 słabnie i zmienia się w 「Nieprzystosowanie」",
+      "pl": "Pasywka Oddechu Zniekształconego Hohenheima “Adaptacja” słabnie i zmienia się w “Nieprzystosowanie”",
       "kr_sha256": "47f464fd899c3ab5bfac50753d80af593a3c4341ae35de0f81acdf7ef01369d7",
-      "en_sha256": "2ba90d5f11ad623c71e4056a4149be8f1abba48bf4916ec166c5ac8697bba7b7",
-      "origin": "ai"
+      "en_sha256": "2ba90d5f11ad623c71e4056a4149be8f1abba48bf4916ec166c5ac8697bba7b7"
     },
     "dataList[id=108201_2_1].content": {
-      "pl": "Pasyw Tarczy Zniekształconego Hohenheima 「Mechanizm obronny」 słabnie i zmienia się w 「Nieudolny mechanizm obronny」",
+      "pl": "Pasywka Tarczy Zniekształconego Hohenheima “Mechanizm obronny” słabnie i zmienia się w “Nieudolny mechanizm obronny”",
       "kr_sha256": "4f1511bf76f8e8e1648fea3409cc34cd8d52ff33ecd447c8c0d0863b326d2a85",
-      "en_sha256": "00c65e4c6884ac4a509a056518eb303e235fdf83bb714992b3a10e7ccc40d313",
-      "origin": "ai"
+      "en_sha256": "00c65e4c6884ac4a509a056518eb303e235fdf83bb714992b3a10e7ccc40d313"
     },
     "dataList[id=108201_3_1].content": {
-      "pl": "Pasyw Poczytalności Zniekształconego Hohenheima 「Efekt potwierdzenia」 słabnie i zmienia się w 「Zwątpienie w siebie」",
+      "pl": "Pasywka Poczytalności Zniekształconego Hohenheima “Efekt potwierdzenia” słabnie i zmienia się w “Zwątpienie w siebie”",
       "kr_sha256": "7fcca0be5feee476ccc92405fa7f8dfdaf94ca39b26653180d190045bb159a40",
-      "en_sha256": "264f548160383ee7aec30e557ad3db1f3c7c59ccdc677b8fb293d677a5a7ce02",
-      "origin": "ai"
+      "en_sha256": "264f548160383ee7aec30e557ad3db1f3c7c59ccdc677b8fb293d677a5a7ce02"
     }
   }
 }

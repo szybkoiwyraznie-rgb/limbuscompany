@@ -441,7 +441,7 @@ Moneta 2: [Przy Trafieniu] Nakłada 2 Zatonięcia
 Moneta 2: [Przy Trafieniu] Nakłada +1 Licznika Zatonięcia  
 Moneta 3: [Przy Trafieniu] Nakłada 2 Zatonięcia
 
-#### Umiejętność 3 (×1): Impreza z piniatą
+#### Umiejętność 3 (×1): Pañata Party
 
 | Ulepszenie | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------------- | --------- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -726,30 +726,30 @@ Przy trafieniu, jeżeli cel ma [Rozerwanie], zyskuje 1 Talizmanu
 
 #### Kwestie
 
-- **Pozyskanie Tożsamości:** Ah... Zrobiłeś to, ty... znalazłeś mnie.
-- **Poranne powitanie:** Czy jest coś, czego pragniesz? Czemu nie podejdziesz... i nie spróbujesz tego ze mną?
-- **Popołudniowe powitanie:** Sądząc po skośnym promieniu światła słonecznego sączącym się do środka... Teraz musi być południe. O takiej to porze.
-- **Wieczorne powitanie:** Powinienem zapalić więcej świec. Jeśli zbyt ciemno... nie będzie się dobrze widziało nocą.
-- **Rozmowa 1:** Był to taki długi czas... Ile godzin minęło, podczas gdy przebywaliśmy tu?
-- **Rozmowa 2:** Talizmany... nie powinny być zbyt rzadkie. Ale... nie powinno ich też być zbyt wiele na moim ciele.
-- **Rozmowa 3:** Te talizmany... mogą utrudniać ruch. Im więcej ich przyczepionych... tym bardziej klątwa się nawarstwia.
-- **Rozmowa po synchronizacji 1:** Ah... Będziesz ich używał ze mną... dziękuję. ...Ah! N-Nie powinieneś przyczepiać ich do mnie, nawet jako żart!
-- **Rozmowa po synchronizacji 2:** Te na moim ciele... Nie zdołam usunąć samodzielnie. To... taki rodzaj klątwy.
-- **Bezczynność:** Jeśli masz czas, sugerowałbym odpoczywać, patrząc w ogień. To koi umysł.
-- **Synchronizacja:** Dla wyzwolenia... Zniosę to, nawet jeśli to klątwa.
-- **Wybór do składu:** Więc jest coś, co chcesz przeklęte.
-- **Wejście na etap:** Pójdę za tobą.
-- **Wybór w walce:** Pozostań... skupiony.
-- **Rozpoczęcie ataku:** Zatrzymaj się tam, i pozostawaj tam.
-- **Przełamanie wroga:** Stali się powolni.
-- **Przełamanie:** Hkh...
-- **Pokonanie wroga:** W klątwę oni toną.
-- **Własna śmierć:** Ah... Więc koniec... ostatecznie...
-- **Udana próba:** Zadziałało, jak pragnęliśmy.
-- **Nieudana próba:** I to także jest klątwa...
-- **Zwycięstwo:** Zrobiliśmy to. Uff... Mam nadzieję, że to przybliża nas do wyzwolenia.
-- **Zwycięstwo EX CLEAR:** Oni wszyscy zostali zatrzymani... Teraz, zdołamy wyzwolić technologię.
-- **Porażka:** Zdaje się... że przeklęci nie zdołają nawet rzucać klątwy na innych...
+- **Pozyskanie Tożsamości:** Ach… A jednak… znalazł mnie pan.
+- **Poranne powitanie:** Czy pan czegoś pragnie? Może podejdzie pan… i spróbuje to ze mną napisać?
+- **Popołudniowe powitanie:** Sądząc po świetle, które sączy się ukosem… to chyba południe. Już ta pora.
+- **Wieczorne powitanie:** Trzeba zapalić więcej świec. Gdy jest za ciemno… w nocy słabo pan widzi.
+- **Rozmowa 1:** To trwało naprawdę długo… Ile czasu minęło, odkąd stąd nie wychodzimy?
+- **Rozmowa 2:** Talizmanów… nie może zabraknąć. Ale też… nie może ich być na mnie… za dużo.
+- **Rozmowa 3:** Ten talizman… zatrzymuje czyjeś ruchy. Im więcej się ich przykleja… tym bardziej narasta klątwa.
+- **Rozmowa po synchronizacji 1:** Ach… Będzie ich pan używał razem ze mną… Dziękuję. …Ach! N-nawet dla żartu nie wolno ich na mnie przyklejać!
+- **Rozmowa po synchronizacji 2:** Tych, które mam na sobie… sam nie zdołam oderwać. To… taka klątwa.
+- **Bezczynność:** Jeśli ma pan chwilę, dobrze jest odpocząć, patrząc w płomień. To uspokaja.
+- **Synchronizacja:** Dla wyzwolenia… przyjmę nawet klątwę.
+- **Wybór do składu:** Zdaje się, że jest coś, na co trzeba rzucić klątwę.
+- **Wejście na etap:** Pójdę za panem.
+- **Wybór w walce:** Proszę się… skupić.
+- **Rozpoczęcie ataku:** Stój tak. Nie ruszaj się.
+- **Przełamanie wroga:** Zwolnili.
+- **Przełamanie:** Hk…
+- **Pokonanie wroga:** Toną w klątwie.
+- **Własna śmierć:** Ach… więc w końcu… i ja staję…
+- **Udana próba:** Wyszło, jak chcieliśmy.
+- **Nieudana próba:** I to też klątwa…
+- **Zwycięstwo:** Udało się. Uff… To chyba przybliży nas do wyzwolenia.
+- **Zwycięstwo EX CLEAR:** Wszyscy zatrzymani… Teraz możemy wyzwolić technologię.
+- **Porażka:** Czyżby… przeklęty nie nadawał się nawet do tego, by przeklinać innych…
 
 ### 00 Fikser Stoczni Trzonowiec — Sinclair
 

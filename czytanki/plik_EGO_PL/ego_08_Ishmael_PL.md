@@ -615,26 +615,26 @@ Moneta 4: [Przy Trafieniu] Wywołuje [Wybuch Drżenia]. Zmniejsza Licznik [Drże
 
 ## Kwestie E.G.O
 
-- **Aktywacja E.G.O:** Ten drań… na pewno jeszcze żyje.
-- **Aktywacja E.G.O:** Taka będzie moja własna droga…
-- **Aktywacja E.G.O:** Zanim rozkosz połknie mnie w całości…
-- **Aktywacja E.G.O:** Choć nie zdołam cię poprowadzić… mogę zaoferować ciepły uścisk.
-- **Aktywacja E.G.O:** Chodź… Tędy!
-- **Aktywacja E.G.O:** Wszyscy na pokład, pełną naprzód, ku migającym światłom. Fale... zmiotą wszystko, co stanie nam na drodze.
-- **Aktywacja E.G.O:** Bardzo dobrze. Siedź spokojnie i bądź potulny. Mięso z bliznami nie jest... smaczne.
-- **Aktywacja E.G.O:** Na rozkaz mojego pana... oczyszczę cię z tego miejsca.
-- **Aktywacja E.G.O:** Potwór? Co ty... Musisz mieć omamy czy coś. Haah. ... Nikt tego nie widział, co?
-- **Aktywacja E.G.O:** Niezgłębiona Nieskończoność. Gdyby twoja wiara. Była umocniona. Nie powinieneś był nosić w sercu tych głupich wątpliwości!
-- **Aktywacja E.G.O:** Nie odwracaj wzroku, bo fale… porwą cię poza twój żywioł!
-- **Korozja E.G.O:** Hihii! Owinę to… i się nim upiję.
-- **Korozja E.G.O:** Widzisz? Moje wijące się zmagania — niech świat spłonie w kokonie płomieni razem ze mną…
-- **Korozja E.G.O:** Chyba tutaj… A, może tamtędy?
-- **Korozja E.G.O:** Do morza, do morza. Wszyscy na pokład, opuszczamy statek i zniżamy. W migoczące głębiny toniemy.
-- **Korozja E.G.O:** Do morza, do morza. Wszyscy na pokład, opuszczamy statek i zniżamy. W migoczące głębiny toniemy.
-- **Korozja E.G.O:** T-ty podejrzewałeś mnie, prawda...? Drań z takimi plugawymi myślami w głowie musi...!
-- **Korozja E.G.O:** To sprzątanie nie ma końca... Ty! Przestań zaśmiecać cały dwór!
-- **Korozja E.G.O:** Ciekawość bywa groźna, wiesz... zbyt jej dużo, i ciemność pożre cię w całości!
-- **Korozja E.G.O:** Bez wątpliwości. Wyryj wiarę. Módl się w ciemności... Módl się z obsesją.
-- **Korozja E.G.O:** Wznieś się z długiej ciemności, rusz z torturowym koszmarem do twojego morza!
-- **Aktywacja E.G.O:** To będzie wyboista podróż. Wszyscy, trzymajcie się czegokolwiek!
-- **Aktywacja E.G.O:** Wyznaczaj własną drogę. Twój szlak. To moje życzenie.
+- **Aktywacja E.G.O:** Ten drań… na pewno wciąż żyje.
+- **Aktywacja E.G.O:** Mój własny sposób na żeglugę…
+- **Aktywacja E.G.O:** Zanim pochłonie mnie rozkosz…
+- **Aktywacja E.G.O:** Nie poprowadzę pana… ale mogę ciepło pana objąć.
+- **Aktywacja E.G.O:** Proszę bardzo… tędy!
+- **Aktywacja E.G.O:** Cała załoga, kurs na migoczące światła. Fale… roztrzaskają wszystko.
+- **Aktywacja E.G.O:** No właśnie. Proszę siedzieć spokojnie. Pokaleczone mięso… jest niesmaczne.
+- **Aktywacja E.G.O:** Gospodarz wydał polecenie. Mam pana… uprzątnąć.
+- **Aktywacja E.G.O:** Potwór? Co pan… chyba się panu przywidziało. Haa. …Nikt nie widział, prawda?
+- **Aktywacja E.G.O:** Niezmierzone, bezkresne. Jeśli. Utwierdziłeś. Wiarę. Nie trzeba było żywić głupich wątpliwości!
+- **Aktywacja E.G.O:** Proszę nie odwracać wzroku. Fala na pewno… dosięgnie pana, wyschniętego na wiór!
+- **Korozja E.G.O:** Hyhy! Owinąć to… i posiąść.
+- **Korozja E.G.O:** Widzi pan? Jak się szamotałam, chcąc spłonąć razem ze światem…
+- **Korozja E.G.O:** To tędy… a, może tam?
+- **Korozja E.G.O:** Do morza, do morza. Porzucić statek, wszyscy w dół. Tam, w tę lśniącą głębię!
+- **Korozja E.G.O:** Do morza, do morza. Porzucić statek, wszyscy w dół. Tam, w tę lśniącą głębię!
+- **Korozja E.G.O:** Podejrzewałeś mnie, tak…? Kto chowa w sercu takie podłe myśli…!
+- **Korozja E.G.O:** Sprzątaniu nie ma końca… Ty! Ciągle brudzisz w rezydencji!
+- **Korozja E.G.O:** Ciekawość to zło… Jak jest jej za dużo, pożera cię ciemność!
+- **Korozja E.G.O:** Odciąć wątpliwości. Wyryć wiarę. Po prostu ślepo… módl się.
+- **Korozja E.G.O:** Wynurz się z długiej, długiej ciemności i ze splątanym koszmarem - do swego morza!
+- **Aktywacja E.G.O:** Mój statek trochę pobuja, więc trzymajcie się mocno!
+- **Aktywacja E.G.O:** Pragnę płynąć tam, dokąd sama chcę.

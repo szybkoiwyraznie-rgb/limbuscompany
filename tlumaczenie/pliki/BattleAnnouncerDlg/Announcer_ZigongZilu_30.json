@@ -1,184 +1,154 @@
 {
   "entries": {
     "dataList[id=announcer_advatk_attr_30_1].dlg": {
-      "pl": "... Skuteczny cios.",
+      "pl": "…Skuteczne.",
       "kr_sha256": "e395533f81f16a8375fed472201412653c8e6e562fcf68968a02f601e4e37e40",
-      "en_sha256": "1220ef7f822ee4a66c8da75a40422fc9a135beab3bd47a12581e1243ad343496",
-      "origin": "ai"
+      "en_sha256": "1220ef7f822ee4a66c8da75a40422fc9a135beab3bd47a12581e1243ad343496"
     },
     "dataList[id=announcer_advatk_physical_30_1].dlg": {
-      "pl": "- ... Słusznie.",
+      "pl": "- …Słusznie.",
       "kr_sha256": "a91fc35d522a2746f6433c72c2d080bceefae1e98bf113f8b7bb4463e7810109",
-      "en_sha256": "788246e7bf0306beac19acc28b6c93b1533f58fc4809a969e7128c1278b4c338",
-      "origin": "ai"
+      "en_sha256": "788246e7bf0306beac19acc28b6c93b1533f58fc4809a969e7128c1278b4c338"
     },
     "dataList[id=announcer_ally_adv_30_1].dlg": {
-      "pl": "- Choć trzymacie przewagę, zarozumiałość chwyta porażkę z paszcz zwycięstwa.\n- ... I co z tego?\n- Chcę powiedzieć, że muszą zachować czujność— Naprawdę muszę to dla was przeliterować?",
+      "pl": "- Przewaga jest, lecz pycha obraca wszystko w klęskę.\n- …I co z tego?\n- Czujność… Czy naprawdę trzeba to mówić wprost?",
       "kr_sha256": "711cc0063c37ec6d17117687a452ce6a9d957f78bcf69ab3df6f28006e2687ba",
-      "en_sha256": "27933ace8bcb7a6903533dc6674ee0bc9f887e5897e15d61c3cb895747afedb1",
-      "origin": "ai"
+      "en_sha256": "27933ace8bcb7a6903533dc6674ee0bc9f887e5897e15d61c3cb895747afedb1"
     },
     "dataList[id=announcer_ally_advex_30_1].dlg": {
-      "pl": "- Ognisko w ich oczach wciąż płonie.\n- Naprawdę jesteście oddani temu kursowi? Wtedy nie będzie to wola niebios, która wygra tę bitwę; będzie to wasza własna.",
+      "pl": "- …W ich oczach wciąż tli się ogień.\n- Naprawdę to uczynisz? Zatem to nie niebiosa, lecz wasza wola zwycięży na tym polu.",
       "kr_sha256": "f27e6830383c3df1862e2567127a430ff388f3d674d9b2a041b00fbc6b189efe",
-      "en_sha256": "4ee9c58c154bf1ce8a6ef0201172afddeb7f0e90dcae4c0e3dcef291f794097a",
-      "origin": "ai"
+      "en_sha256": "4ee9c58c154bf1ce8a6ef0201172afddeb7f0e90dcae4c0e3dcef291f794097a"
     },
     "dataList[id=announcer_ally_break_30_1].dlg": {
-      "pl": "- Dziura w waszych defensywach. Zapłonicie ją?\n- Rozsądniej byłoby ją wykorzystać, jednak...\n- Nasz pan pomógłby im.\n- ... Dobrze. Zajmijcie się rannymi.",
+      "pl": "- Powstała luka. Załatasz ją?\n- Wykorzystanie jej byłoby najlepszym wyjściem, jednak…\n- Nasz pan by ją załatał.\n- …Niech będzie. Zajmijcie się rannymi.",
       "kr_sha256": "55683dce364ab2516f1c43eb1f38a9a7cc215c292cc509e6f08675c508aa995f",
-      "en_sha256": "b19d25adf15ce37db5d45bd92c627f3755f1f0889a61491918ed7f7771476a05",
-      "origin": "ai"
+      "en_sha256": "b19d25adf15ce37db5d45bd92c627f3755f1f0889a61491918ed7f7771476a05"
     },
     "dataList[id=announcer_ally_dead_30_1].dlg": {
-      "pl": "- ... To była z pewnością pomyłka.\n- Owińcie ich bandażami stazy.",
+      "pl": "- …To niedopatrzenie.\n- Owińcie go prowizorycznym bandażem konserwującym.",
       "kr_sha256": "184f157e04ee0e61fd46519d9efd7db8ac14d830dea667b5c62021816d9b8b8f",
-      "en_sha256": "bff21d261b6972780a0922bed52d794c1ec948032a9cfbffb72e1cea7153b7f8",
-      "origin": "ai"
+      "en_sha256": "bff21d261b6972780a0922bed52d794c1ec948032a9cfbffb72e1cea7153b7f8"
     },
     "dataList[id=announcer_ally_specialbuff_30_1].dlg": {
-      "pl": "- Pomyłka, czy zamierzony skutek?\n- Jeśli zamierzenia nie da się wydedukować, trzeba najpierw rozważyć jego użycie.",
+      "pl": "- Pomyłka czy zamysł?\n- Skoro nie da się zgłębić intencji, najlepiej rozważyć, do czego to się przyda.",
       "kr_sha256": "3ab23eaeab449f7d92877dff1a9bb6b08fa5daef89e190563fe04c18ce33e850",
-      "en_sha256": "94507e9d61bd9522556eb8e5678d520171969e5d23213dce4ed9a2f1e8437b45",
-      "origin": "ai"
+      "en_sha256": "94507e9d61bd9522556eb8e5678d520171969e5d23213dce4ed9a2f1e8437b45"
     },
     "dataList[id=announcer_ally_specialdebuff_30_1].dlg": {
-      "pl": "- Zastosowali podstępy.\n- Obserwujcie ich uważnie. Może to być ruch trudny do przyskrócenia.",
+      "pl": "- Coś im zrobili.\n- Przyjrzyjcie się uważnie. Tych diabelskich szponów najwyraźniej nie da się łatwo strząsnąć.",
       "kr_sha256": "d7c61db11dd2eddade073757d776c15c75ff7b38281c53d72c637870bbbe0b45",
-      "en_sha256": "c274f6854f2e042d2f9e3912409f9ff368ee8f5a975e1583d87a08d86b3b4ac8",
-      "origin": "ai"
+      "en_sha256": "c274f6854f2e042d2f9e3912409f9ff368ee8f5a975e1583d87a08d86b3b4ac8"
     },
     "dataList[id=announcer_cheer_30_1].dlg": {
-      "pl": "- Nawet najskuteczniejszy żołnierz jest bezużyteczny w rękach tępego dowódcy. Obejrzyjmy najpierw pole bitwy.\n- Już zrobione. Reszta... to nic, czego nie rozwiąże miecz.",
+      "pl": "- Nawet najlepszy żołnierz jest bezużyteczny, jeśli nie postawi się go na właściwym miejscu. Najpierw przyjrzyjmy się polu bitwy.\n- Układ sił już odczytałem. Reszta… to robota dla miecza.",
       "kr_sha256": "de37d6c2aaab64b132eb50419a0e0be1b63c3e507507a123a96041a2511dba05",
-      "en_sha256": "d5ffff5c94e060750bc7cd85a2078f7db5366340ba555281198c50f70a46345b",
-      "origin": "ai"
+      "en_sha256": "d5ffff5c94e060750bc7cd85a2078f7db5366340ba555281198c50f70a46345b"
     },
     "dataList[id=announcer_cheer_30_2].dlg": {
-      "pl": "- Nasz pan widzi w was wiele. Oddajcie wszystko.\n- Heh. Nie podciśnijcie sobie presji perfekcji; nasz pan nie karcza za drobne przyczyny.",
+      "pl": "- Nasz pan wiele po was oczekuje. Dajcie z siebie wszystko.\n- Heh. Nasz pan nie gani za drobne potknięcia, więc nie bądźcie zbyt spięci.",
       "kr_sha256": "a0ce5dca5b2c4d358859a944d6e12f84591495d63ca4e6dabeb86e2ddf2af03e",
-      "en_sha256": "a84ae101eb7e6ff0154ddc73cbc4456e71e88e36c990247b046e7e00b88ce022",
-      "origin": "ai"
+      "en_sha256": "a84ae101eb7e6ff0154ddc73cbc4456e71e88e36c990247b046e7e00b88ce022"
     },
     "dataList[id=announcer_danger_30_1].dlg": {
-      "pl": "- Stoją na krawędzi trzech tysięcy metrów spadania.\n- A jednak stoi im ledwie kilka kroków do celu. Muszą przejść ostatni odcinek, by nie żałować.",
+      "pl": "- Stoją niemal na skraju przepaści.\n- Jednak do celu zostało ledwie kilka kroków. Muszą je przejść, by nie zostać z żalem.",
       "kr_sha256": "abe08468726618519385cc324ce377e44742b67656f4cdcc0beec491ffbb719b",
-      "en_sha256": "c16f8e7fd8f3b08d908841634122ef2aa4757a8c6fff7cbe8a8162a1b6494c10",
-      "origin": "ai"
+      "en_sha256": "c16f8e7fd8f3b08d908841634122ef2aa4757a8c6fff7cbe8a8162a1b6494c10"
     },
     "dataList[id=announcer_disadvatk_attr_30_1].dlg": {
-      "pl": "- Rzekomy cios.\n- Zilu. Czemu niepotrzebnie komentujecie to, co sami mogą zrozumieć?\n- ... Ugh.",
+      "pl": "- Daremne.\n- Zilu, po cóż przypominasz to, co widać gołym okiem?\n- …Ha.",
       "kr_sha256": "301722eba2bf75a775b3aa8678966e5051b206f1c116f223bdf751e767ba699f",
-      "en_sha256": "e90e1d641e4e8dcf85cb79a70811eac5cc5e2c1fb8c39eae01b2ca01e63405cc",
-      "origin": "ai"
+      "en_sha256": "e90e1d641e4e8dcf85cb79a70811eac5cc5e2c1fb8c39eae01b2ca01e63405cc"
     },
     "dataList[id=announcer_disadvatk_physical_30_1].dlg": {
-      "pl": "- ... Może najpierw trzeba przeanalizować skład naszych wojsk.\n- Jeśli to okaże się niewykonalne, trzeba najpierw ustalić strategię.",
+      "pl": "- …Trzeba na nowo ułożyć siły?\n- Jeśli to niemożliwe, następną w kolejności drogą jest fortel.",
       "kr_sha256": "6912d0114ead5129b0efcccd393b5e2b9b1b8714bdfd509cae27bfd60f65385b",
-      "en_sha256": "0865c30a26de269ca4ab31feaf96dff66f38718534865514cfce0106ffbd2791",
-      "origin": "ai"
+      "en_sha256": "0865c30a26de269ca4ab31feaf96dff66f38718534865514cfce0106ffbd2791"
     },
     "dataList[id=announcer_enemy_adv_30_1].dlg": {
-      "pl": "- Ja... przegrałem w rozgrywce?\n- Sam Hongyuan roi się od tysięcy talentów, a i dróg do ośmieszenia waszych taktyk nie brakuje.\n- Mógłbyś być trochę dyplomatyczniejszy w słowach.\n- To ty.",
+      "pl": "- Ja… przegrałem w kalkulacji?\n- W rozległym Hongyuan są tysiące talentów. Obrona przed fortelami jest tak samo liczna.\n- …Czemu musisz mówić słuszne rzeczy tak złośliwie?\n- I kto to mówi.",
       "kr_sha256": "b13b0671842301022946b4e8e7e36a3cf158dbeb217af0d5205da87eb12d5e94",
-      "en_sha256": "eece7799f4a338430728422c5430bc1ddddda061fe6cc7a17ff2c3989f73f626",
-      "origin": "ai"
+      "en_sha256": "eece7799f4a338430728422c5430bc1ddddda061fe6cc7a17ff2c3989f73f626"
     },
     "dataList[id=announcer_enemy_break_30_1].dlg": {
-      "pl": "Wróg chwieje się jak pijany próżniak pod ciosami. Teraz byłaby najstosowniejsza pora, by ugruntować swoją dominację w bitwie.",
+      "pl": "Wróg miota się jak pijany próżniak, jeśli zatem chcecie przechylić szalę, to teraz.",
       "kr_sha256": "3722553c4df1ad5769c7595582b4f542b38dc970fee07e35ae96594671881955",
-      "en_sha256": "06450e96b93a1efcc0e4ca3cfca1eca17ea3b916c77bad8ec27b1abf36bb97e2",
-      "origin": "ai"
+      "en_sha256": "06450e96b93a1efcc0e4ca3cfca1eca17ea3b916c77bad8ec27b1abf36bb97e2"
     },
     "dataList[id=announcer_enemy_destroy_30_1].dlg": {
-      "pl": "- Hm. Połamaliście im skrzydła.",
+      "pl": "- Hm. Złamaliście wrogowi skrzydła.",
       "kr_sha256": "91b21c0e89a397e64c197d38933da8ed92b828e57c0ffde29a8ad464b2ef2cbf",
-      "en_sha256": "925273e8c1af48ac656e481f57504256cb4020fe04f083670746732bcf5aa071",
-      "origin": "ai"
+      "en_sha256": "925273e8c1af48ac656e481f57504256cb4020fe04f083670746732bcf5aa071"
     },
     "dataList[id=announcer_enemy_destroy_30_2].dlg": {
-      "pl": "- Jest istotna różnica sił.\n- Oczywiście. Jak kula śniegu tocżąca się w dół zbocza, przewagi naszych sojuszników będą rosnąć wykładniczo.",
+      "pl": "- Znacząca różnica.\n- Oczywiście. Przewaga naszych będzie rosła jak śnieżna kula toczona ze zbocza.",
       "kr_sha256": "cf84ccb3e56d6426cc87719ad74d684f1ef7d23f2fb2ffd43eb297582231ff48",
-      "en_sha256": "d7855dddbf6f6bed18d78b41490cdba4fd139024e4ab3325c177ca1ca728f94a",
-      "origin": "ai"
+      "en_sha256": "d7855dddbf6f6bed18d78b41490cdba4fd139024e4ab3325c177ca1ca728f94a"
     },
     "dataList[id=announcer_enemy_specialbuff_30_1].dlg": {
-      "pl": "- Teraz ich strategia odsłonięta.",
+      "pl": "- Wróg odsłonił ukrytą zagrywkę.",
       "kr_sha256": "ffdb14317a17c07356a662ad2abece381d205d05e0f0a2fcacffbe84a6961890",
-      "en_sha256": "920fcdb6923daa99482555108d2096f814ee22fee72273922b57aea67ef12d30",
-      "origin": "ai"
+      "en_sha256": "920fcdb6923daa99482555108d2096f814ee22fee72273922b57aea67ef12d30"
     },
     "dataList[id=announcer_enemy_specialdebuff_30_1].dlg": {
-      "pl": "Ich działania przeczą im samym. To rzadka sposobność; wykorzystajmy ją, by utrwalić zwycięskie wiatry dla naszych bojowych sztandarów.",
+      "pl": "- Sami sobie przeczą. Rzadka sposobność, umocnijmy w tej luce zwycięstwo.",
       "kr_sha256": "9df3986a163c8afceae8582e755c55c11f093d404f7fc1ee4394d23dfec29cc8",
-      "en_sha256": "ec684fa38e7b873dd2cc81d945172e0c5c9d7179ac5260f832b1869f39a8a153",
-      "origin": "ai"
+      "en_sha256": "ec684fa38e7b873dd2cc81d945172e0c5c9d7179ac5260f832b1869f39a8a153"
     },
     "dataList[id=announcer_enemy_specialgimmick_30_1].dlg": {
-      "pl": "- Dość tajemnicza strategia. Lecz rozwiązanie, by ją przebić, na pewno istnieje.\n- Bez rozwiązania jednak nasi sojusznicy są w niepewnym położeniu jak odsłonięta świeca przed potężnym porywem.",
+      "pl": "- Przemyślne. Lecz i na to musi być sposób.\n- Jeśli go jednak nie odgadną, będą jak płomień świecy na wichrze.",
       "kr_sha256": "eecd5b1fec178596d47035f8b42e3a8f72fa54ef2aec7f5150f807e41301e9e5",
-      "en_sha256": "dea91b97bfbd1673116134f2e5d903422117b46a17d575eaabcfffb59cdb3f67",
-      "origin": "ai"
+      "en_sha256": "dea91b97bfbd1673116134f2e5d903422117b46a17d575eaabcfffb59cdb3f67"
     },
     "dataList[id=announcer_enemy_specialskill_30_1].dlg": {
-      "pl": "- Ich forma z pewnością potężna, lecz wystarczy odczytać ich zamysł. Płytkie posunięcie.\n- Nie opuszczajcie gardy, Zigong.",
+      "pl": "- Groźna postawa, lecz zamiar widać jak na dłoni. Lichy fortel.\n- Nie lekceważ go, Zigongu.",
       "kr_sha256": "5ea0ef3175618f41c08c61a366acb576b701eca00b7d908146b041a6d15c5c5e",
-      "en_sha256": "36aa368cbce22a23411f0cd7d3e5f3a74cbdef4468870009c6065fc14e671b8b",
-      "origin": "ai"
+      "en_sha256": "36aa368cbce22a23411f0cd7d3e5f3a74cbdef4468870009c6065fc14e671b8b"
     },
     "dataList[id=announcer_equip_30_1].dlg": {
-      "pl": "- Jestem Zigong, strateg i prawy oficer mego pana. Na jego rozkaz przejmę dowodzenie waszą jednostką.\n- ... Jestem Zilu.",
+      "pl": "- Jam jest Zigong, strateg i prawa ręka mego pana. Z jego rozkazu obejmuję dowództwo nad waszym oddziałem.\n- …Zilu.",
       "kr_sha256": "662e7d48214eec4ee0a4856bf8133cd8f4d66edd8d818620b8adb4ce27be6f8f",
-      "en_sha256": "4e64b0083bb6eda2231f7bcd796c72fb096e9ee8bbe4d0158f089d93b09a6704",
-      "origin": "ai"
+      "en_sha256": "4e64b0083bb6eda2231f7bcd796c72fb096e9ee8bbe4d0158f089d93b09a6704"
     },
     "dataList[id=announcer_killenemy_30_1].dlg": {
-      "pl": "Choć nie odwróciliście wielkiego nurtu... to był dobry ruch.",
+      "pl": "Nie odwróciło to wielkiego nurtu… lecz był to dobry ruch.",
       "kr_sha256": "57d9684db687f977797bfe9feed2e6c28a2a6796d7b90d32d9a7322457f431b5",
-      "en_sha256": "3504543256d79be7c58a57fb2e69144ceaac308c50148b80fbe49de9cd017580",
-      "origin": "ai"
+      "en_sha256": "3504543256d79be7c58a57fb2e69144ceaac308c50148b80fbe49de9cd017580"
     },
     "dataList[id=announcer_multikillenemy_30_1].dlg": {
-      "pl": "- Hmph, jest wielu, co umieją machać klingą. Liczy się, czy ich klinga podąża ścieżką.\n- Chwalcie po prostu, jeśli podobał wam się ten popis, Zilu. Nie pojmuję, czemu powstrzymacie pochwałę dla godnej pochwały czynu.",
+      "pl": "- Hm. Wielu umie wywijać mieczem. Ważne tylko, czy w tym mieczu jest droga.\n- Jeśli ci się podobało, powiedz to szczerze, Zilu. Po cóż skąpić pochwał rzadkiemu dzielnemu wojownikowi.",
       "kr_sha256": "841d782b7e6c8ed7fa121d40355855b8a3c020100a6e01e1c49cc35ac11d00c1",
-      "en_sha256": "4bc78b2fb6e9b87199691d67d07ddbdd0c0ee21a655d405148f1e99c433f737d",
-      "origin": "ai"
+      "en_sha256": "4bc78b2fb6e9b87199691d67d07ddbdd0c0ee21a655d405148f1e99c433f737d"
     },
     "dataList[id=announcer_round_givebigdmg_30_1].dlg": {
-      "pl": "Ten ruch bierze i ich armaty, i rydwany. Wasz manewr przewyższa moje oczekiwania.",
+      "pl": "- Zdobyty rydwan i armata naraz. Ruchy lepsze, niż się spodziewałem.",
       "kr_sha256": "eb75f081d84a2e2f35957514ab438252d48d31255192e64c8d362bb11d200ce4",
-      "en_sha256": "26e699007400e2f37a6462ca8f7da87fd34c0c3705085eaebd1f495dac0eee09",
-      "origin": "ai"
+      "en_sha256": "26e699007400e2f37a6462ca8f7da87fd34c0c3705085eaebd1f495dac0eee09"
     },
     "dataList[id=announcer_round_givebigdmg_30_2].dlg": {
-      "pl": "Oderwaliście im kończyny. Teraz bierzcie za gardło.",
+      "pl": "- Odcięliście wrogowi ręce i nogi. Teraz uderzcie z całej siły.",
       "kr_sha256": "b9ddbd7cd6720dee0df76f18df8eb5309f0677853aac47991fc849e2fd1d71cf",
-      "en_sha256": "a9dcc35a9738ea0bf82eb90f4b255dee7f2de57847fe64f537a748b0f5839a99",
-      "origin": "ai"
+      "en_sha256": "a9dcc35a9738ea0bf82eb90f4b255dee7f2de57847fe64f537a748b0f5839a99"
     },
     "dataList[id=announcer_round_takebigdmg_30_1].dlg": {
-      "pl": "- Ngh. Czy weszliśmy prosto w zasadzkę wrogów?\n- Wycofać ludzi. Ja—\n- ... Nie, manewrem wyciągnę nas z tego tarapatu.",
+      "pl": "- Ngh. Zasadzka wroga?\n- Wycofaj ludzi. Ja…\n- …Nie, mam jeszcze ruchy w zanadrzu.",
       "kr_sha256": "c79d1945020af83cbcd8cf4ccfcbaddd9288b83e1aa277436b54778bcdc38cff",
-      "en_sha256": "bd582fb2abae0a496c684196cc426003b1b9303c8a9631c56e651b3aa97288b8",
-      "origin": "ai"
+      "en_sha256": "bd582fb2abae0a496c684196cc426003b1b9303c8a9631c56e651b3aa97288b8"
     },
     "dataList[id=announcer_round_takebigdmg_30_2].dlg": {
-      "pl": "- Nie bądźcie tak przygnębieni. Niektórych rzeczy nie da się poznać bez zderzenia z nimi z czoła.\n- Czy jednak musieli stawiać czoła im własnym życiem?",
+      "pl": "- Nie zrażajcie się tak. Niektórych rzeczy dowiesz się dopiero w starciu.\n- Czy trzeba było się starć aż życiem?",
       "kr_sha256": "d332144979bdf82f3cd2c440429d26388266752b1f4424905128071306442e32",
-      "en_sha256": "fe20f918716a9db01dbd128ab350e4279ed4c52071ee3c2c3127f842d3308c07",
-      "origin": "ai"
+      "en_sha256": "fe20f918716a9db01dbd128ab350e4279ed4c52071ee3c2c3127f842d3308c07"
     },
     "dataList[id=announcer_specialcheer_30_1].dlg": {
-      "pl": "- Sytuacja jest... rzeczywiście dość niekorzystna.\n- Zniszczcie wszystko, co staje wam na drodze, i problem zniknie.\n- ... Mówisz na serio?",
+      "pl": "- Położenie nie jest dobre.\n- Przebijcie się, a problemu nie będzie.\n- …Mówisz poważnie?",
       "kr_sha256": "73bee726ba817d6b0e0250e656a597eaa9a290fc1e3cef0b3d46324a345eafc8",
-      "en_sha256": "9c4f14e0616d3a75d9ab4303e50049d12515b22bbcb992b913c1194fc9c95410",
-      "origin": "ai"
+      "en_sha256": "9c4f14e0616d3a75d9ab4303e50049d12515b22bbcb992b913c1194fc9c95410"
     },
     "dataList[id=announcer_specialcheer_30_2].dlg": {
-      "pl": "- Mm. Przed waszą ścieżką leży ciemny cień; promień światła trzeba najpierw odnaleźć, by iść naprzód.\n- Czy twoje metafory muszą być tak rażące?\n- ... Hm, może było to dla ciebie zbyt trudne do pojęcia.",
+      "pl": "- Hm. Na przyszłość padł cień, trzeba więc szukać promienia światła.\n- Musisz tak mówić o kryzysie?\n- …Hm, dla ciebie ta przenośnia była chyba nieco za trudna.",
       "kr_sha256": "26cfb7a9b865c2576c6589a6f887c9672bff8b5f2d2a6f128e6fbc474ed7050e",
-      "en_sha256": "228c1c5cbdaae61e97727531d94699c78790068d308c4ec966af9ebe6efaffbe",
-      "origin": "ai"
+      "en_sha256": "228c1c5cbdaae61e97727531d94699c78790068d308c4ec966af9ebe6efaffbe"
     }
   }
 }

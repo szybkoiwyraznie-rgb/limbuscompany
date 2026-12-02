@@ -1,0 +1,374 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Wykryto wybuch. Pracowników prosimy o niezwłoczne schronienie się pod biurkami.",
+      "kr_sha256": "d6687f7b3c8ae0f26dfca070095918b2b5df98eac75d4bba14845c9baa744067",
+      "en_sha256": "0f1ce9303a062b533e6cb4c9eaaa2662a3e4abca34ef800d00ded6ade0bd3619"
+    },
+    "dataList[id=10].content": {
+      "pl": "…Ależ jesteś spokojny. Przy zamachu wszyscy chyba zwykle wpadają w panikę?",
+      "kr_sha256": "99121c138dc327ba58c75702e6b7e2449e47a9182b11fc1fbebd102a71536bdc",
+      "en_sha256": "c888383d4da5d412e626a8ef33bc12a203746d3d6e0ab2a2140df9b7b794f31d"
+    },
+    "dataList[id=11].content": {
+      "pl": "Przy pierwszym zamachu wszyscy biegali w kółko. Wtedy nie było jeszcze komunikatów o wykryciu wybuchu. Samjo długo siedział schowany pod biurkiem i nie chciał wyjść…",
+      "kr_sha256": "b9d5d5a0f42b0cfb5f66f0d07cc82413911bd869cb90f56652290eb70cada022",
+      "en_sha256": "15952b5a21c11498890b6d09917def4b241052656c22b3af828cccd01ea753b7"
+    },
+    "dataList[id=12].content": {
+      "pl": "Jak zawsze powtarzam, tamten zamach miał miejsce w holu, a ja próbowałem jedynie podnieść notes, który wpadł głęboko pod biurko.",
+      "kr_sha256": "f3f14fa8ae681c29bc4402623abe305328237b7f72b162dceeffd53aa8cae103",
+      "en_sha256": "e226c3fcc7ee9a8471bdf152940646dc6b20f7c76b9c1d5f34ea450cf61b1641"
+    },
+    "dataList[id=13].content": {
+      "pl": "Musi pan potraktować to poważnie, panie dyrektorze. Atak na laboratorium K Corp. w samym sercu Gniazda to nie byle co.",
+      "kr_sha256": "9d6798b0c7d76be0f24e85074b08a37c7ee437aeeca1d14129f9278bd1180ebc",
+      "en_sha256": "a4f8305439b7cb10ae84dac9b1986b390927a420a7aba798a09b7942f33a2691"
+    },
+    "dataList[id=14].content": {
+      "pl": "No właśnie, tym razem jakimś cudem dotarli aż na piętro badaczy. Och, chyba skręciłem sobie lewą nogę, Samjo.",
+      "kr_sha256": "b674f1e5daf652864d8bb2534e8f66420f6801dc78cf9d338b502778acea7f27",
+      "en_sha256": "ea498545055c960192cbadba1bea0de348d8d926b4a96b5869a85d7edfa45225"
+    },
+    "dataList[id=15].content": {
+      "pl": "W milczeniu patrzyłem, jak Samjo wprawnym ruchem wstrzykuje Dongrangowi ampułkę regeneracyjną.",
+      "kr_sha256": "147b89bd3f653ddcd63a5e24a8ad700751ecf1a8469f87146f3645e544d7a92f",
+      "en_sha256": "5851efbc63db8a36ef35885baabc88afe7fd8add4a5deab1f7e07286118dc7e2"
+    },
+    "dataList[id=16].content": {
+      "pl": "To ci terroryści, którzy zajęli filię L Corp.?",
+      "kr_sha256": "f9e75ec1f86abf76f661939c9fc25865c3531773f1371d8fbda506abba54dae1",
+      "en_sha256": "9adc6a23328c4acbad56d2f7cb21b0f609ca64349d89ca12d9fca4ffe9cd0d64"
+    },
+    "dataList[id=17].content": {
+      "pl": "Owszem. O wilku mowa, a wilk… auuu.",
+      "kr_sha256": "e6d4a202c6793e02150974da18805c2928202eb64893d77fb165f84c9b83694f",
+      "en_sha256": "688af7ae3176b55e2d8c50dcee6665be2cbf2966f26d927a08dc3de20294c77c"
+    },
+    "dataList[id=18].content": {
+      "pl": "To są ci terroryści? Nie wyglądają na wyszkolonych do walki…",
+      "kr_sha256": "2d8a79bc910331e691ac1ff710526b256221107fc6db419b4d220234ec256c0e",
+      "en_sha256": "acf47ff349f6d8feeecf526324609e893e803aa9970273e59d68b4636e2ec191"
+    },
+    "dataList[id=19].content": {
+      "pl": "Oho, smarkacz dorobił się bystrego oka?",
+      "kr_sha256": "a06450f1ea467a591ce92e87e69967cae55e0c51ecb2c917a0ce73c7d98d16f0",
+      "en_sha256": "254ad675e77629c7837feb04595d4b722e3cf449c69f9a9f3d04ed45a5e19253"
+    },
+    "dataList[id=1].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "a7f878b8ced1a7957c560d573e30ddbbc1696e38c370513aacbbf4bff12e7f43"
+    },
+    "dataList[id=20].content": {
+      "pl": "Oczywiście. Bo to nie oni stają bezpośrednio do walki.",
+      "kr_sha256": "c1a165b2ba92ba60254e136676480858ecb34d8f6f47bf18a96659849c9adec4",
+      "en_sha256": "0289a4fd11251a375658f96b9b1e0ac9a51ff13de4711dfec04696721eb79682"
+    },
+    "dataList[id=21].content": {
+      "pl": "Wystarczy rzut oka, żeby zobaczyć, że są równie cherlawi jak pan dyrektor.",
+      "kr_sha256": "ac14f47765b01d65937036f8df1e21fd08095cff42a5f8447821a011000cd040",
+      "en_sha256": "c423b1e57ea0cf72966d6917a30e73e250d0c6cbc92a3bd13808ae0c27ee5f2b"
+    },
+    "dataList[id=22].content": {
+      "pl": "Bogacze, nawet jak sami się nie biją, robią sobie wzmocnienia ciała, tak na wszelki wypadek. To nie jest przypadkiem udawanie?",
+      "kr_sha256": "5a927bb214a1c57d1c2569c77f632797ae4ce208b0113f6ca4d34003aa9b6ea7",
+      "en_sha256": "2e1155bc4ce53a9a6b36328be9f6e8e8cb9411c709c49b010d82db344e1fe81c"
+    },
+    "dataList[id=23].content": {
+      "pl": "Niekoniecznie. Metod wzmacniania ciała jest wiele, a w zależności od rodzaju jedni odczuwają do nich wstręt, inni cierpią.",
+      "kr_sha256": "8dd852bd5982580202baca203d288a3b51fedf776da067fd5f3ac774ca76051d",
+      "en_sha256": "2f0dae1fd7656c3c795de229aaccb1e26888981575d01906df8af2764d59800d"
+    },
+    "dataList[id=24].content": {
+      "pl": "Są nawet Gniazda, w których Piórom bez odpowiednich kwalifikacji zakazuje się zabiegów powyżej pewnej mocy.",
+      "kr_sha256": "85e9c43341e6bc32018eb0181757abebe2b9c9a37e8ff6b3f0a5b357ed86d30e",
+      "en_sha256": "ef52bf3429f2d8687997a10cdd14ae079e15780733a66471a68746b5621bd15b"
+    },
+    "dataList[id=25].content": {
+      "pl": "Żeby czasem ci na dole nie zdobyli siły i się nie zbuntowali, co? Nie?",
+      "kr_sha256": "79c18479fbb5cecfc102fc8d68b6c484bd9d6a838f86504bb0f34fe2e9ad06d1",
+      "en_sha256": "5b0e56092fa2a4996a1108be194dd145ecf6efceb8ddac3fa14c54df17a56ec4"
+    },
+    "dataList[id=26].content": {
+      "pl": "Nie można wykluczyć i tej możliwości. Każde Gniazdo ma pewnie własne powody.",
+      "kr_sha256": "e03a742946f928eb7741e76bf862788372013c0008ab539dfe9bd5407380c578",
+      "en_sha256": "b5f62bb041f1eab956a11361e2d4a990cf01922d62961ee09924accac8b5c5af"
+    },
+    "dataList[id=27].content": {
+      "pl": "W gruncie rzeczy jednak wzmocnienia przypominają pojazdy o dużej mocy. Gdyby ktoś niesprawdzony prowadził pojazd o mocy, nad którą nie zapanuje…",
+      "kr_sha256": "88e16d6076045697348fad40e62f8c0bbdc0565472288c379d7fbec5fe0c14e8",
+      "en_sha256": "97b515d0faf99cf6fd51845f7ba066eb939634581ca5d46f04f88b1a314bbbb6"
+    },
+    "dataList[id=28].content": {
+      "pl": "rozmaite porządki w Gnieździe szybko by się posypały, więc chodzi tu w dużej mierze o zapobieganie temu.",
+      "kr_sha256": "5b903077d4b8a8758902decfecc869d6dfc70e854b96013e411a18f03a8ecbe4",
+      "en_sha256": "6413d83869d75e66ad23fb54474473c03262a7016514409e59c58fd3a618730b"
+    },
+    "dataList[id=29].content": {
+      "pl": "Przepraszam, że przerywam ten żarliwy wykład, ale dla jasności: ja nie udawałem, naprawdę bolało.",
+      "kr_sha256": "ff35c7771bde3f73324bd4fad92d42280e8a7495a364c6755199bedfb1e8945d",
+      "en_sha256": "929e00306f7caa994949c510d3891fa51a2db90596ef0c828fc3d506338db073"
+    },
+    "dataList[id=2].content": {
+      "pl": "Ups… niechcący wystrzeliło.",
+      "kr_sha256": "8ff005e573e03fa2b95cafc036120acdca98b56481277d2d35ea1e34571ac061",
+      "en_sha256": "ae6c93425edab04fb1c42d43df2585a7f418b00908b2a33cc9624b6ea5dc57cf"
+    },
+    "dataList[id=30].content": {
+      "pl": "Wkrótce pojawili się znajomi. Razem z tym rytmicznym odgłosem kroków, którego nie sposób zapomnieć.",
+      "kr_sha256": "316ca0006834d8caaaf4a70fccfc935b939bbc2865b7fa218f19102009374496",
+      "en_sha256": "384382001ad468677555c6cb9e5c440370a1515ae59b1108e041b57c1ea19620"
+    },
+    "dataList[id=31].content": {
+      "pl": "Iii!",
+      "kr_sha256": "8e13e6988cb6bce48114d014cd6f6eca6eab2dde34761c5c0bc07d33931e4386",
+      "en_sha256": "6ee91b281611bc416aa1aabb005dd4634ddee6cad28ba96e1039432d78292938"
+    },
+    "dataList[id=32].content": {
+      "pl": "T-to ci z punktu kontrolnego…",
+      "kr_sha256": "2fc56b8f28837e87b538dbca0e17d194204704ad54eb7e9bc3a00b087be079b3",
+      "en_sha256": "6afec1948528bb22ab7cd18a1aba4262fcaf19828169380c0a9f73b5d7236785"
+    },
+    "dataList[id=33].content": {
+      "pl": "Teraz to nasi niezawodni sprzymierzeńcy.",
+      "kr_sha256": "6d3438861d1d229d594af4bd61a4f90b2d56e9544c1cb63e79912b725ee68c01",
+      "en_sha256": "2a6478b6b0f4f3fe28d798b15e82e315edd38513f3ab1adca6b754a848e381d2"
+    },
+    "dataList[id=34].content": {
+      "pl": "<Te roboty… wyglądają naprawdę groźnie…>",
+      "kr_sha256": "0dce2ac948fa85031cf994fcc827d9a88a37762c206e75b719ff2b4b1e0ef58f",
+      "en_sha256": "ce7006e47c356b3d36f4697b7903b0b454d4226172ede7d4b4b59bf164d8ce8b"
+    },
+    "dataList[id=35].content": {
+      "pl": "Wykrwawienie w ciągu 5 sekund. Uszkodzenie kręgosłupa na długości co najmniej 12 cm. Trafienie w tętnicę wieńcową. Zmiażdżenie czaszki.",
+      "kr_sha256": "7d000c54174b29426d50f2d52c2fd924fc2f890258d79fd721a99930c2535236",
+      "en_sha256": "2c636c32cbb9dc00f6456c33ecc79b20998e9bf8454e0a5ffd967e54a5a06955"
+    },
+    "dataList[id=36].content": {
+      "pl": "Dzięki temu każdy wróg ginie na miejscu bez zbędnego cierpienia.",
+      "kr_sha256": "f968aa7dd8d06241a110cdf3e9f1eb35b161c07852048816b99286e8381f82f0",
+      "en_sha256": "b04a04279b76d991f63a19044b9448fcc5770bb9aebc40ba0deb527c384c7d35"
+    },
+    "dataList[id=37].content": {
+      "pl": "Niby zbędne cierpienie, ale chodziło chyba raczej o to, że jak zostanie kawałek mózgu, to gość wraca do życia, i to jest kłopot, nie?",
+      "kr_sha256": "8cbd8f172aa353b48c2b6feb9bccda3932664065f443909700f68aba3fef62aa",
+      "en_sha256": "8ff0cb638399078865ca75c1636e0260741ac90f96abd3fd9c0fa1440a9c8959"
+    },
+    "dataList[id=38].content": {
+      "pl": "Słuchajcie, jeśli to nie kłopot, to może chociaż udacie trupa, nawet jak nie zginiecie od razu? Ktoś tu całą noc nie spał, bo ulepszał funkcję natychmiastowego zabijania.",
+      "kr_sha256": "2e20a7f45dac40a0abf0366db1897f2a49061faec873c1923f69c8cb77bcd499",
+      "en_sha256": "da3d61d2f3d1c172ebcf558f9db57ac35e48f9836cf714afa01f6398ea11f9cc"
+    },
+    "dataList[id=39].content": {
+      "pl": "Cicho bądź.",
+      "kr_sha256": "9c172128b063c78c0a56d63c0804f1e523d94e4b1b5cee28d76b61fc34317f3d",
+      "en_sha256": "c26fbe7f8dbbfa8ffc53254f9d0ff7eb418d463f2e5396e27af2e25428ff610b"
+    },
+    "dataList[id=3].content": {
+      "pl": "Wykryto drugi wybuch. Pracowników prosimy o aktywowanie posiadanych ampułek regeneracyjnych i…",
+      "kr_sha256": "d06988f76f18a24c2a7bf345548f07b141cc2c5405416fb505ecd0b121a7a652",
+      "en_sha256": "3c8bf0122ce38bec10a86f9961b51d53d53812b49ac298fcaf7bc775fa59c81b"
+    },
+    "dataList[id=40].content": {
+      "pl": "No widzisz~ Mam rację, jak zawsze. Przy takim odrzucie przebija się tylko do płata potylicznego. Musisz się zawsze przekonać w praktyce, żeby ci ulżyło?",
+      "kr_sha256": "4f8db9c3d36064f4ab7d9d202044832c6eb80e0186e0c94fca1236d58f303ce1",
+      "en_sha256": "953f4ad782759fb3fdc080b37a1501152a9e1f292ea287b78d7b475a79bcab39"
+    },
+    "dataList[id=41].content": {
+      "pl": "Cholera… powinno przebić aż do płata skroniowego.",
+      "kr_sha256": "2dcb1a11ce86a3b66174eb1c8dd3ea15ab18f5064ef0e989a6e6cd7e3b1967f8",
+      "en_sha256": "6817469fd268344abfe2527a8637336693e3f16d2008821190341677a68ad04b"
+    },
+    "dataList[id=42].content": {
+      "pl": "Nie damy się. Roboty to i my mamy. Zaraz się pojawią…",
+      "kr_sha256": "1c23763faa1a771fa9c1ae249cafc9b4c9c006d08a62d569f2373e0a0558bfb3",
+      "en_sha256": "a697e64cfe2ecf5ccf9c371913c93ffaf0c6a77e2d32f3602927873a346f4eeb"
+    },
+    "dataList[id=43].content": {
+      "pl": "Aha, i proszę! Dron podający ampułki regeneracyjne.",
+      "kr_sha256": "5d18ebe410f1196e3e4b267480b31dd26797d83f92ce85ca5f1ada2fd24ed8c0",
+      "en_sha256": "13ce3b5912c34c462ca28197904936bf1af5b6a4e85713503dabd66ff2a192c1"
+    },
+    "dataList[id=44].content": {
+      "pl": "To musi być niezła pomoc. Podaje ampułkę od razu, kiedy ktoś zostanie ranny?",
+      "kr_sha256": "99669d8271596c5f8d5270273fbb8524e34c5b4715505a3d3b522e847b6b4535",
+      "en_sha256": "64c72eb89c2e1edef49a55e529b254fea754fc8b4f55a4d24783f0575477e87d"
+    },
+    "dataList[id=45].content": {
+      "pl": "Tak. O ile nie odpadnie im głowa… i ampułka zostanie wstrzyknięta przed upływem złotej godziny, zanim mózg przestanie pracować… są nieśmiertelni.",
+      "kr_sha256": "c6ac1f071c4a3f24a8e143b1e8ab5a3b85c2705c5dd44c7a1d9dcc9686223154",
+      "en_sha256": "fdfe7b27f3dbb4472c4f28d284fa32a40ceea417cbff21589686aa21d0ddc728"
+    },
+    "dataList[id=46].content": {
+      "pl": "…Kh.",
+      "kr_sha256": "ac7736928f49b093604f9ff83447bc247ddd03d3a6a190c76252e1418a8554a3",
+      "en_sha256": "33a51b05045e822ea082825740da0d57ed905ee9d225b5de4bac12610df09994"
+    },
+    "dataList[id=47].content": {
+      "pl": "Przebite narządy…",
+      "kr_sha256": "d0802d77329c6013f9338c3a7871c28851e760f1b896a0901fb58c967075fcb7",
+      "en_sha256": "212b3097ebd921f08668647b87fd32391d4ac371dbeb24259a2c5cafd0c77e90"
+    },
+    "dataList[id=48].content": {
+      "pl": "…Khaa!",
+      "kr_sha256": "09ee90d2b65c2ae78fb4fdfd8a478018d0958a44811243f50f5ea8675522ff70",
+      "en_sha256": "6b762614d0487066b0ba4e843a9d5c4eb0186028649f9fbda9b51e218ae73236"
+    },
+    "dataList[id=49].content": {
+      "pl": "czy złamane kości da się przywrócić do stanu sprzed urazu w kilka sekund.",
+      "kr_sha256": "e27780f489508a9951009bcdd802b0090dc8556393843e4a909267e497ed1109",
+      "en_sha256": "37b0c680500b93f943b40c4c3906ce055161637e061ef13ee4c949306e9362ec"
+    },
+    "dataList[id=4].content": {
+      "pl": "oczekiwanie na ochronę K Corp., która przybędzie w ciągu 18 sekund, sekund, sekund…",
+      "kr_sha256": "f6c425fe7965b270058b309c21172e8e6187998eabbd427a26d5cad86bb81753",
+      "en_sha256": "56954b0e3e52dd7514c62e6befedc6f074c067c6655dd98f0be587ee7508e39b"
+    },
+    "dataList[id=50].content": {
+      "pl": "Mimo to… nie mogą przecież nie czuć bólu. Czemu oni tak spokojnie…",
+      "kr_sha256": "89bb412e23eeca4f546dbd314bb9ed68626c4e564b93b56de3a0f97ba3675f11",
+      "en_sha256": "c498ca53cf86af4d5471e604b6cf72bbd931d217ca1f90f0841e07b01e13eb66"
+    },
+    "dataList[id=51].content": {
+      "pl": "Nawet nie spojrzą, kiedy obok tnie się na kawałki ich kolegę.",
+      "kr_sha256": "e0d1b8123e5bf512a737f289ea472a06869392c4924ecbf7f2b4a3093eb3d8b9",
+      "en_sha256": "50eeb8b0ed0895dc2fe099aa1ae196e993a3acb22e99a34df78b4405d1e61501"
+    },
+    "dataList[id=52].content": {
+      "pl": "To naturalne.",
+      "kr_sha256": "25730eea30cb4279344e203772cde683996d9af4f6bb6a4adc4f8cd0955ebd0b",
+      "en_sha256": "a4b446eeda53ba5eb64c256c4a16d6bd68b9f14b35667228d6d5ae5b04703ee7"
+    },
+    "dataList[id=53].content": {
+      "pl": "Jeśli w kilka sekund wszystko wraca do normy, każda ocena staje się sprawą drugorzędną.",
+      "kr_sha256": "424f68ac07316eae4d370be8a9d35895f21bb8c619d35ef1d644d50cc28e5b24",
+      "en_sha256": "3b64c74d1f881e31dfcb2116d53f51a8c81bc7c84027f4dd2c144d2431e0ac22"
+    },
+    "dataList[id=54].content": {
+      "pl": "Skoro tak… to czy i my kiedyś się tacy staniemy?",
+      "kr_sha256": "1adb0f2b11d3cbbb2833878314edf3e7aaec0aa73acfc95a2cd6e488698a88b0",
+      "en_sha256": "47f72d1b8140748ca48206224c398c129cc73f3fc86d9abe5aa881fbf90278d0"
+    },
+    "dataList[id=55].content": {
+      "pl": "Nie rozumiem, po co o tym myśleć.",
+      "kr_sha256": "80f68a44edb869950930bfdc439cff7de985912437369a7db45a98c2bda8fea3",
+      "en_sha256": "9fdd197081ac0fca6203c0d49dcf879d1329ea0641350133b5c0a5cc01ebf23a"
+    },
+    "dataList[id=56].content": {
+      "pl": "Bo to ciekawe.",
+      "kr_sha256": "b1e21660c815b79774bc382ee459096efca5c40eaa4cf06f45aa9312da53ef70",
+      "en_sha256": "fd411d3d7554e1fcc5de8b30ab1e2d4d98ecc0f5a9178ae2554f93afad1f4900"
+    },
+    "dataList[id=57].content": {
+      "pl": "A tak w ogóle… kim są te nowe twarze w nieznanych strojach? Ktoś się przedstawi?",
+      "kr_sha256": "f55cfb1a3338709aedce42ac226ec6e988c48e9b4905adc938d26b863f6371e5",
+      "en_sha256": "f496267a95239f04dc3ac7c8e54a716df6c0b49f355b3f40f080168d6ad788a6"
+    },
+    "dataList[id=58].content": {
+      "pl": "Nie nasza sprawa.",
+      "kr_sha256": "746819cf2216f0340dddc8acbfd96acf4b758a5f60a4425c26cc4f6a309a0b60",
+      "en_sha256": "8e14bb45f83d863485e2fb4a6f51e4d987d4f264d24dfa413470c95bb4a9be80"
+    },
+    "dataList[id=59].content": {
+      "pl": "No tak. Ale jak się tak na siebie gapimy, to trochę głupio. Ktoś chyba musi zacząć rozmowę, nie?",
+      "kr_sha256": "8773ec4bd3860fa6bad73a4229de88e0868fa63830b294beb69189f45dbad069",
+      "en_sha256": "84e38116f3704f2f4261bfab7b6b21c22d794a279dd8f68fed2d45cfc3c619fb"
+    },
+    "dataList[id=5].content": {
+      "pl": "Ten komunikat ani trochę się nie zmienił. Czemu takie rzeczy zawsze mówi się tak spokojnym głosem?",
+      "kr_sha256": "0339336206b1af40a1c1e8d531112051fb57d025916621755e7477331e107934",
+      "en_sha256": "108ca6316117f2cd058080da6008b28c6dde3b0d912f5369422cd20a9c5f124e"
+    },
+    "dataList[id=60].content": {
+      "pl": "…Czemu mielibyśmy się przedstawiać jakiejś bandzie terrorystów?",
+      "kr_sha256": "281577dc73de14190b947ef11720fe1b2f2af7a117030d8c8d65b5f3413f7fff",
+      "en_sha256": "bf546cc315db9812dcc9b5085b73c77f03289e93d407c855ba0d346dc16f2bd9"
+    },
+    "dataList[id=61].content": {
+      "pl": "Nie jesteśmy żadną bandą terrorystów. Uważaj, co mówisz.",
+      "kr_sha256": "bee40e225ed7a3d32c34e054a4307d9bc00c329cd6951741dab7147f6978048c",
+      "en_sha256": "49ce66725f5bf7306042abd5f9fbf8be9e1de203a64282dee6608be536733415"
+    },
+    "dataList[id=62].content": {
+      "pl": "Mnie się to brzmienie nawet podoba. Pasuje do moich wartości z czasów, gdy miało się cztery lata. Co prawda w wieku jedenastu lat praca o atomach wygrała konkurs i nie było wyjścia, trzeba było odpowiedzieć na wezwanie studiów doktoranckich…",
+      "kr_sha256": "c7075adff402efcbf148737ef47028a71dac5d54842065c832b96f43eaabff80",
+      "en_sha256": "0987971566970c2ede04c18dffbacf888b7595cd03e9d323f911771c419fafa1"
+    },
+    "dataList[id=63].content": {
+      "pl": "Cicho bądź. Jesteśmy Sojusz Wyzwolenia Techniki.",
+      "kr_sha256": "c681b8ff230a7d010d789ac6e644e8b99fd0216525faf6d514a926177e8f49c2",
+      "en_sha256": "033f9b81d66aafb1b41a79ead6f379c7ae5a37fa0e8673a805ba647f313727c4"
+    },
+    "dataList[id=64].content": {
+      "pl": "Jaką technikę wyzwalacie? Technika też pragnie wolności?",
+      "kr_sha256": "7f4917075fcc192d96a996118ab9768d1f26300e7d4ccf3eccf2fa8324c68c34",
+      "en_sha256": "a02ffc96672ffc1400cabf9ada0c6380f130ae28afa68c9f5baa33a806fcab28"
+    },
+    "dataList[id=65].content": {
+      "pl": "Chodzi chyba… o zwierzęta w tej pracowni?",
+      "kr_sha256": "96ae59af83f23f2e5556f47d1f5103f6fd0852868fc3b6fe3b78ae545ca7ec1f",
+      "en_sha256": "5d00a3aa795941eec46caa22685bb13245520cfd7e122ac5f44fa27162ff3c56"
+    },
+    "dataList[id=66].content": {
+      "pl": "Słyszałeś? On chyba myśli, że jesteśmy jakimiś obrońcami zwierząt.",
+      "kr_sha256": "d67e1c1cb343f77c49ac07a851553436cc2925863bc83304e2b0610608efb79b",
+      "en_sha256": "41aeaa0f7882d11818305e34e936a139c5b21643facbd2f45ce315fd35b56516"
+    },
+    "dataList[id=67].content": {
+      "pl": "Przykro mi, ale ta staroświecka moda dawno minęła, kochanieńki. Myślisz, że zarywamy noce przy składaniu maszyn po to, żeby jeść kurczaki szczęśliwie wychowane i zdrowo usmażone?",
+      "kr_sha256": "a42333049c42f8a417adefd0ebd09ff18ff8472af8a8135120eef210714f4a73",
+      "en_sha256": "7de1a95f2d1649996af49089ca0833ce87e2d96eff983c1a8ef05d89bb37691a"
+    },
+    "dataList[id=68].content": {
+      "pl": "Zwłaszcza śruby typu X-32 trudno teraz zdobyć, trzeba je zamawiać przez inne Gniazda. Wiesz, ile się za to płaci podatku?",
+      "kr_sha256": "a1568020ae54f9b9173dc6dabaa0cf5db9310aa5a9ecff47a3c0bb8c59a76d9a",
+      "en_sha256": "24beb42db5509c0ecda42a3e1d9941663d3db9cac9678ab4a6aca7b8a0319c7d"
+    },
+    "dataList[id=69].content": {
+      "pl": "Śrubę typu X-32 można zastąpić, odlewając śrubę c-9 i hartując ją w odstępach dwugodzinnych.",
+      "kr_sha256": "17619231f4fd7f8573725015ba4a875959aa53674e93bdd49101bdc177d0f9e6",
+      "en_sha256": "c98946876855312d2e34cc0e9548d5a87a3050806ce050e88be6b9b5020d5437"
+    },
+    "dataList[id=6].content": {
+      "pl": "Gdyby tak trochę podyszeć, ludzi łatwiej by się ewakuowało, nie?",
+      "kr_sha256": "2164a4ced197b81c5dbec867d53feb2fb87adfe47017f7b3efa77db5802be5e4",
+      "en_sha256": "2e6c0c7df3811e842c23690214c355a6639eb28bab3bf56f715f719c61665d3f"
+    },
+    "dataList[id=70].content": {
+      "pl": "Też mi mądrala, jaka…",
+      "kr_sha256": "3fec2f43c182a11ed07f14296168aaa744b02dcaac936e4be76a9fb4ebded49f",
+      "en_sha256": "62575c94fd6e7f9cdfc0929adf056b3e217d096539b1aa39fa6ec8c63183d285"
+    },
+    "dataList[id=71].content": {
+      "pl": "O… o… nie, czekaj… to ma sens.",
+      "kr_sha256": "997343efd3db2d4a340b53df79f956a2dc91aaf1c8de9a972e26d0ade6ec0121",
+      "en_sha256": "172f3d5c900e3d454e2d9e5d3871c19971fec561cd9acfe09fc0eb51a9d8a849"
+    },
+    "dataList[id=72].content": {
+      "pl": "Czemu ty dajesz rady nawet wrogom, Faust?",
+      "kr_sha256": "cdb89ea3069415b65ef1cd16bebb57eb9d0c16ae11f5a84842c482cdb78baa48",
+      "en_sha256": "9d6dfd9d80d1324600d7a0a0d2e880bc51da21f9b0b102370299e2b0a71bd908"
+    },
+    "dataList[id=73].content": {
+      "pl": "Pan tego nie zrozumie. Badacze mają coś w rodzaju przekonań, które są ważniejsze od śmierci.",
+      "kr_sha256": "e593141c287c5da9a3503e27c97016a292512987f59c858d87cd8880b11ce1a2",
+      "en_sha256": "d4c5d7d3b8520fa3bdffbad9663f6cb11b24b1acbc0aa245f337a5134463d577"
+    },
+    "dataList[id=7].content": {
+      "pl": "No właśnie, jak ktoś zaślepi się techniką i nauką, to przestaje mu się chcieć wczuwać w cudze uczucia.",
+      "kr_sha256": "2cdd487ed4fffbf56fc25700dfd12e765eab86241966b586b0780d8066a3a3e4",
+      "en_sha256": "03ae199ebf4cb1bae25bb74ad0873aab99d949ac4fc6cebb3d7085aa386f32a8"
+    },
+    "dataList[id=8].content": {
+      "pl": "…Za dużo gadasz. Cicho bądź.",
+      "kr_sha256": "76b059cab599c7ff9ca8d83ec3ece5f79ad32bfe17cda604e8731b8a5b188350",
+      "en_sha256": "7a8adc53093d0e80e3bc80ac332a94219720e7407548b510a24ca2c541e6d63d"
+    },
+    "dataList[id=9].content": {
+      "pl": "Wszyscy cali? Kto nie jest cały, może dostać ampułkę regeneracyjną. Normalnie trzeba by zrobić próbę zgodności krzyżowej, ale skoro sprawa pilna…",
+      "kr_sha256": "68463dd35954458e2559384385d45dee8b3874bece5165f48ab2b115e96235ae",
+      "en_sha256": "194c703dccf0f6d55a6916129bf54d1af0bbab4251c509c62cc208a82fd2c173"
+    }
+  }
+}

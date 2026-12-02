@@ -103,41 +103,41 @@ Cóż, to chyba nie dość spokojna chwila, żeby się nad tym zastanawiać. Pra
 ## Fikser Warsztatu Różanego Klucza: historia Gregora — Fikser Warsztatu Różany Klucz
 
 **???:** Khagh!
-Sounds of a chainsaw rumbling and roaring.
-**???:** Ugh...
-Sounds of a person's limbs being cut, hurried footsteps making an escape, and another pair of feet following them.
-This is how the child's outdoor work always looks. He takes care of wet jobs for his office, and goes on to handle the next one.
-**Gregor** (*Rosespanner Workshop*): Bah... Why is this thing so sluggish now?
-**???:** H—Help-
-**Gregor:** Oh, there we go.
-...Doesn't look like a scene too pleasing to keep watching, right?
-**Kind Employee** (*Rosespanner Workshop*): Here, mister~ A coffee for you.
-**Gregor:** Well, I'll be... Thanks a bunch!
-Once he returns to the office after a hard day at work, the child always does the same thing in the same spot.
-Holding a cup of cheap instant coffee in one hand, he smokes cigarettes until his fatigue yields and goes away.
-**Gregor:** No creamer, huh? You really care...
-**Kind Employee:** I've been making coffee for you for months now, how can I forget what you don't want?
-Chatting up, the employee who brought the coffee to the child lit their own cigarette.
-**Kind Employee:** Done with today's work?
-**Gregor:** No... Leeet's see.
-**Gregor:** I got two jobs done at once earlier today, so... There'll be some rest for me if I handle one early in the morning and one at daybreak.
-**Kind Employee:** Oh my... Are you sure you don't need to take it easy?
-**Gregor:** Eh... I gotta work hard to earn a lot. There's a fella who works overtime everyday, too, no?
-**Kind Employee:** At least he mostly does paperwork...
-'Fwhuu', the child exhales cigarette smoke, making a bitter smile.
-As the employee said, the child was aware that fatigue was wearing his body down with each passing day. He's human, after all.
-But, the child has a dream.
-**Gregor:** If I'm gonna make a machine that Tres will approve... it'll cost a fortune.
-**Kind Employee:** You're still at it, mister?
-**Gregor:** 'Course I am, bud~ Can't stay in this vicious workshop 'til I die, now can I.
-**Gregor:** Gotta make my own workshop product and stand on my own. Isn't that right?
-The child shook his arm with the coffee a little.
-Sometimes, it's a chainsaw. Sometimes a dagger, and other times, a flamethrower. That arm was 'his own machine' the child has been preparing.
-Though the child has been working himself to the bones as he didn't have the funds to apply for an approval or mass-produce the arm, he felt he was still fortunate.
-If even the gear he's been tinkering with all by himself required an approval, he'd have had to forfeit his dream.
-**Kind Employee:** ...Alright. Stay safe out there. You know you're the one that keeps our office running, right, mister?
-The child would only snuff out his cigarette with a snicker.
-He had no need to answer. Whether it was true or not, it didn't change the fact that it was time for him to get busy.
+Terkot rozpędzającej się piły łańcuchowej.
+**???:** Ugh…
+Odgłos odcinanych rąk i nóg, tupot uciekających stóp i drugi tupot, który je ściga.
+Praca dziecka w terenie zawsze tak wygląda. Bierze na siebie najcięższą robotę biura i zaraz rusza w kolejne miejsce. I tak w kółko.
+**Gregor** (*Warsztat Różany Klucz*): Ech… czemu to tak opornie chodzi?
+**???:** R-ratun-
+**Gregor:** O, poszło.
+…Chyba nie jest to widok, na który przyjemnie się patrzy, prawda?
+**Kind Employee** (*Warsztat Różany Klucz*): Wujku~ Proszę, kawa.
+**Gregor:** O, o… Dziękówa!
+Kiedy po robocie wraca do biura, dziecko zawsze robi to samo w tym samym miejscu.
+W jednej ręce tania kawa trzy w jednym, w drugiej papieros, którym się zaciąga, dopóki na siłę nie przegoni zmęczenia.
+**Gregor:** Bez śmietanki? No, dzięki…
+**Kind Employee:** Od miesięcy robię wujkowi kawę, to jak tu zapomnieć?
+Osoba, która przyniosła dziecku kawę, rzuciła jeszcze jakiś żart i odpaliła własnego papierosa.
+**Kind Employee:** Na dziś już koniec?
+**Gregor:** Nie… zaraz, niech no po-li-czę.
+**Gregor:** Wcześniej skończyłem dwie roboty za jednym zamachem… to jeszcze raz nad ranem, raz o świcie i będzie można trochę odpocząć.
+**Kind Employee:** Ojejku… A nie lepiej by tak po troszeczku, co?
+**Gregor:** Daj spokój… Jak się haruje, to się zarabia. Jest przecież taki jeden, co codziennie siedzi po godzinach, nie?
+**Kind Employee:** No ale on to głównie przy biurku…
+Pfuu. Dziecko wypuszcza dym i uśmiecha się gorzko.
+Tak jak mówiono, dziecko jest w końcu tylko człowiekiem i samo wiedziało, że z każdym dniem coraz bardziej zżera je zmęczenie.
+Ale dziecko ma marzenie.
+**Gregor:** Żeby zbudować maszynę, którą zatwierdzi Tres… trzeba kupy forsy.
+**Kind Employee:** Wujek dalej nie odpuścił?
+**Gregor:** A czemu miałbym odpuszczać~ Nie będę przecież siedział w tym warsztacie wyzyskiwaczy, aż umrę ze starości.
+**Gregor:** Trzeba szybko zrobić własny warsztatowy wyrób i iść na swoje. Nie?
+Mówiąc to, dziecko pomachało ręką, w której trzymało kawę.
+Ręka, z której raz wysuwa się piła łańcuchowa, raz sztylet, a raz bucha ogień. To była “jego własna maszyna”, nad którą dziecko głowiło się w pocie czoła.
+Nie miało pieniędzy ani na zatwierdzenie w Stowarzyszeniu Tres, ani na produkcję seryjną, więc harowało jak wół, ale mimo wszystko czuło, że i tak ma szczęście.
+Bo gdyby nawet maszyny dłubane w pojedynkę wymagały zatwierdzenia, musiałoby bez gadania porzucić marzenie.
+**Kind Employee:** …No dobrze. W każdym razie niech wujek na siebie uważa. Wie wujek, że bez wujka nasze biuro by się nie kręciło?
+Dziecko tylko zachichotało i zgasiło papierosa.
+Nie musiało odpowiadać. Czy to prawda, czy nie, i tak nic nie zmieni faktu, że teraz musi się zbierać do roboty.
 
 ## Południowa Sekcja 4 Stowarzyszenia Zwei: historia Gregora
 
@@ -1210,7 +1210,7 @@ I hadn't told him the first thing about the thread I wanted. Still, when he head
 | 11202 | Południowa Sekcja 6 Stowarzyszenia Liu: historia Gregora | PL |
 | 11203 | Zastępca kierownika pierwszej klasy G Corp.: historia Gregora | PL |
 | 11204 | Pomoc kuchenna R.P.M.: historia Gregora | PL |
-| 11205 | Fikser Warsztatu Różanego Klucza: historia Gregora | EN (fallback) |
+| 11205 | Fikser Warsztatu Różanego Klucza: historia Gregora | PL |
 | 11206 | Południowa Sekcja 4 Stowarzyszenia Zwei: historia Gregora | EN (fallback) |
 | 11207 | Pierwszy oficer Piratów Podwójnego Haka: historia Gregora | EN (fallback) |
 | 11208 | Kapitan Klanu Kurokumo: historia Gregora | EN (fallback) |

@@ -41,6 +41,11 @@
         "kr_sha256": "c17124f4fb2ab4276f551a7e1bf05b8cc4c900b7ae180a011d42f66344f5aea9",
         "en_sha256": "e449e72b3014d1b6ab496b37e0d75809028066486a9cf88c7b7a4636a88e568c"
       },
+      "슈렌느": {
+        "pl": "Shrenne",
+        "kr_sha256": "06a92cc1285d59e90ddece4ab384171735ed533d735df960b0b9e4b9389094eb",
+        "en_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
       "싱클레어": {
         "pl": "Sinclair",
         "kr_sha256": "938bebd5a73c5f421d45abc111557826fcb011f6aa67416c4b1cc9ac689311a4",
@@ -118,15 +123,95 @@
         "kr_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
         "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615"
       },
+      "K사 거리 어딘가": {
+        "pl": "Gdzieś na ulicach K Corp.",
+        "kr_sha256": "f6b11880ebd3e2a7eb37f445c760c37fef4e50a2e7cf4c6d452592aab7165a0b",
+        "en_sha256": "88889d897c0aaf611c96ee81b0bfbfb780177de55b9e406987e6d0a047a6cbba"
+      },
       "K사 검문소": {
         "pl": "Punkt kontrolny K Corp.",
         "kr_sha256": "7e185e9e77dc4bcb0684f7aef5196df55067c0baef3678b084142e1cd277c8ad",
         "en_sha256": "f826c30ec7219828a97c4b3fd8069d7ad8405b63bfaf79ae7a82046c9cd8be43"
       },
+      "K사 둥지 어딘가": {
+        "pl": "Gdzieś w Gnieździe K Corp.",
+        "kr_sha256": "846c2ca5b1b83604569c01fe59ab093f2efbf29a8db5b775311d192b188bdd6b",
+        "en_sha256": "53ffa2c05bd6cb14798d8b3dca8abc04af3e72ab2e1e563e69bce23634bfac9f"
+      },
+      "K사 로보토미 지부 관리자실": {
+        "pl": "K Corp. - gabinet Kierownika filii L Corp.",
+        "kr_sha256": "ad22036d11d433428dc81fb683fd53df7b2b1a48bfa8b70948b5777f0c2142a2",
+        "en_sha256": "296410159177f97c75dd74caa839bb2255f1061b886525b5663c279bef0c1680"
+      },
+      "K사 로보토미 지부 어딘가": {
+        "pl": "K Corp. - gdzieś w filii L Corp.",
+        "kr_sha256": "780049b24f529179469766bafcff21ae22e8258c4ac8669be74cd46ddc8e5b61",
+        "en_sha256": "4c884dd1a4dbc9963cb7d31a8723e51fca3cc9081098d06e30f120e9b1e0ce91"
+      },
+      "K사 로보토미 지부로 향하는 길": {
+        "pl": "K Corp. - droga do filii L Corp.",
+        "kr_sha256": "b609fab77606e5bb31dc8ebd951f2457ce06a71aee55d4506840f137c9f168b4",
+        "en_sha256": "af0f922dea4c013368b6a7a85b3a778df5bb9febd4b9662c60c6adda12c191aa"
+      },
       "K사 번화가 골목": {
         "pl": "Zaułek w śródmieściu Gniazda K Corp.",
         "kr_sha256": "ebef4d96aa23a0babf005dcc620fee4a8265a03e4e777af39fba15e8d3e445f0",
         "en_sha256": "659c410a38fcabaad9094eb83f97fa77e3f12263d62450f28f85a24c2dc63040"
+      },
+      "K사 어딘가의 실험실": {
+        "pl": "Pracownia doświadczalna gdzieś w K Corp.",
+        "kr_sha256": "b3eae5e30e1a1184616306502461038ae4aa080743fb177bb6dfc97ad1e63f3a",
+        "en_sha256": "c89273327011ea4d98148ebb214b0908ae4d6673432cccfd1955fa5ccb58d308"
+      },
+      "K사 연구소": {
+        "pl": "Laboratorium K Corp.",
+        "kr_sha256": "616ae24a6aafa345e20c1b2ef380d2ce9198d94c47814329ceb9d33747d961fe",
+        "en_sha256": "c89273327011ea4d98148ebb214b0908ae4d6673432cccfd1955fa5ccb58d308"
+      },
+      "K사 연구소 개량 실험실": {
+        "pl": "Laboratorium K Corp. - pracownia ulepszania",
+        "kr_sha256": "3f11e0dd36e1040beaaf13a50120ea85e7e24c5ae309c624ae989532582cfbde",
+        "en_sha256": "5b43d4aefd50639c03021a58cd204376d91fff71259ce70d4ea0f5fdcd784bbf"
+      },
+      "K사 연구소 로비": {
+        "pl": "Hol Laboratorium K Corp.",
+        "kr_sha256": "36976ad2b06fc75169bfa3d128af60a74b5711a893bc795057de1f4a1d9e2594",
+        "en_sha256": "0428007d8ba5f63ef480ebde52fccb9edeb9802161f4904f3b12805cb997a799"
+      },
+      "K사 연구소 복도": {
+        "pl": "Korytarz Laboratorium K Corp.",
+        "kr_sha256": "0bd6cb19ddd7ec768d7346fa52fbe8d6aec13349bb9036d1fac0373a643e9094",
+        "en_sha256": "da02f6d19d5c5e81adc416b03c4e4d2ffb3ce318015c5df7b191ac68851596f6"
+      },
+      "K사 연구실": {
+        "pl": "Pracownia K Corp.",
+        "kr_sha256": "f86fa24b72ac77eaaeea4cd32f39536f05a916a1350bdc75bb11041b1fc3378f",
+        "en_sha256": "46c3857272eb5da774e01b89d50e599b1bfb854cae0a0b2f402984e45487784b"
+      },
+      "K사 연구실 안": {
+        "pl": "Wnętrze pracowni K Corp.",
+        "kr_sha256": "da53a901906b7ee640bbc9390debd5a744b717b5d0a2912293c520f972f9c45c",
+        "en_sha256": "c89273327011ea4d98148ebb214b0908ae4d6673432cccfd1955fa5ccb58d308"
+      },
+      "N사 사각형의 방": {
+        "pl": "N Corp. - kwadratowy pokój",
+        "kr_sha256": "fee760a3c21887c601712ad31ac074a38f3cca883658626aa358912bed791ee6",
+        "en_sha256": "0979f08ec56d5ddced96dc1ff2a90967de5bd167c75f4fcb80ff4e5710f70fad"
+      },
+      "N사 어딘가의 복도": {
+        "pl": "Korytarz gdzieś w N Corp.",
+        "kr_sha256": "1beadf59902b5f0667e235a9ce12bd9057f0e6fc8a6d7359b357fd123e667f56",
+        "en_sha256": "080a5d3020e1199cd679abe417ff19c4cb1df1f683af92dd8ab42fb713dcdd72"
+      },
+      "T사 도로 어딘가": {
+        "pl": "Gdzieś na drogach T Corp.",
+        "kr_sha256": "da01c81d6544847ef978a569d1a2a01caffe51aa84d126ad3808f1ed9ccbc6ab",
+        "en_sha256": "4ff82b00b853bb82cc1bbd3c03f979a577a21a5f53c30bd974a427be83fcab74"
+      },
+      "감상실": {
+        "pl": "Sala projekcyjna",
+        "kr_sha256": "871be51812a9693b9a42b097b7ea1fc15daa999a45bb1b972a8f368eecde3e84",
+        "en_sha256": "e795b45c5d269192d4df2470b7aa71164ac9aff48b1b36f55b987f2b0c86067c"
       },
       "검은 숲": {
         "pl": "Ciemny las",
@@ -143,6 +228,11 @@
         "kr_sha256": "ed3c8c7f5e586d363644a5df1f63af6b0dbf563ec6f7b9913464711920745de2",
         "en_sha256": "5b547053395f200730a98acb9b3cb3c66d3e77b8b4bec165634cd6585d4cddbc"
       },
+      "꽃이 피던 구인회": {
+        "pl": "Koło Dziewięciu w rozkwicie",
+        "kr_sha256": "71460f0ccd5ea856e97e603ac3852b70bc91ffa94a5e3e271f47eab462128663",
+        "en_sha256": "cc0b548d1dae458c61a369be4a17850ae976245d7d0a9bd055a03dc1c797091b"
+      },
       "끝 없는 시체들의 언덕": {
         "pl": "Bezkresne Wzgórze Trupów",
         "kr_sha256": "9f72e7dae20c113a27836caa37a0407c0949e87dfe6d0dff43c98bf6b5fb026b",
@@ -152,6 +242,11 @@
         "pl": "Bezkresne Wzgórze Trupów",
         "kr_sha256": "789cb41a7820fc5d3a77229b0a200254e2031fe42546da4eb514ba664a896cf2",
         "en_sha256": "9777711d552c9eb8053d795b3168000a4bba888e507dd7245e76754eabf8277d"
+      },
+      "난장판이 된 K사 거리": {
+        "pl": "Spustoszone ulice K Corp.",
+        "kr_sha256": "1e993d91cec885a8e4cd31221857b1eaa6fd3c9064cdc244b38b634e0335ee15",
+        "en_sha256": "b0a1facd8acd460dc0a1dd79d100447747e5a07cf9c0c627dfb448018c47b50d"
       },
       "난장판이 된 카지노 1F": {
         "pl": "Zdemolowane kasyno - poziom 1",
@@ -183,10 +278,35 @@
         "kr_sha256": "58df5553415f5ddbf2cffb1d513f379a63c0e12dd1b7feb7896fb256c1525c91",
         "en_sha256": "a2b4234148cabe22acfb80bc1f6694b9b2ec87d9ecd0519484a8b938ea9bf94d"
       },
+      "소란스러워 지는 구인회": {
+        "pl": "Coraz gwarniejsze Koło Dziewięciu",
+        "kr_sha256": "43cb048c9f3728e7bfb8e9aed7cbe5bb0a49b315bce68104d0c8a75d9a26cd92",
+        "en_sha256": "ab2924d3e372623b0ca272cf12f17f94b2cc244b23c2fbf20a768d9faa43de7b"
+      },
+      "소란스러워지는 구인회": {
+        "pl": "Coraz gwarniejsze Koło Dziewięciu",
+        "kr_sha256": "57720e18ba98afcf016390286f725ed6c422877e3d628301be116639e6709f18",
+        "en_sha256": "ab2924d3e372623b0ca272cf12f17f94b2cc244b23c2fbf20a768d9faa43de7b"
+      },
+      "시들어가는 구인회": {
+        "pl": "Więdnące Koło Dziewięciu",
+        "kr_sha256": "ca7ac135d0145c04dd1f3aea5efea50913f11fb2c67f476f11afb97c59b6a86b",
+        "en_sha256": "b4394bf00bcbd6b6e180d68f4be35973be71551cf4b5663abe1945a572aec1dd"
+      },
       "싱클레어의 옛 저택": {
         "pl": "Dawna posiadłość Sinclairów",
         "kr_sha256": "69c641265a764d44604c6a8b66d241c4201289dbd71f426bf576d279407f00c3",
         "en_sha256": "cd910cf292b44410611cbc5be9b68fabfe12949d9fd51d244cfe93aabe38ab35"
+      },
+      "아무것도 남지않은 구인회": {
+        "pl": "Koło Dziewięciu, z którego nic nie zostało",
+        "kr_sha256": "786307e039de3ec87ac0d66f940cd28aee6c1aed5f6a3760498fce0a21406d52",
+        "en_sha256": "d291cd751463832a2d7f87d101f6f5c8ba4633ce22f180ad7d6f02a462fa5d23"
+      },
+      "아수라장 된 K사 연구소 복도": {
+        "pl": "Zdemolowany korytarz Laboratorium K Corp.",
+        "kr_sha256": "4c0df0c3b5a2485991e22c9add323760d1abea4d22d67fb3c2b2fb1c13d96e2a",
+        "en_sha256": "a7a140dd719994654f4f162a06572312467d61a988059dde372072481656d3b9"
       },
       "어느 골목길 한 가운데": {
         "pl": "Pośrodku jakiejś uliczki",
@@ -213,6 +333,11 @@
         "kr_sha256": "145b724ff2c31693168acc456d07d30a43de927614fd3845eef8c89ce77b34cc",
         "en_sha256": "5519ed88f185b0b05406351f9bb54ae480e6975aacb609125acc4e14dad7b4dd"
       },
+      "외곽 너머": {
+        "pl": "Zaperyferia",
+        "kr_sha256": "9ef586e16827f19dde3bc539e1779cf4c8006365c547f417ff6a88cf9e5750f5",
+        "en_sha256": "299f26f4eafecf430e901445ebd9ab8500397f49e90bf38415c10427a8005dc8"
+      },
       "은봉이네 호프집": {
         "pl": "Bar u Eunbong",
         "kr_sha256": "6835aca744362ce23067221e88c5a25264872afe07c1cd6ce7dbe307cd6c302a",
@@ -233,6 +358,11 @@
         "kr_sha256": "a12aa0210f32e659a287f4d65a2dfd2179966b1e5c645678934904fc30418572",
         "en_sha256": "54919774633162a03f4429144d009707275f646d6294f0e50b55bdf65b2b2cdc"
       },
+      "재구축되는 K사 연구소": {
+        "pl": "Przebudowujące się Laboratorium K Corp.",
+        "kr_sha256": "54dd34f0708b60118f8d33678487697e50ba78989d6a2b4a977cebba0e0e2f09",
+        "en_sha256": "213691fc56cbacc25594aef712e066d06951cd6d8432831badf95a24adb49849"
+      },
       "전당포": {
         "pl": "Lombard",
         "kr_sha256": "bd7c680245358a5b15bcbe6ccc8624c379e902f6d8718b8c96ce464c6ff7157d",
@@ -252,6 +382,11 @@
         "pl": "Podziemny korytarz",
         "kr_sha256": "06e6611c0a53e802e84f03bdfbfafb39b530337492ce3a56c67ec4256d60e505",
         "en_sha256": "7cebc5ce5919bf8c46502a984772e53d61f49388d07969e0db7802688bebf71f"
+      },
+      "침략당한 K사 연구실 안": {
+        "pl": "Wnętrze napadniętej pracowni K Corp.",
+        "kr_sha256": "01822b6bcb8bbf3e6ac78b29c4ca78450bad1a06234631593ff0168cec5022f2",
+        "en_sha256": "cf3b5dfb0bb93f34e9609ecfad01eb2c042bb05004c0f20e34e330a556903644"
       },
       "카지노 1F": {
         "pl": "Kasyno - poziom 1",
@@ -315,10 +450,25 @@
         "kr_sha256": "7f576a149c166196e3d8bade8e696eef8f32220f2b76209f1b1af2d310d90553",
         "en_sha256": "280eda6fb8fa915b776a9dbf5339f5222c7979611d9d288faaae163b8a5b2d17"
       },
+      "2등급 적출직 직원": {
+        "pl": "Pracownik ekscyzji 2. klasy",
+        "kr_sha256": "4d8e8a4ce01f7156cab134fdfc0b1ff2b2eb94c7b0392b302f6fca0cf77402e2",
+        "en_sha256": "7816a73888c63850a2a6ecad53f776260f59ab659547f649bec00a15a3afb1f9"
+      },
+      "3등급 적출직 직원": {
+        "pl": "Pracownik ekscyzji 3. klasy",
+        "kr_sha256": "e6633e84d49bdf6b44bdb5f6b6e1c306dbc184e9f5bd67e5b05ae52dbc983476",
+        "en_sha256": "26d65562dcbbb033dd5aca373f0c93a36a01c377c20d84195840f9babced896c"
+      },
       "???": {
         "pl": "???",
         "kr_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
         "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615"
+      },
+      "K사 전투원": {
+        "pl": "Ochroniarz K Corp.",
+        "kr_sha256": "2acf5283bd72304224815f7737fc97de8162a79e9ba8a5d7870530f37b2ad9dd",
+        "en_sha256": "d9dd0d8da147d899a59721818c139c4f22da0141765d254df1a91b258f5869e8"
       },
       "Siegfried (tylko EN)": {
         "pl": "Siegfried",
@@ -410,6 +560,11 @@
         "kr_sha256": "0ba42d0f9987e89d6572acfd1bbbffab088a7b18ed91e7da66ff6dfb0f5c9a83",
         "en_sha256": "88b55125b87ef023f108e137e22dc00552b2ff3c60a89781a1eb44388cbf64da"
       },
+      "녹아버린 기계": {
+        "pl": "Stopiona maszyna",
+        "kr_sha256": "c7312a0786e4c1a95ec450228d6abb16864ad59c4a8403dd5f2b866b0881b47f",
+        "en_sha256": "eb77af49a6035f90e1ab74b8f3e861401b66238d28d0cd24d7eb8d71624ec4cf"
+      },
       "누군가의 의체 머리": {
         "pl": "Czyjaś protetyczna głowa",
         "kr_sha256": "618ad5f3902aff0293ec89fc547545fd7d234b40e9b30748b4288d26708766e8",
@@ -429,6 +584,16 @@
         "pl": "Wilk",
         "kr_sha256": "ebffc5e113501903ad86692d51b48e4634c62b083c995d458a8048fbf03c6607",
         "en_sha256": "ea858afbf837aae714617e89a36524aced28f7de921f7798e72810fd8839a462"
+      },
+      "니코": {
+        "pl": "Niko",
+        "kr_sha256": "937afc531398bf31bfa9ef7aaa71bc8b3e078062d9aaf239fbfe683a6e4f0e66",
+        "en_sha256": "f5e8d56a253d2dfc0e7113ca4a12d19904f90d1a0a83df102838fb7b55bc13fb"
+      },
+      "다급한 연구원": {
+        "pl": "Spanikowany badacz",
+        "kr_sha256": "398978cef24cf0a60b440b0537a02906cae4d4b1459f0bdab9fac16f53741040",
+        "en_sha256": "47ed2b5e0a6711765833d2fb135819ddf0d52e9bffdf6bf9c67924101f05bbf4"
       },
       "단테": {
         "pl": "Dante",
@@ -455,20 +620,60 @@
         "kr_sha256": "330de2f9fbf049c55aec8c205a6bb6a799c3594fc1f25fb973a283da24c8d679",
         "en_sha256": "c81b45b7caf19046b8aaec1424dda34e4089108e957e3394e0bd185bc28c79f9"
       },
+      "도망치는 시민": {
+        "pl": "Uciekający obywatel",
+        "kr_sha256": "197753e5de6524664a1793a244e4e04e01fd394c3b31d8e19a2a8d9aa4a27c8c",
+        "en_sha256": "91ed2321cc0e698377c34fb9b78f39b48f1c7d98e6fa4bcd6da31e340a935062"
+      },
+      "도망치던 시민": {
+        "pl": "Uciekający obywatel",
+        "kr_sha256": "0b696464e33a33587b662fd282727c955d315d8056129b34cea2a99be7a7b93e",
+        "en_sha256": "91ed2321cc0e698377c34fb9b78f39b48f1c7d98e6fa4bcd6da31e340a935062"
+      },
       "돈키호테": {
         "pl": "Don Quixote",
         "kr_sha256": "8fd85ab396aeecdb6f5c344277292bd6d0b0ffdc3568cf41e2df889e76f41bfc",
         "en_sha256": "20ca82105a33e01a508a42c5fe4af89a6e16c5a1f3c99e15af3becf39282e08e"
+      },
+      "동랑": {
+        "pl": "Dongrang",
+        "kr_sha256": "7314cdb3c253a1ed0b45cca97c5227423ae774d3f0ad1ea1b77232d3e57eb140",
+        "en_sha256": "f51e6eae64532efc0f65717bc98a8424a7d9ada736d8332fb68969c95d103b10"
+      },
+      "동백": {
+        "pl": "Dongbaek",
+        "kr_sha256": "f7dc724c017fe459a5d4e0274e465a81c2751c5cc9d250e442a0bbf1a76ba693",
+        "en_sha256": "6a101a37ecbf086e2a334b3512ce308cdbe434819ccd027f0213f5096bc2781c"
       },
       "둥지 주민": {
         "pl": "Mieszkaniec Gniazda",
         "kr_sha256": "63e5e4f6276a4c33e64ab420f7ac063568e8cc40533421d3254d02492df497cc",
         "en_sha256": "7a9e04f9f7f5c2e8aff1d07032f52da6a1331c0c94538025ac1aaf3c0b78d2ad"
       },
+      "란": {
+        "pl": "Ran",
+        "kr_sha256": "d3db43b8d064531c4f498e359a77801a15fa588b8dcbe57020c6e44b0123f725",
+        "en_sha256": "b6a7c95e785f14dd709e70ce38420df8fef3956ef6d31a3e5e6c0c3553e878d9"
+      },
+      "마리르": {
+        "pl": "Marile",
+        "kr_sha256": "acb68ef8be86af24e5dfd5297a270d79cd8f1a32cae1e31d34889167e7ccf9f4",
+        "en_sha256": "79c2d41422aaee7f1fe1df7bd7064b4b443a68c1890ae2314312476eb1b5e857"
+      },
+      "모든 것을 부정하는 동랑": {
+        "pl": "Dongrang, który wszystkiemu przeczy",
+        "kr_sha256": "4a48943d3d01df15d77129947f8c11991e295afed9c4b1adbb36153494b395eb",
+        "en_sha256": "b7a00a2164050e7758db961093ddd25b189033b8eab00c87652007aee84eeb73"
+      },
       "몸 푸는 철공회 조직원": {
         "pl": "Rozgrzewający się członek Tieqiu",
         "kr_sha256": "c7d4a4a74b214e1e34e9b67090ab25ae045a38c6dc2032caa8696467beb1157c",
         "en_sha256": "4754b6827ba4a857f73862a343e110a8be8dd7dbf0ef688f287c4ca8cbd06f35"
+      },
+      "무시무시해 보이는 기계": {
+        "pl": "Groźnie wyglądająca maszyna",
+        "kr_sha256": "63965f49d978a68471cc308c2621f81ea58f59ce8f7220fc92633d350f34cee0",
+        "en_sha256": "3832a7e9f92fed8530b8c740718969cf66e4a73392676a8afe7b833d5d1a158f"
       },
       "베르길리우스": {
         "pl": "Vergilius",
@@ -500,10 +705,20 @@
         "kr_sha256": "f34546cbc2d2243b82a4aa29c61f3fbc5590c60683678817ab2ce2e4dc3cc392",
         "en_sha256": "0e68a59de8efc424a859501accaa6808cabc5b992d3b51f13a8129be28fc51b6"
       },
+      "살아난? 해방연합대원": {
+        "pl": "Ożywiony? Członek Sojuszu Wyzwolenia",
+        "kr_sha256": "5ba2bfbc6f87851ef80fac5449e042884a80d7e1352eb758d820a90619378b83",
+        "en_sha256": "eee169a5c939e3b54720bcd2d47b66c7cea591d33d2239fca86d55133253c4e7"
+      },
       "삼조": {
         "pl": "Samjo",
         "kr_sha256": "25b591a91cb725caf6e98866641de240a43a37481d7bce2b67e73032a5fef4ce",
         "en_sha256": "74de268e9ae9bc75054aab6cecea65ad1905f106e9527986d24ccae146b9f2d5"
+      },
+      "상이": {
+        "pl": "Sang Yi",
+        "kr_sha256": "4804a829703218092fac6f9dd2d2da80cfb10be9af9aed25b1dd88f06395c76c",
+        "en_sha256": "ca2037ffa79a2bbd593703740be91252839d4a4bd51a011b40806fa8858acba3"
       },
       "생닭": {
         "pl": "Surowy kurczak",
@@ -535,10 +750,25 @@
         "kr_sha256": "43688895b1d713969ed00b9c338008f2b2e78e3c831e99336527cdbfdcf7a6a1",
         "en_sha256": "4a48f74e5210c5c5fdb15ebefcc5541f1587aff9ee20d64e26779774a33a1404"
       },
+      "슈렌느": {
+        "pl": "Shrenne",
+        "kr_sha256": "06a92cc1285d59e90ddece4ab384171735ed533d735df960b0b9e4b9389094eb",
+        "en_sha256": "281244a49cd38d626ccc615163a7af692e0f8d5585dc974f92a479253e1852ef"
+      },
+      "스테파네트": {
+        "pl": "Stephanette",
+        "kr_sha256": "73292a67211693762bcb476a2edc5aea9d0595ed297caa23ee7b76c31972bcdc",
+        "en_sha256": "0c6979c69be955ad08febee6f188a0153ad05ddb2f6cbe59fcddadf3ea39d1d1"
+      },
       "심문에 능한 N사 이단 심문관": {
         "pl": "Inkwizytor biegły w przesłuchaniach",
         "kr_sha256": "08e3a84a0c0e559584b068cd1acf152e910c72df2005fbdf6711414e1ceece6e",
         "en_sha256": "3bd4219ebc83d759920e12640f4a6c41606230e2035b2f30bb00993d0fcf74a5"
+      },
+      "아나운서": {
+        "pl": "Spiker",
+        "kr_sha256": "9de89526fae7b1603dc3ebae72c53640b7d5d120895c1969a8eb85898998f476",
+        "en_sha256": "8a96bce313dc60038c4ace533986d0ea6b13dec904661cd1af6fd435c811d3f0"
       },
       "아버지": {
         "pl": "Ojciec",
@@ -575,10 +805,30 @@
         "kr_sha256": "1b861ac9a569af766c94a83c17261c9d28666a3ef91617fe34be2bfa79baf46f",
         "en_sha256": "028cd1c8834585ddc0803f307378547072553fc893ae2dd5abd9f99a5674a438"
       },
+      "안절부절한 직원": {
+        "pl": "Roztrzęsiony pracownik",
+        "kr_sha256": "25780a2df6d0f95f1bb916cd4e83d816bedf83972eb17bc90a32ed3735903c44",
+        "en_sha256": "c675edd6dff56e646bc83ae5c85162ecac5ef2e7691648bf4af4a57527b9f3d3"
+      },
       "알렉스": {
         "pl": "Alex",
         "kr_sha256": "cb0991f69e0a4e835f7360396e77b4391da97bfc744cbf20703c5ac8e919caa7",
         "en_sha256": "db74c940d447e877d119df613edd2700c4a84cd1cf08beb7cbc319bcfaeab97a"
+      },
+      "알폰소": {
+        "pl": "Alfonso",
+        "kr_sha256": "39dcaecfc79d10c73bb3997911e027d8040e1121baf72c10612cbe81d9288b30",
+        "en_sha256": "fd828ef07e03043d4d0c4462eb58bff13698f44169a7baa150790c2c77fed3b9"
+      },
+      "암살자": {
+        "pl": "Zabójca",
+        "kr_sha256": "c354fa8ed9ea6e53647c85ed0c0d1b20678ccc7e9d7cefe0861b1b5464a3df7c",
+        "en_sha256": "c2d31bc82e366f1fb8c89c3a4474ffc1d1cf8bd2534d9bdf71b440532cddf92f"
+      },
+      "앰플 도우미": {
+        "pl": "Ampułkowy pomocnik",
+        "kr_sha256": "20943956382a0cab34e514ace2f5fc1ed347d02c955fcce1ad8343663f63c0ca",
+        "en_sha256": "5365c77f0beee7ad4dab0c10d247f9f385fa45731d9c8c9aaff55e7cc22bfc2c"
       },
       "야비한 패잔병": {
         "pl": "Podły weteran",
@@ -594,6 +844,16 @@
         "pl": "Effie?",
         "kr_sha256": "6ed14957a30e997dceb9399f7e6f212827f78b0bf75da30a1fe6052504d4061e",
         "en_sha256": "5390a83cc543ea49c76516d428a7d5682b3d496ce517af1aee4363357bf2b425"
+      },
+      "연합원": {
+        "pl": "Członek Sojuszu",
+        "kr_sha256": "29b70275d56e0ddb3da0e75be26d435270919d4fd954b6e7b01790d6534f68bd",
+        "en_sha256": "cbfa026ed9f0ea5474a273cca20a471d173a3b66a67290ecdbb25a0d51d509c7"
+      },
+      "영지": {
+        "pl": "Young-ji",
+        "kr_sha256": "41e293eff72f8abb781fb8a6c099963b9635fd5549936d9092848f25b7d26ecf",
+        "en_sha256": "e68b57c308ac715bf6ec8a02b103bf613f9b090c9b99b7664029de52e8ee6bb1"
       },
       "예리한 불한당": {
         "pl": "Bystry zbir",
@@ -650,6 +910,16 @@
         "kr_sha256": "4d492494b878c7206d9d0ad13000b2592499c06f84efe5213fb1c1f45a0d6088",
         "en_sha256": "8e2596a7537ed8ca96c70cea8f549e1e9eeb5dba37601764d8cf2ed6fbded280"
       },
+      "이름 모를 소년": {
+        "pl": "Bezimienny chłopiec",
+        "kr_sha256": "428c137f32890f45291d87f1974c1664627fff85ca88218453e20b78b4226060",
+        "en_sha256": "224fa6968b5425ed3688f296c8466a8b73b40feac28c66361d46f099f59bbfc7"
+      },
+      "이상": {
+        "pl": "Yi Sang",
+        "kr_sha256": "e6e77b83100b28e797f155f37162ee0a171cb2b4193e24205fbc9debf6cca32e",
+        "en_sha256": "ede46a6556f58fcd83c48b4ae8b59fd1146a044b6b4efe8e310e42e25ef9b48f"
+      },
       "입이 험한 패잔병": {
         "pl": "Pyskaty weteran",
         "kr_sha256": "1043411adbe7793bc0aafb77de08ba324a3f1726c6f61e6a1905ee604fc29962",
@@ -660,10 +930,45 @@
         "kr_sha256": "b19878ab4fbd15e2185b0184300d3573ac4d5b48e65026350bcbac4223d0655f",
         "en_sha256": "f3f567ad8e4c2987cb03d3c205d0a0938e310a4117d4ba2940e84c913a515ae7"
       },
+      "점잔떠는 K사 임원진": {
+        "pl": "Napuszony członek zarządu K Corp.",
+        "kr_sha256": "4ca58c0fb2921e607b381756b6ec40c9e1e602b7bb465f766e50881b87a70e67",
+        "en_sha256": "37abe0f8eec906454c8834904b57e94427e74e478075219380af9a77fd83a865"
+      },
+      "정신나간 부하": {
+        "pl": "Obłąkany podwładny",
+        "kr_sha256": "a9b5d93b5094e21058728025cce6b2a3ef44bb86f763fe08d673d20348f40b7e",
+        "en_sha256": "b7bbcb5b1446538b3e592540c0bd16faf7617dbd98bd4e1ef554d471fca07e30"
+      },
+      "정체불명의 드론": {
+        "pl": "Niezidentyfikowany dron",
+        "kr_sha256": "53c178be2ca24912a18e187ff92fcf557ff0e00a1ce92b84882a772c4c8420b4",
+        "en_sha256": "4fbfc521de58956b00e210b9f04ff3509013f230633b6c4b9923be4ff66b7c57"
+      },
+      "죽어가는 연구원": {
+        "pl": "Umierający badacz",
+        "kr_sha256": "235cdebd35c442eb0e8753b25982a06c031280a8400006fff7c4965ce917570d",
+        "en_sha256": "955a87afae42bc46bb0e0138fce0e69f6dd8be5e758382eff0017b325ac11647"
+      },
       "지크프리트": {
         "pl": "Siegfried",
         "kr_sha256": "b918def3d6d3f57288419cdcf12aea7b3e9417a29a2b83a71d722bcbb9eafaeb",
         "en_sha256": "f3ac1545d508987281bab69231117a29a3d92c5e1d165155761fca0d302d81a7"
+      },
+      "징수직 2등급 직원": {
+        "pl": "Poborca 2. klasy",
+        "kr_sha256": "11150af6d771f795ff63676ba4881074c03e78a40b62448ce032082392cd1a0c",
+        "en_sha256": "ae8290fa6f2ca2dd272db1b32694a54df56321cd9c51308d96d6a9b470002d0c"
+      },
+      "징수직 3등급 직원": {
+        "pl": "Poborca 3. klasy",
+        "kr_sha256": "1cf7db045f96996f623026095d5f273217cd0695354ee9b7c05d45558173883b",
+        "en_sha256": "430a5322e0542805b9593698c800555980c4eba372f8a34752262146c151d3f5"
+      },
+      "징수직 4등급 직원": {
+        "pl": "Poborca 4. klasy",
+        "kr_sha256": "9cc3add454618027c4ba334c5c071621c5617586a4bf49de527d6382a4cb587e",
+        "en_sha256": "a245316aae1c0b6fdc535c63469e1cde536243dc6b58a002d85e6d4c876c23c5"
       },
       "철공회 보스": {
         "pl": "Szef Ekipy Tieqiu",
@@ -674,6 +979,11 @@
         "pl": "Tingtangowiec z wiejskim akcentem",
         "kr_sha256": "e2e7e6132da121e57f1927edca0c0949b6ca75c6e7c1125d6eeb6f86b5aaebcd",
         "en_sha256": "117adc8d2e56c1b98738d39ed0720c6775a8df041bb2a5574d2d07ef40817640"
+      },
+      "충동적인 K사 임원진": {
+        "pl": "Porywczy członek zarządu K Corp.",
+        "kr_sha256": "03860fa9aeb96b4ccb16f6cce59736c8b826b6b30fb4ecd123f7c5b02994b051",
+        "en_sha256": "374a8c205e78ab81e96924755009285e6fdc10eb83911eae54fb29fe4e517a6c"
       },
       "친절한 시민": {
         "pl": "Życzliwy obywatel",
@@ -725,10 +1035,20 @@
         "kr_sha256": "44a1082366bff13a24a7ae7e53a10b0c8a3ba977f808826e9bd9899dd6911979",
         "en_sha256": "b84cf1bf2ccd36dfb13947043dcbf706443e9c25846ed0793d3ed2fc989a17f8"
       },
+      "파우스트&삼조": {
+        "pl": "Faust i Samjo",
+        "kr_sha256": "a18b3a931a32505a0d4cb47069a44371b041751f5cf5d4f399b7b041fb4ef8fb",
+        "en_sha256": "0b422e7226c51cf0cb8693c68a0e1d2e56462f8ba04755bfe573b70870ef1fa7"
+      },
       "표범": {
         "pl": "Pantera",
         "kr_sha256": "5a6816efa761db8a8a67a5cc88faf97d11e975963cd41643e2648e58c9bb9244",
         "en_sha256": "a78623da70d5561d886e21092c6009140b04bbbcdce497eceb3c60e123c63a02"
+      },
+      "해결사 조수": {
+        "pl": "Pomocnik Fiksera",
+        "kr_sha256": "ece5d4a9beb142838e5f42ab3eebbd60fe37839db8c60fb4bfbbaeedc3d7cf09",
+        "en_sha256": "383cb83f8bbed7971aa39488dd3fa6b7f0ae43bda8bccd7b5cd37668a8220489"
       },
       "허기진 불한당": {
         "pl": "Wygłodniały zbir",
@@ -812,6 +1132,11 @@
         "kr_sha256": "7e185e9e77dc4bcb0684f7aef5196df55067c0baef3678b084142e1cd277c8ad",
         "en_sha256": "f826c30ec7219828a97c4b3fd8069d7ad8405b63bfaf79ae7a82046c9cd8be43"
       },
+      "K사 둥지": {
+        "pl": "Gniazdo K Corp.",
+        "kr_sha256": "41b734a3dfcf6e4f90aa43ca0630aedb035c765229820c8acd0dfdb8c233f871",
+        "en_sha256": "798d5c01fe3db5b44dba2811ca984db41f42a7df07e17740c629539a61b6dfd8"
+      },
       "K사 식량자원개량부": {
         "pl": "Dział Ulepszania Zasobów Żywności K Corp.",
         "kr_sha256": "db9e5af040a7429ca33320fc5e935e65c8feb41def54f1d5c02a87e89ddc06f7",
@@ -821,6 +1146,11 @@
         "pl": "Dział Ulepszania Zasobów Żywności K Corp.?",
         "kr_sha256": "9073601431b22edb3b2f84bf6b3f6abae46be4a77e5eb53a81d2251bbeac886a",
         "en_sha256": "d3f3e9426e0744940da471e0873b6ff5b5256e42838d6169bce432a89d69a170"
+      },
+      "K사 연구소": {
+        "pl": "Laboratorium K Corp.",
+        "kr_sha256": "616ae24a6aafa345e20c1b2ef380d2ce9198d94c47814329ceb9d33747d961fe",
+        "en_sha256": "c89273327011ea4d98148ebb214b0908ae4d6673432cccfd1955fa5ccb58d308"
       },
       "LCCA": {
         "pl": "LCCA",
@@ -847,10 +1177,40 @@
         "kr_sha256": "0150cd26029b29aa91ddb588c794725b1e7b090864777455374810a7f06101b4",
         "en_sha256": "e732e5e1c63c6107c2c36692a7cc4319f6d9821244bee533d33a41d3c7b9f8bb"
       },
+      "T사": {
+        "pl": "T Corp.",
+        "kr_sha256": "2f87c98303176207ed4fd32c45f931899895d5e59024f6df24c26b9cc1bfee19",
+        "en_sha256": "9b007e81fe97f40a2be58256abca832e3c539b48245cb8da8a9dae89e20c1137"
+      },
       "■■■": {
         "pl": "■■■",
         "kr_sha256": "da348360888117351ce9e2f14e3b06ecdbde0f9249ed27dbed9324882883c107",
         "en_sha256": "da348360888117351ce9e2f14e3b06ecdbde0f9249ed27dbed9324882883c107"
+      },
+      "개화 E.G.O::동백": {
+        "pl": "Rozkwitłe E.G.O::Kamelia",
+        "kr_sha256": "32f0417513bf50d84ced3b38e0f21a878f193d787760a990b12710219ba3e292",
+        "en_sha256": "96556def38c1cb2473f9283ae12a9ced2d8618b0aaf81de419026f026508b35d"
+      },
+      "개화 E.G.O::마름": {
+        "pl": "Rozkwitłe E.G.O::Rządca",
+        "kr_sha256": "0c981ccd4bba7812c27f3dcb7132bcb1759d67d5bcdb9b8f8da5d2120a061fd9",
+        "en_sha256": "34537ef2195d076bbf869d3ff9d60da9411c4356871c9e8cc28ace0f2ef73588"
+      },
+      "구인회": {
+        "pl": "Koło Dziewięciu",
+        "kr_sha256": "e45521a93767cd3108d7765ac140c1c0ce11a2a2cd2b83c443dfd26b0a3c0509",
+        "en_sha256": "821f9e67f4ac74b27fe8a79126e2b808b75a4fac35a61e5c8800b7a46beac957"
+      },
+      "기술 해방 연합": {
+        "pl": "Sojusz Wyzwolenia Techniki",
+        "kr_sha256": "09b236bcd96f150391ca1627d4a38bb47183e33c25b482f1b9c80b9911460e1f",
+        "en_sha256": "7c52e5c7e0cd56cd54c6a032749b4c1b6c18cb4ae3d5b2d44cb6ded7fd175747"
+      },
+      "기술해방연합": {
+        "pl": "Sojusz Wyzwolenia Techniki",
+        "kr_sha256": "20ddb9575d8b60a5e4be885f764804c8442a26fede5b4290ddef055f786b6593",
+        "en_sha256": "7c52e5c7e0cd56cd54c6a032749b4c1b6c18cb4ae3d5b2d44cb6ded7fd175747"
       },
       "기억 속 누군가": {
         "pl": "Ktoś ze wspomnień",
@@ -927,10 +1287,20 @@
         "kr_sha256": "cbae505661522f29a3dcac715fdad16bf28b2fc08c55f2d821e71af366d15fe2",
         "en_sha256": "7064ce559a3edb0f063f7d69ad8a1513fff0eb1f7fcf29f5f7a8002435958356"
       },
+      "시협회": {
+        "pl": "Stowarzyszenie Shi",
+        "kr_sha256": "785e8fe64acd7e5a571bf8d2791504976b6d1ef8b76f7bdfcb553efcf2b41284",
+        "en_sha256": "90e9a6ce361618aa93e9a4a8e0bdca2a0cdee56a0eed974fe356b42bd436c7b5"
+      },
       "신비로운 전학생": {
         "pl": "Tajemniczy nowy uczeń",
         "kr_sha256": "8874760d55359f9455d8ec82470153bcdde129bdba7ea4378da00165478ffbae",
         "en_sha256": "83c726de083fb9c312ff54e4e5b7cfd538c342de177a887a111c175b81040c28"
+      },
+      "연심": {
+        "pl": "Dociekanie",
+        "kr_sha256": "8b9a94b4911fd1f890077ea3a7842a73d7d9abdf760900985e128dce7fc94508",
+        "en_sha256": "3427778624aa3888a7afb97acf3aca28f292e5e207f7af9185d324814ab60c40"
       },
       "요리사": {
         "pl": "Kucharze",
@@ -952,6 +1322,21 @@
         "kr_sha256": "e5767a65be9e367a38f883e36856f0f0e084c565c12d73791dff35c733bde11a",
         "en_sha256": "ed65e3680cd758507137a24201df6de353f3df555de1969ed8a2cd7b4d850645"
       },
+      "이구동성": {
+        "pl": "Jednym głosem",
+        "kr_sha256": "cd1fd093a10713959999e0a0bfa5cc2aced018e0f45410124c379143480d4aae",
+        "en_sha256": "b6c1d862f9f75ec31eb9829b6a5968eb291dc8785e7fb59d4bc6ef00f292d3f7"
+      },
+      "장미 스패너 공방": {
+        "pl": "Warsztat Różany Klucz",
+        "kr_sha256": "335bcd4c56aff2b108a348af469643a3a4a89792ad9c3725ad2c1beee25056da",
+        "en_sha256": "c2df34c86f6885c968803f8ce76e9ed2ffaa83ac8e6c3c79ac85d47ab26aea9d"
+      },
+      "장미스패너 공방": {
+        "pl": "Warsztat Różany Klucz",
+        "kr_sha256": "664414a5300cc7d844a3d2e208fc1658d3e60521ce9f281685a23b2bdae9df41",
+        "en_sha256": "c2df34c86f6885c968803f8ce76e9ed2ffaa83ac8e6c3c79ac85d47ab26aea9d"
+      },
       "철공회": {
         "pl": "Ekipa Tieqiu",
         "kr_sha256": "e54f11db3c5ce4c99ffb789879d6c8287d1e752b63bae3a9eba5a7c6a6fca59f",
@@ -971,6 +1356,11 @@
         "pl": "Gang Tingtang",
         "kr_sha256": "7c61a82cb08fc9e03da9a822914e868754e2736a5f9d4f0874c8b0f2556a6d4f",
         "en_sha256": "42012305d1227c5882a13be7c627a0103c75fd5c2215c5c42c58f5636e6e090e"
+      },
+      "테러단체?": {
+        "pl": "Organizacja terrorystyczna?",
+        "kr_sha256": "2d2e3e18bc1faad075294a4a02f5fa3707d62f613ffe68dd6379065260e91739",
+        "en_sha256": "15646040e75c8c05d0a18e4a25396e7393d8fdffc69df53609bf545c2d73bec1"
       },
       "학급생": {
         "pl": "Uczeń",

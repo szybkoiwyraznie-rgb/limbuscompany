@@ -1,238 +1,199 @@
 {
   "entries": {
     "dataList[id=announcer_advatk_attr_41_1].dlg": {
-      "pl": "... Postawa bez skazy, jak zawsze.",
+      "pl": "…Postawa wciąż bez zarzutu.",
       "kr_sha256": "efa79562cdc9a35dcd57d26298529b1d5b93cd347c142c8e23f8e9cdf6486526",
-      "en_sha256": "5aed73d8f06105395f78125e10018620cafaa1767a3abfe0be8a6a0e6a5a2369",
-      "origin": "ai"
+      "en_sha256": "5aed73d8f06105395f78125e10018620cafaa1767a3abfe0be8a6a0e6a5a2369"
     },
     "dataList[id=announcer_advatk_physical_41_1].dlg": {
-      "pl": "... Mamusia dobrze radziła sobie ze wszystkimi rodzajami broni. Najlepiej jednak z mieczem.",
+      "pl": "…Mama świetnie władała każdą bronią. A najlepiej mieczem.",
       "kr_sha256": "87d5368ebe8b5aa19459e40fecfda8ec503901ec7be392f1b12628f17daa67b9",
-      "en_sha256": "d2e5d16bad9d70fad8e80f1a66fc6c68150de376ed0d6f4e2602e673bf09dff4",
-      "origin": "ai"
+      "en_sha256": "d2e5d16bad9d70fad8e80f1a66fc6c68150de376ed0d6f4e2602e673bf09dff4"
     },
     "dataList[id=announcer_ally_adv_41_1].dlg": {
-      "pl": "Były takie dni. Dni, gdy mamusia wracała do domu przede mną.\nZawsze czułam trzepotanie w brzuchu... kiedy dobiegało echo jej kroków zza drzwi.",
+      "pl": "Pewnie to był taki dzień. Dzień, kiedy mama wracała do domu przede mną.\nKiedy wracałam ze szkoły i słyszałam za drzwiami jej kroki… cieszyłam się na ten odgłos.",
       "kr_sha256": "d57fe609c0c6c2959912ac8d4c9ea76c053a1a731a1b8b9ee0f63146095416b1",
-      "en_sha256": "78a96ea1e42e305358987de124b5273dedfa924124a2ac5c6836b032555ecf6f",
-      "origin": "ai"
+      "en_sha256": "78a96ea1e42e305358987de124b5273dedfa924124a2ac5c6836b032555ecf6f"
     },
     "dataList[id=announcer_ally_adv_41_2].dlg": {
-      "pl": "To skończy się wkrótce. ... Chyba sztuka skracania była najlepszym, na co mamusia mogła wpaść, skoro nie znała końca tej podróży. Chciała przeciąć wszystko krótko... swoje życie w Domu Pająków, czekanie, które miało mnie czekać... Chyba chciała ucinać to wszystko.",
+      "pl": "Szybko się skończy. …Patrząc na to, może sztuka skracania była najlepszym sposobem, jaki wybrała mama, która nie znała końca.\nPewnie chciała uciąć krótko wszystko: życie w Domu Pająków i czekanie, które musiałabym znosić.",
       "kr_sha256": "978597db7e8c37211c1f4930db26eca32dea5101db20dc954da50572ae1bd9ec",
-      "en_sha256": "dc02969eae25c3fac48785c36d95ac794830c5cdfa9963e12e005a947d45fc1b",
-      "origin": "ai"
+      "en_sha256": "dc02969eae25c3fac48785c36d95ac794830c5cdfa9963e12e005a947d45fc1b"
     },
     "dataList[id=announcer_ally_advex_41_1].dlg": {
-      "pl": "Spleciony i poplątany może być, lecz nie jest jeszcze ucięty. Nić wciąż jest w waszych rękach, byście nią poszli.",
+      "pl": "Więc nie zostało zerwane. Tylko splątane i poskręcane. Wciąż trzymacie koniec nici, by iść dalej.",
       "kr_sha256": "3039ad622cfa2002a6ac054dcdb87ba98b6ebb323a7426a9327ec8069b4cb10f",
-      "en_sha256": "b06a931e478d03d1caf8f84aa79cdfea8ad4165777511e8df992e2a914e6df58",
-      "origin": "ai"
+      "en_sha256": "b06a931e478d03d1caf8f84aa79cdfea8ad4165777511e8df992e2a914e6df58"
     },
     "dataList[id=announcer_ally_advex_41_2].dlg": {
-      "pl": "Się poddajecie? Nie poddawajcie się. Ludzie mówią, że rzeczy, których puszczono zbyt łatwo... w końcu obracają się w żal.",
+      "pl": "Chcecie się poddać? Nie róbcie tego. Mówią, że jak się coś łatwo puści, to kiedyś na pewno… przyjdzie dzień, że się żałuje.",
       "kr_sha256": "dd15863ff110463982b51aa48b3f2705d6a033dd415634783f31ec7b2dd8f884",
-      "en_sha256": "d8c61c76890affbcf15a683211972d8c42f8f4a87319b65f30afd72ba6801ef0",
-      "origin": "ai"
+      "en_sha256": "d8c61c76890affbcf15a683211972d8c42f8f4a87319b65f30afd72ba6801ef0"
     },
     "dataList[id=announcer_ally_break_41_1].dlg": {
-      "pl": "Wtedy mówi się przyjaciołom «SRY».",
+      "pl": "W takiej chwili mówi się P.N.O.",
       "kr_sha256": "58d9b2a3c5c9a92d23fe25f21f303bb69a705b591abd51ba68a5e87494d03559",
-      "en_sha256": "5b25717f85bafafa259b0dc7821db2a5255acd92cdc028be73cb9e40de71fecd",
-      "origin": "ai"
+      "en_sha256": "5b25717f85bafafa259b0dc7821db2a5255acd92cdc028be73cb9e40de71fecd"
     },
     "dataList[id=announcer_ally_break_41_2].dlg": {
-      "pl": "Nie ma próżniejszych wyrażeń niż przeprosiny, gdy chodzi o ludzi, których chce się chronić. To znaczy, że zawiedziono ich już.",
+      "pl": "Nie ma pustszych słów niż “przepraszam, nie obroniłam”. Bo w końcu znaczą tylko tyle, że obronić się nie udało.",
       "kr_sha256": "1018457f46d202e8deb4f4311f7eefe5c8af7894b4f7dc554a31e1f6146d598c",
-      "en_sha256": "4a3328bf64615cfde2306afb07e1784e1518b7a75d67b1ae87b7bcc93a34ec16",
-      "origin": "ai"
+      "en_sha256": "4a3328bf64615cfde2306afb07e1784e1518b7a75d67b1ae87b7bcc93a34ec16"
     },
     "dataList[id=announcer_ally_dead_41_1].dlg": {
-      "pl": "Choć łańcuch może być niewidzialny i nieuchwytny, dopóki pozostaje połączony między wami... czas, który spędziliście ze sobą, nie zginie.",
+      "pl": "Choć tego łańcucha nie widać i nie da się go chwycić… dopóki was łączy, wasz czas nie zniknie.",
       "kr_sha256": "2e07e8659c5e082dc6c96a87401de8d0fdb0e3bbd9590ae5a53cb41a03bd1d04",
-      "en_sha256": "aa2a616f44f73cb40bdf1a52e30aa0186c5684c2fca34d5593711a24b3a50a57",
-      "origin": "ai"
+      "en_sha256": "aa2a616f44f73cb40bdf1a52e30aa0186c5684c2fca34d5593711a24b3a50a57"
     },
     "dataList[id=announcer_ally_specialbuff_41_1].dlg": {
-      "pl": "Nawet niechciane prezenty mogą być pomocne.\nJak te sztuczne oczy, które mi narzucono... czerwone, dokładnie jak mamusi.",
+      "pl": "Niechciany prezent też czasem się przydaje.\nJak moje sztuczne oczy, wymienione na takie w kolorze maminych.",
       "kr_sha256": "b4f27870cffba8587daaa0f29cb978c8caa96188ee94dd723be65a1014b09140",
-      "en_sha256": "037379079c7330c081cd6343ef0cd8f99056d9ebf0afe63cbb2274c4653959f2",
-      "origin": "ai"
+      "en_sha256": "037379079c7330c081cd6343ef0cd8f99056d9ebf0afe63cbb2274c4653959f2"
     },
     "dataList[id=announcer_ally_specialbuff_41_2].dlg": {
-      "pl": "Nadzieje, które nie mogły się spełnić, nadzieje rzucone ku ziemi bez śladu — w końcu, zawsze były moje...\nWięc także pomoc od wroga wypada nazywać pomocą.",
+      "pl": "Tak jak nadzieje, które nie mogły się spełnić, i te, które spadły, nie zostawiając śladu… wszystkie były moimi pragnieniami.\nTak i pomoc od wroga wciąż jest pomocą.",
       "kr_sha256": "334b70c83b6009c26e7ac68b716ee40a5f3d261c49f47b2d71f3a5186be9fbbd",
-      "en_sha256": "3c4155fd2cc9ab206f46cf43cf7e1fed942f0a884fe34e89e88b0d7163be5ab4",
-      "origin": "ai"
+      "en_sha256": "3c4155fd2cc9ab206f46cf43cf7e1fed942f0a884fe34e89e88b0d7163be5ab4"
     },
     "dataList[id=announcer_ally_specialdebuff_41_1].dlg": {
-      "pl": "Dość uporczywa rzecz przyczepiła się do was. Wiecie, jak... ją odrzec, mniemam?",
+      "pl": "Przyczepiło się coś uporczywego. Jak to odciąć… wiecie, prawda?",
       "kr_sha256": "8150ae67a30ad217c029bdd797843de691ed446c4ead7b78828528c5e06d89b6",
-      "en_sha256": "84ab47f2f9674af1f3a431acec8228ae47f481e7d54a9600c8c436d8fe6278e8",
-      "origin": "ai"
+      "en_sha256": "84ab47f2f9674af1f3a431acec8228ae47f481e7d54a9600c8c436d8fe6278e8"
     },
     "dataList[id=announcer_battle_defeat_41_1].dlg": {
-      "pl": "Nic wielkiego! Tylko się nie poddawajcie i spróbujcie znowu!",
+      "pl": "Nic nie szkodzi! Spróbujecie jeszcze raz!",
       "kr_sha256": "5dbe59022730c60fbaeda933f01b2b131829b6b6cbd93654fe7c03e5d0c10604",
-      "en_sha256": "4f85e7b9e1eb541813cf3feca27dc531c9ee43395816cd99aca463e6574c0e31",
-      "origin": "ai"
+      "en_sha256": "4f85e7b9e1eb541813cf3feca27dc531c9ee43395816cd99aca463e6574c0e31"
     },
     "dataList[id=announcer_battle_defeat_41_2].dlg": {
-      "pl": "Myślicie, że ta drobna porażka zakończyła waszą drogę?\nNie. Wasz nurt, nić, która przetyka was wszystkich... będzie o wiele bardziej wytrzymała, niż kiedykolwiek mogliście o niej marzyć.",
+      "pl": "Myślicie, że przez coś takiego droga się urwała?\nNie. Wasz nurt, łącząca was nić… jest mocniejsza, niż wam się zdaje.",
       "kr_sha256": "2e26effce04e258525d995bc7cca42325c8ee3898e12d2b1b15b4f849a2418e3",
-      "en_sha256": "4cf2fbfd2ca693372408f78dc991a060660a4f54df8b1584d2dcf00e8eb35674",
-      "origin": "ai"
+      "en_sha256": "4cf2fbfd2ca693372408f78dc991a060660a4f54df8b1584d2dcf00e8eb35674"
     },
     "dataList[id=announcer_battle_win_41_1].dlg": {
-      "pl": "Chodźcie dalej z mamusią do różnych miejsc, twórzcie mnóstwo i mnóstwo nowych wspomnień.\nKiedyś... zabierze mnie w najwspanialsze miejsce ze wszystkich.",
+      "pl": "Tak jak teraz, chodźcie z mamą tu i tam, i zbierajcie dużo wspomnień.\nŻeby kiedyś… mogła mnie zabrać do najpiękniejszego z tych miejsc.",
       "kr_sha256": "0bccc703abc03b8740bcb52cae2fdb11a61c7ac645dfeda1bd9c32113921f59b",
-      "en_sha256": "9e31384404bb553b206a05d523941741d5e1c97b54dfef10bc139eb60270e9f8",
-      "origin": "ai"
+      "en_sha256": "9e31384404bb553b206a05d523941741d5e1c97b54dfef10bc139eb60270e9f8"
     },
     "dataList[id=announcer_cheer_41_1].dlg": {
-      "pl": "Czego naprawdę się bałam, gdy mamusia wychodziła do pracy z tym mieczem, to... możliwości, że może już nie wrócić.\nJak jest z wami? Czy wrócicie bezpiecznie, czy... czy też wszyscy jesteście kłamcami, jak mamusia?",
+      "pl": "Za każdym razem, gdy mama wychodziła z mieczem, najbardziej bałam się… że nie wróci.\nA wy? Wrócicie cali? Czy też staniecie się kłamczuchami jak mama?",
       "kr_sha256": "be31556c66ae5dea333a97a1048f0a6fb6ab335dc0c4b90644870419d5f5b02d",
-      "en_sha256": "1bc7f757d880212a17751106cc25ef5da5b2ea56b2bd89d010e860c4e44b36e7",
-      "origin": "ai"
+      "en_sha256": "1bc7f757d880212a17751106cc25ef5da5b2ea56b2bd89d010e860c4e44b36e7"
     },
     "dataList[id=announcer_cheer_41_2].dlg": {
-      "pl": "Shūczerze mówiąc, miło mi cię poznać!\nMamusia nie lubiła «Pa, TTYL», więc wymyśliłam ten. Kapujesz? «Jest Ryōshū — Ryo<i>shū-czerze</i> mówiąc, miło mi cię poznać!»",
+      "pl": "Ryoszczerze miło!\nMama nie lubiła skrótu M.P.L.W., więc wymyśliłam jej takie powitanie. Skoro Ryōshū, to Ryoszczerze miło!",
       "kr_sha256": "ecee62d18bb5c37687e0cf531ecb38e24ccb8a02e01c6219435ca122c09b4685",
-      "en_sha256": "46632a83125e768538d1effeee0962a1073b8e6dcc874659ea02968e3f561958",
-      "origin": "ai"
+      "en_sha256": "46632a83125e768538d1effeee0962a1073b8e6dcc874659ea02968e3f561958"
     },
     "dataList[id=announcer_danger_41_1].dlg": {
-      "pl": "Jesteście pewni, że tego chcecie? Czy znowu o czymś zapomnieliście?\n... Chyba że chcecie zostać tu na zawsze, w takim razie skończcie robotę porządnie. Bez miejsca na choćby najmniejszy żal.",
+      "pl": "Na pewno chcecie to zrobić? Znowu o czymś nie zapomnieliście?\n…Jeśli nie chcecie zostać dłużej w tym obmierzłym miejscu, skończcie porządnie. Tak, żeby nie został nawet żal.",
       "kr_sha256": "e91395d8d17826459a63d013da68ee9dfa17c88e888205b33ab85c6aabf731d3",
-      "en_sha256": "3d584f26733d3b286002343e0249420167cba7700c7cca1732be53b3a795fd3b",
-      "origin": "ai"
+      "en_sha256": "3d584f26733d3b286002343e0249420167cba7700c7cca1732be53b3a795fd3b"
     },
     "dataList[id=announcer_disadvatk_attr_41_1].dlg": {
-      "pl": "Aw, no dalej! Robicie to źle!",
+      "pl": "Ojej! Mówię, że nie tak się to robi!",
       "kr_sha256": "a1cb996c709fa1d947d83e6c50d21b6048d6574360177ba507e254940229305d",
-      "en_sha256": "b4b0a78d50c232e4b415ae2b6bd4b4a830e6e57afe066fafbaf2bb5468cb6928",
-      "origin": "ai"
+      "en_sha256": "b4b0a78d50c232e4b415ae2b6bd4b4a830e6e57afe066fafbaf2bb5468cb6928"
     },
     "dataList[id=announcer_disadvatk_attr_41_2].dlg": {
-      "pl": "*sigh* Źle. Robicie to źle.",
+      "pl": "Ha. Mówię, że nie tak się to robi.",
       "kr_sha256": "30fcf9a7b4c380260e1d8cb6afcae35085d1e58a238a0899437a4988762dde03",
-      "en_sha256": "9e20b0544770b8d9cb588cd43b170995fc83930c9cd6cec04466cffdfb53b2f0",
-      "origin": "ai"
+      "en_sha256": "9e20b0544770b8d9cb588cd43b170995fc83930c9cd6cec04466cffdfb53b2f0"
     },
     "dataList[id=announcer_disadvatk_physical_41_1].dlg": {
-      "pl": "Rozumiem. Tego nie uczą w szkole.",
+      "pl": "Rozumiem. Tego przecież nie uczą w szkole.",
       "kr_sha256": "32445bad438fda1c3c299ceccf9bd59c4b781b524cb4272866d31ec4c3606196",
-      "en_sha256": "6a8c377332b4b3debaada1e921b7511b58e457d25b984302f60d2c4198f8a29f",
-      "origin": "ai"
+      "en_sha256": "6a8c377332b4b3debaada1e921b7511b58e457d25b984302f60d2c4198f8a29f"
     },
     "dataList[id=announcer_disadvatk_physical_41_2].dlg": {
-      "pl": "Nigdy nie poprawiła swoich dziwnych skrótów, prawda? Zrobiło się jeszcze gorzej.",
+      "pl": "Ile by jej nie tłumaczyć, zawsze dziwnie skracała. A teraz jeszcze gorzej.",
       "kr_sha256": "4f4fa2553c3f93797f1ddf33610bb1299a5edf822acec8c0db0b360ed3aed417",
-      "en_sha256": "7f7fc75108e682393d09060db39b3ea059e93d40fbc80d36165ce5816a53dde3",
-      "origin": "ai"
+      "en_sha256": "7f7fc75108e682393d09060db39b3ea059e93d40fbc80d36165ce5816a53dde3"
     },
     "dataList[id=announcer_enemy_adv_41_1].dlg": {
-      "pl": "Hej, mamusine dziwne akronimy mogą się tu przydać. SANGRIA, prawda? Zostaliście wszyscy po połowie. Jak akronimy.",
+      "pl": "To ta sytuacja, którą mama zawsze dziwnie skracała. R.Z.E.Ź. Rozcięło was na pół.",
       "kr_sha256": "284232fb7dcc938fadcbb8aabbf3cc9513a49b129836e4f486fa1c06ad624faa",
-      "en_sha256": "0180daf26960b4e461796a33fc5abf988eb833360f89447286be21adf4aa8362",
-      "origin": "ai"
+      "en_sha256": "0180daf26960b4e461796a33fc5abf988eb833360f89447286be21adf4aa8362"
     },
     "dataList[id=announcer_enemy_break_41_1].dlg": {
-      "pl": "Półserdeczna litość to, co rodzi takie niepotrzebne cierpienie.\nJeśli zamierzaliście ich zabić, powinniście decydować się na dekapitację.",
+      "pl": "Połowiczna litość przynosi takie zbędne cierpienie.\nSkoro chciało się odebrać życie, trzeba było ściąć głowę.",
       "kr_sha256": "fab8f1cb5f47e1598beb76b0e14ae2767ee709bd218221dcb577bc2ca741c7d9",
-      "en_sha256": "b923c5aedfbdc66e1f2f2c10296aaf1086c499ad5d5ca188763f688ef6a2f112",
-      "origin": "ai"
+      "en_sha256": "b923c5aedfbdc66e1f2f2c10296aaf1086c499ad5d5ca188763f688ef6a2f112"
     },
     "dataList[id=announcer_enemy_destroy_41_1].dlg": {
-      "pl": "Pocięto to na strzępy. Dokładnie jak wspomnienia mamusi.",
+      "pl": "Pocięte na kawałki, nie został nawet kształt. Jak posiekane wspomnienia mamy.",
       "kr_sha256": "1c5e356f546e20c2ff317eeeec2f2488526e64816e7012af8b8b5eb56d6ead99",
-      "en_sha256": "ee4d7a4a9e2f5bcf47345c793703ad500de201e2c52d5f45beec253dc0632ff3",
-      "origin": "ai"
+      "en_sha256": "ee4d7a4a9e2f5bcf47345c793703ad500de201e2c52d5f45beec253dc0632ff3"
     },
     "dataList[id=announcer_enemy_destroy_41_2].dlg": {
-      "pl": "Myślałam, że jestem dla niej tylko jedną z tych zapominialnych wspomnień, wyciętą tak łatwo, jak wy wycięliście tę część.\n... Gdybym wiedziała, że ostrze najpierw odcina jej najdroższe wspomnienia, może ja... Może nie czułabym tyle urazy.",
+      "pl": "Myślałam, że jestem jak te kawałki, błahym wspomnieniem, które można zapomnieć.\nGdybym wiedziała, że to cenne wspomnienia znikają, ta uraza… byłaby choć trochę mniejsza.",
       "kr_sha256": "1edfacd50fd658e05a0dc923e518bb7e7692bf9c2064006cd8758cb40cc3a83f",
-      "en_sha256": "d8325d4b0edb2b1dde4380805e4b69135d78123c2f5c2566fe90766435720670",
-      "origin": "ai"
+      "en_sha256": "d8325d4b0edb2b1dde4380805e4b69135d78123c2f5c2566fe90766435720670"
     },
     "dataList[id=announcer_enemy_specialbuff_41_1].dlg": {
-      "pl": "Ktoś się gniewa? Wtedy trzeba się schować tak jak to! Nie wydychać nawet!\nHuppp...",
+      "pl": "Kiedy ktoś się złości… trzeba się schować o tak i nawet nie oddychać.\nMmf…",
       "kr_sha256": "4b3565bc71cba5138a3c8506d470476ac50c1ebeac1c51494b9ec4de3ecb8749",
-      "en_sha256": "c9576e5c0d8387e9c4c304852125730fbb3d276c94163d44995a1ce03e5c54e0",
-      "origin": "ai"
+      "en_sha256": "c9576e5c0d8387e9c4c304852125730fbb3d276c94163d44995a1ce03e5c54e0"
     },
     "dataList[id=announcer_enemy_specialdebuff_41_1].dlg": {
-      "pl": "Pajęczyna ich złapała.",
+      "pl": "Ten tam… pięknie wpadł w pajęczą sieć.",
       "kr_sha256": "32216fe6f0703752191c825f474b60fa40c3813ff4372c90b2b85c114ef5a84a",
-      "en_sha256": "21abf318190a24e8855388abac52aabe698a664ae897a2e5891473031d34e8e8",
-      "origin": "ai"
+      "en_sha256": "21abf318190a24e8855388abac52aabe698a664ae897a2e5891473031d34e8e8"
     },
     "dataList[id=announcer_enemy_specialgimmick_41_1].dlg": {
-      "pl": "Splątanie, które ma być rozplecione, wymaga odnalezienia początku i końca.\nJeśli takie przedsięwzięcie was przerasta, po prostu tnij przez węzeł, aż nic z niego nie zostanie.",
+      "pl": "Zawiły supeł rozwiąże się dopiero wtedy, gdy znajdzie się jego początek i koniec.\nA jeśli się nie da, lepiej go przeciąć tak, by nie został nawet kształt.",
       "kr_sha256": "18a1131e9f52d53726fa316a7706576882e5236a9e91b06af9acfe766ac68d32",
-      "en_sha256": "651244407b854ca0eb7ce943a3944252d8cff4425414c8f24989ddeec75b7e4e",
-      "origin": "ai"
+      "en_sha256": "651244407b854ca0eb7ce943a3944252d8cff4425414c8f24989ddeec75b7e4e"
     },
     "dataList[id=announcer_enemy_specialskill_41_1].dlg": {
-      "pl": "*gasp* Widzicie? To wygląda sooce niebezpiecznie... Ah! Mogę znaleźć wam dobre miejsce do ukrycia, jeśli chcecie?",
+      "pl": "Och. Widzicie tamto? Wygląda strasznie groźnie… Ach! Pokazać wam, gdzie się schować?",
       "kr_sha256": "195d31ec99c1a2afb0f39d0a5a99fdabd60d69ce538b8d9adfd484826ab76fad",
-      "en_sha256": "d05b257800bc8aa44839cff95cba42111309488d66c2aae137020f80a21f23e3",
-      "origin": "ai"
+      "en_sha256": "d05b257800bc8aa44839cff95cba42111309488d66c2aae137020f80a21f23e3"
     },
     "dataList[id=announcer_equip_41_1].dlg": {
-      "pl": "Tykający zegar... warczący bus... i cała hała fajnych, fajnych przyjaciół!\nHihi, to dobrze. Mamusia nie będzie sama, nawet gdy mnie już tu nie będzie.",
+      "pl": "Jest tykający zegar, jest autobus brum-brum. Mama ma mnóstwo fajnych przyjaciół!\nHi, hi. Jak dobrze. Nawet jak zniknę, mama nie zostanie sama.",
       "kr_sha256": "8dbad6dbab77ecd8a7a45c23f9cb75694216b8f97cbd21aaa47551ce0a00d3e4",
-      "en_sha256": "9df7b439bad7df26890a6b99c578a9f0c05a99bad569d67e5ce9807805526da5",
-      "origin": "ai"
+      "en_sha256": "9df7b439bad7df26890a6b99c578a9f0c05a99bad569d67e5ce9807805526da5"
     },
     "dataList[id=announcer_killenemy_41_1].dlg": {
-      "pl": "Długa jest ścieżka Ashury rozłożona przed wami. Jej kres kryje się daleko za horyzontem, za mgłą widzenia...",
+      "pl": "Ścieżka asury, którą musicie przejść, wciąż jest daleka… tak daleka, że nie widać jej końca.",
       "kr_sha256": "005bc032046223bdd097aff1ff8403201a977ee6e52c7f73430efba3df9c3613",
-      "en_sha256": "d93fbedaf1d35df33882e923e0e85fa3ebed6b7535058ce5af5ccced3e79f774",
-      "origin": "ai"
+      "en_sha256": "d93fbedaf1d35df33882e923e0e85fa3ebed6b7535058ce5af5ccced3e79f774"
     },
     "dataList[id=announcer_multikillenemy_41_1].dlg": {
-      "pl": "Gdyby miałam wam podarować kwiat... Chyba dam wam czerwoną lilię pająka. Z płatkami tak karmazynowymi, że wyglądają jak ukradzione z piekła.",
+      "pl": "Gdybym miała przypiąć wam kwiat, pasowałaby pajęcza lilia. Najczerwieńsza… w kolorze piekła.",
       "kr_sha256": "da4620ade9120200190e5f5b275172d2395c07b82060eca774ab2bacf8564363",
-      "en_sha256": "e3ec7f0bda4fed03ec6b5a5015aadb4b946345bf7df5ffb68e203c188a471475",
-      "origin": "ai"
+      "en_sha256": "e3ec7f0bda4fed03ec6b5a5015aadb4b946345bf7df5ffb68e203c188a471475"
     },
     "dataList[id=announcer_round_givebigdmg_41_1].dlg": {
-      "pl": "Whoaaaa... To dokładnie jak wujkowie i ciotki to kiedyś robili!",
+      "pl": "Łaaał~ Zupełnie jak wujkowie i ciocie!",
       "kr_sha256": "c164be497bb54ae0c747762ee3dde9c05aea4ea2924137773b9f09c43b69b3a1",
-      "en_sha256": "90d02a51f4c73005ca9226c561145e0b8cb555aab0c92bed7a731d0a86d3215b",
-      "origin": "ai"
+      "en_sha256": "90d02a51f4c73005ca9226c561145e0b8cb555aab0c92bed7a731d0a86d3215b"
     },
     "dataList[id=announcer_round_givebigdmg_41_2].dlg": {
-      "pl": "Kiedy byłam młodsza, nie pojmowałam, czemu mamusia nie pozwalała mi nawet z nimi rozmawiać... z tymi «wujkami».\nTamci tutorzy musieli być... najlepszymi z najlepszych, nawet wśród Fingers. Uczyli jej umiejętności imponujących tak samo jak — albo jeszcze bardziej imponujących niż — wasze techniki.",
+      "pl": "Jak byłam mała, nie rozumiałam, czemu mama nie pozwalała mi nawet zamienić słowa z wujkami.\nCi przyjezdni nauczyciele… pewnie byli najlepsi nawet wśród Palców. Za każdym razem uczyli mamę technik takich jak wasze albo jeszcze lepszych.",
       "kr_sha256": "d8015adb4bca8547a7184cf168187134b95fb66c83239f33f8772f2bef5d4849",
-      "en_sha256": "7b17685f43f5cb5ab7ec543f2db5838fa6b20862a16463ea5e07075d0f95a76c",
-      "origin": "ai"
+      "en_sha256": "7b17685f43f5cb5ab7ec543f2db5838fa6b20862a16463ea5e07075d0f95a76c"
     },
     "dataList[id=announcer_round_takebigdmg_41_1].dlg": {
-      "pl": "Hę?! Ale wyglądaliście tak pewnie... Czy to była jakaś szarża YOLO?",
+      "pl": "Co?! Tak pewnie się rzucili… To była P.S.B.P.?",
       "kr_sha256": "c5c85c3fc9a9cd1cbdb6e57a9c351fe6cd9f9785616dc939074ce7dd8957ac94",
-      "en_sha256": "370363980824dfe3bc32b8f69afba508956e2a297289a3c458cadad31a2d9dda",
-      "origin": "ai"
+      "en_sha256": "370363980824dfe3bc32b8f69afba508956e2a297289a3c458cadad31a2d9dda"
     },
     "dataList[id=announcer_round_takebigdmg_41_2].dlg": {
-      "pl": "A-hem. IYKYK. Przymknę na to oko!",
+      "pl": "Ehem. D.B.M. Udam, że tego nie widziałam!",
       "kr_sha256": "1e48edb79e0ed971432d6c4e2eed91b85e34378d6686403782f62750fc1e2184",
-      "en_sha256": "ccb8e532d496dc8f76b494db62465c54b898aa9ecfffa3661c5b7ab3a6d867c6",
-      "origin": "ai"
+      "en_sha256": "ccb8e532d496dc8f76b494db62465c54b898aa9ecfffa3661c5b7ab3a6d867c6"
     },
     "dataList[id=announcer_specialcheer_41_1].dlg": {
-      "pl": "... Wiem, że nie opuściliście Domu Pająków po to, by umrzeć w miejscu takim jak to.",
+      "pl": "…Nie po to opuszcza się Dom Pająków, żeby zginąć w takim miejscu.",
       "kr_sha256": "09acce0ea0e4f4a82a30af9c49a26ee06b1129a7eb0ded76c281a4836d8f19ea",
-      "en_sha256": "541627fc47afde6fefe72f8d4a9dfe62138494581dbd613368b0779ec5679a75",
-      "origin": "ai"
+      "en_sha256": "541627fc47afde6fefe72f8d4a9dfe62138494581dbd613368b0779ec5679a75"
     },
     "dataList[id=announcer_specialcheer_41_2].dlg": {
-      "pl": "Naprawdę to wszystko, co macie?\nJeśli te uchylone uczucia w waszych odciętych i obciętych wspomnieniach są prawdziwe, to nie wolno wam dać się zabić w miejscu takim jak to.",
+      "pl": "Naprawdę to wszystko?\nJeśli uczucia, które przetrwały w tych poszarpanych wspomnieniach, są prawdziwe, nie wolno ci zginąć tu tak żałośnie.",
       "kr_sha256": "2077b058fdff4abad87d62465263ab89e1d82bde003d72779eb7a70e2bbe4a8a",
-      "en_sha256": "ecaa6b5fe97b249bc8c038221d3b1b36c63d4156416f7111920b9cc0c18da6b5",
-      "origin": "ai"
+      "en_sha256": "ecaa6b5fe97b249bc8c038221d3b1b36c63d4156416f7111920b9cc0c18da6b5"
     }
   }
 }

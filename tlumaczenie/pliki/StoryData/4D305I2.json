@@ -1,0 +1,59 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Yi… Sang…",
+      "kr_sha256": "b2a3a637bb8b830f70122808e568cb71831264b10beaa17bf8d1fbfea2312d6e",
+      "en_sha256": "eacfe37f72bd20d7c9acbde9bb50592aa5b00f5178fd92f6481abc7bf2d5b60a"
+    },
+    "dataList[id=10].content": {
+      "pl": "w końcu… na samym końcu tym, co mnie przygarnia… jest właśnie ten cień.",
+      "kr_sha256": "4092294aec8de266d67e780a2f29ea9302302bc73ec2483e5096db727f0c61a7",
+      "en_sha256": "4f82114f201e7dbced47698a1c31227c109248305b6bb34603f68b649ba1ac54"
+    },
+    "dataList[id=1].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=2].content": {
+      "pl": "<color=#d4e1e8>Pamiętam tamtą wiosnę.</color>",
+      "kr_sha256": "9c78dc6e91783ff0fcd7198711388fffe700ce0153bcdd2d82f0de45b03bf78b",
+      "en_sha256": "8d19718a378aa59f41149b747258ed91924fc63f059b168b3cc7e8f64da2e529"
+    },
+    "dataList[id=3].content": {
+      "pl": "<color=#d4e1e8>W naszych oczach wschodziły gwiazdy.</color>",
+      "kr_sha256": "5a1f3994248f60f3715f2229713e1c8243f1aeaa9386f82d994e212350c7db15",
+      "en_sha256": "304d026a3ab89290ca0b8a11e3b539ca2a9fbed44630beaeb0c46ad994fe7722"
+    },
+    "dataList[id=4].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=5].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=6].content": {
+      "pl": "Lśniły.",
+      "kr_sha256": "be79cdf68bf5201463e15043486140b08e28bb4aecd5ed2e22b0257008bede9a",
+      "en_sha256": "8c475587aa2ab0d605ef7f62f8043564312ef01809026acafdbc591315f9eeac"
+    },
+    "dataList[id=7].content": {
+      "pl": "Lśniły… jak twoje skrzydła.",
+      "kr_sha256": "0aef5e0fec0703307dc4fb75f8c2209227fbc93a81442976dc23c2cbec3b89ad",
+      "en_sha256": "a1fd60c8564688be21ac4407833d09f86ee57434b6b375fbdfb36701a9ceb202"
+    },
+    "dataList[id=8].content": {
+      "pl": "Ja… z cienia Koła Dziewięciu…",
+      "kr_sha256": "05d3aa70ea04932ea08a86fb79ccf58fc060b1d3310440085ad08f517c5eb900",
+      "en_sha256": "988f663a464e821217f8982511739fbda282478f748e729d939abca014778d9c"
+    },
+    "dataList[id=9].content": {
+      "pl": "zawsze chciałem się wyrwać, ale…",
+      "kr_sha256": "81b7c295bd77d208b57e1d70dff6e24b6afa0534dad8ec6bff96e4c412377f9d",
+      "en_sha256": "3288bd828f8a262fb75dea672d0c52466697c3c10383e0064efaf5daf589e5f1"
+    }
+  }
+}

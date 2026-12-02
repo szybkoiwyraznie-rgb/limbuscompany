@@ -472,30 +472,30 @@ Przy atakowaniu 2 lub więcej celów naraz zadaje +30% obrażeń
 
 #### Kwestie
 
-- **Pozyskanie Tożsamości:** Witaj. Cóż mówi twoje serce… o tym, co widzisz w moim?
-- **Poranne powitanie:** Trzymaj drzwi uchylone. Promień słońca… jest dziś po raz pierwszy ciepły.
-- **Popołudniowe powitanie:** Zastanawiam się, czy jadłeś już obiad. Zobaczmy… Co powiecie na ziemniaki? Dość pasują na lunche. …Nie martw się, nie wykiełkowały.
-- **Wieczorne powitanie:** Nie przywykłem jeszcze do nocy… To zasługa ciemności, która nie pozwala mi widzieć dalej niż na wyciągnięcie nosa. Myśl o nowych kolegach, którzy pomarli… ta samotność wzbudza we mnie lęk, że wnet zostanę pochłonięty przez kolejną.
-- **Rozmowa 1:** Chcesz usłyszeć, co myślę o tamtym mężczyźnie z K Corp. On już nie jest towarzyszem ani kimś godnym wzmianki; jest niczym więcej niż robakiem z nędznymi pomysłami, hańbiącym technologię… nie, nie warto brudzić sobie języka.
-- **Rozmowa 2:** …Czy zdarza ci się, gdy widzisz coś niezwykłego, że pragniesz podzielić zdumieniem z innymi? Że chciałoby się, by ktokolwiek doświadczył tej samej chwili, kiedy ujrzałeś to po raz pierwszy?
-- **Rozmowa 3:** Widziałem, jak biją się kury. Mniejsza zawsze dostawała dziobaniem w głowę. Dotąd byliśmy do siebie podobni… ale czy to się utrzyma? Wnet się wyjaśni.
-- **Rozmowa po synchronizacji 1:** Czyni ostry zapach, prawda? Uderza w zmysły tak intensywnie, że można runąć na ziemię… Głęboki to i pachnący zapach.
-- **Rozmowa po synchronizacji 2:** Czymże zasłużyłeś na tak wpatrywanie się w moją twarz? Widzę… Czyżbyś na moment zamilkł z zachwytu?
-- **Bezczynność:** No dobrze. Wróć do swoich zajęć, skoro tak chcesz. W końcu nic nie znaczy dla nas więcej niż nasze cele.
-- **Synchronizacja:** Teraz… Patrz. Te kwiaty są w pełnym rozkwicie. Gdy wszystkie zostaną zabarwione na czerwono… wtedy rozkwitnie także 'ja'.
-- **Wybór do składu:** Nie poganiaj mnie. Pójdę, gdy trzeba będzie.
-- **Wejście na etap:** …Za niewinne czasy.
-- **Wybór w walce:** Przywołałeś mnie?
-- **Rozpoczęcie ataku:** Rozkwitnijmy to.
-- **Przełamanie wroga:** Iż i oni rozkwitnęli.
-- **Przełamanie:** Ahh… Droga.
-- **Pokonanie wroga:** Już nikogo nie będą trapić.
-- **Własna śmierć:** Gdy… nadejdzie ten moment… i ja przyjdzie mi zwiędnąć…
-- **Udana próba:** Dziękuję za ukazanie mi takiej chwili.
-- **Nieudana próba:** …Przykryjmy tę chwilę ziemią, co?
-- **Zwycięstwo:** Pąk się uniósł. Trud wydał owoc.
-- **Zwycięstwo EX CLEAR:** Iż rozkwitło… Chciałbym utrwalić tę chwilę gdziekolwiek.
-- **Porażka:** Dotąd sprzyjało nam po prostu szczęście… To jedynie ziemia, którą uprawialiśmy, była urodzajna…
+- **Pozyskanie Tożsamości:** Proszę bliżej. Czy moje serce… przypadło panu do serca?
+- **Poranne powitanie:** Proszę nie zasuwać drzwi. Słońce… wreszcie grzeje.
+- **Popołudniowe powitanie:** Czy jadł pan już? Może… ziemniaki? Wielce pasują na obiad. …Kiełków nie wypuściły, proszę się nie trapić.
+- **Wieczorne powitanie:** Do nocy nie przywykłem… Nie widać w niej nic na krok przed sobą. Gdy wspominam nowych towarzyszy, którzy zgaśli… lękam się, że znów pochłonie mnie samotność.
+- **Rozmowa 1:** Pyta pan o tamtego z K Corp.? Nie jest mi już ani przyjacielem, ani nikim; ot, ktoś, kto z plugawymi myślami hańbi technikę… nie, nie ma co kalać sobie ust.
+- **Rozmowa 2:** …Czy nie myśli pan czasem tak? Ujrzawszy coś wspaniałego, chciałoby się raczej tym podzielić. Sprawić, by ktokolwiek przeżył raz jeszcze chwilę, gdy ujrzało się to po raz pierwszy.
+- **Rozmowa 3:** Widziałem kiedyś walkę kogutów. Mniejszemu zawsze dziobano głowę. Dotąd i z nami tak bywało… ale jak długo jeszcze? Wkrótce się przekonamy, czyż nie?
+- **Rozmowa po synchronizacji 1:** Czuje pan tę ostrą woń? Tak mocną, że kręci się w głowie, aż można runąć na ziemię… Gęstą i słodką.
+- **Rozmowa po synchronizacji 2:** Czemuż wpatruje się pan tak uporczywie w moją twarz? Ach… Czy na chwilę uleciała panu dusza?
+- **Bezczynność:** Dobrze, niech i pan wróci do swoich zajęć. Wszak dla każdego z nas własny cel jest ważniejszy.
+- **Synchronizacja:** Proszę… spojrzeć. Czyż nie rozkwitły w pełni? Gdy wszystkie te kwiaty zabarwię na czerwono… wtedy dopiero i “ja” rozkwitnę.
+- **Wybór do składu:** Proszę nie ponaglać. Pójdę, gdy przyjdzie pora.
+- **Wejście na etap:** …Ku niewinnym dniom.
+- **Wybór w walce:** Wołał pan?
+- **Rozpoczęcie ataku:** Niech rozkwitnie.
+- **Przełamanie wroga:** Rozkwitło bujnie, zda się.
+- **Przełamanie:** Ach… cóż to.
+- **Pokonanie wroga:** Już nikogo nie będą dręczyć.
+- **Własna śmierć:** Gdy… przyjdzie czas… pozostaje tylko… zwiędnąć…
+- **Udana próba:** Dziękuję, że pokazał mi pan taką chwilę.
+- **Nieudana próba:** …Może przysypmy to ziemią?
+- **Zwycięstwo:** Pąk rozkwitł. Wydał owoc, zda się.
+- **Zwycięstwo EX CLEAR:** Rozkwitło… Chciałbym gdzieś zachować tę chwilę.
+- **Porażka:** Dotąd mieliśmy po prostu szczęście… Ot, ziemia, którą uprawialiśmy, była żyzna…
 
 ### 00 Fikser Biura Trzonowiec — Yi Sang
 

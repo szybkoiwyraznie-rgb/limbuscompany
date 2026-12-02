@@ -1,46 +1,39 @@
 {
   "entries": {
     "dataList[id=announcer_ggomi_90002_1].dlg": {
-      "pl": "Hmm... Przy takim stanie liczebnym to za mało, sądzę. Dante.",
+      "pl": "Hm… Myślę, że z taką liczbą osób to za mało, Dante.",
       "kr_sha256": "d6d167d667cf9a6b333660f2200060e8a0322640afd560cd99bc3727394a1d69",
-      "en_sha256": "391debcd030d24190604b9393ad19ded2be5a67551e7b56061d47796d6a3bae3",
-      "origin": "ai"
+      "en_sha256": "391debcd030d24190604b9393ad19ded2be5a67551e7b56061d47796d6a3bae3"
     },
     "dataList[id=announcer_ggomi_90002_2].dlg": {
-      "pl": "Przybyły dwie kolejne? No cóż. Niech się powiodą starania, Dante.",
+      "pl": "Doszło jeszcze dwoje? Cóż, proszę się postarać, Dante.",
       "kr_sha256": "f8feb6574991b041056eac3cd6cfaead7607904b7770fa9bac5ad53f8b69ef3a",
-      "en_sha256": "91e7d36178667bbb37f5f2cfa896e2ec398ef33b369ce71aaad68c832f77da8c",
-      "origin": "ai"
+      "en_sha256": "91e7d36178667bbb37f5f2cfa896e2ec398ef33b369ce71aaad68c832f77da8c"
     },
     "dataList[id=announcer_ggomi_90002_3].dlg": {
-      "pl": "Najlepiej ściągnąć wszystkich, jakich macie, Dante. Choć jeszcze nigdy nie dowodziliście siłą większą niż ta... haah.",
+      "pl": "Trzeba będzie wciągnąć wszystkich, Dante. Nawet jeśli nie dowodził pan jeszcze większą liczbą… ha.",
       "kr_sha256": "3683efc2e0b5e8eabf6824f64374337da6201371888ae6508de0fbee41bb0c1d",
-      "en_sha256": "220760ba420d93d0a2dacd722db05b71142d10add0de1d2505d511c33b82d300",
-      "origin": "ai"
+      "en_sha256": "220760ba420d93d0a2dacd722db05b71142d10add0de1d2505d511c33b82d300"
     },
     "dataList[id=announcer_ggomi_90002_4].dlg": {
-      "pl": "Czyż to nie ulga, że Charon nie goni Grzeszników, którzy się wycofali?",
+      "pl": "Czy to nie ulga? Charon nie będzie ścigać Grzeszników, którzy się wycofali.",
       "kr_sha256": "1505ce6aad4b7093c881468711839976406d392758ca1906f67951d66536d0a2",
-      "en_sha256": "909dcc610d3b55e0d34435b751ebf0dcf22a9f78ad3252228d59eabd3929e97b",
-      "origin": "ai"
+      "en_sha256": "909dcc610d3b55e0d34435b751ebf0dcf22a9f78ad3252228d59eabd3929e97b"
     },
     "dataList[id=announcer_ggomi_90002_5].dlg": {
-      "pl": "Hę. Cóż, dobrze, że nie zrobiła z was wtedy, na miejscu, sterty ciała i kości.",
+      "pl": "Hm. Cóż, chwalebne, że nie zrobiła z was na miejscu kupy mięsa.",
       "kr_sha256": "e07305ebda9d90d69c8d0c42cea47afc727977b074af06e13b6c8b611a5383ca",
-      "en_sha256": "69c807b41d8fed215755147f1f9eee095fdaa7853c4a652dd72129cf373374e3",
-      "origin": "ai"
+      "en_sha256": "69c807b41d8fed215755147f1f9eee095fdaa7853c4a652dd72129cf373374e3"
     },
     "dataList[id=announcer_ggomi_90002_6].dlg": {
-      "pl": "O. No... przytrzymajcie się czegoś, żeby nie odlecieć.",
+      "pl": "Ach. Cóż… proszę się mocno trzymać, żeby nie wylecieć.",
       "kr_sha256": "d6d4eea51484b9163a830787fe96bc3f53e4cef4c98fa3ea0fdb99531e3867c3",
-      "en_sha256": "3719c7f49071e4da4070127913cb765b165eac7d2dd6d86e0aea5dd9f06fb36a",
-      "origin": "ai"
+      "en_sha256": "3719c7f49071e4da4070127913cb765b165eac7d2dd6d86e0aea5dd9f06fb36a"
     },
     "dataList[id=announcer_ggomi_90002_7].dlg": {
-      "pl": "Co za burdel... No, jak wrażenia by pokonanym przez... Kkomi?",
+      "pl": "Istny chaos… I jak? Jak to jest, przegrać z… Kkomi?",
       "kr_sha256": "e02c72a229242c3a6601ac296b6d076178edba7a913e8fc80820c217f14225e3",
-      "en_sha256": "9b713e083ee604e191b59c626bc2277a4b4672351da964db358118134eb255e1",
-      "origin": "ai"
+      "en_sha256": "9b713e083ee604e191b59c626bc2277a4b4672351da964db358118134eb255e1"
     }
   }
 }

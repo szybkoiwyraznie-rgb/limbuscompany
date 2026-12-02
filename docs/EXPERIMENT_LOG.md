@@ -2484,3 +2484,40 @@ ignorowanym `google_drive/stan_pracy/` (D-12), nie w Gicie.
   mianowniku w kilku pozycjach zależnych, pojedyncze nazwy z cytatów.
 - **Wydanie:** patch v41 (`7 685 709` B, SHA-256 `29b00cf0…49a1`); Czytanki
   v34 (112 MD, `3 148 962` B, SHA-256 `a92e2359…3fa0`).
+
+## E-108 · 2026-12-02 · Zwrotka Tłumacza LC_PL6 — patch v42, Czytanki v35
+
+- **Wejście:** `LC_PL6.zip` z Dysku (6 971 658 B, MD5 `6829010b…d2a4`), 88
+  plików MD (23 sceny, 65 widoków) — zbiorcza, z treścią `LC_PL1`–`5` (48
+  plików zmienionych wobec LC_PL5); nowe: sceny `07_canto_iv_the_unchanging_a/b`,
+  widoki `04_wrogowie_dymki_i_umiejetnosci_i/o`, `04_wydarzenia_anomalii_a/b`,
+  `04_wydarzenia_interaktywne_a/c`, `05_komentatorzy_bitwy_a/b`.
+- **Import:** `zwrotki/tlumacz/LC_PL6/` + pozycja w `REJESTR.json` po `LC_PL5`
+  (`starszy_pakiet: true`); pełny priorytet Tłumacza — wpisy AI nadpisane.
+  Ostrzeżenia (5): 3 przetłumaczone elementy ze zmienionym KR pominięte
+  (ActionEvents-walpu10 ×2: 범용 → 관통 E.G.O GIFT; StageChapterText: 제 10 회
+  발푸르기스의 밤 → 바라보아지는), 1 zmieniona referencja EN (dymek
+  BattleSpeechBubbleDlg), tytuł Tożsamości Gregora 43/40 znaków (jak w E-106).
+- **Raport:** przeczytano 81 084 elementy; przetłumaczonych 26 810 + 8 358
+  odziedziczonych powtórzeń, bez przekładu 33 770; zaktualizowano 36 563
+  adresy, 275 pozycji słownika scen.
+- **Magazyn:** pliki `1 552` → `1 631`; wpisy Tłumacza `24 708` → `36 737`
+  (+12 029), AI `83 018` → `74 189`. Zmiany: 8 829 tekstów AI zastąpionych
+  przekładem Tłumacza (wydarzenia interaktywne `ActionEvents` 2 136,
+  komentatorzy `BattleAnnouncerDlg` 1 950, dymki wrogów
+  `BattleSpeechBubbleDlg` 1 557, wydarzenia Anomalii `AbEvents` 1 306 +
+  `AbEventsResultLog` 328, kwestie E.G.O 699, kwestie Tożsamości 300, węzły
+  etapów i lochów 272, `ChoiceEvent*` 161, dialogi Anomalii 120), 3 200
+  nowych adresów (fabuła Canto IV `StoryData` 3 076, wydarzenia 95, kwestie
+  Tożsamości 29), 17 zmian we wcześniejszym przekładzie Tłumacza. Korekty AI
+  straciły część adresów — przejął je Tłumacz (K07 1 → 0, K15 2 363 → 2 163,
+  K16 3 273 → 2 918).
+- **Zmiany kanonu Tłumacza:** Czerwone Trzewiki → Różowe Trzewiki (Enemies,
+  AbnormalityGuides; 13 wpisów), Morski Postrach → Sea Terror
+  (ScenarioModelCodes; powrót do formy z K11), Impreza z piniatą → Pañata Party
+  (Skills 1100403; w innych 8 wpisach Tłumacz ma nadal „piniatę”). Teksty AI z
+  dawnymi formami: Morski Postrach 24, Czerwone Trzewiki 14 — do korekty `K17`.
+- **Pokrycie gry:** przekład Tłumacza `32 146` → `46 198` z `193 308` liści
+  (`16,63%` → `23,90%`); razem z AI `120 211 / 193 309` (`62,19%`).
+- **Wydanie:** patch v42 (`7 644 680` B, SHA-256 `e26bb48c…e63a`); Czytanki
+  v35 (112 MD, `3 136 537` B, SHA-256 `4de088d3…16b2`).

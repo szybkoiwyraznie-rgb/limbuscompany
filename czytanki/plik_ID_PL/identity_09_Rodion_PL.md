@@ -611,30 +611,30 @@ Gdy 1 Sojusznik z najniższą Szybkością wywołuje [Wybuch Drżenia], zwiększ
 
 #### Kwestie
 
-- **Pozyskanie Tożsamości:** Hello, privyet~ Przedstawiając repa Warsztatu Różanego Klucza, jestem Rodya~
-- **Poranne powitanie:** Yaaawn… Wyluzuj, baby~ Weź trochę kawy, jeśli chcesz. Nie potrzeba zużywać się tak wcześnie rankiem~
-- **Popołudniowe powitanie:** Ty tu jesteś? Popatrz na to! Zrobiłam to~ Wygrałam znów grubo~ Zarabiam więcej z gry w karty podczas lunche niż z tygodnia pracy prowadzenia tego lokalu~ …Chlip.
-- **Wieczorne powitanie:** Ja idę pierwsza~ Co takiego, zostajesz na nadgodziny? No i masz… Masz robotę do wyklepania, co. Zapłacą ci szczodrze, obiecuję!
-- **Rozmowa 1:** Wyrabiamy wszystkie bronie, których używamy~ Oh, co jest nie tak z tym głupim czymś… Haha, m—my też naprawiamy je wszystkie sami.
-- **Rozmowa 2:** Ooh~ Co to, co to? Masz dla mnie fuchę?
-- **Rozmowa 3:** Czy ja nie robię żadnej pracy? No, widzisz~ Jestem osobą od pracy w terenie. Fuhu. Będzie dobrze, inni mają biurkową robotę opanowaną, jestem pewna~
-- **Rozmowa po synchronizacji 1:** Whaaat~?! Automaty do gry? Ugh, ty ciele. Naprawdę myślisz, że możesz wygrać z tego pieniądze? Trzeba użyć swoich umiejętności!
-- **Rozmowa po synchronizacji 2:** Dobrze, siadaj tu… Trzymaj myszkę! To to. A kiedy klikniesz to~ Wchodzisz w grę z tamtym gościem! Wha… Karetka?!
-- **Bezczynność:** Whoocha~ No to położę się na chwilkę~
-- **Synchronizacja:** Hm~? Już jestem repem, nie widzę, jak miałabym się dostać na wyższe stanowisko~ Zamiast tego załatw nam więcej roboty!
-- **Wybór do składu:** Okej, ruszajmy na rundę!
-- **Wejście na etap:** No to zarabiamy~!
-- **Wybór w walce:** Mm? Trochę zajęta teraz, mów prędko!
-- **Rozpoczęcie ataku:** Ruszamy!
-- **Przełamanie wroga:** Hmheh, szczypnęłam ich porządnie!
+- **Pozyskanie Tożsamości:** Siemka, siemka~ Szefowa Warsztatu Różany Klucz, Rodia~
+- **Poranne powitanie:** Aaach… Spokojnie, bez spiny~ Zrób sobie kawki. Nie ma co się od rana przemęczać~
+- **Popołudniowe powitanie:** Jesteś? Patrz no! Znowu~ wygrałam, no jakżeby inaczej~ W karty w przerwie obiadowej zarabiam więcej niż przez cały tydzień~ …Chlip, chlip.
+- **Wieczorne powitanie:** Ja się już zbieram~ Co, nadgodziny? Ojej… Biedaku. Dodatek ci wypłacę!
+- **Rozmowa 1:** Całą broń, której używamy, robimy sami w naszym Warsztacie~ Ej, co mu jest… Ha, ha, n-naprawiamy też sami.
+- **Rozmowa 2:** Ooo~ Co jest, co jest? Przyniosłeś jakąś robotę?
+- **Rozmowa 3:** Czemu nie pracuję? Ja~ po prostu jestem stworzona do terenu. Hi, hi. Reszta się dobrze spisuje, więc będzie dobrze~
+- **Rozmowa po synchronizacji 1:** Co~?! Jednoręki bandyta? Ech, głuptasie. Naprawdę myślisz, że na tym się zarabia? Gra się umiejętnościami!
+- **Rozmowa po synchronizacji 2:** No, no, siadaj tu… Łap myszkę! O tak. Klikasz to~ i grasz z tamtym! Ee… kareta?!
+- **Bezczynność:** Hop-siup~ Może się na chwilkę położę~?
+- **Synchronizacja:** Hm~? Jestem szefową, wyżej już się nie da~ Za to przynoś więcej roboty!
+- **Wybór do składu:** Dobra, rozruszajmy się!
+- **Wejście na etap:** Idziemy zarabiać~!
+- **Wybór w walce:** Hę? Jestem zajęta, mów szybko, o co chodzi!
+- **Rozpoczęcie ataku:** Jazda!
+- **Przełamanie wroga:** He, he, ale go przycisnęłam!
 - **Przełamanie:** Kh…
-- **Pokonanie wroga:** Tak, to jeden skończony!
-- **Własna śmierć:** Gdybym wiedziała, że to się stanie… Poszłabym na większe hulanie… tamtego dnia.
-- **Udana próba:** Hmph, co za kawałek ciastka ryżowego!
-- **Nieudana próba:** Psh… Żadne z moich narzędzi nie pasuje.
-- **Zwycięstwo:** Mam to! To powinno nas podtrzymać na wodzie~ A jeśli chcę płacić moim serdecznym kumplom szczodrą pensję, muszę wyrobić z tego więcej fortuny~ Huhu.
-- **Zwycięstwo EX CLEAR:** Heehey, to jest wielki sukces, nie? Czy dostanę premię?
-- **Porażka:** Ha… To może pogrzebać kontrakt…
+- **Pokonanie wroga:** No, jedno zlecenie z głowy!
+- **Własna śmierć:** Gdybym wiedziała… to bym przedtem… porządnie zgarnęła pulę.
+- **Udana próba:** Phi, to bułka z masłem!
+- **Nieudana próba:** Tsk… nie było odpowiedniego narzędzia.
+- **Zwycięstwo:** Super! Na chleb wystarczy~ Żeby dać ludziom wypłaty, trzeba tę kasę~ trochę~ pomnożyć~ Hi, hi.
+- **Zwycięstwo EX CLEAR:** Hej, to chyba aż za duży sukces? Nie należy się jakaś premia?
+- **Porażka:** Ha… To oznacza zerwanie umowy…
 
 ### 00 Południowa Sekcja 5 Stowarzyszenia Zwei — Rodion
 
@@ -725,30 +725,30 @@ Na początku walki Sojusznik z najniższym procentem HP zyskuje 1 Tarczy za każ
 
 #### Kwestie
 
-- **Pozyskanie Tożsamości:** Mm~ Co za ładna pogoda. No dobrze, więc kto potrzebował mej ochrony?
-- **Poranne powitanie:** To nie lada wyczyn wstawać wcześnie rano... Ale przy pogodzie tak ładnej jak ta, po prostu czujesz się odświeżony, kiedy wstajesz, tak?
-- **Popołudniowe powitanie:** Na lunch... trzymajmy prostotę: pączki i kawa. Co? Masz ich dosyć? Twardziele, to jest podstawa diety Fixera na czatach~!
-- **Wieczorne powitanie:** Aw, no proszę... Czyż nie mogę zdjąć tych okularów przeciwsłonecznych? Nie widzę nic przez ten ciemny odcień~
-- **Rozmowa 1:** Moja robota~ To chronić wyznaczonych osobników. Dopilnuj, by mój klient nie czuł się zaniepokojony wcale~ Mogę być tak naturalną tarczą.
-- **Rozmowa 2:** ...Fuhu, myślisz, że mogę się wyróżniać? Whew~ Bardziej martwię się o innych, naprawdę.
-- **Rozmowa 3:** Taka misja skradankowa... ugh, to zbyt nudne... czyż nic nie raczy się wydarzyć?
-- **Rozmowa po synchronizacji 1:** Ah~ Ty tu jesteś? Nie przywykłeś do widzenia mnie w płaszczu Stowarzyszenia? Cóż, mam wiele form~
-- **Rozmowa po synchronizacji 2:** Nie przychodź zbyt blisko. Nabawisz się krwi. A to... niezbyt dobrze wygląda, prawda?
-- **Bezczynność:** Hnnnngh~ Uff. Pozwól mi drzemnąć na minutę~
-- **Synchronizacja:** Miło jest być uznaną~ Hm... Choć wolałabym jednak lepsze stawki za misje~
-- **Wybór do składu:** Ściągam okulary~
-- **Wejście na etap:** Rozpoczynam misję.
-- **Wybór w walce:** Zostań za moimi plecami!
-- **Rozpoczęcie ataku:** Ujarzmiam cel!
-- **Przełamanie wroga:** Uff~ Czy wywrócili się jak ścięci?
-- **Przełamanie:** Oh, no nie...
-- **Pokonanie wroga:** Zagrożenie, usunięte~
-- **Własna śmierć:** Ah... ale... moje akta osiągnięć...
-- **Udana próba:** Heh, to łatwe~
-- **Nieudana próba:** T-To nie jest jedna z moich specjalności, wiesz...
-- **Zwycięstwo:** Uff~ To kolejna misja w gładkiej żegludze! Co powiecie na piwo w drodze powrotnej?
-- **Zwycięstwo EX CLEAR:** Doskonała misja! Fuhu, proszę, zatrudnijcie Zwei ponownie!
-- **Porażka:** Psiakrew... Teraz mam listy wyjaśnień do napisania... Chlip.
+- **Pozyskanie Tożsamości:** Mmm~ Ale pogoda. No to kogo mam chronić?
+- **Poranne powitanie:** Wstawanie rano to nic łatwego… ale jak jest taka pogoda~ to człowiek budzi się jak nowo narodzony, nie?
+- **Popołudniowe powitanie:** Dziś na obiad… coś prostego, pączki i kawa. Co? Już ci się przejadły? Toż to klasyka zasadzki~!
+- **Wieczorne powitanie:** Ojej… Mogę już zdjąć te okulary? Takie ciemne, że nic nie widać~
+- **Rozmowa 1:** Ja~ zajmuję się ochroną osób wyznaczonych. Żeby klient nie czuł się skrępowany na co dzień~ potrafię być taką naturalną tarczą.
+- **Rozmowa 2:** …Hi, hi, że za bardzo rzucam się w oczy? Hu~ Bardziej martwię się o resztę.
+- **Rozmowa 3:** Takie siedzenie w zasadzce… strasznie mnie nosi… Uuu. Niech się coś wydarzy~
+- **Rozmowa po synchronizacji 1:** Ach~ Jesteś? Nie przywykłeś do mnie w płaszczu Stowarzyszenia? No co, takie oblicze też mam~
+- **Rozmowa po synchronizacji 2:** Nie podchodź za blisko, ubrudzisz się krwią. To nie jest… zbyt ładny widok, nie?
+- **Bezczynność:** Uuuch~ Uff. Zdrzemnę się chwilkę~
+- **Synchronizacja:** Miło być docenioną~ Hm… ale wolałabym chyba wyższy dodatek za misje~
+- **Wybór do składu:** Okulary zdjęte~
+- **Wejście na etap:** Zaczynamy misję.
+- **Wybór w walce:** Schowaj się za mną!
+- **Rozpoczęcie ataku:** Obezwładniam!
+- **Przełamanie wroga:** Uff~ Zemdlał?
+- **Przełamanie:** O-o rany…
+- **Pokonanie wroga:** Zagrożenie usunięte~
+- **Własna śmierć:** Ach… teraz… moje wyniki…
+- **Udana próba:** Hm, proste~
+- **Nieudana próba:** T-to nie moja specjalność…
+- **Zwycięstwo:** No~ I ta misja poszła gładko! Skoczymy po drodze na piwko?
+- **Zwycięstwo EX CLEAR:** Misja idealna! Hi, hi, zapraszamy ponownie do Zwei!
+- **Porażka:** Ach… teraz trzeba będzie pisać wyjaśnienia… Chlip, chlip.
 
 ### 000 Południowa Sekcja 4 Stowarzyszenia Dieci — Rodion
 

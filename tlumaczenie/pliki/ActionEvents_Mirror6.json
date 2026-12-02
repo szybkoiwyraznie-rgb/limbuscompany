@@ -1,106 +1,89 @@
 {
   "entries": {
     "dataList[id=971055].desc": {
-      "pl": "Naprzeciw stoi dziwaczna maszyna. Przed nią leży moneta.\n\nNa maszynie błyszczy świecącym blaskiem szczelina na monety — jakby wręcz kusiła, by wrzucić w nią monetę.\n\nKiedy podchodzimy do maszyny, znikąd rozbrzmiewa odseparowany, mechaniczny głos.\n\n„Sprawdź swoje szczęście!”\n\nCzy to dźwięk maszyny, czy przestrzeń sama szepcze do mnie?\n\nJakby wleczony czymś, podnoszę monetę i podchodzę do szczeliny, lecz ledwie łapię się za rozum i tonę w rozważaniach.",
+      "pl": "Przed nami stoi dziwaczna maszyna, a obok leży jedna jedyna moneta.\n\nNa maszynie wyjątkowo kusząco połyskuje otwór na monety, jakby zapraszał, żeby ją tam wrzucić.\n\nGdy stanąłem przed nią, skądś rozległ się mechaniczny głos.\n\n“Wypróbuj swoje szczęście!”\n\nCzy ten głos dobiegał z maszyny, czy to sama przestrzeń mi szeptała?\n\nJak urzeczony podniosłem monetę i już miałem ją wrzucić, ale w ostatniej chwili się opamiętałem i zacząłem się zastanawiać.",
       "kr_sha256": "b3ef972a9b74d45518538f3ee5e3bf72ce83577fa9b7e7aef57a8f97f81bbda2",
-      "en_sha256": "dedad92512ae06d4a7cd2e4e083befc8f1674aa7ff727b46a3de19f009814aee",
-      "origin": "ai"
+      "en_sha256": "dedad92512ae06d4a7cd2e4e083befc8f1674aa7ff727b46a3de19f009814aee"
     },
     "dataList[id=971055].name": {
-      "pl": "Dziwaczna Maszyna",
+      "pl": "Dziwaczna maszyna",
       "kr_sha256": "0d0132f1ada696de16a9fd75cbe37f2f49c1feb35a0687f31e68ba29a8e2283f",
-      "en_sha256": "6013210a28339fc3ac6036eb97cec00c3e50ac37d828319f4734221f0a7034df",
-      "origin": "ai"
+      "en_sha256": "6013210a28339fc3ac6036eb97cec00c3e50ac37d828319f4734221f0a7034df"
     },
     "dataList[id=971055].options[#0].message": {
-      "pl": "Bierzemy tylko monetę.",
+      "pl": "Zabrać tylko monetę.",
       "kr_sha256": "af40b01780fce275e1ab7e7fa41c018b59f966a16dda40d8d75aa3116f30ec64",
-      "en_sha256": "e793b76efff7ab2146335a2f703f85286e85e82d2cb9ab80c9f36354e868bbcb",
-      "origin": "ai"
+      "en_sha256": "e793b76efff7ab2146335a2f703f85286e85e82d2cb9ab80c9f36354e868bbcb"
     },
     "dataList[id=971055].options[#0].result[#0]": {
-      "pl": "Po bliższym oglądzie moneta wygląda na taką, którą można użyć w podziemiach.\n\n... Może lepiej zgarnąć mały, pewny zysk, niż patrzeć, jak ten walor ginie w podejrzanej maszynie bez żadnej gwarancji, co się stanie.\n\nKładziemy monetę do kieszeni i oddalamy się od maszyny.",
+      "pl": "Przy bliższych oględzinach moneta przypomina te, których można używać w lochu.\n\n…Może lepiej zgarnąć mały, ale pewny zysk, niż wrzucać ją do maszyny i patrzeć na skutki, których nie sposób przewidzieć.\n\nZabrałem tylko monetę i odszedłem od maszyny.",
       "kr_sha256": "24d43dc3fb71236fcec0425f35571193beac59fdfe657ae0420af07a8c9f7e1f",
-      "en_sha256": "2f0b58cc00f332560b019098b77c6b95196bc9d604ff1a8471cda672cc4361c4",
-      "origin": "ai"
+      "en_sha256": "2f0b58cc00f332560b019098b77c6b95196bc9d604ff1a8471cda672cc4361c4"
     },
     "dataList[id=971055].options[#1].message": {
-      "pl": "Wrzucamy monetę do szczeliny.",
+      "pl": "Wrzucić monetę do otworu.",
       "kr_sha256": "ba49443ed15a08b12c4063f3020be942f9b17db845a5d41233744ef88ed605f3",
-      "en_sha256": "9de14dd57fec6c5c15d4c181fc1d1aea60243f9ab7be3faec8baf3b61e8e3b4b",
-      "origin": "ai"
+      "en_sha256": "9de14dd57fec6c5c15d4c181fc1d1aea60243f9ab7be3faec8baf3b61e8e3b4b"
     },
     "dataList[id=971055].options[#1].messageDesc": {
       "pl": "???",
       "kr_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "origin": "ai"
+      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615"
     },
     "dataList[id=971055].options[#1].result[#0]": {
-      "pl": "Szczelina wciąga monetę do środka z brzękiem.\n\n„#%^*@%@!!#@$%”\n\nMaszyna wydaje jakiś dziwny, niedający się nazwać i niepokojący dźwięk, po czym wypluwa coś z... wydechowatego otworu.\n\nZanim zdążymy pojąć, co się stało, maszyna odlatuje w siną dal.",
+      "pl": "Moneta z brzękiem wpadła do otworu.\n\n“#%^*@%@!!#@$%”\n\nZe środka chyba dobiegł nieopisanie dziwaczny dźwięk, a zaraz potem maszyna wypluła coś przez coś w rodzaju wylotu.\n\nZanim zdążyliśmy zrozumieć, co się dzieje, maszyna gdzieś zniknęła.",
       "kr_sha256": "c26d07faad6a732fd47897adbd86cc87b087db8fac9bd38de9f436a6e205e610",
-      "en_sha256": "49c3e753e539a1811f42fc9a22f785597ec7409b43e05e37eb94a4e5f67a0012",
-      "origin": "ai"
+      "en_sha256": "49c3e753e539a1811f42fc9a22f785597ec7409b43e05e37eb94a4e5f67a0012"
     },
     "dataList[id=971055].options[#1].result[#1]": {
-      "pl": "Szczelina wciąga monetę do środka z brzękiem.\n\n„……”\n\nPotem cisza.\n\n„No i proszę! Zjadła monetę!”\n\nJeden z Grzeszników występuje naprzód, by pobić maszynę, lecz ona odlatuje w siną dal, zanim cokolwiek zobaczymy.",
+      "pl": "Moneta z brzękiem wpadła do otworu.\n\n“…”\n\nI zapadła cisza.\n\n“Ech, zjadła kasę!”\n\nW chwili, gdy jeden z Grzeszników wystąpił, żeby walnąć w maszynę, ta gdzieś zniknęła.",
       "kr_sha256": "99fd66d8f53770f977e4c014ef3f741f5355f091e459afcc22b3982679193110",
-      "en_sha256": "ee52e51d2dc01bfe27c9cdbf3cf48ec3716425bd2b8134ea5c39c2179c6651fa",
-      "origin": "ai"
+      "en_sha256": "ee52e51d2dc01bfe27c9cdbf3cf48ec3716425bd2b8134ea5c39c2179c6651fa"
     },
     "dataList[id=971056].desc": {
-      "pl": "„W tym bez końca... w tym wiecznie... błogosławionym karnawale...”\n\nParada przynosi tryumfy i uśmiechy widzom. Jest krzykliwa i przepyszna, gdziekolwiek i jakkolwiek na nią patrzeć.\n\nJak w piosence... czuje się, jakby karnawal naprawdę był wiecznie błogosławiony i trwał wiecznie.\n\n„Ach.”\n\nKtoś krótko zawodzi, i rdzawa strzykawka brzęknięciem spada na ziemię.\n\n„K-krew! Krew!”\n„T-tylko kroplę...!”\n\nParada natychmiast się rozpada, gdy wszyscy szaleńczo rzucają się ku strzykawce.\nWygląda, jakby nie zauważali, kto lub co jest wokół nich; gotowi są jak najprędzej rozedrzeć wszystko, co stanie im na drodze.\n\nPowinniśmy ich powstrzymać?",
+      "pl": "“Wieczny… karnawał błogosławieństwa…”\n\nParada pełna zachwytów i uśmiechów olśniewa przepychem, czy patrzeć z daleka, czy z bliska.\n\nJak w słowach piosenki, ten szczęśliwy pochód zdaje się trwać wiecznie.\n\n“Ach.”\n\nCzyjś krótki okrzyk poniósł się echem i z brzękiem upadła na ziemię zardzewiała strzykawka.\n\n“K-krew! Tu jest krew!”\n“J-jedną kropelkę…!”\n\nPochód natychmiast się rozpadł i wszyscy jak szaleni rzucili się do strzykawki.\nNie obchodzi ich, co jest dookoła. Patrzą tak, jakby gotowi byli rozszarpać każdego, kto stanie im na drodze.\n\nPowstrzymać ich?",
       "kr_sha256": "78036dc8bc38ac3fb3712a4bea25244a0a0db6d986c7116e0bc6de1f2a4acb76",
-      "en_sha256": "0132051b55f3069dd91fe62b5e6147f784064142284029fbeb66845cc6eb7059",
-      "origin": "ai"
+      "en_sha256": "0132051b55f3069dd91fe62b5e6147f784064142284029fbeb66845cc6eb7059"
     },
     "dataList[id=971056].name": {
-      "pl": "Karniwal La Manchaland",
+      "pl": "Karnawał w La Manchalandzie",
       "kr_sha256": "4d3617a0037f7cb9159d365d4a91b46f7153afc65a811a237204828136a10b05",
-      "en_sha256": "e5d6ea2e42e7ad0701c1a09beb8b54bd42b8bed0311a16448557cbad8425f4fc",
-      "origin": "ai"
+      "en_sha256": "e5d6ea2e42e7ad0701c1a09beb8b54bd42b8bed0311a16448557cbad8425f4fc"
     },
     "dataList[id=971056].options[#0].message": {
-      "pl": "Próbujemy ich powstrzymać.",
+      "pl": "Powstrzymać ich.",
       "kr_sha256": "5d04447640747e788e99657f2fd72e68a273c9f9f4a9cc61528d6fc483fb7e32",
-      "en_sha256": "b62e5f5c86c4766892568e640188f2e97196d1afc13ddeec1f635558828c77e3",
-      "origin": "ai"
+      "en_sha256": "b62e5f5c86c4766892568e640188f2e97196d1afc13ddeec1f635558828c77e3"
     },
     "dataList[id=971056].options[#0].messageDesc": {
       "pl": "Test z ułatwieniem (Żądza · Lenistwo). Sukces: otrzymujesz E.G.O Gift (Krwawienie)",
       "kr_sha256": "584c857b42f8e56bea071714ee9fa26a29b9baa144bc045ff834210bea9cba09",
-      "en_sha256": "4d4e65c925a34522bcd92c1345e011e925c1aa630397362b0baeb3698ad6efcd",
-      "origin": "ai"
+      "en_sha256": "4d4e65c925a34522bcd92c1345e011e925c1aa630397362b0baeb3698ad6efcd"
     },
     "dataList[id=971056].options[#1].message": {
       "pl": "Zignorować.",
       "kr_sha256": "910496dc298a31f95eba1ae6239ce9e375b13a79d7a664c166daed21f89f397a",
-      "en_sha256": "003d041cefcaa4d2a964f85b0bff2a47614dbafa3cfeac70f3ceef730fc3ba2f",
-      "origin": "ai"
+      "en_sha256": "003d041cefcaa4d2a964f85b0bff2a47614dbafa3cfeac70f3ceef730fc3ba2f"
     },
     "dataList[id=971056].options[#1].result[#0]": {
-      "pl": "Nic więcej się nie wydarzyło.",
+      "pl": "Nic się nie stało.",
       "kr_sha256": "5e8cfb8a9ee8998cbecdfd36bc06cfb962d2d4017f89b18e9258dd54fc596264",
-      "en_sha256": "12d359c2c0f9b59f7b526fedb858e23dadf1dd120fdee2454eca6d9c1f8bb51f",
-      "origin": "ai"
+      "en_sha256": "12d359c2c0f9b59f7b526fedb858e23dadf1dd120fdee2454eca6d9c1f8bb51f"
     },
     "dataList[id=971057].desc": {
-      "pl": "Czy to... karuzela?\n\nW tej ciemnej przestrzeni stoi budowla lśniąca tak jasno, że aż razi.\n\n„……”\n\n„Ojej, coś nie tak?”\n\n„Hm? N-nie, nic się nie dzieje.”\n\nKaruzela zdaje się zajmować umysły niektórych Grzeszników.\n\nPrzyjrzymy się?",
+      "pl": "Czy to… karuzela?\n\nW mrocznej przestrzeni widać budowlę, która jako jedyna świeci aż do oślepienia.\n\n“…”\n\n“Ojej, coś się stało?”\n\n“Hę? A-ależ nic to…”\n\nWidzę, że karuzela nie daje spokoju niejednemu Grzesznikowi.\n\nMoże jednak warto się jej przyjrzeć?",
       "kr_sha256": "ea9d7c988a5206f730003e9b5130861630ea80a412fbfe800d011989f7592f45",
-      "en_sha256": "e5887a8f95a40b5a9ff0d9b406f8398e631e07b168f6bda3ca4d995928242a7e",
-      "origin": "ai"
+      "en_sha256": "e5887a8f95a40b5a9ff0d9b406f8398e631e07b168f6bda3ca4d995928242a7e"
     },
     "dataList[id=971057].name": {
       "pl": "Karuzela",
       "kr_sha256": "65b0f6c70b5af283542f7ab4aaf661a219c838eb9c2d2bc25bcd4733b0467b3a",
-      "en_sha256": "755233d8d71beaeb947b566072ba37d3d605cf74d271a06d0ae071a240336bb6",
-      "origin": "ai"
+      "en_sha256": "755233d8d71beaeb947b566072ba37d3d605cf74d271a06d0ae071a240336bb6"
     },
     "dataList[id=971057].options[#0].message": {
-      "pl": "Przyglądamy się karuzeli.",
+      "pl": "Uchwycić się karuzeli.",
       "kr_sha256": "bb4aed68add19fd4c171160e6412663fd55597ecc64765f3e6006722ef04c4ec",
-      "en_sha256": "ed47679fd057613fa3f6b54bdd7051627aa985abe49dba2da598cd6a7c365a34",
-      "origin": "ai"
+      "en_sha256": "ed47679fd057613fa3f6b54bdd7051627aa985abe49dba2da598cd6a7c365a34"
     },
     "dataList[id=971057].options[#0].messageDesc": {
       "pl": "Test z ułatwieniem (Żądza · Lenistwo). Sukces: otrzymujesz E.G.O Gift (uniwersalny)",
@@ -108,40 +91,34 @@
       "en_sha256": "60b79ee3c6bdd22a2e99134670b3e7914c48b6136369ddf5bff1600023fbd788"
     },
     "dataList[id=971057].options[#1].message": {
-      "pl": "Wygląda niebezpiecznie. Ruszamy dalej.",
+      "pl": "Niebezpieczne. Lepiej przejść obok.",
       "kr_sha256": "f523cf7abfaf634aa30c34feee6369c6df3a8b45140d64e1f40f674c610dfd01",
-      "en_sha256": "c2ac6079cb146059176dd1066d143ea401e8c9cfcc5ba32c592eba6da1f07060",
-      "origin": "ai"
+      "en_sha256": "c2ac6079cb146059176dd1066d143ea401e8c9cfcc5ba32c592eba6da1f07060"
     },
     "dataList[id=971057].options[#1].result[#0]": {
-      "pl": "Nic więcej się nie wydarzyło.",
+      "pl": "Nic się nie stało.",
       "kr_sha256": "5e8cfb8a9ee8998cbecdfd36bc06cfb962d2d4017f89b18e9258dd54fc596264",
-      "en_sha256": "12d359c2c0f9b59f7b526fedb858e23dadf1dd120fdee2454eca6d9c1f8bb51f",
-      "origin": "ai"
+      "en_sha256": "12d359c2c0f9b59f7b526fedb858e23dadf1dd120fdee2454eca6d9c1f8bb51f"
     },
     "dataList[id=971058].desc": {
-      "pl": "Coś dyszy ciężko. W tym miejscu leży coś o dziwacznym kształcie.\n\nWygląda na Zniekształcenie. Rzecz z trudem oddycha—każdy jej oddech jest natrudzony i nieregularny.\n\nCzy ona... płacze?",
+      "pl": "Rozległ się świszczący odgłos, a tam już było coś o dziwacznym kształcie.\n\nTo coś, z wyglądu Anomalia, oddycha nierówno i wydaje żałosne dźwięki, jakby z trudem łapało powietrze.\n\nCzy ono… płacze?",
       "kr_sha256": "f7805ca356657fb0e4a2ae3ae588469929517817f0373816b8bf568dce1eaaf1",
-      "en_sha256": "36370ce696f9bc5beaff2cf134109a0fcb251280168f6945bec8f5a7bf418bd1",
-      "origin": "ai"
+      "en_sha256": "36370ce696f9bc5beaff2cf134109a0fcb251280168f6945bec8f5a7bf418bd1"
     },
     "dataList[id=971058].name": {
       "pl": "Załamany Śpiwór Minionych Dni",
       "kr_sha256": "8eebd20ada8e7f130a0869479c65b67babdd4aa81f45b711a4445bb32798183a",
-      "en_sha256": "8a050ebb0ef9e9a11c3293718080cb4c0858144b0f36d998cd7fc287b76111ca",
-      "origin": "ai"
+      "en_sha256": "8a050ebb0ef9e9a11c3293718080cb4c0858144b0f36d998cd7fc287b76111ca"
     },
     "dataList[id=971058].options[#0].message": {
-      "pl": "Nasłuchujemy oddechu.",
+      "pl": "Wsłuchać się w oddech.",
       "kr_sha256": "e55b24a4b6eac3aef610e0e6fd30bd36292cb8ac4b5ed24e3ea006d98ecb84dc",
-      "en_sha256": "e2d26f9e0b1f4d9cc34e7c3bd524bfdafb237c5ea7deeab9ec845a639c21945d",
-      "origin": "ai"
+      "en_sha256": "e2d26f9e0b1f4d9cc34e7c3bd524bfdafb237c5ea7deeab9ec845a639c21945d"
     },
     "dataList[id=971058].options[#0].messageDesc": {
       "pl": "Test z ułatwieniem (Pycha · Zazdrość). Sukces: otrzymujesz E.G.O Gift (Oddech)",
       "kr_sha256": "073ad89bde4b06c98538f6f73080acc1dd2040ad003bc0b6493973957637a550",
-      "en_sha256": "9a184053accdccb64868b11a128ca57b5c27c12d5411bb0c89766f752756a931",
-      "origin": "ai"
+      "en_sha256": "9a184053accdccb64868b11a128ca57b5c27c12d5411bb0c89766f752756a931"
     },
     "dataList[id=971058].options[#1].message": {
       "pl": "Zatkać uszy.",
@@ -149,100 +126,84 @@
       "en_sha256": "db7ee77e7707b0760e44b5edb68cbf544a8b419e0919f53d70f0ef880eb83742"
     },
     "dataList[id=971058].options[#1].result[#0]": {
-      "pl": "Słuchanie tego cierpiącego oddechu rozdziera serce.\n\nTo czyste wrażenie było tak przytłaczające, że mnie nudziło. Grzesznicy też sobie nie radzili; albo chwytali się za głowy, albo powoli zalewali zimnym potem.\n\n„P-zatkajcie uszy. Chyba to... ten dźwięk doprowadza mnie do szaleństwa.”\n\nKażę reszcie Grzeszników zrobić to samo i powoli zaczynamy czuć się lepiej.\n\n... Zniekształcenie jeszcze chwilę wydawało ten dźwięk, po czym całkowicie ucichło.",
+      "pl": "Im dłużej słucham tego dźwięku, tym bardziej ściska mi się serce.\n\nRobi mi się niedobrze. Spoglądam na pozostałych Grzeszników: oni też chyba czują, że coś jest nie tak, bo łapią się za głowy albo zlewa ich zimny pot.\n\n“Z-zatkajcie chociaż uszy. Jak dłużej będę tego słuchać, chyba odbije mi szajba.”\n\nKażę pozostałym Grzesznikom zrobić to samo i po chwili czuję, że powoli robi się lepiej.\n\n…Anomalia jeszcze przez chwilę wydawała ten dźwięk, po czym ucichła.",
       "kr_sha256": "14645a855de424dced8926065100d53bdf21f3c48d2cc7f100c233342fd01995",
-      "en_sha256": "f9b5a5b71941975d51a1cb69714352c55000708763fdf9f0dd90dc6b6de8b18b",
-      "origin": "ai"
+      "en_sha256": "f9b5a5b71941975d51a1cb69714352c55000708763fdf9f0dd90dc6b6de8b18b"
     },
     "dataList[id=971059].desc": {
-      "pl": "Płatki nasączone krwią są tak szkarłatne, że aż można pomylić je z krwawieniem.\n\nIch łodygi, gdzieś z boku siorbiące krew do karmienia płatków, są poskręcane, ciemne i czerwone.\n\nZłośliwe i ostre kolce gęsto kłują z ich skóry.\n\nLecz ciekawość bierze górę—może oderwanie kolca sprawi, że zakrwawi?",
+      "pl": "Płatki nasiąknięte świeżą krwią są tak czerwone, jakby zaraz miały z nich skapywać krople.\n\nŁodyga, która skądś zbiera krew i rozprowadza ją po płatkach, też jest czerwono-czarna i dziwacznie powykręcana.\n\nGęsto wyrastają z niej przerażająco ostre kolce.\n\nNagle zakiełkowała we mnie ciekawość: czy gdyby odłamać jeden kolec, popłynęłaby z niego szkarłatna krew?",
       "kr_sha256": "24127bfde66f1683ba7b6929a7c5d0ec7c04500bff8e93d72bebeb3506d609d4",
-      "en_sha256": "2659453a2533e533b173a8c6e4498143682a81ca88224ba076df7016378e4d28",
-      "origin": "ai"
+      "en_sha256": "2659453a2533e533b173a8c6e4498143682a81ca88224ba076df7016378e4d28"
     },
     "dataList[id=971059].name": {
       "pl": "Załamane Czterysta Róż",
       "kr_sha256": "a819b463b6eb15b4d55b293bf56288e2144db58b70faacabc832d88ec002b209",
-      "en_sha256": "d21874e281fb6e4db6ab3ef55c117fdcd232f5adf6a134d025fd3d54c5a71115",
-      "origin": "ai"
+      "en_sha256": "d21874e281fb6e4db6ab3ef55c117fdcd232f5adf6a134d025fd3d54c5a71115"
     },
     "dataList[id=971059].options[#0].message": {
-      "pl": "Odrywamy kolce.",
+      "pl": "Odłamać kolec.",
       "kr_sha256": "28b6e2086165a248102553990b248ce23c78d8c5fa53040b82e94bc731e0bf5f",
-      "en_sha256": "e8e73fe3d870101cc88fb16db368f5b95700b4b24c3545f5bf37cdf1c9916910",
-      "origin": "ai"
+      "en_sha256": "e8e73fe3d870101cc88fb16db368f5b95700b4b24c3545f5bf37cdf1c9916910"
     },
     "dataList[id=971059].options[#0].messageDesc": {
       "pl": "Test z ułatwieniem (Żądza · Zazdrość). Sukces: otrzymujesz E.G.O Gift (Krwawienie)",
       "kr_sha256": "351d2a444d6851a680f59171f98e568046f4bff7e051f3b7b17e651e1cf2f4f7",
-      "en_sha256": "0bd71860f2bf6c916766f3c24fc952783e9da6c762ef25fcf63d959c8c1d4577",
-      "origin": "ai"
+      "en_sha256": "0bd71860f2bf6c916766f3c24fc952783e9da6c762ef25fcf63d959c8c1d4577"
     },
     "dataList[id=971059].options[#1].message": {
-      "pl": "Nie robimy tego.",
+      "pl": "Nie robić tego.",
       "kr_sha256": "8076f21f7ad706c751d1993fa7a54b80dd5677e894eaf2eb1bc49a6b8be09dcc",
-      "en_sha256": "ac337a6d94a960bdc8f9f902595cb0419a1cc7b55b5d52ea516bd48757fe41ba",
-      "origin": "ai"
+      "en_sha256": "ac337a6d94a960bdc8f9f902595cb0419a1cc7b55b5d52ea516bd48757fe41ba"
     },
     "dataList[id=971059].options[#1].result[#0]": {
-      "pl": "Wszyscy wiedzą, co zabiło kota.\n\nTym razem niechcemy go z bez powodu prowokować.",
+      "pl": "Ciekawość zwykle chodzi w parze z niebezpieczeństwem.\n\nTym razem lepiej jej nie drażnić i przejść obok.",
       "kr_sha256": "0ca16adc7bca1b9c98c49caf16259bb11d551d90b423ee5e1df38df2fbfdf979",
-      "en_sha256": "5e665f1a56a975948115c55c8231a42cce83201d652f6325598f0554bd89884b",
-      "origin": "ai"
+      "en_sha256": "5e665f1a56a975948115c55c8231a42cce83201d652f6325598f0554bd89884b"
     },
     "dataList[id=971064].desc": {
-      "pl": "\"Ach, tam...!\"\n\nOdwracam wzrok i widzę kogoś chwiejnie kiwającego się przy poręczy... po czym spadającego w dół.\n\nSpadającego... jak piórko opadające z wysokości ani zbyt wielkiej, ani zbyt małej; jak ktoś powoli tonący w wodzie.\n\n\"UWAGA!!!\"\n\nJeden z Grzeszników donośnie krzyczy, uprzedzając nas o niebezpieczeństwie.\n\nWszyscy pognaliśmy w stronę miejsca, gdzie spadała ta osoba, lecz gdy dotarliśmy, wciąż powoli opadała z góry; nawet zdążyliśmy wyrównać oddech.\n\nCoś w tej masywności jej upadku każe mi zastanowić się, czy złapać ją będzie tak łatwo i lekko, jak pochwycić powoli opadający arkusz papieru.\n\n\"... Masa jako czynnik nie do przecenienia w tym wypadku. Mimo ciężkiego tempa upadku, gdybyśmy zatrzymali ją nagle...\"\n\n\"Możemy przypatrywać się każdej milisekundzie jej kręgosłupa powoli zamieniającego się w pył, i późniejszej, zdecydowanie ostatecznej agonii, rozciągniętej na minuty.\"\n\n\"Fy...\"\n\nMamy jeszcze trochę czasu, nim uderzy o ziemię. Trzeba znaleźć coś, co złagodzi upadek...",
+      "pl": "“Ej, tam…”\n\nOdwracam wzrok i widzę, jak ktoś traci równowagę, chwieje się, a potem spada.\n\nZ wysokości ani dużej, ani małej, powoli, jak opadające piórko… albo jakby płynął pod wodą.\n\n“Strzeż się!!!”\n\nW tej chwili jeden z Grzeszników głośno ostrzegł przed niebezpieczeństwem.\n\nWszyscy rzucili się w tamtą stronę, ale kiedy dobiegliśmy, a nawet kiedy łapaliśmy oddech, patrząc w górę, on wciąż powoli spadał z wysoka.\n\nZdawało się, że złapanie go będzie łatwe i lekkie jak złapanie spadającej kartki papieru.\n\n“…Masy wszak nikt nie unieważni. Jeśli złapiemy go tak po prostu…”\n\n“Być może zobaczymy, jak obywatel ginie na miejscu, czując, jak powoli miażdży mu się kręgosłup.”\n\n“Fuj…”\n\nDo upadku zostało jeszcze trochę czasu. Gdyby znaleźć coś, co go zamortyzuje…",
       "kr_sha256": "0b7f622b84afb3027749d61ee7c9b3b231003799e01405b844918238d2cddc69",
-      "en_sha256": "cfbad8edd12b3249430dc9a649a774f7ab38106e9a449c6fe5776d277557cd0a",
-      "origin": "ai"
+      "en_sha256": "cfbad8edd12b3249430dc9a649a774f7ab38106e9a449c6fe5776d277557cd0a"
     },
     "dataList[id=971064].name": {
-      "pl": "Życie Codzienne",
+      "pl": "Życie codzienne",
       "kr_sha256": "8a37c045ea9bfba44745a2494057161ff2b5407a202d5751c56ca85140203f49",
-      "en_sha256": "edd2b137635d2903cb3708558f1d52d8d1b627e45d554da778a0d1c16a841b1f",
-      "origin": "ai"
+      "en_sha256": "edd2b137635d2903cb3708558f1d52d8d1b627e45d554da778a0d1c16a841b1f"
     },
     "dataList[id=971064].options[#0].message": {
-      "pl": "Znajdujemy coś, co złagodzi upadek.",
+      "pl": "Znaleźć i przynieść coś, co zamortyzuje upadek.",
       "kr_sha256": "ca42b8de098fe808c4fcc864bd80dd6f9c48ec6392c6af66ce17e2a9dd6a64aa",
-      "en_sha256": "a9fd53c1acdbbf05d17a8ed088132e8ed25d504666adf7d514a9e3e2cef8fff5",
-      "origin": "ai"
+      "en_sha256": "a9fd53c1acdbbf05d17a8ed088132e8ed25d504666adf7d514a9e3e2cef8fff5"
     },
     "dataList[id=971064].options[#0].messageDesc": {
       "pl": "Test z ułatwieniem (Żądza · Lenistwo): otrzymujesz E.G.O Gift (Drżenie)",
       "kr_sha256": "c7b3ebe4c4dac048750fb7ac274ba645f1b0f941f15a2257802081aa38b292f5",
-      "en_sha256": "5380968348e42d4eca2e851642a6e93ffafb6a043948442f7dc922145a9f9fd9",
-      "origin": "ai"
+      "en_sha256": "5380968348e42d4eca2e851642a6e93ffafb6a043948442f7dc922145a9f9fd9"
     },
     "dataList[id=971064].options[#1].message": {
-      "pl": "Wyciągamy ramiona, by pochwycić spadającego mieszkańca.",
+      "pl": "Wyciągnąć ręce i przygotować się na złapanie spadającego mieszkańca.",
       "kr_sha256": "d261670eaad2e80e70eda4d5ab84e6e7c0ec81f9fe037243e83b45e31ca3b9e7",
-      "en_sha256": "2f8bacc26b616340fd79ac0552093c81b3eb1722485ac4e159001b5a8b316944",
-      "origin": "ai"
+      "en_sha256": "2f8bacc26b616340fd79ac0552093c81b3eb1722485ac4e159001b5a8b316944"
     },
     "dataList[id=971064].options[#1].result[#0]": {
-      "pl": "\"Po co aż tyle. Ludzie, patrzcie, jak się to robi.\"\n\nGrzesznicy, jakby to było zbędne, zbierają się w krąg i z powodzeniem łapią spadającego.\n\n\"D-dziękuję bardzo...\"\n\nPodziękowawszy, przekazuje nam część tego, co niósł.\n\n...Bardzo powoli. Grzesznicy zdążyli się przyzwyczaić, więc wszyscy cierpliwie poczekali, po czym odprowadzili go.",
+      "pl": "“Po co tyle zachodu. Tu trzeba mieć wprawę.”\n\nGrzesznicy, jakby nie widzieli potrzeby szukania czegokolwiek, stanęli w kręgu i złapali spadającego.\n\n“D-dziękuję…”\n\nW podzięce oddał nam część tego, co miał przy sobie.\n\n…Nawet to robił powoli, ale Grzesznicy najwyraźniej już przywykli, bo nikt nie marudził; cierpliwie poczekali i odprowadzili go.",
       "kr_sha256": "a78d17c3dae475ad3191a5b4c95dd8ef6c057bdb6223f863c4a6bf341b719137",
-      "en_sha256": "f27bcfc32e73c9f32263c007f6a43f08b4c939695e3ac568adecd047a2114aa2",
-      "origin": "ai"
+      "en_sha256": "f27bcfc32e73c9f32263c007f6a43f08b4c939695e3ac568adecd047a2114aa2"
     },
     "dataList[id=971064].options[#1].result[#1]": {
-      "pl": "\"Po co aż tyle. Ludzie, patrzcie, jak się to robi.\"\n\nGrzesznicy, jakby to było zbędne, zbierają się w krąg i z powodzeniem łapią spadającego.\n\n\"D-dziękuję bardzo...\"\n\nPodziękowawszy, przekazuje nam część tego, co niósł.\n\nLecz jestem niemal pewien, że widziałem, jak jednemu Grzesznikowi skręciła się kostka...",
+      "pl": "“Po co tyle zachodu. Tu trzeba mieć wprawę.”\n\nGrzesznicy, jakby nie widzieli potrzeby szukania czegokolwiek, stanęli w kręgu i złapali spadającego.\n\n“D-dziękuję…”\n\nW podzięce oddał nam część tego, co miał przy sobie.\n\nTyle że ktoś chyba skręcił sobie kolano…",
       "kr_sha256": "b7d5c14467a39802c4b8ed7e8aec6eb1f19b79fbc198aa847c0c9a347df5a501",
-      "en_sha256": "09652e0b8a55e948941305279ae69e52c89f1f878ac15c571f8138cdcbd2d322",
-      "origin": "ai"
+      "en_sha256": "09652e0b8a55e948941305279ae69e52c89f1f878ac15c571f8138cdcbd2d322"
     },
     "dataList[id=971065].desc": {
-      "pl": "\"Zatrzymać! Ten rejon jest niedostępny dla obcych!\"\n\nCzłowiek w wysokim cylindrze — chyba pracownik T Corp. — zatrzymuje nas.\n\n\"Tylko ci, którzy mają kontrakt z T Corp. albo specjalne przepustki, mogą tędy przechodzić.\"\n\nWidząc, że stoimy zdezorientowani, nie wiedząc, co począć, wskazuje w bok i kontynuuje.\n\n\"Hmm, wygląda na to, że macie prawo tędy przechodzić. Chyba zgubiliście przepustkę.\"\n\n\"Możecie złożyć wniosek o ponowne wydanie tam, obok. Spróbujcie tam swojego szczęścia.\"",
+      "pl": "“Stać! To strefa zamknięta dla osób z zewnątrz.”\n\nZatrzymał nas ktoś w wysokim kapeluszu, jak pracownik T Corp.\n\n“Przejść tędy mogą wyłącznie ci, którzy przyjęli zlecenie od T Corp. albo otrzymali specjalne zezwolenie.”\n\nMoże dlatego, że mieliśmy niepewne miny, jakbyśmy nie wiedzieli, co robić, wskazał na bok i ciągnął dalej.\n\n“Sądząc po reakcji, macie prawo przejścia, tylko zapomnieliście dokumentu.”\n\n“Tam z boku można otrzymać to, czego zapomnieliście. Proszę iść i sprawdzić.”",
       "kr_sha256": "8ef3f83c5a18b0f869843f08f5851ac0edbe2e2d6462ef4564d2c325b5e6c4f1",
-      "en_sha256": "6c54f3b3a74b9f1042cb61826486efaf764d92a0af10cb5313111419535e51df",
-      "origin": "ai"
+      "en_sha256": "6c54f3b3a74b9f1042cb61826486efaf764d92a0af10cb5313111419535e51df"
     },
     "dataList[id=971065].options[#0].message": {
-      "pl": "Otrzymujemy przepustkę.",
+      "pl": "Uzyskać zezwolenie.",
       "kr_sha256": "d08a1d4eb4a871d92c969bfcbe1fbe3519e10467d5653dc20c95a6fb84de46ae",
-      "en_sha256": "01dbb587be9a3f6201444ef517c780f66494c035ed4b3d94128a6247de10a7c8",
-      "origin": "ai"
+      "en_sha256": "01dbb587be9a3f6201444ef517c780f66494c035ed4b3d94128a6247de10a7c8"
     },
     "dataList[id=971065].options[#0].messageDesc": {
       "pl": "Test z ułatwieniem (Żądza · Lenistwo). Sukces: otrzymujesz E.G.O Gift (uniwersalny)",
@@ -250,76 +211,64 @@
       "en_sha256": "60b79ee3c6bdd22a2e99134670b3e7914c48b6136369ddf5bff1600023fbd788"
     },
     "dataList[id=971065].options[#1].message": {
-      "pl": "Przyjmujemy kontrakt.",
+      "pl": "Przyjąć zlecenie.",
       "kr_sha256": "9ce472ed61856e4abf6be2bac6b9ec62e9a580f27bf329c02bfe65e1a0631475",
-      "en_sha256": "6d55a11dacd577c439a87e5661a3e5c02c53e29210133141e42fb54cd160670f",
-      "origin": "ai"
+      "en_sha256": "6d55a11dacd577c439a87e5661a3e5c02c53e29210133141e42fb54cd160670f"
     },
     "dataList[id=971065].options[#1].messageDesc": {
       "pl": "Rozpoczyna się walka. Po zwycięstwie otrzymujesz E.G.O Gift (uniwersalny)",
       "kr_sha256": "d99fb24f5ed92e5e00f7f47b79c9dd40b42010fa1625ced1eb0f9f775205eaf9",
-      "en_sha256": "7614a728034bf047864380bc65347f42f4d9ca95acaeb3cc36da2aadd3c9dd43",
-      "origin": "ai"
+      "en_sha256": "7614a728034bf047864380bc65347f42f4d9ca95acaeb3cc36da2aadd3c9dd43"
     },
     "dataList[id=971065].options[#1].result[#0]": {
-      "pl": "\"Cóż, ostatnio w T Corp. nie brakuje kłopotliwych spraw. Chętnie przyjmiemy pomoc z zewnątrz.\"\n\n\"Między innymi od Jurodiwych — ogłosili manifest czy coś tam, że zamierzają tutaj urządzić zamieszanie. Wyeliminujcie ich, a wręczymy wam odznakę bez przechodzenia procedury osobnej przepustki.\" Jak na zawołanie, otoczyła nas grupa ludzi w jaskrawych szalach.",
+      "pl": "“Ostatnio i w T Corp. jest mnóstwo kłopotliwych incydentów. Prosimy o pomoc nawet osoby z zewnątrz.”\n\n“Akurat Jurodiwi ogłosili, że zamierzają tu urządzić zadymę. Jeśli ich odeprzecie, dostaniecie odznakę bez wniosku o przepustkę.”Ledwie skończył mówić, zaczęli się pojawiać, jeden po drugim, ludzie w rzucających się w oczy szalikach.",
       "kr_sha256": "4109540403d4b4858e883cb97cbeb3cfa652a63bc418ef6a8425e83ae7ef4a0e",
-      "en_sha256": "0759c7915b16731815f250eccb18295b45f7174a8ff307292f9123d549c7feed",
-      "origin": "ai"
+      "en_sha256": "0759c7915b16731815f250eccb18295b45f7174a8ff307292f9123d549c7feed"
     },
     "dataList[id=971065].options[#2].message": {
-      "pl": "Okazujemy Ostrzeżenie.",
+      "pl": "Pokazać list ostrzegawczy.",
       "kr_sha256": "efc187ec6cc4d2a0f1da4695909d8ab378126a829095c6619b12f67ffa0b37c0",
-      "en_sha256": "6e00175a6e48e02923858be7a1ff6844c70fa8ab7b2b0835585b232d1d851528",
-      "origin": "ai"
+      "en_sha256": "6e00175a6e48e02923858be7a1ff6844c70fa8ab7b2b0835585b232d1d851528"
     },
     "dataList[id=971065].options[#2].messageDesc": {
       "pl": "Rozpoczyna się walka. Po zwycięstwie otrzymujesz E.G.O Gift (uniwersalny)",
       "kr_sha256": "d99fb24f5ed92e5e00f7f47b79c9dd40b42010fa1625ced1eb0f9f775205eaf9",
-      "en_sha256": "7614a728034bf047864380bc65347f42f4d9ca95acaeb3cc36da2aadd3c9dd43",
-      "origin": "ai"
+      "en_sha256": "7614a728034bf047864380bc65347f42f4d9ca95acaeb3cc36da2aadd3c9dd43"
     },
     "dataList[id=971065].options[#2].result[#0]": {
-      "pl": "\"... Rozumiem? Ale... po co?\"\n\n\"Jaki pożytek moglibyście mieć z prezentowania tego Ostrzeżenia?\"\n\n\"Zresztą i tak miałem wyszukać wasze nazwiska w systemie, co pokazałoby, że jesteście ostrzeżeni; to znaczy, prędzej czy później i tak— zaraz, może chcialiście mi oszczędzić czasu?\"\n\n\"Doceniam taką troskę, drodzy państwo. Nie marnujmy więc więcej czasu i załatwmy to elegancko.\"\n\nWtem, jak na zawołanie, przed punktem przyjęć opada żaluzja, a syrena zaczyna wyć.\n\n...Nie minęło długo, a już zostaliśmy otoczeni przez pracowników T Corp.",
+      "pl": "“…Nie rozumiem, o co państwu chodzi.”\n\n“Jaki pożytek mają państwo z pokazania listu ostrzegawczego?”\n\n“Przecież i tak po sprawdzeniu w systemie dowiedziałbym się, że dostali państwo ostrzeżenie… Ach, czyżby chcieli państwo zaoszczędzić mi czasu?”\n\n“Dziękuję za tę troskliwość. W takim razie załatwmy to sprawnie, bez marnowania czasu.”\n\nLedwie skończył mówić, zawyła syrena i roleta przy recepcji opadła.\n\n…Wkrótce otoczyli nas pracownicy T Corp.",
       "kr_sha256": "444c81cca28ee15764c5f997b2a57737c355a184f25eb548e1420591368befff",
-      "en_sha256": "572d542895bf9fa4d44b588db075910b4fd861d491779ca1841b8df2d71bd494",
-      "origin": "ai"
+      "en_sha256": "572d542895bf9fa4d44b588db075910b4fd861d491779ca1841b8df2d71bd494"
     },
     "dataList[id=971066].desc": {
-      "pl": "Zawracamy za róg i natykamy się na dość topornie namalowany plakat.\n\nNa plakacie krótka treść obok małej notki z drogowskazem.\n\n'Czas ci siada na karku, a w środku tylko frustracja? Przyłącz się do Jurodiwych.\n\nZgadzasz się żyć, pozwoliwszy bezprawiu deptać cię po twarzy?\n\nCzy wolisz żyć, by je zburzyć?\n\nPragnij, pragnij mocno!\n\nZabierz ten plakat; niech będzie twym biletem kolejowym.\n\nPod ■■■ zaułkiem, twarzą do ■■ drogi, idź w tempie 120 km na dzień. Sam.'",
+      "pl": "W pewnym zaułku wisi plakat, jakby naszkicowany niedbałą ręką.\n\nObok krótkiego hasła podano wskazówki, jak dotrzeć w pewne miejsce.\n\n‘Nie masz czasu, a masz tylko pretensje? Wstąp do Jurodiwych.\n\nBędziesz żyć, godząc się z niesprawiedliwością?\n\nCzy będziesz żyć, by ją zburzyć?\n\nJeśli zapragniesz, gorąco zapragniesz, to możliwe.\n\nJeśli chcesz, zerwij ten plakat i niech będzie twoim biletem na pociąg.\n\nZ zaułka XXX w kierunku drogi XX, z prędkością 120 km na dobę, przybądź w pojedynkę.’",
       "kr_sha256": "6304ecd474ab6752a0a92493c57b6f142b7eb87ec0efcaf3a083547e357a809e",
-      "en_sha256": "b441416ed796539c451ec7af82a6e8a7fba5bd8412115d33a3b1d73e94d4a2db",
-      "origin": "ai"
+      "en_sha256": "b441416ed796539c451ec7af82a6e8a7fba5bd8412115d33a3b1d73e94d4a2db"
     },
     "dataList[id=971066].options[#0].message": {
-      "pl": "Zrywamy plakat i kierujemy się we wskazane miejsce.",
+      "pl": "Zerwać plakat i ruszyć we wskazane miejsce.",
       "kr_sha256": "8c6053ce581792e1e9f89998c073eb2eae458aaae67f3d056be736d772ddbbe8",
-      "en_sha256": "c1ed31c01215095ac746414a2dd0a4b9b0c6ebf6f8211306f159773fc276e2fe",
-      "origin": "ai"
+      "en_sha256": "c1ed31c01215095ac746414a2dd0a4b9b0c6ebf6f8211306f159773fc276e2fe"
     },
     "dataList[id=971066].options[#0].messageDesc": {
       "pl": "Test z ułatwieniem (Żądza · Lenistwo · Obżarstwo): otrzymujesz E.G.O Gift (Drżenie)",
       "kr_sha256": "0602f28b9f09c47f4f60c457c22a031f2d4151e6bf008a86d1f03685395f4ef1",
-      "en_sha256": "3ec23a3cc894a9e4e14c6d3670db37722f954521b7b8b4672b35481ece21480d",
-      "origin": "ai"
+      "en_sha256": "3ec23a3cc894a9e4e14c6d3670db37722f954521b7b8b4672b35481ece21480d"
     },
     "dataList[id=971066].options[#1].message": {
-      "pl": "Ignorujemy plakat.",
+      "pl": "Zignorować plakat.",
       "kr_sha256": "b1d44e1783b3d3756f32a64fe65ad8e950c0b096911d4251e60c194ad60fe346",
-      "en_sha256": "d31deb7ecc0c510dffc4f886f139410e706db010c43ef1b3d9a07f37c37f3759",
-      "origin": "ai"
+      "en_sha256": "d31deb7ecc0c510dffc4f886f139410e706db010c43ef1b3d9a07f37c37f3759"
     },
     "dataList[id=971066].options[#1].result[#0]": {
-      "pl": "Ciekawi mnie, do czego Jurodiwi rekrutują, lecz trwonić tu czas wydaje się stratą.\n\nOdrywam wzrok od plakatu i spieszymy dalej z Grzesznikami.",
+      "pl": "Ciekawe, w jakim celu Jurodiwi werbują członków, ale szkoda tracić tu czas.\n\nOderwałem wzrok od plakatu i odszedłem razem z Grzesznikami.",
       "kr_sha256": "ef37c9bd27e3bd11b27a4152f841e40f3fa29f2cd57a6e583ba5970b48b22d95",
-      "en_sha256": "c8476f2f40f370fe851de1e8ce4622fc12109c278fe67758d0fb101d094579c3",
-      "origin": "ai"
+      "en_sha256": "c8476f2f40f370fe851de1e8ce4622fc12109c278fe67758d0fb101d094579c3"
     },
     "dataList[id=971066].options[#2].message": {
-      "pl": "Wymachujemy Chalice of Trickle-down",
+      "pl": "Wyciągnąć Kielich Skapywania",
       "kr_sha256": "29e363bd952513a1c51947d527029f1bc46c98833c0491d1301de39e5d5afc1f",
-      "en_sha256": "ac9f689bcc665345854ed25eba617a494e8c74782d49852c9e9521c035d9c0ca",
-      "origin": "ai"
+      "en_sha256": "ac9f689bcc665345854ed25eba617a494e8c74782d49852c9e9521c035d9c0ca"
     },
     "dataList[id=971066].options[#2].messageDesc": {
       "pl": "Po wyborze otrzymujesz E.G.O Gift (Drżenie)",
@@ -327,40 +276,34 @@
       "en_sha256": "0645d8596b18d8f13a09837141505e399c0850184547dd0c5ba8b1efbbd4f0ac"
     },
     "dataList[id=971066].options[#2].result[#0]": {
-      "pl": "Z daleka ktoś się zbliża.\n\n\"Zaraz, ten kielich...\"\n\n\"No certo, słyszałem opowieści. Ktoś, kto pracuje ku redystrybucji bogactwa, choć nie nosi naszej barwy...\"\n\n\"Trudna droga, towarzyszu... ta maszyna się przyda, weź.\"\n\nWidocznie pomylił nas z kimś. Klepnął mnie w ramię i zostawił coś w moich dłoniach.",
+      "pl": "Z daleka ktoś się zbliża.\n\n“Hej, ten kielich…”\n\n“Tak. Kiedyś o tym słyszałem. Że jest ktoś, kto nie nosi stroju naszych, ale stara się o redystrybucję bogactwa.”\n\n“Ciężko ci, towarzyszu… Ta maszynka ci się przyda.”\n\nNie wiem, co sobie ubzdurał, ale poklepał mnie po ramieniu, wcisnął mi coś do ręki i odszedł.",
       "kr_sha256": "3f467f2738fd25d184b7114f3568cbe5d0099daf0cbf841a8f753ceca6b65d32",
-      "en_sha256": "4dcc723ca0f97bc5b7a37d1b37879aa0545f4c4d9d078610d7541a91ef695159",
-      "origin": "ai"
+      "en_sha256": "4dcc723ca0f97bc5b7a37d1b37879aa0545f4c4d9d078610d7541a91ef695159"
     },
     "dataList[id=971067].desc": {
-      "pl": "Z daleka dobiega rozpaczliwy głos.\n\n\"Przyłącz się do nas. Wspólnie rozbijemy to bezprawie.\"\n\nOdzywa się inny głos.\n\n\"Ratujemy czas przed ich żałosną, nędzną śmiercią. To święty uczynek.\"\n\nInny głos mówi podekscytowany.\n\n\"Zostań fantomowym złodziejem. Fantomowym, rozumiesz? Sprawiedliwym złodziejem. Nie, raczej rozbójnikiem sprawiedliwości?\"\n\n...Może wykorzystamy tę sposobność, by ich przechytrzyć.",
+      "pl": "Z oddali dobiega żarliwy głos.\n\n“Zostań i ty naszym towarzyszem. Razem zburzymy tę niesprawiedliwość.”\n\nOdzywa się inny głos.\n\n“To ratowanie biednego czasu, który żałośnie umiera. Święte dzieło.”\n\nJeszcze inny głos mówi z ożywieniem.\n\n“Zostaniesz złodziejem dżentelmenem. Złodziej dżentelmen, wiesz? Taki sprawiedliwy złodziej. Albo nie, raczej rabuś?”\n\n…Może warto skorzystać z okazji i ich oszukać.",
       "kr_sha256": "1e032c7d6752305953924417868cf8740962842c32ef0d6a8b16bed00898965f",
-      "en_sha256": "98a1e259aee37d7ccf2578ee3169a5328e5b3233e2e61b9ad0717aa822701d52",
-      "origin": "ai"
+      "en_sha256": "98a1e259aee37d7ccf2578ee3169a5328e5b3233e2e61b9ad0717aa822701d52"
     },
     "dataList[id=971067].options[#0].message": {
-      "pl": "Udajemy, że się przyłączamy.",
+      "pl": "Udać, że się dołączamy.",
       "kr_sha256": "0410b83223181f470573165e833a6a5c4b5ff7e56155237de210baea92d936b0",
-      "en_sha256": "4ab2803e9f3d23f778e8731486bd895d4022eb3e69b57b577436657a2563a780",
-      "origin": "ai"
+      "en_sha256": "4ab2803e9f3d23f778e8731486bd895d4022eb3e69b57b577436657a2563a780"
     },
     "dataList[id=971067].options[#0].messageDesc": {
-      "pl": "Test z Przewagą Żądzy i Lenistwa. Sukces daje podarunek Cost.",
+      "pl": "Test z ułatwieniem (Żądza · Lenistwo). Sukces: otrzymujesz Cost",
       "kr_sha256": "f2fec1b8449be7d876b355af0f873ef9dee58b03bfdb1acf5e1320d3292dbb24",
-      "en_sha256": "9051f7729a674783abe57e0ccbcb7268de72d0fd8ab30719f082a64e75f9b44f",
-      "origin": "ai"
+      "en_sha256": "9051f7729a674783abe57e0ccbcb7268de72d0fd8ab30719f082a64e75f9b44f"
     },
     "dataList[id=971067].options[#1].message": {
-      "pl": "Odmawiamy.",
+      "pl": "Odmówić.",
       "kr_sha256": "1869bec3ad339157ddffe4d2b565492ff7cc4ac2ee6853653d6966aba68e8e4a",
-      "en_sha256": "f78d9bb769de02f1c309398d6ed3b061d7859760f168244c7a9b9e0d19d82e0b",
-      "origin": "ai"
+      "en_sha256": "f78d9bb769de02f1c309398d6ed3b061d7859760f168244c7a9b9e0d19d82e0b"
     },
     "dataList[id=971067].options[#1].result[#0]": {
-      "pl": "\"Odmowa...? Odrzuciliście naszą propozycję...?\"\n\n\"Nie, wręcz lepiej. Jeszcze nie nadszedł czas, by nasza istota wyszła na jaw.\"\n\n\"Z początku i tak im nie wierzyłem!\"\n\n\"Trzeba było być ostrożniejszym! Już usłyszeli nasz cel!\"\n\nGłosy zdają się chwilę kłócić między sobą, po czym postać w końcu podchodzi.\n\n\"Zapomnijcie o tej rozmowie. Widocznie złożyliśmy propozycję w pośpiechu, bez porozumienia nawet wśród nas.\"",
+      "pl": "“Odmowa…? Odrzucacie naszą propozycję?”\n\n“Nie, tak nawet lepiej. Nasze istnienie nie może jeszcze wyjść na jaw.”\n\n“Od początku im nie ufałem!”\n\n“Trzeba było uważać! Oni już usłyszeli o naszej sprawie!”\n\nRozległy się odgłosy kłótni, aż w końcu, gdy chyba ustalili wspólne zdanie, ktoś wystąpił naprzód.\n\n“Zapomnijcie o tej rozmowie. Zaproponowaliśmy coś, czego nie uzgodniliśmy jeszcze nawet między sobą.”",
       "kr_sha256": "2ef4b991433d64bd0a5ee6eda0b895d55b8ff0e972614833d70ba445a6afeb26",
-      "en_sha256": "82304d66bad16f8ab1a1a91edcad1119735f89a691c2fb866e8faaedd5ca5d60",
-      "origin": "ai"
+      "en_sha256": "82304d66bad16f8ab1a1a91edcad1119735f89a691c2fb866e8faaedd5ca5d60"
     }
   }
 }

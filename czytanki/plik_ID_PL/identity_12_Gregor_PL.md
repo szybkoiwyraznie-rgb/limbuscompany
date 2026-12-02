@@ -591,30 +591,30 @@ Nakłada +1 Rozerwania na cele posiadające [Drżenie]
 
 #### Kwestie
 
-- **Pozyskanie Tożsamości:** Tak, hej tam, miło cię poznać... Masz śrubę w zapasie?
-- **Poranne powitanie:** Zobaczmy~ Dwie roboty na ten poranek, trzy po południu... Yup, zdaje się, że mogę sobie pozwolić na jedną przerwę na kawę.
-- **Popołudniowe powitanie:** Widziałeś moją szefową tutej? Przegrała przed chwilą zakład ze stawką placek curry z pieprzem chili i sałatą, i jeszcze nie wróciła.
-- **Wieczorne powitanie:** Nocny krajobraz Gniazda zawsze fascynuje. Szkoda, że żadne z tamtych świateł nie są moje.
-- **Rozmowa 1:** Hej, to tykanie twego zegara robi mnie nerwowym, możesz pozwolić mi popalić choćby w spokoju...
-- **Rozmowa 2:** Płatności na czas to wszystko, o co proszę. Jeśli jesteś w ścisku, nie będę miał nic przeciwko użytecznym złomom.
-- **Rozmowa 3:** Czekaj minute, co jest nie tak z... Hę? Oh... Jestem okej. Ta rzecz po prostu czasem kapituluje... Hm? Czemu stoisz aż tak daleko?
-- **Rozmowa po synchronizacji 1:** No, tak, wymieniam to ramię, kiedy trzeba. Kiedyś miałem jedno do rozpalania ognia, ale byłem niedbały i spaliłem nim swoją brodę.
-- **Rozmowa po synchronizacji 2:** No powiedz, ty i ja rozumiemy się całkiem dobrze, nie uważasz? Jeśli masz dla mnie interes, gdy to zlecenie się skończy, powiedz mojej szefowej, a tam będę.
-- **Bezczynność:** Nie zostawiaj mnie samego, kolego. Mogę się dość łatwo poczuć samotny.
-- **Synchronizacja:** Oh, eee... Nie planowałem zostawać tu długo... Weźmiesz za to odpowiedzialność?
-- **Wybór do składu:** Nie obchodzi mnie gdzie. Po prostu prowadź.
-- **Wejście na etap:** No tak. Czy wymieniłem baterie do mojego ramienia?
-- **Wybór w walce:** Co, coś wymaga konserwacji?
-- **Rozpoczęcie ataku:** Czas przygazować?
-- **Przełamanie wroga:** Wykonalne.
-- **Przełamanie:** Au... Łatwo, kumplu.
-- **Pokonanie wroga:** Ostrzenie piły wczoraj się opłaciło.
-- **Własna śmierć:** Powinienem był... dać memu ramieniu... ulepszenie samozniszczenia...
-- **Udana próba:** No, nie należę do tych, co nadymają się z takich rzeczy. Hmmm... Hmhmm~
-- **Nieudana próba:** Ojej, czemu moje ramię jest dziś aż tak sztywne... Ahem... Kehm, hmm...
-- **Zwycięstwo:** Lepiej wykonać moją część.
-- **Zwycięstwo EX CLEAR:** Co takiego? Zapłacisz mi premię? Nie zamierzam jej odmówić.
-- **Porażka:** Ah, psia rzecz... Moje ramię uparcie odmawia współpracy z tym smarem... Było odrobinę skrzypiące.
+- **Pozyskanie Tożsamości:** No, no, mnie też miło… Nie masz przypadkiem zbędnej śrubki?
+- **Poranne powitanie:** Niech no policzę~ Rano dwie roboty, po południu trzy… No, na kawkę mogę sobie pozwolić.
+- **Popołudniowe powitanie:** Nie widziałeś gdzieś naszej szefowej? Przegrała zakład o placek pieprzowo-paprykowo-pietruszkowy z curry i nagle przepadła.
+- **Wieczorne powitanie:** Nocny widok Gniazda zawsze robi wrażenie. Szkoda tylko, że z tych wszystkich świateł żadne nie jest moje.
+- **Rozmowa 1:** Słuchaj, przez to twoje tykanie coś mnie nosi, daj chociaż spokojnie zapalić…
+- **Rozmowa 2:** Byle zapłata przychodziła na czas. Jak co, to mogą być i przydatne graty na złom.
+- **Rozmowa 3:** Zaraz, co jest… Hę? Ach… Spokojnie. Czasem mu odbija… Co? Czego tak daleko odskoczyłeś?
+- **Rozmowa po synchronizacji 1:** No, zakładam rękę, jaka akurat potrzebna. Miałem kiedyś taką do podpalania, ale chwila nieuwagi i spaliłem sobie brodę.
+- **Rozmowa po synchronizacji 2:** Ty to chyba nadajesz na tych samych falach co ja? Jak po tym zleceniu będziesz mnie jeszcze potrzebował, daj znać przez szefową.
+- **Bezczynność:** Nie zostawiaj mnie samego. Ja to tak po cichu łatwo się czuję samotny.
+- **Synchronizacja:** Ee, hm… Nie zamierzałem tu siedzieć na stałe… Weźmiesz za to odpowiedzialność?
+- **Wybór do składu:** Nie obchodzi mnie, dokąd. Ty prowadź.
+- **Wejście na etap:** A. Wymieniłem baterię w ręce czy nie?
+- **Wybór w walce:** Co, trzeba coś przejrzeć?
+- **Rozpoczęcie ataku:** To co, odpalamy?
+- **Przełamanie wroga:** Da się zrobić.
+- **Przełamanie:** Ojojoj… Lżej trochę.
+- **Pokonanie wroga:** Opłaciło się wczoraj porządnie naostrzyć łańcuch.
+- **Własna śmierć:** Trzeba było… wmontować w rękę… samozniszczenie…
+- **Udana próba:** E, takimi drobiazgami się nie chełpię. Hm… hm, hm~
+- **Nieudana próba:** Ojej, czemu ta ręka dziś taka sztywna… Khm… khm, khm…
+- **Zwycięstwo:** Tyle to trzeba było zrobić.
+- **Zwycięstwo EX CLEAR:** Co? Premia? Nie odmówię.
+- **Porażka:** Ech, psiakość… Smar w ręce nie chciał chwycić… Trochę skrzypiała.
 
 ### 000 Południowa Sekcja 4 Stowarzyszenia Zwei — Gregor
 

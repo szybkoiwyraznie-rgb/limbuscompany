@@ -555,165 +555,166 @@ Podwaja ilość Siły [Oparzenie], [Krwawienie], [Drżenie] oraz [Rozerwanie] zy
 
 *Zapowiedź pojawia się w walce, zanim wydarzenie się zacznie.*
 
-**Punkt wyboru 1** — Wchodzi Ostatni Rycerz
+**Punkt wyboru 1** — Wejście Ostatniego Rycerza
 
-*Pewnego dnia zasiane przez niego ziarna pszenicy nie wykiełkowały.  
-Pewnego dnia przestał czuć między oddechami woń życia.*
+*Pewnego dnia zasiane kłosy jęczmienia nie wzeszły.  
+Pewnego dnia między oddechami nie poczuł już zapachu życia.*
 
-*Toteż płynie pod prąd, polując na fale.  
-Szuka fal, karci je i ostatecznie doprowadza do ich zguby.*
+*Dlatego pod prąd poluje na fale.  
+Szuka fal, gani je, aż w końcu je kruszy.*
 
-Po tym, jak przez głębie Amiyi przesmyknęły się słabe wspomnienia,  
-rycerz Seaborn wymierza wielką włócznię w wynurzone Morskie Postrachy.
+Gdy przemknęło nikłe wspomnienie, przesączone przez wyobrażenia Amiyi,  
+rycerz zwany Seabornem wymachuje długą kopią na Sea Terrory, które wypełzły na brzeg.
 
-Drga, jakby czuł wstręt, lecz nie przestaje.
+Wzdryga się, jakby czuł odrazę, a jednak się nie zatrzymuje.
 
-"Zagradzacie drogę i przykrywacie lądy."  
-"Nie wolno tak."  
-"To jest... ląd."
+“Tarasujecie drogę i zalewacie ląd.”  
+“Nie pozwolę.”  
+“To jest… ląd.”
 
-Rycerz i Morskie Postrachy nie zdają się być po tej samej stronie.  
-Może da się z nim porozmawiać?
+Rycerz chyba nie stoi też po stronie Sea Terrorów.  
+Może więc da się z nim porozmawiać?
 
-**Wybór 1:** Przebijając się przez szał ryku, zwracamy się do rycerza.
+**Wybór 1:** Przebić się przez wściekły ryk i przemówić do rycerza.
 
-*Dalej: Wchodzi Ostatni Rycerz (ciąg dalszy poniżej).*
+*Dalej: Wejście Ostatniego Rycerza (ciąg dalszy poniżej).*
 
 **Wybór 2:** Rycerz to też tylko wróg.
 
-*Morze odpowiada rycerzowi milczeniem.  
-I naszą odpowiedź przyjmie rycerz w milczeniu.*
+*Na ryk rycerza morze nie odpowiedziało.  
+Dlatego i na nasze pytanie rycerz nie odpowie.*
 
-**Wchodzi Ostatni Rycerz — ciąg dalszy** *(po wyborze „Przebijając się przez szał ryku, zwracamy się do rycerza.”)*
+**Wejście Ostatniego Rycerza — ciąg dalszy** *(po wyborze „Przebić się przez wściekły ryk i przemówić do rycerza.”)*
 
-*Wybór:* Kto przemówi do rycerza, przekrzykując jego okrzyk?
+*Wybór:* Kto przebije się przez wściekły ryk i przemówi do rycerza?
 
-*Sukces:* "……."
+*Sukces:* “…”
 
 *Nie jesteśmy morzem.  
-Nie jesteśmy jego falami.*
+Nie jesteśmy falami.*
 
-*Wielka włócznia rycerza faluje zwątpieniem.  
-Dla niego znaczenie mają tylko fale.*
+*Na kopii rycerza osiada zwątpienie.  
+Dla niego nic, co nie jest falą, nie ma znaczenia.*
 
-*Porażka:* Grzesznik, przebity włócznią, chyłkiem się cofa.
+*Porażka:* Kopia dosięga Grzesznika, który w pośpiechu się cofa.
 
-*Mgła zaślepiła mu oczy, a słowa nie docierają do jego uszu.  
-Jakby świeżo nakręcony zegar, Rycerz znów unosi włócznię.  
-Ona przebija wszystko, co stanie mu na drodze.*
+*Mgła przesłoniła mu oczy. Słowa nie docierają do jego uszu.  
+Jak nakręcony mechanizm, który się rozkręca, rycerz unosi kopię.  
+Ta kopia przeszywa wszystko, co staje jej na drodze.*
 
-**Punkt wyboru 2** — Zamarznięci Grzesznicy
+**Punkt wyboru 2** — Zamrożeni Grzesznicy
 
-Natarcie Grzeszników na rycerza słabnie.
+Grzesznicy, którzy przed chwilą zaciekle atakowali rycerza, ruszają się coraz ociężalej.
 
-Choć nie łączy nas z rycerzem nic wspólnego...  
-pod bladym światłem z jego rykiem rozlewa się lodowata samotność.
+Choć nic nas z rycerzem nie łączy…  
+w nikłym świetle wraz z jego rykiem rozchodzi się lodowata samotność.
 
-*Czym jesteśmy w jego oczach — falą czy skałą?  
-Morze moczy nasze połki, nie dając czasu na odpowiedź.*
+*Czym jesteśmy w jego oczach, falą czy skałą?  
+Zanim zdążyliśmy rozwikłać tę zagadkę, morze zmoczyło nam kołnierze.*
 
-**Wybór 1:** Ktoś musi stanąć przy skamieniałych Grzesznikach.
+**Wybór 1:** Trzeba czuwać przy zesztywniałych Grzesznikach.
 
-*Dalej: Zamarznięci Grzesznicy (ciąg dalszy poniżej).*
+*Dalej: Zamrożeni Grzesznicy (ciąg dalszy poniżej).*
 
-**Wybór 2:** Trzeba szarżować na rycerza.
+**Wybór 2:** Trzeba zaszarżować na rycerza.
 
-*Szarża rycerza przebija wichr jak niepowstrzymana fala.  
-Samotności nie można było podzielić.*
+*W szalejącej wichurze niczym fala nadciąga kopia rycerza.  
+Samotności nie udało się podzielić.*
 
-**Zamarznięci Grzesznicy — ciąg dalszy** *(po wyborze „Ktoś musi stanąć przy skamieniałych Grzesznikach.”)*
+**Zamrożeni Grzesznicy — ciąg dalszy** *(po wyborze „Trzeba czuwać przy zesztywniałych Grzesznikach.”)*
 
-*Wybór:* Kto utrzyma pozycję obok Zamarzniętych Grzeszników?
+*Wybór:* Kto ma przy nich czuwać?
 
-*Sukces:* Ciepło Grzesznika rozpala na nowo ogień determinacji pozostałych Grzeszników.
+*Sukces:* Ciepło Grzesznika, który staje u ich boku, dodaje otuchy wszystkim Grzesznikom.
 
-W tej chwili Irene unosi swoją latarnię, zalewając rycerza światłem.  
-Płomień Iberii wskazuje nam drogę.
+W tej samej chwili uniesiona przez Irene latarnia rozbłyska i oświetla rycerza.  
+Płomień Iberii wskazuje drogę naprzód.
 
-*Nie jesteśmy sami — w przeciwieństwie do niego.  
-Więc nie musieliśmy znosić lodowatej samotności w pojedynkę.*
+*Bo w odróżnieniu od niego nie jesteśmy sami.  
+Nie musieliśmy w pojedynkę znosić lodowatej samotności.*
 
-*Porażka:* *Szarża rycerza przebija wichr jak niepowstrzymana fala.  
-Samotności nie można było podzielić.*
+*Porażka:* *W szalejącej wichurze niczym fala nadciąga kopia rycerza.  
+Samotności nie udało się podzielić.*
 
 **Punkt wyboru 3** — Ostatni Rycerz i Rosynant
 
-Rycerz dosiada dziko rżącego konia.  
-Włócznia wzniesiona, rycerz dzieli fale i pędzi przez morze.
+Rycerz dosiada wściekle rżącego konia.  
+Z uniesioną kopią pędzi przez morze, rozcinając fale.
 
-"Tak nie będziemy w stanie..."  
-"Zatrzymajcie go, proszę... choć na sekundę."
+“Tak dalej nie można.”  
+“Choćby na chwilę… zatrzymajcie go.”
 
-Irene wymierza działko ręczne w rycerza.  
-I cel, i wola falują w rytm fal.
+Irene mierzy z hand cannona w rycerza.  
+Muszka i wola kołyszą się w rytm fal.
 
-*Potrzebujemy tylko chwili.  
-Powalajcie fale.  
-Celujcie w nogi, nie we włócznię.*
+*Nie musi to trwać długo.  
+Złam fale.  
+Odbierz mu nie kopię, lecz nogi.*
 
-**Wybór 1:** Trzeba powstrzymać szarżę rycerza.
+**Wybór 1:** Trzeba zatrzymać szarżę rycerza.
 
 *Dalej: Ostatni Rycerz i Rosynant (ciąg dalszy poniżej).*
 
-**Wybór 2:** Trzeba się przyjrzeć sytuacji nieco dłużej.
+**Wybór 2:** Trzeba jeszcze trochę przyjrzeć się sytuacji.
 
-Wysokie, potężne rżenie niesie się echem.  
-Koń rycerza przestrzega przed czymś.
+Rozlega się wysokie, potężne rżenie.  
+Koń rycerza przed czymś ostrzega.
 
-**Ostatni Rycerz i Rosynant — ciąg dalszy** *(po wyborze „Trzeba powstrzymać szarżę rycerza.”)*
+**Ostatni Rycerz i Rosynant — ciąg dalszy** *(po wyborze „Trzeba zatrzymać szarżę rycerza.”)*
 
 *Wybór:* Kto zdoła powstrzymać szarżę rycerza?
 
-*Sukces:* Szaleńcza szarża rycerza na moment zwalnia, gdy Grzesznik rzuca się mu pod nogi.
+*Sukces:* Gdy Grzesznik wkracza rycerzowi w drogę, wściekła szarża na moment ustaje.
 
-Inkwizytorka natychmiast korzysta z tej krótkiej luki—  
-Oślepiający błysk wystrzeliwuje z jej ręcznego działka i rycerz spada z konia.
+Sędzia, Irene, nie przepuszcza tej szansy.  
+Hand cannon pluje ogniem, a wstrząs zrzuca rycerza z siodła.
 
 *Dalej: Ostatni Rycerz i Rosynant (ciąg dalszy poniżej).*
 
-*Porażka:* Grzesznik rzuca się prosto pod nogi Rycerza i gorzko za to płaci.
+*Porażka:* Grzesznik wkracza rycerzowi w drogę i płaci za to.
 
-*Dokądkolwiek się skręcisz, horyzont zamyka morze.  
-A tam, gdzie morze — Rycerz pędzi.  
-A pędząc, nie potrafi się zatrzymać.*
+*Dokądkolwiek skręcić, kres spojrzenia to morze.  
+Dopóki widać morze, rycerz tylko gna.  
+Dopóki gna, rycerz nie może się zatrzymać.*
 
 **Ostatni Rycerz i Rosynant — ciąg dalszy** *(po sukcesie)*
 
-Gęsty cień zbiera się pod samotnym Rycerzem.  
-Sporu spod wody dobiega szelest ciała ocierającego się o ciało.
+Pod samotnym rycerzem gęstnieje ciemny cień.  
+Rozchodzi się stamtąd szelest, odgłos ocierającej się o siebie skóry.
 
-"... Czy po to się zebrały, by pokonać rycerza?"  
-"Zebrały się zapewne, wierząc, że jest jednym z nich, aż przyszło uświadomienie..."  
-"... że rycerz jest zdrajcą wielkiej woli."
+“…Azaliż zebrały się tak tłumnie, by stawić czoła temu rycerzowi?”
 
-Rycerz odbija się od powierzchni, lecz morze gwałtownie wzbiera, by wciągnąć go z powrotem.  
-Fale sterczą wysoko, obgryzając rycerza, wlewając go z powrotem na taflę.
+“Z początku pewnie wzięły go za swojego i przyglądały mu się. Aż w końcu zrozumiały.”  
+“Że ten rycerz to zdrajca, który sprzeciwił się wielkiej woli.”
 
-Lecz on znów skacze, wznoszące fale jako stopnie.  
-Nie należy do morza.
+Gdy rycerz odbija się od tafli i wzbija w górę, morze rzuca się wściekle, by go pochwycić.  
+Fale wspinają się wysoko, kąsają rycerza, przygniatają go i ściągają w dół.
 
-*Wysoki w obliczu wielkiej woli, z podniesioną głową w wiecznym oporze.  
-Nieustępliwy Rycerz przekracza wodne góry i szarżuje na nas.*
+A jednak rycerz raz jeszcze wybija się, biorąc fale za stopnie.  
+Morze to nie jego miejsce.
 
-*Wybór:* Wysokie, potężne rżenie niesie się echem.  
-Koń rycerza przestrzega przed czymś.
+*Stawia czoło wielkiej woli, z głową dumnie uniesioną.  
+Nieugięty rycerz przebywa morze i nadciąga tutaj.*
 
-*Sukces:* Grzesznik zatrzymuje szarżę rycerza.  
-A potem... fale zaczynają hukać.
+*Wybór:* Rozlega się wysokie, potężne rżenie.  
+Koń rycerza przed czymś ostrzega.
 
-Raz, dwa, trzy...  
-Lecz inaczej niż Noc w Zaułkach, fale nie przestają przybywać.
+*Sukces:* Grzesznik zatrzymuje rycerza w pół kroku.  
+A wtedy… nadciągają fale.
 
-*Zawsze występował przeciw falom i tak wyznaczono mu na wieki.  
-Fale zawsze będą miotać morzem, aż do dnia zatonięcia rycerza.*
+Raz, drugi, trzeci.  
+Inaczej niż w Nocy w Zaułkach ten rytm nie kończy się na trzech.
 
-*Porażka:* Grzesznik rzuca się pod nogi rycerza i gorzko za to płaci.
+*Bo zawsze opierał się falom i takie jest jego przeznaczenie.  
+Fale będą bić o morze, dopóki rycerz nie zatonie.*
 
-*Rycerz jedzie pod prąd fal i dotyka lądu.  
-Ląd-dom. Kłosy, co nie wykiełkowały. Jego droga lśni—nie, jest niedościgle wysoka.*
+*Porażka:* Grzesznik wdziera się rycerzowi w drogę i płaci za to.
 
-*Na tej drodze została już tylko legenda minionych dni.  
-Nie zostanie związany, ilekroć fale na niego runą.*
+*Rycerz pod prąd fal wstępuje na ląd.  
+Lądowy dom. Kłos, który nie wyrósł. Lśniąca, nie. Najwyższa z wysokich.*
+
+*Na jego drodze została już tylko minona legenda.  
+Ileż razy by fale nie uderzały, nic go nie spęta.*
 
 **Części (anatomia):**
 
@@ -887,193 +888,193 @@ na koniec tury, jeżeli [Piętno Morza Otchłani] istnieje na tym etapie, nakła
 
 *Opis przy wcześniejszym spotkaniu: Szaleniec z Wybrzeża, Ślizgacz z Dna Morza.*
 
-**Wydarzenie · Iberczycy i Ægirowie - #3** (sektor 2; ścieżka 1 z 2) — *Głębia Mayors*
+**Wydarzenie · Iberyjczycy i Ægirczycy, część 3** (sektor 2; ścieżka 1 z 2) — *Głębia Mayors*
 
-Na placu wsi huczy gwar.
+Gwarny plac.
 
-Mieszkańcy, zgromadzeni wokół jednej osoby, wymierzają w nią groźby.
+Mieszkańcy zebrali się tłumnie, otoczyli jedną osobę i jej grożą.
 
-"Zły czarnoksiężnik zniknął, to czemu nieszczęście nie ustaje? Wyjaśnij!"
+“Zły czarownik zniknął, to czemu nieszczęścia się nie kończą?”
 
-"Mów prawdę! Nie mogłeś znieść blasku świetności Iberii, co?! Gdyby nie nieszczęście, które sprowadziliście, my..."
+“Gadaj prawdę! Tak was kłuł w oczy rozkwit wspaniałej Iberii? Gdyby nie katastrofa, którą na nas sprowadziliście, my byśmy…”
 
-"Ja... ja tylko... chciałem przekazać notatki badawcze..."
+“J-ja… ja tylko… chciałem dać wam wyniki badań…”
 
-"Co? Jak walczyć z morskimi potworami? A teraz chcecie nam pomagać? Wiadomość — jest za późno! Te skrawki papieru nic nam nie pomogą."
+“Jak walczyć z morskimi potworami? Nie wiem, na co nam teraz te brednie.”
 
-Miejscowi są głęboko przekonani, że nieszczęście sprowadzili tu Ægirzy.
+Tutejsi mieszkańcy są głęboko przekonani, że katastrofa przyszła tu razem z Ægirczykami.
 
-**Wybór 1:** Odwracamy się od sceny.
+**Wybór 1:** Odwrócić wzrok od tego, co się dzieje.
 
-Istnienie jako Ægir stało się już zbrodnią.
+Pochodzenie z Ægiru samo w sobie stało się już zbrodnią.
 
-Jesteśmy obcy — nie nasza sprawa wtrącać się, nie znając tego, co się tu wydarzyło.
+Jako obcy nie wiemy nawet, co kryje się za tą sprawą, by się wtrącać bez namysłu.
 
-Zanim się zdecydowaliśmy, jednostronna przemoc zaległa na Ægirianinie.
+Kiedy się wahaliśmy, na Ægirczyka spadła jednostronna przemoc.
 
-Pobiegliśmy na pomoc, lecz jego serce, już starte na miazgę... wygląda na to, że — w przeciwieństwie do rozsypanych na ziemi notatek — nie da się go już podnieść.
+Pobiegliśmy z opóźnieniem, ale jego podeptanego serca… w przeciwieństwie do rozsypanych po ziemi kartek chyba nie dało się już pozbierać.
 
-Aż do naszego odejścia samotny Ægirianin gapił się pustym wzrokiem w nic.
+Aż do naszego odejścia Ægirczyk z pustym wzrokiem stał tam sam.
 
 **Wybór 2:** Najpierw trzeba ich powstrzymać.
 
-Czuję, że tłum zwraca się ku nam.
+Spojrzenia ludzi przenoszą się na nas.
 
-"Zły czarnoksiężnik wywołał Wielką Ciszę."  
-"Udawał, że pracuje dla nas, ale w istocie pałał zazdrością o wspaniałą świetność Iberii."  
-"Nie próbujcie nas powstrzymywać, obcy."  
-"Oni też przybyli stamtąd, z tego samego morza co ów czarnoksiężnik."
+“Zły czarownik sprowadził Ciszę.”  
+“Udawał, że nam pomaga, a tak naprawdę zazdrościł Iberii jej olśniewającego rozkwitu.”  
+“Nie powstrzymuj nas, obcy.”  
+“Ci tutaj przyszli z tego samego morza co tamten czarownik.”
 
-W oczach protestujących Grzeszników widziały się wygłodzone, wytarte twarze mieszkańców.
+Grzesznicy chcieli się sprzeciwić, ale wtedy dostrzegli wygłodzonych, wyniszczonych mieszkańców.
 
-Mieszkaniec, czule tulący puste zawiniątko z tkaniny.  
-Małe dziecko, w dłoniach trzymające laskę i kapelusz o rozmiarach zbyt wielkich na jego głowę.
+Kogoś, kto czule tuli do siebie puste zawiniątko.  
+Dziecko ściskające w rękach laskę i kapelusz, zupełnie do niego niepasujące.
 
-"... Ci ludzie stracili coś drogocennego."
+“…Ci ludzie stracili coś cennego.”
 
-"A ci, którzy stracili coś drogocennego, nie widzą przed sobą nic."
+“Kto stracił coś cennego, ten nie widzi, co ma przed sobą.”
 
-"Nie podołaliby, gdyby nie musieli wylewać emocji."
+“Bo nie wytrzyma, jeśli nie wyrzuci z siebie emocji.”
 
-W ten sposób oczyszczali swój smutek.
+Oni rozładowywali smutek.
 
-W tej wielkiej katastrofie, która pochłonęła Iberię... nie dało się odczytać żadnych emocji ani zamiaru.
+Bo w tej ogromnej katastrofie, która pochłonęła Iberię… nie dało się wyczytać żadnych uczuć ani zamiarów.
 
-Więc ostrzą swoją zatratę w bezwładny gniew ku tym, którzy przyszli z tego samego morza.
+Więc ostrzą zabłąkany gniew przeciw tym, którzy przyszli z tego samego morza.
 
-"Dlatego... ktoś musi wyprostować kierunek, w który celują ich ostrza."
+“Dlatego… ktoś musi skierować to ostrze we właściwą stronę.”
 
 \<Irene?>
 
-"Odstąpcie, obywatele."
+“Odstąp, obywatelu.”
 
-"Nawet gdybyśmy uznali, że ów Ægir ma na sumieniu zbrodnie, wykonanie kary należy do jurysdykcji Inkwizycji."
+“Nawet jeśli ten człowiek zawinił, wymierzanie kary należy do Inkwizycji.”
 
-"A jeśli Ægir jest niewinny... to zwroćcie uwagę, że wasze postępowanie jest nie do zaakceptowania."
+“A jeśli jest niewinny, tym bardziej nie można tolerować tego, co robicie.”
 
-Zdawało się, że Irene zdołała zasiać w tłumie zadumę — powoli oddalali się od Ægirianina...
+Po słowach Irene tłum w zadumie odsunął się od Ægirczyka…
 
-Aż w końcu rozpłynęli się jak mgła.
+a potem rozpierzchł się i zniknął.
 
 *Dalej: ciąg dalszy poniżej.*
 
 **Ciąg dalszy wydarzenia** *(po wyborze „Najpierw trzeba ich powstrzymać.”)*
 
-"Dziękuję."
+“Dziękuję.”
 
-"... Jak widzicie, pochodzę z Ægir."
+“…Jak widać, pochodzę z Ægiru.”
 
-"Od czasów Wielkiej Ciszy poświęciłem się badaniom nad Seabornami i Piętnem Morza Otchłani, by pomóc mieszkańcom lądu."
+“Po Ciszy… prowadziłem badania nad Seabornami i Piętnem Otchłani, żeby pomóc ludziom z lądu.”
 
-"Nie wiem, gdzie podziali moi współpracownicy, ale..."
+“Nie wiem nawet, gdzie się podziali koledzy, z którymi pracowałem, ale…”
 
-"Cóż to już dziś za różnica?"
+“Teraz już sam nie wiem, po co to wszystko.”
 
-"Nie chcą mojej pomocy, to po co mi ją dawać?
+“Po co dawać im coś, czego nie chcą?”
 
-Doświadczenie z Iberii zdaje się go przygnębić.
+Wygląda na to, że stracił zapał, gdy zobaczył, co się dzieje w Iberii.
 
-**Wybór 1:** Im może na tym nie zależeć, lecz zawsze znajdzie się ktoś, kto potrzebuje pomocy.
+**Wybór 1:** Oni może tego nie chcą, ale ktoś inny może tego rozpaczliwie potrzebować.
 
-*Dalej: Iberczycy i Ægirowie - #3 (ciąg dalszy poniżej).*
+*Dalej: Iberyjczycy i Ægirczycy, część 3 (ciąg dalszy poniżej).*
 
-**Wybór 2:** Chyba lepiej wrócisz do Ægir.
+**Wybór 2:** Może lepiej wrócić do Ægiru.
 
-"Sytuacja w naszej ojczyźnie — to znaczy w Ægir — też nie wygląda najlepiej."
+“W naszych rodzinnych stronach, to znaczy w Ægirze, też nie dzieje się dobrze.”
 
-"Na razie jakoś ich powstrzymujemy, ale... wkrótce będziemy u kresu sił."
+“Na razie jakoś się bronimy… ale wkrótce dojdziemy do granic możliwości.”
 
-"Powinniśmy połączyć siły z mieszkańcami lądu... lecz przy tym stanie rzeczy to niczym marzenie."
+“Powinniśmy połączyć siły z ludźmi z lądu… ale w takich warunkach to odległe marzenie.”
 
-Spojrzał smutnym wzrokiem na swoje notatki badawcze.
+Popatrzył smutno na swoje wyniki badań.
 
-"Chyba będę musiał... poszukać drogi powrotnej do Ægir."
+“Muszę… poszukać sposobu, żeby wrócić do Ægiru.”
 
-"Choć to kruche, wciąż tęsknię za bezpiecznym domem w ojczyźnie."
+“Choć tam niebezpiecznie, tęsknię za spokojnym domem w rodzinnych stronach.”
 
-Ægirianin, tuląc notatki do piersi, odszedł gdzieś chwiejnym krokiem.
+Schowawszy wyniki badań za pazuchę, Ægirczyk powlókł się gdzieś przed siebie.
 
-**Iberczycy i Ægirowie - #3 — ciąg dalszy** *(po wyborze „Im może na tym nie zależeć, lecz zawsze znajdzie się ktoś, kto potrzebuje pomocy.”)*
+**Iberyjczycy i Ægirczycy, część 3 — ciąg dalszy** *(po wyborze „Oni może tego nie chcą, ale ktoś inny może tego rozpaczliwie potrzebować.”)*
 
-Im może na tym nie zależeć, lecz zawsze znajdzie się ktoś, kto potrzebuje pomocy.
+Oni może tego nie chcą, ale ktoś inny może tego rozpaczliwie potrzebować.
 
-*Wybór:* Kto zabierze głos?
+*Wybór:* Który Grzesznik wystąpi?
 
-*Sukces:* "... Możliwe. Może po prostu różnili się pragnienia."
+*Sukces:* “…Rzeczywiście. Może po prostu chcieli czegoś innego.”
 
-"Muszę podchodzić ostrożniej. I... kierunek badań... chyba nieco inaczej. '
+“Muszę podejść do tego cierpliwiej. A kierunek badań… też lepiej będzie nieco zmienić.”
 
-"Może szukać sposobu, by odbudować ziemię, którą wyniszczyła sól."
+“Choćby szukać sposobu, jak odzyskać ziemię zniszczoną przez sól…”
 
-"Ach, jeśli wybieracie się w morze, przyjmiecie to?"
+“Ach, jeśli wybieracie się na morze, czy moglibyście to wziąć?”
 
-"To notatki badawcze zbierane latami o Morskich Postrachach. Weźcie je; wam, może, znajdą większe zastosowanie niż mnie czy mieszkańcom lądu."
+“To materiały z moich wieloletnich badań nad Sea Terrorami. Na razie ani mnie, ani ludziom z lądu na nic się nie zdadzą, więc niech wam posłużą.”
 
-Po wręczeniu notatek Ægir odchodzi, z ulgą na twarzy.
+Oddawszy nam materiały, ruszył gdzieś przed siebie z wyraźną ulgą na twarzy.
 
-*Porażka:* "Być może."
+*Porażka:* “Może i tak.”
 
-"Ale... groźba morza nie zniknie, bo odwrócicie od niej wzrok."
+“Ale… zagrożenie z morza nie zniknie.”
 
-"Nie wolno jej lekceważyć, choćby na razie jej tu nie było."
+“Nie można go od siebie odsuwać tylko dlatego, że nie widać go tuż przed oczami.”
 
-"Ægir ściśle przytula do piersi notatki badawcze i odchodzi, postanowiony."
+Przyciskając materiały do piersi, ruszył gdzieś przed siebie z zaciętym wyrazem twarzy.
 
-**Wydarzenie · Wspaniała Przeszłość Iberii** (sektor 2; ścieżka 2 z 2) — *Głębia Mayors*
+**Wydarzenie · Dawna świetność Iberii** (sektor 2; ścieżka 2 z 2) — *Głębia Mayors*
 
-Napotykamy jaskinię, w której spoczywają wraki statków i złote skarby naniesione przez fale.
+Jaskinia, w której spoczywają szczątki statków i lśniące złotem skarby.
 
-Rozmaite obce posągi i lśniące złote monety...
+Od posągów o obcych kształtach po błyszczące złote monety.
 
-Pełno tu nagromadzonych kosztowności.
+Pełno tu rzeczy, które wyglądają na cenne.
 
-"Hej, zapiski mówią, że to statek żeglujący po całej Terra."
+“Tu jest zapisane, że to był statek, który żeglował po całej Terze…?”
 
-"Chyba okręt podboju zbudowany w złotym wieku Iberii."
+“To chyba okręt zdobywców zbudowany w złotym wieku Iberii.”
 
-"O, tu jest napisane, że to złoty puchar wykonany w Sargon."
+“A to… złoty puchar z Sargonu, tak tu napisano.”
 
-"Flota ze strzelistymi żaglami, niezrównana technika... i chciwość króla — oto rezultat."
+“Flota pod wysoko wzniesionymi żaglami. Technika, która rozwijała się jak nigdzie indziej… i do tego chciwość króla. Oto rezultat.”
 
-"Dziś to... chwała, którą ledwo zdołamy odzyskać."
+“Dziś… tę chwałę ledwo da się odzyskać.”
 
-Na zewnątrz byłyby bezcenne, lecz nic z tego nie wygląda na użyteczne w obecnej sytuacji.
+Gdzie indziej te rzeczy byłyby może coś warte, ale nie widać niczego, co przydałoby się nam teraz.
 
-Czy przyjrzeć się jeszcze raz, na wszelki wypadek?
+Poszukać jeszcze trochę?
 
-**Wybór 1:** To wystarczy. Ruszamy dalej.
+**Wybór 1:** Przestać szukać i iść gdzie indziej.
 
-Wygląda na to, że przyglądaliśmy się już wystarczająco.
+Chyba już dość się naszukaliśmy.
 
-**Wybór 2:** Przyglądamy się dłużej.
+**Wybór 2:** Poszukać jeszcze trochę.
 
-*Dalej: Wspaniała Przeszłość Iberii (ciąg dalszy poniżej).*
+*Dalej: Dawna świetność Iberii (ciąg dalszy poniżej).*
 
-**Wspaniała Przeszłość Iberii — ciąg dalszy** *(po wyborze „Przyglądamy się dłużej.”)*
+**Dawna świetność Iberii — ciąg dalszy** *(po wyborze „Poszukać jeszcze trochę.”)*
 
-*Wybór:* Kto wyjdzie naprzód?
+*Wybór:* Który Grzesznik się zgłosi?
 
-*Sukces:* Grzesznik wygrzebał ze znoszonej torby złoty kompas.
+*Sukces:* W starej torbie Grzesznik znajduje złoty kompas.
 
-Napis na kompasie wskazuje, że to artefakt z czasów wielkich ekspedycji, w który tkwi dziwna moc.
+Według napisu to pamiątka z epoki Wielkiej Ekspansji i rzeczywiście bije od niej dziwna moc.
 
-"Jak ten artefakt mógł przetrwać tak nietknięty...?"
+“Trudno o tak dobrze zachowany zabytek…”
 
-"To miejsce jest jedynie mostem, złożonym z rzeczy wyrwanych z nieświadomości zbiorowej, najbardziej pasujących do głębin."
+“To miejsce jest jedynie mostem, który Kierownik Dante zbudował z tego, co w zbiorowej nieświadomości i jej wyobrażeniach współbrzmi z obrazami duszy.”
 
-"Może istnieć gdzieś naprawdę, ale jednocześnie może nie być rzeczywiste."
+“To może gdzieś istnieć, a zarazem może nie być rzeczywiste.”
 
-Irene wpatruje się w kompas, kusząc się...
+Irene wpatrywała się w kompas z wyraźną chęcią…
 
-... po czym odwraca głowę, jakby pogodziła się z tym, że artefakt nie jest prawdziwy.
+ale wkrótce, pogodzona z tym, że to nie prawdziwy zabytek, odwróciła wzrok.
 
-*Porażka:* Grzesznik przetrząsał okolicę przez chwilę, ale nic to nie dało.
+*Porażka:* Grzesznik przeszukuje torbę dłuższą chwilę, ale nic ciekawego nie znajduje.
 
-"Coś... chyba nic tu więcej nie znajdziemy."
+“No… chyba nic więcej tu nie ma.”
 
-"Najlepiej wyruszać, póki słonko nie zajdzie."
+“Czas już stąd ruszać, zda się.”
 
-Postanowiliśmy ruszać dalej.
+Za radą Grzeszników pospiesznie ruszyliśmy gdzie indziej.
 
 **Spotkanie 4 · Walka z Anomalią** (sektor 3; ścieżka 1 z 3) — *Głębia Mayors*
 
@@ -1105,263 +1106,260 @@ Postanowiliśmy ruszać dalej.
 
 *Opis przy wcześniejszym spotkaniu: Szaleniec z Wybrzeża (wariant 2), Ślizgacz z Dna Morza (wariant 2), Żniwiarz z Zatoki (wariant 2), Fundator z Głębin, Miotacz z Głębin.*
 
-**Wydarzenie · Opowieść o latarnikach i Wielkiej Ciszy — #3** (sektor 5; ścieżka 1 z 3) — *Głębia Mayors*
+**Wydarzenie · Opowieść o latarnikach i ciszy (Wielkim Milczeniu), część 3** (sektor 5; ścieżka 1 z 3) — *Głębia Mayors*
 
-Na stromym, nadmorskim klifie...
+Na stromym nadmorskim urwisku.
 
-Starzec wpatruje się w daleki ocean przez porywisty wiatr.
+Pośród gwałtownych fal jakiś starzec wpatruje się w dalekie morze.
 
-**Wybór 1:** Podchodzimy bliżej.
+**Wybór 1:** Podejść bliżej.
 
-Zapytaliśmy starca, co tu robi; obrócił się i otworzył usta z radosnym śmiechem.
+Kiedy zapytaliśmy, co tu robi, starzec się odwrócił, roześmiał pogodnie i przemówił.
 
-"Kiedyś byłem latarnikiem. Niosłem światło Oka Iberii na ciemne morze."
+“Ja… byłem kiedyś latarnikiem, który oczami Iberii oświetlał morze.”
 
-"Więc teraz przypatruję się morzu i latarni poza hukiem fal."
+“Więc patrzę na latarnię, która stoi za tymi falami.”
 
 *Dalej: ciąg dalszy poniżej.*
 
-**Wybór 2:** Oddalamy się.
+**Wybór 2:** Odejść gdzie indziej.
 
-Odeszliśmy, zostawiając starca.
+Zostawiliśmy starca i poszliśmy gdzie indziej.
 
-Gdy się obejrzałem, na klifie nie było już śladu starca.
+Kiedy na chwilę się obejrzałem, na urwisku nie było już starca; nie wiem, kiedy zniknął.
 
-**Ciąg dalszy wydarzenia** *(po wyborze „Podchodzimy bliżej.”)*
+**Ciąg dalszy wydarzenia** *(po wyborze „Podejść bliżej.”)*
 
-W stronę, którą wskazuje starzec, nie widać żadnej latarni.
+Tam, gdzie wskazuje starzec, nie widać żadnej latarni.
 
-Jedynie wysokie fale co chwilę uderzają o klif.
+Tylko wysokie fale raz po raz biją o urwisko.
 
-"Bardzo tęsknię za tamtymi dniami, gdy jaśnieje oświetlałem ogromny ocean."
+“Bardzo tęsknię za czasami, kiedy jasno oświetlałem to szerokie morze.”
 
-"Gdy Wielka Cisza przyszła i minęła, Iberia stała się zbyt... cicha, zbyt ciemna."
+“Od kiedy przeszła Cisza, w Iberii jest… tak pusto i ciemno.”
 
-Starzec maca klucz w dłoni, patrząc na morze pełne tęsknoty.
+Starzec obracał w palcach klucz, który trzymał w dłoni, i z żalem patrzył na morze.
 
-**Wybór 1:** Rzec starcowi, by odszedł od klifu; to niebezpieczne.
+**Wybór 1:** Powiedzieć, że tu niebezpiecznie, i namówić go do zejścia.
 
-"He he he..."
+“He, he, he…”
 
-"Nie martw się tak. Latarnia wznosiła się jeszcze wyżej niż ten klif."
+“Nie martwcie się tak. Latarnia była jeszcze wyższa niż to urwisko.”
 
-"Dla latarnika taka wysokość to nic."
+“Dla latarnika takie urwisko to nic.”
 
-"No ale... tak, tak. Dzień się robi ciemny; chyba czas wracać."
+“Ale… no tak… ściemniło się, czas już wracać.”
 
-"Cudownej podróży, przyjaciele."
+“Wam też życzę udanej podróży.”
 
-Gdy po pożegnaniu ze starcem schodziliśmy z klifu, zza pleców dobiegł nas szum fal.
+Kiedy pożegnaliśmy się ze starcem i zeszliśmy z urwiska, za plecami usłyszałem szum fal.
 
-Na klifie nie było już śladu starca.
+Na urwisku nie było już starca.
 
-**Wybór 2:** Pytamy, czy ów klucz należał do latarni.
+**Wybór 2:** Zapytać, czy to klucz od latarni.
 
-*Dalej: Opowieść o latarnikach i Wielkiej Ciszy — #3 (ciąg dalszy poniżej).*
+*Dalej: Opowieść o latarnikach i ciszy (Wielkim Milczeniu), część 3 (ciąg dalszy poniżej).*
 
-**Opowieść o latarnikach i Wielkiej Ciszy — #3 — ciąg dalszy** *(po wyborze „Pytamy, czy ów klucz należał do latarni.”)*
+**Opowieść o latarnikach i ciszy (Wielkim Milczeniu), część 3 — ciąg dalszy** *(po wyborze „Zapytać, czy to klucz od latarni.”)*
 
-*Sukces:* "... To ostatni dowód w tym świecie, że to światło naprawdę istniało tam, na morzu."
+*Sukces:* “…Oto ostatni dowód, że tamto światło naprawdę istniało na tym morzu.”
 
-"Stróż latarni zawsze nosił przy sobie trzy klucze — jednym otwierał drzwi, drugim wysyłał rozkazy, a trzecim rozświetlał morze."
+“Latarnik zawsze musiał nosić przy sobie trzy klucze. Pierwszym otwierał drzwi, drugim wysyłał wiadomości, trzecim zapalał światło.”
 
-"Teraz żadnego z tych zadań już nie spełnią."
+“Ale teraz żaden z nich już niczego nie zdziała.”
 
-"... Weźcie."
+“…Weźcie go.”
 
-"Nie wiem, dokąd zmierzacie, ale może jeden z tych kluczy się przyda."
+“Nie wiem, dokąd zmierzacie, ale może przyjdzie dzień, kiedy jeden z trzech kluczy się przyda.”
 
-Chcieliśmy odmówić, lecz starzec uparcie wciskał mi klucz w dłoń.
+Próbowałem odmówić, ale starzec uparcie wcisnął mi klucz do ręki.
 
-"Pamiętajcie."
+“Pamiętajcie, że stała tu latarnia.”
 
-"Pamiętajcie, że tu kiedyś stała latarnia. Że morze nie zawsze było ciemne."
+“Że morze… nie zawsze było tylko ciemne.”
 
-Gdy schodziliśmy ze skalnego urwiska po pożegnaniu ze starcem, od tyłu dobiegł huk rozbijających się fal.
+Kiedy pożegnaliśmy się ze starcem i zeszliśmy z urwiska, za plecami usłyszałem szum fal.
 
-Na urwisku starca już nie było.
+Na urwisku nie było już starca.
 
-*Porażka:* "... To ostatni dowód w tym świecie, że to światło naprawdę istniało tam, na morzu."
+*Porażka:* “…Oto ostatni dowód, że tamto światło naprawdę istniało na tym morzu.”
 
-"Hehe... nie musicie aż tak zasłuchiwać się w gadanie starego człowieka."
+“He, he… Nie musicie aż tak udawać zainteresowania.”
 
-"Po twarzach widzę, że ani wam to nie ciekawe, ani zbędne."
+“Na twarzach macie wypisane, że nic was to nie obchodzi.”
 
-"Zmierzcha. Raczcie wracać, dokąd trzeba."
+“Ściemniło się. Idźcie już.”
 
-Gdy schodziliśmy ze skalnego urwiska po pożegnaniu ze starcem, od tyłu dobiegł huk rozbijających się fal.
+Kiedy pożegnaliśmy się ze starcem i zeszliśmy z urwiska, za plecami usłyszałem szum fal.  
+Na urwisku nie było już starca.
 
-Na urwisku starca już nie było.
+**Wydarzenie · Kościół Głębin rozdaje głodnym jedzenie z Sea Terrorów pod pozorem pomocy, by zmienić Iberyjczyków w Sea Terrory** (sektor 5; ścieżka 2 z 3) — *Głębia Mayors*
 
-**Wydarzenie · Kościół Głębin rozdaje tu jedzenie z Morskich Postrachów pod przykrywką pomocy, by zamienić Iberczyków w Morskie Postrachy** (sektor 5; ścieżka 2 z 3) — *Głębia Mayors*
+Przed obskurnym budynkiem mnóstwo ludzi stoi w kolejce i na coś czeka.
 
-Przed naprężonym budynkiem ustawia się długa kolej ludzi.
+W środku zakapturzone postacie coś rozdają wchodzącym.
 
-W środku ludzie w kapturach wręczają przybywającym coś z sobie znanych rzeczy.
+“Wszystko to dzięki łasce morza.”
 
-"To wszystko dzięki łasce oceanu."
+“Ależ nie ma za co. Proszę chociaż tutaj zaspokoić głód… Hm?”
 
-"Nie, nie. Chcemy tylko pomóc zapełnić wasze puste brzuchy... hm?"
+“Nie znam państwa. Z wyglądu przybyli państwo z daleka; proszę, zapraszamy do środka.”
 
-"Nie widzieliśmy was tu wcześniej. Wyglądacie na przybyłych z daleka — proszę, wejdźcie."
+“To nowi goście, więc proszę wszystkich o wyrozumiałość.”
 
-"Jako nowym, prosimy wszystkich o wyrozumiałość."
+Zakapturzeni wprowadzili nas do środka.
 
-Ludzie w kapturach wlekli nas do środka.
+“Nie mamy wiele do zaoferowania… ale to chociaż trochę zaspokoi głód.”
 
-"Niewiele mamy, lecz... to powinno choć trochę zapełnić głód."
+Suszona ryba… Amiya i Irene mówią, że to podobno łuskowiec.
 
-Suszona ryba... Według Amiyi i Ireny to chyba jedzenie nazywane łuskozwierzem.
+**Wybór 1:** Oddać jedzenie innym.
 
-**Wybór 1:** Ustępujemy miejsca innym.
+Czując obok głodne spojrzenia, po cichu oddałem jedzenie sąsiadowi.
 
-Z boków czuć głodne spojrzenia, więc cicho oddajemy jedzenie sąsiadującemu człowiekowi.
+Ten od razu łapczywie zaczął rwać suszoną strawę, jakby nie jadł od kilku dni.
 
-Nim chwilę minęła, zaczął rzucać w siebie suszone kawałki, jakby kilka dni nie jadł.
+Jeśli nie zwolni, rozchoruje się…
 
-Bez zwolnienia tempa dostanie choroby żołądka...
+Nie mieliśmy powodu dłużej tam zostawać, więc wyszliśmy.
 
-Nie mamy powodu, by tu zostawać; wyszliśmy na zewnątrz.
+W tej chwili poczułem, że zakapturzone postacie kierują na nas wzrok…
 
-W tej chwili poczułem na karku spojrzenie — jakby ludzie w kapturach wpatrywali się w nas, gdy odchodziliśmy...
+ale w panującym zamieszaniu udało się nam wymknąć.
 
-ale udało nam się przyspieszyć kroku i zniknąć.
+**Wybór 2:** Ukradkiem schować i udawać, że zjedliśmy.
 
-**Wybór 2:** Wsuwamy je do torby i udajemy, że zjedliśmy.
+*Dalej: Kościół Głębin rozdaje głodnym jedzenie z Sea Terrorów pod pozorem pomocy, by zmienić Iberyjczyków w Sea Terrory (ciąg dalszy poniżej).*
 
-*Dalej: Kościół Głębin rozdaje tu jedzenie z Morskich Postrachów pod przykrywką pomocy, by zamienić Iberczyków w Morskie Postrachy (ciąg dalszy poniżej).*
+**Kościół Głębin rozdaje głodnym jedzenie z Sea Terrorów pod pozorem pomocy, by zmienić Iberyjczyków w Sea Terrory — ciąg dalszy** *(po wyborze „Ukradkiem schować i udawać, że zjedliśmy.”)*
 
-**Kościół Głębin rozdaje tu jedzenie z Morskich Postrachów pod przykrywką pomocy, by zamienić Iberczyków w Morskie Postrachy — ciąg dalszy** *(po wyborze „Wsuwamy je do torby i udajemy, że zjedliśmy.”)*
+*Wybór:* Który Grzesznik się zgłosi?
 
-*Wybór:* Kto wyjdzie naprzód?
+*Sukces:* “Cieszę się, że smakowało.”
 
-*Sukces:* "Cieszę się, że posmakowaliście."
+“Ale… ciekawe, czy naprawdę państwo zjedli.”
 
-"Ale... ciekawi mnie, czy naprawdę dobrze wam smakowało."
+Grzesznik spokojnie odpowiada, że smak był co prawda osobliwy, ale bardzo nam smakowało.
 
-Grzesznik spokojnie odparł: smak był wprawdzie osobliwy, ale bardzo nam smakowało.
+Wtedy ten, który nas poczęstował, porzucił podejrzenia i się odwrócił.
 
-Wtedy gospodarz zdaje się zrzucać podejrzenia i odwraca głowę.
+“Miło mi, że przypadło państwu do gustu.”
 
-"Bardzo mnie cieszy, że smakowało."
+“Następnym razem dam więcej.”
 
-"Zapraszamy znowu, wtedy poczęstujemy was więcej."
+Nie mieliśmy powodu dłużej tam zostawać, więc wyszliśmy.  
+W tej chwili poczułem, że zakapturzone postacie kierują na nas wzrok…  
+ale w panującym zamieszaniu udało się nam wymknąć.
 
-Nie było powodu, by dłużej tu trwać, więc wyszliśmy na zewnątrz.
+*Porażka:* “Cieszę się, że smakowało.”
 
-W tej chwili poczułem na potylicy ukłucie, jakby ludzie w kapturach wpatrywali się w nas na odchodnym...
+“Ale… ciekawe, czy naprawdę państwo zjedli.”
 
-... lecz przyspieszyliśmy kroku i zniknęliśmy.
+Grzesznik pospiesznie zapewnia, że smak był co prawda osobliwy, ale bardzo nam smakowało.
 
-*Porażka:* "Cieszę się, że posmakowaliście."
+Ten, który nas poczęstował, już niby porzucił podejrzenia i się odwrócił, gdy nagle…
 
-"Ale... ciekawi mnie, czy naprawdę dobrze wam smakowało."
+“…Najwyraźniej jednak nie przypadło państwu do gustu.”
 
-Grzesznik natychmiast odparł: smak był wprawdzie osobliwy, ale bardzo nam smakowało.
+“Schowali to państwo, zamiast zjeść.”
 
-Wtedy gospodarz zdaje się zrzucać podejrzenia i odwraca głowę...
+Wzrok zakapturzonych postaci, a za nimi całego tłumu, zwraca się ku nam.
 
-"... Widzę, że jednak nie posmakowaliście."
+Ta upiorna atmosfera zmroziła nas tylko na chwilę.
 
-"Ukryliście jedzenie, zamiast je zjeść."
-
-Wszystkie spojrzenia — także tych w kapturach — obracają się ku nam.
-
-Zamarliśmy na moment w tej upiornej atmosferze...
-
-... lecz gdy ludzie w kapturach ruszyli pędem w naszą stronę, prędko wycofaliśmy się z miejsca.
+Zakapturzeni dobyli noży i rzucili się na nas, a my czym prędzej czmychnęliśmy.
 
 **Wydarzenie** (sektor 5; ścieżka 3 z 3) — *Głębia Mayors*
 
-Wiatr morski wieje między śnieżnobiałymi budynkami.
+Między śnieżnobiałymi budynkami, przez które wieje morski wiatr.
 
-Ktoś trzyma rozświetloną lampę i rozgląda się wokół, rozświetlając góry ciał morskich potworów.
+Na górze trupów morskich potworów ktoś stoi z uniesioną latarnią i rozgląda się wokół.
 
-Sądząc po niemal identycznym ubiorze co Irene... on też pewnie jest Inkwizytorem.
+Sądząc po stroju podobnym do stroju Irene… to też sędzia.
 
-"Czemu cywile zostali na pierwszej linii?"
+“Czemu na pierwszej linii zostali cywile?”
 
-**Wybór 1:** Inkwizytor prowadzi naszą ewakuację.
+**Wybór 1:** Sędzia wyprowadza nas w bezpieczne miejsce.
 
 *Dalej: ciąg dalszy poniżej.*
 
-**Wybór 2:** Przybyliśmy, by pomóc Inkwizytorom.
+**Wybór 2:** Przyszliśmy pomóc sędziom.
 
-"Doceniam intencję."
+“Dziękuję za dobre chęci.”
 
-"Rolą cywila jest powrót w dobrym zdrowiu i przyczynienie się do odrodzenia Iberii."
+“Zadaniem obywateli jest wrócić cało i pomóc w odrodzeniu Iberii.”
 
-"Nie musicie poświęcać się na pierwszej linii, by powstrzymać samo morze... bo to rola nas, Inkwizytorów.
+“Tu, na pierwszej linii, odpieranie najazdu morza… to sprawa dla nas, sędziów, którzy przysięgli oddać ojczyźnie wszystko.”
 
-Powiedziawszy to, Inkwizytor błyskawicznie ewakuował nas stąd.
+Po tych słowach sędzia szybko odprowadził nas w bezpieczne miejsce.
 
-**Ciąg dalszy wydarzenia** *(po wyborze „Inkwizytor prowadzi naszą ewakuację.”)*
+**Ciąg dalszy wydarzenia** *(po wyborze „Sędzia wyprowadza nas w bezpieczne miejsce.”)*
 
-*Wybór:* Kto wyjdzie naprzód?
+*Wybór:* Który Grzesznik się zgłosi?
 
-*Sukces:* "Ach... to Inkwizytor prowadzi was na ewakuację."
+*Sukces:* “Aha… Sędzia wyprowadzała was w bezpieczne miejsce.”
 
-"Wyglądacie na nowo przybyłych, Inkwizytorze. Nie zwalniajcie tempa."
+“Widzę, że niedawno zostałaś sędzią. Wytrwaj jeszcze trochę.”
 
-"... A, prośba jedna."
+“…Ach, jeszcze jedna prośba.”
 
-"Zaniesiecie tę latarnię do Inkwizycji?"
+“Zaniesiesz tę latarnię do Inkwizycji?”
 
-"Przekażcie, że był Inkwizytor, który przeszedł przez mgły, przez trudności, i... ostatecznie oddał swój los za kraj."
+“Przekaż im, że pewien sędzia rozwiewał mgłę, przedzierał się przez trudy… i oddał swój los ojczyźnie.”
 
-Jasna i ciepła latarnia.
+Jasna, ciepła latarnia.
 
-To zapewne ten płomień, o który Inkwizytorzy Iberii walczą z oceanem.
+Iberyjscy sędziowie chyba właśnie po to stawiają czoła morzu, by ten płomień nie zgasł.
 
-Bierzemy małą, lecz ciężką latarnię i ruszamy dalej.
+Wzięliśmy małą, lecz ciężką latarnię i ruszyliśmy dalej.
 
-*Porażka:* "Nie kojarzę tej twarzy."
+*Porażka:* “Nie znam tej twarzy.”
 
-"Nie wiem, skąd wzięliście się w stroju Inkwizytora, ale... prędko stąd uciekajcie."
+“Nie wiem, skąd ta panna wzięła strój sędziego… ale na razie uciekajcie stąd.”
 
-"Rolą cywila jest wrócić cało i przyczynić się do odbudowy Iberii."
+“Zadaniem obywateli jest wrócić cało i pomóc w odrodzeniu Iberii.”
 
-"Na najświeższym froncie, gdzie blokuje się inwazję morza, w zupełności wystarczą my Inkwizytorzy, którzy oddalismy wszystko dla kraju."
+“Tu, na pierwszej linii, odpieranie najazdu morza… to sprawa dla nas, sędziów, którzy przysięgli oddać ojczyźnie wszystko.”
 
-Inkwizytor po tych słowach prędko przeprowadził nas w bezpieczne miejsce.
+Po tych słowach sędzia szybko odprowadził nas w bezpieczne miejsce.
 
 **Wydarzenie** (sektor 6) — *Głębia Mayors*
 
-W centrum arki, która zdaje się uosabiać Miasto,
+Środek arki, która zdaje się wyobrażać Miasto.
 
-w tym miejscu, gdzie wiruje olśniewające światło... pewnie znajduje się Mayors.
+Tam, gdzie faluje oślepiające światło… jest pewnie Mayors.
 
-"Zróbmy tu krótką przerwę."
+“…Odpocznijmy chwilę.”
 
-"Wszystko w porządku, Doktorze?"
+“Wszystko w porządku, Doktorze?”
 
-"Wystarczy, że odpocznę chwilę... i będzie dobrze..."
+“Chwila odpoczynku… i chyba będzie dobrze…”
 
-"Fufu... Jeśli nie zadbasz o kondycję, pani Amiya będzie musiała nosić Pana na plecach."
+“Hi, hi… Bez treningu kondycji może się skończyć tym, że panna Amiya będzie Doktora nosić na plecach.”
 
-"Tak dobrze... kiedy wrócimy, będę ćwiczył, jak radziła Kal'tsit."
+“Jak wrócimy… trzeba będzie wziąć się za ćwiczenia, tak jak mówi Kal’tsit.”
 
-"Hmph. Wykonawczy Kierowniku, gdyby do tego doszło, może Pan polegać na moich plecach."
+“Hm. W razie czego to ja poniosę Kierownika na plecach.”
 
 \<Nie trzeba.>
 
-Może bliskość wizji utopii Mayors i centrum światła coś zmieniła...
+Może dlatego, że zbliżyliśmy się do krainy, o której marzyła Mayors, do środka światła…
 
-Seaborni wokół nas jedynie rzucali nam spojrzenie, nie atakując, i przepływali obok.
+krążące Seaborny tylko przyglądały się nam, rannym, i mijały nas, nie atakując.
 
-W ich spojrzeniu... coś jakby troska; Grzesznicy w większości odwracali wzrok z dziwnym poczuciem.
+Te spojrzenia… wydawały się niemal zatroskane, więc większość Grzeszników z niewyraźną miną odwracała od nich wzrok.
 
-"Czuję... smutek, żal... może to zaprzeczenia całego czasu, jaki spędziła na rozdrapywaniu tego."
+“Czuję smutek… żal… może nawet wyparcie się całego czasu, który spędziła na rozterkach.”
 
-"Czy w ogóle zdołamy sprowadzić panią Mayors z powrotem?"
+“Czy pani Mayors zdoła wrócić?”
 
-\<Sprawimy, że wróci. Przecież po to tu weszliśmy.>
+\<Musimy sprawić, żeby wróciła. Po to tu weszliśmy.>
 
-\<Odpocznijmy chwilę i ruszajmy.>
+\<Odpocznijmy jeszcze chwilę i ruszamy.>
 
-**Wybór 1:** Chwila na zebranie się w garść, potem ruszamy.
+**Wybór 1:** Doprowadzić się do porządku i ruszyć dalej.
 
-Po wystarczającym odpoczynku kontynuujemy marsz ku refraktowemu światłu.
+Odpoczęliśmy, ile trzeba, i ruszyliśmy dalej, za załamane światło.
 
 **Spotkanie 9 · Walka z bossem** (sektor 7) — *Głębia Mayors*
 
@@ -1393,103 +1391,107 @@ Po wystarczającym odpoczynku kontynuujemy marsz ku refraktowemu światłu.
 
 *Zapowiedź pojawia się w walce, zanim wydarzenie się zacznie.*
 
-**Punkt wyboru 1** — Mayors, Tęskniący Rozbitek — pierwsze Zdarzenie Wyboru
+**Punkt wyboru 1** — Mayors, Tęskniący Rozbitek: pierwszy wybór
 
-Rozpacz, której doświadczyła Mayors.
+*Zapowiedź:* Tekst nieużywany
 
-Obrzydzenie wobec złej woli ludzi.
+Rozpacz, której doznała Mayors.
 
-I nadzieja na światło odnalezione między nimi.
+Odraza do ludzkiej złej woli.
 
-Niezliczone emocje i wspomnienia wynurzają się na powierzchnię głębi Amiyi, po czym znikają pod nią.
+I nadzieja na światło, które dostrzegła pośród tego wszystkiego.
 
-A te wszystkie myśli, które przywołała Amiya, sączą się też do mnie bez filtrów.
+Mnóstwo uczuć i wspomnień wypływa na powierzchnię wyobrażeń Amiyi, by znów opaść na dno.
 
-"... Grzechy, które ludzie popełnili, nie znikną."
+A wszystkie myśli, które przywołała Amiya, bez żadnego filtra przenikają także do mnie.
 
-"Zła wola, którą nosi ludzkość, też będzie się rozprzestrzeniać bez końca."
+“…Grzechy, które popełnili ludzie, nie znikną.”
 
-"Lecz fale, które pani Mayors chce przywołać, by je zgasić..."
+“Zła wola, którą nosi w sobie ludzkość, też będzie się szerzyć bez końca.”
 
-"... połkną ludzkość, cywilizację... i miasto, z którego pochodzicie."
+“Ale fala, którą pani Mayors chce sprowadzić, by ją zgasić…”
 
-"Uważam... że tak nie może być."
+“pochłonie ludzkość, cywilizację… i Miasto, z którego przybyliście.”
 
-"Chyba że Dante i ludzie z Limbus Company tak sobie życzą."
+“Ja… uważam, że tak nie może być.”
 
-To nie to samo, co wtedy, gdy wydobywałem E.G.O.
+“Na pewno nie, dopóki nie zechce tego pan Dante i wszyscy z Limbus Company.”
 
-Zamiast światła przed nami zapada drobny cień mroku.
+To nie to samo, co wtedy, gdy wyłowiłem E.G.O.
 
-**Wybór 1:** Wyciągamy rękę w mrok.
+Przed oczami zamiast światła zalega mały mrok.
 
-Dziwna moc przepływa przeze mnie, po czym rozlewa się ku Grzesznikom.
+**Wybór 1:** Sięgnąć ręką w mrok.
 
-**Punkt wyboru 2** — Mayors, Tęskniący Rozbitek — drugie Zdarzenie Wyboru
+Tajemnicza moc przechodzi przeze mnie jak przez przystanek i rozchodzi się ku Grzesznikom.
 
-Fale porwały okna na przeszłość Mayors, rychło pożerając je z pola widzenia.
+**Punkt wyboru 2** — Mayors, Tęskniący Rozbitek: drugi wybór
 
-Wygląda to niemal tak, jakby Mayors i Loch Umysłu — nie, ocean sam w sobie — zlewały się w jedno.
+*Zapowiedź:* Tekst nieużywany
 
-"Większość Zniekształconych, które spotkała drużyna autobusu, przybrała formę ogólnie pojętej 'istoty żywej'."
+Wewnątrz lochu wyobrażeń fale porywają i zmywają kilka widoków, które wyglądały na przeszłość Mayors.
 
-"Lecz nie ma nic, co powstrzymałoby formę Zniekształconego przed przełamaniem tej granicy — kształt może być dowolny, według pragnień jednostki."
+Zupełnie jakby… Mayors i loch wyobrażeń, nie, jakby morze stapiało się w jedno.
 
-"Jeśli jej Zniekształcenie będzie się dalej pogłębiać... może w końcu skorodować tę samą przestrzeń, w której stoimy."
+“Większość Zniekształceń, na które się natknęliśmy, miała postać ‘żywych istot’.”
 
-Gdy łapaliśmy oddech, z drżącej głębi potoczyło się na ziemię kilka małych maszyn.
+“Jednak postać Zniekształcenia może być dowolnie różna, zależnie od pragnień danej osoby.”
 
-Chyba te tajemnicze maszyny z domu Mayors, które widzieliśmy, prześwitując jej wspomnienia.
+“Jeśli Zniekształcenie jeszcze się pogłębi… może zacząć pochłaniać samą tę przestrzeń.”
 
-Maszyny wciąż głośno buczały, jakby fale je połamały...
+Gdy na chwilę łapaliśmy oddech, z jednego z rozedrganych wyobrażeń sturlało się kilka dziwnych maszyn na kółkach.
 
-Na gniazdach po bokach maszyn widziały się rozmaite przyrządy.
+Wyglądały jak te tajemnicze urządzenia, które we wspomnieniach, w które zajrzeliśmy, jeździły po podłodze w domu Mayors.
 
-"Choć wyglądają drogo... to w jakiej obfitości."
+Może zepsuły się, porwane przez fale, bo cały czas buczały…
 
-"No wiecie. Może jest jak ci Fikserzy, co to oszaleli na punkcie kupowania każdego nowego sprzętu prosto z Warsztatu."
+a w gniazdach na ich bokach tkwiły różne przyrządy.
 
-"He, pod maszyną jest napisane... Pomocnik."
+“Choć to maszyny z pozoru niemało warte… jest ich zaiste sporo.”
 
-"Struktura dziwnie podobna do Dłoni Świętego, którą przyniósł Inkwizytor."
+“No wiesz, wśród Fikserów też są tacy, co jak tylko Warsztat wypuści nową broń, od razu ją kupują.”
 
-"O rety! Czyż ta cudowna, tajemnicza maszyna zdoła wesprzeć nas w bitwach?!"
+“Pod spodem jest napisane… ‘Pomocnik’.”
 
-Rhodes Island, tamująca hordy Morskich Postrachów, na pierwszy rzut oka nie ma ani chwili wytchnienia.
+“Budową przypomina… tę ‘Dłoń Świętego’, którą przyniosła sędzia.”
 
-Lepiej zabrać tylko jedną, a resztę pozostawić im.
+“Ach! Toż ta tajemnicza, wspaniała machina wesprze nas w przyszłych bojach?!”
 
-Po krótkiej naradzie z Grzesznikami postanowiliśmy zabrać zaledwie jedną maszynę.
+Rhodes Island, które powstrzymuje całe chmary Sea Terrorów, nawet na pierwszy rzut oka nie ma żadnego zapasu sił.
 
-**Wybór 1:** Bierzemy Pomocnika z Jednostką Przetrwania w Terenie.
+Może lepiej wziąć tylko jedną, a resztę maszyn zostawić Rhodes Island?
 
-"Wykryto Jednostkę Przetrwania w Terenie. Aktywuję rozkaz przetrwania."
+Za zgodą Grzeszników postanowiliśmy wziąć tylko jedną z maszyn.
 
-Nie rozumiem dokładnie zasady działania, ale brzmi to zdecydowanie pomocnie.
+**Wybór 1:** Wziąć Pomocnika z modułem przetrwania w terenie.
 
-**Wybór 2:** Bierzemy Pomocnika z Modułem Pomocy Domowej.
+“Wykryto moduł przetrwania w terenie. Aktywuję dyrektywę przetrwania.”
 
-"Wykryto Moduł Pomocy Domowej. Przełączam Dłoń Świętego w tryb patrolowania."
+Nie bardzo rozumiem, jak to działa, ale na pewno pomoże Grzesznikom.
 
-Nie rozumiem dokładnie zasady działania, ale brzmi to zdecydowanie pomocnie.
+**Wybór 2:** Wziąć Pomocnika z modułem pomocy domowej.
 
-**Wybór 3:** Bierzemy Pomocnika z Firmware Zwiększania Ruchu.
+“Wykryto moduł pomocy domowej. Przełączam Dłoń Świętego w tryb patrolowy.”
 
-"Wykryto Firmware Zwiększania Ruchu. Aktywuję rozkaz blokady."
+Nie bardzo rozumiem, jak to działa, ale na pewno pomoże Grzesznikom.
 
-Nie rozumiem dokładnie zasady działania, ale brzmi to zdecydowanie pomocnie.
+**Wybór 3:** Wziąć Pomocnika z firmware’em zwiększającym ruchliwość.
 
-**Wybór 4:** Bierzemy Pomocnika z Zestawem do Usuwania Plam.
+“Wykryto firmware zwiększający ruchliwość. Aktywuję dyrektywę blokowania.”
 
-"Wykryto Zestaw do Usuwania Plam. Neutralizuję toksyczność Piętna Morza Otchłani."
+Nie bardzo rozumiem, jak to działa, ale na pewno pomoże Grzesznikom.
 
-Nie rozumiem dokładnie zasady działania, ale brzmi to zdecydowanie pomocnie.
+**Wybór 4:** Wziąć Pomocnika z zestawem do usuwania plam.
 
-**Wybór 5:** Bierzemy Pomocnika z Zewnętrznym Urządzeniem Wzmacniającym.
+“Wykryto zestaw do usuwania plam. Przystępuję do neutralizacji toksyczności Piętna Otchłani.”
 
-"Wykryto Zewnętrzne Urządzenie Wzmacniające. Aktywuję rozkaz ataku."
+Nie bardzo rozumiem, jak to działa, ale na pewno pomoże Grzesznikom.
 
-Nie rozumiem dokładnie zasady działania, ale brzmi to zdecydowanie pomocnie.
+**Wybór 5:** Wziąć Pomocnika z zewnętrznym modułem wzmacniającym.
+
+“Wykryto zewnętrzny moduł wzmacniający. Aktywuję dyrektywę ataku.”
+
+Nie bardzo rozumiem, jak to działa, ale na pewno pomoże Grzesznikom.
 
 **Części (anatomia):**
 
@@ -1798,165 +1800,166 @@ Podwaja ilość Siły [Oparzenie], [Krwawienie], [Drżenie] oraz [Rozerwanie] zy
 
 *Zapowiedź pojawia się w walce, zanim wydarzenie się zacznie.*
 
-**Punkt wyboru 1** — Wchodzi Ostatni Rycerz
+**Punkt wyboru 1** — Wejście Ostatniego Rycerza
 
-*Pewnego dnia zasiane przez niego ziarna pszenicy nie wykiełkowały.  
-Pewnego dnia przestał czuć między oddechami woń życia.*
+*Pewnego dnia zasiane kłosy jęczmienia nie wzeszły.  
+Pewnego dnia między oddechami nie poczuł już zapachu życia.*
 
-*Toteż płynie pod prąd, polując na fale.  
-Szuka fal, karci je i ostatecznie doprowadza do ich zguby.*
+*Dlatego pod prąd poluje na fale.  
+Szuka fal, gani je, aż w końcu je kruszy.*
 
-Po tym, jak przez głębie Amiyi przesmyknęły się słabe wspomnienia,  
-rycerz Seaborn wymierza wielką włócznię w wynurzone Morskie Postrachy.
+Gdy przemknęło nikłe wspomnienie, przesączone przez wyobrażenia Amiyi,  
+rycerz zwany Seabornem wymachuje długą kopią na Sea Terrory, które wypełzły na brzeg.
 
-Drga, jakby czuł wstręt, lecz nie przestaje.
+Wzdryga się, jakby czuł odrazę, a jednak się nie zatrzymuje.
 
-"Zagradzacie drogę i przykrywacie lądy."  
-"Nie wolno tak."  
-"To jest... ląd."
+“Tarasujecie drogę i zalewacie ląd.”  
+“Nie pozwolę.”  
+“To jest… ląd.”
 
-Rycerz i Morskie Postrachy nie zdają się być po tej samej stronie.  
-Może da się z nim porozmawiać?
+Rycerz chyba nie stoi też po stronie Sea Terrorów.  
+Może więc da się z nim porozmawiać?
 
-**Wybór 1:** Przebijając się przez szał ryku, zwracamy się do rycerza.
+**Wybór 1:** Przebić się przez wściekły ryk i przemówić do rycerza.
 
-*Dalej: Wchodzi Ostatni Rycerz (ciąg dalszy poniżej).*
+*Dalej: Wejście Ostatniego Rycerza (ciąg dalszy poniżej).*
 
 **Wybór 2:** Rycerz to też tylko wróg.
 
-*Morze odpowiada rycerzowi milczeniem.  
-I naszą odpowiedź przyjmie rycerz w milczeniu.*
+*Na ryk rycerza morze nie odpowiedziało.  
+Dlatego i na nasze pytanie rycerz nie odpowie.*
 
-**Wchodzi Ostatni Rycerz — ciąg dalszy** *(po wyborze „Przebijając się przez szał ryku, zwracamy się do rycerza.”)*
+**Wejście Ostatniego Rycerza — ciąg dalszy** *(po wyborze „Przebić się przez wściekły ryk i przemówić do rycerza.”)*
 
-*Wybór:* Kto przemówi do rycerza, przekrzykując jego okrzyk?
+*Wybór:* Kto przebije się przez wściekły ryk i przemówi do rycerza?
 
-*Sukces:* "……."
+*Sukces:* “…”
 
 *Nie jesteśmy morzem.  
-Nie jesteśmy jego falami.*
+Nie jesteśmy falami.*
 
-*Wielka włócznia rycerza faluje zwątpieniem.  
-Dla niego znaczenie mają tylko fale.*
+*Na kopii rycerza osiada zwątpienie.  
+Dla niego nic, co nie jest falą, nie ma znaczenia.*
 
-*Porażka:* Grzesznik, przebity włócznią, chyłkiem się cofa.
+*Porażka:* Kopia dosięga Grzesznika, który w pośpiechu się cofa.
 
-*Mgła zaślepiła mu oczy, a słowa nie docierają do jego uszu.  
-Jakby świeżo nakręcony zegar, Rycerz znów unosi włócznię.  
-Ona przebija wszystko, co stanie mu na drodze.*
+*Mgła przesłoniła mu oczy. Słowa nie docierają do jego uszu.  
+Jak nakręcony mechanizm, który się rozkręca, rycerz unosi kopię.  
+Ta kopia przeszywa wszystko, co staje jej na drodze.*
 
-**Punkt wyboru 2** — Zamarznięci Grzesznicy
+**Punkt wyboru 2** — Zamrożeni Grzesznicy
 
-Natarcie Grzeszników na rycerza słabnie.
+Grzesznicy, którzy przed chwilą zaciekle atakowali rycerza, ruszają się coraz ociężalej.
 
-Choć nie łączy nas z rycerzem nic wspólnego...  
-pod bladym światłem z jego rykiem rozlewa się lodowata samotność.
+Choć nic nas z rycerzem nie łączy…  
+w nikłym świetle wraz z jego rykiem rozchodzi się lodowata samotność.
 
-*Czym jesteśmy w jego oczach — falą czy skałą?  
-Morze moczy nasze połki, nie dając czasu na odpowiedź.*
+*Czym jesteśmy w jego oczach, falą czy skałą?  
+Zanim zdążyliśmy rozwikłać tę zagadkę, morze zmoczyło nam kołnierze.*
 
-**Wybór 1:** Ktoś musi stanąć przy skamieniałych Grzesznikach.
+**Wybór 1:** Trzeba czuwać przy zesztywniałych Grzesznikach.
 
-*Dalej: Zamarznięci Grzesznicy (ciąg dalszy poniżej).*
+*Dalej: Zamrożeni Grzesznicy (ciąg dalszy poniżej).*
 
-**Wybór 2:** Trzeba szarżować na rycerza.
+**Wybór 2:** Trzeba zaszarżować na rycerza.
 
-*Szarża rycerza przebija wichr jak niepowstrzymana fala.  
-Samotności nie można było podzielić.*
+*W szalejącej wichurze niczym fala nadciąga kopia rycerza.  
+Samotności nie udało się podzielić.*
 
-**Zamarznięci Grzesznicy — ciąg dalszy** *(po wyborze „Ktoś musi stanąć przy skamieniałych Grzesznikach.”)*
+**Zamrożeni Grzesznicy — ciąg dalszy** *(po wyborze „Trzeba czuwać przy zesztywniałych Grzesznikach.”)*
 
-*Wybór:* Kto utrzyma pozycję obok Zamarzniętych Grzeszników?
+*Wybór:* Kto ma przy nich czuwać?
 
-*Sukces:* Ciepło Grzesznika rozpala na nowo ogień determinacji pozostałych Grzeszników.
+*Sukces:* Ciepło Grzesznika, który staje u ich boku, dodaje otuchy wszystkim Grzesznikom.
 
-W tej chwili Irene unosi swoją latarnię, zalewając rycerza światłem.  
-Płomień Iberii wskazuje nam drogę.
+W tej samej chwili uniesiona przez Irene latarnia rozbłyska i oświetla rycerza.  
+Płomień Iberii wskazuje drogę naprzód.
 
-*Nie jesteśmy sami — w przeciwieństwie do niego.  
-Więc nie musieliśmy znosić lodowatej samotności w pojedynkę.*
+*Bo w odróżnieniu od niego nie jesteśmy sami.  
+Nie musieliśmy w pojedynkę znosić lodowatej samotności.*
 
-*Porażka:* *Szarża rycerza przebija wichr jak niepowstrzymana fala.  
-Samotności nie można było podzielić.*
+*Porażka:* *W szalejącej wichurze niczym fala nadciąga kopia rycerza.  
+Samotności nie udało się podzielić.*
 
 **Punkt wyboru 3** — Ostatni Rycerz i Rosynant
 
-Rycerz dosiada dziko rżącego konia.  
-Włócznia wzniesiona, rycerz dzieli fale i pędzi przez morze.
+Rycerz dosiada wściekle rżącego konia.  
+Z uniesioną kopią pędzi przez morze, rozcinając fale.
 
-"Tak nie będziemy w stanie..."  
-"Zatrzymajcie go, proszę... choć na sekundę."
+“Tak dalej nie można.”  
+“Choćby na chwilę… zatrzymajcie go.”
 
-Irene wymierza działko ręczne w rycerza.  
-I cel, i wola falują w rytm fal.
+Irene mierzy z hand cannona w rycerza.  
+Muszka i wola kołyszą się w rytm fal.
 
-*Potrzebujemy tylko chwili.  
-Powalajcie fale.  
-Celujcie w nogi, nie we włócznię.*
+*Nie musi to trwać długo.  
+Złam fale.  
+Odbierz mu nie kopię, lecz nogi.*
 
-**Wybór 1:** Trzeba powstrzymać szarżę rycerza.
+**Wybór 1:** Trzeba zatrzymać szarżę rycerza.
 
 *Dalej: Ostatni Rycerz i Rosynant (ciąg dalszy poniżej).*
 
-**Wybór 2:** Trzeba się przyjrzeć sytuacji nieco dłużej.
+**Wybór 2:** Trzeba jeszcze trochę przyjrzeć się sytuacji.
 
-Wysokie, potężne rżenie niesie się echem.  
-Koń rycerza przestrzega przed czymś.
+Rozlega się wysokie, potężne rżenie.  
+Koń rycerza przed czymś ostrzega.
 
-**Ostatni Rycerz i Rosynant — ciąg dalszy** *(po wyborze „Trzeba powstrzymać szarżę rycerza.”)*
+**Ostatni Rycerz i Rosynant — ciąg dalszy** *(po wyborze „Trzeba zatrzymać szarżę rycerza.”)*
 
 *Wybór:* Kto zdoła powstrzymać szarżę rycerza?
 
-*Sukces:* Szaleńcza szarża rycerza na moment zwalnia, gdy Grzesznik rzuca się mu pod nogi.
+*Sukces:* Gdy Grzesznik wkracza rycerzowi w drogę, wściekła szarża na moment ustaje.
 
-Inkwizytorka natychmiast korzysta z tej krótkiej luki—  
-Oślepiający błysk wystrzeliwuje z jej ręcznego działka i rycerz spada z konia.
+Sędzia, Irene, nie przepuszcza tej szansy.  
+Hand cannon pluje ogniem, a wstrząs zrzuca rycerza z siodła.
 
 *Dalej: Ostatni Rycerz i Rosynant (ciąg dalszy poniżej).*
 
-*Porażka:* Grzesznik rzuca się prosto pod nogi Rycerza i gorzko za to płaci.
+*Porażka:* Grzesznik wkracza rycerzowi w drogę i płaci za to.
 
-*Dokądkolwiek się skręcisz, horyzont zamyka morze.  
-A tam, gdzie morze — Rycerz pędzi.  
-A pędząc, nie potrafi się zatrzymać.*
+*Dokądkolwiek skręcić, kres spojrzenia to morze.  
+Dopóki widać morze, rycerz tylko gna.  
+Dopóki gna, rycerz nie może się zatrzymać.*
 
 **Ostatni Rycerz i Rosynant — ciąg dalszy** *(po sukcesie)*
 
-Gęsty cień zbiera się pod samotnym Rycerzem.  
-Sporu spod wody dobiega szelest ciała ocierającego się o ciało.
+Pod samotnym rycerzem gęstnieje ciemny cień.  
+Rozchodzi się stamtąd szelest, odgłos ocierającej się o siebie skóry.
 
-"... Czy po to się zebrały, by pokonać rycerza?"  
-"Zebrały się zapewne, wierząc, że jest jednym z nich, aż przyszło uświadomienie..."  
-"... że rycerz jest zdrajcą wielkiej woli."
+“…Azaliż zebrały się tak tłumnie, by stawić czoła temu rycerzowi?”
 
-Rycerz odbija się od powierzchni, lecz morze gwałtownie wzbiera, by wciągnąć go z powrotem.  
-Fale sterczą wysoko, obgryzając rycerza, wlewając go z powrotem na taflę.
+“Z początku pewnie wzięły go za swojego i przyglądały mu się. Aż w końcu zrozumiały.”  
+“Że ten rycerz to zdrajca, który sprzeciwił się wielkiej woli.”
 
-Lecz on znów skacze, wznoszące fale jako stopnie.  
-Nie należy do morza.
+Gdy rycerz odbija się od tafli i wzbija w górę, morze rzuca się wściekle, by go pochwycić.  
+Fale wspinają się wysoko, kąsają rycerza, przygniatają go i ściągają w dół.
 
-*Wysoki w obliczu wielkiej woli, z podniesioną głową w wiecznym oporze.  
-Nieustępliwy Rycerz przekracza wodne góry i szarżuje na nas.*
+A jednak rycerz raz jeszcze wybija się, biorąc fale za stopnie.  
+Morze to nie jego miejsce.
 
-*Wybór:* Wysokie, potężne rżenie niesie się echem.  
-Koń rycerza przestrzega przed czymś.
+*Stawia czoło wielkiej woli, z głową dumnie uniesioną.  
+Nieugięty rycerz przebywa morze i nadciąga tutaj.*
 
-*Sukces:* Grzesznik zatrzymuje szarżę rycerza.  
-A potem... fale zaczynają hukać.
+*Wybór:* Rozlega się wysokie, potężne rżenie.  
+Koń rycerza przed czymś ostrzega.
 
-Raz, dwa, trzy...  
-Lecz inaczej niż Noc w Zaułkach, fale nie przestają przybywać.
+*Sukces:* Grzesznik zatrzymuje rycerza w pół kroku.  
+A wtedy… nadciągają fale.
 
-*Zawsze występował przeciw falom i tak wyznaczono mu na wieki.  
-Fale zawsze będą miotać morzem, aż do dnia zatonięcia rycerza.*
+Raz, drugi, trzeci.  
+Inaczej niż w Nocy w Zaułkach ten rytm nie kończy się na trzech.
 
-*Porażka:* Grzesznik rzuca się pod nogi rycerza i gorzko za to płaci.
+*Bo zawsze opierał się falom i takie jest jego przeznaczenie.  
+Fale będą bić o morze, dopóki rycerz nie zatonie.*
 
-*Rycerz jedzie pod prąd fal i dotyka lądu.  
-Ląd-dom. Kłosy, co nie wykiełkowały. Jego droga lśni—nie, jest niedościgle wysoka.*
+*Porażka:* Grzesznik wdziera się rycerzowi w drogę i płaci za to.
 
-*Na tej drodze została już tylko legenda minionych dni.  
-Nie zostanie związany, ilekroć fale na niego runą.*
+*Rycerz pod prąd fal wstępuje na ląd.  
+Lądowy dom. Kłos, który nie wyrósł. Lśniąca, nie. Najwyższa z wysokich.*
+
+*Na jego drodze została już tylko minona legenda.  
+Ileż razy by fale nie uderzały, nic go nie spęta.*
 
 **Części (anatomia):**
 
@@ -2130,193 +2133,193 @@ na koniec tury, jeżeli [Piętno Morza Otchłani] istnieje na tym etapie, nakła
 
 *Opis przy wcześniejszym spotkaniu: Szaleniec z Wybrzeża, Ślizgacz z Dna Morza.*
 
-**Wydarzenie · Iberczycy i Ægirowie - #3** (sektor 2; ścieżka 1 z 2) — *Głębia Mayors*
+**Wydarzenie · Iberyjczycy i Ægirczycy, część 3** (sektor 2; ścieżka 1 z 2) — *Głębia Mayors*
 
-Na placu wsi huczy gwar.
+Gwarny plac.
 
-Mieszkańcy, zgromadzeni wokół jednej osoby, wymierzają w nią groźby.
+Mieszkańcy zebrali się tłumnie, otoczyli jedną osobę i jej grożą.
 
-"Zły czarnoksiężnik zniknął, to czemu nieszczęście nie ustaje? Wyjaśnij!"
+“Zły czarownik zniknął, to czemu nieszczęścia się nie kończą?”
 
-"Mów prawdę! Nie mogłeś znieść blasku świetności Iberii, co?! Gdyby nie nieszczęście, które sprowadziliście, my..."
+“Gadaj prawdę! Tak was kłuł w oczy rozkwit wspaniałej Iberii? Gdyby nie katastrofa, którą na nas sprowadziliście, my byśmy…”
 
-"Ja... ja tylko... chciałem przekazać notatki badawcze..."
+“J-ja… ja tylko… chciałem dać wam wyniki badań…”
 
-"Co? Jak walczyć z morskimi potworami? A teraz chcecie nam pomagać? Wiadomość — jest za późno! Te skrawki papieru nic nam nie pomogą."
+“Jak walczyć z morskimi potworami? Nie wiem, na co nam teraz te brednie.”
 
-Miejscowi są głęboko przekonani, że nieszczęście sprowadzili tu Ægirzy.
+Tutejsi mieszkańcy są głęboko przekonani, że katastrofa przyszła tu razem z Ægirczykami.
 
-**Wybór 1:** Odwracamy się od sceny.
+**Wybór 1:** Odwrócić wzrok od tego, co się dzieje.
 
-Istnienie jako Ægir stało się już zbrodnią.
+Pochodzenie z Ægiru samo w sobie stało się już zbrodnią.
 
-Jesteśmy obcy — nie nasza sprawa wtrącać się, nie znając tego, co się tu wydarzyło.
+Jako obcy nie wiemy nawet, co kryje się za tą sprawą, by się wtrącać bez namysłu.
 
-Zanim się zdecydowaliśmy, jednostronna przemoc zaległa na Ægirianinie.
+Kiedy się wahaliśmy, na Ægirczyka spadła jednostronna przemoc.
 
-Pobiegliśmy na pomoc, lecz jego serce, już starte na miazgę... wygląda na to, że — w przeciwieństwie do rozsypanych na ziemi notatek — nie da się go już podnieść.
+Pobiegliśmy z opóźnieniem, ale jego podeptanego serca… w przeciwieństwie do rozsypanych po ziemi kartek chyba nie dało się już pozbierać.
 
-Aż do naszego odejścia samotny Ægirianin gapił się pustym wzrokiem w nic.
+Aż do naszego odejścia Ægirczyk z pustym wzrokiem stał tam sam.
 
 **Wybór 2:** Najpierw trzeba ich powstrzymać.
 
-Czuję, że tłum zwraca się ku nam.
+Spojrzenia ludzi przenoszą się na nas.
 
-"Zły czarnoksiężnik wywołał Wielką Ciszę."  
-"Udawał, że pracuje dla nas, ale w istocie pałał zazdrością o wspaniałą świetność Iberii."  
-"Nie próbujcie nas powstrzymywać, obcy."  
-"Oni też przybyli stamtąd, z tego samego morza co ów czarnoksiężnik."
+“Zły czarownik sprowadził Ciszę.”  
+“Udawał, że nam pomaga, a tak naprawdę zazdrościł Iberii jej olśniewającego rozkwitu.”  
+“Nie powstrzymuj nas, obcy.”  
+“Ci tutaj przyszli z tego samego morza co tamten czarownik.”
 
-W oczach protestujących Grzeszników widziały się wygłodzone, wytarte twarze mieszkańców.
+Grzesznicy chcieli się sprzeciwić, ale wtedy dostrzegli wygłodzonych, wyniszczonych mieszkańców.
 
-Mieszkaniec, czule tulący puste zawiniątko z tkaniny.  
-Małe dziecko, w dłoniach trzymające laskę i kapelusz o rozmiarach zbyt wielkich na jego głowę.
+Kogoś, kto czule tuli do siebie puste zawiniątko.  
+Dziecko ściskające w rękach laskę i kapelusz, zupełnie do niego niepasujące.
 
-"... Ci ludzie stracili coś drogocennego."
+“…Ci ludzie stracili coś cennego.”
 
-"A ci, którzy stracili coś drogocennego, nie widzą przed sobą nic."
+“Kto stracił coś cennego, ten nie widzi, co ma przed sobą.”
 
-"Nie podołaliby, gdyby nie musieli wylewać emocji."
+“Bo nie wytrzyma, jeśli nie wyrzuci z siebie emocji.”
 
-W ten sposób oczyszczali swój smutek.
+Oni rozładowywali smutek.
 
-W tej wielkiej katastrofie, która pochłonęła Iberię... nie dało się odczytać żadnych emocji ani zamiaru.
+Bo w tej ogromnej katastrofie, która pochłonęła Iberię… nie dało się wyczytać żadnych uczuć ani zamiarów.
 
-Więc ostrzą swoją zatratę w bezwładny gniew ku tym, którzy przyszli z tego samego morza.
+Więc ostrzą zabłąkany gniew przeciw tym, którzy przyszli z tego samego morza.
 
-"Dlatego... ktoś musi wyprostować kierunek, w który celują ich ostrza."
+“Dlatego… ktoś musi skierować to ostrze we właściwą stronę.”
 
 \<Irene?>
 
-"Odstąpcie, obywatele."
+“Odstąp, obywatelu.”
 
-"Nawet gdybyśmy uznali, że ów Ægir ma na sumieniu zbrodnie, wykonanie kary należy do jurysdykcji Inkwizycji."
+“Nawet jeśli ten człowiek zawinił, wymierzanie kary należy do Inkwizycji.”
 
-"A jeśli Ægir jest niewinny... to zwroćcie uwagę, że wasze postępowanie jest nie do zaakceptowania."
+“A jeśli jest niewinny, tym bardziej nie można tolerować tego, co robicie.”
 
-Zdawało się, że Irene zdołała zasiać w tłumie zadumę — powoli oddalali się od Ægirianina...
+Po słowach Irene tłum w zadumie odsunął się od Ægirczyka…
 
-Aż w końcu rozpłynęli się jak mgła.
+a potem rozpierzchł się i zniknął.
 
 *Dalej: ciąg dalszy poniżej.*
 
 **Ciąg dalszy wydarzenia** *(po wyborze „Najpierw trzeba ich powstrzymać.”)*
 
-"Dziękuję."
+“Dziękuję.”
 
-"... Jak widzicie, pochodzę z Ægir."
+“…Jak widać, pochodzę z Ægiru.”
 
-"Od czasów Wielkiej Ciszy poświęciłem się badaniom nad Seabornami i Piętnem Morza Otchłani, by pomóc mieszkańcom lądu."
+“Po Ciszy… prowadziłem badania nad Seabornami i Piętnem Otchłani, żeby pomóc ludziom z lądu.”
 
-"Nie wiem, gdzie podziali moi współpracownicy, ale..."
+“Nie wiem nawet, gdzie się podziali koledzy, z którymi pracowałem, ale…”
 
-"Cóż to już dziś za różnica?"
+“Teraz już sam nie wiem, po co to wszystko.”
 
-"Nie chcą mojej pomocy, to po co mi ją dawać?
+“Po co dawać im coś, czego nie chcą?”
 
-Doświadczenie z Iberii zdaje się go przygnębić.
+Wygląda na to, że stracił zapał, gdy zobaczył, co się dzieje w Iberii.
 
-**Wybór 1:** Im może na tym nie zależeć, lecz zawsze znajdzie się ktoś, kto potrzebuje pomocy.
+**Wybór 1:** Oni może tego nie chcą, ale ktoś inny może tego rozpaczliwie potrzebować.
 
-*Dalej: Iberczycy i Ægirowie - #3 (ciąg dalszy poniżej).*
+*Dalej: Iberyjczycy i Ægirczycy, część 3 (ciąg dalszy poniżej).*
 
-**Wybór 2:** Chyba lepiej wrócisz do Ægir.
+**Wybór 2:** Może lepiej wrócić do Ægiru.
 
-"Sytuacja w naszej ojczyźnie — to znaczy w Ægir — też nie wygląda najlepiej."
+“W naszych rodzinnych stronach, to znaczy w Ægirze, też nie dzieje się dobrze.”
 
-"Na razie jakoś ich powstrzymujemy, ale... wkrótce będziemy u kresu sił."
+“Na razie jakoś się bronimy… ale wkrótce dojdziemy do granic możliwości.”
 
-"Powinniśmy połączyć siły z mieszkańcami lądu... lecz przy tym stanie rzeczy to niczym marzenie."
+“Powinniśmy połączyć siły z ludźmi z lądu… ale w takich warunkach to odległe marzenie.”
 
-Spojrzał smutnym wzrokiem na swoje notatki badawcze.
+Popatrzył smutno na swoje wyniki badań.
 
-"Chyba będę musiał... poszukać drogi powrotnej do Ægir."
+“Muszę… poszukać sposobu, żeby wrócić do Ægiru.”
 
-"Choć to kruche, wciąż tęsknię za bezpiecznym domem w ojczyźnie."
+“Choć tam niebezpiecznie, tęsknię za spokojnym domem w rodzinnych stronach.”
 
-Ægirianin, tuląc notatki do piersi, odszedł gdzieś chwiejnym krokiem.
+Schowawszy wyniki badań za pazuchę, Ægirczyk powlókł się gdzieś przed siebie.
 
-**Iberczycy i Ægirowie - #3 — ciąg dalszy** *(po wyborze „Im może na tym nie zależeć, lecz zawsze znajdzie się ktoś, kto potrzebuje pomocy.”)*
+**Iberyjczycy i Ægirczycy, część 3 — ciąg dalszy** *(po wyborze „Oni może tego nie chcą, ale ktoś inny może tego rozpaczliwie potrzebować.”)*
 
-Im może na tym nie zależeć, lecz zawsze znajdzie się ktoś, kto potrzebuje pomocy.
+Oni może tego nie chcą, ale ktoś inny może tego rozpaczliwie potrzebować.
 
-*Wybór:* Kto zabierze głos?
+*Wybór:* Który Grzesznik wystąpi?
 
-*Sukces:* "... Możliwe. Może po prostu różnili się pragnienia."
+*Sukces:* “…Rzeczywiście. Może po prostu chcieli czegoś innego.”
 
-"Muszę podchodzić ostrożniej. I... kierunek badań... chyba nieco inaczej. '
+“Muszę podejść do tego cierpliwiej. A kierunek badań… też lepiej będzie nieco zmienić.”
 
-"Może szukać sposobu, by odbudować ziemię, którą wyniszczyła sól."
+“Choćby szukać sposobu, jak odzyskać ziemię zniszczoną przez sól…”
 
-"Ach, jeśli wybieracie się w morze, przyjmiecie to?"
+“Ach, jeśli wybieracie się na morze, czy moglibyście to wziąć?”
 
-"To notatki badawcze zbierane latami o Morskich Postrachach. Weźcie je; wam, może, znajdą większe zastosowanie niż mnie czy mieszkańcom lądu."
+“To materiały z moich wieloletnich badań nad Sea Terrorami. Na razie ani mnie, ani ludziom z lądu na nic się nie zdadzą, więc niech wam posłużą.”
 
-Po wręczeniu notatek Ægir odchodzi, z ulgą na twarzy.
+Oddawszy nam materiały, ruszył gdzieś przed siebie z wyraźną ulgą na twarzy.
 
-*Porażka:* "Być może."
+*Porażka:* “Może i tak.”
 
-"Ale... groźba morza nie zniknie, bo odwrócicie od niej wzrok."
+“Ale… zagrożenie z morza nie zniknie.”
 
-"Nie wolno jej lekceważyć, choćby na razie jej tu nie było."
+“Nie można go od siebie odsuwać tylko dlatego, że nie widać go tuż przed oczami.”
 
-"Ægir ściśle przytula do piersi notatki badawcze i odchodzi, postanowiony."
+Przyciskając materiały do piersi, ruszył gdzieś przed siebie z zaciętym wyrazem twarzy.
 
-**Wydarzenie · Wspaniała Przeszłość Iberii** (sektor 2; ścieżka 2 z 2) — *Głębia Mayors*
+**Wydarzenie · Dawna świetność Iberii** (sektor 2; ścieżka 2 z 2) — *Głębia Mayors*
 
-Napotykamy jaskinię, w której spoczywają wraki statków i złote skarby naniesione przez fale.
+Jaskinia, w której spoczywają szczątki statków i lśniące złotem skarby.
 
-Rozmaite obce posągi i lśniące złote monety...
+Od posągów o obcych kształtach po błyszczące złote monety.
 
-Pełno tu nagromadzonych kosztowności.
+Pełno tu rzeczy, które wyglądają na cenne.
 
-"Hej, zapiski mówią, że to statek żeglujący po całej Terra."
+“Tu jest zapisane, że to był statek, który żeglował po całej Terze…?”
 
-"Chyba okręt podboju zbudowany w złotym wieku Iberii."
+“To chyba okręt zdobywców zbudowany w złotym wieku Iberii.”
 
-"O, tu jest napisane, że to złoty puchar wykonany w Sargon."
+“A to… złoty puchar z Sargonu, tak tu napisano.”
 
-"Flota ze strzelistymi żaglami, niezrównana technika... i chciwość króla — oto rezultat."
+“Flota pod wysoko wzniesionymi żaglami. Technika, która rozwijała się jak nigdzie indziej… i do tego chciwość króla. Oto rezultat.”
 
-"Dziś to... chwała, którą ledwo zdołamy odzyskać."
+“Dziś… tę chwałę ledwo da się odzyskać.”
 
-Na zewnątrz byłyby bezcenne, lecz nic z tego nie wygląda na użyteczne w obecnej sytuacji.
+Gdzie indziej te rzeczy byłyby może coś warte, ale nie widać niczego, co przydałoby się nam teraz.
 
-Czy przyjrzeć się jeszcze raz, na wszelki wypadek?
+Poszukać jeszcze trochę?
 
-**Wybór 1:** To wystarczy. Ruszamy dalej.
+**Wybór 1:** Przestać szukać i iść gdzie indziej.
 
-Wygląda na to, że przyglądaliśmy się już wystarczająco.
+Chyba już dość się naszukaliśmy.
 
-**Wybór 2:** Przyglądamy się dłużej.
+**Wybór 2:** Poszukać jeszcze trochę.
 
-*Dalej: Wspaniała Przeszłość Iberii (ciąg dalszy poniżej).*
+*Dalej: Dawna świetność Iberii (ciąg dalszy poniżej).*
 
-**Wspaniała Przeszłość Iberii — ciąg dalszy** *(po wyborze „Przyglądamy się dłużej.”)*
+**Dawna świetność Iberii — ciąg dalszy** *(po wyborze „Poszukać jeszcze trochę.”)*
 
-*Wybór:* Kto wyjdzie naprzód?
+*Wybór:* Który Grzesznik się zgłosi?
 
-*Sukces:* Grzesznik wygrzebał ze znoszonej torby złoty kompas.
+*Sukces:* W starej torbie Grzesznik znajduje złoty kompas.
 
-Napis na kompasie wskazuje, że to artefakt z czasów wielkich ekspedycji, w który tkwi dziwna moc.
+Według napisu to pamiątka z epoki Wielkiej Ekspansji i rzeczywiście bije od niej dziwna moc.
 
-"Jak ten artefakt mógł przetrwać tak nietknięty...?"
+“Trudno o tak dobrze zachowany zabytek…”
 
-"To miejsce jest jedynie mostem, złożonym z rzeczy wyrwanych z nieświadomości zbiorowej, najbardziej pasujących do głębin."
+“To miejsce jest jedynie mostem, który Kierownik Dante zbudował z tego, co w zbiorowej nieświadomości i jej wyobrażeniach współbrzmi z obrazami duszy.”
 
-"Może istnieć gdzieś naprawdę, ale jednocześnie może nie być rzeczywiste."
+“To może gdzieś istnieć, a zarazem może nie być rzeczywiste.”
 
-Irene wpatruje się w kompas, kusząc się...
+Irene wpatrywała się w kompas z wyraźną chęcią…
 
-... po czym odwraca głowę, jakby pogodziła się z tym, że artefakt nie jest prawdziwy.
+ale wkrótce, pogodzona z tym, że to nie prawdziwy zabytek, odwróciła wzrok.
 
-*Porażka:* Grzesznik przetrząsał okolicę przez chwilę, ale nic to nie dało.
+*Porażka:* Grzesznik przeszukuje torbę dłuższą chwilę, ale nic ciekawego nie znajduje.
 
-"Coś... chyba nic tu więcej nie znajdziemy."
+“No… chyba nic więcej tu nie ma.”
 
-"Najlepiej wyruszać, póki słonko nie zajdzie."
+“Czas już stąd ruszać, zda się.”
 
-Postanowiliśmy ruszać dalej.
+Za radą Grzeszników pospiesznie ruszyliśmy gdzie indziej.
 
 **Spotkanie 4 · Walka z Anomalią** (sektor 3; ścieżka 1 z 3) — *Głębia Mayors*
 
@@ -2348,263 +2351,260 @@ Postanowiliśmy ruszać dalej.
 
 *Opis przy wcześniejszym spotkaniu: Szaleniec z Wybrzeża (wariant 2), Ślizgacz z Dna Morza (wariant 2), Żniwiarz z Zatoki (wariant 4), Fundator z Głębin, Miotacz z Głębin.*
 
-**Wydarzenie · Opowieść o latarnikach i Wielkiej Ciszy — #3** (sektor 5; ścieżka 1 z 3) — *Głębia Mayors*
+**Wydarzenie · Opowieść o latarnikach i ciszy (Wielkim Milczeniu), część 3** (sektor 5; ścieżka 1 z 3) — *Głębia Mayors*
 
-Na stromym, nadmorskim klifie...
+Na stromym nadmorskim urwisku.
 
-Starzec wpatruje się w daleki ocean przez porywisty wiatr.
+Pośród gwałtownych fal jakiś starzec wpatruje się w dalekie morze.
 
-**Wybór 1:** Podchodzimy bliżej.
+**Wybór 1:** Podejść bliżej.
 
-Zapytaliśmy starca, co tu robi; obrócił się i otworzył usta z radosnym śmiechem.
+Kiedy zapytaliśmy, co tu robi, starzec się odwrócił, roześmiał pogodnie i przemówił.
 
-"Kiedyś byłem latarnikiem. Niosłem światło Oka Iberii na ciemne morze."
+“Ja… byłem kiedyś latarnikiem, który oczami Iberii oświetlał morze.”
 
-"Więc teraz przypatruję się morzu i latarni poza hukiem fal."
+“Więc patrzę na latarnię, która stoi za tymi falami.”
 
 *Dalej: ciąg dalszy poniżej.*
 
-**Wybór 2:** Oddalamy się.
+**Wybór 2:** Odejść gdzie indziej.
 
-Odeszliśmy, zostawiając starca.
+Zostawiliśmy starca i poszliśmy gdzie indziej.
 
-Gdy się obejrzałem, na klifie nie było już śladu starca.
+Kiedy na chwilę się obejrzałem, na urwisku nie było już starca; nie wiem, kiedy zniknął.
 
-**Ciąg dalszy wydarzenia** *(po wyborze „Podchodzimy bliżej.”)*
+**Ciąg dalszy wydarzenia** *(po wyborze „Podejść bliżej.”)*
 
-W stronę, którą wskazuje starzec, nie widać żadnej latarni.
+Tam, gdzie wskazuje starzec, nie widać żadnej latarni.
 
-Jedynie wysokie fale co chwilę uderzają o klif.
+Tylko wysokie fale raz po raz biją o urwisko.
 
-"Bardzo tęsknię za tamtymi dniami, gdy jaśnieje oświetlałem ogromny ocean."
+“Bardzo tęsknię za czasami, kiedy jasno oświetlałem to szerokie morze.”
 
-"Gdy Wielka Cisza przyszła i minęła, Iberia stała się zbyt... cicha, zbyt ciemna."
+“Od kiedy przeszła Cisza, w Iberii jest… tak pusto i ciemno.”
 
-Starzec maca klucz w dłoni, patrząc na morze pełne tęsknoty.
+Starzec obracał w palcach klucz, który trzymał w dłoni, i z żalem patrzył na morze.
 
-**Wybór 1:** Rzec starcowi, by odszedł od klifu; to niebezpieczne.
+**Wybór 1:** Powiedzieć, że tu niebezpiecznie, i namówić go do zejścia.
 
-"He he he..."
+“He, he, he…”
 
-"Nie martw się tak. Latarnia wznosiła się jeszcze wyżej niż ten klif."
+“Nie martwcie się tak. Latarnia była jeszcze wyższa niż to urwisko.”
 
-"Dla latarnika taka wysokość to nic."
+“Dla latarnika takie urwisko to nic.”
 
-"No ale... tak, tak. Dzień się robi ciemny; chyba czas wracać."
+“Ale… no tak… ściemniło się, czas już wracać.”
 
-"Cudownej podróży, przyjaciele."
+“Wam też życzę udanej podróży.”
 
-Gdy po pożegnaniu ze starcem schodziliśmy z klifu, zza pleców dobiegł nas szum fal.
+Kiedy pożegnaliśmy się ze starcem i zeszliśmy z urwiska, za plecami usłyszałem szum fal.
 
-Na klifie nie było już śladu starca.
+Na urwisku nie było już starca.
 
-**Wybór 2:** Pytamy, czy ów klucz należał do latarni.
+**Wybór 2:** Zapytać, czy to klucz od latarni.
 
-*Dalej: Opowieść o latarnikach i Wielkiej Ciszy — #3 (ciąg dalszy poniżej).*
+*Dalej: Opowieść o latarnikach i ciszy (Wielkim Milczeniu), część 3 (ciąg dalszy poniżej).*
 
-**Opowieść o latarnikach i Wielkiej Ciszy — #3 — ciąg dalszy** *(po wyborze „Pytamy, czy ów klucz należał do latarni.”)*
+**Opowieść o latarnikach i ciszy (Wielkim Milczeniu), część 3 — ciąg dalszy** *(po wyborze „Zapytać, czy to klucz od latarni.”)*
 
-*Sukces:* "... To ostatni dowód w tym świecie, że to światło naprawdę istniało tam, na morzu."
+*Sukces:* “…Oto ostatni dowód, że tamto światło naprawdę istniało na tym morzu.”
 
-"Stróż latarni zawsze nosił przy sobie trzy klucze — jednym otwierał drzwi, drugim wysyłał rozkazy, a trzecim rozświetlał morze."
+“Latarnik zawsze musiał nosić przy sobie trzy klucze. Pierwszym otwierał drzwi, drugim wysyłał wiadomości, trzecim zapalał światło.”
 
-"Teraz żadnego z tych zadań już nie spełnią."
+“Ale teraz żaden z nich już niczego nie zdziała.”
 
-"... Weźcie."
+“…Weźcie go.”
 
-"Nie wiem, dokąd zmierzacie, ale może jeden z tych kluczy się przyda."
+“Nie wiem, dokąd zmierzacie, ale może przyjdzie dzień, kiedy jeden z trzech kluczy się przyda.”
 
-Chcieliśmy odmówić, lecz starzec uparcie wciskał mi klucz w dłoń.
+Próbowałem odmówić, ale starzec uparcie wcisnął mi klucz do ręki.
 
-"Pamiętajcie."
+“Pamiętajcie, że stała tu latarnia.”
 
-"Pamiętajcie, że tu kiedyś stała latarnia. Że morze nie zawsze było ciemne."
+“Że morze… nie zawsze było tylko ciemne.”
 
-Gdy schodziliśmy ze skalnego urwiska po pożegnaniu ze starcem, od tyłu dobiegł huk rozbijających się fal.
+Kiedy pożegnaliśmy się ze starcem i zeszliśmy z urwiska, za plecami usłyszałem szum fal.
 
-Na urwisku starca już nie było.
+Na urwisku nie było już starca.
 
-*Porażka:* "... To ostatni dowód w tym świecie, że to światło naprawdę istniało tam, na morzu."
+*Porażka:* “…Oto ostatni dowód, że tamto światło naprawdę istniało na tym morzu.”
 
-"Hehe... nie musicie aż tak zasłuchiwać się w gadanie starego człowieka."
+“He, he… Nie musicie aż tak udawać zainteresowania.”
 
-"Po twarzach widzę, że ani wam to nie ciekawe, ani zbędne."
+“Na twarzach macie wypisane, że nic was to nie obchodzi.”
 
-"Zmierzcha. Raczcie wracać, dokąd trzeba."
+“Ściemniło się. Idźcie już.”
 
-Gdy schodziliśmy ze skalnego urwiska po pożegnaniu ze starcem, od tyłu dobiegł huk rozbijających się fal.
+Kiedy pożegnaliśmy się ze starcem i zeszliśmy z urwiska, za plecami usłyszałem szum fal.  
+Na urwisku nie było już starca.
 
-Na urwisku starca już nie było.
+**Wydarzenie · Kościół Głębin rozdaje głodnym jedzenie z Sea Terrorów pod pozorem pomocy, by zmienić Iberyjczyków w Sea Terrory** (sektor 5; ścieżka 2 z 3) — *Głębia Mayors*
 
-**Wydarzenie · Kościół Głębin rozdaje tu jedzenie z Morskich Postrachów pod przykrywką pomocy, by zamienić Iberczyków w Morskie Postrachy** (sektor 5; ścieżka 2 z 3) — *Głębia Mayors*
+Przed obskurnym budynkiem mnóstwo ludzi stoi w kolejce i na coś czeka.
 
-Przed naprężonym budynkiem ustawia się długa kolej ludzi.
+W środku zakapturzone postacie coś rozdają wchodzącym.
 
-W środku ludzie w kapturach wręczają przybywającym coś z sobie znanych rzeczy.
+“Wszystko to dzięki łasce morza.”
 
-"To wszystko dzięki łasce oceanu."
+“Ależ nie ma za co. Proszę chociaż tutaj zaspokoić głód… Hm?”
 
-"Nie, nie. Chcemy tylko pomóc zapełnić wasze puste brzuchy... hm?"
+“Nie znam państwa. Z wyglądu przybyli państwo z daleka; proszę, zapraszamy do środka.”
 
-"Nie widzieliśmy was tu wcześniej. Wyglądacie na przybyłych z daleka — proszę, wejdźcie."
+“To nowi goście, więc proszę wszystkich o wyrozumiałość.”
 
-"Jako nowym, prosimy wszystkich o wyrozumiałość."
+Zakapturzeni wprowadzili nas do środka.
 
-Ludzie w kapturach wlekli nas do środka.
+“Nie mamy wiele do zaoferowania… ale to chociaż trochę zaspokoi głód.”
 
-"Niewiele mamy, lecz... to powinno choć trochę zapełnić głód."
+Suszona ryba… Amiya i Irene mówią, że to podobno łuskowiec.
 
-Suszona ryba... Według Amiyi i Ireny to chyba jedzenie nazywane łuskozwierzem.
+**Wybór 1:** Oddać jedzenie innym.
 
-**Wybór 1:** Ustępujemy miejsca innym.
+Czując obok głodne spojrzenia, po cichu oddałem jedzenie sąsiadowi.
 
-Z boków czuć głodne spojrzenia, więc cicho oddajemy jedzenie sąsiadującemu człowiekowi.
+Ten od razu łapczywie zaczął rwać suszoną strawę, jakby nie jadł od kilku dni.
 
-Nim chwilę minęła, zaczął rzucać w siebie suszone kawałki, jakby kilka dni nie jadł.
+Jeśli nie zwolni, rozchoruje się…
 
-Bez zwolnienia tempa dostanie choroby żołądka...
+Nie mieliśmy powodu dłużej tam zostawać, więc wyszliśmy.
 
-Nie mamy powodu, by tu zostawać; wyszliśmy na zewnątrz.
+W tej chwili poczułem, że zakapturzone postacie kierują na nas wzrok…
 
-W tej chwili poczułem na karku spojrzenie — jakby ludzie w kapturach wpatrywali się w nas, gdy odchodziliśmy...
+ale w panującym zamieszaniu udało się nam wymknąć.
 
-ale udało nam się przyspieszyć kroku i zniknąć.
+**Wybór 2:** Ukradkiem schować i udawać, że zjedliśmy.
 
-**Wybór 2:** Wsuwamy je do torby i udajemy, że zjedliśmy.
+*Dalej: Kościół Głębin rozdaje głodnym jedzenie z Sea Terrorów pod pozorem pomocy, by zmienić Iberyjczyków w Sea Terrory (ciąg dalszy poniżej).*
 
-*Dalej: Kościół Głębin rozdaje tu jedzenie z Morskich Postrachów pod przykrywką pomocy, by zamienić Iberczyków w Morskie Postrachy (ciąg dalszy poniżej).*
+**Kościół Głębin rozdaje głodnym jedzenie z Sea Terrorów pod pozorem pomocy, by zmienić Iberyjczyków w Sea Terrory — ciąg dalszy** *(po wyborze „Ukradkiem schować i udawać, że zjedliśmy.”)*
 
-**Kościół Głębin rozdaje tu jedzenie z Morskich Postrachów pod przykrywką pomocy, by zamienić Iberczyków w Morskie Postrachy — ciąg dalszy** *(po wyborze „Wsuwamy je do torby i udajemy, że zjedliśmy.”)*
+*Wybór:* Który Grzesznik się zgłosi?
 
-*Wybór:* Kto wyjdzie naprzód?
+*Sukces:* “Cieszę się, że smakowało.”
 
-*Sukces:* "Cieszę się, że posmakowaliście."
+“Ale… ciekawe, czy naprawdę państwo zjedli.”
 
-"Ale... ciekawi mnie, czy naprawdę dobrze wam smakowało."
+Grzesznik spokojnie odpowiada, że smak był co prawda osobliwy, ale bardzo nam smakowało.
 
-Grzesznik spokojnie odparł: smak był wprawdzie osobliwy, ale bardzo nam smakowało.
+Wtedy ten, który nas poczęstował, porzucił podejrzenia i się odwrócił.
 
-Wtedy gospodarz zdaje się zrzucać podejrzenia i odwraca głowę.
+“Miło mi, że przypadło państwu do gustu.”
 
-"Bardzo mnie cieszy, że smakowało."
+“Następnym razem dam więcej.”
 
-"Zapraszamy znowu, wtedy poczęstujemy was więcej."
+Nie mieliśmy powodu dłużej tam zostawać, więc wyszliśmy.  
+W tej chwili poczułem, że zakapturzone postacie kierują na nas wzrok…  
+ale w panującym zamieszaniu udało się nam wymknąć.
 
-Nie było powodu, by dłużej tu trwać, więc wyszliśmy na zewnątrz.
+*Porażka:* “Cieszę się, że smakowało.”
 
-W tej chwili poczułem na potylicy ukłucie, jakby ludzie w kapturach wpatrywali się w nas na odchodnym...
+“Ale… ciekawe, czy naprawdę państwo zjedli.”
 
-... lecz przyspieszyliśmy kroku i zniknęliśmy.
+Grzesznik pospiesznie zapewnia, że smak był co prawda osobliwy, ale bardzo nam smakowało.
 
-*Porażka:* "Cieszę się, że posmakowaliście."
+Ten, który nas poczęstował, już niby porzucił podejrzenia i się odwrócił, gdy nagle…
 
-"Ale... ciekawi mnie, czy naprawdę dobrze wam smakowało."
+“…Najwyraźniej jednak nie przypadło państwu do gustu.”
 
-Grzesznik natychmiast odparł: smak był wprawdzie osobliwy, ale bardzo nam smakowało.
+“Schowali to państwo, zamiast zjeść.”
 
-Wtedy gospodarz zdaje się zrzucać podejrzenia i odwraca głowę...
+Wzrok zakapturzonych postaci, a za nimi całego tłumu, zwraca się ku nam.
 
-"... Widzę, że jednak nie posmakowaliście."
+Ta upiorna atmosfera zmroziła nas tylko na chwilę.
 
-"Ukryliście jedzenie, zamiast je zjeść."
-
-Wszystkie spojrzenia — także tych w kapturach — obracają się ku nam.
-
-Zamarliśmy na moment w tej upiornej atmosferze...
-
-... lecz gdy ludzie w kapturach ruszyli pędem w naszą stronę, prędko wycofaliśmy się z miejsca.
+Zakapturzeni dobyli noży i rzucili się na nas, a my czym prędzej czmychnęliśmy.
 
 **Wydarzenie** (sektor 5; ścieżka 3 z 3) — *Głębia Mayors*
 
-Wiatr morski wieje między śnieżnobiałymi budynkami.
+Między śnieżnobiałymi budynkami, przez które wieje morski wiatr.
 
-Ktoś trzyma rozświetloną lampę i rozgląda się wokół, rozświetlając góry ciał morskich potworów.
+Na górze trupów morskich potworów ktoś stoi z uniesioną latarnią i rozgląda się wokół.
 
-Sądząc po niemal identycznym ubiorze co Irene... on też pewnie jest Inkwizytorem.
+Sądząc po stroju podobnym do stroju Irene… to też sędzia.
 
-"Czemu cywile zostali na pierwszej linii?"
+“Czemu na pierwszej linii zostali cywile?”
 
-**Wybór 1:** Inkwizytor prowadzi naszą ewakuację.
+**Wybór 1:** Sędzia wyprowadza nas w bezpieczne miejsce.
 
 *Dalej: ciąg dalszy poniżej.*
 
-**Wybór 2:** Przybyliśmy, by pomóc Inkwizytorom.
+**Wybór 2:** Przyszliśmy pomóc sędziom.
 
-"Doceniam intencję."
+“Dziękuję za dobre chęci.”
 
-"Rolą cywila jest powrót w dobrym zdrowiu i przyczynienie się do odrodzenia Iberii."
+“Zadaniem obywateli jest wrócić cało i pomóc w odrodzeniu Iberii.”
 
-"Nie musicie poświęcać się na pierwszej linii, by powstrzymać samo morze... bo to rola nas, Inkwizytorów.
+“Tu, na pierwszej linii, odpieranie najazdu morza… to sprawa dla nas, sędziów, którzy przysięgli oddać ojczyźnie wszystko.”
 
-Powiedziawszy to, Inkwizytor błyskawicznie ewakuował nas stąd.
+Po tych słowach sędzia szybko odprowadził nas w bezpieczne miejsce.
 
-**Ciąg dalszy wydarzenia** *(po wyborze „Inkwizytor prowadzi naszą ewakuację.”)*
+**Ciąg dalszy wydarzenia** *(po wyborze „Sędzia wyprowadza nas w bezpieczne miejsce.”)*
 
-*Wybór:* Kto wyjdzie naprzód?
+*Wybór:* Który Grzesznik się zgłosi?
 
-*Sukces:* "Ach... to Inkwizytor prowadzi was na ewakuację."
+*Sukces:* “Aha… Sędzia wyprowadzała was w bezpieczne miejsce.”
 
-"Wyglądacie na nowo przybyłych, Inkwizytorze. Nie zwalniajcie tempa."
+“Widzę, że niedawno zostałaś sędzią. Wytrwaj jeszcze trochę.”
 
-"... A, prośba jedna."
+“…Ach, jeszcze jedna prośba.”
 
-"Zaniesiecie tę latarnię do Inkwizycji?"
+“Zaniesiesz tę latarnię do Inkwizycji?”
 
-"Przekażcie, że był Inkwizytor, który przeszedł przez mgły, przez trudności, i... ostatecznie oddał swój los za kraj."
+“Przekaż im, że pewien sędzia rozwiewał mgłę, przedzierał się przez trudy… i oddał swój los ojczyźnie.”
 
-Jasna i ciepła latarnia.
+Jasna, ciepła latarnia.
 
-To zapewne ten płomień, o który Inkwizytorzy Iberii walczą z oceanem.
+Iberyjscy sędziowie chyba właśnie po to stawiają czoła morzu, by ten płomień nie zgasł.
 
-Bierzemy małą, lecz ciężką latarnię i ruszamy dalej.
+Wzięliśmy małą, lecz ciężką latarnię i ruszyliśmy dalej.
 
-*Porażka:* "Nie kojarzę tej twarzy."
+*Porażka:* “Nie znam tej twarzy.”
 
-"Nie wiem, skąd wzięliście się w stroju Inkwizytora, ale... prędko stąd uciekajcie."
+“Nie wiem, skąd ta panna wzięła strój sędziego… ale na razie uciekajcie stąd.”
 
-"Rolą cywila jest wrócić cało i przyczynić się do odbudowy Iberii."
+“Zadaniem obywateli jest wrócić cało i pomóc w odrodzeniu Iberii.”
 
-"Na najświeższym froncie, gdzie blokuje się inwazję morza, w zupełności wystarczą my Inkwizytorzy, którzy oddalismy wszystko dla kraju."
+“Tu, na pierwszej linii, odpieranie najazdu morza… to sprawa dla nas, sędziów, którzy przysięgli oddać ojczyźnie wszystko.”
 
-Inkwizytor po tych słowach prędko przeprowadził nas w bezpieczne miejsce.
+Po tych słowach sędzia szybko odprowadził nas w bezpieczne miejsce.
 
 **Wydarzenie** (sektor 6) — *Głębia Mayors*
 
-W centrum arki, która zdaje się uosabiać Miasto,
+Środek arki, która zdaje się wyobrażać Miasto.
 
-w tym miejscu, gdzie wiruje olśniewające światło... pewnie znajduje się Mayors.
+Tam, gdzie faluje oślepiające światło… jest pewnie Mayors.
 
-"Zróbmy tu krótką przerwę."
+“…Odpocznijmy chwilę.”
 
-"Wszystko w porządku, Doktorze?"
+“Wszystko w porządku, Doktorze?”
 
-"Wystarczy, że odpocznę chwilę... i będzie dobrze..."
+“Chwila odpoczynku… i chyba będzie dobrze…”
 
-"Fufu... Jeśli nie zadbasz o kondycję, pani Amiya będzie musiała nosić Pana na plecach."
+“Hi, hi… Bez treningu kondycji może się skończyć tym, że panna Amiya będzie Doktora nosić na plecach.”
 
-"Tak dobrze... kiedy wrócimy, będę ćwiczył, jak radziła Kal'tsit."
+“Jak wrócimy… trzeba będzie wziąć się za ćwiczenia, tak jak mówi Kal’tsit.”
 
-"Hmph. Wykonawczy Kierowniku, gdyby do tego doszło, może Pan polegać na moich plecach."
+“Hm. W razie czego to ja poniosę Kierownika na plecach.”
 
 \<Nie trzeba.>
 
-Może bliskość wizji utopii Mayors i centrum światła coś zmieniła...
+Może dlatego, że zbliżyliśmy się do krainy, o której marzyła Mayors, do środka światła…
 
-Seaborni wokół nas jedynie rzucali nam spojrzenie, nie atakując, i przepływali obok.
+krążące Seaborny tylko przyglądały się nam, rannym, i mijały nas, nie atakując.
 
-W ich spojrzeniu... coś jakby troska; Grzesznicy w większości odwracali wzrok z dziwnym poczuciem.
+Te spojrzenia… wydawały się niemal zatroskane, więc większość Grzeszników z niewyraźną miną odwracała od nich wzrok.
 
-"Czuję... smutek, żal... może to zaprzeczenia całego czasu, jaki spędziła na rozdrapywaniu tego."
+“Czuję smutek… żal… może nawet wyparcie się całego czasu, który spędziła na rozterkach.”
 
-"Czy w ogóle zdołamy sprowadzić panią Mayors z powrotem?"
+“Czy pani Mayors zdoła wrócić?”
 
-\<Sprawimy, że wróci. Przecież po to tu weszliśmy.>
+\<Musimy sprawić, żeby wróciła. Po to tu weszliśmy.>
 
-\<Odpocznijmy chwilę i ruszajmy.>
+\<Odpocznijmy jeszcze chwilę i ruszamy.>
 
-**Wybór 1:** Chwila na zebranie się w garść, potem ruszamy.
+**Wybór 1:** Doprowadzić się do porządku i ruszyć dalej.
 
-Po wystarczającym odpoczynku kontynuujemy marsz ku refraktowemu światłu.
+Odpoczęliśmy, ile trzeba, i ruszyliśmy dalej, za załamane światło.
 
 **Spotkanie 9 · Walka z bossem** (sektor 7) — *Głębia Mayors*
 
@@ -2636,103 +2636,107 @@ Po wystarczającym odpoczynku kontynuujemy marsz ku refraktowemu światłu.
 
 *Zapowiedź pojawia się w walce, zanim wydarzenie się zacznie.*
 
-**Punkt wyboru 1** — Mayors, Tęskniący Rozbitek — pierwsze Zdarzenie Wyboru
+**Punkt wyboru 1** — Mayors, Tęskniący Rozbitek: pierwszy wybór
 
-Rozpacz, której doświadczyła Mayors.
+*Zapowiedź:* Tekst nieużywany
 
-Obrzydzenie wobec złej woli ludzi.
+Rozpacz, której doznała Mayors.
 
-I nadzieja na światło odnalezione między nimi.
+Odraza do ludzkiej złej woli.
 
-Niezliczone emocje i wspomnienia wynurzają się na powierzchnię głębi Amiyi, po czym znikają pod nią.
+I nadzieja na światło, które dostrzegła pośród tego wszystkiego.
 
-A te wszystkie myśli, które przywołała Amiya, sączą się też do mnie bez filtrów.
+Mnóstwo uczuć i wspomnień wypływa na powierzchnię wyobrażeń Amiyi, by znów opaść na dno.
 
-"... Grzechy, które ludzie popełnili, nie znikną."
+A wszystkie myśli, które przywołała Amiya, bez żadnego filtra przenikają także do mnie.
 
-"Zła wola, którą nosi ludzkość, też będzie się rozprzestrzeniać bez końca."
+“…Grzechy, które popełnili ludzie, nie znikną.”
 
-"Lecz fale, które pani Mayors chce przywołać, by je zgasić..."
+“Zła wola, którą nosi w sobie ludzkość, też będzie się szerzyć bez końca.”
 
-"... połkną ludzkość, cywilizację... i miasto, z którego pochodzicie."
+“Ale fala, którą pani Mayors chce sprowadzić, by ją zgasić…”
 
-"Uważam... że tak nie może być."
+“pochłonie ludzkość, cywilizację… i Miasto, z którego przybyliście.”
 
-"Chyba że Dante i ludzie z Limbus Company tak sobie życzą."
+“Ja… uważam, że tak nie może być.”
 
-To nie to samo, co wtedy, gdy wydobywałem E.G.O.
+“Na pewno nie, dopóki nie zechce tego pan Dante i wszyscy z Limbus Company.”
 
-Zamiast światła przed nami zapada drobny cień mroku.
+To nie to samo, co wtedy, gdy wyłowiłem E.G.O.
 
-**Wybór 1:** Wyciągamy rękę w mrok.
+Przed oczami zamiast światła zalega mały mrok.
 
-Dziwna moc przepływa przeze mnie, po czym rozlewa się ku Grzesznikom.
+**Wybór 1:** Sięgnąć ręką w mrok.
 
-**Punkt wyboru 2** — Mayors, Tęskniący Rozbitek — drugie Zdarzenie Wyboru
+Tajemnicza moc przechodzi przeze mnie jak przez przystanek i rozchodzi się ku Grzesznikom.
 
-Fale porwały okna na przeszłość Mayors, rychło pożerając je z pola widzenia.
+**Punkt wyboru 2** — Mayors, Tęskniący Rozbitek: drugi wybór
 
-Wygląda to niemal tak, jakby Mayors i Loch Umysłu — nie, ocean sam w sobie — zlewały się w jedno.
+*Zapowiedź:* Tekst nieużywany
 
-"Większość Zniekształconych, które spotkała drużyna autobusu, przybrała formę ogólnie pojętej 'istoty żywej'."
+Wewnątrz lochu wyobrażeń fale porywają i zmywają kilka widoków, które wyglądały na przeszłość Mayors.
 
-"Lecz nie ma nic, co powstrzymałoby formę Zniekształconego przed przełamaniem tej granicy — kształt może być dowolny, według pragnień jednostki."
+Zupełnie jakby… Mayors i loch wyobrażeń, nie, jakby morze stapiało się w jedno.
 
-"Jeśli jej Zniekształcenie będzie się dalej pogłębiać... może w końcu skorodować tę samą przestrzeń, w której stoimy."
+“Większość Zniekształceń, na które się natknęliśmy, miała postać ‘żywych istot’.”
 
-Gdy łapaliśmy oddech, z drżącej głębi potoczyło się na ziemię kilka małych maszyn.
+“Jednak postać Zniekształcenia może być dowolnie różna, zależnie od pragnień danej osoby.”
 
-Chyba te tajemnicze maszyny z domu Mayors, które widzieliśmy, prześwitując jej wspomnienia.
+“Jeśli Zniekształcenie jeszcze się pogłębi… może zacząć pochłaniać samą tę przestrzeń.”
 
-Maszyny wciąż głośno buczały, jakby fale je połamały...
+Gdy na chwilę łapaliśmy oddech, z jednego z rozedrganych wyobrażeń sturlało się kilka dziwnych maszyn na kółkach.
 
-Na gniazdach po bokach maszyn widziały się rozmaite przyrządy.
+Wyglądały jak te tajemnicze urządzenia, które we wspomnieniach, w które zajrzeliśmy, jeździły po podłodze w domu Mayors.
 
-"Choć wyglądają drogo... to w jakiej obfitości."
+Może zepsuły się, porwane przez fale, bo cały czas buczały…
 
-"No wiecie. Może jest jak ci Fikserzy, co to oszaleli na punkcie kupowania każdego nowego sprzętu prosto z Warsztatu."
+a w gniazdach na ich bokach tkwiły różne przyrządy.
 
-"He, pod maszyną jest napisane... Pomocnik."
+“Choć to maszyny z pozoru niemało warte… jest ich zaiste sporo.”
 
-"Struktura dziwnie podobna do Dłoni Świętego, którą przyniósł Inkwizytor."
+“No wiesz, wśród Fikserów też są tacy, co jak tylko Warsztat wypuści nową broń, od razu ją kupują.”
 
-"O rety! Czyż ta cudowna, tajemnicza maszyna zdoła wesprzeć nas w bitwach?!"
+“Pod spodem jest napisane… ‘Pomocnik’.”
 
-Rhodes Island, tamująca hordy Morskich Postrachów, na pierwszy rzut oka nie ma ani chwili wytchnienia.
+“Budową przypomina… tę ‘Dłoń Świętego’, którą przyniosła sędzia.”
 
-Lepiej zabrać tylko jedną, a resztę pozostawić im.
+“Ach! Toż ta tajemnicza, wspaniała machina wesprze nas w przyszłych bojach?!”
 
-Po krótkiej naradzie z Grzesznikami postanowiliśmy zabrać zaledwie jedną maszynę.
+Rhodes Island, które powstrzymuje całe chmary Sea Terrorów, nawet na pierwszy rzut oka nie ma żadnego zapasu sił.
 
-**Wybór 1:** Bierzemy Pomocnika z Jednostką Przetrwania w Terenie.
+Może lepiej wziąć tylko jedną, a resztę maszyn zostawić Rhodes Island?
 
-"Wykryto Jednostkę Przetrwania w Terenie. Aktywuję rozkaz przetrwania."
+Za zgodą Grzeszników postanowiliśmy wziąć tylko jedną z maszyn.
 
-Nie rozumiem dokładnie zasady działania, ale brzmi to zdecydowanie pomocnie.
+**Wybór 1:** Wziąć Pomocnika z modułem przetrwania w terenie.
 
-**Wybór 2:** Bierzemy Pomocnika z Modułem Pomocy Domowej.
+“Wykryto moduł przetrwania w terenie. Aktywuję dyrektywę przetrwania.”
 
-"Wykryto Moduł Pomocy Domowej. Przełączam Dłoń Świętego w tryb patrolowania."
+Nie bardzo rozumiem, jak to działa, ale na pewno pomoże Grzesznikom.
 
-Nie rozumiem dokładnie zasady działania, ale brzmi to zdecydowanie pomocnie.
+**Wybór 2:** Wziąć Pomocnika z modułem pomocy domowej.
 
-**Wybór 3:** Bierzemy Pomocnika z Firmware Zwiększania Ruchu.
+“Wykryto moduł pomocy domowej. Przełączam Dłoń Świętego w tryb patrolowy.”
 
-"Wykryto Firmware Zwiększania Ruchu. Aktywuję rozkaz blokady."
+Nie bardzo rozumiem, jak to działa, ale na pewno pomoże Grzesznikom.
 
-Nie rozumiem dokładnie zasady działania, ale brzmi to zdecydowanie pomocnie.
+**Wybór 3:** Wziąć Pomocnika z firmware’em zwiększającym ruchliwość.
 
-**Wybór 4:** Bierzemy Pomocnika z Zestawem do Usuwania Plam.
+“Wykryto firmware zwiększający ruchliwość. Aktywuję dyrektywę blokowania.”
 
-"Wykryto Zestaw do Usuwania Plam. Neutralizuję toksyczność Piętna Morza Otchłani."
+Nie bardzo rozumiem, jak to działa, ale na pewno pomoże Grzesznikom.
 
-Nie rozumiem dokładnie zasady działania, ale brzmi to zdecydowanie pomocnie.
+**Wybór 4:** Wziąć Pomocnika z zestawem do usuwania plam.
 
-**Wybór 5:** Bierzemy Pomocnika z Zewnętrznym Urządzeniem Wzmacniającym.
+“Wykryto zestaw do usuwania plam. Przystępuję do neutralizacji toksyczności Piętna Otchłani.”
 
-"Wykryto Zewnętrzne Urządzenie Wzmacniające. Aktywuję rozkaz ataku."
+Nie bardzo rozumiem, jak to działa, ale na pewno pomoże Grzesznikom.
 
-Nie rozumiem dokładnie zasady działania, ale brzmi to zdecydowanie pomocnie.
+**Wybór 5:** Wziąć Pomocnika z zewnętrznym modułem wzmacniającym.
+
+“Wykryto zewnętrzny moduł wzmacniający. Aktywuję dyrektywę ataku.”
+
+Nie bardzo rozumiem, jak to działa, ale na pewno pomoże Grzesznikom.
 
 **Części (anatomia):**
 

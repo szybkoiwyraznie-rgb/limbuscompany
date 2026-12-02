@@ -6,11 +6,21 @@
       "en_sha256": "3977fa4ab074cf36ca477e718c90cbfcbde617fef0aaad0f90fbfde4ec136ae6",
       "origin": "ai"
     },
+    "dataList[id=battle_break_10710_1].dlg": {
+      "pl": "Dalej! Aż ta burza ucichnie!",
+      "kr_sha256": "66fe06d365f2ce660ef01021221960ca3a61ae55ecad1891ef487b64cabf9e90",
+      "en_sha256": "acb0de3f9cfdc4e90c34c95150083c86b1da6fcdbe4cfc00d3c7031dfd70b3df"
+    },
     "dataList[id=battle_clear_10710_1_A].desc": {
       "pl": "Zwycięstwo",
       "kr_sha256": "20c307a80057a5550d4707dd81fc5d3468fd507534ae688f005a956eb34a933e",
       "en_sha256": "0c2da8a1e7ba0be26f0cf72e7344ed93faadc6f099de861d2dacc8ac4a99f895",
       "origin": "ai"
+    },
+    "dataList[id=battle_clear_10710_1_A].dlg": {
+      "pl": "Wild Hunt. Naprzód. Kto stanie na drodze, rozpłynie się w tym orszaku. Aż dotrę do kresu tego niepojętego gniewu…!",
+      "kr_sha256": "2841fc5b0eed17cd18137852820e99e62200025fd419a64da05f6fbc5756dd21",
+      "en_sha256": "996d418265957838815020ebdd08d7b94678539041fe3436fefd9ea5b1fd2b83"
     },
     "dataList[id=battle_clear_ex_10710_1_A].desc": {
       "pl": "Zwycięstwo EX CLEAR",
@@ -18,11 +28,21 @@
       "en_sha256": "b7c517bed4f3b5ef6fbf706c53b4f855bcab4f51224a4a9bccd393108345bfcb",
       "origin": "ai"
     },
+    "dataList[id=battle_clear_ex_10710_1_A].dlg": {
+      "pl": "…Koniec? Naprawdę nie został ani jeden? To dlaczego… ten gniew nie… mija?",
+      "kr_sha256": "550416e3e20c3593586c590ad4dac1cd44be3c15fc39829e1d4f704622fc3300",
+      "en_sha256": "ef51ef066be986c319218c050863e050133064dc196ec7f2e355501ce5c04b1d"
+    },
     "dataList[id=battle_dead_10710_1].desc": {
       "pl": "Własna śmierć",
       "kr_sha256": "c4b7f5fc57477123230170a9edf8d874547315d114e53166753366ecdbcc963a",
       "en_sha256": "fcd6fea72de7e6c09ca2567674befdef61c04e783bd2e0f092aeb99c57e587e3",
       "origin": "ai"
+    },
+    "dataList[id=battle_dead_10710_1].dlg": {
+      "pl": "Choćbym zginął… ja… wrócę…",
+      "kr_sha256": "4149b8342f85090f435ebf300ca3a755b44eb744367e78cbd4ebbef5a81f3a20",
+      "en_sha256": "f73bbf7075a886a07393276c6aa87e762444015ff8fb0f1182582af4d5e7ebba"
     },
     "dataList[id=battle_defeat_10710_1].desc": {
       "pl": "Porażka",
@@ -30,11 +50,21 @@
       "en_sha256": "c042d1d12f19d17b9cd47e4060e47cecce7eae63306e79578ba5013276f5e528",
       "origin": "ai"
     },
+    "dataList[id=battle_defeat_10710_1].dlg": {
+      "pl": "Żałosny widok… Nieważne. Wrócę. Aż do chwili, gdy przeżuję całe Wuthering Heights.",
+      "kr_sha256": "0d6a982ebbe44d58339589fd4350e2406cb6f19decb9eda23031e1d85864fdf1",
+      "en_sha256": "9ad8665d68a412953675a59dfc94ee1e1bbee9e8bc1083b2cb12817d992a9ae1"
+    },
     "dataList[id=battle_endcommand_10710_1].desc": {
       "pl": "Rozpoczęcie ataku",
       "kr_sha256": "eb0ffe059790105b7a001a82e5606a91e94fbff97cb64c8b0ca6493fa8428abc",
       "en_sha256": "5481ba54ef98f17aeda583cc39dc047f91902daf9dff753833e8f8300af205ce",
       "origin": "ai"
+    },
+    "dataList[id=battle_endcommand_10710_1].dlg": {
+      "pl": "Nadstawcie karki…!",
+      "kr_sha256": "82b4bdf575f185aaa8d50bf2c42771ace2cb5376f692481f95628e2ebb800ba9",
+      "en_sha256": "60baacb7b5752fcda76fd1611609d7625a5e477c3538513dc44323aba2a477e7"
     },
     "dataList[id=battle_enemy_break_10710_1].desc": {
       "pl": "Przełamanie wroga",
@@ -42,11 +72,21 @@
       "en_sha256": "45ed44e30ce2d25072b09db86cf3fd9b39631e593519bc8998e684d69fa522b8",
       "origin": "ai"
     },
+    "dataList[id=battle_enemy_break_10710_1].dlg": {
+      "pl": "W sercu burzy…",
+      "kr_sha256": "6fa365dd626d81657cde31f687f326d4ab5e89e8a1e23dd254e9a6e76f530d75",
+      "en_sha256": "996e5be779628479a08571a79f7fdabe72b6266681a59f377695c2182c5a3db8"
+    },
     "dataList[id=battle_kill_10710_1].desc": {
       "pl": "Pokonanie wroga 1",
       "kr_sha256": "3694a1a4b4faade13ee76c2aa44645c54903b1b0200552f6ff26e8be3efc083e",
       "en_sha256": "0b9a55e1f8ed3e5b267861b06bc4cca9889d2984d07fb5c2064d31df61c658ef",
       "origin": "ai"
+    },
+    "dataList[id=battle_kill_10710_1].dlg": {
+      "pl": "Śpij w ziemi.",
+      "kr_sha256": "08dfbbf20b114a3019b11243b2503a10241b1b3d7c3c706cd31d668dd4fac3d8",
+      "en_sha256": "65d8db03ebfec990f1d6cc29f07490bcafc74084288d9a6b819315262f03f6c2"
     },
     "dataList[id=battle_kill_10710_2].desc": {
       "pl": "Pokonanie wroga 2",
@@ -54,11 +94,21 @@
       "en_sha256": "ef769c0cec173b8ea17d17d12ba3a6d00581f30d02d1e1159cc177b7014fec91",
       "origin": "ai"
     },
+    "dataList[id=battle_kill_10710_2].dlg": {
+      "pl": "Krzycz.",
+      "kr_sha256": "f19e445ecfcc3f83a1ee2f63ada7d105d2c8391229cf4670c4fd9f2f84661b48",
+      "en_sha256": "a1a65e444a0a8d888aee42786e94fc91c932cef1c12b030187ae15905e04a072"
+    },
     "dataList[id=battle_kill_10710_3].desc": {
       "pl": "Pokonanie wroga 3",
       "kr_sha256": "53216d682ba6e5d3a35b111094b89c3dea1f9dcde53d1f00050b503c12ddcb78",
       "en_sha256": "b59c7596f60776a28a2a820244237b5a42c405747663966b906e1c4a1f7aaf97",
       "origin": "ai"
+    },
+    "dataList[id=battle_kill_10710_3].dlg": {
+      "pl": "Rozszarpię cię.",
+      "kr_sha256": "5547d9c3d8247472c971135eaf3dadd88b49c9ef037ba0dfcd22027997720589",
+      "en_sha256": "115fdc29ab6d1b98e18589d3d97db22133a4d4e64824edbc993ce4f3c1eb097c"
     },
     "dataList[id=battle_select_10710_1].desc": {
       "pl": "Wybór w walce 1",
@@ -66,11 +116,21 @@
       "en_sha256": "6cc2a277cff8d5c29f227773858b3d564c2f1fd8e1a17aa463332e103f3b28e5",
       "origin": "ai"
     },
+    "dataList[id=battle_select_10710_1].dlg": {
+      "pl": "(obłąkany śmiech)",
+      "kr_sha256": "df259ddf80d97ecacb7a05daaff80162486a3953a97ee98f4b4521078d3e1f84",
+      "en_sha256": "b955ed0dc2910aa8845b023f3154e1800e32fd4ca854c8685626c5425f582b3d"
+    },
     "dataList[id=battle_select_10710_2].desc": {
       "pl": "Wybór w walce 2",
       "kr_sha256": "86d4eaf1708d98e8a7630399243c087827a9f7a985b3aca1ab7295a44d323f4f",
       "en_sha256": "f4764ddff3a7762681488ffd6650754484ee8c11d61e08e693321e892ea24150",
       "origin": "ai"
+    },
+    "dataList[id=battle_select_10710_2].dlg": {
+      "pl": "(obłąkany śmiech)",
+      "kr_sha256": "df259ddf80d97ecacb7a05daaff80162486a3953a97ee98f4b4521078d3e1f84",
+      "en_sha256": "b955ed0dc2910aa8845b023f3154e1800e32fd4ca854c8685626c5425f582b3d"
     },
     "dataList[id=battle_select_10710_3].desc": {
       "pl": "Wybór w walce 3",
@@ -78,11 +138,21 @@
       "en_sha256": "7163190755a6e16f69c376c0501ed16b78a65b344f96036b1eae3f86ec40cd5a",
       "origin": "ai"
     },
+    "dataList[id=battle_select_10710_3].dlg": {
+      "pl": "(obłąkany śmiech)",
+      "kr_sha256": "df259ddf80d97ecacb7a05daaff80162486a3953a97ee98f4b4521078d3e1f84",
+      "en_sha256": "b955ed0dc2910aa8845b023f3154e1800e32fd4ca854c8685626c5425f582b3d"
+    },
     "dataList[id=battleentry_10710_1].desc": {
       "pl": "Wejście na etap",
       "kr_sha256": "313416dc1509fceb95fd454e99c5c056b66e5a5902991d20776d35dd44e700b6",
       "en_sha256": "0090ef65d9c8f1042edb61bac1b5d9d3e2528fad35bcdd7636892ed199585206",
       "origin": "ai"
+    },
+    "dataList[id=battleentry_10710_1].dlg": {
+      "pl": "O, Wild Hunt…",
+      "kr_sha256": "e0a2a62bad264c16ca5e8fbc9105092cce0a966ec17c5ed4d697bc8bcba5ecba",
+      "en_sha256": "0d599ac6f9ca20d805e74efc63a6cb28fd2234d1762532b17983927e8d62c4fd"
     },
     "dataList[id=choice_fail_n_10710_1].desc": {
       "pl": "Nieudana próba",
@@ -90,11 +160,21 @@
       "en_sha256": "62da74d0e1ac5a1550076fd911271aa22d1a8b1b6c310209ff7cbe68dc132443",
       "origin": "ai"
     },
+    "dataList[id=choice_fail_n_10710_1].dlg": {
+      "pl": "Łowy się nie powiodły… Nic to. Naostrzę tylko pazury.",
+      "kr_sha256": "a4680966f4abfe62f2dcdfe080a0f5a16b0a79de9402f55475003224ea6e20be",
+      "en_sha256": "026922d5136b03299eb8e42917bd6d8036ed8cf59627935e69dd2483153ee28f"
+    },
     "dataList[id=choice_success_p_10710_2].desc": {
       "pl": "Udana próba",
       "kr_sha256": "0ade29d5b5c40ee1c13221fe8bbec6295a3e8025739b53515f6c1268acb5fb6c",
       "en_sha256": "8e3ea1f5a902feb0b10cb16e9f30b8676f68bff7ecf2dd3d103f416ba7506302",
       "origin": "ai"
+    },
+    "dataList[id=choice_success_p_10710_2].dlg": {
+      "pl": "Jeśli to dla łowów…",
+      "kr_sha256": "b9cc9fbd608eff92a947d9cc33d68acee53669bcf46e15c2316862613e2dcdaf",
+      "en_sha256": "dac5599b9e5c52be5f3cad12b0e829006a9aeee16e0e522b639bf34d750b4ce2"
     },
     "dataList[id=formation_10710_1_A].desc": {
       "pl": "Wybór do składu",
@@ -102,11 +182,21 @@
       "en_sha256": "870a8ffd98f4f2bd5041ee4cebde82de4bdeb253fac88c5469a2f15f15614186",
       "origin": "ai"
     },
+    "dataList[id=formation_10710_1_A].dlg": {
+      "pl": "Ten dźwięk… To burza…?",
+      "kr_sha256": "4635af0e0be7b2d975aef6299058c887d32f3f1501ff963cd0eae7e86ea5090c",
+      "en_sha256": "310f7f5171390b02a616516d29789a210e992310a694b77bff3f280b3fb11a51"
+    },
     "dataList[id=gacksung_10710_1].desc": {
       "pl": "Synchronizacja",
       "kr_sha256": "3f2f3c5aa1f4ddc364e3a26066717df29775612ebcdb3974c40d03d0d16e5359",
       "en_sha256": "9341ec2398fd2d9b7f73bd11722ac15c4bf18328298088e9a37c33bd697eae34",
       "origin": "ai"
+    },
+    "dataList[id=gacksung_10710_1].dlg": {
+      "pl": "Nadszedł obiecany dzień uczty i dzień łowów. Czuję to w każdym włosie. Że dziś… Wuthering Heights pójdzie w strzępy.",
+      "kr_sha256": "239e4c413f023610ad90266a1932c85a2ba1ff84fbf531a00579e8a3f1391091",
+      "en_sha256": "78722cbc567b56ddd2e2a6313c4312143d8910f286ff1a42671576851b20c433"
     },
     "dataList[id=get_10710_1_A].desc": {
       "pl": "Pozyskanie Tożsamości",
@@ -114,11 +204,21 @@
       "en_sha256": "692d08fcab20546e6f9d71b69fd70b72c39cff5cdac63cf9d830e8599a92505b",
       "origin": "ai"
     },
+    "dataList[id=get_10710_1_A].dlg": {
+      "pl": "Kiedy zrodził się ten gniew i dlaczego…\nNie, nie muszę tego wiedzieć. Wystarczy, że rozszarpię tamtych na strzępy.",
+      "kr_sha256": "4250b4cf7fa049e6c45d1618ad9eed2f7935f2bb4f03e5c026df13bedbd2db49",
+      "en_sha256": "e0fa02924a527565d8128e1999388ea30cb126c63a0e8a35cb6f549ba2aa100d"
+    },
     "dataList[id=lobby_morning_10710_1_A].desc": {
       "pl": "Poranne powitanie",
       "kr_sha256": "e1c8e90e229e8808de60f2fbac62ba68ef8eea8faf94d1bd81ab29444a922f00",
       "en_sha256": "e12824b5399ce682d507a2c8335e53acf8be4c36687fe8d58165fcdcfb67b6b4",
       "origin": "ai"
+    },
+    "dataList[id=lobby_morning_10710_1_A].dlg": {
+      "pl": "W lesie ranek zaczyna się wcześnie. W rezydencji również. Nie ma lepszego miejsca, by szlifować zemstę.",
+      "kr_sha256": "4818692fee197f88acb777788f9f25a984b17ca5002210a089cef709fd4bc0a5",
+      "en_sha256": "1f3d85873c9979855822fa633959e8054de1f33218867923977f1fc432d0c52d"
     },
     "dataList[id=lobby_night_10710_1_A].desc": {
       "pl": "Wieczorne powitanie",
@@ -126,11 +226,21 @@
       "en_sha256": "af11e0a68ae3807a09d7b738c1a3b3e4ed9cd548c8122ad549af3d26e06ac982",
       "origin": "ai"
     },
+    "dataList[id=lobby_night_10710_1_A].dlg": {
+      "pl": "Nigdy nie zaproszono mnie na wieczorną ucztę. Nigdy też tego nie pragnąłem. A jednak… wyglądali na całkiem radosnych.\nCiekawe… czy będą się dalej śmiać, kiedy wrócę?",
+      "kr_sha256": "c7c3f83ece5a11e929ccc513476b404152ad45969891bd626121cb9e2c934a50",
+      "en_sha256": "89d664df61db834cdfa0bdb315fc104ab6ee819e1b7787d9af5b82f0e225efa4"
+    },
     "dataList[id=lobby_noon_10710_1].desc": {
       "pl": "Popołudniowe powitanie",
       "kr_sha256": "056f9cbb94b07e7823915898df5aedcb1cba6277bd13ee52c6664b16b03d885c",
       "en_sha256": "9c20a2e8184aa0a58a6f96af579442d26f87f7255fabc1e062c99732d027802d",
       "origin": "ai"
+    },
+    "dataList[id=lobby_noon_10710_1].dlg": {
+      "pl": "Pewnie właśnie podają temu wątłemu paniczowi popołudniową herbatę. Che, che… Odgryzione ramię musi mu nieźle doskwierać, co?",
+      "kr_sha256": "d5f36e82dc8e2cda7a26bc66a7acf9aac5f30e1dd9329efbbe90f60368ade178",
+      "en_sha256": "0cdc3254a9d029c0ce6fb6680feaa349e17bb3393936de42fd9243ad46d4160a"
     },
     "dataList[id=neglect_10710_1_A].desc": {
       "pl": "Bezczynność",
@@ -138,11 +248,21 @@
       "en_sha256": "ab0171ca0494d441cb6fe96e2efbe1c2a129f1d87cd6c17f03613cfd111149dd",
       "origin": "ai"
     },
+    "dataList[id=neglect_10710_1_A].dlg": {
+      "pl": "Szkło w moim mieczu zmętniało. Nic w nim nie widzę. Po co ja właściwie ostrzę to ostrze…",
+      "kr_sha256": "c4d0b9916a6c2da50dfcbaa8c4e1c10ca19ca5ffaeb084f19e6677b60093ed32",
+      "en_sha256": "bb4b3839353f070bcb2b958cbe942957918127372d9da12933cd4ecad2ae3284"
+    },
     "dataList[id=smalltalk_10710_1_A].desc": {
       "pl": "Rozmowa 1",
       "kr_sha256": "43da8f2faf5af065a534f87945d13e2671f10c1f1b86cbf5539f9d5668181a0f",
       "en_sha256": "d8327e49baa7a80f1b8defc3401ed37a42b9d7b85b6c0f3e613314864c7823c1",
       "origin": "ai"
+    },
+    "dataList[id=smalltalk_10710_1_A].dlg": {
+      "pl": "Hm… Zegar na nic mi się nie zda. Dawno zapomniałem o czasie.\nA jednak… coś mi mówi, że zbliża się pora “umówionego” spotkania.",
+      "kr_sha256": "584168fa9ae3948013fe26f0f1cfda0d439be985e908273d4b34274e00d2c032",
+      "en_sha256": "fe38607d9b09b5d021e01aa4a852737620ff13b9f8737f6027e3fdc7bdf4d9ca"
     },
     "dataList[id=smalltalk_10710_2_A].desc": {
       "pl": "Rozmowa 2",
@@ -150,11 +270,21 @@
       "en_sha256": "5667ed9b7c638fc696d15f04daa524129cb2c0d508d0ad864d0321c196679e8d",
       "origin": "ai"
     },
+    "dataList[id=smalltalk_10710_2_A].dlg": {
+      "pl": "Jak na las panuje tu cisza… bo pożarłem wszystko w okolicy.\nW takiej ciszy coś nagle… próbuje wypłynąć z pamięci i znika. Bardzo… paskudne uczucie.",
+      "kr_sha256": "64223773f1950d73edaacce269de99d67ad12d9937eca62c5b5d5cfe052cf688",
+      "en_sha256": "8fec52c5cbebfe9e62394a71e7bbe58a021ef89fbfad52c4079d6d83ba3d3a8d"
+    },
     "dataList[id=smalltalk_10710_3].desc": {
       "pl": "Rozmowa 3",
       "kr_sha256": "65e016ef58165be68acb39554fb899828842c8c1029509638e067da9d0efde1f",
       "en_sha256": "aacd498edfed5f3978d9299ac7428f48d6348071bc1c00bf0dade7576403c647",
       "origin": "ai"
+    },
+    "dataList[id=smalltalk_10710_3].dlg": {
+      "pl": "W dzieciństwie ktoś się mną opiekował… I zawsze kończymy tak, twarzą w twarz.\nAle na koniec, odwrotnie niż na początku, to ja ją przygarnę.",
+      "kr_sha256": "29d9957b3447f69bdf8adbd772a04ea304c43e0b7fecd74caac6ffb2963c4506",
+      "en_sha256": "d20204044e57081050d1b01f9a220b7e863f1cbfa1d97d0994972a54f263223e"
     },
     "dataList[id=smalltalk_10710_4].desc": {
       "pl": "Rozmowa po synchronizacji 1",
@@ -162,11 +292,21 @@
       "en_sha256": "9025c513445fdc92e21675fa2270acaf1579626457e3ee8fd320430b9a2c7252",
       "origin": "ai"
     },
+    "dataList[id=smalltalk_10710_4].dlg": {
+      "pl": "Ha! Czyż to nie graniczy z rozkoszą? Oddać się temu gniewowi!\nAni ty, ani ja nie musimy o niczym myśleć. Rozstrzygnijmy to na tym wichrowym wzgórzu!\nCiekawe, kto na koniec ostoi się na krawędzi urwiska.",
+      "kr_sha256": "145a9f5f082eb6ed520f6e581040974374a9a807e775777a7d57f54fdba1e5bd",
+      "en_sha256": "074527b7832f7889d341d318977f3a571a965db94e795c9419bbed1cae4e5d5c"
+    },
     "dataList[id=smalltalk_10710_5_A].desc": {
       "pl": "Rozmowa po synchronizacji 2",
       "kr_sha256": "84c0b9a53a4fdb0a084aed3120e5e16671c4081479d7377a7cec25cab42eade5",
       "en_sha256": "07acdb67bce97a9af6a88dbe6db0fc03f455593a1d4831b027c98b6d56e4bec6",
       "origin": "ai"
+    },
+    "dataList[id=smalltalk_10710_5_A].dlg": {
+      "pl": "Czasem się zastanawiam, czemu tak przykuło mnie do tej rezydencji… Ty masz oczy kogoś, kto to wie.\nGdybym ściął ci głowę i wydłubał oczy, by w nie zajrzeć, może i ja bym zrozumiał. Choć nawet znając powód, niczego bym nie zmienił.",
+      "kr_sha256": "02dbfdb66b6e453ac5e3b9070a194950e831b56f94b8f391e6fe58fea27793d0",
+      "en_sha256": "15cd2811f93d4a535757d4be6dcc45ab12c5d5158aa5695a810bcd8adabc40a1"
     }
   }
 }

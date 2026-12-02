@@ -1,0 +1,174 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "…Nie śmiejcie się, serio.",
+      "kr_sha256": "be25f6da057cb758ea803e54cfdd2c82cb978943e0ba232d916a8acd163b4dc9",
+      "en_sha256": "78fbcf9a52d7a0662e489619aee859ff65f8107030594df08907b245158b77f3"
+    },
+    "dataList[id=10].content": {
+      "pl": "Trzeba było szybciej wybierać~ Zostały tylko trzy komplety, to co poradzić?",
+      "kr_sha256": "1550dafd04f92d179ccc3da2877063ff22e266d9868e044c02e85bf92804587d",
+      "en_sha256": "d608e001c2242c7678a74b16c96cff7f6119b5d2eeddbd596ad8ac0062ab818d"
+    },
+    "dataList[id=11].content": {
+      "pl": "Z dokumentów, które tu zostały, wynika… że liczba egzemplarzy każdego rodzaju od początku była ograniczona…",
+      "kr_sha256": "8a8d8a7ec9fb290ace2234c93ba791caf6596483e40717921c7d130621f0aeea",
+      "en_sha256": "b9566be07013c5cf0d2391d4ce5dc100ce488b53bbd9a569ccd256a1b394af01"
+    },
+    "dataList[id=12].content": {
+      "pl": "No to~ można by rzec, że było ci pisane to włożyć, złotko? Hi, hi.",
+      "kr_sha256": "cbfdc55530e45b0f862687bed7534dbaf13769cfa56fae19848181c0b2f5be02",
+      "en_sha256": "eecf239cf7db1a51cca6071606502ed10e6f017b1c2d688bbdc983495b2a47a4"
+    },
+    "dataList[id=13].content": {
+      "pl": "Cholera…",
+      "kr_sha256": "616d1d3a865ace28f7ed582b0b46c2acf716ddbe4ca7e446c9c4f7138cb44119",
+      "en_sha256": "5fa38df9dc30084cc45c3e3e0a8369922e263bf998eb48c99ecdc98b1f3c3e61"
+    },
+    "dataList[id=14].content": {
+      "pl": "Skoro Anomalii było wiele rodzajów, to i E.G.O dało się wydobywać w różnych postaciach.",
+      "kr_sha256": "751491ed4596ea830cef968d82ade5f1d63fcdbaab12218df909756cabaa14f3",
+      "en_sha256": "9e7e4c609767907c09d2696afb0148babb2d3ff898d4d587aa59184d0f2576d1"
+    },
+    "dataList[id=15].content": {
+      "pl": "Ta filia przed zasypaniem zarządzała chyba tylko kilkoma Anomaliami. Może była nową, świeżo zatwierdzoną filią.",
+      "kr_sha256": "05b147dd203135936608bbc03998b0b29d0aa3035ec12b563da1810b4a5e14f4",
+      "en_sha256": "5f031fcb081b47d4394712e368c60d1e872591acfdf6312fbf52bc5c9d89ac91"
+    },
+    "dataList[id=16].content": {
+      "pl": "Może zarządzała nimi zbyt krótko, żeby zdążyć wydobyć E.G.O.",
+      "kr_sha256": "58581e358d3eb613ccbb8d67bb606387d747dc5834f7151d18d715c7115ef697",
+      "en_sha256": "f35fdfa32336bf61e1ae5ed8ae695d09877ee15a38ed76eb4ab954c35f246b0b"
+    },
+    "dataList[id=17].content": {
+      "pl": "Czyli… naprawdę musimy walczyć, używając nawet tego?",
+      "kr_sha256": "1a8c23443640932c141535a6aef02527a96daf5f4ef67497c0fc2d4dc6dc195b",
+      "en_sha256": "b71d2e796c204a24d6a2b9e450ca33a6aeba209634f3e5570da5d76a88a78e1f"
+    },
+    "dataList[id=18].content": {
+      "pl": "Dziecko mówiło to, otrzepując włosy ze śluzu.",
+      "kr_sha256": "1bb3fd3d220d62fd465decd281780f34db652a24b12f735cc40ebbd0ea14646b",
+      "en_sha256": "9f7462b3f550a9e6d11238457034bd62ee0e7d745e297407803902d2f52ee39c"
+    },
+    "dataList[id=19].content": {
+      "pl": "Ci z K Corp.… pracownicy ekscyzji, tak? Wróg, owszem, uciążliwy, ale żeby aż tak…",
+      "kr_sha256": "7918bc8e942ebcc3b1d0f31f10e0585d2c6f557fe89a0bf977ce9d51a3914ed9",
+      "en_sha256": "a3da77ef3f6c977a38a8c3dfa8c2c7864a359e3621e6efa6357b150e0c5e4b02"
+    },
+    "dataList[id=1].content": {
+      "pl": "Całe ciało dziecka oblepiało coś zielonego i lepkiego.",
+      "kr_sha256": "8f035fc4df6855cc23b1ec3dec8ae7de8c32b237871d0d450744f5905a660827",
+      "en_sha256": "604b13d27199fff7d7a08a58e20832efff6c7c031959bd66d93321805a987655"
+    },
+    "dataList[id=20].content": {
+      "pl": "Nie chcesz? Jak nie chcesz… to walcz gołymi rękami, co~",
+      "kr_sha256": "e0536f4a0ee6ff93fa891f569ba7e8bcc2474f88ec2616c12a420dce5bd9e69c",
+      "en_sha256": "c9edac6d6e5de05cc45aaee6bf19d7f037c436c971a0b1a0eb8aaf5debe12bf6"
+    },
+    "dataList[id=21].content": {
+      "pl": "Yyy…",
+      "kr_sha256": "1c63c0d6bdb0b67b8253cef86765e3a689afd4217d7b333795274945d79bb115",
+      "en_sha256": "74e0dfe29541e493f0306fa8db2d207bb508e898ed779b307b45ec3d7530857a"
+    },
+    "dataList[id=22].content": {
+      "pl": "Dziecko wciąż nie potrafiło zetrzeć z twarzy wyrazu niezadowolenia.",
+      "kr_sha256": "49e856da30bb650b881efb1ff30bee5e838b23f24fdfb1af2eb333e3998ec48c",
+      "en_sha256": "12be85ef9965a46d2e7002d4c756360654ac64d256bc3729eaa67ac65e6d9385"
+    },
+    "dataList[id=23].content": {
+      "pl": "Ale kiedy poczuło tę moc, chyba trochę zmieniło zdanie.",
+      "kr_sha256": "2ddf9273d0d4100786ee36d93b91dd460428ad798fc5ab48a5890c3943384d40",
+      "en_sha256": "82395c4e3c16f73128f8b1aefc21e51207e8b33920bdca7d28af5cfa00af8116"
+    },
+    "dataList[id=24].content": {
+      "pl": "Rany… Taka ciężka z wyglądu broń, a tak lekko się nią wywija?",
+      "kr_sha256": "7837c2f8b44e04b5f0d9470e93aa405c2a2f53786fe95dc6c484639a58bbd481",
+      "en_sha256": "dbedd6b2be48524fdcc18f8c1a74d3029b903d9071a62f5a26fc31d6705f2e34"
+    },
+    "dataList[id=25].content": {
+      "pl": "Hej… Mówić takie rzeczy, kiedy się kogoś tłucze, to trochę… niezręczne, nie?",
+      "kr_sha256": "80c87bc5e2dcd03f8cc51abb4c23eb24655c90b998688abe5342efadfd708266",
+      "en_sha256": "fb84d9b3d5699276828a4607a6552581e996634858cf0f5b7890a15f2f01fcdd"
+    },
+    "dataList[id=26].content": {
+      "pl": "Ale zobacz, o tak!",
+      "kr_sha256": "400118bd1a41a28a7dd2fc4d316a6357320340501007a988c5ce37830ffbe5fa",
+      "en_sha256": "f9dcebe417d10b8e6b99400fb81254ef081ee50b72a822aa7d612e0511833129"
+    },
+    "dataList[id=27].content": {
+      "pl": "Z tymi słowami dziecko wymachuje w poprzek nabrzmiałą zieloną pałką. Ruchem tak wprawnym, jakby władało tą bronią od lat.",
+      "kr_sha256": "a2bcd34864a31c8a5a4a90461ab5c6a24788e42f943cbb00a59bd9addbe234b3",
+      "en_sha256": "9d4934435297ad1af6c6cff996ba8ab6375f26e8df94669fd117bb763b720563"
+    },
+    "dataList[id=28].content": {
+      "pl": "…Aż miło! Ho, ho, po powrocie grog dla całej zało…",
+      "kr_sha256": "5f40a6a47a91056faf76bfe46f5d8bc34d1131c9b31c16aa4f066e66daaa61d1",
+      "en_sha256": "b9f4267be15a9e3588282506756600465a553ff9ff2b08248885c4389163a618"
+    },
+    "dataList[id=29].content": {
+      "pl": "Ugh.",
+      "kr_sha256": "12507c38e9264c9c6af3bffb99b14fe5d4523a7c636bfc9e7dbad6ca0628a7cc",
+      "en_sha256": "3626955664b6f51968e9e13f36ab944331f3abbacd7129a42ded4ff647009abe"
+    },
+    "dataList[id=2].content": {
+      "pl": "Oblepiało, nie… ściślej mówiąc, należałoby powiedzieć, że dziecko “miało to na sobie”.",
+      "kr_sha256": "e2fbae5559af230ce49155ac5b5c0e638b0b6ba04bf15eced98c42441791931a",
+      "en_sha256": "e1e605b684132303c738233b0e61586e9f6e9a0e63dc6345d46c66c27d7ff72a"
+    },
+    "dataList[id=30].content": {
+      "pl": "Dziecko zatyka sobie usta, słysząc, jaki dziwny sposób mówienia nagle się z niego wyrwał.",
+      "kr_sha256": "ab4d4c2cf84301d40f1c1e6fc61a0b2f61a13af51d59aa78873783a55e241708",
+      "en_sha256": "62fddab7d9626270c6916dffb80c3d50900ba6c90a34bdbe9786f35bc4e02389"
+    },
+    "dataList[id=31].content": {
+      "pl": "Towarzysze wokół zaśmiewają się na ten widok, a dziecko płonie ze wstydu, ale…",
+      "kr_sha256": "5b60da20e34897d98e43df926d5e994702726ab07e443451afff9a1a0b0d681b",
+      "en_sha256": "9c93ca88735bdce81d7016d0dff2925cd74e9fe52f37e83f6526bc69950967a3"
+    },
+    "dataList[id=32].content": {
+      "pl": "…że to wcale nie jest tylko powód do śmiechu…",
+      "kr_sha256": "9c463b0126a173150bf1a78a93232df0c015ce5489923b2005cc050bcd5900be",
+      "en_sha256": "370108b55d2aa5be3360175bdc6c14442b5adfd165bf68542363c40d7b2ae1ad"
+    },
+    "dataList[id=33].content": {
+      "pl": "…zrozumieją chyba już niedługo. Tak mi się przynajmniej wydaje.",
+      "kr_sha256": "5916628e304882ac0f69d909cbadac46a742f41b2b9b8b07a613ad0109a2df82",
+      "en_sha256": "0cc4868bedc7d503f94146c7c9891873b847eebc26b0a1f244d4aee9a9be5895"
+    },
+    "dataList[id=3].content": {
+      "pl": "Bo to był rodzaj “wyposażenia”, “kombinezonu”, “ubioru” i “narzędzia”, które dziecko włożyło z własnej woli.",
+      "kr_sha256": "295b9f4bccdff4c339c7e1a11951e8b0297175e0763015078ee791c531de94a9",
+      "en_sha256": "602e1af1b6ac4f17c1be5cf4366d6bcf1707e2c6416bea33d25d53ddd446fa76"
+    },
+    "dataList[id=4].content": {
+      "pl": "No właśnie. W dawnym L Corp.… w Lobotomy Corporation, z Anomalii wydobywano pewien rodzaj “narzędzi”.",
+      "kr_sha256": "6db457a2babf85ee8326fe4c43024d618d132e36005c60d73e33a8824d4fa184",
+      "en_sha256": "58b6620528dac0488ec4c2cc85c902687e490d623bc3e4a71b9009db9cddf35b"
+    },
+    "dataList[id=5].content": {
+      "pl": "Wyciągano najgłębszą istotę Anomalii… i robiono z niej narzędzie, którego moc każdy mógł użyć w dowolnej chwili.",
+      "kr_sha256": "07e8d0b98a3646b794169de6e60ff5b235a7decbbf05b63e195e8364e2a32bb4",
+      "en_sha256": "98651777a4cc48ce17f1ce8fc52dc0964ef8038011fe819a707591812a667017"
+    },
+    "dataList[id=6].content": {
+      "pl": "W Lobotomy Corporation dzielono je na E.G.O Weapon i E.G.O Suit.",
+      "kr_sha256": "d0d2f5a1149d3fcdb2d5d213082c6ae96274126c2c2c05496cad450281344fa9",
+      "en_sha256": "8121e64ffae5f381f5eb694c33147687c12059a4d8a788f35f394a45cfc21b6c"
+    },
+    "dataList[id=7].content": {
+      "pl": "Pracownicy, którzy zarządzali Anomaliami, w razie potrzeby wkładali je albo brali do ręki, by radzić sobie w różnych niebezpiecznych sytuacjach, a…",
+      "kr_sha256": "4017c5bccb6fd0700b53d92e92eed7972505aeed07d5aa9317009e9f8fedd411",
+      "en_sha256": "63c2d9d830b8e66790a7314df1a9b35bf5b40d48f9064a46d093b97e7bda7fb5"
+    },
+    "dataList[id=8].content": {
+      "pl": "Ha, ha, zeszło się na długą opowieść.",
+      "kr_sha256": "0e510b771bd53561c93c976f3a75eabb2643c8882661a9a76fccaa25b708c120",
+      "en_sha256": "315ae9ba8d405d7b4bd21250114c3d0f9262508550bd11b8d2ad34911636a814"
+    },
+    "dataList[id=9].content": {
+      "pl": "No ale czemu tylko ja muszę nosić coś takiego? Nie mogę włożyć czegoś z tymi… talizmanami?",
+      "kr_sha256": "d9d52ef83c128dba40c957f36018f87566a10a318336d97a0fe422e2b2d8e11b",
+      "en_sha256": "904a17b1567b7b33d09a7066434e9b48250ccf719cf91382b9b8959d180dbff0"
+    }
+  }
+}

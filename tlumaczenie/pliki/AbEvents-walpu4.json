@@ -1,148 +1,124 @@
 {
   "entries": {
     "dataList[id=836601].behaveDesc": {
-      "pl": "Kto uruchomi Regenerator?",
+      "pl": "Który Grzesznik uruchomi regenerator?",
       "kr_sha256": "eb6b92a266a92c37e893b1d458ff812c49fad1c4a653add814b1bea10b9166e1",
-      "en_sha256": "6c5d3bc91fc569895367ad23219a71eeb1ec4f571c9206b979743150f9b61a4a",
-      "origin": "ai"
+      "en_sha256": "6c5d3bc91fc569895367ad23219a71eeb1ec4f571c9206b979743150f9b61a4a"
     },
     "dataList[id=836601].eventDesc": {
-      "pl": "Znów dotarliśmy do korytarzy Zespołu Szkoleniowego.\n\nZgodnie z instrukcją szkoleń roboczych, by przetrwać wstrząs Południa Violet, potrzebna będzie Tarcza Interwencji Fizycznej.\n\nZgromadzeni w korytarzu, wspominając słowa Hod, Sephirah Zespołu Szkoleniowego, po chwili odmętu — gdzieś znów wyleciały pociski.\n\nWokół trafionych Grzeszników migają czerwone pola siłowe.\n\n'Zobaczmy... Zgodnie z rozkładem mamy trochę czasu do kolejnego Południa.'\n\nJeden z Grzeszników dostrzegł przybitą na ścianie korytarza instrukcję postępowania awaryjnego.\n\nZawierała opis aktywowania przez konsolę systemów Regeneratora połączonych z Zespołem Bezpieczeństwa.\n\n'To brzmi na warte spróbowania.'\n\nJeśli się spieszyć, może zdążymy uruchomić Regenerator przed Południem.",
+      "pl": "Znów dotarliśmy do korytarza Zespołu Szkoleniowego.\n\nŻeby przetrwać falę uderzeniową Fioletowego Południa, potrzebujemy Osłony przed Ingerencją Fizyczną, opisanej w podręczniku szkolenia zawodowego.\n\nGdy zebraliśmy się w korytarzu, pamiętając słowa Hod, Sephirah Zespołu Szkoleniowego, znikąd, tak jak poprzednio, nadleciały pociski.\n\nWokół trafionych Grzeszników zamigotało czerwone pole siłowe.\n\n“Według harmonogramu mamy jeszcze trochę czasu do następnego Południa.”\n\nZanim weszliśmy do holu, jeden z Grzeszników, rozglądając się po korytarzu, wypatrzył na ścianie instrukcję postępowania w sytuacjach awaryjnych.\n\nOpisano w niej, jak przez konsolę w korytarzu uruchomić system regeneratorów połączony z Zespołem Bezpieczeństwa.\n\n“Chyba warto spróbować.”\n\nJeśli się pospieszymy, może zdążymy uruchomić regenerator przed nadejściem Południa.",
       "kr_sha256": "cc3cf3ab239ec71570015900b2b6ed2ee08d714c63d4180db1826058c6049e53",
-      "en_sha256": "72b65da59636b418f6e9952d42fba3a026a5c87e996aa52f3fbe848ebeabfd8e",
-      "origin": "ai"
+      "en_sha256": "72b65da59636b418f6e9952d42fba3a026a5c87e996aa52f3fbe848ebeabfd8e"
     },
     "dataList[id=836601].failureDesc[#0]": {
-      "pl": "Twarz {0} robi się ponura, gdy czyta instrukcję w kółko.\n\nChyba trafił na mur; przez chwilę mrużył oczy na kartkę...\n\n... aż w końcu udało mu się ponownie uruchomić podstawowe funkcje Regeneratora.\n\nDo następnej Próby nie zostało dużo czasu.\n\nNie było czasu dłużej potykać się z tą konsolą. Z Grzesznikami pośpieszyliśmy do holu.",
+      "pl": "Grzesznik {0} pilnie studiuje instrukcję, ale minę ma nietęgą.\n\nCoś najwyraźniej nie wychodzi. Ślęczy nad tym dość długo, aż w końcu…\n\nGrzesznikowi {0} udaje się uruchomić podstawowe funkcje regeneratora.\n\nDo następnej Próby zostało niewiele czasu.\n\nNie mamy już chwili na mocowanie się z konsolą, więc razem z Grzesznikami wchodzę do holu.",
       "kr_sha256": "460cf67684dfa7c1aaf3b734a19a4f99abed99195bbc12a30ccdd1e67249fef7",
-      "en_sha256": "73c98e235210a36997a583cb5c3f1dfb2dbac72dfb51bbf0ff2a8163426113a4",
-      "origin": "ai"
+      "en_sha256": "73c98e235210a36997a583cb5c3f1dfb2dbac72dfb51bbf0ff2a8163426113a4"
     },
     "dataList[id=836601].successDesc[#0]": {
-      "pl": "Twarz {0} się rozjaśnia, gdy czyta instrukcję.\n\nWnet komunikat oznajmia, że układ rozpoznawczy Regeneratora został zmodyfikowany, przywracając większość funkcji Regeneratora.",
+      "pl": "Grzesznik {0} pilnie studiuje instrukcję, aż w końcu się rozpromienia.\n\nWkrótce komunikat oznajmia, że zmodyfikowano algorytm rozpoznawania regeneratora, i większość jego funkcji wraca do działania.",
       "kr_sha256": "9392f414a83371d8926cf3692f0ba13f2e9edbfabd84d9297b4d5e5daaaf19ec",
-      "en_sha256": "98355f2d675355b4fa0283b06bd878e415c398a0ad370d981a2c4b1f9847e4cf",
-      "origin": "ai"
+      "en_sha256": "98355f2d675355b4fa0283b06bd878e415c398a0ad370d981a2c4b1f9847e4cf"
     },
     "dataList[id=97103201].behaveDesc": {
-      "pl": "Kto obejrzy Generator?",
+      "pl": "Kogo poprosić o sprawdzenie generatora?",
       "kr_sha256": "c48c7a9542a88b7c973520cd303a253e96557235176be7e19c094bbf9e15ed66",
-      "en_sha256": "882a946eca33ea4974a46c58d867464d1d58ae2e59d99aeca902843bd842e870",
-      "origin": "ai"
+      "en_sha256": "882a946eca33ea4974a46c58d867464d1d58ae2e59d99aeca902843bd842e870"
     },
     "dataList[id=97103201].failureDesc[#0]": {
-      "pl": "Przez pajęczyny przeświecają... małe pająki pełzające między nimi.\n\nI to nie była zwykła pajęczyna.\n\nCiemność pożerająca podłogę lśni, pełna świecących czerwonych oczu.\n\n[{0}] z trudem oderwał oczy od czerwonych spojrzeń i zaczął badać iskrzący się generator. Na szczęście nie trwało długo, nim znalazł uszkodzony element.\n\n[{0}] szarpnął uszkodzony element, a jednostka izolacyjna rozbrzmiała ciężkim hukiem.\n\nKilka spłoszonych hałasem pająków rzuciło się na Grzeszników i zaczęło gryźć.",
+      "pl": "Gdy wpatruję się w pajęczyny, dostrzegam między nimi pająki.\n\nI nie tylko w pajęczynach.\n\nCiemność zalegająca całą podłogę roi się i błyska czerwonymi oczami.\n\nGrzesznik [{0}] z trudem odwraca od niej wzrok, ogląda iskrzący generator i bez większego trudu znajduje uszkodzoną część.\n\nWyrywa ją jednym szarpnięciem i izolatkę wypełnia ogłuszający huk.\n\nSpłoszone pająki rzucają się na Grzeszników i zaczynają gryźć.",
       "kr_sha256": "bcc7bbf59e412d9e081e6aa6238a17e6cbda9d1a02d211da643c469a9d739e84",
-      "en_sha256": "c7a5255cd423592e8a782ec76c717d6badcd6ef19ca9139d7089685e2b0b5c1a",
-      "origin": "ai"
+      "en_sha256": "c7a5255cd423592e8a782ec76c717d6badcd6ef19ca9139d7089685e2b0b5c1a"
     },
     "dataList[id=97103201].successDesc[#0]": {
-      "pl": "Przez pajęczyny przeświecają... małe pająki pełzające między nimi.\n\nI to nie była zwykła pajęczyna.\n\nCiemność pożerająca podłogę lśni, pełna świecących czerwonych oczu.\n\n[{0}] z trudem oderwał oczy od czerwonych spojrzeń i zaczął badać iskrzący się generator. Na szczęście nie trwało długo, nim znalazł uszkodzony element.\n\n[{0}] ostrożnie wyjął uszkodzony element...\n\n... i nagle generator przestaje iskrzyć, a drzwi jednostki izolacyjnej trzaskają się.\n\nPająki zaczynają pełzać po [{0}].",
+      "pl": "Gdy wpatruję się w pajęczyny, dostrzegam między nimi pająki.\n\nI nie tylko w pajęczynach.\n\nCiemność zalegająca całą podłogę roi się i błyska czerwonymi oczami.\n\nGrzesznik [{0}] z trudem odwraca od niej wzrok, ogląda iskrzący generator i bez większego trudu znajduje uszkodzoną część.\n\nOstrożnie ją wyjmuje.\n\nWszystkie połączenia jakby się urywają: iskrzenie ustaje, a drzwi izolatki w mgnieniu oka się zatrzaskują.\n\nW tej samej chwili kilka pająków przywiera do Grzesznika [{0}].",
       "kr_sha256": "fca5d8fe1a6e630be3ed6a63a6446aa0d2dcf1d338b8221eb9677ef9aff514ee",
-      "en_sha256": "a2fd6e36884f685231fc14929149d4973cb5cc86a3940b9510237ac709aac7ee",
-      "origin": "ai"
+      "en_sha256": "a2fd6e36884f685231fc14929149d4973cb5cc86a3940b9510237ac709aac7ee"
     },
     "dataList[id=97103301].behaveDesc": {
-      "pl": "Kto szybko pakuje rzeczy?",
+      "pl": "Komu kazać szybko zabrać rzeczy?",
       "kr_sha256": "756736bc90497a66f5336357671e83e91405a8b7dd8492e2578b56f1752c1f3e",
-      "en_sha256": "cf81796e8ae0a50eadcae2f84be5540e50d1e4147f5d558d9c3548c1d38d4a84",
-      "origin": "ai"
+      "en_sha256": "cf81796e8ae0a50eadcae2f84be5540e50d1e4147f5d558d9c3548c1d38d4a84"
     },
     "dataList[id=97103301].failureDesc[#0]": {
-      "pl": "'Gaza, którego skutków nie znamy, lepiej się nie ruszać! Mówię: zostawiamy gaz, bierzemy tylko Enkefalinę.'\n\n'Fe, gadasz bzdury.'\n\nGrzesznicy wnet podzielili się na dwa obozy i zaczęli się sprzeczać.\n\nGdy sprzeczka zaczęła się rozkręcać w dysputę, [{0}] po prostu zabrał i Enkefalinę, i butlę z gazem.\n\n'Hm. Wyjazd zbyt się przeciągnął.'\n\nChyba zbyt długo grzebaliśmy w tym pokoju.\n\nNa wyjściu z korytarza wita nas coś wielkiego, pędzącego w naszą stronę z tamtąd, skąd przyszliśmy.\n\nZa późno, by uciekać.",
+      "pl": "“Gaz nieznanego pochodzenia jest niebezpieczny! Lepiej zabrać samą Enkefalinę i wyjść.”\n\n“Hmf, gadanie kogoś, kto nie ma o niczym pojęcia.”\n\nGrzesznicy szybko podzielili się na dwa obozy i zaczęli się kłócić.\n\nKłótnia się przeciągała, więc Grzesznik [{0}] zabrał i Enkefalinę, i gaz.\n\n“Hm. Straciliśmy za dużo czasu.”\n\nMoże za długo siedzieliśmy w tym pomieszczeniu.\n\nKiedy wyszliśmy na korytarz, od strony, z której przyszliśmy, nadciągało coś wielkiego.\n\nNa ucieczkę było już za późno.",
       "kr_sha256": "4d0fcec5894bd30824ec0cdeec12f2db94a0e3371aa85140c3e854ead826b8bf",
-      "en_sha256": "b47f92a6524838329facfcb5cbfdd1f4382bd14006f367c61fbc6d90615954a4",
-      "origin": "ai"
+      "en_sha256": "b47f92a6524838329facfcb5cbfdd1f4382bd14006f367c61fbc6d90615954a4"
     },
     "dataList[id=97103301].successDesc[#0]": {
-      "pl": "'Gaza, którego skutków nie znamy, lepiej się nie ruszać! Mówię: zostawiamy gaz, bierzemy tylko Enkefalinę.'\n\n'Fe, gadasz bzdury.'\n\nGrzesznicy wnet podzielili się na dwa obozy i zaczęli się sprzeczać.\n\nGdy sprzeczka zaczęła się rozkręcać w dysputę, [{0}] po prostu zabrał i Enkefalinę, i butlę z gazem.\n\n'... Powinienem był tak od razu, zamiast patrzeć, jak tracicie czas w kłótni.'\n\nChyba zbyt długo grzebaliśmy w tym pokoju.\n\nNa wyjściu z korytarza wita nas coś wielkiego, pędzącego w naszą stronę z tamtąd, skąd przyszliśmy.\n\nPędem ruszyliśmy w przeciwnym kierunku.",
+      "pl": "“Gaz nieznanego pochodzenia jest niebezpieczny! Lepiej zabrać samą Enkefalinę i wyjść.”\n\n“Hmf, gadanie kogoś, kto nie ma o niczym pojęcia.”\n\nGrzesznicy szybko podzielili się na dwa obozy i zaczęli się kłócić.\n\nKłótnia się przeciągała, więc Grzesznik [{0}] zabrał i Enkefalinę, i gaz.\n\n“…Trzeba było tak od razu.”\n\nMoże za długo siedzieliśmy w tym pomieszczeniu.\n\nKiedy wyszliśmy na korytarz, od strony, z której przyszliśmy, nadciągało coś wielkiego.\n\nCzym prędzej rzuciliśmy się w przeciwną stronę.",
       "kr_sha256": "4f513bad6763f6f5fa7f4905eb82ab9496a6a7a8499b9ff413156248fc90f48a",
-      "en_sha256": "0db454112721ea43009a5e59830990dcba52321bff7195aeaa050544d79370e5",
-      "origin": "ai"
+      "en_sha256": "0db454112721ea43009a5e59830990dcba52321bff7195aeaa050544d79370e5"
     },
     "dataList[id=97103401].behaveDesc": {
-      "pl": "Który szczery Grzesznik pomodli się?",
+      "pl": "Który szczery Grzesznik zmówi modlitwę?",
       "kr_sha256": "a6c3f517a915116b7ff8d48cd3d034a5f2f666883adaaaf1ab99ae65ce0e1986",
-      "en_sha256": "579d0a3b015cb372502b77363baa5339ee3ad79c92c5c86ba3e5eb1050b07592",
-      "origin": "ai"
+      "en_sha256": "579d0a3b015cb372502b77363baa5339ee3ad79c92c5c86ba3e5eb1050b07592"
     },
     "dataList[id=97103401].failureDesc[#0]": {
-      "pl": "[{0}] stanął przed Czaszką i modlił się.\n\nDo kogo się modlił — nie słychać.\n\nO co się modlił — nie słychać.\n\nW tym miejscu, gdzie nic nie jest święte, nie da się nawet orzec, czy to w ogóle była modlitwa.\n\nZ pustych oczodołów kaskadowo spływa wzrok pełny wyroku.\n\nOd czasu do czasu trzaska szczękami, wydając groźny odgłos, a [{0}] nerwowo zerka na Czaszkę, lekko drżąc ze zmartwienia.\n\nGdy pobożny rytuał dobiegł końca, w miejscu wielkiej Czaszki, zalewanej tajemniczym światłem, stoi teraz żałośnie samotny strach na wróble.",
+      "pl": "Grzesznik [{0}] stanął przed czaszką i zaczął się modlić.\n\nNie słychać, do kogo kieruje modlitwę.\n\nNie słychać, o co się modli.\n\nW tym miejscu, w którym nie ma nic świętego, nie wiadomo nawet, czy to w ogóle była modlitwa.\n\nZ pustych oczodołów spływa spojrzenie niczym wzrok sędziego wymierzającego karę.\n\nGdy czaszka zaczyna groźnie szczękać zębami, Grzesznik [{0}] śledzi każdy jej ruch i drży z niepokoju.\n\nGdy pobożny obrzęd dobiega końca, w miejscu skąpanym w nieznanym świetle stoi żałośnie strach na wróble, podobny do czaszki.",
       "kr_sha256": "c771a118c0a9d94221f6a6e4bfbcb3bd0d5d0f5b606c0ac13f0511954018eec6",
-      "en_sha256": "9622ecd28164a7de263f3627cc874bcb318e449aad14ea09db75c2b74331fddf",
-      "origin": "ai"
+      "en_sha256": "9622ecd28164a7de263f3627cc874bcb318e449aad14ea09db75c2b74331fddf"
     },
     "dataList[id=97103401].successDesc[#0]": {
-      "pl": "[{0}] stanął przed Czaszką i modlił się.\n\nDo kogo się modlił — nie słychać.\n\nO co się modlił — nie słychać.\n\nW tym miejscu, gdzie nic nie jest święte, nie da się nawet orzec, czy to w ogóle była modlitwa.\n\nZ pustych oczodołów kaskadowo spływa wzrok pełny wyroku.\n\nOd czasu do czasu trzaska szczękami, wydając groźny odgłos, lecz [{0}] zachowuje spokój, pewien, że Czaszka mu nie zaszkodzi.\n\nGdy pobożny rytuał dobiegł końca, w miejscu wielkiej Czaszki, zalewanej tajemniczym światłem, stoi teraz żałośnie samotny strach na wróble.",
+      "pl": "Grzesznik [{0}] stanął przed czaszką i zaczął się modlić.\n\nNie słychać, do kogo kieruje modlitwę.\n\nNie słychać, o co się modli.\n\nW tym miejscu, w którym nie ma nic świętego, nie wiadomo nawet, czy to w ogóle była modlitwa.\n\nZ pustych oczodołów spływa spojrzenie niczym wzrok sędziego wymierzającego karę.\n\nCzaszka co jakiś czas szczęka groźnie zębami, ale Grzesznik [{0}] zachowuje spokój, jakby był pewien, że czaszka nie zrobi krzywdy.\n\nGdy pobożny obrzęd dobiega końca, w miejscu skąpanym w nieznanym świetle stoi żałośnie strach na wróble, podobny do czaszki.",
       "kr_sha256": "77b1b57edef90ae0537582816cd16f288296f547a45ab50b2e8fa708e6e963be",
-      "en_sha256": "c93afe508a7620d61ec5e1a12e449a656df83354ce1e13acfcc0d0a3c723bdf8",
-      "origin": "ai"
+      "en_sha256": "c93afe508a7620d61ec5e1a12e449a656df83354ce1e13acfcc0d0a3c723bdf8"
     },
     "dataList[id=97103402].behaveDesc": {
-      "pl": "Który Grzesznik głośno wyrazi swoją wolę?",
+      "pl": "Który Grzesznik wypowie na głos swoją wolę?",
       "kr_sha256": "af5fbdbe27d008c86822fa710c3c598c4bd0be0ca3119389527135cb625d27d1",
-      "en_sha256": "86e127b76fc491c2507be26888cca1999afa83be4cda53c82bbef2207bc04b7c",
-      "origin": "ai"
+      "en_sha256": "86e127b76fc491c2507be26888cca1999afa83be4cda53c82bbef2207bc04b7c"
     },
     "dataList[id=97103402].failureDesc[#0]": {
-      "pl": "[{0}] stanął przed Czaszką i zaczął recytować.\n\nTreści recytacji nie słychać, lecz jest spokojna i szczera, jakby wyznawał grzechy.\n\nPromień światła spływa na [{0}], choć w suficie nie ma żadnego otworu.\n\nGdy światło dotyka [{0}], korona cierniowa — ta sama, którą nosi Czaszka — ląduje nad jego głową.\n\n[{0}] przez chwilę wije się w bólu, gdy ciernie korony wbijają się w skalp; lecz ból jest ulotny.\n\nPo chwili [{0}] zamyka oczy z rozjaśnioną twarzą, jakby doszedł do pewnego zrozumienia.",
+      "pl": "Grzesznik [{0}] stanął przed czaszką i zaczął recytować.\n\nSłów nie słychać, ale brzmi to prosto i szczerze, jak wyznanie grzechów.\n\nNagle błyska nikłe światło.\n\nGdy przygasa, na głowie Grzesznika [{0}] tkwi taka sama cierniowa korona jak na czaszce.\n\nCiernie sprawiają Grzesznikowi [{0}] ból, ale trwa to tylko chwilę.\n\nZaraz potem Grzesznik [{0}] z rozjaśnioną twarzą powoli przymyka oczy, jakby coś zrozumiał.",
       "kr_sha256": "7a35b3f1ca440478712b5ff05b5a38dded7eb5ebce5397f31285ec67a57c652b",
-      "en_sha256": "4819b0408c3c2b6d24ad1e0ada3ae71e3b59d99a40b4f52af7a73454eff523fb",
-      "origin": "ai"
+      "en_sha256": "4819b0408c3c2b6d24ad1e0ada3ae71e3b59d99a40b4f52af7a73454eff523fb"
     },
     "dataList[id=97103402].successDesc[#0]": {
-      "pl": "[{0}] stanął przed Czaszką i zaczął recytować.\n\nTreści recytacji nie słychać, lecz jest spokojna i szczera, jakby wyznawał grzechy.\n\nPromień światła spływa na [{0}], choć w suficie nie ma żadnego otworu.\n\nGdy światło dotyka [{0}], korona cierniowa — ta sama, którą nosi Czaszka — ląduje nad jego głową.\n\nGdy recytacja [{0}] dobiega końca, każdy Grzesznik zamyka oczy z ukojonym wyrazem twarzy.",
+      "pl": "Grzesznik [{0}] stanął przed czaszką i zaczął recytować.\n\nSłów nie słychać, ale brzmi to prosto i szczerze, jak wyznanie grzechów.\n\nChoć sufit jest nienaruszony, na Grzesznika [{0}] spływa z niego światło.\n\nW blasku tego światła na głowie Grzesznika [{0}] pojawia się taka sama cierniowa korona jak na czaszce.\n\nGdy tylko Grzesznik [{0}] kończy recytację, wszyscy Grzesznicy z ulgą na twarzach powoli przymykają oczy.",
       "kr_sha256": "dd959a358be1c6b68d09750a3037d1e0fd2ff20fc7d58c3dd963e16dd39495d8",
-      "en_sha256": "03fca5ef88d73d4e18bc2d6b677c9e7e09497f1c319be1530e6fa0990b885703",
-      "origin": "ai"
+      "en_sha256": "03fca5ef88d73d4e18bc2d6b677c9e7e09497f1c319be1530e6fa0990b885703"
     },
     "dataList[id=97103601].behaveDesc": {
-      "pl": "Kto pójdzie po prezenty?",
+      "pl": "Komu kazać przynieść prezenty?",
       "kr_sha256": "8c37ac87044b9593e2f22deecc8ba38faf889e08147954c9c55577cfe2a56400",
-      "en_sha256": "a699af11169988980bf5295332b743bac2cc4b829baacf43ab61e27b367ec551",
-      "origin": "ai"
+      "en_sha256": "a699af11169988980bf5295332b743bac2cc4b829baacf43ab61e27b367ec551"
     },
     "dataList[id=97103601].failureDesc[#0]": {
-      "pl": "{0} podszedł do gnomów, które pilnie pakowały prezenty.\n\nGnomy chwilę gapiły się na {0} na pusto, po czym w podnieceniu wzbiły narzędzia wysoko w niebo.\n\n'Człowiek-um!!'\n\n'Mało nam ludzkiej masy-um! Cóż za timing-um!!'\n\n'Zabieramy-um!'\n\nGnomy otoczyły {0} i prędko zaczęły pakować Grzesznika do pudełka na prezent.\n\nPędem ruszyliśmy z innymi Grzesznikami, by ocalić {0}, ale...\n\n{0} już stał się prezentem.",
+      "pl": "Grzesznik [{0}] podszedł do gnomów robiących prezenty.\n\nGnomy gapiły się na Grzesznika [{0}] tępo, po czym radośnie wzniosły narzędzia wysoko w górę.\n\n“Człowiek-um!!”\n\n“Brakowało nam ludzi, ale się trafiło-um!!”\n\n“Bierzemy natychmiast-um!!”\n\nGnomy błyskawicznie porwały Grzesznika [{0}] i zaczęły pakować.\n\nRazem z pozostałymi Grzesznikami pospieszyliśmy Grzesznikowi [{0}] na ratunek, ale…\n\nGrzesznik [{0}] zdążył już zostać prezentem.",
       "kr_sha256": "0e965b8f5e0d773f9185a11243d89ddfe7734ea46dbe2cc5193edc8c452797b2",
-      "en_sha256": "8aecd651da8853db658ae28351317d0cb4b8a0ce4cfb9adf6c8393c7d3120d66",
-      "origin": "ai"
+      "en_sha256": "8aecd651da8853db658ae28351317d0cb4b8a0ce4cfb9adf6c8393c7d3120d66"
     },
     "dataList[id=97103601].successDesc[#0]": {
-      "pl": "{0} podszedł do gnomów, które pilnie pakowały prezenty.\n\nGnomy chwilę gapiły się na {0} na pusto, po czym w podnieceniu wzbiły narzędzia wysoko w niebo.\n\n'Człowiek-um!!'\n\n'Mało nam ludzkiej masy-um! Cóż za timing-um!!'\n\n'Zabieramy-um!'\n\nGnomy otoczyły {0} i prędko zaczęły pakować Grzesznika do pudełka na prezent.\n\nPędem chwyciliśmy pudełko, do którego właśnie wpakowywano {0}, i uciekliśmy z całym pakunkiem.\n\n{0} wygląda na mocno wstrząśniętego — co wydaje się rozsądną reakcją, skoro mało zabrakło, by stał się prezentem.",
+      "pl": "Grzesznik [{0}] podszedł do gnomów robiących prezenty.\n\nGnomy gapiły się na Grzesznika [{0}] tępo, po czym radośnie wzniosły narzędzia wysoko w górę.\n\n“Człowiek-um!!”\n\n“Brakowało nam ludzi, ale się trafiło-um!!”\n\n“Bierzemy natychmiast-um!!”\n\nGnomy błyskawicznie porwały Grzesznika [{0}] i zaczęły pakować.\n\nCzym prędzej wraz z pozostałymi Grzesznikami chwyciliśmy Grzesznika [{0}] razem z pudłem i uciekliśmy.\n\nGrzesznik [{0}] wygląda na wykończonego, może dlatego, że o mało nie został prezentem.",
       "kr_sha256": "14065742ff67ce91e80a42b3399079212e0b366de4cb671f3a848c7802eac446",
-      "en_sha256": "ad349f69e3d7132a6bf32481d6ba861a0f7cc3c1a777647188da7f98d1e9e709",
-      "origin": "ai"
+      "en_sha256": "ad349f69e3d7132a6bf32481d6ba861a0f7cc3c1a777647188da7f98d1e9e709"
     },
     "dataList[id=97103601].successDesc[#1]": {
-      "pl": "{0} podszedł do gnomów, które pilnie pakowały prezenty.\n\nGnomy chwilę gapiły się na {0} na pusto, po czym w podnieceniu wzbiły narzędzia wysoko w niebo.\n\n'Człowiek-um!!'\n\n'Mało nam ludzkiej masy-um! Cóż za timing-um!!'\n\n'Zabieramy-um!'\n\nGnomy otoczyły {0} i prędko zaczęły pakować Grzesznika do pudełka na prezent.\n\nPędem chwyciliśmy pudełko, do którego właśnie wpakowywano {0}, i uciekliśmy z całym pakunkiem.\n\n{0} wygląda na mocno wstrząśniętego — co wydaje się rozsądną reakcją, skoro mało zabrakło, by stał się prezentem.",
+      "pl": "Grzesznik [{0}] podszedł do gnomów robiących prezenty.\n\nGnomy gapiły się na Grzesznika [{0}] tępo, po czym radośnie wzniosły narzędzia wysoko w górę.\n\n“Człowiek-um!!”\n\n“Brakowało nam ludzi, ale się trafiło-um!!”\n\n“Bierzemy natychmiast-um!!”\n\nGnomy błyskawicznie porwały Grzesznika [{0}] i zaczęły pakować.\n\nCzym prędzej wraz z pozostałymi Grzesznikami chwyciliśmy Grzesznika [{0}] razem z pudłem i uciekliśmy.\n\nGrzesznik [{0}] wygląda na wykończonego, może dlatego, że o mało nie został prezentem.",
       "kr_sha256": "14065742ff67ce91e80a42b3399079212e0b366de4cb671f3a848c7802eac446",
-      "en_sha256": "ad349f69e3d7132a6bf32481d6ba861a0f7cc3c1a777647188da7f98d1e9e709",
-      "origin": "ai"
+      "en_sha256": "ad349f69e3d7132a6bf32481d6ba861a0f7cc3c1a777647188da7f98d1e9e709"
     },
     "dataList[id=97103701].behaveDesc": {
-      "pl": "Kto podejdzie?",
+      "pl": "Który Grzesznik podejdzie?",
       "kr_sha256": "372c93d29c94c309271dfeee7bcf846fba92e7f32e19c1f1647030326ebf099a",
-      "en_sha256": "3a84fb59761043a9929bb3568abf6eb1f8d5cd9ec3b80c32b999b880757e1402",
-      "origin": "ai"
+      "en_sha256": "3a84fb59761043a9929bb3568abf6eb1f8d5cd9ec3b80c32b999b880757e1402"
     },
     "dataList[id=97103701].failureDesc[#0]": {
-      "pl": "Z każdym krokiem {0} skrzypią drewniane deski podłogi.\n\nOtoczone łóżkiem światła tańczą złowrogo, jakby przestrzegały, byśmy się nie zbliżali.\n\n{0} ostrożnie pochyla się i spogląda pod łóżko.\n\nCiemność, do której zajrzeliśmy z ciekawości, jest głęboka i duszno cicha.\n\n{0} przez dłuższą chwilę zastyga w pochylonej pozie, po czym powoli cofa się krokiem.\n\nCoś skrobie podłogę. Jak na znak, natychmiast odwracamy się i pędem wyrwamy się z pokoju razem z Grzesznikami.\n\nPod łóżkiem mieszka potwór.",
+      "pl": "Przy każdym kroku Grzesznika [{0}] drewniana podłoga skrzypi.\n\nŚwiatła dookoła migoczą niespokojnie, jakby ostrzegały.\n\nGrzesznik [{0}] powoli się schyla i zagląda pod łóżko.\n\nCiemność, w którą zajrzał z ciekawości, jest głęboka i cicha aż do zadławienia.\n\nGrzesznik [{0}] długo trwa w bezruchu, po czym powoli się cofa.\n\nRozlega się drapanie o podłogę i nie oglądając się za siebie, wybiegamy z Grzesznikami z pokoju.\n\nPod łóżkiem mieszka potwór.",
       "kr_sha256": "8b41770da5f256d2ba4965ae49426b9a67f26a14f685decd3a55d9d79eb9f316",
-      "en_sha256": "f52cb581a19fa2a35b560be8bf23b00efdde0fc4d0009dd88e2122e1ecf52f5a",
-      "origin": "ai"
+      "en_sha256": "f52cb581a19fa2a35b560be8bf23b00efdde0fc4d0009dd88e2122e1ecf52f5a"
     },
     "dataList[id=97103701].successDesc[#0]": {
-      "pl": "Z każdym krokiem {0} skrzypią drewniane deski podłogi.\n\nOtoczone łóżkiem światła tańczą złowrogo, jakby przestrzegały, byśmy się nie zbliżali.\n\n{0} ostrożnie pochyla się i spogląda pod łóżko.\n\nTam leżą zgasła latarnia i świecznik — oba powalone.\n\nCzego się baliśmy, nie widać.\n\nPod łóżkiem nic nie mieszka.",
+      "pl": "Przy każdym kroku Grzesznika [{0}] drewniana podłoga skrzypi.\n\nŚwiatła dookoła migoczą niespokojnie, jakby ostrzegały.\n\nGrzesznik [{0}] powoli się schyla i zagląda pod łóżko.\n\nLeżą tam przewrócone: zgaszona latarnia i świecznik.\n\nTego, czego się obawialiśmy, nie widać.\n\nPod łóżkiem nic nie mieszka.",
       "kr_sha256": "91c7d1241580cc14f024987f24f8379e512606502d25ee55f08af526848d3aa2",
-      "en_sha256": "2e39a5e31c0cdb780f0e040a86a168516e95acd0f90e1a98acc5e27d1a56041e",
-      "origin": "ai"
+      "en_sha256": "2e39a5e31c0cdb780f0e040a86a168516e95acd0f90e1a98acc5e27d1a56041e"
     },
     "dataList[id=97103701].successDesc[#1]": {
-      "pl": "Z każdym krokiem {0} skrzypią drewniane deski podłogi.\n\nOtoczone łóżkiem światła tańczą złowrogo, jakby przestrzegały, byśmy się nie zbliżali.\n\n{0} ostrożnie pochyla się i spogląda pod łóżko.\n\nTam leżą zgasła latarnia i świecznik — oba powalone.\n\nCzego się baliśmy, nie widać.\n\nPod łóżkiem nic nie mieszka.",
+      "pl": "Przy każdym kroku Grzesznika [{0}] drewniana podłoga skrzypi.\n\nŚwiatła dookoła migoczą niespokojnie, jakby ostrzegały.\n\nGrzesznik [{0}] powoli się schyla i zagląda pod łóżko.\n\nLeżą tam przewrócone: zgaszona latarnia i świecznik.\n\nTego, czego się obawialiśmy, nie widać.\n\nPod łóżkiem nic nie mieszka.",
       "kr_sha256": "91c7d1241580cc14f024987f24f8379e512606502d25ee55f08af526848d3aa2",
-      "en_sha256": "2e39a5e31c0cdb780f0e040a86a168516e95acd0f90e1a98acc5e27d1a56041e",
-      "origin": "ai"
+      "en_sha256": "2e39a5e31c0cdb780f0e040a86a168516e95acd0f90e1a98acc5e27d1a56041e"
     }
   }
 }

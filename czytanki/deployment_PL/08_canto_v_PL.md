@@ -3202,65 +3202,65 @@ Wszystkie rzucane przez tę jednostkę Monety wypadają Rewersem.
 
 **Wydarzenie · Sprawdzenie łodzi** (piętro 2, sektor 1) — *Queequeg 2*
 
-Nie minęło wiele, odkąd statek ruszył...
+Ledwie statek ruszył…
 
-"Uwaga!"
+“Uaa!”
 
-...Zaczęliśmy słyszeć, jak coś trzęsie pod kadłubem.
+Spod dna zaczęło dobiegać łomotanie.
 
-"Co to takiego...?"
+“Co to…?”
 
-"Zaprawdę, pod naszą burtą może drapać się jakiś wróg!
+“Zda się, jakoby coś tam drapało, zaiste!”
 
-"... No, wróży to nic dobrego. Lepiej sprawdzić."
+“…Niedobrze to wygląda. Lepiej to sprawdzić.”
 
-Co robimy?
+Co robić?
 
-**Wybór 1:** Sprawdzamy dno statku.
+**Wybór 1:** Sprawdzić, co jest pod statkiem.
 
-*Dalej: Sprawdzić dno łodzi (ciąg dalszy poniżej).*
+*Dalej: Sprawdzenie spodu statku (ciąg dalszy poniżej).*
 
-**Wybór 2:** Nie wiemy, co się stanie, jeśli zaczniemy. Zostajemy na miejscach.
+**Wybór 2:** Nie wiadomo, co się stanie. Siedzieć cicho.
 
-*Wynik 1:* "Mamy to zignorować? Co to w ogóle jest..."
+*Wynik 1:* “Chce pan to tak po prostu zignorować? Co, do…”
 
-Zirytowany Grzesznik zaczynał coś wykrzyczeć... lecz w połowie słowa się zatrzymał. Chyba uznał to za stracony wysiłek.
+Zirytowana Grzesznica już miała wybuchnąć, ale chyba uznała, że to bez sensu, i przełknęła złość.
 
-"...Drapanie coraz się nasila."
+“…Drapanie wciąż się nasila.”
 
-Uczciwie mówiąc, to nie jest zwykły statek... więc może on po prostu od czasu do czasu wydaje takie dźwięki.
+Podobno to nie jest zwyczajny statek, więc może po prostu takie ma zwyczaje.
 
-"...Wygląda na to, że zamilkło."
+“…Ucichło, jak widać.”
 
-"Czasem bezczynność rzeczywiście bywa rozwiązaniem."
+“Czasem zignorować to najlepsze wyjście.”
 
-Po chwili dźwięki drapania ucichły, jakby nigdy nie istniały.
+Po chwili drapanie ucichło, jakby go nigdy nie było.
 
-...Chyba to nie statek był ich źródłem. Mieliśmy szczęście.
+…Najwyraźniej to jednak nie statek wydawał te dźwięki. Mieliśmy szczęście.
 
-*Wynik 2:* "Mamy to zignorować? Co to w ogóle jest..."
+*Wynik 2:* “Chce pan to tak po prostu zignorować? Co, do…”
 
-Zirytowany Grzesznik zaczynał coś wykrzyczeć... lecz w połowie słowa się zatrzymał. Chyba uznał to za stracony wysiłek.
+Zirytowana Grzesznica już miała wybuchnąć, ale chyba uznała, że to bez sensu, i przełknęła złość.
 
-"...Drapanie coraz się nasila."
+“…Drapanie wciąż się nasila.”
 
-Uczciwie mówiąc, to nie jest zwykły statek... więc może on po prostu od czasu do czasu wydaje takie dźwięki.
+Podobno to nie jest zwyczajny statek, więc może po prostu takie ma zwyczaje.
 
-A jeśli... nie...
+A jeśli… nie…
 
-"Zaraz, to mi przypomina. Te statki pirackie..."
+“Skoro o tym mowa, tamci piraci też…”
 
-"Chyba po to były te gwoździe wbite w dno."
+“To dlatego nabili gwoździe na dnie?”
 
-Drapanie wciąż się nasila, aż przesuwa się w stronę burty. Wkrótce jego źródło wychodzi na jaw.
+Drapanie przesuwało się z dna coraz wyżej, po burcie, aż wreszcie jego źródło się ukazało.
 
-...Syreny.
+…Syreny.
 
-"Zaraza, jednak trzeba było sprawdzić."
+“Cholera, trzeba było jednak sprawdzić.”
 
-Nie miałem na to żadnej odpowiedzi.
+Na to burczenie nie miałem nic do powiedzenia.
 
-Trzeba było walczyć.
+Zostało tylko rozprawić się z syrenami, które wpełzły na pokład.
 
 *Walka po tym wyborze:*
 
@@ -3268,35 +3268,53 @@ Trzeba było walczyć.
 
 *Opis przy wcześniejszym spotkaniu: Zblakły Stwór-Tarcza, Zblakły Stwór-Pałka, Blada Biała Syrena.*
 
-**Sprawdzić dno łodzi — ciąg dalszy** *(po wyborze „Sprawdzamy dno statku.”)*
+**Sprawdzenie spodu statku — ciąg dalszy** *(po wyborze „Sprawdzić, co jest pod statkiem.”)*
 
-„Jasne, że trzeba."  
-Skoro tylko postanowiliśmy sprawdzić dno łodzi, od rufy odbiło się potężne wstrząśnięcie.  
-„Syreny! Coś wspina się od spodu…"  
-„Jeśli ktoś wyjdzie i zrzuci je, zanim wejdą na pokład, zminimalizujemy straty."  
-Ledwie to padło, dwóch Grzeszników zerwało się z miejsc i podeszło do mnie.  
-„Ja pójdę, Kierowniku!"  
-„Nie. Ja lepiej nadam się do tego."  
-Dwóch Grzeszników zaczęło przekomarzać się, kto rozwiąże sprawę skuteczniej.
+“Oczywiście, że trzeba.”
 
-*Wybór:* …Nie wiadomo, co się tam wydarzy, więc lepiej, żeby poszedł Grzesznik, który boi się mniej.
+Ledwie postanowiliśmy sprawdzić spód statku, rufą wstrząsnęło potężne uderzenie.
 
-*Sukces:* Grzesznik z trudem odbił Syrenę próbującą wspiąć się z wód.
+“Syreny! Chcą wejść od spodu…”
 
-*Sukces:* Grzesznik w sekundzie po mojej decyzji rzucił się pędem i roztrzaskał głowę Syrenie, która dopiero co przekradała się na łódź.  
-„Nie można marnować czasu na takie syreny."  
-Za mówiącym Grzesznikiem odpadło coś o znajomym kształcie.  
-„……."  
-To odznaka pracownika LCCB… taka sama, jaką miał Pilot.  
-…Ciężko mi na sercu, ale trzeba iść dalej.
+“Jeśli ktoś je strąci, zanim wszystkie wejdą na pokład, ograniczymy straty.”
 
-*Porażka:* Grzesznik zamarł, gdy jego spojrzenie spotkało się ze spojrzeniem Syreny wspinającej się z wody.  
-„……."  
-A może zachwiało nim coś innego niż oczy.  
-„Czemu stoisz?!"  
-„Za chwilę wlecą stadami!"  
-…Najpierw trzeba rozprawić się z tymi, które już się wdrapały.  
-Powód dowiemy się później.
+Ledwie to padło, dwójka Grzeszników zerwała się z miejsc i podeszła do mnie.
+
+“Ja pójdę, Kierowniku!”
+
+“Nie, w takiej chwili lepiej sprawdzę się ja.”
+
+Warczą na siebie nawzajem, przekonując, że to właśnie oni załatwią sprawę skuteczniej.
+
+*Wybór:* …Nie wiadomo, co się stanie, więc lepiej posłać kogoś, kto mniej się boi.
+
+*Sukces:* Grzesznik z trudem strąca syrenę, która próbuje wydostać się spod wody.
+
+*Sukces:* Ledwie słyszy moją odpowiedź, Grzesznik wypada jak strzała i rozbija łeb syreny, która właśnie przełazi przez burtę.
+
+“Nie możemy marnować czasu na takie syreny.”
+
+Za plecami Grzesznika odpada coś o dziwnie znajomym kształcie.
+
+“…”
+
+To identyfikator pracowniczy LCCB, taki sam, jaki widzieliśmy, ratując Pilota.
+
+…Ciężko na sercu, ale trzeba płynąć dalej.
+
+*Porażka:* Grzesznik spotyka się wzrokiem z syreną wyłażącą spod wody.
+
+“…”
+
+A może to nie oczy, tylko coś innego wytrąciło Grzesznika z równowagi.
+
+“Czemu tak stoisz?!”
+
+“Teraz włażą całą chmarą!”
+
+…Najpierw trzeba się rozprawić z syrenami, które wdrapały się na pokład.
+
+Powody wyjaśnimy później.
 
 *Walka po porażce:*
 
@@ -3310,74 +3328,59 @@ Powód dowiemy się później.
 
 *Opis przy wcześniejszym spotkaniu: Zblakły Stwór-Pirat, Zblakły Stwór-Hak, Zblakły Stwór-Tarcza, Zblakły Stwór-Pałka.*
 
-**Wydarzenie · W prawo czy w lewo** (piętro 2, sektor 1) — *Queequeg 4*
+**Wydarzenie · Skręt w prawo i w lewo** (piętro 2, sektor 1) — *Queequeg 4*
 
-Weszliśmy chyba w ciasny kanał.  
-„…Kierowniku."  
-Pod powierzchnią widać Syreny.  
-Syreny przyklejone do ścian także wpatrują się w nas.  
-„Trudno tu. Sterować. Pilnować. Kierunku. Naraz. Trudno."  
-Chyba ktoś będzie musiał wybrać drogę i pomóc w nawigacji.
+Chyba wpłynęliśmy do wąskiego kanału.
 
-*Wybór:* Który Grzesznik będzie odpowiedni?
+“…Kierowniku.”
 
-*Sukces:* „W lewo!"  
-„…Trójdroże? O, wolne na godzinie drugiej!"  
-Dzięki jasnym wskazówkom Grzesznika sprawnie płynęliśmy kanałem.  
-„…Coś te ataki nie mają końca."  
-Ale Syreny wciąż się wspinają, a końca kanału nie widać.
+Pod powierzchnią widać syreny.
 
-*Sukces:* „W lewo!"  
-„…Trójdroże? O, wolne na godzinie drugiej!"  
-Dzięki jasnym wskazówkom Grzesznika sprawnie płynęliśmy kanałem.  
-„…Dawno, nieprawdaż? Takiego czegoś."  
-„Bywało. Starbuck przy sterze. Ty i ja, krzyczący do Starbucka…"  
-„Tak…"  
-„…Coś te ataki nie mają końca."  
-Ale Syreny wciąż się wspinają, a końca kanału nie widać.
+Syreny przyczepione do ścian też nas obserwują.
 
-*Dalej: W prawo czy w lewo (ciąg dalszy poniżej).*
+“Trudno, tutaj. Sterować, kurs wyznaczać. Ciężko, naraz.”
 
-*Porażka:* „W pra— nie, w lewo! Chyba lewa jest wolna…"  
-„…Są trzy drogi. E… to znaczy…"  
-Grzesznik, jak się zdaje, słabo orientował się w trasie i nie zdążył przekazać kierunku…"  
-„Czat, do walki…!"  
-Wynik był oczywisty.
+Ktoś musi wskazywać drogę, żeby pomóc w nawigacji.
 
-*Walka po porażce:*
+*Wybór:* Który Grzesznik się do tego nada?
 
-- **Fala 1:** Blada Biała Syrena ×3 (poz. 38); Blada Splątana Syrena ×2 (poz. 38); Blada Biała Syrena ×1 (poz. 38) (wsparcie); Blada Splątana Syrena ×1 (poz. 38) (wsparcie); Blada Biała Syrena ×1 (poz. 38) (wsparcie); Blada Splątana Syrena ×1 (poz. 38) (wsparcie); Blada Biała Syrena ×1 (poz. 38) (wsparcie)
+*Sukces:* “W lewo!”
 
-*Opis przy wcześniejszym spotkaniu: Blada Biała Syrena, Blada Splątana Syrena.*
+“…Rozwidlenie na trzy? Ach, na drugiej jest czysto!”
 
-**W prawo czy w lewo — ciąg dalszy** *(po sukcesie)*
+Dzięki jasnym wskazówkom Grzesznika pędzimy przez kanał.
 
-„Jeszcze. Wyjście. Daleko."
+“…Ale się pchają, cholerstwa, końca nie widać.”
 
-*Wybór:* Chyba ktoś będzie musiał dalej trzymać kierunek. Tym razem też w ten sam sposób?
+Syreny jednak wciąż wyłażą, a końca kanału nadal nie widać.
 
-*Sukces:* „Tutaj prosto!"  
-„…Teraz! Ster ostro w prawo!"  
-Dzięki jasnym wskazówkom Grzesznika sprawnie płynęliśmy kanałem.  
-„…Coś te ataki nie mają końca."  
-Ale Syreny wciąż się wspinają, a końca kanału nie widać.
+*Sukces:* “W lewo!”
 
-*Sukces:* „Tutaj prosto!"  
-„…Teraz! Ster ostro w prawo!"  
-Dzięki jasnym wskazówkom Grzesznika sprawnie płynęliśmy kanałem.  
-„…Dawno, nieprawdaż? Takiego czegoś."  
-„Bywało. Starbuck przy sterze. Ty i ja, krzyczący do Starbucka…"  
-„Tak…"  
-„…Coś te ataki nie mają końca."  
-Ale Syreny wciąż się wspinają, a końca kanału nie widać.
+“…Rozwidlenie na trzy? Ach, na drugiej jest czysto!”
 
-*Dalej: W prawo czy w lewo (ciąg dalszy poniżej).*
+Dzięki jasnym wskazówkom Grzesznika pędzimy przez kanał.
 
-*Porażka:* „…Czy idzie się tędy tylko prosto?"  
-„A-acz! Chyba właśnie mijałem inną drogę i przegapiłem…"  
-Grzesznik, jak się zdaje, kiepsko orientował się w trasie i nie zdołał szybko przekazać kierunku…  
-„Czat, do walki…!"  
-Wynik był oczywisty.
+“…Dawno już tak nie było.”
+
+“Często, było. Starbuck, ster trzyma. Ty i ja, krzyczymy…”
+
+“No tak…”
+
+“…Ale się pchają, cholerstwa, końca nie widać.”
+
+Syreny jednak wciąż wyłażą, a końca kanału nadal nie widać.
+
+*Dalej: Skręt w prawo i w lewo (ciąg dalszy poniżej).*
+
+*Porażka:* “W pra… nie, w lewo! W lewo chyba czysto…”
+
+“…Przecież to rozwidlenie na trzy. Eee… to…”
+
+Grzesznik chyba kiepsko się orientuje w terenie, bo nie wskazuje drogi dość szybko…
+
+“Tsk, do walki…!”
+
+Skutek był łatwy do przewidzenia.
 
 *Walka po porażce:*
 
@@ -3385,32 +3388,97 @@ Wynik był oczywisty.
 
 *Opis przy wcześniejszym spotkaniu: Blada Biała Syrena, Blada Splątana Syrena.*
 
-**W prawo czy w lewo — ciąg dalszy** *(po sukcesie)*
+**Skręt w prawo i w lewo — ciąg dalszy** *(po sukcesie)*
 
-„Finał. Zaraz. Wyjdziemy. Do następnej przestrzeni."  
-Wydaje się, że wyjście jest naprawdę blisko.
+“Jeszcze. Wyjście. Daleko.”
 
-*Wybór:* Do samego końca trzeba będzie dobrze wskazywać kierunek.
+*Wybór:* Trzeba dalej wskazywać kurs. Zrobić to tak samo jak poprzednio?
 
-*Sukces:* „Robi się szerzej… O! Wodospad! Trzymać przy powierzchni!"  
-„Uff… o! Znowu skały! Trzymać lewą… i ostro w prawo!"  
-Dzięki pewnym wskazówkom Grzesznik prześlizgnęliśmy się obok wszystkich nacierających Syren i wydostaliśmy się z kanału.
+*Sukces:* “Tu cały czas prosto!”
 
-*Sukces:* „Robi się szerzej… O! Wodospad! Trzymać przy powierzchni!"  
-„Uff… o! Znowu skały! Trzymać lewą… i ostro w prawo!"  
-Dzięki pewnym wskazówkom Grzesznik prześlizgnęliśmy się obok wszystkich nacierających Syren i wydostaliśmy się z kanału.  
-„…Dawno, nieprawdaż? Takiego czegoś."  
-„Bywało. Starbuck przy sterze. Ty i ja, krzyczący do Starbucka…"  
-„Tak…"  
-Po łodzi wsiąkła krew i olej Syren, których przebyliśmy po drodze.  
-„Przydadzą się. Te. Do beczki."  
-Gdy przelewałem do beczki olej rozlewający się po pokładzie, łódź sama dryfowała do następnej przestrzeni.
+“…Teraz! Ster prawo na burt!”
 
-*Porażka:* „…? A! Wodospad…?! T-to znaczy…"  
-„Hę, heee… n-nie widzę dobrze przed sobą…"  
-Grzesznik chyba robił, co mógł, ale chyba z wyczerpania nie potrafił podawać skutecznych wskazówek.  
-„Ugh… już prawie widać koniec…!"  
-Czyż do samego końca nie pozostaje nam nic innego, jak przygotować się do walki.
+Dzięki jasnym wskazówkom Grzesznika pędzimy przez kanał.
+
+“…Ale się pchają, cholerstwa, końca nie widać.”
+
+Syreny jednak wciąż wyłażą, a końca kanału nadal nie widać.
+
+*Sukces:* “Tu cały czas prosto!”
+
+“…Teraz! Ster prawo na burt!”
+
+Dzięki jasnym wskazówkom Grzesznika pędzimy przez kanał.
+
+“…Dawno już tak nie było.”
+
+“Często, było. Starbuck, ster trzyma. Ty i ja, krzyczymy…”
+
+“No tak…”
+
+“…Ale się pchają, cholerstwa, końca nie widać.”
+
+Syreny jednak wciąż wyłażą, a końca kanału nadal nie widać.
+
+*Dalej: Skręt w prawo i w lewo (ciąg dalszy poniżej).*
+
+*Porażka:* “…Tu da się tylko prosto?”
+
+“A, ach! Chyba była inna droga, ale przegapiliśmy…”
+
+Grzesznik chyba kiepsko się orientuje w terenie, bo nie wskazuje drogi dość szybko…
+
+“Tsk, do walki…!”
+
+Skutek był łatwy do przewidzenia.
+
+*Walka po porażce:*
+
+- **Fala 1:** Blada Biała Syrena ×3 (poz. 38); Blada Splątana Syrena ×2 (poz. 38); Blada Biała Syrena ×1 (poz. 38) (wsparcie); Blada Splątana Syrena ×1 (poz. 38) (wsparcie); Blada Biała Syrena ×1 (poz. 38) (wsparcie); Blada Splątana Syrena ×1 (poz. 38) (wsparcie); Blada Biała Syrena ×1 (poz. 38) (wsparcie)
+
+*Opis przy wcześniejszym spotkaniu: Blada Biała Syrena, Blada Splątana Syrena.*
+
+**Skręt w prawo i w lewo — ciąg dalszy** *(po sukcesie)*
+
+“Końcówka. Zaraz, wypływamy. Do następnej przestrzeni.”
+
+Wyjście chyba już niedaleko.
+
+*Wybór:* Do samego końca trzeba dobrze wskazywać kurs.
+
+*Sukces:* “Robi się szeroko… Ach! Wodospad w dół! Trzymać się tuż przy wodzie!”
+
+“Uff… Ach! Rafa za rafą! W lewo, trzymać lewo… a teraz w prawo!”
+
+Dzięki pewnym poleceniom Grzesznika zostawiamy w tyle wszystkie syreny i wypływamy z kanału.
+
+*Sukces:* “Robi się szeroko… Ach! Wodospad w dół! Trzymać się tuż przy wodzie!”
+
+“Uff… Ach! Rafa za rafą! W lewo, trzymać lewo… a teraz w prawo!”
+
+Dzięki pewnym poleceniom Grzesznika zostawiamy w tyle wszystkie syreny i wypływamy z kanału.
+
+“…Dawno już tak nie było.”
+
+“Często, było. Starbuck, ster trzyma. Ty i ja, krzyczymy…”
+
+“No tak…”
+
+Statek jest cały przesiąknięty krwią i tłuszczem syren, które oblepiły go po drodze.
+
+“Przydadzą się. Te. Do beczki włożyć.”
+
+Gdy przelewamy do beczek tłuszcz, który chlupie po pokładzie, statek sam spływa do następnego obszaru.
+
+*Porażka:* “…? Ach! Wodospad…?! T-to…”
+
+“Uch, uff… N-nic nie widać…”
+
+Grzesznik chyba robi, co może, ale może przez zmęczenie nie potrafi wydawać skutecznych poleceń.
+
+“Kh… Już widać koniec…!”
+
+Czyli do samego końca trzeba szykować się do walki.
 
 *Walka po porażce:*
 
@@ -3440,29 +3508,43 @@ Czyż do samego końca nie pozostaje nam nic innego, jak przygotować się do wa
 
 **Punkt wyboru 1**
 
-*Zapowiedź:* Co to właściwie lśni w tym kipiącym gnójbie?
+*Zapowiedź:* Co tak lśni w tym bulgoczącym plugastwie?
 
-Gdy przyjrzeć się bliżej, to chyba rzecz jak klejnot.  
-Po długim, długim czekaniu…  
-w końcu się narodził w gnójbie, który to wypluwa i ponownie połyka przy każdym ruchu.  
-Jeśli więc odbiorę mu klejnot, może straci sens istnienia i runie.
+Gdy się przyjrzeć, wygląda to na coś w rodzaju klejnotu.
 
-*Wybór:* Który Grzesznik pozbawi je znaczenia?
+Po długim, długim czekaniu…
 
-*Sukces:* Grzesznik wyciąga rękę ku białemu światłu.  
-Lepka zielona zgniłość wspina się po ręce, żarzący ból, tarzające się larwy — ciało i duch Grzesznika chwieją się coraz bardziej.  
-Ale mimo tej okropności Grzesznik wydobył klejnot i podniósł go.  
-!!!  
-Krótko rozbrzmiał niezrozumiały ryk.  
-Co prawda zaraz wytworzył sobie w paszczy coś nowego…  
-Ale to na pewno nie to samo, co poprzednio.
+narodził się wreszcie w plugastwie, które to coś przy każdym ruchu wypluwa i na nowo w siebie wciąga.
 
-*Porażka:* Grzesznik wyciąga rękę ku białemu światłu.  
-Lepka zielona zgniłość wspina się po ręce, żarzący ból, tarzające się larwy — ciało i duch Grzesznika chwieją się coraz bardziej.  
-…Szukanie czegokolwiek w tej makabrycznej zawiesinie na pewno nie należy do łatwych.  
-Z Grzesznika było podobnie.  
-Cierpliwość ma gdzieś swoją granicę i w końcu musiał wyrwać rękę niczego nie wskorałszy.  
-Ani ono, ani Grzesznika. Nie zostanie po tym nic prócz ran.
+A jeśli ten klejnot mu odebrać, może straci sens istnienia i się rozpadnie.
+
+*Wybór:* Który Grzesznik odbierze temu czemuś sens?
+
+*Sukces:* Grzesznik wyciąga rękę ku białemu blaskowi.
+
+Lepkie zielone plugastwo pełznie po ręce, pali żar, wiercą się larwy, a ciało i umysł Grzesznika coraz bardziej tracą równowagę.
+
+A jednak nawet w tak okropnym położeniu Grzesznik wyrywa klejnot i unosi go w górę.
+
+!!!
+
+Rozlega się krótki, niezrozumiały ryk.
+
+To coś szybko wytwarza w paszczy nowy przedmiot, ale…
+
+na pewno nie jest już tym samym, co przed chwilą.
+
+*Porażka:* Grzesznik wyciąga rękę ku białemu blaskowi.
+
+Lepkie zielone plugastwo pełznie po ręce, pali żar, wiercą się larwy, a ciało i umysł Grzesznika coraz bardziej tracą równowagę.
+
+…W takim okropnym położeniu niełatwo czegoś szukać.
+
+Grzesznik też się o tym przekonuje.
+
+Cierpliwość w pewnej chwili się kończy i w końcu trzeba cofnąć rękę z niczym.
+
+Tamtemu czemuś i Grzesznikowi zostają tylko rany.
 
 **Części (anatomia):**
 
@@ -3572,44 +3654,71 @@ gdy dochodzi do siebie z Przełamania, zyskuje 10 Zielonego Śluzu.
 - **Zielony Śluz** — gdy zostaje pokonana przez Wędrowną Perłę, Wędrowna Perła zyskuje 3 Zielonego Śluzu.
 - **Skażający śluz** — Koniec tury: nakłada (2 + liczba żyjących Zielonych Śluzów) Zatrucia wszystkim wrogom.
 
-**Wydarzenie · W stronę Tętnicy** (piętro 2, sektor 1) — *Prawy Przedsionek 3*
+**Wydarzenie · Ku tętnicy** (piętro 2, sektor 1) — *Prawy Przedsionek 3*
 
-Po pokonaniu Anomalii płynęliśmy przez chwilę bez przeszkód, gdy…  
-„Ściana…"  
-…przed nami stanęła ściana o potężnej grubości.  
-„Za ścianą. Tętnica. Jest."  
-„Otwiera. Zamyka. Okno. Krótkie. Jeśli Syrena chwyci. Przetnie. Na dwoje."  
-Gdy tylko skończyła mówić, ściana nagle otworzyła się z potężnym wstrząsem.  
-„Zrzucać. Syreny. Jeśli zwolnimy. Połowa."  
-Jakby wyczuły drgania, Syreny, które dotąd czekały cicho, rzuciły się na naszą łódź.
+Po walce z Anomalią płynęliśmy dłuższą chwilę, aż w końcu…
 
-*Wybór:* Którego Grzesznika wystawić na czoło, by zrzucać Syreny?
+“Ściana…?”
 
-*Sukces:* Grzesznik wysuwa się na czoło i strzasa Syreny z łodzi.  
-„Wystarczy, tyle."  
-„Dobrze, że przeszliśmy cało…"  
-„Uff, ta ściana drga. Zaraz się zatrzaśnie…"  
-Zanim zdążono dokończyć, ledwie rufa naszej łodzi minęła ścianę, ta z hukiem się zatrzaskała.  
-…Płyńmy dalej w stronę Tętnicy.
+Przed nami wyrosła ściana niesamowitej grubości.
 
-*Sukces:* Grzesznik wysuwa się na czoło i strzasa Syreny z łodzi.  
-„Wystarczy, tyle."  
-„Dobrze, że przeszliśmy cało…"  
-„Nie można tracić czujności. Skupcie się."  
-„Uff, ta ściana drga. Zaraz się zatrzaśnie…"  
-Zanim zdążono dokończyć, ledwie rufa naszej łodzi minęła ścianę, ta z hukiem się zatrzaskała.  
-…Płyńmy dalej w stronę Tętnicy.
+“Za tym, jest. Tętnica.”
 
-*Porażka:* Grzesznik wysuwa się na czoło i strzasa Syreny z łodzi.  
-Ale…  
-„Chyba jest ich więcej, niż myśleliśmy…?"  
-„Hej! Pomóż mu!"  
-„Agh, m-moment…!"  
-Grzesznicy, czując powagę sytuacji, rzucili się na Syreny, splątawszy się wzajemnie.  
-Dzięki temu zdołaliśmy jakoś przegonić Syreny i wydostać się, zanim szczelina się zamknie, ale…  
-„Haa…"  
-Wszyscy są wyczerpani, a niektórzy chyba odnieśli niespodziewane rany.  
-…Nie zostaje nic innego, niż płynąć dalej do Tętnicy.
+“Otwiera, zamyka, w swoim czasie. Krótko. Ta chwila. Syrena złapie, roztrzaska. Na dwoje.”
+
+Ledwie to wybrzmiało, ściana przed nami z ogromnym wstrząsem nagle się rozwarła.
+
+“Syreny, strącać. Wolno płyniemy, to. Na dwoje.”
+
+Może wyczuły drgania, bo syreny, przez chwilę spokojne, rzucają się na nas jak jeden mąż.
+
+*Wybór:* Który Grzesznik ma stanąć na czele i strącać syreny?
+
+*Sukces:* Grzesznik występuje naprzód i strąca syreny.
+
+“Dobra, wystarczy.”
+
+“Całe szczęście, że przeszliśmy bez szwanku…”
+
+“Uff, ta ściana tak drga, że zaraz się zamk…”
+
+Nim te słowa wybrzmiały, ledwie nasz statek przepłynął, ściana zatrzasnęła się z niesamowitą siłą.
+
+…Płyńmy dalej do tętnicy.
+
+*Sukces:* Grzesznik występuje naprzód i strąca syreny.
+
+“Dobra, wystarczy.”
+
+“Całe szczęście, że przeszliśmy bez szwanku…”
+
+“Nie ma czasu na oddech. Skupmy się dalej.”
+
+“Uff, ta ściana tak drga, że zaraz się zamk…”
+
+Nim te słowa wybrzmiały, ledwie nasz statek przepłynął, ściana zatrzasnęła się z niesamowitą siłą.
+
+…Płyńmy dalej do tętnicy.
+
+*Porażka:* Grzesznik występuje naprzód i strąca syreny.
+
+Ale…
+
+“Chyba jest ich więcej, niż myśleliśmy…?”
+
+“Hej! Pomóż!”
+
+“Uuu, ch-chwila…”
+
+Czując powagę sytuacji, Grzesznicy rzucili się na syreny, plącząc się nawzajem.
+
+Dzięki temu jakoś przegnaliśmy syreny i zdążyliśmy przepłynąć, zanim przejście się zamknęło, ale…
+
+“Haa…”
+
+Wszyscy są wyczerpani, a niektórzy odnieśli niespodziewane rany.
+
+…Na razie pozostaje płynąć dalej do tętnicy.
 
 **Spotkanie 10 · Walka z Anomalią** (piętro 2, sektor 1) — *Prawa Komora*
 
@@ -3760,30 +3869,45 @@ Wszyscy są wyczerpani, a niektórzy chyba odnieśli niespodziewane rany.
 
 **Punkt wyboru 1**
 
-*Zapowiedź:* Kreśli słowa, a końca brak.
+*Zapowiedź:* Pisze i pisze, a końca nie widać.
 
-Koniec tych linii, kreślonych płonącym piórem, na pewno nie nastąpi.  
-A jednak trzeba pisać dalej.  
-Bo nowe jutro przelewa się bez końca.
+Tekst spisywany płonącym piórem z pewnością nie ma końca.
+
+A jednak musi pisać.
+
+Bo wciąż wylewają się nowe, nieskończone przyszłości.
 
 *Wybór:* Który Grzesznik odczyta te zapiski?
 
-*Sukces:* Grzesznik zagłusił płonące płomienie i przyjrzał się zapisanym słowom.  
-@#$!@%!!@%!@%!@%  
-Grzesznik nie rozumiał ani słowa… ale wkrótce poczuł, że nie ma takiej potrzeby.  
-Grzesznik przyjął te zapiski, jakby po prostu popłynęły do niego.  
-Głowa ściskała się boleśnie, ale broń w dłoni zdawała się napełniać mocą.  
-A gdy podniósł wzrok — jeden z łbów tamtej rzeczy wpatrywał się w niego.
+*Sukces:* Grzesznik gasi buzujące płomienie i wpatruje się w pismo.
 
-*Porażka:* Czy nie dało się zagłusić wszystkich płomieni?  
-W niezręcznej ciszy Grzesznik przyjrzał się zapisanym słowom.  
-@#$!@%!!@%!@%!@%  
-Wrażenie zaprzeczenia i trwogi wpełzło po całym ciele Grzesznika.  
-Odruchowy krok w tył zdaje się rzeczą zbyt naturalną.  
-Czy to odruchowe odrzucenie było błędem?  
-Księga Proroctw, pełna zapisanych słów, potoczyła się po podłodze.  
-Leżała na ziemi, rozwinięta na pokaz przed wszystkimi…  
-I każdy z Grzeszników zdaje się otrząsnąć z niewysłowionego wstrząsu.
+@#$!@%!!@%!@%!@%
+
+Nie da się rozszyfrować ani okruszyny sensu, ale wkrótce staje się jasne, że wcale nie trzeba.
+
+Grzesznik przyjmuje te słowa tak, jakby same w niego wpływały.
+
+Głowę ściska coś z całej siły, ale dłoń zaciśnięta na broni wzbiera mocą.
+
+Gdy nagle podnosi wzrok, jedna z głów tamtego czegoś mierzy Grzesznika spojrzeniem.
+
+*Porażka:* Może nie udało się zgasić wszystkich płomieni?
+
+W niezręcznej atmosferze Grzesznik wpatruje się w pismo.
+
+@#$!@%!!@%!@%!@%
+
+Po całym ciele pełznie w górę nieczyste, przerażające wrażenie.
+
+Cofnąć się odruchowo to chyba najnaturalniejsza rzecz pod słońcem.
+
+Może błędem było to machnięcie ręką?
+
+Księga proroctw, zapisana od deski do deski, spada na ziemię.
+
+Leży otwarta, jakby na pokaz dla wszystkich…
+
+a wszyscy Grzesznicy przeżywają na widok tych słów wstrząs nie do opisania.
 
 **Części (anatomia):**
 
@@ -3891,36 +4015,51 @@ gdy Tarcza się wyczerpie, Candle gasną w następnej turze.
 
 **Wydarzenie · Tętnica** (piętro 2, sektor 1) — *Echo Bicia Serca*
 
-To na pewno tętnica, o której mówiła Ahab. Gdy to przecniemy... droga do centrum serca stanie otworem.
+To musi być tętnica, o której mówiła Ahab. Jeśli ją przetniemy, otworzy się droga do samego środka serca.
 
-**Wybór 1:** Przecinamy tętnicę.
+**Wybór 1:** Przeciąć tętnicę.
 
-*Dalej: Tętnica Moby Dicka (ciąg dalszy poniżej).*
+*Dalej: Przecięcie tętnicy Moby Dicka (ciąg dalszy poniżej).*
 
-**Tętnica Moby Dicka — ciąg dalszy** *(po wyborze „Przecinamy tętnicę.”)*
+**Przecięcie tętnicy Moby Dicka — ciąg dalszy** *(po wyborze „Przeciąć tętnicę.”)*
 
-„Grubsza, niż myślałem…"  
-I zgodnie z tym słowem — nie przypomina miękkiej i cienkiej Tętnicy, którą można sobie wyobrazić.  
-Jedno cięcie będzie trudne, a jeśli stracimy tu zbyt wiele czasu, ciężko będzie zdążyć na umówioną zbiórkę.
+“Grubsza, niż się zdawało…”
 
-*Wybór:* Czy jest… ktoś, kto zetnie ją jednym ruchem?
+Rzeczywiście, nie ma w niej nic z delikatności i cienkości, jakie przywodzi na myśl słowo “tętnica”.
 
-*Sukces:* Grzesznik wyrównał oddech i skupił się…  
-„Ooo!"  
-i jednym cięciem rozciął Tętnicę na dobre.  
-„Wylewa się przerażającą siłą."  
-Zaledwie zdążyłem pomyśleć, że krew bucha strumieniem, gdy ciasno zatkana droga powoli zaczęła się otwierać.  
-…Płyńmy do Serca.
+Trudno będzie przeciąć ją za jednym razem, a jeśli zmarnujemy tu czas, trudno będzie zdążyć na umówione spotkanie.
 
-*Porażka:* Grzesznik uderzył w Tętnicę z całej siły, ale…  
-„Tylko rysa…"  
-Tętnica nawet nie drgnęła.  
-„A czasu coraz mniej…"  
-Skonsternowany Grzesznik zaczął uderzać w Tętnicę raz za raz, tak gwałtownie, że mogło się to wydawać przesadą.  
-…Na szczęście zdołaliśmy przeciąć Tętnicę szybciej, niż myślałem, ale Grzesznik wygląda na porządnie zmęczonego.  
-„Wylewa się przerażającą siłą."  
-Zaledwie zdążyłem pomyśleć, że krew bucha strumieniem, gdy ciasno zatkana droga powoli zaczęła się otwierać.  
-…Płyńmy do Serca.
+*Wybór:* Czy… któryś Grzesznik zdoła to zrobić jednym cięciem?
+
+*Sukces:* Grzesznik wyrównuje oddech i skupia się…
+
+“Ooo!”
+
+I jednym ciosem przecina tętnicę głęboko.
+
+“Tryska z przeraźliwą siłą, zaiste.”
+
+Krew bucha, a droga, zamknięta szczelnie jak ściana, powoli się otwiera.
+
+…Płyńmy do serca.
+
+*Porażka:* Grzesznik wali w tętnicę z całych sił, ale…
+
+“Ledwie draśnięcie…”
+
+Tętnica nawet nie drgnęła.
+
+“Nie ma czasu…”
+
+Zdenerwowany Grzesznik rąbie tętnicę raz po raz, aż przesadnie gwałtownie.
+
+…Na szczęście udaje się ją przeciąć szybciej, niż się spodziewałem, ale Grzesznik jest wyraźnie zmęczony.
+
+“Tryska z przeraźliwą siłą, zaiste.”
+
+Krew bucha, a droga, zamknięta szczelnie jak ściana, powoli się otwiera.
+
+…Płyńmy do serca.
 
 **Spotkanie 13 · Walka z Anomalią** (piętro 2, sektor 1) — *Echo Bicia Serca 2*
 
@@ -4006,86 +4145,115 @@ Zaledwie zdążyłem pomyśleć, że krew bucha strumieniem, gdy ciasno zatkana 
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          4 |         +2 |      2 |    1 |
 
-**Wydarzenie · Skrzynie z zaopatrzeniem** (piętro 2, sektor 1) — *Echo Bicia Serca 3*
+**Wydarzenie · Zabrać zaopatrzenie** (piętro 2, sektor 1) — *Echo Bicia Serca 3*
 
-"To... drewniana skrzynia?"
+“To… drewniana skrzynia?”
 
-Grzesznicy wypatrzyli chaotycznie porzuconą stertę skrzyń.
+Spojrzałem tam, gdzie wskazywali Grzesznicy: w nieładzie piętrzyły się jakieś skrzynie.
 
-"Po wyglądzie można wywnioskować, że służyć miały za skrzynie zaopatrzeniowe."
+“Wyglądają na przygotowane jako zaopatrzenie.”
 
-Na niektórych widnieje logo Twinhook Pirates, na innych logo Before Team.
+Na jednych widnieje godło Piratów Dwóch Haków, na innych logo LCCB.
 
-Wieloryb musiał połknąć i te skrzynie.
+Wieloryb najwyraźniej połknął i to.
 
-"Rozsądnie będzie zabrać kilka jako nasze zapasy!"
+“Może by tak zabrać co nieco, zaiste?”
 
-Właśnie. Nie wiemy, co się wydarzy, gdy dotrzemy do serca.
+Nie wiadomo, co nas czeka w pobliżu serca.
 
-Zabrać kilka, na wszelki wypadek?
+Zabrać coś na wszelki wypadek?
 
-**Wybór 1:** Przeszukujemy skrzynie z zaopatrzeniem.
+**Wybór 1:** Przeszukać skrzynie z zaopatrzeniem.
 
-*Dalej: Skrzynia z Zaopatrzeniem 1 (ciąg dalszy poniżej).*
+*Dalej: Zaopatrzenie 1 (ciąg dalszy poniżej).*
 
 **Wybór 2:** Odejść.
 
-Mieszanie w podejrzanych rzeczach typu ten nigdy nie kończyło się dobrze.
+Grzebanie w czymś tak podejrzanym rzadko kiedy dobrze się kończyło.
 
-Opuściliśmy pokój, zostawiając wszystko jak było.
+Wyszliśmy z komnaty, niczego nie ruszając.
 
-**Skrzynia z Zaopatrzeniem 1 — ciąg dalszy** *(po wyborze „Przeszukujemy skrzynie z zaopatrzeniem.”)*
+**Zaopatrzenie 1 — ciąg dalszy** *(po wyborze „Przeszukać skrzynie z zaopatrzeniem.”)*
 
-Stanęliśmy przed skrzynią z godłem Piratów z Podwójnym Haczykiem.  
-„Wygląda na zabezpieczoną zamkiem."  
-„Zardzewiała… rozłożenie jej wygląda na kłopot."  
-„W takich chwilach najlepiej po prostu ją rozbić!"  
-…Ale sama skrzynia wygląda kruchawo — gdy źle dozujemy siłę, możemy rozbić także zawartość.
+Zatrzymaliśmy się przed skrzynią z godłem Piratów Dwóch Haków.
 
-*Wybór:* Kto z Grzeszników potrafi dobrze opanować siłę uderzenia?
+“Zda się, że jest zamknięta na zamek, zaiste.”
 
-*Sukces:* Grzesznik obejrzał skrzynię z każdej strony, po czym jednym powściągniętym uderzeniem rozbił tylko jej wieko.  
-W środku znalazł się zardzewiały haczyk, brudno opleciony białą błoną i krwią — chyba służył do łapania i zabijania Syren.  
-Nie wiem, do czego może się to przydać… ale nie zaszkodzi zabrać.  
-Obejrzymy też pozostałe skrzynie.
+“Zardzewiała… Rozebrać to będzie ciężko.”
 
-*Dalej: Skrzynia z Zaopatrzeniem 2 (ciąg dalszy poniżej).*
+“W takich chwilach najlepiej po prostu rozwalić!”
 
-*Porażka:* „Ojej…"  
-Czy to dlatego, że siła poszła za daleko, czy że nawet nie próbował dozować…  
-Skrzynia roztrzaskała się okrutnie, a to, co w niej leżało, zniekształciło się nie do poznania.  
-Nie zostaje nic innego, niż obejrzeć inne skrzynie…
+…Ale sama skrzynia wygląda na kruchą. Przy źle wymierzonej sile można rozbić i zawartość.
 
-**Skrzynia z Zaopatrzeniem 2 — ciąg dalszy** *(po sukcesie)*
+*Wybór:* Który Grzesznik najlepiej wyczuje siłę ciosu?
 
-Ta skrzynia ma na sobie godło LCCB.  
-Nie wygląda na coś, co da się po prostu rozbić.  
-„Wygląda na wyrafinowany elektroniczny zamek."  
-„Nie wygląda, żeby dało się go otworzyć ot tak…"  
-„Chyba coś mi świta…"  
-A tak przy okazji — Grzesznik, który używał Tożsamości LCCB, może mieć jakiś trop.
+*Sukces:* Grzesznik obmacuje skrzynię tu i tam, po czym jednym oszczędnym ciosem rozbija wieko.
 
-*Wybór:* Który Grzesznik nada się najbardziej?
+Z wnętrza wystaje zardzewiały hak, oblepiony w nieładzie białą błoną i krwią; pewnie łowiono nim i zabijano syreny.
 
-*Sukces:* „Chyba tak to szło…"  
-Grzesznik odblokował zamek i otworzył skrzynię.  
-„Wygląda na magazynek."  
-I rzeczywiście — w środku leżał magazynek pełen amunicji.  
-Zatrzymanie go na pewno się gdzieś przyda.  
-Nie ma już skrzyń wartych oględzin, więc ruszyliśmy do następnej przestrzeni.
+Nie wiem, do czego mógłby się przydać… ale zabrać go nie zaszkodzi.
 
-*Sukces:* Grzesznik odblokował zamek i otworzył skrzynię.  
-„Wygląda na magazynek."  
-I rzeczywiście — w środku leżał magazynek pełen amunicji.  
-Zatrzymanie go na pewno się gdzieś przyda.  
-Nie ma już skrzyń wartych oględzin, więc ruszyliśmy do następnej przestrzeni.
+Obejrzyjmy też inną skrzynię.
 
-*Porażka:* Grzesznik pokręcił się przy zamku, ale ten nie zareagował.  
-„Hm…"  
-Po kilku próbach skrzynia całkiem się zablokowała.  
-„Cóż, bywa."  
-Szkoda, ale nie wygląda na skrzynię, którą da się rozbić. Trzeba ją porzucić.  
-Nie ma już skrzyń wartych oględzin, więc ruszyliśmy do następnej przestrzeni.
+*Dalej: Zaopatrzenie 2 (ciąg dalszy poniżej).*
+
+*Porażka:* “Oj…”
+
+Nie udało się wyczuć siły? A może nawet nie było takiego zamiaru?
+
+Skrzynia rozleciała się w drzazgi, a to, co było w środku, zostało zniszczone nie do poznania.
+
+Pozostaje obejrzeć inną skrzynię…
+
+**Zaopatrzenie 2 — ciąg dalszy** *(po sukcesie)*
+
+Na tej widnieje logo LCCB.
+
+Nie wygląda na to, żeby dało się ją łatwo rozbić.
+
+“To chyba precyzyjny zamek elektroniczny.”
+
+“Raczej tak po prostu się nie otworzy…”
+
+“Coś mi się chyba przypomina…”
+
+No tak: Grzesznik, który przywdział kiedyś Tożsamość z LCCB, może znać jakąś wskazówkę.
+
+*Wybór:* Który Grzesznik nada się najlepiej?
+
+*Sukces:* “Chyba tak się to robiło…”
+
+Grzesznik rozbraja specjalny mechanizm i otwiera skrzynię.
+
+“Magazynki, zaiste.”
+
+Rzeczywiście, w skrzyni leżą magazynki pełne amunicji.
+
+Jeśli je zabierzemy, gdzieś się przydadzą.
+
+Więcej skrzyń wartych obejrzenia chyba nie ma, więc postanowiliśmy ruszyć do następnego obszaru.
+
+*Sukces:* Grzesznik rozbraja specjalny mechanizm i otwiera skrzynię.
+
+“Magazynki, zaiste.”
+
+Rzeczywiście, w skrzyni leżą magazynki pełne amunicji.
+
+Jeśli je zabierzemy, gdzieś się przydadzą.
+
+Więcej skrzyń wartych obejrzenia chyba nie ma, więc postanowiliśmy ruszyć do następnego obszaru.
+
+*Porażka:* Grzesznik majstruje przy mechanizmie, ale nic się nie dzieje.
+
+“Hm…”
+
+Po kilku kolejnych próbach skrzynia zablokowała się na dobre.
+
+“No cóż, bywa i tak.”
+
+Szkoda, ale nie wygląda na skrzynię, którą dałoby się rozbić. Trzeba ją chyba odpuścić.
+
+Więcej skrzyń wartych obejrzenia chyba nie ma, więc postanowiliśmy ruszyć do następnego obszaru.
 
 **Spotkanie 14 · Walka z bossem** (piętro 3, sektor 1) — *Miejsce Zbiórki przed Sercem*
 
@@ -4109,28 +4277,41 @@ Nie ma już skrzyń wartych oględzin, więc ruszyliśmy do następnej przestrze
 
 **Punkt wyboru 1**
 
-*Zapowiedź:* Wśród kołyszących się fal coś się miga.
+*Zapowiedź:* Pośród falujących bałwanów coś się kołysze.
 
-To chyba coś, co dryfowało tu z daleka.  
-Skąd i jak wpłynęło i utknęło w tym miejscu?  
-Minęło już tyle czasu, że sam wrak mógł o tym zapomnieć.  
-Byłoby dobrze, gdyby tylko dzięki temu zagubionemu przedmiotowi dało się powstrzymać atak tej Anomalii.
+Czy to coś zagubionego, co przydryfowało tu skądś?
 
-*Wybór:* Który Grzesznik zdoła dopłynąć do wraku?
+Skąd i jak tu dopłynęło, żeby utknąć w tym miejscu?
 
-*Sukces:* Grzesznik wreszcie dopłynął do wraku.  
-Może to też zasługa pozostałych Grzeszników, którzy z całych sił ściągali na siebie wzrok Anomalii.  
-Grzesznik ujął wrak i szarpał go tu i tam, po czym raz machnął bronią.  
-Teraz sterczą na nim tu i tam ostre, kłujące krawędzie.  
-Jeśli coś wpadnie na ten wrak… nabije się na nie i nie popłynie dalej.
+Minęło pewnie tyle czasu, że i ono samo już nie pamięta.
 
-*Porażka:* Grzesznik wreszcie dopłynął do wraku.  
-Może to też zasługa pozostałych Grzeszników, którzy z całych sił ściągali na siebie wzrok Anomalii.  
-Grzesznik ujął wrak i szarpał go tu i tam, po czym raz machnął bronią.  
-…Ale na falującej wodzie bronią trudno władać.  
-Wrak był dość twardy, a nawet broń zeszła po nim ukośnie…  
-Nie dało się nic innego, niż wydać wielki, głuchy odgłos.  
-I nie trzeba było długo czekać, aż przyciągnięta tym dźwiękiem Anomalia obróciła się ku Grzesznikowi i ruszyła szarżę.
+Gdyby tylko tą zgubą dało się odeprzeć atak tamtej Anomalii.
+
+*Wybór:* Który Grzesznik zdoła dopłynąć do zguby?
+
+*Sukces:* Grzesznik wreszcie dopływa do zguby.
+
+Może pomogło też to, że reszta Grzeszników rozpaczliwie ściągała na siebie wzrok Anomalii.
+
+Grzesznik obejmuje zgubę, szarpie się z nią to tu, to tam, a potem raz wymierza cios bronią.
+
+Teraz tu i ówdzie sterczą z niej ostre szpikulce.
+
+Jeśli coś na nią natrze, samo się nadzieje i nie popłynie dalej.
+
+*Porażka:* Grzesznik wreszcie dopływa do zguby.
+
+Może pomogło też to, że reszta Grzeszników rozpaczliwie ściągała na siebie wzrok Anomalii.
+
+Grzesznik obejmuje zgubę, szarpie się z nią to tu, to tam, a potem raz wymierza cios bronią.
+
+…Tyle że na rozkołysanych falach niełatwo władać bronią.
+
+Zguba okazuje się twarda, a cios do tego idzie bokiem…
+
+i kończy się tylko głośnym, głuchym łoskotem.
+
+Anomalia, zwabiona tym dźwiękiem, zwraca się ku Grzesznikowi i rzuca się na Grzesznika, nim ktokolwiek zdąży mrugnąć.
 
 **Części (anatomia):**
 
@@ -4555,84 +4736,111 @@ Początek tury: przy SP równym -45, na koniec tury dochodzi do siebie z Paniki 
 
 **Punkt wyboru 1** — Ahab
 
-"Poniosłam porażkę."
+“Zawiodłam.”
 
-"\<...!>"
+“\<…!>”
 
-Czy to złudzenie? Czy... to znowu Ishmael?
+Czy to przywidzenie, czy kolejna Ishmael?
 
-Za plecami Kapitan pojawia się sylwetka Ishmael, jakby owinięta w tę bladą błonę.
+Za plecami kapitan pojawia się Ishmael, jakby spowita białą błoną.
 
-"Nie zdołałam niczego rozwiązać. Poniosłam porażkę we wszystkim."
+“Koniec końców niczego nie rozwiązałam.”
 
-"Jedyne, co potrafiłam, to przetrwać. Żałośnie, jak nędznica. Zwisając na trumnie mojej drogiej przyjaciółki."
+“Tylko przeżyłam, żałośnie, czepiając się w pojedynkę trumny przyjaciela.”
 
-Kapitan wybuchuje szaloną wesołością. "No właśnie, Ishmael! Nie uratowałaś nikogo! Ani załogi! Ani przyjaciółki! Nikogo!"
+Kapitan, nie mogąc powstrzymać obłąkańczego śmiechu, wtrąca się w ten monolog: “Właśnie! Ishmael! Nie zdołałaś ocalić nikogo z załogi, z którą płynęłaś!”
 
-"I znów się poddasz. Bo się boisz! Przemyślisz, że się nie da, zanim jeszcze spróbujesz!"
+“I znów się poddasz. Bo się boisz! Bo uznasz, że nie dasz rady!”
 
-Grzesznicy zaczynają się niepokoić.
+Grzesznicy wpadają we wzburzenie.
 
-"Ten przeklęty dran...!"
+“Ta gnida…”
 
-"Nie słuchaj jej, Ishmael! O-ona nie wie, co mówi!"
+“Pani Ishmael! Proszę jej nie słuchać! Ona tylko plecie bzdury!”
 
-"\<......>"
+“\<…>”
 
-Kierownik trwa w milczeniu.  
-Po czym cicho wypowiada jedno zdanie.
+Kierownik milczy.
 
-**Wybór 1:** To nie Ishmael.
+Aż w końcu cicho wypowiada jedno zdanie.
+
+**Wybór 1:** To nie jest Ishmael.
 
 *Dalej: Ahab 2 (ciąg dalszy poniżej).*
 
-**Ahab 2 — ciąg dalszy** *(po wyborze „To nie Ishmael.”)*
+**Ahab 2 — ciąg dalszy** *(po wyborze „To nie jest Ishmael.”)*
 
-Można by tak rzec.  
-Ale… czy ostatecznie nie najważniejsze jest to, co ona sama o tym sądzi?  
-„……."  
-Jej oddech jest spochopniały. Rozmyśla.  
-Czym zakończą się jej rozterki? Jaki wniosek wyciągnie?
+Można i tak powiedzieć.
 
-*Wybór:* Czy zdoła pokonać przeszłość?
+Ale… w końcu najważniejsze chyba, czy ona sama tak myśli, prawda?
 
-*Sukces:* „…Ach!"  
-Ciężkawo, ale jakby chcąc strząsnąć rozproszenia… Ishmael zamachała ręką.  
-„Wciąż ten bełkot… Zaraz ci tę gębę porwę!"  
-„Dobrze. Rób to."  
-„Cóż cię powstrzymuje? Jesteś zbyt słaba, by to zrobić? …Hahaha!"  
-Na wyzwisko Kapitanowej Ishmael rzuciła się z oczami wpadającymi w szał nienawiści.  
-Chyba nie wywalczyła wniosku… ale przez moment gniew potrafi zastąpić myślenie, nieprawdaż?
+“…”
 
-*Porażka:* „……."  
-Na pytanie Kierownika odpowiedzią jest tylko bezkresna cisza.  
-Czy nie dokończyła rozmyślań? A może uznała, że te słowa są złe?  
-Rzeczywiście… na to chyba jeszcze za wcześnie.  
-By wyciągnąć wniosek.
+Oddech jej drży. Waha się.
+
+Co będzie na końcu tych wahań? Do jakiego wniosku dojdziesz?
+
+*Wybór:* Czy zdoła przezwyciężyć przeszłość?
+
+*Sukces:* “…Kh!”
+
+Niezdarnie, ale jakby chciała za wszelką cenę odpędzić natrętne myśli… Ishmael macha ręką.
+
+“Wciąż te brednie… Najpierw rozedrę ci tę gębę!”
+
+“Uczyń tak, zatem.”
+
+“A że nie potrafisz, to ja sobie tak… mielę ozorem, czyż nie? Ha, ha, ha!”
+
+Słysząc tę prowokację, Ishmael z zawziętością w oczach rzuca się na kapitan.
+
+Wniosku chyba nie znalazła… ale czasem gniew na chwilę zastępuje myślenie, prawda?
+
+*Porażka:* “…”
+
+Na słowa Kierownika odpowiada tylko niekończąca się pustka.
+
+Nie skończyła się wahać? A może uznała, że to nieprawda?
+
+Cóż… może jeszcze za wcześnie.  
+Na wnioski.
 
 *Dalej: Ahab 3 (ciąg dalszy poniżej).*
 
 **Ahab 3 — ciąg dalszy** *(po porażce)*
 
-„\<Ishmael.>"  
-„\<To jeszcze nie koniec.>"  
-„\<Za wcześnie, by wyciągać wniosek. Nic jeszcze się nie skończyło.>"  
-„\<A ten wniosek… nikt ci go nie wręczy.>"  
-„\<Ani ja. Ani Ahab.>"  
-„\<Gdy będziesz w stanie myśleć sama, znajdziesz i ten wniosek.>"  
-„……."  
-Ishmael nie odpowiada. Zamiast tego zaciska chwyt na broni.
+“\<Ishmael.>”
 
-*Wybór:* Wstrzymanie werdyktu na chwilę…  
-…nie jest złym pomysłem.
+“\<To jeszcze nie koniec.>”
 
-*Sukces:* „…Ach!"  
-Ciężkawo, ale jakby chcąc strząsnąć rozproszenia… Ishmael zamachała ręką.  
-„Wciąż ten bełkot… Zaraz ci tę gębę porwę!"  
-„Dobrze. Rób to."  
-„Cóż cię powstrzymuje? Jesteś zbyt słaba, by to zrobić? …Hahaha!"  
-Na wyzwisko Kapitanowej Ishmael rzuciła się z oczami wpadającymi w szał nienawiści.  
-Chyba nie wywalczyła wniosku… ale przez moment gniew potrafi zastąpić myślenie, nieprawdaż?
+“\<Nic się nie skończyło, żeby wyciągać wnioski.>”
+
+“\<A ten wniosek… nikt za ciebie nie wyciągnie.>”
+
+“\<Ani ja, ani Ahab.>”
+
+“\<Kiedy zaczniesz myśleć sama, znajdziesz i odpowiedź.>”
+
+“…”
+
+Zamiast odpowiedzi Ishmael poprawia chwyt na broni.
+
+*Wybór:* Wstrzymać się na chwilę z osądem…  
+to chyba nie najgorsze wyjście.
+
+*Sukces:* “…Kh!”
+
+Niezdarnie, ale jakby chciała za wszelką cenę odpędzić natrętne myśli… Ishmael macha ręką.
+
+“Wciąż te brednie… Najpierw rozedrę ci tę gębę!”
+
+“Uczyń tak, zatem.”
+
+“A że nie potrafisz, to ja sobie tak… mielę ozorem, czyż nie? Ha, ha, ha!”
+
+Słysząc tę prowokację, Ishmael z zawziętością w oczach rzuca się na kapitan.
+
+Wniosku chyba nie znalazła… ale czasem gniew na chwilę zastępuje myślenie, prawda?
 
 **Części (anatomia):**
 

@@ -72,71 +72,71 @@ I mamrocząc tak, odeszło gdzieś przed siebie.
 
 ## Fikser Warsztatu Różanego Klucza: historia Meursaulta — Fikser Warsztatu Różany Klucz
 
-**Angry Employee** (*Rosespanner Workshop*): ...Hey! Is that still not done yet?!
-**Meursault** (*Rosespanner Workshop*): It's in progress. It will be completed in about three hours.
-**Mooching Employee** (*Rosespanner Workshop*): Hey... Can you do me another favor? Haha, I'll buy you a drink after this.
-**Meursault:** Place it on the third document stack from the right.
-This Fixer Office seems lively at all times.
-This child's desk in particular was abuzz with voices.
-...When you look at it, it also seems like the source of a majority of keyboard taps.
-**Meursault:** Hello. This is Meursault from Rosespanner Workshop Office. I have a matter to discuss with you...
-Holding a phone in one hand, he types just as fast with the other.
-**Meursault:** Yes, that is right. As always, we would like our newly developed tool to be tested by Tres Association...
-He doesn't forget to make notes with a pen from time to time during all that.
-Messrs. Tres Association. 1. I am writing to you to inquire about our workshop's item.
-The child must be taking care of procedures for putting some new gadget developed by the Workshop Office on sale.
-Tres Association, commonly called "the workshop Association", is in charge of evaluating all workshop-made products in the City.
-Well, they aren't harsh enough to go after small personal inventions, but... If you want to sell your item, you have to pass their evaluation and have it registered.
-Unauthorized distribution...is forbidden.
-**Imploring Employee** (*Rosespanner Workshop*): Oh... Are you done with the call? What did they say, did it go well?
-**Meursault:** Yes, as I am told. It's a simple device, so it's currently under the registration process.
-**Imploring Employee:** Great! Good job as always, buddy~!
-**Meursault:** There are documents that need to be filled out for additional approval. From the top of the second document stack...
-**Imploring Employee:** Ahaha... I told you, you're free to do them however you want to.
-**Meursault:** ...Understood.
-The child wouldn't ever turn down favors others asked of him.
-To be precise, he had no reason to.
-He was the most competent one in this Office, as well as being the quickest to handle work.
-The child knew this well...
-And believed that it's natural for him to do the heavy lifting.
-**Meursault:** Mm!
-Though he worked more frequently indoors than outdoors, he was superior in both types of labor.
-He's been staying in his workplace for weeks now, traveling between the office and work sites without a single trip to home.
-**Meursault:** ...This is tiring.
-The child let out a tiny sigh, placing a hand on his temple.
-The monitor showed a line of text that said: \<The mail address does not exist.>
-It's true, not every part of the City is interconnected in a network. It's natural that there are some clients that can only be reached with written letters.
-**Meursault:** I will...have to write it again. This has put off the estimated time of completion by 2 hours and 17 minutes.
-Murmuring to himself, the child picked up a pen.
-Normally, a workshop Fixer is like a blacksmith, keeping hammers and steel plates closer than pens or paper.
-But to this child, the line of work seems no different from an ordinary desk job, dealing with...mounds of overdue clerical work.
-**Meursault:** ...Yes, this is Meursault from Rosespanner Workshop Office. Please state your business.
-Still, perhaps it's thanks to him shouldering most of the desk work that this workshop can operate smoothly.
+**Angry Employee** (*Warsztat Różany Klucz*): …Ej! Ta sprawa wciąż nieskończona?!
+**Meursault** (*Warsztat Różany Klucz*): W toku. Zakończenie planowane za około 3 godziny.
+**Mooching Employee** (*Warsztat Różany Klucz*): Słuchaj… Zrobisz dla mnie jeszcze jedną rzecz? Ha, ha, postawię ci coś do picia.
+**Meursault:** Proszę położyć na trzecim od prawej stosie dokumentów.
+W tym biurze Fikserów zawsze jest chyba gwarno.
+A już szczególnie przy biurku dziecka.
+…Jak się zastanowić, to i większość stukotu klawiatur, który wypełnia biuro, dobiega chyba właśnie stąd.
+**Meursault:** Dzień dobry, biuro Warsztatu Różany Klucz, Meursault. Dzwonię z pewnym zapytaniem…
+Dziecko trzyma słuchawkę przy uchu, a mimo to nie zwalnia tempa pisania.
+**Meursault:** Tak. Jak zwykle chcielibyśmy oddać do oceny Stowarzyszenia Tres nowe narzędzie wyprodukowane przez nasz Warsztat…
+A przy tym co jakiś czas nie zapomina nakreślić czegoś piórem na kartce leżącej z boku.
+Szanowne Stowarzyszenie Tres. 1. Życzymy Państwu nieustającej pomyślności.
+Dziecko z pewnością załatwia procedury potrzebne do sprzedaży sprzętu, który opracowało biuro Warsztatu.
+Stowarzyszenie Tres… zwane też Stowarzyszeniem Warsztatów, ocenia działanie wszystkich wyrobów warsztatowych w Mieście.
+No, maszynek sklejanych w domu do szuflady nie sprawdzają… ale żeby coś sprzedawać, trzeba przejść ocenę i rejestrację.
+Bo nieautoryzowany obrót… to Tabu.
+**Imploring Employee** (*Warsztat Różany Klucz*): O… Skończyłeś rozmawiać? I jak, wszystko idzie dobrze?
+**Meursault:** Tak. To prosty sprzęt, więc według nich przechodzi właśnie procedurę rejestracji.
+**Imploring Employee:** No właśnie! Znowu się spisałeś~!
+**Meursault:** Do dodatkowego zatwierdzenia trzeba jeszcze wypełnić pisemnie dokumenty. Z wierzchu drugiego stosu…
+**Imploring Employee:** A ha ha… Przecież już ustaliliśmy, że takie rzeczy też możesz załatwiać według własnego uznania, no nie?
+**Meursault:** …Rozumiem.
+Dziecko nigdy nie odmawiało, gdy ktoś o coś prosił.
+Ściślej mówiąc, nie miało powodu odmawiać.
+Bo to ono było w tym biurze najbardziej kompetentne i ono pracowało najszybciej.
+Dziecko też o tym wiedziało…
+…dlatego zakorzeniło się w nim przekonanie, że to zupełnie oczywiste, że bierze całą pracę na siebie.
+**Meursault:** Hm!
+Choć więcej pracowało za biurkiem niż w terenie, nawet w terenie dziecko radziło sobie lepiej niż ktokolwiek,
+…i od kilku tygodni nawet nie myślało o powrocie do domu. Krążyło tylko między biurem a miejscem zleceń.
+**Meursault:** …Męczące.
+Dziecko przyłożyło palce do nasady nosa i westchnęło cicho.
+Na monitorze widniał napis: \<Podany adres e-mail nie istnieje.>
+No tak, nie wszędzie w Mieście sięga sieć. Pewnie są i kontrahenci, z którymi da się porozumieć tylko na piśmie.
+**Meursault:** Trzeba… napisać jeszcze raz. Przewidywany czas ukończenia wydłużył się tym samym o 2 godziny 17 minut.
+Mrucząc pod nosem, dziecko sięgnęło po pióro.
+Fikser warsztatowy to zasadniczo… ktoś, kto jak kowal ma do czynienia raczej z młotem niż z piórem, raczej z blachą niż z papierem.
+Ale u tego jednego dziecka wygląda to zupełnie jak praca urzędnika zawalonego zaległą… papierkową robotą.
+**Meursault:** …Tak, słucham. Biuro Warsztatu Różany Klucz, Meursault. Proszę mówić.
+A jednak, kto wie, może cały ten Warsztat w ogóle się kręci tylko dlatego, że dziecko bierze na siebie całą papierkową robotę.
 
 ## Zespół Nosorożców 4. Stada R Corp.: historia Meursaulta
 
-It was hell.
-Although the arena was large and the sky was above.
-The stench of blood and dust suffused my lungs to their brim, while heavy and frequent breathing put me in a haze.
-A hellish place filled with the sounds of boots dragging across the ground, fists striking guts, sides, faces, chests, wherever there was flesh.
-And countless me, I, and more of myself.
-They called this place the Hatchery.
-Everyone must survive the Hatchery if they are to be deployed as R Corp's combatants.
-Within it are innumerable clones of myself. Like vermin shoved alive and crawling in a cage too small, we battle one another for survival.
-Maximize efficient acquisition of combat experience, and select the most exceptional specimen.
-Thus, it matters not who the original was.
-'I' am whichever copy manages to survive.
-After that selection process, I was hatched.
-I underwent a special procedure so that my bioelectric signals could operate a massive exoskeletal suit, for which I was fitted afterward.
-Surviving the Hatchery did not mean the end of the struggle, however.
-The colossal suit continued to drain my life energy.
-The bioelectric induction procedure simply referred to the process in which my energy was made to be transferrable to the suit, which was something that my assigned team accepted readily.
-It was unpleasant. My comrades and I suffered constant fatigue by our suits.
-We all used our personal funds to fill ourselves with caffeine and sugar, perhaps because we were all in agreement that having to take money out of our own wallets was better than returning to the hell that was the Hatchery.
-Were I not to meet our expected combat performance goals, I would be dragged back to the Hatchery...
-And I'd fight an endless battle against me and more of myself.
-It's the same reason I remain loyal to this hardened wristblade, unlike my comrades who forge on with bulkier weaponry.
-Because... this was what kept me alive in there.
+Powietrze było tam gryzące.
+Choć przestrzeń była rozległa, a niebo otwarte.
+Fetor krwi i kurzu zatykał płuca aż po same dna, a chrapliwe, szybkie oddechy raz po raz mąciły wzrok.
+Szuranie butów po ziemi, pięści wbijające się w brzuchy, boki, twarze, piersi, w co popadnie. Piekło odgłosów dobiegających zewsząd.
+A wszędzie pełno mnie, mnie i mnie.
+Nazywano to miejsce Wylęgarnią.
+Każdy, kto ma trafić do oddziałów bojowych R Corp., musi przejść przez Wylęgarnię.
+W środku są niezliczone kopie mnie samego. Niczym jadowite robactwo zamknięte w ciemnym dzbanie walczą ze sobą, by przetrwać.
+W krótkim czasie przyswajają doświadczenie bojowe, a spośród nich wyławia się najlepszy egzemplarz.
+Dlatego nie ma żadnego znaczenia, kto był oryginałem.
+Najlepszy z klonów i tak w końcu zostaje “mną”.
+I tak ja, wyłoniony w selekcji, zostałem przez nich wykluty.
+Przeszedłem zabieg sprzężenia, który pozwala poruszać wielkim kombinezonem egzoszkieletu, i dostałem kombinezon na swoją miarę.
+Ale wyjście z Wylęgarni nie oznaczało, że wszystko się skończyło.
+Ten olbrzymi kombinezon bez przerwy wysysał energię życiową.
+Zabieg sprzężenia polegał na przekierowaniu mojej energii do kombinezonu, a zespół, do którego mnie przydzielono, przyjmował to jako coś oczywistego.
+Nie była to lekka praca. Ja i moi towarzysze w kombinezonach bez przerwy skarżyliśmy się na zmęczenie.
+Ale jeśli za własne pieniądze uzupełnialiśmy kofeinę i cukier, to pewnie dlatego, że nikt nie chciał wracać do Wylęgarni, przy której wnętrze kombinezonu wydawało się błahostką.
+Kto w walce nie osiągnie zakładanych wyników, trafia z powrotem do Wylęgarni…
+…i toczy bez końca walkę, w której wrogami są ja, ja i ja.
+Pewnie z tego samego powodu, w przeciwieństwie do towarzyszy, którzy idą naprzód z ciężką bronią, wciąż używam tego utwardzonego ostrza nadgarstkowego.
+Bo… to dzięki niemu przeżyłem.
 
 ## Młodszy Brat Środkowego: historia Meursaulta — Młodszy Brat Środkowego Palca
 
@@ -803,8 +803,8 @@ If only the instruction manual specified that such a moment of passion could be 
 | 10502 | Południowa Sekcja 6 Stowarzyszenia Liu: historia Meursaulta | PL |
 | 10503 | Agent porządkowy 2. poziomu W Corp.: historia Meursaulta | PL |
 | 10504 | Wielki Młot N Corp.: historia Meursaulta | PL |
-| 10505 | Fikser Warsztatu Różanego Klucza: historia Meursaulta | EN (fallback) |
-| 10506 | Zespół Nosorożców 4. Stada R Corp.: historia Meursaulta | EN (fallback) |
+| 10505 | Fikser Warsztatu Różanego Klucza: historia Meursaulta | PL |
+| 10506 | Zespół Nosorożców 4. Stada R Corp.: historia Meursaulta | PL |
 | 10507 | Młodszy Brat Środkowego: historia Meursaulta | EN (fallback) |
 | 10508 | Przywódca Rodu Ostrza: historia Meursaulta | EN (fallback) |
 | 10509 | Szef Martwych Królików: historia Meursaulta | EN (fallback) |

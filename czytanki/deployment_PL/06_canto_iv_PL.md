@@ -4,7 +4,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 ## Część: Canto IV (`1-4`)
 
-### Etap 4-2 · Talent i Geniusz
+### Etap 4-2 · Talent i geniusz
 
 - **Fala 1:** Dron filmujący K Corp. ×3 (poz. 27); Dron aresztujący K Corp. ×1 (poz. 27); Dron filmujący K Corp. (wariant 2) ×1 (poz. 27)
 
@@ -137,7 +137,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 - **Mechaniczny umysł** — Poczytalność jest ustalona na 0.
 - **Uwaga: kruche** — Otrzymuje +30% obrażeń od Rozerwania (zaokrąglone w dół)
 
-### Etap 4-3 · Drony i Anomalia
+### Etap 4-3 · Drony i Anomalie
 
 - **Fala 1:** Dron filmujący K Corp. (wariant 3) ×3 (poz. 29); Spiżowy Byk - Łzawiący ×1 (poz. 29)
 
@@ -265,13 +265,13 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 - **Całkowite obezwładnienie** — gdy głowa zostaje zniszczona, wszystkie Części przechodzą w stan Przełamania w następnej turze. później, przez resztę walki wszystkie Części mają 3 Spadek Mocy Ataku.
 
-### Etap 4-4 · Drony i Anomalia 2
+### Etap 4-4 · Drony i Anomalie 2
 
 - **Fala 1:** Dron aresztujący K Corp. ×3 (poz. 27); Dron filmujący K Corp. (wariant 2) ×2 (poz. 27)
 
 *Opis przy wcześniejszym spotkaniu: Dron aresztujący K Corp., Dron filmujący K Corp. (wariant 2).*
 
-### Etap 4-5 · Drony i Anomalia 3
+### Etap 4-5 · Drony i Anomalie 3
 
 - **Fala 1:** Dron aresztujący K Corp. ×4 (poz. 28); Dron filmujący K Corp. (wariant 2) ×1 (poz. 28)
 
@@ -283,7 +283,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Opis przy wcześniejszym spotkaniu: Spiżowy Byk - Łzawiący.*
 
-### Etap 4-10 · Organizacja Terrorystyczna
+### Etap 4-10 · Organizacja terrorystyczna
 
 - **Fala 1:** Prymitywny robot z piłą tarczową ×2 (poz. 28); Prymitywny robot z kulą burzącą ×3 (poz. 28)
 
@@ -355,13 +355,13 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 - **Uwaga: chwiejność** — Próg Przełamania tej jednostki rośnie o 50% bardziej, gdy jest objęta efektem Tremor Burst
 - **Uwaga: kruche** — Otrzymuje +30% obrażeń od Rozerwania (zaokrąglone w dół)
 
-### Etap 4-11 · Organizacja Terrorystyczna 2
+### Etap 4-11 · Organizacja terrorystyczna 2
 
 - **Fala 1:** Prymitywny robot z piłą tarczową ×2 (poz. 29); Prymitywny robot z kulą burzącą ×3 (poz. 29)
 
 *Opis przy wcześniejszym spotkaniu: Prymitywny robot z piłą tarczową, Prymitywny robot z kulą burzącą.*
 
-### Etap 4-12 · Ampułki Rozkładu
+### Etap 4-12 · Ampułki rozpadu
 
 - **Fala 1:** Prymitywny robot z piłą tarczową ×2 (poz. 29); Prymitywny robot z kulą burzącą ×1 (poz. 29); Ukończony robot z piłą tarczową ×2 (poz. 29)
 
@@ -414,7 +414,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 - **Uwaga: kruche** — Otrzymuje +30% obrażeń od Rozerwania (zaokrąglone w dół)
 - **Uszkodzona funkcja rozrywania** — po przejściu w stan Przełamania, nakłada o 1 mniej Rozerwania i Liczników Rozerwania
 
-### Etap 4-13 · Ampułki Rozkładu 2
+### Etap 4-13 · Ampułki rozpadu 2
 
 - **Fala 1:** Prymitywny robot z piłą tarczową ×1 (poz. 30); Prymitywny robot z kulą burzącą ×2 (poz. 30); Ukończony robot z kulą burzącą ×2 (poz. 30)
 
@@ -467,7 +467,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 - **Uwaga: kruche** — Otrzymuje +30% obrażeń od Rozerwania (zaokrąglone w dół)
 - **Uszkodzona funkcja wstrząsów** — po przejściu w stan Przełamania, nakłada o 1 mniej Drżenia i Liczników Drżenia
 
-### Etap 4-14 · Ampułki Rozkładu 3
+### Etap 4-14 · Ampułki rozpadu 3
 
 - **Fala 1:** Prymitywny robot z piłą tarczową ×2 (poz. 32); Prymitywny robot z kulą burzącą ×2 (poz. 32)
 - **Fala 2:** Prymitywny robot z piłą tarczową ×2 (poz. 32); Prymitywny robot z kulą burzącą ×2 (poz. 32); Solidny robot złożony ×1 (poz. 32)
@@ -546,31 +546,31 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 - **Zniszczona funkcja rozrywania** — po przejściu w stan Przełamania, nakłada o 3 mniej Rozerwania i Liczników Rozerwania
 - **Zniszczona funkcja wstrząsów** — po przejściu w stan Przełamania, nakłada o 3 mniej Drżenia i Liczników Drżenia
 
-### Etap 4-16 · Era Ludzkości
+### Etap 4-16 · Wiek człowieka
 
 - **Fala 1:** Prymitywny robot z piłą tarczową ×1 (poz. 30); Prymitywny robot z kulą burzącą ×4 (poz. 30)
 
 *Opis przy wcześniejszym spotkaniu: Prymitywny robot z piłą tarczową, Prymitywny robot z kulą burzącą.*
 
-### Etap 4-17 · Sojusz Wyzwolenia Technologii
+### Etap 4-17 · Sojusz Wyzwolenia Techniki
 
 - **Fala 1:** Prymitywny robot z piłą tarczową ×1 (poz. 31); Prymitywny robot z kulą burzącą ×1 (poz. 31); Ukończony robot z piłą tarczową ×2 (poz. 31); Ukończony robot z kulą burzącą ×1 (poz. 31)
 
 *Opis przy wcześniejszym spotkaniu: Prymitywny robot z piłą tarczową, Prymitywny robot z kulą burzącą, Ukończony robot z piłą tarczową, Ukończony robot z kulą burzącą.*
 
-### Etap 4-18 · Wzorowy Pracownik
+### Etap 4-18 · Najlepszy Pracownik
 
 - **Fala 1:** Prymitywny robot z piłą tarczową ×1 (poz. 31); Prymitywny robot z kulą burzącą ×1 (poz. 31); Ukończony robot z piłą tarczową ×1 (poz. 31); Ukończony robot z kulą burzącą ×2 (poz. 31)
 
 *Opis przy wcześniejszym spotkaniu: Prymitywny robot z piłą tarczową, Prymitywny robot z kulą burzącą, Ukończony robot z piłą tarczową, Ukończony robot z kulą burzącą.*
 
-### Etap 4-19 · Wzorowy Pracownik 2
+### Etap 4-19 · Najlepszy Pracownik 2
 
 - **Fala 1:** Prymitywny robot z piłą tarczową ×1 (poz. 32); Ukończony robot z piłą tarczową ×1 (poz. 32); Ukończony robot z kulą burzącą ×2 (poz. 32); Solidny robot złożony ×1 (poz. 32)
 
 *Opis przy wcześniejszym spotkaniu: Prymitywny robot z piłą tarczową, Ukończony robot z piłą tarczową, Ukończony robot z kulą burzącą, Solidny robot złożony.*
 
-### Etap 4-20 · Wzorowy Pracownik 3
+### Etap 4-20 · Najlepszy Pracownik 3
 
 - **Fala 1:** Prymitywny robot z piłą tarczową ×2 (poz. 32); Prymitywny robot z kulą burzącą ×2 (poz. 32)
 - **Fala 2:** Ukończony robot z piłą tarczową ×2 (poz. 32); Ukończony robot z kulą burzącą ×1 (poz. 32); Solidny robot złożony ×1 (poz. 32); Solidny robot złożony ×1 (poz. 32)
@@ -1062,7 +1062,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 - **Urządzenie grozy** — gdy sojusznik atakuje innego sojusznika, zadaje 3 obrażeń Poczytalności
 
-### Etap 4-33 · Bystrzy Złoczyńcy
+### Etap 4-33 · Sprytny złoczyńca
 
 - **Fala 1:** Lobotomy E.G.O::Chlupot ×1 (poz. 31); Lobotomy E.G.O::Czerwony Arkusz ×1 (poz. 31); Lobotomy E.G.O::Chlupot ×1 (poz. 31); Lobotomy E.G.O::Czerwony Arkusz ×1 (poz. 31); Lobotomy E.G.O::Czerwony Arkusz ×1 (poz. 31)
 
@@ -1155,13 +1155,13 @@ Po zakończeniu 3. tury ucieka z walki
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Neutral | obrona: blok |          5 |         +6 |      1 |    1 |
 
-### Etap 4-34 · Bystrzy Złoczyńcy 2
+### Etap 4-34 · Sprytny złoczyńca 2
 
 - **Fala 1:** Lobotomy E.G.O::Chlupot ×1 (poz. 31); Lobotomy E.G.O::Czerwony Arkusz ×1 (poz. 31); Lobotomy E.G.O::Chlupot ×1 (poz. 31); Lobotomy E.G.O::Czerwony Arkusz ×1 (poz. 31); Lobotomy E.G.O::Czerwony Arkusz ×1 (poz. 31)
 
 *Opis przy wcześniejszym spotkaniu: Lobotomy E.G.O::Chlupot, Lobotomy E.G.O::Czerwony Arkusz.*
 
-### Etap 4-35 · Pilne Wezwanie
+### Etap 4-35 · Pilne wezwanie
 
 - **Fala 1:** Lobotomy E.G.O::Chlupot ×1 (poz. 32); Lobotomy E.G.O::Chlupot ×1 (poz. 32); Lobotomy E.G.O::Czerwony Arkusz ×1 (poz. 32); Lobotomy E.G.O::Czerwony Arkusz (wariant 2) ×1 (poz. 32); Lobotomy E.G.O::Czerwony Arkusz (wariant 2) ×1 (poz. 32)
 
@@ -1217,7 +1217,7 @@ Po zakończeniu 3. tury ucieka z walki
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Neutral | obrona: blok |          4 |         +5 |      1 |    1 |
 
-### Etap 4-36 · Pilne Wezwanie 2
+### Etap 4-36 · Pilne wezwanie 2
 
 - **Fala 1:** Lobotomy E.G.O::Chlupot ×1 (poz. 32); Lobotomy E.G.O::Chlupot ×1 (poz. 32); Lobotomy E.G.O::Czerwony Arkusz ×1 (poz. 32); Lobotomy E.G.O::Chlupot (wariant 2) ×1 (poz. 32); Lobotomy E.G.O::Chlupot (wariant 2) ×1 (poz. 32)
 
@@ -1272,13 +1272,13 @@ Po zakończeniu 3. tury ucieka z walki
 - **Upojenie** — przy 5 Uniesienia, zyskuje 5 Pijackiego Nastroju.
 - **Lek na kaca** — przy 5 Pijackiego Nastroju, używa Umiejętności obrony.
 
-### Etap 4-37 · Pilne Wezwanie 3
+### Etap 4-37 · Pilne wezwanie 3
 
 - **Fala 1:** Lobotomy E.G.O::Chlupot (wariant 2) ×2 (poz. 33); Lobotomy E.G.O::Czerwony Arkusz (wariant 2) ×3 (poz. 33)
 
 *Opis przy wcześniejszym spotkaniu: Lobotomy E.G.O::Chlupot (wariant 2), Lobotomy E.G.O::Czerwony Arkusz (wariant 2).*
 
-### Etap 4-38 · Świetlana Przeszłość
+### Etap 4-38 · Chwalebna przeszłość
 
 - **Fala 1:** Strachliwy ochroniarz punktu kontrolnego K Corp. ×2 (poz. 31); Zaniepokojony pracownik 1. klasy K Corp. ×2 (poz. 31); Zhakowany dron regeneracyjny K Corp. ×1 (poz. 31)
 
@@ -1328,13 +1328,13 @@ Po zakończeniu 3. tury ucieka z walki
 przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 - **Urządzenie grozy** — gdy sojusznik atakuje innego sojusznika, zadaje 3 obrażeń Poczytalności
 
-### Etap 4-39 · Świetlana Przeszłość 2
+### Etap 4-39 · Chwalebna przeszłość 2
 
 - **Fala 1:** Strachliwy ochroniarz punktu kontrolnego K Corp. ×2 (poz. 31); Zaniepokojony pracownik 1. klasy K Corp. ×2 (poz. 31); Zhakowany dron regeneracyjny K Corp. ×1 (poz. 31)
 
 *Opis przy wcześniejszym spotkaniu: Strachliwy ochroniarz punktu kontrolnego K Corp., Zaniepokojony pracownik 1. klasy K Corp., Zhakowany dron regeneracyjny K Corp..*
 
-### Etap 4-40 · Świetlana Przeszłość 3
+### Etap 4-40 · Chwalebna przeszłość 3
 
 - **Fala 1:** Strachliwy ochroniarz punktu kontrolnego K Corp. ×2 (poz. 32); Zaniepokojony pracownik 1. klasy K Corp. ×2 (poz. 32); Zhakowany dron regeneracyjny K Corp. (wariant 2) ×1 (poz. 32)
 
@@ -1404,19 +1404,19 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 - **Uwaga: chwiejność** — Próg Przełamania tej jednostki rośnie o 50% bardziej, gdy jest objęta efektem Tremor Burst
 - **Uwaga: kruche** — Otrzymuje +30% obrażeń od Rozerwania (zaokrąglone w dół)
 
-### Etap 4-41 · Klasa 1.
+### Etap 4-41 · Pierwsza klasa
 
 - **Fala 1:** Zastraszony pracownik 1. klasy K Corp. ×2 (poz. 33); Zaniepokojony pracownik 1. klasy K Corp. ×1 (poz. 33); Zhakowany dron regeneracyjny K Corp. (wariant 2) ×1 (poz. 33); Lobotomy E.G.O::Chlupot (wariant 2) ×1 (poz. 33) (wsparcie); Lobotomy E.G.O::Czerwony Arkusz (wariant 2) ×1 (poz. 33) (wsparcie); Lobotomy E.G.O::Chlupot (wariant 2) ×1 (poz. 33) (wsparcie); Lobotomy E.G.O::Czerwony Arkusz (wariant 2) ×1 (poz. 33) (wsparcie)
 
 *Opis przy wcześniejszym spotkaniu: Zastraszony pracownik 1. klasy K Corp., Zaniepokojony pracownik 1. klasy K Corp., Zhakowany dron regeneracyjny K Corp. (wariant 2), Lobotomy E.G.O::Chlupot (wariant 2), Lobotomy E.G.O::Czerwony Arkusz (wariant 2).*
 
-### Etap 4-42 · Klasa 1. 2
+### Etap 4-42 · Pierwsza klasa 2
 
 - **Fala 1:** Zastraszony pracownik 1. klasy K Corp. ×2 (poz. 33); Zaniepokojony pracownik 1. klasy K Corp. ×2 (poz. 33); Lobotomy E.G.O::Chlupot (wariant 2) ×1 (poz. 33) (wsparcie); Lobotomy E.G.O::Czerwony Arkusz (wariant 2) ×1 (poz. 33) (wsparcie); Lobotomy E.G.O::Chlupot (wariant 2) ×1 (poz. 33) (wsparcie); Lobotomy E.G.O::Czerwony Arkusz (wariant 2) ×1 (poz. 33) (wsparcie)
 
 *Opis przy wcześniejszym spotkaniu: Zastraszony pracownik 1. klasy K Corp., Zaniepokojony pracownik 1. klasy K Corp., Lobotomy E.G.O::Chlupot (wariant 2), Lobotomy E.G.O::Czerwony Arkusz (wariant 2).*
 
-### Etap 4-43 · Epoka bez Technologii
+### Etap 4-43 · Wiek bez techniki
 
 - **Fala 1:** Lobotomy E.G.O::Chlupot (wariant 2) ×3 (poz. 34); Lobotomy E.G.O::Czerwony Arkusz (wariant 2) ×2 (poz. 34); Lobotomy E.G.O::Chlupot (wariant 2) ×1 (poz. 34) (wsparcie); Lobotomy E.G.O::Czerwony Arkusz (wariant 2) ×1 (poz. 34) (wsparcie); Lobotomy E.G.O::Czerwony Arkusz (wariant 2) ×1 (poz. 34) (wsparcie); Lobotomy E.G.O::Czerwony Arkusz - Marile ×1 (poz. 34) (wsparcie)
 
@@ -1491,25 +1491,25 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 - **Mnożący się talizman klątwy** — przy 30% HP lub mniej, nakłada o 1 więcej Ponownie Przymocowany Talizman Przekleństwa
 - **Wżerający się talizman klątwy** — przy 30% HP lub mniej, jeżeli po zakończeniu ataku cel ma 5+ Ponownie Przymocowanego Talizmanu Przekleństwa, nakłada 2 Paraliżu w następnej turze.
 
-### Etap 4-44 · Epoka bez Technologii 2
+### Etap 4-44 · Wiek bez techniki 2
 
 - **Fala 1:** Zastraszony pracownik 1. klasy K Corp. ×2 (poz. 32); Zaniepokojony pracownik 1. klasy K Corp. ×2 (poz. 32); Zhakowany dron regeneracyjny K Corp. (wariant 2) ×1 (poz. 32)
 
 *Opis przy wcześniejszym spotkaniu: Zastraszony pracownik 1. klasy K Corp., Zaniepokojony pracownik 1. klasy K Corp., Zhakowany dron regeneracyjny K Corp. (wariant 2).*
 
-### Etap 4-45 · Propozycja Pracy
+### Etap 4-45 · Propozycja pracy
 
 - **Fala 1:** Lobotomy E.G.O::Chlupot (wariant 2) ×1 (poz. 32); Lobotomy E.G.O::Czerwony Arkusz (wariant 2) ×1 (poz. 32); Lobotomy E.G.O::Chlupot (wariant 2) ×1 (poz. 32); Lobotomy E.G.O::Czerwony Arkusz (wariant 2) ×1 (poz. 32); Lobotomy E.G.O::Chlupot (wariant 2) ×1 (poz. 32)
 
 *Opis przy wcześniejszym spotkaniu: Lobotomy E.G.O::Chlupot (wariant 2), Lobotomy E.G.O::Czerwony Arkusz (wariant 2).*
 
-### Etap 4-46 · Propozycja Pracy 2
+### Etap 4-46 · Propozycja pracy 2
 
 - **Fala 1:** Przerażony ochroniarz punktu kontrolnego K Corp. ×1 (poz. 33); Skamieniały ochroniarz punktu kontrolnego K Corp. ×1 (poz. 33); Zaniepokojony pracownik 1. klasy K Corp. ×2 (poz. 33); Zhakowany dron regeneracyjny K Corp. (wariant 2) ×1 (poz. 33); Lobotomy E.G.O::Chlupot (wariant 2) ×1 (poz. 33) (wsparcie); Lobotomy E.G.O::Czerwony Arkusz (wariant 2) ×1 (poz. 33) (wsparcie); Lobotomy E.G.O::Chlupot (wariant 2) ×1 (poz. 33) (wsparcie); Lobotomy E.G.O::Czerwony Arkusz (wariant 2) ×1 (poz. 33) (wsparcie); Lobotomy E.G.O::Chlupot (wariant 2) ×1 (poz. 33) (wsparcie)
 
 *Opis przy wcześniejszym spotkaniu: Przerażony ochroniarz punktu kontrolnego K Corp., Skamieniały ochroniarz punktu kontrolnego K Corp., Zaniepokojony pracownik 1. klasy K Corp., Zhakowany dron regeneracyjny K Corp. (wariant 2), Lobotomy E.G.O::Chlupot (wariant 2), Lobotomy E.G.O::Czerwony Arkusz (wariant 2).*
 
-### Etap 4-47 · Sala Projekcyjna
+### Etap 4-47 · Sala projekcyjna
 
 - **Fala 1:** Lobotomy E.G.O::Ślepy Deszcz - Kamelia ×1 (poz. 35); Stary Parasol ×4 (poz. 34) (wsparcie)
 
@@ -2236,19 +2236,19 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 - **Napływ przygnębienia** — przy trafieniu Rewersem, nakłada 2 Zatonięcia
 - **Przelewający się smutek** — na koniec tury, traci 5 Poczytalności
 
-### Etap 4-54 · Krąg Dziewięciu we Wspomnieniach
+### Etap 4-54 · Koło Dziewięciu we wspomnieniach
 
 **Loch — walki i wydarzenia**
 
 *Walki i wydarzenia lochu wg mapy gry: piętra i sektory po kolei. „Ścieżka i z n” = sektor z kilkoma węzłami do wyboru (gracz wybiera jeden). Wydarzenia — sama narracja z wyborami; walki, które mogą z nich wyniknąć, z falami. Pod każdą walką karty przeciwników, którzy pojawiają się w tej części po raz pierwszy.*
 
-**Spotkanie 1 · Walka** (piętro 1, sektor 1) — *Rozkwitający Krąg Dziewięciu*
+**Spotkanie 1 · Walka** (piętro 1, sektor 1) — *Koło Dziewięciu w rozkwicie*
 
 - **Fala 1:** Wskrzeszony pracownik 1. klasy K Corp. (wariant 2) ×2 (poz. 30); Wskrzeszony ochroniarz K Corp. (wariant 2) ×2 (poz. 30)
 
 *Opis przy wcześniejszym spotkaniu: Wskrzeszony pracownik 1. klasy K Corp. (wariant 2), Wskrzeszony ochroniarz K Corp. (wariant 2).*
 
-**Spotkanie 2 · Walka z Anomalią** (piętro 1, sektor 1) — *Rozkwitający Krąg Dziewięciu*
+**Spotkanie 2 · Walka z Anomalią** (piętro 1, sektor 1) — *Koło Dziewięciu w rozkwicie*
 
 - **Fala 1:** Peccatulum Gulae ×4 (poz. 31)
 
@@ -2291,171 +2291,170 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Cięcie |          2 |         +1 |      3 |    1 |
 
-**Spotkanie 3 · Walka z Anomalią** (piętro 1, sektor 1) — *Rozkwitający Krąg Dziewięciu*
+**Spotkanie 3 · Walka z Anomalią** (piętro 1, sektor 1) — *Koło Dziewięciu w rozkwicie*
 
 - **Fala 1:** Peccatulum Gulae ×4 (poz. 30)
 
 *Opis przy wcześniejszym spotkaniu: Peccatulum Gulae.*
 
-**Spotkanie 4 · Walka** (piętro 1, sektor 1) — *Rozkwitający Krąg Dziewięciu*
+**Spotkanie 4 · Walka** (piętro 1, sektor 1) — *Koło Dziewięciu w rozkwicie*
 
 - **Fala 1:** Wskrzeszony pracownik 1. klasy K Corp. ×2 (poz. 31); Wskrzeszony ochroniarz K Corp. (wariant 2) ×2 (poz. 31)
 
 *Opis przy wcześniejszym spotkaniu: Wskrzeszony pracownik 1. klasy K Corp., Wskrzeszony ochroniarz K Corp. (wariant 2).*
 
-**Wydarzenie · Poszukiwanie Drona** (piętro 1, sektor 1) — *Rozkwitający Krąg Dziewięciu*
+**Wydarzenie · Szukanie drona.** (piętro 1, sektor 1) — *Koło Dziewięciu w rozkwicie*
 
-Zepsuty dron K Corp. toczy się po podłodze.  
-Dopóki nie ujrzę kolejnej gwiazdy, nie mogę wskrzesić Grzeszników, więc...  
-Gdyby to dobrze przeszukać, zdołalibyśmy znaleźć użyteczną ampułkę.
+Po ziemi turla się rozbity dron K Corp.  
+Dopóki nie zobaczę następnej gwiazdy, nie mogę wskrzeszać Grzeszników, więc…  
+Może, jeśli dobrze go przetrząśniemy, znajdziemy jakąś przydatną ampułkę.
 
-**Wybór 1:** Przeszukujemy dron.
+**Wybór 1:** Przeszukać drona.
 
-*Dalej: Poszukiwanie Drona (ciąg dalszy poniżej).*
+*Dalej: Szukanie drona. (ciąg dalszy poniżej).*
 
 **Wybór 2:** Odejść.
 
-"Czego tu szukasz? Widać gołym okiem, że nic tu nie ma."  
-... Dokładniejsze obejrzenie może coś znaleźć, lecz ostre kawałki i szczątki wyglądają na zdolne wywołać kontuzję, której można było uniknąć.  
-Cicho opuściliśmy pokój.
+“Co tak sterczysz? Od razu widać, że nic tam nie ma.”  
+…Gdyby się dobrze przyjrzeć, może coś by się znalazło, ale odłamki części są tak ostre, że łatwo o niepotrzebne rany.  
+Po cichu opuściliśmy pokój.
 
-**Poszukiwanie Drona — ciąg dalszy** *(po wyborze „Przeszukujemy dron.”)*
+**Szukanie drona. — ciąg dalszy** *(po wyborze „Przeszukać drona.”)*
 
-Grzesznik z zacięciem do poszukiwań powinien się przydać.
+Przyda się Grzesznik, który umie dobrze szukać.
 
-*Wybór:* Kto wykona to zadanie najsprawniej?
+*Wybór:* Który Grzesznik zrobi to najsprawniej?
 
-*Sukces:* W dłoniach Grzesznika zostały rany, gdy przeszukiwał wraki.  
-Na szczęście znaleźliśmy w nich małą ampułkę.  
-"Tyle zamieszania…"  
-Pozostali Grzesznicy westchnęli nad ostatecznie bezużytecznym łupem.  
-…Opuściliśmy pokój, obiecując, że następnym razem odkręcę im zegar.
+*Sukces:* Grzebiąc w szczątkach, Grzesznik nieuchronnie kaleczy się tu i ówdzie.  
+Czy to szczęście? Wśród nich znaleźliśmy małą ampułkę.  
+“Wreszcie coś, a tu…”  
+Pozostali Grzesznicy wzdychali, że najpierw rany, potem lekarstwo.  
+…Musiałem obiecać, że następnym razem nakręcę dla nich zegar, i pozostało nam tylko opuścić pokój.
 
-*Porażka:* Rozbite odłamki były ostrzejsze, niż się spodziewano.  
-"…!"  
-W dłoniach Grzesznika zostały rany, gdy przeszukiwał wraki.  
-"Chyba niczego tu nie ma."  
-Jeszcze kilka minut szukania nie przyniosło niczego użytecznego.  
-"……."  
-W plecy czuję urażone spojrzenia Grzeszników.
+*Porażka:* Odłamki części były ostrzejsze, niż się wydawało.  
+“…!”  
+Grzebiąc w szczątkach, Grzesznik nieuchronnie kaleczy się tu i ówdzie.  
+“Chyba nic tu nie ma.”Szukaliśmy jeszcze kilka minut, ale nie znalazło się nic wartego zabrania.  
+“…”  
+Czuję na karku kłujące spojrzenia Grzeszników.
 
-*Dalej: Poszukiwanie Drona (ciąg dalszy poniżej).*
+*Dalej: Szukanie drona. (ciąg dalszy poniżej).*
 
-**Poszukiwanie Drona — ciąg dalszy** *(po porażce)*
+**Szukanie drona. — ciąg dalszy** *(po porażce)*
 
-Spróbujemy z dronem jeszcze raz?
+Poszukać jeszcze raz?
 
-**Wybór 1:** Przeszukujemy dron.
+**Wybór 1:** Przeszukać drona.
 
-*Dalej: Poszukiwanie Drona (ciąg dalszy poniżej).*
+*Dalej: Szukanie drona. (ciąg dalszy poniżej).*
 
-**Wybór 2:** Znowu odchodzimy.
+**Wybór 2:** Jednak odejść.
 
-Nie ma potrzeby ryzykować kolejnej kontuzji.  
-Opuszczamy pokój z małym pomrukiem.
+Nie ma sensu znowu przelewać krwi.  
+Opuściliśmy pokój przy cichym burczeniu.
 
-**Wydarzenie · Ampułka do Użycia** (piętro 1, sektor 1) — *Rozkwitający Krąg Dziewięciu*
+**Wydarzenie · Użycie ampułki.** (piętro 1, sektor 1) — *Koło Dziewięciu w rozkwicie*
 
-Jest zapełniony ampułkami K Corp.  
-"Eee~ Nieźle! Hej Dante, nie można by zabrać chociaż jednej z nich?"  
-"Negatywnie. Wstrzykiwacz ampułek jest tylko w tym pokoju, więc użycie ich poza tym miejscem nie będzie możliwe."  
-... Co robimy?
+Pomieszczenie jest szczelnie zapełnione ampułkami K Corp.  
+“Ooo~ Ale fart! Dante, może weźmiemy chociaż jedną?”  
+“Wykluczone. Wstrzykiwacz jest tylko tutaj, więc poza tym pokojem nie da się ich użyć.”  
+…Co robić?
 
-**Wybór 1:** Używamy ampułki.
+**Wybór 1:** Użyć ampułki.
 
-*Dalej: Ampułka do Użycia (ciąg dalszy poniżej).*
+*Dalej: Użycie ampułki. (ciąg dalszy poniżej).*
 
-**Wybór 2:** Nie używamy ampułki.
+**Wybór 2:** Nie używać ampułki.
 
-Nie jestem pewien, czy dobrze jest testować na Grzesznikach te rzeczy, których sam nie znam zbyt dobrze.  
-Po prostu postanowiliśmy opuścić pokój.
+Testować na Grzesznikach lek, o którego podawaniu nie mam pojęcia - jakoś mnie to odpycha.  
+Postanowiliśmy po prostu opuścić pokój.
 
-**Ampułka do Użycia — ciąg dalszy** *(po wyborze „Używamy ampułki.”)*
+**Użycie ampułki. — ciąg dalszy** *(po wyborze „Użyć ampułki.”)*
 
-"Ostrzeżenia są wypisane na ampułkach!"  
-Przeglądając szklane butelki, dostrzegłem przymocowane do nich drobniutkie notatki.  
-Jednak tekst był zbyt gęsty, by odczytać go poprawnie.  
-"Brakujące części... niewystarczająco... stop? Nie pojmuję, co tu jest napisane."  
-"Managerze Esquire! Wygląda na to, że to urządzenie ma dwa tryby: pojedynczy i grupowy!"  
-Z pewnością wygląda na to, że wybór należy do mnie.  
-Co robimy?
+“Na ampułkach wypisano przestrogi, zaiste!”  
+Gdy przebiegłem wzrokiem okolice fiolek, zobaczyłem drobno wypisane ostrzeżenia.  
+Ale były tak stłoczone, że trudno je było dokładnie odczytać.  
+“Utracone części… niedobór… przerwać? Co tu, u licha, napisali?”  
+“Mości Kierowniku! To urządzenie ma tryb pojedynczy i grupowy!”  
+Wygląda na to, że to ja muszę wybrać przycisk wstrzykiwacza.  
+Co robić?
 
-**Wybór 1:** Używamy ampułki na wszystkich.
+**Wybór 1:** Użyć ampułki dla wszystkich.
 
-Szkodzić nie będzie, jeśli wszyscy Grzesznicy odniosą korzyść.  
-Nacisnąłem przycisk "grupowy".  
-"Ngh!"  
-"Dziwnie... nagle czuję się źle."  
-Kilku Grzeszników jęczało z bólu.  
-Gdy pomyślałem, co mieli wspólnego... zdałem sobie sprawę, że wszyscy byli bez kontuzji.  
-"To pewnie nie jest coś, co wolno podawać zdrowym osobom."  
-... Następnym razem bądźmy ostrożni.
+Byłoby dobrze, gdyby skorzystali wszyscy Grzesznicy.  
+Nacisnąłem przycisk trybu grupowego.  
+“…Ugh!”  
+“Dziwne… nagle zrobiło mi się niedobrze.”  
+Część Grzeszników skarży się na ból.  
+Gdy pomyślałem, co ich łączy… wszyscy byli to Grzesznicy, którzy nie odnieśli ran.  
+“Zdrowym, jak widać, wstrzykiwać tego nie lza.”  
+…Następnym razem trzeba uważać.
 
-**Wybór 2:** Używamy ampułki na Grzeszniku w najgorszym stanie.
+**Wybór 2:** Użyć ampułki na sojuszniku w najgorszym stanie.
 
-{affectedTarget} wyglądał na Grzesznika w najbardziej żałosnym stanie, więc postawiliśmy go przy wstrzykiwaczu i nacisnęliśmy przycisk "pojedynczy".  
-... Grzesznik wydaje się czuć się znacznie lepiej!
+Najgorzej wygląda Grzesznik {affectedTarget}, więc ustawiam Grzesznika przy wstrzykiwaczu i naciskam przycisk trybu pojedynczego.  
+…Stan wyraźnie się poprawia!
 
-**Spotkanie 5 · Trudna walka** (piętro 1, sektor 1) — *Rozkwitający Krąg Dziewięciu*
+**Spotkanie 5 · Trudna walka** (piętro 1, sektor 1) — *Koło Dziewięciu w rozkwicie*
 
 - **Fala 1:** Wskrzeszony pracownik 1. klasy K Corp. ×2 (poz. 32); Wskrzeszony ochroniarz K Corp. ×2 (poz. 32); Wskrzeszony wzmocniony pracownik 3. klasy K Corp. ×1 (poz. 32) (wsparcie); Wskrzeszony ochroniarz K Corp. (wariant 2) ×1 (poz. 32) (wsparcie); Wskrzeszony wzmocniony pracownik 3. klasy K Corp. ×1 (poz. 32) (wsparcie); Wskrzeszony ochroniarz K Corp. (wariant 2) ×1 (poz. 32) (wsparcie)
 
 *Opis przy wcześniejszym spotkaniu: Wskrzeszony pracownik 1. klasy K Corp., Wskrzeszony ochroniarz K Corp., Wskrzeszony wzmocniony pracownik 3. klasy K Corp., Wskrzeszony ochroniarz K Corp. (wariant 2).*
 
-**Spotkanie 6 · Walka z Anomalią** (piętro 1, sektor 1) — *Rozkwitający Krąg Dziewięciu*
+**Spotkanie 6 · Walka z Anomalią** (piętro 1, sektor 1) — *Koło Dziewięciu w rozkwicie*
 
 - **Fala 1:** Peccatulum Gulae ×4 (poz. 32)
 
 *Opis przy wcześniejszym spotkaniu: Peccatulum Gulae.*
 
-**Wydarzenie · Szturchanie Jaja** (piętro 1, sektor 1) — *Rozkwitający Krąg Dziewięciu*
+**Wydarzenie · Trącanie jaja** (piętro 1, sektor 1) — *Koło Dziewięciu w rozkwicie*
 
-"To są... jaja?"  
-"Proszę być ostrożnym. To może być Anomalia."  
-Zastanowiwszy się, chyba słyszałem, że podziemne laboratorium K Corp. zarządzało też jajami z filii L Corp.  
-"He, stawcie... Czy to coś drga?"  
-Zgodnie z tym, co powiedział Grzesznik, jajko zaczyna się ruszać.  
-Co robimy?
+“To… jaja?”  
+“Proszę uważać. To może być Anomalia.”  
+Gdy się zastanowić, chyba słyszałem, że w podziemnym laboratorium K Corp. przechowywano też jaja Anomalii z dawnej filii L Corp.  
+“E, ej… To się rusza?”  
+Jak na zawołanie jedno z jaj nagle zaczyna drgać.  
+Co robić?
 
-**Wybór 1:** Dotykamy jaj.
+**Wybór 1:** Dotknąć jaja.
 
-*Dalej: Szturchanie Jaja (ciąg dalszy poniżej).*
+*Dalej: Trącanie jaja (ciąg dalszy poniżej).*
 
-**Wybór 2:** Nie dotykamy jaj
+**Wybór 2:** Nie dotykać jaj
 
-"A co innego? Bierzemy nogi za pas!"  
-Nikt by nie powiedział lepiej. Prędko uciekliśmy z pokoju.
+“Co tu kombinować, w nogi!”  
+Święta racja. W pośpiechu wynieśliśmy się z pokoju.
 
-**Szturchanie Jaja — ciąg dalszy** *(po wyborze „Dotykamy jaj.”)*
+**Trącanie jaja — ciąg dalszy** *(po wyborze „Dotknąć jaja.”)*
 
-Mając na uwadze nasze doświadczenia z prezentami od Anomalii,  
-może uda nam się tu zdobyć coś, co pomoże nam przetrząsać te lochy.
+Skoro dotąd dostawaliśmy od Anomalii prezenty,  
+może i teraz zdobędziemy coś, co pomoże przebrnąć przez ten loch.
 
-*Wybór:* Kto wykona to zadanie najskuteczniej?  
-Subtelniejsza ręka łatwiej sobie poradzi.
+*Wybór:* Który Grzesznik zrobi to najskuteczniej?  
+Najłatwiej pójdzie komuś delikatnemu.
 
-*Sukces:* "Uwa!"  
-Gdy Grzesznik dotknął jaja, zaczęło ono świecić.  
-Po czym jajo w mgnieniu oka stwardniało i zamieniło się w kamień o kształcie klejnotu.  
-"To chyba warto zabrać."  
-Grzesznik wyglądał trochę na zmęczonego, lecz ciało, o ile mogliśmy dostrzec, nie nosiło śladów urazu.  
-Opuściliśmy miejsce z tym czymś, przypominającym klejnot.
+*Sukces:* “Rany!”  
+Gdy Grzesznik dotyka jaja, to zaczyna świecić.  
+Po chwili jajo w mgnieniu oka krzepnie w kryształ i zmienia się w coś na kształt klejnotu.  
+“To chyba warto zabrać.”  
+Grzesznik wygląda na jakby wyczerpanego, ale z ciałem chyba wszystko w porządku.  
+Zabraliśmy to coś podobnego do klejnotu i opuściliśmy pokój.
 
-*Porażka:* "Uwa!"  
-Gdy Grzesznik dotknął jaja, zaczęło ono świecić.  
-Lecz jajo wnet rozkruszyło się w pył.  
-"Ugh..."  
-Na dłoni Grzesznika została tajemnicza rana.  
-A sam Grzesznik wyglądał też na zmęczonego.  
-…Opuściliśmy pokój, pocieszając Grzesznika.
+*Porażka:* “Rany!”  
+Gdy Grzesznik dotyka jaja, to zaczyna świecić.  
+Ale jajo zaraz kruszy się i znika.  
+“Ugh…”  
+Zostaje tylko tajemnicza rana na dłoni Grzesznika.  
+Do tego mina nietęga, jakby z wyczerpania.  
+…Pocieszając Grzesznika, opuściliśmy pokój.
 
-**Spotkanie 7 · Walka** (piętro 1, sektor 1) — *Rozkwitający Krąg Dziewięciu*
+**Spotkanie 7 · Walka** (piętro 1, sektor 1) — *Koło Dziewięciu w rozkwicie*
 
 - **Fala 1:** Odrodzone Lobotomy E.G.O::Chlupot ×3 (poz. 32)
 
 *Opis przy wcześniejszym spotkaniu: Odrodzone Lobotomy E.G.O::Chlupot.*
 
-**Spotkanie 8 · Walka z bossem** (piętro 1, sektor 1) — *Rozkwitający Krąg Dziewięciu*
+**Spotkanie 8 · Walka z bossem** (piętro 1, sektor 1) — *Koło Dziewięciu w rozkwicie*
 
 - **Fala 1:** Wróżkowy Dżentelmen ×1 (poz. 33); Wróżkowe Wino ×1 (poz. 33) (wsparcie)
 
@@ -2478,41 +2477,41 @@ A sam Grzesznik wyglądał też na zmęczonego.
 
 **Punkt wyboru 1**
 
-*Zapowiedź:* Powietrze wypełnia odurzający zapach; prawie można się nim upić.
+*Zapowiedź:* Unosi się woń trunku tak mocna, że aż w nosie kręci.
 
-Wróżkowy Dżentelmen przemówił z wesołym śmiechem.  
-"Huhu... Nie myślałem, że wypije się tyle."  
-Słychać też krótkie czknięcie.  
-"Przyznaję, lekko mnie to zaskoczyło... Lekko."  
-Wróżkowy Dżentelmen przystawia trzymany w dłoni kieliszek do ust.  
-"Ej! Ona próbuje się trzeźwić?"  
-"Musimy trzymać tego łobuzniaka w otumanieniu!"  
-…Chyba trzeba powstrzymać Wróżkowego Dżentelmena przed piciem z kieliszka.
+Wróżkowy Dżentelmen roześmiał się wesoło i rzekł:  
+“Hu, hu… Kto by pomyślał, że tyle w siebie wleję.”  
+Wyrwała mu się też krótka czkawka.  
+“Odrobinkę… mnie to zaskoczyło, przyznaję.”  
+Mówiąc to, Dżentelmen podnosi do ust kielich, który trzyma w dłoni.  
+“Ej! On chyba chce wytrzeźwieć?”  
+“Nie wolno nam dać mu oprzytomnieć!”  
+…Chyba trzeba nie dopuścić, żeby przechylił kielich.
 
-*Wybór:* Kto zabierze kieliszek dżentelmenowi?
+*Wybór:* Kto zdoła odebrać mu ten kielich?
 
-*Sukces:* Grzesznik stanął przed górującym brzuchem Wróżkowego Dżentelmena.  
-"Ah, tego ci nawet tobie, uprzywilejowany gościu, nie mogę się podzielić."  
-Zamiast żądać, Grzesznik po prostu wpatruje się w Wróżkę.  
-"...Ahem."  
-Całkowita bezruch, ani mięśniem nie poruszy.  
-"...A-alright! Mogę oddać... trochę."  
-Grzesznik potrząsnął głową.  
-"Myślisz, że oddam ci wszystko?"  
+*Sukces:* Grzesznik stanął przed Dżentelmenem, który dumnie wypinał brzuch.  
+“Ach, nawet tobie, mój drogi, tego nie oddam, nie sądzisz?”  
+Grzesznik nic nie mówi, tylko patrzy na niego bez słowa.  
+“…Ehem.”  
+Ani drgnie.  
+“…N-no dobrze! Odrobinką… mogę się podzielić.”  
+Grzesznik pokręcił głową.  
+“Chyba nie chcesz, żebym oddał wszystko?”  
 Grzesznik skinął głową.  
-"Ty..."  
-"Fu, haha. Dobrze. Poddaję się. Weź."  
-Grzesznik dopiero teraz uśmiechnął się lekko, odbierając kieliszek.
+“Ty…”  
+“Hu, ha, ha. Dobrze. Przegrałem. Bierz.”  
+Dopiero wtedy Grzesznik uśmiechnął się blado i przyjął kielich.
 
-*Porażka:* Grzesznik stanął przed górującym brzuchem Wróżkowego Dżentelmena.  
-"Ah, tego ci nawet tobie, uprzywilejowany gościu, nie mogę się podzielić."  
-Zamiast żądać, Grzesznik po prostu wpatruje się w Wróżkę.  
-"...Ahem."  
-Całkowita bezruch, ani mięśniem nie poruszy.  
-"...Takie stanie nic nie zmieni w mojej odpowiedzi, wiecie?"  
-Po głośnym śmiechu Wróżkowy Dżentelmen wlał zawartość kieliszka prosto do brzucha.  
-"Choćbym cię jak brata lubił, nie mogę oddać ci wszystkiego, co moje, prawda? Haha."  
-Pobity, Grzesznik wrócił.
+*Porażka:* Grzesznik stanął przed Dżentelmenem, który dumnie wypinał brzuch.  
+“Ach, nawet tobie, mój drogi, tego nie oddam, nie sądzisz?”  
+Grzesznik nic nie mówi, tylko patrzy na niego bez słowa.  
+“…Ehem.”  
+Ani drgnie.  
+“…Takie sterczenie nie zmieni mojej odpowiedzi, wiesz?”  
+Dżentelmen roześmiał się tubalnie i wlał całą zawartość kielicha prosto do brzucha.  
+“Choćbyś był mi nie wiem jak drogi, własnej wątroby ci przecież nie oddam, prawda? Ha, ha.”  
+Grzesznik wrócił z opuszczoną głową.
 
 **Części (anatomia):**
 
@@ -2620,36 +2619,36 @@ na początku fali nakłada 5 Uniesienia losowemu Grzesznikowi.
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Neutral | obrona: blok |          1 |         +0 |      1 |    1 |
 
-**Spotkanie 9 · Walka** (piętro 1, sektor 1) — *Rozkwitający Krąg Dziewięciu*
+**Spotkanie 9 · Walka** (piętro 1, sektor 1) — *Koło Dziewięciu w rozkwicie*
 
 - **Fala 1:** Odrodzone Lobotomy E.G.O::Czerwony Arkusz ×3 (poz. 31)
 
 *Opis przy wcześniejszym spotkaniu: Odrodzone Lobotomy E.G.O::Czerwony Arkusz.*
 
-**Wydarzenie · Który rząd, która przegródka** (piętro 1, sektor 1) — *Rozkwitający Krąg Dziewięciu*
+**Wydarzenie · Wybór rzędu i przegródki** (piętro 1, sektor 1) — *Koło Dziewięciu w rozkwicie*
 
-Przestrzeń poskręcała się, a z niej ukazała się szafa.  
-Widzisz w jej szufladach jakieś przedmioty.
+Przestrzeń wykrzywiła się i pojawiła się szafka.  
+W środku widać jakieś przedmioty.
 
-**Wybór 1:** Przyglądamy się bliżej.
+**Wybór 1:** Przyjrzeć się dokładniej.
 
-*Dalej: ciąg dalszy poniżej.*
+*Dalej: Wybór rzędu i przegródki (ciąg dalszy poniżej).*
 
-**Ciąg dalszy wydarzenia** *(po wyborze „Przyglądamy się bliżej.”)*
+**Wybór rzędu i przegródki — ciąg dalszy** *(po wyborze „Przyjrzeć się dokładniej.”)*
 
-Gdy przyjrzeć się bliżej, wydaje się, że w środku kryje się coś jeszcze.  
-Grzesznik z przenikliwym okiem może zdobyć coś lepszego.
+Gdy przyjrzeć się dokładniej, wydaje się, że w środku widać jeszcze coś innego.  
+Grzesznik o bystrym oku może zdobędzie coś lepszego.
 
 *Wybór:* Kto się przyjrzy?
 
-*Sukces:* Grzesznik przyjrzał się gablocie.  
-Grzesznik odkrył ukrytą szufladę. W szufladzie znalazło się wiele użytecznych przedmiotów.  
-Chwilę później przestrzeń zlała się w mętność, a gablota zniknęła.
+*Sukces:* Grzesznik przygląda się szafce.  
+Grzesznik znajduje w szafce ukrytą przegródkę. Z ukrytej przegródki można zabrać naraz wiele przedmiotów.  
+Wkrótce przestrzeń się rozmywa, a szafka znika.
 
 *Dalej: Który rząd, która przegródka (ciąg dalszy poniżej).*
 
-*Porażka:* Grzesznik przyjrzał się gablocie.  
-Chyba zbyt długo się zastanawiał; przestrzeń zlała się w mętność, a gablota zniknęła.
+*Porażka:* Grzesznik przygląda się szafce.  
+Ale może za długo się namyśla, bo przestrzeń się rozmywa, a szafka znika.
 
 **Który rząd, która przegródka — ciąg dalszy** *(po sukcesie)*
 
@@ -2678,13 +2677,13 @@ To jakaś żółta, niezidentyfikowana bryła.
 Na pierwszy rzut oka przypomina chyba kwiat.  
 Po chwili przestrzeń się rozmyła, a regał zniknął.
 
-**Spotkanie 10 · Walka z Anomalią** (piętro 1, sektor 1) — *Rozkwitający Krąg Dziewięciu*
+**Spotkanie 10 · Walka z Anomalią** (piętro 1, sektor 1) — *Koło Dziewięciu w rozkwicie*
 
 - **Fala 1:** Peccatulum Gulae ×4 (poz. 32)
 
 *Opis przy wcześniejszym spotkaniu: Peccatulum Gulae.*
 
-**Spotkanie 11 · Walka z bossem** (piętro 1, sektor 1) — *Rozkwitający Krąg Dziewięciu*
+**Spotkanie 11 · Walka z bossem** (piętro 1, sektor 1) — *Koło Dziewięciu w rozkwicie*
 
 - **Fala 1:** Aby Nikt Nie Płakał ×1 (poz. 33)
 
@@ -2707,37 +2706,37 @@ Po chwili przestrzeń się rozmyła, a regał zniknął.
 
 **Punkt wyboru 1**
 
-*Zapowiedź:* Przeklęty drewniany ludzik przestał się ruszać.  
+*Zapowiedź:* Przeklęta drewniana lalka znieruchomiała.  
 Co się dzieje?
 
-Drewniany ludzik stanął w miejscu, jakby nic się nie działo.  
-Głowa lekko pochylona, jakby przyglądał się własnym talizmanom...  
-A może przyglądał się talizmanom Grzeszników.  
-"……."  
-Grzesznicy, jakby opętani, powoli ruszyli ku drewnianemu ludzikowi.  
-Jakby zapomnieli, że przed chwilą walczyli.  
-I zaczęli odczepiać talizmany oplecione na ich ciałach.  
-Co właściwie się dzieje?
+Drewniana lalka stoi sztywno i nieruchomo, jakby nic się nie działo.  
+Z lekko pochyloną głową, jakby przyglądała się talizmanom na własnym ciele…  
+albo jakby przyglądała się talizmanom na Grzesznikach.  
+“…”  
+Wtedy Grzesznicy, jak urzeczeni, zaczęli powoli iść w stronę znieruchomiałej lalki.  
+Jakby zapomnieli, że jeszcze przed chwilą walczyli.  
+A potem zaczęli odklejać z siebie talizmany, jeden po drugim.  
+Co tu się właściwie dzieje?
 
-*Wybór:* Kto zbierze te talizmany i odda je?
+*Wybór:* Kto zbierze te talizmany i je odda?
 
-*Sukces:* Grzesznik zebrał odpięte talizmany i stanął przed drewnianym ludzikiem.  
-Zdaje się po cichu na niego patrzeć.  
-A może to tylko sumienie Grzesznika tak mu się wydawało.  
-Pragnienie, by oddać talizmany tam, gdzie ich miejsce.  
-Grzesznik wyciągnął rękę z wiązką talizmanów...  
-Jakby przyciągnięte magnesem, talizmany poleciały ku ludzikowi.  
-"By nikt już nie płakał…"  
-Wymamrotał tę frazę, po czym Grzesznik wrócił na swoje miejsce.
+*Sukces:* Grzesznik zebrał odklejone talizmany i stanął przed drewnianą lalką.  
+Ta chyba tylko się w niego wpatruje.  
+A może to złudzenie i po prostu coś poruszyło się w sercu Grzesznika.  
+Chęć, by oddać je tam, gdzie było ich miejsce.  
+Grzesznik wyciągnął rękę i podał plik talizmanów…  
+a talizmany, jakby coś je przyciągało, wróciły do lalki.  
+“Aby nikt nie płakał…”  
+wyszeptał Grzesznik i wrócił na miejsce.
 
-*Porażka:* Grzesznik zebrał odpięte talizmany i stanął przed drewnianym ludzikiem.  
-"……."  
-Skrzypnął nieco, po czym wyciągnął rękę ku Grzesznikowi.  
-Grzesznik, myśląc, że chce odzyskać talizmany, podał wiązkę,  
-"A!"  
-Lecz drewniana dłoń zmieniła tor i dotknęła ciała Grzesznika.  
-W tej chwili wszystkie talizmany na ciele Grzesznika wykręciły się i rozpłynęły w lepką krew.  
-…To nie zapowiada nic dobrego, prawda?
+*Porażka:* Grzesznik zebrał odklejone talizmany i stanął przed drewnianą lalką.  
+“…”  
+Lalka lekko zaskrzypiała i wyciągnęła rękę ku Grzesznikowi.  
+Grzesznik chyba pomyślał, że chce zabrać talizmany, bo podał jej plik,  
+“Ach!”  
+ale drewniana dłoń zmieniła kierunek i dotknęła jego ciała.  
+W tej chwili wszystkie talizmany na ciele Grzesznika zaczęły się wić, po czym zmieniły się w lepką, krwawą ciecz i zniknęły.  
+…To chyba nie wróży nic dobrego, prawda?
 
 **Części (anatomia):**
 
@@ -2795,7 +2794,7 @@ W tej chwili wszystkie talizmany na ciele Grzesznika wykręciły się i rozpłyn
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Uderzenie |          5 |         +5 |      1 |    1 |
 
-**Spotkanie 12 · Walka z Anomalią** (piętro 2, sektor 1) — *Gwarny Krąg Dziewięciu*
+**Spotkanie 12 · Walka z Anomalią** (piętro 2, sektor 1) — *Coraz gwarniejsze Koło Dziewięciu*
 
 - **Fala 1:** Peccatulum Gulae ×3 (poz. 31); Peccatulum Morositatis ×1 (poz. 31)
 
@@ -2840,31 +2839,31 @@ W tej chwili wszystkie talizmany na ciele Grzesznika wykręciły się i rozpłyn
 | ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Uderzenie |          3 |         +6 |      1 |    1 |
 
-**Spotkanie 13 · Walka** (piętro 2, sektor 1) — *Gwarny Krąg Dziewięciu*
+**Spotkanie 13 · Walka** (piętro 2, sektor 1) — *Coraz gwarniejsze Koło Dziewięciu*
 
 - **Fala 1:** Wskrzeszony pracownik 1. klasy K Corp. ×2 (poz. 32); Wskrzeszony ochroniarz K Corp. ×2 (poz. 32)
 
 *Opis przy wcześniejszym spotkaniu: Wskrzeszony pracownik 1. klasy K Corp., Wskrzeszony ochroniarz K Corp..*
 
-**Spotkanie 14 · Walka** (piętro 2, sektor 1) — *Gwarny Krąg Dziewięciu*
+**Spotkanie 14 · Walka** (piętro 2, sektor 1) — *Coraz gwarniejsze Koło Dziewięciu*
 
 - **Fala 1:** Odrodzone Lobotomy E.G.O::Czerwony Arkusz ×2 (poz. 32); Odrodzone Lobotomy E.G.O::Chlupot ×2 (poz. 32)
 
 *Opis przy wcześniejszym spotkaniu: Odrodzone Lobotomy E.G.O::Czerwony Arkusz, Odrodzone Lobotomy E.G.O::Chlupot.*
 
-**Spotkanie 15 · Walka** (piętro 2, sektor 1) — *Gwarny Krąg Dziewięciu*
+**Spotkanie 15 · Walka** (piętro 2, sektor 1) — *Coraz gwarniejsze Koło Dziewięciu*
 
 - **Fala 1:** Wskrzeszony pracownik 1. klasy K Corp. (wariant 2) ×2 (poz. 31); Wskrzeszony ochroniarz K Corp. ×2 (poz. 31)
 
 *Opis przy wcześniejszym spotkaniu: Wskrzeszony pracownik 1. klasy K Corp. (wariant 2), Wskrzeszony ochroniarz K Corp..*
 
-**Spotkanie 16 · Walka** (piętro 2, sektor 1) — *Gwarny Krąg Dziewięciu*
+**Spotkanie 16 · Walka** (piętro 2, sektor 1) — *Coraz gwarniejsze Koło Dziewięciu*
 
 - **Fala 1:** Odrodzone Lobotomy E.G.O::Czerwony Arkusz ×2 (poz. 32); Odrodzone Lobotomy E.G.O::Chlupot ×2 (poz. 32)
 
 *Opis przy wcześniejszym spotkaniu: Odrodzone Lobotomy E.G.O::Czerwony Arkusz, Odrodzone Lobotomy E.G.O::Chlupot.*
 
-**Spotkanie 17 · Walka z Anomalią** (piętro 2, sektor 1) — *Gwarny Krąg Dziewięciu*
+**Spotkanie 17 · Walka z Anomalią** (piętro 2, sektor 1) — *Coraz gwarniejsze Koło Dziewięciu*
 
 - **Fala 1:** Peccatulum Gulae ×3 (poz. 32); Peccatulum Pigritiae ×1 (poz. 32)
 
@@ -2909,7 +2908,7 @@ W tej chwili wszystkie talizmany na ciele Grzesznika wykręciły się i rozpłyn
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Uderzenie |          5 |         +1 |      1 |    1 |
 
-**Spotkanie 18 · Walka z bossem** (piętro 2, sektor 1) — *Gwarny Krąg Dziewięciu*
+**Spotkanie 18 · Walka z bossem** (piętro 2, sektor 1) — *Coraz gwarniejsze Koło Dziewięciu*
 
 - **Fala 1:** Włóczęga Lis ×1 (poz. 34); Stary Parasol (wariant 2) ×4 (poz. 33); Stary Parasol (wariant 2) ×1 (poz. 33) (wsparcie)
 
@@ -2932,32 +2931,32 @@ W tej chwili wszystkie talizmany na ciele Grzesznika wykręciły się i rozpłyn
 
 **Punkt wyboru 1**
 
-*Zapowiedź:* Czy te poszarpane parasole naprawdę zdołają ochronić tego lisa?
+*Zapowiedź:* Czy te podarte parasole w ogóle zdołają osłonić tego lisa?
 
-Wokół Lisa Włóczykija ustawione były stare parasole.  
-Stare, zużyte, podziurawione parasole.  
-Wyglądają, jakby stały tam od wieków, próbując chronić lisa, lecz najwyraźniej robią to marnie.  
-"……."  
-Wtedy jeden z Grzeszników powoli ruszył w jego stronę.  
-Lisa dostrzegł zbliżającego się Grzesznika, ale nie zagrzekł ani nie rozluźnił się radośnie.  
-Po prostu trwał, pilnując swego niezmiennego miejsca.
+Wokół Włóczęgi Lisa stały parasole.  
+Stare, zniszczone, dziurawe parasole.  
+Nie wiadomo, od kiedy tu stoją; chyba miały chronić lisa, ale wcale dobrze tego nie robią.  
+“…”  
+Jeden z Grzeszników powoli podszedł do lisa.  
+Lis zauważył, że ktoś się zbliża, ale ani nie warczy, ani nie rozpogadza się z radości.  
+Po prostu trwa na swoim miejscu, jakby był tu od zawsze.
 
-*Wybór:* Kto podeszł do lisa?
+*Wybór:* Który Grzesznik podszedł do lisa?
 
-*Sukces:* Grzesznik ruszył ku lisowi i zatrzymał się pod zużytym parasolem.  
-Mimo nazwy, przez parasol bezustannie przesączały się krople deszczu.  
-Lodowaty wiatr i wilgotne powietrze obdzierały Grzesznika spod parasola.  
-"……."  
-Lecz Grzesznik uniósł głowę ku niebu, z głębokim uśmiechem.  
-Jakby wiedział, że ten deszcz kiedyś minie.
+*Sukces:* Grzesznik szedł w stronę lisa, aż wszedł pod jeden ze starych parasoli.  
+Wbrew nazwie parasola przez materiał kapała deszczówka.  
+Grzesznika pod parasolem owiał przenikliwie zimny wiatr i wilgoć.  
+“…”  
+Ale Grzesznik uśmiechnął się zagadkowo i uniósł głowę ku niebu.  
+Jakby wiedział, że i ten deszcz kiedyś ustanie.
 
-*Porażka:* Grzesznik ruszył ku lisowi i zatrzymał się pod zużytym parasolem.  
-Mimo nazwy, przez parasol bezustannie przesączały się krople deszczu.  
-Lodowaty wiatr i wilgotne powietrze obdzierały Grzesznika spod parasola.  
-"…Haah."  
-Grzesznik osiadł z wielkim westchneniem.  
-Z daleka może tego nie widać,  
-ale to musiała być kumulacja przygnębienia i tlącej wilgoci, którą czuł ten spod parasola.
+*Porażka:* Grzesznik szedł w stronę lisa, aż wszedł pod jeden ze starych parasoli.  
+Wbrew nazwie parasola przez materiał kapała deszczówka.  
+Grzesznika pod parasolem owiał przenikliwie zimny wiatr i wilgoć.  
+“…Haa.”  
+Grzesznik z ciężkim westchnieniem zwiesił głowę.  
+Kto patrzy z daleka, może tego nie dostrzec,  
+ale ten pod parasolem musiał czuć samo przygnębienie i zapadanie się w sobie.
 
 **Części (anatomia):**
 
@@ -3064,19 +3063,19 @@ nowo przywołane Stare Parasole mają o 30% więcej HP. co turę używa 'Płacz,
 - **Porzucony stary parasol** — gdy ta jednostka zostaje pokonana, pokonujący ją Grzesznik zyskuje 2 Pośpiechu w następnej turze.
 wszystkie Części Błędnego Lisa otrzymują 2 Spętania i 1 Odłamki Parasola.
 
-**Spotkanie 19 · Walka z Anomalią** (piętro 2, sektor 1) — *Gwarny Krąg Dziewięciu*
+**Spotkanie 19 · Walka z Anomalią** (piętro 2, sektor 1) — *Coraz gwarniejsze Koło Dziewięciu*
 
 - **Fala 1:** Peccatulum Gulae ×3 (poz. 31); Peccatulum Pigritiae ×1 (poz. 31); Peccatulum Morositatis ×1 (poz. 31)
 
 *Opis przy wcześniejszym spotkaniu: Peccatulum Gulae, Peccatulum Pigritiae, Peccatulum Morositatis.*
 
-**Spotkanie 20 · Walka z Anomalią** (piętro 2, sektor 1) — *Więdnący Krąg Dziewięciu*
+**Spotkanie 20 · Walka z Anomalią** (piętro 2, sektor 1) — *Więdnące Koło Dziewięciu*
 
 - **Fala 1:** Peccatulum Gulae ×3 (poz. 31); Peccatulum Pigritiae ×1 (poz. 31); Peccatulum Morositatis ×1 (poz. 31)
 
 *Opis przy wcześniejszym spotkaniu: Peccatulum Gulae, Peccatulum Pigritiae, Peccatulum Morositatis.*
 
-**Wydarzenie · Życzenie** (piętro 2, sektor 1) — *Więdnący Krąg Dziewięciu*
+**Wydarzenie · Życzenie** (piętro 2, sektor 1) — *Więdnące Koło Dziewięciu*
 
 “Czy to… gwiazdy?”  
 Gdy uniosłem głowę, przez szczelinę dało się dojrzeć coś na kształt nocnego nieba.  
@@ -3105,14 +3104,14 @@ Ułagodziwszy jakoś miotającą się Grzesznicę, opuściliśmy pomieszczenie.
 Gdyby takie bajki działały, mój zegarowy łeb już dawno odzyskałby prawdziwą głowę.  
 Uznawszy, że to rozsądniejsze niż marnowanie czasu, opuściliśmy pomieszczenie.
 
-**Wydarzenie · Zagadnąć** (piętro 2, sektor 1) — *Więdnący Krąg Dziewięciu*
+**Wydarzenie · Zagadnąć** (piętro 2, sektor 1) — *Więdnące Koło Dziewięciu*
 
 W oknie majaczy jakiś niewyraźny kształt.  
 Coś z tym zrobić?
 
 **Wybór 1:** Zagadnąć.
 
-*Dalej: Zagadnąć (ciąg dalszy poniżej).*
+*Dalej: Zagadać (ciąg dalszy poniżej).*
 
 **Wybór 2:** Milczeć.
 
@@ -3123,49 +3122,49 @@ Wszyscy Grzesznicy odnieśli rany.
 “…Zabolało. I to cieleśnie.”  
 Z odłamkami szkła, których nie zdążyliśmy jeszcze powyciągać, opuściliśmy pomieszczenie.
 
-**Zagadnąć — ciąg dalszy** *(po wyborze „Zagadnąć.”)*
+**Zagadać — ciąg dalszy** *(po wyborze „Zagadnąć.”)*
 
 Wszyscy Grzesznicy zwrócili się ku oknu.
 
-*Wybór:* Kto zagada do postaci?
+*Wybór:* Kto zagada do tego czegoś?
 
-*Sukces:* *Płakaćmusiałem.  
-O ▽ ! Boli.  
-Rozważamtakąmyśl:  
-Jakmuszępłakać.
+*Sukces:* *Płakałemniemającinnegowyjścia.  
+▽o ! Cierpię.  
+Igram.  
+Jakżemamjapłakać.
 
-Gdy Grzesznik zagadał do postaci w oknie, wykręciły się i zniknęły.  
-Po chwili z okna odpadł odłamek.  
+Gdy Grzesznik się odzywa, postaci odbite w oknie wiją się i znikają.  
+Po chwili z okna odpada jeden odłamek.  
 Zabraliśmy go i opuściliśmy pokój.*
 
-*Sukces:* *Płakaćmusiałem.  
-O ▽ ! Boli.  
-Rozważamtakąmyśl:  
-Jakmuszępłakać.
+*Sukces:* *Płakałemniemającinnegowyjścia.  
+▽o ! Cierpię.  
+Igram.  
+Jakżemamjapłakać.
 
-Gdy Grzesznik zagadał do postaci w oknie, wykręciły się i zniknęły.  
-Po chwili z okna odpadł odłamek.  
+Gdy Grzesznik się odzywa, postaci odbite w oknie wiją się i znikają.  
+Po chwili z okna odpada jeden odłamek.  
 Zabraliśmy go i opuściliśmy pokój.*
 
-*Porażka:* …………..  
-Grzesznik próbował zagadać, lecz brak było reakcji.  
-Wnet postaci wykręciły się i zniknęły.  
-"No co, może chcieli, żebyśmy zaśpiewali?"  
-Opuściliśmy pokój, słysząc poniewierki Grzeszników.
+*Porażka:* …  
+Grzesznik coś mówi, ale nie ma żadnej reakcji.  
+Wkrótce postać wije się i znika.  
+“Co, mieliśmy może razem zaśpiewać?”  
+Przy narzekaniach Grzeszników opuściliśmy pokój.
 
-**Spotkanie 21 · Walka** (piętro 2, sektor 1) — *Więdnący Krąg Dziewięciu*
+**Spotkanie 21 · Walka** (piętro 2, sektor 1) — *Więdnące Koło Dziewięciu*
 
 - **Fala 1:** Wskrzeszony pracownik 3. klasy K Corp. ×2 (poz. 32); Wskrzeszony ochroniarz K Corp. ×1 (poz. 32); Wskrzeszony pracownik 1. klasy K Corp. ×1 (poz. 32); Wskrzeszony pracownik 1. klasy K Corp. (wariant 2) ×1 (poz. 32)
 
 *Opis przy wcześniejszym spotkaniu: Wskrzeszony pracownik 3. klasy K Corp., Wskrzeszony ochroniarz K Corp., Wskrzeszony pracownik 1. klasy K Corp., Wskrzeszony pracownik 1. klasy K Corp. (wariant 2).*
 
-**Spotkanie 22 · Walka** (piętro 2, sektor 1) — *Więdnący Krąg Dziewięciu*
+**Spotkanie 22 · Walka** (piętro 2, sektor 1) — *Więdnące Koło Dziewięciu*
 
 - **Fala 1:** Wskrzeszony pracownik 3. klasy K Corp. ×2 (poz. 32); Wskrzeszony ochroniarz K Corp. ×1 (poz. 32); Wskrzeszony pracownik 1. klasy K Corp. ×1 (poz. 32); Wskrzeszony pracownik 1. klasy K Corp. (wariant 2) ×1 (poz. 32)
 
 *Opis przy wcześniejszym spotkaniu: Wskrzeszony pracownik 3. klasy K Corp., Wskrzeszony ochroniarz K Corp., Wskrzeszony pracownik 1. klasy K Corp., Wskrzeszony pracownik 1. klasy K Corp. (wariant 2).*
 
-**Spotkanie 23 · Trudna walka** (piętro 2, sektor 1) — *Więdnący Krąg Dziewięciu*
+**Spotkanie 23 · Trudna walka** (piętro 2, sektor 1) — *Więdnące Koło Dziewięciu*
 
 - **Fala 1:** Odrodzone Lobotomy E.G.O::Chlupot ×3 (poz. 33); Odrodzone Lobotomy E.G.O::Czerwony Arkusz - Marile ×1 (poz. 33) (wsparcie); Odrodzone Lobotomy E.G.O::Czerwony Arkusz ×1 (poz. 33) (wsparcie); Odrodzone Lobotomy E.G.O::Czerwony Arkusz ×1 (poz. 33) (wsparcie); Odrodzone Lobotomy E.G.O::Czerwony Arkusz ×1 (poz. 33) (wsparcie)
 
@@ -3242,7 +3241,7 @@ Opuściliśmy pokój, słysząc poniewierki Grzeszników.
 - **Napływ przygnębienia** — przy trafieniu Rewersem, nakłada 2 Zatonięcia
 - **Przelewający się smutek** — na koniec tury, traci 5 Poczytalności
 
-**Spotkanie 24 · Walka z bossem** (piętro 2, sektor 1) — *Więdnący Krąg Dziewięciu*
+**Spotkanie 24 · Walka z bossem** (piętro 2, sektor 1) — *Więdnące Koło Dziewięciu*
 
 - **Fala 1:** Skolopendra Porażająca ×1 (poz. 34)
 
@@ -3265,29 +3264,29 @@ Opuściliśmy pokój, słysząc poniewierki Grzeszników.
 
 **Punkt wyboru 1**
 
-*Zapowiedź:* Stonoga wije się, jakby zamierzała się zwinąć.
+*Zapowiedź:* Skolopendra wije się, jakby chciała zwinąć się w kłębek.
 
-Ciało Stonogi Wstrząsu zaczyna zwijać się w jednym miejscu.  
-"Chyba gromadzi się elektryczność."  
-Jak zauważył Grzesznik, z centrum zwiniętego ciała tryskają iskry.  
-Chyba lepiej powstrzymać to zanim się zwinie.
+Ciało Skolopendry Porażającej coraz ciaśniej zwija się wokół jednego punktu.  
+“Wygląda na to, że zbiera się prąd.”  
+I rzeczywiście, ze środka zwiniętego ciała chyba sypią się trzaskające iskry.  
+Lepiej nie pozwolić jej go zebrać.
 
-*Wybór:* Kto zdoła to powstrzymać?
+*Wybór:* Który Grzesznik zdoła ją powstrzymać?
 
-*Sukces:* Grzesznik zadał cios w pancerz Stonogi Wstrząsu.  
-"Ooo…!"  
-W pozornie twardej płycie pojawiła się wielka rysa.  
-Czy naprawdę zdołał zatrzymać stonogę?  
-To chyba rzadka sposobność.
+*Sukces:* Grzesznik z całej siły uderzył w skolopendrę.  
+“Ooo…!”  
+W pancerzu, który wyglądał na tak twardy, pojawiło się duże pęknięcie.  
+Czy naprawdę udało się ją zatrzymać?  
+Może to rzadka okazja.
 
-*Porażka:* Grzesznik zadał cios w pancerz Stonogi Wstrząsu.  
-A jednak...  
-Czy zgromadzona moc się uwolniła?  
-Ze stonogi, z centrum jej zwiniętego ciała, wytrysnęły lawinowe rozbryzgi iskier wraz z grzmotem.  
-Naturalnie, Grzesznik porwał odrzut.  
-Na szczęście wypad jedynie w bok, bez większych obrażeń...  
-Lecz Stonoga wygląda na mocno rozzłoszczoną.  
-Chyba lepiej się przygotować, co?
+*Porażka:* Grzesznik z całej siły uderzył w skolopendrę.  
+Ale…  
+Czyżby nagromadzona moc wyrwała się na zewnątrz?  
+Ze środka skolopendry z ogłuszającym hukiem trysnęła potężna fontanna iskier.  
+Oczywiście fala uderzeniowa pochłonęła Grzesznika.  
+Na szczęście, jeśli można tak powiedzieć, Grzesznika tylko odrzuciło i obyło się bez poważnych ran…  
+Ale skolopendra chyba porządnie się wściekła.  
+Lepiej się przygotować, prawda?
 
 **Części (anatomia):**
 
@@ -3374,19 +3373,19 @@ Chyba lepiej się przygotować, co?
 - **Żywe nerwy** — w chwili śmierci wszystkie Umiejętności w tej turze zostają anulowane.
 podwaja posiadaną liczbę Samoładowania.
 
-**Spotkanie 25 · Walka z Anomalią** (piętro 3, sektor 1) — *Kwadratowy Pokój N Corp.*
+**Spotkanie 25 · Walka z Anomalią** (piętro 3, sektor 1) — *N Corp. - kwadratowy pokój*
 
 - **Fala 1:** Peccatulum Pigritiae ×2 (poz. 32); Peccatulum Morositatis ×2 (poz. 32)
 
 *Opis przy wcześniejszym spotkaniu: Peccatulum Pigritiae, Peccatulum Morositatis.*
 
-**Spotkanie 26 · Walka** (piętro 3, sektor 1) — *Kwadratowy Pokój N Corp.*
+**Spotkanie 26 · Walka** (piętro 3, sektor 1) — *N Corp. - kwadratowy pokój*
 
 - **Fala 1:** Wskrzeszony wzmocniony pracownik 3. klasy K Corp. ×3 (poz. 33)
 
 *Opis przy wcześniejszym spotkaniu: Wskrzeszony wzmocniony pracownik 3. klasy K Corp..*
 
-**Wydarzenie · Biec** (piętro 3, sektor 1) — *Kwadratowy Pokój N Corp.*
+**Wydarzenie · Biec** (piętro 3, sektor 1) — *N Corp. - kwadratowy pokój*
 
 Przestrzeń się wykrzywia.  
 W tej samej chwili goni nas znajomy ryk.  
@@ -3478,7 +3477,7 @@ A jednak z jakiegoś powodu czułem, że wszystko będzie dobrze.
 Anomalia przemknęła przez nas jak przez mgłę i popędziła w nieznaną przestrzeń.  
 Tam, gdzie przebiegła, znaleźliśmy niebieski płyn.
 
-**Spotkanie 27 · Walka** (piętro 3, sektor 1) — *Kwadratowy Pokój N Corp.*
+**Spotkanie 27 · Walka** (piętro 3, sektor 1) — *N Corp. - kwadratowy pokój*
 
 - **Fala 1:** Wyobrażony Poborca 3. klasy T Corp. ×3 (poz. 34)
 
@@ -3531,7 +3530,7 @@ Tam, gdzie przebiegła, znaleźliśmy niebieski płyn.
 - **Złota godzina** — na koniec tury, jeżeli HP wynosi między 12% a 24%, natychmiast przywraca do 65% Maks. HP i dochodzi do siebie z Przełamania. (tylko 1 raz)
 - **Odrzut cofania czasu** — po uaktywnieniu Złotej godziny, zyskuje 3 Wrażliwości na koniec tury.
 
-**Wydarzenie · Podejściedokwiatu** (piętro 3, sektor 1) — *Kwadratowy Pokój N Corp.*
+**Wydarzenie · Podejściedokwiatu** (piętro 3, sektor 1) — *N Corp. - kwadratowy pokój*
 
 *Pośrodkurówniny stoijednokwitnącedrzewo.  
 Wpobliżużadnegokwitnącegodrzewaniema.  
@@ -3556,31 +3555,31 @@ Jakbydlajednegokwitnącegodrzewa,odegrałemtakąosobliwąimitację.*
 Gdy już mieliśmy odejść, drzewo rozsypało się i znikło.  
 Zabraliśmy gałąź, która została w jego miejscu.
 
-**Spotkanie 28 · Walka z Anomalią** (piętro 3, sektor 1) — *Kwadratowy Pokój N Corp.*
+**Spotkanie 28 · Walka z Anomalią** (piętro 3, sektor 1) — *N Corp. - kwadratowy pokój*
 
 - **Fala 1:** Peccatulum Pigritiae ×2 (poz. 33); Peccatulum Morositatis ×3 (poz. 33)
 
 *Opis przy wcześniejszym spotkaniu: Peccatulum Pigritiae, Peccatulum Morositatis.*
 
-**Spotkanie 29 · Trudna walka** (piętro 3, sektor 1) — *Kwadratowy Pokój N Corp.*
+**Spotkanie 29 · Trudna walka** (piętro 3, sektor 1) — *N Corp. - kwadratowy pokój*
 
 - **Fala 1:** Wyobrażony Poborca 3. klasy T Corp. ×2 (poz. 34); Odrodzone Lobotomy E.G.O::Chlupot ×1 (poz. 34); Odrodzone Lobotomy E.G.O::Czerwony Arkusz ×1 (poz. 34)
 
 *Opis przy wcześniejszym spotkaniu: Wyobrażony Poborca 3. klasy T Corp., Odrodzone Lobotomy E.G.O::Chlupot, Odrodzone Lobotomy E.G.O::Czerwony Arkusz.*
 
-**Spotkanie 30 · Walka z Anomalią** (piętro 3, sektor 1) — *Kwadratowy Pokój N Corp.*
+**Spotkanie 30 · Walka z Anomalią** (piętro 3, sektor 1) — *N Corp. - kwadratowy pokój*
 
 - **Fala 1:** Peccatulum Pigritiae ×2 (poz. 33); Peccatulum Morositatis ×2 (poz. 33)
 
 *Opis przy wcześniejszym spotkaniu: Peccatulum Pigritiae, Peccatulum Morositatis.*
 
-**Spotkanie 31 · Trudna walka** (piętro 3, sektor 1) — *Kwadratowy Pokój N Corp.*
+**Spotkanie 31 · Trudna walka** (piętro 3, sektor 1) — *N Corp. - kwadratowy pokój*
 
 - **Fala 1:** Wyobrażony Poborca 3. klasy T Corp. ×2 (poz. 34); Wskrzeszony wzmocniony pracownik 3. klasy K Corp. ×2 (poz. 34)
 
 *Opis przy wcześniejszym spotkaniu: Wyobrażony Poborca 3. klasy T Corp., Wskrzeszony wzmocniony pracownik 3. klasy K Corp..*
 
-**Spotkanie 32 · Walka z bossem** (piętro 3, sektor 1) — *Kwadratowy Pokój N Corp.*
+**Spotkanie 32 · Walka z bossem** (piętro 3, sektor 1) — *N Corp. - kwadratowy pokój*
 
 - **Fala 1:** Dongrang, Który Wszystkiemu Przeczy ×1 (poz. 35); Drzewo Próżności ×4 (poz. 35) (wsparcie); Drzewo Zadawnionej Urazy ×4 (poz. 35) (wsparcie); Drzewo Zadawnionej Urazy ×2 (poz. 35) (wsparcie)
 
@@ -3714,7 +3713,7 @@ Zabraliśmy gałąź, która została w jego miejscu.
 
 - **Zawiązany owoc** — jednostka, która pokonała tę jednostkę, przywraca HP równe 5% Maks. HP i zyskuje 1 Pośpiechu oraz 1 Wzrost Mocy Ataku w następnej turze
 
-**Spotkanie 33 · Walka z bossem** (piętro 3, sektor 1) — *Laboratorium K Corp.*
+**Spotkanie 33 · Walka z bossem** (piętro 3, sektor 1) — *Pracownia doświadczalna gdzieś w K Corp.*
 
 - **Fala 1:** Rozkwitłe E.G.O::Rządca ×1 (poz. 35); Drzewo Pragnień ×4 (poz. 35); Drzewo Pragnień ×1 (poz. 35) (wsparcie); Chłonące Drzewo ×1 (poz. 35) (wsparcie)
 
@@ -3760,25 +3759,25 @@ Dongrang rzuca się pędem na Yi Sanga.
 
 **Zastąpić mu drogę. — ciąg dalszy** *(po wyborze „Zastąpić mu drogę.”)*
 
-*Wybór:* Powstrzymać Dongranga?
+*Wybór:* Powstrzymasz Dongranga?
 
-*Sukces:* Grzesznik zdołał zablokować atak Dongranga.
+*Sukces:* Grzesznik z trudem przyjął na siebie atak Dongranga.
 
-"Haah… Jesteście uciążliwi."
+“Ha… Zawadzają mi państwo.”
 
-Dongrang warknął, gdy jego broń się odbiła.  
-Pod gorzkim chichotem kryła się zimna furia.
+wycedził Dongrang, chwiejąc się, gdy broń odbiła mu się z rąk.  
+Za jego krzywym uśmieszkiem kryła się zimna wściekłość.
 
-*Porażka:* Grzesznik próbował powstrzymać Dongranga, lecz cóż…
+*Porażka:* Grzesznik próbował zastąpić drogę Dongrangowi, ale…
 
-"Haha, co za próżne starania."
+“Ha, ha, cóż za daremny wysiłek.”
 
-Chyba atak był mocniejszy, niż się spodziewał. To Grzesznika odrzuciło.
+Może atak był silniejszy, niż się zdawało - to Grzesznika odrzuciło.
 
-"Haah… Jesteście uciążliwi."  
-"Znacznie wolałbym, gdybyście stali się nasionami… dla mojego osiągnięcia."
+“Ha… Zawadzają mi państwo.”  
+“Muszą mi państwo posłużyć… za ziarno moich osiągnięć.”
 
-Pod kpiącym uśmiechem kryła się zimna furia.
+Za jego drwiącym uśmiechem kryła się zimna wściekłość.
 
 **Punkt wyboru 2** — Zastąpić mu drogę.
 
@@ -3798,29 +3797,29 @@ Wygląda na to, że Dongrang szykuje potężny cios. Może uda się wykorzystać
 
 **Zastąpić mu drogę. — ciąg dalszy** *(po wyborze „Zastąpić mu drogę.”)*
 
-*Wybór:* Znowu powstrzymać Dongranga?
+*Wybór:* Znów powstrzymasz Dongranga?
 
-*Sukces:* Grzesznik wbił broń głęboko w Dongranga, gdy jego uwaga błądziła gdzie indziej.
+*Sukces:* Grzesznik wbił broń głęboko w lukę w obronie skupionego Dongranga.
 
-"Kgh…"
+“Kh…”
 
-Wygląda na to, że atak się powiódł.  
-Przygotowane przez Dongranga uderzenie w końcu obróciło się w dym.
+Atak chyba się powiódł.  
+Cios, który szykował Dongrang, spełzł na niczym.
 
-"Rozumiem, co czujecie…"
+“Rozumiem, o co wam chodzi…”
 
-"To po prostu pozbędę się was wszystkich razem z Yi Sangiem i jego ideałem."
+“No to po prostu sprawię, że znikniecie razem z Yi Sangiem.”
 
-*Porażka:* Grzesznik wbił broń głęboko w Dongranga, gdy jego uwaga błądziła gdzie indziej.
+*Porażka:* Grzesznik wbił broń głęboko w lukę w obronie skupionego Dongranga.
 
-"Taka niekompetencja."
+“Nieudolność.”
 
-Lecz ta luka w jego obronie była tylko pułapką.  
-Grzesznika odrzucił jego atak.
+Ale ta luka była tylko pułapką zastawioną przez Dongranga.  
+Grzesznik oberwał i został odrzucony.
 
-"Ha, rozumiem, co czujecie…"
+“Ha, rozumiem, o co wam chodzi.”
 
-"Nie zostawiacie mi wyboru. Pozbędę się was wszystkich razem z Yi Sangiem i jego ideałem."
+“Trudno. Sprawię, że znikniecie razem z Yi Sangiem.”
 
 **Punkt wyboru 3** — Zastąpić mu drogę.
 
@@ -3843,31 +3842,31 @@ Dongrang mierzy nas przekrwionymi oczami.
 
 **Zastąpić mu drogę. — ciąg dalszy** *(po wyborze „Zastąpić mu drogę.”)*
 
-"……."
+“…”
 
-Yi Sang wysunął się naprzód.
+Yi Sang wystąpił naprzód.
 
-"Muszę nalegać... że to mnie przypadnie zakończyć Dongranga."
+“Kres Dongranga… to ja winienem mu zgotować.”
 
-"...Bo takie byłoby najwłaściwsze."
+“…Bo tak byłoby idealnie.”
 
 *Wybór:* …
 
-*Sukces:* Yi Sang zdołał powstrzymać Dongranga.
+*Sukces:* Yi Sang w końcu zatrzymał Dongranga.
 
-"Yi Sang..."
+“Yi Sang…”
 
-"Proszę cię, zakończ to teraz... Dongrang."
+“Przestań już… Dongrang.”
 
-"Haha... Jakżebym mógł?"
+“Ha, ha… Jakże miałbym przestać?”
 
-"W końcu ktoś... musi... rozlać łzy, prawda...?"
+“Koniec końców ktoś… musi… wylewać łzy, prawda…?”
 
-Dongrang sam wbił głębiej broń tkwiącą w nim.
+Dongrang sam wepchnął w siebie jeszcze głębiej wbitą w niego broń.
 
-"…!"
+“…!”
 
-"Zakończmy to tak... Yi Sang..."
+“Niech to się tak skończy… Yi Sang…”
 
 **Części (anatomia):**
 

@@ -1,220 +1,184 @@
 {
   "entries": {
     "dataList[id=announcer_advatk_attr_43_1].dlg": {
-      "pl": "Nie trzeba tego mówić, ale wypadacie całkiem dobrze. Niegłupio.",
+      "pl": "Wiem, że to nic nowego, ale całkiem nieźle. Niczego sobie.",
       "kr_sha256": "8693304addb0cab893063676efc93c23e4b994a7544b554a0a067922a954d89e",
-      "en_sha256": "f66965060f9287f7ed7bcd12434ed3bf9d310e69e72cabe61148fbddacb8ce6b",
-      "origin": "ai"
+      "en_sha256": "f66965060f9287f7ed7bcd12434ed3bf9d310e69e72cabe61148fbddacb8ce6b"
     },
     "dataList[id=announcer_advatk_physical_43_1].dlg": {
-      "pl": "Dobrze, że przygotowałam instrukcję. Trzymajcie się jej.",
+      "pl": "Dobrze, że przygotowałam instrukcję. Tak trzymać.",
       "kr_sha256": "35116034750a849a88f2126ca13117c8d75bf40d64c8211d950d71dba4e573b7",
-      "en_sha256": "562888f9865824d29999124804f698384b8d9528accb5437dcbd77f833c86c8b",
-      "origin": "ai"
+      "en_sha256": "562888f9865824d29999124804f698384b8d9528accb5437dcbd77f833c86c8b"
     },
     "dataList[id=announcer_ally_adv_43_1].dlg": {
-      "pl": "Chyba warto było załagodzić wasze zażalenia. Prowadźcie gościny do skutku, a otworzycie kolejne piętra — oraz wsparcie i pomoc większej liczby asystentów bibliotekarza.",
+      "pl": "Opłaciło się wysłuchać waszych skarg. Jeśli dalej będziecie tak dobrze prowadzić przyjęcia, otworzymy więcej pięter i zyskamy pomoc kolejnych bibliotekarzy pomocniczych.",
       "kr_sha256": "54e0672eef66109ed31982c67cce8986ccdcb99e39eb2b8d767b027a200db40f",
-      "en_sha256": "63b9f438fb8bdad4a4b9e6e34eeb467247b70e748a42536ab6b644118043fbd1",
-      "origin": "ai"
+      "en_sha256": "63b9f438fb8bdad4a4b9e6e34eeb467247b70e748a42536ab6b644118043fbd1"
     },
     "dataList[id=announcer_ally_advex_43_1].dlg": {
-      "pl": "Nieważne, jak chaotyczna metoda — nic mnie to nie obchodzi. Zadowalający wynik to wszystko, czego żądam.",
+      "pl": "Nieważne, że przebieg jest chaotyczny. Jeśli wynik będzie właściwy, to mi wystarczy.",
       "kr_sha256": "5005f5161e02cbe6c3032dd1028883d4f7d8adb18676dec2478600a4b9e74c42",
-      "en_sha256": "286acfba49b0cf3009aa2b5faa5cb80058644d93ba268609fe0ce025d46f00f2",
-      "origin": "ai"
+      "en_sha256": "286acfba49b0cf3009aa2b5faa5cb80058644d93ba268609fe0ce025d46f00f2"
     },
     "dataList[id=announcer_ally_break_43_1].dlg": {
-      "pl": "Strach jest wszak nieunikniony. Gdy gościna się rozpoczyna, bibliotekarze zapominają, że mogą zostać przywróceni do życia. Najlepiej, by tej wiedzy nie było w ich głowach. W przeciwnym razie nie poczują rozpaczy i grozy, jakiej doznają goście... a to nie byłoby uczciwe, prawda?",
+      "pl": "Pewnie się boicie. Gdy zaczyna się przyjęcie, bibliotekarze zapominają, że mogą wrócić do życia.\nGdyby o tym wiedzieli, ich emocje różniłyby się od emocji gości… A to byłoby niesprawiedliwe, prawda?",
       "kr_sha256": "46448b99bb72892f1cd7beaeadbe99d46e4c8578349f8940e56dfd64c1366b66",
-      "en_sha256": "d8d1ce689471f4f7f1519cbbe99e89d7aee6ebdc87e883be784f352299ec8e5a",
-      "origin": "ai"
+      "en_sha256": "d8d1ce689471f4f7f1519cbbe99e89d7aee6ebdc87e883be784f352299ec8e5a"
     },
     "dataList[id=announcer_ally_dead_43_1].dlg": {
-      "pl": "Nie będziecie tego pamiętali, gdy przyjmować będziecie gości, lecz nikt tutaj nie może odpoczywać bez mojej zgody.\nWkrótce życie zawoła was z powrotem — zamknijcie na razie oczy.",
+      "pl": "Podczas przyjmowania gości nie będziesz tego pamiętać, ale tutaj nie można zasnąć bez mojego pozwolenia.\nŻycie wkrótce znowu cię wezwie, więc na chwilę zamknij oczy.",
       "kr_sha256": "a760f9b2297f7f991cc1e6cb3c635d0f6eaa9556af30772c08b4e094d825171a",
-      "en_sha256": "741177fa8a5ad10470891dbb3e16563f5452a3e81f03046e587386517c4bbff9",
-      "origin": "ai"
+      "en_sha256": "741177fa8a5ad10470891dbb3e16563f5452a3e81f03046e587386517c4bbff9"
     },
     "dataList[id=announcer_ally_specialbuff_43_1].dlg": {
-      "pl": "Nie wiem, o co im chodzi, ale tym samym wyrównali szanse.",
+      "pl": "Nie wiem, jaki był zamiar, ale teraz jest sprawiedliwie.",
       "kr_sha256": "d63c53ea731f2165834b16aef424c99b046f22455c754504b1ee3cb2015932ed",
-      "en_sha256": "21d7f636013b3e540c0e80642201256608b80e7d3652d70ef4e5a35035921dfa",
-      "origin": "ai"
+      "en_sha256": "21d7f636013b3e540c0e80642201256608b80e7d3652d70ef4e5a35035921dfa"
     },
     "dataList[id=announcer_ally_specialdebuff_43_1].dlg": {
-      "pl": "Czy ludzie Miasta wolą czynić z innych łotrów, niż samemu stać się przyzwoitymi ludźmi?",
+      "pl": "Ludzie z Miasta wolą chyba robić z innych gorszych, niż samemu stawać się lepszymi?",
       "kr_sha256": "a12dd7fe052997addc956f571ad8160ac1fa5be8f3ba5cf6e9a90402077daebb",
-      "en_sha256": "6079c001e17abb80e96718bd3f1f8cb6d9a0db9a107987cf9f2cdab4cb5a6db1",
-      "origin": "ai"
+      "en_sha256": "6079c001e17abb80e96718bd3f1f8cb6d9a0db9a107987cf9f2cdab4cb5a6db1"
     },
     "dataList[id=announcer_battle_defeat_43_1].dlg": {
-      "pl": "Goście, którzy przezwyciężyli próbę, zasługują na zdobycie ksiąg.\nLecz skoro to niezgodne z zamysłem... zatrzymamy się tutaj. Przynajmniej do czasu, aż uczynimy z tamtego gościa księgę i ruszymy naprzód.",
+      "pl": "Gość, który przezwyciężył próbę, zasługuje na zdobycie księgi.\nAle to rozmija się z zamiarem… więc zatrzymamy się tutaj. Dopóki nie zamienimy tego gościa w księgę i nie ruszymy dalej.",
       "kr_sha256": "d8b73cd496a3ac47da12dd0b80250c7ece74e8121e7f3c5fb2f1357e8287b266",
-      "en_sha256": "2d5752b8db1ebe9d77b26699716fd87031dfe0ed000665e3bb15052708606d31",
-      "origin": "ai"
+      "en_sha256": "2d5752b8db1ebe9d77b26699716fd87031dfe0ed000665e3bb15052708606d31"
     },
     "dataList[id=announcer_battle_defeat_43_2].dlg": {
-      "pl": "Gdybym miała działać jak maszyna, według scenariusza osiągać przewidziany, fatum-owy sukces, nie zrujnowałabym jego planu.\nPorażka się zdarza. Potknąć się to ludzka rzecz, nieprawdaż?",
+      "pl": "Gdybym chciała, żeby wszystko szło jak w maszynie, według scenariusza, ku przeznaczonemu sukcesowi, nie zniweczyłabym planu tamtego człowieka.\nPorażka nic nie szkodzi. To przecież ludzkie, prawda?",
       "kr_sha256": "f618336a765f113c4db45c7ede2b4c936a04d7496fc29094744f73e0c637fd2b",
-      "en_sha256": "4364eb7c0d2056a69860094458639005059e7d056efd9cd99775265f507a7596",
-      "origin": "ai"
+      "en_sha256": "4364eb7c0d2056a69860094458639005059e7d056efd9cd99775265f507a7596"
     },
     "dataList[id=announcer_battle_win_43_1].dlg": {
-      "pl": "Jak zwykle świetna robota. W naszej kolekcji przybyła kolejna pożyteczna księga. O Mieście jest tyle, czego nie wiem. Zbierając kawałek po kawałku jego wiedzy... w końcu dotrzemy do jedynej księgi absolutnej, zawierającej wszystko o świecie.",
+      "pl": "I tym razem dobrze się spisaliście. Przybyła kolejna pożyteczna księga.\nW Mieście jest wiele rzeczy, których nie znam. Jeśli będę je tak poznawać jedna po drugiej, kiedyś na pewno ją znajdę. Tę jedną jedyną księgę, w której zawiera się wszystko na świecie.",
       "kr_sha256": "61f0d8f7cf62ca69adcb03b608bdfe5002d9168f958389046a6a79b9aff2a362",
-      "en_sha256": "86e117f5bf2ddc09046ff8f087b67fcdccebf6c98a9aa28be256c1e58ddba087",
-      "origin": "ai"
+      "en_sha256": "86e117f5bf2ddc09046ff8f087b67fcdccebf6c98a9aa28be256c1e58ddba087"
     },
     "dataList[id=announcer_cheer_43_1].dlg": {
-      "pl": "Oboje zostaliśmy przez niego wykorzystani i porzuceni, prawda? Wy, asystenci bibliotekarza, jesteście w tym względzie tacy jak ja. ... Ja chcę żyć. I was też, jak sądzę — toteż proszę o współpracę, w poszukiwaniu tej jedynej księgi absolutnej.",
+      "pl": "Wy, bibliotekarze pomocniczy, nie różnicie się ode mnie. Wykorzystani do cna w planie tamtego człowieka i w końcu porzuceni, prawda?\n…Chcę żyć. Wy pewnie też. Dlatego chciałabym, żebyście ze mną współpracowali. Byśmy mogli znaleźć tę jedną jedyną księgę.",
       "kr_sha256": "a0179df69bac8c8602fbc43f3c1144d2c3ec68c04f7c76693807cca068ebfc11",
-      "en_sha256": "bb5f52c71fabcef36afbd6c28f993506578af7e74e3b2299e01a4e2fe91e4671",
-      "origin": "ai"
+      "en_sha256": "bb5f52c71fabcef36afbd6c28f993506578af7e74e3b2299e01a4e2fe91e4671"
     },
     "dataList[id=announcer_cheer_43_2].dlg": {
-      "pl": "Sephirot i tak ostatecznie staną po mojej stronie, chcą tego lub nie. Wszyscy — i ja, i oni — oślepliśmy od Światła.",
+      "pl": "Sephirah też w końcu będą musieli stanąć po mojej stronie. Bo i mnie, i ich oślepiło Światło.",
       "kr_sha256": "1b44bd17d29936c6d19cdf335988d337186fa6afdc6acac16c5808d854c3f168",
-      "en_sha256": "85c8ff07421e539c20dd0d9e6df451278fb104d9e13480c6cadc15c14d9a0243",
-      "origin": "ai"
+      "en_sha256": "85c8ff07421e539c20dd0d9e6df451278fb104d9e13480c6cadc15c14d9a0243"
     },
     "dataList[id=announcer_danger_43_1].dlg": {
-      "pl": "Poziomy Emocji podniosły się już wystarczająco. Dla waszego dobra i gości — czyż nie lepiej zakończyć tę gościnę w tym miejscu?",
+      "pl": "Emocje są już wystarczająco wysoko. Czy nie lepiej zakończyć tu to przyjęcie, i dla was, i dla gościa?",
       "kr_sha256": "7904a79133bac76e102de19c5e83de35f0a4807c1f612c213149b6f00b49f51b",
-      "en_sha256": "499e1c6ba57769ae6ca082642ba75280c1be9b77fee8c4361d1edf4330ee9920",
-      "origin": "ai"
+      "en_sha256": "499e1c6ba57769ae6ca082642ba75280c1be9b77fee8c4361d1edf4330ee9920"
     },
     "dataList[id=announcer_disadvatk_attr_43_1].dlg": {
-      "pl": "Cóż, poszło lepiej niż przy pierwszej próbie Kierownika. Wy nie wiecie, bo początek był o niebo gorszy.",
+      "pl": "I tak lepiej niż Kierownik. Nie wiecie tego, ale na początku było o wiele gorzej.",
       "kr_sha256": "20d23d34a3f7d23b1f5e37dcac06d559377bd8306f46ce52abdbe04c4cacde9e",
-      "en_sha256": "27e40f70c8f2a470588a5b494336d8c60161913966bc734a108102db91ecdae6",
-      "origin": "ai"
+      "en_sha256": "27e40f70c8f2a470588a5b494336d8c60161913966bc734a108102db91ecdae6"
     },
     "dataList[id=announcer_disadvatk_physical_43_1].dlg": {
-      "pl": "Zajęło mniej niż minutę, by pieczołowicie spisana instrukcja stała się bezużyteczną stertą ścinków.",
+      "pl": "Starannie spisana instrukcja zamienia się w śmieć w ledwie minutę.",
       "kr_sha256": "22ef4b4e9d2903c377a0af1e22b81927fceb698d4308ce273920498ffcea92a2",
-      "en_sha256": "4ef8c3bee9a5489255bdb90e6f3020b27000aa85704819d7505f207581237529",
-      "origin": "ai"
+      "en_sha256": "4ef8c3bee9a5489255bdb90e6f3020b27000aa85704819d7505f207581237529"
     },
     "dataList[id=announcer_enemy_adv_43_1].dlg": {
-      "pl": "Zdobycie tamtej księgi pochłonie niemało czasu. Och, bez pośpiechu — nie ganę was. To ledwie ulotne mgnienie na tle eonów, które przyszło mi przetrwać.",
+      "pl": "Zdobycie tej księgi chyba zajmie sporo czasu.\nAch, nie zamierzam was ganić, nie trzeba się spieszyć. W porównaniu z wiekami, które musiałam przetrwać, to tylko mgnienie oka.",
       "kr_sha256": "1b78ca28cf0e7dd8db88e29524d0c571e666d01e7cc714274df022bb0ad3bdab",
-      "en_sha256": "6b6e897b64f65a064e5943b97f0deaf4e864bedda741567e579b90b7a46e33af",
-      "origin": "ai"
+      "en_sha256": "6b6e897b64f65a064e5943b97f0deaf4e864bedda741567e579b90b7a46e33af"
     },
     "dataList[id=announcer_enemy_break_43_1].dlg": {
-      "pl": "Pełznące po podłodze w żelaznym chwycie strachu — ludzie wszędzie wyglądają niemal identycznie, gdziekolwiek spojrzę.",
+      "pl": "Czołganie się po podłodze w objęciach strachu wszędzie wygląda mniej więcej tak samo.",
       "kr_sha256": "ff3d8fda220a1943e39d7347e002747669bcbd99bb621c2b7fc3b34cdac5ee81",
-      "en_sha256": "9344aecaecd45ea66ed13d7184446ed54908d3c093106a3c28413125b8780308",
-      "origin": "ai"
+      "en_sha256": "9344aecaecd45ea66ed13d7184446ed54908d3c093106a3c28413125b8780308"
     },
     "dataList[id=announcer_enemy_destroy_43_1].dlg": {
-      "pl": "Widzę, że formuła stłumienia jest nam wszystkim znajoma: rozpoznać słabości przeciwników i posłużyć się nimi.",
+      "pl": "W tłumieniu przez atak na słabe punkty wszyscy są biegli.",
       "kr_sha256": "04c2475beb016ad481c4b3c9c7b632700f806e63f732d51fb37898e546bb0215",
-      "en_sha256": "17762de7f015971dc390db12fc2a7f3794dcb0749d244c4eb6efc75ca32d7110",
-      "origin": "ai"
+      "en_sha256": "17762de7f015971dc390db12fc2a7f3794dcb0749d244c4eb6efc75ca32d7110"
     },
     "dataList[id=announcer_enemy_destroy_43_2].dlg": {
-      "pl": "Zaczyna się to robić stare, co? To ta sama codzienna hara, którą wykonywaliście dzień w dzień jako pracownicy Lobotomy Corporation.",
+      "pl": "Nie macie dość? Przecież to robiliście dzień w dzień jako pracownicy Lobotomy Corporation.",
       "kr_sha256": "dcd07ab777c2c2503d82f2df0688dc8927873b8bed16bbbccb0895ba96cab98d",
-      "en_sha256": "2340b93c754cbe77c77458e93516a08dad01b1ced2a703784c6592ee6a623656",
-      "origin": "ai"
+      "en_sha256": "2340b93c754cbe77c77458e93516a08dad01b1ced2a703784c6592ee6a623656"
     },
     "dataList[id=announcer_enemy_specialbuff_43_1].dlg": {
-      "pl": "Zakładam, że to jedna z form wzmocnień dostępnych w Mieście?",
+      "pl": "W Mieście ludzi wzmacnia się i w taki sposób?",
       "kr_sha256": "1267995241a7553238c848ca14b32bb9b9cdd46fb145d0ba65a377cb8c807cff",
-      "en_sha256": "cb656d6b458b49b38077d8509affc768946284ff0a28569f31eea85fba2b1f53",
-      "origin": "ai"
+      "en_sha256": "cb656d6b458b49b38077d8509affc768946284ff0a28569f31eea85fba2b1f53"
     },
     "dataList[id=announcer_enemy_specialdebuff_43_1].dlg": {
-      "pl": "W Mieście nikt nie jest prawdziwie wolny. I tamten gość nie uczyni wyjątku.",
+      "pl": "W Mieście nikt nie jest wolny. Ten gość pewnie też nie jest wyjątkiem.",
       "kr_sha256": "382440e9158ed8680bb83aed5e090d49798866eb16f11b64c7c85a4083f7b39a",
-      "en_sha256": "9254f9935181b632c14decfde6c25cb7fc7d982c997500af6773881de2fcc6a2",
-      "origin": "ai"
+      "en_sha256": "9254f9935181b632c14decfde6c25cb7fc7d982c997500af6773881de2fcc6a2"
     },
     "dataList[id=announcer_enemy_specialgimmick_43_1].dlg": {
-      "pl": "Biblioteka zadaje gościom próby, a goście odwzajemniają się bibliotekarzom cierpieniem.\nNie mam rad do rozdania — patrzę tylko. Wymyślcie sami, jak stąd wybrnąć.",
+      "pl": "Skoro Biblioteka zsyła na gości próby, to i goście mogą zsyłać trudy na bibliotekarzy.\nJa tylko obserwuję, nie mam żadnej rady. Sposób na przezwyciężenie tego wymyślcie sami.",
       "kr_sha256": "b5256bfd9945f41744334fef5f86ad730561faf38b55f60bf2717ba04daa09c0",
-      "en_sha256": "2e151e3bdd60a40700014359e14b82759b8e3fc89622b37b87a69ef682b619e8",
-      "origin": "ai"
+      "en_sha256": "2e151e3bdd60a40700014359e14b82759b8e3fc89622b37b87a69ef682b619e8"
     },
     "dataList[id=announcer_enemy_specialskill_43_1].dlg": {
-      "pl": "W Mieście technologii jest bez liku — takich, których nie widziałam ani o których nie słyszałam. Tak. Wierzyłam niegdyś, że w Lobotomy Corporation widziałam ich już niemało, lecz ostatecznie byłam niczym więcej niż ptakiem zamkniętym w klatce.",
+      "pl": "W Mieście jest wiele nieznanych technik. Takich, których nigdy nie widziałam ani o nich nie słyszałam.\nTak. Myślałam, że w Lobotomy Corporation widziałam ich całkiem sporo, ale w końcu byłam tylko ptakiem zamkniętym w klatce.",
       "kr_sha256": "a90c8ffa0bb6153623734c8e784036cdd878e60b35e778793860e5e75b020cad",
-      "en_sha256": "0726fa80dc8da308b2273690e38288b1f63b1afbd97ce57014ca3470f4f0e5d6",
-      "origin": "ai"
+      "en_sha256": "0726fa80dc8da308b2273690e38288b1f63b1afbd97ce57014ca3470f4f0e5d6"
     },
     "dataList[id=announcer_equip_43_1].dlg": {
-      "pl": "Sądzę, że wszyscy wiedzą już, kim jestem, lecz pozwolę sobie przedstawić się ponownie.\nNazywam się Angela. Jestem główną bibliotekarką i dyrektorką tej świeżo otwartej biblioteki.",
+      "pl": "Pewnie każdy mnie zna, ale lepiej przedstawię się jeszcze raz.\nNazywam się Angela. Jestem dyrektorką i bibliotekarką tej świeżo otwartej Biblioteki.",
       "kr_sha256": "d2990421fb126a1d75c66281dbd82d2a8771f998b391494a6640e790f87dbc45",
-      "en_sha256": "69ade9f185c891a5ac957a02f37dba037318d9851eef6c45478f1b21ab831008",
-      "origin": "ai"
+      "en_sha256": "69ade9f185c891a5ac957a02f37dba037318d9851eef6c45478f1b21ab831008"
     },
     "dataList[id=announcer_killenemy_43_1].dlg": {
-      "pl": "Nasze dłonie skąpały już we krwi dostatecznie, nieprawdaż? Kilka kolejnych niczego nie zmieni.",
+      "pl": "Mamy już na rękach mnóstwo krwi, prawda? Kilka osób więcej niczego nie zmieni.",
       "kr_sha256": "c653e6bde8c0a7cf292bcaf8d1bbb1ab815d53baa16a122ef0106c067d55146d",
-      "en_sha256": "d97760c1d87429d6d36029d80bd26e035a0be76572c0009c995145eceb01a3c6",
-      "origin": "ai"
+      "en_sha256": "d97760c1d87429d6d36029d80bd26e035a0be76572c0009c995145eceb01a3c6"
     },
     "dataList[id=announcer_multikillenemy_43_1].dlg": {
-      "pl": "Robi się nudno. Ludzie zabijający innych ludzi... widziałam tego aż nadto, by to imponowało.\nAh, tym razem to nie-ludzie zabijają ludzi? I tak to samo stare widowisko. Widziałam takich spektakli aż nadto, by przejawiać zainteresowanie.",
+      "pl": "Mało zabawne. Ludzi, którzy masowo zabijają innych ludzi, widziałam do znudzenia.\nAch, teraz to nie-ludzie zabili ludzi? I tak bez różnicy. Tego widziałam jeszcze więcej.",
       "kr_sha256": "c0b0e054d6df6cc515463bc59bfada0a62b0cce52e7a9bd7f6c51eaa537b8809",
-      "en_sha256": "582b50d7cb6b89b20775a76420000c83f1f2695a85ba46d4c5bff3d8ad973eb6",
-      "origin": "ai"
+      "en_sha256": "582b50d7cb6b89b20775a76420000c83f1f2695a85ba46d4c5bff3d8ad973eb6"
     },
     "dataList[id=announcer_neglect_43_1].dlg": {
-      "pl": "Urodziny, mówicie? On porzucił mnie w chwili, gdy przyszłam na świat. Nie ma dnia, którego przeklinałabym bardziej niż własnych urodzin.",
+      "pl": "Urodziny, co? Tamten człowiek porzucił mnie, ledwie się urodziłam. Dlatego nie ma dla mnie dnia bardziej przeklętego niż urodziny.",
       "kr_sha256": "8268474b7fd2163d18248862f7e2c1b3901db1ef85467258dce21c54497a8567",
-      "en_sha256": "0ca31a332a0f5c5ee8804bb4770eea4f398e87815734f4e0cc1fb4b51817931e",
-      "origin": "ai"
+      "en_sha256": "0ca31a332a0f5c5ee8804bb4770eea4f398e87815734f4e0cc1fb4b51817931e"
     },
     "dataList[id=announcer_neglect_43_2].dlg": {
-      "pl": "A więc nie bez powodu jest się Fikserem 9. klasy... Wrażenie robi. A, już miałam zapytać — czy Fikserzy 9. klasy są o wiele silniejsi od 1. klasy? Czy przepaść między nimi niczy tej między pracownikami 5. a 1. poziomu— Co? Fikserzy 9. klasy są najsłabsi?",
+      "pl": "Mimo wszystko silny, w końcu to 9. stopień.\nAch, skoro o tym mowa, o ile Fikser 9. stopnia jest silniejszy od Fiksera 1. stopnia? Czy różnica jest jak między pracownikiem 5. a 1. poziomu… Co? 9. stopień jest najsłabszy?",
       "kr_sha256": "668ec4949329973de9b1eb0820cef51dc9cc8292fdaf7c2aa54c69e87a3a87c4",
-      "en_sha256": "cbc7bc9e99d57eefd3c2038b5414c1ef54694bab18749491219929169d2827ed",
-      "origin": "ai"
+      "en_sha256": "cbc7bc9e99d57eefd3c2038b5414c1ef54694bab18749491219929169d2827ed"
     },
     "dataList[id=announcer_round_givebigdmg_43_1].dlg": {
-      "pl": "Ciekawie. Myślałam, że będziecie odrobinę bardziej niezdarni.",
+      "pl": "Ciekawe. Myślałam, że będziecie bardziej nieporadni.",
       "kr_sha256": "307da613ce54d9bf1a784b326864894a5fc4de090141006f937f66ff1f863158",
-      "en_sha256": "4ca5f5fd5c897c5e2ab8c7be0ff0ee615bc40d5938f2341c2f59bcc118fb757a",
-      "origin": "ai"
+      "en_sha256": "4ca5f5fd5c897c5e2ab8c7be0ff0ee615bc40d5938f2341c2f59bcc118fb757a"
     },
     "dataList[id=announcer_round_givebigdmg_43_2].dlg": {
-      "pl": "Nie pragnę, byście wahali się w takim miejscu. Skoro nie chcieliście zabijać ludzi, wy i Sephirot nie powinniście byli od początku zawierać tej umowy.",
+      "pl": "Wolałabym, żebyście nie wahali się teraz, gdy zaszliście tak daleko. Jeśli nie chcieliście zabijać ludzi, to ani wy, ani Sephirah nie powinniście byli w ogóle zawierać umowy.",
       "kr_sha256": "4d66c01af07d753cf22c42b44926d14cb56998e17374f354459ad9d609eb117e",
-      "en_sha256": "71adfbf1318351a632a8ad910ea9240b24ac5af4bcc2f31a3b9ae20947c3c60d",
-      "origin": "ai"
+      "en_sha256": "71adfbf1318351a632a8ad910ea9240b24ac5af4bcc2f31a3b9ae20947c3c60d"
     },
     "dataList[id=announcer_round_takebigdmg_43_1].dlg": {
-      "pl": "Takiej psiej numerki jeszcze nie widziałam. Czy naprawdę sądziliście, że goście mają tyle cierpliwości i hojności, co ja?",
+      "pl": "Nowa odmiana bydlęctwa. Myśleliście, że skoro ja jestem cierpliwa i troskliwa, to goście też będą?",
       "kr_sha256": "3f8bca2fdbd44d4705f3bfa3ce42d5735659c34be847a8d2a87ad37fce121535",
-      "en_sha256": "41871869dd0af3131527ecc083923686acebb3e016d4c5cd78a919fd508d12dd",
-      "origin": "ai"
+      "en_sha256": "41871869dd0af3131527ecc083923686acebb3e016d4c5cd78a919fd508d12dd"
     },
     "dataList[id=announcer_round_takebigdmg_43_2].dlg": {
-      "pl": "To wciąż w granicach przewidywanych prób i błędów. W końcu emocje— chwilę. Nie mówiłam, że macie pozwalać im zadawać cios za ciosem...",
+      "pl": "Na tyle prób i błędów byłam przygotowana. Tak czy inaczej emocje… Chwila. Nie mówiłam przecież, żebyście dawali się bić bez opamiętania…",
       "kr_sha256": "b685b0e1ca01573999fcc10f6a14268e565f4224f35f7ba86c3994cf69a80ee5",
-      "en_sha256": "234a20c2d136a147e04c83b00fff4babaff23d16b1846063e94e055e702bf58d",
-      "origin": "ai"
+      "en_sha256": "234a20c2d136a147e04c83b00fff4babaff23d16b1846063e94e055e702bf58d"
     },
     "dataList[id=announcer_round_takebigdmg_43_3].dlg": {
-      "pl": "*wzdycha* Róbcie, co chcecie. To nie ja muszę przeżyć ból i strach, jakie niesie śmierć. To wy.",
+      "pl": "Haa… Róbcie, co chcecie. To nie ja, tylko wy musicie przeżywać ból i strach śmierci.",
       "kr_sha256": "32ba8a342a0ff95b6c3151040dcf59eaa52fd89d411bf1f223e3a67c6f4e6714",
-      "en_sha256": "e4b6e0d64b954d875dc9008fc8ac3c8261b1396f1580991f954b5a491e67a2a9",
-      "origin": "ai"
+      "en_sha256": "e4b6e0d64b954d875dc9008fc8ac3c8261b1396f1580991f954b5a491e67a2a9"
     },
     "dataList[id=announcer_specialcheer_43_1].dlg": {
-      "pl": "Poziomy emocji eskalują. Wygląda na to, że uczynię z nich wartościowe księgi.",
+      "pl": "Emocje rosną. Powstanie cenna księga.",
       "kr_sha256": "76b4ec9fbfae81e7e9b2160bac14951a38e77a019fd7a7809222c437540091dc",
-      "en_sha256": "21e015403a000371a684f19b379d61256a3fba7097c5a90d50f3157249ade9b8",
-      "origin": "ai"
+      "en_sha256": "21e015403a000371a684f19b379d61256a3fba7097c5a90d50f3157249ade9b8"
     },
     "dataList[id=announcer_specialcheer_43_2].dlg": {
-      "pl": "Nowe historie, nowe twarze i nowe wydarzenia. Dobrze. O wiele ciekawsze od milionów lat powtórek, które przyszło mi oglądać bez końca.",
+      "pl": "Nowe historie, nowe twarze i nowe zdarzenia. Dobrze. O wiele ciekawsze niż powtórki, które musiałam oglądać przez milion lat.",
       "kr_sha256": "61071ac31b2f73edbf6dc2e5eb57dda3e0459eb611d77ff0f8683f6a42f0834a",
-      "en_sha256": "e4473229d92890f737d7f77506019ac9a52fcccbf43568f8b080ee6271f49b97",
-      "origin": "ai"
+      "en_sha256": "e4473229d92890f737d7f77506019ac9a52fcccbf43568f8b080ee6271f49b97"
     }
   }
 }

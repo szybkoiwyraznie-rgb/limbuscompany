@@ -6,10 +6,9 @@
       "en_sha256": "3977fa4ab074cf36ca477e718c90cbfcbde617fef0aaad0f90fbfde4ec136ae6"
     },
     "dataList[id=battle_break_10104_1].dlg": {
-      "pl": "Ahh… Droga.",
+      "pl": "Ach… cóż to.",
       "kr_sha256": "a2d20f2875e60527937e308cb6ec821296a63f8fa0d9f6ad80754311bd65588b",
-      "en_sha256": "47a00d0f4743d4d0498542967da5fc6b610ace46467777c47bca275b1a015d0c",
-      "origin": "ai"
+      "en_sha256": "47a00d0f4743d4d0498542967da5fc6b610ace46467777c47bca275b1a015d0c"
     },
     "dataList[id=battle_clear_10104_1].desc": {
       "pl": "Zwycięstwo",
@@ -17,10 +16,9 @@
       "en_sha256": "0c2da8a1e7ba0be26f0cf72e7344ed93faadc6f099de861d2dacc8ac4a99f895"
     },
     "dataList[id=battle_clear_10104_1].dlg": {
-      "pl": "Pąk się uniósł. Trud wydał owoc.",
+      "pl": "Pąk rozkwitł. Wydał owoc, zda się.",
       "kr_sha256": "8a35a9829e3147125ea54ebe1841f2e0f1e0825e05976ebf3654d8f74e3b189c",
-      "en_sha256": "20ec7415bc3c1e4a60363a5db4d4c76f8e5e60ad9e136d7f5b0168a2a30e2171",
-      "origin": "ai"
+      "en_sha256": "20ec7415bc3c1e4a60363a5db4d4c76f8e5e60ad9e136d7f5b0168a2a30e2171"
     },
     "dataList[id=battle_clear_ex_10104_1].desc": {
       "pl": "Zwycięstwo EX CLEAR",
@@ -28,22 +26,19 @@
       "en_sha256": "46094ed5e125249a8d026c696fa1e0d735319ee95cbb3eda51267a150b12986a"
     },
     "dataList[id=battle_clear_ex_10104_1].dlg": {
-      "pl": "Iż rozkwitło… Chciałbym utrwalić tę chwilę gdziekolwiek.",
+      "pl": "Rozkwitło… Chciałbym gdzieś zachować tę chwilę.",
       "kr_sha256": "12f8b898a2845104e997cd3bff57c1c4fc8e1d06ea5b9e6093bcb6478b6a16d1",
-      "en_sha256": "10148d312677380a3edc2a810fe1aee036925d3517b4f2450447dac66bce5568",
-      "origin": "ai"
+      "en_sha256": "10148d312677380a3edc2a810fe1aee036925d3517b4f2450447dac66bce5568"
     },
     "dataList[id=battle_dead_10104_1].desc": {
       "pl": "Własna śmierć",
       "kr_sha256": "8956bc48af89db62a2820444a9401bbb4be32d28b1d247608c97dcb6c11a8d5a",
-      "en_sha256": "fcd6fea72de7e6c09ca2567674befdef61c04e783bd2e0f092aeb99c57e587e3",
-      "origin": "ai"
+      "en_sha256": "fcd6fea72de7e6c09ca2567674befdef61c04e783bd2e0f092aeb99c57e587e3"
     },
     "dataList[id=battle_dead_10104_1].dlg": {
-      "pl": "Gdy… nadejdzie ten moment… i ja przyjdzie mi zwiędnąć…",
+      "pl": "Gdy… przyjdzie czas… pozostaje tylko… zwiędnąć…",
       "kr_sha256": "3a1348b058f4f385058f812e41dd7902f94b8a4455fc0e6c6747f2ec25a0684f",
-      "en_sha256": "6ff5bb38e18670037da380f7e084ec6e667862d7efa751cfd7b4ee6fbc1ec246",
-      "origin": "ai"
+      "en_sha256": "6ff5bb38e18670037da380f7e084ec6e667862d7efa751cfd7b4ee6fbc1ec246"
     },
     "dataList[id=battle_defeat_10104_1].desc": {
       "pl": "Porażka",
@@ -51,10 +46,9 @@
       "en_sha256": "c042d1d12f19d17b9cd47e4060e47cecce7eae63306e79578ba5013276f5e528"
     },
     "dataList[id=battle_defeat_10104_1].dlg": {
-      "pl": "Dotąd sprzyjało nam po prostu szczęście… To jedynie ziemia, którą uprawialiśmy, była urodzajna…",
+      "pl": "Dotąd mieliśmy po prostu szczęście… Ot, ziemia, którą uprawialiśmy, była żyzna…",
       "kr_sha256": "3715cb0af96a5769347a2546d01354e0a6f41ee9e60f84a9e541958e12ff07a4",
-      "en_sha256": "e930fddbda164d7f74714a07b2ab4835f6cff1257fa0cd77ef789cf68a58ded9",
-      "origin": "ai"
+      "en_sha256": "e930fddbda164d7f74714a07b2ab4835f6cff1257fa0cd77ef789cf68a58ded9"
     },
     "dataList[id=battle_endcommand_10104_1].desc": {
       "pl": "Rozpoczęcie ataku",
@@ -62,10 +56,9 @@
       "en_sha256": "5481ba54ef98f17aeda583cc39dc047f91902daf9dff753833e8f8300af205ce"
     },
     "dataList[id=battle_endcommand_10104_1].dlg": {
-      "pl": "Rozkwitnijmy to.",
+      "pl": "Niech rozkwitnie.",
       "kr_sha256": "fe026bf7b9a4469221f18ce080776f7732769fc7647190dab913c48a2b7def86",
-      "en_sha256": "1404b42c1e8d5d114aa38fc45cda32bc596652759e9a43a43172648d7f4d302a",
-      "origin": "ai"
+      "en_sha256": "1404b42c1e8d5d114aa38fc45cda32bc596652759e9a43a43172648d7f4d302a"
     },
     "dataList[id=battle_enemy_break_10104_1].desc": {
       "pl": "Przełamanie wroga",
@@ -73,10 +66,9 @@
       "en_sha256": "80f3f9bd68dd7d29df54e6c67a899d236b7fbd56205b2432412dcc30b9c39ef0"
     },
     "dataList[id=battle_enemy_break_10104_1].dlg": {
-      "pl": "Iż i oni rozkwitnęli.",
+      "pl": "Rozkwitło bujnie, zda się.",
       "kr_sha256": "b4e2349a479c8b623b9bb4bbad887889363e2c447a3ed74208d8682e3ec67773",
-      "en_sha256": "54ce7f23308d04b325b1d02e15ef150fd26ef4afbaf1ac8142897f550fffc6d4",
-      "origin": "ai"
+      "en_sha256": "54ce7f23308d04b325b1d02e15ef150fd26ef4afbaf1ac8142897f550fffc6d4"
     },
     "dataList[id=battle_kill_10104_1].desc": {
       "pl": "Pokonanie wroga",
@@ -84,10 +76,9 @@
       "en_sha256": "8fdeb3f2d4210fc6ea523382eac310dcdd0bc5919ec870e775b15f8a3e6f35f2"
     },
     "dataList[id=battle_kill_10104_1].dlg": {
-      "pl": "Już nikogo nie będą trapić.",
+      "pl": "Już nikogo nie będą dręczyć.",
       "kr_sha256": "69d0cb2c2a7f79c982bb27e44a52d369b6b4158432d2296b762a1183b35c0cc9",
-      "en_sha256": "867aacc63955b774e3161a336648eef61594e78ed802fb3741941ffd3373f992",
-      "origin": "ai"
+      "en_sha256": "867aacc63955b774e3161a336648eef61594e78ed802fb3741941ffd3373f992"
     },
     "dataList[id=battle_select_10104_1].desc": {
       "pl": "Wybór w walce",
@@ -95,10 +86,9 @@
       "en_sha256": "99fe376fc62ef9591e5d66aafd3af6bdd944f0bce2c2a6fdda499e5c08bbad9b"
     },
     "dataList[id=battle_select_10104_1].dlg": {
-      "pl": "Przywołałeś mnie?",
+      "pl": "Wołał pan?",
       "kr_sha256": "a7c4a77ef15d590d4bcce72c29c115d3916d04199f01685b6955aee51892d427",
-      "en_sha256": "1a84ac449041abeb2bc67a94ec4a1d2b922a4a1c49cd7186af25ed835c4698e1",
-      "origin": "ai"
+      "en_sha256": "1a84ac449041abeb2bc67a94ec4a1d2b922a4a1c49cd7186af25ed835c4698e1"
     },
     "dataList[id=battleentry_10104_1].desc": {
       "pl": "Wejście na etap",
@@ -106,10 +96,9 @@
       "en_sha256": "0090ef65d9c8f1042edb61bac1b5d9d3e2528fad35bcdd7636892ed199585206"
     },
     "dataList[id=battleentry_10104_1].dlg": {
-      "pl": "…Za niewinne czasy.",
+      "pl": "…Ku niewinnym dniom.",
       "kr_sha256": "6b9eee0a9b3f8433239247f5e538b12bdcc96480369e07847f924bfa3581b3db",
-      "en_sha256": "7b6e40d1a04e255e89a11bb37bc122c1b3e04a8ad113c8ebd8b7aaae6e289196",
-      "origin": "ai"
+      "en_sha256": "7b6e40d1a04e255e89a11bb37bc122c1b3e04a8ad113c8ebd8b7aaae6e289196"
     },
     "dataList[id=choice_fail_n_10104_1].desc": {
       "pl": "Nieudana próba",
@@ -117,10 +106,9 @@
       "en_sha256": "62da74d0e1ac5a1550076fd911271aa22d1a8b1b6c310209ff7cbe68dc132443"
     },
     "dataList[id=choice_fail_n_10104_1].dlg": {
-      "pl": "…Przykryjmy tę chwilę ziemią, co?",
+      "pl": "…Może przysypmy to ziemią?",
       "kr_sha256": "8cb2db578b007778c9f13c2566436d7da971fde69b205663137efb9f2138f4a1",
-      "en_sha256": "cf3d4f983aa15fbcbcea9a00c849b72315e7b2395575e293d3a0dfaaf3f24a89",
-      "origin": "ai"
+      "en_sha256": "cf3d4f983aa15fbcbcea9a00c849b72315e7b2395575e293d3a0dfaaf3f24a89"
     },
     "dataList[id=choice_success_p_10104_2].desc": {
       "pl": "Udana próba",
@@ -128,10 +116,9 @@
       "en_sha256": "8e3ea1f5a902feb0b10cb16e9f30b8676f68bff7ecf2dd3d103f416ba7506302"
     },
     "dataList[id=choice_success_p_10104_2].dlg": {
-      "pl": "Dziękuję za ukazanie mi takiej chwili.",
+      "pl": "Dziękuję, że pokazał mi pan taką chwilę.",
       "kr_sha256": "8d588b6cbf1fc509cbe7426d452fcde5292f27edf7ab86b0cdf5db829d9038d9",
-      "en_sha256": "2e5d4c73ee5d4f239dd957b0f910319f0b714955e9248c70ced7bae2dc6ea107",
-      "origin": "ai"
+      "en_sha256": "2e5d4c73ee5d4f239dd957b0f910319f0b714955e9248c70ced7bae2dc6ea107"
     },
     "dataList[id=formation_10104_1].desc": {
       "pl": "Wybór do składu",
@@ -139,10 +126,9 @@
       "en_sha256": "870a8ffd98f4f2bd5041ee4cebde82de4bdeb253fac88c5469a2f15f15614186"
     },
     "dataList[id=formation_10104_1].dlg": {
-      "pl": "Nie poganiaj mnie. Pójdę, gdy trzeba będzie.",
+      "pl": "Proszę nie ponaglać. Pójdę, gdy przyjdzie pora.",
       "kr_sha256": "0caef2184e250a2f63a4a4c371b7b006e47d294df3a7bd87d5d46d97c212ec9c",
-      "en_sha256": "d809c65249339e0d9a675409c26b7bfd35b9f9d49431ae844a9972ce19544d3d",
-      "origin": "ai"
+      "en_sha256": "d809c65249339e0d9a675409c26b7bfd35b9f9d49431ae844a9972ce19544d3d"
     },
     "dataList[id=gacksung_10104_1].desc": {
       "pl": "Synchronizacja",
@@ -150,10 +136,9 @@
       "en_sha256": "9341ec2398fd2d9b7f73bd11722ac15c4bf18328298088e9a37c33bd697eae34"
     },
     "dataList[id=gacksung_10104_1].dlg": {
-      "pl": "Teraz… Patrz. Te kwiaty są w pełnym rozkwicie. Gdy wszystkie zostaną zabarwione na czerwono… wtedy rozkwitnie także 'ja'.",
+      "pl": "Proszę… spojrzeć. Czyż nie rozkwitły w pełni?\nGdy wszystkie te kwiaty zabarwię na czerwono… wtedy dopiero i “ja” rozkwitnę.",
       "kr_sha256": "e3cf6fbe5b62e9bbde8ea01ba8b470e46e69d9b635d8721c7f791770d4442a12",
-      "en_sha256": "d89ef5a45f48653f6cf10277872e5f23d50cb94b4a44430eed910544cd3d2899",
-      "origin": "ai"
+      "en_sha256": "d89ef5a45f48653f6cf10277872e5f23d50cb94b4a44430eed910544cd3d2899"
     },
     "dataList[id=get_10104_1].desc": {
       "pl": "Pozyskanie Tożsamości",
@@ -161,10 +146,9 @@
       "en_sha256": "692d08fcab20546e6f9d71b69fd70b72c39cff5cdac63cf9d830e8599a92505b"
     },
     "dataList[id=get_10104_1].dlg": {
-      "pl": "Witaj. Cóż mówi twoje serce… o tym, co widzisz w moim?",
+      "pl": "Proszę bliżej. Czy moje serce… przypadło panu do serca?",
       "kr_sha256": "13c4b226bb9266e0bc12cfa0306b2842b7e58c1988b3cda8f134a8782a26310a",
-      "en_sha256": "d11edba8892083417717f6e3ab68a19bb53cfdc8dc132007e665c0c82fadbe83",
-      "origin": "ai"
+      "en_sha256": "d11edba8892083417717f6e3ab68a19bb53cfdc8dc132007e665c0c82fadbe83"
     },
     "dataList[id=lobby_morning_10104_1].desc": {
       "pl": "Poranne powitanie",
@@ -172,10 +156,9 @@
       "en_sha256": "e12824b5399ce682d507a2c8335e53acf8be4c36687fe8d58165fcdcfb67b6b4"
     },
     "dataList[id=lobby_morning_10104_1].dlg": {
-      "pl": "Trzymaj drzwi uchylone. Promień słońca… jest dziś po raz pierwszy ciepły.",
+      "pl": "Proszę nie zasuwać drzwi. Słońce… wreszcie grzeje.",
       "kr_sha256": "69bd9e89ced3a0d9c5d7d21a7b14bf34d91d8781677673dd416f1a224dd7b163",
-      "en_sha256": "b86507cad7bef809cbde36bd6e9866a7886c109f02f2644e42047eefe6ad0d15",
-      "origin": "ai"
+      "en_sha256": "b86507cad7bef809cbde36bd6e9866a7886c109f02f2644e42047eefe6ad0d15"
     },
     "dataList[id=lobby_night_10104_1].desc": {
       "pl": "Wieczorne powitanie",
@@ -183,10 +166,9 @@
       "en_sha256": "af11e0a68ae3807a09d7b738c1a3b3e4ed9cd548c8122ad549af3d26e06ac982"
     },
     "dataList[id=lobby_night_10104_1].dlg": {
-      "pl": "Nie przywykłem jeszcze do nocy… To zasługa ciemności, która nie pozwala mi widzieć dalej niż na wyciągnięcie nosa. Myśl o nowych kolegach, którzy pomarli… ta samotność wzbudza we mnie lęk, że wnet zostanę pochłonięty przez kolejną.",
+      "pl": "Do nocy nie przywykłem… Nie widać w niej nic na krok przed sobą.\nGdy wspominam nowych towarzyszy, którzy zgaśli… lękam się, że znów pochłonie mnie samotność.",
       "kr_sha256": "91923e0822c8be80341c0eeb0effcfc97f871b91c62d77c80afda5316ca9cd8b",
-      "en_sha256": "9e5505e4a1a131a47046bc6aea7e762e21377b20227bb06a85af30d57be3c5b1",
-      "origin": "ai"
+      "en_sha256": "9e5505e4a1a131a47046bc6aea7e762e21377b20227bb06a85af30d57be3c5b1"
     },
     "dataList[id=lobby_noon_10104_1].desc": {
       "pl": "Popołudniowe powitanie",
@@ -194,10 +176,9 @@
       "en_sha256": "9c20a2e8184aa0a58a6f96af579442d26f87f7255fabc1e062c99732d027802d"
     },
     "dataList[id=lobby_noon_10104_1].dlg": {
-      "pl": "Zastanawiam się, czy jadłeś już obiad. Zobaczmy… Co powiecie na ziemniaki? Dość pasują na lunche. …Nie martw się, nie wykiełkowały.",
+      "pl": "Czy jadł pan już? Może… ziemniaki? Wielce pasują na obiad.\n…Kiełków nie wypuściły, proszę się nie trapić.",
       "kr_sha256": "94f32725cb9665284abe1bbf0b939d656d6b26faf5c2b4e5a960939df683a0c3",
-      "en_sha256": "c8af6a1bd05ce0a192074fb7a09d65160547cb4ea6853be3c4cbb7090c8f795b",
-      "origin": "ai"
+      "en_sha256": "c8af6a1bd05ce0a192074fb7a09d65160547cb4ea6853be3c4cbb7090c8f795b"
     },
     "dataList[id=neglect_10104_1].desc": {
       "pl": "Bezczynność",
@@ -205,10 +186,9 @@
       "en_sha256": "ab0171ca0494d441cb6fe96e2efbe1c2a129f1d87cd6c17f03613cfd111149dd"
     },
     "dataList[id=neglect_10104_1].dlg": {
-      "pl": "No dobrze. Wróć do swoich zajęć, skoro tak chcesz. W końcu nic nie znaczy dla nas więcej niż nasze cele.",
+      "pl": "Dobrze, niech i pan wróci do swoich zajęć.\nWszak dla każdego z nas własny cel jest ważniejszy.",
       "kr_sha256": "2f63ee183da28822d1f00c1e8271b2f48c31e49b34f3948736593db8aa3f05f5",
-      "en_sha256": "372c5648d41c12a26545967fae635ced5231674a8edf7a02604d9bc90b1ff722",
-      "origin": "ai"
+      "en_sha256": "372c5648d41c12a26545967fae635ced5231674a8edf7a02604d9bc90b1ff722"
     },
     "dataList[id=smalltalk_10104_1].desc": {
       "pl": "Rozmowa 1",
@@ -216,10 +196,9 @@
       "en_sha256": "d8327e49baa7a80f1b8defc3401ed37a42b9d7b85b6c0f3e613314864c7823c1"
     },
     "dataList[id=smalltalk_10104_1].dlg": {
-      "pl": "Chcesz usłyszeć, co myślę o tamtym mężczyźnie z K Corp. On już nie jest towarzyszem ani kimś godnym wzmianki; jest niczym więcej niż robakiem z nędznymi pomysłami, hańbiącym technologię… nie, nie warto brudzić sobie języka.",
+      "pl": "Pyta pan o tamtego z K Corp.? Nie jest mi już ani przyjacielem, ani nikim; ot, ktoś, kto z plugawymi myślami hańbi technikę… nie, nie ma co kalać sobie ust.",
       "kr_sha256": "a7fb1b89c7c71bc1a6d308158c768fa4c67da208efe3b1462976ef0a1c371b8d",
-      "en_sha256": "7d292cb99691e63cb7e458fdd70390022c3ccb88794f00579046d5c5bee9c3b2",
-      "origin": "ai"
+      "en_sha256": "7d292cb99691e63cb7e458fdd70390022c3ccb88794f00579046d5c5bee9c3b2"
     },
     "dataList[id=smalltalk_10104_2].desc": {
       "pl": "Rozmowa 2",
@@ -227,10 +206,9 @@
       "en_sha256": "5667ed9b7c638fc696d15f04daa524129cb2c0d508d0ad864d0321c196679e8d"
     },
     "dataList[id=smalltalk_10104_2].dlg": {
-      "pl": "…Czy zdarza ci się, gdy widzisz coś niezwykłego, że pragniesz podzielić zdumieniem z innymi? Że chciałoby się, by ktokolwiek doświadczył tej samej chwili, kiedy ujrzałeś to po raz pierwszy?",
+      "pl": "…Czy nie myśli pan czasem tak? Ujrzawszy coś wspaniałego, chciałoby się raczej tym podzielić.\nSprawić, by ktokolwiek przeżył raz jeszcze chwilę, gdy ujrzało się to po raz pierwszy.",
       "kr_sha256": "dd307ed2d1e9f09ae79767b0e2feb5c2665dff41815f6f179a6742e0ac8fb5c8",
-      "en_sha256": "a86e8dd1aa2a5207b5fc448a4e09137e84e36aeeb32f9d92f287934a08bc5e89",
-      "origin": "ai"
+      "en_sha256": "a86e8dd1aa2a5207b5fc448a4e09137e84e36aeeb32f9d92f287934a08bc5e89"
     },
     "dataList[id=smalltalk_10104_3].desc": {
       "pl": "Rozmowa 3",
@@ -238,10 +216,9 @@
       "en_sha256": "aacd498edfed5f3978d9299ac7428f48d6348071bc1c00bf0dade7576403c647"
     },
     "dataList[id=smalltalk_10104_3].dlg": {
-      "pl": "Widziałem, jak biją się kury. Mniejsza zawsze dostawała dziobaniem w głowę. Dotąd byliśmy do siebie podobni… ale czy to się utrzyma? Wnet się wyjaśni.",
+      "pl": "Widziałem kiedyś walkę kogutów. Mniejszemu zawsze dziobano głowę.\nDotąd i z nami tak bywało… ale jak długo jeszcze? Wkrótce się przekonamy, czyż nie?",
       "kr_sha256": "9010d8dc1849356a34af197c3811c346ec7f8dc92122d133ce15221e7e03949a",
-      "en_sha256": "757e8952f2b6c61d018265003d5d2863ad9059d994a8de9eca6b018c8f02238d",
-      "origin": "ai"
+      "en_sha256": "757e8952f2b6c61d018265003d5d2863ad9059d994a8de9eca6b018c8f02238d"
     },
     "dataList[id=smalltalk_10104_4].desc": {
       "pl": "Rozmowa po synchronizacji 1",
@@ -249,10 +226,9 @@
       "en_sha256": "9025c513445fdc92e21675fa2270acaf1579626457e3ee8fd320430b9a2c7252"
     },
     "dataList[id=smalltalk_10104_4].dlg": {
-      "pl": "Czyni ostry zapach, prawda? Uderza w zmysły tak intensywnie, że można runąć na ziemię… Głęboki to i pachnący zapach.",
+      "pl": "Czuje pan tę ostrą woń? Tak mocną, że kręci się w głowie, aż można runąć na ziemię… Gęstą i słodką.",
       "kr_sha256": "531cdd655225196588221b71ac91128667d9386a98921b6f5a2cc45ef86d0ee1",
-      "en_sha256": "f3ae1853b85e27267438aa6d39e3fafea0a9f8df1bdeab9abb14847617af983b",
-      "origin": "ai"
+      "en_sha256": "f3ae1853b85e27267438aa6d39e3fafea0a9f8df1bdeab9abb14847617af983b"
     },
     "dataList[id=smalltalk_10104_5].desc": {
       "pl": "Rozmowa po synchronizacji 2",
@@ -260,10 +236,9 @@
       "en_sha256": "07acdb67bce97a9af6a88dbe6db0fc03f455593a1d4831b027c98b6d56e4bec6"
     },
     "dataList[id=smalltalk_10104_5].dlg": {
-      "pl": "Czymże zasłużyłeś na tak wpatrywanie się w moją twarz? Widzę… Czyżbyś na moment zamilkł z zachwytu?",
+      "pl": "Czemuż wpatruje się pan tak uporczywie w moją twarz? Ach… Czy na chwilę uleciała panu dusza?",
       "kr_sha256": "0f6e5be90c7c0651f97da3cc17ffd447ced932ca39ef8290250d7836f61e65b4",
-      "en_sha256": "c7fcfa215c3581549454f1d438197b7747e99f1a0629c2e0b14df5aebfc1c912",
-      "origin": "ai"
+      "en_sha256": "c7fcfa215c3581549454f1d438197b7747e99f1a0629c2e0b14df5aebfc1c912"
     }
   }
 }

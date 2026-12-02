@@ -595,30 +595,30 @@ Przy trafieniu zyskuje 1 Wzrostu Obrażeń Uderzenia w następnej turze (maks. 3
 
 #### Kwestie
 
-- **Pozyskanie Tożsamości:** ...Odejdź. Nie dziubaj mnie.
-- **Poranne powitanie:** Nie pojmuję, która jest pora, jeśli słońce nie wpadnie... Hej, jest już rano?
-- **Popołudniowe powitanie:** Kiedy budzę się po zasnięciu w tych szatach... Znajduję siebie w zaułkach pełnych śmieci jak tu. To miejsce, które jest takie jak ja.
-- **Wieczorne powitanie:** Lepiej śpij wcześnie. Jeśli zrobi się zbyt późno... czasem robi się za zimno, by zasnąć.
-- **Rozmowa 1:** Nie kręć się tak przede mną, jesteś uciążliwością... Mogę cię skatować tym starym parasolem.
-- **Rozmowa 2:** ...Imię? Nie nadawałem żadnego. Ono może odejść ode mnie w każdej chwili. ...Nie rób tej miny.
-- **Rozmowa 3:** Mnóstwo ciemnych kątów na Zaułkach... Ten pozwala mi odprężyć się najbardziej. Nikt nie przechodzi, nikt nie zwraca na mnie uwagi.
-- **Rozmowa po synchronizacji 1:** Nie waż się być tak pewny siebie. Zniszczę każdą technologię świata własnymi rękami. ...Jeśli staniesz mi na drodze, dźgnę cię od razu.
-- **Rozmowa po synchronizacji 2:** Parasole są poręczne... Nie oczekuję od ciebie niczego. Po prostu… śmiało, spróbuj. Pokażę ci, jak bardzo boli mieć postrzępione złamane żebra z wyrzuconego parasola wbite w siebie.
-- **Bezczynność:** Hmph. Skończyłeś się ze mną bawić?
-- **Synchronizacja:** Udawać przyzwoitego możesz, ile chcesz... Pozostanę czujny i podejrzliwy wobec ciebie, aż cała technologia zostanie wyzwolona.
-- **Wybór do składu:** ...Za wolny świat.
-- **Wejście na etap:** Ich zmielę, to jasne.
-- **Wybór w walce:** …Co?
-- **Rozpoczęcie ataku:** Rozbiję cię na papkę.
-- **Przełamanie wroga:** Haha, popatrz, jak się ślizgają.
-- **Przełamanie:** Diabli wzięli!
-- **Pokonanie wroga:** Nie lada rozgrzebane, co?
-- **Własna śmierć:** Jeszcze nie... Wciąż mam sprawy do zrobienia...
-- **Udana próba:** No cóż, to było proste, co?
-- **Nieudana próba:** Nie zrobiłem tego celowo. Wiesz o tym, prawda?
-- **Zwycięstwo:** Za porzuconych...
-- **Zwycięstwo EX CLEAR:** Haah~ Trochę się postarałem.
-- **Porażka:** Cz... Znowu porażka. I teraz wyrzucisz mnie?
+- **Pozyskanie Tożsamości:** …Spadaj. Nie przyłaź tu i nie grzeb mi w duszy.
+- **Poranne powitanie:** Jak słońce nie wychodzi, to człowiek nie wie, która godzina… Ej, rano jest?
+- **Popołudniowe powitanie:** Jak zasnę w tych ciuchach, to budzę się… w takim zasranym kącie zaułka jak ten. Pasuje do mnie.
+- **Wieczorne powitanie:** Lepiej kładź się wcześnie. Jak się zrobi za późno… bywa tak zimno, że nie da się zasnąć.
+- **Rozmowa 1:** Nie łaź mi tak przed oczami, bo wkurza… Takim starym parasolem to i ciebie położę.
+- **Rozmowa 2:** …Imię? Nie dałem mu. Też może mnie w każdej chwili zostawić. …Nie gap się tak.
+- **Rozmowa 3:** Ciemnych kątów w Zaułkach jest od groma… ale tu najbardziej mi spokojnie. Nikt tędy nie chodzi i nikt się mną nie przejmuje.
+- **Rozmowa po synchronizacji 1:** Nie zgrywaj się. Własnymi rękami rozwalę całą technologię na tym świecie. …A jak będziesz w tym przeszkadzać, to bez wahania cię przebiję.
+- **Rozmowa po synchronizacji 2:** Parasol to wygodna rzecz… Po tobie też niczego się nie spodziewam. No… spróbuj. Pokażę ci, jak boli, jak się wbije połamany drut z wyrzuconego parasola.
+- **Bezczynność:** Hmf. Nabawiłeś się już mną?
+- **Synchronizacja:** Możesz sobie udawać, jaki to jesteś miły… a ja i tak, dopóki cała technologia nie zostanie wyzwolona, nie spuszczę cię z oka ani nie zaufam.
+- **Wybór do składu:** …Jak dla wyzwolonego świata, to niech będzie.
+- **Wejście na etap:** Zmiażdżę ich na miazgę.
+- **Wybór w walce:** …Czego?
+- **Rozpoczęcie ataku:** Spiorę cię na kwaśne jabłko.
+- **Przełamanie wroga:** Ha, ha, patrzcie, jak się ślizga.
+- **Przełamanie:** Cholera!
+- **Pokonanie wroga:** Z ciebie też już tylko szmata.
+- **Własna śmierć:** Jeszcze nie… mam coś do zrobienia…
+- **Udana próba:** No, proste było, nie?
+- **Nieudana próba:** Nie zrobiłem tego specjalnie. Wiesz, nie?
+- **Zwycięstwo:** Za wszystkich porzuconych…
+- **Zwycięstwo EX CLEAR:** Ha~ Trochę bardziej się przyłożyłem.
+- **Porażka:** Tsk… Znowu nie wyszło. Wyrzucisz mnie?
 
 ### 00 Południowa Sekcja 4 Stowarzyszenia Seven — Heathcliff
 

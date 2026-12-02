@@ -68,42 +68,42 @@ Co ja… przed chwilą powiedziałem?
 
 ## Lobotomy E.G.O::Ślepy Deszcz: historia Heathcliffa — Lobotomy E.G.O:: Ślepy Deszcz
 
-**Heathcliff** (*Technology Liberation Alliance*): My colleagues have died.
-**Heathcliff:** Three, five? Maybe six.
-**Heathcliff:** The number doesn't matter anymore.
-**Heathcliff:** They were all killed by those wretched new technologies that won't stop springing up.
-**Heathcliff:** One lost their job and starved, one got their flesh taken apart. Others worked like cogs in the machine, treated like subhuman junk.
-**Heathcliff:** They were all diligent chums. I was thankful that they were good to a bloke like me.
-**Heathcliff:** ...'Course, I never showed it.
-**Heathcliff:** I was one lucky bugger.
-**Heathcliff:** I at least didn't get swept up by rushing waves of technology and die.
-**Heathcliff:** I ran off and roamed the Backstreets like a thrown away umbrella until they took me in...
-**Heathcliff:** But I guess I didn't deserve 'em after all.
-**Heathcliff:** In the end, they'd all go away, like wet paper being torn away.
-**Heathcliff:** And the regret and shame I felt as I watched it all happen had my anger boiling.
-**Heathcliff:** Maybe, if technology didn't exist as they said...
-**Heathcliff:** I could've been laughing and fooling around at a Backstreets pub with chums that could've been alive.
-**Heathcliff:** So I decided to get as serious as I could be and ravage all I can this time for sure.
-**Heathcliff:** They work on science and technology to make life comfortable, but those things end up taking lives. It's why I started thinking that things like those shouldn't have existed in the first place.
-**Heathcliff:** Us survivors dug into the rotten remains of a fallen Wing that once stood at the top of technological progress, and put on what they called E.G.O. Products of technology we detested.
-**Heathcliff:** It's ridiculous to think that technology would have a mind, but it seems like this thing does. As soon as I wore this thing, cold and dark feelings rushed into my heart.
-**Heathcliff:** An endless swirl of gloom wrapped around me. But as it did, I got the feeling that maybe this thing was like me.
-**Heathcliff:** Maybe, just like I did in the past... this thing once had a friend, but got driven out and abandoned.
-**Heathcliff:** Thinking like that... Hah. It gave me motivation to fight.
-**Heathcliff:** It helped me take down all the crooks trying to protect their damned technology and drown it all so they'd never see the light of day again.
-**Heathcliff:** That's not gonna bring my colleagues back from the dead, of course.
-**Heathcliff:** At least I'll reduce the number of people that'll end up like us a fair bit.
-**Heathcliff:** But...
-**Heathcliff:** When I'm done, the chill reminds me that I'm alone.
-**Heathcliff:** I go back to wandering damp, dark alleys...
-**Heathcliff:** Now I can hardly sleep anywhere else.
-**Heathcliff:** Dammit, maybe this E.G.O thing will do me in one day, like how technology doomed all my mates.
-**Heathcliff:** What a farce that'd be.
-**Heathcliff:** ...Whatever. Thinking more won't give me any answers.
-**Heathcliff:** Once I'm done with this job, I'll go back with pride...
-**Heathcliff:** Once the new world is made... I'll have another chance...
-**Heathcliff:** You leave now. Don't try and give me attention.
-**Heathcliff:** I have no friends left now.
+**Heathcliff** (*Technology Liberation Alliance*): Moi kumple nie żyją.
+**Heathcliff:** Trzech, pięciu? Może i sześciu.
+**Heathcliff:** Ilu by nie było, teraz to już bez znaczenia.
+**Heathcliff:** Wszyscy pozdychali przez te całe nowe technologie, co bez przerwy wyrastają w Mieście jak grzyby po deszczu.
+**Heathcliff:** Jeden stracił robotę i zagłodził się, drugiego rozłożyło na kawałki. A jak nie to, to stawali się trybikami w maszynie i nikt już nie traktował ich jak ludzi.
+**Heathcliff:** Porządne chłopaki, co do jednego. Aż w duchu byłem im wdzięczny, że kumplują się z kimś takim jak ja.
+**Heathcliff:** …Choć nigdy tego nie pokazałem.
+**Heathcliff:** Ja to miałem szczęście.
+**Heathcliff:** Przynajmniej nie zdechłem, gapiąc się jak cielę na falę technologii, co mnie zalewała.
+**Heathcliff:** Uciekłem jak niepyszny i poniewierałem się po Zaułkach jak porzucony parasol, a oni mnie przygarnęli…
+**Heathcliff:** Ale chyba jednak nie zasługiwałem na takich ludzi.
+**Heathcliff:** Koniec końców wszyscy zniknęli, jak mokry papier, co się drze na strzępy.
+**Heathcliff:** A na myśl, że tylko na to patrzyłem, żal i upokorzenie paliły mnie tak, że szlag mnie trafiał.
+**Heathcliff:** Może naprawdę, tak jak tamci gadają, gdyby nie było całej tej technologii…
+**Heathcliff:** …siedziałbym teraz w jakiejś knajpie w Zaułkach i rechotał z chłopakami, którzy wcale nie musieliby umierać.
+**Heathcliff:** Dlatego postanowiłem, że tym razem na pewno, z całego serca, wszystko rozwalę i dopiero wtedy wrócę.
+**Heathcliff:** Technologia, nauka, niby wszystko po to, żeby ludziom żyło się wygodniej, a w końcu zabija ludzi. Pomyślałem, że coś takiego w ogóle nie powinno było istnieć.
+**Heathcliff:** My, co zostaliśmy, rozkopaliśmy zgniłego trupa upadłego Skrzydła, które kiedyś stało na czele technologii, i wdzialiśmy owoc tej przeklętej technologii, coś, co nazywają E.G.O.
+**Heathcliff:** Śmiechu warte, ale może i technologia ma coś jak serce. Ledwie to włożyłem, a zalało mnie coś zimnego i mrocznego.
+**Heathcliff:** Krążył wokół mnie smutek, który nie chciał odejść. A przy tym, psiakrew, przyszło mi do głowy, że to coś jest podobne do mnie.
+**Heathcliff:** Może to też, jak ja kiedyś… było czyimś przyjacielem, którego wygnano i porzucono.
+**Heathcliff:** Jak tak pomyślałem, to, ha. Od razu lepiej się walczyło.
+**Heathcliff:** Mogłem rozwalić gnojów, którzy bronią tej cholernej technologii, i zatopić wszystko, żeby już nigdy nie wypłynęło na świat.
+**Heathcliff:** Kumple od tego nie wrócą, wiadomo.
+**Heathcliff:** Ale przynajmniej mniej będzie ludzi, którzy przejdą to samo co my.
+**Heathcliff:** Ale…
+**Heathcliff:** Jak robota się kończy, aż do kości przenika mnie to, że koniec końców jestem sam.
+**Heathcliff:** Snuję się wtedy gdzieś po wilgotnych, ciemnych zaułkach…
+**Heathcliff:** …i doszło do tego, że gdzie indziej ledwo mogę zasnąć.
+**Heathcliff:** Cholera, może i mnie w końcu wykończy ta technologia, to całe E.G.O.
+**Heathcliff:** Nawet śmieszne to nie jest.
+**Heathcliff:** …Dość. Od myślenia i tak odpowiedź się nie znajdzie.
+**Heathcliff:** Tak czy siak, jak tylko skończę tu robotę, wrócę z podniesioną głową…
+**Heathcliff:** Jak tylko zbudujemy nowy świat… znów…
+**Heathcliff:** Ty też już spadaj. Nawet nie myśl, żeby się mną przejmować.
+**Heathcliff:** Bo przyjaciół to ja już nie mam.
 
 ## Południowa Sekcja 4 Stowarzyszenia Seven: historia Heathcliffa
 
@@ -1170,7 +1170,7 @@ And I'd be another step closer to the "runway."
 | 10702 | Południowa Sekcja 5 Stowarzyszenia Shi: historia Heathcliffa | PL |
 | 10703 | Zespół Królików 4. Stada R Corp.: historia Heathcliffa | PL |
 | 10704 | Mały Młot N Corp.: historia Heathcliffa | PL |
-| 10705 | Lobotomy E.G.O::Ślepy Deszcz: historia Heathcliffa | EN (fallback) |
+| 10705 | Lobotomy E.G.O::Ślepy Deszcz: historia Heathcliffa | PL |
 | 10706 | Południowa Sekcja 4 Stowarzyszenia Seven: historia Heathcliffa | EN (fallback) |
 | 10707 | Harpunnik Pequoda: historia Heathcliffa | EN (fallback) |
 | 10708 | Południowa Sekcja 3 Stowarzyszenia Öufi: historia Heathcliffa | EN (fallback) |

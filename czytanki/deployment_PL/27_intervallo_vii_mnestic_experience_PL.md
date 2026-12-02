@@ -731,58 +731,58 @@ jeżeli Siła [Krwawienie] celu trafionego Umiejętnością jednostki jest niżs
 
 *Walki i wydarzenia lochu wg mapy gry: piętra i sektory po kolei. „Ścieżka i z n” = sektor z kilkoma węzłami do wyboru (gracz wybiera jeden). Wydarzenia — sama narracja z wyborami; walki, które mogą z nich wyniknąć, z falami. Pod każdą walką karty przeciwników, którzy pojawiają się w tej części po raz pierwszy.*
 
-**Wydarzenie · Wydarzenie Wyboru na Start Lochu Fabularnego** (sektor 1) — *Głębia ???*
+**Wydarzenie · Wybór na start lochu fabularnego** (sektor 1) — *Głębia ???*
 
-Wylądowaliśmy w ciemnej i parnej grocie, wypełnionej powietrzem tak stęchłym, że prawie przytłaczało.
+Gdy weszliśmy do środka, ukazała się ciemna jaskinia pełna gryzącego, dusznego powietrza.
 
-Naprzód przez ciemność przebijał cienki promień światła, zdawał się prowadzić naszą drogę. Podążenie za nim doprowadziło nas do czterodrogowego rozwidlenia.
+W głębi widać było wąską smugę światła, a gdy poszliśmy za nią, zobaczyliśmy korytarz rozwidlający się na cztery odnogi.
 
-Stały, potężny podmuch wył przez jedną ze ścieżek. Inna była napełniona metalicznym posmakiem—zapachem krwi. Potem była ścieżka całkowicie cicha, a ostatnia rozbrzmiewała ostrym dźwiękiem miecza o miecz.
+Korytarz, przez który hula silny wiatr, korytarz, z którego bije woń krwi, korytarz po prostu cichy i korytarz, z którego dobiega szczęk ostrzy.
 
-Którą ścieżkę wybrać?
+Którą drogą najlepiej pójść?
 
-**Wybór 1:** Ścieżka wyjąca wiatrem.
+**Wybór 1:** Iść korytarzem, przez który hula silny wiatr.
 
-„W-wao, wiatr jest tu... dość... silny...!”
+“Wieje… mocniej, niż myślałem…!”
 
-Wiatr im dalej kroczyliśmy, tym bardziej dzikie robił się wir; gdy zbliżaliśmy się do końca przejścia, Grzesznicy z ledwością mogli otworzyć oczy i musieli osłaniać twarze ramionami.
+Im dalej szliśmy, tym gwałtowniej szalał wiatr, aż w końcu Grzesznicy musieli iść z mocno zaciśniętymi oczami, zasłaniając twarze ramionami.
 
-Potem, znienacka... spokój zjawił się, wiatr osiadł, jakby przed chwilą nie bił nas prosto w twarz.
+Aż w pewnej chwili… wiatr ustał, jakby ktoś go uciął.
 
-Kurz, który wiatr podrzucił, osiadł, odsłaniając szkarłatną linę byle jak rzuconą na podest układany z ułożonych kamieni.
+Na kamiennym postumencie, który odsłonił się, gdy wiatr przycichł, leżało niedbale rzucone coś jakby ciemnoczerwony sznur.
 
-**Wybór 2:** Ścieżka pachnąca krwią.
+**Wybór 2:** Iść korytarzem, z którego bije woń krwi.
 
-„Zapach krwi... nasyca samo powietrze...”  
-„Ej, dziewczyno! Opanuj się, okej? Nie czekaj zbyt długo, żeby wziąć następną paczkę krwi, jeśli jej potrzebujesz.”  
-„... Ledwie to zdoła wstrząsnąć moją postawą.”
+“Woń krwi… zaiste gęsta…”  
+“Ej, weź się w garść. Jak nie dajesz rady, łyknij jeszcze jedną torebkę krwi.”  
+“…Takie byle co mną nie zachwieje.”
 
-Lecz gdy kroczyliśmy przez przejście, zapach krwi robił się coraz bardziej przytłaczający, zaczynaliśmy się potykać od samej jego gęstości... Aż znienacka powietrze oddychało świeżą czystością.
+Gdy mdląca woń krwi wypełniła całą przestrzeń i zaczęło nam się już kręcić w głowach, powietrze nagle zrobiło się czyste, jakby nigdy nic.
 
-Gdy odzyskiwaliśmy orientację, spostrzegłem podest z ułożonych kamieni przed nami.
+Gdy oprzytomniałem, miałem przed oczami postument.
 
-Na nim leżała schludna walizka, wyglądająca na dobrze pielęgnowaną.
+Na kamiennym postumencie leżała schludna aktówka.
 
-**Wybór 3:** Cicha ścieżka.
+**Wybór 3:** Iść cichym korytarzem.
 
-Przejście było ciche, lecz to tylko potęgowało zadającą dreszcze grozę przenikającą jego ciszę.
+Korytarz był tak cichy, że aż ciarki przechodziły, więc wszyscy, mocno spięci, posuwali się powoli naprzód.
 
-Nerwowo Grzesznicy kroczyli przez przejście, w towarzystwie całkowitego braku dźwięku poza głębokim echem ich własnych kroków... aż dotarliśmy do tego, co wyglądało na podest ułożony z kamieni.
+Właśnie gdy pomyślałem, że rozbrzmiewają tu pusto tylko kroki Grzeszników, przed nami nagle ukazał się postument.
 
-Na podestze leżało coś, z czym zdążyliśmy się już oswoić—puszka przeznaczona do inhalacji.
+Na tym kamiennym postumencie stała dobrze nam znana puszka do inhalacji.
 
-**Wybór 4:** Ścieżka głośna od dźwięku zderzających się mieczy.
+**Wybór 4:** Iść korytarzem, z którego dobiega szczęk ostrzy.
 
-„Ilu ludzi w ogóle walczy tam przed nami...?”  
-„Musimy kroczyć ostrożnie, Wykonawczy Kierowniku. Może toczyć się walka.”
+“Ilu ludzi tam się, u licha, bije…?”  
+“Kierowniku, możemy zostać wciągnięci w walkę, więc trzeba chyba iść naprzód z ostrożnością.”
 
-Grzesznicy wszyscy wyglądali na zaniepokojonych strasznym dźwiękiem metalu o metal; to był nieomylny dźwięk bitwy.
+Nic dziwnego, że Grzesznicy byli spięci: z końca korytarza dobiegał złowrogi szczęk ścierających się ostrzy.
 
-Staliśmy gotowi w zmartwionej ciszy, gdy dźwięki wojny robiły się głośniejsze i głośniejsze... aż nagle ucichły w ciszę.
+Gdy wydało mi się, że uderzeń jest coraz więcej, dźwięk urwał się nagle, jakby ktoś go uciął.
 
-Podest ułożony z kamieni zjawił się przed nami, choć nikt z nas nie wiedział, jak długo tam stał.
+Nie wiadomo kiedy przed nami pojawił się kamienny postument.
 
-Na nim leżał czerwony dodatek, taki, jaki zawiesza się na dole rękojeści.
+Leżało na nim coś jakby czerwona ozdoba, chyba do zawieszania u dołu rękojeści.
 
 **Spotkanie 1 · Walka** (sektor 2; ścieżka 1 z 2) — *Głębia ???*
 
@@ -851,193 +851,192 @@ na Początku tury, jeżeli Kim w Bambusowym Kapeluszu jest na polu walki, zyskuj
 
 *Opis przy wcześniejszym spotkaniu: Mściwy zabójca Rodu Ostrza.*
 
-**Wydarzenie · Przeszłość Kima w bambusowym kapeluszu 1** (sektor 3; ścieżka 1 z 2) — *Głębia ???*
+**Wydarzenie · Przeszłość Kima w Kapeluszu 1** (sektor 3; ścieżka 1 z 2) — *Głębia ???*
 
-„Uhm, wybaczcie...”
+“Przepraszam, czy mogę…”
 
-Gdy leniwie rozglądaliśmy się po ulicach S Corp., młody człowiek, po chwili krępującej się i wahania, podszedł do nas i poprosił o pomoc.
+Gdy rozglądaliśmy się po zaułkach S Corp., pewien młodzieniec z trudem zebrał się na odwagę i zapytał, czy moglibyśmy mu pomóc.
 
-Młodzieniec wyjaśnił, że pragnąc podnieść własny stan, zdawał Egzamin Królewski—odpowiednik państwowej polityki zatrudnienia w S Corp.—i zdobył sobie wysoką ocenę.
+Z jego opowieści wynikało, że pragnąc zrobić karierę i okryć się sławą, przystąpił do egzaminu urzędniczego, czyli publicznego naboru S Corp., i uzyskał dobry wynik.
 
-I tam zaczęły się jego kłopoty; o ile wiedział, ludzie, którzy zdali egzamin z rozmachem jak on, mieli pokryte koszty podróży do domu i mieli mieć przydzielonego przewodnika. Lecz chyba coś poszło nie tak, bo gdy opuszczał teren egzaminu, nikt nie był tam, by go odprowadzić.
+Słyszał jednak, że ci, którzy zdadzą z dobrym wynikiem, dostają pieniądze na drogę do domu i przewodnika, ale chyba coś poszło nie tak, bo nikt po niego nie wyszedł, więc zabłądził i tak dotarł aż tutaj.
 
-Zdezorientowany nieoczekiwanym obrotem spraw, błądził od terenu egzaminu w poszukiwaniu przewodnika, stracił orientację i znalazł się w tych zaułkach.
+Pyta, czy możemy wskazać mu drogę w okolicy. Co robić?
 
-Pyta, czy moglibyśmy pomóc mu z drogą... Co zrobimy?
+**Wybór 1:** Niestety, my też jesteśmy tu pierwszy raz i nie możemy pomóc.
 
-**Wybór 1:** „Przykro mi, my też tu po raz pierwszy.”
+“Ach, waszmościowie też są tu pierwszy raz?”
 
-„Ach, wy również nie znacie tych ulic?”
+Skoro tak, trudno, rzekł młodzieniec, cmoknął z niezadowoleniem i gdzieś zniknął.
 
-Młodzieniec odszedł, cmokając językiem z rozczarowania.
+“…Hmm.”
 
-„... Hmm.”
+Gdy odszedł, Kim w Kapeluszu, który do tej pory stał z tyłu z rękami założonymi za plecami, jakby nic go to nie obchodziło, cicho westchnął.
 
-Ledwie młodzieniec zniknął nam z oczu, Kim w Bambusowym Kapeluszu, który przemykał z tyłu grupy, nagle westchnął głęboko.
+“Czy Przywódca chce coś powiedzieć?”  
+“Nie, to… to byłem ja.”
 
-„Maście coś do powiedzenia, Mentorze?”  
-„Uh, to... ja. To ja jestem tamtym młodzieńcem.”
+…Na tę niespodziewaną uwagę Grzesznicy na chwilę podnieśli wrzawę.
 
-... To nagłe wyznanie na chwilę zbiło Grzeszników z tropu.
+“Z czasów, kiedy jeszcze nie bałem się ani nieba, ani ziemi i włóczyłem się zachwycony samym sobą.”  
+“Akurat tematem egzaminu był zdrajca, więc w uniesieniu rozpisałem się, jak sprawić, żeby taki łotr nigdy więcej się nie pojawił…”  
+“A dopiero w domu się dowie, że ten zdrajca to jego własny przodek.”
 
-„Byłem wtedy zarozumiałym głupcem, który z dumą wąchał własne gazy, nie wiedząc, jak absurdalnie wygląda.”  
-„Egzamin polegał na napisaniu rozprawy o pewnym człowieku, który dopuścił się zdrady wobec S Corp. Pełen jak zwykle głupiej pewności siebie, napisałem im długi paszkwil poniżający zdrajcę, by taka hańba już nigdy nie splamiła naszej historii...”  
-„... i dopiero po powrocie do domu pojąłem, kim on był. Któżby się spodziewał, że «zdrajca», którego okrutnie obnażyłem w egzaminie, to był mój własny przodek?”
+“T-to znaczy… że Przywódca, choć zdał egzamin, nie objął urzędu, bo…”
 
-„T-to dlatego nie staraliście się o urząd, nawet po zdaniu egzaminu, bo...”
+“A choćbym chciał, to czy mógłbym, Aeng-du? Jak myślisz, czemu temu durniowi nikt nie dał przewodnika?”  
+“Wszyscy oprócz mnie znali całą sprawę. Po świecie poszła plotka, że jestem sukinsynem, który sprzedał własnego przodka, żeby zdać egzamin.”
 
-„Jak miałem się odważyć, Aeng-du? Czemu myślisz, że żaden przewodnik nie ochoczył się prowadzić mojego głupiego dawnego ja?”  
-„Bo wszyscy w S Corp. poza mną już wiedzieli, co zrobiłem, kim jestem—łopatą, która sprzedała imię własnego przodka, by zdać egzamin.”
+Kim w Kapeluszu wyrzucił to z siebie, jakby nic go to nie obchodziło, jakby żartował, i ruszył przodem.
 
-Kim szemrał spokojnie, jakby dzielił się lekko śmiesznym żartem, po czym szedł przed nami...
+“Zresztą nawet gdyby nie to, i tak sam złamałbym pędzel ze wstydu.”
 
-„Lecz nie musieli mnie sromić do złamania pędzla, bo sam zrobiłem to wcześniej.”
+…szybko chowając za plecami lekko drżące dłonie.
 
-... szybko ukrywając drżącą dłoń pod drugą.
+**Wybór 2:** Zapytam towarzyszy, czy mogą jakoś pomóc.
 
-**Wybór 2:** „Zapytam grupę, czy może nam pomóc.”
+*Dalej: Przeszłość Kima w Kapeluszu 1 (ciąg dalszy poniżej).*
 
-*Dalej: Przeszłość Kima w bambusowym kapeluszu 1 (ciąg dalszy poniżej).*
+**Przeszłość Kima w Kapeluszu 1 — ciąg dalszy** *(po wyborze „Zapytam towarzyszy, czy mogą jakoś pomóc.”)*
 
-**Przeszłość Kima w bambusowym kapeluszu 1 — ciąg dalszy** *(po wyborze „„Zapytam grupę, czy może nam pomóc.””)*
+*Wybór:* Który Grzesznik wystąpi?
 
-*Wybór:* Kto wyjdzie naprzód?
+*Sukces:* Grzesznik już miał coś tłumaczyć, ale nagle, jakby wpadł na lepszy pomysł, obejrzał się na Kima w Kapeluszu i Aeng-du.
 
-*Sukces:* Grzesznik otworzył usta, by zacząć, zamarł, po czym odwrócił się ku Kimowi w bambusowym kapeluszu i Aeng-du.
+“Ja… nie znam dobrze tych okolic, ale może Przywódca…”
 
-"Ja... ja nie znam zbytnio okolicy. Może Mentor będzie wiedział lepiej...?"
+“…Ech.”  
+Kim w Kapeluszu westchnął ciężko z wyraźnym niesmakiem w oczach, po czym podszedł do młodzieńca i coś mu wytłumaczył.
 
-"...No dalej."  
-Kim wydał słyszalnie skwaszony wzdych, po czym podszedł do młodzieńca, by wskazać mu drogę.
+“…I radzę zdjąć tę czapkę z królewskim kwiatem.”  
+“Hm? Czemuż to…”  
+“Jak mówię, żebyś zdjął, to zdejmij. Wszystko ma swój powód.”
 
-"...I zdejmij ten królewski wieniec świętowania. Nie chcesz, by ludzie wiedzieli, że zdałeś egzamin."  
-"Hm? A czemuż to...?"  
-"Jest na to dobry powód. Zrób, jak mówię, a któregoś dnia podziękujesz mi."
+Młodzieniec miał niepewną minę, ale zaraz uznał, że ważniejsze jest należycie podziękować za pomoc, i wręczył nam coś w rodzaju małego porcelanowego naczynka.
 
-Młodzieniec spojrzał na niego zdziwiony, po czym najwyraźniej uznał, że należna wdzięczność za pomoc Kima jest ważniejsza. Wręczył nam coś, co wyglądało jak małe naczynie ceramiczne.
+“Ho, azaliż to naczynko na wodę do tuszu?”  
+“Waszmościom zapewne nie przyjdzie rozcierać tuszu, lecz niechaj ta maleńka buteleczka wprawi w ruch choć maleńki strumyk w nurcie waszego życia.”  
+“…Ha!”
 
-"Ach, czyż to kroplownica do kaligrafii pędzlem?"  
-"Choć może wam się nie przydać praktycznie, bo widzę, że mało kto z was obcował ze sztuką rozcierania tuszu na kamieniu, ofiaruję ten dar w nadziei, że ta kroplownica zrodzi mały nurt w rzekach waszego życia."  
-"...Ha!"
+…Gdyby nie to, że na koniec Kim w Kapeluszu tylko prychnął, byłaby to pewnie wzruszająca scena.  
+Młodzieniec też już nic nie odpowiedział i pospiesznie ruszył w swoją drogę.
 
-...Choć moment mógłby być wzruszający, gdyby nie przesadzone *prych* Kima, młodzieniec spiesznie ruszył swoją drogą, nie zważając na nagłą nieuprzejmość.
+Później Aeng-du spytała Kima w Kapeluszu, czemu tak się zachował, ale on wciąż nie krył niezadowolenia i tylko zacisnął usta.
 
-Aeng-du później pytała Kima, co pchnęło go do tego nagłego wybuchu, lecz on nie udzielił jej odpowiedzi, wybierając milczenie za ściśniętymi ustami.
+*Porażka:* “Co, nie wiecie?”
 
-*Porażka:* "Czemu? Więc nie wiecie?"
+Skoro tak, trudno, rzekł młodzieniec, cmoknął z niezadowoleniem i gdzieś zniknął.
 
-Młodzieniec odszedł, cmoknąwszy językiem z rozczarowania.
+“…Hmm.”
 
-"...Hmmh."
+Gdy odszedł, Kim w Kapeluszu, który do tej pory stał z tyłu z rękami założonymi za plecami, jakby nic go to nie obchodziło, cicho westchnął.
 
-Ledwie młodzieniec znikł nam z oczu, Kim w bambusowym kapeluszu, który wykradł się na tyły gromady, nagle wypuścił głęboki wzdych.
+“Czy Przywódca chce coś powiedzieć?”  
+“Nie, to… to byłem ja.”
 
-"Czy masz coś do powiedzenia, Mentorze?"  
-"Ech, to... ja. To ja jestem tym młodzieńcem."
+…Na tę niespodziewaną uwagę Grzesznicy na chwilę podnieśli wrzawę.
 
-...Nagle wyznanie na chwilę zamotało Grzeszników.
+“Z czasów, kiedy jeszcze nie bałem się ani nieba, ani ziemi i włóczyłem się zachwycony samym sobą.”  
+“Akurat tematem egzaminu był zdrajca, więc w uniesieniu rozpisałem się, jak sprawić, żeby taki łotr nigdy więcej się nie pojawił…”  
+“A dopiero w domu się dowie, że ten zdrajca to jego własny przodek.”
 
-"Wówczas byłem zarozumiałym głupcem, który z duma węszył we własne bzdury, nie wiedząc, jak śmiesznie wygląda."  
-"Egzamin polegał na napisaniu wypracowania o pewnym kimś, który zdradził S Corp. Pełen — jak zawsze — głupiej pewności siebie, spisałem im długi papier upokarzający zdrajcę, by taka hańba nigdy więcej nie splamiła naszej historii..."  
-"...i dopiero po powrocie do domu pojąłem, kim on był. Któżby się spodziewał, że 'zdrajca', którego tak zajadle obszarpnąłem na egzaminie, to własny przodek?"
+“T-to znaczy… że Przywódca, choć zdał egzamin, nie objął urzędu, bo…”
 
-"T-to dlatego nie poszedłeś do urzędu, mimo zdanego egzaminu...?"
+“A choćbym chciał, to czy mógłbym, Aeng-du? Jak myślisz, czemu temu durniowi nikt nie dał przewodnika?”  
+“Wszyscy oprócz mnie znali całą sprawę. Po świecie poszła plotka, że jestem sukinsynem, który sprzedał własnego przodka, żeby zdać egzamin.”
 
-"Jakże bym się ośmielił, Aeng-du. Czemu myślisz, że żaden przewodnik nie zgłosił się, by prowadzić mojego głupiego przeszłego ja?"  
-"Bo każdy w S Corp. oprócz mnie wiedział już, co uczyniłem, kim jestem — łajdakiem, który sprzedał imię własnego przodka, by zdać egzamin."
+Kim w Kapeluszu wyrzucił to z siebie, jakby nic go to nie obchodziło, jakby żartował, i ruszył przodem.
 
-Kim mruknął spokojnie, jakby dzielił się lekko zabawnym żartem, po czym odszedł przed nas...
+“Zresztą nawet gdyby nie to, i tak sam złamałbym pędzel ze wstydu.”
 
-"Lecz nie musieli mnie zawstydzać do złamania pędzla, bo sam uczyniłem to już wcześniej."
+…szybko chowając za plecami lekko drżące dłonie.
 
-...gwałtownie chowając drżącą dłoń pod drugą.
+**Wydarzenie · Przeszłość Kima w Kapeluszu 2** (sektor 3; ścieżka 2 z 2) — *Głębia ???*
 
-**Wydarzenie · Przeszłość Kima w bambusowym kapeluszu 2** (sektor 3; ścieżka 2 z 2) — *Głębia ???*
+Przy drodze siedzi niedbale ktoś z mieczem przy piersi i bezmyślnie patrzy w niebo.
 
-Zmierzając ulicami S Corp., natrafiamy na młodego człowieka tulącego klingę, z pustym wzrokiem błądzącym po niebie.
+“…Ach.”
 
-„... Ach.”
+Chyba nas zauważył, bo zmierzył nas wzrokiem od stóp do głów, po czym znów rozwalił się na swoim miejscu.
 
-Najwyraźniej nas wychwycił—odwrócił głowę w naszą stronę, przymierzył nas wzrokiem, po czym opadł z powrotem tam, gdzie siedział.
+“Idźcie swoją drogą. Nie zamierzam waszmościom grozić.”
 
-„Przechodźcie obok. Nie zamierzam wam krzywdzić.”
+Ten głos jest trochę inny, ale wydaje mi się, że gdzieś już go słyszałem…
 
-Jego głos brzmi znajomo... lecz nie mogę przywołać, skąd go znam.
+“Od patrzenia, jak płyną chmury, odpowiedź się nie znajdzie.”
 
-„Nie szukaj objawienia w przepływających chmurach, bo nie mają odpowiedzi.”
+Wtedy Kim w Kapeluszu nagle się wtrącił.  
+…Ach, to znaczy, że ten człowiek to…
 
-Kim wystrzelił nieoczekiwanie, gdy mieliśmy mijać mężczyznę tulącego klingę.  
-A, więc tamten człowiek musi być...
+“…Waść mnie znasz?”  
+“A trzeba kogoś znać, żeby mu podpowiadać? Jak się przechodzi obok czyjejś partii go, zawsze się coś podpowie.”
 
-„... Czy mnie pan zna?”  
-„Czy trzeba cię znać, by dzielić się nieproszonymi radami? Ten nadgorliwy we mnie po prostu nie umie przejść obojętnie obok przegrywającej partii baduk.”
+Udał zaskoczenie i szeroko otworzył oczy, po czym zaczął mówić.
 
-Mężczyzna rozszerzył oczy w krótkim zdziwieniu, po czym zaczął kontemplacyjnym głosem.
+“Skoro waść gra chyba lepiej ode mnie, pozwól, że zapytam.”  
+“Gdy oglądam się za siebie, ruchy, które wykonałem, są brudne i haniebne, więc chciałem już tylko żyć z miecza, w błocie.”  
+“A teraz pewien prawy i sprawiedliwy człowiek chce mnie przygarnąć i użyć jako swojego miecza, tylko boję się, że przeze mnie i jego ręce się ubrudzą.”  
+“Jak sądzisz, waść wykonałbyś ten ruch? Czy może…”
 
-„Jest pan graczem wyższego *danu* niż ja—to widać; więc jeśli pozwolicie, prosiłbym o radę.”  
-„Wstyd mi moich dawnych posunięć, bo były niehonorowe i zasługuje je wyśmianie; toteż zacząłem się zastanawiać, czy nie byłbym bardziej użyteczny jako klinga do wynajęcia...”  
-„Aż pewnego dnia człowiek o nieskalanej uczciwości, sprawiedliwa dusza, odnalazł mnie i poprosił, bym służył za jego klingę. Lecz obawiam się, że my brud może splamić i jego dłonie.”  
-„Co pan powie? Czy pan doradzi, bym skusił się na tę okazję i zagrał tę figurę? Albo...”
+**Wybór 1:** Pozwolić odpowiedzieć Kimowi w Kapeluszu.
 
-**Wybór 1:** Oddajemy odpowiedź Kimowi w Bambusowym Kapeluszu.
+“Choćby ruch był haniebny, cóż z tego?”
 
-„Wstyd ci może być dawnych posunięć, no i co z tego?”
+“I tak nie widzę przy tej planszy nikogo, kto pozwoliłby ci cofnąć ruch, więc co ci zostaje? Graj dalej.”
 
-„Jaki masz wybór, jeśli nie dalej układać kamienie, skoro partia nie ma litości cofnąć posunięcia?”
+“A jeśli tak zagram, a w końcu wszystko mi wybiją i stracę całe terytorium?”
 
-„A jeśli prowadzenie tej partii sprawi, że stracę wszystkie moje terytoria?”
+“To wtedy poddasz partię.”  
+“Skoro dojdziesz do końca, a dalej będzie tak źle, to nic się nie poradzi. Najpierw dograj do końca.”  
+“I tak przecież grasz, idąc z biegiem partii, nie?”
 
-„To wycofaj się z gry.”  
-„Dałeś z siebie wszystko do końca, a jeśli i tak gorzko kończy, cóż poradzisz? Najmniej, co możesz, to grać, aż partia zostanie przerwana.”  
-„I tak grasz, płynąc z nurtem, prawda?”
+“…”  
+“Dopiero co się spotkaliśmy, a jakby waść przejrzał mnie do szpiku kości.”  
+“To za podpowiedź.”
 
-„…….”  
-„Choć dopiero się poznaliśmy, zdaje się, że twój wzrok wnika aż w moje kości, nieznajomy.”  
-„Przyjmij to na znak podziękowania za twoje «mieszać».”
+Młodzieniec… nie, dawny Kim w Kapeluszu chyba coś zrozumiał, bo wcisnął nam do rąk coś jakby laskę i gdzieś pobiegł.
 
-Żarówka jakby zaświeciła mu w głowie; światło błysnęło w oczach mężczyzny, czyli Kim w Bambusowym Kapeluszu z przeszłości, i zerwał się na nogi i pędem ruszył, lecz nie wcześniej, nie wręczywszy nam czegoś.
+“…Choć ciągnięcie źle zagranej partii niczego nie zmieni.”  
+Zdawało mi się, że słyszę ciche mamrotanie Kima w Kapeluszu.
 
-„... Nie tak, byś i tak mógł cokolwiek zmienić w biegu tej przegranej partii.”  
-Chyba słyszałem, jak szemrał Kim.
+**Wybór 2:** Pozwolić odpowiedzieć Grzesznikowi.
 
-**Wybór 2:** Oddajemy odpowiedź Grzesznikowi.
+*Dalej: Przeszłość Kima w Kapeluszu 2 (ciąg dalszy poniżej).*
 
-*Dalej: Przeszłość Kima w bambusowym kapeluszu 2 (ciąg dalszy poniżej).*
+**Przeszłość Kima w Kapeluszu 2 — ciąg dalszy** *(po wyborze „Pozwolić odpowiedzieć Grzesznikowi.”)*
 
-**Przeszłość Kima w bambusowym kapeluszu 2 — ciąg dalszy** *(po wyborze „Oddajemy odpowiedź Grzesznikowi.”)*
+*Wybór:* Który Grzesznik wystąpi?
 
-*Wybór:* Kto wyjdzie naprzód?
+*Sukces:* Grzesznik powiedział, że okazja nie musi być tylko teraz, bo szanse przychodzą nieraz.
 
-*Sukces:* Grzesznik powiedział Kimowi z przeszłości, że nawet gdyby nie skorzystał z okazji teraz, sposobność i tak powinna znów się zjawić.
+“…Waść też tak uważasz?”  
+“W końcu to waści zadałem pytanie.”
 
-"A ty co myślisz, co powinienem uczynić?"  
-"To przecież ciebie chciałem wysłuchać."
+Jakby nie była to odpowiedź, której oczekiwał, młodzieniec… nie, dawny Kim w Kapeluszu zagadnął niby mimochodem obecnego Kima w Kapeluszu, który nie krył niezadowolenia.
 
-Lecz odpowiedź Grzesznik musiała nie zadowolić młodzieńca — to znaczy, Kima z przeszłości — bo skierował pytanie ponownie ku Kimowi z teraźniejszości, który nie krył skwaszenia.
+“Jeśli waść mi teraz odpowiesz, to czy znaczy, że okazja przyszła po raz drugi?”  
+“No, to w takim razie okazje przychodziły do waści całymi stadami, nie ma co.”
 
-"Więc jeśli odpowiem sam na własne pytanie z przeszłości, czy liczy się to jako moja 'druga sposobność'?"  
-"Cm, to i tak więcej, niż mnie dane."
+…Kim w Kapeluszu rzucał tylko opryskliwe uwagi.
 
-...Odpowiedzi Kima to nic innego jak sucha sarkastyczna riposta.
+Ale ta odpowiedź chyba nie była taka zła, bo młodzieniec parsknął śmiechem i znów klapnął na ziemię, opierając się plecami.
 
-Lecz młodzieniec parsknął lekkim chichotem, jakby uznał tę nieodpowiedź za zadowalającą, po czym osunął się z powrotem na ziemię.
+“Cóż, to nie sprawa, którą rozwiąże cudza rada.”  
+“Odpowiedzi nie znalazłem, ale za poświęcony czas się odwdzięczę.”
 
-"Cóż, pytałem o radę, lecz chyba wybór ostatecznie spada na mnie."  
-"Trzymaj. Wiem, że za cudzy czas się płaci, odpowiedź albo nie."
+Pogrzebał za pazuchą i podał nam spory pakunek ciastek ryżowych zawiniętych w wielki liść.
 
-Pogrzebał chwilę w kieszeniach i wręczył nam spory kluch tteoku owinięty wielkim liściem.
+“Zjedzcie po drodze. Całkiem smaczne, te ciastka.”
 
-"To pakunek pysznego tteoku za twój trud. Weźcie w drogę."
+*Porażka:* W chwili, gdy Grzesznik już ma coś powiedzieć…
 
-*Porażka:* Właśnie gdy Grzesznik miał zacząć odpowiedź...
+“Nie waści pytałem.”
 
-"Nie pamiętam, bym o coś ciebie pytał."
+Młodzieniec… nie, dawny Kim w Kapeluszu, chyba niezadowolony, że Kim w Kapeluszu milczy, odezwał się nieco chłodniejszym tonem.
 
-Głos młodzieńca — Kima w bambusowym kapeluszu z przeszłości — zyskał teraz lodowaty brzeg, być może z irytacji milczeniem Kima.
+“…Cóż, jak nie chcecie mówić, to trudno. Idźcie swoją drogą.”
 
-"...Dobrze. Skoro wolisz milczeć, to jedź dalej."
-
-Młodzieniec odrzucił dłonią w gestie poganiający, po czym osunął się z powrotem na ziemię. Nie widząc powodu, by zwlekać, ruszyliśmy dalej bez słowa.
+Machnął ręką, jakby odganiał muchy, i znów klapnął na ziemię, a my bez słowa odeszliśmy.
 
 **Spotkanie 3 · Walka** (sektor 4; ścieżka 1 z 2) — *Głębia ???*
 
@@ -1051,95 +1050,98 @@ Młodzieniec odrzucił dłonią w gestie poganiający, po czym osunął się z p
 
 *Opis przy wcześniejszym spotkaniu: Mściwy zabójca Rodu Ostrza.*
 
-**Wydarzenie · Przeszłość Kima w bambusowym kapeluszu 3** (sektor 5) — *Głębia ???*
+**Wydarzenie · Przeszłość Kima w Kapeluszu 3** (sektor 5) — *Głębia ???*
 
-Zauważam zarys figury, wpatrującej się bezmyślnie w ciemność nieoświetlonego więzienia.
+W mrocznym więzieniu ktoś siedzi z nieobecnym spojrzeniem.
 
-„Hah...”
+“Ech…”
 
-Kim w Bambusowym Kapeluszu wypuszcza westchnienie, lecz nim zdąży je w pełni wydychać...
+Zanim zdążył się rozwiać bezradny oddech Kima w Kapeluszu…
 
-„Kto tam?!”
+“Kto tam?!”
 
-Ostry krzyk przecina stęchłe powietrze. Ktoś tu chyba nas wychwycił.
+Przestrzeń przeszył ostry głos. Chyba nakryli nas strażnicy więzienia.
 
-Co zrobimy?
+Co robić?
 
-**Wybór 1:** Twierdzimy, że jesteśmy strażnikami więzienia, śledzącymi więźnia.
+**Wybór 1:** Powiedzieć, że pilnujemy tego miejsca.
 
-„Chociaż trochę włożyć pracy w wasze kłamstwa, co?!”
+“Moglibyście chociaż łgać wiarygodniej!”
 
-Widać, że udawanie więziennych strażników tak jak my było kłamstwem zbyt łatwym do obalenia...
+Bezczelne twierdzenie, że pilnujemy więzienia, jednak nie chwyciło…
 
-Pędem zbywamy ucieczką, gdy kobieta czerwona z gniewu goni nas z dobraną klingą.
+Uciekając przed tą, która w gniewie dobyła miecza, jak zwierzyna przed pościgiem przenieśliśmy się w inną część.
 
-**Wybór 2:** Dobieramy broń i stajemy w gotowości do walki.
+**Wybór 2:** Dobyć broni i mieć się na baczności.
 
-„... Nie jesteście więziennymi strażnikami.”
+“…To nie strażnicy.”
 
-Kobieta, która nas zawołała, stała chwilę, niedbalo próbując nas wymierzyć, choć staliśmy z dobytą bronią. Potem szła ku nam krokiem, którego nie można nazwać agresywnym.
+Właścicielka głosu, która przyglądała się nam, gdy wbrew oczekiwaniom dobyliśmy broni, podeszła ciężkim krokiem, jakby się tym nie przejmowała… ale też bez wrogości.
 
-Lecz zamiast z nami gadać, zawołała figurę siedzącą w więzieniu.
+A potem zamiast do nas zwróciła się do kogoś w celi.
 
-„Radzisz wyjaśnić? Kim oni są? I... co się wydarzyło?”
+“Niechże waść wyjaśni. Kim oni są i co się stało…”
 
-Jednostronna rozmowa trwała chwilę, gdy próbowała różnych kolejów pytań, by zagadać figurę w celi, lecz nie przyniosło to nic.
+Usilnie próbowała coś z niego wydobyć, ale z celi nie padła żadna odpowiedź.
 
-„... Hah. Jakby gadać ze zwłoką dawno umarłą.”
+“…Ha. Siły z niego uszły jak z trupa.”
 
-Wypuściła zirytowane westchnienie, po czym odwróciła się do nas.
+Westchnęła lekko i tym razem znów zwróciła się do nas.
 
-*Dalej: Przeszłość Kima w bambusowym kapeluszu 3 (ciąg dalszy poniżej).*
+*Dalej: Przeszłość Kima w Kapeluszu 3 (ciąg dalszy poniżej).*
 
-**Przeszłość Kima w bambusowym kapeluszu 3 — ciąg dalszy** *(po wyborze „Dobieramy broń i stajemy w gotowości do walki.”)*
+**Przeszłość Kima w Kapeluszu 3 — ciąg dalszy** *(po wyborze „Dobyć broni i mieć się na baczności.”)*
 
-„Czyż nie przybyliście i wy odwiedzić go? Czyż nie jesteście tymi, którzy łączą się z nim w celu?”
+“Czyż i waszmościowie nie przyszli zobaczyć się z tamtym? Czy dzielicie z nim cel?”
 
-**Wybór 1:** Mówimy, że nie.
+**Wybór 1:** Zaprzeczyć.
 
-„... Nie jesteście?”  
-„W takim razie mogę... uznać was za nic innego jak szpiegów, którzy przeciekli do więzienia Królewskiego Dworu?”
+“…Co?”  
+“Czy to znaczy… że mogę uznać, iż do więzienia dworu zakradły się szumowiny?”
 
-Pędem zbywamy ucieczką, gdy kobieta, nie dawszy nam nawet sekundy na wyjaśnienie, rzuca się na nas z dobytą bronią.
+Nie dając nam czasu na żadne wyjaśnienia, rzuciła się na nas, a my w pośpiechu musieliśmy uciekać gdzie indziej.
 
-**Wybór 2:** Mówimy, że tak, i wyjaśniamy sytuację.
+**Wybór 2:** Potwierdzić i wyjaśnić całą sprawę od początku.
 
-*Dalej: Przeszłość Kima w bambusowym kapeluszu 3 (ciąg dalszy poniżej).*
+*Dalej: Przeszłość Kima w Kapeluszu 3 (ciąg dalszy poniżej).*
 
-**Przeszłość Kima w bambusowym kapeluszu 3 — ciąg dalszy** *(po wyborze „Mówimy, że tak, i wyjaśniamy sytuację.”)*
+**Przeszłość Kima w Kapeluszu 3 — ciąg dalszy** *(po wyborze „Potwierdzić i wyjaśnić całą sprawę od początku.”)*
 
-*Wybór:* Kto wyjdzie naprzód?
+*Wybór:* Który Grzesznik wystąpi?
 
-*Sukces:* "...Odwiedzić *tego palanta*?"
+*Sukces:* “…Mówicie o tamtym?”
 
-Na to Grzesznik i Kim wysunęli się naprzód, by wyjaśnić, co doprowadziło do incydentu w rezydencji Prawego Radcy Stanu.  
-...Z... wyjątkowo sieczącym akcentem, gdy opisywali własne poczynania Kima, to znaczy.
+Grzesznik i Kim w Kapeluszu wystąpili ciężkim krokiem i wyłożyli całą sprawę od początku.  
+Oczywiście tonem, który bezlitośnie… zjadliwie… krytykował tamte poczynania.
 
-"Więc *to* się wydarzyło...?!"  
-"E— Ech, chwileczkę. Skąd ten człowiek wie, co się stało—"  
-"Nie ma czasu na pustą paplaninę. Musisz opuścić S Corp. natychmiast, i..."
+“A więc tak się to skończyło…!”  
+“E, ej. Chwileczkę. Kim jest ten człowiek, że zna moje sprawy…”  
+“Nie ma czasu na pogawędki. Masz się teraz wydostać z S Corp. i…”
 
-Nim historia Kima dobiegła końca, pytania więźnia w końcu przetoczyły się ponad granicę i groziły wylaniem; jednak kobieta, która właśnie poznała prawdę o zajściu, nie chciała w ogóle dyskutować i skupiała się wyłącznie na zdjęciu dyb zaciśniętych wokół gardła więźnia.
+Więzień w celi był wyraźnie zaskoczony i chciał zasypać nas pytaniami,  
+ale ta, która wysłuchała opowieści Kima w Kapeluszu, wpadła we wściekłość i nawet go nie słuchając, zajęła się wyłącznie rozpinaniem więzów.
 
-"Nie możesz tu zostać; wciąż wiele jest do zrobienia."  
-"Ach, co do moich spiskowców — chyba najlepiej, by i wy zniknęli z pola widzenia, biorąc pod uwagę waszą chwiejną pozycję w S Corp."  
-"Boczne wejście, którym weszłam, powinno być wciąż otwarte i niestrzeżone. Wynoście się, szybko!"
+“Masz jeszcze wiele do zrobienia na zewnątrz…”  
+“Ach, i waszmościom, zważywszy na wasze położenie w S Corp., lepiej będzie szybko zniknąć.”  
+“Bocznym przejściem, którym weszłam, pewnie jeszcze nikt nie chodzi. Wyjdźcie tamtędy.”
 
-Pracowała dłońmi dalej, zręcznie rozpinając dyby, nawet gdy wyznaczała nam drogę tak szczegółowo i barwnie, że moglibyśmy odnaleźć wyjście z więzienia bez mapy.
+Opisała drogę tak szczegółowo, że dało się ją zobaczyć oczami wyobraźni, a przy tym ani na chwilę nie zwolniła rąk rozpinających więzy.
 
-"......."  
-W międzyczasie Kim w bambusowym kapeluszu pomańczył w kąt pomieszczenia i podniósł kawał połamanego drewna, wsuwając go do kieszeni.
+“…”  
+A w tym czasie Kim w Kapeluszu z zamyśloną miną podniósł z kąta coś jakby pokruszony kawałek drewna i schował do kieszeni.
 
-*Porażka:* "...? Nie sądzę, bym was rozpoznawał. Kim wy w ogóle jesteście?"
+*Porażka:* “…? Kim waszmościowie jesteście, że twierdzicie, iż mnie znacie?”
 
-Nim Grzesznik zdążył wejść w szczegóły, uwięziony nagle zabrał głos.
+Zanim Grzesznik zdążył powiedzieć wiele, ten, kto siedział skulony w celi, niespodziewanie się odezwał.
 
-Choć mógł pragnąć milczeć, zdaje się, że historia, którą znać miał jedynie on, opowiedziana z ust obcych, poruszyła jego wargi.
+Ktoś, kogo w życiu nie widział, mówił, jakby go znał… nie, wyrecytował jednym tchem to, co naprawdę się wydarzyło, więc może więzień, choćby i chciał milczeć, nie zdołał.
 
-"Nie znacie ich?"  
-"Wtedy mogę... uznać ich za nic innego jak szpiegi, które przemknęły do więzienia Sądu Królewskiego?"
+“…Co?”  
+“Czy to znaczy… że mogę uznać, iż do więzienia dworu zakradły się szumowiny?”
 
-Daliśmy nogi, gdy kobieta, nie dawszy nam nawet sekundy na tłumaczenie się, ruszyła na nas z dobyta bronią.
+Nie dając nam czasu na żadne wyjaśnienia, rzuciła się na nas, a jej ataki były zaciekłe.
+
+Razem z Grzesznikami, z duszą na ramieniu, mogłem tylko uciec gdzie indziej…
 
 **Spotkanie 5 · Trudna walka z Anomalią** (sektor 6; ścieżka 1 z 3) — *Głębia ???*
 
@@ -1159,80 +1161,80 @@ Daliśmy nogi, gdy kobieta, nie dawszy nam nawet sekundy na tłumaczenie się, r
 
 *Opis przy wcześniejszym spotkaniu: Łowca zbiegów - Obezwładnienie, Łowca zbiegów - Pojmanie.*
 
-**Wydarzenie · Przeszłość Kima w bambusowym kapeluszu 4** (sektor 7; ścieżka 1 z 2) — *Głębia ???*
+**Wydarzenie · Przeszłość Kima w Kapeluszu 4** (sektor 7; ścieżka 1 z 2) — *Głębia ???*
 
-Ktoś z mieczem u pasa i workiem na ramieniu skoczył do snopka siana nieopodal nas.
+Przez zatłoczone targowisko przybiega ktoś z mieczem u pasa i workiem na plecach i w pośpiechu chowa się w kopie siana.
 
-Kilka chwil później mała grupa Ch'unokkunów, z pochodniami w dłoniach, wbiegła z tej samej strony, z której przybył mężczyzna.
+Chwilę później drogą, którą przybiegł, nadciąga gromada łowców zbiegów z pochodniami.
 
-„Ujrzeliśmy złoczyńcę, który pożądał skarbów Królestwa, uciekać w tę stronę. Oznajmijcie, jeśli ujrzeliście łacha!”
+“Uciekł tędy ktoś, kto połakomił się na majątek państwa. Czy nikt go nie widział?!”
 
-Ch'unokkunowie zaczęli podchodzić do cywilów i wypytywać ich o los złoczyńcy. Mimo że wszyscy widzieli, jak mężczyzna wskoczył w snop siana, wszyscy kręcą głowami i odmawiają wydania złoczyńcy.
+Zaczepiają tak każdego przechodnia, ale choć wszyscy widzieli, jak tamten chował się w sianie, nikt nic nie mówi.
 
-Czy ukrywają go z jakiegoś powodu?
+Czyżby celowo go ukrywali?
 
-Wkrótce Ch'unokkunowie, przebyszy przez tłum, podeszli również do nas.
+W końcu łowcy zbiegów podchodzą i do nas.
 
-Co robimy?
+Co zrobić?
 
-**Wybór 1:** Mówimy, że nie wiemy, powoli odwracając wzrok w stronę snopka siana.
+**Wybór 1:** Powiedzieć, że nic nie wiemy, i zerknąć w stronę kopy siana.
 
-„Hmmmmm...”
+“Hmm…”
 
-Gdy Ch'unokkunowie zaczęli otaczać snop siana, mężczyzna, który ukrywał się w nim, nagle wyskoczył z niego i pędem rzucił się w przeciwną stronę.
+Gdy łowcy zbiegów podeszli tuż pod kopę siana, ukryty w niej człowiek nagle z szelestem wyskoczył i w mgnieniu oka uciekł gdzie indziej.
 
-„T-to on!”
+“T-to on!”
 
-Ch'unokkunowie przez chwilę zamarli osłupiali, po czym ruszyli biegiem w stronę, w którą uciekł mężczyzna.
+Łowcy zbiegów przez chwilę stali osłupiali, ale zaraz się otrząsnęli i rzucili się w tamtą stronę.
 
-... Coś w tym, jak cywile obrzucali nas wzrokiem, dawało jasno do zrozumienia, że się im to nie spodobało.
+…Spojrzenia okolicznych przechodniów jakoś nieprzyjemnie kłują.
 
-**Wybór 2:** Wskazujemy im całkowicie inną stronę, twierdząc, że tam poszedł.
+**Wybór 2:** Wskazać zupełnie inny kierunek i powiedzieć, że uciekł tam.
 
-*Dalej: Przeszłość Kima w bambusowym kapeluszu 4 (ciąg dalszy poniżej).*
+*Dalej: Przeszłość Kima w Kapeluszu 4 (ciąg dalszy poniżej).*
 
-**Przeszłość Kima w bambusowym kapeluszu 4 — ciąg dalszy** *(po wyborze „Wskazujemy im całkowicie inną stronę, twierdząc, że tam poszedł.”)*
+**Przeszłość Kima w Kapeluszu 4 — ciąg dalszy** *(po wyborze „Wskazać zupełnie inny kierunek i powiedzieć, że uciekł tam.”)*
 
-*Wybór:* Kto wyjdzie naprzód?
+*Wybór:* Który Grzesznik wystąpi?
 
-*Sukces:* "Więc tam poszedł, co... Dzięki za pomoc!"
+*Sukces:* “Tędy pobiegł… Dziękujemy!”
 
-Gdy grupa Ch'unokkunów pędem ruszyła w wskazanym przeze mnie kierunku, mężczyzna wyczołgał się ze snopów siana.  
-Widząc, że Ch'unokkuny odeszli, kilku przechodniów podeszło do niego i przekazało podziękowania.
+Łowcy zbiegów pobiegli we wskazanym kierunku, a chwilę później z kopy siana wygramolił się człowiek.  
+Zaraz podeszło do niego kilku przechodniów, żeby podziękować i dodać mu otuchy.
 
-"Ładna robota, ładna, przyjacielu!"  
-"Niechaj te wstrętne Ch'unokkuny nie zabiorą szlachetnego złodzieja, złodzieja ludu!"  
-"Wszyscy oni to nędznicy, mówię! Nędznicy! Tak najedzeni, podczas gdy my głodujemy... Założę się, że roniliby ryż, gdyby ich rozpryć!"
+“Ojej, ileś ty się namęczył!”  
+“Nasz szlachetny zbój! Toż byłoby nieszczęście, gdyby go łowcy zbiegów zawlekli!”  
+“A te… te łotry. Rozpłatać takiego, a zamiast krwi poleci ryż. Sami się obżerają, a…”
 
-Odpowiedział na ich wdzięczność uprzejmym ukłonem, po czym podszedł do nas.
+Ukłonił się im nisko, po czym podszedł do nas i zagadnął.
 
-"Dziękuję wam... Nie spodziewałem się, że cudzoziemcy mnie osłonią."
+“Dziękuję… Nie sądziłem, że obcy wezmą mnie w obronę.”
 
-"Kim jestem? Cóż, nie mam imienia do podania, ale zdaje się, że prosty lud zaczął nazywać podobnych mi „Rodem Ostrza”."  
-"Kradnę jedynie worki ryżu, które ukradli skorumpowani urzędnicy... i zwracam je tam, gdzie ich miejsce. Tak jak niegdyś czynił Mentor, Kim w bambusowym kapeluszu."
+“Ja…? Hm, imienia, którym mógłbym się przedstawić, nie mam… ale ludzie na takich jak my mówią chyba Ród Ostrza.”  
+“Robię tylko to, co kiedyś robił nasz przywódca, pan Kim w Kapeluszu… oddaję ryż, który nagromadzili skorumpowani urzędnicy, tam, gdzie jego miejsce.”
 
-"...Achum!"
+“…Khm!”
 
-Cichy, skwaszony kaszlnięcie Kima rozległo się nieśmiało.
+Rozległo się ciche, zakłopotane pokasływanie Kima w Kapeluszu.
 
-"Czas już iść... Za długo się zatrzymałem i już mnie ścigają."
+“Pora na mnie… Za długo się zasiedziałem, już depczą mi po piętach.”
 
-Pomimo pośpiechu poprosił nas, byśmy chwilę zaczekali, po czym pogrzebał w worku na plecach i wyjął kilka pakunków jedzenia.
+Kazał nam chwilę zaczekać, pogrzebał w worku zarzuconym na plecy i wyjął kilka rzeczy do jedzenia.
 
-"Weźcie je. To niewiele, ale powinno wlecić w brzuch tym w drodze. Wdzięczność i zemsta, w końcu, mają wspólną cechę — obie są długami do spłacenia, co?"
+“Za dobro i za krzywdę zawsze trzeba odpłacić, nieprawdaż? Skromne to, ale brzuch napełni.”
 
-Po tych słowach rozpłynął się w cieniach.
+Po tych słowach szybko zniknął w ciemności.
 
-*Porażka:* "...Mówisz szczerze?"
+*Porażka:* “…Naprawdę?”
 
-Grzesznik zrobił wszystko, co mógł, by sprzedać tę sztukę, lecz zdaje się, że jego gra była nie dość przekonująca...
+Grzesznik dał z siebie wszystko, odgrywając tę scenę, ale chyba nie dość wprawnie…
 
-"Zaraz, ci ludzie wyglądają podejrzanie..."  
-"Słyszałem, że łobuzy z Rodu Ostrza tułają się poza S Corp., żyjąc z ręki do usta i żebrząc o marne kontrakty."  
-"Wtedy te nędzniki mogą im pomagać, co?"  
-"Nawet jeśli nie... i tak dostaniemy parę monet za trud."
+“A wiecie, ci tutaj jacyś podejrzanie wyglądają…”  
+“Chodzą słuchy, że te psy z Rodu Ostrza włóczą się poza S Corp. i żebrzą o miskę ryżu.”  
+“To może ci tutaj im pomagają, co?”  
+“A choćby i nie, i tak dostaniemy za nich parę groszy więcej.”
 
-Ch'unokkuny wyciągnęły ciemnoczerwone liny przewiązane w poprzek piersi, po czym powoli zbliżali się do nas...
+…Wyciągnęli przewieszone przez pierś ciemnoczerwone sznury i krok po kroku zaczęli się do nas zbliżać…
 
 *Walka po porażce:*
 
@@ -1242,99 +1244,99 @@ Ch'unokkuny wyciągnęły ciemnoczerwone liny przewiązane w poprzek piersi, po 
 
 **Wydarzenie · Ród Ostrza** (sektor 7; ścieżka 2 z 2) — *Głębia ???*
 
-Mężczyzna z mieczem zwisającym z pasa zmagał się ze starą kobietą, próbując odebrać noszone przez nią torby.
+Mężczyzna z mieczem u pasa brutalnie próbuje wyrwać starej kobiecie tobołek.
 
-Wkrótce stało się jasne z ich sporu, że stara kobieta jest matką tego mężczyzny.
+Z odgłosów szarpaniny wynika… że ta kobieta to chyba matka tego z mieczem.
 
-Choć wydawało się, że stara kobieta próbuje zganić syna, on odpowiedział szarpaniem się z nią i odmawiał puścić jej torby.
+Próbuje zbesztać syna, ale on nawet nie słucha, tylko z całej siły szarpie.
 
-„Jeżeli nic nie zrobimy i będziemy patrzeć, ów mężczyzna na pewno skrzywdzi staruszkę...!”
+“Jeśli tak dalej pójdzie, czcigodna niewiasta upadnie…!”
 
-Czy wtrącić się w tę sprawę?
+Czy powinniśmy się wtrącić?
 
-**Wybór 1:** Zastraszamy mężczyznę z klingą i przeganiamy go.
+**Wybór 1:** Zastraszyć tego z mieczem i przegnać go.
 
-*Dalej: Przeszłość Kima w bambusowym kapeluszu 5 (ciąg dalszy poniżej).*
+*Dalej: Przeszłość Kima w Kapeluszu 5 (ciąg dalszy poniżej).*
 
-**Wybór 2:** Atakujemy mężczyznę z klingą i odrywamy go od matki.
+**Wybór 2:** Zaskoczyć tego z mieczem i odciągnąć go od starej matki.
 
-Pochłonięty zmaganiami z matką, mężczyzna nie spostrzegł naszego nadejścia—dopuścił do ciosu w plecy.
+Mężczyzna chyba nie wyczuł nagłego ataku, bo od razu został ranny.
 
-„Ach, z-zaraza...!”
+“C-cholera…!”
 
-Mężczyzna natychmiast zawrócił i zniknął w ciemnych zaułkach.
+Nie oglądając się za siebie, co sił w nogach uciekł w ciemność.
 
-Podeszliśmy do starej kobiety z jej rzeczami, mając nadzieję, że przynajmniej zapewniamy jej spokój ducha...
+Gdy oddaliśmy kobiecie tobołek i chcieliśmy ją uspokoić, że już wszystko w porządku…
 
-„Więc wy *po cieliście mojego syna bronią?!* Co jest z wami nie tak?!”
+“A kto wam pozwolił tak ciąć mojego syna?!”
 
-... lecz musieliśmy zrobić krok w tył, gdy zaczęła z furią osypywać nas ciosami w plecy.
+To stara matka porządnie nas zbeształa, a do tego oberwaliśmy po plecach.
 
-Próbowaliśmy wyjaśnić jej, że najlepszym sposobem na powstrzymanie go przed próbą szarpania się z nią było przestraszenie go, dawając mu lekką ranę ciała, lecz zdawało się, że stara kobieta skończyła nas słuchać.
+Próbowaliśmy w pośpiechu wyjaśnić, że lekko go zraniliśmy tylko po to, żeby nie zabrał jej tobołka, ale może dlatego, że widziała na własne oczy rannego syna, nie chciała nas już słuchać.
 
-Wróciliśmy na pierwotną drogę, starając się jak najlepiej, by przekleństwa starej kobiety nas nie dosięgły...
+Udając, że nie słyszymy wyzwisk sypiących się za naszymi plecami, nie mieliśmy innego wyjścia, jak tylko ruszyć dalej swoją drogą…
 
-**Przeszłość Kima w bambusowym kapeluszu 5 — ciąg dalszy** *(po wyborze „Zastraszamy mężczyznę z klingą i przeganiamy go.”)*
+**Przeszłość Kima w Kapeluszu 5 — ciąg dalszy** *(po wyborze „Zastraszyć tego z mieczem i przegnać go.”)*
 
-*Wybór:* Kto wyjdzie naprzód?
+*Wybór:* Który Grzesznik wystąpi?
 
-*Sukces:* Grzesznik podniósł broń, wymierzając ją w mężczyznę w groźny sposób.
+*Sukces:* Grzesznik dobył broni i zagroził mężczyźnie.
 
-Mężczyzna zdawał się skulić ze strachu. Niestety, stara kobieta, która kłóciła się z mężczyzną, przeraziła się równie mocno...
+Mężczyzna chyba się przestraszył, ale niestety kobieta, która się z nim szarpała, przestraszyła się tak samo…
 
-Chwilę później mężczyzna wyrwał worki i zniknął w ciemnych zaułkach.
+Chwilę później mężczyzna wyrwał jej tobołek i uciekł prosto w ciemność.
 
-"...Ck."
+“…Tsk.”
 
-Zdawało mi się, że słyszę, jak Kim w bambusowym kapeluszu cicho cmoka.
+Zdawało mi się, że słyszę, jak Kim w Kapeluszu cicho cmoka.
 
-Powiedzieliśmy kobiecie, że możemy odzyskać jej worki, lecz ona wypuściła jedynie ciężki, zmęczony wzdych. To jej syn, powiedziała, więc nie trzeba iść tak daleko.
+Gdy powiedzieliśmy kobiecie, że odzyskamy jej tobołek, tylko ciężko westchnęła: ten mężczyzna to i tak jej syn, więc nie trzeba się aż tak fatygować.
 
-Zapytaliśmy ją o pełny obraz sytuacji. Powiedziała nam, że jej syn był kiedyś jasnym młodzieńcem, utalentowanym zarówno w piśmie, jak i w szermierce. Lecz pewnego dnia wybiegł z domu w popłochu, mówiąc, że musi służyć szlachetnej sprawie — jakby opętanie zrobiło sobie z jego umysłu dom.
+Kiedy zapytaliśmy, jak do tego doszło, opowiedziała, że syn był z natury bystry, garnął się do sztuk walki i miał wiele talentów, aż pewnego dnia, jakby go coś opętało, oznajmił, że musi służyć wielkiej sprawie, i wybiegł z domu…
 
-Od tamtej pory wracał do domu od czasu do czasu, by wywęsić rodzinny worek ziarna i to, niewiele mienia, jakie domowi pozostało.
+Od tamtej pory czasem zagląda do domu, ale tylko po to, żeby zabrać zboże i resztki dobytku.
 
-"...Tacy właśnie są członkowie Rodu Ostrza."  
-"Gdy ludzie gromadzą się pod jednym sztandarem, by utworzyć Syndykat, łobuzy znajdą swoją drogę do środka. Mogą nazywać siebie Rodem Ostrza, lecz w prawdzie nie są niczym lepszego od bandytów i rozbójników."  
-"...Moja odraza do takich typów nie pozwalała mi trzymać ich blisko, lecz i ja nie byłem duszą sprawiedliwą. Nie do mnie ich powstrzymywać, ani nie miałem powodu."
+“…Cóż. Taki już ten Ród Ostrza.”  
+“Skoro to organizacja, słyszałem, że i tacy często się trafiali. Sporo było takich, co tylko z nazwy byli Rodem Ostrza, a naprawdę zwykłymi rozbójnikami.”  
+“…Mnie się nie podobali, więc nie trzymałem takich przy sobie, ale przecież żaden ze mnie sprawiedliwy. Nie miałem powodu ich powstrzymywać.”
 
-Stara kobieta prosiła nas, byśmy zobaczyli, czy jej syn żyje pod czyjąś piętą, i przekonali go do powrotu do domu, gdybyśmy kiedyś mieli go spotkać.
+Stara matka poprosiła, żebyśmy, jeśli jeszcze kiedyś spotkamy jej syna, sprawdzili, czy nikt go nie krzywdzi, i namówili go do powrotu do domu.
 
-Potem zaprosiła nas na ciepły posiłek, mówiąc, że choć ma niewiele do zaoferowania, nie poprosiłaby nas o taką przysługę bez napełnienia naszych brzuchów.
+A potem, choć nie zostało jej nic, co mogłaby nam dać, ale nie godzi się prosić o przysługę z pustymi rękami, zaprosiła nas do środka na ciepły posiłek.
 
-Kim w bambusowym kapeluszu mruknął, że nie powinniśmy od niego oczekiwać zajęcia się sprawą. Lecz być może to, co widział, siedziało mu źle, bo przez cały posiłek nosił skwaszoną minę.
+Kim w Kapeluszu rzucił opryskliwie, żeby niczego się po nim nie spodziewać, ale chyba coś nie dawało mu spokoju, bo przez cały posiłek miał ponurą minę.
 
-*Porażka:* Grzesznik podniósł broń, wymierzając ją w mężczyznę w groźny sposób. Lecz właśnie wtedy...
+*Porażka:* Gdy Grzesznik już miał dobyć broni i postraszyć mężczyznę…
 
-"Bezużyteczny pies. Miałeś jedną robotę — przemycić to ze składowej! Czemu tak się kręcisz?!"
+“Ty gamoniu, kazaliśmy ci po cichu wynieść to z domowej spiżarni, a ty się jeszcze guzdrzesz?!”
 
-Kilkoro kolejnych mężczyzn, wszyscy z mieczami przy pasach, wyskoczyło z ciemnych zaułków, jakby czekali w ukryciu, patrząc.
+Z ciemności wyskoczyło kilku kolejnych z mieczami u pasa; najwyraźniej obserwowali wszystko z ukrycia.
 
-"N-no, ja..."  
-"A co to za gnida?! Nie mogliście znieść rozkazów, co? Sprowadziliście ludzi, by osłaniali wam tyłki?!"
+“T-to dlatego, że…”  
+“A to co za jedni?! Nie chciało ci się nas słuchać, to sprowadziłeś ludzi?!”
 
-Stara kobieta i jej syn stali wryci w miejscu, strach i zmieszanie malowały się na twarzach. Widząc ich, Kim w bambusowym kapeluszu wtrącił się.
+Kiedy stara matka i syn stali oniemiali, do rozmowy wtrącił się niby mimochodem Kim w Kapeluszu.
 
-"Jestem tylko nieszkodliwym przechodniem..."  
-"Lecz wasze krzywe i złe usposobienie zatrzymały moje stopy — a teraz muszę jeszcze porozprawiać."
+“Ależ skąd, ja tylko przechodziłem.”  
+“Ale tak małostkowo i paskudnie się zachowujecie, że musiałem przystanąć i coś powiedzieć.”
 
-"Krzywe...? Łajdaku, jak śmiesz spoglądać z góry na naszą szlachetną sprawę?!"  
-"Jeśli człowiek opuściłby dom i nazwałby siebie Rodem Ostrza, musi opróżnić swój spichlerz do ostatniego ziarna ryżu dla mniej szczęśliwych!"  
-"Nasz Mentor weźmie to, co zebraliśmy, i sprawi, że zostanie sprawiedliwie podzielone między potrzebujących!"
+“Małostkowo…? Ty draniu, za co ty masz naszą wielką sprawę…!”  
+“Każdy z Rodu Ostrza zaraz po wstąpieniu musi wynieść całe zboże z domu, który opuścił, i rozdać je bardziej potrzebującym!”  
+“Kiedy oddamy to zboże naszemu przywódcy, on wkrótce rozdzieli je między potrzebujących…”
 
-"Oh? Aż tak?"  
-"Zlecenie od tego tak zwanego Mentora Rodu Ostrza, co?"
+“Ha. Doprawdy?”  
+“Tak wam kazał ten cały przywódca Rodu Ostrza?”
 
-"Wątpicie w nas?!"
+“Pewnie, że…”
 
-"Aeng-du, sądzę, że słyszę o tym pierwszy raz. Masz jakieś wspomnienie?"  
-"Żadne, Mentorze. To bezsensowne szczekanie psów nie porusza mojej pamięci — choć na ulicy mówi się o łobuzach i łotrach, którzy przywłaszczyli sobie imię Rodu Ostrza dla rozbojów."
+“Aeng-du, ja chyba słyszę o tym pierwszy raz. A ty coś takiego pamiętasz?”  
+“Takiego psiego szczekania nie pamiętam, ale pamiętam pogłoski o hołocie, która podaje się za Ród Ostrza, a uprawia zwykły rozbój, Przywódco.”
 
-"...Każdy, kto podniósł klingę, może nazywać siebie Rodem Ostrza, tak."  
-"Lecz widok ich używania mojego imienia jako pretekstu do tej żałosnej interesowności, to... trochę gryzie."  
-"A gdy pomyślę, że przywłaszczyli sobie imię, które nosili moi towarzysze, którzy szli przy mnie i dzielili mój cel, ci, których ściąłem... To... *to* doprowadza mnie do szału jeszcze bardziej."
+“…Niech sobie każdy, kto chwyci za miecz, nazywa się Rodem Ostrza, to akurat prawda.”  
+“Ale jak ktoś wyciera sobie mną gębę i wyczynia takie żałosne rzeczy, to robi mi się trochę… niemiło.”  
+“A jeszcze bardziej mnie wkurza myśl, że noszą to samo miano co przyjaciele, którzy dzielili ze mną cel… i których ściąłem.”
 
-Kim w bambusowym kapeluszu dobył miecza jednym płynnym ruchem i wymierzył w nich ostrze.
+Kim w Kapeluszu jednym ruchem dobył miecza i wymierzył w nich ostrze.
 
 *Walka po porażce:*
 

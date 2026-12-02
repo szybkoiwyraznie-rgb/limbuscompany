@@ -575,32 +575,32 @@ Moneta 3: [Przy Trafieniu] nakłada 1 [Gwóźdź]
 
 ## Kwestie E.G.O
 
-- **Aktywacja E.G.O:** Ta odyseja miała swój cel…
-- **Aktywacja E.G.O:** Jeśli tym celem jest zwycięstwo…
-- **Aktywacja E.G.O:** Karma znajdzie do ciebie drogę i osiadnie ci na głowie.
-- **Aktywacja E.G.O:** Nie potrzebuję... żadnej bezsensownej uwagi!
-- **Aktywacja E.G.O:** Upcham twoją daremną furię w tym worze na podarki... i ciskam ci ją prosto w twarz.
-- **Aktywacja E.G.O:** Jak nędznie... Czyż mam zająć się tym osobiście?
-- **Aktywacja E.G.O:** Nie odwracaj oczu ani na chwilę, byś nie utknął w wiecznym błądzeniu.
-- **Aktywacja E.G.O:** Naprawdę masz rację; to magiczna kula, która nigdy nie chybi.
-- **Aktywacja E.G.O:** Moja kula niezmiennie leci w tym samym kierunku, jej trajektoria przeznaczona. Nie ma przypadków.
-- **Aktywacja E.G.O:** Nie ma powrotu, skoro tak daleko zaszłam, wystrzeliwując tę kulę. Nawet jeśli ta droga, którą idę, to nieuchronna ścieżka do piekieł.
-- **Aktywacja E.G.O:** Nie szukaj mojej łaski, bo jedynie spustoszenie czeka tych, którzy stają mi na drodze.
-- **Aktywacja E.G.O:** Trwaj niezachwianie. Zamilcz wszystko, co stanie przed tobą. Podążaj za horyzontem lądu.
-- **Aktywacja E.G.O:** Rozpaczające serce spłonęło na czarno, by już nie zblednąć. Jedynie ścinający chłód wypełnia wnętrze.
-- **Aktywacja E.G.O:** Choć szukałam rozpaczy, trajektoria kuli... ...jest przesądzona!
-- **Aktywacja E.G.O:** ... No więc nie zaufałeś. Mówiłam, że wydam nożyczki!
-- **Korozja E.G.O:** Jeszcze tylko odrobinę…
-- **Korozja E.G.O:** Zamilknij… Tak, jakby cierpienia nigdy nie było…
-- **Korozja E.G.O:** Nie—odchodź od mnie tym razem...
-- **Korozja E.G.O:** Nawet płaczące, marudzące dzieci... dostały podarki...!
-- **Korozja E.G.O:** Ośmielasz się... podważać mój autorytet?!
-- **Korozja E.G.O:** Nie ma go tam... ani za żadnymi z tych drzwi... Mój szlak tkwi w cieniu... mój szlak jest...!
-- **Korozja E.G.O:** Wystrzelono kulę — magiczną kulę, która nigdy nie chybi.
-- **Korozja E.G.O:** Przyjmij ten los, bo lot tej kuli zawsze trafi celnie.
-- **Korozja E.G.O:** Odkąd ta kula jest w moim posiadaniu, ogarnia mnie skrajne poczucie wszechmocy.
-- **Korozja E.G.O:** Ani sprawiedliwości, ani zła. Jedynie palec, który naciska spust.
-- **Korozja E.G.O:** Trwaj niezmienna. Podążaj za horyzontem morza; przepleć kulę przez wszystkie.
-- **Korozja E.G.O:** Na końcu drogi zostanę sama w tym piekle.
-- **Korozja E.G.O:** Choć może zabraknie mi woli, by iść naprzód... ...rozpędu kuli nie da się zatrzymać.
-- **Korozja E.G.O:** Nożyczki biją kamień. Tichihi! To znaczy, że przegrywasz!
+- **Aktywacja E.G.O:** Podróż miała swój cel…
+- **Aktywacja E.G.O:** Jeśli to dla zwycięstwa…
+- **Aktywacja E.G.O:** Cała karma powróci i spadnie ci na głowę.
+- **Aktywacja E.G.O:** Obejdzie się… bez zbędnej troski!
+- **Aktywacja E.G.O:** Zapakuję twój marny gniew… i obrzucę cię tym prezentem.
+- **Aktywacja E.G.O:** Nużące… Czyżbym musiała zająć się tym osobiście?
+- **Aktywacja E.G.O:** Nie odrywaj wzroku. Jeśli przegapisz choć chwilę, będziesz błądzić wiecznie.
+- **Aktywacja E.G.O:** Rzeczywiście, jak mówiłeś. Zaczarowana kula, która trafi każdego.
+- **Aktywacja E.G.O:** Moja kula zawsze leci w to samo miejsce. Nieuchronnie. Bez krzty przypadku.
+- **Aktywacja E.G.O:** Skoro strzeliłam aż tutaj, nie ma odwrotu. Nawet jeśli po pociągnięciu spustu dotrę tylko do piekła.
+- **Aktywacja E.G.O:** Nie proś mnie o litość. Przede mną nie zostanie nic.
+- **Aktywacja E.G.O:** Bez wahania. Ucisz wszystko, co staje na drodze, i ruszaj wzdłuż lądowego horyzontu.
+- **Aktywacja E.G.O:** Zrozpaczone serce płonie na czarno, a jednak nie znika. Tylko wzbiera przenikliwym chłodem.
+- **Aktywacja E.G.O:** Choćbym pragnęła rozpaczy, cel kuli… jest przesądzony!
+- **Aktywacja E.G.O:** …Nie uwierzyłeś. Przecież wyraźnie mówiłam, że pokażę nożyce!
+- **Korozja E.G.O:** Jeszcze trochę…
+- **Korozja E.G.O:** Ucichnij… jakby od początku nie było żadnej udręki…
+- **Korozja E.G.O:** Tym razem… nie odchodź…
+- **Korozja E.G.O:** Nawet płaczące dzieci… dostały prezenty…!
+- **Korozja E.G.O:** Śmiesz… podważać moją władzę?!
+- **Korozja E.G.O:** Którekolwiek drzwi otworzę… nie widać… drogi… mojej drogi…!
+- **Korozja E.G.O:** Wystrzelono zaczarowaną kulę, która trafi każdego.
+- **Korozja E.G.O:** Przyjmij swój los. Ta kula nie chybi.
+- **Korozja E.G.O:** Mając tę kulę, czułam, że mogę wszystko.
+- **Korozja E.G.O:** Bez sprawiedliwości i bez złej woli. Po prostu strzelać, jak popadnie.
+- **Korozja E.G.O:** Bez żadnej zmiany. Wzdłuż morskiego horyzontu przeszyć wszystkich.
+- **Korozja E.G.O:** W końcu zostanę w tym piekle sama.
+- **Korozja E.G.O:** Choćbym nie miała woli, by iść naprzód, kula… leci naprzód. Na zawsze.
+- **Korozja E.G.O:** Nożyce biją kamień. Hi, hi. Więc ty. Przegrałeś!

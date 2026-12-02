@@ -1,196 +1,164 @@
 {
   "entries": {
     "dataList[id=announcer_advatk_attr_33_1].dlg": {
-      "pl": "- Widzisz? To proste. Sprawdź Dziennik Obserwacji, zobacz, na co są słabe, i atakuj tym.\n- Zdaje się, że przeczytano Dziennik Obserwacji. Dobra robota.",
+      "pl": "- Widzisz, to nietrudne. Wystarczy atakować zgodnie z typem z dziennika obserwacji.\n- Chyba dobrze przeczytaliście dziennik obserwacji. Świetnie.",
       "kr_sha256": "ec63d2d6e68b41ad94917a353985b339592832ff77fee558790c9dec0dd30c1d",
-      "en_sha256": "e3426bc948336c5f131e0bf82d30a0ce75d1f3a6936b2c5fa80677dcc0785866",
-      "origin": "ai"
+      "en_sha256": "e3426bc948336c5f131e0bf82d30a0ce75d1f3a6936b2c5fa80677dcc0785866"
     },
     "dataList[id=announcer_advatk_physical_33_1].dlg": {
-      "pl": "- Dobrze. To była odpowiednia forma ataku dla stojącego celu tłumienia. Dobra robota.\n- Tiphereth? Nie trzeba ich chwalić za robienie minimum.",
+      "pl": "- Tak. Prawidłowy atak na ten obiekt do stłumienia. Dobra robota.\n- Tiphereth? Nie trzeba ich chwalić za coś oczywistego.",
       "kr_sha256": "d035ee3722366edd056d898bc06dbff307f5a0d85a5bbd13feb478f4ae711cf0",
-      "en_sha256": "270035a08b40876702b0099a03e4494ccd8b51cafb2517bc9c9f24c220bd41ba",
-      "origin": "ai"
+      "en_sha256": "270035a08b40876702b0099a03e4494ccd8b51cafb2517bc9c9f24c220bd41ba"
     },
     "dataList[id=announcer_ally_adv_33_1].dlg": {
-      "pl": "- Tłumienie idzie dobrze. Powinno udać się ogarnąć wszystko z powrotem, zanim powstałaby wielka strata.\n- Cieszę się, że nie musimy się tym teraz martwić. Dobra robota.",
+      "pl": "- Tłumienie idzie dobrze. Tak dalej, a wszystko się ustabilizuje, zanim poniesiemy duże straty.\n- Dobrze, że nie trzeba się martwić. Dobra robota.",
       "kr_sha256": "fef08420fad72b0d75d8fd15a8fdd9fc1c53f3114086549e8c4f92e684e34b8b",
-      "en_sha256": "550c9a977d55fc23a6456c26c03646e5417604b2cdb9bb4f11bc740df4a325ef",
-      "origin": "ai"
+      "en_sha256": "550c9a977d55fc23a6456c26c03646e5417604b2cdb9bb4f11bc740df4a325ef"
     },
     "dataList[id=announcer_ally_advex_33_1].dlg": {
-      "pl": "- ... Jak? Sądziłam, że to będzie kolejne całkowite niepowodzenie...\n- Powiedziałem, że dadzą radę. Po prostu spłacają naszą wiarę sukcesem.\n- Nie, ja—\n- Wciąż próbowali i nigdy się nie poddali. A to jest tego rezultat, prawda?",
+      "pl": "- …Jak? Byłam pewna, że tym razem to koniec…\n- Mówiłem, że dadzą radę. Spisali się tak, jak w nich wierzyliśmy.\n- Nie, ja…\n- Nie poddali się i dali z siebie wszystko. To chyba właśnie tego wynik?",
       "kr_sha256": "223b72f872c3e12f11c74d7be547830d15d3443343e91648e1c6180e7f5b996a",
-      "en_sha256": "00b9c8e916e1bfe6fd735c3b0954f5df6ebde3f8d0a9aa521c9ff681b107052d",
-      "origin": "ai"
+      "en_sha256": "00b9c8e916e1bfe6fd735c3b0954f5df6ebde3f8d0a9aa521c9ff681b107052d"
     },
     "dataList[id=announcer_ally_break_33_1].dlg": {
-      "pl": "Jeden z pracowników zdaje się źle się czuć. Wciąż jest czas go ratować, jeśli poświęcicie mu uwagę teraz.",
+      "pl": "Jeden pracownik nie wygląda najlepiej. Jeśli szybko się nim zajmiesz, jeszcze dojdzie do siebie.",
       "kr_sha256": "475dc5eb76d67913d76b86b3f4444d16a94ad7c9197aefc08658cab5556df1c0",
-      "en_sha256": "e15dc11941925d929b61f3f9bbfd8b326aae396794c666404a7f327431b50113",
-      "origin": "ai"
+      "en_sha256": "e15dc11941925d929b61f3f9bbfd8b326aae396794c666404a7f327431b50113"
     },
     "dataList[id=announcer_ally_dead_33_1].dlg": {
-      "pl": "- Nie spodziewałam się, że będziecie lepsi od Górnych Sephirot... Mogliście ich uratować, gdybyście poświęcili im więcej uwagi.\n- Patrzenie na takie wydarzenia bardzo mnie martwi.",
+      "pl": "- Jesteś beznadziejniejszy niż góra… Gdybyś bardziej uważał, nic takiego by się nie stało.\n- Za każdym razem, gdy to widzę, jest mi strasznie przykro.",
       "kr_sha256": "8ff9157c85db48cbcf7e14429c2a5d8680879575c6e14b139cded9fb324601ba",
-      "en_sha256": "e0d7fc61a9f0b86c42740cacb8966cd90cef25cc196638f6ba65b0ef0885a8ec",
-      "origin": "ai"
+      "en_sha256": "e0d7fc61a9f0b86c42740cacb8966cd90cef25cc196638f6ba65b0ef0885a8ec"
     },
     "dataList[id=announcer_ally_specialbuff_33_1].dlg": {
-      "pl": "- Wszyscy są znacznie bardziej zmotywowani niż zwykle. To rzadki nastrój tutaj, więc rozgrzewa.\n- Może po prostu niepotrzebnie się ekscytują. Niewiele to szkodzi.",
+      "pl": "- Wszyscy są bardziej zmotywowani niż zwykle. Taki nastrój to rzadkość, aż się serce rwie.\n- Może się po prostu bez powodu podekscytowali. No, to też nic złego.",
       "kr_sha256": "baf37ac1835f1a804b7945c3c3b00c8f7bdde5943f50f3790d4802e6e8b199d8",
-      "en_sha256": "87d5e4458c0b30bdbee6c20e7de11e6f01c5e282882e3a676bf43470bc0046c4",
-      "origin": "ai"
+      "en_sha256": "87d5e4458c0b30bdbee6c20e7de11e6f01c5e282882e3a676bf43470bc0046c4"
     },
     "dataList[id=announcer_ally_specialdebuff_33_1].dlg": {
-      "pl": "- Pracownicy nie wyglądają zbyt radośnie. Coś się stało, Tiphereth?\n- ... Skąd mam wiedzieć? «Pracownicy nie wyglądają zbyt radośnie» to tu w zasadzie zwykły dzień pracy.\n- Mm... To prawda.",
+      "pl": "- Pracownicy nie mają dobrych min. Coś się stało, Tiphereth?\n- …A skąd mam wiedzieć? Zły nastrój wśród pracowników to przecież nic nowego.\n- Hm… W sumie racja.",
       "kr_sha256": "6c72aa069274dbc24d791b37042a4ebeaff72789f40c2e16d41872ff7d5591f4",
-      "en_sha256": "4b55cba461f532427c6bb3710cf072cc9dfa1f87b995a946b0f805727b3b6150",
-      "origin": "ai"
+      "en_sha256": "4b55cba461f532427c6bb3710cf072cc9dfa1f87b995a946b0f805727b3b6150"
     },
     "dataList[id=announcer_battle_defeat_33_1].dlg": {
-      "pl": "- To ja powinienem dowodzić pracownikami... Centralny Departament... już nie istnieje...\n- Nie smuć się. Następnym razem stanie się coś dobrego.",
+      "pl": "- Powinnam była sama dowodzić pracownikami… Wszyscy zginęli…\n- Nie smuć się. Następnym razem będzie lepiej.",
       "kr_sha256": "6dc46b4b24b5fc8815a41bfe0e1f321e1a78557eb42fc9c5e89fac48ea6ad2ce",
-      "en_sha256": "068577e491023c9a3fd9a69e25174992241b8ce96b060966ba631191fe041e31",
-      "origin": "ai"
+      "en_sha256": "068577e491023c9a3fd9a69e25174992241b8ce96b060966ba631191fe041e31"
     },
     "dataList[id=announcer_battle_win_33_1].dlg": {
-      "pl": "- Tłumienie zakończone. Wszystko nareszcie wraca tu do normy.\n- Dobra robota, wszyscy. Ty też, Tiphereth.\n- Uf... Chciałabym, by kiedyś i dla nas wszystko się skończyło.\n- Wtedy będziemy wyczekiwać odpoczynku, śpiewając pieśń naszej ojczyzny.",
+      "pl": "- Firma wreszcie wróciła do normy. To tłumienie skończone.\n- Wszyscy się namęczyliście. Ty też, Tiphereth.\n- Uff… Oby i dla nas kiedyś wszystko się skończyło.\n- Wtedy będziemy czekać na odpoczynek i śpiewać piosenkę z rodzinnych stron.",
       "kr_sha256": "e6448fb1f0683b597d5a658ff5b34ddcd5ac87012536337343c84a63f5eeab8e",
-      "en_sha256": "76f287e8c62249b2da35cec5236dad36990d91ea973c2dea04fed59163395db0",
-      "origin": "ai"
+      "en_sha256": "76f287e8c62249b2da35cec5236dad36990d91ea973c2dea04fed59163395db0"
     },
     "dataList[id=announcer_cheer_33_1].dlg": {
-      "pl": "- Mówi Centralne Dowództwo.\n- Rozpoczynamy tłumienie. Wiem, że robimy to cały czas, ale nie zapomnijcie zachować czujności.\n- Wiem, że wszyscy dacie z siebie wszystko.",
+      "pl": "- Tu Centrala, przekazuję.\n- Zaczynamy tłumienie. Robimy to co dzień, ale macie się przykładać, jasne?\n- Wierzę, że dacie z siebie wszystko.",
       "kr_sha256": "aa514f9fd5bed6ef19ed27d694878591890b09658da1a79d94cb48e6a25c51e1",
-      "en_sha256": "ff17ae0cbf35422822c287668a01d1914835fd30930a541b507744c87bbec676",
-      "origin": "ai"
+      "en_sha256": "ff17ae0cbf35422822c287668a01d1914835fd30930a541b507744c87bbec676"
     },
     "dataList[id=announcer_cheer_33_2].dlg": {
-      "pl": "- Wiem, że wszystkim się uda. Jak zawsze.\n- I możecie też zawieść. Jak zawsze.",
+      "pl": "- Poradzicie sobie. Jak zawsze.\n- Możecie też zawalić. Jak zawsze.",
       "kr_sha256": "88b0ab799372796cec711a73fb6a0e678043d479216585ee0709ba85aa27786a",
-      "en_sha256": "dd0679f0ab58e0cf957a4684652a9ea2b7b40237597debda1617676a89b8eeb8",
-      "origin": "ai"
+      "en_sha256": "dd0679f0ab58e0cf957a4684652a9ea2b7b40237597debda1617676a89b8eeb8"
     },
     "dataList[id=announcer_danger_33_1].dlg": {
-      "pl": "- To prawie jak pozostał tylko jeden słupek Licznika Qliphoth... dla trzech osobnych jednostek izolacyjnych naraz...\n- Nie martw się zbytnio, Tiphereth. Zdołali doprowadzić nas tak daleko, więc jestem pewien, że na końcu także podejmą właściwą decyzję.",
+      "pl": "- Czuję się, jakby licznik Qliphoth stał na jedynce. I to w co najmniej trzech izolatkach naraz…\n- Nie martw się tak, Tiphereth. Skoro doprowadził nas aż tutaj, na koniec też na pewno dobrze wybierze.",
       "kr_sha256": "faa1ec2cbdaabf99cb07af483c22ea5528910cc2ee05297f97be7f6af27f7077",
-      "en_sha256": "851b699867f818e4c245dd6b739618e46c599ead5e1e3bb190052eb4f0129795",
-      "origin": "ai"
+      "en_sha256": "851b699867f818e4c245dd6b739618e46c599ead5e1e3bb190052eb4f0129795"
     },
     "dataList[id=announcer_disadvatk_attr_33_1].dlg": {
-      "pl": "- Czy w ogóle trzymacie otwarte oczy? Nie złapaliście „Syndromu Górnych Warstw” albo coś?\n- Wszystko w porządku. Teraz już wiecie, że ten typ wymaga innego rodzaju ataku.\n- ... Haah. Tylko spróbujcie jeszcze raz popełnić ten sam błąd.",
+      "pl": "- Masz w ogóle otwarte oczy? Nie złapałeś czasem syndromu Górnej Warstwy?\n- Nic się nie stało. Teraz już wiecie, że na ten typ trzeba innego ataku.\n- …Haa. Spróbuj tylko zrobić to samo następnym razem.",
       "kr_sha256": "0dc9bf511f236a2a749c24955b9595559b936476de8770853c57ea41303b05b9",
-      "en_sha256": "0c9e1ac94a3c2379ddcaaedc8ad10b9060d952604b40f3075e8ebb5b0d4c3241",
-      "origin": "ai"
+      "en_sha256": "0c9e1ac94a3c2379ddcaaedc8ad10b9060d952604b40f3075e8ebb5b0d4c3241"
     },
     "dataList[id=announcer_disadvatk_physical_33_1].dlg": {
-      "pl": "- To... nie zdaje się być właściwym podejściem.\n- Nie, Tiphereth. Pomyślcie. Może celowali celowo w część, która jest na to odporna. No bo jaki debil robiłby coś takiego?",
+      "pl": "- Taki… sposób chyba nie jest właściwy.\n- Nie, Tiphereth. Pomyśl. Może celowo uderzają w odporną część. Który głupek zrobiłby to niechcący?",
       "kr_sha256": "af9dcbeb05d4c936106eba0ac01c6d07009f45e20f970236e6021ce00fe56c62",
-      "en_sha256": "5a2c298fe032044d98fffabae0a61b24588f19865de47b534ba318c6af02fd10",
-      "origin": "ai"
+      "en_sha256": "5a2c298fe032044d98fffabae0a61b24588f19865de47b534ba318c6af02fd10"
     },
     "dataList[id=announcer_enemy_adv_33_1].dlg": {
-      "pl": "- ... Coś czułam. Obijaliście się, jak tylko oderwałam wzrok, prawda?\n- Trzecie Ostrzeżenie wkrótce zabrzmi. Odwrócenie tego może być trochę... trudne.\n- Byłam głupia, że zaufałam...\n- Nie słuchajcie Tiphereth. Uciekajcie pod ziemię. Mhm, tak trzeba.",
+      "pl": "- …Tak myślałam. Obijałeś się, jak tylko odwróciłam wzrok, co?\n- Zaraz może zawyć trzeci alarm. Odkręcić tego… już się nie da.\n- Byłam głupia, że ci zaufałam…\n- Nie przejmuj się tym, co mówi Tiphereth. Uciekaj do podziemi. Tak, musisz.",
       "kr_sha256": "79f70718e3cfa935b263e5dcb753c21d8a252ef89a1e6ddc6f51e9fbbd11c4c1",
-      "en_sha256": "d566c5c9b71dec782fe6a99654c9763895d220ec8374cb3e50599c7661e884c0",
-      "origin": "ai"
+      "en_sha256": "d566c5c9b71dec782fe6a99654c9763895d220ec8374cb3e50599c7661e884c0"
     },
     "dataList[id=announcer_enemy_break_33_1].dlg": {
-      "pl": "Świetnie. To ułatwi nam tłumienie tej jednostki. Tylko spróbujcie wykonać coś głupiego, jak zmarnowanie tej okazji, dobrze?",
+      "pl": "Dobrze. Teraz tłumienie pójdzie łatwiej. Chyba nie zrobisz czegoś tak głupiego jak przegapienie okazji?",
       "kr_sha256": "4ded313baa35b7288ddb96894646c2856109c9230691eaa82397d9d33b871c60",
-      "en_sha256": "7760c2487c1bfe95193ebbb9de3870fc1be9314e03f1b63c85da7409d215d685",
-      "origin": "ai"
+      "en_sha256": "7760c2487c1bfe95193ebbb9de3870fc1be9314e03f1b63c85da7409d215d685"
     },
     "dataList[id=announcer_enemy_destroy_33_1].dlg": {
-      "pl": "- Pocięli ją na dwa kawałki. Nie powinna już tak łatwo się poruszać.\n- My też jesteśmy dwoma kawałkami, ale nie mamy żadnego problemu z poruszaniem. Prawda?\n- Prawda. Powiedzmy po prostu, że jesteśmy wyjątkami od reguły.",
+      "pl": "- Rozpadł się na dwie części. Teraz nie będzie mógł się normalnie ruszać.\n- My też jesteśmy w dwóch częściach, a ruszamy się dobrze, nie?\n- No tak. Powiedzmy, że jesteśmy wyjątkiem.",
       "kr_sha256": "4e1d59a0329cb339ed6c4b5c3026f49fe420c3206f4503426f527caed32e5644",
-      "en_sha256": "3deedf6c065e9a7c37711e181d2fda89d2588e6344bd4977c518da9d84195e92",
-      "origin": "ai"
+      "en_sha256": "3deedf6c065e9a7c37711e181d2fda89d2588e6344bd4977c518da9d84195e92"
     },
     "dataList[id=announcer_enemy_destroy_33_2].dlg": {
-      "pl": "- Cel tłumienia, który zniszczyliście, wciąż nie odzyskuje formy.\n- Czemu mówisz o tym, jakby to była zła rzecz, Tiphereth?\n- To nie jest zła rzecz. Po prostu mówię im, co się dzieje.",
+      "pl": "- Obiekt do stłumienia, który rozbiliście, wciąż się nie odbudował.\n- Czemu mówisz to tak, jakby zrobili coś złego, Tiphereth?\n- Nie, mówię tylko, jak jest.",
       "kr_sha256": "c76068d9bf91d08c3b336ca125ba841de786f6395dba3506c063975e5c1efc73",
-      "en_sha256": "8c373561640315674c6ce47b552963de74fb546f2953c859fb64994cd56e3b44",
-      "origin": "ai"
+      "en_sha256": "8c373561640315674c6ce47b552963de74fb546f2953c859fb64994cd56e3b44"
     },
     "dataList[id=announcer_enemy_specialbuff_33_1].dlg": {
-      "pl": "- Co...? Czy jakaś Anomalia się uwolniła? Cel tłumienia stał się silniejszy.\n- Nie mamy dostępu do takich informacji. Zapytam pozostałych Sephirot.",
+      "pl": "- Co jest…? Uciekła jakaś Anomalia? Obiekt do stłumienia nagle się wzmocnił.\n- Nie mamy teraz takich informacji. Zapytam innych Sephirot.",
       "kr_sha256": "970b53fba7c4fa123000d377bc5a4ad7bf1bd2b7c68c873508e141ce04ee969b",
-      "en_sha256": "3528b0acf16cbb6764ccd753ee0160a98ddf7f23f699d05fa6a036b10e52cd9c",
-      "origin": "ai"
+      "en_sha256": "3528b0acf16cbb6764ccd753ee0160a98ddf7f23f699d05fa6a036b10e52cd9c"
     },
     "dataList[id=announcer_enemy_specialdebuff_33_1].dlg": {
-      "pl": "- Hm...? Czy wystrzelił pocisk?\n- Zespół Dyscyplinarny ostatnio badał technologię zwaną Polem Interferencji Qliphoth.\n- To od tego taki efekt...? Cóż, cokolwiek to było, zrobiło robotę.",
+      "pl": "- Hm…? Wystrzelili jakiś pocisk?\n- Niedawno Zespół Dyscyplinarny badał coś, co nazywa się polem interferencji Qliphoth.\n- Czy to tak działało… W każdym razie tłumienie na pewno jest łatwiejsze.",
       "kr_sha256": "e551a65b4e677772fe5aadc82b8e1fd9dcc7c3505c11b4e9a2bea4c4e7cec925",
-      "en_sha256": "a17dddd2c9a602c5075c99281f5e3d0eff343d259ca5c7a213646f7aaef8a7d3",
-      "origin": "ai"
+      "en_sha256": "a17dddd2c9a602c5075c99281f5e3d0eff343d259ca5c7a213646f7aaef8a7d3"
     },
     "dataList[id=announcer_enemy_specialgimmick_33_1].dlg": {
-      "pl": "Ah... to właściwie wygląda dość skomplikowanie. Będę szczera: to dla mnie też trochę trudne. Zrozumiem, jeśli nie damy rady.",
+      "pl": "Ach… To jest trochę skomplikowane. Powiem szczerze. Dla mnie to trudne. Zrozumiem, jeśli sobie nie poradzicie.",
       "kr_sha256": "81668fc1441cf2695b310f6da28159153cd0d21f859df3e6fbd0e9699be25251",
-      "en_sha256": "01f51a5c4a4ee787b57d1bc09b471141656ef3ea61fdf6bfd3dd871b2a8e8a9e",
-      "origin": "ai"
+      "en_sha256": "01f51a5c4a4ee787b57d1bc09b471141656ef3ea61fdf6bfd3dd871b2a8e8a9e"
     },
     "dataList[id=announcer_enemy_specialskill_33_1].dlg": {
-      "pl": "- Mówi Tiphereth. Za chwilę uderzy coś potwornie potężnego.\n- Powinniście zminimalizować straty, o ile wczytaliście się w cel tłumienia.",
+      "pl": "- Tu Tiphereth, przekazuję. Zaraz uderzy potężny atak.\n- Jeśli dobrze znacie obiekt do stłumienia, straty będą minimalne.",
       "kr_sha256": "e221e26a048c0daa4f1ad394776b50be23f26a6c513a5e1bc89413f0b33aec51",
-      "en_sha256": "54a2b5c15fe0da3b4153d693eedb2db87a93d2b857e31a40aaa3153467619c6a",
-      "origin": "ai"
+      "en_sha256": "54a2b5c15fe0da3b4153d693eedb2db87a93d2b857e31a40aaa3153467619c6a"
     },
     "dataList[id=announcer_equip_33_1].dlg": {
-      "pl": "- Hej. Jestem Tiphereth!\n- Miło cię poznać. Ja też jestem Tiphereth.\n- Tylko spróbuj się obijać — skupcie się na tłumieniu.\n- Oczywiście, że dacie radę.",
+      "pl": "- Cześć, jestem Tiphereth!\n- Miło mi, ja też jestem Tiphereth.\n- Nie obijać się, tłumić porządnie.\n- Choć pewnie i tak dobrze wam pójdzie.",
       "kr_sha256": "1acf0a751a63429ec16baa81a7cf9792c16c5551f47a6ade6cc5b3f5860e015d",
-      "en_sha256": "b76019544c9f947dc201d9d1b4c9c683bc30d1b8f133108cee82a178a06bd007",
-      "origin": "ai"
+      "en_sha256": "b76019544c9f947dc201d9d1b4c9c683bc30d1b8f133108cee82a178a06bd007"
     },
     "dataList[id=announcer_killenemy_33_1].dlg": {
-      "pl": "- Jedna przeszkoda za nami. Radzicie sobie dobrze, tak jak myślałem.\n- Słyszeliście, prawda? To wasza dzienna racja komplementów. Poza tym walka jeszcze się nie skończyła.",
+      "pl": "- Najgorsze chyba minęło. Spisujecie się tak, jak się spodziewałem.\n- Słyszeliście pochwałę? Drugiej nie będzie. Jeszcze się nie skończyło.",
       "kr_sha256": "8124914dd833cfc4aebb353cedd8912e7981e2888e46310c382a3ed2f5cdc0e0",
-      "en_sha256": "ebb0321528b94563f1d4df1beb20f7e44ba22814f39bd53a32b17b9d25d79d07",
-      "origin": "ai"
+      "en_sha256": "ebb0321528b94563f1d4df1beb20f7e44ba22814f39bd53a32b17b9d25d79d07"
     },
     "dataList[id=announcer_multikillenemy_33_1].dlg": {
-      "pl": "- Kilka celów tłumienia zostało ściągniętych.\n- Ooh... Muszę przyznać, że to była dobrze wykonana robota.\n- Wygląda, że idzie dobrze. Ale cóż za ulga.\n- Chociaż to minimum, by ktoś chcecy dowodzić rozległym Centralnym Zespołem Dowodzenia.",
+      "pl": "- Stłumiono kilka obiektów naraz.\n- Ooo… Nawet ja muszę za to pochwalić.\n- Najważniejsze, że idzie gładko.\n- Choć żeby zarządzać tak wielką Centralą, taka sprawność to przecież podstawa.",
       "kr_sha256": "03dce5f44c46d669b784fb24022af697895c4a529803803f05171eeab1b1658b",
-      "en_sha256": "82257e69f288138a69942197b12b292ec1b10e7de664e48bfe59ecfdef06c510",
-      "origin": "ai"
+      "en_sha256": "82257e69f288138a69942197b12b292ec1b10e7de664e48bfe59ecfdef06c510"
     },
     "dataList[id=announcer_round_givebigdmg_33_1].dlg": {
-      "pl": "Imponująca skuteczność tłumienia. Zdaje mi się, że to mogło ustanowić rekord.",
+      "pl": "Tłumienie poszło świetnie. To chyba rekordowe obrażenia.",
       "kr_sha256": "6599ffe3c48a5ec44bbc701b5b5f88b311bd3a44f073b4ae0c4abaed422baf12",
-      "en_sha256": "eb1d24acbe0d3a00efaa99162dd410ce6d6cfe2e679a3c565f901d21e4736079",
-      "origin": "ai"
+      "en_sha256": "eb1d24acbe0d3a00efaa99162dd410ce6d6cfe2e679a3c565f901d21e4736079"
     },
     "dataList[id=announcer_round_givebigdmg_33_2].dlg": {
-      "pl": "- Co to za liczby...?\n- Liczba obrażeń, którą jeden z pracowników zadał celowi tłumienia jednym ciosem.\n- Zaraz, serio? Czemu nie mianowano tego pracownika na Kapitana?",
+      "pl": "- Co to za liczby…\n- Tyle obrażeń jeden pracownik zadał obiektowi do stłumienia jednym ciosem.\n- Zaraz… serio? Czemu nie zrobili go kapitanem działu?",
       "kr_sha256": "af11e87bbd42a6dc18aacac24b67b801f698b1da53349c5503cc30d9adf6e58d",
-      "en_sha256": "75fa8f227155bd651a51f6ffc21c14d78b35213aea8f7cd25affdeb71bd8f9a4",
-      "origin": "ai"
+      "en_sha256": "75fa8f227155bd651a51f6ffc21c14d78b35213aea8f7cd25affdeb71bd8f9a4"
     },
     "dataList[id=announcer_round_takebigdmg_33_1].dlg": {
-      "pl": "- Otrząśnij się! Jeden z pracowników prawie nie żyje!\n- Zajmijmy się tym, zanim wymknie się spod kontroli.",
+      "pl": "- Ocknij się wreszcie! Pracownik jest już ledwo żywy!\n- …Lepiej szybko to opanować, zanim zrobi się gorzej.",
       "kr_sha256": "76bc6a4e2a7ec9ef1723e74784b253bb0a2416520f9c68b9f1b84e17d9997ca9",
-      "en_sha256": "52e93bf5cfa4a0866d539bf61ac55d6d6c7f0f48a5ab80027d4cf6a08c098305",
-      "origin": "ai"
+      "en_sha256": "52e93bf5cfa4a0866d539bf61ac55d6d6c7f0f48a5ab80027d4cf6a08c098305"
     },
     "dataList[id=announcer_round_takebigdmg_33_2].dlg": {
-      "pl": "- Dobra, zrozumiano. ... Tiphereth, Regenerator uzyskał zgodę na użycie.\n- Tak, jasne. Dobrze, zaprowadźcie tego pracownika do lobby z Regeneratorem. Szybko!",
+      "pl": "- Tak, rozumiem. …Tiphereth, włączą regenerator.\n- Dobra, jasne. No już. Szybko zanieście tego pracownika do holu z regeneratorem. Szybko!",
       "kr_sha256": "dbb37727d286e40eb7d273b993a145a995f3dafb059e36c2bf3de3361f6d34f9",
-      "en_sha256": "65c66b32f00f3f26ece0a4c36fbbe994bbbc9e66fb894f97458a7621eb4f77e7",
-      "origin": "ai"
+      "en_sha256": "65c66b32f00f3f26ece0a4c36fbbe994bbbc9e66fb894f97458a7621eb4f77e7"
     },
     "dataList[id=announcer_specialcheer_33_1].dlg": {
-      "pl": "- Oszalałeś? Popatrz na waszych pracowników — co to za rozkazy im wydawałeś?\n- Uważam, że to zły pomysł, by wciąż wystawiać pracowników na ciągłe niebezpieczeństwo.",
+      "pl": "- Odbiło ci? Coś ty rozkazał, że pracownicy są w takim stanie?\n- Ciągłe wystawianie pracowników na zagrożenie to chyba nie jest dobry pomysł.",
       "kr_sha256": "489d1a29e48cec100f9803eb9aac6fa8c99e85f3765dbe659dcabf01d3f90866",
-      "en_sha256": "d6348bca1177b2f5d4756e338fdf94af747bca96f5d2d5db68c6cef55ce185ef",
-      "origin": "ai"
+      "en_sha256": "d6348bca1177b2f5d4756e338fdf94af747bca96f5d2d5db68c6cef55ce185ef"
     },
     "dataList[id=announcer_specialcheer_33_2].dlg": {
-      "pl": "- Sigh... cóż poradzić? Przecież nie możecie im teraz rozkazać wycofać się.\n- Poszukajmy sposobu na zminimalizowanie strat, zanim skończymy tłumienie.",
+      "pl": "- Ech… Co zrobisz? Nie da się teraz wycofać pracowników.\n- Poszukajmy sposobu, żeby skończyć tłumienie przy jak najmniejszych stratach.",
       "kr_sha256": "9721dbfed3d62fb9ed46a066439f111deade815012ff18c7b2bc2aa890562e45",
-      "en_sha256": "51e135d824d389b0e853dd2a02f68ddfbc9b8eb29e6d6443d50ae18ed58f9cd1",
-      "origin": "ai"
+      "en_sha256": "51e135d824d389b0e853dd2a02f68ddfbc9b8eb29e6d6443d50ae18ed58f9cd1"
     }
   }
 }

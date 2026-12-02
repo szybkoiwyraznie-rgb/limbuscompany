@@ -1,196 +1,164 @@
 {
   "entries": {
     "dataList[id=announcer_advatk_attr_46_1].dlg": {
-      "pl": "Wjedźcie tam z lewej, i— No i mamy! Teraz to dopiero grasz!",
+      "pl": "Tam idziesz w lewo i… o tak! Ogarniasz!",
       "kr_sha256": "585ebb9fc6d09442e8241c331d8b46d32227ad5b17fbf62ad6d1ae4f09694ebc",
-      "en_sha256": "386f8d614a870232bd2ef2a7d58c61efcf2171336081616fb62d3cf83acb8fac",
-      "origin": "ai"
+      "en_sha256": "386f8d614a870232bd2ef2a7d58c61efcf2171336081616fb62d3cf83acb8fac"
     },
     "dataList[id=announcer_advatk_physical_46_1].dlg": {
-      "pl": "Okej, to przedtem było całkiem mocne~",
+      "pl": "To przed chwilą było sztos~",
       "kr_sha256": "c4fb929e60463e96a463ee2fd748bc475090b6876138827ca6a7d7264f2763d2",
-      "en_sha256": "63e8e7acfc2b110f297b3233d6c2ba254714fb87e51343bd64f97a2b854828cb",
-      "origin": "ai"
+      "en_sha256": "63e8e7acfc2b110f297b3233d6c2ba254714fb87e51343bd64f97a2b854828cb"
     },
     "dataList[id=announcer_ally_adv_46_1].dlg": {
-      "pl": "Nierówna bójka bywa całkiem wesoła, gdy się w niej siedzi... a z pozycji widza to jakoś mocno przeciętne.\nRzućcie jakieś kanciaste kwestie albo nakarmcie aurę — wyobraźcie sobie, że jesteście ekipą głównego bohatera, rozumiecie?",
+      "pl": "Myślałam, że walki z kimś z innej ligi są całkiem fajne… ale jak się tylko patrzy, to giga średnio.\nRzućcie chociaż jakimś kozackim tekstem, jak drużyna głównego bohatera w komiksie.",
       "kr_sha256": "1d0b32349fbe7b84a29bdde2d0f46b08f2577f39b1eb97220fd7bb4dd3977f1e",
-      "en_sha256": "789730a5576f86a0cbce9a0454aca7d40a57adc359f581703eac45c54bdebb6b",
-      "origin": "ai"
+      "en_sha256": "789730a5576f86a0cbce9a0454aca7d40a57adc359f581703eac45c54bdebb6b"
     },
     "dataList[id=announcer_ally_advex_46_1].dlg": {
-      "pl": "Wiesz, czasem, gdy dujesz się z falami Fikserów, masz wrażenie, że nie przegrasz, choć jesteś w mniejszości...? Teraz jest właśnie taki vibe. Powiem tylko: to wygląda na wykonalniejsze niż te cyferki z tej puszki.",
+      "pl": "Czasem, jak się człowiek naparza z Fikserami, to choć trochę przegrywa, czuje, że nie przegra…?\nTeraz mam lekko takie wrażenie. To tylko przeczucie, ale wygląda to lepiej niż liczby z tej puszki.",
       "kr_sha256": "378716bb1c39053c2c28a470548ce84fcfa58280b117dd77ec8b7569be6e5f60",
-      "en_sha256": "7b6e09cc495a427ec70614c5dfa1ca5bd46905d3e361da31e06e07b1345fc5d4",
-      "origin": "ai"
+      "en_sha256": "7b6e09cc495a427ec70614c5dfa1ca5bd46905d3e361da31e06e07b1345fc5d4"
     },
     "dataList[id=announcer_ally_break_46_1].dlg": {
-      "pl": "Hah... Wiedziałem, że oberwiecie, gdy zaczęliście się popisywać z przodu. Porządnie się położyć i chwilę odpocząć.",
+      "pl": "Ha. Jak się zaczął popisywać z przodu, wiedziałam, że oberwie. Przystopuj trochę.",
       "kr_sha256": "8846088df41ece4e673099b6a69265c3139e2d5f6dfbdbba856ad755a667f838",
-      "en_sha256": "e768221f23468642e04bffd587af03428b95248fce10a32318355079032b8436",
-      "origin": "ai"
+      "en_sha256": "e768221f23468642e04bffd587af03428b95248fce10a32318355079032b8436"
     },
     "dataList[id=announcer_ally_dead_46_1].dlg": {
-      "pl": "... Yo, oni nie umarli. Po prostu padli i zasnęli. Ktoś ich przesunie w bok, czy co? Blokują mi kamerę, ludzie!",
+      "pl": "…Ten nie zdechł, tylko jak już padł, to sobie śpi? Niech ktoś go sprzątnie, nie? Zasłania mi kamerę.",
       "kr_sha256": "05d57a02f02fb5f33e12cb56086c86aa0df509291513968eb419447a1de46d55",
-      "en_sha256": "b9d681c362e5fd33b0a2997024cbc92c387ed25e8576aa2288018125f61d6d4c",
-      "origin": "ai"
+      "en_sha256": "b9d681c362e5fd33b0a2997024cbc92c387ed25e8576aa2288018125f61d6d4c"
     },
     "dataList[id=announcer_ally_specialbuff_46_1].dlg": {
-      "pl": "Bruh, oni się z wami bawią. Wysoko uważają was za przeciętnych.",
+      "pl": "Chyba mają was za leszczy, co?",
       "kr_sha256": "14571542092ad5cc968842cded7f09e1b7930436645b14311318bd905a9e5eab",
-      "en_sha256": "316432564b4b68a3039bebf51962233a12b2d3beef9156bd8f4e73fc773c723b",
-      "origin": "ai"
+      "en_sha256": "316432564b4b68a3039bebf51962233a12b2d3beef9156bd8f4e73fc773c723b"
     },
     "dataList[id=announcer_ally_specialdebuff_46_1].dlg": {
-      "pl": "Porada od pro — po prostu to strawcie, rozumiecie? ... Ale zanim dojdziemy do podstaw tankowania, musimy najpierw poprawić te wasze garby.",
+      "pl": "Takie coś normalnie przetrzymuje się zwykłym uporem… ale wy najpierw musicie wyprostować szyje i plecy, żeby cokolwiek przetrzymać, nie?",
       "kr_sha256": "d9d7a155f97cb9ded8fe7e5063eca3c3509c910413198f09be84ac21faad58ab",
-      "en_sha256": "d9b65eef45cfda6bc6d1910a7291d164083e059d8eb4708bee5278fac6176561",
-      "origin": "ai"
+      "en_sha256": "d9b65eef45cfda6bc6d1910a7291d164083e059d8eb4708bee5278fac6176561"
     },
     "dataList[id=announcer_battle_defeat_46_1].dlg": {
-      "pl": "... Powiem tylko: wszystko by się ułożyło, gdybyście słuchali mojego „backseatingu”. Po co w ogóle mnie wzywaliście, skoro i tak nie zamierzacie słuchać...? ... Hę? Nie oczekujcie, że badacze będą się ruszać jak Fikserzy? Uh... no... to... no, fakt, macie rację.",
+      "pl": "…Jakbyście słuchali moich rad, nic by się nie posypało. No serio. Po co mnie w to wciągacie, skoro i tak nie słuchacie…\n…Hę? …Że badacze nie umieją walczyć jak Fikserzy, choćby nie wiem co? E… no… w sumie racja.",
       "kr_sha256": "3000c63b34ff3e07fd4183a902e742c1a4b895d41b3207e3ad7dbb397317cc2b",
-      "en_sha256": "c133ed9bb461c9353fdf544bd17ba8f63dd12bf19bd8fc513f563d3b408a72b0",
-      "origin": "ai"
+      "en_sha256": "c133ed9bb461c9353fdf544bd17ba8f63dd12bf19bd8fc513f563d3b408a72b0"
     },
     "dataList[id=announcer_battle_win_46_1].dlg": {
-      "pl": "To było tak szczytowe... Dobrze, zrobiłam wszystko, o co prosiliście, ok? Kto przeciw, żebym wzięła te komiksy i magazyny o Fikserach? Nie? Są moje!",
+      "pl": "Ach~ ale było fajnie. Dobra, na dziś wszystko zrobione, tak? To jak się umawialiśmy, zabieram te komiksy i magazyny o Fikserach, co?",
       "kr_sha256": "24e276aeceb94484920d650bc78d463f6fbb4da388d1308d033081101b51d422",
-      "en_sha256": "9e0d521de3e6ff40d397cee1171dca5f7f14053823dc3374be31690bffb3d99f",
-      "origin": "ai"
+      "en_sha256": "9e0d521de3e6ff40d397cee1171dca5f7f14053823dc3374be31690bffb3d99f"
     },
     "dataList[id=announcer_cheer_46_1].dlg": {
-      "pl": "No bo czemu nie? Skoro chcecie mi pokazać ich bójkę, to czemu nie obejrzeć, prawda? W samotni i tak nie ma się czym podekscytować.",
+      "pl": "No co? Skoro dają popatrzeć na bitkę, to czemu nie. W tej izolatce i tak nie ma co robić.",
       "kr_sha256": "3a09dc3474eab18f02c1f8d5635c8850b03beca449a0dd130f76bf6239070afb",
-      "en_sha256": "d9bf5c528b3f54b47a654211d0785fdc3d183a851673a9f596e8d4abbb5e9cb8",
-      "origin": "ai"
+      "en_sha256": "d9bf5c528b3f54b47a654211d0785fdc3d183a851673a9f596e8d4abbb5e9cb8"
     },
     "dataList[id=announcer_cheer_46_2].dlg": {
-      "pl": "Te dni... to jedyna rzecz, jaka mi została w życiu, więc chyba zaczęłam się na to czekać. Prawie jak oglądanie filmów o Fikserach, wiesz? ...Szczerze mówiąc, to chyba nawet wciąga?",
+      "pl": "Ostatnio… może dlatego, że poza tym nie mam nic do roboty. Ciągle na to czekam. Trochę jak oglądanie filmików z Fikserami. …Bez kitu, to chyba nawet spoko?",
       "kr_sha256": "eff89445a96b9afee540919bb0c950515bdb23c96606c23265122943e93f26fa",
-      "en_sha256": "ad877818cb214696fc10fcf578e448e7f0e14920e3190d2218e1e8cbe970e27f",
-      "origin": "ai"
+      "en_sha256": "ad877818cb214696fc10fcf578e448e7f0e14920e3190d2218e1e8cbe970e27f"
     },
     "dataList[id=announcer_danger_46_1].dlg": {
-      "pl": "Proszę, mówcie, że nie zamierzacie zmarnować całego finału jakimś absurdalnym nagłym zwrotem. Nawet szczytowe komiksy są obrzucane, gdy tak się kończą... Jeśli przegrawcie tu, ten wkurzający osobnik w okularach w 100% was opieka.",
+      "pl": "Chyba nie zamierzacie w takiej chwili położyć całego zakończenia jakimś absurdalnym zwrotem akcji?\nNawet dobre komiksy dostają za takie zakończenie giga po łbie… Jak tu przegracie, ten wstrętny okularnik na sto pro was zjedzie.",
       "kr_sha256": "2e6b1f624f380395983c271697c3954f4603ed84c8de0bd2fbd2d0f6914f3c46",
-      "en_sha256": "915a5ebd75c1b17b5561efd805e57c2d669c8e687069fbd721b924710e7cded4",
-      "origin": "ai"
+      "en_sha256": "915a5ebd75c1b17b5561efd805e57c2d669c8e687069fbd721b924710e7cded4"
     },
     "dataList[id=announcer_disadvatk_attr_46_1].dlg": {
-      "pl": "Stary. O gromy. Stary. Słuchaj. Co ty, do diabła, <i>robisz</i>?",
+      "pl": "No nie. O kur… Serio tak w tym miejscu? To przegięcie…",
       "kr_sha256": "9ef3a83d158dc7cc268b2238af4c272cc32e51920c7705445ee1d7686382c149",
-      "en_sha256": "3e9fc920594c431835edd369f5e5290c9a6f621b26bb834231188e9347aa26b0",
-      "origin": "ai"
+      "en_sha256": "3e9fc920594c431835edd369f5e5290c9a6f621b26bb834231188e9347aa26b0"
     },
     "dataList[id=announcer_disadvatk_physical_46_1].dlg": {
-      "pl": "Bruh... Nie Obuchowych, <i>Cięcia</i>! Halo? Wcześniej mówiłam Cięcia, a daliście Kłucia! Myślałam, że niektórzy z was to geniusze? To nie jest takie trudne, nie?!",
+      "pl": "No… mówię, nie tłuc, tylko ciąć! Wcześniej mówiłam ciąć, to dźgaliście… Niby jesteście bystrzy… To takie trudne?",
       "kr_sha256": "54218ab6977219b483e13b9ee9b2aa3a526e8c4ae8770a61227d712582829ef7",
-      "en_sha256": "a7c5286c6f83551ed6dc79085f9839243f0ccfb80d98ff4766e1abe4af01bd5d",
-      "origin": "ai"
+      "en_sha256": "a7c5286c6f83551ed6dc79085f9839243f0ccfb80d98ff4766e1abe4af01bd5d"
     },
     "dataList[id=announcer_enemy_adv_46_1].dlg": {
-      "pl": "Wy nigdy komiksów nie czytałyście? To właśnie ten moment, gdy <i>nie</i> wolno się poddawać — teraz pora na super emocjonalne przebudzenie! Wyobraźcie sobie te wszystkie osoby, które będą płakać „to było szczytowe...”!",
+      "pl": "Komiksów nie czytaliście? Jak się tu nie poddacie, to będzie kozackie przebudzenie i legendarna scena, przy której wszyscy ryczą!",
       "kr_sha256": "175803a8ddeef418595eae6980564ff134f10ce5df5a326407d2279cdfe35912",
-      "en_sha256": "fdb49ca770a756a1021d106f27442d0a73a33e850fb60dd332b42d7add04fb2d",
-      "origin": "ai"
+      "en_sha256": "fdb49ca770a756a1021d106f27442d0a73a33e850fb60dd332b42d7add04fb2d"
     },
     "dataList[id=announcer_enemy_break_46_1].dlg": {
-      "pl": "Bruh, tu, prosto przed wami! Nie, nie tamten — tamten obok ma dosłownie 1 HP! Dobijcie go czy coś!",
+      "pl": "Tam z przodu! Nie ten, ten obok, ma życia na jeden strzał! Czemu go nie dobijacie?",
       "kr_sha256": "0dc754fb9169a4f8a18188e9e4ff9bbfae8828739e63e515c905e17cbb626dcf",
-      "en_sha256": "38d24d253e1edf41170482372c134237f8919ce5be3eb5f9671087ef6761c674",
-      "origin": "ai"
+      "en_sha256": "38d24d253e1edf41170482372c134237f8919ce5be3eb5f9671087ef6761c674"
     },
     "dataList[id=announcer_enemy_destroy_46_1].dlg": {
-      "pl": "Jejejejejeja! To jest to, dokładnie to, co powinniście zrobić na początku! Prawie oszalałam z góry, oglądając, jak wy się krztusicie.",
+      "pl": "Odlot! No właśnie, trzeba było od razu to rozwalić! Myślałam, że oszaleję z nerwów.",
       "kr_sha256": "a23ff215f4a19f03effdbebc66b162614120fa0b1d382e5e125e2be6836f3a0c",
-      "en_sha256": "4192a196f0434d102bf9e5187e49b05a4f77f5cfa9d2d3356eb0e7411a33c50f",
-      "origin": "ai"
+      "en_sha256": "4192a196f0434d102bf9e5187e49b05a4f77f5cfa9d2d3356eb0e7411a33c50f"
     },
     "dataList[id=announcer_enemy_destroy_46_2].dlg": {
-      "pl": "Była taka gra, w którą grałam z tatą, i było w niej coś takiego jak rozbijanie części wrogów... co zwykle była moja robota.\nTata bardziej lubił spamować bajerskie umiejętności niż drążć mechanikę gry.",
+      "pl": "Grałam kiedyś z tatą w grę, gdzie można było rozwalać wrogom części ciała… Zwykle to ja się tym zajmowałam.\nTata wolał walić kozackimi technikami niż bawić się w takie pierdoły.",
       "kr_sha256": "229ef4b20bc9b0ca873ddbbaf6dc8f7f987d3154943c9816c27a43d36710fec4",
-      "en_sha256": "256eec16bd266371d0dd1a0a993f6f7c26d94e09037d952bb18f2e717af7bce9",
-      "origin": "ai"
+      "en_sha256": "256eec16bd266371d0dd1a0a993f6f7c26d94e09037d952bb18f2e717af7bce9"
     },
     "dataList[id=announcer_enemy_specialbuff_46_1].dlg": {
-      "pl": "Wszystkie ich buffy to „na siebie”, co? To jakiś samolubny gameplay, stary... Hej, wy też nie macie czegoś takiego?\nO, nie macie? No, trudno, chyba.",
+      "pl": "Podle obwiesił się sam przegiętymi buffami… A wy nie macie czegoś takiego?\nA, nie macie. No to nic się nie poradzi.",
       "kr_sha256": "02193aa18a0d7ee77fffa441161e86f5aa312e3270a37659c1c9c9d7b99aa6bb",
-      "en_sha256": "33fada0140c703b79a293e2dd285539149844a7c036fc490f387d0030aba78b2",
-      "origin": "ai"
+      "en_sha256": "33fada0140c703b79a293e2dd285539149844a7c036fc490f387d0030aba78b2"
     },
     "dataList[id=announcer_enemy_specialdebuff_46_1].dlg": {
-      "pl": "Tak, kiedyś uważałam takie debuffy za tanią tchórzostwo. Ale uh... ten zespół LCD, no? No, ten z Kolorem. Nawet gdy rzucali w nas wszystkim, co mieli, tanio czy nie, wciąż wyglądało to trochę... bajersko.",
+      "pl": "Kiedyś myślałam, że takie coś to trochę podłe. Ale ci… LCD, czy jak im tam? Ci, co mają u siebie Barwnego Fiksera.\nOni zgarniają wszystko, co mają i czego nie mają, a i tak jakoś… wyglądają kozacko.",
       "kr_sha256": "00d867804194bb7b004bf6899652c2298c93c29f8a626df90ebebbc2a65cf8f4",
-      "en_sha256": "9f24278e77987662b2f2a6d5568f6fff107c7e6efb2ab6b5d5733d9d2be302e9",
-      "origin": "ai"
+      "en_sha256": "9f24278e77987662b2f2a6d5568f6fff107c7e6efb2ab6b5d5733d9d2be302e9"
     },
     "dataList[id=announcer_enemy_specialgimmick_46_1].dlg": {
-      "pl": "Yo, czy tylko mnie wygląda on podejrzanie? Chyba ładują się, by strzelić jakimś chłamowatym schematem.",
+      "pl": "Ej. Ten tam nie jest jakiś dziwny? Ładuje się tak długo, jakby chciał odpalić jakiś parszywy patent.",
       "kr_sha256": "564c309184dd22faa5613b53cf68ae6961c953f0430269d51e8e06b870ff43d1",
-      "en_sha256": "0c84916c82a3b11b31ad0a9fc37b95478d35d68e1642a20efb47d5ed7206ebd4",
-      "origin": "ai"
+      "en_sha256": "0c84916c82a3b11b31ad0a9fc37b95478d35d68e1642a20efb47d5ed7206ebd4"
     },
     "dataList[id=announcer_enemy_specialskill_46_1].dlg": {
-      "pl": "Zaprzestańcie... co to za kręcenie się...? O stwore! To musi być ten najobłędszy mech twardego wyczyścienia, o którym mówiła instrukcja!",
+      "pl": "Chwila, jak nagle zaczyna się kręcić, to…? O kurde! To nie jest ten giga kozacki superatak z instrukcji?",
       "kr_sha256": "e1dc34b917712e6db3439511febbc81665f2d305686e5107f840dac2979bed1f",
-      "en_sha256": "3847a9cf0a459dec0d60b3bf8dd3d99a5bc86e934c862112f10cd07bcae7f0b2",
-      "origin": "ai"
+      "en_sha256": "3847a9cf0a459dec0d60b3bf8dd3d99a5bc86e934c862112f10cd07bcae7f0b2"
     },
     "dataList[id=announcer_equip_46_1].dlg": {
-      "pl": "... Czyli jak to zrobię, oddacie moje komiksy? Lepiej dotrzymajcie słowa, jeśli chcecie zachować te okulary!\nDobrze, zawieźcie mnie tam. Chyba oglądanie testów bojowych będzie ciekawsze niż siedzenie w celi bez niczego.",
+      "pl": "…Jak to zrobię, to serio oddacie mi komiksy, tak? Przysięgałeś na te swoje okulary, pamiętasz?\nDobra. Popatrzmy na ten cały test bojowy czy jak mu tam. Jak będzie trochę mordobicia, to mniej się wynudzę.",
       "kr_sha256": "7965e87a07d152af9b9dd2f9570314f7e5615fe278e6fb5a2fdcfdd07a28dfc1",
-      "en_sha256": "5b9c70e3cf596fb85341e924951665f287719128d6fe78391b6311773eb8787c",
-      "origin": "ai"
+      "en_sha256": "5b9c70e3cf596fb85341e924951665f287719128d6fe78391b6311773eb8787c"
     },
     "dataList[id=announcer_killenemy_46_1].dlg": {
-      "pl": "Oooooh~ No nieźle.",
+      "pl": "Ooo~",
       "kr_sha256": "cfddd5a7b201aee6c5541e25af8c9bf77eb51d6ee0be8e5b1fad84ed3e80003f",
-      "en_sha256": "66c3c0920576119e87462e097cae23c5b6975127bfbd4c93a37dbe9db7a29364",
-      "origin": "ai"
+      "en_sha256": "66c3c0920576119e87462e097cae23c5b6975127bfbd4c93a37dbe9db7a29364"
     },
     "dataList[id=announcer_multikillenemy_46_1].dlg": {
-      "pl": "On ma być <i>badaczem</i>? Łajno z tego! Nie, zaczekaj — to nie jakiś były Fikser-rookie? Ech, szkoda, bruh... Mówię tylko, że... Mogliby robić tu dużo więcej...",
+      "pl": "Ten to niby badacz? Nie ściemniaj. To pewnie jakiś świeżak z Fikserów, którego tu schowali, co? Kurde… szkoda go… jakoś tak.",
       "kr_sha256": "f6148aef8d9b64d41f76fa7445782887b51a3630a753bf171b008988b49bc4aa",
-      "en_sha256": "08a5b570eac43a863d9c33de20af88e5cc4b7f3aef19b8cde1b0587c54a5025f",
-      "origin": "ai"
+      "en_sha256": "08a5b570eac43a863d9c33de20af88e5cc4b7f3aef19b8cde1b0587c54a5025f"
     },
     "dataList[id=announcer_round_givebigdmg_46_1].dlg": {
-      "pl": "Yeahhh! O cudach... To było bajerskie jak diabli! ... O, no dalej, ludzie! Nie dostanę popcornu? Przy takim widowisku?",
+      "pl": "Ha! Sztos… To przed chwilą było kozackie, nie? …A, kurde. Popcornu moglibyście chociaż dać! W takiej chwili aż się prosi coś chrupać…",
       "kr_sha256": "8655be13cd82ebef1b34e17ecd3f4ca0126e8c32bdb6627f55e8fb6d75b0240a",
-      "en_sha256": "f4bf47e2d6063ce70dffcadf7dc82e8dbfca1aac6c5783e52eb65a62c51f356f",
-      "origin": "ai"
+      "en_sha256": "f4bf47e2d6063ce70dffcadf7dc82e8dbfca1aac6c5783e52eb65a62c51f356f"
     },
     "dataList[id=announcer_round_givebigdmg_46_2].dlg": {
-      "pl": "O, to jest <i>tak</i> overpowered! Są takie rzeczy w samym absolutnym dominowaniu w walce, prawda? Oczywiście, że się znudzi co jakiś czas, ale trzeba przyznać — jest w tym starym kliszu coś, co po prostu wciąga!",
+      "pl": "Przegięty koks, miażdżąca przewaga…! Czasem się to nudzi, ale stare dobre klimaty dają taki zastrzyk dopaminy jak nic innego~",
       "kr_sha256": "621f52ff8d83d39381b5d916d778343736aedbd55b470b364756da1a1344fa97",
-      "en_sha256": "4695a3b3785d4aaf95c27c01505066c3ef17fa223f360b378df9ffbf055dc569",
-      "origin": "ai"
+      "en_sha256": "4695a3b3785d4aaf95c27c01505066c3ef17fa223f360b378df9ffbf055dc569"
     },
     "dataList[id=announcer_round_takebigdmg_46_1].dlg": {
-      "pl": "O stwore, czy to crit?! Bruh... to jest jak game over, bruh. Wyciągnijcie go stamtąd, póki możecie, i zostawcie furtkę na niespodziewany comeback w sequelu. Wiecie, jak to ze śmierciami offscreen — nie są prawdziwymi śmierciami.",
+      "pl": "O kurde, kryt?! Ło… jak się tak oberwie w tym miejscu, to po zawodach. Lepiej ich szybko wycofać, to chociaż w sequelu będzie zajawka na wielki powrót, nie?",
       "kr_sha256": "43a3306486836033d087646b4210157d594da16e08c37d631f69b6bd68a6b3ea",
-      "en_sha256": "28fdcb4b08d218a81da4340304aa5d2a59c6ab0e4b5f7578c2e35bcc6a4c7ed5",
-      "origin": "ai"
+      "en_sha256": "28fdcb4b08d218a81da4340304aa5d2a59c6ab0e4b5f7578c2e35bcc6a4c7ed5"
     },
     "dataList[id=announcer_round_takebigdmg_46_2].dlg": {
-      "pl": "Yo... To jakaś magia pikseli do diabła... Tsk... Hej, wciąż czekam na power up w ostatniej chwili i odwrócenie losu, nie zawiedźcie mnie! Ugh, nie możecie jeszcze rzucać ręcznika, nie mam dziś nic w planach... Postarajcie się mocniej, albo oddajcie mi mój telewizor!",
+      "pl": "Jakoś się uczepili życia na włosku… Tss… Chyba nie pokażecie mi giga nudnej fabuły, gdzie wszystkich zmiata bez żadnego zwrotu akcji?\nJak się to szybko skończy, to nie mam co robić przez resztę dnia… Oddacie mi telewizor? Jak nie, to się postarajcie!",
       "kr_sha256": "b733ffe6b7231b4a2630f1408d89c9c615c75e0081a1242d657e695e8befa586",
-      "en_sha256": "345c2147901277b5782a8fc27b40e3f7e495d2c515a45932fb0e7b543015d6a9",
-      "origin": "ai"
+      "en_sha256": "345c2147901277b5782a8fc27b40e3f7e495d2c515a45932fb0e7b543015d6a9"
     },
     "dataList[id=announcer_specialcheer_46_1].dlg": {
-      "pl": "Czyli jednak macie <i>coś</i> przygotowanego, co? Sto pierwszy zestaw E.G.O, który zupełnie nie istnieje, albo jednorazowe ult z gigantycznego złamania limitera? Dobra, powiedzcie, że macie przynajmniej prototypowe OG E.G.O albo transformację przy krytycznym HP.",
+      "pl": "Macie coś jeszcze w zanadrzu, nie? Jakiś nieistniejący sto pierwszy sprzęt E.G.O albo jednorazowy giga-cios po zdjęciu limitera… albo chociaż pierwsze E.G.O typu zero czy jakąś zmianę formy, tak?",
       "kr_sha256": "57dc2fcb1efda0c1227f82eb73ec95be3b1b0cf4a45d50325368f04dab5289c3",
-      "en_sha256": "bbcaccd6b309ffd2df22e54830aadd3a56063cadf6fed2ca65526ebacea75dac",
-      "origin": "ai"
+      "en_sha256": "bbcaccd6b309ffd2df22e54830aadd3a56063cadf6fed2ca65526ebacea75dac"
     },
     "dataList[id=announcer_specialcheer_46_2].dlg": {
-      "pl": "Minął czas na comebacki, bracia... Uderzacie w żelazo, póki lodowate, wiecie? To krzyczy: losowi statyści biorą się w garść miłością i przyjaźnią 8 kadrów przed final bossem, który ich no diffuje!",
+      "pl": "Jak chcieliście zwrot akcji, to trzeba było wcześniej… Teraz to wasze “dajemy, dajemy” to wypisz wymaluj statyści, co zbierają się w sobie osiem kadrów przed tym, jak finałowy boss ich zmiecie bez wysiłku…!",
       "kr_sha256": "e2ad016bfb8eb857a86b7e4b75d8f519af81dd5edc1607256214fcb2613354f8",
-      "en_sha256": "d5f7f88741de210cd57b7a44e1e091aed1a9bedd6eeed492d267bfde12e47bb9",
-      "origin": "ai"
+      "en_sha256": "d5f7f88741de210cd57b7a44e1e091aed1a9bedd6eeed492d267bfde12e47bb9"
     }
   }
 }

@@ -1,100 +1,84 @@
 {
   "entries": {
     "dataList[id=1081401].behaveDesc": {
-      "pl": "Kto pójdzie szukać poduszki?",
+      "pl": "Który Grzesznik poszuka poduszki?",
       "kr_sha256": "21102e31ea6bc5f1e8813b123136e7b0b9e7761099b3e14b3310c3134b95efc5",
-      "en_sha256": "9a9452f67f3df63e14897887e6419fe755ec976a1476fb6829b1686e8013a804",
-      "origin": "ai"
+      "en_sha256": "9a9452f67f3df63e14897887e6419fe755ec976a1476fb6829b1686e8013a804"
     },
     "dataList[id=1081401].failureDesc[#0]": {
-      "pl": "Grzesznik {0} wrócił, niosąc coś w dłoni.\n\nWygląda na miękką poduszkę.\n\nAle...\n\n\"Ej, no co ty? Ale ta jest mała!\"\n\nLedwo starczyłaby na przykrycie czyjegoś tułowia.\n\n\"N-no, w sumie lepiej to niż nie mieć nic do przełamania upadku!\"\n\nTak czy inaczej, nie było czasu szukać czegoś innego. Grzesznicy ustawili się w krąg, by przełamać upadek własnymi ciałami.\n\n... I w końcu upadł.\n\nAmortyzacja rozłożyła się na kilka ciał, a malutka poduszka przynajmniej obroniła plecy tego człowieka, ale...\n\n... gdy wszystko się skończyło, większość Grzeszników szwankowała na boku ze złamanymi rękami lub pękniętymi kręgosłupami.",
+      "pl": "Grzesznik {0} chyba coś znalazł.\n\nTo poduszka, wygląda na miękką.\n\nAle…\n\n“Ej, no weź. Przecież to jest malutkie.”\n\nPoduszeczka ledwie zakryłaby komuś tułów.\n\n“E-e, wszak lepszy rydz niż nic!”\n\nNie było czasu szukać czegoś innego, więc Grzesznicy stanęli możliwie ciasnym kręgiem, żeby złapać go wspólnie.\n\n…I w końcu spadł prosto na Grzeszników.\n\nCiężar się rozłożył, a mała poduszka podparła mu plecy, więc wylądował bezpiecznie, ale…\n\nGrzesznicy mieli chyba połamane ręce albo popękane kręgosłupy.",
       "kr_sha256": "df0fcf4d0b01fbcfa91a188087f88e7d7359d218b05bc6f69e9291e04aa6b4f4",
-      "en_sha256": "04adcddcaf25b77e63d587e59a89630a9557907aab6112c6d8a11764fa0cd275",
-      "origin": "ai"
+      "en_sha256": "04adcddcaf25b77e63d587e59a89630a9557907aab6112c6d8a11764fa0cd275"
     },
     "dataList[id=1081401].successDesc[#0]": {
-      "pl": "Grzesznik {0} wrócił, niosąc coś w dłoniach.\n\nWygląda na miękką poduszkę.\n\n\"Spróbujmy tak, by spadł na tę poduszkę, a nie chwytali go na własne ręce...\"\n\nPozostali Grzesznicy szybko odsunęli z okolic przewidywanego miejsca upadku wszystko, co groźne.\n\nI {0} rozłożył poduszkę szeroko, czyniąc miejsce upadku mieszkańca bezpiecznym.\n\n... W końcu spadający człowiek miękko dosiadł na poduszkę. Brzmiało to przyjemnie.",
+      "pl": "Grzesznik {0} wraca, niosąc coś w rękach.\n\nTo poduszka, wygląda na miękką.\n\n“Zamiast łapać, lepiej sprawić, żeby spadł prosto na nią…”\n\nPozostali Grzesznicy szybko uprzątnęli z miejsca, gdzie miał spaść, wszystko, co wyglądało groźnie.\n\nA Grzesznik {0} rozłożył szeroko poduszkę, żeby mieszkaniec bezpiecznie wylądował.\n\n…W końcu spadający z miękkim, przytulnym odgłosem opadł na poduszkę.",
       "kr_sha256": "2b55aa004837b69d27176b9d08cc7e38817862b7733ef4e5677fa8c304c96bb5",
-      "en_sha256": "f0a5431db62400fac93e2b522798d97d94cea738b9f2e6ae1702430cd12a4171",
-      "origin": "ai"
+      "en_sha256": "f0a5431db62400fac93e2b522798d97d94cea738b9f2e6ae1702430cd12a4171"
     },
     "dataList[id=1081401].title": {
-      "pl": "Życie Codzienne",
+      "pl": "Życie codzienne",
       "kr_sha256": "8a37c045ea9bfba44745a2494057161ff2b5407a202d5751c56ca85140203f49",
-      "en_sha256": "edd2b137635d2903cb3708558f1d52d8d1b627e45d554da778a0d1c16a841b1f",
-      "origin": "ai"
+      "en_sha256": "edd2b137635d2903cb3708558f1d52d8d1b627e45d554da778a0d1c16a841b1f"
     },
     "dataList[id=1081501].behaveDesc": {
-      "pl": "Kto pójdzie po przepustkę?",
+      "pl": "Który Grzesznik pójdzie po przepustkę?",
       "kr_sha256": "8effb76cf3edb2bd0c614ccbb63d79d5129b0b61454aa642f2f0eba3742692d4",
-      "en_sha256": "91432ae04c3c8cbc3b4af4604cff1a48f1d7ba5f859a258ab93d716a310a0ad9",
-      "origin": "ai"
+      "en_sha256": "91432ae04c3c8cbc3b4af4604cff1a48f1d7ba5f859a258ab93d716a310a0ad9"
     },
     "dataList[id=1081501].failureDesc[#0]": {
-      "pl": "Postanowiliśmy załatwić przepustkę, lecz drzwi już się zamknięto.\n\n\"Czas jest cenniejszy niż Ahn. Następnym razem prosimy przybyć przed godziną zamknięcia.\"\n\nPrzed biurem recepcji witała nas tylko pospiesznie nakreślona i przybita kartka.",
+      "pl": "Mieliśmy pójść po przepustkę, ale drzwi były już zamknięte.\n\n“Czas jest cenniejszy niż ahn. Następnym razem prosimy przyjść przed zamknięciem.”\n\nPrzed recepcją wisiała tylko ta niedbale nabazgrana tabliczka.",
       "kr_sha256": "9260c8283b3c2ac7e52a2be89db8e7a45c16ec1de64966fe11d52b9de30436db",
-      "en_sha256": "4378eeee307cfddf22f1662d655c28b650ea498747560f3abf926d2583daa8f7",
-      "origin": "ai"
+      "en_sha256": "4378eeee307cfddf22f1662d655c28b650ea498747560f3abf926d2583daa8f7"
     },
     "dataList[id=1081501].successDesc[#0]": {
-      "pl": "\"Przepustki przyjmuje się tutaj.\"\n\nJak wskazał recepcjonista, Grzesznik {0} bez wahania wypełnił zgłoszenie wydania przepustki.\n\n\"Prosimy wypełnić tu, tu i jeszcze tu.\"\n\n{0} wykonał zadanie jak gdyby nigdy nic.\n\n\"Dla takiego celu pobytu opłata podana jest tutaj.\"\n\n\"Ehh...\"\n\n{0} spojrzał ku nam z konsternacją.\n\n\"Ale, tym razem zwycięzca Loterii Czasu przekazał wygraną na opłacenie przepustek cywilów. Cóż za szczodra dusza.\"\n\n\"A teraz prosimy zapiąć tę odznakę. Po skończeniu sprawy prosimy ją osobiście zwrócić.\"\n\nUdało nam się uzyskać przepustkę bez wydawania ani jednego Ahn.",
+      "pl": "“Wnioski o przepustkę są tutaj.”\n\nZgodnie ze wskazówkami recepcjonisty Grzesznik {0} wypełnia wniosek leżący z boku.\n\n“Proszę jeszcze uzupełnić tu, tu i tu.”\n\nGrzesznik {0} uzupełnia wszystko jak gdyby nigdy nic.\n\n“W tym celu należy uiścić taką kwotę w ahn.”\n\n“Eee…”\n\nGrzesznik {0} zerka na nas skonsternowany.\n\n“Ale tak się składa, że ostatni zwycięzca Loterii Czasu przekazał darowiznę na przepustki dla obywateli w celach przejazdu. Cóż za wspaniałomyślna osoba.”\n\n“Proszę, oto plakietka. Po załatwieniu sprawy proszę ją osobiście zwrócić.”\n\nNa szczęście dostaliśmy przepustkę, nie wydając ani jednego ahn.",
       "kr_sha256": "c0cb4d3d0faf1ecaa589a63ce4235aa2c05ec2fd45cf02737467a029be6aab6f",
-      "en_sha256": "50639a8558a4fed8d26d392636535530fb9e86839137b73b238b593299d39be3",
-      "origin": "ai"
+      "en_sha256": "50639a8558a4fed8d26d392636535530fb9e86839137b73b238b593299d39be3"
     },
     "dataList[id=1081501].title": {
       "pl": "Poborca T Corp.",
       "kr_sha256": "824f82b90a58ce90c4d3611f301e011181dec543f4b7c6776472017e6bc771b5",
-      "en_sha256": "bc068a65f64bac352bc7e82b83c04e202510b008a5168cacb263b49904baa9d9",
-      "origin": "ai"
+      "en_sha256": "bc068a65f64bac352bc7e82b83c04e202510b008a5168cacb263b49904baa9d9"
     },
     "dataList[id=1081601].behaveDesc": {
-      "pl": "Kto rozczyta wskazówki zbiórki?",
+      "pl": "Którego Grzesznika wysłać we wskazane miejsce?",
       "kr_sha256": "0340e5e887a1589e8422aaccd65debfdf77bbb74ba83912158b4f45530fb83d7",
-      "en_sha256": "8d8a2cfec89ceaa97faa4d00143d4256a9cfe1def619ce6b116a0bb320262914",
-      "origin": "ai"
+      "en_sha256": "8d8a2cfec89ceaa97faa4d00143d4256a9cfe1def619ce6b116a0bb320262914"
     },
     "dataList[id=1081601].failureDesc[#0]": {
-      "pl": "Gdy my się kryliśmy, Grzesznik {0} rozczytał szyfr z plakatu i ruszył w wyznaczone miejsce.\n\nAle...\n\n... nikt się nie zjawił.\n\nZamiast tego zza pleców dostrzegliśmy bandę ludzi w dziwnych szalikach.\n\n\"Wg zapisu, mieli przyjść w pojedynkę... wy, psy T Corp.?\"\n\n... Wygląda na to, że walka będzie nieunikniona.",
+      "pl": "Kiedy się ukrywaliśmy, Grzesznik {0} rozszyfrował treść plakatu przypominającego szyfr i udał się we wskazane miejsce.\n\nAle…\n\nNikt się tam nie zjawił.\n\nZamiast tego to do nas, w kryjówce, przyszli ludzie w dziwnych szalikach.\n\n“Przecież wyraźnie napisaliśmy, że trzeba przyjść samemu… Psy T Corp.?”\n\n…Chyba nie unikniemy walki.",
       "kr_sha256": "95a9381cf361b46500e59ff939d5b313dfbce4c85a0da15083f6f305cc315694",
-      "en_sha256": "627834fa67ef641a41dee582a7cbe0d5ab0c6b65ea8914e193b7b53c4266c8ec",
-      "origin": "ai"
+      "en_sha256": "627834fa67ef641a41dee582a7cbe0d5ab0c6b65ea8914e193b7b53c4266c8ec"
     },
     "dataList[id=1081601].successDesc[#0]": {
-      "pl": "Gdy my się kryliśmy, Grzesznik {0} rozczytał szyfr z plakatu i ruszył w wyznaczone miejsce.\n\nChwilę potem {0} krótko porozmawiał z kimś i wrócił do nas z czymś, co wygląda na mechanizm jakiejś maszyny.",
+      "pl": "Kiedy się ukrywaliśmy, Grzesznik {0} rozszyfrował treść plakatu przypominającego szyfr i udał się we wskazane miejsce.\n\nPo chwili Grzesznik {0} krótko z kimś porozmawiał i wrócił z czymś, co wyglądało na mechaniczne urządzenie.",
       "kr_sha256": "1b64fc29c8e4b45ac2f7df72a9f0feac155f7e8cfde1aa75ed40b0e03b707459",
-      "en_sha256": "d265ab32526feeb7060471442eeb4c1c0491a81874463f5570f1450495b4d03c",
-      "origin": "ai"
+      "en_sha256": "d265ab32526feeb7060471442eeb4c1c0491a81874463f5570f1450495b4d03c"
     },
     "dataList[id=1081601].title": {
       "pl": "Jurodiwi",
       "kr_sha256": "cf1fdffec79754bcab3cc6a189647bafa1fa350d28cdd66ede9a41ae0f99ea2e",
-      "en_sha256": "714971a22bbf656b48890372de13b2c66e1d554e517becea3c5b3202cc2af637",
-      "origin": "ai"
+      "en_sha256": "714971a22bbf656b48890372de13b2c66e1d554e517becea3c5b3202cc2af637"
     },
     "dataList[id=1081701].behaveDesc": {
-      "pl": "Kto udawać będzie chętnego?",
+      "pl": "Który Grzesznik uda, że się przyłącza?",
       "kr_sha256": "cff9937b20250f26fdcae9e84d0922c18c747815585d4667e76046696e83e8ef",
-      "en_sha256": "7c318a76b11bf3cc19c3453e261a5cfd46c97b0d7570850b890136a789ca1911",
-      "origin": "ai"
+      "en_sha256": "7c318a76b11bf3cc19c3453e261a5cfd46c97b0d7570850b890136a789ca1911"
     },
     "dataList[id=1081701].failureDesc[#0]": {
-      "pl": "Grzesznik {0} skinął na mnie znak i ruszył naprzód.\n\nWtedy rozległy się głosy — inne niż te sprzed chwili.\n\n\"Zaraz, a czemu mamy im ufać?\"\n\n\"Machnęlibyśmy ręką i szli dalej! Przecież niezweryfikowanych nie...\"\n\n\"Przykro mi. Najwyraźniej zaproponowaliśmy, zanim sami doszliśmy do zgody. Zapomnijcie wszystko, co było.\"\n\nGrzesznik {0} dołożył jeszcze parę słów obrony, jakby mu to na prawdę leżało...\n\n\"A jeśli nie zapomnicie, będziemy musieli zabrać wasz czas.\"\n\nÓw człowiek najwyraźniej nie zamierzał zmieniać zdania; mknął obok nas bez zatrzymania.",
+      "pl": "Grzesznik {0} kiwa do mnie głową, jakby dawał znak, i wychodzi naprzód.\n\nWtedy rozległy się inne głosy niż przedtem.\n\n“Chwila, jak możemy im ufać?”\n\n“Zignorujmy ich i chodźmy! Ktoś niesprawdzony z założenia…”\n\n“Przepraszam. Złożyliśmy propozycję, choć sami jeszcze się nie porozumieliśmy. Zapomnijcie o wszystkim, co właśnie mówiliśmy.”\n\nGrzesznik {0} z żalem dorzuca jeszcze kilka słów, ale…\n\n“Bo jeśli nie zapomnicie, być może będziemy musieli zabrać wam czas.”\n\nNajwyraźniej nie zamierzał zmieniać zdania; minął nas i poszedł dalej.",
       "kr_sha256": "6406152ebf9ce097c356d07b59f605a5619bb9bd0e52f1bcc37d6248ade8a327",
-      "en_sha256": "8188469abe11448b0ea94f579fc6d5e842fe5a89294f07e216eead1a01181d70",
-      "origin": "ai"
+      "en_sha256": "8188469abe11448b0ea94f579fc6d5e842fe5a89294f07e216eead1a01181d70"
     },
     "dataList[id=1081701].successDesc[#0]": {
-      "pl": "Grzesznik {0} skinął na mnie znak i ruszył naprzód.\n\n\"Doskonały wybór! Usuniemy ci mózg i przyjmiemy cię do siebie.\"\n\n\"Czas nagli. Na razie ofiarujemy ci to...\"\n\n{0} zwyczajnie chwyta to, co mu podają, i — nie oglądając się za siebie — tup-tup wraca do nas.\n\n\"... A?\"\n\n\"M-musisz posłuchać do końca! Bo ty...\"\n\n\"Głupie stwory! Nie rozumiecie? Nas oszukali!\"\n\nNie zważaliśmy na nic i ruszyliśmy tam, gdzie mieliśmy początkowo iść.",
+      "pl": "Grzesznik {0} kiwa do mnie głową, jakby dawał znak, i wychodzi naprzód.\n\n“Mądry wybór! Zaraz wyjmiemy ci mózg i będziesz mógł być z nami.”\n\n“W tej chwili sytuacja jest napięta. Na razie dostaniesz to…”\n\nLedwie Grzesznik {0} chwyta to, co mu podają, rusza ciężkim krokiem prosto do nas, nie oglądając się za siebie.\n\n“…Hę?”\n\n“M-musisz wysłuchać do końca! Ty…”\n\n“Wy głupki! Nie rozumiecie? Nabrali nas!”\n\nNie zważając na nic, ruszyliśmy tam, dokąd mieliśmy iść.",
       "kr_sha256": "a065fe01dcef8019d8b29c5e41783b3786cb979519924d9f7ecc5123f6e09905",
-      "en_sha256": "b345b1e0eabefdf9e41cb866e3eb8d3f78fb3811af2b1a1b9983c70a05e1e79d",
-      "origin": "ai"
+      "en_sha256": "b345b1e0eabefdf9e41cb866e3eb8d3f78fb3811af2b1a1b9983c70a05e1e79d"
     },
     "dataList[id=1081701].title": {
       "pl": "Jurodiwi",
       "kr_sha256": "cf1fdffec79754bcab3cc6a189647bafa1fa350d28cdd66ede9a41ae0f99ea2e",
-      "en_sha256": "714971a22bbf656b48890372de13b2c66e1d554e517becea3c5b3202cc2af637",
-      "origin": "ai"
+      "en_sha256": "714971a22bbf656b48890372de13b2c66e1d554e517becea3c5b3202cc2af637"
     }
   }
 }

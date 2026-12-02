@@ -1,196 +1,164 @@
 {
   "entries": {
     "dataList[id=announcer_advatk_attr_34_1].dlg": {
-      "pl": "Katarza, gdy właściwe elementy w końcu do siebie trafią, niewiele rzeczy zdoła zastąpić. I właśnie to państwo poczuli. Prawda?",
+      "pl": "Katharsis, kiedy zetkną się właściwe substancje, chyba niewiele może zastąpić. Wy też to chyba poczuliście, co?",
       "kr_sha256": "7addf6f67fb8ca6df66a5df8ce52be994fe670a39f065c0a764ac85aaed4a096",
-      "en_sha256": "36de3f00c0d1a442372070ebad95af5246a39c2f0534e07dbf32bea790ba3078",
-      "origin": "ai"
+      "en_sha256": "36de3f00c0d1a442372070ebad95af5246a39c2f0534e07dbf32bea790ba3078"
     },
     "dataList[id=announcer_advatk_physical_34_1].dlg": {
-      "pl": "Mhm, mieści się w normie. W takiej sytuacji i tak nie było innego wyboru, nieprawdaż?",
+      "pl": "No, wartość w normie. Właściwie w tej sytuacji nie było innego ataku do wyboru, nie?",
       "kr_sha256": "46acc69998624d158263a69ead9417a1dce125c732dbadd9276a51a1d7e9eb85",
-      "en_sha256": "638da1380ed38b8b2ea0c455a97ba1c93cc0df1059475b04f2b13e6f7df22e50",
-      "origin": "ai"
+      "en_sha256": "638da1380ed38b8b2ea0c455a97ba1c93cc0df1059475b04f2b13e6f7df22e50"
     },
     "dataList[id=announcer_ally_adv_34_1].dlg": {
-      "pl": "No, płynie gładko. Ale właśnie wtedy, gdy płynie gładko, jest najstraszniej. Podczas eksperymentów też wystarczy odwrócić wzrok na mgnienie, a wysypuje się burdel. Problem w tym, że nie wiadomo już, czy było to z góry skazane na klęskę, czy coś się zdarzyło, gdy nie patrzyłem... Rozumiecie? Rozkazy bez wsparcia w widoku potrafią nagle skończyć się klęską.",
+      "pl": "No, idzie gładko. Ale właśnie wtedy jest najstraszniej. Przy eksperymentach też zawsze, jak tylko odwrócę wzrok, robi się kompletny bałagan. A problem w tym, że potem nie wiadomo, czy to od początku miało się nie udać, czy coś się stało, kiedy nie patrzyłem… Rozumiecie? Jak będziecie wydawać same proste polecenia bez zastanowienia, możecie nagle oberwać.",
       "kr_sha256": "8c893deeded5ae8911aea4d5215fa748f1e3369eabebe32b80c564201b1fd86a",
-      "en_sha256": "20e669fcbca19c8d6e38f8ddbcc5cb9b12b8248e2c178b84e1efbd0a156d533e",
-      "origin": "ai"
+      "en_sha256": "20e669fcbca19c8d6e38f8ddbcc5cb9b12b8248e2c178b84e1efbd0a156d533e"
     },
     "dataList[id=announcer_ally_advex_34_1].dlg": {
-      "pl": "Hm... fascynujące. Tak, czasami się to zdarza. Wszystkie wskazówki przyrządów pokazują wartości odbiegające od prognozy, a ja już błagam, żeby się udało... i nagle — pyr! Sukces. No cóż, prawdę mówiąc... jeżeli nie da się tego powtórzyć, to bez większej wartości, ale mimo to odrobina radości stuka w drzwi. I wam pewnie miło, bo widzicie sposobność wśród przeciwności. Prawda?",
+      "pl": "Hm… To ciekawe. Tak, czasem tak bywa. Wszystkie wskazówki pokazują coś innego niż przewidywania, myślisz sobie “niech się wreszcie uda…” i nagle, ta-dam! Sukces. Właściwie… jak się nie da tego powtórzyć, to nie ma znaczenia, ale i tak trochę cieszy. Wy też pewnie się cieszycie, że w trudnej sytuacji widać szansę, co?",
       "kr_sha256": "c3be6e12e0c0805626b99ecbbcbcce6749405a292f5e2c2f5f7f0602110bd7a3",
-      "en_sha256": "2f58b7cd7e5fa5fbca6b16e6b6230469465169c0e02a0c34e3a8f6b66e966f22",
-      "origin": "ai"
+      "en_sha256": "2f58b7cd7e5fa5fbca6b16e6b6230469465169c0e02a0c34e3a8f6b66e966f22"
     },
     "dataList[id=announcer_ally_break_34_1].dlg": {
-      "pl": "Chwila, chwila. Macie przyjaciela, który się zatrzymał. Ukradziono mu czas? Hm... cóż, to powinno być przejściowe. Wystarczy postać obok i pilnować go chwilę — wróci jak ręka odwrócona.",
+      "pl": "Chwila, chwila. Macie tam przyjaciela, który stanął w miejscu. Ukradli mu czas czy co? Hm… No, to chwilowe. Jak trochę mu pomożecie i popilnujecie, zaraz wróci.",
       "kr_sha256": "56090da3056e5b1d7cc5d7d7c6ef828d00117791149bc854f476dc8a72afa9b0",
-      "en_sha256": "4d2b57da794390f922fade839428c29e019aee6fb129e610da057b20c867640d",
-      "origin": "ai"
+      "en_sha256": "4d2b57da794390f922fade839428c29e019aee6fb129e610da057b20c867640d"
     },
     "dataList[id=announcer_ally_dead_34_1].dlg": {
-      "pl": "Hm... nie żyje? Cóż, przy trofeum za udział nie ma powodu do smutku — prędko wróci. Wciąż mnie to fascynuje. Jaki to może być mechanizm?",
+      "pl": "Hm… Nie żyje? No, wasz Dyplom za Udział cofnie mu czas i zaraz wróci, więc nie ma się co smucić. Nadal mnie to fascynuje. Na jakiej to właściwie działa zasadzie?",
       "kr_sha256": "d6343728326d8ee81f5699b49cdf943ee8160e30c7dd6bc9f28c051f1bd0282c",
-      "en_sha256": "ddf4593ca0b728fbf6ec017957b3183fb395a85c916f98776c77100a917de06c",
-      "origin": "ai"
+      "en_sha256": "ddf4593ca0b728fbf6ec017957b3183fb395a85c916f98776c77100a917de06c"
     },
     "dataList[id=announcer_ally_specialbuff_34_1].dlg": {
-      "pl": "Hm... czyżby coś mi umknęło? A może trofeum za udział coś uczyniło? Czas do waszego zwycięstwa nagle się skrócił.",
+      "pl": "Hm… Było tu jakieś urządzenie, o którym nie wiem? Czy może Dyplom za Udział coś zrobił? Czas do waszego zwycięstwa się skraca.",
       "kr_sha256": "569c55c8fbb4dda931f6538c2885f817b4464af8cb2a1617382591034901934e",
-      "en_sha256": "4ad69379bd3f06c0f9e1377f64284cc7c3f0b762c6b1ee86b58c9d0269eca128",
-      "origin": "ai"
+      "en_sha256": "4ad69379bd3f06c0f9e1377f64284cc7c3f0b762c6b1ee86b58c9d0269eca128"
     },
     "dataList[id=announcer_ally_specialdebuff_34_1].dlg": {
-      "pl": "Ła? Popatrzcie. Więc tak, nagle, czas może się wydłużać? Wedle maszyny... do waszego zwycięstwa potrzeba jeszcze 145 godzin! A? 644 godziny? Coraz więcej... Sprawdźcie prędko, czy coś u was nie działa jak trzeba. W tym tempie przegrawcie, mówię wam?",
+      "pl": "Łał? Patrzcie. Czas może się tak nagle wydłużyć? Według maszyny… do zwycięstwa potrzebujecie jeszcze 145 godzin! Co? 644 godziny? Coraz więcej… Sprawdźcie szybko, czy coś wam źle nie działa. Bo tak to przegracie!",
       "kr_sha256": "045b3ab978003a5ca21a5dca591e3698699d612d69154d999679d4e77a81f886",
-      "en_sha256": "95b4ef83e532b5ec6e4de8ae6fd626cb4272a07044a80d256c9d4862d43e7dac",
-      "origin": "ai"
+      "en_sha256": "95b4ef83e532b5ec6e4de8ae6fd626cb4272a07044a80d256c9d4862d43e7dac"
     },
     "dataList[id=announcer_battle_defeat_34_1].dlg": {
-      "pl": "No, nie bierzcie tego do serca. Całe to zmagania oglądałem osobiście — daliście z siebie naprawdę wszystko. Oczywiście, nie zmienia to wyniku, który był porażką, ale... cóż począć? Trzeba próbować znowu. Będę dalej kibicować — kibicowanie mi się podoba.",
+      "pl": "No, nie bierzcie tego sobie za bardzo do serca. Sam widziałem, jak rozpaczliwie się staraliście. Oczywiście, to nie zmienia faktu, że skończyło się porażką… Ale co zrobić? Trzeba próbować dalej. Dalej będę wam kibicował, lubię kibicować.",
       "kr_sha256": "b803e949977acc7260689db7ae48dbfcc809c246cd28c18f3f0eb15d42f7900f",
-      "en_sha256": "a9bd87775ffdf0e2b7d303653dafd76efb7642afef0d29c66513ae45081ad11f",
-      "origin": "ai"
+      "en_sha256": "a9bd87775ffdf0e2b7d303653dafd76efb7642afef0d29c66513ae45081ad11f"
     },
     "dataList[id=announcer_battle_win_34_1].dlg": {
-      "pl": "Whew~ skończyło się. Wyszło tak, jak państwo chcieli, prawda? A, wszędzie coś połamanego — kazałem sobie to naprawić naszym pracownikom. Weźmiemy opłatę za naprawy, a mieszkańcy prędko odetchną. O? Wygląda, że i mnie wyszło po myśli. Współdziałanie!",
+      "pl": "Uff~ Koniec. Wyszło tak, jak chcieliście, prawda? A, tu i tam chyba coś zniszczone, trzeba będzie kazać naszym pracownikom to naprawić. I za naprawę się zapłaci, i mieszkańcom szybko zrobi się wygodnie. O? Mnie chyba też wyszło tak, jak chciałem? Ręka rękę myje!",
       "kr_sha256": "ddf47189d6f709173c29a8d0d2a0478769b945d3523f08af8b30fb6949fe4b3f",
-      "en_sha256": "04bf910e56b3c9f0a38273e57b9fe3adcebdc58566b5a5ec32779dc3f0a1fb10",
-      "origin": "ai"
+      "en_sha256": "04bf910e56b3c9f0a38273e57b9fe3adcebdc58566b5a5ec32779dc3f0a1fb10"
     },
     "dataList[id=announcer_cheer_34_1].dlg": {
-      "pl": "Ee, czyli od teraz to wy będziecie walczyć? Aa, chwilę. To się dobrze nadaje? Jaki to model mikrofonu... a, tym to nie ma co się martwić. Dobrze, zaczynajmy?",
+      "pl": "No to tak, teraz będziecie walczyć, tak? Ach, chwileczkę. To się w ogóle dobrze nadaje? Mikrofon jakiej firmy… A, z tym nie ma obaw. Dobra, zaczynamy?",
       "kr_sha256": "56cde6dc9234d5b534146e649fb5543398b253073512805c849cae5edc8825fa",
-      "en_sha256": "7dcd4a36a7909a5b2357575482f926039ea22cd0af0a8a1cfc2601d3ffd2d173",
-      "origin": "ai"
+      "en_sha256": "7dcd4a36a7909a5b2357575482f926039ea22cd0af0a8a1cfc2601d3ffd2d173"
     },
     "dataList[id=announcer_cheer_34_2].dlg": {
-      "pl": "Ja, jako stołowy majsterkowicz, trochę odsunąłem się od roboty terenowej, więc może się nie znać. Hm, ale zainteresowanie było — więc nieraz... znaczy często się wgłębiałem, więc jakoś pomogę.",
+      "pl": "Ja głównie wynajduję różne rzeczy przy biurku, więc o robocie w terenie, takiej jak wasza, wiem niewiele. Hm, ale interesowało mnie to, więc czasem… no dobra, często o tym czytałem, to jakoś się przydam.",
       "kr_sha256": "6c3e0f7bbc7280ec9aab529c869b2aeecaade9e7657d8de9b12f78c1f2d3ac8d",
-      "en_sha256": "026241c465a2c49e47405b3c822fddd29a32bb8a05ab8d593da828d253ae42ba",
-      "origin": "ai"
+      "en_sha256": "026241c465a2c49e47405b3c822fddd29a32bb8a05ab8d593da828d253ae42ba"
     },
     "dataList[id=announcer_danger_34_1].dlg": {
-      "pl": "No tak, w takich momentach nawet ja, wiecznie rozleniwiony, zbieram się do skupienia. Bywa, że jeden trybik psuje całą maszynę. Będę zwięzły: przemyślcie to. Przemyślcie trzykrotnie. Przynajmniej.",
+      "pl": "No, w takiej chwili nawet ja, choć zwykle wszystko robię na luzie, się skupiam. Bywa, że wszystko szło dobrze, a jedna zębatka się omsknie i wszystko się sypie. Nie będę się rozgadywał. Przemyślcie to trzy razy.",
       "kr_sha256": "c66a9e89c14aeda0071f2487616882d25e97cf69cecd3e30f91783599197c059",
-      "en_sha256": "f3ba8e99af17ef4831425c02ab79173d92252c107fda37af7e405dc106d199fd",
-      "origin": "ai"
+      "en_sha256": "f3ba8e99af17ef4831425c02ab79173d92252c107fda37af7e405dc106d199fd"
     },
     "dataList[id=announcer_disadvatk_attr_34_1].dlg": {
-      "pl": "Ee... Nie polecam łączyć dwóch sprzecznych elementów. Zbadajmy to w prostszej metaforze — kamień kije nożyczki, nożyczki kają papier... a takie reguły istnieją z jakiegoś powodu. A, no... jeżeli chcecie wynaleźć nożyczki tnące kamień, to jako współwynalazca rozumiem was do pełna!",
+      "pl": "Eee… Jak tak dalej, to trochę potrwa. Jak się to tak dokleja, wychodzi dysonans. Kamień wygrywa z nożycami, nożyce z papierem… to jest tak ustalone nie bez powodu. A, no… jeśli chcecie zrobić nożyce, które tną kamień, to jako wynalazca chętnie bym wam kibicował!",
       "kr_sha256": "cc84470fe1a610eccb47e821a7dbc2e4e4c7a39e5e30cc2a724207f6c3313d2a",
-      "en_sha256": "93087da08b82db4233a56d664cfd6aa3ef02d3e77e17b9d9b889376875634187",
-      "origin": "ai"
+      "en_sha256": "93087da08b82db4233a56d664cfd6aa3ef02d3e77e17b9d9b889376875634187"
     },
     "dataList[id=announcer_disadvatk_physical_34_1].dlg": {
-      "pl": "Hm... czyżby cierpienie było waszym hobby? Typ, który potrzebuje stresu, by wpadł na pomysł? No... tacy ludzie też bywają. Wartości tego ataku to czysty błąd, ale próbujecie dalej.",
+      "pl": "Hm… Lubicie się umartwiać? Pomysły przychodzą wam dopiero pod presją? No… są tacy ludzie. Sama wartość jest błędna, ale próbujcie dalej.",
       "kr_sha256": "b0c382d7ad8edfba928ff917db5e84a92cea0734e6113b17252291434936036c",
-      "en_sha256": "44c36f13652322bf13e3280dca6a81f3e48db58eba96f0843bef8aa60fbf1f74",
-      "origin": "ai"
+      "en_sha256": "44c36f13652322bf13e3280dca6a81f3e48db58eba96f0843bef8aa60fbf1f74"
     },
     "dataList[id=announcer_enemy_adv_34_1].dlg": {
-      "pl": "Wśród wynalazców krąży takie powiedzenie — tysiączka porażek to nie porażka, lecz dopiero tysięczny stopień po drodze do sukcesu. Ja myślę jednak odrobinę inaczej? Jeżeli ktoś potyka się tysiąc razy, może po prostu głupio idzie. Czasem — jak w państwa obecnym położeniu — pewne rzeczy po prostu nie działają. Przemyślcie to.",
+      "pl": "Wśród wynalazców krąży czasem takie powiedzenie. Choćbyś poniósł tysiąc porażek, to nie porażki, tylko jeszcze niezakończone sukcesy. Tylko że ja myślę trochę inaczej, wiecie? Jak już było sporo porażek, trzeba zrozumieć, że niektóre rzeczy naprawdę nie wyjdą. Tak jak teraz. Przemyślcie to dobrze.",
       "kr_sha256": "2a762399ae6172cae57d47f9f5ef58d778eff64b5d268520b52bf85202280395",
-      "en_sha256": "e586a78006868c071a0db5bb8d68d5b10d120c6d3853e66b908131db5a053bbc",
-      "origin": "ai"
+      "en_sha256": "e586a78006868c071a0db5bb8d68d5b10d120c6d3853e66b908131db5a053bbc"
     },
     "dataList[id=announcer_enemy_break_34_1].dlg": {
-      "pl": "O, niechże to. Wygląda na wyczerpanie. Może utrata przytomności? Wyglądają też, jakby czasu im było mało... Hm, gwarancja minimum 4 godzin na dobę chyba okazała się dobrym przepisem. Wy też tak uważacie?",
+      "pl": "O, patrzcie. To chyba wyczerpanie. A może omdlenie? Wyglądają trochę jak ludzie ubodzy w czas… Hm, jednak system gwarantowanych minimum czterech godzin był dobrze pomyślany. Też tak uważacie?",
       "kr_sha256": "396fcf8284dcfde53f384a624a00b1b4144c014857e3b4278c240f5d888f3e7f",
-      "en_sha256": "a80579ad5ab41320b0ab68887b8c1022b8e6bf53d51d1e95eea22fafcda17358",
-      "origin": "ai"
+      "en_sha256": "a80579ad5ab41320b0ab68887b8c1022b8e6bf53d51d1e95eea22fafcda17358"
     },
     "dataList[id=announcer_enemy_destroy_34_1].dlg": {
-      "pl": "Au... Zawsze boli oglądać takie niepohamowane niszczenie. No, by zatrzymać szaloną maszynę, najpierw trzeba rozbić generator... ale włożono w nią przecież tyle trudu...",
+      "pl": "Ojej… Mnie zawsze serce boli, jak patrzę, jak się coś tak niszczy. No, żeby zatrzymać rozszalałą maszynę, najpierw trzeba rozbić generator… ale przecież ktoś się napracował, żeby ją zrobić…",
       "kr_sha256": "b5bea006caccb0c82dbf0ea1bda53d9ce3a4d103dc34a410aa2fc5e5d98f832b",
-      "en_sha256": "6c53ba238f35393e4abef7767ab0d16998febf457ae6b8a366e0bb40e8a85c53",
-      "origin": "ai"
+      "en_sha256": "6c53ba238f35393e4abef7767ab0d16998febf457ae6b8a366e0bb40e8a85c53"
     },
     "dataList[id=announcer_enemy_destroy_34_2].dlg": {
-      "pl": "Tak, zdecydowanie roznieślicie ją na kawałki. Przez jakiś czas nie będzie działać po myśli... Chętnie bym poszedł naprawić... ale chyba się nie da? Tak, tak — moja sekretarka już mnie karciła. Że tykam się wszystkiego, gdzie nie moja sprawa. Radzi, bym to ograniczał.",
+      "pl": "Tak, rzeczywiście porządnie to rozbiliście. Przez jakiś czas nie będzie działać jak powinno… Chętnie bym poszedł to naprawić… ale nie da rady, co? Tak, sekretarz mówił. Że wtykanie nosa we wszystko to wścibstwo. Że mam trochę przystopować.",
       "kr_sha256": "4ac04858bbc3977f759279f66c4406d03bb7ccaf7538e8db0d3c68442b352af1",
-      "en_sha256": "7c27fcab4349b10e0de06fe894b94005a4b3e9fd0e82a5166ea3bb463c448a0d",
-      "origin": "ai"
+      "en_sha256": "7c27fcab4349b10e0de06fe894b94005a4b3e9fd0e82a5166ea3bb463c448a0d"
     },
     "dataList[id=announcer_enemy_specialbuff_34_1].dlg": {
-      "pl": "Ah... to urządzenie dźwięczy, kiedy wrogowie mają zamiar coś uczynić, co znacząco skróci bitwę na ich korzyść. Innymi słowy... wkrótce zyskają przewagę wystarczającą, by zakończyć starcie prędko.",
+      "pl": "Ach… Ta maszyna piszczy, kiedy wróg ma zdolność, która może skrócić mu czas. Czyli… wróg nabrał animuszu. Znalazł sposób, żeby szybko was zrównać z ziemią.",
       "kr_sha256": "cfa6ec8dab2e1238d3140ac2638d99cd9a83542e4eaa056d3fbf9e55729fc013",
-      "en_sha256": "cef9dfcf60eb97def3a3cc3f3fc8751b876a1aeef9f1682d8f591c4cf1664161",
-      "origin": "ai"
+      "en_sha256": "cef9dfcf60eb97def3a3cc3f3fc8751b876a1aeef9f1682d8f591c4cf1664161"
     },
     "dataList[id=announcer_enemy_specialdebuff_34_1].dlg": {
-      "pl": "O, coś odpaliliście? Czas do wrogiego zwycięstwa wydaje się wydłużać... a gdy rozciągnie się niemal w nieskończoność... to znaczyłoby tylko jedno, prawda?",
+      "pl": "O, uruchomiliście coś? Czas wroga chyba się wydłuża. Jeśli tak wydłuży się prawie do nieskończoności… to znaczy, że wróg ma kiepsko, nie?",
       "kr_sha256": "4dd9055ad02de0fc21b3dbc88a9432624b64262f3753e662819c74f23831077f",
-      "en_sha256": "e30fa91db40f8a3e667e26c52bf46e633f9d4da87fc8950701fbaacba14ed0a7",
-      "origin": "ai"
+      "en_sha256": "e30fa91db40f8a3e667e26c52bf46e633f9d4da87fc8950701fbaacba14ed0a7"
     },
     "dataList[id=announcer_enemy_specialgimmick_34_1].dlg": {
-      "pl": "Oof... ta jedna wyraźnie nie będzie prosta, co? Nakierunkowo szukałem takich zagadności, by oziębić głowę. Hm... no tak, ta nie wygląda zbyt trudna. Pierws— o, right. Wszyscy nienawidzą, gdy rozkładam odpowiedzi na talerzu... Dobra, zamknę się. Proszę, niech pan weźmie swój czas.",
+      "pl": "Ooo… Od razu widać, że wbudowali tu skomplikowany mechanizm. Czasem dla odprężenia szukałem takich łamigłówek i je rozwiązywałem, hm… Nietrudne. A, no tak. Kiedyś tak z marszu wypaliłem odpowiedź i wszyscy wokół strasznie się złościli… Tym razem posiedzę cicho. Przyjrzyjcie się dobrze.",
       "kr_sha256": "a8b3976be8f5f0a2310fe6e25590a8cb583fd74a5446f3da5151faf69e2ab606",
-      "en_sha256": "fa2d1b030756b591103431529ab230422080515440ac8987ffb9853b9379d50d",
-      "origin": "ai"
+      "en_sha256": "fa2d1b030756b591103431529ab230422080515440ac8987ffb9853b9379d50d"
     },
     "dataList[id=announcer_enemy_specialskill_34_1].dlg": {
-      "pl": "Ła, słyszycie? Czy mikrofon działa prawidłowo? Widzicie, mam przy sobie trzy detektory zmienności energii przestrzennej, a cała trójka szaleńczo dźwięczy! Och droga, chyba przytniemy tę sesję nagraniową!",
+      "pl": "Łał, słyszycie to? Dobrze się nagrywa na mikrofon? Mam przy sobie trzy urządzenia do pomiaru energii przestrzennej, wiecie? A teraz wszystkie trzy wyją jak oszalałe! Jak coś pójdzie nie tak… to nagranie może się tu skończyć!",
       "kr_sha256": "623e9a13d83ab4a179f960301c53eed69b239afd7fcad81d285da97797f748cc",
-      "en_sha256": "1f2ce572c6c9e7b46c95400eec9737b84bd13162561f4f56cf61a234057161c6",
-      "origin": "ai"
+      "en_sha256": "1f2ce572c6c9e7b46c95400eec9737b84bd13162561f4f56cf61a234057161c6"
     },
     "dataList[id=announcer_equip_34_1].dlg": {
-      "pl": "Potrzebujecie mnie do tego? Nieboga, wy żyjecie raczej... ciekawym życiem, nieprawdaż? No, nie widzę przeciwwskazań. Nazwecie mnie „Asystentem”? A może „Herbert”? Proszę, tylko nie „Dyrektor Nadrzędny” — to strasznie nudne, nie uważacie? A, proszę zrozumieć, że tu i ówdzie będę mówił odrobinę pośpiesznie; nie mogę poświęcić zbyt wiele czasu temu przedsięwzięciu.",
+      "pl": "Takie rzeczy też są wam potrzebne? Ale wy… macie ciekawe życie, co? Dobra, czemu nie. Będziecie mówić do mnie “asystencie”? Czy “Herbert”? Tylko nie “prezesie”, to nie jest zbyt zabawne. A, właśnie, nie mogę poświęcić na to za dużo czasu, więc może mówię trochę za szybko. Wybaczcie.",
       "kr_sha256": "070c2e749c56a9589d19d529addfedfc03295015c54c087591114bbb8f2b4975",
-      "en_sha256": "7261dfda94805ede663b07f694f6e8b832ecb2c11479030ed1b836cc7e05a49c",
-      "origin": "ai"
+      "en_sha256": "7261dfda94805ede663b07f694f6e8b832ecb2c11479030ed1b836cc7e05a49c"
     },
     "dataList[id=announcer_killenemy_34_1].dlg": {
-      "pl": "Nieboga, położyliście tego biedaka na stałe! Ja bym posłużył się znacznie mniej grubiańską metodą, ale... przyznać trzeba, że bycie świadkiem tak dzikich, surowych interakcji fizyki ma swój urok.",
+      "pl": "O rety, w końcu całkiem go zatrzymaliście! No, ja bym go zatrzymał jakąś bardziej wyrafinowaną metodą… ale czasem miło popatrzeć na takie surowe prawa fizyki.",
       "kr_sha256": "7beacd4c21ed0c058d4605a885cf88f13c8a8273c74879095f39ca7d013eb80e",
-      "en_sha256": "149dd9462538f5f70ac6de24e8f463f412ca55544fdbca81872f6d4b55700f87",
-      "origin": "ai"
+      "en_sha256": "149dd9462538f5f70ac6de24e8f463f412ca55544fdbca81872f6d4b55700f87"
     },
     "dataList[id=announcer_multikillenemy_34_1].dlg": {
-      "pl": "Wiedziecie, jak efektywnie zużywać swój czas? Robić wiele naraz. Ludzie nazywają to „multitaskingiem”, prawda? Właśnie to zrobiliście. Gdyby czas miał uczucia, ten, który właśnie zużyliście, odszedłby zadowolony.",
+      "pl": "Wiecie, jak najwydajniej wykorzystać czas? Robić kilka rzeczy naraz. Mówi się na to wielozadaniowość, nie? Właśnie to zrobiliście. Gdyby czas zużyty na ten atak miał uczucia, pewnie uznałby, że został dobrze wykorzystany.",
       "kr_sha256": "7a468a64e6ce262d69f2d99dab95ef2c16b95f608d1ee65886072d8c0f681097",
-      "en_sha256": "20ae050276bc6d7a307e5efbecf9a4fa299bbc46f32257dbee91cc742d535053",
-      "origin": "ai"
+      "en_sha256": "20ae050276bc6d7a307e5efbecf9a4fa299bbc46f32257dbee91cc742d535053"
     },
     "dataList[id=announcer_round_givebigdmg_34_1].dlg": {
-      "pl": "Igiełka strzałem poleciała na sam drugi koniec!? Szczerze mówiąc, nie sądziłem, że siedzicie w stanie uderzyć tak mocno naraz — przyniosłem maszynę z dawnych czasów. No cóż, choć nie znam dokładnych wartości, udało wam się zadanie naprawdę imponującego ciosu. Macie prawo do dumy.",
+      "pl": "Wskazówka nagle skoczyła?! Szczerze mówiąc, nie wiedziałem, że zadacie naraz tak silny atak, i przyniosłem maszynę zrobioną bardzo dawno temu. No, dokładnej wartości nie znam, ale w każdym razie udał wam się wspaniały atak. Możecie być z siebie dumni.",
       "kr_sha256": "3bf27d4f77985cfe53f35ba19f74b561976d8ea75debffe0ec6e26f7c99e8a2f",
-      "en_sha256": "9848397a8757ac8087bd553cc74191850561dd557068743de5d8b49e5550fcac",
-      "origin": "ai"
+      "en_sha256": "9848397a8757ac8087bd553cc74191850561dd557068743de5d8b49e5550fcac"
     },
     "dataList[id=announcer_round_givebigdmg_34_2].dlg": {
-      "pl": "Państwa potężny cios z przedtem strzelił igłę aż do końca i nie zanosi się, by wróciła. Hm, chyba muszę na chwilę otworzyć to urządzenie... a, czy w tym ubraniu nie noszę wkrętaka? Hm... teraz muszę się skupić, więc skończę mówić. A, tak przy okazji — dobra robota.",
+      "pl": "Przez ten wasz mocny atak wskazówka weszła na sam koniec skali i nie wraca. Chyba muszę to na chwilę naprawić… Ach, w tym ubraniu nie nosiłem śrubokrętu? Hm… Muszę się skupić, więc przestanę mówić. A, dobra robota.",
       "kr_sha256": "15ec570ae3f083f720659b6c82c8de25d32cf01f9aa0c679078d0b78eb78db2f",
-      "en_sha256": "e9e10b615b065029d76032f2b4a4f2c7bf36204188743f25782f9f679e1615bd",
-      "origin": "ai"
+      "en_sha256": "e9e10b615b065029d76032f2b4a4f2c7bf36204188743f25782f9f679e1615bd"
     },
     "dataList[id=announcer_round_takebigdmg_34_1].dlg": {
-      "pl": "Minęła chwila, odkąd oglądaliśmy czerwony alarm, nieprawdaż? To pierwsze od czasu, gdy ludzie z Jurodiwych wrzucili bombę do naszego lobby! Ranno wtedy mnóstwo naszych ochroniarzy... Wy też na pewno mocno cierpicie.",
+      "pl": "Czerwony alarm, dawno go nie widziałem! Pierwszy raz od czasu, kiedy Jurodiwi rzucili bombę przy wejściu do naszej firmy! Ochrona wtedy strasznie oberwała… Wy pewnie też strasznie oberwaliście.",
       "kr_sha256": "953084d2b477a30d0be847cbb469e929c05ee5577c5baaa49776b4f43e2b380c",
-      "en_sha256": "96593c4961a9a9969fba1a39fb6c1a800c170511e1086b08502e6b91eb67239b",
-      "origin": "ai"
+      "en_sha256": "96593c4961a9a9969fba1a39fb6c1a800c170511e1086b08502e6b91eb67239b"
     },
     "dataList[id=announcer_round_takebigdmg_34_2].dlg": {
-      "pl": "Fakt, że alarm nadal dźwięczy, znaczy, że jeszcze nie odzyskaliście sił po stratach. No... racja, nie jesteście maszynami. Ten ból w końcu Was dogoni, zwłaszcza przy odbudowie. A, trofeum za udział nie ma sił na przewinięcie zegara? No tak. Tak imponujące zdatności zwykle mają swoje ograniczenia.",
+      "pl": "Jeśli alarm nie gaśnie, to znaczy, że jeszcze nie naprawiliście szkód. No… w sumie nie jesteście maszynami, a tak boleśnie oberwaliście, to szybko się nie naprawicie. A, Dyplomowi za Udział trudno teraz cofnąć czas? No tak, taka zdolność musi mieć jakieś ograniczenia.",
       "kr_sha256": "05ae85ce2778a09310fca12de01f75d9e9dc1a24891e75c9e552719c72d85af3",
-      "en_sha256": "dccdacb9fb1fa4e170cc013c20913ffbd63783c966f4db7f4cd6d2a89d5f7a1f",
-      "origin": "ai"
+      "en_sha256": "dccdacb9fb1fa4e170cc013c20913ffbd63783c966f4db7f4cd6d2a89d5f7a1f"
     },
     "dataList[id=announcer_specialcheer_34_1].dlg": {
-      "pl": "Ah, dzień dobry? Jak słyszycie wyraźnie, mój prototyp wynalazku V32 wydaje całkiem hałas. Pozwólcie, że wyjaśnię, co to znaczy. W skrócie: ten alarm oznacza, że... zaraz wszyscy pójdziecie do ziemi! Więc albo przemyślcie prędko nową strategię, albo... odsuńcie się od obecnego zagrożenia, hm?",
+      "pl": "A, słuchajcie! Mój wynalazek, prototyp nr 32, strasznie piszczy. A to znaczy… że jesteście o krok od tego, żeby wszyscy zginąć! Alarm oznacza, że trzeba szybko przemyśleć strategię… albo uciekać, nie?",
       "kr_sha256": "db4962fdfa7b7f8deb61be87ac6f56270771ac89681b685502ea46b0cfc8ce10",
-      "en_sha256": "78e16c283de300174c1e04360b166679b8752f9ff5830ec0cc12bc291465e631",
-      "origin": "ai"
+      "en_sha256": "78e16c283de300174c1e04360b166679b8752f9ff5830ec0cc12bc291465e631"
     },
     "dataList[id=announcer_specialcheer_34_2].dlg": {
-      "pl": "Zdążyliście już pewnie otrzymać wszystkie ostrzeżenia, ale gdybyście byli zbyt zajęci, by o nich pamiętać — może blaknąć zbyt szybko — powtórzę jeszcze raz. W tym tempie zwycięstwo będzie trudne. Powód też podać? Nie zostało wam sił, by utrzymać bitwę. A, gdybyście byli pracownikami naszej firmy... moglibyśmy przyspieszyć czas i spróbować innej focha.",
+      "pl": "Pewnie dostaliście już wszystkie ostrzeżenia, ale może jesteście zajęci albo trochę wam się zapomina, więc powtórzę. Jak tak dalej pójdzie, trudno wam będzie wygrać. Powód też by się przydał, nie? Nie zostało wam sił, żeby ciągnąć walkę. Ach, gdybyście byli pracownikami mojej firmy, można by trochę przyspieszyć czas i spróbować czegoś innego.",
       "kr_sha256": "befd037bbcafcfe54fa248f0ec638d51d2b9027e41f2a40fdfa84ca8b3e41151",
-      "en_sha256": "a235c5704386109900d8d1e8773b4f5ce5bd566a28ee73e3e8b40361bea7b39a",
-      "origin": "ai"
+      "en_sha256": "a235c5704386109900d8d1e8773b4f5ce5bd566a28ee73e3e8b40361bea7b39a"
     }
   }
 }

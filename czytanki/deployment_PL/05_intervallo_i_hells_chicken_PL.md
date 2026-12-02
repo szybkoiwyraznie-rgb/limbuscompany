@@ -635,44 +635,44 @@ Wciąż pogrążony w echu déjà vu, ruszyłem dalej.
 
 *Opis przy wcześniejszym spotkaniu: Zagubiony ochroniarz punktu kontrolnego K Corp., Oszołomiony ochroniarz punktu kontrolnego K Corp..*
 
-**Wydarzenie · Spór o Kurczaka** (sektor 3) — *Za chrupiącym zapachem*
+**Wydarzenie · Stronnictwo Chicken** (sektor 3) — *Za chrupiącym zapachem*
 
-Dostrzegamy tych, którzy zagradzają drogę.  
-Siedzą przy stole, wrzeszcząc na siebie.  
-"Spójrz na ten soczysty kawałek! Gęsty sok ściekający po włóknach wybornego mięsa... To jest to, czym jest kurczak!"  
-"Nie. Ten kawałek ma czysty smak, bez ani grama tłuszczu brudzącego język. To jest ten prawdziwy."  
-Obie osoby odwracają się naraz ku tobie.  
-"Ty tam! Powiedz nam, który jest lepszy!"
+Drogę tarasują jakieś postacie.  
+Siedzą naprzeciw siebie przy stole i przekrzykują się nawzajem.  
+“Patrz, jaki soczysty! Sok spływa strużkami i podkreśla włókna mięsa… To jest prawdziwy kurczak!”  
+“Błąd. Ten delikatny smak bez grama tłuszczu. Oto prawdziwy kurczak.”  
+Obaj jednocześnie spoglądają w naszą stronę.  
+“Ty tam! Co jest smaczniejsze?!”
 
 **Wybór 1:** Kurczak to kurczak.
 
-"To jest... prawda."  
-"Niezaprzeczalny argument."  
-Opuscili wskazujące dłonie i uspokoili się.  
-"Głupio było o to walczyć, co."  
-"Prawda... Jedną prawdą jest to, że kurczak zawsze ma rację."  
-Po gorącym uścisku dłoni oboje wręczyli wam kubeł kurczaka.  
-"Mądry smakosz taki jak ty zasługuje na oba kawałki. Prosimy, weź to, nalegamy."
+“To… prawda.”  
+“Niepodważalna racja.”  
+Opuścili wycelowane w siebie palce i ochłonęli.  
+“Kłóciliśmy się o jakieś dziwactwa, co?”  
+“No tak… Prawda jest taka, że kurczak zawsze ma rację.”  
+Uścisnęli sobie gorąco dłonie i oddali nam cały kubełek kurczaka, który stał między nimi.  
+“Mądrej głowie należą się oba. Przyjmij go, proszę.”
 
-**Wybór 2:** To muszą być udko-udka, soczyste i gęste.
+**Wybór 2:** Uczta soczystości, czyli udko.
 
-"No proszę! Udko jest lepsze!"  
-"Nie znasz się na dobrym smaku."  
-Trzymający pierś kurczaka westchnął z niedowierzaniem.  
-"Ey! Oto nagroda. Zasługujesz na własne udko."  
-Zadowolony, ten z udkiem wręczył ci inne z kubełka.  
-"Liczę na ciebie, że utrzymasz tę nogę w górze!"  
-Nie wiedząc, co to za zlecenie, opuściłeś stół z udkiem.
+“No widzisz! Udko jest smaczniejsze!”  
+“Ktoś, kto nie zna się na smaku.”  
+Ten z piersią westchnął ciężko, jakby nie wierzył własnym uszom.  
+“Hej! Nagroda. Tobie też należy się udko.”  
+Ten z udkiem, wyraźnie zadowolony, wyjął z kubełka udko i nam je podał.  
+“Liczę na ciebie w sprawie udek, także na przyszłość!”  
+Nie wiem, w jakiej sprawie na nas liczy, ale wzięliśmy udko i odeszliśmy.
 
-**Wybór 3:** To pierś, rzecz jasna — nieskalana i krystaliczna.
+**Wybór 3:** Delikatny smak, czyli pierś.
 
-"Nie ma mowy! Zrezygnujesz z tej uczty soczystości...?"  
-"To nie sok, to tłuszcz. Pierś jest zdrowa, lekka, przychodzi w obfitych porcjach i łatwo się ją je — to oczywisty, rozsądny wybór."  
-Trzymający kawałek piersi kurczaka przyjemnie skwitował.  
-"Proszę, nagroda dla ciebie. Weź tę pierś."  
-Z kubełka wyjęto niemały kawałek.  
-"Powodzenia z przyrostami. Trzymam kciuki za zdrowie."  
-Nie wiedząc, co masz przyrastać, opuściłeś stół z piersią kurczaka.
+“Niemożliwe! Rezygnujesz z tej uczty soczystości…?”  
+“To nie sok, tylko tłuszcz. Zdrowa, delikatna, sycąca i łatwa do jedzenia pierś to racjonalny wybór.”  
+Ten z piersią wyrecytował to z wyraźnym zadowoleniem.  
+“Proszę, nagroda dla ciebie. Weź tę pierś.”  
+Z kubełka wyjęto dużą pierś.  
+“Niech masa rośnie. I dużo zdrowia.”  
+Nie wiem, jaka masa ma rosnąć, ale wzięliśmy pierś i odeszliśmy.
 
 **Spotkanie 4 · Walka** (sektor 4) — *Za chrupiącym zapachem*
 
@@ -680,79 +680,79 @@ Nie wiedząc, co masz przyrastać, opuściłeś stół z piersią kurczaka.
 
 *Opis przy wcześniejszym spotkaniu: Skołowany ochroniarz punktu kontrolnego K Corp., Zagubiony ochroniarz punktu kontrolnego K Corp., Oszołomiony ochroniarz punktu kontrolnego K Corp., Osłupiały ochroniarz punktu kontrolnego K Corp..*
 
-**Wydarzenie · Tango Kurzej Namiętności** (sektor 5) — *Za chrupiącym zapachem*
+**Wydarzenie · Namiętne Tango Kurczęcia** (sektor 5) — *Za chrupiącym zapachem*
 
-Jaśniejący reflektor oświetla część gwarliwego rejonu.  
-Wygląda na to, że kurczaki uczestniczą w... balu.  
-"To tango."  
-Wpatrując się w ich ruchy — czy to taniec, czy zapas — dostrzegasz, jak z jednego z nich wycieka sos.  
-Sam chyba się o tym nie dowiaduje...
+W gwarnym wnętrzu jeden reflektor ostro oświetla parkiet.  
+Wygląda to na… bal kurcząt.  
+“To tango, jak widzę.”  
+Gdy przyglądam się czemuś, co nie wiadomo, czy jest tańcem, czy zapasami, zauważam, że z jednego kurczęcia wycieka sos.  
+Samo zainteresowane kurczę chyba nic nie wie…
 
-**Wybór 1:** Powiedzmy mu prawdę.
+**Wybór 1:** Powiedzieć mu prawdę.
 
-"Baczcie!!!!! Z twego ciała wycieka sos!!!!!!"  
-"Nie krzycz tak głośno, głupku..."  
-Powiadomiony o wycieku kurczak prędko przemaszerował skrzydłami po swoim grzbiecie — raczej po tym, co uchodzi za jego grzbiet.  
-Niestety, węzeł na jego szwach poluzował się.  
-"Kieegh, kiiierg…"  
-Czy chodzi o to, że sam nie zdoła? Zbliżając się ze smugą kapającego sosu, trzymał w dłoniach — raczej skrzydłach — nić i igłę.  
-Chce, byśmy zaszyły jego grzbiet?
+“Hej, ty tam!!!!! Wszak sos z ciebie cieknie!!!!!!”  
+“Nie drzyj się tak, głupia…”  
+Kurczę, któremu zwrócono uwagę, w pośpiechu obmacało swoje plecy (a przynajmniej to, co uznaliśmy za plecy).  
+Niestety szew, który powinien być ciasno zawiązany, się poluzował.  
+“Kie, kiiieep…”  
+Czyżby samo nie dawało rady? Podeszło, kapiąc sosem, z igłą i nicią w ręce (albo w skrzydle).  
+Czy chce, żeby je zaszyć?
 
-*Dalej: Tango Kurzej Namiętności (ciąg dalszy poniżej).*
+*Dalej: Namiętne Tango Kurczęcia (ciąg dalszy poniżej).*
 
-**Wybór 2:** Nie widzieliśmy nic.
+**Wybór 2:** Udawać, że nic nie widać.
 
-"Nie powiedzieć mu?"  
-"Yeah, lecz~ Wygląda całkiem szczęśliwie teraz, nie? Co tam szkodzi posiedzieć i popatrzeć jeszcze chwilę, co?"  
-"Co będzie, gdy straci cały sos?"  
-"Może stanie po prostu słabo doprawionym kurczakiem."  
-Z czasem wyciek ustał.  
-"Kiehg!"  
-Chyba zauważył, że stał się lżejszy? Nagle zaprezentował skomplikowany ruch techniczny.  
-"Zdumiewające."  
-Kurczaki wokół przerwały swoje tańce i zapatrzyły się na jego występ. Wkrótce podszedł do wykonawcy, wydając głosy przypominające wiwaty.  
-Wyszły z reflektora, podrzucając tego wybitnego w górę i w dół w celebracji.  
-To, co zostało... to tylko rozlany sos.
+“Czyż nie trzeba mu powiedzieć?”  
+“Ale wiesz~ Nie wygląda teraz na całkiem szczęśliwe? Może popatrzymy jeszcze trochę?”  
+“A co, jeśli wycieknie cały sos?”  
+“Chyba po prostu będzie z niego słabiej doprawiony kurczak.”  
+W końcu sos przestał wyciekać.  
+“Kiet!”  
+Czyżby poczuło, że zrobiło mu się lżej? Nagle zaprezentowało niezwykle trudną figurę.  
+“Zdumiewające.”  
+Nawet kurczęta tańczące wokół zapatrzyły się w nie jak urzeczone, po czym z dziwacznym okrzykiem podeszły bliżej.  
+Podrzucając je w górę, zniknęły poza kręgiem światła.  
+Został tylko… rozlany sos.
 
-**Wybór 3:** Zauważalnie dajemy wskazówki.
+**Wybór 3:** Dyskretnie podsunąć wskazówkę.
 
-"Mm-mmm~ Ale czuję coś pysznego! Ciekawe, skąd ten zapach się ta~czy?!"  
-"... Widocznie głupotą byłoby oczekiwać bardziej wiarygodnej gry aktorskiej."  
-Głos Grzesznika sprawił, że kurczaki natychmiast przerwały swój żarliwy taniec.  
-Obmacykując sobie nawzajem grzbiety, wkrótce znalazły epicentrum wycieku.  
-"Kieh, kierg."  
-"Giiegh."  
-Bez paniki przyniosły nić i igłę, by zaszyć jego grzbiet — raczej to, co uchodzi za grzbiet.  
-Ich biegłość była nieskalana.  
-Gdy szycie się skończyło, zniknęły w mroku.  
-To, co zostało, to tylko nić i igła, których użyły.
+“Mmm~ Ale smakowicie pachnie, tylko skąąąd to?!”  
+“…Na bardziej przekonujące aktorstwo chyba nie ma co liczyć.”  
+Może to dzięki okrzykowi Grzesznika rozpląsane kurczęta jednocześnie stanęły.  
+Obejrzały sobie nawzajem plecy i wkrótce znalazły źródło wycieku.  
+“Kie, kiep.”  
+“Kie.”  
+Bez paniki zaszyły igłą i nicią jego plecy (a przynajmniej to, co uznaliśmy za plecy).  
+Robiły to wprawnie i bez zarzutu.  
+Gdy skończyły, drobnym kroczkiem zniknęły poza kręgiem światła.  
+Zostały tylko igła i nić, których używały.
 
-**Tango Kurzej Namiętności — ciąg dalszy** *(po wyborze „Powiedzmy mu prawdę.”)*
+**Namiętne Tango Kurczęcia — ciąg dalszy** *(po wyborze „Powiedzieć mu prawdę.”)*
 
-Kura z akcesoriami do szycia błaga wypukłymi oczami.  
-Ktoś musi to zrobić. Tych oczu nie da się zignorować.
+Kurczę z igłą i nicią patrzy na Grzeszników błyszczącymi oczkami.  
+Ktoś i tak musi to zrobić. Nie sposób zignorować tych oczek.
 
-*Wybór:* Czyje dłonie nadają się do tego zadania?
+*Wybór:* Który Grzesznik ma najzręczniejsze ręce?
 
-*Sukces:* Grzesznik niepewnie ruszył naprzód.  
-"Mmh…"  
-Wziąwszy nitkę i igłę, Grzesznik usiadł za kurą.  
-Nieporadnymi, lecz ostrożnymi rękami zaczął zaszywać szew klasyczną metodą.  
-"Kieph."  
-Na szczęście chyba nie czuła bólu igły.  
-Gdy szycie dobiegło końca, wskoczyła Grzesznikowi na kolana, jakby dziękowała.  
-"Kieeh!"  
-Grzesznik był konsternowany, lecz zadowolony.
+*Sukces:* Grzesznik wystąpił naprzód niepewnie, jakby nie miał wyjścia.  
+“Hm…”  
+Wziął igłę i nić, po czym usiadł za kurczęciem.  
+I zaczął zszywać, niezgrabnie, ale jak należy.  
+“Kiep.”  
+Na szczęście to coś chyba nie czuje bólu zszywania.  
+Gdy tylko skończył, to coś wskoczyło w ramiona Grzesznika, jakby chciało podziękować.  
+“Kieee!”  
+Grzesznik był zakłopotany.
 
-*Porażka:* Grzesznik ruszył z dumą.  
-"No to proszę…"  
-Wziąwszy nitkę i igłę, Grzesznik usiadł za kurą.  
-Lecz mimo początkowej pewności szwy robiły się coraz krzywe.  
-"Kieerh!"  
-Zanim Grzesznik zdążył skończyć, kura odepchnęła Grzesznika.  
-"…Czemu od razu sama tego nie zrobiłaś?"  
-Wydarła przybory i sama się zaszyła, po czym zniknęła gdzieś w kącie.  
-Grzesznik został w konsternacji.
+*Porażka:* Grzesznik podszedł pewnym krokiem.  
+“No to…”  
+Wziął igłę i nić, po czym usiadł za kurczęciem.  
+Ale wbrew tej pewności szew wychodził coraz bardziej krzywy.  
+“Kieeek!”  
+Nim skończył zszywać, kurczę odepchnęło Grzesznika.  
+“…To mogłem od razu zrobić to sam, nie?”  
+Po czym wyrwało mu igłę i nić, samo się zszyło i gdzieś zniknęło.  
+Grzesznikowi pozostało tylko zakłopotanie.
 
 **Spotkanie 5 · Walka z Anomalią** (sektor 6; ścieżka 1 z 3) — *Za chrupiącym zapachem*
 
@@ -844,44 +844,44 @@ Wciąż pogrążony w echu déjà vu, ruszyłem dalej.
 
 *Opis przy wcześniejszym spotkaniu: Zagubiony ochroniarz punktu kontrolnego K Corp., Oszołomiony ochroniarz punktu kontrolnego K Corp..*
 
-**Wydarzenie · Spór o Kurczaka** (sektor 3) — *Za chrupiącym zapachem*
+**Wydarzenie · Stronnictwo Chicken** (sektor 3) — *Za chrupiącym zapachem*
 
-Dostrzegamy tych, którzy zagradzają drogę.  
-Siedzą przy stole, wrzeszcząc na siebie.  
-"Spójrz na ten soczysty kawałek! Gęsty sok ściekający po włóknach wybornego mięsa... To jest to, czym jest kurczak!"  
-"Nie. Ten kawałek ma czysty smak, bez ani grama tłuszczu brudzącego język. To jest ten prawdziwy."  
-Obie osoby odwracają się naraz ku tobie.  
-"Ty tam! Powiedz nam, który jest lepszy!"
+Drogę tarasują jakieś postacie.  
+Siedzą naprzeciw siebie przy stole i przekrzykują się nawzajem.  
+“Patrz, jaki soczysty! Sok spływa strużkami i podkreśla włókna mięsa… To jest prawdziwy kurczak!”  
+“Błąd. Ten delikatny smak bez grama tłuszczu. Oto prawdziwy kurczak.”  
+Obaj jednocześnie spoglądają w naszą stronę.  
+“Ty tam! Co jest smaczniejsze?!”
 
 **Wybór 1:** Kurczak to kurczak.
 
-"To jest... prawda."  
-"Niezaprzeczalny argument."  
-Opuscili wskazujące dłonie i uspokoili się.  
-"Głupio było o to walczyć, co."  
-"Prawda... Jedną prawdą jest to, że kurczak zawsze ma rację."  
-Po gorącym uścisku dłoni oboje wręczyli wam kubeł kurczaka.  
-"Mądry smakosz taki jak ty zasługuje na oba kawałki. Prosimy, weź to, nalegamy."
+“To… prawda.”  
+“Niepodważalna racja.”  
+Opuścili wycelowane w siebie palce i ochłonęli.  
+“Kłóciliśmy się o jakieś dziwactwa, co?”  
+“No tak… Prawda jest taka, że kurczak zawsze ma rację.”  
+Uścisnęli sobie gorąco dłonie i oddali nam cały kubełek kurczaka, który stał między nimi.  
+“Mądrej głowie należą się oba. Przyjmij go, proszę.”
 
-**Wybór 2:** To muszą być udko-udka, soczyste i gęste.
+**Wybór 2:** Uczta soczystości, czyli udko.
 
-"No proszę! Udko jest lepsze!"  
-"Nie znasz się na dobrym smaku."  
-Trzymający pierś kurczaka westchnął z niedowierzaniem.  
-"Ey! Oto nagroda. Zasługujesz na własne udko."  
-Zadowolony, ten z udkiem wręczył ci inne z kubełka.  
-"Liczę na ciebie, że utrzymasz tę nogę w górze!"  
-Nie wiedząc, co to za zlecenie, opuściłeś stół z udkiem.
+“No widzisz! Udko jest smaczniejsze!”  
+“Ktoś, kto nie zna się na smaku.”  
+Ten z piersią westchnął ciężko, jakby nie wierzył własnym uszom.  
+“Hej! Nagroda. Tobie też należy się udko.”  
+Ten z udkiem, wyraźnie zadowolony, wyjął z kubełka udko i nam je podał.  
+“Liczę na ciebie w sprawie udek, także na przyszłość!”  
+Nie wiem, w jakiej sprawie na nas liczy, ale wzięliśmy udko i odeszliśmy.
 
-**Wybór 3:** To pierś, rzecz jasna — nieskalana i krystaliczna.
+**Wybór 3:** Delikatny smak, czyli pierś.
 
-"Nie ma mowy! Zrezygnujesz z tej uczty soczystości...?"  
-"To nie sok, to tłuszcz. Pierś jest zdrowa, lekka, przychodzi w obfitych porcjach i łatwo się ją je — to oczywisty, rozsądny wybór."  
-Trzymający kawałek piersi kurczaka przyjemnie skwitował.  
-"Proszę, nagroda dla ciebie. Weź tę pierś."  
-Z kubełka wyjęto niemały kawałek.  
-"Powodzenia z przyrostami. Trzymam kciuki za zdrowie."  
-Nie wiedząc, co masz przyrastać, opuściłeś stół z piersią kurczaka.
+“Niemożliwe! Rezygnujesz z tej uczty soczystości…?”  
+“To nie sok, tylko tłuszcz. Zdrowa, delikatna, sycąca i łatwa do jedzenia pierś to racjonalny wybór.”  
+Ten z piersią wyrecytował to z wyraźnym zadowoleniem.  
+“Proszę, nagroda dla ciebie. Weź tę pierś.”  
+Z kubełka wyjęto dużą pierś.  
+“Niech masa rośnie. I dużo zdrowia.”  
+Nie wiem, jaka masa ma rosnąć, ale wzięliśmy pierś i odeszliśmy.
 
 **Spotkanie 4 · Walka** (sektor 4) — *Za chrupiącym zapachem*
 
@@ -889,79 +889,79 @@ Nie wiedząc, co masz przyrastać, opuściłeś stół z piersią kurczaka.
 
 *Opis przy wcześniejszym spotkaniu: Skołowany ochroniarz punktu kontrolnego K Corp., Zagubiony ochroniarz punktu kontrolnego K Corp., Oszołomiony ochroniarz punktu kontrolnego K Corp., Osłupiały ochroniarz punktu kontrolnego K Corp..*
 
-**Wydarzenie · Tango Kurzej Namiętności** (sektor 5) — *Za chrupiącym zapachem*
+**Wydarzenie · Namiętne Tango Kurczęcia** (sektor 5) — *Za chrupiącym zapachem*
 
-Jaśniejący reflektor oświetla część gwarliwego rejonu.  
-Wygląda na to, że kurczaki uczestniczą w... balu.  
-"To tango."  
-Wpatrując się w ich ruchy — czy to taniec, czy zapas — dostrzegasz, jak z jednego z nich wycieka sos.  
-Sam chyba się o tym nie dowiaduje...
+W gwarnym wnętrzu jeden reflektor ostro oświetla parkiet.  
+Wygląda to na… bal kurcząt.  
+“To tango, jak widzę.”  
+Gdy przyglądam się czemuś, co nie wiadomo, czy jest tańcem, czy zapasami, zauważam, że z jednego kurczęcia wycieka sos.  
+Samo zainteresowane kurczę chyba nic nie wie…
 
-**Wybór 1:** Powiedzmy mu prawdę.
+**Wybór 1:** Powiedzieć mu prawdę.
 
-"Baczcie!!!!! Z twego ciała wycieka sos!!!!!!"  
-"Nie krzycz tak głośno, głupku..."  
-Powiadomiony o wycieku kurczak prędko przemaszerował skrzydłami po swoim grzbiecie — raczej po tym, co uchodzi za jego grzbiet.  
-Niestety, węzeł na jego szwach poluzował się.  
-"Kieegh, kiiierg…"  
-Czy chodzi o to, że sam nie zdoła? Zbliżając się ze smugą kapającego sosu, trzymał w dłoniach — raczej skrzydłach — nić i igłę.  
-Chce, byśmy zaszyły jego grzbiet?
+“Hej, ty tam!!!!! Wszak sos z ciebie cieknie!!!!!!”  
+“Nie drzyj się tak, głupia…”  
+Kurczę, któremu zwrócono uwagę, w pośpiechu obmacało swoje plecy (a przynajmniej to, co uznaliśmy za plecy).  
+Niestety szew, który powinien być ciasno zawiązany, się poluzował.  
+“Kie, kiiieep…”  
+Czyżby samo nie dawało rady? Podeszło, kapiąc sosem, z igłą i nicią w ręce (albo w skrzydle).  
+Czy chce, żeby je zaszyć?
 
-*Dalej: Tango Kurzej Namiętności (ciąg dalszy poniżej).*
+*Dalej: Namiętne Tango Kurczęcia (ciąg dalszy poniżej).*
 
-**Wybór 2:** Nie widzieliśmy nic.
+**Wybór 2:** Udawać, że nic nie widać.
 
-"Nie powiedzieć mu?"  
-"Yeah, lecz~ Wygląda całkiem szczęśliwie teraz, nie? Co tam szkodzi posiedzieć i popatrzeć jeszcze chwilę, co?"  
-"Co będzie, gdy straci cały sos?"  
-"Może stanie po prostu słabo doprawionym kurczakiem."  
-Z czasem wyciek ustał.  
-"Kiehg!"  
-Chyba zauważył, że stał się lżejszy? Nagle zaprezentował skomplikowany ruch techniczny.  
-"Zdumiewające."  
-Kurczaki wokół przerwały swoje tańce i zapatrzyły się na jego występ. Wkrótce podszedł do wykonawcy, wydając głosy przypominające wiwaty.  
-Wyszły z reflektora, podrzucając tego wybitnego w górę i w dół w celebracji.  
-To, co zostało... to tylko rozlany sos.
+“Czyż nie trzeba mu powiedzieć?”  
+“Ale wiesz~ Nie wygląda teraz na całkiem szczęśliwe? Może popatrzymy jeszcze trochę?”  
+“A co, jeśli wycieknie cały sos?”  
+“Chyba po prostu będzie z niego słabiej doprawiony kurczak.”  
+W końcu sos przestał wyciekać.  
+“Kiet!”  
+Czyżby poczuło, że zrobiło mu się lżej? Nagle zaprezentowało niezwykle trudną figurę.  
+“Zdumiewające.”  
+Nawet kurczęta tańczące wokół zapatrzyły się w nie jak urzeczone, po czym z dziwacznym okrzykiem podeszły bliżej.  
+Podrzucając je w górę, zniknęły poza kręgiem światła.  
+Został tylko… rozlany sos.
 
-**Wybór 3:** Zauważalnie dajemy wskazówki.
+**Wybór 3:** Dyskretnie podsunąć wskazówkę.
 
-"Mm-mmm~ Ale czuję coś pysznego! Ciekawe, skąd ten zapach się ta~czy?!"  
-"... Widocznie głupotą byłoby oczekiwać bardziej wiarygodnej gry aktorskiej."  
-Głos Grzesznika sprawił, że kurczaki natychmiast przerwały swój żarliwy taniec.  
-Obmacykując sobie nawzajem grzbiety, wkrótce znalazły epicentrum wycieku.  
-"Kieh, kierg."  
-"Giiegh."  
-Bez paniki przyniosły nić i igłę, by zaszyć jego grzbiet — raczej to, co uchodzi za grzbiet.  
-Ich biegłość była nieskalana.  
-Gdy szycie się skończyło, zniknęły w mroku.  
-To, co zostało, to tylko nić i igła, których użyły.
+“Mmm~ Ale smakowicie pachnie, tylko skąąąd to?!”  
+“…Na bardziej przekonujące aktorstwo chyba nie ma co liczyć.”  
+Może to dzięki okrzykowi Grzesznika rozpląsane kurczęta jednocześnie stanęły.  
+Obejrzały sobie nawzajem plecy i wkrótce znalazły źródło wycieku.  
+“Kie, kiep.”  
+“Kie.”  
+Bez paniki zaszyły igłą i nicią jego plecy (a przynajmniej to, co uznaliśmy za plecy).  
+Robiły to wprawnie i bez zarzutu.  
+Gdy skończyły, drobnym kroczkiem zniknęły poza kręgiem światła.  
+Zostały tylko igła i nić, których używały.
 
-**Tango Kurzej Namiętności — ciąg dalszy** *(po wyborze „Powiedzmy mu prawdę.”)*
+**Namiętne Tango Kurczęcia — ciąg dalszy** *(po wyborze „Powiedzieć mu prawdę.”)*
 
-Kura z akcesoriami do szycia błaga wypukłymi oczami.  
-Ktoś musi to zrobić. Tych oczu nie da się zignorować.
+Kurczę z igłą i nicią patrzy na Grzeszników błyszczącymi oczkami.  
+Ktoś i tak musi to zrobić. Nie sposób zignorować tych oczek.
 
-*Wybór:* Czyje dłonie nadają się do tego zadania?
+*Wybór:* Który Grzesznik ma najzręczniejsze ręce?
 
-*Sukces:* Grzesznik niepewnie ruszył naprzód.  
-"Mmh…"  
-Wziąwszy nitkę i igłę, Grzesznik usiadł za kurą.  
-Nieporadnymi, lecz ostrożnymi rękami zaczął zaszywać szew klasyczną metodą.  
-"Kieph."  
-Na szczęście chyba nie czuła bólu igły.  
-Gdy szycie dobiegło końca, wskoczyła Grzesznikowi na kolana, jakby dziękowała.  
-"Kieeh!"  
-Grzesznik był konsternowany, lecz zadowolony.
+*Sukces:* Grzesznik wystąpił naprzód niepewnie, jakby nie miał wyjścia.  
+“Hm…”  
+Wziął igłę i nić, po czym usiadł za kurczęciem.  
+I zaczął zszywać, niezgrabnie, ale jak należy.  
+“Kiep.”  
+Na szczęście to coś chyba nie czuje bólu zszywania.  
+Gdy tylko skończył, to coś wskoczyło w ramiona Grzesznika, jakby chciało podziękować.  
+“Kieee!”  
+Grzesznik był zakłopotany.
 
-*Porażka:* Grzesznik ruszył z dumą.  
-"No to proszę…"  
-Wziąwszy nitkę i igłę, Grzesznik usiadł za kurą.  
-Lecz mimo początkowej pewności szwy robiły się coraz krzywe.  
-"Kieerh!"  
-Zanim Grzesznik zdążył skończyć, kura odepchnęła Grzesznika.  
-"…Czemu od razu sama tego nie zrobiłaś?"  
-Wydarła przybory i sama się zaszyła, po czym zniknęła gdzieś w kącie.  
-Grzesznik został w konsternacji.
+*Porażka:* Grzesznik podszedł pewnym krokiem.  
+“No to…”  
+Wziął igłę i nić, po czym usiadł za kurczęciem.  
+Ale wbrew tej pewności szew wychodził coraz bardziej krzywy.  
+“Kieeek!”  
+Nim skończył zszywać, kurczę odepchnęło Grzesznika.  
+“…To mogłem od razu zrobić to sam, nie?”  
+Po czym wyrwało mu igłę i nić, samo się zszyło i gdzieś zniknęło.  
+Grzesznikowi pozostało tylko zakłopotanie.
 
 **Spotkanie 5 · Walka z Anomalią** (sektor 6; ścieżka 1 z 3) — *Za chrupiącym zapachem*
 

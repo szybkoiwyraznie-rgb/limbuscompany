@@ -1,796 +1,764 @@
 {
   "entries": {
     "dataList[id=10801].desc": {
-      "pl": "Zniszczona ściana zagradza nam drogę.\nWidzimy na niej urządzenie z napisem \"Odbierz swoje karty wstępu\". Obok stoi jakieś pokrętło.\n\n'Wygląda na to, że nie życzą sobie łatwego przejścia.'\n'Jest ktoś obeznany z takimi mechanizmami? Ja w tym kierunku jakoś nie...'",
+      "pl": "Drogę zagradza stara ściana.\nW oczy rzuca się urządzenie z napisem, że wydaje przepustki, i pokrętło.\n\n“Najwyraźniej nie chcą, żebyśmy łatwo przeszli.”\n“Zna się ktoś na takich mechanizmach? Ja w tych sprawach jakoś…”",
       "kr_sha256": "2e0bb01d729af1fe8b16cba3bdd572870a0bd8b7b4368af9faf4567b8efbde71",
-      "en_sha256": "43a75fbd80271dab30f145231f424e19a8cab7c4365aad242570795ab6037af5",
-      "origin": "ai"
+      "en_sha256": "43a75fbd80271dab30f145231f424e19a8cab7c4365aad242570795ab6037af5"
+    },
+    "dataList[id=10801].name": {
+      "pl": "Przebicie_zablokowanej_drogi",
+      "kr_sha256": "33dc42a140c81d7a1edcd20c1b6a378e077b587fe67eb0466e000b195ddb1cc5",
+      "en_sha256": "33dc42a140c81d7a1edcd20c1b6a378e077b587fe67eb0466e000b195ddb1cc5"
     },
     "dataList[id=10801].options[#0].message": {
-      "pl": "Obsługujemy urządzenie.",
+      "pl": "Pomajstrować przy urządzeniu.",
       "kr_sha256": "769e97af98a173785b346fa53c668e2f57cde95cfdc8620fa98a1c2322e59f52",
-      "en_sha256": "f9146f6dfd614e8684b0226cb01b2b5ff9cc489197fb7d21fc2d26fcfa0bb002",
-      "origin": "ai"
+      "en_sha256": "f9146f6dfd614e8684b0226cb01b2b5ff9cc489197fb7d21fc2d26fcfa0bb002"
     },
     "dataList[id=1080201].desc": {
-      "pl": "Na niebieskim talizmanie przy ścianie zachodniej coś wypisano.\n\nWygląda na to, że wskazują, iż to pierwszy talizman do odklejenia.\n\nGdy odklejam talizman, ściany zaczynają się trząść.\n\nKtóry teraz odkleić?",
+      "pl": "Na niebieskim talizmanie na zachodniej ścianie coś zaznaczono.\n\nChyba to znak, że od niego trzeba zacząć.\n\nGdy go zdjęliśmy, ściana zaczęła drżeć.\n\nKtóry talizman zdjąć teraz?",
       "kr_sha256": "d33537e393e2f1a0faa15cc3327ce73ed8c940e9ae131ef949a79c124b141623",
-      "en_sha256": "c49d3c346fd577d6abf801e83f59fdf346ef23269cb375c8598a0ec09584caa4",
-      "origin": "ai"
+      "en_sha256": "c49d3c346fd577d6abf801e83f59fdf346ef23269cb375c8598a0ec09584caa4"
+    },
+    "dataList[id=1080201].name": {
+      "pl": "Zdejmowanie_talizmanów_północ",
+      "kr_sha256": "c7f448e1dc3710c8e149458850c4d4b4b634944c80835dd550ab80f65249151c",
+      "en_sha256": "c7f448e1dc3710c8e149458850c4d4b4b634944c80835dd550ab80f65249151c"
     },
     "dataList[id=1080201].options[#0].message": {
       "pl": "Środek",
       "kr_sha256": "25c630c275c514680471327a2d3b40053151cd7fe0f7df8c4700cf28b9c99d52",
-      "en_sha256": "d946067427e930a14aed20312fbd850cff72428d4d602ed04a2ed164ba7d63f4",
-      "origin": "ai"
+      "en_sha256": "d946067427e930a14aed20312fbd850cff72428d4d602ed04a2ed164ba7d63f4"
     },
     "dataList[id=1080201].options[#0].result[#0]": {
-      "pl": "Ściany przestają się trząść, lecz coś wydaje się nie tak.\n\nI jak na zamówienie z głośników rozbrzmiewa donośny głos prowadzącego.\n\n'Zawodnicy, którzy nie rozwiązali zagadki, powinni zostać ukarani, nieprawdaż?'\n\nRozległ się stukot o drewno...\nI kilka drzwi się otwiera, a z nich pędem wybiegają drewniane laleki.",
+      "pl": "Drżenie ściany nagle ustało.\n\nWraz ze złym przeczuciem z głośników rozległ się donośny głos prowadzącego.\n\n“Uczestnicy, którzy nie rozwiązali zagadki, zasługują na karę, prawda?”\n\nRozległ się stukot drewna…\nKilka zamkniętych drzwi otworzyło się i rzuciły się na nas drewniane manekiny.",
       "kr_sha256": "b4e48a3424a9cf8dfdafb8e3fe84f1fac381b0c6e291f282105fc5c62bd185f0",
-      "en_sha256": "c685023d461d6b7dbb45354e34f6dead79f2ec52edad9c25adcd4aa4c6f6eb25",
-      "origin": "ai"
+      "en_sha256": "c685023d461d6b7dbb45354e34f6dead79f2ec52edad9c25adcd4aa4c6f6eb25"
     },
     "dataList[id=1080201].options[#1].message": {
       "pl": "Wschód",
       "kr_sha256": "e31f1a7f27373268531fc5d8fd1f746b739043d92293bf12201e6564bc912579",
-      "en_sha256": "4e2cd851cfdab8b554b71408d984989127f1db0430f647c711863c42d20f39e7",
-      "origin": "ai"
+      "en_sha256": "4e2cd851cfdab8b554b71408d984989127f1db0430f647c711863c42d20f39e7"
     },
     "dataList[id=1080201].options[#1].result[#0]": {
-      "pl": "Ściany przestają się trząść, lecz coś wydaje się nie tak.\n\nI jak na zamówienie z głośników rozbrzmiewa donośny głos prowadzącego.\n\n'Zawodnicy, którzy nie rozwiązali zagadki, powinni zostać ukarani, nieprawdaż?'\n\nRozległ się stukot o drewno...\nI kilka drzwi się otwiera, a z nich pędem wybiegają drewniane laleki.",
+      "pl": "Drżenie ściany nagle ustało.\n\nWraz ze złym przeczuciem z głośników rozległ się donośny głos prowadzącego.\n\n“Uczestnicy, którzy nie rozwiązali zagadki, zasługują na karę, prawda?”\n\nRozległ się stukot drewna…\nKilka zamkniętych drzwi otworzyło się i rzuciły się na nas drewniane manekiny.",
       "kr_sha256": "b4e48a3424a9cf8dfdafb8e3fe84f1fac381b0c6e291f282105fc5c62bd185f0",
-      "en_sha256": "c685023d461d6b7dbb45354e34f6dead79f2ec52edad9c25adcd4aa4c6f6eb25",
-      "origin": "ai"
+      "en_sha256": "c685023d461d6b7dbb45354e34f6dead79f2ec52edad9c25adcd4aa4c6f6eb25"
     },
     "dataList[id=1080201].options[#2].message": {
       "pl": "Południe",
       "kr_sha256": "aa6ac947e28f5dad655ca290c440acd90587ca2d87d569b3cae71b33dcc24baf",
-      "en_sha256": "0dd2dae4dd83ae3085cd80ac1bfc28e8d76ba51ddfd972c269fe9f98a85c099a",
-      "origin": "ai"
+      "en_sha256": "0dd2dae4dd83ae3085cd80ac1bfc28e8d76ba51ddfd972c269fe9f98a85c099a"
     },
     "dataList[id=1080201].options[#2].result[#0]": {
-      "pl": "Ściany przestają się trząść, lecz coś wydaje się nie tak.\n\nI jak na zamówienie z głośników rozbrzmiewa donośny głos prowadzącego.\n\n'Zawodnicy, którzy nie rozwiązali zagadki, powinni zostać ukarani, nieprawdaż?'\n\nRozległ się stukot o drewno...\nI kilka drzwi się otwiera, a z nich pędem wybiegają drewniane laleki.",
+      "pl": "Drżenie ściany nagle ustało.\n\nWraz ze złym przeczuciem z głośników rozległ się donośny głos prowadzącego.\n\n“Uczestnicy, którzy nie rozwiązali zagadki, zasługują na karę, prawda?”\n\nRozległ się stukot drewna…\nKilka zamkniętych drzwi otworzyło się i rzuciły się na nas drewniane manekiny.",
       "kr_sha256": "b4e48a3424a9cf8dfdafb8e3fe84f1fac381b0c6e291f282105fc5c62bd185f0",
-      "en_sha256": "c685023d461d6b7dbb45354e34f6dead79f2ec52edad9c25adcd4aa4c6f6eb25",
-      "origin": "ai"
+      "en_sha256": "c685023d461d6b7dbb45354e34f6dead79f2ec52edad9c25adcd4aa4c6f6eb25"
     },
     "dataList[id=1080201].options[#3].message": {
       "pl": "Północ",
       "kr_sha256": "65065e3f4a82d80c54f0544d01d2826de0156a313276381be5343a62b9f453bd",
-      "en_sha256": "43f853bbb592860098a76140c1770ee2add66f4720453d64dcf225178e238e57",
-      "origin": "ai"
+      "en_sha256": "43f853bbb592860098a76140c1770ee2add66f4720453d64dcf225178e238e57"
     },
     "dataList[id=1080202].desc": {
-      "pl": "Odklejam czerwony talizman na północy.\n\nŚciany trzęsą się teraz z większą siłą.\n\nKtóry odkleić następny?",
+      "pl": "Zdjąłem czerwony talizman z północnej ściany.\n\nŚciana drży coraz mocniej.\n\nKtóry zdjąć teraz?",
       "kr_sha256": "e7d6710cb2825269ea70a9c9579ecca0fe95c22ca90360be8b461db1caf593b7",
-      "en_sha256": "834172c4d903ecc64ba0eff7e373ea4f04ae2ab9ae0b4d2a0caf5da7906772f6",
-      "origin": "ai"
+      "en_sha256": "834172c4d903ecc64ba0eff7e373ea4f04ae2ab9ae0b4d2a0caf5da7906772f6"
+    },
+    "dataList[id=1080202].name": {
+      "pl": "Zdejmowanie_talizmanów_środek",
+      "kr_sha256": "341245d84fa88f398798ebbddb0e2e5a712dcac3da387770639841a38712fbdf",
+      "en_sha256": "341245d84fa88f398798ebbddb0e2e5a712dcac3da387770639841a38712fbdf"
     },
     "dataList[id=1080202].options[#0].message": {
       "pl": "Środek",
       "kr_sha256": "25c630c275c514680471327a2d3b40053151cd7fe0f7df8c4700cf28b9c99d52",
-      "en_sha256": "d946067427e930a14aed20312fbd850cff72428d4d602ed04a2ed164ba7d63f4",
-      "origin": "ai"
+      "en_sha256": "d946067427e930a14aed20312fbd850cff72428d4d602ed04a2ed164ba7d63f4"
     },
     "dataList[id=1080202].options[#1].message": {
       "pl": "Wschód",
       "kr_sha256": "e31f1a7f27373268531fc5d8fd1f746b739043d92293bf12201e6564bc912579",
-      "en_sha256": "4e2cd851cfdab8b554b71408d984989127f1db0430f647c711863c42d20f39e7",
-      "origin": "ai"
+      "en_sha256": "4e2cd851cfdab8b554b71408d984989127f1db0430f647c711863c42d20f39e7"
     },
     "dataList[id=1080202].options[#1].result[#0]": {
-      "pl": "Ściany przestają się trząść, lecz coś wydaje się nie tak.\n\nI jak na zamówienie z głośników rozbrzmiewa donośny głos prowadzącego.\n\n'Zawodnicy, którzy nie rozwiązali zagadki, powinni zostać ukarani, nieprawdaż?'\n\nRozległ się stukot o drewno...\nI kilka drzwi się otwiera, a z nich pędem wybiegają drewniane laleki.",
+      "pl": "Drżenie ściany nagle ustało.\n\nWraz ze złym przeczuciem z głośników rozległ się donośny głos prowadzącego.\n\n“Uczestnicy, którzy nie rozwiązali zagadki, zasługują na karę, prawda?”\n\nRozległ się stukot drewna…\nKilka zamkniętych drzwi otworzyło się i rzuciły się na nas drewniane manekiny.",
       "kr_sha256": "b4e48a3424a9cf8dfdafb8e3fe84f1fac381b0c6e291f282105fc5c62bd185f0",
-      "en_sha256": "c685023d461d6b7dbb45354e34f6dead79f2ec52edad9c25adcd4aa4c6f6eb25",
-      "origin": "ai"
+      "en_sha256": "c685023d461d6b7dbb45354e34f6dead79f2ec52edad9c25adcd4aa4c6f6eb25"
     },
     "dataList[id=1080202].options[#2].message": {
       "pl": "Południe",
       "kr_sha256": "aa6ac947e28f5dad655ca290c440acd90587ca2d87d569b3cae71b33dcc24baf",
-      "en_sha256": "0dd2dae4dd83ae3085cd80ac1bfc28e8d76ba51ddfd972c269fe9f98a85c099a",
-      "origin": "ai"
+      "en_sha256": "0dd2dae4dd83ae3085cd80ac1bfc28e8d76ba51ddfd972c269fe9f98a85c099a"
     },
     "dataList[id=1080202].options[#2].result[#0]": {
-      "pl": "Ściany przestają się trząść, lecz coś wydaje się nie tak.\n\nI jak na zamówienie z głośników rozbrzmiewa donośny głos prowadzącego.\n\n'Zawodnicy, którzy nie rozwiązali zagadki, powinni zostać ukarani, nieprawdaż?'\n\nRozległ się stukot o drewno...\nI kilka drzwi się otwiera, a z nich pędem wybiegają drewniane laleki.",
+      "pl": "Drżenie ściany nagle ustało.\n\nWraz ze złym przeczuciem z głośników rozległ się donośny głos prowadzącego.\n\n“Uczestnicy, którzy nie rozwiązali zagadki, zasługują na karę, prawda?”\n\nRozległ się stukot drewna…\nKilka zamkniętych drzwi otworzyło się i rzuciły się na nas drewniane manekiny.",
       "kr_sha256": "b4e48a3424a9cf8dfdafb8e3fe84f1fac381b0c6e291f282105fc5c62bd185f0",
-      "en_sha256": "c685023d461d6b7dbb45354e34f6dead79f2ec52edad9c25adcd4aa4c6f6eb25",
-      "origin": "ai"
+      "en_sha256": "c685023d461d6b7dbb45354e34f6dead79f2ec52edad9c25adcd4aa4c6f6eb25"
     },
     "dataList[id=1080203].desc": {
-      "pl": "Odklejam żółty talizman na środku.\n\nŚciany trzęsą się teraz z większą siłą.\n\nKtóry odkleić następny?",
+      "pl": "Zdjąłem żółty talizman ze środkowej ściany.\n\nŚciana drży coraz mocniej.\n\nKtóry zdjąć teraz?",
       "kr_sha256": "3795313cf638370f253b14579f07c7dc6cae2c6501b688fe77375bac55f9e7e4",
-      "en_sha256": "1e8684d0bf7abe5dc3fa205ebbf2583469e0351cea02106386d156fa38b61a0c",
-      "origin": "ai"
+      "en_sha256": "1e8684d0bf7abe5dc3fa205ebbf2583469e0351cea02106386d156fa38b61a0c"
+    },
+    "dataList[id=1080203].name": {
+      "pl": "Zdejmowanie_talizmanów_zachód",
+      "kr_sha256": "37010b1bf0228d94531609632421b8c0ba90443314d75fceb757f04389849a0c",
+      "en_sha256": "37010b1bf0228d94531609632421b8c0ba90443314d75fceb757f04389849a0c"
     },
     "dataList[id=1080203].options[#0].message": {
       "pl": "Wschód",
       "kr_sha256": "e31f1a7f27373268531fc5d8fd1f746b739043d92293bf12201e6564bc912579",
-      "en_sha256": "4e2cd851cfdab8b554b71408d984989127f1db0430f647c711863c42d20f39e7",
-      "origin": "ai"
+      "en_sha256": "4e2cd851cfdab8b554b71408d984989127f1db0430f647c711863c42d20f39e7"
     },
     "dataList[id=1080203].options[#1].message": {
       "pl": "Południe",
       "kr_sha256": "aa6ac947e28f5dad655ca290c440acd90587ca2d87d569b3cae71b33dcc24baf",
-      "en_sha256": "0dd2dae4dd83ae3085cd80ac1bfc28e8d76ba51ddfd972c269fe9f98a85c099a",
-      "origin": "ai"
+      "en_sha256": "0dd2dae4dd83ae3085cd80ac1bfc28e8d76ba51ddfd972c269fe9f98a85c099a"
     },
     "dataList[id=1080203].options[#1].result[#0]": {
-      "pl": "Ściany przestają się trząść, lecz coś wydaje się nie tak.\n\nI jak na zamówienie z głośników rozbrzmiewa donośny głos prowadzącego.\n\n'Zawodnicy, którzy nie rozwiązali zagadki, powinni zostać ukarani, nieprawdaż?'\n\nRozległ się stukot o drewno...\nI kilka drzwi się otwiera, a z nich pędem wybiegają drewniane laleki.",
+      "pl": "Drżenie ściany nagle ustało.\n\nWraz ze złym przeczuciem z głośników rozległ się donośny głos prowadzącego.\n\n“Uczestnicy, którzy nie rozwiązali zagadki, zasługują na karę, prawda?”\n\nRozległ się stukot drewna…\nKilka zamkniętych drzwi otworzyło się i rzuciły się na nas drewniane manekiny.",
       "kr_sha256": "b4e48a3424a9cf8dfdafb8e3fe84f1fac381b0c6e291f282105fc5c62bd185f0",
-      "en_sha256": "c685023d461d6b7dbb45354e34f6dead79f2ec52edad9c25adcd4aa4c6f6eb25",
-      "origin": "ai"
+      "en_sha256": "c685023d461d6b7dbb45354e34f6dead79f2ec52edad9c25adcd4aa4c6f6eb25"
     },
     "dataList[id=1080204].desc": {
-      "pl": "Odklejam biały talizman na wschodzie.\n\nŚciany trzęsą się, jakby miały runąć w każdej chwili.\n\nZostał już tylko jeden talizman do odklejenia.",
+      "pl": "Zdjąłem biały talizman ze wschodniej ściany.\n\nŚciana trzęsie się, jakby miała zaraz runąć.\n\nZostał już tylko jeden talizman.",
       "kr_sha256": "8be4e5c56cb0f67991d5c43ec74c569e41e6fdb928f6212ea1fd5aadc27a5fd7",
-      "en_sha256": "4371d970af48fac8a5ce8518b0185e82b9f03bfa3857efc86b3d52e6a0c7a629",
-      "origin": "ai"
+      "en_sha256": "4371d970af48fac8a5ce8518b0185e82b9f03bfa3857efc86b3d52e6a0c7a629"
+    },
+    "dataList[id=1080204].name": {
+      "pl": "Zdejmowanie_talizmanów_koniec",
+      "kr_sha256": "28c62724775529de4bdec08b0faf2f9c2d171f111b6797e77092f95b56cbba04",
+      "en_sha256": "28c62724775529de4bdec08b0faf2f9c2d171f111b6797e77092f95b56cbba04"
     },
     "dataList[id=1080204].options[#0].message": {
       "pl": "Południe",
       "kr_sha256": "aa6ac947e28f5dad655ca290c440acd90587ca2d87d569b3cae71b33dcc24baf",
-      "en_sha256": "0dd2dae4dd83ae3085cd80ac1bfc28e8d76ba51ddfd972c269fe9f98a85c099a",
-      "origin": "ai"
+      "en_sha256": "0dd2dae4dd83ae3085cd80ac1bfc28e8d76ba51ddfd972c269fe9f98a85c099a"
     },
     "dataList[id=1080204].options[#0].result[#0]": {
-      "pl": "Ściana runie, otwierając nową drogę naprzód.\n\nWśród gruzów dostrzegam rozsypane, migoczące monety.",
+      "pl": "Ściana runęła i otworzyła się nowa droga.\n\nMiędzy gruzami leży kilka błyszczących monet.",
       "kr_sha256": "d782ed11962d3a3a130b1d8ba5ec3a36285d2f8ba6f56ab73b450f6c8ec8aa8b",
-      "en_sha256": "7c61fb78576d8726a36b3b6f6b093ababdb9af515f49cfb5182d8a0ecbb998c6",
-      "origin": "ai"
+      "en_sha256": "7c61fb78576d8726a36b3b6f6b093ababdb9af515f49cfb5182d8a0ecbb998c6"
     },
     "dataList[id=10802].desc": {
-      "pl": "Na popękanej ścianie przyklejonych jest mnóstwo talizmanów.\n\nPrzez ledwo widoczne szczeliny czuć dmuchający wiatr.\n\n'Wygląda na to, że po drugiej stronie też jest jakaś przestrzeń.'\n\nMoże tu jest ukryte przejście?\n\nGrzesznicy krótko przeszukują pomieszczenie i znajdują fragment ściany, na którym celowo rozmieszczono talizmany różnych barw.\n\n'Ahh~ To chyba barwy przypisane stronom świata~'\n'Wygląda na to, że trzeba je odklejać we właściwej kolejności.'\n\nSpróbujemy odkleić talizmany?",
+      "pl": "Popękana ściana jest cała oklejona talizmanami.\n\nPrzez szczeliny wieje wiatr.\n\n“Chyba jest za nią jakieś pomieszczenie.”\n\nCzy da się tędy jakoś przejść?\n\nGrzesznicy rozeszli się, żeby wszystko obejrzeć, i znaleźli fragment ściany z kilkoma talizmanami w innych kolorach niż reszta.\n\n“Ach~ Chyba każdy kolor odpowiada stronie świata~”\n“Wygląda na to, że talizmany trzeba zdejmować w określonej kolejności.”\n\nZdjąć talizmany?",
       "kr_sha256": "8fb2f02510eb86c71021ed56740fdaccb245667a45cf620223045b589b06c65c",
-      "en_sha256": "d6768a5a967edb05d2b45d6cc2b558c16d9b24341d8cd7394eecda136ca4286c",
-      "origin": "ai"
+      "en_sha256": "d6768a5a967edb05d2b45d6cc2b558c16d9b24341d8cd7394eecda136ca4286c"
+    },
+    "dataList[id=10802].name": {
+      "pl": "Zdejmowanie_talizmanów",
+      "kr_sha256": "d5ddfd1e16deacf12e72ade88c9c2a589ec2ce2a663cf2d8ef740e2f6a43253f",
+      "en_sha256": "d5ddfd1e16deacf12e72ade88c9c2a589ec2ce2a663cf2d8ef740e2f6a43253f"
     },
     "dataList[id=10802].options[#0].message": {
-      "pl": "Spróbujmy odkleić talizman.",
+      "pl": "Zdejmijmy talizman",
       "kr_sha256": "b4a3429de3c0b8c3c3bacceb401170dd97a4a24be754d7e1bbccc13168cbe4c8",
-      "en_sha256": "6926c2df91ac9670b97b264d674be2a7668c826c6c4fbd3a431628661590dca7",
-      "origin": "ai"
+      "en_sha256": "6926c2df91ac9670b97b264d674be2a7668c826c6c4fbd3a431628661590dca7"
     },
     "dataList[id=10803].desc": {
-      "pl": "'Achum. Wy to pewnie Jia Baoyu... i jego klan, co?'\n\n'Ja, eee... odłączyłem się od mojej frakcji, gdy ściany nagle wyrwały się z ziemi.'\n\n'Część wciąż ze mną jest, ale chyba nie zajdę daleko, jeśli tak zostanie...'\n\n'Pomożecie mi znaleźć resztę mojej frakcji?'\n\n'Hej, jeśli dziś mi pomożecie, to gdy zostanę głową rodziny, przysłonię was.'\n\n'No dawaj, człowieku. Pomóż mi!'",
+      "pl": "“Ehem. Wy to ten Jia Baoyu i jego klan… zgadza się?”\n\n“Bo widzicie, przez te ściany, co nagle wyrosły, odłączyłem się od swoich.”\n\n“Z tymi, co za mną przylecieli, nijak nie mogę się przebić dalej…”\n\n“No więc może znajdziecie, gdzie są moi ludzie?”\n\n“Jak znajdziecie, to kiedy zostanę głową rodu, może przymknę na was oko.”\n\n“Co tak stoicie? Szybko znajdźcie sposób i dajcie mi znać.”",
       "kr_sha256": "924e7bf15ec88e93e317d2c8fa6896ad10c127d17fb0d1b1907f7d35dc3c0b5e",
-      "en_sha256": "e474a0e690c20c65e5990973a379e902bc6a1b1090485f1d342dd185f86fd96f",
-      "origin": "ai"
+      "en_sha256": "e474a0e690c20c65e5990973a379e902bc6a1b1090485f1d342dd185f86fd96f"
+    },
+    "dataList[id=10803].name": {
+      "pl": "Czerwona_przepustka_zdobycie_walka",
+      "kr_sha256": "38a0ace0e3139586508eef958c40fd6207849184cfd1734b05c45bb1a4731ac9",
+      "en_sha256": "38a0ace0e3139586508eef958c40fd6207849184cfd1734b05c45bb1a4731ac9"
     },
     "dataList[id=10803].options[#0].message": {
-      "pl": "Przekaż Kartę Wstępu.\n<size=75%><color=#a16a3b>Wybór odblokowany z 'Wytartą Kartą Wstępu'</color></size>",
+      "pl": "Dać mu przepustkę.\n<size=75%><color=#a16a3b>Dostępne, gdy masz zużytą kartę przepustki</color></size>",
       "kr_sha256": "e742bc72e1c622d0c34bb468f61fcec82fd1a41d7d1ca8329cfcc663023eb785",
-      "en_sha256": "cd006cf0e619a2bb2437b73e0641ee3a324c6bcfb0a10be1b30f1023049afe6f",
-      "origin": "ai"
+      "en_sha256": "cd006cf0e619a2bb2437b73e0641ee3a324c6bcfb0a10be1b30f1023049afe6f"
     },
     "dataList[id=10803].options[#0].messageDesc": {
-      "pl": "Zdobądź Artefakt",
+      "pl": "Otrzymujesz artefakt",
       "kr_sha256": "9bb487c33514bae7dcd84196ad9f035f8db23110f604b7d8b9d9a9d569df60aa",
-      "en_sha256": "1932b334846084c7ec07605df46cc492cb1f227522b6db5c38d29b418f35d811",
-      "origin": "ai"
+      "en_sha256": "1932b334846084c7ec07605df46cc492cb1f227522b6db5c38d29b418f35d811"
     },
     "dataList[id=10803].options[#0].result[#0]": {
-      "pl": "Ten facet jest dość irytujący...\n\nAle nie mamy powodu, by z nim walczyć, skoro nie wiemy, ile bitew przed nami. Zresztą nie przejawia wrogości.\n\nZamiast wszczynać bójkę, przekazuję mu zużytą kartę wstępu.\n\n'My też znaleźliśmy coś podobnego, ale... okazało się to dość bezużyteczne.'\n\n'Mam nadzieję, że ta będzie lepsza. No cóż... Wymienię więc twoją kartę na moją. Wyrzuć ją albo zachowaj — jak chcesz.'\n\n'Ach, jeszcze jedno... Zabrałem ten dziwny Bolus innemu kandydatowi. Wydawał mi się podejrzany, więc... niech zajmiecie się nim wy.'\n\n'No, to wszystko. Hej, następnym razem nie okażę wam litości, więc uważajcie na siebie.'",
+      "pl": "Kandydat jest dość irytujący, ale…\n\nSkoro nie wiadomo, ilu jeszcze kandydatów spotkamy, nie ma po co szarpać się z kimś, kto nie jest wrogo nastawiony.\n\nZamiast tego dałem mu zużytą już kartę przepustki.\n\n“My też mamy coś podobnego… tylko że na nic się nie przydało.”\n\n“Oby ta była coś warta. No… skoro tak wyszło, tę dziwaczną kartę bierzcie wy i róbcie z nią, co chcecie.”\n\n“A od innego kandydata zgarnąłem taką pigułkę… podejrzana, nie mam jej do czego użyć… ją też weźcie.”\n\n“No to na razie. Następnym razem nie odpuszczę, więc uważajcie.”",
       "kr_sha256": "f635adf3a3f7bc970e9b3e4ee8ade31120a042eca02c2b94909c602331c984de",
-      "en_sha256": "91ff1a794853c6a8049a3c6cb1b8a8a4cee58b4a225894c6508ecc1d862a3f61",
-      "origin": "ai"
+      "en_sha256": "91ff1a794853c6a8049a3c6cb1b8a8a4cee58b4a225894c6508ecc1d862a3f61"
     },
     "dataList[id=10803].options[#1].message": {
-      "pl": "Wyeliminuj go i zabierz jego monety.",
+      "pl": "Pokonać go i odebrać mu monety.",
       "kr_sha256": "1451d40081609f4c813ead943a77e3b0da3a98fe3e7dc504405bad8524f6b8cd",
-      "en_sha256": "9752e0ae30beafa7c07db6da6e55e2c87070132fa71d386cd32cb6a7139839dc",
-      "origin": "ai"
+      "en_sha256": "9752e0ae30beafa7c07db6da6e55e2c87070132fa71d386cd32cb6a7139839dc"
     },
     "dataList[id=10803].options[#1].messageDesc": {
-      "pl": "Rozpoczyna Spotkanie bojowe. Zwycięstwo daje monety.",
+      "pl": "Rozpoczyna się walka. Po zwycięstwie otrzymujesz monety",
       "kr_sha256": "4484e36fdde0378e8b145df31b9017b4e2ebe2364ff9926f91cd6ec7022470e4",
-      "en_sha256": "29d814ffff61c8f97c279c1a7cbc4dce162f2be5f8643113efdf8459400e27da",
-      "origin": "ai"
+      "en_sha256": "29d814ffff61c8f97c279c1a7cbc4dce162f2be5f8643113efdf8459400e27da"
     },
     "dataList[id=10803].options[#1].result[#0]": {
-      "pl": "Właśnie gdy zamierzałem wytłumaczyć Grzesznikom, że niekoniecznie musimy walczyć...\n\n...to znaczy, czy koniecznie musimy mu pomagać?\n\nZamiast tego sugeruję więc Grzesznikom, że pewnie lepiej po prostu go skatować i zabrać jego monety. Większość Grzeszników przytakuje.\n\n'Co-co? Serio? Chcecie ze mną walczyć? Wiecie w ogóle, kim jestem? Jestem znakomitej rodziny Shi—'\n\nGrzesznicy zaczynają go bić, nim rozmowa zdąży się jeszcze bardziej ciągnąć.",
+      "pl": "Chciałem wyjaśnić Grzesznikom, że nie musimy walczyć, ale…\n\nCzy właściwie musimy mu pomagać?\n\nGdy zaproponowałem, żeby raczej go załatwić i zabrać mu monety, większość Grzeszników pokiwała głowami na zgodę.\n\n“C-co jest? Chcecie z nami zadrzeć? Jak śmiecie, ja jestem z Rodu Shi…”\n\nZanim zdążył powiedzieć coś jeszcze bardziej irytującego, Grzesznicy jak jeden mąż zamachnęli się bronią.",
       "kr_sha256": "9c988e03b5f32808092db1df623e0f42e8193c511077f4b087def4415bad2556",
-      "en_sha256": "2bd019838f49a695d646c32e9e281c0d75330603e8af0ac3c7ecf351cd5ae7f3",
-      "origin": "ai"
+      "en_sha256": "2bd019838f49a695d646c32e9e281c0d75330603e8af0ac3c7ecf351cd5ae7f3"
     },
     "dataList[id=10804].desc": {
-      "pl": "<i>Jedna wydaje jałowy jęk,\nDruga daremnie trawi się w tęsknocie.\nJedna jest księżycem odbitym na wodzie,\nDruga — obrazem kwiatu w lustrze.</i>\n\nNad ciałami więźniów rozkwitły kwiaty.\nNie widzę żadnego ruchu... wygląda na to, że wszyscy nie żyją.\n\n'Te kwiaty posiadają... wzmacniające właściwości H Corp.'\n'Najpewniej przyniosą przewagę w nadchodzących bitwach.'\n\nKtóry kwiat zerwać?",
+      "pl": "<i>Jedno na próżno wzdycha,\njedno daremnie się trapi.\nJedno to księżyc w wodzie,\njedno to kwiat w zwierciadle.</i>\n\nNad poległymi więźniami rozkwitły kwiaty.\nLeżą bez ruchu, chyba już wyzionęli ducha.\n\n“Te kwiaty… kryją w sobie technologię wzmocnień H Corp.”\n“Jeśli je zabierzemy, przydadzą się w dalszych walkach.”\n\nKtóry kwiat zerwać?",
       "kr_sha256": "00fdbb8ad87d91b0599eba3a972ae795f754e9f54605f62b5145adc82237ed90",
-      "en_sha256": "9f5c05aa38775da28eb3068243d7dd223697ecfc30332b2f0fb62a826db6a0a5",
-      "origin": "ai"
+      "en_sha256": "9f5c05aa38775da28eb3068243d7dd223697ecfc30332b2f0fb62a826db6a0a5"
+    },
+    "dataList[id=10804].name": {
+      "pl": "Więźniowie_zrywanie_kwiatów",
+      "kr_sha256": "3b97ffe355e5f0b634c1176b83495b129b3e3c2b0cb375b260fe218bbe6add1e",
+      "en_sha256": "3b97ffe355e5f0b634c1176b83495b129b3e3c2b0cb375b260fe218bbe6add1e"
     },
     "dataList[id=10804].options[#0].message": {
       "pl": "Lotos",
       "kr_sha256": "0895df91ea6a3b83dc5e5f278c1852265f03a3da643b945506092ba51cbc4370",
-      "en_sha256": "a1fa80d417690a4dcda2853ed8a3868611915306cd0bc622a9fd5d5d71df8b56",
-      "origin": "ai"
+      "en_sha256": "a1fa80d417690a4dcda2853ed8a3868611915306cd0bc622a9fd5d5d71df8b56"
     },
     "dataList[id=10804].options[#0].messageDesc": {
-      "pl": "Wybierz, by zdobyć Artefakt",
+      "pl": "Po wyborze otrzymujesz artefakt",
       "kr_sha256": "ab3977d9b7993eeff59fc3b2069de1103895ee55d4094ea57a431093d9870cf0",
-      "en_sha256": "fa176552c467fe8bd6cc45106eefa2b402ebaa3eee3ec2165c5ca5d791ae6d37",
-      "origin": "ai"
+      "en_sha256": "fa176552c467fe8bd6cc45106eefa2b402ebaa3eee3ec2165c5ca5d791ae6d37"
     },
     "dataList[id=10804].options[#0].result[#0]": {
-      "pl": "Zrywamy kwiat lotosu.\nZerwany kwiat zamienia się w mały Bolus,\na pozostałe kwiaty rozkwitają w lustrze.\n\nOby więźniowie zaznali spokoju...\nPo oddaniu czci zmarłym ruszamy w dalszą drogę.",
+      "pl": "Zerwaliśmy lotos.\nZerwany kwiat zmienił się w małą pigułkę,\na niezerwane kwiaty zakwitły w lustrze.\n\nOby więźniowie zaznali spokoju…\nOddaliśmy im cześć i ruszyliśmy dalej.",
       "kr_sha256": "d060e6810d2e94d883232037f8264e0429b2af62f063ff14cbd06037fe3587ce",
-      "en_sha256": "0d1932a286d79b1f91e3a2ca33f01c5a321476651b9cef3490c518233f3133d1",
-      "origin": "ai"
+      "en_sha256": "0d1932a286d79b1f91e3a2ca33f01c5a321476651b9cef3490c518233f3133d1"
     },
     "dataList[id=10804].options[#1].message": {
-      "pl": "Czerwona Lilia Pajęcza",
+      "pl": "Likoris",
       "kr_sha256": "0d9cc77c8ef309ff6390f7433a6d158b51086de1a238ea93e8f86f5aed5d56f0",
-      "en_sha256": "dcb149297b8784598976b8f125e70f56e8de6b99729dcc1793201c1f45c56fc5",
-      "origin": "ai"
+      "en_sha256": "dcb149297b8784598976b8f125e70f56e8de6b99729dcc1793201c1f45c56fc5"
     },
     "dataList[id=10804].options[#1].messageDesc": {
-      "pl": "Wybierz, by zdobyć Artefakt",
+      "pl": "Po wyborze otrzymujesz artefakt",
       "kr_sha256": "ab3977d9b7993eeff59fc3b2069de1103895ee55d4094ea57a431093d9870cf0",
-      "en_sha256": "fa176552c467fe8bd6cc45106eefa2b402ebaa3eee3ec2165c5ca5d791ae6d37",
-      "origin": "ai"
+      "en_sha256": "fa176552c467fe8bd6cc45106eefa2b402ebaa3eee3ec2165c5ca5d791ae6d37"
     },
     "dataList[id=10804].options[#1].result[#0]": {
-      "pl": "Zrywamy czerwoną lilię pajęczą.\nZerwany kwiat zamienia się w mały Bolus,\na pozostałe kwiaty rozkwitają w lustrze.\n\nOby więźniowie zaznali spokoju...\nPo oddaniu czci zmarłym ruszamy w dalszą drogę.",
+      "pl": "Zerwaliśmy likoris.\nZerwany kwiat zmienił się w małą pigułkę,\na niezerwane kwiaty zakwitły w lustrze.\n\nOby więźniowie zaznali spokoju…\nOddaliśmy im cześć i ruszyliśmy dalej.",
       "kr_sha256": "062ee3fc92e1b56d8efbf42f0cbf120c00dfc8458078e62604dc070d298197a6",
-      "en_sha256": "4a7eb41064fa3b692686d1f44e80731379169864b3b8690c1050557124ab0b93",
-      "origin": "ai"
+      "en_sha256": "4a7eb41064fa3b692686d1f44e80731379169864b3b8690c1050557124ab0b93"
     },
     "dataList[id=10804].options[#2].message": {
-      "pl": "Bezimienne Ziele",
+      "pl": "Bezimienne ziele",
       "kr_sha256": "0dfb340e0c971129c8fcca07d5ebf88ed7ec069d089641dc1bd5207079192f25",
-      "en_sha256": "a5e5985dcb74b4f5d2c9734f890f04307f8afddc3262b4363c0199f537d524d0",
-      "origin": "ai"
+      "en_sha256": "a5e5985dcb74b4f5d2c9734f890f04307f8afddc3262b4363c0199f537d524d0"
     },
     "dataList[id=10804].options[#2].messageDesc": {
-      "pl": "Wybierz, by zdobyć Artefakt",
+      "pl": "Po wyborze otrzymujesz artefakt",
       "kr_sha256": "ab3977d9b7993eeff59fc3b2069de1103895ee55d4094ea57a431093d9870cf0",
-      "en_sha256": "fa176552c467fe8bd6cc45106eefa2b402ebaa3eee3ec2165c5ca5d791ae6d37",
-      "origin": "ai"
+      "en_sha256": "fa176552c467fe8bd6cc45106eefa2b402ebaa3eee3ec2165c5ca5d791ae6d37"
     },
     "dataList[id=10804].options[#2].result[#0]": {
-      "pl": "Zrywamy bezimienne ziele.\nZerwane ziele zamienia się w mały Bolus,\na pozostałe kwiaty rozkwitają w lustrze.\n\nOby więźniowie zaznali spokoju...\nPo oddaniu czci zmarłym ruszamy w dalszą drogę.",
+      "pl": "Zerwaliśmy bezimienne ziele.\nZerwane ziele zmieniło się w małą pigułkę,\na niezerwane kwiaty zakwitły w lustrze.\n\nOby więźniowie zaznali spokoju…\nOddaliśmy im cześć i ruszyliśmy dalej.",
       "kr_sha256": "130c05d8d77a370015aa3d0bc52aabe9178456d21029d80505a23b261a74771f",
-      "en_sha256": "743dd163a5d0fa85eec946bc6a1ee7b4565eb16f7f62ebe0331a9d3f1be4468d",
-      "origin": "ai"
+      "en_sha256": "743dd163a5d0fa85eec946bc6a1ee7b4565eb16f7f62ebe0331a9d3f1be4468d"
     },
     "dataList[id=1080501].desc": {
-      "pl": "Drugi kandydat stawia na 'porażkę'.\n\nIle monet stawiamy?",
+      "pl": "Drugi kandydat wybrał nieudany produkt.\n\nIle monet postawić?",
       "kr_sha256": "cb37be212a55f99ed4ffb9e5f5b178ef510314b3c41a68d4445ea030a1e40eeb",
-      "en_sha256": "1dbbc1bf114b095762a5d00b7601e3190a52761cd210100fbb92240d68e96fe9",
-      "origin": "ai"
+      "en_sha256": "1dbbc1bf114b095762a5d00b7601e3190a52761cd210100fbb92240d68e96fe9"
+    },
+    "dataList[id=1080501].name": {
+      "pl": "Pigułka_zakład_monety_sukces",
+      "kr_sha256": "e629be611e6c832878ee156fa2d3d18536f414dbe518a08ca90e588ff11824ff",
+      "en_sha256": "e629be611e6c832878ee156fa2d3d18536f414dbe518a08ca90e588ff11824ff"
     },
     "dataList[id=1080501].options[#0].message": {
-      "pl": "1 moneta.\n<size=75%><color=#a16a3b>Wybór odblokowany przy posiadaniu 1 monety lub więcej</color></size>",
+      "pl": "1\n<size=75%><color=#a16a3b>Dostępne, gdy masz co najmniej 1 monetę</color></size>",
       "kr_sha256": "a092d7e28fb6ec7b93b6e24af2451cac204629e9c98c0571cfddc8ef1ce5921b",
-      "en_sha256": "2cf181d091d4c9b538c06557bf7a0671f85572f7994ee4b63ec0aed34228a38c",
-      "origin": "ai"
+      "en_sha256": "2cf181d091d4c9b538c06557bf7a0671f85572f7994ee4b63ec0aed34228a38c"
     },
     "dataList[id=1080501].options[#0].messageDesc": {
-      "pl": "Wygraj zakład, by zdobyć kilka monet\nPrzegrany zakład: postawione monety przepadają",
+      "pl": "Wygrana: otrzymujesz kilka monet\nPrzegrana: tracisz postawione monety",
       "kr_sha256": "756db519f50edbd7d31506b71b444d6e162c9155f1f90a3b08393d28b7357f32",
-      "en_sha256": "e37de7b8fb4606399a0a36ef08cb6d981c69c8713e5415b24e3ca73b80a386b7",
-      "origin": "ai"
+      "en_sha256": "e37de7b8fb4606399a0a36ef08cb6d981c69c8713e5415b24e3ca73b80a386b7"
     },
     "dataList[id=1080501].options[#0].result[#0]": {
-      "pl": "Stawiamy monetę, a drugi kandydat także stawia jedną monetę.\n\n'Dobrze, zobaczmy zatem, co się stanie!'\n\nSkazaniec połyka Bolus, lecz wygląda na spokojnego.\nGdy mija więcej czasu, kwiat rosnący z więźnia staje się coraz żywszy.\n\n'Cudownie! Wygląda na to, że Bolus okazał się sukcesem!'\n'Kandydat, który postawił na sukces, zdobywa monety...'\n'... a kandydat, który postawił na porażkę, musi oddać swoje monety!'",
+      "pl": "Postawiłem jedną monetę, a drugi kandydat też postawił jedną.\n\n“A zatem ogłaszamy wynik!”\n\nWięzień, który połknął pigułkę ze stołu, wygląda na spokojnego.\nZ każdą chwilą jego kwiat nabiera życia.\n\n“Gratulacje! Pigułka okazała się udana!”\n“Kandydat, który wybrał udany produkt, otrzymuje monety!”\n“Kandydata, który wybrał nieudany produkt, prosimy o oddanie monet.”",
       "kr_sha256": "01bf2ed94effc03db570410ae0167e10d1d34c74cb24302c957f94dd4e55afd3",
-      "en_sha256": "02e38932528bfa89237969b3970496923c14a0cf13c636f844879b3a757358ce",
-      "origin": "ai"
+      "en_sha256": "02e38932528bfa89237969b3970496923c14a0cf13c636f844879b3a757358ce"
     },
     "dataList[id=1080501].options[#0].result[#1]": {
-      "pl": "Stawiamy monetę, a drugi kandydat także stawia jedną monetę.\n\n'Dobrze, zobaczmy zatem, co się stanie!'\n\nWięzień połyka Bolus i natychmiast zaczyna krzyczeć z bólu.\nPo dzikich wybuchach i miotaniu się przez minutę traci przytomność i pada na podłogę.\n\n'Ach, jaka szkoda. To była porażka.'\n'Kandydat, który postawił na porażkę, zdobywa monety...'\n'... a kandydat, który postawił na sukces, musi oddać swoje monety!'",
+      "pl": "Postawiłem jedną monetę, a drugi kandydat też postawił jedną.\n\n“A zatem ogłaszamy wynik!”\n\nWięzień, który połknął pigułkę ze stołu, wydał z siebie krzyk bólu.\nPo chwili stracił przytomność i osunął się na podłogę.\n\n“Cóż, a więc to nieudany produkt.”\n“Kandydat, który wybrał nieudany produkt, otrzymuje monety!”\n“Kandydata, który wybrał udany produkt, prosimy o oddanie monet.”",
       "kr_sha256": "cbc316a6cb5b66a24f5af22462340de0e1e9eaacf5664aabd281a52bb63f7c03",
-      "en_sha256": "b06137d62717a7d58de3bf341438edbf70d768e2f642e89ac4555921f40a9db1",
-      "origin": "ai"
+      "en_sha256": "b06137d62717a7d58de3bf341438edbf70d768e2f642e89ac4555921f40a9db1"
     },
     "dataList[id=1080501].options[#1].message": {
-      "pl": "2 monety.\n<size=75%><color=#a16a3b>Wybór odblokowany przy posiadaniu 2 monet lub więcej</color></size>",
+      "pl": "2\n<size=75%><color=#a16a3b>Dostępne, gdy masz co najmniej 2 monety</color></size>",
       "kr_sha256": "3bb2acbdcdc2bd56fbccc63ef2c24b7bffda9f0c2b98d913f70a1690f90713c9",
-      "en_sha256": "9d9114af8120cc232752e2c3f5cb53942fe4b3b6063df9b38acbdf126aefff57",
-      "origin": "ai"
+      "en_sha256": "9d9114af8120cc232752e2c3f5cb53942fe4b3b6063df9b38acbdf126aefff57"
     },
     "dataList[id=1080501].options[#1].messageDesc": {
-      "pl": "Wygraj zakład, by zdobyć kilkaście monet\nPrzegrany zakład: postawione monety przepadają",
+      "pl": "Wygrana: otrzymujesz sporo monet\nPrzegrana: tracisz postawione monety",
       "kr_sha256": "762c28425eddcdeb457b660c68e3f3b113e017808c7c23306cd147d83a497d2f",
-      "en_sha256": "015007409b4032ee125d43022f1b5ef4b78d3f1b8aa6f1b598d1074f10132568",
-      "origin": "ai"
+      "en_sha256": "015007409b4032ee125d43022f1b5ef4b78d3f1b8aa6f1b598d1074f10132568"
     },
     "dataList[id=1080501].options[#1].result[#0]": {
-      "pl": "Stawiamy dwie monety, a drugi kandydat także stawia dwie monety.\n\n'Dobrze, zobaczmy zatem, co się stanie!'\n\nWięzień połyka Bolus, lecz wygląda na spokojnego.\nGdy mija więcej czasu, kwiat rosnący ze skazańca staje się coraz żywszy.\n\n'Cudownie! Wygląda na to, że Bolus okazał się sukcesem!'\n'Kandydat, który postawił na sukces, zdobywa monety...'\n'... a kandydat, który postawił na porażkę, musi oddać swoje monety!'",
+      "pl": "Postawiłem dwie monety, a drugi kandydat też postawił dwie.\n\n“A zatem ogłaszamy wynik!”\n\nWięzień, który połknął pigułkę ze stołu, wygląda na spokojnego.\nZ każdą chwilą jego kwiat nabiera życia.\n\n“Gratulacje! Pigułka okazała się udana!”\n“Kandydat, który wybrał udany produkt, otrzymuje monety!”\n“Kandydata, który wybrał nieudany produkt, prosimy o oddanie monet.”",
       "kr_sha256": "50f3b4c0ac1d319634cba74f9ac062432561f739bb9f9f5417d6a951aba93b00",
-      "en_sha256": "95a617fbec34e18ffed84b423d21ec6f11347d1e26cf53c483255436acb5a71c",
-      "origin": "ai"
+      "en_sha256": "95a617fbec34e18ffed84b423d21ec6f11347d1e26cf53c483255436acb5a71c"
     },
     "dataList[id=1080501].options[#1].result[#1]": {
-      "pl": "Stawiamy dwie monety, a drugi kandydat także stawia dwie monety.\n\n'Dobrze, zobaczmy zatem, co się stanie!'\n\nWięzień połyka Bolus i natychmiast zaczyna krzyczeć z bólu.\nPo dzikich wybuchach i miotaniu się przez minutę traci przytomność i pada na podłogę.\n\n'Ach, jaka szkoda. To była porażka.'\n'Kandydat, który postawił na porażkę, zdobywa monety...'\n'... a kandydat, który postawił na sukces, musi oddać swoje monety!'",
+      "pl": "Postawiłem dwie monety, a drugi kandydat też postawił dwie.\n\n“A zatem ogłaszamy wynik!”\n\nWięzień, który połknął pigułkę ze stołu, wydał z siebie krzyk bólu.\nPo chwili stracił przytomność i osunął się na podłogę.\n\n“Cóż, a więc to nieudany produkt.”\n“Kandydat, który wybrał nieudany produkt, otrzymuje monety!”\n“Kandydata, który wybrał udany produkt, prosimy o oddanie monet.”",
       "kr_sha256": "a1b0960009b9a98e020a75f9d34413f55de2b93bb790cb0c140deff2561fc5ad",
-      "en_sha256": "2f83c5d32e61c9ccabd286b323b596c4677250c20296106e7dfb19d79e0ca1d9",
-      "origin": "ai"
+      "en_sha256": "2f83c5d32e61c9ccabd286b323b596c4677250c20296106e7dfb19d79e0ca1d9"
     },
     "dataList[id=1080501].options[#2].message": {
-      "pl": "3 monety.\n<size=75%><color=#a16a3b>Wybór odblokowany przy posiadaniu 3 monet lub więcej</color></size>",
+      "pl": "3\n<size=75%><color=#a16a3b>Dostępne, gdy masz co najmniej 3 monety</color></size>",
       "kr_sha256": "6a51fb283db6ef437560d63254b5bdd02a834546c08678efa341c3fcec9467bc",
-      "en_sha256": "0ec438c6cc48baea9a0de1e701e77054387d0b726a8574fafb3e4fcc2dd812d8",
-      "origin": "ai"
+      "en_sha256": "0ec438c6cc48baea9a0de1e701e77054387d0b726a8574fafb3e4fcc2dd812d8"
     },
     "dataList[id=1080501].options[#2].messageDesc": {
-      "pl": "Wygraj zakład, by zdobyć całe stosy monet\nPrzegrany zakład: postawione monety przepadają",
+      "pl": "Wygrana: otrzymujesz mnóstwo monet\nPrzegrana: tracisz postawione monety",
       "kr_sha256": "ff50fd5aadefccc0186a54434648358be6f44b0ba296a7851a60d3eba74e0010",
-      "en_sha256": "83ba3fcc8daefb74b571767282b75dd1f0c05853a5ce118fc21c81688b2de300",
-      "origin": "ai"
+      "en_sha256": "83ba3fcc8daefb74b571767282b75dd1f0c05853a5ce118fc21c81688b2de300"
     },
     "dataList[id=1080501].options[#2].result[#0]": {
-      "pl": "Stawiamy trzy monety, a drugi kandydat także stawia trzy monety.\n\n'Dobrze, zobaczmy zatem, co się stanie!'\n\nSkazaniec połyka Bolus, lecz wygląda na spokojnego.\nGdy mija więcej czasu, kwiat rosnący ze skazańca staje się coraz żywszy.\n\n'Cudownie! Wygląda na to, że Bolus okazał się sukcesem!'\n'Kandydat, który postawił na sukces, zdobędzie monety!'\n'A oto dodatkowa moneta za waszą śmiałość!'\n'Kandydat, który postawił na porażkę, proszę, oddaj swoje monety!'",
+      "pl": "Postawiłem trzy monety, a drugi kandydat też postawił trzy.\n\n“A zatem ogłaszamy wynik!”\n\nWięzień, który połknął pigułkę ze stołu, wygląda na spokojnego.\nZ każdą chwilą jego kwiat nabiera życia.\n\n“Gratulacje! Pigułka okazała się udana!”\n“Kandydat, który wybrał udany produkt, otrzymuje monety!”\n“A że nie bał się wyzwania, dorzucamy mu jeszcze jedną monetę!”\n“Kandydata, który wybrał nieudany produkt, prosimy o oddanie monet.”",
       "kr_sha256": "be7caf162ec5373061428f5d3b83640cd357afd21bcde6587ce0fefd4c89fab5",
-      "en_sha256": "5da3906dd89a73bd9353eb809a9bc8f2e7e2e5dc955576cd4b16a227c0117265",
-      "origin": "ai"
+      "en_sha256": "5da3906dd89a73bd9353eb809a9bc8f2e7e2e5dc955576cd4b16a227c0117265"
     },
     "dataList[id=1080501].options[#2].result[#1]": {
-      "pl": "Stawiamy trzy monety, a drugi kandydat także stawia trzy monety.\n\n'Dobrze, zobaczmy zatem, co się stanie!'\n\nWięzień połyka Bolus i natychmiast zaczyna krzyczeć z bólu.\nPo dzikich wybuchach i miotaniu się przez minutę traci przytomność i pada na podłogę.\n\n'Ach, jaka szkoda. To była porażka.'\n'Kandydat, który postawił na porażkę, zdobędzie monety!'\n'A oto dodatkowa moneta za waszą śmiałość!'\n'Kandydat, który postawił na sukces, proszę, oddaj swoje monety!'",
+      "pl": "Postawiłem trzy monety, a drugi kandydat też postawił trzy.\n\n“A zatem ogłaszamy wynik!”\n\nWięzień, który połknął pigułkę ze stołu, wydał z siebie krzyk bólu.\nPo chwili stracił przytomność i osunął się na podłogę.\n\n“Cóż, a więc to nieudany produkt.”\n“Kandydat, który wybrał nieudany produkt, otrzymuje monety!”\n“A że nie bał się wyzwania, dorzucamy mu jeszcze jedną monetę!”\n“Kandydata, który wybrał udany produkt, prosimy o oddanie monet.”",
       "kr_sha256": "755ac090f3c42f11c593c487191f6d3deb777283d763df2ef0e1b3cfcd514ae3",
-      "en_sha256": "0d01724ce95b9ee4242f7a3b94aa2a1ab8ae92777223ec69d1350230ad1bb4fa",
-      "origin": "ai"
+      "en_sha256": "0d01724ce95b9ee4242f7a3b94aa2a1ab8ae92777223ec69d1350230ad1bb4fa"
     },
     "dataList[id=1080501].options[#3].message": {
-      "pl": "Hazard nie jest wart ryzyka. Rezygnujemy.",
+      "pl": "Hazard jest niebezpieczny. Wycofać się.",
       "kr_sha256": "3f25c365e35f8fb52965df0cd98b3299bd14652593450ac7877e2d77c86c400c",
-      "en_sha256": "7e765edba8b034c98cc6c6a50517e5a2f0cc5505cc1572ba69c2b86e75e3ed17",
-      "origin": "ai"
+      "en_sha256": "7e765edba8b034c98cc6c6a50517e5a2f0cc5505cc1572ba69c2b86e75e3ed17"
     },
     "dataList[id=1080501].options[#3].result[#0]": {
-      "pl": "'Och nie... Czy ten mały hazard był dla was zbyt straszny?'\n\n'Będzie wam niezwykle trudno poruszać się po tej grze z taką tchórzliwą duszą!'\n\nHazard zawsze niesie ryzyko.\nOpuszczamy pokój, pozostawiając więźnia i drugiego kandydata.",
+      "pl": "“Ojej… Uciekać ze strachu przed taką drobnostką.”\n\n“Co za lękliwy kandydat, aż strach pomyśleć, co z nim dalej będzie!”\n\nHazard jest niebezpieczny.\nZostawiliśmy więźnia i kandydata i wyszliśmy z pomieszczenia.",
       "kr_sha256": "c07b0afd2320e03654070bf6fd9c49efa5944178aecd2a73a7fab5f91e757d92",
-      "en_sha256": "f6e037faaf74827938dbe532d8a87c312b6b6afd85e5ab68406aab02a7e14a70",
-      "origin": "ai"
+      "en_sha256": "f6e037faaf74827938dbe532d8a87c312b6b6afd85e5ab68406aab02a7e14a70"
     },
     "dataList[id=1080502].desc": {
-      "pl": "Drugi kandydat stawia na 'sukces'.\n\nIle monet stawiamy?",
+      "pl": "Drugi kandydat wybrał udany produkt.\n\nIle monet postawić?",
       "kr_sha256": "d5af2f52267ad5d1976a33fa65e534c4f9a523741b075d2c1cb97a8bc2a8646e",
-      "en_sha256": "77936f424d7ef0fcdca468e98f9315ae3f64d80aae33e668491e6227612c8023",
-      "origin": "ai"
+      "en_sha256": "77936f424d7ef0fcdca468e98f9315ae3f64d80aae33e668491e6227612c8023"
+    },
+    "dataList[id=1080502].name": {
+      "pl": "Pigułka_zakład_monety_porażka",
+      "kr_sha256": "3058ab02a535deef6234c0c627a682622ca75fe4526ccc9987edb031d709ea3f",
+      "en_sha256": "3058ab02a535deef6234c0c627a682622ca75fe4526ccc9987edb031d709ea3f"
     },
     "dataList[id=1080502].options[#0].message": {
-      "pl": "1 moneta.\n<size=75%><color=#a16a3b>Wybór odblokowany przy posiadaniu 1 monety lub więcej</color></size>",
+      "pl": "1\n<size=75%><color=#a16a3b>Dostępne, gdy masz co najmniej 1 monetę</color></size>",
       "kr_sha256": "a092d7e28fb6ec7b93b6e24af2451cac204629e9c98c0571cfddc8ef1ce5921b",
-      "en_sha256": "2cf181d091d4c9b538c06557bf7a0671f85572f7994ee4b63ec0aed34228a38c",
-      "origin": "ai"
+      "en_sha256": "2cf181d091d4c9b538c06557bf7a0671f85572f7994ee4b63ec0aed34228a38c"
     },
     "dataList[id=1080502].options[#0].messageDesc": {
-      "pl": "Wygraj zakład, by zdobyć kilka monet\nPrzegrany zakład: postawione monety przepadają",
+      "pl": "Wygrana: otrzymujesz kilka monet\nPrzegrana: tracisz postawione monety",
       "kr_sha256": "756db519f50edbd7d31506b71b444d6e162c9155f1f90a3b08393d28b7357f32",
-      "en_sha256": "e37de7b8fb4606399a0a36ef08cb6d981c69c8713e5415b24e3ca73b80a386b7",
-      "origin": "ai"
+      "en_sha256": "e37de7b8fb4606399a0a36ef08cb6d981c69c8713e5415b24e3ca73b80a386b7"
     },
     "dataList[id=1080502].options[#0].result[#0]": {
-      "pl": "Stawiamy monetę, a drugi kandydat także stawia jedną monetę.\n\n'Dobrze, zobaczmy zatem, co się stanie!'\n\nWięzień połyka Bolus i natychmiast zaczyna krzyczeć z bólu.\nPo dzikich wybuchach i miotaniu się przez minutę traci przytomność i pada na podłogę.\n\n'Ach, jaka szkoda. To była porażka.'\n'Kandydat, który postawił na porażkę, zdobywa monety...'\n'... a kandydat, który postawił na sukces, musi oddać swoje monety!'",
+      "pl": "Postawiłem jedną monetę, a drugi kandydat też postawił jedną.\n\n“A zatem ogłaszamy wynik!”\n\nWięzień, który połknął pigułkę ze stołu, wydał z siebie krzyk bólu.\nPo chwili stracił przytomność i osunął się na podłogę.\n\n“Cóż, a więc to nieudany produkt.”\n“Kandydat, który wybrał nieudany produkt, otrzymuje monety!”\n“Kandydata, który wybrał udany produkt, prosimy o oddanie monet.”",
       "kr_sha256": "cbc316a6cb5b66a24f5af22462340de0e1e9eaacf5664aabd281a52bb63f7c03",
-      "en_sha256": "b06137d62717a7d58de3bf341438edbf70d768e2f642e89ac4555921f40a9db1",
-      "origin": "ai"
+      "en_sha256": "b06137d62717a7d58de3bf341438edbf70d768e2f642e89ac4555921f40a9db1"
     },
     "dataList[id=1080502].options[#0].result[#1]": {
-      "pl": "Stawiamy monetę, a drugi kandydat także stawia jedną monetę.\n\n'Dobrze, zobaczmy zatem, co się stanie!'\n\nWięzień połyka Bolus, lecz wygląda na spokojnego.\nGdy mija więcej czasu, kwiat rosnący ze skazańca staje się coraz żywszy.\n\n'Cudownie! Wygląda na to, że Bolus okazał się sukcesem!'\n'Kandydat, który postawił na sukces, zdobywa monety...'\n'... a kandydat, który postawił na porażkę, musi oddać swoje monety!'",
+      "pl": "Postawiłem jedną monetę, a drugi kandydat też postawił jedną.\n\n“A zatem ogłaszamy wynik!”\n\nWięzień, który połknął pigułkę ze stołu, wygląda na spokojnego.\nZ każdą chwilą jego kwiat nabiera życia.\n\n“Gratulacje! Pigułka okazała się udana!”\n“Kandydat, który wybrał udany produkt, otrzymuje monety!”\n“Kandydata, który wybrał nieudany produkt, prosimy o oddanie monet.”",
       "kr_sha256": "01bf2ed94effc03db570410ae0167e10d1d34c74cb24302c957f94dd4e55afd3",
-      "en_sha256": "7eaf5f5b1ae46b12f607c187cef1f7bbf3b417b639bf89459be37706f9a32ad0",
-      "origin": "ai"
+      "en_sha256": "7eaf5f5b1ae46b12f607c187cef1f7bbf3b417b639bf89459be37706f9a32ad0"
     },
     "dataList[id=1080502].options[#1].message": {
-      "pl": "2 monety.\n<size=75%><color=#a16a3b>Wybór odblokowany przy posiadaniu 2 monet lub więcej</color></size>",
+      "pl": "2\n<size=75%><color=#a16a3b>Dostępne, gdy masz co najmniej 2 monety</color></size>",
       "kr_sha256": "3bb2acbdcdc2bd56fbccc63ef2c24b7bffda9f0c2b98d913f70a1690f90713c9",
-      "en_sha256": "9d9114af8120cc232752e2c3f5cb53942fe4b3b6063df9b38acbdf126aefff57",
-      "origin": "ai"
+      "en_sha256": "9d9114af8120cc232752e2c3f5cb53942fe4b3b6063df9b38acbdf126aefff57"
     },
     "dataList[id=1080502].options[#1].messageDesc": {
-      "pl": "Wygraj zakład, by zdobyć kilkaście monet\nPrzegrany zakład: postawione monety przepadają",
+      "pl": "Wygrana: otrzymujesz sporo monet\nPrzegrana: tracisz postawione monety",
       "kr_sha256": "762c28425eddcdeb457b660c68e3f3b113e017808c7c23306cd147d83a497d2f",
-      "en_sha256": "015007409b4032ee125d43022f1b5ef4b78d3f1b8aa6f1b598d1074f10132568",
-      "origin": "ai"
+      "en_sha256": "015007409b4032ee125d43022f1b5ef4b78d3f1b8aa6f1b598d1074f10132568"
     },
     "dataList[id=1080502].options[#1].result[#0]": {
-      "pl": "Stawiamy dwie monety, a drugi kandydat także stawia dwie monety.\n\n'Dobrze, zobaczmy zatem, co się stanie!'\n\nWięzień połyka Bolus i natychmiast zaczyna krzyczeć z bólu.\nPo dzikich wybuchach i miotaniu się przez minutę traci przytomność i pada na podłogę.\n\n'Ach, jaka szkoda. To była porażka.'\n'Kandydat, który postawił na porażkę, zdobywa monety...'\n'... a kandydat, który postawił na sukces, musi oddać swoje monety!'",
+      "pl": "Postawiłem dwie monety, a drugi kandydat też postawił dwie.\n\n“A zatem ogłaszamy wynik!”\n\nWięzień, który połknął pigułkę ze stołu, wydał z siebie krzyk bólu.\nPo chwili stracił przytomność i osunął się na podłogę.\n\n“Cóż, a więc to nieudany produkt.”\n“Kandydat, który wybrał nieudany produkt, otrzymuje monety!”\n“Kandydata, który wybrał udany produkt, prosimy o oddanie monet.”",
       "kr_sha256": "a1b0960009b9a98e020a75f9d34413f55de2b93bb790cb0c140deff2561fc5ad",
-      "en_sha256": "2f83c5d32e61c9ccabd286b323b596c4677250c20296106e7dfb19d79e0ca1d9",
-      "origin": "ai"
+      "en_sha256": "2f83c5d32e61c9ccabd286b323b596c4677250c20296106e7dfb19d79e0ca1d9"
     },
     "dataList[id=1080502].options[#1].result[#1]": {
-      "pl": "Stawiamy dwie monety, a drugi kandydat także stawia dwie monety.\n\n'Dobrze, zobaczmy zatem, co się stanie!'\n\nWięzień połyka Bolus, lecz wygląda na spokojnego.\nGdy mija więcej czasu, kwiat rosnący ze skazańca staje się coraz żywszy.\n\n'Cudownie! Wygląda na to, że Bolus okazał się sukcesem!'\n'Kandydat, który postawił na sukces, zdobywa monety...'\n'... a kandydat, który postawił na porażkę, musi oddać swoje monety!'",
+      "pl": "Postawiłem dwie monety, a drugi kandydat też postawił dwie.\n\n“A zatem ogłaszamy wynik!”\n\nWięzień, który połknął pigułkę ze stołu, wygląda na spokojnego.\nZ każdą chwilą jego kwiat nabiera życia.\n\n“Gratulacje! Pigułka okazała się udana!”\n“Kandydat, który wybrał udany produkt, otrzymuje monety!”\n“Kandydata, który wybrał nieudany produkt, prosimy o oddanie monet.”",
       "kr_sha256": "50f3b4c0ac1d319634cba74f9ac062432561f739bb9f9f5417d6a951aba93b00",
-      "en_sha256": "c34d84c3d43a0c2bb73ca14fd4e5fd520215b4cb57e54e698a24d042548802bf",
-      "origin": "ai"
+      "en_sha256": "c34d84c3d43a0c2bb73ca14fd4e5fd520215b4cb57e54e698a24d042548802bf"
     },
     "dataList[id=1080502].options[#2].message": {
-      "pl": "3 monety.\n<size=75%><color=#a16a3b>Wybór odblokowany przy posiadaniu 3 monet lub więcej</color></size>",
+      "pl": "3\n<size=75%><color=#a16a3b>Dostępne, gdy masz co najmniej 3 monety</color></size>",
       "kr_sha256": "6a51fb283db6ef437560d63254b5bdd02a834546c08678efa341c3fcec9467bc",
-      "en_sha256": "0ec438c6cc48baea9a0de1e701e77054387d0b726a8574fafb3e4fcc2dd812d8",
-      "origin": "ai"
+      "en_sha256": "0ec438c6cc48baea9a0de1e701e77054387d0b726a8574fafb3e4fcc2dd812d8"
     },
     "dataList[id=1080502].options[#2].messageDesc": {
-      "pl": "Wygraj zakład, by zdobyć całe stosy monet\nPrzegrany zakład: postawione monety przepadają",
+      "pl": "Wygrana: otrzymujesz mnóstwo monet\nPrzegrana: tracisz postawione monety",
       "kr_sha256": "ff50fd5aadefccc0186a54434648358be6f44b0ba296a7851a60d3eba74e0010",
-      "en_sha256": "83ba3fcc8daefb74b571767282b75dd1f0c05853a5ce118fc21c81688b2de300",
-      "origin": "ai"
+      "en_sha256": "83ba3fcc8daefb74b571767282b75dd1f0c05853a5ce118fc21c81688b2de300"
     },
     "dataList[id=1080502].options[#2].result[#0]": {
-      "pl": "Stawiamy trzy monety, a drugi kandydat także stawia trzy monety.\n\n'Dobrze, zobaczmy zatem, co się stanie!'\n\nWięzień połyka Bolus i natychmiast zaczyna krzyczeć z bólu.\nPo dzikich wybuchach i miotaniu się przez minutę traci przytomność i pada na podłogę.\n\n'Ach, jaka szkoda. To była porażka.'\n'Kandydat, który postawił na porażkę, zdobędzie monety!'\n'A oto dodatkowa moneta za waszą śmiałość!'\n'Kandydat, który postawił na sukces, proszę, oddaj swoje monety!'",
+      "pl": "Postawiłem trzy monety, a drugi kandydat też postawił trzy.\n\n“A zatem ogłaszamy wynik!”\n\nWięzień, który połknął pigułkę ze stołu, wydał z siebie krzyk bólu.\nPo chwili stracił przytomność i osunął się na podłogę.\n\n“Cóż, a więc to nieudany produkt.”\n“Kandydat, który wybrał nieudany produkt, otrzymuje monety!”\n“A że nie bał się wyzwania, dorzucamy mu jeszcze jedną monetę!”\n“Kandydata, który wybrał udany produkt, prosimy o oddanie monet.”",
       "kr_sha256": "755ac090f3c42f11c593c487191f6d3deb777283d763df2ef0e1b3cfcd514ae3",
-      "en_sha256": "0d01724ce95b9ee4242f7a3b94aa2a1ab8ae92777223ec69d1350230ad1bb4fa",
-      "origin": "ai"
+      "en_sha256": "0d01724ce95b9ee4242f7a3b94aa2a1ab8ae92777223ec69d1350230ad1bb4fa"
     },
     "dataList[id=1080502].options[#2].result[#1]": {
-      "pl": "Stawiamy trzy monety, a drugi kandydat także stawia trzy monety.\n\n'Dobrze, zobaczmy zatem, co się stanie!'\n\nSkazaniec połyka Bolus, lecz wygląda na spokojnego.\nGdy mija więcej czasu, kwiat rosnący ze skazańca staje się coraz żywszy.\n\n'Cudownie! Wygląda na to, że Bolus okazał się sukcesem!'\n'Kandydat, który postawił na sukces, zdobędzie monety!'\n'A oto dodatkowa moneta za waszą śmiałość!'\n'Kandydat, który postawił na porażkę, proszę, oddaj swoje monety!'",
+      "pl": "Postawiłem trzy monety, a drugi kandydat też postawił trzy.\n\n“A zatem ogłaszamy wynik!”\n\nWięzień, który połknął pigułkę ze stołu, wygląda na spokojnego.\nZ każdą chwilą jego kwiat nabiera życia.\n\n“Gratulacje! Pigułka okazała się udana!”\n“Kandydat, który wybrał udany produkt, otrzymuje monety!”\n“A że nie bał się wyzwania, dorzucamy mu jeszcze jedną monetę!”\n“Kandydata, który wybrał nieudany produkt, prosimy o oddanie monet.”",
       "kr_sha256": "be7caf162ec5373061428f5d3b83640cd357afd21bcde6587ce0fefd4c89fab5",
-      "en_sha256": "e43508054d6fcd37e70739b253654915e997bce17b2d5e56c94ffebef3456c05",
-      "origin": "ai"
+      "en_sha256": "e43508054d6fcd37e70739b253654915e997bce17b2d5e56c94ffebef3456c05"
     },
     "dataList[id=1080502].options[#3].message": {
-      "pl": "Hazard nie jest wart ryzyka. Rezygnujemy.",
+      "pl": "Hazard jest niebezpieczny. Wycofać się.",
       "kr_sha256": "3f25c365e35f8fb52965df0cd98b3299bd14652593450ac7877e2d77c86c400c",
-      "en_sha256": "7e765edba8b034c98cc6c6a50517e5a2f0cc5505cc1572ba69c2b86e75e3ed17",
-      "origin": "ai"
+      "en_sha256": "7e765edba8b034c98cc6c6a50517e5a2f0cc5505cc1572ba69c2b86e75e3ed17"
     },
     "dataList[id=1080502].options[#3].result[#0]": {
-      "pl": "'Och nie... Czy ten mały hazard był dla was zbyt straszny?'\n\n'Będzie wam niezwykle trudno poruszać się po tej grze z taką tchórzliwą duszą!'\n\nHazard zawsze niesie ryzyko.\nOpuszczamy pokój, pozostawiając więźnia i drugiego kandydata.",
+      "pl": "“Ojej… Uciekać ze strachu przed taką drobnostką.”\n\n“Co za lękliwy kandydat, aż strach pomyśleć, co z nim dalej będzie!”\n\nHazard jest niebezpieczny.\nZostawiliśmy więźnia i kandydata i wyszliśmy z pomieszczenia.",
       "kr_sha256": "c07b0afd2320e03654070bf6fd9c49efa5944178aecd2a73a7fab5f91e757d92",
-      "en_sha256": "f6e037faaf74827938dbe532d8a87c312b6b6afd85e5ab68406aab02a7e14a70",
-      "origin": "ai"
+      "en_sha256": "f6e037faaf74827938dbe532d8a87c312b6b6afd85e5ab68406aab02a7e14a70"
     },
     "dataList[id=10805].desc": {
-      "pl": "Wchodzimy do nowego pokoju i widzimy przywiązanego więźnia obok Bolusa na stole.\nTam stoi kandydat, jakby czekał na czyjeś przybycie.\n\n'Ah, teraz mamy dość osób, by ta specjalna gra się rozpoczęła!'\n\n'Proszę spojrzeć na Bolus leżący na stole! Przyjrzyjcie mu się dobrze!'\n\n'To Bolus, który H Corp. wciąż ma w rozwoju; nie wszedł jeszcze do sprzedaży masowej.'\n\n'Podobno po spożyciu przywraca witalność, ale... sprawdźmy, ile w tym prawdy, dobrze?'\n\n'Czy uważacie, że to rzeczywiście udany nowy produkt, czy... porażka?'\n\n'Czas postawić swoje monety! Zgadnijcie — sukces, czy porażka?'\n\n'Kandydat, który odpowie dobrze, zdobywa wszystkie monety ze stawki!'",
+      "pl": "Nowe pomieszczenie: związany więzień i stół, na którym leży pigułka.\nStoi tam jakiś kandydat, jakby na kogoś czekał.\n\n“No i mamy komplet uczestników!”\n\n“Proszę teraz uważnie przyjrzeć się pigułce na stole!”\n\n“To nowy produkt, nad którym obecnie pracuje H Corp. Jeszcze nie trafił do sprzedaży.”\n\n“Podobno dodaje człowiekowi sił witalnych… ale czy na pewno?”\n\n“Czy ta pigułka to udany produkt o takim działaniu, czy nieudany, o zupełnie innym skutku?”\n\n“Niech każdy wybierze odpowiedź i postawi monety!”\n\n“Kandydat, który zgadnie, zgarnia wszystkie monety z tej rundy!”",
       "kr_sha256": "74f453dd9e2187bee75367e46bc5fb67745bbcd25beb0ca0214cef4ac032a5f7",
-      "en_sha256": "48313484bfcdf34762d95f0bcd568d52f5ede1780d33e5dea4cdebfe3a54d49b",
-      "origin": "ai"
+      "en_sha256": "48313484bfcdf34762d95f0bcd568d52f5ede1780d33e5dea4cdebfe3a54d49b"
+    },
+    "dataList[id=10805].name": {
+      "pl": "Pigułka_zakład",
+      "kr_sha256": "6da435f14e66f1745989f72bf5a61d41157f9e5480185b355c2ec665c47262ed",
+      "en_sha256": "6da435f14e66f1745989f72bf5a61d41157f9e5480185b355c2ec665c47262ed"
     },
     "dataList[id=10805].options[#0].message": {
-      "pl": "To sukces.",
+      "pl": "To udany produkt.",
       "kr_sha256": "2820142c9e35e4a348f53885f0995b5b07f3215725eb1626063c512bf67c51a7",
-      "en_sha256": "37113bb5563dc4da19e086152d0d163f7181e2af9114b31bcc7de8dc43a18eff",
-      "origin": "ai"
+      "en_sha256": "37113bb5563dc4da19e086152d0d163f7181e2af9114b31bcc7de8dc43a18eff"
     },
     "dataList[id=10805].options[#1].message": {
-      "pl": "To porażka.",
+      "pl": "To nieudany produkt.",
       "kr_sha256": "22b2a80f6cade2732eff5e57378571a2fbd664b59640d9d87f87c87801ff69de",
-      "en_sha256": "5f3697ef7769594e0d594b1e52430ca9eb7512be8f2244d6a12356664647d2f7",
-      "origin": "ai"
+      "en_sha256": "5f3697ef7769594e0d594b1e52430ca9eb7512be8f2244d6a12356664647d2f7"
     },
     "dataList[id=10806].desc": {
-      "pl": "<i>Żadna mądrość ani cnota nie odmieni przeszłości ani przyszłości,\na więzi i los czynią z bliskich obcych.</i>\n\n'Witajcie, kandydaci! Gratulacje, dotarliście do piwnicy!'\n\n'Czy wiedzieliście, że tutaj na dole jest o wiele więcej okazji, by zebrać te monety, których wszyscy pragniecie?'\n\n'Właściwie jest ich tak dużo, że... jedna czeka tuż pod waszymi stopami, w tej dziurze!'\n\n'Kto odważy się zejść w ciemność, by zdobyć monety?!'\n\nDziura prowadzi w głąb czarnego jak smoła mroku ruin. Nie musimy tam schodzić, by wiedzieć, że to pewnie dość ryzykowna wyprawa.\n\nPotrzebujemy monet, ale... to może być zbyt wielkie ryzyko. A gdybyśmy odnieśli obrażenia albo, co gorsza, zginęli?\n\nCo robimy?",
+      "pl": "<i>Przeszłości i przyszłości nie przełamie ni mądry, ni prawy,\na los i przeznaczenie nie dają się spotkać nawet bliskim.</i>\n\n“Witamy kandydatów, którzy dotarli aż do podziemi!”\n\n“Czy wiedzieliście, że tutaj okazji do zbierania monet jest znacznie więcej niż na powierzchni?”\n\n“Na przykład… właśnie teraz monety są ukryte również pod tym miejscem.”\n\n“Który kandydat zejdzie w czyhające tam niebezpieczeństwo i zdobędzie monety?!”\n\nGłęboka, ciemna otchłań w ruinach już na pierwszy rzut oka wygląda groźnie.\n\nMonety są nam potrzebne, ale jeden fałszywy krok i można odnieść ciężkie rany albo zginąć.\n\nCo robić?",
       "kr_sha256": "18728bddf3ea01dc18742dba7ff666bae7a8681e546bd543288ca3430ad68ca1",
-      "en_sha256": "c2548a20af9e44595436463c2f33d575fb41c0e4dfe0eeb56df84649830fade1",
-      "origin": "ai"
+      "en_sha256": "c2548a20af9e44595436463c2f33d575fb41c0e4dfe0eeb56df84649830fade1"
+    },
+    "dataList[id=10806].name": {
+      "pl": "Urwisko_wyzwanie",
+      "kr_sha256": "5252f219453a188116bcaa74d1406df604e0040bb63cb840581bf9f86066dab4",
+      "en_sha256": "5252f219453a188116bcaa74d1406df604e0040bb63cb840581bf9f86066dab4"
     },
     "dataList[id=10806].options[#0].message": {
-      "pl": "Skaczemy w dół.",
+      "pl": "Podjąć wyzwanie.",
       "kr_sha256": "0602fd7fea751977fb65287abe0ad628cad3ee9f6e4a0235d941f40180e5a9b3",
-      "en_sha256": "7381b5219fab3b72b227f379830592687633216239653bbcc3beb74754121d94",
-      "origin": "ai"
+      "en_sha256": "7381b5219fab3b72b227f379830592687633216239653bbcc3beb74754121d94"
     },
     "dataList[id=10806].options[#0].messageDesc": {
-      "pl": "Test z Przewagą Żądzy, Obżarstwa i Zazdrości. Sukces daje monety.",
+      "pl": "Test z ułatwieniem (Żądza, Obżarstwo, Zazdrość). Sukces: otrzymujesz monety",
       "kr_sha256": "3544557c190de81c2ff867100a1f31bf424d2247e4597996a36bbcfb7814fba6",
-      "en_sha256": "20259e6e4749eda6f2d36f75cbf3486af41d5853df22d5a2b3f674e6c93a45e2",
-      "origin": "ai"
+      "en_sha256": "20259e6e4749eda6f2d36f75cbf3486af41d5853df22d5a2b3f674e6c93a45e2"
     },
     "dataList[id=10806].options[#1].message": {
-      "pl": "Nie skaczemy.",
+      "pl": "Nie podejmować wyzwania.",
       "kr_sha256": "0c1150339bc32718bc18b4ff240fac4e8680ee259b7aa26e368e42867dac0699",
-      "en_sha256": "3cc9f62daf2bd80a18c2449b344bd3c5fea41eb2b47bf2782787c3cf1dfe4fa2",
-      "origin": "ai"
+      "en_sha256": "3cc9f62daf2bd80a18c2449b344bd3c5fea41eb2b47bf2782787c3cf1dfe4fa2"
     },
     "dataList[id=10806].options[#1].result[#0]": {
-      "pl": "Zbieranie monet jest ważne, lecz nie chcę tak wcześnie w grze ryzykować życiami Grzeszników na darmo. Zmiennych po prostu jest za dużo.\nPostanawiamy iść dalej, nie schodząc do dziury.",
+      "pl": "Monety są ważne, ale żeby już teraz szafować życiem Grzeszników, jest tu za dużo niewiadomych.\nTym razem postanowiliśmy odpuścić.",
       "kr_sha256": "7edc2b1d53ed9ea867a7bc795be36810a5bccfb03a06002181a5316181a959ad",
-      "en_sha256": "a954a2f543bb154e476e841f9fdd55ed01b80835611877414725e7ad3c319ab6",
-      "origin": "ai"
+      "en_sha256": "a954a2f543bb154e476e841f9fdd55ed01b80835611877414725e7ad3c319ab6"
     },
     "dataList[id=10807].desc": {
-      "pl": "Wchodzimy do pokoju i widzimy przykutego do ściany skazańca z Hongyuan.\nPrzed nim leży mnóstwo karzącej broni, jak bicz czy pałki.\n\n'Człowiek siedzący przed wami to więzień H Corp. To skazaniec, który popełnił ciężką zbrodnię.'\n'Ukarzcie skazańca, kandydaci, a nagrodzimy was monetami!'\n\nCo robimy?",
+      "pl": "W pomieszczeniu jest związany skazaniec.\nPrzed nim rozłożono mnóstwo narzędzi: bicze, pałki i tym podobne.\n\n“Osoba związana przed wami to skazaniec, który popełnił w H Corp. bardzo ciężką zbrodnię.”\n“Kandydat, który wymierzy mu karę, otrzyma monety!”\n\nCo robić?",
       "kr_sha256": "f39ece0bfa268c718dd898f8bc41ddba8b6cec39907cb9fd7233a82c9084c3b6",
-      "en_sha256": "fc9ac86150389c7dc7701f7e4388ced024ed392cdf581a010a1661b52ec3fdc9",
-      "origin": "ai"
+      "en_sha256": "fc9ac86150389c7dc7701f7e4388ced024ed392cdf581a010a1661b52ec3fdc9"
+    },
+    "dataList[id=10807].name": {
+      "pl": "Skazaniec_tortury",
+      "kr_sha256": "f0cea09c00f745d6fb7a6b127c38b1c78c5eccba7b3fbcc433375c2cc953aac5",
+      "en_sha256": "f0cea09c00f745d6fb7a6b127c38b1c78c5eccba7b3fbcc433375c2cc953aac5"
     },
     "dataList[id=10807].options[#0].message": {
-      "pl": "Karamy skazańca.",
+      "pl": "Wymierzyć karę.",
       "kr_sha256": "42a813508f9759224905f99dffabf5d92819da29197663f9a7b7c8512e555cbd",
-      "en_sha256": "86e6aff3142607ea3c1d8dd58880192197e981d828dad4a28effb0ea8f8d6914",
-      "origin": "ai"
+      "en_sha256": "86e6aff3142607ea3c1d8dd58880192197e981d828dad4a28effb0ea8f8d6914"
     },
     "dataList[id=10807].options[#0].messageDesc": {
-      "pl": "Test z Przewagą Obżarstwa i Pychy. Sukces daje monety.",
+      "pl": "Test z ułatwieniem (Obżarstwo, Pycha). Sukces: otrzymujesz monety",
       "kr_sha256": "d1b557b1262f5aaaca95b5215268f26efbfdcceb76a6ccfbd89b5b5cbf0a3ae5",
-      "en_sha256": "1e45d5d3ddd3bdb2a3c66cc0e778d8834a53fdf88427ad77e15ddc36c27727e2",
-      "origin": "ai"
+      "en_sha256": "1e45d5d3ddd3bdb2a3c66cc0e778d8834a53fdf88427ad77e15ddc36c27727e2"
     },
     "dataList[id=10807].options[#1].message": {
-      "pl": "Nie będziemy go karać. Odmawiamy gry według ich zasad.",
+      "pl": "Nie mogę go ukarać. Wywrócić stolik.",
       "kr_sha256": "d9ed24d1880e10b0a406eddc514ce7c2a5c082917546546d556245008227732d",
-      "en_sha256": "a724b05187d0f0a1224f7f89d252823178be93b1f5d6bc32efbfc815c8830814",
-      "origin": "ai"
+      "en_sha256": "a724b05187d0f0a1224f7f89d252823178be93b1f5d6bc32efbfc815c8830814"
     },
     "dataList[id=10807].options[#1].messageDesc": {
-      "pl": "Rozpoczyna Spotkanie bojowe. Zwycięstwo daje monety.",
+      "pl": "Rozpoczyna się walka. Po zwycięstwie otrzymujesz monety",
       "kr_sha256": "4484e36fdde0378e8b145df31b9017b4e2ebe2364ff9926f91cd6ec7022470e4",
-      "en_sha256": "29d814ffff61c8f97c279c1a7cbc4dce162f2be5f8643113efdf8459400e27da",
-      "origin": "ai"
+      "en_sha256": "29d814ffff61c8f97c279c1a7cbc4dce162f2be5f8643113efdf8459400e27da"
     },
     "dataList[id=10807].options[#1].result[#0]": {
-      "pl": "Więzień już teraz zdaje się tonąć w wielkim bólu — skutek uboczny jakiegoś eksperymentu.\nOwszem, podobno jest jednym z Grzeszników, ale... nie sądzę, byśmy mieli i powód, i prawo go karać...\nPo krótkiej naradzie z Grzesznikami postanawiam położyć kres jego cierpieniu.",
+      "pl": "Więzień najwyraźniej i tak cierpi katusze po jakimś eksperymencie.\nNiby to skazaniec, ale nie mamy ani prawa, ani powodu, żeby go karać…\nPo naradzie z Grzesznikami postanowiłem uwolnić go od cierpienia.",
       "kr_sha256": "f2c9ff10478c97c347ad2f2bcc27bdc48f664ce8fa46832590b98e9557d01fc0",
-      "en_sha256": "4d28d4bd969035eb786be02bea5e9a531d18abc14e7301f97ff60271c46d39c6",
-      "origin": "ai"
+      "en_sha256": "4d28d4bd969035eb786be02bea5e9a531d18abc14e7301f97ff60271c46d39c6"
     },
     "dataList[id=10808].desc": {
-      "pl": "Wchodzimy do nowego pokoju ze zbiorem słoików w jego centrum.\nChyba to słoiki, których Xue Pan nie zdążył użyć?\n\nZauważam, że jeden ze słoików jest uchylony.\nSłychać z niego jakiś dźwięk...\n\nMoże ktoś jest w nim uwięziony, lecz...\n...nie wiem, czy dobrym pomysłem jest grzebać przy tych rzeczach.\n\nCo robimy?",
+      "pl": "Na środku pomieszczenia zgromadzono dzbany.\nCzyżby to te, których Xue Pan nie zdążył użyć?\n\nSzczególnie rzuca się w oczy jeden, z otwartą pokrywą.\nChyba coś z niego dobiega.\n\nMoże ktoś jest w nim uwięziony.\nAle to nie wygląda na coś, czego warto dotykać bez namysłu.\n\nCo robić?",
       "kr_sha256": "a58d33406dd587e3bfcc033ba0b2532e3a0dc9efa68f3ee50cad66f831db0694",
-      "en_sha256": "ceff6c3c721620f853da9fb01c0911df2e9da71b9140cf78ac26c49ad5e8704f",
-      "origin": "ai"
+      "en_sha256": "ceff6c3c721620f853da9fb01c0911df2e9da71b9140cf78ac26c49ad5e8704f"
+    },
+    "dataList[id=10808].name": {
+      "pl": "Dzban_zajrzeć_rozbić",
+      "kr_sha256": "94c6739a3b75825a385064f8363e8aea34ba3e439ff591c5a7588c73756f68be",
+      "en_sha256": "94c6739a3b75825a385064f8363e8aea34ba3e439ff591c5a7588c73756f68be"
     },
     "dataList[id=10808].options[#0].message": {
-      "pl": "Zaglądamy do słoika.",
+      "pl": "Zajrzeć do dzbana.",
       "kr_sha256": "8fae44dad7a1db00d1e90122917511bd9f5cc52db151e61836f779480b6be423",
-      "en_sha256": "5a02cf0279c9e4f3995667e5c3de231189e2cd93ae4a3b07b0b02329c57ad349",
-      "origin": "ai"
+      "en_sha256": "5a02cf0279c9e4f3995667e5c3de231189e2cd93ae4a3b07b0b02329c57ad349"
     },
     "dataList[id=10808].options[#0].messageDesc": {
-      "pl": "Test z Przewagą Przygnębienia. Sukces daje Artefakt.",
+      "pl": "Test z ułatwieniem (Przygnębienie). Sukces: otrzymujesz artefakt",
       "kr_sha256": "6907233a525a5dd4fe6443afab472be611e57f6fdae24f37f5b2407c86068375",
-      "en_sha256": "8dbb2dbd5de8fd72d5c0a205bd1fc6ab58f46a1b28ed46f98e97be1d0740fbd7",
-      "origin": "ai"
+      "en_sha256": "8dbb2dbd5de8fd72d5c0a205bd1fc6ab58f46a1b28ed46f98e97be1d0740fbd7"
     },
     "dataList[id=10808].options[#1].message": {
-      "pl": "Rozbijamy słoik.",
+      "pl": "Rozbić dzban.",
       "kr_sha256": "d4312fff7478a9b2eb78932c94d98f219bfe8cd384d54006d080707bdd1c5305",
-      "en_sha256": "45d8de71848533ee523945d248e474a098b18dab44fd9d12bec4b0b64ce3b9cd",
-      "origin": "ai"
+      "en_sha256": "45d8de71848533ee523945d248e474a098b18dab44fd9d12bec4b0b64ce3b9cd"
     },
     "dataList[id=10808].options[#1].messageDesc": {
-      "pl": "Rozpoczyna Spotkanie bojowe. Zwycięstwo daje monety.",
+      "pl": "Rozpoczyna się walka. Po zwycięstwie otrzymujesz monety",
       "kr_sha256": "4484e36fdde0378e8b145df31b9017b4e2ebe2364ff9926f91cd6ec7022470e4",
-      "en_sha256": "29d814ffff61c8f97c279c1a7cbc4dce162f2be5f8643113efdf8459400e27da",
-      "origin": "ai"
+      "en_sha256": "29d814ffff61c8f97c279c1a7cbc4dce162f2be5f8643113efdf8459400e27da"
     },
     "dataList[id=10808].options[#1].result[#0]": {
-      "pl": "Otwieranie i przeglądanie tych podejrzanych słoików to niepotrzebne ryzyko.\nPozostawienie ich tutaj zagrozi nie tylko nam, lecz... także każdemu, kto się z nimi zetknie.\n\nPo chwili namysłu postanawiamy rozbić wszystkie słoiki w tym pokoju.",
+      "pl": "Zaglądanie do podejrzanego dzbana jest niebezpieczne.\nMoże zaszkodzić nie tylko nam… ale i wszystkim w pobliżu.\nPo namyśle postanowiliśmy rozbić wszystkie dzbany.",
       "kr_sha256": "bb28065b536fe3b180a818f3e4473fecc6bdeae6d1a781337adfd101a4a7e01d",
-      "en_sha256": "80d8329edb560bf26a10f3f7f9b1b21957028909cbc283de410424fd7758c45a",
-      "origin": "ai"
+      "en_sha256": "80d8329edb560bf26a10f3f7f9b1b21957028909cbc283de410424fd7758c45a"
     },
     "dataList[id=10809].desc": {
-      "pl": "<i>Ura jest cyklem odwetowym o nieskończonym ciężarze,\nkażde spotkanie i ponowne zjednanie niezmiennym losem;\ntoteż karma poprzedniego życia mierzy pobyt w świecie przed ostatnim lotem.</i>\n\n<i>Bogactwo u schyłku życia to fortuna najrzadsza;\nktórzy to pojęli, opuszczają dom dla świątyń,\na którzy się jej skusili, czas swój trawią na próżno.</i>\n\n<i>Ptaszki najedzone ziarnem fruną z powrotem do lasu;\npole białego śniegu pozostaje czyste, ani śladu stopy nie zmaże jego nieskazitelności.</i>\n\n'Widzę kandydata, który przed chwilą stracił kupę monet!'\n'Ktoś z publiczności chce dać wam szansę na odwrot!'\n'No cóż... Wygląda na to, że trzeba wysłać wam drewniane laleczki, by odzyskać stracone monety!'",
+      "pl": "<i>Uraza odpłacana urazą nie ma końca i ciąży,\nrozstania i spotkania z góry przesądził los,\na długość życia to karma z poprzedniego wcielenia.</i>\n\n<i>Bogactwo na starość to rzadki łut szczęścia;\noświeceni porzucają dom dla klasztoru,\na zwiedzeni na próżno trwonią życie.</i>\n\n<i>Ptaki, wydziobawszy ziarno, odleciały do lasu,\na pole pod białym śniegiem lśni czyste, bez jednego śladu.</i>\n\n“Widzę kandydata, któremu żal utraconych monet?”\n“Widzowie chcą dać mu szansę!”\n“W takim razie… chyba musimy przysłać wam drewniane manekiny, za które można zdobyć monety?”",
       "kr_sha256": "5e84da211aec266c7e18a32b67522ba70d14951b6fee4031a0d74ca2b2f81b1c",
-      "en_sha256": "8e0862ca810a6a60d0073cbee70cea632ea3a6528c6a05f55803ddd7660f1b29",
-      "origin": "ai"
+      "en_sha256": "8e0862ca810a6a60d0073cbee70cea632ea3a6528c6a05f55803ddd7660f1b29"
+    },
+    "dataList[id=10809].name": {
+      "pl": "Time_attack_manekiny_walka",
+      "kr_sha256": "07a587d4296a08601032e23995061d5e3a2cb090b6195403daf3010937ba5031",
+      "en_sha256": "07a587d4296a08601032e23995061d5e3a2cb090b6195403daf3010937ba5031"
     },
     "dataList[id=10809].options[#0].message": {
-      "pl": "Podejmujemy walkę.",
+      "pl": "Podjąć walkę.",
       "kr_sha256": "f8538013ac0e1f2394297330deb621a7d6d4454a67dce64a9289e86fdd081634",
-      "en_sha256": "162ca7d3064210018c1c7c770a8d05959c10b6711f4ffc77830285a5025a1ca5",
-      "origin": "ai"
+      "en_sha256": "162ca7d3064210018c1c7c770a8d05959c10b6711f4ffc77830285a5025a1ca5"
     },
     "dataList[id=10809].options[#0].messageDesc": {
-      "pl": "Rozpoczyna Spotkanie bojowe. Zwycięstwo daje monety.",
+      "pl": "Rozpoczyna się walka. Po zwycięstwie otrzymujesz monety",
       "kr_sha256": "4484e36fdde0378e8b145df31b9017b4e2ebe2364ff9926f91cd6ec7022470e4",
-      "en_sha256": "29d814ffff61c8f97c279c1a7cbc4dce162f2be5f8643113efdf8459400e27da",
-      "origin": "ai"
+      "en_sha256": "29d814ffff61c8f97c279c1a7cbc4dce162f2be5f8643113efdf8459400e27da"
     },
     "dataList[id=10809].options[#0].result[#0]": {
-      "pl": "Musimy odzyskać stracone monety. Podejmijmy walkę z drewnianymi laleczkami.\nGrzesznicy i ja jesteśmy zgodni.",
+      "pl": "Żeby odrobić straty, trzeba tu podjąć wyzwanie.\nUzgodniłem z Grzesznikami, że pokonamy wszystkie manekiny.",
       "kr_sha256": "3effe9391c8d4b53b42dffe57d73d69bf849de2b40afed63784a381b66e031d2",
-      "en_sha256": "fa1f923f75db71d2a1a94ed40cf9ff9e60e477cff789f638f8c9ce552e39a154",
-      "origin": "ai"
+      "en_sha256": "fa1f923f75db71d2a1a94ed40cf9ff9e60e477cff789f638f8c9ce552e39a154"
     },
     "dataList[id=10809].options[#1].message": {
-      "pl": "Nie podejmujemy walki.",
+      "pl": "Nie podejmować walki.",
       "kr_sha256": "ea245d2d431be6e5fc22eda5d31fd3ad1354d1263cc2d68530794ea5cce45869",
-      "en_sha256": "fd1228d9957d816e845f6b75b60f3a007940a447243452a91f54bc6f1e7b4ea7",
-      "origin": "ai"
+      "en_sha256": "fd1228d9957d816e845f6b75b60f3a007940a447243452a91f54bc6f1e7b4ea7"
     },
     "dataList[id=10809].options[#1].result[#0]": {
-      "pl": "W tym momencie odpoczynek jest nam ważniejszy niż monety.",
+      "pl": "Tu chyba ważniejszy od monet jest odpoczynek.",
       "kr_sha256": "50b6dde77c0c161edeb94b3cae220f5e19261b874b310c706a0909e4edbedd21",
-      "en_sha256": "1da451122bc2502c09ee01f8ca4427ac3b2601b5b00612c78530fda4f2c0f9f7",
-      "origin": "ai"
+      "en_sha256": "1da451122bc2502c09ee01f8ca4427ac3b2601b5b00612c78530fda4f2c0f9f7"
     },
     "dataList[id=10810].desc": {
-      "pl": "<i>Strumienie czerwienią się od opadłych płatków,\na niewypowiedziany smutek staje się ogromnym, niezliczonym systemem korzeni;\ntoteż nierozwiązana uraza winą obarcza jedynie wiosenny wietrzyk.</i>\n\nW pokoju stoją dwa wielkie słoiki, a nad nimi wiszą dwie tajemnicze przyrządy.\nLedwie zbliżamy się do słoików, z głośników rozbrzmiewa donośny głos prowadzącego.\n\n'Kolejna okazja, by zdobyć monety!'\n'Warunki są proste: pozostajcie w słoikach tak długo, jak zdołacie.'\n'Jeśli wyślecie członka rodu, którego trudno speszyć, monety same wpadną wam w ręce! Łatwe, prawda?'",
+      "pl": "<i>Opadłe płatki czerwienią płyną z nurtem,\nniewypowiedziany smutek zapuszcza tysiące korzeni,\na niespełniona uraza wini wiosenny wiatr.</i>\n\nNad dwoma ogromnymi dzbanami zamontowano jakieś nieznane urządzenia.\nGdy podchodzimy bliżej, z głośników rozlega się donośny głos prowadzącego.\n\n“Oto kolejna okazja, by zdobyć monety!”\n“Warunek jest prosty. Wystarczy długo wytrzymać w dzbanie.”\n“Jeśli wyślecie członka klanu, który dobrze znosi strach… monety same wpadną wam w ręce!”",
       "kr_sha256": "86350aeef90a24f956d80eb41b6373e6c076a9e88fa9f12cd231ef6197ecff6c",
-      "en_sha256": "f4d56b2b63f47a8bfa235b100eef37d4d892bf00414b359eda32167371cbfb51",
-      "origin": "ai"
+      "en_sha256": "f4d56b2b63f47a8bfa235b100eef37d4d892bf00414b359eda32167371cbfb51"
+    },
+    "dataList[id=10810].name": {
+      "pl": "Strach_wytrzymać_zakład",
+      "kr_sha256": "3f6376de823c93ca8f2ff919558f04ceb8251922181b5ec9834ee4ee8a54251a",
+      "en_sha256": "3f6376de823c93ca8f2ff919558f04ceb8251922181b5ec9834ee4ee8a54251a"
     },
     "dataList[id=10810].options[#0].message": {
-      "pl": "Wybieramy Grzesznika.",
+      "pl": "Wybrać Grzesznika.",
       "kr_sha256": "f8f651be2e826be6cf1c2c4ce31d9ee4ed5e0f8600babb85722e89f44093c352",
-      "en_sha256": "e308578f1e53a933a0e2608c455f23ebc196e87c5e2dd863d82f211d81a092f4",
-      "origin": "ai"
+      "en_sha256": "e308578f1e53a933a0e2608c455f23ebc196e87c5e2dd863d82f211d81a092f4"
     },
     "dataList[id=10811].desc": {
-      "pl": "<i>Wiosenny sen rozprasza się jak chmury na wietrze,\na opadłe płatki odpływają na strumieniu;\ntoteż każdemu synowi i córce zadajemy pytanie:\nczemu szukać i błądzić za tak daremnym cierpieniem?</i>\n\nW tym pokoju stoi inny kandydat.\nW momencie, gdy przekraczamy próg, drzwi zatraskują się za nami, a z głośników znów rozbrzmiewa donośny głos prowadzącego.\n\n'Pokonajcie przeciwnego kandydata, a czekać będzie na was szansa odnalezienia nowej drogi z <i>jeszcze lepszymi</i> okazjami!'\n\n'Lecz... nie chcemy, by ta walka była nudnawa, prawda? Dodajmy zmiennych.'\n\nZ ciężkim stukotem z podłoża zaczyna sączyć się podejrzany dym. Grzesznicy, którzy go natchnęli, zaczynają głośno kaszleć.\n...To nie może skończyć się dobrze.",
+      "pl": "<i>Wiosenny sen rozwiewa się z obłokami,\nrozsypane płatki odpływają z nurtem;\nwszystkim synom i córkom zostawiam pytanie:\npo cóż szukać daremnych trosk?</i>\n\nW pomieszczeniu był inny kandydat.\nW tej samej chwili pomieszczenie się zamknęło i rozległ się głos prowadzącego.\n\n“Kandydat, który pokona przeciwnika, dostanie szansę przejścia do pokoju z wyjątkową okazją!”\n\n“Ale… zwykła walka niewiele by się różniła od walki na zewnątrz, prawda?”\n\nRozległ się łoskot i z podłogi zaczął sączyć się podejrzany dym.\nGrzesznikom, którzy go wdychali, stężały twarze, tu i ówdzie rozległ się kaszel.\n…Robi się niebezpiecznie.",
       "kr_sha256": "7e5dc467db6909f10c9d1846687f8db2dcd3a0cc4261ebc2d8ec21621f0f11f7",
-      "en_sha256": "4c4e24a299760745bf5f5096e1dc0681d83d09692ed6097c0053927fb57306c2",
-      "origin": "ai"
+      "en_sha256": "4c4e24a299760745bf5f5096e1dc0681d83d09692ed6097c0053927fb57306c2"
+    },
+    "dataList[id=10811].name": {
+      "pl": "Czerwona_przepustka_użycie",
+      "kr_sha256": "a9f07cc3ee42ab46d199c88dde459dc89349e439434164c30360c95ea8b93935",
+      "en_sha256": "a9f07cc3ee42ab46d199c88dde459dc89349e439434164c30360c95ea8b93935"
     },
     "dataList[id=10811].options[#0].message": {
-      "pl": "Podejmujemy walkę.",
+      "pl": "Podjąć walkę.",
       "kr_sha256": "f8538013ac0e1f2394297330deb621a7d6d4454a67dce64a9289e86fdd081634",
-      "en_sha256": "162ca7d3064210018c1c7c770a8d05959c10b6711f4ffc77830285a5025a1ca5",
-      "origin": "ai"
+      "en_sha256": "162ca7d3064210018c1c7c770a8d05959c10b6711f4ffc77830285a5025a1ca5"
     },
     "dataList[id=10811].options[#0].messageDesc": {
-      "pl": "Rozpoczyna Spotkanie bojowe. Zwycięstwo daje monety i otwiera nową drogę na mapie.",
+      "pl": "Rozpoczyna się walka. Po zwycięstwie otrzymujesz monety, a na mapie pojawia się nowa droga",
       "kr_sha256": "60b9670522e68bd5fc16c5a662f81853c0a4e440396cb174d720d0afb34e5223",
-      "en_sha256": "1e9b2974d5a57ef5fff998d23d4e55217f70d7f593ade8793098231194aafefc",
-      "origin": "ai"
+      "en_sha256": "1e9b2974d5a57ef5fff998d23d4e55217f70d7f593ade8793098231194aafefc"
     },
     "dataList[id=10811].options[#0].result[#0]": {
-      "pl": "Pokonajmy wrogów szybko, nim Grzesznicy poniosą zbyt ciężkie straty.",
+      "pl": "Postanowiliśmy szybko rozprawić się z wrogami i wyjść, zanim Grzesznicy odniosą poważne obrażenia.",
       "kr_sha256": "43c14e9bfd11dc5ad105878b9efe862224b9708220ce7ec07331ff0fe75c2e0c",
-      "en_sha256": "55b07dd166f14faa18f47bebcda5e8a66127d7f397804184adcbd84a2d130e81",
-      "origin": "ai"
+      "en_sha256": "55b07dd166f14faa18f47bebcda5e8a66127d7f397804184adcbd84a2d130e81"
     },
     "dataList[id=10811].options[#1].message": {
-      "pl": "Użyj Karty Wstępu, by otworzyć drzwi i wyjść.\n<size=75%><color=#a16a3b>Wybór odblokowany z 'Czerwoną Kartą Wstępu'</color></size>",
+      "pl": "Otworzyć drzwi przepustką i wyjść.\n<size=75%><color=#a16a3b>Dostępne z czerwoną kartą przepustki</color></size>",
       "kr_sha256": "acb5781ca5075a676539a799413448bf1b9e95c44c2f0babd053225904d82dfb",
-      "en_sha256": "b3e5b8956a5cb3ca29493996426c9c7b1581fd7984ba38f726f73833096782e9",
-      "origin": "ai"
+      "en_sha256": "b3e5b8956a5cb3ca29493996426c9c7b1581fd7984ba38f726f73833096782e9"
     },
     "dataList[id=10811].options[#1].messageDesc": {
-      "pl": "Nowa droga otwiera się na mapie",
+      "pl": "Na mapie pojawia się nowa droga",
       "kr_sha256": "bf6f4ef87c04c0e5706af88d6071e96f1fda8abc4cbfa1f9240863b7b96d8f50",
-      "en_sha256": "a4ce7a68ceab672c6d7a8e107df4f8a48f90e1e4e3df0a2011316ae71e25e84a",
-      "origin": "ai"
+      "en_sha256": "a4ce7a68ceab672c6d7a8e107df4f8a48f90e1e4e3df0a2011316ae71e25e84a"
     },
     "dataList[id=10811].options[#1].result[#0]": {
-      "pl": "To nie jest dobry moment na walkę z innym kandydatem.\n\nGdy głowimy się, czy istnieje jakieś wyjście, dostrzegamy zamek z czytnikiem kart.\nHej, może możemy użyć karty wstępu, którą dał nam kandydat spotkany wcześniej.\nNa wszelki wypadek przykładam kartę do czytnika.\n\n<i>Wejście zatwierdzone.</i>\n\nDrzwi otwierają się z piknięciem.\nGdy tylko drzwi się otwierają, wymykamy się z pokoju razem z Grzesznikami...\n... i oddalamy, nim drugi kandydat nas spostrzeże.",
+      "pl": "Walka z innym kandydatem w tym miejscu to ryzykowny wybór.\n\nGdy zastanawiałem się, czy nie ma innego wyjścia, zauważyłem zamek.\nMoże da się tam użyć karty przepustki od tamtego kandydata?\nNa wszelki wypadek przyłożyłem kartę.\n\nAutoryzacja zakończona.\n\nRozległo się piknięcie i zamknięte drzwi się otworzyły.\nGdy tylko stanęły otworem, wymknęliśmy się z Grzesznikami z pomieszczenia…\nDrugi kandydat chyba nas nie zauważył, bo nigdzie go nie było widać.",
       "kr_sha256": "2cef34ee8c10ff9a643d6ba005641e1f83467fcc6df1df618f4db0739ffa3b3c",
-      "en_sha256": "689d348424b681ff18bc7941e1c653ae9af0450ea14e931820076cc4596bd46d",
-      "origin": "ai"
+      "en_sha256": "689d348424b681ff18bc7941e1c653ae9af0450ea14e931820076cc4596bd46d"
     },
     "dataList[id=10812].desc": {
-      "pl": "'Cóż, jakimkolwiek sposobem dotarliście do tego pokoju... należą się gratulacje!'\n'Jako nagroda za odnalezienie tej tajnej komnaty... proszę zabrać pomocny artefakt! Tylko jeden, jasne.`\n`Co więcej... niektóre artefakty mogą być niedostępne dla tych, którzy nie mają dość monet!'\n'Proszę wybierać rozważnie. To bezcenne artefakty wielkich rodów.'\n\nKtóry wybieramy?",
+      "pl": "“Jakkolwiek tu dotarliście… gratulacje!”\n“W nagrodę za odnalezienie tego ukrytego pokoju… możecie zabrać stąd jeden artefakt, który pomoże wam w próbie na głowę rodu.”\n“Ale uwaga… jeśli macie mało monet, niektórych artefaktów nie da się wybrać!”\n“To cenne artefakty ofiarowane przez rody, wybierajcie więc rozważnie.”\n\nKtóry artefakt wybrać?",
       "kr_sha256": "56b6b5a768217f541cbfa351903427129c54b74e6308d4eb7df75f355368ea56",
-      "en_sha256": "3ec5e5acb73a3bb878e9e93a14948597bd857d89de5af569875e6c9044f6d56e",
-      "origin": "ai"
+      "en_sha256": "3ec5e5acb73a3bb878e9e93a14948597bd857d89de5af569875e6c9044f6d56e"
+    },
+    "dataList[id=10812].name": {
+      "pl": "Ród_artefakt_zdobycie",
+      "kr_sha256": "c2bc54862271df935dd9f9a36a30b255c8fb3e6bf9719a02b586cd0b8c1ae633",
+      "en_sha256": "c2bc54862271df935dd9f9a36a30b255c8fb3e6bf9719a02b586cd0b8c1ae633"
     },
     "dataList[id=10812].options[#0].message": {
-      "pl": "Artefakt rodziny Shi",
+      "pl": "Artefakt Rodu Shi",
       "kr_sha256": "75c816edf6aab8d9d10c241de8e4bc040bcf7a0f87804bd74bf9c7efa9ea1a84",
-      "en_sha256": "3ae200ad0fb86c408f40700f73db8af1fcdb84fb5c40de568658377172e03f90",
-      "origin": "ai"
+      "en_sha256": "3ae200ad0fb86c408f40700f73db8af1fcdb84fb5c40de568658377172e03f90"
     },
     "dataList[id=10812].options[#0].result[#0]": {
-      "pl": "Otwieram skrzynię skrajnie po lewej.\nW środku topór — ten sam, którym posługują się ludzie rodziny Shi.\n\nO ile pamiętam, ten topór zdołuje się naładować i wywołać potężne fale...\nPrzyda się Grzesznikom.\n\nBierzemy artefakt i opuszczamy pokój.",
+      "pl": "Otworzyłem skrzynię stojącą najbardziej na lewo.\nW środku jest topór, jakiego używali ludzie z Rodu Shi.\n\nTopór, który po naładowaniu wywołuje potężną falę… o ile dobrze pamiętam.\nGrzesznikom na pewno się przyda.\n\nZabraliśmy artefakt i wyszliśmy z pokoju.",
       "kr_sha256": "f7a7d0f5b6b3075c477f09b9371e367c265933447f1662c66a814886620171d8",
-      "en_sha256": "1fccfcc0c53d7e625d142f599b9d72273143aac27ddfbd2ddc1cdde8c383e338",
-      "origin": "ai"
+      "en_sha256": "1fccfcc0c53d7e625d142f599b9d72273143aac27ddfbd2ddc1cdde8c383e338"
     },
     "dataList[id=10812].options[#0].result[#1]": {
-      "pl": "Otwieram skrzynię skrajnie po lewej.\nW środku topór — ten sam, którym posługują się ludzie rodziny Shi.\n\nO ile pamiętam, ten topór zdołuje się naładować i wywołać potężne fale...\nPrzyda się Grzesznikom.\n\nBierzemy artefakt i opuszczamy pokój.",
+      "pl": "Otworzyłem skrzynię stojącą najbardziej na lewo.\nW środku jest topór, jakiego używali ludzie z Rodu Shi.\n\nTopór, który po naładowaniu wywołuje potężną falę… o ile dobrze pamiętam.\nGrzesznikom na pewno się przyda.\n\nZabraliśmy artefakt i wyszliśmy z pokoju.",
       "kr_sha256": "f7a7d0f5b6b3075c477f09b9371e367c265933447f1662c66a814886620171d8",
-      "en_sha256": "1fccfcc0c53d7e625d142f599b9d72273143aac27ddfbd2ddc1cdde8c383e338",
-      "origin": "ai"
+      "en_sha256": "1fccfcc0c53d7e625d142f599b9d72273143aac27ddfbd2ddc1cdde8c383e338"
     },
     "dataList[id=10812].options[#1].message": {
-      "pl": "Artefakt rodziny Wang\n<size=75%><color=#a16a3b>Wybór odblokowany przy posiadaniu 10 lub więcej monet</color></size>",
+      "pl": "Artefakt Rodu Wang\n<size=75%><color=#a16a3b>Dostępne, gdy masz co najmniej 10 monet</color></size>",
       "kr_sha256": "6092597077c16f368f6abdb7ba82317eddb7a56d088843fe606dd87c9c7fbda7",
-      "en_sha256": "46d12941280a045174fe27a6af612009f0d28fafd300df0145475fbcd0d045fe",
-      "origin": "ai"
+      "en_sha256": "46d12941280a045174fe27a6af612009f0d28fafd300df0145475fbcd0d045fe"
     },
     "dataList[id=10812].options[#1].result[#0]": {
-      "pl": "Otwieram drugą skrzynię od lewej.\nW środku talizman — ten sam, którym posługują się ludzie rodziny Wang.\n\nKażdy z tych talizmanów zdaje się mieć specjalną moc... będą z pewnością poręczne.\nPrzyda się Grzesznikom.\n\nBierzemy artefakt i opuszczamy pokój.",
+      "pl": "Otworzyłem drugą skrzynię od lewej.\nW środku są talizmany, jakich używali ludzie z Rodu Wang.\n\nKażdy z nich miał inne działanie… na pewno się przydadzą.\nGrzesznicy chyba zrobią z nich dobry użytek.\n\nZabraliśmy artefakt i wyszliśmy z pokoju.",
       "kr_sha256": "c12e84e580b8418c55c00d6e9d235e1163c53680aa9c1cc452a68fb6ec41fd72",
-      "en_sha256": "ddde8116c439a1420131918ae38c1ba55e779a6e346e79974c501f7f5351c08f",
-      "origin": "ai"
+      "en_sha256": "ddde8116c439a1420131918ae38c1ba55e779a6e346e79974c501f7f5351c08f"
     },
     "dataList[id=10812].options[#1].result[#1]": {
-      "pl": "Otwieram drugą skrzynię od lewej.\nW środku talizman — ten sam, którym posługują się ludzie rodziny Wang.\n\nKażdy z tych talizmanów zdaje się mieć specjalną moc... będą z pewnością poręczne.\nPrzyda się Grzesznikom.\n\nBierzemy artefakt i opuszczamy pokój.",
+      "pl": "Otworzyłem drugą skrzynię od lewej.\nW środku są talizmany, jakich używali ludzie z Rodu Wang.\n\nKażdy z nich miał inne działanie… na pewno się przydadzą.\nGrzesznicy chyba zrobią z nich dobry użytek.\n\nZabraliśmy artefakt i wyszliśmy z pokoju.",
       "kr_sha256": "c12e84e580b8418c55c00d6e9d235e1163c53680aa9c1cc452a68fb6ec41fd72",
-      "en_sha256": "ddde8116c439a1420131918ae38c1ba55e779a6e346e79974c501f7f5351c08f",
-      "origin": "ai"
+      "en_sha256": "ddde8116c439a1420131918ae38c1ba55e779a6e346e79974c501f7f5351c08f"
     },
     "dataList[id=10812].options[#2].message": {
-      "pl": "Artefakt rodziny Xue\n<size=75%><color=#a16a3b>Wybór odblokowany przy posiadaniu 20 lub więcej monet</color></size>",
+      "pl": "Artefakt Rodu Xue\n<size=75%><color=#a16a3b>Dostępne, gdy masz co najmniej 20 monet</color></size>",
       "kr_sha256": "f807c4e2ab32d071ef9dd7a14f83e265df6d0b889ca79ec15c3cbf2ccc2adc74",
-      "en_sha256": "7b4706b572a1ec66dc159a84a7425de3eab918d1e73cf3c6af561daca6cd8c2e",
-      "origin": "ai"
+      "en_sha256": "7b4706b572a1ec66dc159a84a7425de3eab918d1e73cf3c6af561daca6cd8c2e"
     },
     "dataList[id=10812].options[#2].result[#0]": {
-      "pl": "Otwieram drugą skrzynię od prawej.\nW środku podao — ta sama broń, którą posługują się włóczęgowskie wojowniki rodziny Xue.\n\nOlkbrzymi miecz, lecz... wymachiwali nim, jakby ważył tyle co piórko.\nPrzyda się Grzesznikom.\n\nBierzemy artefakt i opuszczamy pokój.",
+      "pl": "Otworzyłem drugą skrzynię od prawej.\nW środku jest miecz, jakiego używali wędrowni szermierze z Rodu Xue.\n\nOgromny, a przecież widziałem, jak wywijali nim, jakby nic nie ważył.\nGrzesznikom na pewno się przyda.\n\nZabraliśmy artefakt i wyszliśmy z pokoju.",
       "kr_sha256": "bbff4da9426dff5ba2ac4d5180dbb7a23242404a29a3d0cf23059fbe234debe9",
-      "en_sha256": "84272897cd274a9349a83c52a0f50b738189a07390974af350faaa66580b3f92",
-      "origin": "ai"
+      "en_sha256": "84272897cd274a9349a83c52a0f50b738189a07390974af350faaa66580b3f92"
     },
     "dataList[id=10812].options[#2].result[#1]": {
-      "pl": "Otwieram drugą skrzynię od prawej.\nW środku podao — ta sama broń, którą posługują się włóczęgowskie wojowniki rodziny Xue.\n\nOlkbrzymi miecz, lecz... wymachiwali nim, jakby ważył tyle co piórko.\nPrzyda się Grzesznikom.\n\nBierzemy artefakt i opuszczamy pokój.",
+      "pl": "Otworzyłem drugą skrzynię od prawej.\nW środku jest miecz, jakiego używali wędrowni szermierze z Rodu Xue.\n\nOgromny, a przecież widziałem, jak wywijali nim, jakby nic nie ważył.\nGrzesznikom na pewno się przyda.\n\nZabraliśmy artefakt i wyszliśmy z pokoju.",
       "kr_sha256": "bbff4da9426dff5ba2ac4d5180dbb7a23242404a29a3d0cf23059fbe234debe9",
-      "en_sha256": "84272897cd274a9349a83c52a0f50b738189a07390974af350faaa66580b3f92",
-      "origin": "ai"
+      "en_sha256": "84272897cd274a9349a83c52a0f50b738189a07390974af350faaa66580b3f92"
     },
     "dataList[id=10812].options[#3].message": {
-      "pl": "Artefakt rodziny Jia\n<size=75%><color=#a16a3b>Wybór odblokowany przy posiadaniu 25 lub więcej monet</color></size>",
+      "pl": "Artefakt Rodu Jia\n<size=75%><color=#a16a3b>Dostępne, gdy masz co najmniej 25 monet</color></size>",
       "kr_sha256": "36259ef19f4bcf667069e9edee83be12201807f99f74c74851896cce8d9cb19d",
-      "en_sha256": "2def7a950c82a7ebd1b910e8a04d2ef8d66ba3ba980c1f5be4b21c2857be3520",
-      "origin": "ai"
+      "en_sha256": "2def7a950c82a7ebd1b910e8a04d2ef8d66ba3ba980c1f5be4b21c2857be3520"
     },
     "dataList[id=10812].options[#3].result[#0]": {
-      "pl": "Otwieram skrzynię skrajnie po prawej.\nW środku Bolus pięknej barwy od rodziny Jia.\n\nSkoro to jedna z Singularities H Corp., powinien mieć imponujące właściwości.\nPrzyda się Grzesznikom.\n\nBierzemy artefakt i opuszczamy pokój.",
+      "pl": "Otworzyłem skrzynię stojącą najbardziej na prawo.\nW środku jest pigułka pięknej barwy, wyrób Rodu Jia.\n\nSkoro to jedna z Osobliwości H Corp., musi działać niezwykle.\nGrzesznicy chyba zrobią z niej dobry użytek.\n\nZabraliśmy artefakt i wyszliśmy z pokoju.",
       "kr_sha256": "50dc0e4a67831088524af73a6284650395794335790b4ded060fd2c65bc829e6",
-      "en_sha256": "3d0524116bac2913d4753019eaf15f4376fd2b67ebcacbf1d7789afdfdefc240",
-      "origin": "ai"
+      "en_sha256": "3d0524116bac2913d4753019eaf15f4376fd2b67ebcacbf1d7789afdfdefc240"
     },
     "dataList[id=10812].options[#3].result[#1]": {
-      "pl": "Otwieram skrzynię skrajnie po prawej.\nW środku Bolus pięknej barwy od rodziny Jia.\n\nSkoro to jedna z Singularities H Corp., powinien mieć imponujące właściwości.\nPrzyda się Grzesznikom.\n\nBierzemy artefakt i opuszczamy pokój.",
+      "pl": "Otworzyłem skrzynię stojącą najbardziej na prawo.\nW środku jest pigułka pięknej barwy, wyrób Rodu Jia.\n\nSkoro to jedna z Osobliwości H Corp., musi działać niezwykle.\nGrzesznicy chyba zrobią z niej dobry użytek.\n\nZabraliśmy artefakt i wyszliśmy z pokoju.",
       "kr_sha256": "50dc0e4a67831088524af73a6284650395794335790b4ded060fd2c65bc829e6",
-      "en_sha256": "3d0524116bac2913d4753019eaf15f4376fd2b67ebcacbf1d7789afdfdefc240",
-      "origin": "ai"
+      "en_sha256": "3d0524116bac2913d4753019eaf15f4376fd2b67ebcacbf1d7789afdfdefc240"
     },
     "dataList[id=1081302].desc": {
-      "pl": "Czy my <i>musimy</i> oddawać nasze monety?\nDlaczego by po prostu ich nie skatować i nie zabrać naszych monet z powrotem?\nA właściwie... hej, nic nie stoi na przeszkodzie, by skatować ich i zabrać także <i>ich</i> monety!\n\nPytanie brzmi... czy powinniśmy?",
+      "pl": "Czy naprawdę musimy oddawać monety?\nI tak, jeśli znów stoczymy walkę i wygramy, odzyskamy je.\nCo więcej, zdobędziemy też monety przeciwnika.\n\nAle… czy tak można?",
       "kr_sha256": "8e66352d324db2ed3cd79fcfc0371c49e5ce0da063f9810e4bf30f57f828b3e8",
-      "en_sha256": "8465981e56315543bf2c795657aefd3621682d84e9b75a5c2496fdd9b46092a8",
-      "origin": "ai"
+      "en_sha256": "8465981e56315543bf2c795657aefd3621682d84e9b75a5c2496fdd9b46092a8"
+    },
+    "dataList[id=1081302].name": {
+      "pl": "Na_finiszu_bonus_zakład_przegrana",
+      "kr_sha256": "3466f300385adeb6c2765c0c0067b8ab60cd59eb1dacaa96704fe912cab122cc",
+      "en_sha256": "3466f300385adeb6c2765c0c0067b8ab60cd59eb1dacaa96704fe912cab122cc"
     },
     "dataList[id=1081302].options[#0].message": {
-      "pl": "Walczymy.",
+      "pl": "Walczyć.",
       "kr_sha256": "219cbb4be140e7fa7285f4ba4d6250bfbbc66f20a68c56cb3e10c6edcd10a99f",
-      "en_sha256": "432b20736f38647f7d66729dd9c47133382ba5db76b5a9837b87c4be3e06410c",
-      "origin": "ai"
+      "en_sha256": "432b20736f38647f7d66729dd9c47133382ba5db76b5a9837b87c4be3e06410c"
     },
     "dataList[id=1081302].options[#0].messageDesc": {
-      "pl": "- Rozpoczyna Spotkanie bojowe. Zwycięstwo daje monety.",
+      "pl": "- Rozpoczyna się walka. Po zwycięstwie otrzymujesz monety",
       "kr_sha256": "8c60335dc9909ab80348da4aa341f1fdfb6070b6a2291445eb0091173397c4fb",
-      "en_sha256": "29f61e3e33de4a196d2d0a9179bf3e72143dccdaa822271fe02c37c2f383ffc2",
-      "origin": "ai"
+      "en_sha256": "29f61e3e33de4a196d2d0a9179bf3e72143dccdaa822271fe02c37c2f383ffc2"
     },
     "dataList[id=1081302].options[#0].result[#0]": {
-      "pl": "'Kolejny dzień, kolejna znakomita demonstracja wybornie rozeznanej decyzji, Wykonawczy Kierowniku!'\n'Szeleste... Kierowniku Esquire... gdzież dopuszczasz się takiej nikczemności...?'\n\nGrzesznicy komentują moją decyzję, po czym ruszają na przeciwnego kandydata.",
+      "pl": "“Oto wzór trafnego osądu, Kierowniku!”\n“Uuu… Mości Kierowniku… czemuż dopuszczasz się takiej niegodziwości…”\n\nGrzesznicy zareagowali każdy po swojemu i rzucili się na przeciwnika.",
       "kr_sha256": "38973eb2f5effed7c5e2783948d0f27a04994c75976945b3736aebcef5ce35c1",
-      "en_sha256": "cf05608267db9be60b417e84228457e89a16183de1911218d263c613a3efdd7c",
-      "origin": "ai"
+      "en_sha256": "cf05608267db9be60b417e84228457e89a16183de1911218d263c613a3efdd7c"
     },
     "dataList[id=1081302].options[#1].message": {
-      "pl": "Wycofujemy się.",
+      "pl": "Wycofać się.",
       "kr_sha256": "83893be032c461058fe71b09906f97402fb2b9c164d06e31b3f0557b591cd352",
-      "en_sha256": "c9a79cc1848f8ecaee72e8941de0550b57c9b79047eb14a0ef8274dc956a3a04",
-      "origin": "ai"
+      "en_sha256": "c9a79cc1848f8ecaee72e8941de0550b57c9b79047eb14a0ef8274dc956a3a04"
     },
     "dataList[id=1081302].options[#1].result[#0]": {
-      "pl": "Wygrali tę grę uczciwie i zgodnie z zasadami. Przyjmijmy porażkę z godnością i ruszajmy dalej.\n\nZostawiamy monety i oddalamy się, choć niezbyt chętnie.",
+      "pl": "Skoro się zmierzyliśmy, trzeba uczciwie przyjąć wynik.\n\nZostawiliśmy monety i ze smutkiem odeszliśmy.",
       "kr_sha256": "a19468666fbbede14e87f60553466c06f72021f64e8dd9e367d86c70aca610da",
-      "en_sha256": "c3421478855cc874805002f2619821fca5cd42f5c1ce6e00f7a75a55a648bf03",
-      "origin": "ai"
+      "en_sha256": "c3421478855cc874805002f2619821fca5cd42f5c1ce6e00f7a75a55a648bf03"
     },
     "dataList[id=10813].desc": {
-      "pl": "<i>Radość i śmiech to jedynie złudy.\nSmutek i żałoba to także jedynie złudy.\nChciwość, tęsknota i żądza to tylko przejawy pustki.</i>\n\nW wąskim korytarzu natykamy się na klan innego kandydata.\n\n'Śmiało, możecie się zmierzyć, lecz... za zgodą obu kandydatów...'\n'Myślę, że potrafimy obrócić tę bitwę w ciekawszą grę.'\n'Decyzja należy jednak do was obojga!'",
+      "pl": "<i>Radość i śmiech to fałsz.\nSmutek i żal to także fałsz.\nChciwość, pragnienie i tęsknota to tylko głupota.</i>\n\nW wąskim korytarzu natknęliśmy się na klan innego kandydata.\n\n“Możecie walczyć tutaj, ale jeśli obaj kandydaci się zgodzą…”\n“Możemy przygotować dla was nietypowy pojedynek.”\n“Zdecydujcie, co wybieracie!”",
       "kr_sha256": "8e4523c5d8ce746a29463e1101dc58c7acffccf612dcd3310cf017ceaf9b9c50",
-      "en_sha256": "312878d2e46bb314011f1b631727e3211a405f17b2bd38b5cedd27f1d1d292fc",
-      "origin": "ai"
+      "en_sha256": "312878d2e46bb314011f1b631727e3211a405f17b2bd38b5cedd27f1d1d292fc"
+    },
+    "dataList[id=10813].name": {
+      "pl": "Na_finiszu_bonus",
+      "kr_sha256": "1dcf5753442d05933d37afce57769ae259f7374063e2aec342ca31a82391c62f",
+      "en_sha256": "1dcf5753442d05933d37afce57769ae259f7374063e2aec342ca31a82391c62f"
     },
     "dataList[id=10813].options[#0].message": {
-      "pl": "Walczymy.",
+      "pl": "Walczyć.",
       "kr_sha256": "219cbb4be140e7fa7285f4ba4d6250bfbbc66f20a68c56cb3e10c6edcd10a99f",
-      "en_sha256": "432b20736f38647f7d66729dd9c47133382ba5db76b5a9837b87c4be3e06410c",
-      "origin": "ai"
+      "en_sha256": "432b20736f38647f7d66729dd9c47133382ba5db76b5a9837b87c4be3e06410c"
     },
     "dataList[id=10813].options[#0].messageDesc": {
-      "pl": "Rozpoczyna Spotkanie bojowe. Zwycięstwo daje monety.",
+      "pl": "Rozpoczyna się walka. Po zwycięstwie otrzymujesz monety",
       "kr_sha256": "4484e36fdde0378e8b145df31b9017b4e2ebe2364ff9926f91cd6ec7022470e4",
-      "en_sha256": "29d814ffff61c8f97c279c1a7cbc4dce162f2be5f8643113efdf8459400e27da",
-      "origin": "ai"
+      "en_sha256": "29d814ffff61c8f97c279c1a7cbc4dce162f2be5f8643113efdf8459400e27da"
     },
     "dataList[id=10813].options[#0].result[#0]": {
-      "pl": "Nie trzeba hazardzić, skoro i tak najpewniej mamy przewagę.\nPostanawiamy walczyć, jak zawsze.",
+      "pl": "Nie trzeba ryzykować zakładu, ten wróg jest do pokonania.\nPostanowiliśmy walczyć jak zawsze.",
       "kr_sha256": "324d09d4be4df4b06b856789ccce0142f11c17bc178533afa7fe80e217d8eda4",
-      "en_sha256": "e39c16ee922ad68be0fc19ff16e149f50366d405335e5df4a0ebeed55d3b19e8",
-      "origin": "ai"
+      "en_sha256": "e39c16ee922ad68be0fc19ff16e149f50366d405335e5df4a0ebeed55d3b19e8"
     },
     "dataList[id=10813].options[#1].message": {
-      "pl": "Stawiamy zakład.\n<size=75%><color=#a16a3b>Wybór odblokowany przy posiadaniu 5 lub więcej monet</color></size>",
+      "pl": "Założyć się.\n<size=75%><color=#a16a3b>Dostępne, gdy masz co najmniej 5 monet</color></size>",
       "kr_sha256": "4a080d0853068442906d1be88d4df655bbce32d8a85a4903334cde3b76d13827",
-      "en_sha256": "66b10214deba076a333fc64dbe01edbb5c8793bdbbeea14497fc294838cba408",
-      "origin": "ai"
+      "en_sha256": "66b10214deba076a333fc64dbe01edbb5c8793bdbbeea14497fc294838cba408"
     },
     "dataList[id=10813].options[#1].messageDesc": {
-      "pl": "Test z Przewagą Żądzy i Obżarstwa. Sukces daje monety, porażka je zabiera.",
+      "pl": "Test z ułatwieniem (Żądza, Obżarstwo). Sukces: otrzymujesz monety. Porażka: tracisz monety",
       "kr_sha256": "bda41e08546f8eaa02ba370fc9e96eacf8bd59cc3bd3886c1ce63da877437878",
-      "en_sha256": "1ff07d2cd9680135ca3474410c7029127c8bb347233fa291b62f1c87da5a5b0c",
-      "origin": "ai"
+      "en_sha256": "1ff07d2cd9680135ca3474410c7029127c8bb347233fa291b62f1c87da5a5b0c"
     }
   }
 }

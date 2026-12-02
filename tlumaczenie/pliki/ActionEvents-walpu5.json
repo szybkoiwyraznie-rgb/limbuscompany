@@ -1,112 +1,94 @@
 {
   "entries": {
     "dataList[id=971038].desc": {
-      "pl": "Wśród tego miejsca wypełnionego błękitną aurą, mroczny byt zbliża się do nas i wyciąga rękę.\n\nNa dłoni bytu jest nabój. Pulsuje przeczuciem złowrogiej aury.\n\n'To magiczny nabój, który nigdy nie chybi — bez względu na wszystko.'\n\n'Lecz... ma jeden warunek. Ostatni nabój zawsze poleci ku temu, kogo kochasz najbardziej.'\n\n'Jeśli wciąż chcecie wystrzelić ten nabój, albo macie kogoś, w kogo chcielibyście strzelać... mogę wam to przyznać.",
+      "pl": "W miejscu pełnym błękitnego światła coś czarnego i falującego wyciągnęło do nas rękę.\n\nNa dłoni trzyma kulę, z której bije złowieszcza aura.\n\n“To zaczarowana kula, która trafi każdego.”\n\n“Ale… gdy wystrzelisz ostatnią kulę, poleci ona w tego, kogo kochasz.”\n\n“Jeśli mimo to jest ktoś, kogo chcesz nią zastrzelić… zajmę się tym.”",
       "kr_sha256": "dd6f5b91c95e8d8548cf2aa6523843cbb3ac151462a5a8c58d9ed21ed94076c5",
-      "en_sha256": "2b32119d9263f6754227c5e1205a29719d8c6ab266831e9513b03cfbe311d824",
-      "origin": "ai"
+      "en_sha256": "2b32119d9263f6754227c5e1205a29719d8c6ab266831e9513b03cfbe311d824"
     },
     "dataList[id=971038].options[#0].message": {
-      "pl": "Wyrażamy wątpliwość.",
+      "pl": "Powiedzieć, że nie da się w to uwierzyć.",
       "kr_sha256": "be65dd721f211a13df907ee86e45f74de3d9843b657c76e806fbfe899e4695dd",
-      "en_sha256": "0aee08a57b1d8103c85b03b844c1e151f29554c9004fcc39c71801b808a64f05",
-      "origin": "ai"
+      "en_sha256": "0aee08a57b1d8103c85b03b844c1e151f29554c9004fcc39c71801b808a64f05"
     },
     "dataList[id=971038].options[#0].messageDesc": {
-      "pl": "Test z ułatwieniem (Pycha · Zazdrość): otrzymujesz E.G.O Gift (uniwersalny)",
+      "pl": "Test z ułatwieniem (Pycha · Zazdrość). Sukces: otrzymujesz E.G.O Gift (uniwersalny)",
       "kr_sha256": "a9fddf3bb4e0aa7a332623814756bdfa9400b0ac5861aa406b4dc3c750c2d84d",
-      "en_sha256": "c92a9b6cc46505293f8255b7f0595b4751138dae79a1e5d354230831fe64fbab",
-      "origin": "ai"
+      "en_sha256": "c92a9b6cc46505293f8255b7f0595b4751138dae79a1e5d354230831fe64fbab"
     },
     "dataList[id=971038].options[#1].message": {
-      "pl": "Oświadczamy, że sami chcemy wystrzelić nabój.",
+      "pl": "Powiedzieć, że chcę strzelić sam.",
       "kr_sha256": "ef1441620bb77a6e7e0aa4fe8a0b801069c91e5ecd5ab4b701824175d0cc8c03",
-      "en_sha256": "2b9ddd2733f927c36b0194c79b63051f874a700be7d5f75b5b24988eee979a2d",
-      "origin": "ai"
+      "en_sha256": "2b9ddd2733f927c36b0194c79b63051f874a700be7d5f75b5b24988eee979a2d"
     },
     "dataList[id=971038].options[#1].messageDesc": {
-      "pl": "Test z ułatwieniem (Gniew · Pycha): otrzymujesz E.G.O Gift (Przebicie)",
+      "pl": "Test z ułatwieniem (Gniew · Pycha). Sukces: otrzymujesz E.G.O Gift (Przebicie)",
       "kr_sha256": "3814a78e303ad09fd4dd1a9bfe52cf3a498ab3526e0ac44ee8cb589e87c3f344",
-      "en_sha256": "299082e25130fb1247055cfa7a6cf3df3505941920802b8c4de7f2ea01a8fd75",
-      "origin": "ai"
+      "en_sha256": "299082e25130fb1247055cfa7a6cf3df3505941920802b8c4de7f2ea01a8fd75"
     },
     "dataList[id=971039].desc": {
-      "pl": "Z bliska dobiega odgłos strzału.\n\nGdy poszukamy źródła dźwięku, zastajemy tylko krwawe pozostałości bitwy.\n\nWalczący musieli już opuścić miejsce; tu jest cicho.\n\nKilka kół zębatych, teraz martwych, leży porozrzucanych na zakrwawionej podłodze.\n\nWśród nich dostrzegamy jeden nietknięty fotel.\n\nNa fotelu obraca się wciąż jedno koło zębate.",
+      "pl": "Niedaleko rozlegają się strzały.\n\nGdy podchodzimy bliżej, widzimy zbroczone krwią ślady walki.\n\nWalczący chyba przenieśli się już gdzie indziej, bo panuje cisza.\n\nNa zakrwawionej podłodze leży mnóstwo zębatek, które już się nie obracają.\n\nPośród nich stoi jedno nietknięte krzesło.\n\nNa krześle wciąż obraca się zębatka.",
       "kr_sha256": "23c1d3fcdcb42651ea1eabfbfca46905e158391dc6ff99450e1e549ffa8444eb",
-      "en_sha256": "4b2ae367204f5fe88fea3522443fb21584ca1cfe8e94000073a10d85df8cdd42",
-      "origin": "ai"
+      "en_sha256": "4b2ae367204f5fe88fea3522443fb21584ca1cfe8e94000073a10d85df8cdd42"
     },
     "dataList[id=971039].options[#0].message": {
-      "pl": "Siadamy na fotelu.",
+      "pl": "Usiąść na krześle.",
       "kr_sha256": "4f135414d16d4c9767931725d26906dfd1ade0e7caa600f8097af3ac12744d2b",
-      "en_sha256": "3363d1a732dd8d2c3182bf56acc445f20217a9a12c7ac0689dc6587297d71f9c",
-      "origin": "ai"
+      "en_sha256": "3363d1a732dd8d2c3182bf56acc445f20217a9a12c7ac0689dc6587297d71f9c"
     },
     "dataList[id=971039].options[#0].messageDesc": {
-      "pl": "Test z ułatwieniem (Pycha · Zazdrość): otrzymujesz E.G.O Gift (Oddech)",
+      "pl": "Test z ułatwieniem (Pycha · Zazdrość). Sukces: otrzymujesz E.G.O Gift (Oddech)",
       "kr_sha256": "d70a56ecf188d50d55ae9ddcd76aac41cdec9dcf0a79fe19d3bf02c64d07d030",
-      "en_sha256": "7121ecb0b73c614fd7e9dad873418548ed99292c08ee76cc064c2652232181ae",
-      "origin": "ai"
+      "en_sha256": "7121ecb0b73c614fd7e9dad873418548ed99292c08ee76cc064c2652232181ae"
     },
     "dataList[id=971039].options[#1].message": {
-      "pl": "Mijamy ją.",
+      "pl": "Przejść obok.",
       "kr_sha256": "c870311d5512d32aa962c3b0066e5bfda5b83ccb7ab982c10d6cdce2491e0167",
-      "en_sha256": "bd62d718cc465ec1cf29de3b1e8581da07a84c071638a4b63945f8ddf17cebae",
-      "origin": "ai"
+      "en_sha256": "bd62d718cc465ec1cf29de3b1e8581da07a84c071638a4b63945f8ddf17cebae"
     },
     "dataList[id=971040].desc": {
-      "pl": "Znaleźliśmy się w miejscu, które zdaje się być dość pustym budynkiem biurowym.\n\nWewnątrz widać Fikserów, dyskutujących o szczegółach nadchodzącego kontraktu.\n\n'Zrozumiano. Weźmiemy na ten kontrakt tylko dwie snajperki.'\n\n'Uważam, że na wszelki wypadek warto zabrać karabin szturmowy.'\n\n'No to bierzemy i to.'\n\nGdy tylko dyskusja się skończyła, Fikserzy chwycili swoje paki i opuścili pokój.",
+      "pl": "Weszliśmy do miejsca, które wygląda na opustoszałe biuro.\n\nKilku Fikserów rozmawia w środku o zleceniu.\n\n“To na to zlecenie bierzemy tylko dwa karabiny snajperskie.”\n\n“Nie lepiej wziąć jeszcze karabin szturmowy na zapas?”\n\n“To bierzemy i jego.”\n\nGdy tylko skończyli rozmowę, zgarnęli cały ekwipunek i wyszli.",
       "kr_sha256": "30694244bdcf739bd3a76ba5b73d51f241092472737cbadd9b8ce910f794b947",
-      "en_sha256": "f86c109722645ce75e58895e3e49ada7dc5b2b22eb583d39e25549a3512fefb4",
-      "origin": "ai"
+      "en_sha256": "f86c109722645ce75e58895e3e49ada7dc5b2b22eb583d39e25549a3512fefb4"
     },
     "dataList[id=971040].options[#0].message": {
-      "pl": "Przyglądamy się biurku.",
+      "pl": "Przyjrzeć się stołowi.",
       "kr_sha256": "1171cb5d7d796fa50321a931ed0b4f7adbf2b992e7bd9810cbdd98ed1e00e26a",
-      "en_sha256": "60da12de9d109843b72b2a671da69128130afa03f6e61b1c5a0ccd51f136c254",
-      "origin": "ai"
+      "en_sha256": "60da12de9d109843b72b2a671da69128130afa03f6e61b1c5a0ccd51f136c254"
     },
     "dataList[id=971040].options[#0].messageDesc": {
-      "pl": "Test z ułatwieniem (Pycha · Zazdrość): otrzymujesz E.G.O Gift (Przebicie)",
+      "pl": "Test z ułatwieniem (Pycha · Zazdrość). Sukces: otrzymujesz E.G.O Gift (Przebicie)",
       "kr_sha256": "4e41c623ed233f35124cda1211f75b3ab1c96558c671c007c9cd0790bc05e10b",
-      "en_sha256": "c1c6a7cc82195bbc291ec590be17b07113052e6314dc8023bfadda6d47f9e406",
-      "origin": "ai"
+      "en_sha256": "c1c6a7cc82195bbc291ec590be17b07113052e6314dc8023bfadda6d47f9e406"
     },
     "dataList[id=971040].options[#1].message": {
-      "pl": "Podążamy za nimi na zewnątrz.",
+      "pl": "Wyjść za nimi.",
       "kr_sha256": "864e3d5f265dcd4bc69271d73650b9135eb7c11048221f05a3e6e32ae010b1db",
-      "en_sha256": "fd5b6ef29e3eafc9e5e0d04f9eee94ed897a7bc9218e83a43f6dd0acf4c3ef39",
-      "origin": "ai"
+      "en_sha256": "fd5b6ef29e3eafc9e5e0d04f9eee94ed897a7bc9218e83a43f6dd0acf4c3ef39"
     },
     "dataList[id=971041].desc": {
-      "pl": "Słyszę odgłosy składania broni i przewracania stron książek.\n\nTo miejsce zdaje się być jakimś obiekt edukacyjnym. Dość poważnym, dodajmy.\n\nMoże Grzesznicy mogą czegoś się nauczyć od jednego z instruktorów.",
+      "pl": "Przestrzeń pełna odgłosów składanej broni i szelestu przewracanych kartek.\n\nW nieco podniosłej atmosferze jedni czegoś uczą, a inni się uczą.\n\nGrzesznicy też chyba mogliby się czegoś nauczyć od kogoś, kto wygląda na instruktora.",
       "kr_sha256": "2a59df7f89dc03d0019cd2ef27d17e170ac5cfef545256b2cdbecfa6ffa91774",
-      "en_sha256": "05c187768383b817a993371853e518c65056f381af4881aba5e4b341ea7a890d",
-      "origin": "ai"
+      "en_sha256": "05c187768383b817a993371853e518c65056f381af4881aba5e4b341ea7a890d"
     },
     "dataList[id=971041].options[#0].message": {
-      "pl": "Uczymy się CQB.",
+      "pl": "Przejść szkolenie z CQB.",
       "kr_sha256": "77508032260ce1f97d3d2b3e8c2326c9381a23d565d5826516ba12452e31b630",
-      "en_sha256": "6c9f64ddb51cb394af11833835f025c1e23f76b0c8cffa9bcef2c42ddb0ce0bc",
-      "origin": "ai"
+      "en_sha256": "6c9f64ddb51cb394af11833835f025c1e23f76b0c8cffa9bcef2c42ddb0ce0bc"
     },
     "dataList[id=971041].options[#0].messageDesc": {
-      "pl": "Test z ułatwieniem (Gniew · Żądza): otrzymujesz E.G.O Gift (Oddech)",
+      "pl": "Test z ułatwieniem (Gniew · Żądza). Sukces: otrzymujesz E.G.O Gift (Oddech)",
       "kr_sha256": "b336d82f97edc2baaa3d4874129d697a9c50eecdf168ee71835e827106c16736",
-      "en_sha256": "f6bc686a88dfcf73d8b7126ff5e9e85b69aa5ddfc0d252d770f1009aa590ff46",
-      "origin": "ai"
+      "en_sha256": "f6bc686a88dfcf73d8b7126ff5e9e85b69aa5ddfc0d252d770f1009aa590ff46"
     },
     "dataList[id=971041].options[#1].message": {
-      "pl": "Uczymy się sztuki wojny.",
+      "pl": "Nauczyć się sztuki dowodzenia.",
       "kr_sha256": "bc0d5ac86841a2112e8e78954f0d01b74054bfb9367b1d8db7e866a8b89e4e08",
-      "en_sha256": "54eff06dc7d4987e83dcdc3c8beecc3afd20b140e943c0ee4e44c5dbc74cbda5",
-      "origin": "ai"
+      "en_sha256": "54eff06dc7d4987e83dcdc3c8beecc3afd20b140e943c0ee4e44c5dbc74cbda5"
     },
     "dataList[id=971041].options[#1].messageDesc": {
-      "pl": "Test z ułatwieniem (Gniew · Zazdrość): otrzymujesz E.G.O Gift (uniwersalny)",
+      "pl": "Test z ułatwieniem (Gniew · Zazdrość). Sukces: otrzymujesz E.G.O Gift (uniwersalny)",
       "kr_sha256": "c4c63308eb3e18032c53c319d0f4e808712afd6b730a7117bded338fdf256a37",
-      "en_sha256": "84a387563d9e6b68a5753d3d9e5a450f94f73e99ef8492d66cec7262306342dc",
-      "origin": "ai"
+      "en_sha256": "84a387563d9e6b68a5753d3d9e5a450f94f73e99ef8492d66cec7262306342dc"
     }
   }
 }

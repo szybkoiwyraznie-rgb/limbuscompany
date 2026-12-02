@@ -121,25 +121,25 @@ Któż to może wiedzieć?
 
 ## Lobotomy E.G.O::Szkarłatny Talizman: historia Sinclaira — Lobotomy E.G.O:: Czerwony Arkusz
 
-A murmur faintly echoes in the room.
-As candlelights waver, so does the writing brush in the child's hand, imbued with red ink.
-The child ceaselessly writes red letters on yellow talismans.
-He's writing down complicated spells of wishes and curses targeted at somebodies.
-Could the child have learned this art of thaumaturgy?
-Probably not.
-Then, was it the group the child belongs to... the 'technology liberation alliance' that taught him how to make talismans?
-That wouldn't be the case, either.
-Perhaps he's making sheets of paper containing tremendous technology, aiding his group's terrorist attacks?
-No, that simply couldn't be.
-What the child did was simply fight a few fights wearing the E.G.O his group borrowed from the underground levels of an L Corp. facility.
-However, the child does seem immersed in this craft of talismans and dark arts.
-Rather than putting on E.G.O and using it as a tool...
-It was as though he became one with the E.G.O...or the Abnormality itself, putting the things in its mind to action as if possessed.
-That's right. Most E.G.O will try to encroach on its user and corrode them.
-It's said that uttering someone else's words as if they're your own and copying whatever they do eventually makes you no different from that person, right?
-Then it may only be natural that using someone else's mind like a tool gradually assimilates yours into it.
-Forgetting your self...as if it has taken it.
-It would be wise to have someone else take the child's E.G.O off before it corrodes him further, but it doesn't look like the organization he belongs to will be eager to do so considering the excellent compatibility and results he's been showing.
+Ciche mamrotanie rozbrzmiewa słabo w ciasnym pokoju.
+Migoczą płomienie świec, a w palcach dziecka chybocze się pędzel umaczany w czerwonej farbie.
+Dziecko bez wytchnienia zapisuje talizmany: czerwone znaki na żółtym tle.
+Spod jego ręki spływają tylko niezrozumiałe zaklęcia, pełne pragnień i pretensji wobec kogoś.
+Czy dziecko gdzieś nauczyło się czarów?
+Raczej nie.
+To może tam, gdzie należy… w “Sojuszu Wyzwolenia Techniki”, uczą pisania talizmanów?
+Raczej nie.
+A może robi papiery kryjące jakąś niesamowitą technologię, która ma pomóc w zamachu na laboratorium?
+Skądże, raczej nie.
+Dziecko po prostu pożyczyło E.G.O pozostawione w podziemiach dawnego L Corp. i stoczyło w nim kilka walk. Nic więcej.
+Ale wygląda na to, że dziecko zatraciło się w talizmanach i czarach.
+Nie tyle nosi E.G.O, nie tyle używa go jak narzędzia…
+…co jakby samo stało się E.G.O… albo wręcz Anomalią i jak w transie wcielało w czyn jej wolę.
+Tak. Większość E.G.O z natury próbuje skorodować użytkownika.
+Mówi się przecież, że kto bez pytania pożycza cudze słowa i wiernie naśladuje cudze zachowanie, w pewnej chwili staje się kimś podobnym do tamtej osoby, prawda?
+Jeśli więc bez końca używać cudzego serca jak narzędzia, upodobnienie się do niego to chyba naturalna kolej rzeczy.
+Zapomnieć o sobie… jakby to coś odebrało ci własne ja.
+Lepiej by było, żeby ktoś zdjął z dziecka E.G.O, zanim korozja pójdzie dalej, ale skoro wykazuje tak dobrą zgodność i osiąga wyniki, to jego organizacja raczej nie pospieszy się z tym.
 
 ## Fikser Stoczni Trzonowca: historia Sinclaira — Fikser Stoczni Trzonowiec
 
@@ -974,7 +974,7 @@ Ah yes, of course. *That* child would say...
 | 11003 | Południowa Sekcja 6 Stowarzyszenia Zwei: historia Sinclaira | PL |
 | 11004 | Szef Los Mariachis: historia Sinclaira | PL |
 | 11005 | Ten, który będzie dzierżył: historia Sinclaira | PL |
-| 11006 | Lobotomy E.G.O::Szkarłatny Talizman: historia Sinclaira | EN (fallback) |
+| 11006 | Lobotomy E.G.O::Szkarłatny Talizman: historia Sinclaira | PL |
 | 11007 | Fikser Stoczni Trzonowca: historia Sinclaira | EN (fallback) |
 | 11008 | Dyrektor Południowej Sekcji 4 Stowarzyszenia Cinq: historia Sinclaira | EN (fallback) |
 | 11009 | Fikser Biura Jutrzenka: historia Sinclaira | EN (fallback) |

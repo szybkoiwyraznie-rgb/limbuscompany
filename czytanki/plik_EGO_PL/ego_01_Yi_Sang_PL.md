@@ -654,36 +654,36 @@ Moneta 3: [Przy Trafieniu] zadaje obrażenia Przygnębienia równe Siły [Zatoni
 
 ## Kwestie E.G.O
 
-- **Aktywacja E.G.O:** Powiedz mi, czym jest twoim zdaniem ideał.
-- **Aktywacja E.G.O:** Palę to, co chcę palić.
-- **Aktywacja E.G.O:** Jeśli szukasz fortuny—módl się z całą szczerością.
-- **Aktywacja E.G.O:** Jakie czarujące barwy… Ta droga konsekwentnie krzyżuje wszelkie próby zapamiętania jej.
-- **Aktywacja E.G.O:** Boję się, że ten sączący się deszcz przeciekać będzie przez parasol.
-- **Aktywacja E.G.O:** To portret tej osoby. Chcesz się przyjrzeć... odrobinę bliżej?
-- **Aktywacja E.G.O:** Poczuję ciężar lufy, spoczywający na moich trzewiach. Niech przeklęta kula przebije je na wylot...!
-- **Aktywacja E.G.O:** Rozszarpnij teraźniejszość tysiąckroć. Rozszarpnij przyszłości rzucone na odłamki o kolejne tysiąckroć. Na koniec zrujnowana przeszłość legnie roztrzaskana — konstytucja wszechświata w ślad za jedynym, nieuchronnym obrotem—Trisāhasramahāsāhasra.
-- **Aktywacja E.G.O:** Rozszarpnij teraźniejszość tysiąckroć (一千).
-- **Aktywacja E.G.O:** Rozszarpnij przyszłości rzucone na odłamki o kolejne tysiąckroć (二千).
-- **Aktywacja E.G.O:** Na koniec zrujnowana przeszłość legnie roztrzaskana,
-- **Aktywacja E.G.O:** konstytucja wszechświata w ślad za jedynym, nieuchronnym obrotem—Trisāhasramahāsāhasra (三千大天)!
-- **Aktywacja E.G.O:** Pierwszy Dzwon Śmierci. Przybywam z nekrologiem, albowiem twój stos pogrzebowy zajmie się w żałobnej salwie motyli! ... A po nim nie zostanie nic.
-- **Aktywacja E.G.O:** Dla umarłych bije pierwszy dzwon.
-- **Aktywacja E.G.O:** Przybywam z nekrologiem,
-- **Aktywacja E.G.O:** Bo twój stos pogrzebowy zajmie się w żałobnej salwie motyli!
-- **Aktywacja E.G.O:** ... A po nim nie zostanie nic.
-- **Korozja E.G.O:** Ono… zamieni wszystko w popiół.
-- **Korozja E.G.O:** Wypowiedz mi swoje życzenie… Wyraź swą żarliwość…
-- **Korozja E.G.O:** Nawiasem mówiąc, zaułek jest otwarty.
-- **Korozja E.G.O:** Jest zbyt zimno... a krople deszczu tylko gęstnieją.
-- **Korozja E.G.O:** Odejdź natychmiast, natręcie! Opuść to miejsce...!
-- **Korozja E.G.O:** Nie ma nic; ani odłamków wspomnień, ani potrzeby w nie zaglądać... ogień, tylko ogień!
-- **Korozja E.G.O:** Nie ma nic; ani odłamków wspomnień, ani potrzeby w nie zaglądać... ogień, tylko ogień!
-- **Korozja E.G.O:** Niech mnogie światy pięciuset tysięcy nayuta asaṃkhyeya znowu się zabarwią.
-- **Korozja E.G.O:** W nich przyjdę odwiedzić siebie, rozbitego na kalapy, którego niezliczone kalpy przyszłości legły rozszarpane.
-- **Korozja E.G.O:** Historie mnie samego, zmielone w pył, w końcu się rozpraszają... i spotka je zagłada.
-- **Korozja E.G.O:** Dla umarłych bije pierwszy dzwon.
-- **Korozja E.G.O:** Punkty proksymalny i dystalny przecinają łuk, ssawka motyla przeszywa obwódkę nektarników.
-- **Korozja E.G.O:** I przy pochówku,
-- **Korozja E.G.O:** Moje liniowe ja uśpi okrąg.
-- **Wyzwolenie E.G.O:** Złam klatkę ptaka,
-- **Wyzwolenie E.G.O:** I bądź wolny.
+- **Aktywacja E.G.O:** Czymże według ciebie jest ideał?
+- **Aktywacja E.G.O:** Palę tylko to, co pragnę spalić.
+- **Aktywacja E.G.O:** Jeśli szukasz pomyślności, proś o nią żarliwie.
+- **Aktywacja E.G.O:** Barwy olśniewają… a droga zda się czynić wszystko, by nikt jej nie zapamiętał.
+- **Aktywacja E.G.O:** W ten przenikliwy deszcz… oby tylko parasol nie przeciekał.
+- **Aktywacja E.G.O:** Oto portret owej osoby. Czy zechcesz… przyjrzeć się z bliska?
+- **Aktywacja E.G.O:** Poczuję, jak ciężka lufa spoczywa mi na trzewiach. Niech złowieszcza kula przeszyje ich na wylot…!
+- **Aktywacja E.G.O:** Rozszczepić teraźniejszość: tysiąc. Rozszczepić przyszłość odbitą w okruchach: dwa tysiące. Zrujnowana przeszłość wreszcie pęknie. I w jednym nieuchronnym mgnieniu, zgarnąwszy wszystko… Wielki Trzytysięczny Świat!
+- **Aktywacja E.G.O:** Rozszczepić teraźniejszość: tysiąc.
+- **Aktywacja E.G.O:** Rozszczepić przyszłość odbitą w okruchach: dwa tysiące.
+- **Aktywacja E.G.O:** Zrujnowana przeszłość wreszcie pęknie.
+- **Aktywacja E.G.O:** I w jednym nieuchronnym mgnieniu, zgarnąwszy wszystko… Wielki Trzytysięczny Świat!
+- **Aktywacja E.G.O:** Pierwszy dzwon. Ogłaszam nekrolog. W tej straszliwej kanonadzie motyle cię spopielą! …A potem nie zostanie nic.
+- **Aktywacja E.G.O:** Pierwszy dzwon.
+- **Aktywacja E.G.O:** Ogłaszam nekrolog.
+- **Aktywacja E.G.O:** W tej straszliwej kanonadzie motyle cię spopielą!
+- **Aktywacja E.G.O:** …A potem nie zostanie nic.
+- **Korozja E.G.O:** Wszystko… obróci się w popiół.
+- **Korozja E.G.O:** Wypowiedz życzenie… z całego serca…
+- **Korozja E.G.O:** W istocie zaułek jest przelotowy.
+- **Korozja E.G.O:** Tak zimno… a krople z wolna coraz grubsze.
+- **Korozja E.G.O:** Nieproszony gość ma natychmiast wyjść, nieproszony…!
+- **Korozja E.G.O:** Ani strzępów pamięci, ani potrzeby, by im się przyglądać… Strzelaj, strzelaj bez końca!
+- **Korozja E.G.O:** Ani strzępów pamięci, ani potrzeby, by im się przyglądać… Strzelaj, strzelaj bez końca!
+- **Korozja E.G.O:** Światy liczne jak pięćset tysięcy miriad nayut asamkhyeya znów nabiorą barw.
+- **Korozja E.G.O:** W nich nawiedzę samego siebie, w proch startego wraz z eonami przyszłości.
+- **Korozja E.G.O:** Moje dzieje, w pył starte, wreszcie! rozwieją się i… przepadną.
+- **Korozja E.G.O:** Pierwszy dzwon.
+- **Korozja E.G.O:** Punkt wewnątrz koła i punkt poza nim stykają się z łukiem,
+- **Korozja E.G.O:** Wreszcie!
+- **Korozja E.G.O:** Prosta da okręgowi spoczynek.
+- **Wyzwolenie E.G.O:** Rozbić klatkę,
+- **Wyzwolenie E.G.O:** i być wolnym.

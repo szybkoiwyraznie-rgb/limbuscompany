@@ -70,78 +70,78 @@ Dziecko uniosło wielką tarczę i przeszyło wroga niewzruszonym spojrzeniem,
 
 ## Lobotomy E.G.O::Chlupot: historia Ishmael — Lobotomy E.G.O:: Chlupot
 
-**Ishmael** (*Technology Liberation Alliance*): ...Don't laugh, seriously.
-A sticky green substance was all over the child's body.
-No, rather than sticking to her... It should be right to call it 'draped' over her.
-That is a kind of 'equipment', 'suit', 'outfit', and 'tool' the child put on of her own volition.
-That's right. In the now fallen L Corp... or Lobotomy Corporation, in other words, they used to extract a type of 'tool' from Abnormalities.
-By drawing up the innermost core of the Abnormality... they made it possible for anyone to use their powers as tools whenever.
-In Lobotomy Corporation, they made two types of such tools, and called them E.G.O Weapons and E.G.O Suits, respectively.
-Employees managing Abnormalities wore them as needed, used them to handle a variety of dangerous situations, and...
-Haha, that went on for a bit too long.
-**Ishmael:** Seriously, why am I the only one forced to wear this? Can't I put on one of those outfits with... the talisman things?
-**Rodion** (*Technology Liberation Alliance*): Shoulda picked faster, gal~ There were only three sets left, so what can we do about it?
-**Sinclair** (*Technology Liberation Alliance*): Reading the documents left here... It says only a limited number of sets could be produced for each...
-**Rodion:** See now~ I guess you could say you were destined to put that on, right, sweetheart? Fuhu.
-**Ishmael:** Damn it...
-As there were many kinds of Abnormalities, E.G.O could be extracted in various forms.
-It looks like this branch only managed a few Abnormalities before the burial. Perhaps it was a relatively new one that wasn't authorized for very long.
-They might not have extracted much E.G.O because they didn't manage the Abnormalities for long enough.
-**Ishmael:** So... Do we really have to use these to fight on?
-The child asked, brushing off the slime on her head.
-**Ishmael:** That security staff from K Corp... were they called the excision staff? I admit they're a pain to deal with, but I'm not sure if we need all this...
-**Rodion:** Don't wanna? If that's the case... go ahead and fight without it, then~
-**Ishmael:** Hngh...
-The child still couldn't erase the unpleasantness from her face.
-But, experiencing its power might have changed her mind a bit.
-**Ishmael:** Wow... This weapon looks so heavy, but it can be swung so freely, huh?
-**Rodion:** Hey... Admiring that kinda stuff right in the middle of beating someone down is... a bit off-putting, isn't it?
-**Ishmael:** I mean, look at this!
-The child then swings the green blunt instrument horizontally. She wields it with the proficiency of someone who's used it for a long time.
-**Ishmael:** ...It hits just right! Hahah, let's help ourselves to some wine when we head ba-
+**Ishmael** (*Sojusz Wyzwolenia Techniki*): …Nie śmiejcie się, serio.
+Całe ciało dziecka oblepiało coś zielonego i lepkiego.
+Oblepiało, nie… ściślej mówiąc, należałoby powiedzieć, że dziecko “miało to na sobie”.
+Bo to był rodzaj “wyposażenia”, “kombinezonu”, “ubioru” i “narzędzia”, które dziecko włożyło z własnej woli.
+No właśnie. W dawnym L Corp.… w Lobotomy Corporation, z Anomalii wydobywano pewien rodzaj “narzędzi”.
+Wyciągano najgłębszą istotę Anomalii… i robiono z niej narzędzie, którego moc każdy mógł użyć w dowolnej chwili.
+W Lobotomy Corporation dzielono je na E.G.O Weapon i E.G.O Suit.
+Pracownicy, którzy zarządzali Anomaliami, w razie potrzeby wkładali je albo brali do ręki, by radzić sobie w różnych niebezpiecznych sytuacjach, a…
+Ha, ha, zeszło się na długą opowieść.
+**Ishmael:** No ale czemu tylko ja muszę nosić coś takiego? Nie mogę włożyć czegoś z tymi… talizmanami?
+**Rodion** (*Sojusz Wyzwolenia Techniki*): Trzeba było szybciej wybierać~ Zostały tylko trzy komplety, to co poradzić?
+**Sinclair** (*Sojusz Wyzwolenia Techniki*): Z dokumentów, które tu zostały, wynika… że liczba egzemplarzy każdego rodzaju od początku była ograniczona…
+**Rodion:** No to~ można by rzec, że było ci pisane to włożyć, złotko? Hi, hi.
+**Ishmael:** Cholera…
+Skoro Anomalii było wiele rodzajów, to i E.G.O dało się wydobywać w różnych postaciach.
+Ta filia przed zasypaniem zarządzała chyba tylko kilkoma Anomaliami. Może była nową, świeżo zatwierdzoną filią.
+Może zarządzała nimi zbyt krótko, żeby zdążyć wydobyć E.G.O.
+**Ishmael:** Czyli… naprawdę musimy walczyć, używając nawet tego?
+Dziecko mówiło to, otrzepując włosy ze śluzu.
+**Ishmael:** Ci z K Corp.… pracownicy ekscyzji, tak? Wróg, owszem, uciążliwy, ale żeby aż tak…
+**Rodion:** Nie chcesz? Jak nie chcesz… to walcz gołymi rękami, co~
+**Ishmael:** Yyy…
+Dziecko wciąż nie potrafiło zetrzeć z twarzy wyrazu niezadowolenia.
+Ale kiedy poczuło tę moc, chyba trochę zmieniło zdanie.
+**Ishmael:** Rany… Taka ciężka z wyglądu broń, a tak lekko się nią wywija?
+**Rodion:** Hej… Mówić takie rzeczy, kiedy się kogoś tłucze, to trochę… niezręczne, nie?
+**Ishmael:** Ale zobacz, o tak!
+Z tymi słowami dziecko wymachuje w poprzek nabrzmiałą zieloną pałką. Ruchem tak wprawnym, jakby władało tą bronią od lat.
+**Ishmael:** …Aż miło! Ho, ho, po powrocie grog dla całej zało…
 **Ishmael:** Ugh.
-The child covers her mouth to stop the sudden outburst of this peculiar manner of speech.
-Her colleagues laugh at the scene, and the child looks quite humiliated...
-But they have yet to know this isn't a mere laughing matter...
-It gives the feeling that they might realize that in the near future.
+Dziecko zatyka sobie usta, słysząc, jaki dziwny sposób mówienia nagle się z niego wyrwał.
+Towarzysze wokół zaśmiewają się na ten widok, a dziecko płonie ze wstydu, ale…
+…że to wcale nie jest tylko powód do śmiechu…
+…zrozumieją chyba już niedługo. Tak mi się przynajmniej wydaje.
 
 ## Południowa Sekcja 4 Stowarzyszenia Liu: historia Ishmael
 
-Within a beef noodle restaurant somewhere in the streets...
-The child was enjoying her lunch alone at the table.
-Though she doesn't necessarily have an aversion to hanging out with others, she doesn't particularly like to, either.
-While people from the Liu Association normally dine in large, boisterous crowds, something about the child felt different from her peers.
-The child could have been a part of such crowds if she tried, but she seems more comfortable eating alone.
-**Ishmael** (*Liu Section 4*): ...Ow, hot. Yes, this is Ishmael speaking.
-**Ishmael:** Right now...? I'm in the middle of a meal, could it wait a...
-**Ishmael:** Got it...
-Right, perhaps it could be because of work keeping her busy.
-**Kind Restaurant Owner** (*Beef Noodle Restaurant*): Poor girl, leaving without finishing your meal again?
-**Ishmael:** Um... Yeah, sorry. The usual treatment, please.
-**Kind Restaurant Owner:** Pack it up and keep it 'til you get back, right? You got it~
-It looks like this certainly isn't the first time the child has left her food behind due to a call.
-**Ishmael:** Yes, I'm outside now. Which way is it?
-**Ishmael:** Haah... And one more thing: I did ask for this since I had trouble getting along with others, but I'd like it if I could have my meals in peace at the very least.
-**Ishmael:** ...No, I mean! The noodles are all mushy by the time I'm finished! Are you telling me I should live exclusively off dumplings?
-**Ishmael:** What?! Just use U Corp's stasis preservation packaging? Do you have any idea how expensive that is?
-**Ishmael:** Forget it! I'm hanging up.
-Irritated, the child ended the call.
-**Ishmael:** Haah... You've got to be kidding, I ordered a double portion because I'd be free today.
-**Ishmael:** ...And they keep telling me I'm the only one they can trust these jobs with, so what more can I say to that?
-From the sound of it, the child is particularly skilled among her peers in Section 4 of the Liu's southern branch. Her specialty of quickly closing the distance for a close-quarter thrashing made her excellent at dealing with groups of foes alone.
-Well... It could mean her talent doesn't quite mesh well with Liu Association's main expertise of coordinated offense, in other words.
-If she was such a sociable type, she wouldn't have had to desert her meal to catch up on a mission they were supposed to embark off on simultaneously in the first place, would she?
-**Puny Thug** (*???*): Ugh, krh!
-**Ishmael:** Next.
-The child takes down one enemy after another just like that, a hint of anger visible on her face.
-**Panicked Thug** (*???*): Tch, I can't stab through her clothes!
-**Panicked Thug:** Gaah!
-**Ishmael:** Hah, it'll take far more than that to penetrate an Association's attire.
-Her speed was overwhelming, slightly flustering the surrounding colleagues as she razed foes with the vigor of chopping down bamboo.
-**Fearful Thug** (*???*): You, you piece of...
-And, as the remaining foes stumbled before the child...
-Wagging her hand, the child taunted:
-**Ishmael:** Come at me all at once. I'm pissed off 'cause my noodles are soggy.
+Gdzieś w zaułku bar z zupą wołową z makaronem.
+Dziecko siedziało samo przy stole i delektowało się obiadem.
+Nie żeby bardzo stroniło od ludzi, ale też specjalnie za nimi nie przepadało. Taka już była jego natura.
+Ludzie ze Stowarzyszenia Liu zwykle walą na posiłki całą hałaśliwą gromadą, ale dziecko było jakby z innej gliny.
+Mogłoby się pewnie wcisnąć między nich i jakoś się z nimi przepychać, ale najwyraźniej lepiej się czuje, jedząc w samotności.
+**Ishmael** (*Liu Section 4*): …Ała, gorące. Tak, słucham.
+**Ishmael:** Teraz…? Właśnie jem, może później…
+**Ishmael:** Rozumiem…
+No tak, może to wszystko przez pracę.
+**Kind Restaurant Owner** (*Beef Noodle Restaurant*): Ojejku, znowu nie dojedzone i lecisz?
+**Ishmael:** Ach… Przepraszam. Proszę zrobić tak jak ostatnio.
+**Kind Restaurant Owner:** Zapakować i przechować, tak? Ano dobrze~
+Najwyraźniej nie pierwszy i nie drugi raz dziecko zostawiało jedzenie przez wezwanie.
+**Ishmael:** Tak, jestem na zewnątrz. W którą stronę?
+**Ishmael:** Haa… I jeszcze jedno. Owszem, sama prosiłam o takie rozwiązanie, bo trudno mi się zgrać z innymi, ale chciałabym mieć zagwarantowany chociaż czas na posiłek.
+**Ishmael:** …No nie! Jak wracam, to makaron jest cały rozmiękły! To ma sens, żebym mogła jeść same pierożki?
+**Ishmael:** Co?! Opakowanie U Corp. utrwalające stan? Wiadomo w ogóle, ile to kosztuje?
+**Ishmael:** Dobra, nieważne! Proszę się rozłączyć.
+Dziecko ze złością przerwało połączenie.
+**Ishmael:** Haa… Zamówiłam podwójną porcję, bo myślałam, że dziś będzie spokój. No naprawdę.
+**Ishmael:** …Skoro mówią, że tylko mnie mogą to powierzyć, to co ja mam na to powiedzieć.
+Wygląda na to, że nawet w Południowej Sekcji 4 Stowarzyszenia Liu dziecko należało do najlepszych. Szczególnie dobrze szła mu zamaszysta walka wręcz z szybkim doskokiem, idealna do rozprawiania się w pojedynkę z wieloma wrogami.
+No… co z drugiej strony może znaczyć, że nie pasuje do Stowarzyszenia Liu, którego siłą jest współpraca.
+Gdyby od początku łatwo dopasowywało się do innych, nie musiałoby teraz, przy rozjechanych porach posiłków, zrywać się w połowie jedzenia na zadanie, na które wszyscy mieli wyruszyć razem, prawda?
+**Puny Thug** (*???*): Ugh, kh!
+**Ishmael:** Następny.
+I tak dziecko, z ostentacyjnie gniewną miną, kładzie wrogów jednego po drugim.
+**Panicked Thug** (*???*): Tsk, tej gnidy nie da się przebić przez ten materiał!
+**Panicked Thug:** Aaagh!
+**Ishmael:** Ha, czymś takim chce się przebić strój Stowarzyszenia?
+Z tak przytłaczającą szybkością, że nawet towarzysze wokół byli lekko skonsternowani. Szło jak burza.
+**Fearful Thug** (*???*): T-ty…
+A kiedy pozostali wrogowie zawahali się przed dzieckiem…
+…dziecko kiwnęło na nich ręką i powiedziało:
+**Ishmael:** Zapraszam, wszyscy naraz. Makaron mi rozmókł, więc jestem w podłym nastroju.
 
 ## Fikserka Stoczni Trzonowca: historia Ishmael — Fikser Stoczni Trzonowiec
 
@@ -911,8 +911,8 @@ I've probably found enough eyeballs here to afford that coat without a discount.
 | 10802 | Zespół Reniferów 4. Stada R Corp.: historia Ishmael | PL |
 | 10803 | Południowa Sekcja 5 Stowarzyszenia Shi: historia Ishmael | PL |
 | 10804 | Zastępca kierownika LCCB: historia Ishmael | PL |
-| 10805 | Lobotomy E.G.O::Chlupot: historia Ishmael | EN (fallback) |
-| 10806 | Południowa Sekcja 4 Stowarzyszenia Liu: historia Ishmael | EN (fallback) |
+| 10805 | Lobotomy E.G.O::Chlupot: historia Ishmael | PL |
+| 10806 | Południowa Sekcja 4 Stowarzyszenia Liu: historia Ishmael | PL |
 | 10807 | Fikserka Stoczni Trzonowca: historia Ishmael | EN (fallback) |
 | 10808 | Kapitan Pequoda: historia Ishmael | EN (fallback) |
 | 10809 | Kamerdynerka Rodu Edgarów: historia Ishmael | EN (fallback) |

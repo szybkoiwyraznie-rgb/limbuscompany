@@ -572,30 +572,30 @@ Jeżeli Szybkość wszystkich sojuszników przewyższa Szybkość wszystkich wro
 
 #### Kwestie
 
-- **Pozyskanie Tożsamości:** Aha! Czyż to ty jesteś moim towarzyszem pojedynku?!
-- **Poranne powitanie:** Dobry ranek! Hmhm, istotnie kolejny jasny dzień. Zobaczmy, być może wybiorę się na wesoły spacer?
-- **Popołudniowe powitanie:** Hm... Południe istotnie wywabia tłumy. Aha! Spójrz tam! Zwada, być może?!
-- **Wieczorne powitanie:** Czyjadłeś już kolację? Znalazłam ci miłą restaurację nieopodal! Ich kolacyjne menu szczyci się dość pysznym sufletem. Zechcesz mi towarzyszyć?
-- **Rozmowa 1:** Nie mogę gnuśnieć! Miasto obfituje w zwady, a wielu szuka tych, którzy wzięliby broń w ich miejsce!
-- **Rozmowa 2:** Przechadzanie się ulicami i oderwanie mej myśli od trosk to ważna część mojego zawodu!
-- **Rozmowa 3:** Rzucić moją rękawicę to godne i honorowe oświadczenie mej intencji pojedynku! 'To niezastąpiona część etykiety pojedynku.
-- **Rozmowa po synchronizacji 1:** Zaprawdę, nie mogę przestać być zakłopotana… Czemuż ci, których trafiła moja rękawica, czerwienieją z furii? Co sprawia, że dymią z gniewu, ciekawe…? Może ich serca po prostu nie są godne honorowego pojedynku.
-- **Rozmowa po synchronizacji 2:** Godność Dyrektorki niczym nie różni się od godności moich towarzyszy! Szczerze mówiąc, nawet nie nazywam ich moimi podwładnymi. Mam jedynie skromną zasługę doświadczenia, nic więcej. A poza tym, może mamy wśród nas nowicjusza przewyższającego mój kunszt bojowy!
-- **Bezczynność:** (Nuci)
-- **Synchronizacja:** Aha! Być uznanym to być obdarzonym honorem! Dziękuję ci!
-- **Wybór do składu:** Aha, zlecenie pojedynku!
-- **Wejście na etap:** Może wąska uliczka będzie mi na rękę...
-- **Wybór w walce:** Nierozsądnie jest przemawiać do mnie, kiedy toczę pojedynek.
+- **Pozyskanie Tożsamości:** Hej! Tyś to tym, kto ze mną stanie w szranki?
+- **Poranne powitanie:** Dzień dobry! Hm, hm, i dziś pogoda nad podziw. Azaliż nie przejść się na przechadzkę?
+- **Popołudniowe powitanie:** Hm… W południe ludzi zawsze tłum. O! Tam! Czyżby zwada?
+- **Wieczorne powitanie:** Jadłeś już? Tu nieopodal jest zacna restauracja! Do kolacji podają przewyborne suflety na deser. Pójdziesz ze mną?
+- **Rozmowa 1:** Nie wolno mi próżnować! W Mieście zwad nigdy nie brak, a przeto i chętnych na pojedynek w zastępstwie!
+- **Rozmowa 2:** Przechadzka ulicami dla przewietrzenia głowy to i w pracy rzecz wielkiej wagi!
+- **Rozmowa 3:** Rzucić rękawicę! To szlachetne i honorowe wyzwanie przeciwnika na pojedynek! Ważna to część procedury.
+- **Rozmowa po synchronizacji 1:** Nurtuje mnie czasem jedno… Czemuż każdy, kogo trafi moja rękawica, czerwienieje i sinieje na zmianę? Czemuż tak się gniewają… Azaliż brak im ducha, by z honorem przyjąć wyzwanie?
+- **Rozmowa po synchronizacji 2:** Dyrektor niczym wszak nie różni się od innych członków Stowarzyszenia! Ba! Jam nawet nie nazywa ich podwładnymi. Mam jeno nieco więcej doświadczenia niźli oni. A kto wie? Może i nowicjusz w jakim pojedynku okaże się lepszy ode mnie!
+- **Bezczynność:** (nuci pod nosem)
+- **Synchronizacja:** Ooo! Być docenioną to zawsze zaszczyt! Dzięki ci składam!
+- **Wybór do składu:** Zlecenie pojedynku!
+- **Wejście na etap:** Lepiej by było w ciasnym miejscu…
+- **Wybór w walce:** Podczas pojedynku lepiej mnie nie zagadywać.
 - **Rozpoczęcie ataku:** Allez!
-- **Przełamanie wroga:** Czy się poddajesz?
-- **Przełamanie:** Cz...
-- **Pokonanie wroga:** 'To był pojedynek najbardziej zabawny!
-- **Własna śmierć:** Aah... 'To był... hańbiący występ...
-- **Udana próba:** Poezja w ruchu!
-- **Nieudana próba:** Ahh, to było... Błagam o wybaczenie.
-- **Zwycięstwo:** Gorący pojedynek! Wy z was nie lada zaradni, a jednak... Hm, z zapałem wyczekuję waszego następnego wyzwania.
-- **Zwycięstwo EX CLEAR:** Wspaniale! Zostaliście przewyższeni moim kunsztem, choć odrobinę.
-- **Porażka:** Ugh... Jakie to hańbiące...!
+- **Przełamanie wroga:** Poddajesz się?
+- **Przełamanie:** Tsk…
+- **Pokonanie wroga:** Przedni to był pojedynek!
+- **Własna śmierć:** Ach… cóż za… wstyd…
+- **Udana próba:** Kunszt godny artysty!
+- **Nieudana próba:** Aha, to… wybacz mi.
+- **Zwycięstwo:** Zażarty był to pojedynek! I wyście się dzielnie spisali… hm, już nie mogę się doczekać następnego.
+- **Zwycięstwo EX CLEAR:** Cóż za satysfakcja! I wyście się dzielnie spisali, alem ja była troszeczkę lepsza.
+- **Porażka:** Kh… cóż za hańba…
 
 ### 000 Młodsza Siostra Środkowego Palca — Don Quixote
 

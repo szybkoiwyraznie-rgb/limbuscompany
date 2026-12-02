@@ -1,196 +1,164 @@
 {
   "entries": {
     "dataList[id=announcer_advatk_attr_52_1].dlg": {
-      "pl": "Ha! Pomysłowe.",
+      "pl": "Ha. Ruszyli głową.",
       "kr_sha256": "20262e54ec434130ae62c7a85b91b9b3f071a61f0b2eee6fd28cd74a81b8be9e",
-      "en_sha256": "777ddc2a6fb266ba801182e2242ca76e7967808b383b6ba484555d071c0b7004",
-      "origin": "ai"
+      "en_sha256": "777ddc2a6fb266ba801182e2242ca76e7967808b383b6ba484555d071c0b7004"
     },
     "dataList[id=announcer_advatk_physical_52_1].dlg": {
-      "pl": "Godna podziwu precyzja.",
+      "pl": "Ani o włos błędu.",
       "kr_sha256": "8aaf6292584c429bbf310003899d76f5a32cd2aa4a32cce8712d41c71b29691e",
-      "en_sha256": "6f54d78f2310e7fa4debc26048c71bf315fcb036f4332f557a16259aa4a8b3c6",
-      "origin": "ai"
+      "en_sha256": "6f54d78f2310e7fa4debc26048c71bf315fcb036f4332f557a16259aa4a8b3c6"
     },
     "dataList[id=announcer_ally_adv_52_1].dlg": {
-      "pl": "- *puff* To jest kurwa nudne. *hic* Resztę ogarnij, Lucio. Obudź mnie, jak skończą.\n- ... Tak, Mistrzyni.",
+      "pl": "- Fuu… Nudy jak cholera. Hyk… Lucio, dokończ sam i obudź mnie, jak skończą.\n- …Tak, mistrzyni.",
       "kr_sha256": "1b6b224af0b3b762294a9c9a0b8f70cd9ca04508e02c45cb8749f824f334cdf0",
-      "en_sha256": "d0277ee19d214d02a3e8a3b2f57365b41cb25b1c357454318ced3d0bbf19b242",
-      "origin": "ai"
+      "en_sha256": "d0277ee19d214d02a3e8a3b2f57365b41cb25b1c357454318ced3d0bbf19b242"
     },
     "dataList[id=announcer_ally_advex_52_1].dlg": {
-      "pl": "- Zdołali odwrócić bieg bitwy, Mistrzyni.\n- Haha... Wiedziałam, że wy zjebane niedojdy nie jesteście zupełnie bezużyteczne... Naprawdę muszę was za każdym razem poganiać kopniakiem w tyłek?",
+      "pl": "- Mistrzyni, sytuacja się odwróciła.\n- Ha, ha, jednak coś umieją, gnoje… No, tak trzeba było od razu.",
       "kr_sha256": "387c1e2e7313b6b0d55599514fdf4cf0b91112f0759844d5b4a955ae4d5b1bbe",
-      "en_sha256": "2c0708bf95be144ed2182851b2206518b62ddec140834ab119bb7e1b2daeb846",
-      "origin": "ai"
+      "en_sha256": "2c0708bf95be144ed2182851b2206518b62ddec140834ab119bb7e1b2daeb846"
     },
     "dataList[id=announcer_ally_break_52_1].dlg": {
-      "pl": "... Forma jest rozbita.",
+      "pl": "…Straciliście szyk.",
       "kr_sha256": "eec3921006e159633b600c33a30644d078290a27bb4a90035b4ce1d7f53af4b3",
-      "en_sha256": "84618e17af3497e24b1914798387403f00545064de1fdc42aa97916fb5c203a6",
-      "origin": "ai"
+      "en_sha256": "84618e17af3497e24b1914798387403f00545064de1fdc42aa97916fb5c203a6"
     },
     "dataList[id=announcer_ally_dead_52_1].dlg": {
-      "pl": "Żałosna słabota.",
+      "pl": "Słabeusze.",
       "kr_sha256": "384c32f794cee6dc2f0113de65f98a2b5881e7dcc04a1c44e3abb93da38e88af",
-      "en_sha256": "fc876f38441aa295050333bbd86cce0e6f6e12857257a26ce3cc7a401ee48aed",
-      "origin": "ai"
+      "en_sha256": "fc876f38441aa295050333bbd86cce0e6f6e12857257a26ce3cc7a401ee48aed"
     },
     "dataList[id=announcer_ally_specialbuff_52_1].dlg": {
-      "pl": "Dzisiejsze dzieciaki to mięczaki... Nie mają ani krzty dumy. Popatrzcie na nich — całymi dniami czekają na łaski, bez motywacji, by samemu na nie zarobić.",
+      "pl": "Dzisiejsza młodzież nie ma za grosz dumy. Tylko żrą, co im dadzą.",
       "kr_sha256": "87ea352d77a8de7acbeb48d75514f0b5ed52625fc35ba62b53bbff239b77c571",
-      "en_sha256": "ca2c50814a18b8b0160762e109e15459602ed3b7dea19bfe8f6800b08ed054be",
-      "origin": "ai"
+      "en_sha256": "ca2c50814a18b8b0160762e109e15459602ed3b7dea19bfe8f6800b08ed054be"
     },
     "dataList[id=announcer_ally_specialdebuff_52_1].dlg": {
-      "pl": "- *hic* Czym to chuja się obmazali? Obrzydliwe.\n- To powinno stłumić ich ruchy.",
+      "pl": "- Hyk… Czym oni się wysmarowali? Obrzydliwe.\n- Będą się wolniej ruszać.",
       "kr_sha256": "e29bcd85b146d1c74cc1bfe0b8ca2cf13b53d1c4b1e9c2c80523579f5f822b29",
-      "en_sha256": "ce6129728aea5d62c9062aee2f64ed5457980484f6b86b346920421073eb4eaa",
-      "origin": "ai"
+      "en_sha256": "ce6129728aea5d62c9062aee2f64ed5457980484f6b86b346920421073eb4eaa"
     },
     "dataList[id=announcer_battle_defeat_52_1].dlg": {
-      "pl": "- Nawet w porażce to doświadczenie posłuży jako pokarm dla wzrostu.\n- *puff* Pokarm, chuj z nim. Raczej cuchnący worek gnijącego nawozu.",
+      "pl": "- Mimo wszystko to doświadczenie będzie dobrą pożywką.\n- Fuu… Jaka tam pożywka. Raczej śmierdząca kupa nawozu.",
       "kr_sha256": "6b08a40a7f88796cf020e581bc03500cc044642c44fd04c96d656d8c9ac0ca4d",
-      "en_sha256": "3b90c6edb93cf784661268489e6ba1de59b0712aa12c01f16dfa192dfd33c5ac",
-      "origin": "ai"
+      "en_sha256": "3b90c6edb93cf784661268489e6ba1de59b0712aa12c01f16dfa192dfd33c5ac"
     },
     "dataList[id=announcer_battle_win_52_1].dlg": {
-      "pl": "- ... Dobrze zawalczyliście.\n- Polowanie dobiega końca. Idę przodem—jak skończycie, wynoście się na chla.",
+      "pl": "- …Dobra robota.\n- Polowanie skończone. Idę pierwsza, a wy spadajcie, kiedy chcecie.",
       "kr_sha256": "7c2b76565277b0f2151232c5cdd0ad739112dde252effde21a8ff311d64c618d",
-      "en_sha256": "51e3fecf8ff546e660a9eb05c5f8908c2c6ce887b6e5d4679e0c3885e07bf713",
-      "origin": "ai"
+      "en_sha256": "51e3fecf8ff546e660a9eb05c5f8908c2c6ce887b6e5d4679e0c3885e07bf713"
     },
     "dataList[id=announcer_cheer_52_1].dlg": {
-      "pl": "- *puff* Przynieś kieliszek, Lucio.\n- ... Czy ja też mam pić, Mistrzyni?\n- Mam siedzieć i patrzeć na tych żenujących nieudaczników <i>i</i> pić samotnie jak jakaś żałosna sterta gówna?!\n- Najpokorniejsze przeprosiny, Mistrzyni. Oczywiście, że nie. Zaraz wrócę.",
+      "pl": "- Fuu… Lucio. Przynieś jeszcze jeden kieliszek.\n- …Ja też mam pić?\n- A co, kurwa, mam sama chlać, oglądając taki chłam?\n- Przepraszam, zaraz przyniosę.",
       "kr_sha256": "edc8c98e058804cd1fc61ff3377f6b2b76985b33ed881e6ad939c937bd565406",
-      "en_sha256": "b36776194271c2dc332f98eeafc9d8b45e6d091a787531dc85971ee3eab9d1d5",
-      "origin": "ai"
+      "en_sha256": "b36776194271c2dc332f98eeafc9d8b45e6d091a787531dc85971ee3eab9d1d5"
     },
     "dataList[id=announcer_cheer_52_2].dlg": {
-      "pl": "- Obserwowanie tej bitwy było z pewnością oświecające.\n- Oświecające...? A kim ty jesteś, kurwa ślepy? Nie masz <i>gówna</i> do nauczenia się od tych amatorskich nieudaczników, Lucio. Ani nie miałbyś, gdybyś trzymał się moich instrukcji, jak ci kazałam.\n- ... Przeprosiny, Mistrzyni.",
+      "pl": "- Bitwa warta uwagi.\n- Co…? Ha, oczy ci wysiadły, że w czymś takim… Gdybyś robił porządnie to, czego cię nauczyłam, taka żałosna walka nawet by ci w oko nie wpadła.\n- …Przepraszam.",
       "kr_sha256": "69f83e63547aefb7d47c0c3d8c1256d3137ec47fffccf50ec06dc6084f46e78c",
-      "en_sha256": "0f03bf981c6e124504133c188cf7f6eac46e3729a1577d69ccc164ba7d6cf62e",
-      "origin": "ai"
+      "en_sha256": "0f03bf981c6e124504133c188cf7f6eac46e3729a1577d69ccc164ba7d6cf62e"
     },
     "dataList[id=announcer_danger_52_1].dlg": {
-      "pl": "- Cts, już pusto?\n- Pozwól, że przyniosę Mistrzyni dokładkę.\n- Odpuść. I tak są już zjebani.",
+      "pl": "- Tsk. Ile ja wypiłam, że już…\n- Przyniosę jeszcze jeden kieliszek.\n- Daj spokój. I tak już po wszystkim.",
       "kr_sha256": "82ea8f1771c27e19a9e89a6a553df395e4e1157acd5b3687d439ce1cbeacfaa8",
-      "en_sha256": "2b0ec300c1fafe6931f7edfde9e669ea9345cc3aaa767ee64673b05f34891a69",
-      "origin": "ai"
+      "en_sha256": "2b0ec300c1fafe6931f7edfde9e669ea9345cc3aaa767ee64673b05f34891a69"
     },
     "dataList[id=announcer_disadvatk_attr_52_1].dlg": {
-      "pl": "- Bezmózgie chuje.\n- Spróbujcie zidentyfikować słabe punkty zdobyczy na nowo.",
+      "pl": "- Tępe gnoje.\n- Proszę jeszcze raz rozpoznać słabe punkty.",
       "kr_sha256": "8e924a9dc91e592651274ab3db0bba81ac4a5f1d46f065da4d22034740adf87c",
-      "en_sha256": "e3e7e8b389c038101566a7183734e86a4c3e27ddabc540aa72b2d7f8d5c2087e",
-      "origin": "ai"
+      "en_sha256": "e3e7e8b389c038101566a7183734e86a4c3e27ddabc540aa72b2d7f8d5c2087e"
     },
     "dataList[id=announcer_disadvatk_physical_52_1].dlg": {
-      "pl": "Czy oni są kurwa tępi czy co?",
+      "pl": "Niedorobione gnoje.",
       "kr_sha256": "3b1db308621c8f460f4382d1889187a13c3fe50a9110cc99b093bdb04af26b80",
-      "en_sha256": "cb511c6888da265da9e4506e74da4c101634de19a24a47ba1c7cee3ede00d1c0",
-      "origin": "ai"
+      "en_sha256": "cb511c6888da265da9e4506e74da4c101634de19a24a47ba1c7cee3ede00d1c0"
     },
     "dataList[id=announcer_enemy_adv_52_1].dlg": {
-      "pl": "- Kolejni żółtodzioby, którzy nie skosztowali Wojny... Słuchajcie. To jest <i>nic</i> w porównaniu z gównem, które widziałam podczas Wojny, jasne? Weźcie się w garść—to wasza szansa na wielką zdobycz i nazwisko!\n- Są oczywiście w odwrocie, lecz spróbujcie skupić się na radzeniu sobie z nimi po jednym naraz.",
+      "pl": "- Właśnie dlatego ci, co nie przeżyli wojny… Ej. Na wojnie bywało gorzej. W takiej chwili trzeba coś zrobić z przytupem.\n- Jesteście w gorszym położeniu, ale proszę rozprawiać się z nimi po kolei.",
       "kr_sha256": "ec95bfe663d1867e09591cd419122d5375f291bb76d35cfefea9dc4211395e25",
-      "en_sha256": "d19ce01568bf2aa73816b817146671f0f3b3c9834f6e68827cee877bed4309f1",
-      "origin": "ai"
+      "en_sha256": "d19ce01568bf2aa73816b817146671f0f3b3c9834f6e68827cee877bed4309f1"
     },
     "dataList[id=announcer_enemy_break_52_1].dlg": {
-      "pl": "*sigh* Naprawdę? Nawet ciosu łaski sami zadać nie potraficie? Jakość Soldatów poleciała do rynny w mojej nieobecności, co?",
+      "pl": "Ha, nie umiecie tego zabić? Poziom Soldatów mocno spadł pod moją nieobecność.",
       "kr_sha256": "cdad7f92b2ba862ec206dba8ecfb4e75b493d7986bc271bf7357f4cab78845cf",
-      "en_sha256": "696ec41f3a3f87af1a45894e2f915444c3bc4f09653e93678bad5aa7dc5d3018",
-      "origin": "ai"
+      "en_sha256": "696ec41f3a3f87af1a45894e2f915444c3bc4f09653e93678bad5aa7dc5d3018"
     },
     "dataList[id=announcer_enemy_destroy_52_1].dlg": {
-      "pl": "Część rozebrana.",
+      "pl": "Rozczłonkowany.",
       "kr_sha256": "723e8f0c22f9938b24ef8c03c927c2373372e10ed2afb1b1dd5e79551d1e81f0",
-      "en_sha256": "3431e0e68ac978ef333e2ef063c2cf9825ff95fb132ad9647bd471c88b8f3d0d",
-      "origin": "ai"
+      "en_sha256": "3431e0e68ac978ef333e2ef063c2cf9825ff95fb132ad9647bd471c88b8f3d0d"
     },
     "dataList[id=announcer_enemy_destroy_52_2].dlg": {
-      "pl": "Dokładnie. Rozbierając zdobycz, zaczynajcie od rąk i nóg, bo inaczej zapomni o swoim miejscu i spróbuje się odpełzać.",
+      "pl": "Tak, zwierzynie trzeba najpierw odciąć ręce i nogi. Inaczej zapomina, gdzie jej miejsce, i ciągle ucieka.",
       "kr_sha256": "d44857bdcb2f14080176c5e8ed2a6a0f8dbab20e2c5b425ae33fca77d9808ce6",
-      "en_sha256": "661e6dca7d976366d0aac55bbc145c7633f3937413bbf9ada5b843ba997ce352",
-      "origin": "ai"
+      "en_sha256": "661e6dca7d976366d0aac55bbc145c7633f3937413bbf9ada5b843ba997ce352"
     },
     "dataList[id=announcer_enemy_specialbuff_52_1].dlg": {
-      "pl": "Więc szkodnik w końcu wykluwa się ze skorupki, co?",
+      "pl": "Wreszcie zrzucił skorupę?",
       "kr_sha256": "b86a901ffc2d0e49420f716b66801e1975ac5f383c377925ebb9a2273e58efb1",
-      "en_sha256": "72d211c78e00b0a335f6dc92eb21e460bf8306b6dc6698a0224ced30a409f4d7",
-      "origin": "ai"
+      "en_sha256": "72d211c78e00b0a335f6dc92eb21e460bf8306b6dc6698a0224ced30a409f4d7"
     },
     "dataList[id=announcer_enemy_specialdebuff_52_1].dlg": {
-      "pl": "Spójrzcie, jaką breją te robaki się obkleiły.",
+      "pl": "Patrz, jak się oblepili.",
       "kr_sha256": "5aa435d545d6dd2ce82c297138f407c158643dc0a2e82598b8ee5c0e9854251c",
-      "en_sha256": "9b7a2496ebe26dab54731b3da96df1002d7476e1823c4ca58a1ff35325aafd1b",
-      "origin": "ai"
+      "en_sha256": "9b7a2496ebe26dab54731b3da96df1002d7476e1823c4ca58a1ff35325aafd1b"
     },
     "dataList[id=announcer_enemy_specialgimmick_52_1].dlg": {
-      "pl": "Haha, zobaczmy, jaki pojebany popis pokażą nam tym razem.",
+      "pl": "Ha, ha, jaki popieprzony numer znowu pokażą?",
       "kr_sha256": "4a7d329e0e4256843a68bd5028880f4aa30f4f495f5294b51af5dd41dac7cb58",
-      "en_sha256": "89e13cb6a2949fb28d7d00295d41198606052fe730cd30e1f2112fa99b2f5156",
-      "origin": "ai"
+      "en_sha256": "89e13cb6a2949fb28d7d00295d41198606052fe730cd30e1f2112fa99b2f5156"
     },
     "dataList[id=announcer_enemy_specialskill_52_1].dlg": {
-      "pl": "- Widzicie? Jak już zaczynacie takie zamieszanie, lepiej nie pokazujcie tego na twarzy. Nie chcecie, by wrogowie się połapali.\n- Zapamiętam tę lekcję, Mistrzyni.",
+      "pl": "- Właśnie dlatego nie wolno się zdradzać. Jak widać, że się niecierpliwisz, wszystkie twoje ruchy są jak na dłoni.\n- Będę uważał, mistrzyni.",
       "kr_sha256": "8659b3066c9d188d1c34c94a7d3c17876a4f3b1451a0996d5f91053bcd48b3f3",
-      "en_sha256": "acd4e58dc1d2f2cd3767ad1eab4398b91c86be10c079dd8ed2c7d9dc88d5b982",
-      "origin": "ai"
+      "en_sha256": "acd4e58dc1d2f2cd3767ad1eab4398b91c86be10c079dd8ed2c7d9dc88d5b982"
     },
     "dataList[id=announcer_equip_52_1].dlg": {
-      "pl": "- Mistrzyni, pora podjąć zadanie zlecone przez Consigliere.\n- Pojawia się po milionie lat, tylko by zwalić na nas ten bezwartazowy busywork? Nie do zniesienia łotr. Cts, Lucio! Zwyczajne.\n- ... Old Parr z lodem. Od razu, Mistrzyni.",
+      "pl": "- Mistrzyni, pora wykonać zadanie, o które prosił Consigliere.\n- …Ten gnój ostatnio nawet nosa nie pokazuje, a znowu podrzuca takie pierdoły? Tsk. Lucio, przynieś to.\n- …Old Parr z lodem, już podaję.",
       "kr_sha256": "c8aaa7aba01dfd26071d74bdc8ae349c23c81ea037aad60cd2763cccf0110289",
-      "en_sha256": "0f9f0a90bbafaa61c321800907b844af0732018fd3c28e0ee7fdb3f12efdc456",
-      "origin": "ai"
+      "en_sha256": "0f9f0a90bbafaa61c321800907b844af0732018fd3c28e0ee7fdb3f12efdc456"
     },
     "dataList[id=announcer_killenemy_52_1].dlg": {
-      "pl": "Pchnijcie ramię prosto przez. Prosto, kurwa! Ha, proszę. Widzicie? Nic prostszego—wystarczy robić <i>dokładnie</i> tak, jak was uczyłam.",
+      "pl": "Rękę prosto, mówię… Ha, no właśnie. Widzisz, wystarczy mnie słuchać, i to takie proste.",
       "kr_sha256": "6d1d9fd1b565fedc228a28ea53fb533fcd99adbfea9002e8d963e895a1d02460",
-      "en_sha256": "bb4248d807ef902201911f299962d7711221d583f79d8df2f5151bdb387230a3",
-      "origin": "ai"
+      "en_sha256": "bb4248d807ef902201911f299962d7711221d583f79d8df2f5151bdb387230a3"
     },
     "dataList[id=announcer_multikillenemy_52_1].dlg": {
-      "pl": "... Tak. Takie były moje ruchy za dawnych czasów... Kiedy każda dusza nie mogła się powstrzymać, by nie błagać Valencinę z Famiglia Bognatelli o ratunek... *puff*",
+      "pl": "…Tak. Właśnie takie chwile. Kiedy wszyscy… wołali o Valencinę z rodu Bognatellich… Fuu…",
       "kr_sha256": "22febffb3f5f02abc1f401857a5f4ef770b5997dd2d6a0dc78819e6054ad5e56",
-      "en_sha256": "db7183984ecb869de323edd43274b548326519cdca68a2dd953e89695e161747",
-      "origin": "ai"
+      "en_sha256": "db7183984ecb869de323edd43274b548326519cdca68a2dd953e89695e161747"
     },
     "dataList[id=announcer_round_givebigdmg_52_1].dlg": {
-      "pl": "- ...!\n- A co wy tak dyszecie? Nie da się wystrzelić w żadnym kierunku, by nie trafić jakiegoś losowego szczeniaka, który potrafi tyle.",
+      "pl": "- …!\n- Co się tak dziwisz? Coś takiego potrafi byle kundel.",
       "kr_sha256": "bdda1270bf3ca8529ff8be8f33f943859b357adfafa954a9eb3c8fed9360253b",
-      "en_sha256": "6421e4e479ff66fac31fac3d16542d1f4ba1142cd679b4cda5c5cd1aa6ece31d",
-      "origin": "ai"
+      "en_sha256": "6421e4e479ff66fac31fac3d16542d1f4ba1142cd679b4cda5c5cd1aa6ece31d"
     },
     "dataList[id=announcer_round_givebigdmg_52_2].dlg": {
-      "pl": "- *puff* Yoshihide robiła te wszystkie gówna z zawiązaną za sobą ręką mając 14 lat. <i>Czternaście</i> lat, słyszycie? Cts. Więcej niż mogę powiedzieć o pewnym żałosnym mianem Podręcznika. Idiotko.\n- Najgłębsze przeprosiny, Mistrzyni. Postaram się jak najbardziej naśladować ją do ostatniej—\n- Cisza. Jesteś co najmniej 10 lat za wcześnie, by o tym bekać.",
+      "pl": "- Fuu… Yoshihide od czternastego roku życia robiła takie rzeczy jak chleb powszedni. Tsk, nie to co pewien tępy Podręcznik.\n- Przepraszam. Wkrótce dorównam…\n- Stul dziób. Jeszcze dziesięć lat za wcześnie.",
       "kr_sha256": "0802f3d42f93690cab812042b7b45f1fb9fd6b41026fad397dc5014209496c57",
-      "en_sha256": "d437861a3d89fd791020ad73a590032f7735c9394e50ae571e6a84dd79010bb7",
-      "origin": "ai"
+      "en_sha256": "d437861a3d89fd791020ad73a590032f7735c9394e50ae571e6a84dd79010bb7"
     },
     "dataList[id=announcer_round_takebigdmg_52_1].dlg": {
-      "pl": "Jeśli zjebecie — grzebie was dwa metry pod ziemią.",
+      "pl": "Dałeś ciała, to zdychaj.",
       "kr_sha256": "d0b033145a2b98936d0c7e8037075e3e9bc227106f24c6e7b9cd8bbf78d3e173",
-      "en_sha256": "b79cfb35eb6c68717472484f52b5da5c7e0cd91c5bd740084f17741435cb23cd",
-      "origin": "ai"
+      "en_sha256": "b79cfb35eb6c68717472484f52b5da5c7e0cd91c5bd740084f17741435cb23cd"
     },
     "dataList[id=announcer_round_takebigdmg_52_2].dlg": {
-      "pl": "- Czy moja pozycja spadła tak nisko, że spodziewają się, żebym przesiedziała przez ten amatorski spektakl? Hahaha... Do kurwy z tym wszystkim.\n- Samo widowisko tej haniebnej performansji jest obrazą honoru mojej mistrzyni.",
+      "pl": "- Aż tak mi spadła ranga, że muszę oglądać takie coś? Ha, ha, ha, ha… kurwa.\n- …Pokazywanie mistrzyni czegoś takiego to już brak szacunku.",
       "kr_sha256": "a14d821ed0b830cad504d638c4edf9439daefa1e6dbbdce4b997964598fae22e",
-      "en_sha256": "902737e6d4b3fd4e8d38425cce00b43703a34f4583f1f39573a46c3c1a41eeed",
-      "origin": "ai"
+      "en_sha256": "902737e6d4b3fd4e8d38425cce00b43703a34f4583f1f39573a46c3c1a41eeed"
     },
     "dataList[id=announcer_specialcheer_52_1].dlg": {
-      "pl": "*scoff* Co za zjebana zbieranina. Gdyby wasza jednostka była pod moim dowództwem, kazałabym was wszystkich rozstrzelać za kiepskie performanse! Zrozumiano?!",
+      "pl": "Ha, kurwa. Burdel. Gdybyście tak robili za moich czasów, wszyscy polecielibyście z głowami, jasne?",
       "kr_sha256": "c0b421e1999f9372a77c54f8363301129f1f6e86007a8181c18686b02ff7e03b",
-      "en_sha256": "5111ba4b8b6f5fa4ec4d14e5aa1633fcf400af797c5469edd6183a10296b5c3e",
-      "origin": "ai"
+      "en_sha256": "5111ba4b8b6f5fa4ec4d14e5aa1633fcf400af797c5469edd6183a10296b5c3e"
     },
     "dataList[id=announcer_specialcheer_52_2].dlg": {
-      "pl": "- Ich rana zdaje się dość poważna, Mistrzyni.\n- Kazać im przestać marudzić. To tylko zadrapanie—zostawcie ich, a znów będą jak nowe.",
+      "pl": "- …Rany wyglądają poważnie.\n- Histeryzują. Taka rana sama się zagoi, jak się ją zostawi.",
       "kr_sha256": "d5ab5b55eb77970a2379072f85c52791524d27a531791e0d2c9a8d44bc0d14eb",
-      "en_sha256": "3a5ac5af4dacdfa60237974b8bdbde17113eb47a0ad86924ec8d505a88976430",
-      "origin": "ai"
+      "en_sha256": "3a5ac5af4dacdfa60237974b8bdbde17113eb47a0ad86924ec8d505a88976430"
     }
   }
 }

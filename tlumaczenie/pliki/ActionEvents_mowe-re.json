@@ -1,244 +1,204 @@
 {
   "entries": {
     "dataList[id=971080].desc": {
-      "pl": "Pośrodku walki z niegasnącą hordą Bloodbagów...\n\n<Hm...?>\n\n... natrafiliśmy na złowieszczą rzecz leżącą na ziemi.\n\nChoć nieco przypominała broń Bloodbagów, dość było w niej różnic, by odróżnić ją od nich.\n\n„Wygląda na potężną broń, co?”\n\n„Wygląda na dość niebezpieczną broń.”\n\n„Prawdziwie, to rzecz najbardziej zagadkowa!”\n\nWidać, że Grzesznicy ciężko dochodzą do konsensusu.\n\n... Wygląda na to, że ode mnie zależy, czy podnosimy tę rzecz, czy nie.",
+      "pl": "W trakcie walki z niekończącą się falą Bukłaków Krwi…\n\n<Hm…?>\n\nZauważyłem leżący na ziemi złowieszczy przedmiot.\n\nPrzypominał broń, którą trzymały Bukłaki Krwi, a zarazem był czymś innym.\n\n“Na oko wygląda na potężną, nie?”\n\n“Na oko zda się niebezpieczna.”\n\n“Na oko… jam nic z tego nie pojmuje!”\n\nKażdy z Grzeszników ma inne zdanie.\n\n…Wygląda na to, że ode mnie zależy, czy to podniesiemy.",
       "kr_sha256": "217db5fc809a651b689765ccf4d99d6f672fbc846103ca68c9ae7aa642cd8c26",
-      "en_sha256": "03b3692a616a4d624c7b8c9f5637defaca5cdb4d5f616a58853777f8f75a892a",
-      "origin": "ai"
+      "en_sha256": "03b3692a616a4d624c7b8c9f5637defaca5cdb4d5f616a58853777f8f75a892a"
     },
     "dataList[id=971080].name": {
       "pl": "Broń Twardej Krwi znaleziona podczas odpoczynku",
       "kr_sha256": "72535f7081f6f878ed63df2788c5d365a1b3b8fcb560b7aa47d5ec1e4604580a",
-      "en_sha256": "a5e18481a3cfe9e5799b1c62169e478c13a32a9193c9633abd830ba729596ad2",
-      "origin": "ai"
+      "en_sha256": "a5e18481a3cfe9e5799b1c62169e478c13a32a9193c9633abd830ba729596ad2"
     },
     "dataList[id=971080].options[#0].message": {
-      "pl": "Podnosimy broń.",
+      "pl": "Podnieść broń.",
       "kr_sha256": "9515c88894738e87032d6e4e38b291255321ca782d3c762be7e71291d08ae434",
-      "en_sha256": "46f44f0c449e5b3f4fcd17ede2898bb335c8409b722bf07217d0d161abcca201",
-      "origin": "ai"
+      "en_sha256": "46f44f0c449e5b3f4fcd17ede2898bb335c8409b722bf07217d0d161abcca201"
     },
     "dataList[id=971080].options[#0].messageDesc": {
       "pl": "Po wyborze otrzymujesz E.G.O Gift (Krwawienie)",
       "kr_sha256": "7f4c2560457b7dd838cde4219379ad3b472ca133b5a2882ed4fe2b2d780df571",
-      "en_sha256": "c03a40e23bd73db3c45fadb266504367d45a9569fcaa18df181f6f00a01eb7a8",
-      "origin": "ai"
+      "en_sha256": "c03a40e23bd73db3c45fadb266504367d45a9569fcaa18df181f6f00a01eb7a8"
     },
     "dataList[id=971080].options[#0].result[#0]": {
-      "pl": "Pewnie przyda się w którąkolwiek formę się przemieni.\n\nPo krótkim odpoczynku Grzesznicy znowu ruszyli ku celowi.\n\n... Ale nikt z nas nie spostrzegł, jak Grzesznik, który dzierżył broń, jakby nie mógł oderwać oczu od plam krwi.",
+      "pl": "Tak czy inaczej, na coś się przyda.\n\nPo odpoczynku Grzesznicy znów ruszyli do celu.\n\n…Nieświadomi, że spojrzenie Grzesznika, który podniósł broń, wodzi za plamami krwi.",
       "kr_sha256": "9c84bc30a75e94759a3e2cc8c8ae37d0550b2946af0ec3da0e516b2dae0effb2",
-      "en_sha256": "a644438b42d48bf60ec0d8beedb68fdc544d2651c0d52f2c30e01d52c3597ef3",
-      "origin": "ai"
+      "en_sha256": "a644438b42d48bf60ec0d8beedb68fdc544d2651c0d52f2c30e01d52c3597ef3"
     },
     "dataList[id=971080].options[#1].message": {
-      "pl": "Nie podnosimy broni.",
+      "pl": "Nie podnosić broni.",
       "kr_sha256": "8323044c70e21d36a05904a50aa40d8167780f4197430b37c662018d4de72814",
-      "en_sha256": "9eee5b29ab5b028c3809f19efc1e9606e60228b6cfc03623de2a096afe8fb32d",
-      "origin": "ai"
+      "en_sha256": "9eee5b29ab5b028c3809f19efc1e9606e60228b6cfc03623de2a096afe8fb32d"
     },
     "dataList[id=971080].options[#1].messageDesc": {
-      "pl": "Brak specjalnego efektu",
+      "pl": "Brak dodatkowych efektów",
       "kr_sha256": "fc5fef8c0af43a89352b821c8a3984969506af4bd7bf50ace187d2ef5b100c6c",
-      "en_sha256": "98a29013d5ae2adb9b2b20bb6bcbb3c547d0130cbd8baf5cec3b391eccd39c63",
-      "origin": "ai"
+      "en_sha256": "98a29013d5ae2adb9b2b20bb6bcbb3c547d0130cbd8baf5cec3b391eccd39c63"
     },
     "dataList[id=971080].options[#1].result[#0]": {
-      "pl": "Nie chciałem nosić przy sobie tajemniczego artefaktu takiego jak ten.\n\nGrzesznicy ruszyli ku następnemu celowi, mimo ich lekkiego rozczarowania.",
+      "pl": "Nie chciałem trzymać przy sobie przedmiotu nie wiadomo czego.\n\nZostawiwszy za sobą żal, ruszyłem z Grzesznikami do kolejnego celu.",
       "kr_sha256": "4f4bc68d433a619bce47adaed7bc071f74bbdd2fe584b3781090e1cbe1fa4835",
-      "en_sha256": "2f8f1105da8155200944d4c9bf6aa1318871f206fc1aac62dcb9156244d2a7d5",
-      "origin": "ai"
+      "en_sha256": "2f8f1105da8155200944d4c9bf6aa1318871f206fc1aac62dcb9156244d2a7d5"
     },
     "dataList[id=971081].desc": {
-      "pl": "Agenci W Corp., którzy przemienili się w Bloodbagi, okazały się przeciwnikami wyższej trudności niż pozostałe Bloodbagi na pokładzie pociągu.\n\nGdy ich pokonano, znaleźliśmy dziwacznie wyglądające wyposażenie po bitwie.\n\nWidziałem wcześniej tożsamość W Corp. z taką rękawicą.\n\n„To wyposażenie obłożyło się szlamem mięsnym; trudno będzie używać go w takim stanie.”\n\nWygląda na to, że trzeba będzie włożyć niemało trudu, by przywrócić go do porządku...",
+      "pl": "Pracownicy W Corp. zmienieni w Bukłaki Krwi byli groźniejszymi przeciwnikami niż pozostałe Bukłaki Krwi w pociągu.\n\nTam, gdzie padli, leżał dziwnie wyglądający sprzęt.\n\nWygląda jak rękawica W Corp., którą widziałem przy Tożsamości z W Corp.\n\n“Jest cała oblepiona zlepionymi ochłapami mięsa. W tym stanie trudno będzie jej użyć.”\n\nŻeby jej użyć, trzeba się będzie sporo natrudzić…",
       "kr_sha256": "bf250065af3dc7f615991cc4dd0053b65c323aa28781bca0b97d2640e36741e6",
-      "en_sha256": "28f97c6e151ddcd2d8be7697045855fa9094e862734c493c9b87b312deba0e42",
-      "origin": "ai"
+      "en_sha256": "28f97c6e151ddcd2d8be7697045855fa9094e862734c493c9b87b312deba0e42"
     },
     "dataList[id=971081].name": {
-      "pl": "Użyteczny kawał sprzętu nosi agent oczyszczania W Corp., zamieniony w Bloodbaga.",
+      "pl": "Przydatny sprzęt przy agencie porządkowym W Corp., który zmienił się w Bukłak Krwi",
       "kr_sha256": "a0fb08cfa9ad583e408f6e0cf33f53bc2974ff5a54369047fe970487d69e256a",
-      "en_sha256": "96f1c468380ec27d7169572646bfb1173df5a7351b007b25dd538a3c52e22811",
-      "origin": "ai"
+      "en_sha256": "96f1c468380ec27d7169572646bfb1173df5a7351b007b25dd538a3c52e22811"
     },
     "dataList[id=971081].options[#0].message": {
-      "pl": "Odziramy mięso.",
+      "pl": "Oczyścić ją z krwi i ochłapów mięsa.",
       "kr_sha256": "6dd4a1574ea25e8e04ca9656150c2ceba5665cce0e1886e3039aaa5f8465dc81",
-      "en_sha256": "aa70d7848d81051012e9e15f194eebb3ac098fbc51dc5ff87cf253b75d5b00be",
-      "origin": "ai"
+      "en_sha256": "aa70d7848d81051012e9e15f194eebb3ac098fbc51dc5ff87cf253b75d5b00be"
     },
     "dataList[id=971081].options[#0].messageDesc": {
       "pl": "Test z ułatwieniem (Gniew · Przygnębienie). Sukces: otrzymujesz E.G.O Gift (Krwawienie)",
       "kr_sha256": "7b9a860848f763c033f59ca2d34843b97baf239e81f5fe8742fd52dd293b11be",
-      "en_sha256": "c097ddfc7a54d0f7581af4ed117b4b555398425ec0b4bd2a9aab4913d415ceb9",
-      "origin": "ai"
+      "en_sha256": "c097ddfc7a54d0f7581af4ed117b4b555398425ec0b4bd2a9aab4913d415ceb9"
     },
     "dataList[id=971081].options[#1].message": {
-      "pl": "Zostawiamy to.",
+      "pl": "Nie zabierać.",
       "kr_sha256": "e031a869334ae160daf921397507d40878b1055711ad8b94e6c746551d7b45af",
-      "en_sha256": "c7cc6b64ada2c34f5537d90d0a56bc58f3bc34e74d275c7ed8d1080ff56da570",
-      "origin": "ai"
+      "en_sha256": "c7cc6b64ada2c34f5537d90d0a56bc58f3bc34e74d275c7ed8d1080ff56da570"
     },
     "dataList[id=971081].options[#1].messageDesc": {
-      "pl": "Brak specjalnego efektu",
+      "pl": "Brak dodatkowych efektów",
       "kr_sha256": "fc5fef8c0af43a89352b821c8a3984969506af4bd7bf50ace187d2ef5b100c6c",
-      "en_sha256": "98a29013d5ae2adb9b2b20bb6bcbb3c547d0130cbd8baf5cec3b391eccd39c63",
-      "origin": "ai"
+      "en_sha256": "98a29013d5ae2adb9b2b20bb6bcbb3c547d0130cbd8baf5cec3b391eccd39c63"
     },
     "dataList[id=971081].options[#1].result[#0]": {
-      "pl": "Nie mamy luksusu marnowania czasu na coś takiego.\n\nZostawiwszy rękawicę za sobą, ruszyliśmy naprzód.",
+      "pl": "Nie mamy aż tyle czasu, żeby go tu marnować.\n\nZostawiliśmy rękawicę i ruszyliśmy dalej.",
       "kr_sha256": "33ae21fe0c2c09106a68e7d3e3ad078c23744302a06639c994fd2267da1b6391",
-      "en_sha256": "47f903772644e874cc89831840c23c4ef99f6584d92f303444f1a7807adcf7f2",
-      "origin": "ai"
+      "en_sha256": "47f903772644e874cc89831840c23c4ef99f6584d92f303444f1a7807adcf7f2"
     },
     "dataList[id=971082].desc": {
-      "pl": "Wygląda na to, że naprawa jest prawie skończona.\n\nLecz może narażanie Grzesznika na kontuzję nie jest warte wysiłku.",
+      "pl": "Jeszcze trochę i chyba da się ją naprawić.\n\nAle czy nie narazimy Grzesznika na niepotrzebne rany?",
       "kr_sha256": "442605a30051d6f9a592e36a014953a5a239903921ea836cafbe97aa1a830531",
-      "en_sha256": "dddf108efe14a9eef0c0f4fb7371a15f1f117084968451ec10be6b10bdb0e3f2",
-      "origin": "ai"
+      "en_sha256": "dddf108efe14a9eef0c0f4fb7371a15f1f117084968451ec10be6b10bdb0e3f2"
     },
     "dataList[id=971082].name": {
-      "pl": "Na ciele Agenta Porządkowego W Corp., przemienionego w Bloodbaga, znajduje się użyteczna sztuka wyposażenia",
+      "pl": "Przydatny sprzęt przy zwłokach agenta porządkowego W Corp., który zmienił się w Bukłak Krwi",
       "kr_sha256": "a0fb08cfa9ad583e408f6e0cf33f53bc2974ff5a54369047fe970487d69e256a",
-      "en_sha256": "ff41081fbfde6c0ce25e13891cd9568618cefe53cbb26ed4dfe9fb5dfd3d1746",
-      "origin": "ai"
+      "en_sha256": "ff41081fbfde6c0ce25e13891cd9568618cefe53cbb26ed4dfe9fb5dfd3d1746"
     },
     "dataList[id=971082].options[#0].message": {
-      "pl": "Naprawiamy rękawicę.",
+      "pl": "Naprawić rękawicę.",
       "kr_sha256": "1c589ba1fd6b04e75023942b76975db6b92c19bd5a83610d1e7759e07dd8f6e4",
-      "en_sha256": "92bcfcd8a14e9b17357093551ac5702874bfee113dce15efec2e44c165c91d7d",
-      "origin": "ai"
+      "en_sha256": "92bcfcd8a14e9b17357093551ac5702874bfee113dce15efec2e44c165c91d7d"
     },
     "dataList[id=971082].options[#0].messageDesc": {
       "pl": "Test z ułatwieniem (Żądza · Zazdrość). Sukces: otrzymujesz E.G.O Gift (Ładunek)",
       "kr_sha256": "bfc3dad4a2a3381584b80d90ef7d274f2dd3bc2e71cda534f5762d292a912029",
-      "en_sha256": "e6bc6b1d1d722a73d6a3ad7ef296916dffec83707b0712adce4a963af049e2be",
-      "origin": "ai"
+      "en_sha256": "e6bc6b1d1d722a73d6a3ad7ef296916dffec83707b0712adce4a963af049e2be"
     },
     "dataList[id=971082].options[#1].message": {
-      "pl": "Porzucamy naprawę.",
+      "pl": "Przerwać naprawę.",
       "kr_sha256": "0198bc1a8e4869ff173a510706f169d612c8c2858789d7a5e721f5f88a997e6e",
-      "en_sha256": "3e07093b3b51cc21d7c3eada43da4b1a607698c4d5f777823fd1be617aa3a2d5",
-      "origin": "ai"
+      "en_sha256": "3e07093b3b51cc21d7c3eada43da4b1a607698c4d5f777823fd1be617aa3a2d5"
     },
     "dataList[id=971082].options[#1].messageDesc": {
-      "pl": "Brak specjalnego efektu",
+      "pl": "Brak dodatkowych efektów",
       "kr_sha256": "fc5fef8c0af43a89352b821c8a3984969506af4bd7bf50ace187d2ef5b100c6c",
-      "en_sha256": "98a29013d5ae2adb9b2b20bb6bcbb3c547d0130cbd8baf5cec3b391eccd39c63",
-      "origin": "ai"
+      "en_sha256": "98a29013d5ae2adb9b2b20bb6bcbb3c547d0130cbd8baf5cec3b391eccd39c63"
     },
     "dataList[id=971082].options[#1].result[#0]": {
-      "pl": "Nie mamy luksusu marnowania czasu na coś takiego.\n\nZostawiwszy za sobą rękawicę obłożoną szlamem mięsnym, ruszyliśmy naprzód.",
+      "pl": "Nie mieliśmy aż tyle czasu, żeby go tu tracić.\n\nZostawiliśmy oblepioną mięsem rękawicę i ruszyliśmy dalej.",
       "kr_sha256": "4a96acc16964879b1a0e2c88b86fd6fd6549eb5502dc7e3bbf1be7848e78687d",
-      "en_sha256": "c3d6e3fdad686e3f4e18e468baa2b82d71bc96477866884d783a25aced422594",
-      "origin": "ai"
+      "en_sha256": "c3d6e3fdad686e3f4e18e468baa2b82d71bc96477866884d783a25aced422594"
     },
     "dataList[id=971083].desc": {
-      "pl": "Ta sekcja zdaje się być dość zatłoczona pasażerami.\n\nPośród nich spostrzegamy zaskakująco spokojnego i opanowanego pasażera.\n\n„Podejdźcie bliżej, czy nie...?”\n\nW jego wyciągniętych dłoniach była butelka pełna podejrzanie wyglądających pigułek.\n\nPasażer tłumaczy, że jego obecna poczytalność zawdzięczana jest posiadanej przez niego pigułce.\n\n„Może zechcielibyście wypróbować sami?”",
+      "pl": "Odcinek, w którym tłoczą się pasażerowie.\n\nWśród nich jeden wydaje się wyjątkowo spokojny.\n\n“Proszę podejść bliżej…”\n\nW dłoni trzymał podejrzane pigułki.\n\nTwierdzi, że trzyma się dobrze właśnie dzięki nim.\n\n“Może spróbujecie…?”",
       "kr_sha256": "08168117d30f977776ae60ec01a9039e4fc033676dc3b4b7f600db6840cc9315",
-      "en_sha256": "56f0f685a910d25b69631fdc227686414d1981c3fec71b33987aaa19ed886f7c",
-      "origin": "ai"
+      "en_sha256": "56f0f685a910d25b69631fdc227686414d1981c3fec71b33987aaa19ed886f7c"
     },
     "dataList[id=971083].name": {
-      "pl": "Kupiecki pasażer",
+      "pl": "Pasażer sprzedający towar",
       "kr_sha256": "848b77560890a52ccdb5e2c6e12fb5de43048d17b6223864562cba38384bbbc1",
-      "en_sha256": "37514b6cbe7cd5d31a4d4fd73946c91cc13a4584d2ccf0d7d4c585666907a275",
-      "origin": "ai"
+      "en_sha256": "37514b6cbe7cd5d31a4d4fd73946c91cc13a4584d2ccf0d7d4c585666907a275"
     },
     "dataList[id=971083].options[#0].message": {
-      "pl": "Kupujemy pigułki",
+      "pl": "Kupić pigułki.",
       "kr_sha256": "2bf690bb7b78961f0962ffe00ead59af19a89e54d36fa13b1c59d8aada588243",
-      "en_sha256": "1015bea8ef2588086f8f86897ab8c62f41b2e7fdb89cfddcfdf9ed40422e3b0c",
-      "origin": "ai"
+      "en_sha256": "1015bea8ef2588086f8f86897ab8c62f41b2e7fdb89cfddcfdf9ed40422e3b0c"
     },
     "dataList[id=971083].options[#0].messageDesc": {
-      "pl": "Wydatkuj Cost, by uzdrowić PŻ i Poczytalność wszystkich sojuszników",
+      "pl": "Wydajesz Cost, wszyscy sojusznicy odzyskują HP i Poczytalność",
       "kr_sha256": "20fe5989cbc390fdd170f9e275a8766517880ab01e533712e6f6a757406bba81",
-      "en_sha256": "558341ef9a5468f78da02acb4cd89c60c8b6034a4fb845deca6301bc003f45a5",
-      "origin": "ai"
+      "en_sha256": "558341ef9a5468f78da02acb4cd89c60c8b6034a4fb845deca6301bc003f45a5"
     },
     "dataList[id=971083].options[#0].result[#0]": {
-      "pl": "Zapłaciłem cenę i rozdzieliłem pigułkę między Grzeszników.\n\n„Ooo... to całkiem niezłe.”\n\nEfekty były całkiem widoczne; pigułki zdają się uzdrowić wszystkich, i ciało, i ducha.\n\n„Prosimy, odwiedźcie nas ponownie...”\n\nPasażerowie pożegnali się z nami, więc po odwdzięczeniu się ruszyliśmy dalej.",
+      "pl": "Zapłaciłem i rozdałem pigułki Grzesznikom.\n\n“Ooo… Lepsze, niż się spodziewałem…”\n\nDziałanie było wyraźnie widoczne: rany wszystkich się zagoiły, a umysły chyba się rozjaśniły.\n\n“Zapraszam ponownie…”\n\nOdkłoniliśmy się pasażerowi i ruszyliśmy dalej.",
       "kr_sha256": "2de51154df589fe51d08b11e0d39caf820b393f51aed1ce152581a3c10ae5a81",
-      "en_sha256": "a7284a57fd29c637b7793bbdf068ed88ea3a03c2ea9533f097ba809170380231",
-      "origin": "ai"
+      "en_sha256": "a7284a57fd29c637b7793bbdf068ed88ea3a03c2ea9533f097ba809170380231"
     },
     "dataList[id=971083].options[#1].message": {
-      "pl": "Tylko się przyglądamy, po czym odchodzimy",
+      "pl": "Tylko popatrzeć i iść dalej.",
       "kr_sha256": "8db62b2df2339e808d209ac7b95a68c127c45055642bc26934b7c49a026fa275",
-      "en_sha256": "1537d6730611a5dc0f19fe3b704f8935f17274ad75a7393b2f112e183151165e",
-      "origin": "ai"
+      "en_sha256": "1537d6730611a5dc0f19fe3b704f8935f17274ad75a7393b2f112e183151165e"
     },
     "dataList[id=971083].options[#1].messageDesc": {
-      "pl": "Brak specjalnego efektu",
+      "pl": "Brak dodatkowych efektów",
       "kr_sha256": "fc5fef8c0af43a89352b821c8a3984969506af4bd7bf50ace187d2ef5b100c6c",
-      "en_sha256": "98a29013d5ae2adb9b2b20bb6bcbb3c547d0130cbd8baf5cec3b391eccd39c63",
-      "origin": "ai"
+      "en_sha256": "98a29013d5ae2adb9b2b20bb6bcbb3c547d0130cbd8baf5cec3b391eccd39c63"
     },
     "dataList[id=971083].options[#1].result[#0]": {
-      "pl": "Nie ma potrzeby płacić z własnej kieszeni za coś tak podejrzanego.\n\nRuszyliśmy dalej.",
+      "pl": "Po co inwestować w coś podejrzanego?\n\nRuszyliśmy dalej.",
       "kr_sha256": "010a0d631f656c98aae950bd39b9f6fbeb51e7fbc1c34bf6d995aaa179fa0fa8",
-      "en_sha256": "b3dce99b0ed95bf6428d03b9b3e83fd4fad85599913754f174a692ef791f17a3",
-      "origin": "ai"
+      "en_sha256": "b3dce99b0ed95bf6428d03b9b3e83fd4fad85599913754f174a692ef791f17a3"
     },
     "dataList[id=971084].desc": {
-      "pl": "„Patrzcie! Samotny wojownik walczy z hordą Bloodbagów!”\n\nGrzesznicy przypatrywali się komuś w mundurze W Corp.\n\nWydawał się całkiem zdolny, lecz sama liczba Bloodbagów miała go zaraz przytłoczyć.\n\n<Musimy pomóc—>\n\nLecz przerwano mi przez inną hordę Bloodbagów, która wylała się do tego wagonu, otaczając nas.\n\n„Szlag... gotowi do walki!”\n\n„A-a ale co z tamtym wojownikiem?!”\n\n„Cóż—”",
+      "pl": "“Baczcie! Oto ktoś w pojedynkę bije się z Bukłakami Krwi!”\n\nTam, gdzie patrzyli Grzesznicy, stał ktoś w mundurze W Corp.\n\nWyglądał na wprawnego, ale Bukłaków Krwi było tyle, że lada chwila mógł paść.\n\n<Trzeba mu pomóc…>\n\nZanim skończyłem, wysypały się kolejne Bukłaki Krwi, które nas dostrzegły, i otoczyły nas.\n\n“Kh… Do walki!”\n\n“A-ale cóż z owym śmiałkiem?!”\n\n“To…”",
       "kr_sha256": "5b7279ba0417dc42bdeb213b6bf8847b9cd06e819c1e041cbd07804a05edb455",
-      "en_sha256": "4ea1b897e1f722607118a68702e017219184a5de146dbe3b9a5361a2a957e5fb",
-      "origin": "ai"
+      "en_sha256": "4ea1b897e1f722607118a68702e017219184a5de146dbe3b9a5361a2a957e5fb"
     },
     "dataList[id=971084].name": {
-      "pl": "Agent oczyszczania W Corp. toczy walkę z grupą Bloodbagów.",
+      "pl": "Agent porządkowy W Corp. walczący z Bukłakami Krwi",
       "kr_sha256": "553d3b185293d601ae79a8c5d9e66469d4cd0703af4c10907e2dc714603b11ab",
-      "en_sha256": "f7b11edceb5bcce5b4a4d4efd2730b2b1c992c37c46bd5ced2cfd791bae6e3ec",
-      "origin": "ai"
+      "en_sha256": "f7b11edceb5bcce5b4a4d4efd2730b2b1c992c37c46bd5ced2cfd791bae6e3ec"
     },
     "dataList[id=971084].options[#0].message": {
-      "pl": "Pożyczamy mu Sztylet Wymiarowy Typu E",
+      "pl": "Pożyczyć mu Sztylet Wymiarowy Typu E.",
       "kr_sha256": "8fa6778fe596606bfa8cbc903f9ba03093be054bbd4e1e82cc2ee2c0aee6cfaf",
-      "en_sha256": "cf9a3f14305ef9d5271a4fd7cc3ee97e16d27d59b35eed42e1c0e0c12a32e83e",
-      "origin": "ai"
+      "en_sha256": "cf9a3f14305ef9d5271a4fd7cc3ee97e16d27d59b35eed42e1c0e0c12a32e83e"
     },
     "dataList[id=971084].options[#0].messageDesc": {
       "pl": "Po wyborze otrzymujesz E.G.O Gift (Ładunek)",
       "kr_sha256": "8b474a998ab9b0cad442f2437d9bf10e9f84c3b00295b27741357f36f6056099",
-      "en_sha256": "79df51c7b108500eccca1247f833600e179c845fe2c2ceed2a8d0853719b5f72",
-      "origin": "ai"
+      "en_sha256": "79df51c7b108500eccca1247f833600e179c845fe2c2ceed2a8d0853719b5f72"
     },
     "dataList[id=971084].options[#0].result[#0]": {
-      "pl": "„Chociażby to pomoże...!”\n\nRzuciliśmy sztylet w stronę agenta W Corp...\n\n... i trafił Bloodbaga prosto w tył głowy, tuż gdy miał zagłębić w niego zęby. Szybko wyciągnął sztylet i zaczął nim się bronić.\n\nGdy skończyliśmy porządki, podziękował nam i oddał sztylet.\n\n„Dziękuję za interwencję! Jeszcze sekunda i ja też przemieniłbym się w jednego z tych potwo—”\n\nPrzerażony agent uciął sobie słowa i odwrócił się od mrocznej myśli.\n\n„Wycofuję się. Weźcie to—nie wiele, ale mam nadzieję, że pomoże.”",
+      "pl": "“Chociaż to…!”\n\nRzuciłem sztylet w stronę pracownika W Corp.\n\nOstrze wbiło się prosto w potylicę Bukłaka Krwi, który właśnie rozdziawiał paszczę; pracownik wyrwał sztylet i zaczął nim wywijać.\n\nGdy obie strony uprzątnęły swoje, podziękował nam i oddał sztylet.\n\n“Dziękuję za pomoc! Jeszcze chwila i sam zmieniłbym się w takiego potwo…”\n\nPewnie wyobraził sobie coś okropnego, bo urywa w pół słowa i zmienia temat.\n\n“Ach, ja się teraz wycofuję. To niewiele, ale… proszę, weźcie chociaż to.",
       "kr_sha256": "83be09ab3d998c5a4feaed14271ba05bb840d23aa1e5b1f77d5039dbeb084e09",
-      "en_sha256": "fe308a25b04284bc89a31d5a3875c7410b0f4ff23fc3f21f45e83165f814d187",
-      "origin": "ai"
+      "en_sha256": "fe308a25b04284bc89a31d5a3875c7410b0f4ff23fc3f21f45e83165f814d187"
     },
     "dataList[id=971084].options[#1].message": {
-      "pl": "Wysyłamy Grzesznika, by pomógł agentowi W Corp.",
+      "pl": "Wysłać Grzesznika na pomoc agentowi porządkowemu W Corp.",
       "kr_sha256": "3757071de16bcf905082d96380a9e8c20ecf1da28f4f8d32324827e9faf9bbe9",
-      "en_sha256": "02880e26522e9021a510b3f1e11c081f49f76db5cc814f5b66ad38897c2e2f14",
-      "origin": "ai"
+      "en_sha256": "02880e26522e9021a510b3f1e11c081f49f76db5cc814f5b66ad38897c2e2f14"
     },
     "dataList[id=971084].options[#1].messageDesc": {
       "pl": "Test z ułatwieniem (Zazdrość · Gniew). Sukces: otrzymujesz E.G.O Gift (Ładunek)",
       "kr_sha256": "8cf65ede3c5f9abfe6b86d4dd5b655d726748a3d04eea6e35a141b294e258930",
-      "en_sha256": "2b2ce06d2a329aa3dd6d2e7c7996548bc1f49a67f939ad61babbba46b7a7e82f",
-      "origin": "ai"
+      "en_sha256": "2b2ce06d2a329aa3dd6d2e7c7996548bc1f49a67f939ad61babbba46b7a7e82f"
     },
     "dataList[id=971084].options[#2].message": {
-      "pl": "Nie wysyłamy nikogo.",
+      "pl": "Nie wysyłać Grzesznika.",
       "kr_sha256": "f0855974909859532b66d233e76be780b01a7a5783a4731709849a8c002bea35",
-      "en_sha256": "a3d0f3a11b0cae7ad052ae841c1eef1194062aa946d4467c5596654eac0ed12e",
-      "origin": "ai"
+      "en_sha256": "a3d0f3a11b0cae7ad052ae841c1eef1194062aa946d4467c5596654eac0ed12e"
     },
     "dataList[id=971084].options[#2].messageDesc": {
-      "pl": "Wszyscy sojusznicy tracą Poczytalność",
+      "pl": "Poczytalność wszystkich sojuszników spada.",
       "kr_sha256": "5fc9b83c07281485eb68dbcff122633937844f0344988106483eb1d0f12bf2fd",
-      "en_sha256": "aaa0858256282e992f0baea97c326711db09b4d59513380ba85da5d63172d6b6",
-      "origin": "ai"
+      "en_sha256": "aaa0858256282e992f0baea97c326711db09b4d59513380ba85da5d63172d6b6"
     },
     "dataList[id=971084].options[#2].result[#0]": {
-      "pl": "Mając własną porcję Bloodbagów do załatwienia, postanowiliśmy najpierw ratować samych siebie.\n\nSzybko agent W Corp. został pochłonięty przez bezlitosną plagę Bloodbagów.\n\nSłyszeliśmy jego rozdzierające krzyki przez tę trąbę, błagające kogokolwiek o ratunek, lecz... było za późno, byśmy mogli cokolwiek zrobić.",
+      "pl": "Najpierw trzeba było rozprawić się z Bukłakami Krwi przed nami, więc postanowiliśmy nie pomagać pracownikowi W Corp.\n\nNiedługo potem zniknął, pogrzebany w zajadłej ciżbie Bukłaków Krwi.\n\nPrzez szczeliny dobiegały krzyki i błagania o ratunek, ale… nie mogliśmy już nic dla niego zrobić.",
       "kr_sha256": "83af279475782ffe1009a566ed84fdc84f0717e004ef4b79d19d82ec291f189d",
-      "en_sha256": "102329a088edfcb79eb725cd157e5982ca4923ec1097ca70a15919e91bdd37ad",
-      "origin": "ai"
+      "en_sha256": "102329a088edfcb79eb725cd157e5982ca4923ec1097ca70a15919e91bdd37ad"
     }
   }
 }

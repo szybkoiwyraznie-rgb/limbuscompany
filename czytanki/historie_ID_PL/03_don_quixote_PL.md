@@ -85,55 +85,55 @@ Kto wie, może dziecko po prostu chciało wierzyć tylko w to, w co chciało wie
 
 ## Dyrektor Południowej Sekcji 5 Stowarzyszenia Cinq: historia Don Quixote
 
-**Don Quixote** (*Cinq Section 5 Director*): Ah! Please, come thee hither!
-The child strode through the alley, excitement clear in her eyes. Following closely behind her was a woman with a small notepad in her hands.
-**Interviewer** (*???*): W-wait... But the purpose of this interview was to learn about the kind of jobs that the Cinq Association would take?
-**Don Quixote:** Thou art learning, at this very moment!
-**Interviewer:** No, we're just taking a stroll through the alleys...
-The woman, fidgeting with the notepad, was growing increasingly and visibly disappointed.
-When she landed this interview, she was excited at the prospect of learning more of the Cinq Association's work environment, which has remained rather obscure until now...
-And here she was, tagging along to this director's leisurely afternoon stroll about the alleyways.
-**Don Quixote:** Tsk tsk, thou art yet to understand!
-Yet the child's nonchalance was unrelenting, as she grinned and wagged her index finger at the woman.
-**Don Quixote:** I ask thee! What dost thou think the primary function of the Cinq Association is?
-**Interviewer:** Well... it's a dueling association, isn't it?
-**Interviewer:** You fight duels in your clients' stead... and stuff like that, right?
-**Don Quixote:** Ha ha! Forsooth, thou art indeed yet to understand!
-**Interviewer:** ...You're not about to tell me that you seek out evildoers to duel them in the name of justice, are you?
-**Interviewer:** It's not like you guys are pretending to be 'bringers of justice' or anything like that. There were reports claiming that you had some odd delusions of grandeur, but that'd be preposterous.
-**Interviewer:** I mean, you couldn't possibly have gotten so far in this industry with such a childish philosophy, right?
-**Don Quixote:** Ahem! Khm...
-She coughed as though the interviewer had touched upon a sensitive subject, but responded confidently.
-**Don Quixote:** Patently not... of course. I must say, mine motivation was something of a more practical nature.
-As they walked out of the alleyway...
-Two people, surrounded by a large crowd and appearing ready to throw down, came into view.
-**Interviewer:** What is this...? Was there a request?
-**Don Quixote:** Nay! I have relayed what request there was to other members of the Association.
-**Interviewer:** Then what is...
-**Don Quixote:** Dost thou see now? 'Tis too commonplace an occurrence, kerfuffles such as this, in these alleys.
-**Don Quixote:** Thus~
-**Fight Spectator** (*???*): I-it's the Cinq Association!
-**Bullied Citizen** (*???*): O-oh boy, am I glad to have one of you here! Lemme request you to duel in my stead!
-**Agitated Citizen** (*???*): Wha- Oh, you cheeky little... M-me, too!
-**Don Quixote:** Now now, calm thyselves! Now explain-what hath transpired here?
-Hearing what the two had to say, the child took off one of her gloves...
-**Don Quixote:** Ahem. Then mine client has been decided!
-And hurled it at the one standing opposite of her.
-**Don Quixote:** There are rules and etiquette to proposing a proper duel!
-**Don Quixote:** I cannot forgive thee, knave, thou who holler with nary a care for such things!
-**Agitated Citizen:** Agh... You son of a...
-**Don Quixote:** Alas, I must wonder what part of this noble duel request irks thee so.
-**Don Quixote:** Now step aside, dear interviewer!
-The child drew her sword from the waist and readied herself.
+**Don Quixote** (*Cinq Section 5 Director*): Nuże! Tędy, prędko, chodźże!
+Dziecko z rozpromienioną miną wysforowało się naprzód zaułkiem. Tuż za nim szła osoba z małym notesem w ręku.
+**Interviewer** (*???*): Z-zaraz… Ten wywiad miał przecież pokazać, czym zajmuje się Stowarzyszenie Cinq?
+**Don Quixote:** Azaliż nie pokazuje? Właśnie teraz!
+**Interviewer:** Nie, teraz to my tylko spacerujemy po zaułkach…
+Osoba mnąca notes robiła coraz bardziej nadąsaną minę.
+Jeszcze przy umawianiu wywiadu liczyła, że pozna mało znane od kulis warunki pracy w Stowarzyszeniu Cinq, ale…
+…pani dyrektor od pół godziny tylko kluczyła po zaułkach.
+**Don Quixote:** Tsk, tsk… Niewiele ty wiesz, jak widzę!
+Ale dziecko nic sobie z tego nie robiło, tylko kiwało palcem wskazującym i się uśmiechało.
+**Don Quixote:** Pytam przeto! Cóż według ciebie jest główną powinnością Cinq?
+**Interviewer:** No… Cinq to przecież stowarzyszenie pojedynkowe.
+**Interviewer:** Stajecie do pojedynków w zastępstwie klientów… i tak dalej, prawda?
+**Don Quixote:** Ha, ha, a widzisz! Wszak nic nie wiesz!
+**Interviewer:** …Chyba nie powie mi pani, że chodzicie szukać złoczyńców i wyzywać ich na pojedynki?
+**Interviewer:** Jacy tam z was apostołowie sprawiedliwości… Były sygnały, że pani dyrektor ma takie urojenia, ale nikt nie brał ich na poważnie.
+**Interviewer:** Z takim dziecinnym podejściem jak niby można by dojść do stanowiska dyrektora, prawda?
+**Don Quixote:** Ekhm! Khm, khm…
+Zdawało się, że trafiono w czuły punkt, ale dziecko nie dało tego po sobie poznać.
+**Don Quixote:** Rzecz jasna… nie o to chodzi. Rzekłabym raczej, że powód jest nieco bardziej praktyczny.
+Z tymi słowami zaułek został za plecami…
+…a w hałaśliwym tłumie rzuciły się w oczy dwie osoby, które lada chwila miały skoczyć sobie do gardeł.
+**Interviewer:** Co to…? Przyszło zlecenie?
+**Don Quixote:** Nie! Zlecenie przekazałam innym członkom Stowarzyszenia.
+**Interviewer:** To w takim razie…
+**Don Quixote:** Pojmujesz? W takich zaułkach o zwadę i bijatykę aż nazbyt łatwo.
+**Don Quixote:** A skoro tak~
+**Fight Spectator** (*???*): C-Cinq! Stowarzyszenie Cinq!
+**Bullied Citizen** (*???*): W-w samą porę! Tutaj! Ja zlecam pojedynek w zastępstwie!
+**Agitated Citizen** (*???*): Ej, ty gnoju… J-ja też!
+**Don Quixote:** No, no~ Spokojnie, mości państwo! Posłuchajmyż, cóż tu zaszło?
+Dziecko wysłuchało obu stron, po czym zdjęło rękawicę…
+**Don Quixote:** Hm, hm. Wiem już, z kim zawrę umowę!
+…i z rozmachem cisnęło nią w tego, kto stał naprzeciwko.
+**Don Quixote:** I zlecenie pojedynku ma swoje procedury i etykietę!
+**Don Quixote:** Kto się pcha bez ładu i jeno gardło zdziera, temu przebaczyć nie mogę!
+**Agitated Citizen:** Kh… ty… psi…
+**Don Quixote:** Doprawdy. Czemuż to szlachetne wyzwanie zawsze przyjmuje się w takim gniewie?
+**Don Quixote:** Ach, ty, od wywiadu! Odstąp no nieco!
+Dziecko dobyło miecza zza pasa i przyjęło postawę,
 **Don Quixote:** Allez!
-The duel ended swiftly, with the defeat of the one that had been slapped by the glove.
-**Interviewer:** Amazing... Such haste!
-**Don Quixote:** This was naught to be amazed about. Ah, Make thy payment for the request to this address.
-The child handed a card to the profusely bowing client before returning to the interviewer.
-**Don Quixote:** Heroes fighting in the name of justice... Indeed, such a notion may appear childish in the City.
-**Don Quixote:** If performed in the form of "business" such as this, however, they consider it a real result worth counting.
-**Don Quixote:** And that is my compromise. What say you, is it still a childish delusion?
-With that, she smiled radiantly.
+…a wkrótce pojedynek skończył się porażką tego, kto oberwał rękawicą.
+**Interviewer:** Niesamowite… Tak błyskawicznie?
+**Don Quixote:** Nie ma się czym zachwycać. Ach, a należność za zlecenie uiść pod tym adresem.
+Dziecko wręczyło wizytówkę klientowi, który kłaniał się raz po raz, i wróciło do osoby z notesem.
+**Don Quixote:** Apostoł sprawiedliwości… W Mieście może i uchodzi to za dziecinadę.
+**Don Quixote:** Lecz jeśli robi się to jako “pracę”, w ten oto sposób, wliczają to do wyników.
+**Don Quixote:** Taki to mój kompromis. I cóż, wciąż dziecinne?
+Z rześkim uśmiechem na twarzy.
 
 ## Młodsza Siostra Środkowego: historia Don Quixote — Młodsza Siostra Środkowego Palca
 
@@ -1168,7 +1168,7 @@ Ah yes, of course. *That* child would say...
 | 10302 | Agent porządkowy 3. poziomu W Corp.: historia Don Quixote | PL |
 | 10303 | Dyrektor Południowej Sekcji 5 Stowarzyszenia Shi: historia Don Quixote | PL |
 | 10304 | Średni Młot N Corp.: historia Don Quixote | PL |
-| 10305 | Dyrektor Południowej Sekcji 5 Stowarzyszenia Cinq: historia Don Quixote | EN (fallback) |
+| 10305 | Dyrektor Południowej Sekcji 5 Stowarzyszenia Cinq: historia Don Quixote | PL |
 | 10306 | Młodsza Siostra Środkowego: historia Don Quixote | EN (fallback) |
 | 10307 | Lobotomy E.G.O::Latarnia: historia Don Quixote | EN (fallback) |
 | 10308 | Salsu Rodu Ostrza: historia Don Quixote | EN (fallback) |

@@ -1075,57 +1075,59 @@ przy 20+ Poczytalności, zyskuje 1 Wzrost Mocy Ataku i 1 Wzrost Mocy Obrony na p
 
 *Opis przy wcześniejszym spotkaniu: Silniejszy? Serio?, Jestem mocarny! Naprawdę?.*
 
-**Wydarzenie · Podejrzanie Błyszczący Automat** (piętro 2, sektor 2; ścieżka 2 z 2) — *Sala pstrokatych automatów*
+**Wydarzenie · Podejrzanie błyszczący automat** (piętro 2, sektor 2; ścieżka 2 z 2) — *Sala pstrokatych automatów*
 
-W samym środku fabryki znajdujesz automat z wielkimi przyciskami.
+*Zapowiedź:* Czym jest subDesc?
 
-Kolorowe i efektowne…  
-Czujesz silną pokusę, by je przycisnąć.
+Pośrodku fabryki stoi automat z wielkimi przyciskami.
 
-Który przyciśniesz?
+Kolorowe, uroczo wyglądające przyciski…  
+Mam wrażenie, że po prostu muszę je wcisnąć.
 
-**Wybór 1:** Przyciskamy czerwony przycisk z ikoną pięści.
+Który przycisk nacisnąć?
 
-"Gratulacje! Gratulacje!"
+**Wybór 1:** Nacisnąć czerwony przycisk z pięścią.
 
-Coś z hukiem sturlało się w dół zsuwu.
+“Gratulacje! Gratulacje!”
 
-Wygląda to na zabawkową pięść.
+Coś z grzechotem spadło do podajnika.
 
-**Wybór 2:** Przyciskamy żółty przycisk z ikoną stopy.
+To chyba zabawkowa pięść.
 
-"Gratulacje! Gratulacje!"
+**Wybór 2:** Nacisnąć żółty przycisk ze stopą.
 
-Coś z hukiem sturlało się w dół zsuwu.
+“Gratulacje! Gratulacje!”
 
-Wygląda to na zabawkową stopę.
+Coś z grzechotem spadło do podajnika.
 
-**Wybór 3:** Przyciskamy zielony przycisk z ikoną serca.
+To chyba zabawkowa stopa.
 
-"Gratulacje! Gratulacje!"
+**Wybór 3:** Nacisnąć zielony przycisk z serduszkiem.
 
-Coś z hukiem sturlało się w dół zsuwu.
+“Gratulacje! Gratulacje!”
 
-Wygląda to na zabawkową śrubę.
+Coś z grzechotem spadło do podajnika.
 
-**Wybór 4:** Przyciskamy wszystkie przyciski naraz.
+To chyba zabawkowa śruba.
 
-"Błąd! Błąd!"
+**Wybór 4:** Nacisnąć po kolei każdy przycisk.
 
-Automat nagle zaczął się gwałtownie trząść.
+“Błąd! Błąd!”
 
-"T-to czemu ta rzecz się tak zachowuje?"
+Automat nagle zaczął się głośno trząść.
 
-"Haa, więc nie należy być chciw—"
+“C-co mu się stało?”
 
-Nim Grzesznik zdążył skończyć, maszyna wybuchła, ciskając w powietrze roje części zabawek.
+“Haa, przecież mówiłam, żeby nie być takim chci…”
 
-**Wybór 5:** Nie przyciskamy niczego.
+Nim te słowa wybrzmiały do końca, maszyna wybuchła, wypluwając chmarę zabawkowych części.
 
-Tego rodzaju dziwne impulsy należy odrzucać.  
-Mieszać się z nieznanym to na pewno zły pomysł.
+**Wybór 5:** Nie naciskać żadnego przycisku.
 
-Bez podjęcia jakiejkolwiek czynności oddalasz się od automatu.
+Trzeba się oprzeć tej dziwnej aurze.  
+Majstrowanie przy czymś nieznanym nie wyjdzie nam na dobre.
+
+Odszedłem od automatu, niczego nie dotykając.
 
 **Spotkanie 12 · Walka z bossem** (piętro 2, sektor 3) — *Montownia podzespołów*
 
@@ -1150,214 +1152,212 @@ Bez podjęcia jakiejkolwiek czynności oddalasz się od automatu.
 
 *Zapowiedź pojawia się w walce, zanim wydarzenie się zacznie.*
 
-**Punkt wyboru 1**
+**Punkt wyboru 1** — Wzmocniony człowiek: wybór 1
 
-*Zapowiedź:* Pokonaliśmy wroga, a on znów wstaje. Co się dzieje?
+*Zapowiedź:* Powaliliśmy drania, a on znów wstał. Jak to możliwe?
 
-Czemu ci cyborgi wciąż odradzają się?  
-Grzesznicy szepczeli.
+Dlaczego wzmocnieni ludzie wciąż wstają z martwych?  
+Grzesznicy szeptali między sobą.
 
-"Możliwość, że te istoty wcale nie żyją.  
-Wtedy nie mogłyby też umierać."
+“Być może nie są oni żywi.  
+A skoro tak, nie mogą też umrzeć.”
 
-"Nie, nie robiemy tu z tego filozofii."
+“Nie, przecież nie chodzi o rozważania filozoficzne.”
 
-"Hmm~ Według mnie, to jak odbudowywanie muru z cegieł."
+“Hmm~ Mnie to wygląda, jakby rozwalony mur sam się z powrotem układał z cegieł.”
 
-"... Chyba słyszę coś z tej fabryki z tyłu."
+“…Chyba coś słychać z fabryki z tyłu.”
 
-Grupa skierowała wzrok ku fabryce za cyborgami.  
-Z miejsca, które do tej pory było ciche, dobiegał brzęk metalu.
+Na słowa ostatniego Grzesznika wszyscy spojrzeli ponad wzmocnionych ludzi.  
+Z fabryki, z której przed chwilą nie dochodził żaden dźwięk, dobiegał szczęk żelaza.
 
-Zbadamy tę podejrzaną fabrykę?
+Może zbadać tę podejrzaną fabrykę?
 
-**Wybór 1:** Badamy fabrykę.
+**Wybór 1:** Zbadać fabrykę.
 
-Zdecydowano sprawdzić fabrykę.  
-Lecz, dla bezpieczeństwa, najpierw trzeba coś zrobić z cyborgami.
+Postanowiliśmy zbadać fabrykę.  
+Ale przejść obok wzmocnionych ludzi, ot tak ich ignorując, to chyba zbyt niebezpieczne.
 
-Chyba zdołamy zyskać czas, by przejść, unieszkodliwiając największego?
+Może jeśli unieszkodliwimy największego z nich, zrobi się luka, przez którą się prześlizgniemy?
 
-**Wybór 2:** Nie wolno wchodzić w nieznane niebezpieczeństwa. Walczymy z nimi dalej.
+**Wybór 2:** Nie pójdziemy w niebezpieczne miejsce. Walczymy dalej.
 
-"Czy naprawdę trzeba wciskać się w takie miejsce?"
+“Naprawdę musimy się pchać w takie miejsce?”
 
-Jeden z Grzeszników powiedział prosto.  
+burknął jeden z Grzeszników.  
 Ma rację. Nie ma potrzeby ryzykować.
 
-Jeśli będą się odradzać, po prostu będziemy ich pobijać, aż przestaną.
+Skoro ciągle wstają z martwych, wystarczy ich bić, aż już nie wstaną.
 
-**Punkt wyboru 2**
+**Punkt wyboru 2** — Wzmocniony człowiek: wybór 2
 
-*Zapowiedź:* Celowaj w największego!
+*Zapowiedź:* Celujcie w największego!
 
-Zgodnie z planem, unieszkodliwiwszy największego cyborga, zdążyliśmy do fabryki.
+Zgodnie z planem unieszkodliwiliśmy największego wzmocnionego człowieka i zrobiła się luka.
 
-"Hę, to..."
+“C-co to za miejsce…”
 
-"Wygląda na jakąś fabrykę zabawek."
+“Wygląda na fabrykę zabawek.”
 
-Grzesznicy komentują ogromny mechanizm.
+Patrząc na olbrzymią maszynę, Grzesznicy rzucają po kilka słów.
 
-"Ah! Spójrzcie na tę osobliwość!"
+“Ach! Spójrzcie jeno na to!”
 
-Grzesznik wskazał panel sterowania z kilkoma przyciskami.
+Grzesznik wskazał pulpit sterowniczy z kilkoma przyciskami.
 
-\<CZY KOCHASZ MIASTO, W KTÓRYM ŻYJESZ?>
+\<Czy kochasz Miasto, w którym stoisz?>
 
-Co przycisnąć?
+Co nacisnąć?
 
 **Wybór 1:** Tak.
 
-Nieprawidłowe wejście.
+Nietypowe dane wejściowe.
 
-"Hę? Teraz nie mogę przycisnąć żadnego…"
+“Co jest? Żaden przycisk nie daje się wcisnąć…”
 
-Rozpoczynamy zatapianie obiektu. 3, 2…
+Rozpoczynam zasypywanie obiektu. 3, 2…
 
-"Uciekamy!!"
+“Do tyłu, biegiem!!”
 
-Po krótkim ostrzeżeniu fabryka eksplodowała z ogromnym hukiem.  
-Zdołano zatrzymać urządzenie, lecz Grzeszników też pochłonęła eksplozja.
+Maszyny ledwie zdążyły zawyć alarmem, a obiekt wyleciał w powietrze z potężnym hukiem.  
+Tak jak chcieliśmy, urządzenie stanęło, ale wybuch mocno poturbował Grzeszników.
 
-Wygląda na to, że najpierw trzeba stąd wydostać się, prawda?
+Najpierw trzeba się chyba stąd wydostać, prawda?
 
 **Wybór 2:** Nie.
 
-*Wynik 1:* Nieprawidłowe wejście.
+*Wynik 1:* Nietypowe dane wejściowe.
 
-"Hę? Teraz nie mogę przycisnąć żadnego…"
+“Co jest? Żaden przycisk nie daje się wcisnąć…”
 
-Rozpoczynamy zatapianie obiektu. 3, 2…
+Rozpoczynam zasypywanie obiektu. 3, 2…
 
-"Uciekamy!!"
+“Do tyłu, biegiem!!”
 
-Po krótkim ostrzeżeniu fabryka eksplodowała z ogromnym hukiem.  
-Zdołano zatrzymać urządzenie, lecz Grzeszników też pochłonęła eksplozja.
+Maszyny ledwie zdążyły zawyć alarmem, a obiekt wyleciał w powietrze z potężnym hukiem.  
+Tak jak chcieliśmy, urządzenie stanęło, ale wybuch mocno poturbował Grzeszników.
 
-Wygląda na to, że najpierw trzeba stąd wydostać się, prawda?
+Najpierw trzeba się chyba stąd wydostać, prawda?
 
-*Wynik 2:* Wykryto trzy wprowadzenia.  
-Protokół Awaryjny nr 3: Wyłączenie Obiektu.
+*Wynik 2:* Potwierdzono 3 wprowadzenia.  
+Procedura awaryjna nr 3: wstrzymanie pracy obiektu.
 
-"Wygląda na to, że się zatrzymał."
+“Chyba stanęło.”
 
-Maszyny przez chwilę wyły, po czym zamarły.  
-Od teraz cyborgi już się nie odradzą.
+Maszyny zazgrzytały przeciągle, po czym zamarły.  
+Od teraz wzmocnieni ludzie nie będą już wstawać z martwych.  
+Wyjdziemy z powrotem z fabryki?
 
-Wyjdźmy znowu z fabryki?
+**Punkt wyboru 3** — Wzmocniony człowiek: wybór 2 (tak)
 
-**Punkt wyboru 3**
+*Zapowiedź:* Tekst nieużywany
 
-Kontynuowanie wzmocnień.
+Kontynuuję wzmocnienie.
 
-Ty  
-musisz  
-stać się  
-silny.
+Musisz  
+nabrać  
+siły.
 
 Proszę kontynuować wprowadzanie.
 
-\<CZY KOCHASZ MIASTO, W KTÓRYM ŻYJESZ?>
+\<Czy kochasz Miasto, w którym stoisz?>
 
-Co przycisnąć?
-
-**Wybór 1:** Tak.
-
-Nieprawidłowe wejście.
-
-"Hę? Teraz nie mogę przycisnąć żadnego…"
-
-Rozpoczynamy zatapianie obiektu. 3, 2…
-
-"Uciekamy!!"
-
-Po krótkim ostrzeżeniu fabryka eksplodowała z ogromnym hukiem.  
-Zdołano zatrzymać urządzenie, lecz Grzeszników też pochłonęła eksplozja.
-
-Wygląda na to, że najpierw trzeba stąd wydostać się, prawda?
-
-**Wybór 2:** Nie.
-
-*Wynik 1:* Nieprawidłowe wejście.
-
-"Hę? Teraz nie mogę przycisnąć żadnego…"
-
-Rozpoczynamy zatapianie obiektu. 3, 2…
-
-"Uciekamy!!"
-
-Po krótkim ostrzeżeniu fabryka eksplodowała z ogromnym hukiem.  
-Zdołano zatrzymać urządzenie, lecz Grzeszników też pochłonęła eksplozja.
-
-Wygląda na to, że najpierw trzeba stąd wydostać się, prawda?
-
-*Wynik 2:* Wykryto trzy wprowadzenia.  
-Protokół Awaryjny nr 3: Wyłączenie Obiektu.
-
-"Wygląda na to, że się zatrzymał."
-
-Maszyny przez chwilę wyły, po czym zamarły.  
-Od teraz cyborgi już się nie odradzą.
-
-Wyjdźmy znowu z fabryki?
-
-**Punkt wyboru 4**
-
-Nieprawidłowe wejście.
-
-Ty  
-musisz  
-stać się  
-silny.
-
-Proszę wprowadzić odpowiedź ponownie.
-
-UWAGA: Przyciśnięcie przycisku trzykrotnie spowoduje wyłączenie obiektu.
-
-\<CZY KOCHASZ MIASTO, W KTÓRYM ŻYJESZ?>
-
-Co przycisnąć?
+Co nacisnąć?
 
 **Wybór 1:** Tak.
 
-Nieprawidłowe wejście.
+Nietypowe dane wejściowe.
 
-"Hę? Teraz nie mogę przycisnąć żadnego…"
+“Co jest? Żaden przycisk nie daje się wcisnąć…”
 
-Rozpoczynamy zatapianie obiektu. 3, 2…
+Rozpoczynam zasypywanie obiektu. 3, 2…
 
-"Uciekamy!!"
+“Do tyłu, biegiem!!”
 
-Po krótkim ostrzeżeniu fabryka eksplodowała z ogromnym hukiem.  
-Zdołano zatrzymać urządzenie, lecz Grzeszników też pochłonęła eksplozja.
+Maszyny ledwie zdążyły zawyć alarmem, a obiekt wyleciał w powietrze z potężnym hukiem.  
+Tak jak chcieliśmy, urządzenie stanęło, ale wybuch mocno poturbował Grzeszników.
 
-Wygląda na to, że najpierw trzeba stąd wydostać się, prawda?
+Najpierw trzeba się chyba stąd wydostać, prawda?
 
 **Wybór 2:** Nie.
 
-*Wynik 1:* Nieprawidłowe wejście.
+*Wynik 1:* Nietypowe dane wejściowe.
 
-"Hę? Teraz nie mogę przycisnąć żadnego…"
+“Co jest? Żaden przycisk nie daje się wcisnąć…”
 
-Rozpoczynamy zatapianie obiektu. 3, 2…
+Rozpoczynam zasypywanie obiektu. 3, 2…
 
-"Uciekamy!!"
+“Do tyłu, biegiem!!”
 
-Po krótkim ostrzeżeniu fabryka eksplodowała z ogromnym hukiem.  
-Zdołano zatrzymać urządzenie, lecz Grzeszników też pochłonęła eksplozja.
+Maszyny ledwie zdążyły zawyć alarmem, a obiekt wyleciał w powietrze z potężnym hukiem.  
+Tak jak chcieliśmy, urządzenie stanęło, ale wybuch mocno poturbował Grzeszników.
 
-Wygląda na to, że najpierw trzeba stąd wydostać się, prawda?
+Najpierw trzeba się chyba stąd wydostać, prawda?
 
-*Wynik 2:* Wykryto trzy wprowadzenia.  
-Protokół Awaryjny nr 3: Wyłączenie Obiektu.
+*Wynik 2:* Potwierdzono 3 wprowadzenia.  
+Procedura awaryjna nr 3: wstrzymanie pracy obiektu.
 
-"Wygląda na to, że się zatrzymał."
+“Chyba stanęło.”
 
-Maszyny przez chwilę wyły, po czym zamarły.  
-Od teraz cyborgi już się nie odradzą.
+Maszyny zazgrzytały przeciągle, po czym zamarły.  
+Od teraz wzmocnieni ludzie nie będą już wstawać z martwych.  
+Wyjdziemy z powrotem z fabryki?
 
-Wyjdźmy znowu z fabryki?
+**Punkt wyboru 4** — Wzmocniony człowiek: wybór 2 (nie)
+
+*Zapowiedź:* Tekst nieużywany
+
+Błędne dane wejściowe.
+
+Musisz  
+nabrać  
+siły.
+
+Proszę ponowić wprowadzanie.
+
+Uwaga! Trzykrotne naciśnięcie tego przycisku spowoduje wstrzymanie pracy obiektu.
+
+\<Czy kochasz Miasto, w którym stoisz?>
+
+Co nacisnąć?
+
+**Wybór 1:** Tak.
+
+Nietypowe dane wejściowe.
+
+“Co jest? Żaden przycisk nie daje się wcisnąć…”
+
+Rozpoczynam zasypywanie obiektu. 3, 2…
+
+“Do tyłu, biegiem!!”
+
+Maszyny ledwie zdążyły zawyć alarmem, a obiekt wyleciał w powietrze z potężnym hukiem.  
+Tak jak chcieliśmy, urządzenie stanęło, ale wybuch mocno poturbował Grzeszników.
+
+Najpierw trzeba się chyba stąd wydostać, prawda?
+
+**Wybór 2:** Nie.
+
+*Wynik 1:* Nietypowe dane wejściowe.
+
+“Co jest? Żaden przycisk nie daje się wcisnąć…”
+
+Rozpoczynam zasypywanie obiektu. 3, 2…
+
+“Do tyłu, biegiem!!”
+
+Maszyny ledwie zdążyły zawyć alarmem, a obiekt wyleciał w powietrze z potężnym hukiem. Tak jak chcieliśmy, urządzenie stanęło, ale wybuch mocno poturbował Grzeszników.
+
+Najpierw trzeba się chyba stąd wydostać, prawda?
+
+*Wynik 2:* Potwierdzono 3 wprowadzenia.  
+Procedura awaryjna nr 3: wstrzymanie pracy obiektu.
+
+“Chyba stanęło.”
+
+Maszyny zazgrzytały przeciągle, po czym zamarły.  
+Od teraz wzmocnieni ludzie nie będą już wstawać z martwych.  
+Wyjdziemy z powrotem z fabryki?
 
 **Części (anatomia):**
 
@@ -1413,33 +1413,35 @@ Wyjdźmy znowu z fabryki?
 
 - **Musisz stać się silny** — na początku tury zyskuje 2 Ochrony.
 
-**Wydarzenie · Ekscytująca Edukacja z Nadmiarem Przemocy!** (piętro 2, sektor 5) — *Sala wesołej ruletki*
+**Wydarzenie · Wesoła gierka, w której uczysz się przez bęcki!** (piętro 2, sektor 5) — *Sala wesołej ruletki*
 
-Wychodząc z zaułka, dostrzegasz cyborgów zgromadzonych wokół wielkiej ruletki.
+*Zapowiedź:* Czym jest subDesc?
 
-"O. Wysoce. Pobudzeni. Zdecydowanie. Zabawni."  
-"GA. RA. O. ŻYCIE. I. ŚMIER—CI!"
+Gdy wyszliśmy z korytarza, przed nami stała ogromna ruletka i gromada wzmocnionych ludzi.
 
-Zbliżają się, wykrzykując dziwnie zrytmizowane słowa.  
-Wygląda na to, że chcą, byśmy zagrali w ruletkę. Co robimy?
+“Ach. Jak. Wesoło. Jak. Radośnie.  
+The Game of Dea. th!”
 
-**Wybór 1:** Podejmujemy wyzwanie.
+Bez ustanku recytując słowa w niepojętym rytmie, zbliżają się do nas.  
+Chyba chcą zagrać w ruletkę. Co robić?
 
-"Wiesz, to ja się tu błyszczę!"
+**Wybór 1:** Podjąć wyzwanie.
 
-Rodya dźwięcznie ogłosiła, wysuwając się naprzód.  
-Na jej twarzy widać mieszaninę oczekiwania i podniecenia.
+“Gry to moja specjalność!”
 
-*Dalej: Ekscytująca Edukacja z Nadmiarem Przemocy! (ciąg dalszy poniżej).*
+Rodion triumfalnie wysunęła się naprzód.  
+Na jej twarzy malowało się dziwne wyczekiwanie i podniecenie.
 
-**Wybór 2:** Jaka gra! Miazżymy ich w walce.
+*Dalej: Wesoła gierka, w której uczysz się przez bęcki! (ciąg dalszy poniżej).*
 
-To nie jest czas na gry.  
-Po prostu rozprawimy się z tymi oszalałymi cyborgami i ruszymy dalej.
+**Wybór 2:** Jaka tam gra! Rozprawić się z nimi od razu.
 
-"…Cm."
+Nie czas na jakieś gry.  
+Rozprawmy się z tą bandą stukniętych wzmocnionych ludzi i idźmy dalej.
 
-Rodya mlaskała niezadowolona, lecz wiesz, że nie zawsze można spełnić każde życzenie każdego Grzesznika.
+“…Ech.”
+
+Słyszałem, jak Rodion z żalem cmoka, ale nie ma czasu, żeby każdego niańczyć.
 
 *Walka po tym wyborze:*
 
@@ -1447,87 +1449,87 @@ Rodya mlaskała niezadowolona, lecz wiesz, że nie zawsze można spełnić każd
 
 *Opis przy wcześniejszym spotkaniu: Silniejszy? Serio?, Jestem mocarny! Naprawdę?.*
 
-**Ekscytująca Edukacja z Nadmiarem Przemocy! — ciąg dalszy** *(po wyborze „Podejmujemy wyzwanie.”)*
+**Wesoła gierka, w której uczysz się przez bęcki! — ciąg dalszy** *(po wyborze „Podjąć wyzwanie.”)*
 
-"Lubić czerwony kolor! Lubić czerwony kolor! Lubić! Lubić!"
+“Czerwony lubię! Czerwony lubię! Lubię! Lubię!”
 
-Wzmocnieni krzyczeli w dziwnym rytmie.
+Gromada wzmocnionych ludzi wrzeszczy w dziwacznym rytmie.
 
-"Czerwona 4!!!"
+“Czerwone 4!!!”
 
-Jak tylko wykrzyczeli liczbę, mocno zakręcili ruletką.  
-A potem wciśnili Grzesznikowi w dłoń kulkę ruletki.
+Ledwie wykrzyczeli liczbę, z rozmachem zakręcili ruletką.  
+A potem wcisnęli jednemu z Grzeszników kulkę do ręki.
 
-*Wybór:* Chyba kulka musi trafić do czerwonego pola o liczbie wyższej niż 4.  
-Kto ma kręcić ruletką?
+*Wybór:* Kulka musi chyba wpaść na czerwone pole z liczbą wyższą niż 4.  
+Kto ma ją puścić?
 
-*Sukces:* "Przegrana! Porażka!! Ugh-ack!"
+*Sukces:* “Przegrana! Przegrana!! Aaagh!”
 
-"Ulepszony" krupier upadł, iskrząc i bucząc.  
-Nawet jego ostatnie konwulsje brzmiały rytmicznie.
+Wzmocniony krupier pada, sypiąc iskrami.  
+Nawet jego agonia zdaje się trzymać rytm.
 
-*Dalej: Ekscytująca Edukacja z Nadmiarem Przemocy! (ciąg dalszy poniżej).*
+*Dalej: Wesoła gierka, w której uczysz się przez bęcki! (ciąg dalszy poniżej).*
 
-*Porażka:* "Bita! Bita, bita!"
+*Porażka:* “Bęcki! Bęcki, bęcki!”
 
-Zaledwie kulka wpadła do innego pola, wzmocniony, który kręcił ruletką, trzasnął Grzesznika wielką ręką.
+Gdy tylko widać, że kulka wpadła gdzie indziej, krupier wali Grzesznika potężnym ramieniem.
 
-Próbowany Grzesznik osunął się na ziemię i gra nie mogła się dalej toczyć…
+Śmiałek pada jak długi i gry nie da się dalej prowadzić…
 
-**Ekscytująca Edukacja z Nadmiarem Przemocy! — ciąg dalszy** *(po sukcesie)*
+**Wesoła gierka, w której uczysz się przez bęcki! — ciąg dalszy** *(po sukcesie)*
 
-"Nie ma~ czasu~ na b. Ó. L!"
+“Na bo~lenie~ nie. ma. czasu!”
 
-Wzmocnieni chechocząc ponownie zakręcili ruletką.
+Wzmocnieni ludzie, rechocząc, znów kręcą ruletką.
 
-"Lubić żółty kolor! Lubić żółty kolor! Żółty! Żółty! Żółty!"
+“Żółty lubię! Żółty lubię! Żółty! Żółty! Żółty!”
 
-"Żółta 6!!!"
+“Żółte 6!!!”
 
-*Wybór:* Teraz kulka musi trafić do żółtego pola o liczbie wyższej niż 6.  
-Kto ma kręcić ruletką?
+*Wybór:* Tym razem kulka musi wpaść na żółte pole z liczbą wyższą niż 6.  
+Kto ma ją puścić?
 
-*Sukces:* "Wszystko przegrane! Znowu lipa!! A-aaa-argh!"
+*Sukces:* “Przegrana! Znowu przegrana!! Aaaagh!”
 
-"Ulepszony" krupier upadł, iskrząc i bucząc.
+Wzmocniony krupier pada, sypiąc iskrami.
 
-*Dalej: Ekscytująca Edukacja z Nadmiarem Przemocy! (ciąg dalszy poniżej).*
+*Dalej: Wesoła gierka, w której uczysz się przez bęcki! (ciąg dalszy poniżej).*
 
-*Porażka:* "Nadciąga pięść~! Gotów? Pędem-mędem-ledem!"
+*Porażka:* “Kuksaniec leci~ Szuu. Szu-szu-szu!”
 
-Wzmocniony, który kręcił ruletką, wymachnął wielką ręką i trzasnął Grzesznika.
+Krupier wali Grzesznika potężnym ramieniem.
 
-Próbowany Grzesznik osunął się na ziemię i gra nie mogła się dalej toczyć…
+Śmiałek pada jak długi i gry nie da się dalej prowadzić…
 
-**Ekscytująca Edukacja z Nadmiarem Przemocy! — ciąg dalszy** *(po sukcesie)*
+**Wesoła gierka, w której uczysz się przez bęcki! — ciąg dalszy** *(po sukcesie)*
 
-"Zabawy nie można odmówić! Ani. Odrobinę!"
+“Na zabawę nie. ma. mocnych!”
 
-Wzmocnieni, śpiewając, kręcą ruletką.
+Wzmocnieni ludzie śpiewają i kręcą ruletką.
 
-"Lubić niebieski kolor! Lubić niebieski kolor! Niebieski! Niebieski! Niebieski!"
+“Niebieski lubię! Niebieski lubię! Niebieski! Niebieski! Niebieski!”
 
-"Niebieska 8!!!"
+“Niebieskie 8!!!”
 
-*Wybór:* Teraz kulka musi trafić do niebieskiego pola o liczbie wyższej niż 8.  
-Kto ma kręcić ruletką?
+*Wybór:* Tym razem kulka musi wpaść na niebieskie pole z liczbą wyższą niż 8.  
+Kto ma ją puścić?
 
-*Sukces:* "Wszystko! Wszystko przepadło!! Diabli!"
+*Sukces:* “Wszystko przegrane! Wszystko!! Cholera!”
 
-"Ulepszony" krupier upadł, iskrząc i bucząc.
+Wzmocniony krupier pada, sypiąc iskrami.
 
-Wszyscy pozostali wzmocnieni rozpadli się razem z nim w tej samej chwili.  
-Czy wygraliśmy…?
+Razem z nim rozsypuje się cała gromada wzmocnionych ludzi.  
+Czyżby wygrana…?
 
-W hałdzie cynowego złomu coś się lśniło.  
-Podnieśliśmy to ostrożnie.
+Nagle dostrzegam wśród szczątków coś błyszczącego.  
+Ostrożnie to podnoszę.
 
-*Porażka:* "BACH!"
+*Porażka:* “Bęc!”
 
-Wzmocniony, który kręcił ruletką, wymachnął wielką ręką i trzasnął Grzesznika.
+Krupier wali Grzesznika potężnym ramieniem.
 
-"KONIEC GRY! Czas na nagrodę pocieszenia!"  
-Wzmocnieni cisnęli w nas coś, po czym gdzieś odeszli.
+“Koniec gry! Masz prezent!”  
+Gromada wzmocnionych ludzi rzuca nam coś i znika nie wiadomo dokąd.
 
 **Spotkanie 13 · Walka** (piętro 2, sektor 5) — *Agregaty awaryjne*
 
@@ -1537,11 +1539,11 @@ Wzmocnieni cisnęli w nas coś, po czym gdzieś odeszli.
 
 **Spotkanie 14 · Walka z Anomalią** (piętro 2, sektor 6; ścieżka 1 z 2) — *Testy bezpieczeństwa*
 
-- **Fala 1:** Silniejszy? Serio? ×1 (poz. 13); Jestem mocarny! Naprawdę? ×1 (poz. 13); Czarujące Czerwone Trzewiki ×2 (poz. 13)
+- **Fala 1:** Silniejszy? Serio? ×1 (poz. 13); Jestem mocarny! Naprawdę? ×1 (poz. 13); Czarujące Różowe Trzewiki ×2 (poz. 13)
 
 *Opis przy wcześniejszym spotkaniu: Silniejszy? Serio?, Jestem mocarny! Naprawdę?.*
 
-#### Czarujące Czerwone Trzewiki
+#### Czarujące Różowe Trzewiki
 
 *Wystąpienia w tej części: ×12 w 7 spotkaniach (poz. 13, 14, 15).*
 
@@ -1593,11 +1595,11 @@ Wzmocnieni cisnęli w nas coś, po czym gdzieś odeszli.
 
 **Spotkanie 15 · Walka z Anomalią** (piętro 2, sektor 6; ścieżka 2 z 2) — *Kontrola jakości*
 
-- **Fala 1:** Silniejszy? Serio? ×1 (poz. 13); Jestem mocarny! Naprawdę? ×1 (poz. 13); Czarujące Czerwone Trzewiki ×1 (poz. 13); Opętane Czerwone Trzewiki ×1 (poz. 13)
+- **Fala 1:** Silniejszy? Serio? ×1 (poz. 13); Jestem mocarny! Naprawdę? ×1 (poz. 13); Czarujące Różowe Trzewiki ×1 (poz. 13); Opętane Różowe Trzewiki ×1 (poz. 13)
 
-*Opis przy wcześniejszym spotkaniu: Silniejszy? Serio?, Jestem mocarny! Naprawdę?, Czarujące Czerwone Trzewiki.*
+*Opis przy wcześniejszym spotkaniu: Silniejszy? Serio?, Jestem mocarny! Naprawdę?, Czarujące Różowe Trzewiki.*
 
-#### Opętane Czerwone Trzewiki
+#### Opętane Różowe Trzewiki
 
 *Wystąpienia w tej części: ×11 w 7 spotkaniach (poz. 13, 14, 15).*
 
@@ -1649,9 +1651,9 @@ Wzmocnieni cisnęli w nas coś, po czym gdzieś odeszli.
 
 **Spotkanie 16 · Walka z Anomalią** (piętro 2, sektor 7; ścieżka 1 z 2) — *Obróbka końcowa*
 
-- **Fala 1:** Peccatulum Morositatis ×1 (poz. 13); Peccatulum Irae ×1 (poz. 13); Czarujące Czerwone Trzewiki ×1 (poz. 13); Opętane Czerwone Trzewiki ×1 (poz. 13)
+- **Fala 1:** Peccatulum Morositatis ×1 (poz. 13); Peccatulum Irae ×1 (poz. 13); Czarujące Różowe Trzewiki ×1 (poz. 13); Opętane Różowe Trzewiki ×1 (poz. 13)
 
-*Opis przy wcześniejszym spotkaniu: Peccatulum Irae, Czarujące Czerwone Trzewiki, Opętane Czerwone Trzewiki.*
+*Opis przy wcześniejszym spotkaniu: Peccatulum Irae, Czarujące Różowe Trzewiki, Opętane Różowe Trzewiki.*
 
 #### Peccatulum Morositatis
 
@@ -1694,15 +1696,15 @@ Wzmocnieni cisnęli w nas coś, po czym gdzieś odeszli.
 
 **Spotkanie 17 · Walka z Anomalią** (piętro 2, sektor 7; ścieżka 2 z 2) — *Składowisko Odpadów*
 
-- **Fala 1:** Czarujące Czerwone Trzewiki ×2 (poz. 13); Opętane Czerwone Trzewiki ×2 (poz. 13)
+- **Fala 1:** Czarujące Różowe Trzewiki ×2 (poz. 13); Opętane Różowe Trzewiki ×2 (poz. 13)
 
-*Opis przy wcześniejszym spotkaniu: Czarujące Czerwone Trzewiki, Opętane Czerwone Trzewiki.*
+*Opis przy wcześniejszym spotkaniu: Czarujące Różowe Trzewiki, Opętane Różowe Trzewiki.*
 
 **Spotkanie 18 · Walka z bossem** (piętro 2, sektor 9) — *Wysunięta baza*
 
-- **Fala 1:** Czarujące Czerwone Trzewiki ×2 (poz. 14); Opętane Czerwone Trzewiki ×1 (poz. 14); Stuk-puk? Tańcz! ×1 (poz. 14)
+- **Fala 1:** Czarujące Różowe Trzewiki ×2 (poz. 14); Opętane Różowe Trzewiki ×1 (poz. 14); Stuk-puk? Tańcz! ×1 (poz. 14)
 
-*Opis przy wcześniejszym spotkaniu: Czarujące Czerwone Trzewiki, Opętane Czerwone Trzewiki.*
+*Opis przy wcześniejszym spotkaniu: Czarujące Różowe Trzewiki, Opętane Różowe Trzewiki.*
 
 #### Stuk-puk? Tańcz!
 
@@ -1721,63 +1723,63 @@ Wzmocnieni cisnęli w nas coś, po czym gdzieś odeszli.
 
 *Zapowiedź pojawia się w walce, zanim wydarzenie się zacznie.*
 
-**Punkt wyboru 1**
+**Punkt wyboru 1** — Różowe Trzewiki: wybór 1
 
-*Zapowiedź:* Pasy różowych wstążek dryfują w naszą stronę.
+*Zapowiedź:* Różowe wstążki unoszą się i płyną w naszą stronę.
 
-Pośród trzepoczących wstążek przemyka głos.
+Między powiewającymi wstążkami przemyka głos.
 
-"Czego pragniesz?"
+“Czego pragniesz?”
 
-"Załóż mnie."
+“Włóż mnie.”
 
-"Zaniosę cię, dokąkolwiek zechcesz."
+“Zaniosę cię, dokąd zechcesz.”
 
-Sugestie są niesamowicie podejrzane, lecz z jakiegoś powodu Grzesznicy trudzą się z decyzją.
+Jak tego nie słuchać, brzmi to podejrzanie, ale Grzesznicy z jakiegoś powodu nie potrafią się zdecydować.
 
-Co odpowiemy?
+Co zatem zrobić?
 
-**Wybór 1:** Zakładamy różowe pantofle,
+**Wybór 1:** Włożyć różowe trzewiki.
 
-"Ah... Nieźle."
+“Ach… Jak dobrze.”
 
-"Dotyk jest gładziutki."
+“Takie gładziutkie.”
 
-Grzesznicy wypowiadali słowa zachwytu.  
-Te wstążki przemieniły się w błyszczące pary różowych pantofli.
+Grzesznicy jeden po drugim wzdychali z zachwytem.  
+Wstążki w mgnieniu oka zmieniły się w lśniące różowe trzewiki.
 
-Teraz każdy zdoła pójść, dokąd zechce.
+Teraz wszyscy będą mogli pójść, dokąd zapragną.
 
-Chyba.
+Prawdopodobnie.
 
 **Wybór 2:** Odmówić.
 
-*Dalej: ciąg dalszy poniżej.*
+*Dalej: Różowe Trzewiki: wybór 2 (ciąg dalszy poniżej).*
 
-**Ciąg dalszy wydarzenia** *(po wyborze „Odmówić.”)*
+**Różowe Trzewiki: wybór 2 — ciąg dalszy** *(po wyborze „Odmówić.”)*
 
-Węzeł zawiązany pragnieniami musi zostać rozpleciony.
+Trzeba rozsupłać węzeł splątany z żądz.
 
-*Wybór:* Kto rozplącze węzeł?
+*Wybór:* Kto zdoła rozsupłać węzeł?
 
-*Sukces:* "Aargh…"
+*Sukces:* ‘Aaach…’
 
-"Moja głowa wali."
+‘Głowa mi pęka.’
 
-"Mmh… Dopiero zaczynało być dobrze."
+‘Uch… a było tak przyjemnie.’
 
-Wstążki wiążące zespół rozpadły się i rozpłynęły.
+Wstążki, które oplatały wszystkich, rozpierzchły się i zniknęły, jakby się rozpuściły.
 
-"Wolność! Wolność!"
+‘Wolność! Wolność!’
 
-Obce głosy docierają do uszu, ale na razie trzeba pomóc Grzesznikom ochłonąć.
+Skądś chyba dobiega nieznajomy głos, ale najpierw trzeba zająć się Grzesznikami.
 
-*Porażka:* Różowe wstążki ostatecznie opłatały wszystkich.  
-Nie można znaleźć siły, by stawiać opór, ani nawet myśleć.
+*Porażka:* Różowe wstążki w końcu oplotły wszystkich.  
+Chyba nie da się już ani myśleć, ani stawiać oporu.
 
-Wygląda na to…
+Pewnie…
 
-Że już na zawsze nie uda się stąd uciec.
+nie uda się z nich wyrwać już nigdy.
 
 **Części (anatomia):**
 
@@ -1978,18 +1980,18 @@ Walki z Anomaliami tego rozdziału wg danych gry — numer to porządek spotkani
 
 ### Spotkanie 16
 
-- **Fala 1:** Czarujące Czerwone Trzewiki ×2 (poz. 13); Opętane Czerwone Trzewiki ×2 (poz. 13)
+- **Fala 1:** Czarujące Różowe Trzewiki ×2 (poz. 13); Opętane Różowe Trzewiki ×2 (poz. 13)
 
-*Opis przy wcześniejszym spotkaniu: Czarujące Czerwone Trzewiki, Opętane Czerwone Trzewiki.*
+*Opis przy wcześniejszym spotkaniu: Czarujące Różowe Trzewiki, Opętane Różowe Trzewiki.*
 
 ### Spotkanie 17
 
-- **Fala 1:** Peccatulum Pigritiae ×1 (poz. 13); Peccatulum Morositatis ×1 (poz. 13); Opętane Czerwone Trzewiki ×2 (poz. 13)
+- **Fala 1:** Peccatulum Pigritiae ×1 (poz. 13); Peccatulum Morositatis ×1 (poz. 13); Opętane Różowe Trzewiki ×2 (poz. 13)
 
-*Opis przy wcześniejszym spotkaniu: Peccatulum Pigritiae, Peccatulum Morositatis, Opętane Czerwone Trzewiki.*
+*Opis przy wcześniejszym spotkaniu: Peccatulum Pigritiae, Peccatulum Morositatis, Opętane Różowe Trzewiki.*
 
 ### Spotkanie 30
 
-- **Fala 1:** Czarujące Czerwone Trzewiki ×2 (poz. 15); Opętane Czerwone Trzewiki ×2 (poz. 15)
+- **Fala 1:** Czarujące Różowe Trzewiki ×2 (poz. 15); Opętane Różowe Trzewiki ×2 (poz. 15)
 
-*Opis przy wcześniejszym spotkaniu: Czarujące Czerwone Trzewiki, Opętane Czerwone Trzewiki.*
+*Opis przy wcześniejszym spotkaniu: Czarujące Różowe Trzewiki, Opętane Różowe Trzewiki.*

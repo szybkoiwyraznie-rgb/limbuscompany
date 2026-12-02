@@ -685,98 +685,100 @@ Przegrane Starcie: zyskaj 2 [Wrażliwość] w następnej turze (raz na turę)
 
 **Punkt wyboru 1**
 
-*Zapowiedź:* Turkusowa wróżka znów pojawiła się na końcu gałęzi.  
-Teraz już wszyscy wiedzieli, że to nic innego jak przynęta.
+*Zapowiedź:* Na końcu gałęzi znów pojawia się turkusowa wróżka.  
+Teraz już wszyscy wiedzą, że to tylko przynęta.
 
-Atakując tę wróżkę ponownie, zmusimy ją do pokazania swej prawdziwej postaci.
+Jeśli znów zaatakujemy tę wróżkę, odsłoni się prawdziwa postać tego czegoś.
 
-To nie pierwsze spotkanie z tą istotą. Nie będzie tak trudno, jak za pierwszym razem.
+Raz już się z tym zmierzyliśmy, więc walka pójdzie łatwiej niż za pierwszym razem.
 
-Grzesznicy zdają się zgadzać.
+Grzesznicy chyba myślą tak samo.
 
-Wróżka siedziała niemal nieruchomo, jedynie od czasu do czasu drgały jej skrzydła. Jakby wiedziała, że nadejdziecie.
+Jakby wiedziała, że idą w jej stronę, wróżka siedzi nieruchomo, zda się, że im się przygląda, i tylko co jakiś czas drżą jej skrzydełka.
 
-*Wybór:* Który Grzesznik sam złapie się na przynętę?
+*Wybór:* Który Grzesznik sam da się złapać na przynętę?
 
-*Sukces:* Grzesznik rzucił się w stronę wróżki.
+*Sukces:* Grzesznik rzuca się biegiem w stronę wróżki.
 
-Lekko odbiwszy się w górę, Grzesznik wymachnął bronią ku wróżce.
+Odbija się lekko od ziemi i z rozmachem zamierza się na nią bronią.
 
-"!!!"
+“!!!”
 
-Wróżka jakby krzyczała, lecz z jej ust nie dobiegał żaden dźwięk.
+Wróżka chyba coś krzyczy, ale ten krzyk nie porusza powietrza i nie staje się dźwiękiem.
 
-Może wcale nie krzyczała. Może to tylko kołysały się gałęzie.
+Więc może to chwianie się wcale nie jest jej agonią, tylko po prostu kołysze się gałąź.
 
-"Oczy się wyłaniają..."
+“Oczy wyszły na wierzch…”
 
-"Uciekaj stamtąd! No, zaczyna się od nowa."
+“Wynoś się stamtąd! Znowu się zaczyna.”
 
-Z mroku jedno za drugim otwierają się liczne oczy, lśniące.
+W czarnym cieniu na ziemi jedno po drugim otwierają się niezliczone oczy.
 
-Drgają, jakby miały na nas wyskoczyć lada moment.
+Kołyszą się, jakby lada chwila miały wyskoczyć.
 
-I... co dalej?
+No i co teraz?
 
-*Porażka:* Grzesznik rzucił się w stronę wróżki.
+*Porażka:* Grzesznik rzuca się biegiem w stronę wróżki.
 
-Lekko odbiwszy się w górę, Grzesznik wymachnął bronią ku wróżce.
+Odbija się lekko od ziemi i z rozmachem zamierza się na nią bronią.
 
 Ale…
 
-"Że co... ona unika...?!"
+“To… to potrafi robić uniki?”
 
-No jasne, że nie miało być tak łatwo. Zakładać, że przynęta stoi w miejscu, to myślenie zbyt wygodne.
+Może myśl, że przynęta nie będzie się ruszać, była zbyt naiwna?
 
-Wróżka też lekko wzbiła się w powietrze i wpatruje się w Grzesznika, który śmiał ją zaatakować.
+Gdy Grzesznik oderwał się od ziemi, wróżka też lekko sfrunęła z gałęzi i teraz mierzy wzrokiem tego, kto ją zaatakował.
 
-"W-wycofaj się! Znowu się rusza!"
+“N-na razie wyłaź stamtąd! Znowu się zaczyna!”
 
-Grzesznik próbował uciec, lecz jej właściwe ciało już oplatało mu nogi.
+Grzesznik ze wszystkich sił próbuje się stamtąd wyrwać, ale odsłaniające się już cielsko owija się wokół nóg.
 
-I... co dalej?
+No i… co teraz?
 
 **Punkt wyboru 2**
 
-"C-czaruj. Co się dzieje z tą rzeczą? Nie czuję, by to była ta sama istota, którą spotkaliśmy w Lochach Lustra!"  
-"... Gdy się głębiej przyjrzeć, zdaje się lustrzanym odbiciem tej z Refraction Railway."
+“Z-zaraz, chwila. Co jej się stało? Nie wygląda trochę inaczej niż w Lochach Lustra?”  
+“…Jeśli już dociekać, zda się bliższa tej, którą widzieliśmy w Kolei Refrakcyjnej.”
 
-"... Prawdą jest, że Hohenheim żywi pewne zainteresowanie tą dziedziną..."
+“…To prawda, że Hohenheim interesuje się tą dziedziną, ale…”
 
-"Nie jest tak wielkim geniuszem, by tę ciekawość przełożyć na rzeczywistość."  
-"To jak to w takim razie możliwe...?"
+“nie jest aż takim geniuszem, żeby przekuć to zainteresowanie w wyniki.”  
+“To w takim razie co to jest…”
 
-"Zaraz— ktoś to tu zostawił."  
-"Hm. Wygląda na wyrwaną stronę zapisków. Pokryto ją fluorescentową farbą, by łatwiej było ją spostrzec."
+“Chwila, ktoś tu chyba coś zostawił.”  
+“Hm. Wyrwana z notesu kartka, wetknięta tutaj. Pokryta nawet farbą fluorescencyjną, żeby była dobrze widoczna.”
 
-Ktokolwiek ją zostawił, nie mógł wiedzieć, że nadejdziemy. To chyba zapiska dla ewentualnych ocalałych.  
-Nie ma powodu, by jej nie czytać.
+Autor nie mógł wiedzieć, że tu przyjdziemy, więc pewnie to notatka dla ocalałych.  
+Przeczytanie jej nie zaszkodzi.
 
-- Zapis Obserwacji: Nieprawidłowości  
-Autor: Moses, lider Zespołu Śledczego LCD w terenie
+- Zapis szczególnych obserwacji  
+Sporządził: Moses, szef Zespołu Dedukcji Terenowej, dział LCD.
 
-Ta istota nagle wymknęła się z jednostki izolacji w trakcie napastu.  
-Czytelników tej zapiski należy ostrzec: istota wykazuje nieprawidłowości wcześniej nieobserwowane.
+Obiekt nagle uciekł z izolatki w trakcie ataku.  
+Wygląda na to, że to cecha szczególna, której dotąd nie odnotowano, więc zostawiam zapis.
 
-**Wybór 1:** Czytamy zapis dalej
+**Wybór 1:** Czytać zapis dalej
 
-Gdy w Obiekcie Badawczym zginęła znaczna liczba pracowników, Faelantern naruszył izolację.
+Kiedy zginęła duża część personelu placówki, Wróżkowa Latarnia uciekła z izolatki.
 
-Według protokołów kontroli Anomalii LCE takie ucieczki zdarzają się — jak wiadomo — tylko wtedy, gdy pracownik o z natury niskim uzdolnieniu wykazuje Dostrojenie przekraczające 75% z LCE E.G.O::Faelantern, albo gdy wynik pracy Kierownika oceniono powyżej "Bardzo Dobry".
+Według zasad postępowania z Anomaliami LCE do takiej ucieczki dochodziło dotąd wyłącznie wtedy, gdy pracownik o niskich predyspozycjach wykazał ponad 75% dostrojenia do LCE E.G.O::Latarnia albo gdy wynik pracy odnotowano jako co najmniej ‘Bardzo dobry’.
 
-Faelantern, którego ucieczkę wywołały śmierci wokół niego, odbiegł od spodziewanego wzorca polowania na zaczarowane ofiary pojedynczo — zaczął pożerać wiele celów naraz.  
-Przypuszczalnie istota pojęła, że jej zapasy pożywienia gwałtownie się wyczerpują.
+Wróżkowa Latarnia, która uciekła z powodu śmierci, odeszła od dotychczasowego wzorca pożerania zauroczonych ofiar pojedynczo i zaczęła pożerać wiele celów jednym ruchem.  
+Zapewne dlatego, że dostrzegła, jak gwałtownie kurczą się jej zapasy pożywienia.
 
-Po tym, jak Ezra zniszczył wab... sprostowanie: po tym, jak Ezra dwukrotnie zniszczył jednostkę wabiącą (oznaczoną w Dzienniku Obserwacji LCB jako "Blue Fairy"), agresywność Faelantern znacząco wzrosła. W tamtym momencie Ezra nie podlegał już jej czarowi.
+Gdy Ezra dwukrotnie zniszczyła przynętę… obiekt nazwany w dzienniku obserwacji LCB ‘Błękitną Wróżką’, agresja Wróżkowej Latarni wzrosła.  
+Od tej chwili urok Wróżkowej Latarni przestał działać na Ezrę.
 
-Na podstawie tych obserwacji zdołałem ustanowić hipotezę: każdy, kto przygląda się "Blue Fairy" przez co najmniej 7 sekund, a następnie natychmiast niszczy jej głowę, staje się odporny na jej wpływ. Ponieważ efekt dotyczy wyłącznie niszczącego, informacja ta może niewielu badaczom się przydać; niemniej zapisuję ją, by móc sięgnąć, gdy zajdzie potrzeba.
+Na podstawie obserwacji można było postawić hipotezę, że kto przez co najmniej 7 sekund wpatruje się w ‘Błękitną Wróżkę’, a potem zniszczy ją, zaczynając od głowy, staje się odporny na jej wpływ.  
+Ponieważ dotyczy to wyłącznie niszczącego, większości badaczy na nic się to nie zda, ale na wszelki wypadek zostawiam zapis.
 
-Aneks: Gdy Faelantern wykrył tylko jedną osobę, nie próbował jej czarować — wydawał się na tyle czujny, by jedynie się jej przyglądać. Ze względu na małą próbę konieczne będą dalsze potwierdzenia.
+P.S. Gdy obiekt namierzył tylko jedną osobę, nie próbował jej oczarować, tylko obserwował ją czujnie. Przypadków było jednak niewiele, więc trzeba to jeszcze potwierdzić.
 
-"To całkiem pokaźny zbiór przydatnych wskazówek."  
-"Cóż... Chyba mam już przybliżone pojęcie, jak się z nim rozprawić."
+“Całkiem sporo przydatnych informacji.”  
+“No. Mniej więcej wiem już, jak się z tym zmierzyć.”
 
-\<...Dobrze. Opierając się na tym zapisie, spróbujmy stłumić go ponownie.>
+\<…Dobra. Korzystając z tego zapisu, spróbujmy ją znów stłumić.>
 
 **Części (anatomia):**
 
@@ -871,33 +873,33 @@ przy ponownym ukryciu Korpusu usuwa wszystkie posiadane bonusy i debuffy
 
 **Punkt wyboru 1**
 
-*Zapowiedź:* Znów ukryła się w innym wymiarze?
+*Zapowiedź:* Znów skrył się w innym wymiarze?
 
-Sądząc po tym, jak potoczyła się ta walka, lada chwila wynurzy się z jednej ze szczelin wymiarów.
+Jeśli będzie jak poprzednio, za chwilę wyskoczy z rozdartej szczeliny między wymiarami.
 
-Gdybyśmy wyczuli, gdzie wyjdzie następny raz, może zdołalibyśmy zadać mu śmiertelny cios, zanim w pełni wydostanie się ze szczeliny.
+Gdyby tylko przeczuć, skąd się wyłoni, może dałoby się go dopaść i zadać śmiertelny cios, zanim całkiem wyjdzie ze szczeliny.
 
-*Wybór:* Kto wyczuje, skąd następnym razem się wynurzy?
+*Wybór:* Kto wyczuje jego obecność?
 
-*Sukces:* Wnet istota zaczęła wynurzać się ze szczeliny wymiarów wybranej przez Grzesznika.
+*Sukces:* Niedługo potem to coś zaczyna wyskakiwać ze szczeliny wskazanej przez Grzesznika.
 
-"!"
+“!”
 
-Choć wyczuła obecność Grzesznika, zanim się wynurzyła,
+Zanim całkiem się wydostało, zdążyło jeszcze wyczuć Grzesznika,
 
-nie zdążyła zareagować, Grzesznik już posłał w nią swą broń.
+ale broń Grzesznika była szybsza.
 
-Istota pośpiesznie zamknęła szczelinę wymiarów, uciekając w swoje bezpieczne schronienie. Szczelina zdaje się przez to niestabilna.
+Może od odrzutu szczelina gwałtownie się zamknęła i przez to samo to coś też wygląda na rozchwiane.
 
-Sposobność.
+To na pewno okazja.
 
-*Porażka:* Wnet istota zaczęła wynurzać się ze szczeliny wymiarów.
+*Porażka:* Niedługo potem to coś zaczyna wyskakiwać ze szczeliny między wymiarami.
 
-… Niestety, ze szczeliny naprzeciwko tej, którą wybrał Grzesznika.
+Niestety… po przeciwnej stronie niż szczelina wskazana przez Grzesznika.
 
-Grzesznik błyskawicznie się odwrócił, dobywając broń... lecz istota była szybsza.
+Grzesznik pospiesznie odwraca się i mierzy bronią, ale atak tamtego czegoś jest szybszy.
 
-Nie trzeba mówić, że potężny atak wnet dosięgnął Grzesznika.
+Nie trzeba chyba mówić, że potężny cios dosięga Grzesznika.
 
 **Części (anatomia):**
 
@@ -2209,37 +2211,37 @@ zyskuje 10 [Samoładowanie], gdy ten efekt się uruchomi
 
 *Zapowiedź pojawia się w walce, zanim wydarzenie się zacznie.*
 
-**Punkt wyboru 1**
+**Punkt wyboru 1** — Ćma Szkarłatnego Płomienia
 
-*Zapowiedź:* W połyskujących językach szkarłatnego płomienia zalega ciemny cień.
+*Zapowiedź:* W tym czerwono płonącym ogniu kryje się ciemny cień.
 
-W środku płonącego motyla zalega ciemny cień.
+Pośrodku ćmy o kształcie płomienia tkwi ciemny cień.
 
-Jego kształt był niewyraźny i zmienny, a jednak... jakoś wiadomo, że ów cień jest samym rdzeniem motyla.
+Nie widać dokładnie jego kształtu… a jednak jakoś wiadomo, że ten cień to rdzeń ćmy.
 
-Gdyby dało się go oddzielić od płomieni, może żar by na chwilę osłabł.
+Gdyby udało się go wyrwać, może choć na chwilę ogień by przygasł.
 
-*Wybór:* Który Grzesznik sięgnie po tamten cień?
+*Wybór:* Który Grzesznik zdoła tego dosięgnąć?
 
-*Sukces:* Grzesznik sięga ku płomieniom, znosząc piekący żar.
+*Sukces:* Grzesznik, znosząc palący ból, wyciąga rękę w głąb płomieni.
 
-Koniuszki palców zaczynają się pęcherzyć, lecz może żar pasji Grzesznik płonął goręcej od samych płomieni.
+Skóra łuszczy się już od koniuszków palców, ale może Poczytalność Grzesznika płonie jeszcze goręcej?
 
-Zanim motyl zdążył cokolwiek zrobić, Grzesznik wyrwał ciemną rzecz z ognia i cisnął ją od płomieni.
+Zanim ćma zdąży cokolwiek zrobić, Grzesznik chwyta tkwiącą w środku czerń i ciska ją precz.
 
-Ogień i żar na motylu i Grzesznikach natychmiast przygasły.
+W tej samej chwili ogień i iskry, które oblepiały ćmę i Grzeszników, gasną.
 
-Jakby płomienie nigdy nie płonęły.
+Jakby tego ognia nigdy tam nie było.
 
-*Porażka:* Grzesznik sięga ku płomieniom, znosząc piekący żar.
+*Porażka:* Grzesznik, znosząc palący ból, wyciąga rękę w głąb płomieni.
 
-Lecz ból skóry, która od żaru pęcherzy i parzy, przerasta jego wytrzymałość. Grzesznik cofnął rękę, zanim dosięgnął cienia.
+Ale długo znosić bólu łuszczącej się skóry nie sposób i w końcu, nie sięgnąwszy cienia, trzeba cofnąć rękę.
 
-Cena za zmarnowaną sposobność okazała się dotkliwa.
+Zaprzepaszczona szansa zawsze kosztuje drogo.
 
-Motyl zaczął wibrować skrzydłami coraz szybciej i z niespodziewaną mocą; płomienie w odpowiedzi biły coraz wyżej.
+Skrzydła ćmy zaczynają bić coraz mocniej, a ogień, jakby w odpowiedzi, wybucha wysoko i potężnie.
 
-Nie trzeba mówić, że wnet świat ognia spadł na Grzeszników.
+Nic dziwnego, że ten ogień spada na Grzeszników.
 
 **Części (anatomia):**
 

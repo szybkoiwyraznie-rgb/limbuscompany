@@ -1092,62 +1092,63 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 
 *Opis przy wcześniejszym spotkaniu: Usłużny Inkwizytor N Corp., Posłuszny Inkwizytor N Corp., Oddany Inkwizytor N Corp..*
 
-**Wydarzenie · Stary Pokój z Mechanizmem Zegarowym** (piętro 1, sektor 2; ścieżka 1 z 3) — *Maszynownia*
+**Wydarzenie · Nędzna izba z mechanizmem zegarowym** (piętro 1, sektor 2; ścieżka 1 z 3) — *Maszynownia*
 
-W tym opuszczonym pokoju stoi maszyna.  
-W samym środku urządzenia obleczonego sprężynami wielkimi i małymi umieszczona jest wielka, długa dźwignia.
+*Zapowiedź:* Czym jest subDesc?
 
-Pokusa... pociągnięcia... za nią... rośnie... coraz silniejsza.
+W nędznej izbie stało urządzenie.  
+Pośrodku maszynerii, obwieszonej sprężynami dużymi i małymi, sterczała wielka, długa dźwignia.  
+Strasznie, mam, ochotę, ją, pociągnąć.
 
-Co robimy.
+Co robić?
 
-**Wybór 1:** Obsługujemy maszynę.
+**Wybór 1:** Uruchomić urządzenie.
 
-*Dalej: Stary Pokój z Mechanizmem Zegarowym (ciąg dalszy poniżej).*
+*Dalej: Nędzna izba z mechanizmem zegarowym (ciąg dalszy poniżej).*
 
-**Wybór 2:** Opuszczamy pokój.
+**Wybór 2:** Opuścić izbę.
 
-Nie jesteś już dzieckiem. Potrafisz oprzeć się takim impulsom.  
-Uleganie pokusie bez zastanowienia to nigdy dobry pomysł.
+Nie jestem dzieckiem, a do tego mam dość cierpliwości, by oprzeć się zachciance.  
+Nie warto bezmyślnie ulegać pokusie tylko dlatego, że jest pod ręką.
 
-"Tak, dobrze pomyślane."
+“No, dobrze pomyślane.”
 
-Grzesznicy i ja opuściliśmy pokój.
+Wyszedłem z izby razem z Grzesznikami.
 
-**Stary Pokój z Mechanizmem Zegarowym — ciąg dalszy** *(po wyborze „Obsługujemy maszynę.”)*
+**Nędzna izba z mechanizmem zegarowym — ciąg dalszy** *(po wyborze „Uruchomić urządzenie.”)*
 
-Urzeczywistnić spontaniczną myśl to jak dla dziecka przyciągnięcie zakazanych pianek — impulsywne i bez zahamowań.
+Zamienić myśl w czyn to rzecz impulsywna i słodka - jak dla dziecka postawionego przed marshmallowem.
 
-Gdy pociągasz dźwignię w dół, zaraz dobiega stuknięcie.  
-Sprężyny zaczynają się obracać; jedne wolno, inne szybko.  
-Jedne zgodnie z ruchem wskazówek, inne przeciwnie.
+Gdy z całej siły ściągam dźwignię w dół, rozlega się chrzęst.  
+Sprężyny, jedne wolno, inne szybko, zaczynają się obracać.  
+Jedne zgodnie z ruchem wskazówek zegara, inne przeciwnie.
 
-Wpatrując się w coraz dzikiejszy ryk maszyny, czujesz niepokój.
+Patrząc na urządzenie, które pracuje coraz gwałtowniej, czuję, jak ściska mi się serce.
 
-**Wybór 1:** Pociągamy dźwignię.
+**Wybór 1:** Pociągnąć dźwignię.
 
-*Wynik 1:* Maszyna w końcu zatrzymała się.
+*Wynik 1:* W końcu urządzenie się zatrzymało.
 
-"Hę... Spójrzcie tylko!"
+“O… patrzcie!”
 
-Z podłogi, skrzypiąc, podniosła się mała drewniana skrzynia.  
-Ostrożnie ją otwierasz — w środku stos pochodni.
+Ze zgrzytem, pośrodku podłogi, wysunęła się mała drewniana skrzynka.  
+Ostrożnie ją otworzyłem: w środku leżała wiązka pochodni.
 
-Nie wiele, ale powinny dać na chwilę pociechę w ciemności.  
-Zabierasz pochodnie i wychodzisz z pokoju.
+Niewiele ich, ale w ciemności dadzą choć chwilę otuchy.  
+Postanowiłem je zabrać i wyjść z izby.
 
-*Wynik 2:* Maszyna w końcu zatrzymała się.
+*Wynik 2:* W końcu urządzenie się zatrzymało.
 
-"Co- co się dzieje?!"
+“I-izba?!”
 
-Jakby w zastępstwie jej ruchu, cały pokój zaczyna trząść się i trzeszczeć.  
-Chwilę później sufit rozszczepia się, a tysiące gwoździ spada w dół.
+Jakby przejmując ruch maszyny, cała izba zaczęła dygotać i trzeszczeć.  
+Po chwili sufit rozwarł się, jakby pękł, i na podłogę posypały się dziesiątki tysięcy gwoździ.
 
-"Na zewnątrz, szybko!"
+“Uciekać!”
 
-"Cholera, mówiłem, żeby się w to nie bawić!"
+“A niech to, przecież było mówione, żeby tego nie ruszać!”
 
-Grzesznicy i ja prędko ewakuowaliśmy pokój, lecz nie bez szkód.
+Wybiegliśmy w pośpiechu razem z Grzesznikami, ale obrażeń nie udało się uniknąć.
 
 **Spotkanie 4 · Walka** (piętro 1, sektor 2; ścieżka 2 z 3) — *Maszynownia*
 
@@ -1167,28 +1168,30 @@ Grzesznicy i ja prędko ewakuowaliśmy pokój, lecz nie bez szkód.
 
 *Opis przy wcześniejszym spotkaniu: Peccatulum Luxuriae, Peccatulum Superbiae.*
 
-**Wydarzenie · Pierwsza Brama** (piętro 1, sektor 3) — *Brama 1*
+**Wydarzenie · Brama 1** (piętro 1, sektor 3) — *Brama 1*
 
-W dali dostrzegamy wielką bramę.  
-Ostra kolczasta krata i kamienne mury wzbudzają dziwaczny nastrój.
+*Zapowiedź:* Czym jest subDesc?
 
-Wygląda na jedyną drogę przez ten rejon, lecz strzeże jej mnóstwo Inkwizytorów.  
-Czy jest coś, co możemy z nimi zrobić?
+W oddali widać ogromną bramę.  
+Ostre kraty i mur z kamienia tworzą osobliwą atmosferę.
 
-**Wybór 1:** Uderzamy od tyłu.
+To chyba jedyna droga przez ten obszar, ale Inkwizytorów jest zbyt wielu, by tak po prostu przejść.  
+Jest na to jakiś sposób?
 
-*Dalej: Pierwsza Brama (ciąg dalszy poniżej).*
+**Wybór 1:** Obejść ich i zaatakować od tyłu.
 
-**Wybór 2:** Zwracamy ich uwagę.
+*Dalej: Brama 1 (ciąg dalszy poniżej).*
 
-*Dalej: Pierwsza Brama (ciąg dalszy poniżej).*
+**Wybór 2:** Narobić hałasu i odwrócić ich uwagę.
 
-**Wybór 3:** Przebijamy się na wprost.
+*Dalej: Brama 1 (ciąg dalszy poniżej).*
 
-Czasem najprostsze rozwiązanie jest najlepsze.  
-Odsyłanie Grzesznika na jakieś głupie sztuczki może skończyć się dla nas gorszą pozycją.
+**Wybór 3:** Przebić się od frontu.
 
-Rozbijamy ich na wprost.
+Obejście to nie zawsze najlepszy fortel.  
+Wysłanie Grzesznika w imię jakiejś strategii może nas postawić w jeszcze gorszym położeniu.
+
+Przebijmy się od frontu.
 
 *Walka po tym wyborze:*
 
@@ -1198,22 +1201,22 @@ Rozbijamy ich na wprost.
 
 *Opis przy wcześniejszym spotkaniu: Usłużny Inkwizytor N Corp., Posłuszny Inkwizytor N Corp., Oddany Inkwizytor N Corp., Inkwizytor N Corp. biegły w przesłuchaniach, Inkwizytor-oprawca N Corp., Nieustraszony Inkwizytor N Corp., Inkwizytor-sadysta N Corp..*
 
-**Pierwsza Brama — ciąg dalszy** *(po wyborze „Uderzamy od tyłu.”)*
+**Brama 1 — ciąg dalszy** *(po wyborze „Obejść ich i zaatakować od tyłu.”)*
 
-Las jest dość gęsty, lecz nie pozbawiony szczelin.
+Las jest dość gęsty, ale nie brak w nim prześwitów.
 
-Umiejętnie go używając, możemy umknąć oczom Inkwizytorów i uderzyć od tyłu.  
-Jeśli się uda, sama walka przyjmie korzystniejszy przebieg.
+Umiejętnie korzystając z lasu, można by zniknąć Inkwizytorom z oczu i zajść ich od tyłu.  
+Jeśli się uda, walka stanie się o wiele łatwiejsza.
 
-*Wybór:* Kto najlepiej skrada się przez las, by zadać cios od tyłu?
+*Wybór:* Który Grzesznik zdoła przejść przez las i zajść Inkwizytorów od tyłu?
 
-*Sukces:* Grzesznik powoli wszedł w las.  
-Niebawem dwóch-trzech Inkwizytorów w mgnieniu oka powaliło się na ziemię.
+*Sukces:* Grzesznik powoli zagłębia się w las.  
+Niedługo potem dwóch, trzech Inkwizytorów w mgnieniu oka ląduje na ziemi.
 
-"Heretycy! Heretycy!"
+“Herezja! Heretycy!”
 
-Choć nie pokonaliśmy wszystkich od razu, ich szyk już się załamał.  
-Gdy pokonamy nadchodzących, będzie można przejść.
+Wszystkich nie dało się załatwić, ale ich szyk już się rozsypał.  
+Wystarczy rozprawić się z resztą, która nadciąga, i przejdziemy.
 
 *Walka po sukcesie:*
 
@@ -1222,16 +1225,16 @@ Gdy pokonamy nadchodzących, będzie można przejść.
 
 *Opis przy wcześniejszym spotkaniu: Usłużny Inkwizytor N Corp., Posłuszny Inkwizytor N Corp., Inkwizytor-oprawca N Corp., Inkwizytor N Corp. biegły w przesłuchaniach, Nieustraszony Inkwizytor N Corp., Inkwizytor-sadysta N Corp..*
 
-*Porażka:* Grzesznik powoli wszedł w las.  
-Niebawem przy bramie wybuchło zamieszanie.
+*Porażka:* Grzesznik powoli zagłębia się w las.  
+Niedługo potem przed bramą wybucha zamieszanie.
 
-"Co to?"
+“Co jest?”
 
-"Chyba heretyk; co on tu robi?"
+“Chyba heretyk. Czego tu szuka?”
 
-"Chyba się potknął."
+“Potknięcie, jak widać.”
 
-... Chyba zasadzka się nie udała.
+…Zasadzka chyba się nie udała.
 
 *Walka po porażce:*
 
@@ -1241,32 +1244,32 @@ Niebawem przy bramie wybuchło zamieszanie.
 
 *Opis przy wcześniejszym spotkaniu: Usłużny Inkwizytor N Corp., Posłuszny Inkwizytor N Corp., Oddany Inkwizytor N Corp., Inkwizytor N Corp. biegły w przesłuchaniach, Inkwizytor-oprawca N Corp., Nieustraszony Inkwizytor N Corp., Inkwizytor-sadysta N Corp..*
 
-**Pierwsza Brama — ciąg dalszy** *(po wyborze „Zwracamy ich uwagę.”)*
+**Brama 1 — ciąg dalszy** *(po wyborze „Narobić hałasu i odwrócić ich uwagę.”)*
 
-Możemy rozproszyć ich uwagę, wywołując gdzieś indziej zamieszanie.  
-Problem w tym, jak je wywołać…
+Gdyby narobić hałasu gdzie indziej, może udałoby się odwrócić ich uwagę.  
+Tylko jak to zrobić…
 
-"Wysłuchajcie, wysłuchajcie — mam plan!"
+“Mam plan, zaiste!”
 
-Chyba można jej dać głos.
+Może posłuchać, co Grzesznik ma do powiedzenia?
 
-…Nie wiadomo, czy to naprawdę dobry pomysł, ale nie wygląda na zły.
+…Czy to naprawdę dobry pomysł, nie wiem, ale może i nie najgorszy.
 
-*Wybór:* A więc, kto ma przystąpić do wykonania tego planu?
+*Wybór:* Który Grzesznik ma więc wcielić ten plan w życie?
 
-*Sukces:* Grzesznik przystąpił do wykonania planu.
+*Sukces:* Grzesznik wciela plan w życie.
 
-"W-wait…"  
-"Hej, sprawdźmy, co tam."
+“T-to przecież…”  
+“Hej, sprawdźmy tam.”
 
-Inkwizytorzy strzegący bramy ruszyli w stronę, gdzie był Grzesznik.
+Kilku Inkwizytorów sprzed bramy rusza tam, gdzie jest Grzesznik.
 
-"Dywersja wraca! Mówiłem przecież! Plan bez skazy, od pomysłu po wykonanie!"
+“Powrót! Czyż nie mówiłam? Plan doskonały, obmyślony aż po sam odwrót!”
 
-Mistrzyni intrygi dumnie oznajmia.
+Rozlega się triumfalny głos.
 
-Naprawdę nie spodziewałem się, że aż tak dobrze zadziała…  
-Gdy ogarniemy pozostałych Inkwizytorów, będzie można przejść.
+Nie sądziłem, że to tak dobrze zadziała…  
+Wystarczy rozprawić się z garstką pozostałych Inkwizytorów i przejdziemy.
 
 *Walka po sukcesie:*
 
@@ -1274,14 +1277,14 @@ Gdy ogarniemy pozostałych Inkwizytorów, będzie można przejść.
 
 *Opis przy wcześniejszym spotkaniu: Nieustraszony Inkwizytor N Corp., Inkwizytor-sadysta N Corp..*
 
-*Porażka:* Grzesznik przystąpił do wykonania planu.
+*Porażka:* Grzesznik wciela plan w życie.
 
-"…! Heretyk! Rzucać gwoździe!"
+“…! Heretyk! Rzucać gwoździe!”
 
-"Szli stamtąd; tam chmara heretyków."
+“Szli od tamtej strony. Tam jest cała banda heretyków.”
 
-… Tak i miało być.  
-Nie ma wyjścia. Trzeba przebić się wprost.
+…Tak czułem, że tak będzie.  
+Trudno. Trzeba się przebić siłą.
 
 *Walka po porażce:*
 
@@ -1291,95 +1294,97 @@ Nie ma wyjścia. Trzeba przebić się wprost.
 
 *Opis przy wcześniejszym spotkaniu: Usłużny Inkwizytor N Corp., Posłuszny Inkwizytor N Corp., Oddany Inkwizytor N Corp., Inkwizytor N Corp. biegły w przesłuchaniach, Inkwizytor-oprawca N Corp., Nieustraszony Inkwizytor N Corp., Inkwizytor-sadysta N Corp..*
 
-**Wydarzenie · Przed Zapieczętowanymi Drzwiami** (piętro 1, sektor 3) — *Zamknięte drzwi*
+**Wydarzenie · Przed szczelnie zamkniętymi drzwiami** (piętro 1, sektor 3) — *Zamknięte drzwi*
 
-Po jednej stronie pokoju stoi stalowe drzwi.  
-Wygląda zbyt grubo, by łatwo je przebić siłą.
+*Zapowiedź:* Czym jest subDesc?
 
-"Skoro tak szczelnie strzeżona, to za nią pewnie coś bezcennego~!"
+W pokoju były stalowe drzwi.  
+Już na pierwszy rzut oka widać, że stal jest tak gruba, że trudno ją rozbić czy przebić.
 
-Grzesznik może mieć rację — za drzwiami może czekać skarb.  
-Co robimy?
+“Skoro tak to zabezpieczyli, to w środku musi być coś niesamowitego~”
 
-**Wybór 1:** Otwieramy ją siłą.
+Zgodnie z tymi słowami za drzwiami może kryć się sowita nagroda.  
+Co robić?
 
-*Dalej: Przed Zapieczętowanymi Drzwiami (ciąg dalszy poniżej).*
+**Wybór 1:** Otworzyć drzwi siłą.
 
-**Wybór 2:** Rozejrzyjmy się za innym rozwiązaniem.
+*Dalej: Przed szczelnie zamkniętymi drzwiami (ciąg dalszy poniżej).*
 
-*Dalej: Przed Zapieczętowanymi Drzwiami (ciąg dalszy poniżej).*
+**Wybór 2:** Rozejrzeć się za innym sposobem.
 
-**Wybór 3:** Opuszczamy pokój.
+*Dalej: Przed szczelnie zamkniętymi drzwiami (ciąg dalszy poniżej).*
 
-Bezpieczniej trzymać się znanej drogi, niż narażać się niepotrzebnie.
+**Wybór 3:** Opuścić izbę.
 
-"Aww~ Przecież na pewno tam coś jest!!"
+Lepiej pójść znaną drogą, niż niepotrzebnie się forsować.
 
-Choć kilku Grzeszników pomarudziło, namówiliśmy ich do rezygnacji.
+“Ech~ Tam na pewno coś jest!!”
 
-**Przed Zapieczętowanymi Drzwiami — ciąg dalszy** *(po wyborze „Otwieramy ją siłą.”)*
+Kilku Grzeszników marudziło, ale jakoś ich zachęciłem i wyszliśmy z pokoju.
 
-Stal jest gruba, lecz siła Grzeszników może i by dała radę.  
-Kto najlepiej się nadaje do tego zadania?
+**Przed szczelnie zamkniętymi drzwiami — ciąg dalszy** *(po wyborze „Otworzyć drzwi siłą.”)*
 
-*Wybór:* Kto otworzy te drzwi?
+Stal jest bardzo gruba, ale przy sile Grzeszników można chyba spróbować.  
+Kto najlepiej się do tego nada?
 
-*Sukces:* Grzesznik pchnął drzwi z całej siły.
+*Wybór:* Kto zdoła otworzyć drzwi?
 
-"Chrrr…"
+*Sukces:* Grzesznik z całych sił napiera na drzwi.
 
-Drzwi lekko się poruszały, lecz siły wciąż brakowało.
+“Kgh…”
 
-"Dość, przestań…"
+Drzwi lekko drżą, ale siły chyba za mało, żeby je otworzyć.
 
-Chciałem powiedzieć Grzesznikowi, by przestał, lecz Grzesznik, jakby nie słysząc otoczenia, pchał drzwi z potworną koncentracją.
+“Dobra, wystarczy…”
 
-Czas płynął…
+Chcę powiedzieć, żeby przestać, ale Grzesznik, jakby nie słysząc nic wokół, z niesamowitym skupieniem pcha dalej.
 
-"Jest!"
+Mija chwila…
 
-Drzwi w końcu się otworzyły.  
-Za nimi skrywała się ukryta droga.
+“Jest!”
 
-*Porażka:* Grzesznik pchnął drzwi z całej siły.
+W końcu drzwi ustępują.  
+Za nimi kryje się tajne przejście.
 
-"...Nie wyjdzie."
+*Porażka:* Grzesznik z całych sił napiera na drzwi.
 
-Drzwi nie drgnęły ani na włos.
+“…Nic z tego.”
 
-Jakże ciekawe, co skrywają za sobą...  
-Ale nie było wyjścia: trzeba było opuścić pokój.
+Drzwi ani drgną.
 
-**Przed Zapieczętowanymi Drzwiami — ciąg dalszy** *(po wyborze „Rozejrzyjmy się za innym rozwiązaniem.”)*
+Bardzo chciałbym wiedzieć, co jest po drugiej stronie, ale…  
+Nie pozostaje nic innego, jak z żalem opuścić komnatę.
 
-Na pewno istnieje droga inna niż naiwnie frontalne uderzenie.  
-Może dokładne rozejrzenie się coś da.
+**Przed szczelnie zamkniętymi drzwiami — ciąg dalszy** *(po wyborze „Rozejrzeć się za innym sposobem.”)*
 
-*Wybór:* Skrupulatny Grzesznik świetnie się tu sprawdzi…
+Musi być jakiś sposób poza tępym waleniem głową w mur.  
+Jeśli dokładnie przeszukamy okolicę, może coś znajdziemy.
 
-*Sukces:* Grzesznik rozejrzał się wokół drzwi.
+*Wybór:* Przydałby się ktoś skrupulatny…
 
-"……."
+*Sukces:* Grzesznik przeszukuje okolice drzwi.
 
-Coś przy murze obok drzwi wyskrobywał i macał,  
-a potem Grzesznik wydał dźwięk narastającej siły.
+“…”
 
-"Co to?!"
+Przez chwilę coś obmacuje przy ścianie,  
+aż w końcu Grzesznik stęka z wysiłku.
 
-I drzwi się otworzyły.
+“Co jest?!”
 
-Obok drzwi samotnie wystawała cegła.  
-Grzesznik oświadczył, że odepchnął ją na właściwe miejsce i drzwi się otworzyły, po czym przeszedł w środek, jakby nic.
+I wtedy drzwi się otwierają.
 
-Za drzwiami skrywała się ukryta droga.
+Najwyraźniej obok drzwi z muru wystawała jedna cegła.  
+Wystarczyło ją obrócić z powrotem na miejsce - wyjaśnia Grzesznik, jakby nigdy nic, i przechodzi na drugą stronę.
 
-*Porażka:* Grzesznik rozejrzał się wokół drzwi.
+Za drzwiami kryje się tajne przejście.
 
-Lecz choć czas mijał, nic nie znalazł.
+*Porażka:* Grzesznik przeszukuje okolice drzwi.
 
-"Cóż…"
+Ale choć czas płynie, niczego nie udaje się znaleźć.
 
-Z żalem nie pozostało nic innego, jak opuścić pokój.
+“Trudno…”
+
+Z żalem musimy opuścić komnatę.
 
 **Spotkanie 7 · Walka z Anomalią** (piętro 1, sektor 3) — *Zapomniany korytarz*
 
@@ -1576,166 +1581,159 @@ jeżeli na koniec tury ma 4+ Instynktów, wchodzi w stan Szału.
 
 *Opis przy wcześniejszym spotkaniu: Usłużny Inkwizytor N Corp., Posłuszny Inkwizytor N Corp., Oddany Inkwizytor N Corp..*
 
-**Wydarzenie · Pokój Pełen Skrzyń** (piętro 1, sektor 5) — *Stary magazyn*
+**Wydarzenie · Pokój pełen skrzyń** (piętro 1, sektor 5) — *Stary magazyn*
 
-Dziesiątki starych, połamanych skrzynek zaśmiecały podłogę.
+*Zapowiedź:* Czym jest subDesc?
 
-"Eyuck, pajęczyny…"
+W pokoju poniewierały się dziesiątki starych, połamanych skrzyń.
 
-Oczyszczywszy okolicę, znalazłeś pod nimi trzy szczególnie duże skrzynie.
+“Fuj, pajęczyny…”
 
-"Te wszystkie są zablokowane."
+Gdy z grubsza je uprzątnęliśmy, pod spodem ukazały się aż trzy wielkie skrzynie.
 
-"Wygląda na to, że dziurki od klucza mają ten sam kształt!"
+“Wszystkie są zamknięte.”
 
-"... Niestety, klucz jest z miękkiego materiału. Nie da się użyć go ponownie po włożeniu do zamka."
+“Dziurki od klucza chyba są takie same!”
 
-Wygląda na to, że masz tylko jedną próbę.  
+“…Wszak klucz z miękkiego kruszcu. Raz otworzy, a drugi raz już nie posłuży.”
+
+Wychodzi na to, że mamy tylko jedną szansę.  
 Którą otworzyć?
 
-**Wybór 1:** Otwieramy pierwszą skrzynię.
+**Wybór 1:** Otworzyć pierwszą skrzynię.
 
-"To…"
+“To…”
 
 W skrzyni był stary hełm.
 
-"Oho?! To przecież właściwe wyposażenie rycerza, prawda?!"
+“Ooo?! Toż to hełm, godło rycerstwa!”
 
-Jeden Grzesznik z wzruszeniem wyciera hełm.  
-Niezły łup, wszystko rozważając.  
-Zabraliśmy hełm (i Grzesznika zakochanego w nim) i opuściliśmy pokój.
+Jeden z Grzeszników rzuca się na hełm i czule go gładzi.  
+To chyba nie najgorszy łup.  
+Zabraliśmy hełm (a ściślej: hełm i oczarowanego nim Grzesznika)  
+i opuściliśmy pokój.
 
-**Wybór 2:** Otwieramy drugą skrzynię.
+**Wybór 2:** Otworzyć drugą skrzynię.
 
-*Wynik 1:* "To…"
+*Wynik 1:* “To…”
 
 W skrzyni był stary młot.  
-Pęknięcia na trzonku dodatkowo podważają jego użyteczność.
+Trzonek tak popękany, że nie wiadomo, czy w ogóle się do czegoś nada.
 
-"Do czego to niby użyć!"
+“A na co to komu?!”
 
-Grzesznicy westychali, że powinni byli wybrać coś innego.  
-Lecz, trudno to wyrazić słowami.  
-Młot zdaje się mówić: weź mnie.
+Grzesznicy jeden przez drugiego wzdychali, że trzeba było wybrać inną.  
+Trudno to jednak opisać…  
+Od młota bije coś, jakby mówił: weź mnie ze sobą.
 
-"Co, weźmiesz to ze sobą?"
+“Co, zamierzasz to zabrać?”
 
-Choć Grzesznicy widzieli w tym śmieci,  
-wydawało się dobrze zabrać młot ze sobą.
+Grzesznicy pytali, po co dźwigać śmieci,  
+ale zabrałem młot i opuściłem pokój.
 
-*Wynik 2:* "… Pusta?"
+*Wynik 2:* “…Pusto?”
 
-W skrzyni nie było nic.  
-Tylko kilka drobin kurzu i brudu radośnie toczących się po zetknięciu ze świeżym powietrzem.
+W skrzyni nic nie było.  
+Tylko kilka pyłków, uradowanych spotkaniem ze świeżym powietrzem po tak długim czasie, turlało się po dnie.
 
-"To mówiłem, że trzeba było wybrać tamten~"
+“Mówiłam, żeby wybrać tamtą~”
 
-"Nie, i tamten byłby najwyżej pusty."
+“Nie. Tamta też byłaby pusta.”
 
-Wyszliśmy z pokoju, usiłując ignorować marudzenia Grzeszników.
+Udając, że nie słyszę narzekań Grzeszników, wyszedłem z pokoju.
 
-**Wybór 3:** Otwieramy trzecią skrzynię.
+**Wybór 3:** Otworzyć trzecią skrzynię.
 
-*Wynik 1:* "To…"
+*Wynik 1:* “To…”  
+W skrzyni był stary gwóźdź.  
+Nie cała garść, tylko jeden, nieco większy gwóźdź. W dodatku cały zardzewiały.  
+“Co za badziewie…”  
+Grzesznicy, skrzywieni, narzekali, że zmarnowaliśmy jedyny klucz na coś takiego.  
+“Ale szkoda wyrzucać, co się znalazło. Jak nie chcecie, to dajcie mnie.”  
+Ktoś jednak okazał zainteresowanie, więc oddałem gwóźdź chętnemu i opuściliśmy pokój.
 
-W skrzyni był zardzewiały gwóźdź.  
-To nie wiązka gwoździ; leży tylko jeden, nieco większy, pokryty rdzą i kurzem.
+*Wynik 2:* “…Pusto?”  
+W skrzyni nic nie było. Tylko kilka pyłków, uradowanych spotkaniem ze świeżym powietrzem po tak długim czasie, turlało się po dnie.  
+“Mówiłam, żeby wybrać tamtą~”  
+“Nie. Tamta też byłaby pusta.”  
+Udając, że nie słyszę narzekań Grzeszników, wyszedłem z pokoju.
 
-"Co za…"
+**Wydarzenie · Ten, kto sądzi sędziów** (piętro 1, sektor 6) — *Sala tortur*
 
-Grzesznicy z przerażeniem stwierdzili, że klucz zmarnowany na to.
+*Zapowiedź:* Czym jest subDesc?
 
-"Lecz szkoda wyrzucać łup. Jeśli nie zamierzasz tego użyć, oddaj mi."
+Inkwizytorzy N Corp. byli w samym środku tortur.
 
-Lecz jeden z Grzeszników okazał zainteresowanie, więc przekazałeś mu gwóźdź i ruszyłeś dalej.
+“Aaaaargh!”
 
-*Wynik 2:* "… Pusta?"
+Zniekształcony krzyk wypełnia ciasną salę. Torturują ludzi z protezami.
 
-W skrzyni nie było nic.  
-Tylko kilka drobin kurzu i brudu radośnie toczących się po zetknięciu ze świeżym powietrzem.
+“…”
 
-"To mówiłem, że trzeba było wybrać tamten~"
+Sinclair nie odezwał się ani słowem, ale wpatrywał się w nich oczami pełnymi strachu i gniewu.  
+Nierówny, świszczący oddech i drżące ciało zdradzały, że lada chwila może się na nich rzucić.
 
-"Nie, i tamten byłby najwyżej pusty."
+Powstrzymać Sinclaira?  
+Czy może…
 
-Wyszliśmy z pokoju, usiłując ignorować marudzenia Grzeszników.
+**Wybór 1:** Zaczekać, aż tortury się skończą.
 
-**Wydarzenie · Kto Sądzi Sędziego** (piętro 1, sektor 6) — *Sala tortur*
+To straszny widok, ale nie jesteśmy rycerzami sprawiedliwości.  
+Stracić wszystkich Grzeszników przez jeden młodzieńczy zryw - mądry Kierownik tak nie postępuje.  
+A zatem…
 
-Inkwizytorzy N Corp. byli zajęci katowaniem kogoś.
+“…Rozumiem.”
 
-"KRAAAAC!"
-
-Przefiltrowany krzyk wypełnia ciasny pokój.  
-Ich ofiary to ludzie z protezami.
-
-"……."
-
-Sinclair nie wydł słowa, lecz jego oczy pełne gniewu i strachu utkwione były w katownikach.  
-Oddychał ciężko w nierównych odstępach, ciało mu się trzęsło; wygląda, jakby mógł rzucić się na nich w każdej sekundzie.
-
-Zatrzymać go?  
-A może…
-
-**Wybór 1:** Czekamy, aż tortury się skończą.
-
-Choć scena jest przerażająca, nie jesteśmy dzielnymi rycerzami.  
-Rozsądny kierownik nie narażałby wszystkich Grzeszników przez jakiś młodzieńczy impuls.  
-W takim razie…
-
-"… Rozumiem."
-
-Sinclair spojrzał krzywdząco na kładącego mu rękę na ramieniu, lecz wkrótce skłonił głowę i przytaknął.
-
-… Chyba postąpiłem dobrze.  
+Gdy położyłem mu dłoń na ramieniu, Sinclair spojrzał na mnie z żalem, ale zaraz zwiesił głowę i odpowiedział.  
+…Czy dobrze zrobiłem?  
 Na razie trzeba poczekać, aż tortury się skończą.
 
-**Wybór 2:** Przerywamy tortury.
+**Wybór 2:** Przerwać tortury.
 
-Może nie jesteśmy dzielnymi rycerzami.  
-Lecz nawet odłożywszy moralność na bok, by iść dalej, i tak trzeba będzie z nimi walczyć.
+Nie jesteśmy rycerzami sprawiedliwości.  
+Ale nawet zostawiwszy to na boku, i tak musimy z nimi walczyć, żeby iść dalej.
 
-"… Naprawdę?"
+“…Naprawdę?”
 
-Gdy tłumaczysz Sinclairowi plan, patrzy na ciebie ze zdumieniem.
+Gdy spokojnie wyjaśniłem Sinclairowi plan, spojrzał na mnie zdumiony.
 
-"Myślałem, że mnie zatrzymasz…"
+“Byłem pewien, że mnie pan powstrzyma…”
 
-Mówi niepewnie, lecz z miejsca zdaje się zadowolony z decyzji.
+Mówił niespokojnym głosem, ale w głębi duszy wyglądał na zadowolonego.
 
-"Rozumiem. Dam radę."
+“Dobrze. Dam radę.”
 
-Sinclair, razem z innymi Grzesznikami, rzuca się biegiem ku miejscu, gdzie są Inkwizytorzy.
+Sinclair razem z Grzesznikami pobiegł szybko tam, gdzie byli Inkwizytorzy.
 
-*Dalej: Kto Sądzi Sędziego (ciąg dalszy poniżej).*
+*Dalej: Ten, kto sądzi sędziów (ciąg dalszy poniżej).*
 
-**Kto Sądzi Sędziego — ciąg dalszy** *(po wyborze „Przerywamy tortury.”)*
+**Ten, kto sądzi sędziów — ciąg dalszy** *(po wyborze „Przerwać tortury.”)*
 
-"Heretycy! Heretycy nadejść!"
+“Herezja! Heretycy!”
 
-Gdy Grzesznicy się zbliżyli, Inkwizytor porzucił torturowanego człowieka i rzucił się na nas.
+Gdy Grzesznicy podeszli, Inkwizytor porzucił torturowanego człowieka i natarł na nas.
 
-"Ty skurwysynu!"
+“Wy sukinsyny!”
 
-Sinclair stanął przeciwko niemu na czele szyku.  
-Lecz ten wielki młot zdaje się przerastać broń Sinclaira.
+Sinclair stanął na czele i zastąpił mu drogę.  
+Ale jego bronią chyba trudno będzie zatrzymać ten wielki młot.
 
-*Wybór:* Czy pozwolić, by Sinclair poradził sobie sam?  
-A może rozkazać innemu Grzesznikowi odbić atak?
+*Wybór:* Zostawić to Sinclairowi?  
+Czy raczej wezwać innego Grzesznika, żeby odparł cios?
 
-*Sukces:* Lepiej będzie poprosić Grzesznika.  
-Młot odbił się, a Inkwizytorzy, zaskoczeni kontratakiem, porozchodzili się poruszeni.
+*Sukces:* Lepiej będzie poprosić o to Grzesznika.  
+Młot odbija się, a skonsternowani Inkwizytorzy zaczynają szemrać między sobą.
 
-Jeśli teraz przejmiemy inicjatywę, walka pójdzie o wiele łatwiej.
+Jeśli przejmiemy teraz inicjatywę, walka pójdzie gładko.
 
-*Sukces:* Mimo wszystko postanowiłem zaufać jemu.
+*Sukces:* Mimo to postanowiłem mu zaufać.
 
-"Raaaah!!"
+“Aaaaa!!”
 
-Sinclair przyłożył halabardę do trzonu młota i osunął pędzący młot w bok.
+Sinclair przyłożył halabardę do trzonka młota i zepchnął nadlatujący cios w bok.
 
-Młot odbił się, a Inkwizytorzy, zaskoczeni, porozchodzili się poruszeni.  
-Jeśli teraz przejmiemy inicjatywę, walka pójdzie o wiele łatwiej.
+Młot odskoczył, a skonsternowani Inkwizytorzy zaczęli szemrać między sobą.  
+Jeśli przejmiemy teraz inicjatywę, walka pójdzie gładko.
 
 *Walka po sukcesie:*
 
@@ -1743,11 +1741,11 @@ Jeśli teraz przejmiemy inicjatywę, walka pójdzie o wiele łatwiej.
 
 *Opis przy wcześniejszym spotkaniu: Opętany obsesją Inkwizytor N Corp., Rozradowany Inkwizytor N Corp..*
 
-*Porażka:* Poprosiłem Grzesznika, lecz…  
-Wygląda na to, że machnięcie olbrzymiego młota przerastało jego możliwości.
+*Porażka:* Poprosiłem o to Grzesznika, ale…  
+zatrzymanie zamachu ogromnym młotem to chyba za wiele.
 
-Wokół chwiejnego Grzesznika zaczęli się gromadzić Inkwizytorzy.  
-Nastawienie jest niekorzystne, ale walkę trzeba kontynuować.
+Wokół zataczającego się Grzesznika zaczynają gromadzić się Inkwizytorzy.  
+Jesteśmy w gorszym położeniu, ale trzeba walczyć dalej.
 
 *Walka po porażce:*
 
@@ -1835,64 +1833,66 @@ jeżeli na koniec tury ma 4+ Instynktów, wchodzi w stan Szału.
 
 *Opis przy wcześniejszym spotkaniu: Oddany Inkwizytor N Corp..*
 
-**Wydarzenie · Pamiątka Gnijącego Trupa** (piętro 2, sektor 1) — *Zamknięta modlitewnia*
+**Wydarzenie · Co zostawił gnijący trup** (piętro 2, sektor 1) — *Zamknięta modlitewnia*
 
-"Gehk, co to za odór…"
+*Zapowiedź:* Czym jest subDesc?
 
-Grzesznicy kręcą miny od nalotu zapachowego.  
-Patrząc w stronę ich spojrzeń, znajdujesz poległego Inkwizytora.
+“Kh, co tak cuchnie…”
 
-"Na pewno martwy…"
+Grzesznicy zatykali nosy i krzywili się.  
+Spojrzałem tam, gdzie odwracali głowy: w kącie leżał Inkwizytor.
 
-Zapach musiał dochodzić z gnijącego zwłok.  
-Podczas gdy wszyscy wahają się zbliżyć, dostrzegasz coś błyszczącego.
+“Nie żyje…”
 
-Coś zdaje się być pośród wijących się grzyw…  
-Co robimy?
+To chyba odór rozkładającego się trupa.  
+Gdy wszyscy wzdragali się przed podejściem, dostrzegłem coś błyszczącego.
 
-**Wybór 1:** Badamy poległego Inkwizytora.
+Coś chyba tkwi wśród wijącej się grzywy…  
+Co robić?
 
-*Dalej: Pamiątka Gnijącego Trupa (ciąg dalszy poniżej).*
+**Wybór 1:** Przeszukać martwego Inkwizytora.
 
-**Wybór 2:** Odchodzimy bez dotykania.
+*Dalej: Co zostawił gnijący trup (ciąg dalszy poniżej).*
 
-Na pewno to nic.  
-Gdybyśmy naprawdę potrzebowali, zawsze można wrócić i zabrać.
+**Wybór 2:** Odejść, niczego nie dotykając.
 
-Nie chcesz naruszać psychik swoich Grzeszników dla czegoś tak niepewnego.
+To pewnie nic ważnego.  
+Jeśli okaże się potrzebne, można tu wrócić po drodze.
 
-**Pamiątka Gnijącego Trupa — ciąg dalszy** *(po wyborze „Badamy poległego Inkwizytora.”)*
+Nie chcę bez pewności wystawiać Grzeszników na wstrząs.
 
-Grzesznik łatwo kuszący się od błyskotek i lichych ozdób pewnie przebi się przez ten makabryczny bałagan po przedmiot.  
-Z kolei Grzesznik obojętny na takie rzeczy przyjmie to polecenie niechętnie.
+**Co zostawił gnijący trup — ciąg dalszy** *(po wyborze „Przeszukać martwego Inkwizytora.”)*
 
-*Wybór:* Któremu Grzesznikowi zlecić przyniesienie przedmiotu?
+Grzesznik łasy na błyskotki sam przekopie się przez to okropieństwo i wydobędzie przedmiot.  
+Za to zmuszanie kogoś, kogo takie rzeczy nie obchodzą, przyniesie odwrotny skutek.
 
-*Sukces:* Grzesznik znalazł w grzywach pogiętą pieczęć N Corp.
+*Wybór:* Kogo o to poprosić?
 
-Warte to nie było tego, by grzebać w trupie, ale pewnie gdzieś się przyda.
+*Sukces:* Grzesznik znajduje wśród grzywy wygiętą pieczęć N Corp.
 
-Zabrawszy pieczęć, opuściliśmy pokój, ukojając Grzeszników, co na ten widok ze wstrętem wywracali się.
+Chyba nie była to nagroda warta grzebania w trupie, ale może się jeszcze do czegoś przydać.
 
-*Porażka:* Grzesznik starannie przetrząsał grzywy, lecz najwyraźniej niczego nie znalazł.
+Zabraliśmy pieczęć i, uspokajając kilku Grzeszników, którzy dostali torsji, opuściliśmy komnatę.
 
-"Hrk… Geh…"
+*Porażka:* Grzesznik zawzięcie przetrząsa grzywę, ale chyba nic nie znajduje.
 
-Im dłużej przeszukiwano trupa, tym bardziej Grzesznik wywracało mu na żołądek.  
-…Dalsze grzebanie nie miało już sensu.
+“Uech… ugh…”
 
-Powiedzieliśmy Grzesznikowi, że robił, co w jego mocy, i opuściliśmy pokój.  
-Straciliśmy, a nic nie zyskaliśmy.
+Im dłużej porusza trupem, tym częściej Grzesznik dostaje torsji.  
+…Ciągnięcie tego dalej nic dobrego nie da.
 
-*Porażka:* Grzesznik starannie przetrząsał grzywy, lecz najwyraźniej niczego nie znalazł.
+Mówię Grzesznikowi, że wystarczy, i opuszczamy komnatę.  
+Tylko straciliśmy, nic nie zyskując.
 
-"Hrk… Geh…"
+*Porażka:* Grzesznik zawzięcie przetrząsa grzywę, ale chyba nic nie znajduje.
 
-Im dłużej przeszukiwano trupa, tym bardziej Grzesznik wywracało mu na żołądek.  
-…Dalsze grzebanie nie miało już sensu.
+“Uech… ugh…”
 
-Powiedzieliśmy Grzesznikowi, że robił, co w jego mocy, i opuściliśmy pokój.  
-Straciliśmy, a nic nie zyskaliśmy.
+Im dłużej porusza trupem, tym częściej Grzesznik dostaje torsji.  
+…Ciągnięcie tego dalej nic dobrego nie da.
+
+Mówię Grzesznikowi, że wystarczy, i opuszczamy komnatę.  
+Tylko straciliśmy, nic nie zyskując.
 
 **Spotkanie 15 · Walka z Anomalią** (piętro 2, sektor 1) — *Korytarz podziemnego kościoła*
 
@@ -1906,51 +1906,53 @@ Straciliśmy, a nic nie zyskaliśmy.
 
 *Opis przy wcześniejszym spotkaniu: Usłużny Inkwizytor N Corp., Posłuszny Inkwizytor N Corp., Inkwizytor-sadysta N Corp..*
 
-**Wydarzenie · [Po. Mó. Ż. Mi. Po. Mó. Ż.]** (piętro 2, sektor 2) — *Komnata krzyków*
+**Wydarzenie · [Ra. Tun. Ku. Ra. Tun.]** (piętro 2, sektor 2) — *Komnata krzyków*
 
-Za zamkniętymi drzwiami dobiegają urywane odgłosy maszyn.
+*Zapowiedź:* Czym jest subDesc?
 
-"Brzmi jak prośba o pomoc…"
+Z zamkniętego pokoju dobiega urywany, mechaniczny dźwięk.
 
-Gdy skupiasz uwagę, zaczynasz słyszeć kroki.
+“Chyba wołają o pomoc…”
 
-"Stal… To brzęk stali…"
+Gdy wsłuchiwaliśmy się w ten dźwięk, za plecami rozległy się czyjeś kroki.
 
-Sinclair zamarł.  
-Wygląda na to, że nadchodzi Inkwizytor.  
-Co robimy?
+“Żelazo… To szczęk żelaza…”
 
-**Wybór 1:** Uwalniamy człowieka z protezami.
+Twarz Sinclaira stężała.  
+Najwyraźniej nadchodzą Inkwizytorzy.  
+Co robić?
 
-*Wynik 1:* "… I tak, wierzyłem w ciebie."
+**Wybór 1:** Uwolnić ludzi z protezami.
 
-Sinclair skoczył do środka, nim skończyłeś mówić.  
-Jak się spodziewałeś, spora liczba ludzi z protezami była związana linami.
+*Wynik 1:* “…Wiedziałem, że mogę na pana liczyć.”
 
-"Szybko, uciekajcie!"
+Usłyszawszy moją odpowiedź, Sinclair natychmiast wbiegł do środka.  
+Zgodnie z przewidywaniami w pokoju leżeli skrępowani sznurami ludzie z protezami.
 
-Skoro tylko przeciął liny, rzucili się do ucieczki, niczego się nie oglądając.
+“Uciekajcie, szybko!”
 
-"Ck… Heretycy!"
+Ledwie Sinclair przeciął sznury, rzucili się do wyjścia, nawet się nie oglądając.
 
-Odrobinę spóźnieni, Inkwizytorzy weszli do pokoju krzycząc.  
-Wygląda na to, że konflikt jest nieunikniony.
+“Kh… Herezja!”
 
-*Wynik 2:* "… I tak, wierzyłem w ciebie."
+Chyba trochę się spóźniliśmy: Inkwizytorzy wpadli do pokoju z okrzykiem.  
+Walki nie da się uniknąć.
 
-Sinclair skoczył do środka, nim skończyłeś mówić.  
-Jak się spodziewałeś, spora liczba ludzi z protezami była związana linami.
+*Wynik 2:* “…Wiedziałem, że mogę na pana liczyć.”
 
-"Szybko, uciekajcie!"
+Usłyszawszy moją odpowiedź, Sinclair natychmiast wbiegł do środka.  
+Zgodnie z przewidywaniami w pokoju leżeli skrępowani sznurami ludzie z protezami.
 
-Skoro tylko przeciął liny, rzucili się do ucieczki, niczego się nie oglądając.
+“Uciekajcie, szybko!”
 
-"Bastardy, nawet zwykłego dziękuję."
+Ledwie Sinclair przeciął sznury, rzucili się do wyjścia, nawet się nie oglądając.
 
-Kilku Grzeszników pomarudziło,  
-lecz Sinclair wyglądał na zadowolonego z czynu.
+“Nawet nie podziękowali, psia ich mać.”
 
-Uspokoiwszy nastroje, opuściliśmy pokój.
+Kilku Grzeszników bez powodu sypało przekleństwami,  
+ale Sinclair, jakby nic się nie stało, miał zadowoloną minę.
+
+Uspokoiwszy wzburzone towarzystwo, opuściliśmy pokój.
 
 *Walka po tym wyborze:*
 
@@ -1958,64 +1960,63 @@ Uspokoiwszy nastroje, opuściliśmy pokój.
 
 *Opis przy wcześniejszym spotkaniu: Inkwizytor, w Którym Jest Wszystko, Prący naprzód Inkwizytor.*
 
-**Wybór 2:** Zostawiamy człowieka z protezami.
+**Wybór 2:** Zostawić ludzi z protezami i iść dalej.
 
-"N—Nie… Jak mogłeś…"
+“C-co… Jak to…”
 
-Sinclair wydaje się wstrząśnięty twoją odpowiedzią.  
-Choć to nieszczęśliwe, utrata sił przy próbie ratowania tych ludzi byłaby śmiertelna dla nadchodzących potyczek.
+Słysząc odpowiedź, Sinclair wyglądał na wstrząśniętego.  
+Ale jasne jest, że jeśli stracimy Grzeszników, ratując tamtych, w kolejnych walkach odbije się to na nas fatalnie.
 
-[R. Ra. Ratun. R. Ra…]
+[Ra, ra. Ra. Tun. Ra…]
 
-Opuściliśmy w pośpiechu, zostawiając za sobą ich żałosne krzyki.
+Zostawiając za sobą mechaniczne krzyki, odeszliśmy w pośpiechu.
 
-**Wydarzenie · Rytuał Zgnilizny** (piętro 2, sektor 3) — *Brama 2*
+**Wydarzenie · Obrzęd ropienia** (piętro 2, sektor 3) — *Brama 2*
 
-Droga była rozżarzona na czerwono.
+*Zapowiedź:* Czym jest subDesc?
 
-"Uch, to roztopi mi buty!"
+Droga była rozżarzona do czerwoności.
 
-Grzesznicy ostrożnie podeszli do drogi, by tylko cofnąć się przed przytłaczającym żarem.  
-Na znaku przed przejściem coś było napisane:
+“Ugh, przecież buty się roztopią!”
 
-Dowiecz człowieczeństwa  
-Przez słabość i wrzody  
-Wypalaj ścieżkę mobilizacją
+Grzesznicy ostrożnie podeszli bliżej, ale żar był tak wielki, że szybko zawrócili.  
+Na tabliczce wbitej przed drogą widniał napis:
 
-Nie trzeba było długo zastanawiać się nad znaczeniem.  
-… Co robimy?
+“Dowiedź swego człowieczeństwa słabością i ropieniem.  
+Wytycz drogę osmalonymi śladami stóp.”
 
-**Wybór 1:** Pokazujemy Pieczęć N Corp.
+Nie trzeba było długo się zastanawiać, co to znaczy.  
+…Co robić?
 
-"Już przecież dowiedliśmy, nieprawdaż?"
+**Wybór 1:** Pokazać pieczęć N Corp.
 
-Jeden Grzesznik rzucił takie słowa.  
-Przypomniało ci to, że nosisz dowód.
+“Skoro już raz dowiedliśmy, to chyba nie ma problemu?”
 
-"O… Pieczęć!"
+Powiedział jeden z Grzeszników.  
+No właśnie, mieliśmy przy sobie przedmiot kogoś, kto już dowiódł.
 
-Przyłożenie pieczęci do znaku sprawiło, że rozżarzona droga w mgnieniu oka wystygła.  
+“Ach… Pieczęć N Corp.!”
+
+Gdy przyłożyłem pieczęć do tabliczki, rozżarzona droga w mgnieniu oka ostygła.  
 Przeszliśmy bez przeszkód.
 
-**Wybór 2:** Wchodzimy na rozżarzoną drogę.
+**Wybór 2:** Przejść po rozżarzonej drodze.
 
-*Dalej: Rytuał Zgnilizny (ciąg dalszy poniżej).*
+*Dalej: Obrzęd ropienia (ciąg dalszy poniżej).*
 
-**Wybór 3:** Szukamy innej drogi.
+**Wybór 3:** Poszukać innej drogi.
 
-*Wynik 1:* Zmuszanie Grzeszników do przejścia przez rozżarzoną drogę zdaje się zbyt ryzykowne.
+*Wynik 1:* Kazać komuś przejść w męczarniach po rozżarzonej drodze to chyba zbyt niebezpieczne.  
+Zresztą nawet jeśli ktoś przejdzie, nie ma gwarancji, że reszcie będzie łatwiej.  
+Jeśli zręcznie wyminiemy Inkwizytorów, może bez trudu przejdziemy inną drogą.
 
-Nawet gdyby ktoś przeszedł, nie wiadomo, czy istnieje coś ułatwiającego przejście reszcie.  
-Uważasz, że można by iść inną drogą, byle nie zostać zauważonym.
+Niestety, wpadliśmy w oko patrolującym Inkwizytorom.
 
-Niestety, grupa patrolujących Inkwizytorów cię zauważyła.
+*Wynik 2:* Kazać komuś przejść w męczarniach po rozżarzonej drodze to chyba zbyt niebezpieczne.  
+Zresztą nawet jeśli ktoś przejdzie, nie ma gwarancji, że reszcie będzie łatwiej.  
+Jeśli zręcznie wyminiemy Inkwizytorów, może bez trudu przejdziemy inną drogą.
 
-*Wynik 2:* Zmuszanie Grzeszników do przejścia przez rozżarzoną drogę zdaje się zbyt ryzykowne.
-
-Nawet gdyby ktoś przeszedł, nie wiadomo, czy istnieje coś ułatwiającego przejście reszcie.  
-Uważasz, że można by iść inną drogą, byle nie zostać zauważonym.
-
-Na szczęście zdołaliśmy przejść, niezauważeni.
+Na szczęście udało się wyminąć patrole Inkwizytorów i bezpiecznie przejść.
 
 *Walka po tym wyborze:*
 
@@ -2023,36 +2024,36 @@ Na szczęście zdołaliśmy przejść, niezauważeni.
 
 *Opis przy wcześniejszym spotkaniu: Oddany Inkwizytor N Corp., Inkwizytor-sadysta N Corp., Opętany obsesją Inkwizytor N Corp., Rozradowany Inkwizytor N Corp..*
 
-**Rytuał Zgnilizny — ciąg dalszy** *(po wyborze „Wchodzimy na rozżarzoną drogę.”)*
+**Obrzęd ropienia — ciąg dalszy** *(po wyborze „Przejść po rozżarzonej drodze.”)*
 
-"...Nie wychodzi. Inkwizytorzy zbyt licznie strzegą innej drogi."
+“…Nic z tego. Inne drogi strzeże zbyt wielu Inkwizytorów, zaiste.”
 
-Grzesznik rozejrzał się po okolicy; wygląda na to, że ta droga jest najmniej ryzykowna.  
-Ktoś z płonącą wolą być może zniesie ten ból.
+Wysłaliśmy jednego Grzesznika na zwiad, ale żeby ograniczyć straty, chyba trzeba iść tędy.  
+Ktoś o gorącej woli może zdoła znieść ten palący ból.
 
-*Wybór:* Kogo wysłać, by kroczył tą drogą?
+*Wybór:* Kogo wybrać?
 
-*Sukces:* Grzesznik pędził gołymi stopami po rozżarzonej drodze.  
-Pozostali krzywiły się od odrażającego fetoru palącego się ciała.
+*Sukces:* Grzesznik biegnie boso po rozpalonej drodze.  
+Grzesznicy krzywią się mocno, jakby poczuli paskudny zapach.
 
-Jęcząc w agonii, Grzesznik dotarł na drugi koniec…
+Jęcząc z bólu, Grzesznik dociera do samego końca…
 
-Przed nim wynurzył się ołtarz z czerwoną pieczęcią i dźwignią.  
-Gdy Grzesznik pociągnął dźwignię, droga szybko stygnęła.  
-Reszta z nas zdołała przejść drogę bezpiecznie.
+i wtedy z ziemi wyrasta ołtarz z czerwoną pieczęcią i dźwignią.  
+Gdy Grzesznik porusza mechanizmem, droga szybko stygnie.  
+Reszta Grzeszników bezpiecznie przechodzi po ostygłej drodze.
 
-*Porażka:* Grzesznik pędził gołymi stopami po rozżarzonej drodze.  
-Pozostali krzywiły się od odrażającego fetoru palącego się ciała.
+*Porażka:* Grzesznik biegnie boso po rozpalonej drodze.  
+Grzesznicy krzywią się mocno, jakby poczuli paskudny zapach.
 
-Grzesznik dotarł niemal do połowy tej bolesnej drogi…
+Grzesznik z bólem dobiega do połowy…
 
-Lecz nie móc już znieść, wrócił pędem.  
-Chyba nie pójdziemy tą drogą.  
-Musimy wrócić drugą, gdzie czekają tłumy Inkwizytorów.
+ale nie daje rady i zawraca.  
+Tą drogą chyba jednak nie pójdziemy.  
+Trzeba ruszyć inną, choć tam czekają Inkwizytorzy.
 
-*Porażka:* Don Quixote oznajmia:
+*Porażka:* Don Quixote oznajmiła:
 
-'Nie będę kroczyć na bosaka!'
+“Boso nie pójdę, zaiste!”
 
 *Walka po porażce:*
 
@@ -2129,79 +2130,84 @@ Musimy wrócić drugą, gdzie czekają tłumy Inkwizytorów.
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Uderzenie |          7 |         −2 |      2 |    1 |
 
-**Wydarzenie · Naczynie Gorliwości** (piętro 2, sektor 5) — *Most kontemplacji*
+**Wydarzenie · Naczynie fanatycznej wiary** (piętro 2, sektor 5) — *Most kontemplacji*
 
-Widzisz podest zdobiony grawerunkiem gwoździa i młota.
+*Zapowiedź:* Czym jest subDesc?
 
-"Chyba ma to coś wspólnego z N Corp."
+Widać podest ozdobiony gwoździem i młotem.
 
-Grzesznik bełkota, a ty się zgadzasz.  
-Czy spróbujemy zdobyć więcej informacji o N Corp? A może…
+“Ma to pewnie związek z N Corp.”
 
-**Wybór 1:** Przyjrzyjmy się księdze na podestach.
+Mruknął jeden z Grzeszników. Też tak sądzę.  
+Zdobyć więcej informacji o N Corp.? Czy może…
 
-Na podestach była księga, którą Inkwizytorzy N Corp. często nosili przy sobie.  
-Nie było jeszcze okazji, by przeczytać ją samodzielnie, więc przejrzeliśmy kilka stron…
+**Wybór 1:** Podejść i obejrzeć księgę.
 
-"Ugh…"
+Na podeście leżała księga, jaką noszą przy sobie Inkwizytorzy N Corp.  
+Nie miałem dotąd okazji jej przeczytać, więc przewertowałem kilka stron, ale…
 
-Niezrozumiała treść sprawiała tylko ból głowy.  
-Zabieramy ją na razie i odraczamy czytanie na później.
+“Uuugh…”
 
-**Wybór 2:** Omijamy hałas i wychodzimy z pokoju.
+Niezrozumiała treść przyprawiła mnie tylko o jeszcze większy ból głowy.  
+Na razie ją zabiorę, a przeczytam kiedy indziej.
 
-Informacji mamy już dość.  
-Lepiej nie zwiedzać podejrzanych miejsc bez potrzeby.
+**Wybór 2:** Odejść z dala od hałasu.
 
-**Wydarzenie · Rytuał Konfrontacji** (piętro 2, sektor 6) — *Ołtarz łez*
+Wiemy już dość.  
+Lepiej nie zaglądać bez potrzeby w podejrzane miejsca.
 
-Nad mocno zamkniętą bramą widnieje taki napis:
+**Wydarzenie · Obrzęd konfrontacji** (piętro 2, sektor 6) — *Ołtarz łez*
 
-Dowiecz przerażenia i strachów  
-Napełnij to naczynie łzami
+*Zapowiedź:* Czym jest subDesc?
 
-Rozejrzawszy się, znajdujesz podobno naczynie obok brzydko wyglądającego krzesła.  
-Co robimy?
+Nad szczelnie zamkniętymi drzwiami widnieje napis:
 
-**Wybór 1:** Odprawiamy obrzęd.
+“Stań twarzą w twarz z lękiem i trwogą, dowiedź swych uczuć.”
 
-*Dalej: Rytuał Konfrontacji (ciąg dalszy poniżej).*
+“Napełnij misę łzami.”
 
-**Wybór 2:** Opuszczamy pokój.
+Rozglądam się: obok stoi krzesło o nieprzyjemnym kształcie i misa, którą chyba trzeba napełnić łzami.  
+Co robić?
 
-Zbyt ryzykowne jest podejmowanie próby obrzędu, gdy nie ma nawet pojęcia, jak przebiega.  
-Opuszczamy pokój.
+**Wybór 1:** Odprawić obrzęd.
 
-**Rytuał Konfrontacji — ciąg dalszy** *(po wyborze „Odprawiamy obrzęd.”)*
+*Dalej: Obrzęd konfrontacji (ciąg dalszy poniżej).*
 
-Chyba na tym krześle rozpoczyna się rytuał.  
-Nie wiadomo, jaki to rytuał… ale to jedyny sposób, by otworzyć bramę.
+**Wybór 2:** Opuścić izbę.
+
+Nie mamy pojęcia, jak ten obrzęd w ogóle przebiega, więc forsowanie go jest niebezpieczne.  
+Opuściliśmy komnatę.
+
+**Obrzęd konfrontacji — ciąg dalszy** *(po wyborze „Odprawić obrzęd.”)*
+
+Czy obrzęd zacznie się, gdy ktoś usiądzie na tym krześle?  
+Nie wiem, jak będzie przebiegał… ale innego sposobu na otwarcie drzwi nie ma.
 
 *Wybór:* Którego Grzesznika posadzić?
 
-*Sukces:* Grzesznik usiadł na krześle.  
-…Potworny krzyk wypełnił pokój.  
-Nieustanny strumień łez spływał po twarzy Grzesznika.
+*Sukces:* Grzesznik siada na krześle.  
+…Komnatę wypełnia nieopisany krzyk.  
+Z oczu Grzesznika bez ustanku płyną łzy.
 
-Wnet czara pełna była łez.  
-Gdy odstawiliśmy ją na ołtarz przy drzwiach, ołtarz zjechał w dół i droga stanęła otworem.
+W końcu misa napełnia się łzami.  
+Gdy stawiamy ją na ołtarzu przy drzwiach, ołtarz z szelestem się zapada, a drzwi się otwierają.
 
-"Uch, chhh… Hic."
+“Haa, hah… hah.”
 
-Oczy Grzesznika wciąż drżały.  
-Najlepiej nie pytać, co zobaczył.
+Źrenice Grzesznika wciąż drżą.  
+Postanawiam nie pytać, co się tam ukazało.
 
-"…Za drzwiami jest pieczęć."
+“…Za drzwiami jest pieczęć.”
 
-Zabrawszy niebieską pieczęć, opuściliśmy pokój.
+Zabieramy zza drzwi niebieską pieczęć i opuszczamy komnatę.
 
-*Porażka:* Grzesznik usiadł na krześle.  
-…Potworny krzyk wypełnił pokój.  
-Nieustanny strumień łez spływał po twarzy Grzesznika.
+*Porażka:* Grzesznik siada na krześle.  
+…Komnatę wypełnia nieopisany krzyk.  
+Z oczu Grzesznika bez ustanku płyną łzy.
 
-Lecz nie wystarczyło, by napełnić czarę.  
-Wygląda na to, że Grzesznik tak się wstrząsnął, że nawet łzy ledwie wykręcały się z niego.  
-Opuściliśmy pokój, pomagając Grzesznikowi, zalanemu żalem, wstać.
+Łez nie starcza jednak, by napełnić misę.  
+Ściślej mówiąc, wstrząs był tak silny, że nawet płacz przychodzi z trudem.  
+Zabieramy pogrążonego w rozpaczy Grzesznika i opuszczamy komnatę.
 
 **Spotkanie 19 · Walka z bossem** (piętro 2, sektor 6) — *Zakrystia*
 
@@ -2221,94 +2227,95 @@ Opuściliśmy pokój, pomagając Grzesznikowi, zalanemu żalem, wstać.
 
 *Opis przy wcześniejszym spotkaniu: Opętany obsesją Inkwizytor N Corp., Rozradowany Inkwizytor N Corp., Nieustraszony Inkwizytor N Corp..*
 
-**Wydarzenie · Rytuał Pokuty** (piętro 2, sektor 6) — *Ołtarz pokuty*
+**Wydarzenie · Obrzęd skruchy** (piętro 2, sektor 6) — *Ołtarz pokuty*
 
-Nad wielką bramą widniał napis:
+*Zapowiedź:* Czym jest subDesc?
 
-Tylko ci, którzy się skrzą, mogą znaleźć ruch  
-Kłuj się cierniami, doznaj skruchy przez biczowanie
+Nad ogromnymi drzwiami widniał napis:
 
-Wygląda na to, że chce od nas wpatyczania się w kolce.  
-Co robimy.
+“Przebij ciało kolcami i bólem odpokutuj swe winy.”
 
-**Wybór 1:** Odprawiamy obrzęd.
+Tym razem mamy się przebić?  
+Co robić?
 
-*Dalej: Rytuał Pokuty (ciąg dalszy poniżej).*
+**Wybór 1:** Odprawić obrzęd.
 
-**Wybór 2:** Opuszczamy pokój
+*Dalej: Obrzęd skruchy (ciąg dalszy poniżej).*
 
-Po prostu zbyt wiele ryzyka.  
-Nie chce się wydawać rozkazu rzucania kogokolwiek na kolce bez powodu.
+**Wybór 2:** Opuścić komnatę
 
-Opuszczamy pokój.
+Jednak forsowanie tego jest niebezpieczne.  
+Nie chcę też wydawać bezsensownego rozkazu, by ktoś rzucał się na kolce.
 
-**Rytuał Pokuty — ciąg dalszy** *(po wyborze „Odprawiamy obrzęd.”)*
+Opuściliśmy komnatę.
 
-Ktoś musi stanąć na kolcach i przebić własne kończyny.
+**Obrzęd skruchy — ciąg dalszy** *(po wyborze „Odprawić obrzęd.”)*
 
-*Wybór:* Kogo wysłać na kolce?
+Ktoś będzie musiał stanąć na kolcach i sam przebić sobie ręce i nogi.
 
-*Sukces:* Grzesznik wszedł na urządzenie nabite kolcami.  
-Gdy Grzesznik spojrzał na mnie z drżącymi oczami, cicho skinąłem głową.
+*Wybór:* Kogo postawić na tych kolcach?
 
-…Potworny krzyk rozbrzmiał w hali.
+*Sukces:* Grzesznik wchodzi na urządzenie najeżone kolcami.  
+Grzesznik patrzy na mnie drżącymi oczami, a ja w milczeniu kiwam głową.
 
-Wnet drzwi otworzyły się z ciężkim brzękiem.  
-W środku czekała pomarańczowa pieczęć.  
-Zabraliśmy pieczęć, a przebitego kolcami Grzesznik wnieśliśmy z hali.
+…Salę wypełnia krzyk.
 
-*Porażka:* Grzesznik wszedł na urządzenie nabite kolcami.  
-Gdy Grzesznik spojrzał na mnie z drżącymi oczami, cicho skinąłem głową.
+Niedługo potem drzwi otwierają się z głuchym łoskotem.  
+W środku leży pomarańczowa pieczęć.  
+Zabieramy pieczęć oraz nadzianego na kolce Grzesznika i opuszczamy salę.
 
-…Potworny krzyk rozbrzmiał w hali.
+*Porażka:* Grzesznik wchodzi na urządzenie najeżone kolcami.  
+Grzesznik patrzy na mnie drżącymi oczami, a ja w milczeniu kiwam głową.
 
-Lecz nic nie zareagowało.  
-Chyba cierpienie Grzesznika było zbyt krótkie?  
-Kazaliśmy Grzesznikowi próbować rytuału kilkakrotnie, lecz drzwi wciąż się nie otworzyły.
+…Salę wypełnia krzyk.
 
-**Wydarzenie · Ekspozycja Ludzkich Części** (piętro 2, sektor 7) — *Miejsce oczyszczenia*
+Ale nic nie reaguje.  
+Może męka trwała za krótko?  
+Każemy Grzesznikowi kilka razy powtórzyć obrzęd, ale drzwi się nie otwierają.
 
-W rogu głównego rejonu odkryliśmy rząd szklanych pojemników.  
-Wewnątrz nich unosiły się wysuszone organy i kawałki życia, wciąż ożywienie się poruszające.
+**Wydarzenie · Gablota z ludzkimi szczątkami** (piętro 2, sektor 7) — *Miejsce oczyszczenia*
 
-"Żałosna ekspozycja…"
+*Zapowiedź:* Czym jest subDesc?
 
-Pojemniki łatwo można otworzyć. Jeśli chcesz, zdołasz zabrać jeden z kawałków.  
-Co tym razem zrobimy?
+W rogu strefy centralnej znalazłem szklane gabloty.  
+W środku unosiły się części jakichś stworzeń, z pewnością zasuszone, a jednak wciąż żywo się poruszające.
 
-**Wybór 1:** Zabieramy świecącą czaszkę.
+“Tragiczna ekspozycja…”
 
-Zabrano świecącą czaszkę.  
-Miękko promienieje, a czujesz z niej jakieś dziwne ciepło.
+Gabloty łatwo otworzyć. Gdybym chciał, mógłbym chyba zabrać jedną rzecz.  
+Co tym razem?
 
-Inne pojemniki się nie otwierają. Wygląda na to, że można zabrać tylko jeden.  
-Opuściliśmy pojemniki z wybranym przedmiotem.
+**Wybór 1:** Zabrać świecącą czaszkę.
 
-**Wybór 2:** Zabieramy krwawiącą rękę.
+Zabrałem świecącą czaszkę.  
+Świeci łagodnie, a do tego czuć od niej dziwne ciepło. Osobliwe uczucie.
 
-Krwawiący palce przyciągnęły twoją uwagę.  
-Gdy otwierasz pojemnik, by je chwycić, z przekroju wciąż kapie krew.  
-Podnosisz ją za wiecznie drgający palec.
+Inne gabloty się nie otwierają. Najwyraźniej można zabrać tylko jedną rzecz.  
+Zabraliśmy czaszkę i odeszliśmy od gablot.
 
-Inne pojemniki się nie otwierają. Wygląda na to, że można zabrać tylko jeden.  
-Opuściliśmy pojemniki z wybranym przedmiotem.
+**Wybór 2:** Zabrać krwawiącą dłoń.
 
-**Wybór 3:** Zabieramy wijący się język.
+Wzrok przyciągnęły krwawiące palce.  
+Gdy otworzyłem gablotę i je chwyciłem, krew wciąż kapała z miejsca odcięcia.  
+Zabrałem palce, które drgały bez przerwy, jakby z bólu.
 
-Wijący się język nieustannie kusi wzrok.  
-Gdy otwierasz pojemnik i chwytasz go, chlupocze w twojej dłoni.
+Inne gabloty się nie otwierają. Najwyraźniej można zabrać tylko jedną rzecz.  
+Zabraliśmy palce i odeszliśmy od gablot.
 
-Czujesz, jakby język cię wyśmiewał, więc próbujesz wybrać inny, lecz…
+**Wybór 3:** Zabrać wijący się język.
 
-Inne pojemniki się nie otwierają. Wygląda na to, że można zabrać tylko jeden.  
-Trzeba opuścić pojemniki z wybranym przedmiotem.
+Wijący się język wciąż przyciąga wzrok.  
+Gdy otworzyłem gablotę i go chwyciłem, zaczął plaskać i wiercić się w dłoni.
 
-**Wybór 4:** Nie zabieramy niczego.
+Miałem wrażenie, że ten język ze mnie drwi, więc chciałem wybrać coś innego, ale…  
+Inne gabloty się nie otwierają. Najwyraźniej można zabrać tylko jedną rzecz.  
+Zabraliśmy język i odeszliśmy od gablot.
 
-Zdecydowaliśmy, że nic nie zabierzemy.
+**Wybór 4:** Niczego nie zabierać.
 
-Lepiej nie dotykać obrzydliwych organów bez potrzeby.  
-Opuściliśmy pojemniki.
+Postanowiłem niczego nie brać.  
+Lepiej nie ruszać bez potrzeby tych obrzydliwych narządów.  
+Odeszliśmy od gablot.
 
 **Spotkanie 22 · Walka** (piętro 2, sektor 8) — *Wnętrze kościoła*
 
@@ -2316,46 +2323,48 @@ Opuściliśmy pojemniki.
 
 *Opis przy wcześniejszym spotkaniu: Inkwizytor-sadysta N Corp..*
 
-**Wydarzenie · Rytuał Końcowy** (piętro 2, sektor 8) — *Brama 3*
+**Wydarzenie · Obrzęd ostateczny** (piętro 2, sektor 8) — *Brama 3*
 
-Ohydnie zmutowani Inkwizytorzy N Corp. strzegli bramy.  
-Mieliśmy atakować, lecz nie sprawiali wrażenia wrogich w żadnej mierze.
+*Zapowiedź:* Czym jest subDesc?
 
-"Tylko. Wyjątkowi… ludzie. Są dopuszczeni. Do, tego, miejsca."
+Drzwi strzegli Inkwizytorzy N Corp. o osobliwym wyglądzie.  
+Chcieliśmy zaatakować, ale nie przejawiali najmniejszej woli walki.
 
-"By… przejść. Ty, musisz. Dowiedść. Wartości."
+“To. Miejsce. Tylko dla… wyjąt. Kowych. Tylko oni, mogą, wejść.”
 
-Nie wiadomo dokładnie, co oznaczają słowa "dowiedzeniu wartości".  
-Co byłoby najlepiej zrobić?
+“By… przejść. Okażcie, że. Jesteście godni.”
 
-**Wybór 1:** Pokazujemy dowód zaliczenia obrzędów.
+Nijak nie przychodzi mi do głowy, co znaczy “okazać się godnym”.  
+Co robić?
 
-Przypomnieliśmy sobie, co dotąd zbieraliśmy.  
-Jeśli to, przez co przeszła nasza grupa, były "testami", to to, co otrzymaliśmy, musi być dowodem naszej "wartości".
+**Wybór 1:** Pokazać dowody przejścia obrzędów.
 
-"… Możecie, przejść."
+Przypomniałem sobie pieczęcie, które dotąd zdobyliśmy.  
+Skoro to, co robiliśmy, by je zdobyć, było ‘próbą’, to pieczęcie muszą oznaczać ‘godność’.
 
-Inkwizytorzy otworzyli bramę, zawodząc dziwacznymi głosami.
+“…Możecie, przejść.”
 
-"Weź, to. Ze… sobą."
+Inkwizytor przemówił dziwacznym wyciem i otworzył drzwi.
 
-Przyjęwszy wręczany przedmiot, przeszliśmy przez drzwi.
+“Weźcie, to. Ze… sobą.”
 
-**Wybór 2:** Rozstrzygamy słowami.
+Przyjąwszy to, co nam wcisnął, przeszliśmy przez drzwi.
 
-*Dalej: Rytuał Końcowy (ciąg dalszy poniżej).*
+**Wybór 2:** Rozstrzygnąć to słowami.
 
-**Wybór 3:** Rozstrzygamy siłą.
+*Dalej: Obrzęd ostateczny (ciąg dalszy poniżej).*
 
-Wygląda na to, że przemoc będzie naszym najbardziej oczywistym rozwiązaniem.
+**Wybór 3:** Rozwiązać to siłą.
 
-"… He-etyk."
+Najprostszym rozwiązaniem jest jednak siła.
 
-Głos sączący się z drżącego żuchwa musi być czystą wrogością.
+“…He, retycy.”
 
-"Zezwól, bym pomógł... Kierowniku."
+Dźwięk sączący się z drżącej żuchwy to bez wątpienia wrogość.
 
-Sinclair zaciągnął chwyt na broni, determinacja cicho płonąca w jego oczach.
+“Ja też pomogę… Kierowniku.”
+
+Sinclair chwycił broń, a w jego oczach zapłonęła cicha determinacja.
 
 *Walka po tym wyborze:*
 
@@ -2363,29 +2372,29 @@ Sinclair zaciągnął chwyt na broni, determinacja cicho płonąca w jego oczach
 
 *Opis przy wcześniejszym spotkaniu: Czworonożna Bestia, Pełzający Inkwizytor.*
 
-**Rytuał Końcowy — ciąg dalszy** *(po wyborze „Rozstrzygamy słowami.”)*
+**Obrzęd ostateczny — ciąg dalszy** *(po wyborze „Rozstrzygnąć to słowami.”)*
 
-Nie widać innej drogi; pozostaje nam tylko rozmowa.
+Nic szczególnego nie przychodzi mi do głowy. Chyba zostaje tylko rozmowa.
 
-*Wybór:* Kto z nas wszystkich najlepiej przemawia?
+*Wybór:* Który Grzesznik jest najbardziej elokwentny?
 
-*Sukces:* Grzesznik podszedł do Inkwizytora.
+*Sukces:* Grzesznik występuje przed Inkwizytora.
 
-"…Ty, wymowny. Twoje słowa… były przekonujące."
+“…Twoje słowa. Przekonujące, były.”
 
-Po chwili rozmowy Inkwizytor, zadowolony, otworzył nam bramę.
+Po dłuższej rozmowie Inkwizytor, najwyraźniej przekonany, otwiera drzwi.
 
-*Porażka:* Grzesznik podszedł do Inkwizytora.
+*Porażka:* Grzesznik występuje przed Inkwizytora.
 
-"……."
+“…”
 
-Lecz Inkwizytor milczy.
+Inkwizytor nie odpowiada.
 
-"…Odrzucam."
+“…Nie zezwalam.”
 
-Od czasu do czasu padały tylko słowa odmowy.  
-W końcu Grzesznik musiał zrezygnować z rozmowy i wrócić do nas.  
-…Chyba trzeba będzie rozprawiać pięściami.
+Od czasu do czasu pada tylko odmowa.  
+W końcu Grzesznik musi porzucić rozmowę i wrócić.  
+…Zostaje chyba tylko przebić się siłą.
 
 *Walka po porażce:*
 
@@ -2558,37 +2567,37 @@ przy 4+ Instynktach używa umiejętności agresywnych, a przy 0 — defensywnych
 
 *Zapowiedź pojawia się w walce, zanim wydarzenie się zacznie.*
 
-**Punkt wyboru 1**
+**Punkt wyboru 1** — Kromer: wybór 2
 
-*Zapowiedź:* Kromer się męczy. Wkrótce odsłoni słabość.
+*Zapowiedź:* Kromer jest wyczerpana. Zaraz odsłoni słaby punkt.
 
-Kromer ciężko dyszy. Może to skutek uboczny przemiany.
+Kromer ciężko dyszy. Może to skutek uboczny tej przemiany.
 
-Jej postawa jest chwiejna, a wzrok błądzi gdzie indziej.
+Jej postawa się rozchwiała, a wzrok błądzi gdzieś indziej.
 
-Skoro jej skupienie jest zakłócone, być może zdołamy zadać krytyczny cios.
+Teraz, gdy jest rozkojarzona, może uda się zadać potężny cios, który ją powali.
 
-*Wybór:* Kto zdoła wykorzystać tę sposobność?
+*Wybór:* Który Grzesznik nie przepuści tej okazji?
 
-*Sukces:* Grzesznik krążył wokół ciała Kromer, by zbić ją z tropu.
+*Sukces:* Grzesznik krążył wokół mięsistego cielska Kromer, mącąc temu dziecku w głowie.
 
-Wnet wyraźnie pokazała słaby punkt.  
-Grzesznik nie przegapił tej szansy i wbił niszczący cios.
+Wkrótce pojawiła się wyraźna luka.  
+Grzesznik nie przepuścił okazji i zadał śmiertelny cios.
 
-Wydawał się całkiem skuteczny. Głęboka, niezatarta rana została na ciele Kromer.  
-Czy to koniec?
+Chyba był całkiem skuteczny. Na ciele Kromer została głęboka, niezatarta rana.  
+Czy to już koniec?
 
-*Porażka:* Grzesznik krążył wokół ciała Kromer, by zbić ją z tropu.
+*Porażka:* Grzesznik krążył wokół mięsistego cielska Kromer, mącąc temu dziecku w głowie.
 
-"…A."
+“…Ach.”
 
-Lecz z jakiegoś nieznanego powodu Grzesznik nagle zastygł na miejscu.
+Ale co się stało? Grzesznik nagle zastygł w miejscu jak kamień.
 
-Czy to poruszenie z bliskiego widoku wijącego się ciała, czy strach wzbudzony oczami Kromer?
+Czy to dlatego, że zobaczył z bliska te bulgoczące, odrażające ochłapy mięsa, czy może na nieszczęście napotkał przerażające spojrzenie Kromer?
 
-Dziecko wróciło, nie zdążywszy nawet dobyć broni. Wygląda na psychicznie wyczerpane.
+Biedak wrócił, nie zdążywszy nawet dobyć broni. Wygląda na mocno wyczerpanego psychicznie.
 
-Nie da się wiele poradzić. Trzeba walczyć z nią po dawnemu.
+Trudno. Trzeba będzie walczyć jak dotąd.
 
 **Części (anatomia):**
 

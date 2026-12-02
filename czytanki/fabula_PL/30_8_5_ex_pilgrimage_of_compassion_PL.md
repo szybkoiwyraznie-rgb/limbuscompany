@@ -1749,7 +1749,7 @@ Mayors’s emotions gush upward, carried by bubbles.
 
 #### Faro Muerto, Past
 
-**Morski Postrach:** …….
+**Sea Terror:** …….
 **Mayors:** Can you… even understand what I’m saying…?
 Some time had passed since I made Faro Muerto my home.
 Unlike my prediction, the Seaborns’ evolution seemed to have lost its explosive progress, and Fabius seemed to be content just observing their slow development.

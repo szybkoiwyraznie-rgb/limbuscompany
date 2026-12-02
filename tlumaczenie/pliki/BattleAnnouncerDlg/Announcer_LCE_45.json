@@ -1,196 +1,164 @@
 {
   "entries": {
     "dataList[id=announcer_advatk_attr_45_1].dlg": {
-      "pl": "- Gdyby tylko nowi zatrudnieni robili swoją robotę tak dobrze jak oni.\n- Marzenia na niby. Anomalia jak i Distortion mają po tyle reguł zarządczych i odporności do zapamiętania.",
+      "pl": "- Gdyby tylko nowi badacze radzili sobie jak oni…\n- Nierealne marzenie. Anomalie i Zniekształcenia… mają tyle protokołów postępowania i odporności do zapamiętania.",
       "kr_sha256": "919ffe5953a842d9ced892306e32f334dc8dd7bb7bc6d29e1d93bcb911bba16b",
-      "en_sha256": "ca650a74766f9f67820c6dc8d7bbf1f6c7f76ccb2606ba69fb127a495740075c",
-      "origin": "ai"
+      "en_sha256": "ca650a74766f9f67820c6dc8d7bbf1f6c7f76ccb2606ba69fb127a495740075c"
     },
     "dataList[id=announcer_advatk_physical_45_1].dlg": {
-      "pl": "- Chyba ta Anomalia nie wytrzyma już długo.\n- Naturalnie. Kierownik wybrał najbardziej skuteczny środek ataku dla tej sytuacji — to oczywisty rezultat.",
+      "pl": "- Ten obiekt chyba długo nie wytrzyma.\n- Kierownik wybrał skuteczny w tej sytuacji środek ataku, więc to naturalny skutek.",
       "kr_sha256": "96fb3b4fc8ef5124ebd09727db852c7cf66f7cd69b833b94dcfc78ed3fab8ca4",
-      "en_sha256": "6c377ce5ec4b8395c597462ae4bf98f8a3bf8da2c7c717b364073365ef1a5e5e",
-      "origin": "ai"
+      "en_sha256": "6c377ce5ec4b8395c597462ae4bf98f8a3bf8da2c7c717b364073365ef1a5e5e"
     },
     "dataList[id=announcer_ally_adv_45_1].dlg": {
-      "pl": "- Odczyty wyglądają solidnie. Test powinien zakończyć się gładko i czysto, zgodnie z przewidywaniem.\n- Cóż, patrząc na wydarzenia, które dotąd przetrwali, byłoby to już dość anomalne, gdyby mieli kłopotać się z próbą bojową tego podstawowego poziomu.",
+      "pl": "- Dobre odczyty. Zgodnie z przewidywaniami chyba skończy się bez problemu.\n- Cóż. Zważywszy na to, przez co przeszli, dziwne by było, gdyby mieli kłopoty z tak podstawowym testem.",
       "kr_sha256": "186848321da8eaf13d3e94367791022a990d39c1ba89a70ec1cc69ec265e5de3",
-      "en_sha256": "787d5c7a5a6bc349a46fe59e0dbf8479136fb74299e23f7a418bdcfa91316829",
-      "origin": "ai"
+      "en_sha256": "787d5c7a5a6bc349a46fe59e0dbf8479136fb74299e23f7a418bdcfa91316829"
     },
     "dataList[id=announcer_ally_advex_45_1].dlg": {
-      "pl": "- To... jest dość intrygujące. Zmienne stanowczo niekorzystne, a mimo to zdają się zbliżać do rozwiązania.\n- No cóż? Teraz już widać, jaką zasadą kieruje się Kierownik przy dowodzeniu zespołem, prawda?",
+      "pl": "- To… zdumiewające. W tak niekorzystnej sytuacji jednak zmierzają do rozwiązania?\n- I jak? Teraz widać filozofię dowodzenia Kierownika, prawda?",
       "kr_sha256": "93feff37e1da827285c154abf7dc4472a592321c15a7c0c4ec01eb746e099be1",
-      "en_sha256": "6d13c88215a0b3ff00f6ed1ec6f4bf52dd8c428cb92ad89a8a331cd7dac2bc23",
-      "origin": "ai"
+      "en_sha256": "6d13c88215a0b3ff00f6ed1ec6f4bf52dd8c428cb92ad89a8a331cd7dac2bc23"
     },
     "dataList[id=announcer_ally_break_45_1].dlg": {
-      "pl": "- Może najlepiej priorytetowo osłonić wyłączonych z akcji Grzeszników, jeśli nie macie strategii.\n- A co, jeśli <i>to</i> jest ich strategia?\n- No, cóż, cóż. Może da nam to po teście okazję, by udokumentować liczne wyrazy bólu na twarzy Kierownika.",
+      "pl": "- Jeśli nie macie przemyślanej strategii, lepiej osłonić powalonego Grzesznika.\n- A jeśli to jest strategia?\n- Cóż. Trudno. Po teście będzie można dodatkowo udokumentować Kierownika skarżącego się na ból.",
       "kr_sha256": "8c5f21feeae92bcb8b5656aaac48cee24360e5b3e0d326f07831b17314e7fe94",
-      "en_sha256": "da92daa70f7a7fa28a6c3c530113305352c24ab0464904989a6a5059e134bc04",
-      "origin": "ai"
+      "en_sha256": "da92daa70f7a7fa28a6c3c530113305352c24ab0464904989a6a5059e134bc04"
     },
     "dataList[id=announcer_ally_dead_45_1].dlg": {
-      "pl": "- Grzesznik został zabity.\n- Nie podważam waszych możliwości, ale próbuje się nie obojętnieć. Chociaż... biorąc pod uwagę poziom bodźców bólu, wątpię, by obojętnieć przyszło łatwo.",
+      "pl": "- Grzesznik zginął.\n- Nie wątpię w twoje możliwości, ale nie przyzwyczajaj się za bardzo. Cóż. Zważywszy na ten ból, pewnie nie tak łatwo przywyknąć.",
       "kr_sha256": "e58f0e1661d7739a31809fd8501dab1f4ec8747fb2271f29caf7fc46a79ccda3",
-      "en_sha256": "a201ab0b1a325a34bf0ac88a63066c7ff7f3b39c9dc3984ae989410f7a4e1073",
-      "origin": "ai"
+      "en_sha256": "a201ab0b1a325a34bf0ac88a63066c7ff7f3b39c9dc3984ae989410f7a4e1073"
     },
     "dataList[id=announcer_ally_specialbuff_45_1].dlg": {
-      "pl": "- Zostaliście wzmocnieni przez czynniki zewnętrzne, lecz nie trzeba się tym straszyć.\n- Postarajcie się pomyśleć o potencjalnych drogach wykorzystania tej szansy.",
+      "pl": "- To wzmocnienie z czynników zewnętrznych, ale nie trzeba się go aż tak obawiać.\n- Zastanówcie się, jak można to wykorzystać.",
       "kr_sha256": "07980f9e6dc3fe8e7f9e9509ac3f62412c96ccd2adff38216812d8f69b1d006c",
-      "en_sha256": "96ad9027ca4e40dce5ccbc3f1695d3c7e1e7b67f2cdfb377d2f439aed2c1513d",
-      "origin": "ai"
+      "en_sha256": "96ad9027ca4e40dce5ccbc3f1695d3c7e1e7b67f2cdfb377d2f439aed2c1513d"
     },
     "dataList[id=announcer_ally_specialdebuff_45_1].dlg": {
-      "pl": "- Ogólne parametry umiejętności Grzeszników spadły.\n- Chyba niezbyt dobrym pomysłem jest pozwalać, by ten efekt ciągnął się zbyt długo.",
+      "pl": "- Ogólne parametry Grzeszników spadły.\n- Lepiej, żeby ten stan nie trwał długo.",
       "kr_sha256": "17e168556a4338bf407f0fd1af7e1632809115a8309f3cb3a53eadf994f220df",
-      "en_sha256": "dc046838a870451fd7d25f8940e6c586078552ba8d160db0e3a7a6df41c154b0",
-      "origin": "ai"
+      "en_sha256": "dc046838a870451fd7d25f8940e6c586078552ba8d160db0e3a7a6df41c154b0"
     },
     "dataList[id=announcer_battle_defeat_45_1].dlg": {
-      "pl": "- Czyż to nie było dla nich zbyt trudne? Może obniżymy poziom trudności o odrobinę...\n- Hm. Nie, nie trzeba. Jesteśmy pewni, że ta potyczka nauczyła ich cennych lekcji. Zróbmy krótką przerwę, a potem niech spróbują jeszcze raz.",
+      "pl": "- Może test był za trudny? Lepiej by trochę obniżyć…\n- Hm. Nie. Z tej sytuacji też mamy dane, więc nie ma potrzeby obniżać poziomu trudności. Odpocznijcie i spróbujcie ponownie.",
       "kr_sha256": "18b4b641a2ff21fb841bb03c4b23370b98936ddff340542a07230910c1d1eff2",
-      "en_sha256": "788178386274e722c6f4a4f6f1aa3489a8db317b14b31c7ece708c02a4e7d6d0",
-      "origin": "ai"
+      "en_sha256": "788178386274e722c6f4a4f6f1aa3489a8db317b14b31c7ece708c02a4e7d6d0"
     },
     "dataList[id=announcer_battle_win_45_1].dlg": {
-      "pl": "- Ile to już zwycięstw?\n- 17 zwycięstw. Widzę — szansa sukcesu rośnie znacząco, gdy Kierownik trzyma sterownicę.",
+      "pl": "- Które to już zaliczenie?\n- Siedemnaste. Istotnie, gdy dowodzi Kierownik, odsetek zwycięstw jest znacząco wyższy.",
       "kr_sha256": "048fe48935f6b9c58bad7cc8fc99bb3cfeb83e89face001705de9824731cd0cd",
-      "en_sha256": "ce19ba4a8ce26fc11d50a8ca5b35b8025468110c9b13076e8b7e34ca57ea8198",
-      "origin": "ai"
+      "en_sha256": "ce19ba4a8ce26fc11d50a8ca5b35b8025468110c9b13076e8b7e34ca57ea8198"
     },
     "dataList[id=announcer_cheer_45_1].dlg": {
-      "pl": "- Otrzymaliśmy raporty o wszystkim, co dotąd przeżyliście. Przeczytałem też dzienniki obserwacji.\n- Wszyscy tu gorąco pragnęli zobaczyć, jacy to ludzie. Osoby stawiające działanie przed teorią robią się w dzisiejszych czasach rzadkością, w końcu.",
+      "pl": "- Wszystko, przez co państwo dotąd przeszli, dostaliśmy w raportach. Dzienniki obserwacji też już przeczytane.\n- Wszyscy byli ciekawi, co to za ludzie. W dzisiejszych czasach mało kto ma taki duch eksperymentu jak państwo, stawiający czyn ponad teorię.",
       "kr_sha256": "a5bf63f0e6151046cdaa58bb6802eac4d328f8d8768bf76d0d951b2528790f5d",
-      "en_sha256": "be0e6e4867839d0412c6d2a628e0acef471eeb428a2bdf853498ab1e6ba16dae",
-      "origin": "ai"
+      "en_sha256": "be0e6e4867839d0412c6d2a628e0acef471eeb428a2bdf853498ab1e6ba16dae"
     },
     "dataList[id=announcer_cheer_45_2].dlg": {
-      "pl": "- Za dużo testów bojowych? No, to dlatego, że...\n- Raporty sugerowały wysoki poziom zainteresowania tymi «Lochami Lustra», więc zaprojektowałem testy na bazie podobnych doświadczeń.\n- To jak mówić, że lubimy pracę po godzinach, tylko dlatego, że ciągle ją wykonujemy, Szefie...",
+      "pl": "- Za dużo testów bojowych? Eee… to…\n- Analiza przekazanych dokumentów doprowadziła do wniosku, że interesują was “Lochy Lustra”. Uznaliśmy, że lubicie walczyć.\n- To, że ciągle mówimy o nadgodzinach, nie znaczy, że je lubimy, szefie…",
       "kr_sha256": "b6428ca4f065ce52c70652849fd3977c4258f4fb1b7bf7eee06a77495b3be119",
-      "en_sha256": "8bb720f4e5ae65533a375d3b326c84191b50cc5a425e1cbd5cbbf6e916a9e370",
-      "origin": "ai"
+      "en_sha256": "8bb720f4e5ae65533a375d3b326c84191b50cc5a425e1cbd5cbbf6e916a9e370"
     },
     "dataList[id=announcer_danger_45_1].dlg": {
-      "pl": "- Szefie. Powinniśmy przechodzić do następnego punktu planu, bo ryzykujemy, że zabraknie nam czasu.\n- Hm. Już? Godzina zdaje się wymknąć moim rachubom. Kierowniku, czas nam przyznany zdaje się robić dość rzadkim. Proszę kontynuować ekspedycję.",
+      "pl": "- Szefie. Jeśli zaraz nie przejdziemy do następnego punktu planu, zabraknie czasu.\n- Hm. Już tak późno? Kierowniku. Nie zostało wiele czasu, więc pospiesz się nieco.",
       "kr_sha256": "89e04f12af4e95fef0ad9626862423462ce66888f7a63cbc95f6ff635259f8ed",
-      "en_sha256": "0879af5853879746a02f5cb992187b405084711306703d39d8a397d25f23a006",
-      "origin": "ai"
+      "en_sha256": "0879af5853879746a02f5cb992187b405084711306703d39d8a397d25f23a006"
     },
     "dataList[id=announcer_disadvatk_attr_45_1].dlg": {
-      "pl": "- Nie tak wielki błąd. Czy pozwolimy mu przejść?\n- Czemu nie. Oczywiście, że nie możemy oczekiwać zbyt wiele precyzji od zwyczajnych umysłów.\n- Uh-hu... Jasne.",
+      "pl": "- Taki błąd można przepuścić?\n- Cóż. Niech będzie. Dostrojenie każdego takiego szczegółu przerasta umysły zwykłych ludzi.\n- Ach… Jasne.",
       "kr_sha256": "27ea7097bd44a11aa746fde7e107f168cc65d2b766f8ea803cc1a34b3c4d65d8",
-      "en_sha256": "df7d53b06336220771af8e81eb21bdf4b99fee235a8d65b0c20323a648c60900",
-      "origin": "ai"
+      "en_sha256": "df7d53b06336220771af8e81eb21bdf4b99fee235a8d65b0c20323a648c60900"
     },
     "dataList[id=announcer_disadvatk_physical_45_1].dlg": {
-      "pl": "- Co za kreatywne użycie tej zdolności. Najbardziej fascynujące.\n- Szefie, jestem prawie pewien, że to był błąd...\n- Jestem świadomy. Fascynacja nie zawsze oznacza pochwałę.",
+      "pl": "- Tak też można tego używać? Zdumiewające.\n- Może to pomyłka…?\n- Wiem. Dlatego powiedziałem “zdumiewające”, a nie “dobra robota”.",
       "kr_sha256": "1fe733cb014f95d8859664e01d0d1d6924ce21c36b166fcd00a7eb0440fe309a",
-      "en_sha256": "1a31a6287083eeed9a3fc712977de9bd048f247feaf9de69eba25a7e187981c8",
-      "origin": "ai"
+      "en_sha256": "1a31a6287083eeed9a3fc712977de9bd048f247feaf9de69eba25a7e187981c8"
     },
     "dataList[id=announcer_enemy_adv_45_1].dlg": {
-      "pl": "- Eh... Zaczynamy od nowa?\n- Nie, proszę kontynuować na razie. Niektóre dane da się pozyskać tylko w warunkach niekorzystnych.",
+      "pl": "- Eee… Zaczynamy od nowa?\n- Nie, spróbujmy jeszcze chwilę. Niektóre dane można zdobyć tylko w niekorzystnej sytuacji.",
       "kr_sha256": "5b043ded1a3ba763a140a834cd44369b5cfa5a9ca28d241e4d777a00852cb943",
-      "en_sha256": "868895fe0d3361b3cb8f871d3b2868304bb11ea6f5600784f1a175f30dae6f96",
-      "origin": "ai"
+      "en_sha256": "868895fe0d3361b3cb8f871d3b2868304bb11ea6f5600784f1a175f30dae6f96"
     },
     "dataList[id=announcer_enemy_break_45_1].dlg": {
-      "pl": "- Zważywszy na typowe wzorce rozkazów Kierownika, teraz będą z większą agresją celować w nieruchomy cel.\n- Nie—popatrzcie na tę sekcję. Dane mówią, że gdy mają odrobinę luzu, przerzucają uwagę na inny cel...\n- Haha... Prosimy nie zwracać na nas uwagi i skupić się na teście, LCB.",
+      "pl": "- Biorąc pod uwagę styl dowodzenia Kierownika, teraz będzie aktywnie celować w obezwładniony obiekt.\n- Nie. Tu jest wskaźnik, że gdy ma swobodę, bardziej skupia się na innym przeciwniku…\n- Ha, ha… Proszę nie zwracać na nas uwagi i skupić się na teście.",
       "kr_sha256": "b9593cb5f1505dd7ffc5b7110f5623ff9bb7636d4b20d8412ecc1f83bb1c5f14",
-      "en_sha256": "4dc2665a93876eaebbdcf3e89698cbd64c11b8b57ec65b98831a690da0ce5dc2",
-      "origin": "ai"
+      "en_sha256": "4dc2665a93876eaebbdcf3e89698cbd64c11b8b57ec65b98831a690da0ce5dc2"
     },
     "dataList[id=announcer_enemy_destroy_45_1].dlg": {
-      "pl": "- Naprawdę kopnęliście temu w tyłek.\n- Integralność strukturalna Anomalii wyraźnie spadła.",
+      "pl": "- Ale rozwalone!\n- Uszkodzenie obiektu gwałtownie wzrosło.",
       "kr_sha256": "61404f32b31a036c8a35a7356c3d3b00637bb5adb8cc9f07d2237c6388d43222",
-      "en_sha256": "16c6d24d7d652292768d4864d98d533bb67aa9ab29e37fb7d6b7207233dbf93e",
-      "origin": "ai"
+      "en_sha256": "16c6d24d7d652292768d4864d98d533bb67aa9ab29e37fb7d6b7207233dbf93e"
     },
     "dataList[id=announcer_enemy_destroy_45_2].dlg": {
-      "pl": "Czy zidentyfikowaliście tę część jako potencjalne źródło ryzyka? Chciałbym usłyszeć, co weszło w waszą decyzję, by ją usunąć.",
+      "pl": "- Uznaliście to za czynnik ryzyka? Ciekawe, czemu najpierw usunęliście tamtą część. Jeśli był powód, powiedzcie.",
       "kr_sha256": "b319fc8a42d83e8cce59b3e481ea6c3d0751c690822447e59b9ca20b91e9d994",
-      "en_sha256": "521ab5bb777230d7b84a793b30d5f83dec80d483f2bbe649ce9d15eedee06c73",
-      "origin": "ai"
+      "en_sha256": "521ab5bb777230d7b84a793b30d5f83dec80d483f2bbe649ce9d15eedee06c73"
     },
     "dataList[id=announcer_enemy_specialbuff_45_1].dlg": {
-      "pl": "- Stan Anomalii musiał się trochę zmienić. Gdy tylko wychwycicie zmianę, powiedzcie nam— znaczy, zapiszcie to na papierze.\n- Nie zapomnijcie również zarejestrować tykania Kierownika. Będziemy analizować fale i dopasowywać je do sytuacji, w których występują.",
+      "pl": "- Stan obiektu pewnie trochę się zmienił. Jak państwo zauważą, proszę od razu powiedzieć… a nie, proszę nie mówić, tylko zapisać po wszystkim na kartce.\n- Nagrywajcie też dobrze tykanie Kierownika. Trzeba przeanalizować przebieg fali w różnych sytuacjach.",
       "kr_sha256": "1c485bee0ef2b1b8a43cc95592cfba75cf823af84fb5abb6acc44c2dedeb8871",
-      "en_sha256": "fe3abe43b4600dd6712e98909320e579c534c11e42e398cab9795c17b1d67541",
-      "origin": "ai"
+      "en_sha256": "fe3abe43b4600dd6712e98909320e579c534c11e42e398cab9795c17b1d67541"
     },
     "dataList[id=announcer_enemy_specialdebuff_45_1].dlg": {
-      "pl": "- Osłabianie wroga to przyzwoita taktyka. Adekwatna robota.\n- «Adekwatna» od naszego szefa? To ogromna pochwała.",
+      "pl": "- Osłabienie wroga to też dobry sposób. Nieźle.\n- To znaczy, że bardzo dobrze. Szef chwali na swój sposób.",
       "kr_sha256": "02719b1d0b6fb87c48b970a45f280fb2188f17dfb4b33b15749fccaa0c7d3e98",
-      "en_sha256": "464599dc767fd418d68a8cf061b1f8a9297ffbacfc75aaf36126ada6a10da67b",
-      "origin": "ai"
+      "en_sha256": "464599dc767fd418d68a8cf061b1f8a9297ffbacfc75aaf36126ada6a10da67b"
     },
     "dataList[id=announcer_enemy_specialgimmick_45_1].dlg": {
-      "pl": "- Nienawidzę Abnos i Distortion, które to robią.\n- A jednak to właśnie ten typ staje się dużo łatwiejszy do opanowania, gdy nazbiera się dostatek danych. Osobiście uważam je za łatwiejsze niż Anomalie reagujące wyłącznie na przytłaczającą siłę łoma.",
+      "pl": "- Spośród Anomalii i Zniekształceń najbardziej nie znoszę tego typu.\n- A jednak to rodzaj, który można rozgryźć, jeśli zostawi się zapiski. Osobiście uważam, że łatwiej się z nimi mierzyć niż z prostackimi, tępymi obiektami.",
       "kr_sha256": "86cb4b582c695eee2e66fc46c80a42db32e635d50b9fdeb938238336269d2eb7",
-      "en_sha256": "e0f282c791b9837db3a7e74a0f3e044d6666184a7b0fa4ad1c36ce724ecc7c51",
-      "origin": "ai"
+      "en_sha256": "e0f282c791b9837db3a7e74a0f3e044d6666184a7b0fa4ad1c36ce724ecc7c51"
     },
     "dataList[id=announcer_enemy_specialskill_45_1].dlg": {
-      "pl": "- Letnia odpowiedź na taką grozę byłaby wysiłkiem bezowocnym.\n- Nie czujcie się zmuszeni hamować się z używaniem E.G.O. Ściany laboratorium to wytrzymają.",
+      "pl": "- Letnia reakcja nie przyniesie dobrych rezultatów.\n- Laboratorium jest solidnie zbudowane, więc śmiało można korzystać z E.G.O.",
       "kr_sha256": "f83b4bd7da81fc1996741fe4aaffdde321f8bdab34bc0ad9735335410766b7e2",
-      "en_sha256": "7d2369d7c378679a2ef903188d3c505fdc7418a53aa8f1b7e2b5e4186bc35104",
-      "origin": "ai"
+      "en_sha256": "7d2369d7c378679a2ef903188d3c505fdc7418a53aa8f1b7e2b5e4186bc35104"
     },
     "dataList[id=announcer_equip_45_1].dlg": {
-      "pl": "- Departament LCB wkrótce przybędzie. Wierzę, że przygotowania stoją na porządku?\n- Tak, Szefie. Ponad 100 procesów przeglądu, w tym 27 różnych testów bojowych, czeka gotowych.\n- Haha... Obciążenie zmalałoby o połowę, gdybyśmy tylko nie odkładali...",
+      "pl": "- Podobno zaraz przyjedzie dział LCB. Ufam, że wszystko przygotowane.\n- Tak. Ponad sto procedur badawczych, w tym dwadzieścia siedem testów bojowych, jest gotowych.\n- Ha, ha… Gdybyśmy nie odkładali wszystkiego na później, byłoby o połowę mniej…",
       "kr_sha256": "0b632587af0a04d6f182c98da557bfff597e81642d23b3d8e8f3bb94c5418dbf",
-      "en_sha256": "6422cbf0c63980cb552d2e28c67c970f56775ce97aa924a87394058d1e9aa83c",
-      "origin": "ai"
+      "en_sha256": "6422cbf0c63980cb552d2e28c67c970f56775ce97aa924a87394058d1e9aa83c"
     },
     "dataList[id=announcer_killenemy_45_1].dlg": {
-      "pl": "- Tłumienie Anomalii zakończone. Trochę inne niż metoda zwykła z podręcznika, ale niezły rezultat, nie sądzicie?\n- Zapiszmy metodę i odtwórzmy ją potem sami.",
+      "pl": "- Tłumienie obiektu zakończone. Trochę inna metoda niż w instrukcji, ale nie najgorsza, prawda?\n- Zapiszmy ją i sami spróbujmy.",
       "kr_sha256": "15b5477891e65c30ace62d274500f20c8d2e4f72fdb1cb459c9c95b5c7bd9c50",
-      "en_sha256": "51e56761ee9110ad2a8afc969096cc2473f38132afc46edd6fd2cf0afe1f27e1",
-      "origin": "ai"
+      "en_sha256": "51e56761ee9110ad2a8afc969096cc2473f38132afc46edd6fd2cf0afe1f27e1"
     },
     "dataList[id=announcer_multikillenemy_45_1].dlg": {
-      "pl": "- Ładne ruchy. Zastanawiam się, czy pożyczone od Persony?\n- Inne możliwości to powrót własnej biegłości Grzesznika albo pozytywny wpływ rozkazów Kierownika na ich zdolności.\n- Zostawmy to na później i wróćmy do tego przy analizie.",
+      "pl": "- Dobre ruchy. Zasługa zmysłu bojowego wydobytej Tożsamości?\n- Może wróciły wrodzone umiejętności Grzesznika albo to dowodzenie Kierownika wydobyło te zdolności.\n- Trzeba to zapisać i wrócić do tego przy analizie.",
       "kr_sha256": "e516252d9bc2aea37b379a37e21eda8a82d55a5f1f29df877cdd7accecb94fd2",
-      "en_sha256": "7499894892d1946c54699f46f8a835552ca00dc3a2997c699454e988b3e4c140",
-      "origin": "ai"
+      "en_sha256": "7499894892d1946c54699f46f8a835552ca00dc3a2997c699454e988b3e4c140"
     },
     "dataList[id=announcer_round_givebigdmg_45_1].dlg": {
-      "pl": "- Ekstrapolowane wyjście obrażeń przekracza wszystkie projekcje.\n- Hm. Nie jestem pewien, czy mamy w ogóle jakieś indeksy porównawcze dla tych danych. Prześlij mi pośpiesznie wszystkie podobne zapisy testów.",
+      "pl": "- Wyliczone obrażenia wyszły poza przewidywany zakres?\n- Hm. Nie wiem, czy mamy odpowiedni wskaźnik porównawczy. Jeśli są zapisy podobnych eksperymentów, przyślijcie mi je natychmiast.",
       "kr_sha256": "e1ad429395e217754f8220c0583ecb76802056a888bba35437b672da217ebfe2",
-      "en_sha256": "d2b18156a58541714333443a1af7e32d04719497b08ef29ede9fab26f76e876f",
-      "origin": "ai"
+      "en_sha256": "d2b18156a58541714333443a1af7e32d04719497b08ef29ede9fab26f76e876f"
     },
     "dataList[id=announcer_round_givebigdmg_45_2].dlg": {
-      "pl": "- Ekstrapolowane liczby przewyższają nawet te Alyssy, gdy podniosła swoje Attunement do 93%.\n- W odróżnieniu od wartości odstających ekstrapolowanych z LCA i LCD, te liczby zdają się naprawdę użyteczne. To dobre dane.",
+      "pl": "- Wynik lepszy niż w eksperymencie, w którym Alyssa podniosła dostrojenie do 93%.\n- W odróżnieniu od anomalnych wartości uzyskanych od LCA czy LCD, to się nada. Zdobyliśmy dane wysokiej jakości.",
       "kr_sha256": "3b1541c9bacaa364eae285671f924ab2edfe3257f702bf3c6150bdd522b1739f",
-      "en_sha256": "b3c0803e9e218badd65923500bf9aa0cf918977b4f143e5b727f49205b8b389c",
-      "origin": "ai"
+      "en_sha256": "b3c0803e9e218badd65923500bf9aa0cf918977b4f143e5b727f49205b8b389c"
     },
     "dataList[id=announcer_round_takebigdmg_45_1].dlg": {
-      "pl": "- Hę, nie spodziewałem się, że ta bitwa potoczy się tak. Cierpią znacznie większe straty, niż przewidywano.\n- Musiała zajść potknięcie w dowodzeniu.",
+      "pl": "- O? Więc tak to idzie. Obrażenia większe, niż przewidywaliśmy?\n- Chyba w dowodzeniu był błąd.",
       "kr_sha256": "32d2fe372fd84f3b9f2f1b98b3d2c5508f1ddc254943dd32b1ea9efa65a0d41a",
-      "en_sha256": "01e8e23d55c7aee76a3367ac986f0c555c3434d6e801ed5980465aa0e08e7c7a",
-      "origin": "ai"
+      "en_sha256": "01e8e23d55c7aee76a3367ac986f0c555c3434d6e801ed5980465aa0e08e7c7a"
     },
     "dataList[id=announcer_round_takebigdmg_45_2].dlg": {
-      "pl": "- Jak to się stało? Dowolny wybór Persony? Nieprzewidziane zmienne w trakcie bitwy?\n- Najprawdopodobniej kombinacja wielu, jak to bywa z takimi porażkami. Ufam, że Kierownik będzie uważniejszy przy następnej próbie.",
+      "pl": "- Co jest przyczyną? Dobór Tożsamości bez uwzględnienia cech przeciwnika? Nieprzewidziane zmienne w dowodzeniu?\n- Zwykle w takich razach działa wiele czynników naraz. Cóż. Od następnego testu Kierownik pewnie będzie bardziej uważał.",
       "kr_sha256": "ee9783793f4f3f6987b82c9a0c792eadf0fabfa3ca9eac1cababfe1c84829719",
-      "en_sha256": "7aba19de0b926d1fb739dae30abaccff6c4076637d9ce5ede927eeaf22cf4f74",
-      "origin": "ai"
+      "en_sha256": "7aba19de0b926d1fb739dae30abaccff6c4076637d9ce5ede927eeaf22cf4f74"
     },
     "dataList[id=announcer_specialcheer_45_1].dlg": {
-      "pl": "- Łączna stopa obrażeń przekroczyła próg 70%.\n- Według norm LCE to oznacza przerwanie testu. Jak postępujemy, Szefie?",
+      "pl": "- Łączny wskaźnik strat przekroczył 70%.\n- Według standardów LCE ta wartość oznacza przerwanie testu. Co robimy, szefie?",
       "kr_sha256": "a236f1aa7155f493e3e4d8d6b4fde381e8a0b0706d688f4d179044f317fafa0e",
-      "en_sha256": "1b48018300f088667dbc569146666c7cda6995a4bf58d4ac62b6e7567f08ca44",
-      "origin": "ai"
+      "en_sha256": "1b48018300f088667dbc569146666c7cda6995a4bf58d4ac62b6e7567f08ca44"
     },
     "dataList[id=announcer_specialcheer_45_2].dlg": {
-      "pl": "- Hm... Nie powinno być problemów — ma przy sobie Kierownika. Kontynuujcie test.\n- Posłuchaliście go. Przycisk «przerwij» jest tamże, na ścianie, gdyby bitwa okazała się dla was zbyt wielka.",
+      "pl": "- Hm, skoro jest z nimi Kierownik, wszystko będzie dobrze. Kontynuujcie.\n- Tak mówi szef. Ale jeśli będzie zbyt ciężko, proszę wcisnąć przycisk przerwania eksperymentu na ścianie.",
       "kr_sha256": "81fa3e2a2a7cd08b0d655477ecac96fcb2e00ac639379aef1ab04a242b734fc5",
-      "en_sha256": "4a9d044fce43f0e0a6a103197417e46664673aefeb8af889139f5a90440f4162",
-      "origin": "ai"
+      "en_sha256": "4a9d044fce43f0e0a6a103197417e46664673aefeb8af889139f5a90440f4162"
     }
   }
 }

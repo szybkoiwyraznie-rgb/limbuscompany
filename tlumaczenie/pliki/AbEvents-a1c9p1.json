@@ -1,40 +1,34 @@
 {
   "entries": {
     "dataList[id=130801].behaveDesc": {
-      "pl": "Który Grzesznik sam złapie się na przynętę?",
+      "pl": "Który Grzesznik sam da się złapać na przynętę?",
       "kr_sha256": "edcc324a5f0c06fcd6473c6a094edcea41049a6661396b5a8bc8ffc1e85e2db2",
-      "en_sha256": "af1c21ed646df53e8ad20d2a96c45bd264d691fbaaa2287183cd62573db12af6",
-      "origin": "ai"
+      "en_sha256": "af1c21ed646df53e8ad20d2a96c45bd264d691fbaaa2287183cd62573db12af6"
     },
     "dataList[id=130801].eventDesc": {
-      "pl": "Atakując tę wróżkę ponownie, zmusimy ją do pokazania swej prawdziwej postaci.\n\nTo nie pierwsze spotkanie z tą istotą. Nie będzie tak trudno, jak za pierwszym razem.\n\nGrzesznicy zdają się zgadzać.\n\nWróżka siedziała niemal nieruchomo, jedynie od czasu do czasu drgały jej skrzydła. Jakby wiedziała, że nadejdziecie.",
+      "pl": "Jeśli znów zaatakujemy tę wróżkę, odsłoni się prawdziwa postać tego czegoś.\n\nRaz już się z tym zmierzyliśmy, więc walka pójdzie łatwiej niż za pierwszym razem.\n\nGrzesznicy chyba myślą tak samo.\n\nJakby wiedziała, że idą w jej stronę, wróżka siedzi nieruchomo, zda się, że im się przygląda, i tylko co jakiś czas drżą jej skrzydełka.",
       "kr_sha256": "2cad848fd9d7d9c97c169bf921e3f5c2143cbbf3a5dc9fd6fd18c27e95bd4244",
-      "en_sha256": "ba32339f004b0b476c91d50ba6aedc70c97f7de2d0e2b6f58e07ff91da4dd022",
-      "origin": "ai"
+      "en_sha256": "ba32339f004b0b476c91d50ba6aedc70c97f7de2d0e2b6f58e07ff91da4dd022"
     },
     "dataList[id=130801].failureDesc[#0]": {
-      "pl": "[{0}] rzucił się w stronę wróżki.\n\nLekko odbiwszy się w górę, Grzesznik wymachnął bronią ku wróżce.\n\nAle…\n\n\"Że co... ona unika...?!\"\n\nNo jasne, że nie miało być tak łatwo. Zakładać, że przynęta stoi w miejscu, to myślenie zbyt wygodne.\n\nWróżka też lekko wzbiła się w powietrze i wpatruje się w Grzesznika, który śmiał ją zaatakować.\n\n\"W-wycofaj się! Znowu się rusza!\"\n\n[{0}] próbował uciec, lecz jej właściwe ciało już oplatało mu nogi.\n\nI... co dalej?",
+      "pl": "Grzesznik {0} rzuca się biegiem w stronę wróżki.\n\nOdbija się lekko od ziemi i z rozmachem zamierza się na nią bronią.\n\nAle…\n\n“To… to potrafi robić uniki?”\n\nMoże myśl, że przynęta nie będzie się ruszać, była zbyt naiwna?\n\nGdy Grzesznik oderwał się od ziemi, wróżka też lekko sfrunęła z gałęzi i teraz mierzy wzrokiem tego, kto ją zaatakował.\n\n“N-na razie wyłaź stamtąd! Znowu się zaczyna!”\n\nGrzesznik {0} ze wszystkich sił próbuje się stamtąd wyrwać, ale odsłaniające się już cielsko owija się wokół nóg.\n\nNo i… co teraz?",
       "kr_sha256": "21b06107ddea262841cf4a94cd12f0f405c6e11e08ae6b38d7c4c26b0fc52c12",
-      "en_sha256": "52fef094a76f062594e4beb4222a2703514cab9814e7d1d8e35fa1e36cecc839",
-      "origin": "ai"
+      "en_sha256": "52fef094a76f062594e4beb4222a2703514cab9814e7d1d8e35fa1e36cecc839"
     },
     "dataList[id=130801].prevDesc": {
-      "pl": "Turkusowa wróżka znów pojawiła się na końcu gałęzi.\nTeraz już wszyscy wiedzieli, że to nic innego jak przynęta.",
+      "pl": "Na końcu gałęzi znów pojawia się turkusowa wróżka.\nTeraz już wszyscy wiedzą, że to tylko przynęta.",
       "kr_sha256": "7f05c67e71f7321755b9b8aef387e0a5326465214c9c72807029f18b3cf42ece",
-      "en_sha256": "f9574b5b29531fc6eea854d2fdf5a3eeea534e3701cd9b380f7e9dcbe823b12c",
-      "origin": "ai"
+      "en_sha256": "f9574b5b29531fc6eea854d2fdf5a3eeea534e3701cd9b380f7e9dcbe823b12c"
     },
     "dataList[id=130801].successDesc[#0]": {
-      "pl": "[{0}] rzucił się w stronę wróżki.\n\nLekko odbiwszy się w górę, Grzesznik wymachnął bronią ku wróżce.\n\n\"!!!\"\n\nWróżka jakby krzyczała, lecz z jej ust nie dobiegał żaden dźwięk.\n\nMoże wcale nie krzyczała. Może to tylko kołysały się gałęzie.\n\n\"Oczy się wyłaniają...\"\n\n\"Uciekaj stamtąd! No, zaczyna się od nowa.\"\n\nZ mroku jedno za drugim otwierają się liczne oczy, lśniące.\n\nDrgają, jakby miały na nas wyskoczyć lada moment.\n\nI... co dalej?",
+      "pl": "Grzesznik {0} rzuca się biegiem w stronę wróżki.\n\nOdbija się lekko od ziemi i z rozmachem zamierza się na nią bronią.\n\n“!!!”\n\nWróżka chyba coś krzyczy, ale ten krzyk nie porusza powietrza i nie staje się dźwiękiem.\n\nWięc może to chwianie się wcale nie jest jej agonią, tylko po prostu kołysze się gałąź.\n\n“Oczy wyszły na wierzch…”\n\n“Wynoś się stamtąd! Znowu się zaczyna.”\n\nW czarnym cieniu na ziemi jedno po drugim otwierają się niezliczone oczy.\n\nKołyszą się, jakby lada chwila miały wyskoczyć.\n\nNo i co teraz?",
       "kr_sha256": "0667a365196ee817d5fa3912b44296cc5d41230672aac0f2b0c1eea4796a91d1",
-      "en_sha256": "8f89db814e8995ea966458eff6e50aeba197c95ab01e65b1fe4639a02618ac01",
-      "origin": "ai"
+      "en_sha256": "8f89db814e8995ea966458eff6e50aeba197c95ab01e65b1fe4639a02618ac01"
     },
     "dataList[id=130801].title": {
       "pl": "Wróżkowa Latarnia",
       "kr_sha256": "06be27870d47d95c115f66485cc10961834acb2e93bc75c4adc69bca0faeb1e3",
-      "en_sha256": "81a7f1cbc4c3618bfc4bc0b0955b6365bf1509103602564677f99064602fdc09",
-      "origin": "ai"
+      "en_sha256": "81a7f1cbc4c3618bfc4bc0b0955b6365bf1509103602564677f99064602fdc09"
     }
   }
 }

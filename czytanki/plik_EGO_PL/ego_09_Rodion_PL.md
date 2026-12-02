@@ -629,22 +629,22 @@ Moneta 3: [Przy Trafieniu] Wywołuje [Wybuch Drżenia]. Zmniejsza Licznik [Drże
 
 ## Kwestie E.G.O
 
-- **Aktywacja E.G.O:** Nie mogłam odwrócić niczego…
-- **Aktywacja E.G.O:** Jeśli żarliwe płomienie mogą roztopić serce…
-- **Aktywacja E.G.O:** No cóż, nie mogę drżeć z zimna na wieki.
-- **Aktywacja E.G.O:** To dość lepkie... Nie unikniesz tego!
-- **Aktywacja E.G.O:** Zostaniesz stracony... tak jak zapisano.
-- **Aktywacja E.G.O:** Jedynie ja mogę tańczyć ten piękny taniec... Więc gdy utnę ci kostki...!
-- **Aktywacja E.G.O:** No dalej, miśku~ Tańcz za mną! Tada!
-- **Aktywacja E.G.O:** Powiesić ich, spalić ich. Zmieńcie ich kości w popiół.
-- **Aktywacja E.G.O:** Wiem... Męczące było dojście aż tu? Czemu nie zatrzymasz się na chwilę i nie odetchniesz? Sam ten widok ogrzeje twe serce.
-- **Aktywacja E.G.O:** Wszystkie umysły, które opuściły cię, by błądzić... Zgromadzę je w ramionach, przytulę mocno... i zaniosę do tej mojej wydrążonej zjawy.
-- **Korozja E.G.O:** W popiół… W pył…
-- **Korozja E.G.O:** Zamarznij… a bólu nie będzie.
-- **Korozja E.G.O:** Hmm... Ach, fujka. Nawet nie warte zamiany w perłę!
-- **Korozja E.G.O:** Wszystko zostanie stracone, tak jak zapisano.
-- **Korozja E.G.O:** Ahahaha! Zaostrzę to na tyle, by skrało... Wszystko dla bardziej krwawego, soczystego odcienia czerwieni...!
-- **Korozja E.G.O:** No więc, Rodya. Skrzywdź ich własnymi rękami. Fuhu, tada!
-- **Korozja E.G.O:** Kto to będzie? Ty, czy... ty? Który z was spłoni z większą gracją... Ciekawi mnie?
-- **Korozja E.G.O:** Wyglądasz na strasznie zajętego... Ale naprawdę, zatrzymaj się na chwilę. Spójrz! Te maluchy aż się pchają, by pójść z tobą.
-- **Korozja E.G.O:** Muszę coś trzymać... ściskać to własnymi dłońmi... cokolwiek. Nie chcę zostać wydrążona tak, jak teraz!
+- **Aktywacja E.G.O:** Nie mogłam wszystkiego cofnąć…
+- **Aktywacja E.G.O:** Gdyby gorący płomień mógł roztopić serce…
+- **Aktywacja E.G.O:** W końcu nie można ciągle marznąć.
+- **Aktywacja E.G.O:** Mocno się klei… nie ma szans, żebyś uniknął!
+- **Aktywacja E.G.O:** Zgodnie z zapisem… egzekucja zostanie wykonana.
+- **Aktywacja E.G.O:** Tylko ja mogę tańczyć ten piękny taniec… więc gdy utnę ci kostki…!
+- **Aktywacja E.G.O:** No, Teddy~ Powtarzaj za mną! Ta-dam!
+- **Aktywacja E.G.O:** Powiesić ich i spalić. Aż nie zostanie choćby okruch kości.
+- **Aktywacja E.G.O:** Wiem, ciężko było tu dotrzeć, co? Odpocznij chwilkę. Sam widok cię rozgrzeje.
+- **Aktywacja E.G.O:** Zbiorę wszystkie serca, które od ciebie odeszły i zabłądziły, przytulę je… i zabiorę w moją pustą ułudę.
+- **Korozja E.G.O:** Na węgiel… na węgiel…
+- **Korozja E.G.O:** Jak zamarzniesz… to już nic nie boli.
+- **Korozja E.G.O:** Hmm… Fe, niedobre. Szkoda nawet robić z tego perłę!
+- **Korozja E.G.O:** Tak, jak On zapisał, wszystko zostanie wykonane.
+- **Korozja E.G.O:** Ahaha! Naostrzyć to… dla jeszcze bardziej upojnej czerwieni krwi…!
+- **Korozja E.G.O:** No, Rodia. Teraz sama zadasz ból. Hu, hu, ta-dam!
+- **Korozja E.G.O:** Ty? A może… ty? Ciekawe, kto spłonie z większą klasą?
+- **Korozja E.G.O:** Wyglądasz na zabieganego… Mówię, odpocznij chwilę, no? Patrz, te maluchy tak się rwą, żeby iść z tobą, że aż nie mogą usiedzieć.
+- **Korozja E.G.O:** Muszę złapać… chwycić w dłonie… cokolwiek, zanim zupełnie opustoszeję!

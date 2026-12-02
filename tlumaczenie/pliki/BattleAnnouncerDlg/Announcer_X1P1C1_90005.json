@@ -1,10 +1,9 @@
 {
   "entries": {
     "dataList[id=announcer_x1p1c1_90005_1].dlg": {
-      "pl": "Wesołe Pingwiny!! Redy attacc teraz! Soljers, chawge!!",
+      "pl": "Pingwinki!!! Psystępujemy do natalcia! Żołnieze, do atatu!!!",
       "kr_sha256": "f9aa0cb574431b2e49ad845e91cfffe446fb304d5aff75d1dea815c1ebeac2a5",
-      "en_sha256": "e663a3529e00069be03034cae6d9df389cfb9179b46a7d0c05f37a32d6cfee55",
-      "origin": "ai"
+      "en_sha256": "e663a3529e00069be03034cae6d9df389cfb9179b46a7d0c05f37a32d6cfee55"
     }
   }
 }

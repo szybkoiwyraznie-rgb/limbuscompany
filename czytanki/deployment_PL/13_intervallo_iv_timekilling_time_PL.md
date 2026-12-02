@@ -717,51 +717,53 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Walki i wydarzenia lochu wg mapy gry: piętra i sektory po kolei. „Ścieżka i z n” = sektor z kilkoma węzłami do wyboru (gracz wybiera jeden). Wydarzenia — sama narracja z wyborami; walki, które mogą z nich wyniknąć, z falami. Pod każdą walką karty przeciwników, którzy pojawiają się w tej części po raz pierwszy.*
 
-**Wydarzenie · Punkt Startowy Odnowienia Lochu „Czas Zabijania Czasu”** (sektor 1) — *Głębia Rozpruwacza Czasu*
+**Wydarzenie · Czas zabijania czasu: odnowiony loch, punkt startowy** (sektor 1) — *Głębia Rozpruwacza Czasu*
 
-Wkraczamy do Lochu Umysłu. Przypomina ulicę T Corp.
+Weszliśmy do lochu wyobrażeń przypominającego zaułek T Corp.
 
-Pośród tłumów zapracowanych przechodniów spostrzegamy świecącą maszynę sprzedającą nieopodal.
+Niedaleko, wśród przechodzących ludzi, widać automat z napojami, który zachował swoje światło.
 
-Z ulicami całkowicie pozbawionymi barwy...
+Może dlatego, że ulicy odebrano kolory?
 
-... świat maszyny zdaje się rezonować o wiele żywiej z naszym sercem.
+Światło bijące z automatu wdziera się w serce jeszcze mocniej.
 
-Rozglądając się, inni przechodnie zdają się niczego niezwykłego nie zauważać.
+Idąc za światłem, dotarliśmy do automatu.
 
-Na automacie widnieją rzędy przycisków.
+Znów rozglądam się dookoła, ale inni przechodnie wciąż chyba nie czują nic dziwnego.
+
+Na automacie ciągnie się rząd przycisków.
 
 Co robimy?
 
-**Wybór 1:** Nacisnąć jeden z przycisków w górnym rzędzie.
+**Wybór 1:** Nacisnąć jeden z przycisków w najwyższym rzędzie.
 
-Podnosimy E.G.O Gift, który z głuchym stuknięciem wypadł z automatu.
+Automat z łoskotem wypluł E.G.O Gift, a ja go podniosłem.
 
-Jesteśmy *tak* blisko odsłonięcia prawdy Czasu zabijania czasu.
+Do prawdy o Czasie zabijania czasu zostało już niewiele.
 
-Dokładnie nie wiemy, jak ta sprawa się zakończy...
+Nie wiemy jeszcze, jak skończy się ta sprawa,
 
-... ale postanawiamy ruszać naprzód, mając ten blask za przewodnika.
+ale postanowiliśmy iść naprzód, kierując się tym pełnym światłem jak drogowskazem.
 
 **Wybór 2:** Nacisnąć jeden z przycisków w środkowym rzędzie.
 
-Podnosimy E.G.O Gift, który z głuchym stuknięciem wypadł z automatu.
+Automat z łoskotem wypluł E.G.O Gift, a ja go podniosłem.
 
-Jesteśmy *tak* blisko odsłonięcia prawdy Czasu zabijania czasu.
+Do prawdy o Czasie zabijania czasu zostało już niewiele.
 
-Dokładnie nie wiemy, jak ta sprawa się zakończy...
+Nie wiemy jeszcze, jak skończy się ta sprawa,
 
-... ale postanawiamy ruszać naprzód, mając ten blask za przewodnika.
+ale postanowiliśmy iść naprzód, kierując się tym pełnym światłem jak drogowskazem.
 
-**Wybór 3:** Nacisnąć jeden z przycisków w dolnym rzędzie.
+**Wybór 3:** Nacisnąć jeden z przycisków w najniższym rzędzie.
 
-Podnosimy E.G.O Gift, który z głuchym stuknięciem wypadł z automatu.
+Automat z łoskotem wypluł E.G.O Gift, a ja go podniosłem.
 
-Jesteśmy *tak* blisko odsłonięcia prawdy Czasu zabijania czasu.
+Do prawdy o Czasie zabijania czasu zostało już niewiele.
 
-Dokładnie nie wiemy, jak ta sprawa się zakończy...
+Nie wiemy jeszcze, jak skończy się ta sprawa,
 
-... ale postanawiamy ruszać naprzód, mając ten blask za przewodnika.
+ale postanowiliśmy iść naprzód, kierując się tym pełnym światłem jak drogowskazem.
 
 **Spotkanie 1 · Walka** (sektor 2; ścieżka 1 z 2) — *Głębia Rozpruwacza Czasu*
 
@@ -775,99 +777,99 @@ Dokładnie nie wiemy, jak ta sprawa się zakończy...
 
 *Opis przy wcześniejszym spotkaniu: Gwałtowny jurodiwy, Bystry jurodiwy.*
 
-**Wydarzenie · Robotnik Fabryki** (sektor 3; ścieżka 1 z 3) — *Głębia Rozpruwacza Czasu*
+**Wydarzenie · Robotnik fabryczny** (sektor 3; ścieżka 1 z 3) — *Głębia Rozpruwacza Czasu*
 
-Kolejny ruchliwy, ruchliwy zakład zegarkowy.
+Pewna fabryka zegarów pracuje pełną parą.
 
-„!@#$!#$#!$@#$!$#@$.”
+“!@#$!#$#!$@#$!$#@$.”
 
-Mężczyzna w błyszczących sznurowych butach i schludnym garniturze, widać właściciel fabryki, wrzeszczy na pracowników w poplamionych, zaolejonych kombinezonach.
+Właściciel fabryki w lśniących butach i sztywnym garniturze wrzeszczy na pracowników w umorusanych smarem kombinezonach.
 
-Coś przyciąga jego wzrok, przez co mruży oczy na jednego z pracowników i krzyczy z gniewu.
+Nagle coś zauważa, podchodzi do jednego z pracowników i wpada w szał.
 
-Pracownik, zajęty już swoją robotą, gubi się i próbuje coś powiedzieć, lecz jest tak spowolniony, że i na otwarcie ust potrzebuje mu wieków.
+Pracownik, i tak oszołomiony robotą, próbuje coś powiedzieć, ale jest tak powolny, że samo otwarcie ust zajmuje mu wieki.
 
-Właściciel, umierający z frustracji, wyciąga magnetofon, by odtworzyć własny głos, lecz porozumiewać się nie udaje.
+Właściciel, jakby zaraz miał umrzeć z irytacji, wyjmuje nawet dyktafon i puszcza mu własny głos, ale porozumieć się nie sposób.
 
-„Sprawdziłem właśnie kamerę. Spałeś przez dwie pełne godziny! Masz coś na swoją obronę?”
+“Właśnie sprawdziłem kamery. Przespałeś dwie godziny. Masz coś do powiedzenia?”
 
-„F… … … a… … …”
+“Pro… … … … … …”
 
-„… … b… … … r… … …”
+“… … szę… … … …”
 
-„No mów szybciej, człowieku!”
+“Mówże szybciej!”
 
-Może gdzieś obok jest coś, co rozplącze tę sytuację?
+Może gdzieś w pobliżu są informacje, które pomogą rozwiązać tę sytuację?
 
-**Wybór 1:** Rozejrzyj się ogólnie po całej fabryce.
+**Wybór 1:** Rozejrzeć się po całej fabryce.
 
-*Dalej: Rozejrzyj się ogólnie po całej fabryce. (ciąg dalszy poniżej).*
+*Dalej: Rozejrzeć się po całej fabryce. (ciąg dalszy poniżej).*
 
-**Wybór 2:** Przyjrzyj się bliżej właścicielowi fabryki i pracownikowi.
+**Wybór 2:** Dokładnie przyjrzeć się właścicielowi i pracownikowi.
 
-*Dalej: Przyjrzyj się bliżej właścicielowi fabryki i pracownikowi. (ciąg dalszy poniżej).*
+*Dalej: Dokładnie przyjrzeć się właścicielowi i pracownikowi. (ciąg dalszy poniżej).*
 
-**Rozejrzyj się ogólnie po całej fabryce. — ciąg dalszy** *(po wyborze „Rozejrzyj się ogólnie po całej fabryce.”)*
-
-*Wybór:* Kto pomoże?
-
-*Sukces:* Rozejrzawszy się i pomyślawszy chwilę, Grzesznik spostrzegł, że maszyna w fabryce pracuje na wysokich obrotach.
-
-Grzesznik mówi, że dwie godziny snu mogły rzucać nadmierny ciężar na pozostałych pracowników...
-
-i nawet negatywnie odbić się na liniach produkcyjnych fabryki.
-
-"Masz wprawne oko do problemów."
-
-"Słyszeliście? Koniec z wymówkami — wracajcie do pracy."
-
-Właściciel fabryki mierzy wzrokiem pracownika, który powoli schodzi ze schodów, po czym wręcza nam coś.
-
-"Chciałem dać to mojemu pracownikowi w nagrodę za dobre wyniki, ale chyba nie dam. Proszę, weźcie."
-
-*Porażka:* Grzesznik ze zdziwieniem zauważył, że nikt, łącznie z samym pracownikiem, nie spostrzegł, iż ten przespał dwie pełne godziny.
-
-"Ck, ck. To rzuca cień na wizerunek naszej fabryki."
-
-"Zwalniam cię. Wynoś się."
-
-Coś było nie tak, lecz było już za późno.
-
-Pracownik bardzo powoli osunął się na kolana, łzy napierały mu do oczu, lecz właściciel fabryki nawet nie mrugnął, zanim odwrócił się i opuścił pomieszczenie.
-
-Pozostaliśmy sami z powolnym, rozdzierającym zawodzeniem pracownika.
-
-**Przyjrzyj się bliżej właścicielowi fabryki i pracownikowi. — ciąg dalszy** *(po wyborze „Przyjrzyj się bliżej właścicielowi fabryki i pracownikowi.”)*
+**Rozejrzeć się po całej fabryce. — ciąg dalszy** *(po wyborze „Rozejrzeć się po całej fabryce.”)*
 
 *Wybór:* Kto pomoże?
 
-*Sukces:* Grzesznik przechadzał chwilę między nimi dwojgiem, po czym pojął, że długość ich dni jest zupełnie różna.
+*Sukces:* Grzesznik rozejrzał się, zastanowił i w końcu zauważył, że maszyny w fabryce pracują w szybkim tempie.
 
-W oczach właściciela fabryki, który żyje ośmdziesięciogodzinnymi dniami, mogło wyglądać tak, jakby pracownik przespał dwie pełne godziny.
+Gdy ktoś śpi aż dwie godziny, pozostałym pracownikom przybywa roboty…
 
-Lecz dla pracownika, który żyje tylko sześciogodzinnymi dniami, musiała to być zaledwie dziewięciominutowa drzemka. Grzesznik przekazuje tę informację.
+a i produkcja fabryki mogła na tym ucierpieć - zauważył Grzesznik.
 
-"Hm. Ile godzin dziennie pracujesz?"
+“Celnie wytykasz mu błąd.”
 
-"P...i...ę...ć... g...o...d...z...i...n..."
+“Słyszałeś? Jeśli zamierzasz się wykręcać, nie ma o czym mówić. Wracaj do roboty.”
 
-"Hm, tak. Brzmi wiarygodnie. Tym razem przejdzie mi to płazem, lecz uważaj, by nie popełnić tego błędu ponownie."
+Patrząc, jak pracownik powoli schodzi na dół, właściciel fabryki wyjął coś z kieszeni i nam podał.
 
-Po tych słowach właściciel mija pracownika.
+“Chciałem to dać dobremu pracownikowi, ale widzę, że nie trzeba. Weźcie to.”
 
-Pracownik bardzo powoli skłonił się przed nami z wdzięczności, po czym zostawił coś w naszych dłoniach.
+*Porażka:* Grzesznik zdziwił się, jak można, choćby i z wielkiego zmęczenia, przespać aż dwie godziny i nawet tego nie zauważyć.
 
-*Porażka:* Grzesznik podkreślił, że pracownik żyje krótszymi dniami niż właściciel.
+“Tsk, tsk. Wstyd dla całej fabryki.”
 
-"I czemu miałbym to brać na siebie?"
+“Jesteś zwolniony. Natychmiast.”
 
-"Dziewięć minut, dwie godziny — nie ma różnicy. Nadal postanowiłeś spać w środku dnia pracy. Zwalniam cię."
+Poczułem, że coś poszło nie tak, ale było już za późno.
 
-Coś było nie tak — lecz było już za późno.
+Pracownik ze łzami w oczach powoli osunął się nawet na kolana, ale właściciel fabryki odszedł, nie oglądając się za siebie.
 
-Pracownik bardzo powoli osunął się na kolana, łzy napierały mu do oczu, lecz właściciel fabryki nawet nie mrugnął, zanim odwrócił się i opuścił pomieszczenie.
+Zostaliśmy tylko my i przeciągły lament powolnego pracownika.
 
-Pozostaliśmy sami z powolnym, rozdzierającym zawodzeniem pracownika.
+**Dokładnie przyjrzeć się właścicielowi i pracownikowi. — ciąg dalszy** *(po wyborze „Dokładnie przyjrzeć się właścicielowi i pracownikowi.”)*
+
+*Wybór:* Kto pomoże?
+
+*Sukces:* Grzesznik przechodził od jednego do drugiego, zastanawiał się i w końcu zauważył, że ich doby mają zupełnie inną długość.
+
+Właścicielowi fabryki, którego doba trwa 80 godzin, mogło się wydawać, że pracownik przespał dwie godziny z rzędu…
+
+ale pracownik, którego doba trwa 6 godzin, zdrzemnął się ledwie na jakieś 9 minut - wyjaśnił Grzesznik.
+
+“Hm, ile godzin dziennie pracujesz?”
+
+“5… … go… … dzin… …”
+
+“No tak, mniej więcej tyle. W takim razie tym razem daruję. Następnym razem uważaj.”
+
+Właściciel fabryki chyba zrozumiał sytuację, bo bez słowa minął pracownika.
+
+Wdzięczny za pomoc pracownik bardzo powoli się ukłonił i wcisnął nam coś do ręki.
+
+*Porażka:* Grzesznik wyjaśnił, że każdy z nich ma do dyspozycji inną ilość czasu.
+
+“A ja mam się wczuwać w czyjeś okoliczności?”
+
+“Dziewięć minut czy dwie godziny, spanie to spanie. Jesteś zwolniony. Natychmiast.”
+
+Poczułem, że coś poszło nie tak, ale było już za późno.
+
+Pracownik ze łzami w oczach powoli osunął się nawet na kolana, ale właściciel fabryki odszedł, nie oglądając się za siebie.
+
+Zostaliśmy tylko my i przeciągły lament powolnego pracownika.
 
 **Spotkanie 3 · Walka** (sektor 3; ścieżka 2 z 3) — *Głębia Rozpruwacza Czasu*
 
@@ -875,63 +877,63 @@ Pozostaliśmy sami z powolnym, rozdzierającym zawodzeniem pracownika.
 
 *Opis przy wcześniejszym spotkaniu: Poborca 2. klasy T Corp..*
 
-**Wydarzenie · Pobór Podatków T Corp.** (sektor 3; ścieżka 3 z 3) — *Głębia Rozpruwacza Czasu*
+**Wydarzenie · Pobór podatków T Corp.** (sektor 3; ścieżka 3 z 3) — *Głębia Rozpruwacza Czasu*
 
-Znajdujemy się na przypadkowej ulicy T Corp. Pracownik Poboru zbiera podatki od obywatela.
+Na ulicy T Corp. poborca czasu zatrzymał pewnego człowieka i ściąga od niego podatek.
 
-„Będziecie płacić w czasie, czy w gotówce?”
+“Płaci pan czasem czy pieniędzmi?”
 
-„Jak już powiedzieliśmy, nasz Podatek Czasu już w całości zapłacony! Poza tym trzysta milionów Ahn? To absurd...!”
+“Mówię przecież… zapłaciliśmy cały podatek od czasu! A do tego trzysta milionów ahn…”
 
-„Zapisy stwierdzają, że nabraliście dodatkowych zobowiązań Podatku Czasu z tytułu podatku od darowizny.”
+“To podatek od czasu naliczony z tytułu podatku od darowizny.”
 
-„Nie wierzę. Czy to przez to, że rozdałem swój czas dzieciom z Zaułków?”
+“Chyba nie chodzi o ten czas, który niedawno rozdałem dzieciom z Zaułków?”
 
-„Podarowałem im tylko trzysta godzin, więc jak to nagle turli się w trzysta milionów Ahn podatku?! To nie ma żadnego sensu!”
+“Podarowałem raptem trzysta godzin, a mam zapłacić trzysta milionów ahn podatku od czasu? To chore!”
 
-„Obliczenia podatkowe T Corp. są zawsze wyjątkowo dokładne.”
+“Wyliczenia podatkowe T Corp. są zawsze dokładne.”
 
-Poborca Czasu kroczy ku obywatelowi, by go zneutralizować.
+Poborca czasu wielkimi krokami podchodzi do obywatela, żeby go obezwładnić.
 
-**Wybór 1:** Zagadujemy.
+**Wybór 1:** Zagadnąć.
 
 *Dalej: ciąg dalszy poniżej.*
 
-**Wybór 2:** Omijamy.
+**Wybór 2:** Przejść obok.
 
-Wygląda na to, że będzie się musiał jakoś bronić w Biurze Poboru.
+Wygląda na to, że zostaje mu tylko dogadać się w urzędzie poboru.
 
-Nie tak, by twoja interwencja cokolwiek zmieniła.
+Nasze wtrącanie się niczego nie zmieni.
 
-... Nagle zdajesz sobie sprawę, że to właśnie takie myśli uczyniły z T Corp. to miejsce. Odwracasz się gwałtownie i próbujesz interweniować...
+Nagle dotarło do mnie, że to właśnie takie myślenie uczyniło T Corp. tym, czym jest, więc chciałem go zagadnąć, ale…
 
-... Lecz Poborca Czasu zdążył już wydrzeć czas obywatelowi, spowalniając go do pełzania.
+obywatelowi już odebrano cały czas, jaki miał, i stał się bezgranicznie powolny.
 
-**Ciąg dalszy wydarzenia** *(po wyborze „Zagadujemy.”)*
+**Ciąg dalszy wydarzenia** *(po wyborze „Zagadnąć.”)*
 
 *Wybór:* Kto przemówi?
 
-*Sukces:* Grzesznik twierdzi, że w ich rachubie jest coś nie tak.
+*Sukces:* Grzesznik mówi, że takie wyliczenie jest dziwne.
 
-Pozostali Grzesznicy dodają, że powinniśmy chyba zweryfikować tę kwotę. Ktoś zauważa, że akurat w pobliżu znajduje się biuro poboru.
+Inny Grzesznik, ściągając uwagę gapiów, dodaje, że akurat niedaleko jest punkt poboru, a skoro kwota jest duża, lepiej ją tam sprawdzić.
 
-Szeptana gromada rośnie wokół zamieszania, a Pobieracz czasu w końcu ustępuje.
+Gdy przechodnie zaczynają szeptać, poborca czasu niechętnie kiwa głową.
 
-"Wygląda na to, że nie nosisz przy sobie zegarka."
+“Swoją drogą, nie widzę tu zegarka.”
 
-"Na twoim miejscu nie szukałbym kłopotów."
+“Lepiej nie robić zbyt wiele zamieszania.”
 
-Wyraźnie zirytowany przeszkodą Pobieracz czasu pomrukuje coś pod nosem i odchodzi; lecz najpierw przykleja coś do ubrania Grzesznika.
+Niezadowolony, że przeszkodzono mu w egzekucji, poborca czepia się byle czego, przykleja coś Grzesznikowi i znika.
 
-*Porażka:* Grzesznik twierdzi, że w ich rachubie jest coś nie tak.
+*Porażka:* Grzesznik mówi, że takie wyliczenie jest dziwne.
 
-Pozostali Grzesznicy dodają, że powinniśmy chyba zweryfikować tę kwotę. Ktoś zauważa, że akurat w pobliżu znajduje się biuro poboru.
+Inny Grzesznik, ściągając uwagę gapiów, dodaje, że akurat niedaleko jest punkt poboru, a skoro kwota jest duża, lepiej ją tam sprawdzić.
 
-Szeptana gromada rośnie wokół zamieszania.
+Na ulicy robi się gwarno od szeptów.
 
-"Wygląda na to, że nie nosisz przy sobie zegarka."
+“Swoją drogą, nie widzę tu zegarka.”
 
-"Co więcej, zakładasz spokój naszych poczciwych obywateli. Będę musiał pobrać od ciebie podatek."
+“Skoro w dodatku zakłóca się porządek na ulicy, przystępuję do poboru.”
 
 **Spotkanie 4 · Walka** (sektor 4; ścieżka 1 z 3) — *Głębia Rozpruwacza Czasu*
 
@@ -951,39 +953,39 @@ Szeptana gromada rośnie wokół zamieszania.
 
 *Opis przy wcześniejszym spotkaniu: Poborca 2. klasy T Corp., Poborca 3. klasy T Corp. - Likwidacja.*
 
-**Wydarzenie · Scena Zabójstwa Czasu** (sektor 5) — *Głębia Rozpruwacza Czasu*
+**Wydarzenie · Miejsce zabójstwa czasu** (sektor 5) — *Głębia Rozpruwacza Czasu*
 
-Widzisz ofiarę Time Rippera.
+Jest tu ofiara, która zastygła w bezruchu po ataku Rozpruwacza Czasu.
 
-Nie sposób jej nawet dotknąć przez zjawisko superpozycji przemieszczenia czasoprzestrzennego.
+Z powodu nakładania się przesunięć czasoprzestrzennych nie da się jej nawet dotknąć.
 
-Czy da się jakoś pomóc?
+Czy da się jakoś pomóc temu człowiekowi?
 
-**Wybór 1:** Próbujemy pomóc.
+**Wybór 1:** Pomóc.
 
 *Dalej: ciąg dalszy poniżej.*
 
 **Wybór 2:** Zignorować.
 
-Trzeba ruszyć w pogoń za Time Ripperem.
+Musimy ścigać Rozpruwacza Czasu.
 
 Nie ma czasu do stracenia.
 
-**Ciąg dalszy wydarzenia** *(po wyborze „Próbujemy pomóc.”)*
+**Ciąg dalszy wydarzenia** *(po wyborze „Pomóc.”)*
 
-*Wybór:* Kto przemówi?
+*Wybór:* Który Grzesznik się wypowie?
 
-*Sukces:* Zrobiliście wszystko, co mogliście, lecz nic z tego nie dało znaczącego skutku.
+*Sukces:* Zrobiliśmy wszystko, co w naszej mocy, ale nie zdołaliśmy realnie pomóc.
 
-Nie mogą się ruszać, a nie da się ich fizycznie dotknąć.
+Nie ruszają się, a fizyczna ingerencja nic nie daje.
 
-Natomiast spod stopy ofiary wyjmujesz podejrzanie wyglądający paragon.
+Za to podczas oględzin znaleźliśmy pod stopą ofiary w dynamicznej pozie podejrzany paragon.
 
-To może być poszlaka.
+To może być trop.
 
-*Porażka:* Zrobiliście wszystko, co mogliście, lecz nic z tego nie dało znaczącego skutku.
+*Porażka:* Zrobiliśmy wszystko, co w naszej mocy, ale nie zdołaliśmy realnie pomóc.
 
-Nie mogą się ruszać, a nie da się ich fizycznie dotknąć.
+Nie ruszają się, a fizyczna ingerencja nic nie daje.
 
 **Spotkanie 7 · Walka z Anomalią** (sektor 6; ścieżka 1 z 2) — *Głębia Rozpruwacza Czasu*
 
@@ -1115,51 +1117,51 @@ Nie mogą się ruszać, a nie da się ich fizycznie dotknąć.
 
 *Opis przy wcześniejszym spotkaniu: Poborca 2. klasy T Corp. (wariant 2), Poborca 3. klasy T Corp. - Likwidacja (wariant 2).*
 
-**Wydarzenie · Tajna kryjówka Jurodiwych** (sektor 7; ścieżka 1 z 3) — *Głębia Rozpruwacza Czasu*
+**Wydarzenie · Kryjówka Jurodiwych** (sektor 7; ścieżka 1 z 3) — *Głębia Rozpruwacza Czasu*
 
-Tajna kryjówka Jurodiwych. Jurodiwy z zapałem recytuje teksty, które przekazał im Święty.
+Tajna kryjówka Jurodiwych. Jeden z aktywistów żarliwie odczytuje tam tekst przekazany przez świętego.
 
-„Staliśmy się niczym więcej niż trybikami w maszynie, która istnieje wyłącznie dla przemysłowców, burżuazji i Skrzydeł.”
+“Staliśmy się trybikami fabrykantów, klas posiadających i Skrzydeł.”
 
-„Cóż innego, jakie inne ludzkie więzi pozostały między Obywatelami poza wąskim własnym interesem i bezdusznymi więzami tworzonymi przez kapitał?
+“Jakaż inna więź została między ludźmi Miasta prócz nagiego interesu i bezdusznej gotówki?”
 
-„Wobec tego odrzucimy zimny, pozbawiony uczuć metal, który nazywamy monetą; zamiast tego wymieniać się będziemy ciepłem, którego wzajemnie potrzebujemy!”
+“Dlatego zamiast zimnych monet będziemy wymieniać ciepło, którego sobie nawzajem potrzebujemy, by się rozumieć i dzielić się bez końca!”
 
-„Dla mających prawa Gniazd są tarczami chroniącymi ich przywileje; dla nieposiadających są natomiast łańcuchami, które nas kują!”
+“Czyż prawo Gniazda nie jest jedynie produktem ubocznym bezpieczeństwa posiadaczy i kajdanami, którymi mają władać nad tymi, którzy nie mają nic?”
 
-„Więc wzniecimy się przeciw prawom Gniazda! Pokażemy im gniew nieposiadających!”
+“A zatem sprzeciwimy się prawu Gniazda i pokażemy gniew tych, którzy nie mają nic!”
 
-„Jurodiwi nie mają do stracenia nic prócz łańcuchów; a do zdobycia — świat, w którym nikt nie zna głodu!”
+“Jurodiwi nie mają nic do stracenia prócz swych kajdan, a do zdobycia mają świat, w którym nikt nie chodzi głodny!”
 
-Jurodiwy nagle wskazuje w naszą stronę.
+W tej chwili czytający aktywista wskazał na nas.
 
-Wygląda na to, że będziemy musieli coś odpowiedzieć.
+Chyba trzeba jakoś zareagować.
 
-**Wybór 1:** J-Jurodiwi Miasta, zjednoczcie się!
+**Wybór 1:** J-Jurodiwi Miasta, łączcie się!
 
 *Dalej: ciąg dalszy poniżej.*
 
-**Wybór 2:** Ładna myśl, ale nie ma szans, by zadziałała.
+**Wybór 2:** Dobry pomysł, ale nie ma szans, żeby się udał.
 
-Ledwie Grzesznik kończy, w pokoju natychmiast robi się zimno i cicho.
+Po słowach Grzesznika atmosfera dookoła lodowacieje.
 
-Jurodiwy wyglądający na przywódcę wskazuje na drzwi i daje znak, byście wyszli.
+Aktywista, który wygląda na przywódcę, wskazuje drzwi i daje znak, żebyśmy wyszli.
 
-Opuszczacie miejsce, zanim coś się stanie.
+Zanim spotkało nas coś złego, szybko wynieśliśmy się z kryjówki.
 
-**Ciąg dalszy wydarzenia** *(po wyborze „J-Jurodiwi Miasta, zjednoczcie się!”)*
+**Ciąg dalszy wydarzenia** *(po wyborze „J-Jurodiwi Miasta, łączcie się!”)*
 
-*Wybór:* Kto to zaniesie?
+*Wybór:* Który Grzesznik to przekaże?
 
-*Sukces:* ZJEDNOCZCIE SIĘ!
+*Sukces:* Łączcie się!
 
-Jurodiwy wyciąga kilka butelek alkoholu skradzionych bogaczom i nalewa go na stertę pucharów, nie przestając wykrzykiwać hasła.
+Wykrzykując bez przerwy hasło, jurodiwy wyciąga kilka butelek trunku ukradzionego bogaczom i hojnie nalewa do ustawionych w stos kielichów.
 
-Alkohol przelewa się z najwyższego pucharu, spływając i napełniając puchary niższe.
+Trunek przelewa się z górnego kielicha, spływa niżej i napełnia kielichy pod spodem.
 
-*Porażka:* To było bardzo niezręczne hasło. Wszyscy nagle mierzą cię podejrzliwym wzrokiem.
+*Porażka:* Na niezdarnie wykrzyczane hasło posypały się podejrzliwe spojrzenia.
 
-Zbędnymi wymówkami o pilnych zajęciach błyskawicznie wymykasz się z kryjówki.
+Wymawiając się marnie jakąś pilną sprawą, szybko wymknęliśmy się z kryjówki.
 
 **Spotkanie 9 · Walka z Anomalią** (sektor 7; ścieżka 2 z 3) — *Głębia Rozpruwacza Czasu*
 
@@ -1230,91 +1232,91 @@ Zbędnymi wymówkami o pilnych zajęciach błyskawicznie wymykasz się z kryjów
 - **Pożyczony czas** — na początku walki: zyskuje +4 Licznika [Pożyczony czas T Corp.]
 - **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
-**Wydarzenie · Ulice T Corp.** (sektor 7; ścieżka 3 z 3) — *Głębia Rozpruwacza Czasu*
+**Wydarzenie · Ulica T Corp.** (sektor 7; ścieżka 3 z 3) — *Głębia Rozpruwacza Czasu*
 
-Ludzie każdego stanu, z różną liczbą godzin do dyspozycji w ciągu dnia, mówią i poruszają się w różnym tempie.
+Ludzie, z których każdy ma inny czas, mówią i poruszają się to wolno, to szybko.
 
-Dźwięk tej dziwnej nierówności napełnia ulicę niespójnością.
+Dziwaczne dźwięki biorące się z tego rozjechania wypełniają ulicę nierównowagą.
 
-W tym chaosie dwoje ludzi przykuwa twoją uwagę.
+Wtedy przed oczami przemykają mi dwie osoby wpatrzone w zegarki.
 
-Bogato wyglądający młodzieniec, mimo oczywistego dostatku czasu, szybko rusza w stronę ulic...
+Zamożnie wyglądający młodzieniec, choć zdaje się mieć mnóstwo czasu, śpieszy w stronę ulicy,
 
-... a biednie wyglądający starzec, mimo oczywistego niedostatku czasu, powoli wchodzi do zaułka z pogodną miną.
+a ktoś, kto wygląda na starca, choć czasu ma chyba niewiele, ze spokojną miną skręca w zaułek.
 
-Kogo śledzić?
+Za kim pójść?
 
-**Wybór 1:** Śledzimy młodzieńca.
-
-*Dalej: ciąg dalszy poniżej.*
-
-**Wybór 2:** Śledzimy starca.
+**Wybór 1:** Pójść za młodzieńcem.
 
 *Dalej: ciąg dalszy poniżej.*
 
-**Wybór 3:** Nie śledzimy nikogo.
+**Wybór 2:** Pójść za starcem.
 
-Oni po prostu zajmują się swoimi sprawami, spędzając swój czas po swojemu.
+*Dalej: ciąg dalszy poniżej.*
 
-Czemu ich ścigać? My też wydamy nasz czas po swojemu.
+**Wybór 3:** Nie iść za nikim.
 
-Rozmyślając o nierówności czasu, szliście dalej ulicą.
+Oni po prostu spędzają swój czas.
 
-**Ciąg dalszy wydarzenia** *(po wyborze „Śledzimy młodzieńca.”)*
+To i my nie będziemy za nimi chodzić, tylko spędzimy swój.
 
-*Wybór:* Kto wyruszy?
+Szedłem ulicą, myśląc o niesprawiedliwym czasie.
 
-*Sukces:* Ledwo dogoniwszy młodzieńca, Grzesznik pyta, co go tak spieszy.
+**Ciąg dalszy wydarzenia** *(po wyborze „Pójść za młodzieńcem.”)*
 
-Młodzieniec wciąż zerka na zegarek, wyraźnie niecierpliwiąc się nawet dokończeniem pytania Grzesznika. Co rusz przechadza się z miejsca na miejsce.
+*Wybór:* Kogo o to poprosić?
 
-"Musisz pracować szybko, żeby zdobyć więcej czasu!"
+*Sukces:* Ledwie dogoniliśmy młodzieńca, zapytaliśmy, czemu tak się spieszy, skoro najwyraźniej ma mnóstwo czasu.
 
-"Ten właściciel fabryki? Pewno ma o dziesięć godzin życia więcej niż ja!"
+Młodzieniec, któremu szkoda było nawet czekać, aż Grzesznik skończy mówić, zerka na zegarek i drobnym kroczkiem biega na wszystkie strony.
 
-Grzesznik nachyla się i pyta młodzieńca: "na co zamierzasz zużyć cały ten czas?"
+“Trzeba szybko pracować, żeby mieć więcej czasu!”
 
-"Im więcej czasu, tym więcej godzin mogę pracować! A, spóźniam się! Biegnę, pa!"
+“Tamten właściciel fabryki żyje pewnie o dziesięć godzin dziennie dłużej niż ja!”
 
-Młodzieniec pośpiesznie wpada do budynku.
+Grzesznik przechylił głowę i zapytał, na co mu tyle czasu.
 
-Nigdy się nie dowiedzieliśmy, na co naprawdę chciał wydać cały ten czas.
+“Jak będę miał więcej czasu, będę mógł dłużej pracować! Ach, spóźnię się, lecę.”
 
-Wygląda na to, że w pośpiechu coś upuścił...
+Młodzieniec rzucił, że jest spóźniony, i w pośpiechu wbiegł do budynku.
 
-Lecz jest już za daleko, by mu to oddać.
+Tak i nie dowiedzieliśmy się, na co mu tyle czasu.
 
-*Porażka:* Nie zdołałeś dogonić młodzieńca.
+Tam, gdzie stał, coś zostało.
 
-No cóż.
+Było już za późno, by mu to oddać - zdążył odbiec za daleko.
 
-**Ciąg dalszy wydarzenia** *(po wyborze „Śledzimy starca.”)*
+*Porażka:* Nie zdołaliśmy dogonić młodzieńca.
 
-*Wybór:* Kto wyruszy?
+Trudno.
 
-*Sukces:* Pytasz starca: "Jak możesz się tak uśmiechać, skoro jasne jest, że masz tak mało czasu?"
+**Ciąg dalszy wydarzenia** *(po wyborze „Pójść za starcem.”)*
 
-Starzec łagodnie się uśmiecha, po czym zaczyna coś pisać na kartce.
+*Wybór:* Kogo o to poprosić?
 
-'Życie to nie kwestia tego, ile mamy czasu.'
+*Sukces:* Zapytałem starca, jak może mieć taką minę, skoro najwyraźniej brakuje mu czasu.
 
-'Prawdziwie istotne jest to, jak zużywamy dany nam czas.'
+Starzec uśmiechnął się dobrotliwie i bardzo powoli napisał coś na kartce.
 
-'Jakże mogłbym przybrać inną minę niż uśmiech, skoro w tej chwili przydana mi jest chwila wytchnienia w tak spieszącym się świecie?'
+‘Nie liczy się, ile kto ma czasu.’
 
-Starzec powoli zawraca i odchodzi.
+‘Ważne jest, jak spożytkuje czas, który został mu dany.’
 
-Wygląda na to, że coś zostawił.
+‘Czemuż miałbym się krzywić w tak dobrej chwili, gdy idę sobie powoli przez pędzący świat?’
 
-Podnosisz wzrok, by mu to oddać... lecz starca już nie ma.
+Starzec powoli odwrócił się i odszedł.
 
-*Porażka:* Pytasz starca: "Jak możesz się tak uśmiechać, skoro jasne jest, że masz tak mało czasu?"
+Tam, gdzie stał, coś zostało.
 
-Starzec łagodnie się uśmiecha, po czym zaczyna coś pisać na kartce.
+Podniosłem głowę, żeby mu to oddać, ale starca nie było już widać.
 
-Nie mamy czasu na te bzdury.
+*Porażka:* Zapytałem starca, jak może mieć taką minę, skoro najwyraźniej brakuje mu czasu.
 
-Spieszysz swoją drogą, zostawiając starca za sobą.
+Starzec uśmiechnął się dobrotliwie i bardzo powoli zaczął pisać coś na kartce.
+
+Nie mamy na to czasu.
+
+Zostawiliśmy piszącego starca i pospieszyliśmy dalej.
 
 **Spotkanie 10 · Trudna walka** (sektor 8; ścieżka 1 z 2) — *Głębia Rozpruwacza Czasu*
 
@@ -1395,39 +1397,39 @@ Spieszysz swoją drogą, zostawiając starca za sobą.
 
 *Opis przy wcześniejszym spotkaniu: Gwałtowny jurodiwy, Bystry jurodiwy, Przywódca Jurodiwych z Dystryktu 20 (wariant 2).*
 
-**Wydarzenie · Odnowienie Lochu „Czas Zabijania Czasu” — Synteza** (sektor 9) — *Głębia Rozpruwacza Czasu*
+**Wydarzenie · Czas zabijania czasu: odnowiony loch, fuzja** (sektor 9) — *Głębia Rozpruwacza Czasu*
 
-Zastajemy znajome miejsce odpoczynku.
+Znajomo wyglądające miejsce odpoczynku.
 
-Wejście jest zamknięte, a na szklanych drzwiach przylepiona jest nota.
+Wejście jest zamknięte, a na szklanych drzwiach coś przyklejono.
 
-„Przepraszamy. Z powodów osobistych właściciela nie jesteśmy dziś otwarci.”
+‘Przepraszamy. Z przyczyn osobistych właściciela dziś nieczynne.’
 
-„W zamian urządzenie Syntezy pozostaje dostępne; klienci pragnący skorzystać z Syntezy uprzejmie proszeni są o użycie urządzenia obok wejścia!”
+‘Urządzenie do fuzji jest jednak dostępne. Klientów, którzy chcą skorzystać z fuzji, uprzejmie prosimy o użycie urządzenia obok wejścia. Serdecznie dziękujemy!’
 
 Co robimy?
 
-**Wybór 1:** Spróbujemy włożyć Srebrną Kopertę Zegara i Grawerowane Wskazówki Zegara.
+**Wybór 1:** Włożyć Srebrną Kopertę Zegarka i Grawerowaną Wskazówkę.
 
-Po długiej serii chrzęstów, po chwili z urządzenia wypada E.G.O Gift.
+Po dłuższym klekotaniu z urządzenia wypadł E.G.O Gift.
 
-**Wybór 2:** Spróbujemy włożyć Srebrną Kopertę Zegara i Zardzewiałe Wskazówki Zegara.
+**Wybór 2:** Włożyć Srebrną Kopertę Zegarka i Zardzewiałą Wskazówkę.
 
-Po długiej serii chrzęstów, po chwili z urządzenia wypada E.G.O Gift.
+Po dłuższym klekotaniu z urządzenia wypadł E.G.O Gift.
 
-**Wybór 3:** Spróbujemy włożyć Zblakłą Kopertę Zegara i Grawerowane Wskazówki Zegara.
+**Wybór 3:** Włożyć Wyblakłą Kopertę Zegarka i Grawerowaną Wskazówkę.
 
-Po długiej serii chrzęstów, po chwili z urządzenia wypada E.G.O Gift.
+Po dłuższym klekotaniu z urządzenia wypadł E.G.O Gift.
 
-**Wybór 4:** Spróbujemy włożyć Zblakłą Kopertę Zegara i Zardzewiałe Wskazówki Zegara.
+**Wybór 4:** Włożyć Wyblakłą Kopertę Zegarka i Zardzewiałą Wskazówkę.
 
-Po długiej serii chrzęstów, po chwili z urządzenia wypada E.G.O Gift.
+Po dłuższym klekotaniu z urządzenia wypadł E.G.O Gift.
 
-**Wybór 5:** Nie ma niczego, co wydawałoby się właściwe do włożenia w to urządzenie.
+**Wybór 5:** Nie ma nic, co warto by włożyć.
 
-Nie posiadamy niczego szczególnie nadającego się do włożenia w urządzenie.
+Chyba nie mamy żadnego E.G.O Gift, który warto by włożyć.
 
-Nie pozostaje nic innego, jak zawrócić na drogę.
+Z żalem ruszyliśmy dalej.
 
 **Spotkanie 12 · Walka z bossem** (sektor 10) — *Głębia Rozpruwacza Czasu*
 
@@ -1650,51 +1652,53 @@ Nie pozostaje nic innego, jak zawrócić na drogę.
 
 *Walki i wydarzenia lochu wg mapy gry: piętra i sektory po kolei. „Ścieżka i z n” = sektor z kilkoma węzłami do wyboru (gracz wybiera jeden). Wydarzenia — sama narracja z wyborami; walki, które mogą z nich wyniknąć, z falami. Pod każdą walką karty przeciwników, którzy pojawiają się w tej części po raz pierwszy.*
 
-**Wydarzenie · Punkt Startowy Odnowienia Lochu „Czas Zabijania Czasu”** (sektor 1) — *Głębia Rozpruwacza Czasu*
+**Wydarzenie · Czas zabijania czasu: odnowiony loch, punkt startowy** (sektor 1) — *Głębia Rozpruwacza Czasu*
 
-Wkraczamy do Lochu Umysłu. Przypomina ulicę T Corp.
+Weszliśmy do lochu wyobrażeń przypominającego zaułek T Corp.
 
-Pośród tłumów zapracowanych przechodniów spostrzegamy świecącą maszynę sprzedającą nieopodal.
+Niedaleko, wśród przechodzących ludzi, widać automat z napojami, który zachował swoje światło.
 
-Z ulicami całkowicie pozbawionymi barwy...
+Może dlatego, że ulicy odebrano kolory?
 
-... świat maszyny zdaje się rezonować o wiele żywiej z naszym sercem.
+Światło bijące z automatu wdziera się w serce jeszcze mocniej.
 
-Rozglądając się, inni przechodnie zdają się niczego niezwykłego nie zauważać.
+Idąc za światłem, dotarliśmy do automatu.
 
-Na automacie widnieją rzędy przycisków.
+Znów rozglądam się dookoła, ale inni przechodnie wciąż chyba nie czują nic dziwnego.
+
+Na automacie ciągnie się rząd przycisków.
 
 Co robimy?
 
-**Wybór 1:** Nacisnąć jeden z przycisków w górnym rzędzie.
+**Wybór 1:** Nacisnąć jeden z przycisków w najwyższym rzędzie.
 
-Podnosimy E.G.O Gift, który z głuchym stuknięciem wypadł z automatu.
+Automat z łoskotem wypluł E.G.O Gift, a ja go podniosłem.
 
-Jesteśmy *tak* blisko odsłonięcia prawdy Czasu zabijania czasu.
+Do prawdy o Czasie zabijania czasu zostało już niewiele.
 
-Dokładnie nie wiemy, jak ta sprawa się zakończy...
+Nie wiemy jeszcze, jak skończy się ta sprawa,
 
-... ale postanawiamy ruszać naprzód, mając ten blask za przewodnika.
+ale postanowiliśmy iść naprzód, kierując się tym pełnym światłem jak drogowskazem.
 
 **Wybór 2:** Nacisnąć jeden z przycisków w środkowym rzędzie.
 
-Podnosimy E.G.O Gift, który z głuchym stuknięciem wypadł z automatu.
+Automat z łoskotem wypluł E.G.O Gift, a ja go podniosłem.
 
-Jesteśmy *tak* blisko odsłonięcia prawdy Czasu zabijania czasu.
+Do prawdy o Czasie zabijania czasu zostało już niewiele.
 
-Dokładnie nie wiemy, jak ta sprawa się zakończy...
+Nie wiemy jeszcze, jak skończy się ta sprawa,
 
-... ale postanawiamy ruszać naprzód, mając ten blask za przewodnika.
+ale postanowiliśmy iść naprzód, kierując się tym pełnym światłem jak drogowskazem.
 
-**Wybór 3:** Nacisnąć jeden z przycisków w dolnym rzędzie.
+**Wybór 3:** Nacisnąć jeden z przycisków w najniższym rzędzie.
 
-Podnosimy E.G.O Gift, który z głuchym stuknięciem wypadł z automatu.
+Automat z łoskotem wypluł E.G.O Gift, a ja go podniosłem.
 
-Jesteśmy *tak* blisko odsłonięcia prawdy Czasu zabijania czasu.
+Do prawdy o Czasie zabijania czasu zostało już niewiele.
 
-Dokładnie nie wiemy, jak ta sprawa się zakończy...
+Nie wiemy jeszcze, jak skończy się ta sprawa,
 
-... ale postanawiamy ruszać naprzód, mając ten blask za przewodnika.
+ale postanowiliśmy iść naprzód, kierując się tym pełnym światłem jak drogowskazem.
 
 **Spotkanie 1 · Walka** (sektor 2; ścieżka 1 z 2) — *Głębia Rozpruwacza Czasu*
 
@@ -1708,99 +1712,99 @@ Dokładnie nie wiemy, jak ta sprawa się zakończy...
 
 *Opis przy wcześniejszym spotkaniu: Gwałtowny jurodiwy, Bystry jurodiwy.*
 
-**Wydarzenie · Robotnik Fabryki** (sektor 3; ścieżka 1 z 3) — *Głębia Rozpruwacza Czasu*
+**Wydarzenie · Robotnik fabryczny** (sektor 3; ścieżka 1 z 3) — *Głębia Rozpruwacza Czasu*
 
-Kolejny ruchliwy, ruchliwy zakład zegarkowy.
+Pewna fabryka zegarów pracuje pełną parą.
 
-„!@#$!#$#!$@#$!$#@$.”
+“!@#$!#$#!$@#$!$#@$.”
 
-Mężczyzna w błyszczących sznurowych butach i schludnym garniturze, widać właściciel fabryki, wrzeszczy na pracowników w poplamionych, zaolejonych kombinezonach.
+Właściciel fabryki w lśniących butach i sztywnym garniturze wrzeszczy na pracowników w umorusanych smarem kombinezonach.
 
-Coś przyciąga jego wzrok, przez co mruży oczy na jednego z pracowników i krzyczy z gniewu.
+Nagle coś zauważa, podchodzi do jednego z pracowników i wpada w szał.
 
-Pracownik, zajęty już swoją robotą, gubi się i próbuje coś powiedzieć, lecz jest tak spowolniony, że i na otwarcie ust potrzebuje mu wieków.
+Pracownik, i tak oszołomiony robotą, próbuje coś powiedzieć, ale jest tak powolny, że samo otwarcie ust zajmuje mu wieki.
 
-Właściciel, umierający z frustracji, wyciąga magnetofon, by odtworzyć własny głos, lecz porozumiewać się nie udaje.
+Właściciel, jakby zaraz miał umrzeć z irytacji, wyjmuje nawet dyktafon i puszcza mu własny głos, ale porozumieć się nie sposób.
 
-„Sprawdziłem właśnie kamerę. Spałeś przez dwie pełne godziny! Masz coś na swoją obronę?”
+“Właśnie sprawdziłem kamery. Przespałeś dwie godziny. Masz coś do powiedzenia?”
 
-„F… … … a… … …”
+“Pro… … … … … …”
 
-„… … b… … … r… … …”
+“… … szę… … … …”
 
-„No mów szybciej, człowieku!”
+“Mówże szybciej!”
 
-Może gdzieś obok jest coś, co rozplącze tę sytuację?
+Może gdzieś w pobliżu są informacje, które pomogą rozwiązać tę sytuację?
 
-**Wybór 1:** Rozejrzyj się ogólnie po całej fabryce.
+**Wybór 1:** Rozejrzeć się po całej fabryce.
 
-*Dalej: Rozejrzyj się ogólnie po całej fabryce. (ciąg dalszy poniżej).*
+*Dalej: Rozejrzeć się po całej fabryce. (ciąg dalszy poniżej).*
 
-**Wybór 2:** Przyjrzyj się bliżej właścicielowi fabryki i pracownikowi.
+**Wybór 2:** Dokładnie przyjrzeć się właścicielowi i pracownikowi.
 
-*Dalej: Przyjrzyj się bliżej właścicielowi fabryki i pracownikowi. (ciąg dalszy poniżej).*
+*Dalej: Dokładnie przyjrzeć się właścicielowi i pracownikowi. (ciąg dalszy poniżej).*
 
-**Rozejrzyj się ogólnie po całej fabryce. — ciąg dalszy** *(po wyborze „Rozejrzyj się ogólnie po całej fabryce.”)*
-
-*Wybór:* Kto pomoże?
-
-*Sukces:* Rozejrzawszy się i pomyślawszy chwilę, Grzesznik spostrzegł, że maszyna w fabryce pracuje na wysokich obrotach.
-
-Grzesznik mówi, że dwie godziny snu mogły rzucać nadmierny ciężar na pozostałych pracowników...
-
-i nawet negatywnie odbić się na liniach produkcyjnych fabryki.
-
-"Masz wprawne oko do problemów."
-
-"Słyszeliście? Koniec z wymówkami — wracajcie do pracy."
-
-Właściciel fabryki mierzy wzrokiem pracownika, który powoli schodzi ze schodów, po czym wręcza nam coś.
-
-"Chciałem dać to mojemu pracownikowi w nagrodę za dobre wyniki, ale chyba nie dam. Proszę, weźcie."
-
-*Porażka:* Grzesznik ze zdziwieniem zauważył, że nikt, łącznie z samym pracownikiem, nie spostrzegł, iż ten przespał dwie pełne godziny.
-
-"Ck, ck. To rzuca cień na wizerunek naszej fabryki."
-
-"Zwalniam cię. Wynoś się."
-
-Coś było nie tak, lecz było już za późno.
-
-Pracownik bardzo powoli osunął się na kolana, łzy napierały mu do oczu, lecz właściciel fabryki nawet nie mrugnął, zanim odwrócił się i opuścił pomieszczenie.
-
-Pozostaliśmy sami z powolnym, rozdzierającym zawodzeniem pracownika.
-
-**Przyjrzyj się bliżej właścicielowi fabryki i pracownikowi. — ciąg dalszy** *(po wyborze „Przyjrzyj się bliżej właścicielowi fabryki i pracownikowi.”)*
+**Rozejrzeć się po całej fabryce. — ciąg dalszy** *(po wyborze „Rozejrzeć się po całej fabryce.”)*
 
 *Wybór:* Kto pomoże?
 
-*Sukces:* Grzesznik przechadzał chwilę między nimi dwojgiem, po czym pojął, że długość ich dni jest zupełnie różna.
+*Sukces:* Grzesznik rozejrzał się, zastanowił i w końcu zauważył, że maszyny w fabryce pracują w szybkim tempie.
 
-W oczach właściciela fabryki, który żyje ośmdziesięciogodzinnymi dniami, mogło wyglądać tak, jakby pracownik przespał dwie pełne godziny.
+Gdy ktoś śpi aż dwie godziny, pozostałym pracownikom przybywa roboty…
 
-Lecz dla pracownika, który żyje tylko sześciogodzinnymi dniami, musiała to być zaledwie dziewięciominutowa drzemka. Grzesznik przekazuje tę informację.
+a i produkcja fabryki mogła na tym ucierpieć - zauważył Grzesznik.
 
-"Hm. Ile godzin dziennie pracujesz?"
+“Celnie wytykasz mu błąd.”
 
-"P...i...ę...ć... g...o...d...z...i...n..."
+“Słyszałeś? Jeśli zamierzasz się wykręcać, nie ma o czym mówić. Wracaj do roboty.”
 
-"Hm, tak. Brzmi wiarygodnie. Tym razem przejdzie mi to płazem, lecz uważaj, by nie popełnić tego błędu ponownie."
+Patrząc, jak pracownik powoli schodzi na dół, właściciel fabryki wyjął coś z kieszeni i nam podał.
 
-Po tych słowach właściciel mija pracownika.
+“Chciałem to dać dobremu pracownikowi, ale widzę, że nie trzeba. Weźcie to.”
 
-Pracownik bardzo powoli skłonił się przed nami z wdzięczności, po czym zostawił coś w naszych dłoniach.
+*Porażka:* Grzesznik zdziwił się, jak można, choćby i z wielkiego zmęczenia, przespać aż dwie godziny i nawet tego nie zauważyć.
 
-*Porażka:* Grzesznik podkreślił, że pracownik żyje krótszymi dniami niż właściciel.
+“Tsk, tsk. Wstyd dla całej fabryki.”
 
-"I czemu miałbym to brać na siebie?"
+“Jesteś zwolniony. Natychmiast.”
 
-"Dziewięć minut, dwie godziny — nie ma różnicy. Nadal postanowiłeś spać w środku dnia pracy. Zwalniam cię."
+Poczułem, że coś poszło nie tak, ale było już za późno.
 
-Coś było nie tak — lecz było już za późno.
+Pracownik ze łzami w oczach powoli osunął się nawet na kolana, ale właściciel fabryki odszedł, nie oglądając się za siebie.
 
-Pracownik bardzo powoli osunął się na kolana, łzy napierały mu do oczu, lecz właściciel fabryki nawet nie mrugnął, zanim odwrócił się i opuścił pomieszczenie.
+Zostaliśmy tylko my i przeciągły lament powolnego pracownika.
 
-Pozostaliśmy sami z powolnym, rozdzierającym zawodzeniem pracownika.
+**Dokładnie przyjrzeć się właścicielowi i pracownikowi. — ciąg dalszy** *(po wyborze „Dokładnie przyjrzeć się właścicielowi i pracownikowi.”)*
+
+*Wybór:* Kto pomoże?
+
+*Sukces:* Grzesznik przechodził od jednego do drugiego, zastanawiał się i w końcu zauważył, że ich doby mają zupełnie inną długość.
+
+Właścicielowi fabryki, którego doba trwa 80 godzin, mogło się wydawać, że pracownik przespał dwie godziny z rzędu…
+
+ale pracownik, którego doba trwa 6 godzin, zdrzemnął się ledwie na jakieś 9 minut - wyjaśnił Grzesznik.
+
+“Hm, ile godzin dziennie pracujesz?”
+
+“5… … go… … dzin… …”
+
+“No tak, mniej więcej tyle. W takim razie tym razem daruję. Następnym razem uważaj.”
+
+Właściciel fabryki chyba zrozumiał sytuację, bo bez słowa minął pracownika.
+
+Wdzięczny za pomoc pracownik bardzo powoli się ukłonił i wcisnął nam coś do ręki.
+
+*Porażka:* Grzesznik wyjaśnił, że każdy z nich ma do dyspozycji inną ilość czasu.
+
+“A ja mam się wczuwać w czyjeś okoliczności?”
+
+“Dziewięć minut czy dwie godziny, spanie to spanie. Jesteś zwolniony. Natychmiast.”
+
+Poczułem, że coś poszło nie tak, ale było już za późno.
+
+Pracownik ze łzami w oczach powoli osunął się nawet na kolana, ale właściciel fabryki odszedł, nie oglądając się za siebie.
+
+Zostaliśmy tylko my i przeciągły lament powolnego pracownika.
 
 **Spotkanie 3 · Walka** (sektor 3; ścieżka 2 z 3) — *Głębia Rozpruwacza Czasu*
 
@@ -1808,173 +1812,173 @@ Pozostaliśmy sami z powolnym, rozdzierającym zawodzeniem pracownika.
 
 *Opis przy wcześniejszym spotkaniu: Poborca 2. klasy T Corp..*
 
-**Wydarzenie · Pobór Podatków T Corp.** (sektor 3; ścieżka 3 z 3) — *Głębia Rozpruwacza Czasu*
+**Wydarzenie · Pobór podatków T Corp.** (sektor 3; ścieżka 3 z 3) — *Głębia Rozpruwacza Czasu*
 
-Znajdujemy się na przypadkowej ulicy T Corp. Pracownik Poboru zbiera podatki od obywatela.
+Na ulicy T Corp. poborca czasu zatrzymał pewnego człowieka i ściąga od niego podatek.
 
-„Będziecie płacić w czasie, czy w gotówce?”
+“Płaci pan czasem czy pieniędzmi?”
 
-„Jak już powiedzieliśmy, nasz Podatek Czasu już w całości zapłacony! Poza tym trzysta milionów Ahn? To absurd...!”
+“Mówię przecież… zapłaciliśmy cały podatek od czasu! A do tego trzysta milionów ahn…”
 
-„Zapisy stwierdzają, że nabraliście dodatkowych zobowiązań Podatku Czasu z tytułu podatku od darowizny.”
+“To podatek od czasu naliczony z tytułu podatku od darowizny.”
 
-„Nie wierzę. Czy to przez to, że rozdałem swój czas dzieciom z Zaułków?”
+“Chyba nie chodzi o ten czas, który niedawno rozdałem dzieciom z Zaułków?”
 
-„Podarowałem im tylko trzysta godzin, więc jak to nagle turli się w trzysta milionów Ahn podatku?! To nie ma żadnego sensu!”
+“Podarowałem raptem trzysta godzin, a mam zapłacić trzysta milionów ahn podatku od czasu? To chore!”
 
-„Obliczenia podatkowe T Corp. są zawsze wyjątkowo dokładne.”
+“Wyliczenia podatkowe T Corp. są zawsze dokładne.”
 
-Poborca Czasu kroczy ku obywatelowi, by go zneutralizować.
+Poborca czasu wielkimi krokami podchodzi do obywatela, żeby go obezwładnić.
 
-**Wybór 1:** Zagadujemy.
+**Wybór 1:** Zagadnąć.
 
 *Dalej: ciąg dalszy poniżej.*
 
-**Wybór 2:** Omijamy.
+**Wybór 2:** Przejść obok.
 
-Wygląda na to, że będzie się musiał jakoś bronić w Biurze Poboru.
+Wygląda na to, że zostaje mu tylko dogadać się w urzędzie poboru.
 
-Nie tak, by twoja interwencja cokolwiek zmieniła.
+Nasze wtrącanie się niczego nie zmieni.
 
-... Nagle zdajesz sobie sprawę, że to właśnie takie myśli uczyniły z T Corp. to miejsce. Odwracasz się gwałtownie i próbujesz interweniować...
+Nagle dotarło do mnie, że to właśnie takie myślenie uczyniło T Corp. tym, czym jest, więc chciałem go zagadnąć, ale…
 
-... Lecz Poborca Czasu zdążył już wydrzeć czas obywatelowi, spowalniając go do pełzania.
+obywatelowi już odebrano cały czas, jaki miał, i stał się bezgranicznie powolny.
 
-**Ciąg dalszy wydarzenia** *(po wyborze „Zagadujemy.”)*
+**Ciąg dalszy wydarzenia** *(po wyborze „Zagadnąć.”)*
 
 *Wybór:* Kto przemówi?
 
-*Sukces:* Grzesznik twierdzi, że w ich rachubie jest coś nie tak.
+*Sukces:* Grzesznik mówi, że takie wyliczenie jest dziwne.
 
-Pozostali Grzesznicy dodają, że powinniśmy chyba zweryfikować tę kwotę. Ktoś zauważa, że akurat w pobliżu znajduje się biuro poboru.
+Inny Grzesznik, ściągając uwagę gapiów, dodaje, że akurat niedaleko jest punkt poboru, a skoro kwota jest duża, lepiej ją tam sprawdzić.
 
-Szeptana gromada rośnie wokół zamieszania, a Pobieracz czasu w końcu ustępuje.
+Gdy przechodnie zaczynają szeptać, poborca czasu niechętnie kiwa głową.
 
-"Wygląda na to, że nie nosisz przy sobie zegarka."
+“Swoją drogą, nie widzę tu zegarka.”
 
-"Na twoim miejscu nie szukałbym kłopotów."
+“Lepiej nie robić zbyt wiele zamieszania.”
 
-Wyraźnie zirytowany przeszkodą Pobieracz czasu pomrukuje coś pod nosem i odchodzi; lecz najpierw przykleja coś do ubrania Grzesznika.
+Niezadowolony, że przeszkodzono mu w egzekucji, poborca czepia się byle czego, przykleja coś Grzesznikowi i znika.
 
-*Porażka:* Grzesznik twierdzi, że w ich rachubie jest coś nie tak.
+*Porażka:* Grzesznik mówi, że takie wyliczenie jest dziwne.
 
-Pozostali Grzesznicy dodają, że powinniśmy chyba zweryfikować tę kwotę. Ktoś zauważa, że akurat w pobliżu znajduje się biuro poboru.
+Inny Grzesznik, ściągając uwagę gapiów, dodaje, że akurat niedaleko jest punkt poboru, a skoro kwota jest duża, lepiej ją tam sprawdzić.
 
-Szeptana gromada rośnie wokół zamieszania.
+Na ulicy robi się gwarno od szeptów.
 
-"Wygląda na to, że nie nosisz przy sobie zegarka."
+“Swoją drogą, nie widzę tu zegarka.”
 
-"Co więcej, zakładasz spokój naszych poczciwych obywateli. Będę musiał pobrać od ciebie podatek."
+“Skoro w dodatku zakłóca się porządek na ulicy, przystępuję do poboru.”
 
-**Wydarzenie · Życie Codzienne** (sektor 4; ścieżka 1 z 2) — *Głębia Rozpruwacza Czasu*
+**Wydarzenie · Życie codzienne** (sektor 4; ścieżka 1 z 2) — *Głębia Rozpruwacza Czasu*
 
-"Ach, tam...!"
+“Ej, tam…”
 
-Odwracam wzrok i widzę kogoś chwiejnie kiwającego się przy poręczy... po czym spadającego w dół.
+Odwracam wzrok i widzę, jak ktoś traci równowagę, chwieje się, a potem spada.
 
-Spadającego... jak piórko opadające z wysokości ani zbyt wielkiej, ani zbyt małej; jak ktoś powoli tonący w wodzie.
+Z wysokości ani dużej, ani małej, powoli, jak opadające piórko… albo jakby płynął pod wodą.
 
-"UWAGA!!!"
+“Strzeż się!!!”
 
-Jeden z Grzeszników donośnie krzyczy, uprzedzając nas o niebezpieczeństwie.
+W tej chwili jeden z Grzeszników głośno ostrzegł przed niebezpieczeństwem.
 
-Wszyscy pognaliśmy w stronę miejsca, gdzie spadała ta osoba, lecz gdy dotarliśmy, wciąż powoli opadała z góry; nawet zdążyliśmy wyrównać oddech.
+Wszyscy rzucili się w tamtą stronę, ale kiedy dobiegliśmy, a nawet kiedy łapaliśmy oddech, patrząc w górę, on wciąż powoli spadał z wysoka.
 
-Coś w tej masywności jej upadku każe mi zastanowić się, czy złapać ją będzie tak łatwo i lekko, jak pochwycić powoli opadający arkusz papieru.
+Zdawało się, że złapanie go będzie łatwe i lekkie jak złapanie spadającej kartki papieru.
 
-"... Masa jako czynnik nie do przecenienia w tym wypadku. Mimo ciężkiego tempa upadku, gdybyśmy zatrzymali ją nagle..."
+“…Masy wszak nikt nie unieważni. Jeśli złapiemy go tak po prostu…”
 
-"Możemy przypatrywać się każdej milisekundzie jej kręgosłupa powoli zamieniającego się w pył, i późniejszej, zdecydowanie ostatecznej agonii, rozciągniętej na minuty."
+“Być może zobaczymy, jak obywatel ginie na miejscu, czując, jak powoli miażdży mu się kręgosłup.”
 
-"Fy..."
+“Fuj…”
 
-Mamy jeszcze trochę czasu, nim uderzy o ziemię. Trzeba znaleźć coś, co złagodzi upadek...
+Do upadku zostało jeszcze trochę czasu. Gdyby znaleźć coś, co go zamortyzuje…
 
-**Wybór 1:** Znajdujemy coś, co złagodzi upadek.
+**Wybór 1:** Znaleźć i przynieść coś, co zamortyzuje upadek.
 
-*Dalej: Życie Codzienne (ciąg dalszy poniżej).*
+*Dalej: Życie codzienne (ciąg dalszy poniżej).*
 
-**Wybór 2:** Wyciągamy ramiona, by pochwycić spadającego mieszkańca.
+**Wybór 2:** Wyciągnąć ręce i przygotować się na złapanie spadającego mieszkańca.
 
-*Wynik 1:* "Po co aż tyle. Ludzie, patrzcie, jak się to robi."
+*Wynik 1:* “Po co tyle zachodu. Tu trzeba mieć wprawę.”
 
-Grzesznicy, jakby to było zbędne, zbierają się w krąg i z powodzeniem łapią spadającego.
+Grzesznicy, jakby nie widzieli potrzeby szukania czegokolwiek, stanęli w kręgu i złapali spadającego.
 
-"D-dziękuję bardzo..."
+“D-dziękuję…”
 
-Podziękowawszy, przekazuje nam część tego, co niósł.
+W podzięce oddał nam część tego, co miał przy sobie.
 
-...Bardzo powoli. Grzesznicy zdążyli się przyzwyczaić, więc wszyscy cierpliwie poczekali, po czym odprowadzili go.
+…Nawet to robił powoli, ale Grzesznicy najwyraźniej już przywykli, bo nikt nie marudził; cierpliwie poczekali i odprowadzili go.
 
-*Wynik 2:* "Po co aż tyle. Ludzie, patrzcie, jak się to robi."
+*Wynik 2:* “Po co tyle zachodu. Tu trzeba mieć wprawę.”
 
-Grzesznicy, jakby to było zbędne, zbierają się w krąg i z powodzeniem łapią spadającego.
+Grzesznicy, jakby nie widzieli potrzeby szukania czegokolwiek, stanęli w kręgu i złapali spadającego.
 
-"D-dziękuję bardzo..."
+“D-dziękuję…”
 
-Podziękowawszy, przekazuje nam część tego, co niósł.
+W podzięce oddał nam część tego, co miał przy sobie.
 
-Lecz jestem niemal pewien, że widziałem, jak jednemu Grzesznikowi skręciła się kostka...
+Tyle że ktoś chyba skręcił sobie kolano…
 
-**Życie Codzienne — ciąg dalszy** *(po wyborze „Znajdujemy coś, co złagodzi upadek.”)*
+**Życie codzienne — ciąg dalszy** *(po wyborze „Znaleźć i przynieść coś, co zamortyzuje upadek.”)*
 
-*Wybór:* Kto pójdzie szukać poduszki?
+*Wybór:* Który Grzesznik poszuka poduszki?
 
-*Sukces:* Grzesznik wrócił, niosąc coś w dłoniach.
+*Sukces:* Grzesznik wraca, niosąc coś w rękach.
 
-Wygląda na miękką poduszkę.
+To poduszka, wygląda na miękką.
 
-"Spróbujmy tak, by spadł na tę poduszkę, a nie chwytali go na własne ręce..."
+“Zamiast łapać, lepiej sprawić, żeby spadł prosto na nią…”
 
-Pozostali Grzesznicy szybko odsunęli z okolic przewidywanego miejsca upadku wszystko, co groźne.
+Pozostali Grzesznicy szybko uprzątnęli z miejsca, gdzie miał spaść, wszystko, co wyglądało groźnie.
 
-I Grzesznik rozłożył poduszkę szeroko, czyniąc miejsce upadku mieszkańca bezpiecznym.
+A Grzesznik rozłożył szeroko poduszkę, żeby mieszkaniec bezpiecznie wylądował.
 
-... W końcu spadający człowiek miękko dosiadł na poduszkę. Brzmiało to przyjemnie.
+…W końcu spadający z miękkim, przytulnym odgłosem opadł na poduszkę.
 
-*Porażka:* Grzesznik wrócił, niosąc coś w dłoni.
+*Porażka:* Grzesznik chyba coś znalazł.
 
-Wygląda na miękką poduszkę.
+To poduszka, wygląda na miękką.
 
-Ale...
+Ale…
 
-"Ej, no co ty? Ale ta jest mała!"
+“Ej, no weź. Przecież to jest malutkie.”
 
-Ledwo starczyłaby na przykrycie czyjegoś tułowia.
+Poduszeczka ledwie zakryłaby komuś tułów.
 
-"N-no, w sumie lepiej to niż nie mieć nic do przełamania upadku!"
+“E-e, wszak lepszy rydz niż nic!”
 
-Tak czy inaczej, nie było czasu szukać czegoś innego. Grzesznicy ustawili się w krąg, by przełamać upadek własnymi ciałami.
+Nie było czasu szukać czegoś innego, więc Grzesznicy stanęli możliwie ciasnym kręgiem, żeby złapać go wspólnie.
 
-... I w końcu upadł.
+…I w końcu spadł prosto na Grzeszników.
 
-Amortyzacja rozłożyła się na kilka ciał, a malutka poduszka przynajmniej obroniła plecy tego człowieka, ale...
+Ciężar się rozłożył, a mała poduszka podparła mu plecy, więc wylądował bezpiecznie, ale…
 
-... gdy wszystko się skończyło, większość Grzeszników szwankowała na boku ze złamanymi rękami lub pękniętymi kręgosłupami.
+Grzesznicy mieli chyba połamane ręce albo popękane kręgosłupy.
 
 **Wydarzenie · Poborca T Corp.** (sektor 4; ścieżka 2 z 2) — *Głębia Rozpruwacza Czasu*
 
-"Zatrzymać! Ten rejon jest niedostępny dla obcych!"
+“Stać! To strefa zamknięta dla osób z zewnątrz.”
 
-Człowiek w wysokim cylindrze — chyba pracownik T Corp. — zatrzymuje nas.
+Zatrzymał nas ktoś w wysokim kapeluszu, jak pracownik T Corp.
 
-"Tylko ci, którzy mają kontrakt z T Corp. albo specjalne przepustki, mogą tędy przechodzić."
+“Przejść tędy mogą wyłącznie ci, którzy przyjęli zlecenie od T Corp. albo otrzymali specjalne zezwolenie.”
 
-Widząc, że stoimy zdezorientowani, nie wiedząc, co począć, wskazuje w bok i kontynuuje.
+Może dlatego, że mieliśmy niepewne miny, jakbyśmy nie wiedzieli, co robić, wskazał na bok i ciągnął dalej.
 
-"Hmm, wygląda na to, że macie prawo tędy przechodzić. Chyba zgubiliście przepustkę."
+“Sądząc po reakcji, macie prawo przejścia, tylko zapomnieliście dokumentu.”
 
-"Możecie złożyć wniosek o ponowne wydanie tam, obok. Spróbujcie tam swojego szczęścia."
+“Tam z boku można otrzymać to, czego zapomnieliście. Proszę iść i sprawdzić.”
 
-**Wybór 1:** Otrzymujemy przepustkę.
+**Wybór 1:** Uzyskać zezwolenie.
 
 *Dalej: Poborca T Corp. (ciąg dalszy poniżej).*
 
-**Wybór 2:** Przyjmujemy kontrakt.
+**Wybór 2:** Przyjąć zlecenie.
 
-"Cóż, ostatnio w T Corp. nie brakuje kłopotliwych spraw. Chętnie przyjmiemy pomoc z zewnątrz."
+“Ostatnio i w T Corp. jest mnóstwo kłopotliwych incydentów. Prosimy o pomoc nawet osoby z zewnątrz.”
 
-"Między innymi od Jurodiwych — ogłosili manifest czy coś tam, że zamierzają tutaj urządzić zamieszanie. Wyeliminujcie ich, a wręczymy wam odznakę bez przechodzenia procedury osobnej przepustki." Jak na zawołanie, otoczyła nas grupa ludzi w jaskrawych szalach.
+“Akurat Jurodiwi ogłosili, że zamierzają tu urządzić zadymę. Jeśli ich odeprzecie, dostaniecie odznakę bez wniosku o przepustkę.”Ledwie skończył mówić, zaczęli się pojawiać, jeden po drugim, ludzie w rzucających się w oczy szalikach.
 
 *Walka po tym wyborze:*
 
@@ -1982,19 +1986,19 @@ Widząc, że stoimy zdezorientowani, nie wiedząc, co począć, wskazuje w bok i
 
 *Opis przy wcześniejszym spotkaniu: Gwałtowny jurodiwy, Bystry jurodiwy.*
 
-**Wybór 3:** Okazujemy Ostrzeżenie.
+**Wybór 3:** Pokazać list ostrzegawczy.
 
-"... Rozumiem? Ale... po co?"
+“…Nie rozumiem, o co państwu chodzi.”
 
-"Jaki pożytek moglibyście mieć z prezentowania tego Ostrzeżenia?"
+“Jaki pożytek mają państwo z pokazania listu ostrzegawczego?”
 
-"Zresztą i tak miałem wyszukać wasze nazwiska w systemie, co pokazałoby, że jesteście ostrzeżeni; to znaczy, prędzej czy później i tak— zaraz, może chcialiście mi oszczędzić czasu?"
+“Przecież i tak po sprawdzeniu w systemie dowiedziałbym się, że dostali państwo ostrzeżenie… Ach, czyżby chcieli państwo zaoszczędzić mi czasu?”
 
-"Doceniam taką troskę, drodzy państwo. Nie marnujmy więc więcej czasu i załatwmy to elegancko."
+“Dziękuję za tę troskliwość. W takim razie załatwmy to sprawnie, bez marnowania czasu.”
 
-Wtem, jak na zawołanie, przed punktem przyjęć opada żaluzja, a syrena zaczyna wyć.
+Ledwie skończył mówić, zawyła syrena i roleta przy recepcji opadła.
 
-...Nie minęło długo, a już zostaliśmy otoczeni przez pracowników T Corp.
+…Wkrótce otoczyli nas pracownicy T Corp.
 
 *Walka po tym wyborze:*
 
@@ -2002,35 +2006,35 @@ Wtem, jak na zawołanie, przed punktem przyjęć opada żaluzja, a syrena zaczyn
 
 *Opis przy wcześniejszym spotkaniu: Poborca 2. klasy T Corp..*
 
-**Poborca T Corp. — ciąg dalszy** *(po wyborze „Otrzymujemy przepustkę.”)*
+**Poborca T Corp. — ciąg dalszy** *(po wyborze „Uzyskać zezwolenie.”)*
 
-*Wybór:* Kto pójdzie po przepustkę?
+*Wybór:* Który Grzesznik pójdzie po przepustkę?
 
-*Sukces:* "Przepustki przyjmuje się tutaj."
+*Sukces:* “Wnioski o przepustkę są tutaj.”
 
-Jak wskazał recepcjonista, Grzesznik bez wahania wypełnił zgłoszenie wydania przepustki.
+Zgodnie ze wskazówkami recepcjonisty Grzesznik wypełnia wniosek leżący z boku.
 
-"Prosimy wypełnić tu, tu i jeszcze tu."
+“Proszę jeszcze uzupełnić tu, tu i tu.”
 
-Grzesznik wykonał zadanie jak gdyby nigdy nic.
+Grzesznik uzupełnia wszystko jak gdyby nigdy nic.
 
-"Dla takiego celu pobytu opłata podana jest tutaj."
+“W tym celu należy uiścić taką kwotę w ahn.”
 
-"Ehh..."
+“Eee…”
 
-Grzesznik spojrzał ku nam z konsternacją.
+Grzesznik zerka na nas skonsternowany.
 
-"Ale, tym razem zwycięzca Loterii Czasu przekazał wygraną na opłacenie przepustek cywilów. Cóż za szczodra dusza."
+“Ale tak się składa, że ostatni zwycięzca Loterii Czasu przekazał darowiznę na przepustki dla obywateli w celach przejazdu. Cóż za wspaniałomyślna osoba.”
 
-"A teraz prosimy zapiąć tę odznakę. Po skończeniu sprawy prosimy ją osobiście zwrócić."
+“Proszę, oto plakietka. Po załatwieniu sprawy proszę ją osobiście zwrócić.”
 
-Udało nam się uzyskać przepustkę bez wydawania ani jednego Ahn.
+Na szczęście dostaliśmy przepustkę, nie wydając ani jednego ahn.
 
-*Porażka:* Postanowiliśmy załatwić przepustkę, lecz drzwi już się zamknięto.
+*Porażka:* Mieliśmy pójść po przepustkę, ale drzwi były już zamknięte.
 
-"Czas jest cenniejszy niż Ahn. Następnym razem prosimy przybyć przed godziną zamknięcia."
+“Czas jest cenniejszy niż ahn. Następnym razem prosimy przyjść przed zamknięciem.”
 
-Przed biurem recepcji witała nas tylko pospiesznie nakreślona i przybita kartka.
+Przed recepcją wisiała tylko ta niedbale nabazgrana tabliczka.
 
 **Spotkanie 4 · Walka** (sektor 5; ścieżka 1 z 3) — *Głębia Rozpruwacza Czasu*
 
@@ -2050,39 +2054,39 @@ Przed biurem recepcji witała nas tylko pospiesznie nakreślona i przybita kartk
 
 *Opis przy wcześniejszym spotkaniu: Poborca 2. klasy T Corp., Poborca 3. klasy T Corp. - Likwidacja.*
 
-**Wydarzenie · Scena Zabójstwa Czasu** (sektor 6) — *Głębia Rozpruwacza Czasu*
+**Wydarzenie · Miejsce zabójstwa czasu** (sektor 6) — *Głębia Rozpruwacza Czasu*
 
-Widzisz ofiarę Time Rippera.
+Jest tu ofiara, która zastygła w bezruchu po ataku Rozpruwacza Czasu.
 
-Nie sposób jej nawet dotknąć przez zjawisko superpozycji przemieszczenia czasoprzestrzennego.
+Z powodu nakładania się przesunięć czasoprzestrzennych nie da się jej nawet dotknąć.
 
-Czy da się jakoś pomóc?
+Czy da się jakoś pomóc temu człowiekowi?
 
-**Wybór 1:** Próbujemy pomóc.
+**Wybór 1:** Pomóc.
 
 *Dalej: ciąg dalszy poniżej.*
 
 **Wybór 2:** Zignorować.
 
-Trzeba ruszyć w pogoń za Time Ripperem.
+Musimy ścigać Rozpruwacza Czasu.
 
 Nie ma czasu do stracenia.
 
-**Ciąg dalszy wydarzenia** *(po wyborze „Próbujemy pomóc.”)*
+**Ciąg dalszy wydarzenia** *(po wyborze „Pomóc.”)*
 
-*Wybór:* Kto przemówi?
+*Wybór:* Który Grzesznik się wypowie?
 
-*Sukces:* Zrobiliście wszystko, co mogliście, lecz nic z tego nie dało znaczącego skutku.
+*Sukces:* Zrobiliśmy wszystko, co w naszej mocy, ale nie zdołaliśmy realnie pomóc.
 
-Nie mogą się ruszać, a nie da się ich fizycznie dotknąć.
+Nie ruszają się, a fizyczna ingerencja nic nie daje.
 
-Natomiast spod stopy ofiary wyjmujesz podejrzanie wyglądający paragon.
+Za to podczas oględzin znaleźliśmy pod stopą ofiary w dynamicznej pozie podejrzany paragon.
 
-To może być poszlaka.
+To może być trop.
 
-*Porażka:* Zrobiliście wszystko, co mogliście, lecz nic z tego nie dało znaczącego skutku.
+*Porażka:* Zrobiliśmy wszystko, co w naszej mocy, ale nie zdołaliśmy realnie pomóc.
 
-Nie mogą się ruszać, a nie da się ich fizycznie dotknąć.
+Nie ruszają się, a fizyczna ingerencja nic nie daje.
 
 **Spotkanie 7 · Walka z Anomalią** (sektor 7; ścieżka 1 z 2) — *Głębia Rozpruwacza Czasu*
 
@@ -2096,181 +2100,181 @@ Nie mogą się ruszać, a nie da się ich fizycznie dotknąć.
 
 *Opis przy wcześniejszym spotkaniu: Poborca 2. klasy T Corp. (wariant 2), Poborca 3. klasy T Corp. - Likwidacja (wariant 2).*
 
-**Wydarzenie · Tajna kryjówka Jurodiwych** (sektor 8; ścieżka 1 z 2) — *Głębia Rozpruwacza Czasu*
+**Wydarzenie · Kryjówka Jurodiwych** (sektor 8; ścieżka 1 z 2) — *Głębia Rozpruwacza Czasu*
 
-Tajna kryjówka Jurodiwych. Jurodiwy z zapałem recytuje teksty, które przekazał im Święty.
+Tajna kryjówka Jurodiwych. Jeden z aktywistów żarliwie odczytuje tam tekst przekazany przez świętego.
 
-„Staliśmy się niczym więcej niż trybikami w maszynie, która istnieje wyłącznie dla przemysłowców, burżuazji i Skrzydeł.”
+“Staliśmy się trybikami fabrykantów, klas posiadających i Skrzydeł.”
 
-„Cóż innego, jakie inne ludzkie więzi pozostały między Obywatelami poza wąskim własnym interesem i bezdusznymi więzami tworzonymi przez kapitał?
+“Jakaż inna więź została między ludźmi Miasta prócz nagiego interesu i bezdusznej gotówki?”
 
-„Wobec tego odrzucimy zimny, pozbawiony uczuć metal, który nazywamy monetą; zamiast tego wymieniać się będziemy ciepłem, którego wzajemnie potrzebujemy!”
+“Dlatego zamiast zimnych monet będziemy wymieniać ciepło, którego sobie nawzajem potrzebujemy, by się rozumieć i dzielić się bez końca!”
 
-„Dla mających prawa Gniazd są tarczami chroniącymi ich przywileje; dla nieposiadających są natomiast łańcuchami, które nas kują!”
+“Czyż prawo Gniazda nie jest jedynie produktem ubocznym bezpieczeństwa posiadaczy i kajdanami, którymi mają władać nad tymi, którzy nie mają nic?”
 
-„Więc wzniecimy się przeciw prawom Gniazda! Pokażemy im gniew nieposiadających!”
+“A zatem sprzeciwimy się prawu Gniazda i pokażemy gniew tych, którzy nie mają nic!”
 
-„Jurodiwi nie mają do stracenia nic prócz łańcuchów; a do zdobycia — świat, w którym nikt nie zna głodu!”
+“Jurodiwi nie mają nic do stracenia prócz swych kajdan, a do zdobycia mają świat, w którym nikt nie chodzi głodny!”
 
-Jurodiwy nagle wskazuje w naszą stronę.
+W tej chwili czytający aktywista wskazał na nas.
 
-Wygląda na to, że będziemy musieli coś odpowiedzieć.
+Chyba trzeba jakoś zareagować.
 
-**Wybór 1:** J-Jurodiwi Miasta, zjednoczcie się!
+**Wybór 1:** J-Jurodiwi Miasta, łączcie się!
 
 *Dalej: ciąg dalszy poniżej.*
 
-**Wybór 2:** Ładna myśl, ale nie ma szans, by zadziałała.
+**Wybór 2:** Dobry pomysł, ale nie ma szans, żeby się udał.
 
-Ledwie Grzesznik kończy, w pokoju natychmiast robi się zimno i cicho.
+Po słowach Grzesznika atmosfera dookoła lodowacieje.
 
-Jurodiwy wyglądający na przywódcę wskazuje na drzwi i daje znak, byście wyszli.
+Aktywista, który wygląda na przywódcę, wskazuje drzwi i daje znak, żebyśmy wyszli.
 
-Opuszczacie miejsce, zanim coś się stanie.
+Zanim spotkało nas coś złego, szybko wynieśliśmy się z kryjówki.
 
-**Ciąg dalszy wydarzenia** *(po wyborze „J-Jurodiwi Miasta, zjednoczcie się!”)*
+**Ciąg dalszy wydarzenia** *(po wyborze „J-Jurodiwi Miasta, łączcie się!”)*
 
-*Wybór:* Kto to zaniesie?
+*Wybór:* Który Grzesznik to przekaże?
 
-*Sukces:* ZJEDNOCZCIE SIĘ!
+*Sukces:* Łączcie się!
 
-Jurodiwy wyciąga kilka butelek alkoholu skradzionych bogaczom i nalewa go na stertę pucharów, nie przestając wykrzykiwać hasła.
+Wykrzykując bez przerwy hasło, jurodiwy wyciąga kilka butelek trunku ukradzionego bogaczom i hojnie nalewa do ustawionych w stos kielichów.
 
-Alkohol przelewa się z najwyższego pucharu, spływając i napełniając puchary niższe.
+Trunek przelewa się z górnego kielicha, spływa niżej i napełnia kielichy pod spodem.
 
-*Porażka:* To było bardzo niezręczne hasło. Wszyscy nagle mierzą cię podejrzliwym wzrokiem.
+*Porażka:* Na niezdarnie wykrzyczane hasło posypały się podejrzliwe spojrzenia.
 
-Zbędnymi wymówkami o pilnych zajęciach błyskawicznie wymykasz się z kryjówki.
+Wymawiając się marnie jakąś pilną sprawą, szybko wymknęliśmy się z kryjówki.
 
 **Wydarzenie · Jurodiwi** (sektor 8; ścieżka 2 z 2) — *Głębia Rozpruwacza Czasu*
 
-Z daleka dobiega rozpaczliwy głos.
+Z oddali dobiega żarliwy głos.
 
-"Przyłącz się do nas. Wspólnie rozbijemy to bezprawie."
+“Zostań i ty naszym towarzyszem. Razem zburzymy tę niesprawiedliwość.”
 
 Odzywa się inny głos.
 
-"Ratujemy czas przed ich żałosną, nędzną śmiercią. To święty uczynek."
+“To ratowanie biednego czasu, który żałośnie umiera. Święte dzieło.”
 
-Inny głos mówi podekscytowany.
+Jeszcze inny głos mówi z ożywieniem.
 
-"Zostań fantomowym złodziejem. Fantomowym, rozumiesz? Sprawiedliwym złodziejem. Nie, raczej rozbójnikiem sprawiedliwości?"
+“Zostaniesz złodziejem dżentelmenem. Złodziej dżentelmen, wiesz? Taki sprawiedliwy złodziej. Albo nie, raczej rabuś?”
 
-...Może wykorzystamy tę sposobność, by ich przechytrzyć.
+…Może warto skorzystać z okazji i ich oszukać.
 
-**Wybór 1:** Udajemy, że się przyłączamy.
+**Wybór 1:** Udać, że się dołączamy.
 
 *Dalej: Jurodiwi (ciąg dalszy poniżej).*
 
-**Wybór 2:** Odmawiamy.
+**Wybór 2:** Odmówić.
 
-"Odmowa...? Odrzuciliście naszą propozycję...?"
+“Odmowa…? Odrzucacie naszą propozycję?”
 
-"Nie, wręcz lepiej. Jeszcze nie nadszedł czas, by nasza istota wyszła na jaw."
+“Nie, tak nawet lepiej. Nasze istnienie nie może jeszcze wyjść na jaw.”
 
-"Z początku i tak im nie wierzyłem!"
+“Od początku im nie ufałem!”
 
-"Trzeba było być ostrożniejszym! Już usłyszeli nasz cel!"
+“Trzeba było uważać! Oni już usłyszeli o naszej sprawie!”
 
-Głosy zdają się chwilę kłócić między sobą, po czym postać w końcu podchodzi.
+Rozległy się odgłosy kłótni, aż w końcu, gdy chyba ustalili wspólne zdanie, ktoś wystąpił naprzód.
 
-"Zapomnijcie o tej rozmowie. Widocznie złożyliśmy propozycję w pośpiechu, bez porozumienia nawet wśród nas."
+“Zapomnijcie o tej rozmowie. Zaproponowaliśmy coś, czego nie uzgodniliśmy jeszcze nawet między sobą.”
 
-**Jurodiwi — ciąg dalszy** *(po wyborze „Udajemy, że się przyłączamy.”)*
+**Jurodiwi — ciąg dalszy** *(po wyborze „Udać, że się dołączamy.”)*
 
-*Wybór:* Kto udawać będzie chętnego?
+*Wybór:* Który Grzesznik uda, że się przyłącza?
 
-*Sukces:* Grzesznik skinął na mnie znak i ruszył naprzód.
+*Sukces:* Grzesznik kiwa do mnie głową, jakby dawał znak, i wychodzi naprzód.
 
-"Doskonały wybór! Usuniemy ci mózg i przyjmiemy cię do siebie."
+“Mądry wybór! Zaraz wyjmiemy ci mózg i będziesz mógł być z nami.”
 
-"Czas nagli. Na razie ofiarujemy ci to..."
+“W tej chwili sytuacja jest napięta. Na razie dostaniesz to…”
 
-Grzesznik zwyczajnie chwyta to, co mu podają, i — nie oglądając się za siebie — tup-tup wraca do nas.
+Ledwie Grzesznik chwyta to, co mu podają, rusza ciężkim krokiem prosto do nas, nie oglądając się za siebie.
 
-"... A?"
+“…Hę?”
 
-"M-musisz posłuchać do końca! Bo ty..."
+“M-musisz wysłuchać do końca! Ty…”
 
-"Głupie stwory! Nie rozumiecie? Nas oszukali!"
+“Wy głupki! Nie rozumiecie? Nabrali nas!”
 
-Nie zważaliśmy na nic i ruszyliśmy tam, gdzie mieliśmy początkowo iść.
+Nie zważając na nic, ruszyliśmy tam, dokąd mieliśmy iść.
 
-*Porażka:* Grzesznik skinął na mnie znak i ruszył naprzód.
+*Porażka:* Grzesznik kiwa do mnie głową, jakby dawał znak, i wychodzi naprzód.
 
-Wtedy rozległy się głosy — inne niż te sprzed chwili.
+Wtedy rozległy się inne głosy niż przedtem.
 
-"Zaraz, a czemu mamy im ufać?"
+“Chwila, jak możemy im ufać?”
 
-"Machnęlibyśmy ręką i szli dalej! Przecież niezweryfikowanych nie..."
+“Zignorujmy ich i chodźmy! Ktoś niesprawdzony z założenia…”
 
-"Przykro mi. Najwyraźniej zaproponowaliśmy, zanim sami doszliśmy do zgody. Zapomnijcie wszystko, co było."
+“Przepraszam. Złożyliśmy propozycję, choć sami jeszcze się nie porozumieliśmy. Zapomnijcie o wszystkim, co właśnie mówiliśmy.”
 
-Grzesznik dołożył jeszcze parę słów obrony, jakby mu to na prawdę leżało...
+Grzesznik z żalem dorzuca jeszcze kilka słów, ale…
 
-"A jeśli nie zapomnicie, będziemy musieli zabrać wasz czas."
+“Bo jeśli nie zapomnicie, być może będziemy musieli zabrać wam czas.”
 
-Ów człowiek najwyraźniej nie zamierzał zmieniać zdania; mknął obok nas bez zatrzymania.
+Najwyraźniej nie zamierzał zmieniać zdania; minął nas i poszedł dalej.
 
 **Wydarzenie · Jurodiwi** (sektor 9; ścieżka 1 z 3) — *Głębia Rozpruwacza Czasu*
 
-Zawracamy za róg i natykamy się na dość topornie namalowany plakat.
+W pewnym zaułku wisi plakat, jakby naszkicowany niedbałą ręką.
 
-Na plakacie krótka treść obok małej notki z drogowskazem.
+Obok krótkiego hasła podano wskazówki, jak dotrzeć w pewne miejsce.
 
-'Czas ci siada na karku, a w środku tylko frustracja? Przyłącz się do Jurodiwych.
+‘Nie masz czasu, a masz tylko pretensje? Wstąp do Jurodiwych.
 
-Zgadzasz się żyć, pozwoliwszy bezprawiu deptać cię po twarzy?
+Będziesz żyć, godząc się z niesprawiedliwością?
 
-Czy wolisz żyć, by je zburzyć?
+Czy będziesz żyć, by ją zburzyć?
 
-Pragnij, pragnij mocno!
+Jeśli zapragniesz, gorąco zapragniesz, to możliwe.
 
-Zabierz ten plakat; niech będzie twym biletem kolejowym.
+Jeśli chcesz, zerwij ten plakat i niech będzie twoim biletem na pociąg.
 
-Pod *** zaułkiem, twarzą do *** drogi, idź w tempie 120 km na dzień. Sam.'
+Z zaułka XXX w kierunku drogi XX, z prędkością 120 km na dobę, przybądź w pojedynkę.’
 
-**Wybór 1:** Zrywamy plakat i kierujemy się we wskazane miejsce.
+**Wybór 1:** Zerwać plakat i ruszyć we wskazane miejsce.
 
 *Dalej: Jurodiwi (ciąg dalszy poniżej).*
 
-**Wybór 2:** Ignorujemy plakat.
+**Wybór 2:** Zignorować plakat.
 
-Ciekawi mnie, do czego Jurodiwi rekrutują, lecz trwonić tu czas wydaje się stratą.
+Ciekawe, w jakim celu Jurodiwi werbują członków, ale szkoda tracić tu czas.
 
-Odrywam wzrok od plakatu i spieszymy dalej z Grzesznikami.
+Oderwałem wzrok od plakatu i odszedłem razem z Grzesznikami.
 
-**Wybór 3:** Wymachujemy Chalice of Trickle-down
+**Wybór 3:** Wyciągnąć Kielich Skapywania
 
 Z daleka ktoś się zbliża.
 
-"Zaraz, ten kielich..."
+“Hej, ten kielich…”
 
-"No certo, słyszałem opowieści. Ktoś, kto pracuje ku redystrybucji bogactwa, choć nie nosi naszej barwy..."
+“Tak. Kiedyś o tym słyszałem. Że jest ktoś, kto nie nosi stroju naszych, ale stara się o redystrybucję bogactwa.”
 
-"Trudna droga, towarzyszu... ta maszyna się przyda, weź."
+“Ciężko ci, towarzyszu… Ta maszynka ci się przyda.”
 
-Widocznie pomylił nas z kimś. Klepnął mnie w ramię i zostawił coś w moich dłoniach.
+Nie wiem, co sobie ubzdurał, ale poklepał mnie po ramieniu, wcisnął mi coś do ręki i odszedł.
 
-**Jurodiwi — ciąg dalszy** *(po wyborze „Zrywamy plakat i kierujemy się we wskazane miejsce.”)*
+**Jurodiwi — ciąg dalszy** *(po wyborze „Zerwać plakat i ruszyć we wskazane miejsce.”)*
 
-*Wybór:* Kto rozczyta wskazówki zbiórki?
+*Wybór:* Którego Grzesznika wysłać we wskazane miejsce?
 
-*Sukces:* Gdy my się kryliśmy, Grzesznik rozczytał szyfr z plakatu i ruszył w wyznaczone miejsce.
+*Sukces:* Kiedy się ukrywaliśmy, Grzesznik rozszyfrował treść plakatu przypominającego szyfr i udał się we wskazane miejsce.
 
-Chwilę potem Grzesznik krótko porozmawiał z kimś i wrócił do nas z czymś, co wygląda na mechanizm jakiejś maszyny.
+Po chwili Grzesznik krótko z kimś porozmawiał i wrócił z czymś, co wyglądało na mechaniczne urządzenie.
 
-*Porażka:* Gdy my się kryliśmy, Grzesznik rozczytał szyfr z plakatu i ruszył w wyznaczone miejsce.
+*Porażka:* Kiedy się ukrywaliśmy, Grzesznik rozszyfrował treść plakatu przypominającego szyfr i udał się we wskazane miejsce.
 
-Ale...
+Ale…
 
-... nikt się nie zjawił.
+Nikt się tam nie zjawił.
 
-Zamiast tego zza pleców dostrzegliśmy bandę ludzi w dziwnych szalikach.
+Zamiast tego to do nas, w kryjówce, przyszli ludzie w dziwnych szalikach.
 
-"Wg zapisu, mieli przyjść w pojedynkę... wy, psy T Corp.?"
+“Przecież wyraźnie napisaliśmy, że trzeba przyjść samemu… Psy T Corp.?”
 
-... Wygląda na to, że walka będzie nieunikniona.
+…Chyba nie unikniemy walki.
 
 *Walka po porażce:*
 
@@ -2284,91 +2288,91 @@ Zamiast tego zza pleców dostrzegliśmy bandę ludzi w dziwnych szalikach.
 
 *Opis przy wcześniejszym spotkaniu: Poborca 2. klasy T Corp. (wariant 2), Poborca 3. klasy T Corp. - Likwidacja (wariant 2), Poborca 3. klasy T Corp. - Obezwładnienie.*
 
-**Wydarzenie · Ulice T Corp.** (sektor 9; ścieżka 3 z 3) — *Głębia Rozpruwacza Czasu*
+**Wydarzenie · Ulica T Corp.** (sektor 9; ścieżka 3 z 3) — *Głębia Rozpruwacza Czasu*
 
-Ludzie każdego stanu, z różną liczbą godzin do dyspozycji w ciągu dnia, mówią i poruszają się w różnym tempie.
+Ludzie, z których każdy ma inny czas, mówią i poruszają się to wolno, to szybko.
 
-Dźwięk tej dziwnej nierówności napełnia ulicę niespójnością.
+Dziwaczne dźwięki biorące się z tego rozjechania wypełniają ulicę nierównowagą.
 
-W tym chaosie dwoje ludzi przykuwa twoją uwagę.
+Wtedy przed oczami przemykają mi dwie osoby wpatrzone w zegarki.
 
-Bogato wyglądający młodzieniec, mimo oczywistego dostatku czasu, szybko rusza w stronę ulic...
+Zamożnie wyglądający młodzieniec, choć zdaje się mieć mnóstwo czasu, śpieszy w stronę ulicy,
 
-... a biednie wyglądający starzec, mimo oczywistego niedostatku czasu, powoli wchodzi do zaułka z pogodną miną.
+a ktoś, kto wygląda na starca, choć czasu ma chyba niewiele, ze spokojną miną skręca w zaułek.
 
-Kogo śledzić?
+Za kim pójść?
 
-**Wybór 1:** Śledzimy młodzieńca.
-
-*Dalej: ciąg dalszy poniżej.*
-
-**Wybór 2:** Śledzimy starca.
+**Wybór 1:** Pójść za młodzieńcem.
 
 *Dalej: ciąg dalszy poniżej.*
 
-**Wybór 3:** Nie śledzimy nikogo.
+**Wybór 2:** Pójść za starcem.
 
-Oni po prostu zajmują się swoimi sprawami, spędzając swój czas po swojemu.
+*Dalej: ciąg dalszy poniżej.*
 
-Czemu ich ścigać? My też wydamy nasz czas po swojemu.
+**Wybór 3:** Nie iść za nikim.
 
-Rozmyślając o nierówności czasu, szliście dalej ulicą.
+Oni po prostu spędzają swój czas.
 
-**Ciąg dalszy wydarzenia** *(po wyborze „Śledzimy młodzieńca.”)*
+To i my nie będziemy za nimi chodzić, tylko spędzimy swój.
 
-*Wybór:* Kto wyruszy?
+Szedłem ulicą, myśląc o niesprawiedliwym czasie.
 
-*Sukces:* Ledwo dogoniwszy młodzieńca, Grzesznik pyta, co go tak spieszy.
+**Ciąg dalszy wydarzenia** *(po wyborze „Pójść za młodzieńcem.”)*
 
-Młodzieniec wciąż zerka na zegarek, wyraźnie niecierpliwiąc się nawet dokończeniem pytania Grzesznika. Co rusz przechadza się z miejsca na miejsce.
+*Wybór:* Kogo o to poprosić?
 
-"Musisz pracować szybko, żeby zdobyć więcej czasu!"
+*Sukces:* Ledwie dogoniliśmy młodzieńca, zapytaliśmy, czemu tak się spieszy, skoro najwyraźniej ma mnóstwo czasu.
 
-"Ten właściciel fabryki? Pewno ma o dziesięć godzin życia więcej niż ja!"
+Młodzieniec, któremu szkoda było nawet czekać, aż Grzesznik skończy mówić, zerka na zegarek i drobnym kroczkiem biega na wszystkie strony.
 
-Grzesznik nachyla się i pyta młodzieńca: "na co zamierzasz zużyć cały ten czas?"
+“Trzeba szybko pracować, żeby mieć więcej czasu!”
 
-"Im więcej czasu, tym więcej godzin mogę pracować! A, spóźniam się! Biegnę, pa!"
+“Tamten właściciel fabryki żyje pewnie o dziesięć godzin dziennie dłużej niż ja!”
 
-Młodzieniec pośpiesznie wpada do budynku.
+Grzesznik przechylił głowę i zapytał, na co mu tyle czasu.
 
-Nigdy się nie dowiedzieliśmy, na co naprawdę chciał wydać cały ten czas.
+“Jak będę miał więcej czasu, będę mógł dłużej pracować! Ach, spóźnię się, lecę.”
 
-Wygląda na to, że w pośpiechu coś upuścił...
+Młodzieniec rzucił, że jest spóźniony, i w pośpiechu wbiegł do budynku.
 
-Lecz jest już za daleko, by mu to oddać.
+Tak i nie dowiedzieliśmy się, na co mu tyle czasu.
 
-*Porażka:* Nie zdołałeś dogonić młodzieńca.
+Tam, gdzie stał, coś zostało.
 
-No cóż.
+Było już za późno, by mu to oddać - zdążył odbiec za daleko.
 
-**Ciąg dalszy wydarzenia** *(po wyborze „Śledzimy starca.”)*
+*Porażka:* Nie zdołaliśmy dogonić młodzieńca.
 
-*Wybór:* Kto wyruszy?
+Trudno.
 
-*Sukces:* Pytasz starca: "Jak możesz się tak uśmiechać, skoro jasne jest, że masz tak mało czasu?"
+**Ciąg dalszy wydarzenia** *(po wyborze „Pójść za starcem.”)*
 
-Starzec łagodnie się uśmiecha, po czym zaczyna coś pisać na kartce.
+*Wybór:* Kogo o to poprosić?
 
-'Życie to nie kwestia tego, ile mamy czasu.'
+*Sukces:* Zapytałem starca, jak może mieć taką minę, skoro najwyraźniej brakuje mu czasu.
 
-'Prawdziwie istotne jest to, jak zużywamy dany nam czas.'
+Starzec uśmiechnął się dobrotliwie i bardzo powoli napisał coś na kartce.
 
-'Jakże mogłbym przybrać inną minę niż uśmiech, skoro w tej chwili przydana mi jest chwila wytchnienia w tak spieszącym się świecie?'
+‘Nie liczy się, ile kto ma czasu.’
 
-Starzec powoli zawraca i odchodzi.
+‘Ważne jest, jak spożytkuje czas, który został mu dany.’
 
-Wygląda na to, że coś zostawił.
+‘Czemuż miałbym się krzywić w tak dobrej chwili, gdy idę sobie powoli przez pędzący świat?’
 
-Podnosisz wzrok, by mu to oddać... lecz starca już nie ma.
+Starzec powoli odwrócił się i odszedł.
 
-*Porażka:* Pytasz starca: "Jak możesz się tak uśmiechać, skoro jasne jest, że masz tak mało czasu?"
+Tam, gdzie stał, coś zostało.
 
-Starzec łagodnie się uśmiecha, po czym zaczyna coś pisać na kartce.
+Podniosłem głowę, żeby mu to oddać, ale starca nie było już widać.
 
-Nie mamy czasu na te bzdury.
+*Porażka:* Zapytałem starca, jak może mieć taką minę, skoro najwyraźniej brakuje mu czasu.
 
-Spieszysz swoją drogą, zostawiając starca za sobą.
+Starzec uśmiechnął się dobrotliwie i bardzo powoli zaczął pisać coś na kartce.
+
+Nie mamy na to czasu.
+
+Zostawiliśmy piszącego starca i pospieszyliśmy dalej.
 
 **Spotkanie 10 · Trudna walka** (sektor 10; ścieżka 1 z 2) — *Głębia Rozpruwacza Czasu*
 
@@ -2451,39 +2455,39 @@ jeżeli ta jednostka zyskuje [Drżenie - Dystrybucja], gdy nie ma żyjących soj
 
 *Opis przy wcześniejszym spotkaniu: Gwałtowny jurodiwy, Bystry jurodiwy, Przywódca Jurodiwych z Dystryktu 20 (wariant 4).*
 
-**Wydarzenie · Odnowienie Lochu „Czas Zabijania Czasu” — Synteza** (sektor 11) — *Głębia Rozpruwacza Czasu*
+**Wydarzenie · Czas zabijania czasu: odnowiony loch, fuzja** (sektor 11) — *Głębia Rozpruwacza Czasu*
 
-Zastajemy znajome miejsce odpoczynku.
+Znajomo wyglądające miejsce odpoczynku.
 
-Wejście jest zamknięte, a na szklanych drzwiach przylepiona jest nota.
+Wejście jest zamknięte, a na szklanych drzwiach coś przyklejono.
 
-„Przepraszamy. Z powodów osobistych właściciela nie jesteśmy dziś otwarci.”
+‘Przepraszamy. Z przyczyn osobistych właściciela dziś nieczynne.’
 
-„W zamian urządzenie Syntezy pozostaje dostępne; klienci pragnący skorzystać z Syntezy uprzejmie proszeni są o użycie urządzenia obok wejścia!”
+‘Urządzenie do fuzji jest jednak dostępne. Klientów, którzy chcą skorzystać z fuzji, uprzejmie prosimy o użycie urządzenia obok wejścia. Serdecznie dziękujemy!’
 
 Co robimy?
 
-**Wybór 1:** Spróbujemy włożyć Srebrną Kopertę Zegara i Grawerowane Wskazówki Zegara.
+**Wybór 1:** Włożyć Srebrną Kopertę Zegarka i Grawerowaną Wskazówkę.
 
-Po długiej serii chrzęstów, po chwili z urządzenia wypada E.G.O Gift.
+Po dłuższym klekotaniu z urządzenia wypadł E.G.O Gift.
 
-**Wybór 2:** Spróbujemy włożyć Srebrną Kopertę Zegara i Zardzewiałe Wskazówki Zegara.
+**Wybór 2:** Włożyć Srebrną Kopertę Zegarka i Zardzewiałą Wskazówkę.
 
-Po długiej serii chrzęstów, po chwili z urządzenia wypada E.G.O Gift.
+Po dłuższym klekotaniu z urządzenia wypadł E.G.O Gift.
 
-**Wybór 3:** Spróbujemy włożyć Zblakłą Kopertę Zegara i Grawerowane Wskazówki Zegara.
+**Wybór 3:** Włożyć Wyblakłą Kopertę Zegarka i Grawerowaną Wskazówkę.
 
-Po długiej serii chrzęstów, po chwili z urządzenia wypada E.G.O Gift.
+Po dłuższym klekotaniu z urządzenia wypadł E.G.O Gift.
 
-**Wybór 4:** Spróbujemy włożyć Zblakłą Kopertę Zegara i Zardzewiałe Wskazówki Zegara.
+**Wybór 4:** Włożyć Wyblakłą Kopertę Zegarka i Zardzewiałą Wskazówkę.
 
-Po długiej serii chrzęstów, po chwili z urządzenia wypada E.G.O Gift.
+Po dłuższym klekotaniu z urządzenia wypadł E.G.O Gift.
 
-**Wybór 5:** Nie ma niczego, co wydawałoby się właściwe do włożenia w to urządzenie.
+**Wybór 5:** Nie ma nic, co warto by włożyć.
 
-Nie posiadamy niczego szczególnie nadającego się do włożenia w urządzenie.
+Chyba nie mamy żadnego E.G.O Gift, który warto by włożyć.
 
-Nie pozostaje nic innego, jak zawrócić na drogę.
+Z żalem ruszyliśmy dalej.
 
 **Spotkanie 12 · Walka z bossem** (sektor 12) — *Głębia Rozpruwacza Czasu*
 

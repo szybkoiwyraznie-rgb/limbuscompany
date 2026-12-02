@@ -805,28 +805,28 @@ Moneta 2: [Przy Trafieniu] Zwiększa Licznik [Zatonięcie] o 3
 
 ## Kwestie E.G.O
 
-- **Aktywacja E.G.O:** Mnóstwo zacieśnia swój uchwyt…
-- **Aktywacja E.G.O:** Choć spojrzenie mnóstwa zawsze zacieśnia swój uchwyt... Ja chętnie—!
-- **Aktywacja E.G.O:** Usuwanie celu zgodnie z procedurą.
-- **Aktywacja E.G.O:** Będę się za ciebie modlić, byś na pewno pękł.
-- **Aktywacja E.G.O:** …Stop. Nie uciekniesz.
-- **Aktywacja E.G.O:** Ten kaftan bezpieczeństwa... nie wystarcza w najmniejszym stopniu, by powstrzymać moją przemoc.
-- **Aktywacja E.G.O:** Ten prąd to wszystko, co mi zostało... Nie dam rady...!
-- **Aktywacja E.G.O:** Rozkwitaj z krwi, o piękny kwiecie. Chętnie uczynię cię swoim!
-- **Aktywacja E.G.O:** Zdjęto limit ciśnienia tłoka sprężania pary. Obliczenie obserwowanego wektora czasu ukończone... Przekształć Zgromadzoną Przeszłość; utrzymaj wartość momentu... Start.
-- **Aktywacja E.G.O:** Skąpane w tęsknym blasku księżyca, rżnę twoje gardło i zabieram ostatni oddech!
-- **Aktywacja E.G.O:** Skąpane w tęsknym blasku księżyca, rżnę twoje gardło!
-- **Aktywacja E.G.O:** Zabieram ostatni oddech!
-- **Aktywacja E.G.O:** Pojedynczy strzał. Wycelowany w odbicie ciemnej nocy na lśniącej muszce, kula... spotka spojrzenie innego.
-- **Aktywacja E.G.O:** Pojedynczy strzał. Wycelowany w odbicie ciemnej nocy na lśniącej muszce, kula...
-- **Aktywacja E.G.O:** ...spotka spojrzenie innego.
-- **Korozja E.G.O:** Przeszkody zostaną stłumione.
-- **Korozja E.G.O:** Ty bardziej niż ktokolwiek… nie masz mi przebaczyć.
-- **Korozja E.G.O:** Przebiję cię osobiście.
-- **Korozja E.G.O:** Głowa... zamienia się... w metal... mózg... gładki... Koniec, Początek. KONIEC, POCZĄTEK!
-- **Korozja E.G.O:** Jeszcze, jeszcze! To nie ugasi tego parzącego pragnienia... Przerwij tamy...! Wbij w nie korzenie!!!
-- **Korozja E.G.O:** Kompresuj. Kompresuj. Ignoruj cofanie pary... nie da się ignorować. Przeszłość skorodowana. Pamięć skorodowana. Użytkownik dotknięty cofaniem czasu, nngh... Zrozumienie... niemożliwe...
-- **Korozja E.G.O:** Śmierć!
-- **Korozja E.G.O:** En joue, wyceluj lufę w ludzką głowę.
-- **Korozja E.G.O:** Wyceluj kulę w plamę słońca...
-- **Korozja E.G.O:** .... i oddaj czysty strzał przez oślepiający blask.
+- **Aktywacja E.G.O:** Tak wiele rzeczy zaciska się wokół mnie…
+- **Aktywacja E.G.O:** Choćby niezliczone spojrzenia bez końca mnie osaczały… ja chętnie…!
+- **Aktywacja E.G.O:** Eliminuję cel zgodnie z procedurą.
+- **Aktywacja E.G.O:** Będę się za ciebie modlił, a ty z pewnością pękniesz.
+- **Aktywacja E.G.O:** …Stój. Nie uciekniesz.
+- **Aktywacja E.G.O:** Ten kaftan jest stanowczo za słaby, by powstrzymać moją przemoc.
+- **Aktywacja E.G.O:** Została mi już tylko ta elektryczność… Kh, nawet ona…!
+- **Aktywacja E.G.O:** Wykwitnij z krwi, piękny kwiecie. Chętnie cię posiądę!
+- **Aktywacja E.G.O:** Zniesiono limit ciśnienia tłoka sprężania pary, obliczanie zaobserwowanego wektora czasu zakończone… Przekształcenie zgromadzonej przeszłości, wartość momentu utrzymana… Strzał.
+- **Aktywacja E.G.O:** Pod tęsknym księżycem, cięcie w kark! Odbiorę ci ostatni dech!
+- **Aktywacja E.G.O:** Pod tęsknym księżycem, cięcie w kark!
+- **Aktywacja E.G.O:** Odbiorę ci ostatni dech!
+- **Aktywacja E.G.O:** Jeden wystrzał. Ku ciemnej nocy w migoczącym polu widzenia… kula napotka spojrzenie Innego.
+- **Aktywacja E.G.O:** Jeden wystrzał. Ku ciemnej nocy w migoczącym polu widzenia… kula,
+- **Aktywacja E.G.O:** napotka spojrzenie Innego.
+- **Korozja E.G.O:** Przeszkodę zmiażdżyć.
+- **Korozja E.G.O:** Chociaż ty… mi nie przebaczaj.
+- **Korozja E.G.O:** Sam wezmę cię na rogi.
+- **Korozja E.G.O:** Głowa… w metal… mózg… wygładza się… Koniec, początek. Koniec, początek!
+- **Korozja E.G.O:** Za mało! To nie ugasi palącego pragnienia… Tamy… przerwać! Wbić korzenie!!!
+- **Korozja E.G.O:** Sprężanie, sprężanie. Zignorować wsteczny przepływ pary… niemożliwe. Korozja przeszłości, korozja pamięci. Wsteczny przepływ czasu u użytkownika, kgh… Zrozumienie… niemożliwe…
+- **Korozja E.G.O:** Ścięcie!
+- **Korozja E.G.O:** En joue, lufa w stronę ludzkiej głowy.
+- **Korozja E.G.O:** Kulę wymierzyć w plamę na słońcu,
+- **Korozja E.G.O:** przeszyć w oślepiającym blasku.

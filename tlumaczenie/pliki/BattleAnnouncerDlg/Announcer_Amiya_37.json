@@ -1,334 +1,279 @@
 {
   "entries": {
     "dataList[id=announcer_advatk_attr_37_1].dlg": {
-      "pl": "To była skuteczna strategia, Dante!",
+      "pl": "Plan pana Dantego… był bardzo skuteczny!",
       "kr_sha256": "31f766bd4ea8fbba71b66751bc6c5431233c1e298e597cd845eabcc7c8c849ed",
-      "en_sha256": "f849cfdfdc45fbc3c563d4d3e89a877b52060143e3f43ecb1b578401e6da030f",
-      "origin": "ai"
+      "en_sha256": "f849cfdfdc45fbc3c563d4d3e89a877b52060143e3f43ecb1b578401e6da030f"
     },
     "dataList[id=announcer_advatk_physical_37_1].dlg": {
       "pl": "To był skuteczny atak!",
       "kr_sha256": "b45d67d9c3c101c97a1836a59ca0cf7b751b61dad71af2ee97b5ce4ea694d8f0",
-      "en_sha256": "1a5153877eb97fe250dc15fd29550b6b4e3bbb81119c3c57f8afbb51dc50317b",
-      "origin": "ai"
+      "en_sha256": "1a5153877eb97fe250dc15fd29550b6b4e3bbb81119c3c57f8afbb51dc50317b"
     },
     "dataList[id=announcer_advatk_physical_37_2].dlg": {
-      "pl": "Wasze wyborne dowodzenie przypomina mi to Doktora!",
+      "pl": "Świetne dowodzenie, zupełnie jak u Doktora!",
       "kr_sha256": "2f7fb32d7fb63d22fd82a4abb78b7ff47dfab4ee1be1a044a70169ef50dcce73",
-      "en_sha256": "d3391bca0ce70d89c8bda0a127be7bc870d07558b0e90f52e90cbf14db05594b",
-      "origin": "ai"
+      "en_sha256": "d3391bca0ce70d89c8bda0a127be7bc870d07558b0e90f52e90cbf14db05594b"
     },
     "dataList[id=announcer_ally_adv_37_1].dlg": {
-      "pl": "Mamy przewagę! Teraz czas ją wykorzystać!",
+      "pl": "Mamy przewagę! Teraz jest czas, by przechylić szalę zwycięstwa!",
       "kr_sha256": "a1c2350ed9121f2c952add5d6bc44eee72fab46d93579ffb8f732c5948cc5f4a",
-      "en_sha256": "d9b5ae97b5428bfe4f40e3faf082607fd2604e75514bf5655b3f9e482640835c",
-      "origin": "ai"
+      "en_sha256": "d9b5ae97b5428bfe4f40e3faf082607fd2604e75514bf5655b3f9e482640835c"
     },
     "dataList[id=announcer_ally_adv_37_2].dlg": {
-      "pl": "Wykorzystajmy tę sposobność do zwycięstwa, wszyscy.",
+      "pl": "Limbus Company, pójdźmy za ciosem i wygrajmy.",
       "kr_sha256": "a4edff20f6e3928aacc5d9102532327280a27ca0a00559e0046e267bc3b4cb08",
-      "en_sha256": "392b5b208fddb74d0baafb0060da8625d008036c8048b17b174640082c6bbb2a",
-      "origin": "ai"
+      "en_sha256": "392b5b208fddb74d0baafb0060da8625d008036c8048b17b174640082c6bbb2a"
     },
     "dataList[id=announcer_ally_break_37_1].dlg": {
-      "pl": "Weźcie się w garść, wszyscy!",
+      "pl": "Proszę, otrząśnijcie się!",
       "kr_sha256": "e63f7c9a3d65c7934d28cc3094e53055c539c9fefdf387ad1d22ae85862b4351",
-      "en_sha256": "df22a547d4425d8892cd9dc2d3b2a4253a8a6da030d6d58d7a18fac978639138",
-      "origin": "ai"
+      "en_sha256": "df22a547d4425d8892cd9dc2d3b2a4253a8a6da030d6d58d7a18fac978639138"
     },
     "dataList[id=announcer_ally_dead_37_1].dlg": {
-      "pl": "Grzesznik runął... Co robimy?!",
+      "pl": "Grzesznik nie żyje… Co robimy?!",
       "kr_sha256": "a51491b11bf6b58fe81ab0a4592b7d138b3e11dfd48a19b98e69edd12949114e",
-      "en_sha256": "d2edeb7e60f18b53fa5117947bd60e85d58a678a4682bc8c6f167a0160787892",
-      "origin": "ai"
+      "en_sha256": "d2edeb7e60f18b53fa5117947bd60e85d58a678a4682bc8c6f167a0160787892"
     },
     "dataList[id=announcer_ally_dead_37_2].dlg": {
-      "pl": "Grzesznik nie zdołał się wycofać. Och, no tak! Dante może przywrócić ich do życia, prawda? Uf...",
+      "pl": "Grzesznik nie zdołał się wycofać. Ach, przecież pan Dante potrafi ich podnieść z powrotem. Uff…",
       "kr_sha256": "e3c5a260893353aaf012c9ac71888d5d562e143fe614faa825b7ddaeffabd438",
-      "en_sha256": "687fb14f0f5072e4ba463ac1176dd53c5420fc731892e279bd10a4e7656ae0ec",
-      "origin": "ai"
+      "en_sha256": "687fb14f0f5072e4ba463ac1176dd53c5420fc731892e279bd10a4e7656ae0ec"
     },
     "dataList[id=announcer_ally_specialbuff_37_1].dlg": {
-      "pl": "Zdaje się, że coś się zmieniło ze stanem Grzeszników...",
+      "pl": "Coś się zmienia w stanie Grzeszników…",
       "kr_sha256": "ec5269933ee1669f1d8f088c0a6ad9a96a241fb0affcd76d6fea1206e8db1340",
-      "en_sha256": "777053804bacf9eba9f071d96f6ca19607cfe9a1be342e6a59ee71a4375fb890",
-      "origin": "ai"
+      "en_sha256": "777053804bacf9eba9f071d96f6ca19607cfe9a1be342e6a59ee71a4375fb890"
     },
     "dataList[id=announcer_ally_specialdebuff_37_1].dlg": {
-      "pl": "Zarządco, proszę sprawdzić statusy Grzeszników!",
+      "pl": "Trzeba chyba sprawdzić stan Grzeszników, Kierowniku!",
       "kr_sha256": "fb72ca7395b59beeb75f13b5963336d969052fd02c61577e3edc0e7e665b6198",
-      "en_sha256": "6fefbc866136a463010ee24648b6e14c3e8e92b3a3f6645bd50de5397d761bbc",
-      "origin": "ai"
+      "en_sha256": "6fefbc866136a463010ee24648b6e14c3e8e92b3a3f6645bd50de5397d761bbc"
     },
     "dataList[id=announcer_cheer_37_1].dlg": {
-      "pl": "Wrogowie nadchodzą! Przygotujcie się do walki, wszyscy!",
+      "pl": "Nadchodzi wróg! Proszę, przygotujcie się do walki!",
       "kr_sha256": "a443b0f91a29f3ca2b7cf653933bb8a734d78e98406ce3e46e56921102b546f9",
-      "en_sha256": "1595d357adc59b01482b0ea16c73879097829b9be9c2d962781f228bbe4b8142",
-      "origin": "ai"
+      "en_sha256": "1595d357adc59b01482b0ea16c73879097829b9be9c2d962781f228bbe4b8142"
     },
     "dataList[id=announcer_cheer_37_2].dlg": {
-      "pl": "Cieszę się, że mogę być razem z Limbus Company.",
+      "pl": "Naprawdę się cieszę, że mogę działać razem z Limbus Company.",
       "kr_sha256": "5b05e9c3048e98d97b2b217b94c006a0f34d96a3e8f647430e630a91afeac860",
-      "en_sha256": "556046f1e0ac4ba96f6e0eb9c29c4f4da43bdafe66301e6202cac63c2f6d20d2",
-      "origin": "ai"
+      "en_sha256": "556046f1e0ac4ba96f6e0eb9c29c4f4da43bdafe66301e6202cac63c2f6d20d2"
     },
     "dataList[id=announcer_danger_37_1].dlg": {
-      "pl": "Nieważne, jak trudna misja, jestem pewna, że wszyscy dadzącie radę, dopóki Dante jest z wami.",
+      "pl": "Choćby misja była nie wiem jak trudna, macie przy sobie pana Dantego, więc na pewno sobie poradzicie.",
       "kr_sha256": "742916745cf11c084ee1cbfbed7398329471b34137d62215266832b9e1cf60b6",
-      "en_sha256": "a6cc8a7e738706e2a155806c93f02657602d3086d16e474d7a0deff22a820e53",
-      "origin": "ai"
+      "en_sha256": "a6cc8a7e738706e2a155806c93f02657602d3086d16e474d7a0deff22a820e53"
     },
     "dataList[id=announcer_disadvatk_attr_37_1].dlg": {
-      "pl": "Musi być skuteczniejsze sposoby, by to zrobić...",
+      "pl": "Musi być skuteczniejszy sposób…",
       "kr_sha256": "ab23729de823be76f5e3bb6df80b33c6976b82f474f99b947a724c63be08941b",
-      "en_sha256": "d317e3b47630f19e278086c5daa1f3844a57d9e0928ca59cd0bde3014de960c2",
-      "origin": "ai"
+      "en_sha256": "d317e3b47630f19e278086c5daa1f3844a57d9e0928ca59cd0bde3014de960c2"
     },
     "dataList[id=announcer_disadvatk_physical_37_1].dlg": {
-      "pl": "Choć mogło to nie być najbardziej odpowiedni kąt ataku, jestem pewna, że podjęliście najlepszą możliwą decyzję w tamtej chwili.",
+      "pl": "Nawet jeśli ten atak nie był trafny, na pewno był najlepszym wyborem.",
       "kr_sha256": "506a547c345170fa30ea17f08f096617ff0230dd0373ca718514e025accc7d23",
-      "en_sha256": "a8463ca28a70661049f6e4df86ed86ab43833ba2a2616d667c0e23a6e7f3e5cf",
-      "origin": "ai"
+      "en_sha256": "a8463ca28a70661049f6e4df86ed86ab43833ba2a2616d667c0e23a6e7f3e5cf"
     },
     "dataList[id=announcer_enemy_adv_37_1].dlg": {
-      "pl": "Oni mają przewagę! Przypatrzmy się sytuacji raz jeszcze.",
+      "pl": "Wróg ma przewagę…! Trzeba jeszcze raz ocenić sytuację.",
       "kr_sha256": "d1e401b301584788ea984518bcbd7e6e1173c78d38675a2ffb18c3193ef34f04",
-      "en_sha256": "8acc9628bf3a3c0183b712ebdafd6b0c16cd02c79d5dffd6d57425d721dd6ff3",
-      "origin": "ai"
+      "en_sha256": "8acc9628bf3a3c0183b712ebdafd6b0c16cd02c79d5dffd6d57425d721dd6ff3"
     },
     "dataList[id=announcer_enemy_break_37_1].dlg": {
-      "pl": "Oni pewnie mają swoje powody. Lecz my nie możemy się zatrzymać.",
+      "pl": "Oni też pewnie mają swoje powody. Ale my nie możemy się zatrzymać.",
       "kr_sha256": "d39afa23ec4e31f8334c73425ac43893364cae06953dc77946e9942f9a1bf52a",
-      "en_sha256": "f02b2815417ed5b5c2479949a0aae6d7f970c29c83782cb2d02276fe24064342",
-      "origin": "ai"
+      "en_sha256": "f02b2815417ed5b5c2479949a0aae6d7f970c29c83782cb2d02276fe24064342"
     },
     "dataList[id=announcer_enemy_destroy_37_1].dlg": {
-      "pl": "Część złamana! Ruszajmy dalej.",
+      "pl": "Część wroga zniszczona! Idźmy dalej.",
       "kr_sha256": "2ebcbb0bc7ea5966149d8b30698b695da98547e6068a800461e0f1f78d0a18a3",
-      "en_sha256": "ae3de6128bf87c99b083f893d59ab96127fb9530baf2239161cb1c09007dc1f3",
-      "origin": "ai"
+      "en_sha256": "ae3de6128bf87c99b083f893d59ab96127fb9530baf2239161cb1c09007dc1f3"
     },
     "dataList[id=announcer_enemy_destroy_37_2].dlg": {
-      "pl": "Skupmy się wszyscy na złamanej części.",
+      "pl": "Celujemy dalej w zniszczoną część.",
       "kr_sha256": "79794a88c38a128a2a733452a09af9e02045fdc871d83b5b7b91799697579977",
-      "en_sha256": "7fc340a6c5bfb88489a3e712674da96d0b7db6a0be29b7fb4961e9d5d1f133e0",
-      "origin": "ai"
+      "en_sha256": "7fc340a6c5bfb88489a3e712674da96d0b7db6a0be29b7fb4961e9d5d1f133e0"
     },
     "dataList[id=announcer_enemy_specialbuff_37_1].dlg": {
-      "pl": "Dostrzegam zmiany w zachowaniu wroga.",
+      "pl": "Widzę zmiany u wroga.",
       "kr_sha256": "0f7fa297e168bb086280457efa55177b29b28b10241ca1fc7b78ea562ea38350",
-      "en_sha256": "7e376751943595f345b4eccec6672b4a7d99faf900faa6a1a8abc062af7cdddf",
-      "origin": "ai"
+      "en_sha256": "7e376751943595f345b4eccec6672b4a7d99faf900faa6a1a8abc062af7cdddf"
     },
     "dataList[id=announcer_enemy_specialdebuff_37_1].dlg": {
-      "pl": "Chyba nie mają najlepiej!",
+      "pl": "Wróg chyba jest w gorszym stanie!",
       "kr_sha256": "2c8f17f68caec805dcd18f171dd79fce52ee59acbf7347373888a0c27e8885cf",
-      "en_sha256": "045c308d5cb9745be1a63cb2f18ab0c237da446e8f8d51d9dab981d0990d764e",
-      "origin": "ai"
+      "en_sha256": "045c308d5cb9745be1a63cb2f18ab0c237da446e8f8d51d9dab981d0990d764e"
     },
     "dataList[id=announcer_enemy_specialgimmick_37_1].dlg": {
-      "pl": "Dante... Czuję, że coś jest zdecydowanie nie tak.",
+      "pl": "Panie Dante… Wyczuwam coś niepokojącego.",
       "kr_sha256": "fd4fd57cb5c93d76bfdadd5cc380a5f1cda3ea103cf9d05a3eca5d5482f0542c",
-      "en_sha256": "e2df12dd33fa074fe4a39de3553a40f1b2b91bc4887520aa7227528d8fb94a5b",
-      "origin": "ai"
+      "en_sha256": "e2df12dd33fa074fe4a39de3553a40f1b2b91bc4887520aa7227528d8fb94a5b"
     },
     "dataList[id=announcer_enemy_specialskill_37_1].dlg": {
-      "pl": "Wrogowie nadchodzą! Wszyscy, gotowość!",
+      "pl": "Nadchodzi wróg! Wszyscy, przygotujcie się!",
       "kr_sha256": "ff33c364e25e57f266cf941ded094f52bd45ff6ed85d1014527bca9594c66c74",
-      "en_sha256": "a27d578ed01c3ef210ec395f45dae86104e8f921401d91c9982004f96ffa74ea",
-      "origin": "ai"
+      "en_sha256": "a27d578ed01c3ef210ec395f45dae86104e8f921401d91c9982004f96ffa74ea"
     },
     "dataList[id=announcer_equip_37_1].dlg": {
-      "pl": "Chyba jesteś Zarządcą Dante. To ja, Amiya z Rhodes Island—będę odpowiedzialna za odprawę. Do dzieła.",
+      "pl": "Pan to Kierownik Dante, prawda? Jestem Amiya. Przybyłam z Rhodes Island i odpowiadam za odprawy. Liczę na dobrą współpracę.",
       "kr_sha256": "658f9743c4c91ddc7b755dec823f03e9efed216f95e8953f4b4e996a1b74e69a",
-      "en_sha256": "98fd98f224988cad4d938ff258aabfb786b0d5cc73961a5937af29f089863fb4",
-      "origin": "ai"
+      "en_sha256": "98fd98f224988cad4d938ff258aabfb786b0d5cc73961a5937af29f089863fb4"
     },
     "dataList[id=announcer_killenemy_37_1].dlg": {
-      "pl": "Jeżeli ta walka jest konieczna...",
+      "pl": "Jeśli ta walka jest konieczna…",
       "kr_sha256": "a5c978f7a4b31fffe1d3f1ee2afc2ea35333620c4d04691f3d58f99b7336e091",
-      "en_sha256": "82ee84dd5616368bde3cc0a41fbec3ff6a98b3141e9f774ef8249bfbeaaf89e9",
-      "origin": "ai"
+      "en_sha256": "82ee84dd5616368bde3cc0a41fbec3ff6a98b3141e9f774ef8249bfbeaaf89e9"
     },
     "dataList[id=announcer_multikillenemy_37_1].dlg": {
-      "pl": "Wielu wrogów zniszczono.",
+      "pl": "Wielu wrogów wyeliminowanych, potwierdzam.",
       "kr_sha256": "29d953d4eb0f35c19a986193accb4b1b8873edd23b6c0567469ebe3533860369",
-      "en_sha256": "afba0453aa6c15c6962e52c64ae761018fac49614e7671585b774071f8e8b764",
-      "origin": "ai"
+      "en_sha256": "afba0453aa6c15c6962e52c64ae761018fac49614e7671585b774071f8e8b764"
     },
     "dataList[id=announcer_multikillenemy_37_2].dlg": {
-      "pl": "Więc to unikatowa strategia walki Limbus Company... Właśnie się nauczyłam.",
+      "pl": "Więc tak walczy Limbus Company… Znów się czegoś nauczyłam.",
       "kr_sha256": "047c5b31ebae5f954fea32b422946b00918e38f70bbcd5cb703c96887326c744",
-      "en_sha256": "08cc16164aaf746b547af9e795a7dcbaa0946d9fa6af397831293ab7d36cc7f8",
-      "origin": "ai"
+      "en_sha256": "08cc16164aaf746b547af9e795a7dcbaa0946d9fa6af397831293ab7d36cc7f8"
     },
     "dataList[id=announcer_neglect_37_1].dlg": {
-      "pl": "Ciekawe... co zrobiłby Doktor w takiej sytuacji?",
+      "pl": "Co… postanowiłby Doktor?",
       "kr_sha256": "d49343ab3dea4703b59ec914f377b1c9cf5410b0f1107859290c4440eff9f5e7",
-      "en_sha256": "c43f98e4b403cae22b0f6899d192c17d073d0f0becb01446f45e52528a050e1d",
-      "origin": "ai"
+      "en_sha256": "c43f98e4b403cae22b0f6899d192c17d073d0f0becb01446f45e52528a050e1d"
     },
     "dataList[id=announcer_neglect_37_2].dlg": {
-      "pl": "Zarządco, dowodzenie...!",
+      "pl": "Kierowniku, rozkazy…!",
       "kr_sha256": "28dc7681f20ef8012a0f198a254766ce4b9b62ad8a8e90bbc9233ebe37031d06",
-      "en_sha256": "a429502c9312d67e1e202d5f01f9138f329f6b54c65b149fa4b940f53a631c97",
-      "origin": "ai"
+      "en_sha256": "a429502c9312d67e1e202d5f01f9138f329f6b54c65b149fa4b940f53a631c97"
     },
     "dataList[id=announcer_round_givebigdmg_37_1].dlg": {
-      "pl": "To był skuteczny cios we wroga.",
+      "pl": "Zadaliśmy wrogowi potężny cios.",
       "kr_sha256": "dcd24ea52cadbe5667ccf6b407890c2d5b41351f093f041592ec68e811f98d79",
-      "en_sha256": "cd3c6681513e047368a3781d26112ee2e303b46a157bc929844fa3925071c201",
-      "origin": "ai"
+      "en_sha256": "cd3c6681513e047368a3781d26112ee2e303b46a157bc929844fa3925071c201"
     },
     "dataList[id=announcer_round_givebigdmg_37_2].dlg": {
-      "pl": "To powinno zdołać zniszczyć ich wkrótce!",
+      "pl": "Tak dalej, a wkrótce powstrzymamy wroga!",
       "kr_sha256": "4ca391de9058e94d03b9db2281fb5d946f9e8c70903ba1ce31d4872dc324bcd1",
-      "en_sha256": "eb63cc611a9fe59058abb228064501677d35b00f8a0299263172208e5bd4c013",
-      "origin": "ai"
+      "en_sha256": "eb63cc611a9fe59058abb228064501677d35b00f8a0299263172208e5bd4c013"
     },
     "dataList[id=announcer_round_givebigdmg_37_3].dlg": {
-      "pl": "Wasze zdatności są takie jak Elite Operators!",
+      "pl": "Umiejętności na miarę elitarnych operatorów!",
       "kr_sha256": "79d2560a50d5334b60bab3b56b8876de4c16acfb26649fbcc7b83cda8816972f",
-      "en_sha256": "a19b76342ab55b1de6acd41bc07af63e65fbf3045ab6e6477e7ae117b262ad00",
-      "origin": "ai"
+      "en_sha256": "a19b76342ab55b1de6acd41bc07af63e65fbf3045ab6e6477e7ae117b262ad00"
     },
     "dataList[id=announcer_round_givebigdmg_37_4].dlg": {
-      "pl": "Wróg został ciężko zrany.",
+      "pl": "Wróg jest ciężko ranny.",
       "kr_sha256": "c9110176e227084764349a3ef60e63e58163fb0304d4c0846b664e0c9466da86",
-      "en_sha256": "b0db41b530f70fed793b5cc5d7f5acd211904481cc56dd1104727c64cc248583",
-      "origin": "ai"
+      "en_sha256": "b0db41b530f70fed793b5cc5d7f5acd211904481cc56dd1104727c64cc248583"
     },
     "dataList[id=announcer_round_takebigdmg_37_1].dlg": {
-      "pl": "Grzesznik poniósł obrażenia krytyczne! Potrzebujemy natychmiastowej reakcji!",
+      "pl": "Grzesznik śmiertelnie ranny! Trzeba natychmiast reagować.",
       "kr_sha256": "6f07810367e030283fef2fecab269b7b2c1601adfb9bb810e5af22168968d663",
-      "en_sha256": "3434e637cde8e798cea4c5f3b7a9627093cc32e62b7c270ee628ba0a259e07fe",
-      "origin": "ai"
+      "en_sha256": "3434e637cde8e798cea4c5f3b7a9627093cc32e62b7c270ee628ba0a259e07fe"
     },
     "dataList[id=announcer_round_takebigdmg_37_2].dlg": {
-      "pl": "Nawet to było częścią planu...? Więc to tak walczy Limbus Company...",
+      "pl": "To też część planu… Taka jest metoda Limbus Company…",
       "kr_sha256": "fc1dfbdce73d9885c500cb2ab9559541b0fc0d880fd5a8c4883b8766b5973ce4",
-      "en_sha256": "76f26c7c8e696c6c98addb070477eddece19c17707e504fb1c664b7b43c810d1",
-      "origin": "ai"
+      "en_sha256": "76f26c7c8e696c6c98addb070477eddece19c17707e504fb1c664b7b43c810d1"
     },
     "dataList[id=announcer_special_37_1-01].dlg": {
-      "pl": "Ah... Czuję twoje myśli, Yi Sang. To... he? Głębokie umiłowanie kawy o smaku miętowym...?",
+      "pl": "Ach… Czuję serce pana Yi Sanga, to… Hm? Głębokie uczucie do… kawy miętowej?",
       "kr_sha256": "57b34673a7c45ef5ebd5137ea2b03f53c48e98df7ae31688503071364f408a60",
-      "en_sha256": "e3f708c4d372e4f48d75d696a9d3212a8bc618870051aabfe80981cdee11217d",
-      "origin": "ai"
+      "en_sha256": "e3f708c4d372e4f48d75d696a9d3212a8bc618870051aabfe80981cdee11217d"
     },
     "dataList[id=announcer_special_37_10].dlg": {
-      "pl": "Sinclair, ten smutek, który dźwigasz... Wierzę, że stanie się siłą, która popchnie cię naprzód.",
+      "pl": "Wierzę, że smutek, który dźwiga pan Sinclair… na pewno stanie się siłą, która popchnie go naprzód.",
       "kr_sha256": "506e8774a295069bce644ecb14983a0bcc64976f6921d842c6bd89dcf813f178",
-      "en_sha256": "d2f89f577a6707cca9978cb079280ecc34f5c35b630685da24a4708135a9758f",
-      "origin": "ai"
+      "en_sha256": "d2f89f577a6707cca9978cb079280ecc34f5c35b630685da24a4708135a9758f"
     },
     "dataList[id=announcer_special_37_11-01].dlg": {
-      "pl": "Agh... Outis, co... co to za emocje, te wspomnienia...?",
+      "pl": "Ugh… Pani Outis, te uczucia i wspomnienia to…",
       "kr_sha256": "b1f18ce12e24b7a3c24449a7daccb1355f17879ee688a2739ba0e33fc23c4520",
-      "en_sha256": "4cee209357d449ee418d1f9dfebd8e3e0f9aed404a111302266236f72533003f",
-      "origin": "ai"
+      "en_sha256": "4cee209357d449ee418d1f9dfebd8e3e0f9aed404a111302266236f72533003f"
     },
     "dataList[id=announcer_special_37_11].dlg": {
-      "pl": "Outis, troszczysz się o Kierownika tak, jak ja o Doktora.",
+      "pl": "Pani Outis troszczy się o Kierownika tak, jak ja o Doktora.",
       "kr_sha256": "9388c33fef4684ed8d8432c42e58b9056205a6923b4bdd1af56c82d7ff88bc1d",
-      "en_sha256": "1ec8d582bcf69cd55f019c79c01a4b62ab4254f8ae37c190c71f86dc02e73a25",
-      "origin": "ai"
+      "en_sha256": "1ec8d582bcf69cd55f019c79c01a4b62ab4254f8ae37c190c71f86dc02e73a25"
     },
     "dataList[id=announcer_special_37_12-01].dlg": {
-      "pl": "Gregorze... Tyle smutku, tyle bolesnych wspomnień... Musiało być ciężko.",
+      "pl": "Panie Gregorze… tyle smutku i bolesnych wspomnień… Musiało być panu bardzo ciężko.",
       "kr_sha256": "2bddff00660f37348866f965aeea78f1da4bcf96e477ce94a26243c26a60c7c1",
-      "en_sha256": "019bbe5a8c800a903d4a2d28c7aea9100620e7db406ec3b92b97e7a2a5032ec3",
-      "origin": "ai"
+      "en_sha256": "019bbe5a8c800a903d4a2d28c7aea9100620e7db406ec3b92b97e7a2a5032ec3"
     },
     "dataList[id=announcer_special_37_12].dlg": {
-      "pl": "Może wygląda na to, Gregorze, że robisz wszystko z połowy gestów, ale gdy już się naprawdę zabierasz, jesteś poważniejszy niż ktokolwiek!",
+      "pl": "Pan Gregor niby wszystko robi na luzie… ale tak naprawdę jest poważniejszy niż ktokolwiek!",
       "kr_sha256": "12bbe41d658292e7f9b1a3ce8090073229584feef7235f04ffe990b7a8ebbfa8",
-      "en_sha256": "a58855a9ccf300af5e5cc20abfc83c97b4e73455baa06739dbcafc2e93ee9a54",
-      "origin": "ai"
+      "en_sha256": "a58855a9ccf300af5e5cc20abfc83c97b4e73455baa06739dbcafc2e93ee9a54"
     },
     "dataList[id=announcer_special_37_1].dlg": {
-      "pl": "Yi Sang, wciąż utyskujesz za przeszłością, która nie jest już w twoim zasięgu... Lecz widzę, jak trzepoczesz skrzydłami, by ruszyć naprzód.",
+      "pl": "Pan Yi Sang wciąż tęskni za dniem, do którego nie da się wrócić… Ale widzę trzepot skrzydeł, które chcą lecieć naprzód.",
       "kr_sha256": "487fc00d6bf64df7ef8561610a2e941f4994845602b0c052ab39daaf7b9e69e5",
-      "en_sha256": "e352b09ef7a69bdc2df4ed88ed99c9bb8e18e9ae1d8ddc161f60f222dd0527b5",
-      "origin": "ai"
+      "en_sha256": "e352b09ef7a69bdc2df4ed88ed99c9bb8e18e9ae1d8ddc161f60f222dd0527b5"
     },
     "dataList[id=announcer_special_37_2].dlg": {
-      "pl": "Faust, ty... agh, tak wiele myśli... Kręci mi się w głowie.",
+      "pl": "Pani Faust… ugh, tyle myśli naraz… Kręci mi się w głowie.",
       "kr_sha256": "0f2201dc762f4396270baa783a6e1c1faf079b5e019946268c4ca82e5cb13178",
-      "en_sha256": "c8d45619b742d2186f0da4491236502dda533054369b7f64112443a1c9418bc5",
-      "origin": "ai"
+      "en_sha256": "c8d45619b742d2186f0da4491236502dda533054369b7f64112443a1c9418bc5"
     },
     "dataList[id=announcer_special_37_3].dlg": {
-      "pl": "Twoja niezłomna wola, Don Quixote, przypomina mi pewną Operatorkę z Rhodes Island.",
+      "pl": "Niezłomność pani Don Quixote przypomina mi pewnego operatora z Rhodes Island.",
       "kr_sha256": "087229ec43e836d6a22e96b38a86894a541ff03d1090b52fc326a7e991d30831",
-      "en_sha256": "eb742fa18b57cf1319740c5c48f07c641cc665367dacb765dfd56be6b41981c3",
-      "origin": "ai"
+      "en_sha256": "eb742fa18b57cf1319740c5c48f07c641cc665367dacb765dfd56be6b41981c3"
     },
     "dataList[id=announcer_special_37_4].dlg": {
-      "pl": "He... Ryōshū, ty też skracasz swoje myśli do skrótowców? Nie rozumiem... Ale kiedyś uda mi się je odczytać, prawda?",
+      "pl": "Och… Pani Ryōshū nawet myśli skrótami? To takie trudne… Czy kiedyś i ja zdołam je odczytać?",
       "kr_sha256": "0da850c191fd870a6f510355a90e1bcc1fe73fc5f30f2f10a7d9263ce9f0930b",
-      "en_sha256": "3a46f5dd6665cc43e5746045dbe72efe19f7f2f09c0af87015503e60a4059934",
-      "origin": "ai"
+      "en_sha256": "3a46f5dd6665cc43e5746045dbe72efe19f7f2f09c0af87015503e60a4059934"
     },
     "dataList[id=announcer_special_37_5].dlg": {
-      "pl": "Meursault, twoje myśli są tak... trudne do wyrażenia. Więc jedynym twoim życzeniem jest przyjmować?",
+      "pl": "Myśli pana Meursaulta… naprawdę trudno ująć w słowa. On chce po prostu wszystko przyjmować.",
       "kr_sha256": "e2ae543d9cd9a794a33aa2e29bd3246d6ae87629a720806b7bf30bf8294b0106",
-      "en_sha256": "e24caf3546974466374ba1ebb6439dfc54b380c1dd7e0ecb22a624725d080b07",
-      "origin": "ai"
+      "en_sha256": "e24caf3546974466374ba1ebb6439dfc54b380c1dd7e0ecb22a624725d080b07"
     },
     "dataList[id=announcer_special_37_6].dlg": {
-      "pl": "Hong Lu, twoje serce jest rozległe jak wielka rzeka... Tak życzliwe, choć pędzi nieubłaganie... płynie, lecz nie wylewa z brzegów.",
+      "pl": "Serce pana Hong Lu jest jak wielka rzeka… Rwąca, a jednak płynie łagodnie, by nigdzie nie wystąpić z brzegów.",
       "kr_sha256": "4bda2842b5d3e13424b993005ae537711cc89e26628220d98dabd22151232bab",
-      "en_sha256": "a5ebfa014f56fa530acf54901fa431637b0064163c9481742918044fe32f418a",
-      "origin": "ai"
+      "en_sha256": "a5ebfa014f56fa530acf54901fa431637b0064163c9481742918044fe32f418a"
     },
     "dataList[id=announcer_special_37_7-01].dlg": {
-      "pl": "Czuję, jak serce komuś przepełnia miłość, ale... nie wiem... komu?",
+      "pl": "Czuję miłość do kogoś, aż rozpierającą serce… Nie wiem… Do kogo?",
       "kr_sha256": "933b6fcee9562883ccc2e4b51b554f82ffa007ec843f926d9c495a4848a52fe7",
-      "en_sha256": "97394495c6bc9958203ae0518eb062868bf6675a684792215651a7a2e37f389d",
-      "origin": "ai"
+      "en_sha256": "97394495c6bc9958203ae0518eb062868bf6675a684792215651a7a2e37f389d"
     },
     "dataList[id=announcer_special_37_7].dlg": {
-      "pl": "Heathcliff, wiem, że kipisz złością, ale proszę, nie zakasuj rękawów, by bić towarzyszy...!",
+      "pl": "Panie Heathcliffie, choćby nie wiem jak pana nosiło, proszę nie zakasywać rękawów, żeby bić kolegów…!",
       "kr_sha256": "ea24244f08c33247d73e5c259d03eee39527f9770daff5ea2f08fc758132e2f7",
-      "en_sha256": "361bf2fa9895568844c2fe6ba516481c814f43a45cfa2646b38beeaccd2888f5",
-      "origin": "ai"
+      "en_sha256": "361bf2fa9895568844c2fe6ba516481c814f43a45cfa2646b38beeaccd2888f5"
     },
     "dataList[id=announcer_special_37_8-01].dlg": {
-      "pl": "Twój marynarski duch przygody co jakiś czas przebija na zewnątrz, Ishmael. I moje serce też przyspiesza.",
+      "pl": "Żeglarski duch odkrywcy, który czasem widać w pani Ishmael, sprawia, że i moje serce bije szybciej.",
       "kr_sha256": "d738132fea706e6934abe26e31aff50482f3924dc1ba8f2440fca5a1ea6107e3",
-      "en_sha256": "c8562e9b626bb87e3e40995d8c4da7a184057c6a54a18c874478ce4c4b7ec86c",
-      "origin": "ai"
+      "en_sha256": "c8562e9b626bb87e3e40995d8c4da7a184057c6a54a18c874478ce4c4b7ec86c"
     },
     "dataList[id=announcer_special_37_8].dlg": {
-      "pl": "Zawsze drobiazgowo rozważasz rozmaite sytuacje, Ishmael.",
+      "pl": "Pani Ishmael bardzo skrupulatnie rozważa różne sytuacje.",
       "kr_sha256": "7168f7a12fe4fecc4587ea8b14b4cbf7e35b4e17a853926ffee997a00c43cf43",
-      "en_sha256": "fb3f4f360b2096c2c7073106e5411da7a2655d5046160b5b3a593543f8e2ec4f",
-      "origin": "ai"
+      "en_sha256": "fb3f4f360b2096c2c7073106e5411da7a2655d5046160b5b3a593543f8e2ec4f"
     },
     "dataList[id=announcer_special_37_9-01].dlg": {
-      "pl": "Rodya, twoje serce bywa od czasu do czasu... zimnym lodem...",
+      "pl": "Serce pani Rodion… czasem jest jak lód…",
       "kr_sha256": "7dc9696dc1881d7b550dda3bfcf598de652001fb219781a3f18c3631bf82beae",
-      "en_sha256": "23fd13854b13f21cb658ab9d50fa9a934e648f5e7b94f1f0b0c42192f7b72311",
-      "origin": "ai"
+      "en_sha256": "23fd13854b13f21cb658ab9d50fa9a934e648f5e7b94f1f0b0c42192f7b72311"
     },
     "dataList[id=announcer_special_37_9].dlg": {
-      "pl": "Rodya, myślenie o kolacji zostawmy na po misji!",
+      "pl": "Pani Rodion, o kolacji można pomyśleć po misji!",
       "kr_sha256": "2eb8066ff45ab05327568e8dab3d5b0bdf3dbd43c56fdcc4ed027625b4ddcff8",
-      "en_sha256": "b1452d45a608e8291b17aaaec2c38d1504042c3f68e9fd2f9e026ce7a71372fd",
-      "origin": "ai"
+      "en_sha256": "b1452d45a608e8291b17aaaec2c38d1504042c3f68e9fd2f9e026ce7a71372fd"
     },
     "dataList[id=announcer_specialcheer_37_1].dlg": {
-      "pl": "Jestem pewna, że Grzesznicy dadzą sobie radę. Wierzę w was wszystkich.",
+      "pl": "Grzesznicy na pewno dadzą radę. Wierzę w was.",
       "kr_sha256": "87e7e510b17110081097ee336a702f7995644896ad740ba2ca763b8e257abc7e",
-      "en_sha256": "911692d2f7897c7940036999e5a95759f82ae549912990245980d477300e53dc",
-      "origin": "ai"
+      "en_sha256": "911692d2f7897c7940036999e5a95759f82ae549912990245980d477300e53dc"
     },
     "dataList[id=announcer_specialcheer_37_2].dlg": {
-      "pl": "Ah... Więc tak wygląda walka Limbus Company. Dużo się nauczyłam.",
+      "pl": "Ach… Więc tak walczy Limbus Company. Nabieram doświadczenia.",
       "kr_sha256": "3912690cf9747522864b730e82e3773417ed71a651c56b0246816026976898fb",
-      "en_sha256": "682d4c40d16073a9332b19974548057d3192c971f52a02f2910e86174fdc0174",
-      "origin": "ai"
+      "en_sha256": "682d4c40d16073a9332b19974548057d3192c971f52a02f2910e86174fdc0174"
     }
   }
 }

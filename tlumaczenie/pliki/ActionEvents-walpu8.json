@@ -1,496 +1,414 @@
 {
   "entries": {
     "dataList[id=971090].desc": {
-      "pl": "Syrena Przeciążenia Klifot rozbrzmiewa głośno w korytarzu.\nPrzez okno przeciążonej jednostki izolacyjnej widzimy małego, słodkiego ptaszka.\nObok jednostki na ścianie jest przyklejona notatka — \"Insight Work is effective.\"\nLicznik Klifot spadł już do 10, lecz nie widzimy żadnych Agentów.\n\n\"Chyba, ehh, pani Hod albo ktoś ostrzegał nas o czymś takim przy jednej z naszych poprzednich wizyt...?\"\n\"Mm. Powiedziano nam, że wzrost Wskaźnika Rozpadu może wywołać nadejście Prób.\"\n\"Co? To nie czas na gadanie, trzeba prędko wejść!\"\n\"T-ta, pewne, że to dobry pomysł, by to <i>my</i> tam weszli?\"\n\nCzy naprawdę byłoby w porządku zostawić to tu i iść dalej?",
+      "pl": "Na korytarzu rozbrzmiewa alarm: wystąpiło Przeciążenie Qliphoth.\nW przeciążonej izolatce widać małego, uroczego ptaszka.\nNa ścianie przyklejono karteczkę, że skuteczna jest “praca Wglądu”.\nLicznik spadł już do 10, a pracowników ani śladu.\n\n“Kiedy byliśmy tu ostatnio, pani Hod chyba mówiła coś podobnego…”\n“Hm. Ostrzegano, że gdy rośnie wskaźnik Przeciążenia, nadchodzi Próba.”\n“Co? To nie ma co stać, trzeba szybko wchodzić!”\n“A m-możemy w ogóle tam wejść?”\n\nCzy można to tak zostawić?",
       "kr_sha256": "29ef24e993d71ee2c33164b2c6fd967971904eb741effb08c98b49cd7e9d3108",
-      "en_sha256": "f7d3dd80005c0bd4bba7fea06bca9d5a8d42071261987d93b9a9afb16379a077",
-      "origin": "ai"
+      "en_sha256": "f7d3dd80005c0bd4bba7fea06bca9d5a8d42071261987d93b9a9afb16379a077"
     },
     "dataList[id=971090].name": {
-      "pl": "Ptak Karzący",
+      "pl": "Karzący Ptak",
       "kr_sha256": "a03fd3562eca5a0528a25bb4a2ed4272b4b16fb3f136986ec37c6a9538fcd31d",
-      "en_sha256": "46872b30adf74d4a08cbf7661616103ae0af6ee90e5c696036ef94b5e0746718",
-      "origin": "ai"
+      "en_sha256": "46872b30adf74d4a08cbf7661616103ae0af6ee90e5c696036ef94b5e0746718"
     },
     "dataList[id=971090].options[#0].message": {
-      "pl": "Nakazujemy Grzesznikowi z Ashen Constellation's Blessing przeprowadzenie \"Insight Work\" nad Anomalią.\n<size=75%><color=#a16a3b>Wybór odblokowany z E.G.O Gift \"Ashen Constellation's Blessing\"</color></size>",
+      "pl": "Polecić pracę Wglądu Grzesznikowi z Łaską Popielatej Konstelacji.\n<size=75%><color=#a16a3b>Dostępne, gdy masz E.G.O Gift “Łaska Popielatej Konstelacji”</color></size>",
       "kr_sha256": "feb086d78c7a8c34146b675b43c335bd0d9456ac91ec35668dfa1b4d41a2e41d",
-      "en_sha256": "484fe728dcc9af81038c7faf64d77789fc6b897fc9498c7d383c137bb1d953d2",
-      "origin": "ai"
+      "en_sha256": "484fe728dcc9af81038c7faf64d77789fc6b897fc9498c7d383c137bb1d953d2"
     },
     "dataList[id=971090].options[#0].messageDesc": {
       "pl": "Po wyborze otrzymujesz E.G.O Gift (Krwawienie)",
       "kr_sha256": "7f4c2560457b7dd838cde4219379ad3b472ca133b5a2882ed4fe2b2d780df571",
-      "en_sha256": "c03a40e23bd73db3c45fadb266504367d45a9569fcaa18df181f6f00a01eb7a8",
-      "origin": "ai"
+      "en_sha256": "c03a40e23bd73db3c45fadb266504367d45a9569fcaa18df181f6f00a01eb7a8"
     },
     "dataList[id=971090].options[#0].result[#0]": {
-      "pl": "Mały ptak gniótł Grzesznika jak gniewna kula piór, lecz Grzesznik zdołał ukończyć Pracę dzięki Łasce.\nCoś w tym najwyraźniej przypadło małemu ptakowi do gustu, bo podniósł wiszącą na jego żerdzi naszyjnik i założył go Grzesznikowi na szyję.",
+      "pl": "Ptaszek zajadle dziobał Grzesznika, ale dzięki Łasce praca zakończyła się bez szwanku.\nGrzesznik chyba przypadł ptaszkowi do gustu, bo zawiesił mu na szyi naszyjnik, który wisiał na grzędzie.",
       "kr_sha256": "32358fa8cbb39fe52ddb66bbba1e9562dc4033f3ca31084687369a96d71cd373",
-      "en_sha256": "931c31106d49eacef11bcffe472c3a5fdab1f8a1cc4bc9482a089a5b254444ac",
-      "origin": "ai"
+      "en_sha256": "931c31106d49eacef11bcffe472c3a5fdab1f8a1cc4bc9482a089a5b254444ac"
     },
     "dataList[id=971090].options[#1].message": {
-      "pl": "Nakazujemy Grzesznikowi przeprowadzenie \"Insight Work.\"",
+      "pl": "Polecić Grzesznikowi pracę Wglądu.",
       "kr_sha256": "35021359d115d3daaff431be6afc689db951ca9ac89121b916d1c5bd0f9b4c2c",
-      "en_sha256": "856316565bcbc4c4706dee8db4438a66e08be545d2aedc3a10fd14c9457393dc",
-      "origin": "ai"
+      "en_sha256": "856316565bcbc4c4706dee8db4438a66e08be545d2aedc3a10fd14c9457393dc"
     },
     "dataList[id=971090].options[#1].messageDesc": {
       "pl": "Test z ułatwieniem (Lenistwo · Gniew). Sukces: otrzymujesz E.G.O Gift (Krwawienie)",
       "kr_sha256": "ff882205f3f1f34ae11d398c22d5388ae143a2fb266f4f192f8ab7379f324d2a",
-      "en_sha256": "c8c3dad688b603c50a9cd4bb3449948635d007786eb909926cfbdc5462d261b5",
-      "origin": "ai"
+      "en_sha256": "c8c3dad688b603c50a9cd4bb3449948635d007786eb909926cfbdc5462d261b5"
     },
     "dataList[id=971090].options[#2].message": {
-      "pl": "Opuszczamy korytarz.",
+      "pl": "Opuścić korytarz.",
       "kr_sha256": "a64739b22c3f97af39916099443396f07c1f525ab084d2e9eb54a9f5081cd47b",
-      "en_sha256": "d3992b65456a3279fa5b6a1ed23018ba922d0a9d3f0083f8abdf58cf30887f00",
-      "origin": "ai"
+      "en_sha256": "d3992b65456a3279fa5b6a1ed23018ba922d0a9d3f0083f8abdf58cf30887f00"
     },
     "dataList[id=971090].options[#2].messageDesc": {
-      "pl": "Brak specjalnego efektu",
+      "pl": "Brak dodatkowych efektów",
       "kr_sha256": "fc5fef8c0af43a89352b821c8a3984969506af4bd7bf50ace187d2ef5b100c6c",
-      "en_sha256": "98a29013d5ae2adb9b2b20bb6bcbb3c547d0130cbd8baf5cec3b391eccd39c63",
-      "origin": "ai"
+      "en_sha256": "98a29013d5ae2adb9b2b20bb6bcbb3c547d0130cbd8baf5cec3b391eccd39c63"
     },
     "dataList[id=971090].options[#2].result[#0]": {
-      "pl": "<Czy ktokolwiek z was wie, jak zarządzać tą rzeczą?>\n\"…….\"\n<... Zmykajmy.>\n\nZ pewnością nic dobrego nie wyjdzie z wciskania się do Pracy nad Anomalią, o której zarządzaniu nie mamy zielonego pojęcia.\nPrędko zniknęliśmy z korytarza, nim Licznik Klifot spadł do 0.",
+      "pl": "<Ktoś wie, jak się tym zajmować?>\n“…”\n<…Uciekamy.>\n\nPraca z Anomalią, o której opiece nic nie wiemy, to zbyt duże ryzyko.\nCzym prędzej opuściliśmy korytarz, zanim licznik spadł do 0.",
       "kr_sha256": "b75c247f893981480cd282bba4100600f3b41c8b10bb37cf9f67e053e934e12b",
-      "en_sha256": "c9ef90e950553353d6212f8a25d551d19530bd3492fb2068de838199a255d500",
-      "origin": "ai"
+      "en_sha256": "c9ef90e950553353d6212f8a25d551d19530bd3492fb2068de838199a255d500"
     },
     "dataList[id=971091].desc": {
-      "pl": "Syrena Przeciążenia Klifot rozbrzmiewa głośno w korytarzu.\nPrzez okno przeciążonej jednostki izolacyjnej nie dostrzegamy nic — przesłania je jakiś szary, ziarnisty statyczny szum.\nObok jednostki na ścianie jest przyklejona notatka — \"Repression Work is effective.\"\nLicznik Klifot spadł już do 10, lecz nie widzimy żadnych Agentów.\n\n\"Chyba, ehh, pani Hod albo ktoś ostrzegał nas o czymś takim przy jednej z naszych poprzednich wizyt...?\"\n\"Mm. Powiedziano nam, że wzrost Wskaźnika Rozpadu może wywołać nadejście Prób.\"\n\"Co? To nie czas na gadanie, trzeba prędko wejść!\"\n\"T-ta, pewne, że to dobry pomysł, by to <i>my</i> tam weszli?\"\n\nCzy naprawdę byłoby w porządku zostawić to tu i iść dalej?",
+      "pl": "Na korytarzu rozbrzmiewa alarm: wystąpiło Przeciążenie Qliphoth.\nPrzeciążona izolatka jest pełna szarego szumu i nic w niej nie widać.\nNa ścianie przyklejono karteczkę, że skuteczna jest “praca Represji”.\nLicznik spadł już do 10, a pracowników ani śladu.\n\n“Kiedy byliśmy tu ostatnio, pani Hod chyba mówiła coś podobnego…”\n“Hm. Ostrzegano, że gdy rośnie wskaźnik Przeciążenia, nadchodzi Próba.”\n“Co? To nie ma co stać, trzeba szybko wchodzić!”\n“A m-możemy w ogóle tam wejść?”\n\nCzy można to tak zostawić?",
       "kr_sha256": "07a7e34b6a21fa6092e21afe1e78663d88f7b40c22f0433ecce264b2a1b99f20",
-      "en_sha256": "f9b84843afddc2ff69a571fdef959f9175ce19854b87a846cb4edc6c93dc0709",
-      "origin": "ai"
+      "en_sha256": "f9b84843afddc2ff69a571fdef959f9175ce19854b87a846cb4edc6c93dc0709"
     },
     "dataList[id=971091].name": {
       "pl": "1.76 MHz",
       "kr_sha256": "0d1eaf982026330472bb66b7ce6fc9de8f928d02504f695ba33fc9e44c75c97c",
-      "en_sha256": "0d1eaf982026330472bb66b7ce6fc9de8f928d02504f695ba33fc9e44c75c97c",
-      "origin": "ai"
+      "en_sha256": "0d1eaf982026330472bb66b7ce6fc9de8f928d02504f695ba33fc9e44c75c97c"
     },
     "dataList[id=971091].options[#0].message": {
-      "pl": "Nakazujemy Grzesznikowi z Trauma Shield przeprowadzenie \"Insight Work\" nad Anomalią.\n<size=75%><color=#a16a3b>Wybór odblokowany z E.G.O Gift \"Trauma Shield\"</color></size>",
+      "pl": "Polecić pracę Represji Grzesznikowi z Osłoną Antytraumatyczną.\n<size=75%><color=#a16a3b>Dostępne, gdy masz E.G.O Gift “Osłona Antytraumatyczna”</color></size>",
       "kr_sha256": "c3c6c5e4a442553b457dd211ddf2788117ccb8c4f1644b022b904b38951da9c2",
-      "en_sha256": "f1c61546059740486cf3706a203f4b7aaa44ad81e15a2c74544f4590d818d31e",
-      "origin": "ai"
+      "en_sha256": "f1c61546059740486cf3706a203f4b7aaa44ad81e15a2c74544f4590d818d31e"
     },
     "dataList[id=971091].options[#0].messageDesc": {
       "pl": "Po wyborze otrzymujesz E.G.O Gift (Zatonięcie)",
       "kr_sha256": "929c78290550e7359530ad0e84a86c462c755a4d5c8de835e97053faf68a9df2",
-      "en_sha256": "7edbabfe06f0bd20c9d63cfdde433da55550bcf65861a1e5d0f77f250270e9d2",
-      "origin": "ai"
+      "en_sha256": "7edbabfe06f0bd20c9d63cfdde433da55550bcf65861a1e5d0f77f250270e9d2"
     },
     "dataList[id=971091].options[#0].result[#0]": {
-      "pl": "Głosy zwracające się o pomoc i odgłosy eksplozji spadły na Grzesznika, lecz dzięki Trauma Shield zdołał bezpiecznie ukończyć przydzieloną Pracę.\nGdy Grzesznik się wyłonił, do jego piersi była przyklejona krótkofalówka, wydająca szum podobny do tego, co słychać wewnątrz jednostki izolacyjnej.",
+      "pl": "Szum, wołania o pomoc i huk wybuchów dręczyły Grzesznika, ale dzięki Osłonie Antytraumatycznej praca zakończyła się bez szwanku.\nNa piersi wychodzącego Grzesznika przypięte było radio, które trzeszczało podobnie jak to, co słychać z wnętrza izolatki.",
       "kr_sha256": "2434afb4897cc2b3c32ad303965264826ef73f457b2e308684633054f234f9d5",
-      "en_sha256": "42fa77860ab4e5cfbd4d750943fa97cc4233bade8ecd722f32e45024139e781b",
-      "origin": "ai"
+      "en_sha256": "42fa77860ab4e5cfbd4d750943fa97cc4233bade8ecd722f32e45024139e781b"
     },
     "dataList[id=971091].options[#1].message": {
-      "pl": "Nakazujemy Grzesznikowi przeprowadzenie \"Repression Work.\"",
+      "pl": "Polecić Grzesznikowi pracę Represji.",
       "kr_sha256": "cab3aae5f6c1ae42db8666b07ea50810ba3d3da0a44f8d04e85e5406311e6fe1",
-      "en_sha256": "8bc2e4932d8b92c5c4e27eb9ef9958e5b1b99e2d6d4285883bee72ed888e3267",
-      "origin": "ai"
+      "en_sha256": "8bc2e4932d8b92c5c4e27eb9ef9958e5b1b99e2d6d4285883bee72ed888e3267"
     },
     "dataList[id=971091].options[#1].messageDesc": {
       "pl": "Test z ułatwieniem (Żądza · Przygnębienie). Sukces: otrzymujesz E.G.O Gift (Zatonięcie)",
       "kr_sha256": "42ff5ed4b81a6c6c0822493d256e605b169e44edfd89c273b34324316334c2fb",
-      "en_sha256": "7674ecb674468f3f55474cc99af5afada3ff43bfddccd179cae184669e8cb43e",
-      "origin": "ai"
+      "en_sha256": "7674ecb674468f3f55474cc99af5afada3ff43bfddccd179cae184669e8cb43e"
     },
     "dataList[id=971091].options[#2].message": {
-      "pl": "Opuszczamy korytarz.",
+      "pl": "Opuścić korytarz.",
       "kr_sha256": "a64739b22c3f97af39916099443396f07c1f525ab084d2e9eb54a9f5081cd47b",
-      "en_sha256": "d3992b65456a3279fa5b6a1ed23018ba922d0a9d3f0083f8abdf58cf30887f00",
-      "origin": "ai"
+      "en_sha256": "d3992b65456a3279fa5b6a1ed23018ba922d0a9d3f0083f8abdf58cf30887f00"
     },
     "dataList[id=971091].options[#2].messageDesc": {
-      "pl": "Brak specjalnego efektu",
+      "pl": "Brak dodatkowych efektów",
       "kr_sha256": "fc5fef8c0af43a89352b821c8a3984969506af4bd7bf50ace187d2ef5b100c6c",
-      "en_sha256": "98a29013d5ae2adb9b2b20bb6bcbb3c547d0130cbd8baf5cec3b391eccd39c63",
-      "origin": "ai"
+      "en_sha256": "98a29013d5ae2adb9b2b20bb6bcbb3c547d0130cbd8baf5cec3b391eccd39c63"
     },
     "dataList[id=971091].options[#2].result[#0]": {
-      "pl": "<Czy ktokolwiek z was wie, jak zarządzać tą rzeczą?>\n\"…….\"\n<... Zmykajmy.>\n\nZ pewnością nic dobrego nie wyjdzie z wciskania się do Pracy nad Anomalią, o której zarządzaniu nie mamy zielonego pojęcia.\nPrędko zniknęliśmy z korytarza, nim Licznik Klifot spadł do 0.",
+      "pl": "<Ktoś wie, jak się tym zajmować?>\n“…”\n<…Uciekamy.>\n\nPraca z Anomalią, o której opiece nic nie wiemy, to zbyt duże ryzyko.\nCzym prędzej opuściliśmy korytarz, zanim licznik spadł do 0.",
       "kr_sha256": "b75c247f893981480cd282bba4100600f3b41c8b10bb37cf9f67e053e934e12b",
-      "en_sha256": "c9ef90e950553353d6212f8a25d551d19530bd3492fb2068de838199a255d500",
-      "origin": "ai"
+      "en_sha256": "c9ef90e950553353d6212f8a25d551d19530bd3492fb2068de838199a255d500"
     },
     "dataList[id=971092].desc": {
-      "pl": "W pokoju pracowniczym napotykamy pracowników w E.G.O Gears, stojących w grupce i rozprawiających.\nKażdy z nich trzyma w dłoni biały kubek z kawą.\n\n\"Eh? Nie widziałem was. Z którego działu jesteście?\"",
+      "pl": "W pokoju socjalnym gawędzą pracownicy w ekwipunku E.G.O.\nKażdy trzyma w ręku biały kubek z kawą.\n\n“Hę? Nie znam was. Z jakiego działu jesteście?”",
       "kr_sha256": "7a54acf0f8146f6ed8cdd5ccd4ee05b6b729c72fcf51044a5ab3ae11790ad17d",
-      "en_sha256": "a165a28331b4daf13c1f9b898dbfdd57a927d868640f3c1d104b7ee2cb2b3e5d",
-      "origin": "ai"
+      "en_sha256": "a165a28331b4daf13c1f9b898dbfdd57a927d868640f3c1d104b7ee2cb2b3e5d"
     },
     "dataList[id=971092].name": {
-      "pl": "Zdarzenie Wyboru na odpoczynek",
+      "pl": "Wybór: odpoczynek",
       "kr_sha256": "adef2a57a58f656f7e6f45cebf9c123f3a1ba4e127481a46e0f4b0d080464a34",
-      "en_sha256": "e56a02c81e864177c2bcace2a71afa6f334fe38531c6f7f935e55484da1d5872",
-      "origin": "ai"
+      "en_sha256": "e56a02c81e864177c2bcace2a71afa6f334fe38531c6f7f935e55484da1d5872"
     },
     "dataList[id=971092].options[#0].message": {
-      "pl": "Mówimy, że przybyliśmy z Górnej Warstwy, i prezentujemy nasze E.G.O Gift.\n<size=75%><color=#a16a3b>Wybór odblokowany przy posiadaniu 5+ E.G.O Gift wyłącznych dla Theme Pack z pakietów \"The Noon of Violet\" i \"Hatred and Despair\"</color></size>",
+      "pl": "Powiedzieć, że zeszliśmy z Górnej Warstwy, i pokazać E.G.O Gift.\n<size=75%><color=#a16a3b>“Próba Fioletowego Południa”, “Nienawiść i rozpacz”\nDostępne, gdy masz co najmniej 5 E.G.O Gift z tych Theme Packów</color></size>",
       "kr_sha256": "4872064950d0ce82a0f63bfe4a311aeecfe39e189039f971583f5f34ffc3e79d",
-      "en_sha256": "03620c248767656b4e14be7a216a1ccdb3da0cbd071a6bf56b7fa443e43d50fa",
-      "origin": "ai"
+      "en_sha256": "03620c248767656b4e14be7a216a1ccdb3da0cbd071a6bf56b7fa443e43d50fa"
     },
     "dataList[id=971092].options[#0].messageDesc": {
       "pl": "Po wyborze otrzymujesz E.G.O Gift (uniwersalny)",
       "kr_sha256": "370bd929df0443b477c27b42f610ab1d35178d747569adc2c6b27ee653b03fac",
-      "en_sha256": "08c043cbd10017d118d2a839cbb59bf13ac60964893a2b0ee93f66c1e8b4c802",
-      "origin": "ai"
+      "en_sha256": "08c043cbd10017d118d2a839cbb59bf13ac60964893a2b0ee93f66c1e8b4c802"
     },
     "dataList[id=971092].options[#0].result[#0]": {
-      "pl": "Gdy ich oczy padają na różnorodność E.G.O Gift, które nosimy, przemija spojrzenie pełne litości.\n\n\"A jednak wciąż w jednym kawałku.\"\n\"Jak tam w Górnej Warstwie? Podobno obciążenie pracą jest tam dość ciężkie.\"\n\nJeden z pracowników rzucających słowa otuchy na chwilę znika, po czym wraca, podając kubek z kawą.\n\n\"No dawaj, łeb do góry. Przeżyjemy i ten dzień, co?\"",
+      "pl": "Na widok tylu różnych Giftów pracownicy jak jeden mąż spojrzeli na Grzeszników ze współczuciem.\n\n“Że też jeszcze jesteście w jednym kawałku.”\n“Jak tam na Górnej Warstwie? Podobno roboty jest tam od groma?”\n\nJeden z pracowników, którzy nas pocieszali, odszedł na chwilę i wrócił z kubkiem kawy.\n\n“Głowa do góry, przetrwajmy jakoś i dzisiaj.”",
       "kr_sha256": "5ccf1539efd699f94d435ee67dfa6b2ed64fd5ebbb81b8c07c62aa27a7eafb65",
-      "en_sha256": "135ac9fc8e5e19c792c009ed25963d07a90bda043d59b5e2a097d5cddaf334f1",
-      "origin": "ai"
+      "en_sha256": "135ac9fc8e5e19c792c009ed25963d07a90bda043d59b5e2a097d5cddaf334f1"
     },
     "dataList[id=971092].options[#1].message": {
-      "pl": "Mówimy, że jesteśmy z Zespołu Dyscypliny.",
+      "pl": "Powiedzieć, że jesteśmy z Zespołu Dyscyplinarnego.",
       "kr_sha256": "9198daafef30d8f75feed08989895ed978d6f4a223e75d54a7b3728a2629014a",
-      "en_sha256": "e4b6f7c475c7dc3f6a64c936d1b0758e646619ba94e3487c9da2da4cf19df27e",
-      "origin": "ai"
+      "en_sha256": "e4b6f7c475c7dc3f6a64c936d1b0758e646619ba94e3487c9da2da4cf19df27e"
     },
     "dataList[id=971092].options[#1].messageDesc": {
-      "pl": "Brak specjalnego efektu",
+      "pl": "Brak dodatkowych efektów",
       "kr_sha256": "fc5fef8c0af43a89352b821c8a3984969506af4bd7bf50ace187d2ef5b100c6c",
-      "en_sha256": "98a29013d5ae2adb9b2b20bb6bcbb3c547d0130cbd8baf5cec3b391eccd39c63",
-      "origin": "ai"
+      "en_sha256": "98a29013d5ae2adb9b2b20bb6bcbb3c547d0130cbd8baf5cec3b391eccd39c63"
     },
     "dataList[id=971092].options[#1].result[#0]": {
-      "pl": "\"... Och. No tak.\"\n\nNa pokój pracowniczy zapada niezręczna, spięta cisza.\nStaliśmy tak przez kilka żałosnych minut, aż ich kawa w końcu wystygła.",
+      "pl": "“…Aha, tak?”\n\nW pokoju socjalnym zapada lodowata cisza.\nNiezręczne milczenie trwało kilka minut, aż kawa w kubkach całkiem wystygła.",
       "kr_sha256": "81a1cebe9f417e4cd2e374be7c383335269e73880f82a662b459efe8d5cab431",
-      "en_sha256": "c896d0b62f5c43f6b6d93ec482f81ab272407750496f02282813073f4e873f6d",
-      "origin": "ai"
+      "en_sha256": "c896d0b62f5c43f6b6d93ec482f81ab272407750496f02282813073f4e873f6d"
     },
     "dataList[id=971093].desc": {
-      "pl": "Drzwi windy otwierają się na ciemny, nieoświetlony korytarz.\nWyraźny, intensywny zapach świeżo kwitnących kwiatów, które rozrosły się po ścianach i podłogach korytarza, kłuje w nos.\n\nNa posłaniu z kwiatów gnuśnie leżą pracownicy, z zamkniętymi oczami, jakby ich ogarniała sennność.",
+      "pl": "Drzwi windy się otwierają i widać ciemny korytarz.\nW nos uderza świeży zapach kwiatów, które gęsto wyrastają ze ścian i podłogi.\n\nLeżą tam pracownicy, z wolna pochłaniani przez płatki, z zamkniętymi oczami, jakby ich zmorzył sen.",
       "kr_sha256": "cbdcd361595864c709b74609e7f064200f1cb24919f3cf46e1d1bb94e6ce4dd8",
-      "en_sha256": "8db9bd8e2334024b66a9beae279076d03c640e190d64875394e52d77a489dd92",
-      "origin": "ai"
+      "en_sha256": "8db9bd8e2334024b66a9beae279076d03c640e190d64875394e52d77a489dd92"
     },
     "dataList[id=971093].name": {
-      "pl": "Zdarzenie Wyboru Alriune (#1)",
+      "pl": "Alriune: wybór 1",
       "kr_sha256": "cedfc36c0f964087027d69b779b470b978317bfbbd81a2fa800b9d6a9a3fe6b3",
-      "en_sha256": "d03718f2c6dd244ef315fc80c53fe3a395aad73b0c157e449fb9991ab21faf9c",
-      "origin": "ai"
+      "en_sha256": "d03718f2c6dd244ef315fc80c53fe3a395aad73b0c157e449fb9991ab21faf9c"
     },
     "dataList[id=971093].options[#0].message": {
-      "pl": "Próbujemy uratować pracowników",
+      "pl": "Iść ratować pracowników.",
       "kr_sha256": "a9df0d5d2996be19d7e75e8d5fb49817b06f93a6d56890600dd83a151eeae477",
-      "en_sha256": "a535aa4eb420f0db040ed907f24612c21e8f54e7914e8d36fd7f5726628a1756",
-      "origin": "ai"
+      "en_sha256": "a535aa4eb420f0db040ed907f24612c21e8f54e7914e8d36fd7f5726628a1756"
     },
     "dataList[id=971093].options[#0].messageDesc": {
       "pl": "Zależnie od kolejnego wyboru otrzymujesz E.G.O Gift (Zatonięcie)",
       "kr_sha256": "cbe7a7d9fa6c21776f3da12f0b03aad0c13786161dfafc55e9eb0ef2dc227776",
-      "en_sha256": "4b0f48c27ded89de1d3842d5646352c751e657c8354d0ca441dbd6b398360a30",
-      "origin": "ai"
+      "en_sha256": "4b0f48c27ded89de1d3842d5646352c751e657c8354d0ca441dbd6b398360a30"
     },
     "dataList[id=971093].options[#0].result[#0]": {
-      "pl": "Dla nich to jeszcze nie za późno.\nMoże zdołamy ich uratować, przenosząc ich do windy.",
+      "pl": "Jeszcze nie jest za późno.\nJeśli przeniesiemy ich do windy, może uda się ich uratować.",
       "kr_sha256": "a711728c324eab5cc65ea111d117e37d896cd4e5980762f6f93aca30e1bd6819",
-      "en_sha256": "4c91c52afac392fe8bb2eb6bfaef9cef86fc24c34194abc75305b2580558a450",
-      "origin": "ai"
+      "en_sha256": "4c91c52afac392fe8bb2eb6bfaef9cef86fc24c34194abc75305b2580558a450"
     },
     "dataList[id=971093].options[#1].message": {
-      "pl": "Poddajemy ich.",
+      "pl": "Zostawić pracowników.",
       "kr_sha256": "d3cf5167723598cf3d73585c8a66174fbbb76960869c7cb5a33d17ff9cff1d63",
-      "en_sha256": "948bcbbaf80c2aad4e4a4d0a1c3d99f83bf7a533836b413624acd8e807f0f804",
-      "origin": "ai"
+      "en_sha256": "948bcbbaf80c2aad4e4a4d0a1c3d99f83bf7a533836b413624acd8e807f0f804"
     },
     "dataList[id=971093].options[#1].messageDesc": {
-      "pl": "Brak specjalnego efektu",
+      "pl": "Brak dodatkowych efektów",
       "kr_sha256": "fc5fef8c0af43a89352b821c8a3984969506af4bd7bf50ace187d2ef5b100c6c",
-      "en_sha256": "98a29013d5ae2adb9b2b20bb6bcbb3c547d0130cbd8baf5cec3b391eccd39c63",
-      "origin": "ai"
+      "en_sha256": "98a29013d5ae2adb9b2b20bb6bcbb3c547d0130cbd8baf5cec3b391eccd39c63"
     },
     "dataList[id=971093].options[#1].result[#0]": {
-      "pl": "Może już jest za późno.\nLepiej znaleźć inną drogę wokół tego korytarza.",
+      "pl": "Może już za późno.\nLepiej pójść innym korytarzem.",
       "kr_sha256": "5a4f0dd9dec166587ab919fda35edde093ebb2901a6adcb609fe2508993c9f79",
-      "en_sha256": "bd3338695a4b9543bf88ea16f7e808b03c6efe609726adb8064a4c66b8346cf0",
-      "origin": "ai"
+      "en_sha256": "bd3338695a4b9543bf88ea16f7e808b03c6efe609726adb8064a4c66b8346cf0"
     },
     "dataList[id=971094].desc": {
-      "pl": "Do czasu, gdy skończyliśmy przenosić pracowników do windy,\nze środka korytarza dobiegło przeraźliwe krzyknięcie.\n\nTam dostrzegliśmy zapadłych w panikę pracowników, zwiniętych w kule...\n... i bestię bez oczu, wiszącą nad nimi, o ciele kształtem przypominającym ceramiczną laleczkę.\n\nTo właśnie wtedy u stóp bestii zakwitł wielki kwiat.",
+      "pl": "Kiedy przenieśliśmy już wszystkich pracowników do windy,\nze środka korytarza dobiegł ludzki krzyk.\n\nBył tam pracownik, który w panice skulił się na podłodze…\ni potwór bez oczu, przypominający porcelanową lalkę.\n\nWtedy u stóp potwora rozkwitł wielki kwiat.",
       "kr_sha256": "fba6257b085c884203b198ec6480d27ca7fa90123f0a0e0a55d163b304d3a92b",
-      "en_sha256": "6723ffa9acd306946a4f993ef1cdffb546723ea973a40a36be696fa8e76a7992",
-      "origin": "ai"
+      "en_sha256": "6723ffa9acd306946a4f993ef1cdffb546723ea973a40a36be696fa8e76a7992"
     },
     "dataList[id=971094].name": {
-      "pl": "Zdarzenie Wyboru Alriune (#2)",
+      "pl": "Alriune: wybór 2",
       "kr_sha256": "009cbe140c6f684c3ef4204890d1697826d62e663557432b5bc00e03654ec9d4",
-      "en_sha256": "7c8af8dca6ac71e5e169850ff4a380a089cf120a9f61372553b566c603ed25a7",
-      "origin": "ai"
+      "en_sha256": "7c8af8dca6ac71e5e169850ff4a380a089cf120a9f61372553b566c603ed25a7"
     },
     "dataList[id=971094].options[#0].message": {
-      "pl": "Ratujemy także zapadłych w panikę pracowników.",
+      "pl": "Uratować także spanikowanych pracowników.",
       "kr_sha256": "3d97a3e53adcf225a5c7ae4f8b9a446a24a068561cae23612018eb0e6c403290",
-      "en_sha256": "9012e301cbbc776831ca6f3c1fd218fc558b9cf3b75b7ffcd52806bc90e87431",
-      "origin": "ai"
+      "en_sha256": "9012e301cbbc776831ca6f3c1fd218fc558b9cf3b75b7ffcd52806bc90e87431"
     },
     "dataList[id=971094].options[#0].messageDesc": {
       "pl": "Zależnie od kolejnego wyboru otrzymujesz E.G.O Gift (Zatonięcie)",
       "kr_sha256": "cbe7a7d9fa6c21776f3da12f0b03aad0c13786161dfafc55e9eb0ef2dc227776",
-      "en_sha256": "4b0f48c27ded89de1d3842d5646352c751e657c8354d0ca441dbd6b398360a30",
-      "origin": "ai"
+      "en_sha256": "4b0f48c27ded89de1d3842d5646352c751e657c8354d0ca441dbd6b398360a30"
     },
     "dataList[id=971094].options[#0].result[#0]": {
-      "pl": "Przenieśliśmy zapadłych w panikę pracowników do windy.",
+      "pl": "Przenieśliśmy spanikowanych ludzi do windy.",
       "kr_sha256": "79303e70414557aea9e5cff7b0f00945fdedcf879a4e408348493d67bbb22b22",
-      "en_sha256": "9c91a8d7d3067074d56dc558f0983195b633afd5de8c3946cd6a30d10451ec31",
-      "origin": "ai"
+      "en_sha256": "9c91a8d7d3067074d56dc558f0983195b633afd5de8c3946cd6a30d10451ec31"
     },
     "dataList[id=971094].options[#1].message": {
-      "pl": "Tym razem ich poddajemy.",
+      "pl": "Tym razem ich zostawić.",
       "kr_sha256": "0c92a661b6966291e8de9354789d0da3350daff75d34b1e74225ecf7d96528e4",
-      "en_sha256": "93b00cb8f1187881b006ce55b0899435167c6bcb62b69b6a375ac794d8bcdd67",
-      "origin": "ai"
+      "en_sha256": "93b00cb8f1187881b006ce55b0899435167c6bcb62b69b6a375ac794d8bcdd67"
     },
     "dataList[id=971094].options[#1].messageDesc": {
       "pl": "Po wyborze otrzymujesz E.G.O Gift (Zatonięcie)",
       "kr_sha256": "929c78290550e7359530ad0e84a86c462c755a4d5c8de835e97053faf68a9df2",
-      "en_sha256": "7edbabfe06f0bd20c9d63cfdde433da55550bcf65861a1e5d0f77f250270e9d2",
-      "origin": "ai"
+      "en_sha256": "7edbabfe06f0bd20c9d63cfdde433da55550bcf65861a1e5d0f77f250270e9d2"
     },
     "dataList[id=971094].options[#1].result[#0]": {
-      "pl": "Wróciliśmy, zostawiając pracowników za sobą.",
+      "pl": "Zostawiamy pracowników i zawracamy.",
       "kr_sha256": "83a0117cef3decbc70e2cf20f876944ee424f67f935f08e6f3d13a8c7bf80e43",
-      "en_sha256": "bd5d1e4a5701f23c018da370febe8d8fe32dc24aecbb9b42d2edae9398c62bae",
-      "origin": "ai"
+      "en_sha256": "bd5d1e4a5701f23c018da370febe8d8fe32dc24aecbb9b42d2edae9398c62bae"
     },
     "dataList[id=971095].desc": {
-      "pl": "U stóp bestii bez oczu zakwitł kolejny wielki kwiat.\nUratowaliśmy wszystkich, których się dało.\nCo teraz?",
+      "pl": "U stóp bezokiego potwora rozkwita już kolejny wielki kwiat.\nUratowaliśmy wszystkich pracowników, których się dało.\nCo teraz?",
       "kr_sha256": "27d500b9193c0b02130552962906a4b5dbdfc033db85ec6b1f73261923e5c022",
-      "en_sha256": "18b412bce4d4740fa7a130d1c12839a43e24b15791402c6dd6b45311195a10e1",
-      "origin": "ai"
+      "en_sha256": "18b412bce4d4740fa7a130d1c12839a43e24b15791402c6dd6b45311195a10e1"
     },
     "dataList[id=971095].name": {
-      "pl": "Zdarzenie Wyboru Alriune (#3)",
+      "pl": "Alriune: wybór 3",
       "kr_sha256": "bc61a817c505326f486f0cb7bb2bb0b677a4cce39ec321dfd54f3627d9f0262a",
-      "en_sha256": "558809439338cbaf7a6eaac9ac8b6cf56748ddc16fcc7fc24a4be3715b3b96a5",
-      "origin": "ai"
+      "en_sha256": "558809439338cbaf7a6eaac9ac8b6cf56748ddc16fcc7fc24a4be3715b3b96a5"
     },
     "dataList[id=971095].options[#0].message": {
-      "pl": "Ujarzmiamy bestię.",
+      "pl": "Obezwładnić potwora.",
       "kr_sha256": "b475bf9ac90b0b75255ad99ce00a9260585aeb299a7e4110f72e2faa28c3de56",
-      "en_sha256": "7d1ce5609af6e5349dda008caa67ff31912f05ffdf577add9137640c75b930b7",
-      "origin": "ai"
+      "en_sha256": "7d1ce5609af6e5349dda008caa67ff31912f05ffdf577add9137640c75b930b7"
     },
     "dataList[id=971095].options[#0].messageDesc": {
       "pl": "Po wyborze otrzymujesz E.G.O Gift (Zatonięcie)",
       "kr_sha256": "929c78290550e7359530ad0e84a86c462c755a4d5c8de835e97053faf68a9df2",
-      "en_sha256": "7edbabfe06f0bd20c9d63cfdde433da55550bcf65861a1e5d0f77f250270e9d2",
-      "origin": "ai"
+      "en_sha256": "7edbabfe06f0bd20c9d63cfdde433da55550bcf65861a1e5d0f77f250270e9d2"
     },
     "dataList[id=971095].options[#0].result[#0]": {
-      "pl": "Chyba lepiej przynajmniej spróbować ją ujarzmić.\nW chwili, gdy zbliżyliśmy się do bestii razem z Grzesznikami, u jej stóp znów zakwitł kwiat.\n\nZ sufitu wyrwały się jaskrawe, soczyste liście, po czym różowe kwiaty zlały się na nas jak deszcz.\nW chwili, gdy mętne w drodzy płatków przesłoniły nam widok, Grzesznicy jednocześnie chwycili się za głowy, krzycząc w bólu.\n\nGdy kwiatowa burza ucichła, bestii już nie było.",
+      "pl": "Może jednak spróbować go obezwładnić?\nGdy tylko podeszliśmy z Grzesznikami bliżej, u stóp potwora znów rozkwitł kwiat.\n\nZ sufitu wyrosły świeże liście, a w dół jak deszcz posypały się różowe kwiaty.\nGdy wirujące płatki przesłoniły nam widok, wszyscy Grzesznicy naraz złapali się za głowy, jęcząc z bólu.\n\nKiedy płatki opadły, po potworze nie było już śladu.",
       "kr_sha256": "d7adf2a3a3e9d2a2dc1f2839c8d3f4ee53d8eece080a3d33d9166f71e5b04226",
-      "en_sha256": "a8565241a1a2be9f9dce195f975efbedcac5ccae115120cab45eff4c75008b17",
-      "origin": "ai"
+      "en_sha256": "a8565241a1a2be9f9dce195f975efbedcac5ccae115120cab45eff4c75008b17"
     },
     "dataList[id=971095].options[#1].message": {
-      "pl": "Zawracamy.",
+      "pl": "Zawrócić.",
       "kr_sha256": "2022612b09c5583149e76c6ff0b3fb269b84f1819e039484017551f5942022d2",
-      "en_sha256": "a52756dd6fc79a08c613b4c437fab2d21dcd9fa437de7a39c48928f36f2161b7",
-      "origin": "ai"
+      "en_sha256": "a52756dd6fc79a08c613b4c437fab2d21dcd9fa437de7a39c48928f36f2161b7"
     },
     "dataList[id=971095].options[#1].messageDesc": {
       "pl": "Po wyborze otrzymujesz E.G.O Gift (Zatonięcie)",
       "kr_sha256": "929c78290550e7359530ad0e84a86c462c755a4d5c8de835e97053faf68a9df2",
-      "en_sha256": "7edbabfe06f0bd20c9d63cfdde433da55550bcf65861a1e5d0f77f250270e9d2",
-      "origin": "ai"
+      "en_sha256": "7edbabfe06f0bd20c9d63cfdde433da55550bcf65861a1e5d0f77f250270e9d2"
     },
     "dataList[id=971095].options[#1].result[#0]": {
-      "pl": "Coś w tym niepokojącym aromacie przesycającym korytarz wzmaga niepokój.\nGrabując porzucone przy śniętych pracownikach przedmioty, które mogłyby się przydać, uciekliśmy.",
+      "pl": "Obcy zapach, który wypełnia korytarz, potęguje niepokój.\nZabraliśmy od nieprzytomnych pracowników to, co mogło się przydać, i uciekliśmy.",
       "kr_sha256": "0b4caafeb8aa0b8620568ff086264be68b1366d61a7a92077be2bf46f3d0e215",
-      "en_sha256": "9778e39e2dd84b82ff469c3a32db71e18dda298c3319dedcb4fb64dd8fd9a11d",
-      "origin": "ai"
+      "en_sha256": "9778e39e2dd84b82ff469c3a32db71e18dda298c3319dedcb4fb64dd8fd9a11d"
     },
     "dataList[id=971096].desc": {
-      "pl": "Pracownik w laboratorium zaczął spokojnym głosem.\n\n\"Ach, trafiliście idealnie w porę. Zwierzchnicy rozkazali nam zaobserwować reakcje obiektu na rodzaje Pracy inne niż Insight Work.\"\n\"Nie martwcie się, nie będzie zbyt skomplikowane. Wystarczy wstrzymać oddech, wziąć ten kawałek mięsa i wręczyć go pszczołom wewnątrz jednostki izolacyjnej.\"\n\"Będę naprawdę wdzięczny za pomoc, jeśli to nie kłopot.\"\n\nPozwierając za jego wzrokiem, spojrzeliśmy na monitor nadzoru jednostki izolacyjnej; kamera była wycelowana w ogromną pszczołę z tułowiem, który bardziej przypominał ul.",
+      "pl": "Pracownik laboratorium zwrócił się do nas spokojnie.\n\n“Ach, w samą porę. Z góry przyszło polecenie, żeby sprawdzić reakcję obiektu także na inne prace niż Wgląd.”\n“To nic trudnego. Wystarczy wstrzymać oddech, wejść z mięsem, które dam, do izolatki i nakarmić pszczoły.”\n“Jeśli nie są państwo zajęci, bardzo proszę o pomoc.”\n\nPowiodłem za jego wzrokiem na ekran monitoringu.\nW izolatce widać pszczołę z ogromnym odwłokiem przypominającym ul.",
       "kr_sha256": "a982c0a91051790d20a57756ca8bcd3b8baa445bf6141602e88f560d7eeae732",
-      "en_sha256": "914682fa50c54cdc332504458c766f366de593f83a8453dccb31aff45c2c823f",
-      "origin": "ai"
+      "en_sha256": "914682fa50c54cdc332504458c766f366de593f83a8453dccb31aff45c2c823f"
     },
     "dataList[id=971096].name": {
-      "pl": "Opcje Prezentu Królowej Pszczół",
+      "pl": "Królowa Pszczół: wybór Gifta",
       "kr_sha256": "b818bd5464f9df1c8289764acc752a64f050a8158ec0e6a975f5ac0e9494619e",
-      "en_sha256": "174a35aac4fbbd0a6ef7ca2ea25b11ad76448d1903d73ce8f2f038d1e7cc9725",
-      "origin": "ai"
+      "en_sha256": "174a35aac4fbbd0a6ef7ca2ea25b11ad76448d1903d73ce8f2f038d1e7cc9725"
     },
     "dataList[id=971096].options[#0].message": {
-      "pl": "Przyjmujemy propozycję.",
+      "pl": "Przyjąć propozycję.",
       "kr_sha256": "acd52e7a6481b880018de6cc9cb03eb7fa4da0ba22c7e1e862c020ecde5a1dbe",
-      "en_sha256": "f02ae116e4c5a651e903479246e04215856a31a4e7f43d7f657140fc15cc49a3",
-      "origin": "ai"
+      "en_sha256": "f02ae116e4c5a651e903479246e04215856a31a4e7f43d7f657140fc15cc49a3"
     },
     "dataList[id=971096].options[#0].messageDesc": {
       "pl": "Test z ułatwieniem (Gniew · Lenistwo). Sukces: otrzymujesz E.G.O Gift (Oparzenie)",
       "kr_sha256": "45d230f6907520129ecc57b3fc2fd43b9ebaee2dadde0b7c5bb0adb68aa23312",
-      "en_sha256": "e36de92aa2de44eead53f971a9d92aa3f863e87c1dc06b5f0814e031eab51ed1",
-      "origin": "ai"
+      "en_sha256": "e36de92aa2de44eead53f971a9d92aa3f863e87c1dc06b5f0814e031eab51ed1"
     },
     "dataList[id=971096].options[#1].message": {
       "pl": "Odmówić.",
       "kr_sha256": "74e57466045f2325801170746f05561e43ba78de7ae78c02e9cdb4e66bc55918",
-      "en_sha256": "f78d9bb769de02f1c309398d6ed3b061d7859760f168244c7a9b9e0d19d82e0b",
-      "origin": "ai"
+      "en_sha256": "f78d9bb769de02f1c309398d6ed3b061d7859760f168244c7a9b9e0d19d82e0b"
     },
     "dataList[id=971096].options[#1].messageDesc": {
-      "pl": "Brak specjalnego efektu",
+      "pl": "Brak dodatkowych efektów",
       "kr_sha256": "fc5fef8c0af43a89352b821c8a3984969506af4bd7bf50ace187d2ef5b100c6c",
-      "en_sha256": "98a29013d5ae2adb9b2b20bb6bcbb3c547d0130cbd8baf5cec3b391eccd39c63",
-      "origin": "ai"
+      "en_sha256": "98a29013d5ae2adb9b2b20bb6bcbb3c547d0130cbd8baf5cec3b391eccd39c63"
     },
     "dataList[id=971096].options[#1].result[#0]": {
-      "pl": "\"Szkoda. Nigdy nie zarządzałem tą Anomalią, ale wygląda na to, że będę musiał wejść tam sam.\"\n\nPracownik, wyszedłszy z jednostki izolacyjnej, zwrócił uwagę na ciągłe drapanie się po karku i ramionach.\nZostawiliśmy go z jego swędzącymi kłopotami i opuściliśmy to miejsce.",
+      "pl": "“Szkoda. Nigdy się nią nie zajmowałem, ale nie ma wyjścia, muszę wejść sam.”\n\nPracownik wszedł do środka, a po wyjściu bez przerwy drapał się po szyi i rękach.\nZostawiliśmy go tak i odeszliśmy.",
       "kr_sha256": "7729f714a4538e7bac24c5af2b86989e4567943683fc18807376d3ab1eb22fed",
-      "en_sha256": "26368297db82b67c844834ca8eb0b66f64bd5a30938d2490869a3c614e5e4daf",
-      "origin": "ai"
+      "en_sha256": "26368297db82b67c844834ca8eb0b66f64bd5a30938d2490869a3c614e5e4daf"
     },
     "dataList[id=971097].desc": {
-      "pl": "Od środka jednostki izolacyjnej dobiega płacz kogoś.\nZajrzeliśmy do środka i zobaczyliśmy podejrzaną postać w ubiorze, który wyraźnie odróżniał się od strojów pracowników.\nSpostrzegłszy nas, nagle podeszła do nas z jaśniejącą miną.\n\n\"M-muszę nastroić mój instrument do idealnej czystości, ale nie ma nikogo, kto by mi pomógł.\"\n\"Wy... lubicie muzykę? Pomóżcie mi, a dam wam jeden z moich instrumentów.\"\n\"N-no, co ty? Umowa?\"",
+      "pl": "Z wnętrza izolatki dobiega czyjś płacz.\nJest tam podejrzany typ w innym stroju niż pracownicy.\nZauważywszy mnie i Grzeszników, nagle podszedł z promiennym uśmiechem.\n\n“M-muszę nastroić swój instrument idealnie, a nie mam nikogo do pomocy.”\n“Lubicie… muzykę? Jak mi pomożecie, dam wam jeden z moich instrumentów.”\n“C-co wy na to?”",
       "kr_sha256": "cf71fa3738e194624995043a2d37941f4048fc7b3d6d79ddd17e1e045b156d47",
-      "en_sha256": "a5a0f41c9f808b054bd55b95a69190a4bd0aa50bf0a2965aa6f326e4b87a63b7",
-      "origin": "ai"
+      "en_sha256": "a5a0f41c9f808b054bd55b95a69190a4bd0aa50bf0a2965aa6f326e4b87a63b7"
     },
     "dataList[id=971097].name": {
-      "pl": "Opcje Prezentu Śpiewającej Maszyny",
+      "pl": "Śpiewająca Maszyna: wybór Gifta",
       "kr_sha256": "a2f5c0c550899181d3ddfd68b86b5f7e78bec5a63b071ddd0e68a704ecc2aeb3",
-      "en_sha256": "000cd45d07dfe65a67c782fc358398a41fa7077e6796feaea9214e6ef25d64b4",
-      "origin": "ai"
+      "en_sha256": "000cd45d07dfe65a67c782fc358398a41fa7077e6796feaea9214e6ef25d64b4"
     },
     "dataList[id=971097].options[#0].message": {
-      "pl": "Zgadzamy się pomóc i bierzemy gitarę.",
+      "pl": "Pomóc i wziąć gitarę.",
       "kr_sha256": "5c56cb0723d259d0d8f1573dab66743ab633030c0c80fbe290151aefcdb41479",
-      "en_sha256": "0c238689c97e7749ee51e6d45c6055b7b599b40195a73c782b80bc08b830d312",
-      "origin": "ai"
+      "en_sha256": "0c238689c97e7749ee51e6d45c6055b7b599b40195a73c782b80bc08b830d312"
     },
     "dataList[id=971097].options[#0].messageDesc": {
       "pl": "Test z ułatwieniem (Gniew · Żądza). Sukces: otrzymujesz E.G.O Gift (Krwawienie)",
       "kr_sha256": "d6d7de2c2df70d57c74850b51545552f754b25ec730142470a6e325871997da5",
-      "en_sha256": "d740aa4be11782f907a18f1bb6fdf8818f20e62ecf8cd79448ce17769f2a23bc",
-      "origin": "ai"
+      "en_sha256": "d740aa4be11782f907a18f1bb6fdf8818f20e62ecf8cd79448ce17769f2a23bc"
     },
     "dataList[id=971097].options[#1].message": {
-      "pl": "Zgadzamy się pomóc i bierzemy gitarę basową.",
+      "pl": "Pomóc i wziąć bas.",
       "kr_sha256": "4a211a02946d425e88058a06c6529e1eac9247408ff8d3f362ef77ad0b65c68d",
-      "en_sha256": "5abcffd294ca5bab11904fd322438937c0249aa20b2839815a71d4ed203c2cf6",
-      "origin": "ai"
+      "en_sha256": "5abcffd294ca5bab11904fd322438937c0249aa20b2839815a71d4ed203c2cf6"
     },
     "dataList[id=971097].options[#1].messageDesc": {
       "pl": "Test z ułatwieniem (Gniew · Żądza). Sukces: otrzymujesz E.G.O Gift (Krwawienie)",
       "kr_sha256": "d6d7de2c2df70d57c74850b51545552f754b25ec730142470a6e325871997da5",
-      "en_sha256": "d740aa4be11782f907a18f1bb6fdf8818f20e62ecf8cd79448ce17769f2a23bc",
-      "origin": "ai"
+      "en_sha256": "d740aa4be11782f907a18f1bb6fdf8818f20e62ecf8cd79448ce17769f2a23bc"
     },
     "dataList[id=971097].options[#2].message": {
-      "pl": "Odmawiamy pomocy.",
+      "pl": "Nie pomagać.",
       "kr_sha256": "0384f07c6c4a1bd081d98c19c2710fc99f30bfd42bec373bfcc4e2966ea2307d",
-      "en_sha256": "af095bea0d06812fddd46dbca2275c590b516ba6fd9dca2c771d23a8c3eb4adb",
-      "origin": "ai"
+      "en_sha256": "af095bea0d06812fddd46dbca2275c590b516ba6fd9dca2c771d23a8c3eb4adb"
     },
     "dataList[id=971097].options[#2].messageDesc": {
-      "pl": "Brak specjalnego efektu",
+      "pl": "Brak dodatkowych efektów",
       "kr_sha256": "fc5fef8c0af43a89352b821c8a3984969506af4bd7bf50ace187d2ef5b100c6c",
-      "en_sha256": "98a29013d5ae2adb9b2b20bb6bcbb3c547d0130cbd8baf5cec3b391eccd39c63",
-      "origin": "ai"
+      "en_sha256": "98a29013d5ae2adb9b2b20bb6bcbb3c547d0130cbd8baf5cec3b391eccd39c63"
     },
     "dataList[id=971097].options[#2].result[#0]": {
-      "pl": "\"... Nie. Muszę... muszę znowu usłyszeć tę nieskazitelną, cudowną pieśń. Jeśli nie...\"\n\"M-muszę znowu zagrać tę muzykę własnymi rękami. Jak mam to zrobić, skoro nie mogę sam nastroić instrumentów?\"\n\nJego dzikie spojrzenie przesuwa się ku Grzesznikom; w oczach widoczna jasna szaleństwo.\nZatroskani, prędko oddaliliśmy się od jednostki izolacyjnej.",
+      "pl": "“…Nie. Jeśli znów nie usłyszę tej doskonałej, pięknej pieśni…”\n“M-muszę zagrać ją znowu własnymi rękami. A co, jeśli nie zdołam nastroić instrumentu?”\n\nZłowrogie spojrzenie podejrzanego typu zwraca się ku Grzesznikom.\nZ niedobrym przeczuciem uciekliśmy z izolatki.",
       "kr_sha256": "5b478f5d890a1cbeaf8c6a4eed978b376aa5ee68bb56a3faf37892ecdc6c2b35",
-      "en_sha256": "8f010dd6d653e54912834efdf72a23816683621f4713f4357b20699cace27b4e",
-      "origin": "ai"
+      "en_sha256": "8f010dd6d653e54912834efdf72a23816683621f4713f4357b20699cace27b4e"
     },
     "dataList[id=971098].desc": {
-      "pl": "Instrument brzmi znacznie lepiej, w końcu poprawnie nastrojony.\nPrzeglądając wręczony nam instrument, było jasne, że będzie nam znacznie pomocny w przyszłości.\nZapytaliśmy, czy istnieje sposób, by wydobyć z niego więcej instrumentów.\n\n\"N-nie. Nie mogę już słyszeć jego pięknej muzyki.\"\n\"... Grajcie dalej, dopóki nie będę zadowolony. W-wtedy wręczę wam dodatkowy instrument.\"",
+      "pl": "Strojenie chyba się skończyło, bo instrument brzmi teraz lepiej.\nGdy obejrzeliśmy otrzymany instrument, okazało się, że może się nam bardzo przydać.\nZapytaliśmy, czy dałoby się dostać także drugi.\n\n“N-nie da się. Wtedy nie usłyszę pięknej pieśni.”\n“…Daj mi posłuchać pieśni, aż będę zadowolony. W-wtedy dam wam instrument.”",
       "kr_sha256": "1acff18f49a8f62ab75f0b8c2cb22c81c7a4414c68cff444f000907e540e12c4",
-      "en_sha256": "f0812d0d2e6c00afe71d51d212b87ea39d391f85fb58b2aced55d493efc0dfc8",
-      "origin": "ai"
+      "en_sha256": "f0812d0d2e6c00afe71d51d212b87ea39d391f85fb58b2aced55d493efc0dfc8"
     },
     "dataList[id=971098].name": {
-      "pl": "Opcja Prezentu Śpiewającej Maszyny 2 - Gitara Harmony",
+      "pl": "Śpiewająca Maszyna, drugi wybór: z Gitarą Harmony",
       "kr_sha256": "e01adb9074f90f63da90f0a3108b99e446540d6cf4551c51529418a0dbaa6ff9",
-      "en_sha256": "5cbd15b7539efb767b573d959af599521b4af467627d7166996224af314195b0",
-      "origin": "ai"
+      "en_sha256": "5cbd15b7539efb767b573d959af599521b4af467627d7166996224af314195b0"
     },
     "dataList[id=971098].options[#0].message": {
-      "pl": "Przyjmujemy umowę.",
+      "pl": "Przyjąć propozycję.",
       "kr_sha256": "e56eb4b4a3a480ea35e495f9714d07be8640fdd400ec7348fe3cf07440b69368",
-      "en_sha256": "0f62d9e06e0bc981ff0fdc613074b22a0a9456b4840636c46148b484107dc867",
-      "origin": "ai"
+      "en_sha256": "0f62d9e06e0bc981ff0fdc613074b22a0a9456b4840636c46148b484107dc867"
     },
     "dataList[id=971098].options[#0].messageDesc": {
       "pl": "Test z ułatwieniem (Gniew · Żądza). Sukces: otrzymujesz E.G.O Gift (Krwawienie)",
       "kr_sha256": "d6d7de2c2df70d57c74850b51545552f754b25ec730142470a6e325871997da5",
-      "en_sha256": "d740aa4be11782f907a18f1bb6fdf8818f20e62ecf8cd79448ce17769f2a23bc",
-      "origin": "ai"
+      "en_sha256": "d740aa4be11782f907a18f1bb6fdf8818f20e62ecf8cd79448ce17769f2a23bc"
     },
     "dataList[id=971098].options[#1].message": {
-      "pl": "Odchodzimy. Jesteśmy zadowoleni.",
+      "pl": "Poprzestać na tym i odejść.",
       "kr_sha256": "01a9f8bdc34b8b7ac0f00c78d4e690444de6e1962cffc496779a63aac0860cd0",
-      "en_sha256": "0eb5fd9a8d2923437c74e4fd82851492426266861182d0fb7ebbfa4121cff433",
-      "origin": "ai"
+      "en_sha256": "0eb5fd9a8d2923437c74e4fd82851492426266861182d0fb7ebbfa4121cff433"
     },
     "dataList[id=971098].options[#1].messageDesc": {
-      "pl": "Brak specjalnego efektu",
+      "pl": "Brak dodatkowych efektów",
       "kr_sha256": "fc5fef8c0af43a89352b821c8a3984969506af4bd7bf50ace187d2ef5b100c6c",
-      "en_sha256": "98a29013d5ae2adb9b2b20bb6bcbb3c547d0130cbd8baf5cec3b391eccd39c63",
-      "origin": "ai"
+      "en_sha256": "98a29013d5ae2adb9b2b20bb6bcbb3c547d0130cbd8baf5cec3b391eccd39c63"
     },
     "dataList[id=971098].options[#1].result[#0]": {
-      "pl": "\"Dzięki temu, zdołam grać sporo dobrej muzyki przez jakiś czas. Dziękuję.\"\n\nOpuściliśmy komorę izolacyjną, zostawiając za sobą dźwięk muzyki, który cichł wraz z każdym krokiem.",
+      "pl": "“Przez jakiś czas chyba będę mógł grać piękną muzykę. Dzięki.”\n\nZostawiwszy za sobą dźwięki muzyki, opuściliśmy izolatkę.",
       "kr_sha256": "0b1214a990f3b6cac6d65b4ab067a20b8e0712be690800e4e42ea4ae195d609c",
-      "en_sha256": "e5129c1cbdc258f1c5fbd8d73fd1f3d4d01aed45d0e2fe35b48d88cbca09edad",
-      "origin": "ai"
+      "en_sha256": "e5129c1cbdc258f1c5fbd8d73fd1f3d4d01aed45d0e2fe35b48d88cbca09edad"
     },
     "dataList[id=971099].desc": {
-      "pl": "Instrument brzmi znacznie lepiej, w końcu poprawnie nastrojony.\nPrzeglądając wręczony nam instrument, było jasne, że będzie nam znacznie pomocny w przyszłości.\nZapytaliśmy, czy istnieje sposób, by wydobyć z nich więcej instrumentów.\n\n\"N-nie. Nie mogę już słyszeć jego pięknej muzyki.\"\n\"... Grajcie dalej, dopóki nie będę zadowolony. W-wtedy wręczę wam dodatkowy instrument.\"",
+      "pl": "Strojenie chyba się skończyło, bo instrument brzmi teraz lepiej.\nGdy obejrzeliśmy otrzymany instrument, okazało się, że może się nam bardzo przydać.\nZapytaliśmy, czy dałoby się dostać także drugi.\n\n“N-nie da się. Wtedy nie usłyszę pięknej pieśni.”\n“…Daj mi posłuchać pieśni, aż będę zadowolony. W-wtedy dam wam instrument.”",
       "kr_sha256": "1acff18f49a8f62ab75f0b8c2cb22c81c7a4414c68cff444f000907e540e12c4",
-      "en_sha256": "27ee433d0b0bad31ac1c6a3282cf5ff90113419e34064623a83912937f470f6b",
-      "origin": "ai"
+      "en_sha256": "27ee433d0b0bad31ac1c6a3282cf5ff90113419e34064623a83912937f470f6b"
     },
     "dataList[id=971099].name": {
-      "pl": "Opcja Prezentu Śpiewającej Maszyny 2 - Self-playing Bass",
+      "pl": "Śpiewająca Maszyna, drugi wybór: z Samograjem Basowym",
       "kr_sha256": "0b0dbef181e795b6a5d987e874ed1b215aacb6e796860d3f534ef436709157c5",
-      "en_sha256": "e3bb2a37d3e07b6436c468fad1858c1644209d37b7f1ed173a9c64a43225695a",
-      "origin": "ai"
+      "en_sha256": "e3bb2a37d3e07b6436c468fad1858c1644209d37b7f1ed173a9c64a43225695a"
     },
     "dataList[id=971099].options[#0].message": {
-      "pl": "Przyjmujemy umowę.",
+      "pl": "Przyjąć propozycję.",
       "kr_sha256": "e56eb4b4a3a480ea35e495f9714d07be8640fdd400ec7348fe3cf07440b69368",
-      "en_sha256": "0f62d9e06e0bc981ff0fdc613074b22a0a9456b4840636c46148b484107dc867",
-      "origin": "ai"
+      "en_sha256": "0f62d9e06e0bc981ff0fdc613074b22a0a9456b4840636c46148b484107dc867"
     },
     "dataList[id=971099].options[#0].messageDesc": {
       "pl": "Test z ułatwieniem (Gniew · Żądza). Sukces: otrzymujesz E.G.O Gift (Krwawienie)",
       "kr_sha256": "d6d7de2c2df70d57c74850b51545552f754b25ec730142470a6e325871997da5",
-      "en_sha256": "d740aa4be11782f907a18f1bb6fdf8818f20e62ecf8cd79448ce17769f2a23bc",
-      "origin": "ai"
+      "en_sha256": "d740aa4be11782f907a18f1bb6fdf8818f20e62ecf8cd79448ce17769f2a23bc"
     },
     "dataList[id=971099].options[#1].message": {
-      "pl": "Odchodzimy. Jesteśmy zadowoleni.",
+      "pl": "Poprzestać na tym i odejść.",
       "kr_sha256": "01a9f8bdc34b8b7ac0f00c78d4e690444de6e1962cffc496779a63aac0860cd0",
-      "en_sha256": "0eb5fd9a8d2923437c74e4fd82851492426266861182d0fb7ebbfa4121cff433",
-      "origin": "ai"
+      "en_sha256": "0eb5fd9a8d2923437c74e4fd82851492426266861182d0fb7ebbfa4121cff433"
     },
     "dataList[id=971099].options[#1].messageDesc": {
-      "pl": "Brak specjalnego efektu",
+      "pl": "Brak dodatkowych efektów",
       "kr_sha256": "fc5fef8c0af43a89352b821c8a3984969506af4bd7bf50ace187d2ef5b100c6c",
-      "en_sha256": "98a29013d5ae2adb9b2b20bb6bcbb3c547d0130cbd8baf5cec3b391eccd39c63",
-      "origin": "ai"
+      "en_sha256": "98a29013d5ae2adb9b2b20bb6bcbb3c547d0130cbd8baf5cec3b391eccd39c63"
     },
     "dataList[id=971099].options[#1].result[#0]": {
-      "pl": "\"Dzięki temu, zdołam grać sporo dobrej muzyki przez jakiś czas. Dziękuję.\"\n\nOpuściliśmy komorę izolacyjną, zostawiając za sobą dźwięk muzyki, który cichł wraz z każdym krokiem.",
+      "pl": "“Przez jakiś czas chyba będę mógł grać piękną muzykę. Dzięki.”\n\nZostawiwszy za sobą dźwięki muzyki, opuściliśmy izolatkę.",
       "kr_sha256": "0b1214a990f3b6cac6d65b4ab067a20b8e0712be690800e4e42ea4ae195d609c",
-      "en_sha256": "e5129c1cbdc258f1c5fbd8d73fd1f3d4d01aed45d0e2fe35b48d88cbca09edad",
-      "origin": "ai"
+      "en_sha256": "e5129c1cbdc258f1c5fbd8d73fd1f3d4d01aed45d0e2fe35b48d88cbca09edad"
     }
   }
 }

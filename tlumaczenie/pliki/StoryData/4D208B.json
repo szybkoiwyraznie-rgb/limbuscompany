@@ -1,0 +1,159 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Nie smuć się tak bardzo…",
+      "kr_sha256": "22a315689cbcdb5525a1f63c6ced202f5618fac2ceaacadc67b6372c6884ad0b",
+      "en_sha256": "f50365b98e5ea05c8b9563f291b6e6bcf47443d7f5330db4f80225932a7b191c"
+    },
+    "dataList[id=10].content": {
+      "pl": "Ja, odkąd pani Stephanette ze starości z trudem mówiła… wyciskałem łzy w jej zastępstwie.",
+      "kr_sha256": "c31a07ddd71d87dc7cf0a875eca06f7bdd26544c4ae0e157243930e35b8ae227",
+      "en_sha256": "7deb29dd1dbdd8e52d9243947b949d75902a5fe8a6febbc250387e10a0d72a26"
+    },
+    "dataList[id=11].content": {
+      "pl": "Co… te “ściskające za serce, ciepłe historyjki”? Pańska rola to kupić bajki i kazać podwładnym czytać je na głos, nie? A łez, jak widzę, coraz mniej.",
+      "kr_sha256": "8df204a92a6c67436e9ea83de8d0ad222adf0f1d9c45bd9bd13c9b1dc6c3256d",
+      "en_sha256": "72bf5a72cb2a2748b7cd6e84ced8008a349233eabcd566c8a55142955e2d7a32"
+    },
+    "dataList[id=12].content": {
+      "pl": "…Skończył pan?",
+      "kr_sha256": "fcaacea0857891d78d625c0314b6d52b94d59a0232a44057b630d9cfe461fc31",
+      "en_sha256": "ec5aeb051fa04b53ba5b78de2b7729b8b2d13071d744613e001cb2796acc306b"
+    },
+    "dataList[id=13].content": {
+      "pl": "Kh… z-zaraz.",
+      "kr_sha256": "87edcb28f02e70a2a40f4e93630b0e9ac501e165c485e88c331a303f7e0255fe",
+      "en_sha256": "6d032bb0ce42912a98c4e8d4ab7962e794515f6397c54e99f3b0c2753911bb8a"
+    },
+    "dataList[id=14].content": {
+      "pl": "No właśnie, tak to się kończy, jak się mówi bez zastanowienia. Znał pan mój charakter, a mimo to tak pan sobie paplał?",
+      "kr_sha256": "7f0035116fafe6f03d9b647b5801e8555c04c0c878c1687030340d4dc866bba6",
+      "en_sha256": "a267e2059733e26dcf018fcb13a65e76fb73d1180f95b9a7f565df38593fe8e1"
+    },
+    "dataList[id=15].content": {
+      "pl": "Ugh… jeśli zarząd się dowie… nie puści panu… tego płazem…",
+      "kr_sha256": "5b65c7e1eee317926edfcea99c605466a4ffe5f95e480331e390625f4548c7d3",
+      "en_sha256": "df0518728305e32b2c1c4c429e75ad7c12fc802dd3943ae2c72a683f4fe004d5"
+    },
+    "dataList[id=16].content": {
+      "pl": "Zanim to nastąpi, najpierw z panem skończę.",
+      "kr_sha256": "a6b5290cad4c3a6adb8dea1e3656e11c7e78590a0ce4e1f413fc9d9ac732df7a",
+      "en_sha256": "f10521fe35df6f1bff5f1a2ea5a8d329cad27bc8ce6edfda712c7acb49afd8b2"
+    },
+    "dataList[id=17].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "a7f878b8ced1a7957c560d573e30ddbbc1696e38c370513aacbbf4bff12e7f43"
+    },
+    "dataList[id=18].content": {
+      "pl": "Ach, nasza droga pani Stephanette… Do samego końca była bezgranicznie łaskawa.",
+      "kr_sha256": "168b83dad8a3196adbf5752a65bdec65c92c187d704eb357172b007b4c3aa408",
+      "en_sha256": "e4c72a52cb713bbc222f5dcbdc6788d6e44fc2776ad0da3bdaaf31d72550084c"
+    },
+    "dataList[id=19].content": {
+      "pl": "Nigdzie przecież nie napisano, że łzy trzeba wylewać szlachetnie.",
+      "kr_sha256": "1758d5e1e217aa62a660b5d1ce0b8ca4ba1f1c4b4d126a6b51a6f40866c1c2bb",
+      "en_sha256": "1557f5d9e0279d99eb180722fd4132a2fbc21e60c6fa57e31a4fec8bc035392a"
+    },
+    "dataList[id=1].content": {
+      "pl": "Nie chcę, by twoje łzy chroniły mnie nawet przed latami, które nadejdą…",
+      "kr_sha256": "25b09182638d69b48f02a5fdbf71a8321d76ab26c7a5061554a7d92479c210ac",
+      "en_sha256": "fd86ba62b46e1f4e491061c6bee008aaebb939dbb143f092a5fbf783c8513479"
+    },
+    "dataList[id=20].content": {
+      "pl": "Szanowni państwo, chyba znalazłem rozwiązanie.",
+      "kr_sha256": "8d7ae05b361fd0312c93a31ee45f263d3173245ff9449150ff206b2dc463e7a8",
+      "en_sha256": "8719794998af4566896b275b1801e4f6f80a1557286fc42b685d4064687e5032"
+    },
+    "dataList[id=21].content": {
+      "pl": "Sposób na fotel prezesa jest naprawdę prosty. Odrodzenie K Corp.",
+      "kr_sha256": "3a965a889151cc03a7a2d9d646b8a0e72a42721be2f837c84e352358625c93e3",
+      "en_sha256": "30de942462e1ba58f1e8dfa0e5244dce473098e94c649fd9362df6397b5cd1e7"
+    },
+    "dataList[id=22].content": {
+      "pl": "Teraz zostało już tylko głosowanie zarządu.",
+      "kr_sha256": "57571e8993d008ee5cc40999b84b1ad1ef4d71d25707b6053e90d1d0dec0389a",
+      "en_sha256": "931d88b59ce90bee7cf131f4e46ee0a305293588e12dc264ff05ff08ba9569e4"
+    },
+    "dataList[id=23].content": {
+      "pl": "Przestańcie…! Żeby dla dobra wszystkich ktoś musiał żyć w niewoli, oglądając tylko rozpacz…",
+      "kr_sha256": "98e63b78649f0b98a16eb17f2347f09a905c653a72c5603d89d1171067d9a535",
+      "en_sha256": "27bb8e5b3043ed7bb1cd5de5b08beaf445cfd8c6d6a07a794d675e605f76965f"
+    },
+    "dataList[id=24].content": {
+      "pl": "To do nich nie dotrze. To nie wspomnienie pana Yi Sanga… tylko odprysk sceny związanej z łzami.",
+      "kr_sha256": "27f3693ba41bf0658105ca2dd74a5a88e124b0ec02b02dd1ad237366fdc79a65",
+      "en_sha256": "1f1110ebb7b5faf9531de605c38afb5ff3bc0ec01713e46e0fb538ebb20193a3"
+    },
+    "dataList[id=25].content": {
+      "pl": "Ach, może państwo nie wiedzą, ale ta jedna Osobliwość uratowała życie niezliczonym ludziom.",
+      "kr_sha256": "355eb1453048382a8993f7cbd6be06e9964fe3d9b2d2f464abafea9e5a760275",
+      "en_sha256": "f3572fcf52a5c22ba929a738459bd83fbc28f839fcf2ebc9b3295064db8330c5"
+    },
+    "dataList[id=26].content": {
+      "pl": "Jakby ktoś spełnił za mnie moje dawne marzenie, którego nie zdołałem spełnić.",
+      "kr_sha256": "b00c27d8cc6a178238aa5d74eb814dd5634432aeeab89c62282c3141b5fa1042",
+      "en_sha256": "75a92af1f5d7391c58188d841c162a80c2f33b4a315e3dc841724931bd2af955"
+    },
+    "dataList[id=27].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "a7f878b8ced1a7957c560d573e30ddbbc1696e38c370513aacbbf4bff12e7f43"
+    },
+    "dataList[id=28].content": {
+      "pl": "Gdybym to ja był w tej kadzi… oddałbym wszystko z wdzięcznością. Do ostatka, wszystko.",
+      "kr_sha256": "c6b5c08ea1f1ae54755d24e794c12bfaf018a054c5ee1e39cbbfcdcb05aa871e",
+      "en_sha256": "a3ca6a45506208b09aa7fb5da62cebae911988d47c8dc812f3f332cafa49b7dc"
+    },
+    "dataList[id=29].content": {
+      "pl": "Więc jedyne, co możemy zrobić… to patrzeć na nie z wdzięcznością i szacunkiem.",
+      "kr_sha256": "b392707081e0f6a505560134a36a649164b0160e12b5c0f8793a3c61b516836b",
+      "en_sha256": "58e94b071ac71ca462585cb08d88fe32fe7c5b12958a53c674937a57aff05084"
+    },
+    "dataList[id=2].content": {
+      "pl": "Te łzy powinny służyć ludziom, którzy potrzebują ich bardziej.",
+      "kr_sha256": "a28c7eba58cfb4806b17541dfd16d062fa37b0359f5b21bd17390a12129a993c",
+      "en_sha256": "90e9fcc96fc5c67ecb3e2195f50901d8ff472e52f44b2977d8d5eee51aef87c6"
+    },
+    "dataList[id=30].content": {
+      "pl": "Jak na gwiazdy w rodzinnych stronach.",
+      "kr_sha256": "7820cf07c3c2b3d0dfb53def012c5af0ad7e025855e0a90634ff3eddde221318",
+      "en_sha256": "7ee4f3c79e6dcef76db862d187d2fe86757023c120b3cc8fa59c74065370d9f2"
+    },
+    "dataList[id=3].content": {
+      "pl": "Nie zapominaj, że jesteś… bezimienną gwiazdą wszystkich, którzy cierpią…",
+      "kr_sha256": "cca8ca20a1520def69de91350a32c916cecb053592ef7d661c0ef753a531a9f1",
+      "en_sha256": "992a5fe424cee6a4d73c40f6591fd013c231cbb5d1517cf886608fd9385c133c"
+    },
+    "dataList[id=4].content": {
+      "pl": "Pani Stephanette odeszła… a my w K Corp., czcząc jej wzniosłą wolę, pragniemy wyrazić żal…",
+      "kr_sha256": "84a716b2469305fa8058f9609b11f01d7fef75a6298ad2d19aa636ec2286c25c",
+      "en_sha256": "e9bf59716c99efdf3b469efb2d125eb55a5f745e3d2334a8ca08ae3327f07af6"
+    },
+    "dataList[id=5].content": {
+      "pl": "Po co znowu te okrężne słowa?",
+      "kr_sha256": "38f1e58aaf079c6a3d43a393bbb8ff42e3cec10c3ea1c591b29d4d6f5aa4ce2a",
+      "en_sha256": "8e463477b4d5e9eb8ea7d5d4135fd325e129b5b2a3a6ca9a90d0f3758b0a18aa"
+    },
+    "dataList[id=6].content": {
+      "pl": "Przecież najbardziej chce pan powiedzieć coś innego. Kto z nas zasiądzie po niej w fotelu prezesa…",
+      "kr_sha256": "34013ee99ce042f46d975666081b5cf39d13077b585f38ccf281c75fa950bc65",
+      "en_sha256": "c9917c20efb8f8afb69f109f1e87af6aa363b7c6ecbeaaf5d30478c75a1169c6"
+    },
+    "dataList[id=7].content": {
+      "pl": "…Hm.",
+      "kr_sha256": "b5b89112c81759fac65af960b3e347d9a7f449c6f1250c37291f666dda8da4ff",
+      "en_sha256": "28c03e66824747ce10f43985fd512a31d760fa2488c954dfbecfded76e954868"
+    },
+    "dataList[id=8].content": {
+      "pl": "Ekhm…",
+      "kr_sha256": "88d122f3eba2884b7843b2fb8211a909e3e4f21db9162cfac9ba9cbdb006c7d0",
+      "en_sha256": "59f8ef98bb3d9d52783766843710c0b26bba93bd9c5dbfa1e98484f453f6866e"
+    },
+    "dataList[id=9].content": {
+      "pl": "No cóż… czy sposób na fotel prezesa nie jest prosty? Kto i jak bardzo przysłużył się temu Skrzydłu i Gniazdu, kto je odrodził…",
+      "kr_sha256": "44fc973413e90637e558541a9558fce0ab4183192f10b6ef58f46e09efeb520e",
+      "en_sha256": "c0c945a245186940def5c8fb4dfd96ece33b3efe475ea9d520384d64a4307c0e"
+    }
+  }
+}

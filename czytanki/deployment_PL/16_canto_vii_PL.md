@@ -3001,55 +3001,55 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 **Wydarzenie** (sektor 1) — *Żałosna Klęska*
 
-W tej zniekształconej przestrzeni podeszliśmy do wyblakłego szyldu.
+W tej wykrzywionej przestrzeni podeszliśmy do wyblakłego szyldu.
 
-*Witamy w La Manchaland.*
+“Witamy w La Manchalandzie.”
 
-Pod tym napisem wypisano dwa rodzaje biletów i ich ceny.
+Pod napisem wypisano sprzedawane bilety i ich ceny.
 
-Wygląda na to, że by wejść do środka, trzeba tu kupić bilet...
+Żeby wejść do środka, trzeba tu chyba kupić bilet.
 
-Który kupujemy?
+Który bilet kupić?
 
-**Wybór 1:** Kupujemy Przepustkę Całodniową
+**Wybór 1:** Kupić karnet bez limitu.
 
-Każdy Grzesznik zapłacił za własną Przepustkę Całodniową krwią.
+Wszyscy Grzesznicy zapłacili krwią i kupili karnety bez limitu.
 
-Jedni mruknęli niezadowoleni, lecz na szczęście wszyscy zgodzili się na Przepustki Całodniowe.
+Niektórzy marudzili, ale na szczęście wszyscy zgodzili się na karnet.
 
-Z tym biletem powinniśmy móc doświadczyć każdej atrakcji w tym miejscu.
-
-*Dalej: ciąg dalszy poniżej.*
-
-**Wybór 2:** Kupujemy Przepustkę Standardową
-
-Może być niemądre tracić tyle krwi już przy wejściu.
-
-Po naradzie z Grzesznikami kupiliśmy Przepustkę Standardową, która nie wymaga płacenia krwią.
-
-Na bilecie widnieje zastrzeżenie: 'odwiedzający muszą zapłacić określoną ilość krwi przed skorzystaniem z atrakcji'.
-
-Możemy uzyskać więcej wartej naszej krwi, o ile będziemy rozważnie wybierać, na którą atrakcję pójdziemy.
+Z takim biletem będziemy przynajmniej mogli swobodnie korzystać ze wszystkich atrakcji.
 
 *Dalej: ciąg dalszy poniżej.*
 
-**Ciąg dalszy wydarzenia** *(po wyborze „Kupujemy Przepustkę Całodniową”)*
+**Wybór 2:** Kupić bilet zwykły.
 
-Minęliśmy wjazd i wkroczyliśmy do La Manchaland.
+Oddawać tyle krwi na samym początku to chyba nie najlepszy pomysł?
 
-Którą Strefę odwiedzimy najpierw, by wydostać się z tego wesołego miasteczka-labiryntu?
+Po naradzie z Grzesznikami kupiliśmy bilet zwykły, za który nie trzeba płacić krwią.
 
-**Wybór 1:** Próbujemy sił w Fantasy Blood-shooting.
+Na bilecie napisano jednak, że przed każdą atrakcją trzeba oddać określoną ilość krwi.
 
-Może droga wyjścia otworzy się, jeśli pokonamy jak najwięcej Bloodfiends.
+Jeśli będziemy z niego korzystać rozważnie, może wyjdzie korzystniej niż karnet bez limitu.
 
-Zgodnie z sugestią kilku Grzeszników postanowiliśmy znowu spróbować sił w Fantasy Blood-shooting.
+*Dalej: ciąg dalszy poniżej.*
 
-*Przygodnikom, którzy dotrą do końca atrakcji, wręczymy Znak Zwycięstwa!*
+**Ciąg dalszy wydarzenia** *(po wyborze „Kupić karnet bez limitu.”)*
 
-Z przed lat nagranego głosu dopinguje nas Bloodfiend.
+Minęliśmy wejście i znaleźliśmy się w La Manchalandzie.
 
-Skończyliśmy to już raz; pewnie damy radę i tym razem.
+Do której strefy pójść, żeby wydostać się z tego wesołego miasteczka przypominającego labirynt?
+
+**Wybór 1:** Spróbować sił w Fantasy Blood Shooting.
+
+Może jeśli ubijemy jak najwięcej Krwiopijców, otworzy się droga wyjścia?
+
+Za radą kilku Grzeszników postanowiliśmy jeszcze raz spróbować sił w Fantasy Blood Shooting.
+
+“Poszukiwacze przygód, którzy dotrą do samego końca, otrzymają Dowód Zwycięstwa!”
+
+Słychać doping Krwiopijcy, chyba nagrany dawno temu.
+
+Raz już nam się udało, więc i tym razem dojdziemy do końca.
 
 *Walka po tym wyborze:*
 
@@ -3057,124 +3057,124 @@ Skończyliśmy to już raz; pewnie damy radę i tym razem.
 
 *Opis przy wcześniejszym spotkaniu: Wystrojony Bukłak Krwi, Przyozdobiony Bukłak Krwi, Upiorny Bukłak Krwi, Oszalały Krwiopijca Elegant, Obłąkany Krwiopijca Elegant.*
 
-**Wybór 2:** Kierujemy się do Konfesjonału.
+**Wybór 2:** Iść do konfesjonału.
 
 *Dalej: ciąg dalszy poniżej.*
 
-**Wybór 3:** Oglądamy Paradę
+**Wybór 3:** Obejrzeć paradę.
 
 *Dalej: ciąg dalszy poniżej.*
 
-**Ciąg dalszy wydarzenia** *(po wyborze „Kierujemy się do Konfesjonału.”)*
+**Ciąg dalszy wydarzenia** *(po wyborze „Iść do konfesjonału.”)*
 
-Możemy może wrócić do konfesjonału; wcześniej niewiele tam zrobiliśmy.
+Może wrócić do konfesjonału, w którym wcześniej nie mieliśmy nic do zrobienia?
 
-Kilku Grzeszników doradziło powrót do konfesjonału i tak też zrobiliśmy.
+Za radą kilku Grzeszników postanowiliśmy tam zajrzeć jeszcze raz.
 
-*Prosimy podejść, kto pragnie wyznać swoje grzechy i odbyć konsultację.*
+“Kto pragnie wyznać grzechy i zasięgnąć rady, niech podejdzie tutaj.”
 
-Głos niesie się spośród wnętrza konfesjonału.
+Z wnętrza dobiega głos.
 
-Może, jeśli wyznamy nasze grzechy, przed nami otworzy się nowa droga.
+Może jeśli posłuchamy go i wyznamy grzechy, otworzy się droga wyjścia.
 
-Który Grzesznik potrafi odsłonić swoje szczere serce?
+Który z Grzeszników zdoła szczerze otworzyć serce?
 
-*Sukces:* Postać za przegrodą konfesjonału wyraża żal nad spowiedzią Grzesznika.
+*Sukces:* Po szczerej spowiedzi Grzesznika istota za kratką konfesjonału wyraża współczucie.
 
-*Twój grzech wymaga głębokiej refleksji.*
+“Ten grzech wymaga rachunku sumienia.”
 
-*Karaj swój grzech tym biczem; to przyniesie ulgę.*
+“Okiełznaj swój grzech tym biczem, a wyjdzie ci to na dobre.”
 
-Cierniowy bicz wysuwa się spod przegrody konfesjonału.
+Przez kratkę podano nam bicz najeżony cierniami.
 
-Gdy podnosimy bicz, przestrzeń wokół nas faluje, a nowa droga się otwiera.
+Gdy go schowaliśmy, przestrzeń zafalowała i otworzyła się nowa droga.
 
-*Porażka:* Grzesznik wyszedł naprzód, by wyznać grzechy, lecz wyraz jego twarzy stawał się coraz bardziej skrępowany.
+*Porażka:* Grzesznik zaczął opowiadać, ale z każdą chwilą coraz bardziej posępniał.
 
-Pewnie nieprzyjemnie jest opowiadać o sobie prawdę całkiem obcej osobie.
+Chyba niezręcznie jest zwierzać się szczerze komuś zupełnie obcemu.
 
-Kiedy opowieść Grzesznika się kończy, postać za przegrodą sypie słowa pocieszenia i rady.
+Gdy Grzesznik skończył, zza kratki konfesjonału popłynęły słowa pociechy i rady.
 
-*Być może pomoże ci karanie grzechów tym biczem.*
+“Okiełznaj swój grzech tym biczem, a wyjdzie ci to na dobre.”
 
-Cierniowy bicz łagodnie wysuwa się spod przegrody konfesjonału.
+Przez kratkę podano nam bicz najeżony cierniami.
 
-Może to wyznanie było kluczem: przestrzeń wokół nas faluje i przed nami otwiera się nowa droga.
+Może to dzięki spowiedzi przestrzeń zafalowała i otworzyła się nowa droga.
 
-**Ciąg dalszy wydarzenia** *(po wyborze „Oglądamy Paradę”)*
+**Ciąg dalszy wydarzenia** *(po wyborze „Obejrzeć paradę.”)*
 
-Bez zwłoki ruszyliśmy w stronę Strefy Parady.
+Bez zwłoki przeszliśmy do strefy parady.
 
-Po chwili marszu wzdłuż Parady, zjawił się znikąd Bloodfiend i zagadał.
+Gdy szliśmy za korowodem, nie wiadomo skąd pojawił się Krwiopijca i nas zagadnął.
 
-"Może pamiątkowe zdjęcie na tle Parady?"  
-"Odrobina krwi, a ten moment zostanie z wami na wieki wieków!"
+“Może pamiątkowe zdjęcie na tle parady?”  
+“Wystarczy odrobina krwi, a ta chwila zostanie z wami na zawsze!”
 
 Co robimy?
 
-**Wybór 1:** Płacimy krwią i robimy pamiątkowe zdjęcie.
+**Wybór 1:** Zapłacić krwią i zrobić zdjęcie.
 
-Kilku Grzeszników zgodziło się zapłacić krwią za kilka zdjęć.
+Kilku Grzeszników postanowiło zapłacić krwią i zrobić sobie zdjęcie.
 
-Gdy stojamy razem do zdjęcia grupowego, nie sposób nie czuć bólu po pustce, którą zostawił Don Quixote.
+Gdy stanęliśmy razem do wspólnej fotografii, nieobecność Don Quixote dała się odczuć szczególnie mocno.
 
-Gdy odebraliśmy fotografię, która pojawiła się po błysku flesza, Parada odpłynęła daleko, a zniekształcona przestrzeń wróciła do normy.
+Rozległo się “pstryk”, a gdy wzięliśmy do rąk gotowe zdjęcie, korowód parady się oddalił, a przestrzeń wróciła do dawnego stanu.
 
-Fotografia w moich dłoniach znikła; w dłoni została jedynie maska Bloodfienda.
+Zdjęcie w dłoni gdzieś zniknęło, a została w niej tylko maska, jaką nosili Krwiopijcy.
 
-**Wybór 2:** Wydostajemy się stąd.
+**Wybór 2:** Wynieść się stąd.
 
-Nie ma czasu do trwonienia na zdjęcia.
+Nie ma czasu na zdjęcia.
 
-Postanowiliśmy maszerować dalej, mijając Paradę.
+Postanowiliśmy odłączyć się od korowodu i iść dalej.
 
 **Wydarzenie** (sektor 1) — *Żałosna Klęska*
 
-Widzimy drzwi do gigantycznej komory izolacji.
+Widać drzwi do olbrzymiej izolatki.
 
-By wydostać się z tego labiryntu, musimy przejść właśnie tam.
+Żeby wydostać się z labiryntu, chyba trzeba przez nie przejść.
 
-Po drodze do komory widnieje nieznana maszyna.
+Przy drodze stoi dziwna maszyna.
 
-Chyba maszyna losująca nagrody, której La Manchaland używało w okresie imprez.
+To chyba automat loteryjny, którego La Manchaland używał w czasie promocji.
 
-*Odrobina krwi za coś naprawdę użytecznego!*
+“Odrobina krwi za przydatną nagrodę!”
 
-Reklama wypisana jest ozdobną typografią.
+Taki slogan wypisano zdobnymi literami.
 
-Może znajdziemy tam 'coś naprawdę użytecznego'?
+Może w maszynie znajdzie się coś, co nam pomoże?
 
-**Wybór 1:** Płacimy krwią, by spróbować losowania.
+**Wybór 1:** Zapłacić krwią i spróbować szczęścia w loterii.
 
-*Wynik 1:* Gdy Grzesznik zapłacił krwią, loszka zaczęła głośno szumieć.
+*Wynik 1:* Gdy Grzesznik zapłacił krwią, automat z hałasem ruszył.
 
-*Dostajecie... nic!*
+“Pudło!”
 
-Ze smutnym dzwonekiem maszyna powoli stanęła i zamilkła.
+Przy jakiejś smętnej melodyjce maszyna zatrzymała się i ucichła.
 
-Szansa na wyciągnięcie tego, czego chcemy, jest chyba dość niska.
+Nagrody najwyraźniej nie wygrywa się tak łatwo.
 
-*Wynik 2:* Gdy Grzesznik zapłacił krwią, loszka zaczęła głośno szumieć.
+*Wynik 2:* Gdy Grzesznik zapłacił krwią, automat z hałasem ruszył.
 
-*WYGRANA! WYGRANA!*
+“Gratulacje!”
 
-Odzywa się głośna, radosna melodia, a z maszyny wyje sześcienny kryształ z krwi.
+Przy skocznej melodyjce maszyna wypluła kryształ z krwi w kształcie sześcianu.
 
-Może się kiedyś przyda.
+Może się do czegoś przyda.
 
 *Dalej: ciąg dalszy poniżej.*
 
-**Wybór 2:** Niszczymy loszkę nagród.
+**Wybór 2:** Rozbić automat loteryjny.
 
-Nikogo w pobliżu nie było, kto mógłby nam przeszkodzić.
+Dookoła nie widać nikogo poza Grzesznikami.
 
-Po co płacić krwią Grzeszników, by uruchomić tę loszkę?
+Po co płacić krwią Grzeszników, żeby uruchomić automat?
 
-Nie możemy po prostu ją rozłupać i zabrać nagrodę w środku?
+Nagle przyszło mi do głowy, że wystarczy go rozbić i zabrać nagrodę.
 
-Rozkazuję Grzesznikom rozbić maszynę, a niektórzy chętnie się do tego pocynu.
+Gdy kazałem rozwalić maszynę, kilku Grzeszników z radością roztrzaskało automat.
 
-Maszyna zaczyna się dziwacznie deformować — po czym przed nami zjawia się potężne Peccatulum.
+Wtedy maszyna dziwacznie się wykrzywiła i pojawiło się olbrzymie Peccatulum.
 
 *Walka po tym wyborze:*
 
@@ -3231,51 +3231,51 @@ Maszyna zaczyna się dziwacznie deformować — po czym przed nami zjawia się p
 
 **Wybór 3:** Odejść.
 
-Wątpię, by znalazło się tam coś dla nas użytecznego.
+Wątpię, żeby była tam jakaś przydatna dla nas nagroda.
 
-Postanowiliśmy zignorować loszkę i iść dalej.
+Postanowiliśmy zignorować automat i iść dalej.
 
-**Ciąg dalszy wydarzenia** *(po wyborze „Płacimy krwią, by spróbować losowania.”)*
+**Ciąg dalszy wydarzenia** *(po wyborze „Zapłacić krwią i spróbować szczęścia w loterii.”)*
 
-Odrobina krwi nie dała nam nic.
+Za odrobinę krwi nie dostaliśmy żadnej przydatnej nagrody.
 
-Czy tekst reklamowy kłamie?
+Czyżby slogan kłamał?
 
-A może po prostu mieliśmy pecha.
+A może po prostu nie mieliśmy szczęścia.
 
 Co robimy?
 
-**Wybór 1:** Płacimy krwią, by spróbować losowania.
+**Wybór 1:** Zapłacić krwią i spróbować szczęścia w loterii.
 
-*Wynik 1:* Gdy Grzesznik zapłacił krwią, loszka zaczęła głośno szumieć.
+*Wynik 1:* Gdy Grzesznik zapłacił krwią, automat z hałasem ruszył.
 
-*Dostajecie... nic!*
+“Pudło!”
 
-Ze smutnym dzwonekiem maszyna powoli stanęła i zamilkła.
+Przy jakiejś smętnej melodyjce maszyna zatrzymała się i ucichła.
 
-Szansa na wyciągnięcie tego, czego chcemy, jest chyba dość niska.
+Nagrody najwyraźniej nie wygrywa się tak łatwo.
 
-*Wynik 2:* Gdy Grzesznik zapłacił krwią, loszka zaczęła głośno szumieć.
+*Wynik 2:* Gdy Grzesznik zapłacił krwią, automat z hałasem ruszył.
 
-*WYGRANA! WYGRANA!*
+“Gratulacje!”
 
-Odzywa się głośna, radosna melodia, a z maszyny wyje sześcienny kryształ z krwi.
+Przy skocznej melodyjce maszyna wypluła kryształ z krwi w kształcie sześcianu.
 
-Może się kiedyś przyda.
+Może się do czegoś przyda.
 
 *Dalej: ciąg dalszy poniżej.*
 
-**Wybór 2:** Niszczymy loszkę nagród.
+**Wybór 2:** Rozbić automat loteryjny.
 
-Nikogo w pobliżu nie było, kto mógłby nam przeszkodzić.
+Dookoła nie widać nikogo poza Grzesznikami.
 
-Po co płacić krwią Grzeszników, by uruchomić tę loszkę?
+Po co płacić krwią Grzeszników, żeby uruchomić automat?
 
-Nie możemy po prostu ją rozłupać i zabrać nagrodę w środku?
+Nagle przyszło mi do głowy, że wystarczy go rozbić i zabrać nagrodę.
 
-Rozkazuję Grzesznikom rozbić maszynę, a niektórzy chętnie się do tego pocynu.
+Gdy kazałem rozwalić maszynę, kilku Grzeszników z radością roztrzaskało automat.
 
-Maszyna zaczyna się dziwacznie deformować — po czym przed nami zjawia się potężne Peccatulum.
+Wtedy maszyna dziwacznie się wykrzywiła i pojawiło się olbrzymie Peccatulum.
 
 *Walka po tym wyborze:*
 
@@ -3283,11 +3283,11 @@ Maszyna zaczyna się dziwacznie deformować — po czym przed nami zjawia się p
 
 *Opis przy wcześniejszym spotkaniu: Peccatulum Irae??.*
 
-**Wybór 3:** Odpuszczamy.
+**Wybór 3:** Odejść.
 
-Wątpię, by znalazło się tam coś dla nas użytecznego.
+Wątpię, żeby była tam jakaś przydatna dla nas nagroda.
 
-Postanowiliśmy zignorować loszkę i iść dalej.
+Postanowiliśmy zignorować automat i iść dalej.
 
 **Spotkanie 2 · Walka z bossem** (sektor 1) — *Żałosna Klęska*
 
@@ -3310,41 +3310,41 @@ Postanowiliśmy zignorować loszkę i iść dalej.
 
 *Zapowiedź pojawia się w walce, zanim wydarzenie się zacznie.*
 
-**Punkt wyboru 1**
+**Punkt wyboru 1** — Wybór: obolały miś
 
-*Zapowiedź:* Miś z pluszu spogląda na nas smutnym spojrzeniem. Kilka ostrych gwoździ przebija jego ciało.
+*Zapowiedź:* Pluszowy miś, cały najeżony ostrymi gwoździami, patrzy na nas tęsknie.
 
-Miś z pluszu spogląda na nas smutnym spojrzeniem. Kilka ostrych gwoździ przebija jego ciało.
+Pluszowy miś, cały najeżony ostrymi gwoździami, patrzy na nas tęsknie.
 
-**Wybór 1:** Przytul pluszowego misia.
+**Wybór 1:** Przytulić go.
 
 *Dalej: ciąg dalszy poniżej.*
 
-**Wybór 2:** Odwracamy wzrok.
+**Wybór 2:** Odwrócić wzrok.
 
-Chyba te gwoździe wyglądały zbyt groźnie.
+Może gwoździe wyglądały zbyt groźnie.
 
-Nikt nie chciał podchodzić do pluszowego misia.
+Nikt nie chciał podejść do misia.
 
-Miś opada ramionami, wyraźnie zraniony.
+Miś oklapł, jakby go to zraniło,
 
-Większość Grzeszników ewidentnie żałowała tej decyzji.
+a większość Grzeszników zrobiła strapione miny.
 
-**Ciąg dalszy wydarzenia** *(po wyborze „Przytul pluszowego misia.”)*
+**Ciąg dalszy wydarzenia** *(po wyborze „Przytulić go.”)*
 
 *Wybór:* Co robimy?
 
 *Sukces:* Grzesznik przytulił pluszowego misia.
 
-Mimo że jego gwoździe wbijają się w skórę Grzesznika...
+Ostre gwoździe kłują całe ciało, a jednak…
 
-... wesoło podskakujący miś zdaje się ukajać uczucia Grzesznika.
+szczęśliwe podrygi misia chyba wyraźnie poprawiły Grzesznikowi nastrój.
 
 *Porażka:* Grzesznik przytulił pluszowego misia.
 
-Szczególnie tępy gwóźdź wbija się w skórę Grzesznika...
+Wyjątkowo tępy, sterczący gwóźdź wbił się Grzesznikowi w ramię.
 
-... ale wesoło podskakujący miś zdaje się ukajać uczucia Grzesznika.
+A jednak szczęśliwe podrygi misia chyba wyraźnie poprawiły Grzesznikowi nastrój.
 
 **Części (anatomia):**
 
@@ -3404,237 +3404,237 @@ Szczególnie tępy gwóźdź wbija się w skórę Grzesznika...
 
 **Wydarzenie** (sektor 1) — *Wielka Przygoda*
 
-"Gdy szlachetny Rycerz i jego Giermek trwali w swojej najcudowniejszej przygodzie..."
+“Gdy rycerz i jego giermek wyruszyli na wielką przygodę…”
 
-"Reszta ich Rodziny czekała, nieruchomo żując to, co im dano za wyżywienie."
+“ich rodzina spędzała samotne dni, jedząc to, co jej dano.”
 
-"Choć nie wiadomo, czy to czekanie było warte zachodu."
+“Choć nie wiadomo, czy to czekanie było coś warte.”
 
-Znikąd rozbrzmiewa sarkastyczna, bezcielesna narracja.
+Skądś dobiega cyniczna narracja.
 
-Przed Grzesznikami pojawia się owe 'pożywienie', którym Rodzina się żywiła.
+Przed Grzesznikami zostało jedzenie, które jadła tamta rodzina.
 
-**Wybór 1:** Zjedz hemobar. (Jest niesmaczny.)
-
-*Dalej: ciąg dalszy poniżej.*
-
-**Wybór 2:** Odpuszczamy.
-
-Przez chwilę czekaliśmy, odmawiając jedzenia owej rzeczy. Przestrzeń wokół nas zafalowała i pokręciła się, nim otworzyła drogę naprzód.
-
-Nie ma czasu na odpoczynek. Ruszajmy dalej.
-
-**Ciąg dalszy wydarzenia** *(po wyborze „Zjedz hemobar. (Jest niesmaczny.)”)*
-
-"Pożerają tę suchą, pozbawioną smaku 'żywność'."
-
-"Lecz ich głód nie jest tego typu, by nasyciły go takie substytuty."
-
-"Nie mogąc znieść tego pustego uczucia, próbują jeść więcej tej żywności."
-
-"Jakby próbowali samych siebie przekonać, że objadanie się tą rzeczą uwolni ich z tego głodu."
-
-**Wybór 1:** Zjedz hemobar.
+**Wybór 1:** Zjeść batonik z krwi. (Jest bez smaku.)
 
 *Dalej: ciąg dalszy poniżej.*
 
-**Wybór 2:** Zjedz hemobar.
+**Wybór 2:** Dać spokój.
+
+Nie jedliśmy, tylko rozglądaliśmy się dookoła, aż przestrzeń zafalowała i otworzyła się droga.
+
+Nie ma czasu na odpoczynek. Idziemy dalej.
+
+**Ciąg dalszy wydarzenia** *(po wyborze „Zjeść batonik z krwi. (Jest bez smaku.)”)*
+
+“Zjedli wszystko łapczywie. To twarde jedzenie bez smaku.”
+
+“Ale nie takiego głodu się tym zaspokoi.”
+
+“Nie mogąc znieść tej pustki, znów sięgnęli po jedzenie.”
+
+“Jakby głód miał minąć, jeśli tylko będą dalej jeść.”
+
+**Wybór 1:** Zjeść batonik z krwi.
 
 *Dalej: ciąg dalszy poniżej.*
 
-**Wybór 3:** Przestajemy jeść.
-
-Przez chwilę czekaliśmy, odmawiając jedzenia owej rzeczy. Przestrzeń wokół nas zafalowała i pokręciła się, nim otworzyła drogę naprzód.
-
-Nie ma czasu na odpoczynek. Ruszajmy dalej.
-
-**Ciąg dalszy wydarzenia** *(po wyborze „Zjedz hemobar.”)*
-
-"Znów pożerają żywność."
-
-"Jedli, i jedli, i jedli, póki nie zdołali już wepchnąć sobie niczego więcej do ust."
-
-"Ale o, jak nieszczęśliwie... Oni wciąż byli *głodni*."
-
-"Rodzina raz jeszcze bezmyślnie zastawia stół tą pozbawioną smaku żywnością."
-
-**Wybór 1:** Zjedz dziesięć hemobarów.
+**Wybór 2:** Zjeść batonik z krwi.
 
 *Dalej: ciąg dalszy poniżej.*
 
-**Wybór 2:** Zjedz dziesięć hemobarów.
+**Wybór 3:** Dać spokój.
+
+Nie jedliśmy, tylko rozglądaliśmy się dookoła, aż przestrzeń zafalowała i otworzyła się droga.
+
+Nie ma czasu na odpoczynek. Idziemy dalej.
+
+**Ciąg dalszy wydarzenia** *(po wyborze „Zjeść batonik z krwi.”)*
+
+“I tym razem zjedli wszystko do ostatniego kęsa.”
+
+“Jedli i jedli, wpychając jedzenie, aż mieli pełne usta.”
+
+“Ale niestety… nadal byli głodni.”
+
+“Głupia rodzina znów… zastawia przed sobą stół tym jedzeniem bez smaku.”
+
+**Wybór 1:** Zjeść 10 batoników z krwi.
 
 *Dalej: ciąg dalszy poniżej.*
 
-**Wybór 3:** Zjedz dziesięć hemobarów.
+**Wybór 2:** Zjeść 10 batoników z krwi.
 
 *Dalej: ciąg dalszy poniżej.*
 
-**Wybór 4:** Przestajemy jeść.
+**Wybór 3:** Zjeść 10 batoników z krwi.
 
-Przez chwilę czekaliśmy, odmawiając jedzenia owej rzeczy. Przestrzeń wokół nas zafalowała i pokręciła się, nim otworzyła drogę naprzód.
+*Dalej: ciąg dalszy poniżej.*
 
-Nie ma czasu na odpoczynek. Ruszajmy dalej.
+**Wybór 4:** Dać spokój.
 
-**Ciąg dalszy wydarzenia** *(po wyborze „Zjedz dziesięć hemobarów.”)*
+Nie jedliśmy, tylko rozglądaliśmy się dookoła, aż przestrzeń zafalowała i otworzyła się droga.
 
-"Wydaje się, że oni, w swojej niekończącej się naiwności, wciąż wierzą, że po prostu nie zjedli dość żywności."
+Nie ma czasu na odpoczynek. Idziemy dalej.
 
-"Zobaczmy, jak długo potrwa ta... bezsensowna uczta."
+**Ciąg dalszy wydarzenia** *(po wyborze „Zjeść 10 batoników z krwi.”)*
 
-**Wybór 1:** Jedz hemobary dalej.
+“Wciąż naiwni, chyba sądzą, że są głodni, bo zjedli za mało.”
 
-"Rodzina jadła, i jadła, i jadła w tym rozpaczliwym pragnieniu."
+“Popatrzmy… jak długo jeszcze będą powtarzać ten bezsensowny posiłek.”
 
-"Że ten bolesny głód może minąć."
+**Wybór 1:** Dalej jeść batoniki z krwi.
 
-"Następnie zjawiło się pewne oczekiwanie."
+“Rodzina jadła i jadła, gorąco pragnąc jednego.”
 
-"Że być może, otóż być może, głód ten minie, gdy Rycerz i jego Giermek wrócą z przygody."
+“Żeby głód wreszcie minął.”
 
-"Ale nie minie."
+“A potem zaczęła wyczekiwać.”
 
-"Nigdy nie minie."
+“Może głód minie, gdy wrócą rycerz i jego giermek?”
 
-Gdy narracja milknie, czujemy nagły, bezdenny głód.
+“Oczywiście nawet gdy wrócą, głodu nic nie zaspokoi.”
 
-Każdy Grzesznik nagina się z głodu tak intensywnego, że stał się bólem.
+“Nigdy.”
 
-Lecz droga się otwiera, bez czasu, by napełnić brzuchy.
+Gdy narracja milknie, ogarnia nas bezdenny głód.
 
-Chyba nie zostaje nic innego, jak iść dalej.
+Wszyscy Grzesznicy zdają się cierpieć z łaknienia.
 
-**Wybór 2:** Jedz hemobary dalej.
+Ale droga się otworzyła, a nie mamy czasu, żeby się najeść.
 
-"Rodzina jadła, i jadła, i jadła w tym rozpaczliwym pragnieniu."
+I tym razem nie pozostaje nic innego, jak iść naprzód.
 
-"Że ten bolesny głód może minąć."
+**Wybór 2:** Dalej jeść batoniki z krwi.
 
-"Następnie zjawiło się pewne oczekiwanie."
+“Rodzina jadła i jadła, gorąco pragnąc jednego.”
 
-"Że być może, otóż być może, głód ten minie, gdy Rycerz i jego Giermek wrócą z przygody."
+“Żeby głód wreszcie minął.”
 
-"Ale nie minie."
+“A potem zaczęła wyczekiwać.”
 
-"Nigdy nie minie."
+“Może głód minie, gdy wrócą rycerz i jego giermek?”
 
-Gdy narracja milknie, czujemy nagły, bezdenny głód.
+“Oczywiście nawet gdy wrócą, głodu nic nie zaspokoi.”
 
-Każdy Grzesznik nagina się z głodu tak intensywnego, że stał się bólem.
+“Nigdy.”
 
-Lecz droga się otwiera, bez czasu, by napełnić brzuchy.
+Gdy narracja milknie, ogarnia nas bezdenny głód.
 
-Chyba nie zostaje nic innego, jak iść dalej.
+Wszyscy Grzesznicy zdają się cierpieć z łaknienia.
 
-**Wybór 3:** Jedz hemobary dalej.
+Ale droga się otworzyła, a nie mamy czasu, żeby się najeść.
 
-"Rodzina jadła, i jadła, i jadła w tym rozpaczliwym pragnieniu."
+I tym razem nie pozostaje nic innego, jak iść naprzód.
 
-"Że ten bolesny głód może minąć."
+**Wybór 3:** Dalej jeść batoniki z krwi.
 
-"Następnie zjawiło się pewne oczekiwanie."
+“Rodzina jadła i jadła, gorąco pragnąc jednego.”
 
-"Że być może, otóż być może, głód ten minie, gdy Rycerz i jego Giermek wrócą z przygody."
+“Żeby głód wreszcie minął.”
 
-"Ale nie minie."
+“A potem zaczęła wyczekiwać.”
 
-"Nigdy nie minie."
+“Może głód minie, gdy wrócą rycerz i jego giermek?”
 
-Gdy narracja milknie, czujemy nagły, bezdenny głód.
+“Oczywiście nawet gdy wrócą, głodu nic nie zaspokoi.”
 
-Każdy Grzesznik nagina się z głodu tak intensywnego, że stał się bólem.
+“Nigdy.”
 
-Lecz droga się otwiera, bez czasu, by napełnić brzuchy.
+Gdy narracja milknie, ogarnia nas bezdenny głód.
 
-Chyba nie zostaje nic innego, jak iść dalej.
+Wszyscy Grzesznicy zdają się cierpieć z łaknienia.
 
-**Wybór 4:** Jedz hemobary dalej.
+Ale droga się otworzyła, a nie mamy czasu, żeby się najeść.
 
-"Rodzina jadła, i jadła, i jadła w tym rozpaczliwym pragnieniu."
+I tym razem nie pozostaje nic innego, jak iść naprzód.
 
-"Że ten bolesny głód może minąć."
+**Wybór 4:** Dalej jeść batoniki z krwi.
 
-"Następnie zjawiło się pewne oczekiwanie."
+“Rodzina jadła i jadła, gorąco pragnąc jednego.”
 
-"Że być może, otóż być może, głód ten minie, gdy Rycerz i jego Giermek wrócą z przygody."
+“Żeby głód wreszcie minął.”
 
-"Ale nie minie."
+“A potem zaczęła wyczekiwać.”
 
-"Nigdy nie minie."
+“Może głód minie, gdy wrócą rycerz i jego giermek?”
 
-Gdy narracja milknie, czujemy nagły, bezdenny głód.
+“Oczywiście nawet gdy wrócą, głodu nic nie zaspokoi.”
 
-Każdy Grzesznik nagina się z głodu tak intensywnego, że stał się bólem.
+“Nigdy.”
 
-Lecz droga się otwiera, bez czasu, by napełnić brzuchy.
+Gdy narracja milknie, ogarnia nas bezdenny głód.
 
-Chyba nie zostaje nic innego, jak iść dalej.
+Wszyscy Grzesznicy zdają się cierpieć z łaknienia.
+
+Ale droga się otworzyła, a nie mamy czasu, żeby się najeść.
+
+I tym razem nie pozostaje nic innego, jak iść naprzód.
 
 **Wydarzenie** (sektor 1) — *Wielka Przygoda*
 
-Kępa kolczastych zarośli o ostrych cierniach zagradza nam drogę.
+Drogę zagradzają kolczaste ciernie.
 
-"Rycerz i Giermek bawili się w przygody przez długi, długi czas."
+“Przygody rycerza i giermka trwały długo, bardzo długo.”
 
-"Razem przeżyli tyle przygód."
+“Przeżyli ich mnóstwo, najróżniejszych.”
 
-"Która z nich była najciekawsza?"
+“Która z nich była najciekawsza?”
 
-Narracja, znów.
+Dobiega mnie narracja.
 
-Co należy odpowiedzieć?
+Co odpowiedzieć?
 
-**Wybór 1:** Zaprawdę, to była batalia z górującymi olbrzymami
+**Wybór 1:** Wszak bój z ogromnymi olbrzymami, rzecz jasna
 
-"Dawno, dawno temu Rycerz i Giermek toczyli wojny z olbrzymami."
+“Dawno, dawno temu rycerz i giermek stoczyli zacięty bój z olbrzymami.”
 
-"Ale to nie było zbyt ekscytujące, bo zawsze kończyło się zwycięstwem Rycerza."
+“Nudy… Każde starcie kończyło się zwycięstwem rycerza.”
 
-"Ciekawe, jaka inna przygoda czeka."'
-
-*Dalej: ciąg dalszy poniżej.*
-
-**Wybór 2:** To było wybawienie nękanej wioski od zła, zaiste
-
-"Rycerz i Giermek wybawili nękaną wioskę."
-
-"Było to dla nich takie proste — w końcu to dwie potężne istoty ukrywające swe prawdziwe moce."
-
-"Ciekawe, jaka inna przygoda czeka."'
+“Jaka przygoda czeka ich teraz?”
 
 *Dalej: ciąg dalszy poniżej.*
 
-**Wybór 3:** Ach, to była wyprawa po hełm Mambrino
+**Wybór 2:** Ocalenie wioski w potrzebie, ot co
 
-"Po długiej, uciążliwej podróży Rycerz i Giermek przywłaszczyli sobie wielki hełm Mambrino."
+“Rycerz i giermek ocalili wioskę w potrzebie.”
 
-"Nie mając pojęcia o prawdziwych mocach hełmu."
+“Dla nich, ukrywających swoją siłę, było to aż nazbyt łatwe.”
 
-"Ciekawe, jaka inna przygoda czeka."'
+“Jaka przygoda czeka ich teraz?”
 
 *Dalej: ciąg dalszy poniżej.*
 
-**Ciąg dalszy wydarzenia** *(po wyborze „Zaprawdę, to była batalia z górującymi olbrzymami”)*
+**Wybór 3:** Zdobycie hełmu Mambryna, ma się rozumieć
 
-"Jak żałować; nie czekały ich już żadne przygody."
+“Po trudnej wędrówce rycerz i giermek zdobyli wielki hełm Mambryna.”
 
-"Nadeszła pora, by Rycerz i Giermek wrócili do domu."
+“Nie śniąc nawet, jaką moc ów hełm skrywa.”
 
-"Do domu, gdzie ich Rod znosił tyle i czekał na ich powrót."
+“Jaka przygoda czeka ich teraz?”
 
-"Jeśli chcecie dowiedzieć się, co działo się dalej, przebijcie się przez ciernie."
+*Dalej: ciąg dalszy poniżej.*
 
-*Wybór:* Który Grzesznik torować będzie drogę przez ciernie?
+**Ciąg dalszy wydarzenia** *(po wyborze „Wszak bój z ogromnymi olbrzymami, rzecz jasna”)*
 
-*Sukces:* Grzesznik wszedł w ciernie i utorował nam przejście.
+“Niestety, żadne przygody już na nich nie czekały.”
 
-Dzięki niemu pozostali Grzesznicy przeszli przez ciernie, ponosząc zaledwie drobne zadrapania.
+“Rycerz i giermek musieli wracać do domu.”
 
-*Porażka:* Grzesznik wszedł w ciernie, próbując utorować drogę reszcie z nas.
+“Do rodziny, która trwała i trwała, czekając na nich.”
 
-Ile by nie starał się przebić, krzaki były po prostu zbyt gęste, by przejść bez przelanej krwi.
+“Jeśli ciekawi was dalszy ciąg tej historii, przedzierajcie się, proszę, przez cierniste zarośla.”
 
-Gdy przebiliśmy się przez ciernie, każdy Grzesznik miał ciało nabite kolcami.
+*Wybór:* Który Grzesznik poprowadzi nas przez zarośla?
+
+*Sukces:* Grzesznik ruszył przodem, torując drogę przez cierniste zarośla.
+
+Dzięki temu pozostali Grzesznicy przeszli bezpiecznie, z ledwie kilkoma zadrapaniami.
+
+*Porażka:* Grzesznik ruszył przodem, torując drogę przez cierniste zarośla.
+
+Próbował przetrzeć szlak, ale zarośla były zbyt gęste.
+
+Gdy wreszcie się z nich wydostaliśmy, wszyscy Grzesznicy byli naszpikowani cierniami.
 
 **Spotkanie 3 · Walka z bossem** (sektor 1) — *Wielka Przygoda*
 
@@ -3659,23 +3659,23 @@ Gdy przebiliśmy się przez ciernie, każdy Grzesznik miał ciało nabite kolcam
 
 **Punkt wyboru 1**
 
-*Zapowiedź:* Łowca Róż mistrzowsko kręci Kolczastą Pętlą nad własną głową.
+*Zapowiedź:* Łowczyni Róż wprawnie kręci młynka kolczastą pętlą.
 
-Pętla celuje prosto w nas...
+Pętla mierzy prosto w nas.
 
-Pętla, napędzana ruchami łowcy, pędzi prosto na nas.
+I nagle, ciśnięta z całej siły, mknie w stronę Grzeszników.
 
-*Wybór:* Kto wysunie się naprzód?
+*Wybór:* Kto wystąpi naprzód?
 
-*Sukces:* Grzesznik, z odruchem szybkim jak błyskawica, odbija kolczaste lasso w bok.
+*Sukces:* Grzesznik celnie odbija kolczastą pętlę.
 
-Odbite lasso pędzi w przeciwnym kierunku.
+Pętla z impetem odlatuje w przeciwną stronę.
 
-Łowczyni Róż na moment przystaje, zaskoczony obrotem spraw.
+Łowczyni Róż waha się, jakby zbita z tropu.
 
-*Porażka:* Kolczaste lasso trafiło Grzesznika z całej siły.
+*Porażka:* Kolczasta pętla smaga Grzesznika z całej siły.
 
-Widok wijącego się w bólu Grzesznika zdaje się rozpędzać Łowczynię Róż.
+Na widok Grzesznika jęczącego z bólu Łowczyni Róż nabiera jeszcze większego animuszu.
 
 **Części (anatomia):**
 

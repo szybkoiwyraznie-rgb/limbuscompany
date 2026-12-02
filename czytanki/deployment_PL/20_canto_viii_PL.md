@@ -913,32 +913,32 @@ poniżej 70% HP: na koniec tury, jeżeli nie trafiła Hong Lu Umiejętnością, 
 
 *Opis przy wcześniejszym spotkaniu: Peccatulum Gulae, Peccatulum Superbiae.*
 
-**Wydarzenie** (piętro 1, sektor 0) — *Sala Przygotowawcza*
+**Wydarzenie · Przebicie_zablokowanej_drogi** (piętro 1, sektor 0) — *Sala Przygotowawcza*
 
-Zniszczona ściana zagradza nam drogę.  
-Widzimy na niej urządzenie z napisem "Odbierz swoje karty wstępu". Obok stoi jakieś pokrętło.
+Drogę zagradza stara ściana.  
+W oczy rzuca się urządzenie z napisem, że wydaje przepustki, i pokrętło.
 
-'Wygląda na to, że nie życzą sobie łatwego przejścia.'  
-'Jest ktoś obeznany z takimi mechanizmami? Ja w tym kierunku jakoś nie...'
+“Najwyraźniej nie chcą, żebyśmy łatwo przeszli.”  
+“Zna się ktoś na takich mechanizmach? Ja w tych sprawach jakoś…”
 
-**Wybór 1:** Obsługujemy urządzenie.
+**Wybór 1:** Pomajstrować przy urządzeniu.
 
-*Dalej: ciąg dalszy poniżej.*
+*Dalej: Zablokowana_droga_obsługa_urządzenia (ciąg dalszy poniżej).*
 
-**Ciąg dalszy wydarzenia** *(po wyborze „Obsługujemy urządzenie.”)*
+**Zablokowana_droga_obsługa_urządzenia — ciąg dalszy** *(po wyborze „Pomajstrować przy urządzeniu.”)*
 
-*Wybór:* Który Grzesznik pokręci tarczą?
+*Wybór:* Który Grzesznik zajmie się pokrętłem?
 
-*Sukces:* Grzesznik chwilę pokręca tarczą, po czym, w huku kamienia o kamień, urządzenie się uruchamia.
+*Sukces:* Grzesznik przez chwilę kręci pokrętłem, aż z głuchym łoskotem urządzenie rusza.
 
-'Autoryzacja zakończona. Drukowanie karty wstępu...'
+“Autoryzacja zakończona. Za chwilę zostanie wydana przepustka.”
 
-Karta wstępu wysuwa się z urządzenia.  
-Skoro ją mamy... da się stąd trafić gdzieś indziej. Chyba.
+Z urządzenia wysunęła się przepustka.  
+Z przepustką… chyba da się dostać gdzie indziej.
 
-*Porażka:* Grzesznik przez dłuższą chwilę pokręca tarczą, lecz nic się nie dzieje.
+*Porażka:* Grzesznik długo kręci pokrętłem, ale nic się nie dzieje.
 
-Decydujemy się zawrócić; zdaje się, że to dla nas ślepa uliczka.
+Wygląda na to, że dalej nie przejdziemy, więc postanowiliśmy zawrócić.
 
 **Spotkanie 3 · Walka z bossem** (piętro 1, sektor 0) — *Ściany Coraz Bliżej*
 
@@ -1415,47 +1415,47 @@ nie uruchamia się w Przełamaniu
 | ---: | ------------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | obrona: unik |          4 |         +8 |      1 |    1 |
 
-**Wydarzenie** (piętro 1, sektor 0) — *Zrujnowane Laboratorium*
+**Wydarzenie · Zdejmowanie_talizmanów** (piętro 1, sektor 0) — *Zrujnowane Laboratorium*
 
-Na popękanej ścianie przyklejonych jest mnóstwo talizmanów.
+Popękana ściana jest cała oklejona talizmanami.
 
-Przez ledwo widoczne szczeliny czuć dmuchający wiatr.
+Przez szczeliny wieje wiatr.
 
-'Wygląda na to, że po drugiej stronie też jest jakaś przestrzeń.'
+“Chyba jest za nią jakieś pomieszczenie.”
 
-Może tu jest ukryte przejście?
+Czy da się tędy jakoś przejść?
 
-Grzesznicy krótko przeszukują pomieszczenie i znajdują fragment ściany, na którym celowo rozmieszczono talizmany różnych barw.
+Grzesznicy rozeszli się, żeby wszystko obejrzeć, i znaleźli fragment ściany z kilkoma talizmanami w innych kolorach niż reszta.
 
-'Ahh~ To chyba barwy przypisane stronom świata~'  
-'Wygląda na to, że trzeba je odklejać we właściwej kolejności.'
+“Ach~ Chyba każdy kolor odpowiada stronie świata~”  
+“Wygląda na to, że talizmany trzeba zdejmować w określonej kolejności.”
 
-Spróbujemy odkleić talizmany?
+Zdjąć talizmany?
 
-**Wybór 1:** Spróbujmy odkleić talizman.
+**Wybór 1:** Zdejmijmy talizman
 
-*Dalej: ciąg dalszy poniżej.*
+*Dalej: Zdejmowanie_talizmanów_północ (ciąg dalszy poniżej).*
 
-**Ciąg dalszy wydarzenia** *(po wyborze „Spróbujmy odkleić talizman.”)*
+**Zdejmowanie_talizmanów_północ — ciąg dalszy** *(po wyborze „Zdejmijmy talizman”)*
 
-Na niebieskim talizmanie przy ścianie zachodniej coś wypisano.
+Na niebieskim talizmanie na zachodniej ścianie coś zaznaczono.
 
-Wygląda na to, że wskazują, iż to pierwszy talizman do odklejenia.
+Chyba to znak, że od niego trzeba zacząć.
 
-Gdy odklejam talizman, ściany zaczynają się trząść.
+Gdy go zdjęliśmy, ściana zaczęła drżeć.
 
-Który teraz odkleić?
+Który talizman zdjąć teraz?
 
 **Wybór 1:** Środek
 
-Ściany przestają się trząść, lecz coś wydaje się nie tak.
+Drżenie ściany nagle ustało.
 
-I jak na zamówienie z głośników rozbrzmiewa donośny głos prowadzącego.
+Wraz ze złym przeczuciem z głośników rozległ się donośny głos prowadzącego.
 
-'Zawodnicy, którzy nie rozwiązali zagadki, powinni zostać ukarani, nieprawdaż?'
+“Uczestnicy, którzy nie rozwiązali zagadki, zasługują na karę, prawda?”
 
-Rozległ się stukot o drewno...  
-I kilka drzwi się otwiera, a z nich pędem wybiegają drewniane laleki.
+Rozległ się stukot drewna…  
+Kilka zamkniętych drzwi otworzyło się i rzuciły się na nas drewniane manekiny.
 
 *Walka po tym wyborze:*
 
@@ -1465,14 +1465,14 @@ I kilka drzwi się otwiera, a z nich pędem wybiegają drewniane laleki.
 
 **Wybór 2:** Wschód
 
-Ściany przestają się trząść, lecz coś wydaje się nie tak.
+Drżenie ściany nagle ustało.
 
-I jak na zamówienie z głośników rozbrzmiewa donośny głos prowadzącego.
+Wraz ze złym przeczuciem z głośników rozległ się donośny głos prowadzącego.
 
-'Zawodnicy, którzy nie rozwiązali zagadki, powinni zostać ukarani, nieprawdaż?'
+“Uczestnicy, którzy nie rozwiązali zagadki, zasługują na karę, prawda?”
 
-Rozległ się stukot o drewno...  
-I kilka drzwi się otwiera, a z nich pędem wybiegają drewniane laleki.
+Rozległ się stukot drewna…  
+Kilka zamkniętych drzwi otworzyło się i rzuciły się na nas drewniane manekiny.
 
 *Walka po tym wyborze:*
 
@@ -1482,14 +1482,14 @@ I kilka drzwi się otwiera, a z nich pędem wybiegają drewniane laleki.
 
 **Wybór 3:** Południe
 
-Ściany przestają się trząść, lecz coś wydaje się nie tak.
+Drżenie ściany nagle ustało.
 
-I jak na zamówienie z głośników rozbrzmiewa donośny głos prowadzącego.
+Wraz ze złym przeczuciem z głośników rozległ się donośny głos prowadzącego.
 
-'Zawodnicy, którzy nie rozwiązali zagadki, powinni zostać ukarani, nieprawdaż?'
+“Uczestnicy, którzy nie rozwiązali zagadki, zasługują na karę, prawda?”
 
-Rozległ się stukot o drewno...  
-I kilka drzwi się otwiera, a z nich pędem wybiegają drewniane laleki.
+Rozległ się stukot drewna…  
+Kilka zamkniętych drzwi otworzyło się i rzuciły się na nas drewniane manekiny.
 
 *Walka po tym wyborze:*
 
@@ -1499,30 +1499,30 @@ I kilka drzwi się otwiera, a z nich pędem wybiegają drewniane laleki.
 
 **Wybór 4:** Północ
 
-*Dalej: ciąg dalszy poniżej.*
+*Dalej: Zdejmowanie_talizmanów_środek (ciąg dalszy poniżej).*
 
-**Ciąg dalszy wydarzenia** *(po wyborze „Północ”)*
+**Zdejmowanie_talizmanów_środek — ciąg dalszy** *(po wyborze „Północ”)*
 
-Odklejam czerwony talizman na północy.
+Zdjąłem czerwony talizman z północnej ściany.
 
-Ściany trzęsą się teraz z większą siłą.
+Ściana drży coraz mocniej.
 
-Który odkleić następny?
+Który zdjąć teraz?
 
 **Wybór 1:** Środek
 
-*Dalej: ciąg dalszy poniżej.*
+*Dalej: Zdejmowanie_talizmanów_zachód (ciąg dalszy poniżej).*
 
 **Wybór 2:** Wschód
 
-Ściany przestają się trząść, lecz coś wydaje się nie tak.
+Drżenie ściany nagle ustało.
 
-I jak na zamówienie z głośników rozbrzmiewa donośny głos prowadzącego.
+Wraz ze złym przeczuciem z głośników rozległ się donośny głos prowadzącego.
 
-'Zawodnicy, którzy nie rozwiązali zagadki, powinni zostać ukarani, nieprawdaż?'
+“Uczestnicy, którzy nie rozwiązali zagadki, zasługują na karę, prawda?”
 
-Rozległ się stukot o drewno...  
-I kilka drzwi się otwiera, a z nich pędem wybiegają drewniane laleki.
+Rozległ się stukot drewna…  
+Kilka zamkniętych drzwi otworzyło się i rzuciły się na nas drewniane manekiny.
 
 *Walka po tym wyborze:*
 
@@ -1532,14 +1532,14 @@ I kilka drzwi się otwiera, a z nich pędem wybiegają drewniane laleki.
 
 **Wybór 3:** Południe
 
-Ściany przestają się trząść, lecz coś wydaje się nie tak.
+Drżenie ściany nagle ustało.
 
-I jak na zamówienie z głośników rozbrzmiewa donośny głos prowadzącego.
+Wraz ze złym przeczuciem z głośników rozległ się donośny głos prowadzącego.
 
-'Zawodnicy, którzy nie rozwiązali zagadki, powinni zostać ukarani, nieprawdaż?'
+“Uczestnicy, którzy nie rozwiązali zagadki, zasługują na karę, prawda?”
 
-Rozległ się stukot o drewno...  
-I kilka drzwi się otwiera, a z nich pędem wybiegają drewniane laleki.
+Rozległ się stukot drewna…  
+Kilka zamkniętych drzwi otworzyło się i rzuciły się na nas drewniane manekiny.
 
 *Walka po tym wyborze:*
 
@@ -1547,28 +1547,28 @@ I kilka drzwi się otwiera, a z nich pędem wybiegają drewniane laleki.
 
 *Opis przy wcześniejszym spotkaniu: Obandażowany drewniany manekin, Kolczasty drewniany manekin.*
 
-**Ciąg dalszy wydarzenia** *(po wyborze „Środek”)*
+**Zdejmowanie_talizmanów_zachód — ciąg dalszy** *(po wyborze „Środek”)*
 
-Odklejam żółty talizman na środku.
+Zdjąłem żółty talizman ze środkowej ściany.
 
-Ściany trzęsą się teraz z większą siłą.
+Ściana drży coraz mocniej.
 
-Który odkleić następny?
+Który zdjąć teraz?
 
 **Wybór 1:** Wschód
 
-*Dalej: ciąg dalszy poniżej.*
+*Dalej: Zdejmowanie_talizmanów_koniec (ciąg dalszy poniżej).*
 
 **Wybór 2:** Południe
 
-Ściany przestają się trząść, lecz coś wydaje się nie tak.
+Drżenie ściany nagle ustało.
 
-I jak na zamówienie z głośników rozbrzmiewa donośny głos prowadzącego.
+Wraz ze złym przeczuciem z głośników rozległ się donośny głos prowadzącego.
 
-'Zawodnicy, którzy nie rozwiązali zagadki, powinni zostać ukarani, nieprawdaż?'
+“Uczestnicy, którzy nie rozwiązali zagadki, zasługują na karę, prawda?”
 
-Rozległ się stukot o drewno...  
-I kilka drzwi się otwiera, a z nich pędem wybiegają drewniane laleki.
+Rozległ się stukot drewna…  
+Kilka zamkniętych drzwi otworzyło się i rzuciły się na nas drewniane manekiny.
 
 *Walka po tym wyborze:*
 
@@ -1576,19 +1576,19 @@ I kilka drzwi się otwiera, a z nich pędem wybiegają drewniane laleki.
 
 *Opis przy wcześniejszym spotkaniu: Obandażowany drewniany manekin, Kolczasty drewniany manekin.*
 
-**Ciąg dalszy wydarzenia** *(po wyborze „Wschód”)*
+**Zdejmowanie_talizmanów_koniec — ciąg dalszy** *(po wyborze „Wschód”)*
 
-Odklejam biały talizman na wschodzie.
+Zdjąłem biały talizman ze wschodniej ściany.
 
-Ściany trzęsą się, jakby miały runąć w każdej chwili.
+Ściana trzęsie się, jakby miała zaraz runąć.
 
-Został już tylko jeden talizman do odklejenia.
+Został już tylko jeden talizman.
 
 **Wybór 1:** Południe
 
-Ściana runie, otwierając nową drogę naprzód.
+Ściana runęła i otworzyła się nowa droga.
 
-Wśród gruzów dostrzegam rozsypane, migoczące monety.
+Między gruzami leży kilka błyszczących monet.
 
 **Spotkanie 7 · Walka z Anomalią** (piętro 1, sektor 0) — *Zrujnowane Laboratorium*
 
@@ -1686,47 +1686,47 @@ Wśród gruzów dostrzegam rozsypane, migoczące monety.
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | obrona: kontra |          4 |         +4 |      1 |    1 |
 
-**Wydarzenie** (piętro 1, sektor 0) — *Zrujnowane Laboratorium*
+**Wydarzenie · Czerwona_przepustka_zdobycie_walka** (piętro 1, sektor 0) — *Zrujnowane Laboratorium*
 
-'Achum. Wy to pewnie Jia Baoyu... i jego klan, co?'
+“Ehem. Wy to ten Jia Baoyu i jego klan… zgadza się?”
 
-'Ja, eee... odłączyłem się od mojej frakcji, gdy ściany nagle wyrwały się z ziemi.'
+“Bo widzicie, przez te ściany, co nagle wyrosły, odłączyłem się od swoich.”
 
-'Część wciąż ze mną jest, ale chyba nie zajdę daleko, jeśli tak zostanie...'
+“Z tymi, co za mną przylecieli, nijak nie mogę się przebić dalej…”
 
-'Pomożecie mi znaleźć resztę mojej frakcji?'
+“No więc może znajdziecie, gdzie są moi ludzie?”
 
-'Hej, jeśli dziś mi pomożecie, to gdy zostanę głową rodziny, przysłonię was.'
+“Jak znajdziecie, to kiedy zostanę głową rodu, może przymknę na was oko.”
 
-'No dawaj, człowieku. Pomóż mi!'
+“Co tak stoicie? Szybko znajdźcie sposób i dajcie mi znać.”
 
-**Wybór 1:** Przekaż Kartę Wstępu. Wybór odblokowany z 'Wytartą Kartą Wstępu'
+**Wybór 1:** Dać mu przepustkę. Dostępne, gdy masz zużytą kartę przepustki
 
-Ten facet jest dość irytujący...
+Kandydat jest dość irytujący, ale…
 
-Ale nie mamy powodu, by z nim walczyć, skoro nie wiemy, ile bitew przed nami. Zresztą nie przejawia wrogości.
+Skoro nie wiadomo, ilu jeszcze kandydatów spotkamy, nie ma po co szarpać się z kimś, kto nie jest wrogo nastawiony.
 
-Zamiast wszczynać bójkę, przekazuję mu zużytą kartę wstępu.
+Zamiast tego dałem mu zużytą już kartę przepustki.
 
-'My też znaleźliśmy coś podobnego, ale... okazało się to dość bezużyteczne.'
+“My też mamy coś podobnego… tylko że na nic się nie przydało.”
 
-'Mam nadzieję, że ta będzie lepsza. No cóż... Wymienię więc twoją kartę na moją. Wyrzuć ją albo zachowaj — jak chcesz.'
+“Oby ta była coś warta. No… skoro tak wyszło, tę dziwaczną kartę bierzcie wy i róbcie z nią, co chcecie.”
 
-'Ach, jeszcze jedno... Zabrałem ten dziwny Bolus innemu kandydatowi. Wydawał mi się podejrzany, więc... niech zajmiecie się nim wy.'
+“A od innego kandydata zgarnąłem taką pigułkę… podejrzana, nie mam jej do czego użyć… ją też weźcie.”
 
-'No, to wszystko. Hej, następnym razem nie okażę wam litości, więc uważajcie na siebie.'
+“No to na razie. Następnym razem nie odpuszczę, więc uważajcie.”
 
-**Wybór 2:** Wyeliminuj go i zabierz jego monety.
+**Wybór 2:** Pokonać go i odebrać mu monety.
 
-Właśnie gdy zamierzałem wytłumaczyć Grzesznikom, że niekoniecznie musimy walczyć...
+Chciałem wyjaśnić Grzesznikom, że nie musimy walczyć, ale…
 
-...to znaczy, czy koniecznie musimy mu pomagać?
+Czy właściwie musimy mu pomagać?
 
-Zamiast tego sugeruję więc Grzesznikom, że pewnie lepiej po prostu go skatować i zabrać jego monety. Większość Grzeszników przytakuje.
+Gdy zaproponowałem, żeby raczej go załatwić i zabrać mu monety, większość Grzeszników pokiwała głowami na zgodę.
 
-'Co-co? Serio? Chcecie ze mną walczyć? Wiecie w ogóle, kim jestem? Jestem znakomitej rodziny Shi—'
+“C-co jest? Chcecie z nami zadrzeć? Jak śmiecie, ja jestem z Rodu Shi…”
 
-Grzesznicy zaczynają go bić, nim rozmowa zdąży się jeszcze bardziej ciągnąć.
+Zanim zdążył powiedzieć coś jeszcze bardziej irytującego, Grzesznicy jak jeden mąż zamachnęli się bronią.
 
 *Walka po tym wyborze:*
 
@@ -1832,252 +1832,252 @@ na koniec tury, przy 2+ [Ładunek], zyskuje 1 [Wzrost Mocy Starcia] w następnej
 - **Aktywacja obwodów ładujących** — zadaje +5% obrażeń za każde 6 [Rozerwanie] celu (maks. 10%)
 - **Poważne przeciążenie** — Koniec tury: przy 5+ [Ładunek], zyskuje 4 [Spadek Poziomu Obrony] i 3 [Wzrost Obrażeń] w następnej turze
 
-**Wydarzenie** (piętro 1, sektor 0) — *Zrujnowane Laboratorium*
+**Wydarzenie · Więźniowie_zrywanie_kwiatów** (piętro 1, sektor 0) — *Zrujnowane Laboratorium*
 
-*Jedna wydaje jałowy jęk,  
-Druga daremnie trawi się w tęsknocie.  
-Jedna jest księżycem odbitym na wodzie,  
-Druga — obrazem kwiatu w lustrze.*
+*Jedno na próżno wzdycha,  
+jedno daremnie się trapi.  
+Jedno to księżyc w wodzie,  
+jedno to kwiat w zwierciadle.*
 
-Nad ciałami więźniów rozkwitły kwiaty.  
-Nie widzę żadnego ruchu... wygląda na to, że wszyscy nie żyją.
+Nad poległymi więźniami rozkwitły kwiaty.  
+Leżą bez ruchu, chyba już wyzionęli ducha.
 
-'Te kwiaty posiadają... wzmacniające właściwości H Corp.'  
-'Najpewniej przyniosą przewagę w nadchodzących bitwach.'
+“Te kwiaty… kryją w sobie technologię wzmocnień H Corp.”  
+“Jeśli je zabierzemy, przydadzą się w dalszych walkach.”
 
 Który kwiat zerwać?
 
 **Wybór 1:** Lotos
 
-Zrywamy kwiat lotosu.  
-Zerwany kwiat zamienia się w mały Bolus,  
-a pozostałe kwiaty rozkwitają w lustrze.
+Zerwaliśmy lotos.  
+Zerwany kwiat zmienił się w małą pigułkę,  
+a niezerwane kwiaty zakwitły w lustrze.
 
-Oby więźniowie zaznali spokoju...  
-Po oddaniu czci zmarłym ruszamy w dalszą drogę.
+Oby więźniowie zaznali spokoju…  
+Oddaliśmy im cześć i ruszyliśmy dalej.
 
-**Wybór 2:** Czerwona Lilia Pajęcza
+**Wybór 2:** Likoris
 
-Zrywamy czerwoną lilię pajęczą.  
-Zerwany kwiat zamienia się w mały Bolus,  
-a pozostałe kwiaty rozkwitają w lustrze.
+Zerwaliśmy likoris.  
+Zerwany kwiat zmienił się w małą pigułkę,  
+a niezerwane kwiaty zakwitły w lustrze.
 
-Oby więźniowie zaznali spokoju...  
-Po oddaniu czci zmarłym ruszamy w dalszą drogę.
+Oby więźniowie zaznali spokoju…  
+Oddaliśmy im cześć i ruszyliśmy dalej.
 
-**Wybór 3:** Bezimienne Ziele
+**Wybór 3:** Bezimienne ziele
 
-Zrywamy bezimienne ziele.  
-Zerwane ziele zamienia się w mały Bolus,  
-a pozostałe kwiaty rozkwitają w lustrze.
+Zerwaliśmy bezimienne ziele.  
+Zerwane ziele zmieniło się w małą pigułkę,  
+a niezerwane kwiaty zakwitły w lustrze.
 
-Oby więźniowie zaznali spokoju...  
-Po oddaniu czci zmarłym ruszamy w dalszą drogę.
+Oby więźniowie zaznali spokoju…  
+Oddaliśmy im cześć i ruszyliśmy dalej.
 
-**Wydarzenie** (piętro 1, sektor 0) — *Zrujnowane Laboratorium*
+**Wydarzenie · Pigułka_zakład** (piętro 1, sektor 0) — *Zrujnowane Laboratorium*
 
-Wchodzimy do nowego pokoju i widzimy przywiązanego więźnia obok Bolusa na stole.  
-Tam stoi kandydat, jakby czekał na czyjeś przybycie.
+Nowe pomieszczenie: związany więzień i stół, na którym leży pigułka.  
+Stoi tam jakiś kandydat, jakby na kogoś czekał.
 
-'Ah, teraz mamy dość osób, by ta specjalna gra się rozpoczęła!'
+“No i mamy komplet uczestników!”
 
-'Proszę spojrzeć na Bolus leżący na stole! Przyjrzyjcie mu się dobrze!'
+“Proszę teraz uważnie przyjrzeć się pigułce na stole!”
 
-'To Bolus, który H Corp. wciąż ma w rozwoju; nie wszedł jeszcze do sprzedaży masowej.'
+“To nowy produkt, nad którym obecnie pracuje H Corp. Jeszcze nie trafił do sprzedaży.”
 
-'Podobno po spożyciu przywraca witalność, ale... sprawdźmy, ile w tym prawdy, dobrze?'
+“Podobno dodaje człowiekowi sił witalnych… ale czy na pewno?”
 
-'Czy uważacie, że to rzeczywiście udany nowy produkt, czy... porażka?'
+“Czy ta pigułka to udany produkt o takim działaniu, czy nieudany, o zupełnie innym skutku?”
 
-'Czas postawić swoje monety! Zgadnijcie — sukces, czy porażka?'
+“Niech każdy wybierze odpowiedź i postawi monety!”
 
-'Kandydat, który odpowie dobrze, zdobywa wszystkie monety ze stawki!'
+“Kandydat, który zgadnie, zgarnia wszystkie monety z tej rundy!”
 
-**Wybór 1:** To sukces.
+**Wybór 1:** To udany produkt.
 
-*Dalej: ciąg dalszy poniżej.*
+*Dalej: Pigułka_zakład_monety_sukces (ciąg dalszy poniżej).*
 
-**Wybór 2:** To porażka.
+**Wybór 2:** To nieudany produkt.
 
-*Dalej: ciąg dalszy poniżej.*
+*Dalej: Pigułka_zakład_monety_porażka (ciąg dalszy poniżej).*
 
-**Ciąg dalszy wydarzenia** *(po wyborze „To sukces.”)*
+**Pigułka_zakład_monety_sukces — ciąg dalszy** *(po wyborze „To udany produkt.”)*
 
-Drugi kandydat stawia na 'porażkę'.
+Drugi kandydat wybrał nieudany produkt.
 
-Ile monet stawiamy?
+Ile monet postawić?
 
-**Wybór 1:** 1 moneta. Wybór odblokowany przy posiadaniu 1 monety lub więcej
+**Wybór 1:** 1 Dostępne, gdy masz co najmniej 1 monetę
 
-*Wynik 1:* Stawiamy monetę, a drugi kandydat także stawia jedną monetę.
+*Wynik 1:* Postawiłem jedną monetę, a drugi kandydat też postawił jedną.
 
-'Dobrze, zobaczmy zatem, co się stanie!'
+“A zatem ogłaszamy wynik!”
 
-Skazaniec połyka Bolus, lecz wygląda na spokojnego.  
-Gdy mija więcej czasu, kwiat rosnący z więźnia staje się coraz żywszy.
+Więzień, który połknął pigułkę ze stołu, wygląda na spokojnego.  
+Z każdą chwilą jego kwiat nabiera życia.
 
-'Cudownie! Wygląda na to, że Bolus okazał się sukcesem!'  
-'Kandydat, który postawił na sukces, zdobywa monety...'  
-'... a kandydat, który postawił na porażkę, musi oddać swoje monety!'
+“Gratulacje! Pigułka okazała się udana!”  
+“Kandydat, który wybrał udany produkt, otrzymuje monety!”  
+“Kandydata, który wybrał nieudany produkt, prosimy o oddanie monet.”
 
-*Wynik 2:* Stawiamy monetę, a drugi kandydat także stawia jedną monetę.
+*Wynik 2:* Postawiłem jedną monetę, a drugi kandydat też postawił jedną.
 
-'Dobrze, zobaczmy zatem, co się stanie!'
+“A zatem ogłaszamy wynik!”
 
-Więzień połyka Bolus i natychmiast zaczyna krzyczeć z bólu.  
-Po dzikich wybuchach i miotaniu się przez minutę traci przytomność i pada na podłogę.
+Więzień, który połknął pigułkę ze stołu, wydał z siebie krzyk bólu.  
+Po chwili stracił przytomność i osunął się na podłogę.
 
-'Ach, jaka szkoda. To była porażka.'  
-'Kandydat, który postawił na porażkę, zdobywa monety...'  
-'... a kandydat, który postawił na sukces, musi oddać swoje monety!'
+“Cóż, a więc to nieudany produkt.”  
+“Kandydat, który wybrał nieudany produkt, otrzymuje monety!”  
+“Kandydata, który wybrał udany produkt, prosimy o oddanie monet.”
 
-**Wybór 2:** 2 monety. Wybór odblokowany przy posiadaniu 2 monet lub więcej
+**Wybór 2:** 2 Dostępne, gdy masz co najmniej 2 monety
 
-*Wynik 1:* Stawiamy dwie monety, a drugi kandydat także stawia dwie monety.
+*Wynik 1:* Postawiłem dwie monety, a drugi kandydat też postawił dwie.
 
-'Dobrze, zobaczmy zatem, co się stanie!'
+“A zatem ogłaszamy wynik!”
 
-Więzień połyka Bolus, lecz wygląda na spokojnego.  
-Gdy mija więcej czasu, kwiat rosnący ze skazańca staje się coraz żywszy.
+Więzień, który połknął pigułkę ze stołu, wygląda na spokojnego.  
+Z każdą chwilą jego kwiat nabiera życia.
 
-'Cudownie! Wygląda na to, że Bolus okazał się sukcesem!'  
-'Kandydat, który postawił na sukces, zdobywa monety...'  
-'... a kandydat, który postawił na porażkę, musi oddać swoje monety!'
+“Gratulacje! Pigułka okazała się udana!”  
+“Kandydat, który wybrał udany produkt, otrzymuje monety!”  
+“Kandydata, który wybrał nieudany produkt, prosimy o oddanie monet.”
 
-*Wynik 2:* Stawiamy dwie monety, a drugi kandydat także stawia dwie monety.
+*Wynik 2:* Postawiłem dwie monety, a drugi kandydat też postawił dwie.
 
-'Dobrze, zobaczmy zatem, co się stanie!'
+“A zatem ogłaszamy wynik!”
 
-Więzień połyka Bolus i natychmiast zaczyna krzyczeć z bólu.  
-Po dzikich wybuchach i miotaniu się przez minutę traci przytomność i pada na podłogę.
+Więzień, który połknął pigułkę ze stołu, wydał z siebie krzyk bólu.  
+Po chwili stracił przytomność i osunął się na podłogę.
 
-'Ach, jaka szkoda. To była porażka.'  
-'Kandydat, który postawił na porażkę, zdobywa monety...'  
-'... a kandydat, który postawił na sukces, musi oddać swoje monety!'
+“Cóż, a więc to nieudany produkt.”  
+“Kandydat, który wybrał nieudany produkt, otrzymuje monety!”  
+“Kandydata, który wybrał udany produkt, prosimy o oddanie monet.”
 
-**Wybór 3:** 3 monety. Wybór odblokowany przy posiadaniu 3 monet lub więcej
+**Wybór 3:** 3 Dostępne, gdy masz co najmniej 3 monety
 
-*Wynik 1:* Stawiamy trzy monety, a drugi kandydat także stawia trzy monety.
+*Wynik 1:* Postawiłem trzy monety, a drugi kandydat też postawił trzy.
 
-'Dobrze, zobaczmy zatem, co się stanie!'
+“A zatem ogłaszamy wynik!”
 
-Skazaniec połyka Bolus, lecz wygląda na spokojnego.  
-Gdy mija więcej czasu, kwiat rosnący ze skazańca staje się coraz żywszy.
+Więzień, który połknął pigułkę ze stołu, wygląda na spokojnego.  
+Z każdą chwilą jego kwiat nabiera życia.
 
-'Cudownie! Wygląda na to, że Bolus okazał się sukcesem!'  
-'Kandydat, który postawił na sukces, zdobędzie monety!'  
-'A oto dodatkowa moneta za waszą śmiałość!'  
-'Kandydat, który postawił na porażkę, proszę, oddaj swoje monety!'
+“Gratulacje! Pigułka okazała się udana!”  
+“Kandydat, który wybrał udany produkt, otrzymuje monety!”  
+“A że nie bał się wyzwania, dorzucamy mu jeszcze jedną monetę!”  
+“Kandydata, który wybrał nieudany produkt, prosimy o oddanie monet.”
 
-*Wynik 2:* Stawiamy trzy monety, a drugi kandydat także stawia trzy monety.
+*Wynik 2:* Postawiłem trzy monety, a drugi kandydat też postawił trzy.
 
-'Dobrze, zobaczmy zatem, co się stanie!'
+“A zatem ogłaszamy wynik!”
 
-Więzień połyka Bolus i natychmiast zaczyna krzyczeć z bólu.  
-Po dzikich wybuchach i miotaniu się przez minutę traci przytomność i pada na podłogę.
+Więzień, który połknął pigułkę ze stołu, wydał z siebie krzyk bólu.  
+Po chwili stracił przytomność i osunął się na podłogę.
 
-'Ach, jaka szkoda. To była porażka.'  
-'Kandydat, który postawił na porażkę, zdobędzie monety!'  
-'A oto dodatkowa moneta za waszą śmiałość!'  
-'Kandydat, który postawił na sukces, proszę, oddaj swoje monety!'
+“Cóż, a więc to nieudany produkt.”  
+“Kandydat, który wybrał nieudany produkt, otrzymuje monety!”  
+“A że nie bał się wyzwania, dorzucamy mu jeszcze jedną monetę!”  
+“Kandydata, który wybrał udany produkt, prosimy o oddanie monet.”
 
-**Wybór 4:** Hazard nie jest wart ryzyka. Rezygnujemy.
+**Wybór 4:** Hazard jest niebezpieczny. Wycofać się.
 
-'Och nie... Czy ten mały hazard był dla was zbyt straszny?'
+“Ojej… Uciekać ze strachu przed taką drobnostką.”
 
-'Będzie wam niezwykle trudno poruszać się po tej grze z taką tchórzliwą duszą!'
+“Co za lękliwy kandydat, aż strach pomyśleć, co z nim dalej będzie!”
 
-Hazard zawsze niesie ryzyko.  
-Opuszczamy pokój, pozostawiając więźnia i drugiego kandydata.
+Hazard jest niebezpieczny.  
+Zostawiliśmy więźnia i kandydata i wyszliśmy z pomieszczenia.
 
-**Ciąg dalszy wydarzenia** *(po wyborze „To porażka.”)*
+**Pigułka_zakład_monety_porażka — ciąg dalszy** *(po wyborze „To nieudany produkt.”)*
 
-Drugi kandydat stawia na 'sukces'.
+Drugi kandydat wybrał udany produkt.
 
-Ile monet stawiamy?
+Ile monet postawić?
 
-**Wybór 1:** 1 moneta. Wybór odblokowany przy posiadaniu 1 monety lub więcej
+**Wybór 1:** 1 Dostępne, gdy masz co najmniej 1 monetę
 
-*Wynik 1:* Stawiamy monetę, a drugi kandydat także stawia jedną monetę.
+*Wynik 1:* Postawiłem jedną monetę, a drugi kandydat też postawił jedną.
 
-'Dobrze, zobaczmy zatem, co się stanie!'
+“A zatem ogłaszamy wynik!”
 
-Więzień połyka Bolus i natychmiast zaczyna krzyczeć z bólu.  
-Po dzikich wybuchach i miotaniu się przez minutę traci przytomność i pada na podłogę.
+Więzień, który połknął pigułkę ze stołu, wydał z siebie krzyk bólu.  
+Po chwili stracił przytomność i osunął się na podłogę.
 
-'Ach, jaka szkoda. To była porażka.'  
-'Kandydat, który postawił na porażkę, zdobywa monety...'  
-'... a kandydat, który postawił na sukces, musi oddać swoje monety!'
+“Cóż, a więc to nieudany produkt.”  
+“Kandydat, który wybrał nieudany produkt, otrzymuje monety!”  
+“Kandydata, który wybrał udany produkt, prosimy o oddanie monet.”
 
-*Wynik 2:* Stawiamy monetę, a drugi kandydat także stawia jedną monetę.
+*Wynik 2:* Postawiłem jedną monetę, a drugi kandydat też postawił jedną.
 
-'Dobrze, zobaczmy zatem, co się stanie!'
+“A zatem ogłaszamy wynik!”
 
-Więzień połyka Bolus, lecz wygląda na spokojnego.  
-Gdy mija więcej czasu, kwiat rosnący ze skazańca staje się coraz żywszy.
+Więzień, który połknął pigułkę ze stołu, wygląda na spokojnego.  
+Z każdą chwilą jego kwiat nabiera życia.
 
-'Cudownie! Wygląda na to, że Bolus okazał się sukcesem!'  
-'Kandydat, który postawił na sukces, zdobywa monety...'  
-'... a kandydat, który postawił na porażkę, musi oddać swoje monety!'
+“Gratulacje! Pigułka okazała się udana!”  
+“Kandydat, który wybrał udany produkt, otrzymuje monety!”  
+“Kandydata, który wybrał nieudany produkt, prosimy o oddanie monet.”
 
-**Wybór 2:** 2 monety. Wybór odblokowany przy posiadaniu 2 monet lub więcej
+**Wybór 2:** 2 Dostępne, gdy masz co najmniej 2 monety
 
-*Wynik 1:* Stawiamy dwie monety, a drugi kandydat także stawia dwie monety.
+*Wynik 1:* Postawiłem dwie monety, a drugi kandydat też postawił dwie.
 
-'Dobrze, zobaczmy zatem, co się stanie!'
+“A zatem ogłaszamy wynik!”
 
-Więzień połyka Bolus i natychmiast zaczyna krzyczeć z bólu.  
-Po dzikich wybuchach i miotaniu się przez minutę traci przytomność i pada na podłogę.
+Więzień, który połknął pigułkę ze stołu, wydał z siebie krzyk bólu.  
+Po chwili stracił przytomność i osunął się na podłogę.
 
-'Ach, jaka szkoda. To była porażka.'  
-'Kandydat, który postawił na porażkę, zdobywa monety...'  
-'... a kandydat, który postawił na sukces, musi oddać swoje monety!'
+“Cóż, a więc to nieudany produkt.”  
+“Kandydat, który wybrał nieudany produkt, otrzymuje monety!”  
+“Kandydata, który wybrał udany produkt, prosimy o oddanie monet.”
 
-*Wynik 2:* Stawiamy dwie monety, a drugi kandydat także stawia dwie monety.
+*Wynik 2:* Postawiłem dwie monety, a drugi kandydat też postawił dwie.
 
-'Dobrze, zobaczmy zatem, co się stanie!'
+“A zatem ogłaszamy wynik!”
 
-Więzień połyka Bolus, lecz wygląda na spokojnego.  
-Gdy mija więcej czasu, kwiat rosnący ze skazańca staje się coraz żywszy.
+Więzień, który połknął pigułkę ze stołu, wygląda na spokojnego.  
+Z każdą chwilą jego kwiat nabiera życia.
 
-'Cudownie! Wygląda na to, że Bolus okazał się sukcesem!'  
-'Kandydat, który postawił na sukces, zdobywa monety...'  
-'... a kandydat, który postawił na porażkę, musi oddać swoje monety!'
+“Gratulacje! Pigułka okazała się udana!”  
+“Kandydat, który wybrał udany produkt, otrzymuje monety!”  
+“Kandydata, który wybrał nieudany produkt, prosimy o oddanie monet.”
 
-**Wybór 3:** 3 monety. Wybór odblokowany przy posiadaniu 3 monet lub więcej
+**Wybór 3:** 3 Dostępne, gdy masz co najmniej 3 monety
 
-*Wynik 1:* Stawiamy trzy monety, a drugi kandydat także stawia trzy monety.
+*Wynik 1:* Postawiłem trzy monety, a drugi kandydat też postawił trzy.
 
-'Dobrze, zobaczmy zatem, co się stanie!'
+“A zatem ogłaszamy wynik!”
 
-Więzień połyka Bolus i natychmiast zaczyna krzyczeć z bólu.  
-Po dzikich wybuchach i miotaniu się przez minutę traci przytomność i pada na podłogę.
+Więzień, który połknął pigułkę ze stołu, wydał z siebie krzyk bólu.  
+Po chwili stracił przytomność i osunął się na podłogę.
 
-'Ach, jaka szkoda. To była porażka.'  
-'Kandydat, który postawił na porażkę, zdobędzie monety!'  
-'A oto dodatkowa moneta za waszą śmiałość!'  
-'Kandydat, który postawił na sukces, proszę, oddaj swoje monety!'
+“Cóż, a więc to nieudany produkt.”  
+“Kandydat, który wybrał nieudany produkt, otrzymuje monety!”  
+“A że nie bał się wyzwania, dorzucamy mu jeszcze jedną monetę!”  
+“Kandydata, który wybrał udany produkt, prosimy o oddanie monet.”
 
-*Wynik 2:* Stawiamy trzy monety, a drugi kandydat także stawia trzy monety.
+*Wynik 2:* Postawiłem trzy monety, a drugi kandydat też postawił trzy.
 
-'Dobrze, zobaczmy zatem, co się stanie!'
+“A zatem ogłaszamy wynik!”
 
-Skazaniec połyka Bolus, lecz wygląda na spokojnego.  
-Gdy mija więcej czasu, kwiat rosnący ze skazańca staje się coraz żywszy.
+Więzień, który połknął pigułkę ze stołu, wygląda na spokojnego.  
+Z każdą chwilą jego kwiat nabiera życia.
 
-'Cudownie! Wygląda na to, że Bolus okazał się sukcesem!'  
-'Kandydat, który postawił na sukces, zdobędzie monety!'  
-'A oto dodatkowa moneta za waszą śmiałość!'  
-'Kandydat, który postawił na porażkę, proszę, oddaj swoje monety!'
+“Gratulacje! Pigułka okazała się udana!”  
+“Kandydat, który wybrał udany produkt, otrzymuje monety!”  
+“A że nie bał się wyzwania, dorzucamy mu jeszcze jedną monetę!”  
+“Kandydata, który wybrał nieudany produkt, prosimy o oddanie monet.”
 
-**Wybór 4:** Hazard nie jest wart ryzyka. Rezygnujemy.
+**Wybór 4:** Hazard jest niebezpieczny. Wycofać się.
 
-'Och nie... Czy ten mały hazard był dla was zbyt straszny?'
+“Ojej… Uciekać ze strachu przed taką drobnostką.”
 
-'Będzie wam niezwykle trudno poruszać się po tej grze z taką tchórzliwą duszą!'
+“Co za lękliwy kandydat, aż strach pomyśleć, co z nim dalej będzie!”
 
-Hazard zawsze niesie ryzyko.  
-Opuszczamy pokój, pozostawiając więźnia i drugiego kandydata.
+Hazard jest niebezpieczny.  
+Zostawiliśmy więźnia i kandydata i wyszliśmy z pomieszczenia.
 
 **Spotkanie 8 · Walka** (piętro 1, sektor 0) — *Komnata Skazańca*
 
@@ -2354,67 +2354,67 @@ wobec celów z [Złowieszczy Talizman] zadaje +(10 - SP jednostki)% obrażeń (m
 - **Technika wysysania dusz** — na Początku tury, przy HP równym 50% lub mniej, poświęca losowego Nikczemnego Mnicha Śmiertelnego Rytu, by przywrócić HP równe (10% Maks. HP tej jednostki + 50% Maks. HP poświęconej jednostki), przywraca 25 SP i dochodzi do siebie z Przełamania (1 raz na turę)
 - **Nikczemna energia** — gdy nakłada [Złowieszczy Talizman] wrogowi, jeżeli cel już posiada [Złowieszczy Talizman], zużywa do 3 [Złowieszczy Talizman] celu i nakłada tyle samo [Spadek Poziomu Obrony] temu celowi w tej turze i następnej
 
-**Wydarzenie** (piętro 2, sektor 0) — *Pod Ziemię Grzechu*
+**Wydarzenie · Urwisko_wyzwanie** (piętro 2, sektor 0) — *Pod Ziemię Grzechu*
 
-*Żadna mądrość ani cnota nie odmieni przeszłości ani przyszłości,  
-a więzi i los czynią z bliskich obcych.*
+*Przeszłości i przyszłości nie przełamie ni mądry, ni prawy,  
+a los i przeznaczenie nie dają się spotkać nawet bliskim.*
 
-'Witajcie, kandydaci! Gratulacje, dotarliście do piwnicy!'
+“Witamy kandydatów, którzy dotarli aż do podziemi!”
 
-'Czy wiedzieliście, że tutaj na dole jest o wiele więcej okazji, by zebrać te monety, których wszyscy pragniecie?'
+“Czy wiedzieliście, że tutaj okazji do zbierania monet jest znacznie więcej niż na powierzchni?”
 
-'Właściwie jest ich tak dużo, że... jedna czeka tuż pod waszymi stopami, w tej dziurze!'
+“Na przykład… właśnie teraz monety są ukryte również pod tym miejscem.”
 
-'Kto odważy się zejść w ciemność, by zdobyć monety?!'
+“Który kandydat zejdzie w czyhające tam niebezpieczeństwo i zdobędzie monety?!”
 
-Dziura prowadzi w głąb czarnego jak smoła mroku ruin. Nie musimy tam schodzić, by wiedzieć, że to pewnie dość ryzykowna wyprawa.
+Głęboka, ciemna otchłań w ruinach już na pierwszy rzut oka wygląda groźnie.
 
-Potrzebujemy monet, ale... to może być zbyt wielkie ryzyko. A gdybyśmy odnieśli obrażenia albo, co gorsza, zginęli?
+Monety są nam potrzebne, ale jeden fałszywy krok i można odnieść ciężkie rany albo zginąć.
 
-Co robimy?
+Co robić?
 
-**Wybór 1:** Skaczemy w dół.
+**Wybór 1:** Podjąć wyzwanie.
 
-*Dalej: ciąg dalszy poniżej.*
+*Dalej: Urwisko_wyzwanie (ciąg dalszy poniżej).*
 
-**Wybór 2:** Nie skaczemy.
+**Wybór 2:** Nie podejmować wyzwania.
 
-Zbieranie monet jest ważne, lecz nie chcę tak wcześnie w grze ryzykować życiami Grzeszników na darmo. Zmiennych po prostu jest za dużo.  
-Postanawiamy iść dalej, nie schodząc do dziury.
+Monety są ważne, ale żeby już teraz szafować życiem Grzeszników, jest tu za dużo niewiadomych.  
+Tym razem postanowiliśmy odpuścić.
 
-**Ciąg dalszy wydarzenia** *(po wyborze „Skaczemy w dół.”)*
+**Urwisko_wyzwanie — ciąg dalszy** *(po wyborze „Podjąć wyzwanie.”)*
 
-Żeby być drugim, nie wolno nam zmarnować ani jednej monety.  
-Wygląda to niebezpiecznie, ale... trzeba zaryzykować.
+Żeby zająć drugie miejsce, nie możemy lekceważyć ani jednej monety.  
+To niebezpieczne, ale… trzeba spróbować.
 
-*Wybór:* Kto zdoła zejść i wrócić cało?
+*Wybór:* Który Grzesznik zejdzie na dół i wróci cały?
 
-*Sukces:* Grzesznik wyprzedza inne rody i zaczyna szybko schodzić w dół.
+*Sukces:* Grzesznik, wyprzedzając inne klany, błyskawicznie schodzi w dół.
 
-'O, zmagacze wystartowali!'  
-'Sprawdźmy, któremu z nich uda się zdobyć monety!'
+“No i śmiałkowie wyruszyli!”  
+“Kto pierwszy zdobędzie monety?!”
 
-Z ciemności dobiegają gwarne odgłosy.  
-Potem coś dużego się wali; słychać już tylko krzyki zawodników.
+Spod ciemnego rumowiska wciąż dobiegał hałas.  
+Aż nagle rozległ się łoskot czegoś walącego się, a wraz z nim krzyki.
 
-Czy... coś tam poszło nie tak?  
-Zaledwie poczynam się martwić, Grzesznik wychodzi z dziury samotnie.  
-Pozostali kandydaci nie dali rady.  
-Bierzemy monety, które Grzesznik zdołał podnieść w dziurze, i ruszamy dalej.
+Czyżby… coś poszło nie tak?  
+Gdy zaczynałem się martwić, z rumowiska wyłania się Grzesznik, sam.  
+Pozostali śmiałkowie chyba nie wrócili cali.  
+Zabraliśmy monety przyniesione przez Grzesznika i ruszyliśmy dalej.
 
-*Porażka:* Grzesznik wyprzedza inne rody i zaczyna szybko schodzić w dół.
+*Porażka:* Grzesznik, wyprzedzając inne klany, błyskawicznie schodzi w dół.
 
-'O, zmagacze wystartowali!'  
-'Sprawdźmy, któremu z nich uda się zdobyć monety!'
+“No i śmiałkowie wyruszyli!”  
+“Kto pierwszy zdobędzie monety?!”
 
-Z ciemności dobiegają gwarne odgłosy.  
-Potem coś dużego się wali; słychać już tylko krzyki zawodników.
+Spod ciemnego rumowiska wciąż dobiegał hałas.  
+Aż nagle rozległ się łoskot czegoś walącego się, a wraz z nim krzyki.
 
-Czy... coś tam poszło nie tak?  
-Zaledwie poczynam się martwić, z dziury wychodzi samotny kandydat.  
-Grzesznik nie wrócił...  
-Musimy znaleźć jego szczątki i przekręcić zegar...  
-... Pospiesznie schodzimy więc w dół, by odnaleźć ciało Grzesznika.
+Czyżby… coś poszło nie tak?  
+Gdy zaczynałem się martwić, z rumowiska wyłania się inny śmiałek, sam.  
+Grzesznikowi chyba nie udało się wrócić.  
+Żeby zabrać ciało i nakręcić zegar…  
+pospieszyliśmy z resztą Grzeszników w dół, śladem Grzesznika.
 
 **Spotkanie 11 · Walka z Anomalią** (piętro 2, sektor 0) — *Pod Ziemię Grzechu*
 
@@ -2607,25 +2607,25 @@ Musimy znaleźć jego szczątki i przekręcić zegar...
 
 *Opis przy wcześniejszym spotkaniu: Peccatulum Gulae, Peccatulum Gulae?, Peccatulum Superbiae, Peccatulum Superbiae?.*
 
-**Wydarzenie** (piętro 2, sektor 0) — *Zeszlifowana Góra Serca*
+**Wydarzenie · Skazaniec_tortury** (piętro 2, sektor 0) — *Zeszlifowana Góra Serca*
 
-Wchodzimy do pokoju i widzimy przykutego do ściany skazańca z Hongyuan.  
-Przed nim leży mnóstwo karzącej broni, jak bicz czy pałki.
+W pomieszczeniu jest związany skazaniec.  
+Przed nim rozłożono mnóstwo narzędzi: bicze, pałki i tym podobne.
 
-'Człowiek siedzący przed wami to więzień H Corp. To skazaniec, który popełnił ciężką zbrodnię.'  
-'Ukarzcie skazańca, kandydaci, a nagrodzimy was monetami!'
+“Osoba związana przed wami to skazaniec, który popełnił w H Corp. bardzo ciężką zbrodnię.”  
+“Kandydat, który wymierzy mu karę, otrzyma monety!”
 
-Co robimy?
+Co robić?
 
-**Wybór 1:** Karamy skazańca.
+**Wybór 1:** Wymierzyć karę.
 
-*Dalej: ciąg dalszy poniżej.*
+*Dalej: Skazaniec_kara_runda_1 (ciąg dalszy poniżej).*
 
-**Wybór 2:** Nie będziemy go karać. Odmawiamy gry według ich zasad.
+**Wybór 2:** Nie mogę go ukarać. Wywrócić stolik.
 
-Więzień już teraz zdaje się tonąć w wielkim bólu — skutek uboczny jakiegoś eksperymentu.  
-Owszem, podobno jest jednym z Grzeszników, ale... nie sądzę, byśmy mieli i powód, i prawo go karać...  
-Po krótkiej naradzie z Grzesznikami postanawiam położyć kres jego cierpieniu.
+Więzień najwyraźniej i tak cierpi katusze po jakimś eksperymencie.  
+Niby to skazaniec, ale nie mamy ani prawa, ani powodu, żeby go karać…  
+Po naradzie z Grzesznikami postanowiłem uwolnić go od cierpienia.
 
 *Walka po tym wyborze:*
 
@@ -2633,97 +2633,96 @@ Po krótkiej naradzie z Grzesznikami postanawiam położyć kres jego cierpieniu
 
 *Opis przy wcześniejszym spotkaniu: Przebity Nieudany Twór, Rozkwitły Nieudany Twór, Splątany Nieudany Twór.*
 
-**Ciąg dalszy wydarzenia** *(po wyborze „Karamy skazańca.”)*
+**Skazaniec_kara_runda_1 — ciąg dalszy** *(po wyborze „Wymierzyć karę.”)*
 
-Musimy zgromadzić tyle monet, ile się da, bez względu na cenę.  
-Przykro mi z powodu więźnia, ale...  
-... proszę Grzeszników, by i tak go ukarali.
+Musimy zebrać choć trochę więcej monet.  
+Przykro mi z powodu więźnia, ale…  
+postanowiłem poprosić Grzesznika o wymierzenie kary.
 
-*Wybór:* Któremu Grzesznikowi powierzyć wymierzenie kary?
-
-*Sukces:* Grzesznik zamachuje się bronią z całej siły.  
-Niektórzy Grzesznicy zatykają uszy, by nie słyszeć jęków więźnia.
-
-'Cudownie!'  
-'To dopiero nazywam karą! Proszę o dodatkową monetę!'
-
-Podnosimy monetę, ale...  
-Grzesznik wcale nie wygląda na zadowolonego.
-
-'Nawet gdy ów człowiek zawinił, to... tym nie jest sprawiedliwość.'  
-'... Też tak. Czuję się paskudnie.
-
-*Dalej: ciąg dalszy poniżej.*
-
-*Porażka:* Grzesznik macha bronią, lecz wprost nie potrafi włożyć w nią siły.  
-Grzesznik odkłada broń, nie chcąc dalej karać Grzesznika. W nagrodę dostajemy drobny garść monet.
-
-Przyjęliśmy ją, ale...  
-Grzesznik wcale nie wygląda na zadowolonego.
-
-'Nawet gdy ów człowiek zawinił, to... tym nie jest sprawiedliwość.'  
-'... Też tak. Czuję się paskudnie.
-
-*Dalej: ciąg dalszy poniżej.*
-
-**Ciąg dalszy wydarzenia** *(po sukcesie)*
-
-'Oho, ale tu się nie kończy!'  
-'Ten więzień popełnił baaardzo poważne zbrodnie! Zasłużył na więcej kary, na dużo więcej!'  
-'Gotowi?'
-
-*Wybór:* Któremu Grzesznikowi powierzyć wymierzenie kary?
+*Wybór:* Któremu Grzesznikowi powierzyć karę?
 
 *Sukces:* Grzesznik zamachuje się bronią z całej siły.  
-Niektórzy Grzesznicy zatykają uszy, by nie słyszeć jęków więźnia.
+Na dźwięk jęków więźnia kilku Grzeszników z udręką zatyka uszy.
 
-'Cudownie!'  
-'To dopiero nazywam karą! Proszę o dodatkową monetę!'
+“Wspaniale!”  
+“Kara wymierzona należycie, więc należy się dodatkowa moneta, prawda?”
 
-Podnosimy monetę, ale...  
-Grzesznik wcale nie wygląda na zadowolonego.
+Monety dostaliśmy, ale…  
+Grzesznik, który wymierzył karę, nie ma najlepszej miny.
 
-'Przestań... przestań, błagam. Nie chcę dłużej przebywać w tym pokoju ani chwili.'  
-'Ta żołdra, co patrzą na nas z góry... jakbym się z nimi zetknął na drodze, zmłócę ich na śmierć.'
+“Choćby i złoczyńca to był, rzecz to… niegodziwa, zaiste.”  
+“…Zgadzam się. Aż mnie zemdliło.”
 
-Grzesznik osuwa się na ziemię. Już się nie rusza.  
-... Ruszajmy w inną izbę.
+*Dalej: Skazaniec_kara_runda_2 (ciąg dalszy poniżej).*
 
-*Porażka:* Grzesznik macha bronią, lecz wprost nie potrafi włożyć w nią siły.  
-Grzesznik odkłada broń, nie chcąc dalej karać Grzesznika. W nagrodę dostajemy drobny garść monet.
+*Porażka:* Grzesznik kilka razy niezdarnie macha bronią i staje.  
+Najwyraźniej nie chce ciągnąć tego dalej i odkłada broń; dostajemy za to garstkę monet.
 
-Podnosimy monetę, ale...  
-Grzesznik wcale nie wygląda na zadowolonego.
+Monety dostaliśmy, ale…  
+Grzesznik, który wymierzył karę, nie ma najlepszej miny.
 
-'Przestań... przestań, błagam. Nie chcę dłużej przebywać w tym pokoju ani chwili.'  
-'Ta żołdra, co patrzą na nas z góry... jakbym się z nimi zetknął na drodze, zmłócę ich na śmierć.'
+“Choćby i złoczyńca to był, rzecz to… niegodziwa, zaiste.”  
+“…Zgadzam się. Aż mnie zemdliło.”
 
-Więzień osuwa się na ziemię. Już się nie rusza.  
-... Ruszajmy w inną izbę.
+*Dalej: Skazaniec_kara_runda_2 (ciąg dalszy poniżej).*
 
-**Wydarzenie** (piętro 2, sektor 0) — *Z Zatopionej Nadziei*
+**Skazaniec_kara_runda_2 — ciąg dalszy** *(po sukcesie)*
 
-Wchodzimy do nowego pokoju ze zbiorem słoików w jego centrum.  
-Chyba to słoiki, których Xue Pan nie zdążył użyć?
+“Na tym nie koniec!”  
+“Wina tego więźnia jest tak ciężka, że zasługuje na surowszą karę!”  
+“Gotowi?”
 
-Zauważam, że jeden ze słoików jest uchylony.  
-Słychać z niego jakiś dźwięk...
+*Wybór:* Któremu Grzesznikowi powierzyć karę?
 
-Może ktoś jest w nim uwięziony, lecz...  
-...nie wiem, czy dobrym pomysłem jest grzebać przy tych rzeczach.
+*Sukces:* Grzesznik zamachuje się bronią z całej siły.  
+Na dźwięk jęków więźnia kilku Grzeszników z udręką zatyka uszy.
 
-Co robimy?
+“Wspaniale!”  
+“Kara wymierzona należycie, więc należy się dodatkowa moneta, prawda?”
 
-**Wybór 1:** Zaglądamy do słoika.
+Monety dostaliśmy, ale…  
+Grzesznik, który wymierzył karę, nie ma najlepszej miny.
 
-*Dalej: ciąg dalszy poniżej.*
+“Dość… dość już, proszę cię. Nie chcę tu bawić ani chwili dłużej.”  
+“Jak spotkam na ulicy tych drani, co tam na górze siedzą… będę ich tłukł, aż zdechną.”
 
-**Wybór 2:** Rozbijamy słoik.
+Więzień pada i już się nie rusza.  
+…Chodźmy do innego pokoju.
 
-Otwieranie i przeglądanie tych podejrzanych słoików to niepotrzebne ryzyko.  
-Pozostawienie ich tutaj zagrozi nie tylko nam, lecz... także każdemu, kto się z nimi zetknie.
+*Porażka:* Grzesznik kilka razy niezdarnie macha bronią i staje.  
+Najwyraźniej nie chce ciągnąć tego dalej i odkłada broń; dostajemy za to garstkę monet.
 
-Po chwili namysłu postanawiamy rozbić wszystkie słoiki w tym pokoju.
+Monety dostaliśmy, ale…  
+Grzesznik, który wymierzył karę, nie ma najlepszej miny.
+
+“Dość… dość już, proszę cię. Nie chcę tu bawić ani chwili dłużej.”  
+“Jak spotkam na ulicy tych drani, co tam na górze siedzą… będę ich tłukł, aż zdechną.”
+
+Więzień pada i już się nie rusza.  
+…Chodźmy do innego pokoju.
+
+**Wydarzenie · Dzban_zajrzeć_rozbić** (piętro 2, sektor 0) — *Z Zatopionej Nadziei*
+
+Na środku pomieszczenia zgromadzono dzbany.  
+Czyżby to te, których Xue Pan nie zdążył użyć?
+
+Szczególnie rzuca się w oczy jeden, z otwartą pokrywą.  
+Chyba coś z niego dobiega.
+
+Może ktoś jest w nim uwięziony.  
+Ale to nie wygląda na coś, czego warto dotykać bez namysłu.
+
+Co robić?
+
+**Wybór 1:** Zajrzeć do dzbana.
+
+*Dalej: Dzban_zajrzeć (ciąg dalszy poniżej).*
+
+**Wybór 2:** Rozbić dzban.
+
+Zaglądanie do podejrzanego dzbana jest niebezpieczne.  
+Może zaszkodzić nie tylko nam… ale i wszystkim w pobliżu.  
+Po namyśle postanowiliśmy rozbić wszystkie dzbany.
 
 *Walka po tym wyborze:*
 
@@ -2731,41 +2730,41 @@ Po chwili namysłu postanawiamy rozbić wszystkie słoiki w tym pokoju.
 
 *Opis przy wcześniejszym spotkaniu: Potwór z Dzbana z Talizmanem, Potwór z Przybitego Dzbana, Potwór ze Spętanego Dzbana, Potwór z Dzbana Samotności, Co Pożerał i Był Pożerany.*
 
-**Ciąg dalszy wydarzenia** *(po wyborze „Zaglądamy do słoika.”)*
+**Dzban_zajrzeć — ciąg dalszy** *(po wyborze „Zajrzeć do dzbana.”)*
 
-Ostrożnie podchodzimy, by przyjrzeć się wnętrzu naczynia...  
-Przez otwór sączy się silna, złowroga energia.  
-Im bliżej podchodzimy, tym głośniejszy staje się dziwaczny trzask wpełzający z głębi naczynia.
+Gdy ostrożnie podchodzimy, żeby zajrzeć do dzbana…  
+spod uchylonej pokrywy sączy się złowroga aura.  
+Im bliżej, tym głośniej z głębi dzbana wypełza dziwny dźwięk.
 
-*Wybór:* Kto zajrzy do naczynia?
+*Wybór:* Kto zajrzy do dzbana?
 
-*Sukces:* Grzesznik zagląda do naczynia.
+*Sukces:* Grzesznik zagląda do dzbana.
 
-'…!'  
-'…….'  
-'…?'
+“…!”  
+“…”  
+“…?”
 
-Grzesznik zaczyna paprocić niezrozumiałe dźwięki.  
-Chyba dobrze, że w naczyniu nie ma nikogo uwięzionego, ale...  
-... cokolwiek to jest, patrzenie na to zbyt długo jest wyraźnie niebezpieczne.
+Patrząc w dzban, Grzesznik zaczyna wydawać niezrozumiałe dźwięki.  
+Na szczęście w środku chyba nikt nie jest uwięziony, ale…  
+przyszło mi do głowy, że dalsze patrzenie może być niebezpieczne.
 
-Z pewnym wysiłkiem zdołamy oderwać Grzesznika od naczynia.  
-W dłoni Grzesznika jakimś cudem znalazł się stary, podarty zwój.  
-Może przyda się w nadchodzących bitwach, więc postanawiam go zabrać.
+Ledwo odciągnęliśmy Grzesznika, który nie przestawał wpatrywać się w dzban.  
+W dłoni odciągniętego Grzesznika nie wiadomo kiedy znalazł się stary zwój.  
+Może przydać się w nadchodzących pojedynkach, więc postanowiliśmy go zabrać.
 
-*Porażka:* Grzesznik zagląda do naczynia.
+*Porażka:* Grzesznik zagląda do dzbana.
 
-'!?#*$!'  
-'…*!&@^?!'  
-'@%#&…'
+“?!#*$!”  
+“…*!&@^?!”  
+“@%#&…”
 
-Grzesznik zaczyna paprocić niezrozumiałe dźwięki.  
-Chyba dobrze, że w naczyniu nie ma nikogo uwięzionego, ale...  
-... cokolwiek to jest, patrzenie na to zbyt długo jest wyraźnie niebezpieczne.
+Patrząc w dzban, Grzesznik zaczyna wydawać niezrozumiałe dźwięki.  
+Na szczęście w środku chyba nikt nie jest uwięziony, ale…  
+przyszło mi do głowy, że dalsze patrzenie może być niebezpieczne.
 
-Z niemałym trudem zdołamy powstrzymać Grzesznika przed wpełzaniem do naczynia.  
-W dłoni Grzesznika jakimś cudem znalazł się stary, podarty zwój.  
-Może przyda się w nadchodzących bitwach, więc postanawiam go zabrać.
+Ledwo odciągnęliśmy Grzesznika, który próbował wejść do dzbana.  
+W dłoni odciągniętego Grzesznika nie wiadomo kiedy znalazł się stary zwój.  
+Może przydać się w nadchodzących pojedynkach, więc postanowiliśmy go zabrać.
 
 **Spotkanie 16 · Walka** (piętro 2, sektor 0) — *Z Zatopionej Nadziei*
 
@@ -3248,27 +3247,27 @@ jeżeli cel ma [Pióro z Gałką Oczową], dodatkowo przywraca HP równe (liczba
 | ---: | -------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | obrona: blok |         10 |        +15 |      1 |    1 |
 
-**Wydarzenie** (piętro 2, sektor 0) — *Gromowy Krzyk*
+**Wydarzenie · Time_attack_manekiny_walka** (piętro 2, sektor 0) — *Gromowy Krzyk*
 
-*Ura jest cyklem odwetowym o nieskończonym ciężarze,  
-każde spotkanie i ponowne zjednanie niezmiennym losem;  
-toteż karma poprzedniego życia mierzy pobyt w świecie przed ostatnim lotem.*
+*Uraza odpłacana urazą nie ma końca i ciąży,  
+rozstania i spotkania z góry przesądził los,  
+a długość życia to karma z poprzedniego wcielenia.*
 
-*Bogactwo u schyłku życia to fortuna najrzadsza;  
-którzy to pojęli, opuszczają dom dla świątyń,  
-a którzy się jej skusili, czas swój trawią na próżno.*
+*Bogactwo na starość to rzadki łut szczęścia;  
+oświeceni porzucają dom dla klasztoru,  
+a zwiedzeni na próżno trwonią życie.*
 
-*Ptaszki najedzone ziarnem fruną z powrotem do lasu;  
-pole białego śniegu pozostaje czyste, ani śladu stopy nie zmaże jego nieskazitelności.*
+*Ptaki, wydziobawszy ziarno, odleciały do lasu,  
+a pole pod białym śniegiem lśni czyste, bez jednego śladu.*
 
-'Widzę kandydata, który przed chwilą stracił kupę monet!'  
-'Ktoś z publiczności chce dać wam szansę na odwrot!'  
-'No cóż... Wygląda na to, że trzeba wysłać wam drewniane laleczki, by odzyskać stracone monety!'
+“Widzę kandydata, któremu żal utraconych monet?”  
+“Widzowie chcą dać mu szansę!”  
+“W takim razie… chyba musimy przysłać wam drewniane manekiny, za które można zdobyć monety?”
 
-**Wybór 1:** Podejmujemy walkę.
+**Wybór 1:** Podjąć walkę.
 
-Musimy odzyskać stracone monety. Podejmijmy walkę z drewnianymi laleczkami.  
-Grzesznicy i ja jesteśmy zgodni.
+Żeby odrobić straty, trzeba tu podjąć wyzwanie.  
+Uzgodniłem z Grzesznikami, że pokonamy wszystkie manekiny.
 
 *Walka po tym wyborze:*
 
@@ -3276,9 +3275,9 @@ Grzesznicy i ja jesteśmy zgodni.
 
 *Opis przy wcześniejszym spotkaniu: Obandażowany drewniany manekin, Kolczasty drewniany manekin.*
 
-**Wybór 2:** Nie podejmujemy walki.
+**Wybór 2:** Nie podejmować walki.
 
-W tym momencie odpoczynek jest nam ważniejszy niż monety.
+Tu chyba ważniejszy od monet jest odpoczynek.
 
 **Spotkanie 22 · Walka** (piętro 2, sektor 0) — *Gromowy Krzyk*
 
@@ -3397,67 +3396,68 @@ Początek Tury: zyskaj 4 [Wzrost Obrażeń] i 2 [Wrażliwość]
 wobec celów z [Złowieszczy Talizman] zadaje +(10 - SP jednostki)% obrażeń (maks. 50%, min. 0%)
 - **Technika wysysania dusz** — na Początku tury, przy HP równym 50% lub mniej, poświęca losowego Nikczemnego Mnicha Śmiertelnego Rytu, by przywrócić HP równe (10% Maks. HP tej jednostki + 50% Maks. HP poświęconej jednostki), przywraca 25 SP i dochodzi do siebie z Przełamania (1 raz na turę)
 
-**Wydarzenie** (piętro 2, sektor 0) — *Płonące Pragnienie*
+**Wydarzenie · Strach_wytrzymać_zakład** (piętro 2, sektor 0) — *Płonące Pragnienie*
 
-*Strumienie czerwienią się od opadłych płatków,  
-a niewypowiedziany smutek staje się ogromnym, niezliczonym systemem korzeni;  
-toteż nierozwiązana uraza winą obarcza jedynie wiosenny wietrzyk.*
+*Opadłe płatki czerwienią płyną z nurtem,  
+niewypowiedziany smutek zapuszcza tysiące korzeni,  
+a niespełniona uraza wini wiosenny wiatr.*
 
-W pokoju stoją dwa wielkie słoiki, a nad nimi wiszą dwie tajemnicze przyrządy.  
-Ledwie zbliżamy się do słoików, z głośników rozbrzmiewa donośny głos prowadzącego.
+Nad dwoma ogromnymi dzbanami zamontowano jakieś nieznane urządzenia.  
+Gdy podchodzimy bliżej, z głośników rozlega się donośny głos prowadzącego.
 
-'Kolejna okazja, by zdobyć monety!'  
-'Warunki są proste: pozostajcie w słoikach tak długo, jak zdołacie.'  
-'Jeśli wyślecie członka rodu, którego trudno speszyć, monety same wpadną wam w ręce! Łatwe, prawda?'
+“Oto kolejna okazja, by zdobyć monety!”  
+“Warunek jest prosty. Wystarczy długo wytrzymać w dzbanie.”  
+“Jeśli wyślecie członka klanu, który dobrze znosi strach… monety same wpadną wam w ręce!”
 
-**Wybór 1:** Wybieramy Grzesznika.
+**Wybór 1:** Wybrać Grzesznika.
 
-*Dalej: ciąg dalszy poniżej.*
+*Dalej: Strach_wytrzymać (ciąg dalszy poniżej).*
 
-**Ciąg dalszy wydarzenia** *(po wyborze „Wybieramy Grzesznika.”)*
+**Strach_wytrzymać — ciąg dalszy** *(po wyborze „Wybrać Grzesznika.”)*
 
-*Wybór:* Kto najlepiej znosi trwogę?
+*Wybór:* Kto najlepiej zniesie strach?
 
-*Sukces:* Grzesznik i członkowie rodów innych kandydatów wpełzają do naczyń.  
-Urządzenie się uruchamia, a z niego do naczyń sypią się wszelakie pełzające robactwo.  
-Grzesznik mimo grozy zdołał wytrwać w środku...  
-... lecz pozostali wyskakują z naczyń z krzykiem.
+*Sukces:* Do dzbanów weszli członkowie klanów kilku kandydatów, w tym Grzesznik.  
+Po chwili urządzenia ruszyły i do dzbanów posypało się wijące się robactwo.  
+Grzesznikowi udało się przemóc obrzydzenie i wytrwać do końca…  
+ale pozostali z krzykiem uciekli z dzbanów.
 
-'Cieszę się, że nasza droga widownia dobrze się bawiła.'  
-'No cóż... szkoda, lecz monety trafią tylko do odważnych, którzy wytrwali w naczyniu!'
+“Cieszymy się, że widzowie dobrze się bawią.”  
+“A zatem… niestety monety otrzymuje tylko ten, kto dzielnie wytrwał!”
 
-Monety spadają przy głośniku.  
-Niebawem i Grzesznik wydostaje się z naczynia z miną, której nie sposób opisać w kategoriach pozytywnych.
+Od strony głośnika spadło kilka monet.  
+Po chwili z dzbana wyłania się także Grzesznik, z nietęgą miną.
 
-*Porażka:* Grzesznik i członkowie rodów innych kandydatów wpełzają do naczyń.  
-Urządzenie się uruchamia, a z niego do naczyń sypią się wszelakie pełzające robactwo.  
-Grzesznik wywala się z naczynia, nie znosząc wrażenia pełzających owadów.
+*Porażka:* Do dzbanów weszli członkowie klanów kilku kandydatów, w tym Grzesznik.  
+Po chwili urządzenia ruszyły i do dzbanów posypało się wijące się robactwo.  
+Grzesznik nie wytrzymuje obrzydzenia i ucieka z dzbana.
 
-'Cieszę się, że nasza droga widownia dobrze się bawiła.'  
-'No cóż... szkoda, lecz monety trafią tylko do odważnych, którzy wytrwali w naczyniu!'
+“Cieszymy się, że widzowie dobrze się bawią.”  
+“A zatem… niestety monety otrzymuje tylko ten, kto dzielnie wytrwał!”
 
-Monety spadają przy głośniku, lecz podnosi je inny kandydat.
+Monety, które spadły od strony głośnika, zabrał inny kandydat.
 
-**Wydarzenie** (piętro 2, sektor 0) — *Płonące Pragnienie*
+**Wydarzenie · Czerwona_przepustka_użycie** (piętro 2, sektor 0) — *Płonące Pragnienie*
 
-*Wiosenny sen rozprasza się jak chmury na wietrze,  
-a opadłe płatki odpływają na strumieniu;  
-toteż każdemu synowi i córce zadajemy pytanie:  
-czemu szukać i błądzić za tak daremnym cierpieniem?*
+*Wiosenny sen rozwiewa się z obłokami,  
+rozsypane płatki odpływają z nurtem;  
+wszystkim synom i córkom zostawiam pytanie:  
+po cóż szukać daremnych trosk?*
 
-W tym pokoju stoi inny kandydat.  
-W momencie, gdy przekraczamy próg, drzwi zatraskują się za nami, a z głośników znów rozbrzmiewa donośny głos prowadzącego.
+W pomieszczeniu był inny kandydat.  
+W tej samej chwili pomieszczenie się zamknęło i rozległ się głos prowadzącego.
 
-'Pokonajcie przeciwnego kandydata, a czekać będzie na was szansa odnalezienia nowej drogi z *jeszcze lepszymi* okazjami!'
+“Kandydat, który pokona przeciwnika, dostanie szansę przejścia do pokoju z wyjątkową okazją!”
 
-'Lecz... nie chcemy, by ta walka była nudnawa, prawda? Dodajmy zmiennych.'
+“Ale… zwykła walka niewiele by się różniła od walki na zewnątrz, prawda?”
 
-Z ciężkim stukotem z podłoża zaczyna sączyć się podejrzany dym. Grzesznicy, którzy go natchnęli, zaczynają głośno kaszleć.  
-...To nie może skończyć się dobrze.
+Rozległ się łoskot i z podłogi zaczął sączyć się podejrzany dym.  
+Grzesznikom, którzy go wdychali, stężały twarze, tu i ówdzie rozległ się kaszel.  
+…Robi się niebezpiecznie.
 
-**Wybór 1:** Podejmujemy walkę.
+**Wybór 1:** Podjąć walkę.
 
-Pokonajmy wrogów szybko, nim Grzesznicy poniosą zbyt ciężkie straty.
+Postanowiliśmy szybko rozprawić się z wrogami i wyjść, zanim Grzesznicy odniosą poważne obrażenia.
 
 *Walka po tym wyborze:*
 
@@ -3515,100 +3515,100 @@ na koniec tury, przy 2+ [Ładunek], zyskuje 1 [Wzrost Mocy Starcia] w następnej
 - **Aktywacja obwodów ładujących** — zadaje +5% obrażeń za każde 6 [Rozerwanie] celu (maks. 10%)
 - **Przeciążenie** — Koniec tury: przy 3+ [Ładunek], zyskuje 3 [Spadek Poziomu Obrony] i 1 [Wzrost Obrażeń] w następnej turze
 
-**Wybór 2:** Użyj Karty Wstępu, by otworzyć drzwi i wyjść. Wybór odblokowany z 'Czerwoną Kartą Wstępu'
+**Wybór 2:** Otworzyć drzwi przepustką i wyjść. Dostępne z czerwoną kartą przepustki
 
-To nie jest dobry moment na walkę z innym kandydatem.
+Walka z innym kandydatem w tym miejscu to ryzykowny wybór.
 
-Gdy głowimy się, czy istnieje jakieś wyjście, dostrzegamy zamek z czytnikiem kart.  
-Hej, może możemy użyć karty wstępu, którą dał nam kandydat spotkany wcześniej.  
-Na wszelki wypadek przykładam kartę do czytnika.
+Gdy zastanawiałem się, czy nie ma innego wyjścia, zauważyłem zamek.  
+Może da się tam użyć karty przepustki od tamtego kandydata?  
+Na wszelki wypadek przyłożyłem kartę.
 
-*Wejście zatwierdzone.*
+Autoryzacja zakończona.
 
-Drzwi otwierają się z piknięciem.  
-Gdy tylko drzwi się otwierają, wymykamy się z pokoju razem z Grzesznikami...  
-... i oddalamy, nim drugi kandydat nas spostrzeże.
+Rozległo się piknięcie i zamknięte drzwi się otworzyły.  
+Gdy tylko stanęły otworem, wymknęliśmy się z Grzesznikami z pomieszczenia…  
+Drugi kandydat chyba nas nie zauważył, bo nigdzie go nie było widać.
 
-**Wydarzenie** (piętro 2, sektor 0) — *Płonące Pragnienie*
+**Wydarzenie · Ród_artefakt_zdobycie** (piętro 2, sektor 0) — *Płonące Pragnienie*
 
-'Cóż, jakimkolwiek sposobem dotarliście do tego pokoju... należą się gratulacje!'  
-'Jako nagroda za odnalezienie tej tajnej komnaty... proszę zabrać pomocny artefakt! Tylko jeden, jasne.`  
-`Co więcej... niektóre artefakty mogą być niedostępne dla tych, którzy nie mają dość monet!'  
-'Proszę wybierać rozważnie. To bezcenne artefakty wielkich rodów.'
+“Jakkolwiek tu dotarliście… gratulacje!”  
+“W nagrodę za odnalezienie tego ukrytego pokoju… możecie zabrać stąd jeden artefakt, który pomoże wam w próbie na głowę rodu.”  
+“Ale uwaga… jeśli macie mało monet, niektórych artefaktów nie da się wybrać!”  
+“To cenne artefakty ofiarowane przez rody, wybierajcie więc rozważnie.”
 
-Który wybieramy?
+Który artefakt wybrać?
 
-**Wybór 1:** Artefakt rodziny Shi
+**Wybór 1:** Artefakt Rodu Shi
 
-*Wynik 1:* Otwieram skrzynię skrajnie po lewej.  
-W środku topór — ten sam, którym posługują się ludzie rodziny Shi.
+*Wynik 1:* Otworzyłem skrzynię stojącą najbardziej na lewo.  
+W środku jest topór, jakiego używali ludzie z Rodu Shi.
 
-O ile pamiętam, ten topór zdołuje się naładować i wywołać potężne fale...  
-Przyda się Grzesznikom.
+Topór, który po naładowaniu wywołuje potężną falę… o ile dobrze pamiętam.  
+Grzesznikom na pewno się przyda.
 
-Bierzemy artefakt i opuszczamy pokój.
+Zabraliśmy artefakt i wyszliśmy z pokoju.
 
-*Wynik 2:* Otwieram skrzynię skrajnie po lewej.  
-W środku topór — ten sam, którym posługują się ludzie rodziny Shi.
+*Wynik 2:* Otworzyłem skrzynię stojącą najbardziej na lewo.  
+W środku jest topór, jakiego używali ludzie z Rodu Shi.
 
-O ile pamiętam, ten topór zdołuje się naładować i wywołać potężne fale...  
-Przyda się Grzesznikom.
+Topór, który po naładowaniu wywołuje potężną falę… o ile dobrze pamiętam.  
+Grzesznikom na pewno się przyda.
 
-Bierzemy artefakt i opuszczamy pokój.
+Zabraliśmy artefakt i wyszliśmy z pokoju.
 
-**Wybór 2:** Artefakt rodziny Wang Wybór odblokowany przy posiadaniu 10 lub więcej monet
+**Wybór 2:** Artefakt Rodu Wang Dostępne, gdy masz co najmniej 10 monet
 
-*Wynik 1:* Otwieram drugą skrzynię od lewej.  
-W środku talizman — ten sam, którym posługują się ludzie rodziny Wang.
+*Wynik 1:* Otworzyłem drugą skrzynię od lewej.  
+W środku są talizmany, jakich używali ludzie z Rodu Wang.
 
-Każdy z tych talizmanów zdaje się mieć specjalną moc... będą z pewnością poręczne.  
-Przyda się Grzesznikom.
+Każdy z nich miał inne działanie… na pewno się przydadzą.  
+Grzesznicy chyba zrobią z nich dobry użytek.
 
-Bierzemy artefakt i opuszczamy pokój.
+Zabraliśmy artefakt i wyszliśmy z pokoju.
 
-*Wynik 2:* Otwieram drugą skrzynię od lewej.  
-W środku talizman — ten sam, którym posługują się ludzie rodziny Wang.
+*Wynik 2:* Otworzyłem drugą skrzynię od lewej.  
+W środku są talizmany, jakich używali ludzie z Rodu Wang.
 
-Każdy z tych talizmanów zdaje się mieć specjalną moc... będą z pewnością poręczne.  
-Przyda się Grzesznikom.
+Każdy z nich miał inne działanie… na pewno się przydadzą.  
+Grzesznicy chyba zrobią z nich dobry użytek.
 
-Bierzemy artefakt i opuszczamy pokój.
+Zabraliśmy artefakt i wyszliśmy z pokoju.
 
-**Wybór 3:** Artefakt rodziny Xue Wybór odblokowany przy posiadaniu 20 lub więcej monet
+**Wybór 3:** Artefakt Rodu Xue Dostępne, gdy masz co najmniej 20 monet
 
-*Wynik 1:* Otwieram drugą skrzynię od prawej.  
-W środku podao — ta sama broń, którą posługują się włóczęgowskie wojowniki rodziny Xue.
+*Wynik 1:* Otworzyłem drugą skrzynię od prawej.  
+W środku jest miecz, jakiego używali wędrowni szermierze z Rodu Xue.
 
-Olkbrzymi miecz, lecz... wymachiwali nim, jakby ważył tyle co piórko.  
-Przyda się Grzesznikom.
+Ogromny, a przecież widziałem, jak wywijali nim, jakby nic nie ważył.  
+Grzesznikom na pewno się przyda.
 
-Bierzemy artefakt i opuszczamy pokój.
+Zabraliśmy artefakt i wyszliśmy z pokoju.
 
-*Wynik 2:* Otwieram drugą skrzynię od prawej.  
-W środku podao — ta sama broń, którą posługują się włóczęgowskie wojowniki rodziny Xue.
+*Wynik 2:* Otworzyłem drugą skrzynię od prawej.  
+W środku jest miecz, jakiego używali wędrowni szermierze z Rodu Xue.
 
-Olkbrzymi miecz, lecz... wymachiwali nim, jakby ważył tyle co piórko.  
-Przyda się Grzesznikom.
+Ogromny, a przecież widziałem, jak wywijali nim, jakby nic nie ważył.  
+Grzesznikom na pewno się przyda.
 
-Bierzemy artefakt i opuszczamy pokój.
+Zabraliśmy artefakt i wyszliśmy z pokoju.
 
-**Wybór 4:** Artefakt rodziny Jia Wybór odblokowany przy posiadaniu 25 lub więcej monet
+**Wybór 4:** Artefakt Rodu Jia Dostępne, gdy masz co najmniej 25 monet
 
-*Wynik 1:* Otwieram skrzynię skrajnie po prawej.  
-W środku Bolus pięknej barwy od rodziny Jia.
+*Wynik 1:* Otworzyłem skrzynię stojącą najbardziej na prawo.  
+W środku jest pigułka pięknej barwy, wyrób Rodu Jia.
 
-Skoro to jedna z Singularities H Corp., powinien mieć imponujące właściwości.  
-Przyda się Grzesznikom.
+Skoro to jedna z Osobliwości H Corp., musi działać niezwykle.  
+Grzesznicy chyba zrobią z niej dobry użytek.
 
-Bierzemy artefakt i opuszczamy pokój.
+Zabraliśmy artefakt i wyszliśmy z pokoju.
 
-*Wynik 2:* Otwieram skrzynię skrajnie po prawej.  
-W środku Bolus pięknej barwy od rodziny Jia.
+*Wynik 2:* Otworzyłem skrzynię stojącą najbardziej na prawo.  
+W środku jest pigułka pięknej barwy, wyrób Rodu Jia.
 
-Skoro to jedna z Singularities H Corp., powinien mieć imponujące właściwości.  
-Przyda się Grzesznikom.
+Skoro to jedna z Osobliwości H Corp., musi działać niezwykle.  
+Grzesznicy chyba zrobią z niej dobry użytek.
 
-Bierzemy artefakt i opuszczamy pokój.
+Zabraliśmy artefakt i wyszliśmy z pokoju.
 
 **Spotkanie 23 · Walka z Anomalią** (piętro 2, sektor 0) — *Zastałe i Zgniłe*
 
@@ -3616,77 +3616,22 @@ Bierzemy artefakt i opuszczamy pokój.
 
 *Opis przy wcześniejszym spotkaniu: Peccatulum Pigritiae?, Peccatulum Pigritiae.*
 
-**Wydarzenie** (piętro 2, sektor 0) — *Zastałe i Zgniłe*
+**Wydarzenie · Na_finiszu_bonus** (piętro 2, sektor 0) — *Zastałe i Zgniłe*
 
-*Radość i śmiech to jedynie złudy.  
-Smutek i żałoba to także jedynie złudy.  
-Chciwość, tęsknota i żądza to tylko przejawy pustki.*
+*Radość i śmiech to fałsz.  
+Smutek i żal to także fałsz.  
+Chciwość, pragnienie i tęsknota to tylko głupota.*
 
-W wąskim korytarzu natykamy się na klan innego kandydata.
+W wąskim korytarzu natknęliśmy się na klan innego kandydata.
 
-'Śmiało, możecie się zmierzyć, lecz... za zgodą obu kandydatów...'  
-'Myślę, że potrafimy obrócić tę bitwę w ciekawszą grę.'  
-'Decyzja należy jednak do was obojga!'
+“Możecie walczyć tutaj, ale jeśli obaj kandydaci się zgodzą…”  
+“Możemy przygotować dla was nietypowy pojedynek.”  
+“Zdecydujcie, co wybieracie!”
 
-**Wybór 1:** Walczymy.
+**Wybór 1:** Walczyć.
 
-Nie trzeba hazardzić, skoro i tak najpewniej mamy przewagę.  
-Postanawiamy walczyć, jak zawsze.
-
-*Walka po tym wyborze:*
-
-- **Fala 1:** Skryty napastnik z tasakiem ×1 (poz. 54); Skryty napastnik z tasakiem ×1 (poz. 54); Zwinny napastnik z tasakiem ×1 (poz. 54); Rosły napastnik z tasakiem ×1 (poz. 54); Rosły napastnik z tasakiem ×1 (poz. 54)
-
-*Opis przy wcześniejszym spotkaniu: Skryty napastnik z tasakiem, Zwinny napastnik z tasakiem, Rosły napastnik z tasakiem.*
-
-**Wybór 2:** Stawiamy zakład. Wybór odblokowany przy posiadaniu 5 lub więcej monet
-
-*Dalej: ciąg dalszy poniżej.*
-
-**Ciąg dalszy wydarzenia** *(po wyborze „Stawiamy zakład. Wybór odblokowany przy posiadaniu 5 lub więcej monet”)*
-
-'Ach, obaj kandydaci życzą sobie 'zakładu'? No to *zakład*!'
-
-'Bardzo dobrze! Połóżcie pięć monet przed sobą, a potem...'
-
-'... wystawcie jednego z rodu, by wyłożył, czemu to jego 'kandydat' najbardziej zasługuje na godność Hierarchy Rodu!'
-
-'Obalajcie argumenty przeciwnika, a umacniajcie własne — a nasza droga widownia rozstrzygnie, kto wygra.'
-
-'No to działać! Wystawcie najbardziej elokwentnych i przekonujących przedstawicieli!'
-
-*Wybór:* Który z nas jest najlepszym dyskutantem?
-
-*Sukces:* Grzesznik miażdży argumenty przeciwnika z łatwością.
-
-Przedstawiciel przeciwnego kandydata osuwa się na kolana, wyraźnie skruszony porażką.
-
-'Gratulacje dla zwycięzcy!'
-
-Grzesznik zbiera wszystkie monety z ziemi.
-
-*Porażka:* Przedstawiciel przeciwnego rodu miażdży argumenty Grzesznika z łatwością...
-
-Tryumfując, podchodzi zabrać monety, które rozłożyliśmy na ziemi, podczas gdy Grzesznik wciąż stoi, przygnębiony.
-
-... Co robimy?
-
-*Dalej: ciąg dalszy poniżej.*
-
-**Ciąg dalszy wydarzenia** *(po porażce)*
-
-Czy my *musimy* oddawać nasze monety?  
-Dlaczego by po prostu ich nie skatować i nie zabrać naszych monet z powrotem?  
-A właściwie... hej, nic nie stoi na przeszkodzie, by skatować ich i zabrać także *ich* monety!
-
-Pytanie brzmi... czy powinniśmy?
-
-**Wybór 1:** Walczymy.
-
-'Kolejny dzień, kolejna znakomita demonstracja wybornie rozeznanej decyzji, Wykonawczy Kierowniku!'  
-'Szeleste... Kierowniku Esquire... gdzież dopuszczasz się takiej nikczemności...?'
-
-Grzesznicy komentują moją decyzję, po czym ruszają na przeciwnego kandydata.
+Nie trzeba ryzykować zakładu, ten wróg jest do pokonania.  
+Postanowiliśmy walczyć jak zawsze.
 
 *Walka po tym wyborze:*
 
@@ -3694,11 +3639,66 @@ Grzesznicy komentują moją decyzję, po czym ruszają na przeciwnego kandydata.
 
 *Opis przy wcześniejszym spotkaniu: Skryty napastnik z tasakiem, Zwinny napastnik z tasakiem, Rosły napastnik z tasakiem.*
 
-**Wybór 2:** Wycofujemy się.
+**Wybór 2:** Założyć się. Dostępne, gdy masz co najmniej 5 monet
 
-Wygrali tę grę uczciwie i zgodnie z zasadami. Przyjmijmy porażkę z godnością i ruszajmy dalej.
+*Dalej: Na_finiszu_bonus_zakład (ciąg dalszy poniżej).*
 
-Zostawiamy monety i oddalamy się, choć niezbyt chętnie.
+**Na_finiszu_bonus_zakład — ciąg dalszy** *(po wyborze „Założyć się. Dostępne, gdy masz co najmniej 5 monet”)*
+
+“Obaj kandydaci chcą ‘zakładu’, tak?”
+
+“Świetnie! W takim razie każdy kładzie przed sobą pięć monet i…”
+
+“Jeden członek klanu każdego z kandydatów wychodzi naprzód i przedstawia, dlaczego to jego ‘kandydat’ powinien zostać głową rodu!”
+
+“Kto obali argumenty przeciwnika i utwierdzi własne… o zwycięstwie rozstrzygną widzowie.”
+
+“A zatem, kandydaci! Wyślijcie członków klanu, którzy najlepiej władają słowem!”
+
+*Wybór:* Kto najlepiej włada słowem?
+
+*Sukces:* Grzesznik miażdży przeciwnika niesamowitą elokwencją.
+
+Pokonany w dyspucie członek klanu przeciwnika, najwyraźniej zbity z tropu, osuwa się na podłogę.
+
+“Gratulacje!”
+
+Grzesznik zgarnia wszystkie monety z podłogi.
+
+*Porażka:* Członek klanu przeciwnika miażdży Grzesznika niesamowitą elokwencją…
+
+Zostawiając za sobą osłupiałego Grzesznika, przeciwnik sięga po monety.
+
+Co robić?
+
+*Dalej: Na_finiszu_bonus_zakład_przegrana (ciąg dalszy poniżej).*
+
+**Na_finiszu_bonus_zakład_przegrana — ciąg dalszy** *(po porażce)*
+
+Czy naprawdę musimy oddawać monety?  
+I tak, jeśli znów stoczymy walkę i wygramy, odzyskamy je.  
+Co więcej, zdobędziemy też monety przeciwnika.
+
+Ale… czy tak można?
+
+**Wybór 1:** Walczyć.
+
+“Oto wzór trafnego osądu, Kierowniku!”  
+“Uuu… Mości Kierowniku… czemuż dopuszczasz się takiej niegodziwości…”
+
+Grzesznicy zareagowali każdy po swojemu i rzucili się na przeciwnika.
+
+*Walka po tym wyborze:*
+
+- **Fala 1:** Skryty napastnik z tasakiem ×1 (poz. 54); Skryty napastnik z tasakiem ×1 (poz. 54); Zwinny napastnik z tasakiem ×1 (poz. 54); Rosły napastnik z tasakiem ×1 (poz. 54); Rosły napastnik z tasakiem ×1 (poz. 54)
+
+*Opis przy wcześniejszym spotkaniu: Skryty napastnik z tasakiem, Zwinny napastnik z tasakiem, Rosły napastnik z tasakiem.*
+
+**Wybór 2:** Wycofać się.
+
+Skoro się zmierzyliśmy, trzeba uczciwie przyjąć wynik.
+
+Zostawiliśmy monety i ze smutkiem odeszliśmy.
 
 **Spotkanie 24 · Walka** (piętro 2, sektor 0) — *Ten, Który Wstąpi ku Niebiosom*
 

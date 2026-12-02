@@ -1,0 +1,114 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Czy dobrze ci się wiodło przez ten czas?",
+      "kr_sha256": "2aaed576f72b0689359292476802e8e91bd342272532773e1b3bd59323812754",
+      "en_sha256": "a4432aa51858ec796f8b71e16555c0b86e97ca33690dcdc82cb336147f87c46a"
+    },
+    "dataList[id=10].content": {
+      "pl": "O czym myślisz?",
+      "kr_sha256": "b4fa7858f3d06ca9fda5a2d116b7bd3f9f41d93e4077f5547cd7f8861775902a",
+      "en_sha256": "4b5e4c7452f0b558ba9a231247cd2b69265ec5afb5a841fc6afb931d6d65fcbb"
+    },
+    "dataList[id=11].content": {
+      "pl": "Z twojej twarzy nigdy nic nie da się wyczytać. Dlatego zawsze ciekawi mnie, co masz na myśli.",
+      "kr_sha256": "f83e776b9189a6c176429a21a01f59630e8a39e431c492fd545866e71ca8c037",
+      "en_sha256": "4417b6239d2667dba233267edcb20b85aaf297c756417e10f11e78a47fe03849"
+    },
+    "dataList[id=12].content": {
+      "pl": "Ci, którzy dotąd przewinęli się przez moje życie, zadawali to samo pytanie.",
+      "kr_sha256": "0099ddfa4ac24c03d7ef208f4270c1ba4b0067f2a01bcdd5609db524ae53b6f4",
+      "en_sha256": "c4fa95a459f83fe62d80f3d48e50b2aff82a15264f187b11323211a507adaf2c"
+    },
+    "dataList[id=13].content": {
+      "pl": "Lecz nie miałem daru, by wyłożyć to jasno w słowach, a rzecz była zbyt ciężka i zawikłana, by ją gładko ująć…",
+      "kr_sha256": "28a5336e378e7b1562ee345999fbae9cd4970494c749e52e402900aa40632c0b",
+      "en_sha256": "69eb108294b200c98571556a8d2999bb3de7db7dd3ae919359eb4d2a61560dc6"
+    },
+    "dataList[id=14].content": {
+      "pl": "toteż zawsze kończyło się na tym, że wręczałem czystą kartkę. Taka była moja odpowiedź.",
+      "kr_sha256": "11fd2bab0d76e114576aadf384814c37adf0202ef9849a12b0daa82537905d86",
+      "en_sha256": "ec47d28f2d3dfae8e79ca876c7b5b9ad3d0d01fb3bcc040dda656f503447e37c"
+    },
+    "dataList[id=15].content": {
+      "pl": "…Wiesz przecież.",
+      "kr_sha256": "c8649db18351c329527a8958cc2f61e84a63ac5ebad22805fa74f0336ccfaedd",
+      "en_sha256": "9079596c10f315c3659524988b836b7ceec3824088aad063b7c5fa9f7759ce8e"
+    },
+    "dataList[id=16].content": {
+      "pl": "O niczym.",
+      "kr_sha256": "60082107c9471ab91c31bf9c4c25a75c45368565754baa2130c3e47cdaf75605",
+      "en_sha256": "9cc3e24fe9d0a9d86f56f80390504afa0a9a3fbbb57ec0911fc8c11493ff9c50"
+    },
+    "dataList[id=17].content": {
+      "pl": "Prawdę rzekłszy, chyba jednak nie było to nic.",
+      "kr_sha256": "5057ee931ab5320cabbdffb8f3e913cbbe9570f0b303870688f3e6c23675d511",
+      "en_sha256": "d1d2f419f8b75009a8ccd8aa0a6c4d89b390f1ca869bbf0f39e6760e17eaadce"
+    },
+    "dataList[id=18].content": {
+      "pl": "Pragnąłem rozwiać się świeżą zielenią i nieraz czułem drżenie, jakby w moje szeleszczące serce zapadało ziarno.",
+      "kr_sha256": "7dba4f31dc463b789e274d65506d7bf2c91da8bef8c5b785a7142d43e7fdd929",
+      "en_sha256": "05a2a90778c22fe4d1850616ff18caed1224982c409f657191b639394d3a0311"
+    },
+    "dataList[id=19].content": {
+      "pl": "No i jak, dało się oglądać moją grę?",
+      "kr_sha256": "2ee934f5776c4fc9595ab19a88f28b8327013c8fb3c0c3aa2c601a540727a7da",
+      "en_sha256": "524a7b3309e94ebd166069a894e514c592d7ed0fa910a559ad3ff55a1339307f"
+    },
+    "dataList[id=20].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "a7f878b8ced1a7957c560d573e30ddbbc1696e38c370513aacbbf4bff12e7f43"
+    },
+    "dataList[id=21].content": {
+      "pl": "Brat Young-ji zawsze był pełen serdeczności. Nie przychodziło mu łatwo kogoś nienawidzić ani ganić.",
+      "kr_sha256": "57f29db7ea5fea8c8e0dab45b2c4373e59db7267a5a4fcf189d7755cca6877f1",
+      "en_sha256": "7010e84f7e0e10e43f9472e5e1cd95732315f47b6fe8a5e7f028f1b418b2dec4"
+    },
+    "dataList[id=22].content": {
+      "pl": "Pod tym względem jest pan do niego podobny.",
+      "kr_sha256": "5bda733f244f9e3ad8887799c600d558bd6e551986483b0cfe5ab09afc52daa5",
+      "en_sha256": "11eb1dbd979271d4bb70c4059d4f8207072cb3e07a2ae35bfe675e42f9e234fd"
+    },
+    "dataList[id=2].content": {
+      "pl": "Na dworze kwitną kwiaty i z rzadka słychać świergot ptaków.",
+      "kr_sha256": "3a8d659a7242c202b37fb0dad375a7b7fee8157f26d77c411383c5ea24680303",
+      "en_sha256": "e432d71cf47ea67049c460c5b9fd0247d3ff36a2e8f7255dff7b1dd9617dab32"
+    },
+    "dataList[id=3].content": {
+      "pl": "Kwiaty pachną każdy po swojemu, lecz gdy ich wonie się zmieszają, powstaje zapach na swój sposób nader słodki.",
+      "kr_sha256": "b0d93c7512fb0fd3757960a8b3c307668738b29147c302df62bcf6b77eb36290",
+      "en_sha256": "695b1bedd1a83d4085c48aaff0afc85001951e072f44ddb0a06a82b58e48e290"
+    },
+    "dataList[id=4].content": {
+      "pl": "Ciekawym, czy i tobie zdarzyło się go poczuć.",
+      "kr_sha256": "0270b0b3ddb97e82b2fbc54877844611ea824abf5b82f9575796cb8dbe450095",
+      "en_sha256": "d60bb3f016affcbfa05e03f50c9ec0c50bc130dc9cf4bd3a53c9f8749583b11e"
+    },
+    "dataList[id=5].content": {
+      "pl": "Zawsze martwiłem się, że na twarzy Dongbaek kładzie się cień…",
+      "kr_sha256": "a013fedb38ae7422d9579ca07a8891aafd7693d8fcac3a93879098e612f976c8",
+      "en_sha256": "b0697fb985ac2b65a7c52687861fee2f3d941baf7f3f7a7a76c6bcb133003efc"
+    },
+    "dataList[id=6].content": {
+      "pl": "ale w tym, co pokazuje na Wieczorach Romantechniki, zawsze kryje się uśmiech i miło na to patrzeć.",
+      "kr_sha256": "48d510dc99403901b75c19b5e1cd013daff4b05fbd09037e49882903105484e8",
+      "en_sha256": "87228d4e3748f08b4cb5f75776667416074a750c7f7d82869f9bbf8112bf061d"
+    },
+    "dataList[id=7].content": {
+      "pl": "Czy mogę to rozumieć tak, że w technice pokazuje nam uśmiech, którego nie umie nam okazać?",
+      "kr_sha256": "3c8f8a7bdd17bfc117a09d2bdf1fbf208cec061085b2f37a0bf8ab761a823450",
+      "en_sha256": "a6db5ae871222fe74103826de50118297c31dd2bddc1e26944bc49cf17abd3a4"
+    },
+    "dataList[id=8].content": {
+      "pl": "…No, myśl sobie, co chcesz.",
+      "kr_sha256": "90d5f62464ef225937133b45a80e23431c9d4d5e8560b2c3b968c8b4eb619766",
+      "en_sha256": "f68a63f8d62dfc7ebde3a795cb190de2001af15e4ce60dd008a7067549eb6a1c"
+    },
+    "dataList[id=9].content": {
+      "pl": "Yi Sang.",
+      "kr_sha256": "d3fbbf0767a5f1dd6fb9f82bb6717a32315161e87cb73596a275a3c308476cfe",
+      "en_sha256": "8e0a8f970dbdca97344632d66142f9a736f5286b3c5439ff1f5edfdec8d30b48"
+    }
+  }
+}

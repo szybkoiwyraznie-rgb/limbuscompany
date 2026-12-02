@@ -1,178 +1,149 @@
 {
   "entries": {
     "dataList[id=announcer_advatk_attr_20_1].dlg": {
-      "pl": "Celnie wymierzone uderzenie w ich słabość. Widzę, że prędko oswoiliście się z technikami Fikserów.",
+      "pl": "Celnie w słaby punkt. Widzę, że Ojciec przywykł już do stylu walki Fikserów.",
       "kr_sha256": "f33382f38aa2eff369c747886454645c090db39bbba0716dae6de0b77d6fab8a",
-      "en_sha256": "c6451353e5c9edb6f0f5004728d95d5dc38f399201ba202c48e7d0c0209635c2",
-      "origin": "ai"
+      "en_sha256": "c6451353e5c9edb6f0f5004728d95d5dc38f399201ba202c48e7d0c0209635c2"
     },
     "dataList[id=announcer_advatk_physical_20_1].dlg": {
-      "pl": "Skuteczne uderzenie. Może warto spróbować tego kąta ataku ponownie.",
+      "pl": "Niezły cios. Proszę tak dalej.",
       "kr_sha256": "4024c4cb7f2ab91f0751518e961cfb3679e493d8ecb0a4721ebafee0a53467f6",
-      "en_sha256": "b9356ddbfd0a276d4f9be50882ab178e7e3e837dc4fed71acf6e369e65a0cf09",
-      "origin": "ai"
+      "en_sha256": "b9356ddbfd0a276d4f9be50882ab178e7e3e837dc4fed71acf6e369e65a0cf09"
     },
     "dataList[id=announcer_ally_adv_20_1].dlg": {
-      "pl": "Nie będę się martwić, bo musieliście już być pewni swego zwycięstwa.",
+      "pl": "Nie będę się martwić. Ojciec i tak jest już pewien zwycięstwa.",
       "kr_sha256": "e28af5409995f1fe8eb3070260ac51ff96da8fff85399964ef2a96290c6e3b61",
-      "en_sha256": "a0c1e6ef3bd7cdf012d0256cd79027b2f5826c88230e775798cc26c57da15b50",
-      "origin": "ai"
+      "en_sha256": "a0c1e6ef3bd7cdf012d0256cd79027b2f5826c88230e775798cc26c57da15b50"
     },
     "dataList[id=announcer_ally_break_20_1].dlg": {
-      "pl": "Powinniście przestać opuszczać gardę... Ale wiem, że macie w sobie więcej. Spróbujmy jeszcze raz.",
+      "pl": "Znowu Ojciec się zagapił i oberwał… Ale wiem, że stać Ojca na więcej. Spróbujmy jeszcze raz.",
       "kr_sha256": "c0485187a3aac218832bd0dd22c30413c47a219d799ceac494f08dbfb1a3a198",
-      "en_sha256": "da80e2bb76511b00edeaa2b6bcfd85530a8b70d856d235674fb7378b9de5a52e",
-      "origin": "ai"
+      "en_sha256": "da80e2bb76511b00edeaa2b6bcfd85530a8b70d856d235674fb7378b9de5a52e"
     },
     "dataList[id=announcer_ally_dead_20_1].dlg": {
-      "pl": "... Umieszczę was poza ludzkim wzrokiem, więc regenerujcie się prędko i wracajcie na pole bitwy. Nie zamierzacie kończyć tej przygody tutaj, prawda?",
+      "pl": "…Odniosę Ojca w jakieś bezpieczne miejsce, a Ojciec niech się szybko zregeneruje i wraca. Przecież nie skończymy tej przygody w takim miejscu.",
       "kr_sha256": "2b162cdf33bc52da7a710033280a0e403899c996f7bb020e151f82bd2e48328a",
-      "en_sha256": "cb7d57f86d7cd09caa835875a9462601485a70559311c9eced9ec29bec8c7ae6",
-      "origin": "ai"
+      "en_sha256": "cb7d57f86d7cd09caa835875a9462601485a70559311c9eced9ec29bec8c7ae6"
     },
     "dataList[id=announcer_ally_specialbuff_20_1].dlg": {
-      "pl": "... Skąd to wygrzebaliście? Nie wierzę, że faktycznie znaleźliście coś użytecznego. Wykorzystajmy to teraz.",
+      "pl": "…Proszę, tym razem Ojciec przyszedł w czymś naprawdę przydatnym? Przyciśnijmy ich.",
       "kr_sha256": "09f2670287a938fe9320cdcc6794c282718b894f17ab02d43234d4bda46d202c",
-      "en_sha256": "beed8927126d87f9cb6591a2bc69995e7a5edcaca456388f280daf3b1ce7e1e9",
-      "origin": "ai"
+      "en_sha256": "beed8927126d87f9cb6591a2bc69995e7a5edcaca456388f280daf3b1ce7e1e9"
     },
     "dataList[id=announcer_ally_specialdebuff_20_1].dlg": {
-      "pl": "Co to teraz...? Czy wykręciliście się na zakupie fałszywego Relicu? Znowu?",
+      "pl": "Czemu Ojciec ciągle przynosi na sobie jakieś dziwactwa… Znowu ktoś wcisnął Ojcu fałszywy relikt? Znowu?",
       "kr_sha256": "43084c9b98dfd9f9e31d8815e553294b65d4ff4780e89c6930eaa5ad976e9882",
-      "en_sha256": "cbc6776f3dc38c1d046c1477c969011d6f6cbac1b455c9986ef01c50405a0ef5",
-      "origin": "ai"
+      "en_sha256": "cbc6776f3dc38c1d046c1477c969011d6f6cbac1b455c9986ef01c50405a0ef5"
     },
     "dataList[id=announcer_cheer_20_1].dlg": {
-      "pl": "To nie wasza odwaga wadzi mi. Jednak chciałbym się usunąć, jeśli planujecie szarżować na nich z czoła bez żadnego planu... znowu.",
+      "pl": "Nieustraszoność to nic złego… ale jeśli Ojciec znowu zamierza szarżować na ślepo, to ja się wypisuję.",
       "kr_sha256": "4bff1d1267beaa633fed12b95c1bf2c1207f17f1b5219c27c120acc0f1c4308f",
-      "en_sha256": "0f85dd36878e12beb2459044aa6a600fe17e7b0e9a2bd383a30449c7f5d6ddc0",
-      "origin": "ai"
+      "en_sha256": "0f85dd36878e12beb2459044aa6a600fe17e7b0e9a2bd383a30449c7f5d6ddc0"
     },
     "dataList[id=announcer_cheer_20_2].dlg": {
-      "pl": "Bez względu na to, jaka próba... może nas dotknąć... nie ustaniemy nigdy...! Nie, poddaję się. Odmawiam tego, ta linijka jest zbyt śmiesznie dziecinna.",
+      "pl": "Cokolwiek nas spotka… nie poddawajmy si…! Nie… Tego nie dam rady. To zbyt dziecinne.",
       "kr_sha256": "1348f81d2b6ab6573b8ef46fa2702539f924b0e0f36603745b6312022e52ab06",
-      "en_sha256": "649dd9a99ba416d9b6e9d992582ef3f1a7e0a8289582844a6ce20edbcad8a02c",
-      "origin": "ai"
+      "en_sha256": "649dd9a99ba416d9b6e9d992582ef3f1a7e0a8289582844a6ce20edbcad8a02c"
     },
     "dataList[id=announcer_danger_20_1].dlg": {
-      "pl": "Nie mamy wiele czasu, by ukończyć ten kontrakt. Chyba nie zdążymy na deadline, jeśli pokręcimy się tu dłużej, niż trzeba.\n... Ostrzegałem przecież, że powinniśmy wziąć inny kontrakt.",
+      "pl": "To zlecenie ma bardzo napięty termin. Jeśli zmitrężymy tu choć chwilę… nie zdążymy.\n…A mówiłam, żebyśmy wzięli inne zlecenie.",
       "kr_sha256": "3bce087bd472dcaab84a531940012612409879f07f95d0e820a98e97a982dbf5",
-      "en_sha256": "79b6d1cc76777473106bde376fc0939782ab3cef69b940d66ddecce3d4b425d3",
-      "origin": "ai"
+      "en_sha256": "79b6d1cc76777473106bde376fc0939782ab3cef69b940d66ddecce3d4b425d3"
     },
     "dataList[id=announcer_disadvatk_attr_20_1].dlg": {
-      "pl": "... Proszę nie próbować więcej takich niezdarnych ataków. Macie reputację do utrzymania... przynajmniej dopóki ja patrzę.",
+      "pl": "…Proszę więcej nie wyprowadzać takich niezdarnych ciosów. Przynajmniej przy mnie niech Ojciec zachowa twarz…",
       "kr_sha256": "5c47c079af4e094e2320117ca734fc17bc76dac07c04f89ee5e5530bb8ef2863",
-      "en_sha256": "f4102555aa2c2ba789ab6c430992215b31ab3e5a6cfceeedf35be111ed78c958",
-      "origin": "ai"
+      "en_sha256": "f4102555aa2c2ba789ab6c430992215b31ab3e5a6cfceeedf35be111ed78c958"
     },
     "dataList[id=announcer_disadvatk_physical_20_1].dlg": {
-      "pl": "Ojcze, ta broń jest nieskuteczna przeciw temu wrogowi... haah...",
+      "pl": "Akurat tą bronią w to walić… Haa…",
       "kr_sha256": "29ffc3538365dea7f0ef71916fef2a6d495245f9083e6b1c098a8c9c58670b8e",
-      "en_sha256": "4c37795aa8f04b283a0e4534273c80c1cae6d080c8c4feb02b48d78ac01a41dc",
-      "origin": "ai"
+      "en_sha256": "4c37795aa8f04b283a0e4534273c80c1cae6d080c8c4feb02b48d78ac01a41dc"
     },
     "dataList[id=announcer_enemy_adv_20_1].dlg": {
-      "pl": "Co to za niemądre taktyki bitwy...? Nie, czemu właściwie pytam? Próbujecie odtworzyć jedną z tych śmiesznych opowieści z książek, prawda? Skracacie mi życie o stulecia, Ojcze.",
+      "pl": "Co to za głupia walka… Nie, wiadomo. Znowu Ojciec wyczytał w książce jakąś dziwną historię i chciał ją odegrać, prawda? Przez Ojca naprawdę nie dożyję swoich lat.",
       "kr_sha256": "976f5ab1fd8f6de01d45747d7961c993a06efaa8dabb0e1bde42a795b7641d1d",
-      "en_sha256": "1ae165c5398613a938b7f47b2a85fb8d134cf810e9affc6a333292a15dc1b5c5",
-      "origin": "ai"
+      "en_sha256": "1ae165c5398613a938b7f47b2a85fb8d134cf810e9affc6a333292a15dc1b5c5"
     },
     "dataList[id=announcer_enemy_break_20_1].dlg": {
-      "pl": "Nie zamierzacie zostawić ich tak, prawda? Dokończcie ich na dobre.",
+      "pl": "Chyba nie zamierza ich Ojciec tak zostawić? Trzeba to porządnie dokończyć.",
       "kr_sha256": "0d69b6bab68dd928f6ce0483bd45c6c5d4934c563c1b7317e5f1000bef6539ce",
-      "en_sha256": "b2effa3effa241cad4bd748bbd3e2a51fc8fdc3b1bc1c4edd9bf1c58c312bc71",
-      "origin": "ai"
+      "en_sha256": "b2effa3effa241cad4bd748bbd3e2a51fc8fdc3b1bc1c4edd9bf1c58c312bc71"
     },
     "dataList[id=announcer_enemy_destroy_20_1].dlg": {
-      "pl": "Porządnie cięte. Wasze umiejętności ostrzem są teraz prawie tak zdatne jak Nicolini.",
+      "pl": "Czyste cięcie. Ojciec tnie już prawie jak Nicolina.",
       "kr_sha256": "b3416b8e53532b7473be9f6c5191d3d620aab1ec5809cb022a4f56581e38d7a1",
-      "en_sha256": "d26abcb5ec06c21a5c540d074aee6f9f72370e36e6bbb59244aa4e451f59ee29",
-      "origin": "ai"
+      "en_sha256": "d26abcb5ec06c21a5c540d074aee6f9f72370e36e6bbb59244aa4e451f59ee29"
     },
     "dataList[id=announcer_enemy_destroy_20_2].dlg": {
-      "pl": "Powinniśmy być w stanie unicestwić je w trzy sekundy, gdybyśmy uwolnili naszą prawdziwą siłę, lecz mierzenie się z nimi z czoła po kolei dziwnie... sprawia też przyjemność.",
+      "pl": "Gdybyśmy użyli prawdziwej siły, wystarczyłyby trzy sekundy… ale i taka walka, kawałek po kawałku, ma swój urok.",
       "kr_sha256": "100e82602bc079f99a591c06cab3a734c21db125331e6bd5b08f3a4223300bed",
-      "en_sha256": "809a4d978021fb57a6f676473250ba0adb2108b1361c606301ea517fe8892e24",
-      "origin": "ai"
+      "en_sha256": "809a4d978021fb57a6f676473250ba0adb2108b1361c606301ea517fe8892e24"
     },
     "dataList[id=announcer_enemy_specialbuff_20_1].dlg": {
-      "pl": "Może zbyt łobuzersko ich drażniliście... Wyglądają poważni.",
+      "pl": "Chyba Ojciec za bardzo ich podrażnił… Wróg ma teraz zupełnie inny zapał.",
       "kr_sha256": "1791bac296086a74ec650ddbdd46c20f883a92ad259bfe20038a0c62b9a8e8e4",
-      "en_sha256": "9a753105acd86aab5866498de1e259969ed7d8f506dc0ad8b32f788bf8cba38c",
-      "origin": "ai"
+      "en_sha256": "9a753105acd86aab5866498de1e259969ed7d8f506dc0ad8b32f788bf8cba38c"
     },
     "dataList[id=announcer_enemy_specialdebuff_20_1].dlg": {
-      "pl": "... Zdaje się, że wasz śmieszny sposób mówienia ma swoje zalety, Ojcze.\nWróg wygląda wściekły do utraty zmysłów.",
+      "pl": "…Ta dziecinna maniera Ojca czasem jednak się przydaje.\nWróg tak się wściekł, że nie myśli trzeźwo.",
       "kr_sha256": "dce17b5d0c700dbdc1f087885248916cc3ac5dc607737d0895e0495343299608",
-      "en_sha256": "d6a8e0d6378e8921c8ca829abe953da1e6590931c4eaefd3541c0a4299b36139",
-      "origin": "ai"
+      "en_sha256": "d6a8e0d6378e8921c8ca829abe953da1e6590931c4eaefd3541c0a4299b36139"
     },
     "dataList[id=announcer_enemy_specialgimmick_20_1].dlg": {
-      "pl": "To przypomina naszą bitwę z olbrzymami. Skupcie się, chyba że chcecie, by znów was cisnęli i wysłali w powietrze. Tym razem nie będę tam, by was łapać.",
+      "pl": "Przypominają mi się te olbrzymy, z którymi walczyliśmy. Jeśli Ojciec nie chce znowu polecieć w powietrze, niech patrzy uważnie. Tym razem nie będę łapać.",
       "kr_sha256": "a0ae1001b28f28d3103cdcf59d05f5e340b5344208dbe6924404ecef35722c06",
-      "en_sha256": "cb7716c84f2c6ca5b91cf38e394704e1ce400fb015177d2d9399c932b3c528e9",
-      "origin": "ai"
+      "en_sha256": "cb7716c84f2c6ca5b91cf38e394704e1ce400fb015177d2d9399c932b3c528e9"
     },
     "dataList[id=announcer_enemy_specialskill_20_1].dlg": {
-      "pl": "To nie zwykły wróg... Nie opuszczajcie gardy tym razem i przyglądajcie się uważnie ich schematom.",
+      "pl": "To chyba nie jest zwykły wróg. Proszę uważać i porządnie się zasłonić.",
       "kr_sha256": "aac907b750c328a567d021f1407985e4a4826346ec7c375ef77ec60af445ac86",
-      "en_sha256": "5d97ab56285bbd807a54a81e8257ed33e19b994e9536264839818f03c7316936",
-      "origin": "ai"
+      "en_sha256": "5d97ab56285bbd807a54a81e8257ed33e19b994e9536264839818f03c7316936"
     },
     "dataList[id=announcer_equip_20_1].dlg": {
-      "pl": "Żądacie ode mnie więcej po tym, co zrobiłem dla narracji La Manchaland? Jakie śmieszne— Haah... Zrobię to. To nie była odmowa.",
+      "pl": "Nie dość było narracji w La Manchalandzie? Jakie dziwactwo każe mi Ojciec robić tym razem… Haa… Nie mówię, że odmawiam.",
       "kr_sha256": "f4446fa757f4bb958b25e8fe8a75dd4c76f01d17a090075270f5b018ff32e95f",
-      "en_sha256": "d3d903c2046219682bc2fd14078b76c0bafc2ca1eef80783e54823689a7c6eb3",
-      "origin": "ai"
+      "en_sha256": "d3d903c2046219682bc2fd14078b76c0bafc2ca1eef80783e54823689a7c6eb3"
     },
     "dataList[id=announcer_killenemy_20_1].dlg": {
-      "pl": "Jedna przygnębiająca bitwa dobiega końca.",
+      "pl": "Jedna z tych nieznośnych bitew wreszcie dobiegła końca.",
       "kr_sha256": "bbd5e1363ffb235f712ce7cb364c6f998bf5088d8d95f0b8b4cd0361cd6ec3a4",
-      "en_sha256": "d0fedc7fc327dfa167575a5b6f6dcd81b44758baeaaada5c99b76d47c74da0bf",
-      "origin": "ai"
+      "en_sha256": "d0fedc7fc327dfa167575a5b6f6dcd81b44758baeaaada5c99b76d47c74da0bf"
     },
     "dataList[id=announcer_multikillenemy_20_1].dlg": {
-      "pl": "... Zdaje się, że ta nasza przygoda spotka tym razem całkiem porządne zakończenie. ... Ahem, hm. Nic to.",
+      "pl": "…Ta przygoda chyba będzie miała całkiem piękny finał. Ehem. Nic, nic.",
       "kr_sha256": "c3f6da8c42586b7d3121be489f7aab49e58324310511a28348fe321fa96d89e1",
-      "en_sha256": "cd17c3213a2f0502c995efc8e4dffa87f83c76d7551b1b65175ee40ab66c1b18",
-      "origin": "ai"
+      "en_sha256": "cd17c3213a2f0502c995efc8e4dffa87f83c76d7551b1b65175ee40ab66c1b18"
     },
     "dataList[id=announcer_round_givebigdmg_20_1].dlg": {
-      "pl": "No, to odrobinę bliżej waszej prawdziwej siły. Czy nie moglibyśmy tak robić codziennie?",
+      "pl": "Nareszcie Ojciec pokazuje, co potrafi. Gdyby tak na co dzień…",
       "kr_sha256": "de9422bb6911f86b6ff259a551825862768faa51146a2c37dce57c30edf16173",
-      "en_sha256": "11d16f8c7d3c9bfd89faec845ea4450362a1844042ddd5673b21ac665ccfa445",
-      "origin": "ai"
+      "en_sha256": "11d16f8c7d3c9bfd89faec845ea4450362a1844042ddd5673b21ac665ccfa445"
     },
     "dataList[id=announcer_round_givebigdmg_20_2].dlg": {
-      "pl": "Chyba znów będzie odurczał uszy tawernianych gości swoimi opowieściami o bohaterstwie...\nMm. To mogła być kolejna opowieść godna podzielenia się z Bari.",
+      "pl": "W gospodzie znowu będzie o tym opowiadał godzinami…\nMm, Bari usłyszy kolejną historię.",
       "kr_sha256": "397538e0371d16c6d5c52c82c26ff613741b339b14ae87218c48cbe1f59acc4e",
-      "en_sha256": "c244470df070c4a46ae5a0087c6427099ee0f1f2f6b5b62be48ec8f4865a31eb",
-      "origin": "ai"
+      "en_sha256": "c244470df070c4a46ae5a0087c6427099ee0f1f2f6b5b62be48ec8f4865a31eb"
     },
     "dataList[id=announcer_round_takebigdmg_20_1].dlg": {
-      "pl": "Czyż nie ostrzegałem was w kółko, byście nie opuszczali gardy...?",
+      "pl": "Ile razy prosiłam, żeby Ojciec uważał…",
       "kr_sha256": "2ccf3fa185c650f46193215f9c5cf54b02e67973247b1f0885cf1ae81bac6248",
-      "en_sha256": "e1bec424380ea22a1f62160f82dbc2d22e48a40000c7ecfc71fce6ecb7b015b5",
-      "origin": "ai"
+      "en_sha256": "e1bec424380ea22a1f62160f82dbc2d22e48a40000c7ecfc71fce6ecb7b015b5"
     },
     "dataList[id=announcer_round_takebigdmg_20_2].dlg": {
-      "pl": "Ja... mogę zaakceptować wasze fantazje o staniu się Fikserem, który musi mierzyć się z takimi próbami i trudami oraz je przezwyciężać. Ale czy możecie, proszę, przestać celowo stawiać nas w takich próbach?",
+      "pl": "Te marzenia o Fikserze, który pokonuje kryzysy i przechodzi próby… rozumiem. Ale czy Ojciec mógłby w końcu przestać specjalnie pakować nas w takie sytuacje?",
       "kr_sha256": "92dd06e66d8151732d50ba42ce6e5aca94f7b5c7255e9d7e5b3d103e4fdf69f6",
-      "en_sha256": "0d3d1e7933692aff96da94b9fc6ab9c0b0f6095be95f94e696c3f1d64a812fbe",
-      "origin": "ai"
+      "en_sha256": "0d3d1e7933692aff96da94b9fc6ab9c0b0f6095be95f94e696c3f1d64a812fbe"
     },
     "dataList[id=announcer_specialcheer_20_1].dlg": {
-      "pl": "Co, spodziewacie się, że będę wam «kibicować z boku» albo coś? ... Nngh... ugh... H-ura, m-możecie to zrobić.",
+      "pl": "Czyżby Ojciec liczył, że w takiej chwili będę mu kibicować? Mmm… Ugh… P-powodzenia.",
       "kr_sha256": "70b122d3108172d0bd37ffab9f8526ebc2b352a14844e3023b1710e64cd7d56c",
-      "en_sha256": "9f3bf57504ce16622f298bfc18e00a44401ba84ca5e48aed4bf115c13aebcbbd",
-      "origin": "ai"
+      "en_sha256": "9f3bf57504ce16622f298bfc18e00a44401ba84ca5e48aed4bf115c13aebcbbd"
     },
     "dataList[id=announcer_specialcheer_20_2].dlg": {
-      "pl": "Gdyby nasza Rodzina widziała nas tak robiących, wszyscy byłiby bardzo, bardzo zmartwieni. Chyba Dulcinea uznałaby to po prostu za śmieszne.",
+      "pl": "Gdyby Rodzina to widziała… wszyscy by się martwili. Choć Dulcynea pewnie tylko by się skrzywiła.",
       "kr_sha256": "02bda1858b51ecaa831b115ed9e1fac0b81563ba4fa28409ab333e3acd0e9472",
-      "en_sha256": "a00bf030d8c3d9bde799f5816c808f44e7f8c5cc99f68ce02242bf27a3cae919",
-      "origin": "ai"
+      "en_sha256": "a00bf030d8c3d9bde799f5816c808f44e7f8c5cc99f68ce02242bf27a3cae919"
     }
   }
 }

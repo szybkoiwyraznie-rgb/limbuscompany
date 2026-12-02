@@ -600,29 +600,29 @@ Gdy wydobywa się z Przełamania, odzyskuje 5% Maks. HP.
 
 #### Kwestie
 
-- **Pozyskanie Tożsamości:** Hm… Nowe zlecenia można składać po lewej— Ah, ty mnie przywołałeś.
-- **Poranne powitanie:** …Czy… poranek? C'est étrange. Nie pamiętam, bym wybijał kartę.
-- **Popołudniowe powitanie:** Pozwól mi… na chwilę drzemki. Ty możesz… zjeść lunch pierwszy…
-- **Wieczorne powitanie:** Moje wieczory zajmują głównie zlecenia plenerowe. Ah, odprężałem się wcześniej dziś, więc nic się nie stało.
-- **Rozmowa 1:** Zająłem się zadaniem, o którym mówiłeś. Aktualnie mam zlecenia od czterech osób, więc jeśli masz kolejną prośbę… Będzie musiała poczekać, aż skończę z tymi.
-- **Rozmowa 2:** Minęło… niemało czasu, odkąd ostatnio wybiłem kartę. Nie mogę jednak wyjść, póki powierzona mi praca nie jest skończona.
-- **Rozmowa 3:** Ciekawi… cię ten napój, widzę. Nie, to nie jest mój gust. To po prostu jedyna metoda, jaką mam, by szybko odgonić wyczerpanie.
-- **Rozmowa po synchronizacji 1:** Zrobisz… część mojej pracy za mnie? Nie pojmuję. Te zlecenia są moją odpowiedzialnością. Nie ma potrzeby dzielić mój ciężar.
-- **Rozmowa po synchronizacji 2:** Obciążenie pracą nie zawsze było takie ciężkie. Gdy inni porzucali swoją pracę na mnie, po prostu okazywałem zdolność jej udźwignięcia.
-- **Bezczynność:** …… (Chrapie cicho)
-- **Synchronizacja:** Hm. Podwyższasz mi pensję. Entendu. W takim razie wybacz mi, bo mam sprawy do załatwienia…
-- **Wybór do składu:** Widzę, że mnie potrzebujesz.
-- **Wejście na etap:** Podejmuję zlecenie zewnętrzne.
-- **Wybór w walce:** Przypuszczam, że masz prośbę.
-- **Rozpoczęcie ataku:** Entendu, zrobię.
-- **Przełamanie wroga:** Zlecenie stopniowo zbliża się do ukończenia.
-- **Przełamanie:** Gasp.
-- **Pokonanie wroga:** Jeden został załatwiony.
-- **Własna śmierć:** Ah… Pozwól mi… chwilę odpocząć…
-- **Udana próba:** Wygląda na to, że… zdołam wyjść z pracy na czas.
-- **Nieudana próba:** To potwierdziło, że… czekają mnie nadgodziny.
-- **Zwycięstwo:** Zlecenie ukończone. Wracam do biura.
-- **Zwycięstwo EX CLEAR:** Zlecenie ukończone. …Mówisz, że dziś mogę wrócić do domu. Entendu. Ouf…
+- **Pozyskanie Tożsamości:** Hm… Nowe zadania proszę kłaść po lewej… Ach, wzywa mnie pan.
+- **Poranne powitanie:** …Ranek… już? Dziwne. Nie odbiłem jeszcze karty przy wyjściu.
+- **Popołudniowe powitanie:** Zdrzemnę się… chwilę. Proszę zjeść obiad… beze mnie…
+- **Wieczorne powitanie:** Nocą zwykle pracuję w terenie. Ach, zdrzemnąłem się wcześniej, więc nic mi nie jest.
+- **Rozmowa 1:** Zadanie, o którym pan mówił, załatwione. Mam jeszcze zlecenia od czterech osób, więc kolejną prośbę będę mógł przyjąć dopiero po nich.
+- **Rozmowa 2:** Dawno… nie wychodziłem z pracy. Ale powierzone mi zadania nie są skończone, więc nie ma rady.
+- **Rozmowa 3:** Ten napój… Pyta pan o niego? Nie, nie przepadam za nim. To po prostu jedyny sposób, by szybko pozbyć się zmęczenia.
+- **Rozmowa po synchronizacji 1:** Chce pan… przejąć część moich zadań? Nie rozumiem. To praca powierzona mnie. Nie ma potrzeby się nią dzielić.
+- **Rozmowa po synchronizacji 2:** Na początku nie było tyle pracy. Po prostu inni powierzali mi zadania, a ja byłem w stanie je wykonać.
+- **Bezczynność:** … (cicho pochrapuje)
+- **Synchronizacja:** Hm. Podwyżka. Rozumiem. W takim razie muszę skończyć resztę pracy…
+- **Wybór do składu:** Jestem panu potrzebny.
+- **Wejście na etap:** Praca w terenie. Rozpoczynam.
+- **Wybór w walce:** Ma pan jakąś prośbę?
+- **Rozpoczęcie ataku:** Tak zrobię.
+- **Przełamanie wroga:** Widać oznaki, że zadanie dobiega końca.
+- **Przełamanie:** Uch.
+- **Pokonanie wroga:** Jedno załatwione.
+- **Własna śmierć:** Ach… pozwolę sobie… chwilę… odpocząć…
+- **Udana próba:** Wyjście z pracy o czasie… wydaje się możliwe.
+- **Nieudana próba:** Nadgodziny… potwierdzone.
+- **Zwycięstwo:** Zakończone. Wracam do biura.
+- **Zwycięstwo EX CLEAR:** Zakończone. …Mam iść do domu prosto stąd? Rozumiem. Uff…
 - **Porażka:** Sprawy… się skomplikowały.
 
 ### 000 Zespół Nosorożców 4. Stada R Corp. — Meursault
@@ -739,30 +739,30 @@ Na koniec tury 1 Sojusznik z najwyższym Licznikiem Ładunku zyskuje Maks. Szybk
 
 #### Kwestie
 
-- **Pozyskanie Tożsamości:** Jestem gotowy. Pozwól, że zajmę szpice.
-- **Poranne powitanie:** Każdego poranka czuję, jakbym świeżo się wykluty.
-- **Popołudniowe powitanie:** Południe — pora treningu manewrów. Co do lunche, jadłem coś prostego.
-- **Wieczorne powitanie:** Noc przynosi z powrotem wspomnienia mojej selekcji.
-- **Rozmowa 1:** Ten skafander...? Przykro mi, ale tylko Drużyna Nosorożców może używać tego skafandra. Nie podniesiesz palca bez specjalnej procedury pozwalającej skafandrowi wykryć twe bioelektryctwo, a co dopiero znosić jego ciężar.
-- **Rozmowa 2:** Jesteśmy szpicami pola bitwy. Bronimy tych, którzy pracują z nami, i rozbijamy linie wroga.
-- **Rozmowa 3:** Trening może zdawać się nadmiernie częsty... lecz wszystko jest konieczne. Nieprzewidziane wysłanie może nadejść w każdej chwili. ...Mało kto z nich jednak wygląda na entuzjastycznie nastawionego.
-- **Rozmowa po synchronizacji 1:** Szczerze mówiąc, niewielu brakuje doświadczenia bojowego. Wstąpienie do R Corp. znaczy, że wkrótce będzie go pod dostatkiem, dlatego… Nie pragnę jednak wracać do nich pamięcią.
-- **Rozmowa po synchronizacji 2:** Łamanie i rozrywanie samego siebie to okropnie nieprzyjemne doświadczenie. Rozumiem jednak jego konieczność… Mam nadzieję, że nigdy sam tego nie doświadczysz.
-- **Bezczynność:** To zdaje się być dobry czas na beztlenowy wysiłek.
-- **Synchronizacja:** Zrozumiano. Przyniosę ci rezultaty tak dobre, jak twe wsparcie.
-- **Wybór do składu:** Ruszamy.
-- **Wejście na etap:** Rozpoczynam... sprężanie skafandra.
-- **Wybór w walce:** Nie jest tu bezpiecznie.
-- **Rozpoczęcie ataku:** Haah!
-- **Przełamanie wroga:** Ich linie są przerwane.
-- **Przełamanie:** Hmm…
-- **Pokonanie wroga:** Potwierdzam ustanie aktywności biologicznej.
-- **Własna śmierć:** Ah... czy muszę powtórzyć proces selekcji...?
-- **Udana próba:** Wybranie mnie przynosi sukces.
-- **Nieudana próba:** Nie przewidziałem... tego rezultatu.
-- **Zwycięstwo:** Wystarczający rezultat. Naprawię dzisiejsze błędy dodatkowym treningiem.
-- **Zwycięstwo EX CLEAR:** Skazitelny rezultat. Wynik możliwy dzięki surowemu procesowi selekcji Wylęgarni.
-- **Porażka:** Brakowało mi... doświadczenia bojowego... Będę odesłany do Wylęgarni, tedy...
+- **Pozyskanie Tożsamości:** Gotów. Pójdę na czele.
+- **Poranne powitanie:** Co rano, gdy się budzę, czuję się, jakbym wykluł się na nowo.
+- **Popołudniowe powitanie:** Południe. Czas na ćwiczenia manewrowe. Posiłek załatwiłem już naprędce.
+- **Wieczorne powitanie:** Nocą wracają dni selekcji.
+- **Rozmowa 1:** Ten kombinezon… Pyta pan o niego? Przykro mi, ale nie może go używać nikt poza naszym Zespołem Nosorożców. Ciężar to jedno, ale musi się sprzęgać z bioprądem, więc bez osobnego zabiegu nie zdoła pan nawet się w nim poruszyć.
+- **Rozmowa 2:** Odpowiadamy za samo czoło natarcia. Dla sojuszników odbijamy wszystko i łamiemy szyki wroga.
+- **Rozmowa 3:** Ćwiczenia mogą się wydawać zbyt częste… ale wszystkie są konieczne. Nigdy nie wiadomo, kiedy i gdzie przyjdzie ruszyć do akcji. …Choć mało kto bierze w nich czynny udział.
+- **Rozmowa po synchronizacji 1:** Szczerze mówiąc, brak doświadczenia bojowego to rzadkość. Kto wstąpi do R Corp., nabierze go aż do przesytu… Nie chcę do tego wracać.
+- **Rozmowa po synchronizacji 2:** Rozbijanie i rozrywanie samego siebie to wyjątkowo nieprzyjemne doświadczenie. Wiem, że to konieczne, więc rozumiem… Ale wolałbym, żeby pan tego nie zaznał.
+- **Bezczynność:** Dobra pora na krótki trening siłowy.
+- **Synchronizacja:** Rozumiem. W zamian za wsparcie przyniosę pewne wyniki bojowe.
+- **Wybór do składu:** Do akcji.
+- **Wejście na etap:** Ciśnienie w kombinezonie… podnoszę.
+- **Wybór w walce:** Tu jest niebezpiecznie.
+- **Rozpoczęcie ataku:** Hyyp!
+- **Przełamanie wroga:** Szyki wroga złamane.
+- **Przełamanie:** Mmm…
+- **Pokonanie wroga:** Potwierdzam ustanie funkcji życiowych.
+- **Własna śmierć:** Ach… znów czeka mnie selekcja…
+- **Udana próba:** Oto wynik wyselekcjonowanego.
+- **Nieudana próba:** Takiej sytuacji… nie przewidziałem.
+- **Zwycięstwo:** Niezły wynik. Dzisiejsze braki nadrobię ćwiczeniami.
+- **Zwycięstwo EX CLEAR:** Wynik bez zarzutu. Owoc surowej selekcji w Wylęgarni.
+- **Porażka:** Za mało… doświadczenia bojowego… Odeślą mnie z powrotem do Wylęgarni…
 
 ### 00 Młodszy Brat Środkowego Palca — Meursault
 

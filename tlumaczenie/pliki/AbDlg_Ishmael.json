@@ -31,10 +31,9 @@
       "origin": "ai"
     },
     "dataList[id=1].dialog": {
-      "pl": "Czy dam radę? Oczywiście. Nie ma nawet o co pytać.",
+      "pl": "Czy dam radę? Proszę nie pytać o rzeczy oczywiste.",
       "kr_sha256": "0e6bf8d7c9b46beee3a40991ed282b4278f335a81a4d24c8558a929f520e0e63",
-      "en_sha256": "9e4eb36172d5016808d38e40c681535aee78366937d698cb12a51eea0ed302e1",
-      "origin": "ai"
+      "en_sha256": "9e4eb36172d5016808d38e40c681535aee78366937d698cb12a51eea0ed302e1"
     },
     "dataList[id=1].teller": {
       "pl": "Ishmael",
@@ -43,10 +42,9 @@
       "origin": "ai"
     },
     "dataList[id=2].dialog": {
-      "pl": "To powinno być rozsądne. Dopóki plan za tym nie jest kompletnym wrakiem.",
+      "pl": "To jest wykonalne. Byle plan nie był do bani.",
       "kr_sha256": "aa244fecf03fc358e1fa8197009cb2c66e030faf81b2d5f9de1e8031f26c9cd1",
-      "en_sha256": "f6278fa37a6119ef4aa6dd5e40a5d6ac69c2b08783a0708f091be68ac59b4d95",
-      "origin": "ai"
+      "en_sha256": "f6278fa37a6119ef4aa6dd5e40a5d6ac69c2b08783a0708f091be68ac59b4d95"
     },
     "dataList[id=2].teller": {
       "pl": "Ishmael",
@@ -55,10 +53,9 @@
       "origin": "ai"
     },
     "dataList[id=3].dialog": {
-      "pl": "No cóż… Jeśli nikt inny się do tego nie kwapi, wystąpię ja.",
+      "pl": "No… Skoro nikt inny nie da rady, to muszę ja.",
       "kr_sha256": "508269be8cbd1caf80c2533c8e31c939cca52724a3634bb10da3c7ebf62c7efd",
-      "en_sha256": "a246167df8b0974800d8cb8718265249ce0ae8300c9548b4952ce25ecbe67184",
-      "origin": "ai"
+      "en_sha256": "a246167df8b0974800d8cb8718265249ce0ae8300c9548b4952ce25ecbe67184"
     },
     "dataList[id=3].teller": {
       "pl": "Ishmael",
@@ -67,10 +64,9 @@
       "origin": "ai"
     },
     "dataList[id=4].dialog": {
-      "pl": "Zgodzę się, ale to szczerze brzmi jak straszny plan.",
+      "pl": "Każe pan, to zrobię, ale plan wygląda na beznadziejny.",
       "kr_sha256": "1d81955dfe625661efced8dee66515187af417cd39f32661741718a9a06dff4f",
-      "en_sha256": "6e436d3b8f377b6c638d7e385257904ea456e8cbcdd6d991e4962fd0f4004412",
-      "origin": "ai"
+      "en_sha256": "6e436d3b8f377b6c638d7e385257904ea456e8cbcdd6d991e4962fd0f4004412"
     },
     "dataList[id=4].teller": {
       "pl": "Ishmael",
@@ -79,10 +75,9 @@
       "origin": "ai"
     },
     "dataList[id=5].dialog": {
-      "pl": "Serio? Luzowanie się śrub? Jestem rozczarowany. Nie odzywaj się do mnie.",
+      "pl": "Postradał pan zmysły? Oszalał pan? Jestem rozczarowana. Proszę do mnie nie mówić.",
       "kr_sha256": "8b9145ddb8e14bbdfb7581cebf842d3165bacd620f8242ff8dc4f1d27ca87326",
-      "en_sha256": "97236db1b69af25ac7dba2079e3f414def8f29d5e01f1b80b8a04a69d928c0a1",
-      "origin": "ai"
+      "en_sha256": "97236db1b69af25ac7dba2079e3f414def8f29d5e01f1b80b8a04a69d928c0a1"
     },
     "dataList[id=5].teller": {
       "pl": "Ishmael",
@@ -91,10 +86,9 @@
       "origin": "ai"
     },
     "dataList[id=6].dialog": {
-      "pl": "Mimo wszystko… Jakoś mi się to udało.",
+      "pl": "Jakoś… się udało.",
       "kr_sha256": "ecf6603f21d6e92e5d36dc2fcdfd12b62655fbb38ae5d9af86c7118329249a58",
-      "en_sha256": "07ee1910e4e660a0e8ed0e514fd505d178310e6a4f83211bb1072975e7fe796f",
-      "origin": "ai"
+      "en_sha256": "07ee1910e4e660a0e8ed0e514fd505d178310e6a4f83211bb1072975e7fe796f"
     },
     "dataList[id=6].teller": {
       "pl": "Ishmael",
@@ -103,10 +97,9 @@
       "origin": "ai"
     },
     "dataList[id=7].dialog": {
-      "pl": "Powinieneś był kazać komuś innemu się tym zająć. Nie obwiniaj mnie o to.",
+      "pl": "Trzeba było posłać kogoś innego. Tylko proszę nie zwalać winy na mnie.",
       "kr_sha256": "7d0e8942746bedbb97528b7c8d874b7d5ce97438ebabb3190f96927419e3c8f1",
-      "en_sha256": "49d484a156f79f6a79846f8427968d572329fbf0fdaebf233003321a4db38268",
-      "origin": "ai"
+      "en_sha256": "49d484a156f79f6a79846f8427968d572329fbf0fdaebf233003321a4db38268"
     },
     "dataList[id=7].teller": {
       "pl": "Ishmael",

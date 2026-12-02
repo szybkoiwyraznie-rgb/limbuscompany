@@ -1,526 +1,439 @@
 {
   "entries": {
     "dataList[id=1050602].desc": {
-      "pl": "„Dziękujemy, wielkie dzięki...”\n\nMieszkańcy, oswobodzeni od groźby Klanu Kurokumo, po kolei kłaniają się i dziękują nam.\n\n„Lecz... Nie wyglądacie na miejscowych.”\n\n„Jeśli nie przeszkadza to naszemu pytaniu... kimże jesteście?”",
+      "pl": "“Ojej, dziękujemy…”\n\nMieszkańcy uwolnieni spod samowoli Klanu Kurokumo kłaniają się jeden po drugim w podzięce.\n\n“Tylko że… nie widzieliśmy tu jeszcze takich strojów…”\n\n“Czy można wiedzieć, kim państwo są?”",
       "kr_sha256": "0b0500640df7847a588006d8dbb0077fab425480d0385d877e39e981e82f2963",
-      "en_sha256": "67a86e750fdcb6baa4165605329b4dc34454d98825f688e5907f1e4eba097923",
-      "origin": "ai"
+      "en_sha256": "67a86e750fdcb6baa4165605329b4dc34454d98825f688e5907f1e4eba097923"
     },
     "dataList[id=1050602].name": {
-      "pl": "Czarna Księga — wybór #2",
+      "pl": "Czarna Księga: drugi wybór",
       "kr_sha256": "a4a4d216a5bc0262aa9761051eee58c3b47bff705afa35489a0d3a6a1d31ab97",
-      "en_sha256": "889d0a9b94309d3cf22878bf148d0e728882b269ca383d288ce5dc9d9312ed61",
-      "origin": "ai"
+      "en_sha256": "889d0a9b94309d3cf22878bf148d0e728882b269ca383d288ce5dc9d9312ed61"
     },
     "dataList[id=1050602].options[#0].message": {
-      "pl": "Mówimy, że po prostu przechodzimy obok.",
+      "pl": "Powiedzieć, że tylko tędy przechodzimy.",
       "kr_sha256": "1c4cfee1d365bf620c5c29dbbb449749d04c4bb7bc3db5b8537918c13ccd87f2",
-      "en_sha256": "9b5478cfbe6623a31cf73ca6518230b2e1308f07210f46ccd65839dbb9e94d48",
-      "origin": "ai"
+      "en_sha256": "9b5478cfbe6623a31cf73ca6518230b2e1308f07210f46ccd65839dbb9e94d48"
     },
     "dataList[id=1050602].options[#0].result[#0]": {
-      "pl": "„Eee...?”\n\nMieszkańcy wyglądają na zdezorientowanych.\n\n„Po prostu... „przechodzi pan obok” z taką gromadą ludzi za sobą?”\n\nMoże powinienem był się bardziej zastanowić, zanim odpowiem...\n\n„Po co pan nam pomaga, skoro nie ma nic do czynienia z Klanem Kurokumo...?”\n\nSpojrzeli na siebie, wyraźnie zdezorientowani.\n\n„N-niemniej dziękujemy.”\n\n„U-udanych dalszych przechadzek!”\n\nPo tych słowach pośpiesznie oddalili się z miejsca.",
+      "pl": "“Słucham…?”\n\nMieszkańcy patrzą zdezorientowani.\n\n“Prowadzi pan tylu ludzi… i tylko tędy przechodzi?”\n\nWyszło niezręcznie? Może trzeba było lepiej się zastanowić nad odpowiedzią…\n\n“Skoro nic was nie łączy z Klanem Kurokumo, to po co nam pomagać…”\n\nPrzez chwilę spoglądali po sobie, nie kryjąc konsternacji…\n\n“A, w każdym razie dziękujemy.”\n\n“Szczęśliwej, szczęśliwej drogi!”\n\nPo czym pospiesznie się ulotnili.",
       "kr_sha256": "786030d54e313193b5588c464071341cb626304e487baa88bdce5399364c64c8",
-      "en_sha256": "c712671eda9ece04a98dee7a9244616332ab5f33239c1f4717456127093c69ba",
-      "origin": "ai"
+      "en_sha256": "c712671eda9ece04a98dee7a9244616332ab5f33239c1f4717456127093c69ba"
     },
     "dataList[id=1050602].options[#1].message": {
-      "pl": "Mówimy, że jesteśmy z Rodu Ostrza.",
+      "pl": "Powiedzieć, że jesteśmy z Rodu Ostrza.",
       "kr_sha256": "d3c709be107646c095276014bebe46591cea8c430e2da8c1457b1b59d26289de",
-      "en_sha256": "edb2ef524570b956a612665bfebf90f84e8302928f4a454f84dd00164b40806e",
-      "origin": "ai"
+      "en_sha256": "edb2ef524570b956a612665bfebf90f84e8302928f4a454f84dd00164b40806e"
     },
     "dataList[id=1050602].options[#1].messageDesc": {
       "pl": "Test z ułatwieniem (Pycha). Sukces: otrzymujesz E.G.O Gift (uniwersalny)",
       "kr_sha256": "3313e883f6f773199ef279a1437496010973f71f1bf9c89d654e6863c6e5d2e1",
-      "en_sha256": "7dca11d6dc7d95e5b5d70f8e36b56d65a0d7d43657282250b10a4b1cef182198",
-      "origin": "ai"
+      "en_sha256": "7dca11d6dc7d95e5b5d70f8e36b56d65a0d7d43657282250b10a4b1cef182198"
     },
     "dataList[id=10506].desc": {
-      "pl": "„To teren Klanu Kurokumo od tej pory.”\n\n„Trudno wam zrozumieć, że za korzystanie z naszej drogi trzeba płacić myto? Co?”\n\nLudzie w szatach Klanu Kurokumo zasłaniają drogę nieuzbrojonym mieszkańcom, strasząc ich.\n\n„... Widocznie ta wymówka wystarczyła im, by dotlić i nasz teren.”\n\nAeng-du nie ukrywa swojej oburzenia. Zgrzyta zębami.\n\nCo z nimi zrobimy?",
+      "pl": "“Od teraz ten teren należy do Klanu Kurokumo.”\n\n“Chcecie przejść, to płaćcie myto!”\n\nLudzie wyglądający na członków Klanu Kurokumo zastępują drogę bezbronnym mieszkańcom i ich zastraszają.\n\n“…Raz znaleźli pretekst, a teraz panoszą się nawet w naszym rewirze.”\n\nAeng-du zgrzyta zębami, nie kryjąc gniewu.\n\nCo z nimi zrobić?",
       "kr_sha256": "ffafe2bce120c8e7bd6ae076dbb21ab6b1129c3a73bd1f2fe410c2a0cdece153",
-      "en_sha256": "365bf6406d38263105eab529507ec5a923bbdff06def78533ecde8e2cecf454e",
-      "origin": "ai"
+      "en_sha256": "365bf6406d38263105eab529507ec5a923bbdff06def78533ecde8e2cecf454e"
     },
     "dataList[id=10506].name": {
-      "pl": "Czarna Księga — wybór",
+      "pl": "Czarna Księga: wybór",
       "kr_sha256": "ce431cb48daf5f561e1b6d440757af2d5efe200f2987ccc0b7e0c3e5670c02ec",
-      "en_sha256": "3f78da3de06eaaed93506902143c3b2f469d484aba9ff22595e951a2ad4b960b",
-      "origin": "ai"
+      "en_sha256": "3f78da3de06eaaed93506902143c3b2f469d484aba9ff22595e951a2ad4b960b"
     },
     "dataList[id=10506].options[#0].message": {
-      "pl": "Ratujemy mieszkańców.",
+      "pl": "Uratować mieszkańców.",
       "kr_sha256": "eb6475e2bb39127fef88697d69f5dee589a0b82696366513b1dd3fc1221bd59a",
-      "en_sha256": "1c9678755975cbcb73b1e5b2addd89686c3e01004b8e22b05873b8c637dbe20d",
-      "origin": "ai"
+      "en_sha256": "1c9678755975cbcb73b1e5b2addd89686c3e01004b8e22b05873b8c637dbe20d"
     },
     "dataList[id=10506].options[#0].messageDesc": {
-      "pl": "Zależnie od kolejnego wyboru otrzymujesz E.G.O Gift (uniwersalny)",
+      "pl": "Po wyborze: w zależności od kolejnego wyboru otrzymujesz E.G.O Gift (uniwersalny)",
       "kr_sha256": "1536513bacc40a7be8bacf3ef995078dfd96f1c0e5c834ca5f287b2417e4f87f",
-      "en_sha256": "7c5f641db8a12c3edbdd5455d687f22770aa96ef6b3727e7b63b3f9907911f96",
-      "origin": "ai"
+      "en_sha256": "7c5f641db8a12c3edbdd5455d687f22770aa96ef6b3727e7b63b3f9907911f96"
     },
     "dataList[id=10506].options[#1].message": {
-      "pl": "Przymykamy oko.",
+      "pl": "Przejść obok, udając, że nic się nie dzieje.",
       "kr_sha256": "ece1093dc4e6d63244b9a9373e6635ec6a5339b35555c6c7f2154ddd24506cdd",
-      "en_sha256": "69569c0243700fa7d56215e550b2633629652ce4bdf21c0d6678feeda40f7693",
-      "origin": "ai"
+      "en_sha256": "69569c0243700fa7d56215e550b2633629652ce4bdf21c0d6678feeda40f7693"
     },
     "dataList[id=10506].options[#1].result[#0]": {
-      "pl": "„Kolejny dzień, kolejny napad w Mieście.”\n\nJeden z Grzeszników wzdycha z westchnieniem.\n\n„……”\n\nAeng-du stoi z błagalnym spojrzeniem, byśmy coś zrobili, ale w końcu nie wychodzi naprzód.\n\nJeśli mamy przetrwać nadchodzące zmagania i zmierzyć się z Kimem w Bambusowym Kapeluszu, który czeka na końcu tej ścieżki...\n\n... lepiej unikać walk ponad potrzebę.\n\nZ niezłym posmakiem w ustach omijamy zajście.",
+      "pl": "“W Mieście to codzienność.”\n\nOdzywa się z westchnieniem ktoś z Grzeszników.\n\n“…”\n\nAeng-du stoi z miną, jakby pytała, czy naprawdę nic się nie da zrobić, ale nie rusza się z miejsca.\n\nJeśli mamy przetrwać nadchodzące walki i w końcu stawić czoła Zniekształconemu Kimowi w Kapeluszu…\n\nlepiej unikać walk ponad potrzebę.\n\nZ niesmakiem minęliśmy zamieszanie i poszliśmy dalej.",
       "kr_sha256": "4114c9741d04ccf69244ac8c2ed77e6805c52b0a22231bc72a033bba57ecf491",
-      "en_sha256": "23a601fefd0c800228d6e7bbd1b91eda4b17837189d79f05dab9e7cb269f6115",
-      "origin": "ai"
+      "en_sha256": "23a601fefd0c800228d6e7bbd1b91eda4b17837189d79f05dab9e7cb269f6115"
     },
     "dataList[id=10507].desc": {
-      "pl": "„To chyba karczma...”\n\nBar czy oberża tętni życiem, goście wesoło szturchają się słowami. Wszyscy zdają się w świetnym humorze.\n\nTrójka wśród gapiów przekomarza się wyjątkowo ostrygiście, wskazując sobie palcami.\n\n„Nie, NIE! Nie rozumiem, czego tu w ogóle się spierać! Klinga to oręż stworzony do cięcia, i «słusznie» posługiwać się nią, ciąć nią.”\n\n„Nie znasz się! Dźgnąć jeden punkt z całej siły, a przeciwnik padnie na pewno!”\n\n„... Oboje się mylicie. Z niedbałych cięć i pchnięć przeciwnik co najwyżej się wkurzy. I tak podniesie się na nogi!”\n\n„Złać mu czaszkę tępym końcem — jelec albo pochwa — i powalić na dobre! Odbierać mu przytomność, by się nie podniósł!”\n\nTrójka zdawała się toczyć poważny wywód, więc stanęliśmy posłuchać sporu...\n\nNagle odwrócili się w naszą stronę i zawołali nas.\n\n„Wy tam! Z daleka widać, że umiecie obchodzić się z orężem!”\n\n„Odpowiedzcie. Co jest najskuteczniejszym cięciem mieczem!”\n\n„Naturalnie cięcie najsprawniej posługuje się klingą?”\n\nCo na to odpowiedzieć?",
+      "pl": "“Czy to karczma…”\n\nW lokalu przypominającym szynk ludzie gwarzą w dobrym humorze.\n\nNiektórzy wytykają się palcami, podnosząc głos.\n\n“Nie, nie! Miecz z natury służy do cięcia! Tnąc, szermierz postępuje jak należy!”\n\n“Co ty wiesz! Skupić siłę w jednym punkcie i pchnąć raz, a dobrze - oto cios, który zabija na miejscu!”\n\n“…Obaj się mylicie. Jak się byle jak tnie i kłuje, wróg i tak zaraz wstanie.”\n\n“Trzeba go grzmotnąć w łeb rękojeścią albo pochwą, żeby mu się w głowie zakręciło i już się nie podniósł!”\n\nWyglądało to na jakąś głęboką dysputę, więc przystanęliśmy na chwilę, żeby posłuchać…\n\na oni, widząc nas, zagadnęli.\n\n“Hej, wy! Na pierwszy rzut oka widać, żeście wojownicy!”\n\n“Odpowiedzcie. Jaki cios mieczem jest najlepszy?”\n\n“Rzecz jasna, cięcie stoi najwyżej, prawda?”\n\nCo odpowiedzieć?",
       "kr_sha256": "8af5d1db61809b406c7c78c04020da08076a2806f2d6608961b5438f75e16648",
-      "en_sha256": "024481ec58ac1b3084e62c0cb55bc9e3b56278011cb70c44b6361b11b4801fd9",
-      "origin": "ai"
+      "en_sha256": "024481ec58ac1b3084e62c0cb55bc9e3b56278011cb70c44b6361b11b4801fd9"
     },
     "dataList[id=10507].name": {
-      "pl": "Zardzewiały Jelec — wybór",
+      "pl": "Zardzewiała Rękojeść: wybór",
       "kr_sha256": "e4da300ae06e87819fe713c3f4750313f86c8bf9c6ad1da5648d8f7c960ff4c4",
-      "en_sha256": "36208ab275e755e90f33647f28e8c2973470d336a916cc2929e468c0aba5fc3f",
-      "origin": "ai"
+      "en_sha256": "36208ab275e755e90f33647f28e8c2973470d336a916cc2929e468c0aba5fc3f"
     },
     "dataList[id=10507].options[#0].message": {
-      "pl": "Zgadza się. Cięcie to właściwa droga dla klingi.",
+      "pl": "Owszem. Sztuka miecza najlepiej nadaje się do cięcia.",
       "kr_sha256": "789ff03e24263f0e16ee5992c3455689f0ba31ddb86c2c88082687cf3dbdac83",
-      "en_sha256": "16ec0f8c8faabc0ffcbf017dcbed74d7e647ff2c02d79142f8b1a3c03254ad37",
-      "origin": "ai"
+      "en_sha256": "16ec0f8c8faabc0ffcbf017dcbed74d7e647ff2c02d79142f8b1a3c03254ad37"
     },
     "dataList[id=10507].options[#0].messageDesc": {
       "pl": "Test z ułatwieniem (Żądza · Pycha). Sukces: otrzymujesz E.G.O Gift (Cięcie)",
       "kr_sha256": "4da6171465793845748dd3eb5f0f9abc5e93d217984966a2979a623970065c69",
-      "en_sha256": "c0aacc49a91b57b3ff4b388bb5a54b1138dc49e29aff4c3a2a0f471aae7cb426",
-      "origin": "ai"
+      "en_sha256": "c0aacc49a91b57b3ff4b388bb5a54b1138dc49e29aff4c3a2a0f471aae7cb426"
     },
     "dataList[id=10507].options[#1].message": {
-      "pl": "Nieprawda. Cięcie, Przebicie i Uderzenie — każde ma swoje zastosowanie.",
+      "pl": "Nieprawda. Cięcie, przebicie i uderzenie - każde ma swoje zastosowanie.",
       "kr_sha256": "82d1e9a4a384534ac5dff8823b42c4906b5a8b24e49d68494124335f6a6d3e23",
-      "en_sha256": "cb4cd0ab0649e73bfd5b8f10e4687a3d73c1498e45bbe3e9582b7800359d75c7",
-      "origin": "ai"
+      "en_sha256": "cb4cd0ab0649e73bfd5b8f10e4687a3d73c1498e45bbe3e9582b7800359d75c7"
     },
     "dataList[id=10507].options[#1].result[#0]": {
-      "pl": "„Hm.”\n\nTrójka nagle robi się dobitnie skrępowana.\n\n„To właściwa odpowiedź, nieprawdaż?”\n\n„To z pewnością podręcznikowa odpowiedź.”\n\n„Nie tak, byśmy nie znali właściwej odpowiedzi...”\n\nOdsączają po kolei połyk z powściągliwością w kubkach.\n\n„A co, myślisz, że siadamy tu i gadamy o orężu jak generałowie szykujący się do wojny?”\n\n„To po prostu wesoły temat do kłótni przy trunkach. Cóż za sposób na zabicie nastroju tak nudną odpowiedzią...”\n\n„Bah, dość. Droga wolna, skoro tak!”\n\nOdwrócili się do nas plecami i wrócili do picia, najwyraźniej tracąc zainteresowanie...",
+      "pl": "“Hmm.”\n\nCała trójka krzywi się z niezadowoleniem.\n\n“Słuszna racja.”\n\n“Słuszna, a jakże.”\n\n“My też to wiemy…”\n\nChyba ich to rozjątrzyło, bo każdy jednym haustem wychyla kielich.\n\n“Myślisz, że gadamy o tym, bo się do wojny szykujemy?”\n\n“To po prostu dobry temat do pogawędki przy kieliszku, a ty z taką nudną odpowiedzią…”\n\n“E tam, dość. Idźcie swoją drogą!”\n\nStracili chyba zainteresowanie, bo odwrócili się do nas plecami i znów zasiedli przy stole…",
       "kr_sha256": "babfd6567eed0a94e45850a5ee17e23914f500862c8e6641c04243ccc6a16234",
-      "en_sha256": "f833dc949e50b61d7148d86bb0368c780ec4c9cf4e26a02cadc9bcc019465aa9",
-      "origin": "ai"
+      "en_sha256": "f833dc949e50b61d7148d86bb0368c780ec4c9cf4e26a02cadc9bcc019465aa9"
     },
     "dataList[id=10508].desc": {
-      "pl": "„Coś tu dziwnego... ta mgła...”\n\nNie wiadomo od kiedy, ale gęsta warstwa mgły opadła wokół nas.\n\n„Słyszałem opowieść o takiej nocnej przechadzce. W niej nieuważny wędrowiec bezmyślnie błądzi w gęstniejącą mgłę i staje przed czymś spoza tego świata—”\n\n„AAARGH! Przestań, przestań!”\n\nKiedy Grzesznicy zaczęli głośno przekomarzać się ze sobą, dostrzegłem, że w pełzającym rzedzie coś mglanego stoi nam na drodze.\n\n„Czy ono... tańczy?”\n\nTajemnicze coś, ubrane na biało, tanecznie wirowało przed nami z wielką klingą w dłoni.\n\nGdy spotkało moim wzrokiem... znaczy, gdy mi się tak zdawało...\n\n... W mej dłoni niepostrzeżenie wylądowała klinga w starej pochwce.\n\nCo mam z nią zrobić?",
+      "pl": "“Coś tu nie tak… Ta mgła…”\n\nNie wiadomo kiedy, otoczyła nas mgła.\n\n“Jest taka opowieść. Idzie człek nocą i ani się obejrzy, jak zabłądzi tam, gdzie złowieszczo zaległa mgła, a tam ujrzy coś nie z tego świata…”\n\n“Aaaa! Przestań, przestań!”\n\nGdy Grzesznicy hałaśliwie się przekrzykiwali, zorientowałem się, że przed nami majaczy coś mglistego.\n\n“Czy to coś… tańczy?”\n\nNiewiadoma istota w białym stroju zdaje się tańczyć lekko i zwiewnie z wielkim mieczem w dłoni.\n\nA kiedy pomyślałem, że nasze spojrzenia się spotkały…\n\nw mojej dłoni nagle znalazł się miecz tkwiący w starej pochwie.\n\nCzego to ode mnie chce?",
       "kr_sha256": "625f2c91c14056eed1688bf4d2f074bf234f86acc2eaa0bd7546a977b7aee49e",
-      "en_sha256": "745d65f79d84da7cef055bcd8d26f1c13a116497a9110c785f123a33817698fc",
-      "origin": "ai"
+      "en_sha256": "745d65f79d84da7cef055bcd8d26f1c13a116497a9110c785f123a33817698fc"
     },
     "dataList[id=10508].name": {
-      "pl": "Połamana i Złamana Klinga — wybór",
+      "pl": "Pokruszone Ostrze, Złamane Ostrze: wybór",
       "kr_sha256": "0dfe4cbd981671c40d2886d27f7f8d01faf3762d9c987da45e9d1b76506ab7d1",
-      "en_sha256": "07f8e19d1e074b205f7a5b506a36452037f1bc398e9c803478a9c96a15d5b6a8",
-      "origin": "ai"
+      "en_sha256": "07f8e19d1e074b205f7a5b506a36452037f1bc398e9c803478a9c96a15d5b6a8"
     },
     "dataList[id=10508].options[#0].message": {
-      "pl": "Przyjmę postawę, jak do dobycia miecza.",
+      "pl": "Przybrać postawę do dobycia miecza.",
       "kr_sha256": "5421bbf963b171f30375740b668bd0f2cdb9994053b2264a20b0ef32e955afd4",
-      "en_sha256": "08c1c459aa5c2909683fbcb6aecd9e3a5edfc0758f48bc8e17ed4c5a57973df2",
-      "origin": "ai"
+      "en_sha256": "08c1c459aa5c2909683fbcb6aecd9e3a5edfc0758f48bc8e17ed4c5a57973df2"
     },
     "dataList[id=10508].options[#0].messageDesc": {
       "pl": "Test z ułatwieniem (Żądza · Przygnębienie). Sukces: otrzymujesz E.G.O Gift (Krwawienie)",
       "kr_sha256": "ba824824e7549f5a24f3fe4fd86c708cf5534cdbffe479dfbc6645b0fad419c7",
-      "en_sha256": "b1370182279fbf3e016ef3c0f34ddbc2ed181a2da94c28b668d00db123aa7ef7",
-      "origin": "ai"
+      "en_sha256": "b1370182279fbf3e016ef3c0f34ddbc2ed181a2da94c28b668d00db123aa7ef7"
     },
     "dataList[id=10508].options[#1].message": {
-      "pl": "Wyjmę klingę z pochwy i opuszczę ją przy boku.",
+      "pl": "Dobyć miecza i swobodnie go opuścić.",
       "kr_sha256": "d098e1c3e577ed6b2c664d43e124c59775af307ba021bf438ad6cf759bfcf8de",
-      "en_sha256": "0542683b00cb3798eeff3927c4f184054abc45d678b683509e64b4b8ea59f4fa",
-      "origin": "ai"
+      "en_sha256": "0542683b00cb3798eeff3927c4f184054abc45d678b683509e64b4b8ea59f4fa"
     },
     "dataList[id=10508].options[#1].messageDesc": {
       "pl": "Test z ułatwieniem (Pycha · Gniew). Sukces: otrzymujesz E.G.O Gift (Oddech)",
       "kr_sha256": "b9cf9a3935bbe4ca008adc79b3c8df8b472527b463d350e24b77e8310bc24fd5",
-      "en_sha256": "443a7471c6f5c7d1372f1c21c5881505747e2dbb6a691d7f44206091d014a6fb",
-      "origin": "ai"
+      "en_sha256": "443a7471c6f5c7d1372f1c21c5881505747e2dbb6a691d7f44206091d014a6fb"
     },
     "dataList[id=10508].options[#2].message": {
-      "pl": "Zostawmy klingę, uciekajmy.",
+      "pl": "Rzucić miecz i uciekać.",
       "kr_sha256": "62849421f0a30a093ad333edc515eb2d30bb70a54973a53dc9c05fb5d59dba6b",
-      "en_sha256": "b40ee795d49ecb530048d1750766ea183a3d8d7d875874013bd121bc06f60021",
-      "origin": "ai"
+      "en_sha256": "b40ee795d49ecb530048d1750766ea183a3d8d7d875874013bd121bc06f60021"
     },
     "dataList[id=10508].options[#2].result[#0]": {
-      "pl": "To nie jest Zniekształcenie, z którym mamy się uporać, a firma nie nakazała z nim walczyć.\n\nZ nieznanym zawsze lepiej unikać walki, jeśli nie jest konieczna.\n\nRzuciłem klingę na ziemię i oddaliłem się z Grzesznikami w inne miejsce.\n\n... Chichot płaczliwy zdawał się iść za mną przez całą drogę.",
+      "pl": "To nie Anomalia, z którą musimy się mierzyć, ani cel wyznaczony przez firmę.\n\nWalki z czymś nieznanym, jeśli nie jest konieczna, zawsze lepiej unikać.\n\nRzuciłem miecz na ziemię i razem z Grzesznikami oddaliłem się stamtąd.\n\n…Przez całą drogę miałem wrażenie, że ściga nas śmiech podobny do szlochu.",
       "kr_sha256": "22e3935a4eb067da7e465eea7b895f760d9221367b1a39c814dc0236dde7e7e3",
-      "en_sha256": "5dd4d2b638d9ce7d4306f23419fb1303c27aa72a195aa7702579f5e4ab5daca3",
-      "origin": "ai"
+      "en_sha256": "5dd4d2b638d9ce7d4306f23419fb1303c27aa72a195aa7702579f5e4ab5daca3"
     },
     "dataList[id=10509].desc": {
-      "pl": "Wzdłuż kamiennej płoty dobiegają głosy dwóch wędrowców. Oboje noszą przy boku klingi.\n\n„Żal mi tu ludzi...”\n\n„Cóż, decyzja Skrzydła jest dla jego piór ostateczna. Mało mogą zrobić.”\n\nUbiór jednego z nich wyraźnie odstaje — może to nie stąd.\n\n„Jednak to, że pozwolili Klanowi Kurokumo wejść tak głęboko, to już przesada.”\n\n„Skrzydło zajęte jest innym: furkotaniem skrzydeł. Reszta staje się nieistotna.”\n\nBrzmi jak rozmowa o obecnym S Corp.\n\n„Kolejni obcy. Jak wygodnie.”\n\nPara zatrzymuje się i odwraca do nas twarze.\n\n„Klan Kurokumo... nie. Nie nosicie ich szat. Nie wyglądacie też na chłopów łaknących zysku w chaosie Zaułków...”\n\n„No cóż. Co wy, obcy, sądzicie o obecnym klimacie?”\n\nCo na to odpowiedzieć?",
+      "pl": "Gdy szliśmy wzdłuż kamiennego muru, usłyszałem rozmowę dwóch przechodniów z mieczami u pasa.\n\n“Szkoda tutejszych ludzi…”\n\n“Cóż, skoro Skrzydło tak postanowiło, co mogą zrobić zwykłe pióra.”\n\nJeden z nich jest dość osobliwie ubrany; może to ktoś nietutejszy.\n\n“Ale żeby tak wpuścić tu tych z Klanu Kurokumo, to chyba przesada.”\n\n“Skrzydło zajęte jest tylko trzepotaniem, nie w głowie mu takie drobiazgi.”\n\nChyba mówią o obecnym S Corp.\n\n“O, jak raz przybyło nam nietutejszych.”\n\nIdący przed nami nie wiadomo kiedy się zatrzymali i patrzyli na nas.\n\n“Klan Kurokumo… to nie wy. Na zwykły lud, który chce się obłowić w zamęcie Zaułków, też nie wyglądacie.”\n\n“A zatem, co sądzisz o obecnym położeniu?”\n\nCo odpowiedzieć?",
       "kr_sha256": "3c8c7d647b204cf953308d28c57c787d0226da907e18e200f243f21b481d2b42",
-      "en_sha256": "6fb46f3c0450f5ae7a145c5e5c003f6f954e8d6e94ce603017da2197f4974f8e",
-      "origin": "ai"
+      "en_sha256": "6fb46f3c0450f5ae7a145c5e5c003f6f954e8d6e94ce603017da2197f4974f8e"
     },
     "dataList[id=10509].name": {
-      "pl": "Czerwony Kit — wybór",
+      "pl": "Czerwony Chwost: wybór",
       "kr_sha256": "7dad6a60dec66c11903e734c7688beeb125c9448fc310da88bd51ed849904a21",
-      "en_sha256": "96a492d80f33d77297bf8767a56065ef82bcb935485645e8bd3343c9f16c5405",
-      "origin": "ai"
+      "en_sha256": "96a492d80f33d77297bf8767a56065ef82bcb935485645e8bd3343c9f16c5405"
     },
     "dataList[id=10509].options[#0].message": {
-      "pl": "To Miasto. Tak właśnie kończą się drobne rybki wciągnięte w wielkie konflikty.",
+      "pl": "Czy nie wszędzie w Mieście tak jest? Gdzie drwa rąbią, tam wióry lecą.",
       "kr_sha256": "20feefd48e52d327346048f3a85af1b65feb58d1f13c49375f3039ea74fcfd61",
-      "en_sha256": "ebc8f040cc78408c3585689798d7d10bdcc719bd8e4c2aadaf8ee0727b541677",
-      "origin": "ai"
+      "en_sha256": "ebc8f040cc78408c3585689798d7d10bdcc719bd8e4c2aadaf8ee0727b541677"
     },
     "dataList[id=10509].options[#0].messageDesc": {
       "pl": "Test z ułatwieniem (Przygnębienie · Pycha). Sukces: otrzymujesz E.G.O Gift (Cięcie)",
       "kr_sha256": "24d7371d0a223bc661ff4d10cbfda69fc0308c15877a3a59213d321e34e55609",
-      "en_sha256": "7a1d26e9b7d2665a22c4c4e32af4f4368d8dea1d62d73c51b32ec24afb4c1b22",
-      "origin": "ai"
+      "en_sha256": "7a1d26e9b7d2665a22c4c4e32af4f4368d8dea1d62d73c51b32ec24afb4c1b22"
     },
     "dataList[id=10509].options[#1].message": {
-      "pl": "Nie mam zdania w tej sprawie. Szkoda jednak, że tak jest.",
+      "pl": "Żadnych przemyśleń. Choć szkoda ich.",
       "kr_sha256": "bdb1d05663387e008c91c56fecafccc6c27ef9cdfd7c805596e45c7ae886c79d",
-      "en_sha256": "0204894ae1ff6b41fda42de7adaf2bf6ad1e967775c2bc423ecfac261278772b",
-      "origin": "ai"
+      "en_sha256": "0204894ae1ff6b41fda42de7adaf2bf6ad1e967775c2bc423ecfac261278772b"
     },
     "dataList[id=10509].options[#1].result[#0]": {
-      "pl": "„Szkoda, mówisz...”\n\nMężczyzna z klingą krzyżuje ramiona i głęboko wzdycha.\n\n„No dobrze, można i tak patrzeć. Myśli powinny pozostać wolne, to pewne.”\n\n„Jednak jeśli nie masz zdania, miej świadomość, że litość może być w sobie grzechem.”\n\nPara odchodzi. Oboje mają ponurą minę.",
+      "pl": "“Szkoda, powiadasz…”\n\nTen z mieczem krzyżuje ręce na piersi i ciężko wzdycha.\n\n“Cóż, można i tak na to patrzeć. Myśl winna być wolna.”\n\n“Wiedz jednak, że jeśli nie masz żadnych przemyśleń, to pochopne litowanie się też bywa grzechem.”\n\nObaj z posępnymi minami odwrócili się i gdzieś odeszli.",
       "kr_sha256": "d34f7c45bc5ad7323b0f00068851b196f19a140ea8854a6abdc5e603020ceef2",
-      "en_sha256": "775694f65811681a935776000736cc4c6b951a67390d274d4beaa7e7487b838a",
-      "origin": "ai"
+      "en_sha256": "775694f65811681a935776000736cc4c6b951a67390d274d4beaa7e7487b838a"
     },
     "dataList[id=10510].desc": {
-      "pl": "Migoczące błękitne litery unoszą się przed tobą.\n\nUkład tych podobnych słów tak się plącze, że trudno pojąć, co chcą powiedzieć.\n\nPowiedzieć, że to, co słuszne, jest słuszne, a to, co złe, jest złe, nie jest słuszne,\n\nlecz nie znaczy to, że powiedzieć, iż to, co złe, jest słuszne, a to, co słuszne, jest złe, jest złe.\n\nPowiedzieć, że to, co złe, jest słuszne, a to, co słuszne, jest złe, nie jest złe,\n\na powiedzieć, że to, co słuszne, jest słuszne, a to, co złe, jest złe, znaczy w istocie, że to złe jest słuszne.\n\n... Czy chce mojej oceny tych słów?\n\nO czym ono w ogóle mówi?",
+      "pl": "Przed oczami unoszą się litery z niebieskiego światła.\n\nPodobne słowa ciągną się rzędami, więc trudno cokolwiek z nich zrozumieć.\n\n‘Nazywać słuszne słusznym, a błędne błędnym - to niesłuszne,’\n\n‘a nazywać błędne słusznym, a słuszne błędnym - to nie jest niesłuszne.’\n\n‘Nazywać błędne słusznym, a słuszne błędnym - to nie błąd,’\n\n‘a nazywać słuszne słusznym, a błędne błędnym - to właśnie nazywać ten błąd słusznym.’\n\n…Czy ktoś oczekuje mojego zdania o tych słowach?\n\nCo to może znaczyć?",
       "kr_sha256": "42c1409eff39d3292f74019584ac3a198e441d3d13ed76d7b640dbcadcc1a594",
-      "en_sha256": "61345a9ad8d36e9fbe58d03375c5c982208542e4f000b2582e40de26f5c8dfce",
-      "origin": "ai"
+      "en_sha256": "61345a9ad8d36e9fbe58d03375c5c982208542e4f000b2582e40de26f5c8dfce"
     },
     "dataList[id=10510].name": {
-      "pl": "Słomkowy Kapelusz i Poza — wybór",
+      "pl": "Bambusowy Kapelusz i Szata: wybór",
       "kr_sha256": "e6e02ff0c0e117d4ad8092d5501ced58684e4bbfbfe5abd58b7879ba92cfae2f",
-      "en_sha256": "f1f36743e4a92db46b3b52e2e1ae87a54d6e0c841b872c53447097ba7974e17c",
-      "origin": "ai"
+      "en_sha256": "f1f36743e4a92db46b3b52e2e1ae87a54d6e0c841b872c53447097ba7974e17c"
     },
     "dataList[id=10510].options[#0].message": {
-      "pl": "Co jest «słuszne», a co «złe»... czy naprawdę aż tak ważne, by to rozstrzygać? Mówimy, że ważna jest rzecz inna.",
+      "pl": "Czy słuszne i błędne to naprawdę najważniejsze? Powiedzieć, że ważne jest coś innego.",
       "kr_sha256": "7329c4e41374d0bfb331d788a6e945a5f39bada73261e742b881ffb57626dd2e",
-      "en_sha256": "b253e74faf4761f51a61154b1e865b4b0e7e341b1489d9849075de0b9d7acc86",
-      "origin": "ai"
+      "en_sha256": "b253e74faf4761f51a61154b1e865b4b0e7e341b1489d9849075de0b9d7acc86"
     },
     "dataList[id=10510].options[#0].messageDesc": {
       "pl": "Test z ułatwieniem (Żądza · Pycha). Sukces: otrzymujesz E.G.O Gift (Oddech)",
       "kr_sha256": "6076e0fbeb98780f4f327f1a51037a7e9a9f04fa962e7e55b9314cbc970b1c75",
-      "en_sha256": "29777f4acc8e8571c15ff0e6d7eab39b1beaf9ab424139ca75af79ac525438ae",
-      "origin": "ai"
+      "en_sha256": "29777f4acc8e8571c15ff0e6d7eab39b1beaf9ab424139ca75af79ac525438ae"
     },
     "dataList[id=10510].options[#1].message": {
-      "pl": "Mimo to trzeba mówić, że to, co słuszne, jest słuszne.",
+      "pl": "Mimo wszystko słuszne trzeba nazywać słusznym.",
       "kr_sha256": "4b9d1b46c8f2552d2f4f7967cd38d191983874ae86b8a576e106dc48c5a7f8f9",
-      "en_sha256": "3b16ace42c894f1b901e1b77d6c1c2927e802a46b917431fad6df780053e46dc",
-      "origin": "ai"
+      "en_sha256": "3b16ace42c894f1b901e1b77d6c1c2927e802a46b917431fad6df780053e46dc"
     },
     "dataList[id=10510].options[#1].messageDesc": {
       "pl": "Test z ułatwieniem (Przygnębienie · Pycha). Sukces: otrzymujesz E.G.O Gift (Cięcie)",
       "kr_sha256": "24d7371d0a223bc661ff4d10cbfda69fc0308c15877a3a59213d321e34e55609",
-      "en_sha256": "7a1d26e9b7d2665a22c4c4e32af4f4368d8dea1d62d73c51b32ec24afb4c1b22",
-      "origin": "ai"
+      "en_sha256": "7a1d26e9b7d2665a22c4c4e32af4f4368d8dea1d62d73c51b32ec24afb4c1b22"
     },
     "dataList[id=910701].desc": {
-      "pl": "Na wejściu do Lochu Umysłu zastajemy automat.\n\nNa automacie widnieją rzędy przycisków.\n\nCo robimy?",
+      "pl": "Przy wejściu do lochu wyobrażeń stoi automat.\n\nNa automacie ciągną się rzędy przycisków.\n\nCo robimy?",
       "kr_sha256": "ff0a29d0d757e2b3be89babe2fe7b674fd6ba904a35d663fce5bd1e23fa57dda",
-      "en_sha256": "f1423b1d35847d17e4a0a065ee5234bbaddfd98a77b2c012f97db34e659e46e3",
-      "origin": "ai"
+      "en_sha256": "f1423b1d35847d17e4a0a065ee5234bbaddfd98a77b2c012f97db34e659e46e3"
     },
     "dataList[id=910701].name": {
-      "pl": "Punkt Startowy Odnowienia Lochu „Poświęcić ciało, by zmiażdżyć kości”",
+      "pl": "“Poświęcić ciało, by zmiażdżyć kości”: odnowiony loch, punkt startowy",
       "kr_sha256": "539d6b718a30e2b0732b5032655afb9e387191437f14c0d87a0c91431f5ccc81",
-      "en_sha256": "fee3a713ac0f4d9a6c3ccfc72bc04bb920ea55e96233b0744b4d1785f6be6c69",
-      "origin": "ai"
+      "en_sha256": "fee3a713ac0f4d9a6c3ccfc72bc04bb920ea55e96233b0744b4d1785f6be6c69"
     },
     "dataList[id=910701].options[#0].message": {
-      "pl": "Nacisnąć jeden z przycisków w górnym rzędzie.",
+      "pl": "Nacisnąć jeden z przycisków w najwyższym rzędzie.",
       "kr_sha256": "7ed6fa22a733f18f1146e38b9b959a28c741f96bc571d57a9cae8004f62d13d2",
-      "en_sha256": "a5801470f3f5f97e3a3851adcb438e07717a3eda56cb8c743f9c00c9b98620e6",
-      "origin": "ai"
+      "en_sha256": "a5801470f3f5f97e3a3851adcb438e07717a3eda56cb8c743f9c00c9b98620e6"
     },
     "dataList[id=910701].options[#0].messageDesc": {
       "pl": "Otrzymujesz E.G.O Gift (Oddech)",
       "kr_sha256": "c1785ded50e8eb6a2777d52377d76724061ec5a4645f3fc6936eae89f17a443f",
-      "en_sha256": "2caf3c215cf3335885a6ee6773defb082f225b93b3df2487f59e22468f321e46",
-      "origin": "ai"
+      "en_sha256": "2caf3c215cf3335885a6ee6773defb082f225b93b3df2487f59e22468f321e46"
     },
     "dataList[id=910701].options[#0].result[#0]": {
-      "pl": "Podnosimy E.G.O Gift, który z głuchym stuknięciem wypadł z automatu.",
+      "pl": "Podnieśliśmy E.G.O Gift, który z łoskotem wypadł z automatu.",
       "kr_sha256": "fadf6d0842bc3bc5ffa6a6bc42e81450ad1ec45c20ab26b23e6e66ad74633d8c",
-      "en_sha256": "d0f6eb5c86d74de3728e7917e5ec3663cdb5bd033c730c25fcfc52452b631347",
-      "origin": "ai"
+      "en_sha256": "d0f6eb5c86d74de3728e7917e5ec3663cdb5bd033c730c25fcfc52452b631347"
     },
     "dataList[id=910701].options[#1].message": {
       "pl": "Nacisnąć jeden z przycisków w środkowym rzędzie.",
       "kr_sha256": "d5ad0463497a22ef9d043b3d0d399d707d8ecb286e7a84a944f7538bbafe3c46",
-      "en_sha256": "bce7f3b33073348f8640179eb8b230b5323656af0482bfdfdd56c6f1067a39e4",
-      "origin": "ai"
+      "en_sha256": "bce7f3b33073348f8640179eb8b230b5323656af0482bfdfdd56c6f1067a39e4"
     },
     "dataList[id=910701].options[#1].messageDesc": {
       "pl": "Otrzymujesz E.G.O Gift (Cięcie)",
       "kr_sha256": "ed3ce4e0fb80b877b3ebf3ce51e9f02c937bdf0384e917125a416c7c2c3d0cb2",
-      "en_sha256": "f6e2a8de98c930e82579e7556df1011d8ccbad1075934eb64e62628e4eeadaba",
-      "origin": "ai"
+      "en_sha256": "f6e2a8de98c930e82579e7556df1011d8ccbad1075934eb64e62628e4eeadaba"
     },
     "dataList[id=910701].options[#1].result[#0]": {
-      "pl": "Podnosimy E.G.O Gift, który z głuchym stuknięciem wypadł z automatu.",
+      "pl": "Podnieśliśmy E.G.O Gift, który z łoskotem wypadł z automatu.",
       "kr_sha256": "fadf6d0842bc3bc5ffa6a6bc42e81450ad1ec45c20ab26b23e6e66ad74633d8c",
-      "en_sha256": "d0f6eb5c86d74de3728e7917e5ec3663cdb5bd033c730c25fcfc52452b631347",
-      "origin": "ai"
+      "en_sha256": "d0f6eb5c86d74de3728e7917e5ec3663cdb5bd033c730c25fcfc52452b631347"
     },
     "dataList[id=910701].options[#2].message": {
-      "pl": "Nacisnąć jeden z przycisków w dolnym rzędzie.",
+      "pl": "Nacisnąć jeden z przycisków w najniższym rzędzie.",
       "kr_sha256": "9515c8809500e5701062717c60429d6cc7807a70cf5ceab187496948081aafe9",
-      "en_sha256": "2c8e6a1a367db56f7a830733d06369a94c1a83c39dbdca5acace40d0531f6ec6",
-      "origin": "ai"
+      "en_sha256": "2c8e6a1a367db56f7a830733d06369a94c1a83c39dbdca5acace40d0531f6ec6"
     },
     "dataList[id=910701].options[#2].messageDesc": {
       "pl": "Otrzymujesz E.G.O Gift (uniwersalny)",
       "kr_sha256": "627390042f01189e5490f2ac76d61614ff3fc97a52e3eb871e19c4e3a97dae8e",
-      "en_sha256": "caf802972f5c60a8b4015a8a90fc255f5f427b4346e945575c97348f2055834d",
-      "origin": "ai"
+      "en_sha256": "caf802972f5c60a8b4015a8a90fc255f5f427b4346e945575c97348f2055834d"
     },
     "dataList[id=910701].options[#2].result[#0]": {
-      "pl": "Podnosimy E.G.O Gift, który z głuchym stuknięciem wypadł z automatu.",
+      "pl": "Podnieśliśmy E.G.O Gift, który z łoskotem wypadł z automatu.",
       "kr_sha256": "fadf6d0842bc3bc5ffa6a6bc42e81450ad1ec45c20ab26b23e6e66ad74633d8c",
-      "en_sha256": "d0f6eb5c86d74de3728e7917e5ec3663cdb5bd033c730c25fcfc52452b631347",
-      "origin": "ai"
+      "en_sha256": "d0f6eb5c86d74de3728e7917e5ec3663cdb5bd033c730c25fcfc52452b631347"
     },
     "dataList[id=910702].desc": {
-      "pl": "Zastajemy znajome miejsce odpoczynku.\n\nWejście jest zamknięte, a na szklanych drzwiach przylepiona jest nota.\n\n„Przepraszamy. Z powodów osobistych właściciela nie jesteśmy dziś otwarci.”\n\n„W zamian urządzenie Syntezy pozostaje dostępne; klienci pragnący skorzystać z Syntezy uprzejmie proszeni są o użycie urządzenia obok wejścia!”\n\nCo robimy?",
+      "pl": "Znajomo wyglądające miejsce odpoczynku.\n\nWejście jest zamknięte, a na szklanych drzwiach coś przyklejono.\n\n‘Przepraszamy. Z przyczyn osobistych właściciela dziś nieczynne.’\n\n‘Urządzenie do fuzji jest jednak dostępne. Klientów, którzy chcą skorzystać z fuzji, uprzejmie prosimy o użycie urządzenia obok wejścia. Serdecznie dziękujemy!’\n\nCo robimy?",
       "kr_sha256": "46ab25be2c2ef0613488e21fcf7117a388bb2e70dbfd7f82acad89a2e8f0466f",
-      "en_sha256": "ff1062b18f1dc44180c6be6d7e85e4db16432b2e372614f84275763ff9b8ccaa",
-      "origin": "ai"
+      "en_sha256": "ff1062b18f1dc44180c6be6d7e85e4db16432b2e372614f84275763ff9b8ccaa"
     },
     "dataList[id=910702].name": {
-      "pl": "Odnowienie Lochu „Poświęcić ciało, by zmiażdżyć kości” — Zwykła Synteza",
+      "pl": "“Poświęcić ciało, by zmiażdżyć kości”: odnowiony loch, fuzja Normal",
       "kr_sha256": "3d15f2e64426855d5e8c7f4b4ed77c71a519b85af43b2629e96c728cd06da957",
-      "en_sha256": "2f7da7fa5577f784c0be3a122368c8415b92307a482b1fadd051afd7ff4fc66e",
-      "origin": "ai"
+      "en_sha256": "2f7da7fa5577f784c0be3a122368c8415b92307a482b1fadd051afd7ff4fc66e"
     },
     "dataList[id=910702].options[#0].message": {
-      "pl": "Spróbujemy włożyć Zardzewiały Jelec i Połamaną Klingę.",
+      "pl": "Włożyć Zardzewiałą Rękojeść i Pokruszone Ostrze.",
       "kr_sha256": "4b3f1af9910831708d14fab2e95a4f69f701e0dc1b5a17126cf35f43287e3e66",
-      "en_sha256": "1a06749d6e709edade4237e89b9c147751a826c2308299ab33de40eb7c4242e3",
-      "origin": "ai"
+      "en_sha256": "1a06749d6e709edade4237e89b9c147751a826c2308299ab33de40eb7c4242e3"
     },
     "dataList[id=910702].options[#0].result[#0]": {
-      "pl": "Po długiej serii chrzęstów, po chwili z urządzenia wypada E.G.O Gift.",
+      "pl": "Po dłuższym klekotaniu z urządzenia wypadł E.G.O Gift.",
       "kr_sha256": "0765c7c9088d0c86068d6601755575e1cc2cec1d2c2122fdbec3ba5f13e5ffe3",
-      "en_sha256": "7bceccd495a8f42d8064bac340383ca57b9b89cf72a03054e926b4a50e0ac415",
-      "origin": "ai"
+      "en_sha256": "7bceccd495a8f42d8064bac340383ca57b9b89cf72a03054e926b4a50e0ac415"
     },
     "dataList[id=910702].options[#1].message": {
-      "pl": "Spróbujemy włożyć Zardzewiały Jelec i Złamaną Klingę.",
+      "pl": "Włożyć Zardzewiałą Rękojeść i Złamane Ostrze.",
       "kr_sha256": "134d19c27c259581b047dae7378e6d919bb0751a0da5f430e41df62a475f7ae4",
-      "en_sha256": "fb4d6c9a366216332080d17e3335a3e3fd49404c73501171657c262738ee5106",
-      "origin": "ai"
+      "en_sha256": "fb4d6c9a366216332080d17e3335a3e3fd49404c73501171657c262738ee5106"
     },
     "dataList[id=910702].options[#1].result[#0]": {
-      "pl": "Po długiej serii chrzęstów, po chwili z urządzenia wypada E.G.O Gift.",
+      "pl": "Po dłuższym klekotaniu z urządzenia wypadł E.G.O Gift.",
       "kr_sha256": "0765c7c9088d0c86068d6601755575e1cc2cec1d2c2122fdbec3ba5f13e5ffe3",
-      "en_sha256": "7bceccd495a8f42d8064bac340383ca57b9b89cf72a03054e926b4a50e0ac415",
-      "origin": "ai"
+      "en_sha256": "7bceccd495a8f42d8064bac340383ca57b9b89cf72a03054e926b4a50e0ac415"
     },
     "dataList[id=910702].options[#2].message": {
-      "pl": "Nie ma niczego, co wydawałoby się właściwe do włożenia w to urządzenie.",
+      "pl": "Nie ma nic, co warto by włożyć.",
       "kr_sha256": "edce9566bac3b35521182a98e04e6bef4715a46b1cf29c24b2712bba6a14a919",
-      "en_sha256": "aba43be6194e523b1ef5d75f8116dc2c1982b0f70d364df55bb602a1da90da9c",
-      "origin": "ai"
+      "en_sha256": "aba43be6194e523b1ef5d75f8116dc2c1982b0f70d364df55bb602a1da90da9c"
     },
     "dataList[id=910702].options[#2].result[#0]": {
-      "pl": "Nie posiadamy niczego szczególnie nadającego się do włożenia w urządzenie.\n\nNie pozostaje nic innego, jak zawrócić na drogę.",
+      "pl": "Chyba nie mamy żadnego E.G.O Gift, który warto by włożyć.\n\nZ żalem ruszyliśmy dalej.",
       "kr_sha256": "92f82ce4d1df27f2734441afd9f9fb1df78ff56f6d1d5325ad9d52c3f464cca2",
-      "en_sha256": "08cf13cbefebccaab66e0d1c41aa96ae62ee6c2bcd396b5c0aa679573f35c584",
-      "origin": "ai"
+      "en_sha256": "08cf13cbefebccaab66e0d1c41aa96ae62ee6c2bcd396b5c0aa679573f35c584"
     },
     "dataList[id=911501].desc": {
-      "pl": "Zastajemy znajome miejsce odpoczynku.\n\nWejście jest zamknięte, a na szklanych drzwiach przylepiona jest nota.\n\n„Przepraszamy. Z powodów osobistych właściciela nie jesteśmy dziś otwarci.”\n\n„W zamian urządzenie Syntezy pozostaje dostępne; klienci pragnący skorzystać z Syntezy uprzejmie proszeni są o użycie urządzenia obok wejścia!”\n\nCo robimy?",
+      "pl": "Znajomo wyglądające miejsce odpoczynku.\n\nWejście jest zamknięte, a na szklanych drzwiach coś przyklejono.\n\n‘Przepraszamy. Z przyczyn osobistych właściciela dziś nieczynne.’\n\n‘Urządzenie do fuzji jest jednak dostępne. Klientów, którzy chcą skorzystać z fuzji, uprzejmie prosimy o użycie urządzenia obok wejścia. Serdecznie dziękujemy!’\n\nCo robimy?",
       "kr_sha256": "46ab25be2c2ef0613488e21fcf7117a388bb2e70dbfd7f82acad89a2e8f0466f",
-      "en_sha256": "ff1062b18f1dc44180c6be6d7e85e4db16432b2e372614f84275763ff9b8ccaa",
-      "origin": "ai"
+      "en_sha256": "ff1062b18f1dc44180c6be6d7e85e4db16432b2e372614f84275763ff9b8ccaa"
     },
     "dataList[id=911501].name": {
-      "pl": "Odnowienie „Poświęcić ciało, by zmiażdżyć kości” — Trudna Synteza",
+      "pl": "“Poświęcić ciało, by zmiażdżyć kości”: odnowienie, fuzja Hard",
       "kr_sha256": "36b70f2b89119cee4b4af7b91314b3cd5d57e76f6e1a23b4555d9a692f1de7f3",
-      "en_sha256": "c2c1e019edd974ed2722aaa84a996f1df37b8c31c3f405764795694bfa1b1e2c",
-      "origin": "ai"
+      "en_sha256": "c2c1e019edd974ed2722aaa84a996f1df37b8c31c3f405764795694bfa1b1e2c"
     },
     "dataList[id=911501].options[#0].message": {
-      "pl": "Spróbujemy włożyć Zardzewiały Jelec i Połamaną Klingę.",
+      "pl": "Włożyć Zardzewiałą Rękojeść i Pokruszone Ostrze.",
       "kr_sha256": "4b3f1af9910831708d14fab2e95a4f69f701e0dc1b5a17126cf35f43287e3e66",
-      "en_sha256": "1a06749d6e709edade4237e89b9c147751a826c2308299ab33de40eb7c4242e3",
-      "origin": "ai"
+      "en_sha256": "1a06749d6e709edade4237e89b9c147751a826c2308299ab33de40eb7c4242e3"
     },
     "dataList[id=911501].options[#0].result[#0]": {
-      "pl": "Po długiej serii chrzęstów, po chwili z urządzenia wypada E.G.O Gift.",
+      "pl": "Po dłuższym klekotaniu z urządzenia wypadł E.G.O Gift.",
       "kr_sha256": "0765c7c9088d0c86068d6601755575e1cc2cec1d2c2122fdbec3ba5f13e5ffe3",
-      "en_sha256": "7bceccd495a8f42d8064bac340383ca57b9b89cf72a03054e926b4a50e0ac415",
-      "origin": "ai"
+      "en_sha256": "7bceccd495a8f42d8064bac340383ca57b9b89cf72a03054e926b4a50e0ac415"
     },
     "dataList[id=911501].options[#1].message": {
-      "pl": "Spróbujemy włożyć Zardzewiały Jelec i Złamaną Klingę.",
+      "pl": "Włożyć Zardzewiałą Rękojeść i Złamane Ostrze.",
       "kr_sha256": "134d19c27c259581b047dae7378e6d919bb0751a0da5f430e41df62a475f7ae4",
-      "en_sha256": "fb4d6c9a366216332080d17e3335a3e3fd49404c73501171657c262738ee5106",
-      "origin": "ai"
+      "en_sha256": "fb4d6c9a366216332080d17e3335a3e3fd49404c73501171657c262738ee5106"
     },
     "dataList[id=911501].options[#1].result[#0]": {
-      "pl": "Po długiej serii chrzęstów, po chwili z urządzenia wypada E.G.O Gift.",
+      "pl": "Po dłuższym klekotaniu z urządzenia wypadł E.G.O Gift.",
       "kr_sha256": "0765c7c9088d0c86068d6601755575e1cc2cec1d2c2122fdbec3ba5f13e5ffe3",
-      "en_sha256": "7bceccd495a8f42d8064bac340383ca57b9b89cf72a03054e926b4a50e0ac415",
-      "origin": "ai"
+      "en_sha256": "7bceccd495a8f42d8064bac340383ca57b9b89cf72a03054e926b4a50e0ac415"
     },
     "dataList[id=911501].options[#2].message": {
-      "pl": "Spróbujemy włożyć Wytarty Jelec i Połamaną Klingę.",
+      "pl": "Włożyć Wysłużoną Rękojeść i Pokruszone Ostrze.",
       "kr_sha256": "11801f4f015a377946dd9098ab91daf356a75e51bb14ccf882bfeece4c941c69",
-      "en_sha256": "7a991107b404f60b807760b5c357eb146f8b8ee23ae88c40173444d3b335c961",
-      "origin": "ai"
+      "en_sha256": "7a991107b404f60b807760b5c357eb146f8b8ee23ae88c40173444d3b335c961"
     },
     "dataList[id=911501].options[#2].result[#0]": {
-      "pl": "Po długiej serii chrzęstów, po chwili z urządzenia wypada E.G.O Gift.",
+      "pl": "Po dłuższym klekotaniu z urządzenia wypadł E.G.O Gift.",
       "kr_sha256": "0765c7c9088d0c86068d6601755575e1cc2cec1d2c2122fdbec3ba5f13e5ffe3",
-      "en_sha256": "7bceccd495a8f42d8064bac340383ca57b9b89cf72a03054e926b4a50e0ac415",
-      "origin": "ai"
+      "en_sha256": "7bceccd495a8f42d8064bac340383ca57b9b89cf72a03054e926b4a50e0ac415"
     },
     "dataList[id=911501].options[#3].message": {
-      "pl": "Spróbujemy włożyć Wytarty Jelec i Złamaną Klingę.",
+      "pl": "Włożyć Wysłużoną Rękojeść i Złamane Ostrze.",
       "kr_sha256": "df6f83c02917c0787635250b8e2bfb519e907671be1216024f4cfa49a9a77347",
-      "en_sha256": "1f34c4fd90e1476319376d0bbb2977103ed44b36726b58798757bf6bebfa2830",
-      "origin": "ai"
+      "en_sha256": "1f34c4fd90e1476319376d0bbb2977103ed44b36726b58798757bf6bebfa2830"
     },
     "dataList[id=911501].options[#3].result[#0]": {
-      "pl": "Po długiej serii chrzęstów, po chwili z urządzenia wypada E.G.O Gift.",
+      "pl": "Po dłuższym klekotaniu z urządzenia wypadł E.G.O Gift.",
       "kr_sha256": "0765c7c9088d0c86068d6601755575e1cc2cec1d2c2122fdbec3ba5f13e5ffe3",
-      "en_sha256": "7bceccd495a8f42d8064bac340383ca57b9b89cf72a03054e926b4a50e0ac415",
-      "origin": "ai"
+      "en_sha256": "7bceccd495a8f42d8064bac340383ca57b9b89cf72a03054e926b4a50e0ac415"
     },
     "dataList[id=911501].options[#4].message": {
-      "pl": "Nie ma niczego, co wydawałoby się właściwe do włożenia w to urządzenie.",
+      "pl": "Nie ma nic, co warto by włożyć.",
       "kr_sha256": "edce9566bac3b35521182a98e04e6bef4715a46b1cf29c24b2712bba6a14a919",
-      "en_sha256": "aba43be6194e523b1ef5d75f8116dc2c1982b0f70d364df55bb602a1da90da9c",
-      "origin": "ai"
+      "en_sha256": "aba43be6194e523b1ef5d75f8116dc2c1982b0f70d364df55bb602a1da90da9c"
     },
     "dataList[id=911501].options[#4].result[#0]": {
-      "pl": "Nie posiadamy niczego szczególnie nadającego się do włożenia w urządzenie.\n\nNie pozostaje nic innego, jak zawrócić na drogę.",
+      "pl": "Chyba nie mamy żadnego E.G.O Gift, który warto by włożyć.\n\nZ żalem ruszyliśmy dalej.",
       "kr_sha256": "92f82ce4d1df27f2734441afd9f9fb1df78ff56f6d1d5325ad9d52c3f464cca2",
-      "en_sha256": "08cf13cbefebccaab66e0d1c41aa96ae62ee6c2bcd396b5c0aa679573f35c584",
-      "origin": "ai"
+      "en_sha256": "08cf13cbefebccaab66e0d1c41aa96ae62ee6c2bcd396b5c0aa679573f35c584"
     },
     "dataList[id=911502].desc": {
-      "pl": "„Czyżby karczma?”\n\nWchodzimy do miejsca wyglądającego na szynk, gdzie goście gwarliwie popijają i gadają w grupach.\n\nZajmujemy wolne miejsce, lecz grupa siedząca nieopodal podchodzi do nas.\n\n„Co tu się dzieje? Nie widziałem waszych twarz w okolicy...”\n\n„Dobry dzień, chłopaki—odpuścimy to. Nie wywołujcie niepotrzebnego zamieszania.”\n\n„Tak, damo! Oczywiście, damo!”\n\nWtedy uświadamiamy sobie, że wszyscy noszą przy sobie miecze.\n\nMiecze grawerowane z misternymi wzorami chmur.\n\n„Słyszeliście o nowym Syndykacie, który pojawił się dziś?”\n\n„A, tamten... ten, który używa głównie włóczni, tak...?”\n\n„Tępie. Miecz to najdoskonalsza forma broni, szczyt oręża. A oni używają <i>włóczni</i>?\n\n„Bądźmy tu jednak całkiem szczerczy, goście. Jasne, jesteśmy podporządkowani Kciukowi, ale miecz po prostu ma coś w sobie, co? Dużo fajniejszy niż pięści czy broń palna.”\n\n„Dobrze, że mamy tu tych miłych ludzi, by dał nam najbardziej sprawiedliwą ocenę przewagi mieczy.\n\nCzujemy ich spojrzenia, jednocześnie odwracające się ku nam.",
+      "pl": "“To jakaś knajpa?”\n\nW lokalu przypominającym szynk ludzie gwarzą w dobrym humorze.\n\nGdy jak gdyby nigdy nic siadamy na wolnym miejscu, zagadują nas ci, co siedzą obok.\n\n“Co jest? Nowe twarze?”\n\n“Nie psujcie sobie dobrego dnia. Siadać. Dziś przymykamy oko, nawet jak ktoś działa na nerwy.”\n\n“Tak jest! Zrozumiano, szefowo!”\n\nWszyscy dookoła mają miecze u pasa.\n\nNa ostrzach falują wygrawerowane osobliwe wzory chmur.\n\n“Widzieliście tę nową organizację?”\n\n“A, tę… co podobno walczy głównie włóczniami…”\n\n“Mają miecz, najlepszą broń, a używają czegoś takiego.”\n\n“Szczerze, niby podlegamy Kciukowi, ale miecz to jednak lepszy szpan niż pięści czy spluwy.”\n\n“O, akurat jest tu ktoś, kto oceni bezstronnie.”\n\nSpojrzenia kierują się na mnie i Grzeszników.",
       "kr_sha256": "491df2092c7bc0bf549ef24bf85c106761e1756d2881cd5caac79f91d370be3b",
-      "en_sha256": "6e913c4dccdaf6e5c062914ca8b295566add73cef52e397fdd786b49510e11b2",
-      "origin": "ai"
+      "en_sha256": "6e913c4dccdaf6e5c062914ca8b295566add73cef52e397fdd786b49510e11b2"
     },
     "dataList[id=911502].name": {
-      "pl": "Wybór Wytartego Jelca",
+      "pl": "Wysłużona Rękojeść: wybór",
       "kr_sha256": "06e7b5e0357e6efa79fdff0ae6e573e666538364c2cca6a5b2ba24ab4a1db869",
-      "en_sha256": "be0c25cf25a5433204d5884668131f74b2fd76cc1ac1a3fdcf1b4b1d84af26bd",
-      "origin": "ai"
+      "en_sha256": "be0c25cf25a5433204d5884668131f74b2fd76cc1ac1a3fdcf1b4b1d84af26bd"
     },
     "dataList[id=911502].options[#0].message": {
-      "pl": "Czy miecze naprawdę są tym wszystkim?",
+      "pl": "Nie wiem, czy miecz jest aż taki wspaniały.",
       "kr_sha256": "aec39abf9a257c77a400f7e5da2f435e0fab8919aa9c95bc5f8e2d32009b3a3d",
-      "en_sha256": "c38708ce53e6114f89cf8ba1fe14b03f24620f6c0db4b8c8ffc74f52a0faebdb",
-      "origin": "ai"
+      "en_sha256": "c38708ce53e6114f89cf8ba1fe14b03f24620f6c0db4b8c8ffc74f52a0faebdb"
     },
     "dataList[id=911502].options[#0].result[#0]": {
-      "pl": "„Wrzućmy ich sześć stóp pod ziemię. Chodź.”\n\n„Ck. Nie tak, żebyśmy naprawdę myśleli, że miecze są faktycznie najlepszą bronią na świecie.”\n\n„Rozejrzyjcie się, widzicie kogoś bez miecza? Nauczcie się czytać nastroje.”\n\n„Wygląda na to, że wbiliście moim chłopakom w nos. Czy tak trudno było udawać, że przytakujecie?”\n\n„Chyba już wyjdę. Pamiętajcie, co mówiłem wcześniej—nie zaczynajcie burdy i zostawcie ich w spokoju.”\n\n„Tak, damo!”\n\nLedwie osoba wyglądająca na ich przywódczynię opuściła izbę, nagle zrobiło się o wiele bardziej spięcie...\n\nCicho i ostrożnie wykradliśmy się z tego miejsca.",
+      "pl": "“Zakopać tego gnojka?”\n\n“Tsk. Myślisz, że gadamy tak, bo naprawdę wierzymy, że miecz to najpotężniejsza broń?”\n\n“Nie widzisz, że wszyscy tu noszą miecze? Nie umiesz wyczuć atmosfery?”\n\n“Chłopaki się wkurzyli. Trzeba było im trochę przytaknąć.”\n\n“Muszę już iść. Pamiętacie, co mówiłam? Tych ludzi nie ruszać.”\n\n“Tak jest, szefowo!”\n\nGdy ta, która wyglądała na przywódczynię, wyszła, atmosfera w knajpie natychmiast zrobiła się groźna.\n\nCicho i ostrożnie się wymknęliśmy.",
       "kr_sha256": "a7c6a12951644bf23c083d0f01810f2e9f39dc4f7100f4b492deb8435f6010a6",
-      "en_sha256": "2f34b96e04b5de4d4ca276dbb4af973b446c2f4c735229563736fe3429a5f5e9",
-      "origin": "ai"
+      "en_sha256": "2f34b96e04b5de4d4ca276dbb4af973b446c2f4c735229563736fe3429a5f5e9"
     },
     "dataList[id=911502].options[#1].message": {
-      "pl": "Miecz to w istocie król wszystkich broni. Oto pokłon!",
+      "pl": "Miecz to król wszelkiej broni.",
       "kr_sha256": "4d87325d329ec81b64fd6a07e81aec9ba741bd03928cfbacfc539f834a195655",
-      "en_sha256": "e149f474d81868e00eaf4585d080d05321912ba43c5b7f94c4c1f381a2e88170",
-      "origin": "ai"
+      "en_sha256": "e149f474d81868e00eaf4585d080d05321912ba43c5b7f94c4c1f381a2e88170"
     },
     "dataList[id=911502].options[#1].messageDesc": {
       "pl": "Test z ułatwieniem (Żądza · Pycha). Sukces: otrzymujesz E.G.O Gift (Cięcie)",
       "kr_sha256": "4da6171465793845748dd3eb5f0f9abc5e93d217984966a2979a623970065c69",
-      "en_sha256": "c0aacc49a91b57b3ff4b388bb5a54b1138dc49e29aff4c3a2a0f471aae7cb426",
-      "origin": "ai"
+      "en_sha256": "c0aacc49a91b57b3ff4b388bb5a54b1138dc49e29aff4c3a2a0f471aae7cb426"
     },
     "dataList[id=971049].desc": {
-      "pl": "„Czyżby karczma?”\n\nWchodzimy do miejsca wyglądającego na szynk, gdzie goście gwarliwie popijają i gadają w grupach.\n\nZajmujemy wolne miejsce, lecz grupa siedząca nieopodal podchodzi do nas.\n\n„Co tu się dzieje? Nie widziałem waszych twarz w okolicy...”\n\n„Dobry dzień, chłopaki—odpuścimy to. Nie wywołujcie niepotrzebnego zamieszania.”\n\n„Tak, damo! Oczywiście, damo!”\n\nWtedy uświadamiamy sobie, że wszyscy noszą przy sobie miecze.\n\nMiecze grawerowane z misternymi wzorami chmur.\n\n„Słyszeliście o nowym Syndykacie, który pojawił się dziś?”\n\n„A, tamten... ten, który używa głównie włóczni, tak...?”\n\n„Tępie. Miecz to najdoskonalsza forma broni, szczyt oręża. A oni używają <i>włóczni</i>?\n\n„Bądźmy tu jednak całkiem szczerczy, goście. Jasne, jesteśmy podporządkowani Kciukowi, ale miecz po prostu ma coś w sobie, co? Dużo fajniejszy niż pięści czy broń palna.”\n\n„Dobrze, że mamy tu tych miłych ludzi, by dał nam najbardziej sprawiedliwą ocenę przewagi mieczy.\n\nCzujemy ich spojrzenia, jednocześnie odwracające się ku nam.",
+      "pl": "“To jakaś knajpa?”\n\nW lokalu przypominającym szynk ludzie gwarzą w dobrym humorze.\n\nGdy jak gdyby nigdy nic siadamy na wolnym miejscu, zagadują nas ci, co siedzą obok.\n\n“Co jest? Nowe twarze?”\n\n“Nie psujcie sobie dobrego dnia. Siadać. Dziś przymykamy oko, nawet jak ktoś działa na nerwy.”\n\n“Tak jest! Zrozumiano, szefowo!”\n\nWszyscy dookoła mają miecze u pasa.\n\nNa ostrzach falują wygrawerowane osobliwe wzory chmur.\n\n“Widzieliście tę nową organizację?”\n\n“A, tę… co podobno walczy głównie włóczniami…”\n\n“Mają miecz, najlepszą broń, a używają czegoś takiego.”\n\n“Szczerze, niby podlegamy Kciukowi, ale miecz to jednak lepszy szpan niż pięści czy spluwy.”\n\n“O, akurat jest tu ktoś, kto oceni bezstronnie.”\n\nSpojrzenia kierują się na mnie i Grzeszników.",
       "kr_sha256": "491df2092c7bc0bf549ef24bf85c106761e1756d2881cd5caac79f91d370be3b",
-      "en_sha256": "6e913c4dccdaf6e5c062914ca8b295566add73cef52e397fdd786b49510e11b2",
-      "origin": "ai"
+      "en_sha256": "6e913c4dccdaf6e5c062914ca8b295566add73cef52e397fdd786b49510e11b2"
     },
     "dataList[id=971049].name": {
-      "pl": "Wybór Wytartego Jelca",
+      "pl": "Wysłużona Rękojeść: wybór",
       "kr_sha256": "06e7b5e0357e6efa79fdff0ae6e573e666538364c2cca6a5b2ba24ab4a1db869",
-      "en_sha256": "be0c25cf25a5433204d5884668131f74b2fd76cc1ac1a3fdcf1b4b1d84af26bd",
-      "origin": "ai"
+      "en_sha256": "be0c25cf25a5433204d5884668131f74b2fd76cc1ac1a3fdcf1b4b1d84af26bd"
     },
     "dataList[id=971049].options[#0].message": {
-      "pl": "Czy miecze naprawdę są tym wszystkim?",
+      "pl": "Nie wiem, czy miecz jest aż taki wspaniały.",
       "kr_sha256": "aec39abf9a257c77a400f7e5da2f435e0fab8919aa9c95bc5f8e2d32009b3a3d",
-      "en_sha256": "c38708ce53e6114f89cf8ba1fe14b03f24620f6c0db4b8c8ffc74f52a0faebdb",
-      "origin": "ai"
+      "en_sha256": "c38708ce53e6114f89cf8ba1fe14b03f24620f6c0db4b8c8ffc74f52a0faebdb"
     },
     "dataList[id=971049].options[#0].result[#0]": {
-      "pl": "„Wrzućmy ich sześć stóp pod ziemię. Chodź.”\n\n„Ck. Nie tak, żebyśmy naprawdę myśleli, że miecze są faktycznie najlepszą bronią na świecie.”\n\n„Rozejrzyjcie się, widzicie kogoś bez miecza? Nauczcie się czytać nastroje.”\n\n„Wygląda na to, że wbiliście moim chłopakom w nos. Czy tak trudno było udawać, że przytakujecie?”\n\n„Chyba już wyjdę. Pamiętajcie, co mówiłem wcześniej—nie zaczynajcie burdy i zostawcie ich w spokoju.”\n\n„Tak, damo!”\n\nLedwie osoba wyglądająca na ich przywódczynię opuściła izbę, nagle zrobiło się o wiele bardziej spięcie...\n\nCicho i ostrożnie wykradliśmy się z tego miejsca.",
+      "pl": "“Zakopać tego gnojka?”\n\n“Tsk. Myślisz, że gadamy tak, bo naprawdę wierzymy, że miecz to najpotężniejsza broń?”\n\n“Nie widzisz, że wszyscy tu noszą miecze? Nie umiesz wyczuć atmosfery?”\n\n“Chłopaki się wkurzyli. Trzeba było im trochę przytaknąć.”\n\n“Muszę już iść. Pamiętacie, co mówiłam? Tych ludzi nie ruszać.”\n\n“Tak jest, szefowo!”\n\nGdy ta, która wyglądała na przywódczynię, wyszła, atmosfera w knajpie natychmiast zrobiła się groźna.\n\nCicho i ostrożnie się wymknęliśmy.",
       "kr_sha256": "a7c6a12951644bf23c083d0f01810f2e9f39dc4f7100f4b492deb8435f6010a6",
-      "en_sha256": "2f34b96e04b5de4d4ca276dbb4af973b446c2f4c735229563736fe3429a5f5e9",
-      "origin": "ai"
+      "en_sha256": "2f34b96e04b5de4d4ca276dbb4af973b446c2f4c735229563736fe3429a5f5e9"
     },
     "dataList[id=971049].options[#1].message": {
-      "pl": "Miecz to w istocie król wszystkich broni. Oto pokłon!",
+      "pl": "Miecz to król wszelkiej broni.",
       "kr_sha256": "4d87325d329ec81b64fd6a07e81aec9ba741bd03928cfbacfc539f834a195655",
-      "en_sha256": "e149f474d81868e00eaf4585d080d05321912ba43c5b7f94c4c1f381a2e88170",
-      "origin": "ai"
+      "en_sha256": "e149f474d81868e00eaf4585d080d05321912ba43c5b7f94c4c1f381a2e88170"
     },
     "dataList[id=971049].options[#1].messageDesc": {
       "pl": "Test z ułatwieniem (Żądza · Pycha). Sukces: otrzymujesz E.G.O Gift (Cięcie)",
       "kr_sha256": "4da6171465793845748dd3eb5f0f9abc5e93d217984966a2979a623970065c69",
-      "en_sha256": "c0aacc49a91b57b3ff4b388bb5a54b1138dc49e29aff4c3a2a0f471aae7cb426",
-      "origin": "ai"
+      "en_sha256": "c0aacc49a91b57b3ff4b388bb5a54b1138dc49e29aff4c3a2a0f471aae7cb426"
     },
     "dataList[id=971050].desc": {
-      "pl": "Idąc wzdłuż kamiennej warstwy muru, słyszymy parę głosów prowadzących rozmowę.\n\n„Rozumiem, że ostatnio macie trochę kłopotów.”\n\n„Nie mielibyśmy żadnych kłopotów z haraczami, gdyby te łajdaki z Rodu Ostrza nie pojawiły się nagle na naszym terenie, panie...”\n\nUbiór jednego z tej pary wyraźnie odróżnia się od reszty.\n\nSłyszę, jak niektórzy z Grzeszników szepczą, rozpoznając go jako mundur Kciuka.\n\n„Najpierw wymierzcie stosowną karę za wtargnięcie na wasz teren...”\n\n„Oczywiście, panie.”\n\n„Lecz nie zapomnijcie okazać stosownego szacunku tym, na których go zasłużyli. Zrozumiano?”\n\n„Zaraz. Kto tam? Czyżby Ród Ostrza...? Hm, nie wygląda na to.”\n\nZauważywszy naszą obecność, para odwraca się ku nam.\n\n„Hm. Dlaczego nie zapytamy również o ich zdanie, skoro już tu są?”\n\n„Hej, ty. Co sądzisz o obecnej sytuacji Klanu Kurokumo?”\n\n„Lepiej dobieraj słowa ostrożnie.”",
+      "pl": "Gdy idziemy wzdłuż kamiennego muru, słychać rozmowę dwóch przechodniów.\n\n“Macie ostatnio sporo kłopotów.”\n\n“Gdyby nie ci z Rodu Ostrza, co nagle spadli nam na głowę, z daniną nie byłoby problemu…”\n\nStrój jednego z nich wyraźnie odstaje od reszty.\n\nSłyszę, jak kilku Grzeszników szepcze, że to Kciuk.\n\n“Najpierw trzeba surowo ukarać to wtargnięcie na wasz teren…”\n\n“Oczywiście.”\n\n“Ale tym, którym się należy, okazujcie należny szacunek. Jasne?”\n\n“Chwila, kim wy jesteście? Raczej nie z Rodu Ostrza…”\n\nIdący przed nami chyba wyczuli naszą obecność, bo się odwrócili.\n\n“Hm. Skoro już tu jest, zapytajmy i jego.”\n\n“Ty tam. Co sądzisz o obecnym położeniu Klanu Kurokumo?”\n\n“Lepiej dobrze się zastanów, co mówisz.”",
       "kr_sha256": "95192d03005550b19c33ac05582e71a9a6053ea6cc35ebbadc751427b2ab3d28",
-      "en_sha256": "254061797230c4c54fa1d22945ec7e5a2776233436f0155ebf8330404d4ab5fd",
-      "origin": "ai"
+      "en_sha256": "254061797230c4c54fa1d22945ec7e5a2776233436f0155ebf8330404d4ab5fd"
     },
     "dataList[id=971050].name": {
-      "pl": "Słomkowy Kapelusz i Poza — wybór",
+      "pl": "Bambusowy Kapelusz i Szata: wybór",
       "kr_sha256": "e6e02ff0c0e117d4ad8092d5501ced58684e4bbfbfe5abd58b7879ba92cfae2f",
-      "en_sha256": "f1f36743e4a92db46b3b52e2e1ae87a54d6e0c841b872c53447097ba7974e17c",
-      "origin": "ai"
+      "en_sha256": "f1f36743e4a92db46b3b52e2e1ae87a54d6e0c841b872c53447097ba7974e17c"
     },
     "dataList[id=971050].options[#0].message": {
-      "pl": "Niestety, wojna z Rodem Ostrza jawi się jako jedyna opcja.",
+      "pl": "Szkoda, ale chyba nie ma wyjścia: trzeba walczyć z Rodem Ostrza.",
       "kr_sha256": "a00950557d89bb53b228747a0b1b449f447ca9292452f97a79e1049b477be357",
-      "en_sha256": "f135443489502684cd778c7f26c1ac96ff8100955b2e9afbcea123f0dad54e8d",
-      "origin": "ai"
+      "en_sha256": "f135443489502684cd778c7f26c1ac96ff8100955b2e9afbcea123f0dad54e8d"
     },
     "dataList[id=971050].options[#0].messageDesc": {
       "pl": "Test z ułatwieniem (Żądza · Pycha). Sukces: otrzymujesz E.G.O Gift (uniwersalny)",
       "kr_sha256": "3077eba7a5adcdc8455fb09f1cc7d82f8c972e21292d716fd2d06c0152bf50f0",
-      "en_sha256": "f1a542eb70b9b105a03990e5991a6b6527d147e6e60fb7974a7d200cdb1589c5",
-      "origin": "ai"
+      "en_sha256": "f1a542eb70b9b105a03990e5991a6b6527d147e6e60fb7974a7d200cdb1589c5"
     },
     "dataList[id=971050].options[#1].message": {
-      "pl": "Zły czas w złym miejscu, człowieku.",
+      "pl": "Ot, oberwali rykoszetem, bo stali za blisko bójki.",
       "kr_sha256": "faa43beea3564a19235b6b40d69ffa8181593903ebb2e03c5154545df73b8d2a",
-      "en_sha256": "3c52dd7e1144bbdf3e5780b42a52d5300a41f266e5d67fd1c10a0fba7e77fd19",
-      "origin": "ai"
+      "en_sha256": "3c52dd7e1144bbdf3e5780b42a52d5300a41f266e5d67fd1c10a0fba7e77fd19"
     },
     "dataList[id=971050].options[#1].result[#0]": {
-      "pl": "„Zwykły widok w Mieście.”\n\n„Czemu by ich nie wypuścić, panie? Nie wyglądają na takich, którzy mieliby cokolwiek ciekawego do dodania...”\n\n„Słyszałeś. Spadaj, zanim zmienimy zdanie.”",
+      "pl": "“W Mieście to codzienność.”\n\n“To co, puścić go? Nie wygląda, żeby miał coś ciekawego do powiedzenia…”\n\n“Słyszałeś. Spadaj, zanim zmienię zdanie.”",
       "kr_sha256": "92cb0ebc6b8eaa330aec60c1d51ca2c3fa316612cb8313c11f420cf87e617555",
-      "en_sha256": "3478955c0b96583da751ddabe6f7a37f7ce0802902b3544912c2717ad6cca494",
-      "origin": "ai"
+      "en_sha256": "3478955c0b96583da751ddabe6f7a37f7ce0802902b3544912c2717ad6cca494"
     }
   }
 }

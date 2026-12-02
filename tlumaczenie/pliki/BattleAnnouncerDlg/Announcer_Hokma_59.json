@@ -1,196 +1,164 @@
 {
   "entries": {
     "dataList[id=announcer_advatk_attr_59_1].dlg": {
-      "pl": "Rozsądna, racjonalna decyzja.",
+      "pl": "Racjonalna decyzja.",
       "kr_sha256": "f4976594069d1f08e321cef50da2f1f41982221ba0ecf3b1a3d49ed446bf626f",
-      "en_sha256": "eb16cab605f2fc14808da7a23a8bf2e05e5629ffb72552a6c252df0a400a856c",
-      "origin": "ai"
+      "en_sha256": "eb16cab605f2fc14808da7a23a8bf2e05e5629ffb72552a6c252df0a400a856c"
     },
     "dataList[id=announcer_advatk_physical_59_1].dlg": {
-      "pl": "To działanie zgodne z zapisami.",
+      "pl": "Działanie zgodne z zapisami.",
       "kr_sha256": "35f7596c00a82e208f6b01e7b29a9f53735cf1b005d0bd396d734fff0024af39",
-      "en_sha256": "83a484ada770fd303845ac721ff5337ad2cdc41a4f3b169e5ec8b852fc44898c",
-      "origin": "ai"
+      "en_sha256": "83a484ada770fd303845ac721ff5337ad2cdc41a4f3b169e5ec8b852fc44898c"
     },
     "dataList[id=announcer_ally_adv_59_1].dlg": {
-      "pl": "Podążacie za formułą sukcesu. Gdyby tylko można było podążać za tą samą formułą w nieskończoność.",
+      "pl": "Podąża pan za formułą sukcesu. Dobrze byłoby móc podążać za nią bez końca.",
       "kr_sha256": "85eda2b6e90e46e7d94b6aca20e0ad6f4e38ad46448a32dabc28b3a0988b239e",
-      "en_sha256": "85dde3f8091ce9197602200717a00cda8bb31d6dd6ea0455c7a98b1c732040fe",
-      "origin": "ai"
+      "en_sha256": "85dde3f8091ce9197602200717a00cda8bb31d6dd6ea0455c7a98b1c732040fe"
     },
     "dataList[id=announcer_ally_advex_59_1].dlg": {
-      "pl": "... Mówicie, że mimo wszystko posuniecie się naprzód?",
+      "pl": "…Mimo to mówi pan, że pójdzie dalej?",
       "kr_sha256": "8599d444183d39491dd1442911f1cd417575750ef302df0826830407042c2840",
-      "en_sha256": "b90711ca71d2ed26b81e61827b188ac433f5fde6cb546161648c7b37f3768390",
-      "origin": "ai"
+      "en_sha256": "b90711ca71d2ed26b81e61827b188ac433f5fde6cb546161648c7b37f3768390"
     },
     "dataList[id=announcer_ally_break_59_1].dlg": {
-      "pl": "Wygląda, że stan pracownika jest chwiejny.",
+      "pl": "Stan pracownika nie wygląda dobrze.",
       "kr_sha256": "f0514914fee6a7834377caaf7c7b053f40b25271eb68d0708e099cb319f90fc2",
-      "en_sha256": "088cdc206d519f7a91ad09d8feb06542076f9da0ccbd5203fb43a833244d09b9",
-      "origin": "ai"
+      "en_sha256": "088cdc206d519f7a91ad09d8feb06542076f9da0ccbd5203fb43a833244d09b9"
     },
     "dataList[id=announcer_ally_dead_59_1].dlg": {
-      "pl": "Tyle, ilu zmarło, tyle nowych na nowo się zapełni. To zaledwie kolejne zaznaczenie w nieprzerwanym cyklu — nie ma potrzeby tak nad tym cierpieć.",
+      "pl": "Ilu pracowników umrze, tylu nowych przyjdzie. To tylko powtarzający się obieg, nie trzeba cierpieć.",
       "kr_sha256": "0011709ff1dd03da428cdafb79905979942fd82cef90babc04154094bc3d435f",
-      "en_sha256": "a8fd375da8950e4a718444586efdf7a5215e89851d255c95aeddf6bd92a72406",
-      "origin": "ai"
+      "en_sha256": "a8fd375da8950e4a718444586efdf7a5215e89851d255c95aeddf6bd92a72406"
     },
     "dataList[id=announcer_ally_specialbuff_59_1].dlg": {
-      "pl": "Wyglądają, jakby skakały z radości. Być może ci, którzy niegdyś otrzymali moje listy z propozycją pracy, mieli takie same miny.",
+      "pl": "Wyglądają, jakby skakali z radości. Może ci, którzy dostali ode mnie list z ofertą pracy, mieli takie same miny.",
       "kr_sha256": "61fa106c3e383f64e85ba009fe8567873c7de78dd1cf9b6aab7dcae0f20f436b",
-      "en_sha256": "62b21a83c5527120a452f7150355a1ea79d9976f74143ea45293ade6dff1f56c",
-      "origin": "ai"
+      "en_sha256": "62b21a83c5527120a452f7150355a1ea79d9976f74143ea45293ade6dff1f56c"
     },
     "dataList[id=announcer_ally_specialdebuff_59_1].dlg": {
-      "pl": "Tamten pracownik błąka się bez celu, szukając utraconych zmysłów.",
+      "pl": "Ten pracownik błąka się w poszukiwaniu utraconego rozumu.",
       "kr_sha256": "5328dd29c7fa3f8d3dd63d054b8bc759eccfd257573cc6294f6436c49bbc3019",
-      "en_sha256": "37f2fa2bd7afd11968f61c6d3c4398b42108816cbc023cac0430d77d0947fe62",
-      "origin": "ai"
+      "en_sha256": "37f2fa2bd7afd11968f61c6d3c4398b42108816cbc023cac0430d77d0947fe62"
     },
     "dataList[id=announcer_battle_defeat_59_1].dlg": {
-      "pl": "Nie ma potrzeby czepiać się przegranych spraw. No, spróbujmy jeszcze raz. Następnym razem. Ze mną.\nNie wiem, czy sobie państwo przypominacie, lecz zawsze byłem po waszej stronie.",
+      "pl": "Nie trzeba kurczowo trzymać się zepsutego wyniku. No to spróbujmy jeszcze raz. Razem ze mną.\nNie wiem, czy pan pamięta, ale zawsze byłem po pana stronie.",
       "kr_sha256": "a92a0538c6507b5318dbace9b5b3b80e33e7a63c1c36beed326fec725923db87",
-      "en_sha256": "503c2f1ae85952366146cda6662f0572e10d7c1e7031d8608156a608a54b4f0a",
-      "origin": "ai"
+      "en_sha256": "503c2f1ae85952366146cda6662f0572e10d7c1e7031d8608156a608a54b4f0a"
     },
     "dataList[id=announcer_battle_win_59_1].dlg": {
-      "pl": "Rozkoszujcie się owocami swoich wyborów i poświęceń. Po tyle czasu zlanego stratą... czy jesteście zadowoleni z tego, co osiągnęliście?",
+      "pl": "Proszę rozkoszować się owocami swoich wyborów i poświęceń. Czy wynik osiągnięty w czasie strat pana zadowala?",
       "kr_sha256": "381f289c0aca80c5a57ec056370e7a8681e35beb1440b673c77b88703c75318d",
-      "en_sha256": "8a688738fb54e2268d9e4d08a1f42fa10445460b9e8edb847553c0d8a1974f48",
-      "origin": "ai"
+      "en_sha256": "8a688738fb54e2268d9e4d08a1f42fa10445460b9e8edb847553c0d8a1974f48"
     },
     "dataList[id=announcer_cheer_59_1].dlg": {
-      "pl": "Najlepiej nie przepuszczać czasu bez powodu. To miejsce wkrótce wypełni wrzawa i męka, lecz nie ma potrzeby zwlekać z przyjęciem nieuchronnego.",
+      "pl": "Lepiej nie pozwalać czasowi upływać bez powodu. Wkrótce zrobi się tu głośno i boleśnie, ale nie ma potrzeby opieszale przyjmować przesądzonego wyniku.",
       "kr_sha256": "2bd5113b7284a343935e9e0f6dfbfa07c6af49be20b8ad6333d6b66efa3c0a0c",
-      "en_sha256": "b4f92780d63ceeca7e0d8662388a853af468409abae542e7705270cf53da3680",
-      "origin": "ai"
+      "en_sha256": "b4f92780d63ceeca7e0d8662388a853af468409abae542e7705270cf53da3680"
     },
     "dataList[id=announcer_cheer_59_2].dlg": {
-      "pl": "Nie pragnę, byście cierpieli na widok śmierci pracowników. Uspokójcie ducha i zacznijmy zarządzanie. W tym miejscu jest tylko powtarzanie — nikt tu nigdy nie zostanie utracony.",
+      "pl": "Nie chcę, by cierpiał pan z powodu śmierci pracowników. Zacznijmy więc zarządzanie ze spokojnym sercem. Tu jest tylko powtarzanie, nikogo nie stracimy.",
       "kr_sha256": "e94acbc9a2ef12a23ae25050519c3841fd45c89f9723d0313c558f3509b52f87",
-      "en_sha256": "27c858ac9395cc84e02583b7bcf70d7fa3fcafdc239ae8816a12b55568e681d9",
-      "origin": "ai"
+      "en_sha256": "27c858ac9395cc84e02583b7bcf70d7fa3fcafdc239ae8816a12b55568e681d9"
     },
     "dataList[id=announcer_danger_59_1].dlg": {
-      "pl": "Być może nawet przy nieskończenie rozciągniętym nurcie czasu w końcu dotrzemy do ostatniej strony.\nCzy zapiszecie ostatni wpis?",
+      "pl": "Czy choćby rozciągnąć bieg czasu w nieskończoność, w końcu i tak dojdziemy do ostatniej strony?\nCzy zechce pan sporządzić ostatni zapis?",
       "kr_sha256": "89ba5db88b2b4689efc967744e6789c85fbad889be115bef2b59111c8d5ed8a1",
-      "en_sha256": "be679345a42fff1be3b2e2807cf3cf582467e71b62d2c923db0497bff19b3672",
-      "origin": "ai"
+      "en_sha256": "be679345a42fff1be3b2e2807cf3cf582467e71b62d2c923db0497bff19b3672"
     },
     "dataList[id=announcer_disadvatk_attr_59_1].dlg": {
-      "pl": "... Nadmiar rozwagi staje się nożem, który dźga swego włodarza.",
+      "pl": "…Nadmiar rozsądku staje się nożem, który rani własnego właściciela.",
       "kr_sha256": "de3a3defbb376624de9185fde00302815b620a0347756420ffaf0407d82f5983",
-      "en_sha256": "a62deec29436f5d5dbe9e081c52d9fe6abd2bb5b0b2c0b265dd48104f2127b30",
-      "origin": "ai"
+      "en_sha256": "a62deec29436f5d5dbe9e081c52d9fe6abd2bb5b0b2c0b265dd48104f2127b30"
     },
     "dataList[id=announcer_disadvatk_physical_59_1].dlg": {
-      "pl": "Czy zamierzacie działać wbrew zapisom?",
+      "pl": "Zamierza pan działać wbrew zapisom?",
       "kr_sha256": "7c76ff2573228dd996e3dbf635b482eeb0c2d60e96be64d239e40899c1158008",
-      "en_sha256": "475349024f5486134dfacf0523687a3fb9fd99fb4781be748b063a5c0d3cf43d",
-      "origin": "ai"
+      "en_sha256": "475349024f5486134dfacf0523687a3fb9fd99fb4781be748b063a5c0d3cf43d"
     },
     "dataList[id=announcer_enemy_adv_59_1].dlg": {
-      "pl": "Czemu by nie zatrzymać się po prostu tutaj? Pewnie nie ma żadnej prawdziwej potrzeby, byśmy się zmieniali.",
+      "pl": "Może po prostu tu się zatrzymamy? Nie musimy się koniecznie zmieniać.",
       "kr_sha256": "2a03f1fdb261d02dd6f40ca1943095b5fa810dc109ae6edd3e61ea265ad3345b",
-      "en_sha256": "f6ca8c8d7959ddf3d1ec16b847e67b9197a2c89f4edae3f07798f36e657652cb",
-      "origin": "ai"
+      "en_sha256": "f6ca8c8d7959ddf3d1ec16b847e67b9197a2c89f4edae3f07798f36e657652cb"
     },
     "dataList[id=announcer_enemy_break_59_1].dlg": {
-      "pl": "A więc i te rzeczy można przyhamować. Doprowadzić do bezruchu.",
+      "pl": "Tamte również stają, zamierają.",
       "kr_sha256": "f704f6c50ee9e9f6fc12e42e13e10db7c9dc07a5359eb3514550402550b8e619",
-      "en_sha256": "562d1d71c86b5c7eaaa9477b73f596063671891bc76334480a91589c97c082f9",
-      "origin": "ai"
+      "en_sha256": "562d1d71c86b5c7eaaa9477b73f596063671891bc76334480a91589c97c082f9"
     },
     "dataList[id=announcer_enemy_destroy_59_1].dlg": {
-      "pl": "Coś wylało się przez pęknięcie, któreście uczynili.",
+      "pl": "Pęka i wycieka.",
       "kr_sha256": "1731b3b1acad1f3078a1f11544a356a4fb72b1842a23800082959b361a32c87e",
-      "en_sha256": "b2a090977303b06602f346d8ed047b3d90978d5736f0367ea9b3b715ab5ab356",
-      "origin": "ai"
+      "en_sha256": "b2a090977303b06602f346d8ed047b3d90978d5736f0367ea9b3b715ab5ab356"
     },
     "dataList[id=announcer_enemy_destroy_59_2].dlg": {
-      "pl": "Niszczący prąd zmiany w końcu ich dogonił. Być może to bardziej w waszym guście — skoro tak pragniecie zmiany.",
+      "pl": "W końcu zaczęło się zmieniać i rozpadać. Może to dobrze dla pana, skoro pragnie pan zmiany.",
       "kr_sha256": "111291ef78c9de54799b65440d75b9d3ceca33e2dd676d3934cbf8767c40b8e5",
-      "en_sha256": "14abbc1524308df79a10a3d9ca3fb0ac4ee35c52c5d0c90e4331d92a5e2efe41",
-      "origin": "ai"
+      "en_sha256": "14abbc1524308df79a10a3d9ca3fb0ac4ee35c52c5d0c90e4331d92a5e2efe41"
     },
     "dataList[id=announcer_enemy_specialbuff_59_1].dlg": {
-      "pl": "Czy rozkoszują się wolnością poza murami jednostki izolacyjnej? Szaleją jeszcze gwałtowniej niż zwykle.",
+      "pl": "Czyżby rozkoszowały się wolnością w świecie poza izolatką? Szaleją jeszcze bardziej.",
       "kr_sha256": "35c13cc6391f21f1776895c96447dd1b92380021a05793f34d717ecf75552abd",
-      "en_sha256": "732d2580f9385836775533b7cad012c8db7a3c76aba7c53f13ea6826001ce316",
-      "origin": "ai"
+      "en_sha256": "732d2580f9385836775533b7cad012c8db7a3c76aba7c53f13ea6826001ce316"
     },
     "dataList[id=announcer_enemy_specialdebuff_59_1].dlg": {
-      "pl": "Tłumienie działa zgodnie z przeznaczeniem. Odnotuję to w zapisach i ocenie okresowej.",
+      "pl": "Tłumienie działa prawidłowo. Trzeba to uwzględnić w zapisach i ocenie pracy.",
       "kr_sha256": "1f8415fe9a74d2eaa0a90f2e75913bd95d71a09509fb90bd44d9028e4121321d",
-      "en_sha256": "59ec038b483d1c577cf78697a66e99c9993bd4596639bca1ccee55ff86b54e08",
-      "origin": "ai"
+      "en_sha256": "59ec038b483d1c577cf78697a66e99c9993bd4596639bca1ccee55ff86b54e08"
     },
     "dataList[id=announcer_enemy_specialgimmick_59_1].dlg": {
-      "pl": "Państwa energia rozwagi zdoła przeanalizować tę sytuację i wyciągnąć wniosek. Proszę działać. Ja odnotuję rezultat.",
+      "pl": "Pan z pewnością oceni to okiem rozumu i wyciągnie wnioski. Proszę tak zrobić. Ja zapiszę wynik.",
       "kr_sha256": "c3bb8b234e39f0c8d971a9b4b09035b052c0773e34c44213cbddbe26bf29c0cf",
-      "en_sha256": "5a9050b4ee528ab18d98f5decfdf296e70c79c257a3f424915069ad45a8d4f6e",
-      "origin": "ai"
+      "en_sha256": "5a9050b4ee528ab18d98f5decfdf296e70c79c257a3f424915069ad45a8d4f6e"
     },
     "dataList[id=announcer_enemy_specialskill_59_1].dlg": {
-      "pl": "Zgodnie z zapisami, tamto działanie niechybnie pociągnie za sobą śmierć. Proszę uważać.",
+      "pl": "Według zapisów to działanie wkrótce sprowadzi śmierć. Proszę uważać.",
       "kr_sha256": "35d648584b35022bdff119de545bb39e69c4757747593dca361bc91546346dc9",
-      "en_sha256": "ee495a2231b818f047dc116715eae1e257e1809130c44caf9bdcee9c0aef2cfb",
-      "origin": "ai"
+      "en_sha256": "ee495a2231b818f047dc116715eae1e257e1809130c44caf9bdcee9c0aef2cfb"
     },
     "dataList[id=announcer_equip_59_1].dlg": {
-      "pl": "Spodziewałem się pana przybycia. Wiedziałem, że wkrótce przyjdzie pan, choć czekałem tutaj — gdzie wszystko osunęło się w bezruch.\nMoże pan nazywać mnie Hokma. Odpowiadam za zapisywanie i kontrolowanie wszystkiego, co się dzieje.",
+      "pl": "Wiedziałem, że niedługo pan przyjdzie. Wiedziałem to nawet w niezmąconym oczekiwaniu, w miejscu, gdzie wszystko opadło na dno.\nProszę mówić do mnie Hokma. Odpowiadam za zapis i kontrolę wszystkiego, co się dzieje.",
       "kr_sha256": "f7cad79cb6b404f749aff00baa9a716fdf82ce8024a4415846caa54c226732c6",
-      "en_sha256": "8f534dd01ab4bb217b8e9643e758ea4d78768d02421835d4e97ebcbe449ca5b0",
-      "origin": "ai"
+      "en_sha256": "8f534dd01ab4bb217b8e9643e758ea4d78768d02421835d4e97ebcbe449ca5b0"
     },
     "dataList[id=announcer_killenemy_59_1].dlg": {
-      "pl": "Pan, jak zwykle, zdatny. Odnotuję ten rezultat.",
+      "pl": "Jak zawsze jest pan znakomity. Zapiszę ten wynik.",
       "kr_sha256": "1aaadce13b2ca289a1b3674df79debb0cb308ac1777c3e0a32ac780f0671168e",
-      "en_sha256": "c74f92f7e5168e25d698a295556029a227bcc10e29d6aeda91890f3c5f00e2c8",
-      "origin": "ai"
+      "en_sha256": "c74f92f7e5168e25d698a295556029a227bcc10e29d6aeda91890f3c5f00e2c8"
     },
     "dataList[id=announcer_multikillenemy_59_1].dlg": {
-      "pl": "Zaskakujące. Odnotuję szczegóły tego pracownika w zapisach — na wypadek, gdyby zechciał pan wybrać go ponownie.",
+      "pl": "Zdumiewające. Trzeba zapisać dane osobowe tego pracownika. Pewnie zechce go pan znowu wybrać.",
       "kr_sha256": "650bfb976aa5569aaeb9322035523efee22cdf852e16e73c2e23ef3f18ef523f",
-      "en_sha256": "de8add16bf7d504e029fa8355e788e2ee25f32557ab61dee7cee26db08fd7be6",
-      "origin": "ai"
+      "en_sha256": "de8add16bf7d504e029fa8355e788e2ee25f32557ab61dee7cee26db08fd7be6"
     },
     "dataList[id=announcer_round_givebigdmg_59_1].dlg": {
-      "pl": "Taki wyborny poziom wprawy jest mi znajomy. To niezatarty ślad w mojej pamięci.",
+      "pl": "Znam takie znakomite widoki. Zawsze zostają w mojej głowie.",
       "kr_sha256": "be702f1ab3c54a40a52974cf9d5db0e9ad7b3e94bc25f6336171a11884f7a3e6",
-      "en_sha256": "2203a940b3c5b5b64dd43a3b0e5808b0682324a495fafdd014415fa1b118b200",
-      "origin": "ai"
+      "en_sha256": "2203a940b3c5b5b64dd43a3b0e5808b0682324a495fafdd014415fa1b118b200"
     },
     "dataList[id=announcer_round_givebigdmg_59_2].dlg": {
-      "pl": "Być może taki wynik był przesądzony; w końcu to pan powierzył dokładnie to zadanie, a wykonał je pracownik wybrany osobiście. Lecz przesądzenie sukcesu nie oznacza, że dobra robota ma zostać bez uznania. Świetnie wykonane.",
+      "pl": "To pracownik i polecenie wybrane przez pana, więc taki wynik może być oczywisty. Ale ta oczywistość nie jest powodem, by odmówić pochwały. Dobra robota.",
       "kr_sha256": "594a2b0e5b0948e1bf4c646f2a68f47ef47715560a1580d37b82839bdc1d6b72",
-      "en_sha256": "8cf1ce6c51a102df66964deee67ba50589ebf9e3ee7bea5e767d8c69d4e19f8b",
-      "origin": "ai"
+      "en_sha256": "8cf1ce6c51a102df66964deee67ba50589ebf9e3ee7bea5e767d8c69d4e19f8b"
     },
     "dataList[id=announcer_round_takebigdmg_59_1].dlg": {
-      "pl": "Przyznaję, że umyka mi to panu zamiar. Ile jeszcze poświęceń? Co pan próbuje tu osiągnąć?",
+      "pl": "Nie rozumiem. Ile jeszcze ofiar chce pan ponieść i co zamierza pan z tego uzyskać.",
       "kr_sha256": "75c1530829cba248e69e3a28f0d4e24e6f19d325f3b25d06444af9351c5af3ec",
-      "en_sha256": "6ce5933231624e2b9bf57594964c9018f81fa884e28f324b088c0793af6a168a",
-      "origin": "ai"
+      "en_sha256": "6ce5933231624e2b9bf57594964c9018f81fa884e28f324b088c0793af6a168a"
     },
     "dataList[id=announcer_round_takebigdmg_59_2].dlg": {
-      "pl": "Nie widzi pan, kiedy nadszedł czas, by się zatrzymać? Wydaje mi się, że właśnie teraz. Proszę się zatrzymać i pozostać tu, ze mną. Na wieczność.",
+      "pl": "Nie wie pan, kiedy trzeba się zatrzymać? Sądzę, że właśnie teraz. Proszę po prostu zatrzymać się tutaj i zostać ze mną. Na zawsze.",
       "kr_sha256": "15dbc73b50f568cbf4ea8d9a7f67dcd536cfdaea0593728e9bfe9da0336afa6c",
-      "en_sha256": "765833897dcf2ff56ebe0f3a068423b66201d4e7ef52da3da1b71ef62fc67d81",
-      "origin": "ai"
+      "en_sha256": "765833897dcf2ff56ebe0f3a068423b66201d4e7ef52da3da1b71ef62fc67d81"
     },
     "dataList[id=announcer_specialcheer_59_1].dlg": {
-      "pl": "Sytuacja stała się raczej niekorzystna. To w porządku. Następnym razem spróbujemy innej kontrmiary.",
+      "pl": "Sytuacja stała się dość niekorzystna. Nic nie szkodzi. Następnym razem spróbujmy inaczej.",
       "kr_sha256": "42733970b70fb3016eee5b59cb1c065c08807f8e731e14d5923786f5edc08463",
-      "en_sha256": "116845da509a2686e2fcccdd7c8d728c9d794d39a94ffd29cbaa5add8205e65e",
-      "origin": "ai"
+      "en_sha256": "116845da509a2686e2fcccdd7c8d728c9d794d39a94ffd29cbaa5add8205e65e"
     },
     "dataList[id=announcer_specialcheer_59_2].dlg": {
-      "pl": "Proszę wypróbować wszystko, co tylko pan chciał sprawdzić. A potem wystarczy zacząć od nowa.",
+      "pl": "Proszę spróbować wszystkiego, czego chciał pan spróbować. A potem po prostu zacząć od nowa.",
       "kr_sha256": "c342ea04ebd5affbb041d133a715fc32dade044aab551347a5cc8252b1902645",
-      "en_sha256": "7dcf8b65964b19c6793b4c8e8bcc8772ba4ed3f7f567cbe3f2d32549ff05f50e",
-      "origin": "ai"
+      "en_sha256": "7dcf8b65964b19c6793b4c8e8bcc8772ba4ed3f7f567cbe3f2d32549ff05f50e"
     }
   }
 }

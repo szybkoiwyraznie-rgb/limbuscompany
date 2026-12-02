@@ -1,76 +1,64 @@
 {
   "entries": {
     "dataList[id=97108101].behaveDesc": {
-      "pl": "Kto wyjdzie naprzód?",
+      "pl": "Który Grzesznik wystąpi?",
       "kr_sha256": "44833eeee1ea1afa3a65c317a5c65b626a42195c962683e4e455697d547dc602",
-      "en_sha256": "7fb1dd3ff73779a7eb0a19b13664af82085713e07267b88242b475fc548001a2",
-      "origin": "ai"
+      "en_sha256": "7fb1dd3ff73779a7eb0a19b13664af82085713e07267b88242b475fc548001a2"
     },
     "dataList[id=97108101].failureDesc[#0]": {
-      "pl": "{0} skaleczył rękę, usiłując odrwać sprzęt od trupich szlamów.\n\n\"...Może uda się go uruchomić, jeśli znajdziemy obwód 7B.\"\n\nJeden z Grzeszników rzuca propozycję. Robiąc to, można jednak jeszcze bardziej obciążyć poszkodowaną dłoń {0}.\n\nCzy warto włożyć w to trud?",
+      "pl": "Próbując oczyścić sprzęt z krwi i ochłapów mięsa, Grzesznik {0} skaleczył się w rękę.\n\n“…Ale gdyby znaleźć obwód 7B, chyba dałoby się ją uruchomić.”\n\nKtóryś z Grzeszników podsuwa pomysł. Tylko że jeśli Grzesznik {0} będzie dalej przy tym grzebał, może jeszcze bardziej poranić sobie rękę.\n\nCzy to w ogóle warte takiego zachodu?",
       "kr_sha256": "a07f5351e3de6496da35d1d806a5429f7f680591668691267bc8e89941e8d20d",
-      "en_sha256": "908eb256bb385195eb3e7bd53b06a4c2f7938bba7e4b7281a1828681ffa16cd5",
-      "origin": "ai"
+      "en_sha256": "908eb256bb385195eb3e7bd53b06a4c2f7938bba7e4b7281a1828681ffa16cd5"
     },
     "dataList[id=97108101].successDesc[#0]": {
-      "pl": "{0} zdołał idealnie odrwać sprzęt od krwi i szlamów.\n\n\"Ah...\"\n\nLecz coś chyba się popsowało przy tym, bo rękawica nie działa.",
+      "pl": "Grzesznik {0} dokładnie oczyścił ją z krwi i ochłapów mięsa.\n\n“Ojej…”\n\nAle chyba coś przy tym uszkodził, bo rękawica nie działa.",
       "kr_sha256": "d762dd350f848d49beab86db6707b57c39aa4cd79c3cd136e932a5d2ae52b516",
-      "en_sha256": "40db5a5954175645419d1f7a6b2dbf0cd54b4785bc0db1163d23d904d8ebcf17",
-      "origin": "ai"
+      "en_sha256": "40db5a5954175645419d1f7a6b2dbf0cd54b4785bc0db1163d23d904d8ebcf17"
     },
     "dataList[id=97108101].title": {
-      "pl": "Użyteczny kawał sprzętu nosi agent oczyszczania W Corp., zamieniony w Bloodbaga.",
+      "pl": "Przydatny sprzęt przy agencie porządkowym W Corp., który zmienił się w Bukłak Krwi",
       "kr_sha256": "a0fb08cfa9ad583e408f6e0cf33f53bc2974ff5a54369047fe970487d69e256a",
-      "en_sha256": "96f1c468380ec27d7169572646bfb1173df5a7351b007b25dd538a3c52e22811",
-      "origin": "ai"
+      "en_sha256": "96f1c468380ec27d7169572646bfb1173df5a7351b007b25dd538a3c52e22811"
     },
     "dataList[id=97108201].behaveDesc": {
-      "pl": "Kto wyjdzie naprzód?",
+      "pl": "Który Grzesznik wystąpi?",
       "kr_sha256": "44833eeee1ea1afa3a65c317a5c65b626a42195c962683e4e455697d547dc602",
-      "en_sha256": "7fb1dd3ff73779a7eb0a19b13664af82085713e07267b88242b475fc548001a2",
-      "origin": "ai"
+      "en_sha256": "7fb1dd3ff73779a7eb0a19b13664af82085713e07267b88242b475fc548001a2"
     },
     "dataList[id=97108201].failureDesc[#0]": {
-      "pl": "\"Jeszcze tylko trochę...\"\n\nWłaśnie gdy wydawało się, że to się kończy...\n\n\"...! Atak wroga, Wykonawczy Kierowniku!\"\n\nZa długo się zwlekali, i Bloodbagi zawężają na nas krąg.",
+      "pl": "“Jeszcze tylko trochę…”\n\nW chwili, gdy wszystko miało się już rozstrzygnąć…\n\n“…! Kierowniku, atak wroga!”\n\nZa długo się guzdraliśmy i w końcu Bukłaki Krwi nas znalazły.",
       "kr_sha256": "7aa55bf042b23a2acc45e6b1914507919a755fb6ec345b430c6f4578398cbbe1",
-      "en_sha256": "9725d7f4f0b6859e09caf8db5ef8c11cf1889eaea55d5cd848561212ceef1513",
-      "origin": "ai"
+      "en_sha256": "9725d7f4f0b6859e09caf8db5ef8c11cf1889eaea55d5cd848561212ceef1513"
     },
     "dataList[id=97108201].successDesc[#0]": {
-      "pl": "{0} w końcu odnalazł uszkodzony obwód i zdołał go naprawić.",
+      "pl": "Grzesznik {0} w końcu znalazł wadliwy obwód i zdołał naprawić rękawicę.",
       "kr_sha256": "f0d9cb51531eb7519e807902f42a42f35eafeffe413ff6e1a32d830f4bed832d",
-      "en_sha256": "93f527cd14ceb8aad5df609f237bdec3e6d8d1125c9a280a84824e1f9e7f012d",
-      "origin": "ai"
+      "en_sha256": "93f527cd14ceb8aad5df609f237bdec3e6d8d1125c9a280a84824e1f9e7f012d"
     },
     "dataList[id=97108201].title": {
-      "pl": "Użyteczny kawał sprzętu nosi agent oczyszczania W Corp., zamieniony w Bloodbaga.",
+      "pl": "Przydatny sprzęt przy agencie porządkowym W Corp., który zmienił się w Bukłak Krwi",
       "kr_sha256": "a0fb08cfa9ad583e408f6e0cf33f53bc2974ff5a54369047fe970487d69e256a",
-      "en_sha256": "96f1c468380ec27d7169572646bfb1173df5a7351b007b25dd538a3c52e22811",
-      "origin": "ai"
+      "en_sha256": "96f1c468380ec27d7169572646bfb1173df5a7351b007b25dd538a3c52e22811"
     },
     "dataList[id=97108402].behaveDesc": {
-      "pl": "Kto wyjdzie naprzód?",
+      "pl": "Który Grzesznik wystąpi?",
       "kr_sha256": "44833eeee1ea1afa3a65c317a5c65b626a42195c962683e4e455697d547dc602",
-      "en_sha256": "7fb1dd3ff73779a7eb0a19b13664af82085713e07267b88242b475fc548001a2",
-      "origin": "ai"
+      "en_sha256": "7fb1dd3ff73779a7eb0a19b13664af82085713e07267b88242b475fc548001a2"
     },
     "dataList[id=97108402].failureDesc[#0]": {
-      "pl": "Gdy między Bloodbagami powstała szpara, wysłano {0} na pomoc.\n\n\"Chyba za dużo na jedną osobę...\"\n\nNawet po oczyszczeniu Bloodbagów, które cisnęły się na nas, bitwa agenta i {0} nie wykazywała oznak końca...\n\nNa szczęście nasza niezwłoczna pomoc dla {0} pozwoliła ocalić agenta W Corp.\n\n\"Ja się wycofuję. Weźcie to — to niewiele, ale mam nadzieję, że pomoże.\"",
+      "pl": "Gdy między Bukłakami Krwi otworzyła się luka, posłałem Grzesznika {0} na pomoc.\n\n“Jednak w pojedynkę to było za dużo…”\n\nNawet gdy rozprawiliśmy się ze wszystkimi Bukłakami Krwi, które na nas ruszyły, walka pracownika i Grzesznika {0} wciąż nie dobiegała końca…\n\nAle dzięki temu, że w porę wsparliśmy Grzesznika {0}, zdołaliśmy ocalić pracownika W Corp.\n\n“Ach, ja się teraz wycofuję. To niewiele, ale… proszę, weźcie chociaż to.”",
       "kr_sha256": "aa9c8bfecacc47ae268724ec2a6952b81272e7ea1d51e23b117c4f0757a3eedf",
-      "en_sha256": "2248df0cca56c45529dce64bc39b799c356fac5fb5abab67e1200add8ec13c4a",
-      "origin": "ai"
+      "en_sha256": "2248df0cca56c45529dce64bc39b799c356fac5fb5abab67e1200add8ec13c4a"
     },
     "dataList[id=97108402].successDesc[#0]": {
-      "pl": "{0} wysłano na pomoc, gdy tylko Bloodbagi odsłoniły szparę w swoim szyku.\n\n...Na szczęście i u nas, i u agenta sprzątanie zakończyło się bez problemu.\n\n\"Dziękuję, że wkroczyliście! Jeszcze chwila i ja też zamieniłbym się w takiego potwo—\"\n\nPrzerażony tym wyobrażeniem agent urywa w połowie i zmienia temat.\n\n\"Ja się wycofuję. Weźcie to — to niewiele, ale mam nadzieję, że pomoże.\"",
+      "pl": "Gdy między Bukłakami Krwi otworzyła się luka, posłałem Grzesznika {0} na pomoc.\n\n…Na szczęście i my, i pracownik W Corp. bez kłopotu dokończyliśmy porządki.\n\n“Dziękuję za pomoc! Jeszcze chwila i sam zmieniłbym się w takiego potwo…”\n\nPewnie wyobraził sobie coś okropnego, bo urywa w pół słowa i zmienia temat.\n\n“Ach, ja się teraz wycofuję. To niewiele, ale… proszę, weźcie chociaż to.”",
       "kr_sha256": "64d7e93c459aa7168c940bcac95fdcb28267840416784d7b102aabac8cff8517",
-      "en_sha256": "f8e188565136c08bdf9797d2dfe1ac604b6cd19eb762626f65932982007ec83a",
-      "origin": "ai"
+      "en_sha256": "f8e188565136c08bdf9797d2dfe1ac604b6cd19eb762626f65932982007ec83a"
     },
     "dataList[id=97108402].title": {
-      "pl": "Agent oczyszczania W Corp. toczy walkę z grupą Bloodbagów.",
+      "pl": "Agent porządkowy W Corp. walczący z Bukłakami Krwi",
       "kr_sha256": "553d3b185293d601ae79a8c5d9e66469d4cd0703af4c10907e2dc714603b11ab",
-      "en_sha256": "f7b11edceb5bcce5b4a4d4efd2730b2b1c992c37c46bd5ced2cfd791bae6e3ec",
-      "origin": "ai"
+      "en_sha256": "f7b11edceb5bcce5b4a4d4efd2730b2b1c992c37c46bd5ced2cfd791bae6e3ec"
     }
   }
 }

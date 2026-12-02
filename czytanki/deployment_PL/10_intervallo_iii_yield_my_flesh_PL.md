@@ -565,25 +565,25 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Walki i wydarzenia lochu wg mapy gry: piętra i sektory po kolei. „Ścieżka i z n” = sektor z kilkoma węzłami do wyboru (gracz wybiera jeden). Wydarzenia — sama narracja z wyborami; walki, które mogą z nich wyniknąć, z falami. Pod każdą walką karty przeciwników, którzy pojawiają się w tej części po raz pierwszy.*
 
-**Wydarzenie · Punkt Startowy Odnowienia Lochu „Poświęcić ciało, by zmiażdżyć kości”** (sektor 1) — *Głębia Kima w Słomkowym Kapeluszu*
+**Wydarzenie · “Poświęcić ciało, by zmiażdżyć kości”: odnowiony loch, punkt startowy** (sektor 1) — *Głębia Kima w Słomkowym Kapeluszu*
 
-Na wejściu do Lochu Umysłu zastajemy automat.
+Przy wejściu do lochu wyobrażeń stoi automat.
 
-Na automacie widnieją rzędy przycisków.
+Na automacie ciągną się rzędy przycisków.
 
 Co robimy?
 
-**Wybór 1:** Nacisnąć jeden z przycisków w górnym rzędzie.
+**Wybór 1:** Nacisnąć jeden z przycisków w najwyższym rzędzie.
 
-Podnosimy E.G.O Gift, który z głuchym stuknięciem wypadł z automatu.
+Podnieśliśmy E.G.O Gift, który z łoskotem wypadł z automatu.
 
 **Wybór 2:** Nacisnąć jeden z przycisków w środkowym rzędzie.
 
-Podnosimy E.G.O Gift, który z głuchym stuknięciem wypadł z automatu.
+Podnieśliśmy E.G.O Gift, który z łoskotem wypadł z automatu.
 
-**Wybór 3:** Nacisnąć jeden z przycisków w dolnym rzędzie.
+**Wybór 3:** Nacisnąć jeden z przycisków w najniższym rzędzie.
 
-Podnosimy E.G.O Gift, który z głuchym stuknięciem wypadł z automatu.
+Podnieśliśmy E.G.O Gift, który z łoskotem wypadł z automatu.
 
 **Spotkanie 1 · Walka** (sektor 2; ścieżka 1 z 2) — *Głębia Kima w Słomkowym Kapeluszu*
 
@@ -603,99 +603,99 @@ Podnosimy E.G.O Gift, który z głuchym stuknięciem wypadł z automatu.
 
 *Opis przy wcześniejszym spotkaniu: Zdeterminowany członek Klanu Kurokumo, Spięty członek Klanu Kurokumo, Wprawna członkini Klanu Kurokumo.*
 
-**Wydarzenie · Zardzewiały Jelec — wybór** (sektor 3; ścieżka 2 z 2) — *Głębia Kima w Słomkowym Kapeluszu*
+**Wydarzenie · Zardzewiała Rękojeść: wybór** (sektor 3; ścieżka 2 z 2) — *Głębia Kima w Słomkowym Kapeluszu*
 
-„To chyba karczma...”
+“Czy to karczma…”
 
-Bar czy oberża tętni życiem, goście wesoło szturchają się słowami. Wszyscy zdają się w świetnym humorze.
+W lokalu przypominającym szynk ludzie gwarzą w dobrym humorze.
 
-Trójka wśród gapiów przekomarza się wyjątkowo ostrygiście, wskazując sobie palcami.
+Niektórzy wytykają się palcami, podnosząc głos.
 
-„Nie, NIE! Nie rozumiem, czego tu w ogóle się spierać! Klinga to oręż stworzony do cięcia, i «słusznie» posługiwać się nią, ciąć nią.”
+“Nie, nie! Miecz z natury służy do cięcia! Tnąc, szermierz postępuje jak należy!”
 
-„Nie znasz się! Dźgnąć jeden punkt z całej siły, a przeciwnik padnie na pewno!”
+“Co ty wiesz! Skupić siłę w jednym punkcie i pchnąć raz, a dobrze - oto cios, który zabija na miejscu!”
 
-„... Oboje się mylicie. Z niedbałych cięć i pchnięć przeciwnik co najwyżej się wkurzy. I tak podniesie się na nogi!”
+“…Obaj się mylicie. Jak się byle jak tnie i kłuje, wróg i tak zaraz wstanie.”
 
-„Złać mu czaszkę tępym końcem — jelec albo pochwa — i powalić na dobre! Odbierać mu przytomność, by się nie podniósł!”
+“Trzeba go grzmotnąć w łeb rękojeścią albo pochwą, żeby mu się w głowie zakręciło i już się nie podniósł!”
 
-Trójka zdawała się toczyć poważny wywód, więc stanęliśmy posłuchać sporu...
+Wyglądało to na jakąś głęboką dysputę, więc przystanęliśmy na chwilę, żeby posłuchać…
 
-Nagle odwrócili się w naszą stronę i zawołali nas.
+a oni, widząc nas, zagadnęli.
 
-„Wy tam! Z daleka widać, że umiecie obchodzić się z orężem!”
+“Hej, wy! Na pierwszy rzut oka widać, żeście wojownicy!”
 
-„Odpowiedzcie. Co jest najskuteczniejszym cięciem mieczem!”
+“Odpowiedzcie. Jaki cios mieczem jest najlepszy?”
 
-„Naturalnie cięcie najsprawniej posługuje się klingą?”
+“Rzecz jasna, cięcie stoi najwyżej, prawda?”
 
-Co na to odpowiedzieć?
+Co odpowiedzieć?
 
-**Wybór 1:** Zgadza się. Cięcie to właściwa droga dla klingi.
+**Wybór 1:** Owszem. Sztuka miecza najlepiej nadaje się do cięcia.
 
-*Dalej: Zardzewiały Jelec - Posługiwać się mieczem to Ciąć nim (ciąg dalszy poniżej).*
+*Dalej: Zardzewiała Rękojeść: wybór - Sztuka miecza to cięcie (ciąg dalszy poniżej).*
 
-**Wybór 2:** Nieprawda. Cięcie, Przebicie i Uderzenie — każde ma swoje zastosowanie.
+**Wybór 2:** Nieprawda. Cięcie, przebicie i uderzenie - każde ma swoje zastosowanie.
 
-„Hm.”
+“Hmm.”
 
-Trójka nagle robi się dobitnie skrępowana.
+Cała trójka krzywi się z niezadowoleniem.
 
-„To właściwa odpowiedź, nieprawdaż?”
+“Słuszna racja.”
 
-„To z pewnością podręcznikowa odpowiedź.”
+“Słuszna, a jakże.”
 
-„Nie tak, byśmy nie znali właściwej odpowiedzi...”
+“My też to wiemy…”
 
-Odsączają po kolei połyk z powściągliwością w kubkach.
+Chyba ich to rozjątrzyło, bo każdy jednym haustem wychyla kielich.
 
-„A co, myślisz, że siadamy tu i gadamy o orężu jak generałowie szykujący się do wojny?”
+“Myślisz, że gadamy o tym, bo się do wojny szykujemy?”
 
-„To po prostu wesoły temat do kłótni przy trunkach. Cóż za sposób na zabicie nastroju tak nudną odpowiedzią...”
+“To po prostu dobry temat do pogawędki przy kieliszku, a ty z taką nudną odpowiedzią…”
 
-„Bah, dość. Droga wolna, skoro tak!”
+“E tam, dość. Idźcie swoją drogą!”
 
-Odwrócili się do nas plecami i wrócili do picia, najwyraźniej tracąc zainteresowanie...
+Stracili chyba zainteresowanie, bo odwrócili się do nas plecami i znów zasiedli przy stole…
 
-**Zardzewiały Jelec - Posługiwać się mieczem to Ciąć nim — ciąg dalszy** *(po wyborze „Zgadza się. Cięcie to właściwa droga dla klingi.”)*
+**Zardzewiała Rękojeść: wybór - Sztuka miecza to cięcie — ciąg dalszy** *(po wyborze „Owszem. Sztuka miecza najlepiej nadaje się do cięcia.”)*
 
-*Wybór:* Kto podzieli się swoim zdaniem?
+*Wybór:* Kto wyrazi swoje zdanie?
 
-*Sukces:* "Słusznie, słusznie!"
+*Sukces:* “Mądrze prawisz!”
 
-Ten najgłośniejszy rechocze, unosząc kielich pełen alkoholu.
+Ten, który na samym przedzie wznosił kielich i podnosił głos, śmieje się rubasznie.
 
-"Nie twierdzę, że inne metody są gorsze! Twierdzę jedynie, że miecz, broń z ostrzem, stworzony jest po to, by ciąć!"
+“Nie gardzę innymi sposobami! Ale ostrze nosi się po to, żeby coś nim przeciąć!”
 
-Pozostali dwaj skinęli głowami w niechętnej zgodzie.
+Pozostali dwaj kiwają głowami, jakby nie mieli wyjścia.
 
-"N-no, jeśli mówimy wyłącznie o ostrzu i samym ostrzu, to raczej..."
+“No, jak mówić tylko o samym ostrzu, to trudno…”
 
-"Chyba że odcięcie głowy niewiele różni się od rozbicia czaszki."
+“W sumie jak się utnie łeb, wyjdzie na to samo, co rozbicie czaszki.”
 
-"Ha! Uratowałeś mi dzień, przyjacielu. Trzymaj, to dla ciebie!"
+“No! Humor mi dopisuje. Weź to!”
 
-Ten, kto głosił wyższość Cięcia, poklepuje cię po plecach i wsuwa ci coś w dłonie.
+Ten, który wychwalał cięcie, poklepał nas po plecach i coś nam wręczył.
 
-*Porażka:* "Słusznie, słusznie!"
+*Porażka:* “Mądrze prawisz!”
 
-Ten najgłośniejszy rechocze, unosząc kielich pełen alkoholu.
+Ten, który na samym przedzie wznosił kielich i podnosił głos, śmieje się rubasznie.
 
-"Ale..."
+“Jednak…”
 
-Nagle przestaje się śmiać. Potem, z przerażającą miną, mierzy wzrokiem Grzesznika.
+Nagle urywa śmiech i mierzy Grzesznika groźnym spojrzeniem.
 
-"Jakże to, samemu będąc wyznawcą sztuki wojennej, możesz oszukiwać samego siebie i odmawiać wyznania swoich prawdziwych przekonań? Czy cię nie hańbi?"
+“Mówić coś, w co się nie wierzy - czyż to nie hańba dla wojownika?”
 
-"Daj spokój, stary! Znów chcesz przestraszyć przechodniów?"
+“Ej, znowu ty swoje! Czemu straszysz przechodniów?”
 
-Dwaj kompanowie do picia wleką Grzesznika do swojej stolika z rozbawioną miną.
+Pozostali dwaj, w świetnym humorze, prowadzą Grzesznika do stołu.
 
-"Pewnie urok potężnego, pojedynczego ciosu Przebicia był zbyt kuszący, by go odrzucić! Rozumiem, rozumiem!"
+“Ty też uważasz, że pchnięcie jest lepsze, co? Rozumiem!”
 
-"To czucie, gdy tępy przedmiot rozbija czaszkę... nie sposób się nim nasycić, co?"
+“Frajdy z rozbijania czaszek tak łatwo się nie odpuszcza, nie?”
 
-Dwaj dopingują Grzesznika i nalewają mu pełne kielichy.
+Obaj nalewali mu ze swojego dzbana i dodawali Grzesznikowi otuchy.
 
 **Spotkanie 4 · Walka** (sektor 4; ścieżka 1 z 3) — *Głębia Kima w Słomkowym Kapeluszu*
 
@@ -715,289 +715,291 @@ Dwaj dopingują Grzesznika i nalewają mu pełne kielichy.
 
 *Opis przy wcześniejszym spotkaniu: Zdeterminowany członek Klanu Kurokumo, Spięty członek Klanu Kurokumo, Wprawna członkini Klanu Kurokumo, Znużona członkini Klanu Kurokumo.*
 
-**Wydarzenie · Czerwony Kit — wybór** (sektor 5; ścieżka 1 z 3) — *Głębia Kima w Słomkowym Kapeluszu*
+**Wydarzenie · Czerwony Chwost: wybór** (sektor 5; ścieżka 1 z 3) — *Głębia Kima w Słomkowym Kapeluszu*
 
-Wzdłuż kamiennej płoty dobiegają głosy dwóch wędrowców. Oboje noszą przy boku klingi.
+Gdy szliśmy wzdłuż kamiennego muru, usłyszałem rozmowę dwóch przechodniów z mieczami u pasa.
 
-„Żal mi tu ludzi...”
+“Szkoda tutejszych ludzi…”
 
-„Cóż, decyzja Skrzydła jest dla jego piór ostateczna. Mało mogą zrobić.”
+“Cóż, skoro Skrzydło tak postanowiło, co mogą zrobić zwykłe pióra.”
 
-Ubiór jednego z nich wyraźnie odstaje — może to nie stąd.
+Jeden z nich jest dość osobliwie ubrany; może to ktoś nietutejszy.
 
-„Jednak to, że pozwolili Klanowi Kurokumo wejść tak głęboko, to już przesada.”
+“Ale żeby tak wpuścić tu tych z Klanu Kurokumo, to chyba przesada.”
 
-„Skrzydło zajęte jest innym: furkotaniem skrzydeł. Reszta staje się nieistotna.”
+“Skrzydło zajęte jest tylko trzepotaniem, nie w głowie mu takie drobiazgi.”
 
-Brzmi jak rozmowa o obecnym S Corp.
+Chyba mówią o obecnym S Corp.
 
-„Kolejni obcy. Jak wygodnie.”
+“O, jak raz przybyło nam nietutejszych.”
 
-Para zatrzymuje się i odwraca do nas twarze.
+Idący przed nami nie wiadomo kiedy się zatrzymali i patrzyli na nas.
 
-„Klan Kurokumo... nie. Nie nosicie ich szat. Nie wyglądacie też na chłopów łaknących zysku w chaosie Zaułków...”
+“Klan Kurokumo… to nie wy. Na zwykły lud, który chce się obłowić w zamęcie Zaułków, też nie wyglądacie.”
 
-„No cóż. Co wy, obcy, sądzicie o obecnym klimacie?”
+“A zatem, co sądzisz o obecnym położeniu?”
 
-Co na to odpowiedzieć?
+Co odpowiedzieć?
 
-**Wybór 1:** To Miasto. Tak właśnie kończą się drobne rybki wciągnięte w wielkie konflikty.
+**Wybór 1:** Czy nie wszędzie w Mieście tak jest? Gdzie drwa rąbią, tam wióry lecą.
 
-*Dalej: Czerwona Kita Wybór - Drobna zdobycz (ciąg dalszy poniżej).*
+*Dalej: Czerwony Chwost: wybór - Gdzie drwa rąbią (ciąg dalszy poniżej).*
 
-**Wybór 2:** Nie mam zdania w tej sprawie. Szkoda jednak, że tak jest.
+**Wybór 2:** Żadnych przemyśleń. Choć szkoda ich.
 
-„Szkoda, mówisz...”
+“Szkoda, powiadasz…”
 
-Mężczyzna z klingą krzyżuje ramiona i głęboko wzdycha.
+Ten z mieczem krzyżuje ręce na piersi i ciężko wzdycha.
 
-„No dobrze, można i tak patrzeć. Myśli powinny pozostać wolne, to pewne.”
+“Cóż, można i tak na to patrzeć. Myśl winna być wolna.”
 
-„Jednak jeśli nie masz zdania, miej świadomość, że litość może być w sobie grzechem.”
+“Wiedz jednak, że jeśli nie masz żadnych przemyśleń, to pochopne litowanie się też bywa grzechem.”
 
-Para odchodzi. Oboje mają ponurą minę.
+Obaj z posępnymi minami odwrócili się i gdzieś odeszli.
 
-**Czerwona Kita Wybór - Drobna zdobycz — ciąg dalszy** *(po wyborze „To Miasto. Tak właśnie kończą się drobne rybki wciągnięte w wielkie konflikty.”)*
+**Czerwony Chwost: wybór - Gdzie drwa rąbią — ciąg dalszy** *(po wyborze „Czy nie wszędzie w Mieście tak jest? Gdzie drwa rąbią, tam wióry lecą.”)*
 
-*Wybór:* Kto im odpowie?
+*Wybór:* Który Grzesznik im to powie?
 
-*Sukces:* "Ha!"
+*Sukces:* “Ha!”
 
-Mężczyzna z mieczem przy boku chichocze.
+Ten z mieczem parska śmiechem.
 
-"Odpowiadasz mądrością na głupie pytanie. Takie rozważania mają niewielkie znaczenie w Mieście, to prawda."
+“Mądra odpowiedź na głupie pytanie. W Mieście takie roztrząsania nie mogą mieć sensu.”
 
-Śmieje się nieco głośniej, tym razem z zapałem, po czym odrywa z broni czerwoną kitę i wręcza ją.
+Zaśmiał się jeszcze, tym razem serdeczniej, po czym jednym szarpnięciem oderwał chwost od swojego miecza i nam go podał.
 
-"Podobała mi się twoja odpowiedź. Gdybyś miał się nieprzyjemnie zderzyć z ludźmi z Rodu Ostrza, pokaż im tę kitę."
+“Spodobała mi się twoja odpowiedź. To prezent. Jeśli przyjdzie ci się zetrzeć z kimś z Rodu Ostrza, pokaż mu to.”
 
-"Przyda ci się, ręczę."
+“Tak czy inaczej, przyda się.”
 
-Po tych słowach pomachali dłońmi i oddalili się w inną stronę.
+Po tych słowach pomachali nam i odeszli w inną stronę.
 
-*Porażka:* "Prawdziwe słowa."
+*Porażka:* “Słusznie prawisz.”
 
 Obaj kiwają głowami.
 
-"Lecz nie przypuszczam, byś był mądry i zdatny na tyle, by wypowiadać taką mądrość z serca."
+“Ale nie wyglądasz na kogoś, kogo stać na taką mędrczą obojętność.”
 
-Obaj z niezręcznym uśmiechem odwrócili się i odeszli w swą stronę.
+Uśmiechnęli się niezręcznie, odwrócili się i gdzieś odeszli.
 
-Pozostawiony sam, Grzesznik opuścił lekko głowę ze zgaszoną miną.
+Grzesznik, który został sam, lekko zwiesił głowę, jakby go to zabolało.
 
-**Wydarzenie · Słomkowy Kapelusz i Poza — wybór** (sektor 5; ścieżka 2 z 3) — *Głębia Kima w Słomkowym Kapeluszu*
+**Wydarzenie · Bambusowy Kapelusz i Szata: wybór** (sektor 5; ścieżka 2 z 3) — *Głębia Kima w Słomkowym Kapeluszu*
 
-Migoczące błękitne litery unoszą się przed tobą.
+Przed oczami unoszą się litery z niebieskiego światła.
 
-Układ tych podobnych słów tak się plącze, że trudno pojąć, co chcą powiedzieć.
+Podobne słowa ciągną się rzędami, więc trudno cokolwiek z nich zrozumieć.
 
-Powiedzieć, że to, co słuszne, jest słuszne, a to, co złe, jest złe, nie jest słuszne,
+‘Nazywać słuszne słusznym, a błędne błędnym - to niesłuszne,’
 
-lecz nie znaczy to, że powiedzieć, iż to, co złe, jest słuszne, a to, co słuszne, jest złe, jest złe.
+‘a nazywać błędne słusznym, a słuszne błędnym - to nie jest niesłuszne.’
 
-Powiedzieć, że to, co złe, jest słuszne, a to, co słuszne, jest złe, nie jest złe,
+‘Nazywać błędne słusznym, a słuszne błędnym - to nie błąd,’
 
-a powiedzieć, że to, co słuszne, jest słuszne, a to, co złe, jest złe, znaczy w istocie, że to złe jest słuszne.
+‘a nazywać słuszne słusznym, a błędne błędnym - to właśnie nazywać ten błąd słusznym.’
 
-... Czy chce mojej oceny tych słów?
+…Czy ktoś oczekuje mojego zdania o tych słowach?
 
-O czym ono w ogóle mówi?
+Co to może znaczyć?
 
-**Wybór 1:** Co jest «słuszne», a co «złe»... czy naprawdę aż tak ważne, by to rozstrzygać? Mówimy, że ważna jest rzecz inna.
+**Wybór 1:** Czy słuszne i błędne to naprawdę najważniejsze? Powiedzieć, że ważne jest coś innego.
 
-*Dalej: Wytarty Kapelusz Wybór - Ważne jest coś innego (ciąg dalszy poniżej).*
+*Dalej: Wytarty Kapelusz: wybór - Ważne jest coś innego (ciąg dalszy poniżej).*
 
-**Wybór 2:** Mimo to trzeba mówić, że to, co słuszne, jest słuszne.
+**Wybór 2:** Mimo wszystko słuszne trzeba nazywać słusznym.
 
-*Dalej: Stara Szata Dopo - Słuszne jest słuszne (ciąg dalszy poniżej).*
+*Dalej: Stara Szata: wybór - Słuszne jest słuszne (ciąg dalszy poniżej).*
 
-**Wytarty Kapelusz Wybór - Ważne jest coś innego — ciąg dalszy** *(po wyborze „Co jest «słuszne», a co «złe»... czy naprawdę aż tak ważne, by to rozstrzygać? Mówimy, że ważna jest rzecz inna.”)*
+**Wytarty Kapelusz: wybór - Ważne jest coś innego — ciąg dalszy** *(po wyborze „Czy słuszne i błędne to naprawdę najważniejsze? Powiedzieć, że ważne jest coś innego.”)*
 
-*Wybór:* Kto przemówi?
+*Wybór:* Który Grzesznik się wypowie?
 
-*Sukces:* Niebieskie litery powoli znikają, a na ich miejscu pojawia się nowe słowo.
+*Sukces:* Niebieskie litery z wolna znikły, a w ich miejscu pojawiło się nowe słowo.
 
-'Radość.'
+‘Radość’
 
-Słowo wisi chwilę, po czym przybiera jakąś postać i spada na podłogę.
+Słowo unosiło się przez chwilę, po czym przybrało jakiś kształt i z cichym stuknięciem spadło na ziemię.
 
-Zamieniło się w stary i wyświechtany bambusowy kapelusz.
+Na ziemi leżał stary, wytarty bambusowy kapelusz.
 
-*Porażka:* Niebieskie litery powoli znikają, a na ich miejscu pojawia się nowe słowo.
+*Porażka:* Niebieskie litery z wolna znikły, a w ich miejscu pojawiło się nowe słowo.
 
-'Gniew.'
+‘Gniew’
 
-Słowo wisi chwilę, po czym bucha ogniem i gaśnie.
+Słowo unosiło się przez chwilę, po czym buchnęło płomieniem i zniknęło.
 
-...Może nie spodobała się nasza odpowiedź?
+…Czyżby coś mu się nie spodobało?
 
-**Stara Szata Dopo - Słuszne jest słuszne — ciąg dalszy** *(po wyborze „Mimo to trzeba mówić, że to, co słuszne, jest słuszne.”)*
+**Stara Szata: wybór - Słuszne jest słuszne — ciąg dalszy** *(po wyborze „Mimo wszystko słuszne trzeba nazywać słusznym.”)*
 
-*Wybór:* Kto przemówi?
+*Wybór:* Który Grzesznik się wypowie?
 
-*Sukces:* Niebieskie litery powoli znikają, a na ich miejscu pojawia się nowe słowo.
+*Sukces:* Niebieskie litery z wolna znikły, a w ich miejscu pojawiło się nowe słowo.
 
-'Rozkosz.'
+‘Uciecha’
 
-Słowo wisi chwilę, po czym przybiera jakąś postać i spada na podłogę.
+Słowo unosiło się przez chwilę, po czym przybrało jakiś kształt i z cichym stuknięciem spadło na ziemię.
 
-Zamieniło się w starą, wyświechtaną szatę dopo.
+Na ziemi leżała szata, która musiała przetrwać wiele lat.
 
-*Porażka:* Niebieskie litery powoli znikają, a na ich miejscu pojawia się nowe słowo.
+*Porażka:* Niebieskie litery z wolna znikły, a w ich miejscu pojawiło się nowe słowo.
 
-'Smutek.'
+‘Smutek’
 
-Słowo wisi chwilę, po czym bucha ogniem i gaśnie.
+Słowo unosiło się przez chwilę, po czym buchnęło płomieniem i zniknęło.
 
-...Może nie spodobała się nasza odpowiedź?
+…Czyżby coś mu się nie spodobało?
 
-**Wydarzenie · Czarna Księga — wybór** (sektor 5; ścieżka 3 z 3) — *Głębia Kima w Słomkowym Kapeluszu*
+**Wydarzenie · Czarna Księga: wybór** (sektor 5; ścieżka 3 z 3) — *Głębia Kima w Słomkowym Kapeluszu*
 
-„To teren Klanu Kurokumo od tej pory.”
+“Od teraz ten teren należy do Klanu Kurokumo.”
 
-„Trudno wam zrozumieć, że za korzystanie z naszej drogi trzeba płacić myto? Co?”
+“Chcecie przejść, to płaćcie myto!”
 
-Ludzie w szatach Klanu Kurokumo zasłaniają drogę nieuzbrojonym mieszkańcom, strasząc ich.
+Ludzie wyglądający na członków Klanu Kurokumo zastępują drogę bezbronnym mieszkańcom i ich zastraszają.
 
-„... Widocznie ta wymówka wystarczyła im, by dotlić i nasz teren.”
+“…Raz znaleźli pretekst, a teraz panoszą się nawet w naszym rewirze.”
 
-Aeng-du nie ukrywa swojej oburzenia. Zgrzyta zębami.
+Aeng-du zgrzyta zębami, nie kryjąc gniewu.
 
-Co z nimi zrobimy?
+Co z nimi zrobić?
 
-**Wybór 1:** Ratujemy mieszkańców.
+**Wybór 1:** Uratować mieszkańców.
 
-*Dalej: Czarna Księga Wybór - Uratuj mieszkańców. (ciąg dalszy poniżej).*
+*Dalej: Czarna Księga: wybór - Uratować mieszkańców. (ciąg dalszy poniżej).*
 
-**Wybór 2:** Przymykamy oko.
+**Wybór 2:** Przejść obok, udając, że nic się nie dzieje.
 
-„Kolejny dzień, kolejny napad w Mieście.”
+“W Mieście to codzienność.”
 
-Jeden z Grzeszników wzdycha z westchnieniem.
+Odzywa się z westchnieniem ktoś z Grzeszników.
 
-„……”
+“…”
 
-Aeng-du stoi z błagalnym spojrzeniem, byśmy coś zrobili, ale w końcu nie wychodzi naprzód.
+Aeng-du stoi z miną, jakby pytała, czy naprawdę nic się nie da zrobić, ale nie rusza się z miejsca.
 
-Jeśli mamy przetrwać nadchodzące zmagania i zmierzyć się z Kimem w Bambusowym Kapeluszu, który czeka na końcu tej ścieżki...
+Jeśli mamy przetrwać nadchodzące walki i w końcu stawić czoła Zniekształconemu Kimowi w Kapeluszu…
 
-... lepiej unikać walk ponad potrzebę.
+lepiej unikać walk ponad potrzebę.
 
-Z niezłym posmakiem w ustach omijamy zajście.
+Z niesmakiem minęliśmy zamieszanie i poszliśmy dalej.
 
-**Czarna Księga Wybór - Uratuj mieszkańców. — ciąg dalszy** *(po wyborze „Ratujemy mieszkańców.”)*
+**Czarna Księga: wybór - Uratować mieszkańców. — ciąg dalszy** *(po wyborze „Uratować mieszkańców.”)*
 
-*Wybór:* Kto wyjdzie na przód?
+*Wybór:* Który Grzesznik wystąpi?
 
-*Sukces:* "Cholera..."
+*Sukces:* “Cholera…”
 
-"Co się, u licha, stało?! Myślałem, że przegoniliśmy ich wszystkich!"
+“Co jest grane? Podobno wszyscy dali nogę!”
 
-Po morderczej walce Grzesznika i Aeng-du zdołali powalić lub przegonić ludzi Klanu Kurokumo.
+Po zaciętej walce Grzesznika i Aeng-du członkowie Klanu Kurokumo padli albo uciekli.
 
-"... Dziękuję. Cieszę się, że mogliśmy im trochę pomóc."
+“…Dziękuję. Że pozwoliliście mi pomóc prostym ludziom.”
 
-*Dalej: Czarna Księga — wybór #2 (ciąg dalszy poniżej).*
+Aeng-du skłoniła się w podzięce.
 
-*Porażka:* "Cholera..."
+*Dalej: Czarna Księga: drugi wybór (ciąg dalszy poniżej).*
 
-"Co się, u licha, stało?! Myślałem, że przegoniliśmy ich wszystkich!"
+*Porażka:* “Cholera…”
 
-Po morderczej walce Grzesznika i Aeng-du zdołali powalić lub przegonić ludzi Klanu Kurokumo. Lecz...
+“Co jest grane? Podobno wszyscy dali nogę!”
 
-"... Ach."
+Po zaciętej walce Grzesznikowi i Aeng-du udało się powalić członków Klanu Kurokumo, ale…
 
-Być może Aeng-du nie wyzdrowiała jeszcze do końca. W wyniku starcia poniosła pewne obrażenia.
+“…Kh.”
 
-Grzesznik również zdaje się dostał kilka ciosów, osłaniając ranną Aeng-du.
+Może Aeng-du nie doszła jeszcze do siebie, bo nie zdołała uniknąć ran.
 
-"Przepraszam..."
+Osłaniając ją, Grzesznik też musiał przyjąć kilka ciosów.
 
-Aeng-du wymamrotała przez zaciśnięte zęby. W jej głosie brzmiała szczypta wstydu.
+“Przepraszam…”
 
-*Dalej: Czarna Księga — wybór #2 (ciąg dalszy poniżej).*
+Powiedziała Aeng-du, przygryzając wargę, jakby się wstydziła.
 
-**Czarna Księga — wybór #2 — ciąg dalszy** *(po sukcesie)*
+*Dalej: Czarna Księga: drugi wybór (ciąg dalszy poniżej).*
 
-„Dziękujemy, wielkie dzięki...”
+**Czarna Księga: drugi wybór — ciąg dalszy** *(po sukcesie)*
 
-Mieszkańcy, oswobodzeni od groźby Klanu Kurokumo, po kolei kłaniają się i dziękują nam.
+“Ojej, dziękujemy…”
 
-„Lecz... Nie wyglądacie na miejscowych.”
+Mieszkańcy uwolnieni spod samowoli Klanu Kurokumo kłaniają się jeden po drugim w podzięce.
 
-„Jeśli nie przeszkadza to naszemu pytaniu... kimże jesteście?”
+“Tylko że… nie widzieliśmy tu jeszcze takich strojów…”
 
-**Wybór 1:** Mówimy, że po prostu przechodzimy obok.
+“Czy można wiedzieć, kim państwo są?”
 
-„Eee...?”
+**Wybór 1:** Powiedzieć, że tylko tędy przechodzimy.
 
-Mieszkańcy wyglądają na zdezorientowanych.
+“Słucham…?”
 
-„Po prostu... „przechodzi pan obok” z taką gromadą ludzi za sobą?”
+Mieszkańcy patrzą zdezorientowani.
 
-Może powinienem był się bardziej zastanowić, zanim odpowiem...
+“Prowadzi pan tylu ludzi… i tylko tędy przechodzi?”
 
-„Po co pan nam pomaga, skoro nie ma nic do czynienia z Klanem Kurokumo...?”
+Wyszło niezręcznie? Może trzeba było lepiej się zastanowić nad odpowiedzią…
 
-Spojrzeli na siebie, wyraźnie zdezorientowani.
+“Skoro nic was nie łączy z Klanem Kurokumo, to po co nam pomagać…”
 
-„N-niemniej dziękujemy.”
+Przez chwilę spoglądali po sobie, nie kryjąc konsternacji…
 
-„U-udanych dalszych przechadzek!”
+“A, w każdym razie dziękujemy.”
 
-Po tych słowach pośpiesznie oddalili się z miejsca.
+“Szczęśliwej, szczęśliwej drogi!”
 
-**Wybór 2:** Mówimy, że jesteśmy z Rodu Ostrza.
+Po czym pospiesznie się ulotnili.
 
-*Dalej: Czarna Księga Wybór - Powiedz, że jesteście z Rodu Ostrza. (ciąg dalszy poniżej).*
+**Wybór 2:** Powiedzieć, że jesteśmy z Rodu Ostrza.
 
-**Czarna Księga Wybór - Powiedz, że jesteście z Rodu Ostrza. — ciąg dalszy** *(po wyborze „Mówimy, że jesteśmy z Rodu Ostrza.”)*
+*Dalej: Czarna Księga: wybór - Powiedzieć, że jesteśmy z Rodu Ostrza. (ciąg dalszy poniżej).*
 
-*Wybór:* Kto wyjdzie naprzód i przemówi?
+**Czarna Księga: wybór - Powiedzieć, że jesteśmy z Rodu Ostrza. — ciąg dalszy** *(po wyborze „Powiedzieć, że jesteśmy z Rodu Ostrza.”)*
 
-*Sukces:* "Z-zasta— to znaczy—"
+*Wybór:* Kogo wysłać, żeby to powiedział?
 
-Mieszkańcy w oka mgnieniu uklękli przed nami i kładli czoła ze stosowną czcią. Głosy drżą im, gdy błagają.
+*Sukces:* “R-R-Ro…”
 
-"Przepraszamy, bardzo przepraszamy!"
+Mieszkańcy w okamgnieniu padli plackiem na ziemię i drżąc, mówią:
 
-"Zlitujcie się... Nie zabijajcie nas...!"
+“Przepraszamy, przepraszamy!”
 
-Grzesznik w zamieszaniu próbuje przekonać ich, że nie mamy powodu ani zamiaru ich skrzywdzić; lecz nie chcą słuchać.
+“Błagam, darujcie mi życie…”
 
-"Z-zabierzcie to, przynajmniej..."
+Grzesznik w zakłopotaniu zapewnia, że nie mamy złych zamiarów, ale oni nawet nie słuchają.
 
-Podnieśli dłonie z najgłębszą uszanowaniem. W dłoniach trzymali coś, co wyglądało jak księga.
+“P-proszę, to…”
 
-Przyjrziawszy się jej bliżej, pojęliśmy, że wręczyli nam zapełnioną księgę rachunkową w czarnych okładkach.
+Z uniżeniem złożyli dłonie i podsunęli nam coś do góry.
 
-"Przebaczcie nam! To wszystko, co mamy przy sobie..."
+Gdy wzięliśmy tę książeczkę w czarnej oprawie i ją otworzyliśmy, okazała się czymś w rodzaju księgi z długimi zapiskami.
 
-Choć próbowaliśmy postawić ich na nogi, strach zapuścił już korzenie w ziemi. Nie śmią nawet podnieść głów.
+“Przepraszamy! Nic więcej nie mamy do dania…”
 
-...Nie pozostawało nam nic innego, niż zostawić ich, jak byli.
+Próbujemy ich podnieść, ale chyba przesiąkli już strachem, bo za nic nie chcą unieść głów.
 
-*Porażka:* "... Ale psota z was, drodzy~"
+…Nie pozostało nic innego, jak zostawić ich i iść dalej.
 
-Może Grzesznik zabrzmiał niezgrabnie, gdy wykręcił się, że pochodzi z Rodu Ostrza. Łuk brewy cywila drgnął przez ułamek sekundy, po czym wybuchnął śmiechem.
+*Porażka:* “…Żarty się was trzymają~”
 
-"Czemu mieliby kręcić się tu, na tej ulicy?"
+Może Grzesznik nie zabrzmiał zbyt przekonująco, bo słuchającemu mieszkańcowi drgnęła powieka, po czym wybuchnął śmiechem.
 
-"Dokładnie, dokładnie. Poza tym po co mieliby pomagać nam, którzy przymykaliśmy na nich oko, gdy—"
+“Przecież oni nie chodziliby teraz po takich ulicach.”
 
-"No już! Ciii, pilnuj języka!"
+“Racja, racja. A poza tym po co mieliby pomagać nam, co tylko udawaliśmy, że nic nie…”
 
-"Ach!"
+“Ej, język za zębami!”
 
-Po tej wymianie, której kontekstu nikt z nas nie pojął, nagle otrząsnęli się, jakby spostrzegli, że wciąż stoimy tuż obok.
+“Ojej!”
 
-"N-no... Mimo wszystko dziękujemy za pomoc!"
+Powiedzieli coś niezrozumiałego, po czym nagle, jakby się opamiętali, zakryli usta i spojrzeli na nas.
 
-"Ale nawet w żartach takich rzeczy nie mówcie! Nigdy nie wiadomo, co może się stać..."
+“T-to… dziękujemy za pomoc!”
 
-Po tych słowach mieszkańcy pośpiesznie oddalili się.
+“Za takie żarty można oberwać! Uważajcie…”
 
-Nic z tego nie wyszło, poza gorszym nastrojem, co nie...
+Z tymi słowami mieszkańcy pospiesznie się oddalili.
+
+Zepsuło nam to tylko humor…
 
 **Spotkanie 7 · Walka z Anomalią** (sektor 6; ścieżka 1 z 3) — *Głębia Kima w Słomkowym Kapeluszu*
 
@@ -1017,97 +1019,97 @@ Nic z tego nie wyszło, poza gorszym nastrojem, co nie...
 
 *Opis przy wcześniejszym spotkaniu: Peccatulum Irae, Peccatulum Morositatis, Peccatulum Irae?, Peccatulum Morositatis?.*
 
-**Wydarzenie · Połamana i Złamana Klinga — wybór** (sektor 7; ścieżka 1 z 2) — *Głębia Kima w Słomkowym Kapeluszu*
+**Wydarzenie · Pokruszone Ostrze, Złamane Ostrze: wybór** (sektor 7; ścieżka 1 z 2) — *Głębia Kima w Słomkowym Kapeluszu*
 
-„Coś tu dziwnego... ta mgła...”
+“Coś tu nie tak… Ta mgła…”
 
-Nie wiadomo od kiedy, ale gęsta warstwa mgły opadła wokół nas.
+Nie wiadomo kiedy, otoczyła nas mgła.
 
-„Słyszałem opowieść o takiej nocnej przechadzce. W niej nieuważny wędrowiec bezmyślnie błądzi w gęstniejącą mgłę i staje przed czymś spoza tego świata—”
+“Jest taka opowieść. Idzie człek nocą i ani się obejrzy, jak zabłądzi tam, gdzie złowieszczo zaległa mgła, a tam ujrzy coś nie z tego świata…”
 
-„AAARGH! Przestań, przestań!”
+“Aaaa! Przestań, przestań!”
 
-Kiedy Grzesznicy zaczęli głośno przekomarzać się ze sobą, dostrzegłem, że w pełzającym rzedzie coś mglanego stoi nam na drodze.
+Gdy Grzesznicy hałaśliwie się przekrzykiwali, zorientowałem się, że przed nami majaczy coś mglistego.
 
-„Czy ono... tańczy?”
+“Czy to coś… tańczy?”
 
-Tajemnicze coś, ubrane na biało, tanecznie wirowało przed nami z wielką klingą w dłoni.
+Niewiadoma istota w białym stroju zdaje się tańczyć lekko i zwiewnie z wielkim mieczem w dłoni.
 
-Gdy spotkało moim wzrokiem... znaczy, gdy mi się tak zdawało...
+A kiedy pomyślałem, że nasze spojrzenia się spotkały…
 
-... W mej dłoni niepostrzeżenie wylądowała klinga w starej pochwce.
+w mojej dłoni nagle znalazł się miecz tkwiący w starej pochwie.
 
-Co mam z nią zrobić?
+Czego to ode mnie chce?
 
-**Wybór 1:** Przyjmę postawę, jak do dobycia miecza.
+**Wybór 1:** Przybrać postawę do dobycia miecza.
 
-*Dalej: Połamane Ostrze Wybór - Wyciągnięcie miecza (ciąg dalszy poniżej).*
+*Dalej: Pokruszone Ostrze: wybór - postawa do dobycia miecza (ciąg dalszy poniżej).*
 
-**Wybór 2:** Wyjmę klingę z pochwy i opuszczę ją przy boku.
+**Wybór 2:** Dobyć miecza i swobodnie go opuścić.
 
-*Dalej: Złamane Ostrze Wybór - Opuszczenie miecza w dół (ciąg dalszy poniżej).*
+*Dalej: Złamane Ostrze: wybór - dobyć miecza i swobodnie go opuścić (ciąg dalszy poniżej).*
 
-**Wybór 3:** Zostawmy klingę, uciekajmy.
+**Wybór 3:** Rzucić miecz i uciekać.
 
-To nie jest Zniekształcenie, z którym mamy się uporać, a firma nie nakazała z nim walczyć.
+To nie Anomalia, z którą musimy się mierzyć, ani cel wyznaczony przez firmę.
 
-Z nieznanym zawsze lepiej unikać walki, jeśli nie jest konieczna.
+Walki z czymś nieznanym, jeśli nie jest konieczna, zawsze lepiej unikać.
 
-Rzuciłem klingę na ziemię i oddaliłem się z Grzesznikami w inne miejsce.
+Rzuciłem miecz na ziemię i razem z Grzesznikami oddaliłem się stamtąd.
 
-... Chichot płaczliwy zdawał się iść za mną przez całą drogę.
+…Przez całą drogę miałem wrażenie, że ściga nas śmiech podobny do szlochu.
 
-**Połamane Ostrze Wybór - Wyciągnięcie miecza — ciąg dalszy** *(po wyborze „Przyjmę postawę, jak do dobycia miecza.”)*
+**Pokruszone Ostrze: wybór - postawa do dobycia miecza — ciąg dalszy** *(po wyborze „Przybrać postawę do dobycia miecza.”)*
 
-*Wybór:* Kto dobywa miecza?
+*Wybór:* Kogo o to poprosić?
 
-*Sukces:* Grzesznik dobył miecza.
+*Sukces:* Grzesznik wziął podany miecz.
 
-"...!"
+“…!”
 
-Po chwili łapania oddechu Grzesznik wyciągnął ostrze i w oka mgnieniu pociął rzecz przed nami.
+Po chwili, gdy uspokoił oddech, Grzesznik w mgnieniu oka dobył miecza i przeciął to, co miał przed sobą.
 
-Ta rzecz chichotała, znikając, jakby ta sytuacja jakoś ją rozbawiała...
+To coś zaśmiewało się w głos, jakby nie wiadomo co je bawiło, i zniknęło…
 
-A po niej zostały jedynie odłamki ostrza.
+a na jego miejscu zostało tylko pokruszone ostrze.
 
-*Porażka:* Grzesznik dobył miecza.
+*Porażka:* Grzesznik wziął podany miecz.
 
-"...!"
+“…!”
 
-Po chwili łapania oddechu Grzesznika wycią—
+Po chwili, gdy uspokoił oddech, Grzesznik w mgnieniu oka dobył miecza…
 
-—Nieważne. Nie zdołał dobyć ostrza, a zamiast tego upuścił je na podłogę.
+to znaczy nie dobył, tylko upuścił go na ziemię.
 
-...Chyba trzymali miecz odwrotnie, rozcinając przy tym własną dłoń.
+…Chyba trzymał pochwę odwrotnie i przyłożył dłoń do ostrza.
 
-Rzecz zniknęła, podczas gdy zajęci byliśmy tamowaniem krwi z dłoni Grzesznika.
+Gdy Grzesznik tamował krwawienie, to coś gdzieś przepadło.
 
-**Złamane Ostrze Wybór - Opuszczenie miecza w dół — ciąg dalszy** *(po wyborze „Wyjmę klingę z pochwy i opuszczę ją przy boku.”)*
+**Złamane Ostrze: wybór - dobyć miecza i swobodnie go opuścić — ciąg dalszy** *(po wyborze „Dobyć miecza i swobodnie go opuścić.”)*
 
-*Wybór:* Kto dobywa miecza?
+*Wybór:* Kogo o to poprosić?
 
-*Sukces:* Grzesznik dobył miecza.
+*Sukces:* Grzesznik wziął podany miecz.
 
-"......."
+“…”
 
-Grzesznik z gracją dobył miecza, cisnął pochwą gdzie indziej, po czym delikatnie opuścił ostrze w dół, czubkiem ku ziemi.
+Grzesznik powoli dobył miecza, odrzucił pochwę na bok i opuścił ostrze ku ziemi.
 
-Ta rzecz chichotała, znikając, jakby ta sytuacja jakoś ją rozbawiała...
+To coś zaśmiewało się w głos, jakby nie wiadomo co je bawiło, i zniknęło…
 
-A po niej zostało jedynie złamane ostrze.
+a na jego miejscu zostało tylko złamane ostrze.
 
-*Porażka:* Grzesznik dobył miecza.
+*Porażka:* Grzesznik wziął podany miecz.
 
-"......."
+“…”
 
-Grzesznik ostrożnie i z gracją wycią—
+Grzesznik ostrożnie, płynnym ruchem dobył miecza…
 
-—Nieważne. Nie zdołał dobyć ostrza, a zamiast tego upuścił je na podłogę.
+to znaczy nie dobył, tylko upuścił go na ziemię.
 
-...Chyba trzymali miecz odwrotnie, rozcinając przy tym własną dłoń.
+…Chyba trzymał pochwę odwrotnie i przyłożył dłoń do ostrza.
 
-Rzecz zniknęła, podczas gdy zajęci byliśmy tamowaniem krwi z dłoni Grzesznika.
+Gdy Grzesznik tamował krwawienie, to coś gdzieś przepadło.
 
 **Spotkanie 10 · Walka z Anomalią** (sektor 7; ścieżka 2 z 2) — *Głębia Kima w Słomkowym Kapeluszu*
 
@@ -1127,31 +1129,31 @@ Rzecz zniknęła, podczas gdy zajęci byliśmy tamowaniem krwi z dłoni Grzeszni
 
 *Opis przy wcześniejszym spotkaniu: Zdeterminowany członek Klanu Kurokumo, Spięty członek Klanu Kurokumo, Wprawna członkini Klanu Kurokumo, Znużona członkini Klanu Kurokumo, Wicedowódca Klanu Kurokumo Jun.*
 
-**Wydarzenie · Odnowienie Lochu „Poświęcić ciało, by zmiażdżyć kości” — Zwykła Synteza** (sektor 9) — *Głębia Kima w Słomkowym Kapeluszu*
+**Wydarzenie · “Poświęcić ciało, by zmiażdżyć kości”: odnowiony loch, fuzja Normal** (sektor 9) — *Głębia Kima w Słomkowym Kapeluszu*
 
-Zastajemy znajome miejsce odpoczynku.
+Znajomo wyglądające miejsce odpoczynku.
 
-Wejście jest zamknięte, a na szklanych drzwiach przylepiona jest nota.
+Wejście jest zamknięte, a na szklanych drzwiach coś przyklejono.
 
-„Przepraszamy. Z powodów osobistych właściciela nie jesteśmy dziś otwarci.”
+‘Przepraszamy. Z przyczyn osobistych właściciela dziś nieczynne.’
 
-„W zamian urządzenie Syntezy pozostaje dostępne; klienci pragnący skorzystać z Syntezy uprzejmie proszeni są o użycie urządzenia obok wejścia!”
+‘Urządzenie do fuzji jest jednak dostępne. Klientów, którzy chcą skorzystać z fuzji, uprzejmie prosimy o użycie urządzenia obok wejścia. Serdecznie dziękujemy!’
 
 Co robimy?
 
-**Wybór 1:** Spróbujemy włożyć Zardzewiały Jelec i Połamaną Klingę.
+**Wybór 1:** Włożyć Zardzewiałą Rękojeść i Pokruszone Ostrze.
 
-Po długiej serii chrzęstów, po chwili z urządzenia wypada E.G.O Gift.
+Po dłuższym klekotaniu z urządzenia wypadł E.G.O Gift.
 
-**Wybór 2:** Spróbujemy włożyć Zardzewiały Jelec i Złamaną Klingę.
+**Wybór 2:** Włożyć Zardzewiałą Rękojeść i Złamane Ostrze.
 
-Po długiej serii chrzęstów, po chwili z urządzenia wypada E.G.O Gift.
+Po dłuższym klekotaniu z urządzenia wypadł E.G.O Gift.
 
-**Wybór 3:** Nie ma niczego, co wydawałoby się właściwe do włożenia w to urządzenie.
+**Wybór 3:** Nie ma nic, co warto by włożyć.
 
-Nie posiadamy niczego szczególnie nadającego się do włożenia w urządzenie.
+Chyba nie mamy żadnego E.G.O Gift, który warto by włożyć.
 
-Nie pozostaje nic innego, jak zawrócić na drogę.
+Z żalem ruszyliśmy dalej.
 
 **Spotkanie 13 · Walka z bossem** (sektor 10) — *Głębia Kima w Słomkowym Kapeluszu*
 
@@ -1254,25 +1256,25 @@ przy 20% HP lub mniej zyskuje 20 [Narastająca uraza] co turę, począwszy od na
 
 *Walki i wydarzenia lochu wg mapy gry: piętra i sektory po kolei. „Ścieżka i z n” = sektor z kilkoma węzłami do wyboru (gracz wybiera jeden). Wydarzenia — sama narracja z wyborami; walki, które mogą z nich wyniknąć, z falami. Pod każdą walką karty przeciwników, którzy pojawiają się w tej części po raz pierwszy.*
 
-**Wydarzenie · Punkt Startowy Odnowienia Lochu „Poświęcić ciało, by zmiażdżyć kości”** (sektor 1) — *Głębia Kima w Słomkowym Kapeluszu*
+**Wydarzenie · “Poświęcić ciało, by zmiażdżyć kości”: odnowiony loch, punkt startowy** (sektor 1) — *Głębia Kima w Słomkowym Kapeluszu*
 
-Na wejściu do Lochu Umysłu zastajemy automat.
+Przy wejściu do lochu wyobrażeń stoi automat.
 
-Na automacie widnieją rzędy przycisków.
+Na automacie ciągną się rzędy przycisków.
 
 Co robimy?
 
-**Wybór 1:** Nacisnąć jeden z przycisków w górnym rzędzie.
+**Wybór 1:** Nacisnąć jeden z przycisków w najwyższym rzędzie.
 
-Podnosimy E.G.O Gift, który z głuchym stuknięciem wypadł z automatu.
+Podnieśliśmy E.G.O Gift, który z łoskotem wypadł z automatu.
 
 **Wybór 2:** Nacisnąć jeden z przycisków w środkowym rzędzie.
 
-Podnosimy E.G.O Gift, który z głuchym stuknięciem wypadł z automatu.
+Podnieśliśmy E.G.O Gift, który z łoskotem wypadł z automatu.
 
-**Wybór 3:** Nacisnąć jeden z przycisków w dolnym rzędzie.
+**Wybór 3:** Nacisnąć jeden z przycisków w najniższym rzędzie.
 
-Podnosimy E.G.O Gift, który z głuchym stuknięciem wypadł z automatu.
+Podnieśliśmy E.G.O Gift, który z łoskotem wypadł z automatu.
 
 **Spotkanie 1 · Walka** (sektor 2) — *Głębia Kima w Słomkowym Kapeluszu*
 
@@ -1280,185 +1282,185 @@ Podnosimy E.G.O Gift, który z głuchym stuknięciem wypadł z automatu.
 
 *Opis przy wcześniejszym spotkaniu: Zdeterminowany członek Klanu Kurokumo, Spięty członek Klanu Kurokumo, Wprawna członkini Klanu Kurokumo.*
 
-**Wydarzenie · Wybór Wytartego Jelca** (sektor 3; ścieżka 1 z 2) — *Głębia Kima w Słomkowym Kapeluszu*
+**Wydarzenie · Wysłużona Rękojeść: wybór** (sektor 3; ścieżka 1 z 2) — *Głębia Kima w Słomkowym Kapeluszu*
 
-„Czyżby karczma?”
+“To jakaś knajpa?”
 
-Wchodzimy do miejsca wyglądającego na szynk, gdzie goście gwarliwie popijają i gadają w grupach.
+W lokalu przypominającym szynk ludzie gwarzą w dobrym humorze.
 
-Zajmujemy wolne miejsce, lecz grupa siedząca nieopodal podchodzi do nas.
+Gdy jak gdyby nigdy nic siadamy na wolnym miejscu, zagadują nas ci, co siedzą obok.
 
-„Co tu się dzieje? Nie widziałem waszych twarz w okolicy...”
+“Co jest? Nowe twarze?”
 
-„Dobry dzień, chłopaki—odpuścimy to. Nie wywołujcie niepotrzebnego zamieszania.”
+“Nie psujcie sobie dobrego dnia. Siadać. Dziś przymykamy oko, nawet jak ktoś działa na nerwy.”
 
-„Tak, damo! Oczywiście, damo!”
+“Tak jest! Zrozumiano, szefowo!”
 
-Wtedy uświadamiamy sobie, że wszyscy noszą przy sobie miecze.
+Wszyscy dookoła mają miecze u pasa.
 
-Miecze grawerowane z misternymi wzorami chmur.
+Na ostrzach falują wygrawerowane osobliwe wzory chmur.
 
-„Słyszeliście o nowym Syndykacie, który pojawił się dziś?”
+“Widzieliście tę nową organizację?”
 
-„A, tamten... ten, który używa głównie włóczni, tak...?”
+“A, tę… co podobno walczy głównie włóczniami…”
 
-„Tępie. Miecz to najdoskonalsza forma broni, szczyt oręża. A oni używają *włóczni*?
+“Mają miecz, najlepszą broń, a używają czegoś takiego.”
 
-„Bądźmy tu jednak całkiem szczerczy, goście. Jasne, jesteśmy podporządkowani Kciukowi, ale miecz po prostu ma coś w sobie, co? Dużo fajniejszy niż pięści czy broń palna.”
+“Szczerze, niby podlegamy Kciukowi, ale miecz to jednak lepszy szpan niż pięści czy spluwy.”
 
-„Dobrze, że mamy tu tych miłych ludzi, by dał nam najbardziej sprawiedliwą ocenę przewagi mieczy.
+“O, akurat jest tu ktoś, kto oceni bezstronnie.”
 
-Czujemy ich spojrzenia, jednocześnie odwracające się ku nam.
+Spojrzenia kierują się na mnie i Grzeszników.
 
-**Wybór 1:** Czy miecze naprawdę są tym wszystkim?
+**Wybór 1:** Nie wiem, czy miecz jest aż taki wspaniały.
 
-„Wrzućmy ich sześć stóp pod ziemię. Chodź.”
+“Zakopać tego gnojka?”
 
-„Ck. Nie tak, żebyśmy naprawdę myśleli, że miecze są faktycznie najlepszą bronią na świecie.”
+“Tsk. Myślisz, że gadamy tak, bo naprawdę wierzymy, że miecz to najpotężniejsza broń?”
 
-„Rozejrzyjcie się, widzicie kogoś bez miecza? Nauczcie się czytać nastroje.”
+“Nie widzisz, że wszyscy tu noszą miecze? Nie umiesz wyczuć atmosfery?”
 
-„Wygląda na to, że wbiliście moim chłopakom w nos. Czy tak trudno było udawać, że przytakujecie?”
+“Chłopaki się wkurzyli. Trzeba było im trochę przytaknąć.”
 
-„Chyba już wyjdę. Pamiętajcie, co mówiłem wcześniej—nie zaczynajcie burdy i zostawcie ich w spokoju.”
+“Muszę już iść. Pamiętacie, co mówiłam? Tych ludzi nie ruszać.”
 
-„Tak, damo!”
+“Tak jest, szefowo!”
 
-Ledwie osoba wyglądająca na ich przywódczynię opuściła izbę, nagle zrobiło się o wiele bardziej spięcie...
+Gdy ta, która wyglądała na przywódczynię, wyszła, atmosfera w knajpie natychmiast zrobiła się groźna.
 
-Cicho i ostrożnie wykradliśmy się z tego miejsca.
+Cicho i ostrożnie się wymknęliśmy.
 
-**Wybór 2:** Miecz to w istocie król wszystkich broni. Oto pokłon!
+**Wybór 2:** Miecz to król wszelkiej broni.
 
-*Dalej: Znacie się na rzeczy (ciąg dalszy poniżej).*
+*Dalej: Znasz się na rzeczy (ciąg dalszy poniżej).*
 
-**Znacie się na rzeczy — ciąg dalszy** *(po wyborze „Miecz to w istocie król wszystkich broni. Oto pokłon!”)*
+**Znasz się na rzeczy — ciąg dalszy** *(po wyborze „Miecz to król wszelkiej broni.”)*
 
-*Wybór:* Kto przemówi?
+*Wybór:* Który Grzesznik się wypowie?
 
-*Sukces:* "No właśnie tak jest!"
+*Sukces:* “Ten gość. Zna się na rzeczy, co?”
 
-"Ha ha! Tak, nie mówimy, że inne bronie są słabe. Po prostu miecze mają w sobie coś naprawdę świetnego, prawda?"
+“Ha, ha! No, nie że inna broń jest do niczego, ale romantyzm to miecz.”
 
-"Ostrza rzeczywiście robią wrażenie. Prawda, chłopaki?"
+“Miecz faktycznie robi wrażenie. Prawda, chłopaki?”
 
-Bar wypełnia się wiwatami i wrzaskami gości po decyzji Grzesznika.
+Na słowa Grzesznika cała knajpa wiwatuje.
 
-Właśnie gdy mieliśmy się pożegnać, po podzieleniu się namiętnymi przemyśleniami o tej gałęzi broni siecznej...
+Gdy po wesołej pogawędce o mieczach już mieliśmy wstać…
 
-...kobieta, która wyglądała na ich liderkę, zostawiła coś na stole.
+ta, która wyglądała na przywódczynię, położyła coś na stole.
 
-"Dziękuję, że ich wysłuchaliście. Weźcie to ze sobą, za wasz trud."
+“Dzięki, że zajęliście się chłopakami. Weźcie chociaż to.”
 
-*Porażka:* "Król broni, co? Brzmi super, ale... chyba przesadziłeś z komplementami."
+*Porażka:* “Król, mówisz? Brzmi dumnie, ale… czy to nie przesada?”
 
-Tak... Prawie jakby twoje serce w tym nie uczestniczyło.
+“W tych słowach… nie czuć szczerości.”
 
-"No tak, czy naprawdę musiałeś też okrzykiwać go królem?"
+“No właśnie, z tym królem to już przegięcie.”
 
-Może Grzesznik przesadził z komplementami.
+Może słowa Grzesznika były trochę przesadzone.
 
-Kilka osób patrzy na nas z zakłopotaniem.
+Kilka osób spogląda w naszą stronę z zakłopotaniem.
 
-"Cóż... dobrze. Rozumiem, co masz na myśli. Miecze są rzeczywiście najlepsze, hm?"
+“No… dobra. Rozumiem, że chodzi o to, że miecz jest najlepszy.”
 
-Ich wódz nalewa Grzesznikowi drinka.
+Ta, która wyglądała na przywódczynię, nalała Grzesznikowi kieliszek.
 
-Musiał być nieoczekiwanie pyszny; Grzesznik błyskawicznie opróżnił kielich.
+Trunek musiał być niezły, bo Grzesznik ze zdumioną miną opróżnił kieliszek.
 
-**Wydarzenie · Zardzewiały Jelec — wybór** (sektor 3; ścieżka 2 z 2) — *Głębia Kima w Słomkowym Kapeluszu*
+**Wydarzenie · Zardzewiała Rękojeść: wybór** (sektor 3; ścieżka 2 z 2) — *Głębia Kima w Słomkowym Kapeluszu*
 
-„To chyba karczma...”
+“Czy to karczma…”
 
-Bar czy oberża tętni życiem, goście wesoło szturchają się słowami. Wszyscy zdają się w świetnym humorze.
+W lokalu przypominającym szynk ludzie gwarzą w dobrym humorze.
 
-Trójka wśród gapiów przekomarza się wyjątkowo ostrygiście, wskazując sobie palcami.
+Niektórzy wytykają się palcami, podnosząc głos.
 
-„Nie, NIE! Nie rozumiem, czego tu w ogóle się spierać! Klinga to oręż stworzony do cięcia, i «słusznie» posługiwać się nią, ciąć nią.”
+“Nie, nie! Miecz z natury służy do cięcia! Tnąc, szermierz postępuje jak należy!”
 
-„Nie znasz się! Dźgnąć jeden punkt z całej siły, a przeciwnik padnie na pewno!”
+“Co ty wiesz! Skupić siłę w jednym punkcie i pchnąć raz, a dobrze - oto cios, który zabija na miejscu!”
 
-„... Oboje się mylicie. Z niedbałych cięć i pchnięć przeciwnik co najwyżej się wkurzy. I tak podniesie się na nogi!”
+“…Obaj się mylicie. Jak się byle jak tnie i kłuje, wróg i tak zaraz wstanie.”
 
-„Złać mu czaszkę tępym końcem — jelec albo pochwa — i powalić na dobre! Odbierać mu przytomność, by się nie podniósł!”
+“Trzeba go grzmotnąć w łeb rękojeścią albo pochwą, żeby mu się w głowie zakręciło i już się nie podniósł!”
 
-Trójka zdawała się toczyć poważny wywód, więc stanęliśmy posłuchać sporu...
+Wyglądało to na jakąś głęboką dysputę, więc przystanęliśmy na chwilę, żeby posłuchać…
 
-Nagle odwrócili się w naszą stronę i zawołali nas.
+a oni, widząc nas, zagadnęli.
 
-„Wy tam! Z daleka widać, że umiecie obchodzić się z orężem!”
+“Hej, wy! Na pierwszy rzut oka widać, żeście wojownicy!”
 
-„Odpowiedzcie. Co jest najskuteczniejszym cięciem mieczem!”
+“Odpowiedzcie. Jaki cios mieczem jest najlepszy?”
 
-„Naturalnie cięcie najsprawniej posługuje się klingą?”
+“Rzecz jasna, cięcie stoi najwyżej, prawda?”
 
-Co na to odpowiedzieć?
+Co odpowiedzieć?
 
-**Wybór 1:** Zgadza się. Cięcie to właściwa droga dla klingi.
+**Wybór 1:** Owszem. Sztuka miecza najlepiej nadaje się do cięcia.
 
-*Dalej: Zardzewiały Jelec - Posługiwać się mieczem to Ciąć nim (ciąg dalszy poniżej).*
+*Dalej: Zardzewiała Rękojeść: wybór - Sztuka miecza to cięcie (ciąg dalszy poniżej).*
 
-**Wybór 2:** Nieprawda. Cięcie, Przebicie i Uderzenie — każde ma swoje zastosowanie.
+**Wybór 2:** Nieprawda. Cięcie, przebicie i uderzenie - każde ma swoje zastosowanie.
 
-„Hm.”
+“Hmm.”
 
-Trójka nagle robi się dobitnie skrępowana.
+Cała trójka krzywi się z niezadowoleniem.
 
-„To właściwa odpowiedź, nieprawdaż?”
+“Słuszna racja.”
 
-„To z pewnością podręcznikowa odpowiedź.”
+“Słuszna, a jakże.”
 
-„Nie tak, byśmy nie znali właściwej odpowiedzi...”
+“My też to wiemy…”
 
-Odsączają po kolei połyk z powściągliwością w kubkach.
+Chyba ich to rozjątrzyło, bo każdy jednym haustem wychyla kielich.
 
-„A co, myślisz, że siadamy tu i gadamy o orężu jak generałowie szykujący się do wojny?”
+“Myślisz, że gadamy o tym, bo się do wojny szykujemy?”
 
-„To po prostu wesoły temat do kłótni przy trunkach. Cóż za sposób na zabicie nastroju tak nudną odpowiedzią...”
+“To po prostu dobry temat do pogawędki przy kieliszku, a ty z taką nudną odpowiedzią…”
 
-„Bah, dość. Droga wolna, skoro tak!”
+“E tam, dość. Idźcie swoją drogą!”
 
-Odwrócili się do nas plecami i wrócili do picia, najwyraźniej tracąc zainteresowanie...
+Stracili chyba zainteresowanie, bo odwrócili się do nas plecami i znów zasiedli przy stole…
 
-**Zardzewiały Jelec - Posługiwać się mieczem to Ciąć nim — ciąg dalszy** *(po wyborze „Zgadza się. Cięcie to właściwa droga dla klingi.”)*
+**Zardzewiała Rękojeść: wybór - Sztuka miecza to cięcie — ciąg dalszy** *(po wyborze „Owszem. Sztuka miecza najlepiej nadaje się do cięcia.”)*
 
-*Wybór:* Kto podzieli się swoim zdaniem?
+*Wybór:* Kto wyrazi swoje zdanie?
 
-*Sukces:* "Słusznie, słusznie!"
+*Sukces:* “Mądrze prawisz!”
 
-Ten najgłośniejszy rechocze, unosząc kielich pełen alkoholu.
+Ten, który na samym przedzie wznosił kielich i podnosił głos, śmieje się rubasznie.
 
-"Nie twierdzę, że inne metody są gorsze! Twierdzę jedynie, że miecz, broń z ostrzem, stworzony jest po to, by ciąć!"
+“Nie gardzę innymi sposobami! Ale ostrze nosi się po to, żeby coś nim przeciąć!”
 
-Pozostali dwaj skinęli głowami w niechętnej zgodzie.
+Pozostali dwaj kiwają głowami, jakby nie mieli wyjścia.
 
-"N-no, jeśli mówimy wyłącznie o ostrzu i samym ostrzu, to raczej..."
+“No, jak mówić tylko o samym ostrzu, to trudno…”
 
-"Chyba że odcięcie głowy niewiele różni się od rozbicia czaszki."
+“W sumie jak się utnie łeb, wyjdzie na to samo, co rozbicie czaszki.”
 
-"Ha! Uratowałeś mi dzień, przyjacielu. Trzymaj, to dla ciebie!"
+“No! Humor mi dopisuje. Weź to!”
 
-Ten, kto głosił wyższość Cięcia, poklepuje cię po plecach i wsuwa ci coś w dłonie.
+Ten, który wychwalał cięcie, poklepał nas po plecach i coś nam wręczył.
 
-*Porażka:* "Słusznie, słusznie!"
+*Porażka:* “Mądrze prawisz!”
 
-Ten najgłośniejszy rechocze, unosząc kielich pełen alkoholu.
+Ten, który na samym przedzie wznosił kielich i podnosił głos, śmieje się rubasznie.
 
-"Ale..."
+“Jednak…”
 
-Nagle przestaje się śmiać. Potem, z przerażającą miną, mierzy wzrokiem Grzesznika.
+Nagle urywa śmiech i mierzy Grzesznika groźnym spojrzeniem.
 
-"Jakże to, samemu będąc wyznawcą sztuki wojennej, możesz oszukiwać samego siebie i odmawiać wyznania swoich prawdziwych przekonań? Czy cię nie hańbi?"
+“Mówić coś, w co się nie wierzy - czyż to nie hańba dla wojownika?”
 
-"Daj spokój, stary! Znów chcesz przestraszyć przechodniów?"
+“Ej, znowu ty swoje! Czemu straszysz przechodniów?”
 
-Dwaj kompanowie do picia wleką Grzesznika do swojej stolika z rozbawioną miną.
+Pozostali dwaj, w świetnym humorze, prowadzą Grzesznika do stołu.
 
-"Pewnie urok potężnego, pojedynczego ciosu Przebicia był zbyt kuszący, by go odrzucić! Rozumiem, rozumiem!"
+“Ty też uważasz, że pchnięcie jest lepsze, co? Rozumiem!”
 
-"To czucie, gdy tępy przedmiot rozbija czaszkę... nie sposób się nim nasycić, co?"
+“Frajdy z rozbijania czaszek tak łatwo się nie odpuszcza, nie?”
 
-Dwaj dopingują Grzesznika i nalewają mu pełne kielichy.
+Obaj nalewali mu ze swojego dzbana i dodawali Grzesznikowi otuchy.
 
 **Spotkanie 2 · Walka** (sektor 4; ścieżka 1 z 3) — *Głębia Kima w Słomkowym Kapeluszu*
 
@@ -1478,283 +1480,285 @@ Dwaj dopingują Grzesznika i nalewają mu pełne kielichy.
 
 *Opis przy wcześniejszym spotkaniu: Zdeterminowany członek Klanu Kurokumo, Spięty członek Klanu Kurokumo, Wprawna członkini Klanu Kurokumo, Znużona członkini Klanu Kurokumo.*
 
-**Wydarzenie · Słomkowy Kapelusz i Poza — wybór** (sektor 5; ścieżka 1 z 3) — *Głębia Kima w Słomkowym Kapeluszu*
+**Wydarzenie · Bambusowy Kapelusz i Szata: wybór** (sektor 5; ścieżka 1 z 3) — *Głębia Kima w Słomkowym Kapeluszu*
 
-Idąc wzdłuż kamiennej warstwy muru, słyszymy parę głosów prowadzących rozmowę.
+Gdy idziemy wzdłuż kamiennego muru, słychać rozmowę dwóch przechodniów.
 
-„Rozumiem, że ostatnio macie trochę kłopotów.”
+“Macie ostatnio sporo kłopotów.”
 
-„Nie mielibyśmy żadnych kłopotów z haraczami, gdyby te łajdaki z Rodu Ostrza nie pojawiły się nagle na naszym terenie, panie...”
+“Gdyby nie ci z Rodu Ostrza, co nagle spadli nam na głowę, z daniną nie byłoby problemu…”
 
-Ubiór jednego z tej pary wyraźnie odróżnia się od reszty.
+Strój jednego z nich wyraźnie odstaje od reszty.
 
-Słyszę, jak niektórzy z Grzeszników szepczą, rozpoznając go jako mundur Kciuka.
+Słyszę, jak kilku Grzeszników szepcze, że to Kciuk.
 
-„Najpierw wymierzcie stosowną karę za wtargnięcie na wasz teren...”
+“Najpierw trzeba surowo ukarać to wtargnięcie na wasz teren…”
 
-„Oczywiście, panie.”
+“Oczywiście.”
 
-„Lecz nie zapomnijcie okazać stosownego szacunku tym, na których go zasłużyli. Zrozumiano?”
+“Ale tym, którym się należy, okazujcie należny szacunek. Jasne?”
 
-„Zaraz. Kto tam? Czyżby Ród Ostrza...? Hm, nie wygląda na to.”
+“Chwila, kim wy jesteście? Raczej nie z Rodu Ostrza…”
 
-Zauważywszy naszą obecność, para odwraca się ku nam.
+Idący przed nami chyba wyczuli naszą obecność, bo się odwrócili.
 
-„Hm. Dlaczego nie zapytamy również o ich zdanie, skoro już tu są?”
+“Hm. Skoro już tu jest, zapytajmy i jego.”
 
-„Hej, ty. Co sądzisz o obecnej sytuacji Klanu Kurokumo?”
+“Ty tam. Co sądzisz o obecnym położeniu Klanu Kurokumo?”
 
-„Lepiej dobieraj słowa ostrożnie.”
+“Lepiej dobrze się zastanów, co mówisz.”
 
-**Wybór 1:** Niestety, wojna z Rodem Ostrza jawi się jako jedyna opcja.
+**Wybór 1:** Szkoda, ale chyba nie ma wyjścia: trzeba walczyć z Rodem Ostrza.
 
-*Dalej: Chyba tak (ciąg dalszy poniżej).*
+*Dalej: Ano, chyba tak (ciąg dalszy poniżej).*
 
-**Wybór 2:** Zły czas w złym miejscu, człowieku.
+**Wybór 2:** Ot, oberwali rykoszetem, bo stali za blisko bójki.
 
-„Zwykły widok w Mieście.”
+“W Mieście to codzienność.”
 
-„Czemu by ich nie wypuścić, panie? Nie wyglądają na takich, którzy mieliby cokolwiek ciekawego do dodania...”
+“To co, puścić go? Nie wygląda, żeby miał coś ciekawego do powiedzenia…”
 
-„Słyszałeś. Spadaj, zanim zmienimy zdanie.”
+“Słyszałeś. Spadaj, zanim zmienię zdanie.”
 
-**Chyba tak — ciąg dalszy** *(po wyborze „Niestety, wojna z Rodem Ostrza jawi się jako jedyna opcja.”)*
+**Ano, chyba tak — ciąg dalszy** *(po wyborze „Szkoda, ale chyba nie ma wyjścia: trzeba walczyć z Rodem Ostrza.”)*
 
-*Wybór:* Kto przemówi?
+*Wybór:* Który Grzesznik się wypowie?
 
-*Sukces:* "Oh..."
+*Sukces:* “Och…”
 
-"Chyba jednak tak. Jedyną opcją jest wojna, co? Widzę, że masz teatralną żyłę."
+“W sumie to chyba najlepsze wyjście. Tylko walka - to ma swój urok.”
 
-"Jesteś zabawny. Masz trochę czasu?"
+“Ciekawy z ciebie typ. Masz chwilę?”
 
-Dwaj wlekli Grzesznika do baru i wypuścili go dopiero po kilku drinkach.
+Ci dwaj zabrali Grzesznika ze sobą i puścili dopiero po kilku kolejkach.
 
-Grzesznik wrócił z kielichem w dłoni.
+Grzesznik wrócił z kieliszkiem w dłoni.
 
-*Porażka:* "Oh..."
+*Porażka:* “Och…”
 
-"Świetnie i owszem, ale co to za ton, co?"
+“A co ty tak na ty?”
 
-"Myślisz, że jesteśmy głupi? Myślisz, że jesteśmy głupi, cwaniaku? Chodź tu."
+“Myślisz, że sami tego nie wiemy? Ej, ty, chodź no tu.”
 
-Dwaj zaczęli bić Grzesznika.
+Ci dwaj rzucili się na Grzesznika z pięściami.
 
-Błyskawicznie wyrwaliśmy Grzesznika z tego nagłego wybuchu przemocy i umknęliśmy.
+Zaskoczeni, chwyciliśmy Grzesznika i szybko uciekliśmy.
 
-**Wydarzenie · Słomkowy Kapelusz i Poza — wybór** (sektor 5; ścieżka 2 z 3) — *Głębia Kima w Słomkowym Kapeluszu*
+**Wydarzenie · Bambusowy Kapelusz i Szata: wybór** (sektor 5; ścieżka 2 z 3) — *Głębia Kima w Słomkowym Kapeluszu*
 
-Migoczące błękitne litery unoszą się przed tobą.
+Przed oczami unoszą się litery z niebieskiego światła.
 
-Układ tych podobnych słów tak się plącze, że trudno pojąć, co chcą powiedzieć.
+Podobne słowa ciągną się rzędami, więc trudno cokolwiek z nich zrozumieć.
 
-Powiedzieć, że to, co słuszne, jest słuszne, a to, co złe, jest złe, nie jest słuszne,
+‘Nazywać słuszne słusznym, a błędne błędnym - to niesłuszne,’
 
-lecz nie znaczy to, że powiedzieć, iż to, co złe, jest słuszne, a to, co słuszne, jest złe, jest złe.
+‘a nazywać błędne słusznym, a słuszne błędnym - to nie jest niesłuszne.’
 
-Powiedzieć, że to, co złe, jest słuszne, a to, co słuszne, jest złe, nie jest złe,
+‘Nazywać błędne słusznym, a słuszne błędnym - to nie błąd,’
 
-a powiedzieć, że to, co słuszne, jest słuszne, a to, co złe, jest złe, znaczy w istocie, że to złe jest słuszne.
+‘a nazywać słuszne słusznym, a błędne błędnym - to właśnie nazywać ten błąd słusznym.’
 
-... Czy chce mojej oceny tych słów?
+…Czy ktoś oczekuje mojego zdania o tych słowach?
 
-O czym ono w ogóle mówi?
+Co to może znaczyć?
 
-**Wybór 1:** Co jest «słuszne», a co «złe»... czy naprawdę aż tak ważne, by to rozstrzygać? Mówimy, że ważna jest rzecz inna.
+**Wybór 1:** Czy słuszne i błędne to naprawdę najważniejsze? Powiedzieć, że ważne jest coś innego.
 
-*Dalej: Wytarty Kapelusz Wybór - Ważne jest coś innego (ciąg dalszy poniżej).*
+*Dalej: Wytarty Kapelusz: wybór - Ważne jest coś innego (ciąg dalszy poniżej).*
 
-**Wybór 2:** Mimo to trzeba mówić, że to, co słuszne, jest słuszne.
+**Wybór 2:** Mimo wszystko słuszne trzeba nazywać słusznym.
 
-*Dalej: Stara Szata Dopo - Słuszne jest słuszne (ciąg dalszy poniżej).*
+*Dalej: Stara Szata: wybór - Słuszne jest słuszne (ciąg dalszy poniżej).*
 
-**Wytarty Kapelusz Wybór - Ważne jest coś innego — ciąg dalszy** *(po wyborze „Co jest «słuszne», a co «złe»... czy naprawdę aż tak ważne, by to rozstrzygać? Mówimy, że ważna jest rzecz inna.”)*
+**Wytarty Kapelusz: wybór - Ważne jest coś innego — ciąg dalszy** *(po wyborze „Czy słuszne i błędne to naprawdę najważniejsze? Powiedzieć, że ważne jest coś innego.”)*
 
-*Wybór:* Kto przemówi?
+*Wybór:* Który Grzesznik się wypowie?
 
-*Sukces:* Niebieskie litery powoli znikają, a na ich miejscu pojawia się nowe słowo.
+*Sukces:* Niebieskie litery z wolna znikły, a w ich miejscu pojawiło się nowe słowo.
 
-'Radość.'
+‘Radość’
 
-Słowo wisi chwilę, po czym przybiera jakąś postać i spada na podłogę.
+Słowo unosiło się przez chwilę, po czym przybrało jakiś kształt i z cichym stuknięciem spadło na ziemię.
 
-Zamieniło się w stary i wyświechtany bambusowy kapelusz.
+Na ziemi leżał stary, wytarty bambusowy kapelusz.
 
-*Porażka:* Niebieskie litery powoli znikają, a na ich miejscu pojawia się nowe słowo.
+*Porażka:* Niebieskie litery z wolna znikły, a w ich miejscu pojawiło się nowe słowo.
 
-'Gniew.'
+‘Gniew’
 
-Słowo wisi chwilę, po czym bucha ogniem i gaśnie.
+Słowo unosiło się przez chwilę, po czym buchnęło płomieniem i zniknęło.
 
-...Może nie spodobała się nasza odpowiedź?
+…Czyżby coś mu się nie spodobało?
 
-**Stara Szata Dopo - Słuszne jest słuszne — ciąg dalszy** *(po wyborze „Mimo to trzeba mówić, że to, co słuszne, jest słuszne.”)*
+**Stara Szata: wybór - Słuszne jest słuszne — ciąg dalszy** *(po wyborze „Mimo wszystko słuszne trzeba nazywać słusznym.”)*
 
-*Wybór:* Kto przemówi?
+*Wybór:* Który Grzesznik się wypowie?
 
-*Sukces:* Niebieskie litery powoli znikają, a na ich miejscu pojawia się nowe słowo.
+*Sukces:* Niebieskie litery z wolna znikły, a w ich miejscu pojawiło się nowe słowo.
 
-'Rozkosz.'
+‘Uciecha’
 
-Słowo wisi chwilę, po czym przybiera jakąś postać i spada na podłogę.
+Słowo unosiło się przez chwilę, po czym przybrało jakiś kształt i z cichym stuknięciem spadło na ziemię.
 
-Zamieniło się w starą, wyświechtaną szatę dopo.
+Na ziemi leżała szata, która musiała przetrwać wiele lat.
 
-*Porażka:* Niebieskie litery powoli znikają, a na ich miejscu pojawia się nowe słowo.
+*Porażka:* Niebieskie litery z wolna znikły, a w ich miejscu pojawiło się nowe słowo.
 
-'Smutek.'
+‘Smutek’
 
-Słowo wisi chwilę, po czym bucha ogniem i gaśnie.
+Słowo unosiło się przez chwilę, po czym buchnęło płomieniem i zniknęło.
 
-...Może nie spodobała się nasza odpowiedź?
+…Czyżby coś mu się nie spodobało?
 
-**Wydarzenie · Czarna Księga — wybór** (sektor 5; ścieżka 3 z 3) — *Głębia Kima w Słomkowym Kapeluszu*
+**Wydarzenie · Czarna Księga: wybór** (sektor 5; ścieżka 3 z 3) — *Głębia Kima w Słomkowym Kapeluszu*
 
-„To teren Klanu Kurokumo od tej pory.”
+“Od teraz ten teren należy do Klanu Kurokumo.”
 
-„Trudno wam zrozumieć, że za korzystanie z naszej drogi trzeba płacić myto? Co?”
+“Chcecie przejść, to płaćcie myto!”
 
-Ludzie w szatach Klanu Kurokumo zasłaniają drogę nieuzbrojonym mieszkańcom, strasząc ich.
+Ludzie wyglądający na członków Klanu Kurokumo zastępują drogę bezbronnym mieszkańcom i ich zastraszają.
 
-„... Widocznie ta wymówka wystarczyła im, by dotlić i nasz teren.”
+“…Raz znaleźli pretekst, a teraz panoszą się nawet w naszym rewirze.”
 
-Aeng-du nie ukrywa swojej oburzenia. Zgrzyta zębami.
+Aeng-du zgrzyta zębami, nie kryjąc gniewu.
 
-Co z nimi zrobimy?
+Co z nimi zrobić?
 
-**Wybór 1:** Ratujemy mieszkańców.
+**Wybór 1:** Uratować mieszkańców.
 
-*Dalej: Czarna Księga Wybór - Uratuj mieszkańców. (ciąg dalszy poniżej).*
+*Dalej: Czarna Księga: wybór - Uratować mieszkańców. (ciąg dalszy poniżej).*
 
-**Wybór 2:** Przymykamy oko.
+**Wybór 2:** Przejść obok, udając, że nic się nie dzieje.
 
-„Kolejny dzień, kolejny napad w Mieście.”
+“W Mieście to codzienność.”
 
-Jeden z Grzeszników wzdycha z westchnieniem.
+Odzywa się z westchnieniem ktoś z Grzeszników.
 
-„……”
+“…”
 
-Aeng-du stoi z błagalnym spojrzeniem, byśmy coś zrobili, ale w końcu nie wychodzi naprzód.
+Aeng-du stoi z miną, jakby pytała, czy naprawdę nic się nie da zrobić, ale nie rusza się z miejsca.
 
-Jeśli mamy przetrwać nadchodzące zmagania i zmierzyć się z Kimem w Bambusowym Kapeluszu, który czeka na końcu tej ścieżki...
+Jeśli mamy przetrwać nadchodzące walki i w końcu stawić czoła Zniekształconemu Kimowi w Kapeluszu…
 
-... lepiej unikać walk ponad potrzebę.
+lepiej unikać walk ponad potrzebę.
 
-Z niezłym posmakiem w ustach omijamy zajście.
+Z niesmakiem minęliśmy zamieszanie i poszliśmy dalej.
 
-**Czarna Księga Wybór - Uratuj mieszkańców. — ciąg dalszy** *(po wyborze „Ratujemy mieszkańców.”)*
+**Czarna Księga: wybór - Uratować mieszkańców. — ciąg dalszy** *(po wyborze „Uratować mieszkańców.”)*
 
-*Wybór:* Kto wyjdzie na przód?
+*Wybór:* Który Grzesznik wystąpi?
 
-*Sukces:* "Cholera..."
+*Sukces:* “Cholera…”
 
-"Co się, u licha, stało?! Myślałem, że przegoniliśmy ich wszystkich!"
+“Co jest grane? Podobno wszyscy dali nogę!”
 
-Po morderczej walce Grzesznika i Aeng-du zdołali powalić lub przegonić ludzi Klanu Kurokumo.
+Po zaciętej walce Grzesznika i Aeng-du członkowie Klanu Kurokumo padli albo uciekli.
 
-"... Dziękuję. Cieszę się, że mogliśmy im trochę pomóc."
+“…Dziękuję. Że pozwoliliście mi pomóc prostym ludziom.”
 
-*Dalej: Czarna Księga — wybór #2 (ciąg dalszy poniżej).*
+Aeng-du skłoniła się w podzięce.
 
-*Porażka:* "Cholera..."
+*Dalej: Czarna Księga: drugi wybór (ciąg dalszy poniżej).*
 
-"Co się, u licha, stało?! Myślałem, że przegoniliśmy ich wszystkich!"
+*Porażka:* “Cholera…”
 
-Po morderczej walce Grzesznika i Aeng-du zdołali powalić lub przegonić ludzi Klanu Kurokumo. Lecz...
+“Co jest grane? Podobno wszyscy dali nogę!”
 
-"... Ach."
+Po zaciętej walce Grzesznikowi i Aeng-du udało się powalić członków Klanu Kurokumo, ale…
 
-Być może Aeng-du nie wyzdrowiała jeszcze do końca. W wyniku starcia poniosła pewne obrażenia.
+“…Kh.”
 
-Grzesznik również zdaje się dostał kilka ciosów, osłaniając ranną Aeng-du.
+Może Aeng-du nie doszła jeszcze do siebie, bo nie zdołała uniknąć ran.
 
-"Przepraszam..."
+Osłaniając ją, Grzesznik też musiał przyjąć kilka ciosów.
 
-Aeng-du wymamrotała przez zaciśnięte zęby. W jej głosie brzmiała szczypta wstydu.
+“Przepraszam…”
 
-*Dalej: Czarna Księga — wybór #2 (ciąg dalszy poniżej).*
+Powiedziała Aeng-du, przygryzając wargę, jakby się wstydziła.
 
-**Czarna Księga — wybór #2 — ciąg dalszy** *(po sukcesie)*
+*Dalej: Czarna Księga: drugi wybór (ciąg dalszy poniżej).*
 
-„Dziękujemy, wielkie dzięki...”
+**Czarna Księga: drugi wybór — ciąg dalszy** *(po sukcesie)*
 
-Mieszkańcy, oswobodzeni od groźby Klanu Kurokumo, po kolei kłaniają się i dziękują nam.
+“Ojej, dziękujemy…”
 
-„Lecz... Nie wyglądacie na miejscowych.”
+Mieszkańcy uwolnieni spod samowoli Klanu Kurokumo kłaniają się jeden po drugim w podzięce.
 
-„Jeśli nie przeszkadza to naszemu pytaniu... kimże jesteście?”
+“Tylko że… nie widzieliśmy tu jeszcze takich strojów…”
 
-**Wybór 1:** Mówimy, że po prostu przechodzimy obok.
+“Czy można wiedzieć, kim państwo są?”
 
-„Eee...?”
+**Wybór 1:** Powiedzieć, że tylko tędy przechodzimy.
 
-Mieszkańcy wyglądają na zdezorientowanych.
+“Słucham…?”
 
-„Po prostu... „przechodzi pan obok” z taką gromadą ludzi za sobą?”
+Mieszkańcy patrzą zdezorientowani.
 
-Może powinienem był się bardziej zastanowić, zanim odpowiem...
+“Prowadzi pan tylu ludzi… i tylko tędy przechodzi?”
 
-„Po co pan nam pomaga, skoro nie ma nic do czynienia z Klanem Kurokumo...?”
+Wyszło niezręcznie? Może trzeba było lepiej się zastanowić nad odpowiedzią…
 
-Spojrzeli na siebie, wyraźnie zdezorientowani.
+“Skoro nic was nie łączy z Klanem Kurokumo, to po co nam pomagać…”
 
-„N-niemniej dziękujemy.”
+Przez chwilę spoglądali po sobie, nie kryjąc konsternacji…
 
-„U-udanych dalszych przechadzek!”
+“A, w każdym razie dziękujemy.”
 
-Po tych słowach pośpiesznie oddalili się z miejsca.
+“Szczęśliwej, szczęśliwej drogi!”
 
-**Wybór 2:** Mówimy, że jesteśmy z Rodu Ostrza.
+Po czym pospiesznie się ulotnili.
 
-*Dalej: Czarna Księga Wybór - Powiedz, że jesteście z Rodu Ostrza. (ciąg dalszy poniżej).*
+**Wybór 2:** Powiedzieć, że jesteśmy z Rodu Ostrza.
 
-**Czarna Księga Wybór - Powiedz, że jesteście z Rodu Ostrza. — ciąg dalszy** *(po wyborze „Mówimy, że jesteśmy z Rodu Ostrza.”)*
+*Dalej: Czarna Księga: wybór - Powiedzieć, że jesteśmy z Rodu Ostrza. (ciąg dalszy poniżej).*
 
-*Wybór:* Kto wyjdzie naprzód i przemówi?
+**Czarna Księga: wybór - Powiedzieć, że jesteśmy z Rodu Ostrza. — ciąg dalszy** *(po wyborze „Powiedzieć, że jesteśmy z Rodu Ostrza.”)*
 
-*Sukces:* "Z-zasta— to znaczy—"
+*Wybór:* Kogo wysłać, żeby to powiedział?
 
-Mieszkańcy w oka mgnieniu uklękli przed nami i kładli czoła ze stosowną czcią. Głosy drżą im, gdy błagają.
+*Sukces:* “R-R-Ro…”
 
-"Przepraszamy, bardzo przepraszamy!"
+Mieszkańcy w okamgnieniu padli plackiem na ziemię i drżąc, mówią:
 
-"Zlitujcie się... Nie zabijajcie nas...!"
+“Przepraszamy, przepraszamy!”
 
-Grzesznik w zamieszaniu próbuje przekonać ich, że nie mamy powodu ani zamiaru ich skrzywdzić; lecz nie chcą słuchać.
+“Błagam, darujcie mi życie…”
 
-"Z-zabierzcie to, przynajmniej..."
+Grzesznik w zakłopotaniu zapewnia, że nie mamy złych zamiarów, ale oni nawet nie słuchają.
 
-Podnieśli dłonie z najgłębszą uszanowaniem. W dłoniach trzymali coś, co wyglądało jak księga.
+“P-proszę, to…”
 
-Przyjrziawszy się jej bliżej, pojęliśmy, że wręczyli nam zapełnioną księgę rachunkową w czarnych okładkach.
+Z uniżeniem złożyli dłonie i podsunęli nam coś do góry.
 
-"Przebaczcie nam! To wszystko, co mamy przy sobie..."
+Gdy wzięliśmy tę książeczkę w czarnej oprawie i ją otworzyliśmy, okazała się czymś w rodzaju księgi z długimi zapiskami.
 
-Choć próbowaliśmy postawić ich na nogi, strach zapuścił już korzenie w ziemi. Nie śmią nawet podnieść głów.
+“Przepraszamy! Nic więcej nie mamy do dania…”
 
-...Nie pozostawało nam nic innego, niż zostawić ich, jak byli.
+Próbujemy ich podnieść, ale chyba przesiąkli już strachem, bo za nic nie chcą unieść głów.
 
-*Porażka:* "... Ale psota z was, drodzy~"
+…Nie pozostało nic innego, jak zostawić ich i iść dalej.
 
-Może Grzesznik zabrzmiał niezgrabnie, gdy wykręcił się, że pochodzi z Rodu Ostrza. Łuk brewy cywila drgnął przez ułamek sekundy, po czym wybuchnął śmiechem.
+*Porażka:* “…Żarty się was trzymają~”
 
-"Czemu mieliby kręcić się tu, na tej ulicy?"
+Może Grzesznik nie zabrzmiał zbyt przekonująco, bo słuchającemu mieszkańcowi drgnęła powieka, po czym wybuchnął śmiechem.
 
-"Dokładnie, dokładnie. Poza tym po co mieliby pomagać nam, którzy przymykaliśmy na nich oko, gdy—"
+“Przecież oni nie chodziliby teraz po takich ulicach.”
 
-"No już! Ciii, pilnuj języka!"
+“Racja, racja. A poza tym po co mieliby pomagać nam, co tylko udawaliśmy, że nic nie…”
 
-"Ach!"
+“Ej, język za zębami!”
 
-Po tej wymianie, której kontekstu nikt z nas nie pojął, nagle otrząsnęli się, jakby spostrzegli, że wciąż stoimy tuż obok.
+“Ojej!”
 
-"N-no... Mimo wszystko dziękujemy za pomoc!"
+Powiedzieli coś niezrozumiałego, po czym nagle, jakby się opamiętali, zakryli usta i spojrzeli na nas.
 
-"Ale nawet w żartach takich rzeczy nie mówcie! Nigdy nie wiadomo, co może się stać..."
+“T-to… dziękujemy za pomoc!”
 
-Po tych słowach mieszkańcy pośpiesznie oddalili się.
+“Za takie żarty można oberwać! Uważajcie…”
 
-Nic z tego nie wyszło, poza gorszym nastrojem, co nie...
+Z tymi słowami mieszkańcy pospiesznie się oddalili.
+
+Zepsuło nam to tylko humor…
 
 **Spotkanie 5 · Walka z Anomalią** (sektor 6; ścieżka 1 z 3) — *Głębia Kima w Słomkowym Kapeluszu*
 
@@ -1780,75 +1784,75 @@ Nic z tego nie wyszło, poza gorszym nastrojem, co nie...
 
 *Opis przy wcześniejszym spotkaniu: Peccatulum Irae, Peccatulum Morositatis, Peccatulum Morositatis?.*
 
-**Wydarzenie · Czerwony Kit — wybór** (sektor 7; ścieżka 2 z 3) — *Głębia Kima w Słomkowym Kapeluszu*
+**Wydarzenie · Czerwony Chwost: wybór** (sektor 7; ścieżka 2 z 3) — *Głębia Kima w Słomkowym Kapeluszu*
 
-Wzdłuż kamiennej płoty dobiegają głosy dwóch wędrowców. Oboje noszą przy boku klingi.
+Gdy szliśmy wzdłuż kamiennego muru, usłyszałem rozmowę dwóch przechodniów z mieczami u pasa.
 
-„Żal mi tu ludzi...”
+“Szkoda tutejszych ludzi…”
 
-„Cóż, decyzja Skrzydła jest dla jego piór ostateczna. Mało mogą zrobić.”
+“Cóż, skoro Skrzydło tak postanowiło, co mogą zrobić zwykłe pióra.”
 
-Ubiór jednego z nich wyraźnie odstaje — może to nie stąd.
+Jeden z nich jest dość osobliwie ubrany; może to ktoś nietutejszy.
 
-„Jednak to, że pozwolili Klanowi Kurokumo wejść tak głęboko, to już przesada.”
+“Ale żeby tak wpuścić tu tych z Klanu Kurokumo, to chyba przesada.”
 
-„Skrzydło zajęte jest innym: furkotaniem skrzydeł. Reszta staje się nieistotna.”
+“Skrzydło zajęte jest tylko trzepotaniem, nie w głowie mu takie drobiazgi.”
 
-Brzmi jak rozmowa o obecnym S Corp.
+Chyba mówią o obecnym S Corp.
 
-„Kolejni obcy. Jak wygodnie.”
+“O, jak raz przybyło nam nietutejszych.”
 
-Para zatrzymuje się i odwraca do nas twarze.
+Idący przed nami nie wiadomo kiedy się zatrzymali i patrzyli na nas.
 
-„Klan Kurokumo... nie. Nie nosicie ich szat. Nie wyglądacie też na chłopów łaknących zysku w chaosie Zaułków...”
+“Klan Kurokumo… to nie wy. Na zwykły lud, który chce się obłowić w zamęcie Zaułków, też nie wyglądacie.”
 
-„No cóż. Co wy, obcy, sądzicie o obecnym klimacie?”
+“A zatem, co sądzisz o obecnym położeniu?”
 
-Co na to odpowiedzieć?
+Co odpowiedzieć?
 
-**Wybór 1:** To Miasto. Tak właśnie kończą się drobne rybki wciągnięte w wielkie konflikty.
+**Wybór 1:** Czy nie wszędzie w Mieście tak jest? Gdzie drwa rąbią, tam wióry lecą.
 
-*Dalej: Czerwona Kita Wybór - Drobna zdobycz (ciąg dalszy poniżej).*
+*Dalej: Czerwony Chwost: wybór - Gdzie drwa rąbią (ciąg dalszy poniżej).*
 
-**Wybór 2:** Nie mam zdania w tej sprawie. Szkoda jednak, że tak jest.
+**Wybór 2:** Żadnych przemyśleń. Choć szkoda ich.
 
-„Szkoda, mówisz...”
+“Szkoda, powiadasz…”
 
-Mężczyzna z klingą krzyżuje ramiona i głęboko wzdycha.
+Ten z mieczem krzyżuje ręce na piersi i ciężko wzdycha.
 
-„No dobrze, można i tak patrzeć. Myśli powinny pozostać wolne, to pewne.”
+“Cóż, można i tak na to patrzeć. Myśl winna być wolna.”
 
-„Jednak jeśli nie masz zdania, miej świadomość, że litość może być w sobie grzechem.”
+“Wiedz jednak, że jeśli nie masz żadnych przemyśleń, to pochopne litowanie się też bywa grzechem.”
 
-Para odchodzi. Oboje mają ponurą minę.
+Obaj z posępnymi minami odwrócili się i gdzieś odeszli.
 
-**Czerwona Kita Wybór - Drobna zdobycz — ciąg dalszy** *(po wyborze „To Miasto. Tak właśnie kończą się drobne rybki wciągnięte w wielkie konflikty.”)*
+**Czerwony Chwost: wybór - Gdzie drwa rąbią — ciąg dalszy** *(po wyborze „Czy nie wszędzie w Mieście tak jest? Gdzie drwa rąbią, tam wióry lecą.”)*
 
-*Wybór:* Kto im odpowie?
+*Wybór:* Który Grzesznik im to powie?
 
-*Sukces:* "Ha!"
+*Sukces:* “Ha!”
 
-Mężczyzna z mieczem przy boku chichocze.
+Ten z mieczem parska śmiechem.
 
-"Odpowiadasz mądrością na głupie pytanie. Takie rozważania mają niewielkie znaczenie w Mieście, to prawda."
+“Mądra odpowiedź na głupie pytanie. W Mieście takie roztrząsania nie mogą mieć sensu.”
 
-Śmieje się nieco głośniej, tym razem z zapałem, po czym odrywa z broni czerwoną kitę i wręcza ją.
+Zaśmiał się jeszcze, tym razem serdeczniej, po czym jednym szarpnięciem oderwał chwost od swojego miecza i nam go podał.
 
-"Podobała mi się twoja odpowiedź. Gdybyś miał się nieprzyjemnie zderzyć z ludźmi z Rodu Ostrza, pokaż im tę kitę."
+“Spodobała mi się twoja odpowiedź. To prezent. Jeśli przyjdzie ci się zetrzeć z kimś z Rodu Ostrza, pokaż mu to.”
 
-"Przyda ci się, ręczę."
+“Tak czy inaczej, przyda się.”
 
-Po tych słowach pomachali dłońmi i oddalili się w inną stronę.
+Po tych słowach pomachali nam i odeszli w inną stronę.
 
-*Porażka:* "Prawdziwe słowa."
+*Porażka:* “Słusznie prawisz.”
 
 Obaj kiwają głowami.
 
-"Lecz nie przypuszczam, byś był mądry i zdatny na tyle, by wypowiadać taką mądrość z serca."
+“Ale nie wyglądasz na kogoś, kogo stać na taką mędrczą obojętność.”
 
-Obaj z niezręcznym uśmiechem odwrócili się i odeszli w swą stronę.
+Uśmiechnęli się niezręcznie, odwrócili się i gdzieś odeszli.
 
-Pozostawiony sam, Grzesznik opuścił lekko głowę ze zgaszoną miną.
+Grzesznik, który został sam, lekko zwiesił głowę, jakby go to zabolało.
 
 **Spotkanie 9 · Walka z Anomalią** (sektor 7; ścieżka 3 z 3) — *Głębia Kima w Słomkowym Kapeluszu*
 
@@ -1856,97 +1860,97 @@ Pozostawiony sam, Grzesznik opuścił lekko głowę ze zgaszoną miną.
 
 *Opis przy wcześniejszym spotkaniu: Peccatulum Irae, Peccatulum Morositatis, Peccatulum Morositatis?.*
 
-**Wydarzenie · Połamana i Złamana Klinga — wybór** (sektor 8; ścieżka 1 z 2) — *Głębia Kima w Słomkowym Kapeluszu*
+**Wydarzenie · Pokruszone Ostrze, Złamane Ostrze: wybór** (sektor 8; ścieżka 1 z 2) — *Głębia Kima w Słomkowym Kapeluszu*
 
-„Coś tu dziwnego... ta mgła...”
+“Coś tu nie tak… Ta mgła…”
 
-Nie wiadomo od kiedy, ale gęsta warstwa mgły opadła wokół nas.
+Nie wiadomo kiedy, otoczyła nas mgła.
 
-„Słyszałem opowieść o takiej nocnej przechadzce. W niej nieuważny wędrowiec bezmyślnie błądzi w gęstniejącą mgłę i staje przed czymś spoza tego świata—”
+“Jest taka opowieść. Idzie człek nocą i ani się obejrzy, jak zabłądzi tam, gdzie złowieszczo zaległa mgła, a tam ujrzy coś nie z tego świata…”
 
-„AAARGH! Przestań, przestań!”
+“Aaaa! Przestań, przestań!”
 
-Kiedy Grzesznicy zaczęli głośno przekomarzać się ze sobą, dostrzegłem, że w pełzającym rzedzie coś mglanego stoi nam na drodze.
+Gdy Grzesznicy hałaśliwie się przekrzykiwali, zorientowałem się, że przed nami majaczy coś mglistego.
 
-„Czy ono... tańczy?”
+“Czy to coś… tańczy?”
 
-Tajemnicze coś, ubrane na biało, tanecznie wirowało przed nami z wielką klingą w dłoni.
+Niewiadoma istota w białym stroju zdaje się tańczyć lekko i zwiewnie z wielkim mieczem w dłoni.
 
-Gdy spotkało moim wzrokiem... znaczy, gdy mi się tak zdawało...
+A kiedy pomyślałem, że nasze spojrzenia się spotkały…
 
-... W mej dłoni niepostrzeżenie wylądowała klinga w starej pochwce.
+w mojej dłoni nagle znalazł się miecz tkwiący w starej pochwie.
 
-Co mam z nią zrobić?
+Czego to ode mnie chce?
 
-**Wybór 1:** Przyjmę postawę, jak do dobycia miecza.
+**Wybór 1:** Przybrać postawę do dobycia miecza.
 
-*Dalej: Połamane Ostrze Wybór - Wyciągnięcie miecza (ciąg dalszy poniżej).*
+*Dalej: Pokruszone Ostrze: wybór - postawa do dobycia miecza (ciąg dalszy poniżej).*
 
-**Wybór 2:** Wyjmę klingę z pochwy i opuszczę ją przy boku.
+**Wybór 2:** Dobyć miecza i swobodnie go opuścić.
 
-*Dalej: Złamane Ostrze Wybór - Opuszczenie miecza w dół (ciąg dalszy poniżej).*
+*Dalej: Złamane Ostrze: wybór - dobyć miecza i swobodnie go opuścić (ciąg dalszy poniżej).*
 
-**Wybór 3:** Zostawmy klingę, uciekajmy.
+**Wybór 3:** Rzucić miecz i uciekać.
 
-To nie jest Zniekształcenie, z którym mamy się uporać, a firma nie nakazała z nim walczyć.
+To nie Anomalia, z którą musimy się mierzyć, ani cel wyznaczony przez firmę.
 
-Z nieznanym zawsze lepiej unikać walki, jeśli nie jest konieczna.
+Walki z czymś nieznanym, jeśli nie jest konieczna, zawsze lepiej unikać.
 
-Rzuciłem klingę na ziemię i oddaliłem się z Grzesznikami w inne miejsce.
+Rzuciłem miecz na ziemię i razem z Grzesznikami oddaliłem się stamtąd.
 
-... Chichot płaczliwy zdawał się iść za mną przez całą drogę.
+…Przez całą drogę miałem wrażenie, że ściga nas śmiech podobny do szlochu.
 
-**Połamane Ostrze Wybór - Wyciągnięcie miecza — ciąg dalszy** *(po wyborze „Przyjmę postawę, jak do dobycia miecza.”)*
+**Pokruszone Ostrze: wybór - postawa do dobycia miecza — ciąg dalszy** *(po wyborze „Przybrać postawę do dobycia miecza.”)*
 
-*Wybór:* Kto dobywa miecza?
+*Wybór:* Kogo o to poprosić?
 
-*Sukces:* Grzesznik dobył miecza.
+*Sukces:* Grzesznik wziął podany miecz.
 
-"...!"
+“…!”
 
-Po chwili łapania oddechu Grzesznik wyciągnął ostrze i w oka mgnieniu pociął rzecz przed nami.
+Po chwili, gdy uspokoił oddech, Grzesznik w mgnieniu oka dobył miecza i przeciął to, co miał przed sobą.
 
-Ta rzecz chichotała, znikając, jakby ta sytuacja jakoś ją rozbawiała...
+To coś zaśmiewało się w głos, jakby nie wiadomo co je bawiło, i zniknęło…
 
-A po niej zostały jedynie odłamki ostrza.
+a na jego miejscu zostało tylko pokruszone ostrze.
 
-*Porażka:* Grzesznik dobył miecza.
+*Porażka:* Grzesznik wziął podany miecz.
 
-"...!"
+“…!”
 
-Po chwili łapania oddechu Grzesznika wycią—
+Po chwili, gdy uspokoił oddech, Grzesznik w mgnieniu oka dobył miecza…
 
-—Nieważne. Nie zdołał dobyć ostrza, a zamiast tego upuścił je na podłogę.
+to znaczy nie dobył, tylko upuścił go na ziemię.
 
-...Chyba trzymali miecz odwrotnie, rozcinając przy tym własną dłoń.
+…Chyba trzymał pochwę odwrotnie i przyłożył dłoń do ostrza.
 
-Rzecz zniknęła, podczas gdy zajęci byliśmy tamowaniem krwi z dłoni Grzesznika.
+Gdy Grzesznik tamował krwawienie, to coś gdzieś przepadło.
 
-**Złamane Ostrze Wybór - Opuszczenie miecza w dół — ciąg dalszy** *(po wyborze „Wyjmę klingę z pochwy i opuszczę ją przy boku.”)*
+**Złamane Ostrze: wybór - dobyć miecza i swobodnie go opuścić — ciąg dalszy** *(po wyborze „Dobyć miecza i swobodnie go opuścić.”)*
 
-*Wybór:* Kto dobywa miecza?
+*Wybór:* Kogo o to poprosić?
 
-*Sukces:* Grzesznik dobył miecza.
+*Sukces:* Grzesznik wziął podany miecz.
 
-"......."
+“…”
 
-Grzesznik z gracją dobył miecza, cisnął pochwą gdzie indziej, po czym delikatnie opuścił ostrze w dół, czubkiem ku ziemi.
+Grzesznik powoli dobył miecza, odrzucił pochwę na bok i opuścił ostrze ku ziemi.
 
-Ta rzecz chichotała, znikając, jakby ta sytuacja jakoś ją rozbawiała...
+To coś zaśmiewało się w głos, jakby nie wiadomo co je bawiło, i zniknęło…
 
-A po niej zostało jedynie złamane ostrze.
+a na jego miejscu zostało tylko złamane ostrze.
 
-*Porażka:* Grzesznik dobył miecza.
+*Porażka:* Grzesznik wziął podany miecz.
 
-"......."
+“…”
 
-Grzesznik ostrożnie i z gracją wycią—
+Grzesznik ostrożnie, płynnym ruchem dobył miecza…
 
-—Nieważne. Nie zdołał dobyć ostrza, a zamiast tego upuścił je na podłogę.
+to znaczy nie dobył, tylko upuścił go na ziemię.
 
-...Chyba trzymali miecz odwrotnie, rozcinając przy tym własną dłoń.
+…Chyba trzymał pochwę odwrotnie i przyłożył dłoń do ostrza.
 
-Rzecz zniknęła, podczas gdy zajęci byliśmy tamowaniem krwi z dłoni Grzesznika.
+Gdy Grzesznik tamował krwawienie, to coś gdzieś przepadło.
 
 **Spotkanie 10 · Trudna walka** (sektor 8; ścieżka 2 z 2) — *Głębia Kima w Słomkowym Kapeluszu*
 
@@ -1960,39 +1964,39 @@ Rzecz zniknęła, podczas gdy zajęci byliśmy tamowaniem krwi z dłoni Grzeszni
 
 *Opis przy wcześniejszym spotkaniu: Zdeterminowany członek Klanu Kurokumo, Spięty członek Klanu Kurokumo, Wprawna członkini Klanu Kurokumo, Znużona członkini Klanu Kurokumo, Wicedowódca Klanu Kurokumo Jun.*
 
-**Wydarzenie · Odnowienie „Poświęcić ciało, by zmiażdżyć kości” — Trudna Synteza** (sektor 10) — *Głębia Kima w Słomkowym Kapeluszu*
+**Wydarzenie · “Poświęcić ciało, by zmiażdżyć kości”: odnowienie, fuzja Hard** (sektor 10) — *Głębia Kima w Słomkowym Kapeluszu*
 
-Zastajemy znajome miejsce odpoczynku.
+Znajomo wyglądające miejsce odpoczynku.
 
-Wejście jest zamknięte, a na szklanych drzwiach przylepiona jest nota.
+Wejście jest zamknięte, a na szklanych drzwiach coś przyklejono.
 
-„Przepraszamy. Z powodów osobistych właściciela nie jesteśmy dziś otwarci.”
+‘Przepraszamy. Z przyczyn osobistych właściciela dziś nieczynne.’
 
-„W zamian urządzenie Syntezy pozostaje dostępne; klienci pragnący skorzystać z Syntezy uprzejmie proszeni są o użycie urządzenia obok wejścia!”
+‘Urządzenie do fuzji jest jednak dostępne. Klientów, którzy chcą skorzystać z fuzji, uprzejmie prosimy o użycie urządzenia obok wejścia. Serdecznie dziękujemy!’
 
 Co robimy?
 
-**Wybór 1:** Spróbujemy włożyć Zardzewiały Jelec i Połamaną Klingę.
+**Wybór 1:** Włożyć Zardzewiałą Rękojeść i Pokruszone Ostrze.
 
-Po długiej serii chrzęstów, po chwili z urządzenia wypada E.G.O Gift.
+Po dłuższym klekotaniu z urządzenia wypadł E.G.O Gift.
 
-**Wybór 2:** Spróbujemy włożyć Zardzewiały Jelec i Złamaną Klingę.
+**Wybór 2:** Włożyć Zardzewiałą Rękojeść i Złamane Ostrze.
 
-Po długiej serii chrzęstów, po chwili z urządzenia wypada E.G.O Gift.
+Po dłuższym klekotaniu z urządzenia wypadł E.G.O Gift.
 
-**Wybór 3:** Spróbujemy włożyć Wytarty Jelec i Połamaną Klingę.
+**Wybór 3:** Włożyć Wysłużoną Rękojeść i Pokruszone Ostrze.
 
-Po długiej serii chrzęstów, po chwili z urządzenia wypada E.G.O Gift.
+Po dłuższym klekotaniu z urządzenia wypadł E.G.O Gift.
 
-**Wybór 4:** Spróbujemy włożyć Wytarty Jelec i Złamaną Klingę.
+**Wybór 4:** Włożyć Wysłużoną Rękojeść i Złamane Ostrze.
 
-Po długiej serii chrzęstów, po chwili z urządzenia wypada E.G.O Gift.
+Po dłuższym klekotaniu z urządzenia wypadł E.G.O Gift.
 
-**Wybór 5:** Nie ma niczego, co wydawałoby się właściwe do włożenia w to urządzenie.
+**Wybór 5:** Nie ma nic, co warto by włożyć.
 
-Nie posiadamy niczego szczególnie nadającego się do włożenia w urządzenie.
+Chyba nie mamy żadnego E.G.O Gift, który warto by włożyć.
 
-Nie pozostaje nic innego, jak zawrócić na drogę.
+Z żalem ruszyliśmy dalej.
 
 **Spotkanie 12 · Walka z bossem** (sektor 11) — *Głębia Kima w Słomkowym Kapeluszu*
 

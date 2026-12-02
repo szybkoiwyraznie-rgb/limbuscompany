@@ -1,178 +1,149 @@
 {
   "entries": {
     "dataList[id=announcer_advatk_attr_21_1].dlg": {
-      "pl": "Twoje dalekowidzące — metaforycznie rzecz biorąc — oczy są istotnie... ach, zakręciły mi się łzy w samych moich oczach!\nW jednej z moich ksiąg fixerskich wyczucji znalazłem idealny cytat na taką sytuację. No... zobaczmy...",
+      "pl": "Bystrość Mości Kierownika jest zaiste… Chlip, nie sposób się nie wzruszyć!\nW pewnej kronice bohaterów-Fikserów był ustęp akurat na tę okazję, zaraz, zaraz…",
       "kr_sha256": "118d09600efe0d1ef7076cc5850a335b80ee750400a4756914e371cdd65a9c68",
-      "en_sha256": "4483a4c33ab3fcd7208d01174b0c550c37b9d548cafc61c12d5cec88cfc881a5",
-      "origin": "ai"
+      "en_sha256": "4483a4c33ab3fcd7208d01174b0c550c37b9d548cafc61c12d5cec88cfc881a5"
     },
     "dataList[id=announcer_advatk_physical_21_1].dlg": {
-      "pl": "Perfekcyjnie WANDA-FULNY wybór, Dostojny Kierowniku Esquire! Zaiste, twoje oczy widzą prawdziwie!",
+      "pl": "Won-derful wybór, Mości Kierowniku! Ich słabość jak na dłoni!",
       "kr_sha256": "bef89ce8fdc0ccdbb081a57f2da9c9e2af8606c1e882355dee68f52d5c09045e",
-      "en_sha256": "44ba1b83a22aa72b167749cc94d097b10a72472dcd008b4c034129a96da147f1",
-      "origin": "ai"
+      "en_sha256": "44ba1b83a22aa72b167749cc94d097b10a72472dcd008b4c034129a96da147f1"
     },
     "dataList[id=announcer_ally_advex_21_1].dlg": {
-      "pl": "Wasze... konie nie upadną, rodacy moi. Choć krwi było wiele, choć oddech się urywał, przewaga zawsze pozostawała w naszym zasięgu.",
+      "pl": "Wy… nie spadniecie z koni. Choćby krew płynęła i tchu brakowało, przewagę wszak zdobyliście.",
       "kr_sha256": "65694df244ce23a114a0d756c5e3864b650dddb02af6d36472d70e594b8a8d5a",
-      "en_sha256": "6d54a0cd09d8bf091f2815e0d864de2b1c4f5462f57dbc6a48d4c1a4ea33f072",
-      "origin": "ai"
+      "en_sha256": "6d54a0cd09d8bf091f2815e0d864de2b1c4f5462f57dbc6a48d4c1a4ea33f072"
     },
     "dataList[id=announcer_ally_break_21_1].dlg": {
-      "pl": "Nie lękajcie się czasem przyklęknąć! Odrobina mej śliny na ranę, a zabliźni się ślicznie, zaiste!\n... Mm. Chyba przesadziłem...",
+      "pl": "Nie lękajcie się klęknąć na chwilę! Splunąć na ranę i przejdzie!\n…Hm, czy aby nie przesadziłam…",
       "kr_sha256": "5580be349d18f4ce0522a06eba5d923d61d2ff6abfa323838910772e7c4a428f",
-      "en_sha256": "e3624bcf6cd61261f71ad69ad75252c68b7be8a9ff195c91e9500d381028feb8",
-      "origin": "ai"
+      "en_sha256": "e3624bcf6cd61261f71ad69ad75252c68b7be8a9ff195c91e9500d381028feb8"
     },
     "dataList[id=announcer_ally_dead_21_1].dlg": {
-      "pl": "... Ja zapamiętam ciebie; jak i Dostojny Kierownik Esquire.\nTwój bój był dzielny. Wypatruję twego powrotu z utęsknieniem.",
+      "pl": "…Zapamiętam cię. I Mości Kierownik cię zapamięta.\nWalczyłeś mężnie, wyczekuję twego rychłego powrotu.",
       "kr_sha256": "47eb04d72e5b94aedc2dba16a934d90dfb51ca1f10947ce6608603f080b4f63f",
-      "en_sha256": "672f8eeb9e8a52d238552af089c7c4ca051c2f02f1dc94ed4fae1635bf4b69d2",
-      "origin": "ai"
+      "en_sha256": "672f8eeb9e8a52d238552af089c7c4ca051c2f02f1dc94ed4fae1635bf4b69d2"
     },
     "dataList[id=announcer_ally_specialbuff_21_1].dlg": {
-      "pl": "... Mm! Dostrzegę wśród was potężną aurę! Jak wam podobały się HISTORIE MĘSTWA TOP 5 do dodania odwagi, wybrane przez waszego wąsatego... to znaczy, przez moją skromną osobę?!",
+      "pl": "…Hm, cóż za wigor! Azaliż pomogło TOP 5 krzepiących opowieści o bohaterach, które sama wybrałam?",
       "kr_sha256": "0dae5a60d70db950a5b84cf4a76866ef996157eb3f84496c17828d2e44baf98d",
-      "en_sha256": "c6d295b7b4519881217ced5d0590a838a721125eb6a8429bd86a8c71fc3bd98e",
-      "origin": "ai"
+      "en_sha256": "c6d295b7b4519881217ced5d0590a838a721125eb6a8429bd86a8c71fc3bd98e"
     },
     "dataList[id=announcer_ally_specialdebuff_21_1].dlg": {
-      "pl": "Choć nie obdarzono mnie darem wymowy tak jak Kapłana, ja... użyję wszelkich starań, by wynieść z waszego serca ciężar.\n... Czemu jeszcze bardziej marszczycie w gniewie swoje czoła?",
+      "pl": "Nie mam takiego daru wymowy jak… Proboszcz, lecz postaram się ukoić wasze troski…\n…Czemuż marszczycie się jeszcze bardziej?",
       "kr_sha256": "9b0aef744f078e0d7299c1bfe5878ee197cf12d1cbc1e38ff507b514989e6176",
-      "en_sha256": "79d69aa5519a1686c5e2b8ed6e44c1c58c41794c4c72087256cf40b09622d2be",
-      "origin": "ai"
+      "en_sha256": "79d69aa5519a1686c5e2b8ed6e44c1c58c41794c4c72087256cf40b09622d2be"
     },
     "dataList[id=announcer_cheer_21_1].dlg": {
-      "pl": "Hej, drodzy rodacy! Ustawcie się do bezpośredniego wyzwania! Zwyciężymy tę próbę i ruszymy w pościg za nieskończoną przygodą!",
+      "pl": "Hej, druhowie! Stańmy w szyku i przyjmijmy ich jak należy! Rozgromimy tę próbę, co drogę nam zastępuje, i naprzód, ku przygodzie bez końca!",
       "kr_sha256": "d888a97749d3f0f5778b8340789df0e42bd27245a2d0a9d7894f3b0207a15fa9",
-      "en_sha256": "7ed28d013f3abd2e5ab2c5207d4e5361b461ed47b3b9ceaab73599384327ab6a",
-      "origin": "ai"
+      "en_sha256": "7ed28d013f3abd2e5ab2c5207d4e5361b461ed47b3b9ceaab73599384327ab6a"
     },
     "dataList[id=announcer_cheer_21_2].dlg": {
-      "pl": "Nie ustąpimy nigdy, jakiekolwiek niebezpieczeństwo! Ich natarcie blednie wobec naszego płonącego zapału!",
+      "pl": "Cokolwiek nas spotka, nie poddawajmy się! Ich ciosy nie przebiją naszego ducha!",
       "kr_sha256": "f330ab5bcef2c83f8e6d6fb6b23c76c20a1e75cec426d5ecabf55c7145ec810f",
-      "en_sha256": "1e125960db6e77d8b94c11b55dce5f8b702d81256d173a81b434a2809d2decd9",
-      "origin": "ai"
+      "en_sha256": "1e125960db6e77d8b94c11b55dce5f8b702d81256d173a81b434a2809d2decd9"
     },
     "dataList[id=announcer_danger_21_1].dlg": {
-      "pl": "Na tym ostatnim szarżowaniu wisi los bitwy! Choć w tej chwili w kącie, epicka opowieść dzisiejszego zwycięstwa spisana będzie naszą ręką!",
+      "pl": "Od tej ostatniej szarży wszystko zależy! Choć los nam nie sprzyja, to naszymi rękami zostanie spisana epopeja zwycięstwa!",
       "kr_sha256": "dcf9f634f5013cc5e300a17fb2bc55106251b9e0c1b74af06eb3abe6c7bf0070",
-      "en_sha256": "17c0ee8e34f51e2f991c0094baf2c74babb8e2f824d5143e27ce8d0069ba1d42",
-      "origin": "ai"
+      "en_sha256": "17c0ee8e34f51e2f991c0094baf2c74babb8e2f824d5143e27ce8d0069ba1d42"
     },
     "dataList[id=announcer_disadvatk_attr_21_1].dlg": {
-      "pl": "Ho? Na naszych wrogach taki cios zdaje się nie robi wrażenia... Ach, dajecie im szansę na uczciwy pojedynek! Zaiste, prowadźcie się dalej!",
+      "pl": "Ojej? Toż ich to wcale nie rusza… Ach, Mości Kierownik daje im fory!",
       "kr_sha256": "5cc87315a987229cb816b6f02da70ec9c20f212799ecb3d2dd34d422546d8197",
-      "en_sha256": "1e5fc04ad35f6501abdcce926edc5dc8ad72617744c3eca628f6b948163fb9ac",
-      "origin": "ai"
+      "en_sha256": "1e5fc04ad35f6501abdcce926edc5dc8ad72617744c3eca628f6b948163fb9ac"
     },
     "dataList[id=announcer_disadvatk_physical_21_1].dlg": {
-      "pl": "Achm... Achm. Istotnie, głębia twojej mądrości jest... całkiem... niewysłowiona...",
+      "pl": "Ehem… Ehem. Głębokich zamysłów Mości Kierownika chyba nie jest mi łatwo pojąć…",
       "kr_sha256": "d3433c0dbc27f2afe044e23358421e8e7d86b9e54b07b060fb27c7697f09e29a",
-      "en_sha256": "08318338f5b7f23029548c41d51b360cc5697c7d48c99df6fa47930cd2885966",
-      "origin": "ai"
+      "en_sha256": "08318338f5b7f23029548c41d51b360cc5697c7d48c99df6fa47930cd2885966"
     },
     "dataList[id=announcer_enemy_adv_21_1].dlg": {
-      "pl": "Co byś uczyniła w takiej sytuacji, Ojcze?\n... Haha. Chyba nigdy nie był w takiej sytuacji. Hej! To nie koniec, rodacy moi!",
+      "pl": "Ojcze. Co ty byś uczynił w takiej opresji?\n…Ha, ha, wszak on nigdy czegoś takiego nie przeżył. Hej! Końca jeszcze nie znamy!",
       "kr_sha256": "f3fdab17dc32ef568f463f9a9fe8c42b0681f6fc04bddccd7a787c2ac5e1f230",
-      "en_sha256": "68ebb8bec247f4035b4180b82cc5338cf34fdb8b942648939821e714680f231e",
-      "origin": "ai"
+      "en_sha256": "68ebb8bec247f4035b4180b82cc5338cf34fdb8b942648939821e714680f231e"
     },
     "dataList[id=announcer_enemy_break_21_1].dlg": {
-      "pl": "Wiatry zwycięstwa wieją w nasze żagle! Powalcie tego zachwianego wroga, a ich morale pęknie! SZARŻA!",
+      "pl": "Oto sposobność! Powalcie tego, co się chwieje, a ich duch upadnie, to pewne. Do szarży!",
       "kr_sha256": "79647434f5d1daebf00125728cc78357550366d3cfc99d4d94c3fdf4305af812",
-      "en_sha256": "67d40f5cc4e6ea6ef5646b6c757eaef7a1a45ed09c4df00c75dd2872d45b691d",
-      "origin": "ai"
+      "en_sha256": "67d40f5cc4e6ea6ef5646b6c757eaef7a1a45ed09c4df00c75dd2872d45b691d"
     },
     "dataList[id=announcer_enemy_destroy_21_1].dlg": {
-      "pl": "Ah, odłamaście część! To przypomina mi przygodę moją sprzed lat, gdy—\nMm.",
+      "pl": "Odpadła mu część ciała! W jednej z mych dawnych przygód też…\nEhem.",
       "kr_sha256": "65a60e510e4188702d1d86eed567449fdd8c2781e2cad282d4c3b5b061a35510",
-      "en_sha256": "7c4951d00e7d6e00c15083d0dbf882e874a68a62adff96636743bbfaeac5b17b",
-      "origin": "ai"
+      "en_sha256": "7c4951d00e7d6e00c15083d0dbf882e874a68a62adff96636743bbfaeac5b17b"
     },
     "dataList[id=announcer_enemy_destroy_21_2].dlg": {
-      "pl": "Znaczną część naszego wroga utęskniono z jego ciała! Tylko jeden koniec ich czeka; nu, galopujmy ku ich zagładzie!",
+      "pl": "Odpadł ważny kawałek, zatem pozostał im jeno finał, w którym tracą równowagę i padają! Naprzód!",
       "kr_sha256": "11c8bdaa6a3aebf7312b43a8d9907e83393562c03e96eac036f403f03969b22f",
-      "en_sha256": "caa150d5f45e10daf9c88e9b7c22068669586345b5bc3815b8a36afafd3640c5",
-      "origin": "ai"
+      "en_sha256": "caa150d5f45e10daf9c88e9b7c22068669586345b5bc3815b8a36afafd3640c5"
     },
     "dataList[id=announcer_enemy_specialbuff_21_1].dlg": {
-      "pl": "Karmili ich woreczkami krwi, czy co...? N-nie.\nNasi wrogowie stoją tam, pełni zapału! Bądźcie czujni, proszę!",
+      "pl": "Batonik z krwi zjedli czy co… N-nie, nic.\nWróg pełen animuszu, miejcie się na baczności!",
       "kr_sha256": "f2a0b8a122173182365395584fe8a19c8d033ebbbfcef36eeece564d78841cc6",
-      "en_sha256": "1cefe78e2f697ac91b8800991422e4b81bdfeeccbe3443439644cf6e71e62b88",
-      "origin": "ai"
+      "en_sha256": "1cefe78e2f697ac91b8800991422e4b81bdfeeccbe3443439644cf6e71e62b88"
     },
     "dataList[id=announcer_enemy_specialdebuff_21_1].dlg": {
-      "pl": "Wasze uderzenie było dla nich jak prysznic zimnej wody dla mnie samej!\nUgh... od samego wspomnienia lekko mi się zwróciło.",
+      "pl": "Oni też mają coś, czego nie znoszą tak jak ja wody!\nUgh… Aż mnie mdli, gdy o tym mówię.",
       "kr_sha256": "4a404d57c552fbcf5ae64e53519acd1e45228bf404714cd4f141efbc488df2ff",
-      "en_sha256": "745b77600c66eb27886e159f2002161efc4fb60e2954343086bbce08cd34786a",
-      "origin": "ai"
+      "en_sha256": "745b77600c66eb27886e159f2002161efc4fb60e2954343086bbce08cd34786a"
     },
     "dataList[id=announcer_enemy_specialgimmick_21_1].dlg": {
-      "pl": "Pamiętacie przyciąganie Balwierza z jego obfitością zaskoczeń?!\nPrzypatrujcie się bacznie, szeroko otwarte oczy, a niech taka nieuczciwość was nie omami!",
+      "pl": "Pamiętacie, druhowie! Niespodziankową atrakcję Balwierza!\nWytrzeszczcie oczy i skupcie się, a takie sztuczki okażą się wcale nie straszne!",
       "kr_sha256": "2821f80e0c6b7da7695ccab8b3f4c970275d422412cd4758bee7c4a33b7325c5",
-      "en_sha256": "ff9705087239c92c8fd03a85ef3c4d4957ac6a3cc65bc93546948af5777e28d6",
-      "origin": "ai"
+      "en_sha256": "ff9705087239c92c8fd03a85ef3c4d4957ac6a3cc65bc93546948af5777e28d6"
     },
     "dataList[id=announcer_enemy_specialskill_21_1].dlg": {
-      "pl": "Tak jak Dulcinea z rozmachem szykowała finał swojej Parady...\nLecz ja już wiedziałam, że nadchodzi, więc niewiele mnie to ruszyło. ...A zatem! Nie zadręmy się taką chytrzością! Przygotujcie się należycie, proszę!",
+      "pl": "Dulcynea też na koniec parady szykowała takie olśniewające widowiska…\nJam to już znała, więc nic mi nie było. Przeto i my odeprzemy to bez żadnej trwogi!",
       "kr_sha256": "a2878fd70f08ec025a63680f5a7967914fb42bae3f3128c88c1f6fa03b1cea49",
-      "en_sha256": "1c7a4946d44635e0945904d0ea5ad4507085b1c9eba873bf2a485e92fad8034d",
-      "origin": "ai"
+      "en_sha256": "1c7a4946d44635e0945904d0ea5ad4507085b1c9eba873bf2a485e92fad8034d"
     },
     "dataList[id=announcer_equip_21_1].dlg": {
-      "pl": "Hmhm! Szczernie pragnęłam sama uczestniczyć w takim nagrywaniu! Gotowa jestem podjąć takie obowiązki!",
+      "pl": "Hm, hm! Też bardzo chciałam nagrać takie coś, cóż za radość! Przystępuję do zadania z nowym duchem!",
       "kr_sha256": "56fa3c417b91641882c521b0f26bc7a66132570886d5c4222b6977350e808d3b",
-      "en_sha256": "e885723ecc0f27db0db757e6fede12c55894531a7ad77da98a335ab724bc544d",
-      "origin": "ai"
+      "en_sha256": "e885723ecc0f27db0db757e6fede12c55894531a7ad77da98a335ab724bc544d"
     },
     "dataList[id=announcer_killenemy_21_1].dlg": {
-      "pl": "Morale naszych wrogów spadło wprost do błota! Nikt nie zawróci nas z drogi!",
+      "pl": "Wrogi zapał legł w prochu! Któż nas teraz zatrzyma!",
       "kr_sha256": "67b2eb104201092033c031e129cd59585a4900347202332f9bb8971a1d4498a7",
-      "en_sha256": "34640347e3721db55f129c3af849e7934086afa8ca6d2da140a81caadbe6947b",
-      "origin": "ai"
+      "en_sha256": "34640347e3721db55f129c3af849e7934086afa8ca6d2da140a81caadbe6947b"
     },
     "dataList[id=announcer_multikillenemy_21_1].dlg": {
-      "pl": "UUUUAAA! Jeden jedyny cios, a podziw ten wywrócił mi żuchwę!!!",
+      "pl": "Uooooo! Od takiego ciosu szczęka opada!!!",
       "kr_sha256": "c2e82d40415045eddf53c9fab33f7c67ae805b88d7fa30751f7a670b7bfc718e",
-      "en_sha256": "cda82f30c75db9bb00361c75fa3f8e24f8a17cda63d40f2810a47739057e058d",
-      "origin": "ai"
+      "en_sha256": "cda82f30c75db9bb00361c75fa3f8e24f8a17cda63d40f2810a47739057e058d"
     },
     "dataList[id=announcer_round_givebigdmg_21_1].dlg": {
-      "pl": "C-co to był za cios?! To było poganianie w proporcjach najprawdziwie monumentalnych...!",
+      "pl": "C-cóż jam przed chwilą ujrzała?! Cios niesłychanej mocy…!",
       "kr_sha256": "5c280a727d6acacdfc109a2558e297f2f6fd5859a486210ee0a8f325506fd81a",
-      "en_sha256": "aebc947eb0c6ecaad1fde352436d3da77e56f2b91fa1cf9c68de20bf7a5c4d11",
-      "origin": "ai"
+      "en_sha256": "aebc947eb0c6ecaad1fde352436d3da77e56f2b91fa1cf9c68de20bf7a5c4d11"
     },
     "dataList[id=announcer_round_givebigdmg_21_2].dlg": {
-      "pl": "Aha, dokumentuję ten najwspanialszy cios, albowiem tak monumentalne uderzenie musi zostać później opowiedziane wśród naszych!",
+      "pl": "Spisuję właśnie ten wielki cios. Trzeba go będzie później wspominać w autobusie!",
       "kr_sha256": "784280837314207f3115983f46278e1726e62bfb433e04143113da92d807ac54",
-      "en_sha256": "fbfa4557d70864e3b94cab980409be4a7a272c375cf2a7e17a681b2c85243028",
-      "origin": "ai"
+      "en_sha256": "fbfa4557d70864e3b94cab980409be4a7a272c375cf2a7e17a681b2c85243028"
     },
     "dataList[id=announcer_round_takebigdmg_21_1].dlg": {
-      "pl": "F-fi...\nAgh... Ojciec zmógłby owego głupca zgładzić w mgnieniu oka...",
+      "pl": "C-cóż to…\nUgh… Gdyby to był Ojciec, z czymś takim…",
       "kr_sha256": "397b44959a2b5e3b412b46e23516f5a97a8db47cdf0df965e2a1ab580fa581a0",
-      "en_sha256": "547fa4305e5420c94e9f10e4e0ea9ac2a046ef8b580e581527f55781967c97b4",
-      "origin": "ai"
+      "en_sha256": "547fa4305e5420c94e9f10e4e0ea9ac2a046ef8b580e581527f55781967c97b4"
     },
     "dataList[id=announcer_round_takebigdmg_21_2].dlg": {
-      "pl": "Ich natarcie było raczej bezlitosne... Lecz niech wasze serce nie ustaje, a przeżyjemy kolejny dzień!\nZaiste, jakżeciek wiedzieć wynik bitwy bez ani jednej próby?!",
+      "pl": "Opór wroga był cięższy, niż sądziłam… Ale póki serce się nie łamie, przetrwamy i ten kryzys!\nWszak nie spróbujesz, nie wiesz!",
       "kr_sha256": "e8d52804ad5281a34ed12fb6522312825a1cad2b8f489bb15bf6aee588a081f6",
-      "en_sha256": "eb8b03adbf7855290bb320d6f7e4d2f462c5304974dca715058509353b726e2d",
-      "origin": "ai"
+      "en_sha256": "eb8b03adbf7855290bb320d6f7e4d2f462c5304974dca715058509353b726e2d"
     },
     "dataList[id=announcer_specialcheer_21_1].dlg": {
-      "pl": "Ty arogancki— Achm! Ich plugawa chytrość jest jedynie ulotną męką! W końcu to my zwyciężymy i połamiemy ich włócznie!",
+      "pl": "Cóż za szalbierstwo… Ehem! Ich sztuczki to rzecz chwilowa! Wszak jasne, że w końcu przed nami ulegną!",
       "kr_sha256": "d227a04bb95b93df5065d3e8557cf74e90a03beea63f84d2ab7a113d3cdae771",
-      "en_sha256": "0d6a084e72f46d1a6b8df38a213c27cc627b729519b8d0c51c9f2ffe00ae438d",
-      "origin": "ai"
+      "en_sha256": "0d6a084e72f46d1a6b8df38a213c27cc627b729519b8d0c51c9f2ffe00ae438d"
     },
     "dataList[id=announcer_specialcheer_21_2].dlg": {
-      "pl": "Nigdy jeszcze nie wybraliśmy się na przygodę bez niebezpieczeństwa! Lecz na końcu każdej opowieści to my zawsze dzierżyliśmy zwycięstwo!\nZaiste, to opowieść o naszej własnej historii!",
+      "pl": "Nie było jeszcze przygody bez niebezpieczeństw! Lecz na końcu opowieści zawsze czekało jeno zwycięstwo.\nTak jest! Mowa o naszej opowieści!",
       "kr_sha256": "4a01866e700e08f17af6860d713b4712713864cd178533d92d268275d6ddc0b9",
-      "en_sha256": "c3e26bac43def6c718fc9a7c933d88f46269a009f3f60f2bd2dd4eb061d6bcf8",
-      "origin": "ai"
+      "en_sha256": "c3e26bac43def6c718fc9a7c933d88f46269a009f3f60f2bd2dd4eb061d6bcf8"
     }
   }
 }

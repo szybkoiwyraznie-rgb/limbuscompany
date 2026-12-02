@@ -909,43 +909,43 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Wydarzenie** (sektor 1) — *Głębia Hohenheima*
 
-Jesteśmy na punkcie startowym Lochu Umysłu.
+Punkt startowy lochu wyobrażeń.
 
-Znaleźliśmy się w pokoju, który wygląda na warsztat sprzętów E.G.O.
+Weszliśmy do pomieszczenia przypominającego warsztat, w którym można dostać ekwipunek E.G.O.
 
-„Jeżeli w teście zdolności uzyskano poniżej 100% wskaźnika synchronizacji, weźcie stąd tylko jedno E.G.O.”
+‘Jeśli w teście predyspozycji stopień synchronizacji wyniósł poniżej 100%, zabierz tylko jedno E.G.O.’
 
-Groźny znak ostrzegawczy wita nas wszystkich, a te same słowa powtarzają się bez końca z głośnika.
+Obok groźnej tablicy ostrzegawczej z głośnika bez końca płynie nagrane ostrzeżenie przed niebezpieczeństwem.
 
-Grzesznicy wszyscy ruszają, by się przyjrzeć, kuszeni znakiem, że możemy tu zabrać sprzęty E.G.O... lecz to, co tam znajdujemy, to E.G.O Gift.
+Na słowo “E.G.O” wszyscy Grzesznicy podeszli się przyjrzeć, ale leżą tam… E.G.O Gift.
 
-„Co? To nie są sprzęty E.G.O. To są... te podarunki albo coś, prawda?”
+“Co jest? To nie E.G.O, tylko te prezenty czy coś?”
 
-„Wygląda na to, że E.G.O manifestują się tu w kształcie E.G.O Gift.”
+“Najwyraźniej E.G.O przybiera tu postać E.G.O Gift.”
 
-„Hm. Nie możemy zabrać ich wszystkich?”
+“Hm. Nie możemy zabrać wszystkich?”
 
-„To Loch Umysłu. Ponieważ różni się od zwyczajnych Lochów Lustra, wysoce zalecane jest, by trzymać się jego praw.
+“To loch wyobrażeń. W odróżnieniu od zwykłych Lochów Lustra lepiej przestrzegać praw tego wyobrażenia.”
 
 Co robimy?
 
-**Wybór 1:** Bierzemy płonącą rękawicę.
+**Wybór 1:** Zabrać rozżarzoną rękawicę.
 
-To wydaje się najlepiej pasować do sytuacji, w której się znajdujemy.
+Czy to nie tego E.G.O Gift najbardziej teraz potrzebujemy?
 
-Bierzemy E.G.O Gift „Zapalające Rękawice”.
+Wzięliśmy E.G.O Gift o nazwie Rękawica Zapłonowa.
 
-**Wybór 2:** Bierzemy buty bojowe z kolczastymi dodatkami.
+**Wybór 2:** Zabrać buty bojowe z kolczastymi ozdobami.
 
-To wydaje się najlepiej pasować do sytuacji, w której się znajdujemy.
+Czy to nie tego E.G.O Gift najbardziej teraz potrzebujemy?
 
-Bierzemy E.G.O Gift „Kolczaste Buty Bojowe”.
+Wzięliśmy E.G.O Gift o nazwie Kolczaste Buty Bojowe.
 
-**Wybór 3:** Bierzemy spray czyszczący.
+**Wybór 3:** Zabrać spray czyszczący.
 
-To wydaje się najlepiej pasować do sytuacji, w której się znajdujemy.
+Czy to nie tego E.G.O Gift najbardziej teraz potrzebujemy?
 
-Bierzemy E.G.O Gift „Iluzoryczne Polowanie”.
+Wzięliśmy E.G.O Gift o nazwie Iluzoryczne Łowy.
 
 **Spotkanie 1 · Walka** (sektor 2; ścieżka 1 z 2) — *Głębia Hohenheima*
 
@@ -1049,103 +1049,103 @@ Bierzemy E.G.O Gift „Iluzoryczne Polowanie”.
 
 *Opis przy wcześniejszym spotkaniu: Ocenzurowany agent 3. poziomu Lobotomy, Ocenzurowany agent 2. poziomu Lobotomy.*
 
-**Wydarzenie · To my jesteśmy 'próbkami'.** (sektor 3; ścieżka 1 z 2) — *Głębia Hohenheima*
+**Wydarzenie · To my jesteśmy próbkami.** (sektor 3; ścieżka 1 z 2) — *Głębia Hohenheima*
 
-Napotykamy grupę badaczy gorliwie przeglądających różne dokumenty.
+Miejsce, gdzie zebrało się mnóstwo badaczy żarliwie przeglądających materiały.
 
-Toczą debatę o dwa tematy: emocjach i płomieniu.
+Toczą dyskusję na temat emocji i ognia.
 
-„Zwykłe płomienie nie zdają się bardzo krzywdzić Anomalii. Czemu więc to działa, dziwna sprawa...?”
+“Zwykły ogień nie wyrządza Anomaliom większych szkód. To czemu ten…”
 
-„Być może większy stopień gniewliwych emocji otwiera przestrzeń, by żar ognia dosięgnął Anomalii i Zniekształconych, obu bytów nieznajomych.”
+“Może im silniejszy gniew, tym bardziej jego żar sięga nieznanych bytów, czyli Anomalii i Zniekształceń.”
 
-Museli spostrzec nas uważnie nasłuchujących ich rozmowy—jeden z nich podchodzi do nas z błyskiem w oczach.
+Może dlatego, że przysłuchiwaliśmy się z zaciekawieniem, jeden z badaczy podchodzi do nas z błyskiem w oku.
 
-„Czy ty jesteś „próbką”, która zgodziła się na ten eksperyment?”
+“To ty jesteś tą próbką, która zgodziła się na eksperyment?”
 
-„Jeśli tak, przymierz to.”
+“Jeśli tak, załóż to.”
 
-W dłoniach badacza było coś, co wyglądało jak zapałka zapłonowa... albo maszyna testująca jakiegoś rodzaju.
+Badacz podał nam coś, co przypominało świecę zapłonową, a może jakiś tester.
 
-**Wybór 1:** Pomyliliście mnie z kimś innym.
+**Wybór 1:** Chyba nas z kimś pomylono.
 
-„Co? Nie jesteś próbką?”
+“Co, to nie wy?”
 
-„To czego diabła robisz tutaj? Wynoś się, natychmiast!”
+“To czemu tu weszliście? Nie przeszkadzajcie i wynocha!”
 
 Wyrzucono nas.
 
-**Wybór 2:** To my jesteśmy 'próbkami'.
+**Wybór 2:** To my jesteśmy próbkami.
 
-*Dalej: To my jesteśmy 'próbkami'. (ciąg dalszy poniżej).*
+*Dalej: To my jesteśmy próbkami. (ciąg dalszy poniżej).*
 
-**To my jesteśmy 'próbkami'. — ciąg dalszy** *(po wyborze „To my jesteśmy 'próbkami'.”)*
+**To my jesteśmy próbkami. — ciąg dalszy** *(po wyborze „To my jesteśmy próbkami.”)*
 
-*Wybór:* Kto wystąpi?
+*Wybór:* Który Grzesznik wystąpi?
 
-*Sukces:* "Oho, ciekawa reakcja. Znośna synchronizacja również."
+*Sukces:* “Oho, taka reakcja? I całkiem niezły stopień synchronizacji.”
 
-Może naukowcowi spodobało się to, co zobaczył?
+Czyżby wynik przypadł mu do gustu?
 
-Po skrobaniu swoich obserwacji na rozmaitych kartkach naukowiec wypuścił Grzesznika.
+Badacz wypuścił Grzesznika dopiero po wypełnieniu kilku dokumentów.
 
-Grzesznik zdjął sprzęt i podstawił go naukowcowi do zwrotu, lecz ten odmachał ręką.
+Gdy Grzesznik chciał oddać sprzęt, badacz machnął ręką.
 
-"Ten sprzęt chyba pasuje do ciebie idealnie. Zabierz go ze sobą."
+“Ten sprzęt chyba należy do ciebie. Zabierz go.”
 
-*Porażka:* "Hm, zbyt duże obciążenie dla ciała, co? Chyba to nie był dla ciebie dobry wybór."
+*Porażka:* “Hm, obciąża organizm? Może jednak nie pasował.”
 
-Naukowiec marszczy brew, wyraźnie niezadowolony z wyników.
+Badacz marszczy brwi, najwyraźniej niezadowolony z wyniku.
 
-Grzesznik też krzywi minę — lecz głównie z bólu.
+Grzesznik, który go założył, też ma nietęgą minę, jakby cierpiał.
 
-"Cóż, może potrzeba ci czasu, by się do tego przyzwyczaić. Weź to ze sobą i spróbuj się oswoić."
+“Ale jeszcze nic nie wiadomo, więc weź go i spróbuj się przyzwyczaić.”
 
-"Przymierz go parę razy, a jeśli uznasz, że nie do zniesienia, przynieś mi go z powrotem."
+“Załóż go parę razy, a jak uznasz, że się nie da, przynieś z powrotem.”
 
-**Wydarzenie · Zjedz to.** (sektor 3; ścieżka 2 z 2) — *Głębia Hohenheima*
+**Wydarzenie · Skosztować.** (sektor 3; ścieżka 2 z 2) — *Głębia Hohenheima*
 
-Kilku badaczy porusza się zajętym ruchem w gorączkowo wyglądającym laboratorium.
+W gorączkowo zabieganym laboratorium badacze uwijają się jak w ukropie.
 
-Czy coś uciekło, czy coś?
+Czyżby coś uciekło?
 
-Gdy staliśmy tam osłupiając nad bałaganem, ktoś podszedł do Grzeszników.
+Gdy staliśmy bezradnie, zastanawiając się, co się dzieje, ktoś podszedł do Grzeszników.
 
-„Odsuńcie się z drogi!”
+“Nie tarasujcie przejścia, z drogi!”
 
-„A-a właściwie, wiecie co? Idealny moment.”
+“A, nie, czekajcie. Wy możecie spróbować.”
 
-„Zjedzcie to. No, nie mamy wiele czasu do terminu raportu badania klinicznego!”
+“Szybko, jedzcie. Do oddania wyników badania klinicznego zostało już tylko parę minut!”
 
-**Wybór 1:** Zjedz to.
+**Wybór 1:** Skosztować.
 
-*Dalej: Zjedz to. (ciąg dalszy poniżej).*
+*Dalej: Skosztować. (ciąg dalszy poniżej).*
 
-**Wybór 2:** Nie zjemy tego, nie wiedząc nawet, co to jest.
+**Wybór 2:** Nie możemy jeść czegoś, nie wiedząc, co to jest.
 
-„No to wynoście się z drogi!”
+“To z drogi!”
 
-Badacz odepchnął nas na bok.
+Badacz nas odepchnął.
 
-**Zjedz to. — ciąg dalszy** *(po wyborze „Zjedz to.”)*
+**Skosztować. — ciąg dalszy** *(po wyborze „Skosztować.”)*
 
-*Wybór:* Kto wyjdzie na przód?
+*Wybór:* Który Grzesznik wystąpi?
 
-*Sukces:* Twarz Grzesznik rozświetla się zaskoczeniem, ledwie wziął łyk eliksiru od naukowca.
+*Sukces:* Grzesznik wypił tajemniczy lek od badacza i wykrzyknął z zachwytem, że jest niesamowity.
 
-Eliksir zdaje się zdjąć z Grzesznika ogromną część ciężaru — oczy aż lśnią.
+Grzesznik mówi, że wzrok mu się wyostrzył, a ciało stało się lekkie - i rzeczywiście wygląda świetnie.
 
-"Test kliniczny zakończył się sukcesem. Dzięki za wolontariat."
+“Badanie kliniczne zakończone sukcesem. Dzięki.”
 
-"Proszę, weź to. To jeden z naszych najnowszych leków."
+“To nowy lek, wszedł niedawno. Weź chociaż to.”
 
-*Porażka:* Twarz Grzesznik marszczy się w bruzdy wstrętu, ledwie wziął łyk eliksiru od naukowca.
+*Porażka:* Grzesznik wypił tajemniczy lek od badacza i skrzywił się z obrzydzeniem.
 
-Wygląda na to, że Grzesznik czuje się bardzo źle — co gorsza, nie potrafi przestać zwracać na smak.
+Grzesznik mówi, że to straszne paskudztwo, a ciało zrobiło mu się ciężkie - i rzeczywiście wygląda fatalnie.
 
-"Wyniki testu klinicznego chyba są porażką... Przykro mi."
+“Badanie kliniczne chyba się nie powiodło… Przykro mi.”
 
-"Weź przynajmniej to. To jeden z naszych najnowszych leków."
+“To nowy lek, wszedł niedawno. Weź chociaż to.”
 
 **Spotkanie 3 · Walka** (sektor 4; ścieżka 1 z 2) — *Głębia Hohenheima*
 
@@ -1161,75 +1161,75 @@ Wygląda na to, że Grzesznik czuje się bardzo źle — co gorsza, nie potrafi 
 
 **Wydarzenie** (sektor 5; ścieżka 1 z 2) — *Głębia Hohenheima*
 
-Wewnątrz jednostki izolacyjnej widzimy Ćmę Płomiennego Kwiatu.
+W izolatce widać Ćmę Płomiennego Kwiatu.
 
-Małe, karmazynowe cząstki płomienia otaczają ją jak aura.
+Wokół niej, niczym pył, rozsypane są czerwone iskry.
 
-Płonące skrzydła gasną na jedną chwilę, by w następnej wrzać z pełną siłą...
+Skrzydła nagle gasną, by zaraz znów zapłonąć…
 
-Nieustająca próba podpalenia wszystkiego wokół niej.
+Bez ustanku próbuje podpalić wszystko, czego dotknie.
 
-„Cóż za piękny okaz, ta Ćma Płomiennego Kwiatu. Skończyliście obserwacje?”
+“Ćma Płomiennego Kwiatu to wspaniała Anomalia. Skończyli państwo obserwację?”
 
-„Niedawno nauczyliśmy się bardzo dużo o tej Anomalii.”
+“Dowiedzieliśmy się tu o niej bardzo wiele.”
 
-„Wciąż jest wiele nieznajomych, lecz i tak.”
+“Choć oczywiście wielu rzeczy wciąż nie wiemy.”
 
-„Nawiasem mówiąc, pytanie na gorąco. Jaki E.G.O Gift można zdobyć z Ćmy Płomiennego Kwiatu?”
+“Skoro już o tym mowa, czy znają państwo nazwę E.G.O Gift, który można otrzymać od Ćmy Płomiennego Kwiatu?”
 
 **Wybór 1:** Podwodny Kwiat
 
-„.......”
+“…”
 
-„Przypatrujcie się uważniej następnym razem.”
+“Chyba powinni państwo jeszcze trochę poobserwować.”
 
-Badacz przeczkał obok nas.
+Badacz odwrócił wzrok i nas minął.
 
 **Wybór 2:** Sen Piekielnego Motyla
 
-„To była właśnie ta nazwa. Znacie Ćmę Płomiennego Kwiatu bardzo dobrze.”
+“Tak, właśnie tak się nazywał. Widzę, że dobrze znają państwo Ćmę Płomiennego Kwiatu.”
 
-„Lecz to nie wszystko. Niedawno zaczęła też wydawać te rzeczy.”
+“Ale to nie wszystko. Ostatnio zaczęła dawać też coś takiego.”
 
-„Weźcie to ze sobą. Po prostu cieszę się, że spotkałem pokrewną duszę.”
+“Proszę. Na pamiątkę spotkania bratnich dusz.”
 
-Otrzymujecie płonący, migoczący płomień. Zdaje się pochodzić bezpośrednio od samej Ćmy Płomiennego Kwiatu.
+Dostaliśmy płonący płomyk, jakby prosto od Ćmy Płomiennego Kwiatu.
 
 **Wydarzenie** (sektor 5; ścieżka 2 z 2) — *Głębia Hohenheima*
 
-Wewnątrz jednostki izolacyjnej widzimy Faelantern.
+W izolatce widać Wróżkową Latarnię.
 
-Wróżka o cyjanowym odcieniu leci ku powykręcanym, starożytnym gałęziom drzewa i mięko siada na jednej z nich.
+Na gałąź, jakby splecioną ze starych drzew, sfruwa wróżka spowita błękitnym światłem.
 
-Gałąź, na której siedzi wróżka, kołysze się, jakby kusiła nas, byśmy podeszli bliżej...
+Gałąź, na której przysiadła, kołysze się, jakby nas przywoływała…
 
-Jasne, niezliczone żółte oczy lśnią z cieni pod jej korzeniami.
+a tam, gdzie styka się z korzeniami, wpatrują się w nas niezliczone jaskrawożółte oczy.
 
-„Cóż za piękny okaz, ten Faelantern. Skończyliście obserwacje?”
+“Wróżkowa Latarnia to wspaniała Anomalia. Skończyli państwo obserwację?”
 
-„Niedawno nauczyliśmy się bardzo dużo o tej Anomalii.”
+“Dowiedzieliśmy się tu o niej bardzo wiele.”
 
-„Wciąż jest wiele nieznajomych, lecz i tak.”
+“Choć oczywiście wielu rzeczy wciąż nie wiemy.”
 
-„Nawiasem mówiąc, pytanie na gorąco. Jaki E.G.O Gift można zdobyć z Faelantern?”
+“Skoro już o tym mowa, czy znają państwo nazwę E.G.O Gift, który można otrzymać od Wróżkowej Latarni?”
 
-**Wybór 1:** Koszmara Środka Zimy
+**Wybór 1:** Koszmar Nocy Zimowej
 
-„To była właśnie ta nazwa. Znacie Faelantern bardzo dobrze.”
+“Tak, właśnie tak się nazywał. Widzę, że dobrze znają państwo Wróżkową Latarnię.”
 
-„Lecz to nie wszystko. Niedawno zaczęła też wydawać te rzeczy.”
+“Ale to nie wszystko. Ostatnio zaczęła dawać też coś takiego.”
 
-„Weźcie to ze sobą. Po prostu cieszę się, że spotkałem pokrewną duszę.”
+“Proszę. Na pamiątkę spotkania bratnich dusz.”
 
-Otrzymujecie kostną gałązkę. Zdaje się pochodzić bezpośrednio od samego Faelantern.
+Dostaliśmy wychudłą gałązkę, jakby prosto od Wróżkowej Latarni.
 
-**Wybór 2:** Wklęśnięcie
+**Wybór 2:** Wklęsłość
 
-„.......”
+“…”
 
-„Przypatrujcie się uważniej następnym razem.”
+“Chyba powinni państwo jeszcze trochę poobserwować.”
 
-Badacz przeczkał obok nas.
+Badacz odwrócił wzrok i nas minął.
 
 **Spotkanie 5 · Walka z Anomalią** (sektor 6) — *Głębia Hohenheima*
 
@@ -1351,99 +1351,99 @@ Badacz przeczkał obok nas.
 
 *Opis przy wcześniejszym spotkaniu: Peccatulum Pigritiae, Peccatulum Pigritiae?, Peccatulum Superbiae, Peccatulum Superbiae?.*
 
-**Wydarzenie · Przyjmij i prowadź badania.** (sektor 8; ścieżka 1 z 2) — *Głębia Hohenheima*
+**Wydarzenie · Zgodzić się na badanie.** (sektor 8; ścieżka 1 z 2) — *Głębia Hohenheima*
 
-Na końcu tego korytarza grupa badaczy prowadzi dyskusję przed nienaturalnie ciemnym miejscem.
+W długim korytarzu, przed pogrążonym w ciemności miejscem, rozmawiają badacze.
 
-Spostrzegłszy naszą obecność, ich twarze jaśnieją, gdy podchodzą do nas.
+Na nasz widok podchodzą, wyraźnie ucieszeni.
 
-„Bądźcie łaskawi, zbadacie dla nas ten teren przed nami?”
+“Hej, wy. Moglibyście zbadać, co jest dalej?”
 
-„Pomożemy z najlepszych naszych zdolności, jeżeli zaakceptujecie.”
+“Jeśli się zgodzicie… pomożemy wam, jak tylko zdołamy.”
 
-**Wybór 1:** Przyjmij i prowadź badania.
+**Wybór 1:** Zgodzić się na badanie.
 
-*Dalej: Przyjmij i prowadź badania. (ciąg dalszy poniżej).*
+*Dalej: Zgodzić się na badanie. (ciąg dalszy poniżej).*
 
 **Wybór 2:** Odmówić.
 
-„Dobrze, jeśli nie chcecie, to nic.”
+“No cóż, jak nie, to nie.”
 
-„To my nie jesteśmy tymi, którzy tracą okazję do dobrego interesu.”
+“Skoro chcecie przepuścić dobrą okazję, nie ma powodu was zatrzymywać.”
 
-Badacze wszyscy odwrócili się bez chwili wahania.
+Badacze bez żalu odwrócili się plecami.
 
-**Przyjmij i prowadź badania. — ciąg dalszy** *(po wyborze „Przyjmij i prowadź badania.”)*
+**Zgodzić się na badanie. — ciąg dalszy** *(po wyborze „Zgodzić się na badanie.”)*
 
-*Wybór:* Kto przyjmie?
+*Wybór:* Który Grzesznik się zgodzi?
 
-*Sukces:* "Lubię widzieć należny zapał. Tak... Podoba mi się wasza postawa. Weźcie to ze sobą."
+*Sukces:* “Proszę, jaka ochocza zgoda. Cóż… przy takim zapale możecie to zabrać.”
 
-"Przyda się w waszych badaniach."
+“Przyda się w dalszych badaniach.”
 
-Po wręczeniu nam sprzętu kilkoro naukowców podeszło do Grzeszników i zaczęło ich przeglądać.
+Gdy odebraliśmy sprzęt, kilku badaczy obstąpiło Grzeszników i zaczęło ich badać.
 
-Gdy krótki czas minął, Grzesznicy wrócili do pełni formy.
+Po krótkiej chwili Grzesznicy wrócili do najlepszej formy.
 
-*Porażka:* "Chyba spróbujcie udawać choć trochę zapału, co?"
+*Porażka:* “Nie za bardzo okazujecie, jak bardzo nie chcecie iść?”
 
-"Cóż, przynajmniej doprowadzimy was do pełni sił. Nie krzywiącie się tak."
+“No cóż. Doprowadzimy was do najlepszej formy, więc nie róbcie takich min.”
 
-Kilkoro naukowców podeszło do Grzeszników i zaczęło ich przeglądać.
+Kilku badaczy obstąpiło Grzeszników i zaczęło ich badać.
 
-Gdy krótki czas minął, Grzesznicy wrócili do pełni formy.
+Po krótkiej chwili Grzesznicy wrócili do najlepszej formy.
 
-**Wydarzenie · Rozglądaj się uważnie.** (sektor 8; ścieżka 2 z 2) — *Głębia Hohenheima*
+**Wydarzenie · Uważnie się rozejrzeć.** (sektor 8; ścieżka 2 z 2) — *Głębia Hohenheima*
 
-Kilka nieuporządkowanych, rozpaczliwych liter wykrojonych jest w ścianie nożami.
+Na ścianie kłębią się napisy wyryte nożem.
 
-Praktycznie czuję czyste przerażenie i desperację ich autorów z dzikich liter.
+Nabazgrane, pogmatwane litery bez reszty zdradzają desperację tego, kto je wyrył.
 
-Przy bliższym przypatrzeniu głębokie znaki opowiadają opowieść napisaną w przerażeniu.
+Gdy przyglądam się z bliska, widzę, że w głębokie rysy wsiąkły słowa drżące ze strachu.
 
-'Szturmuja nas potwory slysze ich oddech zblizaja sie i zaraz nas wszystkich zabija'
+‘Nadchodzą słychać potwory ich oddech jest coraz bliżej zaraz nas zabiją’
 
-'Ratujcie prosze kogokolwiek cokolwiek ratujcie nie chce umrzec'
+‘Ratunku ratunku błagam niech ktoś mnie ratuje nie chcę umierać’
 
-'Strach pędzi ludzi do szaleństwa. Potwory są blisko, czuję dudnienie ich kroków. Właśnie nadchodzą…'
+‘Ludzie wariują ze strachu. Potwory są tuż-tuż. Pewnie zaraz…’
 
-Pośrodku widać niedokończone zdania.
+Tu i ówdzie widać niedokończone napisy.
 
-Śmierć wykroiła głębokie znaki pomiędzy nimi.
+Ślady kogoś, kto uciekł, nie zdążywszy dopisać, przesiąkły śmiercią.
 
 **Wybór 1:** Zignorować.
 
-Z rozglądania się w tym miejscu nic dobrego nie może wyniknąć. To nie będzie dobre dla Grzeszników.
+Dłuższy pobyt w takim miejscu źle wpłynie na Grzeszników.
 
-Postanowiliśmy szybko oddalić się od tego miejsca.
+Postanowiliśmy nie przyglądać się i szybko przejść dalej.
 
-**Wybór 2:** Rozglądamy się trochę dłużej.
+**Wybór 2:** Rozejrzeć się jeszcze trochę.
 
-*Dalej: Rozglądaj się uważnie. (ciąg dalszy poniżej).*
+*Dalej: Uważnie się rozejrzeć. (ciąg dalszy poniżej).*
 
-**Rozglądaj się uważnie. — ciąg dalszy** *(po wyborze „Rozglądamy się trochę dłużej.”)*
+**Uważnie się rozejrzeć. — ciąg dalszy** *(po wyborze „Rozejrzeć się jeszcze trochę.”)*
 
-*Wybór:* Komu zlecić poszukiwania?
+*Wybór:* Komu zlecić przeszukanie?
 
-*Sukces:* Spostrzegłszy coś, Grzesznik wskazał miejsce na ścianie.
+*Sukces:* Grzesznik chyba coś znalazł, bo wskazał fragment ściany.
 
-W szczelinie między niezliczonymi naskrobanymi literami, gdy ostrożnie wsuwam tam rękę...
+W szczelinie między niezliczonymi literami… gdy ostrożnie wsunąć tam rękę…
 
-Na czubku palców czuję kartę, którą ktoś chyba tam schował.
+palce natrafiają na kartę, którą ktoś chyba schował.
 
-Przyda się może później.
+Pewnie do czegoś się przyda.
 
-*Porażka:* Spostrzegłszy coś, Grzesznik wskazał miejsce na ścianie.
+*Porażka:* Grzesznik chyba coś znalazł, bo wskazał fragment ściany.
 
-W szczelinie między niezliczonymi naskrobanymi literami, gdy ostrożnie wsuwam tam rękę...
+W szczelinie między niezliczonymi literami… gdy ostrożnie wsunąć tam rękę…
 
-Na czubku palców czuję leczone ampułki poplamione krwią.
+palce natrafiają na zakrwawioną ampułkę leczniczą.
 
-Czy może toczyli się o nią spory?
+Czyżby ktoś się o nią bił?
 
 Wokół ampułki pełno śladów rozpaczy i śmierci.
 
-Użyliśmy ampułki i odeszliśmy, lecz miny Grzeszników nie wyglądają wcale najlepiej.
+Użyliśmy ampułki i ruszyliśmy dalej, ale Grzesznicy mają nietęgie miny.
 
 **Spotkanie 8 · Walka z bossem** (sektor 9) — *Głębia Hohenheima*
 
@@ -1473,293 +1473,293 @@ Użyliśmy ampułki i odeszliśmy, lecz miny Grzeszników nie wyglądają wcale 
 
 **Punkt wyboru 1**
 
-„Co cię trapi, Kierowniku? Twoje wysiłki tłumienia płyną gładko.”
+“Tłumienie idzie wyjątkowo gładko, a jednak coś cię gryzie?”
 
-„Mm. Jest dokładnie tak, jak widziałeś, Kierowniku, z wyjątkiem kilku ocenzurowanych fragmentów. Nie ukrywałem przed tobą niczego.”
+“Hm. Kierowniku, wszystko jest dokładnie tak, jak widziałeś. Wprowadziłem drobną cenzurę, ale pokazałem ci wszystko, niczego nie ukrywając.”
 
-„Nie wierzę, bym popełnił cokolwiek złego, uciekając z tamtego miejsca w pojedynkę, pozostawiając resztę, by je tam pogrzebano.”
+“Nie uważam, by porzucenie pracowników i wyjście stamtąd w pojedynkę było złe.”
 
-„Ach, oczywiście. Może to być naganne ze stanowiska moralnego. Lecz po co ktokolwiek miałby na to patrzeć z tej perspektywy, Kierowniku?”
+“Ach, oczywiście zdaję sobie sprawę, że w sensie etycznym mogło być złe. Ale Kierowniku, czyż sam nie wiesz…”
 
-„Zwłaszcza kiedy doskonale wiesz, że w Mieście taka perspektywa jest całkowicie nieistotna i bezwartościowa.”
+“jak jałowe i złudne jest takie spojrzenie w tym Mieście?”
 
-Czuję jego wzrok na sobie.
+Czuję na sobie wzrok Hohenheima.
 
-Jak powiedział, tłumienie przebiega dobrze. Lecz to czuje się źle—że nie powinno tak się kończyć.
+Jak sam powiedział, tłumienie idzie gładko, ale przeczucie mówi mi, że nie może się tak skończyć.
 
-Co mu powiedzieć?
+Co powinienem powiedzieć?
 
-Czego Hohenheim chce przed nami ukryć?
+Co takiego Hohenheim chce przed nami ukryć?
 
-**Wybór 1:** A gdybyś jednak *czuł*, że zrobiłeś coś złego?
-
-Faust przekazała moje słowa Hohenheimowi.
-
-„Widzę, jak mogłeś dojść do tego wniosku.”
-
-„Lecz się mylisz.”
-
-„Już wiele nad tamtą sprawą się zastanawiałem i dawno temu definitywnie stwierdziłem, że rzeczywiście nie zrobiłem nic złego.”
-
-„Powiem to z góry: jestem rzadkim gatunkiem badacza, który nienawidzi badania prawdopodobieństwa i statystyki.”
-
-„Ja, Hohenheim, nie jestem kimś, kto czyniłby nieracjonalne sugestie, jak losowanie, któremu przypadnie przetrwanie. Nie jestem też kimś, kto brałby udział w barbarzyńskich zawodach siły, by przeżyć.”
-
-„Rzeczywiście, nie było innego wyjścia.”
-
-„Moją jedyną opcją było przyjść z argumentem, który ostatecznie był próżny wobec naglącej potrzeby przetrwania—argumentować za swoim przetrwaniem na podstawie tego, że byłem z nas wszystkich najbardziej użyteczny.”
-
-„Lecz... oni wszyscy podjęli za mnie całkiem obiektywną decyzję. Przezwyciężyli swe bazowe pragnienia zwykłego przetrwania i podjęli myślącą o przyszłości decyzję.”
-
-„Więc nie. Nie mam powodów, by wierzyć, że zrobiłem coś złego.”
-
-„... To nie powinno być złe.”
-
-'Nie zrobiłem nic złego. To nie jest grzech.'
-
-Nawet gdy Hohenheim bronił się, zdawało się, jakby jakieś poczucie odpowiedzialności ciągnęło go w dół.
-
-Zwłaszcza te ostatnie słowa... Z ledwością czułem jego zwykłą aurę pewności siebie.
-
-**Wybór 2:** Chyba uciekasz przed czymś.
+**Wybór 1:** Tak naprawdę uważasz, że to było złe, prawda?
 
 Faust przekazała moje słowa Hohenheimowi.
 
-„Ucieczka? Ciekawe spostrzeżenie.”
+“Rozumiem, skąd wzięła się ta uwaga.”
 
-„Lecz na to, pozwól, że zareaguję. Mój wybór nie był ucieczką. Zaprzeczanie i unikanie tego, co się stało, to zbyt patologiczny wybór, czyż nie?”
+“A jednak nie.”
 
-„Bardzo dobrze wiem, że jedynym sposobem na rozwiązanie problemu jest stawienie mu czoła.”
+“Wiele już się nad tym zastanawiałem i dawno temu doszedłem do ostatecznego przekonania, że nie było to złe.”
 
-„Co jest kolejnym aspektem mojej osoby, który odróżnia mnie od zwykłego człowieka.”
+“Zaznaczę od razu, że jak na badacza wyjątkowo nie znoszę rachunku prawdopodobieństwa i statystyki.”
 
-„Kiedy pojawia się problem, albo, w bardzo rzadkich przypadkach, gdy znajdę się w turbulencjach natury emocjonalnej... najpierw próbuję ustalić logiczne wyjaśnienie.”
+“Zaproponować tam irracjonalne losowanie albo barbarzyńską walkę na siłę… to nie są metody, które przyszłyby do głowy istocie zwanej Hohenheimem.”
 
-„Rekonstruję to, co spostrzeżone, i reguluję emocje. Okazywanie furii i gniewu to zwykłe marnotrawstwo zasobów.”
+“Tak, żadna metoda nie przychodziła mi do głowy.”
 
-„... Lecz muszę coś przyznać. Teraz, gdy przeprowadziłem pewien poziom zimnej introspekcji...”
+“Mogłem jedynie powołać się na swoją przydatność na zewnątrz… argument bez znaczenia wobec woli przetrwania.”
 
-„... przyznam, że nie było to całkiem dojrzałe z mojej strony—cenzurować tak dużo mojej Głębi.”
+“Ale… oni dokonali obiektywnej oceny. Ponad pragnienie przeżycia przedłożyli wartość przyszłości.”
 
-„Oczywiście, nie znaczy to, że zamierzam teraz usunąć ocenzurowane wspomnienia. Moje ego nie jest tak kruche, by wstrząsnęło nim kilka słów.”
+“Dlatego nie uważam, że to było złe.”
 
-Nie zrozumiałem naprawdę większości tego, o czym mówił Hohenheim, lecz...
+“To nie… może być złe.”
 
-... nie mogę otrząsnąć się z myśli, że wszystko, co mówił, było po prostu wysiłkiem, by zdystansować się od własnych emocji.
+Nie zrobiłem nic złego. To nie jest grzech.
 
-**Wybór 3:** W tamtej opowieści jest druga strona.
+Choć Hohenheim tak mówił, wyglądał, jakby nie potrafił zrzucić z siebie ciężaru jakiejś odpowiedzialności.
+
+Zwłaszcza w ostatnich słowach… pewność, którą zwykle czuć w jego charakterystycznym tonie, jakby wyraźnie osłabła.
+
+**Wybór 2:** Wygląda, jakbyś przed czymś uciekał.
 
 Faust przekazała moje słowa Hohenheimowi.
 
-„Druga strona mej opowieści, mówisz? Rzeczywiście, rzeczywiście. To całkiem możliwe.”
+“Ucieczka? Interesująca uwaga.”
 
-„Masz rację. Ta „druga strona” to to, co często ginie w procesie obsesyjnego rozmyślania nad pozornymi konceptami, jak Głębia i serce.”
+“Pozwól jednak, że zaoponuję: to, co wybrałem, nie było ucieczką. Zaprzeczanie temu, co się wydarzyło, i unikanie tego byłoby wyborem nazbyt patologicznym, nie sądzisz?”
 
-„Mówiąc z punktu widzenia konsekwencji, perspektywa zapewniana przez pamięć jest z natury wąska.”
+“Mam świadomość, że problemu, któremu nie stawi się czoła, nie da się rozwiązać.”
 
-„Nawet w Głębi—najgłębszej części czyjegoś serca, gdzie wielu wierzy, że leży nic poza empiryczną, absolutną prawdą—nadal jesteśmy zdolni kłamać. Fascynujące, czyż nie?”
+“Już samo to pozwala uznać, że przewyższam przeciętnych ludzi.”
 
-„Mianują to „błędem metapoznania”. Niektórzy mianują to również „nieświadomym uprzedzeniem”.”
+“Kiedy pojawia się problem albo kiedy, z rzadka, chwieją mną emocje… staram się wyjaśnić to logicznie.”
 
-„... Widzę. Twierdzisz, że opowieść, którą ci pokazałem, była po prostu fabrykacją.”
+“Przebudowuję to, co postrzegłem, i reguluję emocje. Sama złość to przecież marnotrawstwo, czyż nie?”
 
-„... Rzeczywiście, nie podzieliłem się żadnymi perspektywami moich pracowników. Lecz i tak nie ma sposobu, by zweryfikować je. Czyż nie jest oczywiste, dlaczego?”
+“…Ale owszem. Wysłuchawszy cię i chłodno to przemyślawszy… muszę przyznać…”
 
-„Wszyscy oni pogrzebani są pod ziemią. Odebrano im nawet ostatnie słowa.”
+“że cała ta cenzura w moich wyobrażeniach nie była zbyt dojrzała.”
 
-... Zdołałem w końcu, przynajmniej w jakimś stopniu, zrozumieć, co Vergilius i Don Quixote mówili mi.
+“Rzecz jasna nie mam najmniejszego zamiaru jej znosić. Moja jaźń nie jest tak krucha, by zachwiało nią kilka twoich słów.”
 
-Choć w jego Zniekształconej formie nie zostało nic, co mianowalibyśmy ludzką „twarz”...
+Większości z tego, co mówił Hohenheim, nie zrozumiałem, ale…
 
-... zdaje się, że dostrzegłem chwilkę samotności w wyrazie twarzy Hohenheima.
+nie mogę się pozbyć wrażenia, że wszystko, co wyjaśnia, to tylko próba odgrodzenia się od własnych uczuć.
+
+**Wybór 3:** Przeszłość, którą mi pokazałeś, ma drugie dno.
+
+Faust przekazała moje słowa Hohenheimowi.
+
+“Drugie dno. Trafna uwaga.”
+
+“Masz rację. To istota rzeczy, o której łatwo zapomnieć, gdy człowiek daje się powodować tak z pozoru efektownym pojęciom jak wyobrażenia czy najskrytsze myśli.”
+
+“W gruncie rzeczy pamięć zawsze ma ograniczoną perspektywę.”
+
+“Nawet w głębi serca, gdzie ponoć istnieje wyłącznie prawda absolutna, w tych wyobrażeniach… człowiek potrafi kłamać. Czyż to nie zdumiewające?”
+
+“Nazywa się to błędem metapoznawczym. Albo czasem nieświadomym uprzedzeniem.”
+
+“…Widzę, że chcesz powiedzieć, iż scena, którą ci pokazałem, to tylko zniekształcona opowieść, którą sobie wymyśliłem.”
+
+“…Owszem, nie ma tu perspektywy pracowników. Nie da się jej też sprawdzić. Czyż to nie oczywiste?”
+
+“Wszyscy leżą pogrzebani w ziemi i nie wydobędą z siebie ani słowa.”
+
+Wysłuchawszy Hohenheima do końca, choć trochę zrozumiałem to, co mówili mi Vergilius i Don Quixote.
+
+Choć to postać Zniekształcenia, w której nie ostało się nic z ludzkiej twarzy…
+
+nie wiedzieć czemu pomyślałem, że wyraz twarzy Hohenheima jest bezgranicznie samotny.
 
 **Punkt wyboru 2**
 
-„Zdaje się, że jest coś jeszcze, co chciałbyś mi powiedzieć.”
+“Widzę, że masz mi jeszcze coś do powiedzenia.”
 
-„Dobrze, pytaj śmiało. Jestem przygotowany odpowiedzieć na każde z twoich pytań.”
+“Mów śmiało. O cokolwiek zapytasz, jestem gotów odpowiedzieć.”
 
-Czuję wzrok Hohenheima, przywierający do mnie.
+Czuję na sobie wzrok Hohenheima.
 
 Co powiedzieć tym razem?
 
-Czego Hohenheim chce przed nami ukryć?
+Co takiego Hohenheim chce przed nami ukryć?
 
-**Wybór 1:** A gdybyś jednak *czuł*, że zrobiłeś coś złego?
-
-Faust przekazała moje słowa Hohenheimowi.
-
-„Widzę, jak mogłeś dojść do tego wniosku.”
-
-„Lecz się mylisz.”
-
-„Już wiele nad tamtą sprawą się zastanawiałem i dawno temu definitywnie stwierdziłem, że rzeczywiście nie zrobiłem nic złego.”
-
-„Powiem to z góry: jestem rzadkim gatunkiem badacza, który nienawidzi badania prawdopodobieństwa i statystyki.”
-
-„Ja, Hohenheim, nie jestem kimś, kto czyniłby nieracjonalne sugestie, jak losowanie, któremu przypadnie przetrwanie. Nie jestem też kimś, kto brałby udział w barbarzyńskich zawodach siły, by przeżyć.”
-
-„Rzeczywiście, nie było innego wyjścia.”
-
-„Moją jedyną opcją było przyjść z argumentem, który ostatecznie był próżny wobec naglącej potrzeby przetrwania—argumentować za swoim przetrwaniem na podstawie tego, że byłem z nas wszystkich najbardziej użyteczny.”
-
-„Lecz... oni wszyscy podjęli za mnie całkiem obiektywną decyzję. Przezwyciężyli swe bazowe pragnienia zwykłego przetrwania i podjęli myślącą o przyszłości decyzję.”
-
-„Więc nie. Nie mam powodów, by wierzyć, że zrobiłem coś złego.”
-
-„... To nie powinno być złe.”
-
-'Nie zrobiłem nic złego. To nie jest grzech.'
-
-Nawet gdy Hohenheim bronił się, zdawało się, jakby jakieś poczucie odpowiedzialności ciągnęło go w dół.
-
-Zwłaszcza te ostatnie słowa... Z ledwością czułem jego zwykłą aurę pewności siebie.
-
-**Wybór 2:** Chyba uciekasz przed czymś.
+**Wybór 1:** Tak naprawdę uważasz, że to było złe, prawda?
 
 Faust przekazała moje słowa Hohenheimowi.
 
-„Ucieczka? Ciekawe spostrzeżenie.”
+“Rozumiem, skąd wzięła się ta uwaga.”
 
-„Lecz na to, pozwól, że zareaguję. Mój wybór nie był ucieczką. Zaprzeczanie i unikanie tego, co się stało, to zbyt patologiczny wybór, czyż nie?”
+“A jednak nie.”
 
-„Bardzo dobrze wiem, że jedynym sposobem na rozwiązanie problemu jest stawienie mu czoła.”
+“Wiele już się nad tym zastanawiałem i dawno temu doszedłem do ostatecznego przekonania, że nie było to złe.”
 
-„Co jest kolejnym aspektem mojej osoby, który odróżnia mnie od zwykłego człowieka.”
+“Zaznaczę od razu, że jak na badacza wyjątkowo nie znoszę rachunku prawdopodobieństwa i statystyki.”
 
-„Kiedy pojawia się problem, albo, w bardzo rzadkich przypadkach, gdy znajdę się w turbulencjach natury emocjonalnej... najpierw próbuję ustalić logiczne wyjaśnienie.”
+“Zaproponować tam irracjonalne losowanie albo barbarzyńską walkę na siłę… to nie są metody, które przyszłyby do głowy istocie zwanej Hohenheimem.”
 
-„Rekonstruję to, co spostrzeżone, i reguluję emocje. Okazywanie furii i gniewu to zwykłe marnotrawstwo zasobów.”
+“Tak, żadna metoda nie przychodziła mi do głowy.”
 
-„... Lecz muszę coś przyznać. Teraz, gdy przeprowadziłem pewien poziom zimnej introspekcji...”
+“Mogłem jedynie powołać się na swoją przydatność na zewnątrz… argument bez znaczenia wobec woli przetrwania.”
 
-„... przyznam, że nie było to całkiem dojrzałe z mojej strony—cenzurować tak dużo mojej Głębi.”
+“Ale… oni dokonali obiektywnej oceny. Ponad pragnienie przeżycia przedłożyli wartość przyszłości.”
 
-„Oczywiście, nie znaczy to, że zamierzam teraz usunąć ocenzurowane wspomnienia. Moje ego nie jest tak kruche, by wstrząsnęło nim kilka słów.”
+“Dlatego nie uważam, że to było złe.”
 
-Nie zrozumiałem naprawdę większości tego, o czym mówił Hohenheim, lecz...
+“To nie… może być złe.”
 
-... nie mogę otrząsnąć się z myśli, że wszystko, co mówił, było po prostu wysiłkiem, by zdystansować się od własnych emocji.
+Nie zrobiłem nic złego. To nie jest grzech.
 
-**Wybór 3:** W tamtej opowieści jest druga strona.
+Choć Hohenheim tak mówił, wyglądał, jakby nie potrafił zrzucić z siebie ciężaru jakiejś odpowiedzialności.
+
+Zwłaszcza w ostatnich słowach… pewność, którą zwykle czuć w jego charakterystycznym tonie, jakby wyraźnie osłabła.
+
+**Wybór 2:** Wygląda, jakbyś przed czymś uciekał.
 
 Faust przekazała moje słowa Hohenheimowi.
 
-„Druga strona mej opowieści, mówisz? Rzeczywiście, rzeczywiście. To całkiem możliwe.”
+“Ucieczka? Interesująca uwaga.”
 
-„Masz rację. Ta „druga strona” to to, co często ginie w procesie obsesyjnego rozmyślania nad pozornymi konceptami, jak Głębia i serce.”
+“Pozwól jednak, że zaoponuję: to, co wybrałem, nie było ucieczką. Zaprzeczanie temu, co się wydarzyło, i unikanie tego byłoby wyborem nazbyt patologicznym, nie sądzisz?”
 
-„Mówiąc z punktu widzenia konsekwencji, perspektywa zapewniana przez pamięć jest z natury wąska.”
+“Mam świadomość, że problemu, któremu nie stawi się czoła, nie da się rozwiązać.”
 
-„Nawet w Głębi—najgłębszej części czyjegoś serca, gdzie wielu wierzy, że leży nic poza empiryczną, absolutną prawdą—nadal jesteśmy zdolni kłamać. Fascynujące, czyż nie?”
+“Już samo to pozwala uznać, że przewyższam przeciętnych ludzi.”
 
-„Mianują to „błędem metapoznania”. Niektórzy mianują to również „nieświadomym uprzedzeniem”.”
+“Kiedy pojawia się problem albo kiedy, z rzadka, chwieją mną emocje… staram się wyjaśnić to logicznie.”
 
-„... Widzę. Twierdzisz, że opowieść, którą ci pokazałem, była po prostu fabrykacją.”
+“Przebudowuję to, co postrzegłem, i reguluję emocje. Sama złość to przecież marnotrawstwo, czyż nie?”
 
-„... Rzeczywiście, nie podzieliłem się żadnymi perspektywami moich pracowników. Lecz i tak nie ma sposobu, by zweryfikować je. Czyż nie jest oczywiste, dlaczego?”
+“…Ale owszem. Wysłuchawszy cię i chłodno to przemyślawszy… muszę przyznać…”
 
-„Wszyscy oni pogrzebani są pod ziemią. Odebrano im nawet ostatnie słowa.”
+“że cała ta cenzura w moich wyobrażeniach nie była zbyt dojrzała.”
 
-... Zdołałem w końcu, przynajmniej w jakimś stopniu, zrozumieć, co Vergilius i Don Quixote mówili mi.
+“Rzecz jasna nie mam najmniejszego zamiaru jej znosić. Moja jaźń nie jest tak krucha, by zachwiało nią kilka twoich słów.”
 
-Choć w jego Zniekształconej formie nie zostało nic, co mianowalibyśmy ludzką „twarz”...
+Większości z tego, co mówił Hohenheim, nie zrozumiałem, ale…
 
-... zdaje się, że dostrzegłem chwilkę samotności w wyrazie twarzy Hohenheima.
+nie mogę się pozbyć wrażenia, że wszystko, co wyjaśnia, to tylko próba odgrodzenia się od własnych uczuć.
+
+**Wybór 3:** Przeszłość, którą mi pokazałeś, ma drugie dno.
+
+Faust przekazała moje słowa Hohenheimowi.
+
+“Drugie dno. Trafna uwaga.”
+
+“Masz rację. To istota rzeczy, o której łatwo zapomnieć, gdy człowiek daje się powodować tak z pozoru efektownym pojęciom jak wyobrażenia czy najskrytsze myśli.”
+
+“W gruncie rzeczy pamięć zawsze ma ograniczoną perspektywę.”
+
+“Nawet w głębi serca, gdzie ponoć istnieje wyłącznie prawda absolutna, w tych wyobrażeniach… człowiek potrafi kłamać. Czyż to nie zdumiewające?”
+
+“Nazywa się to błędem metapoznawczym. Albo czasem nieświadomym uprzedzeniem.”
+
+“…Widzę, że chcesz powiedzieć, iż scena, którą ci pokazałem, to tylko zniekształcona opowieść, którą sobie wymyśliłem.”
+
+“…Owszem, nie ma tu perspektywy pracowników. Nie da się jej też sprawdzić. Czyż to nie oczywiste?”
+
+“Wszyscy leżą pogrzebani w ziemi i nie wydobędą z siebie ani słowa.”
+
+Wysłuchawszy Hohenheima do końca, choć trochę zrozumiałem to, co mówili mi Vergilius i Don Quixote.
+
+Choć to postać Zniekształcenia, w której nie ostało się nic z ludzkiej twarzy…
+
+nie wiedzieć czemu pomyślałem, że wyraz twarzy Hohenheima jest bezgranicznie samotny.
 
 **Punkt wyboru 3**
 
-„Mam wrażenie, że udzieliłem ci całkiem wielu odpowiedzi... Lecz jest po prostu tyle ciekawości w twoich tykających odgłosach.”
+“Udzieliłem już chyba wielu odpowiedzi… a mimo to z twojego tykania wciąż nie ulatuje ciekawość.”
 
-„Może masz pewne zdatności do bycia badaczem, poza tymi Kierownika.”
+“Zdaje się, że nie tylko na Kierownika, ale i na badacza miałbyś całkiem niezłe predyspozycje.”
 
-„Jednakże... nie na każde pytanie da się odpowiedzieć. To będzie moja ostatnia odpowiedź, jaką ci udzielę.”
+“Ale… nie na każde pytanie dostaje się odpowiedź. To będzie moja ostatnia.”
 
-Czuję jego wzrok na sobie.
+Czuję na sobie wzrok Hohenheima.
 
-Zadajmy mu ostatnie pytanie.
+Porozmawiajmy z nim po raz ostatni.
 
-**Wybór 1:** A gdybyś jednak *czuł*, że zrobiłeś coś złego?
-
-Faust przekazała moje słowa Hohenheimowi.
-
-„Widzę, jak mogłeś dojść do tego wniosku.”
-
-„Lecz się mylisz.”
-
-„Już wiele nad tamtą sprawą się zastanawiałem i dawno temu definitywnie stwierdziłem, że rzeczywiście nie zrobiłem nic złego.”
-
-„Powiem to z góry: jestem rzadkim gatunkiem badacza, który nienawidzi badania prawdopodobieństwa i statystyki.”
-
-„Ja, Hohenheim, nie jestem kimś, kto czyniłby nieracjonalne sugestie, jak losowanie, któremu przypadnie przetrwanie. Nie jestem też kimś, kto brałby udział w barbarzyńskich zawodach siły, by przeżyć.”
-
-„Rzeczywiście, nie było innego wyjścia.”
-
-„Moją jedyną opcją było przyjść z argumentem, który ostatecznie był próżny wobec naglącej potrzeby przetrwania—argumentować za swoim przetrwaniem na podstawie tego, że byłem z nas wszystkich najbardziej użyteczny.”
-
-„Lecz... oni wszyscy podjęli za mnie całkiem obiektywną decyzję. Przezwyciężyli swe bazowe pragnienia zwykłego przetrwania i podjęli myślącą o przyszłości decyzję.”
-
-„Więc nie. Nie mam powodów, by wierzyć, że zrobiłem coś złego.”
-
-„... To nie powinno być złe.”
-
-'Nie zrobiłem nic złego. To nie jest grzech.'
-
-Nawet gdy Hohenheim bronił się, zdawało się, jakby jakieś poczucie odpowiedzialności ciągnęło go w dół.
-
-Zwłaszcza te ostatnie słowa... Z ledwością czułem jego zwykłą aurę pewności siebie.
-
-**Wybór 2:** Chyba uciekasz przed czymś.
+**Wybór 1:** Tak naprawdę uważasz, że to było złe, prawda?
 
 Faust przekazała moje słowa Hohenheimowi.
 
-„Ucieczka? Ciekawe spostrzeżenie.”
+“Rozumiem, skąd wzięła się ta uwaga.”
 
-„Lecz na to, pozwól, że zareaguję. Mój wybór nie był ucieczką. Zaprzeczanie i unikanie tego, co się stało, to zbyt patologiczny wybór, czyż nie?”
+“A jednak nie.”
 
-„Bardzo dobrze wiem, że jedynym sposobem na rozwiązanie problemu jest stawienie mu czoła.”
+“Wiele już się nad tym zastanawiałem i dawno temu doszedłem do ostatecznego przekonania, że nie było to złe.”
 
-„Co jest kolejnym aspektem mojej osoby, który odróżnia mnie od zwykłego człowieka.”
+“Zaznaczę od razu, że jak na badacza wyjątkowo nie znoszę rachunku prawdopodobieństwa i statystyki.”
 
-„Kiedy pojawia się problem, albo, w bardzo rzadkich przypadkach, gdy znajdę się w turbulencjach natury emocjonalnej... najpierw próbuję ustalić logiczne wyjaśnienie.”
+“Zaproponować tam irracjonalne losowanie albo barbarzyńską walkę na siłę… to nie są metody, które przyszłyby do głowy istocie zwanej Hohenheimem.”
 
-„Rekonstruję to, co spostrzeżone, i reguluję emocje. Okazywanie furii i gniewu to zwykłe marnotrawstwo zasobów.”
+“Tak, żadna metoda nie przychodziła mi do głowy.”
 
-„... Lecz muszę coś przyznać. Teraz, gdy przeprowadziłem pewien poziom zimnej introspekcji...”
+“Mogłem jedynie powołać się na swoją przydatność na zewnątrz… argument bez znaczenia wobec woli przetrwania.”
 
-„... przyznam, że nie było to całkiem dojrzałe z mojej strony—cenzurować tak dużo mojej Głębi.”
+“Ale… oni dokonali obiektywnej oceny. Ponad pragnienie przeżycia przedłożyli wartość przyszłości.”
 
-„Oczywiście, nie znaczy to, że zamierzam teraz usunąć ocenzurowane wspomnienia. Moje ego nie jest tak kruche, by wstrząsnęło nim kilka słów.”
+“Dlatego nie uważam, że to było złe.”
 
-Nie zrozumiałem naprawdę większości tego, o czym mówił Hohenheim, lecz...
+“To nie… może być złe.”
 
-... nie mogę otrząsnąć się z myśli, że wszystko, co mówił, było po prostu wysiłkiem, by zdystansować się od własnych emocji.
+Nie zrobiłem nic złego. To nie jest grzech.
 
-**Wybór 3:** W tamtej opowieści jest druga strona.
+Choć Hohenheim tak mówił, wyglądał, jakby nie potrafił zrzucić z siebie ciężaru jakiejś odpowiedzialności.
+
+Zwłaszcza w ostatnich słowach… pewność, którą zwykle czuć w jego charakterystycznym tonie, jakby wyraźnie osłabła.
+
+**Wybór 2:** Wygląda, jakbyś przed czymś uciekał.
 
 Faust przekazała moje słowa Hohenheimowi.
 
-„Druga strona mej opowieści, mówisz? Rzeczywiście, rzeczywiście. To całkiem możliwe.”
+“Ucieczka? Interesująca uwaga.”
 
-„Masz rację. Ta „druga strona” to to, co często ginie w procesie obsesyjnego rozmyślania nad pozornymi konceptami, jak Głębia i serce.”
+“Pozwól jednak, że zaoponuję: to, co wybrałem, nie było ucieczką. Zaprzeczanie temu, co się wydarzyło, i unikanie tego byłoby wyborem nazbyt patologicznym, nie sądzisz?”
 
-„Mówiąc z punktu widzenia konsekwencji, perspektywa zapewniana przez pamięć jest z natury wąska.”
+“Mam świadomość, że problemu, któremu nie stawi się czoła, nie da się rozwiązać.”
 
-„Nawet w Głębi—najgłębszej części czyjegoś serca, gdzie wielu wierzy, że leży nic poza empiryczną, absolutną prawdą—nadal jesteśmy zdolni kłamać. Fascynujące, czyż nie?”
+“Już samo to pozwala uznać, że przewyższam przeciętnych ludzi.”
 
-„Mianują to „błędem metapoznania”. Niektórzy mianują to również „nieświadomym uprzedzeniem”.”
+“Kiedy pojawia się problem albo kiedy, z rzadka, chwieją mną emocje… staram się wyjaśnić to logicznie.”
 
-„... Widzę. Twierdzisz, że opowieść, którą ci pokazałem, była po prostu fabrykacją.”
+“Przebudowuję to, co postrzegłem, i reguluję emocje. Sama złość to przecież marnotrawstwo, czyż nie?”
 
-„... Rzeczywiście, nie podzieliłem się żadnymi perspektywami moich pracowników. Lecz i tak nie ma sposobu, by zweryfikować je. Czyż nie jest oczywiste, dlaczego?”
+“…Ale owszem. Wysłuchawszy cię i chłodno to przemyślawszy… muszę przyznać…”
 
-„Wszyscy oni pogrzebani są pod ziemią. Odebrano im nawet ostatnie słowa.”
+“że cała ta cenzura w moich wyobrażeniach nie była zbyt dojrzała.”
 
-... Zdołałem w końcu, przynajmniej w jakimś stopniu, zrozumieć, co Vergilius i Don Quixote mówili mi.
+“Rzecz jasna nie mam najmniejszego zamiaru jej znosić. Moja jaźń nie jest tak krucha, by zachwiało nią kilka twoich słów.”
 
-Choć w jego Zniekształconej formie nie zostało nic, co mianowalibyśmy ludzką „twarz”...
+Większości z tego, co mówił Hohenheim, nie zrozumiałem, ale…
 
-... zdaje się, że dostrzegłem chwilkę samotności w wyrazie twarzy Hohenheima.
+nie mogę się pozbyć wrażenia, że wszystko, co wyjaśnia, to tylko próba odgrodzenia się od własnych uczuć.
+
+**Wybór 3:** Przeszłość, którą mi pokazałeś, ma drugie dno.
+
+Faust przekazała moje słowa Hohenheimowi.
+
+“Drugie dno. Trafna uwaga.”
+
+“Masz rację. To istota rzeczy, o której łatwo zapomnieć, gdy człowiek daje się powodować tak z pozoru efektownym pojęciom jak wyobrażenia czy najskrytsze myśli.”
+
+“W gruncie rzeczy pamięć zawsze ma ograniczoną perspektywę.”
+
+“Nawet w głębi serca, gdzie ponoć istnieje wyłącznie prawda absolutna, w tych wyobrażeniach… człowiek potrafi kłamać. Czyż to nie zdumiewające?”
+
+“Nazywa się to błędem metapoznawczym. Albo czasem nieświadomym uprzedzeniem.”
+
+“…Widzę, że chcesz powiedzieć, iż scena, którą ci pokazałem, to tylko zniekształcona opowieść, którą sobie wymyśliłem.”
+
+“…Owszem, nie ma tu perspektywy pracowników. Nie da się jej też sprawdzić. Czyż to nie oczywiste?”
+
+“Wszyscy leżą pogrzebani w ziemi i nie wydobędą z siebie ani słowa.”
+
+Wysłuchawszy Hohenheima do końca, choć trochę zrozumiałem to, co mówili mi Vergilius i Don Quixote.
+
+Choć to postać Zniekształcenia, w której nie ostało się nic z ludzkiej twarzy…
+
+nie wiedzieć czemu pomyślałem, że wyraz twarzy Hohenheima jest bezgranicznie samotny.
 
 **Części (anatomia):**
 
@@ -1970,43 +1970,43 @@ Choć w jego Zniekształconej formie nie zostało nic, co mianowalibyśmy ludzk�
 
 **Wydarzenie** (sektor 1) — *Głębia Hohenheima*
 
-Jesteśmy na punkcie startowym Lochu Umysłu.
+Punkt startowy lochu wyobrażeń.
 
-Znaleźliśmy się w pokoju, który wygląda na warsztat sprzętów E.G.O.
+Weszliśmy do pomieszczenia przypominającego warsztat, w którym można dostać ekwipunek E.G.O.
 
-„Jeżeli w teście zdolności uzyskano poniżej 100% wskaźnika synchronizacji, weźcie stąd tylko jedno E.G.O.”
+‘Jeśli w teście predyspozycji stopień synchronizacji wyniósł poniżej 100%, zabierz tylko jedno E.G.O.’
 
-Groźny znak ostrzegawczy wita nas wszystkich, a te same słowa powtarzają się bez końca z głośnika.
+Obok groźnej tablicy ostrzegawczej z głośnika bez końca płynie nagrane ostrzeżenie przed niebezpieczeństwem.
 
-Grzesznicy wszyscy ruszają, by się przyjrzeć, kuszeni znakiem, że możemy tu zabrać sprzęty E.G.O... lecz to, co tam znajdujemy, to E.G.O Gift.
+Na słowo “E.G.O” wszyscy Grzesznicy podeszli się przyjrzeć, ale leżą tam… E.G.O Gift.
 
-„Co? To nie są sprzęty E.G.O. To są... te podarunki albo coś, prawda?”
+“Co jest? To nie E.G.O, tylko te prezenty czy coś?”
 
-„Wygląda na to, że E.G.O manifestują się tu w kształcie E.G.O Gift.”
+“Najwyraźniej E.G.O przybiera tu postać E.G.O Gift.”
 
-„Hm. Nie możemy zabrać ich wszystkich?”
+“Hm. Nie możemy zabrać wszystkich?”
 
-„To Loch Umysłu. Ponieważ różni się od zwyczajnych Lochów Lustra, wysoce zalecane jest, by trzymać się jego praw.
+“To loch wyobrażeń. W odróżnieniu od zwykłych Lochów Lustra lepiej przestrzegać praw tego wyobrażenia.”
 
 Co robimy?
 
-**Wybór 1:** Bierzemy płonącą rękawicę.
+**Wybór 1:** Zabrać rozżarzoną rękawicę.
 
-To wydaje się najlepiej pasować do sytuacji, w której się znajdujemy.
+Czy to nie tego E.G.O Gift najbardziej teraz potrzebujemy?
 
-Bierzemy E.G.O Gift „Zapalające Rękawice”.
+Wzięliśmy E.G.O Gift o nazwie Rękawica Zapłonowa.
 
-**Wybór 2:** Bierzemy buty bojowe z kolczastymi dodatkami.
+**Wybór 2:** Zabrać buty bojowe z kolczastymi ozdobami.
 
-To wydaje się najlepiej pasować do sytuacji, w której się znajdujemy.
+Czy to nie tego E.G.O Gift najbardziej teraz potrzebujemy?
 
-Bierzemy E.G.O Gift „Kolczaste Buty Bojowe”.
+Wzięliśmy E.G.O Gift o nazwie Kolczaste Buty Bojowe.
 
-**Wybór 3:** Bierzemy spray czyszczący.
+**Wybór 3:** Zabrać spray czyszczący.
 
-To wydaje się najlepiej pasować do sytuacji, w której się znajdujemy.
+Czy to nie tego E.G.O Gift najbardziej teraz potrzebujemy?
 
-Bierzemy E.G.O Gift „Iluzoryczne Polowanie”.
+Wzięliśmy E.G.O Gift o nazwie Iluzoryczne Łowy.
 
 **Spotkanie 1 · Walka** (sektor 2; ścieżka 1 z 2) — *Głębia Hohenheima*
 
@@ -2020,103 +2020,103 @@ Bierzemy E.G.O Gift „Iluzoryczne Polowanie”.
 
 *Opis przy wcześniejszym spotkaniu: Ocenzurowany agent 3. poziomu Lobotomy, Ocenzurowany agent 2. poziomu Lobotomy.*
 
-**Wydarzenie · To my jesteśmy 'próbkami'.** (sektor 3; ścieżka 1 z 2) — *Głębia Hohenheima*
+**Wydarzenie · To my jesteśmy próbkami.** (sektor 3; ścieżka 1 z 2) — *Głębia Hohenheima*
 
-Napotykamy grupę badaczy gorliwie przeglądających różne dokumenty.
+Miejsce, gdzie zebrało się mnóstwo badaczy żarliwie przeglądających materiały.
 
-Toczą debatę o dwa tematy: emocjach i płomieniu.
+Toczą dyskusję na temat emocji i ognia.
 
-„Zwykłe płomienie nie zdają się bardzo krzywdzić Anomalii. Czemu więc to działa, dziwna sprawa...?”
+“Zwykły ogień nie wyrządza Anomaliom większych szkód. To czemu ten…”
 
-„Być może większy stopień gniewliwych emocji otwiera przestrzeń, by żar ognia dosięgnął Anomalii i Zniekształconych, obu bytów nieznajomych.”
+“Może im silniejszy gniew, tym bardziej jego żar sięga nieznanych bytów, czyli Anomalii i Zniekształceń.”
 
-Museli spostrzec nas uważnie nasłuchujących ich rozmowy—jeden z nich podchodzi do nas z błyskiem w oczach.
+Może dlatego, że przysłuchiwaliśmy się z zaciekawieniem, jeden z badaczy podchodzi do nas z błyskiem w oku.
 
-„Czy ty jesteś „próbką”, która zgodziła się na ten eksperyment?”
+“To ty jesteś tą próbką, która zgodziła się na eksperyment?”
 
-„Jeśli tak, przymierz to.”
+“Jeśli tak, załóż to.”
 
-W dłoniach badacza było coś, co wyglądało jak zapałka zapłonowa... albo maszyna testująca jakiegoś rodzaju.
+Badacz podał nam coś, co przypominało świecę zapłonową, a może jakiś tester.
 
-**Wybór 1:** Pomyliliście mnie z kimś innym.
+**Wybór 1:** Chyba nas z kimś pomylono.
 
-„Co? Nie jesteś próbką?”
+“Co, to nie wy?”
 
-„To czego diabła robisz tutaj? Wynoś się, natychmiast!”
+“To czemu tu weszliście? Nie przeszkadzajcie i wynocha!”
 
 Wyrzucono nas.
 
-**Wybór 2:** To my jesteśmy 'próbkami'.
+**Wybór 2:** To my jesteśmy próbkami.
 
-*Dalej: To my jesteśmy 'próbkami'. (ciąg dalszy poniżej).*
+*Dalej: To my jesteśmy próbkami. (ciąg dalszy poniżej).*
 
-**To my jesteśmy 'próbkami'. — ciąg dalszy** *(po wyborze „To my jesteśmy 'próbkami'.”)*
+**To my jesteśmy próbkami. — ciąg dalszy** *(po wyborze „To my jesteśmy próbkami.”)*
 
-*Wybór:* Kto wystąpi?
+*Wybór:* Który Grzesznik wystąpi?
 
-*Sukces:* "Oho, ciekawa reakcja. Znośna synchronizacja również."
+*Sukces:* “Oho, taka reakcja? I całkiem niezły stopień synchronizacji.”
 
-Może naukowcowi spodobało się to, co zobaczył?
+Czyżby wynik przypadł mu do gustu?
 
-Po skrobaniu swoich obserwacji na rozmaitych kartkach naukowiec wypuścił Grzesznika.
+Badacz wypuścił Grzesznika dopiero po wypełnieniu kilku dokumentów.
 
-Grzesznik zdjął sprzęt i podstawił go naukowcowi do zwrotu, lecz ten odmachał ręką.
+Gdy Grzesznik chciał oddać sprzęt, badacz machnął ręką.
 
-"Ten sprzęt chyba pasuje do ciebie idealnie. Zabierz go ze sobą."
+“Ten sprzęt chyba należy do ciebie. Zabierz go.”
 
-*Porażka:* "Hm, zbyt duże obciążenie dla ciała, co? Chyba to nie był dla ciebie dobry wybór."
+*Porażka:* “Hm, obciąża organizm? Może jednak nie pasował.”
 
-Naukowiec marszczy brew, wyraźnie niezadowolony z wyników.
+Badacz marszczy brwi, najwyraźniej niezadowolony z wyniku.
 
-Grzesznik też krzywi minę — lecz głównie z bólu.
+Grzesznik, który go założył, też ma nietęgą minę, jakby cierpiał.
 
-"Cóż, może potrzeba ci czasu, by się do tego przyzwyczaić. Weź to ze sobą i spróbuj się oswoić."
+“Ale jeszcze nic nie wiadomo, więc weź go i spróbuj się przyzwyczaić.”
 
-"Przymierz go parę razy, a jeśli uznasz, że nie do zniesienia, przynieś mi go z powrotem."
+“Załóż go parę razy, a jak uznasz, że się nie da, przynieś z powrotem.”
 
-**Wydarzenie · Zjedz to.** (sektor 3; ścieżka 2 z 2) — *Głębia Hohenheima*
+**Wydarzenie · Skosztować.** (sektor 3; ścieżka 2 z 2) — *Głębia Hohenheima*
 
-Kilku badaczy porusza się zajętym ruchem w gorączkowo wyglądającym laboratorium.
+W gorączkowo zabieganym laboratorium badacze uwijają się jak w ukropie.
 
-Czy coś uciekło, czy coś?
+Czyżby coś uciekło?
 
-Gdy staliśmy tam osłupiając nad bałaganem, ktoś podszedł do Grzeszników.
+Gdy staliśmy bezradnie, zastanawiając się, co się dzieje, ktoś podszedł do Grzeszników.
 
-„Odsuńcie się z drogi!”
+“Nie tarasujcie przejścia, z drogi!”
 
-„A-a właściwie, wiecie co? Idealny moment.”
+“A, nie, czekajcie. Wy możecie spróbować.”
 
-„Zjedzcie to. No, nie mamy wiele czasu do terminu raportu badania klinicznego!”
+“Szybko, jedzcie. Do oddania wyników badania klinicznego zostało już tylko parę minut!”
 
-**Wybór 1:** Zjedz to.
+**Wybór 1:** Skosztować.
 
-*Dalej: Zjedz to. (ciąg dalszy poniżej).*
+*Dalej: Skosztować. (ciąg dalszy poniżej).*
 
-**Wybór 2:** Nie zjemy tego, nie wiedząc nawet, co to jest.
+**Wybór 2:** Nie możemy jeść czegoś, nie wiedząc, co to jest.
 
-„No to wynoście się z drogi!”
+“To z drogi!”
 
-Badacz odepchnął nas na bok.
+Badacz nas odepchnął.
 
-**Zjedz to. — ciąg dalszy** *(po wyborze „Zjedz to.”)*
+**Skosztować. — ciąg dalszy** *(po wyborze „Skosztować.”)*
 
-*Wybór:* Kto wyjdzie na przód?
+*Wybór:* Który Grzesznik wystąpi?
 
-*Sukces:* Twarz Grzesznik rozświetla się zaskoczeniem, ledwie wziął łyk eliksiru od naukowca.
+*Sukces:* Grzesznik wypił tajemniczy lek od badacza i wykrzyknął z zachwytem, że jest niesamowity.
 
-Eliksir zdaje się zdjąć z Grzesznika ogromną część ciężaru — oczy aż lśnią.
+Grzesznik mówi, że wzrok mu się wyostrzył, a ciało stało się lekkie - i rzeczywiście wygląda świetnie.
 
-"Test kliniczny zakończył się sukcesem. Dzięki za wolontariat."
+“Badanie kliniczne zakończone sukcesem. Dzięki.”
 
-"Proszę, weź to. To jeden z naszych najnowszych leków."
+“To nowy lek, wszedł niedawno. Weź chociaż to.”
 
-*Porażka:* Twarz Grzesznik marszczy się w bruzdy wstrętu, ledwie wziął łyk eliksiru od naukowca.
+*Porażka:* Grzesznik wypił tajemniczy lek od badacza i skrzywił się z obrzydzeniem.
 
-Wygląda na to, że Grzesznik czuje się bardzo źle — co gorsza, nie potrafi przestać zwracać na smak.
+Grzesznik mówi, że to straszne paskudztwo, a ciało zrobiło mu się ciężkie - i rzeczywiście wygląda fatalnie.
 
-"Wyniki testu klinicznego chyba są porażką... Przykro mi."
+“Badanie kliniczne chyba się nie powiodło… Przykro mi.”
 
-"Weź przynajmniej to. To jeden z naszych najnowszych leków."
+“To nowy lek, wszedł niedawno. Weź chociaż to.”
 
 **Spotkanie 3 · Walka** (sektor 4; ścieżka 1 z 2) — *Głębia Hohenheima*
 
@@ -2132,75 +2132,75 @@ Wygląda na to, że Grzesznik czuje się bardzo źle — co gorsza, nie potrafi 
 
 **Wydarzenie** (sektor 5; ścieżka 1 z 2) — *Głębia Hohenheima*
 
-Wewnątrz jednostki izolacyjnej widzimy Ćmę Płomiennego Kwiatu.
+W izolatce widać Ćmę Płomiennego Kwiatu.
 
-Małe, karmazynowe cząstki płomienia otaczają ją jak aura.
+Wokół niej, niczym pył, rozsypane są czerwone iskry.
 
-Płonące skrzydła gasną na jedną chwilę, by w następnej wrzać z pełną siłą...
+Skrzydła nagle gasną, by zaraz znów zapłonąć…
 
-Nieustająca próba podpalenia wszystkiego wokół niej.
+Bez ustanku próbuje podpalić wszystko, czego dotknie.
 
-„Cóż za piękny okaz, ta Ćma Płomiennego Kwiatu. Skończyliście obserwacje?”
+“Ćma Płomiennego Kwiatu to wspaniała Anomalia. Skończyli państwo obserwację?”
 
-„Niedawno nauczyliśmy się bardzo dużo o tej Anomalii.”
+“Dowiedzieliśmy się tu o niej bardzo wiele.”
 
-„Wciąż jest wiele nieznajomych, lecz i tak.”
+“Choć oczywiście wielu rzeczy wciąż nie wiemy.”
 
-„Nawiasem mówiąc, pytanie na gorąco. Jaki E.G.O Gift można zdobyć z Ćmy Płomiennego Kwiatu?”
+“Skoro już o tym mowa, czy znają państwo nazwę E.G.O Gift, który można otrzymać od Ćmy Płomiennego Kwiatu?”
 
 **Wybór 1:** Podwodny Kwiat
 
-„.......”
+“…”
 
-„Przypatrujcie się uważniej następnym razem.”
+“Chyba powinni państwo jeszcze trochę poobserwować.”
 
-Badacz przeczkał obok nas.
+Badacz odwrócił wzrok i nas minął.
 
 **Wybór 2:** Sen Piekielnego Motyla
 
-„To była właśnie ta nazwa. Znacie Ćmę Płomiennego Kwiatu bardzo dobrze.”
+“Tak, właśnie tak się nazywał. Widzę, że dobrze znają państwo Ćmę Płomiennego Kwiatu.”
 
-„Lecz to nie wszystko. Niedawno zaczęła też wydawać te rzeczy.”
+“Ale to nie wszystko. Ostatnio zaczęła dawać też coś takiego.”
 
-„Weźcie to ze sobą. Po prostu cieszę się, że spotkałem pokrewną duszę.”
+“Proszę. Na pamiątkę spotkania bratnich dusz.”
 
-Otrzymujecie płonący, migoczący płomień. Zdaje się pochodzić bezpośrednio od samej Ćmy Płomiennego Kwiatu.
+Dostaliśmy płonący płomyk, jakby prosto od Ćmy Płomiennego Kwiatu.
 
 **Wydarzenie** (sektor 5; ścieżka 2 z 2) — *Głębia Hohenheima*
 
-Wewnątrz jednostki izolacyjnej widzimy Faelantern.
+W izolatce widać Wróżkową Latarnię.
 
-Wróżka o cyjanowym odcieniu leci ku powykręcanym, starożytnym gałęziom drzewa i mięko siada na jednej z nich.
+Na gałąź, jakby splecioną ze starych drzew, sfruwa wróżka spowita błękitnym światłem.
 
-Gałąź, na której siedzi wróżka, kołysze się, jakby kusiła nas, byśmy podeszli bliżej...
+Gałąź, na której przysiadła, kołysze się, jakby nas przywoływała…
 
-Jasne, niezliczone żółte oczy lśnią z cieni pod jej korzeniami.
+a tam, gdzie styka się z korzeniami, wpatrują się w nas niezliczone jaskrawożółte oczy.
 
-„Cóż za piękny okaz, ten Faelantern. Skończyliście obserwacje?”
+“Wróżkowa Latarnia to wspaniała Anomalia. Skończyli państwo obserwację?”
 
-„Niedawno nauczyliśmy się bardzo dużo o tej Anomalii.”
+“Dowiedzieliśmy się tu o niej bardzo wiele.”
 
-„Wciąż jest wiele nieznajomych, lecz i tak.”
+“Choć oczywiście wielu rzeczy wciąż nie wiemy.”
 
-„Nawiasem mówiąc, pytanie na gorąco. Jaki E.G.O Gift można zdobyć z Faelantern?”
+“Skoro już o tym mowa, czy znają państwo nazwę E.G.O Gift, który można otrzymać od Wróżkowej Latarni?”
 
-**Wybór 1:** Koszmara Środka Zimy
+**Wybór 1:** Koszmar Nocy Zimowej
 
-„To była właśnie ta nazwa. Znacie Faelantern bardzo dobrze.”
+“Tak, właśnie tak się nazywał. Widzę, że dobrze znają państwo Wróżkową Latarnię.”
 
-„Lecz to nie wszystko. Niedawno zaczęła też wydawać te rzeczy.”
+“Ale to nie wszystko. Ostatnio zaczęła dawać też coś takiego.”
 
-„Weźcie to ze sobą. Po prostu cieszę się, że spotkałem pokrewną duszę.”
+“Proszę. Na pamiątkę spotkania bratnich dusz.”
 
-Otrzymujecie kostną gałązkę. Zdaje się pochodzić bezpośrednio od samego Faelantern.
+Dostaliśmy wychudłą gałązkę, jakby prosto od Wróżkowej Latarni.
 
-**Wybór 2:** Wklęśnięcie
+**Wybór 2:** Wklęsłość
 
-„.......”
+“…”
 
-„Przypatrujcie się uważniej następnym razem.”
+“Chyba powinni państwo jeszcze trochę poobserwować.”
 
-Badacz przeczkał obok nas.
+Badacz odwrócił wzrok i nas minął.
 
 **Spotkanie 5 · Walka z Anomalią** (sektor 6) — *Głębia Hohenheima*
 
@@ -2208,42 +2208,42 @@ Badacz przeczkał obok nas.
 
 *Opis przy wcześniejszym spotkaniu: Peccatulum Irae, Peccatulum Irae?, Peccatulum Gulae.*
 
-**Wydarzenie · Ćma Płomiennego Kwiatu — Naruszenie Izolacji** (sektor 7; ścieżka 1 z 3) — *Głębia Hohenheima*
+**Wydarzenie · Ucieczka Ćmy Szkarłatnego Płomienia** (sektor 7; ścieżka 1 z 3) — *Głębia Hohenheima*
 
-Chyba zarządzanie bezpieczeństwem jednostki izolacyjnej rozluźniało się.  
-Ćma Płomiennego Kwiatu dryfuje leniwie wzdłuż korytarza, ciągnąc za sobą klaster jaskrawoczerwonych żarów i płomieni.
+Czyżby nadzór nad izolatkami się rozluźnił?  
+Ćma Szkarłatnego Płomienia powoli dryfuje nad korytarzem w roju rozkwitłych na czerwono płomieni.
 
-Wkrótce system ogłoszeń obiektu wybucha ostrzeżeniami o naruszeniu izolacji. Badacze wbiegają korytarzem, rwąc się, by zareagować.
+Wkrótce z głośników na korytarzu rozległ się komunikat o ucieczce i w pośpiechu nadbiegli badacze.
 
-Czy przyłaczymy się do tłumienia i pomożemy badaczom stłumić Anomalię, czy zostawimy im to i ruszymy w drogę?
+Pomóc im w tłumieniu? Czy zostawić to im i ruszyć dalej?
 
-**Wybór 1:** Przyłączamy się do tłumienia.
+**Wybór 1:** Pomóc w tłumieniu.
 
-*Dalej: Ćma Płomiennego Kwiatu — Naruszenie Izolacji (ciąg dalszy poniżej).*
+*Dalej: Ucieczka Ćmy Szkarłatnego Płomienia (ciąg dalszy poniżej).*
 
-**Wybór 2:** Zostawiamy tłumienie badaczom.
+**Wybór 2:** Zostawić to im.
 
-Uzbrojeni są po zęby w sprzęty E.G.O. Stłumienie Anomalii nie powinno stanowić dla nich większego zagrożenia.
+Przyszli w porządnie założonym sprzęcie E.G.O, więc pewnie sami dadzą radę ją stłumić.
 
-Naglimy kroku i ruszajmy w dalszą drogę.
+Na razie pospieszmy się w swoją drogę.
 
-**Ćma Płomiennego Kwiatu — Naruszenie Izolacji — ciąg dalszy** *(po wyborze „Przyłączamy się do tłumienia.”)*
+**Ucieczka Ćmy Szkarłatnego Płomienia — ciąg dalszy** *(po wyborze „Pomóc w tłumieniu.”)*
 
-*Wybór:* Kto wyjdzie naprzód?
+*Wybór:* Który Grzesznik wystąpi?
 
-*Sukces:* Grzesznik dołączył do naukowców i zręcznie pomógł stłumić Ćmę Płomiennego Kwiatu.
+*Sukces:* Grzesznik dołączył do badaczy i szybko udało się stłumić Ćmę Szkarłatnego Płomienia.
 
-"Dziękujemy. Prawda jest taka, że ten sprzęt E.G.O wciąż przechodzi kalibrację. Trudno się go używa do Tłumienia..."
+“Dziękujemy. Prawdę mówiąc, ten sprzęt E.G.O jest jeszcze w trakcie kalibracji, więc tłumienie szło nam dość opornie…”
 
-"Wielu z nas skończyłoby ciężko rannych, gdybyście nie wkroczyli. Jesteśmy wdzięczni za pomoc, naprawdę."
+“Gdyby nie wasza pomoc, sporo osób by ucierpiało. Dziękujemy.”
 
-Naukowcy przekazali nam sprzęt E.G.O, który wciąż był testowany, nazywając go "małym znakiem wdzięczności".
+Mówiąc, że to tylko drobny wyraz wdzięczności, wręczyli nam sprzęt E.G.O, który wciąż przechodzi próbną kalibrację.
 
-"Wierzcie mi, przyda się. Och, i będzie miło, jeśli przetestujecie sprzęt i dacie znać naszemu zespołowi badawczemu, jak sobie radzi na zewnątrz."
+“Przyda się wam. Ach, i jeśli to możliwe, wypróbujcie go i przekażcie naszemu zespołowi badawczemu, jak się sprawuje.”
 
-*Porażka:* W oka mgnieniu trzepot skrzydeł Ćmy Płomiennego Kwiatu pochłonął naukowców, nim Grzesznik zdążył zareagować.
+*Porażka:* Zanim Grzesznik zdążył się ruszyć, trzepot skrzydeł Ćmy Szkarłatnego Płomienia w mgnieniu oka pochłonął badaczy.
 
-...Po czym, powoli, Anomalia obróciła się ku nam.
+…A potem Anomalia powoli odwróciła się w naszą stronę.
 
 *Walka po porażce:*
 
@@ -2338,81 +2338,82 @@ przy trafieniu, przywraca HP równe (liczba Umiejętności Atrybutu Gniewu, któ
 
 **Wydarzenie · Skolopendra Porażająca** (sektor 7; ścieżka 2 z 3) — *Głębia Hohenheima*
 
-Po szkle jednostki izolacyjnej widzimy Skolopendrę Porażającą.
+Za szybą izolatki widać Skolopendrę Porażającą.  
+“Ach, akurat trwa eksperyment dotyczący zjawiska nieśmiertelności, które pojawia się u Skolopendry Porażającej tuż przed stłumieniem.”
 
-„Ah, pośrodku badania jest, jak Skolopendra Porażająca staje się efektywnie „nieśmiertelna” na krótką chwilę tuż przed stłumieniem.”
+“Tematem artykułu naszego zespołu jest poszukiwanie źródła, z którego da się pozyskać wydajny sprzęt do ładowania.”
 
-„Zobaczcie, praca naukowa naszego zespołu skupia się na odkrywaniu potencjalnych źródeł energii, pozwalających na wysoce wydajne sprzęty ładujące.”
+“Na pewno ją znacie, prawda? Nazwę E.G.O Gift pozyskiwanego z tej Anomalii.”
 
-„Wierzę, że wszyscy jesteście świadomi nazwy E.G.O Gift wydobywanego z tej Anomalii?”
+…Jak to było?
 
-... Co to było znowu?
+**Wybór 1:** Defibrylator bez Ograniczników
 
-**Wybór 1:** Bezlimitowy Defibrylator
+“Zgadza się! Nawet chwilowe przeładowanie zostaje bezpiecznie zachowane, a moc prawie nic nie traci! Prawda, że niezwykłe…”
 
-„Zgadza się! Ponadto bezpiecznie zatrzymują tymczasowe przeładowania, jest też praktycznie żadnej straty w wyjściu! To rzeczywiście najbardziej niezwykłe zjawisko...”
+Badacz, trajkocząc z wyraźną radością, wyjął coś z szafki za plecami.
 
-Badacz gawędził z radością szybkim tempem, po czym wyciągnął coś z szafki za nim.
+“Akurat ostatnio zmieniliśmy parametry ekstrakcji w nowy sposób. Wyszedł E.G.O Gift o nietypowej formie.”
 
-„Niedawno wdrożyliśmy nowy mechanizm kalibrowania Ekstrakcji—wyprodukował całkiem niezwykłą formę E.G.O Gift.”
+“Może wypróbujecie? Jeśli to nie kłopot, chętnie posłuchamy też, jak się go używa…”
 
-„Może bylibyście gotowi wypróbować go? Och, docenilibyśmy też jakiekolwiek uwagi o jego działaniu...”
+**Wybór 2:** Służbowa Bateria Awaryjna
 
-**Wybór 2:** Bateria Niestandardowego Użytku
+“…”
 
-„.......”
+“Myślałem, że korzystacie z niej tak często, że będziecie pamiętać.”
 
-„Sądziłem, że będziecie je pamiętać. Znaczy, korzystaliście z niego całkiem często...”
+“Chyba przydałoby się wam trochę więcej obserwacji.”
 
-„Chyba potrzebujecie więcej sesji obserwacyjnych.”
+Badacz westchnął ciężko, jakby się rozczarował, i odszedł.
 
-Z długim, rozczarowanym westchnieniem badacz oddalił się od nas.
+**Wydarzenie · Ucieczka Wróżkowej Latarni** (sektor 7; ścieżka 3 z 3) — *Głębia Hohenheima*
 
-**Wydarzenie · Faelantern — Naruszenie Izolacji** (sektor 7; ścieżka 3 z 3) — *Głębia Hohenheima*
+Gdzieś migocze falujący, fluorescencyjny blask.
 
-Fluorescencyjny, bijący odcień turkusowej barwy tańczy i faluje gdzieś w dół korytarza.
+Nagle czuję, że coś mnie przyciąga, jakbym koniecznie musiał iść w stronę tego światła.
 
-Niewytłumaczalny impuls, by iść ku światłu, pogrąża nas.
+Dopiero gdy zobaczyłem badaczy, którzy biegli tam jak zahipnotyzowani, z trudem zrozumiałem, że to przynęta Anomalii.
 
-Lecz patrząc na badaczy rwących się ku niemu, jakby pociągnęła ich nieodparta przynęta, staje się jasne, że to dzieło Anomalii.
+Zatrzymać ich i pomóc w tłumieniu? Czy obejść pułapkę, która może czaić się nie wiadomo gdzie?
 
-Czy powstrzymamy badaczy i pomożemy stłumić Anomalię, czy ominiemy, co może być pułapką przed nami, i ruszymy dalej?
+**Wybór 1:** Pomóc w tłumieniu.
 
-**Wybór 1:** Przyłączamy się do tłumienia.
+*Dalej: Ucieczka Wróżkowej Latarni (ciąg dalszy poniżej).*
 
-*Dalej: Faelantern — Naruszenie Izolacji (ciąg dalszy poniżej).*
+**Wybór 2:** Ominąć.
 
-**Wybór 2:** Unikamy pułapki.
+Skoro wabi światłem, to musi być Anomalia zwana Wróżkową Latarnią.
 
-Anomalia, która wabi swą ofiarę światłem... może to oznaczać tylko Faelantern.
+Jeśli nie ustalimy, gdzie dokładnie jest, będzie groźna także dla nas.
 
-Próbowanie skonfrontowania z nią bez jasnego poczucia, gdzie się czai, byłoby niebezpiecznym zakładem.
+Może lepiej omijać to miejsce i oszczędzić siły.
 
-Lepiej ominąć to miejsce i zachować naszą siłę bojową nienaruszoną.
+…Pospieszmy się w swoją drogę.
 
-... Naglimy kroku i ruszajmy dalej.
+**Ucieczka Wróżkowej Latarni — ciąg dalszy** *(po wyborze „Pomóc w tłumieniu.”)*
 
-**Faelantern — Naruszenie Izolacji — ciąg dalszy** *(po wyborze „Przyłączamy się do tłumienia.”)*
+*Wybór:* Który Grzesznik wystąpi?
 
-*Wybór:* Kto wyjdzie naprzód?
+*Sukces:* Grzesznik powinien zdołać ocucić zauroczonych, odnaleźć zbiegłą Anomalię i bezpiecznie ją stłumić.
 
-*Sukces:* Grzesznik powinien być bardziej niż zdolny przywrócić zaczarowanym zmysły i bezpiecznie wyśledzić uciekinierkę, by ją stłumić.
+“Uff… To przecież nie pierwsza jej ucieczka. Znamy wszystkie dane, a i tak dajemy się tak podejść.”
 
-"*westchnienie* To nie pierwszy raz, gdy ta istota narusza izolację — mamy wszystkie dane, a jednak tu jesteśmy."
+Na szczęście udało się stłumić Wróżkową Latarnię bez żadnych strat.
 
-"Wielu z nas skończyłoby ciężko rannych, gdybyście nie wkroczyli. Jesteśmy wdzięczni za pomoc, naprawdę."
+“Gdyby nie wasza pomoc, sporo osób by ucierpiało. Dziękujemy.”
 
-Naukowcy przekazali nam sprzęt E.G.O, który wciąż był testowany, nazywając go "małym znakiem wdzięczności".
+Mówiąc, że to tylko drobny wyraz wdzięczności, wręczyli nam sprzęt E.G.O, który wciąż przechodzi próbną kalibrację.
 
-"Wierzcie mi, przyda się. Och, i będzie miło, jeśli przetestujecie sprzęt i dacie znać naszemu zespołowi badawczemu, jak sobie radzi na zewnątrz."
+“Przyda się wam. Ach, i jeśli to możliwe, wypróbujcie go i przekażcie naszemu zespołowi badawczemu, jak się sprawuje.”
 
-*Porażka:* Grzesznik próbował otrząsnąć naukowców, lecz czar był zbyt silny — nie chcieli dojść do siebie.
+*Porażka:* Grzesznik ze wszystkich sił próbował ocucić badaczy, ale urok był chyba zbyt silny, bo nie odzyskali przytomności.
 
-Może błądzenie korytarzami bez założenia odpowiedniego sprzętu E.G.O doprowadziło ich do tego nieszczęsnego losu...
+Może problem polegał na tym, że chodzili po korytarzach bez porządnie założonego sprzętu E.G.O…
 
-W końcu nie mogliśmy zrobić nic innego, niż patrzeć, jak Faelantern rzeźbi naukowców, zbyt zaczarowanych, by pomyśleć o ucieczce.
+W końcu mogliśmy tylko patrzeć, jak Wróżkowa Latarnia wybija ich do nogi.
 
-...Przynajmniej osaczyliśmy Anomalię. Stłumienie jej będzie najmniejszym, co możemy uczynić ku ich pamięci.
+…Wiemy już, gdzie jest. Stłumienie tej Anomalii będzie dla nich choć skromnym hołdem.
 
 *Walka po porażce:*
 
@@ -2506,169 +2507,168 @@ wszystkie Buffy i Debuffy wygasają, gdy Korpus ponownie się ukryje
 
 *Opis przy wcześniejszym spotkaniu: Peccatulum Pigritiae, Peccatulum Pigritiae?, Peccatulum Superbiae, Peccatulum Superbiae?.*
 
-**Wydarzenie · Przyjmij i prowadź badania.** (sektor 9; ścieżka 1 z 2) — *Głębia Hohenheima*
+**Wydarzenie · Zgodzić się na badanie.** (sektor 9; ścieżka 1 z 2) — *Głębia Hohenheima*
 
-Na końcu tego korytarza grupa badaczy prowadzi dyskusję przed nienaturalnie ciemnym miejscem.
+W długim korytarzu, przed pogrążonym w ciemności miejscem, rozmawiają badacze.
 
-Spostrzegłszy naszą obecność, ich twarze jaśnieją, gdy podchodzą do nas.
+Na nasz widok podchodzą, wyraźnie ucieszeni.
 
-„Bądźcie łaskawi, zbadacie dla nas ten teren przed nami?”
+“Hej, wy. Moglibyście zbadać, co jest dalej?”
 
-„Pomożemy z najlepszych naszych zdolności, jeżeli zaakceptujecie.”
+“Jeśli się zgodzicie… pomożemy wam, jak tylko zdołamy.”
 
-**Wybór 1:** Przyjmij i prowadź badania.
+**Wybór 1:** Zgodzić się na badanie.
 
-*Dalej: Przyjmij i prowadź badania. (ciąg dalszy poniżej).*
+*Dalej: Zgodzić się na badanie. (ciąg dalszy poniżej).*
 
 **Wybór 2:** Odmówić.
 
-„Dobrze, jeśli nie chcecie, to nic.”
+“No cóż, jak nie, to nie.”
 
-„To my nie jesteśmy tymi, którzy tracą okazję do dobrego interesu.”
+“Skoro chcecie przepuścić dobrą okazję, nie ma powodu was zatrzymywać.”
 
-Badacze wszyscy odwrócili się bez chwili wahania.
+Badacze bez żalu odwrócili się plecami.
 
-**Przyjmij i prowadź badania. — ciąg dalszy** *(po wyborze „Przyjmij i prowadź badania.”)*
+**Zgodzić się na badanie. — ciąg dalszy** *(po wyborze „Zgodzić się na badanie.”)*
 
-*Wybór:* Kto przyjmie?
+*Wybór:* Który Grzesznik się zgodzi?
 
-*Sukces:* "Lubię widzieć należny zapał. Tak... Podoba mi się wasza postawa. Weźcie to ze sobą."
+*Sukces:* “Proszę, jaka ochocza zgoda. Cóż… przy takim zapale możecie to zabrać.”
 
-"Przyda się w waszych badaniach."
+“Przyda się w dalszych badaniach.”
 
-Po wręczeniu nam sprzętu kilkoro naukowców podeszło do Grzeszników i zaczęło ich przeglądać.
+Gdy odebraliśmy sprzęt, kilku badaczy obstąpiło Grzeszników i zaczęło ich badać.
 
-Gdy krótki czas minął, Grzesznicy wrócili do pełni formy.
+Po krótkiej chwili Grzesznicy wrócili do najlepszej formy.
 
-*Porażka:* "Chyba spróbujcie udawać choć trochę zapału, co?"
+*Porażka:* “Nie za bardzo okazujecie, jak bardzo nie chcecie iść?”
 
-"Cóż, przynajmniej doprowadzimy was do pełni sił. Nie krzywiącie się tak."
+“No cóż. Doprowadzimy was do najlepszej formy, więc nie róbcie takich min.”
 
-Kilkoro naukowców podeszło do Grzeszników i zaczęło ich przeglądać.
+Kilku badaczy obstąpiło Grzeszników i zaczęło ich badać.
 
-Gdy krótki czas minął, Grzesznicy wrócili do pełni formy.
+Po krótkiej chwili Grzesznicy wrócili do najlepszej formy.
 
-**Wydarzenie · Rozglądaj się uważnie.** (sektor 9; ścieżka 2 z 2) — *Głębia Hohenheima*
+**Wydarzenie · Uważnie się rozejrzeć.** (sektor 9; ścieżka 2 z 2) — *Głębia Hohenheima*
 
-Kilka nieuporządkowanych, rozpaczliwych liter wykrojonych jest w ścianie nożami.
+Na ścianie kłębią się napisy wyryte nożem.
 
-Praktycznie czuję czyste przerażenie i desperację ich autorów z dzikich liter.
+Nabazgrane, pogmatwane litery bez reszty zdradzają desperację tego, kto je wyrył.
 
-Przy bliższym przypatrzeniu głębokie znaki opowiadają opowieść napisaną w przerażeniu.
+Gdy przyglądam się z bliska, widzę, że w głębokie rysy wsiąkły słowa drżące ze strachu.
 
-'Szturmuja nas potwory slysze ich oddech zblizaja sie i zaraz nas wszystkich zabija'
+‘Nadchodzą słychać potwory ich oddech jest coraz bliżej zaraz nas zabiją’
 
-'Ratujcie prosze kogokolwiek cokolwiek ratujcie nie chce umrzec'
+‘Ratunku ratunku błagam niech ktoś mnie ratuje nie chcę umierać’
 
-'Strach pędzi ludzi do szaleństwa. Potwory są blisko, czuję dudnienie ich kroków. Właśnie nadchodzą…'
+‘Ludzie wariują ze strachu. Potwory są tuż-tuż. Pewnie zaraz…’
 
-Pośrodku widać niedokończone zdania.
+Tu i ówdzie widać niedokończone napisy.
 
-Śmierć wykroiła głębokie znaki pomiędzy nimi.
+Ślady kogoś, kto uciekł, nie zdążywszy dopisać, przesiąkły śmiercią.
 
 **Wybór 1:** Zignorować.
 
-Z rozglądania się w tym miejscu nic dobrego nie może wyniknąć. To nie będzie dobre dla Grzeszników.
+Dłuższy pobyt w takim miejscu źle wpłynie na Grzeszników.
 
-Postanowiliśmy szybko oddalić się od tego miejsca.
+Postanowiliśmy nie przyglądać się i szybko przejść dalej.
 
-**Wybór 2:** Rozglądamy się trochę dłużej.
+**Wybór 2:** Rozejrzeć się jeszcze trochę.
 
-*Dalej: Rozglądaj się uważnie. (ciąg dalszy poniżej).*
+*Dalej: Uważnie się rozejrzeć. (ciąg dalszy poniżej).*
 
-**Rozglądaj się uważnie. — ciąg dalszy** *(po wyborze „Rozglądamy się trochę dłużej.”)*
+**Uważnie się rozejrzeć. — ciąg dalszy** *(po wyborze „Rozejrzeć się jeszcze trochę.”)*
 
-*Wybór:* Komu zlecić poszukiwania?
+*Wybór:* Komu zlecić przeszukanie?
 
-*Sukces:* Spostrzegłszy coś, Grzesznik wskazał miejsce na ścianie.
+*Sukces:* Grzesznik chyba coś znalazł, bo wskazał fragment ściany.
 
-W szczelinie między niezliczonymi naskrobanymi literami, gdy ostrożnie wsuwam tam rękę...
+W szczelinie między niezliczonymi literami… gdy ostrożnie wsunąć tam rękę…
 
-Na czubku palców czuję kartę, którą ktoś chyba tam schował.
+palce natrafiają na kartę, którą ktoś chyba schował.
 
-Przyda się może później.
+Pewnie do czegoś się przyda.
 
-*Porażka:* Spostrzegłszy coś, Grzesznik wskazał miejsce na ścianie.
+*Porażka:* Grzesznik chyba coś znalazł, bo wskazał fragment ściany.
 
-W szczelinie między niezliczonymi naskrobanymi literami, gdy ostrożnie wsuwam tam rękę...
+W szczelinie między niezliczonymi literami… gdy ostrożnie wsunąć tam rękę…
 
-Na czubku palców czuję leczone ampułki poplamione krwią.
+palce natrafiają na zakrwawioną ampułkę leczniczą.
 
-Czy może toczyli się o nią spory?
+Czyżby ktoś się o nią bił?
 
 Wokół ampułki pełno śladów rozpaczy i śmierci.
 
-Użyliśmy ampułki i odeszliśmy, lecz miny Grzeszników nie wyglądają wcale najlepiej.
+Użyliśmy ampułki i ruszyliśmy dalej, ale Grzesznicy mają nietęgie miny.
 
-**Wydarzenie · Rozwinięcie po wyborze** (sektor 10) — *Głębia Hohenheima*
+**Wydarzenie · Po wyborze przy napisach** (sektor 10) — *Głębia Hohenheima*
 
-„Zobaczmy, co to powiada... „Wstęp Zabroniony”...?”
+“Tu jest… napisane ‘Wstęp wzbroniony’?”
 
-Właśnie minęliśmy ścianę wykrojoną nieuporządkowanymi, rozpaczliwymi literami, gdy kolejne drzwi ukazały się nam.
+Minęliśmy ścianę z chaotycznie wyrytymi napisami, a teraz trafiliśmy na kolejne drzwi.
 
-Drzwi były pokryte wgnieceniami, jakby coś masywnego wielokrotnie taranowało je brutalną siłą.
+Były powyginane na wszystkie strony, jakby coś ciężkiego z impetem w nie uderzyło.
 
-„Nadal... sądzicie, że moglibyśmy po prostu sforsować je siłą?”
+“W takim stanie… chyba damy radę siłą?”
 
-„Nie, prąd wciąż płynie przez nie. Byłoby roztropniej otworzyć je właściwym środkiem i ustrzec się konsekwencji nieczułego obchodzenia.”
+“Nie, wciąż płynie przez nie prąd. Jeśli się da, lepiej otworzyć je jak należy, by nie ściągnąć na siebie przykrych następstw.”
 
-Panel czytnika kart przylega obok zdewastowanych drzwi.
+Obok powyginanych drzwi chyba wisi czytnik kart.
 
 Co robimy?
 
-**Wybór 1:** Otwieramy drzwi Kartą Autoryzacji Operacji. Wybór odblokowany z 'Kartą Autoryzacji Operacji'
+**Wybór 1:** Otworzyć drzwi Kartą Zatwierdzenia Operacji. Dostępne, gdy masz E.G.O Gift “Karta Zatwierdzenia Operacji”
 
-Metaliczny zgrzyt forsowania pokruszonych drzwi drapał nasze uszy, lecz ostatecznie wysiłek się opłacił.
+Drzwi były powyginane, więc otwierały się z dość głośnym zgrzytem, ale w końcu ustąpiły.  
+W środku wszędzie widniały zaschnięte plamy krwi i ślady rozpaczliwej walki.
 
-Co nas przywitało, to widok pokoju pokrytego warstwami krwi, obsypanego kawałkami i śladami rozpaczliwej walki.
+“…Zda się, że to identyfikator pracowniczy.”
 
-„... To zdaje się być karta pracownika.”
+Przyjrzałem się małej plastikowej karcie, którą przyniósł mi Grzesznik.
 
-Przyjrzałem się małej plastikowej karcie, którą przyniósł Grzesznik.
+Krew zaschła na niej tak grubą warstwą, że nie dało się jej zetrzeć; nie sposób było rozpoznać ani twarzy, ani nazwiska.
 
-Krew obeschła na karcie w takich grubych warstwach, że nie mogłem odczytać ani twarzy, ani imienia na niej wyrysowanego.
+…Na razie lepiej ją zatrzymać.
 
-... Może najlepiej będzie przytrzymać ją sobie na razie.
+**Wybór 2:** Wyważyć drzwi.
 
-**Wybór 2:** Forsujemy drzwi siłą.
+*Dalej: Po wyborze przy napisach (ciąg dalszy poniżej).*
 
-*Dalej: Rozwinięcie po wyborze (ciąg dalszy poniżej).*
+**Wybór 3:** Przejść obok.
 
-**Wybór 3:** Omijamy.
+Ślady czyjejś próby wdarcia się siłą tam, gdzie napisano, żeby nie wchodzić.
 
-Są ślady kogoś—lub *czegoś*—forsującego wejście do miejsca, które wyraźnie ostrzegało „Wstęp Zabroniony”.
+Szczelina jest za mała, by przecisnął się przez nią człowiek, ale zwierzę wielkości małego psa czy ptaka spokojnie by się zmieściło.
 
-Szczelina jest dalece za mała dla człowieka, by mógł się przez nią przeczołgać, lecz mały pies czy ptak zdołałby wślizgnąć się w nią z łatwością.
+A jeśli to była Anomalia…
 
-A jeśli to, co weszło przez tę szczelinę, jest Anomalią...
+W środku najpewniej jest coś, czego wolę sobie nie wyobrażać.
 
-Wtedy to, co czeka w środku, jest prawdopodobnie widokiem, którego nie życzylibyśmy sobie zobaczyć ani choć wyobrazić w głowie.
+Najlepszym sposobem, by ograniczyć straty, będzie teraz przejść obok.
 
-Idąc dalej jest teraz najbezpieczniejszym wyborem.
+**Po wyborze przy napisach — ciąg dalszy** *(po wyborze „Wyważyć drzwi.”)*
 
-**Rozwinięcie po wyborze — ciąg dalszy** *(po wyborze „Forsujemy drzwi siłą.”)*
+*Wybór:* Który Grzesznik wystąpi?
 
-*Wybór:* Kto wyjdzie naprzód?
+*Sukces:* Nie było łatwo, ale w końcu dzięki staraniom Grzesznika udało się wyważyć drzwi.
 
-*Sukces:* Nie było to łatwe, lecz w końcu Grzesznik zdołał rozchylić drzwi.
+W środku wszędzie widniały zaschnięte plamy krwi i ślady rozpaczliwej walki.
 
-A w środku rozsypane były zeschnięte ślady krwi i ślady rozpaczliwej walki.
+“…Zda się, że to identyfikator pracowniczy.”
 
-"...To chyba identyfikator pracownika."
+Przyjrzałem się małej plastikowej karcie, którą przyniósł mi Grzesznik.
 
-Przyjrzałem się małej plastikowej karcie, którą przyniósł Grzesznik.
+Krew zaschła na niej tak grubą warstwą, że nie dało się jej zetrzeć; nie sposób było rozpoznać ani twarzy, ani nazwiska.
 
-Krew zaschła na karcie tak grubymi warstwami, że nie dało się odczytać ani twarzy, ani imienia.
+…Na razie lepiej ją zatrzymać.
 
-...Chyba najlepiej będzie ją na razie zatrzymać.
+*Porażka:* “Myślałem, że się otworzą…”
 
-*Porażka:* "Myślałem, że się otworzy..."
+Grzesznik mocuje się z nimi od dłuższego czasu, ale drzwi ani drgną.
 
-Grzesznik usiłował przez całkiem długo, lecz drzwi nie dawały oznak ruchu.
+Nagle przyszło mi do głowy, że tracimy za dużo czasu na przeszukiwanie miejsca, o którym nawet nie wiemy, co kryje.
 
-W pewnym momencie pojąłem, że marnujemy zbyt wiele czasu, forsując drzwi, nawet nie wiedząc, co może czekać w środku.
-
-...W końcu poklepałem Grzesznika po plecach dla otuchy i zdecydowałem, że ruszamy dalej.
+…Poklepałem Grzesznika, któremu nie udało się otworzyć drzwi, i postanowiłem ruszyć dalej.
 
 **Spotkanie 8 · Walka z bossem** (sektor 11) — *Głębia Hohenheima*
 
@@ -2698,293 +2698,293 @@ W pewnym momencie pojąłem, że marnujemy zbyt wiele czasu, forsując drzwi, na
 
 **Punkt wyboru 1**
 
-„Co cię trapi, Kierowniku? Twoje wysiłki tłumienia płyną gładko.”
+“Tłumienie idzie wyjątkowo gładko, a jednak coś cię gryzie?”
 
-„Mm. Jest dokładnie tak, jak widziałeś, Kierowniku, z wyjątkiem kilku ocenzurowanych fragmentów. Nie ukrywałem przed tobą niczego.”
+“Hm. Kierowniku, wszystko jest dokładnie tak, jak widziałeś. Wprowadziłem drobną cenzurę, ale pokazałem ci wszystko, niczego nie ukrywając.”
 
-„Nie wierzę, bym popełnił cokolwiek złego, uciekając z tamtego miejsca w pojedynkę, pozostawiając resztę, by je tam pogrzebano.”
+“Nie uważam, by porzucenie pracowników i wyjście stamtąd w pojedynkę było złe.”
 
-„Ach, oczywiście. Może to być naganne ze stanowiska moralnego. Lecz po co ktokolwiek miałby na to patrzeć z tej perspektywy, Kierowniku?”
+“Ach, oczywiście zdaję sobie sprawę, że w sensie etycznym mogło być złe. Ale Kierowniku, czyż sam nie wiesz…”
 
-„Zwłaszcza kiedy doskonale wiesz, że w Mieście taka perspektywa jest całkowicie nieistotna i bezwartościowa.”
+“jak jałowe i złudne jest takie spojrzenie w tym Mieście?”
 
-Czuję jego wzrok na sobie.
+Czuję na sobie wzrok Hohenheima.
 
-Jak powiedział, tłumienie przebiega dobrze. Lecz to czuje się źle—że nie powinno tak się kończyć.
+Jak sam powiedział, tłumienie idzie gładko, ale przeczucie mówi mi, że nie może się tak skończyć.
 
-Co mu powiedzieć?
+Co powinienem powiedzieć?
 
-Czego Hohenheim chce przed nami ukryć?
+Co takiego Hohenheim chce przed nami ukryć?
 
-**Wybór 1:** A gdybyś jednak *czuł*, że zrobiłeś coś złego?
-
-Faust przekazała moje słowa Hohenheimowi.
-
-„Widzę, jak mogłeś dojść do tego wniosku.”
-
-„Lecz się mylisz.”
-
-„Już wiele nad tamtą sprawą się zastanawiałem i dawno temu definitywnie stwierdziłem, że rzeczywiście nie zrobiłem nic złego.”
-
-„Powiem to z góry: jestem rzadkim gatunkiem badacza, który nienawidzi badania prawdopodobieństwa i statystyki.”
-
-„Ja, Hohenheim, nie jestem kimś, kto czyniłby nieracjonalne sugestie, jak losowanie, któremu przypadnie przetrwanie. Nie jestem też kimś, kto brałby udział w barbarzyńskich zawodach siły, by przeżyć.”
-
-„Rzeczywiście, nie było innego wyjścia.”
-
-„Moją jedyną opcją było przyjść z argumentem, który ostatecznie był próżny wobec naglącej potrzeby przetrwania—argumentować za swoim przetrwaniem na podstawie tego, że byłem z nas wszystkich najbardziej użyteczny.”
-
-„Lecz... oni wszyscy podjęli za mnie całkiem obiektywną decyzję. Przezwyciężyli swe bazowe pragnienia zwykłego przetrwania i podjęli myślącą o przyszłości decyzję.”
-
-„Więc nie. Nie mam powodów, by wierzyć, że zrobiłem coś złego.”
-
-„... To nie powinno być złe.”
-
-'Nie zrobiłem nic złego. To nie jest grzech.'
-
-Nawet gdy Hohenheim bronił się, zdawało się, jakby jakieś poczucie odpowiedzialności ciągnęło go w dół.
-
-Zwłaszcza te ostatnie słowa... Z ledwością czułem jego zwykłą aurę pewności siebie.
-
-**Wybór 2:** Chyba uciekasz przed czymś.
+**Wybór 1:** Tak naprawdę uważasz, że to było złe, prawda?
 
 Faust przekazała moje słowa Hohenheimowi.
 
-„Ucieczka? Ciekawe spostrzeżenie.”
+“Rozumiem, skąd wzięła się ta uwaga.”
 
-„Lecz na to, pozwól, że zareaguję. Mój wybór nie był ucieczką. Zaprzeczanie i unikanie tego, co się stało, to zbyt patologiczny wybór, czyż nie?”
+“A jednak nie.”
 
-„Bardzo dobrze wiem, że jedynym sposobem na rozwiązanie problemu jest stawienie mu czoła.”
+“Wiele już się nad tym zastanawiałem i dawno temu doszedłem do ostatecznego przekonania, że nie było to złe.”
 
-„Co jest kolejnym aspektem mojej osoby, który odróżnia mnie od zwykłego człowieka.”
+“Zaznaczę od razu, że jak na badacza wyjątkowo nie znoszę rachunku prawdopodobieństwa i statystyki.”
 
-„Kiedy pojawia się problem, albo, w bardzo rzadkich przypadkach, gdy znajdę się w turbulencjach natury emocjonalnej... najpierw próbuję ustalić logiczne wyjaśnienie.”
+“Zaproponować tam irracjonalne losowanie albo barbarzyńską walkę na siłę… to nie są metody, które przyszłyby do głowy istocie zwanej Hohenheimem.”
 
-„Rekonstruję to, co spostrzeżone, i reguluję emocje. Okazywanie furii i gniewu to zwykłe marnotrawstwo zasobów.”
+“Tak, żadna metoda nie przychodziła mi do głowy.”
 
-„... Lecz muszę coś przyznać. Teraz, gdy przeprowadziłem pewien poziom zimnej introspekcji...”
+“Mogłem jedynie powołać się na swoją przydatność na zewnątrz… argument bez znaczenia wobec woli przetrwania.”
 
-„... przyznam, że nie było to całkiem dojrzałe z mojej strony—cenzurować tak dużo mojej Głębi.”
+“Ale… oni dokonali obiektywnej oceny. Ponad pragnienie przeżycia przedłożyli wartość przyszłości.”
 
-„Oczywiście, nie znaczy to, że zamierzam teraz usunąć ocenzurowane wspomnienia. Moje ego nie jest tak kruche, by wstrząsnęło nim kilka słów.”
+“Dlatego nie uważam, że to było złe.”
 
-Nie zrozumiałem naprawdę większości tego, o czym mówił Hohenheim, lecz...
+“To nie… może być złe.”
 
-... nie mogę otrząsnąć się z myśli, że wszystko, co mówił, było po prostu wysiłkiem, by zdystansować się od własnych emocji.
+Nie zrobiłem nic złego. To nie jest grzech.
 
-**Wybór 3:** W tamtej opowieści jest druga strona.
+Choć Hohenheim tak mówił, wyglądał, jakby nie potrafił zrzucić z siebie ciężaru jakiejś odpowiedzialności.
+
+Zwłaszcza w ostatnich słowach… pewność, którą zwykle czuć w jego charakterystycznym tonie, jakby wyraźnie osłabła.
+
+**Wybór 2:** Wygląda, jakbyś przed czymś uciekał.
 
 Faust przekazała moje słowa Hohenheimowi.
 
-„Druga strona mej opowieści, mówisz? Rzeczywiście, rzeczywiście. To całkiem możliwe.”
+“Ucieczka? Interesująca uwaga.”
 
-„Masz rację. Ta „druga strona” to to, co często ginie w procesie obsesyjnego rozmyślania nad pozornymi konceptami, jak Głębia i serce.”
+“Pozwól jednak, że zaoponuję: to, co wybrałem, nie było ucieczką. Zaprzeczanie temu, co się wydarzyło, i unikanie tego byłoby wyborem nazbyt patologicznym, nie sądzisz?”
 
-„Mówiąc z punktu widzenia konsekwencji, perspektywa zapewniana przez pamięć jest z natury wąska.”
+“Mam świadomość, że problemu, któremu nie stawi się czoła, nie da się rozwiązać.”
 
-„Nawet w Głębi—najgłębszej części czyjegoś serca, gdzie wielu wierzy, że leży nic poza empiryczną, absolutną prawdą—nadal jesteśmy zdolni kłamać. Fascynujące, czyż nie?”
+“Już samo to pozwala uznać, że przewyższam przeciętnych ludzi.”
 
-„Mianują to „błędem metapoznania”. Niektórzy mianują to również „nieświadomym uprzedzeniem”.”
+“Kiedy pojawia się problem albo kiedy, z rzadka, chwieją mną emocje… staram się wyjaśnić to logicznie.”
 
-„... Widzę. Twierdzisz, że opowieść, którą ci pokazałem, była po prostu fabrykacją.”
+“Przebudowuję to, co postrzegłem, i reguluję emocje. Sama złość to przecież marnotrawstwo, czyż nie?”
 
-„... Rzeczywiście, nie podzieliłem się żadnymi perspektywami moich pracowników. Lecz i tak nie ma sposobu, by zweryfikować je. Czyż nie jest oczywiste, dlaczego?”
+“…Ale owszem. Wysłuchawszy cię i chłodno to przemyślawszy… muszę przyznać…”
 
-„Wszyscy oni pogrzebani są pod ziemią. Odebrano im nawet ostatnie słowa.”
+“że cała ta cenzura w moich wyobrażeniach nie była zbyt dojrzała.”
 
-... Zdołałem w końcu, przynajmniej w jakimś stopniu, zrozumieć, co Vergilius i Don Quixote mówili mi.
+“Rzecz jasna nie mam najmniejszego zamiaru jej znosić. Moja jaźń nie jest tak krucha, by zachwiało nią kilka twoich słów.”
 
-Choć w jego Zniekształconej formie nie zostało nic, co mianowalibyśmy ludzką „twarz”...
+Większości z tego, co mówił Hohenheim, nie zrozumiałem, ale…
 
-... zdaje się, że dostrzegłem chwilkę samotności w wyrazie twarzy Hohenheima.
+nie mogę się pozbyć wrażenia, że wszystko, co wyjaśnia, to tylko próba odgrodzenia się od własnych uczuć.
+
+**Wybór 3:** Przeszłość, którą mi pokazałeś, ma drugie dno.
+
+Faust przekazała moje słowa Hohenheimowi.
+
+“Drugie dno. Trafna uwaga.”
+
+“Masz rację. To istota rzeczy, o której łatwo zapomnieć, gdy człowiek daje się powodować tak z pozoru efektownym pojęciom jak wyobrażenia czy najskrytsze myśli.”
+
+“W gruncie rzeczy pamięć zawsze ma ograniczoną perspektywę.”
+
+“Nawet w głębi serca, gdzie ponoć istnieje wyłącznie prawda absolutna, w tych wyobrażeniach… człowiek potrafi kłamać. Czyż to nie zdumiewające?”
+
+“Nazywa się to błędem metapoznawczym. Albo czasem nieświadomym uprzedzeniem.”
+
+“…Widzę, że chcesz powiedzieć, iż scena, którą ci pokazałem, to tylko zniekształcona opowieść, którą sobie wymyśliłem.”
+
+“…Owszem, nie ma tu perspektywy pracowników. Nie da się jej też sprawdzić. Czyż to nie oczywiste?”
+
+“Wszyscy leżą pogrzebani w ziemi i nie wydobędą z siebie ani słowa.”
+
+Wysłuchawszy Hohenheima do końca, choć trochę zrozumiałem to, co mówili mi Vergilius i Don Quixote.
+
+Choć to postać Zniekształcenia, w której nie ostało się nic z ludzkiej twarzy…
+
+nie wiedzieć czemu pomyślałem, że wyraz twarzy Hohenheima jest bezgranicznie samotny.
 
 **Punkt wyboru 2**
 
-„Zdaje się, że jest coś jeszcze, co chciałbyś mi powiedzieć.”
+“Widzę, że masz mi jeszcze coś do powiedzenia.”
 
-„Dobrze, pytaj śmiało. Jestem przygotowany odpowiedzieć na każde z twoich pytań.”
+“Mów śmiało. O cokolwiek zapytasz, jestem gotów odpowiedzieć.”
 
-Czuję wzrok Hohenheima, przywierający do mnie.
+Czuję na sobie wzrok Hohenheima.
 
 Co powiedzieć tym razem?
 
-Czego Hohenheim chce przed nami ukryć?
+Co takiego Hohenheim chce przed nami ukryć?
 
-**Wybór 1:** A gdybyś jednak *czuł*, że zrobiłeś coś złego?
-
-Faust przekazała moje słowa Hohenheimowi.
-
-„Widzę, jak mogłeś dojść do tego wniosku.”
-
-„Lecz się mylisz.”
-
-„Już wiele nad tamtą sprawą się zastanawiałem i dawno temu definitywnie stwierdziłem, że rzeczywiście nie zrobiłem nic złego.”
-
-„Powiem to z góry: jestem rzadkim gatunkiem badacza, który nienawidzi badania prawdopodobieństwa i statystyki.”
-
-„Ja, Hohenheim, nie jestem kimś, kto czyniłby nieracjonalne sugestie, jak losowanie, któremu przypadnie przetrwanie. Nie jestem też kimś, kto brałby udział w barbarzyńskich zawodach siły, by przeżyć.”
-
-„Rzeczywiście, nie było innego wyjścia.”
-
-„Moją jedyną opcją było przyjść z argumentem, który ostatecznie był próżny wobec naglącej potrzeby przetrwania—argumentować za swoim przetrwaniem na podstawie tego, że byłem z nas wszystkich najbardziej użyteczny.”
-
-„Lecz... oni wszyscy podjęli za mnie całkiem obiektywną decyzję. Przezwyciężyli swe bazowe pragnienia zwykłego przetrwania i podjęli myślącą o przyszłości decyzję.”
-
-„Więc nie. Nie mam powodów, by wierzyć, że zrobiłem coś złego.”
-
-„... To nie powinno być złe.”
-
-'Nie zrobiłem nic złego. To nie jest grzech.'
-
-Nawet gdy Hohenheim bronił się, zdawało się, jakby jakieś poczucie odpowiedzialności ciągnęło go w dół.
-
-Zwłaszcza te ostatnie słowa... Z ledwością czułem jego zwykłą aurę pewności siebie.
-
-**Wybór 2:** Chyba uciekasz przed czymś.
+**Wybór 1:** Tak naprawdę uważasz, że to było złe, prawda?
 
 Faust przekazała moje słowa Hohenheimowi.
 
-„Ucieczka? Ciekawe spostrzeżenie.”
+“Rozumiem, skąd wzięła się ta uwaga.”
 
-„Lecz na to, pozwól, że zareaguję. Mój wybór nie był ucieczką. Zaprzeczanie i unikanie tego, co się stało, to zbyt patologiczny wybór, czyż nie?”
+“A jednak nie.”
 
-„Bardzo dobrze wiem, że jedynym sposobem na rozwiązanie problemu jest stawienie mu czoła.”
+“Wiele już się nad tym zastanawiałem i dawno temu doszedłem do ostatecznego przekonania, że nie było to złe.”
 
-„Co jest kolejnym aspektem mojej osoby, który odróżnia mnie od zwykłego człowieka.”
+“Zaznaczę od razu, że jak na badacza wyjątkowo nie znoszę rachunku prawdopodobieństwa i statystyki.”
 
-„Kiedy pojawia się problem, albo, w bardzo rzadkich przypadkach, gdy znajdę się w turbulencjach natury emocjonalnej... najpierw próbuję ustalić logiczne wyjaśnienie.”
+“Zaproponować tam irracjonalne losowanie albo barbarzyńską walkę na siłę… to nie są metody, które przyszłyby do głowy istocie zwanej Hohenheimem.”
 
-„Rekonstruję to, co spostrzeżone, i reguluję emocje. Okazywanie furii i gniewu to zwykłe marnotrawstwo zasobów.”
+“Tak, żadna metoda nie przychodziła mi do głowy.”
 
-„... Lecz muszę coś przyznać. Teraz, gdy przeprowadziłem pewien poziom zimnej introspekcji...”
+“Mogłem jedynie powołać się na swoją przydatność na zewnątrz… argument bez znaczenia wobec woli przetrwania.”
 
-„... przyznam, że nie było to całkiem dojrzałe z mojej strony—cenzurować tak dużo mojej Głębi.”
+“Ale… oni dokonali obiektywnej oceny. Ponad pragnienie przeżycia przedłożyli wartość przyszłości.”
 
-„Oczywiście, nie znaczy to, że zamierzam teraz usunąć ocenzurowane wspomnienia. Moje ego nie jest tak kruche, by wstrząsnęło nim kilka słów.”
+“Dlatego nie uważam, że to było złe.”
 
-Nie zrozumiałem naprawdę większości tego, o czym mówił Hohenheim, lecz...
+“To nie… może być złe.”
 
-... nie mogę otrząsnąć się z myśli, że wszystko, co mówił, było po prostu wysiłkiem, by zdystansować się od własnych emocji.
+Nie zrobiłem nic złego. To nie jest grzech.
 
-**Wybór 3:** W tamtej opowieści jest druga strona.
+Choć Hohenheim tak mówił, wyglądał, jakby nie potrafił zrzucić z siebie ciężaru jakiejś odpowiedzialności.
+
+Zwłaszcza w ostatnich słowach… pewność, którą zwykle czuć w jego charakterystycznym tonie, jakby wyraźnie osłabła.
+
+**Wybór 2:** Wygląda, jakbyś przed czymś uciekał.
 
 Faust przekazała moje słowa Hohenheimowi.
 
-„Druga strona mej opowieści, mówisz? Rzeczywiście, rzeczywiście. To całkiem możliwe.”
+“Ucieczka? Interesująca uwaga.”
 
-„Masz rację. Ta „druga strona” to to, co często ginie w procesie obsesyjnego rozmyślania nad pozornymi konceptami, jak Głębia i serce.”
+“Pozwól jednak, że zaoponuję: to, co wybrałem, nie było ucieczką. Zaprzeczanie temu, co się wydarzyło, i unikanie tego byłoby wyborem nazbyt patologicznym, nie sądzisz?”
 
-„Mówiąc z punktu widzenia konsekwencji, perspektywa zapewniana przez pamięć jest z natury wąska.”
+“Mam świadomość, że problemu, któremu nie stawi się czoła, nie da się rozwiązać.”
 
-„Nawet w Głębi—najgłębszej części czyjegoś serca, gdzie wielu wierzy, że leży nic poza empiryczną, absolutną prawdą—nadal jesteśmy zdolni kłamać. Fascynujące, czyż nie?”
+“Już samo to pozwala uznać, że przewyższam przeciętnych ludzi.”
 
-„Mianują to „błędem metapoznania”. Niektórzy mianują to również „nieświadomym uprzedzeniem”.”
+“Kiedy pojawia się problem albo kiedy, z rzadka, chwieją mną emocje… staram się wyjaśnić to logicznie.”
 
-„... Widzę. Twierdzisz, że opowieść, którą ci pokazałem, była po prostu fabrykacją.”
+“Przebudowuję to, co postrzegłem, i reguluję emocje. Sama złość to przecież marnotrawstwo, czyż nie?”
 
-„... Rzeczywiście, nie podzieliłem się żadnymi perspektywami moich pracowników. Lecz i tak nie ma sposobu, by zweryfikować je. Czyż nie jest oczywiste, dlaczego?”
+“…Ale owszem. Wysłuchawszy cię i chłodno to przemyślawszy… muszę przyznać…”
 
-„Wszyscy oni pogrzebani są pod ziemią. Odebrano im nawet ostatnie słowa.”
+“że cała ta cenzura w moich wyobrażeniach nie była zbyt dojrzała.”
 
-... Zdołałem w końcu, przynajmniej w jakimś stopniu, zrozumieć, co Vergilius i Don Quixote mówili mi.
+“Rzecz jasna nie mam najmniejszego zamiaru jej znosić. Moja jaźń nie jest tak krucha, by zachwiało nią kilka twoich słów.”
 
-Choć w jego Zniekształconej formie nie zostało nic, co mianowalibyśmy ludzką „twarz”...
+Większości z tego, co mówił Hohenheim, nie zrozumiałem, ale…
 
-... zdaje się, że dostrzegłem chwilkę samotności w wyrazie twarzy Hohenheima.
+nie mogę się pozbyć wrażenia, że wszystko, co wyjaśnia, to tylko próba odgrodzenia się od własnych uczuć.
+
+**Wybór 3:** Przeszłość, którą mi pokazałeś, ma drugie dno.
+
+Faust przekazała moje słowa Hohenheimowi.
+
+“Drugie dno. Trafna uwaga.”
+
+“Masz rację. To istota rzeczy, o której łatwo zapomnieć, gdy człowiek daje się powodować tak z pozoru efektownym pojęciom jak wyobrażenia czy najskrytsze myśli.”
+
+“W gruncie rzeczy pamięć zawsze ma ograniczoną perspektywę.”
+
+“Nawet w głębi serca, gdzie ponoć istnieje wyłącznie prawda absolutna, w tych wyobrażeniach… człowiek potrafi kłamać. Czyż to nie zdumiewające?”
+
+“Nazywa się to błędem metapoznawczym. Albo czasem nieświadomym uprzedzeniem.”
+
+“…Widzę, że chcesz powiedzieć, iż scena, którą ci pokazałem, to tylko zniekształcona opowieść, którą sobie wymyśliłem.”
+
+“…Owszem, nie ma tu perspektywy pracowników. Nie da się jej też sprawdzić. Czyż to nie oczywiste?”
+
+“Wszyscy leżą pogrzebani w ziemi i nie wydobędą z siebie ani słowa.”
+
+Wysłuchawszy Hohenheima do końca, choć trochę zrozumiałem to, co mówili mi Vergilius i Don Quixote.
+
+Choć to postać Zniekształcenia, w której nie ostało się nic z ludzkiej twarzy…
+
+nie wiedzieć czemu pomyślałem, że wyraz twarzy Hohenheima jest bezgranicznie samotny.
 
 **Punkt wyboru 3**
 
-„Mam wrażenie, że udzieliłem ci całkiem wielu odpowiedzi... Lecz jest po prostu tyle ciekawości w twoich tykających odgłosach.”
+“Udzieliłem już chyba wielu odpowiedzi… a mimo to z twojego tykania wciąż nie ulatuje ciekawość.”
 
-„Może masz pewne zdatności do bycia badaczem, poza tymi Kierownika.”
+“Zdaje się, że nie tylko na Kierownika, ale i na badacza miałbyś całkiem niezłe predyspozycje.”
 
-„Jednakże... nie na każde pytanie da się odpowiedzieć. To będzie moja ostatnia odpowiedź, jaką ci udzielę.”
+“Ale… nie na każde pytanie dostaje się odpowiedź. To będzie moja ostatnia.”
 
-Czuję jego wzrok na sobie.
+Czuję na sobie wzrok Hohenheima.
 
-Zadajmy mu ostatnie pytanie.
+Porozmawiajmy z nim po raz ostatni.
 
-**Wybór 1:** A gdybyś jednak *czuł*, że zrobiłeś coś złego?
-
-Faust przekazała moje słowa Hohenheimowi.
-
-„Widzę, jak mogłeś dojść do tego wniosku.”
-
-„Lecz się mylisz.”
-
-„Już wiele nad tamtą sprawą się zastanawiałem i dawno temu definitywnie stwierdziłem, że rzeczywiście nie zrobiłem nic złego.”
-
-„Powiem to z góry: jestem rzadkim gatunkiem badacza, który nienawidzi badania prawdopodobieństwa i statystyki.”
-
-„Ja, Hohenheim, nie jestem kimś, kto czyniłby nieracjonalne sugestie, jak losowanie, któremu przypadnie przetrwanie. Nie jestem też kimś, kto brałby udział w barbarzyńskich zawodach siły, by przeżyć.”
-
-„Rzeczywiście, nie było innego wyjścia.”
-
-„Moją jedyną opcją było przyjść z argumentem, który ostatecznie był próżny wobec naglącej potrzeby przetrwania—argumentować za swoim przetrwaniem na podstawie tego, że byłem z nas wszystkich najbardziej użyteczny.”
-
-„Lecz... oni wszyscy podjęli za mnie całkiem obiektywną decyzję. Przezwyciężyli swe bazowe pragnienia zwykłego przetrwania i podjęli myślącą o przyszłości decyzję.”
-
-„Więc nie. Nie mam powodów, by wierzyć, że zrobiłem coś złego.”
-
-„... To nie powinno być złe.”
-
-'Nie zrobiłem nic złego. To nie jest grzech.'
-
-Nawet gdy Hohenheim bronił się, zdawało się, jakby jakieś poczucie odpowiedzialności ciągnęło go w dół.
-
-Zwłaszcza te ostatnie słowa... Z ledwością czułem jego zwykłą aurę pewności siebie.
-
-**Wybór 2:** Chyba uciekasz przed czymś.
+**Wybór 1:** Tak naprawdę uważasz, że to było złe, prawda?
 
 Faust przekazała moje słowa Hohenheimowi.
 
-„Ucieczka? Ciekawe spostrzeżenie.”
+“Rozumiem, skąd wzięła się ta uwaga.”
 
-„Lecz na to, pozwól, że zareaguję. Mój wybór nie był ucieczką. Zaprzeczanie i unikanie tego, co się stało, to zbyt patologiczny wybór, czyż nie?”
+“A jednak nie.”
 
-„Bardzo dobrze wiem, że jedynym sposobem na rozwiązanie problemu jest stawienie mu czoła.”
+“Wiele już się nad tym zastanawiałem i dawno temu doszedłem do ostatecznego przekonania, że nie było to złe.”
 
-„Co jest kolejnym aspektem mojej osoby, który odróżnia mnie od zwykłego człowieka.”
+“Zaznaczę od razu, że jak na badacza wyjątkowo nie znoszę rachunku prawdopodobieństwa i statystyki.”
 
-„Kiedy pojawia się problem, albo, w bardzo rzadkich przypadkach, gdy znajdę się w turbulencjach natury emocjonalnej... najpierw próbuję ustalić logiczne wyjaśnienie.”
+“Zaproponować tam irracjonalne losowanie albo barbarzyńską walkę na siłę… to nie są metody, które przyszłyby do głowy istocie zwanej Hohenheimem.”
 
-„Rekonstruję to, co spostrzeżone, i reguluję emocje. Okazywanie furii i gniewu to zwykłe marnotrawstwo zasobów.”
+“Tak, żadna metoda nie przychodziła mi do głowy.”
 
-„... Lecz muszę coś przyznać. Teraz, gdy przeprowadziłem pewien poziom zimnej introspekcji...”
+“Mogłem jedynie powołać się na swoją przydatność na zewnątrz… argument bez znaczenia wobec woli przetrwania.”
 
-„... przyznam, że nie było to całkiem dojrzałe z mojej strony—cenzurować tak dużo mojej Głębi.”
+“Ale… oni dokonali obiektywnej oceny. Ponad pragnienie przeżycia przedłożyli wartość przyszłości.”
 
-„Oczywiście, nie znaczy to, że zamierzam teraz usunąć ocenzurowane wspomnienia. Moje ego nie jest tak kruche, by wstrząsnęło nim kilka słów.”
+“Dlatego nie uważam, że to było złe.”
 
-Nie zrozumiałem naprawdę większości tego, o czym mówił Hohenheim, lecz...
+“To nie… może być złe.”
 
-... nie mogę otrząsnąć się z myśli, że wszystko, co mówił, było po prostu wysiłkiem, by zdystansować się od własnych emocji.
+Nie zrobiłem nic złego. To nie jest grzech.
 
-**Wybór 3:** W tamtej opowieści jest druga strona.
+Choć Hohenheim tak mówił, wyglądał, jakby nie potrafił zrzucić z siebie ciężaru jakiejś odpowiedzialności.
+
+Zwłaszcza w ostatnich słowach… pewność, którą zwykle czuć w jego charakterystycznym tonie, jakby wyraźnie osłabła.
+
+**Wybór 2:** Wygląda, jakbyś przed czymś uciekał.
 
 Faust przekazała moje słowa Hohenheimowi.
 
-„Druga strona mej opowieści, mówisz? Rzeczywiście, rzeczywiście. To całkiem możliwe.”
+“Ucieczka? Interesująca uwaga.”
 
-„Masz rację. Ta „druga strona” to to, co często ginie w procesie obsesyjnego rozmyślania nad pozornymi konceptami, jak Głębia i serce.”
+“Pozwól jednak, że zaoponuję: to, co wybrałem, nie było ucieczką. Zaprzeczanie temu, co się wydarzyło, i unikanie tego byłoby wyborem nazbyt patologicznym, nie sądzisz?”
 
-„Mówiąc z punktu widzenia konsekwencji, perspektywa zapewniana przez pamięć jest z natury wąska.”
+“Mam świadomość, że problemu, któremu nie stawi się czoła, nie da się rozwiązać.”
 
-„Nawet w Głębi—najgłębszej części czyjegoś serca, gdzie wielu wierzy, że leży nic poza empiryczną, absolutną prawdą—nadal jesteśmy zdolni kłamać. Fascynujące, czyż nie?”
+“Już samo to pozwala uznać, że przewyższam przeciętnych ludzi.”
 
-„Mianują to „błędem metapoznania”. Niektórzy mianują to również „nieświadomym uprzedzeniem”.”
+“Kiedy pojawia się problem albo kiedy, z rzadka, chwieją mną emocje… staram się wyjaśnić to logicznie.”
 
-„... Widzę. Twierdzisz, że opowieść, którą ci pokazałem, była po prostu fabrykacją.”
+“Przebudowuję to, co postrzegłem, i reguluję emocje. Sama złość to przecież marnotrawstwo, czyż nie?”
 
-„... Rzeczywiście, nie podzieliłem się żadnymi perspektywami moich pracowników. Lecz i tak nie ma sposobu, by zweryfikować je. Czyż nie jest oczywiste, dlaczego?”
+“…Ale owszem. Wysłuchawszy cię i chłodno to przemyślawszy… muszę przyznać…”
 
-„Wszyscy oni pogrzebani są pod ziemią. Odebrano im nawet ostatnie słowa.”
+“że cała ta cenzura w moich wyobrażeniach nie była zbyt dojrzała.”
 
-... Zdołałem w końcu, przynajmniej w jakimś stopniu, zrozumieć, co Vergilius i Don Quixote mówili mi.
+“Rzecz jasna nie mam najmniejszego zamiaru jej znosić. Moja jaźń nie jest tak krucha, by zachwiało nią kilka twoich słów.”
 
-Choć w jego Zniekształconej formie nie zostało nic, co mianowalibyśmy ludzką „twarz”...
+Większości z tego, co mówił Hohenheim, nie zrozumiałem, ale…
 
-... zdaje się, że dostrzegłem chwilkę samotności w wyrazie twarzy Hohenheima.
+nie mogę się pozbyć wrażenia, że wszystko, co wyjaśnia, to tylko próba odgrodzenia się od własnych uczuć.
+
+**Wybór 3:** Przeszłość, którą mi pokazałeś, ma drugie dno.
+
+Faust przekazała moje słowa Hohenheimowi.
+
+“Drugie dno. Trafna uwaga.”
+
+“Masz rację. To istota rzeczy, o której łatwo zapomnieć, gdy człowiek daje się powodować tak z pozoru efektownym pojęciom jak wyobrażenia czy najskrytsze myśli.”
+
+“W gruncie rzeczy pamięć zawsze ma ograniczoną perspektywę.”
+
+“Nawet w głębi serca, gdzie ponoć istnieje wyłącznie prawda absolutna, w tych wyobrażeniach… człowiek potrafi kłamać. Czyż to nie zdumiewające?”
+
+“Nazywa się to błędem metapoznawczym. Albo czasem nieświadomym uprzedzeniem.”
+
+“…Widzę, że chcesz powiedzieć, iż scena, którą ci pokazałem, to tylko zniekształcona opowieść, którą sobie wymyśliłem.”
+
+“…Owszem, nie ma tu perspektywy pracowników. Nie da się jej też sprawdzić. Czyż to nie oczywiste?”
+
+“Wszyscy leżą pogrzebani w ziemi i nie wydobędą z siebie ani słowa.”
+
+Wysłuchawszy Hohenheima do końca, choć trochę zrozumiałem to, co mówili mi Vergilius i Don Quixote.
+
+Choć to postać Zniekształcenia, w której nie ostało się nic z ludzkiej twarzy…
+
+nie wiedzieć czemu pomyślałem, że wyraz twarzy Hohenheima jest bezgranicznie samotny.
 
 **Części (anatomia):**
 

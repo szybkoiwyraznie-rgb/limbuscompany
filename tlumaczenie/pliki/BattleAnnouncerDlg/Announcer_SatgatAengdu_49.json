@@ -1,196 +1,164 @@
 {
   "entries": {
     "dataList[id=announcer_advatk_attr_49_1].dlg": {
-      "pl": "No i masz! Zdrowe i porządne otwarcie—dobrze rozmieszczone kamienie istotnie!",
+      "pl": "Tak, podręcznikowe zagranie!",
       "kr_sha256": "7aa83029abe28f561982d8c8a0330125796e694e93105d6731d92e7b688a0596",
-      "en_sha256": "8603bb84fe99ae439624cced64bd011460d76012c20e8243af804abc7f6871bf",
-      "origin": "ai"
+      "en_sha256": "8603bb84fe99ae439624cced64bd011460d76012c20e8243af804abc7f6871bf"
     },
     "dataList[id=announcer_advatk_physical_49_1].dlg": {
-      "pl": "Proste, wierne uderzenie. Istotnie, ani grama nadmiarowego kroku w tym ataku.",
+      "pl": "Prosty cios. Zaiste bez zbędnych ozdobników.",
       "kr_sha256": "bff130fc5b047fd9db0f68c269e3e400b2dc9d49fc259ec23a8820656de3bae0",
-      "en_sha256": "5c700f264e512c8e6818dc919c1796d3c840a3808cd0e99a415fca35d0e815d8",
-      "origin": "ai"
+      "en_sha256": "5c700f264e512c8e6818dc919c1796d3c840a3808cd0e99a415fca35d0e815d8"
     },
     "dataList[id=announcer_ally_adv_49_1].dlg": {
-      "pl": "- Aeng-du, dziwię się, czemu nagle ucichłaś.\n- Nie ma rady godnej dodania, Mistrzu. Oni już trzymają dogodne pozycje. Moglibyśmy wymienić się rymami poezji, skoro nuda tak ci doskwiera.\n- ... Nie zamyślaj się. Także będę cichy.",
+      "pl": "- Aeng-du, ciekawe, czemuś nagle umilkła.\n- …Sytuacja jest tak korzystna, że nie ma czego dodać. Jeśli Przywódca się nudzi, mogę podsunąć temat do wiersza.\n- …Nie, nieważne. Będę cicho.",
       "kr_sha256": "a0bbed10d99f4fd54a0e367cb895106768e8fbd98aedf335c6c98fd823b8082a",
-      "en_sha256": "aab759dfd783818cc9c64efe68bc4d5b612c997221a6b24c0ae6812ed3af3cfe",
-      "origin": "ai"
+      "en_sha256": "aab759dfd783818cc9c64efe68bc4d5b612c997221a6b24c0ae6812ed3af3cfe"
     },
     "dataList[id=announcer_ally_advex_49_1].dlg": {
-      "pl": "- Przechylona deska teraz pochyla się ku równowadze, choćby odrobinę. To właściwa pora, by napierać na atak.\n- Hmm. Mimo to jeden źle postawiony kamień mógłby wrzucić resztę w martwą formację. Usiądźmy z tyłu i popatrzmy, jak postąpią, dobrze?",
+      "pl": "- Przechylona partia nieco wróciła do równowagi. Jeśli waszmościowie chcą przycisnąć, teraz jest okazja.\n- Hmm, ale to walka o życie grupy, niełatwa do rozwiązania. Popatrzmy, jak im pójdzie?",
       "kr_sha256": "a86bbf38df3cb854f9268526ffc5c278b23687789adadad4fe50b7110089c613",
-      "en_sha256": "4d10a0a76d7057a966afdba2218deef6470fc7f0f4bf989df8d30f4c04ea9d6b",
-      "origin": "ai"
+      "en_sha256": "4d10a0a76d7057a966afdba2218deef6470fc7f0f4bf989df8d30f4c04ea9d6b"
     },
     "dataList[id=announcer_ally_break_49_1].dlg": {
-      "pl": "... Wiem, że macie gust do bitew, które przyśpieszają krew dreszczykiem... Hmm, mimo to nie wypada poświęcać kamienia tak łatwo, jeśli chcecie wygrać deskę.",
+      "pl": "…Wiem, że waszmościowie lubicie walki, od których skóra cierpnie… hm, ale lepiej ratować kamienie, które jeszcze da się uratować.",
       "kr_sha256": "fb19aa9cfecc4d05b66e335b7f82be2de75fb2c0f1bb0c96afbc82156c187e7e",
-      "en_sha256": "a4a949391bc4b2771996ac5cb81c517657e7a72cb268ad916e615d0dbfb569d7",
-      "origin": "ai"
+      "en_sha256": "a4a949391bc4b2771996ac5cb81c517657e7a72cb268ad916e615d0dbfb569d7"
     },
     "dataList[id=announcer_ally_dead_49_1].dlg": {
-      "pl": "- ......\n- Patrzenie na poległych nie przywróci naszych towarzyszy.\n- ... Aeng-du, twoje słowa zostawiają we mnie takie bolesne rany.\n- Tak, nie jestem nieświadoma tego. A jednak... musicie cierpieć i dźwigać je nadal—niech te słowa bolą was bardziej, Mistrzu.",
+      "pl": "- …\n- …Choćby tak patrzeć, druhowie nie wrócą.\n- …Aeng-du, te słowa bardzo bolą.\n- Tak… wiem. Ale… Przywódca musi je czuć jeszcze, jeszcze mocniej.",
       "kr_sha256": "f5106f6e31380701f32ee77d958f8dcfb87f19ab08f002c2dfe6a03deccbd885",
-      "en_sha256": "61bfbedb056d01453aff55c57824aed9bf70fa010c27a4380f59cd85f6cc85a0",
-      "origin": "ai"
+      "en_sha256": "61bfbedb056d01453aff55c57824aed9bf70fa010c27a4380f59cd85f6cc85a0"
     },
     "dataList[id=announcer_ally_specialbuff_49_1].dlg": {
-      "pl": "Takie są potknięcia umysłu zwanego przez żal.",
+      "pl": "Gdy człowiek myśli za wiele, i takie błędy się zdarzają.",
       "kr_sha256": "169c73a981cd73cd288793e8851b2f43d87eea290739a71f4bc5ba00fa775bd6",
-      "en_sha256": "8c30534be3103db0bd89059124c1481e4119960df101572d3967f17dc2ca9f4d",
-      "origin": "ai"
+      "en_sha256": "8c30534be3103db0bd89059124c1481e4119960df101572d3967f17dc2ca9f4d"
     },
     "dataList[id=announcer_ally_specialdebuff_49_1].dlg": {
-      "pl": "Nacisk na waszą ekipę jest wyczuwalny... Będę szukać dróg ucieczki—proszę, strzeżcie się w międzyczasie.",
+      "pl": "Silny napór. …Poszukam sposobu, by go zdjąć, a waszmościowie niech tymczasem zadbają o własny stan.",
       "kr_sha256": "608dac8992f21a60d55ba02b708f00372a0fa9b9240d1f299c452ba4e39e1b7a",
-      "en_sha256": "09374fd89f7ec6f9710554317543f025ebedb13ee389bffd8dd000f8fdb3f67c",
-      "origin": "ai"
+      "en_sha256": "09374fd89f7ec6f9710554317543f025ebedb13ee389bffd8dd000f8fdb3f67c"
     },
     "dataList[id=announcer_battle_defeat_49_1].dlg": {
-      "pl": "- ... Naprawdę powinienem słuchać własnych rad, ale oto jedna. Jak w grze Baduk—nie rozpaczajcie nad jednym złym ruchem; zamiast tego studiujcie deskę i wyznaczcie z niej najlepszą drogę naprzód. Czyż nie tak, Aeng-du?\n- ... Tak, Mistrzu.",
+      "pl": "- …Sam tego nie potrafię, więc to marna rada, ale zamiast żałować jednego złego ruchu, lepiej dobrze zagrać następny. Prawda, Aeng-du?\n- …Tak, prawda.",
       "kr_sha256": "c8a6e60fd36fed6f3939b81fbf12d41b88cada6d9a8edd99e0e4071be0bc4647",
-      "en_sha256": "7a0ab80dbafafaa5aab2c3e1fe5aed2b493a0c84b95130643bb5f38a5b3c3e02",
-      "origin": "ai"
+      "en_sha256": "7a0ab80dbafafaa5aab2c3e1fe5aed2b493a0c84b95130643bb5f38a5b3c3e02"
     },
     "dataList[id=announcer_battle_win_49_1].dlg": {
-      "pl": "- Wiedziałem, że zwycięst—Mistrzu? Nie można jeszcze schodzić z horyzontu. Dokąd pan śpieszy?\n- Ta deska nie potrzebuje liczenia kamieni. Cofnę się do komnaty i będę obserwować, jak świat się obraca.\n- ... Czyżby wyjście obejrzeć więcej TV, nieprawdaż?",
+      "pl": "- Wierzyłam, że waszmościowie z pewnością zwyciężą… Przywódco? Dokąd już?\n- Nie ma potrzeby liczyć punktów, więc idę do siebie popatrzeć, jak się świat kręci.\n- …Czyli będzie Przywódca oglądał telewizję.",
       "kr_sha256": "716137ea95131597ac843e6a5618f191235489a00b322836dd6c06b49afa9ee0",
-      "en_sha256": "3130f19ac79d6fd73b3b4712eb57465c6d2a4a2fba29529ac5a357ce00da171b",
-      "origin": "ai"
+      "en_sha256": "3130f19ac79d6fd73b3b4712eb57465c6d2a4a2fba29529ac5a357ce00da171b"
     },
     "dataList[id=announcer_cheer_49_1].dlg": {
-      "pl": "- Wasze bitwy nigdy nie zawiodły w przynoszeniu dobrych nowin. Będę patrzeć z wielkim upragnieniem.\n- No cóż... Czemu nie pokażecie mi miary waszej siły?",
+      "pl": "- Wasze bitwy, waszmościowie, zawsze niosą dobre wieści. Będę wyczekiwał.\n- Zobaczmy… jak tam z siłami?",
       "kr_sha256": "cf0171a6c6899e943bfa30024f6cde9f7196856764f4e9374f51a0783b302320",
-      "en_sha256": "46a73d1a294feccd3370795303b598e205f1a53b79a2c0a5fae31f6076811049",
-      "origin": "ai"
+      "en_sha256": "46a73d1a294feccd3370795303b598e205f1a53b79a2c0a5fae31f6076811049"
     },
     "dataList[id=announcer_cheer_49_2].dlg": {
-      "pl": "- Mówią, że «współpasażerowie jednej łodzi pomagają sobie». To znaczy, pomoże Aeng-du. Nie ja.\n- Mistrz też pomoże. Pani Moses może przymykać oko na waszą próżność, ale jeśli pan trwa, nie pozostanie mi wybór, jak tylko donieść o pańskim postępowaniu naszym dwóm pozostałym seniorom.",
+      "pl": "- “Kto w jednej łodzi płynie, ten wspólnie wiosłuje.” Skoro płyniemy razem, pomóc trzeba. Rzecz jasna nie ja, tylko Aeng-du.\n- …Przywódca również musi pomóc. Jeśli Przywódca dalej będzie się obijał, bo panna Moses przymyka oko, będę zmuszona ze łzami w oczach wyznać wszystko pozostałym dwojgu…",
       "kr_sha256": "7ee33a1afab2d64de0dfb8628869d7c98f21d11af56cd6e248b3a0c1fff3d905",
-      "en_sha256": "c52ad8b6b74356a45bfdc16ad5fae5e5f6c94ae450d9e9bf02a5c531235361f1",
-      "origin": "ai"
+      "en_sha256": "c52ad8b6b74356a45bfdc16ad5fae5e5f6c94ae450d9e9bf02a5c531235361f1"
     },
     "dataList[id=announcer_danger_49_1].dlg": {
-      "pl": "- Wasze kamienie wiszą na włosku. W czasach takich jak ten, powinniście rozważać swój gambit z roztropn—\n- Aeng-du, nadgorliwa roztropność zsiadła się w truciznę. To nie pora na przedłużone deliberacje, lecz prędka decyzja.",
+      "pl": "- Wisi na włosku. Waszmościowie, w takiej chwili tym bardziej rozważ…\n- Aeng-du, nadmiar rozwagi staje się trucizną. Teraz nie czas na długie namysły. Czas na decyzję.",
       "kr_sha256": "5464ebe633e0bda9d7b1a91bc8859bb3be2fd3b92d1c45dddceee0b7428a78a1",
-      "en_sha256": "4b35e2041f5b92b49f1e2e075935a65886e409c31c662f27d3ef96bc833a82ca",
-      "origin": "ai"
+      "en_sha256": "4b35e2041f5b92b49f1e2e075935a65886e409c31c662f27d3ef96bc833a82ca"
     },
     "dataList[id=announcer_disadvatk_attr_49_1].dlg": {
-      "pl": "Chwila. Czyżbym mógł zajrzeć do «Podręcznika dla Nowych Pracowników» na chwilę? Nie przeczuwałem sytuacji całkiem takiej jak ta...",
+      "pl": "Chwileczkę… czy mógłbym zajrzeć do instrukcji dla nowych pracowników? Takiej sytuacji nie przewidziałem…",
       "kr_sha256": "7d5be6dc953b2209c4f739b41facf7104b6ecfec01f5e0ee19696b4c9640fe4d",
-      "en_sha256": "22c866e39b6554467a51414f6903e03e5e0b5a2755b9474fe003c96eef36c527",
-      "origin": "ai"
+      "en_sha256": "22c866e39b6554467a51414f6903e03e5e0b5a2755b9474fe003c96eef36c527"
     },
     "dataList[id=announcer_disadvatk_physical_49_1].dlg": {
-      "pl": "Ha! Szermierce najbardziej katastrofalna, krnąbrna i kataklizmiczna! Cóż, chyba są czasy, gdy trzeba oderwać się od ortodoksyjnej formy.",
+      "pl": "Ha! Szermierka zgubna, zuchwała i zabójcza. Cóż, czasem trzeba złamać formę.",
       "kr_sha256": "817e7c425518f2c881fd65989e67b30099e480d3e6ff0aae7946b7da337c0ce5",
-      "en_sha256": "11e87945b07e0e1acb05693bd68a43d817478d3973da60f9c398617f5077a5e3",
-      "origin": "ai"
+      "en_sha256": "11e87945b07e0e1acb05693bd68a43d817478d3973da60f9c398617f5077a5e3"
     },
     "dataList[id=announcer_enemy_adv_49_1].dlg": {
-      "pl": "- Droga przetrwania waszych kamieni została zapieczętowana. Chyba najlepiej poddać tę rundę gry i powrócić innego dnia.\n- Istnieje <i>droga</i> wyjścia... Ale to słaba forma, by wykrzykiwać gambity na cudzych grach.\n- Proszę powstrzymać się od komentowania, jeśli pan nie ma zamiaru pomagać, Mistrzu.",
+      "pl": "- Waszmościowie, droga ucieczki zamknięta, lepiej umówić się na inny dzień.\n- …Właściwie wyjście jest. Nie, nieważne. Wtrącać się w cudzą partię też nie wypada.\n- …Jeśli Przywódca nie zamierza nic zdradzić, proszę nie zaczynać.",
       "kr_sha256": "1f012048e18448dac0cfde7e42a22322317f4d4a08902bb5bf3aa794750873f1",
-      "en_sha256": "17ffa24d52add214d4cd63c98d05ee60e7d1e569f2430568611abd76510b5791",
-      "origin": "ai"
+      "en_sha256": "17ffa24d52add214d4cd63c98d05ee60e7d1e569f2430568611abd76510b5791"
     },
     "dataList[id=announcer_enemy_break_49_1].dlg": {
-      "pl": "Jak liście przed jesiennym wichrem. Choćby dzielnie się wspierały, liście nie mogą wiecznie wzbraniać się przed zmianą pory roku. Ich upadek to właściwy bieg natury.",
+      "pl": "Jak liście na jesiennym wietrze. Choćby walczyły zażarcie, liść zawsze spadnie… Rzecz to naturalna.",
       "kr_sha256": "aaceba1e2d790c4e16345df2d81e278abee8bc54490d6c519ff2e8a46b72fff1",
-      "en_sha256": "c0392cf49d1bffee296605d0c469f40012789a10e29bc1ee642a60e36a6dbb1e",
-      "origin": "ai"
+      "en_sha256": "c0392cf49d1bffee296605d0c469f40012789a10e29bc1ee642a60e36a6dbb1e"
     },
     "dataList[id=announcer_enemy_destroy_49_1].dlg": {
-      "pl": "Rozbiliście jego kończynę. Szturm tak żwawy jak u Pani Ezra.",
+      "pl": "Część odłupana. Cios równie zamaszysty jak u panny Ezry.",
       "kr_sha256": "96cd60420c6b45d257fe458921fc19623b593f0cf668ad2bb93bbdee1c19e24e",
-      "en_sha256": "953c39cbc65345b7b8816cde2b49ad68c8f35afb5ab8772dcc726f032cfa1d01",
-      "origin": "ai"
+      "en_sha256": "953c39cbc65345b7b8816cde2b49ad68c8f35afb5ab8772dcc726f032cfa1d01"
     },
     "dataList[id=announcer_enemy_destroy_49_2].dlg": {
-      "pl": "- Przewaga, lecz ledwo trwała—proszę zachować czujność. Mistrzu, czy pan ma mądrość do przekazania?\n- Mądrość do przekazania? Hm. Oto sztuka: Szańc siadł w karcie, leci duch w tarcie; serce w czarcim pędzie, <i>piu</i>—i <i>łeb</i> precz z tej karcie.\n- ... Znów zaczęło się.",
+      "pl": "- Przewaga jest, ale trzeba nadal bacznie patrzeć. Przywódca też mógłby nie tylko patrzeć, ale udzielić jakiejś rady…\n- Rady? Jakiej rady? Hm, hm. Skoro nic już nie zawadza, rada nierada niech gnają, co koń wyskoczy.\n- …Znowu się zaczyna.",
       "kr_sha256": "e35ff3885419a0e71c7fc2f07d39205e23a6dd2c2f35c5230aea9f9d7392f0fe",
-      "en_sha256": "ee45d439faca15fa474c0fea797d22dc2f9880be75e31c2fffa67f9d934b50ef",
-      "origin": "ai"
+      "en_sha256": "ee45d439faca15fa474c0fea797d22dc2f9880be75e31c2fffa67f9d934b50ef"
     },
     "dataList[id=announcer_enemy_specialbuff_49_1].dlg": {
-      "pl": "Najlepiej zachować tu ostrożność. Nagła zmiana w postawie wroga rzadko przychodzi bez powodu—Pani Moses często tak mówiła.",
+      "pl": "Lepiej zachować ostrożność. Panna Moses też raz po raz powtarzała: uważać na nagłą zmianę zachowania.",
       "kr_sha256": "acb12fbefa13ea75a4179d49e0f0be4b4385ce5ecbb0d07d93c606053a13a3fb",
-      "en_sha256": "4d2b35430c74e05165d965346830cb3f5806e132c0ca980c6802c120e62f484d",
-      "origin": "ai"
+      "en_sha256": "4d2b35430c74e05165d965346830cb3f5806e132c0ca980c6802c120e62f484d"
     },
     "dataList[id=announcer_enemy_specialdebuff_49_1].dlg": {
-      "pl": "- Wrogowie... Zdaje się, że przebiliście warstwę ich morale.\n- Chyba upili się nad deską? Ich kamienie teraz popadły w chaos.",
+      "pl": "- Ta reakcja… zdaje się, że wrogom opadł animusz.\n- Upili się czy co, że im się ruchy pokiełbasiły.",
       "kr_sha256": "6b600ffc1e871d06369bb2569e8db2c9625ae4ac9fbbede28f644f9f4ec9cf0f",
-      "en_sha256": "aadf19b48b67cc1da90b39a541c0a0d3e2c9024e862fcc795840cdfb746e0207",
-      "origin": "ai"
+      "en_sha256": "aadf19b48b67cc1da90b39a541c0a0d3e2c9024e862fcc795840cdfb746e0207"
     },
     "dataList[id=announcer_enemy_specialgimmick_49_1].dlg": {
-      "pl": "- Oho!\n- Mistrzu?!\n- Runda gry, która zapisze się w historii! Nie przeczuwałem, że pokażą na desce tak błyskotliwy gambit.",
+      "pl": "- Oho!\n- Przywódco?!\n- Doprawdy, partia godna zapisania. Że też chowali jeszcze taki ruch.",
       "kr_sha256": "59d39a76436a36a3829e63a2cb729390387a253a67140a96f10b016cb1b33f3d",
-      "en_sha256": "b09ccfb0c42374d29f27041f95d277141c6687806c912acb14690cae3faee098",
-      "origin": "ai"
+      "en_sha256": "b09ccfb0c42374d29f27041f95d277141c6687806c912acb14690cae3faee098"
     },
     "dataList[id=announcer_enemy_specialskill_49_1].dlg": {
-      "pl": "Kamienie wrogów są rozstawione, by zagarnąć wasze punkty siłą! To pora, by utrzymać pozycje i przyjąć ich z czoła, zamiast cofać się.",
+      "pl": "Napastliwe ustawienie… Czyż nie pora, waszmościowie, by się nie cofać, tylko oddać cios?",
       "kr_sha256": "1cc174eaa8455109d7bcb1869fd22821c05e56b1bc3dfdca46e5b5e1fdaa88b9",
-      "en_sha256": "989f01921e4e17586462e50e8d50c8afe4250dad5d3302f772f9d34c867d76f1",
-      "origin": "ai"
+      "en_sha256": "989f01921e4e17586462e50e8d50c8afe4250dad5d3302f772f9d34c867d76f1"
     },
     "dataList[id=announcer_equip_49_1].dlg": {
-      "pl": "- Aeng-du... Co to wszystko?\n- To jest robota, jak widać gołym okiem. Wystarczająco dni spędzono na jedzeniu, próżnowaniu i bawieniu się TV. Nastała pora przypomnieć panu o «robocie»—\n- Czyż nie wyjaśniałem, że tylko wgryzłem się w kształcenie się na temat politycznego klimatu wokół S Corp.— *sigh* Nie zamyślaj się. Dobrze, co to za «robota»?\n- Najpierw pozwolę sobie posadzić pana na krzesle, nie na podłodze. Jak zamierza pan sięgnąć do mikrofonu stamtąd dołem?",
+      "pl": "- Aeng-du… cóż to wszystko znowu jest?\n- Jak widać, praca. Przywódca dotąd próżnował i tylko oglądał telewizję…\n- Przecież mówiłem wyraźnie, że nie wychodzę z domu, by zbadać sytuację wokół S Corp.… ech. Nieważne. Dobrze, ucz mnie tej pracy.\n- Najpierw proszę usiąść na krześle, nie na podłodze. Mikrofon nie sięga.",
       "kr_sha256": "d0477dfbd3f41b12d2944b2188713a72afe0884607e71fec5fd85e24914c2221",
-      "en_sha256": "77702fdb20b897e3e094a85150c37d51bfbed580a995c26b1e4345235700f48f",
-      "origin": "ai"
+      "en_sha256": "77702fdb20b897e3e094a85150c37d51bfbed580a995c26b1e4345235700f48f"
     },
     "dataList[id=announcer_killenemy_49_1].dlg": {
-      "pl": "- Ich życie dobiegło końca. Tym samym kupiliście sobie chwilę odetchnięcia.\n- Tak, to z pewnością nie była runda dla mniejszych rąk~ Popatrzmy, czy zostały na desce tylko wielcy mistrzowie.",
+      "pl": "- Ich życie dobiegło końca. Zyskaliście chwilę oddechu?\n- To nie była partia dla słabych graczy~ Czyżby zostali już sami mistrzowie?",
       "kr_sha256": "edabe93d25240cca56e0e094470b3e59da48125e7224a710793c27de85973323",
-      "en_sha256": "07699f1af396f4813d3cdc65709f0bac8c1bd42aa145dac4c14710876d7db05e",
-      "origin": "ai"
+      "en_sha256": "07699f1af396f4813d3cdc65709f0bac8c1bd42aa145dac4c14710876d7db05e"
     },
     "dataList[id=announcer_multikillenemy_49_1].dlg": {
-      "pl": "- Aha. *nom* Rozmieszczenie ich kamieni jest śmiałe. Porywające widowisko istotnie.\n- Mistrzu... Skąd pan wziął te przekąski?\n- Mm? *nom* Te?\n- Okruchy są ryzykiem dla tego kosztownego sprzętu.",
+      "pl": "- Oho… Zamaszyste ruchy, aż miło popatrzeć.\n- Przywódco… skąd te przekąski?\n- Hm? To?\n- Czy Przywódca wie, ile kosztuje ten sprzęt… a tak kruszyć…",
       "kr_sha256": "c4454fdd031ba2715a653eea9ba5f8ae1e360459aa78b914dbca20493292eaba",
-      "en_sha256": "209d328f8de00f877ba3172e0017936994e670dca84ab9b2c7dc16874ab491d6",
-      "origin": "ai"
+      "en_sha256": "209d328f8de00f877ba3172e0017936994e670dca84ab9b2c7dc16874ab491d6"
     },
     "dataList[id=announcer_round_givebigdmg_49_1].dlg": {
-      "pl": "- Był niegdyś czas, gdy Mistrz posiadał tę samą zdecydowność, by ściąć to, co trzeba ściąć.\n- Ta przeszłość nie ma odniesienia do teraźniejszości. Poza tym, moja przeszłość nie ma się czym chwalić—nie byłem nawet Najwyższym Ostrzem Ojczyzny.",
+      "pl": "- Przywódca też miał kiedyś taki majestat, gdy ciął to, co trzeba było ściąć.\n- Przeszłość to przeszłość. Czym tu się chwalić, skoro nie byłem nawet Pierwszym Mieczem Ojczyzny.",
       "kr_sha256": "1b13cbea244da8f6c2d46660fc09655a94edfb3610071d595e779db79775c07b",
-      "en_sha256": "abaeb0e11e84205a8fb6756efe52f11d2801e65eb04d629ca8aabc3f59533233",
-      "origin": "ai"
+      "en_sha256": "abaeb0e11e84205a8fb6756efe52f11d2801e65eb04d629ca8aabc3f59533233"
     },
     "dataList[id=announcer_round_givebigdmg_49_2].dlg": {
-      "pl": "- Hmm~ Chyba z nowym ostrzem takim jak twoje, nawet ja—\n- Najlepsze ostrze na rynku dla pana, choćbym musiał czołgać się za zaliczką <i>i</i> zaciągnąć na nie pożyczkę. Coś jeszcze, Mistrzu?\n- ... Nigdy nie jestem pewien, czy żartujesz, Aeng-du. Mój miecz jest dobry...",
+      "pl": "- Hm~ Kto wie? Gdybym i ja dostał nowy miecz jak ty…\n- Potrzebuje Przywódca? To kupię. Wezmę zaliczkę, choćby się zadłużę, i sprawię Przywódcy najlepszy miecz. Tak będzie dobrze?\n- …Aeng-du, u ciebie to nie brzmi jak żart, tylko jak prawda, więc proszę, nie rób tego. Obecny miecz mi wystarczy…",
       "kr_sha256": "b6ac154f9c5f2a065be568c9cdb425a82b03c38d10a9ad6a303c37e04a1ec554",
-      "en_sha256": "8458c6ffb8c8ced0fc823a5eb9907f01680125e4decd077628494bfde6c331d7",
-      "origin": "ai"
+      "en_sha256": "8458c6ffb8c8ced0fc823a5eb9907f01680125e4decd077628494bfde6c331d7"
     },
     "dataList[id=announcer_round_takebigdmg_49_1].dlg": {
-      "pl": "- Nie, uważaj—!\n- Uspokój się, Mistrzu. Oni mają swoje drogi powrotu zza wielkiego brzegu, poza tym... Oni nie są naszymi poległymi towarzyszami.\n- .......",
+      "pl": "- Z-zaraz, wy…!\n- Proszę się uspokoić, Przywódco. Oni potrafią jakimś sposobem wrócić do zdrowia… a poza tym to nie są druhowie Przywódcy.\n- …",
       "kr_sha256": "81dcf785dd8f22dca66e9181f820eca9f2b9ace6a68974f93c483920de63b7c8",
-      "en_sha256": "0b2c8f21332099e26a676f9ae529eb2c6572812c1ad911ce937a0fc33be95952",
-      "origin": "ai"
+      "en_sha256": "0b2c8f21332099e26a676f9ae529eb2c6572812c1ad911ce937a0fc33be95952"
     },
     "dataList[id=announcer_round_takebigdmg_49_2].dlg": {
-      "pl": "- ... Dlatego właśnie znienawidziłem pracę, Aeng-du. Nasza «robota» z natury niesie ryzyko, a pracować to narażać się na to bardzo niebezpieczeństwo.\n- Zbieracz, który omija góry w strachu przed tygrysami, jest skazany na głód. Mistrzu... Pan to wie.",
+      "pl": "- …Właśnie dlatego nie chcę pracować, Aeng-du. Kto para się niebezpiecznym fachem, temu takie rzeczy zdarzają się raz po raz.\n- Kto ze strachu przed tygrysem nie idzie w góry, ten w końcu umrze z głodu. Przywódca… przecież to wie.",
       "kr_sha256": "be2df77907aa76eaa8ad2828c3dea5b4f9cd17b51a8cfe9c660ac9c091d3f140",
-      "en_sha256": "906bb31c34d274368a06195aba3a1dfefd055bfe521709b379de648435460860",
-      "origin": "ai"
+      "en_sha256": "906bb31c34d274368a06195aba3a1dfefd055bfe521709b379de648435460860"
     },
     "dataList[id=announcer_specialcheer_49_1].dlg": {
-      "pl": "Ostrza rozbite, strzały wyczerpane... Nie uważacie, że pora rozważyć następny gambit?",
+      "pl": "Miecze połamane, strzały wystrzelane… czy nie pora rozważyć kolejnego ruchu?",
       "kr_sha256": "d6f1aacc119a981a3b76e752d734791d0b5cd5ed4eb344ca3eb288906c8aed2f",
-      "en_sha256": "7a11e1cd9501845f629efb6e4b1500fca9df8e6815b888ae4de525bef199a7dc",
-      "origin": "ai"
+      "en_sha256": "7a11e1cd9501845f629efb6e4b1500fca9df8e6815b888ae4de525bef199a7dc"
     },
     "dataList[id=announcer_specialcheer_49_2].dlg": {
-      "pl": "- Dość trudno tu służyć radą. My nigdy nie wstrzymaliśmy naszych ostrzy, nawet w kącie—bo tak powinien postępować Salsu.\n- Lecz wy nie jesteście Salsusem, oczywiście—cofnięcie się nie byłoby plamą na waszym honorze. Na pewno macie swoje zasady, by żyć.",
+      "pl": "- Trudno tu radzić. My nigdy nie przestawaliśmy machać mieczem, nawet zepchnięci do obrony. Taka była powinność zabójcy.\n- Ale waszmościowie zabójcami nie są, możecie się więc teraz wycofać. Macie wszak własną powinność.",
       "kr_sha256": "9e68a886d540a1dd3c99c41c700184f53fec68d70461784a6a8a5af99d24737a",
-      "en_sha256": "e594dfcb4962ce7d6ff0363a8ef453ed7ae98466f56f9f983629d5d9df06a230",
-      "origin": "ai"
+      "en_sha256": "e594dfcb4962ce7d6ff0363a8ef453ed7ae98466f56f9f983629d5d9df06a230"
     }
   }
 }

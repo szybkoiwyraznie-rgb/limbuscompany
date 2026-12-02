@@ -1,202 +1,169 @@
 {
   "entries": {
     "dataList[id=announcer_advatk_attr_42_1].dlg": {
-      "pl": "Oh? P.R.O. W takim razie przypuszczam, że P.E.R.",
+      "pl": "Hoho. W.P. Wszystko przemija, jak widać.",
       "kr_sha256": "a4459831a3879367cf01f385bf96b76b8d51df9fa04dec2fe43fafaa4ecc8c66",
-      "en_sha256": "eac7a8b48d89877bab5e663e043a86b81108edaec4e7bf917ab5cac73bc1f4ba",
-      "origin": "ai"
+      "en_sha256": "eac7a8b48d89877bab5e663e043a86b81108edaec4e7bf917ab5cac73bc1f4ba"
     },
     "dataList[id=announcer_advatk_physical_42_1].dlg": {
-      "pl": "Oto jak się poprawnie W.A.W. przeciwko temu wrogowi.",
+      "pl": "W końcu załapałeś J.U.B.",
       "kr_sha256": "cc3909302e280f55821bc070a7e7d70b43fc9a792ad89e87339c225b1f9664c8",
-      "en_sha256": "4ad8f6fbe9e3f269bdd5f95e74111be6585a359d21d056314173d658e0b711e2",
-      "origin": "ai"
+      "en_sha256": "4ad8f6fbe9e3f269bdd5f95e74111be6585a359d21d056314173d658e0b711e2"
     },
     "dataList[id=announcer_ally_adv_42_1].dlg": {
-      "pl": "... Nieinspirujące. Ale nawet nudna, monotonna bitwa taka jak ta może być doprawiona właściwym rodzajem sztuki. Hmph. Gdzie doniosłe brawa?",
+      "pl": "…Nudy. Ale nawet takiej mdłej walce można dodać napięcia jedną sztuką z rękawa.\nHm. Kiedy zamierzacie bić brawo?",
       "kr_sha256": "9f0ec894631b88c7892996f22cfd258141a934f67b9cad5a9e0701eb0fc13743",
-      "en_sha256": "ec71d6361f0abeebda21f77d126a4f4534f7cdd25478d846b94e9bdbb999c4e2",
-      "origin": "ai"
+      "en_sha256": "ec71d6361f0abeebda21f77d126a4f4534f7cdd25478d846b94e9bdbb999c4e2"
     },
     "dataList[id=announcer_ally_adv_42_2].dlg": {
-      "pl": "... Nieinspirujące. Ale nawet nudna, monotonna bitwa taka jak ta może być doprawiona właściwym rodzajem sztuki. Heh. Gdzie doniosłe brawa?",
+      "pl": "…Nudy. Ale nawet takiej mdłej walce można dodać napięcia jedną sztuką z rękawa.\nPhi. Kiedy zamierzacie bić brawo?",
       "kr_sha256": "091550ecbc0a65ce846eb0556cace762f75723f4c14c92e72b7f16dc43c7dd46",
-      "en_sha256": "2bba9ba05770ed6c47f21a1cf9e3c10d1243539567dab594862405fef4a964cf",
-      "origin": "ai"
+      "en_sha256": "2bba9ba05770ed6c47f21a1cf9e3c10d1243539567dab594862405fef4a964cf"
     },
     "dataList[id=announcer_ally_advex_42_1].dlg": {
-      "pl": "Arayashiki, miecz zasługujący na moje \"ILY\"—od niego zaczyna się nić wskazówki, która doprowadzi mnie do tego, co straciłam. Nie zagadujcie mnie tym paskudnym errandem dzieciaka. Zmusicie mnie do niepotrzebnego wyciągnięcia miecza, a rozerwiem was także I.L.Y. na strzępy.",
+      "pl": "Arayashiki to dla mnie B.C. miecz. Trop prowadzący do tego, co straciłam, też tkwi w tym mieczu.\nWięc takie błahostki załatwiajcie sami. Jak przez was na darmo dobędę miecza, wy też skończycie B.C. Na pewno.",
       "kr_sha256": "8730add225f6d81cd070fdac69441c59032240916a0d6496d9ebbbee024a7b84",
-      "en_sha256": "61c6e6720955ac6c61a8d2f6852e644bb69c76082753dd3889ad325c477d0019",
-      "origin": "ai"
+      "en_sha256": "61c6e6720955ac6c61a8d2f6852e644bb69c76082753dd3889ad325c477d0019"
     },
     "dataList[id=announcer_ally_break_42_1].dlg": {
-      "pl": "Na nogi, zanim dokończę tego cyga, albo przyjmę, że umarliście i zrobicie S.Y.N.C. dla czystego końca.",
+      "pl": "Jak nie wstaniesz, zanim dopalę papierosa, uznam cię za trupa i zrobię U.K.",
       "kr_sha256": "b55200f6c0eef5aa12d5a40032f36bb47bc291c2746ff2478ea9726de8fa657d",
-      "en_sha256": "4f503ff583a36060e93db34ea964a68f8817d3c16857b815489fc59959cc2e8d",
-      "origin": "ai"
+      "en_sha256": "4f503ff583a36060e93db34ea964a68f8817d3c16857b815489fc59959cc2e8d"
     },
     "dataList[id=announcer_ally_dead_42_1].dlg": {
-      "pl": "C.I.D.E.... a następnie Clock przejdzie przez piekło, by zmusić was do rinse and R.",
+      "pl": "M.N.P. Dalej, przy cierpieniu Zegara, W.",
       "kr_sha256": "2a5189f979c2c4d6ee08376a4b41630a52dbe509023d3da073f55719389c3c1c",
-      "en_sha256": "961e38d66a6e617a986f76696c7dd20b48491b762496b4bd12244236e63e900c",
-      "origin": "ai"
+      "en_sha256": "961e38d66a6e617a986f76696c7dd20b48491b762496b4bd12244236e63e900c"
     },
     "dataList[id=announcer_ally_specialbuff_42_1].dlg": {
-      "pl": "D.L.I. Nursefathers nie byli inni. Dawali mi swoją czułość tylko, gdy mi się im chciało.",
+      "pl": "N.P.M. Piastuni też zawsze tak robili. Byli mili tylko wtedy, kiedy im się chciało.",
       "kr_sha256": "4fb14f98df79afcadbdbe95139802ad40441bbefa08ad51bdb918d186ef3c5e8",
-      "en_sha256": "3dc1bb22fa727a4b2a44d8ea03b5caf7e5b8dacbb3668de4044d9946dd068539",
-      "origin": "ai"
+      "en_sha256": "3dc1bb22fa727a4b2a44d8ea03b5caf7e5b8dacbb3668de4044d9946dd068539"
     },
     "dataList[id=announcer_ally_specialdebuff_42_1].dlg": {
-      "pl": "Spirale. Okowy. Luźne końce, które miałam zawiązać w Domu Pająków. To nie ma się nijak do tamtego... Ale nadal zostawia nieprzyjemny posmak.",
+      "pl": "Spirale. Kajdany. Zadania, które musiałam rozwiązywać w Domu Pająków.\nTo lepsze od nich. Co nie znaczy, że nie jest nieprzyjemne.",
       "kr_sha256": "2aba6f1f2211c8e2691cdd8ce0eb07d3ce96ab7bfca7a3f0b3be2d1cd6b46a87",
-      "en_sha256": "dc8cdc7f5f2ec5dca81c4fbefaa760b08aadde8a727274f57ea607f093e5abb3",
-      "origin": "ai"
+      "en_sha256": "dc8cdc7f5f2ec5dca81c4fbefaa760b08aadde8a727274f57ea607f093e5abb3"
     },
     "dataList[id=announcer_battle_defeat_42_1].dlg": {
-      "pl": "Ja także zawiodłam, by spełnić choć jedno z moich długo noszonych pragnień. Nie zabiłam Nursefathers własnymi rękami, nie ochroniła tamtego czegoś, co wiem, że było cenne. Cóż, T.O.M.A.R.A.N.A.I. Ten Ohydny Moment? A Rzecz Aż Nadto Akceptowalna, Ironicznie.",
+      "pl": "Ja też nie spełniłam porządnie żadnego z pragnień. Nie zabiłam Piastunów własnymi rękami i nie ochroniłam czegoś, co było cenne.\nCóż, ale T.N.W.Ż.D.",
       "kr_sha256": "1ad4f764dff4bf8e3346e88d48b91a17beece8035343fa394799d8ae4adaef50",
-      "en_sha256": "0563038eec2af16db6af90d4f494d01c749b973740cd1ac21dd9dffd08a48e82",
-      "origin": "ai"
+      "en_sha256": "0563038eec2af16db6af90d4f494d01c749b973740cd1ac21dd9dffd08a48e82"
     },
     "dataList[id=announcer_battle_win_42_1].dlg": {
-      "pl": "Mówią U.M.A.I.... Umyte? Mięso? A, Idealne. Cóż, mięso zawsze jest niepodważalnie idealnym wyborem pokarmu, ale mam dość. Żadnych straganów w pobliżu sprzedających ten J.F. «cukier smoczej brody»? Hm, jest. No to zdecydowane—dziś menu na kolację L.C.B.T. to arbuzy i cukier smoczej brody.",
+      "pl": "M.Z.D. Ale powoli mi się przejada.\n…Jest tu gdzieś stragan z tą P. zwaną smoczą brodą? Hm. Jest. Zatem dzisiejsze menu firmowej kolacji L.C.B. ustalone: smocza broda z arbuzem.",
       "kr_sha256": "1ba67c32b09e54a62f00e151e5050a9988440bb2f0bfe1b00b877380b61eb55c",
-      "en_sha256": "397db4a62c3a097ee5d242fbbb41b4a17c43eb99589d4896a24b478af983a51e",
-      "origin": "ai"
+      "en_sha256": "397db4a62c3a097ee5d242fbbb41b4a17c43eb99589d4896a24b478af983a51e"
     },
     "dataList[id=announcer_cheer_42_1].dlg": {
-      "pl": "U.I.T.G.A.A.N. Heh. Uciekajcie! Idioci, Tchórze, Głupcy—Anemiczni Awanturnicy, Natychmiast! Hmm? Co to za mina? Czy naprawdę myśleliście, że da się mnie oswoić jak tamtych, których kolej nadeszła przede mną — jak G., R., S., Y., albo I., H., D.Q., H.?",
+      "pl": "W.M. Hm. Znaczy: wysiadka, matoły.\nHm? Czemu tak się na mnie gapicie? Chyba nie liczyliście… że złagodnieję jak G.R.S.I. albo Y.H.D.H.?",
       "kr_sha256": "48aaa3846dbeface74786f7144046e012f7c0e88f887247c4f2229191d519e07",
-      "en_sha256": "b7fc575e5d53613d9ca5c58bd90ad3bf22452618a92aa457ad00de4564468c37",
-      "origin": "ai"
+      "en_sha256": "b7fc575e5d53613d9ca5c58bd90ad3bf22452618a92aa457ad00de4564468c37"
     },
     "dataList[id=announcer_cheer_42_2].dlg": {
-      "pl": "Nie tylko H.C. i S.C. gapią się na mnie... reszta z was też zaczęła. Będziecie tak ukradkiem zerkać na mój miecz, to zrobimy S.Y.N.C., każdy z was.",
+      "pl": "Po H.C. i S.C. przybyło irytujących spojrzeń.\nJeszcze raz zerkniecie na mój miecz tym paskudnym wzrokiem… a wtedy bez wyjątku U.K.",
       "kr_sha256": "fa4b3d9baa6d93a11f897282730ebcfe1fb108af28c2a96dff2bbf2c130502dd",
-      "en_sha256": "8b0a7d9e2d76eac2a28260c8de1a60514d815b0e608da44d798cec8e08f3142b",
-      "origin": "ai"
+      "en_sha256": "8b0a7d9e2d76eac2a28260c8de1a60514d815b0e608da44d798cec8e08f3142b"
     },
     "dataList[id=announcer_danger_42_1].dlg": {
-      "pl": "*puff* Wciąż tak pewny siebie, Clock? Ta narastająca suspensja wybuchnie jak petarda, zanim zdążycie doliczyć do trzech. Jeden... Dwa...",
+      "pl": "Fuu… Zegarze. Wciąż stać cię na luz?\nTo napięcie wybuchnie jak fajerwerk, zanim doliczysz do trzech. Raz… dwa…",
       "kr_sha256": "e5b4b9f61b264273a340af837a4903005119ebf3cf3df53f7ca1b3cf19913af3",
-      "en_sha256": "416927efa00137d02692118c17372151d2935ef72d4fd7bec1acf8c26443defd",
-      "origin": "ai"
+      "en_sha256": "416927efa00137d02692118c17372151d2935ef72d4fd7bec1acf8c26443defd"
     },
     "dataList[id=announcer_disadvatk_attr_42_1].dlg": {
-      "pl": "Skąd zaczerpnęliście tę avant-garde brednię? Hah. Ciekawe.",
+      "pl": "Gdzie się nauczyłeś tej awangardowej bzdury? Ha. Zabawne.",
       "kr_sha256": "12965db55b251d88cb3cff2de0c983fdbb90e5aaf28e20b5151867de2e99aa00",
-      "en_sha256": "b0fd7ec28de700b6868b449fa4c3a4ca3b0db81fb59e7b186c604f647c5a3d11",
-      "origin": "ai"
+      "en_sha256": "b0fd7ec28de700b6868b449fa4c3a4ca3b0db81fb59e7b186c604f647c5a3d11"
     },
     "dataList[id=announcer_disadvatk_physical_42_1].dlg": {
-      "pl": "W.T.H.? I czemu te miotające się ramiona? Próbujecie stoczyć bójkę pięściami z duchem czy coś?",
+      "pl": "C.M.R.? Wymachujesz i wymachujesz? Łapiesz ducha?",
       "kr_sha256": "c5cb2da606930df44efba45625f666bc433a4f21de6b566f11233526dfc61c09",
-      "en_sha256": "44b1255044cecd28a132c418dde56e7d41d9007dd6c5b6eb747898d3668d7ea4",
-      "origin": "ai"
+      "en_sha256": "44b1255044cecd28a132c418dde56e7d41d9007dd6c5b6eb747898d3668d7ea4"
     },
     "dataList[id=announcer_enemy_adv_42_1].dlg": {
-      "pl": "Jakieś plany zapasowe? Cóż, nie ma to znaczenia, nawet jeśli nie. Skoro i tak prawie F.U.B.A.R., błysk nagłej inspiracji może tu dostarczyć odrobinę wartości estetycznej.",
+      "pl": "Macie jakiś plan zapasowy? Cóż. Bez niego też się obejdzie.\nT.P.K. nawet przypadkowa sztuka ma wartość.",
       "kr_sha256": "e59593c3a7ab7952544e0be65163d15bfdfd51fca99938c2ee1330bc99f6c5ab",
-      "en_sha256": "b6e7b0104dcc59365cfea5733f2197a24cd6d2fbf0c5dfb005a658ddddb38c01",
-      "origin": "ai"
+      "en_sha256": "b6e7b0104dcc59365cfea5733f2197a24cd6d2fbf0c5dfb005a658ddddb38c01"
     },
     "dataList[id=announcer_enemy_break_42_1].dlg": {
-      "pl": "... Zamrozić się na miejscu. Śmiejcie się poruszyć palcem, dopóki ktoś was znów nie otaguje.",
+      "pl": "…Zamrożeni. Póki nie odmrożę, ani palcem nie kiwnąć.",
       "kr_sha256": "c89e8ec97c74d92af9857c135a0bdde611402a2490fef0463462f8a1ba7abd3c",
-      "en_sha256": "60982b91dc0bd9da33eb0311825025d548d70513b3e8e062314a8b68d0fc5772",
-      "origin": "ai"
+      "en_sha256": "60982b91dc0bd9da33eb0311825025d548d70513b3e8e062314a8b68d0fc5772"
     },
     "dataList[id=announcer_enemy_destroy_42_1].dlg": {
-      "pl": "Przecięliście to burzące oko porządnie i czysto. S.A.N.G.R.I.A. rzeczywiście.",
+      "pl": "Czysto odcięte to, co zawadzało. Właśnie to jest R.Z.E.Ź.",
       "kr_sha256": "27dd720bb47765fdcde9e1305630327d1d8aa11aa9fcf6ebf63d756b1dee9a66",
-      "en_sha256": "7cfe90c53f35f70a2513f35e6c8ecf773450008461c1feda8227e44e0792c151",
-      "origin": "ai"
+      "en_sha256": "7cfe90c53f35f70a2513f35e6c8ecf773450008461c1feda8227e44e0792c151"
     },
     "dataList[id=announcer_enemy_destroy_42_2].dlg": {
-      "pl": "Gałka oczna Valenciny, ukochany miecz Callisto, ramię Matthiasa, język Dihui Star, twarz Riena. Upewniłam się, że przecinać każdy pojedynczy burzący oko element, gdy opuszczałam to miejsce—by nie musieć się z nimi mierzyć przy powrocie.",
+      "pl": "Oko Valenciny. Ukochany miecz Callisto. Ręka Matthiasa. Język Gwiazdy Mądrości Ziemi. Twarz Rien.\nWszystko, co mnie drażniło, pocięłam, zanim odeszłam. Żeby kiedyś, gdy wrócę, nie musieć na to patrzeć.",
       "kr_sha256": "d500f68597bd47a9bc859063ff8fa12d894803b4907b7d1ab61d17c748449c58",
-      "en_sha256": "94bc8392cee709e7cbfe0b49edb89cfaa1732d2ecfe2234419e6271efb3e57cd",
-      "origin": "ai"
+      "en_sha256": "94bc8392cee709e7cbfe0b49edb89cfaa1732d2ecfe2234419e6271efb3e57cd"
     },
     "dataList[id=announcer_enemy_specialbuff_42_1].dlg": {
-      "pl": "Tsk, przeczuwałam. W.A.—ale róbcie co chcecie, to S.D.",
+      "pl": "Tch. J. D. Ale co by nie robili, i tak T.S.",
       "kr_sha256": "fb2b62dc5939f78aa13847d7d93e9c58d43c6d9faa19a1f0bdb2179f253be131",
-      "en_sha256": "e7f4976f49eeb7331d3c4b8d033dbfca672d308528a23e1d8e308a04bfcc11b6",
-      "origin": "ai"
+      "en_sha256": "e7f4976f49eeb7331d3c4b8d033dbfca672d308528a23e1d8e308a04bfcc11b6"
     },
     "dataList[id=announcer_enemy_specialdebuff_42_1].dlg": {
-      "pl": "Szarżowanie na naszą ekipę B.B. w takim stanie... Co to, jakiś marny eksponat ruchu artystycznego Décadence?",
+      "pl": "W takiej formie rzucać się na A.G.? Chcecie pokazać sztukę spod znaku Décadence?",
       "kr_sha256": "46f7ac8ba7f42cdc484402349cd6e414c04e1c2a79ab82193a6e73e61ce026d3",
-      "en_sha256": "85dace1384af804e4a84bb7d4d79dba487e3b858b991dd01df47b48faa9a7618",
-      "origin": "ai"
+      "en_sha256": "85dace1384af804e4a84bb7d4d79dba487e3b858b991dd01df47b48faa9a7618"
     },
     "dataList[id=announcer_enemy_specialgimmick_42_1].dlg": {
-      "pl": "Rozwiązywaliście kiedyś zagadkę? Prosto jak drut, jeśli utrzymujecie S.T.E.P., jak muzyka albo taniec. Przetrzymujcie tym C.H. jakby od tego zależało wasze życie, a rozwiązanie samo się pokaże.",
+      "pl": "Rozwiązywałeś kiedyś łamigłówki? Jak się idzie K.P.K., to prosty problem.\nWystarczy ruszać Z.Ł. do upadłego, a odpowiedź się znajdzie.",
       "kr_sha256": "59884519f90010c3db856ae246d18b68bd2859e0b8ead96eefe146c345257ab1",
-      "en_sha256": "7ecbcdff22611677b607852a40e433bbd3140fe0ad51cac9d35f67c283985fcc",
-      "origin": "ai"
+      "en_sha256": "7ecbcdff22611677b607852a40e433bbd3140fe0ad51cac9d35f67c283985fcc"
     },
     "dataList[id=announcer_enemy_specialskill_42_1].dlg": {
-      "pl": "Hah. Zamiarzają wystawić swój ruch firmowy—nie ma powodu odmawiać widowiska. Przypasujcie swoją wskazówkę minutową, C.H., i nie zdejmujcie «ocz» z ich występu choćby na minutę.",
+      "pl": "Ha. Chcą pokazać swój popisowy numer, nie ma co odmawiać.\nNapnij wskazówkę minutową i patrz uważnie, Z.Ł.",
       "kr_sha256": "14804a1b48259e352acd66e5819381bfd0d3bfe36b739539f61281d594aa95b2",
-      "en_sha256": "ec12d37e35966c595e96ae40bdac27c57c3c4ccdddb0a0f42d7cc30aa53e01fc",
-      "origin": "ai"
+      "en_sha256": "ec12d37e35966c595e96ae40bdac27c57c3c4ccdddb0a0f42d7cc30aa53e01fc"
     },
     "dataList[id=announcer_equip_42_1].dlg": {
-      "pl": "Powierzanie mi R.M.... Na pewno jesteście przygotowani na to, co wyjdzie z moich ust? Bardzo dobrze. Pokażę wam prawdziwą, oryginalną sztukę skracania.",
+      "pl": "Skoro powierzyliście mi ten M.D.N.… to chyba jesteście gotowi na wszystko?\nDobrze. Pokażę wam prawdziwą sztukę skracania.",
       "kr_sha256": "8a80279d00205a549080a7f1cd1ce92d4264ce899b820f4605d248ef659113df",
-      "en_sha256": "d070755e67af516518df2c19a0ec25863dd1e0556515e9ce4d4a13569ee6fa65",
-      "origin": "ai"
+      "en_sha256": "d070755e67af516518df2c19a0ec25863dd1e0556515e9ce4d4a13569ee6fa65"
     },
     "dataList[id=announcer_killenemy_42_1].dlg": {
-      "pl": "Cóż? Ludzie zwykle wyglądają znacznie lepiej «skrócony», nie sądzicie?",
+      "pl": "No i jak? Skrócony człowiek ładniej wygląda, co?",
       "kr_sha256": "20a0f886765bec677e945ae712adcf9f469d9bed9d0c0d5fcfadbcb793239df7",
-      "en_sha256": "b8fd739bf2381c66588bad820a887f4b973d1e57e8a46a099e05d7e6172411fd",
-      "origin": "ai"
+      "en_sha256": "b8fd739bf2381c66588bad820a887f4b973d1e57e8a46a099e05d7e6172411fd"
     },
     "dataList[id=announcer_multikillenemy_42_1].dlg": {
-      "pl": "*whistle* To dopiero wystawa sztuki stworzona dla oczu.",
+      "pl": "Sztuka warta tego, by zachować ją w oczach.",
       "kr_sha256": "0e0ae9e234e42ec10b7cea122a75d1eb67050187c934e5903a3b7bf8d5185299",
-      "en_sha256": "c964d4c70b7be69b7e48b24f0abb85ee18891139caed425e718eea71e85cafb2",
-      "origin": "ai"
+      "en_sha256": "c964d4c70b7be69b7e48b24f0abb85ee18891139caed425e718eea71e85cafb2"
     },
     "dataList[id=announcer_round_givebigdmg_42_1].dlg": {
-      "pl": "Oho? W końcu wznieśliście się ponad poziom M.T.L. S.C., co?",
+      "pl": "Hoho. Wyszedłeś już z P.S.?",
       "kr_sha256": "511125a7cae3fa38496cda239949fe9e33727d30f1e1e1f1397d6dfcbbff39b0",
-      "en_sha256": "09705f46f410c7ba3d0c0f0516bea9ac56138239286249e072cb976b3d2a7f58",
-      "origin": "ai"
+      "en_sha256": "09705f46f410c7ba3d0c0f0516bea9ac56138239286249e072cb976b3d2a7f58"
     },
     "dataList[id=announcer_round_givebigdmg_42_2].dlg": {
-      "pl": "T.R.A.N.C.H.E.S. Tnę Równo, A Noże: Cóż—Hogi, Eksmisja Świni.",
+      "pl": "U.K.U.W. Ukręcić kark, to ucichną wieprze. Te gnoje.",
       "kr_sha256": "44efa9f69a0786f03d2a0be72a9c99d8c8d260763bc218ba713dfb43d69ce51d",
-      "en_sha256": "1e093044da390ae3c8b5c38002044a93682be7172936d33243930fb62360da56",
-      "origin": "ai"
+      "en_sha256": "1e093044da390ae3c8b5c38002044a93682be7172936d33243930fb62360da56"
     },
     "dataList[id=announcer_round_takebigdmg_42_1].dlg": {
-      "pl": "Przestańcie mówić nudne rzeczy typu «Co teraz robimy?». C.H.I.C.K.—Teraz jest czas P.B.",
+      "pl": "Nie mów takich nudnych rzeczy jak “co teraz”.\nZ.P.N.Ż. Trzeba tylko O.I.N., nie?",
       "kr_sha256": "8d5c5d04d88264c2a9761333df5cf37adf76347ef320bc6493232e2fd4315750",
-      "en_sha256": "bd56d25d6fc0a6456f998816f73c1bd091233d05081d347fd3e5b9175dd43276",
-      "origin": "ai"
+      "en_sha256": "bd56d25d6fc0a6456f998816f73c1bd091233d05081d347fd3e5b9175dd43276"
     },
     "dataList[id=announcer_round_takebigdmg_42_2].dlg": {
-      "pl": "Obwinianie sytuacji, której nie zmienicie, to najbezcelowsza rzecz na świecie. Jeśli chcecie się sprzeczać o słuszności, zróbcie to, gdy wrócimy O.T.B.—battle royale.",
+      "pl": "Nie ma nic bardziej bezsensownego niż obwinianie sytuacji, której nie da się zmienić.\nWięc kto miał rację, rozstrzygnijcie W.A., w battle royale.",
       "kr_sha256": "7d0eb2c4d38993574a11b62630f38417a58e4f17e958f2b6515c8ca790608573",
-      "en_sha256": "06e18a301c89fef3a17526a4af3680898d5a5c75ee67432fce5116ff13180720",
-      "origin": "ai"
+      "en_sha256": "06e18a301c89fef3a17526a4af3680898d5a5c75ee67432fce5116ff13180720"
     },
     "dataList[id=announcer_specialcheer_42_1].dlg": {
-      "pl": "Pokrajani jak te kiełbaski w kształcie ośmiornicy, jakie kiedyś robiłam.",
+      "pl": "Wygląda to jak moje parówki-ośmiorniczki.",
       "kr_sha256": "99767ff9be8fb7d7ddb65b2ffc4bc44f662815e58b3748789c631d76520e5085",
-      "en_sha256": "195546f7e5417b0e20a896b4a04497b73e2ee4596d1cdce2b3d8f16d6d7255c0",
-      "origin": "ai"
+      "en_sha256": "195546f7e5417b0e20a896b4a04497b73e2ee4596d1cdce2b3d8f16d6d7255c0"
     },
     "dataList[id=announcer_specialcheer_42_2].dlg": {
-      "pl": "Haha... Kompletny i totalny chaos—a Shuraba. Czy bycie zaganianym do kąta za każdym razem zainspirowało tę sympatię dla brudnej i mrocznej estetyki artystycznej, hm?",
+      "pl": "Ha, ha… Chaos. Istne pobojowisko.\nCiągle zapędzani w kozi róg, zaczęliście uprawiać sztukę nędzną i rozpaczliwą?",
       "kr_sha256": "c7aec8c033fa087ac6a0c782629d74329b03827dae3f0a4a6b4fa31b3b617d55",
-      "en_sha256": "8ac1bcc927a609ce063360c3a222299fc86e138097a771c61be944854172a57b",
-      "origin": "ai"
+      "en_sha256": "8ac1bcc927a609ce063360c3a222299fc86e138097a771c61be944854172a57b"
     }
   }
 }

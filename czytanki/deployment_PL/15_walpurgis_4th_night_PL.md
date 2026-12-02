@@ -190,63 +190,63 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Punkt wyboru 1**
 
-Znów dotarliśmy do korytarzy Zespołu Szkoleniowego.
+Znów dotarliśmy do korytarza Zespołu Szkoleniowego.
 
-Zgodnie z instrukcją szkoleń roboczych, by przetrwać wstrząs Południa Violet, potrzebna będzie Tarcza Interwencji Fizycznej.
+Żeby przetrwać falę uderzeniową Fioletowego Południa, potrzebujemy Osłony przed Ingerencją Fizyczną, opisanej w podręczniku szkolenia zawodowego.
 
-Zgromadzeni w korytarzu, wspominając słowa Hod, Sephirah Zespołu Szkoleniowego, po chwili odmętu — gdzieś znów wyleciały pociski.
+Gdy zebraliśmy się w korytarzu, pamiętając słowa Hod, Sephirah Zespołu Szkoleniowego, znikąd, tak jak poprzednio, nadleciały pociski.
 
-Wokół trafionych Grzeszników migają czerwone pola siłowe.
+Wokół trafionych Grzeszników zamigotało czerwone pole siłowe.
 
-'Zobaczmy... Zgodnie z rozkładem mamy trochę czasu do kolejnego Południa.'
+“Według harmonogramu mamy jeszcze trochę czasu do następnego Południa.”
 
-Jeden z Grzeszników dostrzegł przybitą na ścianie korytarza instrukcję postępowania awaryjnego.
+Zanim weszliśmy do holu, jeden z Grzeszników, rozglądając się po korytarzu, wypatrzył na ścianie instrukcję postępowania w sytuacjach awaryjnych.
 
-Zawierała opis aktywowania przez konsolę systemów Regeneratora połączonych z Zespołem Bezpieczeństwa.
+Opisano w niej, jak przez konsolę w korytarzu uruchomić system regeneratorów połączony z Zespołem Bezpieczeństwa.
 
-'To brzmi na warte spróbowania.'
+“Chyba warto spróbować.”
 
-Jeśli się spieszyć, może zdążymy uruchomić Regenerator przed Południem.
+Jeśli się pospieszymy, może zdążymy uruchomić regenerator przed nadejściem Południa.
 
-*Wybór:* Kto uruchomi Regenerator?
+*Wybór:* Który Grzesznik uruchomi regenerator?
 
-*Sukces:* Twarz Grzesznika się rozjaśnia, gdy czyta instrukcję.
+*Sukces:* Grzesznik pilnie studiuje instrukcję, aż w końcu się rozpromienia.
 
-Wnet komunikat oznajmia, że układ rozpoznawczy Regeneratora został zmodyfikowany, przywracając większość funkcji Regeneratora.
+Wkrótce komunikat oznajmia, że zmodyfikowano algorytm rozpoznawania regeneratora, i większość jego funkcji wraca do działania.
 
 *Dalej: ciąg dalszy poniżej.*
 
-*Porażka:* Twarz Grzesznik robi się ponura, gdy czyta instrukcję w kółko.
+*Porażka:* Grzesznik pilnie studiuje instrukcję, ale minę ma nietęgą.
 
-Chyba trafił na mur; przez chwilę mrużył oczy na kartkę...
+Coś najwyraźniej nie wychodzi. Ślęczy nad tym dość długo, aż w końcu…
 
-... aż w końcu udało mu się ponownie uruchomić podstawowe funkcje Regeneratora.
+Grzesznikowi udaje się uruchomić podstawowe funkcje regeneratora.
 
-Do następnej Próby nie zostało dużo czasu.
+Do następnej Próby zostało niewiele czasu.
 
-Nie było czasu dłużej potykać się z tą konsolą. Z Grzesznikami pośpieszyliśmy do holu.
+Nie mamy już chwili na mocowanie się z konsolą, więc razem z Grzesznikami wchodzę do holu.
 
 **Ciąg dalszy wydarzenia** *(po sukcesie)*
 
-Wygląda na to, że oprócz podstawowych funkcji Regeneratora możemy przywrócić jeden z dezaktywowanych systemów Zespołu Bezpieczeństwa.
+Oprócz podstawowych funkcji regeneratora chyba da się włączyć jeden z wyłączonych systemów Zespołu Bezpieczeństwa.
 
-Który system reaktywujemy?
+Który system włączyć?
 
 **Wybór 1:** Regenerator Mk2
 
-Regenerator Mk2 został reaktywowany.
+Regenerator Mk2 został włączony.
 
-Czuję, jak ciała Grzeszników szybko się odbudowują.
+Czuję, jak ciała Grzeszników szybko się regenerują.
 
-Zmęczenie i drobne rany również wkrótce całkowicie zniknęły.
+Zmęczenie i rany wkrótce znikają bez śladu.
 
-**Wybór 2:** Mental Corruption Neutralizing Gas
+**Wybór 2:** Gaz neutralizujący skażenie umysłu
 
-Mental Corruption Neutralizing Gas został aktywowany.
+Gaz neutralizujący skażenie umysłu został włączony.
 
-Grzesznicy wszyscy wyglądają na zauważalnie swobodniejszych, jakby im się oczyściły głowy.
+Grzesznicy wyglądają na znacznie spokojniejszych, jakby rozjaśniło im się w głowach.
 
-Jesteśmy teraz wszyscy gotowi stoczyć następną bitwę.
+Są w wyraźnie lepszej formie, na tyle, że kolejna walka nie będzie problemem.
 
 **Części (anatomia):**
 

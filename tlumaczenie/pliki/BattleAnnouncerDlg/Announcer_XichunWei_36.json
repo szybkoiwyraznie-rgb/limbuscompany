@@ -1,196 +1,164 @@
 {
   "entries": {
     "dataList[id=announcer_advatk_attr_36_1].dlg": {
-      "pl": "- Celnik cios w słabość.\n- Jak krótko... To muszą być nauki Meursaulta.\n- Mm...\n- M-mogłaby Pani przynajmniej coś odpowiedzieć, Moja Pani.",
+      "pl": "- Trafiłam w słaby punkt.\n- Jakże zwięźle… Nauki Meursaulta, jak widzę.\n- Hm…\n- P-proszę chociaż odpowiedzieć, panienko.",
       "kr_sha256": "92ef64a927b2479ade12ed28a9b4f51fcac003e2160d30a681d3680f194c51fd",
-      "en_sha256": "db28796e3ca834cde35732647336df3ce175eb6dbad4d328b4ea997b6d850796",
-      "origin": "ai"
+      "en_sha256": "db28796e3ca834cde35732647336df3ce175eb6dbad4d328b4ea997b6d850796"
     },
     "dataList[id=announcer_advatk_physical_36_1].dlg": {
-      "pl": "- Brawo...! Brawo, Moja Pani! Daję temu manewrowi dziesięć na dziesięć!\n- Hmph, zrobiłabym to po omacku.",
+      "pl": "- Ten ruch przed chwilą… bez dwóch zdań sto punktów na sto, panienko!\n- Hmf, coś takiego? Zrobiłabym to z zamkniętymi oczami.",
       "kr_sha256": "4a305902ba35b6890f70f76b76a2759d47cbf841e84233875234abe51ea5a694",
-      "en_sha256": "d2dc0fb5ae21df2ec5a1d416b2aba8d7af799cd7b5915b5ebe0097de70e3a015",
-      "origin": "ai"
+      "en_sha256": "d2dc0fb5ae21df2ec5a1d416b2aba8d7af799cd7b5915b5ebe0097de70e3a015"
     },
     "dataList[id=announcer_ally_adv_36_1].dlg": {
-      "pl": "- Hej... może mam w sobie prawdziwy potencjał geniuszu.\n- Oczywiście, Moja Pani. Tylko Faust i Yi Sang mogą śnić o dorównaniu waszej geniusności—\n- Za dużo, Wei. Za dużo.\n- ... Przeprosiny.",
+      "pl": "- Może ja… jestem całkiem genialna?\n- Ależ oczywiście. Bystrość panienki jest na poziomie Faust i Yi Sanga, jak sąd…\n- Chyba przesadzasz, Wei.\n- …Przepraszam.",
       "kr_sha256": "55ef9be9f5f402c4a6f40ea6e3c80478e3e9d9987cdb12e57113a81b9d8f241b",
-      "en_sha256": "26912fa9278527ba73230222a103874476536d4091773d432f725d311c9c33ab",
-      "origin": "ai"
+      "en_sha256": "26912fa9278527ba73230222a103874476536d4091773d432f725d311c9c33ab"
     },
     "dataList[id=announcer_ally_advex_36_1].dlg": {
-      "pl": "- Może sytuacja każe zachować ostrożność...\n- Chyba o tym mówił „instynkt”, o którym wspominał brat Baoyu? Mój instynkt mówi mi, że... że dam radę.\n- Poddam się osądowi Mojej Pani.",
+      "pl": "- W takiej sytuacji może lepiej cofnąć ruch…\n- To chyba jest to “przeczucie”, o którym mówił brat Baoyu. Jakoś tak… czuję, że dam radę.\n- Skoro panienka tak uznała, będę posłuszny.",
       "kr_sha256": "5fddac3a4419addad981a1b33968c5dc3620828e479d85163d8fbc1117093d09",
-      "en_sha256": "d85491027f199d20c9d3d8f3cead1a93f75dd0b136861eeabbf4b2a232dd4325",
-      "origin": "ai"
+      "en_sha256": "d85491027f199d20c9d3d8f3cead1a93f75dd0b136861eeabbf4b2a232dd4325"
     },
     "dataList[id=announcer_ally_break_36_1].dlg": {
-      "pl": "- Moja Pani... zdaje się, że członkowie waszego klanu są dość... nieprzytomni.\n- Serio...? Ile oni w ogóle harowali?!",
+      "pl": "- Panienko… członkowie klanu zdają się być w osobliwym stanie…\n- Co jest…? Ile oni pracowali, że już padli?!",
       "kr_sha256": "e49c89435b724a357b4ee6e4643de4afec59ce315f3c161e73ce59d995855052",
-      "en_sha256": "9753f3a5078a67ec83e450ff9e37bc6c0851ded8a72afe77df5c5a895058eaa7",
-      "origin": "ai"
+      "en_sha256": "9753f3a5078a67ec83e450ff9e37bc6c0851ded8a72afe77df5c5a895058eaa7"
     },
     "dataList[id=announcer_ally_dead_36_1].dlg": {
-      "pl": "- Jeden z członków waszego klanu, pomagający przy papierach, właśnie... zemdlewał.\n- ... Haah. Tak, odstawcie go do domu. Resztę jego roboty przejmiesz ty, Wei.\n- ... Przepraszam?! Moja Pani, co— Moja Pani!?",
+      "pl": "- Jeden z członków klanu, który pomagał przy papierach… właśnie zemdlał.\n- …Haa. Odeślij go szybko do domu. Resztę jego pracy przejmie Wei.\n- …Słucham?! Panienko, co panienka… Panienko?!",
       "kr_sha256": "07afdeab28fd0f03a96fa5815daab5f229230763f076fb903ec1c0658a8853f5",
-      "en_sha256": "b2cd028c6847199d1858b816ed036c4b4d935fca8a713fa1926429ff68f50772",
-      "origin": "ai"
+      "en_sha256": "b2cd028c6847199d1858b816ed036c4b4d935fca8a713fa1926429ff68f50772"
     },
     "dataList[id=announcer_ally_specialbuff_36_1].dlg": {
-      "pl": "- Czemu pomagają mi nagle? W jaką graną tu grę?\n- To jest podejrzane istotnie, lecz... nie zdaje się szczególnie szkodliwe.",
+      "pl": "- Nagle mi pomagają… Co to za sztuczki?\n- Nie brak w tym podejrzanych stron… ale nic szczególnie dziwnego nie widzę.",
       "kr_sha256": "98d5fef6cfa38522ed68225d49e32978e74367f230187954bde191aab3704a19",
-      "en_sha256": "faf5e0ed63a5ac392cc7a48b7a7ab52a1db00730f494587fae12e8c28fd0ffab",
-      "origin": "ai"
+      "en_sha256": "faf5e0ed63a5ac392cc7a48b7a7ab52a1db00730f494587fae12e8c28fd0ffab"
     },
     "dataList[id=announcer_ally_specialdebuff_36_1].dlg": {
-      "pl": "- Moja Pani, nosi Pani tę samą minę, którą Gregor miał na koniec swoich zajęć.\n- ... Nie aż tak. Jestem tylko trochę lekko niezdrowa.",
+      "pl": "- Ma panienka minę jak ten Gregor po skończonych zajęciach.\n- …Aż tak źle nie jest. Po prostu trochę gorzej się czuję.",
       "kr_sha256": "4f7f88b31aeb286be328e5dfac0d6c90846d2c305995c339b41a2a56c13d9dbf",
-      "en_sha256": "f37a2b75b26937097c8eb04c2a35875d9b0c24cd383eb0e436a010355e18ca2f",
-      "origin": "ai"
+      "en_sha256": "f37a2b75b26937097c8eb04c2a35875d9b0c24cd383eb0e436a010355e18ca2f"
     },
     "dataList[id=announcer_battle_defeat_36_1].dlg": {
-      "pl": "- Niech ta wygrana nie odbija się na głowie... Następnym razem nie przegra.\n- Moja Pani...\n- ... Wei, wychodzimy.\n- ... Bardzo dobrze. Przygotuję zasoby do analizy dzisiejszego pojedynku.",
+      "pl": "- Nie ciesz się za bardzo tym zwycięstwem. Następnym razem… nie przegram.\n- Panienko…\n- Wracamy, Wei.\n- …Przygotuję materiały, żebyśmy mogli przeanalizować dzisiejszy sparing.",
       "kr_sha256": "99ef1cc709399b5907e3faf72e2deba00ba50ced71ddb41760b2fb993f4558cb",
-      "en_sha256": "66eff6b5326a4d566bab073fae094f602fcabbf0595677ecc302249e5e259362",
-      "origin": "ai"
+      "en_sha256": "66eff6b5326a4d566bab073fae094f602fcabbf0595677ecc302249e5e259362"
     },
     "dataList[id=announcer_battle_win_36_1].dlg": {
-      "pl": "- Skończone zwycięstwo, gratulacje, Moja Pani. Przy takich performansach... nawet dzieci czterech wielkich rodzin będą musiały uznać waszą kompetencję.\n- ... To wszystko zasługa ich znakomitych lekcji. Nauczyłam się wiele.",
+      "pl": "- Gratuluję doskonałego zwycięstwa, panienko. Przy takim wyniku… nawet dzieci czterech wielkich rodów będą musiały to uznać.\n- …To dzięki dobrym lekcjom. Wiele się nauczyłam.",
       "kr_sha256": "2c032db475fcb4bb6afa7b14afe81ddec8faa397db9e7e5efc8f7dce8125e84e",
-      "en_sha256": "b4babc54313cfe353a9b640b493a9d2b93e7345b7df1fe7ad579da6a2bc9747c",
-      "origin": "ai"
+      "en_sha256": "b4babc54313cfe353a9b640b493a9d2b93e7345b7df1fe7ad579da6a2bc9747c"
     },
     "dataList[id=announcer_cheer_36_1].dlg": {
-      "pl": "- Ten pojedynek nie powinien sprawiać Mojej Pani kłopotu. Z waszą mądrością, odwagą, wytrwałością, wyczuciem mody, waszą pasjonującą—\n- Wei... Czy od niedawna bawisz się z Outis? Przestań, to żenujące.",
+      "pl": "- Taki sparing to dla panienki drobnostka. Jako głowa rodu Hongyuan, mądra, odważna, sumienna, elegancka i pełna pasji panienka…\n- Wei… Ty się ostatnio nie zadajesz z tą całą Outis? Przestań, to żenujące.",
       "kr_sha256": "12f95eac3ca2ebf4434a635b2432bd007430c790a3236d2572697ea9ffc33037",
-      "en_sha256": "43d3a4e2bc53d4dfab825e91d6322fc073bedee73bb9552390bff5bc59d89115",
-      "origin": "ai"
+      "en_sha256": "43d3a4e2bc53d4dfab825e91d6322fc073bedee73bb9552390bff5bc59d89115"
     },
     "dataList[id=announcer_cheer_36_2].dlg": {
-      "pl": "- Nie trzeba aż tak się denerwować, Moja Pani.\n- ... Naprawdę aż tak to widać?\n- Mniej niż kiedyś. Za to chyba zawdzięczamy Rodion.",
+      "pl": "- Nie trzeba się tak denerwować, panienko.\n- …Aż tak widać?\n- O wiele mniej niż dawniej. To zapewne zasługa Rodion i jej lekcji pokerowej twarzy.",
       "kr_sha256": "7897439781a615b864055044fc8c8afe2649f00a821449942b1ccd871fae9586",
-      "en_sha256": "c967bbe5e542eec7b43b48c5671169a9e27a52f900ea02f12c2fe966684648fc",
-      "origin": "ai"
+      "en_sha256": "c967bbe5e542eec7b43b48c5671169a9e27a52f900ea02f12c2fe966684648fc"
     },
     "dataList[id=announcer_danger_36_1].dlg": {
-      "pl": "- ... Zostały ledwie dni do głosowania, Moja Pani.\n- Tak, muszę wkalkulować jakiś namacalny postęp, i to szybko. Coś konkretnego na tyle, by zmienić ich zdanie.",
+      "pl": "- …Do głosowania zostało niewiele dni, panienko.\n- Do tego czasu muszę jakoś pokazać wyniki. Konkretne wyniki, które zmienią ich zdanie.",
       "kr_sha256": "2bb444df75f5a2abc73c08be1831dde3af2ee08fdace7f292b5ad5d0173ceea6",
-      "en_sha256": "765a5c85c3487c5f5e10b65a766d76ee1652750ac7385e65b6a38a3f41614157",
-      "origin": "ai"
+      "en_sha256": "765a5c85c3487c5f5e10b65a766d76ee1652750ac7385e65b6a38a3f41614157"
     },
     "dataList[id=announcer_disadvatk_attr_36_1].dlg": {
-      "pl": "- Moja Pani...?\n- ... Z-zapomnij, że to widziałeś! To tylko poślizgnęła, tyle.",
+      "pl": "- Panienko…?\n- …Z-zapomnij, co widziałeś! To była pomyłka.",
       "kr_sha256": "7400c04c8ac57a672707d4aaefdf7a6652ddcdbee9b226d4a435a5d4d0262c00",
-      "en_sha256": "7bd76ad3f486ce976d277d5e6aca5bf25b14e82819e6013324d812eb3a606481",
-      "origin": "ai"
+      "en_sha256": "7bd76ad3f486ce976d277d5e6aca5bf25b14e82819e6013324d812eb3a606481"
     },
     "dataList[id=announcer_disadvatk_physical_36_1].dlg": {
-      "pl": "- To, em... zdaje mi się, że Moja Pani przyniosła nie tę broń.\n- H-hej... ten Heathcliff powiedział mi, że w walce liczy się morale, okej?",
+      "pl": "- Panienka chyba… przyniosła nie tę broń.\n- No… ten cały Heathcliff mówił, że liczy się impet, jasne?",
       "kr_sha256": "59980cdb2e6839aada4e44b163efed57344ea93af9688f8af2711b0104ab5389",
-      "en_sha256": "bc3a698e379e5ea2f30ac75f3e437f1844e4105b5c0d1e65a47d1e04905a5127",
-      "origin": "ai"
+      "en_sha256": "bc3a698e379e5ea2f30ac75f3e437f1844e4105b5c0d1e65a47d1e04905a5127"
     },
     "dataList[id=announcer_enemy_adv_36_1].dlg": {
-      "pl": "Wielcy Fikserzy z opowieści Don Quixote nigdy, przenigdy się nie poddali, bez względu na próbę, jaka ich spotkała. Ja też się nie cofnę. Nie, jeśli chcę być tak jaśniejącą jak oni.",
+      "pl": "Wielcy Fikserzy, o których opowiadała Don Quixote, nie ugięli się nawet przed takimi przeciwnościami. Jeśli chcę lśnić jak oni… ja też nie mogę się cofnąć przed taką przeszkodą.",
       "kr_sha256": "f0529e653c3c397b086bcf29c8c255fe9de7f201e2fbe3ec78c6f94ff8a99d07",
-      "en_sha256": "cb9f873658c774109c72af02d58d244270aee52f690ab83bbafab135cce81836",
-      "origin": "ai"
+      "en_sha256": "cb9f873658c774109c72af02d58d244270aee52f690ab83bbafab135cce81836"
     },
     "dataList[id=announcer_enemy_break_36_1].dlg": {
-      "pl": "- To zdaje się dobre miejsce, by zakończyć pojedynek.\n- Hej, nie dawaj się tu zabić. Jesteś jednym z obywateli Hongyuan, o których muszę dbać jako Hierarcha.",
+      "pl": "- To tylko sparing, więc na tym koniec.\n- Nie ryzykuj życia bez potrzeby. Skoro zostałam głową rodu, ty też jesteś człowiekiem Hongyuan, o którego muszę dbać.",
       "kr_sha256": "8346b6dc150c744086af56e0b8572f8e0d7364123e7c45576928e1d52cd9fd58",
-      "en_sha256": "d49e830e79a89b955f15154ecc97aee3bd80eae85a3dcf7b4b3c9a645debb293",
-      "origin": "ai"
+      "en_sha256": "d49e830e79a89b955f15154ecc97aee3bd80eae85a3dcf7b4b3c9a645debb293"
     },
     "dataList[id=announcer_enemy_destroy_36_1].dlg": {
-      "pl": "Będzie im dość trudno knuć intrygi bez ich kończyn.",
+      "pl": "Bez rąk i nóg przez jakiś czas trudno im będzie knuć.",
       "kr_sha256": "e11a83ded1ac5cd01d9913e8beaca599c17b6b8a47ee0d9e998bb98978596388",
-      "en_sha256": "cdb49e78500f7cd35181ab3d04a4e75846a2a8a50fcb875bbdf9cac0522b7bed",
-      "origin": "ai"
+      "en_sha256": "cdb49e78500f7cd35181ab3d04a4e75846a2a8a50fcb875bbdf9cac0522b7bed"
     },
     "dataList[id=announcer_enemy_destroy_36_2].dlg": {
-      "pl": "Teraz powinienem mieć trochę czasu na naukę i trening bez martwienia się o zasadzkę.",
+      "pl": "Skoro ich siły tak się wykruszyły, nikt mi nie przeszkodzi ani w nauce, ani w sparingach.",
       "kr_sha256": "317625b69836a96eb70b8b30da92a0e8ea1ca7bcaa36ee2b20a04cf1747df400",
-      "en_sha256": "8536f47360d37d0e69cc42cd659f6eaaea55c34821d794d720388cd0c23ced2c",
-      "origin": "ai"
+      "en_sha256": "8536f47360d37d0e69cc42cd659f6eaaea55c34821d794d720388cd0c23ced2c"
     },
     "dataList[id=announcer_enemy_specialbuff_36_1].dlg": {
-      "pl": "- ... Hej, chyba te lekcje działają.\n- I cieszę się z tego. Zdaje się, że mają całkiem niezłe umiejętności w sztuce nauczania.",
+      "pl": "- …Chyba lekcje przynoszą efekty?\n- Cieszę się, że okazali się dla panienki dobrymi nauczycielami.",
       "kr_sha256": "112517bfb88596918debd93353379c09629520def8ac01c59be6e65bbfccdff1",
-      "en_sha256": "ecb158c9bde8217630e02741f03e8d3c312176e9b347261ef9845e8e46e6cd8e",
-      "origin": "ai"
+      "en_sha256": "ecb158c9bde8217630e02741f03e8d3c312176e9b347261ef9845e8e46e6cd8e"
     },
     "dataList[id=announcer_enemy_specialdebuff_36_1].dlg": {
-      "pl": "- Zdają się być lekko niezdrowi.\n- Co znaczy sposobność dla mnie. Mercyi i tak im nie miałam pokazywać.",
+      "pl": "- Wyglądają na osłabionych.\n- Dla mnie to okazja. I tak nie zamierzałam im odpuszczać.",
       "kr_sha256": "677227fbafeaa6588dadbb16132672826afc64f5cf240774ec413cc616317e23",
-      "en_sha256": "69d1186d57753263f28f000bc6e97024d3726e19f5a9a570211ed80643231492",
-      "origin": "ai"
+      "en_sha256": "69d1186d57753263f28f000bc6e97024d3726e19f5a9a570211ed80643231492"
     },
     "dataList[id=announcer_enemy_specialgimmick_36_1].dlg": {
-      "pl": "... A myślałem, że widziałem już wszystko, co do zobaczenia tutaj, w Daguanyuan... Chyba będę musiał utrzymywać gardę.",
+      "pl": "…Że też w Daguanyuan zostały sztuczki, których nie znam… Nie mogę tracić czujności.",
       "kr_sha256": "67b15ae2cfcfdd364b8390fc1f241cda954ff5a38bf8d667c7070765e3b5df9d",
-      "en_sha256": "e2321e13581aa7ff6403e2b134a8c11dd02f9e963d8c5b0e43487081437dffdf",
-      "origin": "ai"
+      "en_sha256": "e2321e13581aa7ff6403e2b134a8c11dd02f9e963d8c5b0e43487081437dffdf"
     },
     "dataList[id=announcer_enemy_specialskill_36_1].dlg": {
-      "pl": "- Moja Pani, trzeba zastosować naszą najlepszą strategię, albo ryzykować porażkę.\n- Zgoda. Muszę wlać w to wszystko, czego się nauczyłam.",
+      "pl": "- Panienko, bez najlepszego ruchu trudno będzie o pewne zwycięstwo.\n- Tak. Ja też muszę teraz włożyć w to wszystko, czego się nauczyłam.",
       "kr_sha256": "8daa428762e1bbc12257d6d9a6c03b67b79c56ac2eb9432bad7251e6c62175ff",
-      "en_sha256": "a39d74d1e9f56474a0b1970505ef5cd39cf81ce00276ca4a29da3dfc6b9e6e0e",
-      "origin": "ai"
+      "en_sha256": "a39d74d1e9f56474a0b1970505ef5cd39cf81ce00276ca4a29da3dfc6b9e6e0e"
     },
     "dataList[id=announcer_equip_36_1].dlg": {
-      "pl": "- Co ty robisz...?\n- Tworzę szczegółowy zapis lekcji i pojedynków naszej Pani.\n- C-co?! Po co ty to robisz!?\n- Cóż, uznałem, że korzystnie jest zostawić jak najwięcej zapisów waszych czynów, skoro została Moją Panią Hierarchą Rodziny.",
+      "pl": "- Co to jest…?\n- Prowadzę zapis lekcji i sparingów panienki.\n- C-co?! Po co ci coś takiego?!\n- Hm, hm… Skoro panienka została głową rodu, uważam, że takich zapisów warto zostawić jak najwięcej.",
       "kr_sha256": "000ffe57e608b4f82859178e97abb7ceeb77c5d488ac57bccbca012110525389",
-      "en_sha256": "dd9d670db44eb7d045bc04ec761626660ca4b2a2d0e9a9bbc23c5e2d3bd6af8b",
-      "origin": "ai"
+      "en_sha256": "dd9d670db44eb7d045bc04ec761626660ca4b2a2d0e9a9bbc23c5e2d3bd6af8b"
     },
     "dataList[id=announcer_killenemy_36_1].dlg": {
-      "pl": "- Pokonaliście przeciwnika wspaniałym manewrem.\n- ... Odstawcie ich do lekarza. Zapłacę za leczenie, jeśli trzeba.",
+      "pl": "- Wspaniale panienka powaliła przeciwnika.\n- …Zabierz go do medyka. Zapłacę srebrem.",
       "kr_sha256": "ed9fb05dc4d20916b7befce5917769536a4258f23cdaa1f1956e2c75a77c5780",
-      "en_sha256": "43bad22b8d30cec3fe03b58a17ea1a507c5d49c450176394366500a31454aac7",
-      "origin": "ai"
+      "en_sha256": "43bad22b8d30cec3fe03b58a17ea1a507c5d49c450176394366500a31454aac7"
     },
     "dataList[id=announcer_multikillenemy_36_1].dlg": {
-      "pl": "- Pustość dźwięku, formy i umysłu. Wchłonęła Pani jego naukę do serca, Moja Pani.\n- Ale mogę zrobić lepiej. Sinclair zrobił.",
+      "pl": "- Bez dźwięku. Bez formy. Bez myśli. Przyswoiła sobie panienka jego nauki.\n- Jeszcze mi brakuje. Sinclair… był lepszy ode mnie.",
       "kr_sha256": "5246687519933c651ea90fabdac355b3798d864bd4a5b428ace7819b03a6c953",
-      "en_sha256": "69431bd0dc4d590449689a98aeb75f4c17cfc3df1acfef98dcb1cebb93491aab",
-      "origin": "ai"
+      "en_sha256": "69431bd0dc4d590449689a98aeb75f4c17cfc3df1acfef98dcb1cebb93491aab"
     },
     "dataList[id=announcer_round_givebigdmg_36_1].dlg": {
-      "pl": "Z pewnością szybko przejęliście przewagę w bitwie. W tym tempie ten pojedynek powinien dość prędko zakończyć się na waszą korzyść, Moja Pani.",
+      "pl": "Od razu zdobyła panienka przewagę. W tym tempie i ten sparing wygra panienka bez trudu.",
       "kr_sha256": "103f0916613f775911dfd7d696f84cf775e39f3e91f2f221dd73ef1e18848e16",
-      "en_sha256": "e3116b51c8c2f8e1a88b2a67e0fe02b41b432f480b569b9ade7d4fc1a3718244",
-      "origin": "ai"
+      "en_sha256": "e3116b51c8c2f8e1a88b2a67e0fe02b41b432f480b569b9ade7d4fc1a3718244"
     },
     "dataList[id=announcer_round_givebigdmg_36_2].dlg": {
-      "pl": "- Rzadko kiedy szło to tak gładko, nawet w J&J...\n- J&J? Czy Moja Pani ma na myśli Jianghu Journeys, tę grę, którą Ishmael prowadził na stole?\n- To nie gra, Wei. To przygoda.",
+      "pl": "- Nawet w Wędrówkach po Jianghu rzadko szło tak gładko…\n- W Wędrówkach po Jianghu? Ma panienka na myśli tę zabawę na stole, którą prowadzi ta Ishmael?\n- To nie zabawa. To przygoda.",
       "kr_sha256": "2a4b6e88edbc11cca1c078b4f31e03899bff29f106993040d3a47725cb0b8941",
-      "en_sha256": "13900efe831405dc33b0f3e8ff6b393bea05ecb3defb2c899ca1e7c167dbdf8c",
-      "origin": "ai"
+      "en_sha256": "13900efe831405dc33b0f3e8ff6b393bea05ecb3defb2c899ca1e7c167dbdf8c"
     },
     "dataList[id=announcer_round_takebigdmg_36_1].dlg": {
-      "pl": "- Moja Pani...!\n- Nie pomagaj mi, Wei. Jestem Hierarchą Rodziny Hongyuan... Powinnam zdołać przezwyciężyć próbę taką jak ta.",
+      "pl": "- Panienko…!\n- Nie pomagaj mi, Wei. Głowa rodu Hongyuan… nie może nie podołać takiej marnej próbie, prawda?",
       "kr_sha256": "8bc21fe9ef192b77d42766b905581b531f7790e5660fad5f0c3118a09caa231a",
-      "en_sha256": "9bb65a8fc615f50ab8adea9a8a307d5f3b043754dda9852f05898f6ae235f95b",
-      "origin": "ai"
+      "en_sha256": "9bb65a8fc615f50ab8adea9a8a307d5f3b043754dda9852f05898f6ae235f95b"
     },
     "dataList[id=announcer_round_takebigdmg_36_2].dlg": {
-      "pl": "W La Manchaland... podczas wojny o Hierarchę Rodziny... straciłam już za wiele dobrych ludzi. Nie mogę być wiecznie niezdarną kandydatką.\nJia Xichun, Hierarcha Rodziny Hongyuan, już nigdy nie zawiedzie swoich ludzi.",
+      "pl": "W La Manchalandzie i w wojnie o tytuł głowy rodu straciłam wielu z klanu. Nie mogę zostać tamtą nieporadną kandydatką.\nJa, głowa rodu Hongyuan, nie stracę tych, którzy we mnie wierzą.",
       "kr_sha256": "e61ce5e0bfd82a0af99ed3145044287654c4e811089cd4dcabc4d14f8857d02d",
-      "en_sha256": "664e33b332aa929d2d312fa07896f9aa7fd3a4e92658f3a027e41d9a794a0623",
-      "origin": "ai"
+      "en_sha256": "664e33b332aa929d2d312fa07896f9aa7fd3a4e92658f3a027e41d9a794a0623"
     },
     "dataList[id=announcer_specialcheer_36_1].dlg": {
-      "pl": "- Chyba pora, by Moja Pani odeszła na odpoczynek.\n- ... Nie, nie. Wciąż mam całe mnóstwo do nauczenia się.",
+      "pl": "- Chyba pora odpocząć, panienko.\n- …Nie. Mam jeszcze całą górę rzeczy do nauczenia.",
       "kr_sha256": "d89b7f506705041fa3f34062c7fe05d736cb268df430030d06f5f0f26f8dbae8",
-      "en_sha256": "7c82926f67cecacc9e328f2be302a55600cfc15c66ad6a454c8b0a476800a698",
-      "origin": "ai"
+      "en_sha256": "7c82926f67cecacc9e328f2be302a55600cfc15c66ad6a454c8b0a476800a698"
     },
     "dataList[id=announcer_specialcheer_36_2].dlg": {
-      "pl": "Myślałam, że całe życie przygotowuję się na bycie Hierarchą Rodziny... ale nigdy nie czułam presji, dopóki teraz. Dopóki nie wypracowałam sobie twardego obrazu, jaką wizję Hongyuan mam.\nByłam wtedy tak niepełna... zarówno w nauce, jak i w wysiłku.",
+      "pl": "Myślałam, że zawsze dawałam z siebie wszystko, by zostać głową rodu… a dopiero teraz, kiedy wiem, jaki Hongyuan chcę zbudować, to czuję.\nBrakowało mi. I nauki, i wysiłku.",
       "kr_sha256": "c5ebe114fb17b26761119871e4b6aeeb67044ff811703d34885ff7ec1a282129",
-      "en_sha256": "6dd1028efacd8be6d434046744af95c356fe7fd79ba9f60cdf2bbeb225d59168",
-      "origin": "ai"
+      "en_sha256": "6dd1028efacd8be6d434046744af95c356fe7fd79ba9f60cdf2bbeb225d59168"
     }
   }
 }

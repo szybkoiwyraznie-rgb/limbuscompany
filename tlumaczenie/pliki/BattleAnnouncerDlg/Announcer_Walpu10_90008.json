@@ -1,40 +1,34 @@
 {
   "entries": {
     "dataList[id=announcer_walpu10_ally_dead_90008_1].dlg": {
-      "pl": "Nie obwiniajcie się. Na pewno daliście z siebie wszystko.",
+      "pl": "Nie obwiniajmy się. Wszyscy dali z siebie wszystko.",
       "kr_sha256": "4c2afe4ed428f6a68bc3faf64e02490ffca997e16a2ecaeb2f62669ef446da35",
-      "en_sha256": "4ad34fc0fea87cee4e92ea955714f23ae0f54fbd4db6c2a9c2a98ee834f93583",
-      "origin": "ai"
+      "en_sha256": "4ad34fc0fea87cee4e92ea955714f23ae0f54fbd4db6c2a9c2a98ee834f93583"
     },
     "dataList[id=announcer_walpu10_ally_dead_90008_2].dlg": {
-      "pl": "Nie panikujcie, wszyscy! To właśnie w takie chwile trzeba zachować zimną krew.",
+      "pl": "Nie panikujcie! W takich chwilach tym bardziej trzeba trzymać się w garści.",
       "kr_sha256": "527d9c1be8b3f4a118807c0dc9d787e883a0a9395b92a63b1241b24adc8dfca2",
-      "en_sha256": "9102ecdec71325cefc6c37bc912e81dd56d07b35e7e15fd5304ee4adbb4d82d7",
-      "origin": "ai"
+      "en_sha256": "9102ecdec71325cefc6c37bc912e81dd56d07b35e7e15fd5304ee4adbb4d82d7"
     },
     "dataList[id=announcer_walpu10_battle_win_90008_1].dlg": {
-      "pl": "Wygraliśmy, naprawdę wygraliśmy! Udało mi się. To znaczy, że mogę pomóc wszystkim, prawda?",
+      "pl": "Wygraliśmy! Czy choć trochę się przydałam?",
       "kr_sha256": "b1c727226f6d22e16b442b4bd4541bd4854f5c75ff30a60402704111ac010712",
-      "en_sha256": "ef94c78a33efd38cf66eee94b83b920788bbbd905200209683382fca6d331b19",
-      "origin": "ai"
+      "en_sha256": "ef94c78a33efd38cf66eee94b83b920788bbbd905200209683382fca6d331b19"
     },
     "dataList[id=announcer_walpu10_killenemy_90008_1].dlg": {
-      "pl": "Wygrana to tylko kwestia czasu!",
+      "pl": "Zwycięstwo to tylko kwestia czasu!",
       "kr_sha256": "fd90a3264689aacc8d7150f11e79b68dbc3e41e2d611197d5d78561e5f4a5419",
-      "en_sha256": "533bec7987eb75976951297c59ffe5a463aca62e1b9a9592736c7b0fc8fd9af1",
-      "origin": "ai"
+      "en_sha256": "533bec7987eb75976951297c59ffe5a463aca62e1b9a9592736c7b0fc8fd9af1"
     },
     "dataList[id=announcer_walpu10_killenemy_90008_2].dlg": {
-      "pl": "No tak, idzie gładko! Chociaż to za wcześnie na radość.",
+      "pl": "Dobrze, idzie świetnie! Jeszcze trochę skupienia.",
       "kr_sha256": "00df74be36a09de9aa5dfe64cfeed83e99a862ac2e61da21d0b464c17f4b7210",
-      "en_sha256": "b2238f20ba922c35e82d8c4e3afa01698ddf1f92ac0a262bd9af9bd5b6e46ad7",
-      "origin": "ai"
+      "en_sha256": "b2238f20ba922c35e82d8c4e3afa01698ddf1f92ac0a262bd9af9bd5b6e46ad7"
     },
     "dataList[id=announcer_walpu10_start_90008_1].dlg": {
-      "pl": "Nie denerwujcie się zbytnio i zróbcie to, jak ćwiczyliśmy. Na pewno tak możemy wygrać!",
+      "pl": "Nie denerwujcie się, róbcie tak jak zawsze, a na pewno wygramy!",
       "kr_sha256": "dd267ffc5be1409b6ba1c0c6b802a4349f5418ac4b0a8f06829a64a7f3038203",
-      "en_sha256": "f0fa172bf9f534a5bfd2e736a728cff1ceb02baf73570a1cc31a11c9d5a3f519",
-      "origin": "ai"
+      "en_sha256": "f0fa172bf9f534a5bfd2e736a728cff1ceb02baf73570a1cc31a11c9d5a3f519"
     }
   }
 }

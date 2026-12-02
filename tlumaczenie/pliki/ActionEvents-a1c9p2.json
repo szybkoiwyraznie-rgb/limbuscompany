@@ -1,40 +1,44 @@
 {
   "entries": {
     "dataList[id=877401].desc": {
-      "pl": "Miś z pluszu spogląda na nas smutnym spojrzeniem. Kilka ostrych gwoździ przebija jego ciało.",
+      "pl": "Pluszowy miś, cały najeżony ostrymi gwoździami, patrzy na nas tęsknie.",
       "kr_sha256": "37000355421871a5ed19679b3af8be0ef554cee26ff8597b9f9adefedb9cd951",
-      "en_sha256": "7ae3a24e6eb85b22a9d3dcb66e4d9b8e5c44967f62c7677b362eb7e17f76abc8",
-      "origin": "ai"
+      "en_sha256": "7ae3a24e6eb85b22a9d3dcb66e4d9b8e5c44967f62c7677b362eb7e17f76abc8"
+    },
+    "dataList[id=877401].name": {
+      "pl": "Wybór: obolały miś",
+      "kr_sha256": "868ba0da6d66ecc48a5493924142ab53a75f0aadd37c942dfe3808f352764791",
+      "en_sha256": "868ba0da6d66ecc48a5493924142ab53a75f0aadd37c942dfe3808f352764791"
     },
     "dataList[id=877401].options[#0].message": {
-      "pl": "Przytul pluszowego misia.",
+      "pl": "Przytulić go.",
       "kr_sha256": "d364ee952d8a92c603b0fff60409ee625812fe8c86561c0248bfebbc7c9478d0",
-      "en_sha256": "d490ea4c758fe640ef50e7d7afe7e562dd2a5c64e41716534c5fceed851f7f07",
-      "origin": "ai"
+      "en_sha256": "d490ea4c758fe640ef50e7d7afe7e562dd2a5c64e41716534c5fceed851f7f07"
     },
     "dataList[id=877401].options[#0].messageDesc": {
-      "pl": "Wybierz, by obniżyć Moc Starcia Anomalii. Przy udanym teście Żądzy wybrana Persona traci nieco PŻ, lecz w wielkim stopniu odzyskuje Poczytalność",
+      "pl": "Po wyborze siła starcia Anomalii spada. Test (Żądza). Sukces: testująca Tożsamość traci nieco HP i odzyskuje dużo Poczytalności",
       "kr_sha256": "f7743950c56f27e877659ab79777827f3b23eb1f2d365bf015d6a9edc3d5058c",
-      "en_sha256": "8e13b12c8d266890f5ca5e1d11e2d693ee3c6cf24e038e0c7bbb0607b00e14da",
-      "origin": "ai"
+      "en_sha256": "8e13b12c8d266890f5ca5e1d11e2d693ee3c6cf24e038e0c7bbb0607b00e14da"
     },
     "dataList[id=877401].options[#1].message": {
-      "pl": "Odwracamy wzrok.",
+      "pl": "Odwrócić wzrok.",
       "kr_sha256": "ba90f0207d17e8d8d386eef7c86bde9a045ec61561b2163ca3bb99dc59f596a5",
-      "en_sha256": "31ece2c8f4c95a7decc3e3153ecda51eda2fdf97959b2f01e94f92cf3c768661",
-      "origin": "ai"
+      "en_sha256": "31ece2c8f4c95a7decc3e3153ecda51eda2fdf97959b2f01e94f92cf3c768661"
     },
     "dataList[id=877401].options[#1].messageDesc": {
-      "pl": "Wszystkie Persony tracą Poczytalność",
+      "pl": "Po wyborze Poczytalność wszystkich Tożsamości spada",
       "kr_sha256": "2ef95c4c209783b547ac2ffb24d271591da120ab8dbdedf566656a5d51e607b3",
-      "en_sha256": "aead76d0012087778e1b0b0332c8e93da065539a205eacfc3c664ae414721124",
-      "origin": "ai"
+      "en_sha256": "aead76d0012087778e1b0b0332c8e93da065539a205eacfc3c664ae414721124"
     },
     "dataList[id=877401].options[#1].result[#0]": {
-      "pl": "Chyba te gwoździe wyglądały zbyt groźnie.\n\nNikt nie chciał podchodzić do pluszowego misia.\n\nMiś opada ramionami, wyraźnie zraniony.\n\nWiększość Grzeszników ewidentnie żałowała tej decyzji.",
+      "pl": "Może gwoździe wyglądały zbyt groźnie.\n\nNikt nie chciał podejść do misia.\n\nMiś oklapł, jakby go to zraniło,\n\na większość Grzeszników zrobiła strapione miny.",
       "kr_sha256": "1d585cd6a35df5f1189be65af09c5f7c332fedeba57e60fe9becae10005376ae",
-      "en_sha256": "7cafe9cf217387f76c5b464be30ea4fb2955b1391c55614391bd78a10016e732",
-      "origin": "ai"
+      "en_sha256": "7cafe9cf217387f76c5b464be30ea4fb2955b1391c55614391bd78a10016e732"
+    },
+    "dataList[id=877401].subDesc": {
+      "pl": "Tekst nieużywany",
+      "kr_sha256": "0c81cb467d0d13c45007c8295b42d61a7b97158fe1752284d53b1a329596aa47",
+      "en_sha256": "0c81cb467d0d13c45007c8295b42d61a7b97158fe1752284d53b1a329596aa47"
     }
   }
 }

@@ -1,40 +1,34 @@
 {
   "entries": {
     "dataList[id=816401_failure_1].content": {
-      "pl": "<color=#ebcaa2>[{0}]</color> zyskuje %{2} {1}/% i %{4} {3}/% na pozostałą część Spotkania",
+      "pl": "<color=#ebcaa2>[{0}]</color> do końca walki zyskuje %{1} {2}/% i %{3} {4}/%",
       "kr_sha256": "ece77a17fc195ff8e746ecf2e911ad707c8028b705f265e814f6cd01b86928b1",
-      "en_sha256": "6bde616e3b9d5566422a50ee6d7cb4dcdc3462836958d94b9e9fdbbe9f6ea22b",
-      "origin": "ai"
+      "en_sha256": "6bde616e3b9d5566422a50ee6d7cb4dcdc3462836958d94b9e9fdbbe9f6ea22b"
     },
     "dataList[id=816401_failure_2].content": {
-      "pl": "<color=#ebcaa2>Wszyscy sojusznicy zyskują %{1} {0}/% na pozostałą część Spotkania</color>",
+      "pl": "<color=#ebcaa2>Wszyscy sojusznicy do końca walki zyskują</color> %{0} {1}/%",
       "kr_sha256": "490b92022ecd1a31d7b2b444dded178604a8e3f3df4e92575e4ffeae8ba74dbe",
-      "en_sha256": "ff62dfe48a23f6917daeda0ce97c1bb5c1390bccb09a72958d2a428e40e16bf1",
-      "origin": "ai"
+      "en_sha256": "ff62dfe48a23f6917daeda0ce97c1bb5c1390bccb09a72958d2a428e40e16bf1"
     },
     "dataList[id=816401_failure_3].content": {
-      "pl": "Podwaja wielkość podniesienia progu Przełamania, wliczając w to wspomniany efekt od wybuchu Drżenia, dla <color=#ebcaa2>[{0}]</color>",
+      "pl": "<color=#ebcaa2>[{0}]</color> otrzymuje podwójne obrażenia przełamania, także od Wybuchu Drżenia",
       "kr_sha256": "c4aae53a4c852de9f43188b77d514261ed2e611b9d0f39651d4d50cc4cd82581",
-      "en_sha256": "225220c4916285f6c5b52003f370eb6f2b83b8899b616c29a0f76d6921f7d960",
-      "origin": "ai"
+      "en_sha256": "225220c4916285f6c5b52003f370eb6f2b83b8899b616c29a0f76d6921f7d960"
     },
     "dataList[id=816401_success_1].content": {
-      "pl": "<color=#ebcaa2>[{0}]</color> zyskuje %{2} {1}/% i %{4} {3}/% na pozostałą część Spotkania",
+      "pl": "<color=#ebcaa2>[{0}]</color> do końca walki zyskuje %{1} {2}/% i %{3} {4}/%",
       "kr_sha256": "a3d7e064be545266ddd3bc06e5ebd03372d7b9d3a4c5f11c9c74f4680df1c211",
-      "en_sha256": "6bde616e3b9d5566422a50ee6d7cb4dcdc3462836958d94b9e9fdbbe9f6ea22b",
-      "origin": "ai"
+      "en_sha256": "6bde616e3b9d5566422a50ee6d7cb4dcdc3462836958d94b9e9fdbbe9f6ea22b"
     },
     "dataList[id=816401_success_2].content": {
-      "pl": "<color=#ebcaa2>Wszyscy sojusznicy zyskują %{1} {0}/% na pozostałą część Spotkania</color>",
+      "pl": "<color=#ebcaa2>Wszyscy sojusznicy do końca walki zyskują</color> %{0} {1}/%",
       "kr_sha256": "53e0e234d1a066282b2a508128a0bb3e14518158edfd7af7de13dc3757d9b432",
-      "en_sha256": "ff62dfe48a23f6917daeda0ce97c1bb5c1390bccb09a72958d2a428e40e16bf1",
-      "origin": "ai"
+      "en_sha256": "ff62dfe48a23f6917daeda0ce97c1bb5c1390bccb09a72958d2a428e40e16bf1"
     },
     "dataList[id=816401_success_3].content": {
-      "pl": "Podwaja wielkość podniesienia progu Przełamania, wliczając w to wspomniany efekt od wybuchu Drżenia, dla <color=#ebcaa2>[{0}]</color>",
+      "pl": "<color=#ebcaa2>[{0}]</color> otrzymuje podwójne obrażenia przełamania, także od Wybuchu Drżenia",
       "kr_sha256": "c4aae53a4c852de9f43188b77d514261ed2e611b9d0f39651d4d50cc4cd82581",
-      "en_sha256": "225220c4916285f6c5b52003f370eb6f2b83b8899b616c29a0f76d6921f7d960",
-      "origin": "ai"
+      "en_sha256": "225220c4916285f6c5b52003f370eb6f2b83b8899b616c29a0f76d6921f7d960"
     }
   }
 }

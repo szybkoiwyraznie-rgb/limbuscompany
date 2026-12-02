@@ -1,94 +1,79 @@
 {
   "entries": {
     "dataList[id=97105101].behaveDesc": {
-      "pl": "Kto ruszy w pościg?",
+      "pl": "Któremu Grzesznikowi kazać ruszyć w pościg?",
       "kr_sha256": "795d0b65a5ccf58952222d71a00e8be087c0b4ed0d13eb0577dc1f4d344972f5",
-      "en_sha256": "09ed7c74db3205fa816ddcaf1511ebaaa12232c05473ed37590fa7edbe0aa774",
-      "origin": "ai"
+      "en_sha256": "09ed7c74db3205fa816ddcaf1511ebaaa12232c05473ed37590fa7edbe0aa774"
     },
     "dataList[id=97105101].failureDesc[#0]": {
-      "pl": "{0} ruszył pędem w pościg za intruzem.\n\nIntruz na moment zatrzymał się, by ostry zakręt ominąć—\n\n{0} nie przegapił tej sposobności i wymachnął bronią, lecz z powodu absurdalnej prędkości intruza nie zdążył nawet musnąć jego ubrania.\n\nWtem obok miejsca zdarzenia wychodzi mieszkaniec budynku, patrzy na grunt, na którym intruz stanął, i wrzeszczy.\n\n\"Jak wam się podoba, że zrobiliście to z drogi przed moim domem!\"\n\n\"Żądam odszkodowania! A jeśli nie zamierzacie płacić, to przynajmniej wezwijcie biuro ubezpieczeń!\"\n\nZanim zrobiło się jeszcze głośniej, postanowiliśmy przerwać pościg i naprawić zniszczoną nawierzchnię.",
+      "pl": "Grzesznik {0} ze wszystkich sił ruszył w pościg za uciekającym intruzem.\n\nGdy intruz na moment przystanął, by skręcić w zaułek…\n\nGrzesznik {0} zamachnął się bronią, ale intruz był tak szybki, że nawet nie musnął jego kołnierza.\n\nWtedy z domu tuż obok wyszedł jakiś mieszkaniec, spojrzał na miejsce, w którym przystanął intruz, i wrzasnął.\n\nW nawierzchni zostało wgłębienie, jakby po potężnym uderzeniu.\n\n“Jak można tak urządzić ulicę przed moim domem!”\n\n“Proszę zapłacić odszkodowanie! A jak nie, to chociaż wezwać biuro ubezpieczeniowe!”\n\nZanim zrobiło się jeszcze głośniej, przerwaliśmy pościg i postanowiliśmy naprawić nawierzchnię.",
       "kr_sha256": "f1c6b937a9dac4f6fe13aa3e574d4169589496dc32dc921bf263499cdd6618c9",
-      "en_sha256": "6d9d0404d3a0b7e5ea69e96fa6807f19f5731b0c9e6f3afb55a895be76529c74",
-      "origin": "ai"
+      "en_sha256": "6d9d0404d3a0b7e5ea69e96fa6807f19f5731b0c9e6f3afb55a895be76529c74"
     },
     "dataList[id=97105101].successDesc[#0]": {
-      "pl": "{0} ruszył pędem w pościg za intruzem.\n\nIntruz na moment zatrzymał się, by ostry zakręt ominąć—\n\n{0} nie przegapił tej sposobności i wymachnął bronią, lecz zdążył jedynie pociąć nieco tkaniny z jego ubrania.\n\nMoże przy okazji coś jednak upuścili.\n\nNa ziemi leżał kawał żółtego materiału.",
+      "pl": "Grzesznik {0} ze wszystkich sił ruszył w pościg za uciekającym intruzem.\n\nGdy intruz na moment przystanął, by skręcić w zaułek…\n\nGrzesznik {0} zamachnął się bronią, ale tylko musnął jego kołnierz i nie zdołał go obezwładnić.\n\nMoże jednak, muśnięty bronią, coś upuścił.\n\nNa ziemi leżał skrawek żółtej tkaniny.",
       "kr_sha256": "002c0fbdc03b8943ccedaad3daa375e1ff487cee9f496001ea45ecfe21521e52",
-      "en_sha256": "5d4ebb0d5daffaab8ab89e00baaa7910afd3319def81f1316ffe27f283b0bbee",
-      "origin": "ai"
+      "en_sha256": "5d4ebb0d5daffaab8ab89e00baaa7910afd3319def81f1316ffe27f283b0bbee"
     },
     "dataList[id=97105201].behaveDesc": {
       "pl": "Co robimy?",
       "kr_sha256": "2fc6e6148383eaf57988512f4625639716f0f9a71cf314351b5aae5976d0abc8",
-      "en_sha256": "7857f0fc0f82b40587f1d2f55b9faa0adcf577f6f839fa0d10a893b77f745e16",
-      "origin": "ai"
+      "en_sha256": "7857f0fc0f82b40587f1d2f55b9faa0adcf577f6f839fa0d10a893b77f745e16"
     },
     "dataList[id=97105201].failureDesc[#0]": {
-      "pl": "{0} zdaje się zupełnie nie rozpoznawać osoby ze zdjęcia.\n\n{0} wymyśla na poczekaniu jakąś historyjkę, lecz zausznicy Middle nie wyglądają na przekonanych.\n\n\"Nie wydaje mi się, bro, że to ten typ.\"\n\n\"Zgadza się, dzieciaku. No cóż. Idźcie swoją drogą.\"\n\n\"A zanim pójdziecie, weźcie to.\"\n\n{0} otrzymał tymczasowy tatuaż-naklejkę.\n\nTo nie prawdziwy tatuaż, lecz wygląda dość podobnie do tatuaży Middle.",
+      "pl": "Grzesznik {0} najwyraźniej nie ma pojęcia, kim jest osoba ze zdjęcia.\n\nCzłonkowie Środkowego Palca słuchają historyjki wymyślonej na poczekaniu z powątpiewaniem.\n\n“Bracie, to chyba ktoś inny niż ten, kogo szukamy.”\n\n“Też tak myślę. Dobra. Nie ma o czym gadać.”\n\n“Masz, w podziękowaniu.”\n\nGrzesznik {0} dostał tatuaż, który można przykleić i odkleić.\n\nTo nie prawdziwy tatuaż Środkowego Palca, ale z wyglądu nie do odróżnienia.",
       "kr_sha256": "7a4ab8d68db9b84e61d6b563b84977d02a20c6ba426a6ad63ed887579706f1f3",
-      "en_sha256": "349fee6b13e3d526831fc082b114dabfd23c2508a6dbaa6a6e1d59562a819006",
-      "origin": "ai"
+      "en_sha256": "349fee6b13e3d526831fc082b114dabfd23c2508a6dbaa6a6e1d59562a819006"
     },
     "dataList[id=97105201].successDesc[#0]": {
-      "pl": "{0} zdaje się zupełnie nie rozpoznawać osoby ze zdjęcia.\n\nJednak dzięki wymyślonej na poczekaniu historyjce {0} zdołał zwieść zauszników Middle.\n\n\"Wygląda na to, bro, że to jednak ten.\"\n\n\"To on! Ruszamy na wschód!\"\n\n\"Bardzo pomogliście. Proszę, weźcie to.\"\n\n\"Nie jesteście naszą rodziną, lecz te łańcuchy to dowód, że pomogliście Middle.\"\n\nWręczono nam pęk ciężkich łańcuchów.",
+      "pl": "Grzesznik {0} najwyraźniej nie ma pojęcia, kim jest osoba ze zdjęcia.\n\nZa to historyjka wymyślona na poczekaniu chyba zdołała zwieść członków Środkowego Palca.\n\n“Bracie, to chyba jednak ten gość, nie?”\n\n“Natychmiast ruszamy na wschód!”\n\n“Bardzo nam to pomogło. Masz, w podziękowaniu.”\n\n“Nie należysz do rodziny Środkowego Palca, ale to znak, że wsparłeś nasz Środkowy Palec.”\n\nDostaliśmy ciężki łańcuch.",
       "kr_sha256": "1497742c2330c4a53a945b9feaf2824948bcf2699a70bc187675c40b23b86c4b",
-      "en_sha256": "eafb43f7ca69868c753ea94e65398f011af8c6b9862ec1b5ca7d89cd969a7581",
-      "origin": "ai"
+      "en_sha256": "eafb43f7ca69868c753ea94e65398f011af8c6b9862ec1b5ca7d89cd969a7581"
     },
     "dataList[id=97105301].behaveDesc": {
-      "pl": "Kto wyjdzie na przód?",
+      "pl": "Który Grzesznik wystąpi?",
       "kr_sha256": "dce66c067ae9647c140df5365d51812dbaedb276bd646a5a7e7d075aa886b76f",
-      "en_sha256": "7fb1dd3ff73779a7eb0a19b13664af82085713e07267b88242b475fc548001a2",
-      "origin": "ai"
+      "en_sha256": "7fb1dd3ff73779a7eb0a19b13664af82085713e07267b88242b475fc548001a2"
     },
     "dataList[id=97105301].failureDesc[#0]": {
-      "pl": "Ktoś podchodzi, podczas gdy {0} czeka w gotowości.\n\n\"Ty jesteś... Chyba nie byłeś dziś przydzielony do żadnego zadania, zającu.\"\n\n\"Skoro już tu jesteś, posprzątaj okolicę z tego, co mogłoby nam przeszkadzać.\"\n\nZebraliśmy kilka połamanych odłamków i oddaliliśmy się.",
+      "pl": "Gdy Grzesznik {0} czekał w gotowości, ktoś podszedł.\n\n“Ty… to pewnie królik, którego nie przydzielono do dzisiejszej misji.”\n\n“Skoro już tu jesteś, uprzątnij przed odejściem wszystko, co mogłoby przeszkadzać.”\n\nZebraliśmy rozrzucone odłamki i odeszliśmy.",
       "kr_sha256": "44eb1f3811b6c755d4be134ec8b06a93441ec2a7dac6d18c9549815d46d6afaf",
-      "en_sha256": "8a0ce60708fbff60fa93d670034b0a7f490150d95371ee5339124b9b5a06bb70",
-      "origin": "ai"
+      "en_sha256": "8a0ce60708fbff60fa93d670034b0a7f490150d95371ee5339124b9b5a06bb70"
     },
     "dataList[id=97105301].successDesc[#0]": {
-      "pl": "Ktoś podchodzi, podczas gdy {0} czeka w gotowości.\n\n\"To talizman od Q Corp. Strzeż go i użyj przeciw wrogom, gdyby dotarli tak głęboko.\"\n\nTalizman był grawerowany rozmaitymi glifami, których nie potrafiliśmy rozszyfrować.\n\nNiesie w sobie pewnie jakąś moc — na pewno się przyda.",
+      "pl": "Gdy Grzesznik {0} czekał w gotowości, ktoś podszedł.\n\n“To talizman Q Corp. Zachowaj go i użyj, jeśli wróg wedrze się aż tutaj.”\n\nDostaliśmy talizman gęsto zapisany nieznanymi znakami.\n\nBije od niego dziwna moc, więc pewnie się przyda.",
       "kr_sha256": "dde03f4eb29c3b5bd84b730367c262d83da85267d4eb91c00a4070f062def08b",
-      "en_sha256": "1b52a1daf1ca3ca9ff269174f4e768a6195997431cbf18c3b82b792be4d1b77f",
-      "origin": "ai"
+      "en_sha256": "1b52a1daf1ca3ca9ff269174f4e768a6195997431cbf18c3b82b792be4d1b77f"
     },
     "dataList[id=97105302].behaveDesc": {
-      "pl": "Kto wyjdzie na przód?",
+      "pl": "Który Grzesznik wystąpi?",
       "kr_sha256": "dce66c067ae9647c140df5365d51812dbaedb276bd646a5a7e7d075aa886b76f",
-      "en_sha256": "7fb1dd3ff73779a7eb0a19b13664af82085713e07267b88242b475fc548001a2",
-      "origin": "ai"
+      "en_sha256": "7fb1dd3ff73779a7eb0a19b13664af82085713e07267b88242b475fc548001a2"
     },
     "dataList[id=97105302].failureDesc[#0]": {
-      "pl": "\"... Kim ty jesteś? Nie kojarzę tej twarzy.\"\n\nJeden z nich spojrzał na {0} ze zdziwieniem.\n\n\"Wygląda na to, że ktoś wkradł się w nasze szeregi, przebrany za zająca.\"\n\n\"Intruzów należy usunąć.\"\n\nZnienacka otacza nas ciemna i żółta obecność, dusząc nas.",
+      "pl": "“…Kim jesteś? Nie znam tej twarzy.”\n\nKtoś spojrzał ze zdziwieniem na Grzesznika {0}.\n\n“Wygląda na to, że ktoś bez rozkazu przebrał się za królika.”\n\n“Przystępuję do usunięcia intruza.”\n\nW mgnieniu oka wszystko wokół wypełniły czarne i żółte kształty, odbierając nam dech.",
       "kr_sha256": "c836ebe535abdc0375f54a98d4776bb34c406346777f92d5481b7246b38a05db",
-      "en_sha256": "9bc7e93571981564912c22584e606175b45bb5b215b1a49f0986f0012dd8dfa3",
-      "origin": "ai"
+      "en_sha256": "9bc7e93571981564912c22584e606175b45bb5b215b1a49f0986f0012dd8dfa3"
     },
     "dataList[id=97105302].successDesc[#0]": {
-      "pl": "{0} postanowił iść za drużyną operacyjną. Ktoś w bambusowym kapeluszu podchodzi do {0} i przekazuje misję.\n\n\"Przyklejaj te talizmany w wyznaczonych im miejscach.\"\n\n\"A rozsypane przeszkody zgromadź w jednym miejscu.\"\n\n{0} wykonał zadanie, lecz zostało mu kilka zapasowych talizmanów i odłamków.\n\n\"A te... zatrzymaj je. Na wszelki wypadek.\"\n\nPostanowiliśmy zabrać wszystko, co zostało.",
+      "pl": "Gdy Grzesznik {0} poszedł za oddziałem, podszedł ktoś w bambusowym kapeluszu i przekazał zadanie.\n\n“Od teraz przyklejaj talizmany, które ci dam, w wyznaczonych miejscach.”\n\n“I zbierz w jednym miejscu rozrzucone przeszkody.”\n\nGrzesznik {0} wykonał zadanie zgodnie z poleceniem, ale zostało kilka talizmanów i trochę odłamków.\n\n“To… zatrzymaj na zapas.”\n\nPostanowiliśmy więc zabrać resztę ze sobą.",
       "kr_sha256": "f7569005de4c37d256daaf6ab8cfc78641df05217d3d4c9db88556819011b2fe",
-      "en_sha256": "2926dd3cbb0e2054f4ef6b0926f936d7b10f91051db7abe17492e39ecffccc94",
-      "origin": "ai"
+      "en_sha256": "2926dd3cbb0e2054f4ef6b0926f936d7b10f91051db7abe17492e39ecffccc94"
     },
     "dataList[id=97105401].behaveDesc": {
-      "pl": "Kto doprowadzi nas do schronienia?",
+      "pl": "Który Grzesznik wybierze schronienie?",
       "kr_sha256": "a242db87ffa7c26c8bc99917191f066b918fbc726e0ac11093d75f7d4bd48169",
-      "en_sha256": "0fba07b89427197a6441d874f0d1a57dff5ba1df9411e4bdf2064e8307ef1e99",
-      "origin": "ai"
+      "en_sha256": "0fba07b89427197a6441d874f0d1a57dff5ba1df9411e4bdf2064e8307ef1e99"
     },
     "dataList[id=97105401].failureDesc[#0]": {
-      "pl": "{0} wybiera potencjalne schronienie i przywołuje pozostałych Grzeszników.\n\nŁup, łup.\n\nDrzwi drgnęły, lecz coś ciężkiego i twardego zdaje się ich blokować — nie chce się otworzyć.\n\nChyba ktoś zamknął je na klucz, gdy tylko zaczęła się Noc w Backstreets.\n\nOdwracamy się, lecz nasze wyjście również zablokowała fala Sweeperów.\n\nWygląda na to, że nie zostaje nam nic innego, jak z nimi walczyć.",
+      "pl": "Grzesznik {0} szybko zwołał pozostałych Grzeszników do wybranego przez siebie schronienia.\n\nŁup, łup.\n\nDrzwi jakby uchyliły się odrobinę, ale coś twardego je blokowało i w końcu się nie otworzyły.\n\nNajwyraźniej gdy zaczęła się Noc w Zaułkach, zaryglowano je od środka.\n\nZrozumieliśmy, że Zamiatacze, którzy szli za nami, odcięli nam drogę i nie ma już dokąd uciekać.\n\nChyba nie pozostaje nic innego, jak walczyć.",
       "kr_sha256": "88525cf59015933a2bf41243a9d1824ae6c8f38e89f1cfd382f128a1b7cf1c83",
-      "en_sha256": "d553d448ba4694fc065a49c387e768b71f461a3bcf2c967061f1b118ea3f2d5e",
-      "origin": "ai"
+      "en_sha256": "d553d448ba4694fc065a49c387e768b71f461a3bcf2c967061f1b118ea3f2d5e"
     },
     "dataList[id=97105401].successDesc[#0]": {
-      "pl": "{0} wybiera potencjalne schronienie i przywołuje pozostałych Grzeszników.\n\nWszyscy wpadliśmy do środka i zatrzaśnięliśmy drzwi — lecz gdy się obejrzymy, miejsce jest już zajęte. Wygląda jednak na dość obszerne, by pomieścić nas wszystkich.\n\nTo jakaś dziwaczna mieszanka baru i restauracji — nieco niezręczna jak na bar, mało solidna jak na restaurację. Ludzie mimo to jedli tu swoje posiłki.\n\n\"B-błagamy o wybaczenie za wtargnięcie!\"\n\nJeden z Grzeszników krzyczy, i to zdawało się wystarczające dla gości. Szybko opanowali początkowe zmieszanie i przytaknęli.\n\nZa drzwiami wciąż słychać, jak coś się przemyka, lecz... przynajmniej to schronienie wygląda na bezpieczne.",
+      "pl": "Grzesznik {0} szybko zwołał pozostałych Grzeszników do wybranego przez siebie schronienia.\n\nGdy wszyscy wbiegli i zamknęli drzwi, okazało się, że są tam już inni ludzie. Ale wnętrze było dość przestronne, więc zmieścimy się bez kłopotu.\n\nNa karczmę wyglądało trochę dziwnie, na restaurację było za skromne. A jednak wszyscy tu jedli.\n\n“Pozwólcie, że na chwilę skorzystamy z gościny!”\n\nGdy jeden z Grzeszników to wykrzyknął, ludzie zrobili zmieszane miny, ale zaraz pokiwali głowami.\n\nZza drzwi wciąż dobiegały odgłosy czegoś, co przechodzi obok, ale przynajmniej tu i teraz wydaje się bezpiecznie.",
       "kr_sha256": "8657427ddc5e66483b5a614a827bf35c56c821cee0a438ba69341b60ddb6d882",
-      "en_sha256": "6c324704192674d23ec012d04e1438fef62bf06c67c02f0c291809bab705b9bc",
-      "origin": "ai"
+      "en_sha256": "6c324704192674d23ec012d04e1438fef62bf06c67c02f0c291809bab705b9bc"
     }
   }
 }

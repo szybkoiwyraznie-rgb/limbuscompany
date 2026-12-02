@@ -51,55 +51,55 @@ Prawda?
 
 ## Rozkwitłe E.G.O::Krzew Korzenny: historia Yi Sanga — Rozkwitłe E.G.O:: Kamelia
 
-**Yi Sang** (*Technology Liberation Alliance*): So... Is this the trespasser?
-The child's voice was rather dry.
-With an apathetic expression and voice, he was looking down at the person dragged in front of him.
-**Diligent Member** (*Technology Liberation Alliance*): Yes, sir. They might have been trying to loot Enkephalin from the facility... They came down to the underground alone.
-**Yi Sang:** ...I see, you may go now.
-Perhaps that's the child's subordinate. The member who dragged the person with bound arms into the room bowed to the child before walking away.
-**Yi Sang:** Now... You may begin talking. For what reason did you go to that place?
-As the fan folded shut, the captured one started arguing in their defense.
-**Captured Thief** (*???*): A-Are you their leader?
-**Yi Sang:** ...It does happen to be my current position.
-**Captured Thief:** Look... I'm risking my life trying to earn some cash. It's not like you rented this whole facility to yourselves or anything, does it hurt to share some of that?
-The child's expression becomes further unconcerned. He seemed almost puzzled by the claim.
-**Yi Sang:** It appears to me that you may have a misunderstanding...
-**Captured Thief:** I'm not misunderstanding a thing! I saw that fancy lab you've set up here, too... What, I guess there wasn't any Enkephalin left here that you could pocket, huh?
-**Yi Sang:** That is not an installation meant for harvesting Enkephalin...
-**Captured Thief:** What else can it be!
-*Shrft*
-The child forcefully unfolded his fan, making his unwillingness to hear more of it clear.
-The complaining person stopped their argument for a second, overwhelmed by the sound and the pungent scent emitted with it.
-**Captured Thief:** W-What. Now that I got a closer look, you seem strange. There are flowers on your head, and...
-**Yi Sang:** These... are bloomed things.
-**Yi Sang:** The nostalgia in my mind for a certain time I would like to summon forth has taken form.
-Facing the perplexed expression, the child stands up and slowly walks toward them.
-**Captured Thief:** Eek, s-stay away!
-**Yi Sang:** There is no need to fear. You admitted yourself that you're risking your life.
-The child doesn't seem to have any hostile intent. Rather, he seemed as if his eyes were set on something far, far away.
-**Yi Sang:** If I may ask... Have you seen a proper flower in recent times?
-**Captured Thief:** ...I don't think... I've seen any in person. Artificial ones were everywhere, though.
-**Yi Sang:** Indeed... Technology has come to a point where it robs us of what originally brought us enjoyment and glee.
-**Yi Sang:** One day... in our pursuit of convenience and expediency, we'd lost what used to matter more than technology.
-**Yi Sang:** If it weren't for such technologies, you would not be living the life of a petty Enkephalin thief, is that not right?
-The captured person seemed to be flustered by the child's question, rolling their eyes for a bit.
-**Captured Thief:** No, but still...
-**Captured Thief:** If it weren't for technology, I wouldn't be alive at all by now... though?
-**Captured Thief:** My life was saved by some ampule K Corp. made once, even though it cost me an arm and a leg...
-**Yi Sang:** ……
-The child briefly contemplated in silence...
-**Yi Sang:** Indeed, you raise a fair point.
-Then he gave his reply with a snicker.
-**Captured Thief:** What?
-**Yi Sang:** Although I happened to be assigned the position of a leader... My goal is slightly different from what they chant in unison.
-**Yi Sang:** When an artificial flower was first made, when fireworks were first invented...
-**Yi Sang:** The pure delight and joy of witnessing them emerge for the first time in the world.
-**Yi Sang:** Do you not yearn for that feeling as well?
-**Captured Thief:** ...You're not right in your mind, are you?
-**Yi Sang:** You may be correct in your judgement. Yet...
-**Yi Sang:** That path appears quite charming to me. And, I felt my mind bloom wider than ever as I conceived that idea.
-The child's mind was clear and steadfast.
-It seemed that no one could dare snap it.
+**Yi Sang** (*Sojusz Wyzwolenia Techniki*): A zatem… to ta osoba?
+Głos dziecka był dość suchy.
+Z obojętną miną i takim samym głosem patrzyło z góry na kogoś, kogo przed nie przywleczono.
+**Diligent Member** (*Sojusz Wyzwolenia Techniki*): Tak. Nie wiem, czy chodziło o kradzież Enkefaliny… Ta osoba zeszła w pojedynkę aż do podziemi filii.
+**Yi Sang:** …Rozumiem. Możesz odejść.
+Może to był podwładny dziecka. Ten, kto przywlókł skrępowaną osobę, skłonił się dziecku i zniknął gdzieś bez słowa.
+**Yi Sang:** A teraz… mów. Cóż cię tam sprowadziło?
+Wachlarz złożył się z szelestem, a przywleczona osoba zaczęła mówić tonem protestu.
+**Captured Thief** (*???*): T-ty jesteś szefem tych ludzi?
+**Yi Sang:** …Na razie zajmuję takie stanowisko, owszem.
+**Captured Thief:** No weź… Nie wynajęliście sobie przecież tej filii na wyłączność. Ja też schodzę tam z narażeniem życia, żeby coś zarobić. Ubędzie wam, jak się podzielicie?
+Mina dziecka robi się jeszcze bardziej obojętna. Jakby się zastanawiało, o czym ta osoba w ogóle mówi.
+**Yi Sang:** Zda się, że zaszło tu jakieś nieporozumienie…
+**Captured Thief:** Jakie znowu nieporozumienie! Laboratorium sobie urządziliście, aż się błyszczy… Co, w tej filii nie zostało już Enkefaliny, którą dałoby się upchnąć po kieszeniach?
+**Yi Sang:** To nie jest urządzenie do pozyskiwania Enkefaliny…
+**Captured Thief:** To co niby?!
+Szast!
+Dziecko, jakby nie chciało już tego słuchać, rozpostarło wachlarz jednym zamachem.
+Osoba, która przed nim zrzędziła, chyba też była przytłoczona tym dźwiękiem i ostrą wonią, bo na moment połknęła słowa.
+**Captured Thief:** C-co jest? Teraz, jak patrzę, to ty jakiś dziwny jesteś. Z głowy wyrastają ci kwiaty…
+**Yi Sang:** To… rozkwitło.
+**Yi Sang:** Tęsknota mego serca za pewnym dawnym czasem, który pragnąłbym przywołać… przybrała kształt.
+Dziecko podnosi się i powoli podchodzi do osłupiałej twarzy.
+**Captured Thief:** Iii! N-nie podchodź!
+**Yi Sang:** Nie ma się czego lękać. Wszak, jak twierdzisz, i tak stawiasz życie na szali.
+Dziecko nie zdradza najmniejszej chęci ataku. Raczej zdawało się patrzeć na coś bardzo, bardzo dalekiego.
+**Yi Sang:** Czy… zdarzyło ci się ostatnio ujrzeć prawdziwy kwiat?
+**Captured Thief:** …Na żywo to chyba… nigdy. Za to sztucznych aż do obrzydzenia.
+**Yi Sang:** Tak… W końcu technika odebrała nam nawet to, co niegdyś nas cieszyło i budziło uśmiech.
+**Yi Sang:** Pewnego dnia… zgubiliśmy to. Goniąc za wygodą i poręcznością, zgubiliśmy coś ważniejszego niż technika.
+**Yi Sang:** Gdyby nie ta cała technika, czyż trzeba by ci teraz żyć z kradzieży Enkefaliny?
+Na te słowa przywleczona osoba zmieszała się i zaczęła wodzić oczami, ale…
+**Captured Thief:** No, ale jednak…
+**Captured Thief:** Gdyby jej nie było, to w ogóle by mnie już nie było wśród żywych… chyba?
+**Captured Thief:** Słono kosztowała, ale raz uratowała mi życie jakaś ampułka czy coś tam od K Corp.…
+**Yi Sang:** …
+Dziecko na chwilę zamilkło, jakby coś sobie przypominało…
+**Yi Sang:** Tak… i w tym jest racja.
+…odpowiedziało, parskając cicho śmiechem.
+**Captured Thief:** Co?
+**Yi Sang:** Jakoś tak wyszło, że ogłosiłem się jednym z ich przywódców… lecz mój cel różni się nieco od tego, co oni wszyscy wykrzykują.
+**Yi Sang:** Kiedy po raz pierwszy zrobiono sztuczny kwiat, kiedy po raz pierwszy wymyślono fajerwerki…
+**Yi Sang:** Czysta radość i zachwyt, gdy coś, czego dotąd nie było, nagle zjawia się na świecie.
+**Yi Sang:** Czyż i tobie nie marzy się zakosztować tego uczucia?
+**Captured Thief:** …Ty chyba nie jesteś przy zdrowych zmysłach, co?
+**Yi Sang:** I w tym możesz mieć rację. Wszelako…
+**Yi Sang:** Mnie ta droga wydaje się wielce piękna. A mój duch, gdy o niej myślałem, zda się, rozkwitał pełniej niż kiedykolwiek.
+Duch dziecka był mocny i jasny.
+Jakby nikt nie zdołał go złamać.
 
 ## Fikser Biura Trzonowca: historia Yi Sanga — Fikser Biura Trzonowiec
 
@@ -696,7 +696,7 @@ My gait is swifter than any in Hongyuan...
 **Yi Sang:** ... No.
 **Man Tied to a Chair:** ... I see. Well, I suppose it only makes sense that your enemies must've been equally formidable if they felt safe enough to go after *your* family.
 **Yi Sang:** That is not the case. I simply abstained from delivering vengeance.
-**Man Tied to a Chair:** What?
+**Man Tied to a Chair:** Co?
 **Man Tied to a Chair:** So you held back on avenging your family... out of some noble rationalization? "The futility of revenge," huh? That's impressive, in its own way. But still...
 **Yi Sang:** There is no labyrinthine profundity in my words. I simply said I abstained from taking revenge.
 **Yi Sang:** I was occupied by sundry labors to which Hermes guided me. In truth, revenge had no crevice in which to take root, as the Prescripts came to me as would a multitude of raindrops after the passing of my family.
@@ -932,7 +932,7 @@ Only then did I finally realize...
 |---|---|---|
 | 10102 | Południowa Sekcja 6 Stowarzyszenia Seven: historia Yi Sanga | PL |
 | 10103 | Zabójca Rodu Ostrza: historia Yi Sanga | PL |
-| 10104 | Rozkwitłe E.G.O::Krzew Korzenny: historia Yi Sanga | EN (fallback) |
+| 10104 | Rozkwitłe E.G.O::Krzew Korzenny: historia Yi Sanga | PL |
 | 10105 | Fikser Biura Trzonowca: historia Yi Sanga | EN (fallback) |
 | 10106 | Agent porządkowy 3. poziomu W Corp.: historia Yi Sanga | PL |
 | 10107 | Pierwszy oficer Pequoda: historia Yi Sanga | EN (fallback) |
@@ -943,6 +943,6 @@ Only then did I finally realize...
 | 10112 | P10112 | EN (fallback) |
 | 10113 | P10113 | EN (fallback) |
 | 10114 | P10114 | EN (fallback) |
-| 10115 | P10115 | EN (fallback) |
+| 10115 | P10115 | PL |
 | 10116 | P10116 | EN (fallback) |
 | 10117 | P10117 | EN (fallback) |

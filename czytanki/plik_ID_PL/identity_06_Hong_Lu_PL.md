@@ -579,30 +579,30 @@ Na początku walki daje 2 Ampułki K Corp. 1 Sojusznikowi z najniższym procente
 
 #### Kwestie
 
-- **Pozyskanie Tożsamości:** Hmm... Więc mam ekstrahować wszystkich w zasięgu wzroku, tak?
-- **Poranne powitanie:** Trudno rozróżnić, czy na zewnątrz dzień, czy noc. Poza porami, kiedy ekstrakcja jest potrzebna... zawsze tu zostaję.
-- **Popołudniowe powitanie:** Rozumiem... Więc teraz jest dzień? To przywołuje wspomnienia. Kiedyś leniwie piłem to o tej porze dnia.
-- **Wieczorne powitanie:** Ah, byłem świadom, że jest noc. Personel na nocnej zmianie złożył właśnie wizytę.
-- **Rozmowa 1:** Poza sytuacjami, gdy jesteśmy potrzebni... My, personel Ekstrakcji 3. Klasy, musimy upewnić się, że nasze ciała nadają się do typu i stężenia ampuli HP, jaka ma być podana.
-- **Rozmowa 2:** Ampule regeneracji to tak wygodny wynalazek... Tak jak ta, mogą służyć do utrzymania nas w zdrowiu i załatania każdej rany~ A stężenie można zmienić, by wywołać zgniliznę u naszych wrogów.
-- **Rozmowa 3:** Ah... Nie lubię walczyć z maszynami. Ostrze na mej broni reaguje tylko na tkanki organiczne, więc na stali nie działa aż tak dobrze~
-- **Rozmowa po synchronizacji 1:** Zastanawiasz się, jak skończyłem w tej robocie? Haah~ Czuję się to jak sprzed wieków... Chyba babka mnie tu wysłała, każąc odtąd tu pracować. No, jakiż inny powód mógłby być?
-- **Rozmowa po synchronizacji 2:** Oto sekret... Prawda jest taka, że jeden z tutejszych dygnitarzy zna moją rodzinę! Huhu, czy to to, co zwą nepotyzmem, ciekawe?
-- **Bezczynność:** Nie pogadasz ze mną dłużej? Jaka szkoda~
-- **Synchronizacja:** Czy to... rozkaz wysłania? Będziesz mnie przywoływał częściej w przyszłości? Cóż za wspaniale~ Strasznie się nudziłem.
-- **Wybór do składu:** Jestem gotowy w każdej chwili.
-- **Wejście na etap:** Wchodzę.
-- **Wybór w walce:** Jestem teraz zajęty~ Ale zrobię sobie czas, by wysłuchać, co mówisz.
-- **Rozpoczęcie ataku:** Przeprowadzam ekstrakcję.
-- **Przełamanie wroga:** To będzie trudne do wydobrania się.
+- **Pozyskanie Tożsamości:** Hmm… Wystarczy przeprowadzić ekscyzję wszystkich, których mam przed oczami, prawda?
+- **Poranne powitanie:** Trudno odróżnić, czy na zewnątrz jest dzień, czy noc. Poza chwilami, gdy trzeba kogoś poddać ekscyzji, zawsze jestem… tutaj.
+- **Popołudniowe powitanie:** Ach tak… Teraz jest dzień? Tęsknię za tym. Dawniej o tej porze piło się sobie niespiesznie herbatkę.
+- **Wieczorne powitanie:** Ach, wiedziałem, że jest noc. Akurat zajrzeli do mnie ci, co mają nocną zmianę.
+- **Rozmowa 1:** Kiedy nie jesteśmy potrzebni… my, pracownicy ekscyzji 3. klasy, musimy stale dostrajać ciało do rodzaju i stężenia ampułek HP.
+- **Rozmowa 2:** Ampułki regeneracyjne to naprawdę przydatna technologia… O, tak można dbać o zdrowie i leczyć ciało~ A po zmianie stężenia można ich używać do ataku, żeby wywołać rozpad.
+- **Rozmowa 3:** Ach… Nie lubię walczyć z maszynami. Moja broń ma ostrze, które reaguje tylko na tkankę żywą, więc na maszyny słabo działa~
+- **Rozmowa po synchronizacji 1:** Jak trafiłem do tej pracy? Ha~ Już mi się to zaciera w pamięci… Chyba babcia kazała mi tu pracować i mnie przysłała. No bo jaki mógłby być inny powód?
+- **Rozmowa po synchronizacji 2:** Tylko panu zdradzę… Podobno ktoś tu z góry przyjaźni się z moją rodziną! Hi, hi, czy to właśnie nazywają pracą po znajomości?
+- **Bezczynność:** Już pan ze mną nie pogawędzi? Szkoda~
+- **Synchronizacja:** Do akcji…? Będzie mnie pan teraz częściej wzywał? Wspaniale~ Strasznie się nudziłem.
+- **Wybór do składu:** Zawsze gotów.
+- **Wejście na etap:** Wchodzę do akcji.
+- **Wybór w walce:** Jestem zajęty~ Ale panu wyjątkowo poświęcę chwilę.
+- **Rozpoczęcie ataku:** Przystępuję do ekscyzji.
+- **Przełamanie wroga:** Trudno będzie się z tego pozbierać.
 - **Przełamanie:** Ojej.
-- **Pokonanie wroga:** Rozpłynąłeś się w kałużę, co?
-- **Własna śmierć:** Och… Czyżbym… przedawkował… ampulę…?
-- **Udana próba:** Huhu, nie zabrało to ani chwili.
-- **Nieudana próba:** Mm... To nie tak, jakby personel ekstrakcji zwykle to robił, tak?
-- **Zwycięstwo:** Haah~ Miło było odetchnąć świeżym powietrzem po raz pierwszy od dawna.
-- **Zwycięstwo EX CLEAR:** Huhu, to było znakomite, jeśli mogę tak rzec. Czy mogę dostać odrobinę wolnego przed powrotem?
-- **Porażka:** Ojej... Przypuszczam, że powinni byli wezwać posiłki.
+- **Pokonanie wroga:** Całkiem się roztopiłeś?
+- **Własna śmierć:** Ojej… Czyżby jednak… ampułki… było za… dużo?
+- **Udana próba:** Hi, hi, raz-dwa.
+- **Nieudana próba:** Hmm… Przecież pracownicy ekscyzji nie są od takich rzeczy, prawda?
+- **Zwycięstwo:** Haa~ Miło było znów odetchnąć świeżym powietrzem.
+- **Zwycięstwo EX CLEAR:** Hi, hi, nawet ja muszę przyznać, że świetnie poszło. Może przed powrotem dostanę chwilkę wolnego?
+- **Porażka:** Ojej… Chyba jednak trzeba było wezwać posiłki.
 
 ### 00 Agent porządkowy 2. poziomu W Corp. — Hong Lu
 

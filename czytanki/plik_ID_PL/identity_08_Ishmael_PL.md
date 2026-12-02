@@ -617,30 +617,30 @@ Gdy 1 Sojusznik z najwyższą Szybkością wywołuje [Wybuch Drżenia], nakłada
 
 #### Kwestie
 
-- **Pozyskanie Tożsamości:** Haah... Proszę, wstrzymaj ten śmiech. Czy wygląda na to, że nosiłam to, bo mi się podobało?
-- **Poranne powitanie:** Jest rano, a już czuję się jak ścierwo... Oh, wybacz, słyszałeś to? Ale... to naprawdę prawda.
-- **Popołudniowe powitanie:** Wiesz, ta lepka rzecz ma obrzydliwy smak. Skąd wiem...? Nie chciało mi się zdejmować jej w porze lunche, i... zatrzymajmy się tu.
-- **Wieczorne powitanie:** Plusy, mówisz? Patrz no na to. Skrzydła świecą. Nie trzeba włączać świateł nocą. Zdaje się, że to jedyny plus, jaki ma.
-- **Rozmowa 1:** Dziwnie rzecz biorąc... podczas gdy ciągnie mój nastrój na dno beczki, nie jest właściwie tak ciężki, jak wygląda.
-- **Rozmowa 2:** Ahah! ...D-Daj mi spokój, proszę... Haah, śmieję się jak pijacy, odkąd to założyłam. To beznadziejne.
-- **Rozmowa 3:** ...Ile razy masz pytać? Nie umiem latać. No, spójrz, jak małe są te skrzydła, i... Haah, odpuść.
-- **Rozmowa po synchronizacji 1:** Mmm... Kieliszek wina baśniowego... Co sprawia, że wciąż powiem takie rzeczy? Kierowniku! Znasz odpowiedź, prawda?!
-- **Rozmowa po synchronizacji 2:** Wciąż nie wiem, czemu muszę używać tej rzeczy... ale, staje się coraz znajomsza, im dalej jej używam. Nie! Nie mówię o tej galaretowatej rzeczy, mam na myśli konkretnie broń!
-- **Synchronizacja:** Oh, radość... Dostaję uznanie za tę bzdurę... Nie jestem pewna, jak mam się z tym czuć.
-- **Bezczynność:** Haah... Nawet nie mam ochoty siadać, ta rzecz przykleja się do krzeseł, jeśli spróbuję...
-- **Wybór do składu:** Chodźmy uwolnić trochę technologii. Nie jestem aż tak obita w tym, więc... Mogę być odrobinę powolna.
-- **Wejście na etap:** Ugh... To galaretowate.
-- **Wybór w walce:** Nie w nastroju, proszę krótko.
-- **Rozpoczęcie ataku:** No to ruszam!
-- **Przełamanie wroga:** Toast! ...Mam na myśli, czyste trafienie, prawda?
-- **Przełamanie:** Bwegh...
-- **Pokonanie wroga:** Zbity przez trunkę.
-- **Śmierć sojusznika:** Bah... Musiałeś pozostać lepkim... aż do gorzkiego końca...
-- **Udana próba:** Obserwacja z kleistą zawziętością opłaciła się.
-- **Nieudana próba:** Ugh, to wina tej rzeczy, że wchodzi w drogę.
-- **Zwycięstwo:** Uff. To jakoś załatwione. ...To pomoże uwolnić więcej technologii, prawda?
-- **Zwycięstwo EX CLEAR:** Ahah! Skoro to zrobione, napijmy się czegoś baśniowego... Oh, znowu przepadłam w tej bredni... Wracajmy.
-- **Porażka:** Diabli wzięli... Nie udało się wyzwolić. Nic nie wychodzi.
+- **Pozyskanie Tożsamości:** Haa… Proszę się nie śmiać. Myśli pan, że włożyłam to świństwo, bo mi się podoba?
+- **Poranne powitanie:** Od rana podły nastrój… Ach, słyszał pan? Ale… to szczera prawda.
+- **Popołudniowe powitanie:** Wie pan co? To lepkie coś smakuje paskudnie. Skąd wiem…? Nie chciało mi się tego zdejmować na obiad i… Na tym poprzestańmy.
+- **Wieczorne powitanie:** Zalety… Proszę spojrzeć. Skrzydła świecą w ciemności. W nocy nie trzeba zapalać światła. Jedyna zaleta.
+- **Rozmowa 1:** Dziwne… Ducha przygniata do ziemi, ale jak na swój wygląd wcale nie jest ciężkie.
+- **Rozmowa 2:** Ahaha! …P-proszę odejść… Haa, odkąd to włożyłam, ciągle śmieję się jak pijaczyna. Wkurzające.
+- **Rozmowa 3:** …Mówię przecież, że nie umiem latać, ile razy można pytać? Z takimi małymi skrzydełkami… Haa, dajmy spokój.
+- **Rozmowa po synchronizacji 1:** Mmm… kieliszeczek nalewki z wróżek… Czemu ja w ogóle takie rzeczy gadam? Kierowniku! Pan wie, prawda?!
+- **Rozmowa po synchronizacji 2:** Nadal nie wiem, czemu muszę tego używać… ale im dłużej używam, tym lepiej mi idzie. Nie! Nie chodzi mi o tę galaretę, tylko o używanie tego jako broni!
+- **Synchronizacja:** Czyli… nawet za coś takiego dostaje się uznanie… Nie wiem, cieszyć się czy złościć.
+- **Bezczynność:** Haa… Nawet usiąść się nie chce, bo wszystko przylepia się do krzesła…
+- **Wybór do składu:** Chodźmy wyzwalać technologię. Jeszcze się nie przyzwyczaiłam… więc będę trochę wolniejsza.
+- **Wejście na etap:** Yy… ciapie się.
+- **Wybór w walce:** Mam podły nastrój, więc proszę krótko i na temat.
+- **Rozpoczęcie ataku:** Idę!
+- **Przełamanie wroga:** Po kielichu!… Znaczy, po łbie, co?
+- **Przełamanie:** Bueee…
+- **Pokonanie wroga:** Padł jak po flaszce.
+- **Śmierć sojusznika:** Ach… lepkie… aż do samego… końca…
+- **Udana próba:** Przykleiłam się do obserwacji i proszę.
+- **Nieudana próba:** Yy, to dlatego, że to coś przeszkadza.
+- **Zwycięstwo:** Uff. Jakoś poszło. …To chyba choć trochę pomogło wyzwoleniu technologii, prawda?
+- **Zwycięstwo EX CLEAR:** Ahaha! Skoro już po wszystkim, to nalewki z wróż… Ach, znowu bzdury plotę… Wracajmy.
+- **Porażka:** Cholera… Nie udało nam się niczego wyzwolić. Nic nie wychodzi.
 
 ### 000 Południowa Sekcja 4 Stowarzyszenia Liu — Ishmael
 
@@ -739,30 +739,30 @@ Zadaje +10% obrażeń Uderzenia za każde 3 Licznika Oparzenia celu (maks. 30%)
 
 #### Kwestie
 
-- **Pozyskanie Tożsamości:** Przywołałeś mnie? Au, mój język płonie... No tak, w czym mogę pomóc?
-- **Poranne powitanie:** Choć często ćwiczymy fizycznie... wciąż mamy papierologię do ogarnięcia rano. Są też spotkania.
-- **Popołudniowe powitanie:** Dobra~ Chodźmy najpierw coś zjeść. Nie pójdziesz z nami, jeśli znów będzie makaron z wołowiną? Znaczy, jakie inne miejsce tutej serwuje tak dobre posiłki?
-- **Wieczorne powitanie:** Haah... Może powinienem nosić okulary przeciwsłoneczne na nocny trening. Wszystkie te migoczące płomienie męczą moje oczy.
-- **Rozmowa 1:** Ten lokal? Jasne, chodzę tu często. Jestem stałą bywalczynią.
-- **Rozmowa 2:** Haft tej odzieży został zrobiony z kamieni księżycowych. Słyszałam, że wyższe sekcje dostają więcej tych wyszywanek.
-- **Rozmowa 3:** Wyglądamy, jakbyśmy dobrze się rozumeli? Cóż... Widzę, skąd to wrażenie. Zbieramy się i ocieramy ramionami o siebie niemal cały czas, w końcu. Hmph, a jednak nie chcą dołączyć do mnie na posiłek ani niemal tak często.
-- **Rozmowa po synchronizacji 1:** Stowarzyszenie Liu oferuje sposobności nauki wszelakich sztuk walki i technik, Bajiquan było moim osobistym faworytem.
-- **Rozmowa po synchronizacji 2:** Ah... Chcesz wiedzieć, jak radzimy sobie z ostrymi broniami? Heh, ta kurtka nie jest łatwa do przebicia przez takie tam. Tkanina używana przez moich wspólników w wyższych sekcjach zatrzymuje jeszcze więcej, sądzę?
-- **Synchronizacja:** ...Rozumiem. Będę zajętsza, czyż nie. No cóż, będę trenować, by się przygotować.
-- **Bezczynność:** Hmm... Powinnam poszukać... co zjeść następnym razem?
-- **Wybór do składu:** Jestem z tobą.
-- **Wejście na etap:** Zajmę przód.
-- **Wybór w walce:** Trzymaj dystans. Nabawisz się kontuzji.
-- **Rozpoczęcie ataku:** Zakończę to za moment.
-- **Przełamanie wroga:** To jeden...
-- **Przełamanie:** Kh…
-- **Pokonanie wroga:** W rynnę!
-- **Własna śmierć:** Agh... Przydałaby się... naprawdę... miska makaronu... z wołowiną.
-- **Udana próba:** To nie jest żadnym kłopotem.
-- **Nieudana próba:** Cz... Porażka.
-- **Zwycięstwo:** To... nie było aż tak złe, nie sądzisz?
-- **Zwycięstwo EX CLEAR:** Uff~ To była robota dobrze wykonana. Chcesz zjeść makaron z wołowiną w drodze powrotnej?
-- **Porażka:** Potrzebuję... więcej doświadczenia i treningu, zdaje się...
+- **Pozyskanie Tożsamości:** Wzywał mnie pan? Ała, gorą… Tak, o co chodzi?
+- **Poranne powitanie:** Nawet jeśli dużo pracujemy fizycznie… rano i u nas jest sporo papierkowej roboty. Do tego zebrania.
+- **Popołudniowe powitanie:** No~ Najpierw coś zjedzmy. Jak znowu pójdę na zupę wołową z makaronem, to pan nie idzie? A jest tu w okolicy coś równie dobrego?
+- **Wieczorne powitanie:** Haa… Na nocne ćwiczenia chyba będę musiała zakładać okulary przeciwsłoneczne. Przez te ciągłe płomienie strasznie bolą mnie oczy.
+- **Rozmowa 1:** Tu? Tak, często tu przychodzę. Jestem stałą klientką.
+- **Rozmowa 2:** Hafty na tym stroju są z kamienia księżycowego. Podobno z każdym przydziałem do wyższej sekcji przybywa wzorów.
+- **Rozmowa 3:** Że niby dobra tu atmosfera? No… może tak to wyglądać. W końcu bez przerwy się zbieramy i przepychamy łokciami. Hmf, ale na wspólne posiłki jakoś nie chcą ze mną chodzić.
+- **Rozmowa po synchronizacji 1:** W Stowarzyszeniu Liu można się nauczyć najróżniejszych stylów walki i sztuk walki, a mnie najbardziej przypadło do gustu bajiquan.
+- **Rozmowa po synchronizacji 2:** Ach… Pyta pan, co robimy z ostrzami? Hm, tej kurtki tak łatwo nie przebiją. A materiał tych z wyższych sekcji zatrzyma pewnie i coś gorszego.
+- **Synchronizacja:** …Rozumiem. Wezwań będzie więcej. No cóż, poćwiczę jeszcze styl walki.
+- **Bezczynność:** Hmm… może poszukam… co by tu zjeść następnym razem?
+- **Wybór do składu:** Razem.
+- **Wejście na etap:** Stanę z przodu.
+- **Wybór w walce:** Proszę się nie zbliżać. Zrobi pan sobie krzywdę.
+- **Rozpoczęcie ataku:** Skończę to w mgnieniu oka.
+- **Przełamanie wroga:** Jeden…
+- **Przełamanie:** Kgh…
+- **Pokonanie wroga:** Załatwiony!
+- **Własna śmierć:** Ach… zjadłabym… zupę… z makaronem…
+- **Udana próba:** To proste.
+- **Nieudana próba:** Tsk… Nie udało się.
+- **Zwycięstwo:** Tak może być… całkiem nieźle, prawda?
+- **Zwycięstwo EX CLEAR:** Uff~ Czysta robota. Zje pan po drodze zupę wołową z makaronem?
+- **Porażka:** Chyba potrzeba mi… więcej ćwiczeń i doświadczenia…
 
 ### 000 Fikser Stoczni Trzonowiec — Ishmael
 

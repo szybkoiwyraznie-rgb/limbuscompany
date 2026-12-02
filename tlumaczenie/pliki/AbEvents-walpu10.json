@@ -1,94 +1,79 @@
 {
   "entries": {
     "dataList[id=97112101].behaveDesc": {
-      "pl": "Kto mu to w końcu powie?",
+      "pl": "Który Grzesznik wskaże, co warto naśladować?",
       "kr_sha256": "72ff93dc9ea5b122ba697060f7e9b8625b055387ff34d1edf0a378493b176fab",
-      "en_sha256": "600fe87cfd7959d1e455d142e5321a399ad582c53d49410dd72c607cc1d845ce",
-      "origin": "ai"
+      "en_sha256": "600fe87cfd7959d1e455d142e5321a399ad582c53d49410dd72c607cc1d845ce"
     },
     "dataList[id=97112101].eventDesc": {
-      "pl": "\"Ej, no patrzcie, co tu jest.\"\n\"Punkt #3: Uniesiony kołnierz płaszcza wywiera zastraszające wrażenie na przeciwnika.\"\n\nFikser w nie na wymiar uszytym płaszczu tłumaczył, prześlizgując palcem po wywiadzie w magazynie.\n\n\"No więc posłuchałem... tak jak tu.\"\n\n\"No i jak? Czujecie grozę?\"\n\n... Gdzie tu zacząć. I kto mu to powie.",
+      "pl": "“Tu, proszę tu spojrzeć.”\n“‘Punkt 3: postawiony kołnierz płaszcza budzi u przeciwnika respekt’.”\n\nFikser w płaszczu przesunął palcem po linijce wywiadu wydrukowanego w czasopiśmie.\n\n“Zrobiłem dokładnie tak…”\n\n“No i jak? Czujecie respekt?”\n\n…Kto mu to powie i od czego w ogóle zacząć?",
       "kr_sha256": "82d1a0f49b85a6dab35fbaf2b11ef1035995532e10f7968c338f197da60b1235",
-      "en_sha256": "b52efb88ade3a30f59c6abcc242851da7412db2b61b8629ac8757c188013d3be",
-      "origin": "ai"
+      "en_sha256": "b52efb88ade3a30f59c6abcc242851da7412db2b61b8629ac8757c188013d3be"
     },
     "dataList[id=97112101].failureDesc[#0]": {
-      "pl": "{0} długo przyglądał się fotografii, po czym zaczął.\n\n\"Najpierw unieś jeszcze kołnierz...\"\n\n\"Tak?\"\n\n\"Coś mi nie gra. Może podwiń rękawy...\"\n\n\"Czy to dlatego? Patrz, broń trzyma w prawej dłoni.\"\n\n\"Ale ja jestem leworęczny.\"\n\n\"Hm! W takim razie to wspaniała okazja, by ćwiczyć umiejętność obsługi broni oburącz!\"\n\nGrzesznicy razem z Fikserem zasiedli na długą naradę, lecz od czego byśmy nie zaczęli, dyskusja wracała do punktu wyjścia.\n\n\"Hmm... rozmowa ciągle odjeżdża w las. Dziękuję za pomoc, ale spróbuję sam.\"\n\n\"I żeś jest uparty, kolego... A, przepraszam. Zająłem wasz cenny czas na próżno.\"\n\n... Fikser w nie na wymiar uszytym płaszczu odchodził, nie odrywając oczu od magazynu.",
+      "pl": "Grzesznik {0} długo przygląda się zdjęciu, aż w końcu się odzywa.\n\n“Najpierw postaw kołnierz trochę wyżej…”\n\n“Tak?”\n\n“Coś nie tak… Może podwinąć rękawy…”\n\n“A może chodzi o to? Patrz, on trzyma broń w prawej ręce.”\n\n“Ale ja jestem leworęczny…”\n\n“Hm! A gdybyś tak ćwiczył władanie obiema rękami?”\n\nWszyscy długo łamali sobie nad tym głowy, ale w końcu wrócili do punktu wyjścia.\n\n“Jakoś… ta rozmowa idzie w złą stronę. Sam to przemyślę. Dzięki za pomoc.”\n\n“Uparty z niego gość, trzeba przyznać… Ech, przepraszam, że zabraliśmy wam cenny czas.”\n\n…Fikser w płaszczu nawet idąc, nie mógł oderwać wzroku od czasopisma.",
       "kr_sha256": "713b2eac3c31071f87f42e35d76adfe8b066954ac054b664d9db6d47b286dcfa",
-      "en_sha256": "2cfae02a828b9f263627211e850757264bb9d677d1db84ae61c23420e58d596b",
-      "origin": "ai"
+      "en_sha256": "2cfae02a828b9f263627211e850757264bb9d677d1db84ae61c23420e58d596b"
     },
     "dataList[id=97112101].successDesc[#0]": {
-      "pl": "\"Yhh, a tu, u góry, piszą...\"\n\n{0} wskazał inny fragment wywiadu.\n\n\"Dwie zasady, które musi przestrzegać każdy wybitny Fikser:\"\n\n\"Po pierwsze, nigdy nie naśladuj nikogo.\"\n\n\"Po drugie, w każdej sytuacji przestrzegaj zasady pierwszej.\"\n\n\".......\"\n\n\"... No właśnie. Chodzi o to, być oryginalnym.\"\n\n\"To prawda... Chcę być <i>jak</i> on, nie nim samym...\"\n\nFikser w nie na wymiar uszytym płaszczu poważnie rozważał te dwie zasady przez chwilę, po czym podwinął rękawy przesadnie długiego płaszcza.\n\n\"Dziękuję. Najwyraźniej cały czas gubiłem to, co najważniejsze.\"\n\nObaj Fikserzy odeszli, uśmiechając się jakby zdjęto im z ramion ciężar.\n\n\"O, a magazyn zostaw—\"\n\nMagazyn był wytarty, pełen podkreślonych i zakreślonych fraz, ale dla młodego Fiksera wydawał się już zbędny.",
+      "pl": "“No, a jak spojrzeć trochę wyżej…”\n\nGrzesznik {0} wskazuje zdanie w rogu wywiadu.\n\n‘Dwie zasady, których dobry Fikser musi przestrzegać.’\n\n‘Po pierwsze: nigdy nikogo nie naśladuj.’\n\n‘Po drugie: w każdej sytuacji przestrzegaj zasady pierwszej.’\n\n“…”\n\n“…No widzisz. Koniec końców liczy się oryginalność.”\n\n“W sumie… chcę być jak on, a nie być nim…”\n\nFikser w płaszczu długo wpatrywał się w te słowa, po czym podwinął zwisające rękawy do długości ramion.\n\n“Dziękuję. Chyba zapomniałem o tym, co najważniejsze…”\n\nObaj Fikserzy ruszyli w drogę z wyraźnie lżejszymi minami.\n\n“Ach, to trzeba zabrać…”\n\nCzasopismo było czytane tak uważnie, że podkreślenia pokrywał jeszcze zakreślacz, ale jemu najwyraźniej nie było już potrzebne.",
       "kr_sha256": "90eba91df7788da0ff50adecbec94b0acd993bd8a131dcedde7efce6f1901ab9",
-      "en_sha256": "3b268fe768616505969f25f2bcd9ac8657ca02b899b79737a2010960b32bef20",
-      "origin": "ai"
+      "en_sha256": "3b268fe768616505969f25f2bcd9ac8657ca02b899b79737a2010960b32bef20"
     },
     "dataList[id=97112101].title": {
-      "pl": "Wzorowy Fixer",
+      "pl": "Wzorzec Fiksera",
       "kr_sha256": "666497d98aab4839a1e143bd08d7aa563d9474eb19ce6756637827b001aa1999",
-      "en_sha256": "29932697481df4dc310f92be3780ee4ea07eb0f9ca77edbd1de62004e3997fc0",
-      "origin": "ai"
+      "en_sha256": "29932697481df4dc310f92be3780ee4ea07eb0f9ca77edbd1de62004e3997fc0"
     },
     "dataList[id=97112201].behaveDesc": {
-      "pl": "Kto spróbuje zaparzyć ssanghwa-cha?",
+      "pl": "Który Grzesznik spróbuje zaparzyć ziołową herbatę?",
       "kr_sha256": "4a290e044030f198fdb56094ecdac29f5feea27f7f5606705cf05b535fcbf15d",
-      "en_sha256": "f39bcf42cb76868c26912819d77439d2645c591291838bb16d60506eb6c329f1",
-      "origin": "ai"
+      "en_sha256": "f39bcf42cb76868c26912819d77439d2645c591291838bb16d60506eb6c329f1"
     },
     "dataList[id=97112201].eventDesc": {
-      "pl": "Nikt z nas nie mógł wygodnie usiąść i pić herbaty, skoro wtargnęliśmy do czyjegoś biura bez zapowiedzi.\nA i tak nie była to mała gromada...\nOstrożnie zasugerowaliśmy, że sami zaparzymy herbatę.\n\n\"Sami chcecie zaparzyć?\"\n\nFikser w okularach spojrzał na czajnik, potem na nas i...\n\n\"Nie, że to trudne... ale... dobrowolnie. Spróbujcie.\"\n\n... odsunął się w bok, wskazując czajnik.",
+      "pl": "Głupio tak wpaść bez zaproszenia i jeszcze dać się częstować herbatą.\nA jest nas przecież niemało…\nOstrożnie zaproponowałem, że sami zaparzymy sobie coś do picia.\n\n“Chcecie sami zaparzyć?”\n\nFikser w okularach popatrzył to na czajnik, to na nas,\n\n“To nic trudnego… No cóż… Proszę spróbować.”\n\npo czym odsunął się lekko i zrobił nam miejsce.",
       "kr_sha256": "6d4c9ce04562c52b0df5754dae1fcf94aa0d96fb701506ff1e22204727865039",
-      "en_sha256": "320d947a9f4bfae4716f3205e54c7dafebcdda3906f678e4b2016e0819b94b2d",
-      "origin": "ai"
+      "en_sha256": "320d947a9f4bfae4716f3205e54c7dafebcdda3906f678e4b2016e0819b94b2d"
     },
     "dataList[id=97112201].failureDesc[#0]": {
-      "pl": "Odkryliśmy oczy ledwie na kilka sekund — a te wystarczyły, by z czajnika podniósł się gryzący zapach palonego.\n\n\"Ach, ogień natychmiast zmniejszajcie!\"\n\nChoć pędem skręciliśmy gaz na mały płomień, biuro już wypełnił nieprzyjemny zapach spalenizny.\n\n\"Uff, mam już tego ssanghwa dosyć— Co? Czy coś się tu paliło?\"\n\nWtedy do biura weszła Fikser z wielkim walizkiem na plecach i otworzyła okna, wywietrzając zapach.\n\n\"Hehehe. Nie rozdawajcie sobie więcej kłopotów. Usiądziecie, a poczęstujemy was jak gości.\"\n\nStarzec gestem zapraszał nas do siadania, jakby bagatelizował cały bałagan.\nNie wiadomo tylko, czy naprawdę go bagatelizował...\n\nPo chwili przed nami stanęła świeża filiżanka. Starzec zaparzył ją osobiście.",
+      "pl": "Wystarczyła chwila nieuwagi, a z czajnika buchnął gryzący swąd.\n\n“Ach, proszę najpierw zmniejszyć ogień!”\n\nPospiesznie skręciliśmy ogień, ale biuro i tak wypełnił zapach spalenizny.\n\n“Uch, ta przeklęta ziołowa… Co jest? W biurze się pali, czy co?”\n\nW tym czasie weszła kolejna Fikserka z wielką torbą na plecach i otworzyła okno, żeby przewietrzyć.\n\n“Ho, ho, ho. Nie róbcie sobie niepotrzebnie kłopotu. Dajcie się po prostu ugościć.”\n\nStaruszek, jakby nic się nie stało, poprosił, żebyśmy usiedli.\nCzy naprawdę nic sobie z tego nie robił, tego nie wiem…\n\nChwilę później postawiono przed nami nowe filiżanki.\nTym razem z herbatą, którą zaparzył on sam.",
       "kr_sha256": "6732bce1f15bd539419c62890eeea039882bb2a40d7e1f6158c1b92feac70554",
-      "en_sha256": "3134c313a70edb654936168b2013a031b98bdb489c04b66d6a7c905d2312fe4b",
-      "origin": "ai"
+      "en_sha256": "3134c313a70edb654936168b2013a031b98bdb489c04b66d6a7c905d2312fe4b"
     },
     "dataList[id=97112201].successDesc[#0]": {
-      "pl": "Wsypywaliśmy składniki w kolejności, którą podano nam.\nGdy woda się zagotowała, skręciliśmy płomień i pozwoliliśmy składnikom się gotować powoli.\nW trakcie Fikser w okularach kilka razy otworzył usta, jakby chciał się wtrącić, ale w końcu po cichu przyglądał się naszemu postępowaniu.\n\nNa koniec na dokończone ssanghwa-cha ostrożnie wyłożyliśmy jasnożółte żółtko.\n\n\"Ohoo... Wygląda całkiem jak trzeba.\"\n\nPo tej krótkiej pochale starzec sąknął nasze ssanghwa-cha... i skinął głową, z ustami rozłożonymi w łagodnym uśmiechu.\n\n\"Jesteś pewien, że to pierwszy zaparzony w życiu? Hehe.\"\n\nZdaje się, że twarz Fiksera w okularach nieco się utwardziła.\n\n\"... Podzielimy się z tobą resztką składników. Zapiszę proporcje, spróbuj zaparzyć sam w domu.\"\n\nW starannie opakowanej torbie, obok w pełni przygotowanych składników, był też notatnik z precyzyjnymi wskazówkami każdej fazy parzenia, od proporcji i kontroli ognia, aż po sposób nalewania do filiżanki.",
+      "pl": "Dodawaliśmy składniki w kolejności, którą nam podał.\nGdy woda się zagotowała, zmniejszyliśmy ogień i pozwoliliśmy jej powoli się parzyć.\nPrzez ten czas kilka razy otwierał usta, jakby chciał coś wtrącić, ale w końcu w milczeniu patrzył, co robimy.\n\nNa koniec ostrożnie położyliśmy na gotowej herbacie jedno żółtko.\n\n“Oho… Wygląda całkiem jak należy.”\n\nStaruszek upił łyk gotowej herbaty, łagodnie się uśmiechnął i pokiwał głową.\n\n“Na pewno parzyliście ją dziś pierwszy raz? Ho, ho.”\n\nTwarz Fiksera w okularach jakby lekko stężała.\n\n“…Dam wam resztę składników. Zapiszę też proporcje, to zaparzycie sobie kiedyś sami.”\n\nW starannie zapakowanym zawiniątku były porządnie przygotowane składniki i notatka, w której skrupulatnie spisano ilości, moment zmniejszenia ognia, a nawet sposób nalewania do filiżanki.",
       "kr_sha256": "99f8e407d0b115370e023e7b41f208b89be3f8e49fa62ba7a3d9385a1128ebb9",
-      "en_sha256": "48b5f6a5625ab67f74036875a8c92883d46887dec79fdc1c013bd73cff6ef96e",
-      "origin": "ai"
+      "en_sha256": "48b5f6a5625ab67f74036875a8c92883d46887dec79fdc1c013bd73cff6ef96e"
     },
     "dataList[id=97112201].title": {
       "pl": "Biuro Jutrzenka",
       "kr_sha256": "66f216aa28436977b6d6a4b78f286d88d47a112721d1e6b08136862968a74980",
-      "en_sha256": "a91eb4b0f9898e739db1453e70a833cef94df8c299c897f8c8a0784ae8229fbe",
-      "origin": "ai"
+      "en_sha256": "a91eb4b0f9898e739db1453e70a833cef94df8c299c897f8c8a0784ae8229fbe"
     },
     "dataList[id=97112301].behaveDesc": {
-      "pl": "Który Grzesznik otrzyma błogosławieństwo rycerza?",
+      "pl": "Który Grzesznik przyjmie błogosławieństwo rycerki?",
       "kr_sha256": "43984f6eeb48d530649f7ce9b0ab7ca3c6c650d6212bc02532e2adff191d687c",
-      "en_sha256": "86e32b85fb8fa2d91922a4940d1daa92262587b700a7f3424f32b07996fe2bed",
-      "origin": "ai"
+      "en_sha256": "86e32b85fb8fa2d91922a4940d1daa92262587b700a7f3424f32b07996fe2bed"
     },
     "dataList[id=97112301].eventDesc": {
-      "pl": "Rycerz wyciąga dłoń. Pod zimnem jej dotyku nadciąga fala rozpaczy zbyt wielka, by ją udźwignąć.",
+      "pl": "Gdy rycerka wyciąga dłoń, poza chłodem jej dotyku napływa falą smutek nie do udźwignięcia.",
       "kr_sha256": "13af4e69f010ba0d75c9b9edaec7d857d78bda336304e948f6a603b2399791c4",
-      "en_sha256": "f3fef253e2fb69f5aeeeef84172b73b51b17e43ddbfd87cb06364ef9ca002c11",
-      "origin": "ai"
+      "en_sha256": "f3fef253e2fb69f5aeeeef84172b73b51b17e43ddbfd87cb06364ef9ca002c11"
     },
     "dataList[id=97112301].failureDesc[#0]": {
-      "pl": "\"Gdyby tylko... nie zostawiono niczego...\"\nKączący chłód pełznie po skórze {0}.\nNiedługo potem staje się ciemnym smutkiem i pochłania jego serce.",
+      "pl": "“Gdyby tylko… nic nie zostało…”\nPrzenikliwy chłód pełznie po skórze Grzesznika {0}.\nWkrótce staje się czarnym smutkiem i zalewa serce.",
       "kr_sha256": "8ba05140625faed597bfd9c2b3b17e15e0f50a5383e5fef717ea23eabe43e661",
-      "en_sha256": "f42cb600f1cf42d8df33d1f9122b0960176ec660e0806eb4c4e444f18799e71f",
-      "origin": "ai"
+      "en_sha256": "f42cb600f1cf42d8df33d1f9122b0960176ec660e0806eb4c4e444f18799e71f"
     },
     "dataList[id=97112301].successDesc[#0]": {
-      "pl": "Fala smutku powoli zalewa {0}.\nTam, gdzie dotknęła go dłoń rycerza, zalega głęboki chłód.\nCzy pozostanie po tym duma, czy rozpacz — jeszcze nie wiadomo.",
+      "pl": "Powoli napływający smutek zalewa Grzesznika {0}.\nW miejscu, którego dotknęła dłoń rycerki, osiadł głęboki chłód.\nCzy zostanie po nim duma, czy rozpacz, tego jeszcze nie wiadomo.",
       "kr_sha256": "323c5254256a2c554867b69c92b168602ec9c3310901c47081cb3a7e9dcccd54",
-      "en_sha256": "2c1e2404ff477350abb34266a3cbf8279179e012d1fe076e9301a31e9e05f791",
-      "origin": "ai"
+      "en_sha256": "2c1e2404ff477350abb34266a3cbf8279179e012d1fe076e9301a31e9e05f791"
     },
     "dataList[id=97112301].title": {
       "pl": "Rycerz Rozpaczy",
       "kr_sha256": "857ee9ce8eafd95f901720f6a5512540134d6a083172d61a8f9fdf5cdd7d5f03",
-      "en_sha256": "0835de5a7038e9483aaa3a7d5b2c672e1c9a7b035e4479fbb90ba6d86aec5902",
-      "origin": "ai"
+      "en_sha256": "0835de5a7038e9483aaa3a7d5b2c672e1c9a7b035e4479fbb90ba6d86aec5902"
     }
   }
 }

@@ -557,24 +557,24 @@ Moneta 3: [Przy Zabiciu] zyskuje +2 Licznika [Ładunek]
 
 ## Kwestie E.G.O
 
-- **Aktywacja E.G.O:** Ty też… zostaniesz wciśnięty do tego worka!
-- **Aktywacja E.G.O:** Ja... muszę spotkać Catherine. A wszystko, co stanie mi na drodze, zostanie...
-- **Aktywacja E.G.O:** Nawet jeśli świat o tobie zapomni... odzyskam cię.
-- **Aktywacja E.G.O:** Dobrze, przypieczę cię aż do trzewi!
-- **Aktywacja E.G.O:** Kahahaha! Usmażę cię... aż do samego serca!
-- **Aktywacja E.G.O:** Jeden. Dwa. Z każdym wstrząsem ziemi wraca ciężar twojej Karmy.
-- **Aktywacja E.G.O:** Ha, będzie z ciebie znakomity podarunek!
-- **Aktywacja E.G.O:** Jestem skazany panować samotnie na tym opuszczonym tronie...
-- **Aktywacja E.G.O:** Uciekaj, jeśli chcesz. Moje rozsypujące się kule... ...zamienią twój mózg w fajerwerki, gdziekolwiek biegasz.
-- **Aktywacja E.G.O:** Nie tracę równowagi — bujałem się tylko w tę stronę, żeby na powrocie uderzyć ich jeszcze mocniej!
-- **Aktywacja E.G.O:** Spokojnie—stop. Zostawiłeś... pamiątkę z wycieczki, prawda? Stój dokładnie tak, jak stoisz... Włożę ci ją teraz!
-- **Korozja E.G.O:** Teraz moja kolej, by cię torturować... Potrzebujesz odrobiny prądu w żyłach?!
-- **Korozja E.G.O:** Koło sansary obraca się raz. I ty natychmiast przestajesz istnieć. Albowiem tak jest istnienie. Albowiem tak jestem ja.
-- **Korozja E.G.O:** WESOŁE! DZIECI! ZASŁUGUJĄ! NA PODARUNKI!
-- **Korozja E.G.O:** Te nici bandażują i okuwają mnie... Kiedy w końcu mnie uwolnią?!!
-- **Korozja E.G.O:** Jedna kula to za mało... Aż echa strzałów i kłęby dymu pogrzebią wszystko, co kiedykolwiek pamiętałem...!
-- **Korozja E.G.O:** Mogłeś mi pomóc... Zanim się rozpadłem...!
-- **Korozja E.G.O:** Podobała ci się Wycieczka po Miasteczku, drogi goś—łobuzie?! Do widzenia, żegnaj. Żegnaj, ŻegnajŻegnajŻegnajŻegnaj... Spadaj!!
-- **Aktywacja Oszalałego E.G.O:** Ty... i wszystko, co deptało mnie pod stopami, wzniosło tę ścianę między mną a Cathy...
-- **Aktywacja Oszalałego E.G.O:** Wciskam to wszystko do tego worka... i wlokę aż po kres piekieł...
-- **Aktywacja Oszalałego E.G.O:** ...i pretuję, na ile pozwoli mi siła...!
+- **Aktywacja E.G.O:** Ty też… wylądujesz w tym worku!
+- **Aktywacja E.G.O:** Muszę… spotkać Catherine. A wszystko, co mi stanie na drodze…
+- **Aktywacja E.G.O:** Choćby wszyscy o tobie zapomnieli… odzyskam cię.
+- **Aktywacja E.G.O:** Dobra, usmażę cię aż do bebechów!
+- **Aktywacja E.G.O:** Kha, ha, ha! Usmażę cię… razem z sercem!
+- **Aktywacja E.G.O:** Raz, dwa. Z każdym drżeniem ziemi wspominaj swoją karmę.
+- **Aktywacja E.G.O:** Ha, będzie z ciebie niezły prezent!
+- **Aktywacja E.G.O:** Oto ja, przykuty do tego tronu, by władać w samotności…
+- **Aktywacja E.G.O:** Uciekaj, ile chcesz, na nic to. Rozproszone kule i tak efektownie rozwalą ci łeb, gdziekolwiek będziesz.
+- **Aktywacja E.G.O:** Wcale nie straciłem równowagi. Przechyliłem się, żeby mocniej przywalić!
+- **Aktywacja E.G.O:** Chwila, stój. Ty… zostawiłeś pamiątkę, nie? Nie ruszaj się… zaraz ci wsadzę pamiątkę z wycieczki!!!
+- **Korozja E.G.O:** Teraz ja cię pomęczę… Komu tu trzeba prądu, co?!
+- **Korozja E.G.O:** Koło przemian obraca się raz. Przepadniesz w mgnieniu oka. Taki jest świat. A świat… to właśnie ja.
+- **Korozja E.G.O:** Szczęśliwe! Dzieci! Zasługują! Na prezenty!
+- **Korozja E.G.O:** Te więzy to bandaże i kajdany… Kiedy ty mnie wreszcie puścisz?!!
+- **Korozja E.G.O:** Jedna kula to za mało… Aż huk wystrzałów i dym pogrzebią wszystkie wspomnienia…!
+- **Korozja E.G.O:** Mogłeś mi pomóc… zanim się tak rozsypałem…!
+- **Korozja E.G.O:** Czy wycieczka po miasteczku przypadła panu… ci do gustu?! Do widzenia, żegnaj. Żegnaj. Żegnaj żegnaj żegnaj żegnaj… Spadaj!!!
+- **Aktywacja E.G.O w szale:** Ciebie… i wszystko, co mnie deptało i w końcu oderwało mnie od Cathy…
+- **Aktywacja E.G.O w szale:** wpakuję do tego worka… i będę wlókł wszędzie, aż na koniec piekła…
+- **Aktywacja E.G.O w szale:** i będę walił z całej siły.

@@ -1,196 +1,164 @@
 {
   "entries": {
     "dataList[id=announcer_advatk_attr_10_1].dlg": {
-      "pl": "To był skuteczny atak. Ale stanowczo niewystarczający. Sprawmy, by nasze następne uderzenie było jeszcze lepsze!",
+      "pl": "Ten atak był bardzo skuteczny. Ale to jeszcze za mało, następny ma być lepszy!",
       "kr_sha256": "0f35aec3872e12d12b8851154b7fff53088b381e5fa30c36d65ca2f32501ac84",
-      "en_sha256": "808adf023088e665d4487f7a4b593f835fc203eb8105b7cc6db72384e81f81a7",
-      "origin": "ai"
+      "en_sha256": "808adf023088e665d4487f7a4b593f835fc203eb8105b7cc6db72384e81f81a7"
     },
     "dataList[id=announcer_advatk_physical_10_1].dlg": {
-      "pl": "Ten atak był skuteczny. Powinniście spróbować tego znowu!",
+      "pl": "Ten atak był dobry. Oby tak dalej!",
       "kr_sha256": "a0936409ef5e27ca4fc3ce2eb3da8539a2bb2054cb6bb1e0a58e68fc2449c38e",
-      "en_sha256": "6c51250b10f1584738daff4937d26ab797ce0b5afee3db6e301a330c8a68f78c",
-      "origin": "ai"
+      "en_sha256": "6c51250b10f1584738daff4937d26ab797ce0b5afee3db6e301a330c8a68f78c"
     },
     "dataList[id=announcer_ally_adv_10_1].dlg": {
-      "pl": "Mamy przewagę. Ale jeszcze nie pora odpuszczać. Zespół Kontroli musi być doskonały od początku do końca, nie sądzisz?",
+      "pl": "Mamy przewagę. Ale nie wolno teraz osiadać na laurach. Zespół Kontroli musi wszystko zakończyć perfekcyjnie i bez luk, prawda?",
       "kr_sha256": "2c8fff13ca30c86bbc16d4af9510da295f1480420ada7d7e7b45c45b8aa22acc",
-      "en_sha256": "d12bdeb4ffefdcea5f11895c6a7e6b5718c360449a1b5c2d3140fd5d4db030fd",
-      "origin": "ai"
+      "en_sha256": "d12bdeb4ffefdcea5f11895c6a7e6b5718c360449a1b5c2d3140fd5d4db030fd"
     },
     "dataList[id=announcer_ally_break_10_1].dlg": {
-      "pl": "Wszystko okej, błędy zdarzają się cały czas. Wiem, że jestem wolniejsza od innych, więc zapisywałam wszystko w moim notatniku. Tylko nie trać woli.",
+      "pl": "Błędy to nic złego. Ja też często byłam roztrzepana, więc wszystko zapisywałam w notesie. Byle tylko nie upaść na duchu.",
       "kr_sha256": "f0e2e4737d1c41597c6952f5a86abc465b8bf87356fd66f156cdeb8bee622f60",
-      "en_sha256": "a85b089ce28dfcbd6160825986c8ed98910844075670b3e01749f5d913ad16c4",
-      "origin": "ai"
+      "en_sha256": "a85b089ce28dfcbd6160825986c8ed98910844075670b3e01749f5d913ad16c4"
     },
     "dataList[id=announcer_ally_break_10_2].dlg": {
-      "pl": "Jeśli zobaczysz pracowników mówiących, że nie dają już rady... Daj mi znać, ok?",
+      "pl": "Jeśli zobaczycie pracownika, który myśli, że nie da rady… powiecie mi?",
       "kr_sha256": "43dbd47169b8efeb15586d36e1564e1ed407f197236d48020abb3a6302baa2a5",
-      "en_sha256": "aff31bbbbb531f26b5d18bd905c1bad454af31becabcc378028dd3ecc3016821",
-      "origin": "ai"
+      "en_sha256": "aff31bbbbb531f26b5d18bd905c1bad454af31becabcc378028dd3ecc3016821"
     },
     "dataList[id=announcer_ally_dead_10_1].dlg": {
-      "pl": "Jeden z pracowników przestał się ruszać. Hę? Co to za mina u wszystkich? Mamy już słabowitych pracowników? Tylko z tego powodu?",
+      "pl": "Jeden pracownik już się nie rusza. Hm? Czemu wszyscy macie takie miny? Już upadacie na duchu? Przez coś takiego?",
       "kr_sha256": "459c9509d190c525732f03c9ab9f6569b0b0a16904242fba8ce047db6810613f",
-      "en_sha256": "4b89d904514cf02ed53d7c485d107058aa72078ec7edc9a76b5182d690fa32b6",
-      "origin": "ai"
+      "en_sha256": "4b89d904514cf02ed53d7c485d107058aa72078ec7edc9a76b5182d690fa32b6"
     },
     "dataList[id=announcer_ally_specialbuff_10_1].dlg": {
-      "pl": "Zyskaliśmy przewagę. Nieźle!",
+      "pl": "Sytuacja obróciła się na naszą korzyść. Świetnie!",
       "kr_sha256": "56e4b1667c6587a9027802125016cafffdcb734bfec7e4ef620803790e98548f",
-      "en_sha256": "8b61c1ace347e3d0b95ead99a2939d0c898a18b0b019a6316e12b171088ace3c",
-      "origin": "ai"
+      "en_sha256": "8b61c1ace347e3d0b95ead99a2939d0c898a18b0b019a6316e12b171088ace3c"
     },
     "dataList[id=announcer_ally_specialdebuff_10_1].dlg": {
-      "pl": "Chyba pracownik cierpi na coś. Nie pozwólcie, by coś tak błahego osłabiło wolę waszych kolegów z zespołu, ok? Dbajmy wszyscy o siebie nawzajem!",
+      "pl": "Pracownik chyba jest w złym stanie. Musimy wszyscy pilnować, żeby nie osłabł przez taki drobiazg, prawda?",
       "kr_sha256": "8e82bd1a89f6c84056ca6dcf936e29d845527d94e143741c8b35671a6b75c7f4",
-      "en_sha256": "1c4f6b4f100746c16c0bfe7c0afc776229feef323b9cb304c6ced09e395924cf",
-      "origin": "ai"
+      "en_sha256": "1c4f6b4f100746c16c0bfe7c0afc776229feef323b9cb304c6ced09e395924cf"
     },
     "dataList[id=announcer_cheer_10_1].dlg": {
-      "pl": "Kolejny początek radosnego dnia, co? ... Uh, dajcie mi chwilę, by sprawdzić głośność. Nie słyszę waszej odpowiedzi.",
+      "pl": "Kolejny radosny dzień się zaczyna, prawda? …Chwileczkę, sprawdzę głośność. Nie słyszę dobrze waszej odpowiedzi.",
       "kr_sha256": "b02af850bcbe3dac9d5803d5ed6871e5a92deed4f797fe4abd9ad15a3174015a",
-      "en_sha256": "3056d09d67aa4092f3cc26f8f9f3d770a2ed1d2d7eb4e4e00c9e0e0491278c9b",
-      "origin": "ai"
+      "en_sha256": "3056d09d67aa4092f3cc26f8f9f3d770a2ed1d2d7eb4e4e00c9e0e0491278c9b"
     },
     "dataList[id=announcer_cheer_10_2].dlg": {
-      "pl": "Skupcie się tylko na moim głosie, wszyscy! Jestem tu, by pomagać!",
+      "pl": "Zaufajcie mi i skupcie się! Na pewno się przydam!",
       "kr_sha256": "9ac74140220fb519af04d34f5f61c2090efecb579dbe7c5a909b3ab201d5ef2d",
-      "en_sha256": "ab2e48f039b75ac7dc43471eb16985d14fe6de8875decae63b55e7e894791d23",
-      "origin": "ai"
+      "en_sha256": "ab2e48f039b75ac7dc43471eb16985d14fe6de8875decae63b55e7e894791d23"
     },
     "dataList[id=announcer_danger_10_1].dlg": {
-      "pl": "Wszystko okej. Mój notatnik zawiera instrukcje, co robić we wszystkich sytuacjach. Chyba będziemy musieli ponieść pewne konieczne ofiary!",
+      "pl": "Spokojnie, w moim notesie jest zapisane, jak postąpić w każdej sytuacji. Może trzeba będzie ponieść nieuniknione ofiary!",
       "kr_sha256": "1be7f706a8f9c9c00f0783902bf4661e20ad35329c58cee5c768b981b597d389",
-      "en_sha256": "d401a74a05d9543190cbdfd7b817fb41e4f54dc815744c2ee4e01905c06bce60",
-      "origin": "ai"
+      "en_sha256": "d401a74a05d9543190cbdfd7b817fb41e4f54dc815744c2ee4e01905c06bce60"
     },
     "dataList[id=announcer_disadvatk_attr_10_1].dlg": {
-      "pl": "Widzicie, wszyscy? To nie był odpowiedni atak. Czy to brak uwagi... czy brak wysiłku?",
+      "pl": "Wszyscy widzieli? Ten sposób nie był właściwy. Pomyłka czy może… za mało starań?",
       "kr_sha256": "4d710fdc8cc5c5a35047e5dc788fc85d92e6ce4332860828fbb9e386d03b3ea3",
-      "en_sha256": "2bedd5238529a5ed4eadc44f2efa9506219176e4112f8062f8c6f40e67bdbbaa",
-      "origin": "ai"
+      "en_sha256": "2bedd5238529a5ed4eadc44f2efa9506219176e4112f8062f8c6f40e67bdbbaa"
     },
     "dataList[id=announcer_disadvatk_physical_10_1].dlg": {
-      "pl": "To nie było zbyt skuteczne. Czyżby któryś z was nie przeczytał z góry instrukcji?",
+      "pl": "To nie był porządny atak. Czy ktoś z was przypadkiem nie przeczytał dokładnie instrukcji?",
       "kr_sha256": "315b3b04115de03d5d5dff0e9c79e0cb92a5f6788df0757ac6fc926e4817de89",
-      "en_sha256": "137c885f7071823918a581a752d11b42d404ddcb10a00463194474b8c38cc95a",
-      "origin": "ai"
+      "en_sha256": "137c885f7071823918a581a752d11b42d404ddcb10a00463194474b8c38cc95a"
     },
     "dataList[id=announcer_enemy_adv_10_1].dlg": {
-      "pl": "Wrogowie mają przewagę. Może zorganizujemy kilka dni wspólnych szkoleń międzydziałowych? Wszyscy uh... dużo się zmieniają po przejściu szkoleń!",
+      "pl": "Wróg ma przewagę. Trzeba będzie zaplanować kilkudniowe wspólne szkolenie! Po szkoleniu wszyscy… bardzo się zmieniają!",
       "kr_sha256": "f6feeed0acef23f4ba8a1fa3938c9f1d8f7bd5182d257963e63f8ab4fa2d7e55",
-      "en_sha256": "f202df1e6fb9c75adf9009c59d1c81b4ab88d8946fcd850925db93309a1c061b",
-      "origin": "ai"
+      "en_sha256": "f202df1e6fb9c75adf9009c59d1c81b4ab88d8946fcd850925db93309a1c061b"
     },
     "dataList[id=announcer_enemy_break_10_1].dlg": {
-      "pl": "Cel tłumienia chwieje się. To nasza okazja, by zapewnić, że już nigdy nie poruszy palcem!",
+      "pl": "Widzę, że obiekt do stłumienia się chwieje. Och, zróbmy tak, żeby już nigdy się nie ruszył!",
       "kr_sha256": "8ee456b2f22d1df9cda0cd090f6366d94d1dffbf446175636b1a5f6276fe92d9",
-      "en_sha256": "0496c165c7529f2c3f480736e7840ea08a5b5752dc4d1bca569dfb8b067807f2",
-      "origin": "ai"
+      "en_sha256": "0496c165c7529f2c3f480736e7840ea08a5b5752dc4d1bca569dfb8b067807f2"
     },
     "dataList[id=announcer_enemy_break_10_2].dlg": {
-      "pl": "Anomalia się męczy. Wykorzystajmy tę szansę, by stłumić ją całkowicie!",
+      "pl": "Obiekt jest w kiepskim stanie. Wykorzystajmy tę lukę i stłumijmy go całkowicie.",
       "kr_sha256": "64f73fcbc3b0abfbcb4ef99c86496aa7ef86e4c1d9a280aa21a23917034427ba",
-      "en_sha256": "ed778ebf5dfa148916f6fc744e1ebe41b290b4cd44a16ccaefcf27ac4b1c284b",
-      "origin": "ai"
+      "en_sha256": "ed778ebf5dfa148916f6fc744e1ebe41b290b4cd44a16ccaefcf27ac4b1c284b"
     },
     "dataList[id=announcer_enemy_destroy_10_1].dlg": {
-      "pl": "Część została oderwana. W tym tempie rozbijemy każdą pojedynczą jej część.",
+      "pl": "Jedna część zniszczona. Jeśli będziemy tak dalej robić, zniszczymy wszystkie części.",
       "kr_sha256": "03a88596825f20fd85d6ce9529f940abef5eb43779a641f32b0c809f42961e43",
-      "en_sha256": "34236e165c2de753ea19eb9a494cac5d4aa14882ac539718754e38c75408c452",
-      "origin": "ai"
+      "en_sha256": "34236e165c2de753ea19eb9a494cac5d4aa14882ac539718754e38c75408c452"
     },
     "dataList[id=announcer_enemy_destroy_10_2].dlg": {
-      "pl": "Widzicie? Część została oderwana. Rozbijajmy i wyrywajmy jej części po kolei, a będziemy w stanie stłumić ją w mig.",
+      "pl": "Widzicie? Część obiektu zniszczona. Jeśli tak po kolei połamiemy, wyrwiemy i rozedrzemy wszystkie części, zdołamy go stłumić.",
       "kr_sha256": "99eb0147f8b3e2230ae33cb975293dea4aa176fab931d107752bc34c38775ab3",
-      "en_sha256": "6c607173bde3bdbaccc4f0c9268b94e2dc58e69d31d866f1881a14a16a2d8ce1",
-      "origin": "ai"
+      "en_sha256": "6c607173bde3bdbaccc4f0c9268b94e2dc58e69d31d866f1881a14a16a2d8ce1"
     },
     "dataList[id=announcer_enemy_destroy_10_3].dlg": {
-      "pl": "Rozerwaliście część Anomalii. Zapewnijmy, by jej koniec był powolny i bolesny, co wy na to?",
+      "pl": "Część obiektu jest zniszczona. Może zadamy mu jeszcze więcej bólu, a potem go wyeliminujemy?",
       "kr_sha256": "771ae1c6efd265659aff62247f3c71c388819b1761e5f44ee899a81fdd36d33f",
-      "en_sha256": "a18f290cf0ba7f0d8e75ae2d45a7b6a0e603fe9633cc601e6db1c895eb055945",
-      "origin": "ai"
+      "en_sha256": "a18f290cf0ba7f0d8e75ae2d45a7b6a0e603fe9633cc601e6db1c895eb055945"
     },
     "dataList[id=announcer_enemy_specialbuff_10_1].dlg": {
-      "pl": "Chyba Anomalie mają lekki atut. Ale bez obaw. I tak damy z siebie wszystko, prawda?",
+      "pl": "Obiekt chyba znalazł się w nieco korzystniejszym położeniu. Ale nie mamy się czym martwić. Przecież damy z siebie wszystko!",
       "kr_sha256": "aefa5bb4b8543edacd948166fe1ca78890594a13d1ed99237c1e1fbc50afec4f",
-      "en_sha256": "e13707e335946ad2711f907c11ed156d6c19faf0edfed2dc88d3de3683b699c8",
-      "origin": "ai"
+      "en_sha256": "e13707e335946ad2711f907c11ed156d6c19faf0edfed2dc88d3de3683b699c8"
     },
     "dataList[id=announcer_enemy_specialdebuff_10_1].dlg": {
-      "pl": "One są w lekkiej niekorzyści. Możemy użyć tego, by przechylić tę bitwę na naszą korzyść.",
+      "pl": "Cel chyba jest w złym stanie. Jeśli dobrze to wykorzystamy, wyjdzie z tego coś dobrego.",
       "kr_sha256": "1b26ec0402854ce548da346018eea9ff1a4fae02f48484a27a03ec2b6892be04",
-      "en_sha256": "256bddf845ecea4f6ff50164405495ce155761446da0e794b5011f88549a7d89",
-      "origin": "ai"
+      "en_sha256": "256bddf845ecea4f6ff50164405495ce155761446da0e794b5011f88549a7d89"
     },
     "dataList[id=announcer_enemy_specialgimmick_10_1].dlg": {
-      "pl": "Chyba przygotowują specjalny atak. Możemy być na to gotowi, prawda?",
+      "pl": "Cel szykuje chyba specjalny atak. Na coś takiego potraficie się przygotować, prawda?",
       "kr_sha256": "3678e6e1d8b3c580e84bdc45522e780f9e72b740ab409f46eb7da666bbe962bd",
-      "en_sha256": "01fff2cded669e238027003d204d19ee7816951a3764dd34c3e8d6d730989138",
-      "origin": "ai"
+      "en_sha256": "01fff2cded669e238027003d204d19ee7816951a3764dd34c3e8d6d730989138"
     },
     "dataList[id=announcer_enemy_specialskill_10_1].dlg": {
-      "pl": "Nadchodzi potężny atak. Skoro ostrzegłam, lepiej, bym nie widziała żadnych pracowników, którzy nie zdołają uciec z jego drogi na czas!",
+      "pl": "Chyba nadciąga potężny atak. Uprzedziłam was, więc chyba żaden pracownik nie da się trafić!",
       "kr_sha256": "1cf7952b22ca66be45e2650bab0692ad1db6086741b4727983ef3183e1acb421",
-      "en_sha256": "60a13043afcd04d0910180bebdb5edf388bf7851ae2f517d761f832bee29e7f7",
-      "origin": "ai"
+      "en_sha256": "60a13043afcd04d0910180bebdb5edf388bf7851ae2f517d761f832bee29e7f7"
     },
     "dataList[id=announcer_equip_10_1].dlg": {
-      "pl": "Miło cię widzieć! Nazywam się Malkuth! Dowodzę Zespołem Kontroli w centrali Lobotomy Corp.! Zróbcie dokładnie tak, jak mówię, a jestem pewna, że odniesiecie sukces!",
+      "pl": "Miło mi, jestem Malkuth i dowodzę Zespołem Kontroli w centrali Lobotomy! Róbcie dokładnie to, co mówię, a wszystko zakończy się perfekcyjnym sukcesem!",
       "kr_sha256": "d77fc548c13511fe4327075261e3f568d898335abd6716b670bd9fe5cdbc7d2b",
-      "en_sha256": "4991e5d5be72374569a41e5c460502da69fc6b2a7b780d49a4af999daeedfe0b",
-      "origin": "ai"
+      "en_sha256": "4991e5d5be72374569a41e5c460502da69fc6b2a7b780d49a4af999daeedfe0b"
     },
     "dataList[id=announcer_killenemy_10_1].dlg": {
-      "pl": "Woah, udało się! Patrzcie, Anomalia przestała się ruszać. Trwale unieruchommy też pozostałe.",
+      "pl": "Och, udało się! Widzicie? Obiekt już się nie rusza. Unieruchommy tak samo wszystkie pozostałe cele.",
       "kr_sha256": "9066be4f84cc7af9fb7a5fa71bb322c928422e1c73d84513471fe460057734cf",
-      "en_sha256": "d66ed9f361dadfdec1ee5ac7a2928638283bd2f98c322bee1267420215a93037",
-      "origin": "ai"
+      "en_sha256": "d66ed9f361dadfdec1ee5ac7a2928638283bd2f98c322bee1267420215a93037"
     },
     "dataList[id=announcer_multikillenemy_10_1].dlg": {
-      "pl": "Wow, to było imponujące uderzenie! Kierownik da nam pozytywną ocenę.",
+      "pl": "Och, to było wspaniałe uderzenie! Kierownik na pewno wystawi nam znakomitą ocenę.",
       "kr_sha256": "91c726fe8b49ed913c77c7ad62f7c211635faa85ae608206cb4e8934d3da3cfa",
-      "en_sha256": "c951b565a434ebc4900920e5e4c0752330b42a7619b5e376d9156cbf9b143609",
-      "origin": "ai"
+      "en_sha256": "c951b565a434ebc4900920e5e4c0752330b42a7619b5e376d9156cbf9b143609"
     },
     "dataList[id=announcer_round_givebigdmg_10_1].dlg": {
-      "pl": "Anomalie cierpią na krytyczne obrażenia. Nie czujecie ich bólu? Dobrze, kontynuujmy.",
+      "pl": "Obiekty straciły dużo zdrowia. Nie czujecie, jak cierpią? Idźmy dalej za ciosem.",
       "kr_sha256": "ee56a927b8806d42150c64d8080bf9aec79395f5b3fc4d171eac53b91c38c527",
-      "en_sha256": "39269304a37823ecfb9a6f835f5d0dceffc31b3f36947e386d5e807490801241",
-      "origin": "ai"
+      "en_sha256": "39269304a37823ecfb9a6f835f5d0dceffc31b3f36947e386d5e807490801241"
     },
     "dataList[id=announcer_round_givebigdmg_10_2].dlg": {
-      "pl": "To było dewastujące uderzenie w cel. Wrogowie są już osłabieni dostatecznie, by zadać końcowy cios!",
+      "pl": "Tamten atak zadał celowi ciężkie obrażenia. Wróg jest już dostatecznie osłabiony. Można kończyć!",
       "kr_sha256": "ce249653349ebdce2757102c95bfddaacd2a7a71bdd2f4f2ebc853c15126aa51",
-      "en_sha256": "e78878be86fe6ef6f34446689675df252ac0a4299e3cd6f56db9e60fdce8a33f",
-      "origin": "ai"
+      "en_sha256": "e78878be86fe6ef6f34446689675df252ac0a4299e3cd6f56db9e60fdce8a33f"
     },
     "dataList[id=announcer_round_takebigdmg_10_1].dlg": {
-      "pl": "Woah, to musiało być skrajnie bolesne. Oddajmy dokładnie ten sam ból i nienawiść naszym wrogom.",
+      "pl": "Och, to musiało strasznie boleć. Może oddamy wrogowi ten sam ból i tę samą nienawiść?",
       "kr_sha256": "353f49a4881f18809d109edb231a2e9dec85b785ad85fc3c4de897871f83accf",
-      "en_sha256": "6b1e3d07dd732d73dd23ab3fed1d029fe580bc5dd5cbf9cd035f4e379aadefdb",
-      "origin": "ai"
+      "en_sha256": "6b1e3d07dd732d73dd23ab3fed1d029fe580bc5dd5cbf9cd035f4e379aadefdb"
     },
     "dataList[id=announcer_round_takebigdmg_10_2].dlg": {
-      "pl": "Widzę wielu naszych pracowników w bólu. Ale nie martwcie się. Dopóki to ja dowodzę Zespołem Kontroli, nie zawiedziemy. ... Porażka jest nie do przyjęcia.",
+      "pl": "Widzę wielu rannych pracowników, ale bez obaw. W zespole, którym dowodzę, porażka jest niemożliwa. …Nie może jej być.",
       "kr_sha256": "9ac1e19f99f1020a9418657ccc2c0c054ec6c6fb8820b02ff146247bd291c588",
-      "en_sha256": "a57930506e4939e3d977bc2b60ea3c1898a7b037092875076818795d4cdca7e6",
-      "origin": "ai"
+      "en_sha256": "a57930506e4939e3d977bc2b60ea3c1898a7b037092875076818795d4cdca7e6"
     },
     "dataList[id=announcer_specialcheer_10_1].dlg": {
-      "pl": "Nie wygląda dobrze... Widzę wielu rannych. Ale to okej! Zespół Kontroli jest więcej niż zdolny ogarnąć coś takiego, prawda?",
+      "pl": "Niedobrze. Widzę wielu rannych. Ale spokojnie. Zespół Kontroli opanuje coś takiego, prawda?",
       "kr_sha256": "ef59805ac03c6991068a75ae619195b2b5c604149a4d3f0b4e3ad51071aeafc7",
-      "en_sha256": "812649ff9c826162ee023bd64adedf1017bec8f5b05c4e8944ed4750e9a71507",
-      "origin": "ai"
+      "en_sha256": "812649ff9c826162ee023bd64adedf1017bec8f5b05c4e8944ed4750e9a71507"
     },
     "dataList[id=announcer_specialcheer_10_2].dlg": {
-      "pl": "Jestem pewna, że wszyscy się zmagają. Ale głęboko wierzę, że każdy pracownik tutaj jest gotów dać z siebie wszystko, gotów poświęcić za to życie!",
+      "pl": "Pewnie wszystkim jest ciężko, ale wierzę, że każdy pracownik daje z siebie wszystko, nawet za cenę życia.",
       "kr_sha256": "fec2be8b7f30717bf2e9f62f4e15c5c5eddfcd5ca296e4cd843aee1c5e5388fc",
-      "en_sha256": "ae5b2597a79c1cbeb731104a58c0125ce5e148d19d812efcc117b267a31022da",
-      "origin": "ai"
+      "en_sha256": "ae5b2597a79c1cbeb731104a58c0125ce5e148d19d812efcc117b267a31022da"
     }
   }
 }

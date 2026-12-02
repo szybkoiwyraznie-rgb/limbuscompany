@@ -1,196 +1,164 @@
 {
   "entries": {
     "dataList[id=announcer_advatk_attr_35_1].dlg": {
-      "pl": "- Ah~ To ja bym się totally domyśliła, ta zagadka to moja półka... A wy już ją rozwiązaliście!\n- Łatwo było przeoczyć, jeśli się nie przyglądać. Jak mądrze~",
+      "pl": "- Ach~ To akurat moja specjalność, a wy już to rozgryźliście?\n- Bez uważnej obserwacji łatwo było wybrać źle. Bardzo przenikliwie~",
       "kr_sha256": "ea384912a078c5f8c666ca8f97e7fca53a66ab3b06a3f8062d3f345e77a18291",
-      "en_sha256": "597489fb0ed94eed62f46bdec43fc2f9f71b0c1c2784bad5b7bf3867a68ec3e3",
-      "origin": "ai"
+      "en_sha256": "597489fb0ed94eed62f46bdec43fc2f9f71b0c1c2784bad5b7bf3867a68ec3e3"
     },
     "dataList[id=announcer_advatk_physical_35_1].dlg": {
-      "pl": "- Oczywista słabość. Płaski charakter.\n- Au, to istotnie aż too elementarne, nie? Robi się nudną sprawę.",
+      "pl": "- Słaby punkt aż nadto wyraźny. Płaska postać.\n- Jak tak prosto, to cała frajda uchodzi~ Żadnej przyjemności z dedukcji.",
       "kr_sha256": "5e55c370086358ef6196e4c85704c543d456c26f87b3611ec35a8076491ac3de",
-      "en_sha256": "6b6a2ab45c26ccff9664ab1f99d1e2cc983b0cc51e083ecad23fa74472bd35ce",
-      "origin": "ai"
+      "en_sha256": "6b6a2ab45c26ccff9664ab1f99d1e2cc983b0cc51e083ecad23fa74472bd35ce"
     },
     "dataList[id=announcer_ally_adv_35_1].dlg": {
-      "pl": "- A jak oceniacie ich szanse, Ryōshū?\n- F.F. Nie najgorzej.\n- Miały kłopoty, ale jestem pewna, że dotrą do końca!",
+      "pl": "- Ryōshū, co sądzisz o sytuacji?\n- P. P. Nie najgorzej.\n- Bez problemów się nie obyło, ale tak to spokojnie dojdą do końca!",
       "kr_sha256": "e1ab80a1aad772e93b368a3d166991ddf5a7d2be856e8119174b1109f6f48363",
-      "en_sha256": "2c9f7838195ef60b132a597c89e7ecb8af2b5514ecad9fe0314fe79c428a16f1",
-      "origin": "ai"
+      "en_sha256": "2c9f7838195ef60b132a597c89e7ecb8af2b5514ecad9fe0314fe79c428a16f1"
     },
     "dataList[id=announcer_ally_advex_35_1].dlg": {
-      "pl": "- Sądząc po sytuacji, rozwiązanie wygląda na niemożliwe... ale my przecież przez cały czas przepychamy się przez niemożliwe, nie?\n- Wierzę więc, że wygramy, mimo wiary, że nie wygramy.\n- Oboje macie takie chłodne podejście~",
+      "pl": "- Patrząc na sytuację, to totalnie niemożliwe… ale my już nieraz zostawiałyśmy niemożliwe w tyle.\n- Zatem nawet wierząc, że nie wygramy, wygramy.\n- Obie macie wspaniałe nastawienie~",
       "kr_sha256": "b56e673022bbe41fcffcab06e0504e4b33bed68fdb55218b4f1894c1d8e039b5",
-      "en_sha256": "fd36505b7b07027c0204c1bf5cb8c6e1c100f0b3c0eaf87c72bc9a88259061f5",
-      "origin": "ai"
+      "en_sha256": "fd36505b7b07027c0204c1bf5cb8c6e1c100f0b3c0eaf87c72bc9a88259061f5"
     },
     "dataList[id=announcer_ally_break_35_1].dlg": {
-      "pl": "- Dziwne... Ten atak nie wyglądał, by mógł tyle zadać.\n- Może to atak czegoś niewidzialnego.\n- Ludzie, nie teraz! Mamy problem.",
+      "pl": "- Dziwne… Ten cios nie powinien aż tak zranić.\n- Może to atak czegoś niewidzialnego.\n- Teraz ci to w głowie?! Najpierw trzeba się martwić!",
       "kr_sha256": "a35cbedb353d90913fe9cac8fe1a16504be9305a613c39b55eea224d9dbb6781",
-      "en_sha256": "b7b0b9a1090ac34e14f352ec59d06d79ce1f04203d9b4bfee805838b6ccd7c41",
-      "origin": "ai"
+      "en_sha256": "b7b0b9a1090ac34e14f352ec59d06d79ce1f04203d9b4bfee805838b6ccd7c41"
     },
     "dataList[id=announcer_ally_dead_35_1].dlg": {
-      "pl": "- Kolejny z tzn.\n- Neeee... W tym tempie nie starczy nam ludzi do rozwiązania sprawy...\n- Hmm~ Chyba pozostali dadzą radę? Na razie jest czysto. Przynajmniej na razie~",
+      "pl": "- Kolejny typ odpadł.\n- Nie… Przez to sprawa utknie w martwym punkcie…\n- Hm~ Może pozostali znajdą więcej tropów? Na razie chyba jest dobrze~",
       "kr_sha256": "30c9e1e8c2c3ed6283d8673bbf784a88b6da9e7da57202927fde1c523e126bc3",
-      "en_sha256": "8d0857dc5217d2655051ce11ec2b8e8bf983bf80bb1189086070e9613ba7f287",
-      "origin": "ai"
+      "en_sha256": "8d0857dc5217d2655051ce11ec2b8e8bf983bf80bb1189086070e9613ba7f287"
     },
     "dataList[id=announcer_ally_specialbuff_35_1].dlg": {
-      "pl": "- Och, jak wszyscy się zaszkaili! Nowe olśnienie, może?\n- No wiesz, większy trop dodaje pędu w kroku~",
+      "pl": "- Ależ się wszyscy krzątacie! Czyżbyście coś odkryli?\n- Jak się trafi na kluczowy trop, to człowieka nosi~",
       "kr_sha256": "bddba7913ab7fc7089df015b887eac26c64fbc103f2530686d3233c88acd4aff",
-      "en_sha256": "f4c1b195d0c1e3c5920fe9ab1824a263764aedb127e5cb0c0af75a77b22bb38b",
-      "origin": "ai"
+      "en_sha256": "f4c1b195d0c1e3c5920fe9ab1824a263764aedb127e5cb0c0af75a77b22bb38b"
     },
     "dataList[id=announcer_ally_specialdebuff_35_1].dlg": {
-      "pl": "- Sprawa niewykryta.\n- Haa... Czy coś zrobiliśmy nie tak?\n- Czy nie o to chodziło Ryōshū? Mówiła przecież wcześniej, głaszcząc wąsy — „Oczywiste rozwiązania to M.E.H.”.\n- „Miernota, Esencjalnie Hackowska”... dobrze zrozumiałam?",
+      "pl": "- Sprawa w martwym punkcie.\n- Haa… Coś zrobiliśmy źle?\n- A czy tobie to akurat nie na rękę, Ryōshū? Przed chwilą, gładząc wąsa, mówiłaś: ‘Oczywiste to N. T.’\n- ‘Nudny temat’… o to chodzi?",
       "kr_sha256": "7a20a92ad9ead25205d319791b6d942efe6b6f12156c67efb0914d3f317343fd",
-      "en_sha256": "aa13b98c963e52fdc3d5383aca2f348625198077053148345642a640eff6daa7",
-      "origin": "ai"
+      "en_sha256": "aa13b98c963e52fdc3d5383aca2f348625198077053148345642a640eff6daa7"
     },
     "dataList[id=announcer_battle_defeat_35_1].dlg": {
-      "pl": "- Co za T.A.B.\n- Uch... nie, to nie było odwrócenie. Czułam, że skończy się źle.\n- Hę? O, chyba nie o „odwrócenie” jej chodziło.\n- Chciałam powiedzieć „Co za Trzepanie i Bukanie”.",
+      "pl": "- Z. A., co?\n- Uch… Nie, żaden zwrot. Od połowy wszystko się plątało, czułam, że tak to się skończy.\n- Słucham? Ach, chyba nie o taki zwrot akcji jej chodziło?\n- Zmiażdżeni na ciasto, Anihilacja. Tyle znaczy.",
       "kr_sha256": "471cd8560aeddc2e36a1cdd6d80b379536dfbef70d901ce583bed363c8a2a377",
-      "en_sha256": "b1cb2847ef565ba12fb7023649fdd549f7beeb3714ccdee2d2f35294dce10cf9",
-      "origin": "ai"
+      "en_sha256": "b1cb2847ef565ba12fb7023649fdd549f7beeb3714ccdee2d2f35294dce10cf9"
     },
     "dataList[id=announcer_battle_win_35_1].dlg": {
-      "pl": "- Łooo! Teraz to dopiero <i>sprawa zamknięta</i>!\n- Przewidywalna bitwa. P.F. Nie, gorzej niż pulpówki.\n- Fuhu, wszyscy dziś świetnie się spisali~",
+      "pl": "- Super, sprawa rozwiązana!\n- Przewidywalna walka. Poziom T. K.\n- Hi, hi, wszyscy też się świetnie spisali~",
       "kr_sha256": "06e081bb62814896dc84b8c634a6da74bc03459691c26e64e2356e7921556d49",
-      "en_sha256": "47ce7d949ac482f966f0a617f989160dc323b0e026db0b24b599d2eca583f0be",
-      "origin": "ai"
+      "en_sha256": "47ce7d949ac482f966f0a617f989160dc323b0e026db0b24b599d2eca583f0be"
     },
     "dataList[id=announcer_cheer_35_1].dlg": {
-      "pl": "- No to pomyślmy. To znaczy...\n- Ach! Chyba nadciągają jacyś wrogowie, może?\n- S.U. Nadciągają.",
+      "pl": "- Dobra, pomyślmy. Czyli…\n- Ach, czy ci państwo tam z przodu to wrogowie?\n- Z. J. Idą.",
       "kr_sha256": "3736d2f45e41152a75d422f86edd2b8a6be214414b21c46fab9802cbe2b24769",
-      "en_sha256": "f7d945e72582e37efe35cfac07ba1ba87e87d965134876ad7431a7288339ac1d",
-      "origin": "ai"
+      "en_sha256": "f7d945e72582e37efe35cfac07ba1ba87e87d965134876ad7431a7288339ac1d"
     },
     "dataList[id=announcer_cheer_35_2].dlg": {
-      "pl": "- Trudne sprawy chodźcie nam zgłaszać, od razu pomóżmy~ \n- Każda zagadka ma przecież swój trop do rozwiązania!",
+      "pl": "- W trudnych do rozwikłania walkach chętnie pomożemy~\n- Każda zagadka ma przecież jakiś trop!",
       "kr_sha256": "5dbbb46ce44b938ddad46f5ea3c7d2fad2f48231dc3ecd8cf18aa9338b8dcedd",
-      "en_sha256": "e8f54068e09c437db2d3ced54ccf7caa4fc468ab4222a637d542de5f27f23762",
-      "origin": "ai"
+      "en_sha256": "e8f54068e09c437db2d3ced54ccf7caa4fc468ab4222a637d542de5f27f23762"
     },
     "dataList[id=announcer_danger_35_1].dlg": {
-      "pl": "- ... Zapaliłam papierosa.\n- Hę? Co?\n- To zwrotny moment. Jeden wybór rozstrzygnie, jak ta historia się skończy. Puf... idealna pora, by spalić dobre cygaro.",
+      "pl": "- …Zapaliłam papierosa.\n- Hę? Co?\n- Teraz, w tej chwili, jeden wybór przesądzi o zakończeniu. Fuu… Pora na porządnego papierosa.",
       "kr_sha256": "63b813d136ba060da490a571ef1f145dae341a0f1ed689e84bd0b1534640cee4",
-      "en_sha256": "38c83f163d4a818d1465a0f12636dc5089acb8b9312846abe8eba3bab29f7f78",
-      "origin": "ai"
+      "en_sha256": "38c83f163d4a818d1465a0f12636dc5089acb8b9312846abe8eba3bab29f7f78"
     },
     "dataList[id=announcer_disadvatk_attr_35_1].dlg": {
-      "pl": "- Zebrałaście tyle tropów, a wyciągnęliście taki „wniosek”? Miernota.\n- To może pokaż, jak byś to rozgryzła, co? Ryōshū.\n- F, nie. Ja nie robię spoilerów.",
+      "pl": "- Tyle tropów zebranych, a taki wniosek. Żałosne.\n- No to może ty nam powiesz, Ryōshū~\n- Hmf. To byłby spoiler.",
       "kr_sha256": "a784a805346b66b4f3154e37621d378a7a4d6f8bda6ce0fb10716e80d2fa5789",
-      "en_sha256": "57d9aa911db01b53a20e80e1271d7ec1d5b516f7d12981d8ce035fe57f2a1f08",
-      "origin": "ai"
+      "en_sha256": "57d9aa911db01b53a20e80e1271d7ec1d5b516f7d12981d8ce035fe57f2a1f08"
     },
     "dataList[id=announcer_disadvatk_physical_35_1].dlg": {
-      "pl": "- Zaraz, co...? To nie to?\n- To jak wciskanie pięciokątnego klucza w trójkątną dziurkę od klucza~\n- Hm. Każdy klucz stanie się kluczem uniwersalnym, o ile stoi za nim dostateczna siła.",
+      "pl": "- Hę… To nie to?\n- Jakby wpychać pięciokątny klucz do trójkątnego zamka.\n- Cóż, mając dość siły, i tak się wciśnie i otworzy.",
       "kr_sha256": "2b35bbf9ffcffc922ac1a769ddffddebd86c5ddee407984d78f29966e3cf2860",
-      "en_sha256": "72710590b49ff89b03204bf0f6e49961248a495d365153fafc1c83482fbf7887",
-      "origin": "ai"
+      "en_sha256": "72710590b49ff89b03204bf0f6e49961248a495d365153fafc1c83482fbf7887"
     },
     "dataList[id=announcer_enemy_adv_35_1].dlg": {
-      "pl": "- Czy pozostaje nam jeszcze jakakolwiek nadzieja?\n- Sprawa była złamana od fundamentów. Przewróćcie całość do góry nogami i układajcie od nowa.\n- No właśnie. Może szukanie innej drogi to tutaj właściwa odpowiedź.",
+      "pl": "- …To już chyba przegrana?\n- Popsuło się dawno temu. W takiej sytuacji lepiej wszystko zburzyć i ulepić od nowa.\n- No właśnie. Może lepiej szybko poszukać innego sposobu.",
       "kr_sha256": "84d4524a9f5c45a67cf8fef5dbd2afef8072bd59778a67faecfe1bbb17c9c22d",
-      "en_sha256": "317157a85e0acc8432f55958794cf35c07a38fceb7293a87b5bb9beb3b1abb51",
-      "origin": "ai"
+      "en_sha256": "317157a85e0acc8432f55958794cf35c07a38fceb7293a87b5bb9beb3b1abb51"
     },
     "dataList[id=announcer_enemy_break_35_1].dlg": {
-      "pl": "- Ach! Czy ktoś poświęcił im trochę czasu?\n- Nie widzisz? Ktoś im przywalił tak, że padły, i już~",
+      "pl": "- Ach! Czy temu panu ktoś odebrał czas?\n- Nie widać? Oberwał i padł, ot co~",
       "kr_sha256": "4db6e88d2d248d313fbfc411b2fdd9b1db790a6ae23b7ce04ecec20b53df7b8a",
-      "en_sha256": "2f1eb04fdf5bf5b781f7d421fd500674e33de78a22ecc820ac9c440e0909dbf1",
-      "origin": "ai"
+      "en_sha256": "2f1eb04fdf5bf5b781f7d421fd500674e33de78a22ecc820ac9c440e0909dbf1"
     },
     "dataList[id=announcer_enemy_destroy_35_1].dlg": {
-      "pl": "- Damy i gentlemanowie, dowody mówią same za siebie... A zatem tam leży odpowiedź! Rozwalcie tę część na oścież!\n- Ooo~ Czytałam ten sam cytat z książki, którą pożyczam ostatnio! Jak wspaniała rekonstrukcja!",
+      "pl": "- Wszystkie dowody o tym mówią… Rozwiązaniem było rozbicie tamtej części!\n- Ooo~ To kwestia z powieści, którą ostatnio pożyczyłem! Wspaniała rekonstrukcja!",
       "kr_sha256": "8e217ddf5e65d71a03e76fe79f7ed2ed229aadf0207626dcef9d31c4778a419d",
-      "en_sha256": "53369d0cddc819a61b74216ed1b8b0b1ca1edac5b0219d0fc984deb6826108ac",
-      "origin": "ai"
+      "en_sha256": "53369d0cddc819a61b74216ed1b8b0b1ca1edac5b0219d0fc984deb6826108ac"
     },
     "dataList[id=announcer_enemy_destroy_35_2].dlg": {
-      "pl": "- Próżne, zgniłe naśladownictwa „sztuki” spoczywają zwykle na chwiejnym gruncie.\n- Aha, czyli rozbicie jednej części w końcu zawali całość. O to mówisz, prawda?\n- Puf. Zgadza się.",
+      "pl": "- Im bardziej coś udaje zgniłe dzieło sztuki, tym marniejsze ma fundamenty.\n- Ach, czyli skoro jedno pękło, zaraz całość runie, tak?\n- Fuu. Zgadza się.",
       "kr_sha256": "b5bd8c1b90996d1d915238934462039d89b55c38a58f66873c1e44f57e0ce234",
-      "en_sha256": "7528f27d358094e4b6b970eab484eecd903131e9b3986782af38e6cf40fc4e6e",
-      "origin": "ai"
+      "en_sha256": "7528f27d358094e4b6b970eab484eecd903131e9b3986782af38e6cf40fc4e6e"
     },
     "dataList[id=announcer_enemy_specialbuff_35_1].dlg": {
-      "pl": "- Nagle robi się ciężko...\n- Może odpalili tajne urządzenie.",
+      "pl": "- Nagle zrobiło się trudno…\n- Może uruchomili jakiś tajny mechanizm.",
       "kr_sha256": "983ec8b505ea3121e5b8034d088cc94db038e744a2c5437d9ecea5bde776af5d",
-      "en_sha256": "52e486db5eb72816ab89420600d2236009b2845cc874f6c6091459f7e4edcfcc",
-      "origin": "ai"
+      "en_sha256": "52e486db5eb72816ab89420600d2236009b2845cc874f6c6091459f7e4edcfcc"
     },
     "dataList[id=announcer_enemy_specialdebuff_35_1].dlg": {
-      "pl": "- Zwolnili całkiem, zgodnie z przewidywaniami.\n- F, czas na rzeź.\n- Możemy trzymać się detektywistycznego żargonu i nazwać to „zamknięciem sprawy”, Ryōshū...? No dalej, wyglądasz jak trzeba, z fajną fajką i resztą.",
+      "pl": "- Tak jak przewidywaliśmy, zwolnili.\n- Hmf. Łatwo ich będzie wybić.\n- Mówmy może “zamknąć sprawę”, Ryōshū… żeby pasowało do tej szykownej fajki.",
       "kr_sha256": "6ad715beeb87be84ab1c5f40b2c30df8469bad3fce9e0612e404e18165e82c07",
-      "en_sha256": "28c39fa77bd1bab0741c9656f00cd51de653a0977caecf128af15ccb6fe9582c",
-      "origin": "ai"
+      "en_sha256": "28c39fa77bd1bab0741c9656f00cd51de653a0977caecf128af15ccb6fe9582c"
     },
     "dataList[id=announcer_enemy_specialgimmick_35_1].dlg": {
-      "pl": "- ... No cześć! To ja znam. Zwykle w takich historiach, jeśli bohater nie zrobi wszystkiego idealnie... umiera każdy!\n- He. Przereklamowane.\n- To gdzieś musi się kryć trop, nie?",
+      "pl": "- …Ja! Znam to. Jak się nie zrobi wszystkiego dokładnie jak trzeba, wszyscy giną!\n- Hm. Gimmick, co?\n- Czyli gdzieś musi być ukryty trop?",
       "kr_sha256": "246752e702a70e0547e0308b5a6c7c160492dbb0d90a468cc023c2773cc27e55",
-      "en_sha256": "5f2e3e9ee1fdbde3118e5e3d21a9b1d0374941caf7577c6945e98a1541c4da6a",
-      "origin": "ai"
+      "en_sha256": "5f2e3e9ee1fdbde3118e5e3d21a9b1d0374941caf7577c6945e98a1541c4da6a"
     },
     "dataList[id=announcer_enemy_specialskill_35_1].dlg": {
-      "pl": "- To... wygląda niebezpiecznie!\n- Zero zapowiedzi. Zbyt nagle.\n- Hmm~ Czyż nie byłoby miło, gdyby każdy problem miał zapowiedź jak w powieściach detektywistycznych?",
+      "pl": "- To… wygląda groźnie!\n- Nic tego nie zapowiadało.\n- Hmm~ Jak wygodnie by było, gdyby każdy problem był zapowiedziany jak w kryminale.",
       "kr_sha256": "6581ec2f79a0e31aee2500a7055eec5da0566c5447148e0faf2663005b80c5a4",
-      "en_sha256": "e00046d68ea610fd14b79af1b42cde6b585d41efd769e1bca29dacc0833551de",
-      "origin": "ai"
+      "en_sha256": "e00046d68ea610fd14b79af1b42cde6b585d41efd769e1bca29dacc0833551de"
     },
     "dataList[id=announcer_equip_35_1].dlg": {
-      "pl": "- Nie jesteśmy tu tylko, by rozwiązywać zagadki!\n- Jesteśmy tu, by oglądać tę bitwę i~\n- W.A.T.C.H.\n- Nie! Szczera analizujemy tę sprawę! No dalej, Ryōshū, umówiłyśmy się dziś na koniec ze skrótowcami~",
+      "pl": "- Rozwiązujemy nie tylko zagadki kryminalne!\n- Sprawdzimy też, co jest nie tak z tą walką~\n- D. D.\n- Nie! “Dogłębnie dedukujemy”! Całymi słowami! Umawiałyśmy się, że bez skrótów, Ryōshū~",
       "kr_sha256": "90a74094b16f99838372585990a38de102f4a1d2daa90e242a5943367f7e0860",
-      "en_sha256": "f197af0c64eafb0be7a1dd514973f1b5b3fc76c68e9f09e90bffc1d143b02c3a",
-      "origin": "ai"
+      "en_sha256": "f197af0c64eafb0be7a1dd514973f1b5b3fc76c68e9f09e90bffc1d143b02c3a"
     },
     "dataList[id=announcer_killenemy_35_1].dlg": {
-      "pl": "- Ładnie, porządnie załatwiłyście tego wroga!\n- Jestemy teraz o krok bliżej prawdy, nieprawdaż?",
+      "pl": "- Zgodnie z przewidywaniami wróg całkiem obezwładniony!\n- Teraz jesteśmy o krok bliżej prawdy, nieprawdaż?",
       "kr_sha256": "77ac2a196e5cb6ab6e45185527f42cc16295b1ebc79f8a3376f39b3202659260",
-      "en_sha256": "bcb1e5581763bc70041de38af6547401ada6d6a392028d3c4b058f5bffc1b52f",
-      "origin": "ai"
+      "en_sha256": "bcb1e5581763bc70041de38af6547401ada6d6a392028d3c4b058f5bffc1b52f"
     },
     "dataList[id=announcer_multikillenemy_35_1].dlg": {
-      "pl": "- ... I nie było już nikogo.\n- Ale przecież ktoś jeszcze jest?\n- Heh... właśnie dlatego, że to „<i>i już</i> nikogo nie było”.\n- No~ przy takim tempie dojdziemy do punktu, w którym nie będzie już nikogo, prędko!",
+      "pl": "- …I nie było już nikogo.\n- Ale paru chyba jeszcze zostało?\n- Hm… Dlatego właśnie “nie było już nikogo”.\n- Cóż~ Jeszcze trochę tak jak przed chwilą i naprawdę nikt nie zostanie!",
       "kr_sha256": "69c07a872ba32b64e3eb85a242950c73330b3140300d18ede83ff230d1a5e961",
-      "en_sha256": "e86e5f86ece09bf542781cca3fd15dc42dce805587cda0ae449333f438925c3f",
-      "origin": "ai"
+      "en_sha256": "e86e5f86ece09bf542781cca3fd15dc42dce805587cda0ae449333f438925c3f"
     },
     "dataList[id=announcer_round_givebigdmg_35_1].dlg": {
-      "pl": "- No siur~ To właśnie krucz this całej sprawy!\n- W tym tempie rozwiązamy sprawę w oka mgnieniu~ Nie odbiją tych dowodów.",
+      "pl": "- No właśnie~ To jest kluczowy dowód!\n- Jeśli tak dalej będziemy naciskać, nie zdołają się bronić i sprawa po prostu musi się rozwiązać~",
       "kr_sha256": "6762547eb39ecbb572c91725b90a779976b0d3b6825ff50d572efd88fb90ec44",
-      "en_sha256": "58c934cd979302c4615d7f65bf7aed1a6c5d1a9a2c8e31f6ec850e87fee5172c",
-      "origin": "ai"
+      "en_sha256": "58c934cd979302c4615d7f65bf7aed1a6c5d1a9a2c8e31f6ec850e87fee5172c"
     },
     "dataList[id=announcer_round_givebigdmg_35_2].dlg": {
-      "pl": "- Czujność zachować. Ta sprawa nie skończyła się.\n- Alerobimy przecież całkiem niezłe postępy, co nie?\n- No, nic złego w odrobinie ekscytacji~",
+      "pl": "- Nie opuszczać gardy. Sprawa jeszcze nie zamknięta.\n- Ale to i tak całkiem niezły wynik, prawda?\n- No, chwila radości nie zaszkodzi~",
       "kr_sha256": "2a1331d2e7e1a189fa5024e535fba3fc4c8ae8ba525ea27b3a8cda08725b3a51",
-      "en_sha256": "cebe70920fbdd83b5f239362de7b1335978770b3e2eee25e129ed0813002ce07",
-      "origin": "ai"
+      "en_sha256": "cebe70920fbdd83b5f239362de7b1335978770b3e2eee25e129ed0813002ce07"
     },
     "dataList[id=announcer_round_takebigdmg_35_1].dlg": {
-      "pl": "- AAAAA?! W-wszystko w porządku?\n- Ta rana wygląda zbyt poważnie...\n- Oby dowody się nie połamały.",
+      "pl": "- Aaa?! W-wszystko gra?\n- Ta rana wygląda na bardzo głęboką…\n- Byle dowody rzeczowe nie ucierpiały.",
       "kr_sha256": "06ea22aa1b1a7f8db0d2d176eb5a70cf7721fb6e577801ede201b483eebe1755",
-      "en_sha256": "1a7d92e9805b731473a4c65771d7ad58ce8e1e6a5e93c49a7a30e2377957c4cd",
-      "origin": "ai"
+      "en_sha256": "1a7d92e9805b731473a4c65771d7ad58ce8e1e6a5e93c49a7a30e2377957c4cd"
     },
     "dataList[id=announcer_round_takebigdmg_35_2].dlg": {
-      "pl": "- O, to wygląda dużo gorzej, niż przewidywałyśmy... Może nasze podejście było złe?\n- Nie. To nie my jesteśmy w błędzie. To sytuacja myli się o nas.\n- ... O czym ty w ogóle? Wyraźnie coś poplątałyśmy! Stąd ta wielka rana!",
+      "pl": "- Oberwali o wiele mocniej, niż myślałam… Nie tak się to rozwiązuje?\n- Nie, my się nigdy nie mylimy… To sytuacja źle nas zrozumiała. Hm.\n- …Co ty gadasz, pomyliliśmy się, dlatego tak oberwali!",
       "kr_sha256": "c9eb199b2ed70a8c387f3f3741bb85300a8a7a6b1df4582d7ee161cc079efc74",
-      "en_sha256": "6c0191a5aeb4381c087dbb636a24f16f9c2650e42bb4b6150cf20523eb6e9d2d",
-      "origin": "ai"
+      "en_sha256": "6c0191a5aeb4381c087dbb636a24f16f9c2650e42bb4b6150cf20523eb6e9d2d"
     },
     "dataList[id=announcer_specialcheer_35_1].dlg": {
-      "pl": "- Co?! Jak to w ogóle się stało?\n- Wow, wygląda, że przez to jedno mgnienie oka każdemu stało się naprawdę coś złego.\n- Kot syty mnóstwem czasu to zrobił. Może.",
+      "pl": "- Co jest?! Jak do tego doszło?\n- Ledwie się obejrzałem, a wszyscy są strasznie poranieni?\n- Sprawka kogoś bogatego w czas. Być może.",
       "kr_sha256": "256edc4baca46dc274dbac037662f6cc6bf66170fa34bdd3048b12f3f499255a",
-      "en_sha256": "616625e86ec454ee5ec9e5896ff3d8af45b5dcdfcd846c6c985e4ce64019382c",
-      "origin": "ai"
+      "en_sha256": "616625e86ec454ee5ec9e5896ff3d8af45b5dcdfcd846c6c985e4ce64019382c"
     },
     "dataList[id=announcer_specialcheer_35_2].dlg": {
-      "pl": "- W.A.H.\n- Wątłe, Anemiczne, Horrendalne, jasne, jasne... Ale może najpierw wgryziemy się w sedno sprawy? Zobaczmy, co dokładnie to spowodowało.\n- No właśnie dlatego, że są W.A.H. Co jeszcze?\n- Ach...",
+      "pl": "- N. D.\n- Nie gadaj tak… Pomyślmy lepiej, czemu tak wyszło, co?\n- Bo N. D. Jaki tu inny powód?\n- Ojej…",
       "kr_sha256": "2499f1a5e7b46b8939e27ad8543eb87dc8b61028116ca7d28079b51db6a4081b",
-      "en_sha256": "d226fdeb0867c1a016fd4670012f73c439f8e6b596499bd2e57fea687a25fe0d",
-      "origin": "ai"
+      "en_sha256": "d226fdeb0867c1a016fd4670012f73c439f8e6b596499bd2e57fea687a25fe0d"
     }
   }
 }

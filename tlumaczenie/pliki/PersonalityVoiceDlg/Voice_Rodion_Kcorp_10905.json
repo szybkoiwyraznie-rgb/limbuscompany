@@ -8,8 +8,7 @@
     "dataList[id=battle_break_10905_1].dlg": {
       "pl": "Kh…",
       "kr_sha256": "838384a0d1b765f8ed31a4172fd6fb547fcbd1b44e805df3957de939ef8f06a1",
-      "en_sha256": "8730f4ed400a0f1f1d6d46749c9fa5c06a919631859d7abb43d158c27a987c95",
-      "origin": "ai"
+      "en_sha256": "8730f4ed400a0f1f1d6d46749c9fa5c06a919631859d7abb43d158c27a987c95"
     },
     "dataList[id=battle_clear_10905_1].desc": {
       "pl": "Zwycięstwo",
@@ -17,10 +16,9 @@
       "en_sha256": "0c2da8a1e7ba0be26f0cf72e7344ed93faadc6f099de861d2dacc8ac4a99f895"
     },
     "dataList[id=battle_clear_10905_1].dlg": {
-      "pl": "Mam to! To powinno nas podtrzymać na wodzie~ A jeśli chcę płacić moim serdecznym kumplom szczodrą pensję, muszę wyrobić z tego więcej fortuny~ Huhu.",
+      "pl": "Super! Na chleb wystarczy~ Żeby dać ludziom wypłaty, trzeba tę kasę~ trochę~ pomnożyć~ Hi, hi.",
       "kr_sha256": "bf9eaf0203c98eccb507a321c39f40df15b612c40ef822d9816651d1a4b5fe2a",
-      "en_sha256": "81d951e03d4ce248affed02f4ccb7850e5dacc552de802cbbf1603123f4f8e10",
-      "origin": "ai"
+      "en_sha256": "81d951e03d4ce248affed02f4ccb7850e5dacc552de802cbbf1603123f4f8e10"
     },
     "dataList[id=battle_clear_ex_10905_1].desc": {
       "pl": "Zwycięstwo EX CLEAR",
@@ -28,10 +26,9 @@
       "en_sha256": "46094ed5e125249a8d026c696fa1e0d735319ee95cbb3eda51267a150b12986a"
     },
     "dataList[id=battle_clear_ex_10905_1].dlg": {
-      "pl": "Heehey, to jest wielki sukces, nie? Czy dostanę premię?",
+      "pl": "Hej, to chyba aż za duży sukces? Nie należy się jakaś premia?",
       "kr_sha256": "ed97af1f9a3dc4b072d71e1bfb8ef2ea82ca6f7533334aad21a100003e29122f",
-      "en_sha256": "6478817c3859e1ebedbd66ffa222f2155005858ddebd797caaf9fe07f3b373a4",
-      "origin": "ai"
+      "en_sha256": "6478817c3859e1ebedbd66ffa222f2155005858ddebd797caaf9fe07f3b373a4"
     },
     "dataList[id=battle_dead_10905_1].desc": {
       "pl": "Własna śmierć",
@@ -39,10 +36,9 @@
       "en_sha256": "fcd6fea72de7e6c09ca2567674befdef61c04e783bd2e0f092aeb99c57e587e3"
     },
     "dataList[id=battle_dead_10905_1].dlg": {
-      "pl": "Gdybym wiedziała, że to się stanie… Poszłabym na większe hulanie… tamtego dnia.",
+      "pl": "Gdybym wiedziała… to bym przedtem… porządnie zgarnęła pulę.",
       "kr_sha256": "307b6d5f46325bb267465070c1300339d51880eacf73d7bbe5a661c461d0dfca",
-      "en_sha256": "db7d08da643512941b09f2957e53549fb40b8711277cc9eb40177a93993abd39",
-      "origin": "ai"
+      "en_sha256": "db7d08da643512941b09f2957e53549fb40b8711277cc9eb40177a93993abd39"
     },
     "dataList[id=battle_defeat_10905_1].desc": {
       "pl": "Porażka",
@@ -50,10 +46,9 @@
       "en_sha256": "c042d1d12f19d17b9cd47e4060e47cecce7eae63306e79578ba5013276f5e528"
     },
     "dataList[id=battle_defeat_10905_1].dlg": {
-      "pl": "Ha… To może pogrzebać kontrakt…",
+      "pl": "Ha… To oznacza zerwanie umowy…",
       "kr_sha256": "9bccfcac4857ff2a01563ea3f62ffa58dbb8ef1a873c5c9aaaa9114fb8b9eebd",
-      "en_sha256": "341758a8b57c7f54f184684af734164030aefc24eb403a26376388b59af77624",
-      "origin": "ai"
+      "en_sha256": "341758a8b57c7f54f184684af734164030aefc24eb403a26376388b59af77624"
     },
     "dataList[id=battle_endcommand_10905_1].desc": {
       "pl": "Rozpoczęcie ataku",
@@ -61,10 +56,9 @@
       "en_sha256": "5481ba54ef98f17aeda583cc39dc047f91902daf9dff753833e8f8300af205ce"
     },
     "dataList[id=battle_endcommand_10905_1].dlg": {
-      "pl": "Ruszamy!",
+      "pl": "Jazda!",
       "kr_sha256": "b11465194b05c269d812dc3d888bda8cef79641d9a8f7e087f624f14affd5732",
-      "en_sha256": "239f9e002b92c8ab735f1dcf877b54b6c90e386d6b800fd44d3a9a085b292b85",
-      "origin": "ai"
+      "en_sha256": "239f9e002b92c8ab735f1dcf877b54b6c90e386d6b800fd44d3a9a085b292b85"
     },
     "dataList[id=battle_enemy_break_10905_1].desc": {
       "pl": "Przełamanie wroga",
@@ -72,10 +66,9 @@
       "en_sha256": "80f3f9bd68dd7d29df54e6c67a899d236b7fbd56205b2432412dcc30b9c39ef0"
     },
     "dataList[id=battle_enemy_break_10905_1].dlg": {
-      "pl": "Hmheh, szczypnęłam ich porządnie!",
+      "pl": "He, he, ale go przycisnęłam!",
       "kr_sha256": "5a772b7c7b29544ba95893bb759fa507b270760cf34c07480c32107e9909077f",
-      "en_sha256": "360a4fb8129f9c3c45925918588ba59ab8590d6a74afb1756a54339730d33723",
-      "origin": "ai"
+      "en_sha256": "360a4fb8129f9c3c45925918588ba59ab8590d6a74afb1756a54339730d33723"
     },
     "dataList[id=battle_kill_10905_1].desc": {
       "pl": "Pokonanie wroga",
@@ -83,10 +76,9 @@
       "en_sha256": "8fdeb3f2d4210fc6ea523382eac310dcdd0bc5919ec870e775b15f8a3e6f35f2"
     },
     "dataList[id=battle_kill_10905_1].dlg": {
-      "pl": "Tak, to jeden skończony!",
+      "pl": "No, jedno zlecenie z głowy!",
       "kr_sha256": "8ca76b8f8b7f6ec39901b5315a870442a57f630039c675fc6283eb98df152d58",
-      "en_sha256": "fadbcbe6263acce46fd6eb84d10d89443dd5cf5196bc9df8fe091f4f5351884f",
-      "origin": "ai"
+      "en_sha256": "fadbcbe6263acce46fd6eb84d10d89443dd5cf5196bc9df8fe091f4f5351884f"
     },
     "dataList[id=battle_select_10905_1].desc": {
       "pl": "Wybór w walce",
@@ -94,10 +86,9 @@
       "en_sha256": "99fe376fc62ef9591e5d66aafd3af6bdd944f0bce2c2a6fdda499e5c08bbad9b"
     },
     "dataList[id=battle_select_10905_1].dlg": {
-      "pl": "Mm? Trochę zajęta teraz, mów prędko!",
+      "pl": "Hę? Jestem zajęta, mów szybko, o co chodzi!",
       "kr_sha256": "88fd919aacc4deab567f3e082f98ac6325ef8bb17ab57d97239d735098a9fcbb",
-      "en_sha256": "9721ac427e86865467b1049bb2ce4702b2ca2fd552171267680efb563f6e926f",
-      "origin": "ai"
+      "en_sha256": "9721ac427e86865467b1049bb2ce4702b2ca2fd552171267680efb563f6e926f"
     },
     "dataList[id=battleentry_10905_1].desc": {
       "pl": "Wejście na etap",
@@ -105,10 +96,9 @@
       "en_sha256": "0090ef65d9c8f1042edb61bac1b5d9d3e2528fad35bcdd7636892ed199585206"
     },
     "dataList[id=battleentry_10905_1].dlg": {
-      "pl": "No to zarabiamy~!",
+      "pl": "Idziemy zarabiać~!",
       "kr_sha256": "b4d844e17beba13c3012d99285d7918d3821f334ba1da2d34639dbdc8818a2f6",
-      "en_sha256": "d2be9f37a74a3f2c9cbc63733b88853c08024ca6fea46d08e3b219fd27a35fe2",
-      "origin": "ai"
+      "en_sha256": "d2be9f37a74a3f2c9cbc63733b88853c08024ca6fea46d08e3b219fd27a35fe2"
     },
     "dataList[id=choice_fail_n_10905_1].desc": {
       "pl": "Nieudana próba",
@@ -116,10 +106,9 @@
       "en_sha256": "62da74d0e1ac5a1550076fd911271aa22d1a8b1b6c310209ff7cbe68dc132443"
     },
     "dataList[id=choice_fail_n_10905_1].dlg": {
-      "pl": "Psh… Żadne z moich narzędzi nie pasuje.",
+      "pl": "Tsk… nie było odpowiedniego narzędzia.",
       "kr_sha256": "9ad9df62d21806f41e9b5939b82e22a11e637afee0c210c8b3ed2d18808457f3",
-      "en_sha256": "b15970123d2cf06a726a9eb6d556b10fc2bf753ad7876eb6b230455b3542dfbf",
-      "origin": "ai"
+      "en_sha256": "b15970123d2cf06a726a9eb6d556b10fc2bf753ad7876eb6b230455b3542dfbf"
     },
     "dataList[id=choice_success_p_10905_1].desc": {
       "pl": "Udana próba",
@@ -127,10 +116,9 @@
       "en_sha256": "8e3ea1f5a902feb0b10cb16e9f30b8676f68bff7ecf2dd3d103f416ba7506302"
     },
     "dataList[id=choice_success_p_10905_1].dlg": {
-      "pl": "Hmph, co za kawałek ciastka ryżowego!",
+      "pl": "Phi, to bułka z masłem!",
       "kr_sha256": "37c7cab1f0c82a4e6d0bcec47ee6d7ee5ba0dada04e340e493a825da9053a29c",
-      "en_sha256": "f30c964decb51a6e9874db688c895632627901e561c85b5e3db0c8b3b30b6965",
-      "origin": "ai"
+      "en_sha256": "f30c964decb51a6e9874db688c895632627901e561c85b5e3db0c8b3b30b6965"
     },
     "dataList[id=formation_10905_1].desc": {
       "pl": "Wybór do składu",
@@ -138,10 +126,9 @@
       "en_sha256": "870a8ffd98f4f2bd5041ee4cebde82de4bdeb253fac88c5469a2f15f15614186"
     },
     "dataList[id=formation_10905_1].dlg": {
-      "pl": "Okej, ruszajmy na rundę!",
+      "pl": "Dobra, rozruszajmy się!",
       "kr_sha256": "db66a2fe36cc3bb8ecb6081d30d2a62ca579e91091e6c75afa90eaad1162fa85",
-      "en_sha256": "af65450c4678105026d8e8cf18f76d195357c47dc9594cee937796ba4f2302a2",
-      "origin": "ai"
+      "en_sha256": "af65450c4678105026d8e8cf18f76d195357c47dc9594cee937796ba4f2302a2"
     },
     "dataList[id=gacksung_10905_1].desc": {
       "pl": "Synchronizacja",
@@ -149,10 +136,9 @@
       "en_sha256": "9341ec2398fd2d9b7f73bd11722ac15c4bf18328298088e9a37c33bd697eae34"
     },
     "dataList[id=gacksung_10905_1].dlg": {
-      "pl": "Hm~? Już jestem repem, nie widzę, jak miałabym się dostać na wyższe stanowisko~ Zamiast tego załatw nam więcej roboty!",
+      "pl": "Hm~? Jestem szefową, wyżej już się nie da~ Za to przynoś więcej roboty!",
       "kr_sha256": "1aa5650deb5161ab3aa77202940ae825db84c92beb64613ff292f9c43f3ead71",
-      "en_sha256": "9f6c91c7d7aaceb828bb116560ef729d2b63d25725b9d892f9f98b5ed07908d9",
-      "origin": "ai"
+      "en_sha256": "9f6c91c7d7aaceb828bb116560ef729d2b63d25725b9d892f9f98b5ed07908d9"
     },
     "dataList[id=get_10905_1].desc": {
       "pl": "Pozyskanie Tożsamości",
@@ -160,10 +146,9 @@
       "en_sha256": "692d08fcab20546e6f9d71b69fd70b72c39cff5cdac63cf9d830e8599a92505b"
     },
     "dataList[id=get_10905_1].dlg": {
-      "pl": "Hello, privyet~ Przedstawiając repa Warsztatu Różanego Klucza, jestem Rodya~",
+      "pl": "Siemka, siemka~ Szefowa Warsztatu Różany Klucz, Rodia~",
       "kr_sha256": "24f8c7c30fbe801cff8ef5a6756f50f737f56d2a19a516b932d995095750230b",
-      "en_sha256": "aff24b1ec539f04ba24d4d939fbe3119b2c184ee8d22cd22fcc98da7b90535b7",
-      "origin": "ai"
+      "en_sha256": "aff24b1ec539f04ba24d4d939fbe3119b2c184ee8d22cd22fcc98da7b90535b7"
     },
     "dataList[id=lobby_morning_10905_1].desc": {
       "pl": "Poranne powitanie",
@@ -171,10 +156,9 @@
       "en_sha256": "e12824b5399ce682d507a2c8335e53acf8be4c36687fe8d58165fcdcfb67b6b4"
     },
     "dataList[id=lobby_morning_10905_1].dlg": {
-      "pl": "Yaaawn… Wyluzuj, baby~ Weź trochę kawy, jeśli chcesz. Nie potrzeba zużywać się tak wcześnie rankiem~",
+      "pl": "Aaach… Spokojnie, bez spiny~ Zrób sobie kawki. Nie ma co się od rana przemęczać~",
       "kr_sha256": "8bcab3bc8396731dc0e1c34aa15c1abd3608414caa31951cfe9a075d46abdaf5",
-      "en_sha256": "88271a47f55faf0e4a6cf5fa08fa71432a555628181dccbe4aca5d2e19c6b649",
-      "origin": "ai"
+      "en_sha256": "88271a47f55faf0e4a6cf5fa08fa71432a555628181dccbe4aca5d2e19c6b649"
     },
     "dataList[id=lobby_night_10905_1].desc": {
       "pl": "Wieczorne powitanie",
@@ -182,10 +166,9 @@
       "en_sha256": "af11e0a68ae3807a09d7b738c1a3b3e4ed9cd548c8122ad549af3d26e06ac982"
     },
     "dataList[id=lobby_night_10905_1].dlg": {
-      "pl": "Ja idę pierwsza~ Co takiego, zostajesz na nadgodziny? No i masz… Masz robotę do wyklepania, co. Zapłacą ci szczodrze, obiecuję!",
+      "pl": "Ja się już zbieram~ Co, nadgodziny? Ojej… Biedaku. Dodatek ci wypłacę!",
       "kr_sha256": "a2fe9a0f71ac90e98c7d4ffd2bf3ba9d2f0d73c3eb9217c68838f2f78500e889",
-      "en_sha256": "daa6c3ae29b520833cb05145b950bf746bf4fc57069a8256c67817cdf2707a13",
-      "origin": "ai"
+      "en_sha256": "daa6c3ae29b520833cb05145b950bf746bf4fc57069a8256c67817cdf2707a13"
     },
     "dataList[id=lobby_noon_10905_1].desc": {
       "pl": "Popołudniowe powitanie",
@@ -193,10 +176,9 @@
       "en_sha256": "9c20a2e8184aa0a58a6f96af579442d26f87f7255fabc1e062c99732d027802d"
     },
     "dataList[id=lobby_noon_10905_1].dlg": {
-      "pl": "Ty tu jesteś? Popatrz na to! Zrobiłam to~ Wygrałam znów grubo~ Zarabiam więcej z gry w karty podczas lunche niż z tygodnia pracy prowadzenia tego lokalu~ …Chlip.",
+      "pl": "Jesteś? Patrz no! Znowu~ wygrałam, no jakżeby inaczej~ W karty w przerwie obiadowej zarabiam więcej niż przez cały tydzień~\n…Chlip, chlip.",
       "kr_sha256": "64145636b15a314289d1e937c53f77762bb3ef7cfcea0278b2579e0a49a97b62",
-      "en_sha256": "f8ea1b1e7c648f1283c9e7a588bd30e3953a1e3dace5367a045ab9425bcf35f6",
-      "origin": "ai"
+      "en_sha256": "f8ea1b1e7c648f1283c9e7a588bd30e3953a1e3dace5367a045ab9425bcf35f6"
     },
     "dataList[id=neglect_10905_1].desc": {
       "pl": "Bezczynność",
@@ -204,10 +186,9 @@
       "en_sha256": "ab0171ca0494d441cb6fe96e2efbe1c2a129f1d87cd6c17f03613cfd111149dd"
     },
     "dataList[id=neglect_10905_1].dlg": {
-      "pl": "Whoocha~ No to położę się na chwilkę~",
+      "pl": "Hop-siup~ Może się na chwilkę położę~?",
       "kr_sha256": "3aa5f53d13a89f4c890f8f383b42249193b64f35b219a258a7ec5065f30db502",
-      "en_sha256": "594cb312da2fecc955c4dd9c15c27ac616562783ad22843733f06841bf20142d",
-      "origin": "ai"
+      "en_sha256": "594cb312da2fecc955c4dd9c15c27ac616562783ad22843733f06841bf20142d"
     },
     "dataList[id=smalltalk_10905_1].desc": {
       "pl": "Rozmowa 1",
@@ -215,10 +196,9 @@
       "en_sha256": "d8327e49baa7a80f1b8defc3401ed37a42b9d7b85b6c0f3e613314864c7823c1"
     },
     "dataList[id=smalltalk_10905_1].dlg": {
-      "pl": "Wyrabiamy wszystkie bronie, których używamy~ Oh, co jest nie tak z tym głupim czymś… Haha, m—my też naprawiamy je wszystkie sami.",
+      "pl": "Całą broń, której używamy, robimy sami w naszym Warsztacie~ Ej, co mu jest…\nHa, ha, n-naprawiamy też sami.",
       "kr_sha256": "a9281f498817243fab846503a359e0ddecc875d675d359063793a2b7144ff41b",
-      "en_sha256": "4cb1a6286a9ac794901aff35f6cbf0bd48e81de1550b13312b35d6b4472b8a3c",
-      "origin": "ai"
+      "en_sha256": "4cb1a6286a9ac794901aff35f6cbf0bd48e81de1550b13312b35d6b4472b8a3c"
     },
     "dataList[id=smalltalk_10905_2].desc": {
       "pl": "Rozmowa 2",
@@ -226,10 +206,9 @@
       "en_sha256": "5667ed9b7c638fc696d15f04daa524129cb2c0d508d0ad864d0321c196679e8d"
     },
     "dataList[id=smalltalk_10905_2].dlg": {
-      "pl": "Ooh~ Co to, co to? Masz dla mnie fuchę?",
+      "pl": "Ooo~ Co jest, co jest? Przyniosłeś jakąś robotę?",
       "kr_sha256": "3599095d8c4e51d9940542dc32b4e43e836e50acfebd3923e8bc53279fc09938",
-      "en_sha256": "971f6f04f5194dd859ceca19d874603ae4041a4ea226486e4f9ecee072405f72",
-      "origin": "ai"
+      "en_sha256": "971f6f04f5194dd859ceca19d874603ae4041a4ea226486e4f9ecee072405f72"
     },
     "dataList[id=smalltalk_10905_3].desc": {
       "pl": "Rozmowa 3",
@@ -237,10 +216,9 @@
       "en_sha256": "aacd498edfed5f3978d9299ac7428f48d6348071bc1c00bf0dade7576403c647"
     },
     "dataList[id=smalltalk_10905_3].dlg": {
-      "pl": "Czy ja nie robię żadnej pracy? No, widzisz~ Jestem osobą od pracy w terenie. Fuhu. Będzie dobrze, inni mają biurkową robotę opanowaną, jestem pewna~",
+      "pl": "Czemu nie pracuję? Ja~ po prostu jestem stworzona do terenu. Hi, hi. Reszta się dobrze spisuje, więc będzie dobrze~",
       "kr_sha256": "d4d03c22921035361c375a823100fefa703262af4b7ab355090aa18a09698a12",
-      "en_sha256": "25c9c13468223cfb46b7bad0ce20b168e30dbea76af6cbf1028db5bd5c267cb1",
-      "origin": "ai"
+      "en_sha256": "25c9c13468223cfb46b7bad0ce20b168e30dbea76af6cbf1028db5bd5c267cb1"
     },
     "dataList[id=smalltalk_10905_4].desc": {
       "pl": "Rozmowa po synchronizacji 1",
@@ -248,10 +226,9 @@
       "en_sha256": "9025c513445fdc92e21675fa2270acaf1579626457e3ee8fd320430b9a2c7252"
     },
     "dataList[id=smalltalk_10905_4].dlg": {
-      "pl": "Whaaat~?! Automaty do gry? Ugh, ty ciele. Naprawdę myślisz, że możesz wygrać z tego pieniądze? Trzeba użyć swoich umiejętności!",
+      "pl": "Co~?! Jednoręki bandyta? Ech, głuptasie. Naprawdę myślisz, że na tym się zarabia?\nGra się umiejętnościami!",
       "kr_sha256": "b3488efb72b0b42b3a75f39b5a6eaa06d62796c7dabeea0b06a68cadfb5384ad",
-      "en_sha256": "3131ff28b3368866ebbf967fe88d06ea9ebf7d503ddc7d041a357f4540b2c194",
-      "origin": "ai"
+      "en_sha256": "3131ff28b3368866ebbf967fe88d06ea9ebf7d503ddc7d041a357f4540b2c194"
     },
     "dataList[id=smalltalk_10905_5].desc": {
       "pl": "Rozmowa po synchronizacji 2",
@@ -259,10 +236,9 @@
       "en_sha256": "07acdb67bce97a9af6a88dbe6db0fc03f455593a1d4831b027c98b6d56e4bec6"
     },
     "dataList[id=smalltalk_10905_5].dlg": {
-      "pl": "Dobrze, siadaj tu… Trzymaj myszkę! To to. A kiedy klikniesz to~ Wchodzisz w grę z tamtym gościem! Wha… Karetka?!",
+      "pl": "No, no, siadaj tu… Łap myszkę! O tak. Klikasz to~ i grasz z tamtym!\nEe… kareta?!",
       "kr_sha256": "8c168f45c0ed07cef83a3dfed756a6f1c83823af37fab8c22b80cfcc8e71e9f2",
-      "en_sha256": "3233d04a76663aea82aef88dc653f559dce6bd99e4cf20c28ac20b0de3d1d0cc",
-      "origin": "ai"
+      "en_sha256": "3233d04a76663aea82aef88dc653f559dce6bd99e4cf20c28ac20b0de3d1d0cc"
     }
   }
 }

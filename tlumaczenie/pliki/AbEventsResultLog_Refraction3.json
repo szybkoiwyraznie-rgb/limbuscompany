@@ -1,124 +1,104 @@
 {
   "entries": {
     "dataList[id=857101_skinPredector_failure_1_1].content": {
-      "pl": "<color=#ebcaa2>{0}</color> <color=#ebcaa2>zyskuje</color> %{2} {1}/% i %{4} {3}/% <color=#ebcaa2>na czas Spotkania.</color>",
+      "pl": "<color=#ebcaa2>Na czas etapu {0} otrzymuje</color> %{1} {2}/% i %{3} {4}/% <color=#ebcaa2>.</color>",
       "kr_sha256": "d6ae57a1e5d221622d6c4f182d44da0747bc039ed1e080c5624120c16084f8ba",
-      "en_sha256": "312b0ee2d46e9bdf11d5afb53df9d9ae97153fae2c0071f5b2df773cb29a4226",
-      "origin": "ai"
+      "en_sha256": "312b0ee2d46e9bdf11d5afb53df9d9ae97153fae2c0071f5b2df773cb29a4226"
     },
     "dataList[id=857101_skinPredector_failure_1_2].content": {
-      "pl": "<color=#ebcaa2>Wszyscy Grzesznicy</color> <color=#ebcaa2>zyskują</color> %{1} {0}/% i %{3} {2}/%.",
+      "pl": "<color=#ebcaa2>Wszyscy Grzesznicy otrzymują</color> %{0} {1}/% i %{2} {3}/% <color=#ebcaa2>.</color>",
       "kr_sha256": "85cf4491a3b2de487301d8febaad59e0a4d388602a93976c99104c85ea633714",
-      "en_sha256": "c944ee1c9eb31415573a8a4916de75c5b5ae01d16de000a475bdcb80bf7f0656",
-      "origin": "ai"
+      "en_sha256": "c944ee1c9eb31415573a8a4916de75c5b5ae01d16de000a475bdcb80bf7f0656"
     },
     "dataList[id=857101_skinPredector_success_1_2].content": {
-      "pl": "<color=#ebcaa2>{0}</color> <color=#ebcaa2>zyskuje</color> %{2} {1}/% <color=#ebcaa2>na czas Spotkania.</color>",
+      "pl": "<color=#ebcaa2>Na czas etapu {0} otrzymuje</color> %{1} {2}/% <color=#ebcaa2>.</color>",
       "kr_sha256": "32898d3694afb4ed48c82c8cff3b13118db0e36d0b766b27ec1942ddbbf68ef1",
-      "en_sha256": "8404932a35634b6cb117e471a91c2251a118a36bd38d15355033d14ac198a82d",
-      "origin": "ai"
+      "en_sha256": "8404932a35634b6cb117e471a91c2251a118a36bd38d15355033d14ac198a82d"
     },
     "dataList[id=857101_skinPredector_success_1_3].content": {
-      "pl": "<color=#ebcaa2>{0}</color> <color=#ebcaa2>zyskuje</color> %{2} {1}/% i %{4} {3}/% <color=#ebcaa2>na czas Spotkania.</color>",
+      "pl": "<color=#ebcaa2>Na czas etapu {0} otrzymuje</color> %{1} {2}/% i %{3} {4}/% <color=#ebcaa2>.</color>",
       "kr_sha256": "d6ae57a1e5d221622d6c4f182d44da0747bc039ed1e080c5624120c16084f8ba",
-      "en_sha256": "312b0ee2d46e9bdf11d5afb53df9d9ae97153fae2c0071f5b2df773cb29a4226",
-      "origin": "ai"
+      "en_sha256": "312b0ee2d46e9bdf11d5afb53df9d9ae97153fae2c0071f5b2df773cb29a4226"
     },
     "dataList[id=857701_abm_failure_1_1].content": {
-      "pl": "Sumuje odpowiednio <color=#ebcaa2>{0} i Licznik {0}</color> u <color=#ebcaa2>wszystkich Grzeszników</color>, po czym dzieli sumę przez liczbę Grzeszników. Nakłada otrzymaną liczbę <color=#e30000>{0} i Licznika {0}</color> na wszystkich Grzeszników. (Minimum 1)",
+      "pl": "<color=#ebcaa2>Wszystkim Grzesznikom</color> sumuje się <color=#e30000>liczbę {0} i {0}</color>, dzieli przez liczbę Grzeszników i wynik nadaje wszystkim jako <color=#e30000>liczbę {0} i {0}</color>. (Min. 1)",
       "kr_sha256": "a62e340825169511fefa031a353fe484ef779a0b46096eb58b338f45cc7e0c1d",
-      "en_sha256": "2dfcf93d5c665ea982a40a5bdac0ba628bf75d79c49c29038e084bd7e720ad41",
-      "origin": "ai"
+      "en_sha256": "2dfcf93d5c665ea982a40a5bdac0ba628bf75d79c49c29038e084bd7e720ad41"
     },
     "dataList[id=857701_abm_success_1_1].content": {
       "pl": "<color=#ebcaa2>Wszyscy Grzesznicy</color> tracą %{0}/%.",
       "kr_sha256": "5e1a7e99dc6420d3c9a4a7bf0f2a1277edb43e33623038fcb3c471dba8b379e1",
-      "en_sha256": "f4d3a2fe24bed993420ec4ff2ba5d6923924cecc07ea92881c7f793dd3f69869",
-      "origin": "ai"
+      "en_sha256": "f4d3a2fe24bed993420ec4ff2ba5d6923924cecc07ea92881c7f793dd3f69869"
     },
     "dataList[id=857701_abm_success_1_2].content": {
-      "pl": "<color=#ebcaa2>{0}</color> traci %{2} {1}/%",
+      "pl": "<color=#ebcaa2>{0}</color>: %{1} {2}/% spada",
       "kr_sha256": "3a8e818ccad980f706c2f007a1e99608213bade24f5aef2628401b94a59ad886",
-      "en_sha256": "e205598b93580db3f892e8340e879095f254a865b0e702b984005facbfff8c29",
-      "origin": "ai"
+      "en_sha256": "e205598b93580db3f892e8340e879095f254a865b0e702b984005facbfff8c29"
     },
     "dataList[id=857801_failure_1_1].content": {
-      "pl": "<color=#ebcaa2>[{0}]</color> <color=#ebcaa2>zyskuje</color> %{2} [{1}]/%",
+      "pl": "<color=#ebcaa2>Grzesznik {0} otrzymuje</color> %[{1}] {2}/%<color=#ebcaa2>.</color>",
       "kr_sha256": "3402a82af619f99d83a72cead4a765b15f2c4a7576f11b99cdb55e398622faab",
-      "en_sha256": "7e0a081b87d5e0a2f2befead2fc8b01b9251a08ce5d69d9bdee731277a9a78fe",
-      "origin": "ai"
+      "en_sha256": "7e0a081b87d5e0a2f2befead2fc8b01b9251a08ce5d69d9bdee731277a9a78fe"
     },
     "dataList[id=857801_failure_1_2].content": {
-      "pl": "<color=#ebcaa2>{0}</color> <color=#fe4b48>traci {1} Poczytalności</color>",
+      "pl": "<color=#ebcaa2>Grzesznik {0}: <color=#fe4b48>Poczytalność spada o {1}</color>",
       "kr_sha256": "34de4255872281fe5ca4a64df2fbe77ac14ee631c21eb8204691b670ce296ebc",
-      "en_sha256": "3af9582084f6d541883b0a19c35bf2e68170f217cca21fc70bd77f30aa82b83e",
-      "origin": "ai"
+      "en_sha256": "3af9582084f6d541883b0a19c35bf2e68170f217cca21fc70bd77f30aa82b83e"
     },
     "dataList[id=857801_failure_1_3].content": {
-      "pl": "<color=#ebcaa2>{0}</color> <color=#e30000>traci {1} PŻ</color>",
+      "pl": "<color=#ebcaa2>Grzesznik {0}: <color=#e30000>HP spada o {1}</color>",
       "kr_sha256": "70f80dd636b6e494fc7faa3d9f4b74538daf89df652900ed00728be8a92c7d06",
-      "en_sha256": "b344ea9cc7f4e10c9cc95ec6cc3ee5d232c240e2a0e8d5d321b857d43361d279",
-      "origin": "ai"
+      "en_sha256": "b344ea9cc7f4e10c9cc95ec6cc3ee5d232c240e2a0e8d5d321b857d43361d279"
     },
     "dataList[id=857801_success_1_1].content": {
       "pl": "<color=#ebcaa2>Wszyscy Grzesznicy</color> tracą %{0}/%.",
       "kr_sha256": "5e1a7e99dc6420d3c9a4a7bf0f2a1277edb43e33623038fcb3c471dba8b379e1",
-      "en_sha256": "f4d3a2fe24bed993420ec4ff2ba5d6923924cecc07ea92881c7f793dd3f69869",
-      "origin": "ai"
+      "en_sha256": "f4d3a2fe24bed993420ec4ff2ba5d6923924cecc07ea92881c7f793dd3f69869"
     },
     "dataList[id=857801_success_1_2].content": {
-      "pl": "<color=#ebcaa2>Wszyscy Grzesznicy</color> <color=#80c9ff>odzyskują {0} Poczytalności.</color>",
+      "pl": "<color=#ebcaa2>Wszyscy Grzesznicy</color> <color=#80c9ff>odzyskują {0} Poczytalności</color>",
       "kr_sha256": "4196de8c7bce1e284f5cfb4f0959496a81dc87afdef28c70b63b3b787bdef2bc",
-      "en_sha256": "37ea856f289ebfb04c41096825fec0b4367717efbc199a87dc3de62fbcc6a121",
-      "origin": "ai"
+      "en_sha256": "37ea856f289ebfb04c41096825fec0b4367717efbc199a87dc3de62fbcc6a121"
     },
     "dataList[id=857801_success_1_3].content": {
-      "pl": "<color=#ebcaa2>{0}</color> <color=#ebcaa2>zyskuje</color> %{2} [{1}]/% w następnej turze.",
+      "pl": "<color=#ebcaa2>Grzesznik {0} otrzymuje</color> %[{1}] {2}/% <color=#ebcaa2>w następnej turze.</color>",
       "kr_sha256": "5f64111dc8e4a908ad4458006465b32bf296eca224d43d8b7074b560c42847a1",
-      "en_sha256": "8e5f20ed59bd5db36a6a14b19e4534a38e0c092ef8d25f4c68c87580772ecac1",
-      "origin": "ai"
+      "en_sha256": "8e5f20ed59bd5db36a6a14b19e4534a38e0c092ef8d25f4c68c87580772ecac1"
     },
     "dataList[id=858501_soc_failure_1_1].content": {
-      "pl": "<color=#ebcaa2>[{0}]</color> <color=#e30000>otrzymuje {1} obrażeń PŻ</color>",
+      "pl": "<color=#ebcaa2>{0}</color> <color=#e30000>otrzymuje {1} obrażeń HP</color>",
       "kr_sha256": "fc938b19776ec6a9467b25dd7ea8fdac92352c271970e5b2fcb9e99d90af4346",
-      "en_sha256": "e4bb1a8edac6765db11b48487c6235e3b745ecc005489b4aa0d3d17bc0b987ce",
-      "origin": "ai"
+      "en_sha256": "e4bb1a8edac6765db11b48487c6235e3b745ecc005489b4aa0d3d17bc0b987ce"
     },
     "dataList[id=858501_soc_failure_1_2].content": {
       "pl": "<color=#ebcaa2>{0}</color> <color=#fe4b48>otrzymuje {1} obrażeń Poczytalności</color>",
       "kr_sha256": "5b3d006c132ef44d35c62b0e4a3cc6ceecca129482f2db88dcfef2008edf727b",
-      "en_sha256": "295c4400ec7318c15702f2654c41c300af1c32c90e70269fb40db02cf0fc2ab2",
-      "origin": "ai"
+      "en_sha256": "295c4400ec7318c15702f2654c41c300af1c32c90e70269fb40db02cf0fc2ab2"
     },
     "dataList[id=858501_soc_success_1_1].content": {
-      "pl": "<color=#ebcaa2>{1} [{0}]</color> <color=#ebcaa2>zmienia się w 1.5</color>",
+      "pl": "<color=#ebcaa2>{0}: odporność na {1}</color> <color=#ebcaa2>zmienia się na 1,5</color>",
       "kr_sha256": "1fed97e09bf6f949035141eb1f2958b579c1aa3117e6c28a4253a6ac2d8a7115",
-      "en_sha256": "5c157280a634f6e412f11b6088dbacaca1cb9e6df463748fdeea8b7a3137cd5c",
-      "origin": "ai"
+      "en_sha256": "5c157280a634f6e412f11b6088dbacaca1cb9e6df463748fdeea8b7a3137cd5c"
     },
     "dataList[id=858502_soc_failure_1_1].content": {
-      "pl": "<color=#ebcaa2>[{0}]</color> <color=#e30000>otrzymuje {1} obrażeń PŻ</color>",
+      "pl": "<color=#ebcaa2>{0}</color> <color=#e30000>otrzymuje {1} obrażeń HP</color>",
       "kr_sha256": "fc938b19776ec6a9467b25dd7ea8fdac92352c271970e5b2fcb9e99d90af4346",
-      "en_sha256": "e4bb1a8edac6765db11b48487c6235e3b745ecc005489b4aa0d3d17bc0b987ce",
-      "origin": "ai"
+      "en_sha256": "e4bb1a8edac6765db11b48487c6235e3b745ecc005489b4aa0d3d17bc0b987ce"
     },
     "dataList[id=858502_soc_failure_1_2].content": {
       "pl": "<color=#ebcaa2>{0}</color> <color=#fe4b48>otrzymuje {1} obrażeń Poczytalności</color>",
       "kr_sha256": "5b3d006c132ef44d35c62b0e4a3cc6ceecca129482f2db88dcfef2008edf727b",
-      "en_sha256": "295c4400ec7318c15702f2654c41c300af1c32c90e70269fb40db02cf0fc2ab2",
-      "origin": "ai"
+      "en_sha256": "295c4400ec7318c15702f2654c41c300af1c32c90e70269fb40db02cf0fc2ab2"
     },
     "dataList[id=858502_soc_failure_1_3].content": {
-      "pl": "<color=#ebcaa2>[{0}]</color> <color=#ebcaa2>zyskuje</color> %{2} {1}/%",
+      "pl": "<color=#ebcaa2>{0}</color> <color=#ebcaa2>zyskuje</color> %{1} {2}/%",
       "kr_sha256": "6ab662da399250a75c887635059d1e1d24a146edab78e40a2fa685017bacad4a",
-      "en_sha256": "e5d1e207364e40bb3a58aae5d1ed8cadb70d683d83a057a414c578a5c5c318eb",
-      "origin": "ai"
+      "en_sha256": "e5d1e207364e40bb3a58aae5d1ed8cadb70d683d83a057a414c578a5c5c318eb"
     },
     "dataList[id=858502_soc_success_1_1].content": {
-      "pl": "<color=#ebcaa2>{1} [{0}]</color> <color=#ebcaa2>zmienia się w 1.5</color>",
+      "pl": "<color=#ebcaa2>{0}: odporność na {1}</color> <color=#ebcaa2>zmienia się na 1,5</color>",
       "kr_sha256": "1fed97e09bf6f949035141eb1f2958b579c1aa3117e6c28a4253a6ac2d8a7115",
-      "en_sha256": "5c157280a634f6e412f11b6088dbacaca1cb9e6df463748fdeea8b7a3137cd5c",
-      "origin": "ai"
+      "en_sha256": "5c157280a634f6e412f11b6088dbacaca1cb9e6df463748fdeea8b7a3137cd5c"
     }
   }
 }

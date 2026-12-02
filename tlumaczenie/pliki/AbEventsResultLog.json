@@ -1,784 +1,654 @@
 {
   "entries": {
     "dataList[id=102001_action_4_1].content": {
-      "pl": "<color=#ebcaa2>Wszyscy sojusznicy</color> <color=#e30000>tracą {0} PŻ.</color>",
+      "pl": "<color=#ebcaa2>Wszyscy sojusznicy:</color> <color=#e30000>HP -{0}</color>",
       "kr_sha256": "6eb8f707143a32a44f59714c7e1ca9c9fc568507cc0fcacbe68f511f756b67ef",
-      "en_sha256": "48c9afcc40998bf32662b23f98e56958088a457672c12fe228392e4dc0509c2e",
-      "origin": "ai"
+      "en_sha256": "48c9afcc40998bf32662b23f98e56958088a457672c12fe228392e4dc0509c2e"
     },
     "dataList[id=102001_action_4_2].content": {
-      "pl": "<color=#ebcaa2>Wszyscy sojusznicy</color> <color=#fe4b48>tracą {0} Poczytalności.</color>",
+      "pl": "<color=#ebcaa2>Wszyscy sojusznicy:</color> <color=#fe4b48>Poczytalność -{0}</color>",
       "kr_sha256": "87ec3197e757970b4cbbc3a22af017b9e8d9c71cd43a88eab074c6bde02dcc40",
-      "en_sha256": "ab9fb33fa3cb542eb8f92d8c363a94ed24a1b3ce859c6b80e76993d209d9b7cb",
-      "origin": "ai"
+      "en_sha256": "ab9fb33fa3cb542eb8f92d8c363a94ed24a1b3ce859c6b80e76993d209d9b7cb"
     },
     "dataList[id=102002_action_1_1].content": {
-      "pl": "<color=#ebcaa2>[Rodion]</color> <color=#80c9ff>odzyskuje {0} Poczytalności.</color>",
+      "pl": "<color=#ebcaa2>[Rodion]:</color> <color=#80c9ff>Poczytalność +{0}</color>",
       "kr_sha256": "4f0593eafb9bb9c490c0906cbf913a7150fc3399c9fec722b372daf44af2a786",
-      "en_sha256": "be9b361b1f610853ff589e778bb2e451b5a4ffd011b0b5c61592b143f79f4873",
-      "origin": "ai"
+      "en_sha256": "be9b361b1f610853ff589e778bb2e451b5a4ffd011b0b5c61592b143f79f4873"
     },
     "dataList[id=102002_action_1_2].content": {
-      "pl": "<color=#ebcaa2>[Rodion]</color> <color=#fe4b48>traci {0} Poczytalności.</color>",
+      "pl": "<color=#ebcaa2>[Rodion]:</color> <color=#fe4b48>Poczytalność -{0}</color>",
       "kr_sha256": "67186afc56f3b548e32ac2ff9f3e99168644a5ad756bb85936985d290de271b4",
-      "en_sha256": "51f5fed1857391e7dced93acc760d263252a95eca12785e27b290af6147b5432",
-      "origin": "ai"
+      "en_sha256": "51f5fed1857391e7dced93acc760d263252a95eca12785e27b290af6147b5432"
     },
     "dataList[id=102002_action_2_2].content": {
-      "pl": "<color=#ff8000>Spotkanie bojowe!</color>",
+      "pl": "<color=#ff8000>Walka!</color>",
       "kr_sha256": "28da76c122e041bfb02e06b0fcdffe2a725f511708bf329d9459b8c6f05db794",
-      "en_sha256": "e641c632bc70d8c61251cd28d659b5578b0644a2f75ad4b01a31c3620adb9345",
-      "origin": "ai"
+      "en_sha256": "e641c632bc70d8c61251cd28d659b5578b0644a2f75ad4b01a31c3620adb9345"
     },
     "dataList[id=1020201_failure_1_1].content": {
-      "pl": "<color=#ebcaa2>[{0}]</color> <color=#e30000>traci {1} PŻ.</color>",
+      "pl": "<color=#ebcaa2>[{0}]:</color> <color=#e30000>HP -{1}</color>",
       "kr_sha256": "348894b45e38c49b3ef308d4acdb84fe238fb38681d181e1bbf0d2c4ad3e9f6c",
-      "en_sha256": "94b795682ae577d78567cd28cf433dbf85c684ca84702a8cb290caab65010a85",
-      "origin": "ai"
+      "en_sha256": "94b795682ae577d78567cd28cf433dbf85c684ca84702a8cb290caab65010a85"
     },
     "dataList[id=1020201_success_1_1].content": {
-      "pl": "<color=#ebcaa2>[{0}]</color> <color=#80c9ff>odzyskuje {1} Poczytalności.</color>",
+      "pl": "<color=#ebcaa2>[{0}]:</color> <color=#80c9ff>Poczytalność +{1}</color>",
       "kr_sha256": "34501b0708eab54c8d264b0d44fd27424234d5e6a1ba0e92c70c60e8396d2fcc",
-      "en_sha256": "6488b1ed0393feb31eca2d8a063a25fce4fbe44aea104c4e4a57186062a901e9",
-      "origin": "ai"
+      "en_sha256": "6488b1ed0393feb31eca2d8a063a25fce4fbe44aea104c4e4a57186062a901e9"
     },
     "dataList[id=1020203_failure_1_1].content": {
-      "pl": "<color=#ebcaa2>[{0}]</color> <color=#e30000>traci {1} PŻ.</color>",
+      "pl": "<color=#ebcaa2>[{0}]:</color> <color=#e30000>HP -{1}</color>",
       "kr_sha256": "348894b45e38c49b3ef308d4acdb84fe238fb38681d181e1bbf0d2c4ad3e9f6c",
-      "en_sha256": "94b795682ae577d78567cd28cf433dbf85c684ca84702a8cb290caab65010a85",
-      "origin": "ai"
+      "en_sha256": "94b795682ae577d78567cd28cf433dbf85c684ca84702a8cb290caab65010a85"
     },
     "dataList[id=1020203_success_1_1].content": {
-      "pl": "<color=#ebcaa2>Wszyscy sojusznicy</color> <color=#80c9ff>odzyskują {0} Poczytalności.</color>",
+      "pl": "<color=#ebcaa2>Wszyscy sojusznicy:</color> <color=#80c9ff>Poczytalność +{0}</color>",
       "kr_sha256": "dab7331cad6a8d12badb8050e215d9edf07db211509c3c733ad62b560af6616e",
-      "en_sha256": "c0be83c425e4a244b2ce09da575430608e8ffb07049475cbf2a63836783da02d",
-      "origin": "ai"
+      "en_sha256": "c0be83c425e4a244b2ce09da575430608e8ffb07049475cbf2a63836783da02d"
     },
     "dataList[id=1020203_success_1_2].content": {
-      "pl": "<color=#ebcaa2>[Rodion]</color> <color=#80c9ff>odzyskuje {0} Poczytalności.</color>",
+      "pl": "<color=#ebcaa2>[Rodion]:</color> <color=#80c9ff>Poczytalność +{0}</color>",
       "kr_sha256": "4f0593eafb9bb9c490c0906cbf913a7150fc3399c9fec722b372daf44af2a786",
-      "en_sha256": "be9b361b1f610853ff589e778bb2e451b5a4ffd011b0b5c61592b143f79f4873",
-      "origin": "ai"
+      "en_sha256": "be9b361b1f610853ff589e778bb2e451b5a4ffd011b0b5c61592b143f79f4873"
     },
     "dataList[id=800101_whitesnow_failure_1_1].content": {
-      "pl": "<color=#ebcaa2>Nic się nie stało.</color>",
+      "pl": "<color=#ebcaa2>Nic się nie wydarzyło.</color>",
       "kr_sha256": "037eb79711719b334e4ea0431bb7f24c77b15f65bdff4e9a39a6cb48cdcbac76",
-      "en_sha256": "7d9b4cc39367818299c67645e66f04d2e3ea34832b89cbb1e1a84fb8d5310506",
-      "origin": "ai"
+      "en_sha256": "7d9b4cc39367818299c67645e66f04d2e3ea34832b89cbb1e1a84fb8d5310506"
     },
     "dataList[id=800101_whitesnow_success_1_1].content": {
-      "pl": "<color=#ebcaa2>Efekty [{0}]</color> <color=#e30000>wygasły.</color>",
+      "pl": "<color=#ebcaa2>Efekt [{0}]</color> <color=#e30000>wygasł</color>",
       "kr_sha256": "91b7f1bd8dc227ce36d057dd8220aa751d7552b4b1e30073e3bdf88475a89a43",
-      "en_sha256": "af60a4a6a256c24f38579e4300e4946e0552d435267d320584d33c54eceb10f4",
-      "origin": "ai"
+      "en_sha256": "af60a4a6a256c24f38579e4300e4946e0552d435267d320584d33c54eceb10f4"
     },
     "dataList[id=800105_whitesnow_failure_1_1].content": {
-      "pl": "<color=#ebcaa2>Nic się nie stało.</color>",
+      "pl": "<color=#ebcaa2>Nic się nie wydarzyło.</color>",
       "kr_sha256": "037eb79711719b334e4ea0431bb7f24c77b15f65bdff4e9a39a6cb48cdcbac76",
-      "en_sha256": "7d9b4cc39367818299c67645e66f04d2e3ea34832b89cbb1e1a84fb8d5310506",
-      "origin": "ai"
+      "en_sha256": "7d9b4cc39367818299c67645e66f04d2e3ea34832b89cbb1e1a84fb8d5310506"
     },
     "dataList[id=800105_whitesnow_success_1_1].content": {
-      "pl": "Część <color=#ebcaa2>[{0}]</color> <color=#f8c200>została zniszczona!</color>",
+      "pl": "<color=#ebcaa2>[{0}]:</color> <color=#f8c200>część zniszczona!</color>",
       "kr_sha256": "ac4391b943bf6e719d0bae4e629aa1cb97e5705bd660c49471eb3a5fb7ba0ed7",
-      "en_sha256": "430e7e4967b8d1e01f1623dfe2542de394a968f4dba23be10e92fe226893f31c",
-      "origin": "ai"
+      "en_sha256": "430e7e4967b8d1e01f1623dfe2542de394a968f4dba23be10e92fe226893f31c"
     },
     "dataList[id=800105_whitesnow_success_1_2].content": {
-      "pl": "<color=#ebcaa2>[{0}] wpada w Przełamanie!</color>",
+      "pl": "<color=#ebcaa2>[{0}] wpada w stan przełamania</color>",
       "kr_sha256": "b51d0065a0b2a2eb267a8ca0d5386d70a79e432aef3589758f4fd8bae7986744",
-      "en_sha256": "ee983739fb8dcff548969248d6aac7af8215a47b3c8fd831476b8ebc7cd500cc",
-      "origin": "ai"
+      "en_sha256": "ee983739fb8dcff548969248d6aac7af8215a47b3c8fd831476b8ebc7cd500cc"
     },
     "dataList[id=800201_aztec_circle_1_1].content": {
-      "pl": "<color=#ebcaa2>Wszystkie Części [{0}]</color> <color=#ebcaa2>zyskują</color> %{2} [{1}]/%.",
+      "pl": "<color=#ebcaa2>Wszystkie części [{0}] zyskują</color> %[{1}] {2}/%<color=#ebcaa2>.</color>",
       "kr_sha256": "c17fddc72e6467bf43dafeb56a02c29bc29cb075615ecc135ab248872381ca42",
-      "en_sha256": "4bab2e1a7dac55fbdf4cbacadffb674583d6ba20ac69d1409885f5962a15bfd6",
-      "origin": "ai"
+      "en_sha256": "4bab2e1a7dac55fbdf4cbacadffb674583d6ba20ac69d1409885f5962a15bfd6"
     },
     "dataList[id=800202_aztec_circle_failure_1_1].content": {
-      "pl": "<color=#ebcaa2>[{0}]</color> <color=#e30000>traci {1} PŻ.</color>",
+      "pl": "<color=#ebcaa2>[{0}]:</color> <color=#e30000>HP -{1}</color>",
       "kr_sha256": "348894b45e38c49b3ef308d4acdb84fe238fb38681d181e1bbf0d2c4ad3e9f6c",
-      "en_sha256": "94b795682ae577d78567cd28cf433dbf85c684ca84702a8cb290caab65010a85",
-      "origin": "ai"
+      "en_sha256": "94b795682ae577d78567cd28cf433dbf85c684ca84702a8cb290caab65010a85"
     },
     "dataList[id=800202_aztec_circle_failure_1_2].content": {
-      "pl": "<color=#ebcaa2>[{0}]</color> <color=#fe4b48>traci {1} Poczytalności.</color>",
+      "pl": "<color=#ebcaa2>[{0}]:</color> <color=#fe4b48>Poczytalność -{1}</color>",
       "kr_sha256": "a9ac5c545f87b1d8d139a9ce71d0765a83ff2f768155c65db871f7076fece68c",
-      "en_sha256": "423bdb8df70557a2048b616aa195c4fed656688aabfd6e58bafc2a162d62ce63",
-      "origin": "ai"
+      "en_sha256": "423bdb8df70557a2048b616aa195c4fed656688aabfd6e58bafc2a162d62ce63"
     },
     "dataList[id=800202_aztec_circle_failure_1_3].content": {
-      "pl": "<color=#ebcaa2>Wszystkie Części [{0}]</color> <color=#ebcaa2>zyskują</color> %{2} [{1}] i {4} [{3}]/%.",
+      "pl": "<color=#ebcaa2>Wszystkie części [{0}] zyskują</color> %[{1}] {2}, [{3}] {4}/%<color=#ebcaa2>.</color>",
       "kr_sha256": "5b631f3c88d0185b07eac03fbcff2c87569bc13c8a688f4a1582c9b2ad4cdcf7",
-      "en_sha256": "670dedc92972d8cf02ea9e982d1811d2b6ecd0b31ba7c5563fea667335e91564",
-      "origin": "ai"
+      "en_sha256": "670dedc92972d8cf02ea9e982d1811d2b6ecd0b31ba7c5563fea667335e91564"
     },
     "dataList[id=800202_aztec_circle_success_1_1].content": {
-      "pl": "<color=#ebcaa2>[{0}]</color> <color=#e30000>traci {1} PŻ.</color>",
+      "pl": "<color=#ebcaa2>[{0}]:</color> <color=#e30000>HP - {1}</color>",
       "kr_sha256": "ec7c5172cb94d65ad305336b3d33577ae1772fc88ffbe0bb4b86f27ef371f9a5",
-      "en_sha256": "94b795682ae577d78567cd28cf433dbf85c684ca84702a8cb290caab65010a85",
-      "origin": "ai"
+      "en_sha256": "94b795682ae577d78567cd28cf433dbf85c684ca84702a8cb290caab65010a85"
     },
     "dataList[id=800202_aztec_circle_success_1_2].content": {
-      "pl": "<color=#ebcaa2>Wszystkie Części [{0}]</color> <color=#ebcaa2>zyskują</color> %{2} [{1}]/%.",
+      "pl": "<color=#ebcaa2>Wszystkie części [{0}] zyskują</color> %[{1}] {2}/%<color=#ebcaa2>.</color>",
       "kr_sha256": "c17fddc72e6467bf43dafeb56a02c29bc29cb075615ecc135ab248872381ca42",
-      "en_sha256": "4bab2e1a7dac55fbdf4cbacadffb674583d6ba20ac69d1409885f5962a15bfd6",
-      "origin": "ai"
+      "en_sha256": "4bab2e1a7dac55fbdf4cbacadffb674583d6ba20ac69d1409885f5962a15bfd6"
     },
     "dataList[id=800203_aztec_circle_1_1].content": {
-      "pl": "<color=#ebcaa2>[{0}]</color> <color=#e30000>traci {1} PŻ.</color>",
+      "pl": "<color=#ebcaa2>[{0}]:</color> <color=#e30000>HP -{1}</color>",
       "kr_sha256": "348894b45e38c49b3ef308d4acdb84fe238fb38681d181e1bbf0d2c4ad3e9f6c",
-      "en_sha256": "94b795682ae577d78567cd28cf433dbf85c684ca84702a8cb290caab65010a85",
-      "origin": "ai"
+      "en_sha256": "94b795682ae577d78567cd28cf433dbf85c684ca84702a8cb290caab65010a85"
     },
     "dataList[id=800203_aztec_circle_1_2].content": {
-      "pl": "<color=#ebcaa2>[{1}] na [{0}]</color> <color=#e30000>wygasł.</color>",
+      "pl": "<color=#ebcaa2>[{0}]: efekt [{1}]</color> <color=#e30000>wygasł</color>",
       "kr_sha256": "50cb03db48c9955f690f0202d328e3a448a76016981a55acc7558168124d208a",
-      "en_sha256": "76800231fc35a74a5527bb7af8f1926e9695709232fada48f39365405bd56b9b",
-      "origin": "ai"
+      "en_sha256": "76800231fc35a74a5527bb7af8f1926e9695709232fada48f39365405bd56b9b"
     },
     "dataList[id=800204_aztec_circle_failure_1_1].content": {
-      "pl": "<color=#ebcaa2>[{0}]</color> <color=#e30000>traci {1} PŻ.</color>",
+      "pl": "<color=#ebcaa2>[{0}]:</color> <color=#e30000>HP -{1}</color>",
       "kr_sha256": "348894b45e38c49b3ef308d4acdb84fe238fb38681d181e1bbf0d2c4ad3e9f6c",
-      "en_sha256": "94b795682ae577d78567cd28cf433dbf85c684ca84702a8cb290caab65010a85",
-      "origin": "ai"
+      "en_sha256": "94b795682ae577d78567cd28cf433dbf85c684ca84702a8cb290caab65010a85"
     },
     "dataList[id=800204_aztec_circle_failure_1_2].content": {
-      "pl": "<color=#ebcaa2>[{0}]</color> <color=#fe4b48>traci {1} Poczytalności.</color>",
+      "pl": "<color=#ebcaa2>[{0}]:</color> <color=#fe4b48>Poczytalność - {1}</color>",
       "kr_sha256": "52aa0d9d9fe6b31c49e89784668b1b3a076633a89727d8f8008511f7703d8751",
-      "en_sha256": "423bdb8df70557a2048b616aa195c4fed656688aabfd6e58bafc2a162d62ce63",
-      "origin": "ai"
+      "en_sha256": "423bdb8df70557a2048b616aa195c4fed656688aabfd6e58bafc2a162d62ce63"
     },
     "dataList[id=800204_aztec_circle_failure_1_3].content": {
-      "pl": "<color=#ebcaa2>[{0}]</color> <color=#e30000>traci {1} PŻ.</color>",
+      "pl": "<color=#ebcaa2>[{0}]:</color> <color=#e30000>HP -{1}</color>",
       "kr_sha256": "348894b45e38c49b3ef308d4acdb84fe238fb38681d181e1bbf0d2c4ad3e9f6c",
-      "en_sha256": "94b795682ae577d78567cd28cf433dbf85c684ca84702a8cb290caab65010a85",
-      "origin": "ai"
+      "en_sha256": "94b795682ae577d78567cd28cf433dbf85c684ca84702a8cb290caab65010a85"
     },
     "dataList[id=800204_aztec_circle_failure_1_4].content": {
-      "pl": "%{1} [{0}]/% <color=#ebcaa2>nałożone</color> na <color=#ebcaa2>wszystkich Grzeszników.</color>",
+      "pl": "<color=#ebcaa2>Wszystkim Grzesznikom</color> <color=#ebcaa2>nadano</color> %[{0}] {1}/%",
       "kr_sha256": "4937c13fe98316d0e80490a34f4a16a257bf410817d719c5eba9310dab18dbc8",
-      "en_sha256": "5a6e3bf44ce44db6125f220286e5d92861bb93ce6bf2632fd2caa29fb4d4d22f",
-      "origin": "ai"
+      "en_sha256": "5a6e3bf44ce44db6125f220286e5d92861bb93ce6bf2632fd2caa29fb4d4d22f"
     },
     "dataList[id=800204_aztec_circle_success_1_1].content": {
-      "pl": "<color=#ebcaa2>[{0}]</color> <color=#e30000>traci {1} PŻ.</color>",
+      "pl": "<color=#ebcaa2>[{0}]:</color> <color=#e30000>HP -{1}</color>",
       "kr_sha256": "348894b45e38c49b3ef308d4acdb84fe238fb38681d181e1bbf0d2c4ad3e9f6c",
-      "en_sha256": "94b795682ae577d78567cd28cf433dbf85c684ca84702a8cb290caab65010a85",
-      "origin": "ai"
+      "en_sha256": "94b795682ae577d78567cd28cf433dbf85c684ca84702a8cb290caab65010a85"
     },
     "dataList[id=800204_aztec_circle_success_1_2].content": {
-      "pl": "<color=#ebcaa2>[{0}]</color> <color=#e30000>traci {1} PŻ.</color>",
+      "pl": "<color=#ebcaa2>[{0}]:</color> <color=#e30000>HP -{1}</color>",
       "kr_sha256": "348894b45e38c49b3ef308d4acdb84fe238fb38681d181e1bbf0d2c4ad3e9f6c",
-      "en_sha256": "94b795682ae577d78567cd28cf433dbf85c684ca84702a8cb290caab65010a85",
-      "origin": "ai"
+      "en_sha256": "94b795682ae577d78567cd28cf433dbf85c684ca84702a8cb290caab65010a85"
     },
     "dataList[id=800204_aztec_circle_success_1_3].content": {
-      "pl": "<color=#ebcaa2>[{1}] na [{0}]</color> <color=#e30000>wygasł.</color>",
+      "pl": "<color=#ebcaa2>[{0}]: efekt [{1}]</color> <color=#e30000>wygasł</color>",
       "kr_sha256": "50cb03db48c9955f690f0202d328e3a448a76016981a55acc7558168124d208a",
-      "en_sha256": "76800231fc35a74a5527bb7af8f1926e9695709232fada48f39365405bd56b9b",
-      "origin": "ai"
+      "en_sha256": "76800231fc35a74a5527bb7af8f1926e9695709232fada48f39365405bd56b9b"
     },
     "dataList[id=800206_aztec_circle_failure_1_1].content": {
-      "pl": "<color=#ebcaa2>[{0}]</color> <color=#e30000>traci {1} PŻ.</color>",
+      "pl": "<color=#ebcaa2>[{0}]:</color> <color=#e30000>HP -{1}</color>",
       "kr_sha256": "348894b45e38c49b3ef308d4acdb84fe238fb38681d181e1bbf0d2c4ad3e9f6c",
-      "en_sha256": "94b795682ae577d78567cd28cf433dbf85c684ca84702a8cb290caab65010a85",
-      "origin": "ai"
+      "en_sha256": "94b795682ae577d78567cd28cf433dbf85c684ca84702a8cb290caab65010a85"
     },
     "dataList[id=800206_aztec_circle_failure_1_2].content": {
-      "pl": "<color=#ebcaa2>Wszyscy Grzesznicy</color> <color=#fe4b48>tracą {0} Poczytalności.</color>",
+      "pl": "<color=#ebcaa2>Wszyscy Grzesznicy:</color> <color=#fe4b48>Poczytalność -{0}</color>",
       "kr_sha256": "75d0efe1f519291ae6c577c93b0900a117dfebd9f7d7dc2467040e8b58be1ba2",
-      "en_sha256": "ce049a7dcbf60012337ca9ecaa8f3d2d62d1a0d615460f5d262bbcdd4478411b",
-      "origin": "ai"
+      "en_sha256": "ce049a7dcbf60012337ca9ecaa8f3d2d62d1a0d615460f5d262bbcdd4478411b"
     },
     "dataList[id=800206_aztec_circle_failure_1_3].content": {
-      "pl": "<color=#ebcaa2>Wszystkie Części [{0}]</color> <color=#ebcaa2>zyskują</color> %{2} [{1}] i {4} [{3}]/%.",
+      "pl": "<color=#ebcaa2>Wszystkie części [{0}] zyskują</color> %[{1}] {2}, [{3}] {4}/%<color=#ebcaa2>.</color>",
       "kr_sha256": "5b631f3c88d0185b07eac03fbcff2c87569bc13c8a688f4a1582c9b2ad4cdcf7",
-      "en_sha256": "670dedc92972d8cf02ea9e982d1811d2b6ecd0b31ba7c5563fea667335e91564",
-      "origin": "ai"
+      "en_sha256": "670dedc92972d8cf02ea9e982d1811d2b6ecd0b31ba7c5563fea667335e91564"
     },
     "dataList[id=800206_aztec_circle_success_1_1].content": {
-      "pl": "<color=#ebcaa2>[{0}]</color> <color=#e30000>traci {1} PŻ.</color>",
+      "pl": "<color=#ebcaa2>[{0}]:</color> <color=#e30000>HP -{1}</color>",
       "kr_sha256": "348894b45e38c49b3ef308d4acdb84fe238fb38681d181e1bbf0d2c4ad3e9f6c",
-      "en_sha256": "94b795682ae577d78567cd28cf433dbf85c684ca84702a8cb290caab65010a85",
-      "origin": "ai"
+      "en_sha256": "94b795682ae577d78567cd28cf433dbf85c684ca84702a8cb290caab65010a85"
     },
     "dataList[id=800206_aztec_circle_success_1_2].content": {
-      "pl": "<color=#ebcaa2>Wszyscy Grzesznicy</color> <color=#fe4b48>tracą {0} Poczytalności.</color>",
+      "pl": "<color=#ebcaa2>Wszyscy Grzesznicy:</color> <color=#fe4b48>Poczytalność -{0}</color>",
       "kr_sha256": "75d0efe1f519291ae6c577c93b0900a117dfebd9f7d7dc2467040e8b58be1ba2",
-      "en_sha256": "ce049a7dcbf60012337ca9ecaa8f3d2d62d1a0d615460f5d262bbcdd4478411b",
-      "origin": "ai"
+      "en_sha256": "ce049a7dcbf60012337ca9ecaa8f3d2d62d1a0d615460f5d262bbcdd4478411b"
     },
     "dataList[id=800206_aztec_circle_success_1_3].content": {
-      "pl": "<color=#ebcaa2>Anomalię stłumiono!</color>",
+      "pl": "<color=#ebcaa2>Anomalia stłumiona</color>",
       "kr_sha256": "95889193aab9d5581e8ea13efab139f4ca90882ecd352a544b8bf5b0d6167c6b",
-      "en_sha256": "939235922828c9196f87463a3113dd4fee479ee471239bcf8c5078c6d676ed02",
-      "origin": "ai"
+      "en_sha256": "939235922828c9196f87463a3113dd4fee479ee471239bcf8c5078c6d676ed02"
     },
     "dataList[id=800801_muckwormedapple_failure_1_1].content": {
-      "pl": "<color=#ebcaa2>[{0}]</color> <color=#e30000>traci [{1}] PŻ.</color>",
+      "pl": "{0}:</color> <color=#e30000>HP - {1}</color>",
       "kr_sha256": "2f6d406a66f5c618c5933cebff1392e74ef40f58e38b3d21295ee5b3d67f53a4",
-      "en_sha256": "e0060cd039f1dc8bdfcbe40e8393b94372519a9ee57dd5e2b6c67f08228c17f9",
-      "origin": "ai"
+      "en_sha256": "e0060cd039f1dc8bdfcbe40e8393b94372519a9ee57dd5e2b6c67f08228c17f9"
     },
     "dataList[id=800801_muckwormedapple_failure_1_2].content": {
-      "pl": "Wszystkie Części [{0}] zyskują %{3} {2} na {1} tur(y)/%.",
+      "pl": "Wszystkie części {0} zyskują</color> %{2} {3} (tury: {1})/%.</color>",
       "kr_sha256": "70efd0ea985394e1100f7849bc92a4c146b74b65ae93c647e2a6bcb9a16cbb2c",
-      "en_sha256": "092c4c29d4a9fa874ec24caa17048a2ed0d57e731f4e68fea3ebe857abc3af47",
-      "origin": "ai"
+      "en_sha256": "092c4c29d4a9fa874ec24caa17048a2ed0d57e731f4e68fea3ebe857abc3af47"
     },
     "dataList[id=800801_muckwormedapple_failure_1_3].content": {
-      "pl": "<color=#ebcaa2>Złote Jabłko utworzyło nowe ciało!</color>",
+      "pl": "<color=#ebcaa2>Złote Jabłko utworzyło nowy korpus!</color>",
       "kr_sha256": "5e0aa024f9bbb9ca5b9e87c1a75068623ed7b43b70bac0de918bde42c03b15f8",
-      "en_sha256": "27f9c99f7cbfcb6a734aadc9d4bbb52d50c9772403158c5b15614f9701705084",
-      "origin": "ai"
+      "en_sha256": "27f9c99f7cbfcb6a734aadc9d4bbb52d50c9772403158c5b15614f9701705084"
     },
     "dataList[id=800801_muckwormedapple_success_1_1].content": {
-      "pl": "<color=#ebcaa2>Złote Jabłko utworzyło nowe ciało!</color>",
+      "pl": "<color=#ebcaa2>Złote Jabłko utworzyło nowy korpus!</color>",
       "kr_sha256": "5e0aa024f9bbb9ca5b9e87c1a75068623ed7b43b70bac0de918bde42c03b15f8",
-      "en_sha256": "27f9c99f7cbfcb6a734aadc9d4bbb52d50c9772403158c5b15614f9701705084",
-      "origin": "ai"
+      "en_sha256": "27f9c99f7cbfcb6a734aadc9d4bbb52d50c9772403158c5b15614f9701705084"
     },
     "dataList[id=801201_reinforcedHuman_1_1].content": {
-      "pl": "<color=#ebcaa2>Badamy fabrykę…</color>",
+      "pl": "<color=#ebcaa2>Postanowiliśmy zbadać fabrykę.</color>",
       "kr_sha256": "be4d1927d85821e56bf85fb08cfa702bf167f94ca452960b581bd05b16f8232a",
-      "en_sha256": "158998bcb4671dbf55ef35554096885a153b9236043b2e60682979338a784d16",
-      "origin": "ai"
+      "en_sha256": "158998bcb4671dbf55ef35554096885a153b9236043b2e60682979338a784d16"
     },
     "dataList[id=801201_reinforcedHuman_1_2].content": {
-      "pl": "<color=#ebcaa2>Zdecydowaliśmy nie badać fabryki.</color>",
+      "pl": "<color=#ebcaa2>Postanowiliśmy nie badać fabryki.</color>",
       "kr_sha256": "f12a82061245b1a4289428881d83f738a083c3b01c2f82ff7f4d58c06375c593",
-      "en_sha256": "30f8b75517cdacd22c4cfe50cba64db02eaeb456eb1bfc01e9b9e794630d748c",
-      "origin": "ai"
+      "en_sha256": "30f8b75517cdacd22c4cfe50cba64db02eaeb456eb1bfc01e9b9e794630d748c"
     },
     "dataList[id=801202_reinforcedHuman_1_1].content": {
-      "pl": "<color=#ebcaa2>Naciśnięto „Tak”.</color>",
+      "pl": "<color=#ebcaa2>Naciśnięto przycisk ‘Tak’.</color>",
       "kr_sha256": "9d078243ea72d368ec5f976a9298533466ae8e4f558fd5f5aeb277536a138a3c",
-      "en_sha256": "a5ae28cbdaa4cddebec7188c3205ac5ff4afe0ecf12d9a0aaada7b03e3370f0a",
-      "origin": "ai"
+      "en_sha256": "a5ae28cbdaa4cddebec7188c3205ac5ff4afe0ecf12d9a0aaada7b03e3370f0a"
     },
     "dataList[id=801202_reinforcedHuman_1_2_1].content": {
-      "pl": "<color=#ebcaa2>Wszystkie Persony</color> <color=#e30000>tracą {0} PŻ.</color>",
+      "pl": "<color=#ebcaa2>Wszystkie Tożsamości:</color> <color=#e30000>HP -{0}</color>",
       "kr_sha256": "7edc3e5899778b6d9f1d048eb89e94e31fc6384ef28e5bbc4bdbdbd68b241b41",
-      "en_sha256": "2a3f2de24774542410a01a4418016a443d6229db389c28bdcab03974c6bf1a91",
-      "origin": "ai"
+      "en_sha256": "2a3f2de24774542410a01a4418016a443d6229db389c28bdcab03974c6bf1a91"
     },
     "dataList[id=801202_reinforcedHuman_1_2_2].content": {
-      "pl": "<color=#ebcaa2>Wszystkie Cyborgi</color> <color=#e30000>straciły</color> <color=#ebcaa2>swoje Pasywki [Fabryka Ulepszeń w Ruchu]!</color>",
+      "pl": "<color=#ebcaa2>Wszyscy wrogowie: pasywka ‘Fabryka ulepszeń w ruchu’</color> <color=#e30000>znika</color>",
       "kr_sha256": "158ff2b599bb81fc6818c26e5e8459a52e46f1a8f8fb50864dbfbba56f177ae4",
-      "en_sha256": "b458506a4680487f8f32a0a5e03e7d2fb3b47186d0124e2764e71c1887954290",
-      "origin": "ai"
+      "en_sha256": "b458506a4680487f8f32a0a5e03e7d2fb3b47186d0124e2764e71c1887954290"
     },
     "dataList[id=801202_reinforcedHuman_2_1].content": {
-      "pl": "<color=#ebcaa2>Naciśnięto „Nie”.</color>",
+      "pl": "<color=#ebcaa2>Naciśnięto przycisk ‘Nie’.</color>",
       "kr_sha256": "b24d76aee0d7711da884c9d3cb27b7bef2eec4f5f838b848d4968c1eade6b2e4",
-      "en_sha256": "bb23f629ba8119c6ee23cdbbf364a49f676f1bdab59e0dae3007461a8a7a579a",
-      "origin": "ai"
+      "en_sha256": "bb23f629ba8119c6ee23cdbbf364a49f676f1bdab59e0dae3007461a8a7a579a"
     },
     "dataList[id=801202_reinforcedHuman_2_2].content": {
-      "pl": "<color=#ebcaa2>Wszyscy wrogowie</color> <color=#e30000>stracili</color> <color=#ebcaa2>swoje Pasywki [Fabryka Ulepszeń w Ruchu]!</color>",
+      "pl": "<color=#ebcaa2>Wszyscy wrogowie: pasywka ‘Fabryka ulepszeń w ruchu’</color> <color=#e30000>znika</color>",
       "kr_sha256": "158ff2b599bb81fc6818c26e5e8459a52e46f1a8f8fb50864dbfbba56f177ae4",
-      "en_sha256": "f5d80abbd74e4bc764f1b72090e98de9831b6b4ede1139e537ca2f09f589f94c",
-      "origin": "ai"
+      "en_sha256": "f5d80abbd74e4bc764f1b72090e98de9831b6b4ede1139e537ca2f09f589f94c"
     },
     "dataList[id=801502_pinkshoe_failure_1_1].content": {
-      "pl": "<color=#ebcaa2>Wszyscy sojusznicy</color> <color=#e30000>tracą {0} PŻ.</color>",
+      "pl": "<color=#ebcaa2>Wszyscy sojusznicy:</color> <color=#e30000>HP -{0}</color>",
       "kr_sha256": "6eb8f707143a32a44f59714c7e1ca9c9fc568507cc0fcacbe68f511f756b67ef",
-      "en_sha256": "48c9afcc40998bf32662b23f98e56958088a457672c12fe228392e4dc0509c2e",
-      "origin": "ai"
+      "en_sha256": "48c9afcc40998bf32662b23f98e56958088a457672c12fe228392e4dc0509c2e"
     },
     "dataList[id=801502_pinkshoe_failure_1_2].content": {
-      "pl": "<color=#ebcaa2>Wszyscy sojusznicy</color> <color=#ebcaa2>zyskują</color> %{1} [{0}]/%.",
+      "pl": "<color=#ebcaa2>Wszyscy sojusznicy zyskują</color> %[{0}] {1}/%<color=#ebcaa2>.</color>",
       "kr_sha256": "f465f91261dc8ee35c0b1dc29a853e3ad36b3cef0e7c2cdd809b3256d1a2c5bc",
-      "en_sha256": "3b596c9c65922c210bbb8d6c399101c6b89bd0de206eb181e8101767bafe093c",
-      "origin": "ai"
+      "en_sha256": "3b596c9c65922c210bbb8d6c399101c6b89bd0de206eb181e8101767bafe093c"
     },
     "dataList[id=801502_pinkshoe_failure_1_3].content": {
-      "pl": "<color=#ebcaa2>Wszyscy wrogowie stają się %[{0}]/%.</color>",
+      "pl": "<color=#ebcaa2>Wszyscy wrogowie wchodzą w stan %[{0}]/%</color>",
       "kr_sha256": "7be76e08063cbc78ca6bbf98178ff67e887de835dab44fab6b0b082b7b7129ed",
-      "en_sha256": "57aee1f5cac35fbc21bf96002119ead534726eb8beec953b52540fdb306894cc",
-      "origin": "ai"
+      "en_sha256": "57aee1f5cac35fbc21bf96002119ead534726eb8beec953b52540fdb306894cc"
     },
     "dataList[id=801502_pinkshoe_success_1_1].content": {
-      "pl": "<color=#ebcaa2>Przez pozostałe tury wszyscy wrogowie</color> <color=#ebcaa2>zyskują</color> %{1} [{0}] i {3} [{2}]/%.",
+      "pl": "<color=#ebcaa2>Przez pozostałe tury wszystkim wrogom</color> <color=#ebcaa2>nadano</color> %[{0}] {1}, [{2}] {3}/%",
       "kr_sha256": "e35fded259b552b8a4dd93d5c1923ac6a5eb7c670f15fe0e1910807ab80d7ee7",
-      "en_sha256": "776141996528e2f658bf5f329998f0d52a1645e73889a4b50cae9da9bb12b686",
-      "origin": "ai"
+      "en_sha256": "776141996528e2f658bf5f329998f0d52a1645e73889a4b50cae9da9bb12b686"
     },
     "dataList[id=801502_pinkshoe_success_1_2].content": {
-      "pl": "<color=#ebcaa2>Wszyscy wrogowie nie będą już stawać się [{0}].</color>",
+      "pl": "<color=#ebcaa2>Wrogowie nie mogą już wejść w stan [{0}]</color>",
       "kr_sha256": "d560519ac3a4d0e109f366348a1125f3c03781053c31a42a8f00703f79579855",
-      "en_sha256": "e549ea8c1c9d32186e76853dbbf43bdbbe8700413318021a24d07181654d8816",
-      "origin": "ai"
+      "en_sha256": "e549ea8c1c9d32186e76853dbbf43bdbbe8700413318021a24d07181654d8816"
     },
     "dataList[id=803001_cromer_failure_1_1].content": {
-      "pl": "<color=#ebcaa2>[{0}]</color> <color=#fe4b48>traci {1} Poczytalności.</color>",
+      "pl": "<color=#ebcaa2>[{0}]:</color> <color=#fe4b48>Poczytalność -{1}</color>",
       "kr_sha256": "a9ac5c545f87b1d8d139a9ce71d0765a83ff2f768155c65db871f7076fece68c",
-      "en_sha256": "423bdb8df70557a2048b616aa195c4fed656688aabfd6e58bafc2a162d62ce63",
-      "origin": "ai"
+      "en_sha256": "423bdb8df70557a2048b616aa195c4fed656688aabfd6e58bafc2a162d62ce63"
     },
     "dataList[id=803001_cromer_success_1_1].content": {
-      "pl": "<color=#ebcaa2>[{0}] wpada w Przełamanie!</color>",
+      "pl": "<color=#ebcaa2>[{0}] wpada w stan przełamania</color>",
       "kr_sha256": "b51d0065a0b2a2eb267a8ca0d5386d70a79e432aef3589758f4fd8bae7986744",
-      "en_sha256": "ee983739fb8dcff548969248d6aac7af8215a47b3c8fd831476b8ebc7cd500cc",
-      "origin": "ai"
+      "en_sha256": "ee983739fb8dcff548969248d6aac7af8215a47b3c8fd831476b8ebc7cd500cc"
     },
     "dataList[id=803101_waterFish_failure_1_1].content": {
-      "pl": "<color=#ebcaa2>[{0}] używa umiejętności</color> <color=#e30000>[{1}]</color>!",
+      "pl": "<color=#ebcaa2>[{0}] używa umiejętności</color> <color=#e30000>[{1}]</color><color=#ebcaa2>.</color>",
       "kr_sha256": "a808ae6636ec2333bf997608e9e87ce73da2da45c50fae9a9c75af27395ac2a1",
-      "en_sha256": "a7fe906218d2b2be794cfd85cfea2a8defd3e56e4ffa650d9811e6f2ed0159b4",
-      "origin": "ai"
+      "en_sha256": "a7fe906218d2b2be794cfd85cfea2a8defd3e56e4ffa650d9811e6f2ed0159b4"
     },
     "dataList[id=803101_waterFish_success_1_1].content": {
-      "pl": "<color=#ebcaa2>Ciało [{0}]</color> <color=#e30000>traci {1} PŻ.</color>",
+      "pl": "<color=#ebcaa2>Tułów [{0}]:</color> <color=#e30000>HP -{1}</color>",
       "kr_sha256": "c37f9d8f2610b4d9252aff051f62b4af19972ec12807f671b36ea5168a426812",
-      "en_sha256": "5be11812cca4e295bbd9cd079380729b09ce031740176a5d220199aee713a5d0",
-      "origin": "ai"
+      "en_sha256": "5be11812cca4e295bbd9cd079380729b09ce031740176a5d220199aee713a5d0"
     },
     "dataList[id=803201_lightningBeast_failure_1_1].content": {
-      "pl": "<color=#ebcaa2>[{0}] używa</color> umiejętności <color=#e30000>[{1}]</color>!",
+      "pl": "<color=#ebcaa2>[{0}] używa</color> umiejętności <color=#e30000>[{1}]</color><color=#ebcaa2>.</color>",
       "kr_sha256": "027147ce0c96f550377cd247814813fd1b7bb534e9e5be466b26369aa7b66831",
-      "en_sha256": "99d09c7fdf43e188072e72930b8aba8d6afb9283e31c71958f66c9c4befe6db5",
-      "origin": "ai"
+      "en_sha256": "99d09c7fdf43e188072e72930b8aba8d6afb9283e31c71958f66c9c4befe6db5"
     },
     "dataList[id=803201_lightningBeast_success_1_1].content": {
-      "pl": "<color=#ebcaa2>[{0}] zyskuje</color> {2} <color=#e30000>[{1}]</color>.",
+      "pl": "<color=#ebcaa2>[{0}] zyskuje</color> <color=#e30000>[{1}]</color> {2}<color=#ebcaa2>.</color>",
       "kr_sha256": "a3e9db2c21ab51e043cafc731405582e034372da88c863ba8bf60d073cad0439",
-      "en_sha256": "30419428500d8fb522e0d84661d354d7d55362bb6ac1f9f084ee91cfb84f3b93",
-      "origin": "ai"
+      "en_sha256": "30419428500d8fb522e0d84661d354d7d55362bb6ac1f9f084ee91cfb84f3b93"
     },
     "dataList[id=804501_electriccentipede_failure_1_1].content": {
-      "pl": "<color=#ebcaa2>[{0}] zyskuje %{2} [{1}]/%</color>",
+      "pl": "<color=#ebcaa2>[{0}]: %[{1}] {2}/%<color=#ebcaa2> więcej</color>",
       "kr_sha256": "7e9103a138b305e7e1396a10e1072614219349d153acf139b3aa9a5a6a90efb2",
-      "en_sha256": "a4de041a4926fbb0df0371d62058478fda56751e4c5bebd119f7e61c4eb4d221",
-      "origin": "ai"
+      "en_sha256": "a4de041a4926fbb0df0371d62058478fda56751e4c5bebd119f7e61c4eb4d221"
     },
     "dataList[id=804501_electriccentipede_failure_1_2].content": {
-      "pl": "<color=#ebcaa2>[{0}]</color> <color=#ebcaa2>zyskuje</color> %{2} [{1}]/%",
+      "pl": "<color=#ebcaa2>[{0}] zyskuje</color> %[{1}] {2}/%<color=#ebcaa2>.</color>",
       "kr_sha256": "644d8ded932b77589013538b85d92b1925cf238f516c291a40d9b9991f811f1c",
-      "en_sha256": "7e0a081b87d5e0a2f2befead2fc8b01b9251a08ce5d69d9bdee731277a9a78fe",
-      "origin": "ai"
+      "en_sha256": "7e0a081b87d5e0a2f2befead2fc8b01b9251a08ce5d69d9bdee731277a9a78fe"
     },
     "dataList[id=804501_electriccentipede_success_1_1].content": {
-      "pl": "<color=#ebcaa2>[{0}] traci %{2} [{1}]/%</color>",
+      "pl": "<color=#ebcaa2>[{0}]: %[{1}] {2}/%<color=#ebcaa2> mniej</color>",
       "kr_sha256": "1bcabaa8b85736ba8678bf82cddc87ba7f1eb3f2018a38bce05d6927479241c4",
-      "en_sha256": "ef2d242003f9edfea40278b5937a9cebc8e5268dd261aeff11d6a09fd37061f4",
-      "origin": "ai"
+      "en_sha256": "ef2d242003f9edfea40278b5937a9cebc8e5268dd261aeff11d6a09fd37061f4"
     },
     "dataList[id=804501_electriccentipede_success_1_2].content": {
-      "pl": "<color=#ebcaa2>Wszystkie Części [{0}]</color> <color=#ebcaa2>zyskują</color> %{2} [{1}]/%",
+      "pl": "<color=#ebcaa2>Wszystkie części [{0}] zyskują</color> %[{1}] {2}/%<color=#ebcaa2>.</color>",
       "kr_sha256": "bf638a848d9829c281e76d58a8756d4b7417991b89faa3c18b969d3b37bcf9db",
-      "en_sha256": "a5bbda5a1fa067d5608f80a22f441e6a29fc7ad737deeafe17cb0874a6759c96",
-      "origin": "ai"
+      "en_sha256": "a5bbda5a1fa067d5608f80a22f441e6a29fc7ad737deeafe17cb0874a6759c96"
     },
     "dataList[id=804601_umbrellafox_failure_1_1].content": {
-      "pl": "<color=#ebcaa2>[{0}]</color> <color=#00ff9c>traci {1} Poczytalności</color>",
+      "pl": "<color=#ebcaa2>[{0}]:</color> <color=#00ff9c>Poczytalność -{1}</color>",
       "kr_sha256": "f73d8d0c12805aa7f90e1211b909d9f0b044480bc18e26dc8a516b12152bbb01",
-      "en_sha256": "821fe5cfbcc6e6fbce36df2792a29924c5b57d6f6a430f47003dcb9d45426ec3",
-      "origin": "ai"
+      "en_sha256": "821fe5cfbcc6e6fbce36df2792a29924c5b57d6f6a430f47003dcb9d45426ec3"
     },
     "dataList[id=804601_umbrellafox_success_1_1].content": {
-      "pl": "<color=#ebcaa2>Wszystkie [{0}]</color> <color=#00ff9c>otrzymują obrażenia równe {1} maks. PŻ</color>",
+      "pl": "<color=#ebcaa2>Wszyscy [{0}]</color> <color=#00ff9c>otrzymują obrażenia równe {1} maks. HP</color>",
       "kr_sha256": "e66d24a1d769ff2519cb2dd4a74923fc473f2ebabfbc376bd4431251c793802f",
-      "en_sha256": "53e6bad795530f041b71744cfefd406fbf2f29823c4c93a5541baf852cca7e8b",
-      "origin": "ai"
+      "en_sha256": "53e6bad795530f041b71744cfefd406fbf2f29823c4c93a5541baf852cca7e8b"
     },
     "dataList[id=804601_umbrellafox_success_1_2].content": {
-      "pl": "<color=#ebcaa2>[{0}]</color> <color=#00ff9c>traci {1} Poczytalności</color>",
+      "pl": "<color=#ebcaa2>[{0}]:</color> <color=#00ff9c>Poczytalność -{1}</color>",
       "kr_sha256": "f73d8d0c12805aa7f90e1211b909d9f0b044480bc18e26dc8a516b12152bbb01",
-      "en_sha256": "821fe5cfbcc6e6fbce36df2792a29924c5b57d6f6a430f47003dcb9d45426ec3",
-      "origin": "ai"
+      "en_sha256": "821fe5cfbcc6e6fbce36df2792a29924c5b57d6f6a430f47003dcb9d45426ec3"
     },
     "dataList[id=804701_nobodygonnacry_failure_1_1].content": {
-      "pl": "<color=#ebcaa2>Usunięto wszystkie {1}</color> z <color=#ebcaa2>[{0}]</color>",
+      "pl": "<color=#ebcaa2>Grzesznik [{0}]</color> traci <color=#ebcaa2>cały efekt {1}</color>",
       "kr_sha256": "4af2a4bb2f6a921136fdc51ec8b184b199939c10beddb8b8e3801958c985cbd7",
-      "en_sha256": "9aae0b7d3a526c1c84ef69b5aa61f796b97c3b69b5a672222deb7a477876fd21",
-      "origin": "ai"
+      "en_sha256": "9aae0b7d3a526c1c84ef69b5aa61f796b97c3b69b5a672222deb7a477876fd21"
     },
     "dataList[id=804701_nobodygonnacry_success_1_1].content": {
-      "pl": "<color=#ebcaa2>Aby Nikt Nie Płakał zyskuje</color> 5 Ponownie Naklejonych Talizmanów Klątwy",
+      "pl": "<color=#ebcaa2>Aby Nikt Nie Płakał:</color> Ponownie przyklejony talizman klątwy 5 <color=#ebcaa2>(nałożono)</color>",
       "kr_sha256": "cb9e091e715165593efa96213e155bd91957d6060ca956460f9ab438bfd5b99f",
-      "en_sha256": "090e3f10009db69bcd71d4ed5ea191d53a17b7c14f979fc499138ad166793c4a",
-      "origin": "ai"
+      "en_sha256": "090e3f10009db69bcd71d4ed5ea191d53a17b7c14f979fc499138ad166793c4a"
     },
     "dataList[id=804701_nobodygonnacry_success_1_2].content": {
-      "pl": "[{0}] zyskuje <color=#00ff9c>{2} {1}</color> w następnej turze",
+      "pl": "Grzesznik [{0}] w następnej turze otrzymuje <color=#00ff9c>{1} {2}</color>",
       "kr_sha256": "48dff41a451f0d2e43e5e2f85fe1ccbc7043e486470688777dac09852c9ff7f7",
-      "en_sha256": "9656e77a2140751f4ca24c5f7dd36788c68532adcd7c135cb8016d4dfcffd484",
-      "origin": "ai"
+      "en_sha256": "9656e77a2140751f4ca24c5f7dd36788c68532adcd7c135cb8016d4dfcffd484"
     },
     "dataList[id=804801_gentlefairy_failure_1_1].content": {
-      "pl": "<color=#ebcaa2>[{0}]</color> <color=#00ff9c>odzyskuje {1} PŻ</color>",
+      "pl": "<color=#ebcaa2>[{0}]:</color> <color=#00ff9c>HP +{1}</color>",
       "kr_sha256": "ebbd97c18639ee05eaefc7f4a93e178d6b5b5456c20be1f29da48f133488b114",
-      "en_sha256": "11f76fa10cb431d7ecb36aed0a756216e847cc4114dc332339bf0b827bef67fe",
-      "origin": "ai"
+      "en_sha256": "11f76fa10cb431d7ecb36aed0a756216e847cc4114dc332339bf0b827bef67fe"
     },
     "dataList[id=804801_gentlefairy_failure_1_2].content": {
-      "pl": "<color=#ebcaa2>[{0}]</color> <color=#ebcaa2>zyskuje</color> %{2} [{1}], {4} [{3}] i {6} [{5}]/%",
+      "pl": "<color=#ebcaa2>[{0}] zyskuje</color> %[{1}] {2}, [{3}] {4}, [{5}], {6}/%<color=#ebcaa2>.</color>",
       "kr_sha256": "051e4232e450a82bf6e05a352aad4f385adc67e06a4bac8b29eab876f18c761c",
-      "en_sha256": "bda7678464cf132320834739b3878a83982d0e16b6efc43a65ccef40c69087bf",
-      "origin": "ai"
+      "en_sha256": "bda7678464cf132320834739b3878a83982d0e16b6efc43a65ccef40c69087bf"
     },
     "dataList[id=804801_gentlefairy_success_1_1].content": {
-      "pl": "<color=#ebcaa2>[{0}]</color> <color=#00ff9c>odzyskuje {1} PŻ</color>",
+      "pl": "<color=#ebcaa2>[{0}]:</color> <color=#00ff9c>HP +{1}</color>",
       "kr_sha256": "ebbd97c18639ee05eaefc7f4a93e178d6b5b5456c20be1f29da48f133488b114",
-      "en_sha256": "11f76fa10cb431d7ecb36aed0a756216e847cc4114dc332339bf0b827bef67fe",
-      "origin": "ai"
+      "en_sha256": "11f76fa10cb431d7ecb36aed0a756216e847cc4114dc332339bf0b827bef67fe"
     },
     "dataList[id=804801_gentlefairy_success_1_2].content": {
-      "pl": "<color=#ebcaa2>[{0}]</color> <color=#ebcaa2>zyskuje</color> %{2} [{1}], {4} [{3}] i {6} [{5}]/%",
+      "pl": "<color=#ebcaa2>[{0}] zyskuje</color> %[{1}] {2}, [{3}] {4}, [{5}], {6}/%<color=#ebcaa2>.</color>",
       "kr_sha256": "051e4232e450a82bf6e05a352aad4f385adc67e06a4bac8b29eab876f18c761c",
-      "en_sha256": "bda7678464cf132320834739b3878a83982d0e16b6efc43a65ccef40c69087bf",
-      "origin": "ai"
+      "en_sha256": "bda7678464cf132320834739b3878a83982d0e16b6efc43a65ccef40c69087bf"
     },
     "dataList[id=805002_egoawakendongrang_failure_1_1].content": {
-      "pl": "<color=#ebcaa2>[{0}] traci</color> <color=#e30000>{1} PŻ</color> i <color=#fe4b48>{2} Poczytalności</color>",
+      "pl": "<color=#ebcaa2>[{0}]:</color> <color=#e30000>HP -{1}</color>, <color=#fe4b48>Poczytalność -{2}</color>",
       "kr_sha256": "081f37dd9dc70dca9b97679958a656beaa5834037ae94e18a1a3991ae7e5e692",
-      "en_sha256": "64d3bcc3d9fbc14a5ef8c2c981cc6437dc0763e44d59c176e24a679a0db67679",
-      "origin": "ai"
+      "en_sha256": "64d3bcc3d9fbc14a5ef8c2c981cc6437dc0763e44d59c176e24a679a0db67679"
     },
     "dataList[id=805002_egoawakendongrang_failure_1_2].content": {
-      "pl": "<color=#ebcaa2>Wszyscy sojusznicy zyskują</color> {1} <color=#e30000>[{0}]</color>",
+      "pl": "<color=#ebcaa2>Wszyscy sojusznicy zyskują</color> <color=#e30000>[{0}]</color> {1}<color=#ebcaa2>.</color>",
       "kr_sha256": "e3f1557d85c430fbcf639267753f1167f831d3bc1f97f888648ce9f993db6d60",
-      "en_sha256": "f8160cc7ba73cceedb3d8237346ee5568a68839c29358ed91a86dcb4da8f0af1",
-      "origin": "ai"
+      "en_sha256": "f8160cc7ba73cceedb3d8237346ee5568a68839c29358ed91a86dcb4da8f0af1"
     },
     "dataList[id=805002_egoawakendongrang_success_1_1].content": {
-      "pl": "<color=#ebcaa2>[{0}] zyskuje</color> {2} <color=#e30000>[{1}]</color>.",
+      "pl": "<color=#ebcaa2>[{0}] zyskuje</color> <color=#e30000>[{1}]</color> {2}<color=#ebcaa2>.</color>",
       "kr_sha256": "a3e9db2c21ab51e043cafc731405582e034372da88c863ba8bf60d073cad0439",
-      "en_sha256": "30419428500d8fb522e0d84661d354d7d55362bb6ac1f9f084ee91cfb84f3b93",
-      "origin": "ai"
+      "en_sha256": "30419428500d8fb522e0d84661d354d7d55362bb6ac1f9f084ee91cfb84f3b93"
     },
     "dataList[id=805002_egoawakendongrang_success_1_2].content": {
-      "pl": "<color=#ebcaa2>[{0}] zyskuje</color> {2} <color=#e30000>[{1}]</color>.",
+      "pl": "<color=#ebcaa2>[{0}] zyskuje</color> <color=#e30000>[{1}]</color> {2}<color=#ebcaa2>.</color>",
       "kr_sha256": "a3e9db2c21ab51e043cafc731405582e034372da88c863ba8bf60d073cad0439",
-      "en_sha256": "30419428500d8fb522e0d84661d354d7d55362bb6ac1f9f084ee91cfb84f3b93",
-      "origin": "ai"
+      "en_sha256": "30419428500d8fb522e0d84661d354d7d55362bb6ac1f9f084ee91cfb84f3b93"
     },
     "dataList[id=805004_egoawakendongrang_failure_2_1].content": {
-      "pl": "<color=#ebcaa2>[{0}] traci</color> <color=#e30000>{1} PŻ</color> i <color=#fe4b48>{2} Poczytalności</color>",
+      "pl": "<color=#ebcaa2>[{0}]:</color> <color=#e30000>HP -{1}</color>, <color=#fe4b48>Poczytalność -{2}</color>",
       "kr_sha256": "081f37dd9dc70dca9b97679958a656beaa5834037ae94e18a1a3991ae7e5e692",
-      "en_sha256": "64d3bcc3d9fbc14a5ef8c2c981cc6437dc0763e44d59c176e24a679a0db67679",
-      "origin": "ai"
+      "en_sha256": "64d3bcc3d9fbc14a5ef8c2c981cc6437dc0763e44d59c176e24a679a0db67679"
     },
     "dataList[id=805004_egoawakendongrang_failure_2_2].content": {
-      "pl": "<color=#ebcaa2>[{0}] zyskuje</color> {2} <color=#e30000>[{1}]</color>.",
+      "pl": "<color=#ebcaa2>[{0}] zyskuje</color> <color=#e30000>[{1}]</color> {2}<color=#ebcaa2>.</color>",
       "kr_sha256": "a3e9db2c21ab51e043cafc731405582e034372da88c863ba8bf60d073cad0439",
-      "en_sha256": "30419428500d8fb522e0d84661d354d7d55362bb6ac1f9f084ee91cfb84f3b93",
-      "origin": "ai"
+      "en_sha256": "30419428500d8fb522e0d84661d354d7d55362bb6ac1f9f084ee91cfb84f3b93"
     },
     "dataList[id=805004_egoawakendongrang_success_2_1].content": {
-      "pl": "<color=#ebcaa2>[{0}] zyskuje</color> {2} <color=#e30000>[{1}]</color>.",
+      "pl": "<color=#ebcaa2>[{0}] zyskuje</color> <color=#e30000>[{1}]</color> {2}<color=#ebcaa2>.</color>",
       "kr_sha256": "a3e9db2c21ab51e043cafc731405582e034372da88c863ba8bf60d073cad0439",
-      "en_sha256": "30419428500d8fb522e0d84661d354d7d55362bb6ac1f9f084ee91cfb84f3b93",
-      "origin": "ai"
+      "en_sha256": "30419428500d8fb522e0d84661d354d7d55362bb6ac1f9f084ee91cfb84f3b93"
     },
     "dataList[id=805004_egoawakendongrang_success_2_2].content": {
-      "pl": "<color=#ebcaa2>Wszyscy sojusznicy zyskują</color> {1} <color=#e30000>[{0}]</color>",
+      "pl": "<color=#ebcaa2>Wszyscy sojusznicy zyskują</color> <color=#e30000>[{0}]</color> {1}<color=#ebcaa2>.</color>",
       "kr_sha256": "e3f1557d85c430fbcf639267753f1167f831d3bc1f97f888648ce9f993db6d60",
-      "en_sha256": "f8160cc7ba73cceedb3d8237346ee5568a68839c29358ed91a86dcb4da8f0af1",
-      "origin": "ai"
+      "en_sha256": "f8160cc7ba73cceedb3d8237346ee5568a68839c29358ed91a86dcb4da8f0af1"
     },
     "dataList[id=805004_egoawakendongrang_success_2_3].content": {
-      "pl": "<color=#ebcaa2>[{0}] zyskuje</color> {2} <color=#e30000>[{1}]</color>.",
+      "pl": "<color=#ebcaa2>[{0}] zyskuje</color> <color=#e30000>[{1}]</color> {2}<color=#ebcaa2>.</color>",
       "kr_sha256": "a3e9db2c21ab51e043cafc731405582e034372da88c863ba8bf60d073cad0439",
-      "en_sha256": "30419428500d8fb522e0d84661d354d7d55362bb6ac1f9f084ee91cfb84f3b93",
-      "origin": "ai"
+      "en_sha256": "30419428500d8fb522e0d84661d354d7d55362bb6ac1f9f084ee91cfb84f3b93"
     },
     "dataList[id=805006_egoawakendongrang_failure_3_1].content": {
-      "pl": "Powstrzymano Dongranga",
+      "pl": "Dongrangowi zastąpiono drogę",
       "kr_sha256": "dd9b04331269e8ab9823951f02d39b506173878aface00a80d35391b24a115b2",
-      "en_sha256": "6d163342e7fe47fb1f74d3a6d813179c68a045959b2d5a64af33ab4a6957d3a1",
-      "origin": "ai"
+      "en_sha256": "6d163342e7fe47fb1f74d3a6d813179c68a045959b2d5a64af33ab4a6957d3a1"
     },
     "dataList[id=805006_egoawakendongrang_success_3_1].content": {
-      "pl": "Powstrzymano Dongranga",
+      "pl": "Dongrangowi zastąpiono drogę",
       "kr_sha256": "dd9b04331269e8ab9823951f02d39b506173878aface00a80d35391b24a115b2",
-      "en_sha256": "6d163342e7fe47fb1f74d3a6d813179c68a045959b2d5a64af33ab4a6957d3a1",
-      "origin": "ai"
+      "en_sha256": "6d163342e7fe47fb1f74d3a6d813179c68a045959b2d5a64af33ab4a6957d3a1"
     },
     "dataList[id=805801_failure_1_1].content": {
-      "pl": "<color=#ebcaa2>[{0}] zyskuje</color> {2} <color=#e30000>[{1}]</color>.",
+      "pl": "<color=#ebcaa2>[{0}] zyskuje</color> <color=#e30000>[{1}]</color> {2}<color=#ebcaa2>.</color>",
       "kr_sha256": "a3e9db2c21ab51e043cafc731405582e034372da88c863ba8bf60d073cad0439",
-      "en_sha256": "30419428500d8fb522e0d84661d354d7d55362bb6ac1f9f084ee91cfb84f3b93",
-      "origin": "ai"
+      "en_sha256": "30419428500d8fb522e0d84661d354d7d55362bb6ac1f9f084ee91cfb84f3b93"
     },
     "dataList[id=805801_failure_1_2].content": {
-      "pl": "<color=#ebcaa2>[{0}] zyskuje</color> {2} <color=#e30000>[{1}]</color>.",
+      "pl": "<color=#ebcaa2>[{0}] zyskuje</color> <color=#e30000>[{1}]</color> {2}<color=#ebcaa2>.</color>",
       "kr_sha256": "a3e9db2c21ab51e043cafc731405582e034372da88c863ba8bf60d073cad0439",
-      "en_sha256": "30419428500d8fb522e0d84661d354d7d55362bb6ac1f9f084ee91cfb84f3b93",
-      "origin": "ai"
+      "en_sha256": "30419428500d8fb522e0d84661d354d7d55362bb6ac1f9f084ee91cfb84f3b93"
     },
     "dataList[id=805801_success_1_1].content": {
-      "pl": "<color=#ebcaa2>[{0}]</color> <color=#e30000>traci {1} PŻ.</color>",
+      "pl": "<color=#ebcaa2>[{0}]:</color> <color=#e30000>HP -{1}</color>",
       "kr_sha256": "9fdb100fc5bc9f1370dc2f059110ca03b57b2c23ecee15c9f4ad5e681339f82c",
-      "en_sha256": "94b795682ae577d78567cd28cf433dbf85c684ca84702a8cb290caab65010a85",
-      "origin": "ai"
+      "en_sha256": "94b795682ae577d78567cd28cf433dbf85c684ca84702a8cb290caab65010a85"
     },
     "dataList[id=805901_failure_1_1].content": {
-      "pl": "<color=#ebcaa2>[{0}]</color> <color=#e30000>traci {1} PŻ.</color>",
+      "pl": "<color=#ebcaa2>[{0}]:</color> <color=#e30000>HP -{1}</color>",
       "kr_sha256": "348894b45e38c49b3ef308d4acdb84fe238fb38681d181e1bbf0d2c4ad3e9f6c",
-      "en_sha256": "94b795682ae577d78567cd28cf433dbf85c684ca84702a8cb290caab65010a85",
-      "origin": "ai"
+      "en_sha256": "94b795682ae577d78567cd28cf433dbf85c684ca84702a8cb290caab65010a85"
     },
     "dataList[id=805901_success_1_1].content": {
-      "pl": "<color=#ebcaa2>[{0}]</color> <color=#e30000>traci {1} PŻ.</color>",
+      "pl": "<color=#ebcaa2>[{0}]:</color> <color=#e30000>HP -{1}</color>",
       "kr_sha256": "348894b45e38c49b3ef308d4acdb84fe238fb38681d181e1bbf0d2c4ad3e9f6c",
-      "en_sha256": "94b795682ae577d78567cd28cf433dbf85c684ca84702a8cb290caab65010a85",
-      "origin": "ai"
+      "en_sha256": "94b795682ae577d78567cd28cf433dbf85c684ca84702a8cb290caab65010a85"
     },
     "dataList[id=805901_success_1_2].content": {
-      "pl": "<color=#ebcaa2>[{0}] zyskuje</color> {2} <color=#e30000>[{1}]</color>.",
+      "pl": "<color=#ebcaa2>[{0}]:</color> <color=#e30000>[{1}]</color> {2}<color=#ebcaa2> (nałożono)</color>",
       "kr_sha256": "d66dec04aa21d91975f4392c402fa0359db211334226662eed3dd1ccf57acacc",
-      "en_sha256": "30419428500d8fb522e0d84661d354d7d55362bb6ac1f9f084ee91cfb84f3b93",
-      "origin": "ai"
+      "en_sha256": "30419428500d8fb522e0d84661d354d7d55362bb6ac1f9f084ee91cfb84f3b93"
     },
     "dataList[id=851001_cryingtoad_failure_1_1].content": {
-      "pl": "<color=#ebcaa2>[{0}]</color> <color=#fe4b48>traci {1} Poczytalności.</color>",
+      "pl": "<color=#ebcaa2>[{0}]:</color> <color=#fe4b48>Poczytalność -{1}</color>",
       "kr_sha256": "a9ac5c545f87b1d8d139a9ce71d0765a83ff2f768155c65db871f7076fece68c",
-      "en_sha256": "423bdb8df70557a2048b616aa195c4fed656688aabfd6e58bafc2a162d62ce63",
-      "origin": "ai"
+      "en_sha256": "423bdb8df70557a2048b616aa195c4fed656688aabfd6e58bafc2a162d62ce63"
     },
     "dataList[id=851001_cryingtoad_success_1_1].content": {
-      "pl": "<color=#ebcaa2>[{0}] wpada w Przełamanie!</color>",
+      "pl": "<color=#ebcaa2>[{0}] wpada w stan przełamania</color>",
       "kr_sha256": "a34a87d1f0f8ecb707ab94a672aaa76eaa9d4242dfed5c7a3c508d827bc2d43a",
-      "en_sha256": "ee983739fb8dcff548969248d6aac7af8215a47b3c8fd831476b8ebc7cd500cc",
-      "origin": "ai"
+      "en_sha256": "ee983739fb8dcff548969248d6aac7af8215a47b3c8fd831476b8ebc7cd500cc"
     },
     "dataList[id=851001_cryingtoad_success_1_2].content": {
-      "pl": "<color=#ebcaa2>[{0}]</color> <color=#80c9ff>odzyskuje {1} Poczytalności.</color>",
+      "pl": "<color=#ebcaa2>[{0}]:</color> <color=#80c9ff>Poczytalność +{1}</color>",
       "kr_sha256": "34501b0708eab54c8d264b0d44fd27424234d5e6a1ba0e92c70c60e8396d2fcc",
-      "en_sha256": "6488b1ed0393feb31eca2d8a063a25fce4fbe44aea104c4e4a57186062a901e9",
-      "origin": "ai"
+      "en_sha256": "6488b1ed0393feb31eca2d8a063a25fce4fbe44aea104c4e4a57186062a901e9"
     },
     "dataList[id=851901_kqe_failure_1_1].content": {
-      "pl": "<color=#ebcaa2>[{0}]</color> <color=#ebcaa2>zyskuje</color> %{2} [{1}] i {4} [{3}]/%.",
+      "pl": "<color=#ebcaa2>[{0}] zyskuje</color> %[{1}] {2}, [{3}] {4}/%<color=#ebcaa2>.</color>",
       "kr_sha256": "190e97fbcd1e9fc24df2596e277536ac46298df351958963bb694828445200f7",
-      "en_sha256": "07af8b5d4cb1a7b49dac917f7197507eef77bf70be8818a09c50fea0884f9bde",
-      "origin": "ai"
+      "en_sha256": "07af8b5d4cb1a7b49dac917f7197507eef77bf70be8818a09c50fea0884f9bde"
     },
     "dataList[id=851901_kqe_failure_1_2].content": {
-      "pl": "<color=#ebcaa2>[{0}]</color> <color=#ebcaa2>zyskuje</color> %{2} [{1}]/%.",
+      "pl": "<color=#ebcaa2>[{0}] zyskuje</color> %[{1}] {2}/%<color=#ebcaa2>.</color>",
       "kr_sha256": "644d8ded932b77589013538b85d92b1925cf238f516c291a40d9b9991f811f1c",
-      "en_sha256": "3aadca66b562b5bf08af6b1b33b7376f8351db55b4c8ed8618333e8f81109065",
-      "origin": "ai"
+      "en_sha256": "3aadca66b562b5bf08af6b1b33b7376f8351db55b4c8ed8618333e8f81109065"
     },
     "dataList[id=851901_kqe_success_1_1].content": {
-      "pl": "<color=#ebcaa2>[{0}]</color> <color=#ebcaa2>zużywa wszystkie</color> [{1}].",
+      "pl": "<color=#ebcaa2>[{0}]:</color> [{1}] <color=#ebcaa2>(zużyto w całości)</color>",
       "kr_sha256": "57c3721dbc8aa219858050f02fa58b6dd278765aa8aa73b9f06a161bbc908760",
-      "en_sha256": "ac2fa7c33d9ca0204ad3dc82f690891edba0c9a541652670b235a2048d195db0",
-      "origin": "ai"
+      "en_sha256": "ac2fa7c33d9ca0204ad3dc82f690891edba0c9a541652670b235a2048d195db0"
     },
     "dataList[id=851901_kqe_success_1_2].content": {
-      "pl": "<color=#ebcaa2>[{0}] wpada w Przełamanie!</color>",
+      "pl": "<color=#ebcaa2>[{0}] wpada w stan przełamania</color>",
       "kr_sha256": "a34a87d1f0f8ecb707ab94a672aaa76eaa9d4242dfed5c7a3c508d827bc2d43a",
-      "en_sha256": "ee983739fb8dcff548969248d6aac7af8215a47b3c8fd831476b8ebc7cd500cc",
-      "origin": "ai"
+      "en_sha256": "ee983739fb8dcff548969248d6aac7af8215a47b3c8fd831476b8ebc7cd500cc"
     },
     "dataList[id=851901_kqe_success_1_3].content": {
-      "pl": "<color=#ebcaa2>[{0}]</color> <color=#ebcaa2>zyskuje</color> %{2} [{1}]/%.",
+      "pl": "<color=#ebcaa2>[{0}] zyskuje</color> %[{1}] {2}/%<color=#ebcaa2>.</color>",
       "kr_sha256": "644d8ded932b77589013538b85d92b1925cf238f516c291a40d9b9991f811f1c",
-      "en_sha256": "3aadca66b562b5bf08af6b1b33b7376f8351db55b4c8ed8618333e8f81109065",
-      "origin": "ai"
+      "en_sha256": "3aadca66b562b5bf08af6b1b33b7376f8351db55b4c8ed8618333e8f81109065"
     },
     "dataList[id=852701_statue_failure_1_1].content": {
-      "pl": "<color=#ebcaa2>Karma [{0}] została odpokutowana.</color>",
+      "pl": "<color=#ebcaa2>[{0}]: karma usunięta</color>",
       "kr_sha256": "400131cbe5976f9383bc677953dc5382e3e0c1f9a2a414f71943406a2df4b50a",
-      "en_sha256": "32b5ec7c2a476c98f1ecb12ffb14db06679b2596d40bc62a7480251f1174232e",
-      "origin": "ai"
+      "en_sha256": "32b5ec7c2a476c98f1ecb12ffb14db06679b2596d40bc62a7480251f1174232e"
     },
     "dataList[id=852701_statue_failure_1_2].content": {
-      "pl": "Karma losowo uderza w każdego Grzesznika!",
+      "pl": "Karma spada losowo na wszystkie Tożsamości",
       "kr_sha256": "8a3559a71cc6b850abcd00f423e9e87a0a5ea42743ed75f9cec0dc99609653d3",
-      "en_sha256": "4098373303c791c0b51e3b19536ac903fc3a4c120990dea9cbf1bd5b8481e4ad",
-      "origin": "ai"
+      "en_sha256": "4098373303c791c0b51e3b19536ac903fc3a4c120990dea9cbf1bd5b8481e4ad"
     },
     "dataList[id=852701_statue_failure_1_3].content": {
-      "pl": "<color=#ebcaa2>[{0}] wpada w Przełamanie!</color>",
+      "pl": "<color=#ebcaa2>[{0}] wpada w stan przełamania</color>",
       "kr_sha256": "a34a87d1f0f8ecb707ab94a672aaa76eaa9d4242dfed5c7a3c508d827bc2d43a",
-      "en_sha256": "ee983739fb8dcff548969248d6aac7af8215a47b3c8fd831476b8ebc7cd500cc",
-      "origin": "ai"
+      "en_sha256": "ee983739fb8dcff548969248d6aac7af8215a47b3c8fd831476b8ebc7cd500cc"
     },
     "dataList[id=852701_statue_success_1_1].content": {
-      "pl": "<color=#ebcaa2>[{0}] wpada w Przełamanie!</color>",
+      "pl": "<color=#ebcaa2>[{0}] wpada w stan przełamania</color>",
       "kr_sha256": "a34a87d1f0f8ecb707ab94a672aaa76eaa9d4242dfed5c7a3c508d827bc2d43a",
-      "en_sha256": "ee983739fb8dcff548969248d6aac7af8215a47b3c8fd831476b8ebc7cd500cc",
-      "origin": "ai"
+      "en_sha256": "ee983739fb8dcff548969248d6aac7af8215a47b3c8fd831476b8ebc7cd500cc"
     },
     "dataList[id=acquire_ego_gift].content": {
-      "pl": "<color=#ebcaa2>Zdobyto E.G.O Gift!</color>",
+      "pl": "<color=#ebcaa2>Otrzymujesz E.G.O Gift!</color>",
       "kr_sha256": "40e8df85c6eb36a6f8ac978c439df0dc565a2ae8f56fab66664ee90216aa9179",
-      "en_sha256": "e642bdc43f4a2a36ca9b94fd956043c624377bb1219e7087472d674d52c8da31",
-      "origin": "ai"
+      "en_sha256": "e642bdc43f4a2a36ca9b94fd956043c624377bb1219e7087472d674d52c8da31"
     },
     "dataList[id=acquire_ego_gift_if_win].content": {
-      "pl": "<color=#ebcaa2>Wygraj bitwę, by zdobyć E.G.O Gift!</color>",
+      "pl": "<color=#ebcaa2>Po zwycięstwie w walce otrzymujesz E.G.O Gift!</color>",
       "kr_sha256": "84845b9b81ba6e6b99ddc2d0b3b1d348416570a919c173ef7afcee1a11433e15",
-      "en_sha256": "e98bea0ceb26479514dbe8aadd7e2b867d57e6a89a4f540b30d8c840e36e37df",
-      "origin": "ai"
+      "en_sha256": "e98bea0ceb26479514dbe8aadd7e2b867d57e6a89a4f540b30d8c840e36e37df"
     },
     "dataList[id=all_ally_add_buff].content": {
-      "pl": "<color=#ebcaa2>Wszyscy sojusznicy</color> <color=#ebcaa2>zyskują</color> %{1} {0}/%!",
+      "pl": "<color=#ebcaa2>Wszyscy sojusznicy zyskują</color> %{0} {1}/%<color=#ebcaa2>!</color>",
       "kr_sha256": "2b18f2a5f80b6c720645359c7634c5aecd029f4a67f0bafc08f42df32b2cbd9e",
-      "en_sha256": "d604351cb9de2c88ff48f3203051bd6efb73107314663ec344f760fd534ab879",
-      "origin": "ai"
+      "en_sha256": "d604351cb9de2c88ff48f3203051bd6efb73107314663ec344f760fd534ab879"
     },
     "dataList[id=all_ally_add_buff_during_next_n_battle].content": {
-      "pl": "<color=#ebcaa2>Wszyscy sojusznicy</color> <color=#ebcaa2>zyskują</color> %{2} {1}/% przez następne {0} bitwy.",
+      "pl": "<color=#ebcaa2>Wszyscy sojusznicy zyskują</color> %{1} {2} na kolejne walki (liczba: {0})/%<color=#ebcaa2>.</color>",
       "kr_sha256": "ff0196715685c222524d8a89f4e7412c4d376b4cb2f1c96de98e214e8cf372c7",
-      "en_sha256": "046b9b2b585ee0350a9c227f7bec5fb26ce46f9a71dc98c5c8af961972ed1652",
-      "origin": "ai"
+      "en_sha256": "046b9b2b585ee0350a9c227f7bec5fb26ce46f9a71dc98c5c8af961972ed1652"
     },
     "dataList[id=all_ally_hp_decrease].content": {
-      "pl": "<color=#ebcaa2>Wszyscy sojusznicy</color> <color=#e30000>tracą {0} PŻ.</color>",
+      "pl": "<color=#ebcaa2>Wszyscy sojusznicy:</color> <color=#e30000>HP -{0}</color>",
       "kr_sha256": "6eb8f707143a32a44f59714c7e1ca9c9fc568507cc0fcacbe68f511f756b67ef",
-      "en_sha256": "48c9afcc40998bf32662b23f98e56958088a457672c12fe228392e4dc0509c2e",
-      "origin": "ai"
+      "en_sha256": "48c9afcc40998bf32662b23f98e56958088a457672c12fe228392e4dc0509c2e"
     },
     "dataList[id=all_ally_hp_increase].content": {
-      "pl": "<color=#ebcaa2>Wszyscy sojusznicy</color> <color=#e30000>odzyskują {0} PŻ.</color>",
+      "pl": "<color=#ebcaa2>Wszyscy sojusznicy:</color> <color=#e30000>HP +{0}</color>",
       "kr_sha256": "d4fc138d05413f49f535294366c9171e5a6b2236987ca37b96b36e606e8a866c",
-      "en_sha256": "57e799d6fdb681fde37ca9ab54d6a3f4360bfce7aecfdda787339a811a164982",
-      "origin": "ai"
+      "en_sha256": "57e799d6fdb681fde37ca9ab54d6a3f4360bfce7aecfdda787339a811a164982"
     },
     "dataList[id=all_ally_hp_mp_decrease].content": {
-      "pl": "<color=#ebcaa2>Wszyscy sojusznicy</color> <color=#e30000>tracą {0} PŻ<color=#ebcaa2> oraz <color=#fe4b48>Poczytalności.</color>",
+      "pl": "<color=#ebcaa2>Sojusznicy:</color> <color=#e30000>HP</color><color=#ebcaa2>,</color> <color=#fe4b48>Poczytalność -{0}</color>",
       "kr_sha256": "dd2f1982c83c66dfbe37081803de5f180bbab0ab51f23d3256f5acbaec453a4e",
-      "en_sha256": "e4e3bc7667855f163b449d4d51bfe58952cdea837d20161a69ead8d34bd600b2",
-      "origin": "ai"
+      "en_sha256": "e4e3bc7667855f163b449d4d51bfe58952cdea837d20161a69ead8d34bd600b2"
     },
     "dataList[id=all_ally_mp_decrease].content": {
-      "pl": "<color=#ebcaa2>Wszyscy sojusznicy</color> <color=#fe4b48>tracą {0} Poczytalności.</color>",
+      "pl": "<color=#ebcaa2>Wszyscy sojusznicy:</color> <color=#fe4b48>Poczytalność -{0}</color>",
       "kr_sha256": "87ec3197e757970b4cbbc3a22af017b9e8d9c71cd43a88eab074c6bde02dcc40",
-      "en_sha256": "ab9fb33fa3cb542eb8f92d8c363a94ed24a1b3ce859c6b80e76993d209d9b7cb",
-      "origin": "ai"
+      "en_sha256": "ab9fb33fa3cb542eb8f92d8c363a94ed24a1b3ce859c6b80e76993d209d9b7cb"
     },
     "dataList[id=all_ally_mp_increase].content": {
-      "pl": "<color=#ebcaa2>Wszyscy sojusznicy</color> <color=#80c9ff>odzyskują {0} Poczytalności.</color>",
+      "pl": "<color=#ebcaa2>Wszyscy sojusznicy:</color> <color=#80c9ff>Poczytalność +{0}</color>",
       "kr_sha256": "dab7331cad6a8d12badb8050e215d9edf07db211509c3c733ad62b560af6616e",
-      "en_sha256": "c0be83c425e4a244b2ce09da575430608e8ffb07049475cbf2a63836783da02d",
-      "origin": "ai"
+      "en_sha256": "c0be83c425e4a244b2ce09da575430608e8ffb07049475cbf2a63836783da02d"
     },
     "dataList[id=all_enemy_apply_buff].content": {
-      "pl": "%{1} {0}/% <color=#ebcaa2>nałożone</color> <color=#ebcaa2>na wszystkich wrogów!</color>",
+      "pl": "<color=#ebcaa2>Wszyscy wrogowie otrzymują</color> %{0} {1}/%<color=#ebcaa2>!</color>",
       "kr_sha256": "319a6ea82be198a38023718edd618b2bf2d0c0d50801194c628c52505aba76f5",
-      "en_sha256": "181632ff9d6ffbe46197937d4448561bbb03427cc5769e64e66477a50393fde5",
-      "origin": "ai"
+      "en_sha256": "181632ff9d6ffbe46197937d4448561bbb03427cc5769e64e66477a50393fde5"
     },
     "dataList[id=ally_not_own_skill_attribute_hp_decrease].content": {
-      "pl": "<color=#ebcaa2>Tożsamości bez</color> %Umiejętności ataku o Atrybucie {0}/% <color=#ebcaa2>otrzymują</color> <color=#e30000>{1} obrażeń PŻ.</color>",
+      "pl": "<color=#ebcaa2>Tożsamości bez</color> %ataku typu {0}/%<color=#ebcaa2>:</color> <color=#e30000>HP -{1}</color>",
       "kr_sha256": "01d84d3aeee7d8813e7ffc98ff7fbd36b62ca651e1eea14e68d3cf7c9995a17f",
-      "en_sha256": "57f9737e192d7ff5e8be6a715c041c094df7d73b7fe95848540e63c6bc9ecea9",
-      "origin": "ai"
+      "en_sha256": "57f9737e192d7ff5e8be6a715c041c094df7d73b7fe95848540e63c6bc9ecea9"
     },
     "dataList[id=ally_not_own_skill_attribute_hp_increase].content": {
-      "pl": "<color=#ebcaa2>Tożsamości bez</color> %Umiejętności ataku o Atrybucie {0}/% <color=#ebcaa2>odzyskują</color> <color=#00ff9c>{1} PŻ.</color>",
+      "pl": "<color=#ebcaa2>Tożsamości bez</color> %ataku typu {0}/%<color=#ebcaa2>:</color> <color=#00ff9c>HP +{1}</color>",
       "kr_sha256": "448007f4676a6ef97c4951c10ec84254eb83ad86940aa4f9573f8adbfa002e47",
-      "en_sha256": "f4ca3d00affe69670cf9fe8f3f0d652c42094a45a106a0dd3fa080f0511d03a6",
-      "origin": "ai"
+      "en_sha256": "f4ca3d00affe69670cf9fe8f3f0d652c42094a45a106a0dd3fa080f0511d03a6"
     },
     "dataList[id=ally_not_own_skill_attribute_mp_decrease].content": {
-      "pl": "<color=#ebcaa2>Tożsamości bez</color> %Umiejętności ataku o Atrybucie {0}/% <color=#ebcaa2>otrzymują</color> <color=#fe4b48>{1} obrażeń Poczytalności.</color>",
+      "pl": "<color=#ebcaa2>Tożsamości bez</color> %ataku typu {0}/%<color=#ebcaa2>:</color> <color=#fe4b48>Poczytalność -{1}</color>",
       "kr_sha256": "12c01ff85803dafb9c3ea2789865977a8b45afe28d4d1830e68bcbe1aa58d922",
-      "en_sha256": "afdefd0a65768a6ec651e4122901e7a25b78c8ef316016497959d151ccc79d41",
-      "origin": "ai"
+      "en_sha256": "afdefd0a65768a6ec651e4122901e7a25b78c8ef316016497959d151ccc79d41"
     },
     "dataList[id=ally_not_own_skill_attribute_mp_increase].content": {
-      "pl": "<color=#ebcaa2>Tożsamości bez</color> %Umiejętności ataku o Atrybucie {0}/% <color=#ebcaa2>odzyskują</color> <color=#80c9ff>{1} Poczytalności.</color>",
+      "pl": "<color=#ebcaa2>Tożsamości bez</color> %ataku typu {0}/%<color=#ebcaa2>:</color> <color=#80c9ff>Poczytalność +{1}</color>",
       "kr_sha256": "9e9b6db4f00527249596f2f5332ec3cf37811cbf3ead85002f00f8839b0a786e",
-      "en_sha256": "448fd07bdd4f5601da244a4b6b800943eee07e9decb7c1b9abc7edf2c78950e9",
-      "origin": "ai"
+      "en_sha256": "448fd07bdd4f5601da244a4b6b800943eee07e9decb7c1b9abc7edf2c78950e9"
     },
     "dataList[id=ally_own_skill_attribute_hp_decrease].content": {
-      "pl": "<color=#ebcaa2>Tożsamości z</color> %Umiejętnością ataku o Atrybucie {0}/% <color=#ebcaa2>otrzymują</color> <color=#e30000>{1} obrażeń PŻ.</color>",
+      "pl": "<color=#ebcaa2>Tożsamości z</color> %atakiem typu {0}/%<color=#ebcaa2>:</color> <color=#e30000>HP -{1}</color>",
       "kr_sha256": "6232b3373c6401a7419bfeb7e9d3d0d98fb495b20e30da9e038e8b8cdea79eb4",
-      "en_sha256": "11d729acbf967cef41a420638240966d7ed29a3c83715cafec63f28f92bc841c",
-      "origin": "ai"
+      "en_sha256": "11d729acbf967cef41a420638240966d7ed29a3c83715cafec63f28f92bc841c"
     },
     "dataList[id=ally_own_skill_attribute_hp_increase].content": {
-      "pl": "<color=#ebcaa2>Tożsamości z</color> %Umiejętnością ataku o Atrybucie {0}/% <color=#ebcaa2>odzyskują</color> <color=#00ff9c>{1} PŻ.</color>",
+      "pl": "<color=#ebcaa2>Tożsamości z</color> %atakiem typu {0}/%<color=#ebcaa2>:</color> <color=#00ff9c>HP +{1}</color>",
       "kr_sha256": "b6d388a4b8a5d7320650d05a3efe516c2179995eeb9e1ab28f3a9ec41d24b922",
-      "en_sha256": "c3d41d9c95bce99095d6d02973312200b189c4c6b9a430ae87b9128b6d8b8524",
-      "origin": "ai"
+      "en_sha256": "c3d41d9c95bce99095d6d02973312200b189c4c6b9a430ae87b9128b6d8b8524"
     },
     "dataList[id=ally_own_skill_attribute_mp_decrease].content": {
-      "pl": "<color=#ebcaa2>Tożsamości z</color> %Umiejętnością ataku o Atrybucie {0}/% <color=#ebcaa2>otrzymują</color> <color=#fe4b48>{1} obrażeń Poczytalności.</color>",
+      "pl": "<color=#ebcaa2>Tożsamości z</color> %atakiem typu {0}/%<color=#ebcaa2>:</color> <color=#fe4b48>Poczytalność -{1}</color>",
       "kr_sha256": "41377377ee11b171d37fd0cd45e62bbb60398c64e2a4f7c43f58e4467ae93690",
-      "en_sha256": "56db0e5019170c6edb19c71d670b17a8e6197e3385583fb1eee92d62b870e480",
-      "origin": "ai"
+      "en_sha256": "56db0e5019170c6edb19c71d670b17a8e6197e3385583fb1eee92d62b870e480"
     },
     "dataList[id=ally_own_skill_attribute_mp_increase].content": {
-      "pl": "<color=#ebcaa2>Tożsamości z</color> %Umiejętnością ataku o Atrybucie {0}/% <color=#ebcaa2>odzyskują</color> <color=#80c9ff>{1} Poczytalności.</color>",
+      "pl": "<color=#ebcaa2>Tożsamości z</color> %atakiem typu {0}/%<color=#ebcaa2>:</color> <color=#80c9ff>Poczytalność +{1}</color>",
       "kr_sha256": "5931a698c368c0b1b9c58445739c8f7f02ec754f70c16c294184eb96d3e18d64",
-      "en_sha256": "74a45dbc965f5eddc3e191b0389547ef69b7fecb2e644737085110ffc258b510",
-      "origin": "ai"
+      "en_sha256": "74a45dbc965f5eddc3e191b0389547ef69b7fecb2e644737085110ffc258b510"
     },
     "dataList[id=battle_occurrence].content": {
-      "pl": "<color=#ebcaa2>Spotkanie bojowe!</color>",
+      "pl": "<color=#ebcaa2>Walka!</color>",
       "kr_sha256": "cb6f4e47d4e5ffe7e137ee22589ca3abce3ea6ef3f6e40888b34ec6644cfd63a",
-      "en_sha256": "29ea351f49aa9fba420cf63c3cfd4392232b483074d8b2d498352252863718f8",
-      "origin": "ai"
+      "en_sha256": "29ea351f49aa9fba420cf63c3cfd4392232b483074d8b2d498352252863718f8"
     },
     "dataList[id=character_apply_buff_during_next_n_battle].content": {
-      "pl": "<color=#ebcaa2>[{0}] zyskuje</color> %{3} {2}/% <color=#ebcaa2>przez następne {1} bitwy.</color>",
+      "pl": "<color=#ebcaa2>[{0}] zyskuje</color> %{2} {3} na kolejne walki (liczba: {1})/%<color=#ebcaa2>.</color>",
       "kr_sha256": "4ce74fbf7ed75f531bab06737daf55214c692aaa945815ee72d51fc664666851",
-      "en_sha256": "84a9b8d018c2f204a2d919d9dec220f562f2476cbb3738843737da3a3d4f3522",
-      "origin": "ai"
+      "en_sha256": "84a9b8d018c2f204a2d919d9dec220f562f2476cbb3738843737da3a3d4f3522"
     },
     "dataList[id=chracter_hp_decrease].content": {
-      "pl": "<color=#ebcaa2>[{0}]</color> <color=#e30000>traci {1} PŻ.</color>",
+      "pl": "<color=#ebcaa2>[{0}]:</color> <color=#e30000>HP -{1}</color>",
       "kr_sha256": "348894b45e38c49b3ef308d4acdb84fe238fb38681d181e1bbf0d2c4ad3e9f6c",
-      "en_sha256": "94b795682ae577d78567cd28cf433dbf85c684ca84702a8cb290caab65010a85",
-      "origin": "ai"
+      "en_sha256": "94b795682ae577d78567cd28cf433dbf85c684ca84702a8cb290caab65010a85"
     },
     "dataList[id=chracter_hp_increase].content": {
-      "pl": "<color=#ebcaa2>[{0}]</color> <color=#00ff9c>odzyskuje {1} PŻ.</color>",
+      "pl": "<color=#ebcaa2>[{0}]:</color> <color=#00ff9c>HP +{1}</color>",
       "kr_sha256": "ebbd97c18639ee05eaefc7f4a93e178d6b5b5456c20be1f29da48f133488b114",
-      "en_sha256": "109e60bccbfef71807cdb830d361aee6d41a52472b3f0bf67e983f24f571fa49",
-      "origin": "ai"
+      "en_sha256": "109e60bccbfef71807cdb830d361aee6d41a52472b3f0bf67e983f24f571fa49"
     },
     "dataList[id=chracter_hp_mp_decrease].content": {
-      "pl": "<color=#ebcaa2>[{0}]</color> <color=#e30000>traci {1} PŻ<color=#ebcaa2> oraz <color=#fe4b48>Poczytalności.</color>",
+      "pl": "<color=#ebcaa2>[{0}]:</color> <color=#e30000>HP</color><color=#ebcaa2>,</color> <color=#fe4b48>Poczytalność -{1}</color>",
       "kr_sha256": "143c14303d61c99d543b6afe367f1cda5a47c62f20a4181f732db60f49ae7fd4",
-      "en_sha256": "d4d9660d892bf9976d920f730e48e4b6ac4d6c658b30bfd28f894835677dee53",
-      "origin": "ai"
+      "en_sha256": "d4d9660d892bf9976d920f730e48e4b6ac4d6c658b30bfd28f894835677dee53"
     },
     "dataList[id=chracter_mp_decrease].content": {
-      "pl": "<color=#ebcaa2>[{0}]</color> <color=#fe4b48>traci {1} Poczytalności.</color>",
+      "pl": "<color=#ebcaa2>[{0}]:</color> <color=#fe4b48>Poczytalność -{1}</color>",
       "kr_sha256": "a9ac5c545f87b1d8d139a9ce71d0765a83ff2f768155c65db871f7076fece68c",
-      "en_sha256": "423bdb8df70557a2048b616aa195c4fed656688aabfd6e58bafc2a162d62ce63",
-      "origin": "ai"
+      "en_sha256": "423bdb8df70557a2048b616aa195c4fed656688aabfd6e58bafc2a162d62ce63"
     },
     "dataList[id=chracter_mp_increase].content": {
-      "pl": "<color=#ebcaa2>[{0}]</color> <color=#80c9ff>odzyskuje {1} Poczytalności.</color>",
+      "pl": "<color=#ebcaa2>[{0}]:</color> <color=#80c9ff>Poczytalność +{1}</color>",
       "kr_sha256": "34501b0708eab54c8d264b0d44fd27424234d5e6a1ba0e92c70c60e8396d2fcc",
-      "en_sha256": "6488b1ed0393feb31eca2d8a063a25fce4fbe44aea104c4e4a57186062a901e9",
-      "origin": "ai"
+      "en_sha256": "6488b1ed0393feb31eca2d8a063a25fce4fbe44aea104c4e4a57186062a901e9"
     },
     "dataList[id=disappear_ego_gift].content": {
-      "pl": "<color=#ebcaa2>E.G.O Gift ‘{0}’</color> <color=#e30000>wygasł.</color>",
+      "pl": "<color=#ebcaa2>E.G.O Gift {0}</color> <color=#e30000>znika</color>",
       "kr_sha256": "776e6cf03f94d80dff0f565eeff98276a49ecfa6521b95c049f1cee7e53e2c35",
-      "en_sha256": "a928a1fc1e1e71155ed3e49b3c2f87a283826fa2435416e5485ce154686f1365",
-      "origin": "ai"
+      "en_sha256": "a928a1fc1e1e71155ed3e49b3c2f87a283826fa2435416e5485ce154686f1365"
     },
     "dataList[id=enemy_wave_decrease].content": {
-      "pl": "<color=#ebcaa2>Fale wrogów zmniejszone o {0}!</color>",
+      "pl": "<color=#ebcaa2>Liczba fal wroga spada o {0}!</color>",
       "kr_sha256": "d9b788e0631fb32caf00e3fa5b6ecedb313403777b2d3a003bcda1d58fdf81ce",
-      "en_sha256": "fe2bb40762c4ebf6737c57114c000482150c66084a30e99f1fac22d47312ce8b",
-      "origin": "ai"
+      "en_sha256": "fe2bb40762c4ebf6737c57114c000482150c66084a30e99f1fac22d47312ce8b"
     },
     "dataList[id=nothing_happend].content": {
-      "pl": "<color=#ebcaa2>Nic się nie stało.</color>",
+      "pl": "<color=#ebcaa2>Nic się nie wydarzyło.</color>",
       "kr_sha256": "037eb79711719b334e4ea0431bb7f24c77b15f65bdff4e9a39a6cb48cdcbac76",
-      "en_sha256": "7d9b4cc39367818299c67645e66f04d2e3ea34832b89cbb1e1a84fb8d5310506",
-      "origin": "ai"
+      "en_sha256": "7d9b4cc39367818299c67645e66f04d2e3ea34832b89cbb1e1a84fb8d5310506"
     },
     "dataList[id=unlock_hidden_node].content": {
-      "pl": "<color=#ebcaa2>Nowa ścieżka na mapie!</color>",
+      "pl": "<color=#ebcaa2>Na mapie pojawiła się nowa ścieżka!</color>",
       "kr_sha256": "d01c5102ff742f619cc54e746b63060009f289de67d76d22baa71836a9955119",
-      "en_sha256": "aa489674cb00a54e3d59970561789b126283a91c3abc321173febe7bdcee539f",
-      "origin": "ai"
+      "en_sha256": "aa489674cb00a54e3d59970561789b126283a91c3abc321173febe7bdcee539f"
     }
   }
 }

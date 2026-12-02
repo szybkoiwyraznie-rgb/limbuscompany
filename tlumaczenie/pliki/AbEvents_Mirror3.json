@@ -1,418 +1,349 @@
 {
   "entries": {
     "dataList[id=90105401].behaveDesc": {
-      "pl": "Kto odpowie na pytanie?",
+      "pl": "Kto wystąpi?",
       "kr_sha256": "fbbd6e0e194eb5fc7fd0ef5ddc8794cb2e0de58e00cde32b96cb41e2477e1969",
-      "en_sha256": "1298a1bb7ce600ddeb2c1e9481e0ba303b862634ff5a173e9abf2e73b02032db",
-      "origin": "ai"
+      "en_sha256": "1298a1bb7ce600ddeb2c1e9481e0ba303b862634ff5a173e9abf2e73b02032db"
     },
     "dataList[id=90105401].failureDesc[#0]": {
-      "pl": "Odpowiedzi zabrakło pewności. Królik, którego brałeś za kaczkę, umknął.",
+      "pl": "Zabrakło pewności. Królik, którego wzięliśmy za kaczkę, uciekł.",
       "kr_sha256": "1b111dbd25d43dff44b8e4c9b28ca72e6002ad42738c928648f2cbf6a957dd95",
-      "en_sha256": "6227902184d6817f304eb10d2fc860541a00d6bc4cfbfb1bd4d776a666941ec9",
-      "origin": "ai"
+      "en_sha256": "6227902184d6817f304eb10d2fc860541a00d6bc4cfbfb1bd4d776a666941ec9"
     },
     "dataList[id=90105401].successDesc[#0]": {
-      "pl": "To kaczka. Zmęczony, przygnębiony dziób kaczki widać tu doskonale.",
+      "pl": "To kaczka. Widać przecież dziób kaczki, która bezsilnie zwiesiła głowę.",
       "kr_sha256": "e06da2b45165e30e4405ab71255d1b8c92f27dca23630b9a5379d7e8538cd3ce",
-      "en_sha256": "046963153ceddc1b2c8402f686e0ca7b6dcb75ce11c4452d7cac56a05a348949",
-      "origin": "ai"
+      "en_sha256": "046963153ceddc1b2c8402f686e0ca7b6dcb75ce11c4452d7cac56a05a348949"
     },
     "dataList[id=90105402].behaveDesc": {
-      "pl": "Kto odpowie na pytanie?",
+      "pl": "Kto wystąpi?",
       "kr_sha256": "fbbd6e0e194eb5fc7fd0ef5ddc8794cb2e0de58e00cde32b96cb41e2477e1969",
-      "en_sha256": "1298a1bb7ce600ddeb2c1e9481e0ba303b862634ff5a173e9abf2e73b02032db",
-      "origin": "ai"
+      "en_sha256": "1298a1bb7ce600ddeb2c1e9481e0ba303b862634ff5a173e9abf2e73b02032db"
     },
     "dataList[id=90105402].failureDesc[#0]": {
-      "pl": "Odpowiedzi zabrakło pewności. Kaczka, którą brałeś za królika, umknęła.",
+      "pl": "Zabrakło pewności. Kaczka, którą wzięliśmy za królika, uciekła.",
       "kr_sha256": "7dfab87dfb67a98cc6359b6366f53db79c3b70ef92325c2a49cf27c9cbfd93c2",
-      "en_sha256": "c652ea7479eb2a1837d2a60c8bdbcdae86d39ac7e58a0620354744af6dc73635",
-      "origin": "ai"
+      "en_sha256": "c652ea7479eb2a1837d2a60c8bdbcdae86d39ac7e58a0620354744af6dc73635"
     },
     "dataList[id=90105402].successDesc[#0]": {
-      "pl": "To królik. Długie uszy niewątpliwie świadczą, że to królik.",
+      "pl": "To królik. Te długie, sterczące uszy to bez wątpienia królik.",
       "kr_sha256": "971ab3b1e9599c1c523acb11be0ef20491b55cdf3113e334ffc8357c2ed64d61",
-      "en_sha256": "6a2af8db4bc6c7099002639fc164e61cea7f3a483f635e2ae3ae1b83d4579dd6",
-      "origin": "ai"
+      "en_sha256": "6a2af8db4bc6c7099002639fc164e61cea7f3a483f635e2ae3ae1b83d4579dd6"
     },
     "dataList[id=90105801].behaveDesc": {
-      "pl": "Kto odpowie na pytanie?",
+      "pl": "Kto wystąpi?",
       "kr_sha256": "fbbd6e0e194eb5fc7fd0ef5ddc8794cb2e0de58e00cde32b96cb41e2477e1969",
-      "en_sha256": "1298a1bb7ce600ddeb2c1e9481e0ba303b862634ff5a173e9abf2e73b02032db",
-      "origin": "ai"
+      "en_sha256": "1298a1bb7ce600ddeb2c1e9481e0ba303b862634ff5a173e9abf2e73b02032db"
     },
     "dataList[id=90105801].failureDesc[#0]": {
-      "pl": "'Tak.'\n\n'Tak trudno.'\n\nRzeczy przywiązane do torów zaczynają przytakiwać.\n\n'Milczcie!'\n\n'To wy same przywiązałyście się do mnie!'\n\n'Nie, to ty mnie pociągnęłaś!'\n\nRzeczy związane i rzecz związująca wszczynają sprzeczkę.\n\nNie ma nadziei na pojednanie.",
+      "pl": "“Właśnie.”\n\n“To zbyt męczące.”\n\nUwiązane na orbitach istoty przytakują, każda innym głosem.\n\n“Zamknijcie się wszyscy!”\n\n“To wy przyleźliście i przyczepiliście się bez pytania!”\n\n“Nieprawda, to ty pierwszy nas przyciągnąłeś!”\n\nOrbity i dysk podnoszą głos.\n\nNie widać szansy na zgodę.",
       "kr_sha256": "afe5eb846f098e001a6de6aca7e76e35e4c373b5593724c3f41ddd8cec63e58c",
-      "en_sha256": "8a7262a5dab180ad9c51e22b5bdb5d82fdf03389517934e03409b382776c1b41",
-      "origin": "ai"
+      "en_sha256": "8a7262a5dab180ad9c51e22b5bdb5d82fdf03389517934e03409b382776c1b41"
     },
     "dataList[id=90105801].successDesc[#0]": {
-      "pl": "'Naprawdę?'\n\n'Co począć? Będziemy obracać się razem po torze, który ciągnie się przez tysiące lat świetlnych.'\n\n'Jeśli żal ci ich...'\n\n'A jeśli ja też jedynie kreguję po czyimś torze...'\n\n'To pewnie wszyscy jesteśmy żałosnymi rzeczami.'",
+      "pl": "“Naprawdę tak myślisz?”\n\n“Co teraz? Przecież przez tysiące lat świetlnych będziemy razem krążyć po orbicie.”\n\n“Jeśli to one są godne pożałowania…”\n\n“jeśli i ja tylko krążę po czyjejś orbicie…”\n\n“to wszyscy byliśmy godni pożałowania.”",
       "kr_sha256": "1ab0d7a83a750b49057fd4c642123f70d5a4cfe35a63e6eb3b041fd46e4765cc",
-      "en_sha256": "b2c032c1599d767b91793e8205896a607ff3011cc4ba2c6e63e5d11ff69c7634",
-      "origin": "ai"
+      "en_sha256": "b2c032c1599d767b91793e8205896a607ff3011cc4ba2c6e63e5d11ff69c7634"
     },
     "dataList[id=90105802].behaveDesc": {
-      "pl": "Kto wyjdzie pierwszy?",
+      "pl": "Kto wystąpi?",
       "kr_sha256": "fbbd6e0e194eb5fc7fd0ef5ddc8794cb2e0de58e00cde32b96cb41e2477e1969",
-      "en_sha256": "7fb1dd3ff73779a7eb0a19b13664af82085713e07267b88242b475fc548001a2",
-      "origin": "ai"
+      "en_sha256": "7fb1dd3ff73779a7eb0a19b13664af82085713e07267b88242b475fc548001a2"
     },
     "dataList[id=90105802].failureDesc[#0]": {
-      "pl": "'Czekaj... zbyt wiele hałasu... tyle gwaru...'\n\n'Wszyscy, milczcie, przestańcie przywiązywać się do mnie'\n\nLecz tory wokół istoty rosły i rosły, aż jej głos zamilkł zupełnie.",
+      "pl": "“Zaczekaj… tyle tu gadania…”\n\n“Cisza, wszyscy. Nie wiążcie się ze mną.”\n\nAle pierścieni przybywało warstwa za warstwą, aż w końcu jego głosu nie było już słychać.",
       "kr_sha256": "e652fc4fa649e226a5fd680d0b504eba4b0a7bd9a246c05e56cbb5bf87e6413a",
-      "en_sha256": "fe94d5913da7039234d6df7be4a5c325ad6f6795c4b574dbb039849d9f56a961",
-      "origin": "ai"
+      "en_sha256": "fe94d5913da7039234d6df7be4a5c325ad6f6795c4b574dbb039849d9f56a961"
     },
     "dataList[id=90105802].successDesc[#0]": {
-      "pl": "'Tak. Chciałam być lżejsza.'\n\n'Lecz spójrz na to.'\n\n'Przez te rzeczy, które same przywiązały się do mnie, wciąż rozdymam się dalej.'\n\n'A więc... ulżysz mi trochę tego ciężaru?'",
+      "pl": "“Tak, chciałem stać się lżejszy.”\n\n“Ale spójrz.”\n\n“Przez to, co samo się do mnie przyczepiło, wciąż się rozrastam.”\n\n“Zdejmiesz ze mnie trochę ciężaru?”",
       "kr_sha256": "399223de2c417042a825e888b8331a2650d65d47e90af255ef3b458df9aac93c",
-      "en_sha256": "b15ae7f64943471d50bf9237ba2b3bbeb2b725eb690dca719ebf6c45d29d38bb",
-      "origin": "ai"
+      "en_sha256": "b15ae7f64943471d50bf9237ba2b3bbeb2b725eb690dca719ebf6c45d29d38bb"
     },
     "dataList[id=90106101].behaveDesc": {
       "pl": "Kto wystąpi?",
       "kr_sha256": "fbbd6e0e194eb5fc7fd0ef5ddc8794cb2e0de58e00cde32b96cb41e2477e1969",
-      "en_sha256": "7e579d90e0f2a806396f4f0b6144a02727dc52bccb5a3000fba5694c1e044ef1",
-      "origin": "ai"
+      "en_sha256": "7e579d90e0f2a806396f4f0b6144a02727dc52bccb5a3000fba5694c1e044ef1"
     },
     "dataList[id=90106101].failureDesc[#0]": {
-      "pl": "Największych starań dokonałeś, by odnaleźć źródło tamtego dźwięku, lecz nic z tego. Wszystkie ciała i skóry zwietrzały w piaskach czasu, a pozostały jedynie nieodróżnialne kości. Lecz głos bezcielesny trwa wciąż.",
+      "pl": "Nasłuchiwałem dalej, ale nie zdołałem jej znaleźć. Całe ciało i skóra zwietrzały z upływem lat, zostały tylko jednakowe odłamki kości. Głos, który nie ma właściciela, wciąż grzebie mi w głowie.",
       "kr_sha256": "b1b28d29ebb09e2167d6d096ba40355cdeaa02655fecac2a5302810307011782",
-      "en_sha256": "8454aecf3aedb455a14a6d237765b0a6a7793411b66bac863ea65c383d244d58",
-      "origin": "ai"
+      "en_sha256": "8454aecf3aedb455a14a6d237765b0a6a7793411b66bac863ea65c383d244d58"
     },
     "dataList[id=90106101].successDesc[#0]": {
-      "pl": "Wśród stosu innych kości znajdujesz szkielet. To może być ten, który próbuje do ciebie dotrzeć. Nie wiadomo, czy to właściwy szkielet. Być może przypisałeś znaczenie czemuś, co jest jedynie kupą kości.",
+      "pl": "Wśród odłamków kości znalazłem kość, która zdawała się do mnie przemawiać. Nie wiadomo, czy to naprawdę ta. Może to tylko ja na własną rękę przypisałem kościom jakiś sens.",
       "kr_sha256": "831870452cc37a5c00de2d93ca60fe0ea80ea6bdd4bcee2a82d86fcc1578c463",
-      "en_sha256": "370e0310f89d8bfd7443f6c767c5c0aa83fbb291b9ec27f3ef99b7e41a36460e",
-      "origin": "ai"
+      "en_sha256": "370e0310f89d8bfd7443f6c767c5c0aa83fbb291b9ec27f3ef99b7e41a36460e"
     },
     "dataList[id=90106102].behaveDesc": {
-      "pl": "Zignoruj głos. Idź dalej.",
+      "pl": "Zignorować go i iść dalej.",
       "kr_sha256": "87837c42450ab03d2d74285de50bc514770c3495341b920b4246752a6a6e20df",
-      "en_sha256": "dfbb13f654a6489ddb9d8fa859483002f377743a7865dc3ba429d13ad6e27872",
-      "origin": "ai"
+      "en_sha256": "dfbb13f654a6489ddb9d8fa859483002f377743a7865dc3ba429d13ad6e27872"
     },
     "dataList[id=90106102].failureDesc[#0]": {
-      "pl": "Oddalając się od głosu, {0} zauważa coś pod stopami.\nSpojrzanie w dół odsłoniło, że otaczają nas liczne kopce kości.",
+      "pl": "Gdy idziemy dalej, zostawiając głos za sobą, Grzesznik {0} mówi, że o coś się potknął.\nSpoglądam w dół i widzę niezliczone stosy kości.",
       "kr_sha256": "3ba7512ca2bcc2709dece919f0e219e5f425c020e137e3673b473da1fccaa6ea",
-      "en_sha256": "01c22149bee2a793f0b4f338bdd7b762c08a26182119ab51a7bde6898a6a744b",
-      "origin": "ai"
+      "en_sha256": "01c22149bee2a793f0b4f338bdd7b762c08a26182119ab51a7bde6898a6a744b"
     },
     "dataList[id=90106102].successDesc[#0]": {
-      "pl": "Tylko pozbawiony znaczenia świst wiatru, prześlizgujący się między kośćmi.\n\nDźwięk pustki. Ten sam wiatr, który kiedyś przeplecie się między naszymi kośćmi, gdy tu spocniemy.",
+      "pl": "To tylko wiatr bez sensu świszczał między odłamkami kości.\n\nTak brzmi tylko to, co puste w środku. Kiedyś zaświszcze i w naszych kościach, gdy tu spoczną.",
       "kr_sha256": "d078f1c1fc4e88a1cf4d4825ed1ed55fd3f92e268093d871d260f9166d1968a3",
-      "en_sha256": "8e66e57a67e1a6cfdde7ce0b419a9ad9e247d973ec6982fc11343c6f64d5ba98",
-      "origin": "ai"
+      "en_sha256": "8e66e57a67e1a6cfdde7ce0b419a9ad9e247d973ec6982fc11343c6f64d5ba98"
     },
     "dataList[id=90106103].behaveDesc": {
-      "pl": "Kto zbada inne kopce kości?",
+      "pl": "Kto przeszuka inny stos kości?",
       "kr_sha256": "ac7a91f555e3fe6b1a8c717988829fd806142d405f51370752f81faba35e0918",
-      "en_sha256": "7ab3f4a61fb55f883e5bdc4984fb395158edf2075cf9494851dde201cfc67f47",
-      "origin": "ai"
+      "en_sha256": "7ab3f4a61fb55f883e5bdc4984fb395158edf2075cf9494851dde201cfc67f47"
     },
     "dataList[id=90106103].failureDesc[#0]": {
-      "pl": "{0} natrafia na kolejny odłamek kości, który zdaje się szeptać nam do uszu.\nWkrótce jednak zdajemy sobie sprawę, że szelest dobiega z każdego odłamku wokół nas.\nCzy naprawdę do nas mówią, czy to tylko słuchowe złudzenie zrodzone ze złowrogiego lęku, który ogarnia to miejsce?\n\nPopędzony tym nieprzyjemnym wrażeniem, {0} porzucił odłamek i śpiesznie oddalił się od kopców kości.",
+      "pl": "Grzesznik {0} znalazł kolejny odłamek kości, z którego zdawał się dobiegać głos.\nAle zaraz zrozumiał, że głos dobiega ze wszystkich kości dookoła.\nCzy kości naprawdę przemawiają, czy to przez ten niepokój słychać omamy?\n\nOd tego obrzydliwego wrażenia Grzesznik {0} rzucił kość i wydostał się ze stosu.",
       "kr_sha256": "662093a253e4570e5de7a9a0c84ce937735268240ec0540b6c8b432a60bfdf75",
-      "en_sha256": "28851a2aa7693147610e9f740446ab9f3fc5b3facaa0b1f755d27065a964bec6",
-      "origin": "ai"
+      "en_sha256": "28851a2aa7693147610e9f740446ab9f3fc5b3facaa0b1f755d27065a964bec6"
     },
     "dataList[id=90106103].successDesc[#0]": {
-      "pl": "{0} natrafia na kolejny odłamek kości, który zdaje się szeptać nam do uszu.\nWkrótce jednak zdajemy sobie sprawę, że szelest dobiega z każdego odłamku wokół nas.\nCzy naprawdę do nas mówią, czy to tylko słuchowe złudzenie zrodzone ze złowrogiego lęku, który ogarnia to miejsce?\n\nPodnosimy jedną kość, lecz ona wleci za sobą spleciony sznur kości, przebijających, łamiących i oblepiających się nawzajem.\nSplotiono je i potargało tak bardzo, że nie da się już rozpoznać, jakie kształty mogły mieć pierwotnie.",
+      "pl": "Grzesznik {0} znalazł kolejny odłamek kości, z którego zdawał się dobiegać głos.\nAle zaraz zrozumiał, że głos dobiega ze wszystkich kości dookoła.\nCzy kości naprawdę przemawiają, czy to przez ten niepokój słychać omamy?\n\nGdy podniósł jedną kość, wraz z nią uniosły się niezliczone inne, oplatające się i przebijające nawzajem.\nOdłamki splątały się tak bezładnie, że nie sposób odgadnąć ich pierwotnego kształtu.",
       "kr_sha256": "1f216259b5e978fc598ad5b6d15c58ea63c7ff0d9d73a2484cbb1fbebabb2e0b",
-      "en_sha256": "fbcaef3677e4199a3f9a81376f1cb18e6f06f454df378638a05667cc51826228",
-      "origin": "ai"
+      "en_sha256": "fbcaef3677e4199a3f9a81376f1cb18e6f06f454df378638a05667cc51826228"
     },
     "dataList[id=90106601].behaveDesc": {
-      "pl": "Kto wyjdzie pierwszy?",
+      "pl": "Kto wystąpi?",
       "kr_sha256": "fbbd6e0e194eb5fc7fd0ef5ddc8794cb2e0de58e00cde32b96cb41e2477e1969",
-      "en_sha256": "7fb1dd3ff73779a7eb0a19b13664af82085713e07267b88242b475fc548001a2",
-      "origin": "ai"
+      "en_sha256": "7fb1dd3ff73779a7eb0a19b13664af82085713e07267b88242b475fc548001a2"
     },
     "dataList[id=90106601].failureDesc[#0]": {
-      "pl": "Dmuchanie powietrza w jego usta nie zdołało pomóc.\n\nNiebawem rozległ się odgłos kaszlnięcia.\n\nMoże wyzwolenie jest już blisko.",
+      "pl": "Wdmuchiwany oddech na nic się nie zdał.\n\nWreszcie wyrywa się kaszel.\n\nMoże wyzwolenie jest już blisko.",
       "kr_sha256": "37d3a31628d5b660f7a156960250f2bb810eab0158c6082fcb0b0b38faa0f699",
-      "en_sha256": "8d9f07f23efc2536c89ac21fe4334ac028edbab350faade0b6e078d5504c5bcf",
-      "origin": "ai"
+      "en_sha256": "8d9f07f23efc2536c89ac21fe4334ac028edbab350faade0b6e078d5504c5bcf"
     },
     "dataList[id=90106601].successDesc[#0]": {
-      "pl": "Jeden oddech wystarczył w zupełności.\n\nPo raz pierwszy w swoim istnieniu mogli wciągać i wydychać tyle powietrza, ile chcieli, bez bólu.\n\nKażda żywa sekunda ich życia była bólem. Nikt nigdy tego nie zrozumie.",
+      "pl": "Wystarczył jeden oddech.\n\nPo raz pierwszy wdech i wydech wypełniły go tak, jak tego pragnął.\n\nNikt nigdy nie zrozumie życia, które trwało tylko dzięki cierpieniu.",
       "kr_sha256": "0a21b9bd783eec3f50e7f16f149e231c86fc6def903a27c21156a834a816fa20",
-      "en_sha256": "b180633118bfcd14cbf04c70a02dab1ab70eda569b894e6db24e017f988c571d",
-      "origin": "ai"
+      "en_sha256": "b180633118bfcd14cbf04c70a02dab1ab70eda569b894e6db24e017f988c571d"
     },
     "dataList[id=90106801].behaveDesc": {
-      "pl": "Kto rozpozna tkaninę?",
+      "pl": "Kto wystąpi?",
       "kr_sha256": "fbbd6e0e194eb5fc7fd0ef5ddc8794cb2e0de58e00cde32b96cb41e2477e1969",
-      "en_sha256": "fea5c8e97f8e11cbe13472a7926b0cb1e804dd2d020e4c71dbc5f05d344d2218",
-      "origin": "ai"
+      "en_sha256": "fea5c8e97f8e11cbe13472a7926b0cb1e804dd2d020e4c71dbc5f05d344d2218"
     },
     "dataList[id=90106801].failureDesc[#0]": {
-      "pl": "Rany związane bandażami gniją powolutku; nic nie wskazuje na to, że się goją.\n\nSłużą jedynie schowaniu szkaradnych ran, nie ich leczeniu.",
+      "pl": "Rana, którą tylko się bandażuje, nie goi się, tylko coraz bardziej ropieje.\n\nTo nie opatrywanie rany, a jedynie ukrywanie brzydoty.",
       "kr_sha256": "fde564391f1d5201db77004569e1d92059367943f629fc6c549d8719d26908b8",
-      "en_sha256": "a3eb816d6488ea3b1c3297edfd10ce49e351b58d20b32cd1ccccc83e8cc60655",
-      "origin": "ai"
+      "en_sha256": "a3eb816d6488ea3b1c3297edfd10ce49e351b58d20b32cd1ccccc83e8cc60655"
     },
     "dataList[id=90106801].successDesc[#0]": {
-      "pl": "Bandaże, stworzone, by leczyć.\n\nLecz on wykrwawi się, ledwie bandaże zostaną rozwiązane.\n\nBy zachować swój kształt... musi pozostać związany.",
+      "pl": "Bandaż stworzony po to, by kogoś leczyć.\n\nJeśli go zdjąć, ta istota wykrwawi się na śmierć.\n\nBy wciąż utrzymywać swój kształt, musi pozostać związana.",
       "kr_sha256": "8693926b472f7fb322521e773b398447e4acc41bc42837eb77609b7ad34fbc54",
-      "en_sha256": "ed937656444f7f3b4ef079fb112d3066c715a559886506b35d842eb144dc069d",
-      "origin": "ai"
+      "en_sha256": "ed937656444f7f3b4ef079fb112d3066c715a559886506b35d842eb144dc069d"
     },
     "dataList[id=90106802].behaveDesc": {
-      "pl": "Kto wyjdzie pierwszy?",
+      "pl": "Kto wystąpi?",
       "kr_sha256": "fbbd6e0e194eb5fc7fd0ef5ddc8794cb2e0de58e00cde32b96cb41e2477e1969",
-      "en_sha256": "7fb1dd3ff73779a7eb0a19b13664af82085713e07267b88242b475fc548001a2",
-      "origin": "ai"
+      "en_sha256": "7fb1dd3ff73779a7eb0a19b13664af82085713e07267b88242b475fc548001a2"
     },
     "dataList[id=90106802].failureDesc[#0]": {
-      "pl": "Jednokrotnie się szarpnęło, po czym na zawsze zaprzestało ruchów.\n\nByć może dlatego, że nazwałeś tkaninę łańcuchami. A może naprawdę były związane łańcuchami. Nigdy tego nikt się nie dowie.",
+      "pl": "Wykręciło się po raz ostatni, a potem znieruchomiało na dobre.\n\nCzy dlatego, że nazwano to łańcuchem, czy to naprawdę był łańcuch - nikt się nie dowie.",
       "kr_sha256": "c0b14e3b9fed35a43cf58b569c870b64d3e6465ce595bf79259f56f5977355b8",
-      "en_sha256": "77c37730beb48f9ed0b9454bdccb962a017682ec53a6289d98a3dd6cd4d49805",
-      "origin": "ai"
+      "en_sha256": "77c37730beb48f9ed0b9454bdccb962a017682ec53a6289d98a3dd6cd4d49805"
     },
     "dataList[id=90106802].successDesc[#0]": {
-      "pl": "Łańcuchy, stworzone, by więzić.\n\nBędzie bez końca walczyć z łańcuchami, by zdobyć wolność.\n\nBy odzyskać swój autorytet. By wypowiedzieć słowa, które łańcuchy unieruchomiły.",
+      "pl": "Łańcuch stworzony po to, by kogoś spętać.\n\nTa istota będzie się odtąd bez końca szarpać, by się z niego wyrwać.\n\nBy odzyskać swój autorytet. By w końcu wyrzucić z siebie niewypowiedziane słowa.",
       "kr_sha256": "f67e1b236e6aba5c75a81ebc6f25d4ed4fccef63cf4a73116b5234ad2d516907",
-      "en_sha256": "e10263828ce41840f2caf1be8ba04b1da68787e3ac9ccbe10f881193f9172825",
-      "origin": "ai"
+      "en_sha256": "e10263828ce41840f2caf1be8ba04b1da68787e3ac9ccbe10f881193f9172825"
     },
     "dataList[id=90106901].behaveDesc": {
-      "pl": "Kto wyjdzie pierwszy?",
+      "pl": "Kto wystąpi?",
       "kr_sha256": "fbbd6e0e194eb5fc7fd0ef5ddc8794cb2e0de58e00cde32b96cb41e2477e1969",
-      "en_sha256": "7fb1dd3ff73779a7eb0a19b13664af82085713e07267b88242b475fc548001a2",
-      "origin": "ai"
+      "en_sha256": "7fb1dd3ff73779a7eb0a19b13664af82085713e07267b88242b475fc548001a2"
     },
     "dataList[id=90106901].failureDesc[#0]": {
-      "pl": "Jego dłonie już uginają się od uścisków.\n\nTwoja skromna oferta jednego uścisku nie znaczy dla tej istoty nic.",
+      "pl": "Dla czegoś, co wymieniło już niezliczone uściski dłoni,\n\nta jedna dłoń nie może nic znaczyć.",
       "kr_sha256": "23e52c978dd6e637744bcf81153282029a5aa040f12171c81e931c103d18a40d",
-      "en_sha256": "fb69223a27083462a7e488ea254e26ccd10885f33d9bb940a0e5add8b6efb461",
-      "origin": "ai"
+      "en_sha256": "fb69223a27083462a7e488ea254e26ccd10885f33d9bb940a0e5add8b6efb461"
     },
     "dataList[id=90106901].successDesc[#0]": {
-      "pl": "Uścisnąć dłoń... to podzielić się samotnością.\n\nDłoń nie była ani ciepła, ani miękka, lecz trzymałeś ją przez długi, długi czas.\n\nMając nadzieję, że ten drobny gest napełnił choć trochę jej dłonie, jej samotność.",
+      "pl": "Wyciągnięta dłoń to propozycja, by podzielić się samotnością.\n\nNie była ani ciepła, ani miękka, ale trzymałem ją bardzo długo.\n\nOby samotność, która wciąż próbuje wypełnić przestrzeń między palcami, choć trochę zelżała.",
       "kr_sha256": "0f3e8b7d73527fd637e8e3deee2a2a8ad14586f7eb6717a50a2d77ddc1010b75",
-      "en_sha256": "b59baea0ee80fea552a98d9dcc481d05280a163a8ba9b8267c01e98c25280702",
-      "origin": "ai"
+      "en_sha256": "b59baea0ee80fea552a98d9dcc481d05280a163a8ba9b8267c01e98c25280702"
     },
     "dataList[id=90106902].behaveDesc": {
-      "pl": "Kto wyjdzie pierwszy?",
+      "pl": "Kto wystąpi?",
       "kr_sha256": "fbbd6e0e194eb5fc7fd0ef5ddc8794cb2e0de58e00cde32b96cb41e2477e1969",
-      "en_sha256": "7fb1dd3ff73779a7eb0a19b13664af82085713e07267b88242b475fc548001a2",
-      "origin": "ai"
+      "en_sha256": "7fb1dd3ff73779a7eb0a19b13664af82085713e07267b88242b475fc548001a2"
     },
     "dataList[id=90106902].failureDesc[#0]": {
-      "pl": "Coś zostawiło na twojej dłoni ślady zadrapań.\n\nRany pozostawione przez samotność.\n\nZrodzone w ułamku chwili, lecz rana trwać będzie jeszcze długo.",
+      "pl": "Na dłoni zostały ślady paznokci.\n\nRana po czyjejś samotności.\n\nPowstała w mgnieniu oka, ale zniknie nieprędko.",
       "kr_sha256": "aed5cff590535ba53891bc449e60997da55f1debbf0a47517ea9d8d75135984f",
-      "en_sha256": "e545e99b06d0a67bbe60c7ee96e1dc94d639a0d91dfdffdbf76ebbd0b094b187",
-      "origin": "ai"
+      "en_sha256": "e545e99b06d0a67bbe60c7ee96e1dc94d639a0d91dfdffdbf76ebbd0b094b187"
     },
     "dataList[id=90106902].successDesc[#0]": {
-      "pl": "Prawdziwym pragnieniem jego niezliczonych uścisków jest próżnota.\n\nWięc nawet dłoń, która błaga o niekończący się strumień uścisków, musi nauczyć się czasem przepuszczać je obok siebie.\n\nBo wszyscy kiedyś wrócimy z niczym w dłoniach.",
+      "pl": "Wszystkie te uściski pragnęły pochwycić ulotne żądze.\n\nDlatego i ta dłoń, która bez wytchnienia domagała się uścisku, musi wiedzieć, że czasem lepiej coś puścić.\n\nBo kiedyś wszyscy odejdziemy z pustymi rękami.",
       "kr_sha256": "7ccd2fbfe6b0ced9e82b40053877a8a8728a512a36f7cd53cf8f11ee4f9dda4f",
-      "en_sha256": "5b7f2ed0aad7be52b0b53481ba6c6a75ab84075ad14e3cdaecc90528bc197c8f",
-      "origin": "ai"
+      "en_sha256": "5b7f2ed0aad7be52b0b53481ba6c6a75ab84075ad14e3cdaecc90528bc197c8f"
     },
     "dataList[id=90107301].behaveDesc": {
-      "pl": "Kto wyjdzie pierwszy?",
+      "pl": "Kto wystąpi?",
       "kr_sha256": "fbbd6e0e194eb5fc7fd0ef5ddc8794cb2e0de58e00cde32b96cb41e2477e1969",
-      "en_sha256": "7fb1dd3ff73779a7eb0a19b13664af82085713e07267b88242b475fc548001a2",
-      "origin": "ai"
+      "en_sha256": "7fb1dd3ff73779a7eb0a19b13664af82085713e07267b88242b475fc548001a2"
     },
     "dataList[id=90107301].failureDesc[#0]": {
-      "pl": "'Nadal boisz się ciemności, prawda?'\n\n'Wiem, że będzie ci brakowało powierzchni, na zawsze poza zasięgiem, gdy ta lampa fluorescencyjna zgaśnie'\n\n'Wracaj więc, gdy będziesz gotowy.'",
+      "pl": "“Wciąż boisz się ciemności, prawda?”\n\n“Kiedy zgaśnie i ta świetlówka, na pewno zatęsknisz za powierzchnią, na którą już nie wrócisz.”\n\n“Więc wróć, gdy będziesz gotów.”",
       "kr_sha256": "3b4c4ad0e9aa31026e5f80fe03cbbf359611fcebf8b954ab87024b57e761cfac",
-      "en_sha256": "44b07ad50987935c5fba8fd738eb6fdc374f6b67ffecd3ad03f4584e06a81c13",
-      "origin": "ai"
+      "en_sha256": "44b07ad50987935c5fba8fd738eb6fdc374f6b67ffecd3ad03f4584e06a81c13"
     },
     "dataList[id=90107301].successDesc[#0]": {
-      "pl": "'W takim razie proszę, rozświetlaj nam drogę.'\n\n'Gdy światło lampy zgaśnie, gdy nie zostanie nic prócz zupełnej ciemności...'\n\n'... wtedy będziemy wiedzieć, że jesteśmy we właściwym miejscu.'\n\n'Istnieją światła, które widać tylko wtedy, gdy nie ma żadnego innego światła.'\n\n'Tam zobaczysz barwę. Barwę wszystkiego, co kiedyś porzucono, zmieszaną w jedno.'",
+      "pl": "“W takim razie oświetl nam drogę.”\n\n“Gdy lampa w końcu się wyczerpie i nic już nie będzie widać,\n\nwtedy dotrzemy do celu.”\n\n“Musi być światło, które widać dopiero w najgłębszej ciemności.”\n\n“Zobaczysz barwę, jaką dają wszystkie porzucone rzeczy, splecione razem.”",
       "kr_sha256": "abc71b1e4edacbcb90eeb8ed3734da49cc63a21f8cdc158871f4d17c44615870",
-      "en_sha256": "ff784931c923be75941812f2abea0365c77a8f33aa3b7b66d0e45a0ccbcccc74",
-      "origin": "ai"
+      "en_sha256": "ff784931c923be75941812f2abea0365c77a8f33aa3b7b66d0e45a0ccbcccc74"
     },
     "dataList[id=90107302].behaveDesc": {
-      "pl": "Kto wyjdzie pierwszy?",
+      "pl": "Kto wystąpi?",
       "kr_sha256": "fbbd6e0e194eb5fc7fd0ef5ddc8794cb2e0de58e00cde32b96cb41e2477e1969",
-      "en_sha256": "7fb1dd3ff73779a7eb0a19b13664af82085713e07267b88242b475fc548001a2",
-      "origin": "ai"
+      "en_sha256": "7fb1dd3ff73779a7eb0a19b13664af82085713e07267b88242b475fc548001a2"
     },
     "dataList[id=90107302].failureDesc[#0]": {
-      "pl": "Światło fluorescencyjne wciąż mruga słabo.\n\n'To w porządku. Tam, dokąd zmierzamy...'\n\n'Nie potrzebujemy żadnego światła.'",
+      "pl": "Świetlówka wciąż słabo mruga.\n\n“Nic nie szkodzi, tam, dokąd idziemy…”\n\n“nie będzie potrzebne żadne światło.”",
       "kr_sha256": "76fd8790d3ac768cfe93100a0cf72155172c90b6a09188807748f9b78260473b",
-      "en_sha256": "2a4381af70dcf3f54a952fe99267a4683e43c20a4cf1a2589a9f061631421182",
-      "origin": "ai"
+      "en_sha256": "2a4381af70dcf3f54a952fe99267a4683e43c20a4cf1a2589a9f061631421182"
     },
     "dataList[id=90107302].successDesc[#0]": {
-      "pl": "'Pamiętam. Zawsze chciałam pędzić przez bujną łąkę w ciepłym słońcu.'\n\n'Przepłynąć bezkresny ocean, który widziałam tylko na obrazkach.'\n\n'To było moje marzenie.'\n\n'Jedyne moje marzenie.'\n\n'A teraz, gdy kiedyś wspomnisz sen, w którym pragnąłeś zabłysnąć, choćby słabym skrawkiem światła...'",
+      "pl": "“Pamiętam, chciałem biegać po trawniku skąpanym w słońcu.”\n\n“I pływać w morzu, które widziałem tylko na obrazkach.”\n\n“To było moje marzenie.”\n\n“Tylko tyle.”\n\n“No, jeśli i tobie kiedyś przypomni się dawne marzenie, by choć odrobinę zalśnić…”",
       "kr_sha256": "066f1b2cb6c908c3fbed372fed34daeb45b689c3a10f958b182e4a33b437a7cd",
-      "en_sha256": "3869c6faafc1e58a53d04b6e0d4b7dd99402d2f1c7d6d5d38117e4fe2d13d503",
-      "origin": "ai"
+      "en_sha256": "3869c6faafc1e58a53d04b6e0d4b7dd99402d2f1c7d6d5d38117e4fe2d13d503"
     },
     "dataList[id=90107401].behaveDesc": {
-      "pl": "Kto wyjdzie pierwszy?",
+      "pl": "Kto wystąpi?",
       "kr_sha256": "fbbd6e0e194eb5fc7fd0ef5ddc8794cb2e0de58e00cde32b96cb41e2477e1969",
-      "en_sha256": "7fb1dd3ff73779a7eb0a19b13664af82085713e07267b88242b475fc548001a2",
-      "origin": "ai"
+      "en_sha256": "7fb1dd3ff73779a7eb0a19b13664af82085713e07267b88242b475fc548001a2"
     },
     "dataList[id=90107401].failureDesc[#0]": {
-      "pl": "'To niemożliwe.'\n\n'Nie patrzcie na upływające lata, proszę, skupcie się na obrazie.'\n\n'Na twarzy mego pana, który musiał przechodzić przez tyle.'\n\nMusiałeś siedzieć tam i wpatrywać się w obraz przez dłuższą chwilę.",
+      "pl": "“To niemożliwe.”\n\n“Proszę nie patrzeć na upływ lat, tylko na obraz,\n\nna twarz mojego pana, który musiał przez to wszystko przejść.”\n\nTrzeba było dalej wpatrywać się w ten wytarty obraz.",
       "kr_sha256": "2c9d9cc92cce93afc0165b6c07c963c35f53be88b387b064cb9ad2949b7839e1",
-      "en_sha256": "d0d320952ae139e305f7da83ea85289636820ab7b99b53da817144c691424b05",
-      "origin": "ai"
+      "en_sha256": "d0d320952ae139e305f7da83ea85289636820ab7b99b53da817144c691424b05"
     },
     "dataList[id=90107401].successDesc[#0]": {
-      "pl": "'Rozumiem.'\n\n'Jeśli mego pana nie ma już ani na obrazie, ani we wspomnieniach... co mam począć?'\n\n'Co jeśli... pewnego dnia... zacznę wątpić, czy w ogóle miałem pana...'\n\nW korytarzu pozostał teraz jedynie obraz bez pana.",
+      "pl": "“Rozumiem.”\n\n“Skoro nie widać go ani na obrazie, ani we wspomnieniach, co mam począć?”\n\n“A jeśli pewnego dnia zwątpię nawet w to, że kiedykolwiek miałem pana…”\n\nW korytarzu został już tylko obraz bez właściciela.",
       "kr_sha256": "f3a7f4f8a707c55bbcb4bdd5658b0df1de61d56806c9b18c62c02748076e3f36",
-      "en_sha256": "a055381e4e4e2541c7e1586bc18b0c16761e7ca2c8413f9583406282c90c8d41",
-      "origin": "ai"
+      "en_sha256": "a055381e4e4e2541c7e1586bc18b0c16761e7ca2c8413f9583406282c90c8d41"
     },
     "dataList[id=90107402].behaveDesc": {
-      "pl": "Kto wyjdzie pierwszy?",
+      "pl": "Kto wystąpi?",
       "kr_sha256": "fbbd6e0e194eb5fc7fd0ef5ddc8794cb2e0de58e00cde32b96cb41e2477e1969",
-      "en_sha256": "7fb1dd3ff73779a7eb0a19b13664af82085713e07267b88242b475fc548001a2",
-      "origin": "ai"
+      "en_sha256": "7fb1dd3ff73779a7eb0a19b13664af82085713e07267b88242b475fc548001a2"
     },
     "dataList[id=90107402].failureDesc[#0]": {
-      "pl": "'Jeśli naprawdę widzicie oblicze mego pana... to nie taką minę byście przybierali.'\n\n'Te obojętne, pozbawione życia oczy to nie spojrzenie tego, kto ujrzał twarz mego pana.'\n\nW mgnieniu oka staliśmy się nieproszonymi gośćmi i zostaliśmy wypędzeni z rezydencji.",
+      "pl": "“Gdyby naprawdę widział pan twarz mojego pana, nie robiłby pan takiej miny.”\n\n“Pańskie oczy nie byłyby wtedy tak obojętne i martwe.”\n\nW jednej chwili z gości staliśmy się intruzami i trzeba było opuścić rezydencję.",
       "kr_sha256": "28912b7e8be1e0a89d0cdce84eb5dcf5f48b56db3f3f85c9c73da4a5009042f5",
-      "en_sha256": "8fb67c5b605248c3dcbf39665c3b5ecec145fc645db34fdff92707dd651ac77c",
-      "origin": "ai"
+      "en_sha256": "8fb67c5b605248c3dcbf39665c3b5ecec145fc645db34fdff92707dd651ac77c"
     },
     "dataList[id=90107402].successDesc[#0]": {
-      "pl": "'Czyż oblicze mego pana nie pełne jest godności? Oczy głębokie. Spojrzenie szlachetne.'\n\n'Dziękuję. Zaczynam sobie przypominać. Oblicze mego pana, odbite w waszych własnych oczach.'",
+      "pl": "“Czyż nie wygląda dostojnie, jak przystało panu rezydencji? A jego oczy patrzą tak głęboko i łagodnie.”\n\n“Dziękuję. Znów zaczynam pamiętać twarz mojego pana, odbitą w pańskich oczach.”",
       "kr_sha256": "dd2938d8aa9dd8af8095b4946699c2a3acc13e712895965ab410fadb66ec939e",
-      "en_sha256": "31250bab4153160da6ef7fe0b877b0720f9f41f5b7b49e29d1beae48b9a06c92",
-      "origin": "ai"
+      "en_sha256": "31250bab4153160da6ef7fe0b877b0720f9f41f5b7b49e29d1beae48b9a06c92"
     },
     "dataList[id=90107403].behaveDesc": {
-      "pl": "Kto wyjdzie pierwszy?",
+      "pl": "Kto wystąpi?",
       "kr_sha256": "fbbd6e0e194eb5fc7fd0ef5ddc8794cb2e0de58e00cde32b96cb41e2477e1969",
-      "en_sha256": "7fb1dd3ff73779a7eb0a19b13664af82085713e07267b88242b475fc548001a2",
-      "origin": "ai"
+      "en_sha256": "7fb1dd3ff73779a7eb0a19b13664af82085713e07267b88242b475fc548001a2"
     },
     "dataList[id=90107403].failureDesc[#0]": {
-      "pl": "'Och...'\n\n{0} ruszył prosto ku istocie, by otrząsnąć obraz z kurzu.\n\n'Zabraniam bezczelnie i bezdusznie kłaść ręce na portrecie mego pana!'\n\nMoże zbyt rzecko podeszliśmy do sprawy.\nIstota zaszczytała na nas, że jesteśmy 'nieuczciwymi, hałaśliwymi gośćmi', i wyrzuciła nas z rezydencji.",
+      "pl": "“Jak to…”\n\nGrzesznik {0} od razu do niej podszedł i strzepnął kurz z portretu.\n\n“Proszę nie dotykać portretu mojego pana!”\n\nMoże podszedł zbyt nagle?\nIstota krzyknęła, że to nieokrzesany gość, i wyrzuciła nas z rezydencji.",
       "kr_sha256": "96463ea7715205d8cdc0a9cee6529d96625c04c5ea3c02460292c0cfecc8240f",
-      "en_sha256": "0bcc17011aa5a8120bc0e8aa24aa2e63068201c7c2bf53e39f9b1dc8df0e15bd",
-      "origin": "ai"
+      "en_sha256": "0bcc17011aa5a8120bc0e8aa24aa2e63068201c7c2bf53e39f9b1dc8df0e15bd"
     },
     "dataList[id=90107403].successDesc[#0]": {
-      "pl": "'Och...'\n\n{0} zaproponował, że przetrze obraz z kurzu.\nIstota przestraszona cofnęła się...\n... lecz Grzesznik mimo to sięgnął i delikatnie otrzepał portret, dopóki jego powierzchnia nie lśniła czystością.\n\n'Skoro portret jest już czysty, na pewno dobrze go widać.'\n'Dziękuję. Mój pan... też się ucieszy.'",
+      "pl": "“Jak to…”\n\nGrzesznik {0} zaproponował, że oczyści zakurzony portret.\nIstota cofnęła się zmieszana, ale…\nGrzesznik nie zważał na to, strzepnął kurz z portretu i wyczyścił szybkę do połysku.\n\n“Portret jest czysty, więc teraz będzie dobrze widać.”\n“Dziękuję. Mój pan też… na pewno się ucieszy. ”",
       "kr_sha256": "89927e2787b4396bdc7bb7aaf6acbe086dcea72c98a2066123d3fc0eb54d4807",
-      "en_sha256": "3e758af3c316a8860d8a4055ec38a7504cfe6df5cdb0979a01ad048ae3f2f5a8",
-      "origin": "ai"
+      "en_sha256": "3e758af3c316a8860d8a4055ec38a7504cfe6df5cdb0979a01ad048ae3f2f5a8"
     },
     "dataList[id=90108401].behaveDesc": {
-      "pl": "Kto wyjdzie pierwszy?",
+      "pl": "Kto wystąpi?",
       "kr_sha256": "fbbd6e0e194eb5fc7fd0ef5ddc8794cb2e0de58e00cde32b96cb41e2477e1969",
-      "en_sha256": "7fb1dd3ff73779a7eb0a19b13664af82085713e07267b88242b475fc548001a2",
-      "origin": "ai"
+      "en_sha256": "7fb1dd3ff73779a7eb0a19b13664af82085713e07267b88242b475fc548001a2"
     },
     "dataList[id=90108401].failureDesc[#0]": {
-      "pl": "To, że kłaniasz głowę i zamykasz oczy, nie znaczy jeszcze, że się modlisz.",
+      "pl": "Pochylona głowa i zamknięte oczy nie czynią jeszcze wszystkiego modlitwą.",
       "kr_sha256": "13015ca10750e67eab6fd50f2d9f04d924721eba01438f53977e331ab3f80a59",
-      "en_sha256": "e330910a0061037ae6d83da89490b83a05df792fe01c4a15a4b856b233a148c5",
-      "origin": "ai"
+      "en_sha256": "e330910a0061037ae6d83da89490b83a05df792fe01c4a15a4b856b233a148c5"
     },
     "dataList[id=90108401].successDesc[#0]": {
-      "pl": "Kłaniasz głowę i modlisz się. Słyszysz dźwięk trąb. Lecz nie podnosisz wzroku, jedynie wsłuchując się w dźwięk. Bo modlitwa właśnie taka powinna być.",
+      "pl": "Gdy pochyliłem głowę w modlitwie, rozległ się dźwięk trąby. Nie podnosząc głowy, słuchałem go dalej. Bo przecież na tym polega modlitwa.",
       "kr_sha256": "46dbd32a01be5ca5f512caca88aab0e62ce040ac9261a450cbf4de94f4edef81",
-      "en_sha256": "c964c9ed179bac238ae9280545c21fa710851a407091cf7da06c1bdd593b7de7",
-      "origin": "ai"
+      "en_sha256": "c964c9ed179bac238ae9280545c21fa710851a407091cf7da06c1bdd593b7de7"
     },
     "dataList[id=90108402].behaveDesc": {
-      "pl": "Kto wyjdzie pierwszy?",
+      "pl": "Kto wystąpi?",
       "kr_sha256": "fbbd6e0e194eb5fc7fd0ef5ddc8794cb2e0de58e00cde32b96cb41e2477e1969",
-      "en_sha256": "7fb1dd3ff73779a7eb0a19b13664af82085713e07267b88242b475fc548001a2",
-      "origin": "ai"
+      "en_sha256": "7fb1dd3ff73779a7eb0a19b13664af82085713e07267b88242b475fc548001a2"
     },
     "dataList[id=90108402].failureDesc[#0]": {
-      "pl": "Na posągu pojawia się wielkie pęknięcie. Zaczyna drżeć złowrogo. Nie pozostaje nic innego, niż przyjąć to, co nadejdzie.",
+      "pl": "Na posągu pojawia się wielka rysa. Posąg zaczyna się chwiać ze złowieszczym odgłosem. Pozostaje przyjąć to, co nadejdzie.",
       "kr_sha256": "6cadc14aabbbd191e86ee591037394d9a69ed8ca39fa2a3c5deb749f1c06fdb4",
-      "en_sha256": "ec31f210757d1fc4315f5c6c90d268409920dde473c581528242fbb98df394bb",
-      "origin": "ai"
+      "en_sha256": "ec31f210757d1fc4315f5c6c90d268409920dde473c581528242fbb98df394bb"
     },
     "dataList[id=90108402].successDesc[#0]": {
-      "pl": "Jego półprzezroczyste ramiona i głowa znikają. Z pustki sączy się ciemnoczerwona krew. Jej powolny, ołowiany upływ nie różni się od czyichś łez.",
+      "pl": "Półprzezroczyste głowa i ręce zniknęły. W ich miejscu płynie ciemnoczerwona krew. Spływa wolno i ciężko, jak czyjeś łzy.",
       "kr_sha256": "b8a79105856a2772710f65749273727f39433bef2e72762cd6c0ce7ae7f7e05a",
-      "en_sha256": "c97effa7a05436041a02d0294a402ad06c475e40281bc5b79341bb383d67611e",
-      "origin": "ai"
+      "en_sha256": "c97effa7a05436041a02d0294a402ad06c475e40281bc5b79341bb383d67611e"
     },
     "dataList[id=90108501].behaveDesc": {
-      "pl": "Kto podejmie wyzwanie?",
+      "pl": "Kto wystąpi?",
       "kr_sha256": "fbbd6e0e194eb5fc7fd0ef5ddc8794cb2e0de58e00cde32b96cb41e2477e1969",
-      "en_sha256": "a16b9d178d1c9635ed5a9e45dc5364766ec3a95af68058da9166ac0c4ecda084",
-      "origin": "ai"
+      "en_sha256": "a16b9d178d1c9635ed5a9e45dc5364766ec3a95af68058da9166ac0c4ecda084"
     },
     "dataList[id=90108501].failureDesc[#0]": {
-      "pl": "Próbujesz powiedzieć prawdę, lecz postać ci nie wierzy.\n\n'Nie kłam mi. Pacjent z sali 409 to...!'\n\nPostać nie zdoła powstrzymać emocji; zaczyna szamotać się, niszcząc wszystko wokół siebie.",
+      "pl": "Chciałem powiedzieć prawdę, ale mi nie uwierzyło.\n\n“Nie kłam, pacjent z pokoju 409…!”\n\nNie mogąc opanować wzbierających uczuć, to coś zaczęło szaleć, niszcząc wszystko wokół.",
       "kr_sha256": "ec5f3cc817b6b7db2004e0a3151e324c59dc72a3bd4db85a7b05a9473b11e763",
-      "en_sha256": "f3906552f8f625604727b404546a0885d975dc6e5dbff30c0acc6ee3bd4943db",
-      "origin": "ai"
+      "en_sha256": "f3906552f8f625604727b404546a0885d975dc6e5dbff30c0acc6ee3bd4943db"
     },
     "dataList[id=90108501].successDesc[#0]": {
-      "pl": "Powiedz prawdę.\n\nOdpowiadasz: dokument mówi, że tajemnicę pacjenta z sali 409 trzeba strzec.\n\n'Wiedziałem...!'\n\n'Lecz ten pacjent...'\n\n'AAAAAARGHHHHH!'",
+      "pl": "Mówię prawdę.\n\nOdpowiedziałem, że to dokument nakazujący bezwzględnie dochować tajemnicy o pacjencie z pokoju 409.\n\n“A jednak…!”\n\n“Ale ten pacjent…”\n\n“Aaaaaaaargh!”",
       "kr_sha256": "2d7600a0ff8d9eda7aeab95a4595bed77d11c231c37a6eb97e894f5dad980012",
-      "en_sha256": "1882abbfe7ddde8a41e88d07567560e0ce2b6610cd89e1acec857f11e5966c7d",
-      "origin": "ai"
+      "en_sha256": "1882abbfe7ddde8a41e88d07567560e0ce2b6610cd89e1acec857f11e5966c7d"
     },
     "dataList[id=90108502].behaveDesc": {
-      "pl": "Kto wyjdzie pierwszy?",
+      "pl": "Kto wystąpi?",
       "kr_sha256": "fbbd6e0e194eb5fc7fd0ef5ddc8794cb2e0de58e00cde32b96cb41e2477e1969",
-      "en_sha256": "7fb1dd3ff73779a7eb0a19b13664af82085713e07267b88242b475fc548001a2",
-      "origin": "ai"
+      "en_sha256": "7fb1dd3ff73779a7eb0a19b13664af82085713e07267b88242b475fc548001a2"
     },
     "dataList[id=90108502].failureDesc[#0]": {
-      "pl": "Postać gniecie papier i tupnie gdzieś precz.",
+      "pl": "Gniotąc kartkę, to coś pobiegło gdzieś przed siebie.",
       "kr_sha256": "330d757cc95ecebfc0ad35318f9611f4b18a7e424781f5eae35f1eed724a75ec",
-      "en_sha256": "3768d2cafd977f9624ec106af575908e7060f1339ee3f1125740ef6a74e9a1c7",
-      "origin": "ai"
+      "en_sha256": "3768d2cafd977f9624ec106af575908e7060f1339ee3f1125740ef6a74e9a1c7"
     },
     "dataList[id=90108502].successDesc[#0]": {
-      "pl": "'Wiedziałem.'\n\n'Skłamali mnie...'\n\n'Te ścierwa skłamały mi!!!'",
+      "pl": "“No właśnie, prawda?”\n\n“Oszukali mnie…”\n\n“Te sukinsyny mnie oszukały!!!”",
       "kr_sha256": "753d7e5b9d16a1f76eb3f2840760dad9deb9664b616b9cde147ce3ce91e62c77",
-      "en_sha256": "29f9e123c0ec0237db17e0d2289514f8ac37f03bc63f6d4c0608ecd983c37a19",
-      "origin": "ai"
+      "en_sha256": "29f9e123c0ec0237db17e0d2289514f8ac37f03bc63f6d4c0608ecd983c37a19"
     },
     "dataList[id=90109101].behaveDesc": {
-      "pl": "Kto wyjdzie pierwszy?",
+      "pl": "Kto wystąpi?",
       "kr_sha256": "fbbd6e0e194eb5fc7fd0ef5ddc8794cb2e0de58e00cde32b96cb41e2477e1969",
-      "en_sha256": "7fb1dd3ff73779a7eb0a19b13664af82085713e07267b88242b475fc548001a2",
-      "origin": "ai"
+      "en_sha256": "7fb1dd3ff73779a7eb0a19b13664af82085713e07267b88242b475fc548001a2"
     },
     "dataList[id=90109101].failureDesc[#0]": {
-      "pl": "Mocno go przytrzymałeś. Może za mocno; nigdy więcej nie utraci równowagi.\n\nI nigdy więcej nie będzie kołysał się tam i z powrotem.\n\nDzwon już nie bije.\n\nPozostały tylko koła zębate i zębatki.",
+      "pl": "Przytrzymałem go dość mocno, więc już się nie przewróci.\n\nAle też nigdy więcej się nie odchyli.\n\nDzwonu nie słychać.\n\nZostał tylko mechanizm sprężynowy.",
       "kr_sha256": "9dc38251d40aeb2fb16395fe199d54d7605eeee1ff0d6d8f2379290abb7028f3",
-      "en_sha256": "5deea5b10e3e6b0d635d2048920d0a52de5d203fbb0ee153dc4c5598c0752e5a",
-      "origin": "ai"
+      "en_sha256": "5deea5b10e3e6b0d635d2048920d0a52de5d203fbb0ee153dc4c5598c0752e5a"
     },
     "dataList[id=90109101].successDesc[#0]": {
-      "pl": "Wyciągasz dłoń i przytrzymujesz go, nim zawróci.\n\nDzwon odbija ledwie słyszalnie.\n\nGłuchy i słaby dźwięk.\n\nChoć nie odbija się już z dawną siłą, wciąż kołysze się tam i z powrotem.",
+      "pl": "Wyciągnąłem rękę i przytrzymałem dzwon, nim się odchylił, by złapał równowagę.\n\nRozległ się słaby dźwięk dzwonu.\n\nMętny i wątły.\n\nOdbicie jest słabe, ale dzwon wytrwale łapie równowagę i się kołysze.",
       "kr_sha256": "a3650752b3063648dd5069b9a42df9d25f7abeadeb37035d200d41f4922da1fa",
-      "en_sha256": "6dbf77333e3329fd1f793769edf9f1e859732b8ab115d1117c259cc4e89ec591",
-      "origin": "ai"
+      "en_sha256": "6dbf77333e3329fd1f793769edf9f1e859732b8ab115d1117c259cc4e89ec591"
     },
     "dataList[id=90109102].behaveDesc": {
-      "pl": "Kto wyjdzie pierwszy?",
+      "pl": "Kto wystąpi?",
       "kr_sha256": "fbbd6e0e194eb5fc7fd0ef5ddc8794cb2e0de58e00cde32b96cb41e2477e1969",
-      "en_sha256": "7fb1dd3ff73779a7eb0a19b13664af82085713e07267b88242b475fc548001a2",
-      "origin": "ai"
+      "en_sha256": "7fb1dd3ff73779a7eb0a19b13664af82085713e07267b88242b475fc548001a2"
     },
     "dataList[id=90109102].failureDesc[#0]": {
-      "pl": "Zepchnąłeś dzwon za daleko. Przechyla się i pada na ziemię z ciężkim łoskotem.\n\nNie da się już postawić go na nogi.\n\nJego dawna rola, raz utracona, nigdy nie wróci.",
+      "pl": "Środek ciężkości przechylił się za bardzo i dzwon z hukiem runął na ziemię.\n\nNie da się go podnieść.\n\nSkoro raz upadł, jego pierwotna rola skończyła się na zawsze.",
       "kr_sha256": "db0bb4ebba4ef4f7c5dbbb3b22358a516bd1961d7f7cc4f14449ff51141ad791",
-      "en_sha256": "9abda25bcb518fbddcd4af7427ca624817f8ee6f306dfa42bf2f2f4e09e0b26e",
-      "origin": "ai"
+      "en_sha256": "9abda25bcb518fbddcd4af7427ca624817f8ee6f306dfa42bf2f2f4e09e0b26e"
     },
     "dataList[id=90109102].successDesc[#0]": {
-      "pl": "Naciskasz go dalej, tak że dzwon niemal dotyka ziemi.\n\nLecz nie pada.\n\nZamiast tego odbija się mocniej niż kiedykolwiek i bije głośno. Głośniej niż jakikolwiek dzwon, jaki kiedykolwiek słyszałeś.",
+      "pl": "Odchylam go tak, że niemal dotyka ziemi.\n\nA jednak się nie przewrócił.\n\nZ jeszcze mocniejszym odbiciem pochylił się do przodu i wydał ogromny, donośny dźwięk, jakiego dotąd nie słyszeliśmy.",
       "kr_sha256": "255ade5c4c61b4f42eb30401efef7d3f7a945b2c7901ff5eeccd0a16588e680e",
-      "en_sha256": "bfef023143bfa6141c82becd218c04d58bd1df1aa6955bf6f038b04777331dd0",
-      "origin": "ai"
+      "en_sha256": "bfef023143bfa6141c82becd218c04d58bd1df1aa6955bf6f038b04777331dd0"
     }
   }
 }

@@ -6,10 +6,9 @@
       "en_sha256": "3977fa4ab074cf36ca477e718c90cbfcbde617fef0aaad0f90fbfde4ec136ae6"
     },
     "dataList[id=battle_break_10805_1].dlg": {
-      "pl": "Bwegh...",
+      "pl": "Bueee…",
       "kr_sha256": "a44f911cef19f11f6ace9716ae048995e1f80adabdbb7e4855475a48bcd2035c",
-      "en_sha256": "5b9ec10061d868856183e749e71938897e2b8be0e3ce9c3c39164244c07cfe54",
-      "origin": "ai"
+      "en_sha256": "5b9ec10061d868856183e749e71938897e2b8be0e3ce9c3c39164244c07cfe54"
     },
     "dataList[id=battle_clear_10805_1].desc": {
       "pl": "Zwycięstwo",
@@ -17,10 +16,9 @@
       "en_sha256": "0c2da8a1e7ba0be26f0cf72e7344ed93faadc6f099de861d2dacc8ac4a99f895"
     },
     "dataList[id=battle_clear_10805_1].dlg": {
-      "pl": "Uff. To jakoś załatwione. ...To pomoże uwolnić więcej technologii, prawda?",
+      "pl": "Uff. Jakoś poszło. …To chyba choć trochę pomogło wyzwoleniu technologii, prawda?",
       "kr_sha256": "e4861d2f3a4dd4e184485bbf1c8bec8b04cccf4955341388bf45a56fb5c86239",
-      "en_sha256": "85a6189f53e3c07dbec40e73bfc280472e45f9193cccf8693e0e355fa34c293a",
-      "origin": "ai"
+      "en_sha256": "85a6189f53e3c07dbec40e73bfc280472e45f9193cccf8693e0e355fa34c293a"
     },
     "dataList[id=battle_clear_ex_10805_1].desc": {
       "pl": "Zwycięstwo EX CLEAR",
@@ -28,10 +26,9 @@
       "en_sha256": "46094ed5e125249a8d026c696fa1e0d735319ee95cbb3eda51267a150b12986a"
     },
     "dataList[id=battle_clear_ex_10805_1].dlg": {
-      "pl": "Ahah! Skoro to zrobione, napijmy się czegoś baśniowego... Oh, znowu przepadłam w tej bredni... Wracajmy.",
+      "pl": "Ahaha! Skoro już po wszystkim, to nalewki z wróż… Ach, znowu bzdury plotę… Wracajmy.",
       "kr_sha256": "d9fa62e878fb55d28a4de6d4080aadfa8461d126785e5222e9bdfb930bce58ff",
-      "en_sha256": "62ad592f2c2e9387c3026853e8180eb6ddd10422fc42b38af4d5256401b0cb14",
-      "origin": "ai"
+      "en_sha256": "62ad592f2c2e9387c3026853e8180eb6ddd10422fc42b38af4d5256401b0cb14"
     },
     "dataList[id=battle_dead_10805_1].desc": {
       "pl": "Śmierć sojusznika",
@@ -39,10 +36,9 @@
       "en_sha256": "eebaab5b4f511d3e29fd9ffa54b4dd988c5b1b4fe5284777db47909464c4d2a5"
     },
     "dataList[id=battle_dead_10805_1].dlg": {
-      "pl": "Bah... Musiałeś pozostać lepkim... aż do gorzkiego końca...",
+      "pl": "Ach… lepkie… aż do samego… końca…",
       "kr_sha256": "37c968d08f8cf97cbf97f39706cf4dffb0029063c7ec60aef123687b9b55506a",
-      "en_sha256": "08f5e4e9e97ec4ef74a15fdeafa03c05c3906731ddf90a768f89e6a92b3e24d7",
-      "origin": "ai"
+      "en_sha256": "08f5e4e9e97ec4ef74a15fdeafa03c05c3906731ddf90a768f89e6a92b3e24d7"
     },
     "dataList[id=battle_defeat_10805_1].desc": {
       "pl": "Porażka",
@@ -50,10 +46,9 @@
       "en_sha256": "c042d1d12f19d17b9cd47e4060e47cecce7eae63306e79578ba5013276f5e528"
     },
     "dataList[id=battle_defeat_10805_1].dlg": {
-      "pl": "Diabli wzięli... Nie udało się wyzwolić. Nic nie wychodzi.",
+      "pl": "Cholera… Nie udało nam się niczego wyzwolić. Nic nie wychodzi.",
       "kr_sha256": "85ec65e014c8b952f5cac6d7f9897cc259388dc5617deef5c21dddcd9aed2edb",
-      "en_sha256": "9432289bac89460ec19b5c816232b92ff11f28029fe2838f80ab39092746d241",
-      "origin": "ai"
+      "en_sha256": "9432289bac89460ec19b5c816232b92ff11f28029fe2838f80ab39092746d241"
     },
     "dataList[id=battle_endcommand_10805_1].desc": {
       "pl": "Rozpoczęcie ataku",
@@ -61,10 +56,9 @@
       "en_sha256": "5481ba54ef98f17aeda583cc39dc047f91902daf9dff753833e8f8300af205ce"
     },
     "dataList[id=battle_endcommand_10805_1].dlg": {
-      "pl": "No to ruszam!",
+      "pl": "Idę!",
       "kr_sha256": "19dec1a49709e089a9f2e7a1f047ffab137eb0359fb896acea893afb1d3f19df",
-      "en_sha256": "3cd82e5072fb58f400985d67efba530dc9b46c7c0014e974963245e3d0c62132",
-      "origin": "ai"
+      "en_sha256": "3cd82e5072fb58f400985d67efba530dc9b46c7c0014e974963245e3d0c62132"
     },
     "dataList[id=battle_enemy_break_10805_1].desc": {
       "pl": "Przełamanie wroga",
@@ -72,10 +66,9 @@
       "en_sha256": "80f3f9bd68dd7d29df54e6c67a899d236b7fbd56205b2432412dcc30b9c39ef0"
     },
     "dataList[id=battle_enemy_break_10805_1].dlg": {
-      "pl": "Toast! ...Mam na myśli, czyste trafienie, prawda?",
+      "pl": "Po kielichu!… Znaczy, po łbie, co?",
       "kr_sha256": "22a099337dda5e6086c59d1e379d88b8d91f2e6e4231c50c52be67a1f2c3ecbc",
-      "en_sha256": "32af12c9c662671df967a601d5b11e1f5b9144c6c71e5d9b5618ff3aa5c8f81a",
-      "origin": "ai"
+      "en_sha256": "32af12c9c662671df967a601d5b11e1f5b9144c6c71e5d9b5618ff3aa5c8f81a"
     },
     "dataList[id=battle_kill_10805_1].desc": {
       "pl": "Pokonanie wroga",
@@ -83,10 +76,9 @@
       "en_sha256": "8fdeb3f2d4210fc6ea523382eac310dcdd0bc5919ec870e775b15f8a3e6f35f2"
     },
     "dataList[id=battle_kill_10805_1].dlg": {
-      "pl": "Zbity przez trunkę.",
+      "pl": "Padł jak po flaszce.",
       "kr_sha256": "57962c094c8115e1cd82cb014cc602a269d55d24106ea62eaf63f205143a552f",
-      "en_sha256": "181e738f832aa03fdc26248bb5730381af372f2c48576b75fe716b1583a36fcb",
-      "origin": "ai"
+      "en_sha256": "181e738f832aa03fdc26248bb5730381af372f2c48576b75fe716b1583a36fcb"
     },
     "dataList[id=battle_select_10805_1].desc": {
       "pl": "Wybór w walce",
@@ -94,10 +86,9 @@
       "en_sha256": "99fe376fc62ef9591e5d66aafd3af6bdd944f0bce2c2a6fdda499e5c08bbad9b"
     },
     "dataList[id=battle_select_10805_1].dlg": {
-      "pl": "Nie w nastroju, proszę krótko.",
+      "pl": "Mam podły nastrój, więc proszę krótko i na temat.",
       "kr_sha256": "61925ad9e6cca079b3ba9cf65eb955bae6ea0ee8fe831c949e643420556c9db4",
-      "en_sha256": "19bb2bf07ee44d3dc669945e1ae71a15607766e5155b0078e46aad3a3fc0950f",
-      "origin": "ai"
+      "en_sha256": "19bb2bf07ee44d3dc669945e1ae71a15607766e5155b0078e46aad3a3fc0950f"
     },
     "dataList[id=battleentry_10805_1].desc": {
       "pl": "Wejście na etap",
@@ -105,10 +96,9 @@
       "en_sha256": "0090ef65d9c8f1042edb61bac1b5d9d3e2528fad35bcdd7636892ed199585206"
     },
     "dataList[id=battleentry_10805_1].dlg": {
-      "pl": "Ugh... To galaretowate.",
+      "pl": "Yy… ciapie się.",
       "kr_sha256": "e5507f4bc11b61ae1d85e877996831de778c75a474720247bfce7e2ff1f378b6",
-      "en_sha256": "9de544b34e9e20ea9e58786bbee4aa49104d278ccb4d9e1d86204e028aa19e91",
-      "origin": "ai"
+      "en_sha256": "9de544b34e9e20ea9e58786bbee4aa49104d278ccb4d9e1d86204e028aa19e91"
     },
     "dataList[id=choice_fail_n_10805_1].desc": {
       "pl": "Nieudana próba",
@@ -116,10 +106,9 @@
       "en_sha256": "62da74d0e1ac5a1550076fd911271aa22d1a8b1b6c310209ff7cbe68dc132443"
     },
     "dataList[id=choice_fail_n_10805_1].dlg": {
-      "pl": "Ugh, to wina tej rzeczy, że wchodzi w drogę.",
+      "pl": "Yy, to dlatego, że to coś przeszkadza.",
       "kr_sha256": "8b241277644858fc8c3fb0c4c1c5ae388f413ec3acf77863ddaecaba1ef27e1b",
-      "en_sha256": "190ca68bce633b50dc7ac3df191be55cffd7135a8daa67da0a192c330b3ebc62",
-      "origin": "ai"
+      "en_sha256": "190ca68bce633b50dc7ac3df191be55cffd7135a8daa67da0a192c330b3ebc62"
     },
     "dataList[id=choice_success_p_10805_2].desc": {
       "pl": "Udana próba",
@@ -127,10 +116,9 @@
       "en_sha256": "8e3ea1f5a902feb0b10cb16e9f30b8676f68bff7ecf2dd3d103f416ba7506302"
     },
     "dataList[id=choice_success_p_10805_2].dlg": {
-      "pl": "Obserwacja z kleistą zawziętością opłaciła się.",
+      "pl": "Przykleiłam się do obserwacji i proszę.",
       "kr_sha256": "5ed5b445bc3b66f9baa3185d85d9e5758076a90c6f51f40ff22db0c9e46ba1c6",
-      "en_sha256": "4123faf839c9e8e20f59ab646ee4d4e9c808d51b5e11497976fb6ed417dc0572",
-      "origin": "ai"
+      "en_sha256": "4123faf839c9e8e20f59ab646ee4d4e9c808d51b5e11497976fb6ed417dc0572"
     },
     "dataList[id=formation_10805_1].desc": {
       "pl": "Wybór do składu",
@@ -138,10 +126,9 @@
       "en_sha256": "870a8ffd98f4f2bd5041ee4cebde82de4bdeb253fac88c5469a2f15f15614186"
     },
     "dataList[id=formation_10805_1].dlg": {
-      "pl": "Chodźmy uwolnić trochę technologii. Nie jestem aż tak obita w tym, więc... Mogę być odrobinę powolna.",
+      "pl": "Chodźmy wyzwalać technologię. Jeszcze się nie przyzwyczaiłam… więc będę trochę wolniejsza.",
       "kr_sha256": "a669aa4f1b60b3d72ed003671f97dcfa0678813887ba3f901d94417b9475cc09",
-      "en_sha256": "fbd943c32b8b62d28f8c21f1d5a8267c0a32e9a077368909e6b3316bc1401f50",
-      "origin": "ai"
+      "en_sha256": "fbd943c32b8b62d28f8c21f1d5a8267c0a32e9a077368909e6b3316bc1401f50"
     },
     "dataList[id=gacksung_10805_1].desc": {
       "pl": "Synchronizacja",
@@ -149,10 +136,9 @@
       "en_sha256": "9341ec2398fd2d9b7f73bd11722ac15c4bf18328298088e9a37c33bd697eae34"
     },
     "dataList[id=gacksung_10805_1].dlg": {
-      "pl": "Oh, radość... Dostaję uznanie za tę bzdurę... Nie jestem pewna, jak mam się z tym czuć.",
+      "pl": "Czyli… nawet za coś takiego dostaje się uznanie… Nie wiem, cieszyć się czy złościć.",
       "kr_sha256": "ed71372fa18fb7920fcd0f3a3c56dbc484a3df4929344135cfe4a52a0ceaf201",
-      "en_sha256": "f51e6e07311e105d62b1219cb66818319d3a3ccea147efe100a85f13724c2794",
-      "origin": "ai"
+      "en_sha256": "f51e6e07311e105d62b1219cb66818319d3a3ccea147efe100a85f13724c2794"
     },
     "dataList[id=get_10805_1].desc": {
       "pl": "Pozyskanie Tożsamości",
@@ -160,10 +146,9 @@
       "en_sha256": "692d08fcab20546e6f9d71b69fd70b72c39cff5cdac63cf9d830e8599a92505b"
     },
     "dataList[id=get_10805_1].dlg": {
-      "pl": "Haah... Proszę, wstrzymaj ten śmiech. Czy wygląda na to, że nosiłam to, bo mi się podobało?",
+      "pl": "Haa… Proszę się nie śmiać. Myśli pan, że włożyłam to świństwo, bo mi się podoba?",
       "kr_sha256": "a53e5666f572694097aecd0d7e62502bd74dcafc758166ba11ef78fe4f887503",
-      "en_sha256": "3c8e5000460b46297bb1f0d7cecc94ecdec358bf7919e4c2550cf8444e7d3d75",
-      "origin": "ai"
+      "en_sha256": "3c8e5000460b46297bb1f0d7cecc94ecdec358bf7919e4c2550cf8444e7d3d75"
     },
     "dataList[id=lobby_morning_10805_1].desc": {
       "pl": "Poranne powitanie",
@@ -171,10 +156,9 @@
       "en_sha256": "e12824b5399ce682d507a2c8335e53acf8be4c36687fe8d58165fcdcfb67b6b4"
     },
     "dataList[id=lobby_morning_10805_1].dlg": {
-      "pl": "Jest rano, a już czuję się jak ścierwo... Oh, wybacz, słyszałeś to? Ale... to naprawdę prawda.",
+      "pl": "Od rana podły nastrój… Ach, słyszał pan? Ale… to szczera prawda.",
       "kr_sha256": "f376ec678d99bd86b7662b92bfca0d7996d9224755a22e1f5b1936600c0208fb",
-      "en_sha256": "a21d4ff7dabcbdf54596201852d16c2b81ee73965e02af726171c68917da7182",
-      "origin": "ai"
+      "en_sha256": "a21d4ff7dabcbdf54596201852d16c2b81ee73965e02af726171c68917da7182"
     },
     "dataList[id=lobby_night_10805_1].desc": {
       "pl": "Wieczorne powitanie",
@@ -182,10 +166,9 @@
       "en_sha256": "af11e0a68ae3807a09d7b738c1a3b3e4ed9cd548c8122ad549af3d26e06ac982"
     },
     "dataList[id=lobby_night_10805_1].dlg": {
-      "pl": "Plusy, mówisz? Patrz no na to. Skrzydła świecą. Nie trzeba włączać świateł nocą. Zdaje się, że to jedyny plus, jaki ma.",
+      "pl": "Zalety… Proszę spojrzeć. Skrzydła świecą w ciemności. W nocy nie trzeba zapalać światła. Jedyna zaleta.",
       "kr_sha256": "d5c42ae90dd3ea2bfdad75e10bb9fc75762d0aa0a03fb1bef69112541af9f1f1",
-      "en_sha256": "376f4d44e2fc34bece36179153012859b2f6d20560c2d4868b7193f8470c795c",
-      "origin": "ai"
+      "en_sha256": "376f4d44e2fc34bece36179153012859b2f6d20560c2d4868b7193f8470c795c"
     },
     "dataList[id=lobby_noon_10805_1].desc": {
       "pl": "Popołudniowe powitanie",
@@ -193,10 +176,9 @@
       "en_sha256": "9c20a2e8184aa0a58a6f96af579442d26f87f7255fabc1e062c99732d027802d"
     },
     "dataList[id=lobby_noon_10805_1].dlg": {
-      "pl": "Wiesz, ta lepka rzecz ma obrzydliwy smak. Skąd wiem...? Nie chciało mi się zdejmować jej w porze lunche, i... zatrzymajmy się tu.",
+      "pl": "Wie pan co? To lepkie coś smakuje paskudnie.\nSkąd wiem…? Nie chciało mi się tego zdejmować na obiad i… Na tym poprzestańmy.",
       "kr_sha256": "bcc5f0d95cbbb68903cd9ffbbce88cd2060a41fd05060245c1fba540b1c57a69",
-      "en_sha256": "0323b9127671fccb34299f147d74ca57ee3cc44213d394e022921abf8af08568",
-      "origin": "ai"
+      "en_sha256": "0323b9127671fccb34299f147d74ca57ee3cc44213d394e022921abf8af08568"
     },
     "dataList[id=neglect_10805_1].desc": {
       "pl": "Bezczynność",
@@ -204,10 +186,9 @@
       "en_sha256": "ab0171ca0494d441cb6fe96e2efbe1c2a129f1d87cd6c17f03613cfd111149dd"
     },
     "dataList[id=neglect_10805_1].dlg": {
-      "pl": "Haah... Nawet nie mam ochoty siadać, ta rzecz przykleja się do krzeseł, jeśli spróbuję...",
+      "pl": "Haa… Nawet usiąść się nie chce, bo wszystko przylepia się do krzesła…",
       "kr_sha256": "699fa74c842479663faea30d2a09d43a41b0bf26036d456523c726df747792b3",
-      "en_sha256": "13194fe84304c7c3622e6de94c879db16772e1d9d68e955ed76af9e0d2db0dd2",
-      "origin": "ai"
+      "en_sha256": "13194fe84304c7c3622e6de94c879db16772e1d9d68e955ed76af9e0d2db0dd2"
     },
     "dataList[id=smalltalk_10805_1].desc": {
       "pl": "Rozmowa 1",
@@ -215,10 +196,9 @@
       "en_sha256": "d8327e49baa7a80f1b8defc3401ed37a42b9d7b85b6c0f3e613314864c7823c1"
     },
     "dataList[id=smalltalk_10805_1].dlg": {
-      "pl": "Dziwnie rzecz biorąc... podczas gdy ciągnie mój nastrój na dno beczki, nie jest właściwie tak ciężki, jak wygląda.",
+      "pl": "Dziwne… Ducha przygniata do ziemi, ale jak na swój wygląd wcale nie jest ciężkie.",
       "kr_sha256": "39e9a6cc966eb06366dbea381034bc3c6baed837064076c88f94fa200fb6aed6",
-      "en_sha256": "5179ccabc85f4c90f086c2d923afbf8efdb110ec4c43f8b82109ea98e630570c",
-      "origin": "ai"
+      "en_sha256": "5179ccabc85f4c90f086c2d923afbf8efdb110ec4c43f8b82109ea98e630570c"
     },
     "dataList[id=smalltalk_10805_2].desc": {
       "pl": "Rozmowa 2",
@@ -226,10 +206,9 @@
       "en_sha256": "5667ed9b7c638fc696d15f04daa524129cb2c0d508d0ad864d0321c196679e8d"
     },
     "dataList[id=smalltalk_10805_2].dlg": {
-      "pl": "Ahah! ...D-Daj mi spokój, proszę... Haah, śmieję się jak pijacy, odkąd to założyłam. To beznadziejne.",
+      "pl": "Ahaha! …P-proszę odejść… Haa, odkąd to włożyłam, ciągle śmieję się jak pijaczyna. Wkurzające.",
       "kr_sha256": "d030ca37fd1c613bfb62946e621d48be86ddf1c9f9de93b1d35415cd1c309ae5",
-      "en_sha256": "d30de5e7b0613dda1b97e27febf54b38cb9003c4329be01a64a8ba3eaaa23c93",
-      "origin": "ai"
+      "en_sha256": "d30de5e7b0613dda1b97e27febf54b38cb9003c4329be01a64a8ba3eaaa23c93"
     },
     "dataList[id=smalltalk_10805_3].desc": {
       "pl": "Rozmowa 3",
@@ -237,10 +216,9 @@
       "en_sha256": "aacd498edfed5f3978d9299ac7428f48d6348071bc1c00bf0dade7576403c647"
     },
     "dataList[id=smalltalk_10805_3].dlg": {
-      "pl": "...Ile razy masz pytać? Nie umiem latać. No, spójrz, jak małe są te skrzydła, i... Haah, odpuść.",
+      "pl": "…Mówię przecież, że nie umiem latać, ile razy można pytać? Z takimi małymi skrzydełkami… Haa, dajmy spokój.",
       "kr_sha256": "6f9755ebf0f562a14eb4ede1f551433b53594e45987a55430859395be452a8e4",
-      "en_sha256": "77daaf846b8994ff3dcc4178cdb1e447e8692e7e95c47c30dc6cadc8caab5545",
-      "origin": "ai"
+      "en_sha256": "77daaf846b8994ff3dcc4178cdb1e447e8692e7e95c47c30dc6cadc8caab5545"
     },
     "dataList[id=smalltalk_10805_4].desc": {
       "pl": "Rozmowa po synchronizacji 1",
@@ -248,10 +226,9 @@
       "en_sha256": "9025c513445fdc92e21675fa2270acaf1579626457e3ee8fd320430b9a2c7252"
     },
     "dataList[id=smalltalk_10805_4].dlg": {
-      "pl": "Mmm... Kieliszek wina baśniowego... Co sprawia, że wciąż powiem takie rzeczy? Kierowniku! Znasz odpowiedź, prawda?!",
+      "pl": "Mmm… kieliszeczek nalewki z wróżek… Czemu ja w ogóle takie rzeczy gadam? Kierowniku! Pan wie, prawda?!",
       "kr_sha256": "8eeb8cc49e334d3159399bea0f6374b396f24f59352e644c822edd9580f8e0fd",
-      "en_sha256": "fdd95523727aa0013e6ff5cfa2453a479656102458adb1c46f3a6961d0a6958a",
-      "origin": "ai"
+      "en_sha256": "fdd95523727aa0013e6ff5cfa2453a479656102458adb1c46f3a6961d0a6958a"
     },
     "dataList[id=smalltalk_10805_5].desc": {
       "pl": "Rozmowa po synchronizacji 2",
@@ -259,10 +236,9 @@
       "en_sha256": "07acdb67bce97a9af6a88dbe6db0fc03f455593a1d4831b027c98b6d56e4bec6"
     },
     "dataList[id=smalltalk_10805_5].dlg": {
-      "pl": "Wciąż nie wiem, czemu muszę używać tej rzeczy... ale, staje się coraz znajomsza, im dalej jej używam. Nie! Nie mówię o tej galaretowatej rzeczy, mam na myśli konkretnie broń!",
+      "pl": "Nadal nie wiem, czemu muszę tego używać… ale im dłużej używam, tym lepiej mi idzie.\nNie! Nie chodzi mi o tę galaretę, tylko o używanie tego jako broni!",
       "kr_sha256": "4b51d2ead2cf6f4934b4875432d94bf5ee7eba6200e6622145f60b44ae85764e",
-      "en_sha256": "d5b0a3d0f56bfaf44664bcdd10f598c9b5182266714d9c3a7e58735e1ded55d9",
-      "origin": "ai"
+      "en_sha256": "d5b0a3d0f56bfaf44664bcdd10f598c9b5182266714d9c3a7e58735e1ded55d9"
     }
   }
 }

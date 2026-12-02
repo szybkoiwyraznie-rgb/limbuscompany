@@ -8,7 +8,7 @@
 > w milczeniu patrzę na to, co zawisło nad nami:
 > pajęczą sieć utkaną z czerwonej nici.
 
-> **Uwaga dla czytelnika:** tekst w wersji polskiej; kolejność scen według Teatru Opowieści i tabel etapów gry (`wiedza/indeks_fabuly.json`). Sceny bez przekładu pozostają w oryginale (angielskim). 59 scen(y) w tej Czytance to jeszcze wersja angielska.
+> **Uwaga dla czytelnika:** tekst w wersji polskiej; kolejność scen według Teatru Opowieści i tabel etapów gry (`wiedza/indeks_fabuly.json`). Sceny bez przekładu pozostają w oryginale (angielskim). 57 scen(y) w tej Czytance to jeszcze wersja angielska.
 
 ## Sceny fabularne
 
@@ -431,7 +431,7 @@ With Vergilius's words hanging heavily over us, we made our way into the Backdoo
 
 *— Przed walką —*
 
-**Announcer** (*LCE Department*): Arriving at the LCE Department.
+**Spiker** (*LCE Department*): Arriving at the LCE Department.
 
 #### LCE Research Team Lab. Sector
 
@@ -2621,7 +2621,7 @@ She did not cast even a sideways glance toward me, as though to say that so long
 **Ryōshū:** *sigh* Let's go again, C.H....
 **Gwiazda Mądrości Ziemi:** ...
 Her quiet gaze was fixed intently on Ryōshū's wounded form.
-**Announcer** (*LCD Research Team*): Facility power restoration complete.
+**Spiker** (*LCD Research Team*): Facility power restoration complete.
 The PA system buzzes, and the whirring sounds I assume to be coming from the reactivated elevators begin filling the hallways.
 **Gwiazda Mądrości Ziemi:** .......
 **Ryōshū:** ... Crawling back to the House of Spiders... with that, huh?

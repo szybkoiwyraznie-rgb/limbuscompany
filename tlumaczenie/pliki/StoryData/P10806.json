@@ -1,0 +1,179 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Gdzieś w zaułku bar z zupą wołową z makaronem.",
+      "kr_sha256": "81607efdabbf12e52a6e0c39a3fe5183186907c8da0ffdf644fd2cdf51408078",
+      "en_sha256": "e6047a8ee1fec7d31b41fd82873b632689f29c6a532023a9c825432c01af6ff6"
+    },
+    "dataList[id=10].content": {
+      "pl": "Ach… Przepraszam. Proszę zrobić tak jak ostatnio.",
+      "kr_sha256": "623d991564a44c105f6bff82e714cda6d7ee093a767d718f76db634b19438336",
+      "en_sha256": "79f5cf7ee43b7817f95dbaa1d3f53765ebfcdc5ef215055b1a6c6cdd0d909dfc"
+    },
+    "dataList[id=11].content": {
+      "pl": "Zapakować i przechować, tak? Ano dobrze~",
+      "kr_sha256": "66edf714085321b9473181b0363d82832aaa1fea3182c758375fe46ca5a40c49",
+      "en_sha256": "4b26f3f5ef9d71c2bc8a157d8f196c4f1530a271f61108249ac08f9d115415e9"
+    },
+    "dataList[id=12].content": {
+      "pl": "Najwyraźniej nie pierwszy i nie drugi raz dziecko zostawiało jedzenie przez wezwanie.",
+      "kr_sha256": "be0ac6101bf2cace9c91642fc0d218721191342bff32958161d31292c195d797",
+      "en_sha256": "b40643fc6dad0251da1e03e6b051472850cb647aeba6e8038bf26c377eddc1ce"
+    },
+    "dataList[id=13].content": {
+      "pl": "Tak, jestem na zewnątrz. W którą stronę?",
+      "kr_sha256": "0f9e934fe9fecf3b9c5cee280837ceffa171e7aec6864c61fdec3637be3e9e95",
+      "en_sha256": "e435799f166caff17fc961f85106115dc635eba5219eff5be4732d72ef9c9645"
+    },
+    "dataList[id=14].content": {
+      "pl": "Haa… I jeszcze jedno. Owszem, sama prosiłam o takie rozwiązanie, bo trudno mi się zgrać z innymi, ale chciałabym mieć zagwarantowany chociaż czas na posiłek.",
+      "kr_sha256": "95e69e9292327807bb010a923d52cdaceb2240b74ecd1a497fccf27ed546853b",
+      "en_sha256": "ecc732503375eb75bff3ba0063e59c76322f5dc31881fb1bd0254b9af866d11d"
+    },
+    "dataList[id=15].content": {
+      "pl": "…No nie! Jak wracam, to makaron jest cały rozmiękły! To ma sens, żebym mogła jeść same pierożki?",
+      "kr_sha256": "704cc2904907f2dba0ef8a445158c8bf2b2eb997ccd460397498c841a81dddd4",
+      "en_sha256": "1dbf415bdcc5ece52c9e9ca494f7b47691810a0837946157f95f5774ff3ea304"
+    },
+    "dataList[id=16].content": {
+      "pl": "Co?! Opakowanie U Corp. utrwalające stan? Wiadomo w ogóle, ile to kosztuje?",
+      "kr_sha256": "66a9480e35460a949e2c36a89703156f70b680bd5f56341fbb43cf7cd670be40",
+      "en_sha256": "36a3123f7d9ce63d1f0942cf3684652404ce6205191bf2da50717b5a132e00ea"
+    },
+    "dataList[id=17].content": {
+      "pl": "Dobra, nieważne! Proszę się rozłączyć.",
+      "kr_sha256": "5fe87cb2a64e684f84df42f36763432b507308af138eb693944efffb019c688d",
+      "en_sha256": "7e2f7edbc94cfb21def96efc7e22714a10d306d6fb9e4ec352083cc9263cd85c"
+    },
+    "dataList[id=18].content": {
+      "pl": "Dziecko ze złością przerwało połączenie.",
+      "kr_sha256": "f27df9ce610d287b1c11e8836e74dbf69491c77eb058b0fcbde295643bc6cde3",
+      "en_sha256": "736d5f29a7f7fdbd355b7232ab6a5c7fa8e4b4169e5b479910432abfb97f5b55"
+    },
+    "dataList[id=19].content": {
+      "pl": "Haa… Zamówiłam podwójną porcję, bo myślałam, że dziś będzie spokój. No naprawdę.",
+      "kr_sha256": "b0a37c94500ecbf19d8f1e6cf1e58e9b007847678d0b56d6d9f5516d468c95c0",
+      "en_sha256": "5bff8d5509ef0b5bea25d4bf028b73d77faddcc799dd91a869eb4939fd5482f6"
+    },
+    "dataList[id=1].content": {
+      "pl": "Dziecko siedziało samo przy stole i delektowało się obiadem.",
+      "kr_sha256": "1f54f16e2026b0f0b705a76cdc537fcb7b6719c7bcb980da1d64ab657d788db1",
+      "en_sha256": "8d804110a79716104e5329c5d4e03f2591ecd5d9ba7b6aa61cc0ff769d391fd5"
+    },
+    "dataList[id=20].content": {
+      "pl": "…Skoro mówią, że tylko mnie mogą to powierzyć, to co ja mam na to powiedzieć.",
+      "kr_sha256": "be4714d0b86e6a426c7f777da5421e1bf37a745f5f84d32b4cc0d5487ea35fea",
+      "en_sha256": "7c35eb1af2cbb8609f630503367d5d766432644a725b5e2c49ad5b827ff96d0d"
+    },
+    "dataList[id=21].content": {
+      "pl": "Wygląda na to, że nawet w Południowej Sekcji 4 Stowarzyszenia Liu dziecko należało do najlepszych. Szczególnie dobrze szła mu zamaszysta walka wręcz z szybkim doskokiem, idealna do rozprawiania się w pojedynkę z wieloma wrogami.",
+      "kr_sha256": "2451a1865b19de874424989ac118a4ef0e813e5926029eb3b0e54fff97ffd3bc",
+      "en_sha256": "d218ddff9c666f2678ff54e7e855e55aee2d46956f26e6a055b2b54c590c7a8c"
+    },
+    "dataList[id=22].content": {
+      "pl": "No… co z drugiej strony może znaczyć, że nie pasuje do Stowarzyszenia Liu, którego siłą jest współpraca.",
+      "kr_sha256": "58da81de2cc57497f53152ff1bac7c9b317ccb03067d40da038e89f007619877",
+      "en_sha256": "ca23d988f893a1245614d4eecd640034024cee9ca2ce2e25fe92309e283d6a2e"
+    },
+    "dataList[id=23].content": {
+      "pl": "Gdyby od początku łatwo dopasowywało się do innych, nie musiałoby teraz, przy rozjechanych porach posiłków, zrywać się w połowie jedzenia na zadanie, na które wszyscy mieli wyruszyć razem, prawda?",
+      "kr_sha256": "54e91f8365edf39f831656eccfa1b76be300dfa2541aa9f22f0c5328b4028a42",
+      "en_sha256": "11c05ba6464f9a09925f6a71b50c40dfd1832fe7efe33fcdcf47d82c8c29b272"
+    },
+    "dataList[id=24].content": {
+      "pl": "Ugh, kh!",
+      "kr_sha256": "ea981c753341af2b7b42a4fa4171ad273be9b2389401463f720f757a4b08f76f",
+      "en_sha256": "498203aacfa2d8758f019704018a061028e64b12ac7a6981a35d3554f80c1bc9"
+    },
+    "dataList[id=25].content": {
+      "pl": "Następny.",
+      "kr_sha256": "c22b8b2f856ce6379ff500dd796a86c70d24b0fca71fdc796b29d55c9f319180",
+      "en_sha256": "3afc86e0d447bbf9162f547b03ca0fc0c8f746dc161fc3ab269070be2f310e75"
+    },
+    "dataList[id=26].content": {
+      "pl": "I tak dziecko, z ostentacyjnie gniewną miną, kładzie wrogów jednego po drugim.",
+      "kr_sha256": "18595b54af8942884f38ba99bca8a4e2522719cfbc20bb83de47c9d84ebbb7c8",
+      "en_sha256": "efc02a50074ec519bdea84467d3250f6f71fdb3ba280222a3550b1d250d81507"
+    },
+    "dataList[id=27].content": {
+      "pl": "Tsk, tej gnidy nie da się przebić przez ten materiał!",
+      "kr_sha256": "d7fdf36aa195cc21d257ace78fa636e8c7f7abd0e45af5a3ec010db144b3833d",
+      "en_sha256": "a6ec3b6b2464aaecc9c0262211ed2f79a34588c2851aa822e04f785e101d7226"
+    },
+    "dataList[id=28].content": {
+      "pl": "Aaagh!",
+      "kr_sha256": "3303c02491c2f87de22156ee1529f451f614a0e5dfe11d9c1fbe076a37dd080d",
+      "en_sha256": "d174b3f3598f4baa24bae414d9c8373674ebcecca7ad50c63b5a2594393a439e"
+    },
+    "dataList[id=29].content": {
+      "pl": "Ha, czymś takim chce się przebić strój Stowarzyszenia?",
+      "kr_sha256": "c1deaf13350ba7c95a37cded2e7b36c9f901570fa97f5e45d6b83ec5fff2e6a7",
+      "en_sha256": "8a00302634d28befe0592f3860e567dacf6d376d04b625beaad93b6fb4d263a9"
+    },
+    "dataList[id=2].content": {
+      "pl": "Nie żeby bardzo stroniło od ludzi, ale też specjalnie za nimi nie przepadało. Taka już była jego natura.",
+      "kr_sha256": "067265ca12e3a1ea640f9633235a87cfee26ecd4b7bb0b643ca9f54e9c399032",
+      "en_sha256": "49c65b7893c87ac0e69a580ea70d6cbb922f6fb3bf1bb9c55491d52a250e89f5"
+    },
+    "dataList[id=30].content": {
+      "pl": "Z tak przytłaczającą szybkością, że nawet towarzysze wokół byli lekko skonsternowani. Szło jak burza.",
+      "kr_sha256": "52aa9f9034583ffd6cc77089f3f629143d5885ab3cde7b5b2a87ba9d690a2f22",
+      "en_sha256": "8ef7913b400b48ee2752519f13a6af04f96ac24f6ee3ba455a60533f7e60bba4"
+    },
+    "dataList[id=31].content": {
+      "pl": "T-ty…",
+      "kr_sha256": "83d2e7a925b594e550e86c81fd77cfacbef698eaf89d06c503d53343164ccc1b",
+      "en_sha256": "5287522d86411b62b0e1889bfc1540a6e5b1d9bd205c26ff667e5da4b6c3b3f7"
+    },
+    "dataList[id=32].content": {
+      "pl": "A kiedy pozostali wrogowie zawahali się przed dzieckiem…",
+      "kr_sha256": "79ebaaba431ba90706baf8a8394fa80d477ecf79040d1124247eea7949ddecb4",
+      "en_sha256": "885ebae8e28524f1e7eb11a026dd8adee71b712234b75e24cc611115179ffb5a"
+    },
+    "dataList[id=33].content": {
+      "pl": "…dziecko kiwnęło na nich ręką i powiedziało:",
+      "kr_sha256": "0b0554a6e2c213d31600443069e7840c6c68868efb2dacb20654bee069be34f8",
+      "en_sha256": "dbb0ccfc2c0eb39568121d84608d132e30f81667b994218c1d33a910c029219d"
+    },
+    "dataList[id=34].content": {
+      "pl": "Zapraszam, wszyscy naraz. Makaron mi rozmókł, więc jestem w podłym nastroju.",
+      "kr_sha256": "9f9909244e7581d686622c8edf8187037fa2f9e79bc4ab633300873c33f20ea9",
+      "en_sha256": "1afe51b7648ca3b583b931bfb09f5cab3b861ba7ad088792ef33e85d4d26f7bd"
+    },
+    "dataList[id=3].content": {
+      "pl": "Ludzie ze Stowarzyszenia Liu zwykle walą na posiłki całą hałaśliwą gromadą, ale dziecko było jakby z innej gliny.",
+      "kr_sha256": "1b914a7ccf6a19bffe6efd00c929890d8c0174820e7e5a6b4687f3f3f9e663f4",
+      "en_sha256": "3eb055cfdab51c8ecc72efe38892d1ed59e4283a3c61ab5cd2e582253bd767a8"
+    },
+    "dataList[id=4].content": {
+      "pl": "Mogłoby się pewnie wcisnąć między nich i jakoś się z nimi przepychać, ale najwyraźniej lepiej się czuje, jedząc w samotności.",
+      "kr_sha256": "2afa017733359affac64c68fed0665da3e0d1903985e4318f7b26c8bf3db211a",
+      "en_sha256": "4e31d367b4df67b0a1fb55013bc0780e08222d74869ce083dfef61e70881d76f"
+    },
+    "dataList[id=5].content": {
+      "pl": "…Ała, gorące. Tak, słucham.",
+      "kr_sha256": "ad23575e2553b9595f4a4cffbceeecdaa1b18bcad6fdb82d16483bfad0bb2e62",
+      "en_sha256": "99ef80903749e681cf84af9c5dd99ca3da2b45d5a615d778c08f57a4e69fe1f5"
+    },
+    "dataList[id=6].content": {
+      "pl": "Teraz…? Właśnie jem, może później…",
+      "kr_sha256": "185789c8ff7556f21f803376974acfb97fe53fa52e2ee01c28d95d4c0b2dbded",
+      "en_sha256": "1a7c72872cce513f344159d81f9f71d862793066609b43a6010267c7a64dfb42"
+    },
+    "dataList[id=7].content": {
+      "pl": "Rozumiem…",
+      "kr_sha256": "5a679b861dda2d36bd4203e97441f15974b49401a5ff9a0c25de31455f9e9d41",
+      "en_sha256": "bd4240e77e5350f6392f176066c0290fabc4148c7c5be2a20e69138e35b226e6"
+    },
+    "dataList[id=8].content": {
+      "pl": "No tak, może to wszystko przez pracę.",
+      "kr_sha256": "2530861b485d6a9008bc5b4cb4a3c767fae823b57abf3a9d6281b6e025b3c1fd",
+      "en_sha256": "d8bc57f722c66da40e25c243cdf52a636d7f69c0c0621e8774871c594b869446"
+    },
+    "dataList[id=9].content": {
+      "pl": "Ojejku, znowu nie dojedzone i lecisz?",
+      "kr_sha256": "9679a9bd25cf8e08415724ca9ada186a715790224d222574469999e0ea03ef68",
+      "en_sha256": "312f24696ce54999cb68ec9d09482142fc1da7e951b00055c980f728b222b2ef"
+    }
+  }
+}

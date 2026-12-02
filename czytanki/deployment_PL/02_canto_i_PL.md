@@ -809,66 +809,66 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Zapowiedź pojawia się w walce, zanim wydarzenie się zacznie.*
 
-**Punkt wyboru 1**
+**Punkt wyboru 1** — Śnieżka: wybór 1
 
-*Zapowiedź:* Pnącza rosnące po ziemi są uciążliwe.  
-Może jest szansa, by się ich pozbyć?
+*Zapowiedź:* Pnącza na ziemi przeszkadzają.  
+Czy nie ma sposobu, by się ich pozbyć?
 
-Serce porwane na tysiące strzępów musi być schowane przed wszystkimi oczami, więc wcisnęło się w ziemię i splątało.
+Serce rozdarte na tysiąc kawałków musiało pozostać przed wszystkimi ukryte, więc wryło się w ziemię i splątało w ciasny węzeł.
 
-Lecz ktoś musi wyciągnąć te cierniste korzenie,  
-bo nie ma rany, która mogłaby zostać niewykopana.
+A jednak ktoś musi chwycić te ciernie korzeni i wyrwać je na wierzch,  
+bo nie ma rany, której nie dałoby się rozdrapać.
 
-Grzesznicy spojrzeli na siebie nawzajem.  
-Być oplecionym kłującym, ostrym bólem nie chciałby nawet we śnie.
+Grzesznicy spojrzeli po sobie.  
+Bólu, który wwierca się w każdy skrawek ciała, nikt nie chciał, nawet we śnie.
 
-*Wybór:* Należy przekopać wyschłą ziemię.  
-Który Grzesznik był na to gotów?
+*Wybór:* Trzeba rozkopać suchą ziemię.  
+Który Grzesznik ją rozkopał?
 
-*Sukces:* Grzesznik szedł drżącym krokiem.  
-Gołymi rękami wykopał korzenie.
+*Sukces:* Grzesznik wyszedł chwiejnym krokiem.  
+Korzenie zostały wykopane gołymi rękami.
 
-W jego dłoniach były zwątpienia innych.  
-Grzesznik pojął…
+W garści została podejrzliwość wobec innych.  
+Grzesznik przeczuł,
 
-Że choć rana się zagoi, nieufność może zapaść głęboko w jego serce.
+że rana się zagoi, ale nieufność zakorzeniona w sercu może drążyć je już zawsze.
 
-*Porażka:* Grzesznik nie zdołał niczego wykopać.  
-To nie było łatwe zadanie — tak ciasno splątane, że głowy ani ogona nie dostrzeżesz.
+*Porażka:* Grzesznikowi nie udało się wykopać korzeni.  
+Pewnie dlatego, że splątały się tak ciasno, że nie sposób było odróżnić początku od końca.
 
-Ściskając się, wytrwała sieć włókien wciąż się rozrastała,  
-a Grzesznicy będą cierpieć dalej.
+Twarde pajęcze nici, wsparte tylko na sobie nawzajem, zaczęły poszerzać swoje terytorium  
+i jeszcze nie raz zadadzą Grzesznikom ból.
 
-**Punkt wyboru 2**
+**Punkt wyboru 2** — Śnieżka: wybór 5
 
-*Zapowiedź:* Owoc znów zrodził się na nowo.  
-Może to szansa, by zniszczyć go raz na zawsze?
+*Zapowiedź:* Jabłko odrosło.  
+Czy nie ma sposobu, by zniszczyć je doszczętnie?
 
-Grzesznicy wpatrywali się w jego twarz.  
-Przyglądali się zwietrzałym wspomnieniom w niej…
+Grzesznicy wpatrywali się w jego oblicze.  
+W zwietrzałe w nim wspomnienia.
 
-Aż po dziury po szkodnikach.
+W dziury wygryzione przez robaki.
 
-Jabłko nie dochodzi do zenitu, gdy dojrzeje do błyszczącej czerwieni.  
-Gdy jabłko brązowieje, pęka, marszczy się i przyciąga liche istoty…  
-Wtedy jabłko spotyka swoją złotą rozkosz.
+Jabłko nie osiąga szczytu wtedy, gdy dojrzeje do szkarłatu.  
+Gdy brązowieje, pęka i marszczy się, wabiąc nędzne stworzenia,  
+wtedy jabłko przeżywa swoją ekstazę.
 
-Grzesznicy wiedzieli, że nadszedł czas, by strącić jabłko na ziemię.
+Grzesznicy wiedzieli, że nadeszła pora, by strącić jabłko.
 
-*Wybór:* Jabłko jest odsłonięte na atak.  
-Który Grzesznik strąci jabłko w chwili jego rozkoszy?
+*Wybór:* Jabłko łatwiej teraz trafić.  
+Który Grzesznik strąci jabłko w chwili jego ekstazy?
 
-*Sukces:* Grzesznik strącił jabłko na ziemię.  
-Upadek brzmiał tępo.
+*Sukces:* Grzesznik strącił jabłko.  
+Upadło z głuchym łoskotem.
 
-Owoc pozbawiony był życiodajnej krwi od dawna; została tylko próżność.  
-Ten atak dał Grzesznikom choć na chwilę oddech.
+Bo owoc od dawna wypełnia nie sok, lecz pustka.  
+Dzięki temu ciosowi Grzesznicy choć na chwilę mogą odetchnąć.
 
-*Porażka:* Grzesznik nie zdołał strącić jabłka.  
-Z pewnością chwiejne serce Grzesznika sprawiło, że się zachwiał.
+*Porażka:* Grzesznikowi nie udało się strącić jabłka.  
+Chybił, bez wątpienia przez rozchwiane serce.
 
-Umysł to tak płytkie rzeczy.  
-W każdym umyśle znajdziesz poczucie niższości, co lubi umniejszać samego siebie.
+Serce to rzecz płytka.  
+Każdy w jakimś zakątku duszy nosi poczucie niższości, które każe mu uważać się za nic niewartego.
 
 **Części (anatomia):**
 
@@ -1058,25 +1058,25 @@ W każdym umyśle znajdziesz poczucie niższości, co lubi umniejszać samego si
 
 *Opis przy wcześniejszym spotkaniu: Gliniana Lalka Zagłady.*
 
-**Wydarzenie · Ludzka Ofiara** (piętro 2, sektor 3) — *Aneks kuchenny*
+**Wydarzenie · Człowiek na ofiarę** (piętro 2, sektor 3) — *Aneks kuchenny*
 
-*Zapowiedź:* W dali dostrzegasz gliniane laleczki.
+*Zapowiedź:* W oddali widać gliniane lalki.
 
-Grzebią w zwłokach, jakby czegoś szukali.  
-Nieustanne głosy żądające ofiary dzwonią w uszach.  
-Wyglądają, jakby w każdej chwili mogli na nas rzucić się z góry.
+Gliniane lalki przetrząsają zwłoki, jakby czegoś szukały.  
+Bez ustanku rozlega się wołanie o ofiarę.  
+Wyglądają, jakby w każdej chwili mogły się na nas rzucić.
 
-Nieopodal widać umierającego człowieka, łapiącego powietrze.  
-Czy poświęcić tę osobę?  
+Nieopodal leży konający człowiek, z trudem łapie oddech.  
+Złożyć go w ofierze?  
 A może…
 
-**Wybór 1:** Poświęcić osobę.
+**Wybór 1:** Złożyć w ofierze.
 
-Zadowolone gliniane laleczki zaniosły przyszłe zwłoki gdzieś w dal.
+Zadowolone gliniane lalki zarzuciły sobie na plecy konającego i zniknęły gdzieś w oddali.
 
-**Wybór 2:** Nie poświęcać osoby.
+**Wybór 2:** Nie składać ofiary.
 
-Rozgniewane waszą bezczynnością, gliniane laleczki rzuciły się na was.
+Gdy nic nie zrobiliśmy, rozgniewane gliniane lalki rzuciły się na nas.
 
 *Walka po tym wyborze:*
 
@@ -1084,28 +1084,28 @@ Rozgniewane waszą bezczynnością, gliniane laleczki rzuciły się na was.
 
 *Opis przy wcześniejszym spotkaniu: Gliniana Lalka Zagłady.*
 
-**Wybór 3:** Poświęcić Grzesznika.
+**Wybór 3:** Złożyć w ofierze Grzesznika.
 
-"Kierowniku, czy śruby ci się odkręciły?"
+“Kierowniku, odbiło ci?”
 
-Grzesznicy zdają się być rozgniewani twoją decyzją.
+Grzesznicy z oburzeniem żądają wyjaśnień.
 
-*Dalej: Ludzka Ofiara (ciąg dalszy poniżej).*
+*Dalej: Człowiek na ofiarę (ciąg dalszy poniżej).*
 
-**Ludzka Ofiara — ciąg dalszy** *(po wyborze „Poświęcić Grzesznika.”)*
+**Człowiek na ofiarę — ciąg dalszy** *(po wyborze „Złożyć w ofierze Grzesznika.”)*
 
-Wygląda na to, że Grzesznicy nie wchodzą w grę.
+Grzeszników chyba nie da się złożyć w ofierze.
 
-Czy poświęcić tę umierającą osobę?  
+Złożyć więc w ofierze konającego?  
 A może…
 
-**Wybór 1:** Poświęcić osobę.
+**Wybór 1:** Złożyć w ofierze.
 
-Zadowolone gliniane laleczki zaniosły przyszłe zwłoki gdzieś w dal.
+Zadowolone gliniane lalki zarzuciły sobie na plecy konającego i zniknęły gdzieś w oddali.
 
-**Wybór 2:** Nie poświęcać osoby.
+**Wybór 2:** Nie składać ofiary.
 
-Rozgniewane waszą bezczynnością, gliniane laleczki rzuciły się na was.
+Gdy nic nie zrobiliśmy, rozgniewane gliniane lalki rzuciły się na nas.
 
 *Walka po tym wyborze:*
 
@@ -1135,91 +1135,91 @@ Rozgniewane waszą bezczynnością, gliniane laleczki rzuciły się na was.
 
 *Zapowiedź pojawia się w walce, zanim wydarzenie się zacznie.*
 
-**Punkt wyboru 1**
+**Punkt wyboru 1** — Aztecki dysk: wybór 1
 
-*Zapowiedź:* Anomalia wygląda na zdenerwowaną.  
-Chyba czegoś pragnie — co jej dać?
+*Zapowiedź:* Anomalia chyba bardzo się rozgniewała.  
+Wygląda, jakby czegoś chciała. Co by jej dać?
 
-Jest wiele sposobów, by kogoś uspokoić,  
-ale ta Anomalia zdaje się najbardziej lubić podarunki.  
-Świeża porcja krwi być może zdoła ją uciszyć.
+Gniew można ugasić na wiele sposobów,  
+ale ta Anomalia chyba najbardziej lubi prezenty.  
+Może świeżo utoczona krew ją udobrucha.
 
-**Wybór 1:** Poświęcamy glinianą laleczkę.
+**Wybór 1:** Złożyć w ofierze glinianą lalkę.
 
-Żywa gliniana laleczka została wręczona Anomalii jako podarunek.  
-Zadowolona, Anomalia na chwilę ucichnęła.
+Daliśmy Anomalii w darze żywą glinianą lalkę.  
+Zadowolona Anomalia choć na chwilę złagodniała.
 
-**Wybór 2:** Poświęcić Grzesznika.
+**Wybór 2:** Złożyć w ofierze Grzesznika.
 
-*Dalej: ciąg dalszy poniżej.*
+*Dalej: Aztecki dysk: wybór 2 (ciąg dalszy poniżej).*
 
-**Ciąg dalszy wydarzenia** *(po wyborze „Poświęcić Grzesznika.”)*
+**Aztecki dysk: wybór 2 — ciąg dalszy** *(po wyborze „Złożyć w ofierze Grzesznika.”)*
 
-Chyba jeden z Grzeszników będzie musiał wypełnić rolę glinianej lalki.
+Chyba zamiast glinianej lalki trzeba będzie posłać Grzesznika.
 
-*Wybór:* Kto ukoi Anomalię?
+*Wybór:* Czy jest tu ktoś, kto przypadnie Anomalii do gustu?
 
-*Sukces:* Wygląda na to, że krew Grzesznika była wystarczająco świeża.  
-Nasycona, Anomalia na chwilę się uspokoiła.
+*Sukces:* Krew Grzesznika była chyba świeża.  
+Zadowolona Anomalia choć na chwilę się uspokoiła.
 
-*Porażka:* Chyba nie spodobała mu się krew Grzesznika.  
-Anomalia wygląda na jeszcze bardziej oszalałą niż wcześniej.
+*Porażka:* Krew Grzesznika chyba jej nie zasmakowała.  
+Anomalia rozgniewała się jeszcze bardziej.
 
-**Punkt wyboru 2**
+**Punkt wyboru 2** — Aztecki dysk: wybór 3
 
-*Zapowiedź:* Gorąco Anomalii męczy wszystkich.  
-By ukojić jej gniew, trzeba złożyć ofiarę.
+*Zapowiedź:* Płomienie Anomalii wszystkich wyczerpują.  
+Żeby uśmierzyć jej gniew, chyba jednak trzeba będzie coś jej dać.
 
-By osłabić płomień, potrzeba zimnej wody.  
-Nie mamy przy sobie wiader, więc wręczmy w podarku kogoś zimnego.
+Żeby osłabić płomień, potrzeba zimnej wody.  
+Wody nie mamy, więc dajmy jej w darze kogoś zimnego.
 
-**Wybór 1:** Poświęcamy glinianą laleczkę.
+**Wybór 1:** Złożyć w ofierze glinianą lalkę.
 
-Żywa gliniana laleczka została wręczona Anomalii jako podarunek.  
-Płomień skurczył się do drobnego migocania.
+Daliśmy Anomalii w darze żywą glinianą lalkę.  
+Płomień przygasł i zmalał.
 
-**Wybór 2:** Poświęcić Grzesznika.
+**Wybór 2:** Złożyć w ofierze Grzesznika.
 
-*Dalej: ciąg dalszy poniżej.*
+*Dalej: Aztecki dysk: wybór 4 (ciąg dalszy poniżej).*
 
-**Ciąg dalszy wydarzenia** *(po wyborze „Poświęcić Grzesznika.”)*
+**Aztecki dysk: wybór 4 — ciąg dalszy** *(po wyborze „Złożyć w ofierze Grzesznika.”)*
 
-Chyba jeden z Grzeszników będzie musiał wypełnić rolę glinianej lalki.
+Chyba zamiast glinianej lalki trzeba będzie posłać Grzesznika.
 
-*Wybór:* Czyje serce jest wśród nich najzimniejsze?
+*Wybór:* Kto z nich ma najbardziej skute lodem serce?
 
-*Sukces:* Grzesznik zdołał ostudzić żar Anomalii.  
-Płomień skurczył się do drobnego drgania.
+*Sukces:* Grzesznik ostudził płomienie Anomalii.  
+Ogień przygasł do małego płomyka.
 
-*Porażka:* Chyba Grzesznik był cieplejszy, niż myśleliśmy.  
-Anomalia zieje teraz jeszcze gwałtowniejszym płomieniem.
+*Porażka:* Grzesznik był chyba cieplejszy, niż myśleliśmy.  
+Anomalia bucha teraz jeszcze gorętszym płomieniem.
 
-**Punkt wyboru 3**
+**Punkt wyboru 3** — Aztecki dysk: wybór 5
 
-*Zapowiedź:* Czujesz niebezpieczny blask.
+*Zapowiedź:* Wyczuwasz niebezpieczny blask.
 
 Gwiazdy migoczą.  
-Gdy zaiskrzą, odbiorą nam wszystkim wzrok.  
-Jaki podarunek lubią gwiazdy?
+Gdy rozbłysną, odbiorą wszystkim wzrok.  
+Jaki dar spodobałby się gwiazdom?
 
-**Wybór 1:** Poświęcić Grzesznika.
+**Wybór 1:** Złożyć w ofierze Grzesznika.
 
-*Dalej: ciąg dalszy poniżej.*
+*Dalej: Aztecki dysk: wybór 6 (ciąg dalszy poniżej).*
 
-**Ciąg dalszy wydarzenia** *(po wyborze „Poświęcić Grzesznika.”)*
+**Aztecki dysk: wybór 6 — ciąg dalszy** *(po wyborze „Złożyć w ofierze Grzesznika.”)*
 
-Chyba jeden z Grzeszników będzie musiał wypełnić rolę glinianej lalki.
+Chyba zamiast glinianej lalki trzeba będzie posłać Grzesznika.
 
-*Wybór:* Czyj głos mógłby uśpić gwiazdy?
+*Wybór:* Czy ktoś ma głos, który ukołysze gwiazdy do snu?
 
-*Sukces:* Kołysanka Grzesznika wprawiła gwiazdy w głęboki sen.  
-Ich światło na jakiś czas zostawi nas w spokoju.
+*Sukces:* Przy kołysance Grzesznika gwiazdy chyba zapadły w głęboki sen.  
+Przez jakiś czas ich blask nie będzie się nami interesował.
 
-*Porażka:* Kołysanka Grzesznika ostatecznie obudziła gwiazdy.  
-Chyba zamierzają nas ukarać.
+*Porażka:* Kołysanka Grzesznika zamiast uśpić, obudziła gwiazdy.  
+Chyba chcą nas ukarać.
 
-Niewyobrażalnie jasny błysk spali nam wszystkim oczy.  
-Może przed naszą opaloną oczodołami rozpostre się kosmos.
+Niewyobrażalnie oślepiający blask wypali wszystkim oczy.  
+Kto wie, może przed wypalonymi oczami roztoczy się kosmos.
 
 ##### Umiejętności
 
@@ -1399,54 +1399,54 @@ Może przed naszą opaloną oczodołami rozpostre się kosmos.
 
 *Opis przy wcześniejszym spotkaniu: Wspominany zbłąkany weteran, Wspominany zrozpaczony weteran, Wspominany skorodowany weteran.*
 
-**Wydarzenie · Wieczny Odpoczynek** (piętro 3, sektor 2; ścieżka 1 z 2) — *Linia obrony 23-7, 13:00*
+**Wydarzenie · Wieczne wyzwolenie** (piętro 3, sektor 2; ścieżka 1 z 2) — *Linia obrony 23-7, 13:00*
 
-Słychać cichy głos.
+Skądś dobiega słabnący głos.
 
-"Proszę, pomóżcie…"
+Pomocy…
 
-Pójdziemy za dźwiękiem? A może…
+Pójść za głosem? A może…
 
-**Wybór 1:** Sprawdzamy źródło głosu.
+**Wybór 1:** Pójść tam, skąd dobiega głos.
 
-Żołnierz zmiażdżony pod gruzem jęczy w agonii.
+Przygnieciony gruzem po wybuchu żołnierz jęczy z bólu.
 
-"Zabijcie mnie, proszę… Zbyt to boli."
+“Błagam, zabijcie mnie… Tak bardzo boli.”
 
-Nie można zignorować tej osoby.  
-Kto dostanie rozkaz zesłać tego żołnierza w pokój?
+Nie możemy go tak po prostu zostawić.  
+Który z Grzeszników da mu ukojenie?
 
-*Dalej: Wieczny Odpoczynek (ciąg dalszy poniżej).*
+*Dalej: Wieczne wyzwolenie (ciąg dalszy poniżej).*
 
-**Wybór 2:** Ignorujemy głos.
+**Wybór 2:** Zignorować głos.
 
-Może to tylko twoje zmysły grają na złość.  
-Nie jest rzadkością, że wycie wiatru bierze się za ludzki głos.
+Może tylko się przesłyszeliśmy.  
+Wycie wiatru często brzmi jak ludzki głos.
 
-Postanowiliśmy przyspieszyć krok.
+Postanowiliśmy przyspieszyć kroku.
 
-**Wieczny Odpoczynek — ciąg dalszy** *(po wyborze „Sprawdzamy źródło głosu.”)*
+**Wieczne wyzwolenie — ciąg dalszy** *(po wyborze „Pójść tam, skąd dobiega głos.”)*
 
-Żołnierz przygnieciony przez gruz jęcza w agonii.
+Przygnieciony gruzem po wybuchu żołnierz jęczy z bólu.
 
-'Proszę, po prostu mnie zabij… To zbyt boli.'
+“Błagam, zabijcie mnie… Tak bardzo boli.”
 
-Nie można tego człowieka zignorować.
+Nie możemy go tak po prostu zostawić.
 
-*Wybór:* Kto pomoże temu żołnierzowi zaznać spokoju?
+*Wybór:* Który z Grzeszników da mu ukojenie?
 
-*Sukces:* "Dzięk…uję…"
+*Sukces:* “Dzię… kuję…”
 
-Sztylet w mgnieniu oka przebił serce żołnierza.  
-Rytm życia, czuty przez ostrze, wnet zamarł, a żołnierz zasnął z ulgą na twarzy.
+Sztylet w jednej chwili przebił serce żołnierza.  
+Tętno wyczuwalne w ostrzu szybko ustało, a żołnierz zasnął ze spokojem na twarzy.
 
-*Porażka:* "Gyaagh…!"
+*Porażka:* “Aaaagh…!”
 
-Sztylet wszedł w niewłaściwe miejsce.  
-Krwawe jęki żołnierza i twarz pełna grozy ciągnęły się jak wieczność.
+Sztylet poszedł w złą stronę.  
+Charczenie krwi w gardle żołnierza i przerażenie na jego twarzy ciągnęły się w nieskończoność.
 
-Po jakimś czasie cierpiący żołnierz zgasł.  
-W oczach mu zostały tylko żal i nienawiść.
+W końcu umęczony żołnierz wyzionął ducha.  
+Zostały po nim tylko oczy pełne żalu i nienawiści.
 
 **Spotkanie 15 · Walka** (piętro 3, sektor 2; ścieżka 2 z 2) — *Linia obrony 23-7, 13:00*
 
@@ -1466,28 +1466,28 @@ W oczach mu zostały tylko żal i nienawiść.
 
 *Opis przy wcześniejszym spotkaniu: Peccatulum Irae, Peccatulum Gulae (wariant 3).*
 
-**Wydarzenie · Spotkanie z Nieznośnym** (piętro 3, sektor 4; ścieżka 3 z 3) — *Linia obrony 23-7, 13:00*
+**Wydarzenie · Spotkanie z czymś nie do zniesienia** (piętro 3, sektor 4; ścieżka 3 z 3) — *Linia obrony 23-7, 13:00*
 
-*Zapowiedź:* Szurające odgłosy podskórnie drą się na nerwy.
+*Zapowiedź:* Chrobot drapie po uszach.
 
-W trakcie przemierzania wąskiego zaułka na drogę wypadła rojowisko karaluchów.  
-Szurający odgłos i widok wzbudzają niemal odruch wymiotny.
+Gdy przechodziliśmy wąskim zaułkiem, wysypało się na nas mrowie karaluchów.  
+Od tego chrzęstu i widoku zbiera się na wymioty.
 
-Czy przejść obok nich? A może…
+Prześlizgnąć się obok nich? A może…
 
-**Wybór 1:** Ostrożnie omijamy obrzydliwe rojowisko.
+**Wybór 1:** Choć to obrzydliwe, przejść ostrożnie, bo nie wiadomo, co się stanie.
 
-"Ewwww… Jeden mi wszedł na nogę!"
+“Fuuuj… wlazł mi na nogę!”
 
-Wszyscy zdołali przejść przez zaułek, lecz ich obrzydzenie jest wyraźnie widoczne.  
-Zdają się być zmęczeni tym doświadczeniem.
+Wszyscy przeszli przez zaułek cali, ale nikt nie ukrywa obrzydzenia.  
+Wyglądają na wyczerpanych psychicznie.
 
-**Wybór 2:** Wystarczy. Wraz z Grzesznikami miazżymy karaluchy.
+**Wybór 2:** Dość tego. Rozdeptywać karaluchy razem z Grzesznikami.
 
-"Ck..."
+“Tsk…”
 
-Gregor odwrócił głowę od tej masakry, zniechęcony.  
-Wkrótce potem rój rozzłoszczonych żołnierzy-robaków rzucił się na nas.
+Gregor z niesmakiem odwrócił głowę.  
+Wtedy rzucili się na nas rozwścieczeni żołnierze-robaki.
 
 *Walka po tym wyborze:*
 
@@ -1581,37 +1581,37 @@ Wkrótce potem rój rozzłoszczonych żołnierzy-robaków rzucił się na nas.
 
 *Zapowiedź pojawia się w walce, zanim wydarzenie się zacznie.*
 
-**Punkt wyboru 1**
+**Punkt wyboru 1** — Robaczywe Jabłko: wybór 1
 
-*Zapowiedź:* Może Złota Gałąź skrywa się w jabłku?
+*Zapowiedź:* Może Złota Gałąź ukrywa się w korpusie jabłka?
 
-Ciało jabłka pękło, a szalejący owoc wciąż rósł.  
-Naprawdę Złota Gałąź tam jest?
+Korpus jabłka pękł, a szalejący owoc ucichł.  
+Czy naprawdę jest w nim Złota Gałąź?
 
-"Idę sprawdzić!"  
-Yuri oznajmiła pozostałym.
+‘Pójdę sprawdzić!’
 
-Grzesznik z ręką owada wygląda na podnieconego.  
-Może chce iść z nią razem?
+powiedziała Yuri.  
+Grzesznik z robaczą ręką wygląda na czymś zaniepokojonego.  
+Czyżby chciał powiedzieć, że też musi iść?
 
-*Wybór:* Nie można po prostu wysłać Yuri tam samej.  
+*Wybór:* Nie można posłać tam Yuri samej.  
 Który Grzesznik zdoła ją ochronić?
 
-*Sukces:* Pęknięta skorupa owocu nagle zadrżała, jakby miała w każdej chwili skoczyć.
+*Sukces:* Pęknięcia uciszonego owocu zadrgały, jakby lada chwila miały się na nich rzucić.
 
-Grzesznik zdołał uciec, ale chyba Yuri już nie.  
-Miąższ owocu rozpuścił się, tworząc nowe ciało.
+Grzesznik zdołał uciec, ale Yuri chyba już nie.  
+Miąższ w mgnieniu oka się roztopił i utworzył nowy korpus.
 
-Nie czuj się zbyt winny. Jedno stracone życie to lepiej niż dwa.
+Nie obwiniaj się za bardzo. Lepiej stracić jedną osobę niż dwie.
 
-*Porażka:* Pęknięta skorupa owocu nagle zadrżała, jakby miała w każdej chwili skoczyć.
+*Porażka:* Pęknięcia uciszonego owocu zadrgały, jakby lada chwila miały się na nich rzucić.
 
-Grzesznik był zajęty zbyt bardzo, by dostrzec to na czas.  
-Zdołał uciec, ale wyszedł ranny.
+Grzesznik chyba tak się skupił na oględzinach, że zauważył to za późno.  
+Na szczęście zdołał uciec, ale nie obeszło się bez poważnych ran.
 
-Yuri zauważyła jeszcze później. Miąższ owocu zdążył już rozpuścić się z nią, tworząc nowe ciało.
+Yuri, która poszła razem z Grzesznikiem, spóźniła się jeszcze bardziej. Miąższ w mgnieniu oka roztopił się razem z nią i utworzył nowy korpus.
 
-Nieszczęście, ale nic nie poradzimy. Ranny jest już jeden z naszych.
+Szkoda, ale nic się nie da zrobić. U nas też ktoś został ranny.
 
 **Części (anatomia):**
 

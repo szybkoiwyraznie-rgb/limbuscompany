@@ -81,47 +81,47 @@ Bo dziecko… nigdy nie wiedziało, kiedy jego oko rozbłyśnie.
 
 ## Pracownik wycinania 3. klasy K Corp.: historia Hong Lu — Pracownik ekscyzji 3. klasy K Corp.
 
-The child spent his days and nights in that glass tube.
-It was to keep him in the "most stable state" as K Corp. determined.
-In that coffin of glass, the child's body sleeps all the time.
-Until he's woken up from the outside, that is.
-**Hong Lu** (*K Corp. Class 3 Excision Staff*): Ah~ Hard at work as usual, I see~ The ones that came here earlier left for lunch, I presume?
-**Excision Management Staff** (*K Corp.*): …….
-**Hong Lu:** Have you had your meal? What did you eat today?
-**Excision Management Staff:** …….
-**Hong Lu:** Not interested in food talk? Then...
-**Excision Management Staff:** Don't you ever get tired of yapping like that every day?
-**Hong Lu:** Ahh~ You're looking me in the eye at last~
-Perhaps the researcher was taking a moment to regret pressing the button to wake the child up.
-Among the employees called the Excision staff in K Corp., those belonging to Class 3 spend all of their time outside deployment to missions in those glass tubes.
-Since Class 3 staff inject themselves with heavy doses of the ampule more often than most other employees, they're forced to live in those tubes to raise the compatibility. The ampules could decay them if its configuration is ever so slightly off.
-**Excision Management Staff:** I'm just amazed you can blather on as soon as you get up... It's not just ordinary sleep, you're put in suspended animation.
-**Hong Lu:** Well~ It's something I could get used to.
-As they mentioned, their sleep is different from what we normally think. Their consciousness is put in a state of total suspension.
-Even the subconscious thoughts that change in dreams have the risk of causing decay.
-Yet, the child doesn't seem to be affected by its aftereffects; he looks refreshed, rather.
-**Hong Lu:** Haha, I can't go outside when I want to, as you know. How else can I relieve this boredom?
-**Excision Management Staff:** Seriously... I have no idea how you ended up here. You'd have landed in any other department if it weren't for your ampule compatibility.
-**Hong Lu:** Mm~ I wouldn't say so. It was my grandmother who sent me here.
-**Excision Management Staff:** Your grandmother?
-**Hong Lu:** That's right~ She told me to see more of the City and learn how the world goes.
-**Excision Management Staff:** So basically... You got here by nepotism, right? And your...grandmother is someone with power. Is Excision really the kind of job to favor, though...?
-Instead of laughter, the child replied by making bubbles.
-When the researcher looked up in a hurry to see what was going on, they only found the child smiling with his eyes closed.
-**Excision Management Staff:** You frightened me for a second...
-**Hong Lu:** Huhu, I just laughed because it was funny.
-**Hong Lu:** Well~ I don't know what my grandmother is thinking, and I frankly don't care~
-**Hong Lu:** But I do think it's not bad to try this kind of work.
-**Excision Management Staff:** …….
-An alarm buzzed around the wrist of the researcher who was looking at the child with mixed feelings.
-**Excision Management Staff:** Here's something to clear your boredom: you're up for a deployment.
-**Hong Lu:** Aha! I knew it!
-The child...
-Took little time to arrive at the location where the order was made.
-**Hong Lu:** Alright... I'll commence the excision now.
-Spinning his weapon around, the child rushed at his enemy.
-For someone who was at work, he looked exceedingly delighted.
-It's like he was excited to have new experiences.
+Dni i noce dziecka zawsze płynęły w tamtej szklanej kapsule.
+Pewnie po to, by bez przerwy utrzymywać je w “najbardziej stabilnym stanie”, jak to określiła K Corp.
+Ciało dziecka po prostu śpi w tej szklanej trumnie, bez końca.
+Dopóki ktoś z zewnątrz go nie obudzi.
+**Hong Lu** (*K Corp. Class 3 Excision Staff*): Ach~ Dzisiaj też tyle pracy~ Ci, co byli tu wcześniej, poszli chyba na obiad?
+**Excision Management Staff** (*K Corp.*): …
+**Hong Lu:** A obiad już był? Co dzisiaj było dobrego?
+**Excision Management Staff:** …
+**Hong Lu:** Rozmowy o jedzeniu przestały bawić? To może…
+**Excision Management Staff:** Ty codziennie tak trajkoczesz i nie męczy cię to?
+**Hong Lu:** Ach~ Wreszcie patrzymy sobie w oczy~
+Kto wie, może ktoś tu przez chwilę żałował, że nacisnął guzik i obudził dziecko.
+Spośród tak zwanych pracowników ekscyzji K Corp. ci z 3. klasy, kiedy nie są na akcji, zawsze żyją w takich szklanych kapsułach.
+Pracownikom 3. klasy ampułki podaje się w nadmiarze znacznie częściej niż innym, więc muszą żyć w kapsułach, by podnieść swoją zgodność. Wystarczy drobne odchylenie, a ampułka może zacząć prowadzić ich ku rozpadowi.
+**Excision Management Staff:** Ledwie się obudzisz, a już gadasz jak najęty… A to przecież nie zwykły sen, tylko wybudzenie z letargu.
+**Hong Lu:** No~ Jak się człowiek przyzwyczai, to i do tego da się przywyknąć.
+Ich sen to nie to, co zwykle nazywamy snem. Wprowadza się ich wprost w letarg.
+Bo nawet sama podświadomość, która zmienia się w snach, grozi rozpadem.
+Ale dziecko wygląda wręcz na wypoczęte, jakby nic z tego go nie dotyczyło.
+**Hong Lu:** Ha, ha, przecież nie mogę wychodzić, kiedy zechcę. Co mam poradzić, że tak strasznie się nudzę?
+**Excision Management Staff:** No naprawdę… Jak ty w ogóle trafiłeś do ekscyzji? Gdybyś miał choć trochę niższą zgodność z ampułkami, siedziałbyś na innym stanowisku.
+**Hong Lu:** Hmm~ Chyba jednak nie. To babcia mnie tu przysłała.
+**Excision Management Staff:** Babcia?
+**Hong Lu:** Tak~ Kazała mi chodzić po różnych zakątkach Miasta i uczyć się świata.
+**Excision Management Staff:** Czyli… po znajomości, tak? Twoja… szanowna babka to ktoś ważny. Tylko czy kogoś po znajomości wysyła się zwykle do ekscyzji na pierwszą linię…?
+Zamiast się roześmiać, dziecko wypuściło z bulgotem bąbelki.
+Głowa po drugiej stronie szyby poderwała się gwałtownie w obawie, że coś się stało, ale dziecko tylko uśmiechało się z zamkniętymi oczami, unosząc kąciki ust.
+**Excision Management Staff:** Nie strasz mnie tak…
+**Hong Lu:** Hi, hi, po prostu było mi wesoło, to się zaśmiałem.
+**Hong Lu:** No~ Co sobie myśli babcia, tego nie wiem i mało mnie to obchodzi~
+**Hong Lu:** Ale spróbować takiej pracy to chyba nic złego.
+**Excision Management Staff:** …
+Przy nadgarstku osoby, która przyglądała się dziecku z niejednoznaczną miną, rozległ się jakiś alarm.
+**Excision Management Staff:** Nudziło ci się, to masz szczęście. Akcja.
+**Hong Lu:** Och! A nie mówiłem!
+Dziecko…
+…już po chwili w mgnieniu oka dotarło na miejsce wskazane w rozkazie.
+**Hong Lu:** No to… przystępuję do ekscyzji.
+Dziecko, szczerząc się wesoło, chwyciło broń i rzuciło się na wroga.
+Jak na kogoś, kto jest w pracy, wyglądało na bezgranicznie szczęśliwe.
+Jakby cieszyło się, że może zdobyć nowe doświadczenie.
 
 ## Agent porządkowy 2. poziomu W Corp.: historia Hong Lu
 
@@ -313,7 +313,7 @@ The child raises his hand, soft and clean, unlike his outfit and the brutish man
 His voice is bright and upbeat.
 ... But between every knock, his voice drips with murderous intent so intense that it couldn't be masked.
 Perhaps whoever was in hiding could sense it, too.
-**???:** …….
+**???:** …
 A barely-noticeable sound of breathing seeped past the doorframe.
 Barely noticeable.
 But that hint of profound terror carried by that slightest exhale... brought a grin to the child's lips. He simply could not help it.
@@ -499,7 +499,7 @@ The child sits quietly, waiting for the commander to arrive, as his fellow Reind
 **Hong Lu:** Thank you, but I'm good. I don't really need the pamphlet—I already know a little about H Corp.
 **Ishmael:** Why don't you at least take a quick—
 **Hong Lu:** How many times do I have to repeat myself?!
-**Ishmael:** …….
+**Ishmael:** …
 Now that is certainly surprising, given whose mouth that sudden outburst came from.
 Normally, he would never even entertain the thought of speaking so harshly to someone else.
 Indeed, this child once beheld the world with the detached eyes of one gazing at a mere stone...
@@ -555,7 +555,7 @@ She looked at him like he was crazy, but...
 ... the child knew that the great silence would soon come to take him away from here.
 The great silence that was the indiscriminately destructive force of the Rabbits and the Rhinos.
 **Ishmael:** ... Huff. I don't know. Maybe I'll do that, too. I'd give anything for a good night's sleep.
-**Hong Lu:** …….
+**Hong Lu:** …
 Death was cheap for these Reindeers who had already experienced multiple deaths and rebirths.
 It was more of a nap, a brief respite from the constant, excruciating noises in their heads.
 **Heathcliff** (*R Corp. 4th Pack Rabbit*): I spy with my eyes a fresh patch of grass!
@@ -591,7 +591,7 @@ To that, the zenith of Hongyuan replied thusly:
 **Chronicler:** ... Yes, my lord.
 **Ishmael** (*The Hierarch of Hongyuan*): ... Big brother Baoyu?
 **Ishmael:** How... lucky I am... To see the precious jade of... Daguanyuan the moment I woke...
-**Jia Baoyu** (*???*): …….
+**Jia Baoyu** (*???*): …
 **Jia Baoyu:** The worm has tarnished my little sister's tongue and spirit both.
 **Ishmael:** I have finally... become one...
 **Ishmael:** ... with the fathomless history of Hong—hnrk...!
@@ -619,7 +619,7 @@ The Xianren, an elder of the Xue family, casts vulgar curses toward Jia Baoyu.
 Yet, without even a scant trace of wrath, he replies placidly—
 **Jia Baoyu:** A misunderstanding, perhaps born out of my steady adherence to the path. This is untrue.
 **Jia Baoyu:** No, I did not let their vulgarities linger overlong in my heart. Yet... the hollow eye-socket ached still.
-**Chronicler:** …….
+**Chronicler:** …
 **Jia Baoyu:** Cease. You needn't rise. Records often fail to speak the truth, even when honesty has guided the brush.
 Then, the new master of Hongyuan shut his eye, deep in thought.
 He rubbed his chin contemplatively, then spoke again only after enough time to imbibe a cup of tea had passed.
@@ -664,7 +664,7 @@ My lord, by "Heishou-Xianren"...
 **Jia Baoyu:** No. Adepts may be mighty, yet they are animals of the pack still.
 **Jia Baoyu:** To wield the full might of Hongyuan, I needed the approval of the twelve Heishou-Xianren.
 **Jia Baoyu:** I would have loved nothing more than to borrow the true strength of each Branch as well, alas... they were adamant that such forces cannot be deployed unless the need was to battle forces foreign to this land.
-**Chronicler:** …….
+**Chronicler:** …
 **Faust:** Everything you have heard thus far is classified information. You will not record them.
 ... Thus spoke the Adept of Mao, and impressed upon this chronicler that he mustn't leave any record of exchanges concerning the Heishou-Xianren, and the negotiations that were had with those of whose existence we hitherto knew nothing.
 The Adept of Mao, upon realizing that this chronicler had been making a transcript of her entire speech, drew her hand close to the hilt of her blade, doubtless contemplating the untimely departure of his head from the torso, until the new master of Hongyuan laughed and spoke thusly:
@@ -685,7 +685,7 @@ No Jialan Guards, no soldiers of the four families.
 **Jia Baoyu:** When false becomes truth, so too does truth become false; where nonexistence becomes existence, so too is existence nonexistence.
 **Jia Baoyu:** To Shi Miyin, that sky was real. Thus, a sky it was.
 **Jia Baoyu:** It appears as a sky to me as well—thus, a sky it shall remain.
-**Faust:** …….
+**Faust:** …
 **Jia Baoyu:** It is not a difficult concept; shift your focus away from distinguishing truth from falsehood, and instead determine the perspective by which you view the world.
 **Jia Baoyu:** To speak on your level... ah, yes. From my perspective, the Jialan Guards are not the shields of Hongyuan.
 **Jia Baoyu:** From where I stand, they are rebellious impurities who dare stand against the new master of Hongyuan.
@@ -1070,7 +1070,7 @@ It seemed a shame that picking a side meant ironing out so much of what made eac
 **Hong Lu:** On the other hand, the Noirs, frustrated by the uncertainties of the Obsidian God, now seek his Voice from me.
 **Hong Lu:** What can I say? I'm inclined to deliver the Voice to those who would listen.
 ... Yeah, that adds up. If what I'd heard down on B2F was true, then the Obsidian God has begun to speak less and less frequently to the Noirs, and it's been making them increasingly anxious.
-**Dubois:** …….
+**Dubois:** …
 **Dubois:** I don't suppose a broadcast no customer listens to has any meaning.
 **Hong Lu:** ... Fuhu. Indeed, it is as meaningful as wearing an extraordinarily beautiful outfit without anyone to admire it.
 **Dubois:** Oh...
@@ -1175,16 +1175,16 @@ But it didn't take long before I was able to decide on what to do with it.
 | 10602 | Wakashu Klanu Kurokumo: historia Hong Lu | PL |
 | 10603 | Szef gangu Tingtang: historia Hong Lu | PL |
 | 10604 | Południowa Sekcja 5 Stowarzyszenia Liu: historia Hong Lu | PL |
-| 10605 | Pracownik wycinania 3. klasy K Corp.: historia Hong Lu | EN (fallback) |
+| 10605 | Pracownik wycinania 3. klasy K Corp.: historia Hong Lu | PL |
 | 10606 | Agent porządkowy 2. poziomu W Corp.: historia Hong Lu | EN (fallback) |
 | 10607 | Fikser Biura Haka: historia Hong Lu | EN (fallback) |
 | 10608 | Południowa Sekcja 4 Stowarzyszenia Dieci: historia Hong Lu | EN (fallback) |
 | 10609 | Jurodiwy z Dystryktu 20: historia Hong Lu | EN (fallback) |
-| 10610 | P10610 | EN (fallback) |
+| 10610 | P10610 | PL |
 | 10611 | P10611 | EN (fallback) |
-| 10612 | P10612 | EN (fallback) |
-| 10613 | P10613 | EN (fallback) |
+| 10612 | P10612 | PL |
+| 10613 | P10613 | PL |
 | 10614 | P10614 | EN (fallback) |
 | 10615 | P10615 | EN (fallback) |
 | 10616 | P10616 | EN (fallback) |
-| 10617 | P10617 | EN (fallback) |
+| 10617 | P10617 | PL |

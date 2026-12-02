@@ -780,32 +780,32 @@ Moneta 3: [Moneta Niezniszczalna]
 
 ## Kwestie E.G.O
 
-- **Aktywacja E.G.O:** Faust zna wszystkie rezultaty.
+- **Aktywacja E.G.O:** Faust zna wszystkie wyniki.
 - **Aktywacja E.G.O:** Ta bitwa zakończy się zwycięstwem.
-- **Aktywacja E.G.O:** Przebij… aż do najgłębszych otchłani serca…
-- **Aktywacja E.G.O:** Piorun: w pełni naładowany.
-- **Aktywacja E.G.O:** Zapis jest ukończony. Pozostało... uczynić cię wolnym.
-- **Aktywacja E.G.O:** Jak jawi się moja postać w twoich oczach? Może w trybach zegara czasu kryje się odpowiedź?
-- **Aktywacja E.G.O:** Idź wyznaczoną opowieści drogą. Daj się pochwycić, albowiem tak tylko jest słusznie.
-- **Aktywacja E.G.O:** Czy pamiętasz moment, gdy po raz pierwszy odetchnąłeś wolno? Dla mnie... ten moment jest teraz.
-- **Aktywacja E.G.O:** W tej długiej podróży, w czasach niepokoju, szukaj nadziei i przyszłości. Odnajdź własną odpowiedź.
-- **Aktywacja E.G.O:** Choć nie zdołam cię poprowadzić w tę ogniem haftowaną chmurę gwiazd... W moim uścisku możesz wciąż stać się promykiem światła gwiazd.
-- **Aktywacja E.G.O:** Choć nie zdołam cię poprowadzić w tę ogniem haftowaną chmurę gwiazd...
-- **Aktywacja E.G.O:** W moim uścisku możesz wciąż stać się promykiem światła gwiazd.
-- **Aktywacja E.G.O:** Nieszczęście, gdy raz wyceluje, niezmiennie wraca z ukąszeniem. Tak człowiek staje się nicością, a zostaje jedynie popiół.
-- **Aktywacja E.G.O:** Nieszczęście, gdy raz wyceluje, niezmiennie wraca z ukąszeniem. Tak człowiek staje się nicością,
-- **Aktywacja E.G.O:** pozostawiając jedynie popiół.
-- **Korozja E.G.O:** Nawet jeśli muszę zwrócić wszystko…
-- **Korozja E.G.O:** Podejdź… Przytulę cię mocno…
-- **Korozja E.G.O:** Prawda, prawda jest tuż przede mną... Hihih, Hihihih, hihih!!!
-- **Korozja E.G.O:** W takim razie. Przestajesz się poruszać. Uwięziony w zatrzymanym czasie. Na wieczność.
-- **Korozja E.G.O:** Zejdź mi z oczu...! Jabłko, jabłko...! Gdzie je ukryłeś?!
-- **Korozja E.G.O:** Weź głęboki oddech... Będzie to twój ostatni.
-- **Korozja E.G.O:** Wykonaj Rozkaz: Rozpad. Przejdź przez pył, uchwyć samotność i posuwaj się naprzód ku bladej, odległej przyszłości.
-- **Korozja E.G.O:** Jeszcze raz i znów, aż dotkniemy płonącej mgławicy...! Razem, spłoniemy.
-- **Korozja E.G.O:** Jeszcze raz i znów,
-- **Korozja E.G.O:** aż dotkniemy płonącej mgławicy...!
-- **Korozja E.G.O:** Razem, spłoniemy.
-- **Korozja E.G.O:** Spojrzenia ponad wszelką miarą, kule ponad wszelkim liczeniem. Samotny młot uderza dwadzieścia cztery razy...
-- **Korozja E.G.O:** a salwa, niestrudzona w cieniu,
-- **Korozja E.G.O:** spadnie jak ulewna.
+- **Aktywacja E.G.O:** Aż do najgłębszego… zakątka serca… niech się wbije…
+- **Aktywacja E.G.O:** Ładunek piorunowy: maksimum.
+- **Aktywacja E.G.O:** Zapis dobiegł końca. Pozostaje jedynie… cię wyzwolić.
+- **Aktywacja E.G.O:** Jak też pan mnie widzi? Czy odpowiedź kryje się w sprężynie czasu?
+- **Aktywacja E.G.O:** Zgodnie z opowieścią, która została już spisana. Proszę dać się pochwycić, jak nakazuje logika.
+- **Aktywacja E.G.O:** Pamięta pan chwilę, gdy po raz pierwszy mógł pan swobodnie odetchnąć? Dla mnie… to właśnie teraz.
+- **Aktywacja E.G.O:** Daleka podróż. W epoce, która się nie zatrzymuje, szukajcie nadziei i przyszłości. Odpowiedź znajdźcie sami.
+- **Aktywacja E.G.O:** Nie mogę zabrać pana w tę gromadę gwiazd haftowaną płomieniem… ale mogę pana objąć i uczynić gwiezdnym światłem.
+- **Aktywacja E.G.O:** Nie mogę zabrać pana w tę gromadę gwiazd haftowaną płomieniem…
+- **Aktywacja E.G.O:** ale mogę pana objąć i uczynić gwiezdnym światłem.
+- **Aktywacja E.G.O:** Albowiem wycelowane nieszczęście zawsze w końcu dogoni. Człowiek przepadnie, pozostanie tylko szarość popiołu.
+- **Aktywacja E.G.O:** Albowiem wycelowane nieszczęście zawsze w końcu dogoni. Człowiek przepadnie,
+- **Aktywacja E.G.O:** pozostanie tylko szarość popiołu.
+- **Korozja E.G.O:** Choćbym miała zwrócić wszystko…
+- **Korozja E.G.O:** Chodź tu… przytulę cię mocno…
+- **Korozja E.G.O:** Prawda, prawda jest tuż przede mną… Hihi, hihihi, hihi!!!
+- **Korozja E.G.O:** Właśnie tak. Bezruch. W zatrzymanym czasie. Na wieki.
+- **Korozja E.G.O:** Precz ode mnie…! Jabłko… gdzie schowałeś jabłko?
+- **Korozja E.G.O:** Proszę wziąć głęboki wdech… Bo będzie to ostatni oddech.
+- **Korozja E.G.O:** Wykonać rozkaz Meltdown. Idźcie po prochu, ściskając samotność, ku dalekiej, ledwie widocznej przyszłości.
+- **Korozja E.G.O:** Aż dosięgniemy migotania, raz za razem…! Razem zapłoniemy.
+- **Korozja E.G.O:** Aż dosięgniemy migotania,
+- **Korozja E.G.O:** raz za razem…!
+- **Korozja E.G.O:** Razem zapłoniemy.
+- **Korozja E.G.O:** Niezliczone spojrzenia i niezliczone kule. Kurek sam porusza się dwadzieścia cztery razy…
+- **Korozja E.G.O:** Bez wytchnienia, w cieniu,
+- **Korozja E.G.O:** niech lunie jak deszcz.

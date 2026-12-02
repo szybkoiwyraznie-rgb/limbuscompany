@@ -10,7 +10,7 @@ Wersja językowa: pl. Kolejność: `indeks_fabuly.json`.
 |   4 | Canto III: Unikający                                |    36 |    1727 | [04_canto_iii_the_unconfronting_PL.md](04_canto_iii_the_unconfronting_PL.md)                           |
 |   5 | Intervallo I: Hell’s Chicken                        |    11 |     655 | [05_intervallo_i_hells_chicken_PL.md](05_intervallo_i_hells_chicken_PL.md)                             |
 |   6 | Opowiadanie: Notatki Dantego                        |     3 |     234 | [06_opowiadanie_dantes_notes_PL.md](06_opowiadanie_dantes_notes_PL.md)                                 |
-|   7 | Canto IV: Niezmienny                                |    57 |    2593 | [07_canto_iv_the_unchanging_PL.md](07_canto_iv_the_unchanging_PL.md)                                   |
+|   7 | Canto IV: Niezmienny                                |    57 |    2599 | [07_canto_iv_the_unchanging_PL.md](07_canto_iv_the_unchanging_PL.md)                                   |
 |   8 | Intervallo II: M.O.R.Z.E.                           |    10 |     729 | [08_intervallo_ii_s_e_a_PL.md](08_intervallo_ii_s_e_a_PL.md)                                           |
 |   9 | Opowiadanie: O Pokojach za Tylnymi Drzwiami         |     2 |     205 | [09_opowiadanie_rooms_past_the_backdoor_PL.md](09_opowiadanie_rooms_past_the_backdoor_PL.md)           |
 |  10 | Canto V: Uznana za zło                              |    70 |    3746 | [10_canto_v_the_evil_defining_PL.md](10_canto_v_the_evil_defining_PL.md)                               |

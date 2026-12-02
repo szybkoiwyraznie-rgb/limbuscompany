@@ -814,38 +814,38 @@ Moneta 3: [Przy Trafieniu] następnej tury zyskuje 1 [Wzrost Obrażeń Pychy] (1
 
 ## Kwestie E.G.O
 
-- **Aktywacja E.G.O:** Odwiedźmy świat cudów.
-- **Aktywacja E.G.O:** Oczyszczenie wszelkiej nietrwałości i obojętności może być niczym. Mimo to i tak rzucam się w ten świat zamętu.
-- **Aktywacja E.G.O:** Związuję cię dokładnie na tyle.
-- **Aktywacja E.G.O:** Aby przeskoczyć do następnego świata… Hurra! Ruszamy!
-- **Aktywacja E.G.O:** Tadaa~ Transformacja zakończona! Hah, mamy tu całą łódź!
-- **Aktywacja E.G.O:** Będzie szczypać~ Nie zejdzie, gdy już cię pokroję.
-- **Aktywacja E.G.O:** Serce poruszone smutkiem pęka... właśnie tak.
-- **Aktywacja E.G.O:** Pobiegnij z nurtem i voilà~ Już cię mam!
-- **Aktywacja E.G.O:** Z uroczystą łaską przyjmuję tę zasłużoną karę.
-- **Aktywacja E.G.O:** Rozmyślaniem zaciemnię jasne niebiosa nade mną; poświęceniem wyleję swoją cielesną krew na tę ziemię.
-- **Aktywacja E.G.O:** Blady blask lampy rozlewa się po starannie złożonym papierze; kreska pędzla z wiersza staje się loongiem na wyschłym kamieniu kałamarza.
-- **Aktywacja E.G.O:** Pewnego dnia i ty zaczniesz za nim tęsknić... za światem, który był nasz. Ah—Aah—!
-- **Aktywacja E.G.O:** Pewnego dnia i ty zaczniesz za nim tęsknić... za światem, który był nasz.
-- **Aktywacja E.G.O:** Aa—
-- **Aktywacja E.G.O:** Aa—
-- **Aktywacja E.G.O:** Aah—!
-- **Aktywacja E.G.O:** Aah—!
-- **Aktywacja E.G.O:** Ten miecz, naostrzony niedotrzymanymi przysięgami... ...musi znać żal głębszy niż jakikolwiek inny... ...gdy nie pozostał już nikt, by podzielić smutek.
-- **Aktywacja E.G.O:** Ten miecz, naostrzony niedotrzymanymi przysięgami...
-- **Aktywacja E.G.O:** Musi znać żal głębszy niż jakikolwiek inny...
-- **Aktywacja E.G.O:** Gdy nie pozostał już nikt, by podzielić smutek.
-- **Aktywacja E.G.O:** Przyjmę na siebie ciężar twojego smutku...
-- **Aktywacja E.G.O:** I zwiążę go tymi wytartymi przysięgami...
-- **Aktywacja E.G.O:** Niech osiądzie w najgłębszych otchłaniach serca...
-- **Korozja E.G.O:** Stęp w stęp, cłup… cłup…
-- **Korozja E.G.O:** Nic nie mówi… że muszę się tam znajdować… Heheh.
-- **Korozja E.G.O:** Mewy... Nie przestają krzyczeć i wrzeszczeć...!
-- **Korozja E.G.O:** Brud gniazduje we mnie... by mógł się odradzać jako coś użytecznego.
-- **Korozja E.G.O:** Płacz ze mną... Płaćmy, aż nasze ciała pękną.
-- **Korozja E.G.O:** Hahah! Mam cię~! Tak dzieje się, gdy nie znasz swojego miejsca i uciekasz, zbiegu.
-- **Korozja E.G.O:** Niebiosa przemówiły: to splamione, plugawe ciało nie ma nieba, ku któremu mogłoby wzlecieć… O, wszystkie złośliwe rzeczy tego świata, trwajcie tu ze mną na wieczność!
-- **Korozja E.G.O:** Jeden oddech zwala błękitne niebo;
-- **Korozja E.G.O:** Zlany w jedno pogłos rozdzwoni dzwony zmierzchu!
-- **Korozja E.G.O:** Nie! Nie, nie! Trzymaj się ode mnie z daleka! Nie wyciągaj do mnie ręki!!
-- **Korozja E.G.O:** Przysięgi, których nie dotrzymano... i wytarta duma... Niech wszystkie skwierkną i zbledną.
+- **Aktywacja E.G.O:** Zajrzyjmy do świata złudzeń.
+- **Aktywacja E.G.O:** Choćby i daremne było zmywać wszelką nietrwałość i obojętność… chętnie rzucę się w ten burzliwy świat.
+- **Aktywacja E.G.O:** Ścisnę cię tylko tyle, ile trzeba.
+- **Aktywacja E.G.O:** Żeby przejść do następnego świata… hop! O, tutaj!
+- **Aktywacja E.G.O:** No i proszę~ Przemiana zakończona! Hm, pełna ładownia!
+- **Aktywacja E.G.O:** Będzie mocno szczypać~ Jak raz zatnie, to z rany już nie zejdzie.
+- **Aktywacja E.G.O:** Serce wstrząśnięte smutkiem pęka… o, tak.
+- **Aktywacja E.G.O:** Wystarczy pobiec z prądem~ No proszę, tu się schowałeś?
+- **Aktywacja E.G.O:** Z pokorą przyjmuję winę i karę, jaką słusznie wymierzasz memu ciału.
+- **Aktywacja E.G.O:** Zadumą przesłonię czyste niebo; ofiarując to jedno ciało, wyleję na ziemię całą krew.
+- **Aktywacja E.G.O:** Mdłe światło lampy rozlało się po starannie złożonym papierze; jedna kreska wiersza została smokiem na pustym kamieniu do tuszu.
+- **Aktywacja E.G.O:** I ty kiedyś zatęsknisz. Za naszym światem. Aaa… Aaach…!
+- **Aktywacja E.G.O:** I ty kiedyś zatęsknisz. Za naszym światem.
+- **Aktywacja E.G.O:** Aaa…
+- **Aktywacja E.G.O:** Aaa…
+- **Aktywacja E.G.O:** Aaach…!
+- **Aktywacja E.G.O:** Aaach…!
+- **Aktywacja E.G.O:** Ten miecz, hartowany niedotrzymanymi przysięgami… zna chyba żal głębszy niż wszystko inne… bo nie został nikt, z kim dzieliłby smutek…
+- **Aktywacja E.G.O:** Ten miecz, hartowany niedotrzymanymi przysięgami…
+- **Aktywacja E.G.O:** zna chyba żal głębszy niż wszystko inne…
+- **Aktywacja E.G.O:** bo nie został nikt, z kim dzieliłby smutek…
+- **Aktywacja E.G.O:** Wezmę na siebie część twojego smutku…
+- **Aktywacja E.G.O:** zwiążę go wytartymi przysięgami…
+- **Aktywacja E.G.O:** niech zatonie w najgłębszym zakątku serca…
+- **Korozja E.G.O:** Razem, stuk… stuk…
+- **Korozja E.G.O:** Przecież wcale… nie muszę tam być… Hi, hi.
+- **Korozja E.G.O:** Mewy… ciągle słyszę krzyk mew…!
+- **Korozja E.G.O:** Wchłonąć brud… i zrobić z niego użytek.
+- **Korozja E.G.O:** Płaczmy razem… aż ciała nam pękną.
+- **Korozja E.G.O:** Ha, ha! Mam cię~! Tak to się kończy, gdy ktoś nie zna swojego miejsca i ucieka.
+- **Korozja E.G.O:** Skoro splugawione ciało nie ma nawet nieba, do którego mogłoby wstąpić… Wszystko, co zwą złem! Pozostańmy razem na wieki!
+- **Korozja E.G.O:** Jeden oddech burzy błękitny nieboskłon.
+- **Korozja E.G.O:** Zlany w jedno pogłos niech uderzy w wieczorny dzwon!
+- **Korozja E.G.O:** Nie! Nie! Nie! Nie zbliżaj się, nie wyciągaj do mnie ręki!!
+- **Korozja E.G.O:** Niedotrzymane przysięgi… i wytarta duma… niech zakrzepną i znikną.

@@ -1,178 +1,149 @@
 {
   "entries": {
     "dataList[id=announcer_advatk_attr_27_1].dlg": {
-      "pl": "Zbytnio wyprzedza w technice? Skąd ten jest? Mnie też się podoba...",
+      "pl": "Technicznie lepszy, co? Skąd ten się wziął? Też mi się podoba…",
       "kr_sha256": "b683ff416b844c7c2e63716776e1135b91c0a25b146e9c2311a494dd730707a8",
-      "en_sha256": "63d9d44fb5bcc2d745ee2a3a563e58609c2bdd09bded3cbd7ec0c6877d142b85",
-      "origin": "ai"
+      "en_sha256": "63d9d44fb5bcc2d745ee2a3a563e58609c2bdd09bded3cbd7ec0c6877d142b85"
     },
     "dataList[id=announcer_advatk_physical_27_1].dlg": {
-      "pl": "Miękki, jak galaretowaty konnyaku. Tnie się przy samym przyłożeniu.",
+      "pl": "Miękki jak galareta. Wystarczy przyłożyć, a już się kroi.",
       "kr_sha256": "b3f13fc83fe8d85e509714c3a24a05f09615aceadea13e70ff7f7c78def6e07f",
-      "en_sha256": "5afdf771e47220cdaf6270425fe1481a9e0aca6a662e43a46357ff8841c334e2",
-      "origin": "ai"
+      "en_sha256": "5afdf771e47220cdaf6270425fe1481a9e0aca6a662e43a46357ff8841c334e2"
     },
     "dataList[id=announcer_ally_advex_27_1].dlg": {
-      "pl": "Tak zwykle kończą się bunty... Tamci albo my — dużo strat po obu stronach. A jednak na końcu zawsze pozostawaliśmy my.",
+      "pl": "Wojny gangów zwykle tak się kończą… I tamci, i my tracimy masę chłopaków. Ale na końcu zawsze zostawaliśmy tylko my.",
       "kr_sha256": "f28281be149b16218a36ea0cf53f17075de7a25856047368013d58be8c95a394",
-      "en_sha256": "c8f7f366709039abe9fb5bac23d702b2709a5830551f41189938032f099fc15c",
-      "origin": "ai"
+      "en_sha256": "c8f7f366709039abe9fb5bac23d702b2709a5830551f41189938032f099fc15c"
     },
     "dataList[id=announcer_ally_break_27_1].dlg": {
-      "pl": "Walczycie bez skupienia, stąd ten widok. Kazałbym chłopcom osłonić tego jednego.",
+      "pl": "Tak to jest, jak się walczy rozlazłym. Powiedz chłopakom, żeby osłonili tamtego.",
       "kr_sha256": "dac7250f51321a786053ffe54567455c9aa4aafa5097dcc2daddb9c56f4c196e",
-      "en_sha256": "8e8ea0c82f524054347232eb352e386e4be947c1563efe6b6dd9cf40fd32e2a7",
-      "origin": "ai"
+      "en_sha256": "8e8ea0c82f524054347232eb352e386e4be947c1563efe6b6dd9cf40fd32e2a7"
     },
     "dataList[id=announcer_ally_dead_27_1].dlg": {
-      "pl": "Hm... Nie da się żałować każdej śmierci po kolei. Nie zapomnijcie tylko wznieść później toastu za ich imiona.",
+      "pl": "Hm… No, nie będziesz płakał po każdym. Potem wypijcie za niego na pożegnanie.",
       "kr_sha256": "5b1a746c4fa1b62dc0a83ce61c230c40d6ed872934070c8fc698aecacf7184ee",
-      "en_sha256": "294522fe0ecec1488053f56f23abb3f29f103047752dd131fa3a1b3d39e7626c",
-      "origin": "ai"
+      "en_sha256": "294522fe0ecec1488053f56f23abb3f29f103047752dd131fa3a1b3d39e7626c"
     },
     "dataList[id=announcer_ally_specialbuff_27_1].dlg": {
-      "pl": "Och, tak. Gdy tylko przebrniemy przez to gówno, będzie wieczór picia! Ha, popatrzcie na te miny — aż świecą.\n... Choć, nie, ja nie stawiam.",
+      "pl": "No, po robocie czeka dobra wódka~ Ha, zobacz, jak im się gęby rozpromieniły.\nA, ja nie stawiam, jakby co?",
       "kr_sha256": "c55180a80a1447a01dea748862f725e06dce9b031fe3c84bcae6251472277a19",
-      "en_sha256": "432a9902051593674ad809f2289d224d60013a7a8be809596472ae6862caef20",
-      "origin": "ai"
+      "en_sha256": "432a9902051593674ad809f2289d224d60013a7a8be809596472ae6862caef20"
     },
     "dataList[id=announcer_ally_specialdebuff_27_1].dlg": {
-      "pl": "Hm... Denerwujecie mnie, tym razem...! Zbierzcie się, no!",
+      "pl": "Hm… Ale mnie wkurzacie…! Ruszcie się, do cholery!",
       "kr_sha256": "26904285305d8bd0541f44280590da112cbb72adc68098fff8b8942f452619d6",
-      "en_sha256": "737a210a29e3dd4c0673805447889d361419e3322577e7325d27b2b9db1af468",
-      "origin": "ai"
+      "en_sha256": "737a210a29e3dd4c0673805447889d361419e3322577e7325d27b2b9db1af468"
     },
     "dataList[id=announcer_cheer_27_1].dlg": {
-      "pl": "Ty, idź tam. Ty, na przednie... A, chyba nie muszę nikogo rozkazywać...? No, cóż... Wracajcie cało, chłopcy.",
+      "pl": "Ty tam, ty na przód… A, nie muszę się wtrącać…? No, to… wracajcie w miarę cali.",
       "kr_sha256": "f0be1d9cacfd68309fde10c181f55bf40638eb4397d1770f26f2a51b7814846a",
-      "en_sha256": "3fb71f3a325361e26464f172235fc4eaf7add402d7b096576a04a4644a4b176a",
-      "origin": "ai"
+      "en_sha256": "3fb71f3a325361e26464f172235fc4eaf7add402d7b096576a04a4644a4b176a"
     },
     "dataList[id=announcer_cheer_27_2].dlg": {
-      "pl": "Dodawanie otuchy w walce nie znaczy nic. Nie przeżyjesz starcia, jeśli nie wychodzisz gotów stracić własnej krwi. Pamiętajcie tylko, by trzymać fokus.",
+      "pl": "W walce “głowa do góry” na nic się nie zda. Jak nie idziesz z myślą, że oberwiesz, to prędzej zdechniesz. Po prostu trzymaj łeb na karku.",
       "kr_sha256": "efd870a3e4ce2fc4a8cc86a2a2f4244fe037a9e3b33f9358423cf540805614fa",
-      "en_sha256": "1db4f9e0e82ca2c2007c948b1f18b6ef8f4aea39a9bf71ad5f2b84ac88d83784",
-      "origin": "ai"
+      "en_sha256": "1db4f9e0e82ca2c2007c948b1f18b6ef8f4aea39a9bf71ad5f2b84ac88d83784"
     },
     "dataList[id=announcer_danger_27_1].dlg": {
-      "pl": "Czujność zachować. Zgodnie z rozkazem od góry, to będzie wasza ostatnia szansa.",
+      "pl": "Ostrożnie. Jak wierzyć rozkazom z góry, to teraz ostatnia szansa.",
       "kr_sha256": "12f421b5c2f1c9e39cf7048e2eba011a17d0e4ad735e0ecdd56ee1f83e8add51",
-      "en_sha256": "a49065897b409efce5b3384b05a1d8e1c1e3fce7b3673ce85b673076695ef8b1",
-      "origin": "ai"
+      "en_sha256": "a49065897b409efce5b3384b05a1d8e1c1e3fce7b3673ce85b673076695ef8b1"
     },
     "dataList[id=announcer_disadvatk_attr_27_1].dlg": {
-      "pl": "To naprawdę denerwuje... Jak wy byłoście szkoleni?",
+      "pl": "Ale to wkurza… Jak wy uczyliście tych chłopaków?",
       "kr_sha256": "858a08dffb03abb5bcca10624b900dd91851144d149ad364d8ccd7818993217f",
-      "en_sha256": "7b0136771d70b291d6f8fbdfa3423d22a4e963c2032b9045d3d4b929ba5280ef",
-      "origin": "ai"
+      "en_sha256": "7b0136771d70b291d6f8fbdfa3423d22a4e963c2032b9045d3d4b929ba5280ef"
     },
     "dataList[id=announcer_disadvatk_physical_27_1].dlg": {
-      "pl": "Czemu ty... ha... zamierzasz ścinać pień mieczem...? Używa się właściwego narzędzia do roboty, łby.",
+      "pl": "Czemu ty… ech… chcesz ciąć drewniany słup mieczem… Używaj właściwych narzędzi, mówię.",
       "kr_sha256": "ea899fe4ddb79bad4628c1f104ab67017ad35c6ce0f3f1ce7cab11b29403a65f",
-      "en_sha256": "a147a2b140a9a88854637fbd83bce96a619f57bc13a29407bf913fdd1f22fdb5",
-      "origin": "ai"
+      "en_sha256": "a147a2b140a9a88854637fbd83bce96a619f57bc13a29407bf913fdd1f22fdb5"
     },
     "dataList[id=announcer_enemy_adv_27_1].dlg": {
-      "pl": "Wygląda beznadziejnie... Ale hej, skoro jesteś w Syndykacie, nie wybierasz, kiedy odpuścić.",
+      "pl": "Prawie po herbacie… Ale jak jesteś z Syndykatu, to bijesz się do końca.",
       "kr_sha256": "55a97ff64297a8d6cf313b0db5835aaffe24533a1c3a84c04493f3b67c618a60",
-      "en_sha256": "25bec997f6e4b924ddd8f0fd1a9a4cf365ba0c2dc43366e944dcaa51997882ad",
-      "origin": "ai"
+      "en_sha256": "25bec997f6e4b924ddd8f0fd1a9a4cf365ba0c2dc43366e944dcaa51997882ad"
     },
     "dataList[id=announcer_enemy_break_27_1].dlg": {
-      "pl": "Dziurawoni na wszelkie strony. Można ich prędko powalić i przejść dalej.",
+      "pl": "Pełno luk. Szybko ich spierzemy i pójdziemy dalej, co?",
       "kr_sha256": "83bc17a7809ce209d093133d8966973be1c6e232219e338ab130bceb4a7ad987",
-      "en_sha256": "2365d400eea0206aada36c951b90815addc7f114026bdabbaba37757f9883940",
-      "origin": "ai"
+      "en_sha256": "2365d400eea0206aada36c951b90815addc7f114026bdabbaba37757f9883940"
     },
     "dataList[id=announcer_enemy_destroy_27_1].dlg": {
-      "pl": "Ha! Popatrzcie na ten odcięty widok. Czym teraz zamierzacie bić, łobuzie?",
+      "pl": "Ha! Patrz, jak go odrąbali. Czym teraz zaatakujesz?",
       "kr_sha256": "f762b53952d06f88dd02a6f019b3f3fd760a5c2809e7285d86d33aa8e777f8ec",
-      "en_sha256": "9d8d48227f16423743437b8a0aa20cdf784cbaf8d862b48c96c6076ad1d3a730",
-      "origin": "ai"
+      "en_sha256": "9d8d48227f16423743437b8a0aa20cdf784cbaf8d862b48c96c6076ad1d3a730"
     },
     "dataList[id=announcer_enemy_destroy_27_2].dlg": {
-      "pl": "Wasze chłopaki jednak wiedzą, co robią. Wiedzą, że tego wroga nie pokona się na oślep; obcięcie mu rąk i nóg znacznie ułatwi robotę.",
+      "pl": "Chłopaki jednak są bystrzy. Zamiast pchać się całą kupą, najpierw trzeba odciąć ręce i nogi.",
       "kr_sha256": "961b3a409bbd0cef6166ad0423ab2ec8c1f2564b0d519190840ed05e67f03abf",
-      "en_sha256": "cef5e339fb4bf9c37d300601d3d2bba74fceb7cfb61540c228517e943f9a546b",
-      "origin": "ai"
+      "en_sha256": "cef5e339fb4bf9c37d300601d3d2bba74fceb7cfb61540c228517e943f9a546b"
     },
     "dataList[id=announcer_enemy_specialbuff_27_1].dlg": {
-      "pl": "Tamci... przepływ się odwrócił. Chyba ich szef puścił im iskrę.",
+      "pl": "Ci tam… zmienili tempo. Ich szef chyba coś im powiedział.",
       "kr_sha256": "82dc318729fecbcafe1f82e2479f739c905cbfa7656c81705e25477ded6955e9",
-      "en_sha256": "ce0e8885371e7da1c05b69641b6410443cb425343abef66a5c1b19d2759d3f59",
-      "origin": "ai"
+      "en_sha256": "ce0e8885371e7da1c05b69641b6410443cb425343abef66a5c1b19d2759d3f59"
     },
     "dataList[id=announcer_enemy_specialdebuff_27_1].dlg": {
-      "pl": "Wszyscy mają miny jak obgryzione robactwo. Skoro morale tak nisko, to i walczyć im się nie chce...",
+      "pl": "Same skwaszone gęby. Jak im tak siadło morale, to nawet bić się nie chce…",
       "kr_sha256": "1fd2313c05fa7e9fa9c2b9584357a8bbd30316164c025c6039508e2a8d7d8bfd",
-      "en_sha256": "14a26d5df647f6a4cbadc87c1ab9b9e51e7fa309704bd245b90f791cbbddedba",
-      "origin": "ai"
+      "en_sha256": "14a26d5df647f6a4cbadc87c1ab9b9e51e7fa309704bd245b90f791cbbddedba"
     },
     "dataList[id=announcer_enemy_specialgimmick_27_1].dlg": {
-      "pl": "Słyszę, jak mielicie głowami aż tutaj... Nie próbujcie rozwiązać tego myśleniem, słyszycie? Czujcie to zamiast tego.",
+      "pl": "Słyszę stąd, jak ci się trybiki w głowie kręcą… Nie kombinuj, takie coś blokuje się na czuja, na czuja.",
       "kr_sha256": "7b5c3ba6c505a52cfc1a3ba326f2651c87b8d2bd92c9150097638048af90e474",
-      "en_sha256": "8334236cae8f8014c31d85ae3fa25cbd0fab9b4b18a65effe344d5dd228ea578",
-      "origin": "ai"
+      "en_sha256": "8334236cae8f8014c31d85ae3fa25cbd0fab9b4b18a65effe344d5dd228ea578"
     },
     "dataList[id=announcer_enemy_specialskill_27_1].dlg": {
-      "pl": "Co to... co to w ogóle jest? Mrozi do kości — na pewno nie coś codziennego...!",
+      "pl": "Co to… jest? Aż ciarki przechodzą, to nie jest byle co…?",
       "kr_sha256": "37465b0d8c1f70292396a025142422dfd57d6ac7a8bec003f57584209db6a6e5",
-      "en_sha256": "9f55a5d035e56d25579d375399ab8253dd0b4957adbad63c360c5db2296857be",
-      "origin": "ai"
+      "en_sha256": "9f55a5d035e56d25579d375399ab8253dd0b4957adbad63c360c5db2296857be"
     },
     "dataList[id=announcer_equip_27_1].dlg": {
-      "pl": "Yaaawn... Naprawdę trzeba było przychodzić do mnie z tym, gdy wokoło leżądziesiątki nieczynnych podwładnych? ... C, no dobrze. Idę nauczyć ich czegoś o regułach Zaułków.",
+      "pl": "Ziew… Mówiłem, żeby takie rzeczy zlecać młodym… Cz. Dobra, pójdę ich nauczyć zasad Zaułków.",
       "kr_sha256": "24f9c616ea14a2d0f8ddcc6a23f04bd7a15378930fd7386908f95ca0adfd446a",
-      "en_sha256": "415bc8854f2c6265fc929ece29640ac98d274ae2d3f12939199088322cdca13f",
-      "origin": "ai"
+      "en_sha256": "415bc8854f2c6265fc929ece29640ac98d274ae2d3f12939199088322cdca13f"
     },
     "dataList[id=announcer_killenemy_27_1].dlg": {
-      "pl": "Po jednym, po dwóch... Ładny nurt. Cóż, ja to... <i>ziew</i>. Może pójdę na drzemkę.",
+      "pl": "Ubywa ich po jednym. Dobrze idzie. To ja… ziew. Mogę się chyba zdrzemnąć, nie?",
       "kr_sha256": "b0950d08b53ae52fcf36493aa2aa87b94e7dd96719a75230ba370788205e41e5",
-      "en_sha256": "54a31cfc6cde4ca63771a05970b057ea4263704ba30b78743dc4e7248c3b0a8b",
-      "origin": "ai"
+      "en_sha256": "54a31cfc6cde4ca63771a05970b057ea4263704ba30b78743dc4e7248c3b0a8b"
     },
     "dataList[id=announcer_multikillenemy_27_1].dlg": {
-      "pl": "Cholernie... To... hm, przypomina mi naszego Patriarchę, który odszedł na Wschód.",
+      "pl": "Jak demon… Takie coś… hm, aż mi się przypomina nasz dowódca, ten, co jest na wschodzie.",
       "kr_sha256": "a864f6d4c519a68800e0498dae66d635ca2cfae2bb5da1ec5036ff0855166138",
-      "en_sha256": "7a9c604a6c7cadfbd201201cde576f23f1b99eae019249367a35430667688ca6",
-      "origin": "ai"
+      "en_sha256": "7a9c604a6c7cadfbd201201cde576f23f1b99eae019249367a35430667688ca6"
     },
     "dataList[id=announcer_round_givebigdmg_27_1].dlg": {
-      "pl": "O? Hej, niezłe. Whew... Masz trochę talentu. Napijesz się ze mną później?",
+      "pl": "Hę? Co to było? Hoho… Ty masz zadatki. Pójdziesz potem ze mną na wódkę?",
       "kr_sha256": "c4da7cdb74e5f554f87ed163c9e3bc3f88af227b54a34ee00a4cf22ddddeeec3",
-      "en_sha256": "d35cbd56f9b57d56b53e05236578f5b2640c9965174328f4cec95ee3934baf9b",
-      "origin": "ai"
+      "en_sha256": "d35cbd56f9b57d56b53e05236578f5b2640c9965174328f4cec95ee3934baf9b"
     },
     "dataList[id=announcer_round_givebigdmg_27_2].dlg": {
-      "pl": "Ah, ładne... Tak, ten zna się na rzeczy. Nieźle, nieźle.",
+      "pl": "Ten wcześniej… a, no. Szybkie ręce ma. Porządny gość.",
       "kr_sha256": "372be0899a6197c6b149a670d8501df47d74b728e9fdf48e314d7719f15fb9bb",
-      "en_sha256": "77bd12487dbec77d484c2c21e8f07d5fdd0a6f12a5402e8d9cea447a726db5c5",
-      "origin": "ai"
+      "en_sha256": "77bd12487dbec77d484c2c21e8f07d5fdd0a6f12a5402e8d9cea447a726db5c5"
     },
     "dataList[id=announcer_round_takebigdmg_27_1].dlg": {
-      "pl": "Dammit... Jak miałem to przewidzieć? Wycofanie!",
+      "pl": "Kuźwa… Jak niby to przewidzieć. Na razie się cofnąć!",
       "kr_sha256": "2c78803a8c08a478a67f8bd1f1b1b01a97248e63b1e4215539f95ba288b88530",
-      "en_sha256": "020c43ca0289464cf5f575c94e9b090ac4eb7d3694e868333c38c669204e32d7",
-      "origin": "ai"
+      "en_sha256": "020c43ca0289464cf5f575c94e9b090ac4eb7d3694e868333c38c669204e32d7"
     },
     "dataList[id=announcer_round_takebigdmg_27_2].dlg": {
-      "pl": "Wygląda, że mają swoich ciężkich zawodników... Na razie zbieramy oddech. Haah... Trzeba będzie to porządnie przemyśleć...",
+      "pl": "Tam chyba siedzi ktoś, kto umie przywalić… Na razie złapcie oddech. Haa… Trzeba będzie pomyśleć.",
       "kr_sha256": "ff1762305336428e26d524da20fa159c870f7b9f270dc29ca79638ae83421445",
-      "en_sha256": "52785cfc7777aaf88087acb37e4baad113b5294e09714babb234698efabad72d",
-      "origin": "ai"
+      "en_sha256": "52785cfc7777aaf88087acb37e4baad113b5294e09714babb234698efabad72d"
     },
     "dataList[id=announcer_specialcheer_27_1].dlg": {
-      "pl": "... Chłopcy nie wyglądają najlepiej... Hah, wszystko albo nic. Cóż począć.",
+      "pl": "…Chłopaki wyglądają fatalnie… Ha, ale to na śmierć i życie. Co poradzić.",
       "kr_sha256": "31c3e24740aa526f4705092028e15dea5e44ffcd6b22e40470494fd61975fe82",
-      "en_sha256": "3544a4cde68e360155f7c90163504917781648d39eb714484bd8b3001318a053",
-      "origin": "ai"
+      "en_sha256": "3544a4cde68e360155f7c90163504917781648d39eb714484bd8b3001318a053"
     },
     "dataList[id=announcer_specialcheer_27_2].dlg": {
-      "pl": "Co za burdel... Hej, na waszym miejscu wycofałbym ich, by żyć i walczyć innego dnia.",
+      "pl": "Burdel… Słuchaj, jak jest jeszcze szansa, mądrzej będzie wycofać chłopaków i wrócić potem.",
       "kr_sha256": "6c405f63814713ff696fdfa7ed1663b2c22d0a46bac82b5eeba38ee0406e6857",
-      "en_sha256": "0ecd75b099a84912ba53b4e60b50ed837800c07113381c1298f3e14cf17cf528",
-      "origin": "ai"
+      "en_sha256": "0ecd75b099a84912ba53b4e60b50ed837800c07113381c1298f3e14cf17cf528"
     }
   }
 }

@@ -589,29 +589,29 @@ Moneta 3: [Początek Monety] zużywa wszystkie [Splecione Życie [羅生]] i zad
 
 ## Kwestie E.G.O
 
-- **Aktywacja E.G.O:** O.S.H.A.R.E. (Obligate style hearkens aflame this robust earth.)
-- **Aktywacja E.G.O:** O.S.H.A.R.E. (Overcome the Searing Hellfire for Araya, to Reality's Extinction.)
-- **Aktywacja E.G.O:** I ten płomień to artystyczna ekstaza.
-- **Aktywacja E.G.O:** No, czas skosztować.
-- **Aktywacja E.G.O:** Zawsze... śledziłam cię wzrokiem.
-- **Aktywacja E.G.O:** No dalej, otwórzcie szeroko. Rozluźnijcie się i wlejcie ten napój w gardła, heheh.
-- **Aktywacja E.G.O:** No to dobrze. Otwórzcie szeroko, wszyscy.
-- **Aktywacja E.G.O:** Jedynie ja poruszam się w tych falach. ... Roztrzaskajcie się.
-- **Aktywacja E.G.O:** Rozprosz się. Do tej plugawości przyciągnięte będą wszystkie spojrzenia.
-- **Aktywacja E.G.O:** Uraza, pokuta... wszystko to na nic. Jedynie sięgałam, by uchwycić coś, cokolwiek.
-- **Aktywacja E.G.O:** Trzy odcięcia: Przekuj przeszłość tysiąckroć, by ją przeciąć, cofnij przyszłość tysiąckroć, by ją rozedrzeć, rozeszarpnij kṣaṇę obrotu o kolejne tysiąc. Sanzendaisekai (三千大世界).
-- **Aktywacja E.G.O:** Trzy odcięcia:
-- **Aktywacja E.G.O:** Przekuj przeszłość tysiąckroć, by ją przeciąć,
-- **Aktywacja E.G.O:** cofnij przyszłość tysiąckroć, by ją rozedrzeć,
-- **Aktywacja E.G.O:** rozeszarpnij kṣaṇę obrotu o kolejne tysiąc. Sanzendaisekai (三千大世界).
-- **Korozja E.G.O:** Ogień pożerający wszystko…
-- **Korozja E.G.O:** Czas służyć jako pożywka... Heh.
-- **Korozja E.G.O:** Nikt jednak nie przyszedł cię ratować... Kehehe.
-- **Korozja E.G.O:** Zaczyna cię brać senność... co nie?
-- **Korozja E.G.O:** Siedź cicho... Nabiję cię na tę świetlówkę!
-- **Korozja E.G.O:** Pogarda...! Pulsuj, eksploduj tym parzącym, przebijającym obrzydzeniem!
-- **Korozja E.G.O:** Wdech... i wydech... a ból nie ustępuje...
-- **Korozja E.G.O:** Zniszcz przyszłość zrodzoną z gwiazd.
-- **Korozja E.G.O:** Trwaj w świetnej przeszłości.
-- **Korozja E.G.O:** Rozetnij wszystko pojedynczym ciosem Bhadrakalpy.
-- **Korozja E.G.O:** Sanzendaisekai (三千大世界).
+- **Aktywacja E.G.O:** S.W.D.A. (Spalić wszystko - dla artyzmu.)
+- **Aktywacja E.G.O:** S.W.D.A. (Spalić wszystko - dla Arai.)
+- **Aktywacja E.G.O:** I ten ogień to artystyczna ekstaza.
+- **Aktywacja E.G.O:** No. Czas skosztować.
+- **Aktywacja E.G.O:** Zawsze… cię obserwowałam.
+- **Aktywacja E.G.O:** No, wszyscy rozdziawić gęby. Chlejcie śmiało, bez obaw. Hm, hm.
+- **Aktywacja E.G.O:** No, wszyscy rozdziawić gęby.
+- **Aktywacja E.G.O:** W tych falach poruszać się mogę tylko ja. …Pęknij.
+- **Aktywacja E.G.O:** Rozprysnąć się. Niechaj ohyda przyciągnie każde spojrzenie.
+- **Aktywacja E.G.O:** Na nic żal i skrucha. Chciałam tylko czegoś się uchwycić.
+- **Aktywacja E.G.O:** Trzy cięcia. Przekuć przeszłość tysiąc razy i ją przeciąć, tysiąc razy rozedrzeć przyszłość pod prąd, w ułamku mgnienia. Znów tysiąc razy rozciąć. Wielki Trzytysięczny Świat.
+- **Aktywacja E.G.O:** Trzy cięcia.
+- **Aktywacja E.G.O:** Przekuć przeszłość tysiąc razy i ją przeciąć,
+- **Aktywacja E.G.O:** tysiąc razy rozedrzeć przyszłość pod prąd,
+- **Aktywacja E.G.O:** w ułamku mgnienia. Znów tysiąc razy rozciąć. Wielki Trzytysięczny Świat.
+- **Korozja E.G.O:** Tym, co spala wszystko, jest…
+- **Korozja E.G.O:** Czas zostać pożywką… Hm.
+- **Korozja E.G.O:** Jakoś nikt nie kwapi się, żeby cię ratować… Chi, chi, chi.
+- **Korozja E.G.O:** Robi ci się coraz bardziej sennie… co?
+- **Korozja E.G.O:** Nie ruszaj się… nadzieję cię na tę migoczącą lampę!
+- **Korozja E.G.O:** Gardźcie…! Wylejcie gorącą odrazę, co przeszywa na wylot!
+- **Korozja E.G.O:** Wdech… wydech… a ten ból nie mija…
+- **Korozja E.G.O:** Zniszczyć przyszłą Kalpę Gwiazd,
+- **Korozja E.G.O:** trwać w przeszłej Kalpie Chwały.
+- **Korozja E.G.O:** Jednym błyskiem Szczęsnej Kalpy rozbić w drobny mak.
+- **Korozja E.G.O:** Wielki Trzytysięczny Świat.
