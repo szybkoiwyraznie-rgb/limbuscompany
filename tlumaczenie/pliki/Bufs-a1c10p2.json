@@ -757,7 +757,7 @@
       "origin": "ai"
     },
     "dataList[id=SpreadingDye].desc": {
-      "pl": "- Jeżeli cel posiada Spętanie, nakłada o 1 więcej Siły Krwawienia i Licznika Krwawienia\n- Przy użyciu Umiejętności, jeżeli główny cel posiada Farbiarnię lub Barwnik Smołowy, ta Umiejętność zyskuje Moc Końcową +1 i zadaje obrażenia +20%",
+      "pl": "- Jeżeli cel posiada Spętanie, nakłada o 1 więcej Siły Krwawienia i Licznika Krwawienia\n- Przy użyciu Umiejętności, jeżeli główny cel posiada Barwioną Nić lub Barwnik Smołowy, ta Umiejętność zyskuje Moc Końcową +1 i zadaje obrażenia +20%",
       "kr_sha256": "3fc6a8c81fa9cefd526917fe335ef8f7e3ed3a25562b43bce13537326ce9372b",
       "en_sha256": "f28ba94c963c016f13eb378206a53f9f494b0c346847ad464d4030aae888a191",
       "origin": "ai"
@@ -877,7 +877,7 @@
       "origin": "ai"
     },
     "dataList[id=ThreadDye].name": {
-      "pl": "Farbiarnia",
+      "pl": "Barwiona Nić",
       "kr_sha256": "3f54dffc0a74378e443f13e354e40f0f6b0be57fc904ebd9b343320cc94841d6",
       "en_sha256": "bb3cc78a98be2b4e2ce01900d4779123ff0eb08cbd7206f7a0ee3216be1beb8a",
       "origin": "ai"

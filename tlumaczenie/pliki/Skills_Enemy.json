@@ -1695,7 +1695,7 @@
       "en_sha256": "02db92dfb99b51613552debfa0500851afde10162202ae4c668915cc9ba47346"
     },
     "dataList[id=9005603].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada 1 Ampułkę Rozkładu\nnakłada 1 Paraliżu w następnej turze",
+      "pl": "[OnSucceedAttack] nakłada 1 Ampułkę rozpadu\nnakłada 1 Paraliżu w następnej turze",
       "kr_sha256": "50028608908013c7540a863d58ae27b94ec76a33abf5c99686a0348912ae5d31",
       "en_sha256": "e03c8982190073c8a9277f0959009f4e2f17321c6775fcc932948426780627f1",
       "origin": "ai"
@@ -1717,7 +1717,7 @@
       "origin": "ai"
     },
     "dataList[id=9005701].levelList[level=1].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttackHead] nakłada 2 Ampułki Rozkładu",
+      "pl": "[OnSucceedAttackHead] nakłada 2 Ampułki rozpadu",
       "kr_sha256": "8bc5f0b60c5895dea7fae65139d610b997991d44efae56f98b294246a515c403",
       "en_sha256": "621c98512e411f16d568650ccb748669e64625c5b968f1731bd36e6f0a63e9d1",
       "origin": "ai"
@@ -1740,7 +1740,7 @@
       "origin": "ai"
     },
     "dataList[id=9005702].levelList[level=1].coinlist[#3].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttackHead] nakłada 3 Ampułki Rozkładu",
+      "pl": "[OnSucceedAttackHead] nakłada 3 Ampułki rozpadu",
       "kr_sha256": "1fc68fd339742efa45cc0db08ab80802a1c2c9c73bc61f3814e6c5689d44d4e5",
       "en_sha256": "051559b9c8c05d1358bdf2a9c4412e64f60d9546ed48d951f1e57e02ddf383a4",
       "origin": "ai"

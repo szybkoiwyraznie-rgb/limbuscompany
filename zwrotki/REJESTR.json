@@ -223,6 +223,14 @@
     "zwrotki/ai/K16_terminy_tlumacza"
    ],
    "opis": "Korekta (E-107): terminy statusów i słów kluczowych w tekstach AI według Tłumacza (decyzja Właściciela 30.11.2026: „zmień wszystko na terminy Tłumacza”; interpunkcja bez zmian). 화상 Podpalenie → Oparzenie, 진동 Wstrząs → Drżenie, 파열 Rozdarcie → Rozerwanie, 충전 Ładowanie → Ładunek, 관통 Kłucie → Przebicie, 타격 Obuch → Uderzenie, Dar/podarunek E.G.O → E.G.O Gift (nieodmienne; „E.G.O Gift (Oparzenie)”), Korp. X / Korporacja X → X Corp., Duma → Pycha, Smutek → Przygnębienie, Pożądanie → Żądza, Ochłota → Obżarstwo (błędy AI dla grzechów) — z uzgodnieniem przymiotników (Szczególny Wstrząs → Szczególne Drżenie, Szczególne Ładowanie → Szczególny Ładunek); terminy statusów tylko w tekstach z terminem KR / tokenem statusu, bez StoryData/. Opisy wyborów wydarzeń (messageDesc) o typowym KR przepisane według wzoru Tłumacza („Po wyborze otrzymujesz E.G.O Gift (Drżenie)”, „Test z ułatwieniem (Gniew · Żądza). Sukces: …”) — 198 wpisów. 3273 adresy w 45 plikach. Tabela paczki_ai/K16_terminy_tlumacza.tsv (wygenerowana: tools/terminy_tlumacza.py), tools/korekta_ai.py podmiany (tylko origin: ai). Wpisy zostają origin: ai."
+  },
+  {
+   "id": "K17",
+   "pochodzenie": "ai",
+   "sciezki": [
+    "zwrotki/ai/K17_zgodnosc_z_LC_PL6"
+   ],
+   "opis": "Korekta (E-109): teksty AI dostosowane do kanonu Tłumacza z LC_PL6 (polecenie Właściciela 30.11.2026: „dostosuj przekład AI do najnowszej wersji Tłumacza”). 시테러 Morski Postrach → Sea Terror (Sea Terrory, Sea Terrorów, Sea Terrorami; D. l.poj. nieodmienne: „Próbka Sea Terror”, „Asymilacja Sea Terror”), 빨간 구두 Czerwone Trzewiki → Różowe Trzewiki (Skills_Ego abName, ThreadDungeon „Czarujące Różowe Trzewiki”, AbnormalityGuides), Sojusz Wyzwolenia Technologii → Techniki, 육참 „Oddam Ciało” → „Poświęcić ciało”, Ampułka/Ampułki Rozkładu → rozpadu (status CollapseAmpoule: „Ampułka rozpadu”), teksty o tym samym KR co nowe wpisy Tłumacza (7 kwestii PersonalityVoiceDlg, RPG 그렇다 → „Tak.”, „Otrzymujesz E.G.O Gift”, „Cisio! Cisio!”); przy okazji poprawki K15: status 염색실 ThreadDye (EN Dyed Thread) „Farbiarnia” → „Barwiona Nić” (homonim z lokacją RPG) i odmiana „Dom Towarowy Sisyphe” w dopełniaczu / miejscowniku. 112 adresów w 18 plikach. Tabela paczki_ai/K17_spojnosc_z_tlumaczem.tsv (wygenerowana: tools/spojnosc_tlumacza.py --stary <magazyn sprzed LC_PL6> --reczne paczki_ai/K17_spojnosc_reczne.tsv; bez 3 reguł opisanych w nagłówku), tools/korekta_ai.py podmiany (tylko origin: ai). Wpisy zostają origin: ai."
   }
  ]
 }

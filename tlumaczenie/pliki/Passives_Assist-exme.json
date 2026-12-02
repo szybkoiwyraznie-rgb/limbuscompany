@@ -124,7 +124,7 @@
       "en_sha256": "8272cf2cda2063f8272b7a01c951b6e6b149b4d9ab4713de2f23750620f7b158"
     },
     "dataList[id=40004005].desc": {
-      "pl": "W tej walce: gdy ta jednostka ma otrzymać obrażenia obniżające jej HP do 0, nie otrzymuje ich, a przez resztę tury jej HP nie spada poniżej 1 (1 raz na walkę)\n\nKoniec tury: przy 30+ Siły [Breath] zamraża Szybkość tej jednostki na 20 w następnej turze i wyposaża „Oddam Ciało” w skrajnie lewym slocie\n- jeżeli przez efekt Umiejętności „Oddam Ciało” jest niedostępna, ten efekt nie działa",
+      "pl": "W tej walce: gdy ta jednostka ma otrzymać obrażenia obniżające jej HP do 0, nie otrzymuje ich, a przez resztę tury jej HP nie spada poniżej 1 (1 raz na walkę)\n\nKoniec tury: przy 30+ Siły [Breath] zamraża Szybkość tej jednostki na 20 w następnej turze i wyposaża „Poświęcić ciało” w skrajnie lewym slocie\n- jeżeli przez efekt Umiejętności „Poświęcić ciało” jest niedostępna, ten efekt nie działa",
       "kr_sha256": "db560b6a03724b98dd17fc8a68456fd8cbda0998100713881e6553a2f1caf8f9",
       "en_sha256": "5dfe69f3b2df6a0044c6f8b0bb79f55cbe1b541f53c8bf81e9f1336f29bd9fee",
       "origin": "ai"

@@ -451,7 +451,7 @@
       "origin": "ai"
     },
     "dataList[key=D1010].texts[#7].text": {
-      "pl": "... To najpewniej nie jest zjawisko trwałe. Pogorszenie waszej sprawności fizycznej bierze się zapewne z osobliwej cechy Dom Towarowy Sisyphe.",
+      "pl": "... To najpewniej nie jest zjawisko trwałe. Pogorszenie waszej sprawności fizycznej bierze się zapewne z osobliwej cechy Domu Towarowego Sisyphe.",
       "kr_sha256": "70e6cd2fc9b1f26bc7cedfbc0fab58a2cfcd200412f5e1d450982e842719ddc8",
       "en_sha256": "22deb711470452d942a9b34c8309a33c4c403451e28a869fbf101b2ce735d8b8",
       "origin": "ai"
@@ -1813,7 +1813,7 @@
       "origin": "ai"
     },
     "dataList[key=D10221].texts[#29].text": {
-      "pl": "Zgadza się.",
+      "pl": "Tak.",
       "kr_sha256": "12bf9f726164a3d01929d74bd0f4c9d2ed3628804e9e464adffe81a65e424b2b",
       "en_sha256": "f6c1472e9afbf083ea771ea9e015424f580d1cebc7a2d70185559afcf5e9aef1",
       "origin": "ai"
@@ -2077,7 +2077,7 @@
       "origin": "ai"
     },
     "dataList[key=D1022].texts[#15].text": {
-      "pl": "Zgadza się.",
+      "pl": "Tak.",
       "kr_sha256": "12bf9f726164a3d01929d74bd0f4c9d2ed3628804e9e464adffe81a65e424b2b",
       "en_sha256": "f6c1472e9afbf083ea771ea9e015424f580d1cebc7a2d70185559afcf5e9aef1",
       "origin": "ai"
@@ -2461,7 +2461,7 @@
       "origin": "ai"
     },
     "dataList[key=D102307].texts[#2].text": {
-      "pl": "<Tak, wiem, że jesteśmy w Dom Towarowy Sisyphe i tak, to dom towarowy. Ale o co pytam, to...>",
+      "pl": "<Tak, wiem, że jesteśmy w Domu Towarowym Sisyphe i tak, to dom towarowy. Ale o co pytam, to...>",
       "kr_sha256": "d4a666b0585395ae5944d6c5b20c854f14c9e7b4abc08a68335bd6e7021c8f73",
       "en_sha256": "fe4c298531446263f5865212aa62a4ecdd8b498a357f9921ad270a129fcb213e",
       "origin": "ai"
@@ -2551,7 +2551,7 @@
       "origin": "ai"
     },
     "dataList[key=D102308].texts[#0].text": {
-      "pl": "Zgadza się.",
+      "pl": "Tak.",
       "kr_sha256": "12bf9f726164a3d01929d74bd0f4c9d2ed3628804e9e464adffe81a65e424b2b",
       "en_sha256": "f6c1472e9afbf083ea771ea9e015424f580d1cebc7a2d70185559afcf5e9aef1",
       "origin": "ai"
@@ -2587,7 +2587,7 @@
       "origin": "ai"
     },
     "dataList[key=D102309].texts[#1].text": {
-      "pl": "Punkt drugi: Każda osoba wchodząca do Dom Towarowy Sisyphe otrzymuje miano „klienta”, który będzie czynił jedno z dwojga—produkuje ubrania, albo je konsumuje.",
+      "pl": "Punkt drugi: Każda osoba wchodząca do Domu Towarowego Sisyphe otrzymuje miano „klienta”, który będzie czynił jedno z dwojga—produkuje ubrania, albo je konsumuje.",
       "kr_sha256": "393dde081f94c518a39449bc261b44860bb26e5dc936b1095691f23f47b56f1c",
       "en_sha256": "aeeb86f5bcdf7facb375164e02e72d21933de027ee39ca15d9192bc29d674d98",
       "origin": "ai"
@@ -2611,7 +2611,7 @@
       "origin": "ai"
     },
     "dataList[key=D102310].texts[#0].text": {
-      "pl": "Zgadza się.",
+      "pl": "Tak.",
       "kr_sha256": "12bf9f726164a3d01929d74bd0f4c9d2ed3628804e9e464adffe81a65e424b2b",
       "en_sha256": "f6c1472e9afbf083ea771ea9e015424f580d1cebc7a2d70185559afcf5e9aef1",
       "origin": "ai"
@@ -2665,7 +2665,7 @@
       "origin": "ai"
     },
     "dataList[key=D102311].texts[#2].text": {
-      "pl": "Pytania, czemu klienci Dom Towarowy Sisyphe dążą do zakupienia i założenia ubrań, oraz czemu i przez jaki proces dom towarowy w ogóle zaistniał... są równie niezgłębne.",
+      "pl": "Pytania, czemu klienci Domu Towarowego Sisyphe dążą do zakupienia i założenia ubrań, oraz czemu i przez jaki proces dom towarowy w ogóle zaistniał... są równie niezgłębne.",
       "kr_sha256": "78c42179707b153c9eeb678d240e1c6d1a0e363a8c6b4f550abddf3dfa727a16",
       "en_sha256": "0998b7b497af09e6a7c70659b4a225bd4e6494e5da1d2af8c24bb6db69203e6d",
       "origin": "ai"
@@ -3877,7 +3877,7 @@
       "origin": "ai"
     },
     "dataList[key=D1042].texts[#10].text": {
-      "pl": "... Chyba źle usłyszałam.",
+      "pl": "…Co pan powiedział?",
       "kr_sha256": "2a928beecd036684006060a6ea5cb8688eda6fbae34cf96576978f23683ba434",
       "en_sha256": "27f87490e0cf6bea4079ab7d119b8a652ce0d35d255e46ec58db5c65f5b74e25",
       "origin": "ai"
@@ -6829,7 +6829,7 @@
       "origin": "ai"
     },
     "dataList[key=D1957].texts[#6].text": {
-      "pl": "Zgadza się.",
+      "pl": "Tak.",
       "kr_sha256": "12bf9f726164a3d01929d74bd0f4c9d2ed3628804e9e464adffe81a65e424b2b",
       "en_sha256": "f6c1472e9afbf083ea771ea9e015424f580d1cebc7a2d70185559afcf5e9aef1",
       "origin": "ai"
@@ -7261,7 +7261,7 @@
       "origin": "ai"
     },
     "dataList[key=D1980].texts[#2].text": {
-      "pl": "Zgadza się.",
+      "pl": "Tak.",
       "kr_sha256": "12bf9f726164a3d01929d74bd0f4c9d2ed3628804e9e464adffe81a65e424b2b",
       "en_sha256": "f6c1472e9afbf083ea771ea9e015424f580d1cebc7a2d70185559afcf5e9aef1",
       "origin": "ai"

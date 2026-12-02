@@ -649,7 +649,7 @@ Jeżeli Poczytalność tego sojusznika jest poniżej 0, im niższa Poczytalnoś�
 | Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×1 (Zwykła), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 70% / 30%                                                             |
 | Grzech wyróżniony         | Żądza                                                                 |
-| Przynależność             | Sojusz Wyzwolenia Technologii                                         |
+| Przynależność             | Sojusz Wyzwolenia Techniki                                            |
 | Słowa kluczowe            | Rozerwanie                                                            |
 | Data aktualizacji         | 20230629                                                              |
 
@@ -2925,7 +2925,7 @@ Na koniec ataku Umiejętnością ataku ten sojusznik odzyskuje 5% Maks. HP (min.
 - **Wybór w walce 1:** ... Why did you call me?
 - **Wybór w walce 2:** ... If you have questions to ask, raise your hand and wait. I will answer them one at a time.
 - **Rozpoczęcie ataku 1:** I can't stop myself anymore.
-- **Rozpoczęcie ataku 2:** Wylewajcie się.
+- **Rozpoczęcie ataku 2:** Spływajcie.
 - **Przełamanie wroga 1:** Move...
 - **Przełamanie wroga 2:** I drink when my throat burns with thirst.
 - **Przełamanie 1:** It hurts...

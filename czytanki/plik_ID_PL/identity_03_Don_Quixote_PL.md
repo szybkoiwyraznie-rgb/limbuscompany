@@ -2014,7 +2014,7 @@ Gdy 1 Sojusznik z najmniejszym Licznikiem [Ładunek] wśród zyskujących Liczni
 - **Bezczynność:** Hmm... no warnings today, I must wonder... hup! Perish the thought... Nay, nay! I have definitely not harbored thoughts of boredom induced by the lack of eventful action, nay!!
 - **Synchronizacja:** Hark, one and all! Cease thy panicking, for I am here! Cast upon me any task thou seest fit: Abnormality containment breach suppression, containment unit management, insane employee suppression, anything shall do! Prithee, do summon me, as I shall doubtless be of assistance!
 - **Wybór do składu:** Prithee, leave it in my care!
-- **Wejście na etap:** In the name of Love and Justice~ Here comes Magical Girl!
+- **Wejście na etap:** W imię miłości i sprawiedliwości~ zjawiam się tu i teraz!
 - **Wybór w walce 1:** Gasp! Doth aught requireth mine assistance?
 - **Wybór w walce 2:** Wyjdź mi z głowy...
 - **Rozpoczęcie ataku 1:** 'Tis evident this foe shall pose a challenge... allow me!

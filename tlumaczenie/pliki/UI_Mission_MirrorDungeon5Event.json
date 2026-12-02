@@ -265,7 +265,7 @@
       "origin": "ai"
     },
     "dataList[id=mission_ui_condition_tags_201003018].content": {
-      "pl": "Ukończ Lochy Lustra na piętrze {1} lub wyższym, mając w składzie co najmniej {0} Tożsamości Sojuszu Wyzwolenia Technologii w momencie ukończenia",
+      "pl": "Ukończ Lochy Lustra na piętrze {1} lub wyższym, mając w składzie co najmniej {0} Tożsamości Sojuszu Wyzwolenia Techniki w momencie ukończenia",
       "kr_sha256": "24a9af07534468e3bb6e88830e6e5f1e2c683cd56324aebbe429a1f676a9bc12",
       "en_sha256": "ea7f864756fcb50769ba9aa9d21d3428428ad2f926cd1ba7efc8115b462f3406",
       "origin": "ai"

@@ -265,7 +265,7 @@
       "origin": "ai"
     },
     "dataList[id=9420].desc": {
-      "pl": "Na początku tury, jeżeli istnieją inne Tożsamości tej samej frakcji, zyskuje [AttackUp] równy liczbie pozostałych Tożsamości tej samej frakcji (maks. 4).\n\nTożsamości Sojuszu Wyzwolenia Technologii zyskują Moc Starcia +1.",
+      "pl": "Na początku tury, jeżeli istnieją inne Tożsamości tej samej frakcji, zyskuje [AttackUp] równy liczbie pozostałych Tożsamości tej samej frakcji (maks. 4).\n\nTożsamości Sojuszu Wyzwolenia Techniki zyskują Moc Starcia +1.",
       "kr_sha256": "41deb8bf24cdcd0c1b2556397c11d92d8b08aa36296d56026739b31e5bb475cb",
       "en_sha256": "a62722cbb3a138991ba7ad4a83ea19bf7dabf03a7bdc033dcde3e85cc1c15d3c",
       "origin": "ai"

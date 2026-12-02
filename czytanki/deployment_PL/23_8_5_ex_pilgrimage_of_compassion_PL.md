@@ -458,8 +458,8 @@ na koniec tury w stanie [Wejście do walki], otrzymuje stałe obrażenia równe 
 
 **Pasywki:**
 
-- **Seaborn** — przy wejściu na etap, zyskuje 5 [Asymilacja Morskiego Postrachu]
-zamiast efektów [Spadek Poziomu Ataku] i [Spadek Poziomu Obrony] z [Asymilacja Morskiego Postrachu], zyskuje [Wzrost Poziomu Ataku] i [Wzrost Poziomu Obrony]
+- **Seaborn** — przy wejściu na etap, zyskuje 5 [Asymilacja Sea Terror]
+zamiast efektów [Spadek Poziomu Ataku] i [Spadek Poziomu Obrony] z [Asymilacja Sea Terror], zyskuje [Wzrost Poziomu Ataku] i [Wzrost Poziomu Obrony]
 - **Kult Głębin** — na początku tury, przywraca 3 SP za każdego ocalałego sojusznika
 - **Błona komórkowa** — jeżeli po otrzymaniu trafienia jednostka ma pozostałą Tarczę, nakłada 2 [Zatonięcie] na cel
 - **Stała panika** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
@@ -853,13 +853,13 @@ Ileż razy by fale nie uderzały, nic go nie spęta.*
 
 **Pasywki:**
 
-- **Seaborn** — przy wejściu na etap, zyskuje 5 [Asymilacja Morskiego Postrachu]
-zamiast efektów [Spadek Poziomu Ataku] i [Spadek Poziomu Obrony] z [Asymilacja Morskiego Postrachu], zyskuje [Wzrost Poziomu Ataku] i [Wzrost Poziomu Obrony]
+- **Seaborn** — przy wejściu na etap, zyskuje 5 [Asymilacja Sea Terror]
+zamiast efektów [Spadek Poziomu Ataku] i [Spadek Poziomu Obrony] z [Asymilacja Sea Terror], zyskuje [Wzrost Poziomu Ataku] i [Wzrost Poziomu Obrony]
 - **Kult Głębin** — na początku tury, przywraca 3 SP za każdego ocalałego sojusznika
 - **Błona komórkowa** — jeżeli po otrzymaniu trafienia jednostka ma pozostałą Tarczę, nakłada 2 [Zatonięcie] na cel
 - **Wezwanie współbraci** — na koniec tury, jeżeli ocalałych sojuszników jest 2 lub mniej, zużywa 10 SP jednostki, by przywołać 2 jednostki „Szaleniec z Wybrzeża” na pole walki
 
-na koniec tury, jeżeli [Piętno Morza Otchłani] istnieje na tym etapie, nakłada 2 [Wzrost Mocy Ataku] w następnej turze wszystkim jednostkom Morskich Postrachów
+na koniec tury, jeżeli [Piętno Morza Otchłani] istnieje na tym etapie, nakłada 2 [Wzrost Mocy Ataku] w następnej turze wszystkim jednostkom Sea Terrorów
 - dodatkowo nakłada 1 [Wzrost Poziomu Ataku] za każdy Etap [Piętno Morza Otchłani]
 - **Stała panika** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
 - **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
@@ -1703,8 +1703,8 @@ na koniec tury w stanie [Wejście do walki], otrzymuje stałe obrażenia równe 
 
 **Pasywki:**
 
-- **Seaborn** — przy wejściu na etap, zyskuje 5 [Asymilacja Morskiego Postrachu]
-zamiast efektów [Spadek Poziomu Ataku] i [Spadek Poziomu Obrony] z [Asymilacja Morskiego Postrachu], zyskuje [Wzrost Poziomu Ataku] i [Wzrost Poziomu Obrony]
+- **Seaborn** — przy wejściu na etap, zyskuje 5 [Asymilacja Sea Terror]
+zamiast efektów [Spadek Poziomu Ataku] i [Spadek Poziomu Obrony] z [Asymilacja Sea Terror], zyskuje [Wzrost Poziomu Ataku] i [Wzrost Poziomu Obrony]
 - **Kult Głębin** — na początku tury, przywraca 3 SP za każdego ocalałego sojusznika
 - **Błona komórkowa** — jeżeli po otrzymaniu trafienia jednostka ma pozostałą Tarczę, nakłada 2 [Zatonięcie] na cel
 - **Stała panika** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
@@ -2098,13 +2098,13 @@ Ileż razy by fale nie uderzały, nic go nie spęta.*
 
 **Pasywki:**
 
-- **Seaborn** — przy wejściu na etap, zyskuje 5 [Asymilacja Morskiego Postrachu]
-zamiast efektów [Spadek Poziomu Ataku] i [Spadek Poziomu Obrony] z [Asymilacja Morskiego Postrachu], zyskuje [Wzrost Poziomu Ataku] i [Wzrost Poziomu Obrony]
+- **Seaborn** — przy wejściu na etap, zyskuje 5 [Asymilacja Sea Terror]
+zamiast efektów [Spadek Poziomu Ataku] i [Spadek Poziomu Obrony] z [Asymilacja Sea Terror], zyskuje [Wzrost Poziomu Ataku] i [Wzrost Poziomu Obrony]
 - **Kult Głębin** — na początku tury, przywraca 3 SP za każdego ocalałego sojusznika
 - **Błona komórkowa** — jeżeli po otrzymaniu trafienia jednostka ma pozostałą Tarczę, nakłada 2 [Zatonięcie] na cel
 - **Wezwanie współbraci** — na koniec tury, jeżeli ocalałych sojuszników jest 2 lub mniej, zużywa 10 SP jednostki, by przywołać 2 jednostki „Szaleniec z Wybrzeża” na pole walki
 
-na koniec tury, jeżeli [Piętno Morza Otchłani] istnieje na tym etapie, nakłada 2 [Wzrost Mocy Ataku] w następnej turze wszystkim jednostkom Morskich Postrachów
+na koniec tury, jeżeli [Piętno Morza Otchłani] istnieje na tym etapie, nakłada 2 [Wzrost Mocy Ataku] w następnej turze wszystkim jednostkom Sea Terrorów
 - dodatkowo nakłada 1 [Wzrost Poziomu Ataku] za każdy Etap [Piętno Morza Otchłani]
 - **Stała panika** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
 - **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.

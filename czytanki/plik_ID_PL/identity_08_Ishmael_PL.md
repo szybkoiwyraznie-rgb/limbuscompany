@@ -535,7 +535,7 @@ Po wygranej w starciu każde trafienie nakłada 1 Drżenia
 | Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×2 (Zabójcza), Uderzenie ×1 (Zwykła) |
 | Progi Przełamania (HP)    | 50% / 20%                                                             |
 | Grzech wyróżniony         | Obżar.                                                                |
-| Przynależność             | Sojusz Wyzwolenia Technologii                                         |
+| Przynależność             | Sojusz Wyzwolenia Techniki                                            |
 | Słowa kluczowe            | Drżenie, Rozerwanie                                                   |
 | Data aktualizacji         | 20230615                                                              |
 

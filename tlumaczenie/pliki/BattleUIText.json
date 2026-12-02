@@ -901,7 +901,7 @@
       "origin": "ai"
     },
     "dataList[id=get_ego_gift].content": {
-      "pl": "Zdobyto E.G.O Gift",
+      "pl": "Otrzymujesz E.G.O Gift",
       "kr_sha256": "349c55a3dea1b02e2e847031f508dab350c3872e0d1ef8928e846cb04fe51a37",
       "en_sha256": "e7b6fa377dc193a7f1873784b2ddc89b427889cb4f9f82faea1730bba7e7f052",
       "origin": "ai"

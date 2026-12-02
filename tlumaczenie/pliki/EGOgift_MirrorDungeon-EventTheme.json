@@ -421,7 +421,7 @@
       "origin": "ai"
     },
     "dataList[id=9720].desc": {
-      "pl": "Na początku tury uruchamia się, gdy jest co najmniej 3 Tożsamości Rodu Ostrza (liczone na polu).\n\nWszyscy sojusznicy zadają +50% obrażeń Cięcia.\n\nTożsamości Rodu Ostrza: Umiejętność 1 zyskuje Moc Monet +1; jeżeli ta Umiejętność ma jedną monetę, zyskuje Moc Monet +3.\n\n[Wyłącznie dla Przywódca Rodu Ostrza Meursault] Podczas tury, w której wyposażono Umiejętność „Oddam Ciało”, nie podlega Przełamaniu. Umiejętność „Oddam Ciało” zyskuje Moc Końcową Starcia -36, Umiejętność „Zmiażdżyć kości” zadaje +50% obrażeń.",
+      "pl": "Na początku tury uruchamia się, gdy jest co najmniej 3 Tożsamości Rodu Ostrza (liczone na polu).\n\nWszyscy sojusznicy zadają +50% obrażeń Cięcia.\n\nTożsamości Rodu Ostrza: Umiejętność 1 zyskuje Moc Monet +1; jeżeli ta Umiejętność ma jedną monetę, zyskuje Moc Monet +3.\n\n[Wyłącznie dla Przywódca Rodu Ostrza Meursault] Podczas tury, w której wyposażono Umiejętność „Poświęcić ciało”, nie podlega Przełamaniu. Umiejętność „Poświęcić ciało” zyskuje Moc Końcową Starcia -36, Umiejętność „Zmiażdżyć kości” zadaje +50% obrażeń.",
       "kr_sha256": "125f5d25c25d3d85894032634a1c15b7c8f6c76727bb0bbfc5c6312433d0dbcd",
       "en_sha256": "bcc60cbf75c6f08197c9b0c8bd30fd33c0dd3350db4ff2253ffc7a95363943e4",
       "origin": "ai"
@@ -439,7 +439,7 @@
       "origin": "ai"
     },
     "dataList[id=9720].simpleDesc[abilityID=97202].simpleDesc": {
-      "pl": "Umiejętność „Oddam Ciało” zyskuje Moc Końcową Starcia -24, „Zmiażdżyć kości” zadaje +50% obrażeń",
+      "pl": "Umiejętność „Poświęcić ciało” zyskuje Moc Końcową Starcia -24, „Zmiażdżyć kości” zadaje +50% obrażeń",
       "kr_sha256": "e5e43fb6cb39762f2f3d731cebfd6586e4d8ecf1065831116e7d0808339434e9",
       "en_sha256": "48b036e6cff919cebeb7fa59b1da6de733e57e40b9233eeb2f06dcb5922ff8e8",
       "origin": "ai"

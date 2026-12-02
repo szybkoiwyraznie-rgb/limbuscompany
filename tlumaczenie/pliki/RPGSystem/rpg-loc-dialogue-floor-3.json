@@ -3667,7 +3667,7 @@
       "origin": "ai"
     },
     "dataList[key=D3115].texts[#10].text": {
-      "pl": "Zgadza się.",
+      "pl": "Tak.",
       "kr_sha256": "12bf9f726164a3d01929d74bd0f4c9d2ed3628804e9e464adffe81a65e424b2b",
       "en_sha256": "f6c1472e9afbf083ea771ea9e015424f580d1cebc7a2d70185559afcf5e9aef1",
       "origin": "ai"
@@ -6373,7 +6373,7 @@
       "origin": "ai"
     },
     "dataList[key=D41410].texts[#2].text": {
-      "pl": "Przekazaliśmy.",
+      "pl": "Tak.",
       "kr_sha256": "12bf9f726164a3d01929d74bd0f4c9d2ed3628804e9e464adffe81a65e424b2b",
       "en_sha256": "4788bed68a0ac62e3e804b533da7d2724b84c44c9c486b155c06faff60fbd146",
       "origin": "ai"

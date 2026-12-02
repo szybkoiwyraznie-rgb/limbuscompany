@@ -1861,7 +1861,7 @@
       "origin": "ai"
     },
     "dataList[id=CollapseAmpoule].name": {
-      "pl": "Ampułka Rozpadu",
+      "pl": "Ampułka rozpadu",
       "kr_sha256": "6e0583ef16896d0cf36bd1557ed9797545164d74c5b1fcc29634c4e2da06e48e",
       "en_sha256": "bd980e10109a9e4a7e36e1abf25c5ad5b01559007afedd03f4c8abe107f91acc",
       "origin": "ai"
@@ -5305,7 +5305,7 @@
       "origin": "ai"
     },
     "dataList[id=NeedlekinAlly].flavor": {
-      "pl": "Cisza! Cisza!",
+      "pl": "Cisio! Cisio!",
       "kr_sha256": "76036bf5392577008c3ea8d8b301969cf543d164b51cb6ad6c3e51ec3d0a6471",
       "en_sha256": "4020c54cddfd96fdaa8f252b90f6d8503ba0cc6a06e041587ba758b78e5d6963",
       "origin": "ai"

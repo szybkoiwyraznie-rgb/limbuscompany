@@ -2521,3 +2521,40 @@ ignorowanym `google_drive/stan_pracy/` (D-12), nie w Gicie.
   (`16,63%` → `23,90%`); razem z AI `120 211 / 193 309` (`62,19%`).
 - **Wydanie:** patch v42 (`7 644 680` B, SHA-256 `e26bb48c…e63a`); Czytanki
   v35 (112 MD, `3 136 537` B, SHA-256 `4de088d3…16b2`).
+
+## E-109 · 2026-12-02 · Teksty AI zgodne z LC_PL6 (K17) — patch v43, Czytanki v36
+
+- **Polecenie Właściciela:** „dostosuj przekład AI do najnowszej wersji
+  Tłumacza” — kanon z LC_PL6 także w tekstach AI (`origin: ai`); przekład
+  Tłumacza i interpunkcja AI bez zmian.
+- **Tabela:** `tools/spojnosc_tlumacza.py --stary <magazyn sprzed LC_PL6,
+  2b5de8e> --reczne paczki_ai/K17_spojnosc_reczne.tsv` → 40 reguł A (ten sam
+  KR co nowy wpis Tłumacza), 17 reguł ręcznych, 5 reguł B (183 pary nazw);
+  odrzucone 3 reguły A (status CollapseAmpoule w l.mn. z tytułu etapu → reguła
+  ręczna w l.poj.; RPG D1945 — sama interpunkcja). Wynik:
+  `paczki_ai/K17_spojnosc_z_tlumaczem.tsv`, zastosowany przez
+  `tools/korekta_ai.py podmiany` → `zwrotki/ai/K17_zgodnosc_z_LC_PL6/`,
+  pozycja `K17` w `REJESTR.json` po `K16`.
+- **Zmiany (112 adresów AI w 53 plikach magazynu):** 시테러 Morski Postrach →
+  **Sea Terror** 24 (Sea Terrory / Sea Terrorów; „Próbka Sea Terror”,
+  „Asymilacja Sea Terror”, słowo kluczowe jednostki), 빨간 구두 Czerwone
+  Trzewiki → **Różowe Trzewiki** 14 (12 nazw Umiejętności E.G.O, „Czarujące
+  Różowe Trzewiki” w Lochu Nici, przewodnik Anomalii), Sojusz Wyzwolenia
+  Technologii → **Techniki** 12, 육참 „Oddam Ciało” → **„Poświęcić ciało”** 6,
+  Ampułka Rozpadu / Ampułki Rozkładu → **Ampułka / Ampułki rozpadu** 5, ten sam
+  KR co nowe wpisy Tłumacza 23 (7 kwestii Tożsamości, RPG 그렇다 → „Tak.”,
+  „…Co pan powiedział?”, „Otrzymujesz E.G.O Gift”, „Cisio! Cisio!”, „Nic tu nie
+  ma”…). Przy okazji poprawki K15: status 염색실 ThreadDye (EN Dyed Thread)
+  „Farbiarnia” → **„Barwiona Nić”** 4 (homonim z lokacją RPG — ta zostaje
+  „Farbiarnią”), „Dom Towarowy Sisyphe” w dopełniaczu / miejscowniku → **Domu
+  Towarowego / Domu Towarowym Sisyphe** 24 (mianownik zostaje tam, gdzie jest
+  mianownikiem lub w cudzysłowie).
+- **Kontrola:** w tekstach AI 0 form „Morski Postrach”, „Czerwone Trzewiki”,
+  „Sojusz Wyzwolenia Technologii”, „Oddam Ciało”, „Ampułka Rozkładu”.
+  Pañata Party (Umiejętność Tożsamości 1100403) — brak tekstów AI do zmiany;
+  „Impreza z piniatą~!” Anomalii/wroga zostaje jak u Tłumacza.
+  `rebuild_store.py --check` OK, testy 116/116, `check_repository` OK.
+  Słownik `paczki_ai/SLOWNIK_TERMINOW.md` zaktualizowany.
+- **Wydanie:** patch v43 (`7 644 654` B, SHA-256 `89f7f261…477b`; pokrycie bez
+  zmian: `120 211 / 193 309` = `62,19%`, Tłumacz `46 198`); Czytanki v36 (112 MD,
+  `3 136 507` B, SHA-256 `ab541e54…53c7`).

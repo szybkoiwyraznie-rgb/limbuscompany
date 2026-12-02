@@ -1867,7 +1867,7 @@
       "origin": "ai"
     },
     "dataList[id=19199].desc": {
-      "pl": "Umiejętność 2 typu Przebicia zyskuje Poziom Ataku +2; przy 2 monetach lub mniej efekt jest wzmocniony: Poziom Ataku +2 i Moc Starcia +(2/liczba monet).\n- Tożsamości Sojuszu Wyzwolenia Technologii: efekt zmienia się i stosuje do wszystkich podstawowych Umiejętności ataku typu Przebicia <style=\"upgradeHighlight\">lub Grzechu Obżarstwa</style>\n\nNa początku tury Tożsamości Sojuszu Wyzwolenia Technologii zyskują <style=\"upgradeHighlight\">(liczba posiadanych ujemnych efektów + 1)</style> [AttackUp] (maks. <style=\"upgradeHighlight\">4</style>).",
+      "pl": "Umiejętność 2 typu Przebicia zyskuje Poziom Ataku +2; przy 2 monetach lub mniej efekt jest wzmocniony: Poziom Ataku +2 i Moc Starcia +(2/liczba monet).\n- Tożsamości Sojuszu Wyzwolenia Techniki: efekt zmienia się i stosuje do wszystkich podstawowych Umiejętności ataku typu Przebicia <style=\"upgradeHighlight\">lub Grzechu Obżarstwa</style>\n\nNa początku tury Tożsamości Sojuszu Wyzwolenia Techniki zyskują <style=\"upgradeHighlight\">(liczba posiadanych ujemnych efektów + 1)</style> [AttackUp] (maks. <style=\"upgradeHighlight\">4</style>).",
       "kr_sha256": "6cdc217ce5deeaca34c03310c5226bd8a1417695c8afe39adfd61321fec94cb6",
       "en_sha256": "da8dbbd1c080ee3ae3e724a4d5d72c977f8742336dc45c2afda0797f8916fa64",
       "origin": "ai"
@@ -3769,7 +3769,7 @@
       "origin": "ai"
     },
     "dataList[id=29199].desc": {
-      "pl": "Umiejętność 2 typu Przebicia zyskuje Poziom Ataku +2; przy 2 monetach lub mniej efekt jest wzmocniony: Poziom Ataku +2 i Moc Starcia +(2/liczba monet).\n- Tożsamości Sojuszu Wyzwolenia Technologii: efekt zmienia się i stosuje do <style=\"upgradeHighlight\">wszystkich</style> podstawowych Umiejętności ataku\n\nNa początku tury Tożsamości Sojuszu Wyzwolenia Technologii zyskują <style=\"upgradeHighlight\">1 Wzrost Mocy Starcia</style> oraz [AttackUp] w liczbie równej (najwyższa wartość posiadanych ujemnych efektów +1) (maks. <style=\"upgradeHighlight\">5</style>).",
+      "pl": "Umiejętność 2 typu Przebicia zyskuje Poziom Ataku +2; przy 2 monetach lub mniej efekt jest wzmocniony: Poziom Ataku +2 i Moc Starcia +(2/liczba monet).\n- Tożsamości Sojuszu Wyzwolenia Techniki: efekt zmienia się i stosuje do <style=\"upgradeHighlight\">wszystkich</style> podstawowych Umiejętności ataku\n\nNa początku tury Tożsamości Sojuszu Wyzwolenia Techniki zyskują <style=\"upgradeHighlight\">1 Wzrost Mocy Starcia</style> oraz [AttackUp] w liczbie równej (najwyższa wartość posiadanych ujemnych efektów +1) (maks. <style=\"upgradeHighlight\">5</style>).",
       "kr_sha256": "588402c410817877bd6aef852e7ea9596e7dfc7f5f123c22d874f437ef81b678",
       "en_sha256": "919e38cbc866dadddc410e478fba23f2f8167562e5018e3ff87019cddba74d21",
       "origin": "ai"
@@ -7753,7 +7753,7 @@
       "origin": "ai"
     },
     "dataList[id=9199].desc": {
-      "pl": "Umiejętność 2 typu Przebicia zyskuje Poziom Ataku +2; przy 2 monetach lub mniej efekt jest wzmocniony: Poziom Ataku +2 i Moc Starcia +(2/liczba monet).\n- Tożsamości Sojuszu Wyzwolenia Technologii: efekt zmienia się i stosuje do wszystkich podstawowych Umiejętności ataku typu Przebicia\n\nNa początku tury Tożsamości Sojuszu Wyzwolenia Technologii zyskują [AttackUp] w liczbie równej liczbie posiadanych ujemnych efektów (maks. 3).",
+      "pl": "Umiejętność 2 typu Przebicia zyskuje Poziom Ataku +2; przy 2 monetach lub mniej efekt jest wzmocniony: Poziom Ataku +2 i Moc Starcia +(2/liczba monet).\n- Tożsamości Sojuszu Wyzwolenia Techniki: efekt zmienia się i stosuje do wszystkich podstawowych Umiejętności ataku typu Przebicia\n\nNa początku tury Tożsamości Sojuszu Wyzwolenia Techniki zyskują [AttackUp] w liczbie równej liczbie posiadanych ujemnych efektów (maks. 3).",
       "kr_sha256": "aea1cdf22184a1b2912f1003f7b2b6187a1f57afa637dfcc6720d77da6a1d855",
       "en_sha256": "43d2c1a39b1363cd57196a494deed3d48f2bba23c62f803f4dee8759a5d76800",
       "origin": "ai"

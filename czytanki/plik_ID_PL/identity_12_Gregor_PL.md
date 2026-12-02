@@ -1929,7 +1929,7 @@ Na koniec ataku podstawową Umiejętnością sojusznika, jeżeli wróg (Rdzeń) 
 - **Rozpoczęcie ataku:** Let's deal with this quickly.
 - **Przełamanie wroga:** Is this your weak spot?
 - **Przełamanie:** Ugh…
-- **Pokonanie wroga:** Pełen był dziur w obronie.
+- **Pokonanie wroga:** Same luki.
 - **Własna śmierć:** I guess running away... did nothing to unseal our fate...
 - **Udana próba:** Anything else left? Let's deal with it fast.
 - **Nieudana próba:** ... If only hard work guaranteed results.

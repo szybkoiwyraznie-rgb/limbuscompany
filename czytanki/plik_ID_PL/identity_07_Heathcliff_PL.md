@@ -503,7 +503,7 @@ jeżeli w drużynie, włącznie z tą jednostką, przetrwa 4 lub więcej Fanatyk
 | Odporności                | Cięcie ×2 (Zabójcza), Przebicie ×1 (Zwykła), Uderzenie ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 55% / 20%                                                             |
 | Grzech wyróżniony         | Zazdrość                                                              |
-| Przynależność             | Sojusz Wyzwolenia Technologii                                         |
+| Przynależność             | Sojusz Wyzwolenia Techniki                                            |
 | Słowa kluczowe            | Zatonięcie, Rozerwanie                                                |
 | Data aktualizacji         | 20230608                                                              |
 
@@ -2898,7 +2898,7 @@ Gdy 1 Sojusznik z najwyższą Szybkością wygrywa starcie podstawową Umiejętn
 - **Rozmowa po synchronizacji 1:** Among the apprentices... Ishmael's bit the dust, Sinclair's turned his coat, and only... Miss Don Quixote and Faust remain. If I'm ever gettin' away from here, or killin' her.... now's the best time. No, not yet. Might have a better shot at it after we fight off the assault. Yeah, she'll be proper done in by then. For now, focus on helping Master...
 - **Rozmowa po synchronizacji 2:** The thrashings, the humiliation, the scorn... I could endure 'em all. I just had to weather 'em like I always did an' let 'em pass over me. Despite all that, I decided to kill my master because... because I finally realized something. That her abuse was... here to stay.
 - **Bezczynność:** Maybe I can kill her now. Maybe this is my chance.
-- **Synchronizacja:** W pojedynku jeden na jeden moja palermitańska szkoła daje przewagę.
+- **Synchronizacja:** W pojedynku jeden na jednego przewagę mam ja, adept stylu palermitańskiego.
 - **Wybór do składu:** As the propriety of honorable combat dictates... One daft prick at a time.
 - **Wejście na etap:** I swear, as soon as this battle's over, I'll...
 - **Wybór w walce:** *When faced with a superior opponent, lock and redirect the force of their attack... When outnumbered, lower the stance and...*

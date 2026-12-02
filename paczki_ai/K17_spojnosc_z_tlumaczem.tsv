@@ -1,0 +1,65 @@
+# K17 (E-109): tabela z tools/spojnosc_tlumacza.py --stary <magazyn sprzed LC_PL6 (2b5de8e)> --reczne paczki_ai/K17_spojnosc_reczne.tsv;
+# usunięte 3 reguły A: CollapseAmpoule.name ×2 (l.mn. z tytułu etapu → reguła ręczna w l.poj.), RPG D1945 „<……>” (tylko interpunkcja — decyzja Właściciela: interpunkcji nie zmieniamy).
+# K15 — teksty AI zgodne z Tłumaczem (E-107): A = ten sam KR co wpis Tłumacza → jego przekład;
+# B = dawne nazwy AI w tekstach AI → nazwy Tłumacza (z odmianą; tylko teksty, których KR zawiera KR nazwy).
+# Wygenerowano: tools/spojnosc_tlumacza.py; stosowanie: tools/korekta_ai.py podmiany --id K15.
+# Kolumny: zakres (^plik :: adres / fragment KR) / wzorzec regex / zamiana / uwaga.
+^BattleKeywords.json :: dataList[id=NeedlekinAlly].flavor	\ACisza!\ Cisza!\Z	Cisio! Cisio!	A 쪼용! 쪼용!
+^BattleKeywords_Refraction6.json :: dataList[id=NoeulNageuneBuffB3].desc	\A\-\ Na\ początek\ tury\ za\ każdego\ sojusznika\ tej\ samej\ frakcji\ na\ polu\ walki\ \(wliczając\ siebie\)\ zyskuje\ 1\ Wzrost\ Poziomu\ Ataku\ \(maks\.\ 4\)\Z	- Początek tury: 1 Wzrost Poziomu Ataku za każdego sojusznika z tej samej frakcji na polu walki (wliczając siebie; maks. 4)	A - 턴 시작 시 전장에 자신과 같은 소속인 아군(자신 포함) 1명당, 공
+^BattleUIText.json :: dataList[id=get_ego_gift].content	\AZdobyto\ E\.G\.O\ Gift\Z	Otrzymujesz E.G.O Gift	A E.G.O 기프트 획득
+^Bufs.json :: dataList[id=NeedlekinAlly].flavor	\ACisza!\ Cisza!\Z	Cisio! Cisio!	A 쪼용! 쪼용!
+^Bufs_Refraction6.json :: dataList[id=NoeulNageuneBuffB3].desc	\A\-\ Na\ początek\ tury\ za\ każdego\ sojusznika\ tej\ samej\ frakcji\ na\ polu\ walki\ \(wliczając\ siebie\)\ zyskuje\ 1\ Wzrost\ Poziomu\ Ataku\ \(maks\.\ 4\)\Z	- Początek tury: 1 Wzrost Poziomu Ataku za każdego sojusznika z tej samej frakcji na polu walki (wliczając siebie; maks. 4)	A - 턴 시작 시 전장에 자신과 같은 소속인 아군(자신 포함) 1명당, 공
+^Passives_Abnormality_Refraction.json :: dataList[id=852706].desc	\ANIE\ WIDZĘ\ TU\ TEKSTU\\nNIE\ SŁYSZĘ\ TU\ TEKSTU\\nNIE\ MÓWIĘ\ TU\ TEKSTU\Z	Nic tu nie ma	A 나오면 안되는 텍스트
+^PersonalityVoiceDlg/Voice_DonQuixote_LEGOMagic_10312.json :: dataList[id=battleentry_10312_1].dlg	\AIn\ the\ name\ of\ Love\ and\ Justice\~\ Here\ comes\ Magical\ Girl!\Z	W imię miłości i sprawiedliwości~ zjawiam się tu i teraz!	A 사랑과 정의의 이름으로~ 지금 이 곳에 등장!
+^PersonalityVoiceDlg/Voice_Gregor_Capitano_11213.json :: dataList[id=battle_kill_11213_1].dlg	\APełen\ był\ dziur\ w\ obronie\.\Z	Same luki.	A 빈틈투성이군.
+^PersonalityVoiceDlg/Voice_Heathcliff_KumoThumb_10716.json :: dataList[id=gacksung_10716_1].dlg	\AW\ pojedynku\ jeden\ na\ jeden\ moja\ palermitańska\ szkoła\ daje\ przewagę\.\Z	W pojedynku jeden na jednego przewagę mam ja, adept stylu palermitańskiego.	A 일대일 결투에선, 팔레르모를 익힌 제가 유리합니다.
+^PersonalityVoiceDlg/Voice_Rodion_Rings_10915.json :: dataList[id=battle_endcommand_10915_1].dlg	\APaletą\ barw,\ jakiej\ nie\ zobaczysz\ nigdzie\ indziej\.\Z	Kolorami, jakich nigdzie nie zobaczycie.	A 어디에서도 볼 수 없을 색채로.
+^PersonalityVoiceDlg/Voice_Sinclair_Contem_11016.json :: dataList[id=battle_endcommand_11016_2].dlg	\AWylewajcie\ się\.\Z	Spływajcie.	A 쏟아져라.
+^PersonalityVoiceDlg/Voice_Yisang_LCE_10111.json :: dataList[id=battle_kill_10111_1].dlg	\AStłumienie\ kompletne\.\Z	Obezwładnienie zakończone.	A 제압 완료.
+^PersonalityVoiceDlg/Voice_Yisang_Wcorp_10106.json :: dataList[id=battle_kill_10106_1].dlg	\AMożesz\ odpocząć\.\Z	Spocznijże.	A 쉬시게.
+^RPGSystem/rpg-loc-dialogue-floor-1-b.json :: dataList[key=D1042].texts[#5].text	\A\.\.\.\ Chyba\ źle\ usłyszałam\.\Z	…Co pan powiedział?	A …뭐라고요?
+^RPGSystem/rpg-loc-dialogue-floor-1.json :: dataList[key=D10221].texts[#29].text	\AZgadza\ się\.\Z	Tak.	A 그렇다.
+^RPGSystem/rpg-loc-dialogue-floor-1.json :: dataList[key=D1022].texts[#15].text	\AZgadza\ się\.\Z	Tak.	A 그렇다.
+^RPGSystem/rpg-loc-dialogue-floor-1.json :: dataList[key=D102308].texts[#0].text	\AZgadza\ się\.\Z	Tak.	A 그렇다.
+^RPGSystem/rpg-loc-dialogue-floor-1.json :: dataList[key=D102310].texts[#0].text	\AZgadza\ się\.\Z	Tak.	A 그렇다.
+^RPGSystem/rpg-loc-dialogue-floor-1.json :: dataList[key=D1042].texts[#10].text	\A\.\.\.\ Chyba\ źle\ usłyszałam\.\Z	…Co pan powiedział?	A …뭐라고요?
+^RPGSystem/rpg-loc-dialogue-floor-1.json :: dataList[key=D1957].texts[#6].text	\AZgadza\ się\.\Z	Tak.	A 그렇다.
+^RPGSystem/rpg-loc-dialogue-floor-1.json :: dataList[key=D1980].texts[#2].text	\AZgadza\ się\.\Z	Tak.	A 그렇다.
+^RPGSystem/rpg-loc-dialogue-floor-3.json :: dataList[key=D3115].texts[#10].text	\AZgadza\ się\.\Z	Tak.	A 그렇다.
+^RPGSystem/rpg-loc-dialogue-floor-3.json :: dataList[key=D41410].texts[#2].text	\APrzekazaliśmy\.\Z	Tak.	A 그렇다.
+^RPGSystem/rpg-loc-dialogue-floor-b1.json :: dataList[key=D-1104].texts[#1].text	\AZgadza\ się\.\Z	Tak.	A 그렇다.
+^Skills_Ego.json :: dataList[id=2060211].levelList[level=1].abName	\ACzerwone\ Trzewiki\Z	Różowe Trzewiki	A 분홍신
+^Skills_Ego.json :: dataList[id=2060211].levelList[level=3].abName	\ACzerwone\ Trzewiki\Z	Różowe Trzewiki	A 분홍신
+^Skills_Ego.json :: dataList[id=2060211].levelList[level=4].abName	\ACzerwone\ Trzewiki\Z	Różowe Trzewiki	A 분홍신
+^Skills_Ego.json :: dataList[id=2060221].levelList[level=1].abName	\ACzerwone\ Trzewiki\Z	Różowe Trzewiki	A 분홍신
+^Skills_Ego.json :: dataList[id=2060221].levelList[level=3].abName	\ACzerwone\ Trzewiki\Z	Różowe Trzewiki	A 분홍신
+^Skills_Ego.json :: dataList[id=2060221].levelList[level=4].abName	\ACzerwone\ Trzewiki\Z	Różowe Trzewiki	A 분홍신
+^Skills_Ego.json :: dataList[id=2080211].levelList[level=1].abName	\ACzerwone\ Trzewiki\Z	Różowe Trzewiki	A 분홍신
+^Skills_Ego.json :: dataList[id=2080211].levelList[level=3].abName	\ACzerwone\ Trzewiki\Z	Różowe Trzewiki	A 분홍신
+^Skills_Ego.json :: dataList[id=2080211].levelList[level=4].abName	\ACzerwone\ Trzewiki\Z	Różowe Trzewiki	A 분홍신
+^Skills_Ego.json :: dataList[id=2080221].levelList[level=1].abName	\ACzerwone\ Trzewiki\Z	Różowe Trzewiki	A 분홍신
+^Skills_Ego.json :: dataList[id=2080221].levelList[level=3].abName	\ACzerwone\ Trzewiki\Z	Różowe Trzewiki	A 분홍신
+^Skills_Ego.json :: dataList[id=2080221].levelList[level=4].abName	\ACzerwone\ Trzewiki\Z	Różowe Trzewiki	A 분홍신
+^ThreadDungeon.json :: dataList[id=6].name	\ACzarujące\ Czerwone\ Trzewiki\Z	Czarujące Różowe Trzewiki	A 매혹하는 분홍신
+시테러	(?<![\w])Morskie Postrachy(?![\w])	Sea Terrory	R 시테러 = Sea Terror (LC_PL6)
+시테러	(?<![\w])Morskich Postrachów(?![\w])	Sea Terrorów	R 시테러 = Sea Terror (LC_PL6)
+시테러	(?<![\w])Morskim Postrachom(?![\w])	Sea Terrorom	R 시테러 = Sea Terror (LC_PL6)
+시테러	(?<![\w])Morskimi Postrachami(?![\w])	Sea Terrorami	R 시테러 = Sea Terror (LC_PL6)
+시테러	(?<![\w])Morskiego Postrachu(?![\w])	Sea Terror	R 시테러 = Sea Terror, D. l.poj. nieodmienne (K11, LC_PL6)
+시테러	(?<![\w])Morskim Postrachem(?![\w])	Sea Terrorem	R 시테러 = Sea Terror (LC_PL6)
+시테러	(?<![\w])Morski Postrach(?![\w])	Sea Terror	R 시테러 = Sea Terror (LC_PL6)
+^BattleKeywords.json :: dataList[id=CollapseAmpoule].name	\AAmpułka Rozpadu\Z	Ampułka rozpadu	R 붕괴 앰플 (LC_PL6: ampułka rozpadu)
+^Bufs.json :: dataList[id=CollapseAmpoule].name	\AAmpułka Rozpadu\Z	Ampułka rozpadu	R 붕괴 앰플 (LC_PL6: ampułka rozpadu)
+^BattleKeywords-a1c10p2.json :: dataList[id=ThreadDye].name	\AFarbiarnia\Z	Barwiona Nić	R 염색실 = Dyed Thread (homonim, poprawka K15)
+^Bufs-a1c10p2.json :: dataList[id=ThreadDye].name	\AFarbiarnia\Z	Barwiona Nić	R 염색실 = Dyed Thread (homonim, poprawka K15)
+^BattleKeywords-a1c10p2.json :: dataList[id=SpreadingDye].desc	(?<![\w])Farbiarnię(?![\w])	Barwioną Nić	R 염색실 = Dyed Thread (homonim, poprawka K15)
+^Bufs-a1c10p2.json :: dataList[id=SpreadingDye].desc	(?<![\w])Farbiarnię(?![\w])	Barwioną Nić	R 염색실 = Dyed Thread (homonim, poprawka K15)
+시지프	(?<![\w])([Ww]|o|samym) Dom Towarowy Sisyphe(?![\w])	\1 Domu Towarowym Sisyphe	R Dom Towarowy Sisyphe — miejscownik (K15 → odmiana)
+시지프	(?<![\w])(do|wewnątrz|Likwidacji|Schematów|cechy|klienci|populacja|początków|Restauracji|ściany|ludzie|pracownicy) Dom Towarowy Sisyphe(?![\w])	\1 Domu Towarowego Sisyphe	R Dom Towarowy Sisyphe — dopełniacz (K15 → odmiana)
+앰플	(?<![\w])Ampuł(ka|ki|kę|ce|ką|ek|kom|kami|kach) Rozkładu(?![\w])	Ampuł\1 rozpadu	R 붕괴 앰플 (LC_PL6: ampułka rozpadu)
+^FormationNameEtcFilter.json :: dataList[id=formation_name_filter_Etc_ATL].content	\ASojusz Wyzwolenia Technologii\Z	Sojusz Wyzwolenia Techniki	R 기술해방연합 (LC_PL6)
+기술해방연합	(?<![\w])Sojuszu\ Wyzwolenia\ Technologii(?![\w])	Sojuszu Wyzwolenia Techniki	B Sojusz Wyzwolenia Technologii (6)
+기술해방연합	(?<![\w])Sojusz\ Wyzwolenia\ Technologii(?![\w])	Sojusz Wyzwolenia Techniki	B Sojusz Wyzwolenia Technologii (5)
+분홍신	(?<![\w])Czerwone\ Trzewiki(?![\w])	Różowe Trzewiki	B Czerwone Trzewiki (1)
+붕괴 앰플	(?<![\w])Ampułki\ Rozkładu(?![\w])	Ampułki rozpadu	B Ampułki Rozkładu (2)
+육참	(?<![\w])Oddam\ Ciało(?![\w])	Poświęcić ciało	B Oddam Ciało (6)

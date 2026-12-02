@@ -383,7 +383,7 @@ Moc Monet +1 za każde 5 Liczników [Oddech] (maks. 3)
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×0,5 (Odporna), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                                       |
 | Grzech wyróżniony         | Lenistwo                                                              |
-| Przynależność             | Sojusz Wyzwolenia Technologii                                         |
+| Przynależność             | Sojusz Wyzwolenia Techniki                                            |
 | Słowa kluczowe            | Drżenie, Zatonięcie                                                   |
 | Data aktualizacji         | 20230615                                                              |
 
@@ -759,7 +759,7 @@ Moneta 3: [Przy Zabiciu] Zyskuje 5 Bariery Ładunku
 - **Rozpoczęcie ataku:** …
 - **Przełamanie wroga:** Teraz…
 - **Przełamanie:** Ach…
-- **Pokonanie wroga:** Możesz odpocząć.
+- **Pokonanie wroga:** Spocznijże.
 - **Własna śmierć:** Czyż uwolniłem się w końcu… z jarzma?
 - **Udana próba:** Zostało to załatwione.
 - **Nieudana próba:** …Nie dało się tego załatwić.
@@ -1607,7 +1607,7 @@ Po śmierci 1 sojusznika z najniższym obecnym HP zyskuje po 2 zasobów E.G.O dl
 - **Rozpoczęcie ataku:** Subject suppressed.
 - **Przełamanie wroga:** Hm. Thus I leave a recording of this weakness.
 - **Przełamanie:** Ugh…
-- **Pokonanie wroga:** Stłumienie kompletne.
+- **Pokonanie wroga:** Obezwładnienie zakończone.
 - **Własna śmierć:** Haah... yet... there is so much of the unknown... in this world... to be learned...
 - **Udana próba:** A clear, crisp vision of a solution appeared before me.
 - **Nieudana próba:** Perchance this issue may be set aside as a long-term research goal...?

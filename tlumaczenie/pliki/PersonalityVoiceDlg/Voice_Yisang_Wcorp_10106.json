@@ -83,7 +83,7 @@
       "en_sha256": "8fdeb3f2d4210fc6ea523382eac310dcdd0bc5919ec870e775b15f8a3e6f35f2"
     },
     "dataList[id=battle_kill_10106_1].dlg": {
-      "pl": "Możesz odpocząć.",
+      "pl": "Spocznijże.",
       "kr_sha256": "e2727a3233ca04d1064e0e027baecfec0cb402d482c093af0822bce8b06aa8b0",
       "en_sha256": "e776383d4b3290989bdbc821ba524a77f0b443980852f2dccce2eba94d608949",
       "origin": "ai"

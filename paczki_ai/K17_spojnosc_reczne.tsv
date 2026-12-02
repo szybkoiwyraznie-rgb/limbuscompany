@@ -1,0 +1,25 @@
+# K17 — reguły ręczne (E-109), dołączane przez tools/spojnosc_tlumacza.py --reczne po sekcji A, przed B.
+# Kolumny: zakres (fragment KR / ^plik :: adres) / wzorzec regex / zamiana / uwaga.
+# 시테러: LC_PL6 wraca do „Sea Terror” (ScenarioModelCodes; w tekstach Tłumacza: Sea Terrory, Sea Terrorów, Sea Terrorami);
+# D. l.poj. nieodmienne jak w K11 („Próbka Sea Terror”, „Asymilacja Sea Terror”). Zastępuje „Morski Postrach” z K15.
+시테러	(?<![\w])Morskie Postrachy(?![\w])	Sea Terrory	시테러 = Sea Terror (LC_PL6)
+시테러	(?<![\w])Morskich Postrachów(?![\w])	Sea Terrorów	시테러 = Sea Terror (LC_PL6)
+시테러	(?<![\w])Morskim Postrachom(?![\w])	Sea Terrorom	시테러 = Sea Terror (LC_PL6)
+시테러	(?<![\w])Morskimi Postrachami(?![\w])	Sea Terrorami	시테러 = Sea Terror (LC_PL6)
+시테러	(?<![\w])Morskiego Postrachu(?![\w])	Sea Terror	시테러 = Sea Terror, D. l.poj. nieodmienne (K11, LC_PL6)
+시테러	(?<![\w])Morskim Postrachem(?![\w])	Sea Terrorem	시테러 = Sea Terror (LC_PL6)
+시테러	(?<![\w])Morski Postrach(?![\w])	Sea Terror	시테러 = Sea Terror (LC_PL6)
+# 붕괴 앰플: Tłumacz „Ampułki rozpadu” (tytuł etapu, l.mn.) i „ampułka rozpadu” w tekście — nazwa statusu w l.poj.
+^BattleKeywords.json :: dataList[id=CollapseAmpoule].name	\AAmpułka Rozpadu\Z	Ampułka rozpadu	붕괴 앰플 (LC_PL6: ampułka rozpadu)
+^Bufs.json :: dataList[id=CollapseAmpoule].name	\AAmpułka Rozpadu\Z	Ampułka rozpadu	붕괴 앰플 (LC_PL6: ampułka rozpadu)
+# 염색실 w statusie ThreadDye (EN Dyed Thread) to „Barwiona Nić”, nie lokacja „Farbiarnia” (염색실 = pracownia, RPG) — homonim; cofnięcie błędu K15.
+^BattleKeywords-a1c10p2.json :: dataList[id=ThreadDye].name	\AFarbiarnia\Z	Barwiona Nić	염색실 = Dyed Thread (homonim, poprawka K15)
+^Bufs-a1c10p2.json :: dataList[id=ThreadDye].name	\AFarbiarnia\Z	Barwiona Nić	염색실 = Dyed Thread (homonim, poprawka K15)
+^BattleKeywords-a1c10p2.json :: dataList[id=SpreadingDye].desc	(?<![\w])Farbiarnię(?![\w])	Barwioną Nić	염색실 = Dyed Thread (homonim, poprawka K15)
+^Bufs-a1c10p2.json :: dataList[id=SpreadingDye].desc	(?<![\w])Farbiarnię(?![\w])	Barwioną Nić	염색실 = Dyed Thread (homonim, poprawka K15)
+# 시지프 백화점: K15 wstawił mianownik „Dom Towarowy Sisyphe” (dawniej nieodmienne Grand Magasin) także w przypadkach zależnych.
+시지프	(?<![\w])([Ww]|o|samym) Dom Towarowy Sisyphe(?![\w])	\1 Domu Towarowym Sisyphe	Dom Towarowy Sisyphe — miejscownik (K15 → odmiana)
+시지프	(?<![\w])(do|wewnątrz|Likwidacji|Schematów|cechy|klienci|populacja|początków|Restauracji|ściany|ludzie|pracownicy) Dom Towarowy Sisyphe(?![\w])	\1 Domu Towarowego Sisyphe	Dom Towarowy Sisyphe — dopełniacz (K15 → odmiana)
+# Formy pominięte przez reguły B (inna liczba / pole bez KR nazwy): Ampułkę Rozkładu (B. l.poj.), filtr nazw formacji.
+앰플	(?<![\w])Ampuł(ka|ki|kę|ce|ką|ek|kom|kami|kach) Rozkładu(?![\w])	Ampuł\1 rozpadu	붕괴 앰플 (LC_PL6: ampułka rozpadu)
+^FormationNameEtcFilter.json :: dataList[id=formation_name_filter_Etc_ATL].content	\ASojusz Wyzwolenia Technologii\Z	Sojusz Wyzwolenia Techniki	기술해방연합 (LC_PL6)

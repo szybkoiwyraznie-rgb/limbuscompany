@@ -97,7 +97,7 @@
       "origin": "ai"
     },
     "dataList[id=NoeulNageuneBuffB3].desc": {
-      "pl": "- Na początek tury za każdego sojusznika tej samej frakcji na polu walki (wliczając siebie) zyskuje 1 Wzrost Poziomu Ataku (maks. 4)",
+      "pl": "- Początek tury: 1 Wzrost Poziomu Ataku za każdego sojusznika z tej samej frakcji na polu walki (wliczając siebie; maks. 4)",
       "kr_sha256": "515e2b8cf0455687e3dd132d27774161e69a06433001a19e938e9698e133484b",
       "en_sha256": "ea9fdb2eeb7a9f35a3200b8bf5a01e95887d52397b5ea1c979af9ebafdbf4167",
       "origin": "ai"

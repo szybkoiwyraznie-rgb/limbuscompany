@@ -2589,7 +2589,7 @@ Nakłada poniższe efekty na Tożsamość przydzieloną najwcześniej na pozycji
 - **Wybór do składu:** Back for another look? Knew you'd pine for my work.
 - **Wejście na etap:** Let's tear open some flesh and get more red into the mix.
 - **Wybór w walce:** Careful. You're undressing the artwork with your eyes.
-- **Rozpoczęcie ataku:** Paletą barw, jakiej nie zobaczysz nigdzie indziej.
+- **Rozpoczęcie ataku:** Kolorami, jakich nigdzie nie zobaczycie.
 - **Przełamanie wroga:** What's wrong? Did my claws get under your skin?
 - **Przełamanie:** Hmm. This material's got more bite than it looks.
 - **Pokonanie wroga:** Adieu.
