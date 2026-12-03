@@ -2558,3 +2558,26 @@ ignorowanym `google_drive/stan_pracy/` (D-12), nie w Gicie.
 - **Wydanie:** patch v43 (`7 644 654` B, SHA-256 `89f7f261…477b`; pokrycie bez
   zmian: `120 211 / 193 309` = `62,19%`, Tłumacz `46 198`); Czytanki v36 (112 MD,
   `3 136 507` B, SHA-256 `ab541e54…53c7`).
+
+## E-110 · 2026-12-03 · Aktualizacja gry `27030324`: paczka zbieracza bez nowych tekstów (fakt z pomiaru)
+
+- **Wejście:** `LCB_DANE_20261203_111810_f9ef5c.zip` (`19 235 021` B, SHA-256
+  `71c50769…4b731`); `validate_collector_return.py`: `complete`, 0 problemów,
+  build Steam **`27030324`** (aktualizacja Steam 2026-12-03 10:08 UTC, zbieranie
+  10:19 UTC), `Localize` `2 464` `kr` / `2 421` `en` / `2 481` `jp`.
+- **Audyt (`audit_update.py --old-rev HEAD`):** 0 zmian — pliki `Localize`
+  identyczne bajt w bajt z buildem `26917622` (daty w inwentarzu: 2026-11-25/26);
+  Steam podmienił tylko pliki silnika (`level*`, `sharedassets*`, `il2cpp`,
+  `StreamingAssets/aa`). Teksty tej aktualizacji gra dociąga przy uruchomieniu —
+  gra nie była uruchomiona przed zbieraniem. **Do powtórzenia** po uruchomieniu
+  gry i pobraniu danych. `index/` bez zmian.
+- **Wczesne ostrzeżenie (lustro TW `story-data`, commit `146b4a01`
+  „2026/12/3”; poprzedni `5e47052c` = nasz `index/` dla wszystkich dotkniętych
+  plików):** `kr` +1 plik (`UiSkin.json`), 12 zmienionych; liście: **+199**
+  nowych, 4 zmienione, 2 usunięte (przekład 2 adresów do usunięcia); `en` +203,
+  79 zmienionych. Treść: rozbudowa trybu Limtochess / SchemaCraft
+  (`LimtochessUI`, `SchemaCraftChoice`, `*-schema`: wrogowie, umiejętności,
+  pasywki, statusy), `MainUIText`, `SelectDUI`, `MirrorDungeonRentalName`,
+  `UiSkin`; poprawki EN w historiach Tożsamości `P10117`, `P11217`.
+  Do zrobienia po paczce właściciela: import, pakiet przyrostowy dla Tłumacza
+  (2 sceny + 17 widoków, 277 adresów), patch dla `27030324`.
