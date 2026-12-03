@@ -3961,7 +3961,7 @@
     "dataList[id=1121704].levelList[level=4].desc": {
       "pl": "[CanDuelGuard]\n[SupportAlly]\nJeżeli celuje w sojusznika, ta Umiejętność staje się [CantDuel]\n\n[StartBattle] Zyskuje 2 [RougeGregAutoHeal] (1 raz na turę)\n<style=\"highlight\">[StartBattle] Nakłada +2 Licznika [Charge] na wszystkich sojuszników wyposażonych w Umiejętności Żądzy (włącznie z tą jednostką; 1 raz na turę)</style>\n[StartBattle] Zyskuje +4 Licznika [ChargeRougeAlly] (2 razy na turę)\n[StartBattle] Jeżeli celuje w sojusznika, stosuje Umiejętność „Wiązanie Luźnych Końców” na wskazanym sojuszniku (1 raz na turę)",
       "kr_sha256": "1f5b97db98cd9fa8a8ac5fc70c6fe49b4a05423e7396c97560c58a2f25d133dd",
-      "en_sha256": "ab38c14b663fc096e17676cdd6d8fd66ea482941e2ee2f71fb8e3f48bf3c9c7a",
+      "en_sha256": "96e5af033a910328f5ee5d6bd6d08fee990ba3940a10426c7a30062b3a2a6c96",
       "origin": "ai"
     },
     "dataList[id=1121704].levelList[level=4].name": {

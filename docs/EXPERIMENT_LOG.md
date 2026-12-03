@@ -2581,3 +2581,69 @@ ignorowanym `google_drive/stan_pracy/` (D-12), nie w Gicie.
   `UiSkin`; poprawki EN w historiach Tożsamości `P10117`, `P11217`.
   Do zrobienia po paczce właściciela: import, pakiet przyrostowy dla Tłumacza
   (2 sceny + 17 widoków, 277 adresów), patch dla `27030324`.
+
+## E-111 · 2026-12-03 · Aktualizacja gry `27030324`: import, zwrotka AI `B04`, pakiet przyrostowy — patch v44, Czytanki v37
+
+- **Wejście:** pełna paczka zbieracza `LCB_DANE_20261203_132402_eb9261.zip`
+  (`19 248 136` B, SHA-256 `4d6c245d…aa2b`), zebrana po uruchomieniu gry;
+  `validate_collector_return.py`: `complete`, 0 problemów, build Steam
+  **`27030324`**, `Localize` `2 465` `kr` / `2 422` `en` / `2 478` `jp`,
+  inwentarz `11 608` wierszy.
+- **Audyt (`audit_update.py --old-rev HEAD`, `build/upd/audit2.json`):** `kr`
+  +1 plik (`UiSkin.json`) / 12 zmienionych, liście +199 / 4 zmienione / 2
+  usunięte; `en` +1 / 17, liście +203 / 79 zmienionych. Dotknięte: 2 sceny
+  (`StoryData/P10117`, `P11217` — tylko EN) i 17 widoków, 277 adresów. Zgodne
+  z wczesnym ostrzeżeniem z lustra TW (E-110). Treść: Konstrukcja Schematów
+  (`LimtochessUI` 274 adresy, `SchemaCraftChoice` — zakończenie z Le Rouge,
+  osiągnięcia, szanse odświeżenia), boss Dyrektorka Marki Le Rouge
+  (`Enemies/Passives/Skills/Bufs/BattleKeywords-schema`), `MainUIText`,
+  `SelectDUI` + nowy `UiSkin` (skórka UI Beta), `MirrorDungeonRentalName`,
+  `Passives_Abnormality_Refraction6` 955301 (bez akapitu o początku walki),
+  pasywki 600201/600508 (próg Poczytalności 0 → -15), w `BattleSpeechBubbleDlg`
+  nowy identyfikator `battle_s3_10910_1_1-02` zamiast `-01` (ten sam tekst).
+- **Pakiet przyrostowy dla Tłumacza:**
+  `pakiet_przyrostowy_26917622_do_27030324.zip` (`53 890` B, SHA-256
+  `23ab9471…7882`; `--delta-scope items`): 2 historie Tożsamości, 0 pozycji
+  glosariusza, 9 plików widoków, 425 pustych pozycji PL, 0 wypełnionych.
+- **Import:** `import_data.py --localize <zip>` → `index/` (30 plików
+  zmienionych, 2 nowe `UiSkin.json`), `index/MANIFEST.json` z buildem
+  `27030324`. StaticData bez zmian (OpenLethe `281f0bf9` nadal najnowszy).
+- **Odtworzenie magazynu:** `rebuild_store.py --check` po nowym `index/`
+  odrzucił zwrotki AI ze zmienioną linią EN / usuniętym adresem → 8 pozycji
+  rejestru (`P01-P50`, `R01`, `K05`, `K06`, `K10`, `K11`, `K15`, `K16`)
+  dostało `"starszy_pakiet": true`. **Błąd znaleziony przy okazji:** w trybie
+  starszego pakietu importer pomijał adres, jeżeli magazyn miał już wpis
+  zapisany przy bieżącej referencji EN — także wpis AI z *wcześniejszej*
+  zwrotki, przez co późniejsze korekty (`K11`/`K15`/`K16`) przegrywały z
+  pierwotnymi paczkami (np. 환상 해석 wracało do „Analiza Anomalii”, 도상 왜곡
+  do „Wypaczenie Schematu”, „Postawa Dobycia” do „Battō Shisei”).
+  Poprawka: `keep_fresher_existing` w `tools/import_zwrotki.py` chroni
+  wyłącznie świeższy wpis Tłumacza przed starszą zwrotką Tłumacza; między
+  zwrotkami AI wygrywa późniejsza, a Tłumacz zawsze zastępuje AI. Na starym
+  `index/` magazyn odtwarza się bajt w bajt jak przed poprawką (sprawdzone w
+  osobnym drzewie roboczym). Test `OlderPackagePriorityTests`.
+- **Skutek w magazynie:** 9 plików — zaktualizowane referencje EN (bez zmiany
+  PL), usunięte 6 adresów: kwestia Tłumacza `battle_s3_10910_1_1-01` (adres
+  zniknął z gry), `limtochess_map_elite_conversion_warning` (zniknął z gry) i
+  4 teksty AI ze zmienionym KR. Żaden przekład Tłumacza nie zmienił brzmienia.
+- **Zwrotka AI `B04`** (`zwrotki/ai/B04_aktualizacja_27030324/`, 12 plików,
+  193 pozycje / 208 adresów): `export_zwrotka_ai.py --tryb puste` dla 13 plików,
+  zawężony do adresów zmienionych w `27030324` (pozostałe puste pozycje
+  `BattleSpeechBubbleDlg` / `LimtochessUI` sprzed aktualizacji poza zakresem).
+  Przekład z KR według kanonu Tłumacza i słownika: Starszy personel Le Rouge,
+  Sprzedawca Le Rouge, Szkarłatny Bóg, Wszyscy na zbiórkę, Ród Ostrza, Dom
+  Pająków, Wskaziciel, Środkowy / Serdeczny Palec, Biuro Jutrzenka / Klin,
+  Tułów, „Sierp szuka powolnych szyj”; formy AI z `LimtochessUI`
+  (Konstrukcja Schematów, Schemat, Okruchy, Próby, Zniekształcenie Schematu,
+  Siła Konstrukcji); nowe: Dyrektorka Marki Le Rouge, (Firmowy) Rąbek Rękawa,
+  „Dłoń, Która Podtrzymuje Kołyskę”; zapisy fonetyczne zostają (D-14 b):
+  Directing, Feedback, Rebranding, A Necessary Touch, sezon Rough-out.
+  Kwestia `-02` ma brzmienie Tłumacza z `-01`. 0 ostrzeżeń importera; po
+  `--write` 0 przetłumaczalnych adresów z 27030324 bez wpisu.
+- **Kontrola:** `rebuild_store.py --check` OK, testy 117/117,
+  `check_repository.py` OK.
+- **Wydanie:** patch v44 `LCB_PL_Polski_27030324.zip` (`7 650 737` B,
+  SHA-256 `1417107a…9fc5`): `2 423` pliki JSON, `120 415 / 193 512` =
+  `62,23%`, Tłumacz `46 198`; Czytanki v37 `LCB_Czytanki_PL_2026-12-03_v37.zip`
+  (112 MD, `3 136 559` B, SHA-256 `91e5335d…8244`; zmiany: poprawki EN w
+  historiach Tożsamości, pasywka 600201 w pliku ID).

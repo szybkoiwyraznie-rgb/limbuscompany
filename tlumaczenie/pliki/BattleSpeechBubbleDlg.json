@@ -2082,10 +2082,11 @@
       "kr_sha256": "2f80cf83816ea39048e724dd07c539269d99a60d1d87446e96a2cf7bb9cd29bb",
       "en_sha256": "75881ac4c94320ea9f5c73df85e307e424571f2c22ce8adfd76cf2c605e0289a"
     },
-    "dataList[id=battle_s3_10910_1_1-01].dlg": {
+    "dataList[id=battle_s3_10910_1_1-02].dlg": {
       "pl": "Polu! Dodaj trochę mocy!\n[Potwierdzono żądanie zwiększenia mocy.]",
       "kr_sha256": "f870be2bb56c77cfc50d336d085c9f8b3e4819e922836d63bc6685173a0b08da",
-      "en_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      "en_sha256": "29ae348f69318084cea636e6e9ab867a8264830400d53a9b56ecd7c60531a3e1",
+      "origin": "ai"
     },
     "dataList[id=battle_s3_10911_1_6].dlg": {
       "pl": "Rozpocznijmy finał.",

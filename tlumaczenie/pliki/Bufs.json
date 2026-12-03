@@ -6159,7 +6159,7 @@
     "dataList[id=MoreJoesu].desc": {
       "pl": "- Efekt stosowany do Pocisku - Więzień\n- Zużywa Liczniki Zachowania, aż wartość Pocisku - Więzień osiągnie maksimum (zyskuje 1 Pocisku - Więzień za każde 2 zużyte Liczniki Zachowania)\n- Nie aktywuje się, gdy Liczników Zachowania jest mniej niż 2",
       "kr_sha256": "97ede8d4fdcfc5e68bf8566fc4bcd9f129d05cf49f97ba6678dc33b85c660988",
-      "en_sha256": "58f93885c76fe3bc76e362ee79911c85e4e451726f67621de962beefa0b8355d",
+      "en_sha256": "f4ccf002ce2f202f04d51e497698f46f4dc7b597032b7991f95ba2d4a7fddd2d",
       "origin": "ai"
     },
     "dataList[id=MoreJoesu].name": {

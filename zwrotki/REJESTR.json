@@ -8,6 +8,7 @@
    "sciezki": [
     "zwrotki/ai/P[0-9][0-9]_*.md"
    ],
+   "starszy_pakiet": true,
    "opis": "Paczki AI fal 1–3 (D-11: UI, technika, meta) z tools/prepare_ai_batches.py, E-015…E-020."
   },
   {
@@ -70,6 +71,7 @@
    "sciezki": [
     "zwrotki/ai/R01_rekonstrukcja_P51-P87_fala4"
    ],
+   "starszy_pakiet": true,
    "opis": "Rekonstrukcja (E-086): wszystkie wpisy AI zapisane przed D-13 z pominięciem importera (P51–P87, fala 4 E-021…E-084, korekty terminologiczne) — wyeksportowane z magazynu 3f937e4 przez tools/export_zwrotka_ai.py --tryb ai --bazowy."
   },
   {
@@ -110,6 +112,7 @@
    "sciezki": [
     "zwrotki/ai/K05_terminy_tlumacza"
    ],
+   "starszy_pakiet": true,
    "opis": "Korekta (E-090): 3549 adresów AI ujednoliconych z nomenklaturą Tłumacza (stan_pracy.zip: glossary_pl.tsv, seria R1) przez tools/korekta_ai.py terminy — nazwy o identycznym KR co K03, tytuły wiążące Canto/Intervallo, terminy: Przełamanie (Stagger), Zniekształcenie, Przygnębienie, Zazdrość, Wskaziciel, Mephistopheles/Mefi, Kierownik, Grzesznik, Lochy Lustra, Lustrzana Kolej Refrakcyjna, Interpretacja Anomalii, Hell’s Chicken, Ekipa Tieqiu, Gang Tingtang, Barwny Fikser, imiona nieodmienne."
   },
   {
@@ -134,6 +137,7 @@
    "sciezki": [
     "zwrotki/ai/K06_nazwy_tlumacza_w_tekstach"
    ],
+   "starszy_pakiet": true,
    "opis": "Korekta (E-093): 1937 adresów AI — formy Tłumacza z K03 przeniesione do pozostałych tekstów AI (nazwy E.G.O, tytuły Tożsamości, Dom Pająków: Piastun/Uczeń z/ze …, Bój odbić, Bongi…), 370 warunków zdobycia Tożsamości odtworzonych z tytułów Personalities oraz usunięte przecieki etykiet pakietu („— opis skrócony] ” itd.); tabela paczki_ai/K06_nazwy_tlumacza_w_tekstach.tsv, tools/korekta_ai.py podmiany. Wpisy zostają origin: ai — zwrotka Tłumacza je zastąpi."
   },
   {
@@ -166,6 +170,7 @@
    "sciezki": [
     "zwrotki/ai/K10_angielskie_nazwy_w_tekstach"
    ],
+   "starszy_pakiet": true,
    "opis": "Korekta (E-097): Mżawka → Ślepy Deszcz (Enemies 8043, glosariusz Tłumacza 여우비) oraz angielskie nazwy własne pozostawione w tekstach AI (AbEvents, AbEventsResultLog, ActionEvents, Passives, Skills, BattleKeywords/Bufs, AbDlg, BattleAnnouncer, StoryTheater) w odmienionych formach: Ród Ostrza, Klan Kurokumo, Motyl Splątanych Żywotów, Ćma Szkarłatnego Płomienia, Morski Koszmar, Zniekształcony Hohenheim i jego pasywki, Peccatula Zazdrości, Wstrząsowa Stonoga, Fabryka Ulepszeń w Ruchu, Umiejętność ataku o Afiniczności, Gitara Harmonia, Bolus Mao, Zgniot Złych. 203 adresy. Tabela paczki_ai/K10_angielskie_nazwy_w_tekstach.tsv, tools/korekta_ai.py podmiany (czyta wyłącznie wpisy origin: ai — teksty Tłumacza nietknięte). Wpisy zostają origin: ai."
   },
   {
@@ -174,6 +179,7 @@
    "sciezki": [
     "zwrotki/ai/K11_zasady_kr_nazwy"
    ],
+   "starszy_pakiet": true,
    "opis": "Korekta (E-098) według zasad Właściciela: (a) tłumaczymy z KR, nie z EN; (b) KR fonetyczny zapis obcego słowa → obca forma; (c) KR znaczeniowy → polski. Poprawia formy K10 i starsze formy AI: 시테러 = Sea Terror (zamiast Morski Koszmar), 시본 = Seaborn, 하모니 = Harmony, 하모니 기타 = Gitara Harmony, 하모닉스 = Harmonics; 명흔 = Piętno Morza Otchłani, 고요함(대침묵) = Wielka Cisza, 조력자 = Pomocnik (+ nazwy modułów z KR), 성도의 손 = Dłoń Świętego, 심상 던전 = Loch Umysłu, 거울 던전 = Lochy Lustra, 공방 = Warsztat, 겁화 = Ogień Kalpy, 파사 = Odparcie Zła, 무상 = Nietrwałość, 발도 자세 = Postawa Dobycia, 발도술 = Sztuka Dobycia, 공간참 = Cięcie Przestrzeni, 아비규환 = Piekło na Ziemi, 나생접::나비/고치 = ::Motyl/::Kokon, 속성 = Atrybut (zamiast Afiniczność), wrogowie Pielgrzymki po polsku w opisach. 262 adresy. Tabela paczki_ai/K11_zasady_kr_nazwy.tsv, tools/korekta_ai.py podmiany (czyta wyłącznie wpisy origin: ai — teksty Tłumacza nietknięte). Wpisy zostają origin: ai."
   },
   {
@@ -214,6 +220,7 @@
    "sciezki": [
     "zwrotki/ai/K15_spojnosc_z_tlumaczem"
    ],
+   "starszy_pakiet": true,
    "opis": "Korekta (E-107): teksty AI zgodne z Tłumaczem (LC_PL5) — decyzja Właściciela „Tłumacz decyduje”. A: wpis AI o tym samym KR (i tym samym rodzaju pola) co wpis Tłumacza dostaje jego przekład (1216 reguł ^plik :: adres). B: dawne nazwy AI jednostek, Umiejętności, Anomalii, miejsc i efektów, które Tłumacz przetłumaczył inaczej, zastąpione w tekstach AI jego formami odmienionymi przez Morfeusz 2 (360 reguł, tylko teksty, których KR zawiera KR nazwy; nazwy nieodmienne w przypadkach zależnych — tylko w cudzysłowie). Ręcznie: Dom Pająków 아비 → Ojciec Kciuka/Wskaziciela…, 제자 → Uczeń/Uczennica Kciuka… (bez „z”; tytuły Tożsamości „Dom Pająków: Piastun z …” jak u Tłumacza), 시테러 → Morski Postrach (zamiast Sea Terror z K11), 수셰프 → Zastępca szefa kuchni, Korporyzm, Śmieciokrab, Wróżkowa Królowa, Wróżka-Długonóżka, Jednonóg, Wróżkowa przynęta. 2363 adresy w 59 plikach. Tabele paczki_ai/K15_spojnosc_z_tlumaczem.tsv (wygenerowana: tools/spojnosc_tlumacza.py) i paczki_ai/K15_spojnosc_reczne.tsv; tools/korekta_ai.py podmiany (tylko origin: ai). Wpisy zostają origin: ai."
   },
   {
@@ -222,6 +229,7 @@
    "sciezki": [
     "zwrotki/ai/K16_terminy_tlumacza"
    ],
+   "starszy_pakiet": true,
    "opis": "Korekta (E-107): terminy statusów i słów kluczowych w tekstach AI według Tłumacza (decyzja Właściciela 30.11.2026: „zmień wszystko na terminy Tłumacza”; interpunkcja bez zmian). 화상 Podpalenie → Oparzenie, 진동 Wstrząs → Drżenie, 파열 Rozdarcie → Rozerwanie, 충전 Ładowanie → Ładunek, 관통 Kłucie → Przebicie, 타격 Obuch → Uderzenie, Dar/podarunek E.G.O → E.G.O Gift (nieodmienne; „E.G.O Gift (Oparzenie)”), Korp. X / Korporacja X → X Corp., Duma → Pycha, Smutek → Przygnębienie, Pożądanie → Żądza, Ochłota → Obżarstwo (błędy AI dla grzechów) — z uzgodnieniem przymiotników (Szczególny Wstrząs → Szczególne Drżenie, Szczególne Ładowanie → Szczególny Ładunek); terminy statusów tylko w tekstach z terminem KR / tokenem statusu, bez StoryData/. Opisy wyborów wydarzeń (messageDesc) o typowym KR przepisane według wzoru Tłumacza („Po wyborze otrzymujesz E.G.O Gift (Drżenie)”, „Test z ułatwieniem (Gniew · Żądza). Sukces: …”) — 198 wpisów. 3273 adresy w 45 plikach. Tabela paczki_ai/K16_terminy_tlumacza.tsv (wygenerowana: tools/terminy_tlumacza.py), tools/korekta_ai.py podmiany (tylko origin: ai). Wpisy zostają origin: ai."
   },
   {
@@ -231,6 +239,14 @@
     "zwrotki/ai/K17_zgodnosc_z_LC_PL6"
    ],
    "opis": "Korekta (E-109): teksty AI dostosowane do kanonu Tłumacza z LC_PL6 (polecenie Właściciela 30.11.2026: „dostosuj przekład AI do najnowszej wersji Tłumacza”). 시테러 Morski Postrach → Sea Terror (Sea Terrory, Sea Terrorów, Sea Terrorami; D. l.poj. nieodmienne: „Próbka Sea Terror”, „Asymilacja Sea Terror”), 빨간 구두 Czerwone Trzewiki → Różowe Trzewiki (Skills_Ego abName, ThreadDungeon „Czarujące Różowe Trzewiki”, AbnormalityGuides), Sojusz Wyzwolenia Technologii → Techniki, 육참 „Oddam Ciało” → „Poświęcić ciało”, Ampułka/Ampułki Rozkładu → rozpadu (status CollapseAmpoule: „Ampułka rozpadu”), teksty o tym samym KR co nowe wpisy Tłumacza (7 kwestii PersonalityVoiceDlg, RPG 그렇다 → „Tak.”, „Otrzymujesz E.G.O Gift”, „Cisio! Cisio!”); przy okazji poprawki K15: status 염색실 ThreadDye (EN Dyed Thread) „Farbiarnia” → „Barwiona Nić” (homonim z lokacją RPG) i odmiana „Dom Towarowy Sisyphe” w dopełniaczu / miejscowniku. 112 adresów w 18 plikach. Tabela paczki_ai/K17_spojnosc_z_tlumaczem.tsv (wygenerowana: tools/spojnosc_tlumacza.py --stary <magazyn sprzed LC_PL6> --reczne paczki_ai/K17_spojnosc_reczne.tsv; bez 3 reguł opisanych w nagłówku), tools/korekta_ai.py podmiany (tylko origin: ai). Wpisy zostają origin: ai."
+  },
+  {
+   "id": "B04",
+   "pochodzenie": "ai",
+   "sciezki": [
+    "zwrotki/ai/B04_aktualizacja_27030324"
+   ],
+   "opis": "Aktualizacja gry do buildu Steam 27030324 (E-111): przekład AI (z KR, wg kanonu Tłumacza i SŁOWNIKA) nowych i zmienionych tekstów bez wpisu w magazynie — Konstrukcja Schematów (LimtochessUI, SchemaCraftChoice: zakończenie z Le Rouge), boss Dyrektorka Marki Le Rouge (Enemies/Passives/Skills/Bufs/BattleKeywords -schema), MainUIText, SelectDUI, UiSkin, MirrorDungeonRentalName, Passives_Abnormality_Refraction6 955301, Passives 600201/600508 (nowy próg Poczytalności -15). BattleSpeechBubbleDlg battle_s3_10910_1_1-02 (nowy identyfikator zamiast -01) z brzmieniem Tłumacza. Eksport tools/export_zwrotka_ai.py --tryb puste zawężony do adresów zmienionych w 27030324. Wpisy origin: ai; Tłumacz dostaje te same pozycje w pakiecie przyrostowym."
   }
  ]
 }

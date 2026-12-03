@@ -198,6 +198,12 @@
       "en_sha256": "45ab2e3f28dc2a998a91a20f134145ba90d81ff41568475d64ead25238e24d00",
       "origin": "ai"
     },
+    "dataList[id=40].content": {
+      "pl": "Ładunek",
+      "kr_sha256": "01de6fca3ec9d54ab901f983b4c115125301648cb571f70cfe5074dde2b26b86",
+      "en_sha256": "ff9f88ce353a222860a9f826971a2b2ee3da6b06c696d67537285890506d4bda",
+      "origin": "ai"
+    },
     "dataList[id=4].content": {
       "pl": "Drżenie, Oparzenie, Rozerwanie, Oddech, Ładunek",
       "kr_sha256": "93fcca5db8433fdf46155de65f0cc3a59b5fea01663c598d305b259f44959bcc",

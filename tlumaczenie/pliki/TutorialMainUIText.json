@@ -3645,7 +3645,7 @@
     "dataList[id=TutoSchemacraft_P11_D3].content": {
       "pl": "Wydaj szansę odświeżenia, aby zamienić proponowany Pakiet na inny z listy Dostępnych Pakietów.",
       "kr_sha256": "ffff0d7e71d1e817b6023df46cbbebeeb66862e246d839582d3a2d9e079f5eb1",
-      "en_sha256": "529cba7915168c1a92c970ec8f70f2842cf396e80b00936af6f8f81e96873250",
+      "en_sha256": "caa797f88793b029286790da7d97cf4a153193d29b452c3ab374f24044fe2867",
       "origin": "ai"
     },
     "dataList[id=TutoSchemacraft_P11_D4].content": {
@@ -3807,7 +3807,7 @@
     "dataList[id=TutoSchemacraft_P15_D1].content": {
       "pl": "W Reprezentacji Wydarzenia prezentowane są opcje wyboru zależne od sytuacji — wskaż jedną, aby uzyskać jej efekt.",
       "kr_sha256": "3ba3d542d548feb79c7e3fbebd7a76ad06ae0f536d41b9a2dcb3330ba110aa08",
-      "en_sha256": "a8ffe77bf6780110e83f5708ee60dcacddb98c31ba8b6279a3e0741eeba0151b",
+      "en_sha256": "af7358ddd85442435e0c0349f298abb849860b76bd182ac7c4acf3d278096abb",
       "origin": "ai"
     },
     "dataList[id=TutoSchemacraft_P15_D2].content": {
@@ -4017,7 +4017,7 @@
     "dataList[id=TutoSchemacraft_P3_D1].content": {
       "pl": "Konstrukcja Schematów składa się z kolejnych Schematów; pokonanie bossa danego Schematu przenosi do następnego.",
       "kr_sha256": "dc8fbb765def8a8a438e1bfb9044a065c3016d3f9add0ed12eb00580c8731d37",
-      "en_sha256": "585f717f00257e62e470796750ebc13a994c101a3eb0c1291aceb117acbb6ff7",
+      "en_sha256": "6cf7eb6d5b5aa4936aab4c85b5bc267590aff9fa5ae1e42444c99cf5fc8e75de",
       "origin": "ai"
     },
     "dataList[id=TutoSchemacraft_P3_D2].content": {

@@ -3065,6 +3065,12 @@
       "en_sha256": "f5b6a272bbf57ee2deac69ecaee66a1318ce3720e0d708271c3bfc7955d0bb56",
       "origin": "ai"
     },
+    "dataList[id=unitinfo_synergy_member_ego_required_level].content": {
+      "pl": "{0} - Stopień Interpretacji Anomalii {1}",
+      "kr_sha256": "20b4459220f55cb238cd3306861a61c1940c9cb2499ba186e1bd254be70e07fe",
+      "en_sha256": "601b2b055fc0104b46f54b2a2a467908f64cfd3929ba2ef01f0f07a94c9a55eb",
+      "origin": "ai"
+    },
     "dataList[id=unitinfo_synergy_unsatisfied].content": {
       "pl": "Niespełnione warunki: {0}",
       "kr_sha256": "9e13787bf2ec814a27fa70a998bd5d5c8735de66f179d0f49124c9e9475dda14",

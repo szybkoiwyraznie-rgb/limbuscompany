@@ -1127,7 +1127,7 @@ The Floor Manager I met down on B2F was a relaxed, easygoing... "person." That w
 He smelled faintly of stale cigarette smoke, and where one arm should've been, he had this ugly thing that looked an awful lot like an insect's leg. It put me off a little, sure, but by Grand Magasin standards? I figured I'd be fine.
 **Dubois** (*Le Kaki*): Uh, yeah... I'm pretty sure I have.
 **Gregor:** Good, good. That's a weight off my mind... It means He still wears the shroud I made for Him.
-**Dubois:** Wait, you made it? That's funny... I could've sworn they said the Skein Nest spins nothing but thread all season.
+**Dubois:** Wait, you're the one who made it? That's funny... I could've sworn they said the Skein Nest spins nothing but thread all season.
 **Dubois:** That's what I came for, actually. Some thread to sew my piece together...
 **Gregor:** Don't you worry, you've come to the right place. And whoever told you that had it right, too. A few seasons back, thread was the whole business that made this place go 'round.
 **Gregor:** Nothing stopping me from taking your order right now... So. What is it you want?
@@ -1162,7 +1162,7 @@ Then he said:
 **Gregor:** That's where this curiosity of yours stems from, isn't it? Well, then... this in-progress work of yours calls for two-ply at the very least. Tell me if I'm wide of the mark.
 **Dubois:** Actually, I was going to ask your advice about all that, too...
 **Dubois:** But hearing you talk, I can see how that kind of thread would suit what I'm making.
-I guess that was what I wanted, after all. A desire of my own, you might say.
+I guess that's what I want, after all. Something like... a desire of my own.
 **Gregor:** ... As for me, well.
 **Gregor:** Used to be I'd sit here in my nest, spinning thread and listening to whatever stories came my way. Not much else to it.
 **Gregor:** I had the Voice of Fate talking me through it. Where to start, how to go about it, the thread to spin... always there to tell me what I ought to spin next.

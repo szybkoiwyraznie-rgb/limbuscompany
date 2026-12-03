@@ -187,9 +187,9 @@
       "en_sha256": "a5e1553c8afe13b2d619f5b5d64dc7dbc5f20873838ae1e557d124c8ceaeab2f"
     },
     "dataList[id=955301].desc": {
-      "pl": "na początku walki nakłada 1 [ObservedPerson] na wszystkich wrogów, po czym zyskuje Moc [Breath] i Licznik [Breath] równy liczbie jednostek z [ObservedPerson]\n\nna początku tury nakłada 1 [ObservedPerson] na cele bez [ObservedPerson]\n\nza każde 10 [ObservedPerson] na celu Umiejętności tej jednostki nakładają o 1 więcej Mocy [Vibration] i Licznika [Vibration] (maks. 3)",
-      "kr_sha256": "a821a8148f4133f36adef9b6883021c3462d83abb9165a8a84bda181498f8320",
-      "en_sha256": "20c1adba43b6cfe70a92ed25937b4940627278a6ff1865340637957101274ab7",
+      "pl": "na początku tury nakłada 1 [ObservedPerson] na cele bez [ObservedPerson]\n\nza każde 10 [ObservedPerson] na celu Umiejętności tej jednostki nakładają o 1 więcej Siły [Vibration] i Licznika [Vibration] (maks. 3)",
+      "kr_sha256": "d27afa7930f29679961596b05db4595af6332680e28b21e6a7b68be0f61b1124",
+      "en_sha256": "da6dad1d8a500a39d18345f72bd0cd1670cd81ed2da46dfa541c04549b67df69",
       "origin": "ai"
     },
     "dataList[id=955301].name": {

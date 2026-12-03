@@ -115,6 +115,17 @@ zabronione, a `rebuild_store.py --check` w CI wykrywa każdy taki zapis.
 Zwrotki Tłumacza przechodzą tę samą drogę (`zwrotki/tlumacz/LC_PLn/`,
 `"pochodzenie": "tlumacz"`, `"starszy_pakiet": true` po aktualizacji gry).
 
+**Po imporcie nowego buildu do `index/` (E-111):** `rebuild_store.py --check`
+odrzuca każdą zwrotkę (także AI), w której zmieniła się linia EN albo zniknął
+adres — dopisz jej `"starszy_pakiet": true` w `REJESTR.json` i powtarzaj, aż
+odtworzenie przejdzie. Przekład pozycji ze zmienionym KR i usuniętych adresów
+wypada z magazynu (ostrzeżenie importera); nowe i zmienione teksty AI tłumaczy
+w zwrotce `Bnn` (`export_zwrotka_ai.py --tryb puste`, zawężone do adresów
+zmienionych w buildzie), a Tłumacz dostaje te same pozycje w pakiecie
+przyrostowym. Przy starszych pakietach późniejsza zwrotka AI (korekta `Knn`)
+nadal wygrywa z wcześniejszą — chroniony jest wyłącznie świeższy wpis
+Tłumacza przed starszą zwrotką Tłumacza (`keep_fresher_existing`).
+
 ## Bramki między etapami
 
 | Krok | Wejście → wynik | Bramka |

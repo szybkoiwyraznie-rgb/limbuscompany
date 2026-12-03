@@ -850,7 +850,7 @@ And amidst it all stood...
 **Dubois:** Like... Aren't those scraps, anyway? I don't need anything fancier than those discarded pieces of leather by your fee—
 **Yi Sang:** *No.* WARNING.
 **Dubois:** Whoa, okay...? I'm willing to pay, if that's what you want. *I* wouldn't have the cheek to sell scraps that little for eyeballs if I were you, but...
-**Yi Sang:** Nay, nothing of the like. A trillion eyeballs you might build a mountain with before me, yet convinced I shan't be made to part with it. PREPOSTEROUSCONTRADICTIONTODENOMINATEANUNCONTROLLEDUNIDEALITYIDEALITY.
+**Yi Sang:** Nay, nothing of the like. A ten thousandfold of hundred million eyeballs you might build a mountain with before me, yet convinced I shan't be made to part with it. PREPOSTEROUSCONTRADICTIONTODENOMINATEANUNCONTROLLEDUNIDEALITYIDEALITY.
 **Dubois:** ... Are you telling me that scrap of leather is worth a *trillion* eyeballs?
 As it was starting to seem as though he took me for some gullible amateur (admittedly, I somewhat do look the part) and was trying to rip me off, I snapped back with a barely disguised irritation.
 **Yi Sang:** The hidescraper of five seasons past, responsible for the roasted chestnut-colored leather, is to come before me this instant. IMMEDIATEINCARCERATIONFORDESERTIONOFDUTY.
@@ -867,14 +867,14 @@ The leather glove trembled pathetically, pleading and flinging whatever excuses 
 **Yi Sang:** Leathers uncontrolled, evading oversight, may not rise to the floors above. PROHIBITED.
 A sudden horripilation crawled up my arms as I noticed, in the gleam of his eye, the kind of feverish certainty only seen in those of madmen.
 **Yi Sang:** It was in your words that the Rouges' dominance on the floors above was communicated; that leatherworkers are availed of nil resources to sew with. Alas, BRINGINGATTENTIONTOANOVERSIGHTINTHESPEAKER'SPOSITION.
-**Yi Sang:** I posit that you speak of a business entirely separate from the conundrum troubling you, for the Rouges are merely devourers and consumers of leather, that is to say, a mere reiteration of desires. ONEWONDERSWHETHERTOSINKINTOONE'SDESIRESASPREOCCUPATIONISAPREDESTINATIONOFWEARINESS.
+**Yi Sang:** I posit that you speak of a business entirely separate from the conundrum troubling you, for the Rouges are merely devourers and consumers of leather, that is to say, mere reiterators of desires. ONEWONDERSWHETHERTOSINKINTOONE'SDESIRESASPREOCCUPATIONISAPREDESTINATIONOFWEARINESS.
 It was then that I finally noticed the black clothes patching the gaps between his leathers.
 Then the Floor Manager of B3F has also chosen a side.
 The Floor Manager of B2F was one bizarre individual himself. Writhing between the gaps in the shroud of his nurturing kindness was barely restrained lunacy, twitching its mad limbs to break free.
 He chose to side with the Rouges, and something told me that only then did he finally get an outlet for whatever madness he'd kept shut away...
 So this Floor Manager must also be...
 **Yi Sang:** Because I have grown weary. Weary of the waste.
-**Yi Sang:** It is with great reluctance that I witness the eventual fate of my products, each of which carries a lifetime's worth of memories, controlled and processed under my diligent oversight. And they dare reduce it to mere subsistence—no, indulgence. ASCENDINGUPONTHEUPPERPERIPHERYOFPATIENCEWHEREINTHEWRATHFULZENITHTRANSFORMSTEMPERANCETOTEMPEST.
+**Yi Sang:** It is with great reluctance that I witness the eventual fate of my products, each of which carries a lifetime's worth of memories, controlled and processed under my diligent oversight. And they dare reduce it to mere subsistence—no, base indulgence. ASCENDINGUPONTHEUPPERPERIPHERYOFPATIENCEWHEREINTHEWRATHFULZENITHTRANSFORMSTEMPERANCETOTEMPEST.
 **Yi Sang:** Thus I have decided to oversee all matters of leatherworking in the Grand Magasin.
 **Yi Sang:** Yet I shan't be inflexible, and exceptions may always be made. THEWORTHYANDTHEIDEALWHOKNOWTHEWORTHSHALLGETTHEIREYEBALLS'WORTHINDEALSMOSTIDEAL.
 **Yi Sang:** Alas, you shan't ever know more of what lies in those exceptions than the worth of the skived scrap leather, which you have undervalued so self-servingly that you would fain make it yours at no cost.
@@ -903,7 +903,7 @@ I still had as little idea what it meant as I did on the other floors, but there
 **???:** The Giants have all been informed of what's going to happen. And we'll be constantly monitoring your status, too. But...
 **???:** ... why can't you at least let the memories stay?
 **Dubois?:** If the memories carry over, it won't be long before the mind ages too much.
-**???:** I won't deny that, but... Look, there won't be anything left like this.
+**???:** I won't deny that, but... Look, there won't be anything left.
 **???:** Are you sure you're okay with this?
 **Dubois?:** I've made my peace. Even when the memories have all but faded...
 **Dubois?:** ... the experiences will remain.

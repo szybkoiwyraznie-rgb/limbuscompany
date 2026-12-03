@@ -1,5 +1,203 @@
 {
   "entries": {
+    "dataList[id=600101].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
+      "pl": "[OnSucceedAttack] zyskuje 5 Licznika [ChargeRouge]",
+      "kr_sha256": "b8038fda2c1c3531fc45ff08f00e7417ddc8dac15b6271d1b1433fe8215d2233",
+      "en_sha256": "2a84c2a0dc934fc35ce96aefe387e4ad9407f91461b0ea77aee0dd61464d54af",
+      "origin": "ai"
+    },
+    "dataList[id=600101].levelList[level=1].coinlist[#0].coindescs[#1].desc": {
+      "pl": "[OnSucceedAttack] nakłada 2 [Laceration]",
+      "kr_sha256": "21b99775ca61d4445ccdd6565942c137abd4935a700e640b1bef5162158a5b9f",
+      "en_sha256": "100e5315b44955581e33bf9d76af14ff46a90f82ebab6cb2b95285a3cc3cd6f9",
+      "origin": "ai"
+    },
+    "dataList[id=600101].levelList[level=1].desc": {
+      "pl": "[WhenUse] zyskuje 5 Licznika [ChargeRouge]\n[WhenUse] jeżeli cel ma 5+ [Laceration], Moc Bazowa +1",
+      "kr_sha256": "1c8478e4ca9bbc00cdbcb701ddb36cd010a4ca1049b6bbd79f3821f941a24845",
+      "en_sha256": "f079e2c82ab4eac8400cc12141940db9cf938f870609d9b8acc14129ae95bd84",
+      "origin": "ai"
+    },
+    "dataList[id=600101].levelList[level=1].name": {
+      "pl": "A Necessary Touch",
+      "kr_sha256": "557eb1022c3bc74905b16666c163c11be022ce9917ddda091ca360e18a86476a",
+      "en_sha256": "afb1639b4c1da855137b0a3e9a352a848d02d967f875e2b76860d858954ea34a",
+      "origin": "ai"
+    },
+    "dataList[id=600102].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
+      "pl": "[OnSucceedAttack] nakłada 2 [Laceration]",
+      "kr_sha256": "21b99775ca61d4445ccdd6565942c137abd4935a700e640b1bef5162158a5b9f",
+      "en_sha256": "100e5315b44955581e33bf9d76af14ff46a90f82ebab6cb2b95285a3cc3cd6f9",
+      "origin": "ai"
+    },
+    "dataList[id=600102].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
+      "pl": "[OnSucceedAttack] zwiększa Licznik [Laceration] o 2",
+      "kr_sha256": "2ab51e9513a490afe9e5eb526f07dfe0668c107d7b49337d7c67bc28a9d14dbc",
+      "en_sha256": "7fd68e5d1d9574d86b985649601e37721ecd966124bc0584c11102ceceac4e72",
+      "origin": "ai"
+    },
+    "dataList[id=600102].levelList[level=1].desc": {
+      "pl": "[WhenUse] zyskuje 3 Licznika [ChargeRouge]\n[WhenUse] jeżeli cel ma 5+ [Laceration], Moc Monety +1",
+      "kr_sha256": "b51e802ae119a565a66d28d491357bebee9bbe78b77a97abf3a861fda58a079d",
+      "en_sha256": "6abcb86f99e1002f6910c4fcfd201f883c750131dc72ad254d144d8cb372358c",
+      "origin": "ai"
+    },
+    "dataList[id=600102].levelList[level=1].name": {
+      "pl": "Nie o to chodzi",
+      "kr_sha256": "0cf7a93fee4abe1fae66dd6ce3857dfee3ecadf58da2af055ebc9fea7eb54cf8",
+      "en_sha256": "01593efe87b1e887c4b86adb4de5aef4b86cbbc33933a85af347b6028fc72837",
+      "origin": "ai"
+    },
+    "dataList[id=600103].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
+      "pl": "[OnSucceedAttack] nakłada 3 [Laceration]",
+      "kr_sha256": "bbed05824b047b12101c30042f117fb9f3984dc6e838850acfb8f02e10b79efe",
+      "en_sha256": "6d9da4163ca62fd9f338c03646329421187a03cdab80a3ba43621674f14d27d9",
+      "origin": "ai"
+    },
+    "dataList[id=600103].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
+      "pl": "[OnSucceedAttack] nakłada 3 [Laceration]",
+      "kr_sha256": "bbed05824b047b12101c30042f117fb9f3984dc6e838850acfb8f02e10b79efe",
+      "en_sha256": "6d9da4163ca62fd9f338c03646329421187a03cdab80a3ba43621674f14d27d9",
+      "origin": "ai"
+    },
+    "dataList[id=600103].levelList[level=1].coinlist[#2].coindescs[#0].desc": {
+      "pl": "[OnSucceedAttack] nakłada 2 [AttackDown] w następnej turze",
+      "kr_sha256": "001b75af3516d5a869406cf7f0c3d8445d3e2f3192e5626cb3e912b92c0a070d",
+      "en_sha256": "7257bdad5ae0797a986c0a35b3e13968db1abd61de35191103333d3e03ca14f0",
+      "origin": "ai"
+    },
+    "dataList[id=600103].levelList[level=1].desc": {
+      "pl": "[WhenUse] Moc Monety +1 za każde 3 Liczniki [Laceration] celu (maks. 2)\n[WhenUse] przy 10+ Licznika [ChargeRouge] zużywa 10 Licznika [ChargeRouge], by zyskać Moc Monety +1; wszystkie Monety tej Umiejętności zmieniają się w [SuperCoin]\n[WhenUse] zyskuje 5 Licznika [ChargeRouge]",
+      "kr_sha256": "86dd87d2c1db21221aa048588c4d4d3af8c3a8c027648a288e55d241d152cb26",
+      "en_sha256": "d721062f305f71666ec577c29f5b6e313efeed1123a9a3e110591dc3002fb5e6",
+      "origin": "ai"
+    },
+    "dataList[id=600103].levelList[level=1].name": {
+      "pl": "Feedback",
+      "kr_sha256": "af90f5c05b02bfdbef7d26de14258685671e0c077f6b4804dc9581586967e003",
+      "en_sha256": "aac77df347205252b074d45aff7891debdba0ff1466cc0c351416d1662bb71ab",
+      "origin": "ai"
+    },
+    "dataList[id=600104].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
+      "pl": "[SuperCoin]",
+      "kr_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
+      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
+      "origin": "ai"
+    },
+    "dataList[id=600104].levelList[level=1].coinlist[#0].coindescs[#1].desc": {
+      "pl": "[OnSucceedAttack] zwiększa Licznik [Laceration] o 2",
+      "kr_sha256": "2ab51e9513a490afe9e5eb526f07dfe0668c107d7b49337d7c67bc28a9d14dbc",
+      "en_sha256": "7fd68e5d1d9574d86b985649601e37721ecd966124bc0584c11102ceceac4e72",
+      "origin": "ai"
+    },
+    "dataList[id=600104].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
+      "pl": "[SuperCoin]",
+      "kr_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
+      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
+      "origin": "ai"
+    },
+    "dataList[id=600104].levelList[level=1].coinlist[#1].coindescs[#1].desc": {
+      "pl": "[OnSucceedAttack] nakłada 2 [Laceration]",
+      "kr_sha256": "21b99775ca61d4445ccdd6565942c137abd4935a700e640b1bef5162158a5b9f",
+      "en_sha256": "100e5315b44955581e33bf9d76af14ff46a90f82ebab6cb2b95285a3cc3cd6f9",
+      "origin": "ai"
+    },
+    "dataList[id=600104].levelList[level=1].coinlist[#2].coindescs[#0].desc": {
+      "pl": "[SuperCoin]",
+      "kr_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
+      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
+      "origin": "ai"
+    },
+    "dataList[id=600104].levelList[level=1].coinlist[#2].coindescs[#1].desc": {
+      "pl": "[OnSucceedAttack] nakłada 2 [Laceration]",
+      "kr_sha256": "21b99775ca61d4445ccdd6565942c137abd4935a700e640b1bef5162158a5b9f",
+      "en_sha256": "100e5315b44955581e33bf9d76af14ff46a90f82ebab6cb2b95285a3cc3cd6f9",
+      "origin": "ai"
+    },
+    "dataList[id=600104].levelList[level=1].coinlist[#3].coindescs[#0].desc": {
+      "pl": "[SuperCoin]",
+      "kr_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
+      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
+      "origin": "ai"
+    },
+    "dataList[id=600104].levelList[level=1].coinlist[#3].coindescs[#1].desc": {
+      "pl": "[OnSucceedAttack] uruchamia [Laceration] na celu 1 raz. Cel traci 1 Licznika [Laceration]",
+      "kr_sha256": "e85cefd335bf3800c721a02d3750c7a2d6129e5222f5aa38f4fa2c646ae04ff2",
+      "en_sha256": "a225a27f28427cfd8ba024dd95708cf737e3178754bfadcf953c888cb0af4188",
+      "origin": "ai"
+    },
+    "dataList[id=600104].levelList[level=1].desc": {
+      "pl": "[WhenUse] <color=#ff6000><mark=#ff000040><b><u>za każdą niezniszczoną Część Firmowego Rąbka Rękawa Le Rouge</u></b></mark></color>: Moc Końcowa +2 (maks. 10), zadaje +10% obrażeń (maks. 50%)\n[WinDuel] zużywa wszystkie Liczniki [ChargeRouge] tej jednostki; zadaje +5% obrażeń za każdy zużyty Licznik (maks. 100%)\n[DefeatDuel] zadaje o 80% mniej obrażeń, a obrażenia tej Umiejętności nie Przełamują celu",
+      "kr_sha256": "98069347db211bcc9a43daa2620ea381a07030b398a6e8691c2ca29b18a0526b",
+      "en_sha256": "2202045cd14c3ded8637996a6788a3d6cdfb7d2a44ccae3303cba85f3031c2b2",
+      "origin": "ai"
+    },
+    "dataList[id=600104].levelList[level=1].name": {
+      "pl": "Directing",
+      "kr_sha256": "2611b5a544da6a86420a3c6bc204f306b9e224ba31e8e1c7e4aeaafb815ffba3",
+      "en_sha256": "63755c50f0796074a1efc241f456d60c2714c5ed9d7eef6bd8c252ff30e2d0d9",
+      "origin": "ai"
+    },
+    "dataList[id=600105].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
+      "pl": "[OnSucceedAttack] nakłada 2 [Laceration]",
+      "kr_sha256": "21b99775ca61d4445ccdd6565942c137abd4935a700e640b1bef5162158a5b9f",
+      "en_sha256": "100e5315b44955581e33bf9d76af14ff46a90f82ebab6cb2b95285a3cc3cd6f9",
+      "origin": "ai"
+    },
+    "dataList[id=600105].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
+      "pl": "[OnSucceedAttack] nakłada 2 [Binding] w następnej turze",
+      "kr_sha256": "5bab282978b0f24c572f47da6922571ead968bd4aeb002a1478405ca73106317",
+      "en_sha256": "5021a20127b1520d0d537fcc8e7f80925cc54fbd4b1498ebad57ddc5d6bd72ff",
+      "origin": "ai"
+    },
+    "dataList[id=600105].levelList[level=1].coinlist[#1].coindescs[#1].desc": {
+      "pl": "[OnSucceedAttack] przy 10+ Licznika [ChargeRouge] zużywa 10 Licznika [ChargeRouge], by użyć tej Monety ponownie (1 raz na Umiejętność)",
+      "kr_sha256": "7f350a72986e4d049648ee459478b1a00ad6d5df0aa46882d7659e03a68506de",
+      "en_sha256": "b9ecefe4ade26385c75791ff329f4a00799e2bd22d4380fdb444e3ef6fbb5197",
+      "origin": "ai"
+    },
+    "dataList[id=600105].levelList[level=1].desc": {
+      "pl": "[WhenUse] Moc Monety +1 za każde 3 Liczniki [Laceration] celu (maks. 2)\n[WhenUse] przy 10+ Licznika [ChargeRouge] zużywa 10 Licznika [ChargeRouge], by zyskać Moc Monety +1; wszystkie Monety tej Umiejętności zmieniają się w [SuperCoin]\n[WhenUse] zyskuje 5 Licznika [ChargeRouge]\n[WinDuel] zyskuje 5 Licznika [ChargeRouge]",
+      "kr_sha256": "1d081f22871a90b99552e26fced5d7e2e5ffe0c1593227c6156853ea5bb268d6",
+      "en_sha256": "29aa0a1143566a25b9f42311c0e5843d277446a2def506f937f2fdf13dd72025",
+      "origin": "ai"
+    },
+    "dataList[id=600105].levelList[level=1].flavor": {
+      "pl": "Kto niby tak to załatwił?",
+      "kr_sha256": "2c8d5cd24e69d717d0a4f8f97d5dbf1d328cbc567623eb1a12f69eb6c1e77329",
+      "en_sha256": "3c3a016a97994b1f0f4fe73a92229e0e251c3c0e5a8698897ef4db2d54dcdd50",
+      "origin": "ai"
+    },
+    "dataList[id=600105].levelList[level=1].name": {
+      "pl": "Mocny Feedback",
+      "kr_sha256": "7bedd2a7f6f8720624f39289fc2eee1991272867f01519626b2500fa7e3d99ec",
+      "en_sha256": "15b395f19cbf3f98e316471502eaa258d1da1c9e311a4011672fe2c88943ae83",
+      "origin": "ai"
+    },
+    "dataList[id=600106].levelList[level=1].desc": {
+      "pl": "[CantDuel]\n[SupportEnemy]\n\n[WhenUse] wszyscy pozostali sojusznicy zyskują 10 Licznika [ChargeRouge]",
+      "kr_sha256": "bfe4c483e45e113569518ebbc7985cd29bea73548ff7af5de5bb69ac990d349f",
+      "en_sha256": "80ff89a37ec701efd5278fdd8919ec31f24d549b7c4c700e9e08a813fcd4d560",
+      "origin": "ai"
+    },
+    "dataList[id=600106].levelList[level=1].name": {
+      "pl": "Ach, drodzy z Le Rouge! Ogłaszam nowy kierunek marki.",
+      "kr_sha256": "7c73760ec86848dd3749cc4d973143a74e24f5fc097c06059e34ce1d96816414",
+      "en_sha256": "359033246bb3a794f648dc04038c524f3d9fcc3aee7a58d3ce97f3a9da218648",
+      "origin": "ai"
+    },
+    "dataList[id=600107].levelList[level=1].desc": {
+      "pl": "[CantDuel]\n[CantIdentify]\n\n[WhenUse] na koniec tej tury zabija cały żyjący Starszy personel Le Rouge i zyskuje 1 [RougeManagerInterior] za każdego zabitego członka personelu\n- dodatkowo zyskuje 1 za każde 25% pozostałego obecnego HP tego członka personelu (maks. 4)\n[EndBattle] w następnej turze przywołuje 3 członków Starszego personelu Le Rouge",
+      "kr_sha256": "1bfc112c2ab2e135bb7ef8ba7033f05557a5a2f9893762b0ea52993b124bd880",
+      "en_sha256": "140adedb7a8d0ded6c12990ab88dbc0f5489872eaa471a80baa3bbc83cd06bd5",
+      "origin": "ai"
+    },
+    "dataList[id=600107].levelList[level=1].name": {
+      "pl": "Rebranding",
+      "kr_sha256": "78ff69c753adfebde36e3a2a4243ca97bedf080a6146dfbad26d5c09a2beb6a2",
+      "en_sha256": "22b80dacaa990a45645e9053623b9e995ee4f00819de9f0f4fbfcee8fa631349",
+      "origin": "ai"
+    },
     "dataList[id=600201].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] zwiększa Licznik [Laceration] o 2",
       "kr_sha256": "2ab51e9513a490afe9e5eb526f07dfe0668c107d7b49337d7c67bc28a9d14dbc",

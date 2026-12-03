@@ -213,3 +213,22 @@ class StoreRegistryTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class OlderPackagePriorityTests(unittest.TestCase):
+    """E-111: replay after an index update must keep later AI corrections."""
+
+    def test_keep_fresher_existing_only_protects_translator_from_translator(self) -> None:
+        sha = "a" * 64
+        translator = {"pl": "Tłumacz", "en_sha256": sha}
+        ai = {"pl": "AI", "en_sha256": sha, "origin": import_zwrotki.ORIGIN_AI}
+        keep = import_zwrotki.keep_fresher_existing
+        # Newer Translator entry is not overwritten by an older Translator package.
+        self.assertTrue(keep(translator, sha, import_zwrotki.ORIGIN_TRANSLATOR))
+        # ...but only when it was written at the current EN reference.
+        self.assertFalse(keep(translator, "b" * 64, import_zwrotki.ORIGIN_TRANSLATOR))
+        # A later AI correction (both packages older than the index) still wins.
+        self.assertFalse(keep(ai, sha, import_zwrotki.ORIGIN_AI))
+        # A Translator package always replaces an AI entry.
+        self.assertFalse(keep(ai, sha, import_zwrotki.ORIGIN_TRANSLATOR))
+        self.assertFalse(keep(None, sha, import_zwrotki.ORIGIN_TRANSLATOR))
