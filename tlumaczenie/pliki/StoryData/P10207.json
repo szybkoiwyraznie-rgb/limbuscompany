@@ -1,0 +1,289 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Rozpoczynam nagranie.",
+      "kr_sha256": "ce24ef3eb168c0e19f911559ed0c4b55478e25d282fe7b88c82baee04173d4a4",
+      "en_sha256": "a53a79345015d2ced044f678ee8aa1f0fbf83a2faf4c233033fa4ad79da4a6cd"
+    },
+    "dataList[id=10].content": {
+      "pl": "Ach, momencik… (szelest)",
+      "kr_sha256": "f1e76ed13a0543db94e139e9810e11a77ea8fbf3a30394ae1ca0561caed99c0d",
+      "en_sha256": "ab0001455a8f57834abae98c569b15b4e6486506d297a2e27f09df578cd47617"
+    },
+    "dataList[id=11].content": {
+      "pl": "Jacob, to pan. Czemu się pan waha przed izolatką…",
+      "kr_sha256": "f171970d9088dea2f0135149790445f398a690f4d36010ef9e9278b0b8818fbd",
+      "en_sha256": "e350d6b3b11a8babb7bbaa24ce79a939e436c6ace0c01ebdd6b0d9061c9b2889"
+    },
+    "dataList[id=12].content": {
+      "pl": "Ach, pani szefowo… T-to mój pierwszy przydział… i trochę… się boję…",
+      "kr_sha256": "d0e9a71f5a67326647e6755c79325d18abd936b164d99d7c0fdb87dd4bc26679",
+      "en_sha256": "3239b0cd0a05cc24396003e6dc8cda0cb954cb73bcf88ef378cd1b2587ddabec"
+    },
+    "dataList[id=13].content": {
+      "pl": "Może pan być spokojny, Jacob. W całej tej filii nie ma chyba Anomalii bezpieczniejszej od tej, którą pan się zajmie.",
+      "kr_sha256": "fad5d4b68748bad333a01825ff4198ab8972e73173dd871fed3b48314d0200d9",
+      "en_sha256": "4a02be7937f1b4cca5ee181c9e7915c59f6ea75a410a12de806c88a1da09641b"
+    },
+    "dataList[id=14].content": {
+      "pl": "Ale… ta nazwa w dokumentach brzmi tak strasznie…",
+      "kr_sha256": "cadd95e8b6ced733dcc03883909c25955088649baf891249eb6cae46767f6a93",
+      "en_sha256": "c5e6b4d4686d1f9ead40715575103282c30dd4cf38b3f407792d67d428d232ca"
+    },
+    "dataList[id=15].content": {
+      "pl": "Jedno Zło i Setki Dobrych Uczynków…",
+      "kr_sha256": "e8e9ec9397b66568217595066cff890b9baaa2ad9dd480f51edbc8074a8c861e",
+      "en_sha256": "98b4c4f0733f64a7efa5a98440d36160d09aa3dcbf4538a3748076ae65c8723a"
+    },
+    "dataList[id=16].content": {
+      "pl": "Pani szefowo! A co, jeśli to jedno zło spadnie na mnie? J-ja jeszcze…",
+      "kr_sha256": "6e88aaae1888a3b24bb2e824ddd302c7de8209e5eae0faea43f4fee95765135c",
+      "en_sha256": "362f8759329e146916bda6e2c94bf18d532c2131e8c97432badc5139565b400e"
+    },
+    "dataList[id=17].content": {
+      "pl": "Proszę się uspokoić. Ta Anomalia tak się nie zachowuje.",
+      "kr_sha256": "251278db8f6d6ca5d8bb6b1de367404990ca95b8803b7798fd204f17db5517ae",
+      "en_sha256": "37a3a771991d48f9ab9d3ec54471653120be2d65af78738e8cbe90715fe07608"
+    },
+    "dataList[id=18].content": {
+      "pl": "Jeśli przeprowadzi pan pracę Wglądu albo Przywiązania, jak podaje katalog Anomalii, nic się nie stanie.",
+      "kr_sha256": "c61d5fed44ac3514b2c4691ed0080ca05b8177a7aa0081f06c741256dc9e13f5",
+      "en_sha256": "30a676cea2f9cd15fe2e28432fdce7a2ef489d615be7082f2c52160579d62c57"
+    },
+    "dataList[id=19].content": {
+      "pl": "N-naprawdę…",
+      "kr_sha256": "171e9fa2c77ad91912860e7faad9d5a2deea9b9efd37108f9916fb5fc10aa738",
+      "en_sha256": "2ee97babfbfef04ba156357be53f3b9c937a00593208af05f3a68c1190967519"
+    },
+    "dataList[id=1].content": {
+      "pl": "Faust, szefowa Zespołu Kontroli, kadra kierownicza. Rozpoczynam dziennik z dzisiejszych godzin pracy.",
+      "kr_sha256": "7cce9884c1441a126467aa57537a902885e42da942699dfca0d895f190fb84d2",
+      "en_sha256": "356a05413b4671140da26ab58aedd2f7a17b3ab4387c98871a248e8c702acb6c"
+    },
+    "dataList[id=20].content": {
+      "pl": "Faust nie kłamie.",
+      "kr_sha256": "e9b930522e6ab07fdc096b047df9469fddb39fc1063fe6c951e4aefd11371d25",
+      "en_sha256": "07bbdd81b183b8cbf52cd70395bcbde77f0016aacf4c24964cb55bb58a8b734c"
+    },
+    "dataList[id=21].content": {
+      "pl": "D-dobrze… Dziękuję, pani szefowo.",
+      "kr_sha256": "424c9d2285abad13fe1362c5319759bfe1c3685a5a5118f2bc4e6f0ab2cf77d3",
+      "en_sha256": "974fefe66a728e6a950d484bf3822bd17b203116d7514aa615c76da89fa1b588"
+    },
+    "dataList[id=22].content": {
+      "pl": "…Straciłam trochę czasu. Jacob to nowy pracownik, świeżo przydzielony do Zespołu Kontroli; zdaje się, że opis Anomalii nastraszył go ponad potrzebę.",
+      "kr_sha256": "67d02265ad31578eb6c4ec2bc07f9f4084fd008b6d274784755789729eced65e",
+      "en_sha256": "9c3fd8c31b4be453f8194cc9b0e4743a2e05b1ee84c2ab05534b2ad3884d9b44"
+    },
+    "dataList[id=23].content": {
+      "pl": "To pewnie też należy do obowiązków szefowej zespołu… Sądzę, że Kierownik to zrozumie.",
+      "kr_sha256": "da23a42882e622c3d2ec3d1390c4ac294ca5abd3382641efa6d930f6d4264ae9",
+      "en_sha256": "ff426f4d2ebb8632d2e73a86ed85a811d5e3d683fd8bafc4f1018398aaaeea1b"
+    },
+    "dataList[id=24].content": {
+      "pl": "Zatem… nagram dalszą część, gdy dotrę przed izolatkę.",
+      "kr_sha256": "d70259321468388219a5c3d10183e9bb6f507388cbd0dfc3fc2192df519a1021",
+      "en_sha256": "e117ee6a8edd0aab6ea1850cf767ee3ac6b387fa750d94a5adfd719651f32bd2"
+    },
+    "dataList[id=25].content": {
+      "pl": "Próba, próba. Wznawiam nagranie.",
+      "kr_sha256": "e2ee432272be04db9335c3726eb022cd3150075bf0cc1aebb58dfc8cf6404988",
+      "en_sha256": "5222fe6c7332534dfd44aa51c36e4e3b4b89ba4e331ba7912fd19326ef867b57"
+    },
+    "dataList[id=26].content": {
+      "pl": "Dotarłam nieco później, niż przewidywałam… Spotkałam panią Malkuth i chwilę rozmawiałyśmy.",
+      "kr_sha256": "489ec788d7a6edb62bc5103c53bd271c34b86210ae6a80f1f34d69160e5f25d3",
+      "en_sha256": "be3fbfd36b839d200fa1f012742d648cfd6250794adeb0653ba9c8e431c42ca1"
+    },
+    "dataList[id=27].content": {
+      "pl": "Zapytała o dzisiejszą pracę z Anomaliami, więc złożyłam jej meldunek.",
+      "kr_sha256": "bc994389e8659b4ca73989d44fed439f8ed4608b807b768f3ec5b765299110e6",
+      "en_sha256": "2280f41ae031cdb27d8e6c459a5fb03d8315596a0726d3fe5304c48ef8c6abdf"
+    },
+    "dataList[id=28].content": {
+      "pl": "Nie spodziewałam się, że zażąda przewidywanego czasu zakończenia co do sekundy, ale dzięki zapisom chyba udało mi się udzielić zadowalającej odpowiedzi.",
+      "kr_sha256": "44e87c419ccbe308804914351978c8bc7405e34f73fa8078175f70c88cdb842f",
+      "en_sha256": "931fcbadb7a50192658368e204c5dfffd5c13ec5446b54c35fedd11c393811b0"
+    },
+    "dataList[id=29].content": {
+      "pl": "Jest Sephirah, która musi zarządzać całym działem… kimś w randze kierownika działu, więc trudno się temu dziwić.",
+      "kr_sha256": "3faf52265f87f35700fc08bbdfcbc453e129ab0f9a43efaaeea32995b2d7c410",
+      "en_sha256": "97e3bab43ee267f53dcc32febbb34c0d7ebc998ee2ce6f2938c98af02a2834ef"
+    },
+    "dataList[id=2].content": {
+      "pl": "Obecna lokalizacja… siedziba główna Lobotomy Corporation. Górna Warstwa, dział Zespołu Kontroli.",
+      "kr_sha256": "f834ada6696474757f94409a4df67b17ec03800a632f80c076eaa3b815a29598",
+      "en_sha256": "9f251c207ca81de688e950892baa60bffe87de8a7164560fe099d6d14c9c68dd"
+    },
+    "dataList[id=30].content": {
+      "pl": "W każdym razie… jestem przed izolatką T-01-54, zwanego Porzuconym Mordercą.",
+      "kr_sha256": "12735adcb36e4956432b1dba22f89ce8e0b02527b95082b261327c7f0bd99f67",
+      "en_sha256": "53736a4e965409dc85b5a9fc917767be8748e9710e672e3abeab032e720a8e5f"
+    },
+    "dataList[id=31].content": {
+      "pl": "Według dotychczasowych zapisów… jeśli tylko wyniki pracy nie będą złe, problemów raczej nie będzie.",
+      "kr_sha256": "0a6b2f0ebdddbbaa3b2f69d24203f92af272ac68dab63da29d55c36a74d3fd87",
+      "en_sha256": "b9021edbbac0d7d5fda29a0dec2c768584f4e6940f83bbd866d5a3b604995352"
+    },
+    "dataList[id=32].content": {
+      "pl": "Hm… (szelest kartek) Z historii prac wynika, że poprzedni pracownik prowadził pracę Represji.",
+      "kr_sha256": "815f3d3b36192eed91d38dfd37cd5a86d02d9d41a5def42446b82ce8d48870a8",
+      "en_sha256": "f0f602fad71f9c1d965f41f4bbbd5235caed2bd77adeab7e18f0eb1d1a113062"
+    },
+    "dataList[id=33].content": {
+      "pl": "W rezultacie… nagromadził za dużo NE-BOX, głowa zmutowała w coś przypominającego żelazo… obiekt zatłukł pracownika głową na śmierć… Hm.",
+      "kr_sha256": "c043e376f197a90a67bfe033f787475597d09b3b65fa94b9e5032f1a10ca0ec5",
+      "en_sha256": "b2032ecf5afc2f304de0d6823edb81745b68084970f3e396ad31befcac93ad10"
+    },
+    "dataList[id=34].content": {
+      "pl": "Mało kto dokładnie rozumie, jak to możliwe, by głowa zmieniła się w żelazo, ale takie już są Anomalie.",
+      "kr_sha256": "72a60aa2a09177d25473cc0db4405992460e2ec2d13c75d58c22cb80ff66ed28",
+      "en_sha256": "6e13e84f9c40d941804a0b253e884b1d804868388368ef7c237070401da0f64c"
+    },
+    "dataList[id=35].content": {
+      "pl": "Z zapisów da się przynajmniej wywnioskować, że pracy Represji należy unikać.",
+      "kr_sha256": "dcde2bd80381897bf77b7dc3e8373930cb454376940eb929d87ca52a130a3c81",
+      "en_sha256": "92de3e51ac8e4e443fd303f4a787d4a8d22c82153d9132bfd715c870b3d6ec3e"
+    },
+    "dataList[id=36].content": {
+      "pl": "Nawet gdyby coś się stało… mam E.G.O Suit, który osłabia obrażenia RED, więc nic mi nie będzie.",
+      "kr_sha256": "b405314ce7f0896d8c4e9de1ae57a59eca3dd538811907183a0675949afc8bc5",
+      "en_sha256": "2d05c6c8c28f3e6ef6243699874ff9b7666fd71feb4ea79dd7f7852f9c1c48dc"
+    },
+    "dataList[id=37].content": {
+      "pl": "Zatem przeprowadzę pracę i nagram, jak przebiegła.",
+      "kr_sha256": "b03b844cf896d68c2ef81383d7d712530ba42a4f5e459bea79701df62427eab8",
+      "en_sha256": "d40101eac08c4c55695590dcf5e9005d0dc9a720d623e43978d745e6b7fbf2d6"
+    },
+    "dataList[id=38].content": {
+      "pl": "…Tu Faust.",
+      "kr_sha256": "50106848c1c777e91ca3a8b8f5ce200af1e47961956aa423cce5ec15096b4591",
+      "en_sha256": "7a5c41bf1c0ca4612e7589160b9dc85a8d708cf4531a07e8f9ba23e9c36a7d66"
+    },
+    "dataList[id=39].content": {
+      "pl": "Praca zakończyła się sukcesem.",
+      "kr_sha256": "1c5b93221c6375d4fdf2f98da8c1ad5309f1e315d24c40e179701c1c2c9c5521",
+      "en_sha256": "3d2a5feafc3dccad0c678e967340dbccc7dfc781b6e763e6cdf3ec838b4c128a"
+    },
+    "dataList[id=3].content": {
+      "pl": "Dzień 9. od rozpoczęcia pracy. Od otwarcia działu Zespołu Informacji minęły 3 dni.",
+      "kr_sha256": "823e69a92d0c19b57422a7cdf4eef4d81901a219d6db4680b15d7e977779d71c",
+      "en_sha256": "b84d605404743c4295457dff7b0cd8970773d0c5e9e8fa316db7ad2ac7eb32f3"
+    },
+    "dataList[id=40].content": {
+      "pl": "Zaobserwowano, że obiekt coś mamrocze, wciąż patrzy w dół i drży z niepokoju; uznałam, że racjonalna rozmowa byłaby trudna.",
+      "kr_sha256": "9efc77192339bc8e9aebdefe76b53069a82eb90152a144b4de26d9c9e2ea8982",
+      "en_sha256": "c5d4dfbece5cf134c1df84f58aa3373b7c6c4a90062b5e38abb137bd9ebcd38a"
+    },
+    "dataList[id=41].content": {
+      "pl": "Wyglądał na bardzo wymizerowanego, więc spróbowałam pracy Instynktu, podając pożywienie przydatne dla człowieka.",
+      "kr_sha256": "909431b0b04bc900ae9e74d049982b622f959b2e9cdc249fe6e65eca9861594a",
+      "en_sha256": "fb91e0b9800615f9186380ff1a2b04de80f4150d45fe64d09c403ec867cef33d"
+    },
+    "dataList[id=42].content": {
+      "pl": "Ostatecznie uzyskałam dobry efekt pracy. Wystarczy zapisać, że w przypadku tej Anomalii skuteczna jest praca Instynktu.",
+      "kr_sha256": "0abd0174beed4889e33cb55a33f6dab0662da2b326f17ca8a324ab97729d3305",
+      "en_sha256": "9ec6ed1d68983e15d624a9502546ee9702bb6a1e7da316f2e8b9f71fae198c18"
+    },
+    "dataList[id=43].content": {
+      "pl": "Natomiast… nie stwierdzono, dlaczego głowa zmienia się w żelazo ani jakie są tego zwiastuny.",
+      "kr_sha256": "07c44bb6aaefcb7e69721bed39647aa045797e25bc5f6222f8bd3dd2e9bb379b",
+      "en_sha256": "abd36c80626d2c3f4523f703fca885f181c7590f2eb1fa0c4fffec60e6951ff1"
+    },
+    "dataList[id=44].content": {
+      "pl": "Sądząc po cechach tego E.G.O Weapon wydobytego z tej Anomalii, widać, że właściwości Anomalii wpływają na kształt i cechy E.G.O Weapon.",
+      "kr_sha256": "ac1738951b495ddb4b8729304f82278609505e65a39fb488865bf13fcd682424",
+      "en_sha256": "2758ef6b13043aab49ae7176496c5b5a82a0b1ee619bdccdf36c2406e88a9556"
+    },
+    "dataList[id=45].content": {
+      "pl": "Ach, syrena…",
+      "kr_sha256": "04697867839d55f73ab34e8b0e5265434e0794b0bbef03197551adf685cbdd7a",
+      "en_sha256": "6772aa3d66c6308873b821f637fbcaa9b0766197c04693b086fe482dd805016a"
+    },
+    "dataList[id=46].content": {
+      "pl": "[Uwaga, pojawiła się Próba Zielonego Świtu. Uruchomiono Trumpet 1. stopnia. Personel ds. tłumienia ze wszystkich działów natychmiast do prawej windy na samym dole Górnej Warstwy.]",
+      "kr_sha256": "3f4bf74d595e9ac7128aca452157f4c03ac15a550201d6f9590c8ebb51da4352",
+      "en_sha256": "77b9446f6353a39f53118a4ebba515c8de4adb736005cc4d99cb30163ff382d2"
+    },
+    "dataList[id=47].content": {
+      "pl": "Na terminalu wyświetliło się wezwanie z rozkazem od Kierownika. …Już czas na Próby.",
+      "kr_sha256": "be59e1440c3cdbc426850a0c544badf0d549a28dd44167dfddd262d21b8105ab",
+      "en_sha256": "eb55270be262ced0f474a2dc76645669138b114e0df00dac69101ecb26f1e88d"
+    },
+    "dataList[id=48].content": {
+      "pl": "Rozkazy Kierownika wyświetlają się w ten sposób jako tekst na terminalu każdego pracownika. Przychodzą jeden za drugim, więc trzeba je szybko sprawdzać.",
+      "kr_sha256": "3bde62633e1d384d03129e5c3ab065a760d062cfaec154d081163959fc2c9a11",
+      "en_sha256": "0892a3412dc7a8ec76379db81c795b271e9a171d42c156b34f9fda51447ffd85"
+    },
+    "dataList[id=49].content": {
+      "pl": "Ja też muszę dołączyć do tłumienia Próby.",
+      "kr_sha256": "3d98bea8f937bf8ff4071ab22ce9f40592b5a1eb1d341a6a2e1c67faa8ba2749",
+      "en_sha256": "0931267c710df5ea0ed4249d5d13e641da06fa8b9c35eb6c70df962c49f35881"
+    },
+    "dataList[id=4].content": {
+      "pl": "Personel biurowy zaraz skończy się zjawiać w pracy… Robi się nieco gwarno.",
+      "kr_sha256": "9d195f8c8b3d3999694ad25a69fcfa0794ee3b42a9f5e52aec1d197fd77ed4ad",
+      "en_sha256": "69afc8298ba0a7531bb486b2cc83a3ba236960c24616c3c1682a58bc3727cb4f"
+    },
+    "dataList[id=50].content": {
+      "pl": "Nie martwię się szczególnie. Może zostanie stłumiona, zanim Faust w ogóle dotrze na miejsce.",
+      "kr_sha256": "3a6eb00cf452c4441e942f5a366d7be5f70c2d8b451afd29094723b2c1890311",
+      "en_sha256": "31c74b63c92d8fc51013346ff2c947868c6b59fcf7a24ee785bdd36f27fbea3e"
+    },
+    "dataList[id=51].content": {
+      "pl": "Obecny Kierownik jeszcze tego nie wie, ale Próba Świtu to naprawdę drobiazg, naprawdę…",
+      "kr_sha256": "50d5242d9d298f36c315dc00962b3442070fb44851c5ab3a2a2372fbc6e8196f",
+      "en_sha256": "6f4a33f0e87a7ce275d37ce4ece1c1d40818070e259e6b9a8dba37380613e40e"
+    },
+    "dataList[id=52].content": {
+      "pl": "…Nie. Mogłabym wprowadzić w błąd kogoś jeszcze, kto będzie odsłuchiwał ten zapis, więc lepiej się od tego powstrzymam.",
+      "kr_sha256": "49c6a9b21b3b116f35353c371d645c41e64e119317e62a8ac376499c8a439e77",
+      "en_sha256": "c3842b398589d2efc5662392c5db9babcc2ec5febf6bdd30d107d7f2ba3afc49"
+    },
+    "dataList[id=53].content": {
+      "pl": "Po prostu… Faust jest gotowa przetrwać i przeżyć pozostałe 41 dni pracy…",
+      "kr_sha256": "a76f49400ac75e63a3bd126551cfadb2a583b56653b3a929706fdf49535fd5fc",
+      "en_sha256": "efa723d1e05886c18197c9818857829eda2bcbb374f75f3b91ba1e5c41c102b0"
+    },
+    "dataList[id=54].content": {
+      "pl": "Tylko tyle niech zostanie zapisane.",
+      "kr_sha256": "f61490e0f6cae66f46e627f2ac7fed26646877455167d5f3be113736b03ee32f",
+      "en_sha256": "004d374e32e439ccff5e7e4f4735d4be4375b185b4ff78b6625f6afeb1dcd5c0"
+    },
+    "dataList[id=55].content": {
+      "pl": "Zatem…",
+      "kr_sha256": "b466596d2fadc61b6a5cbda74d1c6e555f7f7b3b964c30308b634db322d9e638",
+      "en_sha256": "f87b0bf63a2813d0b418740e3705c3447991adc3bfd04b79435f08f9ac60ba8f"
+    },
+    "dataList[id=56].content": {
+      "pl": "Faust, koniec nagrania.",
+      "kr_sha256": "e315d6709e514ce0a03c141dad5ff3f4aa62ea4a5a9ed1e9dda70eefbf91eebf",
+      "en_sha256": "0126cbd513bf66909b09b618a06e0c17770962c16e915025f5b481a260267395"
+    },
+    "dataList[id=5].content": {
+      "pl": "Wznowię nagranie, gdy zacznie się praca z Anomaliami. Na chwilę wstrzymuję.",
+      "kr_sha256": "ebcb0541cd80eb7243125963125b2834f9411d61dc8e6f1010886484d9cdbbfc",
+      "en_sha256": "34361d4c7829712385959448d38f83ce134210a83e43979ce51bcfebcee6317f"
+    },
+    "dataList[id=6].content": {
+      "pl": "…Wznawiam nagranie.",
+      "kr_sha256": "64528e78654ef2b3f96b8bee0b5e61090f8da8042e75adeff930bb491226c12c",
+      "en_sha256": "a78ccbf665ecc7ce28065e7d6bcbe81c5baa1d81893755f24ff68e56fee6d587"
+    },
+    "dataList[id=7].content": {
+      "pl": "W tej chwili… przemieszczam się, by przeszkolić nowych pracowników.",
+      "kr_sha256": "93afd019a1ed248c2ea9f4dfab98db2f64495b58de10a3b6ac7932c3fa525937",
+      "en_sha256": "ed8e47de61234fc891b064d4b3f6ac5987072269ec48d303fe667e7c36b19495"
+    },
+    "dataList[id=8].content": {
+      "pl": "Poza tym Kierownik poprosił mnie wczoraj o zajęcie się nowo przybyłą Anomalią. Wygląda na to, że osoba przydzielona do Zespołu Kontroli nie żyje.",
+      "kr_sha256": "badcb236ce9a4bb944467dc7ca75b0a94574cd97d912577a5d4f48a8e9fa89e0",
+      "en_sha256": "137a203221fd0fee25f63e9deaaeb35791f75041591feedbf258b10be520f75f"
+    },
+    "dataList[id=9].content": {
+      "pl": "Zdaje się, że przyjęto jeszcze jednego nowego pracownika…",
+      "kr_sha256": "bfdc3836b3fb912221f0682ccb9eb65c1a02bc0233df0026fcddb1b786515271",
+      "en_sha256": "095651b287d5eebcef2170ae17f63f9ea4387561176295d8e4a92910862e221e"
+    }
+  }
+}

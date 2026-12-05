@@ -107,29 +107,29 @@ Co ja… przed chwilą powiedziałem?
 
 ## Południowa Sekcja 4 Stowarzyszenia Seven: historia Heathcliffa
 
-Haah... I've got a splitting headache.
-No, no. Literally. I think my skull's actually about to split in half and blast off.
-I don't get it. I don't understand how anyone, like them writers, makes a living doing this torture every bloody day.
-It's just intuition, dammit. My sources? How about my gut feeling, huh? How am I supposed to explain that?
-I've examined hundreds of scenes since I started working here. I've been working here for a good while, too...
-And before this... I've seen enough of the rough and tumble and had more than my share of violence.
-After a life like that... the hows and whys of a murder scene just come naturally to me. It's just intuition, nothing more.
-But I'm not like the armchair detectives in those mystery novels. It's not like I can figure out the whole scene and scheme from a glance. Sometimes clues get lost in the whole mess, and... Gah, my head...
-Calling me a 'profiler', whatever that means... Forcing me to write these reports every damn day... I'm about to lose it.
-I'm not thinking of quitting, though.
-I do love catching these smart—arses off guard. Watching their overcomplicated conspiracies blowing up in their faces because some poor, uneducated sod like me caught them with their britches down... Priceless.
-Besides, getting to meet them face—to—face like this before caving their skulls in? Downright therapeutic.
-They always wear this stupid look on their faces, like it didn't occur to them once that we'd find out. It's all quite entertaining.
-Though, I wish...
-**Heathcliff** (*Seven Section 4*): That's him, yeah?
-**Faust** (*Seven Section 4*): Yes. He was the last of the first floor personnel.
-**Heathcliff:** Off with his head, then. How many more have we got to go through?
-**Faust:** The second and third floor adds up to 30 people.
-**Heathcliff:** Right, then... Let's crack on, shall we? We've got two blank reports waiting to be filled out back at the office.
-**Faust:** Do not forget about the case that was added before we departed for this assignment, Heathcliff.
-**Heathcliff:** Haah...
-There are only so many heads I can smash before even that satisfaction begins to dull.
-... I wish I had time to blow off some steam.
+Ech… Zaraz mi łeb odpadnie.
+Nie, nie chodzi o to, że mi włosy wypadną. Serio czuję, że cały czerep zaraz mi odpadnie i gdzieś odfrunie.
+Jak, do cholery, ci, co zarabiają na życie pisaniem, robią coś takiego dzień w dzień?
+No bo… jak mam napisać przyczynę czegoś, co mi po prostu przychodzi do głowy na czuja?
+Siedzę w tym bagnie od dawna… samych miejsc zbrodni widziałem przez ten czas kilkaset.
+A zanim tu trafiłem, to też w życiu nigdy nie miałem lekko.
+No i tak jakoś wyszło… że jak te gnoje zabiły człowieka, z jakiego powodu, to mi od razu wpada do głowy. Nic takiego, zwykły talent.
+Ale to nie tak, że jak detektyw z powieści - błysk i już wszystko wiem. Jak się rozważa ten przypadek i tamten, to ciągle zapominam, co mi przyszło do głowy, i łeb mi pęka…
+Dali mi na stanowisko jakieś trudne słowo, profiler czy coś, i każą codziennie pisać raporty, aż mi odbija.
+No, ale nie mam zamiaru rzucać tej roboty.
+Śmiesznie jest, jak te mądrale, co kombinują na sto sposobów, wpadają wszyscy przeze mnie, gościa bez szkół…
+A jak się przychodzi tak osobiście ich rozwalić, to też człowiek się odstresuje.
+Fajnie się patrzy na te ich głupie gęby, jak mówią: “S-skąd wiedzieliście?”
+Jak już mi czegoś szkoda…
+**Heathcliff** (*Seven Section 4*): To ten?
+**Faust** (*Seven Section 4*): Tak, na nim kończy się lista osób z 1. piętra.
+**Heathcliff:** To go zabijamy… Ilu jeszcze zostało?
+**Faust:** Na 2. i 3. piętrze trzydzieści osób.
+**Heathcliff:** No… to szybko i spadamy. Jeszcze mam do napisania dwa raporty…
+**Faust:** Heathcliff, jest też sprawa, która doszła, zanim tu przyszliśmy.
+**Heathcliff:** Haa…
+Szkoda, że od nawału roboty człowiek zaczyna to załatwiać bez żadnych emocji.
+Że nie ma kiedy się odstresować.
 
 ## Harpunnik Pequoda: historia Heathcliffa
 
@@ -219,7 +219,7 @@ But there are people who can never calm down, no matter how dire things might ge
 The child was a Fixer of the Association that acts as the legal enforcer for contracts. The Öufi Association always ensured that contracts are carried out, even if it meant resorting to the use of force.
 It was his duty to see a contract, approved and observed by the Association, through to the end.
 The contract chamber, which was supposed to remain silent save for the voice of the observer, fills with clamor and sounds of something wet getting chopped into pieces.
-**Heathcliff:** Haah...
+**Heathcliff:** Haa…
 The child slumped onto the pile of bloodied flesh that was once one of the clients.
 **Heathcliff:** Not sure if I like starting off today's schedule with a massacre when I've got four more of these to go through...
 The child crumbled up the now-useless contract and tossed it behind him. He produced a different contract and began slowly reading through its contents.
@@ -1171,9 +1171,9 @@ And I'd be another step closer to the "runway."
 | 10703 | Zespół Królików 4. Stada R Corp.: historia Heathcliffa | PL |
 | 10704 | Mały Młot N Corp.: historia Heathcliffa | PL |
 | 10705 | Lobotomy E.G.O::Ślepy Deszcz: historia Heathcliffa | PL |
-| 10706 | Południowa Sekcja 4 Stowarzyszenia Seven: historia Heathcliffa | EN (fallback) |
+| 10706 | Południowa Sekcja 4 Stowarzyszenia Seven: historia Heathcliffa | PL |
 | 10707 | Harpunnik Pequoda: historia Heathcliffa | EN (fallback) |
-| 10708 | Południowa Sekcja 3 Stowarzyszenia Öufi: historia Heathcliffa | EN (fallback) |
+| 10708 | Południowa Sekcja 3 Stowarzyszenia Öufi: historia Heathcliffa | PL |
 | 10709 | P10709 | EN (fallback) |
 | 10710 | P10710 | EN (fallback) |
 | 10710 | P10710A | EN (fallback) |

@@ -125,87 +125,87 @@ Jakby cieszyło się, że może zdobyć nowe doświadczenie.
 
 ## Agent porządkowy 2. poziomu W Corp.: historia Hong Lu
 
-**Hong Lu** (*W Corp. Cleanup Agent*): Ahh— That was delicious! Which place should we try next?
-**Ryōshū** (*W Corp. Cleanup Agent*): Y.D.Y. I merely followed you out on a whim. You're on your own next time.
-**Hong Lu:** Aw, that sucks~
-The child pouted, but the other child's only response was to puff out an apathetic stream of smoke.
-**Hong Lu:** Oh, right. How's it going with training the new hires? That seemed like an interesting job.
-**Ryōshū:** Ha. More dreary than grabbing lunch with you. Getting relegated to B.S.... It's exasperating.
-**Hong Lu:** Huhh... I'm sure it feels fresh every day though, doesn't it? You get to see all kinds of different reactions to learning the truth from the newbies.
-**Ryōshū:** D.C.... Hmph, why would you even care about that? If you're so eager to see them react, train them yourself.
-**Hong Lu:** I'd love to~ It's just that it's not the kind of position that an L2 employee can easily apply for.
-**Ryōshū:** Tsk. If this is the kind of trash work L3 gets, I'd rather get demoted to L2.
-The smoking child flicked the butt of her cigarette and walked away, grimacing.
-**Hong Lu:** Man... That wasn't very motivating, was it...?
-The child, now left alone, smacked his lips and sipped the rest of his drink.
-Ever since he started working here, he never found any satisfaction with the work he was given.
-Perhaps it would be more accurate to say that he was simply coasting along and giving little thought to the kind of work he did.
-It wasn't like he applied to this place because he wanted to.
-He was just... doing whatever the family elders told him to do, drifting to their whims all the way into W Corp.
-Most people would kill for even a chance to work for one of the Wings, but it seemed that the family elders had no trouble pulling some strings to get him a position at W Corp.
-Though it was only thanks to his family that he was hired, it would be incorrect to say that he was unfit for the job. Maybe his diligent martial arts training from home helped.
-So he had little trouble carrying out his duties at W Corp., but...
-**Hong Lu:** Sigh~ I envy you, Ryōshū. Your work seems more interesting than what I've got going on.
-The child was probably tired of doing what was essentially the same work day after day.
-Checking out various restaurants near the company building being his only and recently discovered solace from tedium.
-A colleague of his who joined W Corp. at the same time as he did had already risen to L3, her competence clearly acknowledged... while he lagged behind at L2.
-**Hong Lu:** Haah~ That's too bad. Guess I'll have to find a place for solo diners for dinner.
-None of that mattered to the child, however.
-Because he didn't need to, nor did he want to... be acknowledged.
+**Hong Lu** (*W Corp. Cleanup Agent*): Ach~ Ale było pyszne! Gdzie pójdziemy następnym razem?
+**Ryōshū** (*W Corp. Cleanup Agent*): W.J. Dziś poszłam z tobą z kaprysu i tyle. Następnym razem radź sobie sam.
+**Hong Lu:** Szkoda~
+Dziecko powiedziało to nadąsanym głosem, ale drugie dziecko nic sobie z tego nie robiło i tylko wypuszczało dym z papierosa.
+**Hong Lu:** Ach, właśnie. Fajnie się szkoli nowych pracowników? To też ciekawa robota.
+**Ryōshū:** Ha. Nawet jedzenie z tobą jest mniej nudne. Każą mi prowadzać kurczaki, aż mnie krew zalewa.
+**Hong Lu:** Hę… Ale czy to nie jest choć trochę odświeżające? Każdy pewnie reaguje inaczej.
+**Ryōshū:** M.G.… Ha, ciebie takie rzeczy obchodzą? To może sam byś się tym zajął?
+**Hong Lu:** Chętnie bym~ Tylko że ktoś z 2. poziomu nie ma co marzyć o takiej robocie, prawda?
+**Ryōshū:** Tsk. Nie myślałam, że 3. poziom będą tak traktować. Wolałabym już spaść na 2. poziom.
+Dziecko z papierosem pstryknęło niedopałkiem, skrzywiło się i gdzieś przepadło.
+**Hong Lu:** No proszę… Od tego to się człowiekowi nie zachce przykładać do pracy…
+Dziecko, które zostało samo, cmoknęło i pociągnęło łyk napoju trzymanego w ręce.
+Odkąd tu przyszło, nie czerpało z pracy żadnej satysfakcji.
+A może trafniej byłoby powiedzieć, że w ogóle się nad nią nie zastanawiało.
+To przecież nie było miejsce, do którego samo chciało trafić.
+Robiło po prostu to, co kazała starszyzna rodu… i tak, robiąc, co mu kazano, trafiło do W Corp.
+Posada w Skrzydle to coś, czego zazdrości każdy mieszkaniec Miasta, ale starszyzna chyba nic sobie z tego nie robiła i bez najmniejszego trudu umieściła dziecko w W Corp.
+Choć do firmy trafiło po znajomości, umiejętności miało znakomite. Może dlatego, że jeszcze w rodzinnym domu wytrwale uczyło się sztuk walki.
+Dzięki temu praca w W Corp. nie sprawiała mu trudności, ale…
+**Hong Lu:** Ech~ Zazdroszczę ci, Ryōshū. Twoja robota wydaje się mniej nudna.
+Ponieważ za każdym razem musiało pracować w tych samych okolicznościach, nudziło się chyba jak nigdy.
+Ostatnio rozładowywało tę nudę tylko w ten sposób, że zwiedzało różne knajpki poza firmą.
+Osoba, która przyszła do firmy razem z dzieckiem, już zdobyła uznanie za swoje wybitne zdolności i została pracownicą 3. poziomu, a dziecko wciąż tkwiło na 2. poziomie.
+**Hong Lu:** Haa~ Trudno. To może na kolację poszukam jakiegoś miejsca, gdzie dobrze się je w pojedynkę?
+Ale dziecka zdaje się to w ogóle nie obchodzić.
+Bo nie potrzebowało uznania ani go nie pragnęło… tak przynajmniej się wydaje.
 
 ## Fikser Biura Haka: historia Hong Lu
 
-**Hong Lu** (*Hook Office*): Mm, mm~ The air smells as pleasant as always tonight. It's musty and hazy. Now that's the Backstreets I know and love.
-The child pulled his mask down and breathed in a lungful of air.
-The stench of slightly rotten trash, the exhaust fume smell of an unknown origin. The Backstreets reeks with a smell not unlike burning incense of stubborn, industrial dust. The child seems to love it, though.
-It was not so long ago when all this child ever knew was the high-brow, lavish aroma of his affluent home. Maybe that's why he enjoyed the smell that most denizens of the City would gag at. He said it reminds him of... 'the common people'.
-**Ryōshū** (*Hook Office*): Y.D.Y.
-**Meursault** (*Hook Office*): I cannot agree with that statement, but I understand your sentiment behind it.
-The child was flanked by two other children. One wore a mask and hid her face under the hood of her parka. The other wore a mask that covered his entire face.
-They've been roaming and causing trouble in the Backstreets together for the last few years.
-**Hong Lu:** Sure! Well~ We don't have to agree on everything, right? As long as we can agree on one thing.
-**Hong Lu:** That we all love ripping people to pieces.
-**Ryōshū:** Watch your words. Fixers aren't allowed to kill for no reason. Don't want anyone listening and snitching on us to the Rep.
-**Meursault:** There are nothing but rats in our 500-Meter radius. No one is here to listen. And if anyone does listen, we'll tear them apart as well.
-**Hong Lu:** Right? Why should we gag ourselves? It's gotta be so frustrating, living like that~
-**Hong Lu:** Also, Ryōshū! Didn't you have a lot of fun yesterday, hmm? And thanks to you, we ended up killing way more people than intended.
-**Meursault:** Yes. Which led to unscheduled muscle pain and lack of payment for our extra kills. It was inefficient.
-**Ryōshū:** ... It was a rare opportunity. It's hard to come by material consistent enough to be in the same exhibition... I'll consider this incident sorry.
-**Hong Lu:** Was that even an apology? ... Ha ha.
-The child shrugged and let go of the discussion.
-There was no point in dragging it on. It wasn't going to change anything, anyway.
-Besides, he also had fun yesterday. He certainly wasn't the one to talk.
-**Hong Lu:** Well, if it's all the same to you... I think I enjoy getting paid a consistent rate for killing people.
-**Hong Lu:** Who would've thunk that people like us, people from a killer Syndicate, would be working for an Office? Business cards and all.
-**Ryōshū:** S.O.R. Picking up the Backstreets dogs like us... Now that's one strange Office Rep.
-**Meursault:** This is our niche. There are as many Offices as there are Syndicates; it is a reasonable choice for a businessman to prioritize a smaller niche in an over-saturated market.
-**Hong Lu:** Hm... But I have a feeling that this Office won't last long.
-**Hong Lu:** We can tear people up into pretty little straps and hang them up all day... But it's not like we're leaving our business cards behind. There's no way to get the Office's name out there.
-**Ryōshū:** I.A. This canvas is not nearly good enough for real, proper art.
-**Hong Lu:** This Office isn't going to get any new clientele beyond fledgling Syndicates or other poor people who want to hire us for petty scare jobs.
-**Meursault:** Will you propose an alternative, then?
-**Hong Lu:** Hm? Why would I?
-The child looked at the other innocently and cocked his head. It was as though he didn't understand where the question was coming from.
-**Hong Lu:** Well... Are we ever going to build a real resume to rise through the Fixer ranks? Or are we going to suck up to the Rep. to get him to recognize us?
-**Hong Lu:** No, we're just doing some temp work. When there's nothing more to get out of this Office, we'll leave and saunter back to the Backstreets.
-**Meursault:** That is also a reasonable suggestion.
-The child shrugged affirmatively.
-So did the bionic weapon on his shoulder.
-**Ryōshū:** That weapon. It's from the Union Co. Workshop, isn't it?
-**Hong Lu:** Oh, yeah! It's cheap and decently handy. How's that? Couldn't have gotten this without a stable income~
-**Ryōshū:** That Workshop is filled with amateurs. They pick up their meat from random piles of corpses to make their weapons. There's no refinement to them, only a facade of it.
-**Hong Lu:** Well, that's why they're cheap, and that's why I like them... Though using these really drains my energy. I'm hungry all the time.
-**Meursault:** That is an insignificant problem. Simply take more work, increase your earnings, and consume more calories.
-**Ryōshū:** Agreed. Let's tear it up some more.
-The three children giggled, as though a funny thought had crossed their minds.
-They were confident, on top of the world— nothing could possibly stand in their way. Or so they thought, at least.
-**Meursault:** Incoming contact. It's from the Representative.
-**Hong Lu:** Oh! New work?
-**Meursault:** Precisely. It appears that our next job is... at some Library.
-**Hong Lu:** Nice. Let's hurry there.
-The children leisurely strolled through the Backstreets.
-Where will these children go?
-... Well, there is no way to know for now.
+**Hong Lu** (*Hook Office*): Hmm~ Dziś też noc ma wspaniałe powietrze. Stęchłe i gęste, Zaułki jak się patrzy.
+Dziecko lekko zsunęło maskę z ust i wciągnęło powietrze głęboko do płuc.
+Zaułki aż kipią od woni nadgniłych śmieci, spalin nie wiadomo skąd i czegoś na kształt kadzidła z kurzu, który ani myśli opaść, ale dziecku te zapachy po prostu się podobają.
+Może dlatego, że jeszcze kilka lat temu w rodzinnym domu znało wyłącznie wykwintne, zbytkowne wonie? Zapachy, od których zwykłym mieszkańcom Miasta robi się niedobrze, dziecko lubiło, bo pachniały mu “prostym ludem”.
+**Ryōshū** (*Hook Office*): Sz.G.
+**Meursault** (*Hook Office*): Nie mogę się zgodzić, ale uważam, że można mieć takie odczucia.
+Wokół dziecka były jeszcze inne dzieci. Jedno w masce, z kapturem parki naciągniętym głęboko na głowę, i drugie w masce zasłaniającej całą twarz.
+Od kilku lat razem wałęsały się po Zaułkach i robiły swoje.
+**Hong Lu:** No cóż~ Nie musicie myśleć tak samo. Nam przecież wystarczy jedna wspólna rzecz.
+**Hong Lu:** Rozszarpywanie ludzi.
+**Ryōshū:** Uważaj, co mówisz. Mówiono nam, że Fikser nie może rozszarpywać ludzi bez powodu. Jak ktoś usłyszy i doniesie szefowi, będzie kłopot.
+**Meursault:** W promieniu co najmniej 500 m są tylko szczury. Nikt nie słyszy, a nawet jeśli, to się go rozszarpie i po sprawie.
+**Hong Lu:** No właśnie. Jak żyć, kiedy nawet nie można się wygadać? Człowiek by się udusił.
+**Hong Lu:** A poza tym, Ryōshū, sama wczoraj szalałaś w najlepsze i nabiłaś więcej trupów, niż planowaliśmy.
+**Meursault:** Przez co ja nabawiłem się nieplanowanych zakwasów i nie dostałem dodatku za dodatkowe zabójstwa. Działanie nieefektywne.
+**Ryōshū:** Nieczęsto trafia się materiał na całą wystawę zbiorową… Pomyślę o tym, że mi przykro.
+**Hong Lu:** Czy to w ogóle są przeprosiny… Ha, ha.
+Dziecko wzruszyło ramionami i obróciło wszystko w lekki żart.
+I tak rozciąganie tej rozmowy niczego by nie zmieniło…
+A poza tym samo też wczoraj świetnie się bawiło, więc udawanie niewiniątka zupełnie nie wchodziło w grę.
+**Hong Lu:** Fuu… Tak czy inaczej, to fajne, że można rozszarpywać ludzi i dostawać za to ustaloną pensję.
+**Hong Lu:** Kto by pomyślał, że my, z Syndykatu morderców, wyrobimy sobie wizytówki Fikserów i zarejestrują nas w biurze?
+**Ryōshū:** D.T. Zbierać ludzi, co się tarzali po Zaułkach. Jak na szefa biura - odważny ruch.
+**Meursault:** Szef mówił, że mamy mieć swój wyróżnik. Skoro biur jest tyle co Syndykatów, uznać, że trzeba czegoś takiego, to z punktu widzenia przedsiębiorcy racjonalne.
+**Hong Lu:** Hm… Ale mam przeczucie, że to biuro długo nie pociągnie.
+**Hong Lu:** Nawet jeśli porządnie rozszarpujemy ludzi i ładnie ich wieszamy… to nie wtykamy im przecież naszych wizytówek. Żadne Stowarzyszenie nie zwróci uwagi na takie biuro.
+**Ryōshū:** P.Z. Takie rzeczy nadają się co najwyżej na moje szkice.
+**Hong Lu:** Jeśli korzystają z nas tylko jednodniowe Syndykaty i biedacy, którzy chcą kogoś nastraszyć… to raczej nie widać miejsca na innych klientów.
+**Meursault:** Zatem przedstawisz propozycję usprawnień?
+**Hong Lu:** Ja? A po co?
+Dziecko zrobiło okrągłe oczy, jakby usłyszało coś zupełnie od czapy, i przekrzywiło głowę.
+**Hong Lu:** No bo… Mamy się sumiennie wykazać i zostać Fikserami wysokiego stopnia albo wkraść się w łaski szefa i dostać jakiś stołek?
+**Hong Lu:** Pospijamy sobie tu trochę śmietanki… a jak się skończy, rzucimy to i wrócimy do Zaułków i po sprawie.
+**Meursault:** To też racjonalne.
+Prawda? - dziecko znów wzruszyło ramionami.
+Broń biologiczna na jego ramieniu też podskoczyła, jakby przytakiwała.
+**Ryōshū:** To z Warsztatu Union, mówiłeś?
+**Hong Lu:** Ach, tak! Tania, a nawet nieźle się rusza, fajna, nie? Też ją mam dzięki temu, że mam stały zarobek~
+**Ryōshū:** Ten byle jaki warsztat bierze mięso na chybcika ze stert trupów i klepie rzeczy, które tylko z wierzchu wyglądają przyzwoicie.
+**Hong Lu:** Właśnie ta taniość ma swój urok… Choć wada jest taka, że za każdym razem wysysa ze mnie mnóstwo energii i szybko robię się głodny.
+**Meursault:** To nie problem. Wystarczy brać więcej zleceń i więcej jeść.
+**Ryōshū:** Potwierdzam. Porozszarpujmy więcej.
+Troje dzieci zachichotało, jakby coś je rozbawiło.
+Były pewne siebie, jakby w tym Mieście nie istniał nikt, kto mógłby je powstrzymać.
+**Meursault:** Przychodzi wiadomość. To szef.
+**Hong Lu:** O! To chyba nowa robota.
+**Meursault:** Zgadza się. Z tego, co widzę, chce nas wysłać do jakiejś… Biblioteki.
+**Hong Lu:** Świetnie. No to chodźmy szybko.
+Dzieci szły powoli przez Zaułki lekkim krokiem.
+Dokąd też te dzieci trafią?
+…Tego na razie nie wiadomo.
 
 ## Południowa Sekcja 4 Stowarzyszenia Dieci: historia Hong Lu
 
@@ -1176,8 +1176,8 @@ But it didn't take long before I was able to decide on what to do with it.
 | 10603 | Szef gangu Tingtang: historia Hong Lu | PL |
 | 10604 | Południowa Sekcja 5 Stowarzyszenia Liu: historia Hong Lu | PL |
 | 10605 | Pracownik wycinania 3. klasy K Corp.: historia Hong Lu | PL |
-| 10606 | Agent porządkowy 2. poziomu W Corp.: historia Hong Lu | EN (fallback) |
-| 10607 | Fikser Biura Haka: historia Hong Lu | EN (fallback) |
+| 10606 | Agent porządkowy 2. poziomu W Corp.: historia Hong Lu | PL |
+| 10607 | Fikser Biura Haka: historia Hong Lu | PL |
 | 10608 | Południowa Sekcja 4 Stowarzyszenia Dieci: historia Hong Lu | EN (fallback) |
 | 10609 | Jurodiwy z Dystryktu 20: historia Hong Lu | EN (fallback) |
 | 10610 | P10610 | PL |

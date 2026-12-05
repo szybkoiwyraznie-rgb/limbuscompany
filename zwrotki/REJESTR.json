@@ -66,6 +66,15 @@
    "opis": "Zwrotka Tłumacza 6 (E-108; zbiorcza, z treścią LC_PL1–5: sceny Prologu–Canto IV „The Unchanging” a/b, opowiadanie Notatek Dantego, historie Tożsamości 1–12, widoki: karty Tożsamości a/b, E.G.O, przewodnik Anomalii, jednostki wsparcia, wrogowie — dymki i umiejętności (nowe i, o), wydarzenia Anomalii a/b, wydarzenia interaktywne a–c, komentatorzy bitwy a/b, rozdziały/etapy, interfejs). Pakiet starszy niż build 26917622: 3 przetłumaczone elementy ze zmienionym KR pominięte (ActionEvents-walpu10 ×2: 범용 → 관통 E.G.O GIFT; StageChapterText: 제 10 회 발푸르기스의 밤 → 바라보아지는); elementy ze zmienionym EN bez wpływu na przekład."
   },
   {
+   "id": "LC_PL7",
+   "pochodzenie": "tlumacz",
+   "sciezki": [
+    "zwrotki/tlumacz/LC_PL7"
+   ],
+   "starszy_pakiet": true,
+   "opis": "Zwrotka Tłumacza 7 (E-112; zbiorcza, z treścią LC_PL1–6: te same 88 plików co LC_PL6, 20 z nich uzupełnionych — historie Tożsamości 1, 2, 4, 6–12 i karty Tożsamości a tych Grzeszników; 864 nowe przekłady, 0 zmian w dotychczasowym przekładzie)."
+  },
+  {
    "id": "R01",
    "pochodzenie": "ai",
    "sciezki": [

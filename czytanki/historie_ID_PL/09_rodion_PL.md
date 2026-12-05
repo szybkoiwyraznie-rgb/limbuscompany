@@ -170,46 +170,46 @@ Szczerząc się z radości, że wreszcie coś się dzieje.
 
 ## Południowa Sekcja 4 Stowarzyszenia Dieci: historia Rodion
 
-**Rodion** (*Dieci Section 4*): 'A Food for Thought'.
-**Rodion:** This book's got a real nice title, don't it?
-**Rodion:** Think about it. A meal for your heart... That better be one hearty meal, don'tcha think? That's what they say here, anyway.
-**Interviewer** (*???*): So that's why you're...
-**Interviewer:** ... having a whole meal in the library?
-**Rodion:** Yup.
-**Rodion:** Wait, no. C'mon, you gotta be exact in your wording, or suffer confusion and misunderstandings.
-**Rodion:** I'm having a 'snack'.
-**Interviewer:** ... Riiiight...
-**Rodion:** Look. This is a library. This is where you find various 'foods for thoughts', right? In other words, this place is full of 'foods'. Which is to say that this place is, in essence, pretty much one huge diner!
-**Rodion:** In conclusion, there's absolutely nothing wrong with having a little snack in here!
-**Interviewer:** Yeah, okay. I think we can end the interview right here. Unlike your 'foods for thoughts', this interview is severely lacking in substance.
-**Interviewer:** I'll let the Madam Librarian know that I had a rather fruitful interview with you about the Dieci Association and its vast mega—diner with dishes from all over the City. How's that?
-**Rodion:** Oh, come on! My bad, my bad!! I'll get serious. Just don't tell her any of that, 'kay?
-**Interviewer:** … Sigh.
-**Rodion:** Okay, so... You wanna know what the essence of the Dieci Association is?
-**Interviewer:** Yes. Well... I do know that it specializes in accumulation of 'knowledge'.
-**Interviewer:** But I do want to know what this Association means to you, Ms. Rodion.
-**Rodion:** Hm, what this Association means to me...
-**Rodion:** This place is like... home.
-**Rodion:** I'm sure ya already know that the Dieci Association picks up and raises kids without parents or guardians, right?
-**Interviewer:** I am aware, yes. To the public, your Association is known as the 'Association of Charity'.
-**Rodion:** Well, that's how I ended up here~ Boy, that really was a long time ago.
-**Rodion:** Before that, I'd live off dirty stale bread from the streets... sleep under sheets made of clothes stripped off the back of my dead friend's body... Yeah, guess I had times like that.
-**Interviewer:** Ahem, khm...
-**Rodion:** Oh, too dark for ya?
-**Rodion:** Well, anyways. They picked me up and gave me a proper life. It is kinda annoying though that, as a member of this Association, I gotta study so dang hard.
-**Interviewer:** Well, you've made it to Section 4. That means you've been working hard, right? I doubt all you've been doing here was feeding yourself with 'foods for the gut'.
-**Rodion:** Haah~ I dunno, don't think I studied that hard~ I must be a natural genius, hehe~
-**Interviewer:** ……
-**Rodion:** I gotta say though, studying isn't completely joyless.
-**Rodion:** Because... the more I know, the stronger I get.
-**Interviewer:** I've heard of that. Your strength is proportional to the amount of knowledge you've amassed...
-**Rodion:** Fuhu. The undying truth of the universe itself has my back. Of course I'd have no trouble beating the crap outta those knuckleheads.
-**Rodion:** Some birdbrained idiots underestimate Dieci Fixers, ya know? When they hear us coming, they think they're about to fight some nerds.
-**Interviewer:** ... So they look down on your Association. Doesn't that get irritating?
-**Rodion:** Not at all! Actually, it... spices things up.
-**Rodion:** Every time they dare look down upon us, my stoles glow with power... and my fists smite their ruin upon the curbside.
-**Rodion:** They're just perfect opportunities to show how wide the gap of knowledge is between us and those ignoramuses who don't know the true power of the Dieci Association.
-**Rodion:** Don'tcha think?
+**Rodion** (*Dieci Section 4*): “Pokarm dla ducha”.
+**Rodion:** Strasznie lubię tytuł tej książki.
+**Rodion:** Posiłek, który je dusza… Uczą tu, że nic nie jest ważniejsze niż dbać, żeby był obfity.
+**Interviewer** (*???*): I dlatego… pani tu tak…
+**Interviewer:** je posiłek?
+**Rodion:** No właśnie.
+**Rodion:** Nie, trzeba się wyrażać precyzyjnie. Niepewna wiedza rodzi tylko nieporozumienia i zamęt.
+**Rodion:** Przegryzam, i tyle.
+**Interviewer:** …Rozumiem…
+**Rodion:** Słuchaj, złotko. To jest biblioteka. Miejsce, gdzie gromadzi się “pokarm dla ducha”… no, miejsce pełne “pokarmu”. Czyli, innymi słowy, to w zasadzie restauracja!
+**Rodion:** A zatem jedzenie tutaj to rzecz najzupełniej naturalna, ot co!
+**Interviewer:** Tak, dziękuję. Wywiad pełen bzdur nie ma żadnych wartości odżywczych, więc na tym zakończmy.
+**Interviewer:** Pani bibliotekarce przekażę, że rozmowa o Stowarzyszeniu Dieci, które prowadzi wielką restaurację pełną wszelkiego jadła, była bardzo pouczająca. W porządku?
+**Rodion:** Ach, nie, nie! Przepraszam!! Porządnie odpowiem na pytania, tylko bibliotekarce… dobrze?
+**Interviewer:** …Uff.
+**Rodion:** No więc… Chodziło ci o to, czym właściwie jest Stowarzyszenie Dieci, tak?
+**Interviewer:** Tak. Wiadomo, że zajmuje się “wiedzą”, to wie każdy.
+**Interviewer:** Hm… No tak. Chętnie też posłucham, czym jest to Stowarzyszenie dla pani Rodion.
+**Rodion:** Hmm… Czym jest…
+**Rodion:** Czymś w rodzaju domu.
+**Rodion:** Wiesz chyba, że Dieci bierze pod opiekę i wychowuje małe dzieci, które nie mają nikogo?
+**Interviewer:** Tak. Stowarzyszenie ma opinię dobroczynnego.
+**Rodion:** Ja też tak tu trafiłam~ Już nawet nie pamiętam, kiedy to było.
+**Rodion:** Jadłam zakurzony chleb, który się walał po ulicy… zdejmowałam ubrania z przyjaciela, który umarł przedwczoraj, i przykrywałam się nimi jak kołdrą… Chyba były i takie czasy.
+**Interviewer:** Ekhm, ekhm…
+**Rodion:** Ach, za ponuro?
+**Rodion:** No. W każdym razie potem trafiłam tutaj i zaczęłam żyć trochę po ludzku. W zamian, jako członkini Stowarzyszenia, nie mogę się obijać w nauce, a to bywa męczące.
+**Interviewer:** A jednak skoro doszła pani aż do Sekcji 4, chyba się pani przykładała. Trudno uwierzyć, że ktoś taki je tylko “pokarm dla ciała”.
+**Rodion:** Ha~ Jakoś specjalnie się nie przykładałam~ Pewnie po prostu urodziłam się zdolna~
+**Interviewer:** …
+**Rodion:** A poza tym nauka wcale nie jest taka nudna.
+**Rodion:** Im więcej wiem… tym większą mam siłę.
+**Interviewer:** Obiło mi się o uszy. Że siła rośnie w miarę zgromadzonej wiedzy…
+**Rodion:** Hi, hi. Skoro czuwa nade mną odwieczna prawda, to tłuczenie tych pustych łbów nie może być trudne.
+**Rodion:** Trafiają się tacy. Jak słyszą, że przysłało nas Dieci, lekceważą nas, że niby jakieś mole książkowe miałyby im podskoczyć.
+**Interviewer:** …Lekceważą was. To nie wkurza?
+**Rodion:** Nie. Wręcz przeciwnie… robi się ciekawiej.
+**Rodion:** Za każdym razem moja stuła rozbłyska… a pięść wymierza sąd ciemnym nieukom.
+**Rodion:** To dobra okazja, żeby tępakom, którzy nie znają prawdziwego oblicza Dieci, pokazać przepaść w wiedzy.
+**Rodion:** Prawda?
 
 ## Dyrektor Południowej Sekcji 4 Stowarzyszenia Liu: historia Rodion
 
@@ -549,7 +549,7 @@ And the other Heishou that's supposed to be here seems to have taken the liberty
 **Rodion:** Sit still, kid. Don't wanna accidentally cut your head in half.
 I... won't have to crush his head. A quick beheading should do it—I can explain this to my lord, and—
 **Gregor** (*Heishou Pack - Si Branch*): Whoops, just realized that you pretty much had the situation handled.
-**Rodion:** ……
+**Rodion:** …
 **Gregor:** I didn't just jump the gun, did I? My bad if I did.
 The head drops to the floor. There's a large hole straight through the skull.
 The boy's head hits the floor with a wet thump in a fashion unlike the other decapitated heads, which rolled away with an almost blithe bounciness.
@@ -1394,7 +1394,7 @@ There was a nail, made of bone, embedded in the scissors... and only then did I 
 | 10904 | Średni Młot N Corp.: historia Rodion | PL |
 | 10905 | Szefowa Warsztatu Różanego Klucza: historia Rodion | PL |
 | 10906 | Południowa Sekcja 5 Stowarzyszenia Zwei: historia Rodion | PL |
-| 10907 | Południowa Sekcja 4 Stowarzyszenia Dieci: historia Rodion | EN (fallback) |
+| 10907 | Południowa Sekcja 4 Stowarzyszenia Dieci: historia Rodion | PL |
 | 10908 | Dyrektor Południowej Sekcji 4 Stowarzyszenia Liu: historia Rodion | EN (fallback) |
 | 10909 | P10909 | PL |
 | 10910 | P10910 | EN (fallback) |

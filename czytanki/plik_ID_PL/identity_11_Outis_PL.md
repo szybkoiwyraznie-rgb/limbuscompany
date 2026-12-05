@@ -592,30 +592,30 @@ Przy wywołaniu Wybuchu Drżenia u wroga zadaje obrażenia Lenistwa równe 30% P
 
 #### Kwestie
 
-- **Pozyskanie Tożsamości:** Ah... Czego? Powoli, mam piekielnego kaca.
-- **Poranne powitanie:** Ugh... Przeklęte kace... Ah, kontrakt? Wybacz, ale proszę idź porozmawiać z innym— Urk.
-- **Popołudniowe powitanie:** Uff, w końcu zaczynam czuć się odrobinę lepiej. Chyba odpuszczę wino przy tym lunche.
-- **Wieczorne powitanie:** Ah, spotykam się dziś wieczorem z kimś na kolację, więc jeśli pozwolisz... ... Znów wychodzę na picie? Cóż, nie tak, jakbym miała tu wybór! To spotkanie z bardzo ważnym klientem, żebyś wiedział.
-- **Rozmowa 1:** Czasem, czego potrzebujesz, to zuchwała decyzja.
-- **Rozmowa 2:** Trzymaj przyjaciół blisko. Nigdy nie wiadomo, kiedy i gdzie okażą się poręczni. ... Jestem zbyt materialistyczna? Nie bądź tak tępy. Nie mówię o pieniądzach... wyłącznie.
-- **Rozmowa 3:** Haah... Już jestem zdenerwowana. Przy tym kontrakcie trzeba będzie wziąć pociąg WARP, ale za każdym razem, gdy jadę jedną z tych rzeczy, czuję, że zaraz zwymiotuję. Ugh, to nie dlatego, że jestem pijana!
-- **Rozmowa po synchronizacji 1:** Umiem być całkiem sprytna, kiedy chodzi o walkę. No, patrz. Zamiast iść od razu do ataku, stwórz najpierw otwarcie przez odbicie!... Zanim ich zdejmiesz.
-- **Rozmowa po synchronizacji 2:** Te potyczki były za każdym rogiem, kiedy mieszkałam na Zaułkach. Dlatego, jeśli to nie jest nic zbyt wyzywanego, wolałabym zostawić to tamtym dwom... Ale sprawy nie zawsze wychodzą tak, jak chcę, prawda?
-- **Bezczynność:** Wody... Potrzebuję trochę wody...
-- **Synchronizacja:** Naprawdę muszę się w to wplątywać...? Ale skoro prosisz grzecznie, to jasne.
-- **Wybór do składu:** Ah... Wyruszamy?
-- **Wejście na etap:** Z—zaczekaj, zwolnij sekundę...
-- **Wybór w walce:** Co, coś nie tak?
-- **Rozpoczęcie ataku:** Zacznijmy tę imprezę.
-- **Przełamanie wroga:** Ah~ Trafiłam cię zbyt mocno?
-- **Przełamanie:** Cz.
-- **Pokonanie wroga:** Uff! Hmph, mógłbyś spróbować uniknąć tego.
-- **Własna śmierć:** Przypuśćmy... Poszłam w zbyt głęboko... bez dobrego wsparcia... To było głupie... z mojej strony.
-- **Udana próba:** Hę? To tyle...?
-- **Nieudana próba:** Diabli... Powinnam była najpierw wytrzeźwieć.
-- **Zwycięstwo:** Nawet nie starałam się aż tak. Ale niezłe, co?
-- **Zwycięstwo EX CLEAR:** Kolejna opowieść do podzielenia się z moimi kompańcami od picia. Huhu, znakomite.
-- **Porażka:** Nie... możliwe...! Haah, czy to była moja wina...?
+- **Pozyskanie Tożsamości:** Ach… o co chodzi? Głowa mi huczy, mów trochę wolniej.
+- **Poranne powitanie:** Ugh… wciąż kac… Ach, zlecenie? Wybacz, ale poproś kogoś innego w biurze… ueh.
+- **Popołudniowe powitanie:** Fuu, wreszcie wracam do siebie. Dziś obiad bez kieliszka do posiłku.
+- **Wieczorne powitanie:** Ach, wieczorem mam umówione spotkanie. Wybacz. …Czy nie chodzi o picie? A co mam zrobić! To ważne spotkanie z kontrahentem.
+- **Rozmowa 1:** Czasem trzeba podjąć śmiałą decyzję.
+- **Rozmowa 2:** O przyjaciół warto dbać. Nigdy nie wiadomo, kiedy i gdzie się przydadzą. …Interesowność? Nic nie rozumiesz. Nie chodziło mi wyłącznie o pieniądze.
+- **Rozmowa 3:** Ech… Już się martwię. Do tego zlecenia trzeba jechać pociągiem Warp, a w nim zawsze mnie mdli… Tsk, nawet bez picia mnie mdli!
+- **Rozmowa po synchronizacji 1:** Ja też, przynajmniej w walce, bywam ostrożna. Patrz. W takiej chwili zamiast od razu rozpłatać wroga, spokojnie blokuję, a potem! Załatwiam.
+- **Rozmowa po synchronizacji 2:** W Zaułkach takie walki to była codzienność. Dlatego jeśli nie ma potrzeby się wychylać, wolałabym zostawić to tamtym dwóm… Ale cóż, nie wszystko idzie po mojej myśli.
+- **Bezczynność:** Woda… muszę się napić wody…
+- **Synchronizacja:** Nie wydaje mi się, żebym aż ja musiała się wtrącać… ale cóż, skoro prosisz. Zgoda.
+- **Wybór do składu:** Ach… ruszamy?
+- **Wejście na etap:** Z-zaraz. Powoli…
+- **Wybór w walce:** Co, jakiś problem?
+- **Rozpoczęcie ataku:** To co, zabawimy się?
+- **Przełamanie wroga:** Ach~ Nie wyczułam siły…
+- **Przełamanie:** Tch.
+- **Pokonanie wroga:** Ciężko! Fuu, więc lepiej sam się dobrze uchylaj.
+- **Własna śmierć:** Ach… za bardzo rzuciłam się sama… Głupio… wyszło.
+- **Udana próba:** Hm? Jakoś bez polotu…
+- **Nieudana próba:** Cholera… trzeba było najpierw wytrzeźwieć.
+- **Zwycięstwo:** Ot, efekt rozsądnie użytej siły. Nieźle, co?
+- **Zwycięstwo EX CLEAR:** Mam opowieść na następną popijawę. Wszystko perfekcyjnie… Hi, hi.
+- **Porażka:** To niemożliwe… Ha, przeze mnie?
 
 ### 00 Południowa Sekcja 4 Stowarzyszenia Cinq — Outis
 

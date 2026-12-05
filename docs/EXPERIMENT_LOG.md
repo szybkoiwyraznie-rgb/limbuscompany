@@ -2647,3 +2647,37 @@ ignorowanym `google_drive/stan_pracy/` (D-12), nie w Gicie.
   `62,23%`, Tłumacz `46 198`; Czytanki v37 `LCB_Czytanki_PL_2026-12-03_v37.zip`
   (112 MD, `3 136 559` B, SHA-256 `91e5335d…8244`; zmiany: poprawki EN w
   historiach Tożsamości, pasywka 600201 w pliku ID).
+
+## E-112 · 2026-12-05 · Zwrotka Tłumacza LC_PL7 — patch v45, Czytanki v38
+
+- **Wejście:** `LC_PL7.zip` z Dysku (`7 013 003` B, MD5 `cae0d88b…4007` —
+  zgodny z Dyskiem), 88 plików MD (23 sceny, 65 widoków) — zbiorcza, ten sam
+  zestaw plików co `LC_PL6`; 20 plików różnych: sceny `identity-01, -02, -04,
+  -06…-12` i widoki `02_tozsamosc_<NN>_<Grzesznik>_a` tych Grzeszników.
+  Wszystkie różnice to wypełnione puste linie `PL:` (864); 0 zmian w
+  dotychczasowym przekładzie, 0 zmian poza liniami `PL:`.
+- **Import:** `zwrotki/tlumacz/LC_PL7/` + pozycja w `REJESTR.json` po `LC_PL6`
+  (`starszy_pakiet: true`), `rebuild_store.py --write`. Ostrzeżenia (5) — te
+  same co przy LC_PL6: tytuł Tożsamości Gregora 43/40 znaków, usunięty adres
+  `battle_s3_10910_1_1-01` (w buildzie `27030324` `-02`, tekst AI z brzmieniem
+  Tłumacza — B04), 3 elementy ze zmienionym KR (ActionEvents-walpu10 ×2,
+  StageChapterText). Raport: przeczytano 81 084 elementy, przetłumaczonych
+  27 674 + 8 238 odziedziczonych powtórzeń, bez przekładu 32 906.
+- **Magazyn:** pliki `1 632` → `1 653` (+21 plików `StoryData`); wpisy
+  Tłumacza `36 736` → `37 617` (+881), AI `74 392` → `74 056`. Zmiany: 545
+  nowych adresów fabuły — 14 historii Tożsamości w całości (`P10105`,
+  `P10106`, `P10205`, `P10206`, `P10207`, `P10405`, `P10606`, `P10607`,
+  `P10706`, `P10807`, `P10907`, `P11007`, `P11105`, `P11206`) i 17
+  odziedziczonych powtórzeń w 8 innych scenach; 336 tekstów AI zastąpionych
+  przekładem Tłumacza — kwestie tych 14 Tożsamości (`PersonalityVoiceDlg`,
+  14 × 24). Żaden wpis Tłumacza nie zmienił brzmienia.
+- **Pokrycie gry:** przekład Tłumacza `46 198` → `47 079` z `193 511` liści
+  (`23,87%` → `24,33%`); razem z AI `120 415` → `120 960 / 193 512`
+  (`62,23%` → `62,51%`).
+- **Kontrola:** testy 117/117, `check_repository` OK, `rebuild_store.py
+  --check` OK.
+- **Wydanie:** patch v45 `LCB_PL_Polski_27030324.zip` (na Dysku
+  `LCB_PL_Polski_27030324_v45.zip`; `7 648 669` B, SHA-256 `ce482e9a…d807`);
+  Czytanki v38 `LCB_Czytanki_PL_2026-12-05_v38.zip` (112 MD, `3 135 044` B,
+  SHA-256 `6dd8b008…feb0`; zmienione 21 plików: historie Tożsamości i pliki
+  ID 10 Grzeszników, spis — historie z EN bez przekładu 123 → 105).

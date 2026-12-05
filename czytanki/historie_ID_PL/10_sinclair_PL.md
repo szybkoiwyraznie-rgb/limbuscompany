@@ -143,51 +143,51 @@ Lepiej by było, żeby ktoś zdjął z dziecka E.G.O, zanim korozja pójdzie dal
 
 ## Fikser Stoczni Trzonowca: historia Sinclaira — Fikser Stoczni Trzonowiec
 
-Late at night, on a pitch-dark mudflat.
-Flashes of blue sparks flickered on and off somewhere there.
-Following the light that was too glaring to be from a lighthouse, yet too meek to be a fire...
-**Sinclair** (*Molar Boatworks*): …….
-There was a child firing sparks at the insides of a large weapon with his welding rod.
-**Sinclair:** Mm... Let's see...
-**Sinclair:** If the weld beads get too big here, the electronics will be affected, I've been told... B-better keep it to a minimum...
-Pzzzt, pzzzt.
-**Sinclair:** Phew... And then... what was I supposed to do next?
-Lifting his goggles, the child reads down the memo written on a small sheet of paper under the tiny lamp.
-That must be the circuit diagram his coworker drew for him.
-**Sinclair:** Right... Now let's get to connecting circuits...
-Tzzzt.
-This time, a thread of smoke quietly billowed instead of sparks.
-The child's brows were furrowed, perhaps disturbed by the acrid smoke created while soldering.
-**Sinclair:** Kaff... Phew, and now...
-A click is followed by a hum of electric power.
-The child earnestly hoped that his modification of the weapon was a success.
-Alas...
-Pbftt.
-**Sinclair:** Agh! Come on... why... There's no reason it shouldn't work...
-A small sigh filled the shop's still air.
-The silence felt doubly palpable thanks to the weapon turning off.
-**Sinclair:** It's okay... Let's, let's try again.
-With a desperate look on his face, the child began examining the circuit board, holding a pair of tweezers in his hand.
-At the same time, a growing feeling of anxiety ruffled the child's mind.
-Being the last of the group to return from the book, it was by sheer luck that he was discovered before he starved to death, he thought.
-Though he happened to start working at a boat shop, his skills and prowess as a Fixer weren't really needed here.
-When he tried to help out with hunting... the leader was doing it with far greater efficiency.
-And when he thought he'd lend a hand in mechanics... his colleague was much more capable than he was.
-The unease that he's too mediocre to make meaningful contributions in any field has been constantly haunting the child.
-**Sinclair:** ...Ah, this must be it!
-That's why the child is desperate.
-To upgrade his weapon, learning from his coworkers...
-And hunt trash crabs with greater efficiency using the improved weapon.
-**Sinclair:** ...There!
-That was the only way he could think of to be helpful.
-**Sinclair:** Great! I'll give it a test run on tomorrow's hunt...
-Things don't always go so swimmingly, however.
-**Sinclair:** Mmh... It's working, I guess, but it's not quite there...
-It looks like the modification didn't go as the child planned.
-With an uncertain look, the child laboriously slew trash crabs.
-**Sinclair:** Maybe the gear ratio in the part where the chains are attached was off... Alright, I'll ask about it when I get back.
-Still, the child doesn't give up.
-He'll keep at it until a better solution is found.
+Późna noc. Mielizna, na której nie pali się ani jedno światło.
+Gdzieś na niej co jakiś czas pojawiał się i znikał niebieski błysk.
+Jak na latarnię morską był zbyt jaskrawy, jak na pożar - zbyt łagodny. Gdyby pójść za tym światłem…
+**Sinclair** (*Molar Boatworks*): …
+Znalazłoby się dziecko, które rozbebeszyło wielką broń i raz po raz sypało iskrami spawania.
+**Sinclair:** Hmm… Zobaczmy…
+**Sinclair:** Mówili, że jak spoina wyjdzie tu za gruba, to wpłynie na elektronikę… W-więc jak najmniej…
+Bzzt, bzzt.
+**Sinclair:** Fuu… A potem… co mówili, że mam zrobić?
+Dziecko zsuwa nieco gogle i przy wątłym świetle małej lampki czyta, co zapisano na karteczce.
+To pewnie schemat obwodu, który rozpisał mu ktoś z pracy.
+**Sinclair:** Dobra… Teraz połączenie obwodu…
+Trzzzt.
+Tym razem zamiast błyskających iskier unosi się cicho smużka dymu.
+Dym z lutowania był chyba dość gryzący, bo dziecko mocno marszczyło brwi.
+**Sinclair:** Khe… Fuu, no to teraz…
+Kliknięcie i buczące drgania, jakby popłynął prąd.
+Dziecko z całego serca liczyło, że udało mu się przerobić broń jak należy.
+Ale…
+Pfff.
+**Sinclair:** Ach! Ach… czemu… Przecież nie ma powodu, żeby nie działało…
+Ciche westchnienie wypełniło pogrążony w ciszy warsztat.
+Przez zgasły silnik broni ta cisza wydawała się dwa razy cięższa.
+**Sinclair:** No dobrze… S-spróbujmy jeszcze raz.
+Dziecko z rozpaczliwą miną chwyciło pęsetę i zaczęło ostrożnie sprawdzać płytkę obwodu.
+A jednocześnie w jego sercu raz po raz budził się niepokój.
+Samo wróciło z ksiąg jako ostatnie i odnaleziono je przed śmiercią głodową tylko dzięki szczęściu.
+Jakoś tak wyszło, że zaczęło pracować w stoczni, ale umiejętności, które przydawały się w czasach Fiksera, nie były tu specjalnie potrzebne.
+Kiedy chciało pomóc przy polowaniu… jego przywódczyni walczyła o wiele skuteczniej.
+Kiedy chciało pomóc przy naprawach… ktoś inny z załogi miał o wiele zręczniejsze ręce.
+Niepokój - czy ktoś, kto nie nadaje się ani do tego, ani do tamtego, w ogóle na coś się przydaje - wciąż nie dawał dziecku spokoju.
+**Sinclair:** …Ach, to tutaj!
+Dlatego dziecko jest zdesperowane.
+Przerabiać swoją broń i przy tym uczyć się fachu od innych…
+I polować skuteczniej na śmieciokraby mocniejszą bronią.
+**Sinclair:** …Gotowe!
+Bo tylko w ten sposób może się na coś przydać.
+**Sinclair:** Świetnie! Teraz jak jutro wypróbuję to na polowaniu…
+Ale nie wszystko idzie tak łatwo.
+**Sinclair:** Hm… Niby działa, ale jakoś tak średnio…
+Broń najwyraźniej nie dała się przerobić tak, jak dziecko sobie wymyśliło.
+Z niezbyt zadowoloną miną dziecko z trudem cięło kolejne śmieciokraby.
+**Sinclair:** Może przełożenie tam, gdzie zaczepiony jest łańcuch, było złe… Dobra, jak wrócę, to zapytam.
+A jednak dziecko się nie poddaje.
+Będzie się tego trzymać do końca, byle znaleźć lepszą drogę.
 
 ## Dyrektor Południowej Sekcji 4 Stowarzyszenia Cinq: historia Sinclaira
 
@@ -408,7 +408,7 @@ Yet... one must never count their chickens before they hatch.
 **Sinclair:** W-wait a minute, this figure doesn't make sense.
 **Sinclair:** It has to be like twice this number—
 **Poludnitsa:** [Verifying balance.]
-**Sinclair:** …….
+**Sinclair:** …
 **Poludnitsa:** [Verification complete. The given shipping fee is correct.]
 Poludnitsa's calculations were right, despite the child's reservations.
 For humans, the urban geography of the City is so complicated to the point where measuring the real distance between two points is very difficult. For humans, that is.
@@ -666,7 +666,7 @@ Indeed, it seemed that they triggered every trap on their way up here.
 The flock of roosters standing by the door were practically torn to shreds, their skin and flesh cut to ribbons and hanging loose, their feathers broken and bloodied...
 ... But their bloodshot eyes only burned with mad ferocity.
 The pain and struggle only seemed to invigorate them, as their every move seemed to be practically vibrating with excitement.
-**Sinclair:** …….
+**Sinclair:** …
 **Soldier** (*???*): Those mad roosters can't be negotiated with, sir! You have to run!
 The soldiers moved to attack, but they were no match for the battle-high roosters.
 Even when they were somehow able to lodge a battle axe in their shoulders, their thrashing only grew wilder...
@@ -680,7 +680,7 @@ The survivors all ran to hide behind the honored guest of the house.
 **Honored Guest:** I thought the Family Hierarch war was over. Or am I a little behind on news?
 **Young Master of a House:** J-just protect us! Save us, and we will make it worth your while... Please...
 **Honored Guest:** Haah... looks like I'll be pulling some emergency contract fees tonight.
-**Sinclair:** …….
+**Sinclair:** …
 **Honored Guest:** Alright! Come get m—uh? Huh?!
 He confidently stepped forward... only to be flabbergasted.
 None of the roosters were going after him.
@@ -975,14 +975,14 @@ Ah yes, of course. *That* child would say...
 | 11004 | Szef Los Mariachis: historia Sinclaira | PL |
 | 11005 | Ten, który będzie dzierżył: historia Sinclaira | PL |
 | 11006 | Lobotomy E.G.O::Szkarłatny Talizman: historia Sinclaira | PL |
-| 11007 | Fikser Stoczni Trzonowca: historia Sinclaira | EN (fallback) |
+| 11007 | Fikser Stoczni Trzonowca: historia Sinclaira | PL |
 | 11008 | Dyrektor Południowej Sekcji 4 Stowarzyszenia Cinq: historia Sinclaira | EN (fallback) |
 | 11009 | Fikser Biura Jutrzenka: historia Sinclaira | EN (fallback) |
 | 11010 | P11010 | EN (fallback) |
-| 11011 | P11011 | EN (fallback) |
+| 11011 | P11011 | PL |
 | 11012 | P11012 | EN (fallback) |
 | 11013 | P11013 | EN (fallback) |
-| 11014 | P11014 | EN (fallback) |
+| 11014 | P11014 | PL |
 | 11015 | P11015 | EN (fallback) |
 | 11016 | P11016 | EN (fallback) |
 | 11017 | P11017 | EN (fallback) |

@@ -858,30 +858,30 @@ Na koniec tury przy 3 [Zgłębiona Wiedza] usuwa 1 negatywny efekt nałożony na
 
 #### Kwestie
 
-- **Pozyskanie Tożsamości:** Ciii...! Hej, zjedz to. Nie udawaj zdziwionego. Po prostu włóż to do buzi i żuj— nie trzeba mi dziękować, fuhu.
-- **Poranne powitanie:** Ughhh... Czy możemy wziąć przynajmniej dzień czy dwa wolnego od tych porannych sesji badawczych? Wciąż wstaję...
-- **Popołudniowe powitanie:** Chyba odpuszczę lunch dziś. Co? „Iż żyję i oddycham…”? To dlatego, że uhh... Cóż, podjadałam odrobinę... aż za dużo w bibliotece Stowarzyszenia.
-- **Wieczorne powitanie:** Idziesz też na nocne studia? Whew... Jakby wszyscy przybili swoje zadek do miejsc. Czekaj, czy oni faktycznie—?!
-- **Rozmowa 1:** Nie mam nic przeciwko dzieleniu, ale trzymajmy to poza oczami głównej bibliotekarki, okej? Jeśli złapią mnie znów na podjadaniu, sądzę, że nie skończy się to tygodniowym zakazem biblioteki.
-- **Rozmowa 2:** Klucz do skradankowego podjadania...? Wszystko w oczach. Zrób najmartwsze, najbardziej oderwane od świata oczy, jakie się da. Jakby twój mózg był przeciążony tak wielką wiedzą… gdy to tylko twoja twarz jest przeciążona ciastem.
-- **Rozmowa 3:** Mówią, że nic nie jest tak pociągające jak nowa wiedza... Ale czyż te świeżo ugotowane przysmaki... nie są mniej więcej tak pociągające?
-- **Rozmowa po synchronizacji 1:** Skąd we mnie tyle siły? Wzdycham, jak to nie wiesz czegoś tak podstawowego? Słuchaj... 'Wiedza to potęga'.
-- **Rozmowa po synchronizacji 2:** Nasze Stowarzyszenie ma dwie wielkie dywizje: Klucze i Pięści. Której jestem ja? Fuhu, nie poznajesz? Zbiję tym pięściami trochę oświecenia w tych pałach.
-- **Bezczynność:** Nom... Tak? Nie, pani. Właśnie studiowałam.
-- **Synchronizacja:** Jak to szło jeszcze raz? Z wiedzą jako moim kluczem... Będę dalej poświęcać się otwieraniu drzwi.
-- **Wybór do składu:** Hę? Ja?
-- **Wejście na etap:** Żadna wiedza nie jest zdobywana bez bólu... albo co tam, bla bla...
-- **Wybór w walce:** Ooh? Pora podjadania?!
-- **Rozpoczęcie ataku:** Niech prawdy będą im oczywiste same z siebie.
-- **Przełamanie wroga:** Ignoranci...
-- **Przełamanie:** Ah!
-- **Pokonanie wroga:** Weźcie klapsa.
-- **Własna śmierć:** Powinnam była studiować... jak moi starsi zawsze mi kazali...
-- **Udana próba:** Ohh! Znam to!
-- **Nieudana próba:** Agh... Ale jestem pewna, że czytałam o tym przedtem?!
-- **Zwycięstwo:** Jedyną otchłanią jest otchłań niewiedzy, i... I uh... psiakrew. Jak to szło jeszcze raz?
-- **Zwycięstwo EX CLEAR:** Whew, czyli nie zjadam się z tyłu w studiach, tak? No jasne.
-- **Porażka:** Ugh, może jem aż za dużo... Czuję się ospała, także... Zdaje się, powinnałam studiować ambitniej...
+- **Pozyskanie Tożsamości:** Ciii…! Jedz. Tylko się nie zdradź. I po prostu przeżuwaj. Nie dziękuj. Hi, hi.
+- **Poranne powitanie:** Uuu… Zbierać ludzi od rana na badania… Nie mogliby choć raz czy dwa odpuścić? I tak nic nie wchodzi do głowy.
+- **Popołudniowe powitanie:** Chyba mogę dziś odpuścić obiad. Co mi się stało? Eee… no bo w bibliotece Stowarzyszenia… za dużo podjadałam.
+- **Wieczorne powitanie:** Ty też na wieczornej nauce? Uff… Jak inni mogą tak siedzieć, jakby ich przybito do krzeseł? Zaraz, może naprawdę ich przybili?!
+- **Rozmowa 1:** Dzielić się to fajna sprawa, tylko żeby nas nie przyłapała pani bibliotekarka od nadzoru… dobra? Jak znowu wpadnę, to się nie skończy na tygodniowym zakazie wstępu do biblioteki.
+- **Rozmowa 2:** Jak jeść po kryjomu… Najważniejsze jest spojrzenie. Trzeba mieć oczy bardziej puste niż ktokolwiek. Jakby człowiek wpychał sobie do głowy wiedzę, aż go skurcz złapał. A tak naprawdę wpycha bułkę.
+- **Rozmowa 3:** Podobno nic nie jest tak kuszące jak nowa wiedza… ale te lśniące… smakołyki… też strasznie kuszą, nie?
+- **Rozmowa po synchronizacji 1:** Jak można być taką silną? Ech, nie znasz nawet tak prostego powiedzenia, to i obrywasz. Słuchaj uważnie… “Wiedza to potęga.”
+- **Rozmowa po synchronizacji 2:** Nasze Stowarzyszenie dzieli się z grubsza na frakcję Klucza i frakcję Walki. A ja? Hi, hi. Nie widać na pierwszy rzut oka? Pięścią uczę ciemnotę rozumu.
+- **Bezczynność:** Mniam… Słucham? Nie, pani bibliotekarko. Uczyłam się.
+- **Synchronizacja:** Jak to szło… A! Wiedza jest moim kluczem… więc będę pilnie dążyć, by otworzyć drzwi.
+- **Wybór do składu:** O, ja?
+- **Wejście na etap:** Że niby nie ma wiedzy bez bólu czy jakoś tak…
+- **Wybór w walce:** Co? Przekąska?!
+- **Rozpoczęcie ataku:** Daj, że poznasz to sama.
+- **Przełamanie wroga:** Bo niewiedza…
+- **Przełamanie:** Och!
+- **Pokonanie wroga:** Tak to właśnie jest.
+- **Własna śmierć:** Trzeba było… jak mówili starsi… więcej się uczyć…
+- **Udana próba:** Ach, to akurat wiedziałam!
+- **Nieudana próba:** Ach… gdzie ja to czytałam?
+- **Zwycięstwo:** Nie ma ciemności prócz niewiedzy. …Ach, jak to szło dalej…?!
+- **Zwycięstwo EX CLEAR:** Uff, czyli jednak nauki mi nie brakowało. Nie? Super.
+- **Porażka:** Za dużo tylko jadłam… I coś jestem ociężała… Chyba jednak muszę się trochę więcej pouczyć…
 
 ### 000 Dyrektor Południowej Sekcji 4 Stowarzyszenia Liu — Rodion
 

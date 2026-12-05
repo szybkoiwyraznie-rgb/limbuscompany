@@ -844,30 +844,30 @@ Przy trafieniu awersem przy 10+ Licznika Drżenia, efekty monet nakładają o 1 
 
 #### Kwestie
 
-- **Pozyskanie Tożsamości:** Mm... Przybyłeś, by naprawić swoją łódź? Zaopiekujemy się nią dobrze.
-- **Poranne powitanie:** Warsztat nie jest jeszcze otwarty... Oh, przyniosę ci krzesło, byś mógł siedzieć i odpoczywać, kiedy czekasz.
-- **Popołudniowe powitanie:** Mmgh... Chcę na raz zjeść coś innego... Zrobiliśmy wszelakie dania z tych śmietnikowych krabów— na parze, duszone, pieczone, w zupie, nazywaj jak chcesz... ale żadne z nich nigdy nie smakuje dobrze!
-- **Wieczorne powitanie:** Ah! Czy błysk z pręta spawalniczego zaszkodził twoim oczom? Wybacz za to... Jest robota do zrobienia nawet po zamknięciu warsztatu.
-- **Rozmowa 1:** Kiedy po raz pierwszy się obudziłem i zastałem siebie tu, nie miałem pojęcia, co począć z czegokolwiek... Prawie zagłodziłem się na śmierć, błądząc.
-- **Rozmowa 2:** Nie jestem aż tak obity w obsługę maszyn... ale muszę ciężko ćwiczyć, jeśli chcę wrócić tam, gdzie kiedyś mieszkałem. I kto wie, to doświadczenie może być całkiem poręczne w przyszłości.
-- **Rozmowa 3:** Przywykłem już do tego, ale Singularity U Corp. zawsze była dla mnie tak fascynująca... Przyczepianie części tą rzeczą zlepia je razem, jakby były tak zrobione od początku.
-- **Rozmowa po synchronizacji 1:** Ta broń także, była zrobiona z mechanicznej wiedzy i umiejętności spawania, których nauczyłem się tu. Nie wygląda zbyt wyszukanie, ale... Nieźle, prawda?
-- **Rozmowa po synchronizacji 2:** Mogliśmy dojść tak daleko dzięki całej pomocy od ludzi z innych łodziowych warsztatów tu. ...Oni już nie istnieją, jednak.
-- **Bezczynność:** Hmm... Powinienem przeczytać więcej książek o konserwacji w międzyczasie.
-- **Synchronizacja:** Ulepszenie istotnie poprawiło moc... ale jakoś czuje się zbędne, jeśli wszystko, co z nią robię, to łapanie jeszcze więcej krabów.
-- **Wybór do składu:** Koła zębate są w ruchu.
-- **Wejście na etap:** Häää? Co jest nie tak z mocą wyjściową...?
-- **Wybór w walce:** Potrzebujesz czegoś naprawić?
-- **Rozpoczęcie ataku:** Stabilizuję moc... Już!
-- **Przełamanie wroga:** Dobra robota...!
+- **Pozyskanie Tożsamości:** Hm… Przyszedł pan oddać łódź do naprawy? Bardzo proszę.
+- **Poranne powitanie:** Jeszcze nie otworzyliśmy… Ach, ale przyniosę panu krzesło, proszę usiąść i odpocząć.
+- **Popołudniowe powitanie:** Uuu… Chciałbym już zjeść na obiad coś innego… Z tych cuchnących rybą śmieciokrabów robiłem już wszystko: na parze, w zupie, z grilla, krem… i jak by nie przyrządzić, są niesmaczne!
+- **Wieczorne powitanie:** Ach! Oślepiły pana iskry ze spawania? Przepraszam… Nawet po zamknięciu warsztatu muszę w wolnych chwilach pracować.
+- **Rozmowa 1:** Kiedy pierwszy raz się tu obudziłem, naprawdę nic nie rozumiałem… Tułałem się bez celu i omal nie umarłem z głodu.
+- **Rozmowa 2:** Nie bardzo umiem się obchodzić z maszynami… ale muszę ćwiczyć, choćby po to, żeby wrócić tam, gdzie mieszkałem. Kto wie, może to doświadczenie przyda mi się, kiedy już wrócę.
+- **Rozmowa 3:** Teraz używam jej na co dzień, ale ta Osobliwość U Corp. zdumiała mnie od pierwszej chwili… Jak się coś nią połączy, części trzymają się tak, jakby od początku były jednym ciałem.
+- **Rozmowa po synchronizacji 1:** Tę broń też sam przerobiłem i naprawiłem, dokładając części, dzięki temu, czego się tu nauczyłem o spawaniu i maszynach. Wygląda trochę tandetnie… ale nieźle, prawda?
+- **Rozmowa po synchronizacji 2:** Doszliśmy aż tutaj dzięki ludziom z innych stoczni w okolicy. …Choć już ich nie ma.
+- **Bezczynność:** Hm… Poczytam w międzyczasie książkę o naprawach.
+- **Synchronizacja:** Po przeróbce moc się poprawiła… ale skoro dalej tylko łapię kraby, chyba niepotrzebnie się trudziłem.
+- **Wybór do składu:** Sprzęt uruchomiony.
+- **Wejście na etap:** Eee? Co się dzieje z mocą…?
+- **Wybór w walce:** W sprawie naprawy?
+- **Rozpoczęcie ataku:** Stabilizacja mocy… gotowe!
+- **Przełamanie wroga:** Dobrze działa…!
 - **Przełamanie:** Ugh…
-- **Pokonanie wroga:** Uff, tamten załatwiony.
-- **Własna śmierć:** Nie... Oni... czekają... na mnie.
-- **Udana próba:** To była właściwa odpowiedź!
-- **Nieudana próba:** To... nie było dokładnie to.
-- **Zwycięstwo:** Powinienem wrócić i zająć się pozostałą robotą.
-- **Zwycięstwo EX CLEAR:** To było czyste, prawda? Jestem całkiem dumny z tego, jeśli mogę tak rzec. Huh, moja broń się... Wha, co z nią nie tak?
-- **Porażka:** Nooo... Nie myślałem, że pójdzie w ten sposób... Czego mi brakowało...
+- **Pokonanie wroga:** Uff, załatwione.
+- **Własna śmierć:** Ach… wszyscy… będą czekać…
+- **Udana próba:** To była dobra odpowiedź!
+- **Nieudana próba:** Ach… nie o to chodziło.
+- **Zwycięstwo:** Teraz wracam dokończyć zaległą robotę.
+- **Zwycięstwo EX CLEAR:** Czysto poszło, prawda? Aż sam jestem z siebie dumny. Eee, ale broń… C-co się z nią dzieje?
+- **Porażka:** Nie… nie myślałem, że tak będzie… Czegoś zabrakło?
 
 ### 000 Dyrektor Południowej Sekcji 4 Stowarzyszenia Cinq — Sinclair
 

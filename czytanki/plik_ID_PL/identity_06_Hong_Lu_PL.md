@@ -709,30 +709,30 @@ Sojusznik z najniższą Szybkością zyskuje 2 Pośpiechu w następnej turze, je
 
 #### Kwestie
 
-- **Pozyskanie Tożsamości:** Tamte pociągi WARP bywają raczej ciasne, nie uważasz?
-- **Poranne powitanie:** Nie mam większych kłopotów ze wstaniem rano... Ale robienie tej samej pracy dzień w dzień szybko się zestarzało.
-- **Popołudniowe powitanie:** Mmm~ Dziś ładna pogoda! Sklep, który odwiedziłem, serwuje też świetne napoje. ... Muszę jednak wrócić do środka i przygotować się do sprzątania kolejnych pociągów.
-- **Wieczorne powitanie:** Wiesz, czasem gubię rachubę czasu, pracując późno w noc dla tamtych nocnych pociągów. Perony pociągów zawsze tak jasno oświetlone i takie tam.
-- **Rozmowa 1:** Babka kazała mi tu pracować, ale robiąc te same rzeczy w kółko, bywa odrobinę nudno~
-- **Rozmowa 2:** Zastanawiam się, czy kiedykolwiek dostaniemy spółkowe wycieczki? Jesteśmy agentami od sprzątania pociągów, więc byłoby to całkiem stosowne. Oh, nie żebym chciał jechać pociągami WARP, rzecz jasna~
-- **Rozmowa 3:** Aw~ Wszyscy robią się coraz cichsi. Ich twarze też wyglądają ponuro... Ciekawe, czy krąży grypa?
-- **Rozmowa po synchronizacji 1:** Uff... Wszyscy znowu w kawałkach. Podobno był raz taki czas, kiedy pasażerowie modlili się na swoich miejscach, wszyscy mili i potulni. Ależ łatwa to musiała być robota!
-- **Rozmowa po synchronizacji 2:** Czy sprzątanie pociągów jest trudne? No... bywa, kiedy chodzi o sprzątanie osobliwszych pasażerów. Oh, chodziło ci o psychikę? Hm... Nie, to po prostu praca, prawda? Nie rozmyślam o tym aż tak.
-- **Bezczynność:** Mm, sprawdzę listy od mojej rodziny, jeśli nie przeszkadza ci to~
-- **Synchronizacja:** Oh, czy to nowa lekcja? Mam nadzieję, że tym razem o czymś nowym~
-- **Wybór do składu:** Jestem całkiem gotowy do sprzątania~
-- **Wejście na etap:** Czas zacząć sprzątać.
-- **Wybór w walce:** Ojej~ Nie wypada wchodzić, kiedy sprzątamy.
-- **Rozpoczęcie ataku:** Zajmuję się problematycznymi pasażerami.
-- **Przełamanie wroga:** Zachowaj spokój i leż, no~
-- **Przełamanie:** Au!
-- **Pokonanie wroga:** Dobrze, zanieśmy ich kończyny i torsy tutaj~
-- **Własna śmierć:** Ah... To miało być... proste sprzątanie...?
-- **Udana próba:** Hmhmm. To było proste.
-- **Nieudana próba:** Dziwne... Podręczniki uczyły mnie robić to w ten sposób.
-- **Zwycięstwo:** Dobrze, skoro to za nami, powinienem zajrzeć do kawiarni na krótką przerwę.
-- **Zwycięstwo EX CLEAR:** Ohh~ Dzisiejszą robotę skończyliśmy o wiele szybciej niż zwykle, nie? Może jesteś stworzony na agenta oczyszczania~
-- **Porażka:** Pasażerowie byli tym razem odrobinę za hałaśliwi...
+- **Pozyskanie Tożsamości:** Ten pociąg Warp jest ciaśniejszy, niż myślałem, prawda?
+- **Poranne powitanie:** Wstawanie rano to dla mnie żaden kłopot… ale na myśl, że znów trzeba robić to samo, robi się trochę nudno.
+- **Popołudniowe powitanie:** Mmm~ Na dworze piękna pogoda! Napoje w tym lokalu też są pyszne. …Choć ja muszę wracać szykować się do sprzątania pociągu.
+- **Wieczorne powitanie:** Nocnych pociągów też jest sporo, więc czasem przy pracy człowiek nawet nie wie, że już noc. Na peronie zawsze jest jasno.
+- **Rozmowa 1:** Przyszedłem tu, bo babcia kazała mi tu pracować, ale wciąż ta sama robota trochę już nuży~
+- **Rozmowa 2:** Hmm~ Ciekawe, czy nie wyślą nas na jakąś wycieczkę? W końcu jesteśmy agentami od pociągów. Ach! Nie żebym chciał jechać pociągiem Warp~
+- **Rozmowa 3:** Ach~ Czemu wszyscy coraz mniej mówią? I miny mają bardziej stężałe niż na początku… Może się przeziębili?
+- **Rozmowa po synchronizacji 1:** Ojej… Znowu pełno kawałków. Podobno jak się miało szczęście~ to pasażerowie bez żadnych kłótni siedzieli na miejscach i tylko się modlili. To musiało być naprawdę łatwe.
+- **Rozmowa po synchronizacji 2:** Czy porządkowanie pociągów jest ciężkie? No… czasem z dziwnymi pasażerami jest trochę zachodu. Ach, psychicznie? Hm… To po prostu praca. Nie myślę o tym za wiele.
+- **Bezczynność:** Mmm~ Przejrzę na chwilę listy z domu~
+- **Synchronizacja:** Ach~ Nowe szkolenie? Hm, przydałoby się coś, czego jeszcze nie robiłem~
+- **Wybór do składu:** Gotowy do sprzątania~
+- **Wejście na etap:** Rozpoczynam porządkowanie.
+- **Wybór w walce:** Och~ Nie wolno tu wchodzić w trakcie pracy.
+- **Rozpoczęcie ataku:** Porządkuję nietypowych pasażerów.
+- **Przełamanie wroga:** No już, spokojnie~
+- **Przełamanie:** Auć!
+- **Pokonanie wroga:** No, tę osobę zbieramy tutaj~
+- **Własna śmierć:** Ach… To miało być… proste… porządkowanie…?
+- **Udana próba:** Hm, hm. Proste.
+- **Nieudana próba:** Eee… W instrukcji tak kazali.
+- **Zwycięstwo:** No, skończone. Skoczę na chwilę do kawiarni.
+- **Zwycięstwo EX CLEAR:** Och~ Dziś chyba poszło dużo szybciej niż zwykle? Może ma pan talent do sprzątania~
+- **Porażka:** Tym razem pasażerowie trochę za bardzo szaleli…
 
 ### 00 Fikser Biura Hak — Hong Lu
 
@@ -836,30 +836,30 @@ Gdy 1 Sojusznik z najwyższą Szybkością pokonuje wroga z Krwawieniem, zyskuje
 
 #### Kwestie
 
-- **Pozyskanie Tożsamości:** Wow~ W tym Biurze można po prostu zabijać ludzi na lewo i prawo i dostawać za to pochwały?
-- **Poranne powitanie:** Minęło sporo czasu, odkąd zjadłem śniadanie nie dygocząc z zimna~ Przywykłem jeść na ulicach.
-- **Popołudniowe powitanie:** My, my~ Chyba nabawiłem się skurczy mięśni, rozrywając wczoraj tak wiele ludzi~ Powinienem naprawdę przestać dawać się porywać cudzemu ekscytowaniu.
-- **Wieczorne powitanie:** Uwielbiam te ciemne pory dnia. Nie tylko sprzyja to mojemu fachu, ale też zabawnie jest niepokoić ludzi w cieniach~ To najbardziej rozrywkowa pora dnia, prócz Nocy na Zaułkach.
-- **Rozmowa 1:** Cóż za miły gość nasz reprezentant, zbierający ludzi z zabójczych Syndykatów jak nasz. Nigdy nie wyobrażałem sobie, że ludzie tacy jak my będą pracować jako Fikserzy!
-- **Rozmowa 2:** Biuro Haka... Hm. Nie wiem, jak długo będę tu pracował. To jeszcze długa droga... Ale wiesz, jakie bywają Biura. Tak łatwo, jak się je zakłada, równie łatwo się zamykają bez ostrzeżenia.
-- **Rozmowa 3:** Nie sądzę, by nazwa naszego Biura była jakoś specjalnie pamiętliwa. Nawet kiedy się przedstawiam, rzadko zdaje się kojarzyć ludziom...?
-- **Rozmowa po synchronizacji 1:** Hm, hm. Nie mów tak cicho. To odrobinę... irytujące. Nie sprawiajmy, by twoja śmierć była jeszcze boleśniejsza, hm?
-- **Rozmowa po synchronizacji 2:** Ten bioniczny sprzęt z tamtego Warsztatu jest naprawdę poręczny. Podobno łatwiejszy do założenia niż inne. I poruszają się właśnie jak moje własne kończyny. Rozrywanie, darcie, zdobienie... Ma mnóstwo zastosowań~
-- **Bezczynność:** Mm~ Znów przestój. Czy naprawdę mają dla nas tak mało pracy?
-- **Synchronizacja:** Zgadzam się, zrobiłem kawał dobrej roboty~ Przynieś mi tylko trochę więcej, a pokażę ci, na mnie naprawdę stać. Zrobisz to, prawda?
-- **Wybór do składu:** Mamy kontrakt?
-- **Wejście na etap:** Ileż dziś mam podrzeć i rozedrzeć?
-- **Wybór w walce:** Ah, nie wypadało ich tak powiesić?
-- **Rozpoczęcie ataku:** Chodź... tu!
-- **Przełamanie wroga:** Hmm~ Nie ma sensu przeciągać.
-- **Przełamanie:** Ojej...
-- **Pokonanie wroga:** Skończmy z tym, dobrze?
-- **Własna śmierć:** Oh... oni... przewidywali moje ruchy...
-- **Udana próba:** Hm, to było łatwe. Ja się wybieram pierwszy!
-- **Nieudana próba:** Daj mi coś, w czym jestem dobry. Nie coś takiego.
-- **Zwycięstwo:** Nie bawiło mnie to. Nie wytrzymali dla mnie dostatecznie długo.
-- **Zwycięstwo EX CLEAR:** Haah~ Chyba w końcu zaczynam prostować swoje życie! Powinienem dalej odkładać pieniądze i kupić sobie lepszy sprzęt.
-- **Porażka:** Co...? Fikserom nie wolno po prostu zabijać ludzi...? Więc okłamali mnie...
+- **Pozyskanie Tożsamości:** Ojej~ W tym biurze można sobie zabijać ludzi i jeszcze dostać pochwałę?
+- **Poranne powitanie:** Dawno nie jadłem śniadania w cieple~ Zawsze tylko na bruku.
+- **Popołudniowe powitanie:** No proszę~ Wczoraj rozszarpałem tyle ludzi, że mam zakwasy~ Muszę oduczyć się tego, że jak ktoś szaleje, to i mnie ponosi.
+- **Wieczorne powitanie:** Uwielbiam, kiedy zachodzi słońce. Dobrze się pracuje~ i fajnie jest kogoś nastraszyć w ciemnym kącie. Poza Nocą w Zaułkach to najzabawniejsza pora w Zaułkach.
+- **Rozmowa 1:** Nasz szef to naprawdę dobry człowiek. Przygarnął takich jak my, z Syndykatu morderców. Kto by pomyślał, że będziemy pracować jako Fikserzy?
+- **Rozmowa 2:** Biuro Hak… Hm, może długo tu nie zabawię. Do celu jeszcze daleka droga. Mówią, że biura wyrastają jak grzyby po deszczu i równie często nagle się zamykają, prawda?
+- **Rozmowa 3:** Nazwa biura chyba nie zapada w pamięć. Nawet jak się przedstawiam, ludzie jej nie pamiętają.
+- **Rozmowa po synchronizacji 1:** Hm, hm. Proszę nie mówić tak przymilnie. To mnie trochę drażni. Jeszcze zabiję pana bardziej boleśnie, prawda?
+- **Rozmowa po synchronizacji 2:** Ten biologiczny sprzęt z tamtego warsztatu… jest naprawdę wygodny. Podobno łatwiej go zamontować niż inne bronie biologiczne. Rusza się zupełnie jak moje ręce i nogi. Do siekania, szarpania i dekorowania - same zalety~
+- **Bezczynność:** Mmm~ Znowu nikt nie woła. Aż tak mało roboty?
+- **Synchronizacja:** No, dobrze się spisałem~ Jakby pan przyniósł trochę więcej roboty, mógłbym się bardziej wykazać. Przyniesie pan, prawda?
+- **Wybór do składu:** Przyszło zlecenie?
+- **Wejście na etap:** Ile dziś rozszarpię?
+- **Wybór w walce:** Ach, czy nie tak się ich wiesza, żeby było ładnie widać?
+- **Rozpoczęcie ataku:** Chodź… tu!
+- **Przełamanie wroga:** Mmm~ Nie ma co przeciągać.
+- **Przełamanie:** Oho…
+- **Pokonanie wroga:** Szybko z nimi skończmy i chodźmy, dobrze?
+- **Własna śmierć:** Eee… przejrzeli… moje ruchy…?
+- **Udana próba:** Hm, łatwizna. Idę pierwszy!
+- **Nieudana próba:** Nie takie rzeczy, tylko to, co mi wychodzi.
+- **Zwycięstwo:** Nudy, nie byli jacyś silni…
+- **Zwycięstwo EX CLEAR:** Haa~ Wreszcie mogę wyciągnąć nogi! Będę tak zbierał pieniądze i zamontuję sobie lepszy sprzęt.
+- **Porażka:** Co…? Fikserowi wręcz trudniej zabijać ludzi…? Oszukali mnie…
 
 ### 000 Południowa Sekcja 4 Stowarzyszenia Dieci — Hong Lu
 

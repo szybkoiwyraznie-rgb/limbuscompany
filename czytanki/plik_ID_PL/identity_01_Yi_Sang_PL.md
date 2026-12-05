@@ -600,30 +600,30 @@ Przy wywołaniu Wybuchu Drżenia na wrogu nakłada 1 [Spadek Poziomu Obrony] za 
 
 #### Kwestie
 
-- **Pozyskanie Tożsamości:** Niestety, zdaje się, że musimy włączyć się w tę sprawę.
-- **Poranne powitanie:** A zatem jest ranek jak każdy inny, jego rytm niezmienny od zawsze. Jeśli masz sprawę dotyczącą kontraktu, proszę, poczuj się u nas swobodnie w naszym biurze.
-- **Popołudniowe powitanie:** Hmm… Połowa dnia jeszcze pozostała. Jak ci idzie?
-- **Wieczorne powitanie:** Choć mogę wydawać się godny politowania, pracując tak późno w noc… nie jest to całkiem niepożądane, bo znaczy, że jest praca do zrobienia. Wiele biur w tym mieście potrafi czekać dniami, nie ujrzawszy ani jednego porządnego kontraktu.
-- **Rozmowa 1:** By przyjąć zlecenie, musimy najpierw spisać i podpisać urzędowy kontrakt. Cóż… nie ma potrzeby, by się krępować. To jedynie prosty układ między dwiema stronami.
-- **Rozmowa 2:** Siostra jest… zajęta w tej chwili jakąś sprawą na zewnątrz. Jeśli masz jej coś przekazać, możesz powiedzieć to mnie. …Prosić o jej dane kontaktowe… może być nierozsądne. Mogę z całą pewnością rzec, że nie jest ona w stanie odpowiednim do prowadzenia dialogu.
-- **Rozmowa 3:** Pytasz o tę broń? Rzeczywiście, to rękodzieło jakiegoś warsztatu. Modyfikacje…? Hmm, po co miałaby być potrzebna modyfikacja? Ja również nie widzę siebie grzebiącym w jej konstrukcji.
-- **Rozmowa po synchronizacji 1:** Kontrakty od Stowarzyszeń i kontrakty od Skrzydeł niosą zupełnie różne poziomy znaczenia. Zostać skontraktowanym przez Skrzydło to mieć nasze kompetencje uznane. Tym samym kontrakt od R Corp. jest także… rzeczą nadzwyczaj doniosłą.
-- **Rozmowa po synchronizacji 2:** Choć żywię pewne wątpliwości… rozumiem też, że może to być nadzwyczajna sposobność. Żywię nadzieję, że zdołamy zrealizować ten kontrakt, o ile okażę się wystarczającym wsparciem dla Siostry.
-- **Bezczynność:** Wykorzystam ten przestój, by skatalogować nasze dokumenty. Wypada nie gnuśnieć… w takich czasach.
-- **Synchronizacja:** Hm. To niemałe zobowiązanie. Postaram się jak najlepiej sprostać twoim oczekiwaniom.
-- **Wybór do składu:** Wyjazd, mówisz? Pozwól, że towarzyszyć ci będę.
-- **Wejście na etap:** Niech to będzie dla nas wszystkich pozytywne doświadczenie.
-- **Wybór w walce:** Sytuacja jest dotąd dość… idealna.
-- **Rozpoczęcie ataku:** Zachowaj spokój.
-- **Przełamanie wroga:** To sposobność.
+- **Pozyskanie Tożsamości:** Koniec końców to my musimy się tym zająć, zda się.
+- **Poranne powitanie:** Ranek najzwyklejszy z możliwych, jak co dzień. Jeśli to w sprawie zlecenia, proszę przejść w głąb biura.
+- **Popołudniowe powitanie:** Hm… Połowa dnia za nami. Czy u pana wszystko dobrze?
+- **Wieczorne powitanie:** Praca do późnej nocy może się wydawać niedolą… lecz znaczy też, że jest co robić, więc nie jest to samo zło. W Mieście pełno biur, które nie mają ani jednego zlecenia.
+- **Rozmowa 1:** Kto chce, byśmy przyjęli zlecenie, musi oficjalnie spisać z nami umowę. Cóż… to tylko wielkie słowo; w istocie to po prostu wzajemna obietnica.
+- **Rozmowa 2:** Szefowa… wyszła w teren. Jeśli ma pan coś do przekazania, przekażę w jej imieniu. …Prosić o kontakt nie byłoby chyba stosowne. Z pewnością nie jest w stanie prowadzić rozmów.
+- **Rozmowa 3:** Pyta pan o tę broń? Rzecz jasna, to wyrób warsztatowy. Przeróbki…? Hm, czyż są potrzebne? Nie sądzę, bym kiedykolwiek się do nich zabrał.
+- **Rozmowa po synchronizacji 1:** Zlecenie od Stowarzyszenia i zlecenie od Skrzydła mają zupełnie inną wagę. Jeśli Skrzydło powierza sprawę zwykłemu biuru, znaczy to, że zdobyło ono uznanie. Zlecenie od R Corp. jest w tym sensie bardzo ciężkim… zleceniem.
+- **Rozmowa po synchronizacji 2:** Nie przeczę, że po części mnie to niepokoi… lecz wiem aż nadto dobrze, że to ogromna szansa. Wierzę, że jeśli tylko będę dobrze wspierał szefową, poradzimy sobie.
+- **Bezczynność:** Wolny czas lepiej poświęcić na porządkowanie dokumentów. Właśnie w takich chwilach… nie wolno się rozleniwiać.
+- **Synchronizacja:** Hm. Obdarzono mnie wielkim zaufaniem. Postaram się sprostać oczekiwaniom.
+- **Wybór do składu:** Ruszamy? Pójdę za panem.
+- **Wejście na etap:** Niechaj to będzie dobre doświadczenie.
+- **Wybór w walce:** Jak dotąd bez zakłóceń. Tyle.
+- **Rozpoczęcie ataku:** Spokojnie.
+- **Przełamanie wroga:** Oto okazja.
 - **Przełamanie:** Kh…
-- **Pokonanie wroga:** Nie było się czym martwić.
-- **Własna śmierć:** …Tyleż i oczekiwałem po sobie.
-- **Udana próba:** Zdaje się, że moja gra przyniosła owoc.
-- **Nieudana próba:** …Źle oszacowałem ryzyka tej gry.
-- **Zwycięstwo:** …Kontrakt zrealizowany. Zbierzmy się, nim dalsze kłopoty nas znajdą.
-- **Zwycięstwo EX CLEAR:** Zakładając, że pozostaniemy stali, kontrakt takiego kalibru nie powinien stanowić dla nas trudności.
-- **Porażka:** Nafabrykowałem zbyt wiele błędów… Przepraszam. Nie pomogłem ci w niczym.
+- **Pokonanie wroga:** Nic trudnego.
+- **Własna śmierć:** …A więc jednak nie podołam.
+- **Udana próba:** Ryzykowne zagranie, lecz się udało.
+- **Nieudana próba:** …Zbyt ryzykowne zagranie, zda się.
+- **Zwycięstwo:** …Zlecenie wykonane. Opuśćmy to miejsce, zanim sprawy się skomplikują.
+- **Zwycięstwo EX CLEAR:** Jeśli tylko zachowa się spokój, takie zlecenie da się wykonać bez zarzutu.
+- **Porażka:** Za dużo błędów… Nie byłem pomocny. Przepraszam.
 
 ### 000 Agent porządkowy 3. poziomu W Corp. — Yi Sang
 
@@ -742,30 +742,30 @@ Moneta 3: [Przy Zabiciu] Zyskuje 5 Bariery Ładunku
 
 #### Kwestie
 
-- **Pozyskanie Tożsamości:** Wolę, by nie przeszkadzano mi podczas porannego dojazdu… Czego chcesz?
-- **Poranne powitanie:** Niewielka to fortuna, że zdołałem o tej porze dnia zapewnić sobie miejsce w drodze do pracy. Może… dziś… wolno mi będzie na chwilę… drzemnąć…
-- **Popołudniowe powitanie:** Ten dzień jest już w połowie… A jednak po dwóch dalszych połówkach dnia wrócę na to samo miejsce, by czynić to samo, niezmienne dzieło. Nie widzę drogi wyzwolenia z tego cyklicznego jarzma.
-- **Wieczorne powitanie:** Gdy miesiąc kończy się księżycową, ciemną nocą, wszystko ginie w mroku i nic przed mną nie jaśnieje. Takie godziny lubię. Myśli znikają w otchłani… gdy świadomość zagarnia sen.
-- **Rozmowa 1:** Nie myślę o niczym szczególnym. Może trafniej rzec: staram się o niczym nie myśleć. Możliwe, że przywłaszczy sobie nieco spokojniejszą noc… gdybym odpłynął w tym stanie.
-- **Rozmowa 2:** Jest ironicznym humorem brać pociąg, by wysprzątać inny pociąg tak… osobliwej natury, nieprawdaż?
-- **Rozmowa 3:** Powierzono mi ostatnio zadanie szkolenia naszych nowych wspólników. Jest to całkiem przyjemne. O wiele bardziej niż sprzątanie pociągów. Może mam talent do nauczania. Albo przynajmniej zainteresowanie.
-- **Rozmowa po synchronizacji 1:** Przy pracy tej natury nie myślę o niczym szczególnym. Może trafniej rzec— Ach, te słowa padły już niegdyś. Proszę zrozumieć. Pragnę po prostu zebrać się, zanim zostanę złamany.
-- **Rozmowa po synchronizacji 2:** Moja wspólniczka, której powierzono to samo zadanie kształcenia nowych rekrutów, ma do takiej pracy wstręt. Wolałbym, by przejęła moją część… tamtej pracy. Lecz mało wiary pokładam w tym, że spółka na taką zmianę pozwoli.
-- **Bezczynność:** Haah… Kiedy ten cykl zostanie przerwany?
-- **Synchronizacja:** Sugestyjne, że jestem dość zdolny? …Bardzo dobrze. …Doceniłbym, gdybyś odnotował także moje zdolności nauczycielskie.
-- **Wybór do składu:** W drodze do pracy.
-- **Wejście na etap:** Rozpoczynam sprzątanie.
-- **Wybór w walce:** Czy jest coś jeszcze?
+- **Pozyskanie Tożsamości:** Wolałbym, by w drodze do pracy mnie nie zaczepiano… O co chodzi?
+- **Poranne powitanie:** Móc o tej porze jechać na siedząco to niemałe szczęście. Może… się… zdrzemnę…
+- **Popołudniowe powitanie:** Minęła już połowa… lecz gdy dwa razy minie kolejna połowa, znów będę tu pracował. Kołowrót, z którego nie widać nawet wyjścia.
+- **Wieczorne powitanie:** Nocą, w bezksiężycową ciemność… wszystko czernieje i nic nie widać. Bardzo lubię tę porę. Jak człowiek udaje się na spoczynek… tak i myśli całkiem znikają w mroku.
+- **Rozmowa 1:** O niczym szczególnym nie myślę. Może trafniej byłoby rzec, że staram się o niczym nie myśleć. Gdybym tak zasnął… może byłoby mi choć trochę lżej.
+- **Rozmowa 2:** Pracować w takim pociągu i jeździć gdzieś innym pociągiem to dość zabawne. Nie sądzi pan?
+- **Rozmowa 3:** Ostatnio poproszono mnie, bym uczył nowo przyjętych pracowników, czym jest nasza firma. Było to całkiem przyjemne, przyjemniejsze niż porządkowanie pociągów. Kto wie, może mam talent do uczenia innych. Albo przynajmniej zamiłowanie.
+- **Rozmowa po synchronizacji 1:** Przy takiej pracy nie myślę o niczym szczególnym. Nie, staram się o niczym nie… Ach, chyba już kiedyś o tym mówiłem. Proszę wybaczyć. Trzymam się w garści, nim się rozsypię.
+- **Rozmowa po synchronizacji 2:** Osoba z firmy, którą przydzielono razem ze mną do szkoleń, chyba nie przepada za tą pracą. Wolałbym, by przejęła tyle mojej, ile tylko zechce. Rzecz jasna firma do tego nie dopuści.
+- **Bezczynność:** Ech… Kiedyż to się skończy…
+- **Synchronizacja:** Twierdzi pan, że mam zdolności? …Rozumiem. Chciałbym, by doceniono też moje zdolności do uczenia.
+- **Wybór do składu:** Jadę do pracy.
+- **Wejście na etap:** Przystępuję do porządkowania.
+- **Wybór w walce:** Coś jeszcze?
 - **Rozpoczęcie ataku:** …
 - **Przełamanie wroga:** Teraz…
 - **Przełamanie:** Ach…
-- **Pokonanie wroga:** Spocznijże.
-- **Własna śmierć:** Czyż uwolniłem się w końcu… z jarzma?
-- **Udana próba:** Zostało to załatwione.
-- **Nieudana próba:** …Nie dało się tego załatwić.
-- **Zwycięstwo:** To sprzątanie jest ukończone. Pozwól sobie drzemnąć do następnego zlecenia.
-- **Zwycięstwo EX CLEAR:** Zdaje się, że rozwiązałem także część odpowiedzialności moich wspólników. Czy za te wyniki przysługuje nagroda? Doceniłbym choćby przeniesienie do innej linii pracy.
-- **Porażka:** …Proszę, rozejrzyj się uważnie. Nie wierzę już, że nadaję się do tej linii pracy. Zweryfikuj swoją ocenę mojej przydatności, jeśli zechcesz…
+- **Pokonanie wroga:** Spoczywaj.
+- **Własna śmierć:** Nareszcie… zrzucam… kołowrót?
+- **Udana próba:** Załatwione.
+- **Nieudana próba:** …Tym razem się nie udało.
+- **Zwycięstwo:** Porządkowanie zakończone. Do następnego chciałbym się trochę przespać.
+- **Zwycięstwo EX CLEAR:** Zda się, że załatwiłem sprawę i za innych pracowników. Czy nie należy się nagroda? Choćby chwila innej pracy.
+- **Porażka:** …Proszę posłuchać. Ta praca chyba mi nie odpowiada. Czy ocena mojej osoby nie była błędna? Proszę ją rozważyć ponow…
 
 ### 00 Pierwszy oficer Pequoda — Yi Sang
 

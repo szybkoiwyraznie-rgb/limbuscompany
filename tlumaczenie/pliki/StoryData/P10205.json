@@ -1,0 +1,244 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "…Tak, potwierdzam.",
+      "kr_sha256": "b0030ef3a22a8685610d53cca8f4e01c36cde5e7040831125d114821b96f8ab7",
+      "en_sha256": "f041943991c5a802f561dd12a744205cd5848f720bdf8a5ec12c7be41d9aaaff"
+    },
+    "dataList[id=10].content": {
+      "pl": "Westchnęłaś właśnie, Faust?",
+      "kr_sha256": "d3021094371f9e28dfff20ae1303f8bccad03a9f096cd16b1e3dfd06905ba6b1",
+      "en_sha256": "a428e008817e383aaa19e14022d36c5a128768e9385149365e92da69385e751b"
+    },
+    "dataList[id=11].content": {
+      "pl": "Nie. Faust po prostu na chwilę odetchnęła mocniej.",
+      "kr_sha256": "1bc3882d20b035bc88c91e9f5deb54160e755f000a789adda2a73de1ba9cb651",
+      "en_sha256": "371d1569b1b0da3d209034dd74af271ae6f73df011a1d8b059b9d2f561b98be4"
+    },
+    "dataList[id=12].content": {
+      "pl": "Nie mam nic do zarzucenia… Po prostu dawno nie widziałam, żebyś na cokolwiek zareagowała.",
+      "kr_sha256": "2161a6b822dc7bde6a3fd9e8a8b9e24ae4f9bdb8f28be5d271609b2f3d4d2256",
+      "en_sha256": "f51cf6d749041b8fc0c9c2d183c7328a79ae128c1ebb4a06c5e1db926903f048"
+    },
+    "dataList[id=13].content": {
+      "pl": "Drugie dziecko u boku dziecka zachichotało cicho i wyjęło notes.",
+      "kr_sha256": "3574c5dcdbbb2a9d4d9aa2c69b1f163ce8fd284c2724a7342dc2f7b43244afd1",
+      "en_sha256": "b2d463fc1479c34ec5cd7cc225aef76afcb04b114e1cb2b8a9c23613caffae81"
+    },
+    "dataList[id=14].content": {
+      "pl": "…Chyba nie trzeba zapisywać nawet czegoś takiego, pani Ishmael.",
+      "kr_sha256": "6087df10aebb2c7657fc73c5c3f3a88826770d610c9e34530fc384d50f84346b",
+      "en_sha256": "862f4e87c00385a25de95f5c8299e59d37d7ec3190536797cbe18544f2007a24"
+    },
+    "dataList[id=15].content": {
+      "pl": "A czy to nie nasza robota: obserwować i zapisywać wszystko, co się dzieje podczas ochrony terenu?",
+      "kr_sha256": "bc2c71f389083ded2f88022e2ec12bf83f39ff48bf03d19ef65026d2bc10c485",
+      "en_sha256": "c04aec0458a93724702daf0b394281f98978d85ee16b2768b3a2f7d2b1fd1768"
+    },
+    "dataList[id=16].content": {
+      "pl": "Ja nie jestem obiektem obserwacji…",
+      "kr_sha256": "608995c577af30bfbe20d9974ffde1459579868914b0654dec7a20fa0ec67fd3",
+      "en_sha256": "df7b835cde410f99fb06775264b18c6f82e4bbac4bc930ab23f05aca43932c23"
+    },
+    "dataList[id=17].content": {
+      "pl": "O, Don Quixote się rusza.",
+      "kr_sha256": "d143e0a6e8caa2c0f4aeca540733a734ce32bc7ba44693da0351a3ae97c12e1a",
+      "en_sha256": "64be672d0abed29fbe079b9e495db49584b5474c9e2e366b44df9400c8b7b2e4"
+    },
+    "dataList[id=18].content": {
+      "pl": "…Hm.",
+      "kr_sha256": "4a84c9fe2e40f71e6cad578d0e0bfb127bef481867f801c53e9207e784a3a314",
+      "en_sha256": "5a42fdbb93c9d9128e0a7fcb124207116de7b79683dfa4bb50175e1ad92d4a06"
+    },
+    "dataList[id=19].content": {
+      "pl": "Kiedy drugie dziecko gryzmoliło w notesie, dziecko odetchnęło podejrzliwie i od razu zaczęło manipulować przy trzymanym w ręku terminalu.",
+      "kr_sha256": "0cef1d040a6d5520a7f1c547b5fc1d3c3a4e005228e72548211253f5a0b941b0",
+      "en_sha256": "22ce6f3acb9cdbc8cab8fb0fdd5a522fac420569630c8d9c6cfdccade2e41793"
+    },
+    "dataList[id=1].content": {
+      "pl": "Melduję: pan Gregor z ochrony osobistej skutecznie rozbił siły wroga.",
+      "kr_sha256": "c59bbdee9a20b767076516009cd2b154cb342d8e88fb40de5e30202498988970",
+      "en_sha256": "57288942fb799713adbfd8804eefba8b01a1ebc1ccf42b4bb3094d9293cbe899"
+    },
+    "dataList[id=20].content": {
+      "pl": "Panie Sinclairze, czy wśród osób wchodzących na teren z zewnątrz był ktoś podejrzany?",
+      "kr_sha256": "602649b75db2a21a0ee9f2e0f494a700cdf9298ffa19d5313351ad9f11159003",
+      "en_sha256": "7558bf88127b92c938ed66b10d7904437377ef8e26ab0b0d9eb9dc265944d586"
+    },
+    "dataList[id=21].content": {
+      "pl": "Eee… no bo.",
+      "kr_sha256": "ea9337e866ab9430787a0bc87692fc6c12995b4d7a700bed8a71247bcddae060",
+      "en_sha256": "e56d5f775738befbb6bbe67e0ac4ee923c65289537e49efc15f2381d087a5d07"
+    },
+    "dataList[id=22].content": {
+      "pl": "Pani Don Quixote dokądś się przemieszcza, jak widzę.",
+      "kr_sha256": "2a3e21e093b36011da7162008574a4fe228844f3c33d6282e3dc7187f9ae3403",
+      "en_sha256": "2203138b291d696f09141f0b457a4ca3abcb77d6f1d65284423fdba6e7fe139f"
+    },
+    "dataList[id=23].content": {
+      "pl": "N-no bo… Powiedziała, że chyba widzi ludzi, którzy śledzą klienta, i że trzeba za nimi iść.",
+      "kr_sha256": "f93de433ad82e740ad5dc10ca6fb04554584dff844f64c912063783b799c0d35",
+      "en_sha256": "53d0fab5f3dfbf87474b04c84f5fc56285afab76edd5b5a061f7f325890011cc"
+    },
+    "dataList[id=24].content": {
+      "pl": "I ja… też uważam, że tak będzie lepiej. Zwei to przecież… tarcza klienta.",
+      "kr_sha256": "8076d844469d0d2ad88fe34a8798e20cae63e69212e5a1493a58ef16d8925857",
+      "en_sha256": "14ba99f46d5e41a39613e4ae4dc7e51f0cd610cf8db455f643b3ecd054ea5bc4"
+    },
+    "dataList[id=25].content": {
+      "pl": "Klient już natknął się na siły wroga. Ci, o których pan mówi, kwalifikują się jako zewnętrzne siły wroga…",
+      "kr_sha256": "6fc6af4ced113647b39597e2f1e1a7a8dd2ea3cc7a59f71705d02013636189da",
+      "en_sha256": "0525d5319d13459da10ccc1d1b0db9a111e338a142129ec58a4cbcb0f08135bd"
+    },
+    "dataList[id=26].content": {
+      "pl": "O, ktoś się przyczepił do Don Quixote.",
+      "kr_sha256": "8d25c06c22c7057bc0d167574af6d59ec3551bacefb41e486536d443563ff180",
+      "en_sha256": "4ae5405bb604ad3eab7cc1a193e3efb391f37e75ef3d5511206aae5ca1127428"
+    },
+    "dataList[id=27].content": {
+      "pl": "…Panie Sinclairze, proszę szybko dołączyć do pani Don Quixote i wesprzeć ją w walce. Jak mówiłam, Sekcja 6 ma się skupić na obezwładnianiu osób z zewnątrz.",
+      "kr_sha256": "457dfc7c9f4ac1a7db293f02059bec3fafd840e76aee1ac3d924b476af44db3b",
+      "en_sha256": "3cee237a4f1c2a8b841cd5d32c6fa0530741eae674d4353edcac08ae4de5fe33"
+    },
+    "dataList[id=28].content": {
+      "pl": "Ojej, już… Tak jest! Przyjąłem!",
+      "kr_sha256": "04add3e6949553114c9df7c66cbc3dc205ef190467f1483949f01bdd00ec7632",
+      "en_sha256": "b564cfe699bb9aeb806c89347eabd7628761fa0df0cd9dd727e58b921bc5fd1a"
+    },
+    "dataList[id=29].content": {
+      "pl": "…Ta robota jest większa, niż myślałam.",
+      "kr_sha256": "e32bf6a096800159336af5fc1eec0afff78e45ed78fb441225ad4b60d989b1d7",
+      "en_sha256": "15d0bcea41fe8ca0eb0039a382e50bcca38bf537dfb17c4763d54c9b742923cf"
+    },
+    "dataList[id=2].content": {
+      "pl": "Dziecko najwyraźniej z kimś pospiesznie rozmawiało.",
+      "kr_sha256": "09a7ab7683b0a93213a8aa577fed170210d95aa469f3c726cfaf11b1d9f7c68a",
+      "en_sha256": "a7c230740a310c9f5c04d3259703376025b220a2e14aadf0c265db821758b9d0"
+    },
+    "dataList[id=30].content": {
+      "pl": "Wspólne operacje nie są aż tak rzadkie, ale nie są też codziennością.",
+      "kr_sha256": "fa0932f7739d77ae6182219ffbe7b488414397a80b6449c6fb794328c3f88b5f",
+      "en_sha256": "3e0afda53c977c06e06b066ccb111f27f17eb8d78423c83af976df220ea86175"
+    },
+    "dataList[id=31].content": {
+      "pl": "Skoro rzucono do akcji wszystkie trzy Sekcje, 4, 5 i 6, to pewnie dlatego, że może się wydarzyć coś na tę miarę.",
+      "kr_sha256": "7c45dbde447c3fa1b2999eafb104992bf097f20d73022277c457be405f3e279d",
+      "en_sha256": "afe18f4d3a675c50926383cc3b2ed9be55861c44883926fdfdefc57f17d0788d"
+    },
+    "dataList[id=32].content": {
+      "pl": "Na przykład…",
+      "kr_sha256": "f84281e85e8df941c508bb7a87926f3669e8199622a5fa5ce208998f426bcbc1",
+      "en_sha256": "6973f1440e03a335e5a662f148211cb2ebe4af04bd4bb91e696d85c21c0f1177"
+    },
+    "dataList[id=33].content": {
+      "pl": "Ha, o wilku mowa.",
+      "kr_sha256": "a8bc56bec166a2e7f1e2ad2472f2b8e2fa7fbe360c6d34c5d7ea8b291974c660",
+      "en_sha256": "c413345a6488eb3b23cb75374f8d0bfb3622ebb5ce5ab58181fae3a20c5373cd"
+    },
+    "dataList[id=34].content": {
+      "pl": "Tak. Na przykład coś takiego.",
+      "kr_sha256": "a7ff45a7779ae0160ae8dedd256343a0a083fe9d4612364d10cc214863ad1d9e",
+      "en_sha256": "cb12a9a3076c4f727f2bab665cee29565aee06072ec43a475839dd91a9fa6b3e"
+    },
+    "dataList[id=35].content": {
+      "pl": "Co takiego zobaczyło dwoje dzieci?",
+      "kr_sha256": "78b68deb641afcd2f75efe95a4c5bcac6fe3436736bc688e8cd4470571708e0e",
+      "en_sha256": "429108aeb14ecfee6baf5dc7d5011794363b30d701c0d6c4e4d9d4c92ebd99e3"
+    },
+    "dataList[id=36].content": {
+      "pl": "Pewnie… całe mnóstwo sił wroga, które oblazły klienta, czy też, jak go nazywają, zleceniodawcę.",
+      "kr_sha256": "bd10c386a938f1219476359729bba3ee48d3661c4e728ff3658e1a6bf8a051bd",
+      "en_sha256": "fefb4c4940f09eed562495f3d0a6be1cca5e4e28dae386691fc0cd06aa25bcf1"
+    },
+    "dataList[id=37].content": {
+      "pl": "Potwierdzam nadmierny przyrost sił wroga. Od tej chwili Faust przechodzi do ochrony bezpośredniej.",
+      "kr_sha256": "a4cece93afa7b9abf9338da8a2fac63b99631b5a5fe385087891b7a2e1a95138",
+      "en_sha256": "6c4734027c22d6abe992f6d70656eff454bd6625c6b51070367a174f75ee962f"
+    },
+    "dataList[id=38].content": {
+      "pl": "Tak, dalsze meldunki proszę kierować do pani Ishmael.",
+      "kr_sha256": "43e97709752890aba9ceba31c4cdfc50eeb57b40600b95bd1995590d7b337216",
+      "en_sha256": "7043a2a669d4aa838deca157237eaefc12c5623891fd34a66cb5e859571f3789"
+    },
+    "dataList[id=39].content": {
+      "pl": "Dziecko się rozłączyło i narzuciło na siebie płaszcz Zwei.",
+      "kr_sha256": "3a5852e56a6ac6342895a861572c57753ab268bb6b7fe19e59586ef2a36698f3",
+      "en_sha256": "2011a9afe562f7b3d7112117714aa146d97e6e5e5701ce64c8b1ede3635f233b"
+    },
+    "dataList[id=3].content": {
+      "pl": "A przy tym nie zapominało co chwila rozglądać się wokół.",
+      "kr_sha256": "353b7bcc83f1d84ca377e7186a1d114b7a3effd317ceed344d633065ad424b9d",
+      "en_sha256": "cd6bb0f07900181b94fe751be606d1c36ec47f60249fda2a7353568e3dcacd0b"
+    },
+    "dataList[id=40].content": {
+      "pl": "Dotarło do zaułka, w którym roiło się już od wrogów.",
+      "kr_sha256": "725d877119202dc521f76783a60bf2d5de4b7843fd1a8ade0c453b173dd07b71",
+      "en_sha256": "46992b2821cb48505d961d2b982fbca2563c9db99337857251e8c4bf5a8e9cc1"
+    },
+    "dataList[id=41].content": {
+      "pl": "Pip.",
+      "kr_sha256": "2d90c63fcc7be0e9d5ec66cf5ff947a9246199e414310b691ca78f7215b01b5a",
+      "en_sha256": "51e460889125991b5cc2920171e30b7e78338685dcc918afb66d4010389b06cc"
+    },
+    "dataList[id=42].content": {
+      "pl": "Ty… jesteś z Zwei?",
+      "kr_sha256": "89b609d4375114e3c7c212810439b603924c45b9fa66a67ac38b1843a2537fe7",
+      "en_sha256": "2233b3633adbff909ce4179b9a04709605afd19412dcb2e14a6720a4c987524b"
+    },
+    "dataList[id=43].content": {
+      "pl": "Tak. Jesteśmy tarczą klienta.",
+      "kr_sha256": "444cd9ee41de3696be1f8e9f45a406459d8e47609d7f829f338f9fd1e7125cbc",
+      "en_sha256": "fa38935a29f7daf2d8a71c9439a0b8dbb26cc335ed5ce29edaa55c0d14b67c43"
+    },
+    "dataList[id=44].content": {
+      "pl": "Ale się was namnożyło… Rozwalić ją!",
+      "kr_sha256": "7cbabf62f06fe6b9260390c6ebb93fe01ddcf47a5f43ab73fb269ea833436a69",
+      "en_sha256": "5510ceff3a3ff4b19b186b5640c38ce91f2057c0f47a23fd2a5f566496d28d36"
+    },
+    "dataList[id=45].content": {
+      "pl": "Dziecko wprawnym ruchem chwyciło Zweihänder…",
+      "kr_sha256": "e41a611bdc899ab63a7b30b6a656b2bf02a8602847bd357135cc736f8b57c995",
+      "en_sha256": "941f504185124feee8bd1f6ae99168b38a4e59f6d9113bce9d173bfb19a0d126"
+    },
+    "dataList[id=46].content": {
+      "pl": "Faust rozpoczyna zadanie ochrony.",
+      "kr_sha256": "ab1f0aa97cb6b9ca7ebbb41f8ca1ac019c795d02f491c9d4090326c7666076d4",
+      "en_sha256": "280c0335df45adf341de397405fcbe84c9384a63f99f633cdba6a919ac65254a"
+    },
+    "dataList[id=47].content": {
+      "pl": "…i rzuciwszy sucho te słowa, jakby to była błahostka, ruszyło biegiem.",
+      "kr_sha256": "ec6d1fe379c398bc4100d50c872319a5ddc518bfda7c26b3a806f182f9a8c4de",
+      "en_sha256": "2bd461a9d41c1278acd567dd1d5cd712e13c911fac2f8179349c81f66c1dc4ea"
+    },
+    "dataList[id=4].content": {
+      "pl": "Rodion, panie Heathcliff, przekazuję: zdarzenie przy ochronie osobistej. Proszę dalej śledzić, czy nie nadciągają posiłki wroga.",
+      "kr_sha256": "47ccb24d6742f312786dbcd2e5b420e8f3068117ea3ba73dc02addd796e39326",
+      "en_sha256": "831360bf95579684b4c787b11e851dcc202744c844f75c419d0d1164740d2562"
+    },
+    "dataList[id=5].content": {
+      "pl": "Ochrona osób wyznaczonych, przyjęłam~",
+      "kr_sha256": "8182b0ab07d9846fa247f563ec3e596bc78091b5e63f01d1178174455238c7cb",
+      "en_sha256": "94c356f99533a07ea0a115bf1b6f46e1162d3874a46812d5ede942fdc6ada45e"
+    },
+    "dataList[id=6].content": {
+      "pl": "Ej, chwila! Zostaw mi pączka!",
+      "kr_sha256": "e4e66042e0c69a2fbe89ccefe7fb782c1362f6dd4dd43225b4c8be6a66378807",
+      "en_sha256": "fbc6be9a6d1a51f16263927028329ac3e0071660754e0f4386dd1323f4e5619a"
+    },
+    "dataList[id=7].content": {
+      "pl": "…Jeśli potrzebny jest dodatkowy posiłek, można go wpisać w koszty.",
+      "kr_sha256": "ff3f1de7d4456763882f8a7545f24bda616b0d4692eff4faeb0324e5b85637cb",
+      "en_sha256": "3bd54ff4c4bde25ae923b503a7a176eb4dbbacb37ec44285423046dcebff326e"
+    },
+    "dataList[id=8].content": {
+      "pl": "O! Serio? Dobra~ Rozłączam się!",
+      "kr_sha256": "1d557bc31449b19600963a3977db155bf2176bbb6925e75f4a8ba2b6feb9b403",
+      "en_sha256": "a60f31627c75609b020a7ae821e96f8806093e8b0a2533b4d7c0c1a7ea1f5bf6"
+    },
+    "dataList[id=9].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    }
+  }
+}

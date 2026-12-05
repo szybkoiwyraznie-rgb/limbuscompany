@@ -72,39 +72,39 @@ Tej osoby, którą zawsze miało na oku.
 
 ## Fikserka Biura Trzonowca: historia Outis — Fikser Biura Trzonowiec
 
-**Outis** (*Molar Office*): I'll rip you to pieces!
-The thing emitted a series of sounds one wouldn't expect to hear from a machine. Soon, sparks flew and something ripped apart from it with a loud tearing noise.
-**Outis:** So this was the last one, huh...
-The child tossed the (now defunct) prosthetic to the side of the alleyway and collapsed on wherever she could find a seat.
-**Outis:** Whew, I'm tired... I probably should not have tried to complete all of these contracts at once.
-**Outis:** ... Though if I'm going to take care of this job she gave me... I suppose it would be best that I don't leave any unfinished contracts behind.
-The child sighed and scribbled something on a small notepad...
-... And made her way back to the Office.
-The note said [Open Contract 4/4].
-And above it were several other entries labeled "Private Contracts".
-The child's relatively small Fixer Office was flooded with a decent amount of daily contracts. To the point where it rivaled the workload of some Associations' lower ranking Sections.
-**Outis:** Huhh... What am I even doing? This busyness isn't at all what I wanted when I started my own Fixer Office...
-While Offices and Associations are both Fixer organizations, the minutiae of their workings were somewhat different.
-It's not entirely correct to say that Associations are naturally superior to Offices, though they employ many more Fixers and operate on a larger scale. This is why many offices maintain an Associate relationship with the Associations.
-Many assume that Offices' primary source of income is from private contracts. But even that isn't easy to snag when the Office hasn't made a name for itself yet.
-So fledgling Offices often take what are known as "Open Contracts".
-Associations often take and post Open Contracts so Fixer Offices can pick them up. But since they are also taken on a first—come, first—serve basis, many offices often go days without grabbing a single one of them.
-Associate Offices or Offices with an Association insider may be subcontracted by them, but neither has been true for this child.
-When the child opened her own Office, she dreamed of slow, easy days of low—effort contracts and nights full of delicious liquor.
-Did she manage to pick up an Open Contract? Time to get to work. Did she not? Time to get plastered.
-... That was the plan, anyway. After a while of doing exactly that, her Office's reputation inadvertently grew, and Private Contracts enough to form a queue began drizzling in. It had grown to be a rather reputable Office.
-But this contract was...
-Something on a completely different level of significance.
-**Outis:** Ha ha... I don't know if I should thank my friend for this fortune or blame her for getting me into this mess.
-**Outis:** A contract from a Wing... Even I can't help but feel a bit anxious about it.
-This contract had somehow found its way into her Office all the way from R Corp., one of the City's Wings.
-Of course, it was only sheer luck that the child's friend was the first to bring up this contract... to which the child eagerly and immediately jumped at...
-But luck favors those who are prepared to seize it, after all. It may simply be a testament to how much her Office had grown.
-**Outis:** Hmph. To worry before I even meet the challenge... This isn't like me at all.
-**Outis:** In fact, I should get myself a drink before the train ride. Just one shot as a pick—me—up...!
-**Outis:** Hey! Yi Sang! I'm heading out!
-With that, she jumped to her feet.
-She was going to get herself some good vibes (tipsiness, perhaps?) before embarking on such an important contract.
+**Outis** (*Molar Office*): Rozszarpię cię!
+Z maszyny dobiegały odrażające dźwięki, jakich maszyna wydawać nie powinna, aż wreszcie rozległ się trzask rozdzieranego metalu i na wszystkie strony prysnęły iskry.
+**Outis:** Fuu… Ten był ostatni?
+Dziecko rzuciło nieruchomą już protezę (która i tak przestała działać) w kąt zaułka i przysiadło byle gdzie w pobliżu.
+**Outis:** Męczące to… Za dużo roboty naraz sobie wzięłam?
+**Outis:** Ale… skoro mam się zająć tamtą sprawą, którą mi podrzucono, to słusznie będzie najpierw pozamykać wszystkie zaległości.
+Wzdychając, dziecko nabazgrało coś w małym notesie.
+Zaraz potem zamknęło notes i ruszyło w stronę biura.
+[Zlecenia otwarte 4/4], tak było zapisane w notesie.
+A wyżej figurowało jeszcze sporo pozycji z dopiskiem “zlecenie prywatne”.
+Jak na tak małe biuro, dziecko załatwiało dziennie całkiem sporo spraw… Czy nie dorównywało już niższym Sekcjom Stowarzyszeń?
+**Outis:** Ech. Nie po to zakładałam biuro, żeby żyć w takim pędzie.
+I biura, i Stowarzyszenia to organizacje złożone z Fikserów, ale trochę się od siebie różnią.
+Trudno powiedzieć, że Stowarzyszenia stoją nad biurami, ale prawdą jest, że działają na większą skalę… dlatego sporo biur utrzymuje ze Stowarzyszeniami relacje symbiotyczne.
+Zwykle wyobrażamy sobie, że biura pracują na zlecenia od osób prywatnych, ale jeśli biuro nie zdobyło jakiej takiej renomy, niełatwo, żeby ktoś je w ogóle wybrał.
+Takie świeżo założone biura korzystają często ze zleceń otwartych.
+Spośród zleceń, które wpłynęły do Stowarzyszenia, wybiera się część i udostępnia publicznie, żeby biura mogły je brać, ale i tu decyduje kolejność zgłoszeń, więc nieraz nie da się niczego wyrwać.
+Kto ma plecy albo należy do biura współpracującego, ten czasem dostaje od Stowarzyszenia podzlecenia, ale żadna z tych dróg nie miała z dzieckiem nic wspólnego.
+Dziecko założyło biuro z myślą, że będzie sobie żyło na luzie… robiło, co trzeba, i piło dobre trunki.
+W dni, kiedy udało się złapać zlecenie otwarte, pracowało, a w dni, kiedy było już za późno - piło.
+Tylko tak sobie żyło, a jednak, może dlatego, że świetnie załatwiało sprawy, zaczęły wpływać zlecenia prywatne, terminy z wolna się wydłużały i biuro wyrobiło sobie całkiem niezłą pozycję.
+Ale tym razem dziecko przyjęło…
+sprawę zupełnie innego formatu, o ogromnej skali.
+**Outis:** Ha, ha… Mam powiedzieć, że mam szczęście do przyjaciół? A może to tylko szukanie guza?
+**Outis:** Skrzydło… Nawet ja czuję pewien ciężar na barkach.
+Skrzydło. Zlecenie imienne prosto od R Corp. Takie właśnie zlecenie trafiło do biura dziecka.
+Oczywiście dlatego, że ktoś z przyjaciół dziecka rzucił temat, a dziecko połknęło haczyk…
+ale skoro mówią, że szczęście nie sprzyja tym, którzy nic nie umieją, to znaczy też, że biuro dziecka aż tak urosło.
+**Outis:** Ech, martwić się, zanim się w ogóle spróbuje, to nie w moim stylu.
+**Outis:** Zamiast tak siedzieć, lepiej łyknąć coś przed jazdą pociągiem. Dobrze się rozgrzać…!
+**Outis:** Hej! Yi Sang! Znowu wychodzę!
+Na tym dziecko skończyło i zerwało się z miejsca.
+Żeby przed wielką robotą nabrać mnóstwo dobrej energii (a może raczej rauszu?).
 
 ## Południowa Sekcja 4 Stowarzyszenia Cinq: historia Outis
 
@@ -1040,7 +1040,7 @@ I will conclude my report here.
 | 11102 | Zabójca Rodu Ostrza: historia Outis | PL |
 | 11103 | Dyrektor G Corp.: historia Outis | PL |
 | 11104 | Dyrektor Południowej Sekcji 6 Stowarzyszenia Seven: historia Outis | PL |
-| 11105 | Fikserka Biura Trzonowca: historia Outis | EN (fallback) |
+| 11105 | Fikserka Biura Trzonowca: historia Outis | PL |
 | 11106 | Południowa Sekcja 4 Stowarzyszenia Cinq: historia Outis | EN (fallback) |
 | 11107 | Lobotomy E.G.O::Zaczarowana Kula: historia Outis | EN (fallback) |
 | 11108 | Główna Kamerdynerka Wichrowych Wzgórz: historia Outis | EN (fallback) |

@@ -103,67 +103,67 @@ Jakby nikt nie zdołał go złamać.
 
 ## Fikser Biura Trzonowca: historia Yi Sanga — Fikser Biura Trzonowiec
 
-**Yi Sang** (*Molar Office*): You intend to leave the Office... again?
-**Outis** (*Molar Office*): "Again"...? I don't appreciate your tone. This business outing is strictly for professional purposes only. Do you understand?
-**Yi Sang:** How could I, pray tell, word it in any other way when every instance of your 'business outing' has led to copious insobriety?
-**Outis:** That is but the nature of this business! A generous amount of alcohol has always resulted in smoother negotiations with our contractors!
-**Yi Sang:** ... I see. Try not to slumber overlong this time, then.
-**Outis:** Tsk. You do not know the amount of work I put into this Office...
-Though the child clearly heard her grumble, he elected to ignore it.
-Arguing with her would only lead to pointless squabbles that always end up as wastes of time.
-Besides, what point could there be in arguing with your boss?
-**Outis:** Ahem. Just be aware that I will be heading out for a bit today.
-**Outis:** Yi Sang, 'the contract' I snagged yesterday is coming up soon. Make sure that we don't leave any work behind before leaving the Office for that job.
-**Yi Sang:** ... Most certainly.
-Thud.
-As soon as his boss left the office, the child immediately returned to his seat and began organizing the documents.
-Unlike his boss, whose every sentence exuded lackadaisicalness, this child was well—known in the industry for his complete and utter focus on the work at hand.
-Everyone knew that the child was diligent and dedicated to the work given to him, but...
-**Yi Sang:** …….
-... They didn't know about the complex musings he'd let linger on in his head.
-The child recalled all the times he'd spent working, struggling ever since he joined this Office.
-Starting from contracts that some would consider nothing more than errands... to slowly building up his reputation.
-The anxiety of missing the contract deadline. All the times his life was at risk due to underestimating the enemies' numerical advantages.
-After all that toil, the Office finally seized a remarkable opportunity like a contract from R Corp., a Wing. People were finally starting to recognize them.
-He was rather proud to be a member of one such Office, but...
-On the other hand, worrisome thoughts plagued the child.
-Is she going to be okay? Of course, she's no slouch when it comes to fighting and has no trouble picking up work for the Office...
-But could his boss really take on a job of such gravity when he himself wasn't entirely sure about his own capabilities?
-**Yi Sang:** ... Hmm. Some fresh air will do me good.
-The child looked away from work for a moment, got up, and opened the windows.
-Sighing, he hoped that the pitter—patter of the rain could wash away the heavy doubts cast upon his heart.
-But there was something ominous about this contract that rubbed him the wrong way.
+**Yi Sang** (*Molar Office*): Znowu pani wychodzi?
+**Outis** (*Molar Office*): “Znowu”…? Nie podoba mi się ten ton. To wyjście służbowe. Zrozumiano?
+**Yi Sang:** Skoro każde wyjście służbowe kończy się pijaństwem, czyż mogę nie mieć się na baczności?
+**Outis:** To też praca! Żeby dograć sprawy z klientem, trzeba czasem odrobiny alkoholu!
+**Yi Sang:** …Rozumiem. Zatem proszę pić z umiarem.
+**Outis:** Tsk, nie ma pojęcia, ile ja się namęczę dla tego biura…
+Dziecko wyraźnie słyszało to zrzędzenie, ale celowo nie odpowiedziało.
+Po części dlatego, że wiedziało: każde słowo wywoła tylko długą, długą i jałową wojnę na wyczerpanie…
+A po części dlatego, że dalsze przepychanki z własną przełożoną nie mogły przynieść nic dobrego.
+**Outis:** Ekhm. W każdym razie wychodzę i wrócę, przyjmij to do wiadomości.
+**Outis:** Yi Sang, “tamta sprawa”, którą przyniosłam przedwczoraj, też już niedługo, więc zanim się do niej zabierzemy, pozamykaj wszystkie zaległe zlecenia.
+**Yi Sang:** …Czyż mogłoby być inaczej?
+Trzask.
+Gdy przełożona wyszła, dziecko bez zwłoki wróciło na swoje miejsce i zaczęło porządkować dokumenty.
+W przeciwieństwie do przełożonej, z której rozmowy biła nieporadność w prowadzeniu spraw, dziecko słynęło z tego, że w godzinach pracy nie rozgląda się na boki, tylko pracuje.
+Czyli że cokolwiek dzieje się wokół, ono pilnie wykonuje powierzone mu zadania. Tyle że…
+**Yi Sang:** …
+Do plotek pewnie nie przedostało się już to, że przez jego głowę przewijają się wtedy zawiłe myśli.
+Dziecko wspominało dni, w których odkąd przyszło do biura, z mozołem rozwiązywało kolejne zlecenia.
+Dni, gdy zaczynając od spraw, które niejeden nazwałby błahostkami, krok po kroku dokładało cegiełkę do cegiełki.
+Chwile, gdy omal nie przekroczyło terminu i drżało z niepokoju, albo gdy wrogów było więcej, niż się spodziewało, i życie wisiało na włosku.
+Skoro z tych cegiełek zbudowało w końcu tyle, że ostatnio udało się zdobyć zlecenie od Skrzydła, od samego R Corp., to znaczy pewnie, że biuro dziecka ma już spore uznanie.
+Ten fakt napawał je swoistą dumą, ale…
+Z drugiej strony wciąż nękały je niespokojne myśli.
+Czy niezbyt godna zaufania przełożona sobie poradzi? Owszem, w walce jest świetna i zleceń też potrafi nanosić…
+A skoro samo nie uważa się za kogoś wybitnego, czy wolno tak z marszu brać na siebie wielką sprawę… Takie właśnie myśli.
+**Yi Sang:** …Fuu. Trzeba by choć na chwilę zaczerpnąć powietrza.
+Dziecko zatrzymało pracowite ręce, wstało i ostrożnie uchyliło okno.
+A potem, słuchając szumu deszczu, odetchnęło głęboko, jakby chciało zmyć z serca ciężki niepokój.
+…Choć mętny, podejrzliwy niepokój nie znikał i wciąż budził w nim wątpliwości.
 
 ## Agent porządkowy 3. poziomu W Corp.: historia Yi Sanga
 
-The iron horse rumbles onward. The air is heavy inside the locomotive.
-Voiceless ones ride the iron horse. Have we lost our tongues? Nay, we are but lonesome souls. Companionship is a comfort seldom sought, scarcely expected here, whether that be with the ones adjacent to or with ones opposite of.
-They appear to lack even the strength to will their lips into speech.
-Shoulders slumped, necks hung, vacant eyes gazing into or fingers tapping at the small tools in their hands.
-No different from them, I am.
-In this iron horse I sit still, voiceless and unfocused; its will is entirely detached from my own. With aimless eyes I look at naught in particular; no person, no object comes into focus.
-How long has it been since I was last given reprieve from labor?
-To measure it is meaningless. To attempt it is an act of futility.
-My employers are quite adept at pilfering time and memories.
-Though it is said that a janitor uses their services not, I know not if I hallucinate or merely recollect in imagining my very own torn body as I pull the passengers' shredded corpus together.
-Perhaps I have unknowingly done labor of many lifetimes. There is a fraction of truth to that notion—my exhaustion alone a testimonial to its veracity.
-Yet, what worth does that truth hold, if any?
-... The existence of this iron horse is no different from that of mine.
-My own feet betray me. My own arms do not steer my comings and goings. My path is a track laid by the herd.
-I who, even with immeasurable fatigue laden upon my back, commute to work and commute to home as the sun rises and sets.
-I who, as I rebuild the passengers' corpus, pay nary a mind to who they were, why they elected to jaunt via this infernal train. The iron horse cares not about the doings of others. It merely comes and goes as it is told. ... Just as I do.
-The distinction blurs.
-I muse. Is the existence of this iron horse the very selfsame as that train that which I abominate so?
-My senses suddenly become fully aware. My palms reach to the dagger worn on my waist. I may have been unwittingly made a passenger on that train. And I would have no way of knowing. Then...
-**Komunikat** (*???*): ... Station. The exit is on the...
-The iron horse comes to a halt. People exit and board. I exhale.
-Nightmarish reveries must have taken hold of me once again. Terror sinks deep and lands heavily upon my laden heart.
-I...
-I push the company cap down over my eyes and rise. Work draws nigh.
-I have no recourse.
-For half of today I am charged with educating our new fellow employees. It will be a fleeting moment of respite from cleaving and collecting the remains of our slain passengers.
-An insignificant consolation, yet relief is relief. I leave the iron horse behind and make my way to the trains.
-A wry and worthless grin passes my face, knowing there is no place for a self on this path I walk.
+Powietrze we wnętrzu telepiącego się żelaznego konia jest dość ciężkie.
+Nikt nie otwiera ust. Czyżby niemowy? Nie. Każdy, kto siedzi w żelaznym koniu, jest sam. Nikt z nich nie chce się z nikim wiązać ani splatać. Z sąsiadem obok czy naprzeciw - zawsze tak samo.
+Z pewnej strony patrząc, zda się, że nie mają nawet siły poruszyć wargami.
+Ramiona opadłe, głowy także, tylko stukają w drobne przyrządy, które zwisają im z dłoni, albo bezmyślnie się w nie wpatrują.
+I ja nie różnię się od nich.
+W żelaznym koniu, który co chwila staje i rusza i w niczym nie dotyka mojej woli, siedzę tylko bez ruchu, z tępym wzrokiem, spojrzeniem, które nie trafia ani w człowieka naprzeciw, ani w żadną rzecz.
+Ileż to czasu minęło, odkąd ostatni raz odpocząłem od pracy?
+Liczyć nie ma sensu. Kto wie, czy w ogóle zdołałbym policzyć.
+Firma jest biegła w odbieraniu czasu i odbieraniu pamięci.
+Mówi się, że sprzątacze z ich usług nie korzystają, ale gdy zszywam pocięte strzępy pasażerów, nie sposób mi orzec, czy i ja nie jestem jak oni ciałem rozbitym i złożonym na nowo.
+Kto wie, czy bezwiednie nie przepracowałem więcej, niż trwa ludzkie życie. Patrząc, jak bardzo zmęczone jest to ciało, może i tak jest naprawdę.
+Ale nawet jeśli tak, cóż by to miało znaczyć?
+…Moje życie nie różni się od tego żelaznego konia.
+Ani nie idę o własnych nogach, ani nie kieruję własnymi rękami, tylko daję się nieść tłumowi.
+Ze zmęczeniem tak wielkim, że może sam go już nie dostrzegam, wciąż na nowo jadę do pracy i wracam z pracy.
+Jak żelazny koń, który staje i rusza, jak mu się podoba, cokolwiek robią inni - ja, który nie wiem i nie chcę wiedzieć, kim byli ci, których strzępy składam i układam, ani czemu wsiedli do tego piekielnego pociągu.
+Myślę sobie, że wszyscy są do siebie podobni.
+I tak dochodzę do myśli, że tamten pociąg i ten żelazny koń niczym się nie różnią.
+Zmysły budzą się nagle. Ręka sama sięga do sztyletu u pasa. Może bezwiednie stałem się pasażerem tamtego pociągu. A jeśli tak…
+**Komunikat** (*???*): …Stacja. Pasażerów wysiadających prosimy…
+Żelazny koń staje, ludzie wysiadają i wsiadają. Wypuszczam gorący oddech.
+Czyżby znów opętały mnie te obmierzłe urojenia? Serce, które zamarło, opada jeszcze niżej i osiada na zmęczeniu.
+Ja…
+Naciągam głębiej czapkę z daszkiem, na której wyrysowano moją firmę, i wstaję. Jadę do pracy.
+Innego wyboru właściwie nie ma.
+Co najmniej połowę czasu spędzę na szkoleniu nowicjuszy. To mniej ciężkie dla duszy niż krojenie strzępów ciał i pakowanie ich.
+Z ulgą, że pojawiła się choć mała pociecha, przenoszę się z żelaznego konia do pociągu.
+Czuję na nowo, że w tych krokach nie ma woli, i na usta wypływa mi cierpki, pusty śmiech.
 
 ## Pierwszy oficer Pequoda: historia Yi Sanga
 
@@ -415,7 +415,7 @@ He stood before the confused researcher with a vague expression that could've be
 **Yi Sang:** My locking mechanism opens under one of the following two conditions.
 **Yi Sang:** One, when my work is complete. Two... when an anomaly within the office has been dealt with.
 **Yi Sang:** The latter must be fulfilled now, it seems.
-**Researcher** (*???*): …….
+**Researcher** (*???*): …
 **Yi Sang:** It has been a fortnight since the expungement of your records.
 **Yi Sang:** In the process of raising the attunement levels for the report, your resonance with the gear was broken... and you were devoured, having become a 'lure' yourself.
 **Yi Sang:** Thereafter, you were a part of the Abnormality itself, forced to amble hither and thither within the interiors of this department.
@@ -473,7 +473,7 @@ Breaths of loathing, gestures shrinking, eyes avoidant, yet lips loose and leaki
 All but sights and sensations too familiar to irk my heart.
 Indeed, I claim what is theirs instead, in spite of it all.
 I assume a frown as they do, my gaze an icy glower; they pay me this expression in kind, as though it was something to be expected.
-**Yi Sang** (*N Corp. New League of Nine Littérateurs*): …….
+**Yi Sang** (*N Corp. New League of Nine Littérateurs*): …
 I sense my expression drawing a wry grin.
 Against the current of people I walk, and enter.
 Not the laboratory of the League of Nine, no—there is no warm, gentle sunlight penetrating through the glass windows, no wistful smell of old places here.
@@ -619,7 +619,7 @@ My gait is swifter than any in Hongyuan...
 ## P10115 — Dom Pająków: Piastun ze Wskaziciela
 
 **@!($&$2w!** (*???*): ... Biosignal identified. Begin recording.
-…….
+…
 **Yi Sang** (*The Index Nursefather*): Mm. You came to.
 **Man Tied to a Chair** (*???*): Wha... where am...
 **Yi Sang:** Dense overgrowth by the general jaw area. Haggard man. ... This one will do.
@@ -643,7 +643,7 @@ My gait is swifter than any in Hongyuan...
 **Yi Sang:** As I am neither, "exception" is no apt explanation for my attire.
 **Yi Sang:** Now, let us proceed.
 **Man Tied to a Chair:** So this is it for me, huh. Go on, do your job. I'm not gonna make this hard for you.
-**Yi Sang:** …….
+**Yi Sang:** …
 **Man Tied to a Chair:** Others tried to make theirs last just a little longer, but... they all met the same end anyway. It doesn't matter.
 **Yi Sang:** Though the peace with which you face the imminent inevitability is indeed intriguing, and as much as I wish to engage in further dialogue... we are approaching the hour.
 **Yi Sang:** …?
@@ -663,7 +663,7 @@ My gait is swifter than any in Hongyuan...
 **Yi Sang:** Indeed, even such preparedness seems to have been ordained by the Will of the City—for the collection somehow consists only of those who have defied the Prescripts of the City.
 **Man Tied to a Chair:** What's your point? That you're keeping this... this butchershop of people down here because the City asked you to? That it?
 **Yi Sang:** That is what I believe to be true, yes. Lest I be cast as naught but an insane murder-kidnapper.
-**Man Tied to a Chair:** …….
+**Man Tied to a Chair:** …
 **Man Tied to a Chair:** Some of them are... There are children in here.
 **Yi Sang:** It cannot be helped, for the Prescript is indiscriminate in its demands.
 **Man Tied to a Chair:** ... How did little kids like them even end up snaring themselves in The Index's web?
@@ -725,14 +725,14 @@ My gait is swifter than any in Hongyuan...
 **Yi Sang:** My darling daughter, being the clever, bright child she is, returned after swiftly completing her "homework" with nothing short of excellence. I am compelled to say the killing was faster, cleaner than any of us had expected. Haha... I am indeed proud of her.
 **Yi Sang:** And so we opened the vault and returned the puppy, still impaled by the spiral that turned not once since the animal was placed in the safe. And from that, my daughter discerned a revelation: that the time of one's life, too, may be deferred within the confines of the Vault. She realized it could serve as a sanctuary she could use to hide from us whenever she so wished.
 **Yi Sang:** The new "daughter" I have acquired recently is also rather talented... yet she has not the wondrous aptitude to perceive time, nor will she ever attain it. *sigh* I cannot help but find myself wondering when my darling daughter will come home to me...
-**Man Tied to a Chair:** …….
+**Man Tied to a Chair:** …
 **Yi Sang:** Pray, have you naught to say? I am allotted 7 minutes of paternal pride to extol my darling daughter.
 **Yi Sang:** An ideal dialogue requires parity. 5:5 is the ratio of the trading of words that is most desirable. Thus, you should speak—
 **Man Tied to a Chair:** *spit*
 **Man Tied to a Chair:** I hope you rot alive before you die, you psycho. The City's always been a vile place, but even that pales in comparison to scum like you!
 **Man Tied to a Chair:** Just you wait. One day, some piece of trash just as sick and twisted as you's gonna come for you and leave you a stinking corpse in a gutter somewhere!
 **Man Tied to a Chair:** Gah...! Kergh...
-**Yi Sang:** …….
+**Yi Sang:** …
 **Yi Sang:** Then is then, and now is now.
 **Yi Sang:** There ought to have been some 3 minutes remaining... It seems Hermes has obtained the desired reaction sooner than expected.
 **Yi Sang:** To produce such a length of a weapon, stabbing and killing the target before I could so much as swing it...
@@ -743,12 +743,12 @@ My gait is swifter than any in Hongyuan...
 **Yi Sang:** And yet, perhaps I desired to provoke you thus, to compel you into a raging fury and have you meet your demise within its roars.
 **Yi Sang:** Yes, for all one knows, that could have been a yearning of my own...
 **Yi Sang:** ... as the Prescript would have been executed even without resorting to a means such as this.
-**Yi Sang:** …….
+**Yi Sang:** …
 **Yi Sang:** Time to welcome back Miss Don Quixote now, is it?
 **Yi Sang:** Ahem... Then I must employ a gentler manner of speech.
 **Yi Sang:** Let's see... My first words to her should be...
 **Yi Sang:** "Has aught gone awry? You look as though you are sunken beneath a heavy gloom."
-…….
+…
 **@!($&$2w!:** Elimination of biosignal confirmed. Ending recording.
 **@!($&$2w!:** !($!CHV(@!#^$&%H2!!
 **@!($&$2w!:** ... Upload complete.
@@ -933,7 +933,7 @@ Only then did I finally realize...
 | 10102 | Południowa Sekcja 6 Stowarzyszenia Seven: historia Yi Sanga | PL |
 | 10103 | Zabójca Rodu Ostrza: historia Yi Sanga | PL |
 | 10104 | Rozkwitłe E.G.O::Krzew Korzenny: historia Yi Sanga | PL |
-| 10105 | Fikser Biura Trzonowca: historia Yi Sanga | EN (fallback) |
+| 10105 | Fikser Biura Trzonowca: historia Yi Sanga | PL |
 | 10106 | Agent porządkowy 3. poziomu W Corp.: historia Yi Sanga | PL |
 | 10107 | Pierwszy oficer Pequoda: historia Yi Sanga | EN (fallback) |
 | 10108 | Południowa Sekcja 4 Stowarzyszenia Dieci: historia Yi Sanga | EN (fallback) |
@@ -941,7 +941,7 @@ Only then did I finally realize...
 | 10110 | P10110 | PL |
 | 10111 | P10111 | PL |
 | 10112 | P10112 | EN (fallback) |
-| 10113 | P10113 | EN (fallback) |
+| 10113 | P10113 | PL |
 | 10114 | P10114 | EN (fallback) |
 | 10115 | P10115 | PL |
 | 10116 | P10116 | EN (fallback) |

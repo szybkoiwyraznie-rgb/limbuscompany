@@ -600,30 +600,30 @@ Jeżeli jego HP jest poniżej 50%, nakłada dodatkowo 2 Wzrosty Poziomu Obrony
 
 #### Kwestie
 
-- **Pozyskanie Tożsamości:** Zlecenie przyjęte. To Faust. Wyruszam do lokalizacji chronionego celu.
-- **Poranne powitanie:** Bezpieczny poranek. Jak zawsze zobowiązujemy się zapewnić bezpieczeństwo okolicznych terenów. Miłego dnia.
-- **Popołudniowe powitanie:** Melduję: podczas południowego patrolu nie wykryto żadnych nieprawidłowości. Ah… Nie ma potrzeby martwić się, czy spożyłyśmy posiłek. Podczas gdy Faust je, jej partnerka obsługuje patrol. O, i nie ma potrzeby martwić się o wspominaną partnerkę; Faust pracuje z wybitną jednostką z Sekcji 4. Faust pozostaje jednak nadrzędna.
-- **Wieczorne powitanie:** W porze nocnej… Proszę pozostawać w bliskiej odległości od Faust. Zawężone pole widzenia może opóźnić manewry ochronne.
-- **Rozmowa 1:** Ochrona terytorium wymaga znaczących sił ludzkich, jak i indywidualnych zdolności, skoro personel musi być rozstawiony na całym obszarze kontraktu. Choć usługa jest kosztowna… dodatkowe bezpieczeństwo warte jest ceny.
-- **Rozmowa 2:** Przy kontraktach ochrony terytorium staramy się nosić cywilne ubrania. Lepiej skryć się na jawnym krajobrazie, by rozpoznać tych, którzy chcą skrzywdzić naszych klientów.
-- **Rozmowa 3:** Nie wszyscy agenci Zwei przyjmują kontrakty ochrony terytorium. Oczywiście, ochrona terytorium nie jest też wyłącznym przeznaczeniem Sekcji 4.
-- **Rozmowa po synchronizacji 1:** Normalnie kontrakty te podpisuje się, gdy klient zleca ochronę kilku celów. Dlatego… często kończy nam się na bronieniu klientów przed wieloma zagrożeniami. I Faust także.
-- **Rozmowa po synchronizacji 2:** Czy moja praca jest wyczerpująca, pytasz? Takie szczegóły nie wchodzą w zakres moich rozważań. Faust rozważa wyłącznie bezpieczeństwo chronionych przez siebie celów.
-- **Bezczynność:** Jeśli nic więcej, chciałabym wyruszyć na następny zaplanowany patrol.
-- **Synchronizacja:** Tak, istotnie. To naturalne, że większe zobowiązania powierza się lepszym agentkom. Liczę na owocną współpracę.
-- **Wybór do składu:** W pogotowiu.
-- **Wejście na etap:** Otrzymano zlecenie ochrony.
-- **Wybór w walce:** Czy inne terytoria wymagają mej uwagi?
-- **Rozpoczęcie ataku:** Przechodzę do ochrony.
-- **Przełamanie wroga:** Zostałeś unieruchomiony.
+- **Pozyskanie Tożsamości:** Faust, odebrano. Udaję się tam, skąd przyszła prośba o ochronę.
+- **Poranne powitanie:** Bezpieczny poranek. Dziś również dołożymy wszelkich starań o bezpieczeństwo terenu. Miłego dnia.
+- **Popołudniowe powitanie:** Melduję, że południowy patrol również nie wykazał problemów. Ach… o posiłek nie trzeba się martwić. Kiedy Faust je, patrolem zajmuje się druga osoba z jej pary. Ach, to również talent z Sekcji 4, więc nie ma powodu do obaw. Choć Faust jest lepsza.
+- **Wieczorne powitanie:** Nocą… proszę w miarę możliwości trzymać się bliżej Faust. Pole widzenia się zawęża, więc ochrona może reagować wolniej niż za dnia.
+- **Rozmowa 1:** Ochrona terenu wymaga wielu ludzi i umiejętności każdego z nich. Trzeba przecież obsadzić cały teren objęty umową. Dlatego jest kosztowna… ale skuteczność możemy zagwarantować.
+- **Rozmowa 2:** Przy ochronie terenu w miarę możliwości działamy w cywilnych ubraniach. Kto nie rzuca się w oczy, łatwiej wyłapie tych, którzy czyhają na chronionych.
+- **Rozmowa 3:** Nie wszyscy w Zwei zajmują się ochroną terenu. Oczywiście nasza Sekcja 4 również nie zajmuje się wyłącznie nią.
+- **Rozmowa po synchronizacji 1:** Zwykle tę umowę zawiera się, gdy chronionych osób jest wiele. Tym samym… oczekuje się od nas ochrony klientów przed wieloma wrogami. Faust również.
+- **Rozmowa po synchronizacji 2:** Pyta pan, czy ta praca jest ciężka? Nie zastanawiałam się nad tym specjalnie. Faust myśli wyłącznie o bezpieczeństwie chronionych.
+- **Bezczynność:** Jeśli nie ma szczególnej sprawy, wolałabym zająć się następnym patrolem z grafiku.
+- **Synchronizacja:** Rozumiem. To słuszne, by osoba bardziej kompetentna odpowiadała za większy teren. Liczę na współpracę.
+- **Wybór do składu:** Gotowa.
+- **Wejście na etap:** Prośba o ochronę, odebrano.
+- **Wybór w walce:** W innym sektorze też są problemy?
+- **Rozpoczęcie ataku:** Chronię.
+- **Przełamanie wroga:** Raczej się nie ruszy.
 - **Przełamanie:** Ugh…
-- **Pokonanie wroga:** Wrogowie wyeliminowani.
-- **Własna śmierć:** Nie martw… się. Moi koledzy… będą… chronić…
-- **Udana próba:** Problem elementarny.
-- **Nieudana próba:** To nie leżało w kompetencjach Faust.
-- **Zwycięstwo:** Zlecenie ochrony zrealizowane. Powrót do patrolu.
-- **Zwycięstwo EX CLEAR:** Zajęliśmy się wszystkimi potencjalnymi kłopotami w tym terytorium. Zakończmy dzisiejszy patrol tutaj.
-- **Porażka:** Wszystko… w porządku. W Zwei są inne tarcze. Proszę przemyśleć decyzję o rozwiązaniu naszego kontraktu…
+- **Pokonanie wroga:** Wyeliminowano siły wroga.
+- **Własna śmierć:** Proszę… się nie martwić. Inni… klienta…
+- **Udana próba:** Takie problemy są proste.
+- **Nieudana próba:** Problem nie dla Faust, jak widać.
+- **Zwycięstwo:** Zadanie ochrony wykonane. Wracajmy do patrolu.
+- **Zwycięstwo EX CLEAR:** Wszystkie przewidywane problemy na tym terenie rozwiązane. Na dziś kończymy patrol.
+- **Porażka:** Nic… mi nie jest. Nie jestem jedyną tarczą Zwei. Co do rozwiązania umowy, proszę to jeszcze dobrze przemyśleć…
 
 ### 000 Południowa Sekcja 4 Stowarzyszenia Seven — Faust
 
@@ -728,30 +728,30 @@ Jeżeli sojusznik, który otrzymał ten efekt, jest Fikserem Stowarzyszenia Seve
 
 #### Kwestie
 
-- **Pozyskanie Tożsamości:** Witamy. Przyjmę tu zamówienie.
-- **Poranne powitanie:** Ta bufetowa nieustannie tętni ruchem, lecz teraz trwa jej największe oblężenie. Całkiem zrozumiałe — przeżyć dzień bez filiżanki herbaty to potykać się przez niego z umysłem na wpół rozbudzonym.
-- **Popołudniowe powitanie:** Wyznaczenie pory na szybkie drugie śniadanie albo pięciogodzinną herbatę to mądry wybór Kierownika, skoro wiadomo, że poprawia sprawność pracy. Przyjmę tu zamówienie.
-- **Wieczorne powitanie:** Przyjmujemy zamówienia do późnych godzin — dla kolegów na nocnych zmianach czy nadgodzinach. Jeśli masz dziś wolne, czy mogę zaparzyć ci porządną herbatę z nutą sherry lub brandy?
-- **Rozmowa 1:** Ta bufetowa to prowadzony przez pracowników lokal, założony przez członków Stowarzyszenia Seven, którzy kochają herbatę ponad wszystko na świecie. Zmiany są całkowicie ochotnicze, a w wolnych chwilach wracamy do naszych zwykłych obowiązków. A, i oczywiście cały zysk idzie na zakupy lepszych gatunkowo liści herbaty i imbryków.
-- **Rozmowa 2:** MLEKO!...powinno już być w filiżance, zanim naleje się herbatę. Tak brzmi nasz… polecany sposób.
-- **Rozmowa 3:** Chciałbyś… lodu? Wybacz, ale ten lokal nie serwuje herbaty 'mrożonej'. Jeśli to niema kłopotu, czy mogę poświęcić chwilę twego czasu, by wyłożyć, czemu czarna herbata musi być delektowana w wysokich temperaturach?
-- **Rozmowa po synchronizacji 1:** Ah, jestem zajęta w obecnej chwili. Choć zawsze cieszą mnie nasze dysputy herbaciane, muszą poczekać.
-- **Rozmowa po synchronizacji 2:** Precyzyjna etyka pracy i talent do zaparzania herbaty smaku dokładnego i czystego. Faust uważa to za swoje dwa nadrzędne cele.
-- **Bezczynność:** Przeparzenie herbaty to dopuszczenie do głosu smaków nieczystych. Proszę tego się wystrzegać.
-- **Synchronizacja:** Tak, oczywiście. Możesz przywołać mnie w każdej chwili, gdy zajdzie potrzeba. Chyba że to pora herbaty, rzecz jasna.
-- **Wybór do składu:** Pilne zamówienie, prawda?
-- **Wejście na etap:** Spotkam się z tobą na polu akcji.
-- **Wybór w walce:** Zanim herbata ostygnie.
-- **Rozpoczęcie ataku:** Nieskazitelnie.
-- **Przełamanie wroga:** Jak rozsypane listki herbaty.
+- **Pozyskanie Tożsamości:** Zapraszam. Zamówienia przyjmuję tutaj.
+- **Poranne powitanie:** Nie ma pory, by w tym miejscu nie było tłoku, ale najciaśniej jest właśnie teraz. Bez herbaty, która budzi poranek, cały dzień byłby rozkojarzony.
+- **Popołudniowe powitanie:** Przerwa na herbatę, by na chwilę ochłonąć, to z punktu widzenia wydajności pracy decyzja najrozsądniejsza. Zamówienia przyjmuję tutaj.
+- **Wieczorne powitanie:** Dla członków Stowarzyszenia na nocnej zmianie przyjmujemy zamówienia do późna. Jeśli ma pan wolne, może herbata z odrobiną sherry albo brandy?
+- **Rozmowa 1:** Tę kafejkę prowadzą sami ci członkowie Stowarzyszenia Seven, którzy kochają herbatę bardziej niż ktokolwiek. Wszyscy pracują tu ochotniczo, a gdy nie mają dyżuru, wracają do zwykłych zadań Stowarzyszenia. Ach, cały dochód idzie oczywiście na lepsze liście i lepsze dzbanki.
+- **Rozmowa 2:** Mleko! …Uprzejmie zalecamy, by w miarę możliwości wlać je do filiżanki przed herbatą.
+- **Rozmowa 3:** Lód…? Ach. Przykro mi, ale mrożonej herbaty nie podajemy. …Jeśli nie sprawi to kłopotu, czy mogę poświęcić chwilę na wyjaśnienie, dlaczego czarną herbatę należy pić gorącą?
+- **Rozmowa po synchronizacji 1:** Ach. W tej chwili wykonuję inne zadanie. Rozmowy o herbacie z panem zawsze sprawiają mi przyjemność, ale odłóżmy to na chwilę.
+- **Rozmowa po synchronizacji 2:** Precyzja w wykonywaniu zadań i talent do parzenia herbaty bez obcych posmaków. Faust uważa pogodzenie tych dwóch rzeczy za priorytet.
+- **Bezczynność:** Zbyt długie parzenie liści to jak pozwolić, by wypłynęły obce posmaki. Zalecam tego unikać.
+- **Synchronizacja:** Tak, z przyjemnością. Jeśli potrzebne są umiejętności Faust, proszę wzywać o każdej porze. Ach, z wyjątkiem pory herbaty.
+- **Wybór do składu:** Zamówienie ekspresowe?
+- **Wejście na etap:** Spotkajmy się na miejscu.
+- **Wybór w walce:** Zanim herbata wystygnie.
+- **Rozpoczęcie ataku:** Czysto.
+- **Przełamanie wroga:** …Jak pokruszone liście czarnej herbaty.
 - **Przełamanie:** Ach…
-- **Pokonanie wroga:** Nie ma już informacji do zdobycia.
-- **Własna śmierć:** Haah... Ale... nie ma nikogo... kto by mnie zastąpił na następnej zmianie...
-- **Udana próba:** Owoc skrupulatnej obserwacji.
-- **Nieudana próba:** …Powinnam była obserwować staranniej.
-- **Zwycięstwo:** Misja zakończona sukcesem. Ah, a teraz muszę wyruszyć na moją zmianę w bufecie. Więc, jeśli pozwolisz…
-- **Zwycięstwo EX CLEAR:** Herbatę z mlekiem, proszę. Nalaną, nie wymieszaną. Istotnie, herbata smakuje lepiej, gdy jest ci podana, niż gdy sam ją serwujesz.
-- **Porażka:** To było… nieoczekiwane. Musimy wypić za mało herbaty. Odczyńmy się na chwilę na herbatę przed następną próbą.
+- **Pokonanie wroga:** Więcej informacji z tego nie będzie.
+- **Własna śmierć:** Ha… Nie ma kto… przejąć… mojej następnej zmiany w kafejce…
+- **Udana próba:** Efekt drobiazgowej obserwacji.
+- **Nieudana próba:** …Patrzyłam, ale nie obserwowałam.
+- **Zwycięstwo:** Zadanie zakończone sukcesem. Ach, mam zaraz zmianę w kafejce. Pozwolę sobie odejść.
+- **Zwycięstwo EX CLEAR:** Herbata z mlekiem. Nie mieszać, delikatnie nalać, proszę. Jednak najlepsza jest herbata, którą zaparzy ktoś inny.
+- **Porażka:** Nie poszło zgodnie z zamierzeniem… Pewnie przez niedobór herbaty. Zróbmy przerwę na herbatę i spróbujmy ponownie.
 
 ### 000 Lobotomy E.G.O:: Żal — Faust
 
@@ -880,30 +880,30 @@ Gdy 1 Sojusznik z najniższą Szybkością prowadzi Starcie, jeżeli jego cel ma
 
 #### Kwestie
 
-- **Pozyskanie Tożsamości:** Rozpoczynam pracę nad Wyodrębnioną Anomalią T-01-54.
-- **Poranne powitanie:** Dzień dobry, Kierowniku. Proszę o dzisiejszy zstępujący spis Prac nad Anomaliami — przekażę go zespołowi.
-- **Popołudniowe powitanie:** Zdaje mi się, że Urzędnicy smacznie jedzą razem lunche. Nam, agentom Zespołu Kontroli, nie szczególnie podoba się jedzenie w grupach… Ale zastanawiam się, czy tego chciałaby pani Malkuth.
-- **Wieczorne powitanie:** Postęp pracy: 95%. Nie powinno być dziś kłopotu z osiągnięciem naszego celu PE-Boxów. Dobra robota.
-- **Rozmowa 1:** 'Porzucony Morderca'? Hm. Wyróżnia się chyba tym, że nie ma szczególnych preferencji co do jakiejkolwiek Pracy. Zdaje się jednak, że unikanie Pracy Tłumienia jest wskazane.
-- **Rozmowa 2:** Przewiduję niewiele kłopotów, o ile przydzielony pracownik ma porządne rozumienie tej Pracy. Zły wynik może jednak doprowadzić do wyrwania się Anomalii z wyodrębnienia.
-- **Rozmowa 3:** Kombinezony E.G.O przydzielone nam zdają się odpowiednie. Słyszę jednak doniesienia od pracowników o słabszej odporności psychicznej, że wrażenie jest takie, jakby kaftan zaciskał się wokół nich. Te kombinezony są słabe przeciwko BIAŁYM obrażeniom, w końcu…
-- **Rozmowa po synchronizacji 1:** Ten E.G.O Gift nie jest tak nieprzyjemny, jak oczekiwałam. Choć wyposażono mnie w niego bez mej wiedzy.
-- **Rozmowa po synchronizacji 2:** Ciekawi mnie: jak to jest, gdy jego głowa powoli zamienia się w metal? Czy to czuje? Czy głowa mu dzwoni, gdy ten młot miażdży naszych wrogów?
-- **Bezczynność:** …Znowu te stukotliwe hałasy…
-- **Synchronizacja:** Kapitan Zespołu Kontroli, agentka Faust. Rozpoczynam stłumienie Próby Zielonego Świtu, zgodnie z rozkazem Kierownika.
-- **Wybór do składu:** Jestem gotowa.
-- **Wejście na etap:** Przygotowania do stłumienia.
-- **Wybór w walce:** Czy wymagasz wykonania większej ilości Pracy?
-- **Rozpoczęcie ataku:** Potwierdzono wyrwanie się z wyodrębnienia.
-- **Przełamanie wroga:** Istota słabnie.
-- **Przełamanie:** Ej…
-- **Pokonanie wroga:** Wyrwana istota zneutralizowana.
-- **Własna śmierć:** Praca Tłumienia nieudana...
-- **Udana próba:** To była odpowiednia praca poboczna.
-- **Nieudana próba:** Ta Praca nie leży w moich kompetencjach… Odnotuję to w dzienniku.
-- **Zwycięstwo:** Możemy tu zakończyć Pracę Tłumienia. Powrót do zarządzania.
-- **Zwycięstwo EX CLEAR:** Zagrożenie stłumione. Polecam zaznajomić się z tymi alarmami. Faust wie, że mamy wiele dni do 50. dnia.
-- **Porażka:** Praca Tłumienia Zespołu Kontroli nieudana. Zwracam się o wsparcie do innych działów…
+- **Pozyskanie Tożsamości:** Rozpoczynam pracę z Anomalią w izolatce, T-01-54.
+- **Poranne powitanie:** Ach, dzień dobry, Kierowniku. Jeśli przygotuje pan kolejność dzisiejszych prac z Anomaliami, przekażę ją zespołowi.
+- **Popołudniowe powitanie:** Personel biurowy chyba zbiera się zgodnie na wspólny posiłek. My, kadra kierownicza Zespołu Kontroli, nie jadamy specjalnie w grupach… Czy pani Malkuth by tego chciała?
+- **Wieczorne powitanie:** Dzisiejsze prace ukończone w 95%. Wygląda na to, że osiągniemy planowany PE-BOX. Dziękuję za dzisiejszy trud.
+- **Rozmowa 1:** Chodzi o “Porzuconego Mordercę”? Cechą charakterystyczną jest to, że nie preferuje szczególnie żadnej pracy. Ach, pracy Represji wydaje się lepiej unikać.
+- **Rozmowa 2:** Jeśli zajmie się nim pracownik, który rozumie pracę z Anomaliami, nie powinno być większych problemów. Jednak zły wynik pracy prowadzi do ucieczki Anomalii… Proszę o tym pamiętać.
+- **Rozmowa 3:** Przydzielony E.G.O Suit wydaje się całkiem używalny. Jest słaby na obrażenia WHITE, więc pracownicy o wątłej psychice skarżą się czasem, że czują, jakby ten kaftan ich ściskał…
+- **Rozmowa po synchronizacji 1:** E.G.O Gift, który nie wiadomo kiedy się pojawił, jest mniej uciążliwy, niż się spodziewałam.
+- **Rozmowa po synchronizacji 2:** Jakie to uczucie, gdy głowa zmienia się w żelazo? Czy za każdym razem, gdy miażdżę wroga tym młotem, czuje się, jakby walono w jego głowę?
+- **Bezczynność:** …Znowu odgłos uderzania głową…
+- **Synchronizacja:** Faust, szefowa Zespołu Kontroli, kadra kierownicza. Zgodnie z rozkazem Kierownika przystępuję do tłumienia Próby Zielonego Świtu.
+- **Wybór do składu:** Gotowa.
+- **Wejście na etap:** Przygotowuję się do tłumienia.
+- **Wybór w walce:** Potrzebna jest inna praca?
+- **Rozpoczęcie ataku:** Potwierdzam zbiegły obiekt.
+- **Przełamanie wroga:** Obiekt chyba słabnie.
+- **Przełamanie:** Och…
+- **Pokonanie wroga:** Zbiegły obiekt zneutralizowany.
+- **Własna śmierć:** Praca tłumienia nieudana…
+- **Udana próba:** Całkiem niezłe zajęcie jako zadanie poboczne.
+- **Nieudana próba:** Nieodpowiednia praca z Anomalią… Trzeba to zapisać w dzienniku.
+- **Zwycięstwo:** Na tym możemy zakończyć tłumienie. Wracam do pracy z Anomaliami.
+- **Zwycięstwo EX CLEAR:** Stłumiono. Radzę przywyknąć do alarmów. Faust wie, że do 50. dnia zostało jeszcze wiele dni.
+- **Porażka:** Zespół Kontroli nie zdołał stłumić. Prośba o wsparcie do kolejnego działu…
 
 ### 000 Zabójca Rodu Ostrza — Faust
 

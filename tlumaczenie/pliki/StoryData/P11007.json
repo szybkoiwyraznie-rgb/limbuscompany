@@ -1,0 +1,229 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Późna noc. Mielizna, na której nie pali się ani jedno światło.",
+      "kr_sha256": "e43dcf69c16629372e26537b98199c626f538a59c6028d316c52a80b5558897f",
+      "en_sha256": "ae7090ede3f8ab7970cbd5105a68163d879e777c129e2352f5534d930f19f215"
+    },
+    "dataList[id=10].content": {
+      "pl": "To pewnie schemat obwodu, który rozpisał mu ktoś z pracy.",
+      "kr_sha256": "640a28028913dc45041b7bdb42458915ad7d96e0e5f61118a571bab0f7ba59b8",
+      "en_sha256": "7820ef1c36de277f615c212110d451ae4e5d19c98e7c719efece91d42b5776e7"
+    },
+    "dataList[id=11].content": {
+      "pl": "Dobra… Teraz połączenie obwodu…",
+      "kr_sha256": "f06649b43ba3d697be9edd5d078801685bc5271ab91c41cfcaabaf08b003741c",
+      "en_sha256": "fbdb1f5885257771965464453e2572a41be3eaac0db5aa7e52a2b76ca359d8d5"
+    },
+    "dataList[id=12].content": {
+      "pl": "Trzzzt.",
+      "kr_sha256": "b6be773ab2fd827c1f9f334b688346f17f16fe4e3f8ab911f357c50147c8ec40",
+      "en_sha256": "8c13d659582c2dd99a4bf935235a4aecfb3b03b855edf31730fc0a4b75cda2a5"
+    },
+    "dataList[id=13].content": {
+      "pl": "Tym razem zamiast błyskających iskier unosi się cicho smużka dymu.",
+      "kr_sha256": "a50d74392a08c88035ef9d3eb4fc90a85d5e44931aaec00158494e5154e2d229",
+      "en_sha256": "4a9d52cbc4cc19152b53c11224ddcd7f2ba8d151c6ffef5b77591c45b02562d5"
+    },
+    "dataList[id=14].content": {
+      "pl": "Dym z lutowania był chyba dość gryzący, bo dziecko mocno marszczyło brwi.",
+      "kr_sha256": "d4e34c6efac54acb06d5d5d5947a50c301fc438fdc5d50474d873dc36bfad331",
+      "en_sha256": "d284139949e1c410eaa70afa55611dd3add33b81afd810472f55f493717d7fc8"
+    },
+    "dataList[id=15].content": {
+      "pl": "Khe… Fuu, no to teraz…",
+      "kr_sha256": "b156a34503181d18518bfa82492fda119ee9d96640dc02a7d19e73f94444dab9",
+      "en_sha256": "5d375c9dd238e4fad5a0816a7afd8a1aca71d14fb7c938c76812b17bb5997421"
+    },
+    "dataList[id=16].content": {
+      "pl": "Kliknięcie i buczące drgania, jakby popłynął prąd.",
+      "kr_sha256": "9b71e3c3ab7230110862bb76f86023771c52fd64a55873fc2235eb080ac3ba71",
+      "en_sha256": "4051607dad838f61c0b9647a7cb211a1e153f5852e9403a9ea78e9f052e07919"
+    },
+    "dataList[id=17].content": {
+      "pl": "Dziecko z całego serca liczyło, że udało mu się przerobić broń jak należy.",
+      "kr_sha256": "28414e93cf1c04b3baf1dc623ac57b3e70a020be72317ee3cfab333611bfd8bf",
+      "en_sha256": "ebe00c737e05daf861a062f77c3f56772556b39f6297d9cab62dc2ac80f1ee25"
+    },
+    "dataList[id=18].content": {
+      "pl": "Ale…",
+      "kr_sha256": "9ce1e359485c43aa8c497e4c05e8b8961c314c040449910ba827b9fea1a515b5",
+      "en_sha256": "24c45b9a8136d2019fb4ba548f28e6ef5719ea73a47d91e3243dad37144f1c75"
+    },
+    "dataList[id=19].content": {
+      "pl": "Pfff.",
+      "kr_sha256": "5d16da71d6e8215d85e7e34422294a13817f95ee75f7a0a91f5db5c51fd41f10",
+      "en_sha256": "83ff3808dc726db80a13afc2328cd1a9ae13fec8a9059e62838008905e3728cf"
+    },
+    "dataList[id=1].content": {
+      "pl": "Gdzieś na niej co jakiś czas pojawiał się i znikał niebieski błysk.",
+      "kr_sha256": "4e01e5b208941fa9a4c6a412c2037c0e4073eb821f5fea321edd2bb81106ded6",
+      "en_sha256": "105017645f42ff25c0f022286342280c51b5b0df53513254e464b1304d346e26"
+    },
+    "dataList[id=20].content": {
+      "pl": "Ach! Ach… czemu… Przecież nie ma powodu, żeby nie działało…",
+      "kr_sha256": "4a4d7a04fbd41055d82fb9703415d3bc75e7b10db88978d7fb9befc0c7320024",
+      "en_sha256": "4029dabd89c3b5d52fe831d39db791d059c30b03f498be6fc1410d0ac143c1fe"
+    },
+    "dataList[id=21].content": {
+      "pl": "Ciche westchnienie wypełniło pogrążony w ciszy warsztat.",
+      "kr_sha256": "fa871d27275d01b16fa603bf386a13dc1ce14a48d3805f48b8399820fa6d5e49",
+      "en_sha256": "9d3229016702fd6bd631cc5c117e6720908e1b40c3ffc994adb842b91c64841d"
+    },
+    "dataList[id=22].content": {
+      "pl": "Przez zgasły silnik broni ta cisza wydawała się dwa razy cięższa.",
+      "kr_sha256": "cffc38df64ee08601d9d7a284968e60b62e31d6940e9915685ceac7f0978014a",
+      "en_sha256": "20399699f18432bacacc721ee137c0351f079532abf3752cc3c19ec9565f74c5"
+    },
+    "dataList[id=23].content": {
+      "pl": "No dobrze… S-spróbujmy jeszcze raz.",
+      "kr_sha256": "d57fc36327470a8b3b586da27aeb0d5c8731b6550962a29c32e6d1e0850435df",
+      "en_sha256": "e90d78e32f839a78449a0d2538d766be73aa6300fb0f7e7ffeb77d1b10770d18"
+    },
+    "dataList[id=24].content": {
+      "pl": "Dziecko z rozpaczliwą miną chwyciło pęsetę i zaczęło ostrożnie sprawdzać płytkę obwodu.",
+      "kr_sha256": "9ee553418027661492cbdb87256118219e5b69dbc8324efed5850e9e8e22a81e",
+      "en_sha256": "78e5266d0bec2fe8b25a4e49ecf184e600d9a39fc9cb1be47114132c59d42163"
+    },
+    "dataList[id=25].content": {
+      "pl": "A jednocześnie w jego sercu raz po raz budził się niepokój.",
+      "kr_sha256": "4b3026e6b43d157cb4fb0af34d418db18bf8a2bf8aa2eeccbe4dc813f967c667",
+      "en_sha256": "5559a6715dde9d9f23dfbba6d38a212cdc3bc0200e788b855b78d55e58de9a45"
+    },
+    "dataList[id=26].content": {
+      "pl": "Samo wróciło z ksiąg jako ostatnie i odnaleziono je przed śmiercią głodową tylko dzięki szczęściu.",
+      "kr_sha256": "52eeccfc8fadfb2033e4ae2da4372ea854045285fef81150762dd447fff88dbe",
+      "en_sha256": "d17ba0f80f0068741c04f16902bf720361164a65098584c408b94a0410df9152"
+    },
+    "dataList[id=27].content": {
+      "pl": "Jakoś tak wyszło, że zaczęło pracować w stoczni, ale umiejętności, które przydawały się w czasach Fiksera, nie były tu specjalnie potrzebne.",
+      "kr_sha256": "64be5be03f295414940fe2856c435f598272d18e0a899d35aed41653ab8bb825",
+      "en_sha256": "59b0cba56c871eed5741c34718668ee8991b25f994045c6da7ca3639844248fe"
+    },
+    "dataList[id=28].content": {
+      "pl": "Kiedy chciało pomóc przy polowaniu… jego przywódczyni walczyła o wiele skuteczniej.",
+      "kr_sha256": "af42329e6c9d1d0c08328618b5a8ef0336aa175d7b7feacfd9f8ecc43fad935e",
+      "en_sha256": "636a037b17978871df8f1b1a6a3cc1f1d975f37d736f8a8bb93d51db46b70d60"
+    },
+    "dataList[id=29].content": {
+      "pl": "Kiedy chciało pomóc przy naprawach… ktoś inny z załogi miał o wiele zręczniejsze ręce.",
+      "kr_sha256": "69a1210d602af183e35d4d431c1248bb875e86ad272e13a1274e2d1651d10b61",
+      "en_sha256": "5a2b37c70d4a618365bdb13384d2c7f7adf1346e162874aac7f801325ed2d5f1"
+    },
+    "dataList[id=2].content": {
+      "pl": "Jak na latarnię morską był zbyt jaskrawy, jak na pożar - zbyt łagodny. Gdyby pójść za tym światłem…",
+      "kr_sha256": "e434c654693b58cfef2c381f1e41ed376fd3461c126f4bbb9c1fe6373010ba17",
+      "en_sha256": "cc73d6d7ab5763932fbba87a478038a34366fa0441d226d5f6021e8ee8af1789"
+    },
+    "dataList[id=30].content": {
+      "pl": "Niepokój - czy ktoś, kto nie nadaje się ani do tego, ani do tamtego, w ogóle na coś się przydaje - wciąż nie dawał dziecku spokoju.",
+      "kr_sha256": "aca8cc7b4ec07195d355cd531935d78562d00edab8ecd3439308084438e38b7b",
+      "en_sha256": "4b828395fc62359e423beaaf562870e69714fc18449a37270cc3631e156070bd"
+    },
+    "dataList[id=31].content": {
+      "pl": "…Ach, to tutaj!",
+      "kr_sha256": "060fb7b3fa6d84b3213304e803f88fc45b0e59de5640792bcdf1a946b64ee077",
+      "en_sha256": "2d0e6426900d392d442073ad93bc66fe6d8f206c74dd2d67ca0116020e037976"
+    },
+    "dataList[id=32].content": {
+      "pl": "Dlatego dziecko jest zdesperowane.",
+      "kr_sha256": "be172136f3d730a037db0bdad303bbcea1c405c4336d8599a6011bd690114b24",
+      "en_sha256": "1fc9e6ea7cff648d3bf2c3e96f1b1016dfb86866fa204e75615cb6fbe2857216"
+    },
+    "dataList[id=33].content": {
+      "pl": "Przerabiać swoją broń i przy tym uczyć się fachu od innych…",
+      "kr_sha256": "4fb5604cd084e660f39ce2feba8a8eda1ed2294baf9a2a23631559d0786faffa",
+      "en_sha256": "1a0b2543c0711d79fd76ba4d48c87e4705ebc02546e3a4efe97949fcf092512f"
+    },
+    "dataList[id=34].content": {
+      "pl": "I polować skuteczniej na <size=110%>śmiecio</size>kraby mocniejszą bronią.",
+      "kr_sha256": "86983049b4700a50cf65d8f0e48640d7a03653bb721738eff7f6ada1bcd20e1a",
+      "en_sha256": "89b89cf7718d62c3843730f2a5ebbeb2eaff99d7b33e32d0302d6ba9b7a16164"
+    },
+    "dataList[id=35].content": {
+      "pl": "…Gotowe!",
+      "kr_sha256": "5bcb07363394bb5db8aff859c5420041f2bc1421f0bcf56b71a4a8b0b9b98f58",
+      "en_sha256": "e82d170bcb7ca8263af6acbfd089a20b6ed41aeaf1f4e7b172b5eb405fa18fe7"
+    },
+    "dataList[id=36].content": {
+      "pl": "Bo tylko w ten sposób może się na coś przydać.",
+      "kr_sha256": "ae2723515300812e6e68cd80ad394cd638f1f07cea3261913d6e7f8b022e2f8d",
+      "en_sha256": "5e3881f1fa5d53038d1f24ff5a9aaf97ec1ff2af608e1654139a384761b80b90"
+    },
+    "dataList[id=37].content": {
+      "pl": "Świetnie! Teraz jak jutro wypróbuję to na polowaniu…",
+      "kr_sha256": "e6212c52878be230a2c6db91991f047577833c652f6df54a67ae44c82ae04c5d",
+      "en_sha256": "48d5a76d088941b97fdb9d62c02f5035351493dad193e74ef3ae692d827c08f1"
+    },
+    "dataList[id=38].content": {
+      "pl": "Ale nie wszystko idzie tak łatwo.",
+      "kr_sha256": "e1f673cf35f226e0db9bea56d9667a4448313ec69c88f17b6e58f5aff3e616db",
+      "en_sha256": "cc37b2eb95c4e51006435fb47d02f6a742aa7e3a86fcf3a7f576647b577175b4"
+    },
+    "dataList[id=39].content": {
+      "pl": "Hm… Niby działa, ale jakoś tak średnio…",
+      "kr_sha256": "06d9365fcc0c82c5450b306e04c9ba9d181db36dc3581f06b31746ae20ae36a6",
+      "en_sha256": "062bb2f127ab18ba669a195da9e69fc67427f9c514d0f41ffbb69b3193ef8eff"
+    },
+    "dataList[id=3].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=40].content": {
+      "pl": "Broń najwyraźniej nie dała się przerobić tak, jak dziecko sobie wymyśliło.",
+      "kr_sha256": "cfaf0db50053f94319638c938579abf2791a5c2f90e5b5ba04b6a393b009a125",
+      "en_sha256": "18c957b3503f404e09b7b7dea9f4d829f85626c7ac15d31feb506f01f3307b0c"
+    },
+    "dataList[id=41].content": {
+      "pl": "Z niezbyt zadowoloną miną dziecko z trudem cięło kolejne <size=110%>śmiecio</size>kraby.",
+      "kr_sha256": "478f33e90dbdf1049b77bab00c6155ec997f37728a08c7eb52dbbf690ec861f2",
+      "en_sha256": "133081ca5997f705329686e9a7e5d7ef7fc21c5010ef5c37145ca5870889af02"
+    },
+    "dataList[id=42].content": {
+      "pl": "Może przełożenie tam, gdzie zaczepiony jest łańcuch, było złe… Dobra, jak wrócę, to zapytam.",
+      "kr_sha256": "0febe35b42fcda8ca50a495078c0849026727365a12a696ee8eeb971c97a16b6",
+      "en_sha256": "a6041b25a090428441d9c2a1bcfb3397f3440a702343e2e89ce971dae4096da2"
+    },
+    "dataList[id=43].content": {
+      "pl": "A jednak dziecko się nie poddaje.",
+      "kr_sha256": "753ddac387907af03bf7cde850934b7f7ef1867ea113349813a0e279ed5f460a",
+      "en_sha256": "578f9c968dc8d33c4ff17feebf75ff65eea756266ce385e76ab99617f64307e3"
+    },
+    "dataList[id=44].content": {
+      "pl": "Będzie się tego trzymać do końca, byle znaleźć lepszą drogę.",
+      "kr_sha256": "ece957e34c5cef223b1dee419ba6876b4eb6c99f463f8e59b8a6c010b815b78e",
+      "en_sha256": "5582ace4f9b98214df3243d707c0813d3b2cb2e3b44c38033dfede26c29a04ce"
+    },
+    "dataList[id=4].content": {
+      "pl": "Znalazłoby się dziecko, które rozbebeszyło wielką broń i raz po raz sypało iskrami spawania.",
+      "kr_sha256": "a5266a4f4c2100a87e8cd11d691ee202e68ec1bab90a956a7007a2e20ac4c0af",
+      "en_sha256": "82304a3fac2a0161edc1e692eb12d2394fe6d3e46449f2902d58f18168aa6493"
+    },
+    "dataList[id=5].content": {
+      "pl": "Hmm… Zobaczmy…",
+      "kr_sha256": "8d43ad962f2600b467d136f83fae97d5b1dcc300231a8b3cfd9ad131e42a8652",
+      "en_sha256": "2a312b754aeec4f945254f66901706b8e43dbb18fae663610f222441e624eecc"
+    },
+    "dataList[id=6].content": {
+      "pl": "Mówili, że jak spoina wyjdzie tu za gruba, to wpłynie na elektronikę… W-więc jak najmniej…",
+      "kr_sha256": "4c4071a360b79436975c156ffba5d41efae1b14725ffd7fb5f79422d810da171",
+      "en_sha256": "823f19a56eb445f32b25c3e883870beed2689e0bda50571b0bf4a74c3ba90d20"
+    },
+    "dataList[id=7].content": {
+      "pl": "Bzzt, bzzt.",
+      "kr_sha256": "bd337eb6b28859c7932cdb9cc33fbb7a5153a54b80beb710103e9d572e9ce845",
+      "en_sha256": "d09368951ac29d767108d70c63b15c8b61fdb97a088d7bdaba424aa5e2170798"
+    },
+    "dataList[id=8].content": {
+      "pl": "Fuu… A potem… co mówili, że mam zrobić?",
+      "kr_sha256": "296c0e608b788b10162f6ee284617487b08b13b99673537b2b0cdb4cf17bd2c8",
+      "en_sha256": "be2c15f7f39efb6bd70146dc3cd3bf493fd2ac0d9e0b86c187ea7d2486cf6f4e"
+    },
+    "dataList[id=9].content": {
+      "pl": "Dziecko zsuwa nieco gogle i przy wątłym świetle małej lampki czyta, co zapisano na karteczce.",
+      "kr_sha256": "b61f7ad6362ddde4c9e7db8e1d774776a56e0f5d8929b20f5f31d8d36ebe6aec",
+      "en_sha256": "2c3fc9fdae412fbd4a8aa40b580f4a6286b5ebe26f85876bfdc6388c69daa5f4"
+    }
+  }
+}

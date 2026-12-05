@@ -141,50 +141,50 @@ Nie musiało odpowiadać. Czy to prawda, czy nie, i tak nic nie zmieni faktu, ż
 
 ## Południowa Sekcja 4 Stowarzyszenia Zwei: historia Gregora
 
-**Gregor** (*Zwei Section 4*): Okay– client fella, why don't we take a quick smoke break right here?
-**Troubled VIP** (*???*): What? Another one?
-**Gregor:** Come on, we won't have another chance for a smoke break after this point. You'll thank me later, trust me.
-**Troubled VIP:** Hmm...
-**Gregor:** And uh, if I could borrow a light...
-The child casually reached out to the client, speaking jovially.
-They could almost be mistaken for two old pals from a distance.
-There are many ways in which the Zwei Association conducts their protection contracts, but proximity protection is the most commonly requested one among them.
-Staying in close proximity to the client, controlling variables in unanticipated circumstances around them.
-The child had been exclusively taking these contracts for quite some time.
-**Intense Bodyguard** (*???*): Stop right there. Maintain your distance from the VIP.
-**Gregor:** Aw, big guy… What are you so anxious about? This isn't your first day at work, is it?
-**Intense Bodyguard:** I don't know how the Zwei work, but this is not how we do things at our office.
-**Gregor:** Sheesh... If you're going to act that obvious about it, might as well make our client hold a sign that says "I know you're there! Try and get me!"
-The child sighed, puffing a heavy plume of smoke, and continued.
-**Gregor:** The best case scenario is where we DON'T have a 'situation'. It's the best of both worlds, right? No fuss, no muss and we still get paid. Free money.
-**Troubled VIP:** Um... I'm standing right here, you know.
-**Gregor:** Huh? Oh, right. My bad, my bad. Ha ha.
-The client was beginning to seem rather worried.
-**Troubled VIP:** I didn't feel safe enough with a Fixer from an office, so I paid a fortune to hire a bodyguard from the Zwei Association's Section 4...
-**Troubled VIP:** But I didn't expect them to send some old guy who doesn't understand the concept of personal space...
-**Gregor:** Some old guy? Come on...
-**Troubled VIP:** I thought the Zwei Association Fixers were of a more intense nature, adamantly abiding by their procedures and principles.
-**Gregor:** Huh? We are? Well... The coat does make me look a bit stuffy, don't it now?
-**Troubled VIP:** That's not what I...
-**Gregor:** Well, why does it matter how I look? It's all good as long as I do my job, right? Just...
-**Gregor:** ...like this.
-The child suddenly raised his leg and kicked the other bodyguard to the ground.
-**Troubled VIP:** Wha?!
-**Gregor:** Hey! Easy there, client fella. I'm not stabbing you in the back. I'm...
-Before he finished his sentence, numerous blades struck the spot where the bodyguard stood mere moments ago.
-**Gregor:** ...saving the big guy's life. You can thank me later!
-The child nonchalantly threw off his overcoat and stood between the client and the assailants.
-At the exact spot where an assailant's blade was striking.
-**Gregor:** Hyup!
-Underneath the overcoat was the "stuffy" navy-hued coat signifying his membership at the Zwei Association...
-And underneath his glove was his steel prosthetic arm.
-**Gregor:** Boy, there's a lot of 'em.
-Sparks flew from the Zweihänder that stopped the blade, glimmering brighter than the embers of the child's cigarette. The assailant had swung the blade with such might that, had it struck, it could have more than bisected the client.
-But the child easily held his ground.
-With his left hand, the child flicked the ashes off his cigarette, as though one hand was more than enough to withstand the strength behind the blade.
-And he remarks.
-**Gregor:** Hey... client fella? I can take care of this before my cig burns out. So just hang back and relax, okay?
-**Gregor:** Zwei is your shield, after all.
+**Gregor** (*Zwei Section 4*): No~ kliencie, tu sobie zapalimy jednego i idziemy dalej.
+**Troubled VIP** (*???*): Co? Znowu?
+**Gregor:** Ojej, jak tu przejdziemy, to długo nie będzie gdzie zapalić, mówię ci. Jeszcze mi potem podziękujesz.
+**Troubled VIP:** Hm…
+**Gregor:** I tego… ogień by się znalazł…
+Dziecko ze śmiechem w głosie wyciągnęło jakby od niechcenia palce w stronę klienta.
+Z daleka można by bez trudu wziąć ich za starych kumpli.
+Zwei chroni klientów na wiele sposobów, ale jeśli wskazać najpowszechniejszy, to będzie nim pewnie ochrona osobista.
+Z najbliższej odległości panować nad nagłymi sytuacjami, które wyskakują znienacka.
+Dziecko od dawna zajmowało się wyłącznie ochroną osobistą.
+**Intense Bodyguard** (*???*): Dość. Zbyt bliski kontakt z VIP-em.
+**Gregor:** Ojej… Wielkoludzie, czemu taki sztywny? Pierwszy raz w tej robocie?
+**Intense Bodyguard:** Nie wiem, jak pracuje Zwei, ale nasze biuro nie toleruje takiego zachowania.
+**Gregor:** No wiesz… Jak tak wszystko robisz na pokaz, to jakby klient chodził i rozpowiadał: “Wiem, że napadniecie, wszystko gotowe, no dalej!”
+Dziecko wypuściło gęsty dym i ciągnęło dalej z westchnieniem w głosie.
+**Gregor:** Najlepiej, żeby żadna “sytuacja” w ogóle się nie wydarzyła. Siły się nie traci, a kasa leci. Fajnie, nie? Co?
+**Troubled VIP:** Eee… Nie wypada chyba mówić tak przy zleceniodawcy?
+**Gregor:** Hę? A, przepraszam, przepraszam. Ha, ha.
+W oczach tej osoby, którą nazywano klientem, czaił się niepokój.
+**Troubled VIP:** Sam Fikser z biura nie dawał mi spokoju, więc za ciężkie pieniądze doszedł jeszcze ktoś z Sekcji 4 Stowarzyszenia Zwei…
+**Troubled VIP:** A tu przysyłają takiego namolnego wujaszka…
+**Gregor:** Zaraz “wujaszka”, ostro…
+**Troubled VIP:** Zdawało mi się, że w Stowarzyszeniu Zwei są ludzie bardziej nieugięci, twardo trzymający się zasad.
+**Gregor:** Hę? Tak? No w sumie… ten płaszcz wygląda trochę sztywno. Nie?
+**Troubled VIP:** Nie o to…
+**Gregor:** E tam, co za różnica, jak to wygląda z zewnątrz, byle robota była dobrze zrobiona? No więc…
+**Gregor:** Na przykład tak.
+Dziecko nagle uniosło nogę i jednym pchnięciem stopy przewróciło ochroniarza z drugiego biura.
+**Troubled VIP:** Ojej?!
+**Gregor:** Ach! Tylko bez nieporozumień, kliencie. To żadna zdrada…
+Chwilę później w miejsce, gdzie stał ochroniarz, wbiło się mnóstwo ostrzy.
+**Gregor:** Tylko ratunek. Wielkoludzie, mógłbyś okazać trochę wdzięczności~
+Rzucając żarcikami, dziecko zrzuciło wierzchnie okrycie i stanęło przed klientem.
+Bo właśnie w to miejsce spadało ostrze napastnika.
+**Gregor:** Hop!
+Pod zrzuconym okryciem ukazał się ten sam granatowy płaszcz Zwei, który podobno wyglądał tak sztywno.
+A spod rękawicy wyłoniła się stalowa proteza ręki.
+**Gregor:** Ojej, ale ich naciągnęli…
+Z Zweihändera, który zatrzymał ostrze, posypały się iskry jaśniejsze niż żar na końcu papierosa dziecka. Gdyby taki cios spadł na człowieka, przeciąłby go na pół i jeszcze by zostało.
+Ale dziecko przyjmuje go bez trudu.
+Jakby jedna ręka w zupełności wystarczała, by wytrzymać, dziecko wzięło lewą ręką palonego papierosa i strząsnęło popiół.
+I mówi tak:
+**Gregor:** No… kliencie? Skończę, zanim dopalę tego papierosa, więc spokojnie postój sobie z tyłu.
+**Gregor:** Bo Zwei jest twoją tarczą.
 
 ## Pierwszy oficer Piratów Podwójnego Haka: historia Gregora — Zastępca kapitana Piratów Dwóch Haków
 
@@ -1211,7 +1211,7 @@ I hadn't told him the first thing about the thread I wanted. Still, when he head
 | 11203 | Zastępca kierownika pierwszej klasy G Corp.: historia Gregora | PL |
 | 11204 | Pomoc kuchenna R.P.M.: historia Gregora | PL |
 | 11205 | Fikser Warsztatu Różanego Klucza: historia Gregora | PL |
-| 11206 | Południowa Sekcja 4 Stowarzyszenia Zwei: historia Gregora | EN (fallback) |
+| 11206 | Południowa Sekcja 4 Stowarzyszenia Zwei: historia Gregora | PL |
 | 11207 | Pierwszy oficer Piratów Podwójnego Haka: historia Gregora | EN (fallback) |
 | 11208 | Kapitan Klanu Kurokumo: historia Gregora | EN (fallback) |
 | 11209 | Dziedzic Rodu Edgarów: historia Gregora | EN (fallback) |

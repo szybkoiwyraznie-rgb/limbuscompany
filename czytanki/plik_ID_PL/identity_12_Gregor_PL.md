@@ -720,30 +720,30 @@ Jeżeli 1 Sojusznik z najwyższym Maks. HP jest celem 2 lub więcej ataków, zys
 
 #### Kwestie
 
-- **Pozyskanie Tożsamości:** Ah! Hej, nasz klient kolego, kumplu... Czy byłaby sposobność, bym pożyczył ogień?
-- **Poranne powitanie:** Whew, jesteś wczesnym ptakiem. Nie oddalaj się aż tak, co? Ułatw trochę swojemu ochroniarzowi towarzystwo.
-- **Popołudniowe powitanie:** Wybacz, kliente gościu? Czy możemy choćby dostać coś do jedzenia? Nie zdołam walczyć na pustym żołądku...
-- **Wieczorne powitanie:** Robi się ciemno nocą, więc pilnujmy naszych kroków... Jeśli cokolwiek się stanie, po prostu trzymaj się mego boku. Jasne?
-- **Rozmowa 1:** Nie wyglądam na bardzo czujnego? No dawaj, powinieneś wiedzieć, że najlepsi ochroniarze to najmniej oczywiste z nich.
-- **Rozmowa 2:** Oh, rękawica? Heh, nie chcę pokazywać jeszcze wszystkich moich kart, nie uważasz?
-- **Rozmowa 3:** Weźmy przerwę na dymka tu, zanim ruszymy dalej. Diabli, czyż nie mam szczęścia mieć klienta, który pali? Daje mi czas na papierosa.
-- **Rozmowa po synchronizacji 1:** Heh~ Tak, tak. Trzymaj się blisko!
-- **Rozmowa po synchronizacji 2:** Co ja mówiłem? Myślałeś, że wyślą jakiegoś świeżaka, by cię chronić? Nie jestem w Sekcji 4 dla niczego, tak?
-- **Bezczynność:** Hmm hmm, pora na przerwę na dymka... Oh, no tak. Skończyła mi się zapalniczkowa benzyna...
-- **Synchronizacja:** Moja pora zabłysnąć, co? Pozwól być twoją tarczą!
-- **Wybór do składu:** Uh huh. Już idę.
-- **Wejście na etap:** Puff... Zwolnij trochę, co?
-- **Wybór w walce:** Tak, co tam?
-- **Rozpoczęcie ataku:** Za moje plecy!
-- **Przełamanie wroga:** Oof, czy aż tak zabolało?
+- **Pozyskanie Tożsamości:** A! Ojej, kliencie… nie pożyczyłbyś na chwilę zapalniczki?
+- **Poranne powitanie:** Ojej, od rana taki zabiegany… Nie wyrywaj się tak do przodu. Trzymajmy krok z ochroniarzem, co?
+- **Popołudniowe powitanie:** Zjedzmy coś najpierw… kliencie? Jak cukier spadnie, ciężko się bić…
+- **Wieczorne powitanie:** Nocą mało świateł, więc ostrożnie… W razie czego trzymaj się blisko mnie. Jasne?
+- **Rozmowa 1:** Na odczepnego? Nie wiesz, że najlepsza ochrona to taka, której nie widać? Ktoś tak bystry…
+- **Rozmowa 2:** A… rękawica? He, nie wypada przecież od początku obnosić się z bronią ostatniej szansy, nie?
+- **Rozmowa 3:** Tu zapalimy i idziemy dalej. No~ wygodnie, że tym razem klient pali, nie? Jest czas na papierosa.
+- **Rozmowa po synchronizacji 1:** Hm~ No, no. Chowaj się dobrze z tyłu!
+- **Rozmowa po synchronizacji 2:** Jak trzeba, to się robi~ Myślisz, że trzymałbym się przy tobie, nie mając pojęcia o robocie? Byle kto by się w Sekcji 4 nie utrzymał~ Co?
+- **Bezczynność:** Mhm~ Jak się tak czeka, to można sobie smacznie zapalić… A, zapalniczka mi nie działa…
+- **Synchronizacja:** No~ pora się wykazać? Będę twoją tarczą!
+- **Wybór do składu:** No, no. Już idę.
+- **Wejście na etap:** Sss… Mówiłem, powoli~
+- **Wybór w walce:** E, co się dzieje?
+- **Rozpoczęcie ataku:** Za mną!
+- **Przełamanie wroga:** Ojej, to już wszystko?
 - **Przełamanie:** Ugh…
-- **Pokonanie wroga:** Zagrożenie zneutralizowane!
-- **Własna śmierć:** Haah... Wybacz za to... Kliencie gościu...
-- **Udana próba:** Jak ci się to podoba?
-- **Nieudana próba:** Psiakrew... Cóż, sprawy nie zawsze wychodzą, zdaje się.
-- **Zwycięstwo:** Kontrakt spełniony. Widzisz? To nie było niczym, czym warto się martwić.
-- **Zwycięstwo EX CLEAR:** Najlepsza obrona to zawsze atak... Ha, słyszałeś kiedyś o ofensywnym użyciu tarczy?
-- **Porażka:** Cz... Misja nieudana, diabli... Zdaje się, że będę zmuszony rzucić palenie na jakiś czas.
+- **Pokonanie wroga:** Zagrożenie wyeliminowane!
+- **Własna śmierć:** Ech… przepraszam… kliencie.
+- **Udana próba:** I jak, podoba się?
+- **Nieudana próba:** E tam… No, czasem nie wychodzi.
+- **Zwycięstwo:** No, umowa wykonana. Mówiłem, że nie ma się co martwić?
+- **Zwycięstwo EX CLEAR:** Najlepszą obroną jest jednak atak… Ha, słyszałeś o tarczy bojowej?
+- **Porażka:** Sss… Misja nieudana… Tsk. Zapłaty nie będzie… Przyjdzie mi przy okazji rzucić palenie na siłę.
 
 ### 000 Zastępca kapitana Piratów Dwóch Haków — Gregor
 

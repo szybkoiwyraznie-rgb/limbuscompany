@@ -145,36 +145,36 @@ A kiedy pozostali wrogowie zawahali się przed dzieckiem…
 
 ## Fikserka Stoczni Trzonowca: historia Ishmael — Fikser Stoczni Trzonowiec
 
-**Ishmael** (*Molar Boatworks*): Gah... I'm getting steamed alive in here...
-The sounds of ponderous sighs and crab shells cracking open filled the green, squelchy mudflat.
-**Ishmael:** Come on, pop right off, come on... Agh!
-After a few labored grunts from the child, a metal scrap sploshed onto the mudflat.
-It was soon added to the pile, which had grown taller than two trash crabs stacked together.
-**Ishmael:** Where'd the kid run off to...? I thought he went to get the wagon, not cobble together a whole new one from scratch.
-**Ishmael:** Whew, I think I need a break...
-She wiped the sweat off her brow and plopped herself on top of a trash crab's shell, which had now become a rather serviceable stool.
-To quench her thirst, she raised the canteen she brought to her mouth... and scowled.
-**Ishmael:** What the... I thought I got a bottle full of iced water? When'd it go lukewarm on me?
-**Ishmael:** Besides... Pah! It's salty... Ugh, the top must've come loose or something.
-The child glowered at the canteen, at the lake, then back at the canteen. She again sighed deeply, and dumped the entire canteen on her head.
-She probably thought that the water would at least cool her down.
-**Ishmael:** Haah... How much longer do I have to keep doing this crap?
-Brushing through her now soaked hair, the child began to contemplate.
-She was thinking back... back to when she first woke up on this mudflat.
-She was glad that she was able to come back from the books, but it was unfortunate that she couldn't choose where to come back to.
-Of course, the child didn't have a penny to her name... and even before she could find her bearings, she noticed a trash crab aggressively crawling toward her.
-All she could do was to face it, completely unarmed.
-Perhaps her Fixer days weren't for naught, after all.
-Watching her beat down a trash crab with her bare hands, the owners of nearby boatworks offered to buy the scraps off her quarry...
-**Ishmael:** ...It's thanks to their help that we were at least able to open our own boatworks.
-**Ishmael:** And whew, even that would've been a challenge, had the other guys not returned as well.
-The child's goal was to return to V Corp, District 22.
-Back to where their office used to be... To get their old lives back.
-**Ishmael:** ...Still a ways to go to earn enough for the ride back.
-**Ishmael:** Phooey, I'm wasting time. The wagon'll get here at some point, I might as well kill some more crabs until then.
-She dove back into the lake after muttering to herself.
-She whispered, aiming her weapon at the trash crab hiding in the depths of the lake.
-**Ishmael:** Sit still... No use strugglin'!
+**Ishmael** (*Molar Boatworks*): Ech… Ależ tu duchota, naprawdę.
+Nad lepką, zielono połyskującą mielizną roiło się od odgłosów cichego miażdżenia krabich pancerzy i westchnień tak ciężkich, że błoto mogłoby się zapaść.
+**Ishmael:** Czemu to znowu tak nie chce odejść… Ngh!
+Dziecko kilka razy stęknęło z wysiłku, aż w końcu metalowa część z chlupotem spadła w błoto.
+Sterta złomu urosła już ponad dwa śmieciokraby.
+**Ishmael:** Kiedy ten młody wreszcie przyjdzie… Miał przyciągnąć wózek, a nie zaczynać od robienia koła…
+**Ishmael:** Haa, może chwilę odpocznę…
+Dziecko otarło pot z grzywki i usiadło na skorupie śmieciokraba, która zamieniła się w całkiem wygodne siedzisko.
+Wyjęło zza pasa manierkę, którą zabrało na mieliznę, żeby zwilżyć gardło, ale zaraz się skrzywiło.
+**Ishmael:** Co jest… Przecież brałam wodę pełną lodu? Czemu się zrobiła ciepła?
+**Ishmael:** I jeszcze… tfu. Słone… Ugh, chyba wcześniej wlała się do środka woda.
+Dziecko z niezadowoloną miną przenosiło wzrok z manierki na jezioro i z powrotem, aż znów westchnęło głęboko i wylało sobie resztę wody na głowę.
+Pewnie pomyślało, że niech chociaż trochę się ochłodzi.
+**Ishmael:** Ech… Jak długo jeszcze mam odwalać tę robotę?
+Dziecko przeczesało ociekające wodą włosy i zamyśliło się.
+Przypomniało sobie chwilę, gdy po raz pierwszy ocknęło się na tej mieliźnie.
+To, że zdołało wrócić z ksiąg, było szczęściem w nieszczęściu, ale największym nieszczęściem było to, że nie mogło wybrać, gdzie się obudzi.
+Oczywiście nie zostało mu zupełnie nic… a zanim zdążyło się w ogóle rozeznać, w jego stronę już pełzł zamaszyście śmieciokrab.
+Mogło tylko stawić mu czoła gołymi rękami.
+Może przydały się czasy, gdy było Fikserką?
+Kiedy właściciele okolicznych stoczni zobaczyli, jak gołymi rękami łapie śmieciokraba, wyszli i zagadnęli, że odkupią od niego złom…
+**Ishmael:** …I dzięki ich pomocy udało nam się w ogóle otworzyć stocznię.
+**Ishmael:** Haa, chociaż i to byłoby trudne, gdyby reszta nie wróciła.
+Celem dziecka był powrót do Dystryktu 22, do V Corp.
+Tam, gdzie kiedyś mieściło się ich biuro… Żeby odzyskać dawne życie.
+**Ishmael:** …Do uzbierania na bilet jeszcze daleko.
+**Ishmael:** Ech, nie mam czasu tak siedzieć. Jak nałapię jeszcze trochę, wózek do tego czasu pewnie dojedzie.
+Dziecko mruknęło to pod nosem i znów rzuciło się do jeziora.
+A potem, celując bronią w śmieciokraba ukrytego w głębinie, wymamrotało:
+**Ishmael:** Nie ruszaj się… Bez głupich numerów!
 
 ## Kapitan Pequoda: historia Ishmael
 
@@ -913,7 +913,7 @@ I've probably found enough eyeballs here to afford that coat without a discount.
 | 10804 | Zastępca kierownika LCCB: historia Ishmael | PL |
 | 10805 | Lobotomy E.G.O::Chlupot: historia Ishmael | PL |
 | 10806 | Południowa Sekcja 4 Stowarzyszenia Liu: historia Ishmael | PL |
-| 10807 | Fikserka Stoczni Trzonowca: historia Ishmael | EN (fallback) |
+| 10807 | Fikserka Stoczni Trzonowca: historia Ishmael | PL |
 | 10808 | Kapitan Pequoda: historia Ishmael | EN (fallback) |
 | 10809 | Kamerdynerka Rodu Edgarów: historia Ishmael | EN (fallback) |
 | 10810 | P10810 | EN (fallback) |

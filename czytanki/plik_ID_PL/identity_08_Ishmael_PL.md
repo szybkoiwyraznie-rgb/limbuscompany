@@ -868,30 +868,30 @@ Gdy Sojusznik z najniższym Maks. HP trafi awersem i efektem monety nakłada Lic
 
 #### Kwestie
 
-- **Pozyskanie Tożsamości:** Haah, trzymaj dystans. Wciąż mam masy krabów do polowania. Poza tym... na pewno NIE chcesz krabich wnętrzności na sobie.
-- **Poranne powitanie:** Wczesny ptak dostaje robaka, wiesz. I kolację. I porę na picie.
-- **Popołudniowe powitanie:** Uff... Parzy jak diabli. Poważnie. Chcesz wiedzieć, co więcej? Około południa to miejsce robi się okropnie wilgotne i zaczyna śmierdzieć rybą. To wkurzające.
-- **Wieczorne powitanie:** No, słońce zaszło, i pora mi wracać do domu na dziś. I zgadnij co? Dziś odkorkuję moje sekretne wino! Hehe.
-- **Rozmowa 1:** Gdyby tylko pogoda była odrobinę chłodniejsza. Ugh...
-- **Rozmowa 2:** Hej... Uważaj z tym napędem kraba. Ma dorabianą przeróbkę ze złomu, więc mógłby połamać twe kości, jeśli nie będziesz uważać.
-- **Rozmowa 3:** Oh, co robię? Uh, trzeba najpierw zdjąć złom ze śmietnikowych krabów, zanim je przetworzymy... Tak robimy nowe rzeczy ze złomu, prowadzimy warsztat i ugotowujemy sobie kolację.
-- **Rozmowa po synchronizacji 1:** Teraz, kiedy o tym myślę... ten wielki raz wpełzał aż do naszego warsztatu. Zabił wszystkich, którzy pomogli nam stanąć na nogi, i... po prostu odszedł. Nie pielęgnuję jednak żadnej nienawiści do niego. Wielki stwór, ja, oboje walczymy po prostu o przetrwanie. ...Nawet nie wiem, czy to ten sam.
-- **Rozmowa po synchronizacji 2:** Hmph~ Przestań być abstynentem i dołączaj do nas czasem, co?
-- **Synchronizacja:** Hup... Zrobiłam kilka modyfikacji w napędzie kraba. Mogę spróbować użyć tego, by złapać wielkiego.
-- **Bezczynność:** Uff... tak tu gorąco...
-- **Wybór do składu:** Chwytajcie swoje narzędzia, wszyscy.
+- **Pozyskanie Tożsamości:** Ha, proszę nie podchodzić. Krabów do złapania jest jeszcze cała góra. A poza tym… może pana ochlapać krabimi flakami.
+- **Poranne powitanie:** Rano trzeba się wcześnie ruszać. Trzeba zawczasu złapać coś na kolację i wygospodarować czas na picie.
+- **Popołudniowe powitanie:** Fuu… Ależ duchota. Naprawdę. Wie pan? W samo południe wilgoć i rybi smród z mielizny są tu nie do wytrzymania. Człowiek tylko się wścieka.
+- **Wieczorne powitanie:** Słońce zaszło, to można trochę odpocząć. A tak się składa…? Dziś dojrzewa moja nalewka na czarną godzinę! Hi, hi.
+- **Rozmowa 1:** Gdyby choć było trochę chłodniej, dałoby się wytrzymać, ugh…
+- **Rozmowa 2:** Ej, ej… Ten śrubokręt na kraby jest niebezpieczny. Skleciliśmy go ze złomu, więc jak ktoś nie umie się nim posługiwać, może sobie połamać kości.
+- **Rozmowa 3:** Ach, co teraz robię? Ngh, cały złom trzeba oderwać od śmieciokraba i oddać… Wtedy ze złomu robi się nowe części i stocznia działa. No i łatwiej go potem przyrządzić.
+- **Rozmowa po synchronizacji 1:** Skoro o tym mowa… Ten wielki raz wpełzł aż tam, gdzie jest nasz warsztat. Zabił wszystkich, którzy pomagali nam, odkąd byliśmy na samym dnie… i spokojnie odszedł. Ale nie, nie żywię do niego szczególnej urazy. On, tak jak i ja, walczy tylko o przetrwanie. …Zresztą nie wiem nawet, czy to był on.
+- **Rozmowa po synchronizacji 2:** Hm~ Niech się pan tak nie wzbrania i czasem napije z nami, co?
+- **Synchronizacja:** Hop… Przerobiłam trochę śrubokręt na kraby. Chyba jednak spróbuję nim złapać tego wielkiego.
+- **Bezczynność:** Fuu… Ale duchota…
+- **Wybór do składu:** Wszyscy, brać narzędzia.
 - **Wejście na etap:** Gotowa do nurkowania.
-- **Wybór w walce:** O co chodzi?
-- **Rozpoczęcie ataku:** Harponuję cię i rozłupię.
-- **Przełamanie wroga:** No i jak? Boli, jestem pewna.
-- **Przełamanie:** Au...
-- **Pokonanie wroga:** Zgnieciona.
-- **Własna śmierć:** Ah... Haa... Czy to... koniec?
-- **Udana próba:** Świetnie, udało się!
-- **Nieudana próba:** Ech, nie jestem co do tego pewna...
-- **Zwycięstwo:** No chodź, wracajmy do domu, umyć się i odpocząć.
-- **Zwycięstwo EX CLEAR:** Hmm... To będzie całkiem dochodowe. Co powiecie na grilla z jakiegoś lądowego zwierza, po raz pierwszy?
-- **Porażka:** Wzdycham... Teraz muszę zapłacić kary pieniężne, czyż nie?
+- **Wybór w walce:** Co jest?
+- **Rozpoczęcie ataku:** Wbiję i rozwalę.
+- **Przełamanie wroga:** Piecze, co? Nie pozbierasz się.
+- **Przełamanie:** Oj…
+- **Pokonanie wroga:** Rozdrobnione.
+- **Własna śmierć:** Ach… ha… Tak to się… kończy?
+- **Udana próba:** Dobrze, udało się!
+- **Nieudana próba:** Tego się nie da wycenić…
+- **Zwycięstwo:** Wracajmy szybko się umyć i odpocząć.
+- **Zwycięstwo EX CLEAR:** Hm… Za to powinna być niezła zapłata. Może zjemy na mieście mięso z lądu?
+- **Porażka:** Ech… Czy teraz nie będziemy musieli zapłacić kary umownej?
 
 ### 000 Kapitan Pequoda — Ishmael
 

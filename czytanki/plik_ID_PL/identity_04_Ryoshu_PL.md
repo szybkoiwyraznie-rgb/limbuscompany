@@ -591,30 +591,30 @@ gdy sojusznik z najniższym Maks. HP pokona wroga, zyskuje on +3 Liczniki Ładun
 
 #### Kwestie
 
-- **Pozyskanie Tożsamości:** Absurd. Nie wierzę, że zepchnięto mnie do B.S.
-- **Poranne powitanie:** Skup się na porannych lekcjach... I nie zawracaj mi głowy.
-- **Popołudniowe powitanie:** Lunch...? I.D.C. Bycie tu o tej porze to udręka sama w sobie.
-- **Wieczorne powitanie:** Noc, mówisz... Pociąg wkrótce przybędzie. W końcu coś zabawnego.
-- **Rozmowa 1:** „Zwykła robota oczyszczania”…? Ha, to nie jest zwykłe sprzątanie. To forma sztuki.
-- **Rozmowa 2:** Za każdym razem, gdy przechodzę przez drzwi tego pociągu, wita mnie ogromnie odmienne style sztuki. To sposobność, by obserwować jednostkową, odosobnioną historię artystyczną, formowaną i szlifowaną przez tysiące lat. Po prostu elektryzujące, prawda?
-- **Rozmowa 3:** Powinni mnie wysyłać do robót oczyszczania, nie do czułowania nad nowymi pracownikami... Hej, ty. Zaskarż mnie władzom albo coś.
-- **Rozmowa po synchronizacji 1:** Niektóre... Nieobrobione dzieła sztuki potrafią się wtaczać, a nawet biegać. Zwykle wynika to z połączenia wielu pasażerów w jedno ciało. Muszę przyznać, że samo w sobie to piękny widok... Szkoda tylko, że w końcu trzeba je wszystkie rozdzielić.
-- **Rozmowa po synchronizacji 2:** Moja ulubiona część tej pracy...? Jasne, nasłuchaj uważnie. To fakt, że kiedy brali ten pociąg z własnej woli, każde pojedyncze z tych dzieł sztuki nie wiedziało, na co się zapisuje. Cóż, może to, że nawet nie chciało wiedzieć. Wykwintna ironia, nieprawdaż?
-- **Bezczynność:** Hmmm... Robię się niespokojna. Kiedy w końcu zabierzemy się do roboty?
-- **Synchronizacja:** Hmph. Więc uznajesz moje zdolności. To przydziel mnie do właściwej pracy w terenie, nie do ochronki.
-- **Wybór do składu:** W końcu praca w terenie.
-- **Wejście na etap:** Czas sprzątnąć.
-- **Wybór w walce:** Zejdź z drogi. Jestem... w swoim żywiole.
-- **Rozpoczęcie ataku:** Patrzcie na moje dzieło.
-- **Przełamanie wroga:** Już niemal ukończone...
-- **Przełamanie:** Ech.
-- **Pokonanie wroga:** Ostatnie szlify.
-- **Własna śmierć:** Hah, i to też... całkiem awangardowe...
-- **Udana próba:** N.P.
-- **Nieudana próba:** S.H.I.T.
-- **Zwycięstwo:** Było znośnie. Teraz, czekać na następny pociąg.
-- **Zwycięstwo EX CLEAR:** To była niemała wystawa. Może powinnam podziękować im za tak urzekającą kolekcję sztuk?
-- **Porażka:** Ohydne. ...Nie. Zakładam, że degradacja do L2 dałaby mi więcej pracy w terenie.
+- **Pozyskanie Tożsamości:** Absurd. Każą mi się bawić w N.K.
+- **Poranne powitanie:** Skup się na porannym szkoleniu… i nie zawracaj mi głowy.
+- **Popołudniowe powitanie:** Jedzenie…? J.S. Już to, że muszę tu być o tej porze, mnie wkurza.
+- **Wieczorne powitanie:** Noc… Zaraz wjedzie pociąg. Wreszcie zrobi się ciekawie.
+- **Rozmowa 1:** Zwykłe porządkowanie i sprzątanie pociągu… Ha, to nie jest taka prosta robota. To swego rodzaju sztuka.
+- **Rozmowa 2:** Za każdym otwarciem drzwi czekają tam coraz to inne dzieła. Okazja, by obserwować estetykę budowaną przez tysiące lat - czyż sama myśl nie cieszy?
+- **Rozmowa 3:** Powinnam iść do porządkowania pociągów, ile się da, a tu nagle każą mi szkolić nowych… Ej, ty, powiedz coś tym na górze.
+- **Rozmowa po synchronizacji 1:** Czasem… jeszcze nieobrobione dzieło chodzi albo biega. Zwykle to kilku pasażerów zlepionych w jedno. Uważam, że to samo w sobie jest piękne… ale to, że w końcu trzeba je rozdzielić… trochę wkurza.
+- **Rozmowa po synchronizacji 2:** Co w tym najlepsze… Mogę ci powiedzieć. To, że wszystkie te dzieła same wsiadły do pociągu i stały się dziełami, nie wiedząc, że tak się skończy.  Nie, nie tyle nie wiedziały… co nie chciały wiedzieć. Wspaniała ironia.
+- **Bezczynność:** Fuuu… Kiedy się skończy to cholerne czekanie. Wszystko mnie swędzi…
+- **Synchronizacja:** Hmf, skoro uznajesz moje umiejętności, przydziel mnie do sprzątania w terenie, a nie do pilnowania ludzi.
+- **Wybór do składu:** Wreszcie w teren.
+- **Wejście na etap:** Pora na porządki.
+- **Wybór w walce:** Nie wtrącaj się. Teraz… jest najlepiej.
+- **Rozpoczęcie ataku:** Wyryję ci to w oczach.
+- **Przełamanie wroga:** Już prawie gotowe…
+- **Przełamanie:** Ha.
+- **Pokonanie wroga:** Wykończenie.
+- **Własna śmierć:** Ha, to też… dość awangardowe…
+- **Udana próba:** B.P.
+- **Nieudana próba:** Sz.L.
+- **Zwycięstwo:** Nie było źle… A teraz poczekajmy na następny pociąg.
+- **Zwycięstwo EX CLEAR:** Wspaniała wystawa. Ha, może powinnam jeszcze podziękować?
+- **Porażka:** Okropne. …Chwila, jak mnie zdegradują, to częściej trafię w teren?
 
 ### 00 Zastępca kierownika LCCB — Ryōshū
 

@@ -729,30 +729,30 @@ Jeżeli takim sojusznikiem jest Fikser Stowarzyszenia Seven, powyższy efekt nak
 
 #### Kwestie
 
-- **Pozyskanie Tożsamości:** Wszystkie poszlaki wskazują na wniosek, że ta sprawa była… Agh, psiakrew, prawie miałem! Chwila.
-- **Poranne powitanie:** Nie przeszkadzaj mi dziś rano. Staram się pojąć tę sprawę, a nie pragnę żadnych zakłóceń.
-- **Popołudniowe powitanie:** Herbata...? No, południe, więc nie odmówiłbym filiżanki, ale... Haah, trochę niezręcznie tam iść w tej chwili. Mam wieczne zaległości z wnioskiem tej sprawy, a nie chcę, by bufetowa gnała na mnie spojrzenia nad ladą.
-- **Wieczorne powitanie:** Nie jestem tu, bo chcę tu być. Po prostu... Nie mogę mrugnąć okiem, zanim ta sprawa zostanie zakończona. Inaczej będzie mnie gryźć z tyłu głowy całą noc.
-- **Rozmowa 1:** Nie nazywaj mnie profilerem ani innym wielkim tytułem. Nie robię nic wspaniałego... Po prostu snuję domysły na bazie śmieci znalezionych tu i tam.
-- **Rozmowa 2:** Haah... Nie twierdzę, że jestem całkiem pewny, ale popatrz na jego akta. Uważam, że ten palant ma już celę na plecach. Uh, czy ja właśnie—nie, nie. Nie nazwałem naszego klienta 'tym palantem'. Zamknij się, nie nazwałem.
-- **Rozmowa 3:** Cz. Wiesz, co jest trudniejsze niż wyciąganie wniosków o sprawie? Pisanie sprawozdania uzupełniającego. Gdyby tylko jakiś gość mógł uporządkować moje myśli w zgrabne sprawozdanie, podczas gdy je narruję.
-- **Rozmowa po synchronizacji 1:** Myślę, że jesteśmy całkiem dobrzy w tym sy— znaczy się, zarządzaniu pokontraktowym. Mogę też potwierdzić, czy moje przewidywania były trafne... Poza tym, mogę połamać kilka czaszek. Dość zaangażowałem się w tę sprawę w toku śledztwa, wiesz.
-- **Rozmowa po synchronizacji 2:** Rzecz jasna, ogarnięcie tych idiotów to o wiele łatwiejsza robota. Nawet nie muszę używać mózgu. Cóż... nie żebym nie lubił analiz spraw. To ma swoje uroki.
-- **Bezczynność:** Czyli... tak to wygl— Haah, no proszę spojrzeć.
-- **Synchronizacja:** Ah. Aha. Zanieś tę myśl. Zaczynam łączyć kropki. ...Ahh, więc tak to się stało... Dobrze. Pogadamy później. Aha, dzięki.
-- **Wybór do składu:** Zarządzanie pokontraktowe, tak?
-- **Wejście na etap:** Chodźmy rozwiązać tę sprawę, co?
-- **Wybór w walce:** Hm? Co. To nie on? Niemożliwe.
+- **Pozyskanie Tożsamości:** Patrząc na materiały z miejsca zdarzenia, wniosek w tej sprawie jest taki… A, miałem to w głowie! Czekaj.
+- **Poranne powitanie:** Nie pałętaj mi się pod nogami od rana. Akurat główkuję i jestem drażliwy.
+- **Popołudniowe powitanie:** Herbaty… znaczy, jest pora obiadu, to bym się napił. Jasne… Ech, ale teraz głupio tam iść. Wniosek ciągle się opóźnia i czuję się obserwowany. Jak pomyślę o tym spojrzeniu zza lady… brr.
+- **Wieczorne powitanie:** Myślisz, że siedzę po nocach, bo lubię? Po prostu… jak tego teraz nie skończę, to nie zasnę. Za dużo rzeczy mnie gryzie.
+- **Rozmowa 1:** Nie nazywaj mnie jakimś napuszonym profilerem… To, co robię, to nic wielkiego. Patrzę na różne ślady i zgaduję na czuja, i tyle.
+- **Rozmowa 2:** Ech… Pewności na sto procent nie mam… ale jak pomyślę, w czym ten gnój siedział, to te typy na bank się na niego zaczają. …A, ten “gnój” to nie było o kliencie, jasne? W każdym razie nie o nim.
+- **Rozmowa 3:** Tsk. Spisanie sprawy jest trudniejsze niż dojście do wniosku. Przydałby się ktoś, kto by ładnie składał w zdania to, co gadam.
+- **Rozmowa po synchronizacji 1:** Sprzątanie… znaczy, rozliczenie lepiej jednak zlecić nam. Mogę sprawdzić, czy dobrze zgadłem… I mogę tych gnojów zatłuc dokładnie tak, jak się w to wczułem.
+- **Rozmowa po synchronizacji 2:** Załatwianie takich gości to jasne, że dużo łatwiejsza robota. Nie trzeba ruszać głową. No… ale nie żebym nie lubił analizować spraw. Też ma to swój urok.
+- **Bezczynność:** Czyli… to się tak potoczyło… Ha, a to gnoje, patrz no?
+- **Synchronizacja:** A. No. Chwila. Właśnie mi się zaczynają łączyć tropy. …To dlatego tak… Potem pogadamy. No.
+- **Wybór do składu:** Rozliczenie, co?
+- **Wejście na etap:** To co, idziemy zamknąć sprawę?
+- **Wybór w walce:** Co? Czemu? To nie ten? Niemożliwe.
 - **Rozpoczęcie ataku:** To ty?!
-- **Przełamanie wroga:** Chwiejesz się, co?
+- **Przełamanie wroga:** Zatacza się.
 - **Przełamanie:** Kh…
-- **Pokonanie wroga:** No dobrze, ten jest załatwiony.
-- **Własna śmierć:** Ah... To... dziwne. To odstępuje... od wzorców.
-- **Udana próba:** Hmph, wiedziałem.
-- **Nieudana próba:** Nie to? Niemożliwe. Ale moje przeczucie...
-- **Zwycięstwo:** Trafiłem w dziesiątkę na końcu, prawda? Nie jestem głupkiem, żebyś wiedział!
-- **Zwycięstwo EX CLEAR:** I to jest tyle, ile zaniesie mnie moja intuicja. Nie mylę się znowu... prawda?
-- **Porażka:** Psiakrew, nie spodziewałem się, że sprawy pójdą na opak w zarządzaniu pokontraktowym... To wcale nie tak, jak myślałem, że pójdzie.
+- **Pokonanie wroga:** No, z tym załatwione.
+- **Własna śmierć:** Ach… dziwne… To nie może być… taki schemat.
+- **Udana próba:** Hmf, wiedziałem, że tak będzie.
+- **Nieudana próba:** Nie…? Niemożliwe, przecież czułem…
+- **Zwycięstwo:** No i znowu miałem nosa, nie? Ja też mam łeb nie od parady!
+- **Zwycięstwo EX CLEAR:** Do tego miejsca sięgało moje przeczucie. I tym razem… się nie pomyliłem, co?
+- **Porażka:** Nie myślałem, że polegniemy przy rozliczeniu… Nie taki wniosek miałem w głowie.
 
 ### 000 Harpunnik Pequoda — Heathcliff
 

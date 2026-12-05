@@ -83,152 +83,152 @@ Jakby zapowiadało, czym wkrótce się stanie.
 
 ## Południowa Sekcja 4 Stowarzyszenia Zwei: historia Faust
 
-**Faust** (*Zwei Section 4*): ...Yes, I have visual confirmation.
-**Faust:** Reporting: Gregor on proximity protection has successfully neutralized the hostiles.
-The child was busy communicating with someone else on the line.
-She did not forget to diligently observe her surroundings while doing so, of course.
-**Faust:** Relaying to Rodion and Heathcliff. Reporting in a situation from proximity protection. Please continue to be on guard for hostile reinforcements.
-**Rodion** (*Zwei Section 5*): This is appointed-persons protection. Acknowledged~
-**Rodion:** Ugh, hey! Don't eat all the donuts, leave some for me!
-**Faust:** ...If you need extra provisions, you may report the costs as additional expenses.
-**Rodion:** Ooh! You serious? Gotcha~ Signing off!
-**Faust:** …….
-**Ishmael** (*Zwei Section 4*): Did you just sigh, Faust?
-**Faust:** No. Faust merely exhaled more forcefully for a moment.
-**Ishmael:** I'm not saying that there's anything wrong with that, it's just... it's been a while since you've shown a genuine reaction to anything.
-The other child snickered before producing a notepad.
-**Faust:** ...There is no need to record something like this, Ishmael.
-**Ishmael:** It's our job to observe and record every event during a territory protection contract, isn't it?
-**Faust:** I am not some observation target.
-**Ishmael:** Hey, Don Quixote is on the move.
-**Faust:** ...Hm.
-While the other child scribbled in her notepad, this child breathed warily and began to fiddle with the panel in her hands.
-**Faust:** To Sinclair. Have you noticed any suspicious individuals entering the territory?
-**Sinclair** (*Zwei Section 6*): Uh... That's uh...
-**Faust:** Don Quixote is advancing... somewhere.
-**Sinclair:** T–that's, uh, she thought some people were tailing our client, so she said we should follow them.
-**Sinclair:** And I... agree with her. We're the Zwei, our client's shield.
-**Faust:** The client has already made contact with the hostiles. They appear to be forces from outside the territory...
-**Ishmael:** Oh, someone's moving in on Don Quixote's position.
-**Faust:** ...Sinclair, immediately move to Don Quixote's position and provide support. Section 6, follow the plan and focus on neutralizing any and all external forces.
-**Sinclair:** Ah! That fast... Roger that!
-**Ishmael:** ...This turned out to be a pretty big operation, huh?
-**Faust:** While a joint operation isn't strictly uncommon, it's not quotidian, either.
-**Faust:** If sections 4, 5, and 6 are all being deployed at once, it is most likely because there will be a conflict of an equivalent scale.
-**Faust:** For example...
-**Ishmael:** Huh, speak of the devil.
-**Faust:** Indeed. Such occurrences would warrant it.
-What could the two children have seen?
-It must be the horde of hostile forces ganging up on the customer, or "client" as they call them.
-**Faust:** I have visual confirmation of overwhelming hostile forces converging in the area. Faust, commencing on-the-ground protection.
-**Faust:** Understood. Please direct further reports to Ishmael's side.
-Disconnecting from the comms, the child threw on the Zwei's coat.
-When she arrived, every corner of the alleyway was already filled with enemies.
-*Beep*
-**Shady Dealer** (*???*): Are you... from the Zwei?
-**Faust:** Correct. We are the shield of our client.
-**Shady Dealer:** Where the hell are you Zwei bastards even coming from... Mess 'er up!
-The child took up her Zweihänder handily, as though it was an extension of her arm...
-**Faust:** Faust, moving to protect.
-...and muttered impassively before charging forward.
+**Faust** (*Zwei Section 4*): …Tak, potwierdzam.
+**Faust:** Melduję: pan Gregor z ochrony osobistej skutecznie rozbił siły wroga.
+Dziecko najwyraźniej z kimś pospiesznie rozmawiało.
+A przy tym nie zapominało co chwila rozglądać się wokół.
+**Faust:** Rodion, panie Heathcliff, przekazuję: zdarzenie przy ochronie osobistej. Proszę dalej śledzić, czy nie nadciągają posiłki wroga.
+**Rodion** (*Zwei Section 5*): Ochrona osób wyznaczonych, przyjęłam~
+**Rodion:** Ej, chwila! Zostaw mi pączka!
+**Faust:** …Jeśli potrzebny jest dodatkowy posiłek, można go wpisać w koszty.
+**Rodion:** O! Serio? Dobra~ Rozłączam się!
+**Faust:** …
+**Ishmael** (*Zwei Section 4*): Westchnęłaś właśnie, Faust?
+**Faust:** Nie. Faust po prostu na chwilę odetchnęła mocniej.
+**Ishmael:** Nie mam nic do zarzucenia… Po prostu dawno nie widziałam, żebyś na cokolwiek zareagowała.
+Drugie dziecko u boku dziecka zachichotało cicho i wyjęło notes.
+**Faust:** …Chyba nie trzeba zapisywać nawet czegoś takiego, pani Ishmael.
+**Ishmael:** A czy to nie nasza robota: obserwować i zapisywać wszystko, co się dzieje podczas ochrony terenu?
+**Faust:** Ja nie jestem obiektem obserwacji…
+**Ishmael:** O, Don Quixote się rusza.
+**Faust:** …Hm.
+Kiedy drugie dziecko gryzmoliło w notesie, dziecko odetchnęło podejrzliwie i od razu zaczęło manipulować przy trzymanym w ręku terminalu.
+**Faust:** Panie Sinclairze, czy wśród osób wchodzących na teren z zewnątrz był ktoś podejrzany?
+**Sinclair** (*Zwei Section 6*): Eee… no bo.
+**Faust:** Pani Don Quixote dokądś się przemieszcza, jak widzę.
+**Sinclair:** N-no bo… Powiedziała, że chyba widzi ludzi, którzy śledzą klienta, i że trzeba za nimi iść.
+**Sinclair:** I ja… też uważam, że tak będzie lepiej. Zwei to przecież… tarcza klienta.
+**Faust:** Klient już natknął się na siły wroga. Ci, o których pan mówi, kwalifikują się jako zewnętrzne siły wroga…
+**Ishmael:** O, ktoś się przyczepił do Don Quixote.
+**Faust:** …Panie Sinclairze, proszę szybko dołączyć do pani Don Quixote i wesprzeć ją w walce. Jak mówiłam, Sekcja 6 ma się skupić na obezwładnianiu osób z zewnątrz.
+**Sinclair:** Ojej, już… Tak jest! Przyjąłem!
+**Ishmael:** …Ta robota jest większa, niż myślałam.
+**Faust:** Wspólne operacje nie są aż tak rzadkie, ale nie są też codziennością.
+**Faust:** Skoro rzucono do akcji wszystkie trzy Sekcje, 4, 5 i 6, to pewnie dlatego, że może się wydarzyć coś na tę miarę.
+**Faust:** Na przykład…
+**Ishmael:** Ha, o wilku mowa.
+**Faust:** Tak. Na przykład coś takiego.
+Co takiego zobaczyło dwoje dzieci?
+Pewnie… całe mnóstwo sił wroga, które oblazły klienta, czy też, jak go nazywają, zleceniodawcę.
+**Faust:** Potwierdzam nadmierny przyrost sił wroga. Od tej chwili Faust przechodzi do ochrony bezpośredniej.
+**Faust:** Tak, dalsze meldunki proszę kierować do pani Ishmael.
+Dziecko się rozłączyło i narzuciło na siebie płaszcz Zwei.
+Dotarło do zaułka, w którym roiło się już od wrogów.
+Pip.
+**Shady Dealer** (*???*): Ty… jesteś z Zwei?
+**Faust:** Tak. Jesteśmy tarczą klienta.
+**Shady Dealer:** Ale się was namnożyło… Rozwalić ją!
+Dziecko wprawnym ruchem chwyciło Zweihänder…
+**Faust:** Faust rozpoczyna zadanie ochrony.
+…i rzuciwszy sucho te słowa, jakby to była błahostka, ruszyło biegiem.
 
 ## Południowa Sekcja 4 Stowarzyszenia Seven: historia Faust
 
-**Faust** (*Seven Section 4*): I apologize for the long wait. Faust will take your orders now.
-The child calmly walks up to a table in a cramped, bustling cafeteria and begins to speak.
-**Faust:** Milk tea, I see. Would Ceylon leaves be to your liking? The tea will be boiled to 94 degrees Celsius unless special requests are made.
-The child's quiet voice slowly begins to accelerate, her rather sizeable pair of glasses rattling with every word.
-**Faust:** One teaspoon of sugar, noted. Would you like to receive your first cup already filled? Depending on your preference, we can also provide a cup without emptying the warming waters.
-Loud clickity—clack of typewriters gets dangerously close to drowning out her voice, but the Child raises her voice in response. The entire time, she does not slow down, not one bit.
-Instead, she stops dead in her tracks.
-Brought to complete, frozen stillness by a single sentence the guest uttered.
-**Faust:** ... May I inquire what your intentions for ordering a milk pitcher might be?
-**Faust:** If you prefer your tea with a higher milk content than our standards, we can accommodate it to your liking. However, we do not recommend adding more milk after the tea is poured.
-**Faust:** Adding it afterward causes milk to heat unevenly, which leads to its protein denaturing. This, in turn, results in a significant loss of aromatic and flavorous qualities of your tea. Allow me to expound on that point, in which...
-... Perhaps we can skip ahead. The child will likely go on for a good while.
-Some indeterminate amount of time later...
-**Faust:** ... Next order, please.
-Another guest stands before the visibly exhausted child.
-**The Client** (*???*): Oh, I'm not here for an order...
-**Faust:** Then I regret to inform you that I am currently on my café shift, and any inquiry regarding an Association contract must wait until...
-**The Client:** Ah! No, no. People at the reception told me I'd find you here, Ms. Faust. It's about the case we last contracted with you, and uh... the... Let's see, where'd I put that business card—
-**Faust:** ... I presume this is about the post-contract management.
-Though the child is currently working as a tea brewer here, this café is an employee-run, volunteer-based establishment by a subsection of the Seven Association Fixers who are deeply invested in the art of tea brewing.
-Of course, once their volunteered hours are complete, the employees all return to their duties as Fixers of the Seven Association.
-This child's primary duty at the Association is to draw conclusions on contracted cases based on evidence gathered by other Fixers of the Seven Association.
-And...
-**Faust:** I'm certain you are already aware, but we can provide you with a discount should you choose to leave the post-contract management to our Association as well. You may also consult our affiliated Fixer Offices, of course, if you are seeking more affordable options.
-**The Client:** If I were to leave it to the Seven again... would you be assigned to the post-contract management?
-**Faust:** Indeed.
-**The Client:** Well, then... I'd like to contract the Seven Association with the post-contract management as well. Your name carries a lot of weight in this business, you know.
-**Faust:** ... A wise decision.
-'Post-contract management' is the child's other duty.
-And what does a post-contract management entail, you ask?
-**Faust:** That was our last target on the list. Heathcliff, let us ascend to the second floor.
-It entails variations of no-holds-barred retribution or extermination of the perpetrators revealed in the investigation.
-Yes, the child's name carries a lot of weight in the business indeed.
-Whether that be the business of brewing tea leaves...
-... or hewing heads.
+**Faust** (*Seven Section 4*): Przepraszam za długie oczekiwanie. Zamówienie przyjmie Faust.
+Mała, zatłoczona kafejka. Dziecko stanęło przy stoliku i odezwało się spokojnym głosem.
+**Faust:** Herbata z mlekiem, rozumiem. Czy liście cejlońskie będą odpowiednie? Jeśli nie ma szczególnych życzeń co do temperatury, przygotujemy ją w 94 stopniach Celsjusza.
+Wielkie szkła okularów pobrzękują, a cichy głos coraz bardziej przyspiesza.
+**Faust:** Jedna łyżeczka cukru, rozumiem. Czy pierwszą filiżankę mamy podać już nalaną? Możemy też podać ją bez wylewania wody, którą ogrzewamy naczynie.
+Zawzięty stukot maszyn do pisania mógłby zagłuszyć głos dziecka, ale ono podnosi głos do jego poziomu i ani myśli zwalniać.
+Aż tu nagle - stop.
+Jedno słowo, które padło z drugiej strony stolika, wszystko zatrzymało.
+**Faust:** …Czy wolno zapytać, w jakim celu potrzebny jest mlecznik?
+**Faust:** Jeśli preferowana jest większa ilość mleka, możemy to uwzględnić. Natomiast dolewania mleka po nalaniu herbaty wolałabym nie zalecać.
+**Faust:** Mleko dolane później powoduje szybką denaturację białek. Dochodzi przy tym do istotnej utraty walorów smakowych i aromatycznych, w związku z czym…
+…Zanosi się na to, że dziecko długo nie skończy tego kazania, więc poczekajmy chwilę.
+Chwilę później…
+**Faust:** …Tak, następne zamówienie, proszę.
+Przed dziecko, które wyglądało na mocno zmęczone, podeszła kolejna osoba.
+**The Client** (*???*): Ach, ja nie w sprawie zamówienia…
+**Faust:** Jeśli chodzi o sprawę Stowarzyszenia, to w tej chwili pracuję w kawiarni, więc nieco później…
+**The Client:** Ach! Nie, nie, w recepcji powiedzieli, że panią Faust znajdę tutaj. Chodzi o sprawę z niedawnego zlecenia… Ach, wizytówka…
+**Faust:** …Zatem chodzi o rozliczenie.
+Dziecko pracuje teraz w kafejce, ale tę kafejkę prowadzą wyłącznie ochotniczo ci spośród Fikserów Stowarzyszenia Seven, dla których herbata to głęboka pasja.
+Poza ustalonymi godzinami oczywiście wracają do roli Fikserów Seven i zajmują się swoją robotą.
+Główne zadanie dziecka to zbierać informacje od innych Fikserów, którzy prowadzili dochodzenia w zleceniach przyjętych przez Seven, i wyciągać z nich wnioski.
+A poza tym…
+**Faust:** Jak zapewne wiadomo, jeśli rozliczenie także zostanie powierzone Seven, udzielamy pewnego rabatu na opłatę za zlecenie. Oczywiście, gdyby zależało komuś na tańszym wariancie, można też skorzystać z biur współpracujących.
+**The Client:** Jeśli dalej zostanę przy Seven… to rozliczeniem zajmie się pani?
+**Faust:** Tak jest.
+**The Client:** W takim razie… chcę dalej zlecać to Seven. Pani umiejętności są przecież sławne pod niejednym względem.
+**Faust:** …Mądry wybór.
+Drugim zadaniem dziecka są rozliczenia.
+A rozliczenie to…
+**Faust:** To już wszyscy z listy. Teraz na drugie piętro, Heathcliff.
+Bezwzględna zemsta na sprawcach wykrytych w poprzednim zleceniu albo ich wytępienie. Takie rzeczy.
+Tak, dziecko to Fikserka, która w obu dziedzinach cieszy się uznaniem.
+Czy chodzi o parzenie herbaty,
+czy o cięcie ludzi.
 
 ## Lobotomy E.G.O::Żal: historia Faust — Lobotomy E.G.O:: Żal
 
-**Faust** (*Control Team Captain*): Initiating Voice Log.
-**Faust:** This is Control Team Captain Agent Faust. Logging today's Work records.
-**Faust:** My current location is... the Lobotomy Corporation Headquarters. Upper Layer, Control Team Department.
-**Faust:** It has been 9 days since the Manager's first day at work. 3 days have passed since the Information Team Department opened.
-**Faust:** The Clerks are almost all here... It is quite busy.
-**Faust:** This voice log will resume when Management Work begins. Pausing the recording.
-**Faust:** ... Resuming Voice Log.
-**Faust:** I am... currently headed to educate our new hires.
-**Faust:** Also, the Manager has requested that I be assigned to manage the new Abnormality we received yesterday. It appears that the personnel newly deployed to the Control Team has expired.
-**Faust:** It seems that we've hired a new employee...
-**Faust:** Oh, Excuse me... (Shuffling noises)
-**Faust:** Hello, Jacob. What is it? You are hesitating outside the containment unit.
-**Jacob** (*Level 1 Agent*): Ah, Team Captain Faust... I-It's my first assignment, and I'm... a bit scared....
-**Faust:** There is no cause for concern, Jacob. The Abnormality assigned to you is likely to be the safest Abnormality here.
-**Jacob:** But... Its name here, look... It's really intimidating...
-**Jacob:** One Sin and Hundreds of Good Deeds...
-**Jacob:** Team Captain! W-what happens if I get unlucky and the thing decides to commit that one Sin against me? I-I don't... I still haven't...
-**Faust:** Relax. That is not how this Abnormality behaves.
-**Faust:** Peruse the Abnormality Details, and conduct Insight or Attachment Works. And nothing will happen.
-**Jacob:** R-really...?
-**Faust:** Faust does not lie.
-**Jacob:** O-okay. Thank you, Team Captain.
-**Faust:** ... We are running somewhat behind schedule. Jacob is one of the newest hires assigned to the Control Team. It appears he was unnecessarily intimidated by a brief description of the Abnormality.
-**Faust:** I suppose this is a part of a Team Captain's job. I am certain that the Manager will be understanding.
-**Faust:** Then... I will continue this recording once I arrive at the containment unit.
-**Faust:** Testing, testing. Resuming Voice Log.
-**Faust:** My arrival was delayed beyond my initial predictions... I had a run-in with Ms. Malkuth, and had the pleasure of exchanging a few words with her.
-**Faust:** She inquired about the Work we had planned for the day, so I made an impromptu report.
-**Faust:** While it was unexpected that she wanted to know the expected completion time down to the seconds, I believe that records were helpful in giving her a satisfactory answer.
-**Faust:** She is a Sephirah, after all. She is responsible for an entire department. Her demands are not entirely unreasonable.
-**Faust:** Moving on... This is the containment unit of T-01-54, also known as the Forsaken Murderer.
-**Faust:** According to the prior records... As long as the Work results are good, there shouldn't be any difficulties with managing this Abnormality.
-**Faust:** Hm... (Sounds of flipping through papers) Work records show that the employee previously assigned to this Abnormality conducted Repression Works.
-**Faust:** ... Which resulted in the overproduction of NE-Box. The Abnormality's head transformed into something akin to a metallic substance, which it used to crush the employee to death... Hm.
-**Faust:** Not many would understand the process by which a person's head transforms from flesh to metal. But that ineffability is simply the nature of Abnormalities.
-**Faust:** This record at least informed me that avoiding Repression Work on this Abnormality would be preferable.
-**Faust:** Even if something were to happen... I have an E.G.O Suit resistant against RED damage, so I foresee little trouble ahead.
-**Faust:** I will continue this documentation once the Work is complete.
-**Faust:** ... This is Faust.
-**Faust:** The Work was successful.
-**Faust:** The Abnormality was observed muttering something to itself. It shuddered with anxiety and refused to look away from the floor. A proper communication was deemed difficult.
-**Faust:** It looked rather emaciated, so I attempted to perform an Instinct Work by providing it food items that humans find useful.
-**Faust:** The results are encouraging. I will record that Instinct Work is effective for this Abnormality.
-**Faust:** But... I have not observed any signs of its head turning into metal, nor am I any closer to learning the mechanics behind that phenomenon.
-**Faust:** Considering this E.G.O weapon was extracted from the Abnormality in question, it seems evident that the Abnormality's characteristics are at least partially carried over to the shape and particularities of the E.G.O weapon.
-**Faust:** Ah, the siren...
-**Komunikat** (*Lobotomy Corporation*): [WARNING. ORDEAL OF GREEN DAWN ALERT. SUPPRESSION PERSONNEL FROM ALL DEPARTMENTS MUST IMMEDIATELY ASSEMBLE AT THE BOTTOM RIGHT ELEVATOR OF THE UPPER LAYER.]
-**Faust:** The Manager's orders have arrived via the devices. ... It is time for the Ordeals already, then.
-**Faust:** Each employee is equipped with a device that displays orders from the Manager in text form. The devices must be checked often as the orders are rather frequent.
-**Faust:** I must go and assist them in Suppressing this Ordeal.
-**Faust:** I am not particularly concerned. Maybe this Ordeal will be Suppressed before Faust even gets there.
-**Faust:** The Manager does not yet know... but the Ordeal of Green Dawn is quite insignificant compared to what is to come.
-**Faust:** ... Hm, no. I must hold my tongue, lest I risk confusing any other individual who will be listening to this recording.
-**Faust:** Faust is... determined to struggle, to survive the remaining 41 days of Work.
-**Faust:** And I will leave it at that.
-**Faust:** Well, then...
-**Faust:** Faust, ending the Voice Log.
+**Faust** (*Control Team Captain*): Rozpoczynam nagranie.
+**Faust:** Faust, szefowa Zespołu Kontroli, kadra kierownicza. Rozpoczynam dziennik z dzisiejszych godzin pracy.
+**Faust:** Obecna lokalizacja… siedziba główna Lobotomy Corporation. Górna Warstwa, dział Zespołu Kontroli.
+**Faust:** Dzień 9. od rozpoczęcia pracy. Od otwarcia działu Zespołu Informacji minęły 3 dni.
+**Faust:** Personel biurowy zaraz skończy się zjawiać w pracy… Robi się nieco gwarno.
+**Faust:** Wznowię nagranie, gdy zacznie się praca z Anomaliami. Na chwilę wstrzymuję.
+**Faust:** …Wznawiam nagranie.
+**Faust:** W tej chwili… przemieszczam się, by przeszkolić nowych pracowników.
+**Faust:** Poza tym Kierownik poprosił mnie wczoraj o zajęcie się nowo przybyłą Anomalią. Wygląda na to, że osoba przydzielona do Zespołu Kontroli nie żyje.
+**Faust:** Zdaje się, że przyjęto jeszcze jednego nowego pracownika…
+**Faust:** Ach, momencik… (szelest)
+**Faust:** Jacob, to pan. Czemu się pan waha przed izolatką…
+**Jacob** (*Level 1 Agent*): Ach, pani szefowo… T-to mój pierwszy przydział… i trochę… się boję…
+**Faust:** Może pan być spokojny, Jacob. W całej tej filii nie ma chyba Anomalii bezpieczniejszej od tej, którą pan się zajmie.
+**Jacob:** Ale… ta nazwa w dokumentach brzmi tak strasznie…
+**Jacob:** Jedno Zło i Setki Dobrych Uczynków…
+**Jacob:** Pani szefowo! A co, jeśli to jedno zło spadnie na mnie? J-ja jeszcze…
+**Faust:** Proszę się uspokoić. Ta Anomalia tak się nie zachowuje.
+**Faust:** Jeśli przeprowadzi pan pracę Wglądu albo Przywiązania, jak podaje katalog Anomalii, nic się nie stanie.
+**Jacob:** N-naprawdę…
+**Faust:** Faust nie kłamie.
+**Jacob:** D-dobrze… Dziękuję, pani szefowo.
+**Faust:** …Straciłam trochę czasu. Jacob to nowy pracownik, świeżo przydzielony do Zespołu Kontroli; zdaje się, że opis Anomalii nastraszył go ponad potrzebę.
+**Faust:** To pewnie też należy do obowiązków szefowej zespołu… Sądzę, że Kierownik to zrozumie.
+**Faust:** Zatem… nagram dalszą część, gdy dotrę przed izolatkę.
+**Faust:** Próba, próba. Wznawiam nagranie.
+**Faust:** Dotarłam nieco później, niż przewidywałam… Spotkałam panią Malkuth i chwilę rozmawiałyśmy.
+**Faust:** Zapytała o dzisiejszą pracę z Anomaliami, więc złożyłam jej meldunek.
+**Faust:** Nie spodziewałam się, że zażąda przewidywanego czasu zakończenia co do sekundy, ale dzięki zapisom chyba udało mi się udzielić zadowalającej odpowiedzi.
+**Faust:** Jest Sephirah, która musi zarządzać całym działem… kimś w randze kierownika działu, więc trudno się temu dziwić.
+**Faust:** W każdym razie… jestem przed izolatką T-01-54, zwanego Porzuconym Mordercą.
+**Faust:** Według dotychczasowych zapisów… jeśli tylko wyniki pracy nie będą złe, problemów raczej nie będzie.
+**Faust:** Hm… (szelest kartek) Z historii prac wynika, że poprzedni pracownik prowadził pracę Represji.
+**Faust:** W rezultacie… nagromadził za dużo NE-BOX, głowa zmutowała w coś przypominającego żelazo… obiekt zatłukł pracownika głową na śmierć… Hm.
+**Faust:** Mało kto dokładnie rozumie, jak to możliwe, by głowa zmieniła się w żelazo, ale takie już są Anomalie.
+**Faust:** Z zapisów da się przynajmniej wywnioskować, że pracy Represji należy unikać.
+**Faust:** Nawet gdyby coś się stało… mam E.G.O Suit, który osłabia obrażenia RED, więc nic mi nie będzie.
+**Faust:** Zatem przeprowadzę pracę i nagram, jak przebiegła.
+**Faust:** …Tu Faust.
+**Faust:** Praca zakończyła się sukcesem.
+**Faust:** Zaobserwowano, że obiekt coś mamrocze, wciąż patrzy w dół i drży z niepokoju; uznałam, że racjonalna rozmowa byłaby trudna.
+**Faust:** Wyglądał na bardzo wymizerowanego, więc spróbowałam pracy Instynktu, podając pożywienie przydatne dla człowieka.
+**Faust:** Ostatecznie uzyskałam dobry efekt pracy. Wystarczy zapisać, że w przypadku tej Anomalii skuteczna jest praca Instynktu.
+**Faust:** Natomiast… nie stwierdzono, dlaczego głowa zmienia się w żelazo ani jakie są tego zwiastuny.
+**Faust:** Sądząc po cechach tego E.G.O Weapon wydobytego z tej Anomalii, widać, że właściwości Anomalii wpływają na kształt i cechy E.G.O Weapon.
+**Faust:** Ach, syrena…
+**Komunikat** (*Lobotomy Corporation*): [Uwaga, pojawiła się Próba Zielonego Świtu. Uruchomiono Trumpet 1. stopnia. Personel ds. tłumienia ze wszystkich działów natychmiast do prawej windy na samym dole Górnej Warstwy.]
+**Faust:** Na terminalu wyświetliło się wezwanie z rozkazem od Kierownika. …Już czas na Próby.
+**Faust:** Rozkazy Kierownika wyświetlają się w ten sposób jako tekst na terminalu każdego pracownika. Przychodzą jeden za drugim, więc trzeba je szybko sprawdzać.
+**Faust:** Ja też muszę dołączyć do tłumienia Próby.
+**Faust:** Nie martwię się szczególnie. Może zostanie stłumiona, zanim Faust w ogóle dotrze na miejsce.
+**Faust:** Obecny Kierownik jeszcze tego nie wie, ale Próba Świtu to naprawdę drobiazg, naprawdę…
+**Faust:** …Nie. Mogłabym wprowadzić w błąd kogoś jeszcze, kto będzie odsłuchiwał ten zapis, więc lepiej się od tego powstrzymam.
+**Faust:** Po prostu… Faust jest gotowa przetrwać i przeżyć pozostałe 41 dni pracy…
+**Faust:** Tylko tyle niech zostanie zapisane.
+**Faust:** Zatem…
+**Faust:** Faust, koniec nagrania.
 
 ## Salsu Rodu Ostrza: historia Faust — Zabójca Rodu Ostrza
 
@@ -316,7 +316,7 @@ But it seemed that the child was already expecting this sight. She does not even
 **Sinclair:** O-oh...
 **Faust:** Please pay attention to the areas that are not normally observed as well. So that our guests may not be inconvenienced.
 **Sinclair:** Yes, ma'am... I will put greater care in my work.
-**Faust:** Well, then...
+**Faust:** Zatem…
 After the brief warning, she wrapped her fist with her serviette and joined the ranks of other Butlers in the dark.
 The dark where sounds of leaping, throwing, tearing, and ripping continued to echo from.
 ... A new sound joined the fray, continuing to echo through the basement.
@@ -602,7 +602,7 @@ It's true. While the Shi Association has always had more than enough contracts, 
 After that curt reply, the child walked up toward the wide-open terrace of the building.
 The rain had grown into a torrential downpour.
 **Faust:** I am aware of what occurred in the southern branch. That many of them were turned into books by the Library, and that the entire branch is at the risk of falling apart for... internal reasons that cannot be made public record.
-**Interviewer:** …….
+**Interviewer:** …
 **Faust:** Let us explore a different subject.
 **Faust:** What thoughts come to mind when you hear the... rain?
 **Interviewer:** Hm? Rain?
@@ -635,7 +635,7 @@ The child paid no mind to the flabbergasted interviewer and sipped on her cup of
 **Faust:** Just as it is difficult to walk a long distance without spilling the contents of a full teacup...
 **Faust:** So, this tool and occupation does not make for a particularly popular career path. In fact, most hardly even consider this line of work.
 **Faust:** And Shi Association seeks to exploit that very gap in imagination.
-**Interviewer:** …….
+**Interviewer:** …
 The interviewer admires the child from behind, her eyes full of awe.
 The child's quiver was filled with numerous arrows, which, given the rumors of how lower-ranking Fixers were issued fewer arrows, implied that the child must be a Fixer recognized as an expert even among those in the Association.
 **Faust:** Yes, it is difficult to use. However, once mastered, this will make every contract a success.
@@ -878,15 +878,15 @@ With a question mark.
 | 10202 | Agent porządkowy 2. poziomu W Corp.: historia Faust | PL |
 | 10203 | Ocalała pracownica Lobotomy Corporation: historia Faust | PL |
 | 10204 | Dzierżąca: historia Faust | PL |
-| 10205 | Południowa Sekcja 4 Stowarzyszenia Zwei: historia Faust | EN (fallback) |
-| 10206 | Południowa Sekcja 4 Stowarzyszenia Seven: historia Faust | EN (fallback) |
+| 10205 | Południowa Sekcja 4 Stowarzyszenia Zwei: historia Faust | PL |
+| 10206 | Południowa Sekcja 4 Stowarzyszenia Seven: historia Faust | PL |
 | 10207 | Lobotomy E.G.O::Żal: historia Faust | PL |
 | 10208 | Salsu Rodu Ostrza: historia Faust | EN (fallback) |
-| 10209 | Kamerdynerka Wichrowych Wzgórz: historia Faust | EN (fallback) |
+| 10209 | Kamerdynerka Wichrowych Wzgórz: historia Faust | PL |
 | 10210 | P10210 | EN (fallback) |
 | 10211 | P10211 | EN (fallback) |
 | 10212 | P10212 | EN (fallback) |
-| 10213 | P10213 | EN (fallback) |
+| 10213 | P10213 | PL |
 | 10214 | P10214 | EN (fallback) |
 | 10215 | P10215 | EN (fallback) |
 | 10216 | P10216 | EN (fallback) |

@@ -78,43 +78,43 @@ Czy to przypadek, że krew na ostrzu wyglądała jak namalowany uśmiech?
 
 ## Agent porządkowy 3. poziomu W Corp.: historia Ryōshū
 
-So, what do you think?
-I get to visit a museum, an exhibition featuring brand-new pieces of art every single day. All that for a bit of physical labor.
-No, no. I'm not expecting an answer. I don't think anyone else would care to look at this writing, either.
-Consider this... a complex, unsimplifiable art critique, after a visit to a gallery.
-There wasn't anything special that drew me to join this company. I didn't find it very exciting, either.
-When I was offered this Cleanup Agent job, I considered it no different from my usual contracts, except that I'll be guaranteed a fixed income.
-I thought 'of course, a corporation of this size, a Wing at that, must have stuff to "clean up" here and there'.
-I didn't care about what they did, as long as they didn't annoy me. So I signed the contract.
-So imagine my surprise...
-When this train that people take without giving it a second thought, every single day...
-Turned out to be a gallery of arts, sculpted with chisels of time!
-While I was impressed with how well they were hiding this truth from the public... three words came to mind.
-This. Is. It.
-In hindsight, I was so absorbed with chasing after and creating my own "art"...
-...That I neglected to appreciate the "art" of others.
-A shameful realization. Appreciating others' art expands and deepens your understanding of this act of creation, regardless of its genre.
-That was why my recent work had been plagued with vapidity and regurgitation.
-No genuine, vivid imagination comes forth without a touch of reality.
-I saw one that used its soft tissues to conjoin two train cars, becoming a new 'door' between them...
-One that wrapped its flesh around the plush side of the seat, embodying a new chair with extra cushioning...
-One that is an amalgam of many, taking the shape of a new organism and lurching on... Though I wouldn't classify that as 'art'. Not yet.
-It doesn't qualify even as a performance art, as there was no intent to create the 'art' behind it.
-Shambling without intent is... in the end, insufficient to be called art. It is incomplete at best.
-I butcher them. Because the company ordered me to make them easier to clean up.
-To interfere with the process of involuntary art isn't to my liking, no... But that doesn't happen very often. Besides, there is plenty to be gained from the rest.
-I enjoyed the company issued gear, too.
-Void Curseblade. Refraction Demonblade. Dimensional Art Knife... I had many ideas for the name of this blade, but I eventually landed on Dimensional Demon Edge.
-I particularly enjoyed the part where it drained me when I cut down an incomplete art without proper preparation.
-Indeed, dealing with works of art without appropriate mindfulness is itself an act of self-destruction.
-Haah... I would have loved to keep doing that kind of work...
-I would have even foregone sleep to do so.
-Shit... What are the higher—ups thinking? It's ludicrous, making me babysit these rookies...
-Hmph, look at that guy over there, blabbering on and on. Maybe he enjoys this kind of humdrum work.
-What an oddity. How does he find this interesting in any capacity when solid gold rolls into the station every single day?
-If he likes B.S. that much, he might as well do this whole drivel himself...
-Hah, as if they'd let that happen.
-Damn it, even at this very moment I'm missing out...
+Co o tym myślisz?
+O dniach, kiedy w zamian za umiarkowany wysiłek codziennie, i to po kilka razy, podjeżdża galeria pełna nowych dzieł sztuki.
+Ach, nie piszę tego w oczekiwaniu na odpowiedź. Nie sądzę też, żeby ktoś to czytał.
+Powiedzmy, że to wrażenia po obejrzeniu dzieł… recenzja z wystawy, której nie da się skrócić.
+Powód, dla którego trafiłam do tej firmy, był prosty. Specjalnie się też niczego nie spodziewałam.
+Kiedy zaproponowano mi robotę agentki porządkowej, pomyślałam tylko, że będę miała stałego zleceniodawcę.
+No tak, jak się jest aż Skrzydłem, to wokół zawsze znajdzie się to i owo, na co trzeba uważać.
+Byle mnie niepotrzebnie nie drażnili, a reszta mi obojętna. Z tą myślą przybiłam pieczęć pod umową.
+A tu… ha!
+Ten pociąg, który jak gdyby nigdy nic jeździł sobie od lat…
+okazał się galerią, w której stopiły się dzieła sztuki wyrzeźbione przez czas!
+Pomyślałam co prawda, że nieźle to przed wszystkimi ukrywali, ale jednocześnie przyszła mi do głowy inna myśl.
+Gratka. Jedno słowo, dwie sylaby.
+Jak się zastanowić, ostatnio tylko sama dążyłam do “sztuki” i ją tworzyłam.
+Cudzej “sztuki” nie oglądałam wcale.
+Wstyd. Przecież oglądanie sztuki, jakiejkolwiek, poszerza horyzonty i pogłębia smak.
+Dopiero wtedy zrozumiałam, czemu moje prace popadły ostatnio w manierę.
+Bez przyglądania się rzeczywistości nie da się przecież tworzyć żywych skojarzeń.
+Choćby dzieło, które rozciągnęło się między wagonami i zaczęło pełnić rolę nowych ‘drzwi’,
+albo dzieło, które jeszcze grubiej obłożyło miękkie, pulchne siedzenie i samo stało się nowym fotelem,
+albo to, co zlepiło się w kształt nowego stworzenia i idzie w twoją stronę… To jeszcze nie jest dzieło.
+Performansem też tego nazwać nie można. One same nie miały zamiaru uprawiać ‘sztuki’.
+Skoro rusza się bez wyraźnego zamysłu, to koniec końców jest niedokończone, nieskończone dzieło.
+Takie rzeczy przeważnie kroję w plasterki. Firma kazała, żeby łatwiej się sprzątało.
+Ruszać coś, co mimowolnie chciało stać się dziełem, to nie w moim stylu… ale nie zdarza się to często. A to, co można zyskać, jest warte o wiele więcej.
+Sprzęt, który wydaje firma, też bardzo przypadł mi do gustu.
+Przestrzenne Przeklęte Ostrze, Załamany Demoniczny Nóż, Dimension Art Knife… Spośród wielu kandydatów dałam mu w końcu imię Wymiarowy demoniczny miecz.
+Najbardziej podoba mi się to, że jak bez przygotowania potnę niedokończone dzieło, to wysysa mi siły.
+To poczucie, że kto bierze się do dzieł sztuki bez należytego nastawienia, ten spłynie krwią.
+Ha… Gdybym tylko mogła tak dalej, bez snu, ciągnąć tę robotę…
+Byłoby pięknie.
+Cholera… Co te ważniaki na górze sobie myślą? Wepchnęli mnie tam, gdzie się niańczy kurczaki.
+Ha, popatrzcie tylko, jak ten obok mieli ozorem. Jemu to najwyraźniej sprawia frajdę.
+Dziwak, nie ma co. Jak można się interesować czymś innym, kiedy samo złoto bez końca toczy się prosto w ręce?
+Gdyby to on zamiast mnie odwalał całą tę robotę…
+Ha, akurat tak będzie.
+Cholera. A przez ten czas przechodzą mi koło nosa dzieła, które mogłabym obejrzeć.
 
 ## Zastępca kierownika LCCB: historia Ryōshū
 
@@ -1044,7 +1044,7 @@ And that means...
 | 10402 | Południowa Sekcja 6 Stowarzyszenia Seven: historia Ryōshū | PL |
 | 10403 | Wakashu Klanu Kurokumo: historia Ryōshū | PL |
 | 10404 | Szef kuchni R.P.M.: historia Ryōshū | PL |
-| 10405 | Agent porządkowy 3. poziomu W Corp.: historia Ryōshū | EN (fallback) |
+| 10405 | Agent porządkowy 3. poziomu W Corp.: historia Ryōshū | PL |
 | 10406 | Zastępca kierownika LCCB: historia Ryōshū | EN (fallback) |
 | 10407 | Południowa Sekcja 4 Stowarzyszenia Liu: historia Ryōshū | EN (fallback) |
 | 10408 | Główna Kamerdynerka Rodu Edgarów: historia Ryōshū | EN (fallback) |

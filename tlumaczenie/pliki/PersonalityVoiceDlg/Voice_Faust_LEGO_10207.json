@@ -6,10 +6,9 @@
       "en_sha256": "3977fa4ab074cf36ca477e718c90cbfcbde617fef0aaad0f90fbfde4ec136ae6"
     },
     "dataList[id=battle_break_10207_1].dlg": {
-      "pl": "Ej…",
+      "pl": "Och…",
       "kr_sha256": "5c3ae42b68b05d14b882968f94fdbae8e60458469c91fd79fd3bd01706c41ab7",
-      "en_sha256": "9c03c6089b3ed5a6bfff340b60826a957b808a15452255efad5d9bb4702bdb47",
-      "origin": "ai"
+      "en_sha256": "9c03c6089b3ed5a6bfff340b60826a957b808a15452255efad5d9bb4702bdb47"
     },
     "dataList[id=battle_clear_10207_1].desc": {
       "pl": "Zwycięstwo",
@@ -17,10 +16,9 @@
       "en_sha256": "0c2da8a1e7ba0be26f0cf72e7344ed93faadc6f099de861d2dacc8ac4a99f895"
     },
     "dataList[id=battle_clear_10207_1].dlg": {
-      "pl": "Możemy tu zakończyć Pracę Tłumienia. Powrót do zarządzania.",
+      "pl": "Na tym możemy zakończyć tłumienie. Wracam do pracy z Anomaliami.",
       "kr_sha256": "090465fe94f46084c53ee49e6caba436c6ac9eef541b8f2530569ed7dd946cb9",
-      "en_sha256": "0043412948f6777c0fb5d83f5b02fdde6d400199b658f5061a1806cb74746a2d",
-      "origin": "ai"
+      "en_sha256": "0043412948f6777c0fb5d83f5b02fdde6d400199b658f5061a1806cb74746a2d"
     },
     "dataList[id=battle_clear_ex_10207_1].desc": {
       "pl": "Zwycięstwo EX CLEAR",
@@ -28,10 +26,9 @@
       "en_sha256": "46094ed5e125249a8d026c696fa1e0d735319ee95cbb3eda51267a150b12986a"
     },
     "dataList[id=battle_clear_ex_10207_1].dlg": {
-      "pl": "Zagrożenie stłumione. Polecam zaznajomić się z tymi alarmami. Faust wie, że mamy wiele dni do 50. dnia.",
+      "pl": "Stłumiono. Radzę przywyknąć do alarmów. Faust wie, że do 50. dnia zostało jeszcze wiele dni.",
       "kr_sha256": "9b32e58af11200c48dcfcfc411cc730c02a4d4e68a70d1b334c8ecabfb077e80",
-      "en_sha256": "dd2aa71b07b04a5f320a360c1adb6fe17c3acf3bcd03f7da555464579713f8e6",
-      "origin": "ai"
+      "en_sha256": "dd2aa71b07b04a5f320a360c1adb6fe17c3acf3bcd03f7da555464579713f8e6"
     },
     "dataList[id=battle_dead_10207_1].desc": {
       "pl": "Własna śmierć",
@@ -39,10 +36,9 @@
       "en_sha256": "fcd6fea72de7e6c09ca2567674befdef61c04e783bd2e0f092aeb99c57e587e3"
     },
     "dataList[id=battle_dead_10207_1].dlg": {
-      "pl": "Praca Tłumienia nieudana...",
+      "pl": "Praca tłumienia nieudana…",
       "kr_sha256": "a6bb0eee8ade1ca7e5b07ea61039d64078d23dc6ce6ea7488d46201607605236",
-      "en_sha256": "f5969d1dd769273edaff005be11d81bde28505fbeffb38061170ff52e206cc15",
-      "origin": "ai"
+      "en_sha256": "f5969d1dd769273edaff005be11d81bde28505fbeffb38061170ff52e206cc15"
     },
     "dataList[id=battle_defeat_10207_1].desc": {
       "pl": "Porażka",
@@ -50,10 +46,9 @@
       "en_sha256": "c042d1d12f19d17b9cd47e4060e47cecce7eae63306e79578ba5013276f5e528"
     },
     "dataList[id=battle_defeat_10207_1].dlg": {
-      "pl": "Praca Tłumienia Zespołu Kontroli nieudana. Zwracam się o wsparcie do innych działów…",
+      "pl": "Zespół Kontroli nie zdołał stłumić. Prośba o wsparcie do kolejnego działu…",
       "kr_sha256": "ed0793a3df05f15ba481683770a25eddf97f12838a9c3bc74d2238a4217ed005",
-      "en_sha256": "d7ab69a992f547c31735cc7359578e5e2805fe77f31f3db364920c37cb500165",
-      "origin": "ai"
+      "en_sha256": "d7ab69a992f547c31735cc7359578e5e2805fe77f31f3db364920c37cb500165"
     },
     "dataList[id=battle_endcommand_10207_1].desc": {
       "pl": "Rozpoczęcie ataku",
@@ -61,10 +56,9 @@
       "en_sha256": "5481ba54ef98f17aeda583cc39dc047f91902daf9dff753833e8f8300af205ce"
     },
     "dataList[id=battle_endcommand_10207_1].dlg": {
-      "pl": "Potwierdzono wyrwanie się z wyodrębnienia.",
+      "pl": "Potwierdzam zbiegły obiekt.",
       "kr_sha256": "8f318209d3f6b0f107e097d50c12c0a49f25b57cec546dfb9834f667de653d67",
-      "en_sha256": "7b80a024a4a94fa55f12f5732d2aef39a20ae69bd13520e20f039a850ed10b87",
-      "origin": "ai"
+      "en_sha256": "7b80a024a4a94fa55f12f5732d2aef39a20ae69bd13520e20f039a850ed10b87"
     },
     "dataList[id=battle_enemy_break_10207_1].desc": {
       "pl": "Przełamanie wroga",
@@ -72,10 +66,9 @@
       "en_sha256": "80f3f9bd68dd7d29df54e6c67a899d236b7fbd56205b2432412dcc30b9c39ef0"
     },
     "dataList[id=battle_enemy_break_10207_1].dlg": {
-      "pl": "Istota słabnie.",
+      "pl": "Obiekt chyba słabnie.",
       "kr_sha256": "74204b9b195a1a268ef03ce8c0f9a9b78a307ed55bbfb1f196751b9dc8646b53",
-      "en_sha256": "e76294fc7dbb39b16cc2646ff0e61f7759186413692ed12bf2aaae8d8084e9c8",
-      "origin": "ai"
+      "en_sha256": "e76294fc7dbb39b16cc2646ff0e61f7759186413692ed12bf2aaae8d8084e9c8"
     },
     "dataList[id=battle_kill_10207_1].desc": {
       "pl": "Pokonanie wroga",
@@ -83,10 +76,9 @@
       "en_sha256": "8fdeb3f2d4210fc6ea523382eac310dcdd0bc5919ec870e775b15f8a3e6f35f2"
     },
     "dataList[id=battle_kill_10207_1].dlg": {
-      "pl": "Wyrwana istota zneutralizowana.",
+      "pl": "Zbiegły obiekt zneutralizowany.",
       "kr_sha256": "2bbaac7a20d213447f41bad41e4fcb80f35de0663412aa875b2c331104b5599d",
-      "en_sha256": "90bfe5b89b46b5ae5c0414098f52ea84d47e8d867017b1bb8f44d1bd1f28e842",
-      "origin": "ai"
+      "en_sha256": "90bfe5b89b46b5ae5c0414098f52ea84d47e8d867017b1bb8f44d1bd1f28e842"
     },
     "dataList[id=battle_select_10207_1].desc": {
       "pl": "Wybór w walce",
@@ -94,10 +86,9 @@
       "en_sha256": "99fe376fc62ef9591e5d66aafd3af6bdd944f0bce2c2a6fdda499e5c08bbad9b"
     },
     "dataList[id=battle_select_10207_1].dlg": {
-      "pl": "Czy wymagasz wykonania większej ilości Pracy?",
+      "pl": "Potrzebna jest inna praca?",
       "kr_sha256": "50d571defa3e83b6cb6d02e8205ab063586b54963bd9c3a13b2c2df5e9ae9079",
-      "en_sha256": "98037678fab03ed21a24e48f7121fc415d4f73fa504cc12e1b7c58b26116d6b5",
-      "origin": "ai"
+      "en_sha256": "98037678fab03ed21a24e48f7121fc415d4f73fa504cc12e1b7c58b26116d6b5"
     },
     "dataList[id=battleentry_10207_1].desc": {
       "pl": "Wejście na etap",
@@ -105,10 +96,9 @@
       "en_sha256": "0090ef65d9c8f1042edb61bac1b5d9d3e2528fad35bcdd7636892ed199585206"
     },
     "dataList[id=battleentry_10207_1].dlg": {
-      "pl": "Przygotowania do stłumienia.",
+      "pl": "Przygotowuję się do tłumienia.",
       "kr_sha256": "517ccb4a950d63015941b0994583c910b72fe424a20149032ec4bf05d1a99c1c",
-      "en_sha256": "b41e58166a162f263193772c99372321279b278451f0863a281203982cf803de",
-      "origin": "ai"
+      "en_sha256": "b41e58166a162f263193772c99372321279b278451f0863a281203982cf803de"
     },
     "dataList[id=choice_fail_n_10207_1].desc": {
       "pl": "Nieudana próba",
@@ -116,10 +106,9 @@
       "en_sha256": "62da74d0e1ac5a1550076fd911271aa22d1a8b1b6c310209ff7cbe68dc132443"
     },
     "dataList[id=choice_fail_n_10207_1].dlg": {
-      "pl": "Ta Praca nie leży w moich kompetencjach… Odnotuję to w dzienniku.",
+      "pl": "Nieodpowiednia praca z Anomalią… Trzeba to zapisać w dzienniku.",
       "kr_sha256": "08f2ff94fd7706596b1780f2d413133c1f7485a641b01c46c5e2f6604314de66",
-      "en_sha256": "12691cb17a0be1e0a200fabc05bd9e35f5d8b15829411d7641eec68561c54dd1",
-      "origin": "ai"
+      "en_sha256": "12691cb17a0be1e0a200fabc05bd9e35f5d8b15829411d7641eec68561c54dd1"
     },
     "dataList[id=choice_success_p_10207_2].desc": {
       "pl": "Udana próba",
@@ -127,10 +116,9 @@
       "en_sha256": "8e3ea1f5a902feb0b10cb16e9f30b8676f68bff7ecf2dd3d103f416ba7506302"
     },
     "dataList[id=choice_success_p_10207_2].dlg": {
-      "pl": "To była odpowiednia praca poboczna.",
+      "pl": "Całkiem niezłe zajęcie jako zadanie poboczne.",
       "kr_sha256": "795e3e6bb01544757e0d1dbd156d6470d0f7d57c0fd3f620ee77c58e1789ca23",
-      "en_sha256": "12dca26ac2550dd86876a7ca481f0c161f308cf691bd9a076ac08c0c0bb2f184",
-      "origin": "ai"
+      "en_sha256": "12dca26ac2550dd86876a7ca481f0c161f308cf691bd9a076ac08c0c0bb2f184"
     },
     "dataList[id=formation_10207_1].desc": {
       "pl": "Wybór do składu",
@@ -138,10 +126,9 @@
       "en_sha256": "870a8ffd98f4f2bd5041ee4cebde82de4bdeb253fac88c5469a2f15f15614186"
     },
     "dataList[id=formation_10207_1].dlg": {
-      "pl": "Jestem gotowa.",
+      "pl": "Gotowa.",
       "kr_sha256": "b803ca6e7727bacb7fae17048245220f13046fe8d106556c8acbbfcf6047f5ce",
-      "en_sha256": "cafd51bb7859d65d640cf62f3750c7f8364c2b0e8c33851b4517a1da773119d9",
-      "origin": "ai"
+      "en_sha256": "cafd51bb7859d65d640cf62f3750c7f8364c2b0e8c33851b4517a1da773119d9"
     },
     "dataList[id=gacksung_10207_1].desc": {
       "pl": "Synchronizacja",
@@ -149,10 +136,9 @@
       "en_sha256": "9341ec2398fd2d9b7f73bd11722ac15c4bf18328298088e9a37c33bd697eae34"
     },
     "dataList[id=gacksung_10207_1].dlg": {
-      "pl": "Kapitan Zespołu Kontroli, agentka Faust. Rozpoczynam stłumienie Próby Zielonego Świtu, zgodnie z rozkazem Kierownika.",
+      "pl": "Faust, szefowa Zespołu Kontroli, kadra kierownicza. Zgodnie z rozkazem Kierownika przystępuję do tłumienia Próby Zielonego Świtu.",
       "kr_sha256": "c477023f4325e832be70ad38f0036a2f11740d8272df9314f8dfe25ef1fc363f",
-      "en_sha256": "7dd5115ef7750d7398795637def747e9e57513f15e6b259e3328df61f6b22a9b",
-      "origin": "ai"
+      "en_sha256": "7dd5115ef7750d7398795637def747e9e57513f15e6b259e3328df61f6b22a9b"
     },
     "dataList[id=get_10207_1].desc": {
       "pl": "Pozyskanie Tożsamości",
@@ -160,10 +146,9 @@
       "en_sha256": "692d08fcab20546e6f9d71b69fd70b72c39cff5cdac63cf9d830e8599a92505b"
     },
     "dataList[id=get_10207_1].dlg": {
-      "pl": "Rozpoczynam pracę nad Wyodrębnioną Anomalią T-01-54.",
+      "pl": "Rozpoczynam pracę z Anomalią w izolatce, T-01-54.",
       "kr_sha256": "2be540d81fa62fc06355f1ccd5fdcb5d550e40a08d18162ced2fdf5771ac0b8c",
-      "en_sha256": "8e9efe42def1414c3a856fb88504d100dcf4d498d294ea572f315e5dd61aab4b",
-      "origin": "ai"
+      "en_sha256": "8e9efe42def1414c3a856fb88504d100dcf4d498d294ea572f315e5dd61aab4b"
     },
     "dataList[id=lobby_morning_10207_1].desc": {
       "pl": "Poranne powitanie",
@@ -171,10 +156,9 @@
       "en_sha256": "e12824b5399ce682d507a2c8335e53acf8be4c36687fe8d58165fcdcfb67b6b4"
     },
     "dataList[id=lobby_morning_10207_1].dlg": {
-      "pl": "Dzień dobry, Kierowniku. Proszę o dzisiejszy zstępujący spis Prac nad Anomaliami — przekażę go zespołowi.",
+      "pl": "Ach, dzień dobry, Kierowniku. Jeśli przygotuje pan kolejność dzisiejszych prac z Anomaliami, przekażę ją zespołowi.",
       "kr_sha256": "f6c709ab9c8682175c146599c9f477682524ad1d0198407740764c810531af08",
-      "en_sha256": "00c6662bd796bf16a501b3d689cbdd0705fef43153b668226d0d4a3efdf7cbd2",
-      "origin": "ai"
+      "en_sha256": "00c6662bd796bf16a501b3d689cbdd0705fef43153b668226d0d4a3efdf7cbd2"
     },
     "dataList[id=lobby_night_10207_1].desc": {
       "pl": "Wieczorne powitanie",
@@ -182,10 +166,9 @@
       "en_sha256": "af11e0a68ae3807a09d7b738c1a3b3e4ed9cd548c8122ad549af3d26e06ac982"
     },
     "dataList[id=lobby_night_10207_1].dlg": {
-      "pl": "Postęp pracy: 95%. Nie powinno być dziś kłopotu z osiągnięciem naszego celu PE-Boxów. Dobra robota.",
+      "pl": "Dzisiejsze prace ukończone w 95%. Wygląda na to, że osiągniemy planowany PE-BOX. Dziękuję za dzisiejszy trud.",
       "kr_sha256": "9744100bd40a443bd8c03c7d9a70809620f51009a566a7cf00064df6d0280bb6",
-      "en_sha256": "156538c6e5cc52cd954681f6436674501fcdeb12165159d84d6d652b864cf15f",
-      "origin": "ai"
+      "en_sha256": "156538c6e5cc52cd954681f6436674501fcdeb12165159d84d6d652b864cf15f"
     },
     "dataList[id=lobby_noon_10207_1].desc": {
       "pl": "Popołudniowe powitanie",
@@ -193,10 +176,9 @@
       "en_sha256": "9c20a2e8184aa0a58a6f96af579442d26f87f7255fabc1e062c99732d027802d"
     },
     "dataList[id=lobby_noon_10207_1].dlg": {
-      "pl": "Zdaje mi się, że Urzędnicy smacznie jedzą razem lunche. Nam, agentom Zespołu Kontroli, nie szczególnie podoba się jedzenie w grupach… Ale zastanawiam się, czy tego chciałaby pani Malkuth.",
+      "pl": "Personel biurowy chyba zbiera się zgodnie na wspólny posiłek. My, kadra kierownicza Zespołu Kontroli, nie jadamy specjalnie w grupach… Czy pani Malkuth by tego chciała?",
       "kr_sha256": "7dcb0a066fe30ad3b1bb7984baa158fe6da7ffb84b453d29ae98841179b06942",
-      "en_sha256": "bf46230755f99e3f27373e55f60dd7b8e760eb869fe982489038bdc0d3857b95",
-      "origin": "ai"
+      "en_sha256": "bf46230755f99e3f27373e55f60dd7b8e760eb869fe982489038bdc0d3857b95"
     },
     "dataList[id=neglect_10207_1].desc": {
       "pl": "Bezczynność",
@@ -204,10 +186,9 @@
       "en_sha256": "ab0171ca0494d441cb6fe96e2efbe1c2a129f1d87cd6c17f03613cfd111149dd"
     },
     "dataList[id=neglect_10207_1].dlg": {
-      "pl": "…Znowu te stukotliwe hałasy…",
+      "pl": "…Znowu odgłos uderzania głową…",
       "kr_sha256": "7589d5e8e5b116002a0c8601aca00f55fd7d29def7587bfd6fa34921bb17bb2a",
-      "en_sha256": "6dd8da3bd2136ab6d122b8ef067efca8e94fee73499665da17b0874fd26adcf9",
-      "origin": "ai"
+      "en_sha256": "6dd8da3bd2136ab6d122b8ef067efca8e94fee73499665da17b0874fd26adcf9"
     },
     "dataList[id=smalltalk_10207_1].desc": {
       "pl": "Rozmowa 1",
@@ -215,10 +196,9 @@
       "en_sha256": "d8327e49baa7a80f1b8defc3401ed37a42b9d7b85b6c0f3e613314864c7823c1"
     },
     "dataList[id=smalltalk_10207_1].dlg": {
-      "pl": "'Porzucony Morderca'? Hm. Wyróżnia się chyba tym, że nie ma szczególnych preferencji co do jakiejkolwiek Pracy. Zdaje się jednak, że unikanie Pracy Tłumienia jest wskazane.",
+      "pl": "Chodzi o “Porzuconego Mordercę”? Cechą charakterystyczną jest to, że nie preferuje szczególnie żadnej pracy. Ach, pracy Represji wydaje się lepiej unikać.",
       "kr_sha256": "0ab9310a451974dfbf27e5eb5834c95ea326e49bf5c3c317355a4663914c36aa",
-      "en_sha256": "33d950b43145c52586ad23adf8a40551b916c154339072461d1b6a980e81acc0",
-      "origin": "ai"
+      "en_sha256": "33d950b43145c52586ad23adf8a40551b916c154339072461d1b6a980e81acc0"
     },
     "dataList[id=smalltalk_10207_2].desc": {
       "pl": "Rozmowa 2",
@@ -226,10 +206,9 @@
       "en_sha256": "5667ed9b7c638fc696d15f04daa524129cb2c0d508d0ad864d0321c196679e8d"
     },
     "dataList[id=smalltalk_10207_2].dlg": {
-      "pl": "Przewiduję niewiele kłopotów, o ile przydzielony pracownik ma porządne rozumienie tej Pracy. Zły wynik może jednak doprowadzić do wyrwania się Anomalii z wyodrębnienia.",
+      "pl": "Jeśli zajmie się nim pracownik, który rozumie pracę z Anomaliami, nie powinno być większych problemów. Jednak zły wynik pracy prowadzi do ucieczki Anomalii… Proszę o tym pamiętać.",
       "kr_sha256": "6322faa50c895b5c36f59e93471c849c6c2bb01ebc5dba473abef919939c3408",
-      "en_sha256": "44005ea25b56fa60191b2e0882e3ebb96a283452b4dd925dcf476ea1e93f153a",
-      "origin": "ai"
+      "en_sha256": "44005ea25b56fa60191b2e0882e3ebb96a283452b4dd925dcf476ea1e93f153a"
     },
     "dataList[id=smalltalk_10207_3].desc": {
       "pl": "Rozmowa 3",
@@ -237,10 +216,9 @@
       "en_sha256": "aacd498edfed5f3978d9299ac7428f48d6348071bc1c00bf0dade7576403c647"
     },
     "dataList[id=smalltalk_10207_3].dlg": {
-      "pl": "Kombinezony E.G.O przydzielone nam zdają się odpowiednie. Słyszę jednak doniesienia od pracowników o słabszej odporności psychicznej, że wrażenie jest takie, jakby kaftan zaciskał się wokół nich. Te kombinezony są słabe przeciwko BIAŁYM obrażeniom, w końcu…",
+      "pl": "Przydzielony E.G.O Suit wydaje się całkiem używalny. Jest słaby na obrażenia WHITE, więc pracownicy o wątłej psychice skarżą się czasem, że czują, jakby ten kaftan ich ściskał…",
       "kr_sha256": "c2ed016624a76b7a7f95e1b4b560324b362a520fc0f07cea464ff2535784b271",
-      "en_sha256": "3cb2e71781b9d5acad3e88aa8735535b0fe02d0b7a882f1486b81424d93a6dd2",
-      "origin": "ai"
+      "en_sha256": "3cb2e71781b9d5acad3e88aa8735535b0fe02d0b7a882f1486b81424d93a6dd2"
     },
     "dataList[id=smalltalk_10207_4].desc": {
       "pl": "Rozmowa po synchronizacji 1",
@@ -248,10 +226,9 @@
       "en_sha256": "9025c513445fdc92e21675fa2270acaf1579626457e3ee8fd320430b9a2c7252"
     },
     "dataList[id=smalltalk_10207_4].dlg": {
-      "pl": "Ten E.G.O Gift nie jest tak nieprzyjemny, jak oczekiwałam. Choć wyposażono mnie w niego bez mej wiedzy.",
+      "pl": "E.G.O Gift, który nie wiadomo kiedy się pojawił, jest mniej uciążliwy, niż się spodziewałam.",
       "kr_sha256": "226f76aeccd645f8a592d64ccd8cb3e45b43918a639a572499be5922a5afdc92",
-      "en_sha256": "d96a91f9ae7d1117e454aa55204041698a3b62e929dec56ca48b75b4ce021e2c",
-      "origin": "ai"
+      "en_sha256": "d96a91f9ae7d1117e454aa55204041698a3b62e929dec56ca48b75b4ce021e2c"
     },
     "dataList[id=smalltalk_10207_5].desc": {
       "pl": "Rozmowa po synchronizacji 2",
@@ -259,10 +236,9 @@
       "en_sha256": "07acdb67bce97a9af6a88dbe6db0fc03f455593a1d4831b027c98b6d56e4bec6"
     },
     "dataList[id=smalltalk_10207_5].dlg": {
-      "pl": "Ciekawi mnie: jak to jest, gdy jego głowa powoli zamienia się w metal? Czy to czuje? Czy głowa mu dzwoni, gdy ten młot miażdży naszych wrogów?",
+      "pl": "Jakie to uczucie, gdy głowa zmienia się w żelazo? Czy za każdym razem, gdy miażdżę wroga tym młotem, czuje się, jakby walono w jego głowę?",
       "kr_sha256": "de81540ee65d8fbe5a7f57393c914098b11215b017a1c982b5d1a7f67bbdf7ba",
-      "en_sha256": "4494897d742cd04e336c4e67eb5ae2ba6a39128bf339a6f01414304f3c000044",
-      "origin": "ai"
+      "en_sha256": "4494897d742cd04e336c4e67eb5ae2ba6a39128bf339a6f01414304f3c000044"
     }
   }
 }

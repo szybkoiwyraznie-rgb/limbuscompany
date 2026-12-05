@@ -6,10 +6,9 @@
       "en_sha256": "3977fa4ab074cf36ca477e718c90cbfcbde617fef0aaad0f90fbfde4ec136ae6"
     },
     "dataList[id=battle_break_10607_1].dlg": {
-      "pl": "Ojej...",
+      "pl": "Oho…",
       "kr_sha256": "cc64e3363460518decd0e48d7407616b53bec3fa6eb94219c781ac5cabbcd4af",
-      "en_sha256": "036d0224cec12719b3597188160ff5f644d50da999cc0260c5e4245112caa588",
-      "origin": "ai"
+      "en_sha256": "036d0224cec12719b3597188160ff5f644d50da999cc0260c5e4245112caa588"
     },
     "dataList[id=battle_clear_10607_1].desc": {
       "pl": "Zwycięstwo",
@@ -17,10 +16,9 @@
       "en_sha256": "0c2da8a1e7ba0be26f0cf72e7344ed93faadc6f099de861d2dacc8ac4a99f895"
     },
     "dataList[id=battle_clear_10607_1].dlg": {
-      "pl": "Nie bawiło mnie to. Nie wytrzymali dla mnie dostatecznie długo.",
+      "pl": "Nudy, nie byli jacyś silni…",
       "kr_sha256": "7ffb12c807c0c5da4f562526fa9e1456112f0b089d5caf5c61c32be9dd8dd44a",
-      "en_sha256": "b2faee9b0c64ab8e4a74f9584630f07988c9afe9d7454f303b6551460731b260",
-      "origin": "ai"
+      "en_sha256": "b2faee9b0c64ab8e4a74f9584630f07988c9afe9d7454f303b6551460731b260"
     },
     "dataList[id=battle_clear_ex_10607_1].desc": {
       "pl": "Zwycięstwo EX CLEAR",
@@ -28,10 +26,9 @@
       "en_sha256": "46094ed5e125249a8d026c696fa1e0d735319ee95cbb3eda51267a150b12986a"
     },
     "dataList[id=battle_clear_ex_10607_1].dlg": {
-      "pl": "Haah~ Chyba w końcu zaczynam prostować swoje życie! Powinienem dalej odkładać pieniądze i kupić sobie lepszy sprzęt.",
+      "pl": "Haa~ Wreszcie mogę wyciągnąć nogi! Będę tak zbierał pieniądze i zamontuję sobie lepszy sprzęt.",
       "kr_sha256": "c9922fd7ba29b148c732f5f07335d99c7507d9ec0fce0e42386413b5375a730d",
-      "en_sha256": "38e49f5d6bc5063620de3c351919908e7df6b0c0d01c446e5ea4d0c5b28fd243",
-      "origin": "ai"
+      "en_sha256": "38e49f5d6bc5063620de3c351919908e7df6b0c0d01c446e5ea4d0c5b28fd243"
     },
     "dataList[id=battle_dead_10607_1].desc": {
       "pl": "Własna śmierć",
@@ -39,10 +36,9 @@
       "en_sha256": "fcd6fea72de7e6c09ca2567674befdef61c04e783bd2e0f092aeb99c57e587e3"
     },
     "dataList[id=battle_dead_10607_1].dlg": {
-      "pl": "Oh... oni... przewidywali moje ruchy...",
+      "pl": "Eee… przejrzeli… moje ruchy…?",
       "kr_sha256": "6abee6a79436d005284f8cc18d1c4b7ab1a3a281e043a8f493c157c4192cd8cd",
-      "en_sha256": "76d55b2d70afdb355cf4e2380f1e093ec91cdf3c843aad38bc236a90530da771",
-      "origin": "ai"
+      "en_sha256": "76d55b2d70afdb355cf4e2380f1e093ec91cdf3c843aad38bc236a90530da771"
     },
     "dataList[id=battle_defeat_10607_1].desc": {
       "pl": "Porażka",
@@ -50,10 +46,9 @@
       "en_sha256": "c042d1d12f19d17b9cd47e4060e47cecce7eae63306e79578ba5013276f5e528"
     },
     "dataList[id=battle_defeat_10607_1].dlg": {
-      "pl": "Co...? Fikserom nie wolno po prostu zabijać ludzi...? Więc okłamali mnie...",
+      "pl": "Co…? Fikserowi wręcz trudniej zabijać ludzi…? Oszukali mnie…",
       "kr_sha256": "2d23d3b2a4fe7e4a990f21f160556444c3090a04ae6f242dd07739466aad3552",
-      "en_sha256": "869ad0544a3a0f879d174f626af91bd9c0e46486c33930766b8bf048bfb2ec28",
-      "origin": "ai"
+      "en_sha256": "869ad0544a3a0f879d174f626af91bd9c0e46486c33930766b8bf048bfb2ec28"
     },
     "dataList[id=battle_endcommand_10607_1].desc": {
       "pl": "Rozpoczęcie ataku",
@@ -61,10 +56,9 @@
       "en_sha256": "5481ba54ef98f17aeda583cc39dc047f91902daf9dff753833e8f8300af205ce"
     },
     "dataList[id=battle_endcommand_10607_1].dlg": {
-      "pl": "Chodź... tu!",
+      "pl": "Chodź… tu!",
       "kr_sha256": "56255f644b51cf9a63913161f8c2e52df5e38ad3b2d5da0b0c4cf3c850e5b8b3",
-      "en_sha256": "bf312a0a36723e1ea3953e71fbdda05aec736836263f4655571e23cb6db1868f",
-      "origin": "ai"
+      "en_sha256": "bf312a0a36723e1ea3953e71fbdda05aec736836263f4655571e23cb6db1868f"
     },
     "dataList[id=battle_enemy_break_10607_1].desc": {
       "pl": "Przełamanie wroga",
@@ -72,10 +66,9 @@
       "en_sha256": "80f3f9bd68dd7d29df54e6c67a899d236b7fbd56205b2432412dcc30b9c39ef0"
     },
     "dataList[id=battle_enemy_break_10607_1].dlg": {
-      "pl": "Hmm~ Nie ma sensu przeciągać.",
+      "pl": "Mmm~ Nie ma co przeciągać.",
       "kr_sha256": "7affc2ccaec0c1f4f472c7809352b293674c8b502e6c67a34ff8dd09767922e4",
-      "en_sha256": "03bdb705dacecaf6b157666660f66e340b03a8a308977aa71b40084f3211e4c0",
-      "origin": "ai"
+      "en_sha256": "03bdb705dacecaf6b157666660f66e340b03a8a308977aa71b40084f3211e4c0"
     },
     "dataList[id=battle_kill_10607_1].desc": {
       "pl": "Pokonanie wroga",
@@ -83,10 +76,9 @@
       "en_sha256": "8fdeb3f2d4210fc6ea523382eac310dcdd0bc5919ec870e775b15f8a3e6f35f2"
     },
     "dataList[id=battle_kill_10607_1].dlg": {
-      "pl": "Skończmy z tym, dobrze?",
+      "pl": "Szybko z nimi skończmy i chodźmy, dobrze?",
       "kr_sha256": "c9a4a7938eb11d436010ed537ea2269023702c89010ced8904ddc3051e1bfc4a",
-      "en_sha256": "2f2eaf3942146fa8d68011823f92e6c87d1f16722d9b1c886bb96a59e51d1a66",
-      "origin": "ai"
+      "en_sha256": "2f2eaf3942146fa8d68011823f92e6c87d1f16722d9b1c886bb96a59e51d1a66"
     },
     "dataList[id=battle_select_10607_1].desc": {
       "pl": "Wybór w walce",
@@ -94,10 +86,9 @@
       "en_sha256": "99fe376fc62ef9591e5d66aafd3af6bdd944f0bce2c2a6fdda499e5c08bbad9b"
     },
     "dataList[id=battle_select_10607_1].dlg": {
-      "pl": "Ah, nie wypadało ich tak powiesić?",
+      "pl": "Ach, czy nie tak się ich wiesza, żeby było ładnie widać?",
       "kr_sha256": "8d3e6aef466633b725027706f52f4b2b1c12321c0f16fa516fe9acec4db8580a",
-      "en_sha256": "7370c6c578203abd9e435df61c18cd8e22cc0f55a841cf75dccb6a2f6e9038af",
-      "origin": "ai"
+      "en_sha256": "7370c6c578203abd9e435df61c18cd8e22cc0f55a841cf75dccb6a2f6e9038af"
     },
     "dataList[id=battleentry_10607_1].desc": {
       "pl": "Wejście na etap",
@@ -105,10 +96,9 @@
       "en_sha256": "0090ef65d9c8f1042edb61bac1b5d9d3e2528fad35bcdd7636892ed199585206"
     },
     "dataList[id=battleentry_10607_1].dlg": {
-      "pl": "Ileż dziś mam podrzeć i rozedrzeć?",
+      "pl": "Ile dziś rozszarpię?",
       "kr_sha256": "d132dd843bc22ef262fe987be25f098b936298df81fcfff911ebb8fdedede463",
-      "en_sha256": "4a68ed04c8aa5199dc7ec5965b62e64e87f453ef568735d7eea2c1b6fbbcd07d",
-      "origin": "ai"
+      "en_sha256": "4a68ed04c8aa5199dc7ec5965b62e64e87f453ef568735d7eea2c1b6fbbcd07d"
     },
     "dataList[id=choice_fail_n_10607_1].desc": {
       "pl": "Nieudana próba",
@@ -116,10 +106,9 @@
       "en_sha256": "62da74d0e1ac5a1550076fd911271aa22d1a8b1b6c310209ff7cbe68dc132443"
     },
     "dataList[id=choice_fail_n_10607_1].dlg": {
-      "pl": "Daj mi coś, w czym jestem dobry. Nie coś takiego.",
+      "pl": "Nie takie rzeczy, tylko to, co mi wychodzi.",
       "kr_sha256": "7edf72ff466c144db8b57bbbabf9315ae0a22d411cc0b50e7f91ae8fecdddd8a",
-      "en_sha256": "6b429a23d00e639d73603e247d912701115cc45c120cb09ef65e6617063d626c",
-      "origin": "ai"
+      "en_sha256": "6b429a23d00e639d73603e247d912701115cc45c120cb09ef65e6617063d626c"
     },
     "dataList[id=choice_success_p_10607_2].desc": {
       "pl": "Udana próba",
@@ -127,10 +116,9 @@
       "en_sha256": "8e3ea1f5a902feb0b10cb16e9f30b8676f68bff7ecf2dd3d103f416ba7506302"
     },
     "dataList[id=choice_success_p_10607_2].dlg": {
-      "pl": "Hm, to było łatwe. Ja się wybieram pierwszy!",
+      "pl": "Hm, łatwizna. Idę pierwszy!",
       "kr_sha256": "69fc8e42df49f85e25fac4d8f6acaf1647d7411c29f98d2a1f85bfa8da9d4485",
-      "en_sha256": "4164621d98037a44dd617871c93b74c8fe156047b8bd85ffa3cb23fb29324257",
-      "origin": "ai"
+      "en_sha256": "4164621d98037a44dd617871c93b74c8fe156047b8bd85ffa3cb23fb29324257"
     },
     "dataList[id=formation_10607_1].desc": {
       "pl": "Wybór do składu",
@@ -138,10 +126,9 @@
       "en_sha256": "870a8ffd98f4f2bd5041ee4cebde82de4bdeb253fac88c5469a2f15f15614186"
     },
     "dataList[id=formation_10607_1].dlg": {
-      "pl": "Mamy kontrakt?",
+      "pl": "Przyszło zlecenie?",
       "kr_sha256": "dc886d2c61e11714316fb310da2984421d69b0e83b8d199e8be975443069cf8b",
-      "en_sha256": "6ba9846e49223e669482d1625606a34f55cf6b11eec6c57069f5aa56394809be",
-      "origin": "ai"
+      "en_sha256": "6ba9846e49223e669482d1625606a34f55cf6b11eec6c57069f5aa56394809be"
     },
     "dataList[id=gacksung_10607_1].desc": {
       "pl": "Synchronizacja",
@@ -149,10 +136,9 @@
       "en_sha256": "9341ec2398fd2d9b7f73bd11722ac15c4bf18328298088e9a37c33bd697eae34"
     },
     "dataList[id=gacksung_10607_1].dlg": {
-      "pl": "Zgadzam się, zrobiłem kawał dobrej roboty~ Przynieś mi tylko trochę więcej, a pokażę ci, na mnie naprawdę stać. Zrobisz to, prawda?",
+      "pl": "No, dobrze się spisałem~ Jakby pan przyniósł trochę więcej roboty, mógłbym się bardziej wykazać. Przyniesie pan, prawda?",
       "kr_sha256": "3de2a4d251cdbcaf703b1aff8a70df1e5e216f02f6840eca3cfa50728a3ea845",
-      "en_sha256": "fa22a8e0a2b2ba4483351f950bb027db15407a4550e4798afc20ede5192bf5ba",
-      "origin": "ai"
+      "en_sha256": "fa22a8e0a2b2ba4483351f950bb027db15407a4550e4798afc20ede5192bf5ba"
     },
     "dataList[id=get_10607_1].desc": {
       "pl": "Pozyskanie Tożsamości",
@@ -160,10 +146,9 @@
       "en_sha256": "692d08fcab20546e6f9d71b69fd70b72c39cff5cdac63cf9d830e8599a92505b"
     },
     "dataList[id=get_10607_1].dlg": {
-      "pl": "Wow~ W tym Biurze można po prostu zabijać ludzi na lewo i prawo i dostawać za to pochwały?",
+      "pl": "Ojej~ W tym biurze można sobie zabijać ludzi i jeszcze dostać pochwałę?",
       "kr_sha256": "9103182ecf3185384b8bf3eca832e31a3aaffb36b333d7f18d96b6fe00d09981",
-      "en_sha256": "5de1187e56f5d51d8678c68c48ffa280aa75d18ec27a03c3e4e2bf35464d8fcf",
-      "origin": "ai"
+      "en_sha256": "5de1187e56f5d51d8678c68c48ffa280aa75d18ec27a03c3e4e2bf35464d8fcf"
     },
     "dataList[id=lobby_morning_10607_1].desc": {
       "pl": "Poranne powitanie",
@@ -171,10 +156,9 @@
       "en_sha256": "e12824b5399ce682d507a2c8335e53acf8be4c36687fe8d58165fcdcfb67b6b4"
     },
     "dataList[id=lobby_morning_10607_1].dlg": {
-      "pl": "Minęło sporo czasu, odkąd zjadłem śniadanie nie dygocząc z zimna~ Przywykłem jeść na ulicach.",
+      "pl": "Dawno nie jadłem śniadania w cieple~ Zawsze tylko na bruku.",
       "kr_sha256": "3b45b25ffa3ed4fdd1f0d3754dac0edcd5a3e0ae1489aa23e85afd29d230b146",
-      "en_sha256": "d5ff08185b95e208f0916df3941c6747c65c609405d364a51f37c0f7726d881a",
-      "origin": "ai"
+      "en_sha256": "d5ff08185b95e208f0916df3941c6747c65c609405d364a51f37c0f7726d881a"
     },
     "dataList[id=lobby_night_10607_1].desc": {
       "pl": "Wieczorne powitanie",
@@ -182,10 +166,9 @@
       "en_sha256": "af11e0a68ae3807a09d7b738c1a3b3e4ed9cd548c8122ad549af3d26e06ac982"
     },
     "dataList[id=lobby_night_10607_1].dlg": {
-      "pl": "Uwielbiam te ciemne pory dnia. Nie tylko sprzyja to mojemu fachu, ale też zabawnie jest niepokoić ludzi w cieniach~ To najbardziej rozrywkowa pora dnia, prócz Nocy na Zaułkach.",
+      "pl": "Uwielbiam, kiedy zachodzi słońce. Dobrze się pracuje~ i fajnie jest kogoś nastraszyć w ciemnym kącie. Poza Nocą w Zaułkach to najzabawniejsza pora w Zaułkach.",
       "kr_sha256": "aea42a148de2600c7a3ff0c9822694c9f7928ffc9633be9ab1aa7538437ce878",
-      "en_sha256": "667d898494d45c60df79c7e403b992b405c24bee20944a01b7935fd22d2c7bfc",
-      "origin": "ai"
+      "en_sha256": "667d898494d45c60df79c7e403b992b405c24bee20944a01b7935fd22d2c7bfc"
     },
     "dataList[id=lobby_noon_10607_1].desc": {
       "pl": "Popołudniowe powitanie",
@@ -193,10 +176,9 @@
       "en_sha256": "9c20a2e8184aa0a58a6f96af579442d26f87f7255fabc1e062c99732d027802d"
     },
     "dataList[id=lobby_noon_10607_1].dlg": {
-      "pl": "My, my~ Chyba nabawiłem się skurczy mięśni, rozrywając wczoraj tak wiele ludzi~ Powinienem naprawdę przestać dawać się porywać cudzemu ekscytowaniu.",
+      "pl": "No proszę~ Wczoraj rozszarpałem tyle ludzi, że mam zakwasy~ Muszę oduczyć się tego, że jak ktoś szaleje, to i mnie ponosi.",
       "kr_sha256": "71526534fb08dc25c0f509419dcc848ee610cd9ef689d1b6fca00fdcd5a9e2ec",
-      "en_sha256": "05f6aaa9420372db2879e27a07b779dfde6a58399fad60c9d8b5fba1fe38a4ce",
-      "origin": "ai"
+      "en_sha256": "05f6aaa9420372db2879e27a07b779dfde6a58399fad60c9d8b5fba1fe38a4ce"
     },
     "dataList[id=neglect_10607_1].desc": {
       "pl": "Bezczynność",
@@ -204,10 +186,9 @@
       "en_sha256": "ab0171ca0494d441cb6fe96e2efbe1c2a129f1d87cd6c17f03613cfd111149dd"
     },
     "dataList[id=neglect_10607_1].dlg": {
-      "pl": "Mm~ Znów przestój. Czy naprawdę mają dla nas tak mało pracy?",
+      "pl": "Mmm~ Znowu nikt nie woła. Aż tak mało roboty?",
       "kr_sha256": "dc504632ba977e3d3cbb122424b4837b9006781366fa66782250af608b630aa5",
-      "en_sha256": "860b958cd8e2f00e37a26d4f49c7d2f1a72b4234cd4bad6f0a572df1f4e3d957",
-      "origin": "ai"
+      "en_sha256": "860b958cd8e2f00e37a26d4f49c7d2f1a72b4234cd4bad6f0a572df1f4e3d957"
     },
     "dataList[id=smalltalk_10607_1].desc": {
       "pl": "Rozmowa 1",
@@ -215,10 +196,9 @@
       "en_sha256": "d8327e49baa7a80f1b8defc3401ed37a42b9d7b85b6c0f3e613314864c7823c1"
     },
     "dataList[id=smalltalk_10607_1].dlg": {
-      "pl": "Cóż za miły gość nasz reprezentant, zbierający ludzi z zabójczych Syndykatów jak nasz. Nigdy nie wyobrażałem sobie, że ludzie tacy jak my będą pracować jako Fikserzy!",
+      "pl": "Nasz szef to naprawdę dobry człowiek. Przygarnął takich jak my, z Syndykatu morderców. Kto by pomyślał, że będziemy pracować jako Fikserzy?",
       "kr_sha256": "7f47090404b713e53e8519b0dfa511fd8e4ef90e315730b86e03d431bce0cc39",
-      "en_sha256": "b5f9b596699d0ee379f37fd97f18448773e978ebf2f470bf1869baab0f3b4abc",
-      "origin": "ai"
+      "en_sha256": "b5f9b596699d0ee379f37fd97f18448773e978ebf2f470bf1869baab0f3b4abc"
     },
     "dataList[id=smalltalk_10607_2].desc": {
       "pl": "Rozmowa 2",
@@ -226,10 +206,9 @@
       "en_sha256": "5667ed9b7c638fc696d15f04daa524129cb2c0d508d0ad864d0321c196679e8d"
     },
     "dataList[id=smalltalk_10607_2].dlg": {
-      "pl": "Biuro Haka... Hm. Nie wiem, jak długo będę tu pracował. To jeszcze długa droga... Ale wiesz, jakie bywają Biura. Tak łatwo, jak się je zakłada, równie łatwo się zamykają bez ostrzeżenia.",
+      "pl": "Biuro Hak… Hm, może długo tu nie zabawię. Do celu jeszcze daleka droga. Mówią, że biura wyrastają jak grzyby po deszczu i równie często nagle się zamykają, prawda?",
       "kr_sha256": "836e32ddee79ca5e169c95586a691b8dcbbfa82f8095b0069950014d1f731439",
-      "en_sha256": "cd6c0cc33041e340df16b7968b0ca4e19bf9c337cca0ddfb524b4f43afcccf3a",
-      "origin": "ai"
+      "en_sha256": "cd6c0cc33041e340df16b7968b0ca4e19bf9c337cca0ddfb524b4f43afcccf3a"
     },
     "dataList[id=smalltalk_10607_3].desc": {
       "pl": "Rozmowa 3",
@@ -237,10 +216,9 @@
       "en_sha256": "aacd498edfed5f3978d9299ac7428f48d6348071bc1c00bf0dade7576403c647"
     },
     "dataList[id=smalltalk_10607_3].dlg": {
-      "pl": "Nie sądzę, by nazwa naszego Biura była jakoś specjalnie pamiętliwa. Nawet kiedy się przedstawiam, rzadko zdaje się kojarzyć ludziom...?",
+      "pl": "Nazwa biura chyba nie zapada w pamięć. Nawet jak się przedstawiam, ludzie jej nie pamiętają.",
       "kr_sha256": "8298d7f2909d11a3fd799c6ff76e72e19c7e6164ada66cdd0855623e77365e45",
-      "en_sha256": "4f1b792a74f94315af84e955438107f031e80408dbb98951d4cbc4fc77584616",
-      "origin": "ai"
+      "en_sha256": "4f1b792a74f94315af84e955438107f031e80408dbb98951d4cbc4fc77584616"
     },
     "dataList[id=smalltalk_10607_4].desc": {
       "pl": "Rozmowa po synchronizacji 1",
@@ -248,10 +226,9 @@
       "en_sha256": "9025c513445fdc92e21675fa2270acaf1579626457e3ee8fd320430b9a2c7252"
     },
     "dataList[id=smalltalk_10607_4].dlg": {
-      "pl": "Hm, hm. Nie mów tak cicho. To odrobinę... irytujące. Nie sprawiajmy, by twoja śmierć była jeszcze boleśniejsza, hm?",
+      "pl": "Hm, hm. Proszę nie mówić tak przymilnie. To mnie trochę drażni. Jeszcze zabiję pana bardziej boleśnie, prawda?",
       "kr_sha256": "7e4b17279e2de70424b86bb61dcbf47948dc57739ecb4fd663519b99c2bce80b",
-      "en_sha256": "7539125dbcfcf527a4dea2f42846d96a93b68f7fcd0467172d7ce7f9490f6be1",
-      "origin": "ai"
+      "en_sha256": "7539125dbcfcf527a4dea2f42846d96a93b68f7fcd0467172d7ce7f9490f6be1"
     },
     "dataList[id=smalltalk_10607_5].desc": {
       "pl": "Rozmowa po synchronizacji 2",
@@ -259,10 +236,9 @@
       "en_sha256": "07acdb67bce97a9af6a88dbe6db0fc03f455593a1d4831b027c98b6d56e4bec6"
     },
     "dataList[id=smalltalk_10607_5].dlg": {
-      "pl": "Ten bioniczny sprzęt z tamtego Warsztatu jest naprawdę poręczny. Podobno łatwiejszy do założenia niż inne. I poruszają się właśnie jak moje własne kończyny. Rozrywanie, darcie, zdobienie... Ma mnóstwo zastosowań~",
+      "pl": "Ten biologiczny sprzęt z tamtego warsztatu… jest naprawdę wygodny. Podobno łatwiej go zamontować niż inne bronie biologiczne. Rusza się zupełnie jak moje ręce i nogi. Do siekania, szarpania i dekorowania - same zalety~",
       "kr_sha256": "0b3692a02e659d0d636448c2a6ce7180ba7952fbef46278b05ed6ec866168bd4",
-      "en_sha256": "0cfdae0edf5094a037e99cc28080784e0c6ccb699993a6e89a34aca79b0bd8b0",
-      "origin": "ai"
+      "en_sha256": "0cfdae0edf5094a037e99cc28080784e0c6ccb699993a6e89a34aca79b0bd8b0"
     }
   }
 }
